@@ -25,7 +25,7 @@ const sources = [
   ...readdirSync(resolve(root, "i18n/pages/features")).filter((f) => f.endsWith(".html")).map((f) => `i18n/pages/features/${f}`),
   "releases.js",
 ];
-const REF = /\/static\/([A-Za-z0-9._/-]+\.(?:css|js|webp|svg|png|woff2))(?:\?v=[0-9a-f]*)?/g;
+const REF = /\/static\/([A-Za-z0-9._/-]+\.(?:css|js|webp|svg|png|woff2|mp3))(?:\?v=[0-9a-f]*)?/g;
 const hashes = new Map();
 function stampFor(path) {
   if (!hashes.has(path)) {

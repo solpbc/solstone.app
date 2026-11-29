@@ -1,0 +1,23 @@
+{
+  "description": "Website copy.",
+  "context": "tech.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 320,
+  "source_revision": "4127b82b7a6779039fc3c930e4781c07462de74d47c53a31a9e8207d929cb182",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "solstone"
+    }
+  ]
+}

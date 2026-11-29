@@ -49517,6 +49517,13 @@
       ]
     },
     {
+      "id": "site.chrome.tech",
+      "source": "40126c4485cac2e9090d5388538a852095c163e1967d7ad4395af77b39e8795a",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.chrome.thisdownloadisforacomputeron",
       "source": "0f401be52bf294b72a812a359e4ed5fcb2479fb3ad4170ccd2a289295838ba40",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -77208,6 +77215,13 @@
       ]
     },
     {
+      "id": "site.llmstxt.techhttpssolstoneapptechhowsolstone",
+      "source": "79c9f41a3e3c3f1d0196505370897561c2948aecf6a20b26a99e182ffa57057d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "f1ada2cf47e198a0fdbed92a91b1c7ee669109f8bd5829ae263e4c76688cc7a7",
+      "locales": []
+    },
+    {
       "id": "site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal",
       "source": "e209706b1d787d73c4bc36271e25f3a6563d20acf1d2a6dd48b7fd6ce047edf1",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -93725,6 +93739,20 @@
           "protected": "e4abed620805489dfe94c2abbbfa49ece56f3b22437d16fcce4201103f126368"
         }
       ]
+    },
+    {
+      "id": "site.tech.description",
+      "source": "4127b82b7a6779039fc3c930e4781c07462de74d47c53a31a9e8207d929cb182",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "e4abed620805489dfe94c2abbbfa49ece56f3b22437d16fcce4201103f126368",
+      "locales": []
+    },
+    {
+      "id": "site.tech.title",
+      "source": "d21a9466fe8076dda0b554ef577027ec48428c3fbc8259f2e9e3e38d2ce8befd",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "b237c84899e85932616e7bc4dd381e2c5eee21abd017c51a19337d8c1043500f",
+      "locales": []
     },
     {
       "id": "site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit",

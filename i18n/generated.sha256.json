@@ -1,6 +1,6 @@
 {
   "catalog/catalog.json": "e16f56eea528a41eeb29a541fe7742640fd768e31bbbba34b1282a059fdf6e22",
-  "catalog/history.json": "9e38625d6422b914ac615af75f3588ebf5f1f5296d1085f4ca1482fccd383613",
+  "catalog/history.json": "a4116e9b1005e7ad33c591c6436f2a22a987a31e1fadf1366e8270427b7f4dfb",
   "catalog/meta/account.billing.backyourprivatenetwork.json": "1b52d1fc795c35d33ebd46675dfb490d59969c6ddb64247e09998e72aa077f22",
   "catalog/meta/account.billing.billing.json": "72e4cebaa83b5c2949d975e607b9d636b9731e4148b6d2b27296c8199b6cef80",
   "catalog/meta/account.billing.billingcouldntstarttryagain.json": "873322e0e15e478bd7dd5cefe3d6bd582f9a3ce2e6b0ce0ee5ecd909ba93ff3e",
@@ -1846,6 +1846,7 @@
   "catalog/meta/site.chrome.solstonehome.json": "6183f662efbfe1ec7ad5d45eafab5af02552bd5488df2a48c4672b5b3cfed1f5",
   "catalog/meta/site.chrome.sourcecodeongithub.json": "6aa778f359ee5243edaa64ff5c150021c4c8a1f172e5cb1bf9736e0e8cfac7c4",
   "catalog/meta/site.chrome.support.json": "77debbddec4d4f159166482df8c902a838e87c7a1c99b34e9b327b9bc9a93273",
+  "catalog/meta/site.chrome.tech.json": "1142c12e7b553b4bb3cdc16d72e19b2f7ff2452b4d8e7bcf19e0059e5ef30ec2",
   "catalog/meta/site.chrome.thisdownloadisforacomputeron.json": "8023c6ef0fbe1d8aa2a3eca0613e0904a5f4658434ff4a9f66dc1b274afaa201",
   "catalog/meta/site.chrome.trust.json": "f9ad0cd576b56e57b6226097f0c2c574794c4b97b1c9b22a89e14e7c04732a0b",
   "catalog/meta/site.chrome.whatsnewinthisversion.json": "780a48144c90828328f7e430cdc0fbe275e462738064804e0b5011f486fc1cea",
@@ -2733,6 +2734,7 @@
   "catalog/meta/site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal.json": "03286f71282539d831f51d62cca0f5f9d0fa1e2f8e990653dbce168572d85faf",
   "catalog/meta/site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal.json": "ef89fef0fcd21a06a095e13a8b18510e1a895c573589d2627142c00996322012",
   "catalog/meta/site.llmstxt.solstoneisapersonaljournalplatformthe.json": "9360b795bc87ef1b3949a2bc8d977bba67892ba8fd18c7db349eeb23698b10ce",
+  "catalog/meta/site.llmstxt.techhttpssolstoneapptechhowsolstone.json": "a9f671fce6c104befd1fa8091b92c57177b5452b7fc7ec9f79963b3b7271fe1c",
   "catalog/meta/site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal.json": "bd3ca3407af02ed2b20ae5c65070143ff559cdb3b48c50ede535ec28ed4f7fb8",
   "catalog/meta/site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone.json": "09f917c8645630d1b8b1d4b46497777b3defea62ebed039b5632a024256efbcf",
   "catalog/meta/site.mobile.freeontheappstorewhereit.json": "54ac3c5ca7b0875196f62bd156518f02abe9a718768c2906f514578bc767ed70",
@@ -3250,6 +3252,8 @@
   "catalog/meta/site.skill.solpbcisapublicbenefitcorporation.json": "3717e0a42af5e92e23be41039174f1630751874f1fe8d212d6f8dcd358fbc9c2",
   "catalog/meta/site.skill.solstoneinstallation.json": "acc006ea2e39b581ce04c089e2c5a0aa8f1f1fbe7db3b402383b200b813aded4",
   "catalog/meta/site.skill.theguidecoversplatformsprerequisitesinstallationse.json": "dd560c5a8ef4568ea4c10ce5a236b440aac466851f8b5f0830f76a695eaecad8",
+  "catalog/meta/site.tech.description.json": "d27372fb386807cc08785260db97b3484db9393f9207cabd8f30f1f66d8a1df3",
+  "catalog/meta/site.tech.title.json": "530b53ba7fd2c12bd2e23335d7023edfbd04355a6c00b118f528c37adca5709f",
   "catalog/meta/site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit.json": "5de3b41a4b105a5328712e2966c5ee59f7d653823a0b825f2b9a3754cb289f9b",
   "catalog/meta/site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage.json": "aebb5ed9f7ad2186a5eda1b00c0e2bf26ba3810490cc483197ec12f7e1837c83",
   "catalog/meta/site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt.json": "b699b0eb4684dcd77b520005bf05bd0f5e8da1fb99dcda7dacc50810988b6776",
@@ -3283,8 +3287,8 @@
   "catalog/meta/site.worker.macbothjournal.json": "5cb6807ad2abe57bd3e4dff6060faded8e7246f2f6334dc4607983b53e0816ed",
   "catalog/meta/site.worker.mb.json": "2e768d3a0315e1cd8494e82d832abf09e32b200da4486814eae1d6b8c9fcdd7b",
   "catalog/meta/site.worker.sizelead.json": "902e00158525d1629edb8440950862dc183932aafed5224df49a85d80e51ac89",
-  "catalog/source-lock.json": "20d99545b9d574ff1e7d374581af1668be20c327b12b63192c434dfef11d73cb",
-  "catalog/source/en-US.ftl": "9e4c1dbd4c2b8fe59127def35c4ea1a34c50a0b2d9bd9e0ecc63d7de498d6a70",
+  "catalog/source-lock.json": "218fe1a607716dfcb7283feffebe5ec6207148b9f855f8e415a1041842840a39",
+  "catalog/source/en-US.ftl": "4b19154b6b8b1f014dd6e1db692b4429149ca59edf4a39d17a735a7f781217b5",
   "catalog/translations/de/portal-small.ftl": "6000bdc1c3a575432c5418b7c2b15cdb08819d1c5cfc6c67584838aadafc0658",
   "catalog/translations/de/websites.ftl": "3f0b7765d92f1a35c17b7f4e442c9d1aa19e64788b8ecd628429652aae366270",
   "catalog/translations/es-419/portal-small.ftl": "6629a61f970ef1f38a7a124b4d86b220f7507552b3964da80fb41c2e875f4fbb",
@@ -3317,6 +3321,6 @@
   "generated/esm/vendor/fluent-bundle/scope.js": "023337744d4d8812536d7c927d08f2af165959169c39c2c50c87f873cdebd95f",
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
-  "generated/esm/website/api.mjs": "2355e24396be32a7705d2eaf8119bbce97400a6cfc03641913fb5567e2acd71a",
-  "generated/esm/website/catalogs.mjs": "0ce1d0782ec34c0d50dada64fd910876472cfbc082f7ff641daf38466375b103"
+  "generated/esm/website/api.mjs": "b41fbc4cddd5d07c5cd1deac5b30f04ec3cf429369702405194f970f6c9fbabc",
+  "generated/esm/website/catalogs.mjs": "15dc253878a692da99481b42e4558ca3ed2c438b74091a3a8bab6567f140aa26"
 }

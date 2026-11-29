@@ -2932,6 +2932,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.chrome.tech": {
+    resourceKey: "m736974652e6368726f6d652e74656368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.chrome.thisdownloadisforacomputeron": {
     resourceKey: "m736974652e6368726f6d652e74686973646f776e6c6f61646973666f7261636f6d70757465726f6e",
     formatIntent: "text",
@@ -8261,6 +8267,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.llmstxt.techhttpssolstoneapptechhowsolstone": {
+    resourceKey: "m736974652e6c6c6d737478742e746563686874747073736f6c73746f6e6561707074656368686f77736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal": {
     resourceKey: "m736974652e6c6c6d737478742e74726f75626c6573686f6f74696e676874747073676974687562636f6d736f6c706263736f6c73746f6e656a6f75726e616c",
     formatIntent: "text",
@@ -11368,6 +11380,18 @@ const MESSAGES = {
   },
   "site.skill.theguidecoversplatformsprerequisitesinstallationse": {
     resourceKey: "m736974652e736b696c6c2e7468656775696465636f76657273706c6174666f726d7370726572657175697369746573696e7374616c6c6174696f6e7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.tech.description": {
+    resourceKey: "m736974652e746563682e6465736372697074696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.tech.title": {
+    resourceKey: "m736974652e746563682e7469746c65",
     formatIntent: "text",
     arguments: [
     ],

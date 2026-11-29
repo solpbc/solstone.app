@@ -35,6 +35,7 @@ const PAGES = [
   ["/features/evidence", "public/features/evidence.html"],
   ["/features/custody", "public/features/custody.html"],
   ["/features/devices", "public/features/devices.html"],
+  ["/tech", "public/tech.html"],
   ["/brand", "public/brand.html"],
   ["/brand/logo", "public/brand/logo.html"],
   ["/brand/dayground", "public/brand/dayground.html"],

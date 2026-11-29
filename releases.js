@@ -92,6 +92,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                 <nav class="site-nav" aria-label="[[i18n:site.chrome.main]]">
                     <a href="/download">[[i18n:site.chrome.download]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
+                    <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
                     <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
                     <a class="btn btn-primary btn-sm" href="/install">[[i18n:site.chrome.getstarted]]</a>
@@ -103,6 +104,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                         <nav aria-label="[[i18n:site.chrome.main]]">
                             <a href="/download">[[i18n:site.chrome.download]]</a>
                             <a href="/features">[[i18n:site.n404.features]]</a>
+                            <a href="/tech">[[i18n:site.chrome.tech]]</a>
                             <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
                             <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
                         </nav>
@@ -141,6 +143,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                     <a href="/download">[[i18n:site.chrome.download]]</a>
                     <a href="/mobile">[[i18n:site.n404.mobile]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
+                    <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="/integrate">[[i18n:site.chrome.integrate]]</a>
                     <a href="https://services.solstone.app">[[i18n:site.chrome.services]]</a>
                     <a href="https://solpbc.org/privacy">[[i18n:site.chrome.privacy]]</a>
