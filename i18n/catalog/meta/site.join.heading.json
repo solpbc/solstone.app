@@ -1,0 +1,16 @@
+{
+  "description": "Page heading for an invitation to a space where people share memories.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "3e087e64ec9040190ae542615b29ac0f40be2664a63416df3787ec4625ed0209",
+  "risk": "routine",
+  "auto_merge": true
+}

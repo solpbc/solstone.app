@@ -8159,6 +8159,54 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.join.copied": {
+    resourceKey: "m736974652e6a6f696e2e636f70696564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.copy": {
+    resourceKey: "m736974652e6a6f696e2e636f7079",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.heading": {
+    resourceKey: "m736974652e6a6f696e2e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.invalid": {
+    resourceKey: "m736974652e6a6f696e2e696e76616c6964",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.javascript": {
+    resourceKey: "m736974652e6a6f696e2e6a617661736372697074",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.manual": {
+    resourceKey: "m736974652e6a6f696e2e6d616e75616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.open": {
+    resourceKey: "m736974652e6a6f696e2e6f70656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.title": {
+    resourceKey: "m736974652e6a6f696e2e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.llms.docs": {
     resourceKey: "m736974652e6c6c6d732e646f6373",
     formatIntent: "text",

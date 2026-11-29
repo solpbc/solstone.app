@@ -1,0 +1,16 @@
+{
+  "description": "Opens the invite in an installed app that handles solstone links.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "8f5e9f22282d7ed57744d2d75e2f1eec56207e80f99d862fd92c60b024c5c96d",
+  "risk": "routine",
+  "auto_merge": true
+}

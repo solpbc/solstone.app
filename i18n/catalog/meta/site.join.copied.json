@@ -1,0 +1,16 @@
+{
+  "description": "Announced when the browser copies the space address.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "057fa5946da8b8ff0a05d3134e33a2fa96783adb79d2730cb34346d459245d26",
+  "risk": "routine",
+  "auto_merge": true
+}

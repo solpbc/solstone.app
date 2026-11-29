@@ -1,0 +1,16 @@
+{
+  "description": "Recovery instruction when the browser cannot copy the space address automatically.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "c8f1ef9cb0f3c77157cc2fab539b89d0dd3d110390dccf8d2b115546bc2440dd",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Recovery message when scripts are disabled.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "0be0bf064c2150854de811ee429376253420d1335ef747f66d635c1f4b8b8d0d",
+  "risk": "routine",
+  "auto_merge": true
+}

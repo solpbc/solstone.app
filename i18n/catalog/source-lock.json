@@ -76514,6 +76514,62 @@
       ]
     },
     {
+      "id": "site.join.copied",
+      "source": "057fa5946da8b8ff0a05d3134e33a2fa96783adb79d2730cb34346d459245d26",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.copy",
+      "source": "282c2b6a40da50026d7edfbb48a3f53fc0443314905ddde2a94a154b2fe64451",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.heading",
+      "source": "3e087e64ec9040190ae542615b29ac0f40be2664a63416df3787ec4625ed0209",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.invalid",
+      "source": "cc8976e7451cad17724b7a70b1391ca1dbf7e262030abdc0227cb807031f3979",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.javascript",
+      "source": "0be0bf064c2150854de811ee429376253420d1335ef747f66d635c1f4b8b8d0d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.manual",
+      "source": "c8f1ef9cb0f3c77157cc2fab539b89d0dd3d110390dccf8d2b115546bc2440dd",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.open",
+      "source": "8f5e9f22282d7ed57744d2d75e2f1eec56207e80f99d862fd92c60b024c5c96d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.join.title",
+      "source": "e319864986fae68b81806dc29f49ef271fc8c488a7d1d688d319abd9da373aff",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.llms.docs",
       "source": "7613d9ed22fd6aba12c426631239412f4742e6d8ec24a5c92ea36e09892568b5",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",

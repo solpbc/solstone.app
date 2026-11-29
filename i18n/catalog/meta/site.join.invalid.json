@@ -1,0 +1,16 @@
+{
+  "description": "Shown when the link fragment is missing or does not contain a usable space address.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "cc8976e7451cad17724b7a70b1391ca1dbf7e262030abdc0227cb807031f3979",
+  "risk": "routine",
+  "auto_merge": true
+}

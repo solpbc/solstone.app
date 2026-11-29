@@ -1,0 +1,16 @@
+{
+  "description": "Copies the address of the invited space to the clipboard.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "282c2b6a40da50026d7edfbb48a3f53fc0443314905ddde2a94a154b2fe64451",
+  "risk": "routine",
+  "auto_merge": true
+}
