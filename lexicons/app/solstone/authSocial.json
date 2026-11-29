@@ -1,0 +1,26 @@
+{
+  "lexicon": 1,
+  "id": "app.solstone.authSocial",
+  "defs": {
+    "main": {
+      "type": "permission-set",
+      "title": "shared memories",
+      "detail": "share memories with linked people and groups in your own spaces, and read the ones they share with you.",
+      "permissions": [
+        {
+          "type": "permission",
+          "resource": "space",
+          "spaceType": "app.solstone.memory.shared",
+          "authority": "*",
+          "skey": "*",
+          "collection": [
+            "app.solstone.memory.experience",
+            "app.solstone.memory.about"
+          ],
+          "action": ["read", "create", "update", "delete"],
+          "manage": ["create", "update", "delete"]
+        }
+      ]
+    }
+  }
+}

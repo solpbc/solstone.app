@@ -2,6 +2,8 @@
   "client_id": "https://solstone.app/oauth-client-metadata.json",
   "client_name": "solstone",
   "client_uri": "https://solstone.app",
+  "logo_uri": "https://solstone.app/static/app-icon-transparent-512.png",
+  "policy_uri": "https://solstone.app/privacy",
   "application_type": "native",
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
@@ -10,7 +12,7 @@
     "http://[::1]/callback",
     "app.solstone:/callback"
   ],
-  "scope": "atproto transition:generic",
+  "scope": "atproto include:app.solstone.authSocial blob:image/*",
   "token_endpoint_auth_method": "none",
   "dpop_bound_access_tokens": true
 }

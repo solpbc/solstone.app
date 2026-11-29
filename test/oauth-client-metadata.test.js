@@ -25,6 +25,8 @@ test("ATProto OAuth client metadata matches the native public client contract", 
   assert.equal(doc.client_id, "https://solstone.app/oauth-client-metadata.json");
   assert.equal(doc.client_name, "solstone");
   assert.equal(doc.client_uri, "https://solstone.app");
+  assert.equal(doc.logo_uri, "https://solstone.app/static/app-icon-transparent-512.png");
+  assert.equal(doc.policy_uri, "https://solstone.app/privacy");
   assert.equal(doc.application_type, "native");
   assert.deepEqual(doc.grant_types, ["authorization_code", "refresh_token"]);
   assert.deepEqual(doc.response_types, ["code"]);
@@ -33,9 +35,40 @@ test("ATProto OAuth client metadata matches the native public client contract", 
     "http://[::1]/callback",
     "app.solstone:/callback",
   ]);
-  assert.equal(doc.scope, "atproto transition:generic");
+  assert.equal(doc.scope, "atproto include:app.solstone.authSocial blob:image/*");
   assert.equal(doc.token_endpoint_auth_method, "none");
   assert.equal(doc.dpop_bound_access_tokens, true);
+});
+
+test("published app.solstone lexicons stay structurally valid and aligned with OAuth metadata", () => {
+  const auth = JSON.parse(read("lexicons/app/solstone/authSocial.json"));
+  const shared = JSON.parse(read("lexicons/app/solstone/memory/shared.json"));
+  const exp = JSON.parse(read("lexicons/app/solstone/memory/experience.json"));
+  const about = JSON.parse(read("lexicons/app/solstone/memory/about.json"));
+  const defs = JSON.parse(read("lexicons/app/solstone/memory/defs.json"));
+
+  assert.equal(auth.id, "app.solstone.authSocial");
+  assert.equal(auth.defs.main.type, "permission-set");
+  assert.equal(auth.defs.main.permissions[0].resource, "space");
+  assert.equal(auth.defs.main.permissions[0].spaceType, "app.solstone.memory.shared");
+  assert.deepEqual(auth.defs.main.permissions[0].collection, [
+    "app.solstone.memory.experience",
+    "app.solstone.memory.about",
+  ]);
+
+  assert.equal(shared.id, "app.solstone.memory.shared");
+  assert.equal(shared.defs.main.type, "space");
+  assert.equal(shared.defs.main.key, "tid");
+  assert.deepEqual(shared.defs.main.collections, [
+    "app.solstone.memory.experience",
+    "app.solstone.memory.about",
+  ]);
+
+  assert.equal(exp.id, "app.solstone.memory.experience");
+  assert.deepEqual(exp.defs.main.record.required, ["startedAt", "createdAt"]);
+  assert.equal(about.id, "app.solstone.memory.about");
+  assert.equal(about.defs.main.key, "literal:self");
+  assert.equal(defs.id, "app.solstone.memory.defs");
 });
 
 test("MCP OAuth client metadata matches the CIMD public client contract", () => {

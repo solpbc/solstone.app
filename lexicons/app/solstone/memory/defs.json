@@ -1,0 +1,256 @@
+{
+  "lexicon": 1,
+  "id": "app.solstone.memory.defs",
+  "defs": {
+    "moment": {
+      "type": "object",
+      "description": "One chronological narrative moment within a shared experience, with optional summary, media, and opaque links to constituent activities.",
+      "required": ["startedAt"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "Opaque identifier stable within this shared experience (e.g. m1, m2), for anchoring annotations or references."
+        },
+        "startedAt": {
+          "type": "string",
+          "format": "datetime",
+          "description": "When this moment began (RFC 3339, UTC preferred)."
+        },
+        "endedAt": {
+          "type": "string",
+          "format": "datetime",
+          "description": "When this moment ended. Omit for point-in-time moments."
+        },
+        "summary": {
+          "type": "string",
+          "maxGraphemes": 1500,
+          "maxLength": 15000,
+          "description": "Plain-text summary of what happened during this moment."
+        },
+        "facets": {
+          "type": "array",
+          "maxLength": 50,
+          "items": { "type": "ref", "ref": "app.bsky.richtext.facet" }
+        },
+        "media": {
+          "type": "array",
+          "maxLength": 12,
+          "items": {
+            "type": "union",
+            "refs": ["#image", "#video", "#audio", "#external"]
+          }
+        },
+        "locations": {
+          "type": "array",
+          "maxLength": 4,
+          "items": {
+            "type": "union",
+            "refs": [
+              "community.lexicon.location.address",
+              "community.lexicon.location.geo",
+              "community.lexicon.location.hthree",
+              "community.lexicon.location.fsq",
+              "#placeName"
+            ]
+          }
+        },
+        "people": {
+          "type": "array",
+          "maxLength": 50,
+          "items": { "type": "ref", "ref": "#participant" }
+        },
+        "activityIds": {
+          "type": "array",
+          "maxLength": 50,
+          "items": { "type": "string", "maxLength": 64 },
+          "description": "Optional opaque IDs referencing items in the parent experience activities[] array (populated on full-detail shares only; never internal journal paths)."
+        }
+      }
+    },
+    "activityDetail": {
+      "type": "object",
+      "description": "One constituent activity underlying an experience (included only on full-detail shares). Carries no internal journal paths, facets, or raw capture stream IDs.",
+      "required": ["startedAt"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "Opaque identifier stable within this shared experience (e.g. a1, a2), referenced by moment.activityIds."
+        },
+        "title": { "type": "string", "maxGraphemes": 300, "maxLength": 3000 },
+        "summary": { "type": "string", "maxGraphemes": 2000, "maxLength": 20000 },
+        "facets": {
+          "type": "array",
+          "maxLength": 100,
+          "items": { "type": "ref", "ref": "app.bsky.richtext.facet" }
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 64,
+          "knownValues": [
+            "social",
+            "meeting",
+            "work",
+            "outing",
+            "travel",
+            "meal",
+            "exercise",
+            "creative",
+            "media",
+            "other"
+          ],
+          "description": "Optional coarse activity kind."
+        },
+        "startedAt": { "type": "string", "format": "datetime" },
+        "endedAt": { "type": "string", "format": "datetime" },
+        "segments": {
+          "type": "array",
+          "maxLength": 200,
+          "items": { "type": "ref", "ref": "#segment" },
+          "description": "Optional timed segments within this constituent activity."
+        }
+      }
+    },
+    "segment": {
+      "type": "object",
+      "description": "One timed segment within a constituent activity (included only on full-detail shares).",
+      "required": ["startedAt"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "Opaque identifier stable within this shared experience (e.g. s1, s2)."
+        },
+        "startedAt": { "type": "string", "format": "datetime" },
+        "endedAt": { "type": "string", "format": "datetime" },
+        "summary": { "type": "string", "maxGraphemes": 1500, "maxLength": 15000 },
+        "facets": {
+          "type": "array",
+          "maxLength": 50,
+          "items": { "type": "ref", "ref": "app.bsky.richtext.facet" }
+        },
+        "media": {
+          "type": "array",
+          "maxLength": 12,
+          "items": {
+            "type": "union",
+            "refs": ["#image", "#video", "#audio", "#external"]
+          }
+        }
+      }
+    },
+    "participant": {
+      "type": "object",
+      "description": "A person involved in or mentioned by an experience. Works identically for people with or without an Atmosphere account.",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "maxGraphemes": 120, "maxLength": 1200 },
+        "did": { "type": "string", "format": "did" },
+        "role": {
+          "type": "string",
+          "maxLength": 64,
+          "knownValues": ["present", "author", "host", "mentioned"]
+        },
+        "ref": { "type": "string", "format": "at-uri" }
+      }
+    },
+    "placeName": {
+      "type": "object",
+      "description": "A plain human-readable place label when structured address, coordinates, or POI IDs are absent or deliberately withheld.",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "maxGraphemes": 200, "maxLength": 2000 }
+      }
+    },
+    "image": {
+      "type": "object",
+      "description": "An image attached to a moment, segment, or experience (EXIF/GPS stripped before upload).",
+      "required": ["blob"],
+      "properties": {
+        "blob": { "type": "blob", "accept": ["image/*"], "maxSize": 5000000 },
+        "alt": { "type": "string", "maxGraphemes": 2000, "maxLength": 20000 },
+        "caption": { "type": "string", "maxGraphemes": 1000, "maxLength": 10000 },
+        "aspectRatio": { "type": "ref", "ref": "app.bsky.embed.defs#aspectRatio" },
+        "mimeType": { "type": "string", "maxLength": 128 },
+        "capturedAt": { "type": "string", "format": "datetime" }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "description": "An audio clip attached to a moment, segment, or experience.",
+      "required": ["blob"],
+      "properties": {
+        "blob": {
+          "type": "blob",
+          "accept": ["audio/*", "video/mp4", "video/webm"],
+          "maxSize": 50000000
+        },
+        "durationMs": { "type": "integer", "minimum": 0 },
+        "alt": { "type": "string", "maxGraphemes": 2000, "maxLength": 20000 },
+        "transcript": { "type": "string", "maxGraphemes": 2000, "maxLength": 20000 },
+        "mimeType": { "type": "string", "maxLength": 128 },
+        "capturedAt": { "type": "string", "format": "datetime" }
+      }
+    },
+    "video": {
+      "type": "object",
+      "description": "A video clip attached to a moment, segment, or experience.",
+      "required": ["blob"],
+      "properties": {
+        "blob": {
+          "type": "blob",
+          "accept": ["video/mp4", "video/webm"],
+          "maxSize": 50000000
+        },
+        "poster": { "type": "blob", "accept": ["image/*"], "maxSize": 1000000 },
+        "aspectRatio": { "type": "ref", "ref": "app.bsky.embed.defs#aspectRatio" },
+        "durationMs": { "type": "integer", "minimum": 0 },
+        "alt": { "type": "string", "maxGraphemes": 2000, "maxLength": 20000 },
+        "mimeType": { "type": "string", "maxLength": 128 },
+        "capturedAt": { "type": "string", "format": "datetime" }
+      }
+    },
+    "external": {
+      "type": "object",
+      "description": "An external web link attached to a moment, segment, or experience.",
+      "required": ["uri"],
+      "properties": {
+        "uri": { "type": "string", "format": "uri" },
+        "title": { "type": "string", "maxGraphemes": 300, "maxLength": 3000 },
+        "description": { "type": "string", "maxGraphemes": 1000, "maxLength": 10000 },
+        "thumb": { "type": "blob", "accept": ["image/*"], "maxSize": 1000000 }
+      }
+    },
+    "recordRef": {
+      "type": "object",
+      "description": "A reference to a related ATProto record (public or in the same space via at:space/...).",
+      "required": ["uri"],
+      "properties": {
+        "uri": { "type": "string", "format": "at-uri" },
+        "cid": { "type": "string", "format": "cid" },
+        "relation": {
+          "type": "string",
+          "maxLength": 64,
+          "knownValues": [
+            "calendar-event",
+            "gallery",
+            "related-memory",
+            "companion-post",
+            "source"
+          ]
+        }
+      }
+    },
+    "uriRef": {
+      "type": "object",
+      "description": "A reference to a non-ATProto URL related to the experience.",
+      "required": ["uri"],
+      "properties": {
+        "uri": { "type": "string", "format": "uri" },
+        "title": { "type": "string", "maxGraphemes": 300, "maxLength": 3000 },
+        "relation": { "type": "string", "maxLength": 64 }
+      }
+    }
+  }
+}

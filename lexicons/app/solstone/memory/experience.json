@@ -1,0 +1,142 @@
+{
+  "lexicon": 1,
+  "id": "app.solstone.memory.experience",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A lived experience shared into a space: an atomic third-person account of an episode (spanning one or more activities) with progressive depth from overview only, to chronological moments and media, to optional underlying activity and segment detail. Author identity comes from the repository DID.",
+      "key": "tid",
+      "record": {
+        "type": "object",
+        "required": ["startedAt", "createdAt"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxGraphemes": 300,
+            "maxLength": 3000,
+            "description": "Short human-readable heading for the experience, distinct from summary opening sentence."
+          },
+          "summary": {
+            "type": "string",
+            "maxGraphemes": 2000,
+            "maxLength": 20000,
+            "description": "Plain-text overview of the experience."
+          },
+          "facets": {
+            "type": "array",
+            "maxLength": 100,
+            "items": { "type": "ref", "ref": "app.bsky.richtext.facet" },
+            "description": "Optional standoff rich-text annotations over summary."
+          },
+          "startedAt": {
+            "type": "string",
+            "format": "datetime",
+            "description": "When the experience began (RFC 3339, UTC preferred)."
+          },
+          "endedAt": {
+            "type": "string",
+            "format": "datetime",
+            "description": "When the experience ended. Omit for point-in-time memories."
+          },
+          "timezone": {
+            "type": "string",
+            "maxLength": 64,
+            "description": "Optional IANA time zone name (e.g. America/Denver) for rendering local wall-clock time."
+          },
+          "timePrecision": {
+            "type": "string",
+            "maxLength": 32,
+            "knownValues": ["instant", "minute", "hour", "day"],
+            "description": "Precision of startedAt/endedAt when exact timestamps are not known."
+          },
+          "people": {
+            "type": "array",
+            "maxLength": 100,
+            "items": { "type": "ref", "ref": "app.solstone.memory.defs#participant" },
+            "description": "Optional corroborated people who took part in or were part of the experience."
+          },
+          "locations": {
+            "type": "array",
+            "maxLength": 10,
+            "items": {
+              "type": "union",
+              "refs": [
+                "community.lexicon.location.address",
+                "community.lexicon.location.geo",
+                "community.lexicon.location.hthree",
+                "community.lexicon.location.fsq",
+                "app.solstone.memory.defs#placeName"
+              ]
+            },
+            "description": "Optional coarse or structured place(s) where the experience occurred."
+          },
+          "moments": {
+            "type": "array",
+            "maxLength": 100,
+            "items": { "type": "ref", "ref": "app.solstone.memory.defs#moment" },
+            "description": "Optional chronological key moments making up the experience (omitted on overview-only shares; populated on moments and full shares). Many-to-many with activities via moment.activityIds."
+          },
+          "media": {
+            "type": "array",
+            "maxLength": 24,
+            "items": {
+              "type": "union",
+              "refs": [
+                "app.solstone.memory.defs#image",
+                "app.solstone.memory.defs#video",
+                "app.solstone.memory.defs#audio",
+                "app.solstone.memory.defs#external"
+              ]
+            },
+            "description": "Optional top-level media attached to the experience as a whole when not anchored to a specific moment."
+          },
+          "activities": {
+            "type": "array",
+            "maxLength": 100,
+            "items": { "type": "ref", "ref": "app.solstone.memory.defs#activityDetail" },
+            "description": "Optional underlying constituent activities and timed segments (omitted on overview and moments shares; populated only on full-detail shares)."
+          },
+          "references": {
+            "type": "array",
+            "maxLength": 50,
+            "items": {
+              "type": "union",
+              "refs": [
+                "app.solstone.memory.defs#recordRef",
+                "app.solstone.memory.defs#uriRef"
+              ]
+            },
+            "description": "Optional links to related ATProto records (public or at:space/... records such as a calendar event, gallery, or companion post) or external URLs."
+          },
+          "authorship": {
+            "type": "string",
+            "maxLength": 64,
+            "knownValues": ["owner-written", "owner-edited", "journal-generated"],
+            "description": "How the prose in this record was authored."
+          },
+          "langs": {
+            "type": "array",
+            "maxLength": 5,
+            "items": { "type": "string", "format": "language" },
+            "description": "BCP 47 language tags of the text in this experience."
+          },
+          "labels": {
+            "type": "union",
+            "refs": ["com.atproto.label.defs#selfLabels"],
+            "description": "Optional self-applied content labels."
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime",
+            "description": "Client-declared timestamp when this experience was first shared."
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "datetime",
+            "description": "Client-declared timestamp when this shared copy was last updated."
+          }
+        }
+      }
+    }
+  }
+}
