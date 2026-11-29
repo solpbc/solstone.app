@@ -58,11 +58,36 @@ test("MCP OAuth client metadata matches the CIMD public client contract", () => 
   assert.equal("jwks" in doc, false);
 });
 
-test("both OAuth client metadata documents declare JSON, CORS and cache headers and bypass the Worker", () => {
+test("Mail OAuth client metadata matches the mailmaint public CIMD contract", () => {
+  const raw = read("public/oauth/mail-client-metadata.json");
+  assert.ok(Buffer.byteLength(raw, "utf8") <= 5 * 1024);
+  const doc = JSON.parse(raw);
+
+  assert.equal(doc.client_id, "https://solstone.app/oauth/mail-client-metadata.json");
+  assert.equal(doc.client_name, "solstone");
+  assert.equal(doc.client_uri, "https://solstone.app");
+  assert.deepEqual(doc.redirect_uris, [
+    "http://127.0.0.1/callback",
+    "http://[::1]/callback",
+    "app.solstone:/callback",
+  ]);
+  assert.deepEqual(doc.grant_types, ["authorization_code", "refresh_token"]);
+  assert.deepEqual(doc.response_types, ["code"]);
+  assert.equal(doc.scope, "urn:ietf:params:oauth:scope:mail offline_access");
+  assert.equal(doc.token_endpoint_auth_method, "none");
+  assert.equal("client_secret" in doc, false);
+  assert.equal("jwks" in doc, false);
+});
+
+test("all OAuth client metadata documents declare JSON, CORS and cache headers and bypass the Worker", () => {
   const headers = read("public/_headers");
   const toml = read("wrangler.toml");
 
-  for (const route of ["/oauth-client-metadata.json", "/oauth/mcp-client-metadata.json"]) {
+  for (const route of [
+    "/oauth-client-metadata.json",
+    "/oauth/mcp-client-metadata.json",
+    "/oauth/mail-client-metadata.json",
+  ]) {
     const block = headersBlock(headers, route);
     assert.ok(block, `public/_headers defines ${route}`);
     assert.equal(headerValue(block, "content-type"), "application/json; charset=utf-8", route);

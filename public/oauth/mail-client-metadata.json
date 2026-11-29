@@ -1,0 +1,14 @@
+{
+  "client_id": "https://solstone.app/oauth/mail-client-metadata.json",
+  "client_name": "solstone",
+  "client_uri": "https://solstone.app",
+  "redirect_uris": [
+    "http://127.0.0.1/callback",
+    "http://[::1]/callback",
+    "app.solstone:/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "urn:ietf:params:oauth:scope:mail offline_access",
+  "token_endpoint_auth_method": "none"
+}
