@@ -11,7 +11,13 @@ test('accepts only a space reference with a supported authority', () => {
     for (const fragment of ['', space, '#at://alice.test/a/b', '#' + space + '/writer/record/key',
         '#at:space/alice.test/app.example.shared/key', '#at:space/did:plc:alice/type/key',
         '#at:space/did:plc:alice/app.example.shared/', '#' + space + '?next=elsewhere',
-        '#' + space + '\n', '#at:space/did:plc:/app.example.shared/key']) {
+        '#' + space + '\n', '#at:space/did:plc:/app.example.shared/key',
+        '#at:space/did:plc:alice/./key', '#at:space/did:plc:alice/../key',
+        '#at:space/did:plc:alice/a..b/key', '#at:space/did:plc:alice/.a/key',
+        '#at:space/did:plc:alice/a./key', '#at:space/did:plc:alice/a:b.c/key',
+        '#at:space/did:plc:alice/app.example.shared/.', '#at:space/did:plc:alice/app.example.shared/..',
+        '#at:space/did:plc:alice/' + 'a.'.repeat(160) + 'b/key',
+        '#at:space/did:plc:alice/app.example.shared/' + 'k'.repeat(513)]) {
         assert.equal(spaceFromHash(fragment), null, fragment);
     }
 });
