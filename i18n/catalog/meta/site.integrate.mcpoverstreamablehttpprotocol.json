@@ -1,0 +1,63 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1532,
+  "source_revision": "fb9e870788ff101a092a0c446516c6c7a45ee8026447177063bafce6c23dc618",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "accepted-input",
+      "value": "2025-11-25"
+    },
+    {
+      "name": "slot-2",
+      "kind": "accepted-input",
+      "value": "2025-06-18"
+    },
+    {
+      "name": "slot-3",
+      "kind": "accepted-input",
+      "value": "2025-03-26"
+    },
+    {
+      "name": "slot-4",
+      "kind": "mark-word",
+      "value": "JSON"
+    },
+    {
+      "name": "slot-5",
+      "kind": "mark-word",
+      "value": "JSON"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>initialize</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>Mcp-Session-Id</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "accepted-input",
+      "value": "2025-11-25"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>MCP-Protocol-Version</code>"
+    }
+  ]
+}

@@ -2596,7 +2596,6 @@ site.integrate.loopbacklocalhostor127001 = Loopback ({ $slot-1 } oder { $slot-2 
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }einen Kopplungscode erstellen{ $slot-2 } für diesen Weg. er hat 8 Zeichen, gilt einmal und läuft nach 10 Minuten ab. solange kein Code offen ist, beantwortet das Journal keine Anmeldung von irgendwem.
 
-site.integrate.mcp20250326overstreamablehttp = MCP 2025-03-26 über Streamable HTTP. POST { $slot-1 }-RPC und { $slot-2 } zurückbekommen. { $slot-3 } gibt eine { $slot-4 } zurück, und DELETE beendet die Sitzung.
 
 site.integrate.n5persigninattempt20from = 5 pro Anmeldeversuch. 20 aus einer Quelle sperren den Code, bis du einen neuen erstellst.
 

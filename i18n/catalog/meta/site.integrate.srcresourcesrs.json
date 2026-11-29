@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 64,
+  "source_revision": "e0a96f8e147602495789146671649703160f2a0502856d60afcd6c870ac7fbd2",
+  "risk": "routine",
+  "auto_merge": true
+}

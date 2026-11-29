@@ -1,0 +1,88 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 3328,
+  "source_revision": "7a14bf110711563951a7b874c5757cefcae3b5bcd32f9378751fb37d5b70b819",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>resource_uri</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>picture</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>photo</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>audio</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "accepted-input",
+      "value": "2025-06-18"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>resource_link</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "accepted-input",
+      "value": "2025-03-26"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>audio_encoding: \"base64\"</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>resources/templates/list</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>solstone://media/</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>resources/read</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>blob</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>read_resource</code>"
+    },
+    {
+      "name": "slot-14",
+      "kind": "command",
+      "value": "<code>resources/list</code>"
+    }
+  ]
+}

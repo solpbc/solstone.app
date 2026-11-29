@@ -7757,6 +7757,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.agentsthatsupportmcpresourcescanalso": {
+    resourceKey: "m736974652e696e746567726174652e6167656e747374686174737570706f72746d63707265736f757263657363616e616c736f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.ahiddenactivityandwhatyourjournal": {
     resourceKey: "m736974652e696e746567726174652e6168696464656e6163746976697479616e6477686174796f75726a6f75726e616c",
     formatIntent: "text",
@@ -7919,8 +7925,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.integrate.mcp20250326overstreamablehttp": {
-    resourceKey: "m736974652e696e746567726174652e6d637032303235303332366f76657273747265616d61626c6568747470",
+  "site.integrate.mcpoverstreamablehttpprotocol": {
+    resourceKey: "m736974652e696e746567726174652e6d63706f76657273747265616d61626c656874747070726f746f636f6c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.mcpresourcesthepictureandaudioaddresses": {
+    resourceKey: "m736974652e696e746567726174652e6d63707265736f757263657374686570696374757265616e64617564696f616464726573736573",
     formatIntent: "text",
     arguments: [
     ],
@@ -8009,6 +8021,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.searchlisttranscriptsandgettranscripttakespeaker": {
+    resourceKey: "m736974652e696e746567726174652e7365617263686c6973747472616e73637269707473616e646765747472616e73637269707474616b65737065616b6572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.signin": {
     resourceKey: "m736974652e696e746567726174652e7369676e696e",
     formatIntent: "text",
@@ -8023,6 +8041,12 @@ const MESSAGES = {
   },
   "site.integrate.sometoolresultsincludealinkto": {
     resourceKey: "m736974652e696e746567726174652e736f6d65746f6f6c726573756c7473696e636c756465616c696e6b746f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.srcresourcesrs": {
+    resourceKey: "m736974652e696e746567726174652e7372637265736f75726365737273",
     formatIntent: "text",
     arguments: [
     ],

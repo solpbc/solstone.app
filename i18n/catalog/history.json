@@ -44314,6 +44314,89 @@
       "selector": null
     },
     {
+      "id": "site.integrate.agentsthatsupportmcpresourcescanalso",
+      "resource": "m736974652e696e746567726174652e6167656e747374686174737570706f72746d63707265736f757263657363616e616c736f",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>resource_uri</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>picture</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>photo</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>audio</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "accepted-input",
+          "value": "2025-06-18"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>resource_link</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "accepted-input",
+          "value": "2025-03-26"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>audio_encoding: \"base64\"</code>"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>resources/templates/list</code>"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "<code>solstone://media/</code>"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "<code>resources/read</code>"
+        },
+        {
+          "name": "slot-12",
+          "kind": "command",
+          "value": "<code>blob</code>"
+        },
+        {
+          "name": "slot-13",
+          "kind": "command",
+          "value": "<code>read_resource</code>"
+        },
+        {
+          "name": "slot-14",
+          "kind": "command",
+          "value": "<code>resources/list</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.ahiddenactivityandwhatyourjournal",
       "resource": "m736974652e696e746567726174652e6168696464656e6163746976697479616e6477686174796f75726a6f75726e616c",
       "namespace": "site.integrate",
@@ -46072,8 +46155,8 @@
       "resource": "m736974652e696e746567726174652e6d637032303235303332366f76657273747265616d61626c6568747470",
       "namespace": "site.integrate",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.integrate.mcpoverstreamablehttpprotocol",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -46098,6 +46181,76 @@
           "value": "<code>Mcp-Session-Id</code>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.mcpoverstreamablehttpprotocol",
+      "resource": "m736974652e696e746567726174652e6d63706f76657273747265616d61626c656874747070726f746f636f6c",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "accepted-input",
+          "value": "2025-11-25"
+        },
+        {
+          "name": "slot-2",
+          "kind": "accepted-input",
+          "value": "2025-06-18"
+        },
+        {
+          "name": "slot-3",
+          "kind": "accepted-input",
+          "value": "2025-03-26"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "JSON"
+        },
+        {
+          "name": "slot-5",
+          "kind": "mark-word",
+          "value": "JSON"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>initialize</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>Mcp-Session-Id</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "accepted-input",
+          "value": "2025-11-25"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>MCP-Protocol-Version</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.mcpresourcesthepictureandaudioaddresses",
+      "resource": "m736974652e696e746567726174652e6d63707265736f757263657374686570696374757265616e64617564696f616464726573736573",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -46671,6 +46824,119 @@
       "selector": null
     },
     {
+      "id": "site.integrate.searchlisttranscriptsandgettranscripttakespeaker",
+      "resource": "m736974652e696e746567726174652e7365617263686c6973747472616e73637269707473616e646765747472616e73637269707474616b65737065616b6572",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>search</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>list_transcripts</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>get_transcript</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>speaker</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>\"owner\"</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>\"Speaker 1\"</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>person</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>place</code>"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>activity</code>"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "<code>get_transcript</code>"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "<code>day</code>"
+        },
+        {
+          "name": "slot-12",
+          "kind": "command",
+          "value": "<code>day_from</code>"
+        },
+        {
+          "name": "slot-13",
+          "kind": "command",
+          "value": "<code>day_to</code>"
+        },
+        {
+          "name": "slot-14",
+          "kind": "command",
+          "value": "<code>facet</code>"
+        },
+        {
+          "name": "slot-15",
+          "kind": "command",
+          "value": "<code>source</code>"
+        },
+        {
+          "name": "slot-16",
+          "kind": "command",
+          "value": "<code>speaker</code>"
+        },
+        {
+          "name": "slot-17",
+          "kind": "command",
+          "value": "<code>next_cursor</code>"
+        },
+        {
+          "name": "slot-18",
+          "kind": "command",
+          "value": "<code>context_lines</code>"
+        },
+        {
+          "name": "slot-19",
+          "kind": "command",
+          "value": "<code>dedup</code>"
+        },
+        {
+          "name": "slot-20",
+          "kind": "command",
+          "value": "<code>\"none\"</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.searchlisttranscriptsandlistactivitiesshare",
       "resource": "m736974652e696e746567726174652e7365617263686c6973747472616e73637269707473616e646c697374616374697669746965737368617265",
       "namespace": "site.integrate",
@@ -46828,6 +47094,18 @@
           "value": "<code>reference</code>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.srcresourcesrs",
+      "resource": "m736974652e696e746567726174652e7372637265736f75726365737273",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {

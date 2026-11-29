@@ -2592,7 +2592,6 @@ site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, 
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }crear un código de vinculación{ $slot-2 } para esa ruta. tiene 8 caracteres, sirve una vez y vence a los 10 minutos. hasta que haya un código abierto, el diario no va a responder un inicio de sesión de nadie.
 
-site.integrate.mcp20250326overstreamablehttp = MCP 2025-03-26 sobre Streamable HTTP. POST { $slot-1 }-RPC y recibes { $slot-2 } de vuelta. { $slot-3 } devuelve un { $slot-4 }, y DELETE termina la sesión.
 
 site.integrate.n5persigninattempt20from = 5 por intento de inicio de sesión. 20 desde un mismo origen bloquean el código hasta que crees uno nuevo.
 

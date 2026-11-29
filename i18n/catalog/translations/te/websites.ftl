@@ -2596,7 +2596,6 @@ site.integrate.loopbacklocalhostor127001 = లూప్‌బ్యాక్ ({ 
 
 site.integrate.makeapairingcodeforthatroute = ఆ రూట్ కోసం { $slot-1 }పెయిరింగ్ కోడ్ చేయండి{ $slot-2 }. అది 8 అక్షరాలు, ఒకసారి పని చేస్తుంది, 10 నిమిషాల తర్వాత గడువు అవుతుంది. కోడ్ తెరిచి ఉండే వరకు, జర్నల్ ఎవరి సైన్ ఇన్‌కూ సమాధానం ఇవ్వదు.
 
-site.integrate.mcp20250326overstreamablehttp = MCP 2025-03-26, Streamable HTTP పై. POST { $slot-1 }-RPC, మరియు { $slot-2 } తిరిగి వస్తుంది. { $slot-3 } ఒక { $slot-4 } ఇస్తుంది, మరియు DELETE సెషన్‌ను ముగిస్తుంది.
 
 site.integrate.n5persigninattempt20from = సైన్ ఇన్ ప్రయత్నానికి 5. ఒక మూలం నుండి 20 అయితే, మీరు కొత్తది చేసే వరకు కోడ్ లాక్ అవుతుంది.
 

@@ -128,7 +128,7 @@
                         <dl class="kv">
                             <dt>[[i18n:site.pageintegrate.whatitis]]</dt><dd>[[i18n:site.pageintegrate.amodelcontextprotocolserverinsideyour]]</dd>
                             <dt>[[i18n:site.pageintegrate.address]]</dt><dd>[[i18n:site.pageintegrate.mcponwhicheverrouteyouturnon]]</dd>
-                            <dt>[[i18n:site.pageintegrate.protocol]]</dt><dd>[[i18n:site.integrate.mcp20250326overstreamablehttp]]</dd>
+                            <dt>[[i18n:site.pageintegrate.protocol]]</dt><dd>[[i18n:site.integrate.mcpoverstreamablehttpprotocol]]</dd>
                             <dt>[[i18n:site.integrate.signin]]</dt><dd>[[i18n:site.pageintegrate.oauth21hostedbythejournal]]</dd>
                             <dt>[[i18n:site.pageintegrate.offers]]</dt><dd>[[i18n:site.integrate.journalreadstheagentsownnotes]]</dd>
                             <dt>[[i18n:site.pageintegrate.writes]]</dt><dd>[[i18n:site.integrate.onlytheagentsownnotesand]]</dd>
@@ -212,25 +212,26 @@
                         <p class="small soft">[[i18n:site.pageintegrate.youragentdiscoverstheavailabletoolsthrough]]</p>
                         <table class="tbl">
                             <tr><th>[[i18n:site.pageintegrate.tool]]</th><th>[[i18n:site.pagedownload.whatitdoes]]</th><th>[[i18n:site.pageintegrate.needs]]</th><th>[[i18n:site.pageintegrate.inputs]]</th></tr>
-                            <tr><td><code>search</code></td><td>[[i18n:site.pageintegrate.searchwhatthisconnectionmayseescreen]]</td><td>[[i18n:site.integrate.transcriptsscreentextorbody]]</td><td><code>query</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>category</code>, <code>kind</code>, <code>person</code>, <code>place</code>, <code>activity</code>, <code>facet</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>search</code></td><td>[[i18n:site.pageintegrate.searchwhatthisconnectionmayseescreen]]</td><td>[[i18n:site.integrate.transcriptsscreentextorbody]]</td><td><code>query</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>category</code>, <code>kind</code>, <code>person</code>, <code>place</code>, <code>activity</code>, <code>facet</code>, <code>speaker</code>, <code>dedup</code>, <code>cursor</code></td></tr>
                             <tr><td><code>fetch</code></td><td>[[i18n:site.pageintegrate.readthedocumentoractivityrecordbehind]]</td><td>[[i18n:site.integrate.transcriptsfacetsscreentextorbodyeach]]</td><td><code>reference</code> / <code>references</code>, <code>size</code></td></tr>
-                            <tr><td><code>list_transcripts</code></td><td>[[i18n:site.integrate.listtranscriptsegmentswiththeirtimessources]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td>[[i18n:site.integrate.daydayfromdaytotimefromtimeto]], <code>summary</code></td></tr>
-                            <tr><td><code>get_transcript</code></td><td>[[i18n:site.integrate.readwhatwassaidinonesegment]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td><code>reference</code> / <code>references</code>, <code>cursor</code>, <code>offset_ms</code>, <code>display</code>, <code>audio</code>, <code>audio_start_ms</code>, <code>audio_duration_ms</code>, <code>audio_track</code>, <code>audio_encoding</code></td></tr>
+                            <tr><td><code>list_transcripts</code></td><td>[[i18n:site.integrate.listtranscriptsegmentswiththeirtimessources]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td>[[i18n:site.integrate.daydayfromdaytotimefromtimeto]], <code>summary</code>, <code>speaker</code></td></tr>
+                            <tr><td><code>get_transcript</code></td><td>[[i18n:site.integrate.readwhatwassaidinonesegment]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td><code>reference</code> / <code>references</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>source</code>, <code>speaker</code>, <code>context_lines</code>, <code>cursor</code>, <code>offset_ms</code>, <code>display</code>, <code>audio</code>, <code>audio_start_ms</code>, <code>audio_duration_ms</code>, <code>audio_track</code>, <code>audio_encoding</code></td></tr>
                             <tr><td><code>list_activities</code></td><td>[[i18n:site.integrate.listactivitiesbydayorinclusivedate]]</td><td>[[i18n:site.pageintegrate.facets]]</td><td><code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>entity</code>, <code>person</code>, <code>roles</code>, <code>activity</code>, <code>group_by</code>, <code>compact</code>, <code>cursor</code></td></tr>
                             <tr><td><code>get_activity_sources</code></td><td>[[i18n:site.pageintegrate.readthesourcepassagesanactivityspans]]</td><td>[[i18n:site.integrate.facetswithtranscriptsorbody]]</td><td><code>reference</code> / <code>references</code>, <code>cursor</code></td></tr>
                             <tr><td><code>list_entities</code></td><td>[[i18n:site.integrate.listthepeopleprojectsandotherentities]]</td><td>[[i18n:site.pageintegrate.entities]]</td><td><code>facet</code>, <code>cursor</code></td></tr>
                             <tr><td><code>get_entity</code></td><td>[[i18n:site.integrate.readwhatthejournalhasnotedabout]]</td><td>[[i18n:site.pageintegrate.entities]]</td><td><code>reference</code> / <code>references</code></td></tr>
                             <tr><td><code>list_facets</code></td><td>[[i18n:site.pageintegrate.listthefacetsthisconnectionmaysee]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td><code>cursor</code></td></tr>
                             <tr><td><code>get_week</code></td><td>[[i18n:site.integrate.readaweekdrawnfrom]]</td><td>[[i18n:site.pageintegrate.yourwholejournalwithtranscriptsandfacets]]</td><td>[[i18n:site.integrate.weekanydayinityyyymmddor]] / <code>day_from</code> / <code>day_to</code>, <code>cursor</code>, <code>include</code></td></tr>
-                            <tr><td><code>save_memory</code></td><td>[[i18n:site.integrate.saveanoteoftheagents]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.contentoperationidbothrequired]]</td></tr>
+                            <tr><td><code>save_memory</code></td><td>[[i18n:site.integrate.saveanoteoftheagents]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.contentoperationidbothrequired]], <code>key</code></td></tr>
                             <tr><td><code>suggest_correction</code></td><td>[[i18n:site.integrate.suggestacorrectiontoarecordingwhat]]</td><td>[[i18n:site.integrate.thetargetmustbesomethingthisconnection]]</td><td>[[i18n:site.integrate.kindtargetvaluebasisreasonoperationid]]</td></tr>
-                            <tr><td><code>recall_memory</code></td><td>[[i18n:site.pageintegrate.readbackthisconnectionsownnotes]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.querydaydayfromdaytocontinuation]]</td></tr>
+                            <tr><td><code>recall_memory</code></td><td>[[i18n:site.pageintegrate.readbackthisconnectionsownnotes]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.querydaydayfromdaytocontinuation]], <code>key</code>, <code>include_superseded</code></td></tr>
                         </table>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.whensearchoralistreturnsnext]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.fetchgettranscriptandgetactivitysourcesalso]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.getweekwithdayfromanddaytoreadsa]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.experiencesareyourjournalsthirdpersonaccounts]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.searchandlisttranscriptssharethefindfilters]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.searchlisttranscriptsandgettranscripttakespeaker]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.listactivitiesfiltersitsownrows]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.tocountamonthorayearinonecall]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.forexampletheparamsofafew]]</p>
@@ -274,7 +275,19 @@
 {"name":"get_transcript","arguments":{"reference":"&lt;segment reference&gt;","offset_ms":90000,"display":"&lt;display&gt;"}}
 
 # 30 seconds of a segment's audio, starting one minute in
-{"name":"get_transcript","arguments":{"reference":"&lt;segment reference&gt;","audio":true,"audio_start_ms":60000}}</pre>
+{"name":"get_transcript","arguments":{"reference":"&lt;segment reference&gt;","audio":true,"audio_start_ms":60000}}
+
+# everything you said in one week, with a line either side
+{"name":"get_transcript","arguments":{"day_from":"2026-11-16","day_to":"2026-11-22","speaker":"owner","context_lines":1}}
+
+# every line one person said about the lease, not only the closest in each recording
+{"name":"search","arguments":{"query":"lease","speaker":"&lt;entity reference&gt;","dedup":"none"}}
+
+# update a note you asked your agent to keep: a newer save with the same key replaces it in recall
+{"name":"save_memory","arguments":{"key":"preferences","operation_id":"preferences-2026-11-29","content":"&lt;the note in full&gt;"}}
+
+# read that note back
+{"name":"recall_memory","arguments":{"key":"preferences"}}</pre>
                         <p class="small">[[i18n:site.pageintegrate.journaltextinwhatthetoolsreturn]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.sometoolresultsincludealinkto]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.topointtoamomentina]]</p>
@@ -291,6 +304,7 @@
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.screenshotsneedscreentextandits]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.audioclipsneedtranscriptsandits]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.aprofilepicthephotoyourjournalshows]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.agentsthatsupportmcpresourcescanalso]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.whenasourcepassagesaysuntimedthe]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.searchfindscalendareventsandanythingelse]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.theagentstooldescriptionsandinput]]</p>
@@ -310,20 +324,30 @@ solstone journal mcp permission set --token my-script --category transcripts --f
 <pre># start a session, and keep the Mcp-Session-Id header it returns
 curl -si http://127.0.0.1:7659/mcp \
   -H "Authorization: Bearer $JOURNAL_KEY" -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"my-script","version":"1"}}}'
+  -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"my-script","version":"1"}}}'
 
 # see what this key may use
 curl -s http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" \
-  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" \
+  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" -H "MCP-Protocol-Version: 2025-11-25" \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
 
 # call a tool
 curl -s http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" \
-  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" \
+  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" -H "MCP-Protocol-Version: 2025-11-25" \
   -d '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"search","arguments":{"query":"lease renewal"}}}'
 
+# see which picture and audio addresses this key may read
+curl -s http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" \
+  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" -H "MCP-Protocol-Version: 2025-11-25" \
+  -d '{"jsonrpc":"2.0","id":4,"method":"resources/templates/list"}'
+
+# read one, from a resource_uri a tool returned
+curl -s http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" \
+  -H "Content-Type: application/json" -H "Mcp-Session-Id: $SESSION" -H "MCP-Protocol-Version: 2025-11-25" \
+  -d '{"jsonrpc":"2.0","id":5,"method":"resources/read","params":{"uri":"&lt;resource_uri&gt;"}}'
+
 # end the session
-curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" -H "Mcp-Session-Id: $SESSION"</pre>
+curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_KEY" -H "Mcp-Session-Id: $SESSION" -H "MCP-Protocol-Version: 2025-11-25"</pre>
 
                         <h3>[[i18n:site.pageintegrate.anapporagentotherpeopleinstall]]</h3>
                         <p class="small">[[i18n:site.integrate.yourclientsignsinthewaythe]]</p>
@@ -359,6 +383,7 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             <tr><th>[[i18n:site.pageintegrate.what]]</th><th>[[i18n:site.pageintegrate.where]]</th></tr>
                             <tr><td>[[i18n:site.pageintegrate.themcpserver]]</td><td><a href="https://github.com/solpbc/solstone-journal/tree/main/core/crates/solstone-core-mcp-endpoint">[[i18n:site.pageintegrate.corecratessolstonecoremcpendpoint]]</a></td></tr>
                             <tr><td>[[i18n:site.pageintegrate.thetoolstheirschemasandhowa]]</td><td>[[i18n:site.pageintegrate.srcregistryrstoolcodeinsrc]]</td></tr>
+                            <tr><td>[[i18n:site.integrate.mcpresourcesthepictureandaudioaddresses]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/resources.rs">[[i18n:site.integrate.srcresourcesrs]]</a></td></tr>
                             <tr><td>[[i18n:site.pageintegrate.grantswholejournalfacetskinds]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/permissions.rs">[[i18n:site.pageintegrate.srcpermissionsrs]]</a></td></tr>
                             <tr><td>[[i18n:site.integrate.signinpairingoauthredirects]]</td><td>[[i18n:site.pageintegrate.srcoauththewrittenreferencedocsmcp]]</td></tr>
                             <tr><td>[[i18n:site.pageintegrate.routeskeysandthesolstonejournalmcp]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/docs/SOLCLI.md#journal-mcp-endpoint">[[i18n:site.pageintegrate.docssolclimd]]</a></td></tr>
