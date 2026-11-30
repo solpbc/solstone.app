@@ -153,11 +153,13 @@ async function advanceDeletionBackupPurge(env, deletion, nowMs) {
   if (nowMs <= safeAfter) return 'waiting';
 
   let instanceIds;
+  let generations;
   try {
     const snapshot = deletion.snapshot_encrypted
       ? JSON.parse(await decryptEmail(deletion.snapshot_encrypted, env))
       : null;
     if (!snapshot) return 'retryable';
+    generations = snapshot.backup?.repository_generations ?? {};
     instanceIds = [...new Set(Array.isArray(snapshot.backup?.spb_instance_ids)
       ? snapshot.backup.spb_instance_ids.filter((id) => typeof id === 'string')
       : [])];
@@ -167,7 +169,7 @@ async function advanceDeletionBackupPurge(env, deletion, nowMs) {
 
   try {
     for (const instanceId of instanceIds) {
-      const prefix = prefixFor(deletion.account_id, instanceId);
+      const prefix = prefixFor(deletion.account_id, instanceId, Object.hasOwn(generations, instanceId) ? generations[instanceId] : null);
       const credential = await mintScopedCredential(env, {
         prefix,
         scope: 'maintenance',

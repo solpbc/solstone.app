@@ -24,6 +24,7 @@ export const SPB_MINT_TTL_OPERATED = 72 * 60 * 60;
 export const SPB_MINT_TTL_MAINTENANCE = 24 * 60 * 60;
 
 export const SCOPES = {
+  restore: { actions: ['HeadObject', 'GetObject', 'GetBucketLocation', 'ListObjectsV1', 'ListObjectsV2'], ttl: SPB_MINT_TTL_OPERATED },
   backup: { actions: BACKUP_ACTIONS, ttl: SPB_MINT_TTL_BACKUP },
   operated: { actions: MAINTENANCE_ACTIONS, ttl: SPB_MINT_TTL_OPERATED },
   maintenance: { actions: MAINTENANCE_ACTIONS, ttl: SPB_MINT_TTL_MAINTENANCE },

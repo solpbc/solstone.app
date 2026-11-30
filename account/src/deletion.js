@@ -217,7 +217,12 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
   ))].sort();
   const snapshot = JSON.stringify({
     relay: { instance_ids: relayInstanceIds },
-    backup: { spb_instance_ids: spb.map((row) => row.instance_id).sort() },
+    backup: { spb_instance_ids: spb.map((row) => row.instance_id).sort(),
+      ...(spb.some(row => row.repository_generation) ? {
+        repository_generations: Object.fromEntries(spb.filter(row => row.repository_generation)
+          .map(row => [row.instance_id, row.repository_generation])),
+      } : {}),
+    },
     scout_application: { present: Boolean(scout) },
     stripe_customer_id: stripe?.stripe_customer_id || null,
     support: { portal_principal: accountId, verified_emails: verifiedEmails },
@@ -520,14 +525,16 @@ function normalizePurpose(value) {
   return value === 'delete' || value === 'cancel' ? value : null;
 }
 
-async function checkProofRateLimit(env, { accountId, ip, method, purpose, nowMs }) {
-  const family = purpose === 'export'
-    ? 'export_proof'
-    : purpose === 'credential-change'
-      ? 'credential_change_proof'
-      : 'delete_proof';
-  const accountKey = await hashKey(rateBucketFamily(`${family}_${method}_account`).scope, accountId, env);
-  const ipKey = await hashKey(rateBucketFamily(`${family}_${method}_ip`).scope, ip || 'unknown', env);
+export async function checkProofRateLimit(env, { accountId, ip, method, purpose, nowMs }) {
+  const families = {
+    export: 'export_proof',
+    'credential-change': 'credential_change_proof',
+    delete: 'delete_proof',
+    cancel: 'delete_proof',
+  };
+  const bucket = purpose === 'backup-erasure' ? 'backup_erasure_proof' : `${families[purpose]}_${method}`;
+  const accountKey = await hashKey(rateBucketFamily(`${bucket}_account`).scope, accountId, env);
+  const ipKey = await hashKey(rateBucketFamily(`${bucket}_ip`).scope, ip || 'unknown', env);
   const [accountCount, ipCount] = await Promise.all([
     getRateBucketCount(env.DB, accountKey, HOUR_MS, nowMs),
     getRateBucketCount(env.DB, ipKey, HOUR_MS, nowMs),

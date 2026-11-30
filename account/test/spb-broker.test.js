@@ -1,6 +1,8 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { createRestoreGrant, restoreChallenge } from '../src/spb-restore-grant.js';
+import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 import { hashWithPepper } from '../src/crypto.js';
 import { rotateSpbBindingToken } from '../src/db.js';
 import {
@@ -100,6 +102,55 @@ describe('spb credential broker', () => {
       ttl: 259200,
       outcome: 'minted',
     })]);
+  });
+
+  it('keeps the current writer while browsing and delivers the same replacement after a signed transfer retry', async () => {
+    const { testEnv, account } = await seedBrokerReady();
+    const journal = await generateReachKeyPair();
+    const previousHash = await hashWithPepper('existing-writer', testEnv);
+    const createdAt = Date.now();
+    await seedSpbBinding({ accountId: account.accountId, instanceId: journal.instanceId, tokenHash: previousHash, createdAt });
+    const grant = await createRestoreGrant(testEnv, { accountId: account.accountId, instanceId: journal.instanceId, previousHash, createdAt, nowMs: createdAt });
+    const call = (body, token) => worker.fetch(credentialsRequest(body, token), testEnv);
+    const read = await call({ scope: 'restore' }, grant);
+    expect(read.status).toBe(200);
+    const { claims } = decodeSessionToken((await read.json()).session_token);
+    expect(claims.paths.prefixPaths).toEqual([`users/${account.accountId}/${journal.instanceId}/`]);
+    expect(claims.actions).toEqual(['HeadObject', 'GetObject', 'GetBucketLocation', 'ListObjectsV1', 'ListObjectsV2']);
+    expect((await call({ scope: 'operated' }, 'existing-writer')).status).toBe(200);
+    const assertion = await mintHomeReachAssertion({
+      instanceId: journal.instanceId, privateKey: journal.privateKey,
+      claims: { scope: 'services.enable', service: 'spb', nonce: await restoreChallenge(grant) },
+    });
+    const promotion = { scope: 'restore-confirm', assertion, ca_pubkey: journal.publicKeyPem };
+    const first = await call(promotion, grant);
+    expect(first.status).toBe(200);
+    const writer = await first.json();
+    expect((await call({ scope: 'restore' }, grant)).status).toBe(200);
+    const retry = await call(promotion, grant);
+    expect(retry.status).toBe(200);
+    expect(await retry.json()).toEqual(writer);
+    expect((await call({ scope: 'operated' }, writer.broker_token)).status).toBe(200);
+    expect((await call({ scope: 'operated' }, BROKER_TOKEN)).status).toBe(200);
+    expect(await rowCount('spb_retired_tokens')).toBe(1);
+  });
+
+  it('registers a public verifier with the current journal signer and writer', async () => {
+    const {testEnv,account}=await seedBrokerReady();
+    const journal=await generateReachKeyPair();
+    const writer='test-journal-writer';
+    await seedSpbBinding({accountId:account.accountId,instanceId:journal.instanceId,tokenHash:await hashWithPepper(writer,testEnv)});
+    const call=body=>worker.fetch(credentialsRequest(body,writer),testEnv);
+    expect(await (await call({scope:'verifier-state'})).json()).toEqual({revision:null,verifier:null,key_object:null});
+    const verifier='tmny16pJpgB6OZG3sg_ahGRmPm72RokbOI22Ro-_3J4';
+    const keyObject='a'.repeat(64);
+    const nonce='spb-verifier-v1/'+await sha256Hex(JSON.stringify([account.accountId,journal.instanceId,await sha256Hex(writer),null,verifier,keyObject]));
+    const assertion=await mintHomeReachAssertion({instanceId:journal.instanceId,privateKey:journal.privateKey,
+      claims:{scope:'services.enable',service:'spb',nonce}});
+    const response=await call({scope:'verifier-set',verifier,revision:null,key_object:keyObject,assertion,ca_pubkey:journal.publicKeyPem});
+    expect(response.status).toBe(200);
+    const {revision}=await response.json();
+    expect(await (await call({scope:'verifier-state'})).json()).toEqual({revision,verifier,key_object:keyObject});
   });
 
   it('mints operated credentials for bounded backup and restore runs', async () => {

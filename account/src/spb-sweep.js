@@ -1,8 +1,4 @@
-import {
-  deleteSpbBinding,
-  insertSpbSweepAudit,
-  selectDueLapsedBindings,
-} from './db.js';
+import { accountIsOpen, writeDeadline } from './db.js';
 import { hashWithPepper } from './crypto.js';
 import { emitSecurityEvent } from './hub.js';
 import { mintScopedCredential } from './r2-credential.js';
@@ -26,8 +22,28 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
     return;
   }
 
+  // Claim against the live lapse clock. Reconnection or account closure that
+  // won the transaction makes the selected repository ineligible for this sweep.
+  await env.DB.prepare(`INSERT INTO spb_erasures
+    (id, account_id, instance_id, binding_created_at, repository_generation, method, accepted_at, safe_after)
+    SELECT lower(hex(randomblob(16))), b.account_id,b.instance_id,b.created_at,e.repository_generation,
+      'lapse',?1,${writeDeadline} FROM spb_bindings b
+    LEFT JOIN spb_enrollments e USING(account_id,instance_id)
+    WHERE b.lapsed_at <= ?2 AND ${accountIsOpen}
+      AND NOT EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id=b.account_id
+        AND t.service='spb_hosted' AND (t.status='active' OR
+          (t.status='past_due' AND coalesce(t.current_period_end,0) + ?3 >= ?4)))
+    ORDER BY b.lapsed_at, b.rowid ON CONFLICT DO NOTHING`).bind(nowMs, nowMs - LAPSE_RETENTION_MS, Number(env.RELAY_GRACE_DAYS || 14)*86400, Math.floor(nowMs/1000)).run();
+  await env.DB.prepare('DELETE FROM spb_erase_challenges WHERE expires_at <= ?').bind(nowMs).run();
+  return runSpbEraseJobs(env, ctx, nowMs, { reportLapse:true });
+}
+
+export async function runSpbEraseJobs(env,ctx,nowMs=Date.now(),{receipt,reportLapse=false}={}) {
+  if (env.SPB_SWEEP_ENABLED !== 'true') return;
   const startMs = Date.now();
-  const bindings = await selectDueLapsedBindings(env.DB, nowMs - LAPSE_RETENTION_MS);
+  const {results: bindings} = await env.DB.prepare(`SELECT * FROM spb_erasures
+    WHERE verified_at IS NULL AND coalesce(lease_until,0) <= ?
+      AND (? IS NULL OR id=?) ORDER BY accepted_at, rowid`).bind(nowMs,receipt??null,receipt??null).all();
   let bindingsSwept = 0;
   let bindingsFailed = 0;
   let objectsDeleted = 0;
@@ -37,8 +53,13 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
     const binding = bindings[i];
     const accountId = binding.account_id;
     const instanceId = binding.instance_id;
+    const lease = crypto.randomUUID();
     try {
-      const prefix = prefixFor(accountId, instanceId);
+      const claimed = await env.DB.prepare(`UPDATE spb_erasures SET lease_id=?, lease_until=?
+        WHERE id=? AND verified_at IS NULL AND coalesce(lease_until,0)<=?`)
+        .bind(lease, nowMs + 10 * 60 * 1000, binding.id, nowMs).run();
+      if (!claimed.meta.changes) continue;
+      const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
       const cred = await mintScopedCredential(env, {
         prefix,
         scope: 'maintenance',
@@ -49,20 +70,43 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
       const bindingObjectsDeleted = await drainObjects(env, cred, prefix, nowMs);
       const bindingMultipartAborted = await drainMultipartUploads(env, cred, prefix, nowMs);
 
-      await insertSpbSweepAudit(env.DB, {
-        accountId,
-        instanceId,
-        prefix,
-        objectsDeleted: bindingObjectsDeleted,
-        multipartAborted: bindingMultipartAborted,
-        ts: nowMs,
-      });
-      await deleteSpbBinding(env.DB, { accountId, instanceId });
+      if (nowMs < binding.safe_after) {
+        // Existing writers may still finish in-flight uploads. Repeat the
+        // complete drain once their last credential has expired.
+        await env.DB.prepare(`UPDATE spb_erasures SET lease_id=NULL,lease_until=?,
+          objects_deleted=objects_deleted+?, multipart_aborted=multipart_aborted+?
+          WHERE id=? AND lease_id=?`).bind(binding.safe_after, bindingObjectsDeleted, bindingMultipartAborted, binding.id, lease).run();
+        continue;
+      }
+      const [objects, uploads] = await Promise.all([
+        listObjectsV2(env, cred, { prefix, nowMs }), listMultipartUploads(env, cred, { prefix, nowMs }),
+      ]);
+      if (objects.isTruncated || objects.keys.length || uploads.isTruncated || uploads.uploads.length) {
+        throw namedError('SpbSweepIncomplete', 'repository still contains data');
+      }
+      const ownsLease = 'EXISTS (SELECT 1 FROM spb_erasures WHERE id=? AND lease_id=? AND verified_at IS NULL)';
+      const writes = [
+        env.DB.prepare(`INSERT INTO spb_sweep_audit(account_id,instance_id,prefix,objects_deleted,multipart_aborted,ts)
+          SELECT ?,?,?,?,?,? WHERE ${ownsLease}`)
+          .bind(accountId, instanceId, prefix, binding.objects_deleted + bindingObjectsDeleted, binding.multipart_aborted + bindingMultipartAborted, nowMs, binding.id, lease),
+        env.DB.prepare(`INSERT INTO spb_enrollments(account_id,instance_id,first_enrolled_at,repository_generation)
+          SELECT ?,?,NULL,? WHERE ${ownsLease}
+          ON CONFLICT(account_id,instance_id) DO UPDATE SET repository_generation=excluded.repository_generation`)
+          .bind(accountId,instanceId,crypto.randomUUID(),binding.id,lease),
+        env.DB.prepare(`DELETE FROM spb_bindings WHERE account_id=? AND instance_id=? AND created_at=?
+          AND ${ownsLease}`).bind(accountId,instanceId,binding.binding_created_at,binding.id,lease),
+        env.DB.prepare(`UPDATE spb_erasures SET verified_at=?,lease_id=NULL,lease_until=NULL
+          WHERE id=? AND lease_id=? AND verified_at IS NULL`).bind(nowMs,binding.id,lease),
+      ];
+      const completed = await env.DB.batch(writes);
+      if (!completed[3].meta.changes) continue;
 
       bindingsSwept += 1;
       objectsDeleted += bindingObjectsDeleted;
       multipartAborted += bindingMultipartAborted;
     } catch (err) {
+      await env.DB.prepare('UPDATE spb_erasures SET lease_id=NULL,lease_until=NULL WHERE id=? AND lease_id=?')
+        .bind(binding.id, lease).run();
       bindingsFailed += 1;
       const accountRef = await hashWithPepper(`hub:account:${accountId}`, env);
       const instanceRef = await hashWithPepper(`hub:instance:${instanceId}`, env);
@@ -76,8 +120,10 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
     }
   }
 
+  if (!reportLapse && !bindings.length) return;
+  const event = reportLapse ? 'spb_lapse_sweep' : 'spb_erase';
   console.warn(JSON.stringify({
-    event: 'spb_lapse_sweep',
+    event,
     bindings_swept: bindingsSwept,
     bindings_failed: bindingsFailed,
     objects_deleted: objectsDeleted,
@@ -86,7 +132,7 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
     ts: Date.now(),
   }));
   emitSecurityEvent(env, ctx, {
-    type: 'spb_lapse_sweep',
+    type: event,
     tier: 'T4',
     bindings_swept: bindingsSwept,
     bindings_failed: bindingsFailed,
@@ -104,6 +150,7 @@ export async function drainObjects(env, cred, prefix, nowMs) {
 
     do {
       const page = await listObjectsV2(env, cred, { prefix, continuationToken, nowMs });
+      if (page.keys.some(key => !key.startsWith(prefix))) throw namedError('SpbSweepPrefixError', 'unexpected object');
       listedCount += page.keys.length;
       for (const batch of chunks(page.keys, DELETE_BATCH_SIZE)) {
         const result = await deleteObjects(env, cred, { keys: batch, nowMs });
@@ -135,6 +182,7 @@ export async function drainMultipartUploads(env, cred, prefix, nowMs) {
         uploadIdMarker,
         nowMs,
       });
+      if (page.uploads.some(upload => !upload.key.startsWith(prefix))) throw namedError('SpbSweepPrefixError', 'unexpected upload');
       listedCount += page.uploads.length;
       for (const upload of page.uploads) {
         await abortMultipartUpload(env, cred, { key: upload.key, uploadId: upload.uploadId, nowMs });

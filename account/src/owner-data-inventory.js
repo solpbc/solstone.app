@@ -257,13 +257,27 @@ const TABLES = [
     omitted('account_id', t('account.transparency.internalownerrelation')), exported('instance_id'),
     exported('created_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
     exported('last_seen_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    omitted('recovery_key_object', t('account.transparency.brokerstoragecoordinate')),
+    omitted('verifier_revision', t('account.transparency.transientproofstate')),
+    omitted('recovery_verifier', t('account.transparency.transientproofstate')),
     omitted('token_hash', t('account.transparency.brokerauthenticationhash')),
     exported('lapsed_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 130, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_enrollments', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')), exported('instance_id'),
+    omitted('repository_generation', t('account.transparency.brokerstoragecoordinate')),
     exported('first_enrolled_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 131, description: t('account.transparency.journalsconnectedencryptedbackup') }),
+  table('spb_erase_challenges', 'account_id', 'direct_owner_purge', 'deletion_machinery', [
+    ...['id','account_id','session_id_hash','instance_id','binding_created_at','repository_generation','writer_hash','method','challenge','expires_at']
+      .map(field => omitted(field, t('account.transparency.transientproofstate'), 'transient_deletion')),
+  ], { deletionOrder: 129, description: t('account.transparency.transientproofstate') }),
+  table('spb_erasures', 'account_id', 'direct_owner_purge', 'exportable', [
+    omitted('account_id', t('account.transparency.internalownerrelation')), exported('id'), exported('instance_id'), exported('method'),
+    exported('accepted_at', 'epoch_ms_to_iso'), exported('verified_at', 'epoch_ms_to_iso'),
+    ...['binding_created_at','repository_generation','safe_after','objects_deleted','multipart_aborted','lease_id','lease_until']
+      .map(field => omitted(field, t('account.transparency.deletionmachinery'), 'transient_deletion')),
+  ], { deletionOrder: 132, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_retired_tokens', 'account_id', 'direct_owner_purge', 'transient_auth_rate', [
     omitted('token_hash', t('account.transparency.retiredbrokerauthenticationhash')), omitted('account_id', t('account.transparency.internalownerrelation')),
     omitted('instance_id', t('account.transparency.retiredauthenticationcoordinate')), omitted('retired_at', t('account.transparency.transientauthenticationstate'), 'transient_deletion'),
@@ -354,6 +368,8 @@ export const RATE_BUCKET_FAMILIES = deepFreeze([
   { scope: 'passkey_auth_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'passkey_register_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'passkey_register_account', association: 'account_id', deletion: 'derived_key_purge' },
+  { scope: 'backup_erasure_proof_account', association: 'account_id', deletion: 'derived_key_purge' },
+  { scope: 'backup_erasure_proof_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   ...['delete_proof', 'export_proof', 'credential_change_proof'].flatMap((purpose) => ['otp', 'passkey'].flatMap((method) => [
     { scope: `${purpose}_${method}_account`, association: 'account_id', deletion: 'derived_key_purge' },
     { scope: `${purpose}_${method}_ip`, association: 'transient_unassociated', deletion: 'transient_cleanup' },

@@ -291,6 +291,9 @@ CREATE TABLE IF NOT EXISTS spb_bindings (
   last_seen_at INTEGER NOT NULL,
   token_hash TEXT,
   lapsed_at INTEGER,
+  recovery_verifier TEXT,
+  verifier_revision TEXT,
+  recovery_key_object TEXT,
   PRIMARY KEY (account_id, instance_id),
   FOREIGN KEY (account_id) REFERENCES accounts(id) ON DELETE CASCADE
 );
@@ -308,8 +311,41 @@ CREATE TABLE IF NOT EXISTS spb_enrollments (
   account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
   instance_id TEXT NOT NULL,
   first_enrolled_at INTEGER,
+  repository_generation TEXT,
   PRIMARY KEY (account_id, instance_id)
 );
+
+CREATE TABLE IF NOT EXISTS spb_erase_challenges (
+  id TEXT PRIMARY KEY NOT NULL,
+  account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+  session_id_hash TEXT NOT NULL,
+  instance_id TEXT NOT NULL,
+  binding_created_at INTEGER NOT NULL,
+  repository_generation TEXT,
+  writer_hash TEXT,
+  method TEXT NOT NULL CHECK (method IN ('passkey','recovery_key')),
+  challenge TEXT NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_spb_erase_challenges_expiry ON spb_erase_challenges(expires_at);
+
+CREATE TABLE IF NOT EXISTS spb_erasures (
+  id TEXT PRIMARY KEY NOT NULL,
+  account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+  instance_id TEXT NOT NULL,
+  binding_created_at INTEGER NOT NULL,
+  repository_generation TEXT,
+  method TEXT NOT NULL CHECK (method IN ('passkey','recovery_key','lapse')),
+  accepted_at INTEGER NOT NULL,
+  safe_after INTEGER NOT NULL,
+  objects_deleted INTEGER NOT NULL DEFAULT 0,
+  multipart_aborted INTEGER NOT NULL DEFAULT 0,
+  verified_at INTEGER,
+  lease_id TEXT,
+  lease_until INTEGER
+);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_spb_one_pending_erase ON spb_erasures(account_id, instance_id) WHERE verified_at IS NULL;
+CREATE INDEX IF NOT EXISTS idx_spb_due_erase ON spb_erasures(safe_after) WHERE verified_at IS NULL;
 
 -- spb_retired_tokens: captures a binding's old token_hash at rotation time so a
 -- stranded device presenting it gets a diagnosable 401 instead of a generic

@@ -1,3 +1,4 @@
+import { createRestoreGrant } from './spb-restore-grant.js';
 import {
   base64UrlDecode,
   base64UrlEncode,
@@ -25,7 +26,7 @@ import {
   hasSppBinding,
   listSpbBindings,
   peekServiceHandoff,
-  rotateSpbBindingToken,
+
   upsertSmeBinding,
   upsertSpbBinding,
   upsertSplBinding,
@@ -366,6 +367,7 @@ export async function handleEnableSpbGet(req, env) {
   const carries = url.searchParams.has('assertion') || url.searchParams.has('ca_pubkey');
   const nonce = (url.searchParams.get('nonce') || '').trim().toUpperCase();
   if (!NONCE_REGEX.test(nonce)) return applyProofHeaders(spbError(400), carries);
+  if (url.searchParams.get('intent') === 'restore') return spbError(400, { kind: 'absent' });
   const restore = isRestoreIntent(url.searchParams.get('intent'));
   const proof = classifyProof(url.searchParams);
   if (restore) {
@@ -404,6 +406,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   }
 
   const proof = classifyProof(form);
+  if (form.get('intent') === 'restore') return spbError(400, { kind: 'absent' });
   if (isRestoreIntent(form.get('intent'))) {
     const session = await getValidSession(req, env, Date.now());
     if (!session) return signInRedirect(env, ENABLE_SPB_PATH, spbResumeQuery(nonce, null, true, proof));
@@ -449,7 +452,10 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const entitled = !!paidSignalFromRow(entitlement)
     || (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
   const origin = new URL(req.url).origin;
-  const prefix = prefixFor(accountId, instance);
+  const enrollment = await env.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
+    .bind(accountId, instance).first();
+  const repositoryGeneration = enrollment?.repository_generation ?? null;
+  const prefix = prefixFor(accountId, instance, repositoryGeneration);
   const payload = {
     broker_endpoint: origin,
     account_id: accountId,
@@ -463,7 +469,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const bound = await upsertSpbBinding(env.DB, {
-      accountId, instanceId: instance, tokenHash, nowMs, allowReplacement: proof.kind === 'supplied',
+      accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, allowReplacement: proof.kind === 'supplied',
       handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
     });
     if (!bound) {
@@ -516,25 +522,23 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
   }
 
   const nowMs = Date.now();
-  const brokerToken = generateSessionToken();
-  const tokenHash = await hashWithPepper(brokerToken, env);
-  const payload = approvedSpbPayload({
-    env,
-    origin: new URL(req.url).origin,
-    accountId: session.account_id,
-    candidate: selected,
-    brokerToken,
-  });
   try {
-    const handoffHash = await hashServiceHandoffNonce(nonce, env);
-    const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
-    const rotated = await rotateSpbBindingToken(env.DB, {
-      accountId: session.account_id, instanceId: selected.instanceId, tokenHash, nowMs,
-      handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
+    const binding = await env.DB.prepare(
+      `SELECT b.token_hash, b.created_at, e.repository_generation FROM spb_bindings b
+       LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+       WHERE b.account_id = ? AND b.instance_id = ?`
+    ).bind(session.account_id, selected.instanceId).first();
+    if (!binding || binding.created_at !== selected.createdAt || prefixFor(session.account_id, selected.instanceId, binding.repository_generation) !== selected.prefix) {
+      return handleSpbRestoreResolution({ req, env, nonce, accountId: session.account_id, csrf });
+    }
+    const brokerToken = await createRestoreGrant(env, {
+      accountId: session.account_id, instanceId: selected.instanceId,
+      previousHash: binding.token_hash, createdAt: binding.created_at, repositoryGeneration: binding.repository_generation, nowMs,
     });
-    if (!rotated) return handleSpbRestoreResolution({
-      req, env, nonce, accountId: session.account_id, csrf,
+    const payload = approvedSpbPayload({
+      env, origin: new URL(req.url).origin, accountId: session.account_id, candidate: selected, brokerToken,
     });
+    await insertSpbHandoff({ env, nonce, accountId: session.account_id, payload, nowMs, requireNew: true });
   } catch {
     return spbError(503);
   }
@@ -585,10 +589,10 @@ async function renderSpbRestoreResolution({ req, env, nonce, accountId, csrf, re
 
 async function resolveSpbBindingRestore({ env, accountId, binding, nowMs }) {
   const instanceId = binding.instance_id;
-  const prefix = prefixFor(accountId, instanceId);
+  const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
   const credential = await mintScopedCredential(env, {
     prefix,
-    scope: 'backup',
+    scope: 'restore',
     nowSeconds: Math.floor(nowMs / 1000),
   });
   if (!credential) throw new Error('could not mint restore proof credential');
@@ -679,7 +683,7 @@ function needsSubscriptionSpbPayload({ env, origin, accountId, candidate }) {
   };
 }
 
-async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs }) {
+async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs, requireNew = false }) {
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
   const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
   const inserted = await insertServiceHandoff(env.DB, {
@@ -690,7 +694,7 @@ async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs }) {
     createdAt: nowMs,
     expiresAt: nowMs + HANDOFF_TTL_MS,
   });
-  if (!inserted.ok && inserted.reason !== 'duplicate') {
+  if (!inserted.ok && (requireNew || inserted.reason !== 'duplicate')) {
     throw new Error('could not create SPB handoff');
   }
 }
@@ -1238,7 +1242,7 @@ function splResumeQuery(nonce, instance, proof = null) {
 
 function spbResumeQuery(nonce, instance, restore = false, proof = null) {
   const params = new URLSearchParams({ nonce });
-  if (restore) params.set('intent', 'restore');
+  if (restore) params.set('intent', 'restore-v2');
   if (instance) params.set('instance', instance);
   appendProofParams(params, proof);
   return `?${params.toString()}`;
@@ -1265,7 +1269,7 @@ function parseOptionalInstance(params) {
 }
 
 function isRestoreIntent(value) {
-  return (value || '').toString().trim() === 'restore';
+  return (value || '').toString().trim() === 'restore-v2';
 }
 
 function isSplEntitled(entitlement) {
@@ -1339,7 +1343,7 @@ function validateSpbResumeParams(params) {
   const intentValues = params.getAll('intent');
   if (nonceValues.length !== 1 || !NONCE_REGEX.test(nonceValues[0])) return false;
   if (intentValues.length > 0) {
-    return intentValues.length === 1 && intentValues[0] === 'restore' && instanceValues.length === 0;
+    return intentValues.length === 1 && intentValues[0] === 'restore-v2' && instanceValues.length === 0;
   }
   if (instanceValues.length === 0) return true;
   return instanceValues.length === 1 && INSTANCE_ID_REGEX.test(instanceValues[0]);

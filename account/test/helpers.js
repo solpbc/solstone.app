@@ -228,6 +228,8 @@ export async function resetDb() {
     'spl_bindings',
     'spb_bindings',
     'spb_enrollments',
+    'spb_erase_challenges',
+    'spb_erasures',
     'spb_retired_tokens',
     'spp_bindings',
     'sme_bindings',

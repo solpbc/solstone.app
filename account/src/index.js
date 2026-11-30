@@ -54,6 +54,7 @@ import {
 import { handlePushDispatch } from './push.js';
 import { handleReachRelayToken } from './reach.js';
 import { handleMcpBridgeJwks, handleMcpBridgeToken } from './mcp-bridge.js';
+import { handleBackupErasure } from './spb-erasure.js';
 import { handleBackupCredentials } from './spb-broker.js';
 import {
   handleBillingCheckout,
@@ -143,7 +144,7 @@ import {
 import { runRetention } from './retention.js';
 import { runRenewalReminders } from './renewal-notices.js';
 import { SPL_HOSTED_SERVICE } from './relay-grant.js';
-import { runSpbLapseSweep } from './spb-sweep.js';
+import { runSpbEraseJobs, runSpbLapseSweep } from './spb-sweep.js';
 import { runAccountDeletionCoordinator } from './deletion-coordinator.js';
 import { runSolstoneMeOrphanDnsSweep } from './solstone-me-dns-sweep.js';
 import { SPB_HOSTED_SERVICE } from './spb-entitlement.js';
@@ -789,6 +790,14 @@ async function routeRequest(req, env, ctx) {
         if (credentialChangeResponse) return credentialChangeResponse;
       }
 
+      if (req.method === 'GET' && url.pathname === '/services/backup/erase/options') {
+        return handleBackupErasure(req, env, 'options', ctx);
+      }
+      if (req.method === 'POST' && parts.length === 5 && parts[1] === 'services' && parts[2] === 'backup'
+          && parts[3] === 'erase' && ['start','finish','status'].includes(parts[4])) {
+        return handleBackupErasure(req, env, parts[4], ctx);
+      }
+
       if (url.pathname === '/account/delete' && req.method === 'GET') {
         return handleAccountDeletionPage(req, env);
       }
@@ -1176,6 +1185,7 @@ export default {
   async scheduled(event, env, ctx) {
     if (event.cron === DELETION_CRON) {
       await runAccountDeletionCoordinator(env);
+      await runSpbEraseJobs(env, ctx);
       await runWithdrawalRecovery(env, ctx);
       await runCancellationRecovery(env, ctx);
       await runSolstoneMeOrphanDnsSweep(env);

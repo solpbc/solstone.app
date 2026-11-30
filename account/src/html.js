@@ -449,7 +449,7 @@ export function renderEnableSpbRestoreConsent({ csrf, nonce, candidates, error =
   <form method="post" action="/enable/backup/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
-    <input type="hidden" name="intent" value="restore">
+    <input type="hidden" name="intent" value="restore-v2">
     ${selectedInput}
     <div class="group">${candidateRows}</div>
     ${several && error ? '<p class="notice">' + htmlText('account.enable.nothingisselectedyet') + '</p>' : ''}

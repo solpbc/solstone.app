@@ -1593,20 +1593,23 @@ export async function reserveMcpBridgeBinding(db, { accountId, instanceId, label
   ]);
 }
 
-export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false }) {
+export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false, repositoryGeneration = null }) {
   const statement = db
     .prepare(
       `INSERT INTO spb_bindings (
          account_id, instance_id, created_at, last_seen_at, token_hash, lapsed_at
        ) SELECT ?, ?, ?, ?, ?, NULL
        WHERE NOT ${otherActiveBindingSql('spb_bindings')}
+         AND (SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?) IS ?
+         AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ? AND instance_id = ? AND verified_at IS NULL)
+         AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ? AND phase IN ('requested','frozen','purging'))
        ON CONFLICT(account_id, instance_id) DO UPDATE SET
          token_hash = excluded.token_hash,
          last_seen_at = excluded.last_seen_at,
          lapsed_at = NULL
        WHERE ?`
     )
-    .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId, allowReplacement ? 1 : 0);
+    .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId, accountId, instanceId, repositoryGeneration, accountId, instanceId, accountId, allowReplacement ? 1 : 0);
   const enrollment = db.prepare(
     `INSERT INTO spb_enrollments (account_id, instance_id, first_enrolled_at)
      SELECT b.account_id, b.instance_id,
@@ -1726,10 +1729,10 @@ export async function listSplBindings(db, accountId) {
 export async function listSpbBindings(db, accountId) {
   const { results } = await db
     .prepare(
-      `SELECT instance_id, created_at
-       FROM spb_bindings
-       WHERE account_id = ?
-       ORDER BY created_at ASC, instance_id ASC`
+      `SELECT b.instance_id, b.created_at, e.repository_generation
+       FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+       WHERE b.account_id = ?
+       ORDER BY b.created_at ASC, b.instance_id ASC`
     )
     .bind(accountId)
     .all();
@@ -1801,9 +1804,9 @@ export async function findSpbSweepAudit(db, { accountId, instanceId, prefix }) {
 export async function findSpbBindingByTokenHash(db, tokenHash) {
   const row = await db
     .prepare(
-      `SELECT account_id, instance_id, lapsed_at
-       FROM spb_bindings
-       WHERE token_hash = ? AND token_hash IS NOT NULL`
+      `SELECT b.account_id, b.instance_id, b.lapsed_at, b.token_hash, b.created_at, e.repository_generation
+       FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+       WHERE b.token_hash = ? AND b.token_hash IS NOT NULL`
     )
     .bind(tokenHash)
     .first();
@@ -1888,6 +1891,7 @@ export async function reserveSpbMint(db, {
   scope,
   reservedExpiresAt,
   createdAt,
+  writerHash,
 }) {
   const row = await db
     .prepare(
@@ -1898,9 +1902,11 @@ export async function reserveSpbMint(db, {
          SELECT 1 FROM account_deletions
          WHERE account_id = ? AND phase IN ('requested', 'frozen', 'purging')
        )
+         AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ? AND instance_id = ? AND verified_at IS NULL)
+         ${writerHash === undefined ? '' : 'AND EXISTS (SELECT 1 FROM spb_bindings WHERE account_id = ? AND instance_id = ? AND token_hash IS ?)'}
        RETURNING id`
     )
-    .bind(id, accountId, instanceId, scope, reservedExpiresAt, createdAt, accountId)
+    .bind(id, accountId, instanceId, scope, reservedExpiresAt, createdAt, accountId, accountId, instanceId, ...(writerHash === undefined ? [] : [accountId, instanceId, writerHash]))
     .first();
   return row != null;
 }
@@ -2516,3 +2522,14 @@ export async function selectUnfinishedSubscriptionCancellations(db, { submittedA
     .all();
   return results || [];
 }
+
+export const accountIsOpen = `NOT EXISTS (SELECT 1 FROM account_deletions d
+  WHERE d.account_id=b.account_id AND d.phase IN ('requested','frozen','purging'))`;
+// Include credentials issued before reservations were introduced and requests
+// that reserved a credential immediately before the erasure was accepted.
+export const writeDeadline = `max(?1,
+  coalesce((SELECT max(ts + 1000 * ttl) FROM spb_mint_audit m
+    WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.outcome='minted'
+      AND m.scope <> 'restore'), 0),
+  coalesce((SELECT max(reserved_expires_at) FROM spb_mint_reservations m
+    WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.scope <> 'restore'), 0))`;

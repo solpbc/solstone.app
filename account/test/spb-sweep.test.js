@@ -1,6 +1,7 @@
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { upsertSpbBinding } from '../src/db.js';
 import { hashWithPepper } from '../src/crypto.js';
 import { mintScopedCredential } from '../src/r2-credential.js';
 import { EMPTY_SHA256_HASH } from '../src/s3.js';
@@ -126,6 +127,40 @@ describe('spb lapse sweep', () => {
     expect(deleteCall.headers['x-amz-content-sha256']).toBe(await sha256Hex(deleteCall.bodyText));
     const abortCall = calls.find((call) => call.method === 'DELETE' && call.url.searchParams.has('uploadId'));
     expect(abortCall.headers['x-amz-content-sha256']).toBe(EMPTY_SHA256_HASH);
+  });
+
+  it('preserves a re-entitled account even while its stored lapse date is stale', async () => {
+    const service = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv: service });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_A, lapsedAt: OLD_LAPSE });
+    await seedEntitlement({ accountId, service: SPB_SERVICE, status: 'active' });
+    const { calls } = installSweepS3State(service, {});
+    await runSpbLapseSweep(service, createExecutionContext(), NOW);
+    expect(await bindingRow(accountId, INSTANCE_A)).not.toBeNull();
+    expect(await service.DB.prepare('SELECT id FROM spb_erasures WHERE account_id=?').bind(accountId).first()).toBeNull();
+    expect(calls).toEqual([]);
+  });
+
+  it('starts re-enabled backups in a new prefix and ignores the completed erase on retry', async () => {
+    const service = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv: service });
+    const instanceId = INSTANCE_A;
+    await seedSpbBinding({ accountId, instanceId, lapsedAt: OLD_LAPSE });
+    const oldPrefix = prefixFor(accountId, instanceId);
+    const { calls } = installSweepS3State(service, { objectsByPrefix: { [oldPrefix]: [oldPrefix + 'original'] } });
+    await runSpbLapseSweep(service, createExecutionContext(), NOW);
+    const generation = await service.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id=? AND instance_id=?')
+      .bind(accountId, instanceId).first('repository_generation');
+    expect(generation).toBeTruthy();
+    const next = { accountId, instanceId, tokenHash: 'new-writer', nowMs: NOW + 1 };
+    expect(await upsertSpbBinding(service.DB, next)).toBe(false);
+    expect(await upsertSpbBinding(service.DB, { ...next, repositoryGeneration: generation })).toBe(true);
+    const newPrefix = prefixFor(accountId, instanceId, generation);
+    expect(newPrefix.startsWith(oldPrefix)).toBe(false);
+    const before = calls.length;
+    await runSpbLapseSweep(service, createExecutionContext(), NOW + 2);
+    expect(calls).toHaveLength(before);
+    expect(await bindingRow(accountId, instanceId)).not.toBeNull();
   });
 
   it('returns before DB selection and R2 calls when disabled, but emits a skipped heartbeat', async () => {

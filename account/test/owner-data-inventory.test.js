@@ -51,7 +51,7 @@ describe('owner data inventory', () => {
     expect(new Set(RATE_BUCKET_FAMILIES.map(({ scope }) => scope)).size).toBe(RATE_BUCKET_FAMILIES.length);
     expect(RATE_BUCKET_FAMILIES.filter(({ association }) => association === 'account_id').map(({ scope }) => scope))
       .toEqual(expect.arrayContaining([
-        'add_email_per_day', 'passkey_register_account',
+        'add_email_per_day', 'passkey_register_account', 'backup_erasure_proof_account',
         'delete_proof_otp_account', 'delete_proof_passkey_account',
         'export_proof_otp_account', 'export_proof_passkey_account',
       ]));

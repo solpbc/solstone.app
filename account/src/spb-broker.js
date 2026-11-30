@@ -1,3 +1,5 @@
+import { manageBackupVerifier } from './spb-verifier.js';
+import { isRestoreGrant, openRestoreGrant, promoteRestore } from './spb-restore-grant.js';
 import { hashWithPepper } from './crypto.js';
 import {
   findRetiredSpbToken,
@@ -27,8 +29,21 @@ export async function handleBackupCredentials(req, env, ctx) {
       return refusePreIdentity(env, ctx, 'refused_binding', { error: 'invalid_token' }, 401);
     }
 
-    const tokenHash = await hashWithPepper(match[1], env);
-    const binding = await findSpbBindingByTokenHash(env.DB, tokenHash);
+    const token = match[1];
+    const provisional = isRestoreGrant(token);
+    const grant = provisional ? await openRestoreGrant(token, env) : null;
+    if (provisional && !grant) return json({ error: 'restore_expired' }, { status: 401 });
+    const tokenHash = provisional ? null : await hashWithPepper(token, env);
+    const binding = provisional
+      ? await env.DB.prepare(
+        `SELECT b.account_id, b.instance_id, b.token_hash, b.created_at, e.repository_generation
+         FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+         WHERE b.account_id = ? AND b.instance_id = ?`
+      ).bind(grant.accountId, grant.instanceId).first()
+      : await findSpbBindingByTokenHash(env.DB, tokenHash);
+    if (provisional && (!binding || binding.created_at !== grant.createdAt || binding.repository_generation !== grant.repositoryGeneration)) {
+      return json({ error: 'restore_changed' }, { status: 409 });
+    }
     if (!binding) {
       const retired = await findRetiredSpbToken(env.DB, tokenHash);
       if (retired) {
@@ -40,7 +55,7 @@ export async function handleBackupCredentials(req, env, ctx) {
 
     const accountId = binding.account_id;
     const instanceId = binding.instance_id;
-    const prefix = prefixFor(accountId, instanceId);
+    const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
     const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
     if (!isSpbEntitledToServe(entitlement, nowSeconds, env)) {
       await audit(env, {
@@ -58,6 +73,23 @@ export async function handleBackupCredentials(req, env, ctx) {
 
     const body = await readJson(req);
     const scope = body?.scope;
+    if (provisional) {
+      if (scope === 'restore-confirm') {
+        const result = await promoteRestore(env, token, grant, body, nowMs);
+        return json(result.body, { status: result.status, headers: { 'Cache-Control': 'no-store' } });
+      }
+      if (scope !== 'restore') return json({ error: 'restore_proof_required' }, { status: 403 });
+      // A lost promotion response leaves this same attempt able to recover and
+      // prove the selected journal again until the grant expires.
+      if (binding.token_hash !== grant.previousHash
+          && binding.token_hash !== await hashWithPepper(grant.nextToken, env)) {
+        return json({ error: 'restore_changed' }, { status: 409 });
+      }
+    }
+    if (!provisional && (scope === 'verifier-state' || scope === 'verifier-set')) {
+      const result = await manageBackupVerifier(env, binding, token, body);
+      return json(result.body, { status: result.status, headers: { 'Cache-Control': 'no-store' } });
+    }
     const scopeConfig = scopeConfigFor(scope);
     if (!scopeConfig) {
       await audit(env, { accountId, instanceId, prefix, scope: null, ttl: null, outcome: 'refused_scope', ts: nowMs });
@@ -70,6 +102,7 @@ export async function handleBackupCredentials(req, env, ctx) {
       accountId,
       instanceId,
       scope,
+      writerHash: binding.token_hash,
       reservedExpiresAt: (nowSeconds + scopeConfig.ttl) * 1000,
       createdAt: nowMs,
     });
@@ -106,6 +139,7 @@ export async function handleBackupCredentials(req, env, ctx) {
     await finalizeSpbMintReservation(env.DB, { id: reservationId });
 
     return json({
+      ...(req.headers.get('X-Solstone-Backup-Proof') === '1' && !provisional ? { recovery_verifier_protocol: 1 } : {}),
       access_key_id: accessKeyId,
       secret_access_key: secretAccessKey,
       session_token: sessionToken,
@@ -152,6 +186,8 @@ async function readJson(req) {
   }
 }
 
-export function prefixFor(accountId, instanceId) {
+export function prefixFor(accountId, instanceId, repositoryGeneration = null) {
+  // A retired credential and a delayed purge must never reach a later backup.
+  if (repositoryGeneration) return `users/${accountId}/repositories/${repositoryGeneration}/`;
   return `users/${accountId}/${instanceId}/`;
 }

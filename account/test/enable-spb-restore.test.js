@@ -1,7 +1,7 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { decryptEmail, hashServiceHandoffNonce, hashWithPepper } from '../src/crypto.js';
+import { decryptEmail, hashServiceHandoffNonce } from '../src/crypto.js';
 import { rotateSpbBindingToken } from '../src/db.js';
 import {
   TEST_CSRF,
@@ -25,7 +25,7 @@ const INSTANCE_A = '11111111-1111-1111-1111-111111111111';
 const INSTANCE_B = '22222222-2222-2222-2222-222222222222';
 const INSTANCE_C = '33333333-3333-3333-3333-333333333333';
 
-describe('/enable/backup?intent=restore', () => {
+describe('/enable/backup?intent=restore-v2', () => {
   beforeEach(async () => {
     await resetDb();
   });
@@ -34,6 +34,14 @@ describe('/enable/backup?intent=restore', () => {
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
     vi.useRealTimers();
+  });
+
+  it('directs a released restore client to update before selecting a backup', async () => {
+    const testEnv = makeTestEnv();
+    const response = await worker.fetch(new Request(restoreUrl({ intent: 'restore' })), testEnv);
+    expect(response.status).toBe(400);
+    expect((await response.text()).toLowerCase()).toContain('update');
+    expect(await rowCount('service_handoffs')).toBe(0);
   });
 
   it('uses only the authenticated account, ignoring supplied account and instance coordinates', async () => {
@@ -148,7 +156,7 @@ describe('/enable/backup?intent=restore', () => {
     await expect(handoffPayload(NONCE_A, testEnv)).resolves.toEqual({ status: 'refused', reason_code: 'no_hosted_backup' });
   });
 
-  it('requires consent before rotating a single recoverable binding, then approves only that coordinate', async () => {
+  it('issues a read grant for the selected backup while preserving its writer', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'restore-single@example.com', testEnv });
     const session = await seedSession(account.accountId, { testEnv });
@@ -176,7 +184,7 @@ describe('/enable/backup?intent=restore', () => {
       broker_token: expect.any(String),
     });
     expect(await bindingRow(account.accountId, INSTANCE_A)).toMatchObject({
-      token_hash: await hashWithPepper(payload.broker_token, testEnv),
+      token_hash: oldHash,
     });
   });
 
@@ -200,7 +208,7 @@ describe('/enable/backup?intent=restore', () => {
     const session = await seedSession(account.accountId, { testEnv });
     await seedEntitlement({ accountId: account.accountId, service: SERVICE, status: 'active' });
     await seedSpbBinding({ accountId: account.accountId, instanceId: INSTANCE_A, tokenHash: 'before-race' });
-    const racingEnv = makeTestEnv({ DB: deleteBeforeSpbRotate(account.accountId, INSTANCE_A) });
+    const racingEnv = makeTestEnv({ DB: deleteBeforeRestoreGrant(account.accountId, INSTANCE_A) });
     installRestoreS3(racingEnv, { [prefix(account.accountId, INSTANCE_A)]: objects() });
 
     const response = await worker.fetch(restoreConfirm({
@@ -216,7 +224,7 @@ describe('/enable/backup?intent=restore', () => {
     expect(await rowCount('spb_retired_tokens')).toBe(0);
   });
 
-  it('keeps the delivered writer and retirement record intact on duplicate confirmation', async () => {
+  it('fails a duplicate restore-confirm nonce instead of reporting a second success', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'restore-duplicate-nonce@example.com', testEnv });
     const session = await seedSession(account.accountId, { testEnv });
@@ -239,11 +247,11 @@ describe('/enable/backup?intent=restore', () => {
     expect(second.status).toBe(503);
     expect(await handoffPayload(NONCE_A, testEnv)).toEqual(payload);
     expect(secondHash).toBe(firstHash);
-    await expect(rowCount('spb_retired_tokens')).resolves.toBe(1);
+    expect(await rowCount('spb_retired_tokens')).toBe(0);
     await expect(rowCount('service_handoffs')).resolves.toBe(1);
   });
 
-  it('shows several recoverable candidates with no default and rotates only explicit selections', async () => {
+  it('shows several recoverable candidates and issues a read grant only for the explicit selection', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'restore-several@example.com', testEnv });
     const session = await seedSession(account.accountId, { testEnv });
@@ -277,7 +285,7 @@ describe('/enable/backup?intent=restore', () => {
     const second = await handoffPayload(NONCE_B, testEnv);
     expect(second.instance_id).toBe(INSTANCE_B);
     expect((await bindingRow(account.accountId, INSTANCE_A)).token_hash).toBe(hashAfterA);
-    expect((await bindingRow(account.accountId, INSTANCE_B)).token_hash).toBe(await hashWithPepper(second.broker_token, testEnv));
+    expect((await bindingRow(account.accountId, INSTANCE_B)).token_hash).toBe('hash-b');
   });
 
   it('resolves every binding concurrently so render time does not scale with binding count', async () => {
@@ -444,7 +452,7 @@ describe('/enable/backup?intent=restore', () => {
 });
 
 function restoreUrl({ nonce = NONCE_A, ...params } = {}) {
-  return `https://services.solstone.app/enable/backup?${new URLSearchParams({ nonce, intent: 'restore', ...params })}`;
+  return `https://services.solstone.app/enable/backup?${new URLSearchParams({ nonce, intent: 'restore-v2', ...params })}`;
 }
 
 function restoreConfirm({
@@ -454,7 +462,7 @@ function restoreConfirm({
   csrf = TEST_CSRF,
   origin = 'https://services.solstone.app',
 } = {}) {
-  const body = new URLSearchParams({ csrf, nonce, intent: 'restore', action: 'allow' });
+  const body = new URLSearchParams({ csrf, nonce, intent: 'restore-v2', action: 'allow' });
   if (selectedInstance !== undefined) body.set('selected_instance', selectedInstance);
   const headers = { Origin: origin, 'Content-Type': 'application/x-www-form-urlencoded' };
   if (cookie) headers.Cookie = cookie;
@@ -482,21 +490,21 @@ function installRestoreS3(testEnv, byPrefix) {
   });
 }
 
-function deleteBeforeSpbRotate(accountId, instanceId) {
+function deleteBeforeRestoreGrant(accountId, instanceId) {
   return {
     prepare(sql) {
       const statement = workerEnv.DB.prepare(sql);
-      if (!sql.includes('INSERT INTO spb_retired_tokens')) return statement;
+      if (!sql.includes('SELECT b.token_hash, b.created_at, e.repository_generation FROM spb_bindings b')) return statement;
       return {
         bind(...args) {
           const bound = statement.bind(...args);
           return {
-            async run() {
+            async first() {
               await workerEnv.DB
                 .prepare('DELETE FROM spb_bindings WHERE account_id = ? AND instance_id = ?')
                 .bind(accountId, instanceId)
                 .run();
-              return bound.run();
+              return bound.first();
             },
           };
         },

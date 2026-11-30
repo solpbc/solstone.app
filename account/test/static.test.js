@@ -79,7 +79,11 @@ describe('static source checks', () => {
       'spb-billing.js',
       'spb-broker.js',
       'spb-entitlement.js',
+      'spb-erasure.js',
+      'spb-recovery-proof.js',
+      'spb-restore-grant.js',
       'spb-sweep.js',
+      'spb-verifier.js',
       'spp-allowance.js',
       'spp-authorize.js',
       'spp-billing.js',
@@ -109,10 +113,10 @@ describe('static source checks', () => {
     expect(source).not.toContain('@simplewebauthn/browser');
   });
 
-  it('only imports jose from admin.js, mcp-bridge.js, and r2-credential.js', () => {
+  it('limits jose to the modules that issue or verify tokens', () => {
     expect(sourceEntries
       .filter((entry) => entry.text.includes('jose'))
-      .map((entry) => entry.name)).toEqual(['admin.js', 'mcp-bridge.js', 'r2-credential.js']);
+      .map((entry) => entry.name)).toEqual(['admin.js', 'mcp-bridge.js', 'r2-credential.js', 'spb-restore-grant.js']);
   });
 
   it('does not import from scouts', () => {

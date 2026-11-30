@@ -1268,7 +1268,7 @@ describe('service enable proof of possession', () => {
 
   // 9. Restore
   describe('SPB restore', () => {
-    it('proof-free restore in mandatory mode still rotates token and does not insert spb_bindings', async () => {
+    it('restore consent in mandatory mode leaves the existing writer bound', async () => {
       const testEnv = makeTestEnv({ SERVICE_ENABLE_PROOF_REQUIRED: 'true' });
       const owner = await seedAccount({ testEnv });
       const session = await seedSession(owner.accountId, { testEnv });
@@ -1290,14 +1290,14 @@ describe('service enable proof of possession', () => {
         body: new URLSearchParams({
           csrf: TEST_CSRF,
           nonce: VALID_NONCE,
-          intent: 'restore',
+          intent: 'restore-v2',
           selected_instance: kp.instanceId,
         }),
       }), testEnv);
 
       expect(res.status).toBe(200);
       expect(await rowCount('spb_bindings')).toBe(1); // not inserted a second row
-      expect(await rowCount('spb_retired_tokens')).toBe(1);
+      expect(await rowCount('spb_retired_tokens')).toBe(0);
     });
 
     it('any supplied proof field on restore GET and POST is 400', async () => {
@@ -1307,7 +1307,7 @@ describe('service enable proof of possession', () => {
       const kp = await generateReachKeyPair();
 
       // GET with proof
-      const getRes = await worker.fetch(new Request(`https://services.solstone.app/enable/backup?nonce=${VALID_NONCE}&intent=restore&assertion=abc&ca_pubkey=${encodeURIComponent(kp.publicKeyPem)}`, {
+      const getRes = await worker.fetch(new Request(`https://services.solstone.app/enable/backup?nonce=${VALID_NONCE}&intent=restore-v2&assertion=abc&ca_pubkey=${encodeURIComponent(kp.publicKeyPem)}`, {
         headers: { Cookie: session.cookie },
       }), testEnv);
       expect(getRes.status).toBe(400);
@@ -1323,7 +1323,7 @@ describe('service enable proof of possession', () => {
         body: new URLSearchParams({
           csrf: TEST_CSRF,
           nonce: VALID_NONCE,
-          intent: 'restore',
+          intent: 'restore-v2',
           assertion: 'abc',
           ca_pubkey: kp.publicKeyPem,
         }),
@@ -1334,7 +1334,7 @@ describe('service enable proof of possession', () => {
     it('signed-out restore GET with proof redirects to sign-in and returns with proof to 400', async () => {
       const testEnv = makeTestEnv();
       const kp = await generateReachKeyPair();
-      const query = `?nonce=${VALID_NONCE}&intent=restore&assertion=abc&ca_pubkey=${encodeURIComponent(kp.publicKeyPem)}`;
+      const query = `?nonce=${VALID_NONCE}&intent=restore-v2&assertion=abc&ca_pubkey=${encodeURIComponent(kp.publicKeyPem)}`;
 
       // Signed-out GET
       const redirectRes = await worker.fetch(new Request(`https://services.solstone.app/enable/backup${query}`), testEnv);
@@ -1344,7 +1344,7 @@ describe('service enable proof of possession', () => {
 
       const loc = new URL(redirectRes.headers.get('Location'), 'https://services.solstone.app');
       const resume = await verifyEnableResume(loc.searchParams.get('next'), loc.searchParams.get('next_sig'), testEnv);
-      expect(resume.queryString).toContain('intent=restore');
+      expect(resume.queryString).toContain('intent=restore-v2');
       expect(resume.queryString).toContain('assertion=abc');
 
       // Now with a session, visiting the resumed URL
