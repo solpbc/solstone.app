@@ -166,6 +166,7 @@ export async function serviceEnableProofAllows(env, { service, accountId, instan
     return true;
   }
 
+  if (service === 'spb') return false;
   if (!instanceId) {
     return service === 'spl';
   }
@@ -462,11 +463,14 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const bound = await upsertSpbBinding(env.DB, {
-      accountId, instanceId: instance, tokenHash, nowMs,
+      accountId, instanceId: instance, tokenHash, nowMs, allowReplacement: proof.kind === 'supplied',
       handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
     });
-    // This journal is already held by another active sign-in: nothing is bound or issued.
-    if (!bound) return spbError(409);
+    if (!bound) {
+      const needsJournalProof = proof.kind === 'absent'
+        && await accountHoldsServiceBinding(env.DB, 'spb', accountId, instance);
+      return spbError(409, needsJournalProof ? proof : null);
+    }
   } catch {
     return spbError(503);
   }
@@ -514,19 +518,6 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
   const nowMs = Date.now();
   const brokerToken = generateSessionToken();
   const tokenHash = await hashWithPepper(brokerToken, env);
-  const rotated = await rotateSpbBindingToken(env.DB, {
-    accountId: session.account_id,
-    instanceId: selected.instanceId,
-    tokenHash,
-    nowMs,
-  });
-  if (!rotated) return handleSpbRestoreResolution({
-    req,
-    env,
-    nonce,
-    accountId: session.account_id,
-    csrf,
-  });
   const payload = approvedSpbPayload({
     env,
     origin: new URL(req.url).origin,
@@ -535,7 +526,15 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
     brokerToken,
   });
   try {
-    await insertSpbHandoff({ env, nonce, accountId: session.account_id, payload, nowMs, requireNew: true });
+    const handoffHash = await hashServiceHandoffNonce(nonce, env);
+    const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
+    const rotated = await rotateSpbBindingToken(env.DB, {
+      accountId: session.account_id, instanceId: selected.instanceId, tokenHash, nowMs,
+      handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
+    });
+    if (!rotated) return handleSpbRestoreResolution({
+      req, env, nonce, accountId: session.account_id, csrf,
+    });
   } catch {
     return spbError(503);
   }
@@ -680,7 +679,7 @@ function needsSubscriptionSpbPayload({ env, origin, accountId, candidate }) {
   };
 }
 
-async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs, requireNew = false }) {
+async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs }) {
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
   const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
   const inserted = await insertServiceHandoff(env.DB, {
@@ -691,7 +690,7 @@ async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs, require
     createdAt: nowMs,
     expiresAt: nowMs + HANDOFF_TTL_MS,
   });
-  if (!inserted.ok && (requireNew || inserted.reason !== 'duplicate')) {
+  if (!inserted.ok && inserted.reason !== 'duplicate') {
     throw new Error('could not create SPB handoff');
   }
 }

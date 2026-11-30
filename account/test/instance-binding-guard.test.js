@@ -74,13 +74,14 @@ describe.each(SERVICES)('$name: one account holds an instance at a time', (svc) 
     expect(calls).toEqual([]);
   });
 
-  it('lets the holder consent to its own instance again', async () => {
+  it('applies the service’s proof requirement to an existing holder', async () => {
     const { env, owner, ownerSession } = await setup();
     installRelayFetchMock();
 
     const response = await confirm(env, ownerSession);
 
-    expect(response.status).toBe(200);
+    expect(response.status).toBe(svc.name === 'spb' ? 409 : 200);
+    if (svc.name === 'spb') expect(await rowCount('service_handoffs')).toBe(0);
     expect(await holders()).toEqual([owner.accountId]);
   });
 

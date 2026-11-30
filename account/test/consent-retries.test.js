@@ -2,16 +2,17 @@ import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
 import { TEST_CSRF, makeTestEnv, resetDb, seedAccount, seedScoutApplication, seedSession } from './helpers.js';
+import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 
 const ORIGIN = 'https://services.solstone.app';
 const NONCE = '7'.repeat(52);
 const INSTANCE = '11111111-1111-1111-1111-111111111111';
 
-function confirm(service, session, nonce = NONCE) {
+function confirm(service, session, nonce = NONCE, proof = {}) {
   return new Request(`${ORIGIN}/enable/${service === 'spb' ? 'backup' : service}/confirm`, {
     method: 'POST',
     headers: { Cookie: session.cookie, Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ csrf: TEST_CSRF, action: 'allow', nonce, instance: INSTANCE, data_ack: 'yes' }),
+    body: new URLSearchParams({ csrf: TEST_CSRF, action: 'allow', nonce, instance: INSTANCE, data_ack: 'yes', ...proof }),
   });
 }
 
@@ -103,10 +104,22 @@ describe('service consent retries preserve the delivered credential', () => {
 
   it.each(['spb', 'spp'])('%s re-consent still rotates with a fresh nonce, and a failed delivery rolls back', async (service) => {
     const { testEnv, session } = await ready();
-    expect((await worker.fetch(confirm(service, session), testEnv)).status).toBe(200);
+    const journal = service === 'spb' ? await generateReachKeyPair() : null;
+    async function confirmation(nonce) {
+      if (!journal) return confirm(service, session, nonce);
+      const assertion = await mintHomeReachAssertion({
+        instanceId: journal.instanceId,
+        privateKey: journal.privateKey,
+        claims: { scope: 'services.enable', service, nonce },
+      });
+      return confirm(service, session, nonce, {
+        instance: journal.instanceId, assertion, ca_pubkey: journal.publicKeyPem,
+      });
+    }
+    expect((await worker.fetch(await confirmation(NONCE), testEnv)).status).toBe(200);
     const original = await delivered(service, testEnv);
     const nextNonce = '8'.repeat(52);
-    expect((await worker.fetch(confirm(service, session, nextNonce), testEnv)).status).toBe(200);
+    expect((await worker.fetch(await confirmation(nextNonce), testEnv)).status).toBe(200);
     const replacement = await delivered(service, testEnv, nextNonce);
     const tokenKey = service === 'spb' ? 'broker_token' : 'credential';
     expect(replacement[tokenKey]).not.toBe(original[tokenKey]);
@@ -115,7 +128,7 @@ describe('service consent retries preserve the delivered credential', () => {
     await workerEnv.DB.prepare(`CREATE TRIGGER reject_handoff BEFORE INSERT ON service_handoffs
       BEGIN SELECT RAISE(ABORT, 'fixture handoff failure'); END`).run();
     try {
-      const failed = await worker.fetch(confirm(service, session, '9'.repeat(52)), testEnv);
+      const failed = await worker.fetch(await confirmation('9'.repeat(52)), testEnv);
       expect(failed.status).toBe(503);
       await accepted(service, replacement, testEnv);
       const rows = await workerEnv.DB.prepare('SELECT handoff_hash FROM service_handoffs').all();

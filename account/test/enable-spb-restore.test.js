@@ -216,7 +216,7 @@ describe('/enable/backup?intent=restore', () => {
     expect(await rowCount('spb_retired_tokens')).toBe(0);
   });
 
-  it('fails a duplicate restore-confirm nonce instead of reporting a second success', async () => {
+  it('keeps the delivered writer and retirement record intact on duplicate confirmation', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'restore-duplicate-nonce@example.com', testEnv });
     const session = await seedSession(account.accountId, { testEnv });
@@ -238,7 +238,8 @@ describe('/enable/backup?intent=restore', () => {
     expect(first.status).toBe(200);
     expect(second.status).toBe(503);
     expect(await handoffPayload(NONCE_A, testEnv)).toEqual(payload);
-    expect(secondHash).not.toBe(firstHash);
+    expect(secondHash).toBe(firstHash);
+    await expect(rowCount('spb_retired_tokens')).resolves.toBe(1);
     await expect(rowCount('service_handoffs')).resolves.toBe(1);
   });
 

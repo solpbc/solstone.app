@@ -1157,7 +1157,7 @@ describe('service enable proof of possession', () => {
 
   // 7. Mandatory re-consent
   describe('mandatory re-consent', () => {
-    it.each(['spl', 'spb', 'spp', 'sme'])('%s: existing row in own table allows proof-free re-consent', async (svc) => {
+    it.each(['spl', 'spb', 'spp', 'sme'])('%s: proof-free re-consent respects the service replacement policy', async (svc) => {
       const testEnv = makeTestEnv({ SERVICE_ENABLE_PROOF_REQUIRED: 'true' });
       installRelayFetchMock();
       const account = await seedAccount({ testEnv });
@@ -1192,7 +1192,8 @@ describe('service enable proof of possession', () => {
         }),
       }), testEnv);
 
-      expect(res.status).toBe(200);
+      expect(res.status).toBe(svc === 'spb' ? 400 : 200);
+      if (svc === 'spb') expect(await rowCount('service_handoffs')).toBe(0);
       expect(await rowCount(`${svc}_bindings`)).toBe(1);
     });
 

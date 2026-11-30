@@ -1584,7 +1584,7 @@ export async function reserveMcpBridgeBinding(db, { accountId, instanceId, label
   ]);
 }
 
-export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff }) {
+export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false }) {
   const statement = db
     .prepare(
       `INSERT INTO spb_bindings (
@@ -1594,9 +1594,10 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
        ON CONFLICT(account_id, instance_id) DO UPDATE SET
          token_hash = excluded.token_hash,
          last_seen_at = excluded.last_seen_at,
-         lapsed_at = NULL`
+         lapsed_at = NULL
+       WHERE ?`
     )
-    .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId);
+    .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId, allowReplacement ? 1 : 0);
   return runBindingWrite(db, statement, 'spb', { accountId, instanceId, tokenHash, handoff });
 }
 
@@ -1605,24 +1606,26 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
 // A refused binding must not leave a handoff carrying an unusable credential.
 async function runBindingWrite(db, statement, service, { accountId, instanceId, tokenHash, handoff }) {
   if (!handoff) return (await statement.run()).meta.changes > 0;
-  const results = await db.batch([
-    statement,
-    db.prepare(
-      `INSERT INTO service_handoffs (
-         handoff_hash, account_id, service, payload_encrypted, created_at, expires_at
-       ) SELECT ?, ?, ?, ?, ?, ?
-       WHERE EXISTS (SELECT 1 FROM ${service}_bindings
-         WHERE account_id = ? AND instance_id = ? AND token_hash = ?)`
-    ).bind(
-      handoff.handoffHash, accountId, service, handoff.payloadEncrypted, handoff.createdAt, handoff.expiresAt,
-      accountId, instanceId, tokenHash
-    ),
-  ]);
+  const delivery = bindingHandoffStatement(db, service, { accountId, instanceId, tokenHash, handoff });
+  const results = await db.batch([statement, delivery]);
   return results[0].meta.changes > 0 && results[1].meta.changes > 0;
 }
 
-export async function rotateSpbBindingToken(db, { accountId, instanceId, tokenHash, nowMs }) {
-  const results = await db.batch([
+function bindingHandoffStatement(db, service, { accountId, instanceId, tokenHash, handoff }) {
+  return db.prepare(
+    `INSERT INTO service_handoffs (
+       handoff_hash, account_id, service, payload_encrypted, created_at, expires_at
+     ) SELECT ?, ?, ?, ?, ?, ?
+     WHERE EXISTS (SELECT 1 FROM ${service}_bindings
+       WHERE account_id = ? AND instance_id = ? AND token_hash = ?)`
+  ).bind(
+    handoff.handoffHash, accountId, service, handoff.payloadEncrypted, handoff.createdAt, handoff.expiresAt,
+    accountId, instanceId, tokenHash
+  );
+}
+
+export async function rotateSpbBindingToken(db, { accountId, instanceId, tokenHash, nowMs, handoff }) {
+  const statements = [
     db
       .prepare(
         `INSERT INTO spb_retired_tokens (token_hash, account_id, instance_id, retired_at)
@@ -1639,7 +1642,9 @@ export async function rotateSpbBindingToken(db, { accountId, instanceId, tokenHa
          WHERE account_id = ? AND instance_id = ?`
       )
       .bind(tokenHash, nowMs, accountId, instanceId),
-  ]);
+  ];
+  if (handoff) statements.push(bindingHandoffStatement(db, 'spb', { accountId, instanceId, tokenHash, handoff }));
+  const results = await db.batch(statements);
   return results[results.length - 1].meta.changes > 0;
 }
 
