@@ -4,7 +4,7 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { signBackupErasure } from '../src/spb-recovery-proof.js';
 import worker from '../src/index.js';
 import { base64UrlEncode } from '../src/crypto.js';
-import { reserveSpbMint, upsertSpbBinding } from '../src/db.js';
+import { insertSpbMintAudit, reserveSpbMint, upsertSpbBinding } from '../src/db.js';
 import { installS3FetchMock, makeTestEnv, resetDb, seedAccount, seedCredential, seedSession } from './helpers.js';
 
 beforeEach(resetDb);
@@ -105,4 +105,26 @@ it('accepts the owner’s verified earlier passkey and records its counter', asy
   };
   expect((await send('finish', { id, assertion })).status).toBe(202);
   expect(await env.DB.prepare('SELECT counter FROM passkey_credentials WHERE credential_id=?').bind(credentialId).first('counter')).toBe(1);
+});
+
+it('reports the last observed use of each writer without counting a restore or an earlier connection', async () => {
+  const service = makeTestEnv();
+  const { accountId } = await seedAccount({ testEnv: service });
+  const { cookie } = await seedSession(accountId, { testEnv: service });
+  const instanceId = '11111111-1111-1111-1111-111111111111';
+  const start = Date.now() - 10000;
+  await upsertSpbBinding(env.DB, { accountId, instanceId, tokenHash: 'writer', nowMs: start });
+  async function options() {
+    const result = await worker.fetch(new Request('https://services.solstone.app/services/backup/erase/options', {
+      headers: { Cookie: cookie },
+    }), service);
+    expect(result.status).toBe(200);
+    return (await result.json()).backups[0];
+  }
+  expect((await options()).last_seen_at).toBeNull();
+  for (const [offset, scope, outcome] of [[-1, 'operated', 'minted'], [1, 'backup', 'minted'],
+    [2, 'maintenance', 'minted'], [3, 'restore', 'minted'], [4, 'backup', 'refused_entitlement']]) {
+    await insertSpbMintAudit(env.DB, { accountId, instanceId, prefix: null, scope, ttl: 60, outcome, ts: start + offset });
+  }
+  expect(await options()).toMatchObject({ instance_id: instanceId, first_enrolled_at: start, last_seen_at: start + 2 });
 });

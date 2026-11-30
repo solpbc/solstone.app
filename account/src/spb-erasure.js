@@ -20,7 +20,12 @@ export async function handleBackupErasure(req, env, step, ctx) {
   const { account_id: account, id_hash: session } = guard.session;
   if (step === 'options') {
     const [bindings, receipts] = await env.DB.batch([
+      // Only successful writer credential requests show this backup connection
+      // was used. Browsing the restore portal does not make a journal active.
       env.DB.prepare(`SELECT b.instance_id, e.first_enrolled_at, b.lapsed_at,
+        (SELECT max(m.ts) FROM spb_mint_audit m
+          WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.ts >= b.created_at
+          AND m.outcome='minted' AND m.scope IN ('backup','operated','maintenance')) AS last_seen_at,
         EXISTS(SELECT 1 FROM passkey_credentials k WHERE k.account_id=b.account_id
           AND k.revoked_at IS NULL AND k.created_at < e.first_enrolled_at) AS passkey,
         (b.recovery_verifier IS NOT NULL AND b.recovery_key_object IS NOT NULL) AS recovery_key

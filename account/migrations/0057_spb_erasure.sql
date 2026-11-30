@@ -34,3 +34,6 @@ CREATE TABLE IF NOT EXISTS spb_erasures (
 );
 CREATE UNIQUE INDEX IF NOT EXISTS idx_spb_one_pending_erase ON spb_erasures(account_id, instance_id) WHERE verified_at IS NULL;
 CREATE INDEX IF NOT EXISTS idx_spb_due_erase ON spb_erasures(safe_after) WHERE verified_at IS NULL;
+
+CREATE INDEX IF NOT EXISTS idx_spb_writer_last_seen ON spb_mint_audit(account_id, instance_id, ts DESC)
+  WHERE outcome='minted' AND scope IN ('backup','operated','maintenance');

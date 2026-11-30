@@ -636,3 +636,6 @@ CREATE TABLE IF NOT EXISTS solstone_me_dns_capacity_alerts (
   slot TEXT PRIMARY KEY CHECK (slot = 'capacity'),
   alerted_at INTEGER NOT NULL
 );
+
+CREATE INDEX IF NOT EXISTS idx_spb_writer_last_seen ON spb_mint_audit(account_id, instance_id, ts DESC)
+  WHERE outcome='minted' AND scope IN ('backup','operated','maintenance');
