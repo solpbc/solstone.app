@@ -260,6 +260,10 @@ const TABLES = [
     omitted('token_hash', t('account.transparency.brokerauthenticationhash')),
     exported('lapsed_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 130, description: t('account.transparency.journalsconnectedencryptedbackup') }),
+  table('spb_enrollments', 'account_id', 'direct_owner_purge', 'exportable', [
+    omitted('account_id', t('account.transparency.internalownerrelation')), exported('instance_id'),
+    exported('first_enrolled_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+  ], { deletionOrder: 131, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_retired_tokens', 'account_id', 'direct_owner_purge', 'transient_auth_rate', [
     omitted('token_hash', t('account.transparency.retiredbrokerauthenticationhash')), omitted('account_id', t('account.transparency.internalownerrelation')),
     omitted('instance_id', t('account.transparency.retiredauthenticationcoordinate')), omitted('retired_at', t('account.transparency.transientauthenticationstate'), 'transient_deletion'),

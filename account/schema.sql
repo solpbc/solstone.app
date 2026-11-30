@@ -304,6 +304,13 @@ CREATE UNIQUE INDEX IF NOT EXISTS idx_spb_bindings_token_hash
   ON spb_bindings(token_hash)
   WHERE token_hash IS NOT NULL;
 
+CREATE TABLE IF NOT EXISTS spb_enrollments (
+  account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+  instance_id TEXT NOT NULL,
+  first_enrolled_at INTEGER,
+  PRIMARY KEY (account_id, instance_id)
+);
+
 -- spb_retired_tokens: captures a binding's old token_hash at rotation time so a
 -- stranded device presenting it gets a diagnosable 401 instead of a generic
 -- invalid_token. See migration 0027.

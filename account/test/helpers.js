@@ -227,6 +227,7 @@ export async function resetDb() {
     'mcp_bridge_hostname_ledger',
     'spl_bindings',
     'spb_bindings',
+    'spb_enrollments',
     'spb_retired_tokens',
     'spp_bindings',
     'sme_bindings',

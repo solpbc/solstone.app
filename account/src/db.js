@@ -1598,7 +1598,19 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
        WHERE ?`
     )
     .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId, allowReplacement ? 1 : 0);
-  return runBindingWrite(db, statement, 'spb', { accountId, instanceId, tokenHash, handoff });
+  const enrollment = db.prepare(
+    `INSERT INTO spb_enrollments (account_id, instance_id, first_enrolled_at)
+     SELECT b.account_id, b.instance_id,
+       CASE WHEN EXISTS (SELECT 1 FROM spb_sweep_audit s
+                         WHERE s.account_id = b.account_id AND s.instance_id = b.instance_id)
+            THEN NULL ELSE b.created_at END
+     FROM spb_bindings b WHERE b.account_id = ? AND b.instance_id = ? AND b.token_hash = ?
+     ON CONFLICT(account_id, instance_id) DO NOTHING`
+  ).bind(accountId, instanceId, tokenHash);
+  const writes = [statement, enrollment];
+  if (handoff) writes.push(bindingHandoffStatement(db, 'spb', { accountId, instanceId, tokenHash, handoff }));
+  const results = await db.batch(writes);
+  return results[0].meta.changes > 0 && (!handoff || results[2].meta.changes > 0);
 }
 
 // Credential replacement and delivery commit together. A duplicate handoff INSERT
