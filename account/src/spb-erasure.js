@@ -42,6 +42,7 @@ export async function handleBackupErasure(req, env, step, ctx) {
     if (receipt) return reply(200, receipt);
     if (step === 'status') return reply(404, { error: 'unknown_receipt' });
   }
+  if (env.SPB_SWEEP_ENABLED !== 'true') return reply(503, { error: 'erasure_unavailable' });
   try {
     await checkProofRateLimit(env, { accountId: account, ip: req.headers.get('CF-Connecting-IP'),
       purpose: 'backup-erasure', nowMs: guard.nowMs });

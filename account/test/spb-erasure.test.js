@@ -41,7 +41,11 @@ it('accepts one recovery-key proof for one journal and keeps its delivery receip
     method:'POST', headers:{ Cookie:cookie, Origin:'https://services.solstone.app','Content-Type':'application/json' },
     body:JSON.stringify({instance_id:selected,...data}),
   }), service);
-  const start = await send('start',{method:'recovery_key',ack_sole_copy:true});
+  const request = { method: 'recovery_key', ack_sole_copy: true };
+  service.SPB_SWEEP_ENABLED = 'false';
+  expect((await send('start', request)).status).toBe(503);
+  service.SPB_SWEEP_ENABLED = 'true';
+  const start = await send('start', request);
   expect(start.status).toBe(200);
   const { id, challenge } = await start.json();
   const signature = base64UrlEncode(new Uint8Array(await crypto.subtle.sign('Ed25519', pair.privateKey,
