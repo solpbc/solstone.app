@@ -49,7 +49,7 @@ describe('migration 0035 account deletion proofs credential-change purpose', () 
   it('keeps the rebuilt table and lookup index byte-identical to canonical schema', async () => {
     await applyThrough('0035_account_deletion_proofs_credential_change.sql');
     expect(normalizedTableBlock(migration, 'account_deletion_proofs_new').replaceAll('account_deletion_proofs_new', 'account_deletion_proofs'))
-      .toBe(normalizedTableBlock(schema, 'account_deletion_proofs'));
+      .toBe(normalizedTableBlock(schema, 'account_deletion_proofs').replace('  signing_credential_id TEXT,\n', ''));
     expect(normalizedIndex(migration, 'idx_account_deletion_proofs_lookup'))
       .toBe(normalizedIndex(schema, 'idx_account_deletion_proofs_lookup'));
   });

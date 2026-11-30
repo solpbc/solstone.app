@@ -279,12 +279,14 @@ const TABLES = [
     omitted('status_token_hash', t('account.transparency.clearedatcompletion'), 'transient_deletion'), retained('completed_at', t('account.transparency.retainedcompletiontime')),
     retained('cancelled_at', t('account.transparency.retainedcancellationtime')), retained('last_error_code', t('account.transparency.retainedlastboundederrorcategory')),
     retained('last_error_at', t('account.transparency.retainedlasterrortime')), retained('stripe_purge_state', t('account.transparency.retainedbillingdeletiondisposition')),
+    omitted('signing_passkey_created_at', t('account.transparency.transientproofstate'), 'transient_deletion'),
     retained('stripe_purge_attempted_at', t('account.transparency.retainedbillingdeletionattempttime')),
   ], {
     description: t('account.transparency.completeddeletionrecordkeptwithoutanautomatic'),
     retainedMechanics: { has_expires_at: false, phase_on_complete: 'complete' },
   }),
   table('account_deletion_proofs', 'account_id', 'direct_owner_purge', 'deletion_machinery', [
+    omitted('signing_credential_id', t('account.transparency.transientproofstate'), 'transient_deletion'),
     omitted('token_hash', t('account.transparency.proofauthenticationhash')), omitted('account_id', t('account.transparency.internalownerrelation')),
     omitted('session_id_hash', t('account.transparency.sessionauthenticationhash')), omitted('purpose', t('account.transparency.transientproofstate'), 'transient_deletion'),
     omitted('method', t('account.transparency.transientproofstate'), 'transient_deletion'), omitted('issued_at', t('account.transparency.transientproofstate'), 'transient_deletion'),

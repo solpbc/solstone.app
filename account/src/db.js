@@ -554,14 +554,14 @@ export async function requireFreshProof(db, { accountId, sessionIdHash, purpose 
   };
 }
 
-export async function markDeletionProofVerified(db, { tokenHash, nowMs }) {
+export async function markDeletionProofVerified(db, { tokenHash, nowMs, signingCredentialId = null }) {
   const result = await db
     .prepare(
       `UPDATE account_deletion_proofs
-       SET verified = 1
-       WHERE token_hash = ? AND consumed = 0 AND expires_at > ?`
+       SET verified = 1, signing_credential_id = ?
+       WHERE token_hash = ? AND verified = 0 AND consumed = 0 AND expires_at > ?`
     )
-    .bind(tokenHash, nowMs)
+    .bind(signingCredentialId, tokenHash, nowMs)
     .run();
   return result?.meta?.changes === 1;
 }
@@ -619,9 +619,16 @@ export async function consumeProofsAndCreateDeletionRequest(db, {
     .prepare(
       `INSERT INTO account_deletions (
          operation_id, account_id, phase, requested_at, cancellation_deadline_at,
-         next_attempt_at, attempt_count, status_token_hash
+         next_attempt_at, attempt_count, status_token_hash, signing_passkey_created_at
        )
-       SELECT ?, ?, 'requested', ?, ?, ?, 0, ?
+       SELECT ?, ?, 'requested', ?, ?, ?, 0, ?, (
+         SELECT c.created_at FROM account_deletion_proofs p
+         JOIN passkey_credentials c ON c.credential_id = p.signing_credential_id AND c.account_id = p.account_id
+         WHERE p.token_hash IN (${proofTokenHashes.map(() => '?').join(',') || 'NULL'})
+           AND p.account_id = ? AND p.session_id_hash = ? AND p.purpose = 'delete'
+           AND p.method = 'passkey' AND p.verified = 1 AND p.consumed = 0
+           AND p.expires_at > ? AND c.revoked_at IS NULL
+       )
        WHERE ${proofGuard.sql}`
     )
     .bind(
@@ -631,6 +638,7 @@ export async function consumeProofsAndCreateDeletionRequest(db, {
       cancellationDeadlineAt,
       requestedAt,
       statusTokenHash,
+      ...proofTokenHashes, accountId, sessionIdHash, requestedAt,
       ...proofGuard.bindings,
     );
   const proofStatements = proofTokenHashes.map((tokenHash) => db
@@ -669,6 +677,7 @@ export async function consumeProofsAndCancelDeletionRequest(db, {
     .prepare(
       `UPDATE account_deletions
        SET phase = 'cancelled', cancelled_at = ?, lease_token = NULL, lease_expires_at = NULL,
+           signing_passkey_created_at = NULL,
            snapshot_encrypted = NULL, snapshot_digest = NULL
        WHERE operation_id = ? AND account_id = ?
          AND phase IN ('requested', 'frozen')

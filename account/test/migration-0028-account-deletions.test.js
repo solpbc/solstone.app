@@ -70,6 +70,8 @@ function deletionSchemaBlock(source) {
 
 function normalizedDeletionSchemaBlock(source) {
   return deletionSchemaBlock(source)
+    // Migration 0056 adds the closure signer timestamp.
+    .replace(",\n  signing_passkey_created_at INTEGER\n", "\n")
     .replace(
     /CREATE TABLE IF NOT EXISTS account_deletion_service_ops \([\s\S]*?\n\);\n\nCREATE INDEX IF NOT EXISTS idx_account_deletion_service_ops_due\n  ON account_deletion_service_ops\(operation_id, state, next_attempt_at\);\n\n/,
     '',

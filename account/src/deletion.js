@@ -190,7 +190,10 @@ export async function finishPasskeyProof(env, { accountId, sessionIdHash, purpos
     verification.authenticationInfo?.newCounter ?? credential.counter ?? 0,
     nowMs
   );
-  const verified = await markDeletionProofVerified(env.DB, { tokenHash: proof.token_hash, nowMs });
+  const verified = await markDeletionProofVerified(env.DB, {
+    tokenHash: proof.token_hash, nowMs,
+    signingCredentialId: purpose === 'delete' ? credential.credential_id : null,
+  });
   return verified ? { ok: true } : { ok: false, reason: 'proof_expired' };
 }
 

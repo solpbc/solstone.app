@@ -351,7 +351,8 @@ CREATE TABLE IF NOT EXISTS account_deletions (
   last_error_code TEXT,
   last_error_at INTEGER,
   stripe_purge_state TEXT,
-  stripe_purge_attempted_at INTEGER
+  stripe_purge_attempted_at INTEGER,
+  signing_passkey_created_at INTEGER
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS idx_account_deletions_active_account_id
@@ -377,6 +378,7 @@ CREATE TABLE IF NOT EXISTS account_deletion_proofs (
   attempt_count INTEGER NOT NULL DEFAULT 0,
   otp_code_hash TEXT,
   passkey_challenge TEXT,
+  signing_credential_id TEXT,
   CHECK (
     (method = 'otp' AND otp_code_hash IS NOT NULL AND passkey_challenge IS NULL) OR
     (method = 'passkey' AND otp_code_hash IS NULL AND passkey_challenge IS NOT NULL)

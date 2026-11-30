@@ -10,7 +10,7 @@ vi.mock('@simplewebauthn/server', () => ({
 
 import { generateAuthenticationOptions, verifyAuthenticationResponse } from '@simplewebauthn/server';
 import { finishPasskeyProof, startEmailProof, startPasskeyProof, verifyEmailProof } from '../src/deletion.js';
-import { createDeletionProof, requireFreshProof } from '../src/db.js';
+import { consumeProofsAndCreateDeletionRequest, createDeletionProof, requireFreshProof } from '../src/db.js';
 import { makeTestEnv, resetDb, seedAccount, seedCredential } from './helpers.js';
 
 describe('deletion step-up proofs', () => {
@@ -35,7 +35,7 @@ describe('deletion step-up proofs', () => {
   it('requires a fresh user-verified passkey assertion for an active passkey', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ testEnv });
-    await seedCredential({ accountId: account.accountId, credentialId: 'credential', testEnv });
+    await seedCredential({ accountId: account.accountId, credentialId: 'credential', createdAt: 200, testEnv });
     const started = await startPasskeyProof(testEnv, { accountId: account.accountId, sessionIdHash: 'session', purpose: 'delete', ip: '203.0.113.2' });
     expect(started.options.challenge).toBe('delete-challenge');
     await expect(finishPasskeyProof(testEnv, {
@@ -43,6 +43,19 @@ describe('deletion step-up proofs', () => {
       assertionResponse: assertion('delete-challenge', 'credential'),
     })).resolves.toEqual({ ok: true });
     expect(verifyAuthenticationResponse).toHaveBeenCalledWith(expect.objectContaining({ requireUserVerification: true }));
+    await seedCredential({ accountId: account.accountId, credentialId: 'an-older-credential', createdAt: 100 });
+    const nowMs = Date.now();
+    await createDeletionProof(testEnv.DB, {
+      tokenHash: 'otp', accountId: account.accountId, sessionIdHash: 'session', purpose: 'delete',
+      method: 'otp', issuedAt: nowMs, expiresAt: nowMs + 60000, otpCodeHash: 'otp-hash', verified: true,
+    });
+    const fresh = await requireFreshProof(testEnv.DB, { accountId: account.accountId, sessionIdHash: 'session', purpose: 'delete' });
+    expect((await consumeProofsAndCreateDeletionRequest(testEnv.DB, {
+      proofTokenHashes: fresh.proofTokenHashes, accountId: account.accountId, sessionIdHash: 'session',
+      operationId: 'closure', statusTokenHash: 'status', requestedAt: nowMs, cancellationDeadlineAt: nowMs + 1000,
+    })).created).toBe(true);
+    expect(await testEnv.DB.prepare('SELECT signing_passkey_created_at FROM account_deletions').first())
+      .toEqual({ signing_passkey_created_at: 200 });
   });
 
   it('bounds OTP proof starts by account and IP rate buckets', async () => {
