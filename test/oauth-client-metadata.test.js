@@ -35,7 +35,7 @@ test("ATProto OAuth client metadata matches the native public client contract", 
     "http://[::1]/callback",
     "app.solstone:/callback",
   ]);
-  assert.equal(doc.scope, "atproto include:app.solstone.authSocial blob:image/*");
+  assert.equal(doc.scope, "atproto include:app.solstone.authSocial include:org.atgrp.authParticipate blob:image/*");
   assert.equal(doc.token_endpoint_auth_method, "none");
   assert.equal(doc.dpop_bound_access_tokens, true);
 });

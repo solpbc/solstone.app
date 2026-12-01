@@ -12,7 +12,7 @@
     "http://[::1]/callback",
     "app.solstone:/callback"
   ],
-  "scope": "atproto include:app.solstone.authSocial blob:image/*",
+  "scope": "atproto include:app.solstone.authSocial include:org.atgrp.authParticipate blob:image/*",
   "token_endpoint_auth_method": "none",
   "dpop_bound_access_tokens": true
 }
