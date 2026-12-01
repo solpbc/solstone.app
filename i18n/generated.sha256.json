@@ -3478,7 +3478,7 @@
   "catalog/translations/it/websites.ftl": "ec4bb030591fa395c41da0f1b6345289ddb0e03fbc129fa2da7ef9f84be56ac7",
   "catalog/translations/te/portal-small.ftl": "3236fa5e626a2adc1225dfa5df4fc28a473153dacf1e9257add47464723c4f8d",
   "catalog/translations/te/websites.ftl": "05f4921d220de6fb099f56cd76b95e960ede290853a2b8a18497a6f46632c6a3",
-  "compiler.json": "0027d8eb93a637ad9ee08287ba13458a6fea86810ad78ebe01c6c54f28a3ca1a",
+  "compiler.json": "e2b0de4ac52acbed79a890edb94d764a81a18615563fc55b4a4c6d869db66e94",
   "generated/esm/account/api.mjs": "43773ae5aae6f34f93da2e479f1d7688f50d5baf29f706a9086e908ea800aa86",
   "generated/esm/account/catalogs.mjs": "be15a107105c2f118f4c23458a27867759b529854d98bfdb6aa8f7765a2f640d",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
