@@ -1,4 +1,4 @@
-import { backupHoldFor, claimClosureLapses, closureBackupSchedule, freezeBackupHolds } from './spb-closure.js';
+import { ACCOUNT_CANCELLATION_WINDOW_MS, backupHoldFor, claimClosureLapses, closureBackupSchedule, freezeBackupHolds } from './spb-closure.js';
 import { t } from '../../i18n/account.mjs';
 
 import {
@@ -61,7 +61,6 @@ import { rateBucketFamily } from './owner-data-inventory.js';
 import { loadMenuContext, requireSignedInSession, signedInHtml } from './settings.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 
-const CANCELLATION_WINDOW_MS = 72 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
 const PROOF_MAX_ATTEMPTS = 5;
 const PROOF_ACCOUNT_LIMIT = 10;
@@ -225,8 +224,8 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
   });
   const protectedDates = new Map(schedules.filter(row => row.disposition === 'protected')
     .map(row => [row.instance_id, row.deadline_at]));
-  const holds = spb.filter(row => protectedDates.has(row.instance_id))
-    .map(row => backupHoldFor(accountId, row, protectedDates.get(row.instance_id)));
+  const holds = await Promise.all(spb.filter(row => protectedDates.has(row.instance_id))
+    .map(row => backupHoldFor(env.DB, accountId, row, protectedDates.get(row.instance_id))));
   const mailboxHashes = await Promise.all(verifiedEmails.map(address => hashWithPepper(address.trim().toLowerCase(), env)));
   if (holds.length && !mailboxHashes.length) throw new Error('closure recovery mailbox unavailable');
   const snapshot = JSON.stringify({
@@ -288,7 +287,7 @@ export async function storedClosureSchedule(env, row) {
   const kept = new Map(holds.map((hold) => [hold.instance_id, Number(hold.available_until)]));
   return schedule.map((entry) => {
     if (kept.has(entry.instance_id)) return { ...entry, disposition: 'protected', deadline_at: kept.get(entry.instance_id) };
-    if (entry.disposition === 'protected') return { ...entry, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at };
+    if (row.phase !== 'requested' && entry.disposition === 'protected') return { ...entry, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at };
     return entry;
   });
 }
@@ -511,7 +510,7 @@ export async function handleDeletionConfirm(req, env) {
       operationId,
       statusTokenHash,
       requestedAt,
-      cancellationDeadlineAt: requestedAt + CANCELLATION_WINDOW_MS,
+      cancellationDeadlineAt: requestedAt + ACCOUNT_CANCELLATION_WINDOW_MS,
     });
   } catch (error) {
     if (isUniqueViolation(error)) return refusal(409, t('account.deletion.youvealreadyaskedcloseyoursign'));

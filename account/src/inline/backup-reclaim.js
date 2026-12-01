@@ -72,7 +72,7 @@ export const BACKUP_RECLAIM_JS = `(function () {
 
   function show(access, button) {
     var id = slug(button.dataset.instanceId);
-    var file = 'solstone-backup-' + id + '.conf';
+    var file = 'solstone-backup-' + id + '-' + crypto.randomUUID().slice(0, 8) + '.conf';
     var folder = 'solstone-backup-' + id;
     var target = 'solstone-journal-' + id;
     var path = String(access.bucket) + '/' + String(access.prefix).replace(/^\\/+/, '');
@@ -88,9 +88,9 @@ export const BACKUP_RECLAIM_JS = `(function () {
     document.getElementById('reclaim-cmd-copy').textContent =
       'rclone --config ' + file + ' copy solstone-backup:' + path + ' ' + folder;
     document.getElementById('reclaim-cmd-restore').textContent =
-      'restic -r ' + folder + ' restore latest --tag= --target ' + target;
-    // The empty tag picks the newest journal snapshot, not a newer offload archive in the same
-    // repository. The journal lands under the path it had on the old computer, so the owner
+      'restic -r ' + folder + ' restore latest --tag= --tag solstone-kept-before-restore --target ' + target;
+    // Include both ordinary and retained journal snapshots. Offload archives in the same
+    // repository are skipped. The journal lands under the path it had on the old computer, so the owner
     // finishes the path after the restore folder.
     document.getElementById('reclaim-cmd-setup').textContent =
       'solstone journal setup --accept-existing-journal --journal ' + target + '/';

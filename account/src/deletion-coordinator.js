@@ -5,7 +5,7 @@ import { applyDeletionHold, refundRenewedYearsAtPurge, runOwedKeepRestores } fro
 import { DELETION_SERVICES } from './deletion-services.js';
 import { mintScopedCredential } from './r2-credential.js';
 import { listMultipartUploads, listObjectsV2 } from './s3.js';
-import { prefixFor } from './spb-broker.js';
+import { repositoryPrefix } from './spb-broker.js';
 import { drainMultipartUploads, drainObjects } from './spb-sweep.js';
 import { deleteStripeCustomer } from './stripe.js';
 import { ownerDeletionPlan, RATE_BUCKET_FAMILIES } from './owner-data-inventory.js';
@@ -172,7 +172,7 @@ async function advanceDeletionBackupPurge(env, deletion, nowMs) {
   try {
     for (const instanceId of instanceIds) {
       if (protectedInstances.has(instanceId)) continue;
-      const prefix = prefixFor(deletion.account_id, instanceId, Object.hasOwn(generations, instanceId) ? generations[instanceId] : null);
+      const prefix = await repositoryPrefix(env.DB, deletion.account_id, instanceId, Object.hasOwn(generations, instanceId) ? generations[instanceId] : null);
       const credential = await mintScopedCredential(env, {
         prefix,
         scope: 'maintenance',

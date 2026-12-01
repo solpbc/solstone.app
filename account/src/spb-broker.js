@@ -55,7 +55,7 @@ export async function handleBackupCredentials(req, env, ctx) {
 
     const accountId = binding.account_id;
     const instanceId = binding.instance_id;
-    const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
+    const prefix = await repositoryPrefix(env.DB, accountId, instanceId, binding.repository_generation);
     const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
     if (!isSpbEntitledToServe(entitlement, nowSeconds, env)) {
       await audit(env, {
@@ -140,6 +140,7 @@ export async function handleBackupCredentials(req, env, ctx) {
 
     return json({
       ...(req.headers.get('X-Solstone-Backup-Proof') === '1' && !provisional ? { recovery_verifier_protocol: 1 } : {}),
+      ...(prefix !== prefixFor(accountId, instanceId, binding.repository_generation) ? { reconnected_repository: true } : {}),
       access_key_id: accessKeyId,
       secret_access_key: secretAccessKey,
       session_token: sessionToken,
@@ -184,6 +185,12 @@ async function readJson(req) {
   } catch {
     return null;
   }
+}
+
+export async function repositoryPrefix(db, accountId, instanceId, generation=null) {
+  const root = await db.prepare(`SELECT prefix FROM spb_reconnected_roots
+    WHERE account_id=? AND instance_id=? AND generation=?`).bind(accountId,instanceId,generation ?? '').first();
+  return root?.prefix ?? prefixFor(accountId,instanceId,generation);
 }
 
 export function prefixFor(accountId, instanceId, repositoryGeneration = null) {

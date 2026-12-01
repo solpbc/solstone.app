@@ -2,12 +2,14 @@ import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
 import { encryptEmail } from '../src/crypto.js';
+import { runSpbEraseJobs, runSpbLapseSweep } from '../src/spb-sweep.js';
 import { prefixFor } from '../src/spb-broker.js';
 import {
   installS3FetchMock,
   makeTestEnv,
   resetDb,
   seedAccount,
+  seedSpbBinding,
 } from './helpers.js';
 
 const NOW = 1_700_000_000_000;
@@ -22,6 +24,31 @@ describe('deletion backup purge', () => {
     vi.useRealTimers();
   });
 
+  it.each(['lapse','selected','closure'])('erases only the reconnected physical repository on %s',async method => {
+    const env = makeTestEnv();
+    const owner = await seedAccount({testEnv:env});
+    const physical = 'users/previous-signin/repositories/recovered/';
+    const ordinary = prefixFor(owner.accountId,INSTANCE_ID);
+    const sibling = prefixFor(owner.accountId,'sibling');
+    await seedSpbBinding({accountId:owner.accountId,instanceId:INSTANCE_ID,createdAt:100,lapsedAt:100});
+    await env.DB.prepare('INSERT INTO spb_enrollments VALUES (?,?,NULL,NULL)').bind(owner.accountId,INSTANCE_ID).run();
+    await env.DB.prepare("INSERT INTO spb_reconnected_roots VALUES(?,?,'',?,NULL)").bind(owner.accountId,INSTANCE_ID,physical).run();
+    const markers = Object.fromEntries([physical,ordinary,sibling].map(p => [p,[p+'marker']]));
+    const store = installBackupS3State(env,{objectsByPrefix:markers});
+    if (method === 'lapse') {
+      await runSpbLapseSweep(env,undefined,NOW);
+    } else if (method === 'selected') {
+      await env.DB.prepare(`INSERT INTO spb_erasures(id,account_id,instance_id,binding_created_at,method,accepted_at,safe_after)
+        VALUES('confirmed',?,?,100,'recovery_key',100,100)`).bind(owner.accountId,INSTANCE_ID).run();
+      await runSpbEraseJobs(env,undefined,NOW);
+    } else {
+      await purgingDeletion(env,owner.accountId,{frozenAt:NOW-1,nextAttemptAt:NOW});
+      expect((await runAccountDeletionCoordinator(env,NOW)).backup).toBe('complete');
+    }
+    expect(store.objectState.get(physical)).toEqual([]);
+    expect(store.objectState.get(ordinary)).toEqual(markers[ordinary]);
+    expect(store.objectState.get(sibling)).toEqual(markers[sibling]);
+  });
   it('drains paginated backup objects and records a fresh empty verification', async () => {
     const env = makeTestEnv();
     const account = await seedAccount({ email: 'backup-paged@example.com', testEnv: env });

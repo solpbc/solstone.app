@@ -1314,10 +1314,10 @@ export async function upsertStripeCustomer(db, { accountId, stripeCustomerId, no
 // account already holds is refused while that account is active; an account under deletion no
 // longer holds it, and a finished deletion has already removed its binding. `table` is one of
 // the binding tables below and is never request input. Each writer returns whether it wrote.
-function otherActiveBindingSql(table) {
+function otherActiveBindingSql(table, instance = '?', account = '?') {
   return `EXISTS (
     SELECT 1 FROM ${table} other
-    WHERE other.instance_id = ? AND other.account_id != ?
+    WHERE other.instance_id = ${instance} AND other.account_id != ${account}
       AND NOT EXISTS (
         SELECT 1 FROM account_deletions d
         WHERE d.account_id = other.account_id AND d.phase IN ('requested', 'frozen', 'purging')
@@ -1597,23 +1597,36 @@ export async function reserveMcpBridgeBinding(db, { accountId, instanceId, label
   ]);
 }
 
-export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false, repositoryGeneration = null }) {
-  const statement = db
-    .prepare(
-      `INSERT INTO spb_bindings (
-         account_id, instance_id, created_at, last_seen_at, token_hash, lapsed_at
-       ) SELECT ?, ?, ?, ?, ?, NULL
-       WHERE NOT ${otherActiveBindingSql('spb_bindings')}
-         AND (SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?) IS ?
-         AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ? AND instance_id = ? AND verified_at IS NULL)
-         AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ? AND phase IN ('requested','frozen','purging'))
-       ON CONFLICT(account_id, instance_id) DO UPDATE SET
-         token_hash = excluded.token_hash,
-         last_seen_at = excluded.last_seen_at,
-         lapsed_at = NULL
-       WHERE ?`
-    )
-    .bind(accountId, instanceId, nowMs, nowMs, tokenHash, instanceId, accountId, accountId, instanceId, repositoryGeneration, accountId, instanceId, accountId, allowReplacement ? 1 : 0);
+export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false, repositoryGeneration = null, reclaim = null }) {
+  const statement = db.prepare(
+    `INSERT INTO spb_bindings (account_id, instance_id, created_at, last_seen_at, token_hash, lapsed_at)
+     SELECT ?1, ?2, ?3, ?3, ?4, NULL
+     WHERE (?5 IS NULL OR EXISTS (
+       SELECT 1 FROM spb_closure_backups h
+       WHERE h.id = ?5 AND h.prefix = ?6 AND h.instance_id = ?2
+         AND h.available_until > ?3 AND h.lease_id IS NULL
+         AND EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id = ?1 AND t.service = 'spb_hosted'
+              AND (t.status = 'active' OR (t.status = 'past_due' AND coalesce(t.current_period_end, 0) + ?8 >= ?9)))
+         AND EXISTS (SELECT 1 FROM json_each(h.mailbox_hashes) WHERE value = ?7)
+         AND EXISTS (SELECT 1 FROM account_emails WHERE account_id = ?1 AND address_lower_hash = ?7 AND verified_at IS NOT NULL)
+         AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE account_id = ?1 AND instance_id = ?2)))
+       AND NOT EXISTS (SELECT 1 FROM spb_bindings original JOIN account_deletions closing ON closing.account_id = original.account_id
+         WHERE original.instance_id = ?2 AND original.account_id <> ?1 AND closing.phase = 'requested')
+       AND NOT EXISTS (SELECT 1 FROM spb_closure_backups h
+         WHERE h.instance_id = ?2 AND h.available_until > ?3 AND h.id IS NOT ?5
+           AND NOT EXISTS (SELECT 1 FROM spb_bindings mine WHERE mine.account_id = ?1 AND mine.instance_id = h.instance_id))
+       AND NOT ${otherActiveBindingSql('spb_bindings', '?2', '?1')}
+       AND (SELECT repository_generation FROM spb_enrollments WHERE account_id = ?1 AND instance_id = ?2) IS ?10
+       AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ?1 AND instance_id = ?2 AND verified_at IS NULL)
+       AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1 AND phase IN ('requested','frozen','purging'))
+     ON CONFLICT(account_id, instance_id) DO UPDATE SET
+       token_hash = excluded.token_hash, last_seen_at = excluded.last_seen_at, lapsed_at = NULL
+     WHERE ?11`
+  ).bind(
+    accountId, instanceId, nowMs, tokenHash, reclaim?.id ?? null, reclaim?.prefix ?? null,
+    reclaim?.mailbox ?? null, reclaim?.graceSeconds ?? 0, Math.floor(nowMs / 1000),
+    repositoryGeneration, allowReplacement ? 1 : 0,
+  );
   const enrollment = db.prepare(
     `INSERT INTO spb_enrollments (account_id, instance_id, first_enrolled_at)
      SELECT b.account_id, b.instance_id,
@@ -1625,6 +1638,20 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
   ).bind(accountId, instanceId, tokenHash);
   const writes = [statement, enrollment];
   if (handoff) writes.push(bindingHandoffStatement(db, 'spb', { accountId, instanceId, tokenHash, handoff }));
+  if (reclaim) {
+    const granted = 'EXISTS (SELECT 1 FROM spb_bindings WHERE account_id=? AND instance_id=? AND token_hash=?)';
+    const identity = [accountId,instanceId,tokenHash];
+    writes.push(
+      db.prepare(`INSERT INTO spb_reconnected_roots(account_id,instance_id,generation,prefix,original_started_at)
+        SELECT ?,?,?,prefix,original_started_at FROM spb_closure_backups WHERE id=? AND ${granted}`)
+        .bind(accountId,instanceId,repositoryGeneration ?? '',reclaim.id,...identity),
+      // A credential registered on another sign-in never predates this
+      // repository's trust relationship with its original sign-in.
+      db.prepare(`UPDATE spb_enrollments SET first_enrolled_at=NULL WHERE account_id=? AND instance_id=? AND ${granted}`)
+        .bind(accountId,instanceId,...identity),
+      db.prepare(`DELETE FROM spb_closure_backups WHERE id=? AND ${granted}`).bind(reclaim.id,...identity),
+    );
+  }
   const results = await db.batch(writes);
   return results[0].meta.changes > 0 && (!handoff || results[2].meta.changes > 0);
 }
@@ -1733,7 +1760,8 @@ export async function listSplBindings(db, accountId) {
 export async function listSpbBindings(db, accountId) {
   const { results } = await db
     .prepare(
-      `SELECT b.instance_id, b.created_at, e.repository_generation
+      `SELECT b.instance_id, b.created_at, e.repository_generation, coalesce(e.first_enrolled_at, (SELECT r.original_started_at FROM spb_reconnected_roots r
+        WHERE r.account_id=b.account_id AND r.instance_id=b.instance_id AND r.generation=coalesce(e.repository_generation,''))) AS original_started_at
        FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
        WHERE b.account_id = ?
        ORDER BY b.created_at ASC, b.instance_id ASC`
@@ -2545,7 +2573,8 @@ export const spbLastSeenSql = `(SELECT max(m.ts) FROM spb_mint_audit m
 
 export async function listSpbEraseOptions(db, accountId) {
   const [bindings, receipts] = await db.batch([
-    db.prepare(`SELECT b.instance_id, e.first_enrolled_at, b.lapsed_at, ${spbLastSeenSql},
+    db.prepare(`SELECT b.instance_id, coalesce(e.first_enrolled_at, (SELECT r.original_started_at FROM spb_reconnected_roots r
+        WHERE r.account_id=b.account_id AND r.instance_id=b.instance_id AND r.generation=coalesce(e.repository_generation,''))) AS first_enrolled_at, b.lapsed_at, ${spbLastSeenSql},
       EXISTS(SELECT 1 FROM passkey_credentials k WHERE k.account_id=b.account_id
         AND k.revoked_at IS NULL AND k.created_at < e.first_enrolled_at) AS passkey,
       (b.recovery_verifier IS NOT NULL AND b.recovery_key_object IS NOT NULL) AS recovery_key

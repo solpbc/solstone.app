@@ -210,6 +210,7 @@ export function makeFakeKv() {
 
 export async function resetDb() {
   const drops = [
+    'spb_reconnected_roots',
     'spb_closure_backups',
     'account_deletion_completions',
     'account_deletion_service_ops',
