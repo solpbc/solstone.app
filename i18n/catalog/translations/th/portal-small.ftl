@@ -896,7 +896,7 @@ account.portal.ifyourjournalstillshows = หาก journal ของคุณย
 
 account.portal.itsonefilewhatsheld = ไฟล์เดียวนี้รวมข้อมูลที่เก็บไว้สำหรับข้อมูลการลงชื่อเข้าใช้ของคุณ เราจะส่งรหัสทางอีเมลเพื่อยืนยันว่าเป็นคุณ และให้ใช้พาสคีย์ยืนยันด้วยหากคุณมี
 
-account.portal.iunderstand = ฉันเข้าใจ
+account.portal.iunderstand = เข้าใจแล้ว
 
 account.portal.journal = journal
 
@@ -1232,7 +1232,7 @@ account.scout.testerprogram = · โครงการสำหรับผู�
 
 account.scout.yourjournaldoesthechecking = journal ของคุณเป็นผู้ตรวจสอบ
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = journal ของคุณต้องตรวจสอบบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ก็จะไม่ส่ง
+account.scout.yourjournalmustverifytheservicebeforeanythingi = journal ของคุณต้องยืนยันบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ ก็จะไม่ส่ง
 
 account.scout.yourservices = บริการของคุณ
 
@@ -1352,7 +1352,7 @@ account.services.ifyourerestoringajournalreturntoitandstartther = หากก�
 
 account.services.ifyourjournalcantverifyservice = หาก journal ยืนยันบริการไม่ได้ การถอดเสียงจะรออยู่บนอุปกรณ์ของคุณ ข้อมูลจะไม่ถูกส่งไปที่อื่นหรือเปลี่ยนไปใช้วิธีสำรองโดยไม่แจ้ง
 
-account.services.iunderstand = ฉันเข้าใจ
+account.services.iunderstand = เข้าใจแล้ว
 
 account.services.keepanencryptedcopyyourjournalsomewhere = เก็บสำเนาที่เข้ารหัสของ journal ไว้ในที่ปลอดภัย คุณอ่านได้เพียงคนเดียว
 
@@ -1394,9 +1394,9 @@ account.services.nocontentisretainednohumanreviews2 = ไม่มีการ�
 
 account.services.notapproved = ไม่ได้รับอนุมัติ
 
-account.services.notavailable = ไม่พร้อมใช้งาน
+account.services.notavailable = ใช้งานไม่ได้
 
-account.services.notavailable2 = ไม่พร้อมใช้งาน
+account.services.notavailable2 = ใช้งานไม่ได้
 
 account.services.notcovered = ไม่มีสิทธิ์ใช้
 
@@ -1412,7 +1412,7 @@ account.services.notificationsreachyouonyourdeviceswhen = เมื่อมี�
 
 account.services.notificationsreachyouwhentheressomething = คุณจะได้รับการแจ้งเตือนเมื่อมีเรื่องน่าดู
 
-account.services.notnow = ไว้ภายหลัง
+account.services.notnow = ไว้ทีหลัง
 
 account.services.nottrackingsurface = ไม่ได้ใช้เพื่อติดตาม
 
@@ -1624,13 +1624,13 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = journal ขอ
 
 account.services.yourjournalisencryptedonyourdevice = journal ของคุณเข้ารหัสบนอุปกรณ์ด้วยคีย์ที่คุณถือเพียงคนเดียว ผู้ที่เก็บสำเนาจะเห็นเพียงชุดข้อมูลที่อ่านไม่ได้
 
-account.services.yourjournalmustverifyservicebeforeanything = journal ของคุณต้องตรวจสอบบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ก็จะไม่ส่ง
+account.services.yourjournalmustverifyservicebeforeanything = journal ของคุณต้องยืนยันบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ ก็จะไม่ส่ง
 
 account.services.yourjournalmustverifyservicebeforeanything3 = journal ของคุณต้องตรวจสอบบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ก็จะไม่ส่ง
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = journal ของคุณต้องตรวจสอบบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ก็จะไม่ส่ง
+account.services.yourjournalmustverifytheservicebeforeanythingi = journal ของคุณต้องยืนยันบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ ก็จะไม่ส่ง
 
-account.services.yourjournalsagentsappworkswith = แอปเอเจนต์ใน journal ใช้ช่องทางของคุณเองหรือ { $slot-1 } ได้ ที่อยู่คือ { $slot-2 } คุณจัดการการเชื่อมต่อได้ในแอปเอเจนต์
+account.services.yourjournalsagentsappworkswith = แอปเอเจนต์ใน journal ของคุณใช้ช่องทางของคุณเองหรือ { $slot-1 } ได้ ที่อยู่คือ { $slot-2 } และคุณจัดการได้ในแอปเอเจนต์ว่าจะให้อะไรเชื่อมต่อ
 
 account.services.yourjournalstaysondeviceitruns = journal ของคุณอยู่บนอุปกรณ์ที่รันอยู่ ระบบคำนวณลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนอุปกรณ์ และข้อมูลทั้งสองจะไม่ออกจากเครื่อง ไม่มีข้อมูลส่งไปยังผู้ให้บริการ AI บุคคลที่สาม
 
@@ -1760,7 +1760,7 @@ account.support.attachmentsneedanothertry = ต้องลองแนบไฟ
 
 account.support.backyoursupport = กลับไปที่ความช่วยเหลือของคุณ
 
-account.support.checkagain = ตรวจอีกครั้ง
+account.support.checkagain = ตรวจสอบอีกครั้ง
 
 account.support.closeandremovedetails = ปิดคำขอและลบรายละเอียด
 

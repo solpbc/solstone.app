@@ -1644,9 +1644,9 @@ site.features.importedtranscriptskeeptheirownwordsand = ข้อความถ
 
 site.features.ittakesinthewordsona = ส่วนขยายรับข้อความในหน้าและสิ่งที่เปลี่ยนไป แล้วส่งทั้งหมดไปยัง journal ของคุณ โดยตัดคำค้นและรายละเอียดการลงชื่อเข้าใช้ออกจากที่อยู่เว็บ และไม่ทำงานใน { $slot-1 } ส่วนตัว
 
-site.features.leaveoutothervoices = ตัดเสียงอื่นออก
+site.features.leaveoutothervoices = เว้นเสียงของคนอื่นไว้
 
-site.features.leaveoutothervoicesx364e33d3 = ตัดเสียงอื่นออก{ $slot-1 }#{ $slot-2 }
+site.features.leaveoutothervoicesx364e33d3 = เว้นเสียงของคนอื่นไว้{ $slot-1 }#{ $slot-2 }
 
 site.features.leavingisbuiltin = ย้ายออกได้ในตัว{ $slot-1 }#{ $slot-2 }
 
@@ -1758,7 +1758,7 @@ site.features.seeitinajournalthejournalxd037b82f = ดูใน journal: กา�
 
 site.features.seeitinajournalthejournalxed61775e = ดูใน journal: หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
 
-site.features.seeitinajournaltheleave = ดูใน journal: การตั้งค่าตัดเสียงอื่นออก
+site.features.seeitinajournaltheleave = ดูใน journal: การตั้งค่าเว้นเสียงของคนอื่นไว้
 
 site.features.seeitinajournaltheways = ดูใน journal: วิธีที่เอเจนต์เชื่อมถึง journal
 
@@ -1814,9 +1814,9 @@ site.features.thejournalsthinkingpagelocalactive = หน้าการคิ�
 
 site.features.thejournalsthinkingpagewithlocal = หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
 
-site.features.theleaveoutothervoicessetting = การตั้งค่าตัดเสียงอื่นออก
+site.features.theleaveoutothervoicessetting = การตั้งค่าเว้นเสียงของคนอื่นไว้
 
-site.features.theleaveoutothervoicessettingswitched = การตั้งค่าตัดเสียงอื่นออกที่ปิดอยู่
+site.features.theleaveoutothervoicessettingswitched = การตั้งค่าเว้นเสียงของคนอื่นไว้ที่ปิดอยู่
 
 site.features.thelist = รายการ
 
@@ -2852,7 +2852,7 @@ site.pagedownload.takesinwhatyoushare = รับสิ่งที่คุณ�
 
 site.pagedownload.thejournal = journal
 
-site.pagedownload.version = รุ่น
+site.pagedownload.version = เวอร์ชัน
 
 site.pagedownload.whatitdoes = ทำอะไรได้บ้าง
 
@@ -3068,7 +3068,7 @@ site.pagedownloadwindows.alreadyusingthesolstoneappupdatingkeeps = ใช้แ�
 
 site.pagedownloadwindows.chooseyoursources = เลือกแหล่งข้อมูลของคุณ
 
-site.pagedownloadwindows.connectyourjournal = เชื่อมต่อ journal ของคุณ
+site.pagedownloadwindows.connectyourjournal = เชื่อมต่อกับ journal ของคุณ
 
 site.pagedownloadwindows.downloadthesolstoneappforwindows = ดาวน์โหลดแอป { $slot-1 } สำหรับ { $slot-2 }
 
@@ -3236,7 +3236,7 @@ site.pageinstall.downloadontheappstore = ดาวน์โหลดใน { $sl
 
 site.pageinstall.forjustonereplaceallwithjournal = หากเอาเพียงแอปเดียว ให้แทน { $slot-1 } ด้วย { $slot-2 } หรือ { $slot-3 } ตัวติดตั้งตรวจไฟล์ดาวน์โหลดและวางแอปใน { $slot-4 } แต่ละแอปจัดการการอัปเดตของตนเอง
 
-site.pageinstall.fromyourterminal = จากเทอร์มินัล
+site.pageinstall.fromyourterminal = จากเทอร์มินัลของคุณ
 
 site.pageinstall.getbothmacapps = ดาวน์โหลดแอป mac ทั้งสอง
 
@@ -3384,7 +3384,7 @@ site.pageinstall.yourbrowseropensyourjournalspage = เบราว์เซอ�
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = เดสก์ท็อปจะถามว่าจะแชร์หน้าจอไหนเมื่อเปิดใช้หน้าจอเป็นแหล่งข้อมูล
 
-site.pageinstall.yourjournalsagentsappworkswith = แอปเอเจนต์ใน journal ใช้ได้กับเส้นทางของคุณเองหรือ { $slot-1 } โดย { $slot-2 } คือที่อยู่ และแอปเอเจนต์เป็นที่จัดการการเชื่อมต่อ
+site.pageinstall.yourjournalsagentsappworkswith = แอปเอเจนต์ใน journal ของคุณใช้ช่องทางของคุณเองหรือ { $slot-1 } ได้ ที่อยู่คือ { $slot-2 } และคุณจัดการได้ในแอปเอเจนต์ว่าจะให้อะไรเชื่อมต่อ
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = journal ทำงานได้จากคอมพิวเตอร์ของคุณเพียงเครื่องเดียว จึงข้ามขั้นนี้ได้ หากจะเพิ่ม { $slot-1 }, { $slot-2 } หรือโทรศัพท์ { $slot-3 } ให้ดาวน์โหลดแอป { $slot-4 } จากสโตร์ของอุปกรณ์ แล้วจับคู่กับ journal บน mac หรือคอมพิวเตอร์ { $slot-5 } หรือ { $slot-6 } ใน journal ให้เปิด{ $slot-7 }เครือข่าย{ $slot-8 }และเลือก{ $slot-9 }จับคู่อุปกรณ์{ $slot-10 }
 
@@ -3410,7 +3410,7 @@ site.pageintegrate.anapporagentotherpeopleinstall = แอปหรือเอ�
 
 site.pageintegrate.anyothermcpclient = ไคลเอนต์ MCP อื่น
 
-site.pageintegrate.anywhereatyourowndomain = จากทุกที่ที่โดเมนของคุณเอง
+site.pageintegrate.anywhereatyourowndomain = จากที่ไหนก็ได้ ที่โดเมนของคุณเอง
 
 site.pageintegrate.anywherethroughsolstoneme = จากทุกที่ผ่าน { $slot-1 }
 
