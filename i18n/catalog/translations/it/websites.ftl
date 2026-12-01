@@ -2544,7 +2544,7 @@ site.integrate.ahiddenactivityandwhatyourjournal = un'attività nascosta e ciò 
 
 site.integrate.aplainlistleavesoutsegmentsthat = un elenco semplice lascia fuori i segmenti che tengono solo registri del corpo: le rilevazioni, gli allenamenti e il sonno importati da Apple Health o Oura. i registri del corpo si leggono con il permesso corpo; senza, nessuno viene elencato o contato, e { $slot-1 } lo dice. l'elenco di un giorno nomina le loro fonti in { $slot-2 }, come { $slot-3 } o { $slot-4 }. per elencare i segmenti di una fonte, passa una di quelle etichette, esattamente come data, come { $slot-5 }, con { $slot-6 } e senza { $slot-7 }. aggiungi { $slot-8 }, che ha bisogno di { $slot-9 }, per tenere un solo tipo di elemento, come lo nominano gli elementi della fonte, per esempio frequenza cardiaca a riposo, allenamento o sonno. la risposta allora aggiunge { $slot-10 } e { $slot-11 }, gli intervalli in cui questa connessione non può leggere nulla da quella fonte (un vuoto significa nessun segmento, non che non sia successo nulla). una pagina di rilevazioni può essere corta, quindi continua a leggere mentre { $slot-12 } è presente. nessuna etichetta elenca gli allenamenti di { $slot-13 }: { $slot-14 } li conta, la ricerca li trova, e { $slot-15 } elenca l'attività tenuta per ciascuno, quando ne ha una.
 
-site.integrate.aprofilepicthephotoyourjournalshows = una foto del profilo, la foto che il tuo diario mostra per una persona, ha bisogno delle entità e della sua opzione foto del profilo, concessa come { $slot-1 }. una concessione per le entità fatta prima che quella scelta esistesse tiene le foto del profilo. un risultato con un'immagine aggiunge un blocco MCP { $slot-2 } a { $slot-3 }, accanto al testo dell'entità in { $slot-4 }. la stessa entità { $slot-5 } resta in { $slot-6 }.
+site.integrate.aprofilepicthephotoyourjournalshows = una foto del profilo, la foto che il tuo diario mostra per una persona, ha bisogno delle entità e della sua opzione foto del profilo, concessa come { $slot-1 }. una concessione per le entità fatta prima che quella scelta esistesse tiene le foto del profilo. un risultato con un'immagine aggiunge un blocco MCP { $slot-2 } a { $slot-3 }, accanto al testo dell'entità in { $slot-4 }. lo stesso { $slot-5 } dell'entità rimane in { $slot-6 }.
 
 site.integrate.asignedinagentstays = un agente che ha eseguito l'accesso resta connesso mentre è in uso. dopo 30 giorni senza uso va in pausa finché non lo riprendi. puoi anche mettere in pausa qualsiasi agente. se configuri di nuovo un agente, connettilo di nuovo dalla sua pagina nel tuo diario e quello conserva le sue note. una chiave di script dura finché non la revochi.
 
@@ -2552,35 +2552,35 @@ site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $sl
 
 site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non apre un codice di accoppiamento. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
 
-site.integrate.facetswithtranscriptsorbody = facette, con trascrizioni, messaggi o corpo
+site.integrate.facetswithtranscriptsorbody = facette, con trascrizioni, messaggi o dati del corpo
 
-site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano anche { $slot-4 }: fino a 12 riferimenti letti in una chiamata. ogni elemento porta il proprio risultato o errore, nell'ordine in cui li hai dati. leggi un elemento da solo quando raggiunge il limite di dimensione del batch, e usa { $slot-5 } solo con un singolo { $slot-6 }. { $slot-7 } accetta { $slot-8 } per un riepilogo dentro ogni giorno di { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 }. { $slot-14 } dà un conteggio delle persone elencate come presenti o udite, con fino a 50 altre persone al giorno. un riepilogo usa solo ciò che la connessione può leggere, e un tipo che non può leggere riceve una nota al posto.
+site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano anche { $slot-4 }: fino a 12 riferimenti letti in una chiamata. ogni elemento porta il proprio risultato o errore, nell'ordine in cui li hai dati. leggi un elemento da solo quando raggiunge il limite di dimensione del batch, e usa { $slot-5 } solo con un singolo { $slot-6 }. { $slot-7 } accetta { $slot-8 } per un riepilogo dentro ogni giorno di { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 }. { $slot-14 } dà un conteggio delle persone elencate come presenti o udite, con fino a 50 altre persone al giorno. un riepilogo usa solo ciò che la connessione può leggere, e per ogni tipo che non può leggere compare una nota al suo posto.
 
 site.integrate.forexampletheparamsofafew = per esempio, i { $slot-1 } di alcune richieste { $slot-2 }:
 
-site.integrate.forpeopleincludelistsupto50aday = per le persone, { $slot-1 } elenca fino a 50 altre persone al giorno che erano presenti o udite, e { $slot-2 } significa che un giorno ne ha altre. alla prima pagina restituisce anche { $slot-3 }, ogni altra persona su tutto l'intervallo con i giorni e le attività in cui era presente o udita, più { $slot-4 } e { $slot-5 } per le foto importate in cui compare, e { $slot-6 }, quanti giorni e attività ogni coppia di persone è stata presente insieme. le righe delle attività elencano le persone viste nelle foto importate in { $slot-7 }, a parte { $slot-8 }, che copre le registrazioni dello schermo e gli screenshot importati. { $slot-9 } elenca una persona in più facette una volta sola, con tutte in { $slot-10 } e il riferimento di ogni facetta in { $slot-11 }, a meno che tu non passi { $slot-12 }. { $slot-13 } accetta { $slot-14 } per fino a 12 entità; in un batch, { $slot-15 } dice quale blocco { $slot-16 } tiene ogni foto del profilo.
+site.integrate.forpeopleincludelistsupto50aday = per le persone, { $slot-1 } elenca fino a 50 altre persone al giorno che erano presenti o di cui si è sentita la voce. { $slot-2 } indica che quel giorno ce ne sono altre. alla prima pagina restituisce anche { $slot-3 }, ogni altra persona su tutto l'intervallo con i giorni e le attività in cui era presente o udita, più { $slot-4 } e { $slot-5 } per le foto importate in cui compare, e { $slot-6 }, quanti giorni e attività ogni coppia di persone è stata presente insieme. le righe delle attività elencano le persone viste nelle foto importate in { $slot-7 }, a parte { $slot-8 }, che copre le registrazioni dello schermo e gli screenshot importati. { $slot-9 } elenca una persona in più facette una volta sola, con tutte in { $slot-10 } e il riferimento di ogni facetta in { $slot-11 }, a meno che tu non passi { $slot-12 }. { $slot-13 } accetta { $slot-14 } per fino a 12 entità; in un batch, { $slot-15 } dice quale blocco { $slot-16 } tiene ogni foto del profilo.
 
-site.integrate.forphotosincludelistsupto50aday = per le foto, { $slot-1 } ne elenca fino a 50 al giorno, prima le più antiche, ciascuna con il suo { $slot-2 } quando è noto, { $slot-3 } quando c'è, e la sua descrizione. { $slot-4 } significa che un giorno ne ha più di 50, e { $slot-5 } significa che il conteggio di un intervallo è incompleto; { $slot-6 } trova il resto. i risultati delle foto da { $slot-7 } e { $slot-8 } portano anche { $slot-9 } e { $slot-10 }. { $slot-11 } accetta { $slot-12 }: { $slot-13 }, il predefinito, al massimo 1024 pixel sul lato più lungo, o { $slot-14 }, al massimo 320 pixel sul lato più lungo, per griglie, fogli di contatto e batch.
+site.integrate.forphotosincludelistsupto50aday = per le foto, { $slot-1 } ne elenca fino a 50 al giorno, dalla meno recente alla più recente, ciascuna con il suo { $slot-2 } quando è noto, { $slot-3 } quando c'è, e la sua descrizione. { $slot-4 } significa che un giorno ne ha più di 50, e { $slot-5 } significa che il conteggio di un intervallo è incompleto; { $slot-6 } trova il resto. i risultati delle foto da { $slot-7 } e { $slot-8 } portano anche { $slot-9 } e { $slot-10 }. { $slot-11 } accetta { $slot-12 }: { $slot-13 }, il predefinito, al massimo 1024 pixel sul lato più lungo, o { $slot-14 }, al massimo 320 pixel sul lato più lungo, per griglie, fogli di contatto e batch.
 
 site.integrate.forplacesincludelistsupto50aday = per i luoghi, { $slot-1 } elenca fino a 50 visite, permanenze e intervalli di rilevazioni della posizione al giorno, ciascuno con un { $slot-2 } che { $slot-3 } legge per intero. { $slot-4 } e { $slot-5 } con i luoghi in { $slot-6 } restituiscono in prima pagina anche { $slot-7 } e i tuoi luoghi, con il numero di giorni in cui compaiono, il numero di visite e permanenze e la somma delle durate note. la ricerca per luoghi restituisce un risultato al giorno, con coordinate esatte, celle di ~1 km o solo nomi, a seconda della tua scelta. se la fotocamera ha registrato luogo e ora di una foto importata, la foto aggiunge una visita puntuale con la stessa ora d'inizio e di fine. una sola foto quindi non conta mai come permanenza.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le citazioni del titolare, con l'attività da cui viene ciascuna, dove la settimana ha una pagina della settimana. un intervallo lascia fuori le righe delle attività e restituisce fino a 100 giorni alla volta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le citazioni del titolare, ciascuna con l'attività da cui proviene, se per quella settimana esiste una pagina. un intervallo lascia fuori le righe delle attività e restituisce fino a 100 giorni alla volta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
 
 site.integrate.itshouldfindtheoauthsignin = dovrebbe trovare da solo l'accesso OAuth
 
-site.integrate.journalreadstheagentsownnotes = letture del diario, note e suggerimenti dell'agente stesso, oltre alle immagini e ai clip audio che può vedere come risorse MCP. niente prompt, niente abbonamenti alle risorse, niente flusso di eventi, niente stdio.
+site.integrate.journalreadstheagentsownnotes = accessi in lettura al diario, note e suggerimenti dell'agente stesso, oltre alle immagini e ai clip audio che può vedere come risorse MCP. niente prompt, niente abbonamenti alle risorse, niente flusso di eventi, niente stdio.
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 } (tutti obbligatori)
 
 site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con facetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. se includi i luoghi, ogni attività indica il proprio luogo, se ne ha uno, al livello di dettaglio che hai scelto. le persone che compaiono nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più facette compare una volta sola, con le altre facette in { $slot-1 }. filtra per persona, entità, modalità di partecipazione o tipo di attività, per esempio lettura o riunione. puoi anche contare le attività invece di elencarle.
 
-site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella facetta. una in più facette è elencata una volta, a meno che l'agente non chieda di una sola facetta
+site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella facetta. un'entità presente in più facette compare una volta sola, a meno che l'agente non chieda di una sola facetta
 
 site.integrate.listtranscriptsegmentswiththeirtimessources = elenca i segmenti di trascrizione con orari, fonti e quantità di parlato, dai giorni più recenti. passa come { $slot-2 } un'etichetta di fonte presa da un segmento nell'elenco o da { $slot-1 } per quel giorno, per elencare i segmenti della fonte. una fonte relativa al corpo elenca un giorno alla volta. indica chi parla per vedere solo i segmenti di parlato in cui compare un suo intervento. se non lo indichi, l'elenco di un giorno restituisce un { $slot-3 } per le corrispondenze.
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, qualsiasi porta), o il callback esatto di un agente ospitato che il diario riconosce. { $slot-3 }l'elenco{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di accoppiamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché un codice non è aperto, il diario non risponde a un accesso di nessuno.
+site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di accoppiamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice aperto, il diario non risponde a nessun tentativo di accesso.
 
 site.integrate.n5persigninattempt20from = 5 per tentativo di accesso. 20 da una sola fonte bloccano il codice finché non ne crei uno nuovo.
 
@@ -2590,27 +2590,27 @@ site.integrate.onlytheagentsownnotesand = solo le note proprie dell'agente e i s
 
 site.integrate.picturesfromfetchandgettranscript = le immagini da { $slot-1 } e { $slot-2 } arrivano come un blocco MCP { $slot-3 } in { $slot-4 }: un JPEG rifatto solo dai pixel, al massimo 1024 pixel sul lato più lungo, così nessun dettaglio di fotocamera o di posizione lo accompagna. quando una connessione può leggere le foto, { $slot-5 } di una foto importata aggiunge la sua immagine, e { $slot-6 } dice { $slot-7 }, con larghezza e altezza, oppure { $slot-8 } quando il tuo diario non ha più l'originale. in un batch, { $slot-9 } dice quale blocco { $slot-10 } tiene l'immagine di un elemento.
 
-site.integrate.placeshasthreedetaillevels = i luoghi hanno bisogno di tutto il tuo diario, e hanno tre livelli di dettaglio. le posizioni esatte, il predefinito quando attivi i luoghi, danno le coordinate. le aree di ~1 km danno celle di griglia di circa 1 km invece delle coordinate esatte. solo i nomi danno nomi di luoghi, nomi di aree e orari, senza coordinate né celle di griglia. scegline uno quando connetti un agente, nell'app agenti, o con { $slot-1 } e { $slot-2 }, { $slot-3 } o { $slot-4 }. una connessione che aveva i luoghi prima di questa scelta resta a solo i nomi finché non la cambi, e i luoghi che hai nascosto restano fuori a ogni livello.
+site.integrate.placeshasthreedetaillevels = i luoghi hanno bisogno di tutto il tuo diario, e hanno tre livelli di dettaglio. le posizioni esatte, il predefinito quando attivi i luoghi, danno le coordinate. le aree di ~1 km danno celle di griglia di circa 1 km invece delle coordinate esatte. con l'opzione solo nomi ricevi i nomi dei luoghi e delle aree, oltre agli orari, senza coordinate né celle di griglia. scegline uno quando connetti un agente, nell'app agenti, o con { $slot-1 } e { $slot-2 }, { $slot-3 } o { $slot-4 }. una connessione che aveva i luoghi prima di questa scelta resta a solo i nomi finché non la cambi, e i luoghi che hai nascosto restano fuori a ogni livello.
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: registrazione dinamica del client, o un documento di metadati del client ID (un tuo URL { $slot-2 } come { $slot-3 })
 
-site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } e { $slot-3 }. i token di accesso durano 1 ora. i refresh token ruotano a ogni uso, e riusarne uno vecchio revoca la concessione.
+site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } e { $slot-3 }. i token di accesso durano 1 ora. a ogni uso il refresh token viene sostituito. riusarne uno precedente revoca la concessione.
 
 site.integrate.readaweekdrawnfrom = leggi una settimana, o un intervallo di date fino a 366 giorni come una riga al giorno. una settimana è ricavata dalle attività, anche senza una riflessione generata. i ricordi sono derivati dalle attività; le citazioni, quando ci sono, sono le parole del titolare. una settimana elenca alcune delle sue attività; { $slot-1 } le ha tutte.
 
 site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa, e le note. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella facetta
 
-site.integrate.readwhatwassaidinonesegment = leggi parola per parola ciò che è stato detto in un segmento, oppure in ordine cronologico ciò che è stato detto in un giorno o un intervallo di date. passa un { $slot-1 } come { $slot-2 } per scorrere, in ordine cronologico e per pagine, tutti i risultati dell'elenco di quel giorno: il parlato o le rilevazioni di una fonte relativa al corpo. con includi gli screenshot può restituire anche un'immagine di un segmento dello schermo in un dato momento. con includi audio può restituire un clip di massimo 60 secondi da un segmento.
+site.integrate.readwhatwassaidinonesegment = leggi parola per parola ciò che è stato detto in un segmento, oppure in ordine cronologico ciò che è stato detto in un giorno o un intervallo di date. passa un { $slot-1 } come { $slot-2 } per scorrere, in ordine cronologico e per pagine, tutti i risultati dell'elenco di quel giorno: il parlato o le rilevazioni di una fonte relativa al corpo. con l'opzione per includere gli screenshot può restituire anche un'immagine di un segmento dello schermo in un dato momento. con includi audio può restituire un clip di massimo 60 secondi da un segmento.
 
 site.integrate.saveanoteoftheagents = salva una nota dell'agente, fino a 32 KB. assegnale una chiave riutilizzabile. al momento del recupero, una nota più recente con la stessa chiave sostituisce quella precedente senza eliminarla. un nuovo tentativo con gli stessi { $slot-1 }, contenuto e chiave la salva una volta sola.
 
-site.integrate.screenshotsneedscreentextandits = gli screenshot hanno bisogno del testo dello schermo e della sua opzione includi gli screenshot, concessa come { $slot-1 }. anche una connessione già esistente per il testo dello schermo ha bisogno che sia attiva. con essa, { $slot-2 } di uno screenshot importato aggiunge la sua immagine allo stesso modo; senza, { $slot-3 } dice { $slot-4 }. per vedere un momento in una registrazione dello schermo, passa un singolo segmento { $slot-5 } a { $slot-6 } con { $slot-7 }, i millisecondi dall'inizio del segmento ({ $slot-8 } per uno screenshot). quando il segmento ha più display, { $slot-9 } dice { $slot-10 } e li elenca in { $slot-11 }; richiamala con uno come { $slot-12 } e lo stesso { $slot-13 }. { $slot-14 } porta anche { $slot-15 }, la descrizione del diario di quello schermo in quel momento o prima, con l'ora in { $slot-16 }, o { $slot-17 } per l'intero segmento. quando il tuo diario non tiene più la registrazione, { $slot-18 } dice { $slot-19 }, e la descrizione che ha tenuto torna comunque quando ne ha una.
+site.integrate.screenshotsneedscreentextandits = gli screenshot hanno bisogno del testo dello schermo e della sua opzione includi gli screenshot, concessa come { $slot-1 }. anche una connessione già esistente per il testo dello schermo ha bisogno che sia attiva. con essa, { $slot-2 } di uno screenshot importato aggiunge la sua immagine allo stesso modo; senza, { $slot-3 } dice { $slot-4 }. per vedere un momento in una registrazione dello schermo, passa il { $slot-5 } di un solo segmento a { $slot-6 } con { $slot-7 }, i millisecondi dall'inizio del segmento ({ $slot-8 } per uno screenshot). quando il segmento ha più display, { $slot-9 } dice { $slot-10 } e li elenca in { $slot-11 }; richiamala con uno come { $slot-12 } e lo stesso { $slot-13 }. { $slot-14 } porta anche { $slot-15 }, la descrizione del diario di quello schermo in quel momento o prima, con l'ora in { $slot-16 }, o { $slot-17 } per l'intero segmento. quando il tuo diario non tiene più la registrazione, { $slot-18 } dice { $slot-19 }, e la descrizione che ha tenuto torna comunque quando ne ha una.
 
 site.integrate.signin = accesso
 
 site.integrate.signinpairingoauthredirects = accesso: accoppiamento, OAuth, reindirizzamenti
 
-site.integrate.sometoolresultsincludealinkto = alcuni risultati degli strumenti includono un { $slot-1 } a quel punto nel tuo diario. il tuo agente può darti quel link quando si riferisce a un'attività, una persona, un giorno o una registrazione. aprirlo richiede una versione dell'app di { $slot-2 } che supporta i link del diario; una versione più vecchia può aprire l'app senza aprire il punto. il link non dà alcun permesso di leggere il tuo diario. { $slot-3 } è ancora ciò che l'agente passa a uno strumento.
+site.integrate.sometoolresultsincludealinkto = alcuni risultati degli strumenti includono un { $slot-1 } a quel punto nel tuo diario. il tuo agente può darti quel link quando si riferisce a un'attività, una persona, un giorno o una registrazione. aprirlo richiede una versione dell'app di { $slot-2 } che supporta i link del diario; con una versione precedente può aprirsi l'app senza mostrare quel punto del diario. il link non dà alcun permesso di leggere il tuo diario. { $slot-3 } è ancora ciò che l'agente passa a uno strumento.
 
 site.integrate.suggestacorrectiontoarecordingwhat = suggerisci una correzione a una registrazione, a cosa è successo, a chi ha detto una frase o al nome di una persona, oppure suggerisci che due persone nel diario sono la stessa persona. resta nei suggerimenti finché non la accetti.
 
@@ -2620,9 +2620,9 @@ site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione
 
 site.integrate.thensignin = poi accedi
 
-site.integrate.thetargetmustbesomethingthisconnection = il bersaglio deve essere qualcosa che questa connessione può vedere
+site.integrate.thetargetmustbesomethingthisconnection = la destinazione deve essere qualcosa che questa connessione può vedere
 
-site.integrate.topointtoamomentina = per indicare un momento in una registrazione, il tuo agente può aggiungere { $slot-1 } al suo link, usando l'ora su una riga che ha letto: { $slot-2 } diventa { $slot-3 }. deve lasciare fuori l'ora quando la trascrizione dice { $slot-4 }.
+site.integrate.topointtoamomentina = per indicare un momento in una registrazione, il tuo agente può aggiungere { $slot-1 } al suo link, usando il timestamp di una battuta che ha letto: { $slot-2 } diventa { $slot-3 }. deve lasciare fuori l'ora quando la trascrizione dice { $slot-4 }.
 
 site.integrate.transcriptsfacetsscreentextorbodyeach = trascrizioni, messaggi, transazioni, facette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto; ogni riferimento richiede ancora il proprio permesso
 
@@ -2634,17 +2634,17 @@ site.integrate.weekanydayinityyyymmddor = { $slot-1 } (qualsiasi giorno al suo i
 
 site.integrate.wellknownoauthprotectedresourcethenwell = { $slot-1 }, poi { $slot-2 }
 
-site.integrate.whenasourcepassagesaysuntimedthe = quando un brano della fonte dice { $slot-1 }, gli orari al suo interno non sono reali. { $slot-2 } legge i registri delle attività direttamente, senza aspettare l'indicizzazione della ricerca. i suoi orari includono il { $slot-3 } del diario. { $slot-4 } legge un'attività intera da un file che ne tiene diverse. i riferimenti della ricerca a file di attività modificati restano non disponibili finché l'indicizzazione non si mette in pari. quando la connessione legge tutto il tuo diario con le trascrizioni, { $slot-5 } aggiunge anche un campo { $slot-6 } a un'attività quando il calendario aveva qualcosa di pianificato mentre quella girava. se la connessione può leggere anche le entità, nomina le persone sull'invito che sono già nel tuo diario. dice cosa era pianificato, non chi c'era. arriva dall'indicizzazione della ricerca, quindi può arrivare dopo l'attività.
+site.integrate.whenasourcepassagesaysuntimedthe = quando un brano della fonte dice { $slot-1 }, gli orari al suo interno non sono reali. { $slot-2 } legge i registri delle attività direttamente, senza aspettare l'indicizzazione della ricerca. i suoi orari includono il { $slot-3 } del diario. { $slot-4 } legge un'attività intera da un file che ne tiene diverse. i riferimenti della ricerca a file di attività modificati restano non disponibili finché l'indicizzazione non si mette in pari. quando la connessione legge tutto il tuo diario con le trascrizioni, { $slot-5 } aggiunge anche un campo { $slot-6 } a un'attività se il calendario prevedeva un impegno mentre si svolgeva l'attività. se la connessione può leggere anche le entità, nomina le persone sull'invito che sono già nel tuo diario. dice cosa era pianificato, non chi c'era. arriva dall'indicizzazione della ricerca, quindi può arrivare dopo l'attività.
 
-site.integrate.whensearchoralistreturnsnext = quando la ricerca o un elenco restituisce { $slot-1 }, ripassalo come { $slot-2 } con gli stessi filtri per continuare. il { $slot-3 } che un elenco dà per un segmento, un'attività o un'entità è un nome breve che resta lo stesso tra le chiamate, i riavvii del diario e i cambi di concessione, così un agente può tenerlo. ogni lettura controlla di nuovo ciò che la connessione può vedere. i cursor, { $slot-4 } e i riferimenti della ricerca appartengono a quella connessione e smettono di funzionare dopo un riavvio del diario o un cambio di concessione; elenca o cerca di nuovo per averne uno nuovo. le descrizioni delle entità portano { $slot-5 } quando sono accorciate.
+site.integrate.whensearchoralistreturnsnext = quando la ricerca o un elenco restituisce { $slot-1 }, ripassalo come { $slot-2 } con gli stessi filtri per continuare. il { $slot-3 } che un elenco dà per un segmento, un'attività o un'entità è un nome breve che resta lo stesso tra le chiamate, i riavvii del diario e i cambi di concessione, così un agente può tenerlo. ogni lettura controlla di nuovo ciò che la connessione può vedere. i cursori, { $slot-4 } e i riferimenti della ricerca appartengono a quella connessione e smettono di funzionare dopo un riavvio del diario o un cambio di concessione; elenca o cerca di nuovo per averne uno nuovo. le descrizioni delle entità portano { $slot-5 } quando sono accorciate.
 
-site.integrate.youragentcansuggestacorrectionwhen = il tuo agente può suggerire una correzione quando gli dici che qualcosa non va, quando ha fatto lui il lavoro, o quando gli chiedi di guardare. il suggerimento nomina l'agente e aspetta nei suggerimenti del tuo diario. puoi accettarlo, modificare cosa è successo o un nome prima di accettare, oppure ignorarlo. accettare usa la stessa correzione che puoi fare tu, con annullamento. quando il tuo agente suggerisce che due persone sono la stessa persona, scegli quale nome tenere. accettare il suggerimento unisce le due persone. un'unione non si può annullare. puoi disattivare i suggerimenti per un agente nell'app agenti; i suggerimenti già in attesa restano lì perché tu li riveda.
+site.integrate.youragentcansuggestacorrectionwhen = il tuo agente può suggerire una correzione quando gli dici che qualcosa non va, quando ha fatto lui il lavoro, o quando gli chiedi di guardare. il suggerimento nomina l'agente e aspetta nei suggerimenti del tuo diario. puoi accettarlo, modificare cosa è successo o un nome prima di accettare, oppure ignorarlo. quando accetti, applichi la stessa correzione che potresti fare tu e puoi annullarla. quando il tuo agente suggerisce che due persone sono la stessa persona, scegli quale nome tenere. accettare il suggerimento unisce le due persone. un'unione non si può annullare. puoi disattivare i suggerimenti per un agente nell'app agenti; i suggerimenti già in attesa restano lì perché tu li riveda.
 
 site.integrate.yourclientsignsinthewaythe = il tuo client accede come fanno gli agenti sopra. ogni percorso ospita il proprio accesso:
 
 site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }tutto il tuo diario{ $slot-2 }: tutto ciò che c'è ora e qualsiasi cosa aggiunta dopo, comprese le facette che crei dopo.{ $slot-3 }{ $slot-4 }solo le facette che scegli{ $slot-5 }: solo quelle facette, mentre crescono. le facette che crei dopo non sono incluse.
 
-site.llms.docs = Documenti
+site.llms.docs = Documentazione
 
 site.llms.optional = Facoltativo
 
@@ -2660,15 +2660,15 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [Fornitori di IA]({ $slot
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [Sviluppo di app]({ $slot-1 } Costruire app di interfaccia web personalizzate
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Brand]({ $slot-1 } il logo di { $slot-2 }, i lockup, l'icona dell'app, i colori e le parole. uso libero, senza accesso né email per chiedere il permesso.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Brand]({ $slot-1 } il logo di { $slot-2 }, i lockup, l'icona dell'app, i colori e le parole. uso libero, senza account né email per chiedere il permesso.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Sistema del brand]({ $slot-1 } il resto del brand di { $slot-2 }: i numeri, la tavolozza chiusa, un solo spessore di linea, lo strumento solare, il campo, il logo a un'ora del giorno, la parola e gli stili di testo nominati.
 
 site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [Dayground]({ $slot-1 } lo sfondo secondo l'ora del giorno di { $slot-2 }. la specifica completa, un motore di riferimento e numeri di test, per un agente che costruisce qualcosa per un titolare a partire dal suo diario. testo semplice su { $slot-3 }
 
-site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Scaricamenti]({ $slot-1 } ogni scaricamento di { $slot-2 }, con la sua versione, la dimensione e come controllarlo, più i link di { $slot-3 } e { $slot-4 }. il terminale, per le sessioni tmux, è un'impostazione nell'app di { $slot-5 } su mac e { $slot-6 }, non uno scaricamento a parte.
+site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Download]({ $slot-1 } tutti i download di { $slot-2 }, con la sua versione, la dimensione e come controllarlo, più i link di { $slot-3 } e { $slot-4 }. il terminale, per le sessioni tmux, è un'impostazione nell'app di { $slot-5 } su mac e { $slot-6 }, non uno scaricamento a parte.
 
-site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [Funzioni]({ $slot-1 } cosa fa { $slot-2 }, con schermate da un diario demo pubblico, e ogni capacità con dove gira oggi
+site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [Funzioni]({ $slot-1 } cosa fa { $slot-2 }, con schermate da un diario demo pubblico, e l'elenco delle funzionalità con le piattaforme su cui sono disponibili oggi
 
 site.llmstxt.getstartedhttpssolstoneappinstallevery = [Inizia]({ $slot-1 } ogni piattaforma, dall'installazione del tuo diario fino a connettere il tuo agente
 
@@ -2694,7 +2694,7 @@ site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone = [Interfaccia web]({ $slo
 
 site.mobile.freeontheappstorewhereit = gratuita sull'{ $slot-1 }, dove è indicata come { $slot-2 }. serve ios o ipados 26 o successivo. l'app di { $slot-3 } per { $slot-4 } è inclusa e serve watchos 26 o successivo.
 
-site.mobile.getthesolstoneapponyourphone = ottieni l'app di { $slot-1 } sul telefono o sul tablet. su { $slot-2 } e { $slot-3 }, è gratuita sull'{ $slot-4 }, dove è indicata come { $slot-5 }. su { $slot-6 }, è gratuita su { $slot-7 }. ciò che condividi va nel tuo diario, e il tuo diario è sempre privato, solo tuo.
+site.mobile.getthesolstoneapponyourphone = scarica l'app di { $slot-1 } sul telefono o sul tablet. su { $slot-2 } e { $slot-3 }, è gratuita sull'{ $slot-4 }, dove è indicata come { $slot-5 }. su { $slot-6 }, è gratuita su { $slot-7 }. ciò che condividi va nel tuo diario, e il tuo diario è sempre privato, solo tuo.
 
 site.mobile.solstoneisapersonaljournalplatformthe = { $slot-1 } è una piattaforma di diario personale. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. il tuo diario è sempre privato, solo tuo.
 
@@ -2702,7 +2702,7 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } sul telefono o sul tablet
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } sul telefono o sul tablet · { $slot-2 }, { $slot-3 } e { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = l'app di { $slot-1 } sul telefono o sul tablet si accoppia con il tuo diario su un computer mac, { $slot-2 } o { $slot-3 } che è tuo. configuralo se non l'hai già fatto; è lì che vivono i tuoi ricordi. { $slot-4 }inizia{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = l'app di { $slot-1 } sul telefono o sul tablet si accoppia con il tuo diario su un tuo computer mac, { $slot-2 } o { $slot-3 }. configuralo se non l'hai già fatto; è lì che vivono i tuoi ricordi. { $slot-4 }inizia{ $slot-5 }
 
 site.n404.brand = brand
 
@@ -2712,7 +2712,7 @@ site.n404.mobile = mobile
 
 site.page404.backtosolstoneapp = torna a { $slot-1 }
 
-site.page404.everydownload = ogni scaricamento
+site.page404.everydownload = tutti i download
 
 site.page404.helpfullinks = link utili
 
@@ -2720,7 +2720,7 @@ site.page404.pagenotfound = pagina non trovata.
 
 site.page404.pagenotfoundsolstone = pagina non trovata · { $slot-1 }
 
-site.page404.thispagedoesntexisthereare = questa pagina non esiste. ecco alcuni posti che esistono:
+site.page404.thispagedoesntexisthereare = questa pagina non esiste. ecco alcune pagine che puoi visitare:
 
 site.pagedownload.androidfromus = { $slot-1 } (da noi)
 
@@ -2734,9 +2734,9 @@ site.pagedownload.developershownassolpbc = sviluppatore indicato come { $slot-1 
 
 site.pagedownload.downloadsolstone = scarica · { $slot-1 }
 
-site.pagedownload.everysolstonedownloadwithitsversionsize = ogni scaricamento di { $slot-1 }, con la sua versione, la dimensione e come controllarlo. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario.
+site.pagedownload.everysolstonedownloadwithitsversionsize = tutti i download di { $slot-1 }, con versione, dimensione e istruzioni per il controllo. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario.
 
-site.pagedownload.everysolstonedownloadwithitsversionsize2 = ogni scaricamento di { $slot-1 }, con la sua versione, la dimensione e come controllarlo. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. prima volta qui? { $slot-3 }inizia{ $slot-4 } ti accompagna.
+site.pagedownload.everysolstonedownloadwithitsversionsize2 = tutti i download di { $slot-1 }, con versione, dimensione e istruzioni per il controllo. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. prima volta qui? { $slot-3 }inizia{ $slot-4 } ti accompagna.
 
 site.pagedownload.holdseverythingthesolstoneapptakesin = tiene tutto ciò che l'app di { $slot-1 } prende
 
@@ -2750,7 +2750,7 @@ site.pagedownload.mac = mac
 
 site.pagedownload.notshown = non mostrato
 
-site.pagedownload.onediskimagewithboth = un'immagine disco con entrambe
+site.pagedownload.onediskimagewithboth = un'immagine del disco con entrambe
 
 site.pagedownload.platform = piattaforma
 
@@ -2774,17 +2774,17 @@ site.pagedownload.whatitdoes = cosa fa
 
 site.pagedownload.windows = { $slot-1 }
 
-site.pagedownload.x8664orarm64 = x86_64 or arm64
+site.pagedownload.x8664orarm64 = x86_64 o arm64
 
 site.pagedownloadandroid.andonceitisinstalledoffthe = e una volta installata, dal telefono stesso. questa richiede il debug usb attivo nelle opzioni sviluppatore, e una shell unix:
 
 site.pagedownloadandroid.androidasks = { $slot-1 } chiede
 
-site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } ti chiede ognuna di queste per conto suo:
+site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } ti chiede ciascuna di queste autorizzazioni separatamente:
 
-site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 } concede questi quando l'app si installa. non li chiede, perché nessuno di essi raggiunge da solo qualcosa di privato.
+site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 } concede questi quando l'app si installa. non te li chiede, perché da solo nessuno di questi permessi dà accesso a informazioni private.
 
-site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } fa dichiarare a un'app che tipo di lavoro continua a fare, con un avviso continuo, mentre sei in un'altra app. queste sono quella dichiarazione, e non concedono nulla. microfono, fotocamera e posizione, e la domanda di { $slot-2 } quando attivi la fonte schermo, restano la soglia.
+site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } fa dichiarare a un'app che tipo di lavoro continua a fare, con un avviso continuo, mentre sei in un'altra app. queste sono quella dichiarazione, e non concedono nulla. microfono, fotocamera e posizione, e la domanda di { $slot-2 } quando attivi la fonte schermo, restano i controlli che autorizzano l'accesso.
 
 site.pagedownloadandroid.checkthefileisours = controlla che il file sia nostro
 
@@ -2792,7 +2792,7 @@ site.pagedownloadandroid.downloadthesolstoneappforandroid = scarica l'app di { $
 
 site.pagedownloadandroid.everyotherdevice = ogni altro dispositivo
 
-site.pagedownloadandroid.everyreleaseonthispageissigned = ogni versione su questa pagina è firmata da una sola chiave. l'impronta del suo certificato è:
+site.pagedownloadandroid.everyreleaseonthispageissigned = ogni versione su questa pagina è firmata con la stessa chiave. l'impronta del suo certificato è:
 
 site.pagedownloadandroid.fetchthechecksumwepublishbesidethe = recupera la somma di controllo che pubblichiamo accanto al file, e lascia che sia la macchina a confrontare, non i tuoi occhi:
 
@@ -2812,15 +2812,15 @@ site.pagedownloadandroid.playprotect = Play Protect
 
 site.pagedownloadandroid.soaplacecansitalongsidewhat = così un luogo può stare accanto a ciò che l'app prende, nel tuo diario. l'app chiede solo la posizione approssimativa, mai quella precisa.
 
-site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } è su { $slot-2 }{ $slot-3 }{ $slot-4 }. questa è l'altra via: la stessa app, firmata da noi, sul nostro server, per un telefono senza { $slot-5 } o per chi preferisce non usarlo. non arriva da uno store, quindi { $slot-6 } la tratta come un'app da una fonte che non riconosce, e ti chiede di consentirla, nei passi sotto. se preferisci controllare tu il file prima di eseguirlo, serve un computer ed è più in basso in questa pagina.
+site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } è su { $slot-2 }{ $slot-3 }{ $slot-4 }. questa è l'altra via: la stessa app, firmata da noi, sul nostro server, per un telefono senza { $slot-5 } o per chi preferisce non usarlo. non arriva da uno store, quindi { $slot-6 } la tratta come un'app da una fonte che non riconosce, e ti chiede il permesso di installarla, come indicato nei passaggi qui sotto. se preferisci controllare tu il file prima di eseguirlo, serve un computer ed è più in basso in questa pagina.
 
-site.pagedownloadandroid.sotheappcanremindyouafter = così l'app può ricordarti, dopo che riavvii il telefono, che audio, fotocamera o posizione è in attesa perché l'avevi lasciato attivo. aprire l'app lo riavvia.
+site.pagedownloadandroid.sotheappcanremindyouafter = così l'app può ricordarti, dopo che riavvii il telefono, che audio, fotocamera o posizione è in attesa perché l'avevi lasciato attivo. quando apri l'app, la fonte riparte.
 
-site.pagedownloadandroid.sotheappsowninternalmessages = così i messaggi interni propri dell'app non possono essere letti da altre app sul telefono. l'app lo definisce per sé, tramite una libreria AndroidX, e nient'altro potrà mai tenerlo.
+site.pagedownloadandroid.sotheappsowninternalmessages = così i messaggi interni propri dell'app non possono essere letti da altre app sul telefono. l'app definisce questo permesso per sé tramite una libreria AndroidX. nessun altro può averlo.
 
-site.pagedownloadandroid.sotheongoingnoticestayswhereyou = così l'avviso continuo resta dove puoi vederlo, invece di ripiegarsi e togliersi di mezzo.
+site.pagedownloadandroid.sotheongoingnoticestayswhereyou = così l'avviso continuo resta dove puoi vederlo, senza essere compresso o nascosto.
 
-site.pagedownloadandroid.soyoucanseetheongoingnotice = così puoi vedere l'avviso continuo mentre audio, fotocamera, posizione o lo schermo è attivo, sentirne quando uno si ferma, e vedere le notifiche del tuo diario se le attivi. dì di no e le fonti restano in esecuzione; perdi gli avvisi, e puoi attivarli più tardi nelle impostazioni. { $slot-1 } 12 e precedenti non chiede, e le consente dall'installazione.
+site.pagedownloadandroid.soyoucanseetheongoingnotice = così puoi vedere l'avviso continuo mentre audio, fotocamera, posizione o lo schermo è attivo, ricevere un avviso quando si ferma una di queste fonti, e vedere le notifiche del tuo diario se le attivi. dì di no e le fonti restano in esecuzione; perdi gli avvisi, e puoi attivarli più tardi nelle impostazioni. { $slot-1 } 12 e precedenti non chiede, e le consente dall'installazione.
 
 site.pagedownloadandroid.thatlistisreadoutofthe = quell'elenco si legge dal file che stai per scaricare, non dal nostro codice sorgente. { $slot-1 } unisce i permessi dalle librerie su cui un'app è costruita, e gli ultimi due sopra arrivano così. leggilo tu, se hai gli strumenti di build di { $slot-2 }:
 
@@ -2838,19 +2838,19 @@ site.pagedownloadandroid.thequotedwordsbelowareandroids = le parole citate sotto
 
 site.pagedownloadandroid.thereisnoanalyticsortrackingcode = non c'è codice di analytics né di tracciamento in questa app. il codice sorgente è collegato sotto, e la build rifiuta le dipendenze di analytics e di segnalazione dei crash che nomina. ciò che l'app prende va al diario con cui l'hai accoppiata, su un computer che tieni tu. connettersi a quel diario da fuori della tua rete passa sulla rete privata e, se quello è il relay che { $slot-1 } gestisce invece di una rete che gestisci tu, fa passare byte cifrati che non può leggere. il tuo diario è sempre privato, solo tuo.
 
-site.pagedownloadandroid.thescreensourceisntonthat = la fonte dello schermo non è in quell'elenco. { $slot-1 } la chiede a parte quando la attivi. dopo il riavvio del telefono resta disattiva finché non la riattivi.
+site.pagedownloadandroid.thescreensourceisntonthat = la fonte dello schermo non è in quell'elenco. { $slot-1 } chiede il permesso separatamente quando la attivi. dopo il riavvio del telefono resta disattiva finché non la riattivi.
 
 site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = l'app firmata di { $slot-1 } per { $slot-2 }, direttamente da noi, per un telefono senza { $slot-3 }. cosa ti chiede { $slot-4 } prima di installarla, come controllare che il file sia nostro, e ogni permesso che l'app dichiara.
 
 site.pagedownloadandroid.thesigningcertificate = il certificato di firma
 
-site.pagedownloadandroid.thetwobuttonsarescanappand = i due pulsanti sono { $slot-1 }Scansiona app{ $slot-2 } e { $slot-3 }Non installare app{ $slot-4 }. scegliere di scansionare invia il file dell'app a Google. è lo stesso file che scaricano tutti su questa pagina. quando la scansione non trova nulla, legge { $slot-5 }Questa app sembra sicura{ $slot-6 }, e { $slot-7 }Installa{ $slot-8 } completa l'installazione. questa schermata è Play Protect che non ci riconosce ancora, piuttosto che un rilievo sul file: il controllo che ti dice che il file è nostro è la firma, più sotto in questa pagina, ed è un controllo che puoi eseguire tu.
+site.pagedownloadandroid.thetwobuttonsarescanappand = i due pulsanti sono { $slot-1 }Scansiona app{ $slot-2 } e { $slot-3 }Non installare app{ $slot-4 }. scegliere di scansionare invia il file dell'app a Google. è lo stesso file che scaricano tutti su questa pagina. quando la scansione non rileva problemi, compare { $slot-5 }Questa app sembra sicura{ $slot-6 }, e { $slot-7 }Installa{ $slot-8 } completa l'installazione. questa schermata è Play Protect che non ci riconosce ancora, piuttosto che un rilievo sul file: il controllo che ti dice che il file è nostro è la firma, più sotto in questa pagina, ed è un controllo che puoi eseguire tu.
 
 site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }questo richiede un computer{ $slot-2 }. scarica lì il file, controllalo, poi copialo sul telefono e installalo dal tuo gestore dei file. { $slot-3 }e vale la pena farlo prima della prima installazione piuttosto che dopo{ $slot-4 }: da quel momento, { $slot-5 } accetterà solo aggiornamenti firmati con la stessa chiave della copia che hai già. è una protezione vera, ed è il motivo per guardare da vicino la prima, perché è la copia rispetto a cui si misura ogni successiva.
 
 site.pagedownloadandroid.tofinishapieceofworkrather = per finire un pezzo di lavoro invece di lasciarlo a metà quando lo schermo si spegne. questo viene dalla libreria di lavoro in secondo piano di AndroidX, non dal nostro codice.
 
-site.pagedownloadandroid.toreachthejournalyoupairedwith = per connettersi al diario con cui l'hai accoppiata, e per distinguere una rete che non c'è più da un diario che non c'è più.
+site.pagedownloadandroid.toreachthejournalyoupairedwith = per connetterti al diario a cui hai accoppiato l'app e capire se manca la connessione di rete o se il diario non è raggiungibile.
 
 site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = disattiva di nuovo il debug USB quando hai finito. i due comandi stampano lo stesso valore in forme diverse, ed entrambi sono l'impronta qui sopra: { $slot-1 } la dà in minuscolo senza due punti, il telefono la dà in maiuscolo con i due punti.
 
@@ -2882,9 +2882,9 @@ site.pagedownloadjournal.thejournalisthememoryitsown = il diario è la memoria, 
 
 site.pagedownloadjournal.thejournalisunavailablewhiletheapp = il diario non è disponibile mentre l'app si riavvia. una volta aperta, scegli { $slot-1 }apri il tuo diario{ $slot-2 } e controlla la versione nei dettagli dello stato.
 
-site.pagedownloadjournal.thisisthejournalappwhereyour = questa è { $slot-1 }l'app del diario{ $slot-2 }, dove vive il tuo diario. è un'app separata dall'app di { $slot-3 }: aprila, e il suo primo avvio dà al tuo diario un posto e lo segna come tuo. le serve un mac Apple silicon (M1 o più recente) con { $slot-4 } 15 o successivo; i mac Intel non sono supportati. configuri un nuovo mac? ne vorrai entrambe, e { $slot-5 }entrambe le app per mac arrivano in uno scaricamento{ $slot-6 }.
+site.pagedownloadjournal.thisisthejournalappwhereyour = questa è { $slot-1 }l'app del diario{ $slot-2 }, dove vive il tuo diario. è un'app separata dall'app di { $slot-3 }: aprila, e il suo primo avvio dà al tuo diario un posto e lo segna come tuo. le serve un mac Apple silicon (M1 o più recente) con { $slot-4 } 15 o successivo; i mac Intel non sono supportati. configuri un nuovo mac? ne vorrai entrambe, e { $slot-5 }un solo download include entrambe le app per mac{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = per installare questo scaricamento a mano, esci dall'app del diario, apri l'immagine disco scaricata, sostituisci l'app del diario in { $slot-1 }Applicazioni{ $slot-2 }, poi riaprila. sostituire l'app conserva il tuo diario e la posizione scelta. il tuo diario vive fuori dall'app.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = per installare manualmente il file scaricato, esci dall'app del diario, apri l'immagine disco scaricata, sostituisci l'app del diario in { $slot-1 }Applicazioni{ $slot-2 }, poi riaprila. sostituire l'app conserva il tuo diario e la posizione scelta. il tuo diario vive fuori dall'app.
 
 site.pagedownloadjournalwindows.afteritinstalls = dopo l'installazione
 
@@ -2914,17 +2914,17 @@ site.pagedownloadjournalwindows.thejournalforwindowssolstone = il diario per { $
 
 site.pagedownloadjournalwindows.whatsnew = novità
 
-site.pagedownloadjournalwindows.windows1022h2or11onan = { $slot-1 } 10 (22H2) o 11 su un PC x64 (Intel o AMD), o { $slot-2 } 11 su un PC arm64. Impostazioni › Sistema › Informazioni mostra quale hai, sotto tipo di sistema (basato su x64 o basato su ARM).
+site.pagedownloadjournalwindows.windows1022h2or11onan = { $slot-1 } 10 (22H2) o 11 su un PC x64 (Intel o AMD), o { $slot-2 } 11 su un PC arm64. per sapere quale hai, vai in Impostazioni › Sistema › Informazioni su e cerca Tipo di sistema (basato su x64 o su ARM).
 
 site.pagedownloadjournalwindows.yourjournalonawindowspcyou = il tuo diario, su un PC { $slot-1 } tuo. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario.
 
-site.pagedownloadmac.afteryouopenthedownload = dopo aver aperto lo scaricamento
+site.pagedownloadmac.afteryouopenthedownload = dopo aver aperto il file scaricato
 
-site.pagedownloadmac.bothmacappsonedownload = entrambe le app per mac, uno scaricamento
+site.pagedownloadmac.bothmacappsonedownload = entrambe le app per mac, un solo download
 
-site.pagedownloadmac.bothmacappsonedownloadsolstone = entrambe le app per mac, uno scaricamento · { $slot-1 }
+site.pagedownloadmac.bothmacappsonedownloadsolstone = entrambe le app per mac, un solo download · { $slot-1 }
 
-site.pagedownloadmac.comingbackforoneapponits = tornare per una sola app da sola, o configurare un secondo mac.
+site.pagedownloadmac.comingbackforoneapponits = se ti serve una sola app o stai configurando un secondo mac.
 
 site.pagedownloadmac.downloadbothformac = scarica entrambe per mac
 
@@ -2932,9 +2932,9 @@ site.pagedownloadmac.downloadthestandalonejournalapp = scarica l'app autonoma de
 
 site.pagedownloadmac.downloadthestandalonesolstoneapp = scarica l'app autonoma di { $slot-1 }
 
-site.pagedownloadmac.experiences = experiences
+site.pagedownloadmac.experiences = vive
 
-site.pagedownloadmac.installbothappsthenopeneitherone = installa entrambe le app, poi apri una delle due. la configurazione iniziale ti guida nella cartella del tuo diario, nella marca permanente e nella scelta del ragionamento, poi chiede cosa vuoi condividere. il microfono e lo schermo restano disattivi finché non li attivi. alla fine il tuo diario si apre nel browser.
+site.pagedownloadmac.installbothappsthenopeneitherone = installa entrambe le app, poi apri una delle due. la configurazione iniziale ti aiuta a scegliere la cartella del tuo diario, la marca permanente e come usare il ragionamento, poi chiede cosa vuoi condividere. il microfono e lo schermo restano disattivi finché non li attivi. alla fine il tuo diario si apre nel browser.
 
 site.pagedownloadmac.justoneofthem = solo una delle due
 
@@ -2942,11 +2942,11 @@ site.pagedownloadmac.keepsyourjournalonyourmac = tiene il tuo diario sul tuo mac
 
 site.pagedownloadmac.onecommandeitherapporboth = un comando, una delle due app o entrambe
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = uno scaricamento, due app. l'app di { $slot-1 } prende ciò che condividi con lei, e il tuo diario lo ricorda, su un mac tuo.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = un download, due app. l'app di { $slot-1 } prende ciò che condividi con lei, e il tuo diario lo ricorda, su un mac tuo.
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = uno scaricamento, due app: l'app di { $slot-1 } e l'app del diario, firmate e notarizzate, per un mac Apple silicon.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = un download, due app: l'app di { $slot-1 } e l'app del diario, firmate e notarizzate, per un mac Apple silicon.
 
-site.pagedownloadmac.remembers = remembers
+site.pagedownloadmac.remembers = ricorda
 
 site.pagedownloadmac.runsinyourmenubarwhatyou = gira nella tua barra dei menu. ciò che condividi con lei va nel tuo diario.
 
@@ -2976,7 +2976,7 @@ site.pagedownloadmacos.downloadthesolstoneappformac = scarica l'app di { $slot-1
 
 site.pagedownloadmacos.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò che condividi con lei sul tuo mac Apple silicon, e tutto va nel tuo diario. scarica l'app di { $slot-2 } per mac.
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = l'app di { $slot-1 } prende ciò che condividi con lei sul tuo mac, e tutto va nel tuo diario. le serve un mac Apple silicon (M1 o più recente) con { $slot-2 } 15 o successivo; i mac Intel non sono supportati. configuri un nuovo mac? { $slot-3 }ottieni entrambe le app per mac in uno scaricamento{ $slot-4 }, così ciò che l'app di { $slot-5 } prende ha un posto dove andare.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = l'app di { $slot-1 } prende ciò che condividi con lei sul tuo mac, e tutto va nel tuo diario. le serve un mac Apple silicon (M1 o più recente) con { $slot-2 } 15 o successivo; i mac Intel non sono supportati. configuri un nuovo mac? { $slot-3 }scarica entrambe le app per mac in un solo download{ $slot-4 }, così ciò che l'app di { $slot-5 } prende ha un posto dove andare.
 
 site.pagedownloadwindows.alreadyusingthesolstoneappupdatingkeeps = usi già l'app di { $slot-1 }? l'aggiornamento mantiene la connessione al tuo diario. poi controlla le tue fonti nelle impostazioni.
 
@@ -2994,7 +2994,7 @@ site.pagedownloadwindows.onanarm64pcwindows11runs = su un PC arm64, { $slot-1 } 
 
 site.pagedownloadwindows.opentheinstallerthenfollowthesteps = apri il programma di installazione, poi segui i passi nell'app di { $slot-1 }. microfono, audio di sistema e schermo partono disattivi su una nuova installazione. attiva ognuno che vuoi condividere con il tuo diario, controlla che funzioni, o scegli { $slot-2 }non ora{ $slot-3 }. puoi finire con tutti e tre disattivi.
 
-site.pagedownloadwindows.signedbysolpbcwhileoursigning = firmato da { $slot-1 }. mentre la nostra reputazione di firma si costruisce, { $slot-2 } può avvisare che non è stato possibile verificare l'app perché non è comunemente scaricata. l'editore che mostra è { $slot-3 }.
+site.pagedownloadwindows.signedbysolpbcwhileoursigning = firmato da { $slot-1 }. mentre la nostra firma acquisisce reputazione, { $slot-2 } può avvisare che non è stato possibile verificare l'app perché non è comunemente scaricata. l'editore che mostra è { $slot-3 }.
 
 site.pagedownloadwindows.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò che condividi con lei sul tuo PC, e tutto va nel tuo diario. il tuo diario può stare su questo PC o su un altro computer tuo. non hai ancora un diario? { $slot-2 }configurane uno{ $slot-3 }.
 
@@ -3010,9 +3010,9 @@ site.pageindex.alookbackatyesterdaywrittenfrom = uno sguardo a ieri, scritto a p
 
 site.pageindex.anaddressforyourjournalsoan = un indirizzo per il tuo diario, così un agente che usi già può connettersi a esso.
 
-site.pageindex.answered = risposto
+site.pageindex.answered = risposta
 
-site.pageindex.asked = chiesto
+site.pageindex.asked = domanda
 
 site.pageindex.confidentialprocessing96yr = elaborazione confidenziale { $slot-1 }$96/anno{ $slot-2 }
 
@@ -3028,7 +3028,7 @@ site.pageindex.fromthecommandlineorfromyour = dalla riga di comando, o dai tuoi 
 
 site.pageindex.onthesamecomputer = sullo stesso computer
 
-site.pageindex.onyourcomputerbydefaultonceyou = sul tuo computer per impostazione predefinita. una volta che confermi la tua voce, il tuo diario nomina le tue battute da quel momento in poi.
+site.pageindex.onyourcomputerbydefaultonceyou = sul tuo computer per impostazione predefinita. una volta che confermi la tua voce, da quel momento il tuo diario indica il tuo nome accanto a ciò che dici.
 
 site.pageindex.optionalservices = servizi opzionali
 
@@ -3048,7 +3048,7 @@ site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Società benefit
 
 site.pageindex.reachyourjournalfromyourphonefrom = connettiti al tuo diario dal tuo telefono, da ovunque.
 
-site.pageindex.rememberedacrossdayswiththemomentsthat = ricordato attraverso i giorni, con i momenti che li collegano.
+site.pageindex.rememberedacrossdayswiththemomentsthat = il diario li ricorda giorno dopo giorno, insieme ai momenti che li collegano.
 
 site.pageindex.searchacrossallofit = cerca in tutto
 
@@ -3066,7 +3066,7 @@ site.pageindex.thepeopleandprojectsinyourdays = le persone e i progetti nei tuoi
 
 site.pageindex.theresnotelemetrynoanalyticsvendor = non c'è telemetria, nessun fornitore di analytics e nessun tracciamento comportamentale. da solo, { $slot-1 } si collega solo per recuperare i suoi aggiornamenti, modelli e strumenti, il che lascia lo stesso tipo di registri di una visita a qualsiasi sito. { $slot-2 }l'informativa sulla privacy{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = ragionamento fuori dal tuo dispositivo, su hardware confidenziale che { $slot-1 } esegue, senza contenuto conservato.
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = ragionamento fuori dal tuo dispositivo, su hardware confidenziale gestito da { $slot-1 }, senza conservare alcun contenuto.
 
 site.pageindex.throughatunnelofyourownor = attraverso un tunnel tuo, o attraverso { $slot-1 }.
 
@@ -3074,7 +3074,7 @@ site.pageindex.whatyouget = cosa ottieni
 
 site.pageindex.whatyouragentsget = cosa ottengono i tuoi agenti
 
-site.pageindex.youdonthavetotakeour = non devi fidarti della nostra parola su niente di tutto questo. leggi il codice e compilalo tu. trust.{ $slot-1 } percorre i registri firmati che pubblichiamo, comprese le versioni del diario su mac, { $slot-2 } e { $slot-3 }, e collega agli originali.
+site.pageindex.youdonthavetotakeour = non devi fidarti della nostra parola su niente di tutto questo. leggi il codice e compilalo tu. trust.{ $slot-1 } percorre i registri firmati che pubblichiamo, comprese le versioni del diario su mac, { $slot-2 } e { $slot-3 }, e rimanda ai documenti originali.
 
 site.pageindex.yourjournalkeepstheoriginalsinopen = il tuo diario usa formati aperti e si trova in una cartella sul tuo disco. puoi farne un backup, tramandarlo e portarlo ovunque.
 
@@ -3100,11 +3100,11 @@ site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 o successivo. gratuito
 
 site.pageinstall.anyagentthatspeaksmcpcanconnect = qualsiasi agente che parla MCP può connettersi al tuo diario dallo stesso computer. tramite questa connessione, il tuo agente può cercare e leggere il tuo diario e tenere lì note proprie. non può aggiungere, modificare o eliminare nient'altro.
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = porta la tua chiave del fornitore ({ $slot-1 }, Gemini o GPT), o usa un endpoint compatibile con { $slot-2 } che esegui tu. il tuo fornitore vede ciò che il tuo diario gli invia per il ragionamento, alle sue condizioni, e lo paghi direttamente. { $slot-3 } non è mai nel percorso.
+site.pageinstall.bringyourownproviderkeyclaudegemini = porta la tua chiave del fornitore ({ $slot-1 }, Gemini o GPT), o usa un endpoint compatibile con { $slot-2 } che esegui tu. il tuo fornitore vede ciò che il tuo diario gli invia per il ragionamento, alle sue condizioni, e lo paghi direttamente. la connessione non passa mai da { $slot-3 }.
 
 site.pageinstall.checkitsoursbothmacapps = { $slot-1 }controlla che sia nostro.{ $slot-2 } entrambe le app per mac sono firmate da { $slot-3 } e notarizzate da Apple. i registri firmati delle versioni del diario sono su { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }controlla che sia nostro.{ $slot-2 } { $slot-3 } elenca { $slot-4 } come sviluppatore. la prendi da noi invece? { $slot-5 }controlla tu lo scaricamento{ $slot-6 }.
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }controlla che sia nostro.{ $slot-2 } { $slot-3 } elenca { $slot-4 } come sviluppatore. la prendi da noi invece? { $slot-5 }controlla il file scaricato{ $slot-6 }.
 
 site.pageinstall.checkitsourstheappstore = { $slot-1 }controlla che sia nostro.{ $slot-2 } { $slot-3 } elenca { $slot-4 } come sviluppatore.
 
@@ -3112,7 +3112,7 @@ site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }controlla che sia 
 
 site.pageinstall.chooseconnectanagentthenonthis = scegli { $slot-1 }connetti un agente{ $slot-2 }, poi { $slot-3 }su questo computer{ $slot-4 }, poi { $slot-5 }crea un codice di accoppiamento{ $slot-6 }. il codice funziona una volta e scade dopo 10 minuti.
 
-site.pageinstall.chooseitsfolderchooseitspermanentmark = scegli la sua cartella, scegli la sua marca permanente e rivedi dove avviene il ragionamento. puoi cambiare la scelta del ragionamento o lasciarla per dopo.
+site.pageinstall.chooseitsfolderchooseitspermanentmark = scegli la cartella e la marca permanente del diario, poi controlla dove avviene il ragionamento. puoi cambiare la scelta del ragionamento o lasciarla per dopo.
 
 site.pageinstall.choosethecomputeryourjournalwilllive = scegli il computer su cui vivrà il tuo diario.
 
@@ -3142,13 +3142,13 @@ site.pageinstall.day1 = giorno 1
 
 site.pageinstall.day1andtomorrowmorning = giorno 1, e domani mattina
 
-site.pageinstall.dontseeyourplatformtellus = non vedi la tua piattaforma? { $slot-1 }dicci cosa vorresti supportata.{ $slot-2 }
+site.pageinstall.dontseeyourplatformtellus = non vedi la tua piattaforma? { $slot-1 }dicci per quale piattaforma vorresti il supporto.{ $slot-2 }
 
 site.pageinstall.downloadandrunthejournalinstallerthen = scarica ed esegui il programma di installazione del diario. poi apri { $slot-1 }journal{ $slot-2 } dal menu Start. segui i passi nella sua finestra per scegliere la marca del tuo diario e dove avviene il ragionamento. puoi configurare il ragionamento più tardi.
 
 site.pageinstall.downloadontheappstore = Scarica su { $slot-1 }
 
-site.pageinstall.forjustonereplaceallwithjournal = per una sola, sostituisci { $slot-1 } con { $slot-2 } o { $slot-3 }. il programma di installazione verifica lo scaricamento e mette l'app in { $slot-4 }. gli aggiornamenti restano dentro ogni app.
+site.pageinstall.forjustonereplaceallwithjournal = per una sola, sostituisci { $slot-1 } con { $slot-2 } o { $slot-3 }. il programma di installazione verifica lo scaricamento e mette l'app in { $slot-4 }. gli aggiornamenti si gestiscono all'interno di ciascuna app.
 
 site.pageinstall.fromyourterminal = dal tuo terminale
 
@@ -3172,7 +3172,7 @@ site.pageinstall.howsolstonemeworks = come funziona { $slot-1 }
 
 site.pageinstall.install = installa
 
-site.pageinstall.installandopenthesolstoneappin = installa e apri l'app di { $slot-1 }. nelle impostazioni, scegli { $slot-2 }journal{ $slot-3 } per connettere. per un diario sul tuo mac, conferma quello che trova. segui le richieste per scegliere cosa condividi.
+site.pageinstall.installandopenthesolstoneappin = installa e apri l'app di { $slot-1 }. nelle impostazioni, scegli { $slot-2 }diario{ $slot-3 } per connettere. per un diario sul tuo mac, conferma quello che trova. segui le richieste per scegliere cosa condividi.
 
 site.pageinstall.installbothapps = installa entrambe le app
 
@@ -3184,7 +3184,7 @@ site.pageinstall.installthejournalappthenopenit = installa l'app del diario, poi
 
 site.pageinstall.inthejournalwindowchoosecontinuein = nella finestra del diario, scegli { $slot-1 }continua nell'app di { $slot-2 }{ $slot-3 }. se ti serve l'app, la finestra ti mostra dove ottenerla. installala, poi torna alla finestra del diario e continua.
 
-site.pageinstall.inthesolstoneappssettingschoose = nelle impostazioni dell'app di { $slot-1 }, scegli { $slot-2 }journal{ $slot-3 }, poi { $slot-4 }apri journal{ $slot-5 }.
+site.pageinstall.inthesolstoneappssettingschoose = nelle impostazioni dell'app di { $slot-1 }, scegli { $slot-2 }diario{ $slot-3 }, poi { $slot-4 }apri il diario{ $slot-5 }.
 
 site.pageinstall.inyourjournalopennetworkandchoose = nel tuo diario, apri { $slot-1 }rete{ $slot-2 } e scegli { $slot-3 }accoppia un dispositivo{ $slot-4 }. copia il link di accoppiamento. nelle impostazioni del diario dell'app di { $slot-5 }, scegli { $slot-6 }accoppia a un diario su un altro dispositivo{ $slot-7 }, incolla il link e conferma che è il tuo diario.
 
@@ -3202,13 +3202,13 @@ site.pageinstall.microphonesystemaudioandscreenstartoff = microfono, audio di si
 
 site.pageinstall.moreaboutsolstoneme = altro su { $slot-1 }
 
-site.pageinstall.nogoogleplaygetitfromus = niente { $slot-1 }? ottienila da noi →
+site.pageinstall.nogoogleplaygetitfromus = niente { $slot-1 }? scaricala dal nostro sito →
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }su un mac o su { $slot-2 }, con { $slot-3 }{ $slot-4 }, la riga è:
 
 site.pageinstall.oncethesolstoneappconnectsopenyour = una volta che l'app di { $slot-1 } si connette, apri il tuo diario nel tuo browser.
 
-site.pageinstall.onesetupsequencetakesyouthroughboth = una sola sequenza di configurazione iniziale ti porta attraverso entrambe.
+site.pageinstall.onesetupsequencetakesyouthroughboth = puoi configurare entrambe le app in un'unica procedura.
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }su { $slot-2 }{ $slot-3 }, configurare il tuo diario aggiunge uno skill { $slot-4 } solo dove { $slot-5 }, { $slot-6 } o { $slot-7 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-8 } per aggiungerlo anche lì. { $slot-9 } lo mostra. con lo skill, un agente in qualsiasi progetto può cercare nel tuo diario, cercare una persona o leggere una trascrizione.
 
@@ -3228,7 +3228,7 @@ site.pageinstall.onyourwindowscomputer = sul tuo computer { $slot-1 }
 
 site.pageinstall.openeitherapp = apri una delle due app
 
-site.pageinstall.openthedownloadanddragthesolstone = apri lo scaricamento e trascina l'app di { $slot-1 } e l'app del diario in Applicazioni.
+site.pageinstall.openthedownloadanddragthesolstone = apri il file scaricato e trascina l'app di { $slot-1 } e l'app del diario in Applicazioni.
 
 site.pageinstall.openyourjournal = apri il tuo diario
 
@@ -3244,13 +3244,13 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = la configurazione inizi
 
 site.pageinstall.setupyourjournal = configura il tuo diario
 
-site.pageinstall.thedailybriefingforday1is = il riepilogo quotidiano del giorno 1 è in attesa nel tuo diario, scritto a partire dal tuo materiale dal modello che hai scelto. anche i tuoi agenti possono leggerlo.
+site.pageinstall.thedailybriefingforday1is = il riepilogo quotidiano del giorno 1 ti aspetta nel tuo diario. il modello che hai scelto lo ha scritto a partire dal tuo materiale. anche i tuoi agenti possono leggerlo.
 
 site.pageinstall.thefullreferenceforconnectinganagent = il riferimento completo per connettere un agente o costruire sul tuo diario →
 
-site.pageinstall.theinstalleropenssetupinyourbrowser = il programma di installazione apre la configurazione iniziale nel tuo browser. se non può, usa il link che stampa. su un computer senza desktop, stampa anche come aprire la configurazione iniziale da un altro computer.
+site.pageinstall.theinstalleropenssetupinyourbrowser = il programma di installazione apre la configurazione iniziale nel tuo browser. se non può, usa il link che mostra. su un computer senza ambiente desktop, indica anche come aprire la configurazione iniziale da un altro computer.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di accoppiamento del tuo diario; la tua rete locale, per connetterti al tuo diario; e le notifiche, se le attivi. l'app chiede la tua posizione precisa; puoi scegliere approssimativa quando la chiede, o più tardi nelle impostazioni. lo schermo va nel tuo diario solo mentre lo trasmetti: lo avvii dall'app, { $slot-1 } mostra il suo foglio di trasmissione dello schermo, e lo fermi lì o dalla barra rossa in cima al tuo schermo.
+site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di accoppiamento del tuo diario; la tua rete locale, per connetterti al tuo diario; e le notifiche, se le attivi. l'app chiede la tua posizione precisa; puoi scegliere approssimativa quando la chiede, o più tardi nelle impostazioni. lo schermo va nel tuo diario solo mentre lo trasmetti: lo avvii dall'app, { $slot-1 } mostra il proprio pannello di trasmissione dello schermo, e lo fermi lì o dalla barra rossa in cima al tuo schermo.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di accoppiamento del tuo diario o quando la attivi come fonte; e le notifiche la prima volta che inizi a condividere.
 
@@ -3258,11 +3258,11 @@ site.pageinstall.themicrophoneforaudioandscreensystem = il microfono per l'audio
 
 site.pageinstall.thentypemcpinclaudecodechoose = poi digita { $slot-1 } in { $slot-2 }, scegli { $slot-3 }journal{ $slot-4 } e autenticati.
 
-site.pageinstall.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò che condividi con lei dal tuo desktop, e tutto va nel tuo diario. esegui lo stesso comando e scegli desktop, o esegui questo:
+site.pageinstall.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò che condividi con lei dal tuo desktop, e tutto va nel tuo diario. esegui lo stesso comando e scegli l'opzione per l'app desktop, o esegui questo:
 
 site.pageinstall.thewindowsappisbuiltforx64 = l'app { $slot-1 } è compilata per i PC x64; { $slot-2 } 11 su arm64 esegue le app x64 tramite la sua emulazione integrata, ma l'app non è ancora stata testata su arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = ragiona fuori dal tuo dispositivo su hardware confidenziale che { $slot-1 } esegue, per $96 all'anno o $9.99 al mese. nessun contenuto viene conservato · nessun umano lo rivede · niente viene usato per addestrare. { $slot-2 }come funziona{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = ragiona fuori dal tuo dispositivo su hardware confidenziale gestito da { $slot-1 }, per $96 all'anno o $9.99 al mese. nessun contenuto viene conservato · nessun umano lo rivede · niente viene usato per addestrare. { $slot-2 }come funziona{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -3280,17 +3280,17 @@ site.pageinstall.updatingyourjournal = aggiornamento del tuo diario
 
 site.pageinstall.whatyourdevicewillask = cosa chiederà il tuo dispositivo
 
-site.pageinstall.whatyousharegoesintoyourjournal = ciò che condividi va nel tuo diario man mano. aprilo nel browser per leggere la tua giornata. mentre il tuo diario lavora su ciò che è arrivato, le trascrizioni si completano e, con un modello impostato al passo 3, anche le persone al loro interno e le tue riunioni.
+site.pageinstall.whatyousharegoesintoyourjournal = ciò che condividi va nel tuo diario man mano. aprilo nel browser per leggere la tua giornata. le trascrizioni si completano man mano che il diario elabora ciò che ha ricevuto. se hai impostato un modello al passo 3, compaiono anche le persone nelle trascrizioni e le tue riunioni.
 
 site.pageinstall.whatyousharewiththesolstoneapp = ciò che condividi con l'app di { $slot-1 } va nel tuo diario, su un computer tuo. puoi iniziare da uno dei due: configura il tuo diario, o aggiungi l'app di { $slot-2 } e connettili più tardi.
 
-site.pageinstall.whenyoucontinuefromthejournalwindow = quando continui dalla finestra del diario, il suo link di accoppiamento è già compilato. se installi l'app più tardi, trova il tuo diario su questo computer e una pressione connette. con un diario su un altro computer, apri { $slot-1 }accoppia un dispositivo{ $slot-2 } lì e usa il suo link di accoppiamento nell'app di { $slot-3 }, poi confronta le marche.
+site.pageinstall.whenyoucontinuefromthejournalwindow = quando continui dalla finestra del diario, il suo link di accoppiamento è già compilato. se installi l'app più tardi, trova il tuo diario su questo computer e basta un tocco per connetterti. con un diario su un altro computer, apri { $slot-1 }accoppia un dispositivo{ $slot-2 } lì e usa il suo link di accoppiamento nell'app di { $slot-3 }, poi confronta le marche.
 
 site.pageinstall.wheredoesthethinkinghappen = dove avviene il ragionamento?
 
-site.pageinstall.whileoursigningreputationbuildswindowsmay = mentre la nostra reputazione di firma si costruisce, { $slot-1 } può avvisare che non è stato possibile verificare l'app di { $slot-2 } perché non è comunemente scaricata. l'editore che mostra è { $slot-3 }. dopo, scegli cosa condividi dentro l'app di { $slot-4 }.
+site.pageinstall.whileoursigningreputationbuildswindowsmay = mentre la nostra firma acquisisce reputazione, { $slot-1 } può avvisare che non è stato possibile verificare l'app di { $slot-2 } perché non è comunemente scaricata. l'editore che mostra è { $slot-3 }. dopo, scegli cosa condividi dentro l'app di { $slot-4 }.
 
-site.pageinstall.withaudioonthevoicesofpeople = con l'audio attivo, anche le voci delle persone intorno a te possono andare nel tuo diario, quindi falle sapere prima. { $slot-1 }{ $slot-2 } e le leggi sulla registrazione{ $slot-3 }
+site.pageinstall.withaudioonthevoicesofpeople = con l'audio attivo, anche le voci delle persone intorno a te possono andare nel tuo diario, quindi avvisale prima. { $slot-1 }{ $slot-2 } e le leggi sulla registrazione{ $slot-3 }
 
 site.pageinstall.youcanpauseanysourceorturn = puoi mettere in pausa qualsiasi fonte, o disattivarla, dall'app di { $slot-1 }.
 
@@ -3300,7 +3300,7 @@ site.pageinstall.yourdesktopaskswhichscreentoshare = il tuo desktop chiede quale
 
 site.pageinstall.yourjournalsagentsappworkswith = l'app agenti del tuo diario funziona con un percorso tuo o con { $slot-1 }; { $slot-2 } è l'indirizzo, e l'app agenti è dove gestisci ciò che si connette.
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = il tuo diario funziona dal tuo computer da solo, quindi puoi saltare questo. per aggiungere il tuo { $slot-1 }, { $slot-2 } o telefono { $slot-3 }, ottieni l'app di { $slot-4 } dal suo negozio, poi accoppiala al tuo diario sul tuo mac, sul computer { $slot-5 } o { $slot-6 }: nel tuo diario, apri { $slot-7 }rete{ $slot-8 } e scegli { $slot-9 }accoppia un dispositivo{ $slot-10 }.
+site.pageinstall.yourjournalworksfromyourcomputeralone = per usare il diario basta il tuo computer. puoi saltare questo passaggio. per aggiungere il tuo { $slot-1 }, { $slot-2 } o telefono { $slot-3 }, ottieni l'app di { $slot-4 } dal suo negozio, poi accoppiala al tuo diario sul tuo mac, sul computer { $slot-5 } o { $slot-6 }: nel tuo diario, apri { $slot-7 }rete{ $slot-8 } e scegli { $slot-9 }accoppia un dispositivo{ $slot-10 }.
 
 site.pageinstall.yourownmodel = il tuo modello
 
@@ -3316,7 +3316,7 @@ site.pageintegrate.addtheaddresstoyouragent = aggiungi l'indirizzo al tuo agente
 
 site.pageintegrate.agent = agente
 
-site.pageintegrate.alwaysoneveryconnectioncansavenotes = attivo, tranne quando lo metti in pausa. ogni connessione può salvare note e richiamare solo quelle che ha salvato. altri agenti possono trovarle tramite search se la loro concessione le copre. puoi leggerle ed eliminarle nel tuo diario.
+site.pageintegrate.alwaysoneveryconnectioncansavenotes = attivo, tranne quando lo metti in pausa. ogni connessione può salvare note e richiamare solo quelle che ha salvato. altri agenti possono trovarle tramite la ricerca se la loro concessione le copre. puoi leggerle ed eliminarle nel tuo diario.
 
 site.pageintegrate.amodelcontextprotocolserverinsideyour = un server Model Context Protocol dentro il tuo diario. qualsiasi client MCP può usarlo.
 
@@ -3328,7 +3328,7 @@ site.pageintegrate.anywhereatyourowndomain = ovunque, sul tuo dominio
 
 site.pageintegrate.anywherethroughsolstoneme = ovunque, tramite { $slot-1 }
 
-site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }approvalo.{ $slot-2 } il tuo browser apre una pagina servita dal tuo diario. scegli che cosa può vedere l'agente (sezione successiva), inserisci il codice e connetti.
+site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }approvalo.{ $slot-2 } il tuo browser apre una pagina fornita dal tuo diario. scegli che cosa può vedere l'agente (sezione successiva), inserisci il codice e connetti.
 
 site.pageintegrate.ascriptonthejournalscomputer = uno script sul computer del diario: usa una chiave
 
@@ -3336,7 +3336,7 @@ site.pageintegrate.asignedinagentonlyworksat = un agente che ha effettuato l'acc
 
 site.pageintegrate.ataglance = a colpo d'occhio
 
-site.pageintegrate.atoolthatneedsakindyou = uno strumento che richiede un tipo che non hai concesso resta fuori dall'elenco degli strumenti dell'agente
+site.pageintegrate.atoolthatneedsakindyou = uno strumento che richiede l'accesso a un tipo di dati che non hai concesso resta fuori dall'elenco degli strumenti dell'agente
 
 site.pageintegrate.authorization = autorizzazione
 
@@ -3390,7 +3390,7 @@ site.pageintegrate.geminicli = { $slot-1 }
 
 site.pageintegrate.grantswholejournalfacetskinds = concessioni: diario intero, facette, tipi
 
-site.pageintegrate.howagrantshapeswhattheagent = come una concessione dà forma a ciò che l'agente vede
+site.pageintegrate.howagrantshapeswhattheagent = come una concessione determina ciò che l'agente può vedere
 
 site.pageintegrate.howlongitlasts = quanto dura
 
