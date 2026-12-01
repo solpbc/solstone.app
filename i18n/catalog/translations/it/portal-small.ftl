@@ -378,7 +378,7 @@ account.enable.whatitdoesforyourjournal = che cosa fa per il tuo diario
 
 account.enable.whatleavesyourdevice = che cosa esce dal tuo dispositivo
 
-account.enable.youchoosewhatitmayseeyour = scegli che cosa può vedere: tutto il tuo diario, o solo le facette che scegli. attraverso questa connessione, il tuo agente può cercare e leggere il tuo diario e tenere lì le proprie note. non può aggiungere, cambiare o eliminare nient'altro.
+account.enable.youchoosewhatitmayseeyour = scegli che cosa può vedere: tutto il tuo diario, o solo le faccette che scegli. attraverso questa connessione, il tuo agente può cercare e leggere il tuo diario e tenere lì le proprie note. non può aggiungere, cambiare o eliminare nient'altro.
 
 account.enable.yourjournalmustverifybeforeitsends = il tuo diario deve verificare prima di inviare
 
@@ -888,7 +888,7 @@ account.scout.keptfornothing = non si conserva niente
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }l'accesso scout è approvato per questo accesso
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = nessun contenuto viene conservato · nessuna persona lo esamina · nulla viene usato per l'addestramento
+account.scout.nocontentisretainednohumanreviewsitnothingisus = nessun contenuto viene conservato · nessuno lo esamina · nulla viene usato per l'addestramento
 
 account.scout.pending = in sospeso
 
@@ -1054,7 +1054,7 @@ account.services.noanalyticsandnotrackingsignin = niente strumenti di analisi e 
 
 account.services.noanalyticsnobehavioralprofilingandno = niente strumenti di analisi né profilazione comportamentale. gli unici terzi coinvolti sono il servizio push del tuo telefono e, per iphone, { $slot-1 }, sulla cui rete passa il nostro inoltro. le notifiche non vengono mai usate per osservarti.
 
-account.services.nocontentisretainednohumanreviews = nessun contenuto è conservato · nessun umano lo rivede · niente è usato per addestrare
+account.services.nocontentisretainednohumanreviews = nessun contenuto viene conservato · nessuno lo esamina · nulla viene usato per l'addestramento
 
 account.services.nocontentisretainednohumanreviews2 = nessun contenuto viene conservato · nessun umano lo rivede · niente viene usato per addestrare.
 
@@ -1266,7 +1266,7 @@ account.services.whereyoumanageit = dove lo gestisci
 
 account.services.year = / anno
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = scegli che cosa può vedere: tutto il tuo diario o solo le facette che selezioni. tramite questa connessione, il tuo agente può cercare nel diario, leggerlo e conservarci le proprie note. non può aggiungere, modificare o eliminare altro.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = scegli che cosa può vedere: tutto il tuo diario o solo le faccette che selezioni. tramite questa connessione, il tuo agente può cercare nel diario, leggerlo e conservarci le proprie note. non può aggiungere, modificare o eliminare altro.
 
 account.services.yougetshortheadsuponyour = ricevi un breve avviso sul telefono o sul portatile, mai il contenuto stesso.
 
@@ -1290,11 +1290,11 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = il tuo diario 
 
 account.services.yourjournalisencryptedonyourdevice = il tuo diario è cifrato sul tuo dispositivo con una chiave che tieni solo tu. chiunque conservi la copia vede sempre e solo un blob illeggibile.
 
-account.services.yourjournalmustverifyservicebeforeanything = il tuo diario deve verificare il servizio prima che venga inviato qualcosa. se non può verificare, non invia.
+account.services.yourjournalmustverifyservicebeforeanything = il tuo diario deve verificare il servizio prima di inviare qualsiasi cosa. se non riesce a verificarlo, non invia nulla.
 
 account.services.yourjournalmustverifyservicebeforeanything3 = il tuo diario deve verificare il servizio prima di inviare qualsiasi cosa; se non può verificare, non invia.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = il tuo diario deve verificare il servizio prima che venga inviato qualcosa. se non può verificare, non invia.
+account.services.yourjournalmustverifytheservicebeforeanythingi = il tuo diario deve verificare il servizio prima di inviare qualsiasi cosa. se non riesce a verificarlo, non invia nulla.
 
 account.services.yourjournalsagentsappworkswith = l'app agenti del tuo diario funziona con un percorso tuo o con { $slot-1 }; { $slot-2 } è l'indirizzo, e l'app agenti è dove gestisci ciò che si connette.
 

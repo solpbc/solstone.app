@@ -986,7 +986,7 @@ site.custodybrowser.answeredwritten = risposta: scritto
 
 site.custodybrowser.audio1405to1410 = audio, dalle 14:05 alle 14:10
 
-site.custodybrowser.checking = controllo
+site.custodybrowser.checking = controllo in corso
 
 site.custodybrowser.eachfilegoestoyourjournalwith = ogni file va nel tuo diario con la sua impronta. un caricamento completato non è una risposta, così tutti e tre restano sul telefono.
 
@@ -1438,7 +1438,7 @@ site.downloadandroid.cameracamera = fotocamera{ $slot-1 }CAMERA{ $slot-2 }
 
 site.downloadandroid.checkthefileisours = controlla che il file sia nostro →
 
-site.downloadandroid.connectyourcomputerandwatchtothe = connetti il tuo computer e l'orologio alla stessa rete Wi-Fi. sul tuo orologio, attiva le opzioni sviluppatore e il debug wireless, poi segui { $slot-1 }le istruzioni di Google per la connessione dell'orologio{ $slot-2 } per accoppiare e connettere con { $slot-3 }.
+site.downloadandroid.connectyourcomputerandwatchtothe = connetti il tuo computer e l'orologio alla stessa rete Wi-Fi. sul tuo orologio, attiva le opzioni sviluppatore e il debug wireless, poi segui { $slot-1 }le istruzioni di Google per la connessione dell'orologio{ $slot-2 } per abbinare e connettere con { $slot-3 }.
 
 site.downloadandroid.downloadthesolstoneappforwearos = scarica l'app di { $slot-1 } per { $slot-2 }
 
@@ -1868,7 +1868,7 @@ site.features.turnonterminalandyourtmuxsessions = attiva il terminale e le tue s
 
 site.features.twoiconstwocolorsandtwowords = due icone, due colori e due parole, vincolati crittograficamente, per un controllo visivo rapido.
 
-site.features.twoiconstwocolorsandtwowordsxb2d93e78 = due icone, due colori e due parole, calcolati sul tuo dispositivo. se qualcuno sostituisse il tuo { $slot-1 }link di accoppiamento{ $slot-2 }, vedresti una marca che non è la tua.
+site.features.twoiconstwocolorsandtwowordsxb2d93e78 = due icone, due colori e due parole, calcolati sul tuo dispositivo. se qualcuno sostituisse il tuo { $slot-1 }link di abbinamento{ $slot-2 }, vedresti una marca che non è la tua.
 
 site.features.whatadevicetookinthathasn = ciò che il dispositivo ha preso e non è ancora nel diario passa al prossimo diario a cui lo accoppi, quando { $slot-1 }confermi che è tuo{ $slot-2 }.
 
@@ -1948,7 +1948,7 @@ site.featuresbrowser.tryashorterwordoranydevice = . prova una parola più corta,
 
 site.featurescustody.afileyourjournalturnedawayis = se il tuo diario respinge un file, l'app prova a inviarlo più tardi, senza ripetere di continuo il tentativo a spese della batteria.
 
-site.featurescustody.androidssenderandhowwaitingmaterial = il mittente di { $slot-1 }, e come il materiale in attesa segue il tuo accoppiamento
+site.featurescustody.androidssenderandhowwaitingmaterial = il mittente di { $slot-1 }, e come il materiale in attesa segue il tuo abbinamento
 
 site.featurescustody.anillustrationoffiveminutesona = un'illustrazione di cinque minuti su un telefono, non una schermata dell'app
 
@@ -1960,7 +1960,7 @@ site.featurescustody.areportoneveryfile = un rapporto su ogni file
 
 site.featurescustody.available = disponibile
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = prima che parta qualsiasi cosa, l'app di { $slot-1 } per { $slot-2 } controlla di essere ancora accoppiata allo stesso diario, e un invio già iniziato non viene mai annullato.
+site.featurescustody.beforeanythinggoesthesolstoneappfor = prima che parta qualsiasi cosa, l'app di { $slot-1 } per { $slot-2 } controlla di essere ancora abbinata allo stesso diario, e un invio già iniziato non viene mai annullato.
 
 site.featurescustody.checkseachfileagainst = controlla ogni file rispetto a
 
@@ -2068,11 +2068,11 @@ site.featuresdevices.afolderonlyyouraccountcanopen = una cartella che solo il tu
 
 site.featuresdevices.androidkeystore = keystore di { $slot-1 }
 
-site.featuresdevices.apairinglinkonepressonthe = con un link di accoppiamento, con un clic sullo stesso computer oppure dalla riga di comando.
+site.featuresdevices.apairinglinkonepressonthe = con un link di abbinamento, con un clic sullo stesso computer oppure dalla riga di comando.
 
-site.featuresdevices.apairinglinkoronepressfor = con un link di accoppiamento oppure con un clic per un diario sullo stesso mac.
+site.featuresdevices.apairinglinkoronepressfor = con un link di abbinamento oppure con un clic per un diario sullo stesso mac.
 
-site.featuresdevices.apairinglinkoronepresson = con un link di accoppiamento oppure con un clic sullo stesso PC.
+site.featuresdevices.apairinglinkoronepresson = con un link di abbinamento oppure con un clic sullo stesso PC.
 
 site.featuresdevices.apauseisonegestureawaywherever = puoi mettere in pausa con un gesto, ovunque il sistema mostri i comandi.
 
@@ -2146,7 +2146,7 @@ site.featuresdevices.googleplayorsignedapk = { $slot-1 }, o APK firmato
 
 site.featuresdevices.howeachsolstoneappdoeseachthing = come ogni app di { $slot-1 } svolge le stesse operazioni con gli strumenti del proprio sistema. scegli un argomento per confrontare le app fianco a fianco.
 
-site.featuresdevices.howeachsolstoneapphandlesyourscreen = come ogni app di { $slot-1 } gestisce il tuo schermo, il suono, l'accoppiamento, le chiavi e gli aggiornamenti, con gli strumenti che le dà il suo sistema.
+site.featuresdevices.howeachsolstoneapphandlesyourscreen = come ogni app di { $slot-1 } gestisce il tuo schermo, il suono, l'abbinamento, le chiavi e gli aggiornamenti, con gli strumenti che le dà il suo sistema.
 
 site.featuresdevices.inafolderonlyyouraccountcan = in una cartella che solo il tuo account può aprire.
 
@@ -2212,7 +2212,7 @@ site.featuresdevices.onlythesourcesyouturnon = solo le fonti che attivi.
 
 site.featuresdevices.onlywhileyouhaveiton = solo finché lo tieni attivo.
 
-site.featuresdevices.pairing = accoppiamento
+site.featuresdevices.pairing = abbinamento
 
 site.featuresdevices.pausing = mettere in pausa
 
@@ -2512,13 +2512,13 @@ site.install.theinstallerverifiesreleaseswith = il programma di installazione ve
 
 site.install.thejournalrunsonwindows1022h2 = il diario gira su { $slot-1 } 10 (22H2) o 11 su x86_64 (intel o amd, indicato come x64 nelle impostazioni di { $slot-2 }), o su { $slot-3 } 11 su arm64 (indicato come ARM-based nelle impostazioni di { $slot-4 }). non serve un accesso da amministratore per installare.
 
-site.install.thenopensolstonefromyour = poi apri { $slot-1 } dal menu delle app. con il tuo diario su questo computer, la sua scheda { $slot-2 }diario{ $slot-3 } lo trova e una pressione connette. con un diario su un altro computer, apri { $slot-4 }rete{ $slot-5 } in quel diario, scegli { $slot-6 }accoppia un dispositivo{ $slot-7 } per creare un link di accoppiamento, e incollalo nella scheda, oppure apri il link e scegli { $slot-8 }apri nell'app di { $slot-9 }{ $slot-10 }. se { $slot-11 } non si apre dal menu delle app, la { $slot-12 }guida all'app per { $slot-13 }{ $slot-14 } elenca i pacchetti che le servono, e copre anche l'accoppiamento da un terminale.
+site.install.thenopensolstonefromyour = poi apri { $slot-1 } dal menu delle app. con il tuo diario su questo computer, la sua scheda { $slot-2 }diario{ $slot-3 } lo trova e una pressione connette. con un diario su un altro computer, apri { $slot-4 }rete{ $slot-5 } in quel diario, scegli { $slot-6 }abbina un dispositivo{ $slot-7 } per creare un link di abbinamento, e incollalo nella scheda, oppure apri il link e scegli { $slot-8 }apri nell'app di { $slot-9 }{ $slot-10 }. se { $slot-11 } non si apre dal menu delle app, la { $slot-12 }guida all'app per { $slot-13 }{ $slot-14 } elenca i pacchetti che le servono, e copre anche l'abbinamento da un terminale.
 
 site.install.thesolstoneappforlinux = l'app di { $slot-1 } per { $slot-2 }
 
 site.install.thesolstoneappformac = l'app di { $slot-1 } per mac
 
-site.install.turnonterminalinthe = attiva il terminale nelle impostazioni dell'app di { $slot-1 } e prende le tue sessioni tmux, e tutto va nel tuo diario. su un computer { $slot-2 } senza desktop, l'app gira solo con il terminale. lì, accoppiala al tuo diario, poi esegui { $slot-3 }.
+site.install.turnonterminalinthe = attiva il terminale nelle impostazioni dell'app di { $slot-1 } e prende le tue sessioni tmux, e tutto va nel tuo diario. su un computer { $slot-2 } senza desktop, l'app gira solo con il terminale. lì, abbinala al tuo diario, poi esegui { $slot-3 }.
 
 site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = e contengono libsodium. le note di licenza sono in licenses/.
 
@@ -2550,15 +2550,15 @@ site.integrate.asignedinagentstays = un agente che ha eseguito l'accesso resta c
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non apre un codice di accoppiamento. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
+site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non apre un codice di abbinamento. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
 
-site.integrate.facetswithtranscriptsorbody = facette, con trascrizioni, messaggi o dati del corpo
+site.integrate.facetswithtranscriptsorbody = faccette, con trascrizioni, messaggi o dati del corpo
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano anche { $slot-4 }: fino a 12 riferimenti letti in una chiamata. ogni elemento porta il proprio risultato o errore, nell'ordine in cui li hai dati. leggi un elemento da solo quando raggiunge il limite di dimensione del batch, e usa { $slot-5 } solo con un singolo { $slot-6 }. { $slot-7 } accetta { $slot-8 } per un riepilogo dentro ogni giorno di { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 }. { $slot-14 } dà un conteggio delle persone elencate come presenti o udite, con fino a 50 altre persone al giorno. un riepilogo usa solo ciò che la connessione può leggere, e per ogni tipo che non può leggere compare una nota al suo posto.
 
 site.integrate.forexampletheparamsofafew = per esempio, i { $slot-1 } di alcune richieste { $slot-2 }:
 
-site.integrate.forpeopleincludelistsupto50aday = per le persone, { $slot-1 } elenca fino a 50 altre persone al giorno che erano presenti o di cui si è sentita la voce. { $slot-2 } indica che quel giorno ce ne sono altre. alla prima pagina restituisce anche { $slot-3 }, ogni altra persona su tutto l'intervallo con i giorni e le attività in cui era presente o udita, più { $slot-4 } e { $slot-5 } per le foto importate in cui compare, e { $slot-6 }, quanti giorni e attività ogni coppia di persone è stata presente insieme. le righe delle attività elencano le persone viste nelle foto importate in { $slot-7 }, a parte { $slot-8 }, che copre le registrazioni dello schermo e gli screenshot importati. { $slot-9 } elenca una persona in più facette una volta sola, con tutte in { $slot-10 } e il riferimento di ogni facetta in { $slot-11 }, a meno che tu non passi { $slot-12 }. { $slot-13 } accetta { $slot-14 } per fino a 12 entità; in un batch, { $slot-15 } dice quale blocco { $slot-16 } tiene ogni foto del profilo.
+site.integrate.forpeopleincludelistsupto50aday = per le persone, { $slot-1 } elenca fino a 50 altre persone al giorno che erano presenti o di cui si è sentita la voce. { $slot-2 } indica che quel giorno ce ne sono altre. alla prima pagina restituisce anche { $slot-3 }, ogni altra persona su tutto l'intervallo con i giorni e le attività in cui era presente o udita, più { $slot-4 } e { $slot-5 } per le foto importate in cui compare, e { $slot-6 }, quanti giorni e attività ogni coppia di persone è stata presente insieme. le righe delle attività elencano le persone viste nelle foto importate in { $slot-7 }, a parte { $slot-8 }, che copre le registrazioni dello schermo e gli screenshot importati. { $slot-9 } elenca una persona in più faccette una volta sola, con tutte in { $slot-10 } e il riferimento di ogni faccetta in { $slot-11 }, a meno che tu non passi { $slot-12 }. { $slot-13 } accetta { $slot-14 } per fino a 12 entità; in un batch, { $slot-15 } dice quale blocco { $slot-16 } tiene ogni foto del profilo.
 
 site.integrate.forphotosincludelistsupto50aday = per le foto, { $slot-1 } ne elenca fino a 50 al giorno, dalla meno recente alla più recente, ciascuna con il suo { $slot-2 } quando è noto, { $slot-3 } quando c'è, e la sua descrizione. { $slot-4 } significa che un giorno ne ha più di 50, e { $slot-5 } significa che il conteggio di un intervallo è incompleto; { $slot-6 } trova il resto. i risultati delle foto da { $slot-7 } e { $slot-8 } portano anche { $slot-9 } e { $slot-10 }. { $slot-11 } accetta { $slot-12 }: { $slot-13 }, il predefinito, al massimo 1024 pixel sul lato più lungo, o { $slot-14 }, al massimo 320 pixel sul lato più lungo, per griglie, fogli di contatto e batch.
 
@@ -2572,15 +2572,15 @@ site.integrate.journalreadstheagentsownnotes = accessi in lettura al diario, not
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 } (tutti obbligatori)
 
-site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con facetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. se includi i luoghi, ogni attività indica il proprio luogo, se ne ha uno, al livello di dettaglio che hai scelto. le persone che compaiono nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più facette compare una volta sola, con le altre facette in { $slot-1 }. filtra per persona, entità, modalità di partecipazione o tipo di attività, per esempio lettura o riunione. puoi anche contare le attività invece di elencarle.
+site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con faccetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. se includi i luoghi, ogni attività indica il proprio luogo, se ne ha uno, al livello di dettaglio che hai scelto. le persone che compaiono nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più faccette compare una volta sola, con le altre faccette in { $slot-1 }. filtra per persona, entità, modalità di partecipazione o tipo di attività, per esempio lettura o riunione. puoi anche contare le attività invece di elencarle.
 
-site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella facetta. un'entità presente in più facette compare una volta sola, a meno che l'agente non chieda di una sola facetta
+site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella faccetta. un'entità presente in più faccette compare una volta sola, a meno che l'agente non chieda di una sola faccetta
 
 site.integrate.listtranscriptsegmentswiththeirtimessources = elenca i segmenti di trascrizione con orari, fonti e quantità di parlato, dai giorni più recenti. passa come { $slot-2 } un'etichetta di fonte presa da un segmento nell'elenco o da { $slot-1 } per quel giorno, per elencare i segmenti della fonte. una fonte relativa al corpo elenca un giorno alla volta. indica chi parla per vedere solo i segmenti di parlato in cui compare un suo intervento. se non lo indichi, l'elenco di un giorno restituisce un { $slot-3 } per le corrispondenze.
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, qualsiasi porta), o il callback esatto di un agente ospitato che il diario riconosce. { $slot-3 }l'elenco{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di accoppiamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice aperto, il diario non risponde a nessun tentativo di accesso.
+site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di abbinamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice aperto, il diario non risponde a nessun tentativo di accesso.
 
 site.integrate.n5persigninattempt20from = 5 per tentativo di accesso. 20 da una sola fonte bloccano il codice finché non ne crei uno nuovo.
 
@@ -2598,7 +2598,7 @@ site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-
 
 site.integrate.readaweekdrawnfrom = leggi una settimana, o un intervallo di date fino a 366 giorni come una riga al giorno. una settimana è ricavata dalle attività, anche senza una riflessione generata. i ricordi sono derivati dalle attività; le citazioni, quando ci sono, sono le parole del titolare. una settimana elenca alcune delle sue attività; { $slot-1 } le ha tutte.
 
-site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa, e le note. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella facetta
+site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa, e le note. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella faccetta
 
 site.integrate.readwhatwassaidinonesegment = leggi parola per parola ciò che è stato detto in un segmento, oppure in ordine cronologico ciò che è stato detto in un giorno o un intervallo di date. passa un { $slot-1 } come { $slot-2 } per scorrere, in ordine cronologico e per pagine, tutti i risultati dell'elenco di quel giorno: il parlato o le rilevazioni di una fonte relativa al corpo. con l'opzione per includere gli screenshot può restituire anche un'immagine di un segmento dello schermo in un dato momento. con includi audio può restituire un clip di massimo 60 secondi da un segmento.
 
@@ -2608,7 +2608,7 @@ site.integrate.screenshotsneedscreentextandits = gli screenshot hanno bisogno de
 
 site.integrate.signin = accesso
 
-site.integrate.signinpairingoauthredirects = accesso: accoppiamento, OAuth, reindirizzamenti
+site.integrate.signinpairingoauthredirects = accesso: abbinamento, OAuth, reindirizzamenti
 
 site.integrate.sometoolresultsincludealinkto = alcuni risultati degli strumenti includono un { $slot-1 } a quel punto nel tuo diario. il tuo agente può darti quel link quando si riferisce a un'attività, una persona, un giorno o una registrazione. aprirlo richiede una versione dell'app di { $slot-2 } che supporta i link del diario; con una versione precedente può aprirsi l'app senza mostrare quel punto del diario. il link non dà alcun permesso di leggere il tuo diario. { $slot-3 } è ancora ciò che l'agente passa a uno strumento.
 
@@ -2624,11 +2624,11 @@ site.integrate.thetargetmustbesomethingthisconnection = la destinazione deve ess
 
 site.integrate.topointtoamomentina = per indicare un momento in una registrazione, il tuo agente può aggiungere { $slot-1 } al suo link, usando il timestamp di una battuta che ha letto: { $slot-2 } diventa { $slot-3 }. deve lasciare fuori l'ora quando la trascrizione dice { $slot-4 }.
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = trascrizioni, messaggi, transazioni, facette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto; ogni riferimento richiede ancora il proprio permesso
+site.integrate.transcriptsfacetsscreentextorbodyeach = trascrizioni, messaggi, transazioni, faccette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto; ogni riferimento richiede ancora il proprio permesso
 
 site.integrate.transcriptsorbodyeachsegmentstillneeds = trascrizioni, messaggi, transazioni, corpo, note, documenti, calendario, foto o screenshot; ogni segmento richiede ancora il proprio permesso
 
-site.integrate.transcriptsscreentextorbody = trascrizioni, messaggi, transazioni, facette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto
+site.integrate.transcriptsscreentextorbody = trascrizioni, messaggi, transazioni, faccette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 } (qualsiasi giorno al suo interno, { $slot-2 } o { $slot-3 }; la settimana corrente se omesso)
 
@@ -2642,7 +2642,7 @@ site.integrate.youragentcansuggestacorrectionwhen = il tuo agente può suggerire
 
 site.integrate.yourclientsignsinthewaythe = il tuo client accede come fanno gli agenti sopra. ogni percorso ospita il proprio accesso:
 
-site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }tutto il tuo diario{ $slot-2 }: tutto ciò che c'è ora e qualsiasi cosa aggiunta dopo, comprese le facette che crei dopo.{ $slot-3 }{ $slot-4 }solo le facette che scegli{ $slot-5 }: solo quelle facette, mentre crescono. le facette che crei dopo non sono incluse.
+site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }tutto il tuo diario{ $slot-2 }: tutto ciò che c'è ora e qualsiasi cosa aggiunta dopo, comprese le faccette che crei dopo.{ $slot-3 }{ $slot-4 }solo le faccette che scegli{ $slot-5 }: solo quelle faccette, mentre crescono. le faccette che crei dopo non sono incluse.
 
 site.llms.docs = Documentazione
 
@@ -2654,7 +2654,7 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = il tuo diario tiene tra
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [Ambiente di esecuzione dell'agente]({ $slot-1 } come funzionano i template di agente del diario
 
-site.llmstxt.agentsconnecttoajournalfromthe = gli agenti si connettono a un diario dallo stesso computer via MCP (streamable HTTP) a { $slot-1 } su mac, { $slot-2 } e { $slot-3 }. il titolare accoppia ciascuno nell'app agenti del diario. su { $slot-4 }, { $slot-5 } lo apre sul computer del diario. su un mac o su { $slot-6 }, il titolare sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, su questo computer, crea un codice di accoppiamento, poi aggiungi il diario all'agente. per { $slot-7 } è { $slot-8 }, poi autenticati da { $slot-9 }. tramite questa connessione, un agente può cercare e leggere il diario e tenervi note proprie; non può aggiungere, modificare o eliminare nient'altro. su { $slot-10 }, la configurazione iniziale del diario aggiunge uno skill { $slot-11 } solo dove { $slot-12 }, { $slot-13 } o { $slot-14 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-15 } per aggiungerlo anche lì. un agente altrove si connette al diario tramite il Wi-Fi o la VPN del titolare una volta che il titolare lo attiva, o da qualsiasi luogo tramite { $slot-16 }, un indirizzo che { $slot-17 } gestisce ({ $slot-18 } o un tunnel proprio del titolare.
+site.llmstxt.agentsconnecttoajournalfromthe = gli agenti si connettono a un diario dallo stesso computer via MCP (streamable HTTP) a { $slot-1 } su mac, { $slot-2 } e { $slot-3 }. il titolare abbina ciascuno nell'app agenti del diario. su { $slot-4 }, { $slot-5 } lo apre sul computer del diario. su un mac o su { $slot-6 }, il titolare sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, su questo computer, crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot-7 } è { $slot-8 }, poi autenticati da { $slot-9 }. tramite questa connessione, un agente può cercare e leggere il diario e tenervi note proprie; non può aggiungere, modificare o eliminare nient'altro. su { $slot-10 }, la configurazione iniziale del diario aggiunge uno skill { $slot-11 } solo dove { $slot-12 }, { $slot-13 } o { $slot-14 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-15 } per aggiungerlo anche lì. un agente altrove si connette al diario tramite il Wi-Fi o la VPN del titolare una volta che il titolare lo attiva, o da qualsiasi luogo tramite { $slot-16 }, un indirizzo che { $slot-17 } gestisce ({ $slot-18 } o un tunnel proprio del titolare.
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [Fornitori di IA]({ $slot-1 } configurazione del fornitore
 
@@ -2680,7 +2680,7 @@ site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [Struttura del diari
 
 site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [Bus dei messaggi]({ $slot-1 } Architettura di comunicazione tra servizi
 
-site.llmstxt.oniphoneandipadiosoripados = su { $slot-1 } e { $slot-2 } (ios o ipados 26 o successivo), l'app di { $slot-3 } è gratuita sull'{ $slot-4 }, indicata come { $slot-5 }: { $slot-6 } su { $slot-7 } (8.0 o successivo), è gratuita su { $slot-8 }: { $slot-9 } per un telefono senza { $slot-10 }, la stessa app, firmata da { $slot-11 }, si scarica da { $slot-12 } e quella copia non si aggiorna da sola. l'app del telefono si accoppia con un diario su un computer mac, { $slot-13 } o { $slot-14 }; il diario non gira sul telefono.
+site.llmstxt.oniphoneandipadiosoripados = su { $slot-1 } e { $slot-2 } (ios o ipados 26 o successivo), l'app di { $slot-3 } è gratuita sull'{ $slot-4 }, indicata come { $slot-5 }: { $slot-6 } su { $slot-7 } (8.0 o successivo), è gratuita su { $slot-8 }: { $slot-9 } per un telefono senza { $slot-10 }, la stessa app, firmata da { $slot-11 }, si scarica da { $slot-12 } e quella copia non si aggiorna da sola. l'app del telefono si abbina con un diario su un computer mac, { $slot-13 } o { $slot-14 }; il diario non gira sul telefono.
 
 site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Panoramica del progetto, architettura, avvio rapido e riferimento della CLI
 
@@ -2702,7 +2702,7 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } sul telefono o sul tablet
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } sul telefono o sul tablet · { $slot-2 }, { $slot-3 } e { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = l'app di { $slot-1 } sul telefono o sul tablet si accoppia con il tuo diario su un tuo computer mac, { $slot-2 } o { $slot-3 }. configuralo se non l'hai già fatto; è lì che vivono i tuoi ricordi. { $slot-4 }inizia{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = l'app di { $slot-1 } sul telefono o sul tablet si abbina con il tuo diario su un tuo computer mac, { $slot-2 } o { $slot-3 }. configuralo se non l'hai già fatto; è lì che vivono i tuoi ricordi. { $slot-4 }inizia{ $slot-5 }
 
 site.n404.brand = brand
 
@@ -2836,7 +2836,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = quelli che { $sl
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = le parole citate sotto sono quelle proprie di { $slot-1 }, prese da un samsung galaxy che esegue { $slot-2 } 16. i produttori di telefoni cambiano questa formulazione, quindi il tuo può dirlo in modo un po' diverso. le due cose che consenti sono le stesse su ogni { $slot-3 } dalla 8.0.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = non c'è codice di analytics né di tracciamento in questa app. il codice sorgente è collegato sotto, e la build rifiuta le dipendenze di analytics e di segnalazione dei crash che nomina. ciò che l'app prende va al diario con cui l'hai accoppiata, su un computer che tieni tu. connettersi a quel diario da fuori della tua rete passa sulla rete privata e, se quello è il relay che { $slot-1 } gestisce invece di una rete che gestisci tu, fa passare byte cifrati che non può leggere. il tuo diario è sempre privato, solo tuo.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = non c'è codice di analytics né di tracciamento in questa app. il codice sorgente è collegato sotto, e la build rifiuta le dipendenze di analytics e di segnalazione dei crash che nomina. ciò che l'app prende va al diario con cui l'hai abbinata, su un computer che tieni tu. connettersi a quel diario da fuori della tua rete passa sulla rete privata e, se quello è il relay che { $slot-1 } gestisce invece di una rete che gestisci tu, fa passare byte cifrati che non può leggere. il tuo diario è sempre privato, solo tuo.
 
 site.pagedownloadandroid.thescreensourceisntonthat = la fonte dello schermo non è in quell'elenco. { $slot-1 } chiede il permesso separatamente quando la attivi. dopo il riavvio del telefono resta disattiva finché non la riattivi.
 
@@ -2850,13 +2850,13 @@ site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }questo r
 
 site.pagedownloadandroid.tofinishapieceofworkrather = per finire un pezzo di lavoro invece di lasciarlo a metà quando lo schermo si spegne. questo viene dalla libreria di lavoro in secondo piano di AndroidX, non dal nostro codice.
 
-site.pagedownloadandroid.toreachthejournalyoupairedwith = per connetterti al diario a cui hai accoppiato l'app e capire se manca la connessione di rete o se il diario non è raggiungibile.
+site.pagedownloadandroid.toreachthejournalyoupairedwith = per connetterti al diario a cui hai abbinato l'app e capire se manca la connessione di rete o se il diario non è raggiungibile.
 
 site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = disattiva di nuovo il debug USB quando hai finito. i due comandi stampano lo stesso valore in forme diverse, ed entrambi sono l'impronta qui sopra: { $slot-1 } la dà in minuscolo senza due punti, il telefono la dà in maiuscolo con i due punti.
 
-site.pagedownloadandroid.twothingsuseitthecamerasource = due cose se ne servono: la fonte della fotocamera, e lo scanner che legge il codice di accoppiamento dal tuo diario. viene chiesto quando arrivi a uno dei due.
+site.pagedownloadandroid.twothingsuseitthecamerasource = due cose se ne servono: la fonte della fotocamera, e lo scanner che legge il codice di abbinamento dal tuo diario. viene chiesto quando arrivi a uno dei due.
 
-site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }aggiornamenti.{ $slot-2 } questa copia non si aggiorna da sola: ciò che installi resta a quella versione finché non torni qui e ne installi una più nuova. una copia da qui e una copia da { $slot-3 } sono firmate con chiavi diverse, quindi nessuna delle due può aggiornare l'altra. per passare dall'una all'altra, disinstalla quella che hai, installa l'altra e accoppiala di nuovo. tutto ciò che è sul telefono e non è ancora arrivato al tuo diario va perso quando disinstalli.
+site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }aggiornamenti.{ $slot-2 } questa copia non si aggiorna da sola: ciò che installi resta a quella versione finché non torni qui e ne installi una più nuova. una copia da qui e una copia da { $slot-3 } sono firmate con chiavi diverse, quindi nessuna delle due può aggiornare l'altra. per passare dall'una all'altra, disinstalla quella che hai, installa l'altra e abbinala di nuovo. tutto ciò che è sul telefono e non è ancora arrivato al tuo diario va perso quando disinstalli.
 
 site.pagedownloadandroid.whatitisfor = a cosa serve
 
@@ -2892,7 +2892,7 @@ site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = dopo l'i
 
 site.pagedownloadjournalwindows.beforeyoudownload = prima di scaricare
 
-site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = scegli { $slot-1 }continua nell'app di { $slot-2 }{ $slot-3 }. il suo link di accoppiamento è già compilato. se ti serve l'app, la finestra ti mostra dove ottenerla. installala, poi torna alla finestra del diario e continua.
+site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = scegli { $slot-1 }continua nell'app di { $slot-2 }{ $slot-3 }. il suo link di abbinamento è già compilato. se ti serve l'app, la finestra ti mostra dove ottenerla. installala, poi torna alla finestra del diario e continua.
 
 site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = segui i passi delle fonti nell'app di { $slot-1 }, poi scegli { $slot-2 }apri il tuo diario{ $slot-3 }. il tuo browser si apre sulla pagina iniziale del tuo diario.
 
@@ -2988,7 +2988,7 @@ site.pagedownloadwindows.downloadthesolstoneappforwindows = scarica l'app di { $
 
 site.pagedownloadwindows.downloadthesolstoneappforwindowschoose = scarica l'app di { $slot-1 } per { $slot-2 }. scegli cosa condividi con il tuo diario: microfono, audio di sistema o schermo. open source.
 
-site.pagedownloadwindows.ifyoucontinuedfromthejournalwindow = se hai continuato dalla finestra del diario su questo PC, il suo link di accoppiamento è già compilato. altrimenti, apri { $slot-1 }accoppia un dispositivo{ $slot-2 } nel tuo diario e usa il suo link di accoppiamento nell'app di { $slot-3 }. per un diario su un altro computer, confronta le marche.
+site.pagedownloadwindows.ifyoucontinuedfromthejournalwindow = se hai continuato dalla finestra del diario su questo PC, il suo link di abbinamento è già compilato. altrimenti, apri { $slot-1 }abbina un dispositivo{ $slot-2 } nel tuo diario e usa il suo link di abbinamento nell'app di { $slot-3 }. per un diario su un altro computer, confronta le marche.
 
 site.pagedownloadwindows.onanarm64pcwindows11runs = su un PC arm64, { $slot-1 } 11 esegue le app x64 tramite la sua emulazione integrata, ma questa app non è ancora stata testata su arm64.
 
@@ -3020,7 +3020,7 @@ site.pageindex.connectyouragent = connetti il tuo agente →
 
 site.pageindex.encryptedbackup48yr = backup cifrato { $slot-1 }$48/anno{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = gratuito. il tuo diario vive in modo nativo sul tuo mac, sul PC { $slot-1 } o sul sistema { $slot-2 }, e i telefoni si accoppiano a esso.
+site.pageindex.freeandopensourceyourjournallives = gratuito. il tuo diario vive in modo nativo sul tuo mac, sul PC { $slot-1 } o sul sistema { $slot-2 }, e i telefoni si abbinano a esso.
 
 site.pageindex.fromanywhere = da ovunque
 
@@ -3040,7 +3040,7 @@ site.pageindex.oryourownatunnelthatonly = { $slot-1 }o il tuo:{ $slot-2 } un tun
 
 site.pageindex.oryourownyourwifioryour = { $slot-1 }o il tuo:{ $slot-2 } il tuo wifi, o la tua VPN.
 
-site.pageindex.pairanagentwithacodefrom = accoppia un agente con un codice dall'app agenti del tuo diario.
+site.pageindex.pairanagentwithacodefrom = abbina un agente con un codice dall'app agenti del tuo diario.
 
 site.pageindex.privatenetwork20yr = rete privata { $slot-1 }$20/anno{ $slot-2 }
 
@@ -3110,7 +3110,7 @@ site.pageinstall.checkitsourstheappstore = { $slot-1 }controlla che sia nostro.{
 
 site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }controlla che sia nostro.{ $slot-2 } il programma di installazione del diario e l'app di { $slot-3 } per { $slot-4 } sono entrambi firmati da { $slot-5 }, e { $slot-6 } mostra { $slot-7 } come editore. i registri firmati delle versioni del diario sono su { $slot-8 }trust.{ $slot-9 }{ $slot-10 }.
 
-site.pageinstall.chooseconnectanagentthenonthis = scegli { $slot-1 }connetti un agente{ $slot-2 }, poi { $slot-3 }su questo computer{ $slot-4 }, poi { $slot-5 }crea un codice di accoppiamento{ $slot-6 }. il codice funziona una volta e scade dopo 10 minuti.
+site.pageinstall.chooseconnectanagentthenonthis = scegli { $slot-1 }connetti un agente{ $slot-2 }, poi { $slot-3 }su questo computer{ $slot-4 }, poi { $slot-5 }crea un codice di abbinamento{ $slot-6 }. il codice funziona una volta e scade dopo 10 minuti.
 
 site.pageinstall.chooseitsfolderchooseitspermanentmark = scegli la cartella e la marca permanente del diario, poi controlla dove avviene il ragionamento. puoi cambiare la scelta del ragionamento o lasciarla per dopo.
 
@@ -3186,7 +3186,7 @@ site.pageinstall.inthejournalwindowchoosecontinuein = nella finestra del diario,
 
 site.pageinstall.inthesolstoneappssettingschoose = nelle impostazioni dell'app di { $slot-1 }, scegli { $slot-2 }diario{ $slot-3 }, poi { $slot-4 }apri il diario{ $slot-5 }.
 
-site.pageinstall.inyourjournalopennetworkandchoose = nel tuo diario, apri { $slot-1 }rete{ $slot-2 } e scegli { $slot-3 }accoppia un dispositivo{ $slot-4 }. copia il link di accoppiamento. nelle impostazioni del diario dell'app di { $slot-5 }, scegli { $slot-6 }accoppia a un diario su un altro dispositivo{ $slot-7 }, incolla il link e conferma che è il tuo diario.
+site.pageinstall.inyourjournalopennetworkandchoose = nel tuo diario, apri { $slot-1 }rete{ $slot-2 } e scegli { $slot-3 }abbina un dispositivo{ $slot-4 }. copia il link di abbinamento. nelle impostazioni del diario dell'app di { $slot-5 }, scegli { $slot-6 }abbina a un diario su un altro dispositivo{ $slot-7 }, incolla il link e conferma che è il tuo diario.
 
 site.pageinstall.iphoneandipad = { $slot-1 } e { $slot-2 }
 
@@ -3232,7 +3232,7 @@ site.pageinstall.openthedownloadanddragthesolstone = apri il file scaricato e tr
 
 site.pageinstall.openyourjournal = apri il tuo diario
 
-site.pageinstall.pairaphoneifyoulike = accoppia un telefono, se vuoi
+site.pageinstall.pairaphoneifyoulike = abbina un telefono, se vuoi
 
 site.pageinstall.pastethisintoclaudecodecodexcli = incolla questo in { $slot-1 }, { $slot-2 } CLI, { $slot-3 }, o simili.
 
@@ -3250,9 +3250,9 @@ site.pageinstall.thefullreferenceforconnectinganagent = il riferimento completo 
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = il programma di installazione apre la configurazione iniziale nel tuo browser. se non può, usa il link che mostra. su un computer senza ambiente desktop, indica anche come aprire la configurazione iniziale da un altro computer.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di accoppiamento del tuo diario; la tua rete locale, per connetterti al tuo diario; e le notifiche, se le attivi. l'app chiede la tua posizione precisa; puoi scegliere approssimativa quando la chiede, o più tardi nelle impostazioni. lo schermo va nel tuo diario solo mentre lo trasmetti: lo avvii dall'app, { $slot-1 } mostra il proprio pannello di trasmissione dello schermo, e lo fermi lì o dalla barra rossa in cima al tuo schermo.
+site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di abbinamento del tuo diario; la tua rete locale, per connetterti al tuo diario; e le notifiche, se le attivi. l'app chiede la tua posizione precisa; puoi scegliere approssimativa quando la chiede, o più tardi nelle impostazioni. lo schermo va nel tuo diario solo mentre lo trasmetti: lo avvii dall'app, { $slot-1 } mostra il proprio pannello di trasmissione dello schermo, e lo fermi lì o dalla barra rossa in cima al tuo schermo.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di accoppiamento del tuo diario o quando la attivi come fonte; e le notifiche la prima volta che inizi a condividere.
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di abbinamento del tuo diario o quando la attivi come fonte; e le notifiche la prima volta che inizi a condividere.
 
 site.pageinstall.themicrophoneforaudioandscreensystem = il microfono per l'audio, e { $slot-1 }registrazione schermo { $slot-2 } audio di sistema{ $slot-3 } per il tuo schermo e il suono che il tuo mac riproduce. chiede anche di trovare i dispositivi sulla tua rete locale, così l'app di { $slot-4 } può trovare il tuo diario.
 
@@ -3268,7 +3268,7 @@ site.pageinstall.tmux = tmux
 
 site.pageinstall.tomorrowmorning = domani mattina
 
-site.pageinstall.turnitoninyourjournals = attivalo nell'app agenti del tuo diario. un agente si accoppia con un codice del tuo diario, e funziona solo sul percorso attraverso cui si è accoppiato.
+site.pageinstall.turnitoninyourjournals = attivalo nell'app agenti del tuo diario. un agente si abbina con un codice del tuo diario, e funziona solo sul percorso attraverso cui si è abbinato.
 
 site.pageinstall.turnonsolstonemeanaddressfor = attiva { $slot-1 }, un indirizzo per il tuo diario che { $slot-2 } gestisce, per $5 all'anno. o usa un tunnel tuo: non devi mai pagarci.
 
@@ -3284,7 +3284,7 @@ site.pageinstall.whatyousharegoesintoyourjournal = ciò che condividi va nel tuo
 
 site.pageinstall.whatyousharewiththesolstoneapp = ciò che condividi con l'app di { $slot-1 } va nel tuo diario, su un computer tuo. puoi iniziare da uno dei due: configura il tuo diario, o aggiungi l'app di { $slot-2 } e connettili più tardi.
 
-site.pageinstall.whenyoucontinuefromthejournalwindow = quando continui dalla finestra del diario, il suo link di accoppiamento è già compilato. se installi l'app più tardi, trova il tuo diario su questo computer e basta un tocco per connetterti. con un diario su un altro computer, apri { $slot-1 }accoppia un dispositivo{ $slot-2 } lì e usa il suo link di accoppiamento nell'app di { $slot-3 }, poi confronta le marche.
+site.pageinstall.whenyoucontinuefromthejournalwindow = quando continui dalla finestra del diario, il suo link di abbinamento è già compilato. se installi l'app più tardi, trova il tuo diario su questo computer e basta un tocco per connetterti. con un diario su un altro computer, apri { $slot-1 }abbina un dispositivo{ $slot-2 } lì e usa il suo link di abbinamento nell'app di { $slot-3 }, poi confronta le marche.
 
 site.pageinstall.wheredoesthethinkinghappen = dove avviene il ragionamento?
 
@@ -3300,7 +3300,7 @@ site.pageinstall.yourdesktopaskswhichscreentoshare = il tuo desktop chiede quale
 
 site.pageinstall.yourjournalsagentsappworkswith = l'app agenti del tuo diario funziona con un percorso tuo o con { $slot-1 }; { $slot-2 } è l'indirizzo, e l'app agenti è dove gestisci ciò che si connette.
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = per usare il diario basta il tuo computer. puoi saltare questo passaggio. per aggiungere il tuo { $slot-1 }, { $slot-2 } o telefono { $slot-3 }, ottieni l'app di { $slot-4 } dal suo negozio, poi accoppiala al tuo diario sul tuo mac, sul computer { $slot-5 } o { $slot-6 }: nel tuo diario, apri { $slot-7 }rete{ $slot-8 } e scegli { $slot-9 }accoppia un dispositivo{ $slot-10 }.
+site.pageinstall.yourjournalworksfromyourcomputeralone = per usare il diario basta il tuo computer. puoi saltare questo passaggio. per aggiungere il tuo { $slot-1 }, { $slot-2 } o telefono { $slot-3 }, ottieni l'app di { $slot-4 } dal suo negozio, poi abbinala al tuo diario sul tuo mac, sul computer { $slot-5 } o { $slot-6 }: nel tuo diario, apri { $slot-7 }rete{ $slot-8 } e scegli { $slot-9 }abbina un dispositivo{ $slot-10 }.
 
 site.pageinstall.yourownmodel = il tuo modello
 
@@ -3332,7 +3332,7 @@ site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }approvalo.{ $slot
 
 site.pageintegrate.ascriptonthejournalscomputer = uno script sul computer del diario: usa una chiave
 
-site.pageintegrate.asignedinagentonlyworksat = un agente che ha effettuato l'accesso funziona solo sul percorso su cui è stato accoppiato. disattiva un percorso in { $slot-1 }agenti{ $slot-2 } e niente arriva al tuo diario per quella via.
+site.pageintegrate.asignedinagentonlyworksat = un agente che ha effettuato l'accesso funziona solo sul percorso su cui è stato abbinato. disattiva un percorso in { $slot-1 }agenti{ $slot-2 } e niente arriva al tuo diario per quella via.
 
 site.pageintegrate.ataglance = a colpo d'occhio
 
@@ -3382,13 +3382,13 @@ site.pageintegrate.everycallischeckedagainwhenit = ogni chiamata viene controlla
 
 site.pageintegrate.everyconnectiongetsitsowngrantyou = ogni connessione riceve la propria concessione. la scegli quando approvi l'agente, e puoi cambiarla dopo in { $slot-1 }agenti{ $slot-2 } o con i comandi { $slot-3 }.
 
-site.pageintegrate.facets = facette
+site.pageintegrate.facets = faccette
 
-site.pageintegrate.forexamplewithtranscriptsonlylimitedto = per esempio, solo trascrizioni, con limite a due facette, all'agente viene offerto { $slot-1 } così. i valori di facetta sono gli id del diario per quelle facette, non i loro nomi:
+site.pageintegrate.forexamplewithtranscriptsonlylimitedto = per esempio, solo trascrizioni, con limite a due faccette, all'agente viene offerto { $slot-1 } così. i valori di faccetta sono gli id del diario per quelle faccette, non i loro nomi:
 
 site.pageintegrate.geminicli = { $slot-1 }
 
-site.pageintegrate.grantswholejournalfacetskinds = concessioni: diario intero, facette, tipi
+site.pageintegrate.grantswholejournalfacetskinds = concessioni: diario intero, faccette, tipi
 
 site.pageintegrate.howagrantshapeswhattheagent = come una concessione determina ciò che l'agente può vedere
 
@@ -3412,7 +3412,7 @@ site.pageintegrate.limit = limite
 
 site.pageintegrate.limits = limiti
 
-site.pageintegrate.listthefacetsthisconnectionmaysee = elenca le facette che questa connessione può vedere
+site.pageintegrate.listthefacetsthisconnectionmaysee = elenca le faccette che questa connessione può vedere
 
 site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } sul percorso che attivi. sul computer del diario: { $slot-2 }
 
@@ -3454,7 +3454,7 @@ site.pageintegrate.onthispage = su questa pagina
 
 site.pageintegrate.openconnections = connessioni aperte
 
-site.pageintegrate.pairingcode = codice di accoppiamento
+site.pageintegrate.pairingcode = codice di abbinamento
 
 site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }scegli dove viene eseguito l'agente.{ $slot-2 } nel tuo diario, apri { $slot-3 }agenti{ $slot-4 } e scegli { $slot-5 }connetti un agente{ $slot-6 }. l'indirizzo dipende dal percorso:
 
@@ -3484,7 +3484,7 @@ site.pageintegrate.scopes = ambiti
 
 site.pageintegrate.search = cerca
 
-site.pageintegrate.searchfindscalendareventsandanythingelse = search trova gli eventi del calendario e tutto il resto del diario che non appartiene a nessuna facetta solo se la connessione legge l'intero diario. se la connessione vede solo alcune facette, i risultati lo indicano in { $slot-1 }.
+site.pageintegrate.searchfindscalendareventsandanythingelse = search trova gli eventi del calendario e tutto il resto del diario che non appartiene a nessuna faccetta solo se la connessione legge l'intero diario. se la connessione vede solo alcune faccette, i risultati lo indicano in { $slot-1 }.
 
 site.pageintegrate.searchwhatthisconnectionmayseescreen = cerca nei contenuti a cui questa connessione ha accesso: frasi pronunciate nelle tue registrazioni, con orario e parlante se noti, testo dello schermo, riepiloghi di conversazioni e sessioni di lavoro, attività, esperienze, documenti importati, eventi del calendario e note su persone e progetti. con le parole chiave, i risultati più pertinenti vengono per primi. per ogni registrazione, nota, foto, documento o tratto di testo dello schermo compare solo il risultato più pertinente. ometti la query per elencare il contenuto di una giornata.
 
@@ -3500,7 +3500,7 @@ site.pageintegrate.theagentruns = l'agente gira
 
 site.pageintegrate.theagentstooldescriptionsandinput = le descrizioni degli strumenti dell'agente e gli schemi di input vengono dal { $slot-1 }registro degli strumenti{ $slot-2 }. il tuo agente vede quelli disponibili quando chiama { $slot-3 }.
 
-site.pageintegrate.thefacetandcategoryargumentsonlylist = gli argomenti { $slot-1 } e { $slot-2 } elencano solo ciò a cui hai dato accesso. così l'agente non viene mai a sapere di una facetta che non può leggere
+site.pageintegrate.thefacetandcategoryargumentsonlylist = gli argomenti { $slot-1 } e { $slot-2 } elencano solo ciò a cui hai dato accesso. così l'agente non viene mai a sapere di una faccetta che non può leggere
 
 site.pageintegrate.themcpserver = il server MCP
 
@@ -3544,7 +3544,7 @@ site.pageintegrate.yourchoices = le tue scelte
 
 site.pageintegrate.yourjournalrunsanmcpserverthis = il tuo diario esegue un server MCP. qui trovi come collegare un agente al server o sviluppare qualcosa che lo usa: che cosa offre, che cosa controlli tu e dove si trova il codice.
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = tutto il tuo diario, con trascrizioni e facette
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = tutto il tuo diario, con trascrizioni e faccette
 
 site.pagephone.androidsourceongithub = sorgente di { $slot-1 } su { $slot-2 }
 
@@ -3584,7 +3584,7 @@ site.releases.getthewatchapp = scarica l'app per l'orologio →
 
 site.releases.installthesolstoneappforlinux = installa l'app di { $slot-1 } per { $slot-2 }
 
-site.releases.introandroid = qui trovi le novità dell'app di { $slot-1 }: le fonti, l'accoppiamento e il modo in cui si connette al tuo diario. l'app è su { $slot-3 }. la copia firmata che offriamo non si aggiorna da sola. trovi sempre la versione più recente sulla { $slot-5 }pagina di download{ $slot-6 }.
+site.releases.introandroid = qui trovi le novità dell'app di { $slot-1 }: le fonti, l'abbinamento e il modo in cui si connette al tuo diario. l'app è su { $slot-3 }. la copia firmata che offriamo non si aggiorna da sola. trovi sempre la versione più recente sulla { $slot-5 }pagina di download{ $slot-6 }.
 
 site.releases.introwear = le novità dell'app per l'orologio. le serve l'app di { $slot-2 } sul tuo telefono { $slot-3 }. scaricale entrambe da { $slot-5 } o { $slot-6 }direttamente da noi{ $slot-7 }. una copia da Play non può connettersi a una scaricata direttamente. al telefono servono i servizi di { $slot-5 } per connettersi all'orologio. la copia scaricata direttamente non si aggiorna da sola.
 
@@ -3634,13 +3634,13 @@ site.releases.monthseptember = settembre
 
 site.releases.releasenotesforthejournalonmac = note di versione del diario su mac, in linguaggio semplice. il diario come app a sé: la memoria, dove va tutto ciò che prende l'app di { $slot-1 }.
 
-site.releases.releasenotesforthesolstoneandroidapp = note di versione dell'app di { $slot-1 } per { $slot-2 }, in linguaggio semplice. modifiche di accoppiamento e di sincronizzazione.
+site.releases.releasenotesforthesolstoneandroidapp = note di versione dell'app di { $slot-1 } per { $slot-2 }, in linguaggio semplice. modifiche di abbinamento e di sincronizzazione.
 
 site.releases.releasenotesforthesolstoneappfor = note di versione dell'app di { $slot-1 } per mac, in linguaggio semplice. modifiche a programma di installazione, barra dei menu, impostazioni e aggiornamento automatico.
 
 site.releases.releasenotesforthesolstoneappforx0be66cb8 = note di versione dell'app di { $slot-1 } per { $slot-2 }.
 
-site.releases.releasenotesforthesolstoneappon = note di versione dell'app di { $slot-1 } su { $slot-2 } e { $slot-3 }, in linguaggio semplice. modifiche di accoppiamento e di sincronizzazione.
+site.releases.releasenotesforthesolstoneappon = note di versione dell'app di { $slot-1 } su { $slot-2 } e { $slot-3 }, in linguaggio semplice. modifiche di abbinamento e di sincronizzazione.
 
 site.releases.releasenotesforthesolstonelinuxapp = note di versione dell'app di { $slot-1 } per { $slot-2 }, in linguaggio semplice. modifiche a installazione, servizio { $slot-3 }, integrazione desktop e sincronizzazione.
 
@@ -3664,7 +3664,7 @@ site.releases.seewindowsappreleasesongithub = vedi le versioni dell'app di { $sl
 
 site.releases.storemarks = Apple e il logo Apple sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi. { $slot-1 } è un marchio di servizio di Apple Inc. { $slot-2 } e il logo di { $slot-3 } sono marchi di Google LLC.
 
-site.releases.thesearetheiphoneappsown = qui trovi le novità dell'app di { $slot-1 }: l'accoppiamento, la vista del diario, ciò che è ancora in attesa sul tuo telefono e { $slot-2 }. sul { $slot-3 } la trovi con il nome { $slot-4 }. le nuove versioni arrivano prima a chi le prova tramite { $slot-5 }. le note più recenti qui possono quindi riferirsi a una versione più nuova di quella sul { $slot-6 }.
+site.releases.thesearetheiphoneappsown = qui trovi le novità dell'app di { $slot-1 }: l'abbinamento, la vista del diario, ciò che è ancora in attesa sul tuo telefono e { $slot-2 }. sul { $slot-3 } la trovi con il nome { $slot-4 }. le nuove versioni arrivano prima a chi le prova tramite { $slot-5 }. le note più recenti qui possono quindi riferirsi a una versione più nuova di quella sul { $slot-6 }.
 
 site.releases.thesearethejournalsownchanges = queste sono le modifiche proprie del diario su mac: il tuo diario, la sua finestra e i suoi aggiornamenti.
 
