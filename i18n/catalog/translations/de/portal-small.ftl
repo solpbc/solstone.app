@@ -4,9 +4,9 @@ account.billing.billing = Abrechnung
 
 account.billing.billingcouldntstarttryagain = die Abrechnung konnte nicht gestartet werden. versuch es noch einmal.
 
-account.billing.billingmanagementdidntopentryagain = die Abrechnungsverwaltung wurde nicht geöffnet. versuch es noch einmal.
+account.billing.billingmanagementdidntopentryagain = die Abrechnungsverwaltung ließ sich nicht öffnen. versuch es noch einmal.
 
-account.billing.billingmanagementdidntopentryagain2 = die Abrechnungsverwaltung wurde nicht geöffnet. versuch es noch einmal.
+account.billing.billingmanagementdidntopentryagain2 = die Abrechnungsverwaltung ließ sich nicht öffnen. versuch es noch einmal.
 
 account.billing.billingmanagementisavailableafterencryptedbackup = die Abrechnungsverwaltung ist verfügbar, sobald die verschlüsselte Sicherung startet.
 
@@ -14,9 +14,9 @@ account.billing.billingmanagementisavailableafterhostingstarts = die Abrechnungs
 
 account.billing.billingmanagementisavailableoncepaymenthas = die Abrechnungsverwaltung ist verfügbar, sobald eine Zahlung erfolgt ist.
 
-account.billing.billingmanagementopensonceyouvepaid = die Abrechnungsverwaltung öffnet sich, sobald du für einen Dienst gezahlt hast.
+account.billing.billingmanagementopensonceyouvepaid = sobald du für einen Dienst gezahlt hast, kannst du die Abrechnung verwalten.
 
-account.billing.billingneedsanemailaddressonyour = die Abrechnung braucht eine E-Mail-Adresse an deiner Anmeldung.
+account.billing.billingneedsanemailaddressonyour = für die Abrechnung brauchst du eine E-Mail-Adresse, die mit deiner Anmeldung verknüpft ist.
 
 account.billing.chooseyearlyormonthlybilling = wähle Abrechnung pro Jahr oder pro Monat.
 
@@ -30,15 +30,15 @@ account.billing.freewhileyoureanapprovedscout = kostenlos, solange du ein anerka
 
 account.billing.managebilling = Abrechnung verwalten
 
-account.billing.managebillingtokeepit = { $slot-1 }Abrechnung verwalten, um es zu behalten.
+account.billing.managebillingtokeepit = { $slot-1 }verwalte die Abrechnung, damit es weiterläuft.
 
 account.billing.nochargemade = nichts berechnet.
 
 account.billing.nochargemadeyoucanturnon = nichts berechnet. du kannst die verschlüsselte Sicherung jederzeit einschalten.
 
-account.billing.nochargemadeyoucanturnon2 = nichts berechnet. du kannst das Relay jederzeit einschalten. in deinem eigenen Netzwerk ist das Erreichen deines Journals immer kostenlos.
+account.billing.nochargemadeyoucanturnon2 = nichts berechnet. du kannst das Relay jederzeit einschalten. in deinem eigenen Netzwerk kannst du dein Journal immer kostenlos erreichen.
 
-account.billing.nopaidserviceisonyoursign = auf deiner Anmeldung ist kein bezahlter Dienst, also verlängert sich nichts. jeder Dienst ist optional, und jeder bezahlte zeigt seinen Preis, bevor du zahlst.
+account.billing.nopaidserviceisonyoursign = mit deiner Anmeldung ist kein kostenpflichtiger Dienst verknüpft, also verlängert sich nichts. jeder Dienst ist optional. bei kostenpflichtigen Diensten siehst du den Preis vor der Zahlung.
 
 account.billing.paymentreceiveditcantakemomentshow = Zahlung eingegangen. es kann einen Moment dauern, bis sie hier erscheint.
 
@@ -54,7 +54,7 @@ account.billing.renewsautomaticallyat2 = verlängert sich automatisch für { $pr
 
 account.billing.renewsonat2 = verlängert sich am { $date } für { $price }, { $tax }
 
-account.billing.renewsonthepricedidntloadmanagebillingtoseeit = verlängert sich am { $date }. der Preis wurde nicht geladen; Abrechnung verwalten, um ihn zu sehen.
+account.billing.renewsonthepricedidntloadmanagebillingtoseeit = verlängert sich am { $date }. der Preis konnte nicht geladen werden. du findest ihn in der Abrechnungsverwaltung.
 
 account.billing.scheduledtostopattheendofthepaidperiod = endet planmäßig am Ende des bezahlten Zeitraums.{ $keep }
 
@@ -64,7 +64,7 @@ account.billing.scout = scout
 
 account.billing.seeservices = Dienste anzeigen
 
-account.billing.servicesyoupaysolpbcforwhat = die Dienste, für die du { $slot-1 } bezahlst, was jeder kostet und wann er sich verlängert.
+account.billing.servicesyoupaysolpbcforwhat = die Dienste, für die du an { $slot-1 } zahlst, mit Preis und Verlängerungsdatum für jeden Dienst.
 
 account.billing.stopped = gestoppt
 
@@ -76,9 +76,9 @@ account.billing.thatjournalwasalreadyreleased = dieses Journal war schon freigeg
 
 account.billing.thissigninalreadyhassubscription = diese Anmeldung hat schon ein Abo.
 
-account.billing.youdontpayforanything = du bezahlst für nichts
+account.billing.youdontpayforanything = du zahlst nichts
 
-account.billing.yourealreadycoveredfreeasscout = du bist als scout schon kostenlos abgedeckt.
+account.billing.yourealreadycoveredfreeasscout = als scout ist der Dienst für dich schon kostenlos verfügbar.
 
 account.billing.yourprivatenetwork = dein privates Netzwerk
 
@@ -114,7 +114,7 @@ account.deletion.closingyoursignin = deine Anmeldung wird geschlossen
 
 account.deletion.closingyoursignin2 = deine Anmeldung wird geschlossen
 
-account.deletion.closingyoursignindoesnttouch = das Schließen deiner Anmeldung berührt das Journal auf deinen Geräten nicht.
+account.deletion.closingyoursignindoesnttouch = wenn du deine Anmeldung schließt, bleibt das Journal auf deinen Geräten unverändert.
 
 account.deletion.codeconfirmed = Code bestätigt
 
@@ -126,7 +126,7 @@ account.deletion.codesent2 = Code gesendet
 
 account.deletion.confirmitsyou = bestätige, dass du es bist
 
-account.deletion.confirmitsyouwithfreshcode = bestätige, dass du es bist, mit einem frischen Code und mit deinem Passkey, wenn du einen eingerichtet hast.
+account.deletion.confirmitsyouwithfreshcode = bestätige mit einem neuen Code, dass du es bist. wenn du einen Passkey eingerichtet hast, nutze auch ihn.
 
 account.deletion.confirmwithbothyouremailcodeand = bestätige mit deinem E-Mail-Code und deinem Passkey, um fortzufahren.
 
@@ -144,7 +144,7 @@ account.deletion.entercodewejustemailedyou = gib den Code ein, den wir dir gerad
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = ab dem Moment, in dem du bestätigst, hast du 72 Stunden, um es dir anders zu überlegen.
 
-account.deletion.ifsolpbcrunsyourencryptedbackup = wenn { $slot-1 } deine verschlüsselte Sicherung betreibt, löscht das Schließen auch die verschlüsselte Kopie in seinem Speicher, statt sie die 30 Tage nach dem Ende eines Abos zu behalten. wenn du Medien in diese Kopie ausgelagert hast, ist sie die einzige Kopie dieser Medien, und sie ist dann endgültig weg, also stelle sie auf deinen Geräten wieder her, bevor du bestätigst.
+account.deletion.ifsolpbcrunsyourencryptedbackup = wenn { $slot-1 } deine verschlüsselte Sicherung betreibt, wird beim Schließen auch die verschlüsselte Kopie in dessen Speicher gelöscht. die Kopie bleibt nicht wie sonst 30 Tage nach dem Ende eines Abos erhalten. wenn du Medien in diese Kopie ausgelagert hast, ist sie die einzige Kopie dieser Medien und geht endgültig verloren. stelle die Medien vor dem Bestätigen auf deinen Geräten wieder her.
 
 account.deletion.ifyoudidntaskforthis = wenn du das nicht angefordert hast, kannst du diese E-Mail ignorieren.
 
@@ -152,13 +152,13 @@ account.deletion.ifyousetuppasskeyconfirmwith = wenn du einen Passkey eingericht
 
 account.deletion.itexpiresin10minutesafteryou = er läuft in 10 Minuten ab. nachdem du bestätigt hast, hast du 72 Stunden, um es dir anders zu überlegen.
 
-account.deletion.journalonyourdevicesisnttouched = das Journal auf deinen Geräten wird nicht berührt, und eine Sicherung in deinem eigenen Bucket auch nicht.
+account.deletion.journalonyourdevicesisnttouched = das Journal auf deinen Geräten und eine Sicherung in deinem eigenen Bucket bleiben unverändert.
 
 account.deletion.keepmysignin = meine Anmeldung behalten
 
 account.deletion.keepyoursignin = deine Anmeldung behalten
 
-account.deletion.keepyoursigninconfirmits = um deine Anmeldung zu behalten, bestätige, dass du es bist, mit einem frischen Code und mit deinem Passkey, wenn du einen eingerichtet hast.
+account.deletion.keepyoursigninconfirmits = bestätige mit einem neuen Code, dass du es bist, damit deine Anmeldung bestehen bleibt. wenn du einen Passkey eingerichtet hast, nutze auch ihn.
 
 account.deletion.n6digitcode = 6-stelliger Code
 
@@ -178,19 +178,19 @@ account.deletion.sendcode = Code senden
 
 account.deletion.sendconfirmationcode = Bestätigungscode senden
 
-account.deletion.solpbcisdeletingwhatitheld = { $slot-1 } löscht, was es für deine Anmeldung gehalten hat.
+account.deletion.solpbcisdeletingwhatitheld = { $slot-1 } löscht, was es zu deiner Anmeldung gespeichert hatte.
 
 account.deletion.thatcodeisinvalidorexpired = dieser Code ist ungültig oder abgelaufen.
 
 account.deletion.thatcodeisinvalidorexpired2 = dieser Code ist ungültig oder abgelaufen.
 
-account.deletion.thatdidntgothroughgoback = das ist nicht durchgegangen. geh zurück zum Diensteportal, um zu sehen, wo deine Anmeldung steht.
+account.deletion.thatdidntgothroughgoback = das ist nicht durchgegangen. im Diensteportal siehst du den Status deiner Anmeldung.
 
 account.deletion.thatrequestdidntgothroughgo = diese Anfrage ist nicht durchgegangen. geh zurück und versuch es noch einmal.
 
 account.deletion.thereisproblem = es gibt ein Problem
 
-account.deletion.thisendseveryserviceonyoursign = das beendet jeden Dienst auf deiner Anmeldung und schließt sie. { $slot-1 } löscht dann, was es für deine Anmeldung hält.
+account.deletion.thisendseveryserviceonyoursign = dadurch enden alle mit deiner Anmeldung verknüpften Dienste, und deine Anmeldung wird geschlossen. { $slot-1 } löscht dann, was es zu deiner Anmeldung gespeichert hat.
 
 account.deletion.thisistakinglongerthanusualsol = das dauert länger als sonst. { $slot-1 } versucht es weiter, bis jeder Teil erledigt ist.
 
@@ -204,9 +204,9 @@ account.deletion.verifiedemailisrequiredcontinue = eine überprüfte E-Mail ist 
 
 account.deletion.verifycode = Code überprüfen
 
-account.deletion.wecantshowwherethisstands = wir können gerade nicht zeigen, wo das steht.
+account.deletion.wecantshowwherethisstands = wir können den Status gerade nicht anzeigen.
 
-account.deletion.whatsolpbcdeletesandfewthings = was { $slot-1 } löscht, und die wenigen Dinge, die es überdauern
+account.deletion.whatsolpbcdeletesandfewthings = was { $slot-1 } löscht und welche wenigen Dinge nach dem Schließen bleiben
 
 account.deletion.youaskedcloseyoursigninat = du hast darum gebeten, deine Anmeldung auf { $slot-1 } zu schließen.
 
@@ -218,15 +218,15 @@ account.deletion.yourrequestcantbeconfirmedright = deine Anfrage kann gerade nic
 
 account.deletion.yourrequestcantbeconfirmedright2 = deine Anfrage kann gerade nicht bestätigt werden. versuch es bitte noch einmal.
 
-account.deletion.yourrequestwentthroughbutthispage = deine Anfrage ist durchgegangen, aber diese Seite wurde nicht fertig. geh zurück zum Diensteportal, um zu sehen, wo sie steht, oder um es dir anders zu überlegen.
+account.deletion.yourrequestwentthroughbutthispage = deine Anfrage ist durchgegangen, aber diese Seite wurde nicht vollständig geladen. im Diensteportal siehst du den Status oder kannst deine Entscheidung ändern.
 
-account.deletion.yourservicesarestoppingandyoursigninclosesatun = deine Dienste werden beendet, und deine Anmeldung schließt um { $deadline }. bis dahin kannst du es dir anders überlegen.
+account.deletion.yourservicesarestoppingandyoursigninclosesatun = deine Dienste werden beendet. deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }). bis dahin kannst du es dir anders überlegen.
 
 account.deletion.yoursignin = deine Anmeldung
 
 account.deletion.yoursignin2 = deine Anmeldung
 
-account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = deine Anmeldung schließt um { $deadline }. bis dahin kannst du es dir anders überlegen.
+account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }). bis dahin kannst du es dir anders überlegen.
 
 account.deletion.yoursigninisclosedandsol = deine Anmeldung ist geschlossen, und { $slot-1 } hat gelöscht, was es für sie gehalten hat, bis auf die wenigen Datensätze, die die privacy policy nennt. dein Journal ist noch auf deinen Geräten.
 
@@ -248,7 +248,7 @@ account.email.codeexpiresinminute = { $count ->
    *[other] Code läuft in { $count } Minuten ab
 }
 
-account.email.enteremailaddressand6digitcode = gib die E-Mail-Adresse und den 6-stelligen Code ein, den wir dir gesendet haben.
+account.email.enteremailaddressand6digitcode = gib die E-Mail-Adresse ein und dazu den 6-stelligen Code, den wir dir gesendet haben.
 
 account.email.entervalidemailaddress = gib eine gültige E-Mail-Adresse ein.
 
@@ -256,7 +256,7 @@ account.email.thisemailisalreadyverifiedforyour = diese E-Mail ist für deine An
 
 account.email.verifyemail = E-Mail überprüfen
 
-account.emails.added = hinzugefügt { $date }
+account.emails.added = hinzugefügt am { $date }
 
 account.emails.codeexpiresinlessthan1minute = Code läuft in weniger als 1 Minute ab
 
@@ -282,15 +282,15 @@ account.emails.wesentacodeto = wir haben einen Code gesendet an
 
 account.emails.yoursignin = deine Anmeldung
 
-account.enable.beforeanythingissentyourjournalchecks = bevor etwas gesendet wird, prüft dein Journal den Dienst auf der anderen Seite und sendet nur, wenn diese Prüfung besteht. wenn es das nicht überprüfen kann, wird nichts gesendet, auch keine Aufnahmen, die auf die Transkription warten, und die solstone-App sagt dir, warum.
+account.enable.beforeanythingissentyourjournalchecks = bevor dein Journal etwas sendet, prüft es den Dienst am anderen Ende. es sendet nur, wenn die Prüfung erfolgreich ist. kann es den Dienst nicht überprüfen, wird nichts gesendet, auch keine Aufnahmen, die noch transkribiert werden müssen. die solstone-App sagt dir, warum.
 
 account.enable.confidentialprocessing = vertrauliche Verarbeitung
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. deine Anmeldung ist gerade nicht anerkannt, also gibt es hier nichts einzuschalten.
 
-account.enable.confidentialprocessingneedsanactivesubscriptionbef = vertrauliche Verarbeitung braucht ein aktives Abo, bevor sie sich einschalten lässt. deine Zustimmung ist gespeichert. schließ ein Abo ab, und dein Journal schaltet sie von selbst zu Ende ein, solange es noch wartet, bis zu einer Stunde.
+account.enable.confidentialprocessingneedsanactivesubscriptionbef = vertrauliche Verarbeitung lässt sich nur mit einem aktiven Abo einschalten. deine Zustimmung ist gespeichert. wenn du das Abo abschließt, während dein Journal noch wartet, schließt es die Aktivierung selbst ab. es wartet bis zu einer Stunde.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = vertrauliche Verarbeitung sendet dein Denken von deinem Gerät, nie dein Journal, das auf dem Gerät bleibt, auf dem es läuft. sie läuft auf einem Modell, das { $slot-1 } selbst betreibt und das nichts behält: kein Inhalt wird aufbewahrt, kein Mensch prüft ihn, nichts wird zum Trainieren verwendet. dein Journal muss den Dienst überprüfen, bevor etwas gesendet wird. wenn es das nicht überprüfen kann, wird nichts gesendet. kein KI-Anbieter eines Dritten ist auf dem Weg.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = bei vertraulicher Verarbeitung wird dein Denken von deinem Gerät aus gesendet. dein Journal wird nie gesendet und bleibt auf dem Gerät, auf dem es läuft. die Verarbeitung nutzt ein Modell, das { $slot-1 } selbst betreibt. das Modell behält nichts: keine Inhalte werden aufbewahrt, kein Mensch prüft sie und nichts wird zum Training verwendet. dein Journal muss den Dienst überprüfen, bevor etwas gesendet wird. wenn es ihn nicht überprüfen kann, wird nichts gesendet. kein externer KI-Anbieter ist daran beteiligt.
 
 account.enable.continuewithscout = mit scout fortfahren
 
@@ -302,7 +302,7 @@ account.enable.gobackyourjournalcheckthatit = geh zurück zu deinem Journal, um 
 
 account.enable.ifyougotherefromyourjournal = wenn du von deinem Journal hierher gekommen bist, versuch es von dort noch einmal. sonst kannst du diesen Tab schließen.
 
-account.enable.ifyouhavemorethanoneway = wenn du mehr als einen Weg hast, dich anzumelden, melde dich ab und wieder so an, wie du es getan hast, als du die verschlüsselte Sicherung eingerichtet hast.
+account.enable.ifyouhavemorethanoneway = wenn du dich auf mehrere Arten anmelden kannst, melde dich ab und danach wieder so an wie beim Einrichten der verschlüsselten Sicherung.
 
 account.enable.ifyourjournalstoppedwaitingturnconfidential = wenn dein Journal nicht mehr wartet, schalte vertrauliche Verarbeitung erneut in deinem Journal ein, sobald du ein Abo abgeschlossen hast.
 
@@ -318,11 +318,11 @@ account.enable.nothingisselectedyet = noch nichts ausgewählt.
 
 account.enable.onesubscriptioncoversonejournalandyours = ein Abo deckt ein Journal ab, und deins deckt schon ein anderes ab, also wurde hier nichts eingeschaltet.
 
-account.enable.onlyonejournalattimecanback = nur ein Journal kann gleichzeitig in eine verschlüsselte Kopie sichern. das Wiederherstellen reserviert diesen Platz für dein Journal, und jedes andere Journal, das noch in diese Kopie sichert, hört damit auf.
+account.enable.onlyonejournalattimecanback = wenn du hier den Zugriff erlaubst, kannst du mit deinem Wiederherstellungsschlüssel die Wiederherstellungspunkte ansehen, ohne die Sicherung zu ändern. jedes andere Journal kann weiter in dieser Kopie sichern, bis dein Journal vollständig wiederhergestellt ist und die Sicherung übernimmt.
 
 account.enable.openscout = scout öffnen
 
-account.enable.privatenetworkneedsanactivesubscriptionbefore = das private Netzwerk braucht ein aktives Abo, bevor es sich einschalten lässt. deine Zustimmung ist gespeichert. schließ ein Abo ab, und dein Journal schaltet es von selbst zu Ende ein, solange es noch wartet, bis zu einer Stunde.
+account.enable.privatenetworkneedsanactivesubscriptionbefore = das private Netzwerk lässt sich nur mit einem aktiven Abo einschalten. deine Zustimmung ist gespeichert. wenn du das Abo abschließt, während dein Journal noch wartet, schließt es die Aktivierung selbst ab. es wartet bis zu einer Stunde.
 
 account.enable.publicrecordispermanent = der öffentliche Eintrag ist dauerhaft
 
@@ -342,9 +342,9 @@ account.enable.seeyoursubscription = dein Abo anzeigen
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } hat eine verschlüsselte Kopie gelöscht
 
-account.enable.solpbcisntholdinganencrypted = { $slot-1 } hält keine verschlüsselte Kopie unter deiner Anmeldung
+account.enable.solpbcisntholdinganencrypted = { $slot-1 } hat für deine Anmeldung keine verschlüsselte Kopie gespeichert
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } hält noch eine verschlüsselte Kopie für dich. die Wiederherstellung braucht die verschlüsselte Sicherung an. { $slot-2 } löscht diese Kopie, es sei denn, du schaltest die verschlüsselte Sicherung wieder ein. sobald sie wieder an ist, geh zurück zu deinem Journal und starte die Wiederherstellung erneut. du gibst deinen Wiederherstellungsschlüssel noch einmal ein.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } hält noch eine verschlüsselte Kopie für dich. zum Wiederherstellen muss die verschlüsselte Sicherung eingeschaltet sein. { $slot-2 } löscht die Kopie, wenn du die verschlüsselte Sicherung nicht wieder einschaltest. sobald sie wieder eingeschaltet ist, geh zu deinem Journal zurück und starte die Wiederherstellung erneut. dabei gibst du deinen Wiederherstellungsschlüssel noch einmal ein.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } behält eine Kopie deines Journals, auf deinem Gerät verschlüsselt, bevor sie es verlässt, sodass nur du sie lesen kannst. { $slot-2 } hält keine Kopie deines Wiederherstellungsschlüssels. zum Wiederherstellen brauchst du zwei Dinge: deinen Wiederherstellungsschlüssel und eine Anmeldung im Diensteportal. wenn du den Schlüssel verlierst, kann niemand deine Sicherung wiederherstellen, auch { $slot-3 } nicht.
 
@@ -352,7 +352,7 @@ account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } hat eine Wieder
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } hat eine Wiederherstellungsanfrage für dein Journal erhalten. das ist die verschlüsselte Kopie, die { $slot-2 } für dich hält:
 
-account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } betreibt ein Relay, damit dein Journal erreichbar bleibt, wenn es nicht in deinem eigenen Netzwerk ist. das Relay lässt nur verschlüsselte Bytes durch: { $slot-2 } kann nicht lesen, was durch es hindurchgeht. in deinem eigenen Netzwerk ist das Erreichen deines Journals immer kostenlos und benutzt das Relay nicht.
+account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } betreibt ein Relay, damit dein Journal auch außerhalb deines eigenen Netzwerks erreichbar bleibt. das Relay leitet nur verschlüsselte Bytes weiter. { $slot-2 } kann nicht lesen, was das Relay weiterleitet. in deinem eigenen Netzwerk erreichst du dein Journal immer kostenlos und ohne Relay.
 
 account.enable.somethingdidntlookrightwiththat = mit diesem Link stimmte etwas nicht.
 
@@ -360,7 +360,7 @@ account.enable.subscriptionisneeded = ein Abo ist nötig
 
 account.enable.turnencryptedbackupbackon = verschlüsselte Sicherung wieder einschalten
 
-account.enable.turningthisoffkeepsaddressturningit = das Ausschalten behält die Adresse. das Wiedereinschalten benutzt dieselbe.
+account.enable.turningthisoffkeepsaddressturningit = wenn du es ausschaltest, bleibt die Adresse erhalten. schaltest du es wieder ein, nutzt du dieselbe Adresse.
 
 account.enable.turnonconfidentialprocessing = vertrauliche Verarbeitung einschalten
 
@@ -382,7 +382,7 @@ account.enable.yourjournalmustverifybeforeitsends = dein Journal muss überprüf
 
 account.enable.yoursubscriptioncoversanotherjournal = dein Abo deckt ein anderes Journal ab
 
-account.export.afterrequestclosesonlyitsidentifierdates = nachdem eine Anfrage geschlossen wird, bleiben nur ihre Kennung, die Datumsangaben, der Status und der Marker für entfernten Inhalt
+account.export.afterrequestclosesonlyitsidentifierdates = nach dem Schließen einer Anfrage bleiben nur ihre Kennung, die Datumsangaben, der Status und ein Hinweis darauf, dass der Inhalt entfernt wurde
 
 account.export.closedsupportrequestscouldnotberead = geschlossene Support-Anfragen konnten nicht vollständig gelesen werden
 
@@ -398,7 +398,7 @@ account.export.returnedrecorddidnotmatchrequestedrecord = der zurückgegebene Da
 
 account.export.serviceunavailable = Dienst nicht verfügbar
 
-account.export.someprivatenetworkorconfidentialprocessingdetails = einige Angaben zum privaten Netzwerk oder zur vertraulichen Verarbeitung konnten nicht einbezogen werden; siehe Instanzabrechnung
+account.export.someprivatenetworkorconfidentialprocessingdetails = einige Angaben zum privaten Netzwerk oder zur vertraulichen Verarbeitung fehlen. siehe die Übersicht der Instanzen
 
 account.export.supportrequestchangedwhilethisdownloadwas = eine Support-Anfrage hat sich geändert, während dieser Download vorbereitet wurde
 
@@ -454,7 +454,7 @@ account.mail.yourequestedachangetoyourpasskeysoremailaddres = du hast eine Ände
 
 account.mail.yourequestedacopyofthedataheldwithyoursolstone = du hast eine Kopie der Daten angefordert, die bei deiner Anmeldung für die solstone-Dienste verwahrt werden.
 
-account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }deine Anmeldung schließt um { $deadline }, wenn du nicht vorher bestätigst.
+account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }), sofern du nicht vorher bestätigst.
 
 account.mail.yoursolpbcsignincode = dein { $slot-1 }-Anmeldecode: { $code }
 
@@ -472,7 +472,7 @@ account.ownerexport.thatcodeisinvalidorexpired = dieser Code ist ungültig oder 
 
 account.ownerexportpath.notfound = nicht gefunden
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = die Inhalte der verschlüsselten Sicherung sind hier nicht lesbar; diese Datei enthält die Sicherungsbindungen, die bei deiner Anmeldung verwahrt werden
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = die Inhalte der verschlüsselten Sicherung sind hier nicht lesbar. diese Datei enthält die bei deiner Anmeldung gespeicherten Zuordnungen der Sicherung
 
 account.ownerexportretained.supportrequestssentwithoutanemailaddress = Support-Anfragen, die ohne E-Mail-Adresse gesendet wurden, lassen sich nicht mit dieser Anmeldung verknüpfen
 
@@ -488,9 +488,9 @@ account.passkey.devicename = Gerätename
 
 account.passkey.devicenameoptional = Gerätename (optional)
 
-account.passkey.howyousigninyoucanhave = wie du dich anmeldest. du kannst mehr als einen haben, nützlich als Sicherung oder zum Anmelden von einem zweiten Gerät.
+account.passkey.howyousigninyoucanhave = damit meldest du dich an. du kannst mehrere Passkeys haben, etwa als Reserve oder für die Anmeldung von einem zweiten Gerät.
 
-account.passkey.invalidbody = ungültiger Body
+account.passkey.invalidbody = ungültiger Anfrageinhalt
 
 account.passkey.invalidclientdata = ungültige Client-Daten
 
@@ -514,7 +514,7 @@ account.passkey.signinrequired = Anmeldung erforderlich
 
 account.passkey.toomanyattemptstryagainlater = zu viele Versuche; versuch es später noch einmal
 
-account.passkey.verifyitsyoubeforethischange = überprüfe, dass du es bist, bevor diese Änderung gilt
+account.passkey.verifyitsyoubeforethischange = bestätige deine Identität, bevor du diese Änderung vornimmst
 
 account.passkeyenroll.couldntaddpasskeytryagain2 = der Passkey konnte nicht hinzugefügt werden. versuch es noch einmal.
 
@@ -544,7 +544,7 @@ account.portal.accountreplaced = Anmeldung ersetzt
 
 account.portal.active = aktiv
 
-account.portal.addressispubliconceitsissued = die Adresse ist öffentlich, sobald sie ausgegeben ist, und bleibt endgültig öffentlich, auch nachdem du dies ausschaltest, kündigst oder deine Anmeldung schließt. es sind acht zufällige Zeichen, und nichts von dir steckt darin.
+account.portal.addressispubliconceitsissued = sobald die Adresse ausgegeben wird, ist sie öffentlich und bleibt es dauerhaft. das gilt auch, wenn du den Dienst ausschaltest, kündigst oder deine Anmeldung schließt. die Adresse besteht aus acht zufälligen Zeichen und enthält nichts von dir.
 
 account.portal.all = alle
 
@@ -570,11 +570,11 @@ account.portal.confidentialprocessing = vertrauliche Verarbeitung
 
 account.portal.confidentialprocessingnocontentisretainedno = vertrauliche Verarbeitung: kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet. dein Journal muss den Dienst überprüfen, bevor etwas gesendet wird.
 
-account.portal.confirmitsyou = bestätige, dass du es bist
+account.portal.confirmitsyou = bestätigen, dass du es bist
 
 account.portal.confirmitsyoufirstifservice = bestätige zuerst, dass du es bist. wenn ein Dienstabschnitt nicht erreichbar ist, markiert die Datei diesen Abschnitt als unvollständig.
 
-account.portal.confirmyourdownload = bestätige deinen Download
+account.portal.confirmyourdownload = deinen Download bestätigen
 
 account.portal.confirmyouunderstandbeforecontinuing = bestätige, dass du es verstehst, bevor du fortfährst.
 
@@ -586,7 +586,7 @@ account.portal.continue = fortfahren
 
 account.portal.couldnotturnon = { $service } konnte nicht eingeschaltet werden
 
-account.portal.couldnotturnon2 = einschalten nicht gelungen für
+account.portal.couldnotturnon2 = einschalten nicht möglich:
 
 account.portal.datatermsaccepted = Datenbedingungen akzeptiert
 
@@ -597,7 +597,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = direkt in einem neuen Browser-Tab und fordere einen neuen Code an.
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = der Download unten enthält jede davon, einschließlich der Support-Anfragen, und lässt deine volle IP-Adresse, die vollen Browser-Angaben und die Schlüssel, Codes und kurzlebigen Prüfungen aus, die deine Anmeldung sichern.
+account.portal.downloadbelowcarrieseachthemsupportrequests = der Download unten enthält alle diese Arten von Datensätzen, einschließlich Support-Anfragen. deine vollständige IP-Adresse, die vollständigen Browserdaten und die Schlüssel, Codes und kurzlebigen Prüfungen zum Schutz deiner Anmeldung sind ausgenommen.
 
 account.portal.downloadfile = Datei herunterladen
 
@@ -611,7 +611,7 @@ account.portal.filesremoved = Dateien entfernt
 
 account.portal.freeasscout = kostenlos als scout
 
-account.portal.fullmessagewesent = die volle Nachricht, die wir gesendet haben
+account.portal.fullmessagewesent = die vollständige Nachricht, die wir gesendet haben
 
 account.portal.given = gegeben
 
@@ -626,7 +626,7 @@ account.portal.hours = { $value1 } Stunden
 
 account.portal.howweearnyourtrust = wie wir dein Vertrauen verdienen
 
-account.portal.ifyoucameherefromyourjournal = wenn du von deinem Journal aus hierher gekommen bist, führe den Einschalt-Befehl erneut aus, um einen frischen Link zu bekommen.
+account.portal.ifyoucameherefromyourjournal = wenn du von deinem Journal aus hierher gekommen bist, führe den Befehl enable noch einmal aus, um einen neuen Link zu bekommen.
 
 account.portal.ifyouhaveanactivepasskeyyou = wenn du einen aktiven Passkey hast, musst du ihn auch überprüfen, bevor du fortfährst.
 
@@ -634,7 +634,7 @@ account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = wenn du einen ak
 
 account.portal.ifyourjournalstillshows = falls dein Journal noch
 
-account.portal.itsonefilewhatsheld = es ist eine Datei mit dem, was für deine Anmeldung verwahrt wird. wir senden dir einen Code per E-Mail, damit du bestätigst, dass du es bist, und du bestätigst auch mit deinem Passkey, wenn du einen hast.
+account.portal.itsonefilewhatsheld = eine Datei enthält, was zu deiner Anmeldung gespeichert ist. zur Bestätigung senden wir dir per E-Mail einen Code. wenn du einen Passkey hast, bestätigst du auch damit.
 
 account.portal.iunderstand = ich verstehe
 
@@ -642,7 +642,7 @@ account.portal.journal = Journal
 
 account.portal.justnow = gerade eben
 
-account.portal.keepitsigninagainthenconfirm = um es zu behalten, melde dich erneut an, dann bestätige mit einem frischen Code und mit deinem Passkey, wenn du einen eingerichtet hast.
+account.portal.keepitsigninagainthenconfirm = um es zu behalten, melde dich erneut an und bestätige mit einem neuen Code. wenn du einen Passkey eingerichtet hast, nutze auch ihn.
 
 account.portal.lastactive = · zuletzt aktiv
 
@@ -652,7 +652,7 @@ account.portal.lastpaymentdidntgothroughmanage = die letzte Zahlung ist nicht du
 
 account.portal.lastpaymentdidntgothroughmanage2 = die letzte Zahlung ist nicht durchgegangen. verwalte die Abrechnung, um das zu beheben. wenn das Abo endet, behält { $slot-1 } deine verschlüsselte Kopie 30 Tage.
 
-account.portal.lastpaymentdidntgothroughreaching = die letzte Zahlung ist nicht durchgegangen. das Erreichen deines Journals in deinem eigenen Netzwerk bleibt so oder so kostenlos. verwalte die Abrechnung, um das zu beheben.
+account.portal.lastpaymentdidntgothroughreaching = die letzte Zahlung ist nicht durchgegangen. in deinem eigenen Netzwerk erreichst du dein Journal weiterhin kostenlos. verwalte die Abrechnung, um das zu beheben.
 
 account.portal.lastpaymentdidntgothroughyour = die letzte Zahlung ist nicht durchgegangen. deine Adresse bleibt so oder so für dich reserviert. verwalte die Abrechnung, um das zu beheben.
 
@@ -673,11 +673,11 @@ account.portal.minuteago = { $count ->
 
 account.portal.n6digitcode = 6-stelliger Code
 
-account.portal.n72hoursareupsothiscan = die 72 Stunden sind um, also lässt sich das jetzt nicht mehr stoppen. { $slot-1 } löscht, was es für deine Anmeldung gehalten hat.
+account.portal.n72hoursareupsothiscan = die 72 Stunden sind um. der Vorgang lässt sich nicht mehr stoppen. { $slot-1 } löscht, was es zu deiner Anmeldung gespeichert hatte.
 
 account.portal.needsanactivesubscriptionbeforeitcanturnonyour = braucht ein aktives Abo, bevor das Einschalten möglich ist. deine Zustimmung ist gespeichert; schließ eines ab, dann schalte
 
-account.portal.newest = neueste
+account.portal.newest = angezeigt:
 
 account.portal.no = nein
 
@@ -699,7 +699,7 @@ account.portal.onceyousigninthispagelists = sobald du dich angemeldet hast, list
 
 account.portal.oneoffnotice = einmaliger Hinweis
 
-account.portal.onesubscriptioncoversonejournalturnit = ein Abo deckt ein Journal ab. schalte es von diesem Journal aus ein.
+account.portal.onesubscriptioncoversonejournalturnit = ein Abo gilt für ein Journal. schalte den Dienst von diesem Journal aus ein.
 
 account.portal.openyourservices = deine Dienste öffnen
 
@@ -723,7 +723,7 @@ account.portal.passkeyverification2 = Passkey-Überprüfung
 
 account.portal.passkeyverified = Passkey überprüft
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = Passkey überprüft. prüfe auch deine E-Mail auf einen Code.
+account.portal.passkeyverifiedcheckyouremailforacodetoo = Passkey überprüft. sieh auch in deinen E-Mails nach einem Code.
 
 account.portal.pickupwhereyouleftoff = um dort weiterzumachen, wo du aufgehört hast:
 
@@ -731,7 +731,7 @@ account.portal.privacy = Datenschutz
 
 account.portal.privatenetworkrelay = Relay des privaten Netzwerks
 
-account.portal.refusednotanallowedkindaccess = abgelehnt (keine erlaubte Art des Zugangs)
+account.portal.refusednotanallowedkindaccess = abgelehnt (diese Art von Zugriff ist nicht erlaubt)
 
 account.portal.refusedservicewasnton = abgelehnt (der Dienst war nicht an)
 
@@ -749,9 +749,9 @@ account.portal.requestistiedyoursignin = die Anfrage ist an deine Anmeldung gebu
 
 account.portal.restated20260501and = (neu gefasst am 2026-05-01) und
 
-account.portal.sayswhoelsecanseethemthereandwhy = sagt, wer diese Angaben dort sonst sehen kann, und warum.
+account.portal.sayswhoelsecanseethemthereandwhy = erklärt, wer diese Angaben dort außerdem sehen kann und warum.
 
-account.portal.scoutacknowledgementsaved = scout-Anerkennung gespeichert.
+account.portal.scoutacknowledgementsaved = scout-Bestätigung gespeichert.
 
 account.portal.scoutrequestreceived = scout-Anfrage erhalten.
 
@@ -761,9 +761,9 @@ account.portal.servicestatus = Dienststatus
 
 account.portal.sessions = Sitzungen
 
-account.portal.setup = einrichten
+account.portal.setup = einrichten:
 
-account.portal.shown = gezeigt.
+account.portal.shown = Einträgen, neueste zuerst.
 
 account.portal.signedin = · angemeldet
 
@@ -773,13 +773,13 @@ account.portal.signinkeepit = anmelden, um es zu behalten
 
 account.portal.sizedforonejournalwithcomputerand = ausgelegt für ein Journal mit einem Computer und einem Telefon.
 
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } kann sie genehmigen, weil sie an deine Anmeldung gebunden ist. kein Journalinhalt kommt mit, nur das, was die Anfrage ausweist, und dass du sie erlaubst, wird aufgezeichnet.
+account.portal.solpbccanapproveitbecauseit = { $slot-1 } kann die Anfrage genehmigen, weil sie mit deiner Anmeldung verknüpft ist. dabei wird nur übermittelt, was die Anfrage identifiziert. es werden keine Inhalte deines Journals übermittelt. deine Zustimmung wird festgehalten.
 
-account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } hat eine Anfrage erhalten, { $service } für dein Journal einzuschalten. { $service } bleibt aus, bis du { $service } erlaubst.
+account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } hat eine Anfrage erhalten, { $service } für dein Journal einzuschalten. der Dienst bleibt aus, bis du das erlaubst.
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = Sprache-zu-Text wird mit parakeet-tdt-0.6b-v3 bereitgestellt, erstellt von NVIDIA, genutzt unter
+account.portal.speechtotextisservedwithparakeettdt06bv3create = für die Umwandlung von Sprache in Text wird das von NVIDIA entwickelte parakeet-tdt-0.6b-v3 eingesetzt, unter der Lizenz
 
 account.portal.stripecustomer = { $slot-1 }-Kunde
 
@@ -801,7 +801,7 @@ account.portal.therelaysrecordforeachofyourjournals = der Datensatz des Relays f
 
 account.portal.thesecouldntbeloadedjustnow = diese konnten gerade nicht geladen werden. lade neu, um es erneut zu versuchen.
 
-account.portal.thischangeneedsfreshcodeentercode = diese Änderung braucht einen frischen Code. gib den Code ein, der an deine überprüfte E-Mail-Adresse gesendet wurde.
+account.portal.thischangeneedsfreshcodeentercode = für diese Änderung brauchst du einen neuen Code. gib den Code ein, der an deine überprüfte E-Mail-Adresse gesendet wurde.
 
 account.portal.thispagelistseverykindrecordsol = diese Seite listet jede Art von Datensatz auf, den { $slot-1 } für deine Anmeldung behält.
 
@@ -809,11 +809,11 @@ account.portal.tocontinueopen = um fortzufahren, öffne
 
 account.portal.turnedon = eingeschaltet
 
-account.portal.turningitoffdoesntcancelasubscription = { $slot-1 }das Ausschalten kündigt kein Abo.
+account.portal.turningitoffdoesntcancelasubscription = { $slot-1 }wenn du es ausschaltest, wird dadurch kein Abo gekündigt.
 
-account.portal.turnsoffatperiodend = schaltet zum Ende des Zeitraums aus
+account.portal.turnsoffatperiodend = wird am Ende des Zeitraums ausgeschaltet
 
-account.portal.unfinisheduploadscleared = unfertige Uploads geleert
+account.portal.unfinisheduploadscleared = nicht abgeschlossene Uploads entfernt
 
 account.portal.updateyourjournalonthecomputeritrunsonthenturn = aktualisiere dein Journal auf dem Computer, auf dem es läuft, dann schalte
 
@@ -825,13 +825,13 @@ account.portal.verifywithpasskey = mit Passkey überprüfen
 
 account.portal.verifywithpasskey2 = mit Passkey überprüfen
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = wir halten nie eine lesbare Kopie deines Journals, und wir erheben keine Telefonnummer. wir behalten die Netzwerkadresse, von der jede deiner Sitzungen kam, verschlüsselt, und diese Seite zeigt sie gekürzt. wenn du für einen Dienst zahlst, verwahrt { $slot-1 } deine Karte, den Namen darauf und deine Abrechnungsadresse. um eine Abrechnungsfrage zu beantworten, kann eine Person im Betrieb Angaben sehen wie die Marke der Karte, ihre letzten vier Ziffern, den Namen und die Abrechnungsadresse im eigenen Dashboard von { $slot-2 }. das Diensteportal und die gehosteten Dienste fragen { $slot-3 } nie nach den Angaben deiner Karte und behalten sie nicht; the
+account.portal.weneverholdareadablecopyofyourjournalandwedont = wir halten nie eine lesbare Kopie deines Journals und erheben keine Telefonnummer. wir speichern die Netzwerkadresse, von der jede deiner Sitzungen ausging, verschlüsselt. diese Seite zeigt sie gekürzt. wenn du für einen Dienst zahlst, verwahrt { $slot-1 } deine Karte, den Namen darauf und deine Rechnungsadresse. bei Fragen zur Abrechnung kann eine Person aus dem Betrieb im Dashboard von { $slot-2 } Angaben wie die Kartenmarke, die letzten vier Ziffern, den Namen und die Rechnungsadresse sehen. das Diensteportal und die gehosteten Dienste fragen { $slot-3 } nie nach deinen Kartendaten und speichern sie nicht. die
 
 account.portal.whatleavesyourdevice = was dein Gerät verlässt
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } was { $slot-2 } behält, steht in the
+account.portal.whatsolpbckeepsisinthe = { $slot-1 } was { $slot-2 } speichert, steht in der
 
-account.portal.whatsolpbckeepsisinthe2 = was { $slot-1 } behält, steht in the
+account.portal.whatsolpbckeepsisinthe2 = was { $slot-1 } speichert, steht in der
 
 account.portal.whatwouldyoulikeuseitfor = wofür möchtest du es verwenden? (optional)
 
@@ -845,11 +845,11 @@ account.portal.yesterday = gestern
 
 account.portal.youallowed = du hast { $service } zugelassen
 
-account.portal.youallowed2 = du hast zugelassen
+account.portal.youallowed2 = du hast dies erlaubt:
 
 account.portal.youcanturnitofffromthejournalanytime = du kannst es jederzeit vom Journal aus ausschalten.
 
-account.portal.youneverhavepayusyourjournal = du musst uns nie bezahlen. dein Journal kann auf deinem eigenen Computer denken, mit dem lokalen Modell oder mit deinem eigenen Modell, und { $slot-1 } ist so oder so nicht auf dem Weg. ein Abo ist nur für die vertrauliche Hardware, die { $slot-2 } für dich betreibt.
+account.portal.youneverhavepayusyourjournal = du musst uns nie bezahlen. dein Journal kann auf deinem eigenen Computer mit dem lokalen Modell denken oder dein eigenes Modell nutzen. { $slot-1 } ist in beiden Fällen nicht beteiligt. ein Abo ist nur für die vertrauliche Hardware, die { $slot-2 } für dich betreibt.
 
 account.portal.yourjournalisalwaysprivateonlyyours = dein Journal ist immer privat, nur deins.
 
@@ -865,7 +865,7 @@ account.portal.yoursignin = deine Anmeldung
 
 account.push.youhavenewnotification = du hast eine neue Benachrichtigung.
 
-account.renewal.plusanysalestax = zuzüglich Umsatzsteuer
+account.renewal.plusanysalestax = zuzüglich etwaiger Verkaufssteuern
 
 account.renewal.taxincluded = inklusive Steuern
 
@@ -875,11 +875,11 @@ account.scout.approved = anerkannt
 
 account.scout.confidentialprocessing = vertrauliche Verarbeitung
 
-account.scout.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie im Journal ein, nach der Anerkennung.
+account.scout.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie nach der Anerkennung im Journal ein.
 
 account.scout.free = kostenlos
 
-account.scout.keptfornothing = für nichts behalten
+account.scout.keptfornothing = nichts wird aufbewahrt
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }scout-Zugang ist für diese Anmeldung anerkannt
 
@@ -895,7 +895,7 @@ account.scout.services = Dienste
 
 account.scout.sharefeedback = Rückmeldung teilen
 
-account.scout.sharefeedbackthroughsupportandfollowwhatschang = teile Rückmeldung über den Support und folge, was sich ändert.
+account.scout.sharefeedbackthroughsupportandfollowwhatschang = gib uns über den Support Rückmeldung und verfolge, was sich ändert.
 
 account.scout.terms = AGB
 
@@ -929,7 +929,7 @@ account.services.available = verfügbar
 
 account.services.available2 = verfügbar
 
-account.services.availableapprovedscoutsthinkoffyourdevice = verfügbar für anerkannte scouts. denke außerhalb deines Geräts, auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst behält keinen Prompt- und keinen Antwortinhalt.
+account.services.availableapprovedscoutsthinkoffyourdevice = für anerkannte scouts verfügbar. dein Journal denkt außerhalb deines Geräts auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst speichert weder Inhalte der Prompts noch der Antworten.
 
 account.services.availableenablefromyourjournal = im Journal einschaltbar
 
@@ -937,7 +937,7 @@ account.services.availabletoapprovedscouts = verfügbar für anerkannte scouts
 
 account.services.billing = Abrechnung
 
-account.services.blindbyconstruction = blind von der Bauart her
+account.services.blindbyconstruction = bauartbedingt blind
 
 account.services.builtin = eingebaut
 
@@ -953,7 +953,7 @@ account.services.complimentaryforapprovedscoutsturniton = unentgeltlich für ane
 
 account.services.complimentarywhileyoureanapprovedscout2 = unentgeltlich, solange du ein anerkannter scout bist.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = vertrauliche GPUs in { $slot-1 }, die { $slot-2 } betreibt. die Hardware-Grenze schließt den Cloud-Host von dem aus, was verarbeitet wird, und das Modell darauf ist das eigene von { $slot-3 }. kein Drittanbieter für KI ist auf dem Weg.
+account.services.confidentialgpusinmicrosoftazurethatsol = vertrauliche GPUs in { $slot-1 }, betrieben von { $slot-2 }. die Hardware-Abgrenzung verhindert, dass der Cloud-Host auf das zugreift, was verarbeitet wird. das darauf laufende Modell gehört { $slot-3 }. kein externer KI-Anbieter ist daran beteiligt.
 
 account.services.confidentialprocessing = vertrauliche Verarbeitung
 
@@ -973,17 +973,17 @@ account.services.confidentialprocessingsends = vertrauliche Verarbeitung sendet
 
 account.services.confidentialprocessingsends2 = vertrauliche Verarbeitung sendet
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = vertrauliche Verarbeitung sendet dein Denken von deinem Gerät weg, nie dein Journal, das auf dem Gerät bleibt, auf dem es läuft. sie läuft auf vertraulicher Hardware, die { $slot-1 } betreibt, mit einem Modell, das { $slot-2 } selbst betreibt, ohne Drittanbieter für KI auf dem Weg.
+account.services.confidentialprocessingsendsyourthinkingoffyour = bei vertraulicher Verarbeitung wird dein Denken von deinem Gerät aus gesendet. dein Journal wird nie gesendet und bleibt auf dem Gerät, auf dem es läuft. die Verarbeitung findet auf vertraulicher Hardware statt, die { $slot-1 } betreibt. das Modell betreibt { $slot-2 } selbst, ohne einen externen KI-Anbieter.
 
 account.services.confirmscoutcovenant = bestätige die scout-Bindung
 
 account.services.covenants = die Bindungen
 
-account.services.covered = gedeckt
+account.services.covered = abgedeckt
 
-account.services.covered2 = gedeckt
+account.services.covered2 = abgedeckt
 
-account.services.coveredsince2 = gedeckt seit { $date }
+account.services.coveredsince2 = abgedeckt seit { $date }
 
 account.services.datatransparency = Datentransparenz
 
