@@ -3192,7 +3192,7 @@ export function renderServicesTerms() {
   <li>${termsText('account.terms.n1itstopstheservicesonyoursigninassoonasyouconf', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1youhave72hourstochangeyourmind2keepyoursignin', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev', ["<strong>", "</strong>", "<em>", "</em>"])}</li>
-  <li>${termsText('account.terms.n1afterthe72hourssolpbcdeletestheoperatedbackup', ["<strong>", "</strong>"])}</li>
+  <li>${termsText('account.terms.hostedbackupclosureschedule', ["<strong>", "</strong>", "<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1somethingsoutlastitandtheprivacypolicynamesth', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1itnevertouches2yourjournalonyourdevicesyourde', ["<strong>", "</strong>"])}</li>
 </ul>

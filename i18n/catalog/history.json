@@ -16943,6 +16943,44 @@
       "selector": null
     },
     {
+      "id": "account.terms.hostedbackupclosureschedule",
+      "resource": "m6163636f756e742e7465726d732e686f737465646261636b7570636c6f737572657363686564756c65",
+      "namespace": "account.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "flag",
+          "value": "[4]"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.terms.howreadtheseterms",
       "resource": "m6163636f756e742e7465726d732e686f777265616474686573657465726d73",
       "namespace": "account.terms",
@@ -17225,8 +17263,8 @@
       "resource": "m6163636f756e742e7465726d732e6e3161667465727468653732686f757273736f6c70626364656c657465737468656f706572617465646261636b7570",
       "namespace": "account.terms",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.terms.hostedbackupclosureschedule",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [

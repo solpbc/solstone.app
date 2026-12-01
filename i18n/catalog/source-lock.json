@@ -27724,7 +27724,7 @@
     },
     {
       "id": "account.terms.effectivenovember102026solpbcacoloradopublicbe",
-      "source": "ee2fe86f1de885e7424d456a07c09cd57314fc64bb300a0dbcd7ae8634ae4a78",
+      "source": "4ff894aeeb936b1d6cdb2800fc82adb0f8d811982ab83a433b11c99cc7375043",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
       "locales": []
@@ -27734,6 +27734,13 @@
       "source": "a6f9c55e81bff0a10499193932c8d17b897e5bc6d9309f28a8ecb51f42670883",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.terms.hostedbackupclosureschedule",
+      "source": "4832772b6405eea64c6d32ac312fe4e377bf14a0ff67fd6f25b3967436004543",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "4eb3e96cb2ff03cd93bd524806f1fd74fcb2ee90b8e190415617c6bcd2b3fda0",
       "locales": []
     },
     {
@@ -27874,13 +27881,6 @@
       "source": "d3917d146e7261460ef718e3f71b6666caf77064fa92541669291bff45e25fbe",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "7bbdea6ede75648445148d209cac79c553a2a4da9562e2279f21a9de78e3bc26",
-      "locales": []
-    },
-    {
-      "id": "account.terms.n1afterthe72hourssolpbcdeletestheoperatedbackup",
-      "source": "a21608961c8eb35263ddca325fc83038248cea11a16f4da9a8484367aafdf010",
-      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "18d2d989291d46b3ed0695e3e076e5814246cc69e226c4a069711722efe51d94",
       "locales": []
     },
     {
@@ -28403,7 +28403,7 @@
     },
     {
       "id": "account.terms.n1youcanalwaysturnaserviceoffandwhatsolpbcrunsf",
-      "source": "3a7cbe501b3d1e057bb63add13c07c0a32149d577e79ba194548c2b0f847f10e",
+      "source": "16125ec579afdd7bb88b200b1dc5fc2954610219b65ae5aaf808f1afaadea267",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "18d2d989291d46b3ed0695e3e076e5814246cc69e226c4a069711722efe51d94",
       "locales": []
@@ -28865,7 +28865,7 @@
     },
     {
       "id": "account.terms.youcanalsodeleteoperatedcopyyourself",
-      "source": "964f56775bf321e4ef13c7ef3e2d6773c6e58557bef39b203449a56d0613d8f3",
+      "source": "3d394a42c7bd22d91131ccbf128e1c85c5ea7ffd0fe2b0b22cbcdb2099942f87",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []

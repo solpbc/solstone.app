@@ -6927,6 +6927,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.terms.hostedbackupclosureschedule": {
+    resourceKey: "m6163636f756e742e7465726d732e686f737465646261636b7570636c6f737572657363686564756c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.terms.howreadtheseterms": {
     resourceKey: "m6163636f756e742e7465726d732e686f777265616474686573657465726d73",
     formatIntent: "text",
@@ -7043,12 +7049,6 @@ const MESSAGES = {
   },
   "account.terms.n1accessrecordsnotcontent2toruntheserviceandcon": {
     resourceKey: "m6163636f756e742e7465726d732e6e316163636573737265636f7264736e6f74636f6e74656e7432746f72756e74686573657276696365616e64636f6e",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.terms.n1afterthe72hourssolpbcdeletestheoperatedbackup": {
-    resourceKey: "m6163636f756e742e7465726d732e6e3161667465727468653732686f757273736f6c70626364656c657465737468656f706572617465646261636b7570",
     formatIntent: "text",
     arguments: [
     ],

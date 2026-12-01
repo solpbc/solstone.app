@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 992,
-  "source_revision": "a21608961c8eb35263ddca325fc83038248cea11a16f4da9a8484367aafdf010",
+  "max_length": 1050,
+  "source_revision": "4832772b6405eea64c6d32ac312fe4e377bf14a0ff67fd6f25b3967436004543",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [
@@ -28,6 +28,16 @@
       "name": "slot-3",
       "kind": "flag",
       "value": "[2]"
+    },
+    {
+      "name": "slot-4",
+      "kind": "flag",
+      "value": "[3]"
+    },
+    {
+      "name": "slot-5",
+      "kind": "flag",
+      "value": "[4]"
     }
   ]
 }
