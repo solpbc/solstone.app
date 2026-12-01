@@ -3404,9 +3404,9 @@ site.pageintegrate.integratewithsolstoneconnectanagentover = { $slot-1 } తో 
 
 site.pageintegrate.itsownnotes = తన సొంత గమనికలు
 
-site.pageintegrate.journaltextinwhatthetoolsreturn = టూల్‌లు ఇచ్చేదానిలో జర్నల్ టెక్స్ట్, లింక్, ఇమేజ్ లేదా { $slot-1 } మార్కప్ ఉన్నచోటల్లా Markdown ఎస్కేప్‌లను వాడుతుంది. ఫలితం యొక్క { $slot-2 } టెక్స్ట్ కూడా లింక్, ఇమేజ్ మరియు { $slot-3 } డిలిమిటర్‌లను { $slot-4 } ఎస్కేప్‌లుగా రాస్తుంది. { $slot-5 } మీ ఏజెంట్ సొంత గమనికలను అది రాసినట్టుగానే ఇస్తుంది.
+site.pageintegrate.journaltextinwhatthetoolsreturn = టూల్‌లు ఇచ్చే జర్నల్ టెక్స్ట్‌లో లింక్, ఇమేజ్ లేదా { $slot-1 } మార్కప్ ఉన్నచోట Markdown ఎస్కేప్‌లు వాడతాయి. ఫలితంలోని { $slot-2 } టెక్స్ట్‌లో కూడా లింక్, ఇమేజ్, { $slot-3 } డిలిమిటర్‌లు { $slot-4 } ఎస్కేప్‌లుగా వస్తాయి. { $slot-5 } మీ ఏజెంట్ తన గమనికలను ఎలా రాసిందో అలాగే ఇస్తుంది.
 
-site.pageintegrate.keysworkatthejournalsown = కీలు జర్నల్ సొంత కంప్యూటర్‌లోనూ, { $slot-1 } ద్వారా కూడా పని చేస్తాయి. wifi లేదా VPN మరియు సొంత డొమైన్ రూట్‌లు సైన్ ఇన్ అయిన ఏజెంట్‌లను మాత్రమే తీసుకుంటాయి. { $slot-2 } మరియు { $slot-3 } వాటిని నిర్వహిస్తాయి, { $slot-4 } / { $slot-5 } అనుమతులను నిర్వహిస్తాయి.
+site.pageintegrate.keysworkatthejournalsown = కీలు జర్నల్ ఉన్న కంప్యూటర్‌లోనూ { $slot-1 } ద్వారానూ పనిచేస్తాయి. wifi లేదా VPN ద్వారా, అలాగే సొంత డొమైన్ ద్వారా, సైన్ ఇన్ చేసిన ఏజెంట్‌లు మాత్రమే కనెక్ట్ అవ్వగలవు. కీలను { $slot-2 }, { $slot-3 } నిర్వహిస్తాయి. అనుమతులను { $slot-4 } / { $slot-5 } నిర్వహిస్తాయి.
 
 site.pageintegrate.limit = పరిమితి
 
@@ -3416,7 +3416,7 @@ site.pageintegrate.listthefacetsthisconnectionmaysee = ఈ కనెక్షన
 
 site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } మీరు ఆన్ చేసే ఏ రూట్‌లోనైనా. జర్నల్ సొంత కంప్యూటర్‌లో: { $slot-2 }
 
-site.pageintegrate.n16peragentendafter30minutes = 16 ఏజెంట్‌కు · 30 నిమిషాలు పని లేకుండా తర్వాత ముగుస్తుంది
+site.pageintegrate.n16peragentendafter30minutes = ఏజెంట్‌కు 16 · 30 నిమిషాల పాటు వాడకపోతే ముగుస్తాయి
 
 site.pageintegrate.n200kb = 200 KB
 
@@ -3426,11 +3426,11 @@ site.pageintegrate.n256atonce64onthewifi = 256 ఒకేసారి (wifi ల�
 
 site.pageintegrate.n32768bytes = 32,768 బైట్‌లు
 
-site.pageintegrate.n8charactersoneuse10minutesone = 8 అక్షరాలు · ఒక వాడకం · 10 నిమిషాలు · ఒక రూట్ · ఒకేసారి ఒకటి తెరిచి ఉంటుంది
+site.pageintegrate.n8charactersoneuse10minutesone = 8 అక్షరాలు · ఒక్కసారి వాడవచ్చు · 10 నిమిషాలు · ఒక రూట్ · ఒకేసారి ఒక కోడ్ మాత్రమే తెరిచి ఉంటుంది
 
 site.pageintegrate.needs = అవసరం
 
-site.pageintegrate.nothing = ఏమీ
+site.pageintegrate.nothing = ఏదీ లేదు
 
 site.pageintegrate.oauth21hostedbythejournal = జర్నల్ హోస్ట్ చేసే OAuth 2.1 (PKCE S256), లేదా స్క్రిప్ట్ కోసం మీరు సృష్టించే కీ
 
@@ -3438,15 +3438,15 @@ site.pageintegrate.off5yrtherelaypassesencrypted = ఆఫ్. $5/yr. రిల�
 
 site.pageintegrate.offers = అందిస్తుంది
 
-site.pageintegrate.offneedsalinuxserveryourun = ఆఫ్. పబ్లిక్ IPv4 చిరునామా, SSH అడ్మిన్ లాగిన్, తెరిచి ఉన్న పోర్ట్ 443 ఉన్న, మీరు నడిపే { $slot-1 } సర్వర్ అవసరం, అలాగే ఒక A రికార్డు మరియు ఒక CAA రికార్డు. జర్నల్ మీ సర్వర్‌కు ఉన్న కనెక్షన్‌ను మరియు తన సొంత సర్టిఫికేట్‌ను ఉంచుతుంది.
+site.pageintegrate.offneedsalinuxserveryourun = ఆఫ్. మీరు నడిపే { $slot-1 } సర్వర్‌కు పబ్లిక్ IPv4 చిరునామా, SSH అడ్మిన్ లాగిన్, తెరిచి ఉన్న పోర్ట్ 443 అవసరం. ఒక A రికార్డు, ఒక CAA రికార్డు కూడా ఉండాలి. జర్నల్ మీ సర్వర్‌తో కనెక్షన్‌ను కొనసాగిస్తుంది. తన సొంత సర్టిఫికేట్‌ను ఉంచుకుంటుంది.
 
-site.pageintegrate.offusesacertificatefromyourjournal = ఆఫ్. మీ జర్నల్ సొంత అథారిటీ నుండి వచ్చిన సర్టిఫికేట్‌ను వాడుతుంది, ఏజెంట్‌లు పేజీ దాన్ని డౌన్‌లోడ్ కోసం అందిస్తుంది.
+site.pageintegrate.offusesacertificatefromyourjournal = ఆఫ్. మీ జర్నల్ సొంత సర్టిఫికేషన్ అథారిటీ జారీ చేసిన సర్టిఫికేట్‌ను వాడుతుంది. ఏజెంట్‌ల పేజీ నుంచి దాన్ని డౌన్‌లోడ్ చేయవచ్చు.
 
 site.pageintegrate.on = ఆన్
 
 site.pageintegrate.onerecallpage = ఒక రీకాల్ పేజీ
 
-site.pageintegrate.onesavednote = ఒక సేవ్ అయిన గమనిక
+site.pageintegrate.onesavednote = సేవ్ చేసిన ఒక నోట్
 
 site.pageintegrate.onthejournalscomputer = జర్నల్ కంప్యూటర్‌లో
 
@@ -3464,13 +3464,13 @@ site.pageintegrate.protocol = ప్రోటోకాల్
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = ఈ కనెక్షన్ సొంత నోట్స్‌ను మళ్లీ చదవండి. పాత వెర్షన్‌లూ అడిగితే తప్ప, ఒక్కో కీకి తాజా నోట్ మాత్రమే వస్తుంది. అన్నీ చూడటానికి క్వెరీ ఇవ్వకండి.
+site.pageintegrate.readbackthisconnectionsownnotes = ఈ కనెక్షన్ సొంత నోట్‌లను తిరిగి పొందండి. పాత వెర్షన్‌లను కూడా అడగకపోతే, ఒక్కో కీకి తాజా నోట్ మాత్రమే వస్తుంది. నోట్‌లను చూడటానికి క్వెరీ ఇవ్వకండి.
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = ఒక రిఫరెన్స్ వెనుక ఉన్న డాక్యుమెంట్‌ను లేదా కార్యకలాప నమోదును చదవండి, లేదా ఒకేసారి 12 వరకు. పొడవైన స్క్రీన్-టెక్స్ట్ నమోదులు తర్వాతి భాగానికి ఒక రిఫరెన్స్‌ను ఇస్తాయి. ఇంపోర్ట్ చేసిన ఫోటో లేదా స్క్రీన్‌షాట్ తన చిత్రం యొక్క చిన్న కాపీతో రావచ్చు.
+site.pageintegrate.readthedocumentoractivityrecordbehind = రిఫరెన్స్ సూచించే డాక్యుమెంట్‌ను లేదా కార్యకలాప నమోదును చదవండి. ఒకేసారి 12 వరకు చదవవచ్చు. పొడవైన స్క్రీన్ టెక్స్ట్ నమోదులతో పాటు తర్వాతి భాగానికి రిఫరెన్స్ వస్తుంది. ఇంపోర్ట్ చేసిన ఫోటో లేదా స్క్రీన్‌షాట్‌తో పాటు దాని చిన్న కాపీ రావచ్చు.
 
 site.pageintegrate.readthesource = సోర్స్ చదవండి
 
-site.pageintegrate.readthesourcepassagesanactivityspans = ఒక కార్యకలాపం విస్తరించే మూలం భాగాలను మాటకు మాట చదవండి, మూలం లింక్‌లతో
+site.pageintegrate.readthesourcepassagesanactivityspans = ఒక కార్యకలాపం పరిధిలోని మూల భాగాలను పదం పదం చదవండి. మూలానికి లింక్‌లు కూడా ఉంటాయి
 
 site.pageintegrate.redirects = రీడైరెక్ట్‌లు
 
@@ -3484,13 +3484,13 @@ site.pageintegrate.scopes = స్కోప్‌లు
 
 site.pageintegrate.search = వెతకండి
 
-site.pageintegrate.searchfindscalendareventsandanythingelse = వెతకడం క్యాలెండర్ ఈవెంట్‌లను కనుగొంటుంది, మరియు ఏ ఫాసెట్‌కు చెందని మీ జర్నల్‌లోని ఇతరదాన్ని కూడా, మీ జర్నల్ మొత్తం చదివే కనెక్షన్‌కు మాత్రమే. ఒక కనెక్షన్ కొన్ని ఫాసెట్‌లను మాత్రమే చూసినప్పుడు, దాని వెతికే ఫలితాలు అది { $slot-1 } లో చెబుతాయి.
+site.pageintegrate.searchfindscalendareventsandanythingelse = కనెక్షన్ మీ జర్నల్ మొత్తాన్ని చదవగలిగితేనే, క్యాలెండర్ ఈవెంట్‌లు, ఏ ఫాసెట్‌కూ చెందని మిగతా విషయాలు వెతికినప్పుడు దొరుకుతాయి. కొన్ని ఫాసెట్‌లను మాత్రమే చూడగలిగితే, ఆ విషయం శోధన ఫలితాల్లో { $slot-1 } వద్ద కనిపిస్తుంది.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = ఈ కనెక్షన్‌కు కనిపించే వాటిలో వెతకండి: మీ రికార్డింగ్‌లలో మాట్లాడిన మాటలు, తెలిసినప్పుడు సమయం, మాట్లాడిన వ్యక్తి, స్క్రీన్ టెక్స్ట్, సంభాషణలు, పని సెషన్‌ల సారాంశాలు, కార్యకలాపాలు, అనుభవాలు, ఇంపోర్ట్ చేసిన డాక్యుమెంట్‌లు, క్యాలెండర్ ఈవెంట్‌లు, వ్యక్తులు, ప్రాజెక్ట్‌లపై నోట్స్. కీవర్డ్‌లతో వెతికితే బాగా సరిపోలినవి ముందు వస్తాయి. ప్రతి రికార్డింగ్, నోట్, ఫోటో, డాక్యుమెంట్ లేదా స్క్రీన్ టెక్స్ట్ భాగం నుంచి బాగా సరిపోలిన ఒక్క ఫలితమే వస్తుంది. ఒక రోజులో ఉన్నవన్నీ చూడాలంటే క్వెరీ ఇవ్వకండి.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = ఈ కనెక్షన్‌కు కనిపించే వాటిలో వెతకండి: మీ రికార్డింగ్‌లలోని మాటలు (తెలిస్తే వాటి సమయం, మాట్లాడిన వ్యక్తి సహా), స్క్రీన్ టెక్స్ట్, సంభాషణలు, పని సెషన్‌ల సారాంశాలు, కార్యకలాపాలు, అనుభవాలు, ఇంపోర్ట్ చేసిన డాక్యుమెంట్‌లు, క్యాలెండర్ ఈవెంట్‌లు, వ్యక్తులు, ప్రాజెక్ట్‌ల గురించిన గమనికలు. కీవర్డ్‌లతో వెతికితే ఎక్కువగా సరిపోలే ఫలితాలు ముందుగా వస్తాయి. ప్రతి రికార్డింగ్, గమనిక, ఫోటో, డాక్యుమెంట్ లేదా స్క్రీన్ టెక్స్ట్ భాగం నుంచి అత్యంత దగ్గరగా సరిపోలే ఒక్క ఫలితమే వస్తుంది. ఒక రోజులో ఏముందో చూడాలంటే క్వెరీ ఇవ్వకండి.
 
 site.pageintegrate.sessions = సెషన్‌లు
 
-site.pageintegrate.srcoauththewrittenreferencedocsmcp = { $slot-1 }src/oauth/{ $slot-2 } · వ్రాసిన రిఫరెన్స్, { $slot-3 }docs/MCP_OAUTH.md{ $slot-4 }
+site.pageintegrate.srcoauththewrittenreferencedocsmcp = { $slot-1 }src/oauth/{ $slot-2 } · రిఫరెన్స్ డాక్యుమెంటేషన్: { $slot-3 }docs/MCP_OAUTH.md{ $slot-4 }
 
 site.pageintegrate.srcpermissionsrs = src/permissions.rs
 
@@ -3498,15 +3498,15 @@ site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slo
 
 site.pageintegrate.theagentruns = ఏజెంట్ నడుస్తుంది
 
-site.pageintegrate.theagentstooldescriptionsandinput = ఏజెంట్ టూల్ వివరణలు మరియు ఇన్‌పుట్ స్కీమాలు { $slot-1 }టూల్ రిజిస్ట్రీ{ $slot-2 } నుండి వస్తాయి. అది { $slot-3 } పిలిచినప్పుడు మీ ఏజెంట్ అందుబాటులో ఉన్నవాటిని చూస్తుంది.
+site.pageintegrate.theagentstooldescriptionsandinput = ఏజెంట్‌కు కనిపించే టూల్ వివరణలు, ఇన్‌పుట్ స్కీమాలు { $slot-1 }టూల్ రిజిస్ట్రీ{ $slot-2 } నుంచి వస్తాయి. మీ ఏజెంట్ { $slot-3 }ను పిలిచినప్పుడు అందుబాటులో ఉన్న టూల్‌లను చూస్తుంది.
 
-site.pageintegrate.thefacetandcategoryargumentsonlylist = { $slot-1 } మరియు { $slot-2 } ఆర్గ్యుమెంట్‌లు మీరు అనుమతి ఇచ్చినవాటిని మాత్రమే జాబితా చేస్తాయి, కాబట్టి అది చదవలేని ఫాసెట్ గురించి ఏజెంట్‌కు ఎప్పుడూ చెప్పబడదు
+site.pageintegrate.thefacetandcategoryargumentsonlylist = { $slot-1 }, { $slot-2 } ఆర్గ్యుమెంట్‌లు మీరు అనుమతి ఇచ్చినవాటినే చూపిస్తాయి. కాబట్టి చదవలేని ఫాసెట్ గురించి ఏజెంట్‌కు ఎప్పుడూ తెలియజేయవు
 
 site.pageintegrate.themcpserver = MCP సర్వర్
 
 site.pageintegrate.thentalktoitlikeanymcp = తర్వాత ఏ MCP సర్వర్‌తోనైనా మాట్లాడినట్టు దానితో మాట్లాడండి:
 
-site.pageintegrate.theserverisopensourceifyou = సర్వర్ ఓపెన్ సోర్స్. మీరు దానిపై నిర్మిస్తుంటే, లేదా మీ ఏజెంట్ దాన్ని అర్థం చేసుకోవాలనుకుంటే, ఇక్కడ మొదలుపెట్టండి:
+site.pageintegrate.theserverisopensourceifyou = సర్వర్ ఓపెన్ సోర్స్. ఈ సర్వర్‌ను ఉపయోగించే సాఫ్ట్‌వేర్ తయారు చేస్తున్నా, మీ ఏజెంట్‌కు ఇది అర్థం కావాలనుకున్నా, ఇక్కడ మొదలుపెట్టండి:
 
 site.pageintegrate.thetoolstheirschemasandhowa = టూల్‌లు, వాటి స్కీమాలు, మరియు అనుమతి వాటిని ఎలా ఫిల్టర్ చేస్తుంది
 
@@ -3516,9 +3516,9 @@ site.pageintegrate.tokens = టోకెన్‌లు
 
 site.pageintegrate.tool = టూల్
 
-site.pageintegrate.tools = టూల్స్
+site.pageintegrate.tools = టూల్‌లు
 
-site.pageintegrate.transcripttimesusetherecordingdevices = ట్రాన్స్క్రిప్ట్ సమయాలు రికార్డింగ్ పరికరం గడియారాన్ని వాడతాయి. అది చెప్పిన UTC ఆఫ్‌సెట్ మీ జర్నల్ ఆఫ్‌సెట్‌కు భిన్నంగా ఉంటే, { $slot-1 } ఆఫ్‌సెట్‌ను ఇస్తుంది, అందుబాటులో ఉంటే జోన్ పేరును కూడా. ఫీల్డ్ లేకపోవడం అంటే ఆఫ్‌సెట్‌లు సరిపోతాయి, లేదా రికార్డింగ్‌కు వాడదగిన జోన్ సమాచారం లేదు. మూలం లింక్‌లు అదే సమాచారాన్ని మోస్తాయి.
+site.pageintegrate.transcripttimesusetherecordingdevices = ట్రాన్స్క్రిప్ట్‌లోని సమయాలు రికార్డింగ్ చేసిన పరికరం గడియారం ప్రకారం ఉంటాయి. ఆ పరికరం తెలిపిన UTC ఆఫ్‌సెట్ మీ జర్నల్ ఆఫ్‌సెట్‌తో సరిపోలకపోతే, { $slot-1 } ఆ ఆఫ్‌సెట్‌ను చూపిస్తుంది. అందుబాటులో ఉంటే టైమ్ జోన్ పేరును కూడా చూపిస్తుంది. ఫీల్డ్ లేకపోతే ఆఫ్‌సెట్‌లు సరిపోలాయని లేదా రికార్డింగ్‌లో వాడదగిన టైమ్ జోన్ సమాచారం లేదని అర్థం. మూలానికి లింక్‌లలోనూ అదే సమాచారం ఉంటుంది.
 
 site.pageintegrate.typemcpchoosejournal = { $slot-1 } టైప్ చేయండి, journal ఎంచుకోండి
 
@@ -3538,11 +3538,11 @@ site.pageintegrate.writes = రాస్తుంది
 
 site.pageintegrate.wrongcodes = తప్పు కోడ్‌లు
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = మీ ఏజెంట్ అందుబాటులో ఉన్న టూల్‌లను { $slot-1 } ద్వారా కనుగొంటుంది; అవి మీ జర్నల్ వెర్షన్‌పైనా అనుమతిపైనా ఆధారపడతాయి. "అవసరం" అంటే టూల్ అందించబడే ముందు మీరు అనుమతి ఇవ్వాల్సిన రకం. రోజులు { $slot-2 } లేదా { $slot-3 }. search మరియు { $slot-4 } టూల్‌లు 1–100 యొక్క { $slot-5 } తీసుకుంటాయి; recall 1–20 వాడుతుంది.
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = మీ ఏజెంట్ { $slot-1 } ద్వారా అందుబాటులో ఉన్న టూల్‌లను కనుగొంటుంది. అవి మీ జర్నల్ వెర్షన్‌, అనుమతిపై ఆధారపడతాయి. ప్రతి టూల్‌కు ఏ రకం సమాచారాన్ని చదివే అనుమతి ఇవ్వాలో "అవసరం" చూపిస్తుంది. రోజులకు { $slot-2 } లేదా { $slot-3 } వాడండి. search, { $slot-4 } టూల్‌లలో { $slot-5 } విలువ 1–100 కావచ్చు. recallలో 1–20.
 
 site.pageintegrate.yourchoices = మీ ఎంపికలు
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = మీ జర్నల్ ఒక MCP సర్వర్‌ను నడుపుతుంది. ఈ పేజీ దానికి ఏజెంట్‌ను ఎలా కనెక్ట్ చేయాలో, లేదా దానిపై ఏదైనా ఎలా నిర్మించాలో, వర్తిస్తుంది: అది ఏమి అందిస్తుంది, మీరు ఏమి నియంత్రిస్తారు, మరియు కోడ్ ఎక్కడ ఉంటుంది.
+site.pageintegrate.yourjournalrunsanmcpserverthis = మీ జర్నల్ ఒక MCP సర్వర్‌ను నడుపుతుంది. దానికి ఏజెంట్‌ను కనెక్ట్ చేయాలన్నా, దాన్ని ఉపయోగించి ఏదైనా తయారు చేయాలన్నా ఈ పేజీ మీకు వర్తిస్తుంది. సర్వర్ ఏమి అందిస్తుంది, మీరు ఏది నియంత్రించగలరు, కోడ్ ఎక్కడ ఉంది అనేవి ఇక్కడ చూడండి.
 
 site.pageintegrate.yourwholejournalwithtranscriptsandfacets = మీ జర్నల్ మొత్తం, ట్రాన్స్క్రిప్ట్‌లు మరియు ఫాసెట్‌లతో
 
@@ -3554,7 +3554,7 @@ site.pagephone.iphonesourceongithub = { $slot-1 } సోర్స్ { $slot-2 }
 
 site.pagephone.oniphoneandipadgetthesolstone = { $slot-1 } మరియు { $slot-2 } లో { $slot-3 } యాప్‌ను { $slot-4 } లో పొందండి. { $slot-5 } లో దాన్ని { $slot-6 } లో పొందండి.
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } ఓపెన్ సోర్స్. కోడ్ చదవండి, మీరే నడపండి, ప్రతి వాదనను ధృవీకరించండి. టెలిమెట్రీ లేదు, అనలిటిక్స్ వెండర్ లేదు, మరియు ప్రవర్తనా ట్రాకింగ్ లేదు. ఒంటరిగా, { $slot-2 } తన అప్‌డేట్‌లు, మోడల్‌లు మరియు టూల్‌లను తెచ్చుకోవడానికి మాత్రమే బయటికి చేరుతుంది, అది ఏ వెబ్‌సైట్‌నైనా సందర్శించినట్టు అదే రకం లాగ్‌లను వదిలిస్తుంది.
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } ఓపెన్ సోర్స్. కోడ్ చదవండి, మీరే నడపండి, ప్రతి వాదనను ధృవీకరించండి. టెలిమెట్రీ లేదు, విశ్లేషణ సేవలను అందించే సంస్థ లేదు, ప్రవర్తనను ట్రాక్ చేయడం లేదు. { $slot-2 } తన అప్‌డేట్‌లు, మోడల్‌లు, టూల్‌లు తెచ్చుకోవడానికి మాత్రమే దానంతట అదే కనెక్ట్ అవుతుంది. ఏ వెబ్‌సైట్‌ను సందర్శించినా మిగిలే రకం లాగ్‌లే అప్పుడూ మిగులుతాయి.
 
 site.pagephone.whattheappneeds = యాప్‌కు ఏమి అవసరం
 
@@ -3564,9 +3564,9 @@ site.releases.androidappreleases = { $slot-1 } యాప్ రిలీజ్�
 
 site.releases.androidappreleasessolstone = { $slot-1 } యాప్ రిలీజ్‌లు · { $slot-2 }
 
-site.releases.articlejournal = journal { $version }
+site.releases.articlejournal = జర్నల్ { $version }
 
-site.releases.articlethejournalappformac = mac కోసం journal యాప్ { $version }
+site.releases.articlethejournalappformac = mac కోసం జర్నల్ యాప్ { $version }
 
 site.releases.articlethesolstoneappforandroid = { $slot-2 } కోసం { $slot-1 } యాప్ { $version }
 
@@ -3584,21 +3584,21 @@ site.releases.getthewatchapp = వాచ్ యాప్ పొందండి �
 
 site.releases.installthesolstoneappforlinux = { $slot-2 } కోసం { $slot-1 } యాప్‌ను ఇన్‌స్టాల్ చేయండి
 
-site.releases.introandroid = ఇవి { $slot-1 } యాప్ సొంత మార్పులు: దాని సోర్స్‌లు, పెయిరింగ్, మరియు అది మీ జర్నల్‌కు ఎలా చేరుతుంది. యాప్ { $slot-3 } లో ఉంది. మా నుండి సంతకం చేసిన కాపీ తనను తాను అప్‌డేట్ చేసుకోదు, కాబట్టి ప్రస్తుతది ఎప్పుడూ { $slot-5 }దాని డౌన్‌లోడ్ పేజీ{ $slot-6 } లోనే ఉంటుంది.
+site.releases.introandroid = ఇవి { $slot-1 } యాప్‌కు సంబంధించిన మార్పులు: దాని మూలాలు, పెయిరింగ్, మీ జర్నల్‌తో అది ఎలా కనెక్ట్ అవుతుందనేవి. యాప్ { $slot-3 }లో ఉంది. మేము అందించే సంతకం చేసిన కాపీ ఆటోమేటిక్‌గా అప్‌డేట్ కాదు. తాజా వెర్షన్ ఎప్పుడూ { $slot-5 }దాని డౌన్‌లోడ్ పేజీలో{ $slot-6 } దొరుకుతుంది.
 
-site.releases.introwear = వాచ్ యాప్ సొంత మార్పులు. మీ { $slot-3 } ఫోన్‌లో { $slot-2 } యాప్ అవసరం. రెండూ { $slot-5 } నుండి పొందండి, లేదా రెండూ { $slot-6 }నేరుగా మా నుండి డౌన్‌లోడ్ చేయండి{ $slot-7 }. Play కాపీ మరియు నేరుగా కాపీ కనెక్ట్ కాలేవు. వాచ్‌కు కనెక్ట్ అవ్వడానికి మీ ఫోన్‌కు { $slot-5 } సేవలు అవసరం. నేరుగా కాపీ తనను తాను అప్‌డేట్ చేసుకోదు.
+site.releases.introwear = వాచ్ యాప్‌కు సంబంధించిన మార్పులు. మీ { $slot-3 } ఫోన్‌లో { $slot-2 } యాప్ అవసరం. రెండు యాప్‌లనూ { $slot-5 } నుంచి పొందండి లేదా రెండింటినీ { $slot-6 }మా నుంచి నేరుగా డౌన్‌లోడ్ చేయండి{ $slot-7 }. Play నుంచి తీసుకున్న కాపీ, నేరుగా డౌన్‌లోడ్ చేసిన కాపీ ఒకదానితో ఒకటి కనెక్ట్ కాలేవు. వాచ్‌తో కనెక్ట్ అవ్వడానికి మీ ఫోన్‌కు { $slot-5 } సేవలు అవసరం. నేరుగా డౌన్‌లోడ్ చేసిన కాపీ ఆటోమేటిక్‌గా అప్‌డేట్ కాదు.
 
 site.releases.iphoneappreleases = { $slot-1 } యాప్ రిలీజ్‌లు
 
 site.releases.iphoneappreleasessolstone = { $slot-1 } యాప్ రిలీజ్‌లు · { $slot-2 }
 
-site.releases.journalappreleases = journal యాప్ రిలీజ్‌లు
+site.releases.journalappreleases = జర్నల్ యాప్ రిలీజ్‌లు
 
-site.releases.journalappreleasessolstone = journal యాప్ రిలీజ్‌లు · { $slot-1 }
+site.releases.journalappreleasessolstone = జర్నల్ యాప్ రిలీజ్‌లు · { $slot-1 }
 
-site.releases.journalreleases = journal రిలీజ్‌లు
+site.releases.journalreleases = జర్నల్ రిలీజ్‌లు
 
-site.releases.journalreleasessolstone = journal రిలీజ్‌లు · { $slot-1 }
+site.releases.journalreleasessolstone = జర్నల్ రిలీజ్‌లు · { $slot-1 }
 
 site.releases.linuxappreleases = { $slot-1 } యాప్ రిలీజ్‌లు
 
@@ -3632,7 +3632,7 @@ site.releases.monthoctober = అక్టోబర్
 
 site.releases.monthseptember = సెప్టెంబర్
 
-site.releases.releasenotesforthejournalonmac = mac లో journal కోసం రిలీజ్ నోట్స్, సాదా భాషలో. journal సొంత యాప్‌గా: జ్ఞాపకం, { $slot-1 } యాప్ స్వీకరించేది అంతా వెళ్లే చోటు.
+site.releases.releasenotesforthejournalonmac = macలో జర్నల్‌కు సంబంధించిన రిలీజ్ నోట్స్ సాదా భాషలో. జర్నల్‌కు సొంత యాప్ ఉంది. { $slot-1 } యాప్ స్వీకరించేదంతా వెళ్లే జ్ఞాపకం అదే.
 
 site.releases.releasenotesforthesolstoneandroidapp = { $slot-1 } { $slot-2 } యాప్ కోసం రిలీజ్ నోట్స్, సాదా భాషలో. పెయిరింగ్ మరియు సింక్ మార్పులు.
 
@@ -3650,9 +3650,9 @@ site.releases.seeandroidappreleasesongithub = { $slot-2 } లో { $slot-1 } య
 
 site.releases.seeiphoneappreleasesongithub = { $slot-2 } లో { $slot-1 } యాప్ రిలీజ్‌లు చూడండి →
 
-site.releases.seejournalappreleasesongithub = { $slot-1 } లో journal యాప్ రిలీజ్‌లు చూడండి →
+site.releases.seejournalappreleasesongithub = { $slot-1 }లో జర్నల్ యాప్ రిలీజ్‌లు చూడండి →
 
-site.releases.seejournalreleasesongithub = { $slot-1 } లో journal రిలీజ్‌లు చూడండి →
+site.releases.seejournalreleasesongithub = { $slot-1 }లో జర్నల్ రిలీజ్‌లు చూడండి →
 
 site.releases.seelinuxappreleasesongithub = { $slot-2 } లో { $slot-1 } యాప్ రిలీజ్‌లు చూడండి →
 
@@ -3664,11 +3664,11 @@ site.releases.seewindowsappreleasesongithub = { $slot-2 } లో { $slot-1 } య
 
 site.releases.storemarks = Apple మరియు Apple లోగో Apple Inc. యొక్క ట్రేడ్‌మార్క్‌లు, U.S. మరియు ఇతర దేశాల్లో నమోదు. { $slot-1 } Apple Inc. యొక్క సర్వీస్ మార్క్. { $slot-2 } మరియు { $slot-3 } లోగో Google LLC యొక్క ట్రేడ్‌మార్క్‌లు.
 
-site.releases.thesearetheiphoneappsown = ఇవి { $slot-1 } యాప్ సొంత మార్పులు: పెయిరింగ్, జర్నల్ వ్యూ, మీ ఫోన్‌లో ఇంకా వేచి ఉన్నది, మరియు { $slot-2 }. యాప్ { $slot-3 } లో ఉంది, అక్కడ అది { $slot-4 } గా లిస్ట్ అయి ఉంది. కొత్త వెర్షన్‌లు ముందు { $slot-5 } ద్వారా టెస్టర్‌లకు చేరతాయి, కాబట్టి ఇక్కడి కొత్త నోట్స్ { $slot-6 } లో ఉన్నదానికంటే ముందు ఉండవచ్చు.
+site.releases.thesearetheiphoneappsown = ఇవి { $slot-1 } యాప్‌కు సంబంధించిన మార్పులు: పెయిరింగ్, జర్నల్ వ్యూ, మీ ఫోన్‌లో ఇంకా వేచి ఉన్నవి, { $slot-2 }. { $slot-3 }లో యాప్ { $slot-4 } పేరుతో కనిపిస్తుంది. కొత్త వెర్షన్‌లు ముందుగా { $slot-5 } ద్వారా టెస్టర్‌లకు చేరతాయి. అందుకే ఇక్కడి తాజా రిలీజ్ నోట్స్ { $slot-6 }లో ఉన్న వెర్షన్ కంటే కొత్త వెర్షన్‌కు సంబంధించినవి కావచ్చు.
 
-site.releases.thesearethejournalsownchanges = ఇవి mac లో journal సొంత మార్పులు: మీ జర్నల్, దాని విండో, మరియు దాని అప్‌డేట్‌లు.
+site.releases.thesearethejournalsownchanges = ఇవి macలో జర్నల్‌కు సంబంధించిన మార్పులు: మీ జర్నల్, దాని విండో, దాని అప్‌డేట్‌లు.
 
-site.releases.thesearethelinuxappsown = ఇవి { $slot-1 } యాప్ సొంత మార్పులు: ఇన్‌స్టాలేషన్, { $slot-2 } సేవ, డెస్క్‌టాప్ ఇంటిగ్రేషన్, మరియు అది మీ జర్నల్‌కు ఎలా చేరుతుంది. { $slot-3 } యాప్ మీ { $slot-4 } డెస్క్‌టాప్‌లో నడుస్తుంది.
+site.releases.thesearethelinuxappsown = ఇవి { $slot-1 } యాప్‌కు సంబంధించిన మార్పులు: ఇన్‌స్టాలేషన్, { $slot-2 } సేవ, డెస్క్‌టాప్ ఇంటిగ్రేషన్, మీ జర్నల్‌తో యాప్ ఎలా కనెక్ట్ అవుతుందనేవి. { $slot-3 } యాప్ మీ { $slot-4 } డెస్క్‌టాప్‌లో నడుస్తుంది.
 
 site.releases.thesearethemacappsown = ఇవి mac యాప్ సొంత మార్పులు: ఇన్‌స్టాలర్, మెనూ బార్, సెట్టింగ్‌లు, మరియు ఆటో-అప్‌డేట్. { $slot-1 } యాప్ మీ mac లో నడుస్తుంది.
 
@@ -3682,7 +3682,7 @@ site.releases.wearosappreleasessolstone = { $slot-1 } యాప్ రిలీ�
 
 site.releases.whatsnewinthejournalin = జర్నల్‌లో కొత్తది ఏమిటి, సాదా భాషలో. జర్నల్ అనేది జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
 
-site.releases.whatsnewinthejournalnewest = జర్నల్‌లో కొత్తది ఏమిటి, కొత్తది ముందు. జర్నల్ అనేది జ్ఞాపకం, మీరు ఎంచుకున్న కంప్యూటర్‌లో; ఇవి జర్నల్ సొంత మార్పులు.
+site.releases.whatsnewinthejournalnewest = జర్నల్‌లో వచ్చిన మార్పులు, తాజావి ముందుగా. మీరు ఎంచుకున్న కంప్యూటర్‌లో ఉండే జ్ఞాపకమే జర్నల్. ఇక్కడ జర్నల్‌కు సంబంధించిన మార్పులు ఉన్నాయి.
 
 site.releases.windowsappreleases = { $slot-1 } యాప్ రిలీజ్‌లు
 
@@ -3708,7 +3708,7 @@ site.releasetemplate.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · మ
 
 site.releasetemplate.releasehistory = రిలీజ్ చరిత్ర
 
-site.skill.fetchtheinstallguideandfollowit = ఇన్‌స్టాల్ గైడ్‌ను ఫెచ్ చేసి, దాన్ని అడుగు అడుగున అనుసరించండి:
+site.skill.fetchtheinstallguideandfollowit = ఇన్‌స్టాలేషన్ గైడ్‌ను తెచ్చుకుని, అందులోని సూచనలను ఒక్కో దశగా అనుసరించండి:
 
 site.skill.instructions = సూచనలు
 
@@ -3718,11 +3718,11 @@ site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } ఒక పబ్ల�
 
 site.skill.solstoneinstallation = { $slot-1 } ఇన్‌స్టాలేషన్
 
-site.skill.theguidecoversplatformsprerequisitesinstallationse = గైడ్ ప్లాట్‌ఫాంలను, ముందస్తు అవసరాలను, ఇన్‌స్టాలేషన్‌ను, సెటప్‌ను, సేవ ధృవీకరణను, ఇతర పరికరాల్లో { $slot-1 } యాప్ ఇన్‌స్టాల్‌ను, మరియు మానవ హ్యాండాఫ్‌ను వర్తిస్తుంది.
+site.skill.theguidecoversplatformsprerequisitesinstallationse = ఈ గైడ్ ప్లాట్‌ఫాంలు, ముందస్తు అవసరాలు, ఇన్‌స్టాలేషన్, సెటప్, సేవ ధృవీకరణ, ఇతర పరికరాల్లో { $slot-1 } యాప్ ఇన్‌స్టాలేషన్, మానవ హ్యాండాఫ్ వంటి అంశాలకు వర్తిస్తుంది.
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **coding-agent skill:** { $slot-1 } సెటప్ దాన్ని { $slot-2 }, { $slot-3 } లేదా { $slot-4 } ఇప్పటికే సెటప్ అయి ఉన్న చోటే చేరుస్తుంది. మరో ఏజెంట్‌ను సెటప్ చేసిన తర్వాత { $slot-5 } నడపండి.
 
-site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **కాన్ఫిగర్:** { $slot-1 } లో ఇన్‌స్టాలర్ ముద్రించే సెటప్ పేజీని అనుసరించండి. { $slot-2 } లో Start menu నుండి journal తెరవండి. mac లో journal యాప్‌ను తెరవండి. మొదటి సారిని మీరు పూర్తి చేసేలా వదిలేయండి.
+site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **కాన్ఫిగర్ చేయండి:** { $slot-1 }లో ఇన్‌స్టాలర్ చూపించే సెటప్ పేజీలోని సూచనలను అనుసరించండి. { $slot-2 }లో Start menu నుంచి journal తెరవండి. macలో జర్నల్ యాప్‌ను తెరవండి. జర్నల్ ఎవరిదో వారినే మొదటి సెటప్ పూర్తి చేయనివ్వండి.
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **డాక్స్:** { $slot-1 }
 
@@ -3734,13 +3734,13 @@ site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **mac ల
 
 site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **{ $slot-1 } లో ఇన్‌స్టాల్:** x64 PC లో { $slot-2 } డౌన్‌లోడ్ చేయండి, లేదా arm64 PC లో { $slot-3 }, మరియు దాన్ని నడపండి. ఇన్‌స్టాలర్‌కు అడ్మినిస్ట్రేటర్ యాక్సెస్ అవసరం లేదు. తర్వాత Start menu నుండి **journal** తెరిచి, దాని మొదటి సారి దశలను అనుసరించండి. ఇన్‌స్టాలర్‌పై { $slot-4 } సంతకం ఉంది. లోకల్ ఆలోచన మోడల్‌కు అనుకూలమైన GPU అవసరం, మరియు arm64 PCలపై అది GPU లో పరీక్షించబడలేదు.
 
-site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** జర్నల్ తన సొంత ఇంటర్‌ప్రెటర్ లేదా ప్యాకేజీ మేనేజర్ లేని ఒక స్వయం-సమగ్ర ట్రీగా షిప్ అవుతుంది. ట్రీ { $slot-2 } ను PATH లో పెడుతుంది, డిఫాల్ట్ లోకల్ ట్రాన్స్క్రిప్షన్ సహాయకానికి సిస్టమ్ { $slot-3 } రన్‌టైమ్ ({ $slot-4 }) అవసరం.
+site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** జర్నల్ స్వయం-సమగ్రంగా ఉండే ఒకే ఫైల్ ట్రీగా లభిస్తుంది. దానికి సొంత ఇంటర్‌ప్రెటర్ లేదా ప్యాకేజీ మేనేజర్ లేదు. ఆ ట్రీ { $slot-2 }ని PATHలో ఉంచుతుంది. డిఫాల్ట్ లోకల్ ట్రాన్స్క్రిప్షన్ సహాయకానికి సిస్టమ్‌లోని { $slot-3 } రన్‌టైమ్ ({ $slot-4 }) అవసరం.
 
-site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** journal యాప్ జర్నల్‌ను నడపడానికి మద్దతు ఉన్న ఏకైక మార్గం. అది రెండో కమాండ్-లైన్ రన్‌టైమ్‌ను, PATH ర్యాపర్‌ను, లేదా launchd సేవను ఇన్‌స్టాల్ చేయదు. journal యాప్ మరియు { $slot-1 } యాప్ వేర్వేరు యాప్‌లు, ఒక్కొక్కటి తన అప్‌డేట్‌లను తానే నిర్వహిస్తుంది.
+site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** జర్నల్‌ను నడపడానికి మద్దతు ఉన్న ఏకైక మార్గం జర్నల్ యాప్. అది రెండో కమాండ్-లైన్ రన్‌టైమ్‌ను, PATH ర్యాపర్‌ను లేదా launchd సేవను ఇన్‌స్టాల్ చేయదు. జర్నల్ యాప్, { $slot-1 } యాప్ వేర్వేరు. ఒక్కో యాప్ తన అప్‌డేట్‌లను తానే నిర్వహిస్తుంది.
 
-site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **mac లో పాత కమాండ్-లైన్ ఇన్‌స్టాల్ నుండి తరలడం:** journal యాప్‌ను ఇన్‌స్టాల్ చేసి దాన్ని తెరవండి. తాను తీసుకుంటున్న ఇన్‌స్టాలేషన్‌ను ధృవీకరించగలిగినప్పుడు మాత్రమే journal యాప్ ఇప్పటికే ఉన్న జర్నల్‌ను స్వీకరించుకుంటుంది. ఏదైనా స్పష్టంగా లేకపోతే అది ఆగి, ఏది శ్రద్ధ కావాలో మీకు చెబుతుంది. జర్నల్ అది ఉన్న చోటే ఉంటుంది; { $slot-1 } చూడండి
+site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **macలో పాత కమాండ్-లైన్ ఇన్‌స్టాలేషన్ నుంచి మారడం:** జర్నల్ యాప్‌ను ఇన్‌స్టాల్ చేసి తెరవండి. యాప్ తాను తీసుకోబోయే ఇన్‌స్టాలేషన్‌ను ధృవీకరించగలిగితేనే ఇప్పటికే ఉన్న జర్నల్‌ను వాడుతుంది. ఏదైనా స్పష్టంగా లేకపోతే ఆగి, ఏది సరిచూడాలో జర్నల్ ఎవరిదో వారికి చెబుతుంది. జర్నల్ ఉన్న చోటే ఉంటుంది. { $slot-1 } చూడండి
 
-site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **{ $slot-1 } లో pip, uv, లేదా pipx ఇన్‌స్టాల్ నుండి తరలడం:** ముందు పాత రన్‌టైమ్‌ను ఆపకండి లేదా అన్‌ఇన్‌స్టాల్ చేయకండి. ఇన్‌స్టాలర్ journal setup నడుపుతుంది, అది పాత సేవను మరియు లాంచర్‌లను గుర్తించి భర్తీ చేస్తుంది, జర్నల్‌ను ఉంచుతూ. ఇది రెండు రూట్‌లపైనా నిలుస్తుంది. INSTALL.md ఒక మినహాయింపును మోస్తుంది, { $slot-2 } లేదా { $slot-3 } ను చేతితో ఇప్పటికే ఇన్‌స్టాల్ చేసిన v1.0.22 మీ కోసం.
+site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **{ $slot-1 }లో pip, uv లేదా pipx ఇన్‌స్టాలేషన్ నుంచి మారడం:** పాత రన్‌టైమ్‌ను ముందుగా ఆపకండి, అన్‌ఇన్‌స్టాల్ చేయకండి. ఇన్‌స్టాలర్ journal setup నడుపుతుంది. అది పాత సేవను, లాంచర్‌లను గుర్తించి భర్తీ చేస్తుంది. జర్నల్ అలాగే ఉంటుంది. ఇది రెండు పద్ధతులకూ వర్తిస్తుంది. v1.0.22 వాడుతూ { $slot-2 } లేదా { $slot-3 }ను ఇప్పటికే చేతితో ఇన్‌స్టాల్ చేసుకున్నవారికి ఒక మినహాయింపు ఉంది. అది INSTALL.mdలో ఉంది.
 
 site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **ప్లాట్‌ఫాంలు:** { $slot-1 } (x86_64 మరియు aarch64), apple silicon లో { $slot-2 } 15 లేదా తర్వాతిది, మరియు x64 లో { $slot-3 } 10 (22H2) లేదా 11, లేదా arm64 లో { $slot-4 } 11. { $slot-5 } లో జర్నల్ తన సొంత, ప్రతి యూజర్‌కు ఒక ఇన్‌స్టాల్, { $slot-7 } కోసం { $slot-6 } యాప్‌కు వేరు. { $slot-9 } కోసం { $slot-8 } యాప్ x64 కోసం నిర్మించబడింది, arm64 లో ఇంకా పరీక్షించబడలేదు, అయినా arm64 లో { $slot-10 } 11 తన లోపలి ఎమ్యులేషన్ ద్వారా x64 యాప్‌లను నడుపుతుంది.
 
@@ -3756,7 +3756,7 @@ site.worker.aboutmb = సుమారు { $size } MB
 
 site.worker.androiddigest = మేము దాన్ని ఫైల్ పక్కన ప్రచురిస్తాము, { $slot-1 }{ $url }{ $slot-2 } వద్ద.
 
-site.worker.androiddigestfallback = మేము దాన్ని ఫైల్ పక్కన ప్రచురిస్తాము, { $slot-1 }{ $url }{ $slot-2 } వద్ద. సరిచూడాల్సిన కాపీ అది.
+site.worker.androiddigestfallback = ఫైల్ పక్కనే { $slot-1 }{ $url }{ $slot-2 } వద్ద దాన్ని ప్రచురిస్తాము. సరిచూడటానికి ఆ కాపీతో పోల్చండి.
 
 site.worker.androidversion = వెర్షన్ { $version } { $slot-1 } { $slot-2 } 8.0 మరియు తర్వాతి వాటి కోసం
 
@@ -3764,9 +3764,9 @@ site.worker.androidversionsized = వెర్షన్ { $version } { $slot-1 }
 
 site.worker.downloadunavailableandroid = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablejournalmacos = తాజా journal డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablejournalmacos = తాజా జర్నల్ డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablejournalwindows = { $slot-1 } కోసం తాజా journal డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablejournalwindows = { $slot-1 } కోసం తాజా జర్నల్ డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
 
 site.worker.downloadunavailablemacboth = తాజా mac డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
 
@@ -3780,7 +3780,7 @@ site.worker.forandroid80andlater = { $slot-1 } 8.0 మరియు తర్వ�
 
 site.worker.macbothapp = { $slot-1 } యాప్ { $version }
 
-site.worker.macbothjournal = journal యాప్ { $version }
+site.worker.macbothjournal = జర్నల్ యాప్ { $version }
 
 site.worker.mb = { $size } MB
 
