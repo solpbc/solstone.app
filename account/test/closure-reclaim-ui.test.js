@@ -2,6 +2,8 @@ import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { t } from '../../i18n/account.mjs';
 import worker from '../src/index.js';
+import { storedClosureSchedule } from '../src/deletion.js';
+import { reclaimProofCookie } from '../src/spb-closure.js';
 import { createDeletionProof, markDeletionProofVerified } from '../src/db.js';
 import {
   renderBackupReclaimPage,
@@ -119,6 +121,20 @@ describe('closing a sign-in shows what happens to each encrypted backup', () => 
     expect(count.n).toBe(0);
   });
 
+  it('shows the protected deadline during a freeze retry and preserves older frozen schedules', async () => {
+    const env = makeTestEnv();
+    const {accountId} = await seedAccount({testEnv:env});
+    const now = Date.now();
+    await enroll(accountId, A, now-DAY);
+    const row = {account_id:accountId, operation_id:'no-holds-yet', requested_at:now, cancellation_deadline_at:now+3*DAY};
+    expect(await storedClosureSchedule(env, {...row,phase:'requested'})).toEqual([
+      {instance_id:A,disposition:'protected',deadline_at:now+30*DAY},
+    ]);
+    expect(await storedClosureSchedule(env, {...row,phase:'frozen'})).toEqual([
+      {instance_id:A,disposition:'ordinary',deadline_at:now+3*DAY},
+    ]);
+  });
+
   it('during the hold and on the receipt, each backup shows its own deadline and the way back', () => {
     const now = Date.now();
     const schedule = [
@@ -154,6 +170,14 @@ describe('getting back a kept encrypted backup', () => {
     expect(body).not.toContain('data-reclaim-access');
   });
 
+  it('lets a verified owner confirm their email again for a fresh reconnect window', async () => {
+    const env = makeTestEnv();
+    const cookie = (await reclaimProofCookie(env,'test-mailbox',Date.now())).split(';')[0];
+    const view = async path => (await worker.fetch(request(path,{cookie}),env)).text();
+    expect(await view('/backup/reclaim')).not.toContain('action="/backup/reclaim/signin"');
+    expect(await view('/backup/reclaim?confirm')).toContain('action="/backup/reclaim/signin"');
+  });
+
   it('lists kept backups with one access button each, and only then loads the access script', () => {
     const body = renderBackupReclaimPage({ state: 'list', backups: [{ id: 'hold-1', instance_id: B, available_until: Date.now() + 5 * DAY }] });
     expect(body).toContain('data-reclaim-access data-id="hold-1"');
@@ -171,7 +195,7 @@ describe('getting back a kept encrypted backup', () => {
     expect(script).toContain("'session_token = ' + a.session_token");
     expect(script).toContain('download(current.file, current.text)');
     // The journal snapshot, not a newer offload archive in the same repository.
-    expect(script).toContain("' restore latest --tag= --target '");
+    expect(script).toContain("' restore latest --tag= --tag solstone-kept-before-restore --target '");
     expect(script).toContain("'solstone journal setup --accept-existing-journal --journal '");
     expect(body).toContain('id="reclaim-cmd-setup"');
     expect(body).toContain('data-reclaim-keep');

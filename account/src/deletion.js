@@ -287,7 +287,7 @@ export async function storedClosureSchedule(env, row) {
   const kept = new Map(holds.map((hold) => [hold.instance_id, Number(hold.available_until)]));
   return schedule.map((entry) => {
     if (kept.has(entry.instance_id)) return { ...entry, disposition: 'protected', deadline_at: kept.get(entry.instance_id) };
-    if (entry.disposition === 'protected') return { ...entry, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at };
+    if (row.phase !== 'requested' && entry.disposition === 'protected') return { ...entry, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at };
     return entry;
   });
 }

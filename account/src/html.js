@@ -2754,7 +2754,7 @@ export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf =
     main = `<p class="lead">${htmlText('account.reclaim.listlead')}</p>
 <div class="card"><div class="list">${rows}</div></div>
 <div id="reclaim-error" class="error" role="alert" tabindex="-1" hidden></div>
-<p id="reclaim-again" hidden><a href="/backup/reclaim">${htmlText('account.reclaim.confirmagain')}</a></p>
+<p id="reclaim-again" hidden><a href="/backup/reclaim?confirm">${htmlText('account.reclaim.confirmagain')}</a></p>
 <section id="reclaim-steps" class="reclaim-steps" aria-labelledby="reclaim-steps-heading" hidden
   data-file-template="${escAttr(t('account.reclaim.filedownloaded', { file: '__FILE__', expires: '__EXPIRES__', until: '__UNTIL__' }))}"
   data-file-template-last="${escAttr(t('account.reclaim.filedownloadedlast', { file: '__FILE__', expires: '__EXPIRES__' }))}">
@@ -2773,7 +2773,7 @@ export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf =
   <p class="disclosure">${htmlText('account.reclaim.keystays')}</p>
   <details class="erase-details" data-reclaim-keep>
     <summary>${htmlText('account.reclaim.keepsummary')}</summary>
-    <p>${htmlText('account.reclaim.keepbody')}</p>
+    <p>${htmlText('account.reclaim.keepbody')} <a href="/backup/reclaim?confirm">${htmlText('account.reclaim.confirmagain')}</a></p>
   </details>
 </section>`;
   } else if (state === 'list') {

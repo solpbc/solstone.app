@@ -15,17 +15,19 @@ export async function handleBackupReclaimPage(req, env, nowMs = Date.now()) {
   });
   let state = 'signin';
   let backups = [];
-  try {
-    const res = await reclaimApi(optionsReq, env, nowMs);
-    if (res.status === 200) {
-      const body = await res.json();
-      backups = Array.isArray(body?.backups) ? body.backups : [];
-      state = 'list';
-    } else if (res.status !== 401) {
+  if (!url.searchParams.has('confirm')) {
+    try {
+      const res = await reclaimApi(optionsReq, env, nowMs);
+      if (res.status === 200) {
+        const body = await res.json();
+        backups = Array.isArray(body?.backups) ? body.backups : [];
+        state = 'list';
+      } else if (res.status !== 401) {
+        state = 'unavailable';
+      }
+    } catch {
       state = 'unavailable';
     }
-  } catch {
-    state = 'unavailable';
   }
   const csrf = state === 'signin' ? await csrfToken(env) : '';
   return html(renderBackupReclaimPage({
