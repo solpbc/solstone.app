@@ -96,7 +96,7 @@ site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
 
 site.brand.logoswordmarks = లోగోలు { $slot-1 } వర్డ్‌మార్క్‌లు
 
-site.brand.mark = మార్క్
+site.brand.mark = చిహ్నం
 
 site.brand.markblack = మార్క్, నలుపు
 
@@ -962,7 +962,7 @@ site.chrome.setupsteps = సెటప్ దశలు
 
 site.chrome.signedbysolpbcnotarizedbyapple = { $slot-1 } సంతకం చేసింది, Apple నోటరైజ్ చేసింది.
 
-site.chrome.skiptocontent = కంటెంట్‌కు నేరుగా వెళ్లండి
+site.chrome.skiptocontent = కంటెంట్‌కు దాటండి
 
 site.chrome.solstonehome = { $slot-1 } హోమ్
 
