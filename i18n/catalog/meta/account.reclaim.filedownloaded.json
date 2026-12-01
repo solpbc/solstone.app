@@ -1,0 +1,29 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBackupReclaimPage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "file",
+      "type": "string"
+    },
+    {
+      "name": "expires",
+      "type": "string"
+    },
+    {
+      "name": "until",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 492,
+  "source_revision": "3f2bb8d10e988cbac90be8f87518698295b6617966dde8365718f92c96fd39a5",
+  "risk": "consent",
+  "auto_merge": false
+}

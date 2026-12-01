@@ -54,6 +54,7 @@ import {
   renderEnableSpbConsent,
   renderEnableSpbDone,
   renderEnableSpbError,
+  renderEnableSpbRestoreUpdate,
   renderEnableSpbNeedsSubscription,
   renderEnableSpbRestoreConsent,
   renderEnableSpbRestoreExpired,
@@ -368,7 +369,7 @@ export async function handleEnableSpbGet(req, env) {
   const carries = url.searchParams.has('assertion') || url.searchParams.has('ca_pubkey');
   const nonce = (url.searchParams.get('nonce') || '').trim().toUpperCase();
   if (!NONCE_REGEX.test(nonce)) return applyProofHeaders(spbError(400), carries);
-  if (url.searchParams.get('intent') === 'restore') return spbError(400, { kind: 'absent' });
+  if (url.searchParams.get('intent') === 'restore') return noStoreHtml(renderEnableSpbRestoreUpdate(), { status: 400 });
   const restore = isRestoreIntent(url.searchParams.get('intent'));
   const proof = classifyProof(url.searchParams);
   if (restore) {
@@ -407,7 +408,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   }
 
   const proof = classifyProof(form);
-  if (form.get('intent') === 'restore') return spbError(400, { kind: 'absent' });
+  if (form.get('intent') === 'restore') return noStoreHtml(renderEnableSpbRestoreUpdate(), { status: 400 });
   if (isRestoreIntent(form.get('intent'))) {
     const session = await getValidSession(req, env, Date.now());
     if (!session) return signInRedirect(env, ENABLE_SPB_PATH, spbResumeQuery(nonce, null, true, proof));

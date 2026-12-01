@@ -103,8 +103,10 @@ import {
   handleDeletionOtpVerify,
   handleDeletionPasskeyFinish,
   handleDeletionPasskeyStart,
+  handleDeletionReview,
   handleDeletionStatus,
 } from './deletion.js';
+import { handleBackupReclaimPage } from './spb-reclaim-page.js';
 import { handleCredentialChangeRoute, seedCredentialChangeProofFromSignIn } from './credential-change.js';
 import { handleOwnerExportRoute } from './owner-export.js';
 import { isOwnerExportPath, ownerExportNotFound } from './owner-export-path.js';
@@ -199,6 +201,7 @@ Allow: /
 Disallow: /signin
 Disallow: /sign-in
 Disallow: /passkey
+Disallow: /backup/reclaim
 Disallow: /enable
 Disallow: /handoff
 Disallow: /admin
@@ -325,7 +328,7 @@ export function redirect(to, status = 303, headers = {}) {
   });
 }
 
-async function csrfToken(env) {
+export async function csrfToken(env) {
   return hashKey('csrf', 'account', env);
 }
 
@@ -457,6 +460,9 @@ async function routeRequest(req, env, ctx) {
         return html(renderServicesCatalog({ signedIn: false, smeOnSale: smeOnSale(env), sppOnSale: sppOnSale(env) }));
       }
 
+      if (url.pathname === '/backup/reclaim' && req.method === 'GET') {
+        return handleBackupReclaimPage(req, env);
+      }
       if (url.pathname === '/backup/reclaim/options' || url.pathname === '/backup/reclaim/access') {
         return reclaimApi(req, env);
       }
@@ -859,6 +865,10 @@ async function routeRequest(req, env, ctx) {
 
       if (url.pathname === '/account/delete/status' && req.method === 'GET') {
         return handleDeletionStatus(req, env);
+      }
+
+      if (url.pathname === '/account/delete/review' && req.method === 'GET') {
+        return handleDeletionReview(req, env);
       }
 
       if (

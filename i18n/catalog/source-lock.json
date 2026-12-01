@@ -2581,6 +2581,118 @@
       "locales": []
     },
     {
+      "id": "account.closurebackup.keptafterclose",
+      "source": "ff2dbf5ad8ed1b4c7accfb02d5a8530190d89d89dbb0ff35f68c47bd4c21dd51",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.keptreclaim",
+      "source": "4a4b495951faefe11052219ea05f62e33a213bb3c028a319ace21019d0eb5300",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.keptsooner",
+      "source": "cc567126bb8ddcf59bc89b674f7c416e2dd288cbd5bb26b417e309f30dd3b8a3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.keptsoonerlink",
+      "source": "768c9bef401bd14540ebd90aba6c3f7adf5a54d5200f4327c3fcd853f57b902f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.keptwhy",
+      "source": "ada2f55a1432bd188b0ff83d66cb24698e1cd66f30d7fb2b31c0e52f674f78cd",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.listheading",
+      "source": "1684d7fa319b09863bb67bb68daefd844d039c9cb8feb9dc4383fa4b1e06140b",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.medialine",
+      "source": "e66c20b1b2df3c9fea60f7da440174f8f64096b748af387194b487a406c94794",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.reclaimlink",
+      "source": "04d47e80f734776dc8e570fc9f8b58e6fc4a905991a152e4b9d7c9a4a4114f13",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.reviewheading",
+      "source": "a9c78450b5cbdc8401e787be064bab50c57afd7b4ffdaf929c3ae9b7ff5e41ab",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.reviewlead",
+      "source": "ac81d8d16c160a442d2c5112e9b7974ad6a5f06f73002131b8b0bacb98052270",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.rowclosesat",
+      "source": "c01482968fa8c2b24c5aeb05d3439e31cb50873b4739f8a8434819f9cc5474d3",
+      "contract": "fb9392d35d5200a257f7270940236a4467cfb33dc22fec3aa724605a68059c6d",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.rowclosesreview",
+      "source": "d7f86cfdf2bc0700d3573b22cb1a07f3b54b06c43bd304be1dff816933ee0cc0",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.rowerasing",
+      "source": "0aec143d1767fbc206f055d4e384542730f508f0caf8fc330ca7c7fec895edfd",
+      "contract": "62b40d2a9bcacdd386d5105aa93d46746f10ff9efcfae5ec2ea39133009a3368",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.rowkeptreview",
+      "source": "d3d7a96b8546a359fa462f5aba5c390eef57c572a61d5078f7e3b71fd7817413",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.rowkeptuntil",
+      "source": "ea1441e62b7b03f7ce33a6f4613cd4b89c18b961b7c2a014241ad2009afe58af",
+      "contract": "25085729897a4211e1a62f3dfbac256db3bbe4f7bb8bba3c7230da4e02c6c18b",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.closurebackup.ruleline",
+      "source": "a9ed7d44f2358d9dde5236f65aa46ec397eb8ee34aeb9520026da2ada8a25491",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
       "id": "account.credentialchange.emailverifiednowverifyyourpasskeytoo",
       "source": "086a6b0aebf8a7f3d8b1887680d60e4a81424243c994bb8a00cfaa9ababcbccc",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -6344,6 +6456,27 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.enable.restoreupdatebody",
+      "source": "d0963bdf2162d92ddbdff1bf77fd100b6c90d2da329e9b251632859a39546724",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
+      "id": "account.enable.restoreupdateheading",
+      "source": "42d3e4387dc7d6bbff08f7d6c1891db1c62a70f67f16fca5ac4c80511c1ea271",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.enable.restoreupdatelink",
+      "source": "034bca77f894d0548338291ddab8c302567ef290718cb2a23fc8bcd5ad8f2f88",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.enable.scoutapprovalrequired",
@@ -14948,6 +15081,209 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.reclaim.confirmagain",
+      "source": "43b615357ff8e198a1695c6db45e5558652f67e31e65a3405f750db6ccd14ed5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.copied",
+      "source": "67f81d3c65b9266a733b33fe06fe735f692604bb5d79bc206e555902e6dd785e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.copy",
+      "source": "7080b571d8e9a243e0f5ee2d250e53b9578ef07310d7a048d070b490cf45621c",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.costs",
+      "source": "42047dfe24e4874ec093e993e35f2620330d73b664e3e53507bc20f30ce33e50",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.downloadagain",
+      "source": "76dbac3355c4857364a986ac19fe9d3c37f80a7ec31286b56e8330e78145f066",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.empty",
+      "source": "2e3facad220a15c9df7683601afe311f66a633cd24817129f27fde5f43cd6ece",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.emptyclosing",
+      "source": "771f8436fcc0d022ea215c4b093afc0f45b72bae66c87550b76a3d5c6a3223df",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.errexpired",
+      "source": "e90a51756fe005446e670d2a65d4fa609709efd3f2bac708af8ee418f50a1af5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.errgone",
+      "source": "f808e07649b6912404ffa923bb6fd516fd74d7d7b44a74da259be1dd1a053165",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.errunavailable",
+      "source": "1e519a63565ba6fde4d41954fa43a99e0f9e0c12bd1e6568660b8cdfa4e1ce31",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.filedownloaded",
+      "source": "3f2bb8d10e988cbac90be8f87518698295b6617966dde8365718f92c96fd39a5",
+      "contract": "b0b3bd620d48e2b5326c2cea6c99ab23beba607cbba14a1acb0bc854e88d020e",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.filedownloadedlast",
+      "source": "71debf968afc0273a6bcc7840f0b74da76c9332f33ee2937c7fa9d204378586f",
+      "contract": "86f2348275c70e09888c2b92c41993596d7f7916611bcb4b16be03028b1c8b77",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.getaccess",
+      "source": "8c62091a6319329ca85187c6c655ee1f85283542a1900e2730e2a9bac1fd8307",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.getaccessaria",
+      "source": "63c6f8ff930d98b2f0fcc9fba8af724f0ecc2e71dbdaec9388c2b352a2315bf2",
+      "contract": "516987bda373f19843eca714c69b91fce107d57b013c8e2c5d9cd708cee34161",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.keepbody",
+      "source": "2a4c009de51dfe5b80ae51cb5163c00b5cc6a652e1a6b7b1d4c9d7ff0ed344a2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.keepsummary",
+      "source": "ef25376fdaeb282e69adb1c3b8b75ca319eb2d1fffb59e812a92ef9dc75a7a26",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.keystays",
+      "source": "d225202f7248f8ebffb793802605e43386b5599daf31dab7a5b318803b39c765",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.landinglink",
+      "source": "89eb19242a712ea0c22d5e5b54dbb1d3ade1b195d5b0095dff50a8afc8027335",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.lead",
+      "source": "2eaa8a8e92f3e4472aec623ed7b7b0e3f5d85a6a19ac8f6591e9fb91b1e72525",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.listlead",
+      "source": "20c06eb45ad2c58bf9708fbbd2d40d77d8097e8ebc601beeebff1b443b218ba4",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.listunavailable",
+      "source": "ed08485689208fa5d9f968c2f8328460a7d72c5269771b12b5dcf953289f727e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.rowkept",
+      "source": "e86ed88297db77c822605106122aee87ed41587151abe8dd0f238261394310c4",
+      "contract": "25085729897a4211e1a62f3dfbac256db3bbe4f7bb8bba3c7230da4e02c6c18b",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.signinlink",
+      "source": "1f1ce198ad9a0c464b191d0a6a6ddfc1b3d29e90c22fa20d36ccf350966680f8",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.step1",
+      "source": "49d245af1a6ca5b5024a8a3d3e9879bb4f74fbf967e1d233704263893a041980",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.step2",
+      "source": "0ced4f0002ca65751246650bb38f6e772ab86ac82069e457b06b59e5fccbed29",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.step3",
+      "source": "54aded01f49a17a547e79f98cc83a623a4d15a0ac10c628e17e35248afab7180",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.step4",
+      "source": "28d0b2817f8f58e53b1ab668670350f0acafaa4954e7b13e9e3ae47792342512",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.stepsheading",
+      "source": "0f52dbe34c019da54d2028b73d1be61a2eb3fdbf76613b162f0927898b0bfa05",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.reclaim.title",
+      "source": "04d47e80f734776dc8e570fc9f8b58e6fc4a905991a152e4b9d7c9a4a4114f13",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.renewal.address",

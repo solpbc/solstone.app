@@ -3231,6 +3231,234 @@
       "selector": null
     },
     {
+      "id": "account.closurebackup.keptafterclose",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6b6570746166746572636c6f7365",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.keptreclaim",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6b6570747265636c61696d",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.keptsooner",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6b657074736f6f6e6572",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.keptsoonerlink",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6b657074736f6f6e65726c696e6b",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.keptwhy",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6b657074776879",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.listheading",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6c69737468656164696e67",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.medialine",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e6d656469616c696e65",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.reclaimlink",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e7265636c61696d6c696e6b",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.reviewheading",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e72657669657768656164696e67",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.reviewlead",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e7265766965776c656164",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.rowclosesat",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e726f77636c6f7365736174",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "deadline",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.rowclosesreview",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e726f77636c6f736573726576696577",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.rowerasing",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e726f7765726173696e67",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.rowkeptreview",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e726f776b657074726576696577",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.rowkeptuntil",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e726f776b657074756e74696c",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "until",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.closurebackup.ruleline",
+      "resource": "m6163636f756e742e636c6f737572656261636b75702e72756c656c696e65",
+      "namespace": "account.closurebackup",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.credentialchange.emailverifiednowverifyyourpasskeytoo",
       "resource": "m6163636f756e742e63726564656e7469616c6368616e67652e656d61696c76657269666965646e6f77766572696679796f7572706173736b6579746f6f",
       "namespace": "account.credentialchange",
@@ -4783,6 +5011,48 @@
     {
       "id": "account.enable.restorefromencryptedbackup",
       "resource": "m6163636f756e742e656e61626c652e726573746f726566726f6d656e637279707465646261636b7570",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.restoreupdatebody",
+      "resource": "m6163636f756e742e656e61626c652e726573746f7265757064617465626f6479",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.enable.restoreupdateheading",
+      "resource": "m6163636f756e742e656e61626c652e726573746f726575706461746568656164696e67",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.restoreupdatelink",
+      "resource": "m6163636f756e742e656e61626c652e726573746f72657570646174656c696e6b",
       "namespace": "account.enable",
       "owner": "account",
       "tombstone": false,
@@ -9019,6 +9289,419 @@
       "id": "account.push.youhavenewnotification",
       "resource": "m6163636f756e742e707573682e796f75686176656e65776e6f74696669636174696f6e",
       "namespace": "account.push",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.confirmagain",
+      "resource": "m6163636f756e742e7265636c61696d2e636f6e6669726d616761696e",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.copied",
+      "resource": "m6163636f756e742e7265636c61696d2e636f70696564",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.copy",
+      "resource": "m6163636f756e742e7265636c61696d2e636f7079",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.costs",
+      "resource": "m6163636f756e742e7265636c61696d2e636f737473",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.downloadagain",
+      "resource": "m6163636f756e742e7265636c61696d2e646f776e6c6f6164616761696e",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.empty",
+      "resource": "m6163636f756e742e7265636c61696d2e656d707479",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.emptyclosing",
+      "resource": "m6163636f756e742e7265636c61696d2e656d707479636c6f73696e67",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.errexpired",
+      "resource": "m6163636f756e742e7265636c61696d2e65727265787069726564",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.errgone",
+      "resource": "m6163636f756e742e7265636c61696d2e657272676f6e65",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.errunavailable",
+      "resource": "m6163636f756e742e7265636c61696d2e657272756e617661696c61626c65",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.filedownloaded",
+      "resource": "m6163636f756e742e7265636c61696d2e66696c65646f776e6c6f61646564",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "expires",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "until",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.filedownloadedlast",
+      "resource": "m6163636f756e742e7265636c61696d2e66696c65646f776e6c6f616465646c617374",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "expires",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.getaccess",
+      "resource": "m6163636f756e742e7265636c61696d2e676574616363657373",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.getaccessaria",
+      "resource": "m6163636f756e742e7265636c61696d2e67657461636365737361726961",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "instanceId",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.keepbody",
+      "resource": "m6163636f756e742e7265636c61696d2e6b656570626f6479",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.keepsummary",
+      "resource": "m6163636f756e742e7265636c61696d2e6b65657073756d6d617279",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.keystays",
+      "resource": "m6163636f756e742e7265636c61696d2e6b65797374617973",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.landinglink",
+      "resource": "m6163636f756e742e7265636c61696d2e6c616e64696e676c696e6b",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.lead",
+      "resource": "m6163636f756e742e7265636c61696d2e6c656164",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.listlead",
+      "resource": "m6163636f756e742e7265636c61696d2e6c6973746c656164",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.listunavailable",
+      "resource": "m6163636f756e742e7265636c61696d2e6c697374756e617661696c61626c65",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.rowkept",
+      "resource": "m6163636f756e742e7265636c61696d2e726f776b657074",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "until",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.signinlink",
+      "resource": "m6163636f756e742e7265636c61696d2e7369676e696e6c696e6b",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.step1",
+      "resource": "m6163636f756e742e7265636c61696d2e7374657031",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.step2",
+      "resource": "m6163636f756e742e7265636c61696d2e7374657032",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.step3",
+      "resource": "m6163636f756e742e7265636c61696d2e7374657033",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.step4",
+      "resource": "m6163636f756e742e7265636c61696d2e7374657034",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.stepsheading",
+      "resource": "m6163636f756e742e7265636c61696d2e737465707368656164696e67",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.title",
+      "resource": "m6163636f756e742e7265636c61696d2e7469746c65",
+      "namespace": "account.reclaim",
       "owner": "account",
       "tombstone": false,
       "replacement": null,

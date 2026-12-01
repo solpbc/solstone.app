@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "inline/backup-reclaim.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 213,
+  "source_revision": "1e519a63565ba6fde4d41954fa43a99e0f9e0c12bd1e6568660b8cdfa4e1ce31",
+  "risk": "routine",
+  "auto_merge": true
+}

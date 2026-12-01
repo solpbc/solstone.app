@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: closureScheduleList",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 237,
+  "source_revision": "cc567126bb8ddcf59bc89b674f7c416e2dd288cbd5bb26b417e309f30dd3b8a3",
+  "risk": "consent",
+  "auto_merge": false
+}
