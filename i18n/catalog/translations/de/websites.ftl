@@ -1716,7 +1716,7 @@ site.features.seeeachlayer = jede Schicht ansehen →
 
 site.features.seehoweachsolstoneappdoesthese = sieh, wie jede { $slot-1 }-App das macht, Gerät für Gerät →
 
-site.features.seeitinajournalacall = sieh es in einem Journal: ein Anruf, jede Zeile zugeordnet
+site.features.seeitinajournalacall = sieh es in einem Journal: ein Anruf mit Sprecherangabe zu jeder Zeile
 
 site.features.seeitinajournaladay = sieh es in einem Journal: die Orte eines Tages{ $slot-1 } auf der Karte des Journals{ $slot-2 }
 
@@ -1734,7 +1734,7 @@ site.features.seeitinajournalatranscript = sieh es in einem Journal: eine Transk
 
 site.features.seeitinajournalclaudeconnected = sieh es in einem Journal: { $slot-1 }, verbunden, mit den Arten von Material, die es sehen darf
 
-site.features.seeitinajournaloneday = sieh es in einem Journal: ein Tag mit Messwerten und Anzahlen von Apple Health
+site.features.seeitinajournaloneday = sieh es in einem Journal: die Messwerte und Zählwerte eines Tages aus Apple Health
 
 site.features.seeitinajournalquotessaid = sieh es in einem Journal: Zitate, die du in einer Woche gesagt hast
 
@@ -1746,39 +1746,39 @@ site.features.seeitinajournalthejournalx1233b6ba = sieh es in einem Journal: die
 
 site.features.seeitinajournalthejournalx7e394e7e = sieh es in einem Journal: die Sicherungsseite des Journals{ $slot-1 }
 
-site.features.seeitinajournalthejournalx897fd444 = sieh es in einem Journal: die Exportsteuerung des Journals{ $slot-1 }
+site.features.seeitinajournalthejournalx897fd444 = sieh es in einem Journal: die Exportfunktion des Journals{ $slot-1 }
 
 site.features.seeitinajournalthejournalxcef07bc4 = sieh es in einem Journal: die mark des Journals{ $slot-1 }: zwei Symbole und die Wörter crablike und cosmos
 
 site.features.seeitinajournalthejournalxd037b82f = sieh es in einem Journal: die Aufbewahrungseinstellungen des Journals{ $slot-1 }
 
-site.features.seeitinajournalthejournalxed61775e = sieh es in einem Journal: die Seite Denken des Journals{ $slot-1 }, mit lokal aktiv
+site.features.seeitinajournalthejournalxed61775e = sieh es in einem Journal: die Seite Denken des Journals{ $slot-1 }, auf der die lokale Option aktiv ist
 
 site.features.seeitinajournaltheleave = sieh es in einem Journal: die Einstellung andere Stimmen auslassen
 
 site.features.seeitinajournaltheways = sieh es in einem Journal: die Wege, auf denen ein Agent das Journal erreicht
 
-site.features.seeitinajournalyourjournal = sieh es in einem Journal: die Schilderung deines Journals{ $slot-1 } von Notizen aus einem { $slot-2 }-Tresor
+site.features.seeitinajournalyourjournal = sieh es in einem Journal: was dein Journal{ $slot-1 } über die Notizen aus einem { $slot-2 }-Tresor berichtet
 
 site.features.show = anzeigen
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } betreibt es. dein Journal überprüft den veröffentlichten Build, bevor es sendet, und wenn die Prüfung nicht zu Ende gehen kann, wird nichts gesendet. kein Inhalt wird behalten, kein Mensch prüft ihn, und nichts wird zum Trainieren verwendet.
+site.features.solpbcrunsityourjournalverifies = { $slot-1 } betreibt es. dein Journal überprüft vor dem Senden den veröffentlichten Build. kann es die Prüfung nicht abschließen, wird nichts gesendet. es werden keine Inhalte aufbewahrt. kein Mensch prüft sie, und nichts wird fürs Training verwendet.
 
-site.features.somanycapabilitiessearchorfilterby = so viele Fähigkeiten. suchen, oder nach Gerät filtern
+site.features.somanycapabilitiessearchorfilterby = so viele Funktionen. suche oder filtere nach Gerät
 
 site.features.sourcesondevicesyoulivewith = Quellen auf Geräten, mit denen du lebst
 
 site.features.streamingvideostepsaside = Streaming-Video tritt zur Seite{ $slot-1 }#{ $slot-2 }
 
-site.features.switchingjournalsneverloseswhatson = das Wechseln zwischen Journalen verliert nie, was auf einem Gerät ist{ $slot-1 }#{ $slot-2 }
+site.features.switchingjournalsneverloseswhatson = beim Wechsel zwischen Journalen geht nie verloren, was auf einem Gerät ist{ $slot-1 }#{ $slot-2 }
 
 site.features.thatsnotrightchangesthejournal = "das stimmt nicht" ändert das Journal
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "das stimmt nicht" ändert das Journal{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = das Audio, das von deinem Journal darin Erkannte, die Zusammenfassung des Journals und deine Korrekturen werden als verschiedene Dinge behalten.
+site.features.theaudiowhatyourjournalrecognizedin = die Audiodaten, das, was dein Journal darin erkannt hat, die Zusammenfassung des Journals und deine Korrekturen werden getrennt aufbewahrt.
 
-site.features.thedemojournals2025asa = das Jahr 2025 des Demo-Journals{ $slot-1 } als Raster aus Tagen, jeder gefärbt danach, wie viele Aktivitäten er hält
+site.features.thedemojournals2025asa = das Jahr 2025 des Demo-Journals{ $slot-1 } als Raster aus Tagen, eingefärbt nach der Zahl der Aktivitäten pro Tag
 
 site.features.thedemojournalsuniquemark = die eindeutige mark des Demo-Journals.
 
@@ -1788,7 +1788,7 @@ site.features.thefulllist = die vollständige Liste
 
 site.features.thejournalsbackuppage = die Sicherungsseite des Journals{ $slot-1 }
 
-site.features.thejournalsexportcontrol = die Exportsteuerung des Journals{ $slot-1 }
+site.features.thejournalsexportcontrol = die Exportfunktion des Journals{ $slot-1 }
 
 site.features.thejournalsimportpage = die Importseite des Journals{ $slot-1 }
 
@@ -1808,7 +1808,7 @@ site.features.thejournalssummaryofwednesday22 = die Zusammenfassung des Journals
 
 site.features.thejournalsthinkingpagelocalactive = die Seite Denken des Journals{ $slot-1 }: lokal, aktiv; vertrauliche Verarbeitung und dein eigenes Modell, aus
 
-site.features.thejournalsthinkingpagewithlocal = die Seite Denken des Journals{ $slot-1 }, mit lokal aktiv
+site.features.thejournalsthinkingpagewithlocal = die Seite Denken des Journals{ $slot-1 }, auf der die lokale Option aktiv ist
 
 site.features.theleaveoutothervoicessetting = die Einstellung andere Stimmen auslassen
 
@@ -1818,41 +1818,41 @@ site.features.thelist = die Liste
 
 site.features.themicrophoneneverturnsitselfbackon = das Mikrofon schaltet sich nie von selbst wieder ein{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = die, die wir dir zuerst zeigen würden, mit Bildschirmen
+site.features.theoneswedshowyoufirst = was wir dir zuerst zeigen würden, mit Ansichten der Oberfläche
 
 site.features.thescreenshotsyoutake = die Bildschirmfotos, die du machst{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = die Bildschirme, die du siehst, sind echte Bildschirmfotos aus einem Demo-Journal, das wir geschrieben haben: ein Jahr im Leben von William Shakespeare, 1595, auf Datumsangaben von 2025 behalten. im Dokudrama-Stil, beruhend auf Dingen, die aus seinem Leben bekannt oder erschlossen sind, mit viel ergänztem Detail. { $slot-1 }das ganze Journal ist öffentlich{ $slot-2 }, damit du die Tage hinter diesen Bildschirmen lesen kannst.
+site.features.thescreensyoullseearereal = was du hier siehst, sind echte Bildschirmfotos aus einem Demo-Journal, das wir geschrieben haben: ein Jahr aus William Shakespeares Leben, 1595, festgehalten unter den Daten von 2025. ein Dokudrama, das sich auf Bekanntes und Rückschlüsse aus seinem Leben stützt und viele Details ergänzt. { $slot-1 }das ganze Journal ist öffentlich{ $slot-2 }, sodass du die Tage zu den Bildschirmfotos nachlesen kannst.
 
-site.features.thesolstoneappforlinuxtakesin = die { $slot-1 }-App für { $slot-2 } nimmt deine eigene Desktop-Sitzung entgegen, nie den Anmeldebildschirm, nie ein anderes Konto und nie eine entfernte Anmeldung, und alles davon geht in dein Journal.
+site.features.thesolstoneappforlinuxtakesin = die { $slot-1 }-App für { $slot-2 } nimmt deine eigene Desktop-Sitzung entgegen. der Anmeldebildschirm, andere Konten und entfernte Anmeldungen bleiben immer außen vor. alles, was die App entgegennimmt, geht in dein Journal.
 
 site.features.thesolstoneextensiontakesintextnot = die { $slot-1 }-Erweiterung nimmt Text entgegen, keine Bilder{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = die Quellen, die du deinem Journal hinzufügst, werden wortgetreu behalten, und erzeugte Zusammenfassungen sind immer getrennt.
+site.features.thesourcesyouaddtoyourjournal = die Quellen, die du deinem Journal hinzufügst, werden im Wortlaut bewahrt. erzeugte Zusammenfassungen bleiben immer davon getrennt.
 
 site.features.thethatsnotrightmenuon = das { $slot-1 }das stimmt nicht{ $slot-2 }{ $slot-3 }-Menü bei einer Besprechung, mit seinen drei Auswahlmöglichkeiten
 
-site.features.thethreeplacesthinkingcanrunwith = die drei Orte, an denen Denken laufen kann, mit lokal aktiv. Anfragen an das Modell bleiben auf dem Computer deines Journals.
+site.features.thethreeplacesthinkingcanrunwith = die drei Orte, an denen das Denken ausgeführt werden kann, mit aktiver lokaler Option. Anfragen an das Modell bleiben auf dem Computer deines Journals.
 
 site.features.thewaysanagentreachesthejournal = die Wege, auf denen ein Agent das Journal erreicht
 
 site.features.thewaysin = die Wege hinein.
 
-site.features.theweekof30novemberinthe = die Woche vom 30. November im Demo-Journal, eine Erinnerung von jedem Tag
+site.features.theweekof30novemberinthe = die Woche vom 30. November im Demo-Journal, mit einer Erinnerung aus jedem Tag
 
-site.features.theweekof30novemberonememory = die Woche vom 30. November, je eine Erinnerung von jedem Tag.
+site.features.theweekof30novemberonememory = die Woche vom 30. November, eine Erinnerung für jeden Tag.
 
-site.features.thewordsandthetimescomefrom = die Wörter und die Zeiten kommen aus der Datei. dein Journal kann Themen und den Schauplatz ergänzen, und sonst nichts.
+site.features.thewordsandthetimescomefrom = die Wörter und Zeitangaben stammen aus der Datei. dein Journal kann Themen und den Schauplatz ergänzen, mehr nicht.
 
 site.features.thewordsastranscribedwithapossible = die Wörter, wie transkribiert, mit einem möglichen Namen daneben.
 
 site.features.thewordsofameetingastranscribed = die Wörter einer Besprechung, wie transkribiert.
 
-site.features.thewordsofameetingeachline = die Wörter einer Besprechung, jede Zeile mit Angabe, wer sie gesagt hat. die Zusammenfassung derselben Minuten durch das Journal wird an ihrem eigenen Ort behalten.
+site.features.thewordsofameetingeachline = was bei der Besprechung gesagt wurde, mit Sprecherangabe zu jeder Zeile. das Journal bewahrt seine Zusammenfassung desselben Abschnitts getrennt auf.
 
-site.features.thinkinghappenswhereyouchoose = Denken geschieht, wo du wählst
+site.features.thinkinghappenswhereyouchoose = du wählst, wo das Denken stattfindet
 
-site.features.thinkinghappenswhereyouchoosexba0a0c37 = Denken geschieht, wo du wählst{ $slot-1 }#{ $slot-2 }
+site.features.thinkinghappenswhereyouchoosexba0a0c37 = du wählst, wo das Denken stattfindet{ $slot-1 }#{ $slot-2 }
 
 site.features.toptenfeatures = die zehn wichtigsten Funktionen
 
@@ -1860,9 +1860,9 @@ site.features.toyourownstorageorstoragesol = auf deinen eigenen Speicher oder au
 
 site.features.tryvoicescalendarwindowsdelete = probiere Stimmen, Kalender, { $slot-1 }, Löschen
 
-site.features.turnitonandeachnewrecording = schalte es ein, und jede neue Aufnahme wird anhand deiner gespeicherten Stimme geprüft. Abschnitte, in denen nur andere Personen sprechen, werden ausgelassen, bevor irgendetwas anderes mit ihnen arbeitet.
+site.features.turnitonandeachnewrecording = schalte es ein, und jede neue Aufnahme wird mit deiner gespeicherten Stimme verglichen. Abschnitte, in denen nur andere sprechen, werden vor jeder weiteren Verarbeitung ausgelassen.
 
-site.features.turnitonandstretcheswhereonly = schalte es ein, und Abschnitte, in denen nur andere Personen sprechen, werden ausgelassen, bevor irgendetwas anderes mit ihnen arbeitet.
+site.features.turnitonandstretcheswhereonly = schalte es ein, und Abschnitte, in denen nur andere sprechen, werden vor jeder weiteren Verarbeitung ausgelassen.
 
 site.features.turnonterminalandyourtmuxsessions = schalte Terminal ein, und deine tmux-Sitzungen kommen in dein Journal { $slot-1 }als Text{ $slot-2 }, nicht als Bildschirmfotos, während du in ihnen tippst.
 
@@ -1872,11 +1872,11 @@ site.features.twoiconstwocolorsandtwowordsxb2d93e78 = zwei Symbole, zwei Farben 
 
 site.features.whatadevicetookinthathasn = was ein Gerät entgegengenommen hat und noch nicht in ein Journal gelangt ist, geht an das, mit dem du als Nächstes koppelst, sobald du { $slot-1 }bestätigst, dass es deins ist{ $slot-2 }.
 
-site.features.whateachapptookinwaitson = was jede App entgegengenommen hat, { $slot-1 }wartet auf dem Gerät{ $slot-2 }, bis du { $slot-3 }die mark bestätigst{ $slot-4 }. wenn sie nicht übereinstimmt, geht nichts irgendwohin.
+site.features.whateachapptookinwaitson = was die jeweilige App entgegengenommen hat, { $slot-1 }bleibt auf dem Gerät{ $slot-2 }, bis du { $slot-3 }die mark bestätigst{ $slot-4 }. stimmt sie nicht überein, wird nichts gesendet.
 
 site.features.whatmakessolstonedifferent = was { $slot-1 } anders macht
 
-site.features.whatmakessolstonedifferentwithscreensfrom = was { $slot-1 } anders macht, mit Bildschirmen aus einem Demo-Journal, und jede Fähigkeit mit dem Ort, an dem sie heute läuft.
+site.features.whatmakessolstonedifferentwithscreensfrom = was { $slot-1 } auszeichnet, mit Ansichten aus einem Demo-Journal und einer Übersicht aller Funktionen und wo sie heute laufen.
 
 site.features.whatsolstonedoes = was { $slot-1 } macht
 
@@ -1892,13 +1892,13 @@ site.features.whennetflixdisneyorprimevideois = wenn Netflix, Disney+ oder Prime
 
 site.features.whereabackupgoesanditsrecovery = wohin eine Sicherung geht, und ihr Wiederherstellungsschlüssel.
 
-site.features.whileasiteyouvelistedis = solange eine Website, die du aufgelistet hast, in { $slot-1 }, { $slot-2 }, Edge oder Brave auf dem Bildschirm ist, kann die { $slot-3 }-App für den Mac diesen Browser aus dem heraushalten, was sie entgegennimmt.
+site.features.whileasiteyouvelistedis = solange eine Website aus deiner Liste in { $slot-1 }, { $slot-2 }, Edge oder Brave zu sehen ist, kann die { $slot-3 }-App für den Mac diesen Browser von der Annahme ausnehmen.
 
 site.features.whosaidwhatworkedoutstepby = wer was gesagt hat, Schritt für Schritt ermittelt{ $slot-1 }#{ $slot-2 }
 
 site.features.withnolimitsetoralimit = ohne gesetztes Limit, oder mit einem Limit von null, behält es die Dinge für immer, und wo sich zwei Einstellungen überschneiden, gewinnt die längere.
 
-site.features.withscreensfromthedemojournal = mit Bildschirmen aus dem Demo-Journal
+site.features.withscreensfromthedemojournal = mit Ansichten aus dem Demo-Journal
 
 site.features.workson = läuft auf
 
@@ -1908,7 +1908,7 @@ site.features.youragentcangiveyoulinksto = dein Agent kann dir Links zu einer Ak
 
 site.features.youragents = deine Agenten
 
-site.features.youragentsreachyourjournaltheway = deine Agenten erreichen dein Journal so, wie du wählst{ $slot-1 }#{ $slot-2 }
+site.features.youragentsreachyourjournaltheway = deine Agenten erreichen dein Journal auf dem Weg, den du wählst{ $slot-1 }#{ $slot-2 }
 
 site.features.youragentsreadonlywhatyoulet = deine Agenten lesen nur, was du sie sehen lässt{ $slot-1 }#{ $slot-2 }
 
@@ -1922,13 +1922,13 @@ site.features.yourgranolameetingscomein = deine { $slot-1 }-Treffen kommen an{ $
 
 site.features.yourjournalfindsfacesinyourmeeting = dein Journal findet Gesichter in den Aufnahmen deiner Treffen und bietet Fotos auf der Seite jeder Person an. wähl eins, sag, dass es nicht diese Person ist, oder wähl keins. es ist standardmäßig an, und du kannst es ausschalten und die Gesichtsdaten in den Einstellungen endgültig löschen.
 
-site.features.yourjournalisjustafolderyou = dein Journal ist nur ein Ordner, den du hältst
+site.features.yourjournalisjustafolderyou = dein Journal ist einfach ein Ordner, den du selbst verwahrst
 
-site.features.yourjournalisjustafolderyouxd4cfecad = dein Journal ist nur ein Ordner, den du hältst{ $slot-1 }#{ $slot-2 }
+site.features.yourjournalisjustafolderyouxd4cfecad = dein Journal ist einfach ein Ordner, den du selbst verwahrst{ $slot-1 }#{ $slot-2 }
 
 site.features.yourjournalsaccountofnotesfrom = so schildert{ $slot-1 }s dein Journal die Notizen aus einem { $slot-2 }-Tresor
 
-site.features.yourownnetworkbydefaultprivatenetwork = dein eigenes Netzwerk standardmäßig. privates Netzwerk, wenn du es von überall willst.
+site.features.yourownnetworkbydefaultprivatenetwork = standardmäßig dein eigenes Netzwerk. privates Netzwerk, wenn du von überall darauf zugreifen willst.
 
 site.features.yourownvoicefirstthenwhowas = deine eigene Stimme zuerst, dann wer im Treffen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest. wenn zwei Stimmen zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
 
@@ -1938,29 +1938,29 @@ site.features.yourterminalastext = dein Terminal, als Text{ $slot-1 }#{ $slot-2 
 
 site.features.yourwatchhandsoffwithcare = deine Uhr übergibt mit Sorgfalt{ $slot-1 }#{ $slot-2 }
 
-site.featuresbrowser.capabilities = Fähigkeiten
+site.featuresbrowser.capabilities = Funktionen
 
-site.featuresbrowser.showing = zeigt
+site.featuresbrowser.showing = angezeigt:
 
-site.featuresbrowser.showing1capability = zeige 1 Fähigkeit
+site.featuresbrowser.showing1capability = angezeigt: 1 Funktion
 
-site.featuresbrowser.tryashorterwordoranydevice = . versuch ein kürzeres Wort oder "beliebiges Gerät".
+site.featuresbrowser.tryashorterwordoranydevice = . versuch es mit einem kürzeren Wort oder mit "jedes Gerät".
 
-site.featurescustody.afileyourjournalturnedawayis = eine Datei, die dein Journal abgewiesen hat, wird später noch einmal versucht, nicht immer wieder auf deinem Akku.
+site.featurescustody.afileyourjournalturnedawayis = wenn dein Journal eine Datei abweist, wird sie später erneut gesendet. ständige Wiederholungen würden den Akku belasten.
 
 site.featurescustody.androidssenderandhowwaitingmaterial = der Sender von { $slot-1 } und wie wartendes Material deiner Kopplung folgt
 
 site.featurescustody.anillustrationoffiveminutesona = eine Darstellung von fünf Minuten auf einem Telefon, kein Bildschirm aus der App
 
-site.featurescustody.anythingelsestaysandgoesagainlater = alles andere bleibt und geht später noch einmal
+site.featurescustody.anythingelsestaysandgoesagainlater = alles andere bleibt, wo es ist, und wird später erneut gesendet
 
-site.featurescustody.aquickcheckthatafilelooks = eine schnelle Prüfung, ob eine Datei unverändert aussieht, wird benutzt, um zu entscheiden, was gesendet wird, und wird nie als Beweis behandelt, dass das Journal sie behält. eine Verbindung, die gelingt, ein Hochladen, das fertig wird, und eine Antwort, die nie ankommt, lassen alle die Kopie, wo sie ist.
+site.featurescustody.aquickcheckthatafilelooks = eine schnelle Prüfung, ob eine Datei unverändert aussieht, hilft bei der Entscheidung, was gesendet wird. sie gilt nie als Beweis, dass das Journal die Datei hält. auch wenn die Verbindung klappt, das Hochladen abgeschlossen ist oder keine Antwort kommt, bleibt die Kopie, wo sie ist.
 
 site.featurescustody.areportoneveryfile = ein Bericht über jede Datei
 
 site.featurescustody.available = verfügbar
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = bevor irgendetwas geht, prüft die { $slot-1 }-App für { $slot-2 }, dass sie noch mit demselben Journal gekoppelt ist, und ein Versand, der begonnen hat, wird nie abgebrochen.
+site.featurescustody.beforeanythinggoesthesolstoneappfor = vor dem Senden prüft die { $slot-1 }-App für { $slot-2 }, ob sie noch mit demselben Journal gekoppelt ist. ein begonnener Versand wird nie abgebrochen.
 
 site.featurescustody.checkseachfileagainst = prüft jede Datei gegen
 
@@ -1980,9 +1980,9 @@ site.featurescustody.everysolstoneappfollowsthesamerule = jede { $slot-1 }-App f
 
 site.featurescustody.featuresprivacy = { $slot-1 }Funktionen{ $slot-2 } / Datenschutz
 
-site.featurescustody.fingerprintseachfile = nimmt den Fingerabdruck jeder Datei
+site.featurescustody.fingerprintseachfile = berechnet den Fingerabdruck jeder Datei
 
-site.featurescustody.godeeper = geh tiefer
+site.featurescustody.godeeper = mehr im Detail
 
 site.featurescustody.howadevicehandsfilestoyour = wie ein Gerät Dateien an dein Journal übergibt
 
@@ -1998,7 +1998,7 @@ site.featurescustody.ifyouunpairormovetoanother = wenn du entkoppelst oder zu ei
 
 site.featurescustody.inyourjournal = in deinem Journal
 
-site.featurescustody.itremovesonlywhatwaswrittenor = es entfernt nur, was geschrieben wurde oder bereits behalten ist. alles andere bleibt und geht später noch einmal.
+site.featurescustody.itremovesonlywhatwaswrittenor = das Gerät entfernt nur, was das Journal geschrieben hat oder bereits hatte. alles andere bleibt liegen und wird später erneut gesendet.
 
 site.featurescustody.itreportsoneveryfilewrittenalready = es berichtet über jede Datei: geschrieben, bereits behalten oder empfangen, nicht geschrieben.
 
@@ -2028,7 +2028,7 @@ site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = sicherer, ge
 
 site.featurescustody.seeeachtopicdevicebydevice = jedes Thema Gerät für Gerät ansehen →
 
-site.featurescustody.seeithappen = sieh es geschehen
+site.featurescustody.seeithappen = sieh dir den Ablauf an
 
 site.featurescustody.stepthroughit = geh es schrittweise durch
 
@@ -2038,7 +2038,7 @@ site.featurescustody.thedeviceandyourjournalcompareeach = das Gerät und dein Jo
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }das Gerät{ $slot-2 } prüft seine eigene Kopie noch einmal.
 
-site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }das Gerät{ $slot-2 } nimmt den Fingerabdruck jeder Datei.
+site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }das Gerät{ $slot-2 } berechnet den Fingerabdruck jeder Datei.
 
 site.featurescustody.theexactaccount = die genaue Schilderung
 
@@ -2048,15 +2048,15 @@ site.featurescustody.thesameoniphoneandipad = dasselbe auf { $slot-1 } und { $sl
 
 site.featurescustody.thewatchshandofftothe = die Übergabe der Uhr an das Telefon
 
-site.featurescustody.twolanesthedeviceandyourjournal = zwei Bahnen, das Gerät und dein Journal. das Gerät nimmt den Fingerabdruck jeder Datei, jede Datei geht mit ihrem Fingerabdruck an dein Journal, dein Journal prüft jede und schreibt sie, wenn es kann, und berichtet dann über jede Datei: geschrieben, bereits behalten oder empfangen und nicht geschrieben. das Gerät prüft seine eigene Kopie noch einmal und entfernt dann nur die Dateien, die als geschrieben oder bereits behalten beantwortet wurden. jede andere Datei bleibt und geht später noch einmal.
+site.featurescustody.twolanesthedeviceandyourjournal = zwei Bahnen: das Gerät und dein Journal. das Gerät berechnet für jede Datei einen Fingerabdruck und sendet beides an dein Journal. dein Journal prüft jede Datei, schreibt sie, wenn es kann, und meldet für jede Datei einen Status: geschrieben, bereits vorhanden oder empfangen, aber nicht geschrieben. das Gerät prüft seine eigene Kopie noch einmal und entfernt dann nur Dateien, für die es die Antwort "geschrieben" oder "bereits vorhanden" erhalten hat. alles andere bleibt liegen und wird später erneut gesendet.
 
-site.featurescustody.whatasolstoneapptakesinwaits = was eine { $slot-1 }-App entgegennimmt, wartet auf diesem Gerät, bis dein Journal bestätigt, dass es jede Datei behält.
+site.featurescustody.whatasolstoneapptakesinwaits = was eine { $slot-1 }-App entgegennimmt, bleibt auf dem Gerät, bis dein Journal für jede Datei bestätigt, dass sie dort vorliegt.
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = was eine { $slot-1 }-App entgegennimmt, wartet auf diesem Gerät, bis dein Journal bestätigt, dass es jede Datei behält. erst dann wird die Kopie entfernt. alles, was dein Journal nicht bestätigt hat, bleibt liegen und geht später noch einmal.
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = was eine { $slot-1 }-App entgegennimmt, bleibt auf dem Gerät, bis dein Journal für jede Datei bestätigt, dass sie dort vorliegt. erst dann wird die Kopie entfernt. unbestätigte Dateien bleiben liegen und werden später erneut gesendet.
 
-site.featurescustody.whatthewatchtakesinstayson = was die Uhr entgegennimmt, bleibt an deinem Handgelenk, bis es sicher auf deinem Telefon ist und dein Telefon das gesagt hat, und geht unter derselben Regel weiter in dein Journal.
+site.featurescustody.whatthewatchtakesinstayson = was die Uhr entgegennimmt, bleibt an deinem Handgelenk, bis es sicher auf deinem Telefon angekommen ist und dein Telefon das bestätigt hat. unter derselben Regel geht es weiter in dein Journal.
 
-site.featurescustody.writtenalreadyheldreceivednotwritten = geschrieben · bereits behalten · empfangen, nicht geschrieben
+site.featurescustody.writtenalreadyheldreceivednotwritten = geschrieben · bereits vorhanden · empfangen, nicht geschrieben
 
 site.featurescustody.yourjournal = dein Journal
 
@@ -2068,19 +2068,19 @@ site.featuresdevices.afolderonlyyouraccountcanopen = ein Ordner, den nur dein Ko
 
 site.featuresdevices.androidkeystore = { $slot-1 }-Keystore
 
-site.featuresdevices.apairinglinkonepressonthe = ein Kopplungslink, ein Druck auf demselben Computer oder die Befehlszeile.
+site.featuresdevices.apairinglinkonepressonthe = per Kopplungslink, mit einem Klick auf demselben Computer oder über die Befehlszeile.
 
-site.featuresdevices.apairinglinkoronepressfor = ein Kopplungslink oder ein Druck für ein Journal auf demselben Mac.
+site.featuresdevices.apairinglinkoronepressfor = per Kopplungslink oder mit einem Klick für ein Journal auf demselben Mac.
 
-site.featuresdevices.apairinglinkoronepresson = ein Kopplungslink oder ein Druck auf demselben PC.
+site.featuresdevices.apairinglinkoronepresson = per Kopplungslink oder mit einem Klick auf demselben PC.
 
-site.featuresdevices.apauseisonegestureawaywherever = eine Pause ist eine Geste entfernt, dort, wo das System deine Bedienelemente hinlegt.
+site.featuresdevices.apauseisonegestureawaywherever = zum Pausieren reicht eine Geste, wo auch immer das System deine Bedienelemente anzeigt.
 
 site.featuresdevices.appsyouleaveoutareblackedout = Apps, die du auslässt, werden vor dem Speichern geschwärzt, und ein Bildschirmbild mit einem Fenster, das die App nicht erkennt, wird ganz verworfen.
 
 site.featuresdevices.ascreenbroadcastyoustartyourselfthe = eine Bildschirmübertragung, die du selbst startest. das System beendet sie, wenn das Telefon gesperrt wird.
 
-site.featuresdevices.blackedoutdroppedwhenunsure = geschwärzt, verworfen, wenn unsicher
+site.featuresdevices.blackedoutdroppedwhenunsure = geschwärzt, im Zweifel verworfen
 
 site.featuresdevices.builtintothesolstoneappturnon = eingebaut in die { $slot-1 }-App. schalte Terminal ein.
 
@@ -2094,7 +2094,7 @@ site.featuresdevices.codepastelink = Code, einfügen, Link
 
 site.featuresdevices.controlcenterwidgetliveactivitysiri = Kontrollzentrum, Widget, Live-Aktivität, Siri
 
-site.featuresdevices.dailysignedwholepackage = täglich, signiertes ganzes Paket
+site.featuresdevices.dailysignedwholepackage = täglich, Paket vollständig signiert
 
 site.featuresdevices.dataprotectionkeychain = Datenschutz-Schlüsselbund
 
@@ -2114,7 +2114,7 @@ site.featuresdevices.encryptedpaddedtoonesizeandopened = verschlüsselt, auf ein
 
 site.featuresdevices.encryptedthroughyourphonespushservice = verschlüsselt, über den Push-Dienst deines Telefons
 
-site.featuresdevices.everyappshowsyourjournalsmark = jede App zeigt die mark deines Journals, und nichts geht an dein Journal, bis du sagst, dass es deins ist.
+site.featuresdevices.everyappshowsyourjournalsmark = jede App zeigt die mark deines Journals. sie sendet erst etwas an dein Journal, wenn du bestätigst, dass es deins ist.
 
 site.featuresdevices.everydisplay = jeder Bildschirm
 
@@ -2132,7 +2132,7 @@ site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 }, priv
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = aus dem Kontrollzentrum, einem Widget, der Live-Aktivität oder Siri.
 
-site.featuresdevices.fromthemenubarorashortcut = aus der Menüleiste oder über einen Kurzbefehl, für eine festgelegte Zeit oder bis du fortsetzt. sie bleibt über einen Neustart hinweg.
+site.featuresdevices.fromthemenubarorashortcut = über die Menüleiste oder einen Kurzbefehl, für eine festgelegte Zeit oder bis du fortsetzt. die Pause bleibt auch nach einem Neustart bestehen.
 
 site.featuresdevices.fromthenotificationorawidget = aus der Benachrichtigung oder einem Widget.
 
@@ -2176,7 +2176,7 @@ site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } sagt Apps nic
 
 site.featuresdevices.localnotices = lokale Hinweise
 
-site.featuresdevices.lockscreengate = Sperre am Sperrbildschirm
+site.featuresdevices.lockscreengate = Sperrbildschirm als Grenze
 
 site.featuresdevices.maindisplay = Hauptbildschirm
 
@@ -2184,7 +2184,7 @@ site.featuresdevices.menushortcutholds = Menü, Kurzbefehl; bleibt
 
 site.featuresdevices.mic = Mikrofon
 
-site.featuresdevices.micandthewatchs = Mikrofon und das der Uhr
+site.featuresdevices.micandthewatchs = das Mikrofon und das Mikrofon der Uhr
 
 site.featuresdevices.none = keine
 
@@ -2192,7 +2192,7 @@ site.featuresdevices.nopushnotifications = keine Push-Benachrichtigungen.
 
 site.featuresdevices.noseparatehandling = keine eigene Behandlung.
 
-site.featuresdevices.nothingistakenfromthelockscreen = nichts wird vom Sperrbildschirm genommen.
+site.featuresdevices.nothingistakenfromthelockscreen = vom Sperrbildschirm wird nichts entgegengenommen.
 
 site.featuresdevices.notifications = Benachrichtigungen
 
@@ -2200,7 +2200,7 @@ site.featuresdevices.notificationwidget = Benachrichtigung, Widget
 
 site.featuresdevices.notonandroid = nicht auf { $slot-1 }.
 
-site.featuresdevices.notoniphoneoripad = nicht auf { $slot-1 } oder { $slot-2 }.
+site.featuresdevices.notoniphoneoripad = weder auf { $slot-1 } noch auf { $slot-2 }.
 
 site.featuresdevices.notonlinuxanditsaysso = nicht auf { $slot-1 }, und sie sagt das
 
@@ -2236,7 +2236,7 @@ site.featuresdevices.signeddebrpmortarball = signiertes deb, rpm oder Tarball
 
 site.featuresdevices.signedintheapp = signiert, in der App
 
-site.featuresdevices.signedpackagesdebrpmoratarball = signierte Pakete (deb, rpm oder Tarball), geprüft anhand einer signierten Liste. mit install.sh wird täglich nach Aktualisierungen gesucht. die neue Version startet beim nächsten Journalstart. Pakete aus dem Repository aktualisiert dein System.
+site.featuresdevices.signedpackagesdebrpmoratarball = signierte Pakete (deb, rpm oder ein Tarball), geprüft anhand einer signierten Liste. bei Installation per install.sh wird täglich geprüft. die neue Version startet beim nächsten Start deines Journals. aus dem Paket-Repository kommen Aktualisierungen über die Systemaktualisierung.
 
 site.featuresdevices.signedupdatestheappchecksforitself = signierte Aktualisierungen, nach denen die App selbst sucht.
 
@@ -2258,7 +2258,7 @@ site.featuresdevices.theappsownnoticesshownon = die eigenen Hinweise der App, au
 
 site.featuresdevices.theappstore = der { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = der Schlüssel, mit dem ein Gerät dein Journal erreicht, verlässt es nie.
+site.featuresdevices.thekeyadeviceusestoreach = der Schlüssel, mit dem ein Gerät dein Journal erreicht, verlässt dieses Gerät nie.
 
 site.featuresdevices.themicrophone = das Mikrofon.
 
@@ -2272,7 +2272,7 @@ site.featuresdevices.thesystemleavesouttheappsyou = das System lässt die Apps, 
 
 site.featuresdevices.throughpulseaudioorpipewire = über PulseAudio oder PipeWire.
 
-site.featuresdevices.throughthedesktopsscreensharingportal = über das Bildschirmfreigabe-Portal des Schreibtischs auf Wayland oder direkt auf X11.
+site.featuresdevices.throughthedesktopsscreensharingportal = über das Bildschirmfreigabe-Portal der Desktop-Umgebung unter Wayland oder direkt unter X11.
 
 site.featuresdevices.tmuxintheapp = tmux, in der App
 
@@ -2304,7 +2304,7 @@ site.featuresdevices.yourterminal = dein Terminal
 
 site.featuresdevices.yourtmuxsessionscomeintoyourjournal = deine tmux-Sitzungen kommen als Text in dein Journal, ohne Bildschirmfotos, über die { $slot-1 }-App.
 
-site.featuresevidence.acallwitheachlineattributedto = ein Gespräch, bei dem jede Zeile einem Sprecher zugeordnet ist
+site.featuresevidence.acallwitheachlineattributedto = ein Anruf mit Sprecherangabe zu jeder Zeile
 
 site.featuresevidence.acallwithhisbrothertwovoices = ein Gespräch mit seinem Bruder: zwei Stimmen, jede Zeile mit ihrer eigenen.
 
@@ -2316,25 +2316,25 @@ site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }Korr
 
 site.featuresevidence.featuresremembering = { $slot-1 }Funktionen{ $slot-2 } / Erinnern
 
-site.featuresevidence.fromademojournalwewrotea = aus einem Demo-Journal, das wir geschrieben haben: ein Jahr im Leben von William Shakespeare, 1595, auf Daten von 2025 gelegt, im Dokudrama-Stil. { $slot-1 }das ganze Journal ist öffentlich{ $slot-2 }, damit du die Tage hinter diesen Bildschirmen lesen kannst.
+site.featuresevidence.fromademojournalwewrotea = aus einem Demo-Journal, das wir geschrieben haben: ein Jahr aus William Shakespeares Leben, 1595, festgehalten unter den Daten von 2025 im Dokudrama-Stil. { $slot-1 }das ganze Journal ist öffentlich{ $slot-2 }, sodass du die Tage zu den Bildschirmfotos nachlesen kannst.
 
-site.featuresevidence.howanimportedtranscriptkeepsitsown = wie ein importiertes Transkript seine eigenen Wörter und Zeiten behält
+site.featuresevidence.howanimportedtranscriptkeepsitsown = wie ein importiertes Transkript seine Wörter und Zeitangaben behält
 
 site.featuresevidence.howaquoteiscopiedexactly = wie ein Zitat genau kopiert wird
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = wie dein Journal das, was du hinzufügst, seine Zusammenfassung davon und deine Korrekturen getrennt behält.
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }importierte Transkripte.{ $slot-2 } die Wörter und die Zeiten kommen aus der Datei. ein paar gängige Formate werden erkannt, und alles andere kommt im Ganzen an, als ohne Zeit markiert, statt dass ihm erfundene Zeiten gegeben werden. dein Journal darf Themen und den Rahmen hinzufügen, sonst nichts.
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }importierte Transkripte.{ $slot-2 } die Wörter und Zeitangaben stammen aus der Datei. einige gängige Formate werden erkannt. alles andere wird vollständig übernommen und als Transkript ohne Zeitangaben gekennzeichnet. es werden keine Zeiten erfunden. dein Journal kann Themen und den Schauplatz ergänzen, mehr nicht.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } und { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }wer was gesagt hat, und warum deine Antwort bei ihrer Zeile bleibt{ $slot-8 }
 
 site.featuresevidence.meetingsandacallfromthedemo = Treffen und ein Gespräch aus dem Demo-Jahr, Schicht für Schicht. jede Schicht ist mit dem beschriftet, was sie geschrieben hat, damit klar bleibt, welcher Teil woher kommt.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22. Oktober, in deinen eigenen Worten, als von dir korrigiert markiert. die Zusammenfassung, die Personen und die Woche folgen ihr, und du kannst die Korrektur später entfernen.
+site.featuresevidence.n22octoberinyourownwordsmarked = 22. Oktober, in deinen eigenen Worten, als von dir korrigiert markiert. die Korrektur fließt in die Zusammenfassung, die Personen und die Woche ein. du kannst sie später entfernen.
 
 site.featuresevidence.n6december840thewordsas = 6. Dezember, 8:40. die Wörter, wie transkribiert.
 
-site.featuresevidence.n840thenamesiniteach = 8:40: die Namen darin, jeder mit einer Zeile, vom Journal geschrieben und getrennt von den Wörtern behalten.
+site.featuresevidence.n840thenamesiniteach = 8:40: die Namen dazu, jeweils mit einer Zeile. das Journal hat sie notiert und getrennt vom Wortlaut aufbewahrt.
 
 site.featuresevidence.namesfromameetingeachwitha = Namen aus einem Treffen, jeder mit einer Zeile
 
@@ -2364,7 +2364,7 @@ site.featuresevidence.whereanagentsnoteslive = wo die Notizen eines Agenten lieg
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = wer es gesagt hat{ $slot-1 }{ $slot-2 }deine gespeicherte Stimme zuerst{ $slot-3 }, dann wer eingeladen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } deine gespeicherte Stimme zuerst, dann der Kontext, etwa wer eingeladen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest. wenn zwei Stimmen zu nah sind, bleibt die Zeile ohne Namen. zu sagen, wer eine Zeile gesprochen hat, gilt für diese Zeile und wird nie zum Beleg über die Stimme.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann der Kontext, etwa wer eingeladen war, danach Stimmen, die du benannt hast. nur für den Rest nimmt das Journal seine beste Schätzung. wenn sich zwei Stimmen zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
 
 site.featuresevidence.yourcorrectionyou = deine Korrektur{ $slot-1 }du{ $slot-2 }
 
@@ -2384,7 +2384,7 @@ site.index.howyourjournalworks = wie dein Journal funktioniert
 
 site.index.howyourjournalworksin = wie dein Journal funktioniert, in drei Teilen
 
-site.index.itsearlysowhen = es ist früh, wenn du also an eine raue Kante stößt, { $slot-1 }sag es mir{ $slot-2 }.
+site.index.itsearlysowhen = wir stehen noch am Anfang. wenn etwas nicht rundläuft, { $slot-1 }sag es mir{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
 
@@ -2408,7 +2408,7 @@ site.index.readbackanydaywhat = lies einen beliebigen Tag nach: was du getan has
 
 site.index.readthecode = den Code lesen
 
-site.index.solpbcacompanyofone = { $slot-1 }, eine Firma aus einer Person
+site.index.solpbcacompanyofone = { $slot-1 }, ein Unternehmen aus einer einzigen Person
 
 site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } ist eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal, ein quelloffenes Gedächtnis, lokal zuerst, von dem aus die Agenten, die du nutzt, arbeiten können. { $slot-3 } wird auf deinen eigenen Geräten installiert. dein Journal ist immer privat, nur deins.
 
@@ -2438,17 +2438,17 @@ site.index.whatgoesin = was eingeht
 
 site.index.whatyourjournalrecorded = was dein Journal festgehalten hat
 
-site.index.youcansafelyletan = du kannst einen Agenten, den du wählst, ohne Risiko aus deinem Journal lesen lassen, und dein Journal behält einen Datensatz über alles, was er abgefragt hat.
+site.index.youcansafelyletan = du kannst einem Agenten deiner Wahl sicher Lesezugriff auf dein Journal geben. dein Journal bewahrt einen Datensatz über alles auf, was der Agent abgefragt hat.
 
 site.index.yourdays = deine Tage
 
-site.index.yourdigitallifeshouldbelong = dein digitales Leben sollte dir gehören, auch wenn Agenten daraus arbeiten. ich baue { $slot-1 }, damit das wahr wird.
+site.index.yourdigitallifeshouldbelong = dein digitales Leben sollte dir gehören, auch wenn Agenten damit arbeiten. dafür entwickle ich { $slot-1 }.
 
-site.index.yourowndevicesdothe = das Behalten tun deine eigenen Geräte. du wählst, was du teilst, von deinem Bildschirm und deinem Audio bis zu den Orten, an die du gehst, und alles davon geht in dein privates Journal, nur von dir gehostet.
+site.index.yourowndevicesdothe = deine eigenen Geräte bewahren auf, was du teilst. du wählst, was du teilst, von deinem Bildschirm und deinen Audiodaten bis zu den Orten, an die du gehst. alles geht in dein privates Journal, das allein du hostest.
 
 site.install.addthesignedrepositoryforyourdistribution = füge das signierte Repository für deine Distribution hinzu. das Paket { $slot-1 } installiert sowohl dein Journal ({ $slot-2 }) als auch die Desktop-App ({ $slot-3 }). für nur eines installiere stattdessen { $slot-4 } oder { $slot-5 }.
 
-site.install.alreadyhaveoneaddthesolstoneapp = schon eines da? füge die { $slot-1 }-App auf einem anderen Computer oder deinem Telefon hinzu.
+site.install.alreadyhaveoneaddthesolstoneapp = du hast schon ein Journal? füge die { $slot-1 }-App auf einem anderen Computer oder deinem Telefon hinzu.
 
 site.install.alreadyhavesolstonefortmux = schon { $slot-1 } für tmux? auf einem Mac, oder wenn du es von Hand nach seiner Anleitung eingerichtet hast, füge die { $slot-2 }-App hinzu und schalte das Terminal ein; sie fragt, bevor sie es hineinverschiebt. sonst, auf { $slot-3 }, führe { $slot-4 } aus, und sie fragt, bevor sie es in die { $slot-5 }-App verschiebt. kein { $slot-6 }-Befehl auf diesem Computer? führe stattdessen { $slot-7 } aus.
 
@@ -2464,7 +2464,7 @@ site.install.copyisunavailablehereselectthetext = Kopieren ist hier nicht mögli
 
 site.install.getthejournalforwindows = das Journal für { $slot-1 } holen
 
-site.install.ifyouinstalledonlyonepackagerun = wenn du nur ein Paket installiert hast, führe nur seine Hälfte dieses Befehls aus. deine Paketverwaltung aktualisiert, was du installiert hast, wann immer du dein System aktualisierst.
+site.install.ifyouinstalledonlyonepackagerun = wenn du nur ein Paket installiert hast, führe nur den Teil des Befehls für dieses Paket aus. deine Paketverwaltung aktualisiert es bei jeder Systemaktualisierung.
 
 site.install.iosoripados26orlaterfree = iOS oder iPadOS 26 oder neuer. kostenlos im { $slot-1 }, wo es als { $slot-2 } gelistet ist.
 
@@ -2478,7 +2478,7 @@ site.install.ondebianorubuntu = auf Debian oder Ubuntu:
 
 site.install.onfedoraorrhel = auf Fedora oder RHEL:
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }auf { $slot-2 }:{ $slot-3 } ab journal 2.0.82 prüft eine Installation aus { $slot-4 } einmal am Tag auf eine neue Version und installiert sie im Hintergrund (eine neue Installation schaltet das ein, eine bestehende fragt dich einmal in deinem Journal), und dein Journal wird nie neu gestartet: die neue Version startet beim nächsten Start deines Journals. um sofort zu aktualisieren, führe { $slot-5 } aus; um die tägliche Prüfung auszuschalten, führe { $slot-6 } aus. wenn du aus dem Paket-Repository installiert hast, aktualisiere mit { $slot-7 }, { $slot-8 } oder { $slot-9 } und führe dann { $slot-10 } aus. { $slot-11 }Anleitung zur Aktualisierung des Journals{ $slot-12 }.
+site.install.onlinuxfromjournal2082 = { $slot-1 }auf { $slot-2 }:{ $slot-3 } ab Journal 2.0.82 sucht eine Installation über { $slot-4 } einmal täglich nach einer neuen Version und installiert sie im Hintergrund. bei einer Neuinstallation ist das an, bei einer bestehenden Installation fragt dich dein Journal einmal. es startet dein Journal nie neu. die neue Version läuft erst beim nächsten Start deines Journals. führe für ein sofortiges Update { $slot-5 } aus. schalte die tägliche Prüfung mit { $slot-6 } aus. hast du über das Paket-Repository installiert, aktualisiere mit { $slot-7 }, { $slot-8 } oder { $slot-9 } und führe dann { $slot-10 } aus. { $slot-11 }Anleitung zur Aktualisierung des Journals{ $slot-12 }.
 
 site.install.onopensuse = auf openSUSE:
 
@@ -2508,11 +2508,11 @@ site.install.step6 = Schritt 6
 
 site.install.systempackagesputtheprogramsinusr = Systempakete legen die Programme nach { $slot-1 } und überlassen die Dienste deines Systemkontos dir. nach dem Installieren richte dein Journal ein und starte die Desktop-App aus deinem eigenen Systemkonto:
 
-site.install.theinstallerverifiesreleaseswith = das Installationsprogramm überprüft Veröffentlichungen mit { $slot-1 } und lädt eine angeheftete Kopie herunter, wenn du sie nicht hast. dein Journal braucht außerdem die { $slot-2 }-Laufzeitumgebung deines Systems: { $slot-3 }, { $slot-4 } oder { $slot-5 }. wenn sie fehlt, zeigt dir das Installationsprogramm, wie du sie hinzufügst.
+site.install.theinstallerverifiesreleaseswith = das Installationsprogramm überprüft Veröffentlichungen mit { $slot-1 }. falls es fehlt, lädt das Programm eine Kopie in einer fest vorgegebenen Version herunter. dein Journal braucht außerdem die { $slot-2 }-Laufzeitumgebung deines Systems: { $slot-3 }, { $slot-4 } oder { $slot-5 }. fehlt sie, zeigt dir das Installationsprogramm, wie du sie hinzufügst.
 
 site.install.thejournalrunsonwindows1022h2 = das Journal läuft auf { $slot-1 } 10 (22H2) oder 11 auf x86_64 (Intel oder AMD, in den Einstellungen von { $slot-2 } als x64 gezeigt) oder auf { $slot-3 } 11 auf arm64 (in den Einstellungen von { $slot-4 } als ARM-basiert gezeigt). zum Installieren brauchst du keinen Administratorzugriff.
 
-site.install.thenopensolstonefromyour = dann öffne { $slot-1 } aus deinem App-Menü. wenn dein Journal auf diesem Computer liegt, findet der Tab { $slot-2 }journal{ $slot-3 } es, und ein Druck verbindet. liegt ein Journal auf einem anderen Computer, öffne { $slot-4 }Netzwerk{ $slot-5 } in diesem Journal, wähle { $slot-6 }ein Gerät koppeln{ $slot-7 }, um einen Kopplungs-Link zu machen, und füge ihn im Tab ein, oder öffne den Link und wähle { $slot-8 }in der { $slot-9 }-App öffnen{ $slot-10 }. wenn { $slot-11 } sich nicht aus deinem App-Menü öffnet, listet { $slot-12 }die Anleitung zur { $slot-13 }-App{ $slot-14 } die Pakete, die sie braucht, und sie behandelt auch die Kopplung aus einem Terminal.
+site.install.thenopensolstonefromyour = öffne dann { $slot-1 } aus dem App-Menü. liegt dein Journal auf diesem Computer, findet es der Tab { $slot-2 }Journal{ $slot-3 }, und ein Klick stellt die Verbindung her. liegt es auf einem anderen Computer, öffne dort im Journal { $slot-4 }Netzwerk{ $slot-5 }. wähle { $slot-6 }Gerät koppeln{ $slot-7 }, um einen Kopplungslink zu erstellen, und füge ihn im Tab ein. du kannst den Link auch öffnen und { $slot-8 }in der { $slot-9 }-App öffnen{ $slot-10 } wählen. wenn sich { $slot-11 } nicht aus dem App-Menü öffnen lässt, nennt { $slot-12 }die Anleitung zur { $slot-13 }-App{ $slot-14 } die nötigen Pakete. sie erklärt auch die Kopplung über ein Terminal.
 
 site.install.thesolstoneappforlinux = die { $slot-1 }-App für { $slot-2 }
 
