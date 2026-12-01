@@ -1870,7 +1870,7 @@ site.features.twoiconstwocolorsandtwowords = due icone, due colori e due parole,
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = due icone, due colori e due parole, calcolati sul tuo dispositivo. se qualcuno sostituisse il tuo { $slot-1 }link di abbinamento{ $slot-2 }, vedresti una marca che non è la tua.
 
-site.features.whatadevicetookinthathasn = ciò che il dispositivo ha preso e non è ancora nel diario passa al prossimo diario a cui lo accoppi, quando { $slot-1 }confermi che è tuo{ $slot-2 }.
+site.features.whatadevicetookinthathasn = ciò che il dispositivo ha preso e non è ancora nel diario passa al prossimo diario a cui lo abbini, quando { $slot-1 }confermi che è tuo{ $slot-2 }.
 
 site.features.whateachapptookinwaitson = ciò che ogni app ha preso { $slot-1 }resta sul dispositivo{ $slot-2 } finché non { $slot-3 }confermi la marca{ $slot-4 }. se non corrisponde, non parte nulla.
 
@@ -1994,7 +1994,7 @@ site.featurescustody.howyourjournalcheckseachfileand = come il tuo diario contro
 
 site.featurescustody.iftheconnectiondrops = se la connessione si interrompe
 
-site.featurescustody.ifyouunpairormovetoanother = se disaccoppi il dispositivo o passi a un altro diario, ciò che è in attesa va al prossimo diario a cui accoppi il dispositivo, quando confermi { $slot-1 }la sua marca{ $slot-2 }.
+site.featurescustody.ifyouunpairormovetoanother = se dissoci il dispositivo o passi a un altro diario, ciò che è in attesa va al prossimo diario a cui abbini il dispositivo, quando confermi { $slot-1 }la sua marca{ $slot-2 }.
 
 site.featurescustody.inyourjournal = nel tuo diario
 
