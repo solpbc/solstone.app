@@ -3642,7 +3642,7 @@ site.releases.releasenotesforthesolstoneappforx0be66cb8 = Versionshinweise für 
 
 site.releases.releasenotesforthesolstoneappon = Versionshinweise für die { $slot-1 }-App auf { $slot-2 } und { $slot-3 }, in klarer Sprache. Änderungen an Kopplung und Abgleich.
 
-site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Desktop-Integration und am Abgleich.
+site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Schreibtischintegration und am Abgleich.
 
 site.releases.releasenotesforthesolstonewindowsapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen am Installationsprogramm, am Infobereich, an den Einstellungen und an der automatischen Aktualisierung.
 
@@ -3668,7 +3668,7 @@ site.releases.thesearetheiphoneappsown = hier stehen die Änderungen an der { $s
 
 site.releases.thesearethejournalsownchanges = das sind die eigenen Änderungen des Journals auf dem Mac: dein Journal, sein Fenster und seine Aktualisierungen.
 
-site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Desktop-Integration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Desktop.
+site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Schreibtischintegration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Schreibtisch.
 
 site.releases.thesearethemacappsown = das sind die eigenen Änderungen der Mac-App: Installationsprogramm, Menüleiste, Einstellungen und automatische Aktualisierung. die { $slot-1 }-App läuft auf deinem Mac.
 
