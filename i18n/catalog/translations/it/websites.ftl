@@ -3720,7 +3720,7 @@ site.skill.solstoneinstallation = installazione di { $slot-1 }
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = la guida comprende piattaforme, prerequisiti, installazione, configurazione iniziale, verifica del servizio, l'installazione dell'app di { $slot-1 } su altri dispositivi e il passaggio a una persona.
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge la skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge lo skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **configura:** su { $slot-1 }, segui la pagina di configurazione iniziale che stampa il programma di installazione. su { $slot-2 }, apri journal dal menu Start. su mac, apri l'app del diario. lascia che chi tiene il diario completi la configurazione iniziale.
 
