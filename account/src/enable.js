@@ -1,3 +1,4 @@
+import { recoverableRootForEnable } from './spb-closure.js';
 import { createRestoreGrant } from './spb-restore-grant.js';
 import {
   base64UrlDecode,
@@ -75,8 +76,8 @@ import {
   reconcileSmeEntitlement,
 } from './sme-entitlement.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
-import { SPB_HOSTED_SERVICE, reconcileSpbEntitlement } from './spb-entitlement.js';
-import { prefixFor } from './spb-broker.js';
+import { isSpbEntitledToServe, SPB_HOSTED_SERVICE, reconcileSpbEntitlement } from './spb-entitlement.js';
+import { repositoryPrefix } from './spb-broker.js';
 import { mintScopedCredential } from './r2-credential.js';
 import { listObjectsV2 } from './s3.js';
 import {
@@ -455,7 +456,9 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const enrollment = await env.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
     .bind(accountId, instance).first();
   const repositoryGeneration = enrollment?.repository_generation ?? null;
-  const prefix = prefixFor(accountId, instance, repositoryGeneration);
+  const reclaim = isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env) && proof.kind === 'supplied'
+    ? await recoverableRootForEnable(req, env, accountId, instance, nowMs) : null;
+  const prefix = reclaim?.prefix ?? await repositoryPrefix(env.DB, accountId, instance, repositoryGeneration);
   const payload = {
     broker_endpoint: origin,
     account_id: accountId,
@@ -469,7 +472,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const bound = await upsertSpbBinding(env.DB, {
-      accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, allowReplacement: proof.kind === 'supplied',
+      accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, reclaim, allowReplacement: proof.kind === 'supplied',
       handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
     });
     if (!bound) {
@@ -528,7 +531,7 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
        LEFT JOIN spb_enrollments e USING(account_id, instance_id)
        WHERE b.account_id = ? AND b.instance_id = ?`
     ).bind(session.account_id, selected.instanceId).first();
-    if (!binding || binding.created_at !== selected.createdAt || prefixFor(session.account_id, selected.instanceId, binding.repository_generation) !== selected.prefix) {
+    if (!binding || binding.created_at !== selected.createdAt || await repositoryPrefix(env.DB, session.account_id, selected.instanceId, binding.repository_generation) !== selected.prefix) {
       return handleSpbRestoreResolution({ req, env, nonce, accountId: session.account_id, csrf });
     }
     const brokerToken = await createRestoreGrant(env, {
@@ -589,7 +592,7 @@ async function renderSpbRestoreResolution({ req, env, nonce, accountId, csrf, re
 
 async function resolveSpbBindingRestore({ env, accountId, binding, nowMs }) {
   const instanceId = binding.instance_id;
-  const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
+  const prefix = await repositoryPrefix(env.DB, accountId, instanceId, binding.repository_generation);
   const credential = await mintScopedCredential(env, {
     prefix,
     scope: 'restore',

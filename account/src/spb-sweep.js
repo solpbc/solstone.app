@@ -8,7 +8,7 @@ import {
   listMultipartUploads,
   listObjectsV2,
 } from './s3.js';
-import { prefixFor } from './spb-broker.js';
+import { repositoryPrefix } from './spb-broker.js';
 
 export const LAPSE_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 const DELETE_BATCH_SIZE = 1000;
@@ -59,7 +59,7 @@ export async function runSpbEraseJobs(env,ctx,nowMs=Date.now(),{receipt,reportLa
         WHERE id=? AND verified_at IS NULL AND coalesce(lease_until,0)<=?`)
         .bind(lease, nowMs + 10 * 60 * 1000, binding.id, nowMs).run();
       if (!claimed.meta.changes) continue;
-      const prefix = prefixFor(accountId, instanceId, binding.repository_generation);
+      const prefix = await repositoryPrefix(env.DB, accountId, instanceId, binding.repository_generation);
       const cred = await mintScopedCredential(env, {
         prefix,
         scope: 'maintenance',

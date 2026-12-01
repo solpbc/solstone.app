@@ -4,7 +4,7 @@ import { accountIsOpen, getPasskeyCredential, listSpbEraseOptions, writeDeadline
 import { buildPasskeyAuthenticationOptions, verifyPasskeyAssertion } from './passkey.js';
 import { strictDeletionOriginAllowed, checkProofRateLimit } from './deletion.js';
 import { runSpbEraseJobs } from './spb-sweep.js';
-import { prefixFor } from './spb-broker.js';
+import { repositoryPrefix } from './spb-broker.js';
 import { mintScopedCredential } from './r2-credential.js';
 import { signedR2Fetch } from './s3.js';
 import { requireSignedInSession } from './settings.js';
@@ -94,7 +94,7 @@ export async function handleBackupErasure(req, env, step, ctx) {
     // An older client can rotate its repository password before it learns
     // to update this public verifier. Check only the exact opaque key ID.
     if (!/^[0-9a-f]{64}$/.test(binding.recovery_key_object)) return changed();
-    const prefix = prefixFor(account, instance, binding.repository_generation) + 'keys/' + binding.recovery_key_object;
+    const prefix = await repositoryPrefix(env.DB, account, instance, binding.repository_generation) + 'keys/' + binding.recovery_key_object;
     const storage = await mintScopedCredential(env, { prefix, scope: 'restore' });
     const object = await signedR2Fetch(env, storage, { method: 'HEAD', key: prefix });
     if (object.status === 404) return changed();

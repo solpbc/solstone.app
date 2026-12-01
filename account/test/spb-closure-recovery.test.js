@@ -1,10 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 import worker from '../src/index.js';
+import { upsertSpbBinding } from '../src/db.js';
 import { captureDeletionSnapshotForAccount } from '../src/deletion.js';
 import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
 import { closureBackupSchedule, sweepClosureBackups } from '../src/spb-closure.js';
 import { contractService, installS3FetchMock, makeTestEnv, resetDb, seedAccount, seedAccountEmail, seedOtp,
-  seedSpbBinding, TEST_CSRF } from './helpers.js';
+  seedEntitlement, seedSession, seedSpbBinding, TEST_CSRF } from './helpers.js';
 
 const DAY = 86400000;
 const start = 1710000000000;
@@ -54,6 +56,51 @@ describe('backup-only sign-in after account closure', () => {
       {instance_id:'unknown',disposition:'protected',deadline_at:start+30*DAY},
     ]);
   });
+  it('reconnects an entitled replacement sign-in to the original bytes only after mailbox and journal proof',async () => {
+    const replacement = await seedAccount({email:'new-owner@example.com',testEnv:env});
+    const session = await seedSession(replacement.accountId,{testEnv:env});
+    await seedEntitlement({accountId:replacement.accountId,service:'spb_hosted'});
+    const key = await generateReachKeyPair();
+    const oldPrefix = 'users/old-sign-in/repositories/retained/';
+    await env.DB.prepare(`INSERT INTO spb_closure_backups
+      (id,operation_id,instance_id,prefix,mailbox_hashes,available_until) VALUES('retained','closure',?,?,?,?)`)
+      .bind(key.instanceId,oldPrefix,JSON.stringify([replacement.addressLowerHash]),start+DAY).run();
+    const nonce = '7'.repeat(52);
+    const assertion = await mintHomeReachAssertion({instanceId:key.instanceId,privateKey:key.privateKey,
+      claims:{scope:'services.enable',service:'spb',nonce}});
+    const confirm = (cookie,proof) => worker.fetch(new Request(origin+'/enable/backup/confirm',{
+      method:'POST',headers:{Cookie:cookie,Origin:origin},body:new URLSearchParams({csrf:TEST_CSRF,
+        action:'allow',instance:key.instanceId,nonce,...(proof ? {assertion,ca_pubkey:key.publicKeyPem} : {})}),
+    }),env);
+    expect((await confirm(session.cookie,true)).status).toBe(409);
+    const cookie = session.cookie+'; '+await signIn(replacement.emailLower);
+    expect((await confirm(cookie,false)).status).toBe(409);
+    // Even when the consent page already observed an active subscription,
+    // a withdrawal before its write must leave the held repository intact.
+    await env.DB.prepare("UPDATE entitlements SET status='canceled' WHERE account_id=?").bind(replacement.accountId).run();
+    expect(await upsertSpbBinding(env.DB, {
+      accountId: replacement.accountId, instanceId:key.instanceId, tokenHash:'stale-writer',
+      nowMs:start, reclaim:{id:'retained',prefix:oldPrefix,mailbox:replacement.addressLowerHash},
+    })).toBe(false);
+    expect(await env.DB.prepare("SELECT id FROM spb_closure_backups").first()).toEqual({id:'retained'});
+    await env.DB.prepare("UPDATE entitlements SET status='active' WHERE account_id=?").bind(replacement.accountId).run();
+    expect((await confirm(cookie,true)).status).toBe(200);
+    const handoff = await (await worker.fetch(new Request(origin+'/handoff/backup?nonce='+nonce),env)).json();
+    expect(handoff.prefix).toBe(oldPrefix);
+    expect(await env.DB.prepare('SELECT 1 FROM spb_closure_backups').first()).toBeNull();
+    vi.setSystemTime(start+2*DAY);
+    const response = await worker.fetch(new Request(origin+'/backup/credentials',{method:'POST',
+      headers:{Authorization:'Bearer '+handoff.broker_token,'Content-Type':'application/json'},body:JSON.stringify({scope:'backup'})}),env);
+    expect(response.status).toBe(200);
+    expect((await response.json()).prefix).toBe(oldPrefix);
+    const next = Date.now();
+    await env.DB.prepare(`INSERT INTO account_deletions
+      (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash)
+      VALUES ('second',?,'requested',?,?,?,'second-receipt')`).bind(replacement.accountId,next,next+3*DAY,next).run();
+    expect(await captureDeletionSnapshotForAccount(env,replacement.accountId,'second')).toBe(true);
+    expect(await env.DB.prepare('SELECT prefix, available_until FROM spb_closure_backups').first())
+      .toEqual({prefix:oldPrefix,available_until:next+30*DAY});
+  });
   it('recovers on day ten after the old account is erased, without enabling signups or creating an account',async () => {
     await binding('older',10,'original-repository');
     await seedAccountEmail({accountId,address:'pending@example.com',testEnv:env});
@@ -64,6 +111,9 @@ describe('backup-only sign-in after account closure', () => {
     expect(await captureDeletionSnapshotForAccount(env,accountId,'test')).toBe(false);
     const hold = await env.DB.prepare('SELECT * FROM spb_closure_backups').first();
     expect(hold.prefix).toBe('users/'+accountId+'/repositories/original-repository/');
+    vi.setSystemTime(start+2*DAY);
+    expect((await (await call('options',await signIn(email))).json()).backups).toEqual([]);
+    expect((await call('access',await signIn(email),hold.id)).status).toBe(404);
     const queried = [];
     installS3FetchMock(env,{default:async ({method,url}) => {
       queried.push(url.searchParams.get('prefix'));

@@ -651,6 +651,18 @@ CREATE TABLE spb_closure_backups (
   mailbox_hashes TEXT NOT NULL CHECK (json_valid(mailbox_hashes)),
   available_until INTEGER NOT NULL,
   retry_at INTEGER NOT NULL DEFAULT 0,
-  lease_id TEXT
+  lease_id TEXT,
+  original_started_at INTEGER
 );
 CREATE INDEX idx_spb_closure_due ON spb_closure_backups(available_until, retry_at);
+
+-- An owner who proves their restored journal may reconnect its existing
+-- ciphertext to a new sign-in. Later repository generations use fresh roots.
+CREATE TABLE spb_reconnected_roots (
+  account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+  instance_id TEXT NOT NULL,
+  generation TEXT NOT NULL,
+  prefix TEXT NOT NULL,
+  original_started_at INTEGER,
+  PRIMARY KEY (account_id,instance_id,generation)
+);

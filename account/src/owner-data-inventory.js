@@ -263,8 +263,11 @@ const TABLES = [
     omitted('token_hash', t('account.transparency.brokerauthenticationhash')),
     exported('lapsed_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 130, description: t('account.transparency.journalsconnectedencryptedbackup') }),
+  table('spb_reconnected_roots', 'account_id', 'direct_owner_purge', 'deletion_machinery', [
+    ...['account_id','instance_id','generation','prefix','original_started_at'].map(field => omitted(field, t('account.transparency.brokerstoragecoordinate'))),
+  ], { deletionOrder: 133, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_closure_backups', 'verified_email_derived', 'deliberately_retained', 'retained_only', [
-    ...['id','operation_id','instance_id','prefix','mailbox_hashes','available_until','retry_at','lease_id']
+    ...['id','operation_id','instance_id','prefix','mailbox_hashes','available_until','retry_at','lease_id','original_started_at']
       .map(field => retained(field, t('account.transparency.journalsconnectedencryptedbackup'))),
   ], { description: t('account.transparency.journalsconnectedencryptedbackup'),
     retainedMechanics: { has_expires_at: true, expiry_field: 'available_until' } }),

@@ -1,11 +1,13 @@
 import { writeDeadline } from './db.js';
 import { decryptEmail, encryptEmail } from './crypto.js';
-import { prefixFor } from './spb-broker.js';
+import { repositoryPrefix } from './spb-broker.js';
 import { mintScopedCredential } from './r2-credential.js';
 import { drainMultipartUploads, drainObjects, LAPSE_RETENTION_MS } from './spb-sweep.js';
 import { listMultipartUploads, listObjectsV2 } from './s3.js';
 
 const DAY = 86400000;
+export const ACCOUNT_CANCELLATION_WINDOW_MS = 3 * DAY;
+const RECOVERY_AFTER_CANCELLATION_MS = LAPSE_RETENTION_MS - ACCOUNT_CANCELLATION_WINDOW_MS;
 const PROOF_COOKIE = '__Host-backup-reclaim';
 const COOKIE_PATH = '; HttpOnly; Secure; SameSite=Strict; Path=/';
 const PROOF_TTL = 10 * 60;
@@ -27,7 +29,7 @@ export async function closureBackupSchedule(env, accountId, { signingPasskeyCrea
       deadline_at: row.accepted_at ?? row.lapsed_at + LAPSE_RETENTION_MS };
     const protectedBackup = !qualifies;
     return { instance_id: row.instance_id, disposition: protectedBackup ? 'protected' : 'ordinary',
-      deadline_at: requestedAt + (protectedBackup ? 30 : 3) * DAY };
+      deadline_at: requestedAt + (protectedBackup ? LAPSE_RETENTION_MS : ACCOUNT_CANCELLATION_WINDOW_MS) };
   });
 }
 
@@ -49,16 +51,16 @@ export function claimClosureLapses(db, accountId, requestedAt, graceDays) {
 // cannot independently recreate a recovery record.
 export function freezeBackupHolds(db, { operationId, holds, mailboxHashes }) {
   return db.prepare(`INSERT INTO spb_closure_backups
-      (id,operation_id,instance_id,prefix,mailbox_hashes,available_until)
+      (id,operation_id,instance_id,prefix,mailbox_hashes,available_until,original_started_at)
     SELECT lower(hex(randomblob(16))), d.operation_id,
       json_extract(j.value,'$.instance'),json_extract(j.value,'$.prefix'),?,
-      json_extract(j.value,'$.until')
+      json_extract(j.value,'$.until'),json_extract(j.value,'$.started')
     FROM account_deletions d, json_each(?) j WHERE d.operation_id=? AND d.phase='requested'`)
     .bind(JSON.stringify(mailboxHashes), JSON.stringify(holds), operationId);
 }
 
-export function backupHoldFor(accountId, row, deadline) {
-  return { instance: row.instance_id, prefix: prefixFor(accountId, row.instance_id, row.repository_generation), until: deadline };
+export async function backupHoldFor(db, accountId, row, deadline) {
+  return { instance: row.instance_id, prefix: await repositoryPrefix(db, accountId, row.instance_id, row.repository_generation), until: deadline, started: row.original_started_at };
 }
 
 export async function reclaimProofCookie(env, mailbox, now) {
@@ -76,6 +78,21 @@ async function verifiedMailbox(req, env, now) {
   return null;
 }
 
+// An account session and a recovered mailbox are distinct proofs. The native
+// enable ceremony separately proves possession of this journal's private key.
+export async function recoverableRootForEnable(req, env, accountId, instance, now) {
+  const mailbox = await verifiedMailbox(req, env, now);
+  if (!mailbox) return null;
+  const {results} = await env.DB.prepare(`SELECT h.id,h.prefix
+    FROM spb_closure_backups h WHERE h.instance_id=? AND h.available_until>? AND h.available_until-?<=?
+      AND h.lease_id IS NULL AND EXISTS (SELECT 1 FROM json_each(h.mailbox_hashes) WHERE value=?)
+      AND EXISTS (SELECT 1 FROM account_emails WHERE account_id=? AND address_lower_hash=? AND verified_at IS NOT NULL)
+      AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE account_id=? AND instance_id=?) LIMIT 2`)
+    .bind(instance,now,RECOVERY_AFTER_CANCELLATION_MS,now,mailbox,accountId,mailbox,accountId,instance).all();
+  if (results.length > 1) throw new Error('ambiguous recovery');
+  return results.length ? {...results[0], mailbox, graceSeconds: Number(env.RELAY_GRACE_DAYS || 14)*86400} : null;
+}
+
 function reply(body, status=200) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' } });
 }
@@ -90,7 +107,7 @@ export async function reclaimApi(req, env, now=Date.now()) {
     (SELECT 1 FROM json_each(mailbox_hashes) WHERE value = ?3)`;
   if (list) {
     const {results} = await env.DB.prepare(`SELECT id, instance_id, available_until
-      FROM spb_closure_backups WHERE ${eligible} ORDER BY available_until,instance_id`).bind(now,27*DAY,mailbox).all();
+      FROM spb_closure_backups WHERE ${eligible} ORDER BY available_until,instance_id`).bind(now,RECOVERY_AFTER_CANCELLATION_MS,mailbox).all();
     return reply({backups:results});
   }
   if (env.SPB_MINT_ENABLED !== 'true') return reply({},503);
@@ -98,7 +115,7 @@ export async function reclaimApi(req, env, now=Date.now()) {
   if (typeof body?.id !== 'string') return reply({},400);
   const nowSeconds = Math.floor(now / 1000);
   const hold = await env.DB.prepare(`SELECT prefix,available_until FROM spb_closure_backups
-    WHERE id=?4 AND ${eligible}`).bind(now,27*DAY,mailbox,body.id).first();
+    WHERE id=?4 AND ${eligible}`).bind(now,RECOVERY_AFTER_CANCELLATION_MS,mailbox,body.id).first();
   if (!hold) return reply({},404);
   const prefix = hold.prefix;
   const cred = await mintScopedCredential(env, {
