@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -33,20 +33,19 @@ async function withServer(bodies, fn) {
   }
 }
 
-function sourceFile(text) {
-  const path = join(mkdtempSync(join(tmpdir(), "install-gate-")), "install.sh");
-  writeFileSync(path, text);
-  return path;
-}
-
 // Resolves with {code, out} for any exit status, so a red gate can be asserted on.
 async function gate(source, urls, extra = []) {
-  const args = [SCRIPT, "--source-file", sourceFile(source), ...urls.flatMap((u) => ["--url", u]), ...extra];
+  const dir = mkdtempSync(join(tmpdir(), "install-gate-"));
+  const path = join(dir, "install.sh");
+  writeFileSync(path, source);
+  const args = [SCRIPT, "--source-file", path, ...urls.flatMap((u) => ["--url", u]), ...extra];
   try {
     const { stdout, stderr } = await run(process.execPath, args);
     return { code: 0, out: stdout + stderr };
   } catch (err) {
     return { code: err.code, out: (err.stdout ?? "") + (err.stderr ?? "") };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
   }
 }
 
