@@ -4,7 +4,7 @@ import worker from '../src/index.js';
 import { upsertSpbBinding } from '../src/db.js';
 import { captureDeletionSnapshotForAccount } from '../src/deletion.js';
 import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
-import { closureBackupSchedule, sweepClosureBackups } from '../src/spb-closure.js';
+import { closureBackupSchedule } from '../src/spb-closure.js';
 import { contractService, installS3FetchMock, makeTestEnv, resetDb, seedAccount, seedAccountEmail, seedOtp,
   seedEntitlement, seedSession, seedSpbBinding, TEST_CSRF } from './helpers.js';
 
@@ -148,7 +148,17 @@ describe('backup-only sign-in after account closure', () => {
     expect(Date.parse(lastGrant.expires_at)).toBe(start+30*DAY);
     vi.setSystemTime(start+30*DAY);
     expect((await call('access',later,hold.id)).status).toBe(404);
-    await sweepClosureBackups(env);
+    // An unrelated account cleanup failure must still surface to the scheduler,
+    // while allowing this independently due backup to be cleaned up.
+    const prepare = vi.spyOn(env.DB, 'prepare').mockImplementationOnce(() => {
+      throw new Error('account cleanup unavailable');
+    });
+    try {
+      await expect(worker.scheduled({cron:'*/15 * * * *'}, env, {}))
+        .rejects.toThrow('account cleanup unavailable');
+    } finally {
+      prepare.mockRestore();
+    }
     expect(queried.every(prefix => prefix===hold.prefix)).toBe(true);
     expect(queried.length).toBeGreaterThan(0);
     expect(await env.DB.prepare('SELECT 1 FROM spb_closure_backups').first()).toBeNull();

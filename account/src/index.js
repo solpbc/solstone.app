@@ -1215,12 +1215,17 @@ export default {
   },
   async scheduled(event, env, ctx) {
     if (event.cron === DELETION_CRON) {
-      await runAccountDeletionCoordinator(env);
-      await runSpbEraseJobs(env, ctx);
-      await runWithdrawalRecovery(env, ctx);
-      await runCancellationRecovery(env, ctx);
-      await runSolstoneMeOrphanDnsSweep(env);
-      await sweepClosureBackups(env);
+      try {
+        await runAccountDeletionCoordinator(env);
+        await runSpbEraseJobs(env, ctx);
+        await runWithdrawalRecovery(env, ctx);
+        await runCancellationRecovery(env, ctx);
+        await runSolstoneMeOrphanDnsSweep(env);
+      } finally {
+        // A retained repository has its own deadline, independent of the
+        // old account's billing, DNS or service-purge reconciliation.
+        await sweepClosureBackups(env);
+      }
     } else if (event.cron === SWEEP_CRON) {
       await runSpbLapseSweep(env, ctx);
     } else if (event.cron === RENEWAL_NOTICE_CRON) {
