@@ -3398,13 +3398,13 @@ site.pageintegrate.howmuchofyourjournal = wie viel von deinem Journal
 
 site.pageintegrate.inputs = Eingaben
 
-site.pageintegrate.integratewithsolstone = mit { $slot-1 } einbinden
+site.pageintegrate.integratewithsolstone = mit { $slot-1 } integrieren
 
-site.pageintegrate.integratewithsolstoneconnectanagentover = mit { $slot-1 } einbinden · einen Agenten über MCP verbinden
+site.pageintegrate.integratewithsolstoneconnectanagentover = mit { $slot-1 } integrieren · einen Agenten über MCP verbinden
 
 site.pageintegrate.itsownnotes = eigene Notizen
 
-site.pageintegrate.journaltextinwhatthetoolsreturn = Journaltext in dem, was die Werkzeuge zurückgeben, verwendet Markdown-Escapes, wo er Link-, Bild- oder { $slot-1 }-Markup enthält. der { $slot-2 }-Text eines Ergebnisses schreibt Link-, Bild- und { $slot-3 }-Begrenzer auch als { $slot-4 }-Escapes. { $slot-5 } gibt die eigenen Notizen deines Agenten so zurück, wie er sie geschrieben hat.
+site.pageintegrate.journaltextinwhatthetoolsreturn = enthält der Journaltext in einer Werkzeugantwort Link-, Bild- oder { $slot-1 }-Markup, verwendet er dafür Markdown-Escapes. im { $slot-2 }-Text eines Ergebnisses erscheinen auch die Trennzeichen für Links, Bilder und { $slot-3 } als { $slot-4 }-Escapes. { $slot-5 } gibt die eigenen Notizen deines Agenten so zurück, wie er sie geschrieben hat.
 
 site.pageintegrate.keysworkatthejournalsown = Schlüssel funktionieren auf dem eigenen Computer des Journals und über { $slot-1 }. die Wege per WLAN oder VPN und über die eigene Domain nehmen nur angemeldete Agenten an. { $slot-2 } und { $slot-3 } verwalten sie, und { $slot-4 } / { $slot-5 } verwalten die Gewährungen.
 
@@ -3416,7 +3416,7 @@ site.pageintegrate.listthefacetsthisconnectionmaysee = die Facetten auflisten, d
 
 site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } auf dem Weg, den du einschaltest. auf dem eigenen Computer des Journals: { $slot-2 }
 
-site.pageintegrate.n16peragentendafter30minutes = 16 pro Agent · endet nach 30 Minuten im Leerlauf
+site.pageintegrate.n16peragentendafter30minutes = 16 pro Agent · enden nach 30 Minuten Inaktivität
 
 site.pageintegrate.n200kb = 200 KB
 
@@ -3426,7 +3426,7 @@ site.pageintegrate.n256atonce64onthewifi = 256 auf einmal (64 auf den Wegen per 
 
 site.pageintegrate.n32768bytes = 32,768 Bytes
 
-site.pageintegrate.n8charactersoneuse10minutesone = 8 Zeichen · eine Verwendung · 10 Minuten · ein Weg · eines auf einmal offen
+site.pageintegrate.n8charactersoneuse10minutesone = 8 Zeichen · einmal verwendbar · 10 Minuten · ein Weg · nur ein offener Code zugleich
 
 site.pageintegrate.needs = braucht
 
@@ -3464,9 +3464,9 @@ site.pageintegrate.protocol = Protokoll
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = lies die eigenen Notizen dieser Verbindung ab: pro Schlüssel die neueste, außer die Verbindung fordert auch ältere Versionen an. lass die Abfrage weg, um zu blättern.
+site.pageintegrate.readbackthisconnectionsownnotes = ruf die eigenen Notizen dieser Verbindung ab: pro Schlüssel die neueste, außer die Verbindung fordert auch ältere Versionen an. lass die Abfrage weg, um die Notizen durchzusehen.
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = das Dokument oder den Aktivitätsdatensatz hinter einer Referenz lesen, oder bis zu 12 auf einmal. lange Bildschirmtext-Datensätze geben eine Referenz für den nächsten Teil zurück. ein importiertes Foto oder Bildschirmfoto kann mit einer kleineren Kopie seines Bildes kommen.
+site.pageintegrate.readthedocumentoractivityrecordbehind = das Dokument oder den Aktivitätsdatensatz lesen, auf den die Referenz verweist, oder bis zu 12 auf einmal lesen. lange Bildschirmtext-Datensätze geben eine Referenz für den nächsten Teil zurück. bei einem importierten Foto oder Bildschirmfoto kann eine kleinere Kopie des Bildes mitgeliefert werden.
 
 site.pageintegrate.readthesource = den Quelltext lesen
 
@@ -3484,13 +3484,13 @@ site.pageintegrate.scopes = Scopes
 
 site.pageintegrate.search = suchen
 
-site.pageintegrate.searchfindscalendareventsandanythingelse = die Suche findet Kalenderereignisse und alles andere in deinem Journal, das zu keiner Facette gehört, nur für eine Verbindung, die dein ganzes Journal liest. wenn eine Verbindung nur einige Facetten sieht, sagen ihre Suchergebnisse das in { $slot-1 }.
+site.pageintegrate.searchfindscalendareventsandanythingelse = nur wenn eine Verbindung dein ganzes Journal liest, findet die Suche Kalenderereignisse und alles andere im Journal, das zu keiner Facette gehört. wenn die Verbindung nur einige Facetten sieht, steht das in { $slot-1 } in ihren Suchergebnissen.
 
 site.pageintegrate.searchwhatthisconnectionmayseescreen = durchsuche, was diese Verbindung sehen darf: gesprochene Beiträge aus deinen Aufnahmen, mit Zeit und sprechender Person, soweit bekannt, Bildschirmtext, Zusammenfassungen von Gesprächen und Arbeitssitzungen, Aktivitäten, Erlebnisse, importierte Dokumente, Kalenderereignisse und Notizen zu Personen und Projekten. bei Stichwörtern kommen die besten Treffer zuerst. je Aufnahme, Notiz, Foto, Dokument oder Bildschirmtextabschnitt erscheint nur der beste Treffer. lass die Abfrage weg, um den Inhalt eines Tages aufzulisten.
 
 site.pageintegrate.sessions = Sitzungen
 
-site.pageintegrate.srcoauththewrittenreferencedocsmcp = { $slot-1 }src/oauth/{ $slot-2 } · die schriftliche Referenz, { $slot-3 }docs/MCP_OAUTH.md{ $slot-4 }
+site.pageintegrate.srcoauththewrittenreferencedocsmcp = { $slot-1 }src/oauth/{ $slot-2 } · die Dokumentation: { $slot-3 }docs/MCP_OAUTH.md{ $slot-4 }
 
 site.pageintegrate.srcpermissionsrs = src/permissions.rs
 
@@ -3498,7 +3498,7 @@ site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slo
 
 site.pageintegrate.theagentruns = der Agent läuft
 
-site.pageintegrate.theagentstooldescriptionsandinput = die Werkzeugbeschreibungen und Eingabeschemata des Agenten kommen aus dem { $slot-1 }Werkzeugregister{ $slot-2 }. dein Agent sieht die verfügbaren, wenn er { $slot-3 } aufruft.
+site.pageintegrate.theagentstooldescriptionsandinput = die Werkzeugbeschreibungen und Eingabeschemata des Agenten stammen aus dem { $slot-1 }Werkzeugregister{ $slot-2 }. dein Agent sieht die verfügbaren Werkzeuge, wenn er { $slot-3 } aufruft.
 
 site.pageintegrate.thefacetandcategoryargumentsonlylist = die Argumente { $slot-1 } und { $slot-2 } listen nur auf, was du gewährt hast, sodass dem Agenten nie eine Facette genannt wird, die er nicht lesen kann
 
@@ -3518,7 +3518,7 @@ site.pageintegrate.tool = Werkzeug
 
 site.pageintegrate.tools = Werkzeuge
 
-site.pageintegrate.transcripttimesusetherecordingdevices = Transkriptzeiten verwenden die Uhr des Aufnahmegeräts. wenn der gemeldete UTC-Offset von dem deines Journals abweicht, gibt { $slot-1 } den Offset und, wenn vorhanden, den Zonennamen. ein fehlendes Feld bedeutet, dass die Offsets übereinstimmen oder die Aufnahme keine brauchbare Zoneninformation hatte. Quell-Links tragen dieselbe Information.
+site.pageintegrate.transcripttimesusetherecordingdevices = die Zeitangaben im Transkript richten sich nach der Uhr des Aufnahmegeräts. weicht der gemeldete UTC-Offset von dem deines Journals ab, gibt { $slot-1 } den Offset und, falls verfügbar, den Namen der Zeitzone an. fehlt das Feld, stimmen die Offsets überein oder die Aufnahme enthält keine brauchbare Angabe zur Zeitzone. Links zur Quelle enthalten dieselben Informationen.
 
 site.pageintegrate.typemcpchoosejournal = tippe { $slot-1 }, wähle journal
 
@@ -3538,11 +3538,11 @@ site.pageintegrate.writes = schreibt
 
 site.pageintegrate.wrongcodes = falsche Codes
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = dein Agent entdeckt die verfügbaren Werkzeuge über { $slot-1 }; sie hängen von der Version deines Journals und der Gewährung ab. "braucht" ist die Art, die du gewähren musst, bevor ein Werkzeug angeboten wird. Tage sind { $slot-2 } oder { $slot-3 }. search und die { $slot-4 }-Werkzeuge nehmen ein { $slot-5 } von 1–100; recall verwendet 1–20.
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = dein Agent findet die verfügbaren Werkzeuge über { $slot-1 }. sie hängen von der Version deines Journals und der Gewährung ab. unter "braucht" steht, für welche Art von Daten du Zugriff gewähren musst, damit das Werkzeug verfügbar ist. gib Tage als { $slot-2 } oder { $slot-3 } an. search und die { $slot-4 }-Werkzeuge akzeptieren für { $slot-5 } Werte von 1–100. bei recall sind es 1–20.
 
 site.pageintegrate.yourchoices = deine Auswahl
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = dein Journal führt einen MCP-Server aus. diese Seite beschreibt, wie du einen Agenten damit verbindest oder etwas darauf baust: was er anbietet, was du selbst steuerst, und wo der Quelltext liegt.
+site.pageintegrate.yourjournalrunsanmcpserverthis = dein Journal führt einen MCP-Server aus. hier erfährst du, wie du einen Agenten damit verbindest oder darauf aufbaust: was der Server bietet, was du selbst steuerst und wo der Quelltext liegt.
 
 site.pageintegrate.yourwholejournalwithtranscriptsandfacets = dein ganzes Journal, mit Transkripten und Facetten
 
@@ -3580,13 +3580,13 @@ site.releases.articlethesolstoneappforwearos = die { $slot-1 }-App für { $slot-
 
 site.releases.articlethesolstoneappforwindows = die { $slot-1 }-App für { $slot-2 } { $version }
 
-site.releases.getthewatchapp = die Uhren-App holen →
+site.releases.getthewatchapp = App für die Uhr herunterladen →
 
 site.releases.installthesolstoneappforlinux = die { $slot-1 }-App für { $slot-2 } installieren
 
-site.releases.introandroid = das sind die eigenen Änderungen der { $slot-1 }-App: ihre Quellen, die Kopplung und wie sie dein Journal erreicht. die App ist bei { $slot-3 }. die signierte Kopie von uns aktualisiert sich nicht selbst, also ist { $slot-5 }ihre Seite zum Herunterladen{ $slot-6 } immer dort, wo die aktuelle ist.
+site.releases.introandroid = hier stehen die Änderungen an der { $slot-1 }-App selbst: ihre Quellen, die Kopplung und wie sie dein Journal erreicht. die App gibt es bei { $slot-3 }. unsere signierte Kopie aktualisiert sich nicht von selbst. die aktuelle Version findest du immer auf { $slot-5 }der Downloadseite{ $slot-6 }.
 
-site.releases.introwear = die eigenen Änderungen der Uhren-App. sie braucht die { $slot-2 }-App auf deinem { $slot-3 }-Telefon. hol beide bei { $slot-5 } oder lade beide { $slot-6 }direkt bei uns{ $slot-7 } herunter. eine Play-Kopie und eine direkte Kopie können sich nicht verbinden. dein Telefon braucht { $slot-5 }-Dienste, um sich mit der Uhr zu verbinden. die direkte Kopie aktualisiert sich nicht selbst.
+site.releases.introwear = die Änderungen an der App für die Uhr selbst. sie braucht die { $slot-2 }-App auf deinem { $slot-3 }-Telefon. hol beide Apps bei { $slot-5 } oder lade beide { $slot-6 }direkt bei uns herunter{ $slot-7 }. eine App aus Play kann sich nicht mit einer direkt heruntergeladenen App verbinden. dein Telefon braucht die { $slot-5 }-Dienste für die Verbindung mit der Uhr. die direkt heruntergeladene App aktualisiert sich nicht von selbst.
 
 site.releases.iphoneappreleases = { $slot-1 }-App-Veröffentlichungen
 
@@ -3632,7 +3632,7 @@ site.releases.monthoctober = Oktober
 
 site.releases.monthseptember = September
 
-site.releases.releasenotesforthejournalonmac = Versionshinweise für das Journal auf dem Mac, in klarer Sprache. das Journal als eigene App: das Gedächtnis, wohin alles geht, was die { $slot-1 }-App entgegennimmt.
+site.releases.releasenotesforthejournalonmac = Versionshinweise für das Journal auf dem Mac, in klarer Sprache. das Journal als eigene App: das Gedächtnis, in dem alles landet, was die { $slot-1 }-App entgegennimmt.
 
 site.releases.releasenotesforthesolstoneandroidapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an Kopplung und Abgleich.
 
@@ -3642,7 +3642,7 @@ site.releases.releasenotesforthesolstoneappforx0be66cb8 = Versionshinweise für 
 
 site.releases.releasenotesforthesolstoneappon = Versionshinweise für die { $slot-1 }-App auf { $slot-2 } und { $slot-3 }, in klarer Sprache. Änderungen an Kopplung und Abgleich.
 
-site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Schreibtisch-Integration und am Abgleich.
+site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Desktop-Integration und am Abgleich.
 
 site.releases.releasenotesforthesolstonewindowsapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen am Installationsprogramm, am Infobereich, an den Einstellungen und an der automatischen Aktualisierung.
 
@@ -3664,11 +3664,11 @@ site.releases.seewindowsappreleasesongithub = { $slot-1 }-App-Veröffentlichunge
 
 site.releases.storemarks = Apple und das Apple-Logo sind Marken von Apple Inc., eingetragen in den USA und anderen Ländern. { $slot-1 } ist eine Dienstleistungsmarke von Apple Inc. { $slot-2 } und das { $slot-3 }-Logo sind Marken von Google LLC.
 
-site.releases.thesearetheiphoneappsown = das sind die eigenen Änderungen der { $slot-1 }-App: Kopplung, die Journal-Ansicht, was auf deinem Telefon noch wartet, und die { $slot-2 }. die App ist im { $slot-3 }, wo sie als { $slot-4 } gelistet ist. neue Versionen erreichen Tester zuerst über { $slot-5 }, sodass die neuesten Hinweise hier vor dem liegen können, was der { $slot-6 } hat.
+site.releases.thesearetheiphoneappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Kopplung, die Journalansicht, was auf deinem Telefon noch wartet, und die { $slot-2 }. im { $slot-3 } findest du die App unter { $slot-4 }. neue Versionen kommen zuerst über { $slot-5 } zu den Testenden. deshalb können sich die neuesten Hinweise hier schon auf eine neuere Version als im { $slot-6 } beziehen.
 
 site.releases.thesearethejournalsownchanges = das sind die eigenen Änderungen des Journals auf dem Mac: dein Journal, sein Fenster und seine Aktualisierungen.
 
-site.releases.thesearethelinuxappsown = das sind die eigenen Änderungen der { $slot-1 }-App: Installation, { $slot-2 }-Dienst, Schreibtisch-Integration und wie sie dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Schreibtisch.
+site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Desktop-Integration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Desktop.
 
 site.releases.thesearethemacappsown = das sind die eigenen Änderungen der Mac-App: Installationsprogramm, Menüleiste, Einstellungen und automatische Aktualisierung. die { $slot-1 }-App läuft auf deinem Mac.
 
@@ -3732,7 +3732,7 @@ site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **installie
 
 site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **installieren auf dem Mac:** { $slot-1 }. verwende { $slot-2 }, um beide Mac-Apps zu installieren. das Installationsprogramm überprüft die signierten, notarisierten Bundles und legt sie in { $slot-3 } ab.
 
-site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **installieren auf { $slot-1 }:** lade { $slot-2 } auf einem x64-PC oder { $slot-3 } auf einem arm64-PC herunter und führe es aus. das Installationsprogramm braucht keinen Administratorzugriff. öffne dann **journal** aus dem Startmenü und folge den Schritten seiner Ersteinrichtung. das Installationsprogramm ist von { $slot-4 } signiert. das lokale Modell fürs Denken braucht eine kompatible GPU, und auf arm64-PCs ist es auf einer GPU nicht getestet.
+site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **installieren auf { $slot-1 }:** lade { $slot-2 } auf einem x64-PC oder { $slot-3 } auf einem arm64-PC herunter und führe das Installationsprogramm aus. es braucht keine Administratorrechte. öffne dann **journal** aus dem Startmenü und folge den Schritten zur Ersteinrichtung. das Installationsprogramm ist von { $slot-4 } signiert. das lokale Modell fürs Denken braucht eine kompatible GPU. auf arm64-PCs wurde es nicht mit einer GPU getestet.
 
 site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** das Journal kommt als ein in sich geschlossener Baum, ohne eigenen Interpreter und ohne eigene Paketverwaltung. der Baum legt { $slot-2 } in den PATH und braucht die { $slot-3 }-Laufzeitumgebung des Systems ({ $slot-4 }) für das voreingestellte lokale Hilfsprogramm zur Transkription.
 
@@ -3740,7 +3740,7 @@ site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **Mac:** die Jour
 
 site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **Umstieg von einer älteren Befehlszeilen-Installation auf dem Mac:** installiere die Journal-App und öffne sie. die Journal-App übernimmt das bestehende Journal nur, wenn sie die Installation überprüfen kann, die sie ablöst. wenn etwas unklar ist, hält sie an und sagt der Person mit dem Journal, was Aufmerksamkeit braucht. das Journal bleibt, wo es ist; siehe { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **Umstieg von einer pip-, uv- oder pipx-Installation auf { $slot-1 }:** beende die alte Laufzeitumgebung nicht zuerst und deinstalliere sie nicht. das Installationsprogramm führt journal setup aus, das den alten Dienst und die alten Starter erkennt und ersetzt und dabei das Journal bewahrt. das gilt auf beiden Wegen. INSTALL.md trägt die eine Ausnahme, für eine Person mit dem Journal auf v1.0.22, die das { $slot-2 } oder { $slot-3 } schon von Hand installiert hat.
+site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **Umstieg von einer pip-, uv- oder pipx-Installation auf { $slot-1 }:** beende oder deinstalliere die alte Laufzeitumgebung vorher nicht. das Installationsprogramm führt journal setup aus. der Befehl erkennt und ersetzt den alten Dienst und die alten Starter und bewahrt dabei das Journal. das gilt auf beiden Wegen. die einzige Ausnahme steht in INSTALL.md: sie betrifft Personen, die v1.0.22 verwenden und { $slot-2 } oder { $slot-3 } bereits von Hand installiert haben.
 
 site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **Plattformen:** { $slot-1 } (x86_64 und aarch64), { $slot-2 } 15 oder neuer auf Apple Silicon, und { $slot-3 } 10 (22H2) oder 11 auf x64, oder { $slot-4 } 11 auf arm64. auf { $slot-5 } ist das Journal eine eigene Installation je Systemkonto, getrennt von der { $slot-6 }-App für { $slot-7 }. die { $slot-8 }-App für { $slot-9 } ist für x64 gebaut und auf arm64 noch nicht getestet, obwohl { $slot-10 } 11 auf arm64 x64-Apps über seine eingebaute Emulation ausführt.
 
@@ -3756,7 +3756,7 @@ site.worker.aboutmb = etwa { $size } MB
 
 site.worker.androiddigest = wir veröffentlichen es neben der Datei, unter { $slot-1 }{ $url }{ $slot-2 }.
 
-site.worker.androiddigestfallback = wir veröffentlichen es neben der Datei, unter { $slot-1 }{ $url }{ $slot-2 }. das ist die Kopie, gegen die geprüft wird.
+site.worker.androiddigestfallback = wir veröffentlichen es neben der Datei unter { $slot-1 }{ $url }{ $slot-2 }. verwende diese Kopie zum Prüfen.
 
 site.worker.androidversion = Version { $version } { $slot-1 } für { $slot-2 } 8.0 und neuer
 
