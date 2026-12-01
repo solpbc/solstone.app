@@ -1970,6 +1970,6 @@ account.transparency.yoursolstoneservicessignin = il tuo accesso ai servizi di s
 
 account.transparency.yoursupportpage = tua pagina di supporto
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = le tue richieste di supporto sono tenute dal servizio di supporto, che { $slot-1 } gestisce separatamente, e sono mostrate sulla
+account.transparency.yoursupportrequestsareheldbythesupportservicew = il servizio di supporto, gestito separatamente da { $slot-1 }, conserva le tue richieste. puoi vederle sulla
 
 account.withdrawal.back = indietro
