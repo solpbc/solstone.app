@@ -104,6 +104,9 @@ describe('backup-only sign-in after account closure', () => {
   it('recovers on day ten after the old account is erased, without enabling signups or creating an account',async () => {
     await binding('older',10,'original-repository');
     await seedAccountEmail({accountId,address:'pending@example.com',testEnv:env});
+    await seedAccountEmail({accountId,address:'verified@example.com',verifiedAt:start,testEnv:env});
+    await seedAccountEmail({accountId,address:'removed@example.com',id:'removed',verifiedAt:start,testEnv:env});
+    await env.DB.prepare('DELETE FROM account_emails WHERE account_id=? AND id=?').bind(accountId,'removed').run();
     await env.DB.prepare(`INSERT INTO account_deletions
       (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash)
       VALUES ('test',?,'requested',?,?,?,'receipt')`).bind(accountId,start,start+3*DAY,start).run();
@@ -134,6 +137,8 @@ describe('backup-only sign-in after account closure', () => {
     const options = await (await call('options',cookie)).json();
     expect(options.backups).toEqual([{id:hold.id,instance_id:'older',available_until:start+30*DAY}]);
     expect((await call('access',await signIn('pending@example.com'),hold.id)).status).toBe(404);
+    expect((await call('access',await signIn('removed@example.com'),hold.id)).status).toBe(404);
+    expect((await call('access',await signIn('verified@example.com'),hold.id)).status).toBe(200);
     const granted = await (await call('access',cookie,hold.id)).json();
     expect(granted.prefix).toBe(hold.prefix);
     const jwt = atob(granted.session_token).slice(4).split('.')[1];
