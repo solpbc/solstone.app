@@ -1,0 +1,32 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBackupErasePage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "lapsedDate",
+      "type": "string"
+    },
+    {
+      "name": "erasesOn",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 784,
+  "source_revision": "71b2834e1972f011c7acbf5601246557485bb33bf533b63c80bdd5cf3cca3ead",
+  "risk": "consent",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ]
+}

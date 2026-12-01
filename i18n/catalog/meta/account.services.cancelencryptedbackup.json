@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderServicesSpb (SUBSCRIPTION_RULES-off fallback)",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 92,
+  "source_revision": "cd887d23967011752e09325cb89076bdbd7d1230b391ac642c01c173da673805",
+  "risk": "payment",
+  "auto_merge": false
+}

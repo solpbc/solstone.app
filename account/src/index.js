@@ -55,6 +55,7 @@ import { handlePushDispatch } from './push.js';
 import { handleReachRelayToken } from './reach.js';
 import { handleMcpBridgeJwks, handleMcpBridgeToken } from './mcp-bridge.js';
 import { handleBackupErasure } from './spb-erasure.js';
+import { handleBackupErasePage, handleBackupEraseStatusPage } from './spb-erase-page.js';
 import { handleBackupCredentials } from './spb-broker.js';
 import {
   handleBillingCheckout,
@@ -255,6 +256,14 @@ const LEGACY_PREFIX_REDIRECTS = [
 // iframes, `data:` pages) send `null` too, so `null` alone proves nothing.
 // The browser-set `Sec-Fetch-Site` header tells them apart: `same-origin` for
 // our own page, `cross-site` for every opaque origin, and a page cannot set it.
+function decodeSegment(segment) {
+  try {
+    return decodeURIComponent(segment);
+  } catch {
+    return '';
+  }
+}
+
 export function originAllowed(req) {
   const origin = req.headers.get('Origin');
   if (typeof origin !== 'string') return false;
@@ -796,6 +805,14 @@ async function routeRequest(req, env, ctx) {
       if (req.method === 'POST' && parts.length === 5 && parts[1] === 'services' && parts[2] === 'backup'
           && parts[3] === 'erase' && ['start','finish','status'].includes(parts[4])) {
         return handleBackupErasure(req, env, parts[4], ctx);
+      }
+      if (req.method === 'GET' && parts.length === 5 && parts[1] === 'services' && parts[2] === 'backup'
+          && parts[3] === 'erase' && parts[4]) {
+        return handleBackupErasePage(req, env, decodeSegment(parts[4]));
+      }
+      if (req.method === 'GET' && parts.length === 6 && parts[1] === 'services' && parts[2] === 'backup'
+          && parts[3] === 'erase' && parts[4] && parts[5] === 'status') {
+        return handleBackupEraseStatusPage(req, env, decodeSegment(parts[4]));
       }
 
       if (url.pathname === '/account/delete' && req.method === 'GET') {

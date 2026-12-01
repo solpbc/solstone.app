@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBackupErasePage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "startedTime",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 432,
+  "source_revision": "d5daa6ed58e8b27813b12ebc164879d23e70b6f8be0f3faf319dae77a959558f",
+  "risk": "consent",
+  "auto_merge": false
+}

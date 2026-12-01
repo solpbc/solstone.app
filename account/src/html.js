@@ -3,6 +3,7 @@ import { attrText, countText, htmlLang, htmlText, scriptText, t, termsText } fro
 // Page renderers for the served portal.css design system and same-origin brand assets.
 
 import { PORTAL_CSS_HREF, SUNARC_JS_SRC } from './assets.js';
+import { BACKUP_ERASE_JS } from './inline/backup-erase.js';
 import { ENROLL_JS } from './inline/passkey-enroll.js';
 import { LANDING_JS } from './inline/passkey-landing.js';
 import { SUPPORT_DRAFT_JS } from './inline/support-draft.js';
@@ -1000,7 +1001,161 @@ ${withdrawalDoor(withdrawal)}
   });
 }
 
-export function renderServicesSpb({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, restoreIntent = false, restoreCheckout = false }) {
+function formatBackupRowDetail(backup, nowMs) {
+  const hasStart = backup.first_enrolled_at != null;
+  const hasSeen = backup.last_seen_at != null;
+  if (hasStart && hasSeen) {
+    return t('account.backuperase.rowdetailstartedseen', {
+      startedDate: formatDate(backup.first_enrolled_at),
+      lastSeen: formatRelativeTime(backup.last_seen_at, nowMs),
+    });
+  }
+  if (hasStart) {
+    return t('account.backuperase.rowdetailstarted', {
+      startedDate: formatDate(backup.first_enrolled_at),
+    });
+  }
+  if (hasSeen) {
+    return t('account.backuperase.rowdetailnostartseen', {
+      lastSeen: formatRelativeTime(backup.last_seen_at, nowMs),
+    });
+  }
+  return t('account.backuperase.rowdetailnostart');
+}
+
+function backupProofMethodLabel(method) {
+  if (method === 'passkey') return t('account.backuperase.metaproofpasskey');
+  if (method === 'recovery_key') return t('account.backuperase.metaproofrecoverykey');
+  if (method === 'lapse') return t('account.backuperase.metaprooflapse');
+  return String(method || '').replaceAll('_', ' ');
+}
+
+function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, listLoadError = false, showWhenEmpty = true }) {
+  if (listLoadError) {
+    return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
+<div class="card" data-backups-state="unavailable">
+  <p class="error" role="alert" style="margin:0">${htmlText('account.backuperase.listunavailable')}</p>
+</div>`;
+  }
+
+  const pendingByInstance = new Map();
+  const latestVerifiedByInstance = new Map();
+  for (const r of receipts) {
+    if (r.verified_at == null) {
+      if (!pendingByInstance.has(r.instance_id)) pendingByInstance.set(r.instance_id, r);
+    } else if (!latestVerifiedByInstance.has(r.instance_id)) {
+      latestVerifiedByInstance.set(r.instance_id, r);
+    }
+  }
+
+  const seenInstances = new Set();
+  let activeCount = 0;
+  const rows = [];
+
+  for (const b of backups) {
+    seenInstances.add(b.instance_id);
+    const pending = pendingByInstance.get(b.instance_id);
+    if (pending) {
+      const statusHref = `/services/backup/erase/${encodeURIComponent(b.instance_id)}/status?id=${encodeURIComponent(pending.id)}`;
+      rows.push(`<div class="row backup-row" data-backup-row="erasing" data-instance-id="${escAttr(b.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(b.instance_id)}</div>
+    <div class="desc">${esc(t('account.backuperase.rowerasingdetail', { acceptedTime: formatDeadline(pending.accepted_at) }))}</div>
+  </div>
+  <div class="trail">
+    <span class="pill erasing"><span class="dot"></span>${htmlText('account.backuperase.pillerasing')}</span>
+    <a class="row-action neutral" href="${escAttr(statusHref)}">${htmlText('account.backuperase.rowviewstatuscta')}</a>
+  </div>
+</div>`);
+    } else {
+      activeCount += 1;
+      const eraseHref = `/services/backup/erase/${encodeURIComponent(b.instance_id)}`;
+      rows.push(`<div class="row backup-row" data-backup-row="active" data-instance-id="${escAttr(b.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(b.instance_id)}</div>
+    <div class="desc">${esc(formatBackupRowDetail(b, nowMs))}</div>
+  </div>
+  <div class="trail">
+    <a class="row-action" href="${escAttr(eraseHref)}" aria-label="${escAttr(t('account.backuperase.rowerasearia', { instanceId: b.instance_id }))}">${htmlText('account.backuperase.rowerasecta')}</a>
+  </div>
+</div>`);
+    }
+  }
+
+  for (const r of receipts) {
+    if (seenInstances.has(r.instance_id)) continue;
+    seenInstances.add(r.instance_id);
+    if (r.verified_at == null) {
+      const statusHref = `/services/backup/erase/${encodeURIComponent(r.instance_id)}/status?id=${encodeURIComponent(r.id)}`;
+      rows.push(`<div class="row backup-row" data-backup-row="erasing" data-instance-id="${escAttr(r.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(r.instance_id)}</div>
+    <div class="desc">${esc(t('account.backuperase.rowerasingdetail', { acceptedTime: formatDeadline(r.accepted_at) }))}</div>
+  </div>
+  <div class="trail">
+    <span class="pill erasing"><span class="dot"></span>${htmlText('account.backuperase.pillerasing')}</span>
+    <a class="row-action neutral" href="${escAttr(statusHref)}">${htmlText('account.backuperase.rowviewstatuscta')}</a>
+  </div>
+</div>`);
+    } else {
+      const verified = latestVerifiedByInstance.get(r.instance_id) || r;
+      const receiptHref = `/services/backup/erase/${encodeURIComponent(r.instance_id)}/status?id=${encodeURIComponent(verified.id)}`;
+      rows.push(`<div class="row backup-row" data-backup-row="erased" data-instance-id="${escAttr(r.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(r.instance_id)}</div>
+    <div class="desc">${esc(t('account.backuperase.roweraseddetail', { verifiedTime: formatDeadline(verified.verified_at) }))}</div>
+  </div>
+  <div class="trail">
+    <span class="pill erased"><span class="dot"></span>${htmlText('account.backuperase.pillerased')}</span>
+    <a class="row-action neutral" href="${escAttr(receiptHref)}">${htmlText('account.backuperase.rowviewreceiptcta')}</a>
+  </div>
+</div>`);
+    }
+  }
+
+  if (!rows.length) {
+    if (!showWhenEmpty) return '';
+    return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
+<div class="card" data-backups-state="empty">
+  <p style="margin:0">${htmlText('account.backuperase.emptystate')}</p>
+</div>`;
+  }
+
+  const lead = activeCount > 1
+    ? htmlText('account.backuperase.listleadmany')
+    : htmlText('account.backuperase.listleadone');
+  return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
+${activeCount > 0 ? `<p class="meta" style="margin-bottom:10px">${lead}</p>` : ''}
+<div class="group" data-backups-state="list">
+  ${rows.join('\n  ')}
+</div>`;
+}
+
+export function renderServicesSpb({
+  entitlement,
+  plan = null,
+  withdrawal = null,
+  startNowBox = false,
+  keyInfo = false,
+  cancelContract = '',
+  cancelOffered = false,
+  csrf,
+  flash = {},
+  menu,
+  restoreIntent = false,
+  restoreCheckout = false,
+  backups = [],
+  receipts = [],
+  hasScoutComp = false,
+  lapsedAtMs = null,
+  autoEraseAfterMs = null,
+  nowMs = Date.now(),
+  listLoadError = false,
+}) {
   const flashes = spbBillingFlashMessages(flash) + withdrawalFlashMessages(flash, t('account.services.encryptedbackup3'));
   const status = entitlement?.status || '';
   const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
@@ -1015,12 +1170,16 @@ export function renderServicesSpb({ entitlement, plan = null, withdrawal = null,
 </div>`;
   const portalActions = `<div class="btn-row" style="margin-top:16px">
   ${billingPortalForm({ csrf, action: '/services/backup/portal' })}
-  ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.turnoff'), buttonClass: 'btn danger', action: '/services/backup/cancel' })}
+  ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelencryptedbackup'), buttonClass: 'btn danger', action: '/services/backup/cancel' })}
 </div>`;
   const cancellationNotice = cancelPending
     ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>`
     : '';
-  const retentionDisclosure = '<p class="disclosure" style="margin-top:24px">' + htmlText('account.services.ifyouturnencryptedbackupoffsolpbckeepsyourencr') + ' <a href="/backup">' + htmlText('account.services.howitworks') + '</a> · <a href="/terms">' + htmlText('account.services.terms3') + '</a></p>';
+  const howAndTerms = `<a href="/backup">${htmlText('account.services.howitworks')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a>`;
+  const paidRetentionText = hasScoutComp
+    ? htmlText('account.services.backupretentionpaidscout')
+    : htmlText('account.services.backupretentionpaid');
+  const retentionDisclosure = `<p class="disclosure" style="margin-top:24px" data-backup-retention="${hasScoutComp ? 'paid-scout' : 'paid'}">${paidRetentionText} ${howAndTerms}</p>`;
   const page = ({ statusLine = '', content }) => layout({
     title: t('account.services.encryptedbackup3'),
     body: `${topbar(menu)}
@@ -1036,40 +1195,52 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
   });
 
   if (entitlement?.source === 'comp' && status === 'active') {
+    const backupsSection = renderServicesSpbBackupsSection({ backups, receipts, nowMs, listLoadError, showWhenEmpty: true });
     return page({
       statusLine: onStatusLine,
       content: `${controlGroup}
-<p class="disclosure" style="margin-top:24px">${htmlText('account.services.freewhileyoureanapprovedscout2')} <a href="/backup">${htmlText('account.services.howitworks')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a></p>`,
+${backupsSection}
+<p class="disclosure" style="margin-top:24px" data-backup-retention="scout">${htmlText('account.services.backupretentionscout')} ${howAndTerms}</p>`,
     });
   }
 
   if (status === 'active') {
+    const backupsSection = renderServicesSpbBackupsSection({ backups, receipts, nowMs, listLoadError, showWhenEmpty: true });
     return page({
       statusLine: onStatusLine,
       content: `${controlGroup}
 ${cancellationNotice}
 ${portalActions}
+${backupsSection}
 ${withdrawalDoor(withdrawal)}
 ${retentionDisclosure}
-<p class="disclosure" style="margin-top:24px">${renewalLead({ paidThrough, cancelPending, plan })}${htmlText('account.services.billedthroughstripe')} <a href="/backup">${htmlText('account.services.howitworks')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a></p>`,
+<p class="disclosure" style="margin-top:24px">${renewalLead({ paidThrough, cancelPending, plan })}${htmlText('account.services.billedthroughstripe')} ${howAndTerms}</p>`,
     });
   }
 
   if (status === 'past_due') {
+    const backupsSection = renderServicesSpbBackupsSection({ backups, receipts, nowMs, listLoadError, showWhenEmpty: true });
     return page({
       statusLine: onStatusLine,
       content: `${controlGroup}
 <p class="notice">${htmlText('account.services.yourlastpaymentdidntgothrough3')}</p>
 ${cancellationNotice}
 ${portalActions}
+${backupsSection}
 ${withdrawalDoor(withdrawal)}
 ${retentionDisclosure}
-<p class="disclosure" style="margin-top:24px">${htmlText('account.services.billedthroughstripe')} <a href="/backup">${htmlText('account.services.howitworks')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a></p>`,
+<p class="disclosure" style="margin-top:24px">${htmlText('account.services.billedthroughstripe')} ${howAndTerms}</p>`,
     });
   }
 
+  const lapsedNotice = lapsedAtMs != null && autoEraseAfterMs != null
+    ? `<p class="notice" data-backup-retention="lapsed">${esc(t('account.services.backupretentionlapsed', { date: formatDate(lapsedAtMs), erasesOn: formatDate(autoEraseAfterMs) }))}</p>`
+    : '';
+  const lapsedBackupsSection = renderServicesSpbBackupsSection({ backups, receipts, nowMs, listLoadError, showWhenEmpty: false });
   return page({
-    content: `<p class="lead">${htmlText('account.services.solpbckeepsanencryptedcopyyour')}</p>
+    content: `${lapsedNotice}
+${lapsedBackupsSection}
+<p class="lead"${lapsedBackupsSection ? ' style="margin-top:22px"' : ''}>${htmlText('account.services.solpbckeepsanencryptedcopyyour')}</p>
 <div class="card">
   <p>${htmlText('account.services.turnonencryptedbackup2')}</p>
   ${checkoutGroup({ csrf, service: t('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: [
@@ -1078,7 +1249,321 @@ ${retentionDisclosure}
   ] })}
   <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripebypaying')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
-${restoreCheckout ? '' : retentionDisclosure}`,
+${restoreCheckout || lapsedNotice ? '' : `<p class="disclosure" style="margin-top:24px" data-backup-retention="paid">${htmlText('account.services.backupretentionpaid')} ${howAndTerms}</p>`}`,
+  });
+}
+
+export function renderBackupErasePage({
+  menu,
+  entitlement,
+  hasScoutComp = false,
+  nowMs = Date.now(),
+  backup,
+  proofMode,
+  startKnown = false,
+  eligiblePasskeyCount = 0,
+  earliestPasskeyCreatedAt = null,
+  siblingActiveBackupCount = 0,
+  accountDeletionActive = false,
+  erasureAvailable = true,
+}) {
+  const entStatus = entitlement?.status || '';
+  const isCompOnly = entitlement?.source === 'comp' && entStatus === 'active';
+  const isPaidActive = (entStatus === 'active' || entStatus === 'past_due') && !isCompOnly;
+  const isLapsed = !isCompOnly && !isPaidActive;
+  const hasOtherBackups = siblingActiveBackupCount > 0;
+  const rowDetail = formatBackupRowDetail({
+    first_enrolled_at: backup.firstEnrolledAt,
+    last_seen_at: backup.lastSeenAt,
+  }, nowMs);
+  const startedTime = startKnown && backup.firstEnrolledAt != null ? formatDeadline(backup.firstEnrolledAt) : '';
+
+  const summaryCard = `<div class="group" style="margin-bottom:16px">
+  <div class="row" style="cursor:default">
+    ${IC_BACKUP}
+    <div class="body">
+      <div class="title">${journalIdLabel(backup.instanceId)}</div>
+      <div class="desc">${esc(rowDetail)}</div>
+      ${backup.lapsedAt != null && backup.autoEraseAfterMs != null
+        ? `<div class="desc">${esc(t('account.backuperase.lapsedrowmeta', { erasesOn: formatDate(backup.autoEraseAfterMs) }))}</div>`
+        : ''}
+    </div>
+  </div>
+</div>`;
+
+  if (proofMode === 'none') {
+    const reason = startKnown
+      ? t('account.backuperase.ineligiblereason', { instanceId: backup.instanceId })
+      : t('account.backuperase.ineligiblereasonunknownstart', { instanceId: backup.instanceId });
+    let lapseBody = t('account.backuperase.ineligiblelapsepaidone');
+    if (isLapsed && backup.lapsedAt != null && backup.autoEraseAfterMs != null) {
+      lapseBody = t('account.backuperase.ineligiblelapsealreadylapsed', {
+        lapsedDate: formatDate(backup.lapsedAt),
+        erasesOn: formatDate(backup.autoEraseAfterMs),
+      });
+    } else if (isCompOnly || hasScoutComp) {
+      lapseBody = t('account.backuperase.ineligiblelapsesecondaryscout');
+    } else if (hasOtherBackups) {
+      lapseBody = t('account.backuperase.ineligiblelapsepaidmany');
+    }
+
+    return layout({
+      title: t('account.backuperase.confirmheading'),
+      body: `${topbar(menu)}
+<a class="back" href="/services/backup">${BACK_SVG} ${htmlText('account.services.encryptedbackup3')}</a>
+<div class="pagehead">
+  <h1>${htmlText('account.backuperase.confirmheading')}</h1>
+</div>
+${summaryCard}
+<div class="card" data-erase-state="ineligible" data-proof-mode="none">
+  <h2>${htmlText('account.backuperase.ineligibleheading')}</h2>
+  <p>${esc(reason)}</p>
+  <details class="erase-details">
+    <summary>${htmlText('account.backuperase.ineligiblewhysummary')}</summary>
+    <p>${htmlText('account.backuperase.ineligiblewhybody')}</p>
+  </details>
+  <h2 style="margin-top:16px">${htmlText('account.backuperase.ineligibleoptionsheading')}</h2>
+  <div class="option-list">
+    ${isLapsed ? '' : `<div class="option-item" data-ineligible-option="computer">
+      <h3>${htmlText('account.backuperase.ineligiblecomputertitle')}</h3>
+      <p>${htmlText('account.backuperase.ineligiblecomputerbody')}</p>
+    </div>
+    <div class="option-item" data-ineligible-option="restore">
+      <h3>${htmlText('account.backuperase.ineligiblerestoretitle')}</h3>
+      <p>${htmlText('account.backuperase.ineligiblerestorebody')}</p>
+    </div>`}
+    <div class="option-item" data-ineligible-option="lapse">
+      <h3>${htmlText('account.backuperase.ineligiblelapsetitle')}</h3>
+      <p>${esc(lapseBody)}</p>
+    </div>
+  </div>
+  <p class="disclosure" style="margin-top:14px">${htmlText('account.backuperase.ineligibleclosedistinction')}</p>
+  <div class="btn-row" style="margin-top:16px">
+    <a class="btn secondary" href="/services/backup">${htmlText('account.backuperase.backtobackupcta')}</a>
+  </div>
+</div>`,
+    });
+  }
+
+  let safeBeatBody = hasOtherBackups
+    ? htmlText('account.backuperase.beatsafepaidmany')
+    : htmlText('account.backuperase.beatsafepaidone');
+  if (isLapsed) {
+    safeBeatBody = hasOtherBackups
+      ? htmlText('account.backuperase.beatsafelapsedmany')
+      : htmlText('account.backuperase.beatsafelapsedone');
+  } else if (isCompOnly) {
+    safeBeatBody = hasOtherBackups
+      ? htmlText('account.backuperase.beatsafescoutmany')
+      : htmlText('account.backuperase.beatsafescoutone');
+  }
+
+  const controlsDisabled = !erasureAvailable || accountDeletionActive;
+  const disabledAttr = controlsDisabled ? ' disabled' : '';
+
+  const passkeyDetail = eligiblePasskeyCount > 1
+    ? t('account.backuperase.passkeydetailmany', { count: String(eligiblePasskeyCount), startedTime })
+    : t('account.backuperase.passkeydetailone', {
+      passkeyTime: formatDeadline(earliestPasskeyCreatedAt),
+      startedTime,
+    });
+  const passkeyBlock = `<div class="method-block" data-proof-block="passkey">
+  <h3>${htmlText('account.backuperase.passkeytitle')}</h3>
+  <p>${esc(passkeyDetail)}</p>
+  <button class="btn danger" type="button" data-erase-passkey="1"${disabledAttr}>${htmlText('account.backuperase.passkeycta')}</button>
+</div>`;
+
+  const recoveryKeyBlock = `<div class="method-block" data-proof-block="recovery-key">
+  <h3>${htmlText('account.backuperase.keytitle')}</h3>
+  <p>${htmlText('account.backuperase.keyintrobrowser')}</p>
+  <label for="erase-recovery-key">${htmlText('account.backuperase.keyfieldlabel')}</label>
+  <p class="meta" style="margin-bottom:8px">${htmlText('account.backuperase.keyfieldhint')}</p>
+  <textarea id="erase-recovery-key" class="key-input" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="${attrText('account.backuperase.keyfieldplaceholder')}"${disabledAttr}></textarea>
+  <p id="erase-key-progress" class="key-progress" aria-live="polite">${esc(t('account.backuperase.keyprogresscount', { count: '0' }))}</p>
+  <details class="erase-details">
+    <summary>${htmlText('account.backuperase.keytrustsummary')}</summary>
+    <p>${htmlText('account.backuperase.keytrustbody')}</p>
+  </details>
+  <button class="btn danger" type="button" data-erase-key-submit="1"${disabledAttr}>${htmlText('account.backuperase.keycta')}</button>
+</div>`;
+
+  let proofSection = '';
+  if (proofMode === 'both') {
+    proofSection = `<h2>${htmlText('account.backuperase.proofbothheading')}</h2>
+<p>${htmlText('account.backuperase.proofbothintro')}</p>
+${passkeyBlock}
+${recoveryKeyBlock}`;
+  } else if (proofMode === 'passkeyOnly') {
+    proofSection = `<h2>${htmlText('account.backuperase.proofpasskeyonlyheading')}</h2>
+<p>${esc(t('account.backuperase.proofpasskeyonlyintro', { startedTime }))}</p>
+${passkeyBlock}
+<details class="erase-details">
+  <summary>${htmlText('account.backuperase.legacynokeysummary')}</summary>
+  <p>${htmlText('account.backuperase.legacynokeybody')}</p>
+</details>`;
+  } else {
+    let reasonLine = t('account.backuperase.keyonlyemailonly', { startedTime });
+    let showNewerDetails = true;
+    if (proofMode === 'keyOnlyNewer') {
+      reasonLine = t('account.backuperase.keyonlynewerpasskey', { startedTime });
+    } else if (proofMode === 'keyOnlyUnknown') {
+      reasonLine = t('account.backuperase.keyonlyunknownstart');
+      showNewerDetails = false;
+    }
+    proofSection = `<h2>${htmlText('account.backuperase.proofkeyonlyheading')}</h2>
+<p>${esc(reasonLine)}</p>
+${showNewerDetails ? `<details class="erase-details">
+  <summary>${htmlText('account.backuperase.newerpasskeysummary')}</summary>
+  <p>${htmlText('account.backuperase.newerpasskeybody')}</p>
+</details>` : ''}
+${recoveryKeyBlock}`;
+  }
+
+  return layout({
+    title: t('account.backuperase.confirmheading'),
+    body: `${topbar(menu)}
+<a class="back" href="/services/backup">${BACK_SVG} ${htmlText('account.services.encryptedbackup3')}</a>
+<div class="pagehead">
+  <h1>${htmlText('account.backuperase.confirmheading')}</h1>
+</div>
+<div id="backup-erase-root"
+  data-erase-state="confirm"
+  data-proof-mode="${escAttr(proofMode)}"
+  data-instance-id="${escAttr(backup.instanceId)}"
+  data-err-passkey-too-new-both="${escAttr(startedTime ? t('account.backuperase.errpasskeytoonewboth', { startedTime }) : '')}"
+  data-err-passkey-too-new-only="${escAttr(startedTime ? t('account.backuperase.errpasskeytoonewonly', { startedTime }) : '')}"
+  data-err-key-mismatch="${escAttr(t('account.backuperase.errrecoverykeymismatch', { instanceId: backup.instanceId }))}"
+  data-key-progress-template="${escAttr(t('account.backuperase.keyprogresscount', { count: '__COUNT__' }))}">
+${summaryCard}
+${isLapsed ? '' : `<p class="notice" data-erase-notice="local-computer">${htmlText('account.backuperase.stillhavecomputer')}</p>`}
+${accountDeletionActive ? `<p class="notice" data-erase-banner="account-deletion">${htmlText('account.backuperase.erraccountdeletionactive')} <a href="/account/delete">${htmlText('account.deletion.closingyoursignin')}</a></p>` : ''}
+${erasureAvailable ? '' : `<p class="notice" data-erase-banner="erasure-unavailable">${htmlText('account.backuperase.errerasureunavailable')}</p>`}
+<div id="erase-error" class="error" role="alert" tabindex="-1" hidden></div>
+<div class="card">
+  <h2>${htmlText('account.backuperase.whathappensheading')}</h2>
+  <div class="grant">
+    <div class="n">1</div>
+    <div>
+      <div class="gt">${htmlText('account.backuperase.beaterasedtitle')}</div>
+      <div class="gd">${htmlText('account.backuperase.beaterasedbody')}</div>
+    </div>
+  </div>
+  <div class="grant">
+    <div class="n">2</div>
+    <div>
+      <div class="gt">${htmlText('account.backuperase.beatsafetitle')}</div>
+      <div class="gd">${safeBeatBody}</div>
+    </div>
+  </div>
+  <div class="grant">
+    <div class="n">3</div>
+    <div>
+      <div class="gt">${htmlText('account.backuperase.beattimingtitle')}</div>
+      <div class="gd">${htmlText('account.backuperase.beattimingbody')}</div>
+    </div>
+  </div>
+  <details class="erase-details">
+    <summary>${htmlText('account.backuperase.timingdisclosuresummary')}</summary>
+    <p>${htmlText('account.backuperase.timingdisclosurebody')}</p>
+  </details>
+  <label class="ack">
+    <input id="erase-ack" type="checkbox" name="confirmation" value="yes" required>
+    <span>${htmlText('account.backuperase.acksolecopy')}</span>
+  </label>
+  ${proofSection}
+  <div class="btn-row" style="margin-top:8px">
+    <a class="btn secondary" href="/services/backup">${htmlText('account.backuperase.keepbackupcta')}</a>
+  </div>
+</div>
+</div>`,
+    afterMain: `<script>${BACKUP_ERASE_JS}</script>`,
+  });
+}
+
+export function renderBackupEraseStatusPage({
+  menu,
+  entitlement,
+  hasScoutComp = false,
+  remainingActiveBackups = 0,
+  receipt,
+}) {
+  const isVerified = receipt.verifiedAt != null;
+  const entStatus = entitlement?.status || '';
+  const isCompOnly = entitlement?.source === 'comp' && entStatus === 'active';
+  const isPaidActive = (entStatus === 'active' || entStatus === 'past_due') && !isCompOnly;
+  const cancelPending = Boolean(entitlement?.cancel_at_period_end);
+  let reminder = '';
+  if (isCompOnly) {
+    reminder = t('account.backuperase.billingstillonscout');
+  } else if (isPaidActive) {
+    if (cancelPending) {
+      reminder = hasScoutComp ? t('account.backuperase.billingstillonscout') : '';
+    } else {
+      reminder = remainingActiveBackups > 0
+        ? t('account.backuperase.billingstillonpaidothersleft')
+        : t('account.backuperase.billingstillonpaidnoneleft');
+    }
+  }
+  const proofLabel = backupProofMethodLabel(receipt.method);
+  const acceptedText = formatDeadline(receipt.acceptedAt);
+  const statusHref = `/services/backup/erase/${encodeURIComponent(receipt.instanceId)}/status?id=${encodeURIComponent(receipt.id)}`;
+
+  if (!isVerified) {
+    return layout({
+      title: t('account.backuperase.erasingheading'),
+      body: `${topbar(menu)}
+<a class="back" href="/services/backup">${BACK_SVG} ${htmlText('account.services.encryptedbackup3')}</a>
+<div class="pagehead">
+  <h1>${htmlText('account.backuperase.erasingheading')}</h1>
+  <p class="signed-in"><span class="pill erasing"><span class="dot"></span>${htmlText('account.backuperase.pillerasing')}</span></p>
+</div>
+<div class="card" data-erase-state="erasing" data-receipt-id="${escAttr(receipt.id)}" data-instance-id="${escAttr(receipt.instanceId)}">
+  <div class="waiting" style="align-items:flex-start;margin-bottom:12px">
+    <span class="spinner" aria-hidden="true" style="margin-top:3px"></span>
+    <h2 style="margin:0">${esc(t('account.backuperase.erasingheadline', { instanceId: receipt.instanceId }))}</h2>
+  </div>
+  <p>${htmlText('account.backuperase.erasingbody')}</p>
+  <dl class="meta-dl">
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metaconfirmedwith')}</dt><dd>${esc(proofLabel)}</dd></div>
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metaaccepted')}</dt><dd>${esc(acceptedText)}</dd></div>
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metacleanup')}</dt><dd>${htmlText('account.backuperase.metacleanupinprogress')}</dd></div>
+  </dl>
+  ${reminder ? `<p class="notice">${esc(reminder)}</p>` : ''}
+  <details class="erase-details">
+    <summary>${htmlText('account.backuperase.erasingdetailssummary')}</summary>
+    <p>${htmlText('account.backuperase.erasingdetailsbody')}</p>
+  </details>
+  <div class="btn-row">
+    <a class="btn primary" href="${escAttr(statusHref)}">${htmlText('account.backuperase.checkstatuscta')}</a>
+    <a class="btn secondary" href="/services/backup">${htmlText('account.backuperase.backtobackupcta')}</a>
+  </div>
+</div>`,
+    });
+  }
+
+  return layout({
+    title: t('account.backuperase.verifiedheading'),
+    body: `${topbar(menu)}
+<a class="back" href="/services/backup">${BACK_SVG} ${htmlText('account.services.encryptedbackup3')}</a>
+<div class="pagehead">
+  <h1>${htmlText('account.backuperase.verifiedheading')}</h1>
+  <p class="signed-in"><span class="pill erased"><span class="dot"></span>${htmlText('account.backuperase.pillerased')}</span></p>
+</div>
+<div class="card" data-erase-state="verified" data-receipt-id="${escAttr(receipt.id)}" data-instance-id="${escAttr(receipt.instanceId)}">
+  <h2 style="display:flex;align-items:flex-start;gap:9px;font-size:1.12rem;margin-bottom:10px"><span style="flex:none;display:inline-flex;margin-top:2px">${CHECK_SVG}</span><span>${esc(t('account.backuperase.verifiedheadline', { instanceId: receipt.instanceId }))}</span></h2>
+  <p>${htmlText('account.backuperase.verifiedbody')}</p>
+  <dl class="meta-dl">
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metaconfirmedwith')}</dt><dd>${esc(proofLabel)}</dd></div>
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metaaccepted')}</dt><dd>${esc(acceptedText)}</dd></div>
+    <div class="meta-dl-row"><dt>${htmlText('account.backuperase.metaverifiedempty')}</dt><dd>${esc(formatDeadline(receipt.verifiedAt))}</dd></div>
+  </dl>
+  ${reminder ? `<p class="notice">${esc(reminder)}</p>` : ''}
+  <p class="disclosure" style="margin-top:10px">${htmlText('account.backuperase.transparencynote')}</p>
+  <div class="btn-row" style="margin-top:16px">
+    <a class="btn primary" href="/services/backup">${htmlText('account.backuperase.backtobackupcta')}</a>
+    <a class="btn secondary" href="/transparency">${htmlText('account.transparency.datatransparency')}</a>
+  </div>
+</div>`,
   });
 }
 
@@ -1684,7 +2169,7 @@ const TRANSPARENCY_GROUPS = [
   { heading: t('account.portal.servicesandbilling'), classes: ['entitlements', 'renewal_notices', 'subscription_withdrawals', 'subscription_start_requests', 'subscription_cancellations', 'stripe_customers'] },
   { heading: t('account.transparency.privatenetwork'), href: '/private-network', classes: ['spl_bindings'] },
   { heading: t('account.portal.privatenetworkrelay'), classes: [], relay: true },
-  { heading: t('account.transparency.encryptedbackup'), href: '/services/backup', classes: ['spb_bindings', 'spb_mint_audit', 'spb_sweep_audit'] },
+  { heading: t('account.transparency.encryptedbackup'), href: '/services/backup', classes: ['spb_bindings', 'spb_enrollments', 'spb_erasures', 'spb_mint_audit', 'spb_sweep_audit'] },
   { heading: t('account.transparency.confidentialprocessing'), href: '/confidential-processing', classes: ['spp_bindings', 'spp_mint_audit'] },
   { heading: 'solstone.me', href: SME_SERVICE_PATH, hrefWhen: 'smeOnSale', classes: ['sme_bindings', 'mcp_bridge_bindings'] },
   { heading: t('account.transparency.scout'), href: '/scout', classes: ['scout_applications', 'scout_lifecycle_events'] },
@@ -1717,6 +2202,7 @@ const TRANSPARENCY_TITLE_FIELD = {
   stripe_customers: 'stripe_customer_id',
   scout_applications: 'status',
   scout_lifecycle_events: 'to_status',
+  spb_erasures: 'instance_id',
   spb_mint_audit: 'outcome',
   spp_mint_audit: 'outcome',
   spb_sweep_audit: 'occurred_at',
@@ -1766,6 +2252,9 @@ const TRANSPARENCY_FIELD_LABELS = {
   acme_account_pinned_at: t('account.transparency.pinned'),
   acme_account_replaced_at: t('account.portal.accountreplaced'),
   journal_update_refused_at: t('account.head.updaterefused'),
+  accepted_at: t('account.transparency.accepted'),
+  verified_at: t('account.transparency.verifiedempty'),
+  method: t('account.transparency.method'),
 };
 
 const TRANSPARENCY_SHOW_NEWEST = 20;
@@ -1794,6 +2283,10 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
     if (text === 'minted') return t('account.portal.given');
     if (text.startsWith('refused_')) return TRANSPARENCY_REFUSALS[text] || t('account.transparency.refused');
     return text.replaceAll('_', ' ');
+  }
+  if (className === 'spb_erasures' && name === 'method') {
+    if (value === 'passkey' || value === 'recovery_key' || value === 'lapse') return backupProofMethodLabel(value);
+    return String(value);
   }
   if (name === 'label' && className === 'mcp_bridge_bindings') return `${value}.solstone.me`;
   if (name === 'reason_code') return String(value).replaceAll('_', ' ');

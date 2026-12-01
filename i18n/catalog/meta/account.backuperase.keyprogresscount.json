@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "inline/backup-erase.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "count",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 108,
+  "source_revision": "2c4e7e7a8aba02b8422590adccd0017c2d4529973c6fac8971986f00eef00aea",
+  "risk": "routine",
+  "auto_merge": true
+}

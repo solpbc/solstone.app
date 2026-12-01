@@ -1,0 +1,28 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBackupErasePage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "instanceId",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 708,
+  "source_revision": "fc372a28d1cd5b94d7803c536f178bf64aa388097fa3f167a091ae3067b6ae6a",
+  "risk": "consent",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ]
+}

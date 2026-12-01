@@ -62,7 +62,7 @@ describe('spb encrypted backup billing', () => {
     expect(activeHtml).not.toContain('paid through');
     expect(activeHtml).toContain('action="/services/backup/portal"');
     expect(activeHtml).toContain('action="/services/backup/cancel"');
-    expect(activeHtml).toContain('if you turn encrypted backup off, sol pbc keeps your encrypted copy for 30 days.');
+    expect(activeHtml).toContain('data-backup-retention="paid"');
 
     await seedEntitlement({
       accountId: account.accountId,
@@ -99,7 +99,7 @@ describe('spb encrypted backup billing', () => {
     const pastDue = await get('/services/backup?checkout=cancel&billing=missing', testEnv, session.cookie);
     const pastDueHtml = await pastDue.text();
     expect(pastDueHtml).toContain("your last payment didn't go through");
-    expect(pastDueHtml).toContain('if you turn encrypted backup off, sol pbc keeps your encrypted copy for 30 days.');
+    expect(pastDueHtml).toContain('data-backup-retention="paid"');
     expect(pastDueHtml).toContain('no charge made.');
     expect(pastDueHtml).toContain('billing management is available after encrypted backup starts.');
   });
@@ -121,7 +121,7 @@ describe('spb encrypted backup billing', () => {
     expect(html).toContain('scheduled to turn off on 2027-01-15');
     expect(html).toContain('action="/services/backup/portal"');
     expect(html).not.toContain('action="/services/backup/cancel"');
-    expect(html).toContain('if you turn encrypted backup off, sol pbc keeps your encrypted copy for 30 days.');
+    expect(html).toContain('data-backup-retention="paid"');
   });
 
   it('creates checkout sessions with spb prices, metadata, and return urls', async () => {
@@ -176,7 +176,7 @@ describe('spb encrypted backup billing', () => {
     const defaultHtml = await defaultReturn.text();
     expect(defaultHtml).toContain(notice);
     expect(defaultHtml.indexOf(notice)).toBeLessThan(defaultHtml.indexOf('<div class="pagehead">'));
-    expect(defaultHtml).not.toContain('your journal stays on your device either way');
+    expect(defaultHtml).not.toContain('data-backup-retention="paid"');
     expect(defaultHtml).toContain('name="plan" value="annual"');
     expect(defaultHtml).toContain('name="plan" value="monthly"');
     expect(defaultHtml.match(/name="intent" value="restore"/g)).toHaveLength(2);
@@ -184,13 +184,13 @@ describe('spb encrypted backup billing', () => {
     const plainRestore = await get('/services/backup?intent=restore', testEnv, session.cookie);
     const plainRestoreHtml = await plainRestore.text();
     expect(plainRestoreHtml).not.toContain(notice);
-    expect(plainRestoreHtml).toContain('your journal stays on your device either way');
+    expect(plainRestoreHtml).toContain('data-backup-retention="paid"');
     expect(plainRestoreHtml.match(/name="intent" value="restore"/g)).toHaveLength(2);
 
     const noMarker = await get('/services/backup?checkout=success', testEnv, session.cookie);
     const noMarkerHtml = await noMarker.text();
     expect(noMarkerHtml).not.toContain(notice);
-    expect(noMarkerHtml).toContain('your journal stays on your device either way');
+    expect(noMarkerHtml).toContain('data-backup-retention="paid"');
 
     for (const entitlement of [
       { status: 'active', source: 'stripe' },
@@ -208,9 +208,9 @@ describe('spb encrypted backup billing', () => {
       const body = await response.text();
       expect(body).toContain(notice);
       if (entitlement.source === 'stripe') {
-        expect(body).toContain('your journal stays on your device either way');
+        expect(body).toContain('data-backup-retention="paid"');
       } else {
-        expect(body).not.toContain('your journal stays on your device either way');
+        expect(body).toContain('data-backup-retention="scout"');
       }
     }
   });

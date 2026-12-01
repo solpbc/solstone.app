@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderServicesSpb",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 88,
+  "source_revision": "8ca5c8cb264539bb9c0f4321d775ec3d178fbc4842b3a21b4ad3ce5110dbafad",
+  "risk": "routine",
+  "auto_merge": true
+}

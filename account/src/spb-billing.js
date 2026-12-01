@@ -24,6 +24,7 @@ import { startNowRequest, withdrawalOn } from './withdrawal-rules.js';
 import { cancelContractHref, cancelContractRedirect } from './cancel-contract.js';
 import { billingView, cancelOffered } from './withdrawal.js';
 import { SPB_HOSTED_SERVICE as SERVICE } from './spb-entitlement.js';
+import { loadServicesSpbBackupData } from './spb-erase-page.js';
 
 const PUBLIC_ORIGIN = 'https://services.solstone.app';
 const SPB_SERVICE_PATH = '/services/backup';
@@ -38,10 +39,11 @@ export async function handleServicesSpb(req, env) {
   const url = new URL(req.url);
   const restoreIntent = url.searchParams.get('intent') === 'restore';
   const restoreCheckout = url.searchParams.get('checkout') === 'success' && restoreIntent;
-  const [menu, entitlement, csrf] = await Promise.all([
+  const [menu, entitlement, csrf, backupData] = await Promise.all([
     loadMenuContext(env, session.account_id, nowMs),
     getEntitlement(env.DB, { accountId: session.account_id, service: SERVICE }),
     csrfToken(env),
+    loadServicesSpbBackupData(env.DB, session.account_id, nowMs),
   ]);
   return signedInHtml(renderServicesSpb({
     entitlement,
@@ -60,6 +62,7 @@ export async function handleServicesSpb(req, env) {
     menu,
     restoreIntent,
     restoreCheckout,
+    ...backupData,
   }));
 }
 

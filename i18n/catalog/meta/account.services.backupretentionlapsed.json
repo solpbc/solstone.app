@@ -1,0 +1,32 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderServicesSpb",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "date",
+      "type": "string"
+    },
+    {
+      "name": "erasesOn",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 792,
+  "source_revision": "9d218cd7a8c6b8999aabfb227af4f1a899925d61e4a367ef6f04e2acc7ecc4a2",
+  "risk": "consent",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ]
+}

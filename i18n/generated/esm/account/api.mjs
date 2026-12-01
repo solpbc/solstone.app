@@ -16,6 +16,709 @@ const CATEGORIES = {
 };
 
 const MESSAGES = {
+  "account.backuperase.acksolecopy": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e61636b736f6c65636f7079",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.backtobackupcta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6261636b746f6261636b7570637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beaterasedbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62656174657261736564626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beaterasedtitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e626561746572617365647469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafelapsedmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62656174736166656c61707365646d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafelapsedone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62656174736166656c61707365646f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafepaidmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6265617473616665706169646d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafepaidone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6265617473616665706169646f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafescoutmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e626561747361666573636f75746d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafescoutone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e626561747361666573636f75746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beatsafetitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62656174736166657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beattimingbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6265617474696d696e67626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.beattimingtitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6265617474696d696e677469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.billingstillonpaidnoneleft": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62696c6c696e677374696c6c6f6e706169646e6f6e656c656674",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.billingstillonpaidothersleft": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62696c6c696e677374696c6c6f6e706169646f74686572736c656674",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.billingstillonscout": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e62696c6c696e677374696c6c6f6e73636f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.checkstatuscta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e636865636b737461747573637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.confirmheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e636f6e6669726d68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.emptystate": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e656d7074797374617465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.erasingbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65726173696e67626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.erasingdetailsbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65726173696e6764657461696c73626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.erasingdetailssummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65726173696e6764657461696c7373756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.erasingheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65726173696e6768656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.erasingheadline": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65726173696e67686561646c696e65",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.erraccountdeletionactive": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6572726163636f756e7464656c6574696f6e616374697665",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errackrequired": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65727261636b7265717569726564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errerasureunavailable": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65727265726173757265756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errpasskeycancelled": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272706173736b657963616e63656c6c6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errpasskeytoonewboth": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272706173736b6579746f6f6e6577626f7468",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.errpasskeytoonewonly": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272706173736b6579746f6f6e65776f6e6c79",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.errpasskeyunavailableboth": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272706173736b6579756e617661696c61626c65626f7468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errpasskeyunavailableonly": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272706173736b6579756e617661696c61626c656f6e6c79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errratelimited": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e657272726174656c696d69746564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errrecoverykeymalformed": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6572727265636f766572796b65796d616c666f726d6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errrecoverykeymismatch": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6572727265636f766572796b65796d69736d61746368",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.errstateconflict": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6572727374617465636f6e666c696374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.errstorageunavailable": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e65727273746f72616765756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligibleclosedistinction": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65636c6f736564697374696e6374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblecomputerbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65636f6d7075746572626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblecomputertitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65636f6d70757465727469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligibleheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c6568656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblelapsealreadylapsed": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656c61707365616c72656164796c6170736564",
+    formatIntent: "text",
+    arguments: [
+      { name: "lapsedDate", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "erasesOn", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.ineligiblelapsepaidmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656c61707365706169646d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblelapsepaidone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656c61707365706169646f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblelapsesecondaryscout": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656c617073657365636f6e6461727973636f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblelapsetitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656c617073657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligibleoptionsheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c656f7074696f6e7368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblereason": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65726561736f6e",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.ineligiblereasonunknownstart": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65726561736f6e756e6b6e6f776e7374617274",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.ineligiblerestorebody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65726573746f7265626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblerestoretitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65726573746f72657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblewhybody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c65776879626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.ineligiblewhysummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e696e656c696769626c6577687973756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keepbackupcta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b6565706261636b7570637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keycta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b6579637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyfieldhint": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796669656c6468696e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyfieldlabel": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796669656c646c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyfieldplaceholder": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796669656c64706c616365686f6c646572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyintrobrowser": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b6579696e74726f62726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyonlyemailonly": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796f6e6c79656d61696c6f6e6c79",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.keyonlynewerpasskey": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796f6e6c796e65776572706173736b6579",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.keyonlyunknownstart": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65796f6e6c79756e6b6e6f776e7374617274",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keyprogresscount": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b657970726f6772657373636f756e74",
+    formatIntent: "text",
+    arguments: [
+      { name: "count", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.keyprogressready": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b657970726f67726573737265616479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keytitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65797469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keytrustbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b65797472757374626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.keytrustsummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6b6579747275737473756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.lapsedrowmeta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c6170736564726f776d657461",
+    formatIntent: "text",
+    arguments: [
+      { name: "erasesOn", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.legacynokeybody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c65676163796e6f6b6579626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.legacynokeysummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c65676163796e6f6b657973756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.listheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c69737468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.listleadmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c6973746c6561646d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.listleadone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c6973746c6561646f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.listunavailable": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6c697374756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaaccepted": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d6574616163636570746564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metacleanup": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d657461636c65616e7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metacleanupinprogress": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d657461636c65616e7570696e70726f6772657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaconfirmedwith": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d657461636f6e6669726d656477697468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaprooflapse": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d65746170726f6f666c61707365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaproofpasskey": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d65746170726f6f66706173736b6579",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaproofrecoverykey": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d65746170726f6f667265636f766572796b6579",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.metaverifiedempty": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6d6574617665726966696564656d707479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.newerpasskeybody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6e65776572706173736b6579626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.newerpasskeysummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e6e65776572706173736b657973756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.passkeycta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e706173736b6579637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.passkeydetailmany": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e706173736b657964657461696c6d616e79",
+    formatIntent: "text",
+    arguments: [
+      { name: "count", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.passkeydetailone": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e706173736b657964657461696c6f6e65",
+    formatIntent: "text",
+    arguments: [
+      { name: "passkeyTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.passkeytitle": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e706173736b65797469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.pillerased": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70696c6c657261736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.pillerasing": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70696c6c65726173696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.proofbothheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70726f6f66626f746868656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.proofbothintro": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70726f6f66626f7468696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.proofkeyonlyheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70726f6f666b65796f6e6c7968656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.proofpasskeyonlyheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70726f6f66706173736b65796f6e6c7968656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.proofpasskeyonlyintro": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e70726f6f66706173736b65796f6e6c79696e74726f",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowdetailnostart": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7764657461696c6e6f7374617274",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.rowdetailnostartseen": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7764657461696c6e6f73746172747365656e",
+    formatIntent: "text",
+    arguments: [
+      { name: "lastSeen", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowdetailstarted": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7764657461696c73746172746564",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedDate", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowdetailstartedseen": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7764657461696c737461727465647365656e",
+    formatIntent: "text",
+    arguments: [
+      { name: "startedDate", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "lastSeen", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowerasearia": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f77657261736561726961",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowerasecta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f776572617365637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.roweraseddetail": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7765726173656464657461696c",
+    formatIntent: "text",
+    arguments: [
+      { name: "verifiedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowerasingdetail": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7765726173696e6764657461696c",
+    formatIntent: "text",
+    arguments: [
+      { name: "acceptedTime", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.rowviewreceiptcta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f777669657772656365697074637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.rowviewstatuscta": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e726f7776696577737461747573637461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.stillhavecomputer": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e7374696c6c68617665636f6d7075746572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.timingdisclosurebody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e74696d696e67646973636c6f73757265626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.timingdisclosuresummary": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e74696d696e67646973636c6f7375726573756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.transparencynote": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e7472616e73706172656e63796e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.verifiedbody": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e7665726966696564626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.verifiedheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e766572696669656468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.backuperase.verifiedheadline": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e7665726966696564686561646c696e65",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.backuperase.whathappensheading": {
+    resourceKey: "m6163636f756e742e6261636b757065726173652e7768617468617070656e7368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.billing.backyourprivatenetwork": {
     resourceKey: "m6163636f756e742e62696c6c696e672e6261636b796f7572707269766174656e6574776f726b",
     formatIntent: "text",
@@ -3678,6 +4381,32 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.services.backupretentionlapsed": {
+    resourceKey: "m6163636f756e742e73657276696365732e6261636b7570726574656e74696f6e6c6170736564",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "erasesOn", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.services.backupretentionpaid": {
+    resourceKey: "m6163636f756e742e73657276696365732e6261636b7570726574656e74696f6e70616964",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.backupretentionpaidscout": {
+    resourceKey: "m6163636f756e742e73657276696365732e6261636b7570726574656e74696f6e7061696473636f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.backupretentionscout": {
+    resourceKey: "m6163636f756e742e73657276696365732e6261636b7570726574656e74696f6e73636f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.services.billedthroughstripe": {
     resourceKey: "m6163636f756e742e73657276696365732e62696c6c65647468726f756768737472697065",
     formatIntent: "text",
@@ -3722,6 +4451,12 @@ const MESSAGES = {
   },
   "account.services.cancelconfidentialprocessing": {
     resourceKey: "m6163636f756e742e73657276696365732e63616e63656c636f6e666964656e7469616c70726f63657373696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.cancelencryptedbackup": {
+    resourceKey: "m6163636f756e742e73657276696365732e63616e63656c656e637279707465646261636b7570",
     formatIntent: "text",
     arguments: [
     ],
@@ -6890,6 +7625,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.accepted": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e6163636570746564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.active": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e616374697665",
     formatIntent: "text",
@@ -7324,6 +8065,12 @@ const MESSAGES = {
   },
   "account.transparency.managesignin2": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e6d616e6167657369676e696e32",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.method": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e6d6574686f64",
     formatIntent: "text",
     arguments: [
     ],
@@ -7919,6 +8666,12 @@ const MESSAGES = {
   },
   "account.transparency.verified": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e7665726966696564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.verifiedempty": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e7665726966696564656d707479",
     formatIntent: "text",
     arguments: [
     ],
