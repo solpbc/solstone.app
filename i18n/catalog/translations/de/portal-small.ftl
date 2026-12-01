@@ -1965,6 +1965,6 @@ account.transparency.yoursolstoneservicessignin = deine Anmeldung bei den solsto
 
 account.transparency.yoursupportpage = deiner Support-Seite
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = deine Support-Anfragen verwahrt der Support-Dienst, den { $slot-1 } getrennt betreibt, gezeigt auf
+account.transparency.yoursupportrequestsareheldbythesupportservicew = deine Supportanfragen verwahrt der Support-Dienst, den { $slot-1 } separat betreibt. du findest sie auf
 
 account.withdrawal.back = zurück
