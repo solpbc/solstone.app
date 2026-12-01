@@ -104,7 +104,7 @@ account.backuperase.ineligiblewhybody = အီးမေးလ်တစ်မျ�
 
 account.backuperase.ineligiblewhysummary = အီးမေးလ်ဖြင့် အတည်ပြုရုံနှင့် ဘာကြောင့် မလုံလောက်သလဲ
 
-account.backuperase.keepbackupcta = အရန်မိတ္တူကို ဆက်သိမ်း
+account.backuperase.keepbackupcta = အရန်မိတ္တူ ဆက်သိမ်းထား
 
 account.backuperase.keycta = ပြန်ရယူကီးဖြင့် အရန်မိတ္တူကို ဖျက်
 
@@ -1110,7 +1110,7 @@ account.portal.youcanturnitofffromthejournalanytime = ဂျာနယ်ထဲ�
 
 account.portal.youneverhavepayusyourjournal = ငွေပေးရန် ဘယ်တော့မှ မလိုပါ။ ဂျာနယ်က ကိုယ်ပိုင်ကွန်ပျူတာမှာ စက်တွင်း မော်ဒယ်နဲ့ဖြစ်စေ၊ ကိုယ်ပိုင်မော်ဒယ်နဲ့ဖြစ်စေ စဉ်းစားနိုင်သည်။ နည်းနှစ်မျိုးစလုံးမှာ { $slot-1 } မပါဝင်ပါ။ စာရင်းသွင်းမှုက { $slot-2 } လည်ပတ်ပေးတဲ့ လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲအတွက်သာ ဖြစ်သည်။
 
-account.portal.yourjournalisalwaysprivateonlyyours = ဂျာနယ်က အမြဲ သီးသန့် ဖြစ်ပြီး ပိုင်ရှင်တစ်ဦးတည်းနှင့်သာ သက်ဆိုင်သည်။
+account.portal.yourjournalisalwaysprivateonlyyours = သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။
 
 account.portal.yourjournalneedsanupdatebeforeit = { $slot-1 } လိပ်စာကို မသုံးမီ ဂျာနယ်ကို အပ်ဒိတ်လုပ်ရန် လိုသည်။ ဂျာနယ် လည်ပတ်နေသည့် ကွန်ပျူတာမှာ ဂျာနယ်ကို အပ်ဒိတ်လုပ်ပါ။ လိပ်စာက အလိုအလျောက် အသက်ဝင်မည်။
 
@@ -1196,7 +1196,7 @@ account.renewal.thankyoufromjer = jer ထံမှ ကျေးဇူးတင�
 
 account.renewal.weappreciateyoubeingapartofourmissiontogivee = လူတိုင်းရဲ့ ဒစ်ဂျစ်တယ် အမှတ်တရတွေကို လုံခြုံစွာ ထားနိုင်မည့် နေရာ ဖန်တီးပေးဖို့ ရည်ရွယ်ချက်မှာ ပါဝင်ပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။
 
-account.renewal.yourjournalisalwaysprivateonlyyours = ဂျာနယ်က အမြဲ သီးသန့် ဖြစ်ပြီး ပိုင်ရှင်တစ်ဦးတည်းနှင့်သာ သက်ဆိုင်သည်။
+account.renewal.yourjournalisalwaysprivateonlyyours = သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။
 
 account.scout.apply = လျှောက်ထား
 
@@ -1212,7 +1212,7 @@ account.scout.keptfornothing = ဘာမှ မသိမ်းထားပါ
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }ဒီဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် scout အသုံးပြုခွင့် အတည်ပြုပြီး
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် ဘာကိုမှ မသုံးပါ
+account.scout.nocontentisretainednohumanreviewsitnothingisus = အကြောင်းအရာကို သိမ်းမထားပါ · လူတစ်ဦးမျှ မစစ်ဆေးပါ · လေ့ကျင့်ရန် ဘာမှ မသုံးပါ
 
 account.scout.pending = စောင့်နေသည်
 
@@ -1232,7 +1232,7 @@ account.scout.testerprogram = · စမ်းသပ်သုံးစွဲသ�
 
 account.scout.yourjournaldoesthechecking = ဂျာနယ်က စစ်ဆေးပေးသည်
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုရသည်။ အတည်ပြုမရလျှင် မပို့ပါ။
+account.scout.yourjournalmustverifytheservicebeforeanythingi = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို အတည်ပြုရမည်။ အတည်ပြု၍ မရလျှင် မပို့ပါ။
 
 account.scout.yourservices = သင့်ဝန်ဆောင်မှုများ
 
@@ -1388,7 +1388,7 @@ account.services.noanalyticsandnotrackingsignin = အသုံးပြုမှ
 
 account.services.noanalyticsnobehavioralprofilingandno = အသုံးပြုမှု ခွဲခြမ်းသုံးသပ်ခြင်း မရှိပါ၊ အပြုအမူဆိုင်ရာ ပရိုဖိုင် မဖန်တီးပါ။ ကြားမှာ ဖုန်းရဲ့ push ဝန်ဆောင်မှုနဲ့ iphone အတွက် ကြားခံလည်ပတ်ရာ ကွန်ရက်ကို ပေးတဲ့ { $slot-1 } မှလွဲ၍ တတိယပါတီ မပါဝင်ပါ။ အသိပေးချက်တွေကို လူတစ်ဦးကို စောင့်ကြည့်ရာမှာ လုံးဝ မသုံးပါ။
 
-account.services.nocontentisretainednohumanreviews = အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် ဘာကိုမှ မသုံးပါ
+account.services.nocontentisretainednohumanreviews = အကြောင်းအရာကို သိမ်းမထားပါ · လူတစ်ဦးမျှ မစစ်ဆေးပါ · လေ့ကျင့်ရန် ဘာမှ မသုံးပါ
 
 account.services.nocontentisretainednohumanreviews2 = အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် ဘာကိုမှ မသုံးပါ။
 
@@ -1624,13 +1624,13 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = ဂျာန�
 
 account.services.yourjournalisencryptedonyourdevice = ဂျာနယ်ကို ပိုင်ရှင်တစ်ဦးတည်း ထားရှိသည့် ကီးဖြင့် စက်ပေါ်မှာ ကုဒ်ဝှက်ထားသည်။ မိတ္တူကို သိမ်းထားသူက ဖတ်မရသည့် ဒေတာအစုကိုသာ မြင်နိုင်သည်။
 
-account.services.yourjournalmustverifyservicebeforeanything = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုရသည်။ အတည်ပြုမရလျှင် မပို့ပါ။
+account.services.yourjournalmustverifyservicebeforeanything = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို အတည်ပြုရမည်။ အတည်ပြု၍ မရလျှင် မပို့ပါ။
 
 account.services.yourjournalmustverifyservicebeforeanything3 = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုရသည်။ အတည်ပြုမရလျှင် မပို့ပါ။
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုရသည်။ အတည်ပြုမရလျှင် မပို့ပါ။
+account.services.yourjournalmustverifytheservicebeforeanythingi = ဘာမှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို အတည်ပြုရမည်။ အတည်ပြု၍ မရလျှင် မပို့ပါ။
 
-account.services.yourjournalsagentsappworkswith = ဂျာနယ်ရဲ့ အေးဂျင့် အက်ပ်က ကိုယ်ပိုင် လမ်းကြောင်း သို့မဟုတ် { $slot-1 } နဲ့ အလုပ်လုပ်သည်။ လိပ်စာက { $slot-2 } ဖြစ်ပြီး ဘာကို ချိတ်ဆက်မလဲဆိုတာ အေးဂျင့် အက်ပ်မှာ စီမံနိုင်သည်။
+account.services.yourjournalsagentsappworkswith = သင့်ဂျာနယ် အေးဂျင့်အက်ပ်က ကိုယ်ပိုင် လမ်းကြောင်း သို့မဟုတ် { $slot-1 } နဲ့ အလုပ်လုပ်သည်။ လိပ်စာက { $slot-2 } ဖြစ်ပြီး ဘာတွေ ချိတ်သလဲကို အေးဂျင့်အက်ပ်မှာ စီမံသည်။
 
 account.services.yourjournalstaysondeviceitruns = ဂျာနယ်က ၎င်း လည်ပတ်နေတဲ့ စက်မှာပဲ ရှိသည်။ အသံလက္ခဏာများနှင့် ပြောသူ ပရိုဖိုင်များကို စက်ပေါ်မှာ တွက်ချက်ပြီး စက်ပြင်ပသို့ လုံးဝ မပို့ပါ။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူဆီ ဘာမှ မရောက်ပါ။
 
@@ -2192,7 +2192,7 @@ account.transparency.retiredtransientscoutenablecodes = ရပ်ဆိုင်
 
 account.transparency.revoked2 = { $date } တွင် ရုပ်သိမ်းခဲ့သည်
 
-account.transparency.revoked3 = ရုပ်သိမ်းပြီး
+account.transparency.revoked3 = ရုပ်သိမ်းထားသည်
 
 account.transparency.rotated = ကီးအသစ် ပြောင်းပြီး
 

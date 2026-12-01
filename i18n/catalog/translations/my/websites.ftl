@@ -296,7 +296,7 @@ site.branddayground.tryitdragthroughadayswitch = စမ်းကြည့်ပ�
 
 site.branddayground.usingthedayground = dayground အသုံးပြုပုံ
 
-site.branddayground.watch = နာရီ
+site.branddayground.watch = လက်ပတ်နာရီ
 
 site.branddayground.watchtheshower = ကြယ်ကြွေတာ ကြည့်ပါ
 
@@ -798,7 +798,7 @@ site.brandsystem.hardwareandengravingneveranink = ပစ္စည်းအစိ
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }ခေါင်းစဉ်{ $slot-2 } · Inter Bold၊ 28 px၊ −0.01 em
 
-site.brandsystem.howitworks = အလုပ်လုပ်ပုံ
+site.brandsystem.howitworks = လုပ်ဆောင်ပုံ
 
 site.brandsystem.howthelogoitselfisbuilt = လိုဂိုကိုယ်တိုင် ဖန်တီးထားပုံ
 
@@ -932,7 +932,7 @@ site.chrome.earlydaysonamaconwindows = { $slot-1 }အစောပိုင်း
 
 site.chrome.footer = စာမျက်နှာအောက်ခြေ
 
-site.chrome.getstarted = စတင်ရန်
+site.chrome.getstarted = စတင်
 
 site.chrome.integrate = ချိတ်ဆက်အသုံးပြုရန်
 
@@ -968,7 +968,7 @@ site.chrome.solstonehome = { $slot-1 } ပင်မစာမျက်နှာ
 
 site.chrome.sourcecodeongithub = { $slot-1 } ပေါ်က အရင်းကုဒ်
 
-site.chrome.support = အကူအညီ
+site.chrome.support = ပံ့ပိုးကူညီမှု
 
 site.chrome.tech = နည်းပညာ
 
@@ -1000,7 +1000,7 @@ site.custodybrowser.keptgoesagainlater = သိမ်းထားသည်။ �
 
 site.custodybrowser.noanswerkept = အကြောင်းမပြန်သေး။ သိမ်းထားသည်။
 
-site.custodybrowser.nothingyet = ဘာမှမရှိသေး
+site.custodybrowser.nothingyet = ဘာမှ မရှိသေးပါ
 
 site.custodybrowser.onitswaystillhere = ပို့နေဆဲ၊ ဒီမှာလည်း ရှိနေဆဲ
 
@@ -1676,7 +1676,7 @@ site.features.onedayofapplehealthreadingsand = Apple Health တစ်နေ့�
 
 site.features.onedayofthedemojournalas = နမူနာ ဂျာနယ်ထဲက တစ်နေ့စာကို ဖိုင်တွဲတစ်ခုအဖြစ် ပြထားသည်။
 
-site.features.onlinuxonlyyourowndesktop = { $slot-1 } ပေါ်မှာ ကိုယ်ပိုင် ဒက်စ်တော့သာ{ $slot-2 }#{ $slot-3 }
+site.features.onlinuxonlyyourowndesktop = { $slot-1 } ပေါ်မှာ ကိုယ်ပိုင် ဒက်စတော့သာ{ $slot-2 }#{ $slot-3 }
 
 site.features.onmacandwindowsappsyouleave = mac နဲ့ { $slot-1 } မှာ ချန်ထားသည့် အက်ပ်များက { $slot-2 }မျက်နှာပြင်ပုံကွက်များမှာ ဘယ်တော့မှ မပေါ်ပါ{ $slot-3 }။ လူသိများသည့် စကားဝှက်စီမံ အက်ပ်များကို အစကတည်းက ချန်ထားသည်။
 
@@ -1828,7 +1828,7 @@ site.features.thescreenshotsyoutake = ကိုယ်တိုင် ရို�
 
 site.features.thescreensyoullseearereal = မြင်ရမည့်ပုံတွေက ရေးသားဖန်တီးထားသည့် နမူနာဂျာနယ်ရဲ့ မျက်နှာပြင်ပုံအစစ်တွေပါ။ William Shakespeare ဘဝထဲက 1595 ခုနှစ်ကို 2025 ရက်စွဲတွေပေါ်မှာ သိမ်းထားသည်။ သူ့ဘဝအကြောင်း သိထားတာနဲ့ ခန့်မှန်းနိုင်တာကို အခြေခံပြီး အသေးစိတ်အများအပြား ဖြည့်ထားသည့် မှတ်တမ်းပြဇာတ်ပုံစံပါ။ { $slot-1 }ဂျာနယ်တစ်ခုလုံးကို အများ ဖတ်နိုင်သည်{ $slot-2 }။ ဒီပုံတွေရဲ့ နောက်က တစ်နေ့ချင်း အကြောင်းကို ဖတ်နိုင်သည်။
 
-site.features.thesolstoneappforlinuxtakesin = { $slot-2 } အတွက် { $slot-1 } အက်ပ်က ကိုယ်ပိုင် ဒက်စ်တော့ ဆက်ရှင်ကိုသာ လက်ခံသည်။ ဝင်ရောက်ရန် မျက်နှာပြင်၊ တခြားအကောင့် သို့မဟုတ် အဝေးမှ ဝင်ရောက်မှုကို ဘယ်တော့မှ မယူပါ။ လက်ခံသမျှ သင့်ဂျာနယ်ထဲ ရောက်သည်။
+site.features.thesolstoneappforlinuxtakesin = { $slot-2 } အတွက် { $slot-1 } အက်ပ်က ကိုယ်ပိုင် ဒက်စတော့ ဆက်ရှင်ကိုသာ လက်ခံသည်။ ဝင်ရောက်ရန် မျက်နှာပြင်၊ တခြားအကောင့် သို့မဟုတ် အဝေးမှ ဝင်ရောက်မှုကို ဘယ်တော့မှ မယူပါ။ လက်ခံသမျှ သင့်ဂျာနယ်ထဲ ရောက်သည်။
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } အက်ပ်တိုးချဲ့ချက်က စာသားကို လက်ခံပြီး ပုံများ မယူပါ{ $slot-2 }#{ $slot-3 }
 
@@ -1986,7 +1986,7 @@ site.featurescustody.featuresprivacy = { $slot-1 }လုပ်ဆောင်ခ
 
 site.featurescustody.fingerprintseachfile = ဖိုင်တစ်ခုစီအတွက် ဒစ်ဂျစ်တယ် လက်ဗွေ ထုတ်သည်
 
-site.featurescustody.godeeper = အသေးစိတ် ကြည့်ပါ
+site.featurescustody.godeeper = အသေးစိတ် လေ့လာရန်
 
 site.featurescustody.howadevicehandsfilestoyour = စက်တစ်လုံးက သင့်ဂျာနယ်ဆီ ဖိုင် လွှဲပေးပုံ
 
@@ -2276,7 +2276,7 @@ site.featuresdevices.thesystemleavesouttheappsyou = ရွေးထားသေ�
 
 site.featuresdevices.throughpulseaudioorpipewire = PulseAudio သို့မဟုတ် PipeWire မှတစ်ဆင့်။
 
-site.featuresdevices.throughthedesktopsscreensharingportal = Wayland ပေါ်မှာ ဒက်စ်တော့ရဲ့ မျက်နှာပြင် မျှဝေရာမှတစ်ဆင့်၊ X11 ပေါ်မှာ တိုက်ရိုက်။
+site.featuresdevices.throughthedesktopsscreensharingportal = Wayland ပေါ်မှာ ဒက်စတော့ရဲ့ မျက်နှာပြင် မျှဝေရာမှတစ်ဆင့်၊ X11 ပေါ်မှာ တိုက်ရိုက်။
 
 site.featuresdevices.tmuxintheapp = အက်ပ်ထဲက tmux
 
@@ -2304,7 +2304,7 @@ site.featuresdevices.yourpcsownsoundandone = ကိုယ့် PC ရဲ့ စ
 
 site.featuresdevices.yourscreen = သင့်မျက်နှာပြင်
 
-site.featuresdevices.yourterminal = သင့်တာမီနယ်
+site.featuresdevices.yourterminal = တာမီနယ်
 
 site.featuresdevices.yourtmuxsessionscomeintoyourjournal = tmux ဆက်ရှင်တွေက { $slot-1 } အက်ပ်မှတစ်ဆင့် သင့်ဂျာနယ်ထဲ စာသားအဖြစ် ရောက်သည်။ မျက်နှာပြင်ပုံ မပါပါ။
 
@@ -2482,7 +2482,7 @@ site.index.yourdigitallifeshouldbelong = အေးဂျင့်တွေက �
 
 site.index.yourowndevicesdothe = ကိုယ်ပိုင်စက်တွေက သိမ်းထားပေးသည်။ မျက်နှာပြင်၊ အသံကနေ သွားခဲ့သည့် နေရာတွေအထိ ဘာမျှဝေမည်ကို ရွေးနိုင်သည်။ အားလုံးက ကိုယ်တိုင်သာ ထားရှိသုံးသည့် သင့်သီးသန့် ဂျာနယ်ထဲ ဝင်သည်။
 
-site.install.addthesignedrepositoryforyourdistribution = သင့်ဖြန့်ချိမှုအတွက် လက်မှတ်ထိုးထားသော သိုလှောင်ရာကို ထည့်ပါ။ { $slot-1 } ပက်ကေ့ချ်က သင့်ဂျာနယ် ({ $slot-2 }) နဲ့ ဒက်စ်တော့ အက်ပ် ({ $slot-3 }) နှစ်ခုလုံး ထည့်ပေးသည်။ တစ်ခုသာ လိုလျှင် { $slot-4 } သို့မဟုတ် { $slot-5 } ကို ထည့်ပါ။
+site.install.addthesignedrepositoryforyourdistribution = သင့်ဖြန့်ချိမှုအတွက် လက်မှတ်ထိုးထားသော သိုလှောင်ရာကို ထည့်ပါ။ { $slot-1 } ပက်ကေ့ချ်က သင့်ဂျာနယ် ({ $slot-2 }) နဲ့ ဒက်စတော့ အက်ပ် ({ $slot-3 }) နှစ်ခုလုံး ထည့်ပေးသည်။ တစ်ခုသာ လိုလျှင် { $slot-4 } သို့မဟုတ် { $slot-5 } ကို ထည့်ပါ။
 
 site.install.alreadyhaveoneaddthesolstoneapp = တစ်ခု ရှိပြီးသားလား။ တခြား ကွန်ပျူတာ သို့မဟုတ် ဖုန်းပေါ် { $slot-1 } အက်ပ် ထည့်ပါ။
 
@@ -2506,7 +2506,7 @@ site.install.iosoripados26orlaterfree = ios သို့မဟုတ် ipados 2
 
 site.install.journal = ဂျာနယ်
 
-site.install.journalanddesktopappx8664intel = ဂျာနယ်နဲ့ ဒက်စ်တော့အက်ပ်။ x86_64 (intel သို့မဟုတ် amd) သို့မဟုတ် arm64။ ဘယ်ဟာ သုံးထားလဲ မသေချာပါသလား။ { $slot-1 } က x86_64၊ သို့မဟုတ် arm64 မှာ aarch64 ကို ပြသည်။ အခြား အမျိုးအစားကို မပံ့ပိုးပါ။
+site.install.journalanddesktopappx8664intel = ဂျာနယ်နဲ့ ဒက်စတော့အက်ပ်။ x86_64 (intel သို့မဟုတ် amd) သို့မဟုတ် arm64။ ဘယ်ဟာ သုံးထားလဲ မသေချာပါသလား။ { $slot-1 } က x86_64၊ သို့မဟုတ် arm64 မှာ aarch64 ကို ပြသည်။ အခြား အမျိုးအစားကို မပံ့ပိုးပါ။
 
 site.install.journalapp = ဂျာနယ်အက်ပ်
 
@@ -2542,7 +2542,7 @@ site.install.step5 = အဆင့် 5
 
 site.install.step6 = အဆင့် 6
 
-site.install.systempackagesputtheprogramsinusr = စနစ် ပက်ကေ့ချ်များက ပရိုဂရမ်တွေကို { $slot-1 } မှာ ထားသည်။ အကောင့် ဝန်ဆောင်မှုများကို ကိုယ်တိုင် စီစဉ်ရသည်။ ထည့်ပြီးလျှင် ကိုယ့်အကောင့်ကနေ ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပြီး ဒက်စ်တော့ အက်ပ်ကို စပါ။
+site.install.systempackagesputtheprogramsinusr = စနစ် ပက်ကေ့ချ်များက ပရိုဂရမ်တွေကို { $slot-1 } မှာ ထားသည်။ အကောင့် ဝန်ဆောင်မှုများကို ကိုယ်တိုင် စီစဉ်ရသည်။ ထည့်ပြီးလျှင် ကိုယ့်အကောင့်ကနေ ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပြီး ဒက်စတော့ အက်ပ်ကို စပါ။
 
 site.install.theinstallerverifiesreleaseswith = ထည့်သွင်းပရိုဂရမ်က ထုတ်ဝေမှုတွေကို { $slot-1 } နဲ့ စစ်သည်။ မရှိလျှင် သတ်မှတ်ထားသည့် ဗားရှင်းကို ဒေါင်းလုဒ်လုပ်သည်။ ဂျာနယ်အတွက် စနစ်ရဲ့ { $slot-2 } လည်ပတ်အစိတ်အပိုင်းလည်း လိုသည်။ { $slot-3 }၊ { $slot-4 } သို့မဟုတ် { $slot-5 }။ မရှိလျှင် ဘယ်လို ထည့်ရမည်ကို ထည့်သွင်းပရိုဂရမ်က ပြသည်။
 
@@ -2554,7 +2554,7 @@ site.install.thesolstoneappforlinux = { $slot-2 } အတွက် { $slot-1 } �
 
 site.install.thesolstoneappformac = mac အတွက် { $slot-1 } အက်ပ်
 
-site.install.turnonterminalinthe = { $slot-1 } အက်ပ် ဆက်တင်များမှာ တာမီနယ်ကို ဖွင့်ပါ။ အက်ပ်က tmux ဆက်ရှင်တွေကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ ဒက်စ်တော့ မပါသည့် { $slot-2 } ကွန်ပျူတာမှာ အက်ပ်ကို တာမီနယ်သက်သက်နဲ့ လည်ပတ်နိုင်သည်။ အဲဒီမှာ ဂျာနယ်နဲ့ တွဲချိတ်ပြီးမှ { $slot-3 } ကို လုပ်ဆောင်ပါ။
+site.install.turnonterminalinthe = { $slot-1 } အက်ပ် ဆက်တင်များမှာ တာမီနယ်ကို ဖွင့်ပါ။ အက်ပ်က tmux ဆက်ရှင်တွေကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ ဒက်စတော့ မပါသည့် { $slot-2 } ကွန်ပျူတာမှာ အက်ပ်ကို တာမီနယ်သက်သက်နဲ့ လည်ပတ်နိုင်သည်။ အဲဒီမှာ ဂျာနယ်နဲ့ တွဲချိတ်ပြီးမှ { $slot-3 } ကို လုပ်ဆောင်ပါ။
 
 site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = libsodium ပါဝင်သည်။ လိုင်စင် အသိပေးချက်များကို licenses/ တွင် ကြည့်ပါ။
 
@@ -2996,7 +2996,7 @@ site.pagedownloadjournalwindows.thejournalforwindows = { $slot-1 } အတွက�
 
 site.pagedownloadjournalwindows.thejournalforwindowssolstone = { $slot-1 } အတွက် ဂျာနယ် · { $slot-2 }
 
-site.pagedownloadjournalwindows.whatsnew = အသစ်ပါသည့် အရာများ
+site.pagedownloadjournalwindows.whatsnew = အသစ်ပါဝင်သည့်အရာများ
 
 site.pagedownloadjournalwindows.windows1022h2or11onan = x64 PC (Intel သို့မဟုတ် AMD) ပေါ်က { $slot-1 } 10 (22H2) သို့မဟုတ် 11၊ သို့မဟုတ် arm64 PC ပေါ်က { $slot-2 } 11။ ဘယ်အမျိုးအစား ရှိသလဲဆိုတာ settings › system › about ထဲက system type မှာ ပြသည် (x64-based သို့မဟုတ် ARM-based)။
 
@@ -3016,7 +3016,7 @@ site.pagedownloadmac.downloadthestandalonejournalapp = သီးခြား ဂ
 
 site.pagedownloadmac.downloadthestandalonesolstoneapp = သီးခြား { $slot-1 } အက်ပ်ကို ဒေါင်းလုဒ်လုပ်ပါ
 
-site.pagedownloadmac.experiences = တွေ့ကြုံမှုများ
+site.pagedownloadmac.experiences = အတွေ့အကြုံများ
 
 site.pagedownloadmac.installbothappsthenopeneitherone = အက်ပ် နှစ်ခုလုံး ထည့်ပြီး ကြိုက်ရာတစ်ခုကို ဖွင့်ပါ။ စီစဉ်မှုက ဂျာနယ် ဖိုင်တွဲ၊ အမြဲတမ်း အမှတ်အသားနဲ့ စဉ်းစားမည့် နည်း ရွေးရန် လမ်းညွှန်ပြီး ဘာမျှဝေချင်လဲ မေးသည်။ မိုက်ခရိုဖုန်းနဲ့ မျက်နှာပြင်က ကိုယ်တိုင် မဖွင့်မချင်း ပိတ်ထားသည်။ အဆုံးမှာ ဘရောက်ဇာထဲ သင့်ဂျာနယ် ဖွင့်လာသည်။
 
@@ -3168,7 +3168,7 @@ site.pageindex.yoursbystructure = ဖွဲ့စည်းပုံအရ ကိ
 
 site.pageindex.yoursbystructureandopensource = ဖွဲ့စည်းပုံအရ ကိုယ်တိုင်ပိုင်ပြီး အရင်းကုဒ်ဖွင့်ထားသည်
 
-site.pageinstall.addthedesktopapp = ဒက်စ်တော့အက်ပ် ထည့်ပါ
+site.pageinstall.addthedesktopapp = ဒက်စတော့အက်ပ် ထည့်ပါ
 
 site.pageinstall.addyourjournaltoyouragentwith = အေးဂျင့်အက်ပ်မှာ အဲဒီအေးဂျင့်အတွက် ပြထားသော ကွပ်ကဲစာကြောင်းနဲ့ သင့်ဂျာနယ်ကို ထည့်ပါ။ ကွန်ပျူတာတိုင်းမှာ အဲဒီစာကြောင်းက အေးဂျင့်ကို { $slot-1 } ဆီ ညွှန်သည်။
 
@@ -3332,7 +3332,7 @@ site.pageinstall.thedailybriefingforday1is = နေ့ 1 အတွက် နေ�
 
 site.pageinstall.thefullreferenceforconnectinganagent = အေးဂျင့် ချိတ်ဆက်ရန် သို့မဟုတ် သင့်ဂျာနယ်ကို အခြေခံပြီး တည်ဆောက်ရန် ကိုးကားချက် အပြည့်အစုံ →
 
-site.pageinstall.theinstalleropenssetupinyourbrowser = ထည့်သွင်းပရိုဂရမ်က ဘရောက်ဇာမှာ စီစဉ်မှုကို ဖွင့်ပေးသည်။ ဖွင့်မရလျှင် ပြသည့် လင့်ခ်ကို သုံးပါ။ ဒက်စ်တော့မပါသော စက်မှာ အခြားစက်မှ စီစဉ်မှု ဖွင့်နည်းကိုလည်း ပြသည်။
+site.pageinstall.theinstalleropenssetupinyourbrowser = ထည့်သွင်းပရိုဂရမ်က ဘရောက်ဇာမှာ စီစဉ်မှုကို ဖွင့်ပေးသည်။ ဖွင့်မရလျှင် ပြသည့် လင့်ခ်ကို သုံးပါ။ ဒက်စတော့မပါသော စက်မှာ အခြားစက်မှ စီစဉ်မှု ဖွင့်နည်းကိုလည်း ပြသည်။
 
 site.pageinstall.themicrophoneandyourlocationeachwhen = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန် မိုက်ခရိုဖုန်းနဲ့ တည်နေရာ အတွက် မေးသည်။ ဂျာနယ် တွဲချိတ်ကုဒ် ဖတ်ရန် ကင်မရာ၊ ဂျာနယ်ကို ဆက်သွယ်ရန် စက်တွင်းကွန်ရက်၊ ဖွင့်ထားလျှင် အသိပေးချက်များ အတွက်လည်း မေးသည်။ အက်ပ်က တိကျသော တည်နေရာ တောင်းသည်။ မေးချိန်မှာ သို့မဟုတ် နောက်မှ ဆက်တင်များထဲမှာ အနီးစပ်ဆုံးကို ရွေးနိုင်သည်။ မျက်နှာပြင် ထုတ်လွှင့်နေစဉ်သာ မျက်နှာပြင်က ဂျာနယ်ထဲ ဝင်သည်။ အက်ပ်မှ စတင်သည်၊ { $slot-1 } က ကိုယ်ပိုင် မျက်နှာပြင် ထုတ်လွှင့် အကွက်ကို ပြသည်။ အဲဒီမှာ သို့မဟုတ် မျက်နှာပြင် အပေါ်ဘက် အနီဘားမှ ရပ်နိုင်သည်။
 
@@ -3342,7 +3342,7 @@ site.pageinstall.themicrophoneforaudioandscreensystem = အသံအတွက်
 
 site.pageinstall.thentypemcpinclaudecodechoose = ထို့နောက် { $slot-2 } မှာ { $slot-1 } ရိုက်ပါ။ { $slot-3 }journal{ $slot-4 } ကို ရွေးပြီး အထောက်အထား အတည်ပြုပါ။
 
-site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က ဒက်စ်တော့မှ မျှဝေသမျှ လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ရောက်သည်။ အရင် ကွပ်ကဲချက်ကို ပြန်သုံးပြီး desktop ကို ရွေးပါ။ သို့မဟုတ် ဒီကွပ်ကဲချက်ကို လုပ်ဆောင်ပါ။
+site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က ဒက်စတော့မှ မျှဝေသမျှ လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ရောက်သည်။ အရင် ကွပ်ကဲချက်ကို ပြန်သုံးပြီး desktop ကို ရွေးပါ။ သို့မဟုတ် ဒီကွပ်ကဲချက်ကို လုပ်ဆောင်ပါ။
 
 site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } အက်ပ်ကို x64 PC များအတွက် ဖန်တီးထားသည်။ arm64 ပေါ်က { $slot-2 } 11 က မူလပါ အတုယူစနစ်နဲ့ x64 အက်ပ်များကို လည်ပတ်သည်။ ဒီအက်ပ်ကို arm64 မှာ မစမ်းရသေးပါ။
 
@@ -3370,7 +3370,7 @@ site.pageinstall.whatyousharewiththesolstoneapp = { $slot-1 } အက်ပ်န
 
 site.pageinstall.whenyoucontinuefromthejournalwindow = ဂျာနယ်ဝင်းဒိုးကနေ ဆက်သွားလျှင် တွဲချိတ်လင့်ခ် ဖြည့်ထားပြီးသားပါ။ နောက်မှ အက်ပ် ထည့်လျှင် ဒီကွန်ပျူတာ ပေါ်က သင့်ဂျာနယ်ကို ရှာပြီး တစ်ချက်နှိပ်ရုံနဲ့ ချိတ်သည်။ တခြားစက်ပေါ်မှာ ဂျာနယ်ရှိလျှင် အဲဒီမှာ { $slot-1 }စက် တွဲချိတ်{ $slot-2 } ကို ဖွင့်ပါ။ တွဲချိတ်လင့်ခ်ကို { $slot-3 } အက်ပ်ထဲ သုံးပြီး အမှတ်အသားတွေကို တိုက်စစ်ပါ။
 
-site.pageinstall.wheredoesthethinkinghappen = စဉ်းစားမှုကို ဘယ်မှာ လုပ်မလဲ။
+site.pageinstall.wheredoesthethinkinghappen = စဉ်းစားမှု ဘယ်နေရာမှာ လုပ်ဆောင်သလဲ။
 
 site.pageinstall.whileoursigningreputationbuildswindowsmay = လက်မှတ်ထိုးသူ ယုံကြည်မှု တည်ဆောက်နေစဉ် ဒေါင်းလုဒ် အသုံးမများသေးလို့ { $slot-1 } က { $slot-2 } အက်ပ်ကို အတည်မပြုနိုင်ကြောင်း သတိပေးနိုင်သည်။ ဖော်ပြသည့် ထုတ်ဝေသူမှာ { $slot-3 } ဖြစ်သည်။ ပြီးမှ { $slot-4 } အက်ပ်ထဲမှာ ဘာမျှဝေမည် ရွေးပါ။
 
@@ -3380,13 +3380,13 @@ site.pageinstall.youcanpauseanysourceorturn = { $slot-1 } အက်ပ်ထဲ�
 
 site.pageinstall.yourbrowseropensyourjournalspage = ဘရောက်ဇာက သင့်ဂျာနယ်ရဲ့ စာမျက်နှာကို ဖွင့်သည်။ အေးဂျင့် မြင်နိုင်တာကို ရွေး၊ ကုဒ် ထည့်ပြီး ချိတ်ပါ။
 
-site.pageinstall.yourdesktopaskswhichscreentoshare = မျက်နှာပြင်ကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန် ဘယ်မျက်နှာပြင် မျှဝေမလဲ ဒက်စ်တော့က မေးသည်။
+site.pageinstall.yourdesktopaskswhichscreentoshare = မျက်နှာပြင်ကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန် ဘယ်မျက်နှာပြင် မျှဝေမလဲ ဒက်စတော့က မေးသည်။
 
 site.pageinstall.yourjournalsagentsappworkswith = သင့်ဂျာနယ် အေးဂျင့်အက်ပ်က ကိုယ်ပိုင် လမ်းကြောင်း သို့မဟုတ် { $slot-1 } နဲ့ အလုပ်လုပ်သည်။ လိပ်စာက { $slot-2 } ဖြစ်ပြီး ဘာတွေ ချိတ်သလဲကို အေးဂျင့်အက်ပ်မှာ စီမံသည်။
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = သင့်ဂျာနယ်က ကွန်ပျူတာတစ်လုံးတည်းနဲ့ အလုပ်လုပ်လို့ ဒီအဆင့်ကို ကျော်နိုင်သည်။ { $slot-1 }၊ { $slot-2 } သို့မဟုတ် { $slot-3 } ဖုန်း ထည့်ရန် စတိုးမှ { $slot-4 } အက်ပ် ရယူပါ။ ပြီးလျှင် ကိုယ့် mac၊ { $slot-5 } သို့မဟုတ် { $slot-6 } ကွန်ပျူတာပေါ်က ဂျာနယ်နဲ့ တွဲချိတ်ပါ။ ဂျာနယ်ထဲမှာ { $slot-7 }ကွန်ရက်{ $slot-8 } ဖွင့်ပြီး { $slot-9 }စက် တွဲချိတ်{ $slot-10 } ကို ရွေးပါ။
 
-site.pageinstall.yourownmodel = ကိုယ်ပိုင် မော်ဒယ်
+site.pageinstall.yourownmodel = ကိုယ်ပိုင်မော်ဒယ်
 
 site.pageintegrate.addacustomconnectorinclaudes = { $slot-1 } ဆက်တင်များမှာ ကိုယ်ပိုင် ချိတ်ဆက်ကိရိယာတစ်ခု ထည့်ပါ။ { $slot-2 } သို့မဟုတ် ကိုယ်ပိုင်ဒိုမိန်း လိပ်စာကို သုံးပါ။
 
@@ -3726,7 +3726,7 @@ site.releases.releasenotesforthesolstoneappforx0be66cb8 = { $slot-2 } အတွ�
 
 site.releases.releasenotesforthesolstoneappon = { $slot-2 } နဲ့ { $slot-3 } ပေါ်က { $slot-1 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ တွဲချိတ်ခြင်းနဲ့ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိခြင်းဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းမှု၊ { $slot-3 } ဝန်ဆောင်မှု၊ ဒက်စ်တော့ပ်နဲ့ ပေါင်းစပ်မှု၊ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိမှုဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းမှု၊ { $slot-3 } ဝန်ဆောင်မှု၊ ဒက်စတော့ပ်နဲ့ ပေါင်းစပ်မှု၊ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိမှုဆိုင်ရာ ပြောင်းလဲမှုများ။
 
 site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းကိရိယာ၊ စနစ်သင်္ကေတနေရာ၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်ဆိုင်ရာ ပြောင်းလဲမှုများ။
 
@@ -3752,7 +3752,7 @@ site.releases.thesearetheiphoneappsown = ဒါတွေက { $slot-1 } အက�
 
 site.releases.thesearethejournalsownchanges = ဒါတွေက mac ပေါ်က ဂျာနယ်၊ ဂျာနယ်ဝင်းဒိုးနဲ့ ဂျာနယ်အပ်ဒိတ်တွေမှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။
 
-site.releases.thesearethelinuxappsown = ဒါတွေက { $slot-1 } အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းပုံ၊ { $slot-2 } ဝန်ဆောင်မှု၊ ဒက်စ်တော့ပ်နဲ့ ပေါင်းစပ်ပုံ၊ ဂျာနယ်ဆီ ဆက်သွယ်ပုံတို့ ပါဝင်ပါတယ်။ { $slot-3 } အက်ပ်က { $slot-4 } ဒက်စ်တော့ပ်ပေါ်မှာ လည်ပတ်ပါတယ်။
+site.releases.thesearethelinuxappsown = ဒါတွေက { $slot-1 } အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းပုံ၊ { $slot-2 } ဝန်ဆောင်မှု၊ ဒက်စတော့ပ်နဲ့ ပေါင်းစပ်ပုံ၊ ဂျာနယ်ဆီ ဆက်သွယ်ပုံတို့ ပါဝင်ပါတယ်။ { $slot-3 } အက်ပ်က { $slot-4 } ဒက်စတော့ပ်ပေါ်မှာ လည်ပတ်ပါတယ်။
 
 site.releases.thesearethemacappsown = ဒါတွေက mac အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းကိရိယာ၊ မီနူးဘား၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်တို့ ပါဝင်ပါတယ်။ { $slot-1 } အက်ပ်က mac ပေါ်မှာ လည်ပတ်ပါတယ်။
 
