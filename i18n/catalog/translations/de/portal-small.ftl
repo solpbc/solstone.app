@@ -995,7 +995,7 @@ account.services.encryptedbackup3 = verschlüsselte Sicherung
 
 account.services.encryptedbeforeitleaves = vor dem Verlassen des Geräts verschlüsselt
 
-account.services.firstturnedon = zuerst eingeschaltet
+account.services.firstturnedon = erstmals eingeschaltet am
 
 account.services.freefromusyourjournalwalksyou = wir berechnen dir dafür nichts. dein Journal führt dich durch die Einrichtung und prüft jeden Schritt. so erreichst du dein Journal unter einer Adresse auf deiner eigenen Domain, ganz ohne { $slot-1 } in der Verbindung. du zahlst für deine Domain und einen kleinen eigenen Server. zusammen kosten sie mehr als { $slot-2 }. richte es in der Agenten-App deines Journals ein.
 
@@ -1447,7 +1447,7 @@ account.support.fileswerenotconfirmedreselectsamefiles = die Dateien wurden nich
 
 account.support.gotitthisisrequest = verstanden, das ist Anfrage #
 
-account.support.ifaserviceisntworkingthe = wenn ein Dienst nicht funktioniert, die
+account.support.ifaserviceisntworkingthe = ein Dienst funktioniert nicht? die
 
 account.support.inprogress = läuft
 
