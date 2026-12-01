@@ -1881,7 +1881,7 @@ account.transparency.solstoneservices = solstone-Dienste
 
 account.transparency.stableidentifier = stabile Kennung
 
-account.transparency.stripecheckoutreference = { $slot-1 }-Kassenreferenz
+account.transparency.stripecheckoutreference = { $slot-1 }-Referenz zum Bezahlvorgang
 
 account.transparency.stripecustomerreference = { $slot-1 }-Kundenreferenz
 

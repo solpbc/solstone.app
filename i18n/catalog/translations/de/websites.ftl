@@ -1426,7 +1426,7 @@ site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } wir
 
 site.downloadandroid.apermissiononlythisappcanholdapp = eine Berechtigung, die nur diese App halten kann{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
-site.downloadandroid.approximatelocationaccesscoarselocation = ungefährer Ort{ $slot-1 }ACCESS_COARSE_LOCATION{ $slot-2 }
+site.downloadandroid.approximatelocationaccesscoarselocation = ungefährer Standort{ $slot-1 }ACCESS_COARSE_LOCATION{ $slot-2 }
 
 site.downloadandroid.appscanrecommendedplayprotecthasntseen = { $slot-1 }App-Scan empfohlen{ $slot-2 }Play Protect hat diese App noch nicht gesehen.
 
@@ -1672,7 +1672,7 @@ site.features.onedayofapplehealthreadingsand = ein Tag mit Messwerten und Anzahl
 
 site.features.onedayofthedemojournalas = ein Tag des Demo-Journals, als Ordner.
 
-site.features.onlinuxonlyyourowndesktop = unter { $slot-1 } nur dein eigener Schreibtisch{ $slot-2 }#{ $slot-3 }
+site.features.onlinuxonlyyourowndesktop = unter { $slot-1 } nur deine eigene Desktop-Sitzung{ $slot-2 }#{ $slot-3 }
 
 site.features.onmacandwindowsappsyouleave = auf dem Mac und unter { $slot-1 } { $slot-2 }erscheinen Apps, die du auslässt, nie in deinen Bildschirmbildern{ $slot-3 }. bekannte Apps von Passwortmanagern sind von Anfang an ausgelassen.
 
@@ -1686,7 +1686,7 @@ site.features.peoplewiththephotoyouchoose = Personen, mit dem Foto, das du wähl
 
 site.features.placesarenamedfromdatathatcomes = Orte werden aus Daten benannt, die mit deinem Journal kommen, und die Formulierung sagt, wie sicher es ist: in der Nähe, in oder bei.
 
-site.features.pointtheappatavaultand = wähle in der App einen Tresor aus, und deine Notizen gelangen in dein Journal. die App nimmt den Inhalt des Tresors entgegen und ändert den Tresor nie.
+site.features.pointtheappatavaultand = wähle in der App einen Vault aus, und deine Notizen gelangen in dein Journal. die App nimmt den Inhalt des Vaults entgegen und ändert den Vault nie.
 
 site.features.privacybuiltin = Datenschutz eingebaut
 
@@ -1758,7 +1758,7 @@ site.features.seeitinajournaltheleave = sieh es in einem Journal: die Einstellun
 
 site.features.seeitinajournaltheways = sieh es in einem Journal: die Wege, auf denen ein Agent das Journal erreicht
 
-site.features.seeitinajournalyourjournal = sieh es in einem Journal: was dein Journal{ $slot-1 } über die Notizen aus einem { $slot-2 }-Tresor berichtet
+site.features.seeitinajournalyourjournal = sieh es in einem Journal: was dein Journal{ $slot-1 } über die Notizen aus einem { $slot-2 }-Vault berichtet
 
 site.features.show = anzeigen
 
@@ -1824,7 +1824,7 @@ site.features.thescreenshotsyoutake = die Bildschirmfotos, die du machst{ $slot-
 
 site.features.thescreensyoullseearereal = was du hier siehst, sind echte Bildschirmfotos aus einem Demo-Journal, das wir geschrieben haben: ein Jahr aus William Shakespeares Leben, 1595, festgehalten unter den Daten von 2025. ein Dokudrama, das sich auf Bekanntes und Rückschlüsse aus seinem Leben stützt und viele Details ergänzt. { $slot-1 }das ganze Journal ist öffentlich{ $slot-2 }, sodass du die Tage zu den Bildschirmfotos nachlesen kannst.
 
-site.features.thesolstoneappforlinuxtakesin = die { $slot-1 }-App für { $slot-2 } nimmt deine eigene Desktop-Sitzung entgegen. der Anmeldebildschirm, andere Konten und entfernte Anmeldungen bleiben immer außen vor. alles, was die App entgegennimmt, geht in dein Journal.
+site.features.thesolstoneappforlinuxtakesin = die { $slot-1 }-App für { $slot-2 } nimmt deine eigene Desktop-Sitzung entgegen. Anmeldebildschirm, andere Konten und entfernte Anmeldungen werden immer ausgelassen. alles, was die App entgegennimmt, geht in dein Journal.
 
 site.features.thesolstoneextensiontakesintextnot = die { $slot-1 }-Erweiterung nimmt Text entgegen, keine Bilder{ $slot-2 }#{ $slot-3 }
 
@@ -1926,7 +1926,7 @@ site.features.yourjournalisjustafolderyou = dein Journal ist einfach ein Ordner,
 
 site.features.yourjournalisjustafolderyouxd4cfecad = dein Journal ist einfach ein Ordner, den du selbst verwahrst{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = so schildert{ $slot-1 }s dein Journal die Notizen aus einem { $slot-2 }-Tresor
+site.features.yourjournalsaccountofnotesfrom = so schildert{ $slot-1 }s dein Journal die Notizen aus einem { $slot-2 }-Vault
 
 site.features.yourownnetworkbydefaultprivatenetwork = standardmäßig dein eigenes Netzwerk. privates Netzwerk, wenn du von überall darauf zugreifen willst.
 
@@ -2584,7 +2584,7 @@ site.integrate.makeapairingcodeforthatroute = { $slot-1 }erstelle einen Kopplung
 
 site.integrate.n5persigninattempt20from = 5 pro Anmeldeversuch. 20 aus einer Quelle sperren den Code, bis du einen neuen erstellst.
 
-site.integrate.nonetheownerpicksthegranton = keine. die Person mit dem Journal wählt die Gewährung auf der Einwilligungsseite, und dein Client erfährt das Ergebnis über { $slot-1 }.
+site.integrate.nonetheownerpicksthegranton = keine. die Person mit dem Journal wählt die Zugriffsfreigabe auf der Einwilligungsseite, und dein Client erfährt das Ergebnis über { $slot-1 }.
 
 site.integrate.onlytheagentsownnotesand = nur die eigenen Notizen des Agenten und seine Vorschläge, die warten, bis du sie annimmst. ein Agent kann nichts anderes in deinem Journal ändern oder löschen.
 
@@ -2594,7 +2594,7 @@ site.integrate.placeshasthreedetaillevels = Orte brauchen dein ganzes Journal un
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: dynamische Client-Registrierung oder ein Metadaten-Dokument der Client-ID (deine eigene { $slot-2 }-URL als { $slot-3 })
 
-site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } und { $slot-3 }. Zugriffstoken gelten 1 Stunde. Refresh-Tokens werden bei jeder Verwendung ausgewechselt, und ein altes erneut zu verwenden widerruft die Gewährung.
+site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } und { $slot-3 }. Zugriffstoken gelten 1 Stunde. Refresh-Tokens werden bei jeder Verwendung ausgewechselt, und ein altes erneut zu verwenden widerruft die Zugriffsfreigabe.
 
 site.integrate.readaweekdrawnfrom = eine Woche lesen oder eine Datenspanne von bis zu 366 Tagen als eine Zeile pro Tag. die Woche beruht auf Aktivitäten, auch wenn keine Reflexion erstellt wurde. Erinnerungen werden aus Aktivitäten abgeleitet; Zitate, wenn vorhanden, sind die Wörter der Person mit dem Journal. eine Woche listet einige ihrer Aktivitäten; { $slot-1 } hat sie alle.
 
@@ -2636,7 +2636,7 @@ site.integrate.wellknownoauthprotectedresourcethenwell = { $slot-1 }, dann { $sl
 
 site.integrate.whenasourcepassagesaysuntimedthe = wenn eine Quellstelle { $slot-1 } sagt, sind die Zeiten darin nicht echt. { $slot-2 } liest Aktivitätsdatensätze direkt, ohne auf die Suchindexierung zu warten. seine Zeiten enthalten die { $slot-3 } des Journals. { $slot-4 } liest eine ganze Aktivität aus einer Datei, die mehrere hält. Suchreferenzen auf geänderte Aktivitätsdateien bleiben erst einmal nicht verfügbar. sie funktionieren wieder, sobald der Suchindex aktuell ist. wenn die Verbindung dein ganzes Journal mit Transkripten liest, fügt { $slot-5 } einer Aktivität auch ein Feld { $slot-6 } hinzu, wenn dein Kalender etwas geplant hatte, während sie lief. wenn die Verbindung auch Entitäten lesen kann, nennt sie die Personen auf der Einladung, die schon in deinem Journal sind. sie sagt, was geplant war, nicht wer da war. es kommt aus der Suchindexierung, kann also nach der Aktivität ankommen.
 
-site.integrate.whensearchoralistreturnsnext = wenn search oder eine Liste { $slot-1 } zurückgibt, übergib es als { $slot-2 } mit denselben Filtern, um weiterzumachen. die { $slot-3 }, die eine Liste für ein Segment, eine Aktivität oder eine Entität gibt, ist ein kurzer Name, der über Aufrufe, Neustarts des Journals und Änderungen der Gewährung gleich bleibt, damit ein Agent ihn behalten kann. jedes Lesen prüft erneut, was die Verbindung sehen darf. Cursor, { $slot-4 } und Suchreferenzen gehören zu dieser Verbindung und funktionieren nach einem Neustart des Journals oder einer Änderung der Gewährung nicht mehr; ruf list oder search erneut auf, um eine neue zu bekommen. Beschreibungen von Entitäten tragen { $slot-5 }, wenn sie gekürzt sind.
+site.integrate.whensearchoralistreturnsnext = wenn search oder eine Liste { $slot-1 } zurückgibt, übergib es als { $slot-2 } mit denselben Filtern, um weiterzumachen. die { $slot-3 }, die eine Liste für ein Segment, eine Aktivität oder eine Entität gibt, ist ein kurzer Name, der über Aufrufe, Neustarts des Journals und Änderungen der Zugriffsfreigabe gleich bleibt, damit ein Agent ihn behalten kann. jedes Lesen prüft erneut, was die Verbindung sehen darf. Cursor, { $slot-4 } und Suchreferenzen gehören zu dieser Verbindung und funktionieren nach einem Neustart des Journals oder einer Änderung der Zugriffsfreigabe nicht mehr; ruf list oder search erneut auf, um eine neue zu bekommen. Beschreibungen von Entitäten tragen { $slot-5 }, wenn sie gekürzt sind.
 
 site.integrate.youragentcansuggestacorrectionwhen = dein Agent kann eine Korrektur vorschlagen, wenn du ihm sagst, dass etwas falsch ist, wenn er die Arbeit selbst getan hat oder wenn du ihn bittest hinzusehen. der Vorschlag nennt den Agenten und wartet in den Vorschlägen deines Journals. du kannst ihn annehmen, was geschehen ist oder einen Namen vor dem Annehmen bearbeiten oder ihn verwerfen. dadurch wird dieselbe Korrektur angewendet, die du auch selbst vornehmen kannst. du kannst sie rückgängig machen. wenn dein Agent vorschlägt, dass zwei Personen dieselbe Person sind, wählst du, welcher Name bleibt. den Vorschlag anzunehmen führt die beiden Personen zusammen. eine Zusammenführung lässt sich nicht rückgängig machen. du kannst Vorschläge für einen Agenten in der Agenten-App ausschalten; Vorschläge, die schon warten, bleiben dort, damit du sie prüfst.
 
@@ -2784,7 +2784,7 @@ site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } fragt dich
 
 site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 } gewährt diese, wenn die App installiert wird. du wirst danach nicht gefragt, weil keine dieser Berechtigungen für sich Zugriff auf etwas Privates gibt.
 
-site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } verlangt von einer App, anzugeben, welche Arbeit sie weiter tut, mit einem dauerhaften Hinweis, während du in einer anderen App bist. das ist diese Angabe, und sie gewähren nichts. Mikrofon, Kamera und Ort und die Frage von { $slot-2 }, wenn du die Bildschirmquelle einschaltest, sind weiterhin die Schwelle.
+site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } verlangt von einer App, anzugeben, welche Arbeit sie weiter tut, mit einem dauerhaften Hinweis, während du in einer anderen App bist. das ist diese Angabe, und sie gewähren nichts. Mikrofon, Kamera und Standort und die Frage von { $slot-2 }, wenn du die Bildschirmquelle einschaltest, sind weiterhin die Schwelle.
 
 site.pagedownloadandroid.checkthefileisours = prüfe, ob die Datei von uns ist
 
@@ -2800,7 +2800,7 @@ site.pagedownloadandroid.ifyouhavetheandroidbuildtools = wenn du die Build-Tools
 
 site.pagedownloadandroid.ifyourphonehasgoogleplayservices = wenn dein Telefon { $slot-1 }-Dienste hat, sieht Play Protect die Datei beim Installieren an, und { $slot-2 }bei einer Version, die Play Protect noch nicht gesehen hat, hält es an und fragt{ $slot-3 }. jede unserer Veröffentlichungen ist eine Datei, die es noch nicht gesehen hat, rechne also jedes Mal damit, wenn du eine neuere Version installierst:
 
-site.pagedownloadandroid.nothingwhenyouopenittheapp = nichts, wenn du sie öffnest. beim ersten Start sind alle Quellen ausgeschaltet. für jede Quelle wirst du erst dann nach der Berechtigung gefragt, wenn du sie einschaltest. der Audio-Bildschirm fragt nach dem Mikrofon, nicht nach der Kamera oder dem Ort.
+site.pagedownloadandroid.nothingwhenyouopenittheapp = nichts, wenn du sie öffnest. beim ersten Start sind alle Quellen ausgeschaltet. für jede Quelle wirst du erst dann nach der Berechtigung gefragt, wenn du sie einschaltest. der Audio-Bildschirm fragt nach dem Mikrofon, nicht nach der Kamera oder dem Standort.
 
 site.pagedownloadandroid.onadegoogledphonethereis = auf einem Telefon ohne Google gibt es keinen Play-Protect-Schritt, weil dort nichts ist, das ihn ausführt. die Berechtigung { $slot-1 }unbekannte Apps installieren{ $slot-2 } in Schritt 2 gehört zu { $slot-3 } selbst und gilt weiter: sie ist Teil von { $slot-4 }, nicht Teil von { $slot-5 }. wir haben das auf GrapheneOS nicht getestet, also beschreiben wir keine Bildschirme, die wir nicht gesehen haben. wenn du eines nutzt und etwas auf dieser Seite dafür falsch ist, { $slot-6 }sag es uns{ $slot-7 }, und wir korrigieren die Seite.
 
@@ -2810,17 +2810,17 @@ site.pagedownloadandroid.phoneswithoutgoogleplayservices = Telefone ohne Dienste
 
 site.pagedownloadandroid.playprotect = Play Protect
 
-site.pagedownloadandroid.soaplacecansitalongsidewhat = damit in deinem Journal neben dem, was die App entgegennimmt, auch der Ort stehen kann. die App fragt nur nach dem ungefähren Ort, nie nach dem genauen Ort.
+site.pagedownloadandroid.soaplacecansitalongsidewhat = damit in deinem Journal neben dem, was die App entgegennimmt, auch der Ort stehen kann. die App fragt nur nach dem ungefähren Standort, nie nach dem genauen Standort.
 
 site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } ist bei { $slot-2 }{ $slot-3 }{ $slot-4 }. hier kannst du sie auch direkt herunterladen: dieselbe App, von uns signiert, auf unserem eigenen Server, für ein Telefon ohne { $slot-5 } oder für alle, die es lieber nicht nutzen. sie kommt nicht aus einem Store, also behandelt { $slot-6 } sie als App aus einer Quelle, die es nicht erkennt, und bittet dich, sie zu erlauben, in den Schritten unten. wenn du die Datei lieber selbst prüfst, bevor du sie ausführst, brauchst du dafür einen Computer, und das steht weiter unten auf dieser Seite.
 
-site.pagedownloadandroid.sotheappcanremindyouafter = damit die App dich, nachdem du dein Telefon neu gestartet hast, daran erinnern kann, dass Audio, Kamera oder Ort warten, weil du sie an gelassen hast. die App zu öffnen startet sie wieder.
+site.pagedownloadandroid.sotheappcanremindyouafter = damit die App dich, nachdem du dein Telefon neu gestartet hast, daran erinnern kann, dass Audio, Kamera oder Ortung warten, weil du sie an gelassen hast. die App zu öffnen startet sie wieder.
 
 site.pagedownloadandroid.sotheappsowninternalmessages = damit die eigenen internen Nachrichten der App von anderen Apps auf deinem Telefon nicht gelesen werden können. die App definiert diese Berechtigung über eine AndroidX-Bibliothek für sich selbst. nichts anderes kann diese Berechtigung je erhalten.
 
 site.pagedownloadandroid.sotheongoingnoticestayswhereyou = damit der dauerhafte Hinweis sichtbar bleibt, und nicht eingeklappt wird.
 
-site.pagedownloadandroid.soyoucanseetheongoingnotice = damit du den dauerhaften Hinweis siehst, während Audio, Kamera, Ort oder der Bildschirm an ist, davon erfährst, wenn eines stoppt, und Benachrichtigungen aus deinem Journal siehst, wenn du sie einschaltest. sag nein, und die Quellen laufen weiter; du verlierst die Hinweise, und du kannst sie später in den Einstellungen einschalten. { $slot-1 } 12 und früher fragt nicht und erlaubt sie ab der Installation.
+site.pagedownloadandroid.soyoucanseetheongoingnotice = damit du den dauerhaften Hinweis siehst, während Audio, Kamera, Ortung oder der Bildschirm an ist, davon erfährst, wenn eines stoppt, und Benachrichtigungen aus deinem Journal siehst, wenn du sie einschaltest. sag nein, und die Quellen laufen weiter; du verlierst die Hinweise, und du kannst sie später in den Einstellungen einschalten. { $slot-1 } 12 und früher fragt nicht und erlaubt sie ab der Installation.
 
 site.pagedownloadandroid.thatlistisreadoutofthe = diese Liste wird aus der Datei gelesen, die du gleich herunterlädst, nicht aus unserem Quelltext. { $slot-1 } mischt Berechtigungen aus den Bibliotheken ein, auf denen eine App aufbaut, und die letzten beiden oben kommen so an. lies sie selbst, wenn du die Build-Tools von { $slot-2 } hast:
 
@@ -3250,9 +3250,9 @@ site.pageinstall.thefullreferenceforconnectinganagent = die vollständige Refere
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = das Installationsprogramm öffnet die Ersteinrichtung in deinem Browser. wenn es das nicht kann, nimm den Link, den es ausgibt. auf einem Computer ohne grafische Oberfläche gibt es außerdem aus, wie du die Ersteinrichtung von einem anderen Computer aus öffnest.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein Ort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen; dein lokales Netzwerk, um dein Journal zu erreichen; und Benachrichtigungen, wenn du sie einschaltest. die App fragt nach deinem genauen Ort; du kannst ungefähr wählen, wenn sie fragt, oder später in den Einstellungen. dein Bildschirm geht nur in dein Journal, während du ihn überträgst: du startest die Übertragung aus der App, { $slot-1 } zeigt sein eigenes Blatt für die Bildschirmübertragung, und du beendest sie dort oder über den roten Balken oben auf deinem Bildschirm.
+site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen; dein lokales Netzwerk, um dein Journal zu erreichen; und Benachrichtigungen, wenn du sie einschaltest. die App fragt nach deinem genauen Standort; du kannst ungefähr wählen, wenn sie fragt, oder später in den Einstellungen. dein Bildschirm geht nur in dein Journal, während du ihn überträgst: du startest die Übertragung aus der App, { $slot-1 } zeigt seinen eigenen Dialog für die Bildschirmübertragung, und du beendest sie dort oder über den roten Balken oben auf deinem Bildschirm.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = das Mikrofon und dein Ort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen oder wenn du sie als Quelle einschaltest; und Benachrichtigungen beim ersten Mal, wenn du zu teilen anfängst.
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen oder wenn du sie als Quelle einschaltest; und Benachrichtigungen beim ersten Mal, wenn du zu teilen anfängst.
 
 site.pageinstall.themicrophoneforaudioandscreensystem = das Mikrofon für Audio, und { $slot-1 }Bildschirm- { $slot-2 } Systemaudioaufnahme{ $slot-3 } für deinen Bildschirm und den Ton, den dein Mac abspielt. außerdem fragt sie danach, Geräte in deinem lokalen Netzwerk zu finden, damit die { $slot-4 }-App dein Journal finden kann.
 
@@ -3296,7 +3296,7 @@ site.pageinstall.youcanpauseanysourceorturn = du kannst jede Quelle aus der { $s
 
 site.pageinstall.yourbrowseropensyourjournalspage = dein Browser öffnet die Seite deines Journals. wähle, was der Agent sehen darf, gib den Code ein und verbinde.
 
-site.pageinstall.yourdesktopaskswhichscreentoshare = dein Desktop fragt, welchen Bildschirm du teilen willst, wenn du deinen Bildschirm als Quelle einschaltest.
+site.pageinstall.yourdesktopaskswhichscreentoshare = deine Desktop-Umgebung fragt, welchen Bildschirm du teilen willst, wenn du deinen Bildschirm als Quelle einschaltest.
 
 site.pageinstall.yourjournalsagentsappworkswith = die Agenten-App deines Journals funktioniert mit deiner eigenen Route oder mit { $slot-1 }; { $slot-2 } ist die Adresse, und in der Agenten-App verwaltest du, was sich verbindet.
 
@@ -3316,7 +3316,7 @@ site.pageintegrate.addtheaddresstoyouragent = füge die Adresse zu deinem Agente
 
 site.pageintegrate.agent = Agent
 
-site.pageintegrate.alwaysoneveryconnectioncansavenotes = an, außer du pausierst es. jede Verbindung kann Notizen speichern und nur diejenigen abrufen, die sie gespeichert hat. andere Agenten können sie über die Suche finden, wenn ihre Gewährung sie abdeckt. du kannst sie in deinem Journal lesen und löschen.
+site.pageintegrate.alwaysoneveryconnectioncansavenotes = an, außer du pausierst es. jede Verbindung kann Notizen speichern und nur diejenigen abrufen, die sie gespeichert hat. andere Agenten können sie über die Suche finden, wenn ihre Zugriffsfreigabe sie abdeckt. du kannst sie in deinem Journal lesen und löschen.
 
 site.pageintegrate.amodelcontextprotocolserverinsideyour = ein Server für das Model Context Protocol innerhalb deines Journals. jeder MCP-Client kann ihn verwenden.
 
@@ -3378,9 +3378,9 @@ site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }noch am Anfang
 
 site.pageintegrate.entities = Entitäten
 
-site.pageintegrate.everycallischeckedagainwhenit = jeder Aufruf wird erneut geprüft, wenn er ankommt, sodass das Einschränken einer Gewährung sofort gilt
+site.pageintegrate.everycallischeckedagainwhenit = jeder Aufruf wird erneut geprüft, wenn er ankommt, sodass das Einschränken einer Zugriffsfreigabe sofort gilt
 
-site.pageintegrate.everyconnectiongetsitsowngrantyou = jede Verbindung bekommt ihre eigene Gewährung. du wählst sie, wenn du den Agenten genehmigst, und du kannst sie später in { $slot-1 }Agenten{ $slot-2 } oder mit den { $slot-3 }-Befehlen ändern.
+site.pageintegrate.everyconnectiongetsitsowngrantyou = jede Verbindung bekommt ihre eigene Zugriffsfreigabe. du wählst sie, wenn du den Agenten genehmigst, und du kannst sie später in { $slot-1 }Agenten{ $slot-2 } oder mit den { $slot-3 }-Befehlen ändern.
 
 site.pageintegrate.facets = Facetten
 
@@ -3388,9 +3388,9 @@ site.pageintegrate.forexamplewithtranscriptsonlylimitedto = zum Beispiel, nur mi
 
 site.pageintegrate.geminicli = { $slot-1 }
 
-site.pageintegrate.grantswholejournalfacetskinds = Gewährungen: ganzes Journal, Facetten, Arten
+site.pageintegrate.grantswholejournalfacetskinds = Zugriffsfreigabeen: ganzes Journal, Facetten, Arten
 
-site.pageintegrate.howagrantshapeswhattheagent = wie eine Gewährung prägt, was der Agent sieht
+site.pageintegrate.howagrantshapeswhattheagent = wie eine Zugriffsfreigabe prägt, was der Agent sieht
 
 site.pageintegrate.howlongitlasts = wie lange es gilt
 
@@ -3406,7 +3406,7 @@ site.pageintegrate.itsownnotes = eigene Notizen
 
 site.pageintegrate.journaltextinwhatthetoolsreturn = enthält der Journaltext in einer Werkzeugantwort Link-, Bild- oder { $slot-1 }-Markup, verwendet er dafür Markdown-Escapes. im { $slot-2 }-Text eines Ergebnisses erscheinen auch die Trennzeichen für Links, Bilder und { $slot-3 } als { $slot-4 }-Escapes. { $slot-5 } gibt die eigenen Notizen deines Agenten so zurück, wie er sie geschrieben hat.
 
-site.pageintegrate.keysworkatthejournalsown = Schlüssel funktionieren auf dem eigenen Computer des Journals und über { $slot-1 }. die Wege per WLAN oder VPN und über die eigene Domain nehmen nur angemeldete Agenten an. { $slot-2 } und { $slot-3 } verwalten sie, und { $slot-4 } / { $slot-5 } verwalten die Gewährungen.
+site.pageintegrate.keysworkatthejournalsown = Schlüssel funktionieren auf dem eigenen Computer des Journals und über { $slot-1 }. die Wege per WLAN oder VPN und über die eigene Domain nehmen nur angemeldete Agenten an. { $slot-2 } und { $slot-3 } verwalten sie, und { $slot-4 } / { $slot-5 } verwalten die Zugriffsfreigabeen.
 
 site.pageintegrate.limit = Grenze
 
@@ -3508,7 +3508,7 @@ site.pageintegrate.thentalktoitlikeanymcp = dann sprich mit ihm wie mit jedem MC
 
 site.pageintegrate.theserverisopensourceifyou = der Server ist quelloffen. wenn du darauf aufbaust oder dein Agent ihn verstehen soll, fang hier an:
 
-site.pageintegrate.thetoolstheirschemasandhowa = die Werkzeuge, ihre Schemata und wie eine Gewährung sie filtert
+site.pageintegrate.thetoolstheirschemasandhowa = die Werkzeuge, ihre Schemata und wie eine Zugriffsfreigabe sie filtert
 
 site.pageintegrate.tohaveyouragentreaditgive = damit dein Agent das liest, gib ihm dies: { $slot-1 }
 
@@ -3538,7 +3538,7 @@ site.pageintegrate.writes = schreibt
 
 site.pageintegrate.wrongcodes = falsche Codes
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = dein Agent findet die verfügbaren Werkzeuge über { $slot-1 }. sie hängen von der Version deines Journals und der Gewährung ab. unter "braucht" steht, für welche Art von Daten du Zugriff gewähren musst, damit das Werkzeug verfügbar ist. gib Tage als { $slot-2 } oder { $slot-3 } an. search und die { $slot-4 }-Werkzeuge akzeptieren für { $slot-5 } Werte von 1–100. bei recall sind es 1–20.
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = dein Agent findet die verfügbaren Werkzeuge über { $slot-1 }. sie hängen von der Version deines Journals und der Zugriffsfreigabe ab. unter "braucht" steht, für welche Art von Daten du Zugriff gewähren musst, damit das Werkzeug verfügbar ist. gib Tage als { $slot-2 } oder { $slot-3 } an. search und die { $slot-4 }-Werkzeuge akzeptieren für { $slot-5 } Werte von 1–100. bei recall sind es 1–20.
 
 site.pageintegrate.yourchoices = deine Auswahl
 
@@ -3642,7 +3642,7 @@ site.releases.releasenotesforthesolstoneappforx0be66cb8 = Versionshinweise für 
 
 site.releases.releasenotesforthesolstoneappon = Versionshinweise für die { $slot-1 }-App auf { $slot-2 } und { $slot-3 }, in klarer Sprache. Änderungen an Kopplung und Abgleich.
 
-site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Schreibtischintegration und am Abgleich.
+site.releases.releasenotesforthesolstonelinuxapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen an der Installation, am { $slot-3 }-Dienst, an der Desktop-Integration und am Abgleich.
 
 site.releases.releasenotesforthesolstonewindowsapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }, in klarer Sprache. Änderungen am Installationsprogramm, am Infobereich, an den Einstellungen und an der automatischen Aktualisierung.
 
@@ -3668,7 +3668,7 @@ site.releases.thesearetheiphoneappsown = hier stehen die Änderungen an der { $s
 
 site.releases.thesearethejournalsownchanges = das sind die eigenen Änderungen des Journals auf dem Mac: dein Journal, sein Fenster und seine Aktualisierungen.
 
-site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Schreibtischintegration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Schreibtisch.
+site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Desktop-Integration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Schreibtisch.
 
 site.releases.thesearethemacappsown = das sind die eigenen Änderungen der Mac-App: Installationsprogramm, Menüleiste, Einstellungen und automatische Aktualisierung. die { $slot-1 }-App läuft auf deinem Mac.
 
