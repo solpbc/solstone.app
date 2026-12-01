@@ -908,7 +908,7 @@ account.scout.testerprogram = · programa de prueba
 
 account.scout.yourjournaldoesthechecking = tu diario se encarga de la revisión
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = tu diario debe verificar el servicio antes de que se envíe algo. si no puede verificar, no envía.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = tu diario debe verificar el servicio antes de enviar nada. si no puede verificarlo, no envía nada.
 
 account.scout.yourservices = tus servicios
 
@@ -1290,11 +1290,11 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = tu diario obti
 
 account.services.yourjournalisencryptedonyourdevice = tu diario está cifrado en tu dispositivo con una clave que solo tú guardas. quien almacena la copia solo llega a ver un blob ilegible.
 
-account.services.yourjournalmustverifyservicebeforeanything = tu diario debe verificar el servicio antes de que se envíe algo. si no puede verificar, no envía.
+account.services.yourjournalmustverifyservicebeforeanything = tu diario debe verificar el servicio antes de enviar nada. si no puede verificarlo, no envía nada.
 
 account.services.yourjournalmustverifyservicebeforeanything3 = tu diario debe verificar el servicio antes de que se envíe algo; si no puede verificar, no envía.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = tu diario debe verificar el servicio antes de que se envíe algo. si no puede verificar, no envía.
+account.services.yourjournalmustverifytheservicebeforeanythingi = tu diario debe verificar el servicio antes de enviar nada. si no puede verificarlo, no envía nada.
 
 account.services.yourjournalsagentsappworkswith = la app de agentes de tu diario funciona con tu propia ruta o con { $slot-1 }; { $slot-2 } es la dirección, y la app de agentes es donde administras lo que se conecta.
 
