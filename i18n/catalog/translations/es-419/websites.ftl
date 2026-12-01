@@ -96,7 +96,7 @@ site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
 
 site.brand.logoswordmarks = logos { $slot-1 } marcas denominativas
 
-site.brand.mark = símbolo
+site.brand.mark = marca
 
 site.brand.markblack = símbolo, negro
 
