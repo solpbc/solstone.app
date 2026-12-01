@@ -1251,6 +1251,105 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.closurebackup.keptafterclose": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6b6570746166746572636c6f7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.keptreclaim": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6b6570747265636c61696d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.keptsooner": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6b657074736f6f6e6572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.keptsoonerlink": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6b657074736f6f6e65726c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.keptwhy": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6b657074776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.listheading": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6c69737468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.medialine": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e6d656469616c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.reclaimlink": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e7265636c61696d6c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.reviewheading": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e72657669657768656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.reviewlead": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e7265766965776c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.rowclosesat": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e726f77636c6f7365736174",
+    formatIntent: "text",
+    arguments: [
+      { name: "deadline", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.closurebackup.rowclosesreview": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e726f77636c6f736573726576696577",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.rowerasing": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e726f7765726173696e67",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.closurebackup.rowkeptreview": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e726f776b657074726576696577",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.closurebackup.rowkeptuntil": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e726f776b657074756e74696c",
+    formatIntent: "text",
+    arguments: [
+      { name: "until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.closurebackup.ruleline": {
+    resourceKey: "m6163636f756e742e636c6f737572656261636b75702e72756c656c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.credentialchange.emailverifiednowverifyyourpasskeytoo": {
     resourceKey: "m6163636f756e742e63726564656e7469616c6368616e67652e656d61696c76657269666965646e6f77766572696679796f7572706173736b6579746f6f",
     formatIntent: "text",
@@ -1974,6 +2073,24 @@ const MESSAGES = {
   },
   "account.enable.restorefromencryptedbackup": {
     resourceKey: "m6163636f756e742e656e61626c652e726573746f726566726f6d656e637279707465646261636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.restoreupdatebody": {
+    resourceKey: "m6163636f756e742e656e61626c652e726573746f7265757064617465626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.restoreupdateheading": {
+    resourceKey: "m6163636f756e742e656e61626c652e726573746f726575706461746568656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.restoreupdatelink": {
+    resourceKey: "m6163636f756e742e656e61626c652e726573746f72657570646174656c696e6b",
     formatIntent: "text",
     arguments: [
     ],
@@ -3806,6 +3923,157 @@ const MESSAGES = {
   },
   "account.push.youhavenewnotification": {
     resourceKey: "m6163636f756e742e707573682e796f75686176656e65776e6f74696669636174696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.confirmagain": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e636f6e6669726d616761696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.copied": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e636f70696564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.copy": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e636f7079",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.costs": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e636f737473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.downloadagain": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e646f776e6c6f6164616761696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.empty": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e656d707479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.errexpired": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e65727265787069726564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.errgone": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e657272676f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.errunavailable": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e657272756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.filedownloaded": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e66696c65646f776e6c6f61646564",
+    formatIntent: "text",
+    arguments: [
+      { name: "file", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "expires", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.reclaim.filedownloadedlast": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e66696c65646f776e6c6f616465646c617374",
+    formatIntent: "text",
+    arguments: [
+      { name: "file", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "expires", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.reclaim.getaccess": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e676574616363657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.getaccessaria": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e67657461636365737361726961",
+    formatIntent: "text",
+    arguments: [
+      { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.reclaim.keystays": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6b65797374617973",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.landinglink": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6c616e64696e676c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.lead": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.listlead": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6c6973746c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.listunavailable": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6c697374756e617661696c61626c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.rowkept": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e726f776b657074",
+    formatIntent: "text",
+    arguments: [
+      { name: "until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.reclaim.step1": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7374657031",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.step2": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7374657032",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.step3": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7374657033",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.stepsheading": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e737465707368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.title": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7469746c65",
     formatIntent: "text",
     arguments: [
     ],

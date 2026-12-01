@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderDeletionPage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 387,
+  "source_revision": "96ce056e320c1ae74525c987123f90a3b7809068a0a7b8009652b7151fec5497",
+  "risk": "consent",
+  "auto_merge": false
+}

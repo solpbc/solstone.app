@@ -4,6 +4,7 @@ import { attrText, countText, htmlLang, htmlText, scriptText, t, termsText } fro
 
 import { PORTAL_CSS_HREF, SUNARC_JS_SRC } from './assets.js';
 import { BACKUP_ERASE_JS } from './inline/backup-erase.js';
+import { BACKUP_RECLAIM_JS } from './inline/backup-reclaim.js';
 import { ENROLL_JS } from './inline/passkey-enroll.js';
 import { LANDING_JS } from './inline/passkey-landing.js';
 import { SUPPORT_DRAFT_JS } from './inline/support-draft.js';
@@ -166,7 +167,8 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
   </form>
 </div>
 <p class="disclosure">${htmlText('account.signin.noanalyticsandnotrackingthisis')}</p>
-<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>`,
+<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>
+<p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
     afterMain: `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>${SUPPORT_DRAFT_JS}</script><script>${LANDING_JS}</script>`,
   });
@@ -495,6 +497,20 @@ export function renderEnableSpbRestoreNeedsSubscription() {
   <h2>${htmlText('account.enable.encryptedbackupisoff')}</h2>
   <p>${htmlText('account.enable.solpbcisstillholdinganencrypted')}</p>
   <a class="btn primary" href="/services/backup?intent=restore">${htmlText('account.enable.turnencryptedbackupbackon')}</a>
+</div>`,
+  });
+}
+
+// A journal too old for the restore handoff asks with the retired intent. It needs an update,
+// and then the owner starts the restore again from that journal.
+export function renderEnableSpbRestoreUpdate() {
+  return layout({
+    title: t('account.enable.restoreupdateheading'),
+    body: `${brandbar()}
+<div class="card">
+  <h1>${htmlText('account.enable.restoreupdateheading')}</h1>
+  <p data-notice="journal-restore-update">${htmlText('account.enable.restoreupdatebody')}</p>
+  <p><a class="btn primary" href="https://solstone.app/download">${htmlText('account.enable.restoreupdatelink')}</a></p>
 </div>`,
   });
 }
@@ -2472,14 +2488,16 @@ ${renderDeletionForm({
 <p>${htmlText('account.deletion.journalonyourdevicesisnttouched')}</p>
 <p>${esc(CLOSE_TIMING_LINE)} ${htmlText('account.deletion.fromthemomentyouconfirmyouhave72hourstochangey')}</p>
 <p class="notice">${esc(rulesOn ? CLOSE_PAID_LINE_RULES : CLOSE_PAID_LINE)}</p>
-<p class="notice">${htmlText('account.deletion.ifsolpbcrunsyourencryptedbackup')}</p>
+<p class="notice">${htmlText('account.closurebackup.ruleline')} ${htmlText('account.closurebackup.medialine')}</p>
 <p class="disclosure"><a href="https://solpbc.org/privacy#your-rights">${htmlText('account.deletion.whatsolpbcdeletesandfewthings')}</a></p>`,
   });
 }
 
 export function renderDeletionProofPage({ menu, purpose, error = '', status = '' }) {
-  const action = purpose === 'cancel' ? '/account/delete/cancel' : '/account/delete/confirm';
-  const actionLabel = purpose === 'cancel' ? t('account.deletion.keepmysignin') : t('account.deletion.closemysignin');
+  // Closing goes through the review, which shows what happens to each backup under the proof
+  // that will actually sign the close. Keeping the sign-in confirms directly, as before.
+  const action = purpose === 'cancel' ? '/account/delete/cancel' : '/account/delete/review';
+  const actionLabel = purpose === 'cancel' ? t('account.deletion.keepmysignin') : t('account.cancel.continue');
   return layout({
     title: t('account.deletion.confirmitsyou'),
     mainClass: 'deletion-surface',
@@ -2510,6 +2528,7 @@ ${renderDeletionForm({
   statusId: 'deletion-passkey-status',
   intro: t('account.deletion.ifyousetuppasskeyconfirmwith'),
   extra: `<button class="btn secondary" type="button" data-deletion-passkey data-purpose="${escAttr(purpose)}">${htmlText('account.deletion.useyourpasskey')}</button>`,
+  method: purpose === 'cancel' ? 'post' : 'get',
 })}
 ${deletionPasskeyScript()}`,
   });
@@ -2571,7 +2590,7 @@ ${exportPasskeyScript()}`,
 
 export const DELETION_EXPORT_PROMPT_LINK = t('account.portal.downloadwhatsolpbcholdsbeforeyour');
 
-export function renderDeletionCancelPage({ menu, phase, exportEnabled = false, deadline = '' }) {
+export function renderDeletionCancelPage({ menu, phase, exportEnabled = false, deadline = '', schedule = [] }) {
   if (phase === 'purging') {
     return layout({
       title: t('account.deletion.closingyoursignin2'),
@@ -2596,7 +2615,7 @@ ${renderDeletionForm({
   intro: t('account.deletion.keepyoursigninconfirmits'),
   extra: '<p class="notice">' + htmlText('account.deletion.ifsubscriptionwasduerenewwhileyour') + '</p>',
   statusId: 'deletion-cancel-status',
-})}${deadline ? `<p>${esc(deletionDeadlineLine(deadline))}</p>` : ''}${exportLink}`,
+})}${deadline ? `<p>${esc(deletionDeadlineLine(deadline))}</p>` : ''}${closureScheduleList(schedule, 'held')}${exportLink}`,
   });
 }
 
@@ -2611,7 +2630,7 @@ export function deletionDeadlineLine(deadline) {
   return t('account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin', { deadline });
 }
 
-export function renderDeletionStatus({ state = t('account.deletion.wecantshowwherethisstands'), canCancel = false, canSignInToCancel = false, deadline = '' } = {}) {
+export function renderDeletionStatus({ state = t('account.deletion.wecantshowwherethisstands'), canCancel = false, canSignInToCancel = false, deadline = '', schedule = [] } = {}) {
   const action = canCancel
     ? '<p><a class="btn primary" href="/account/delete">' + htmlText('account.deletion.keepmysignin') + '</a></p>'
     : canSignInToCancel
@@ -2619,7 +2638,7 @@ export function renderDeletionStatus({ state = t('account.deletion.wecantshowwhe
       : '';
   return layout({
     title: t('account.deletion.yoursignin2'),
-    body: `<div class="card">${brandbar()}<h1>${htmlText('account.deletion.yoursignin2')}</h1><p aria-live="polite">${esc(state)}</p>${deadline ? `<p>${esc(deletionDeadlineLine(deadline))}</p>` : ''}${action}</div>`,
+    body: `<div class="card">${brandbar()}<h1>${htmlText('account.deletion.yoursignin2')}</h1><p aria-live="polite">${esc(state)}</p>${deadline ? `<p>${esc(deletionDeadlineLine(deadline))}</p>` : ''}${closureScheduleList(schedule, 'held')}${action}</div>`,
     showFooter: false,
   });
 }
@@ -2635,6 +2654,138 @@ export function renderDeletionUnavailablePage({ menu } = {}) {
   <p class="lead">${htmlText('account.deletion.pleasetryagainlater')}</p>
   <p><a class="btn primary" href="/account/delete">${htmlText('account.deletion.back')}</a></p>
 </div>`,
+  });
+}
+
+// A date in a sentence never breaks across lines: the message is rendered with a marker, escaped,
+// and the date goes back in unbreakable.
+const DATE_MARK = '\u2063DATE\u2063';
+function withNobrDate(message, date) {
+  return esc(message).replace(DATE_MARK, `<span class="nobr">${esc(date)}</span>`);
+}
+
+// One row per hosted backup on the sign-in, saying what closing does to it. `review` is before
+// confirmation (relative times, since the clock starts at confirm); `held` is during the 72 hours
+// (exact times from the frozen schedule).
+function closureScheduleList(schedule, mode) {
+  if (!Array.isArray(schedule) || !schedule.length) return '';
+  const kept = schedule.filter((row) => row.disposition === 'protected');
+  const rows = schedule.map((row) => {
+    const isKept = row.disposition === 'protected';
+    const kind = isKept ? 'kept' : row.disposition === 'erasing' ? 'erasing' : 'closes';
+    // An erase already accepted, or a lapse already due, keeps its own date.
+    const when = formatDeadline(row.deadline_at);
+    const detail = kind === 'erasing'
+      ? withNobrDate(t('account.closurebackup.rowerasing', { date: DATE_MARK }), when)
+      : mode === 'review'
+        ? esc(t(isKept ? 'account.closurebackup.rowkeptreview' : 'account.closurebackup.rowclosesreview'))
+        : isKept
+          ? withNobrDate(t('account.closurebackup.rowkeptuntil', { until: DATE_MARK }), when)
+          : withNobrDate(t('account.closurebackup.rowclosesat', { deadline: DATE_MARK }), when);
+    return `<div class="row backup-row" style="cursor:default" data-closure-backup="${kind}" data-instance-id="${escAttr(row.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(row.instance_id)}</div>
+    <div class="desc">${detail}</div>
+  </div>
+</div>`;
+  }).join('');
+  const keptNote = !kept.length
+    ? ''
+    : mode === 'review'
+      ? `<p class="disclosure">${htmlText('account.closurebackup.keptwhy')} ${htmlText('account.closurebackup.keptreclaim')}</p>
+<p class="disclosure">${htmlText('account.closurebackup.keptsooner')} <a href="/services/backup">${htmlText('account.closurebackup.keptsoonerlink')}</a></p>`
+      : `<p class="disclosure">${htmlText('account.closurebackup.keptafterclose')} <a href="/backup/reclaim">${htmlText('account.closurebackup.reclaimlink')}</a></p>`;
+  return `<section class="closure-backups" aria-labelledby="closure-backups-heading">
+<h2 id="closure-backups-heading">${htmlText('account.closurebackup.listheading')}</h2>
+<div class="card"><div class="list">${rows}</div></div>
+${keptNote}
+</section>`;
+}
+
+export function renderDeletionReviewPage({ menu, schedule = [] }) {
+  return layout({
+    title: t('account.closurebackup.reviewheading'),
+    mainClass: 'deletion-surface',
+    deletionActive: Boolean(menu?.deletion),
+    body: `${topbar(menu)}
+<a class="back" href="/account/delete">${BACK_SVG} ${htmlText('account.deletion.back')}</a>
+<h1>${htmlText('account.closurebackup.reviewheading')}</h1>
+<p class="lead">${htmlText('account.closurebackup.reviewlead')}</p>
+${closureScheduleList(schedule, 'review')}
+<div class="card"><form method="post" action="/account/delete/confirm">
+<input type="hidden" name="purpose" value="delete">
+<button class="btn danger" type="submit">${htmlText('account.deletion.closemysignin')}</button>
+</form></div>`,
+  });
+}
+
+const RECLAIM_TOOL_LINKS = '<a href="https://rclone.org/install/">rclone</a> · <a href="https://restic.readthedocs.io/en/stable/020_installation.html">restic</a>';
+
+// Public and signed-out: get back an encrypted backup kept after a sign-in was closed with
+// email alone. `signin` confirms the email through the ordinary sign-in fields, `list` shows
+// what is kept for that email, and the access step runs in the browser (BACKUP_RECLAIM_JS),
+// which turns the read-only access into an rclone file the owner downloads.
+export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf = '', turnstileSiteKey = '' } = {}) {
+  let main;
+  if (state === 'signin') {
+    main = `<p class="lead">${htmlText('account.reclaim.lead')}</p>
+<div class="card">
+  <form method="post" action="/backup/reclaim/signin">
+    <input type="hidden" name="csrf" value="${escAttr(csrf)}">
+    <label for="email">${htmlText('account.cancel.email')}</label>
+    <input id="email" type="email" name="email" autocomplete="email" required placeholder="you@example.com" maxlength="254">
+    <div class="cf-turnstile" data-sitekey="${escAttr(turnstileSiteKey)}" data-theme="auto"></div>
+    <button class="btn primary block" type="submit">${htmlText('account.cancel.continue')}</button>
+  </form>
+</div>`;
+  } else if (state === 'list' && backups.length) {
+    const rows = backups.map((b) => {
+      const until = formatDeadline(b.available_until);
+      return `<div class="row backup-row" style="cursor:default" data-reclaim-row data-instance-id="${escAttr(b.instance_id)}">
+  ${IC_BACKUP}
+  <div class="body">
+    <div class="title">${journalIdLabel(b.instance_id)}</div>
+    <div class="desc">${withNobrDate(t('account.reclaim.rowkept', { until: DATE_MARK }), until)}</div>
+  </div>
+  <div class="trail"><button class="row-action neutral" type="button" data-reclaim-access data-id="${escAttr(b.id)}" data-instance-id="${escAttr(b.instance_id)}" data-until="${escAttr(until)}" aria-label="${escAttr(t('account.reclaim.getaccessaria', { instanceId: b.instance_id }))}">${htmlText('account.reclaim.getaccess')}</button></div>
+</div>`;
+    }).join('');
+    main = `<p class="lead">${htmlText('account.reclaim.listlead')}</p>
+<div class="card"><div class="list">${rows}</div></div>
+<div id="reclaim-error" class="error" role="alert" tabindex="-1" hidden></div>
+<p id="reclaim-again" hidden><a href="/backup/reclaim">${htmlText('account.reclaim.confirmagain')}</a></p>
+<section id="reclaim-steps" class="reclaim-steps" aria-labelledby="reclaim-steps-heading" hidden
+  data-file-template="${escAttr(t('account.reclaim.filedownloaded', { file: '__FILE__', expires: '__EXPIRES__', until: '__UNTIL__' }))}"
+  data-file-template-last="${escAttr(t('account.reclaim.filedownloadedlast', { file: '__FILE__', expires: '__EXPIRES__' }))}">
+  <h2 id="reclaim-steps-heading" tabindex="-1">${htmlText('account.reclaim.stepsheading')}</h2>
+  <p id="reclaim-file-line"></p>
+  <p><button class="btn secondary" type="button" data-reclaim-again>${htmlText('account.reclaim.downloadagain')}</button></p>
+  <ol>
+    <li><p>${htmlText('account.reclaim.step1')} ${RECLAIM_TOOL_LINKS}</p></li>
+    <li><p>${htmlText('account.reclaim.step2')}</p>
+      <div class="reclaim-cmd"><code id="reclaim-cmd-copy"></code><button class="btn secondary" type="button" data-copy-for="reclaim-cmd-copy">${htmlText('account.reclaim.copy')}</button></div></li>
+    <li><p>${htmlText('account.reclaim.step3')}</p>
+      <div class="reclaim-cmd"><code id="reclaim-cmd-restore"></code><button class="btn secondary" type="button" data-copy-for="reclaim-cmd-restore">${htmlText('account.reclaim.copy')}</button></div></li>
+  </ol>
+  <p class="disclosure">${htmlText('account.reclaim.keystays')}</p>
+</section>`;
+  } else if (state === 'list') {
+    main = `<p class="lead">${htmlText('account.reclaim.empty')}</p>`;
+  } else {
+    main = `<p class="lead">${htmlText('account.reclaim.listunavailable')}</p>`;
+  }
+  return layout({
+    title: t('account.reclaim.title'),
+    body: `${brandbar()}
+<h1>${htmlText('account.reclaim.title')}</h1>
+${main}
+<p class="disclosure">${htmlText('account.reclaim.costs')}</p>`,
+    afterMain: state === 'signin'
+      ? '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
+      : state === 'list' && backups.length
+        ? `<script>${BACKUP_RECLAIM_JS}</script>`
+        : '',
   });
 }
 
@@ -2656,6 +2807,7 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
     const finish = await fetch('/account/delete/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose,response})});
     if (!finish.ok) throw new Error('finish');
     status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
+    if (purpose === 'delete') window.location.assign('/account/delete/review');
   } catch (_) { window.location.reload(); }
 }));
 </script>`;

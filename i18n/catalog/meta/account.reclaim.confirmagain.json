@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBackupReclaimPage",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "43b615357ff8e198a1695c6db45e5558652f67e31e65a3405f750db6ccd14ed5",
+  "risk": "routine",
+  "auto_merge": true
+}
