@@ -1714,13 +1714,13 @@ site.features.searchresultsforromeointhedemo = డెమో జర్నల్�
 
 site.features.seeeachlayer = ప్రతి పొరను చూడండి →
 
-site.features.seehoweachsolstoneappdoesthese = ప్రతి { $slot-1 } యాప్ వీటిని ఎలా చేస్తుందో చూడండి, పరికరం పరికరంగా →
+site.features.seehoweachsolstoneappdoesthese = ప్రతి పరికరంలో { $slot-1 } యాప్ ఇవన్నీ ఎలా చేస్తుందో చూడండి →
 
-site.features.seeitinajournalacall = ఒక జర్నల్‌లో చూడండి: ప్రతి పంక్తికి ఎవరు చెప్పారో ఉన్న ఒక కాల్
+site.features.seeitinajournalacall = ఒక జర్నల్‌లో చూడండి: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపించే కాల్
 
 site.features.seeitinajournaladay = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-2 } మ్యాప్‌పై ఒక రోజు{ $slot-1 } ప్రదేశాలు
 
-site.features.seeitinajournalameeting = ఒక జర్నల్‌లో చూడండి: ఒక మీటింగ్ ట్రాన్స్క్రిప్ట్, ప్రతి పంక్తిలో ఎవరు చెప్పారో
+site.features.seeitinajournalameeting = ఒక జర్నల్‌లో చూడండి: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపించే మీటింగ్ ట్రాన్స్క్రిప్ట్
 
 site.features.seeitinajournalameetingx4ba371bb = ఒక జర్నల్‌లో చూడండి: ఒక సవరణ తర్వాత మళ్ళీ రాసిన మీటింగ్{ $slot-1 } సారాంశం, { $slot-2 }మీరు సవరించారు{ $slot-3 } అని గుర్తు పెట్టబడింది
 
@@ -1730,11 +1730,11 @@ site.features.seeitinajournalaperson = ఒక జర్నల్‌లో చూ
 
 site.features.seeitinajournalapicture = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక చిత్రం, దాని క్యాప్షన్‌తో
 
-site.features.seeitinajournalatranscript = ఒక జర్నల్‌లో చూడండి: ఒక పదం పక్కన సాధ్యమైన పేరుతో ఒక ట్రాన్స్క్రిప్ట్ పంక్తి
+site.features.seeitinajournalatranscript = ఒక జర్నల్‌లో చూడండి: ట్రాన్స్క్రిప్ట్‌లో ఒక పదం పక్కన సూచించిన పేరు
 
 site.features.seeitinajournalclaudeconnected = ఒక జర్నల్‌లో చూడండి: { $slot-1 }, కనెక్ట్ అయి ఉంది, అది చూడగల సమాచార రకాలతో
 
-site.features.seeitinajournaloneday = ఒక జర్నల్‌లో చూడండి: Apple Health రీడింగ్‌లు మరియు సంఖ్యల ఒక రోజు
+site.features.seeitinajournaloneday = ఒక జర్నల్‌లో చూడండి: ఒక రోజుకు సంబంధించిన Apple Health రీడింగ్‌లు, గణనలు
 
 site.features.seeitinajournalquotessaid = ఒక జర్నల్‌లో చూడండి: ఒక వారంలో మీరు చెప్పిన మాటలు
 
@@ -1746,49 +1746,49 @@ site.features.seeitinajournalthejournalx1233b6ba = ఒక జర్నల్‌�
 
 site.features.seeitinajournalthejournalx7e394e7e = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } బ్యాకప్ పేజీ
 
-site.features.seeitinajournalthejournalx897fd444 = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } ఎక్స్‌పోర్ట్ నియంత్రణ
+site.features.seeitinajournalthejournalx897fd444 = ఒక జర్నల్‌లో చూడండి: జర్నల్‌ను{ $slot-1 } ఎక్స్‌పోర్ట్ చేసే ఎంపిక
 
-site.features.seeitinajournalthejournalxcef07bc4 = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు మరియు crablike మరియు cosmos పదాలు
+site.features.seeitinajournalthejournalxcef07bc4 = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
 
 site.features.seeitinajournalthejournalxd037b82f = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } రిటెన్షన్ సెట్టింగ్‌లు
 
-site.features.seeitinajournalthejournalxed61775e = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } ఆలోచన పేజీ, లోకల్ ఆక్టివ్‌తో
+site.features.seeitinajournalthejournalxed61775e = ఒక జర్నల్‌లో చూడండి: స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్{ $slot-1 } ఆలోచన పేజీ
 
 site.features.seeitinajournaltheleave = ఒక జర్నల్‌లో చూడండి: ఇతర గొంతులను మినహాయించే సెట్టింగ్
 
 site.features.seeitinajournaltheways = ఒక జర్నల్‌లో చూడండి: ఏజెంట్ జర్నల్‌తో కనెక్ట్ అయ్యే మార్గాలు
 
-site.features.seeitinajournalyourjournal = ఒక జర్నల్‌లో చూడండి: ఒక { $slot-2 } వాల్ట్ నుండి నోట్స్ గురించి మీ జర్నల్{ $slot-1 } చెప్పినది
+site.features.seeitinajournalyourjournal = ఒక జర్నల్‌లో చూడండి: { $slot-2 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్{ $slot-1 } చెప్పినది
 
-site.features.show = చూపు
+site.features.show = చూపించేవి
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } దీన్ని నడుపుతుంది. పంపే ముందు మీ జర్నల్ ప్రచురించిన బిల్డ్‌ను ధృవీకరిస్తుంది, సరిచూడటం పూర్తి కాలేకపోతే ఏదీ పంపబడదు. ఏ కంటెంట్ ఉంచబడదు, ఏ మనిషీ సమీక్షించదు, శిక్షణకు ఏదీ వాడబడదు.
+site.features.solpbcrunsityourjournalverifies = { $slot-1 } దీన్ని నడుపుతుంది. పంపే ముందు మీ జర్నల్ ప్రచురించిన బిల్డ్‌ను ధృవీకరిస్తుంది. ఆ తనిఖీ పూర్తి కాకపోతే ఏదీ పంపదు. ఎలాంటి కంటెంట్‌నూ నిల్వ చేయరు, ఏ వ్యక్తీ దాన్ని సమీక్షించరు, శిక్షణకు ఏదీ వాడరు.
 
-site.features.somanycapabilitiessearchorfilterby = ఎన్నో సామర్థ్యాలు. వెతకండి, లేదా పరికరం ద్వారా ఫిల్టర్ చేయండి
+site.features.somanycapabilitiessearchorfilterby = ఎన్నో సామర్థ్యాలు. వెతకండి లేదా పరికరాన్ని బట్టి ఫిల్టర్ చేయండి
 
-site.features.sourcesondevicesyoulivewith = మీరు కలిసి ఉండే పరికరాల్లోని మూలాలు
+site.features.sourcesondevicesyoulivewith = మీరు రోజూ వాడే పరికరాల్లోని మూలాలు
 
-site.features.streamingvideostepsaside = ప్రసార వీడియో పక్కకు తప్పుకుంటుంది{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = స్ట్రీమింగ్ వీడియోకు మినహాయింపు{ $slot-1 }#{ $slot-2 }
 
-site.features.switchingjournalsneverloseswhatson = జర్నల్‌లు మార్చడం పరికరంపై ఉన్నదాన్ని ఎప్పుడూ కోల్పోదు{ $slot-1 }#{ $slot-2 }
+site.features.switchingjournalsneverloseswhatson = జర్నల్ మారినా పరికరంలో ఉన్నదేదీ ఎప్పుడూ పోదు{ $slot-1 }#{ $slot-2 }
 
 site.features.thatsnotrightchangesthejournal = "అది సరైనది కాదు" జర్నల్‌ను మారుస్తుంది
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "అది సరైనది కాదు" జర్నల్‌ను మారుస్తుంది{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = ఆడియో, మీ జర్నల్ దానిలో గుర్తించింది, జర్నల్ సారాంశం మరియు మీ సవరణలు వేరు వేరు వాటిగా ఉంచబడతాయి.
+site.features.theaudiowhatyourjournalrecognizedin = ఆడియో, అందులో మీ జర్నల్ గుర్తించిన విషయాలు, జర్నల్ సారాంశం, మీ సవరణలు విడివిడిగా ఉంచబడతాయి.
 
-site.features.thedemojournals2025asa = డెమో జర్నల్{ $slot-1 } 2025, రోజుల గ్రిడ్‌గా, ప్రతి రోజు అది ఎన్ని కార్యకలాపాలు ఉంచుతుందో దాని ప్రకారం రంగు
+site.features.thedemojournals2025asa = డెమో జర్నల్{ $slot-1 }లో 2025 సంవత్సరం ఒక రోజుల గ్రిడ్‌గా. ఆయా రోజుల కార్యకలాపాల సంఖ్యను బట్టి ఒక్కో రోజుకు ఒక రంగు
 
-site.features.thedemojournalsuniquemark = డెమో జర్నల్ యొక్క ప్రత్యేక మార్క్.
+site.features.thedemojournalsuniquemark = డెమో జర్నల్‌కు ప్రత్యేకమైన మార్క్.
 
-site.features.thedemoyeareachdaycoloredby = డెమో సంవత్సరం, ప్రతి రోజు దాని కార్యకలాపాల ప్రకారం రంగు.
+site.features.thedemoyeareachdaycoloredby = డెమో సంవత్సరం. ప్రతి రోజుకూ ఆ రోజు కార్యకలాపాలను బట్టి రంగు.
 
 site.features.thefulllist = పూర్తి జాబితా
 
 site.features.thejournalsbackuppage = జర్నల్{ $slot-1 } బ్యాకప్ పేజీ
 
-site.features.thejournalsexportcontrol = జర్నల్{ $slot-1 } ఎక్స్‌పోర్ట్ నియంత్రణ
+site.features.thejournalsexportcontrol = జర్నల్‌ను{ $slot-1 } ఎక్స్‌పోర్ట్ చేసే ఎంపిక
 
 site.features.thejournalsimportpage = జర్నల్{ $slot-1 } ఇంపోర్ట్ పేజీ
 
@@ -1796,7 +1796,7 @@ site.features.thejournalsmarkalwaysconfirmit = జర్నల్ మార్�
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = జర్నల్ మార్క్: ఇది మీ జర్నల్ అని ఎప్పుడూ నిర్ధారించండి{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు మరియు crablike మరియు cosmos పదాలు
+site.features.thejournalsmarktwoiconsand = జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
 
 site.features.thejournalsnetworkpage = జర్నల్{ $slot-1 } నెట్‌వర్క్ పేజీ
 
@@ -1804,11 +1804,11 @@ site.features.thejournalsnetworkpageyourown = జర్నల్{ $slot-1 } న�
 
 site.features.thejournalsretentionsettings = జర్నల్{ $slot-1 } రిటెన్షన్ సెట్టింగ్‌లు
 
-site.features.thejournalssummaryofwednesday22 = డెమో జర్నల్‌లో బుధవారం 22 అక్టోబర్ యొక్క జర్నల్{ $slot-1 } సారాంశం, దాని కింద సాయంత్రం{ $slot-2 } కార్యకలాపాలు
+site.features.thejournalssummaryofwednesday22 = డెమో జర్నల్‌లో అక్టోబర్ 22, బుధవారం నాటి జర్నల్{ $slot-1 } సారాంశం. దాని కింద ఆ సాయంత్రం{ $slot-2 } కార్యకలాపాలు
 
 site.features.thejournalsthinkingpagelocalactive = జర్నల్{ $slot-1 } ఆలోచన పేజీ: లోకల్, ఆక్టివ్; కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ మరియు మీ సొంత మోడల్, ఆఫ్
 
-site.features.thejournalsthinkingpagewithlocal = జర్నల్{ $slot-1 } ఆలోచన పేజీ, లోకల్ ఆక్టివ్‌తో
+site.features.thejournalsthinkingpagewithlocal = స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్{ $slot-1 } ఆలోచన పేజీ
 
 site.features.theleaveoutothervoicessetting = ఇతర గొంతులను మినహాయించే సెట్టింగ్
 
@@ -1818,13 +1818,13 @@ site.features.thelist = జాబితా
 
 site.features.themicrophoneneverturnsitselfbackon = మైక్రోఫోన్ తనకు తానే తిరిగి ఆన్ అవ్వదు{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = మేము మీకు ముందు చూపేవి, స్క్రీన్‌లతో
+site.features.theoneswedshowyoufirst = మీకు ముందుగా చూపాలనుకున్నవి, స్క్రీన్‌లతో
 
 site.features.thescreenshotsyoutake = మీరు తీసే స్క్రీన్‌షాట్‌లు{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = మీరు చూసే స్క్రీన్‌లు మేము రాసిన డెమో జర్నల్ నుండి నిజమైన స్క్రీన్‌షాట్‌లు: William Shakespeare జీవితంలో ఒక సంవత్సరం, 1595, 2025 తేదీలపై ఉంచబడింది. docudrama శైలి, ఆయన జీవితం నుండి తెలిసిన లేదా ఊహించిన వాటి ఆధారంగా, చాలా వివరాలు నింపబడ్డాయి. { $slot-1 }జర్నల్ మొత్తం పబ్లిక్{ $slot-2 }, కాబట్టి ఈ స్క్రీన్‌ల వెనుక రోజులను మీరు చదవగలరు.
+site.features.thescreensyoullseearereal = మీరు చూసేవి మేము రాసిన డెమో జర్నల్‌లోని నిజమైన స్క్రీన్‌షాట్‌లు. William Shakespeare జీవితంలో 1595 సంవత్సరాన్ని 2025 తేదీలతో నమోదు చేశాం. ఆయన జీవితం గురించి తెలిసిన, ఊహించగల విషయాల ఆధారంగా అనేక వివరాలను జోడించి డాక్యుడ్రామా తరహాలో రాశాం. { $slot-1 }జర్నల్ మొత్తం పబ్లిక్{ $slot-2 }. ఈ స్క్రీన్‌లకు సంబంధించిన రోజుల గురించి మీరు చదవగలరు.
 
-site.features.thesolstoneappforlinuxtakesin = { $slot-2 } కోసం { $slot-1 } యాప్ మీ సొంత డెస్క్‌టాప్ సెషన్‌ను స్వీకరిస్తుంది, లాగిన్ స్క్రీన్‌ను, మరో ఖాతాను లేదా రిమోట్ లాగిన్‌ను ఎప్పుడూ కాదు, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
+site.features.thesolstoneappforlinuxtakesin = { $slot-2 } కోసం { $slot-1 } యాప్ మీ సొంత డెస్క్‌టాప్ సెషన్‌ను స్వీకరిస్తుంది. లాగిన్ స్క్రీన్, ఇతర ఖాతాలు, రిమోట్ లాగిన్‌ను ఎప్పుడూ స్వీకరించదు. స్వీకరించినదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } ఎక్స్‌టెన్షన్ టెక్స్ట్‌ను స్వీకరిస్తుంది, చిత్రాలను కాదు{ $slot-2 }#{ $slot-3 }
 
@@ -1832,23 +1832,23 @@ site.features.thesourcesyouaddtoyourjournal = మీరు మీ జర్న�
 
 site.features.thethatsnotrightmenuon = ఒక మీటింగ్‌పై { $slot-1 }అది{ $slot-2 } సరైనది కాదు{ $slot-3 } మెనూ, దాని మూడు ఎంపికలతో
 
-site.features.thethreeplacesthinkingcanrunwith = ఆలోచన నడిచే మూడు చోట్లు, లోకల్ ఆక్టివ్‌తో. మోడల్ అభ్యర్థనలు మీ జర్నల్ కంప్యూటర్‌పైనే ఉంటాయి.
+site.features.thethreeplacesthinkingcanrunwith = ఆలోచన నడిచే మూడు చోట్లు. స్థానిక ఎంపిక యాక్టివ్‌గా ఉంది. మోడల్‌కు చేసే అభ్యర్థనలు మీ జర్నల్ నడిచే కంప్యూటర్‌లోనే ఉంటాయి.
 
 site.features.thewaysanagentreachesthejournal = ఏజెంట్ జర్నల్‌తో కనెక్ట్ అయ్యే మార్గాలు
 
-site.features.thewaysin = లోపలికి మార్గాలు.
+site.features.thewaysin = జర్నల్‌కు కనెక్ట్ అయ్యే మార్గాలు.
 
 site.features.theweekof30novemberinthe = డెమో జర్నల్‌లో 30 నవంబర్ వారం, ప్రతి రోజు నుండి ఒక జ్ఞాపకం
 
 site.features.theweekof30novemberonememory = 30 నవంబర్ వారం, ప్రతి రోజు నుండి ఒక జ్ఞాపకం.
 
-site.features.thewordsandthetimescomefrom = పదాలు మరియు సమయాలు ఫైల్ నుండి వస్తాయి. మీ జర్నల్ టాపిక్‌లను మరియు సందర్భాన్ని జోడించవచ్చు, మరేమీ కాదు.
+site.features.thewordsandthetimescomefrom = పదాలు, సమయాలు ఫైల్ నుంచే వస్తాయి. మీ జర్నల్ టాపిక్‌లను, సందర్భాన్ని జోడించవచ్చు. అంతే.
 
-site.features.thewordsastranscribedwithapossible = ట్రాన్స్క్రయిబ్ అయినట్టు పదాలు, వాటి పక్కన సాధ్యమైన పేరు.
+site.features.thewordsastranscribedwithapossible = ట్రాన్స్క్రిప్ట్‌లో ఉన్న పదాలు, వాటి పక్కన సూచించిన పేరు.
 
-site.features.thewordsofameetingastranscribed = ఒక మీటింగ్ పదాలు, ట్రాన్స్క్రయిబ్ అయినట్టు.
+site.features.thewordsofameetingastranscribed = ట్రాన్స్క్రిప్ట్‌లో ఉన్నట్టుగానే మీటింగ్‌లోని మాటలు.
 
-site.features.thewordsofameetingeachline = ఒక మీటింగ్ పదాలు, ప్రతి పంక్తిలో ఎవరు చెప్పారో. అదే నిమిషాల జర్నల్ సారాంశం దాని సొంత చోట ఉంచబడుతుంది.
+site.features.thewordsofameetingeachline = మీటింగ్‌లోని మాటలు, ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపిస్తూ. అదే సమయంలో జరిగిన దాని సారాంశాన్ని జర్నల్ వేరుగా ఉంచుకుంటుంది.
 
 site.features.thinkinghappenswhereyouchoose = ఆలోచన మీరు ఎంచుకున్న చోట జరుగుతుంది
 
@@ -1858,49 +1858,49 @@ site.features.toptenfeatures = మొదటి పది ఫీచర్‌ల�
 
 site.features.toyourownstorageorstoragesol = మీ సొంత స్టోరేజ్‌కు, లేదా { $slot-1 } నడిపే స్టోరేజ్‌కు, మీరు ఉంచుకునే రికవరీ కీతో.
 
-site.features.tryvoicescalendarwindowsdelete = గొంతులు, క్యాలెండర్, { $slot-1 }, తొలగించండి ప్రయత్నించండి
+site.features.tryvoicescalendarwindowsdelete = వెతికి చూడండి: గొంతులు, క్యాలెండర్, { $slot-1 }, తొలగించండి
 
-site.features.turnitonandeachnewrecording = దీన్ని ఆన్ చేయండి, ప్రతి కొత్త రికార్డింగ్ మీ సేవ్ చేసిన గొంతుతో సరిచూడబడుతుంది. ఇతర వ్యక్తులు మాత్రమే మాట్లాడే కాలాలు, మరేదైనా వాటిపై పని చేయడానికి ముందు మినహాయించబడతాయి.
+site.features.turnitonandeachnewrecording = దీన్ని ఆన్ చేయండి. ప్రతి కొత్త రికార్డింగ్‌ను మీ సేవ్ చేసిన గొంతుతో పోల్చి సరిచూస్తుంది. ఇతరులే మాట్లాడిన భాగాలను తదుపరి ప్రాసెసింగ్‌కు ముందే మినహాయిస్తుంది.
 
-site.features.turnitonandstretcheswhereonly = దీన్ని ఆన్ చేయండి, ఇతర వ్యక్తులు మాత్రమే మాట్లాడే కాలాలు, మరేదైనా వాటిపై పని చేయడానికి ముందు మినహాయించబడతాయి.
+site.features.turnitonandstretcheswhereonly = దీన్ని ఆన్ చేయండి. ఇతరులే మాట్లాడిన భాగాలను తదుపరి ప్రాసెసింగ్‌కు ముందే మినహాయిస్తుంది.
 
 site.features.turnonterminalandyourtmuxsessions = టర్మినల్‌ను ఆన్ చేయండి, మీరు వాటిలో టైప్ చేస్తున్నప్పుడు మీ tmux సెషన్‌లు మీ జర్నల్‌లోకి { $slot-1 }టెక్స్ట్‌గా{ $slot-2 } వస్తాయి, స్క్రీన్‌షాట్‌లుగా కాదు.
 
-site.features.twoiconstwocolorsandtwowords = రెండు ఐకాన్‌లు, రెండు రంగులు మరియు రెండు పదాలు, క్రిప్టోగ్రాఫిక్‌గా బంధించబడి, త్వరిత దృశ్య ధృవీకరణ కోసం.
+site.features.twoiconstwocolorsandtwowords = రెండు ఐకాన్‌లు, రెండు రంగులు, రెండు పదాలు క్రిప్టోగ్రఫీ ద్వారా ఒకదానితో ఒకటి ముడిపడి ఉంటాయి. చూసి త్వరగా ధృవీకరించవచ్చు.
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = రెండు ఐకాన్‌లు, రెండు రంగులు మరియు రెండు పదాలు, మీ సొంత పరికరంపై లెక్కించబడతాయి. ఎవరైనా మీ { $slot-1 }పెయిరింగ్ లింక్‌ను{ $slot-2 } మార్చితే, మీది కాని మార్క్ కనిపిస్తుంది.
 
-site.features.whatadevicetookinthathasn = ఒక పరికరం స్వీకరించి ఇంకా జర్నల్‌లోకి వెళ్లనిది, మీరు { $slot-1 }ఇది మీదని నిర్ధారించిన{ $slot-2 } తర్వాత, మీరు తర్వాత పెయిరింగ్ చేసే దానికి వెళ్తుంది.
+site.features.whatadevicetookinthathasn = పరికరం స్వీకరించినది ఇంకా జర్నల్‌కు చేరకపోతే, మీరు { $slot-1 }అది మీ జర్నల్ అని నిర్ధారించిన{ $slot-2 } తర్వాత మీరు పెయిర్ చేసే తదుపరి జర్నల్‌కు వెళ్తుంది.
 
-site.features.whateachapptookinwaitson = ప్రతి యాప్ స్వీకరించింది, మీరు { $slot-3 }మార్క్‌ను నిర్ధారించే{ $slot-4 } వరకు { $slot-1 }పరికరంపై వేచి ఉంటుంది{ $slot-2 }. అది సరిపోకపోతే, ఏదీ ఎక్కడికీ వెళ్లదు.
+site.features.whateachapptookinwaitson = ప్రతి యాప్ స్వీకరించినది, మీరు { $slot-3 }మార్క్‌ను నిర్ధారించే{ $slot-4 } వరకు { $slot-1 }పరికరంలోనే ఉంటుంది{ $slot-2 }. మార్క్ సరిపోకపోతే ఏదీ పంపబడదు.
 
 site.features.whatmakessolstonedifferent = { $slot-1 } ఎందుకు వేరు
 
-site.features.whatmakessolstonedifferentwithscreensfrom = { $slot-1 } ఎందుకు వేరు, డెమో జర్నల్ నుండి స్క్రీన్‌లతో, మరియు ప్రతి సామర్థ్యం ఈ రోజు ఎక్కడ నడుస్తుందో దానితో.
+site.features.whatmakessolstonedifferentwithscreensfrom = { $slot-1 } ప్రత్యేకతలు, డెమో జర్నల్‌లోని స్క్రీన్‌లు, ప్రతి సామర్థ్యం ప్రస్తుతం ఎక్కడ అందుబాటులో ఉందో తెలిపే వివరాలు.
 
 site.features.whatsolstonedoes = { $slot-1 } ఏమి చేస్తుంది
 
 site.features.whatsolstonedoessolstone = { $slot-1 } ఏమి చేస్తుంది · { $slot-2 }
 
-site.features.whatyoucanbringin = మీరు లోపలికి తీసుకురాగలిగేది.
+site.features.whatyoucanbringin = మీరు ఇంపోర్ట్ చేయగలవి.
 
-site.features.whenanameismisheardyourjournal = ఒక పేరు తప్పుగా వినబడినప్పుడు, అది ఎవరు కావచ్చో మీ జర్నల్ గుర్తు పెట్టగలదు, కాబట్టి వెతకడం వారిని కనుగొంటుంది, ట్రాన్స్క్రిప్ట్ { $slot-1 }అవి ట్రాన్స్క్రయిబ్ అయినట్టు పదాలను{ $slot-2 } ఉంచుకుంటుంది.
+site.features.whenanameismisheardyourjournal = పేరు తప్పుగా వినబడితే, అది ఎవరిదై ఉండవచ్చో మీ జర్నల్ నమోదు చేయగలదు. అప్పుడు వెతికితే ఆ వ్యక్తి కనిపిస్తారు. ట్రాన్స్క్రిప్ట్‌లో మాత్రం { $slot-1 }నమోదైన పదాలు యథాతథంగా{ $slot-2 } ఉంటాయి.
 
 site.features.whenindoubtyourjournalkeepsit = సందేహం ఉన్నప్పుడు, మీ జర్నల్ దాన్ని ఉంచుకుంటుంది{ $slot-1 }#{ $slot-2 }
 
 site.features.whennetflixdisneyorprimevideois = Netflix, Disney+ లేదా Prime Video స్క్రీన్‌పై ఉన్నప్పుడు, స్క్రీన్ మరియు ధ్వని కలిసి పాజ్ అవుతాయి, తమంతట తామే మళ్ళీ మొదలవుతాయి.
 
-site.features.whereabackupgoesanditsrecovery = బ్యాకప్ ఎక్కడికి వెళ్తుంది, మరియు దాని రికవరీ కీ.
+site.features.whereabackupgoesanditsrecovery = బ్యాకప్ ఎక్కడికి వెళ్తుందో, దాని రికవరీ కీ ఏదో.
 
-site.features.whileasiteyouvelistedis = మీరు జాబితా చేసిన సైట్ { $slot-1 }, { $slot-2 }, Edge లేదా Brave లో స్క్రీన్‌పై ఉన్నప్పుడు, mac కోసం { $slot-3 } యాప్ ఆ బ్రౌజర్‌ను అది స్వీకరించేదాని నుండి దూరంగా ఉంచగలదు.
+site.features.whileasiteyouvelistedis = మీ జాబితాలోని సైట్ { $slot-1 }, { $slot-2 }, Edge లేదా Braveలో స్క్రీన్‌పై కనిపిస్తున్నప్పుడు, mac కోసం { $slot-3 } యాప్ ఆ బ్రౌజర్‌లోని విషయాలను స్వీకరించకుండా మినహాయించగలదు.
 
-site.features.whosaidwhatworkedoutstepby = ఎవరు ఏమి చెప్పారు, అడుగు అడుగున లెక్కించబడింది{ $slot-1 }#{ $slot-2 }
+site.features.whosaidwhatworkedoutstepby = ఎవరు ఏం చెప్పారో దశలవారీగా గుర్తించడం{ $slot-1 }#{ $slot-2 }
 
-site.features.withnolimitsetoralimit = పరిమితి సెట్ చేయకపోతే, లేదా పరిమితి సున్నా అయితే, అది వాటిని శాశ్వతంగా ఉంచుతుంది, రెండు సెట్టింగ్‌లు కలిసే చోట పొడవైనది గెలుస్తుంది.
+site.features.withnolimitsetoralimit = పరిమితి పెట్టకపోయినా, సున్నాగా పెట్టినా, జర్నల్ వాటిని ఎప్పటికీ ఉంచుతుంది. ఒకే విషయానికి రెండు సెట్టింగ్‌లు వర్తిస్తే, ఎక్కువ కాలం ఉంచే సెట్టింగ్ అమలవుతుంది.
 
 site.features.withscreensfromthedemojournal = డెమో జర్నల్ నుండి స్క్రీన్‌లతో
 
-site.features.workson = దేనిపై పని చేస్తుంది
+site.features.workson = పనిచేసే పరికరం
 
 site.features.workswiththeagentsyoualreadyuse = మీరు ఇప్పటికే వాడే ఏజెంట్‌లతో పని చేస్తుంది{ $slot-1 }#{ $slot-2 }
 
@@ -1918,19 +1918,19 @@ site.features.yourdayyourweekandyouryearx246a80d2 = మీ రోజు, మీ 
 
 site.features.yourdevices = మీ పరికరాలు
 
-site.features.yourgranolameetingscomein = మీ { $slot-1 } మీటింగ్‌లు లోపలికి వస్తాయి{ $slot-2 }#{ $slot-3 }
+site.features.yourgranolameetingscomein = మీ { $slot-1 } మీటింగ్‌లు జర్నల్‌కు చేరతాయి{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = మీ జర్నల్ మీ మీటింగ్ రికార్డింగ్‌ల్లో ముఖాలను కనుగొని, ప్రతి వ్యక్తి పేజీపై ఫోటోలు ఇస్తుంది. ఒకటి ఎంచుకోండి, అది వారు కాదని చెప్పండి, లేదా ఏదీ ఎంచుకోకండి. అది డిఫాల్ట్‌గా ఆన్, మరియు మీరు దాన్ని ఆఫ్ చేసి సెట్టింగ్‌ల్లో ముఖ డేటాను తుడిచివేయవచ్చు.
+site.features.yourjournalfindsfacesinyourmeeting = మీ జర్నల్ మీ మీటింగ్ రికార్డింగ్‌లలో ముఖాలను గుర్తించి, ప్రతి వ్యక్తి పేజీలో ఫోటోలను సూచిస్తుంది. ఒకటి ఎంచుకోండి, ఫోటోలో ఉన్నది ఆ వ్యక్తి కాదని చెప్పండి, లేదా ఏదీ ఎంచుకోకండి. ఈ ఎంపిక డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది. సెట్టింగ్‌లలో దీన్ని ఆఫ్ చేయవచ్చు, ముఖాలకు సంబంధించిన డేటాను తుడిచివేయవచ్చు.
 
-site.features.yourjournalisjustafolderyou = మీ జర్నల్ మీరు పట్టుకున్న ఒక ఫోల్డర్ మాత్రమే
+site.features.yourjournalisjustafolderyou = మీ జర్నల్ మీరు ఉంచుకునే ఒక ఫోల్డర్ మాత్రమే
 
-site.features.yourjournalisjustafolderyouxd4cfecad = మీ జర్నల్ మీరు పట్టుకున్న ఒక ఫోల్డర్ మాత్రమే{ $slot-1 }#{ $slot-2 }
+site.features.yourjournalisjustafolderyouxd4cfecad = మీ జర్నల్ మీరు ఉంచుకునే ఒక ఫోల్డర్ మాత్రమే{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = ఒక { $slot-2 } వాల్ట్ గమనికల గురించి మీ జర్నల్{ $slot-1 } వృత్తాంతం
+site.features.yourjournalsaccountofnotesfrom = { $slot-2 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్{ $slot-1 } చెప్పినది
 
-site.features.yourownnetworkbydefaultprivatenetwork = డిఫాల్ట్‌గా మీ సొంత నెట్‌వర్క్. ప్రైవేట్ నెట్‌వర్క్, ఎక్కడి నుండైనా కావాలంటే.
+site.features.yourownnetworkbydefaultprivatenetwork = డిఫాల్ట్‌గా మీ సొంత నెట్‌వర్క్. ఎక్కడి నుంచైనా కనెక్ట్ కావాలంటే ప్రైవేట్ నెట్‌వర్క్.
 
-site.features.yourownvoicefirstthenwhowas = ముందు మీ సొంత గొంతు, తర్వాత మీటింగ్‌లో ఎవరు ఉన్నారు, తర్వాత మీరు పేరు పెట్టిన గొంతులు, మరియు మిగిలినదానికి మాత్రమే జర్నల్ ఉత్తమ అంచనా. రెండు గొంతులు వేరు చేయలేనంత దగ్గరగా ఉంటే, లైన్ పేరు లేకుండా ఉంటుంది.
+site.features.yourownvoicefirstthenwhowas = ముందు మీ సొంత గొంతు, తర్వాత మీటింగ్‌లో ఉన్నవారు, ఆ తర్వాత మీరు పేరు పెట్టిన గొంతులు. మిగిలిన వాటికే జర్నల్ తనకు తోచిన ఉత్తమ అంచనాను వాడుతుంది. రెండు గొంతులు ఎంతగా పోలి ఉన్నాయంటే తేడా చెప్పలేకపోతే, ఆ పంక్తికి పేరు ఉండదు.
 
 site.features.yoursleepstepsandworkoutsasthey = మీ నిద్ర, అడుగులు మరియు వర్కౌట్‌లు, వచ్చినట్లే{ $slot-1 }#{ $slot-2 }
 
@@ -1940,21 +1940,21 @@ site.features.yourwatchhandsoffwithcare = మీ వాచ్ జాగ్రత
 
 site.featuresbrowser.capabilities = సామర్థ్యాలు
 
-site.featuresbrowser.showing = చూపిస్తోంది
+site.featuresbrowser.showing = కనిపిస్తున్నవి:
 
 site.featuresbrowser.showing1capability = 1 సామర్థ్యం చూపిస్తోంది
 
-site.featuresbrowser.tryashorterwordoranydevice = . చిన్న పదం ప్రయత్నించండి, లేదా "ఏ పరికరమైనా".
+site.featuresbrowser.tryashorterwordoranydevice = . చిన్న పదంతో లేదా "ఏ పరికరమైనా" ఎంపికతో ప్రయత్నించండి.
 
-site.featurescustody.afileyourjournalturnedawayis = మీ జర్నల్ తిరస్కరించిన ఫైల్ తర్వాత మళ్ళీ ప్రయత్నించబడుతుంది, మీ బ్యాటరీపై మళ్ళీ మళ్ళీ కాదు.
+site.featurescustody.afileyourjournalturnedawayis = మీ జర్నల్ ఫైల్‌ను తిరస్కరిస్తే, దాన్ని పంపడానికి తర్వాత మళ్లీ ప్రయత్నిస్తుంది. బ్యాటరీ ఖర్చయ్యేలా పదేపదే ప్రయత్నించదు.
 
 site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } పంపేది, మరియు వేచి ఉన్న సమాచారం మీ పెయిరింగ్‌ను ఎలా అనుసరిస్తుంది
 
 site.featurescustody.anillustrationoffiveminutesona = ఫోన్‌పై ఐదు నిమిషాల ఉదాహరణ చిత్రం, యాప్ నుండి స్క్రీన్ కాదు
 
-site.featurescustody.anythingelsestaysandgoesagainlater = మిగతాదంతా ఉండిపోతుంది, తర్వాత మళ్ళీ వెళ్తుంది
+site.featurescustody.anythingelsestaysandgoesagainlater = మిగతాదంతా అక్కడే ఉంటుంది. తర్వాత మళ్లీ పంపబడుతుంది
 
-site.featurescustody.aquickcheckthatafilelooks = ఫైల్ మారలేదని కనిపించే త్వరిత సరిచూపు, ఏమి పంపాలో నిర్ణయించడానికి వాడబడుతుంది, జర్నల్ దాన్ని ఉంచుతుందని రుజువుగా ఎప్పుడూ తీసుకోబడదు. విజయవంతమైన కనెక్షన్, పూర్తయిన అప్‌లోడ్, మరియు ఎప్పుడూ రాని సమాధానం, అన్నీ కాపీని అక్కడే ఉంచుతాయి.
+site.featurescustody.aquickcheckthatafilelooks = ఏది పంపాలో నిర్ణయించడానికి ఫైల్‌లో మార్పు కనిపిస్తుందో లేదో త్వరగా సరిచూస్తుంది. దాన్ని జర్నల్ ఆ ఫైల్‌ను ఉంచుకుందన్న రుజువుగా ఎప్పుడూ తీసుకోదు. కనెక్షన్ కుదిరినా, అప్‌లోడ్ పూర్తయినా, సమాధానం రాకపోయినా కాపీ ఉన్నచోటే ఉంటుంది.
 
 site.featurescustody.areportoneveryfile = ప్రతి ఫైల్‌పై ఒక నివేదిక
 
@@ -1968,37 +1968,37 @@ site.featurescustody.checksitsowncopyagain = తన కాపీని మళ్
 
 site.featurescustody.eachfilegoestoyourjournalwith = ప్రతి ఫైల్ తన ఫింగర్‌ప్రింట్‌తో మీ జర్నల్‌కు వెళ్తుంది.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = పరికరంపై ప్రతి ఫైల్‌కు { $slot-1 } తో ఫింగర్‌ప్రింట్ వేయబడుతుంది. మీ జర్నల్, వీలైతే రాయడానికి ముందు, ప్రతి ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో సరిచూస్తుంది, మరియు ప్రతి ఫైల్‌పై మూడు స్థితుల్లో ఒకదానితో నివేదిస్తుంది: { $slot-2 }, { $slot-3 } (ఈ ఖచ్చితమైన ఫైల్ ఇప్పటికే దాని దగ్గర ఉంది) లేదా { $slot-4 }. మొదటి రెండు మాత్రమే పరికరం తన కాపీని తీసివేయనిస్తాయి, అలా చేయడానికి ముందు పరికరం తన ఫైల్ ఇంకా తాను పంపిన ఫింగర్‌ప్రింట్‌తో సరిపోతుందో సరిచూస్తుంది.
+site.featurescustody.eachfileisfingerprintedwithsha256 = పరికరం ప్రతి ఫైల్‌కు { $slot-1 } తో ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది. మీ జర్నల్ ప్రతి ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో సరిచూసి, వీలైతే రాసుకుంటుంది. ప్రతి ఫైల్‌కు మూడు స్థితుల్లో ఒకదాన్ని తెలియజేస్తుంది: { $slot-2 }, { $slot-3 } (సరిగ్గా ఇదే ఫైల్ దాని దగ్గర ముందే ఉంది) లేదా { $slot-4 }. మొదటి రెండు స్థితుల్లోనే పరికరం తన కాపీని తీసివేయగలదు. తీసివేసే ముందు, తాను పంపిన ఫింగర్‌ప్రింట్‌తో తన ఫైల్ ఇంకా సరిపోతుందో సరిచూస్తుంది.
 
-site.featurescustody.eachfiletheapptakesinwaits = యాప్ స్వీకరించే ప్రతి ఫైల్, మీ జర్నల్ దాన్ని నిర్ధారించే వరకు కంప్యూటర్‌పై వేచి ఉంటుంది.
+site.featurescustody.eachfiletheapptakesinwaits = యాప్ స్వీకరించిన ప్రతి ఫైల్, మీ జర్నల్ దాన్ని నిర్ధారించే వరకు కంప్యూటర్‌లోనే ఉంటుంది.
 
 site.featurescustody.everyapp = ప్రతి యాప్
 
 site.featurescustody.everysolstoneapp = ప్రతి { $slot-1 } యాప్
 
-site.featurescustody.everysolstoneappfollowsthesamerule = ప్రతి { $slot-1 } యాప్ అదే నియమాన్ని అనుసరిస్తుంది. పరికరం తనదైనది తెచ్చిన చోట, అది ఇక్కడ ఉంది.
+site.featurescustody.everysolstoneappfollowsthesamerule = ప్రతి { $slot-1 } యాప్‌దీ అదే నియమం. ఆయా పరికరాలకు ప్రత్యేకమైన విషయాలు ఇక్కడ ఉన్నాయి.
 
 site.featurescustody.featuresprivacy = { $slot-1 }ఫీచర్లు{ $slot-2 } / గోప్యత
 
-site.featurescustody.fingerprintseachfile = ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్ వేస్తుంది
+site.featurescustody.fingerprintseachfile = ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది
 
-site.featurescustody.godeeper = లోతుగా వెళ్లండి
+site.featurescustody.godeeper = మరిన్ని వివరాలు చూడండి
 
-site.featurescustody.howadevicehandsfilestoyour = ఒక పరికరం ఫైల్‌లను మీ జర్నల్‌కు ఎలా అప్పగిస్తుంది
+site.featurescustody.howadevicehandsfilestoyour = పరికరం నుంచి మీ జర్నల్‌కు ఫైల్‌లు ఎలా చేరతాయి
 
-site.featurescustody.howitschecked = అది ఎలా సరిచూడబడుతుంది
+site.featurescustody.howitschecked = ఎలా సరిచూస్తుంది
 
 site.featurescustody.howthesolstoneappformacreads = mac కోసం { $slot-1 } యాప్ ఏదైనా తీసివేయడానికి ముందు సమాధానాలను ఎలా చదువుతుంది
 
-site.featurescustody.howyourjournalcheckseachfileand = మీ జర్నల్ ప్రతి ఫైల్‌ను ఎలా సరిచూసి, తన సమాధానం ఎలా ఎంచుకుంటుంది
+site.featurescustody.howyourjournalcheckseachfileand = మీ జర్నల్ ప్రతి ఫైల్‌ను ఎలా సరిచూస్తుంది, ఏ సమాధానం ఇవ్వాలో ఎలా నిర్ణయిస్తుంది
 
 site.featurescustody.iftheconnectiondrops = కనెక్షన్ తెగితే
 
-site.featurescustody.ifyouunpairormovetoanother = మీరు పెయిరింగ్ తీసివేస్తే లేదా మరో జర్నల్‌కు తరలిస్తే, వేచి ఉన్నది మీరు తర్వాత పెయిరింగ్ చేసే జర్నల్‌కు వెళ్తుంది, మీరు { $slot-1 }దాని మార్క్‌ను{ $slot-2 } నిర్ధారించాక.
+site.featurescustody.ifyouunpairormovetoanother = మీరు పెయిరింగ్ తీసివేసినా, మరో జర్నల్‌కు మారినా, వేచి ఉన్నవి మీరు తర్వాత పెయిర్ చేసే జర్నల్‌కు వెళ్తాయి. ముందు { $slot-1 }దాని మార్క్‌ను{ $slot-2 } నిర్ధారించాలి.
 
 site.featurescustody.inyourjournal = మీ జర్నల్‌లో
 
-site.featurescustody.itremovesonlywhatwaswrittenor = రాయబడింది లేదా ఇప్పటికే ఉంచబడింది మాత్రమే అది తీసివేస్తుంది. మిగతాదంతా ఉండిపోతుంది, తర్వాత మళ్ళీ వెళ్తుంది
+site.featurescustody.itremovesonlywhatwaswrittenor = జర్నల్ రాసుకున్నవి లేదా దాని దగ్గర ముందే ఉన్నవి మాత్రమే పరికరం తీసివేస్తుంది. మిగతావి అక్కడే ఉంటాయి. తర్వాత మళ్లీ పంపబడతాయి.
 
 site.featurescustody.itreportsoneveryfilewrittenalready = ప్రతి ఫైల్‌పై అది నివేదిస్తుంది: రాయబడింది, ఇప్పటికే ఉంచబడింది, లేదా అందింది, రాయబడలేదు.
 
@@ -2038,23 +2038,23 @@ site.featurescustody.thedeviceandyourjournalcompareeach = పరికరం మ
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }పరికరం{ $slot-2 } తన కాపీని మళ్ళీ సరిచూస్తుంది.
 
-site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }పరికరం{ $slot-2 } ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్ వేస్తుంది.
+site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }పరికరం{ $slot-2 } ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది.
 
-site.featurescustody.theexactaccount = ఖచ్చితమైన వృత్తాంతం
+site.featurescustody.theexactaccount = పూర్తి వివరాలు
 
 site.featurescustody.thefileseachwithitsfingerprint = ఫైల్‌లు, ఒక్కొక్కటి తన ఫింగర్‌ప్రింట్‌తో
 
-site.featurescustody.thesameoniphoneandipad = { $slot-1 } మరియు { $slot-2 } పై అదే
+site.featurescustody.thesameoniphoneandipad = { $slot-1 }, { $slot-2 } రెండింటిలోనూ ఇదే పద్ధతి
 
 site.featurescustody.thewatchshandofftothe = వాచ్ నుండి ఫోన్‌కు చేరవేత
 
-site.featurescustody.twolanesthedeviceandyourjournal = రెండు దారులు, పరికరం మరియు మీ జర్నల్. పరికరం ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్ వేస్తుంది, ప్రతి ఫైల్ తన ఫింగర్‌ప్రింట్‌తో మీ జర్నల్‌కు వెళ్తుంది, మీ జర్నల్ ఒక్కొక్కటి సరిచూసి వీలైతే రాస్తుంది, తర్వాత ప్రతి ఫైల్‌పై నివేదిస్తుంది: రాయబడింది, ఇప్పటికే ఉంచబడింది, లేదా అందింది మరియు రాయబడలేదు. పరికరం తన కాపీని మళ్ళీ సరిచూస్తుంది, తర్వాత రాయబడింది లేదా ఇప్పటికే ఉంచబడింది అని సమాధానం వచ్చిన ఫైల్‌లను మాత్రమే తీసివేస్తుంది. మరే ఫైల్ అయినా ఉండిపోయి తర్వాత మళ్ళీ వెళ్తుంది.
+site.featurescustody.twolanesthedeviceandyourjournal = రెండు వరుసలు: పరికరం, మీ జర్నల్. పరికరం ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది. ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో కలిపి మీ జర్నల్‌కు పంపిస్తుంది. మీ జర్నల్ ఒక్కో ఫైల్‌ను సరిచూసి, వీలైతే రాసుకుంటుంది. తర్వాత ప్రతి ఫైల్‌ స్థితినీ తెలియజేస్తుంది: రాయబడింది, ముందే ఉంది, లేదా అందింది కానీ రాయలేదు. పరికరం తన కాపీని మళ్లీ సరిచూసి, రాయబడిందని లేదా ముందే ఉందని సమాధానం వచ్చిన ఫైల్‌లను మాత్రమే తీసివేస్తుంది. మిగతావి పరికరంలోనే ఉంటాయి. వాటిని తర్వాత మళ్లీ పంపిస్తుంది.
 
-site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } యాప్ స్వీకరించేది, మీ జర్నల్ ప్రతి ఫైల్‌ను ఉంచుతుందని నిర్ధారించే వరకు ఆ పరికరంపై వేచి ఉంటుంది.
+site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } యాప్ స్వీకరించిన ప్రతి ఫైల్ ఆ పరికరంలోనే ఉంటుంది. మీ జర్నల్ తన దగ్గర ఆ ఫైల్ ఉందని నిర్ధారించే వరకూ అది అక్కడే ఉంటుంది.
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } యాప్ స్వీకరించేది, మీ జర్నల్ ప్రతి ఫైల్‌ను ఉంచుతుందని నిర్ధారించే వరకు ఆ పరికరంపై వేచి ఉంటుంది. ఆ తర్వాతే కాపీ తీసివేయబడుతుంది. మీ జర్నల్ నిర్ధారించనిది అక్కడే ఉండిపోయి, తర్వాత మళ్ళీ వెళ్తుంది.
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } యాప్ స్వీకరించిన ప్రతి ఫైల్, అది తన దగ్గర ఉందని మీ జర్నల్ నిర్ధారించే వరకు ఆ పరికరంలోనే ఉంటుంది. ఆ తర్వాతే అక్కడి కాపీని తీసివేస్తుంది. మీ జర్నల్ నిర్ధారించని ఫైల్‌లు అక్కడే ఉంటాయి. వాటిని తర్వాత మళ్లీ పంపిస్తుంది.
 
-site.featurescustody.whatthewatchtakesinstayson = వాచ్ స్వీకరించేది, అది సురక్షితంగా మీ ఫోన్‌పైకి వచ్చి మీ ఫోన్ అలా చెప్పే వరకు మీ మణికట్టుపై ఉంటుంది, మరియు అదే నియమం కింద మీ జర్నల్‌కు వెళ్తుంది.
+site.featurescustody.whatthewatchtakesinstayson = వాచ్ స్వీకరించినది మీ ఫోన్‌కు సురక్షితంగా చేరి, ఫోన్ దాన్ని నిర్ధారించే వరకు వాచ్‌లోనే ఉంటుంది. అదే నియమంతో మీ జర్నల్‌కు చేరుతుంది.
 
 site.featurescustody.writtenalreadyheldreceivednotwritten = రాయబడింది · ఇప్పటికే ఉంచబడింది · అందింది, రాయబడలేదు
 
@@ -2068,19 +2068,19 @@ site.featuresdevices.afolderonlyyouraccountcanopen = మీ ఖాతా మా�
 
 site.featuresdevices.androidkeystore = { $slot-1 } కీస్టోర్
 
-site.featuresdevices.apairinglinkonepressonthe = ఒక పెయిరింగ్ లింక్, అదే కంప్యూటర్‌పై ఒక నొక్కు, లేదా కమాండ్ లైన్.
+site.featuresdevices.apairinglinkonepressonthe = పెయిరింగ్ లింక్‌తో, అదే కంప్యూటర్‌లో ఒక్కసారి నొక్కి, లేదా కమాండ్ లైన్ ద్వారా.
 
-site.featuresdevices.apairinglinkoronepressfor = ఒక పెయిరింగ్ లింక్, లేదా అదే mac పై ఉన్న జర్నల్ కోసం ఒక నొక్కు.
+site.featuresdevices.apairinglinkoronepressfor = పెయిరింగ్ లింక్‌తో, లేదా జర్నల్ అదే mac‌లో ఉంటే ఒక్కసారి నొక్కి.
 
-site.featuresdevices.apairinglinkoronepresson = ఒక పెయిరింగ్ లింక్, లేదా అదే PC పై ఒక నొక్కు.
+site.featuresdevices.apairinglinkoronepresson = పెయిరింగ్ లింక్‌తో, లేదా అదే PCలో ఒక్కసారి నొక్కి.
 
-site.featuresdevices.apauseisonegestureawaywherever = సిస్టమ్ మీ కంట్రోల్స్‌ను ఎక్కడ పెట్టినా, పాజ్ ఒక సంజ్ఞ దూరంలో ఉంటుంది.
+site.featuresdevices.apauseisonegestureawaywherever = సిస్టమ్ కంట్రోల్స్ ఎక్కడ కనిపించినా, ఒక్క సంజ్ఞతో పాజ్ చేయవచ్చు.
 
-site.featuresdevices.appsyouleaveoutareblackedout = మీరు మినహాయించిన యాప్‌లు సేవ్ కాకముందే నల్లగా కప్పబడతాయి, మరియు గుర్తించలేని విండో ఉన్న ఫ్రేమ్ మొత్తం వదిలేయబడుతుంది.
+site.featuresdevices.appsyouleaveoutareblackedout = మీరు మినహాయించిన యాప్‌లను సేవ్ చేయడానికి ముందే నలుపుతో కప్పేస్తుంది. గుర్తించలేని విండో ఉంటే, ఆ ఫ్రేమ్ మొత్తాన్నీ వదిలేస్తుంది.
 
 site.featuresdevices.ascreenbroadcastyoustartyourselfthe = మీరే మొదలుపెట్టే స్క్రీన్ ప్రసారం. ఫోన్ లాక్ అయినప్పుడు సిస్టమ్ దాన్ని ముగిస్తుంది.
 
-site.featuresdevices.blackedoutdroppedwhenunsure = నల్లగా కప్పబడింది, ఖచ్చితం కాకపోతే వదిలేయబడుతుంది
+site.featuresdevices.blackedoutdroppedwhenunsure = నలుపుతో కప్పుతుంది, సందేహముంటే వదిలేస్తుంది
 
 site.featuresdevices.builtintothesolstoneappturnon = { $slot-1 } యాప్‌లోనే ఉంది. టర్మినల్ ఆన్ చేయండి.
 
@@ -2110,11 +2110,11 @@ site.featuresdevices.encryptedopenedonthephone = ఎన్‌క్రిప్�
 
 site.featuresdevices.encryptedpaddedtoonesizeanddelivered = ఎన్‌క్రిప్ట్ చేసి, ఒకే పరిమాణానికి ప్యాడ్ చేసి, మీ ఫోన్ పుష్ సేవ ద్వారా చేరవేయబడుతుంది.
 
-site.featuresdevices.encryptedpaddedtoonesizeandopened = ఎన్‌క్రిప్ట్ చేసి, ఒకే పరిమాణానికి ప్యాడ్ చేసి, ఫోన్‌లో తెరవబడుతుంది, { $slot-1 } నడిపే ఒక హాప్ ద్వారా.
+site.featuresdevices.encryptedpaddedtoonesizeandopened = నోటిఫికేషన్‌లను ఎన్‌క్రిప్ట్ చేసి, ఒకే పరిమాణానికి ప్యాడ్ చేస్తారు. అవి { $slot-1 } నడిపే మధ్యంతర వ్యవస్థ ద్వారా ఫోన్‌కు చేరి, ఫోన్‌లోనే తెరుచుకుంటాయి.
 
 site.featuresdevices.encryptedthroughyourphonespushservice = ఎన్‌క్రిప్ట్ చేసి, మీ ఫోన్ పుష్ సేవ ద్వారా
 
-site.featuresdevices.everyappshowsyourjournalsmark = ప్రతి యాప్ మీ జర్నల్ మార్క్‌ను చూపిస్తుంది, అది మీదని మీరు చెప్పే వరకు మీ జర్నల్‌కు ఏదీ వెళ్లదు.
+site.featuresdevices.everyappshowsyourjournalsmark = ప్రతి యాప్ మీ జర్నల్ మార్క్‌ను చూపిస్తుంది. అది మీ జర్నల్ అని మీరు నిర్ధారించే వరకు దానికి ఏదీ పంపదు.
 
 site.featuresdevices.everydisplay = ప్రతి స్క్రీన్
 
@@ -2144,9 +2144,9 @@ site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 }, లేదా { $s
 
 site.featuresdevices.googleplayorsignedapk = { $slot-1 }, లేదా సంతకం చేసిన APK
 
-site.featuresdevices.howeachsolstoneappdoeseachthing = ప్రతి { $slot-1 } యాప్ ప్రతి పనిని ఎలా చేస్తుంది, దాని సొంత సిస్టమ్ ఇచ్చే సాధనాలతో. వాటిని పక్కపక్కన చూడడానికి ఒక విషయం ఎంచుకోండి.
+site.featuresdevices.howeachsolstoneappdoeseachthing = తన సిస్టమ్ ఇచ్చే సాధనాలతో ప్రతి { $slot-1 } యాప్ ఒక్కో పనిని ఎలా చేస్తుందో చూడండి. యాప్‌లను పక్కపక్కన పోల్చడానికి ఒక విషయం ఎంచుకోండి.
 
-site.featuresdevices.howeachsolstoneapphandlesyourscreen = ప్రతి { $slot-1 } యాప్ మీ స్క్రీన్, ధ్వని, పెయిరింగ్, కీలు మరియు అప్‌డేట్‌లను ఎలా నిర్వహిస్తుంది, దాని సొంత సిస్టమ్ ఇచ్చే సాధనాలతో.
+site.featuresdevices.howeachsolstoneapphandlesyourscreen = తన సిస్టమ్ ఇచ్చే సాధనాలతో ప్రతి { $slot-1 } యాప్ మీ స్క్రీన్, ధ్వని, పెయిరింగ్, కీలు, అప్‌డేట్‌లను ఎలా నిర్వహిస్తుందో చూడండి.
 
 site.featuresdevices.inafolderonlyyouraccountcan = మీ ఖాతా మాత్రమే తెరవగల ఫోల్డర్‌లో.
 
@@ -2176,7 +2176,7 @@ site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } ఏ { $slot-2
 
 site.featuresdevices.localnotices = లోకల్ నోటీసులు
 
-site.featuresdevices.lockscreengate = లాక్ స్క్రీన్ అడ్డు
+site.featuresdevices.lockscreengate = లాక్ స్క్రీన్ వద్ద ఆగుతుంది
 
 site.featuresdevices.maindisplay = ప్రధాన స్క్రీన్
 
@@ -2184,7 +2184,7 @@ site.featuresdevices.menushortcutholds = మెనూ, షార్ట్‌క�
 
 site.featuresdevices.mic = మైక్
 
-site.featuresdevices.micandthewatchs = మైక్, మరియు వాచ్‌ది
+site.featuresdevices.micandthewatchs = మైక్, వాచ్ మైక్
 
 site.featuresdevices.none = ఏదీ లేదు
 
@@ -2200,7 +2200,7 @@ site.featuresdevices.notificationwidget = నోటిఫికేషన్, వ
 
 site.featuresdevices.notonandroid = { $slot-1 } పై కాదు.
 
-site.featuresdevices.notoniphoneoripad = { $slot-1 } లేదా { $slot-2 } పై కాదు.
+site.featuresdevices.notoniphoneoripad = { $slot-1 }, { $slot-2 } రెండింటిలోనూ లేదు.
 
 site.featuresdevices.notonlinuxanditsaysso = { $slot-1 } పై కాదు, అలా చెబుతుంది
 
@@ -2210,13 +2210,13 @@ site.featuresdevices.offwhenlocked = లాక్ అయినప్పుడు
 
 site.featuresdevices.onlythesourcesyouturnon = మీరు ఆన్ చేసిన మూలాలు మాత్రమే.
 
-site.featuresdevices.onlywhileyouhaveiton = మీరు దాన్ని ఆన్ ఉంచినంతసేపు మాత్రమే.
+site.featuresdevices.onlywhileyouhaveiton = మీరు దాన్ని ఆన్‌లో ఉంచినంతసేపే.
 
 site.featuresdevices.pairing = పెయిరింగ్
 
 site.featuresdevices.pausing = పాజ్ చేయడం
 
-site.featuresdevices.portalorx11 = పోర్టల్ లేదా X11
+site.featuresdevices.portalorx11 = స్క్రీన్ షేరింగ్ పోర్టల్ లేదా X11
 
 site.featuresdevices.privatewindows = ప్రైవేట్ { $slot-1 }
 
@@ -2236,11 +2236,11 @@ site.featuresdevices.signeddebrpmortarball = సంతకం చేసిన deb
 
 site.featuresdevices.signedintheapp = సంతకం చేసినది, యాప్‌లో
 
-site.featuresdevices.signedpackagesdebrpmoratarball = సంతకం చేసిన ప్యాకేజీలు (deb, rpm లేదా tarball), సంతకం చేసిన జాబితాతో సరిచూస్తారు. install.shతో ఇన్‌స్టాల్ చేస్తే రోజూ అప్‌డేట్‌ల కోసం చూస్తుంది. మీ జర్నల్ మళ్లీ మొదలైనప్పుడు కొత్త వెర్షన్ నడుస్తుంది. రిపోజిటరీ నుంచి ఇన్‌స్టాల్ చేస్తే సిస్టమ్ అప్‌డేటర్ ద్వారా అప్‌డేట్‌లు వస్తాయి.
+site.featuresdevices.signedpackagesdebrpmoratarball = సంతకం చేసిన deb, rpm లేదా tarball ప్యాకేజీలను సంతకం చేసిన జాబితాతో సరిచూస్తుంది. install.sh ఇన్‌స్టాల్‌లో రోజూ సరిచూస్తుంది. జర్నల్ మళ్లీ మొదలైనప్పుడు కొత్త వెర్షన్ నడుస్తుంది. ప్యాకేజీ రిపోజిటరీ వాడితే సిస్టమ్ అప్‌డేటర్ ద్వారా అప్‌డేట్‌లు వస్తాయి.
 
 site.featuresdevices.signedupdatestheappchecksforitself = యాప్ తానే సరిచూసుకునే సంతకం చేసిన అప్‌డేట్‌లు.
 
-site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 }, ఒక { $slot-2 } పై: 2 నిమిషాలు, నడుస్తోంది, మరియు ఒక ఆపు బటన్
+site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 }లో { $slot-1 }: 2 నిమిషాలు, నడుస్తోంది, ఆపే బటన్.
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 }, ఒక { $slot-2 } పై: శుభ మధ్యాహ్నం, ఆడియో ఆన్, లొకేషన్, స్క్రీన్, క్యాలెండర్, { $slot-3 }, స్క్రీన్‌షాట్‌లు మరియు { $slot-4 } సెటప్ చేయడానికి సిద్ధంగా ఉన్నాయి, మరియు కింద జర్నల్ మార్క్
 
@@ -2248,7 +2248,7 @@ site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 }, { $slot
 
 site.featuresdevices.sound = ధ్వని
 
-site.featuresdevices.systemendstheshareonlock = లాక్‌పై సిస్టమ్ షేర్‌ను ముగిస్తుంది
+site.featuresdevices.systemendstheshareonlock = ఫోన్ లాక్ కాగానే సిస్టమ్ స్క్రీన్ షేరింగ్‌ను ఆపుతుంది
 
 site.featuresdevices.systemsoundandeverymic = సిస్టమ్ ధ్వని మరియు ప్రతి మైక్
 
@@ -2258,13 +2258,13 @@ site.featuresdevices.theappsownnoticesshownon = యాప్ సొంత నో
 
 site.featuresdevices.theappstore = { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = మీ జర్నల్‌తో కనెక్ట్ అవ్వడానికి పరికరం వాడే కీ దాన్ని ఎప్పుడూ వదలదు.
+site.featuresdevices.thekeyadeviceusestoreach = మీ జర్నల్‌తో కనెక్ట్ అవ్వడానికి పరికరం వాడే కీ ఎప్పుడూ ఆ పరికరంలోనే ఉంటుంది.
 
 site.featuresdevices.themicrophone = మైక్రోఫోన్.
 
 site.featuresdevices.themicrophoneandanapplewatchs = మైక్రోఫోన్, మరియు ఒక { $slot-1 } మైక్రోఫోన్ కూడా.
 
-site.featuresdevices.thesolstoneappforlinuxcant = { $slot-2 } కోసం { $slot-1 } యాప్ ఒక్క యాప్‌ను కూడా మినహాయించడం కుదరదు, మీకు అలా చెబుతుంది.
+site.featuresdevices.thesolstoneappforlinuxcant = { $slot-2 } కోసం { $slot-1 } యాప్ ఒక్కో యాప్‌ను విడిగా మినహాయించలేదు. ఆ విషయాన్ని మీకు తెలియజేస్తుంది.
 
 site.featuresdevices.thesystemitselfstopsthebroadcastwhen = ఫోన్ లాక్ అయినప్పుడు సిస్టమ్ ప్రసారాన్ని ఆపుతుంది.
 
@@ -2290,13 +2290,13 @@ site.featuresdevices.windowsforyouraccount = { $slot-1 }, మీ ఖాతా �
 
 site.featuresdevices.withyourconsenteachsessionandnever = ప్రతి సెషన్‌కు మీ అనుమతితో, లాక్ స్క్రీన్‌పై ఎప్పుడూ కాదు.
 
-site.featuresdevices.wrappedbytheandroidkeystore = { $slot-1 } కీస్టోర్ చుట్టి ఉంచుతుంది.
+site.featuresdevices.wrappedbytheandroidkeystore = { $slot-1 } కీస్టోర్ కీని చుట్టి భద్రపరుస్తుంది.
 
 site.featuresdevices.yourmacsownsoundandevery = మీ mac సొంత ధ్వని, మరియు మీరు ఎంచుకున్న ప్రతి మైక్రోఫోన్.
 
 site.featuresdevices.yourmaindisplaythroughwindowsownscreen = మీ ప్రధాన స్క్రీన్, { $slot-1 } సొంత స్క్రీన్ సాధనాల ద్వారా.
 
-site.featuresdevices.yourpcsownsoundandone = మీ PC సొంత ధ్వని మరియు ఒక మైక్రోఫోన్, వేరుగా ఉంచబడతాయి.
+site.featuresdevices.yourpcsownsoundandone = మీ PC సొంత ధ్వనిని, ఒక మైక్రోఫోన్ ధ్వనిని విడివిడిగా ఉంచుతుంది.
 
 site.featuresdevices.yourscreen = మీ స్క్రీన్
 
@@ -2304,19 +2304,19 @@ site.featuresdevices.yourterminal = మీ టర్మినల్
 
 site.featuresdevices.yourtmuxsessionscomeintoyourjournal = మీ tmux సెషన్‌లు టెక్స్ట్‌గా, స్క్రీన్‌షాట్‌లు లేకుండా, { $slot-1 } యాప్ ద్వారా మీ జర్నల్‌లోకి వస్తాయి.
 
-site.featuresevidence.acallwitheachlineattributedto = ప్రతి లైన్ ఒక మాట్లాడిన వారికి ఆపాదించిన కాల్
+site.featuresevidence.acallwitheachlineattributedto = ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపించే కాల్
 
-site.featuresevidence.acallwithhisbrothertwovoices = అతని సోదరుడితో కాల్: రెండు గొంతులు, ప్రతి లైన్‌కు తనది.
+site.featuresevidence.acallwithhisbrothertwovoices = అతని సోదరుడితో కాల్: రెండు గొంతులు. ప్రతి పంక్తికీ ఎవరు మాట్లాడారో కనిపిస్తుంది.
 
 site.featuresevidence.ameetingsaccountintheowner = మీటింగ్{ $slot-1 } వృత్తాంతం మీ{ $slot-2 } సొంత మాటల్లో, { $slot-3 }మీరు సరిదిద్దారు{ $slot-4 } అని గుర్తు
 
-site.featuresevidence.ameetingtranscripteachlinewiththe = మీటింగ్ ట్రాన్స్క్రిప్ట్: ప్రతి లైన్, దాన్ని చెప్పిన వ్యక్తితో
+site.featuresevidence.ameetingtranscripteachlinewiththe = మీటింగ్ ట్రాన్స్క్రిప్ట్: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో కనిపిస్తుంది
 
-site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }సవరణలు.{ $slot-2 } సవరణ అది మార్చిన కార్యకలాపంపై కనిపిస్తుంది, మీరు అక్కడి నుండి దాన్ని తీసివేయవచ్చు.
+site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }సవరణలు.{ $slot-2 } సవరణ ఏ కార్యకలాపాన్ని మార్చిందో దానిలోనే కనిపిస్తుంది. అక్కడే దాన్ని తీసివేయవచ్చు.
 
 site.featuresevidence.featuresremembering = { $slot-1 }ఫీచర్లు{ $slot-2 } / గుర్తుంచుకోవడం
 
-site.featuresevidence.fromademojournalwewrotea = మేము రాసిన డెమో జర్నల్ నుండి: William Shakespeare జీవితంలో ఒక సంవత్సరం, 1595, 2025 తేదీలపై ఉంచబడింది, డాక్యుడ్రామా శైలి. { $slot-1 }మొత్తం జర్నల్ పబ్లిక్{ $slot-2 }, కాబట్టి ఈ స్క్రీన్‌లు వెనుక రోజులను మీరు చదవవచ్చు.
+site.featuresevidence.fromademojournalwewrotea = మేము రాసిన డెమో జర్నల్ నుంచి: William Shakespeare జీవితంలో ఒక సంవత్సరం, 1595. దాన్ని 2025 తేదీలతో డాక్యుడ్రామా తరహాలో నమోదు చేశాం. { $slot-1 }జర్నల్ మొత్తం పబ్లిక్{ $slot-2 }. ఈ స్క్రీన్‌లకు సంబంధించిన రోజుల గురించి మీరు చదవగలరు.
 
 site.featuresevidence.howanimportedtranscriptkeepsitsown = ఇంపోర్ట్ చేసిన ట్రాన్స్క్రిప్ట్ తన మాటలను మరియు సమయాలను ఎలా ఉంచుకుంటుంది
 
@@ -2324,51 +2324,51 @@ site.featuresevidence.howaquoteiscopiedexactly = కోట్ ఖచ్చిత
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = మీరు చేర్చినదాన్ని, దాని సారాంశాన్ని, మరియు మీ సవరణలను మీ జర్నల్ ఎలా వేరుగా ఉంచుతుంది.
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }ఇంపోర్ట్ చేసిన ట్రాన్స్క్రిప్ట్‌లు.{ $slot-2 } మాటలు మరియు సమయాలు ఫైల్ నుండి వస్తాయి. కొన్ని సాధారణ లేఅవుట్‌లు గుర్తించబడతాయి, మిగతాదంతా మొత్తంగా వస్తుంది, కల్పిత సమయాలు ఇవ్వకుండా సమయం లేనట్లు గుర్తించబడుతుంది. మీ జర్నల్ విషయాలను మరియు నేపథ్యాన్ని చేర్చవచ్చు, మరేమీ కాదు.
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }ఇంపోర్ట్ చేసిన ట్రాన్స్క్రిప్ట్‌లు.{ $slot-2 } పదాలు, సమయాలు ఫైల్ నుంచే వస్తాయి. కొన్ని సాధారణ ఫార్మాట్‌లను గుర్తిస్తుంది. మిగతా ఫార్మాట్‌లలోని ఫైల్‌లను పూర్తిగా తీసుకుంటుంది. లేని సమయాలను కల్పించకుండా, సమయాలు లేవని గుర్తిస్తుంది. మీ జర్నల్ టాపిక్‌లను, సందర్భాన్ని జోడించవచ్చు. అంతే.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } మరియు { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }ఎవరు ఏమి చెప్పారు, మరియు మీ సమాధానం తన లైన్‌తో ఎందుకు ఉంటుంది{ $slot-8 }
 
-site.featuresevidence.meetingsandacallfromthedemo = డెమో సంవత్సరం నుండి మీటింగ్‌లు మరియు ఒక కాల్, లేయర్ లేయర్‌గా. ప్రతి లేయర్‌కు దాన్ని ఏది రాసిందో లేబుల్ ఉంటుంది, కాబట్టి ఏ భాగం ఎక్కడి నుండి వచ్చిందో స్పష్టంగా ఉంటుంది.
+site.featuresevidence.meetingsandacallfromthedemo = డెమో సంవత్సరంలోని మీటింగ్‌లు, ఒక కాల్: లేయర్‌ల వారీగా. ఏ లేయర్‌ను ఏది రాసిందో దాని లేబుల్ చెబుతుంది. అందుకే ఏ భాగం ఎక్కడి నుంచి వచ్చిందో స్పష్టంగా ఉంటుంది.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22 అక్టోబర్, మీ సొంత మాటల్లో, మీరు సరిదిద్దారు అని గుర్తు. సారాంశం, వ్యక్తులు మరియు వారం దాని తర్వాత వస్తాయి, మీరు సవరణను తర్వాత తీసివేయవచ్చు.
+site.featuresevidence.n22octoberinyourownwordsmarked = అక్టోబర్ 22, మీ సొంత మాటల్లో. మీరు సరిదిద్దారని గుర్తు ఉంటుంది. ఆ సవరణ సారాంశంలో, వ్యక్తుల వివరాల్లో, వారంలో కనిపిస్తుంది. దాన్ని తర్వాత తీసివేయవచ్చు.
 
-site.featuresevidence.n6december840thewordsas = 6 డిసెంబర్, 8:40. మాటలు, ట్రాన్స్క్రైబ్ చేసినట్లు.
+site.featuresevidence.n6december840thewordsas = డిసెంబర్ 6, 8:40. ట్రాన్స్క్రిప్ట్‌లో ఉన్నట్టుగానే మాటలు.
 
-site.featuresevidence.n840thenamesiniteach = 8:40: దానిలో పేర్లు, ఒక్కొక్కటి ఒక లైన్‌తో, జర్నల్ రాసింది, మాటల నుండి వేరుగా ఉంచబడింది.
+site.featuresevidence.n840thenamesiniteach = 8:40: ఆ భాగంలోని పేర్లు, ఒక్కో పేరుకు ఒక పంక్తి. జర్నల్ వాటిని రాసి, మాటలకు వేరుగా ఉంచింది.
 
-site.featuresevidence.namesfromameetingeachwitha = మీటింగ్ నుండి పేర్లు, ఒక్కొక్కటి ఒక లైన్‌తో
+site.featuresevidence.namesfromameetingeachwitha = మీటింగ్‌లోని పేర్లు, ఒక్కో పేరుకు ఒక పంక్తి
 
 site.featuresevidence.nameskeptbesidethewords = మాటల పక్కన ఉంచిన పేర్లు
 
-site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }సాధ్యమైన పేర్లు.{ $slot-2 } సాధ్యమైన పేరు మాటల పక్కన నిల్వ ఉంటుంది, వెతకడం ఆ వ్యక్తిని కనుగొనేలా. ట్రాన్స్క్రిప్ట్ ఎప్పుడూ మారదు, మరియు ఏజెంట్‌లు సాధ్యమైన పేర్లను వ్యక్తులను మరియు ప్రదేశాలను చదవడానికి అనుమతి ఉంటే మాత్రమే చూస్తాయి.
+site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }సూచించిన పేర్లు.{ $slot-2 } వెతికినప్పుడు ఆ వ్యక్తి కనిపించేలా, వారి పేరు అయి ఉండొచ్చని మాటల పక్కన నమోదు చేస్తుంది. ట్రాన్స్క్రిప్ట్‌ను ఎప్పుడూ మార్చదు. వ్యక్తులు, ప్రదేశాల వివరాలను చదవడానికి అనుమతి ఉన్న ఏజెంట్‌లకే ఆ సూచించిన పేర్లు కనిపిస్తాయి.
 
 site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }కోట్‌లు.{ $slot-2 } మీ జర్నల్ ఒక భాగాన్ని కోట్ చేసినప్పుడు, కోడ్ ఖచ్చితమైన టెక్స్ట్‌ను మూలంలో దాని స్థానంతో కాపీ చేస్తుంది, దాని గురించి రూపొందించిన గమనికలు వదిలేయబడతాయి.
 
 site.featuresevidence.seeitinajournal = ఒక జర్నల్‌లో చూడండి
 
-site.featuresevidence.thejournalssummaryofameeting = ఒక మీటింగ్ యొక్క జర్నల్{ $slot-1 } సారాంశం
+site.featuresevidence.thejournalssummaryofameeting = ఒక మీటింగ్ గురించి జర్నల్{ $slot-1 } రాసిన సారాంశం
 
-site.featuresevidence.thejournalssummaryoftheafternoon = మధ్యాహ్నం మీటింగ్ యొక్క జర్నల్ సారాంశం. అది మాటల పక్కన ఉంటుంది, వాటి స్థానంలో ఎప్పుడూ రాదు.
+site.featuresevidence.thejournalssummaryoftheafternoon = మధ్యాహ్నం మీటింగ్ గురించి జర్నల్ రాసిన సారాంశం. అది మాటల పక్కనే ఉంటుంది, వాటి స్థానంలో ఎప్పుడూ రాదు.
 
 site.featuresevidence.thejournalssummarythethinkingyouchose = జర్నల్ సారాంశం{ $slot-1 }మీరు ఎంచుకున్న ఆలోచన{ $slot-2 }
 
 site.featuresevidence.thesameeverywherethisallhappensin = అన్ని చోట్లా అదే. ఇదంతా మీ జర్నల్‌లో జరుగుతుంది, కాబట్టి ఆ క్షణాన్ని ఏ యాప్ స్వీకరించినా అదే విధంగా పని చేస్తుంది.
 
-site.featuresevidence.whathappenedisdistinctfromwhatwas = జరిగింది, ఊహించబడింది నుండి వేరు · { $slot-1 }
+site.featuresevidence.whathappenedisdistinctfromwhatwas = జరిగినది, ఊహించి తేల్చినది వేర్వేరు · { $slot-1 }
 
-site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011 = జరిగింది, ఊహించబడింది నుండి వేరు
+site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011 = జరిగినది, ఊహించి తేల్చినది వేర్వేరు
 
-site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = చెప్పబడింది{ $slot-1 }ట్రాన్స్క్రిప్షన్ రాసింది, లేదా మీరు ఇంపోర్ట్ చేసిన ఫైల్ నుండి తీసుకోబడింది{ $slot-2 }
+site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = చెప్పిన మాటలు{ $slot-1 }ట్రాన్స్క్రిప్ట్‌లో నమోదైనవి లేదా మీరు ఇంపోర్ట్ చేసిన ఫైల్‌ నుంచి తీసుకున్నవి{ $slot-2 }
 
 site.featuresevidence.whereanagentsnoteslive = ఏజెంట్ గమనికలు ఎక్కడ ఉంటాయి
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = ఎవరు చెప్పారు{ $slot-1 }{ $slot-2 }ముందు మీ సేవ్ చేసిన గొంతు{ $slot-3 }, తర్వాత ఎవరిని ఆహ్వానించారు, తర్వాత మీరు పేరు పెట్టిన గొంతులు, మరియు మిగిలినదానికి మాత్రమే జర్నల్ ఉత్తమ అంచనా{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ఎవరు మాట్లాడారు.{ $slot-2 } ముందు మీ సేవ్ చేసిన గొంతు, తర్వాత ఎవరిని ఆహ్వానించారు వంటి సందర్భం, తర్వాత మీరు పేరు పెట్టిన గొంతులు, మరియు మిగిలినదానికి మాత్రమే జర్నల్ ఉత్తమ అంచనా. రెండు గొంతులు చాలా దగ్గరగా ఉంటే, లైన్ పేరు లేకుండా ఉంటుంది. ఒక లైన్‌కు ఎవరు మాట్లాడారో చెప్పడం ఆ లైన్‌కు వర్తిస్తుంది, గొంతు గురించి సాక్ష్యం ఎప్పుడూ కాదు.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ఎవరు మాట్లాడారు.{ $slot-2 } ముందు మీ సేవ్ చేసిన గొంతు, తర్వాత ఎవరిని ఆహ్వానించారనే సమాచారం వంటి సందర్భం, ఆ తర్వాత మీరు పేరు పెట్టిన గొంతులు. మిగిలిన వాటికే జర్నల్ తనకు తోచిన ఉత్తమ అంచనాను వాడుతుంది. రెండు గొంతులు మరీ పోలి ఉంటే ఆ పంక్తికి పేరు పెట్టదు. ఒక పంక్తిలో ఎవరు మాట్లాడారో మీరు చెబితే, అది ఆ పంక్తికే వర్తిస్తుంది. ఆ గొంతును గుర్తించడానికి అది ఎప్పుడూ ఆధారం కాదు.
 
 site.featuresevidence.yourcorrectionyou = మీ సవరణ{ $slot-1 }మీరు{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = మీ జర్నల్ ఆడియోను, అది గుర్తించిందాన్ని, తన సారాంశాన్ని మరియు మీ సవరణలను వేరు వేరు వాటిగా ఉంచుతుంది. మీ రోజు యొక్క ఒక చదువు ఒక జ్ఞాపకానికి చేరుస్తుంది, చెప్పబడిందాన్ని ఎప్పుడూ తిరిగి రాయదు. { $slot-1 }సవరణ{ $slot-2 } మీది, మీరు దాన్ని వెనక్కి తీసుకోవచ్చు.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = మీ జర్నల్ ఆడియోను, అందులో గుర్తించిన విషయాలను, తన సారాంశాన్ని, మీ సవరణలను విడివిడిగా ఉంచుతుంది. మీ రోజు గురించి జర్నల్ ఇచ్చే వివరణ జ్ఞాపకానికి తోడవుతుంది. చెప్పిన మాటలను అది ఎప్పుడూ మార్చదు. { $slot-1 }సవరణ{ $slot-2 } మీది. దాన్ని వెనక్కి తీసుకోవచ్చు.
 
 site.index.alwayslocal = ఎప్పుడూ లోకల్
 
@@ -2384,7 +2384,7 @@ site.index.howyourjournalworks = మీ జర్నల్ ఎలా పని �
 
 site.index.howyourjournalworksin = మీ జర్నల్ ఎలా పని చేస్తుంది, మూడు భాగాల్లో
 
-site.index.itsearlysowhen = ఇంకా తొందర, కాబట్టి కఠినమైన అంచు తగిలితే, { $slot-1 }నాకు చెప్పండి{ $slot-2 }.
+site.index.itsearlysowhen = ఇది ఇంకా తొలిదశలో ఉంది. ఏదైనా ఇబ్బంది ఎదురైతే, { $slot-1 }నాకు చెప్పండి{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
 
@@ -2392,63 +2392,63 @@ site.index.n100opensource = 100% ఓపెన్ సోర్స్
 
 site.index.n1yourdays = { $slot-1 }1.{ $slot-2 }మీ రోజులు
 
-site.index.n2whatgoesin = { $slot-1 }2.{ $slot-2 }లోపలికి వెళ్ళేది
+site.index.n2whatgoesin = { $slot-1 }2.{ $slot-2 }జర్నల్‌లోకి ఏం చేరుతుంది
 
 site.index.n3youragents = { $slot-1 }3.{ $slot-2 }మీ ఏజెంట్‌లు
 
 site.index.nextpart = తర్వాతి భాగం
 
-site.index.oneachofyourown = మీ సొంత పరికరాల్లో ఒక్కోదానిలో, మీ జర్నల్ కోసం { $slot-1 } యాప్ ఏమి స్వీకరిస్తుందో మీరు ఎంచుకుంటారు, మరియు కావలసినప్పుడు దాన్ని పాజ్ చేయవచ్చు.
+site.index.oneachofyourown = మీ సొంత పరికరాల్లో ఒక్కోదానిలో, మీ జర్నల్ కోసం { $slot-1 } యాప్ ఏం స్వీకరించాలో మీరు ఎంచుకుంటారు. కావాలనుకున్నప్పుడు దాన్ని పాజ్ చేయవచ్చు.
 
 site.index.onlyyours = మీదే
 
 site.index.previouspart = మునుపటి భాగం
 
-site.index.readbackanydaywhat = ఏ రోజునైనా తిరిగి చదవండి: మీరు ఏమి చేశారు, ఎవరితో ఉన్నారు, ఏమి మాట్లాడబడింది, మీరు పంచుకున్నదాని నుండే అంతా మీ కోసం రాయబడి అమర్చబడింది.
+site.index.readbackanydaywhat = ఏ రోజునైనా తిరిగి చదవండి: మీరు ఏం చేశారు, ఎవరితో ఉన్నారు, ఏం మాట్లాడుకున్నారు. మీరు పంచుకున్నదాని నుంచే అదంతా మీ కోసం రాసి క్రమంగా ఉంచుతుంది.
 
 site.index.readthecode = కోడ్ చదవండి
 
-site.index.solpbcacompanyofone = { $slot-1 }, ఒకరి కంపెనీ
+site.index.solpbcacompanyofone = { $slot-1 }, ఒక్కరే నడిపే కంపెనీ
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-2 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది, మీరు వాడే ఏజెంట్‌లు పని చేయగల ఒక ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ జ్ఞాపకం. { $slot-3 } మీ సొంత పరికరాల్లో ఇన్‌స్టాల్ అవుతుంది. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-2 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది. అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. అది మీరు వాడే ఏజెంట్‌లు పని చేయగల ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ జ్ఞాపకం. { $slot-3 } మీ సొంత పరికరాల్లో ఇన్‌స్టాల్ అవుతుంది. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
 
-site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. మీరు పంచుకున్నది మీ జర్నల్‌లోకి వెళ్తుంది, మీ పరికరంలో, మీది. ఓపెన్ సోర్స్, { $slot-2 } చేసింది.
+site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. మీరు పంచుకున్నది మీ జర్నల్‌లోకి వెళ్తుంది. అది మీ పరికరంలో ఉంటుంది, అది మీదే. { $slot-2 } రూపొందించిన ఓపెన్ సోర్స్ సాఫ్ట్‌వేర్.
 
-site.index.solstoneisopensourceandfreeall = { $slot-1 } ఓపెన్ సోర్స్, ఉచితం, అంతా: ప్రతి ప్లాట్‌ఫాంపై { $slot-2 } యాప్, మీ జర్నల్, మరియు వాటి మధ్య కనెక్షన్, AGPL కింద. { $slot-3 } తనంతట తాను ఎప్పుడూ మిమ్మల్ని సైన్ ఇన్ చేయమని అడగదు.
+site.index.solstoneisopensourceandfreeall = { $slot-1 } పూర్తిగా ఓపెన్ సోర్స్, ఉచితం: ప్రతి ప్లాట్‌ఫాంలో { $slot-2 } యాప్, మీ జర్నల్, వాటి మధ్య కనెక్షన్ అన్నీ AGPL కింద అందుబాటులో ఉన్నాయి. { $slot-3 } స్వయంగా మిమ్మల్ని ఎప్పుడూ సైన్ ఇన్ చేయమని అడగదు.
 
 site.index.solstoneonanandroidphone = { $slot-1 }, ఒక { $slot-2 } ఫోన్‌లో: ఆడియో, ఆన్, స్వీకరిస్తోంది, కనెక్ట్ అయి ఉంది
 
-site.index.solstoneonanapplewatch = { $slot-1 }, ఒక { $slot-2 } పై: 2 ని, నడుస్తోంది, మరియు ఆపు బటన్
+site.index.solstoneonanapplewatch = { $slot-2 }లో { $slot-1 }: 2 ని, నడుస్తోంది, ఆపే బటన్
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 }, ఒక { $slot-2 } పై: శుభ మధ్యాహ్నం, ఆడియో ఆన్, లొకేషన్, స్క్రీన్, క్యాలెండర్, { $slot-3 }, స్క్రీన్‌షాట్‌లు మరియు { $slot-4 } సెటప్ చేయడానికి సిద్ధంగా ఉన్నాయి, మరియు కింద జర్నల్{ $slot-5 }s మార్క్
+site.index.solstoneonaniphonegoodafternoonaudio = { $slot-2 }లో { $slot-1 }: శుభ మధ్యాహ్నం, ఆడియో ఆన్‌లో ఉంది. లొకేషన్, స్క్రీన్, క్యాలెండర్, { $slot-3 }, స్క్రీన్‌షాట్‌లు, { $slot-4 } సెటప్ చేయడానికి సిద్ధంగా ఉన్నాయి. కింద జర్నల్{ $slot-5 } మార్క్
 
-site.index.solstonethejournalyouve = { $slot-1 } · మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచబడింది
+site.index.solstonethejournalyouve = { $slot-1 } · మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచినది
 
-site.index.solstonethejournalyouve2 = { $slot-1 }: మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచబడింది
+site.index.solstonethejournalyouve2 = { $slot-1 }: మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచినది
 
-site.index.thejournalyouvealways = మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచబడింది.
+site.index.thejournalyouvealways = మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచినది.
 
-site.index.thesolstoneapponeachdevicefrom = ప్రతి పరికరంపై { $slot-1 } యాప్, విడుదలైన వెర్షన్‌ల నుండి. { $slot-2 } మరియు { $slot-3 } టెస్ట్ డేటాతో చూపించబడ్డాయి.
+site.index.thesolstoneapponeachdevicefrom = ప్రతి పరికరంలో { $slot-1 } యాప్ విడుదలైన వెర్షన్‌లే కనిపిస్తాయి. { $slot-2 }, { $slot-3 } టెస్ట్ డేటాతో కనిపిస్తాయి.
 
 site.index.thesolstonemenuona = mac లో { $slot-1 } మెనూ: కనెక్ట్ అయి ఉంది, తాజాగా ఉంది, పాజ్ చేయండి, సెట్టింగ్‌లు తెరవండి, జర్నల్ తెరవండి, { $slot-2 } గురించి, అప్‌డేట్‌లు సరిచూడండి, { $slot-3 } నుండి నిష్క్రమించండి
 
-site.index.weaskedclaudecodethisonceand = మేము { $slot-1 } ను ఒకసారి అడిగాం, అది డెమో జర్నల్ నుండి పని చేసింది. సమాధానం వచ్చినట్టే చూపించబడింది, అది అడిగిన దాని సొంత నమోదు జర్నల్{ $slot-2 }s‌లో నమోదు అయింది.
+site.index.weaskedclaudecodethisonceand = మేము ఈ ప్రశ్నను { $slot-1 } ను ఒక్కసారే అడిగాం. అది డెమో జర్నల్‌ ఆధారంగా పని చేసింది. వచ్చిన సమాధానాన్ని ఉన్నట్టే చూపిస్తున్నాం. ఏజెంట్ ఏం అడిగిందో జర్నల్{ $slot-2 } తన సొంత నమోదులో ఉంచింది.
 
 site.index.whatgoesin = లోపలికి వెళ్ళేది
 
 site.index.whatyourjournalrecorded = మీ జర్నల్ నమోదు చేసింది
 
-site.index.youcansafelyletan = మీరు ఎంచుకున్న ఏజెంట్ మీ జర్నల్ నుండి చదవనివ్వవచ్చు, సురక్షితంగా, మరియు అది అడిగిన ప్రతిదాని నమోదును మీ జర్నల్ ఉంచుకుంటుంది.
+site.index.youcansafelyletan = మీరు ఎంచుకున్న ఏజెంట్‌కు మీ జర్నల్ నుంచి సురక్షితంగా చదివే అనుమతి ఇవ్వవచ్చు. అది అడిగిన ప్రతిదాని నమోదును మీ జర్నల్ ఉంచుకుంటుంది.
 
 site.index.yourdays = మీ రోజులు
 
-site.index.yourdigitallifeshouldbelong = మీ డిజిటల్ జీవితం మీదే కావాలి, ఏజెంట్‌లు దాని నుండి పని చేసినా. దాన్ని నిజం చేయడానికి నేను { $slot-1 } ను నిర్మిస్తున్నాను.
+site.index.yourdigitallifeshouldbelong = ఏజెంట్‌లు దాని ఆధారంగా పని చేసినా, మీ డిజిటల్ జీవితం మీదే ఉండాలి. అందుకే నేను { $slot-1 } రూపొందిస్తున్నాను.
 
-site.index.yourowndevicesdothe = ఉంచేది మీ సొంత పరికరాలే. మీ స్క్రీన్ నుండి, మీ ఆడియో నుండి, మీరు వెళ్ళే స్థలాల వరకు, ఏమి పంచుకోవాలో మీరు ఎంచుకుంటారు, అదంతా మీ ప్రైవేట్ జర్నల్‌లోకి వెళ్తుంది, హోస్ట్ చేసేది మీరే.
+site.index.yourowndevicesdothe = మీరు పంచుకున్నదాన్ని మీ సొంత పరికరాలే ఉంచుకుంటాయి. మీ స్క్రీన్, ఆడియో నుంచి మీరు వెళ్లే ప్రదేశాల వరకు ఏం పంచుకోవాలో మీరు ఎంచుకుంటారు. అదంతా మీ ప్రైవేట్ జర్నల్‌లోకి వెళ్తుంది. దాన్ని హోస్ట్ చేసేది మీరే.
 
-site.install.addthesignedrepositoryforyourdistribution = మీ డిస్ట్రిబ్యూషన్ కోసం సంతకం చేసిన రిపోజిటరీని జోడించండి. { $slot-1 } ప్యాకేజీ మీ జర్నల్ ({ $slot-2 })ను మరియు డెస్క్‌టాప్ యాప్ ({ $slot-3 })ను రెండింటినీ ఇన్‌స్టాల్ చేస్తుంది. ఒకటే కావాలంటే, బదులుగా { $slot-4 } లేదా { $slot-5 } ఇన్‌స్టాల్ చేయండి.
+site.install.addthesignedrepositoryforyourdistribution = మీ డిస్ట్రిబ్యూషన్ కోసం సంతకం చేసిన రిపోజిటరీని జోడించండి. { $slot-1 } ప్యాకేజీ మీ జర్నల్ ({ $slot-2 }), డెస్క్‌టాప్ యాప్ ({ $slot-3 }) రెండింటినీ ఇన్‌స్టాల్ చేస్తుంది. ఒకటే కావాలంటే { $slot-4 } లేదా { $slot-5 } ఇన్‌స్టాల్ చేయండి.
 
-site.install.alreadyhaveoneaddthesolstoneapp = ఇప్పటికే ఒకటి ఉందా? మరో కంప్యూటర్‌లో లేదా మీ ఫోన్‌లో { $slot-1 } యాప్‌ను జోడించండి.
+site.install.alreadyhaveoneaddthesolstoneapp = మీకు ఇప్పటికే జర్నల్ ఉందా? మరో కంప్యూటర్‌లో లేదా మీ ఫోన్‌లో { $slot-1 } యాప్‌ను జోడించండి.
 
 site.install.alreadyhavesolstonefortmux = tmux కోసం { $slot-1 } ఇప్పటికే ఉందా? mac లో, లేదా దాని గైడ్ నుండి చేతితో సెటప్ చేసి ఉంటే, { $slot-2 } యాప్‌ను జోడించి టర్మినల్‌ను ఆన్ చేయండి. లోపలికి తరలించే ముందు అది అడుగుతుంది. లేకపోతే, { $slot-3 } లో, { $slot-4 } నడపండి, అది { $slot-5 } యాప్‌లోకి తరలించే ముందు అడుగుతుంది. ఆ కంప్యూటర్‌లో { $slot-6 } కమాండ్ లేదా? బదులుగా { $slot-7 } నడపండి.
 
@@ -2464,7 +2464,7 @@ site.install.copyisunavailablehereselectthetext = ఇక్కడ కాపీ �
 
 site.install.getthejournalforwindows = { $slot-1 } కోసం జర్నల్‌ను పొందండి
 
-site.install.ifyouinstalledonlyonepackagerun = ఒక ప్యాకేజీ మాత్రమే ఇన్‌స్టాల్ చేసి ఉంటే, ఆ కమాండ్‌లో దాని సగం మాత్రమే నడపండి. మీ సిస్టమ్‌ను అప్‌గ్రేడ్ చేసినప్పుడల్లా మీ ప్యాకేజీ మేనేజర్ మీరు ఇన్‌స్టాల్ చేసినదాన్ని అప్‌డేట్ చేస్తుంది.
+site.install.ifyouinstalledonlyonepackagerun = ఒక ప్యాకేజీ మాత్రమే ఇన్‌స్టాల్ చేసి ఉంటే, కమాండ్‌లో ఆ ప్యాకేజీకి సంబంధించిన భాగాన్నే నడపండి. సిస్టమ్‌ను అప్‌గ్రేడ్ చేసినప్పుడల్లా మీరు ఇన్‌స్టాల్ చేసినదాన్ని ప్యాకేజీ మేనేజర్ అప్‌డేట్ చేస్తుంది.
 
 site.install.iosoripados26orlaterfree = ios లేదా ipados 26 లేదా తర్వాత. { $slot-1 } లో ఉచితం, అక్కడ { $slot-2 } గా జాబితాలో ఉంది.
 
@@ -2478,13 +2478,13 @@ site.install.ondebianorubuntu = debian లేదా ubuntu లో:
 
 site.install.onfedoraorrhel = fedora లేదా RHEL లో:
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }{ $slot-2 } లో:{ $slot-3 } జర్నల్ 2.0.82 నుండి, { $slot-4 } నుండి ఇన్‌స్టాల్ రోజుకు ఒకసారి కొత్త వెర్షన్ కోసం సరిచూసి, దాన్ని బ్యాక్‌గ్రౌండ్‌లో ఇన్‌స్టాల్ చేస్తుంది (కొత్త ఇన్‌స్టాల్ దీన్ని ఆన్ చేస్తుంది, ఉన్నది మీ జర్నల్‌లో ఒకసారి మిమ్మల్ని అడుగుతుంది), మరియు అది మీ జర్నల్‌ను ఎప్పుడూ రీస్టార్ట్ చేయదు: కొత్త వెర్షన్ మీ జర్నల్ తర్వాతిసారి మొదలయ్యేటప్పుడు మొదలవుతుంది. వెంటనే అప్‌డేట్ చేయాలంటే { $slot-5 } నడపండి. రోజువారీ సరిచూపును ఆఫ్ చేయాలంటే { $slot-6 } నడపండి. ప్యాకేజీ రిపోజిటరీ నుండి ఇన్‌స్టాల్ చేసి ఉంటే, { $slot-7 }, { $slot-8 } లేదా { $slot-9 } తో అప్‌గ్రేడ్ చేసి, తర్వాత { $slot-10 } నడపండి. { $slot-11 }జర్నల్ అప్‌గ్రేడ్ గైడ్{ $slot-12 }.
+site.install.onlinuxfromjournal2082 = { $slot-1 }{ $slot-2 }లో:{ $slot-3 } జర్నల్ 2.0.82 నుంచి, { $slot-4 } ద్వారా ఇన్‌స్టాల్ చేస్తే రోజుకు ఒకసారి కొత్త వెర్షన్ కోసం సరిచూసి, దాన్ని బ్యాక్‌గ్రౌండ్‌లో ఇన్‌స్టాల్ చేస్తుంది. కొత్త ఇన్‌స్టాల్‌లో ఇది ఆన్‌లో ఉంటుంది. ఇప్పటికే ఇన్‌స్టాల్ చేసి ఉంటే మీ జర్నల్ ఒక్కసారి అడుగుతుంది. ఇది మీ జర్నల్‌ను ఎప్పుడూ రీస్టార్ట్ చేయదు. జర్నల్ మళ్లీ మొదలైనప్పుడు కొత్త వెర్షన్ నడుస్తుంది. వెంటనే అప్‌డేట్ చేయాలంటే { $slot-5 } నడపండి. రోజువారీ తనిఖీని ఆఫ్ చేయాలంటే { $slot-6 } నడపండి. ప్యాకేజీ రిపోజిటరీ నుంచి ఇన్‌స్టాల్ చేసి ఉంటే, { $slot-7 }, { $slot-8 } లేదా { $slot-9 } తో అప్‌గ్రేడ్ చేయండి. తర్వాత { $slot-10 } నడపండి. { $slot-11 }జర్నల్ అప్‌గ్రేడ్ గైడ్{ $slot-12 }.
 
 site.install.onopensuse = openSUSE లో:
 
 site.install.openyourjournalthenopen = మీ జర్నల్‌ను తెరిచి, తర్వాత { $slot-1 }ఏజెంట్‌లు{ $slot-2 } తెరవండి. mac లో లేదా { $slot-3 } లో, జర్నల్ యాప్‌లో { $slot-4 }మీ జర్నల్ తెరవండి{ $slot-5 } ఎంచుకోండి. { $slot-6 } లో, { $slot-7 } నేరుగా అక్కడికి వెళ్తుంది.
 
-site.install.partofthesolstoneapp = mac మరియు { $slot-2 } లో { $slot-1 } యాప్‌లో భాగం, tmux ఉన్న, జర్నల్ ఇప్పటికే సెటప్ అయిన కంప్యూటర్ కోసం.
+site.install.partofthesolstoneapp = mac, { $slot-2 } లోని { $slot-1 } యాప్‌లో భాగం. tmux ఉన్న, జర్నల్ ఇప్పటికే సెటప్ చేసిన కంప్యూటర్ కోసం.
 
 site.install.preferaptdnforzypper = apt, dnf లేదా zypper కావాలా?
 
@@ -2506,19 +2506,19 @@ site.install.step5 = దశ 5
 
 site.install.step6 = దశ 6
 
-site.install.systempackagesputtheprogramsinusr = సిస్టమ్ ప్యాకేజీలు ప్రోగ్రామ్‌లను { $slot-1 } లో పెడతాయి, మీ ఖాతా సేవలను మీకు వదిలేస్తాయి. ఇన్‌స్టాల్ చేసిన తర్వాత, మీ జర్నల్‌ను సెటప్ చేసి, మీ సొంత ఖాతా నుండి డెస్క్‌టాప్ యాప్‌ను ప్రారంభించండి:
+site.install.systempackagesputtheprogramsinusr = సిస్టమ్ ప్యాకేజీలు ప్రోగ్రామ్‌లను { $slot-1 } లో ఇన్‌స్టాల్ చేస్తాయి. మీ ఖాతా సేవలను మీరే చూసుకుంటారు. ఇన్‌స్టాల్ చేసిన తర్వాత, మీ జర్నల్‌ను సెటప్ చేయండి. మీ సొంత ఖాతా నుంచి డెస్క్‌టాప్ యాప్‌ను ప్రారంభించండి:
 
-site.install.theinstallerverifiesreleaseswith = ఇన్‌స్టాలర్ విడుదలలను { $slot-1 } తో ధృవీకరిస్తుంది, మీ దగ్గర లేకపోతే పిన్ చేసిన కాపీని డౌన్‌లోడ్ చేస్తుంది. మీ జర్నల్‌కు మీ సిస్టమ్ { $slot-2 } రన్‌టైమ్ కూడా కావాలి: { $slot-3 }, { $slot-4 } లేదా { $slot-5 }. అది లేకపోతే, దాన్ని ఎలా జోడించాలో ఇన్‌స్టాలర్ చూపిస్తుంది.
+site.install.theinstallerverifiesreleaseswith = ఇన్‌స్టాలర్ { $slot-1 } తో రిలీజ్‌లను ధృవీకరిస్తుంది. అది మీ దగ్గర లేకపోతే, దాని నిర్దిష్ట వెర్షన్ కాపీని డౌన్‌లోడ్ చేస్తుంది. మీ జర్నల్‌కు సిస్టమ్‌లో { $slot-2 } రన్‌టైమ్ కూడా కావాలి: { $slot-3 }, { $slot-4 } లేదా { $slot-5 }. అది లేకపోతే, ఎలా జోడించాలో ఇన్‌స్టాలర్ చూపిస్తుంది.
 
 site.install.thejournalrunsonwindows1022h2 = జర్నల్ { $slot-1 } 10 (22H2) లేదా 11‌పై నడుస్తుంది, x86_64 (intel లేదా amd, { $slot-2 } సెట్టింగ్‌లలో x64‌గా చూపించబడుతుంది), లేదా { $slot-3 } 11‌పై arm64 ( { $slot-4 } సెట్టింగ్‌లలో ARM-based‌గా చూపించబడుతుంది). ఇన్‌స్టాల్ చేయడానికి అడ్మినిస్ట్రేటర్ యాక్సెస్ అవసరం లేదు.
 
-site.install.thenopensolstonefromyour = తర్వాత మీ యాప్ మెనూ నుండి { $slot-1 } తెరవండి. మీ జర్నల్ ఈ కంప్యూటర్‌లో ఉంటే, దాని { $slot-2 }journal{ $slot-3 } ట్యాబ్ దాన్ని కనుగొని ఒకసారి నొక్కితే కనెక్ట్ అవుతుంది. జర్నల్ మరో కంప్యూటర్‌లో ఉంటే, ఆ జర్నల్‌లో { $slot-4 }నెట్‌వర్క్{ $slot-5 } తెరిచి, పెయిరింగ్ లింక్ చేయడానికి { $slot-6 }పరికరాన్ని పెయిరింగ్ చేయండి{ $slot-7 } ఎంచుకుని, దాన్ని ట్యాబ్‌లో పేస్ట్ చేయండి, లేదా లింక్‌ను తెరిచి { $slot-8 }{ $slot-9 } యాప్‌లో తెరవండి{ $slot-10 } ఎంచుకోండి. మీ యాప్ మెనూ నుండి { $slot-11 } తెరవకపోతే, దానికి కావలసిన ప్యాకేజీలను { $slot-12 }{ $slot-13 } యాప్ గైడ్{ $slot-14 } జాబితా చేస్తుంది, మరియు టర్మినల్ నుండి పెయిరింగ్‌ను కూడా వర్తింపజేస్తుంది.
+site.install.thenopensolstonefromyour = తర్వాత మీ యాప్ మెనూ నుంచి { $slot-1 } తెరవండి. మీ జర్నల్ ఈ కంప్యూటర్‌లో ఉంటే, { $slot-2 }జర్నల్{ $slot-3 } ట్యాబ్ దాన్ని కనుగొంటుంది. ఒక్కసారి నొక్కితే కనెక్ట్ అవుతుంది. జర్నల్ మరో కంప్యూటర్‌లో ఉంటే, ఆ జర్నల్‌లో { $slot-4 }నెట్‌వర్క్{ $slot-5 } తెరవండి. పెయిరింగ్ లింక్ కోసం { $slot-6 }పరికరాన్ని పెయిరింగ్ చేయండి{ $slot-7 } ఎంచుకోండి. లింక్‌ను ట్యాబ్‌లో పేస్ట్ చేయండి, లేదా లింక్‌ను తెరిచి { $slot-8 }{ $slot-9 } యాప్‌లో తెరవండి{ $slot-10 } ఎంచుకోండి. యాప్ మెనూ నుంచి { $slot-11 } తెరుచుకోకపోతే, కావలసిన ప్యాకేజీల జాబితా { $slot-12 }{ $slot-13 } యాప్ గైడ్‌లో{ $slot-14 } ఉంది. టర్మినల్ నుంచి ఎలా పెయిర్ చేయాలో కూడా ఆ గైడ్‌లో ఉంది.
 
 site.install.thesolstoneappforlinux = { $slot-2 } కోసం { $slot-1 } యాప్
 
 site.install.thesolstoneappformac = mac కోసం { $slot-1 } యాప్
 
-site.install.turnonterminalinthe = { $slot-1 } యాప్ సెట్టింగ్‌లలో టర్మినల్‌ను ఆన్ చేయండి, అది మీ tmux సెషన్‌లను స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. డెస్క్‌టాప్ లేని { $slot-2 } కంప్యూటర్‌లో యాప్ టర్మినల్‌తోనే నడుస్తుంది. అక్కడ దాన్ని మీ జర్నల్‌తో పెయిరింగ్ చేసి, తర్వాత { $slot-3 } నడపండి.
+site.install.turnonterminalinthe = { $slot-1 } యాప్ సెట్టింగ్‌లలో టర్మినల్‌ను ఆన్ చేయండి. యాప్ మీ tmux సెషన్‌లను స్వీకరిస్తుంది. స్వీకరించినదంతా మీ జర్నల్‌లోకి వెళ్తుంది. డెస్క్‌టాప్ లేని { $slot-2 } కంప్యూటర్‌లో యాప్ టర్మినల్‌తోనే నడుస్తుంది. అక్కడ దాన్ని మీ జర్నల్‌తో పెయిర్ చేసి, తర్వాత { $slot-3 } నడపండి.
 
 site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = మరియు libsodium ఉంది. లైసెన్స్ నోటీసులు licenses/ లో ఉన్నాయి.
 
@@ -2540,7 +2540,7 @@ site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstr
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = { $slot-1 } README లోని అప్‌స్ట్రీమ్ విడుదల కీ:
 
-site.integrate.ahiddenactivityandwhatyourjournal = దాచిన కార్యకలాపం, మరియు దాని కోసం మీ జర్నల్ రాసినది, దాని కథ లాంటిది, వెతకడం నుండి మినహాయించబడతాయి, ఏజెంట్ వాటిని చేరడం సాధ్యం కాదు. వెతకడం ఫలితాలు కథలు మరియు వారపు సమీక్షలున్న కార్యకలాపాలను { $slot-1 } గా గుర్తు పెడతాయి. సారాంశాన్ని ఎవరో చెప్పిన మాటలుగా తీసుకునే ముందు వాటి మూలం పాసేజీలను చదవండి. వారం పేజీ నుండి ఒక జ్ఞాపకాన్ని లేదా కోట్‌ను వదిలేయడం దాని మూలాన్ని ఇతర టూల్స్‌కు అందుబాటులో ఉంచుతుంది.
+site.integrate.ahiddenactivityandwhatyourjournal = దాచిన కార్యకలాపం వెతికితే కనిపించదు. దాని కథ వంటి, ఆ కార్యకలాపం గురించి మీ జర్నల్ రాసినవి కూడా కనిపించవు. ఏజెంట్ వాటిని యాక్సెస్ చేయడం సాధ్యం కాదు. వెతికిన ఫలితాల్లో కథలు ఉన్న కార్యకలాపాలకు, వారపు సమీక్షలకు { $slot-1 } గుర్తు ఉంటుంది. సారాంశాన్ని ఎవరో చెప్పిన మాటలుగా భావించే ముందు, మూలంలోని ఆ భాగాలను చదవండి. వారం పేజీ నుంచి ఒక జ్ఞాపకాన్ని లేదా కోట్‌ను మినహాయించినా, దాని మూలం ఇతర టూల్స్‌కు అందుబాటులో ఉంటుంది.
 
 site.integrate.aplainlistleavesoutsegmentsthat = సాధారణ జాబితా శరీరం నమోదులు మాత్రమే ఉన్న సెగ్మెంట్‌లను మినహాయిస్తుంది: Apple Health లేదా Oura నుండి ఇంపోర్ట్ అయిన రీడింగ్‌లు, వర్కౌట్‌లు మరియు నిద్ర. శరీరం నమోదులు శరీరం అనుమతితో చదవబడతాయి. అది లేకుండా ఏవీ జాబితా కావు, లెక్క కావు, { $slot-1 } అలా చెబుతుంది. ఒక రోజు జాబితా వాటి మూలాలను { $slot-2 } లో పేర్కొంటుంది, { $slot-3 } లేదా { $slot-4 } లాంటివి. ఒక మూలం సెగ్మెంట్‌లను జాబితా చేయాలంటే, ఆ లేబుల్‌లలో ఒకదాన్ని ఇచ్చినట్టే { $slot-5 } గా పంపండి, { $slot-6 } తో, { $slot-7 } లేకుండా. { $slot-8 } జోడించండి, దానికి { $slot-9 } కావాలి, ఒక రకం ఎంట్రీని ఉంచడానికి, మూలం ఎంట్రీలు దానికి పెట్టిన పేరు, విశ్రాంతి హృదయ స్పందన, వర్కౌట్ లేదా నిద్ర లాంటిది. సమాధానం తర్వాత { $slot-10 } మరియు { $slot-11 } జోడిస్తుంది, ఈ కనెక్షన్ ఆ మూలం నుండి ఏమీ చదవలేని వ్యవధులు (ఖాళీ అంటే సెగ్మెంట్ లేదు, ఏమీ జరగలేదు కాదు). రీడింగ్‌ల పేజీ చిన్నది కావచ్చు, కాబట్టి { $slot-12 } ఉన్నంత వరకు చదువుతూ ఉండండి. ఏ లేబుల్ { $slot-13 } వర్కౌట్‌లను జాబితా చేయదు: { $slot-14 } వాటిని లెక్కిస్తుంది, వెతకడం వాటిని కనుగొంటుంది, మరియు ఒకటి ఉంటే { $slot-15 } ఒక్కోదానికి నమోదు అయిన కార్యకలాపాన్ని జాబితా చేస్తుంది.
 
