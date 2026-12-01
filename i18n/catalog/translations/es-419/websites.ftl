@@ -856,7 +856,7 @@ site.brandsystem.sixdatepathsfromthelongestday = seis recorridos de fecha, del d
 
 site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }dorado sol #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }naranja sol #E8913A
 
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }acción de texto{ $slot-2 } · Inter Bold, 16 px, tinta naranja, un subrayado de 1 px, 3 px debajo
+site.brandsystem.textactioninterbold16pxorange = { $slot-1 }acción en texto{ $slot-2 } · Inter Bold, 16 px, tinta naranja, subrayado de 1 px a 3 px del texto
 
 site.brandsystem.thebrandsystemsolstone = el sistema de marca · { $slot-1 }
 
@@ -866,11 +866,11 @@ site.brandsystem.thedrawingthesolarinstrument = el dibujo: el instrumento solar
 
 site.brandsystem.thefield = el campo
 
-site.brandsystem.thefieldatconstructiondoseinkoutlines = el campo a dosis de construcción: contornos en tinta de rombos delgados y gruesos, sin relleno
+site.brandsystem.thefieldatconstructiondoseinkoutlines = el campo a dosis de construcción: contornos en tinta de rombos estrechos y anchos, sin relleno
 
 site.brandsystem.thefieldatfulldosethesame = el campo a dosis completa: los mismos rombos, algunos rellenos de dorado y algunos de naranja
 
-site.brandsystem.thefieldistheothergraphicit = el campo es el otro gráfico. está hecho de dos rombos, uno delgado y uno grueso, a partir de los ángulos propios del logo. se ponen borde con borde en un teselado que nunca se repite, y cada borde sigue las cinco direcciones.
+site.brandsystem.thefieldistheothergraphicit = el campo es el otro gráfico. lo forman dos rombos, uno estrecho y uno ancho, que parten de los ángulos del logo. encajan borde con borde en un teselado que nunca se repite. cada borde sigue una de las cinco direcciones.
 
 site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }el gráfico{ $slot-2 } es { $slot-3 }el instrumento solar{ $slot-4 } o { $slot-5 }el campo{ $slot-6 } a dosis de construcción. cuando el objeto lleva el logo en { $slot-7 }un momento del día{ $slot-8 }, el logo es también su gráfico.
 
@@ -886,19 +886,19 @@ site.brandsystem.thepaletteisclosedfourgroundstwo = la paleta está cerrada: cua
 
 site.brandsystem.thereisonelineweightthehairline = hay un solo grosor de línea, la línea fina: un décimo del trazo del anillo, medido en el logo junto al que está, para que la línea guarde proporción con el sol. el énfasis viene del color, nunca de un segundo grosor.
 
-site.brandsystem.thesametermsaseverythingonthe = los mismos términos que todo lo que está en { $slot-1 }la página de marca{ $slot-2 }: libre para usar, sin cuenta, sin correo de permiso. ¿no lo tienes claro? pregunta en { $slot-3 }solpbc.org/contact{ $slot-4 }.
+site.brandsystem.thesametermsaseverythingonthe = los mismos términos que en el resto de { $slot-1 }la página de marca{ $slot-2 }: uso libre, sin cuenta y sin tener que pedir permiso por correo. ¿tienes dudas? pregunta en { $slot-3 }solpbc.org/contact{ $slot-4 }.
 
 site.brandsystem.thesevenradiiascirclesthefive = los siete radios como círculos, las cinco direcciones como líneas.
 
-site.brandsystem.thesolarinstrumentcreamlinesonink = el instrumento solar: líneas de crema sobre tinta, el logo en el centro del cielo
+site.brandsystem.thesolarinstrumentcreamlinesonink = el instrumento solar: líneas color crema sobre fondo tinta, con el logo en el centro del cielo
 
-site.brandsystem.thesolarinstrumentinklinesoncream = el instrumento solar: líneas de tinta sobre crema, el logo en el centro del cielo
+site.brandsystem.thesolarinstrumentinklinesoncream = el instrumento solar: líneas color tinta sobre fondo crema, con el logo en el centro del cielo
 
-site.brandsystem.thesolarinstrumentisachartof = el instrumento solar es una carta de por dónde va de verdad el sol sobre denver en un año, con el logo en el cenit, lo alto del cielo.
+site.brandsystem.thesolarinstrumentisachartof = el instrumento solar muestra el recorrido real del sol sobre denver a lo largo de un año. el logo está en el cenit, el punto más alto del cielo.
 
 site.brandsystem.thesolstoneapptakesinwhatyou = la app de { $slot-1 } recibe lo que compartes con ella, y todo va a tu diario.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = el sistema de marca de { $slot-1 }: los números, los colores y los fondos, una línea, el instrumento solar, el campo, el logo en un momento del día, la palabra y el tipo. esta página no carga nada del servidor de nadie más.
+site.brandsystem.thesolstonebrandsystemthenumbersthe = el sistema de marca de { $slot-1 }: los números, los colores y los fondos, una línea, el instrumento solar, el campo, el logo en un momento del día, la palabra y la tipografía. esta página no carga nada de servidores ajenos.
 
 site.brandsystem.thesystemisbuiltfromsevenradii = el sistema se construye a partir de siete radios y un ángulo. los primeros cinco son los del propio logo: 5.632, 6.5, 7.368, 9.118 y 13.5, en unidades donde los rayos llegan a 13.5. dos más lo llevan a la escala de la página y del producto: 13.5 × φ y 13.5 × φ².
 
@@ -910,7 +910,7 @@ site.brandsystem.tones = tonos
 
 site.brandsystem.twotypefacescomfortaafordisplayandinter = dos tipografías: Comfortaa para display e Inter para texto. todo va en minúsculas, así que el tamaño, el peso y el color sostienen la jerarquía, mediante unos pocos estilos con nombre.
 
-site.brandsystem.type = tipo
+site.brandsystem.type = tipografía
 
 site.brandsystem.updatednovember15 = actualizado el 15 de noviembre
 
@@ -918,7 +918,7 @@ site.brandsystem.use = uso
 
 site.brandsystem.useitlightwithinklineson = úsalo claro, con líneas de tinta sobre crema, u oscuro, con líneas de crema sobre tinta. el logo conserva su propio dorado y naranja. es el único gráfico de un objeto, así que nada más se le une.
 
-site.brandsystem.usingthis = al usarlo
+site.brandsystem.usingthis = cómo usarlo
 
 site.brandsystem.whatanobjectorapageis = de qué está hecho un objeto o una página. la tinta es un fondo completo, no un modo oscuro.
 
@@ -928,7 +928,7 @@ site.brandsystem.yourjournalisalwaysprivateonlyyours = tu diario es siempre priv
 
 site.chrome.download = descargar
 
-site.chrome.earlydaysonamaconwindows = { $slot-1 }primeros días.{ $slot-2 } en una mac, en { $slot-3 } y en tu teléfono, { $slot-4 } se instala como cualquier app. en { $slot-5 }, la configuración inicial requiere un paso en la terminal. espera algunas asperezas, y { $slot-6 }cuéntanos{ $slot-7 } cuando encuentres una.
+site.chrome.earlydaysonamaconwindows = { $slot-1 }primeros días.{ $slot-2 } en una mac, en { $slot-3 } y en tu teléfono, { $slot-4 } se instala como cualquier app. en { $slot-5 }, la configuración inicial requiere un paso en la terminal. todavía hay detalles por pulir. { $slot-6 }avísanos{ $slot-7 } si encuentras alguno.
 
 site.chrome.footer = pie de página
 
@@ -988,13 +988,13 @@ site.custodybrowser.audio1405to1410 = audio, 14:05 a 14:10
 
 site.custodybrowser.checking = revisando
 
-site.custodybrowser.eachfilegoestoyourjournalwith = cada archivo va a tu diario con su huella. una subida terminada no es una respuesta, así que los tres se quedan en el teléfono.
+site.custodybrowser.eachfilegoestoyourjournalwith = cada archivo se envía a tu diario con su huella. que termine la carga no significa que el diario haya respondido. por eso los tres archivos siguen en el teléfono.
 
-site.custodybrowser.fiveminutesaretakeninandwait = cinco minutos se reciben y esperan en el teléfono a tu diario. todavía no se ha ido nada a ningún lado.
+site.custodybrowser.fiveminutesaretakeninandwait = el teléfono recibe cinco minutos de material y los guarda en espera de tu diario. todavía no se ha enviado nada.
 
 site.custodybrowser.held = guardado
 
-site.custodybrowser.keptgoesagainlater = conservado, va de nuevo más tarde
+site.custodybrowser.keptgoesagainlater = conservado, se reenviará más tarde
 
 site.custodybrowser.noanswerkept = sin respuesta, conservado
 
@@ -1010,15 +1010,15 @@ site.custodybrowser.removedfromthephone = quitado del teléfono
 
 site.custodybrowser.screen1405to1410 = pantalla, 14:05 a 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = el teléfono revisa sus propias copias de nuevo, y luego quita los dos que tu diario guarda. el archivo de pantalla se queda y va de nuevo más tarde.
+site.custodybrowser.thephonechecksitsowncopiesagain = el teléfono vuelve a revisar sus copias y quita los dos archivos que ya guarda tu diario. el archivo de pantalla se queda en el teléfono y se reenviará más tarde.
 
 site.custodybrowser.whereyouwere1405to14 = dónde estabas, 14:05 a 14:10
 
-site.custodybrowser.withnoanswernothingisremovedeverything = sin respuesta, no se quita nada. todo espera en el teléfono y va cuando se puede conectar con tu diario.
+site.custodybrowser.withnoanswernothingisremovedeverything = si no hay respuesta, no se quita nada. todo queda en el teléfono hasta que pueda conectarse con tu diario y enviarlo.
 
 site.custodybrowser.written = escrito
 
-site.custodybrowser.yourjournalreportsoneveryfileit = tu diario informa de cada archivo. ya tenía la ubicación, y el archivo de pantalla llegó pero no se escribió{ $slot-1 }.
+site.custodybrowser.yourjournalreportsoneveryfileit = tu diario informa sobre cada archivo. ya tenía la ubicación. para el archivo de pantalla respondió 'recibido, no escrito{ $slot-1 }.
 
 site.daygroundplayground.afternoon = tarde
 
@@ -1028,21 +1028,21 @@ site.daygroundplayground.rightnowbyyourclockclocktextm = en este momento, según
 
 site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = en este momento, según tu reloj: { $slot-1 }, { $slot-2 }. el logo va al { $slot-3 }% del trayecto.
 
-site.daygroundspec.abandthatwouldsitonthe = **una banda que quedaría sobre el fondo desnudo** toma un panel opaco en su propio color.
+site.daygroundspec.abandthatwouldsitonthe = **una banda que iría directamente sobre el fondo** lleva un panel opaco de su propio color.
 
-site.daygroundspec.abrowserorwebviewthelong = | **un navegador o una vista web** | la larga exposición, siempre: una página no tiene una señal de energía en la que pueda confiar | cambia una vez por minuto; un estado de energía desconocido no lo congela |
+site.daygroundspec.abrowserorwebviewthelong = | **un navegador o una vista web** | siempre usa la exposición larga: la página no puede conocer con certeza el estado de energía | cambia una vez por minuto; si el estado de energía se desconoce, la animación sigue |
 
 site.daygroundspec.abrowserunderprefersreducedmotionthe = | **un navegador con { $slot-1 }** | la larga exposición | una forma fija para la noche |
 
-site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = un documento de navegador oculto no ejecuta ningún temporizador, fotograma de animación ni trabajo de lienzo, y muestra el minuto actual al volver.
+site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = si el documento del navegador queda oculto, se detienen los temporizadores, los fotogramas de animación y el dibujo en el lienzo. cuando vuelve a estar visible, muestra el minuto actual.
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** la app del teléfono no dibuja el dayground hoy. la app de reloj de { $slot-2 } sí, sobre negro: mientras la pantalla es interactiva dibuja el logo a 0.20, ambos resplandores, las estrellas, las diez puntas y la aurora, con la lluvia como larga exposición. en modo ambiente muestra la hora y un logo gris pequeño en su lugar. una compilación en Compose es un { $slot-3 } con { $slot-4 } que dibuja el { $slot-5 } del logo, un { $slot-6 }, y un { $slot-7 } que pulsa cada minuto. apariencia: { $slot-8 }, o la elección propia de la app entre claro, oscuro y sistema, ya resuelta, nunca un salto según el reloj. posición como arriba: ninguna llamada a { $slot-9 } ni a { $slot-10 } para el dayground en ningún estado de permiso; la zona sale de { $slot-11 }.
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** por ahora, la app del teléfono no dibuja el dayground. la app del reloj con { $slot-2 } sí, sobre negro. mientras la pantalla está interactiva, dibuja el logo a 0.20, ambos resplandores, las estrellas, las diez puntas y la aurora. la lluvia de meteoros se muestra como una exposición larga. en modo ambiente, muestra la hora y un logo gris pequeño. en Compose, se usa un { $slot-3 } con { $slot-4 } para dibujar el { $slot-5 } del logo, un { $slot-6 } y un { $slot-7 } que se activa cada minuto. la apariencia se toma de { $slot-8 } o de la opción de la app: claro, oscuro o sistema. nunca cambia de golpe por la hora. para la ubicación rige lo anterior: el dayground no llama a { $slot-9 } ni a { $slot-10 }, con o sin permiso. la zona horaria sale de { $slot-11 }.
 
-site.daygroundspec.aniossheetdoesnotpausethe = **una hoja de ios no pausa el cielo.** una hoja puede estar a media altura, y las pantallas apiladas comparten el cielo, así que el reloj compartido sigue en marcha hasta que una plataforma muestre que una hoja lo cubre por completo. este es un límite conocido, no una garantía de trabajo oculto.
+site.daygroundspec.aniossheetdoesnotpausethe = **una vista modal de ios no pausa el cielo.** la vista puede ocupar solo media pantalla y las pantallas que se abren desde la navegación comparten el mismo cielo. por eso el reloj compartido sigue en marcha hasta que la plataforma indique que la vista lo cubre por completo. se trata de una limitación conocida: no se garantiza que se detenga el trabajo cuando el cielo queda oculto.
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **cualquier plataforma.** carga { $slot-1 } (viewBox { $slot-2 }, radio de punta 13.5 alrededor de { $slot-3 }). escálalo por { $slot-4 }, traslada su centro a P(t), recorta a la superficie, opacidad α. el fondo sale de § 6, los resplandores de § 7, los tiempos de §§ 4 y 5. todo en §§ 3 a 7 es una función pura de { $slot-5 }, que es { $slot-6 } en { $slot-7 }: escríbela una vez como esa función y pruébala contra { $slot-8 }. **lee la apariencia del sistema; nunca la establezcas.** el cielo nocturno es el mismo tipo de función, { $slot-9 } en ese fotograma, más los segundos fraccionarios solo para las estelas (§ 10).
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **una posición que la superficie ya tiene en mano,** por sus propias razones. los tiempos solares propios de una plataforma, donde los tiene y no pide nada, cuentan como este peldaño. el dayground nunca adquiere una posición: ni indicación de permiso, ni llamada a la api de posición de la plataforma en ningún estado de autorización. un permiso ya concedido no cambia nada, porque la llamada sigue siendo una solicitud de ubicación cuando es el dayground quien la hace.
+site.daygroundspec.apositionthesurfacealreadyhasin = **una ubicación que la superficie ya conoce** por otros motivos. si la plataforma ya tiene sus propios horarios solares y no pide nada, también entran en este nivel. el dayground nunca obtiene una ubicación por su cuenta: no pide permiso ni llama a la api de ubicación de la plataforma, sea cual sea el estado de autorización. un permiso ya concedido no cambia nada. si el dayground hace la llamada, sigue siendo una solicitud de ubicación.
 
 site.daygroundspec.appearancedaynightduskthewindowthe = | apariencia | día | noche (anochecer → la ventana, la ventana → amanecer) | oscuridad real | texto sobre él |
 
@@ -1056,7 +1056,7 @@ site.daygroundspec.at0800thetopleftquarter = a las 08:00 se ve el cuarto superio
 
 site.daygroundspec.atnightthelogoisntdrawn = de noche el logo no se dibuja, así que el cielo ocupa su lugar como el único gráfico. una superficie sigue teniendo un día: el cielo sale a medida que el logo se va, y comparten la pantalla solo en el crepúsculo.
 
-site.daygroundspec.atranslucentpanelovertheskyis = **un panel translúcido sobre el cielo es al menos el 95 % de su color claro.** con crema al 90 %, el texto naranja { $slot-1 } en el panel sobre la oscuridad real clara mide 4.42:1; al 95 %, 4.67:1.
+site.daygroundspec.atranslucentpanelovertheskyis = **un panel translúcido sobre el cielo debe tener al menos un 95 % de su color claro.** con crema al 90 %, el texto naranja { $slot-1 } sobre el panel en la oscuridad real del modo claro tiene un contraste de 4.42:1. con crema al 95 %, el contraste es de 4.67:1.
 
 site.daygroundspec.att0andt1no = en { $slot-1 } y { $slot-2 } ninguna parte del logo es visible (la punta toca la esquina exactamente).
 
@@ -1078,7 +1078,7 @@ site.daygroundspec.cliptothesurfacenothingofthe = **recorta** a la superficie. n
 
 site.daygroundspec.colorbeamgoldffcc33everystarboth = | **color** | dorado de rayo { $slot-1 }, cada estrella, ambas apariencias. sin titileo: una estrella nunca cambia de brillo. |
 
-site.daygroundspec.colorondarkmixgoldorange0 = **color en oscuro:** { $slot-1 } en OKLab: dorado mientras el sol va, que calienta hacia el naranja al hundirse, y vuelve a enfriar hacia el dorado antes del amanecer.
+site.daygroundspec.colorondarkmixgoldorange0 = **color en oscuro:** { $slot-1 } en OKLab. es dorado cuando se pone el sol, se vuelve más cálido hacia el naranja a medida que baja y se enfría de nuevo hacia el dorado antes del amanecer.
 
 site.daygroundspec.coloronlightmixfff3cfgold0 = **color en claro:** { $slot-1 }, el dorado crema de la salida del sol, para que la esquina se lea **más brillante** que el papel atenuado, como el cielo se queda claro adonde el sol se puso. el dorado solo teñiría la crema.
 
@@ -1118,15 +1118,15 @@ site.daygroundspec.elementtherule = | elemento | la regla |
 
 site.daygroundspec.endsdawnatthetopleftcorner = | **extremos** | amanecer en la esquina **superior izquierda**, anochecer en la esquina **inferior derecha** | |
 
-site.daygroundspec.everylabelonthelightnightclears = cada etiqueta en la noche clara cumple 4.5:1 sobre { $slot-1 }, contraste aumentado y los tamaños de texto más grandes incluidos; un panel translúcido sobre el cielo es al menos el 95 % de su color claro (§ 9b).
+site.daygroundspec.everylabelonthelightnightclears = cada etiqueta de la noche en modo claro supera un contraste de 4.5:1 sobre { $slot-1 }, incluso con el contraste aumentado y los tamaños de texto más grandes. un panel translúcido sobre el cielo debe tener al menos un 95 % de su color claro (§ 9b).
 
-site.daygroundspec.everynumberandeveryformulainthe = cada número y cada fórmula, en el orden en que los necesitas para armarlo. los números calculados los calculó { $slot-1 }, y los mismos números están en { $slot-2 }.
+site.daygroundspec.everynumberandeveryformulainthe = todas las cifras y fórmulas, en el orden en que las necesitas para armarlo. { $slot-1 } calculó las cifras de los ejemplos. también están en { $slot-2 }.
 
 site.daygroundspec.everythingsolarstaysonthewholeminute = **todo lo solar se queda en el minuto entero:** el logo, los fondos, los resplandores, las estrellas, las puntas, la aurora y la larga exposición. solo las estelas en movimiento de la lluvia leen un tiempo fraccionario aparte, así que una estela ni se retrasa ni se vuelve a reproducir al reanudar, y una lluvia cuya primera estela termina antes del siguiente pulso del minuto igual se dibuja.
 
 site.daygroundspec.flooropacity0 = | **opacidad mínima** | **0** | |
 
-site.daygroundspec.fromdusktodawntheskycomes = del anochecer al amanecer el cielo sale: estrellas doradas que giran como lo haría el sol, diez de ellas donde las puntas de los rayos del logo estaban al mediodía, una lluvia breve en la medianoche solar, y aurora boreal en las horas más oscuras. el logo no se dibuja de noche, así que el cielo es el único gráfico entonces.
+site.daygroundspec.fromdusktodawntheskycomes = del anochecer al amanecer aparece el cielo: estrellas doradas que giran como lo haría el sol, diez de ellas donde estaban las puntas de los rayos del logo al mediodía. hay una breve lluvia de meteoros a la medianoche solar y aurora boreal en las horas más oscuras. de noche no se dibuja el logo, así que el cielo es el único gráfico.
 
 site.daygroundspec.glowgradientradialalphaaat0 = | **degradado del resplandor** | radial: alfa a al 0 %, 0.45 a al 38 %, 0 al 100 % del radio | |
 
@@ -1140,7 +1140,7 @@ site.daygroundspec.halocolorgoldffcc33 = | **color del halo** | dorado { $slot-1
 
 site.daygroundspec.haloradiusrrthesuns = | **radio del halo** | **φ × R** (R = el radio de punta del sol) | un peldaño más en la escala de φ |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **el trabajo oculto se detiene.** un documento de navegador oculto, o un cielo desplazado fuera de vista, no ejecuta ningún temporizador, fotograma de animación ni trabajo de lienzo, incluido el intervalo de un minuto del host. al volver muestrea la hora actual. los pintores nativos siguen la visibilidad de la escena y la del propio pintor (en la mac, la oclusión de la ventana y minimizar, no el foco del teclado; en el teléfono y { $slot-1 }, el estado en segundo plano; el siempre activo inactivo del reloj cuenta como visible, su segundo plano no) y las señales del sistema de reducir movimiento y de bajo consumo.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **se detiene el trabajo cuando el cielo no está visible.** si el documento del navegador queda oculto o el cielo sale de la vista al desplazarte, no se ejecutan temporizadores, fotogramas de animación ni operaciones de dibujo en el lienzo. esto incluye el intervalo de un minuto del host. cuando vuelve a estar visible, toma la hora actual. el código nativo de dibujo respeta la visibilidad de la escena y la de su propia área de dibujo. en la mac cuentan las ventanas cubiertas o minimizadas, no el foco del teclado. en el teléfono y el { $slot-1 } cuenta el estado en segundo plano. en el reloj, la pantalla siempre activa en estado inactivo cuenta como visible y el segundo plano no. el código también respeta las señales del sistema para reducir el movimiento y ahorrar energía.
 
 site.daygroundspec.insidethetruedarkwindownoglow = dentro de la ventana de oscuridad real no se dibuja resplandor y el fondo es el de oscuridad real.
 
@@ -1162,7 +1162,7 @@ site.daygroundspec.levelsradii1751381 = | **niveles** | radios 1.75 · 1.38 · 1
 
 site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **claro** | crema de superficie { $slot-1 } | **{ $slot-2 }**: crema mezclada 0.70 hacia el tono { $slot-3 }, luego 0.30 hacia { $slot-4 } (OKLab) · L 0.72 | **{ $slot-5 }**: tono { $slot-6 } mezclado 0.45 hacia { $slot-7 } · L 0.61 | tinta 7.0:1 de noche, **4.4985:1** en la oscuridad real (§ 9) |
 
-site.daygroundspec.macthesameswiftrendererasthe = **mac.** el mismo renderizador en Swift que el teléfono, detrás de las pantallas de configuración inicial. la visibilidad sigue la oclusión de la ventana y minimizar, no el foco del teclado.
+site.daygroundspec.macthesameswiftrendererasthe = **mac.** detrás de las pantallas de configuración inicial se usa el mismo renderizador en Swift que en el teléfono. para saber si está visible, se toma en cuenta si la ventana está cubierta o minimizada, no el foco del teclado.
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } el logo
 
@@ -1214,7 +1214,7 @@ site.daygroundspec.nothingreactstothedaygroundnoshadows = **nada reacciona** al 
 
 site.daygroundspec.notsurejustasktheresa = ¿no lo tienes claro? solo pregunta. hay un formulario de contacto en [solpbc.org/contact]({ $slot-1 }
 
-site.daygroundspec.oneextendedminuteaxisaboveabout64 = **un eje de minuto extendido.** por encima de unos 64° una puesta de sol de verano cae después de la medianoche local, y una ecuación de la salida del sol que devuelve minutos mod 1440 lo devuelve *por debajo* de la salida del sol. acarréalo: { $slot-1 }. luego lee un minuto del reloj que cae antes del anochecer acarreado en el mismo eje: { $slot-2 }. el espejo, para una salida del sol antes de las 00:30 (amanecer antes de la medianoche): { $slot-3 }. todo lo de abajo (t, night, w, la ventana) se calcula en ese eje.
+site.daygroundspec.oneextendedminuteaxisaboveabout64 = **un solo eje de minutos, extendido.** por encima de unos 64° de latitud, en verano el sol se pone después de la medianoche local. si la ecuación devuelve minutos módulo 1440, la puesta aparece *antes* que la salida del sol. desplázala al día siguiente: { $slot-1 }. pon también en el mismo eje cualquier minuto del reloj anterior al anochecer desplazado: { $slot-2 }. aplica el ajuste inverso si el sol sale antes de las 00:30 (amanecer antes de medianoche): { $slot-3 }. todo lo que sigue (t, night, w y la ventana) se calcula en ese eje.
 
 site.daygroundspec.onelayeronepathonegradientthe = una capa, un trazado, un degradado. el logo es un solo trazado relleno más un círculo con trazo. en plataformas compuestas es una imagen estática, escalada y trasladada.
 
@@ -1236,7 +1236,7 @@ site.daygroundspec.parametervaluewhy = | parámetro | valor | por qué |
 
 site.daygroundspec.peakopacity055onalight = | **opacidad máxima** | **0.55** en un fondo claro · **0.20** en un fondo oscuro | el mismo paso de luminosidad contra uno u otro fondo (§ 9a) |
 
-site.daygroundspec.positionattimet01a = **posición en el tiempo t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } el camino corto con signo de θA a θB (es ±36°); { $slot-4 }. el centro del sol es P(t). su velocidad angular es constante: el logo no suaviza su avance por el trayecto, solo suaviza su brillo.
+site.daygroundspec.positionattimet01a = **posición en el tiempo t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } es el desplazamiento angular más corto de θA a θB, con signo (±36°). { $slot-4 }. el centro del sol está en P(t). su velocidad angular es constante. el logo avanza sin aceleraciones ni desaceleraciones y solo el brillo cambia con una transición suave.
 
 site.daygroundspec.reducemotionhassomethingtoreducethe = **reducir movimiento tiene algo que reducir:** las estelas y los pasos por minuto de la aurora. **el bajo consumo** también puede recalcular cada cinco minutos.
 
@@ -1244,7 +1244,7 @@ site.daygroundspec.samplepositionsonthephonelinepath = posiciones de muestra en 
 
 site.daygroundspec.sizesider2risthe = **tamaño.** { $slot-1 }, { $slot-2 }. R es el radio de las puntas: las puntas de los rayos del logo quedan en un círculo de radio R. { $slot-3 } tiene un viewBox de 27 unidades de ancho para un radio de punta de 13.5, así que escálalo por { $slot-4 } y pon su centro { $slot-5 } donde va el centro del sol.
 
-site.daygroundspec.solarmidnightisthemidpointofdusk = **la medianoche solar** es el punto medio del anochecer y el amanecer siguiente, que también es el punto medio de la puesta del sol y la salida siguiente. **la oscuridad real** es la ventana centrada en ella, de longitud { $slot-1 } con { $slot-2 }, y nunca por debajo de 0 ({ $slot-3 }, { $slot-4 }). el resplandor siempre conserva al menos una hora para salir con suavidad y una hora para entrar con suavidad: una noche de menos de cinco horas tiene una oscuridad real más corta, y una noche blanca de dos horas o menos no tiene ninguna. entonces el resplandor solo toca cero en el punto medio.
+site.daygroundspec.solarmidnightisthemidpointofdusk = **la medianoche solar** es el punto medio entre el anochecer y el amanecer siguiente. también es el punto medio entre la puesta del sol y la siguiente salida. **la oscuridad real** es la ventana centrada ahí, de duración { $slot-1 } con { $slot-2 }, nunca menor que 0 ({ $slot-3 }, { $slot-4 }). el resplandor tiene al menos una hora para apagarse poco a poco y otra para volver. en una noche de menos de cinco horas, la oscuridad real dura menos. en una noche blanca de dos horas o menos, no hay ventana: el resplandor solo llega a cero en el punto medio.
 
 site.daygroundspec.solstonesappsonappledevicesat = | **las apps de { $slot-1 } en dispositivos apple, con movimiento completo** (mac, { $slot-2 }, { $slot-3 }, el reloj con la muñeca arriba) | cada estela animada a **como máximo 60 fps**, en reposo entre estelas: no corre ningún reloj de fotogramas mientras no cae ninguna estela | cambia una vez por minuto |
 
@@ -1276,7 +1276,7 @@ site.daygroundspec.thearcacirculararcsubtending36 = | **el arco** | un arco circ
 
 site.daygroundspec.thearcsubtends36001 = el arco subtiende 36.0° ± 0.1° (calcula { $slot-1 }).
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **la aurora** | solo dentro de la oscuridad real, entrando y saliendo con suavidad a lo largo de 45 min (o la mitad de una ventana más corta). rayos verticales cuyo borde inferior sigue el círculo del arco (± 0.04 side de pliegue), que suben 0.42 × side; verde { $slot-1 } en el borde inferior hasta violeta { $slot-2 } arriba. alfa máxima 0.34 en oscuro y 0.42 × 1.3 en claro, multiplicada por la suavidad; sumada como luz en oscuro y en trama en claro, así que levanta el fondo. dibujada a un cuarto de resolución bajo un desenfoque de unos 3.6 px. **cambia de forma una vez por minuto** (un paso de fase en el pulso) y nunca entre pulsos. con movimiento reducido o bajo consumo sostiene una forma durante la noche. |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **la aurora** | solo durante la oscuridad real. aparece y se apaga con suavidad en 45 min (o en la mitad de una ventana más corta). el borde inferior de los rayos verticales sigue el círculo del arco con una ondulación de ± 0.04 × side. los rayos se elevan 0.42 × side. pasan de verde { $slot-1 } abajo a violeta { $slot-2 } arriba. alfa máxima: 0.34 en oscuro y 0.42 × 1.3 en claro, multiplicada por la transición. la mezcla aditiva en oscuro y el modo trama en claro aclaran el fondo. se dibuja a un cuarto de resolución con un desenfoque de unos 3.6 px. **cambia de forma una vez por minuto**, con un paso de fase, y no entre minutos. si se reduce el movimiento o se activa el ahorro de energía, mantiene la misma forma toda la noche. |
 
 site.daygroundspec.thebows007919cthe = **la flecha.** { $slot-1 } (la sagita), del lado de la cuerda hacia la parte **superior** del marco: toma la normal { $slot-2 } a { $slot-3 } cuya componente y es negativa.
 
@@ -1330,7 +1330,7 @@ site.daygroundspec.thenightskythedaysroad = | **el cielo nocturno** | el camino 
 
 site.daygroundspec.theownersappearancepickstherow = la apariencia de quien lo usa elige la fila; el tiempo elige cuál de sus tres fondos se muestra. el dayground nunca establece la apariencia: ni esquema de color forzado, ni salto de tema, ni cambio por el reloj.
 
-site.daygroundspec.theplaygroundonthispageplaysa = la zona de prueba de esta página reproduce un día en 20 segundos y reproduce la lluvia al hacer clic. eso es para mirar: una superficie real se mueve al minuto.
+site.daygroundspec.theplaygroundonthispageplaysa = en la zona de prueba de esta página puedes ver un día entero en 20 segundos y activar la lluvia de meteoros con un clic. son vistas de prueba. en una superficie real, el movimiento avanza minuto a minuto.
 
 site.daygroundspec.thepositionupdatesatmostoncea = la posición se actualiza como máximo una vez por minuto, sin un temporizador de menos de un minuto.
 
@@ -1364,7 +1364,7 @@ site.daygroundspec.thetwilightglowsradiusisr = el radio del resplandor del crep�
 
 site.daygroundspec.thetwilightweightw01says = **el peso del crepúsculo { $slot-1 }** ∈ [0, 1] dice cuánto resplandor de crepúsculo hay:
 
-site.daygroundspec.thewindowdawnxdawnmdawn = **la ventana → el amanecer:** { $slot-1 }, { $slot-2 }, el espejo.
+site.daygroundspec.thewindowdawnxdawnmdawn = **de la ventana al amanecer:** { $slot-1 }, { $slot-2 }, el cálculo simétrico.
 
 site.daygroundspec.truedark180mincentredonsolar = | **oscuridad real** | **180 min**, centrada en la medianoche solar; el resplandor del crepúsculo es 0 dentro de ella | |
 
@@ -1386,7 +1386,7 @@ site.daygroundspec.whereasurfacedrawsthedarkrow = donde una superficie dibuja la
 
 site.daygroundspec.whyatduskanddawnthecentre = **por qué φ²:** en el anochecer y el amanecer el centro queda exactamente un R pasado la esquina, así que con radio φ²R la esquina cae en { $slot-1 } del radio, en la parada propia del degradado al 38 %, y lleva 0.45 a.
 
-site.daygroundspec.widgetscardssheetsandbarskeeptheir = **los widgets, las tarjetas, las hojas y las barras** conservan su propio relleno, el material de la plataforma o el papel de la superficie.
+site.daygroundspec.widgetscardssheetsandbarskeeptheir = **los widgets, las tarjetas, las vistas modales y las barras** conservan su propio relleno, sea el material de la plataforma o el papel de la superficie.
 
 site.daygroundspec.withnopositioninhandthetimes = sin una posición en mano, los tiempos salen del punto { $slot-1 } de la zona horaria del sistema, no de un valor fijo.
 
@@ -1422,7 +1422,7 @@ site.download.takesinwhatyoushare = recibe lo que compartes, incluidas tus sesio
 
 site.download.x64notyettestedonarm64 = x64{ $slot-1 }todavía no se probó en arm64{ $slot-2 }
 
-site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } preguntará si la app desde la que abriste el archivo puede instalar apps.{ $slot-3 } abre el archivo descargado y obtienes:{ $slot-4 }{ $slot-5 }{ $slot-6 }Se requiere permiso{ $slot-7 }Por tu seguridad, tu teléfono actualmente no tiene permitido instalar apps desconocidas desde esta fuente. Puedes cambiar esto en Configuración.{ $slot-8 }{ $slot-9 }el diálogo nombra lo que sea desde donde abriste el archivo, y por eso este permiso vale la pena entenderlo: se concede a { $slot-10 }una app a la vez{ $slot-11 }. descargado en el teléfono, es tu navegador. copiado desde una computadora, es tu administrador de archivos, y la pantalla lo dice. toca { $slot-12 }configuración{ $slot-13 }, luego activa { $slot-14 }permitir el permiso{ $slot-15 } en la pantalla de { $slot-16 }instalar apps desconocidas{ $slot-17 }, luego vuelve y abre el archivo de nuevo. permitir una app permite esa app y nada más, y puedes desactivarlo después.
+site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } te preguntará si la app con la que abriste el archivo puede instalar apps.{ $slot-3 } al abrir el archivo descargado, verás este aviso:{ $slot-4 }{ $slot-5 }{ $slot-6 }Se requiere permiso{ $slot-7 }Por tu seguridad, tu teléfono actualmente no puede instalar apps desconocidas desde esta fuente. Puedes cambiarlo en Configuración.{ $slot-8 }{ $slot-9 }el aviso indica con qué app abriste el archivo. el permiso se concede a { $slot-10 }una app a la vez{ $slot-11 }. si descargaste el archivo en el teléfono, es tu navegador. si lo copiaste desde una computadora, el aviso mostrará tu administrador de archivos. toca { $slot-12 }configuración{ $slot-13 }, activa { $slot-14 }permitir desde esta fuente{ $slot-15 } en { $slot-16 }instalar apps desconocidas{ $slot-17 }, vuelve y abre de nuevo el archivo. el permiso solo se aplica a esa app y puedes desactivarlo después.
 
 site.downloadandroid.apermissiononlythisappcanholdapp = un permiso que solo esta app puede tener{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
@@ -1464,7 +1464,7 @@ site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = tr
 
 site.downloadandroid.runadbswatchaddressportinstall = ejecuta { $slot-1 }, reemplazando { $slot-2 } por la dirección conectada del reloj y { $slot-3 } por la ruta del archivo descargado.
 
-site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }luego el instalador pregunta una vez más.{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }¿Instalar esta app?{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }una versión nueva trae una pantalla más después de esta, y esa es la sección siguiente. luego se instala, y la app en sí no pide nada hasta que activas algo.
+site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }luego el instalador vuelve a preguntar.{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }¿Deseas instalar esta app?{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }si es una versión nueva, después aparece una pantalla más. esa es la siguiente sección. luego se instala y la app no te pide nada hasta que actives algo.
 
 site.downloadandroid.thesolstoneappforwearosneeds = la app de { $slot-1 } para { $slot-2 } necesita la app de { $slot-3 } en tu teléfono { $slot-4 }. consigue ambas en { $slot-5 } o descarga ambas directamente de nosotros. una copia de Play y una copia directa no pueden conectarse. tu teléfono necesita los servicios de { $slot-5 } para conectarse al reloj. si ya tienes la app del teléfono, busca una actualización antes de configurar tu reloj.
 
@@ -1474,7 +1474,7 @@ site.downloadandroid.watchreleasenotes = notas de la versión del reloj →
 
 site.downloadandroid.wearoswatch = reloj { $slot-1 }
 
-site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }tu navegador te advertirá sobre el archivo.{ $slot-2 } { $slot-3 } dice:{ $slot-4 }{ $slot-5 }{ $slot-6 }El archivo podría ser dañino{ $slot-7 }¿Quieres descargar "{ $slot-8 }"{ $slot-9 } de updates.{ $slot-10 } de todos modos?{ $slot-11 }{ $slot-12 }esto es lo que dice un navegador sobre cualquier archivo de app que no obtuvo de una tienda. revisa que la dirección que nombra sea { $slot-13 }, luego elige descargar de todos modos.
+site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }tu navegador te advertirá sobre el archivo.{ $slot-2 } { $slot-3 } dice:{ $slot-4 }{ $slot-5 }{ $slot-6 }Es posible que el archivo sea dañino{ $slot-7 }¿Quieres descargar "{ $slot-8 }"{ $slot-9 } de updates.{ $slot-10 } de todos modos?{ $slot-11 }{ $slot-12 }el navegador muestra este aviso para cualquier archivo de app que no venga de una tienda. revisa que la dirección sea { $slot-13 } y selecciona "Descargar de todos modos".
 
 site.downloadjournalwindows.downloadforarm64 = descargar para arm64
 
@@ -1490,7 +1490,7 @@ site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }se actualiza
 
 site.features.acalleachlinewithwhosaid = una llamada, cada línea con quién la dijo.
 
-site.features.acallwitheachlineattributed = una llamada con cada línea atribuida
+site.features.acallwitheachlineattributed = una llamada con el nombre de quien habló en cada línea
 
 site.features.aconnectedagentcansuggestacorrection = un agente conectado puede sugerir { $slot-1 }una corrección{ $slot-2 } cuando algo está mal: quién dijo una línea, qué pasó en realidad, o que dos personas son una sola persona. cada una espera en sugerencias con el agente nombrado, y nada cambia hasta que la aceptas.
 
@@ -1522,7 +1522,7 @@ site.features.all = todo
 
 site.features.alocalmodelonyourowncomputer = un modelo local en tu propia computadora. o trae tu propia clave, inicia sesión con { $slot-1 }, o usa tu propio endpoint. o { $slot-2 }procesamiento confidencial{ $slot-3 }, que { $slot-4 } opera. una elección para todo el diario.
 
-site.features.alocalmodelonyourowncomputerx75dfb35e = un modelo local en tu propia computadora, tu propia clave o tu propio endpoint, tu acceso a { $slot-1 }, o { $slot-2 }procesamiento confidencial{ $slot-3 }, que { $slot-4 } opera. una elección cubre todo el diario, y un fallo nunca envía tu material en silencio a otro lugar.
+site.features.alocalmodelonyourowncomputerx75dfb35e = un modelo local en tu propia computadora, tu propia clave o endpoint, tu acceso a { $slot-1 } o { $slot-2 }procesamiento confidencial{ $slot-3 } operado por { $slot-4 }. una sola opción se aplica a todo el diario. si falla, tu material nunca se envía a otro lugar sin avisarte.
 
 site.features.alwaysencryptedintransit = siempre cifrado en tránsito.
 
@@ -1534,7 +1534,7 @@ site.features.ameetingssummaryrewrittenaftera = el resumen de una reunión{ $slo
 
 site.features.ameetingtranscripteachlinewithwho = una transcripción de reunión, cada línea con quién la dijo
 
-site.features.amisheardnamecanstillfindthe = un nombre mal oído todavía puede encontrar a la persona{ $slot-1 }#{ $slot-2 }
+site.features.amisheardnamecanstillfindthe = aunque el nombre se haya oído mal, puedes encontrar a la persona{ $slot-1 }#{ $slot-2 }
 
 site.features.anagentsmemoriesinthejournal = los recuerdos de un agente{ $slot-1 } en el diario, cada uno con un botón de eliminar
 
@@ -1556,7 +1556,7 @@ site.features.apictureinthejournalwithits = una foto en el diario con su leyenda
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura y { $slot-1 }, se muestran tal como llegaron, sin promedios ni comparaciones.
 
-site.features.arecordingstaysonyourwristuntil = una grabación se queda en tu muñeca hasta que { $slot-1 }tu teléfono confirma que la tiene{ $slot-2 }.
+site.features.arecordingstaysonyourwristuntil = una grabación se queda en tu reloj hasta que { $slot-1 }tu teléfono confirma que la tiene{ $slot-2 }.
 
 site.features.asearchforromeo272matchesacross = una búsqueda de Romeo: 272 coincidencias en 50 días.
 
@@ -1598,15 +1598,15 @@ site.features.claudeconnectedonthesamecomputeras = { $slot-1 }, conectado en la 
 
 site.features.claudeconnectedwiththekindsofmaterial = { $slot-1 }, conectado, con los tipos de material que puede ver
 
-site.features.claudesnotesfromthedemoyear = las notas de { $slot-1 } del año de demostración, cada una tuya para eliminar.
+site.features.claudesnotesfromthedemoyear = las notas de { $slot-1 } del año de demostración. puedes eliminar cualquiera.
 
 site.features.confidentialprocessingthatchecksbeforeitsends = procesamiento confidencial que revisa antes de enviar{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgranolawithyourownpersonalapi = conecta { $slot-1 } con tu propia clave de API personal, que viene con { $slot-2 } Business y Enterprise. tus reuniones llegan con sus transcripciones, resúmenes y notas privadas, y las reuniones nuevas y editadas llegan dentro de la hora. tu diario usa la clave solo para leer tus reuniones de { $slot-3 }.
+site.features.connectgranolawithyourownpersonalapi = conecta { $slot-1 } con tu clave personal de API, incluida en { $slot-2 } Business y Enterprise. tus reuniones llegan con sus transcripciones, resúmenes y notas privadas. las reuniones nuevas o editadas llegan en el plazo de una hora. tu diario usa la clave solo para leer tus reuniones de { $slot-3 }.
 
-site.features.deletearecordinganimportora = elimina una grabación, { $slot-1 }una importación{ $slot-2 } o un tramo de tiempo, y va a la papelera. un tramo de tiempo se lleva todo desde entonces. tu diario vuelve a escribir sus actividades y las redacciones de esos días y semanas a partir de lo que queda. en mac y { $slot-3 }, cuando lo borras de la papelera, también puedes quitarlo de { $slot-4 }tus copias de seguridad{ $slot-5 }, para que una restauración no pueda traerlo de vuelta.
+site.features.deletearecordinganimportora = si eliminas una grabación, { $slot-1 }una importación{ $slot-2 } o un período, pasa a la papelera. si eliges un período, pasa a la papelera todo lo de ese período. tu diario vuelve a generar las actividades y los textos de esos días y semanas con lo que queda. en mac y { $slot-3 }, al borrarlo de la papelera también puedes quitarlo de { $slot-4 }tus copias de seguridad{ $slot-5 }, para que una restauración no lo recupere.
 
-site.features.deletingreacheswhatwasmadefromit = eliminar alcanza lo que se hizo a partir de eso{ $slot-1 }#{ $slot-2 }
+site.features.deletingreacheswhatwasmadefromit = al eliminar algo, también se actualiza lo que se generó a partir de eso{ $slot-1 }#{ $slot-2 }
 
 site.features.doesitdothat = ¿hace eso?
 
@@ -1624,7 +1624,7 @@ site.features.eachscreenshotyoutakecomesintoyour = cada captura de pantalla que 
 
 site.features.encryptednotifications = notificaciones cifradas{ $slot-1 }#{ $slot-2 }
 
-site.features.everycalendarstartsoffincludingonesyou = todos los calendarios empiezan desactivados, incluidos los que añades después. eliges cuáles entran, y desde qué tan atrás.
+site.features.everycalendarstartsoffincludingonesyou = todos los calendarios empiezan desactivados, incluso los que agregues después. tú eliges cuáles llegan a tu diario y desde qué fecha.
 
 site.features.exportasanordinaryzip = exportar, como un zip común.
 
@@ -1674,7 +1674,7 @@ site.features.onedayofthedemojournalas = un día del diario de demostración, co
 
 site.features.onlinuxonlyyourowndesktop = en { $slot-1 }, solo tu propio escritorio{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = en mac y { $slot-1 }, las apps que dejas fuera { $slot-2 }nunca aparecen en tus fotogramas de pantalla{ $slot-3 }. las apps conocidas de gestores de contraseñas empiezan dejadas fuera.
+site.features.onmacandwindowsappsyouleave = en mac y { $slot-1 }, las apps que dejas fuera { $slot-2 }nunca aparecen en tus fotogramas de pantalla{ $slot-3 }. los administradores de contraseñas más conocidos quedan fuera de forma predeterminada.
 
 site.features.onthesamecomputeronyourown = en la misma computadora, en tu propia red, en { $slot-1 }, o en una dirección tuya. { $slot-2 }conectar un agente{ $slot-3 }.
 
@@ -1684,9 +1684,9 @@ site.features.onyourownvpnorthroughprivatexd61cceae = en tu propia VPN, o por re
 
 site.features.peoplewiththephotoyouchoose = personas, con la foto que eliges{ $slot-1 }#{ $slot-2 }
 
-site.features.placesarenamedfromdatathatcomes = los lugares se nombran a partir de datos que vienen con tu diario, y el texto dice qué tan seguro está: cerca, en o a.
+site.features.placesarenamedfromdatathatcomes = los lugares reciben sus nombres de datos que vienen con tu diario. las palabras indican el grado de certeza: "cerca de", "dentro de" o "en".
 
-site.features.pointtheappatavaultand = apunta la app a una bóveda y tus notas entran en tu diario. recibe la bóveda y nunca la cambia.
+site.features.pointtheappatavaultand = selecciona una bóveda en la app y tus notas llegarán a tu diario. la app recibe el contenido de la bóveda y nunca la modifica.
 
 site.features.privacybuiltin = privacidad integrada
 
