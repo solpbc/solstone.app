@@ -3406,7 +3406,7 @@ site.pageintegrate.itsownnotes = le proprie note
 
 site.pageintegrate.journaltextinwhatthetoolsreturn = il testo del diario in ciò che gli strumenti restituiscono usa gli escape Markdown ovunque contenga markup di link, di immagine o di { $slot-1 }. il testo { $slot-2 } di un risultato scrive anche i delimitatori di link, di immagine e di { $slot-3 } come escape { $slot-4 }. { $slot-5 } restituisce le note proprie del tuo agente come le ha scritte.
 
-site.pageintegrate.keysworkatthejournalsown = le chiavi funzionano sul computer proprio del diario e tramite { $slot-1 }. i percorsi wifi o VPN e a dominio proprio accettano solo agenti che hanno effettuato l'accesso. { $slot-2 } e { $slot-3 } le gestiscono, e { $slot-4 } / { $slot-5 } gestiscono le concessioni.
+site.pageintegrate.keysworkatthejournalsown = le chiavi funzionano sul computer del diario e tramite { $slot-1 }. via wifi, VPN o dominio proprio, si possono collegare solo gli agenti che hanno effettuato l'accesso. { $slot-2 } e { $slot-3 } gestiscono le chiavi, mentre { $slot-4 } / { $slot-5 } gestiscono le concessioni.
 
 site.pageintegrate.limit = limite
 
@@ -3414,7 +3414,7 @@ site.pageintegrate.limits = limiti
 
 site.pageintegrate.listthefacetsthisconnectionmaysee = elenca le facette che questa connessione può vedere
 
-site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } su qualunque percorso attivi. sul computer proprio del diario: { $slot-2 }
+site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } sul percorso che attivi. sul computer del diario: { $slot-2 }
 
 site.pageintegrate.n16peragentendafter30minutes = 16 per agente · si chiudono dopo 30 minuti di inattività
 
@@ -3438,9 +3438,9 @@ site.pageintegrate.off5yrtherelaypassesencrypted = disattivo. $5/yr. il relay fa
 
 site.pageintegrate.offers = offre
 
-site.pageintegrate.offneedsalinuxserveryourun = disattivo. richiede un server { $slot-1 } che gestisci tu, con un indirizzo IPv4 pubblico, un login amministratore SSH e la porta 443 aperta, più un record A e un record CAA. il diario tiene la connessione al tuo server e il proprio certificato.
+site.pageintegrate.offneedsalinuxserveryourun = disattivo. richiede un server { $slot-1 } che gestisci tu, con un indirizzo IPv4 pubblico, accesso SSH come amministratore e la porta 443 aperta, oltre a un record A e un record CAA. il diario mantiene la connessione al tuo server e conserva il proprio certificato.
 
-site.pageintegrate.offusesacertificatefromyourjournal = disattivo. usa un certificato dell'autorità propria del tuo diario, che la pagina agenti offre da scaricare.
+site.pageintegrate.offusesacertificatefromyourjournal = disattivo. usa un certificato emesso dall'autorità di certificazione del tuo diario. puoi scaricarlo dalla pagina degli agenti.
 
 site.pageintegrate.on = attivo
 
@@ -3456,7 +3456,7 @@ site.pageintegrate.openconnections = connessioni aperte
 
 site.pageintegrate.pairingcode = codice di accoppiamento
 
-site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }scegli dove gira l'agente.{ $slot-2 } nel tuo diario, apri { $slot-3 }agenti{ $slot-4 } e scegli { $slot-5 }connetti un agente{ $slot-6 }. il percorso decide l'indirizzo:
+site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }scegli dove viene eseguito l'agente.{ $slot-2 } nel tuo diario, apri { $slot-3 }agenti{ $slot-4 } e scegli { $slot-5 }connetti un agente{ $slot-6 }. l'indirizzo dipende dal percorso:
 
 site.pageintegrate.policy = criterio
 
@@ -3464,9 +3464,9 @@ site.pageintegrate.protocol = protocollo
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = rileggi le note di questa connessione: l'ultima per ogni chiave, a meno che la connessione chieda anche le versioni precedenti. ometti la query per sfogliarle.
+site.pageintegrate.readbackthisconnectionsownnotes = recupera le note di questa connessione: la più recente per ogni chiave, a meno che la connessione non chieda anche le versioni precedenti. ometti la query per sfogliarle.
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = leggi il documento o il registro di attività dietro un riferimento, o fino a 12 alla volta. i registri lunghi di testo dello schermo restituiscono un riferimento per la parte successiva. una foto importata o uno screenshot può arrivare con una copia più piccola della sua immagine.
+site.pageintegrate.readthedocumentoractivityrecordbehind = leggi il documento o il registro di attività indicato da un riferimento, oppure leggine fino a 12 alla volta. i registri lunghi di testo dello schermo restituiscono un riferimento per la parte successiva. una foto importata o uno screenshot può essere accompagnato da una copia più piccola dell'immagine.
 
 site.pageintegrate.readthesource = leggi il codice
 
@@ -3478,15 +3478,15 @@ site.pageintegrate.registration = registrazione
 
 site.pageintegrate.requestbody = corpo della richiesta
 
-site.pageintegrate.routeskeysandthesolstonejournalmcp = percorsi, chiavi e i comandi { $slot-1 }
+site.pageintegrate.routeskeysandthesolstonejournalmcp = percorsi, chiavi e comandi di { $slot-1 }
 
 site.pageintegrate.scopes = ambiti
 
 site.pageintegrate.search = cerca
 
-site.pageintegrate.searchfindscalendareventsandanythingelse = search trova gli eventi del calendario, e qualsiasi altra cosa nel tuo diario che non appartiene a nessuna facetta, solo per una connessione che legge tutto il tuo diario. quando una connessione vede solo alcune facette, i suoi risultati di ricerca lo dicono in { $slot-1 }.
+site.pageintegrate.searchfindscalendareventsandanythingelse = search trova gli eventi del calendario e tutto il resto del diario che non appartiene a nessuna facetta solo se la connessione legge l'intero diario. se la connessione vede solo alcune facette, i risultati lo indicano in { $slot-1 }.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = cerca in ciò che questa connessione può vedere: frasi pronunciate nelle tue registrazioni, con orario e persona che parla se noti, testo dello schermo, riepiloghi di conversazioni e sessioni di lavoro, attività, esperienze, documenti importati, eventi del calendario e note su persone e progetti. con parole chiave, le corrispondenze migliori arrivano per prime, e ogni registrazione, nota, foto, documento o tratto di testo dello schermo dà solo la sua corrispondenza migliore. ometti la query per elencare quello che contiene un giorno.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = cerca nei contenuti a cui questa connessione ha accesso: frasi pronunciate nelle tue registrazioni, con orario e parlante se noti, testo dello schermo, riepiloghi di conversazioni e sessioni di lavoro, attività, esperienze, documenti importati, eventi del calendario e note su persone e progetti. con le parole chiave, i risultati più pertinenti vengono per primi. per ogni registrazione, nota, foto, documento o tratto di testo dello schermo compare solo il risultato più pertinente. ometti la query per elencare il contenuto di una giornata.
 
 site.pageintegrate.sessions = sessioni
 
@@ -3500,17 +3500,17 @@ site.pageintegrate.theagentruns = l'agente gira
 
 site.pageintegrate.theagentstooldescriptionsandinput = le descrizioni degli strumenti dell'agente e gli schemi di input vengono dal { $slot-1 }registro degli strumenti{ $slot-2 }. il tuo agente vede quelli disponibili quando chiama { $slot-3 }.
 
-site.pageintegrate.thefacetandcategoryargumentsonlylist = gli argomenti { $slot-1 } e { $slot-2 } elencano solo ciò che hai concesso, così non si dice mai all'agente di una facetta che non può leggere
+site.pageintegrate.thefacetandcategoryargumentsonlylist = gli argomenti { $slot-1 } e { $slot-2 } elencano solo ciò a cui hai dato accesso. così l'agente non viene mai a sapere di una facetta che non può leggere
 
 site.pageintegrate.themcpserver = il server MCP
 
 site.pageintegrate.thentalktoitlikeanymcp = poi parlagli come a qualsiasi server MCP:
 
-site.pageintegrate.theserverisopensourceifyou = il server è open source. se ci sviluppi sopra, o se vuoi che il tuo agente lo capisca, inizia qui:
+site.pageintegrate.theserverisopensourceifyou = il server è open source. se vuoi sviluppare qualcosa che lo usa o aiutare il tuo agente a capirlo, inizia qui:
 
 site.pageintegrate.thetoolstheirschemasandhowa = gli strumenti, i loro schemi e come una concessione li filtra
 
-site.pageintegrate.tohaveyouragentreaditgive = per far leggere questo al tuo agente, dagli questo: { $slot-1 }
+site.pageintegrate.tohaveyouragentreaditgive = perché il tuo agente possa leggerlo, passagli questo: { $slot-1 }
 
 site.pageintegrate.tokens = token
 
@@ -3518,7 +3518,7 @@ site.pageintegrate.tool = strumento
 
 site.pageintegrate.tools = strumenti
 
-site.pageintegrate.transcripttimesusetherecordingdevices = gli orari della trascrizione usano l'orologio del dispositivo di registrazione. quando il suo offset UTC segnalato differisce da quello del tuo diario, { $slot-1 } dà l'offset e, quando è disponibile, il nome del fuso. un campo assente significa che gli offset coincidono o che la registrazione non aveva informazioni di fuso utilizzabili. i link alla fonte portano la stessa informazione.
+site.pageintegrate.transcripttimesusetherecordingdevices = gli orari della trascrizione si basano sull'orologio del dispositivo che ha registrato. se l'offset UTC indicato dal dispositivo è diverso da quello del tuo diario, { $slot-1 } riporta l'offset e, se disponibile, il nome del fuso orario. se il campo manca, gli offset coincidono oppure la registrazione non contiene informazioni utilizzabili sul fuso orario. i link alla fonte riportano gli stessi dati.
 
 site.pageintegrate.typemcpchoosejournal = digita { $slot-1 }, scegli journal
 
@@ -3538,23 +3538,23 @@ site.pageintegrate.writes = scrive
 
 site.pageintegrate.wrongcodes = codici errati
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = il tuo agente scopre gli strumenti disponibili tramite { $slot-1 }; dipendono dalla versione del tuo diario e dalla concessione. "richiede" è il tipo che devi concedere prima che uno strumento venga offerto. i giorni sono { $slot-2 } o { $slot-3 }. search e gli strumenti { $slot-4 } accettano un { $slot-5 } di 1–100; recall usa 1–20.
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = il tuo agente trova gli strumenti disponibili tramite { $slot-1 }. dipendono dalla versione del tuo diario e dalla concessione. "richiede" indica il tipo di dati a cui devi dare accesso perché lo strumento sia disponibile. indica i giorni con { $slot-2 } o { $slot-3 }. per { $slot-5 }, search e gli strumenti { $slot-4 } accettano valori da 1 a 100. recall accetta valori da 1 a 20.
 
 site.pageintegrate.yourchoices = le tue scelte
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = il tuo diario esegue un server MCP. questa pagina riguarda come connettere un agente a esso o costruirci sopra qualcosa: che cosa offre, che cosa controlli tu e dove si trova il codice.
+site.pageintegrate.yourjournalrunsanmcpserverthis = il tuo diario esegue un server MCP. qui trovi come collegare un agente al server o sviluppare qualcosa che lo usa: che cosa offre, che cosa controlli tu e dove si trova il codice.
 
 site.pageintegrate.yourwholejournalwithtranscriptsandfacets = tutto il tuo diario, con trascrizioni e facette
 
 site.pagephone.androidsourceongithub = sorgente di { $slot-1 } su { $slot-2 }
 
-site.pagephone.freeongoogleplayneedsandroid8 = gratis su { $slot-1 }. richiede { $slot-2 } 8.0 o successivo. niente { $slot-3 } sul tuo telefono? { $slot-4 }scarica l'app firmata da noi{ $slot-5 }.
+site.pagephone.freeongoogleplayneedsandroid8 = gratis su { $slot-1 }. richiede { $slot-2 } 8.0 o successivo. non hai { $slot-3 } sul telefono? { $slot-4 }scarica l'app firmata dal nostro sito{ $slot-5 }.
 
 site.pagephone.iphonesourceongithub = sorgente di { $slot-1 } su { $slot-2 }
 
-site.pagephone.oniphoneandipadgetthesolstone = su { $slot-1 } e { $slot-2 }, prendi l'app di { $slot-3 } su { $slot-4 }. su { $slot-5 }, prendila su { $slot-6 }.
+site.pagephone.oniphoneandipadgetthesolstone = su { $slot-1 } e { $slot-2 }, scarica l'app di { $slot-3 } da { $slot-4 }. su { $slot-5 }, scaricala da { $slot-6 }.
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } è open source. leggi il codice, eseguilo tu, verifica ogni affermazione. non c'è telemetria, né un fornitore di analitica, né tracciamento comportamentale. da sé, { $slot-2 } si collega solo per recuperare i propri aggiornamenti, modelli e strumenti, il che lascia lo stesso tipo di registri di una visita a qualsiasi sito.
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } è open source. leggi il codice, eseguilo tu e verifica ogni affermazione. non c'è telemetria, né un fornitore di servizi di analisi, né tracciamento del comportamento. di propria iniziativa, { $slot-2 } si connette solo per scaricare aggiornamenti, modelli e strumenti. questo lascia lo stesso tipo di registri di una visita a qualsiasi sito web.
 
 site.pagephone.whattheappneeds = che cosa richiede l'app
 
@@ -3580,13 +3580,13 @@ site.releases.articlethesolstoneappforwearos = l'app di { $slot-1 } per { $slot-
 
 site.releases.articlethesolstoneappforwindows = l'app di { $slot-1 } per { $slot-2 } { $version }
 
-site.releases.getthewatchapp = prendi l'app per l'orologio →
+site.releases.getthewatchapp = scarica l'app per l'orologio →
 
 site.releases.installthesolstoneappforlinux = installa l'app di { $slot-1 } per { $slot-2 }
 
-site.releases.introandroid = queste sono le modifiche proprie dell'app di { $slot-1 }: le sue fonti, l'accoppiamento e come si connette al tuo diario. l'app è su { $slot-3 }. la copia firmata che viene da noi non si aggiorna da sola, quindi { $slot-5 }la sua pagina di scaricamento{ $slot-6 } è sempre dove si trova quella attuale.
+site.releases.introandroid = qui trovi le novità dell'app di { $slot-1 }: le fonti, l'accoppiamento e il modo in cui si connette al tuo diario. l'app è su { $slot-3 }. la copia firmata che offriamo non si aggiorna da sola. trovi sempre la versione più recente sulla { $slot-5 }pagina di download{ $slot-6 }.
 
-site.releases.introwear = le modifiche proprie dell'app per l'orologio. le serve l'app di { $slot-2 } sul tuo telefono { $slot-3 }. prendile entrambe da { $slot-5 } o scaricale entrambe { $slot-6 }direttamente da noi{ $slot-7 }. una copia Play e una copia diretta non possono connettersi. il tuo telefono richiede i servizi di { $slot-5 } per connettersi all'orologio. la copia diretta non si aggiorna da sola.
+site.releases.introwear = le novità dell'app per l'orologio. le serve l'app di { $slot-2 } sul tuo telefono { $slot-3 }. scaricale entrambe da { $slot-5 } o { $slot-6 }direttamente da noi{ $slot-7 }. una copia da Play non può connettersi a una scaricata direttamente. al telefono servono i servizi di { $slot-5 } per connettersi all'orologio. la copia scaricata direttamente non si aggiorna da sola.
 
 site.releases.iphoneappreleases = versioni dell'app di { $slot-1 }
 
@@ -3664,7 +3664,7 @@ site.releases.seewindowsappreleasesongithub = vedi le versioni dell'app di { $sl
 
 site.releases.storemarks = Apple e il logo Apple sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi. { $slot-1 } è un marchio di servizio di Apple Inc. { $slot-2 } e il logo di { $slot-3 } sono marchi di Google LLC.
 
-site.releases.thesearetheiphoneappsown = queste sono le modifiche proprie dell'app di { $slot-1 }: l'accoppiamento, la vista del diario, ciò che è ancora in attesa sul tuo telefono e { $slot-2 }. l'app è su { $slot-3 }, dove è elencata come { $slot-4 }. le versioni nuove arrivano prima a chi prova, tramite { $slot-5 }, così le note più recenti qui possono essere avanti rispetto a ciò che ha { $slot-6 }.
+site.releases.thesearetheiphoneappsown = qui trovi le novità dell'app di { $slot-1 }: l'accoppiamento, la vista del diario, ciò che è ancora in attesa sul tuo telefono e { $slot-2 }. sul { $slot-3 } la trovi con il nome { $slot-4 }. le nuove versioni arrivano prima a chi le prova tramite { $slot-5 }. le note più recenti qui possono quindi riferirsi a una versione più nuova di quella sul { $slot-6 }.
 
 site.releases.thesearethejournalsownchanges = queste sono le modifiche proprie del diario su mac: il tuo diario, la sua finestra e i suoi aggiornamenti.
 
@@ -3674,7 +3674,7 @@ site.releases.thesearethemacappsown = queste sono le modifiche proprie dell'app 
 
 site.releases.thesearethewindowsappsown = queste sono le modifiche proprie dell'app di { $slot-1 }: programma di installazione, area di notifica, impostazioni e aggiornamento automatico. l'app di { $slot-2 } gira sul tuo PC { $slot-3 }.
 
-site.releases.unavailable = le note di versione sono temporaneamente non disponibili. { $link }
+site.releases.unavailable = per ora le note di versione non sono disponibili. { $link }
 
 site.releases.wearosappreleases = versioni dell'app di { $slot-1 }
 
@@ -3720,7 +3720,7 @@ site.skill.solstoneinstallation = installazione di { $slot-1 }
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = la guida comprende piattaforme, prerequisiti, installazione, configurazione iniziale, verifica del servizio, l'installazione dell'app di { $slot-1 } su altri dispositivi e il passaggio a una persona.
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill di coding-agent:** la configurazione iniziale su { $slot-1 } lo aggiunge solo dove { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge la skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **configura:** su { $slot-1 }, segui la pagina di configurazione iniziale che stampa il programma di installazione. su { $slot-2 }, apri journal dal menu Start. su mac, apri l'app del diario. lascia che chi tiene il diario completi la configurazione iniziale.
 
@@ -3736,7 +3736,7 @@ site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **
 
 site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** il diario viene distribuito come un unico albero autocontenuto, senza un proprio interprete né un proprio gestore di pacchetti. l'albero mette { $slot-2 } nel PATH e richiede l'ambiente di esecuzione di sistema { $slot-3 } ({ $slot-4 }) per l'ausiliario di trascrizione locale predefinito.
 
-site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** l'app del diario è l'unico modo supportato per eseguire il diario. non installa un secondo ambiente di esecuzione da riga di comando, un involucro del PATH o un servizio launchd. l'app del diario e l'app di { $slot-1 } sono app separate e ognuna gestisce i propri aggiornamenti.
+site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** l'app del diario è l'unico modo supportato per eseguire il diario. non installa un secondo ambiente di esecuzione da riga di comando, un wrapper per il PATH o un servizio launchd. l'app del diario e l'app di { $slot-1 } sono due app separate e ognuna gestisce i propri aggiornamenti.
 
 site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **passaggio da un'installazione da riga di comando più vecchia su mac:** installa l'app del diario e aprila. l'app del diario adotta il diario esistente solo quando può verificare l'installazione che sta prendendo in carico. se qualcosa non è chiaro, si ferma e dice a chi tiene il diario che cosa richiede attenzione. il diario resta dov'è; vedi { $slot-1 }
 
@@ -3748,7 +3748,7 @@ site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **r
 
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **app di { $slot-1 } (mac):** { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = queste istruzioni sono per un agente di coding e una persona che lavorano insieme. { $slot-1 } è una piattaforma di diario personale. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. il tuo diario è sempre privato, solo tuo. open source, fatto da { $slot-3 }.
+site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = queste istruzioni sono per un agente di programmazione e una persona che lavorano insieme. { $slot-1 } è una piattaforma di diario personale. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. il tuo diario è sempre privato, solo tuo. open source, fatto da { $slot-3 }.
 
 site.worker.aboutgb = circa { $size } GB
 
@@ -3756,7 +3756,7 @@ site.worker.aboutmb = circa { $size } MB
 
 site.worker.androiddigest = lo pubblichiamo accanto al file, a { $slot-1 }{ $url }{ $slot-2 }.
 
-site.worker.androiddigestfallback = lo pubblichiamo accanto al file, a { $slot-1 }{ $url }{ $slot-2 }. quella è la copia con cui controllare.
+site.worker.androiddigestfallback = lo pubblichiamo accanto al file, all'indirizzo { $slot-1 }{ $url }{ $slot-2 }. usa quella copia per il confronto.
 
 site.worker.androidversion = versione { $version } { $slot-1 } per { $slot-2 } 8.0 e successive
 
