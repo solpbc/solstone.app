@@ -1973,3 +1973,357 @@ account.transparency.yoursupportpage = tua pagina di supporto
 account.transparency.yoursupportrequestsareheldbythesupportservicew = il servizio di supporto, gestito separatamente da { $slot-1 }, conserva le tue richieste. puoi vederle sulla
 
 account.withdrawal.back = indietro
+
+account.renewal.foundersolpbc = fondatore, { $slot-1 }
+
+account.renewal.jer = jer
+
+account.renewal.thankyouforyourservicesubscription = grazie per il tuo abbonamento a { $slot-1 }!
+
+account.renewal.thankyoufromjer = un grazie da jer
+
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = grazie per far parte della nostra missione di dare a tutti un posto sicuro per i propri ricordi digitali.
+
+account.renewal.yourjournalisalwaysprivateonlyyours = il tuo diario è sempre privato, solo tuo.
+
+account.transparency.renewalconfirmation = conferma di rinnovo
+
+account.transparency.thankyounote = nota di ringraziamento
+
+account.backuperase.acksolecopy = capisco che gli originali meno recenti conservati solo nel backup selezionato verranno eliminati definitivamente.
+
+account.backuperase.backtobackupcta = torna al backup cifrato
+
+account.backuperase.beaterasedbody = ogni punto di ripristino e gli originali meno recenti conservati solo nel backup selezionato verranno eliminati definitivamente. { $slot-1 } non può controllare il tuo computer per vedere se esiste un'altra copia.
+
+account.backuperase.beaterasedtitle = eliminati definitivamente
+
+account.backuperase.beatsafelapsedmany = gli altri backup cifrati, i diari sui tuoi dispositivi e il tuo accesso restano intatti.
+
+account.backuperase.beatsafelapsedone = il diario sui tuoi dispositivi e il tuo accesso restano intatti.
+
+account.backuperase.beatsafepaidmany = gli altri backup cifrati, i diari sui tuoi dispositivi, il tuo abbonamento e il tuo accesso restano intatti.
+
+account.backuperase.beatsafepaidone = il diario sui tuoi dispositivi resta intatto. eliminare il backup non disdice l'abbonamento al backup cifrato e non chiude il tuo accesso.
+
+account.backuperase.beatsafescoutmany = gli altri backup cifrati, i diari sui tuoi dispositivi, l'accesso come scout e il tuo accesso restano intatti.
+
+account.backuperase.beatsafescoutone = il diario sui tuoi dispositivi resta intatto. eliminare il backup lascia intatti l'accesso come scout e il tuo accesso.
+
+account.backuperase.beatsafetitle = cosa resta intatto
+
+account.backuperase.beattimingbody = i nuovi backup e ripristini per quel diario si interrompono subito. segue la pulizia dello spazio di archiviazione, che viene verificata quando lo spazio del backup è vuoto.
+
+account.backuperase.beattimingtitle = come si conclude la rimozione
+
+account.backuperase.billingstillonpaidnoneleft = il tuo abbonamento al backup cifrato è ancora attivo. se non pensi di fare il backup di un diario, puoi disdirlo scegliendo "disdici i contratti qui" nella pagina del backup cifrato.
+
+account.backuperase.billingstillonpaidothersleft = gli altri backup cifrati e l'abbonamento al backup cifrato restano attivi.
+
+account.backuperase.billingstillonscout = l'accesso come scout e il diario sui tuoi dispositivi restano intatti.
+
+account.backuperase.checkstatuscta = controlla lo stato
+
+account.backuperase.confirmheading = elimina backup cifrato
+
+account.backuperase.emptystate = { $slot-1 } al momento non conserva alcun backup cifrato.
+
+account.backuperase.erasingbody = i nuovi backup e ripristini per quel diario sono stati interrotti. { $slot-1 } sta cancellando i blocchi cifrati e indicherà il backup come eliminato dopo aver verificato che il suo spazio di archiviazione sia vuoto.
+
+account.backuperase.erasingdetailsbody = se quel diario era in linea da poco, l'accesso allo spazio di archiviazione che ha già ricevuto può restare valido fino a 72 ore. { $slot-1 } cancella i blocchi cifrati e i caricamenti incompleti, aspetta che scada l'eventuale periodo di accesso attivo e controlla ancora una volta che lo spazio sia vuoto prima di indicare la pulizia come verificata.
+
+account.backuperase.erasingdetailssummary = perché la verifica può richiedere fino a 72 ore
+
+account.backuperase.erasingheading = eliminazione del backup cifrato in corso
+
+account.backuperase.erasingheadline = eliminazione del backup cifrato avviata per il diario { $instanceId }
+
+account.backuperase.erraccountdeletionactive = la chiusura del tuo accesso è già pianificata e comporta l'eliminazione dei backup cifrati legati a quell'accesso. controlla lo stato della chiusura.
+
+account.backuperase.errackrequired = prima di continuare, conferma di aver capito che gli originali meno recenti conservati solo nel backup selezionato verranno eliminati definitivamente.
+
+account.backuperase.errerasureunavailable = l'eliminazione del backup al momento non è disponibile. non è stato eliminato nulla. riprova più tardi.
+
+account.backuperase.errpasskeycancelled = il controllo della passkey è stato annullato. non è stato eliminato nulla. riprova quando vuoi.
+
+account.backuperase.errpasskeytoonewboth = il tuo accesso non ha più una passkey registrata prima dell'inizio dei backup, il { $startedTime }. non è stato eliminato nulla. usa la chiave di ripristino di quel backup.
+
+account.backuperase.errpasskeytoonewonly = il tuo accesso non ha più una passkey registrata prima dell'inizio dei backup, il { $startedTime }. non è stato eliminato nulla. ricarica la pagina per vedere le altre opzioni.
+
+account.backuperase.errpasskeyunavailableboth = il browser non ha potuto completare il controllo della passkey. non è stato eliminato nulla. prova un altro dispositivo con una passkey precedente o usa la chiave di ripristino.
+
+account.backuperase.errpasskeyunavailableonly = il browser non ha potuto completare il controllo della passkey. non è stato eliminato nulla. prova un altro dispositivo con una passkey precedente.
+
+account.backuperase.errratelimited = troppi tentativi in poco tempo. non è stato eliminato nulla. aspetta un po' e riprova.
+
+account.backuperase.errrecoverykeymalformed = non sembra una chiave di ripristino di 64 caratteri. controllala e riprova. non è stato inviato nulla.
+
+account.backuperase.errrecoverykeymismatch = la chiave di ripristino non corrisponde al diario { $instanceId }. non è stato eliminato nulla. controlla di aver selezionato il diario corretto e inserito la sua chiave di ripristino attuale, poi riprova.
+
+account.backuperase.errstateconflict = lo stato del backup è cambiato mentre confermavi. ricarica la pagina per vedere lo stato attuale.
+
+account.backuperase.errstorageunavailable = { $slot-1 } al momento non ha potuto verificare il backup nello spazio di archiviazione. non è stato eliminato nulla. riprova tra poco.
+
+account.backuperase.ineligibleclosedistinction = chiudere l'intero accesso e i relativi servizi segue tempi propri: termina ogni servizio ed elimina tutti i backup cifrati che { $slot-1 } conserva per il tuo accesso. non puoi usarlo per rimuovere il backup di un solo diario.
+
+account.backuperase.ineligiblecomputerbody = mentre la copertura è attiva, apri la pagina del backup di quel diario per disattivare ed eliminare il backup. prima di eliminare qualcosa, la pagina controlla se ci sono originali meno recenti conservati solo nel backup.
+
+account.backuperase.ineligiblecomputertitle = se hai ancora il computer su cui gira quel diario
+
+account.backuperase.ineligibleheading = l'eliminazione immediata di quel backup non è disponibile qui
+
+account.backuperase.ineligiblelapsealreadylapsed = la copertura del backup cifrato è terminata il { $lapsedDate }. se non ti abboni di nuovo, tutti i backup cifrati che { $slot-1 } conserva per il tuo accesso verranno eliminati automaticamente dopo il { $erasesOn }.
+
+account.backuperase.ineligiblelapsepaidmany = disdicendo l'abbonamento, tutti i backup cifrati che { $slot-1 } conserva per il tuo accesso vengono eliminati 30 giorni dopo la fine della copertura. non puoi così rimuovere un solo backup mantenendo attivi gli altri.
+
+account.backuperase.ineligiblelapsepaidone = se disdici l'abbonamento, { $slot-1 } conserva il backup per 30 giorni dopo la fine della copertura, poi lo elimina automaticamente.
+
+account.backuperase.ineligiblelapsesecondaryscout = il backup cifrato resta attivo finché hai l'approvazione come scout. i 30 giorni prima dell'eliminazione cominciano solo alla fine dell'accesso come scout, anche se disdici un abbonamento a pagamento.
+
+account.backuperase.ineligiblelapsetitle = eliminazione automatica 30 giorni dopo la fine della copertura
+
+account.backuperase.ineligibleoptionsheading = quali altre opzioni hai
+
+account.backuperase.ineligiblereason = per eliminare subito un backup serve una passkey registrata prima dell'inizio dei backup oppure la configurazione della funzione di eliminazione con chiave di ripristino per quel backup. { $slot-1 } non può confermare nessuna delle due condizioni per il diario { $instanceId }.
+
+account.backuperase.ineligiblereasonunknownstart = { $slot-1 } non ha potuto confermare quando sono iniziati i backup del diario { $instanceId } e l'eliminazione con la chiave di ripristino non è configurata per quel backup. l'eliminazione immediata non è disponibile qui.
+
+account.backuperase.ineligiblerestorebody = mentre la copertura è attiva, puoi installare { $slot-1 } su un computer sostitutivo per ripristinare il diario con la tua chiave di ripristino. ripristinare il diario non elimina il backup che { $slot-2 } conserva.
+
+account.backuperase.ineligiblerestoretitle = se hai la chiave di ripristino
+
+account.backuperase.ineligiblewhybody = un accesso con la sola email, o una passkey aggiunta dopo l'inizio dei backup, non dimostra un controllo indipendente dalla casella di posta. { $slot-1 } richiede una prova più forte prima di eliminare subito un backup.
+
+account.backuperase.ineligiblewhysummary = perché la sola conferma via email non basta
+
+account.backuperase.keepbackupcta = conserva il backup
+
+account.backuperase.keycta = elimina il backup con la chiave di ripristino
+
+account.backuperase.keyfieldhint = lettere e numeri in gruppi di 4 caratteri. spazi, maiuscole e minuscole non fanno differenza.
+
+account.backuperase.keyfieldlabel = chiave di ripristino di 64 caratteri
+
+account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
+
+account.backuperase.keyintrobrowser = inserisci la chiave di ripristino attuale di 64 caratteri per quel backup. il browser firma un controllo monouso sul dispositivo e non invia mai la chiave a { $slot-1 }.
+
+account.backuperase.keyonlyemailonly = il tuo accesso non ha una passkey registrata prima dell'inizio dei backup, il { $startedTime }. per l'eliminazione immediata serve la chiave di ripristino.
+
+account.backuperase.keyonlynewerpasskey = nessuna delle tue passkey è stata registrata prima dell'inizio dei backup, il { $startedTime }. per l'eliminazione immediata serve la chiave di ripristino.
+
+account.backuperase.keyonlyunknownstart = { $slot-1 } non ha potuto confermare quando sono iniziati i backup per quel diario, quindi non puoi eliminarli con una passkey. usa la chiave di ripristino.
+
+account.backuperase.keyprogresscount = { $count } caratteri su 64
+
+account.backuperase.keyprogressready = 64 caratteri su 64 · puoi firmare sul dispositivo
+
+account.backuperase.keytitle = chiave di ripristino
+
+account.backuperase.keytrustbody = il browser usa la chiave di ripristino solo per firmare una richiesta monouso, poi cancella il campo. la chiave non viene mai inviata in rete. le pagine web eseguono codice che { $slot-1 } serve da { $slot-2 }. inserisci una chiave di ripristino solo se ti fidi di quel codice per firmare sul tuo dispositivo.
+
+account.backuperase.keytrustsummary = come la chiave di ripristino resta sul dispositivo
+
+account.backuperase.lapsedrowmeta = eliminazione automatica pianificata dopo il { $erasesOn }
+
+account.backuperase.legacynokeybody = l'eliminazione con la chiave di ripristino non è ancora configurata per quel backup. quel diario non ha registrato un controllo della chiave di ripristino presso { $slot-1 }.
+
+account.backuperase.legacynokeysummary = perché qui non vedi l'opzione con la chiave di ripristino
+
+account.backuperase.listheading = backup che { $slot-1 } conserva
+
+account.backuperase.listleadmany = scegli un diario qui sotto per eliminare solo la sua copia cifrata. l'eliminazione di un backup lascia intatti gli altri backup, l'eventuale abbonamento al backup cifrato e i diari sui tuoi dispositivi.
+
+account.backuperase.listleadone = eliminare un backup rimuove solo quella copia cifrata. l'eventuale abbonamento al backup cifrato e il diario sui tuoi dispositivi restano intatti.
+
+account.backuperase.listunavailable = { $slot-1 } al momento non ha potuto caricare i tuoi backup cifrati. ricarica tra poco per riprovare.
+
+account.backuperase.metaaccepted = avviato
+
+account.backuperase.metacleanup = pulizia dello spazio di archiviazione
+
+account.backuperase.metacleanupinprogress = in corso
+
+account.backuperase.metaconfirmedwith = metodo
+
+account.backuperase.metaprooflapse = 30 giorni dalla scadenza
+
+account.backuperase.metaproofpasskey = passkey precedente
+
+account.backuperase.metaproofrecoverykey = chiave di ripristino
+
+account.backuperase.metaverifiedempty = spazio verificato vuoto
+
+account.backuperase.newerpasskeybody = se all'inizio dei backup l'accesso aveva solo l'email, chiunque possa aprire quella casella di posta potrebbe aggiungere una passkey in seguito. richiedere una passkey registrata prima dell'inizio dei backup oppure la chiave di ripristino impedisce a chi ha solo accesso alla tua email di eliminare subito un backup.
+
+account.backuperase.newerpasskeysummary = perché una passkey più recente non può eliminare quel backup
+
+account.backuperase.passkeycta = elimina il backup con la passkey
+
+account.backuperase.passkeydetailmany = possono confermare { $count } passkey registrate prima del { $startedTime }.
+
+account.backuperase.passkeydetailone = registrata il { $passkeyTime }, prima dell'inizio dei backup, il { $startedTime }.
+
+account.backuperase.passkeytitle = passkey precedente
+
+account.backuperase.pillerased = eliminato
+
+account.backuperase.pillerasing = eliminazione in corso
+
+account.backuperase.proofbothheading = conferma con una passkey precedente o con la chiave di ripristino
+
+account.backuperase.proofbothintro = per eliminare subito un backup serve una prova che non provenga solo dall'accesso via email.
+
+account.backuperase.proofkeyonlyheading = conferma con la chiave di ripristino di quel backup
+
+account.backuperase.proofpasskeyonlyheading = conferma con una passkey precedente
+
+account.backuperase.proofpasskeyonlyintro = usa una passkey registrata prima dell'inizio dei backup, il { $startedTime }, per eliminare subito il backup selezionato.
+
+account.backuperase.rowdetailnostart = data di inizio non disponibile
+
+account.backuperase.rowdetailnostartseen = data di inizio non disponibile · ultimo contatto { $lastSeen }
+
+account.backuperase.rowdetailstarted = iniziato il { $startedDate }
+
+account.backuperase.rowdetailstartedseen = iniziato il { $startedDate } · ultimo contatto { $lastSeen }
+
+account.backuperase.rowerasearia = elimina il backup cifrato del diario { $instanceId }
+
+account.backuperase.rowerasecta = elimina…
+
+account.backuperase.roweraseddetail = spazio verificato vuoto il { $verifiedTime }
+
+account.backuperase.rowerasingdetail = avviato il { $acceptedTime } · pulizia dello spazio di archiviazione in corso
+
+account.backuperase.rowviewreceiptcta = ricevuta
+
+account.backuperase.rowviewstatuscta = stato
+
+account.backuperase.stillhavecomputer = mentre la copertura è attiva, se hai ancora il computer su cui gira il diario, apri la pagina del backup per disattivarlo ed eliminarlo da lì. prima di eliminare qualcosa, il tuo diario può controllare se ci sono originali meno recenti conservati solo nel backup.
+
+account.backuperase.timingdisclosurebody = appena confermi, ogni nuovo accesso al backup viene interrotto. se quel diario era in linea da poco, l'accesso allo spazio di archiviazione che ha già ricevuto può restare valido fino a 72 ore. { $slot-1 } cancella quindi i blocchi cifrati e i caricamenti incompleti e, una volta scaduto quel periodo, verifica che lo spazio di archiviazione del backup sia vuoto.
+
+account.backuperase.timingdisclosuresummary = quando lo spazio di archiviazione è vuoto
+
+account.backuperase.transparencynote = l'eliminazione è registrata nella sezione sulla trasparenza dei dati.
+
+account.backuperase.verifiedbody = tutti i blocchi cifrati e i caricamenti incompleti di quel backup sono stati rimossi e lo spazio di archiviazione è stato verificato vuoto.
+
+account.backuperase.verifiedheading = backup cifrato eliminato
+
+account.backuperase.verifiedheadline = il backup cifrato del diario { $instanceId } è stato eliminato dallo spazio di archiviazione di { $slot-1 }
+
+account.backuperase.whathappensheading = cosa succede se continui
+
+account.services.backupretentionlapsed = la copertura del backup cifrato è terminata il { $date }. { $slot-1 } conserva i tuoi backup cifrati fino al { $erasesOn }, poi li elimina automaticamente. abbonati di nuovo entro quella data per conservarli, oppure vedi le opzioni di eliminazione qui sotto.
+
+account.services.backupretentionpaid = disdire l'abbonamento al backup cifrato interrompe la fatturazione. { $slot-1 } conserva i tuoi backup cifrati per 30 giorni dalla fine della copertura. abbonati di nuovo entro quei 30 giorni per conservarli. dopo 30 giorni vengono eliminati tutti i backup cifrati che { $slot-2 } conserva per il tuo accesso. in entrambi i casi, il tuo diario sui tuoi dispositivi resta intatto.
+
+account.services.backupretentionpaidscout = disdire l'abbonamento a pagamento interrompe la fatturazione. l'accesso gratuito come scout mantiene attivi i backup cifrati finché quell'accesso non termina. eliminare un backup non interrompe la fatturazione.
+
+account.services.backupretentionscout = gratuito finché hai l'approvazione come scout. eliminare un backup cifrato lascia attivo il tuo accesso come scout e non tocca il diario sui tuoi dispositivi.
+
+account.services.cancelencryptedbackup = disdici il backup cifrato
+
+account.transparency.accepted = accettato
+
+account.transparency.method = metodo
+
+account.transparency.verifiedempty = spazio verificato vuoto
+
+account.closurebackup.ruleline = la chiusura del tuo accesso elimina un backup cifrato solo se confermi con una passkey che hai aggiunto prima dell'inizio di quel backup. altrimenti { $slot-1 } lo conserva per 30 giorni dopo la conferma, così puoi ancora recuperarlo con la tua email se qualcun altro ha chiuso il tuo accesso.
+
+account.closurebackup.medialine = se hai trasferito contenuti multimediali in un backup, quella è l'unica copia di quei contenuti. ripristinali sui tuoi dispositivi prima di confermare.
+
+account.closurebackup.reviewheading = cosa si chiude e quando
+
+account.closurebackup.reviewlead = i servizi si interrompono quando confermi. il tuo accesso si chiude e gli eventuali abbonamenti terminano 72 ore dopo. fino ad allora puoi scegliere di mantenere l'accesso.
+
+account.closurebackup.listheading = i tuoi backup cifrati
+
+account.closurebackup.rowclosesreview = eliminato alla chiusura del tuo accesso
+
+account.closurebackup.rowkeptreview = conservato per 30 giorni dalla conferma, poi eliminato
+
+account.closurebackup.rowclosesat = eliminato alla chiusura del tuo accesso, il { $deadline }
+
+account.closurebackup.rowkeptuntil = conservato fino al { $until }, poi eliminato
+
+account.closurebackup.keptwhy = il backup viene conservato se confermi solo via email o con una passkey aggiunta dopo il suo avvio. chiunque riesca a entrare nella tua casella di posta potrebbe chiudere il tuo accesso, quindi { $slot-1 } conserva quel backup cifrato per 30 giorni.
+
+account.closurebackup.keptreclaim = dopo la chiusura del tuo accesso puoi recuperarlo confermando un indirizzo email associato a quell'accesso. così non riapri l'accesso né gli abbonamenti.
+
+account.closurebackup.keptsooner = per eliminare prima un backup ancora conservato, puoi usare la sua chiave di ripristino prima di chiudere l'accesso, se l'opzione è configurata per quel backup:
+
+account.closurebackup.keptsoonerlink = elimina un backup cifrato
+
+account.closurebackup.keptafterclose = dopo la chiusura del tuo accesso puoi recuperare un backup ancora conservato confermando un indirizzo email associato a quell'accesso.
+
+account.closurebackup.reclaimlink = recupera un backup cifrato
+
+account.reclaim.landinglink = recupera un backup cifrato da un accesso chiuso
+
+account.reclaim.title = recupera un backup cifrato
+
+account.reclaim.lead = se chiudi un accesso con la sola email o con una passkey aggiunta dopo l'inizio di un backup, { $slot-1 } conserva quel backup cifrato per 30 giorni. per recuperarlo, conferma un indirizzo email associato a quell'accesso.
+
+account.reclaim.costs = recuperare un backup è gratuito e non riapre il vecchio accesso né gli abbonamenti.
+
+account.reclaim.listlead = questi backup cifrati sono conservati per l'email che hai confermato. per salvarne uno serve un computer su cui puoi aprire un terminale.
+
+account.reclaim.rowkept = conservato fino al { $until }
+
+account.reclaim.getaccess = scarica il file di accesso
+
+account.reclaim.getaccessaria = scarica un file di accesso per il backup cifrato del diario { $instanceId }
+
+account.reclaim.empty = non c'è nessun backup cifrato conservato per l'email che hai confermato. un backup viene conservato solo se l'accesso è stato chiuso con la sola email o con una passkey aggiunta dopo l'inizio del backup, e solo per 30 giorni.
+
+account.reclaim.listunavailable = non è stato possibile caricare i backup conservati. ricarica tra poco per riprovare.
+
+account.reclaim.stepsheading = salvalo su un computer
+
+account.reclaim.filedownloaded = il tuo file di accesso è stato scaricato come { $file }. può leggere solo questo backup cifrato e funziona fino al { $expires }. puoi scaricarne uno nuovo qui fino al { $until }.
+
+account.reclaim.downloadagain = scaricalo di nuovo
+
+account.reclaim.step1 = installa rclone e restic sul computer:
+
+account.reclaim.step2 = in un terminale, nella cartella con il file di accesso, salva una copia cifrata completa:
+
+account.reclaim.step3 = poi ripristina la cartella del diario dalla copia. quando restic chiede la password, inserisci la chiave di ripristino del backup in maiuscolo e senza spazi.
+
+account.reclaim.keystays = la copia resta cifrata e si apre solo con la sua chiave di ripristino. digiti la chiave sul tuo computer, quindi non arriva mai a { $slot-1 }.
+
+account.reclaim.copy = copia
+
+account.reclaim.copied = copiato
+
+account.reclaim.errexpired = la conferma via email è scaduta. conferma di nuovo la tua email per continuare.
+
+account.reclaim.errgone = quel backup non è più conservato. potrebbero essere passati i 30 giorni.
+
+account.reclaim.errunavailable = non è stato possibile creare il file di accesso. riprova tra qualche minuto.
+
+account.reclaim.confirmagain = conferma di nuovo la tua email
+
+account.closurebackup.rowerasing = eliminazione già in corso dal { $date }
+
+account.reclaim.filedownloadedlast = il tuo file di accesso è stato scaricato come { $file }. può leggere solo questo backup cifrato e funziona fino al { $expires }, quando terminano i 30 giorni del backup.
+
+account.enable.restoreupdateheading = aggiorna il diario per eseguire il ripristino
+
+account.enable.restoreupdatebody = questa versione del diario non può eseguire il ripristino da un backup cifrato gestito da { $slot-1 }. aggiorna il diario sul computer di destinazione, poi avvia di nuovo il ripristino dal tuo diario.
+
+account.enable.restoreupdatelink = scarica l'ultima versione di solstone
+
+account.reclaim.emptyclosing = se la chiusura di quell'accesso è iniziata meno di 72 ore fa, l'accesso è ancora aperto. i backup compaiono qui solo alla chiusura. torna dopo la chiusura oppure accedi per mantenere l'accesso:
+
+account.reclaim.signinlink = accedi
+
+account.reclaim.keepsummary = continua a usare questo backup cifrato (facoltativo)
+
+account.reclaim.keepbody = dopo il ripristino, accedi qui dal browser del computer di destinazione, con la stessa email, e attiva un abbonamento al backup cifrato per quell'accesso. poi conferma di nuovo l'email su questa pagina e, entro 10 minuti, attiva il backup cifrato dal diario ripristinato. il backup conservato prosegue dal diario ripristinato, con la sua cronologia. il vecchio accesso e la relativa fatturazione restano chiusi.
+
+account.reclaim.step4 = poi, con il diario installato, rendilo il tuo diario. in quella cartella, il diario si trova sotto il percorso che aveva sul vecchio computer, quindi aggiungi quel percorso dopo l'ultima / prima di eseguire il comando. su mac, scegli "apri terminale di amministrazione" dal menu journal dell'app del diario, poi vai nella cartella con il file di accesso ed esegui il comando.
