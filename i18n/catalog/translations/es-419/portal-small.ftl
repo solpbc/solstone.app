@@ -8,25 +8,25 @@ account.billing.billingmanagementdidntopentryagain = no se pudo abrir la gestió
 
 account.billing.billingmanagementdidntopentryagain2 = no se pudo abrir la gestión de facturación. vuelve a intentarlo.
 
-account.billing.billingmanagementisavailableafterencryptedbackup = la gestión de facturación está disponible después de que empiece la copia de seguridad cifrada.
+account.billing.billingmanagementisavailableafterencryptedbackup = podrás gestionar la facturación cuando se active la copia de seguridad cifrada.
 
-account.billing.billingmanagementisavailableafterhostingstarts = la gestión de facturación está disponible después de que empiece el alojamiento.
+account.billing.billingmanagementisavailableafterhostingstarts = podrás gestionar la facturación cuando empiece el alojamiento.
 
-account.billing.billingmanagementisavailableoncepaymenthas = la gestión de facturación está disponible una vez que se haya hecho un pago.
+account.billing.billingmanagementisavailableoncepaymenthas = podrás gestionar la facturación después de que se haga un pago.
 
-account.billing.billingmanagementopensonceyouvepaid = la gestión de facturación se abre una vez que hayas pagado por un servicio.
+account.billing.billingmanagementopensonceyouvepaid = podrás gestionar la facturación después de pagar por un servicio.
 
-account.billing.billingneedsanemailaddressonyour = la facturación necesita un correo electrónico en tu acceso.
+account.billing.billingneedsanemailaddressonyour = para la facturación, necesitas un correo electrónico asociado a tu acceso.
 
 account.billing.chooseyearlyormonthlybilling = elige facturación anual o mensual.
 
-account.billing.complimentarywhileyoureanapprovedscout = sin costo mientras eres scout con aprobación
+account.billing.complimentarywhileyoureanapprovedscout = sin costo mientras tengas la aprobación como scout
 
-account.billing.confidentialprocessingisalreadycomplimentaryforyou = el procesamiento confidencial ya es sin costo para ti como scout con aprobación.
+account.billing.confidentialprocessingisalreadycomplimentaryforyou = el procesamiento confidencial ya está disponible sin costo para ti porque tienes la aprobación como scout.
 
 account.billing.confirmyouunderstandbeforecontinuing = confirma que entiendes antes de continuar.
 
-account.billing.freewhileyoureanapprovedscout = gratis mientras eres scout con aprobación
+account.billing.freewhileyoureanapprovedscout = gratis mientras tengas la aprobación como scout
 
 account.billing.managebilling = gestionar la facturación
 
@@ -42,11 +42,11 @@ account.billing.nopaidserviceisonyoursign = no hay ningún servicio de pago en t
 
 account.billing.paymentreceiveditcantakemomentshow = pago recibido. puede tardar un momento en aparecer aquí.
 
-account.billing.paymentreceiveditcantakemomentshow2 = pago recibido. puede tardar un momento en aparecer aquí. si tu diario está esperando para activar el procesamiento confidencial, lo termina por su cuenta.
+account.billing.paymentreceiveditcantakemomentshow2 = pago recibido. puede tardar un momento en aparecer aquí. si tu diario está esperando para activar el procesamiento confidencial, completará la activación por sí solo.
 
 account.billing.privatenetwork = red privada
 
-account.billing.releasedthatjournalnolongerusesyour = liberado. ese diario ya no usa tu suscripción. activa el procesamiento confidencial desde el diario en el que quieres activarlo.
+account.billing.releasedthatjournalnolongerusesyour = se liberó. ese diario ya no usa tu suscripción. activa el procesamiento confidencial desde el diario donde quieres usarlo.
 
 account.billing.renewsautomatically = se renueva automáticamente
 
@@ -78,7 +78,7 @@ account.billing.thissigninalreadyhassubscription = este acceso ya tiene una susc
 
 account.billing.youdontpayforanything = no pagas por nada
 
-account.billing.yourealreadycoveredfreeasscout = ya tienes cobertura gratis como scout.
+account.billing.yourealreadycoveredfreeasscout = ya tienes el servicio sin costo por ser scout.
 
 account.billing.yourprivatenetwork = tu red privada
 
@@ -114,7 +114,7 @@ account.deletion.closingyoursignin = cerrando tu acceso
 
 account.deletion.closingyoursignin2 = cerrando tu acceso
 
-account.deletion.closingyoursignindoesnttouch = cerrar tu acceso no toca el diario en tus dispositivos.
+account.deletion.closingyoursignindoesnttouch = cerrar tu acceso no afecta el diario que está en tus dispositivos.
 
 account.deletion.codeconfirmed = código confirmado
 
@@ -128,7 +128,7 @@ account.deletion.confirmitsyou = confirmar que eres tú
 
 account.deletion.confirmitsyouwithfreshcode = confirma que eres tú con un código nuevo y con tu llave de acceso si configuraste una.
 
-account.deletion.confirmwithbothyouremailcodeand = confirma con ambos, el código de tu correo y tu llave de acceso, para continuar.
+account.deletion.confirmwithbothyouremailcodeand = para continuar, confirma con el código de tu correo y con tu llave de acceso.
 
 account.deletion.confirmwithyouremailcodecontinue = confirma con el código de tu correo para continuar.
 
@@ -144,7 +144,7 @@ account.deletion.entercodewejustemailedyou = ingresa el código que te acabamos 
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = desde el momento en que confirmas, tienes 72 horas para cambiar de opinión.
 
-account.deletion.ifsolpbcrunsyourencryptedbackup = si { $slot-1 } opera tu copia de seguridad cifrada, cerrar también elimina la copia cifrada en su almacenamiento, en lugar de conservarla durante los 30 días después de que termina una suscripción. si trasladaste contenido multimedia a esa copia, esa es la única copia de ese contenido multimedia, y desaparecerá para siempre, así que restáuralo en tus dispositivos antes de confirmar.
+account.deletion.ifsolpbcrunsyourencryptedbackup = si { $slot-1 } opera tu copia de seguridad cifrada, al cerrar tu acceso también se elimina la copia cifrada que guarda. no se conserva durante los 30 días posteriores al fin de la suscripción. si trasladaste contenido multimedia a esa copia, es la única que queda de ese contenido y se perderá para siempre. restáuralo en tus dispositivos antes de confirmar.
 
 account.deletion.ifyoudidntaskforthis = si no pediste esto, puedes ignorar este correo.
 
@@ -152,7 +152,7 @@ account.deletion.ifyousetuppasskeyconfirmwith = si configuraste una llave de acc
 
 account.deletion.itexpiresin10minutesafteryou = vence en 10 minutos. después de que confirmes, tendrás 72 horas para cambiar de opinión.
 
-account.deletion.journalonyourdevicesisnttouched = el diario en tus dispositivos no se toca, y tampoco se toca una copia de seguridad en tu propio bucket.
+account.deletion.journalonyourdevicesisnttouched = el diario de tus dispositivos y las copias de seguridad en tu propio bucket quedan intactos.
 
 account.deletion.keepmysignin = conservar mi acceso
 
@@ -184,13 +184,13 @@ account.deletion.thatcodeisinvalidorexpired = ese código no es válido o está 
 
 account.deletion.thatcodeisinvalidorexpired2 = ese código no es válido o está vencido.
 
-account.deletion.thatdidntgothroughgoback = eso no se completó. vuelve al portal de servicios para ver en qué está tu acceso.
+account.deletion.thatdidntgothroughgoback = no se completó. vuelve al portal de servicios para ver el estado de tu acceso.
 
 account.deletion.thatrequestdidntgothroughgo = esa solicitud no se completó. vuelve atrás y vuelve a intentarlo.
 
 account.deletion.thereisproblem = hay un problema
 
-account.deletion.thisendseveryserviceonyoursign = esto termina cada servicio en tu acceso y lo cierra. { $slot-1 } luego elimina lo que guarda para tu acceso.
+account.deletion.thisendseveryserviceonyoursign = esto cierra tu acceso y pone fin a todos los servicios asociados. después, { $slot-1 } elimina lo que guarda para tu acceso.
 
 account.deletion.thisistakinglongerthanusualsol = esto está tardando más de lo habitual. { $slot-1 } sigue intentando hasta que cada parte esté terminada.
 
@@ -204,9 +204,9 @@ account.deletion.verifiedemailisrequiredcontinue = se requiere un correo electr�
 
 account.deletion.verifycode = verificar código
 
-account.deletion.wecantshowwherethisstands = no podemos mostrar en qué está esto ahora mismo.
+account.deletion.wecantshowwherethisstands = no podemos mostrar el estado de la solicitud en este momento.
 
-account.deletion.whatsolpbcdeletesandfewthings = lo que { $slot-1 } elimina, y las pocas cosas que duran más que eso
+account.deletion.whatsolpbcdeletesandfewthings = qué elimina { $slot-1 } y qué pocas cosas se conservan después del cierre
 
 account.deletion.youaskedcloseyoursigninat = pediste cerrar tu acceso en { $slot-1 }.
 
@@ -218,17 +218,17 @@ account.deletion.yourrequestcantbeconfirmedright = tu solicitud no se puede conf
 
 account.deletion.yourrequestcantbeconfirmedright2 = tu solicitud no se puede confirmar ahora mismo. por favor, vuelve a intentarlo.
 
-account.deletion.yourrequestwentthroughbutthispage = tu solicitud se completó, pero esta página no terminó. vuelve al portal de servicios para ver en qué está, o para cambiar de opinión.
+account.deletion.yourrequestwentthroughbutthispage = tu solicitud se procesó, pero la página no terminó de cargar. vuelve al portal de servicios para consultar su estado o cambiar de opinión.
 
-account.deletion.yourservicesarestoppingandyoursigninclosesatun = tus servicios se están deteniendo, y tu acceso se cierra el { $deadline }. hasta entonces, puedes cambiar de opinión.
+account.deletion.yourservicesarestoppingandyoursigninclosesatun = tus servicios se están deteniendo. tu acceso se cierra en la fecha y hora indicadas ({ $deadline }). hasta entonces, puedes cambiar de opinión.
 
 account.deletion.yoursignin = tu acceso
 
 account.deletion.yoursignin2 = tu acceso
 
-account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = tu acceso se cierra el { $deadline }. hasta entonces, puedes cambiar de opinión.
+account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = tu acceso se cierra en la fecha y hora indicadas ({ $deadline }). hasta entonces, puedes cambiar de opinión.
 
-account.deletion.yoursigninisclosedandsol = tu acceso está cerrado, y { $slot-1 } eliminó lo que guardaba para él, aparte de los pocos registros que nombra la política de privacidad. tu diario todavía está en tus dispositivos.
+account.deletion.yoursigninisclosedandsol = tu acceso está cerrado. { $slot-1 } eliminó lo que guardaba para tu acceso, salvo los pocos registros que indica la política de privacidad. tu diario sigue en tus dispositivos.
 
 account.deletion.youvealreadyaskedcloseyoursign = ya pediste cerrar tu acceso.
 
@@ -258,7 +258,7 @@ account.email.thisemailisalreadyverifiedforyour = este correo ya está verificad
 
 account.email.verifyemail = verificar correo
 
-account.emails.added = se agregó { $date }
+account.emails.added = se agregó el { $date }
 
 account.emails.codeexpiresinlessthan1minute = el código vence en menos de 1 minuto
 
@@ -284,15 +284,15 @@ account.emails.wesentacodeto = enviamos un código a
 
 account.emails.yoursignin = tu acceso
 
-account.enable.beforeanythingissentyourjournalchecks = antes de que se envíe algo, tu diario revisa el servicio del otro lado y solo envía si esa revisión pasa. si no puede verificar, no se envía nada, incluidas las grabaciones en espera de transcripción, y la app de solstone te dice por qué.
+account.enable.beforeanythingissentyourjournalchecks = antes de enviar nada, tu diario revisa el servicio al otro extremo y solo envía si la revisión se completa correctamente. si no puede verificarlo, no se envía nada, ni siquiera las grabaciones pendientes de transcribir. la app de solstone te dice por qué.
 
 account.enable.confidentialprocessing = procesamiento confidencial
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = el procesamiento confidencial está disponible para los scouts con aprobación. tu acceso no tiene aprobación actualmente, así que no hay nada que activar aquí.
 
-account.enable.confidentialprocessingneedsanactivesubscriptionbef = el procesamiento confidencial necesita una suscripción activa antes de poder activarse. tu consentimiento está guardado. suscríbete, y tu diario termina de activarlo por su cuenta mientras sigue esperando, hasta por una hora.
+account.enable.confidentialprocessingneedsanactivesubscriptionbef = para activar el procesamiento confidencial necesitas una suscripción activa. tu consentimiento quedó guardado. si te suscribes mientras tu diario sigue esperando, completará la activación por su cuenta. el diario espera hasta una hora.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = el procesamiento confidencial envía tu razonamiento fuera de tu dispositivo, nunca tu diario, que permanece en el dispositivo en el que se ejecuta. se ejecuta en un modelo que el propio { $slot-1 } ejecuta, que no guarda nada: no se retiene ningún contenido, ningún humano lo revisa, nada se usa para entrenar. tu diario debe verificar el servicio antes de que se envíe algo. si no puede verificar, no se envía nada. ningún proveedor de IA de terceros está en la ruta.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = el procesamiento confidencial envía tu razonamiento fuera de tu dispositivo. tu diario nunca se envía y permanece en el dispositivo en el que se ejecuta. el procesamiento usa un modelo que el propio { $slot-1 } opera. el modelo no guarda nada: no se conserva contenido, ninguna persona lo revisa y nada se usa para entrenar. tu diario debe verificar el servicio antes de enviar nada. si no puede verificarlo, no se envía nada. no interviene ningún proveedor externo de IA.
 
 account.enable.continuewithscout = continuar con scout
 
@@ -300,11 +300,11 @@ account.enable.encryptedbackup = copia de seguridad cifrada
 
 account.enable.encryptedbackupisoff = la copia de seguridad cifrada está desactivada
 
-account.enable.gobackyourjournalcheckthatit = vuelve a tu diario para revisar que está activado. si tu diario sigue esperando, lo nota en unos segundos.
+account.enable.gobackyourjournalcheckthatit = vuelve a tu diario para revisar si ya está activado. si tu diario sigue esperando, detectará el cambio en unos segundos.
 
 account.enable.ifyougotherefromyourjournal = si llegaste aquí desde tu diario, vuelve a intentarlo desde allí. de lo contrario, puedes cerrar esta pestaña.
 
-account.enable.ifyouhavemorethanoneway = si tienes más de una forma de iniciar sesión, cierra sesión y vuelve a iniciar sesión de la forma en que lo hiciste cuando configuraste la copia de seguridad cifrada.
+account.enable.ifyouhavemorethanoneway = si puedes iniciar sesión de varias formas, cierra sesión y vuelve a entrar como lo hiciste al configurar la copia de seguridad cifrada.
 
 account.enable.ifyourjournalstoppedwaitingturnconfidential = si tu diario dejó de esperar, vuelve a activar el procesamiento confidencial desde tu diario una vez que te hayas suscrito.
 
@@ -312,19 +312,19 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = si tu diario dejó de es
 
 account.enable.iunderstandthatpublicrecordthisaddress = entiendo que el registro público de esta dirección es permanente.
 
-account.enable.iunderstandwhatthissendsandthat = entiendo lo que esto envía, y que mi diario verifica el servicio antes de que envíe.
+account.enable.iunderstandwhatthissendsandthat = entiendo qué se envía y que mi diario verifica el servicio antes de enviarlo.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para mover tu suscripción a este diario, libera el otro en tu página de procesamiento confidencial, luego vuelve a activarlo desde este diario. para usar ambos, usa un acceso distinto y suscríbete allí para este diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para transferir tu suscripción a este diario, libera el otro en la página de procesamiento confidencial. después, vuelve a activar el procesamiento confidencial desde este diario. para usarlo en ambos diarios, entra con otro acceso y suscríbete allí para este diario.
 
 account.enable.nothingisselectedyet = todavía no hay nada seleccionado.
 
 account.enable.onesubscriptioncoversonejournalandyours = una suscripción cubre un diario, y la tuya ya cubre uno distinto, así que aquí no se activó nada.
 
-account.enable.onlyonejournalattimecanback = solo un diario a la vez puede respaldarse en una copia cifrada. restaurar reserva ese lugar para tu diario, y cualquier otro diario que todavía se está respaldando en esa copia se detiene.
+account.enable.onlyonejournalattimecanback = si permites el acceso aquí, podrás consultar los puntos de restauración con tu clave de recuperación sin modificar la copia de seguridad. cualquier otro diario puede seguir guardando datos en esa copia hasta que tu diario termine de restaurarse y se haga cargo de la copia de seguridad.
 
 account.enable.openscout = abrir scout
 
-account.enable.privatenetworkneedsanactivesubscriptionbefore = la red privada necesita una suscripción activa antes de poder activarse. tu consentimiento está guardado. suscríbete, y tu diario termina de activarla por su cuenta mientras sigue esperando, hasta por una hora.
+account.enable.privatenetworkneedsanactivesubscriptionbefore = para activar la red privada necesitas una suscripción activa. tu consentimiento quedó guardado. si te suscribes mientras tu diario sigue esperando, completará la activación por su cuenta. el diario espera hasta una hora.
 
 account.enable.publicrecordispermanent = el registro público es permanente
 
@@ -344,9 +344,9 @@ account.enable.seeyoursubscription = ver tu suscripción
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } eliminó una copia cifrada
 
-account.enable.solpbcisntholdinganencrypted = { $slot-1 } no está guardando una copia cifrada bajo tu acceso
+account.enable.solpbcisntholdinganencrypted = { $slot-1 } no guarda ninguna copia cifrada asociada a tu acceso
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } todavía está guardando una copia cifrada para ti. la restauración necesita la copia de seguridad cifrada activada. { $slot-2 } elimina esa copia a menos que vuelvas a activar la copia de seguridad cifrada. cuando vuelva a estar activada, vuelve a tu diario e inicia la restauración de nuevo. ingresarás tu clave de recuperación una vez más.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } todavía guarda una copia cifrada para ti. para restaurarla, la copia de seguridad cifrada debe estar activada. { $slot-2 } elimina esa copia si no vuelves a activar la copia de seguridad cifrada. cuando la actives, regresa a tu diario y vuelve a iniciar la restauración. tendrás que ingresar otra vez tu clave de recuperación.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } conserva una copia de tu diario, cifrada en tu dispositivo antes de que salga, para que solo tú puedas leerla. { $slot-2 } no guarda ninguna copia de tu clave de recuperación. restaurar requiere dos cosas: tu clave de recuperación y un inicio de sesión en el portal de servicios. si pierdes la clave, nadie puede restaurar tu copia de seguridad, ni siquiera { $slot-3 }.
 
@@ -356,13 +356,13 @@ account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recibió una s
 
 account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } opera un servidor de retransmisión para que tu diario siga siendo accesible cuando está fuera de tu propia red. el servidor de retransmisión solo deja pasar bytes cifrados: { $slot-2 } no puede leer lo que pasa por él. en tu propia red, conectar con tu diario siempre es gratis y no usa el servidor de retransmisión.
 
-account.enable.somethingdidntlookrightwiththat = algo no se veía bien con ese enlace.
+account.enable.somethingdidntlookrightwiththat = hubo un problema con ese enlace.
 
 account.enable.subscriptionisneeded = se necesita una suscripción
 
 account.enable.turnencryptedbackupbackon = volver a activar la copia de seguridad cifrada
 
-account.enable.turningthisoffkeepsaddressturningit = desactivar esto conserva la dirección. volver a activarlo usa la misma.
+account.enable.turningthisoffkeepsaddressturningit = si lo desactivas, la dirección se conserva. si vuelves a activarlo, usas la misma.
 
 account.enable.turnonconfidentialprocessing = activar el procesamiento confidencial
 
@@ -384,7 +384,7 @@ account.enable.yourjournalmustverifybeforeitsends = tu diario debe verificar ant
 
 account.enable.yoursubscriptioncoversanotherjournal = tu suscripción cubre otro diario
 
-account.export.afterrequestclosesonlyitsidentifierdates = después de que se cierra una solicitud, solo quedan su identificador, las fechas, el estado y el marcador de contenido quitado
+account.export.afterrequestclosesonlyitsidentifierdates = cuando se cierra una solicitud, solo quedan su identificador, las fechas, el estado y la indicación de que se quitó el contenido
 
 account.export.closedsupportrequestscouldnotberead = no se pudieron leer por completo las solicitudes de soporte cerradas
 
@@ -400,7 +400,7 @@ account.export.returnedrecorddidnotmatchrequestedrecord = el registro devuelto n
 
 account.export.serviceunavailable = servicio no disponible
 
-account.export.someprivatenetworkorconfidentialprocessingdetails = no se pudieron incluir algunos detalles de la red privada o del procesamiento confidencial; mira la contabilidad de instancias
+account.export.someprivatenetworkorconfidentialprocessingdetails = no se pudieron incluir algunos detalles de la red privada o del procesamiento confidencial. consulta el registro de instancias
 
 account.export.supportrequestchangedwhilethisdownloadwas = una solicitud de soporte cambió mientras se preparaba esta descarga
 
@@ -410,9 +410,9 @@ account.export.thissectioncouldnotbeincluded = no se pudo incluir esta sección
 
 account.export.thissectioncouldnotbeincludedcompletely = no se pudo incluir esta sección por completo
 
-account.export.thissectioncouldnotbereached = no se pudo conectar con esta sección
+account.export.thissectioncouldnotbereached = no se pudo acceder a esta sección
 
-account.export.thissectioncouldnotbereachedin = no se pudo conectar con esta sección a tiempo
+account.export.thissectioncouldnotbereachedin = no se pudo acceder a esta sección a tiempo
 
 account.export.thissectionisnotconnectedrightnow = esta sección no está conectada en este momento
 
@@ -456,7 +456,7 @@ account.mail.yourequestedachangetoyourpasskeysoremailaddres = solicitaste un cam
 
 account.mail.yourequestedacopyofthedataheldwithyoursolstone = solicitaste una copia de los datos guardados con tu acceso de servicios de solstone.
 
-account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }tu acceso se cierra el { $deadline } a menos que confirmes antes.
+account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }tu acceso se cerrará en la fecha y hora indicadas ({ $deadline }), salvo que confirmes antes.
 
 account.mail.yoursolpbcsignincode = tu código de acceso de { $slot-1 }: { $code }
 
@@ -474,9 +474,9 @@ account.ownerexport.thatcodeisinvalidorexpired = ese código no es válido o est
 
 account.ownerexportpath.notfound = no se encontró
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = el contenido de la copia de seguridad cifrada no se puede leer aquí; este archivo incluye las vinculaciones de la copia de seguridad que se guardan con tu acceso
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = el contenido de la copia de seguridad cifrada no se puede leer aquí. este archivo incluye los registros que vinculan la copia de seguridad con tu acceso
 
-account.ownerexportretained.supportrequestssentwithoutanemailaddress = las solicitudes de soporte enviadas sin un correo electrónico no se pueden conectar con este acceso
+account.ownerexportretained.supportrequestssentwithoutanemailaddress = las solicitudes de soporte enviadas sin correo electrónico no se pueden asociar a este acceso
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = el contenido de tu diario se queda en tu diario y no se guarda con este acceso de servicios
 
@@ -484,15 +484,15 @@ account.ownerexportretained.yourreceiptsandpastchargesareheld = tus recibos y lo
 
 account.passkey.addpasskey = agregar una llave de acceso
 
-account.passkey.challengeexpiredorinvalid = desafío vencido o no válido
+account.passkey.challengeexpiredorinvalid = el desafío de verificación venció o no es válido
 
 account.passkey.devicename = nombre del dispositivo
 
 account.passkey.devicenameoptional = nombre del dispositivo (opcional)
 
-account.passkey.howyousigninyoucanhave = cómo inicias sesión. puedes tener más de una, útil como copia de seguridad, o para iniciar sesión desde un segundo dispositivo.
+account.passkey.howyousigninyoucanhave = así inicias sesión. puedes tener más de una llave de acceso para tener una de respaldo o iniciar sesión desde otro dispositivo.
 
-account.passkey.invalidbody = cuerpo no válido
+account.passkey.invalidbody = el cuerpo de la solicitud no es válido
 
 account.passkey.invalidclientdata = datos del cliente no válidos
 
@@ -502,7 +502,7 @@ account.passkey.methodnotallowed = método no permitido
 
 account.passkey.neverused = nunca se usó
 
-account.passkey.nopasskeysenrollednexttimeyousign = no hay llaves de acceso inscritas. la próxima vez que inicies sesión, usarás un código de correo electrónico.
+account.passkey.nopasskeysenrollednexttimeyousign = no hay llaves de acceso registradas. la próxima vez que inicies sesión, usarás un código de correo electrónico.
 
 account.passkey.passkeyalreadyregistered = llave de acceso ya registrada
 
@@ -516,7 +516,7 @@ account.passkey.signinrequired = se requiere iniciar sesión
 
 account.passkey.toomanyattemptstryagainlater = demasiados intentos; vuelve a intentarlo más tarde
 
-account.passkey.verifyitsyoubeforethischange = verifica que eres tú antes de este cambio
+account.passkey.verifyitsyoubeforethischange = verifica que eres tú antes de hacer este cambio
 
 account.passkeyenroll.couldntaddpasskeytryagain2 = no se pudo agregar la llave de acceso. vuelve a intentarlo.
 
@@ -530,7 +530,7 @@ account.passkeys.devicename = nombre del dispositivo
 
 account.passkeys.devicenameoptional = nombre del dispositivo (opcional)
 
-account.passkeys.passkeyrequestfailed = falló la solicitud de llave de acceso
+account.passkeys.passkeyrequestfailed = no se pudo solicitar la llave de acceso
 
 account.passkeys.passkeys = llaves de acceso
 
@@ -546,7 +546,7 @@ account.portal.accountreplaced = cuenta reemplazada
 
 account.portal.active = en activo
 
-account.portal.addressispubliconceitsissued = la dirección es pública una vez que se emite, y sigue siendo pública para siempre, incluso después de que desactives esto, canceles o cierres tu acceso. tiene ocho caracteres aleatorios, sin nada tuyo en ella.
+account.portal.addressispubliconceitsissued = la dirección se hace pública al emitirse y permanece pública para siempre, incluso si desactivas el servicio, cancelas la suscripción o cierras tu acceso. consta de ocho caracteres aleatorios y no contiene nada tuyo.
 
 account.portal.all = todos los
 
@@ -570,11 +570,11 @@ account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = procesamiento confidencial
 
-account.portal.confidentialprocessingnocontentisretainedno = procesamiento confidencial: no se retiene ningún contenido · ningún humano lo revisa · no se usa nada para entrenar. tu diario debe verificar el servicio antes de que se envíe algo.
+account.portal.confidentialprocessingnocontentisretainedno = procesamiento confidencial: no se conserva contenido · ninguna persona lo revisa · nada se usa para entrenar. tu diario debe verificar el servicio antes de enviar nada.
 
 account.portal.confirmitsyou = confirmar que eres tú
 
-account.portal.confirmitsyoufirstifservice = confirma que eres tú primero. si no se puede conectar con una sección del servicio, el archivo marcará esa sección como incompleta.
+account.portal.confirmitsyoufirstifservice = primero confirma que eres tú. si no se puede acceder a una sección del servicio, el archivo la marcará como incompleta.
 
 account.portal.confirmyourdownload = confirmar tu descarga
 
@@ -600,7 +600,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = directamente en una pestaña nueva del navegador y solicita un código nuevo.
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = la descarga de abajo lleva cada uno de ellos, solicitudes de soporte incluidas, y deja fuera tu dirección IP completa, los detalles completos del navegador, y las claves, los códigos y las comprobaciones de corta duración que protegen tu acceso.
+account.portal.downloadbelowcarrieseachthemsupportrequests = el archivo que puedes descargar abajo incluye todos esos tipos de registros, incluidas las solicitudes de soporte. excluye tu dirección IP completa, los detalles completos del navegador y las claves, los códigos y las verificaciones temporales que protegen tu acceso.
 
 account.portal.downloadfile = descargar el archivo
 
@@ -638,7 +638,7 @@ account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = si tienes una ll
 
 account.portal.ifyourjournalstillshows = si tu diario todavía muestra
 
-account.portal.itsonefilewhatsheld = es un archivo de lo que se guarda para tu acceso. te enviaremos un código por correo electrónico para confirmar que eres tú, y también confirmarás con tu llave de acceso, si tienes una.
+account.portal.itsonefilewhatsheld = es un solo archivo con lo que se guarda para tu acceso. te enviaremos un código por correo electrónico para confirmar que eres tú. si tienes una llave de acceso, tendrás que confirmar también con ella.
 
 account.portal.iunderstand = entiendo
 
@@ -650,7 +650,7 @@ account.portal.keepitsigninagainthenconfirm = para conservarlo, inicia sesión d
 
 account.portal.lastactive = · última actividad
 
-account.portal.lastbackupsizeenabled2 = última copia de seguridad { $relativeTime } · tamaño { $size } · activada { $date }
+account.portal.lastbackupsizeenabled2 = última copia de seguridad { $relativeTime } · tamaño { $size } · activada el { $date }
 
 account.portal.lastpaymentdidntgothroughmanage = el último pago no se completó. gestiona la facturación para corregirlo.
 
@@ -666,7 +666,7 @@ account.portal.lastsignin = último inicio de sesión
 
 account.portal.letsencryptaccount = cuenta de Let's Encrypt
 
-account.portal.linkyouusedmayhaveexpiredor = puede que el enlace que usaste haya vencido, o que la seguridad de tu correo electrónico lo haya cambiado en el camino hacia ti. no pasó nada con tus servicios.
+account.portal.linkyouusedmayhaveexpiredor = quizá el enlace ya venció o la protección de tu correo electrónico lo modificó antes de que te llegara. tus servicios no cambiaron.
 
 account.portal.menu = menú
 
@@ -678,11 +678,11 @@ account.portal.minuteago = { $count ->
 
 account.portal.n6digitcode = código de 6 dígitos
 
-account.portal.n72hoursareupsothiscan = las 72 horas ya se cumplieron, así que esto no se puede detener ahora. { $slot-1 } está eliminando lo que guardaba para tu acceso.
+account.portal.n72hoursareupsothiscan = ya pasaron las 72 horas y el cierre no se puede detener. { $slot-1 } está eliminando lo que guardaba para tu acceso.
 
-account.portal.needsanactivesubscriptionbeforeitcanturnonyour = necesita una suscripción activa antes de poder activarse. tu consentimiento está guardado; configura una, luego activa
+account.portal.needsanactivesubscriptionbeforeitcanturnonyour = necesita una suscripción activa para funcionar. tu consentimiento quedó guardado. suscríbete y después activa
 
-account.portal.newest = los más recientes
+account.portal.newest = se muestran
 
 account.portal.no = no
 
@@ -700,11 +700,11 @@ account.portal.onagainfromyourjournal = de nuevo desde tu diario.
 
 account.portal.onagaininyourjournal = de nuevo en tu diario.
 
-account.portal.onceyousigninthispagelists = una vez que inicies sesión, esta página lista cada tipo de registro que { $slot-1 } guarda para tu acceso.
+account.portal.onceyousigninthispagelists = cuando inicies sesión, verás todos los tipos de registros que { $slot-1 } guarda para tu acceso.
 
 account.portal.oneoffnotice = aviso único
 
-account.portal.onesubscriptioncoversonejournalturnit = una suscripción cubre un diario. actívala desde ese diario.
+account.portal.onesubscriptioncoversonejournalturnit = cada suscripción cubre un diario. activa el servicio desde ese diario.
 
 account.portal.openyourservices = abrir tus servicios
 
@@ -714,7 +714,7 @@ account.portal.paidthrough = pagado hasta
 
 account.portal.paidthrough2 = pagado hasta { $date } ·{ $slot-1 }
 
-account.portal.paidthroughappstore = pagado a través de la { $slot-1 }
+account.portal.paidthroughappstore = pagado mediante { $slot-1 }
 
 account.portal.paidthroughgoogleplay = pagado a través de { $slot-1 }
 
@@ -728,7 +728,7 @@ account.portal.passkeyverification2 = verificación de la llave de acceso
 
 account.portal.passkeyverified = llave de acceso verificada
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = llave de acceso verificada. revisa también tu correo electrónico para un código.
+account.portal.passkeyverifiedcheckyouremailforacodetoo = llave de acceso verificada. revisa también si recibiste un código por correo electrónico.
 
 account.portal.pickupwhereyouleftoff = para retomar desde donde lo dejaste:
 
@@ -756,7 +756,7 @@ account.portal.restated20260501and = (refundidos el 2026-05-01) y
 
 account.portal.sayswhoelsecanseethemthereandwhy = dice quién más puede verlos ahí, y por qué.
 
-account.portal.scoutacknowledgementsaved = se guardó el acuse de scout.
+account.portal.scoutacknowledgementsaved = se guardó la confirmación de scout.
 
 account.portal.scoutrequestreceived = se recibió la solicitud de scout.
 
@@ -768,7 +768,7 @@ account.portal.sessions = sesiones
 
 account.portal.setup = configurar
 
-account.portal.shown = mostrados.
+account.portal.shown = registros, empezando por los más recientes.
 
 account.portal.signedin = · inicio de sesión
 
@@ -778,13 +778,13 @@ account.portal.signinkeepit = iniciar sesión para conservarlo
 
 account.portal.sizedforonejournalwithcomputerand = a la medida de un diario con una computadora y un teléfono.
 
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } puede aprobarla porque está ligada a tu acceso. no viene contenido del diario con ella, solo lo que identifica la solicitud, y se registra que la permites.
+account.portal.solpbccanapproveitbecauseit = { $slot-1 } puede aprobarla porque está asociada a tu acceso. solo recibe lo necesario para identificar la solicitud. no recibe contenido de tu diario y queda registrado que diste permiso.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recibió una solicitud para activar { $service } para tu diario. sigue desactivado hasta que lo permitas.
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = el habla a texto se sirve con parakeet-tdt-0.6b-v3, creado por NVIDIA, usado bajo
+account.portal.speechtotextisservedwithparakeettdt06bv3create = la conversión de voz a texto usa parakeet-tdt-0.6b-v3, creado por NVIDIA y utilizado bajo la licencia
 
 account.portal.stripecustomer = cliente de { $slot-1 }
 
@@ -808,7 +808,7 @@ account.portal.thesecouldntbeloadedjustnow = no se pudieron cargar justo ahora. 
 
 account.portal.thischangeneedsfreshcodeentercode = este cambio necesita un código nuevo. ingresa el código enviado a tu correo electrónico verificado.
 
-account.portal.thispagelistseverykindrecordsol = esta página lista cada tipo de registro que { $slot-1 } guarda para tu acceso.
+account.portal.thispagelistseverykindrecordsol = en esta página puedes ver todos los tipos de registros que { $slot-1 } guarda para tu acceso.
 
 account.portal.tocontinueopen = para continuar, abre
 
@@ -818,9 +818,9 @@ account.portal.turningitoffdoesntcancelasubscription = { $slot-1 }desactivarlo n
 
 account.portal.turnsoffatperiodend = se desactiva al final del periodo
 
-account.portal.unfinisheduploadscleared = subidas sin terminar limpiadas
+account.portal.unfinisheduploadscleared = se eliminaron las cargas que quedaron incompletas
 
-account.portal.updateyourjournalonthecomputeritrunsonthenturn = actualiza tu diario en la computadora en la que se ejecuta, luego activa
+account.portal.updateyourjournalonthecomputeritrunsonthenturn = actualiza tu diario en la computadora en la que se ejecuta. después, activa
 
 account.portal.validfor = válido durante
 
@@ -830,13 +830,13 @@ account.portal.verifywithpasskey = verificar con llave de acceso
 
 account.portal.verifywithpasskey2 = verificar con llave de acceso
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos una copia legible de tu diario, y no recopilamos un número de teléfono. guardamos la dirección de red de la que vino cada una de tus sesiones, cifrada, y esta página la muestra acortada. si pagas por un servicio, { $slot-1 } guarda tu tarjeta, el nombre en ella y tu dirección de facturación. para responder una pregunta de facturación, un operador puede ver detalles como la marca de la tarjeta, sus últimos cuatro dígitos, el nombre y la dirección de facturación en el propio panel de { $slot-2 }. el portal de servicios y los servicios alojados nunca le piden a { $slot-3 } los detalles de tu tarjeta ni los guardan; la
+account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos una copia legible de tu diario ni recopilamos un número de teléfono. guardamos cifrada la dirección de red de origen de cada sesión y aquí la mostramos abreviada. si pagas por un servicio, { $slot-1 } guarda tu tarjeta, el nombre que figura en ella y tu dirección de facturación. para responder una consulta de facturación, una persona del equipo puede ver detalles como la marca de la tarjeta, los últimos cuatro dígitos, el nombre y la dirección de facturación en el propio panel de { $slot-2 }. el portal de servicios y los servicios alojados nunca le piden a { $slot-3 } los datos de tu tarjeta ni los guardan. el documento
 
 account.portal.whatleavesyourdevice = lo que sale de tu dispositivo
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } lo que { $slot-2 } guarda está en la
+account.portal.whatsolpbckeepsisinthe = { $slot-1 } lo que { $slot-2 } guarda se indica en el documento
 
-account.portal.whatsolpbckeepsisinthe2 = lo que { $slot-1 } guarda está en la
+account.portal.whatsolpbckeepsisinthe2 = lo que { $slot-1 } guarda se indica en el documento
 
 account.portal.whatwouldyoulikeuseitfor = ¿para qué te gustaría usarlo? (opcional)
 
@@ -854,7 +854,7 @@ account.portal.youallowed2 = permitiste
 
 account.portal.youcanturnitofffromthejournalanytime = puedes desactivar esto desde el diario en cualquier momento.
 
-account.portal.youneverhavepayusyourjournal = nunca tienes que pagarnos. tu diario puede razonar en tu propia computadora con el modelo local, o con tu propio modelo, y { $slot-1 } no está en el camino en ambos casos. una suscripción es solo para el hardware confidencial que { $slot-2 } opera para ti.
+account.portal.youneverhavepayusyourjournal = nunca tienes que pagarnos. tu diario puede razonar en tu propia computadora con el modelo local o con tu propio modelo. { $slot-1 } no interviene en ninguno de los dos casos. la suscripción solo cubre el hardware confidencial que { $slot-2 } opera para ti.
 
 account.portal.yourjournalisalwaysprivateonlyyours = tu diario es siempre privado, solo tuyo.
 
@@ -870,11 +870,11 @@ account.portal.yoursignin = tu acceso
 
 account.push.youhavenewnotification = tienes una notificación nueva.
 
-account.renewal.plusanysalestax = más cualquier impuesto sobre la venta
+account.renewal.plusanysalestax = más el impuesto sobre ventas que corresponda
 
 account.renewal.taxincluded = impuestos incluidos
 
-account.scout.apply = aplicar
+account.scout.apply = enviar solicitud
 
 account.scout.approved = aprobado
 
@@ -892,7 +892,7 @@ account.scout.nocontentisretainednohumanreviewsitnothingisus = no se retiene con
 
 account.scout.pending = pendiente
 
-account.scout.pendingapplied = pendiente, aplicaste { $relativeTime }
+account.scout.pendingapplied = pendiente · solicitud enviada { $relativeTime }
 
 account.scout.scout = scout
 
@@ -906,7 +906,7 @@ account.scout.terms = términos
 
 account.scout.testerprogram = · programa de prueba
 
-account.scout.yourjournaldoesthechecking = tu diario hace la revisión
+account.scout.yourjournaldoesthechecking = tu diario se encarga de la revisión
 
 account.scout.yourjournalmustverifytheservicebeforeanythingi = tu diario debe verificar el servicio antes de que se envíe algo. si no puede verificar, no envía.
 
@@ -918,11 +918,11 @@ account.services.allow = permitir
 
 account.services.anaddressforyourjournal = una dirección para tu diario
 
-account.services.anaddressforyourjournalsoan = una dirección para tu diario, para que un agente que ya usas pueda leer de él.
+account.services.anaddressforyourjournalsoan = una dirección para tu diario, desde la que puede leerlo un agente que ya usas.
 
-account.services.anaddressoninternetforyourjournal = una dirección en internet para tu diario, para que un agente que ya usas pueda leer de él. { $slot-1 } opera el servidor de retransmisión { $slot-2 } en medio, para que tu agente pueda encontrar tu diario sin que ejecutes nada propio. está desactivada hasta que la actives, y puedes desactivarla desde el diario en cualquier momento.
+account.services.anaddressoninternetforyourjournal = una dirección en internet para tu diario, desde la que puede leerlo un agente que ya usas. { $slot-1 } opera el servidor de retransmisión { $slot-2 } para que tu agente encuentre tu diario sin que tengas que operar nada por tu cuenta. la dirección está desactivada hasta que la actives. puedes desactivarla desde el diario cuando quieras.
 
-account.services.anaddressoninternetforyourjournal2 = una dirección en internet para tu diario, para que un agente que ya usas pueda leer de él: Claude, Codex, goose o cualquier otra cosa que hable el Model Context Protocol. la activas, conectas un agente y eliges qué puede ver ese agente.
+account.services.anaddressoninternetforyourjournal2 = una dirección en internet para tu diario, desde la que puede leerlo un agente que ya usas: Claude, Codex, goose u otro compatible con Model Context Protocol. tú activas la dirección, conectas al agente y eliges lo que puede ver.
 
 account.services.anencryptedcopyonlyyoucanread = una copia cifrada que solo tú puedes leer.
 
@@ -942,7 +942,7 @@ account.services.availabletoapprovedscouts = disponible para scouts con aprobaci
 
 account.services.billing = facturación
 
-account.services.blindbyconstruction = ciego por construcción
+account.services.blindbyconstruction = ciego por diseño
 
 account.services.builtin = integrado
 
@@ -956,9 +956,9 @@ account.services.check = la revisión
 
 account.services.complimentaryforapprovedscoutsturniton = sin costo para scouts con aprobación. actívalo desde tu diario después de la aprobación.
 
-account.services.complimentarywhileyoureanapprovedscout2 = sin costo mientras seas scout con aprobación.
+account.services.complimentarywhileyoureanapprovedscout2 = sin costo mientras tengas la aprobación como scout.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = las GPUs confidenciales en { $slot-1 } que { $slot-2 } opera. el límite del hardware mantiene al anfitrión de la nube excluido de lo que se procesa, y el modelo que se ejecuta en él es el propio de { $slot-3 }. no hay un proveedor de IA de terceros en el camino.
+account.services.confidentialgpusinmicrosoftazurethatsol = GPU confidenciales en { $slot-1 } operadas por { $slot-2 }. la protección del hardware impide que el proveedor de la nube acceda a lo que se procesa. el modelo que se ejecuta allí es de { $slot-3 }. no interviene ningún proveedor externo de IA.
 
 account.services.confidentialprocessing = procesamiento confidencial
 
@@ -970,7 +970,7 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = el proces
 
 account.services.confidentialprocessingisavailabletoapprovedsco = el procesamiento confidencial está disponible para scouts con aprobación. este acceso no está aprobado actualmente. visita
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = el procesamiento confidencial está sin costo mientras seas scout con aprobación. actívalo desde tu diario.
+account.services.confidentialprocessingiscomplimentarywhileyoure = el procesamiento confidencial no tiene costo mientras tengas la aprobación como scout. actívalo desde tu diario.
 
 account.services.confidentialprocessingoffyourdeviceonconfidential = procesamiento confidencial, fuera de tu dispositivo en hardware confidencial.
 
@@ -978,17 +978,17 @@ account.services.confidentialprocessingsends = el procesamiento confidencial env
 
 account.services.confidentialprocessingsends2 = el procesamiento confidencial envía
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = el procesamiento confidencial envía tu razonamiento fuera de tu dispositivo, nunca tu diario, que se queda en el dispositivo en el que se ejecuta. se ejecuta en hardware confidencial que { $slot-1 } opera, usando un modelo que { $slot-2 } mismo ejecuta, sin un proveedor de IA de terceros en el camino.
+account.services.confidentialprocessingsendsyourthinkingoffyour = el procesamiento confidencial envía tu razonamiento fuera de tu dispositivo. tu diario nunca se envía y permanece en el dispositivo en el que se ejecuta. el procesamiento se realiza en hardware confidencial operado por { $slot-1 } con un modelo que { $slot-2 } ejecuta por su cuenta. no interviene ningún proveedor externo de IA.
 
-account.services.confirmscoutcovenant = confirma el pacto de scout
+account.services.confirmscoutcovenant = confirmar el pacto de scout
 
 account.services.covenants = los pactos
 
-account.services.covered = con cobertura
+account.services.covered = incluido
 
-account.services.covered2 = con cobertura
+account.services.covered2 = incluido
 
-account.services.coveredsince2 = con cobertura desde { $date }
+account.services.coveredsince2 = incluido desde el { $date }
 
 account.services.datatransparency = transparencia de datos
 
