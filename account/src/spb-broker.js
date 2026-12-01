@@ -140,6 +140,7 @@ export async function handleBackupCredentials(req, env, ctx) {
 
     return json({
       ...(req.headers.get('X-Solstone-Backup-Proof') === '1' && !provisional ? { recovery_verifier_protocol: 1 } : {}),
+      ...(prefix !== prefixFor(accountId, instanceId, binding.repository_generation) ? { reconnected_repository: true } : {}),
       access_key_id: accessKeyId,
       secret_access_key: secretAccessKey,
       session_token: sessionToken,

@@ -92,7 +92,7 @@ describe('backup-only sign-in after account closure', () => {
     const response = await worker.fetch(new Request(origin+'/backup/credentials',{method:'POST',
       headers:{Authorization:'Bearer '+handoff.broker_token,'Content-Type':'application/json'},body:JSON.stringify({scope:'backup'})}),env);
     expect(response.status).toBe(200);
-    expect((await response.json()).prefix).toBe(oldPrefix);
+    expect(await response.json()).toMatchObject({prefix:oldPrefix,reconnected_repository:true});
     const next = Date.now();
     await env.DB.prepare(`INSERT INTO account_deletions
       (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash)
