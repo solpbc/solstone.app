@@ -1002,7 +1002,7 @@ account.services.encryptedbeforeitleaves = cifrada antes de salir
 
 account.services.firstturnedon = se activó por primera vez el
 
-account.services.freefromusyourjournalwalksyou = gratis de nuestra parte. tu diario te guía por el proceso y revisa cada paso, así conectas con tu diario en una dirección de un dominio tuyo y { $slot-1 } no está en el camino en absoluto. pagas tu dominio y un servidor pequeño propio, y juntos cuestan más que { $slot-2 }. configúralo en la app de agentes de tu diario.
+account.services.freefromusyourjournalwalksyou = no te cobramos por usarlo. tu diario te guía y revisa cada paso. así puedes conectarte a tu diario en una dirección de tu propio dominio, sin que { $slot-1 } intervenga en la conexión. pagas por tu dominio y por un pequeño servidor propio, que juntos cuestan más que { $slot-2 }. configúralo en la app de agentes de tu diario.
 
 account.services.freewhileyoureanapprovedscout2 = gratis mientras seas scout con aprobación.
 
@@ -1046,13 +1046,13 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }tu pago
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }tu red privada está activada
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , nunca tu diario, que permanece en el dispositivo en el que se ejecuta. se ejecuta en hardware confidencial que { $slot-1 } opera, usando un modelo que { $slot-2 } ejecuta por su cuenta sin ningún proveedor de IA de terceros en la ruta.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , nunca tu diario, que permanece en el dispositivo donde se ejecuta. el procesamiento se realiza en hardware confidencial operado por { $slot-1 }, con un modelo que { $slot-2 } ejecuta por su cuenta y sin que intervengan proveedores de IA de terceros.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nunca tu diario, que permanece en el dispositivo en el que se ejecuta. se ejecuta en hardware confidencial que { $slot-1 } opera, usando un modelo que { $slot-2 } ejecuta por su cuenta sin ningún proveedor de IA de terceros en la ruta. no se retiene ningún contenido · ningún humano lo revisa · no se usa nada para entrenar.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nunca tu diario, que permanece en el dispositivo donde se ejecuta. el procesamiento se realiza en hardware confidencial operado por { $slot-1 }, con un modelo que { $slot-2 } ejecuta por su cuenta y sin que intervengan proveedores de IA de terceros. no se retiene ningún contenido · ninguna persona lo revisa · no se usa nada para entrenar.
 
-account.services.noanalyticsandnotrackingsignin = no hay analítica y no hay rastreo. inicia sesión solo para gestionar lo que has activado. solstone mismo nunca te pide iniciar sesión.
+account.services.noanalyticsandnotrackingsignin = no usamos herramientas de análisis ni de rastreo. inicia sesión solo para gestionar lo que has activado. solstone nunca te pide que inicies sesión.
 
-account.services.noanalyticsnobehavioralprofilingandno = no hay analítica, no hay perfilado de comportamiento y no hay ningún tercero en la ruta salvo el servicio push de tu teléfono y, para iphone, { $slot-1 }, en cuya red se ejecuta nuestro salto. las notificaciones nunca se convierten en una forma de vigilarte.
+account.services.noanalyticsnobehavioralprofilingandno = no usamos herramientas de análisis ni creamos perfiles de comportamiento. los únicos terceros que intervienen son el servicio push de tu teléfono y, para iphone, { $slot-1 }, cuya red usamos para nuestro sistema de reenvío. las notificaciones nunca se usan para vigilarte.
 
 account.services.nocontentisretainednohumanreviews = no se retiene contenido · ninguna persona lo revisa · nada se usa para entrenar
 
@@ -1080,19 +1080,19 @@ account.services.notificationsreachyouwhentheressomething = las notificaciones t
 
 account.services.notnow = ahora no
 
-account.services.nottrackingsurface = no es una superficie de rastreo
+account.services.nottrackingsurface = no se usan para rastrearte
 
 account.services.off = desactivado
 
-account.services.offuntilyouturnitonturn = desactivado hasta que lo actives; desactívalo desde el diario en cualquier momento; nada queda varado (no se conservó nada que pudiera quedar varado).
+account.services.offuntilyouturnitonturn = está desactivado hasta que lo actives. puedes desactivarlo desde el diario en cualquier momento. no queda nada pendiente porque no se conservó nada.
 
 account.services.on = activado
 
 account.services.on2 = activado
 
-account.services.onhardwaresolpbcruns = en hardware que { $slot-1 } ejecuta
+account.services.onhardwaresolpbcruns = en hardware que { $slot-1 } opera
 
-account.services.onsamewifioroveryourown = en la misma wifi, o por tu propia VPN, tus dispositivos conectan con tu diario directamente. { $slot-1 } nunca está en la ruta.
+account.services.onsamewifioroveryourown = en la misma red wifi o a través de tu propia vpn, tus dispositivos se conectan directamente con tu diario. la conexión nunca pasa por { $slot-1 }.
 
 account.services.onyourdevices = en tus dispositivos
 
@@ -1112,7 +1112,7 @@ account.services.or999monthtaxincludedper = o $9.99 al mes · impuestos incluido
 
 account.services.oruseyourowndomain = o usar tu propio dominio
 
-account.services.pointsolstoneatyourownstoragebackblaze = apunta solstone a tu propio almacenamiento: backblaze b2, s3, cualquier bucket. { $slot-1 } nunca está en la ruta.
+account.services.pointsolstoneatyourownstoragebackblaze = configura solstone para usar tu propio almacenamiento: backblaze b2, s3 o cualquier bucket. la conexión nunca pasa por { $slot-1 }.
 
 account.services.privacypolicy = política de privacidad
 
@@ -1164,7 +1164,7 @@ account.services.serviceturnsspeechtextinmemoryon = el servicio convierte el hab
 
 account.services.sessionspasskeysandemailaddresses = sesiones, llaves de acceso y correos electrónicos.
 
-account.services.setuppasskeyfornexttime = configura una llave de acceso para la próxima vez
+account.services.setuppasskeyfornexttime = configurar una llave de acceso para la próxima vez
 
 account.services.signinenable = iniciar sesión para activar
 
@@ -1172,11 +1172,11 @@ account.services.solpbcdeletedthatcopy = , { $slot-1 } eliminó esa copia.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva una copia cifrada de tu diario para ti. se cifra en tu dispositivo antes de salir, así que solo tú puedes leerla.
 
-account.services.solpbcrunsblindrelaysoyour = { $slot-1 } ejecuta un servidor de retransmisión ciego para que tus dispositivos sigan siendo alcanzables cuando están en reposo o fuera de casa.
+account.services.solpbcrunsblindrelaysoyour = { $slot-1 } opera un servidor de retransmisión ciego para que puedas conectarte con tus dispositivos aunque estén en reposo o fuera de casa.
 
-account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } ejecuta un servidor de retransmisión ciego para que tus dispositivos sigan siendo alcanzables cuando estás fuera de casa o durmiendo, con tu red privada extendida a donde estén tus dispositivos. operado por { $slot-2 }.
+account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } opera un servidor de retransmisión ciego para que puedas conectarte con tus dispositivos cuando estés fuera de casa o durmiendo. tu red privada llega hasta donde estén tus dispositivos. operado por { $slot-2 }.
 
-account.services.solpbcrunssolstonemerelayin = { $slot-1 } ejecuta el servidor de retransmisión de { $slot-2 } de por medio, para que tu agente pueda encontrar tu diario sin que ejecutes nada propio. está desactivado hasta que lo actives, y puedes desactivarlo desde el diario en cualquier momento.
+account.services.solpbcrunssolstonemerelayin = { $slot-1 } opera el servidor de retransmisión de { $slot-2 } para que tu agente pueda encontrar tu diario sin que tengas que operar nada por tu cuenta. está desactivado hasta que lo actives. puedes desactivarlo desde el diario en cualquier momento.
 
 account.services.solpbcsownmodel = el propio modelo de { $slot-1 }
 
@@ -1190,9 +1190,9 @@ account.services.telluswhatyoureseeingor = dinos qué estás viendo, o reporta u
 
 account.services.terms2 = términos
 
-account.services.testerprogramapprovedscoutscanenableconfidential = el programa de testers. los scouts con aprobación pueden activar el procesamiento confidencial.
+account.services.testerprogramapprovedscoutscanenableconfidential = el programa de pruebas. quienes tienen la aprobación de scout pueden activar el procesamiento confidencial.
 
-account.services.testerprogramconfidentialprocessingiscomplimentary = el programa de testers. el procesamiento confidencial es sin costo para los scouts con aprobación.
+account.services.testerprogramconfidentialprocessingiscomplimentary = el programa de pruebas. el procesamiento confidencial es gratuito para quienes tienen la aprobación de scout.
 
 account.services.textandimagesthatgomodelfor = el texto y las imágenes que van a un modelo para procesamiento. cuando el interruptor de audio está activado (su estado predeterminado), tus grabaciones de audio para transcripción también van.
 
@@ -1204,7 +1204,7 @@ account.services.therelaypassesalongencryptedbytesitcantreadsol = el servidor de
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } no hay clave que revelar, por diseño, no por promesa.
 
-account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas son las partes opcionales que { $slot-1 } ejecuta para ti. activa una cuando te ayude y desactívala cuando quieras. nada de aquí es necesario para usar solstone.
+account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas son las partes opcionales que { $slot-1 } opera para ti. activa la que te sirva y desactívala cuando quieras. ninguna es necesaria para usar solstone.
 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = estos servicios son opcionales. actívalos cuando te ayuden y desactívalos cuando quieras. nada de aquí es necesario.
 
@@ -1244,7 +1244,7 @@ account.services.wecouldntdecryptyouremailaddress = no se pudo descifrar tu corr
 
 account.services.whatanagentgets = lo que obtiene un agente
 
-account.services.whatdoesnt = lo que no
+account.services.whatdoesnt = lo que no sale
 
 account.services.whatleavesyourdevice = lo que sale de tu dispositivo
 
@@ -1270,15 +1270,15 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = eliges qué pu
 
 account.services.yougetshortheadsuponyour = recibes un aviso breve en tu teléfono o tu computadora portátil, nunca el contenido mismo.
 
-account.services.youneverhavepayusbringyour = nunca tienes que pagarnos. trae tu propio bucket (backblaze b2, s3, cualquier bucket) gratis, configurado desde tu diario. esto solo cubre el almacenamiento que { $slot-1 } ejecuta para ti.
+account.services.youneverhavepayusbringyour = nunca tienes que pagarnos. puedes usar tu propio bucket (backblaze b2, s3 o cualquier otro) sin pagarnos y configurarlo desde tu diario. esto solo cubre el almacenamiento que { $slot-1 } opera para ti.
 
-account.services.youneverhavepayusonyour = nunca tienes que pagarnos. en tu propia red (la misma wifi, o tu propia VPN), conectar con tu diario siempre es gratis. esto solo cubre el servidor de retransmisión que { $slot-1 } ejecuta para ti.
+account.services.youneverhavepayusonyour = nunca tienes que pagarnos. conectarte a tu diario por tu propia red (la misma red wifi o tu propia vpn) siempre es gratis. esto solo cubre el servidor de retransmisión que { $slot-1 } opera para ti.
 
-account.services.youneverhavepayusyourjournal = nunca tienes que pagarnos. tu diario no necesita { $slot-1 } para ser alcanzable.
+account.services.youneverhavepayusyourjournal = nunca tienes que pagarnos. puedes conectarte con tu diario sin { $slot-1 }.
 
 account.services.youneverhavetopayus = nunca tienes que pagarnos.
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = nunca tienes que pagarnos. en tu propia red (la misma wifi, o tu propia VPN), conectar con tu diario siempre es gratis. esto solo cubre el servidor de retransmisión que { $slot-1 } ejecuta para ti.
+account.services.youneverhavetopayusonyourownnetworksamewifiory = nunca tienes que pagarnos. conectarte a tu diario por tu propia red (la misma red wifi o tu propia vpn) siempre es gratis. esto solo cubre el servidor de retransmisión que { $slot-1 } opera para ti.
 
 account.services.yourchoice = tu elección
 
@@ -1308,11 +1308,11 @@ account.services.yourlastpaymentdidntgothrough3 = tu último pago no se complet�
 
 account.services.yourlastpaymentdidntgothrough4 = tu último pago no se completó. gestiona la facturación para mantener tu red privada alcanzable mientras estás fuera. tu propia red sigue siendo gratis en cualquier caso.
 
-account.services.yourlastpaymentneedsattention = tu último pago necesita atención
+account.services.yourlastpaymentneedsattention = revisa tu último pago
 
 account.services.yourownbucketalwaysfree = tu propio bucket, siempre gratis
 
-account.services.yourownmachineholdsprivatekeyand = tu propia máquina guarda la clave privada y termina el cifrado, así que el servidor de retransmisión no puede leer ni un byte de lo que pasa por él. { $slot-1 } sí ve las direcciones de red desde las que tu diario y el agente llegaron a él, que se encontraron, cuándo y cuánto pasó.
+account.services.yourownmachineholdsprivatekeyand = tu propia máquina guarda la clave privada y es donde se termina la conexión cifrada, así que el servidor de retransmisión no puede leer ni un byte de lo que pasa por él. { $slot-1 } sí ve las direcciones de red desde las que se conectaron tu diario y el agente, si se conectaron entre sí, cuándo lo hicieron y cuántos datos pasaron.
 
 account.services.yourownnetworkalwaysfree = tu propia red, siempre gratis
 
@@ -1370,15 +1370,15 @@ account.signin.enteryouremailand6digitcode = ingresa tu correo electrónico y el
 
 account.signin.foronetimecodewhenyoudon = para un código de un solo uso cuando no tienes una llave de acceso a la mano.
 
-account.signin.howyougetintothispagemanage = cómo entras a esta página para gestionar tus servicios. solstone mismo nunca te pide que inicies sesión. este es el único lugar donde vive el inicio de sesión.
+account.signin.howyougetintothispagemanage = así entras a esta página para gestionar tus servicios. solstone nunca te pide que inicies sesión. solo aquí inicias sesión.
 
-account.signin.howyousigninaddmorethan = cómo inicias sesión. agrega más de uno para una copia de seguridad o un segundo dispositivo.
+account.signin.howyousigninaddmorethan = así inicias sesión. agrega más de una llave de acceso para tener una de respaldo o usarla en otro dispositivo.
 
 account.signin.itexpires10minutesafterwesentit = { $slot-1 } vence 10 minutos después de que lo enviamos.
 
 account.signin.makeprimary = hacer principal
 
-account.signin.noanalyticsandnotrackingthisis = sin analítica y sin rastreo. esta es la única superficie de solstone que llega a saber que eres tú, y solo después de que inicias sesión.
+account.signin.noanalyticsandnotrackingthisis = sin herramientas de análisis ni rastreo. esta es la única parte de solstone que sabe que eres tú, y solo después de que inicias sesión.
 
 account.signin.noemailaddressesforyoursignin = no hay correos electrónicos para tu acceso.
 
@@ -1398,7 +1398,7 @@ account.signin.signedout = sesión cerrada
 
 account.signin.signedout2 = sesión cerrada.
 
-account.signin.signinmanageoptionalservicesyouve = inicia sesión para gestionar los servicios opcionales que activaste. la app de solstone se ejecuta en tus dispositivos, y tu diario vive en uno de ellos. no inicias sesión para usarlos.
+account.signin.signinmanageoptionalservicesyouve = inicia sesión para gestionar los servicios opcionales que activaste. la app de solstone se ejecuta en tus dispositivos y tu diario está en uno de ellos. para usarlos no necesitas iniciar sesión.
 
 account.signin.signout = cerrar sesión
 
@@ -1418,11 +1418,11 @@ account.support.activerequests = solicitudes activas
 
 account.support.addreplyorattachscreenshotorlog = agrega una respuesta, o adjunta una captura de pantalla o un registro.
 
-account.support.attachmentremovedaftertriage2 = archivo adjunto quitado después de la clasificación
+account.support.attachmentremovedaftertriage2 = archivo adjunto quitado tras la revisión inicial
 
 account.support.attachments = archivos adjuntos
 
-account.support.attachmentsneedanothertry = los archivos adjuntos necesitan otro intento
+account.support.attachmentsneedanothertry = vuelve a intentar adjuntar los archivos
 
 account.support.backyoursupport = volver a tu soporte
 
@@ -1436,13 +1436,13 @@ account.support.closedrequest = solicitud cerrada
 
 account.support.closedrequests = solicitudes cerradas
 
-account.support.confirmremovalbeforecontinuing = confirma la remoción antes de continuar.
+account.support.confirmremovalbeforecontinuing = confirma que quieres quitar los detalles antes de continuar.
 
 account.support.created2 = creado
 
 account.support.details = los detalles
 
-account.support.detailsarescheduledtoberemovedon = los detalles están programados para quitarse el
+account.support.detailsarescheduledtoberemovedon = se programó quitar los detalles el
 
 account.support.detailsremovedprotectyourprivacy = detalles quitados para proteger tu privacidad.
 
@@ -1458,7 +1458,7 @@ account.support.inprogress = en curso
 
 account.support.istillneedhelp = Todavía necesito ayuda
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = entiendo que el servicio de soporte quita de forma permanente los detalles enviados de la solicitud—incluidos el asunto, los mensajes, los archivos y la clasificación de trabajo. permanecen un marcador mínimo de cierre, los registros acotados de titularidad y de cierre necesarios para mostrármelo, y registros limitados de entrega y de reintento.
+account.support.iunderstandthatsupportservicepermanentlyremoves = entiendo que el servicio de soporte quita permanentemente los detalles que envié con la solicitud, incluidos el asunto, los mensajes, los archivos y la clasificación interna. se conserva una marca mínima de cierre, solo los registros de titularidad y cierre necesarios para mostrármela, y registros limitados de entrega y reintentos.
 
 account.support.messages = mensajes
 
@@ -1490,7 +1490,7 @@ account.support.reply = responder
 
 account.support.replycouldnotbeconfirmedfileswere = no se pudo confirmar la respuesta. los archivos no se enviaron.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder o elegir "Todavía necesito ayuda" cancela esto.
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder o elegir "Todavía necesito ayuda" cancela la eliminación programada.
 
 account.support.request2 = solicitud #
 
@@ -1502,13 +1502,13 @@ account.support.requestnotfound = solicitud no encontrada
 
 account.support.resolved = resuelto
 
-account.support.reviewremoval = revisar la remoción
+account.support.reviewremoval = revisar qué se quitará
 
 account.support.reviewrequestagain = revisar la solicitud de nuevo
 
 account.support.reviewrequestbeforesendingit = revisa la solicitud antes de enviarla.
 
-account.support.screenshotsandlogsareusedonlytriage = las capturas de pantalla y los registros se usan solo para clasificar tu solicitud. una vez que los hemos revisado, los archivos se eliminan y no se pueden recuperar. después de que envías, no se pueden ver ni descargar aquí. hasta que la solicitud se cierra, conservamos solo un resumen breve de clasificación, nunca los archivos; el cierre quita ese resumen con el resto de los detalles de la solicitud.
+account.support.screenshotsandlogsareusedonlytriage = usamos las capturas de pantalla y los registros solo para la revisión inicial de tu solicitud. después de revisarlos, eliminamos los archivos y ya no se pueden recuperar. después de enviarlos, no puedes verlos ni descargarlos aquí. hasta que se cierre la solicitud, conservamos solo un breve resumen de la revisión, nunca los archivos. al cerrarla, quitamos el resumen junto con el resto de los detalles de la solicitud.
 
 account.support.sendattachmentsagain = reenviar los archivos adjuntos
 
@@ -1538,13 +1538,13 @@ account.support.thisactionkeyisnotvalidreview = esta clave de acción no es vál
 
 account.support.thisearlieractioncannolongerbe = esta acción anterior ya no se puede repetir.
 
-account.support.thisearlieractionispermanentlysuppressedreview = esta acción anterior está suprimida de forma permanente. revisa una acción nueva para continuar.
+account.support.thisearlieractionispermanentlysuppressedreview = la acción anterior ya no se puede ejecutar. revisa una acción nueva para continuar.
 
 account.support.thisrequestchangedbeforethisactioncould = esta solicitud cambió antes de que esta acción se pudiera completar.
 
 account.support.thissolvedit = esto lo resolvió
 
-account.support.thosefilesdonotmatchearlierbatch = esos archivos no coinciden con el lote anterior. revisa una acción nueva de archivo adjunto.
+account.support.thosefilesdonotmatchearlierbatch = esos archivos no coinciden con los del envío anterior. revisa el nuevo intento de adjuntar archivos.
 
 account.support.tryagain = reintentar
 
@@ -1596,9 +1596,9 @@ account.supportdraft.recenterrorstatelines2 = líneas recientes de error/estado:
 
 account.supportdraft.reportfrom2 = informe de{ $slot-1 }
 
-account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = tu navegador no pudo guardar este informe para el inicio de sesión. cópialo de abajo y luego pégalo en soporte después de iniciar sesión.
+account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = tu navegador no pudo guardar este informe para después de iniciar sesión. cópialo aquí abajo y, cuando hayas iniciado sesión, pégalo en soporte.
 
-account.supportforms.working = trabajando…
+account.supportforms.working = procesando…
 
 account.supportforms.yourversionsaretoolongkeepthem = tus versiones son demasiado largas. mantenlas por debajo de 8192 bytes.
 
@@ -1610,13 +1610,13 @@ account.transparency.added = · agregado
 
 account.transparency.address = dirección
 
-account.transparency.applied = aplicado
+account.transparency.applied = solicitud enviada
 
 account.transparency.approved = aprobado
 
 account.transparency.atmostoncealertsforsolstoneme = alertas de como máximo una vez para los límites de capacidad de DNS de { $slot-1 }
 
-account.transparency.atmostonceclaimsforidentityfree = declaraciones de como máximo una vez para la señal subscription.created sin identidad
+account.transparency.atmostonceclaimsforidentityfree = registros para enviar como máximo una vez la señal subscription.created, que no contiene datos de identidad
 
 account.transparency.authenticationcapabilitymetadata = metadatos de capacidad de autenticación
 
@@ -1628,7 +1628,7 @@ account.transparency.authenticationhash = hash de autenticación
 
 account.transparency.authenticationmaterial = material de autenticación
 
-account.transparency.authenticationreplaystate = estado de repetición de autenticación
+account.transparency.authenticationreplaystate = estado para impedir la reutilización de autenticaciones
 
 account.transparency.authenticationtransportmetadata = metadatos de transporte de autenticación
 
@@ -1654,9 +1654,9 @@ account.transparency.cancellationsyoudeclared = cancelaciones que declaraste
 
 account.transparency.centstaxincluded = centavos, impuestos incluidos
 
-account.transparency.clearedatcompletion = se limpia al completarse
+account.transparency.clearedatcompletion = se borra al finalizar
 
-account.transparency.completeddeletionrecordkeptwithoutanautomatic = registro de eliminación completada que se conserva sin un vencimiento automático después de que se limpian los campos de identificación y de recuperación
+account.transparency.completeddeletionrecordkeptwithoutanautomatic = tras borrar los campos de identificación y recuperación, se conserva un registro de la eliminación completada sin vencimiento automático.
 
 account.transparency.completiontime = momento de finalización
 
@@ -1670,7 +1670,7 @@ account.transparency.created2 = · creado
 
 account.transparency.datatransparency = transparencia de datos
 
-account.transparency.deletionintegritydigest = resumen de integridad de la eliminación
+account.transparency.deletionintegritydigest = hash de integridad de la eliminación
 
 account.transparency.deletionmachinery = maquinaria de eliminación
 
@@ -1682,7 +1682,7 @@ account.transparency.downloadwhatsolpbcholds = descargar lo que { $slot-1 } guar
 
 account.transparency.downloadwhatsolpbcholds2 = descargar lo que { $slot-1 } guarda
 
-account.transparency.eachtimejournalaskedforbackupaccess = cada vez que un diario pidió acceso a la copia de seguridad, y si se dio
+account.transparency.eachtimejournalaskedforbackupaccess = cada solicitud de acceso a la copia de seguridad hecha por un diario y si se le concedió
 
 account.transparency.eachtimejournalaskedforconfidentialprocessing = cada vez que un diario pidió procesamiento confidencial, y si se dio
 
@@ -1728,7 +1728,7 @@ account.transparency.journalsconnectedprivatenetwork = diarios conectados a la r
 
 account.transparency.journalsconnectedsolstonemeandwhenyou = diarios conectados a { $slot-1 }, y cuándo consentiste para cada uno
 
-account.transparency.lapsed = vencimiento
+account.transparency.lapsed = venció
 
 account.transparency.lastactive = · última actividad
 
@@ -1750,11 +1750,11 @@ account.transparency.managesignin = gestionar el acceso
 
 account.transparency.managesignin2 = gestionar el acceso
 
-account.transparency.millisecondsclaimnotanexpiry = milisegundos de la declaración; no es un vencimiento
+account.transparency.millisecondsclaimnotanexpiry = marca de tiempo del registro, en milisegundos. no indica un vencimiento.
 
 account.transparency.millisecondssinceunixepoch = milisegundos desde la época de Unix
 
-account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = vencimiento mínimo confirmado del sobre de servidor de retransmisión/soporte
+account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = primer vencimiento confirmado de los sobres del servidor de retransmisión y de soporte
 
 account.transparency.nameyougavethispasskeyorits = el nombre que le diste a esta llave de acceso, o el modelo de su autenticador cuando no tiene nombre, o solo llave de acceso
 
@@ -1784,11 +1784,11 @@ account.transparency.passkeys = llaves de acceso ·
 
 account.transparency.passkeysincludingrevokedpasskeys = llaves de acceso, incluidas las llaves de acceso revocadas
 
-account.transparency.peppereddigestthatsuppressesduplicatesend = resumen con pepper que suprime un envío duplicado
+account.transparency.peppereddigestthatsuppressesduplicatesend = hash con un valor secreto adicional que impide repetir un envío
 
-account.transparency.permanenthostnamereservationwithnoaccountjoin = reserva permanente de nombre de host sin vínculo con la cuenta después de la eliminación
+account.transparency.permanenthostnamereservationwithnoaccountjoin = reserva permanente del nombre de host sin vínculo con el acceso después de la eliminación
 
-account.transparency.pinned = anclaje
+account.transparency.pinned = fijado
 
 account.transparency.primary = principal
 
@@ -1806,7 +1806,7 @@ account.transparency.refused = rechazado
 
 account.transparency.relaysrecordforyourjournalcouldn = no se pudo cargar el registro del servidor de retransmisión para tu diario justo ahora. recarga para volver a intentarlo.
 
-account.transparency.renewalnoticessentyou = avisos de renovación enviados a ti
+account.transparency.renewalnoticessentyou = avisos de renovación que te enviamos
 
 account.transparency.renews = se renueva
 
@@ -1814,7 +1814,7 @@ account.transparency.reservationcreationtimeremainswithpermanentlabel = el momen
 
 account.transparency.retainedattemptcount = recuento de intentos que se conserva
 
-account.transparency.retainedbackupemptyobservation = observación de copia de seguridad vacía que se conserva
+account.transparency.retainedbackupemptyobservation = registro conservado de la comprobación de que no quedan copias de seguridad
 
 account.transparency.retainedbackupsafetyobservation = observación de seguridad de la copia de seguridad que se conserva
 
@@ -1838,7 +1838,7 @@ account.transparency.retainedlastboundederrorcategory = categoría del último e
 
 account.transparency.retainedlasterrortime = momento del último error que se conserva
 
-account.transparency.retainedlastschedulingcoordinate = coordenada de la última programación que se conserva
+account.transparency.retainedlastschedulingcoordinate = última hora programada que se conserva
 
 account.transparency.retainedterminaldeletiondisposition = disposición terminal de eliminación que se conserva
 
@@ -1878,7 +1878,7 @@ account.transparency.signintomanageyourservices = inicia sesión para gestionar 
 
 account.transparency.singlecapacityslotwithnoaccountid = una sola ranura de capacidad sin id de cuenta, id de instancia ni etiqueta
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } no sabe quién eres porque todavía no has iniciado sesión. sin un acceso, no hay una fila aquí para ti.
+account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } no sabe quién eres porque todavía no has iniciado sesión. sin un acceso, aquí no hay ningún registro tuyo.
 
 account.transparency.solstonemeaddressheldforeachjournal = la dirección de { $slot-1 } que se guarda para cada diario, con la copia pública de dns quitada por el barrido dentro del intervalo programado de 15 minutos después de la eliminación
 
@@ -1886,13 +1886,13 @@ account.transparency.solstoneservices = servicios de solstone
 
 account.transparency.stableidentifier = identificador estable
 
-account.transparency.stripecheckoutreference = { $slot-1 } referencia de pago
+account.transparency.stripecheckoutreference = referencia de pago de { $slot-1 }
 
-account.transparency.stripecustomerreference = { $slot-1 } referencia de cliente
+account.transparency.stripecustomerreference = referencia de cliente de { $slot-1 }
 
-account.transparency.stripeinvoicereference = { $slot-1 } referencia de factura
+account.transparency.stripeinvoicereference = referencia de factura de { $slot-1 }
 
-account.transparency.stripesubscriptionreference = { $slot-1 } referencia de suscripción
+account.transparency.stripesubscriptionreference = referencia de suscripción de { $slot-1 }
 
 account.transparency.structureiscommitmentwhatweholdfor = la estructura es el compromiso: lo que guardamos para un acceso aparece aquí, y cuando no te conocemos, no hay nada que listar.
 
@@ -1948,7 +1948,7 @@ account.transparency.wedonthaveanythingaboutyou = no tenemos nada sobre ti
 
 account.transparency.whenyouaskedforservicestartright = cuando pediste que un servicio empezara de inmediato
 
-account.transparency.whetheritendedthesubscriptionthedayitwasmade = si terminó la suscripción el día en que se hizo
+account.transparency.whetheritendedthesubscriptionthedayitwasmade = si la cancelación puso fin a la suscripción el mismo día en que se solicitó
 
 account.transparency.whetheritendsattheendofthepaidperiod = si termina al final del período pagado
 
