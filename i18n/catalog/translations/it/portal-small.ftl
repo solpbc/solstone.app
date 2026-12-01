@@ -888,7 +888,7 @@ account.scout.keptfornothing = non si conserva niente
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }l'accesso scout è approvato per questo accesso
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = nessun contenuto viene conservato · nessuno lo esamina · nulla viene usato per l'addestramento
+account.scout.nocontentisretainednohumanreviewsitnothingisus = nessun contenuto conservato · nessuna persona lo esamina · nulla usato per l'addestramento
 
 account.scout.pending = in sospeso
 
@@ -1054,7 +1054,7 @@ account.services.noanalyticsandnotrackingsignin = niente strumenti di analisi e 
 
 account.services.noanalyticsnobehavioralprofilingandno = niente strumenti di analisi né profilazione comportamentale. gli unici terzi coinvolti sono il servizio push del tuo telefono e, per iphone, { $slot-1 }, sulla cui rete passa il nostro inoltro. le notifiche non vengono mai usate per osservarti.
 
-account.services.nocontentisretainednohumanreviews = nessun contenuto viene conservato · nessuno lo esamina · nulla viene usato per l'addestramento
+account.services.nocontentisretainednohumanreviews = nessun contenuto conservato · nessuna persona lo esamina · nulla usato per l'addestramento
 
 account.services.nocontentisretainednohumanreviews2 = nessun contenuto viene conservato · nessun umano lo rivede · niente viene usato per addestrare.
 
