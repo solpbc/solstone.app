@@ -388,7 +388,8 @@ CREATE TABLE IF NOT EXISTS account_deletions (
   last_error_at INTEGER,
   stripe_purge_state TEXT,
   stripe_purge_attempted_at INTEGER,
-  signing_passkey_created_at INTEGER
+  signing_passkey_created_at INTEGER,
+  backup_disposition_at INTEGER
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS idx_account_deletions_active_account_id
@@ -639,3 +640,17 @@ CREATE TABLE IF NOT EXISTS solstone_me_dns_capacity_alerts (
 
 CREATE INDEX IF NOT EXISTS idx_spb_writer_last_seen ON spb_mint_audit(account_id, instance_id, ts DESC)
   WHERE outcome='minted' AND scope IN ('backup','operated','maintenance');
+
+-- The recovery record owns only one encrypted repository. It must outlive
+-- the old account, whose keys, billing and other services close as usual.
+CREATE TABLE spb_closure_backups (
+  id TEXT PRIMARY KEY,
+  operation_id TEXT NOT NULL,
+  instance_id TEXT NOT NULL,
+  prefix TEXT NOT NULL UNIQUE,
+  mailbox_hashes TEXT NOT NULL CHECK (json_valid(mailbox_hashes)),
+  available_until INTEGER NOT NULL,
+  retry_at INTEGER NOT NULL DEFAULT 0,
+  lease_id TEXT
+);
+CREATE INDEX idx_spb_closure_due ON spb_closure_backups(available_until, retry_at);

@@ -1,3 +1,4 @@
+import { reclaimApi, reclaimProofCookie, sweepClosureBackups } from './spb-closure.js';
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import {
   encryptEmail,
@@ -454,6 +455,19 @@ async function routeRequest(req, env, ctx) {
           return applyProofHeaders(landing, resumeCarriesProof(resume?.queryString));
         }
         return html(renderServicesCatalog({ signedIn: false, smeOnSale: smeOnSale(env), sppOnSale: sppOnSale(env) }));
+      }
+
+      if (url.pathname === '/backup/reclaim/options' || url.pathname === '/backup/reclaim/access') {
+        return reclaimApi(req, env);
+      }
+      if (url.pathname === '/backup/reclaim/signin' && req.method === 'POST') {
+        return handleSigninStart(req, env, true);
+      }
+      if (url.pathname === '/backup/reclaim/verify' && req.method === 'GET') {
+        return handleSigninVerifyGet(req, env, true);
+      }
+      if (url.pathname === '/backup/reclaim/verify' && req.method === 'POST') {
+        return handleSigninVerifyPost(req, env, true);
       }
 
       if (url.pathname === '/signin/start' && req.method === 'POST') {
@@ -1206,6 +1220,7 @@ export default {
       await runWithdrawalRecovery(env, ctx);
       await runCancellationRecovery(env, ctx);
       await runSolstoneMeOrphanDnsSweep(env);
+      await sweepClosureBackups(env);
     } else if (event.cron === SWEEP_CRON) {
       await runSpbLapseSweep(env, ctx);
     } else if (event.cron === RENEWAL_NOTICE_CRON) {
@@ -1239,7 +1254,7 @@ async function handleServicesCatalog(req, env, session) {
   }), { headers: { 'Cache-Control': 'no-store' } });
 }
 
-async function handleSigninStart(req, env) {
+async function handleSigninStart(req, env, reclaim = false) {
   // Sign-in contract invariants for /signin/start:
   //   1. CSRF synchronizer token verified before any other work.
   //   2. NEVER read account_emails before mint/send (no enumeration).
@@ -1265,8 +1280,9 @@ async function handleSigninStart(req, env) {
   const emailBucketKey = await hashKey(rateBucketFamily('signin_email').scope, emailLower, env);
   const emailOk = isValidEmail(emailLower);
   const resume = await validResumeFromForm(form, env);
+  const verifyPath = reclaim ? '/backup/reclaim/verify' : '/signin/verify';
   const verifyLocation = withResume(
-    emailOk ? `/signin/verify?email=${encodeURIComponent(emailLower)}` : '/signin/verify',
+    emailOk ? `${verifyPath}?email=${encodeURIComponent(emailLower)}` : verifyPath,
     resume
   );
   const verifyRedirect = () => applyProofHeaders(
@@ -1294,13 +1310,13 @@ async function handleSigninStart(req, env) {
   return verifyRedirect();
 }
 
-async function handleSigninVerifyGet(req, env) {
+async function handleSigninVerifyGet(req, env, reclaim = false) {
   const url = new URL(req.url);
   const emailLower = (url.searchParams.get('email') || '').trim().toLowerCase();
   const email = isValidEmail(emailLower) ? emailLower : '';
   const csrf = await csrfToken(env);
   const resume = await validResumeFromParams(url.searchParams, env);
-  const response = html(renderVerify({
+  const response = html(renderVerify({ reclaim,
     email,
     error: null,
     csrf,
@@ -1310,7 +1326,7 @@ async function handleSigninVerifyGet(req, env) {
   return applyProofHeaders(response, resumeCarriesProof(resume?.queryString));
 }
 
-async function handleSigninVerifyPost(req, env) {
+async function handleSigninVerifyPost(req, env, reclaim = false) {
   // Sign-in contract invariants for /signin/verify:
   //   1. CSRF synchronizer token verified before any other work.
   //   2. Success uses atomic UPDATE ... RETURNING; misses use a second UPDATE for attempts.
@@ -1334,7 +1350,7 @@ async function handleSigninVerifyPost(req, env) {
   const carries = resumeCarriesProof(resume?.queryString);
 
   if (!emailOk || !codeOk) {
-    const response = html(renderVerify({
+    const response = html(renderVerify({ reclaim,
       email: renderEmail,
       emailInputValue: emailOk ? '' : emailForEcho,
       error: VERIFY_ERROR,
@@ -1352,7 +1368,7 @@ async function handleSigninVerifyPost(req, env) {
 
   if (!matched) {
     await bumpOtpAttempts(env.DB, { emailLowerHash, nowMs, maxAttempts: OTP_MAX_ATTEMPTS });
-    const response = html(renderVerify({
+    const response = html(renderVerify({ reclaim,
       email: emailLower,
       error: VERIFY_ERROR,
       csrf,
@@ -1360,6 +1376,11 @@ async function handleSigninVerifyPost(req, env) {
       nextSig: resume?.nextSig || '',
     }));
     return applyProofHeaders(response, carries);
+  }
+
+  if (reclaim) {
+    return redirect('/backup/reclaim', 303, { 'Cache-Control': 'no-store',
+      'Set-Cookie': await reclaimProofCookie(env, emailLowerHash, nowMs) });
   }
 
   const existing = await findEmailByHash(env.DB, emailLowerHash);
@@ -1370,7 +1391,7 @@ async function handleSigninVerifyPost(req, env) {
       email_lower_hash_prefix: emailLowerHash.slice(0, 12),
       ts: nowMs,
     }));
-    const response = html(renderVerify({
+    const response = html(renderVerify({ reclaim,
       email: emailLower,
       error: VERIFY_ERROR,
       csrf,
@@ -1392,7 +1413,7 @@ async function handleSigninVerifyPost(req, env) {
   // own fresh proof. Past the deadline, sign-in stays refused.
   const deletion = await getActiveDeletionForAccount(env.DB, accountId);
   if (deletion && !deletionIsCancellable(deletion, nowMs)) {
-    const response = html(renderVerify({ email: emailLower, error: VERIFY_ERROR, csrf, next: resume?.next || '', nextSig: resume?.nextSig || '' }));
+    const response = html(renderVerify({ reclaim, email: emailLower, error: VERIFY_ERROR, csrf, next: resume?.next || '', nextSig: resume?.nextSig || '' }));
     return applyProofHeaders(response, carries);
   }
   await updateAccountLastSignin(env.DB, accountId, nowMs);

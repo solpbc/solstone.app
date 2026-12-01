@@ -1,3 +1,4 @@
+import { backupHoldFor, claimClosureLapses, closureBackupSchedule, freezeBackupHolds } from './spb-closure.js';
 import { t } from '../../i18n/account.mjs';
 
 import {
@@ -215,9 +216,22 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
       .filter((row) => row.verified_at != null)
       .map((row) => decryptEmail(row.address_encrypted, env))
   ))].sort();
+  const deletion = await getActiveDeletionForAccount(env.DB, accountId);
+  if (deletion?.operation_id !== operationId || deletion.phase !== 'requested') return false;
+  await claimClosureLapses(env.DB, accountId, deletion.requested_at, env.RELAY_GRACE_DAYS);
+  const schedules = await closureBackupSchedule(env, accountId, {
+    signingPasskeyCreatedAt: deletion.signing_passkey_created_at, requestedAt: deletion.requested_at,
+  });
+  const protectedDates = new Map(schedules.filter(row => row.disposition === 'protected')
+    .map(row => [row.instance_id, row.deadline_at]));
+  const holds = spb.filter(row => protectedDates.has(row.instance_id))
+    .map(row => backupHoldFor(accountId, row, protectedDates.get(row.instance_id)));
+  const mailboxHashes = await Promise.all(verifiedEmails.map(address => hashWithPepper(address.trim().toLowerCase(), env)));
+  if (holds.length && !mailboxHashes.length) throw new Error('closure recovery mailbox unavailable');
   const snapshot = JSON.stringify({
     relay: { instance_ids: relayInstanceIds },
     backup: { spb_instance_ids: spb.map((row) => row.instance_id).sort(),
+      ...(holds.length ? { protected_instances: holds.map(hold => hold.instance) } : {}),
       ...(spb.some(row => row.repository_generation) ? {
         repository_generations: Object.fromEntries(spb.filter(row => row.repository_generation)
           .map(row => [row.instance_id, row.repository_generation])),
@@ -233,6 +247,7 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
     snapshotEncrypted: await encryptEmail(snapshot, env),
     snapshotDigest: await hashWithPepper(snapshot, env),
     frozenAt,
+    holdStatement: holds.length ? freezeBackupHolds(env.DB, { operationId, holds, mailboxHashes }) : null,
   });
 }
 

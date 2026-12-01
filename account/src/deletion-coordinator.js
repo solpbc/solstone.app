@@ -147,18 +147,20 @@ async function clearServiceReconciliationPending(db, deletion) {
 }
 
 async function advanceDeletionBackupPurge(env, deletion, nowMs) {
-  if (deletion.backup_empty_verified_at != null) return 'complete';
+  if (deletion.backup_empty_verified_at != null || deletion.backup_disposition_at != null) return 'complete';
   const safeAfter = await ensureBackupSafeAfter(env.DB, deletion);
   if (safeAfter == null) return 'retryable';
   if (nowMs <= safeAfter) return 'waiting';
 
   let instanceIds;
   let generations;
+  let protectedInstances;
   try {
     const snapshot = deletion.snapshot_encrypted
       ? JSON.parse(await decryptEmail(deletion.snapshot_encrypted, env))
       : null;
     if (!snapshot) return 'retryable';
+    protectedInstances = new Set(snapshot.backup?.protected_instances || []);
     generations = snapshot.backup?.repository_generations ?? {};
     instanceIds = [...new Set(Array.isArray(snapshot.backup?.spb_instance_ids)
       ? snapshot.backup.spb_instance_ids.filter((id) => typeof id === 'string')
@@ -169,6 +171,7 @@ async function advanceDeletionBackupPurge(env, deletion, nowMs) {
 
   try {
     for (const instanceId of instanceIds) {
+      if (protectedInstances.has(instanceId)) continue;
       const prefix = prefixFor(deletion.account_id, instanceId, Object.hasOwn(generations, instanceId) ? generations[instanceId] : null);
       const credential = await mintScopedCredential(env, {
         prefix,
@@ -192,9 +195,9 @@ async function advanceDeletionBackupPurge(env, deletion, nowMs) {
 
   const result = await env.DB.prepare(
     `UPDATE account_deletions
-     SET backup_empty_verified_at = ?
-     WHERE operation_id = ? AND lease_token = ? AND backup_empty_verified_at IS NULL`
-  ).bind(nowMs, deletion.operation_id, deletion.lease_token).run();
+     SET backup_disposition_at = ?, backup_empty_verified_at = ?
+     WHERE operation_id = ? AND lease_token = ? AND backup_disposition_at IS NULL`
+  ).bind(nowMs, protectedInstances.size ? null : nowMs, deletion.operation_id, deletion.lease_token).run();
   return result.meta?.changes === 1 ? 'complete' : 'retryable';
 }
 

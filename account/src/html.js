@@ -172,7 +172,7 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
   });
 }
 
-export function renderVerify({ email = '', emailInputValue = '', error = '', csrf = '', next = '', nextSig = '' }) {
+export function renderVerify({ reclaim = false, email = '', emailInputValue = '', error = '', csrf = '', next = '', nextSig = '' }) {
   const escapedEmail = esc(email);
   const errorHtml = error ? `<p class="error">${esc(error)}</p>` : '';
   const resumeHtml = next && nextSig
@@ -192,7 +192,7 @@ export function renderVerify({ email = '', emailInputValue = '', error = '', csr
 <p class="lead">${subhead}</p>
 ${errorHtml}
 <div class="card">
-  <form method="post" action="/signin/verify">
+  <form method="post" action="${reclaim ? '/backup/reclaim/verify' : '/signin/verify'}">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     ${resumeHtml}
     ${emailFieldHtml}

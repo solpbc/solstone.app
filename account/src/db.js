@@ -423,15 +423,16 @@ export async function captureDeletionSnapshot(db, {
   snapshotEncrypted,
   snapshotDigest,
   frozenAt,
+  holdStatement,
 }) {
-  const result = await db
+  const freeze = db
     .prepare(
       `UPDATE account_deletions
        SET phase = 'frozen', frozen_at = ?, snapshot_encrypted = ?, snapshot_digest = ?
        WHERE operation_id = ? AND phase = 'requested'`
     )
-    .bind(frozenAt, snapshotEncrypted, snapshotDigest, operationId)
-    .run();
+    .bind(frozenAt, snapshotEncrypted, snapshotDigest, operationId);
+  const result = holdStatement ? (await db.batch([holdStatement, freeze]))[1] : await freeze.run();
   return result?.meta?.changes === 1;
 }
 
@@ -699,10 +700,13 @@ export async function consumeProofsAndCancelDeletionRequest(db, {
          )`
     )
     .bind(tokenHash, accountId, sessionIdHash, nowMs, operationId, accountId, cancelledAt));
-  const results = await db.batch([mutation, ...proofStatements]);
+  const discardHolds = db.prepare(`DELETE FROM spb_closure_backups WHERE operation_id=? AND EXISTS
+    (SELECT 1 FROM account_deletions WHERE operation_id=? AND phase='cancelled' AND cancelled_at=?)`)
+    .bind(operationId, operationId, cancelledAt);
+  const results = await db.batch([mutation, ...proofStatements, discardHolds]);
   const cancelled = results[0]?.meta?.changes === 1;
   return {
-    proofChanges: cancelled && results.slice(1).every((result) => result?.meta?.changes === 1),
+    proofChanges: cancelled && results.slice(1, -1).every((result) => result?.meta?.changes === 1),
     cancelled,
   };
 }

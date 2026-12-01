@@ -263,6 +263,11 @@ const TABLES = [
     omitted('token_hash', t('account.transparency.brokerauthenticationhash')),
     exported('lapsed_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 130, description: t('account.transparency.journalsconnectedencryptedbackup') }),
+  table('spb_closure_backups', 'verified_email_derived', 'deliberately_retained', 'retained_only', [
+    ...['id','operation_id','instance_id','prefix','mailbox_hashes','available_until','retry_at','lease_id']
+      .map(field => retained(field, t('account.transparency.journalsconnectedencryptedbackup'))),
+  ], { description: t('account.transparency.journalsconnectedencryptedbackup'),
+    retainedMechanics: { has_expires_at: true, expiry_field: 'available_until' } }),
   table('spb_enrollments', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')), exported('instance_id'),
     omitted('repository_generation', t('account.transparency.brokerstoragecoordinate')),
@@ -289,6 +294,7 @@ const TABLES = [
     retained('next_attempt_at', t('account.transparency.retainedlastschedulingcoordinate')), retained('attempt_count', t('account.transparency.retainedattemptcount')),
     omitted('lease_token', t('account.transparency.clearedatcompletion'), 'transient_deletion'), omitted('lease_expires_at', t('account.transparency.clearedatcompletion'), 'transient_deletion'),
     omitted('snapshot_encrypted', t('account.transparency.clearedatcompletion'), 'transient_deletion'), omitted('snapshot_digest', t('account.transparency.clearedatcompletion'), 'transient_deletion'),
+    retained('backup_disposition_at', t('account.transparency.deletionmachinery')),
     retained('backup_safe_after', t('account.transparency.retainedbackupsafetyobservation')), retained('backup_empty_verified_at', t('account.transparency.retainedbackupemptyobservation')),
     omitted('status_token_hash', t('account.transparency.clearedatcompletion'), 'transient_deletion'), retained('completed_at', t('account.transparency.retainedcompletiontime')),
     retained('cancelled_at', t('account.transparency.retainedcancellationtime')), retained('last_error_code', t('account.transparency.retainedlastboundederrorcategory')),

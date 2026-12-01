@@ -41,11 +41,14 @@ export async function mintScopedCredential(env, {
   prefix,
   scope,
   nowSeconds = Math.floor(Date.now() / 1000),
+  expiresBySeconds,
 }) {
   const scopeConfig = scopeConfigFor(scope);
   if (!scopeConfig) return null;
 
-  const { actions, ttl } = scopeConfig;
+  const { actions } = scopeConfig;
+  const ttl = expiresBySeconds === undefined ? scopeConfig.ttl : Math.min(scopeConfig.ttl, expiresBySeconds - nowSeconds);
+  if (!Number.isSafeInteger(ttl) || ttl < 1) return null;
   const host = `${env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com`;
   const jwt = await new SignJWT({
     bucket: env.R2_BUCKET,

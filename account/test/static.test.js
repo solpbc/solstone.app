@@ -79,6 +79,7 @@ describe('static source checks', () => {
       'solstone-me-dns.js',
       'spb-billing.js',
       'spb-broker.js',
+      'spb-closure.js',
       'spb-entitlement.js',
       'spb-erase-page.js',
       'spb-erasure.js',

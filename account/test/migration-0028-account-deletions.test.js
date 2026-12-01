@@ -70,6 +70,8 @@ function deletionSchemaBlock(source) {
 
 function normalizedDeletionSchemaBlock(source) {
   return deletionSchemaBlock(source)
+    // Migration 0058 tracks independent disposition of held backups.
+    .replace(",\n  backup_disposition_at INTEGER\n", "\n")
     // Migration 0056 adds the closure signer timestamp.
     .replace(",\n  signing_passkey_created_at INTEGER\n", "\n")
     .replace(

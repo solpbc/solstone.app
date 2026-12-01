@@ -210,6 +210,7 @@ export function makeFakeKv() {
 
 export async function resetDb() {
   const drops = [
+    'spb_closure_backups',
     'account_deletion_completions',
     'account_deletion_service_ops',
     'account_deletion_proofs',
@@ -957,4 +958,27 @@ export function makeFakeRateLimit(limit) {
       return { success: next <= limit };
     },
   };
+}
+
+export function contractService(service) {
+  return { async fetch(_input, init) {
+    const body = JSON.parse(init.body);
+    const envelope = body.envelope;
+    const unsigned = {
+      version: 1,
+      key_version: envelope.key_version,
+      service,
+      operation_id: envelope.operation_id,
+      request_digest: envelope.request_digest,
+      disposition: new URL(_input).pathname.endsWith('/confirm') ? 'confirmed' : 'complete',
+    };
+    return new Response(JSON.stringify({
+      ...unsigned,
+      integrity: await framedHmacSha256Base64Url(
+        envelope.key_version === 1 ? 'owner-purge-v1-fixture-test-key' : 'owner-purge-v2-fixture-test-key',
+        `solpbc-owner-purge-v1:${service}:response`,
+        canonicalJson(unsigned),
+      ),
+    }), { headers: { 'Content-Type': 'application/json' } });
+  } };
 }

@@ -2,10 +2,11 @@ import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
-import { canonicalJson, decryptEmail, encryptEmail, framedHmacSha256Base64Url, hashKey, hashWithPepper } from '../src/crypto.js';
+import { decryptEmail, encryptEmail, hashKey, hashWithPepper } from '../src/crypto.js';
 import { createDeletionProof, insertDispatchToken, insertServiceHandoff, upsertSppBinding } from '../src/db.js';
 import { prefixFor } from '../src/spb-broker.js';
 import {
+  contractService,
   installS3FetchMock,
   installStripeFetchMock,
   makeTestEnv,
@@ -392,29 +393,6 @@ function installFinalizationFetch(env) {
       ? stripe.fetchMock(input, init)
       : s3.fetchMock(input, init);
   });
-}
-
-function contractService(service) {
-  return { async fetch(_input, init) {
-    const body = JSON.parse(init.body);
-    const envelope = body.envelope;
-    const unsigned = {
-      version: 1,
-      key_version: envelope.key_version,
-      service,
-      operation_id: envelope.operation_id,
-      request_digest: envelope.request_digest,
-      disposition: new URL(_input).pathname.endsWith('/confirm') ? 'confirmed' : 'complete',
-    };
-    return new Response(JSON.stringify({
-      ...unsigned,
-      integrity: await framedHmacSha256Base64Url(
-        envelope.key_version === 1 ? 'owner-purge-v1-fixture-test-key' : 'owner-purge-v2-fixture-test-key',
-        `solpbc-owner-purge-v1:${service}:response`,
-        canonicalJson(unsigned),
-      ),
-    }), { headers: { 'Content-Type': 'application/json' } });
-  } };
 }
 
 function stripeJson(body) {
