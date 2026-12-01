@@ -1965,6 +1965,6 @@ account.transparency.yoursolstoneservicessignin = మీ solstone సేవల �
 
 account.transparency.yoursupportpage = మీ సపోర్ట్ పేజీ
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = మీ సపోర్ట్ అభ్యర్థనలను సపోర్ట్ సేవ ఉంచుతుంది, ఆ సేవను { $slot-1 } విడిగా నడుపుతుంది, మరియు చూపిస్తుంది పై
+account.transparency.yoursupportrequestsareheldbythesupportservicew = మీ సపోర్ట్ అభ్యర్థనలను { $slot-1 } విడిగా నడిపే సపోర్ట్ సేవలో ఉంచుతారు. మీ అభ్యర్థనలను ఇక్కడ చూడవచ్చు:
 
-account.withdrawal.back = వెనుకకు
+account.withdrawal.back = వెనుకకు వెళ్లండి
