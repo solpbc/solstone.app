@@ -987,21 +987,21 @@ account.services.coveredsince2 = abgedeckt seit { $date }
 
 account.services.datatransparency = Datentransparenz
 
-account.services.enabled2 = eingeschaltet { $date }
+account.services.enabled2 = seit { $date } eingeschaltet
 
 account.services.encryptedbackup = verschlüsselte Sicherung
 
 account.services.encryptedbackup3 = verschlüsselte Sicherung
 
-account.services.encryptedbeforeitleaves = verschlüsselt, bevor es weggeht
+account.services.encryptedbeforeitleaves = vor dem Verlassen des Geräts verschlüsselt
 
 account.services.firstturnedon = zuerst eingeschaltet
 
-account.services.freefromusyourjournalwalksyou = kostenlos von uns. dein Journal führt dich hindurch und prüft jeden Schritt, sodass du dein Journal unter einer Adresse auf einer Domain erreichst, die dir gehört, und { $slot-1 } ist überhaupt nicht auf dem Weg. du zahlst für deine Domain und einen kleinen eigenen Server, und zusammen kosten sie mehr als { $slot-2 }. richte es in der Agenten-App deines Journals ein.
+account.services.freefromusyourjournalwalksyou = wir berechnen dir dafür nichts. dein Journal führt dich durch die Einrichtung und prüft jeden Schritt. so erreichst du dein Journal unter einer Adresse auf deiner eigenen Domain, ganz ohne { $slot-1 } in der Verbindung. du zahlst für deine Domain und einen kleinen eigenen Server. zusammen kosten sie mehr als { $slot-2 }. richte es in der Agenten-App deines Journals ein.
 
 account.services.freewhileyoureanapprovedscout2 = kostenlos, solange du ein anerkannter scout bist.
 
-account.services.freewhileyoureanapprovedscoutonyourownnetworks = kostenlos, solange du ein anerkannter scout bist · im eigenen Netzwerk (dasselbe WLAN oder dein eigenes VPN) ist das Erreichen deines Journals immer kostenlos.
+account.services.freewhileyoureanapprovedscoutonyourownnetworks = kostenlos, solange du ein zugelassener scout bist · über dein eigenes Netzwerk (dasselbe WLAN oder dein eigenes VPN) kannst du dein Journal immer kostenlos erreichen.
 
 account.services.hardware = die Hardware
 
@@ -1011,7 +1011,7 @@ account.services.howitworks = so funktioniert es
 
 account.services.ifyourerestoringajournalreturntoitandstartther = wenn du ein Journal wiederherstellst, geh dorthin zurück und starte die Wiederherstellung erneut. du gibst deinen Wiederherstellungsschlüssel noch einmal ein.
 
-account.services.ifyourjournalcantverifyservice = wenn dein Journal den Dienst nicht überprüfen kann, wartet die Transkription auf deinem Gerät. sie geht nie woandershin und fällt nie still auf etwas anderes zurück.
+account.services.ifyourjournalcantverifyservice = wenn dein Journal den Dienst nicht verifizieren kann, wartet die Transkription auf deinem Gerät. sie wird nie woandershin gesendet und wechselt nie unbemerkt zu einer anderen Verarbeitung.
 
 account.services.iunderstand = ich verstehe
 
@@ -1019,15 +1019,15 @@ account.services.keepanencryptedcopyyourjournalsomewhere = behalte eine verschl�
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = behalte eine verschlüsselte Kopie deines Journals an einem sicheren Ort: auf deinem Gerät verschlüsselt, bevor sie es je verlässt, sodass nur du sie lesen kannst.
 
-account.services.keptfornothing = für nichts behalten
+account.services.keptfornothing = nichts wird aufbewahrt
 
-account.services.keptfornothing2 = für nichts behalten
+account.services.keptfornothing2 = nichts wird aufbewahrt
 
 account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = verlassen dein Gerät. wenn der Audio-Schalter an ist (seine Vorgabe), gehen deine Audioaufnahmen zur Transkription ebenfalls mit. das gilt auch für ein Gerät, dessen Audio du ausgeschaltet hast: seine Aufnahmen gehen an dem Tag mit, an dem du sein Audio wieder einschaltest. schalte den Schalter jederzeit in der Denken-App des Journals aus, in der vertraulichen Bahn, und Sprache wird stattdessen auf deinem Gerät zu Text. dein Journal selbst verlässt nie das Gerät, auf dem es läuft. Stimmabdrücke und Sprecherprofile werden auf dem Dienst nie erzeugt. verarbeitet wird auf einem Modell, das { $slot-1 } selbst betreibt, ohne Drittanbieter für KI auf dem Weg: kein Inhalt wird aufbewahrt, kein Mensch prüft ihn, nichts wird zum Trainieren verwendet.
 
 account.services.modelissameeitherwayparakeettdt = das Modell ist so oder so dasselbe: parakeet-tdt-0.6b-v3, dieselbe parakeet-Generation, die die solstone-App auf deinem Gerät benutzt. dein Journal prüft die Identität des bereitgestellten Modells. es gibt keine Premium-Stufe: für den Dienst wird nichts zurückgehalten.
 
-account.services.modelsolpbcrunsitselfnothird = ein Modell, das { $slot-1 } selbst betreibt. kein Drittanbieter für KI ist auf dem Weg.
+account.services.modelsolpbcrunsitselfnothird = ein Modell, das { $slot-1 } selbst betreibt. daran ist kein externer KI-Anbieter beteiligt.
 
 account.services.modelsolpbcrunsitselfwithno = ein Modell, das { $slot-1 } selbst betreibt, ohne Drittanbieter für KI auf dem Weg. es läuft auf vertraulichen GPUs in { $slot-2 }, die { $slot-3 } betreibt, wo die Hardware-Grenze den Cloud-Host von dem ausschließt, was verarbeitet wird.
 
@@ -1037,7 +1037,7 @@ account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }ver
 
 account.services.nbspyourencryptedbackupison = { $slot-1 }deine verschlüsselte Sicherung ist an
 
-account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }deine Zahlung ist aktuell
+account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }bei deiner Zahlung ist alles in Ordnung
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }dein privates Netzwerk ist an
 
@@ -1047,13 +1047,13 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nie dein Jo
 
 account.services.noanalyticsandnotrackingsignin = keine Analytik und kein Tracking. melde dich nur an, um zu verwalten, was du eingeschaltet hast. solstone selbst verlangt nie, dass du dich anmeldest.
 
-account.services.noanalyticsnobehavioralprofilingandno = keine Analytik, kein Verhaltensprofil und kein Dritter auf dem Weg außer dem Push-Dienst deines Telefons und, für das iPhone, { $slot-1 }, auf dessen Netz unser Hop läuft. Benachrichtigungen werden nie ein Weg, dich zu beobachten.
+account.services.noanalyticsnobehavioralprofilingandno = keine Analytik, keine Verhaltensprofilierung. beteiligt sind nur der Push-Dienst deines Telefons und beim iPhone { $slot-1 }, dessen Netzwerk wir für unsere Weiterleitung nutzen. wir nutzen Benachrichtigungen nie, um dich zu beobachten.
 
 account.services.nocontentisretainednohumanreviews = kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet
 
 account.services.nocontentisretainednohumanreviews2 = kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet.
 
-account.services.notapproved = nicht anerkannt
+account.services.notapproved = nicht genehmigt
 
 account.services.notavailable = nicht verfügbar
 
@@ -1075,7 +1075,7 @@ account.services.notificationsreachyouwhentheressomething = Benachrichtigungen e
 
 account.services.notnow = nicht jetzt
 
-account.services.nottrackingsurface = keine Tracking-Oberfläche
+account.services.nottrackingsurface = kein Tracking über Benachrichtigungen
 
 account.services.off = aus
 
@@ -1087,7 +1087,7 @@ account.services.on2 = an
 
 account.services.onhardwaresolpbcruns = auf Hardware, die { $slot-1 } betreibt
 
-account.services.onsamewifioroveryourown = im selben WLAN oder über dein eigenes VPN erreichen deine Geräte dein Journal direkt. { $slot-1 } ist nie auf dem Weg.
+account.services.onsamewifioroveryourown = im selben WLAN oder über dein eigenes VPN erreichen deine Geräte dein Journal direkt. die Verbindung läuft nie über { $slot-1 }.
 
 account.services.onyourdevices = auf deinen Geräten
 
@@ -1107,7 +1107,7 @@ account.services.or999monthtaxincludedper = oder $9.99 / Monat · inklusive Steu
 
 account.services.oruseyourowndomain = oder nutze deine eigene Domain
 
-account.services.pointsolstoneatyourownstoragebackblaze = richte solstone auf deinen eigenen Speicher: Backblaze B2, S3, irgendein Bucket. { $slot-1 } ist nie auf dem Weg.
+account.services.pointsolstoneatyourownstoragebackblaze = richte solstone für deinen eigenen Speicher ein: Backblaze B2, S3 oder einen anderen Bucket. die Verbindung läuft nie über { $slot-1 }.
 
 account.services.privacypolicy = privacy policy
 
@@ -1207,7 +1207,7 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = die solstone-A
 
 account.services.thetextandimagesthatgotoamodelforprocessing = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen
 
-account.services.thinkingleaves = das Denken verlässt
+account.services.thinkingleaves = Denken außerhalb deines Geräts
 
 account.services.thinkoffyourdeviceonconfidentialhardware = denke außerhalb deines Geräts, auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst behält keinen Prompt- und keinen Antwortinhalt.
 
@@ -1281,7 +1281,7 @@ account.services.yourjournaldoeschecking = dein Journal prüft
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = dein Journal braucht { $slot-1 } nicht, um erreichbar zu sein. ein Tunnel, der die Bytes nur durchreicht, funktioniert heute ohne etwas von uns auf dem Weg, ob du einen mietest oder einen eigenen auf einer Maschine betreibst, die du kontrollierst.
 
-account.services.yourjournalgetsanaddressontheinternetanagentsr = dein Journal bekommt eine Adresse im Internet. die Anfragen eines Agenten gehen verschlüsselt zu deinem Journal und werden nur dort geöffnet. { $slot-1 } betreibt das Relay dazwischen und kann nicht lesen, was hindurchgeht. was { $slot-2 } sehen kann, steht in the
+account.services.yourjournalgetsanaddressontheinternetanagentsr = dein Journal bekommt eine Adresse im Internet. die Anfragen eines Agenten gelangen verschlüsselt zu deinem Journal und werden nur dort geöffnet. { $slot-1 } betreibt das Relay dazwischen und kann nicht lesen, was hindurchgeht. was { $slot-2 } sehen kann, steht hier:
 
 account.services.yourjournalisencryptedonyourdevice = dein Journal wird auf deinem Gerät mit einem Schlüssel verschlüsselt, den nur du hältst. wer die Kopie speichert, sieht immer nur einen unlesbaren Blob.
 
@@ -1303,7 +1303,7 @@ account.services.yourlastpaymentdidntgothrough3 = deine letzte Zahlung ist nicht
 
 account.services.yourlastpaymentdidntgothrough4 = deine letzte Zahlung ist nicht durchgegangen. verwalte die Abrechnung, damit dein privates Netzwerk erreichbar bleibt, während du weg bist. dein eigenes Netzwerk bleibt so oder so kostenlos.
 
-account.services.yourlastpaymentneedsattention = deine letzte Zahlung braucht Aufmerksamkeit
+account.services.yourlastpaymentneedsattention = prüf deine letzte Zahlung
 
 account.services.yourownbucketalwaysfree = dein eigener Bucket, immer kostenlos
 
@@ -1323,9 +1323,9 @@ account.services.yourservices = deine Dienste
 
 account.services.yourservices2 = deine Dienste
 
-account.services.yourthinkingoffyourdevice = dein Denken von deinem Gerät weg
+account.services.yourthinkingoffyourdevice = dein Denken zur Verarbeitung außerhalb deines Geräts
 
-account.services.yourthinkingoffyourdevice2 = dein Denken von deinem Gerät weg
+account.services.yourthinkingoffyourdevice2 = dein Denken zur Verarbeitung außerhalb deines Geräts
 
 account.services.yr = /Jahr
 
@@ -1407,7 +1407,7 @@ account.signin.verifyyourcode = Code überprüfen
 
 account.signin.wecouldntverifythissignin = diese Anmeldung konnte nicht überprüft werden
 
-account.signin.youremailsecuritymayhavemodifiedlink = die Sicherheit deiner E-Mail kann den Link verändert haben, mit dem du hierher gekommen bist.
+account.signin.youremailsecuritymayhavemodifiedlink = der Sicherheitsfilter deines E-Mail-Dienstes hat möglicherweise den Link verändert, über den du hierhergekommen bist.
 
 account.support.activerequests = aktive Anfragen
 
@@ -1417,7 +1417,7 @@ account.support.attachmentremovedaftertriage2 = Anhang nach der Triage entfernt
 
 account.support.attachments = Anhänge
 
-account.support.attachmentsneedanothertry = Anhänge brauchen einen weiteren Versuch
+account.support.attachmentsneedanothertry = versuch erneut, die Dateien anzuhängen
 
 account.support.backyoursupport = zurück zu deinem Support
 
@@ -1437,7 +1437,7 @@ account.support.created2 = erstellt
 
 account.support.details = die Angaben
 
-account.support.detailsarescheduledtoberemovedon = Angaben sollen entfernt werden am
+account.support.detailsarescheduledtoberemovedon = geplante Entfernung der Angaben am
 
 account.support.detailsremovedprotectyourprivacy = Angaben entfernt, um deinen Datenschutz zu schützen.
 
@@ -1453,7 +1453,7 @@ account.support.inprogress = läuft
 
 account.support.istillneedhelp = Ich brauche weiter Hilfe
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = ich verstehe, dass der Support übermittelte Angaben der Anfrage dauerhaft entfernt—einschließlich Betreff, Nachrichten, Dateien und der Arbeitsklassifikation. ein minimaler Abschlussmarker, die engen Datensätze zu Besitz und Schließung, die nötig sind, um ihn mir zu zeigen, und begrenzte Datensätze zu Zustellung und erneutem Versuch bleiben.
+account.support.iunderstandthatsupportservicepermanentlyremoves = ich verstehe, dass der Support die eingereichten Angaben zur Anfrage dauerhaft entfernt, einschließlich Betreff, Nachrichten, Dateien und interner Einstufung. übrig bleiben eine minimale Kennzeichnung als geschlossen, nur die Angaben zu Zuordnung und Abschluss, die nötig sind, um mir diese Kennzeichnung zu zeigen, und begrenzte Zustell- und Wiederholungsdaten.
 
 account.support.messages = Nachrichten
 
@@ -1503,7 +1503,7 @@ account.support.reviewrequestagain = Anfrage erneut prüfen
 
 account.support.reviewrequestbeforesendingit = prüfe die Anfrage, bevor du sie sendest.
 
-account.support.screenshotsandlogsareusedonlytriage = Bildschirmfotos und Protokolle werden nur zur Triage deiner Anfrage verwendet. sobald wir sie geprüft haben, werden die Dateien gelöscht und lassen sich nicht wiederherstellen. nachdem du sie übermittelt hast, sind sie hier nicht ansehbar und nicht herunterladbar. bis die Anfrage schließt, behalten wir nur eine kurze Triage-Zusammenfassung, nie die Dateien; das Schließen entfernt diese Zusammenfassung mit den übrigen Angaben der Anfrage.
+account.support.screenshotsandlogsareusedonlytriage = Bildschirmfotos und Protokolle nutzen wir nur zur ersten Einschätzung deiner Anfrage. nach der Prüfung löschen wir die Dateien. sie lassen sich dann nicht wiederherstellen. nach dem Senden kannst du sie hier weder ansehen noch herunterladen. bis zum Schließen der Anfrage behalten wir nur eine kurze Zusammenfassung der Einschätzung, nie die Dateien. beim Schließen entfernen wir die Zusammenfassung zusammen mit den übrigen Angaben der Anfrage.
 
 account.support.sendattachmentsagain = Anhänge erneut senden
 
@@ -1539,7 +1539,7 @@ account.support.thisrequestchangedbeforethisactioncould = diese Anfrage hat sich
 
 account.support.thissolvedit = das hat es gelöst
 
-account.support.thosefilesdonotmatchearlierbatch = diese Dateien stimmen nicht mit der früheren Gruppe überein. prüfe eine neue Anhang-Aktion.
+account.support.thosefilesdonotmatchearlierbatch = diese Dateien stimmen nicht mit der vorherigen Auswahl überein. prüfe den neuen Versuch, Dateien anzuhängen.
 
 account.support.tryagain = erneut versuchen
 
@@ -1571,7 +1571,7 @@ account.support.wecouldntloadclosedrequeststry = geschlossene Anfragen konnten n
 
 account.support.wecouldntloadyoursupportright = dein Support konnte gerade nicht geladen werden. versuch es bald noch einmal.
 
-account.support.weneedverifiedemailbeforeyoucan = wir brauchen eine überprüfte E-Mail, bevor du eine Anfrage öffnen kannst.
+account.support.weneedverifiedemailbeforeyoucan = du brauchst eine bestätigte E-Mail-Adresse, bevor du eine Anfrage öffnen kannst.
 
 account.support.whatsgoingon = was ist los?
 
@@ -1593,7 +1593,7 @@ account.supportdraft.reportfrom2 = Bericht von{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = dieser Bericht konnte für die Anmeldung nicht gespeichert werden. kopiere ihn unten, und füge ihn nach dem Anmelden in den Support ein.
 
-account.supportforms.working = wird gearbeitet…
+account.supportforms.working = in Bearbeitung…
 
 account.supportforms.yourversionsaretoolongkeepthem = deine Versionen sind zu lang. halte sie unter 8192 Bytes.
 
@@ -1607,11 +1607,11 @@ account.transparency.address = Adresse
 
 account.transparency.applied = beantragt
 
-account.transparency.approved = anerkannt
+account.transparency.approved = genehmigt
 
 account.transparency.atmostoncealertsforsolstoneme = höchstens einmal gesendete Hinweise auf DNS-Kapazitätsgrenzen von { $slot-1 }
 
-account.transparency.atmostonceclaimsforidentityfree = höchstens einmal gesendete Claims für das identitätsfreie Signal subscription.created
+account.transparency.atmostonceclaimsforidentityfree = Einträge, die das Signal subscription.created ohne Identitätsdaten auf höchstens einen Versand begrenzen
 
 account.transparency.authenticationcapabilitymetadata = Metadaten der Authentifizierungsfähigkeit
 
@@ -1629,7 +1629,7 @@ account.transparency.authenticationtransportmetadata = Authentifizierungs-Transp
 
 account.transparency.authenticatorfingerprint = Authenticator-Fingerabdruck
 
-account.transparency.backupsdeletedafterencryptedbackupended = Sicherungen, gelöscht nachdem die verschlüsselte Sicherung geendet hat
+account.transparency.backupsdeletedafterencryptedbackupended = nach Ende des Dienstes für verschlüsselte Sicherungen gelöschte Sicherungen
 
 account.transparency.boolean = Wahrheitswert
 
@@ -1651,7 +1651,7 @@ account.transparency.centstaxincluded = Cent, inklusive Steuern
 
 account.transparency.clearedatcompletion = beim Abschluss geleert
 
-account.transparency.completeddeletionrecordkeptwithoutanautomatic = abgeschlossener Löschdatensatz, behalten ohne automatischen Ablauf, nachdem Kennungs- und Wiederherstellungsfelder geleert sind
+account.transparency.completeddeletionrecordkeptwithoutanautomatic = Datensatz zur abgeschlossenen Löschung ohne automatisches Ablaufdatum, sobald die Felder zur Identifizierung und Wiederherstellung geleert sind
 
 account.transparency.completiontime = Abschlusszeitpunkt
 
@@ -1673,23 +1673,23 @@ account.transparency.derivedratelimitkey = abgeleiteter Ratenlimit-Schlüssel
 
 account.transparency.deviceandbrowserlabel = Geräte- und Browser-Bezeichnung
 
-account.transparency.downloadwhatsolpbcholds = herunterladen, was { $slot-1 } für dich hält
+account.transparency.downloadwhatsolpbcholds = herunterladen, was { $slot-1 } für dich gespeichert hat
 
-account.transparency.downloadwhatsolpbcholds2 = herunterladen, was { $slot-1 } für dich hält
+account.transparency.downloadwhatsolpbcholds2 = herunterladen, was { $slot-1 } für dich gespeichert hat
 
 account.transparency.eachtimejournalaskedforbackupaccess = jedes Mal, wenn ein Journal Sicherungszugang verlangt hat, und ob er gegeben wurde
 
 account.transparency.eachtimejournalaskedforconfidentialprocessing = jedes Mal, wenn ein Journal vertrauliche Verarbeitung verlangt hat, und ob sie gegeben wurde
 
-account.transparency.emailaddressesattachedyoursignin = E-Mail-Adressen an deiner Anmeldung
+account.transparency.emailaddressesattachedyoursignin = E-Mail-Adressen, die mit deiner Anmeldung verknüpft sind
 
 account.transparency.emaillookuphash = E-Mail-Nachschlage-Hash
 
 account.transparency.emails = E-Mails ·
 
-account.transparency.encryptedatrest = verschlüsselt im Ruhezustand
+account.transparency.encryptedatrest = bei der Speicherung verschlüsselt
 
-account.transparency.encryptedatrestshortenedfordisplay = verschlüsselt im Ruhezustand; für die Anzeige gekürzt
+account.transparency.encryptedatrestshortenedfordisplay = bei der Speicherung verschlüsselt, für die Anzeige gekürzt
 
 account.transparency.encryptedbackup = verschlüsselte Sicherung
 
@@ -1705,7 +1705,7 @@ account.transparency.hostnamereservationskeptafterdeletionsoan = Hostname-Reserv
 
 account.transparency.id = ID
 
-account.transparency.identifierfreecompletionverifier = identitätsfreier Abschlussprüfer
+account.transparency.identifierfreecompletionverifier = Wert ohne Kennung zur Prüfung des Abschlusses
 
 account.transparency.identifierfreedeletionreceiptkeptonlyuntil = identitätsfreier Löschungsbeleg, behalten nur bis zu seinem aufgezeichneten Ablauf
 
@@ -1745,7 +1745,7 @@ account.transparency.managesignin = Anmeldung verwalten
 
 account.transparency.managesignin2 = Anmeldung verwalten
 
-account.transparency.millisecondsclaimnotanexpiry = Millisekunden des Claims; kein Ablauf
+account.transparency.millisecondsclaimnotanexpiry = Zeitstempel des Eintrags in Millisekunden, ohne Ablaufdatum
 
 account.transparency.millisecondssinceunixepoch = Millisekunden seit der Unix-Epoche
 
@@ -1755,7 +1755,7 @@ account.transparency.nameyougavethispasskeyorits = der Name, den du diesem Passk
 
 account.transparency.networkaddresshash = Netzwerkadress-Hash
 
-account.transparency.noneheld = nichts gehalten.
+account.transparency.noneheld = nichts gespeichert.
 
 account.transparency.nopasskeys = keine Passkeys.
 
@@ -1779,7 +1779,7 @@ account.transparency.passkeys = Passkeys ·
 
 account.transparency.passkeysincludingrevokedpasskeys = Passkeys, einschließlich entzogener Passkeys
 
-account.transparency.peppereddigestthatsuppressesduplicatesend = gepfefferter Digest, der ein doppeltes Senden unterdrückt
+account.transparency.peppereddigestthatsuppressesduplicatesend = Hash mit zusätzlichem Geheimwert, der einen doppelten Versand verhindert
 
 account.transparency.permanenthostnamereservationwithnoaccountjoin = dauerhafte Hostname-Reservierung ohne Anmeldungsverknüpfung nach der Löschung
 
@@ -1809,7 +1809,7 @@ account.transparency.reservationcreationtimeremainswithpermanentlabel = der Zeit
 
 account.transparency.retainedattemptcount = behaltene Versuchsanzahl
 
-account.transparency.retainedbackupemptyobservation = behaltene Beobachtung einer leeren Sicherung
+account.transparency.retainedbackupemptyobservation = gespeicherte Prüfung, dass keine Sicherung mehr vorhanden ist
 
 account.transparency.retainedbackupsafetyobservation = behaltene Sicherheitsbeobachtung der Sicherung
 
@@ -1817,9 +1817,9 @@ account.transparency.retainedbillingdeletionattempttime = behaltener Zeitpunkt d
 
 account.transparency.retainedbillingdeletiondisposition = behaltene Verfügung über die Abrechnungslöschung
 
-account.transparency.retainedcancellationboundary = behaltene Kündigungsgrenze
+account.transparency.retainedcancellationboundary = gespeicherte Frist zum Abbrechen der Löschung
 
-account.transparency.retainedcancellationtime = behaltener Kündigungszeitpunkt
+account.transparency.retainedcancellationtime = gespeicherter Zeitpunkt des Abbruchs
 
 account.transparency.retainedcompletiontime = behaltener Abschlusszeitpunkt
 
@@ -1849,7 +1849,7 @@ account.transparency.revoked2 = entzogen { $date }
 
 account.transparency.revoked3 = widerrufen
 
-account.transparency.rotated = rotiert
+account.transparency.rotated = ausgewechselt
 
 account.transparency.scout = scout
 
@@ -1881,7 +1881,7 @@ account.transparency.solstoneservices = solstone-Dienste
 
 account.transparency.stableidentifier = stabile Kennung
 
-account.transparency.stripecheckoutreference = { $slot-1 }-Checkout-Referenz
+account.transparency.stripecheckoutreference = { $slot-1 }-Kassenreferenz
 
 account.transparency.stripecustomerreference = { $slot-1 }-Kundenreferenz
 
@@ -1889,7 +1889,7 @@ account.transparency.stripeinvoicereference = { $slot-1 }-Rechnungsreferenz
 
 account.transparency.stripesubscriptionreference = { $slot-1 }-Abo-Referenz
 
-account.transparency.structureiscommitmentwhatweholdfor = die Struktur ist die Bindung: was wir für eine Anmeldung halten, erscheint hier, und wenn wir dich nicht kennen, gibt es nichts aufzulisten.
+account.transparency.structureiscommitmentwhatweholdfor = die Zusage steckt in der Struktur: hier siehst du, was wir für eine Anmeldung speichern. wenn wir dich nicht kennen, gibt es hier nichts aufzulisten.
 
 account.transparency.subscriptionsyouwithdrewfromwithin14days = Abos, die du innerhalb von 14 Tagen widerrufen hast
 
@@ -1943,7 +1943,7 @@ account.transparency.wedonthaveanythingaboutyou = wir haben nichts über dich
 
 account.transparency.whenyouaskedforservicestartright = als du darum gebeten hast, dass ein Dienst sofort startet
 
-account.transparency.whetheritendedthesubscriptionthedayitwasmade = ob es das Abo an dem Tag beendet hat, an dem es abgeschlossen wurde
+account.transparency.whetheritendedthesubscriptionthedayitwasmade = ob die Kündigung das Abo am Tag der Kündigung beendet hat
 
 account.transparency.whetheritendsattheendofthepaidperiod = ob es am Ende des bezahlten Zeitraums endet
 
