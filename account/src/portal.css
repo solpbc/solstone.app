@@ -544,7 +544,7 @@ input.code {
 .reclaim-steps li > p { margin: 0 0 6px; }
 .reclaim-cmd {
   display: flex; gap: 10px; align-items: flex-start;
-  background: var(--hover-fill); border: 1px solid var(--hairline); border-radius: 8px;
+  background: var(--hover-fill); border: 1px solid var(--hairline); border-radius: var(--radius-sm);
   padding: 10px 12px;
 }
 .reclaim-cmd code {
