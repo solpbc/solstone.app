@@ -524,8 +524,6 @@ account.passkeylanding.passkeysigninfaileduseyouremailinstead = no se pudo inici
 
 account.passkeys.addapasskey = agregar una llave de acceso
 
-account.passkeys.confirmremoval = ¿quitar esta llave de acceso?
-
 account.passkeys.devicename = nombre del dispositivo
 
 account.passkeys.devicenameoptional = nombre del dispositivo (opcional)
@@ -870,9 +868,21 @@ account.portal.yoursignin = tu acceso
 
 account.push.youhavenewnotification = tienes una notificación nueva.
 
+account.renewal.foundersolpbc = fundador, { $slot-1 }
+
+account.renewal.jer = jer
+
 account.renewal.plusanysalestax = más el impuesto sobre ventas que corresponda
 
 account.renewal.taxincluded = impuestos incluidos
+
+account.renewal.thankyouforyourservicesubscription = ¡gracias por tu suscripción a { $slot-1 }!
+
+account.renewal.thankyoufromjer = gracias, de parte de jer
+
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = agradecemos que seas parte de nuestra misión de darles a todas las personas un lugar seguro para sus recuerdos digitales.
+
+account.renewal.yourjournalisalwaysprivateonlyyours = tu diario es siempre privado, solo tuyo.
 
 account.scout.apply = enviar solicitud
 
@@ -1354,8 +1364,6 @@ account.signin.backhome = volver al inicio
 
 account.signin.codesentto = código enviado a
 
-account.signin.confirmotherdevicessignout = ¿cerrar sesión en todos los demás dispositivos?
-
 account.signin.currentdevice = dispositivo actual
 
 account.signin.devicesandphonescurrentlysignedinmanage = los dispositivos y teléfonos que actualmente tienen la sesión iniciada para gestionar tus servicios. cierra la sesión en cualquiera de ellos. el actual permanece.
@@ -1806,6 +1814,8 @@ account.transparency.refused = rechazado
 
 account.transparency.relaysrecordforyourjournalcouldn = no se pudo cargar el registro del servidor de retransmisión para tu diario justo ahora. recarga para volver a intentarlo.
 
+account.transparency.renewalconfirmation = confirmación de renovación
+
 account.transparency.renewalnoticessentyou = avisos de renovación que te enviamos
 
 account.transparency.renews = se renueva
@@ -1902,6 +1912,8 @@ account.transparency.supportrequests = solicitudes de soporte
 
 account.transparency.terminalcompletionstate = estado terminal de finalización
 
+account.transparency.thankyounote = nota de agradecimiento
+
 account.transparency.timestamplastcapacityalertwithnoaccount = marca de tiempo de la última alerta de capacidad sin id de cuenta, id de instancia ni etiqueta
 
 account.transparency.to = a
@@ -1973,3 +1985,345 @@ account.transparency.yoursupportpage = tu página de soporte
 account.transparency.yoursupportrequestsareheldbythesupportservicew = el servicio de soporte guarda tus solicitudes. { $slot-1 } lo opera por separado. puedes ver tus solicitudes en
 
 account.withdrawal.back = atrás
+
+account.backuperase.acksolecopy = entiendo que cualquier original anterior que se conserve solo en la copia de seguridad seleccionada se eliminará de forma definitiva.
+
+account.backuperase.backtobackupcta = volver a copia de seguridad cifrada
+
+account.backuperase.beaterasedbody = cada punto de restauración y cualquier original anterior que se conserve solo en la copia de seguridad seleccionada se eliminarán de forma definitiva. { $slot-1 } no puede revisar tu computadora para ver si queda otra copia.
+
+account.backuperase.beaterasedtitle = eliminación definitiva
+
+account.backuperase.beatsafelapsedmany = tus otras copias de seguridad cifradas, tus diarios en tus dispositivos y tu acceso quedan intactos.
+
+account.backuperase.beatsafelapsedone = tu diario en tus dispositivos y tu acceso quedan intactos.
+
+account.backuperase.beatsafepaidmany = tus otras copias de seguridad cifradas, tus diarios en tus dispositivos, tu suscripción y tu acceso quedan intactos.
+
+account.backuperase.beatsafepaidone = tu diario en tus dispositivos queda intacto. eliminar la copia de seguridad no cancela tu suscripción a copia de seguridad cifrada ni cierra tu acceso.
+
+account.backuperase.beatsafescoutmany = tus otras copias de seguridad cifradas, tus diarios en tus dispositivos, tu acceso de scout y tu acceso al portal quedan intactos.
+
+account.backuperase.beatsafescoutone = tu diario en tus dispositivos queda intacto. eliminar la copia de seguridad deja intactos tu acceso de scout y tu acceso al portal.
+
+account.backuperase.beatsafetitle = qué queda intacto
+
+account.backuperase.beattimingbody = las nuevas copias de seguridad y restauraciones de ese diario se detienen de inmediato. después se limpia el almacenamiento y se verifica cuando queda vacío el espacio que ocupaba esa copia de seguridad.
+
+account.backuperase.beattimingtitle = cómo termina la eliminación
+
+account.backuperase.billingstillonpaidnoneleft = tu suscripción a copia de seguridad cifrada sigue activa. si no planeas hacer una copia de seguridad de un diario, puedes cancelar tu suscripción con "cancel contracts here" en la página de copia de seguridad cifrada.
+
+account.backuperase.billingstillonpaidothersleft = tus otras copias de seguridad cifradas y tu suscripción a copia de seguridad cifrada siguen activas.
+
+account.backuperase.billingstillonscout = tu acceso de scout y tu diario en tus dispositivos quedan intactos.
+
+account.backuperase.checkstatuscta = revisar el estado
+
+account.backuperase.confirmheading = eliminar copia de seguridad cifrada
+
+account.backuperase.emptystate = { $slot-1 } no guarda ninguna copia de seguridad cifrada en este momento.
+
+account.backuperase.erasingbody = se detuvieron las nuevas copias de seguridad y restauraciones de ese diario. { $slot-1 } está eliminando los bloques cifrados y marcará la copia de seguridad como eliminada cuando verifique que su almacenamiento está vacío.
+
+account.backuperase.erasingdetailsbody = si ese diario estuvo en línea hace poco, el acceso al almacenamiento que ya recibió puede seguir vigente hasta 72 horas. { $slot-1 } elimina los bloques cifrados y las cargas sin terminar, espera a que termine cualquier período de acceso activo y hace una revisión final para confirmar que el almacenamiento quedó vacío antes de marcar la limpieza como verificada.
+
+account.backuperase.erasingdetailssummary = por qué la verificación puede tardar hasta 72 horas
+
+account.backuperase.erasingheading = eliminando copia de seguridad cifrada
+
+account.backuperase.erasingheadline = se inició la eliminación de la copia de seguridad cifrada del diario { $instanceId }
+
+account.backuperase.erraccountdeletionactive = el cierre de tu acceso ya está programado y eliminará las copias de seguridad cifradas que se guardan con ese acceso. revisa el estado del cierre de tu acceso.
+
+account.backuperase.errackrequired = antes de continuar, confirma que entiendes que los originales anteriores que se conservan solo en la copia de seguridad seleccionada se eliminarán de forma definitiva.
+
+account.backuperase.errerasureunavailable = la eliminación de copias de seguridad no está disponible en este momento. no se eliminó nada. vuelve a intentarlo más tarde.
+
+account.backuperase.errpasskeycancelled = se canceló la verificación de la llave de acceso. no se eliminó nada. vuelve a intentarlo cuando quieras.
+
+account.backuperase.errpasskeytoonewboth = tu acceso ya no tiene una llave de acceso registrada antes de que comenzaran las copias de seguridad, el { $startedTime }. no se eliminó nada. usa la clave de recuperación de esa copia de seguridad.
+
+account.backuperase.errpasskeytoonewonly = tu acceso ya no tiene una llave de acceso registrada antes de que comenzaran las copias de seguridad, el { $startedTime }. no se eliminó nada. vuelve a cargar la página para ver las demás opciones.
+
+account.backuperase.errpasskeyunavailableboth = tu navegador no pudo terminar de verificar la llave de acceso. no se eliminó nada. intenta con otro dispositivo que tenga una llave de acceso anterior o usa la clave de recuperación.
+
+account.backuperase.errpasskeyunavailableonly = tu navegador no pudo terminar de verificar la llave de acceso. no se eliminó nada. intenta con otro dispositivo que tenga una llave de acceso anterior.
+
+account.backuperase.errratelimited = demasiados intentos en poco tiempo. no se eliminó nada. espera un momento y vuelve a intentarlo.
+
+account.backuperase.errrecoverykeymalformed = la clave de recuperación debe tener 64 caracteres. revisa la clave y vuelve a intentarlo. no se envió nada.
+
+account.backuperase.errrecoverykeymismatch = esa clave de recuperación no corresponde al diario { $instanceId }. no se eliminó nada. revisa que hayas elegido el diario correcto y escrito su clave de recuperación actual, y vuelve a intentarlo.
+
+account.backuperase.errstateconflict = el estado de esa copia de seguridad cambió mientras confirmabas. vuelve a cargar la página para ver su estado actual.
+
+account.backuperase.errstorageunavailable = { $slot-1 } no pudo verificar esa copia de seguridad en el almacenamiento en este momento. no se eliminó nada. vuelve a intentarlo en un momento.
+
+account.backuperase.ineligibleclosedistinction = cerrar por completo tu acceso y tus servicios sigue su propio calendario. termina todos los servicios y elimina todas las copias de seguridad cifradas que { $slot-1 } guarda para tu acceso. por esta vía no puedes eliminar solo la copia de seguridad de un diario.
+
+account.backuperase.ineligiblecomputerbody = mientras la cobertura esté activa, abre la página de copia de seguridad de ese diario para desactivar y eliminar la copia. tu diario revisa si hay originales anteriores que se conservan solo en la copia de seguridad antes de que se elimine nada.
+
+account.backuperase.ineligiblecomputertitle = si todavía tienes la computadora donde funciona ese diario
+
+account.backuperase.ineligibleheading = la eliminación inmediata de esa copia de seguridad no está disponible aquí
+
+account.backuperase.ineligiblelapsealreadylapsed = tu cobertura de copia de seguridad cifrada terminó el { $lapsedDate }. a menos que vuelvas a suscribirte, todas las copias de seguridad cifradas que { $slot-1 } guarda para tu acceso se eliminarán automáticamente después del { $erasesOn }.
+
+account.backuperase.ineligiblelapsepaidmany = si cancelas tu suscripción, todas las copias de seguridad cifradas que { $slot-1 } guarda para tu acceso se eliminan 30 días después de que termine la cobertura. al cancelar no puedes eliminar una sola copia de seguridad y mantener activas las demás.
+
+account.backuperase.ineligiblelapsepaidone = si cancelas tu suscripción, { $slot-1 } conserva la copia de seguridad durante 30 días después de que termine la cobertura y luego la elimina automáticamente.
+
+account.backuperase.ineligiblelapsesecondaryscout = la copia de seguridad cifrada sigue activa mientras tengas la aprobación como scout. los 30 días para la eliminación empiezan cuando termina el acceso de scout. cancelar una suscripción de pago tampoco inicia ese plazo.
+
+account.backuperase.ineligiblelapsetitle = eliminación automática 30 días después de que termine la cobertura
+
+account.backuperase.ineligibleoptionsheading = qué más puedes hacer
+
+account.backuperase.ineligiblereason = para eliminar una copia de seguridad de inmediato, necesitas una llave de acceso registrada antes de que comenzaran las copias o que esté configurada la eliminación con la clave de recuperación de esa copia. { $slot-1 } no puede confirmar ninguna de las dos opciones para el diario { $instanceId }.
+
+account.backuperase.ineligiblereasonunknownstart = { $slot-1 } no pudo confirmar cuándo empezaron las copias de seguridad del diario { $instanceId }. la eliminación con la clave de recuperación no está configurada para esa copia, así que la eliminación inmediata no está disponible aquí.
+
+account.backuperase.ineligiblerestorebody = mientras la cobertura esté activa, puedes instalar { $slot-1 } en otra computadora para restaurar tu diario con tu clave de recuperación. restaurar tu diario no elimina la copia de seguridad que guarda { $slot-2 }.
+
+account.backuperase.ineligiblerestoretitle = si tienes la clave de recuperación
+
+account.backuperase.ineligiblewhybody = un acceso con solo correo electrónico, o con una llave de acceso agregada después de que comenzaron las copias de seguridad, no demuestra que tengas control independiente de tu buzón. { $slot-1 } requiere una prueba más sólida para eliminar una copia de seguridad de inmediato.
+
+account.backuperase.ineligiblewhysummary = por qué no basta confirmar el correo electrónico
+
+account.backuperase.keepbackupcta = conservar copia de seguridad
+
+account.backuperase.keycta = eliminar copia de seguridad con clave de recuperación
+
+account.backuperase.keyfieldhint = letras y números en grupos de 4 caracteres. los espacios y las mayúsculas no importan.
+
+account.backuperase.keyfieldlabel = clave de recuperación de 64 caracteres
+
+account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
+
+account.backuperase.keyintrobrowser = escribe la clave de recuperación actual de 64 caracteres de esa copia de seguridad. tu navegador firma una verificación de un solo uso en tu dispositivo y nunca envía la clave a { $slot-1 }.
+
+account.backuperase.keyonlyemailonly = tu acceso no tiene una llave de acceso registrada antes de que comenzaran las copias de seguridad, el { $startedTime }, así que necesitas la clave de recuperación para eliminar la copia de inmediato.
+
+account.backuperase.keyonlynewerpasskey = ninguna de tus llaves de acceso se registró antes de que comenzaran las copias de seguridad, el { $startedTime }. necesitas la clave de recuperación para eliminar la copia de inmediato.
+
+account.backuperase.keyonlyunknownstart = { $slot-1 } no pudo confirmar cuándo empezaron las copias de seguridad de ese diario, así que no puedes eliminarlas con una llave de acceso. usa la clave de recuperación.
+
+account.backuperase.keyprogresscount = { $count } de 64 caracteres
+
+account.backuperase.keyprogressready = 64 de 64 caracteres · todo listo para firmar en tu dispositivo
+
+account.backuperase.keytitle = clave de recuperación
+
+account.backuperase.keytrustbody = tu navegador usa la clave de recuperación solo para firmar una solicitud de un solo uso y luego borra el campo. la clave nunca se envía por la red. las páginas web ejecutan código que { $slot-1 } sirve desde { $slot-2 }, así que escribe la clave de recuperación solo si confías en que ese código firme en tu dispositivo.
+
+account.backuperase.keytrustsummary = cómo se queda tu clave de recuperación en tu dispositivo
+
+account.backuperase.lapsedrowmeta = eliminación automática programada para después del { $erasesOn }
+
+account.backuperase.legacynokeybody = la eliminación con la clave de recuperación todavía no está configurada para esa copia de seguridad. ese diario no registró una verificación de clave de recuperación con { $slot-1 }.
+
+account.backuperase.legacynokeysummary = por qué aquí no se muestra la opción de usar una clave de recuperación
+
+account.backuperase.listheading = copias de seguridad que guarda { $slot-1 }
+
+account.backuperase.listleadmany = elige un diario abajo para eliminar solo su copia cifrada. eliminar una copia de seguridad deja intactas las demás, cualquier suscripción a copia de seguridad cifrada y tus diarios en tus dispositivos.
+
+account.backuperase.listleadone = eliminar una copia de seguridad quita solo esa copia cifrada. no cancela ninguna suscripción a copia de seguridad cifrada ni cambia tu diario en tus dispositivos.
+
+account.backuperase.listunavailable = { $slot-1 } no pudo cargar tus copias de seguridad cifradas en este momento. vuelve a cargar la página en un momento para intentarlo de nuevo.
+
+account.backuperase.metaaccepted = inicio
+
+account.backuperase.metacleanup = limpieza del almacenamiento
+
+account.backuperase.metacleanupinprogress = en curso
+
+account.backuperase.metaconfirmedwith = método
+
+account.backuperase.metaprooflapse = 30 días tras el vencimiento
+
+account.backuperase.metaproofpasskey = llave de acceso anterior
+
+account.backuperase.metaproofrecoverykey = clave de recuperación
+
+account.backuperase.metaverifiedempty = almacenamiento vacío verificado
+
+account.backuperase.newerpasskeybody = si un acceso solo tenía correo electrónico cuando comenzaron las copias de seguridad, cualquiera que acceda a ese correo podría agregar después una llave de acceso. exigir una llave de acceso registrada antes de que comenzaran las copias, o la clave de recuperación de la copia, impide que alguien que solo tiene acceso a tu correo elimine una copia de seguridad de inmediato.
+
+account.backuperase.newerpasskeysummary = por qué una llave de acceso más reciente no puede eliminar esa copia de seguridad
+
+account.backuperase.passkeycta = eliminar copia de seguridad con llave de acceso
+
+account.backuperase.passkeydetailmany = puedes confirmar con cualquiera de las { $count } llaves de acceso registradas antes del { $startedTime }.
+
+account.backuperase.passkeydetailone = registrada el { $passkeyTime }, antes de que comenzaran las copias de seguridad el { $startedTime }.
+
+account.backuperase.passkeytitle = llave de acceso anterior
+
+account.backuperase.pillerased = eliminada
+
+account.backuperase.pillerasing = eliminando
+
+account.backuperase.proofbothheading = confirma con una llave de acceso anterior o con tu clave de recuperación
+
+account.backuperase.proofbothintro = para eliminar una copia de seguridad de inmediato necesitas una prueba que no dependa solo de tu inicio de sesión por correo electrónico.
+
+account.backuperase.proofkeyonlyheading = confirma con la clave de recuperación de esa copia de seguridad
+
+account.backuperase.proofpasskeyonlyheading = confirma con una llave de acceso anterior
+
+account.backuperase.proofpasskeyonlyintro = usa una llave de acceso registrada antes de que comenzaran las copias de seguridad, el { $startedTime }, para eliminar de inmediato la copia seleccionada.
+
+account.backuperase.rowdetailnostart = fecha de inicio sin registrar
+
+account.backuperase.rowdetailnostartseen = fecha de inicio sin registrar · última vez en línea: { $lastSeen }
+
+account.backuperase.rowdetailstarted = inicio: { $startedDate }
+
+account.backuperase.rowdetailstartedseen = inicio: { $startedDate } · última vez en línea: { $lastSeen }
+
+account.backuperase.rowerasearia = eliminar copia de seguridad cifrada del diario { $instanceId }
+
+account.backuperase.rowerasecta = eliminar…
+
+account.backuperase.roweraseddetail = almacenamiento vacío verificado el { $verifiedTime }
+
+account.backuperase.rowerasingdetail = inicio: { $acceptedTime } · limpieza del almacenamiento en curso
+
+account.backuperase.rowviewreceiptcta = recibo
+
+account.backuperase.rowviewstatuscta = estado
+
+account.backuperase.stillhavecomputer = mientras la cobertura esté activa, si todavía tienes la computadora donde funciona ese diario, abre su página de copia de seguridad para desactivarla y eliminarla desde ahí. tu diario puede revisar si hay originales anteriores que solo existen en la copia de seguridad antes de que se elimine nada.
+
+account.backuperase.timingdisclosurebody = cuando confirmes, se interrumpe de inmediato cualquier acceso nuevo a la copia de seguridad. si ese diario estuvo en línea hace poco, el acceso al almacenamiento que ya recibió puede seguir vigente hasta 72 horas. por eso, { $slot-1 } elimina los bloques cifrados y las cargas sin terminar y verifica que el almacenamiento de esa copia quede vacío después de que termine ese plazo.
+
+account.backuperase.timingdisclosuresummary = cuándo queda vacío el almacenamiento
+
+account.backuperase.transparencynote = en la sección de transparencia de datos aparece un registro de la eliminación.
+
+account.backuperase.verifiedbody = se eliminaron todos los bloques cifrados y las cargas sin terminar de esa copia de seguridad y se verificó que su almacenamiento está vacío.
+
+account.backuperase.verifiedheading = copia de seguridad cifrada eliminada
+
+account.backuperase.verifiedheadline = se eliminó la copia de seguridad cifrada del diario { $instanceId } del almacenamiento de { $slot-1 }
+
+account.backuperase.whathappensheading = qué pasa si continúas
+
+account.services.backupretentionlapsed = la cobertura de copia de seguridad cifrada terminó el { $date }. { $slot-1 } conserva tus copias de seguridad cifradas hasta el { $erasesOn } y luego las elimina automáticamente. vuelve a suscribirte antes de esa fecha para conservarlas o consulta abajo las opciones de eliminación.
+
+account.services.backupretentionpaid = si cancelas tu suscripción a copia de seguridad cifrada, se detiene la facturación. { $slot-1 } conserva tus copias de seguridad cifradas durante 30 días después de que termine la cobertura. vuelve a suscribirte dentro de esos 30 días para conservarlas. al terminar ese plazo, se eliminan todas las copias de seguridad cifradas que { $slot-2 } guarda para tu acceso. en ambos casos, tu diario en tus dispositivos queda intacto.
+
+account.services.backupretentionpaidscout = si cancelas tu suscripción de pago, se detiene la facturación. el acceso gratuito de scout mantiene activas tus copias de seguridad cifradas hasta que termine. eliminar una copia de seguridad no detiene la facturación.
+
+account.services.backupretentionscout = gratis mientras tengas la aprobación como scout. eliminar una copia de seguridad cifrada deja activo tu acceso de scout y mantiene intacto tu diario en tus dispositivos.
+
+account.services.cancelencryptedbackup = cancelar copia de seguridad cifrada
+
+account.transparency.accepted = aceptado
+
+account.transparency.method = método
+
+account.transparency.verifiedempty = almacenamiento vacío verificado
+
+account.passkeys.confirmremoval = ¿quitar esta llave de acceso?
+
+account.signin.confirmotherdevicessignout = ¿cerrar sesión en todos los demás dispositivos?
+
+account.closurebackup.ruleline = cerrar tu acceso elimina una copia de seguridad cifrada solo cuando confirmas con una llave de acceso que agregaste antes de que empezara esa copia. en los demás casos, { $slot-1 } la guarda durante 30 días después de que confirmes para que puedas recuperarla con tu correo electrónico si otra persona cerró tu acceso.
+
+account.closurebackup.medialine = si trasladabas contenido multimedia a una copia de seguridad, esa copia es la única que guarda ese contenido. restáuralo en tus dispositivos antes de confirmar.
+
+account.closurebackup.reviewheading = qué se cierra y cuándo
+
+account.closurebackup.reviewlead = tus servicios se detienen cuando confirmas. tu acceso se cierra y cualquier suscripción termina 72 horas después. hasta entonces puedes conservar tu acceso.
+
+account.closurebackup.listheading = tus copias de seguridad cifradas
+
+account.closurebackup.rowclosesreview = se elimina cuando se cierra tu acceso
+
+account.closurebackup.rowkeptreview = se conserva durante 30 días después de que confirmes y luego se elimina
+
+account.closurebackup.rowclosesat = se elimina cuando se cierra tu acceso, el { $deadline }
+
+account.closurebackup.rowkeptuntil = se conserva hasta el { $until } y luego se elimina
+
+account.closurebackup.keptwhy = la copia de seguridad se conserva si confirmas solo con el correo electrónico o con una llave de acceso agregada después de que empezara esa copia. cualquiera que entre a tu correo podría cerrar tu acceso, así que { $slot-1 } conserva esa copia de seguridad cifrada durante 30 días.
+
+account.closurebackup.keptreclaim = cuando se cierre tu acceso, puedes recuperarla confirmando una dirección de correo electrónico de tu acceso. eso no vuelve a abrir tu acceso ni reactiva ninguna suscripción.
+
+account.closurebackup.keptsooner = para eliminar antes una copia de seguridad que se conserva, puedes usar su clave de recuperación antes de cerrar tu acceso, si está configurada para esa copia:
+
+account.closurebackup.keptsoonerlink = eliminar una copia de seguridad cifrada
+
+account.closurebackup.keptafterclose = cuando se cierre tu acceso, puedes recuperar una copia de seguridad que se conserva confirmando una dirección de correo electrónico de tu acceso.
+
+account.closurebackup.reclaimlink = recuperar una copia de seguridad cifrada
+
+account.reclaim.landinglink = recuperar una copia de seguridad cifrada de un acceso cerrado
+
+account.reclaim.title = recuperar una copia de seguridad cifrada
+
+account.reclaim.lead = cuando se cierra un acceso solo con el correo electrónico o con una llave de acceso agregada después de que empezara una copia de seguridad, { $slot-1 } conserva esa copia cifrada durante 30 días. para recuperarla, confirma una dirección de correo que figuraba en ese acceso.
+
+account.reclaim.costs = recuperar una copia de seguridad es gratis. eso no vuelve a abrir el acceso anterior ni reactiva ninguna suscripción.
+
+account.reclaim.listlead = estas copias de seguridad cifradas se conservan para el correo electrónico que confirmaste. para guardar una necesitas una computadora en la que puedas abrir una terminal.
+
+account.reclaim.rowkept = se conserva hasta el { $until }
+
+account.reclaim.getaccess = descargar archivo de acceso
+
+account.reclaim.getaccessaria = descargar un archivo de acceso para la copia de seguridad cifrada del diario { $instanceId }
+
+account.reclaim.empty = no se conserva ninguna copia de seguridad cifrada para el correo electrónico que confirmaste. solo se conserva una durante 30 días si se cerró un acceso solo con el correo electrónico o con una llave de acceso agregada después de que empezara esa copia.
+
+account.reclaim.listunavailable = no se pudieron cargar las copias de seguridad que se conservan. vuelve a cargar la página en un momento para intentarlo de nuevo.
+
+account.reclaim.stepsheading = guardarla en una computadora
+
+account.reclaim.filedownloaded = tu archivo de acceso se descargó como { $file }. solo permite leer esta copia de seguridad cifrada y funciona hasta el { $expires }. puedes descargar uno nuevo aquí hasta el { $until }.
+
+account.reclaim.downloadagain = volver a descargar
+
+account.reclaim.step1 = instala rclone y restic en la computadora:
+
+account.reclaim.step2 = en una terminal, desde la carpeta que contiene el archivo de acceso, guarda una copia cifrada completa:
+
+account.reclaim.step3 = luego restaura la carpeta de tu diario desde esa copia. cuando restic pida una contraseña, escribe la clave de recuperación de la copia de seguridad en mayúsculas y sin espacios.
+
+account.reclaim.keystays = la copia se mantiene cifrada y solo se abre con su clave de recuperación. escribes la clave en tu computadora, así que nunca llega a { $slot-1 }.
+
+account.reclaim.copy = copiar
+
+account.reclaim.copied = copiado
+
+account.reclaim.errexpired = venció la confirmación de tu correo electrónico. vuelve a confirmarlo para continuar.
+
+account.reclaim.errgone = esa copia de seguridad ya no se conserva. es posible que hayan pasado los 30 días.
+
+account.reclaim.errunavailable = no se pudo crear el archivo de acceso en este momento. vuelve a intentarlo en unos minutos.
+
+account.reclaim.confirmagain = volver a confirmar tu correo electrónico
+
+account.closurebackup.rowerasing = en proceso de eliminación desde el { $date }
+
+account.reclaim.filedownloadedlast = tu archivo de acceso se descargó como { $file }. solo permite leer esta copia de seguridad cifrada y funciona hasta el { $expires }, cuando terminan los 30 días de la copia.
+
+account.enable.restoreupdateheading = tu diario necesita una actualización para restaurar
+
+account.enable.restoreupdatebody = esta versión del diario no puede restaurar una copia de seguridad cifrada que opera { $slot-1 }. actualiza el diario en la computadora donde vas a restaurar y vuelve a iniciar la restauración desde tu diario.
+
+account.enable.restoreupdatelink = obtener la versión más reciente de solstone
+
+account.reclaim.emptyclosing = si iniciaste el cierre de ese acceso hace menos de 72 horas, todavía sigue abierto. sus copias de seguridad se muestran aquí cuando se cierre. vuelve después del cierre o inicia sesión para conservar tu acceso:
+
+account.reclaim.signinlink = iniciar sesión
+
+account.reclaim.keepsummary = seguir usando esta copia de seguridad cifrada (opcional)
+
+account.reclaim.keepbody = después de restaurar, inicia sesión aquí en el navegador de la computadora donde restauraste tu diario, con el mismo correo electrónico, y configura una suscripción a copia de seguridad cifrada en ese acceso. luego vuelve a confirmar tu correo en esta página y, en un plazo de 10 minutos, activa la copia de seguridad cifrada desde el diario restaurado. la copia de seguridad que se conservó continuará desde el diario restaurado con su historial. el acceso anterior y su facturación seguirán cerrados.
+
+account.reclaim.step4 = luego, con el diario instalado, configúralo como tu diario. dentro de esa carpeta, tu diario está en la ruta que tenía en la computadora anterior, así que agrega el resto de esa ruta después de la última / antes de ejecutar el comando. en una mac, selecciona "abrir terminal de administración" en el menú journal de la app del diario y ve a la carpeta que contiene el archivo de acceso antes de ejecutar el comando.
