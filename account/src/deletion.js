@@ -55,7 +55,6 @@ import {
   renderDeletionUnavailablePage,
 } from './html.js';
 import { applyDeletionHold, markKeepRestoreOwed, restoreAfterKeep } from './deletion-hold.js';
-import { closureBackupSchedule } from './spb-closure.js';
 import { checkDeletionReadiness } from './deletion-readiness.js';
 import { originAllowed } from './index.js';
 import { rateBucketFamily } from './owner-data-inventory.js';
@@ -272,23 +271,25 @@ export async function closureReviewSchedule(env, { accountId, sessionIdHash, now
   return closureBackupSchedule(env, accountId, { signingPasskeyCreatedAt, requestedAt: nowMs });
 }
 
-// After confirmation the schedule is what was frozen then: a backup with a recovery record is
-// kept until that record's date, and every other backup goes with the sign-in.
+// After confirmation: the same schedule under the stored signer and request time, reconciled
+// with what was frozen. A backup is kept only where a recovery record exists, until that record's
+// date; a closure frozen before the recovery window keeps the schedule it was confirmed under.
 export async function storedClosureSchedule(env, row) {
   if (!row) return [];
-  const [bindings, holds] = await Promise.all([
-    listSpbBindings(env.DB, row.account_id),
-    env.DB.prepare('SELECT instance_id, available_until FROM spb_closure_backups WHERE operation_id = ? ORDER BY instance_id')
-      .bind(row.operation_id).all().then((result) => result?.results || []).catch(() => []),
+  const [schedule, holds] = await Promise.all([
+    closureBackupSchedule(env, row.account_id, {
+      signingPasskeyCreatedAt: row.signing_passkey_created_at ?? null,
+      requestedAt: row.requested_at,
+    }),
+    env.DB.prepare('SELECT instance_id, available_until FROM spb_closure_backups WHERE operation_id = ?')
+      .bind(row.operation_id).all().then((result) => result?.results || []),
   ]);
   const kept = new Map(holds.map((hold) => [hold.instance_id, Number(hold.available_until)]));
-  const schedule = bindings
-    .filter((binding) => !kept.has(binding.instance_id))
-    .map((binding) => ({ instance_id: binding.instance_id, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at }));
-  for (const [instanceId, until] of kept) {
-    schedule.push({ instance_id: instanceId, disposition: 'protected', deadline_at: until });
-  }
-  return schedule.sort((a, b) => a.instance_id.localeCompare(b.instance_id));
+  return schedule.map((entry) => {
+    if (kept.has(entry.instance_id)) return { ...entry, disposition: 'protected', deadline_at: kept.get(entry.instance_id) };
+    if (entry.disposition === 'protected') return { ...entry, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at };
+    return entry;
+  });
 }
 
 async function safeStoredSchedule(env, row) {

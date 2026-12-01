@@ -170,6 +170,11 @@ describe('getting back a kept encrypted backup', () => {
     const script = body.slice(body.lastIndexOf('<script>'));
     expect(script).toContain("'session_token = ' + a.session_token");
     expect(script).toContain('download(current.file, current.text)');
+    // The journal snapshot, not a newer offload archive in the same repository.
+    expect(script).toContain("' restore latest --tag= --target '");
+    expect(script).toContain("'solstone journal setup --accept-existing-journal --journal '");
+    expect(body).toContain('id="reclaim-cmd-setup"');
+    expect(body).toContain('data-reclaim-keep');
     expect(script).not.toMatch(/textContent\s*=[^;]*secret_access_key/);
     expect(body).not.toMatch(/<input[^>]*recovery/i);
   });
@@ -179,7 +184,7 @@ describe('getting back a kept encrypted backup', () => {
   });
 
   it('a journal too old to restore gets the update notice with the download page', async () => {
-    const url = 'https://services.solstone.app/enable/spb?nonce=ABCDEFGHJKMNPQRS&intent=restore';
+    const url = `https://services.solstone.app/enable/backup?nonce=${'4'.repeat(52)}&intent=restore`;
     const response = await worker.fetch(new Request(url), makeTestEnv());
     const body = await response.text();
     expect(response.status).toBe(400);

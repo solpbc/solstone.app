@@ -3963,6 +3963,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.reclaim.emptyclosing": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e656d707479636c6f73696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.reclaim.errexpired": {
     resourceKey: "m6163636f756e742e7265636c61696d2e65727265787069726564",
     formatIntent: "text",
@@ -4011,6 +4017,18 @@ const MESSAGES = {
       { name: "instanceId", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.reclaim.keepbody": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6b656570626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.keepsummary": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e6b65657073756d6d617279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.reclaim.keystays": {
     resourceKey: "m6163636f756e742e7265636c61696d2e6b65797374617973",
     formatIntent: "text",
@@ -4048,6 +4066,12 @@ const MESSAGES = {
       { name: "until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.reclaim.signinlink": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7369676e696e6c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.reclaim.step1": {
     resourceKey: "m6163636f756e742e7265636c61696d2e7374657031",
     formatIntent: "text",
@@ -4062,6 +4086,12 @@ const MESSAGES = {
   },
   "account.reclaim.step3": {
     resourceKey: "m6163636f756e742e7265636c61696d2e7374657033",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.reclaim.step4": {
+    resourceKey: "m6163636f756e742e7265636c61696d2e7374657034",
     formatIntent: "text",
     arguments: [
     ],
