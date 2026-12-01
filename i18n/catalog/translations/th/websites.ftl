@@ -78,13 +78,13 @@ site.brand.fullcolorondarkhighcontrastsurfaces = แบบสีเต็ม { $
 
 site.brand.hex = hex
 
-site.brand.horizontallockup = ชุดโลโก้แนวนอน
+site.brand.horizontallockup = ชุดจัดวางตราและชื่อแนวนอน
 
 site.brand.howthelogoisbuilt = โลโก้สร้างขึ้นอย่างไร
 
-site.brand.iossourcefullbleedcreamsquareios = ต้นฉบับ iOS { $slot-1 } สี่เหลี่ยมสีครีมเต็มขอบ iOS ตัดให้เป็นทรงสี่เหลี่ยมมุมโค้ง ไอคอน { $slot-2 } { $slot-3 } { $slot-4 } ใช้ต้นฉบับเดียวกัน
+site.brand.iossourcefullbleedcreamsquareios = ต้นฉบับ iOS { $slot-1 } สี่เหลี่ยมสีครีมเต็มขอบ iOS ตัดให้เป็นทรงสี่เหลี่ยมมุมโค้งแบบ squircle ไอคอน { $slot-2 } { $slot-3 } { $slot-4 } ใช้ต้นฉบับเดียวกัน
 
-site.brand.lockup = ชุดโลโก้
+site.brand.lockup = ชุดจัดวางตราและชื่อ
 
 site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
 
@@ -106,11 +106,11 @@ site.brand.name = ชื่อ
 
 site.brand.notsurejustasktheresa = ไม่แน่ใจ? ถามได้ทางแบบฟอร์มติดต่อที่ { $slot-1 }solpbc.org/contact{ $slot-2 }
 
-site.brand.onelogoacrosstheecosystemthesolstone = ใช้โลโก้เดียวกันทุกที่ คือโลโก้ { $slot-1 } ขนาดเต็ม ใช้สีส้ม sol { $slot-2 }#E8913A{ $slot-3 } ทั้งหมด ใช้แบบสี่เหลี่ยมมุมโค้งสำเร็จรูปเป็นหลัก (เหมือนไอคอนแอปที่ติดตั้งแล้ว) แบบสี่เหลี่ยมเต็มขอบเป็นต้นฉบับของ iOS ส่วนแบบโปร่งใสที่มีไทล์ครีมตรงกลางใช้กับ { $slot-4 } { $slot-5 } { $slot-6 }
+site.brand.onelogoacrosstheecosystemthesolstone = ใช้โลโก้เดียวกันทุกที่ คือโลโก้ { $slot-1 } ขนาดเต็ม ใช้สีส้ม sol { $slot-2 }#E8913A{ $slot-3 } ทั้งหมด ใช้แบบสี่เหลี่ยมมุมโค้งแบบ squircle สำเร็จรูปเป็นหลัก (เหมือนไอคอนแอปที่ติดตั้งแล้ว) แบบสี่เหลี่ยมเต็มขอบเป็นต้นฉบับของ iOS ส่วนแบบโปร่งใสที่มีไทล์ครีมตรงกลางใช้กับ { $slot-4 } { $slot-5 } { $slot-6 }
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ย่อหน้าเดียว{ $slot-2 }{ $slot-3 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-4 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ จากข้อมูลนั้นเกิดความสามารถที่ไม่มีใครทำได้ด้วยตัวเอง ทั้งกราฟความรู้ของทุกคนและทุกโครงการในชีวิตคุณ และการค้นหาได้ทั่วทั้ง journal ระบบเก็บความทรงจำให้อัตโนมัติ คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว บริษัทที่สร้างคือ { $slot-5 } ซึ่งเป็น public benefit corporation ที่มีข้อผูกพันทางกฎหมายคุ้มครองความเป็นส่วนตัวของข้อมูลและให้เจ้าของควบคุมเอง เป็นโอเพนซอร์ส โฮสต์เองได้ และมีบริการเสริมที่คุณไว้วางใจได้
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ย่อหน้าเดียว{ $slot-2 }{ $slot-3 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-4 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ จากข้อมูลนั้นเกิดความสามารถที่ไม่มีใครทำได้ด้วยตัวเอง ทั้งกราฟความรู้ของทุกคนและทุกโครงการในชีวิตคุณ และการค้นหาได้ทั่วทั้ง journal ความจำอัตโนมัติที่ทำงานอยู่เบื้องหลัง คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว บริษัทที่สร้างคือ { $slot-5 } ซึ่งเป็น public benefit corporation ที่มีข้อผูกพันทางกฎหมายคุ้มครองความเป็นส่วนตัวของข้อมูลและให้เจ้าของควบคุมเอง เป็นโอเพนซอร์ส โฮสต์เองได้ และมีบริการเสริมที่คุณไว้วางใจได้
 
-site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ประโยคเดียว{ $slot-2 }ระบบเก็บความทรงจำให้อัตโนมัติ คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่
+site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ประโยคเดียว{ $slot-2 }ความจำอัตโนมัติที่ทำงานอยู่เบื้องหลัง คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่
 
 site.brand.orangeink = สีส้มสำหรับตัวอักษร
 
@@ -160,13 +160,13 @@ site.brand.solorange = สีส้ม sol
 
 site.brand.solstoneappiconcream = ไอคอนแอป { $slot-1 } สีครีม
 
-site.brand.solstoneappiconsquircle = ไอคอนแอป { $slot-1 } ทรงสี่เหลี่ยมมุมโค้ง
+site.brand.solstoneappiconsquircle = ไอคอนแอป { $slot-1 } ทรงสี่เหลี่ยมมุมโค้งแบบ squircle
 
 site.brand.solstoneappicontransparent = ไอคอนแอป { $slot-1 } แบบโปร่งใส
 
-site.brand.solstoneapplockup = ชุดโลโก้ { $slot-1 }
+site.brand.solstoneapplockup = ชุดจัดวางตราและชื่อ { $slot-1 }
 
-site.brand.solstoneapplockupwhite = ชุดโลโก้ { $slot-1 } สีขาว
+site.brand.solstoneapplockupwhite = ชุดจัดวางตราและชื่อ { $slot-1 } สีขาว
 
 site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
@@ -194,7 +194,7 @@ site.brand.thebrandsystemthenumbersthecolors = ระบบแบรนด์ �
 
 site.brand.thecreams = สีครีม
 
-site.brand.theinstallediconlookcreamsquirclebaked = เหมือนไอคอนแอปที่ติดตั้งแล้ว { $slot-1 } มีพื้นครีมทรงสี่เหลี่ยมมุมโค้งในตัว (มุมโปร่งใส) ใช้กับสไลด์ เอกสาร { $slot-2 } งานทั่วไป
+site.brand.theinstallediconlookcreamsquirclebaked = เหมือนไอคอนแอปที่ติดตั้งแล้ว { $slot-1 } มีพื้นครีมทรงสี่เหลี่ยมมุมโค้งแบบ squircleในตัว (มุมโปร่งใส) ใช้กับสไลด์ เอกสาร { $slot-2 } งานทั่วไป
 
 site.brand.thelogobesidesolstonewithnodomain = โลโก้อยู่ข้าง { $slot-1 }{ $slot-2 }{ $slot-3 } ไม่มีส่วนท้ายของโดเมน และขยายโลโก้ให้สมดุลกับเวิร์ดมาร์ก ใช้กับผนังรายชื่อผู้สนับสนุน ตารางรายชื่อพาร์ตเนอร์ หรือแถวโลโก้ที่แบบซ้อนด้านบนจะดูเบาเกินไปข้างชุดไอคอนและเวิร์ดมาร์กของแบรนด์อื่น แบบซ้อนใช้ { $slot-4 }.app{ $slot-5 } ส่วนแบบนี้ใช้วางข้างชื่อแบรนด์อื่นโดยไม่แสดงโดเมน
 
@@ -208,13 +208,13 @@ site.brand.thesolstonelogoisonerecipeon = โลโก้ { $slot-1 } ใช้�
 
 site.brand.thesolstonelogoisthesunitself = โลโก้ { $slot-1 } คือดวงอาทิตย์ มีลำแสงสิบแฉกรอบวงแหวนเปิด และไม่มีอะไรอยู่ข้างใน { $slot-2 }เวิร์ดมาร์กบริษัท{ $slot-3 } ใช้ลำแสงและวงแหวนแบบเดียวกัน แต่ขยายวงให้กว้างพอใส่ "pbc" เราตั้งใจให้วงแหวนของ ‘{ $slot-4 }{ $slot-5 } เปิดไว้ จึงไม่ต้องมีกรอบหรือแผ่นรองด้านหลัง
 
-site.brand.thesolstonelogolockupsappiconcolors = โลโก้ ชุดโลโก้ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
+site.brand.thesolstonelogolockupsappiconcolors = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
 
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = โลโก้ ชุดโลโก้ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } เลือกใช้ตามต้องการ สำหรับสื่อ เขียนถึง { $slot-2 } หรือแสดงว่าโครงการของคุณใช้กับแพลตฟอร์มนี้ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต
+site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } เลือกใช้ตามต้องการ สำหรับสื่อ เขียนถึง { $slot-2 } หรือแสดงว่าโครงการของคุณใช้กับแพลตฟอร์มนี้ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต
 
 site.brand.thesolstonelogosringagraphic = วงแหวนของโลโก้ ‘{ $slot-1 }{ $slot-2 } (เป็นกราฟิกจึงอยู่นอกกฎคอนทราสต์ข้อความ) ใช้ตกแต่งเท่านั้น
 
-site.brand.thesolstonelogostackedoversolstoneapp = โลโก้ { $slot-1 } อยู่เหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้ Comfortaa Bold เป็นชุดโลโก้แรกของระบบ ใช้กับเสื้อผ้า สติกเกอร์ และของพิมพ์ ใช้แบบสีเต็มได้ทุกพื้น โลโก้เป็นเครื่องหมาย จึงใช้สีส้มแบรนด์บนพื้นครีม { $slot-5 } พื้นสว่างได้ ส่วนเสื้อผ้าสีเข้มใช้แบบขาว ให้ลำแสงอยู่กับ URL เสมอ { $slot-6 } ‘ห้ามตัดขอบ{ $slot-7 }
+site.brand.thesolstonelogostackedoversolstoneapp = โลโก้ { $slot-1 } อยู่เหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้ Comfortaa Bold เป็นชุดจัดวางตราและชื่อแรกของระบบ ใช้กับเสื้อผ้า สติกเกอร์ และของพิมพ์ ใช้แบบสีเต็มได้ทุกพื้น โลโก้เป็นเครื่องหมาย จึงใช้สีส้มแบรนด์บนพื้นครีม { $slot-5 } พื้นสว่างได้ ส่วนเสื้อผ้าสีเข้มใช้แบบขาว ให้ลำแสงอยู่กับ URL เสมอ { $slot-6 } ‘ห้ามตัดขอบ{ $slot-7 }
 
 site.brand.thesolstonepalettethesolpbcwordmark = ชุดสีของ { $slot-1 } เวิร์ดมาร์ก { $slot-2 } ใช้สีทองและสีส้มเดียวกัน
 
@@ -232,7 +232,7 @@ site.brand.tilecream = สีครีมสำหรับไทล์
 
 site.brand.using = การใช้
 
-site.brand.usingthese = การใช้ไฟล์แบรนด์
+site.brand.usingthese = การใช้ไฟล์อัตลักษณ์แบรนด์
 
 site.brand.whitefordarkbackgrounds = แบบสีขาวสำหรับพื้นหลังสีเข้ม
 
@@ -606,7 +606,7 @@ site.brandlogo.visiblebowtarget = ค่าเป้าหมายความ�
 
 site.brandlogo.w512 = w = √5 − 1/2
 
-site.brandmerch.acreamhangtagaplainstring = ป้ายห้อยสีครีม เจาะรูร้อยเชือกเรียบ ๆ ด้านบน มีชุดโลโก้แบบซ้อนด้านล่าง
+site.brandmerch.acreamhangtagaplainstring = ป้ายห้อยสีครีม เจาะรูร้อยเชือกเรียบ ๆ ด้านบน มีชุดจัดวางตราและชื่อแบบซ้อนด้านล่าง
 
 site.brandmerch.acreamnotebookcoverthelogocomes = ปกสมุดสีครีม โลโก้เข้ามาจากมุมซ้ายบน
 
@@ -644,9 +644,9 @@ site.brandmerch.asetofthreemorningnoonand = ชุดแก้วสามใบ
 
 site.brandmerch.ashirtcarriesthelogoasa = โลโก้ขนาดใหญ่วางทับไปตามผืนเสื้อ ให้ตัดเฉพาะตรงขอบเสื้อ ห้ามวางบนอกหรือบนกระเป๋าเสื้อ มีทั้งแบบสีครีมและสีหมึก
 
-site.brandmerch.asquarecreamclothwiththestacked = ผ้าสี่เหลี่ยมจัตุรัสสีครีม ชุดโลโก้แบบซ้อนอยู่ด้านล่างขวา
+site.brandmerch.asquarecreamclothwiththestacked = ผ้าสี่เหลี่ยมจัตุรัสสีครีม ชุดจัดวางตราและชื่อแบบซ้อนอยู่ด้านล่างขวา
 
-site.brandmerch.asquareinkclothwiththestacked = ผ้าสี่เหลี่ยมจัตุรัสสีหมึก ชุดโลโก้แบบซ้อนอยู่ด้านล่างขวา
+site.brandmerch.asquareinkclothwiththestacked = ผ้าสี่เหลี่ยมจัตุรัสสีหมึก ชุดจัดวางตราและชื่อแบบซ้อนอยู่ด้านล่างขวา
 
 site.brandmerch.cloths = ผ้า
 
@@ -676,9 +676,9 @@ site.brandmerch.ink = สีหมึก
 
 site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }ความหนาเส้นขั้นต่ำ{ $slot-2 } อย่างน้อย 0.5 pt สำหรับซับลิเมชัน และ 2.4 pt สำหรับสกรีนหรือ DTF หากวิธีพิมพ์กำหนดขั้นต่ำสูงกว่า ให้ใช้ค่านั้น
 
-site.brandmerch.merch = ของแบรนด์
+site.brandmerch.merch = สินค้าที่ระลึก
 
-site.brandmerch.merchsolstone = ของแบรนด์ · { $slot-1 }
+site.brandmerch.merchsolstone = สินค้าที่ระลึก · { $slot-1 }
 
 site.brandmerch.morning = ตอนเช้า
 
@@ -732,7 +732,7 @@ site.brandmerch.thenoonmugthelogohighin = แก้วยามเที่ย�
 
 site.brandmerch.thephonecase = เคสโทรศัพท์
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = ผ้าทรงกลมมีเครื่องบอกเวลาจากดวงอาทิตย์สีครีมบนพื้นหมึก ผ้าใส่กระเป๋ามีโลโก้ยามสายเข้าจากซ้ายบน และ { $slot-1 } อยู่ขวาล่าง ผ้าทรงสี่เหลี่ยมมีชุดโลโก้แบบซ้อนที่ขวาล่าง ห่างจากขอบราว 0.4 นิ้ว ทั้งบนพื้นครีมและพื้นหมึก
+site.brandmerch.theroundclothcarriesthesolarinstrument = ผ้าทรงกลมมีเครื่องบอกเวลาจากดวงอาทิตย์สีครีมบนพื้นหมึก ผ้าใส่กระเป๋ามีโลโก้ยามสายเข้าจากซ้ายบน และ { $slot-1 } อยู่ขวาล่าง ผ้าทรงสี่เหลี่ยมมีชุดจัดวางตราและชื่อแบบซ้อนที่ขวาล่าง ห่างจากขอบราว 0.4 นิ้ว ทั้งบนพื้นครีมและพื้นหมึก
 
 site.brandmerch.thesolarinstrument = เครื่องบอกเวลาจากดวงอาทิตย์
 
@@ -740,7 +740,7 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }เครื่อ�
 
 site.brandmerch.thesolarinstrumenttee = เสื้อยืดลายเครื่องบอกเวลาจากดวงอาทิตย์
 
-site.brandmerch.thestackedlockupontilecreambelow = ชุดโลโก้แบบซ้อนบนพื้นครีมสำหรับไทล์ อยู่ใต้รูร้อยเชือกเรียบ ๆ ไม่ไดคัต
+site.brandmerch.thestackedlockupontilecreambelow = ชุดจัดวางตราและชื่อแบบซ้อนบนพื้นครีมสำหรับไทล์ อยู่ใต้รูร้อยเชือกเรียบ ๆ ไม่ไดคัต
 
 site.brandmerch.thetimesofdaymug = แก้วตามช่วงเวลา
 
@@ -830,7 +830,7 @@ site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }บนชิ้นงา
 
 site.brandsystem.onanobjectthesolarinstrumentclose = ภาพระยะใกล้ของเครื่องบอกเวลาจากดวงอาทิตย์บนชิ้นงาน เส้นสิ้นสุดเลยปลายลำแสงของโลโก้เล็กน้อย
 
-site.brandsystem.onanobjectthewordcomesfrom = บนชิ้นงาน ตัวอักษรมาจากชุดโลโก้แบบใดแบบหนึ่งในสองแบบและใช้เป็นเส้นขอบ ห้ามพิมพ์ด้วยฟอนต์ ใช้ตัวพิมพ์เล็กเสมอ โดยไม่มีคำโปรยหรือฟอนต์ที่สอง ดูว่าใช้แต่ละแบบที่ไหนและดาวน์โหลดไฟล์ได้ที่{ $slot-1 }หน้าแบรนด์{ $slot-2 }
+site.brandsystem.onanobjectthewordcomesfrom = บนชิ้นงาน ตัวอักษรมาจากชุดจัดวางตราและชื่อแบบใดแบบหนึ่งในสองแบบและใช้เป็นเส้นขอบ ห้ามพิมพ์ด้วยฟอนต์ ใช้ตัวพิมพ์เล็กเสมอ โดยไม่มีคำโปรยหรือฟอนต์ที่สอง ดูว่าใช้แต่ละแบบที่ไหนและดาวน์โหลดไฟล์ได้ที่{ $slot-1 }หน้าแบรนด์{ $slot-2 }
 
 site.brandsystem.onascreenkeeponeringradius = { $slot-1 }บนหน้าจอ{ $slot-2 } เว้นที่จากปลายลำแสงออกไปเท่ารัศมีวงแหวนหนึ่งช่วง ภายในระยะนั้นมีได้แค่พื้นหลัง
 
@@ -1266,7 +1266,7 @@ site.daygroundspec.theandroidwatchthelongexposurewhile = | **นาฬิกา 
 
 site.daygroundspec.theappearanceequalsthesystemsat = **รูปลักษณ์ตรงกับระบบทุกนาที** ลองสลับค่าของอุปกรณ์ตอนเที่ยงและเที่ยงคืน สีพื้นจะเปลี่ยนตามภายในหนึ่งนาที dayground ไม่ตั้งค่านี้
 
-site.daygroundspec.theappiconalockupinthe = **ไอคอนแอป ชุดโลโก้ในแถบนำทาง และโลโก้สถานะขนาดเล็ก** ใช้ตามเดิม dayground นับเป็นกราฟิกหนึ่งเดียวของพื้นที่แสดงผล โลโก้ขนาดเล็กในเนื้อหาไม่นับรวม แต่ละพื้นที่มี dayground เดียวและวงจรวันเดียว
+site.daygroundspec.theappiconalockupinthe = **ไอคอนแอป ชุดจัดวางตราและชื่อในแถบนำทาง และโลโก้สถานะขนาดเล็ก** ใช้ตามเดิม dayground นับเป็นกราฟิกหนึ่งเดียวของพื้นที่แสดงผล โลโก้ขนาดเล็กในเนื้อหาไม่นับรวม แต่ละพื้นที่มี dayground เดียวและวงจรวันเดียว
 
 site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } วาด dayground เสมอ เมื่อยกข้อมือใช้แถวโหมดมืดที่โลโก้ 0.20 เมื่อลดข้อมือใช้โลโก้ของแถวโหมดมืดที่ 0.50 บนพื้นดำ ข้อความวางบนแผ่นรองเท่านั้น
 
@@ -2742,7 +2742,7 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [ผู้ให้บร
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [การพัฒนาแอป]({ $slot-1 } การสร้างแอปที่มีส่วนติดต่อผ่านเว็บแบบกำหนดเอง
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [แบรนด์]({ $slot-1 } โลโก้ ชุดโลโก้ ไอคอนแอป สี และถ้อยคำของ { $slot-2 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [แบรนด์]({ $slot-1 } โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-2 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [ระบบแบรนด์]({ $slot-1 } ส่วนอื่นของแบรนด์ { $slot-2 } ได้แก่ ตัวเลข ชุดสีตายตัว ความหนาเส้นหนึ่งค่า เครื่องบอกเวลาจากดวงอาทิตย์ ลายพื้น โลโก้ตามช่วงเวลา ตัวอักษรของแบรนด์ และสไตล์ข้อความที่กำหนดชื่อไว้
 
@@ -3140,7 +3140,7 @@ site.pageindex.searchacrossallofit = ค้นหาทั้งหมด
 
 site.pageindex.seetheservices = ดูบริการ →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } ขายหรืออนุญาตให้ใช้สิทธิในข้อมูลของคุณไม่ได้ แม้ข้อมูลจะทำให้ไม่ระบุตัวบุคคลหรือนำมารวมกัน และใช้ข้อมูลเพื่อโฆษณาแบบเจาะกลุ่มเป้าหมายหรือสร้างโปรไฟล์พฤติกรรมไม่ได้ ข้อกำหนดนี้เขียนไว้ใน { $slot-2 }articles of incorporation{ $slot-3 } ของเรา จะแก้ไขไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้ง jeremie miller ด้วยตนเอง หลังจากเขาพ้นหน้าที่ ถ้อยคำแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง
+site.pageindex.solpbccantsellorlicense = { $slot-1 } ขายหรืออนุญาตให้ใช้สิทธิในข้อมูลของคุณไม่ได้ แม้ข้อมูลจะทำให้ไม่ระบุตัวบุคคลหรือนำมารวมกัน และใช้ข้อมูลเพื่อโฆษณาแบบเจาะกลุ่มเป้าหมายหรือจัดทำโปรไฟล์จากพฤติกรรมไม่ได้ ข้อกำหนดนี้เขียนไว้ใน { $slot-2 }articles of incorporation{ $slot-3 } ของเรา จะแก้ไขไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้ง jeremie miller ด้วยตนเอง หลังจากเขาพ้นหน้าที่ ถ้อยคำแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } ให้บริการบางอย่างหากคุณต้องการ แต่ละบริการมีวิธีทำเองฟรีที่เรารองรับเต็มที่ คุณย้ายออกได้และไม่จำเป็นต้องจ่ายเงินให้เรา
 
