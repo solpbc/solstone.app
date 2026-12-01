@@ -6,19 +6,19 @@ site.brand.appiconcream = app-icon-cream
 
 site.brand.appiconcreamsquircle = app-icon-cream-squircle
 
-site.brand.appiconqrtilegroundtheonly = యాప్ ఐకాన్ / QR-tile గ్రౌండ్ — ఏకైక ఐకాన్ క్రీమ్
+site.brand.appiconqrtilegroundtheonly = యాప్ ఐకాన్, QR టైల్ నేపథ్యం — ఐకాన్‌కు వాడే ఏకైక క్రీమ్ రంగు
 
 site.brand.appicontransparent = app-icon-transparent
 
 site.brand.b06a1a = #B06A1A
 
-site.brand.boxed = పెట్టెలో
+site.brand.boxed = చట్రంలో
 
 site.brand.brandsolstone = బ్రాండ్ · { $slot-1 }
 
-site.brand.canonicalencodessolstoneappscanverified = కానానికల్ — { $slot-1 } ఎన్‌కోడ్ అవుతుంది, స్కాన్‌తో ధృవీకరించబడింది
+site.brand.canonicalencodessolstoneappscanverified = ప్రామాణిక రూపం — { $slot-1 }ను ఎన్‌కోడ్ చేస్తుంది, స్కాన్ చేసి నిర్ధారించారు
 
-site.brand.contentonlyonlightnormalsizetext = కంటెంట్ మాత్రమే, లేతపై — సాధారణ పరిమాణపు టెక్స్ట్ మరియు లింక్‌లు #A15F17 వాడతాయి; ఫోకస్ రింగ్‌లు { $slot-1 } పెద్ద టెక్స్ట్ దీన్ని వాడవచ్చు (3:1). లోగో రంగు కాదు, ముదురుపై టెక్స్ట్‌కు కాదు
+site.brand.contentonlyonlightnormalsizetext = లేత నేపథ్యంపై కంటెంట్‌కే — సాధారణ పరిమాణంలో ఉన్న టెక్స్ట్, లింక్‌లకు #A15F17 వాడాలి; ఫోకస్ రింగ్‌లు { $slot-1 } పెద్ద టెక్స్ట్‌కు ఈ రంగును వాడవచ్చు (3:1). లోగోకు లేదా ముదురు నేపథ్యంపై టెక్స్ట్‌కు ఈ రంగు వాడకూడదు
 
 site.brand.copy = కాపీ చేయండి
 
@@ -34,21 +34,21 @@ site.brand.copyhexffcc33 = hex #FFCC33 కాపీ చేయండి
 
 site.brand.copysvg = { $slot-1 } కాపీ చేయండి
 
-site.brand.daygroundthelogoasatimeof = dayground: రోజు సమయం నేపథ్యంగా లోగో, పూర్తి స్పెక్‌తో మరియు ప్లేగ్రౌండ్‌తో
+site.brand.daygroundthelogoasatimeof = dayground: రోజు వేళను బట్టి మారే నేపథ్యంగా లోగో, పూర్తి స్పెసిఫికేషన్‌తో, ప్రయోగించడానికి ఒక చోటుతో
 
-site.brand.dodont = చేయండి { $slot-1 } వద్దు
+site.brand.dodont = చేయాల్సినవి { $slot-1 } చేయకూడనివి
 
-site.brand.dontboxed = చేయకండి: పెట్టెలో
+site.brand.dontboxed = వద్దు: చట్రంలో పెట్టడం
 
 site.brand.dontmodifythelogosnorecoloring = లోగోలను మార్చవద్దు — రంగు మార్చడం వద్దు (పై యాక్సెసిబిలిటీ నియమం తప్ప), సాగదీయడం, తిప్పడం, లేదా ఎఫెక్ట్‌లు చేర్చడం వద్దు
 
-site.brand.dontrecolored = చేయకండి: రంగు మార్చిన
+site.brand.dontrecolored = వద్దు: రంగు మార్చడం
 
-site.brand.dontrotated = చేయకండి: తిప్పిన
+site.brand.dontrotated = వద్దు: తిప్పడం
 
-site.brand.dontshadowed = చేయకండి: నీడ వేసిన
+site.brand.dontshadowed = వద్దు: నీడ వేయడం
 
-site.brand.dontstretched = చేయకండి: సాగదీసిన
+site.brand.dontstretched = వద్దు: సాగదీయడం
 
 site.brand.dontuseourlogosornames = మేము నిర్మించని, లేదా మేము భాగం కాని, దాన్ని { $slot-1 } నిర్మించిందని, మద్దతు ఇచ్చిందని, లేదా దానికి అనుబంధమని సూచించేలా మా లోగోలను లేదా పేర్లను వాడవద్దు
 
@@ -78,11 +78,11 @@ site.brand.fullcolorondarkhighcontrastsurfaces = పూర్తి రంగు
 
 site.brand.hex = hex
 
-site.brand.horizontallockup = అడ్డ లాకప్
+site.brand.horizontallockup = అడ్డంగా అమర్చిన లాకప్
 
-site.brand.howthelogoisbuilt = లోగో ఎలా నిర్మించబడింది
+site.brand.howthelogoisbuilt = లోగోను ఎలా రూపొందించాం
 
-site.brand.iossourcefullbleedcreamsquareios = iOS సోర్స్ { $slot-1 } ఫుల్-బ్లీడ్ క్రీమ్ చతురస్రం; iOS దాన్ని squircleకు మాస్క్ చేస్తుంది. { $slot-2 } { $slot-3 } { $slot-4 } ఈ మాస్టర్ నుండి వస్తాయి.
+site.brand.iossourcefullbleedcreamsquareios = iOS మూల రూపం { $slot-1 } అంచు వరకు క్రీమ్ రంగు ఉన్న చతురస్రం; iOS మాస్క్‌తో మూలలను గుండ్రం చేసి squircle ఆకారం ఇస్తుంది. { $slot-2 } { $slot-3 } { $slot-4 } ఈ మూల రూపం నుంచే వస్తాయి.
 
 site.brand.lockup = లాకప్
 
@@ -106,11 +106,11 @@ site.brand.name = పేరు
 
 site.brand.notsurejustasktheresa = సందేహమా? అడగండి. సంప్రదింపు ఫారం { $slot-1 }solpbc.org/contact{ $slot-2 } వద్ద ఉంది.
 
-site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి విస్తరణలో, sol నారింజ { $slot-2 }#E8913A{ $slot-3 } అంతటా. బేక్ చేసిన squircleతో మొదలుపెట్టండి (ఇన్‌స్టాల్ అయిన ఐకాన్ రూపం); ఫుల్-బ్లీడ్ చతురస్రం iOS సోర్స్, పారదర్శక tile-క్రీమ్ మధ్య వేరియంట్ { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
+site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి పరిమాణంలో, అంతటా sol నారింజ { $slot-2 }#E8913A{ $slot-3 }. ముందుగా మూలలు గుండ్రంగా ఉన్న squircle రూపాన్ని వాడండి (ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా). అంచు వరకు నిండిన చతురస్రం iOS మూల రూపం. మధ్యలో tile క్రీమ్ రంగు ఉన్న పారదర్శక రూపం { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ఒక పేరా{ $slot-2 }{ $slot-3 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. దాని నుండి, ఎవరికీ ఒంటరిగా లేని సామర్థ్యాలు వస్తాయి: మీ జీవితంలోని ప్రతి వ్యక్తి మరియు ప్రాజెక్ట్ యొక్క నాలెడ్జ్ గ్రాఫ్, మరియు అంతటా వెతకడం. మీరు పూర్తిగా ఉండేలా యాంబియంట్ స్వయంచాలక జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-5 } దీని వెనుక ఉన్న కంపెనీ, డేటా గోప్యతను మరియు మీ నియంత్రణను అమలు చేసే చట్టపరమైన ఒప్పందాలున్న పబ్లిక్ బెనిఫిట్ కార్పొరేషన్. ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి, మరియు మీరు నమ్మగల ఐచ్ఛిక సేవలు.
 
-site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ఒక వాక్యం{ $slot-2 }మీరు పూర్తిగా ఉండేలా యాంబియంట్ స్వయంచాలక జ్ఞాపకం.
+site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ఒక వాక్యం{ $slot-2 }జ్ఞాపకాలు వాటంతటవే నేపథ్యంలో నిలుస్తాయి, మీరు ఆ క్షణంలో పూర్తిగా ఉండగలుగుతారు.
 
 site.brand.orangeink = నారింజ ఇంక్
 
@@ -118,7 +118,7 @@ site.brand.orangelogovstext = నారింజ — లోగో vs టెక�
 
 site.brand.ourpaletteisdefinedinhexfor = మా పాలెట్ hexలో నిర్వచించబడింది. ప్రింట్ కోసం, మీ కలర్-మేనేజ్డ్ వర్క్‌ఫ్లోలో hex నుండి మార్చండి. రిఫరెన్స్ hexే: ప్రింటర్‌కు స్పాట్ రంగు కావాలంటే, hexతో పోల్చి ప్రూఫ్‌పై దాన్ని ఎంచుకోండి, ఎందుకంటే స్థిర Pantone ఏదీ స్క్రీన్ రంగులా ఖచ్చితంగా రాదు.
 
-site.brand.pagewebsurfacebackgroundneveranicon = పేజీ / వెబ్-సర్ఫేస్ నేపథ్యం; ఎప్పుడూ ఐకాన్ గ్రౌండ్ కాదు
+site.brand.pagewebsurfacebackgroundneveranicon = వెబ్ పేజీలు, వాటిలోని భాగాలకు నేపథ్యం; ఐకాన్‌కు వాడకూడదు
 
 site.brand.pdf = { $slot-1 }
 
@@ -140,15 +140,15 @@ site.brand.rgb = rgb
 
 site.brand.rotated = తిప్పిన
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = రెండు డీకోడర్‌లతో స్కాన్ ధృవీకరణ, { $slot-1 }{ $slot-2 }{ $slot-3 } ఎన్‌కోడ్ అవుతుంది. ప్రింట్‌లో కనిష్టం ~2{ $slot-4 }cm / 0.8{ $slot-5 }in; ఖాళీ అంచు ఉంచండి; రంగు మార్చవద్దు, కత్తిరించవద్దు{ $slot-6 }. క్రీమ్ కానానికల్ క్రీమ్/తటస్థ ఉపరితలాలకు; స్వచ్ఛమైన తెలుపు ఉపరితలాలకు తెలుపు ద్వితీయం ఉంది.
+site.brand.scanverifiedwithtwodecodersencodessolstone = రెండు డీకోడర్‌లతో స్కాన్ చేసి నిర్ధారించారు. ఇది { $slot-1 }{ $slot-2 }{ $slot-3 }ను ఎన్‌కోడ్ చేస్తుంది. ముద్రణలో కనీస పరిమాణం దాదాపు 2{ $slot-4 }cm / 0.8{ $slot-5 }in. చుట్టూ ఖాళీ అంచును ఉంచండి. ‘రంగు మార్చవద్దు, కత్తిరించవద్దు{ $slot-6 }. క్రీమ్ రంగులోని ప్రామాణిక రూపాన్ని క్రీమ్ లేదా తటస్థ రంగు ఉపరితలాలపై వాడండి. పూర్తిగా తెల్లని ఉపరితలాల కోసం మరో తెలుపు రూపం ఉంది.
 
-site.brand.secondaryonlyforpurewhitesurfaces = ద్వితీయం — స్వచ్ఛమైన తెలుపు ఉపరితలాలకు మాత్రమే
+site.brand.secondaryonlyforpurewhitesurfaces = ప్రత్యామ్నాయ రూపం — పూర్తిగా తెల్లని ఉపరితలాలకే
 
 site.brand.seethefulldesignstoryofthe = లోగో డిజైన్ కథ మొత్తం చూడండి
 
 site.brand.shadowed = నీడ వేసిన
 
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }చిన్నది{ $slot-2 }మీ ఏజెంట్‌లు పని చేయగల జ్ఞాపకం. మీ పరికరంలో, మీ సొంతం.
+site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }క్లుప్తంగా{ $slot-2 }మీ ఏజెంట్‌లు తమ పనికి ఆధారంగా వాడుకోగల జ్ఞాపకం. మీ పరికరంలో ఉంటుంది, అది మీ సొంతం.
 
 site.brand.singlecolorblackprintlimitedcolor = ఒకే రంగు నలుపు { $slot-1 } ప్రింట్ / పరిమిత రంగు
 
@@ -168,7 +168,7 @@ site.brand.solstoneapplockup = { $slot-1 } లాకప్
 
 site.brand.solstoneapplockupwhite = { $slot-1 } లాకప్, తెలుపు
 
-site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-2 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది, మీరు వాడే ఏజెంట్‌లు పని చేయగల ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
+site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-2 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది. అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. అది లోకల్ ఫస్ట్ పద్ధతిలో పనిచేసే ఓపెన్ సోర్స్ జ్ఞాపకం, మీరు వాడే ఏజెంట్‌లు దాన్ని తమ పనికి ఆధారంగా వాడుకోగలవు. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీకు మాత్రమే చెందుతుంది.
 
 site.brand.solstonelogo = { $slot-1 } లోగో
 
@@ -176,9 +176,9 @@ site.brand.solstonelogoblack = { $slot-1 } లోగో, నలుపు
 
 site.brand.solstonelogowhite = { $slot-1 } లోగో, తెలుపు
 
-site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR కోడ్, క్రీమ్ — { $slot-2 } ఎన్‌కోడ్ అవుతుంది
+site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR కోడ్, క్రీమ్ — { $slot-2 }ను ఎన్‌కోడ్ చేస్తుంది
 
-site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR కోడ్, తెలుపు గ్రౌండ్ — { $slot-2 } ఎన్‌కోడ్ అవుతుంది
+site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR కోడ్, తెలుపు నేపథ్యం — { $slot-2 }ను ఎన్‌కోడ్ చేస్తుంది
 
 site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
 
@@ -188,33 +188,33 @@ site.brand.surfacecream = సర్ఫేస్ క్రీమ్
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = అదే మొత్తం వైఖరి, మరియు అది ఉత్పత్తి వైఖరియే: డెవలపర్ టూల్స్ తెరిచి చూస్తే ఏమీ దొరకని బ్రాండ్ పేజీ. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం ఏదీ లేదు. దాన్ని కొలవడం కంటే సంపాదించడమే మాకు ఇష్టం.
+site.brand.thatsthewholestanceandit = ఇదే మా వైఖరి, మా ఉత్పత్తికీ ఇదే వర్తిస్తుంది: డెవలపర్ టూల్స్ తెరిచి చూస్తే ఏమీ కనిపించని బ్రాండ్ పేజీ. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం నుంచి ఏదీ లేదు. మీ నమ్మకాన్ని కొలవడం కంటే సంపాదించుకోవడమే మాకు ముఖ్యం.
 
-site.brand.thebrandsystemthenumbersthecolors = బ్రాండ్ సిస్టమ్: సంఖ్యలు, రంగులు, సౌర ఇన్‌స్ట్రుమెంట్, ఫీల్డ్ మరియు టైప్
+site.brand.thebrandsystemthenumbersthecolors = బ్రాండ్ సిస్టమ్: సంఖ్యలు, రంగులు, సూర్యుడి రూపకల్పన, ఫీల్డ్, అక్షర శైలులు
 
-site.brand.thecreams = క్రీమ్‌లు
+site.brand.thecreams = క్రీమ్ రంగులు
 
-site.brand.theinstallediconlookcreamsquirclebaked = ఇన్‌స్టాల్ అయిన ఐకాన్ రూపం { $slot-1 } క్రీమ్ squircle లోపల బేక్ అయినది (పారదర్శక మూలలు); స్లైడ్‌లు, డాక్యుమెంట్‌లు { $slot-2 } సాధారణ వాడకం
+site.brand.theinstallediconlookcreamsquirclebaked = ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా { $slot-1 } గుండ్రని మూలలతో క్రీమ్ squircle (బయటి మూలలు పారదర్శకం); స్లైడ్‌లు, డాక్యుమెంట్‌లు { $slot-2 } సాధారణ వాడకానికి
 
-site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 } పక్కన లోగో, డొమైన్ ప్రత్యయం లేకుండా, వర్డ్‌మార్క్‌కు సరిపోయేలా లోగో పెద్దది. స్పాన్సర్ గోడలకు, పార్టనర్ గ్రిడ్‌లకు, మరియు పై పేర్చిన లాకప్ మరో బ్రాండ్ సొంత ఐకాన్+వర్డ్‌మార్క్ లాకప్ పక్కన తక్కువ బరువుగా కనిపించే ఏ లోగో వరుసకైనా. పేర్చిన లాకప్ { $slot-4 }.app{ $slot-5 }ను ఉంచుకుంటుంది; ఇది ఇతర బ్రాండ్‌ల పేర్ల పక్కన ఉంటుంది, వాటి డొమైన్‌ల పక్కన కాదు.
+site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 } పక్కన లోగో ఉంటుంది. డొమైన్ చివరి భాగం ఉండదు. వర్డ్‌మార్క్‌కు తగినంత పెద్దగా లోగో ఉంటుంది. స్పాన్సర్‌ల లోగోలు, భాగస్వాముల గ్రిడ్‌లు, ఇతర బ్రాండ్‌ల ఐకాన్–వర్డ్‌మార్క్‌ల పక్కన పైన చూపిన నిలువు లాకప్ చిన్నగా కనిపించే ఏ లోగో వరుసకైనా ఇది సరిపోతుంది. నిలువు లాకప్‌లో { $slot-4 }.app{ $slot-5 } ఉంటుంది. ఈ రూపం ఇతర బ్రాండ్‌ల పేర్ల పక్కన ఉంటుంది, వాటి డొమైన్‌ల పక్కన కాదు.
 
 site.brand.thelogofullcoloronlight = లోగో, పూర్తి రంగు { $slot-1 } లేతపై
 
-site.brand.thelogosbeams = లోగో{ $slot-1 } కిరణాలు
+site.brand.thelogosbeams = ‘లోగో{ $slot-1 } కిరణాలు
 
 site.brand.theseassetsarefreetousefor = ఈ అసెట్‌లు ఉచితం: ప్రెస్‌కు, { $slot-1 } గురించి రాయడానికి, ఇంటిగ్రేషన్‌లకు, ఒక ప్రాజెక్ట్ { $slot-2 }తో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు. కావలసింది తీసుకోండి.
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 } లోగో ప్రతి ఉపరితలంపై ఒకే పద్ధతి: { $slot-2 }#E8913A{ $slot-3 } రింగ్, { $slot-4 }#FFCC33{ $slot-5 } కిరణాలతో. లోగో గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం (WCAG SC 1.4.3) దానికి వర్తించదు, sol నారింజ క్రీమ్‌పైనా తెలుపుపైనా నిలుస్తుంది. నారింజ { $slot-6 }టెక్స్ట్{ $slot-7 } వేరు, లేతపై అది పరిమాణాన్ని బట్టి విడిపోతుంది. సాధారణ పరిమాణపు నారింజ టెక్స్ట్, లింక్‌లతో సహా, { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది. అది తెలుపుపై, సర్ఫేస్ క్రీమ్‌పై, tile క్రీమ్‌పై 4.5:1 దాటుతుంది. ఫోకస్ రింగ్‌లు మరియు పెద్ద టెక్స్ట్ నారింజ ఇంక్ { $slot-10 }#B06A1A{ $slot-11 } వాడవచ్చు. అది 3:1 దాటుతుంది. ముదురుపై నియమం తిరగబడుతుంది, sol నారింజ { $slot-12 }#E8913A{ $slot-13 } 4.5:1 దాటేది, 7.08:1 వద్ద.
 
-site.brand.thesolstonelogoisthesunitself = { $slot-1 } లోగో సూర్యుడే: తెరిచి ఉన్న రింగ్ చుట్టూ పది కిరణాలు, లోపల ఏదీ పెట్టలేదు. { $slot-2 }కంపెనీ వర్డ్‌మార్క్{ $slot-3 } అదే కిరణాలు మరియు రింగ్, లోపల "pbc" పట్టేలా వెడల్పుగా గీసినది. { $slot-4 }{ $slot-5 }s రింగ్ ఉద్దేశపూర్వకంగా తెరిచి ఉంటుంది: దాని వెనుక పెట్టె లేదా ప్లేట్ అవసరం లేదు.
+site.brand.thesolstonelogoisthesunitself = { $slot-1 } లోగో సూర్యుడే: లోపల ఏమీ లేని రింగ్ చుట్టూ పది కిరణాలు. { $slot-2 }కంపెనీ వర్డ్‌మార్క్{ $slot-3 }లోనూ అవే కిరణాలు, అదే రింగ్ ఉంటాయి. లోపల "pbc" పట్టేలా దాన్ని వెడల్పుగా గీశారు. ‘{ $slot-4 }{ $slot-5 } రింగ్‌ను ఉద్దేశపూర్వకంగా ఖాళీగా ఉంచారు. దాని వెనుక చట్రం గానీ, పలక గానీ అవసరం లేదు.
 
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు పదాలు. ఉచితం, ఖాతా లేదా అనుమతి ఈమెయిల్ లేదు. ఈ పేజీ మరొకరి సర్వర్ నుండి ఏదీ లోడ్ చేయదు.
+site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు, పదాలు. స్వేచ్ఛగా వాడుకోవచ్చు, ఖాతా అవసరం లేదు, ఇమెయిల్ ద్వారా అనుమతి తీసుకోనక్కర్లేదు. ఈ పేజీ మరెవరి సర్వర్ నుంచీ ఏదీ లోడ్ చేయదు.
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు పదాలు. కావలసింది తీసుకోండి: ప్రెస్‌కు, { $slot-2 } గురించి రాయడానికి, మీ ప్రాజెక్ట్ దానితో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు.
 
-site.brand.thesolstonelogosringagraphic = { $slot-1 } లోగో{ $slot-2 } రింగ్ (గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం వెలుపల); అలంకారం మాత్రమే
+site.brand.thesolstonelogosringagraphic = ‘{ $slot-1 } లోగో{ $slot-2 } రింగ్ (ఇది గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం దీనికి వర్తించదు); అలంకారానికి మాత్రమే
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } లోగో { $slot-2 }{ $slot-3 }{ $slot-4 } పై పేర్చి, Comfortaa Boldలో పెట్టినది — దుస్తులు, స్టిక్కర్‌లు, ప్రింట్ కోసం సిస్టమ్‌లో మొదటి లాకప్. ప్రతి ఉపరితలంపై పూర్తి రంగు వాడండి — లోగో లోగోటైప్, కాబట్టి బ్రాండ్ నారింజ క్రీమ్ { $slot-5 } లేతపై నిలుస్తుంది — మరియు ముదురు దుస్తులపై తెలుపు. కిరణాలను మరియు URLను కలిపి ఉంచండి { $slot-6 } కత్తిరించవద్దు{ $slot-7 }.
+site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } లోగో, Comfortaa Boldలో ఉన్న { $slot-2 }{ $slot-3 }{ $slot-4 } పైన ఉంటుంది — దుస్తులు, స్టిక్కర్‌లు, ముద్రణ కోసం ఈ సిస్టమ్‌లో మొదటి లాకప్. అన్ని ఉపరితలాలపైనా పూర్తి రంగు రూపాన్ని వాడండి — ఇది లోగోటైప్ కాబట్టి క్రీమ్ { $slot-5 } లేత నేపథ్యాలపై బ్రాండ్ నారింజను ఉంచవచ్చు — ముదురు దుస్తులపై తెలుపును వాడండి. కిరణాలు, URL కలిసే ఉండాలి { $slot-6 } ‘కత్తిరించవద్దు{ $slot-7 }.
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } పాలెట్. { $slot-2 } వర్డ్‌మార్క్ అదే బంగారం మరియు నారింజ వాడుతుంది.
 
@@ -224,7 +224,7 @@ site.brand.thetwocreamsaredistinctfromthe = రెండు క్రీమ్�
 
 site.brand.thetypefacescomfortaaandinterareopen = టైప్‌ఫేస్‌లు, { $slot-1 }Comfortaa{ $slot-2 } మరియు { $slot-3 }Inter{ $slot-4 }, ఓపెన్ సోర్స్ మరియు స్వయంగా హోస్ట్ చేసినవి. ఈ పేజీ వాటిని { $slot-5 } నుండి అందిస్తుంది, ఫాంట్ CDN నుండి కాదు. ఏది ఏమి చేస్తుందో, పేరున్న టెక్స్ట్ స్టైల్‌లతో, { $slot-6 }బ్రాండ్ సిస్టమ్{ $slot-7 } పేజీలో ఉంది.
 
-site.brand.thewhy = ఎందుకు
+site.brand.thewhy = ఎందుకు ఇలా
 
 site.brand.thispageloadsnothingfromanyoneelse = ఈ పేజీ మరెవరి సర్వర్ నుండీ ఏమీ లోడ్ చేయదు: మూడో పక్ష ఫాంట్‌లు లేవు, అనలిటిక్స్ లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు. డెవలపర్ టూల్స్ తెరిచి సరిచూడండి. అదే మొత్తం ఉద్దేశం.
 
@@ -238,9 +238,9 @@ site.brand.whitefordarkbackgrounds = తెలుపు, ముదురు న�
 
 site.brand.whitefordarkbackgroundsgarments = తెలుపు { $slot-1 } ముదురు నేపథ్యాలకు { $slot-2 } దుస్తులు
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } పారదర్శకం, tile-క్రీమ్ మధ్య
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } పారదర్శకం, మధ్యలో tile క్రీమ్ రంగు
 
-site.branddayground.abrowserdrawsthemidnightshoweras = బ్రౌజర్ అర్ధరాత్రి షవర్‌ను నిలిచిన జాడలుగా గీస్తుంది. ఈ బటన్ apple పరికరాల్లోని { $slot-1 } యాప్‌లు చేసినట్టు చారలను ఆడిస్తుంది.
+site.branddayground.abrowserdrawsthemidnightshoweras = బ్రౌజర్ అర్ధరాత్రి నక్షత్రాల జల్లును కదలని కాంతి రేఖలుగా చూపిస్తుంది. ఈ బటన్ నొక్కితే apple పరికరాల్లోని { $slot-1 } యాప్‌లలోలాగే ఆ రేఖలు కదులుతాయి.
 
 site.branddayground.appearance = రూపం
 
@@ -268,7 +268,7 @@ site.branddayground.now = ఇప్పుడు
 
 site.branddayground.place = ప్రదేశం
 
-site.branddayground.playadayin20seconds = 20 సెకన్లలో ఒక రోజు ఆడండి
+site.branddayground.playadayin20seconds = ఒక రోజును 20 సెకన్లలో చూడండి
 
 site.branddayground.playground = ప్లేగ్రౌండ్
 
@@ -284,7 +284,7 @@ site.branddayground.thebrandsystem = బ్రాండ్ సిస్టమ్
 
 site.branddayground.thedaygroundissolstonesbackgroundthe = dayground అనేది { $slot-1 } నేపథ్యం. లోగో రోజంతా స్క్రీన్‌ను దాటుతుంది, రాత్రి నక్షత్రాలు వస్తాయి. పూర్తి స్పెక్, ప్లేగ్రౌండ్, ఏజెంట్ వాడగల ఫైల్‌లు. ఈ పేజీ మరొకరి సర్వర్ నుండి ఏదీ లోడ్ చేయదు.
 
-site.branddayground.theplaygroundrunsthesameengineas = ప్లేగ్రౌండ్ ఈ సైట్ ఇంజిన్‌నే నడుపుతుంది. వేగం చూడటానికి. నిజమైన యాప్‌లో dayground నిమిషానికి ఒకసారి కదులుతుంది.
+site.branddayground.theplaygroundrunsthesameengineas = ఈ సైట్‌లోనూ, ప్లేగ్రౌండ్‌లోనూ ఒకే ఇంజిన్ పనిచేస్తుంది. కదలిక కనిపించడానికి ఇక్కడ వేగం ఎక్కువ. యాప్‌లో dayground నిమిషానికి ఒకసారి కదులుతుంది.
 
 site.branddayground.thespec = స్పెక్
 
@@ -292,31 +292,31 @@ site.branddayground.thewatchhasnolightmodeso = వాచ్‌కు లేత �
 
 site.branddayground.timeofday = రోజు సమయం
 
-site.branddayground.tryitdragthroughadayswitch = ప్రయత్నించండి. ఒక రోజు గుండా లాగండి, స్క్రీన్‌లు మార్చండి, లేత మరియు ముదురు మార్చండి, స్థలం మరియు తేదీ ఎంచుకోండి.
+site.branddayground.tryitdragthroughadayswitch = ప్రయత్నించండి. రోజంతా జరిగే మార్పు చూడటానికి స్లైడర్‌ను లాగండి. స్క్రీన్‌ను మార్చండి, లేత లేదా ముదురు రూపానికి మారండి, ప్రదేశం, తేదీ ఎంచుకోండి.
 
 site.branddayground.usingthedayground = dayground వాడటం
 
 site.branddayground.watch = వాచ్
 
-site.branddayground.watchtheshower = షవర్ చూడండి
+site.branddayground.watchtheshower = నక్షత్రాల జల్లు చూడండి
 
 site.branddayground.web = వెబ్
 
-site.branddayground.workedoutonyourdevicefromits = మీ పరికరంలో, దాని టైమ్‌జోన్ నుండి లెక్కించబడింది. ఎక్కడికీ ఏదీ పంపబడలేదు.
+site.branddayground.workedoutonyourdevicefromits = మీ పరికరం తన టైమ్‌జోన్ ఆధారంగా లెక్కించింది. ఏదీ ఎక్కడికీ పంపబడలేదు.
 
-site.brandlogo.acrosstenrepeatsthelogobecomes330 = పది పునరావృతాల్లో, లోగో { $slot-1 }330° కిరణ లయ{ $slot-2 } అవుతుంది, { $slot-3 }30° ఎయిర్{ $slot-4 }తో వేరుగా నిలుస్తుంది.
+site.brandlogo.acrosstenrepeatsthelogobecomes330 = లోగోలో ఒకే కిరణం పదిసార్లు కనిపిస్తుంది: { $slot-1 }కిరణాల లయకు మొత్తం 330°{ $slot-2 }, { $slot-3 }వాటి మధ్య ఖాళీలకు 30°{ $slot-4 }.
 
-site.brandlogo.air124124 = ఎయిర్ = 1/24 + 1/24
+site.brandlogo.air124124 = ఖాళీ = 1/24 + 1/24
 
-site.brandlogo.air74 = ఎయిర్ = 7/4
+site.brandlogo.air74 = ఖాళీ = 7/4
 
-site.brandlogo.aironthebasecircle = బేస్ వృత్తంపై ఎయిర్
+site.brandlogo.aironthebasecircle = ఆధార వృత్తంపై ఖాళీ
 
-site.brandlogo.allfiveboundariessharethesameorigin = ఐదు హద్దులూ ఒకే ఆరిజిన్. కిరణం భుజాలు మాత్రమే వృత్తం నుండి వైదొలగుతాయి, సౌష్టవంగా.
+site.brandlogo.allfiveboundariessharethesameorigin = ఐదు హద్దులకూ ఒకే కేంద్రం. కిరణం పక్క అంచులు మాత్రమే వృత్తం నుంచి దూరంగా వంగుతాయి. ఆ వంపు రెండు వైపులా ఒకేలా ఉంటుంది.
 
 site.brandlogo.alternatingtipsrevealtworegularpentagons = ప్రత్యామ్నాయ కొనలు రెండు క్రమ పంచభుజాలను చూపిస్తాయి.
 
-site.brandlogo.asinglerayrepeatedtentimesa = ఒకే కిరణం పదిసార్లు పునరావృతం. రింగ్ దాని మధ్య నుండి మరియు దాని ఎయిర్ నుండి పరిష్కరించబడింది. సిలూయెట్ పట్టి ఉన్న స్వర్ణ లాటిస్. ప్రతి సంబంధం స్కేల్‌ను తట్టుకుంటుంది, ఎందుకంటే అది నిర్మాణానికి చెందినది.
+site.brandlogo.asinglerayrepeatedtentimesa = ఒకే కిరణం పదిసార్లు. కేంద్రం, ఖాళీని బట్టి ఏర్పడిన రింగ్. బయట ఆకారం నిలబెట్టే స్వర్ణ నిష్పత్తి జాలం. ఈ సంబంధాలు నిర్మాణంలోనే ఉన్నాయి కాబట్టి పరిమాణం మారినా అలాగే ఉంటాయి.
 
 site.brandlogo.base852 = బేస్ · 8 + √5/2
 
@@ -326,7 +326,7 @@ site.brandlogo.baseanchor = బేస్ యాంకర్
 
 site.brandlogo.basecirclecadence = బేస్-వృత్త కాడెన్స్
 
-site.brandlogo.center = మధ్య
+site.brandlogo.center = కేంద్రం
 
 site.brandlogo.chosen = ఎంచుకున్నది
 
@@ -346,7 +346,7 @@ site.brandlogo.determined = నిర్ణయించినది
 
 site.brandlogo.e8913a = #E8913A
 
-site.brandlogo.each36basesectoriselevenparts = ప్రతి 36° బేస్ సెక్టార్ పదకొండు భాగాలు కిరణం, ఒక భాగం ఎయిర్.
+site.brandlogo.each36basesectoriselevenparts = ఆధార వృత్తంలోని ప్రతి 36° భాగంలో పదకొండు వంతులు కిరణం, ఒక వంతు ఖాళీ.
 
 site.brandlogo.exactsrgbbytesexacthueanglesno = ఖచ్చితమైన sRGB బైట్‌లు · ఖచ్చితమైన హ్యూ కోణాలు · శాంపిల్ చేసిన రంగు లేదు
 
@@ -376,15 +376,15 @@ site.brandlogo.inneredge27452 = లోపలి అంచు{ $slot-1 }27/4 − 
 
 site.brandlogo.insideeitherpentagondiagonalsideisthe = ఏ పంచభుజిలోనైనా, కర్ణం ÷ భుజం స్వర్ణ నిష్పత్తి.
 
-site.brandlogo.intendedcadencearoundthefullbasecircle = పూర్తి బేస్ వృత్తం చుట్టూ ఉద్దేశించిన కాడెన్స్ · ఒక సోర్స్ కిరణం పునరావృతం
+site.brandlogo.intendedcadencearoundthefullbasecircle = ఆధార వృత్తం చుట్టూ ఉండాల్సిన లయ · ఒకే మూల కిరణం పదేపదే వస్తుంది
 
-site.brandlogo.intheclosedformconstructionbothboundaries = మూసి రూప నిర్మాణంలో, రెండు హద్దులూ ఒకే { $slot-1 }√5/2{ $slot-2 } ఆఫ్‌సెట్ మోస్తాయి. వాటి మధ్య కనిపించే ఎయిర్ మోయదు.
+site.brandlogo.intheclosedformconstructionbothboundaries = సూత్రాలతో చేసిన నిర్మాణంలో రెండు హద్దులకూ ఒకే { $slot-1 }√5/2{ $slot-2 } ఆఫ్‌సెట్ ఉంటుంది. వాటి మధ్య కనిపించే ఖాళీకి ఆ ఆఫ్‌సెట్ ఉండదు.
 
 site.brandlogo.inwardnotsoft = లోపలికి, మెత్తగా కాదు.
 
 site.brandlogo.inwardraycurvecomparedwithastraight = సరళ భుజాల కిరణంతో పోల్చిన లోపలి కిరణం వంపు
 
-site.brandlogo.iscarriedbythetiplatticebefore = φ ఏ సూత్రంలో కనిపించే ముందు కొన లాటిస్ దాన్ని మోస్తుంది
+site.brandlogo.iscarriedbythetiplatticebefore = ఏ సూత్రంలోనూ కనిపించక ముందే, కొనలు ఏర్పరచిన జాలంలో φ కనిపిస్తుంది
 
 site.brandlogo.logoat16pixels = 16 పిక్సెల్‌ల వద్ద లోగో
 
@@ -418,9 +418,9 @@ site.brandlogo.n06ring = 06 · రింగ్
 
 site.brandlogo.n06theringdeterminedclosedformtarget = 06 · రింగ్, నిర్ణయించినది · మూసి రూప లక్ష్యం
 
-site.brandlogo.n07cancellation = 07 · క్యాన్సలేషన్
+site.brandlogo.n07cancellation = 07 · సమాన పదాల తొలగింపు
 
-site.brandlogo.n07targetcancellation = 07 · లక్ష్య క్యాన్సలేషన్
+site.brandlogo.n07targetcancellation = 07 · లక్ష్య విలువల్లో సమాన పదాల తొలగింపు
 
 site.brandlogo.n08thegoldenskeleton = 08 · స్వర్ణ అస్థిపంజరం
 
@@ -434,7 +434,7 @@ site.brandlogo.n10theresult = 10 · ఫలితం
 
 site.brandlogo.n1112ray = 11/12 కిరణం
 
-site.brandlogo.n19aroundonecenter = n = 1…9 ఒక మధ్య చుట్టూ
+site.brandlogo.n19aroundonecenter = ఒకే కేంద్రం చుట్టూ n = 1…9
 
 site.brandlogo.n1circle = + 1 వృత్తం
 
@@ -446,19 +446,19 @@ site.brandlogo.n33ray = 33° కిరణం
 
 site.brandlogo.n36apart = 36° దూరం
 
-site.brandlogo.n453015ofwarmseparation = 45° − 30° = 15° వెచ్చని దూరం.
+site.brandlogo.n453015ofwarmseparation = వెచ్చని రంగుల మధ్య 45° − 30° = 15° తేడా.
 
-site.brandlogo.n74air = 7/4 ఎయిర్
+site.brandlogo.n74air = 7/4 ఖాళీ
 
 site.brandlogo.n9rotations = + 9 భ్రమణాలు
 
-site.brandlogo.onecenter = ఒక మధ్య.
+site.brandlogo.onecenter = ఒకే కేంద్రం.
 
 site.brandlogo.onehalfofonepercentofthe = 27 యూనిట్ వ్యాప్తిలో ఒక శాతంలో సగం, మరియు ఉద్దేశపూర్వకంగా కొన వ్యాసార్ధంలో ఒక శాతం.
 
 site.brandlogo.oneirrationalunitmovesthroughtheradii = ఒక అకరణీయ యూనిట్ వ్యాసార్ధాల గుండా వెళ్తుంది, తర్వాత మాయమవుతుంది.
 
-site.brandlogo.onemirroredray = ఒక అద్దపు కిరణం
+site.brandlogo.onemirroredray = ప్రతిబింబించిన ఒక కిరణం
 
 site.brandlogo.onepathonecircleninerotations = ఒక పాత్, ఒక వృత్తం, తొమ్మిది భ్రమణాలు.
 
@@ -468,13 +468,13 @@ site.brandlogo.oneray = ఒక కిరణం
 
 site.brandlogo.onerayfiveraysandtenrays = ఒక కిరణం, ఐదు కిరణాలు, పది కిరణాలు
 
-site.brandlogo.onerayrepeatedtentimesonering = ఒక కిరణం, పదిసార్లు పునరావృతం. ఒక రింగ్, దాని మధ్య నుండి మరియు దాని ఎయిర్ నుండి పరిష్కరించబడింది. పూర్ణాంక కోణాలు, సరళ భిన్నాలు, మరియు φతో ఒక నిర్మాణం.
+site.brandlogo.onerayrepeatedtentimesonering = ఒకే కిరణం పదిసార్లు. కేంద్రం, ఖాళీని బట్టి లెక్కించిన ఒక రింగ్. పూర్ణాంక కోణాలు, సరళ భిన్నాలు, φతో చేసిన నిర్మాణం.
 
 site.brandlogo.onesector = ఒక సెక్టార్
 
 site.brandlogo.onesourceray = ఒక సోర్స్ కిరణం
 
-site.brandlogo.onlythesidecontourchanges = భుజ ఆకృతి మాత్రమే మారుతుంది
+site.brandlogo.onlythesidecontourchanges = పక్క అంచు ఆకారం మాత్రమే మారుతుంది
 
 site.brandlogo.openindex = ఇండెక్స్ తెరవండి
 
@@ -522,7 +522,7 @@ site.brandlogo.selectedaligneddistinctringsollogo = ఎంచుకున్న 
 
 site.brandlogo.selectedcurve = ఎంచుకున్న వక్రం
 
-site.brandlogo.selectedgeometryembeddedexactlythisdeckexplains = ఎంచుకున్న జ్యామితి సరిగ్గా పొందుపరచబడింది · ఈ డెక్ దాని నిర్మాణాన్ని వివరిస్తుంది
+site.brandlogo.selectedgeometryembeddedexactlythisdeckexplains = ఎంచుకున్న జ్యామితిని యథాతథంగా పొందుపరిచారు · దాన్ని ఎలా నిర్మించారో ఈ స్లైడ్‌లు వివరిస్తాయి
 
 site.brandlogo.selectedgeometrystaticselfcontainedanddrawn = ఎంచుకున్న జ్యామితి · స్టాటిక్, స్వయం-సంపూర్ణం, మరియు ఒకే సోర్స్ నుండి గీయబడింది
 
@@ -544,9 +544,9 @@ site.brandlogo.tenrays = పది కిరణాలు
 
 site.brandlogo.tenrepeatedrays = పది పునరావృత కిరణాలు
 
-site.brandlogo.theadjustmentissmallenoughtopreserve = సర్దుబాటు సిలూయెట్‌ను కాపాడేంత చిన్నది, మరియు కిరణాలు రేకుల్లా కనిపించకుండా ఉంచేంత పెద్దది.
+site.brandlogo.theadjustmentissmallenoughtopreserve = సిలూయెట్ అలాగే ఉండేంత చిన్న మార్పు, కిరణాలు రేకుల్లా కనిపించకుండా ఉండేంత పెద్ద మార్పు.
 
-site.brandlogo.theairbetweenrayandring = కిరణం మరియు రింగ్ మధ్య గాలి
+site.brandlogo.theairbetweenrayandring = కిరణానికి, రింగ్‌కు మధ్య ఖాళీ
 
 site.brandlogo.thealigneddistinctring = అలైన్ చేసిన{ $slot-1 }విభిన్న రింగ్.
 
@@ -560,7 +560,7 @@ site.brandlogo.thecontroltargetis27100the = కంట్రోల్ లక్�
 
 site.brandlogo.thedistinctringcenterline = విభిన్న రింగ్ సెంటర్‌లైన్
 
-site.brandlogo.theirrationaltermsshapethefieldtheir = అకరణీయ పదాలు ఫీల్డ్‌ను రూపిస్తాయి; వాటి తేడా ఒక సాధారణ భిన్నం అవుతుంది
+site.brandlogo.theirrationaltermsshapethefieldtheir = అకరణీయ పదాలు నిర్మాణ ఫీల్డ్ ఆకారాన్ని నిర్ణయిస్తాయి; వాటి తేడా ఒక సరళ భిన్నం అవుతుంది
 
 site.brandlogo.themathisthebalance = గణితమే సమతుల్యం
 
@@ -568,21 +568,21 @@ site.brandlogo.theonlyauthoredcontour = ఏకైక రూపొందించ
 
 site.brandlogo.theonlystrokethatsatisfiesbothchoices = రెండు ఎంపికలనూ తీర్చే ఏకైక స్ట్రోక్
 
-site.brandlogo.theraybaseandringouteredge = కిరణ బేస్ మరియు రింగ్ బయటి అంచు రెండూ ఒకే ఐదు-వర్గమూలం-రెండింట-వంతు పదాన్ని కలిగి ఉంటాయి.
+site.brandlogo.theraybaseandringouteredge = కిరణం అడుగు, రింగ్ బయటి అంచు రెండింటిలోనూ ఒకే పదం ఉంది: 5 వర్గమూలంలో సగం.
 
-site.brandlogo.theselectedlogoisfadedwhilethe = ఎంచుకున్న లోగో మసకగా ఉంటుంది, ఒక కిరణం యొక్క ఉద్దేశించిన వ్యాప్తి మరియు దాని పక్క గాలి ఖాళీలు హైలైట్ చేయబడతాయి.
+site.brandlogo.theselectedlogoisfadedwhilethe = ఎంచుకున్న లోగోను మసకగా చూపించి, ఒక కిరణం ఆక్రమించే కోణాన్ని, దాని రెండు పక్కల ఖాళీలను ప్రత్యేకంగా చూపించారు.
 
 site.brandlogo.theselectedlogooverlaidwiththetip = ఎంచుకున్న లోగోపై కొన వృత్తం, కిరణ బేస్, రింగ్ బయటి అంచు, రింగ్ సెంటర్‌లైన్, మరియు రింగ్ లోపలి అంచు ఓవర్‌లే చేయబడ్డాయి.
 
 site.brandlogo.theselectedquadraticrayoverlaysastraight = ఎంచుకున్న క్వాడ్రాటిక్ కిరణం, అదే కొన మరియు బేస్ యాంకర్‌లున్న సరళ పక్కల రిఫరెన్స్‌పై ఓవర్‌లే చేస్తుంది.
 
-site.brandlogo.thestrokeiswhatremainsafterthe = మధ్య మరియు గాలి స్థిరమైన తర్వాత మిగిలేదే స్ట్రోక్.
+site.brandlogo.thestrokeiswhatremainsafterthe = కేంద్రం, ఖాళీని నిర్ణయించాక మిగిలేదే స్ట్రోక్.
 
 site.brandlogo.thetenraytipsmakearegular = పది కిరణ కొనలు ఒక క్రమ దశభుజిని చేస్తాయి. ప్రత్యామ్నాయ కొనలు రెండు క్రమ పంచభుజులను చేస్తాయి.
 
 site.brandlogo.thetwohuesaremadefromsmall = రెండు హ్యూలు చిన్న పూర్ణాంక వెక్టర్‌లతో చేయబడ్డాయి.
 
-site.brandlogo.thirtysixdegreesectordividedintothirty = ముప్పై ఆరు డిగ్రీల సెక్టార్, ముప్పై మూడు డిగ్రీల కిరణంగా మరియు మూడు డిగ్రీల గాలిగా విభజించబడింది
+site.brandlogo.thirtysixdegreesectordividedintothirty = ముప్పై ఆరు డిగ్రీల సెక్టార్: ముప్పై మూడు డిగ్రీలు కిరణానికి, మూడు డిగ్రీలు ఖాళీకి
 
 site.brandlogo.tip272 = కొన · 27/2
 
@@ -602,45 +602,45 @@ site.brandlogo.twochoicesdeterminethethirdquantity = రెండు ఎంప�
 
 site.brandlogo.twoneighboringradii = రెండు పక్క వ్యాసార్ధాలు
 
-site.brandlogo.visiblebowtarget = కనిపించే వంపు లక్ష్యం
+site.brandlogo.visiblebowtarget = కనిపించాల్సిన వంపు
 
 site.brandlogo.w512 = w = √5 − 1/2
 
 site.brandmerch.acreamhangtagaplainstring = క్రీమ్ హ్యాంగ్ ట్యాగ్: పైన సాదా దారం రంధ్రం, దాని కింద పేర్చిన లాకప్
 
-site.brandmerch.acreamnotebookcoverthelogocomes = క్రీమ్ నోట్‌బుక్ కవర్: లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది
+site.brandmerch.acreamnotebookcoverthelogocomes = క్రీమ్ రంగు నోట్‌బుక్ కవర్: పై ఎడమ మూల నుంచి లోగో కనిపిస్తుంది
 
-site.brandmerch.acreamnotebookcoverthelogogoes = క్రీమ్ నోట్‌బుక్ కవర్: లోగో కింది కుడివైపు కిందికి వెళ్తుంది
+site.brandmerch.acreamnotebookcoverthelogogoes = క్రీమ్ రంగు నోట్‌బుక్ కవర్: లోగో కింది కుడి మూల వరకు విస్తరిస్తుంది
 
-site.brandmerch.acreamphonecasewiththelogo = 10:00 వద్ద లోగో ఉన్న క్రీమ్ ఫోన్ కేస్, పెద్దది, అంచు కోస్తుంది
+site.brandmerch.acreamphonecasewiththelogo = క్రీమ్ రంగు ఫోన్ కేస్: గడియారంలో 10:00 దిశలో పెద్ద లోగో, అంచు దగ్గర కొంత భాగం కత్తిరించినట్లు కనిపిస్తుంది
 
 site.brandmerch.acreamphonecasewiththesolar = కింది సగంపై సోలార్ ఇన్‌స్ట్రుమెంట్ ఉన్న క్రీమ్ ఫోన్ కేస్
 
-site.brandmerch.acreampocketcloththelogocomes = క్రీమ్ పాకెట్ క్లాత్: లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది, పదం { $slot-1 } కింది కుడివైపు
+site.brandmerch.acreampocketcloththelogocomes = క్రీమ్ రంగు జేబు రుమాలు: పై ఎడమ మూలలో లోగో, కింది కుడి మూలలో { $slot-1 } అనే పదం
 
-site.brandmerch.acreamteethelogocomesin = క్రీమ్ టీ: లోగో ధరించే వారి కుడి భుజంపై పెద్దదిగా లోపలికి వస్తుంది
+site.brandmerch.acreamteethelogocomesin = క్రీమ్ రంగు టీషర్ట్: వేసుకున్నవారి కుడి భుజం మీదుగా పెద్ద లోగో కనిపిస్తుంది
 
-site.brandmerch.acreamteethelogogoesdown = క్రీమ్ టీ: లోగో కింది కుడి హెమ్‌పై పెద్దదిగా కిందికి వెళ్తుంది
+site.brandmerch.acreamteethelogogoesdown = క్రీమ్ రంగు టీషర్ట్: కింద కుడివైపు అంచు మీదుగా పెద్ద లోగో విస్తరిస్తుంది
 
 site.brandmerch.acreamteewiththesolarinstrument = ముందు భాగమంతా పెద్ద సోలార్ ఇన్‌స్ట్రుమెంట్ ఉన్న క్రీమ్ టీ, ఇంక్ లైన్‌లు
 
-site.brandmerch.acreamtotethelogocomesin = క్రీమ్ టోట్: లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది
+site.brandmerch.acreamtotethelogocomesin = క్రీమ్ రంగు టోట్ బ్యాగ్: పై ఎడమ మూల నుంచి లోగో కనిపిస్తుంది
 
-site.brandmerch.acreamtotethelogogoesdown = క్రీమ్ టోట్: లోగో కింది కుడివైపు కిందికి వెళ్తుంది
+site.brandmerch.acreamtotethelogogoesdown = క్రీమ్ రంగు టోట్ బ్యాగ్: లోగో కింది కుడి మూల వరకు విస్తరిస్తుంది
 
-site.brandmerch.aninkteethelogocomesin = ఇంక్ టీ: లోగో ధరించే వారి కుడి భుజంపై పెద్దదిగా లోపలికి వస్తుంది
+site.brandmerch.aninkteethelogocomesin = ఇంక్ రంగు టీషర్ట్: వేసుకున్నవారి కుడి భుజం మీదుగా పెద్ద లోగో కనిపిస్తుంది
 
-site.brandmerch.aninkteethelogogoesdown = ఇంక్ టీ: లోగో కింది కుడి హెమ్‌పై పెద్దదిగా కిందికి వెళ్తుంది
+site.brandmerch.aninkteethelogogoesdown = ఇంక్ రంగు టీషర్ట్: కింద కుడివైపు అంచు మీదుగా పెద్ద లోగో విస్తరిస్తుంది
 
 site.brandmerch.aninkteewiththesolarinstrument = ముందు భాగమంతా పెద్ద సోలార్ ఇన్‌స్ట్రుమెంట్ ఉన్న ఇంక్ టీ, క్రీమ్ లైన్‌లు
 
-site.brandmerch.anotebooksendpapersthefieldat = నోట్‌బుక్ ఎండ్‌పేపర్‌లు: స్ప్రెడ్ అంతా పూర్తి డోస్‌లో ఫీల్డ్
+site.brandmerch.anotebooksendpapersthefieldat = నోట్‌బుక్ కవర్ లోపలి పేజీలు: ఎదురెదురుగా ఉన్న రెండు పేజీల నిండా ఫీల్డ్
 
 site.brandmerch.aroundclothoninkwiththe = ఇంక్‌పై గుండ్రని క్లాత్, క్రీమ్‌లో సోలార్ ఇన్‌స్ట్రుమెంట్
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }ఆర్ట్.{ $slot-2 } ప్రతి ఆకారం ఔట్‌లైన్ చేసి, లైవ్ టైప్ లేకుండా వెక్టర్ ఆర్ట్ పంపండి. గ్రౌండ్ అంచు వరకు వెళితే బ్లీడ్ జోడించండి; 1/8 in మంచి ప్రారంభం.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }ఆర్ట్‌వర్క్.{ $slot-2 } ప్రతి ఆకారాన్నీ పాత్‌గా మార్చి, ఎడిట్ చేయగల టెక్స్ట్ లేకుండా వెక్టర్ ఫైల్‌ను పంపండి. నేపథ్యం అంచు దాకా ఉంటే బ్లీడ్ జోడించండి; మొదట 1/8 in పెట్టి చూడండి.
 
-site.brandmerch.asetofthreemorningnoonand = మూడింటి సెట్: ఉదయం, నూన్ మరియు సాయంత్రం. ప్రతి మగ్ తన క్షణంలో లోగోను మోస్తుంది, పెద్దది, మగ్ అంచు కోస్తుంది.
+site.brandmerch.asetofthreemorningnoonand = మూడు మగ్‌ల సెట్: ఉదయం, మధ్యాహ్నం, సాయంత్రం. ప్రతి మగ్‌పై ఆ వేళకు సరిపోయే చోట పెద్ద లోగో కనిపిస్తుంది. దానిలో కొంత భాగం మగ్ అంచు దగ్గర కనబడదు.
 
 site.brandmerch.ashirtcarriesthelogoasa = షర్ట్ లోగోను బట్టతో కదిలే పెద్ద ఓవర్‌లేగా మోస్తుంది, కాబట్టి దుస్తుల అంచు మాత్రమే దాన్ని కోస్తుంది. ఛాతీపై ఎప్పుడూ కాదు, జేబుపై ఎప్పుడూ కాదు. ప్రతి డిజైన్ క్రీమ్‌పై మరియు ఇంక్‌పై వస్తుంది.
 
@@ -658,7 +658,7 @@ site.brandmerch.coversunset = కవర్, సూర్యాస్తమయం
 
 site.brandmerch.cream = క్రీమ్
 
-site.brandmerch.endpapersthefieldatfulldose = ఎండ్‌పేపర్‌లు, పూర్తి డోస్‌లో ఫీల్డ్
+site.brandmerch.endpapersthefieldatfulldose = కవర్ లోపలి పేజీలు, పూర్తిగా విస్తరించిన ఫీల్డ్
 
 site.brandmerch.evening = సాయంత్రం
 
@@ -674,7 +674,7 @@ site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } బ్రాం�
 
 site.brandmerch.ink = ఇంక్
 
-site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }లైన్ ఫ్లోర్‌లు.{ $slot-2 } సబ్లిమేషన్‌కు 0.5 pt కంటే, స్క్రీన్ ప్రింట్ లేదా DTF కు 2.4 pt కంటే, లేదా ప్రాసెస్ సొంత కనిష్ఠం కంటే సన్నని లైన్ వద్దు, ఏది పెద్దదో అది.
+site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }లైన్ కనీస మందం.{ $slot-2 } సబ్లిమేషన్‌కు కనీసం 0.5 pt, స్క్రీన్ ప్రింట్ లేదా DTFకు కనీసం 2.4 pt వాడండి. ముద్రణ పద్ధతికి ఇంతకంటే ఎక్కువ మందం అవసరమైతే దాన్నే వాడండి.
 
 site.brandmerch.merch = merch
 
@@ -708,7 +708,7 @@ site.brandmerch.sunrise = సూర్యోదయం
 
 site.brandmerch.sunset = సూర్యాస్తమయం
 
-site.brandmerch.thecovercarriesthelogoatsunrise = కవర్ సూర్యోదయం లేదా సూర్యాస్తమయం వద్ద లోగోను మోస్తుంది. లోపల, ఎండ్‌పేపర్‌లు లేదా స్ప్రే చేసిన అంచు ఏ డోస్‌లోనైనా ఫీల్డ్‌ను మోయవచ్చు.
+site.brandmerch.thecovercarriesthelogoatsunrise = కవర్‌పై సూర్యోదయం లేదా సూర్యాస్తమయం వేళకు సరిపోయే చోట లోగో ఉంటుంది. లోపల కవర్‌కు ఆనుకుని ఉన్న పేజీలపై లేదా రంగు స్ప్రే చేసిన అంచుపై ఫీల్డ్‌ను ఏ తీవ్రతతోనైనా వేయవచ్చు.
 
 site.brandmerch.thedrawingacrossthefrontstartingaround = ముందు భాగమంతా డ్రాయింగ్, సుమారు 12 in వెడల్పు, కాలర్‌కు 3 నుండి 4 in కింద మొదలు. క్రీమ్‌పై ఇంక్ లైన్‌లు, ఇంక్‌పై క్రీమ్ లైన్‌లు.
 
@@ -716,19 +716,19 @@ site.brandmerch.theeveningmugthelogogoesdown = సాయంత్రం మగ�
 
 site.brandmerch.thehangtag = హ్యాంగ్ ట్యాగ్
 
-site.brandmerch.thelogoat1000 = 10:00 వద్ద లోగో
+site.brandmerch.thelogoat1000 = గడియారంలో 10:00 దిశలో లోగో
 
-site.brandmerch.thelogoatonetimeofday = రోజులో ఒక సమయంలో లోగో, షర్ట్ అంతటా తన పాత్‌పై, సుమారు 16 in అంతటా మొదలు. ఉదయం అది ధరించే వారి కుడి భుజంపై లోపలికి వస్తుంది. సాయంత్రం, మీరు షర్ట్‌ను చూస్తుంటే, అది కింది కుడి హెమ్‌పై కిందికి వెళ్తుంది. మధ్యాహ్న టీ లేదు.
+site.brandmerch.thelogoatonetimeofday = షర్ట్‌పై లోగో మార్గంలో రోజులోని ఒక వేళను ఎంచుకోండి. లోగో వెడల్పు మొదట దాదాపు 16 in ఉంచండి. ఉదయం లోగో వేసుకున్నవారి కుడి భుజం మీదుగా కనిపిస్తుంది. సాయంత్రం, షర్ట్‌ను ఎదురుగా చూస్తే, లోగో కింద కుడివైపు అంచు మీదుగా విస్తరిస్తుంది. మధ్యాహ్నం రూపంతో టీషర్ట్ లేదు.
 
-site.brandmerch.thelogocomesinatthetop = లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది లేదా కింది కుడివైపు కిందికి వెళ్తుంది, బ్యాగ్ అంచు కోస్తుంది, బ్యాగ్ వెడల్పులో సుమారు ముప్పావు నుండి మొదలు. అది స్ట్రాప్‌లకు దూరంగా ఉంటుంది.
+site.brandmerch.thelogocomesinatthetop = బ్యాగ్‌పై లోగో పై ఎడమ మూల నుంచి కనిపిస్తుంది లేదా కింది కుడి మూలకు దిగుతుంది. అంచు దాటిన భాగం కనిపించదు. మొదట లోగో వెడల్పు బ్యాగ్ వెడల్పులో దాదాపు ముప్పావు ఉంచండి. అది పట్టీలపై ఉండకూడదు.
 
 site.brandmerch.themorningandeveningtees = ఉదయం మరియు సాయంత్రం టీలు
 
-site.brandmerch.themorningmugthelogocomesin = ఉదయం మగ్: లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది
+site.brandmerch.themorningmugthelogocomesin = ఉదయం మగ్: పై ఎడమ మూల నుంచి లోగో కనిపిస్తుంది
 
 site.brandmerch.themug = మగ్
 
-site.brandmerch.thenoonmugthelogohighin = నూన్ మగ్: లోగో మధ్యలో పైన
+site.brandmerch.thenoonmugthelogohighin = మధ్యాహ్నం మగ్: మధ్యలో ఎత్తుగా ఉన్న లోగో
 
 site.brandmerch.thephonecase = ఫోన్ కేస్
 
@@ -736,7 +736,7 @@ site.brandmerch.theroundclothcarriesthesolarinstrument = గుండ్రన�
 
 site.brandmerch.thesolarinstrument = సోలార్ ఇన్‌స్ట్రుమెంట్
 
-site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }సోలార్ ఇన్‌స్ట్రుమెంట్{ $slot-2 } 12 × 16 in ప్లేట్‌పై 1.1 mm లైన్‌లతో మొదలవుతుంది. ప్రాసెస్‌కు బరువైన లైన్‌లు అవసరమైతే, దాని ప్రింట్ వెయిట్ నుండి మొదలుపెట్టండి, 2 mm, మరియు డ్రాయింగ్ మొత్తాన్ని వస్తువుతో స్కేల్ చేయండి.
+site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }సోలార్ ఇన్‌స్ట్రుమెంట్{ $slot-2 } కోసం 12 × 16 in పలకపై 1.1 mm మందం గీతలతో మొదలుపెట్టండి. ముద్రణ పద్ధతికి మందమైన గీతలు అవసరమైతే ముద్రణ మందమైన 2 mmతో మొదలుపెట్టి, వస్తువు పరిమాణానికి తగిన నిష్పత్తిలో మొత్తం డ్రాయింగ్‌ను మార్చండి.
 
 site.brandmerch.thesolarinstrumenttee = సోలార్ ఇన్‌స్ట్రుమెంట్ టీ
 
@@ -748,7 +748,7 @@ site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }టింట్‌ల�
 
 site.brandmerch.totes = టోట్‌లు
 
-site.brandmerch.twooptionsbothrightthesolarinstrument = రెండు ఎంపికలు, రెండూ సరి: కింది సగంపై సోలార్ ఇన్‌స్ట్రుమెంట్, కెమెరాకు దూరంగా, లేదా 10:00 వద్ద లోగో, పెద్దది, అంచు కోస్తుంది.
+site.brandmerch.twooptionsbothrightthesolarinstrument = రెండు రూపాలూ సరైనవే: కెమెరాకు అడ్డురాకుండా కింది సగంలో సోలార్ ఇన్‌స్ట్రుమెంట్, లేదా గడియారంలో 10:00 దిశలో అంచు దాటి కనిపించే పెద్ద లోగో.
 
 site.brandscript.copied = కాపీ అయింది
 
@@ -756,23 +756,23 @@ site.brandscript.copyfailed = కాపీ సాధ్యం కాలేదు
 
 site.brandscript.selectandcopy = ఎంచుకుని కాపీ చేయండి
 
-site.brandsystem.abuiltaccentispartofhow = { $slot-1 }నిర్మించిన యాక్సెంట్{ $slot-2 } వస్తువు ఎలా చేయబడిందో దానిలో భాగం: పైప్ అంచు, రిబ్, స్ట్రాప్ ఛానెల్, గసెట్, పేజీ అంచు. లోగో దానిపై ఎప్పుడూ ఉండదు.
+site.brandsystem.abuiltaccentispartofhow = { $slot-1 }తయారీలోనే చేరే అలంకరణ{ $slot-2 } వస్తువు నిర్మాణంలో భాగం: పైపింగ్ ఉన్న అంచు, రిబ్, పట్టీ వెళ్లే కాలువ, గసెట్, పేజీ అంచు. దానిపై లోగో ఎప్పుడూ ఉండదు.
 
-site.brandsystem.amemoryyouragentscanworkfrom = మీ ఏజెంట్‌లు పని చేయగల ఒక జ్ఞాపకం.
+site.brandsystem.amemoryyouragentscanworkfrom = మీ ఏజెంట్‌లు తమ పనికి ఆధారంగా వాడుకోగల జ్ఞాపకం.
 
 site.brandsystem.anobject = ఒక వస్తువు
 
-site.brandsystem.anobjectisagroundonelogo = ఒక వస్తువు అంటే ఒక గ్రౌండ్, ఒక లోగో, గరిష్ఠంగా ఒక గ్రాఫిక్ మరియు గరిష్ఠంగా ఒక నిర్మించిన యాక్సెంట్, గరిష్ఠంగా రెండు రంగుల్లో.
+site.brandsystem.anobjectisagroundonelogo = ఒక వస్తువుపై ఒక నేపథ్యం, ఒక లోగో ఉంటాయి. ఒక గ్రాఫిక్, తయారీలోనే చేరే ఒక అలంకరణ వరకు వాడవచ్చు. రెండు రంగులకు మించకూడదు.
 
-site.brandsystem.anobjectusesoneortwocolors = ఒక వస్తువు ఒకటి లేదా రెండు రంగులు వాడుతుంది, దాని గ్రౌండ్‌తో పాటు. లోగో సొంత గోల్డ్ మరియు ఆరెంజ్ లోగోే, కాబట్టి అవి ఆ రెండింటి లెక్కలో రావు. ఒక రంగు, ఇంక్, టోన్ లేదా foil లో ఉన్న లోగో ఆ రెండింటిలో ఒకదాన్ని తీసుకుంటుంది.
+site.brandsystem.anobjectusesoneortwocolors = నేపథ్యానికి అదనంగా వస్తువుపై ఒకటి లేదా రెండు రంగులు వాడవచ్చు. లోగోలోని బంగారు, నారింజ రంగులు దానిలో భాగమే కాబట్టి ఆ రెండు రంగుల లెక్కలోకి రావు. లోగో ఒకే రంగులో ఉంటే, అది ఇంక్, టోన్ లేదా foil అయినా, ఆ రెండింటిలో ఒకటిగా లెక్కించండి.
 
-site.brandsystem.asyoulookattheobjectthe = మీరు వస్తువును చూస్తుంటే, లోగో సూర్యోదయానికి ఎగువ ఎడమవైపు లోపలికి వస్తుంది, సూర్యాస్తమయానికి కింది కుడివైపు కిందికి వెళ్తుంది. అది పెద్దది, అంచు కోస్తుంది, మరియు అది వస్తువు యొక్క ఒకే లోగో మరియు దాని ఒకే గ్రాఫిక్.
+site.brandsystem.asyoulookattheobjectthe = వస్తువును ఎదురుగా చూస్తే, సూర్యోదయానికి లోగో పై ఎడమ మూల నుంచి కనిపిస్తుంది. సూర్యాస్తమయానికి అది కింది కుడి మూలకు దిగుతుంది. లోగో పెద్దగా ఉంటుంది, అంచు దాటిన భాగం కనిపించదు. అదే ఆ వస్తువుపై ఉన్న ఏకైక లోగో, ఏకైక గ్రాఫిక్.
 
 site.brandsystem.atimeofday = రోజులో ఒక సమయం
 
 site.brandsystem.bodyinter17pxink = { $slot-1 }body{ $slot-2 } · Inter, 17 px, ఇంక్
 
-site.brandsystem.brass = బ్రాస్
+site.brandsystem.brass = ఇత్తడి
 
 site.brandsystem.clearspace = ఖాళీ చోటు
 
@@ -784,17 +784,17 @@ site.brandsystem.displaycomfortaabold = { $slot-1 }display{ $slot-2 } · Comfort
 
 site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
 
-site.brandsystem.eveningthelogogoesdownatthe = సాయంత్రం: లోగో కింది కుడివైపు కిందికి వెళ్తుంది
+site.brandsystem.eveningthelogogoesdownatthe = సాయంత్రం: లోగో కింది కుడి మూలకు దిగుతుంది
 
 site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = లోగోకు మించి { $slot-1 } తో గీసేది అంతా: కొన్ని సంఖ్యలు, ఒక మూసుకున్న ప్యాలెట్, ఒక లైన్ వెయిట్, ఒక డ్రాయింగ్, ఒక ఫీల్డ్ మరియు ప్రతి వస్తువుకు ఒక నియమం. దానిలో ఎక్కువ లోగో సొంత జ్యామితి నుండి వస్తుంది; డ్రాయింగ్ denver‌పై ఆకాశం నుండి వస్తుంది.
 
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }ఐబ్రో{ $slot-2 } · Inter Bold, 13 px, ఆరెంజ్ ఇంక్, చిన్న ఆరెంజ్ రూల్ తర్వాత. అక్షర అంతరం లేదు.
+site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }చిన్న పై శీర్షిక{ $slot-2 } · Inter Bold, 13 px, నారింజ ఇంక్, చిన్న నారింజ గీత తర్వాత. అక్షరాల మధ్య అదనపు అంతరం లేదు.
 
 site.brandsystem.fromtilecreamforadebossor = tile క్రీమ్ నుండి, టోన్‌లో డీబాస్ లేదా టెక్స్‌చర్ కోసం. ఒక టోన్ గ్రౌండ్‌గా లెక్కించబడుతుంది.
 
 site.brandsystem.grounds = గ్రౌండ్‌లు
 
-site.brandsystem.hardwareandengravingneveranink = హార్డ్‌వేర్ మరియు ఎన్‌గ్రేవింగ్. ఎప్పుడూ ఇంక్ కాదు.
+site.brandsystem.hardwareandengravingneveranink = లోహపు భాగాలకు, చెక్కడానికి. ఇంక్‌గా ఎప్పుడూ వాడకూడదు.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }హెడ్డింగ్{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
@@ -810,7 +810,7 @@ site.brandsystem.inthelogoandthefieldangles = లోగోలో మరియు
 
 site.brandsystem.kind = రకం
 
-site.brandsystem.ledeinter19pxsoftink = { $slot-1 }లీడ్{ $slot-2 } · Inter, 19 px, మెత్తని ఇంక్
+site.brandsystem.ledeinter19pxsoftink = { $slot-1 }పరిచయ పేరా{ $slot-2 } · Inter, 19 px, లేత ఇంక్
 
 site.brandsystem.liketherestofthebrandpages = మిగతా బ్రాండ్ పేజీల లాగా, ఈ పేజీ మరొకరి సర్వర్ నుండి ఏదీ లోడ్ చేయదు, కుకీలు పెట్టదు.
 
@@ -822,11 +822,11 @@ site.brandsystem.midday = మధ్యాహ్నం
 
 site.brandsystem.middaythelogoatthetopof = మధ్యాహ్నం: లోగో తన చాప పైభాగంలో
 
-site.brandsystem.morningthelogocomesinatthe = ఉదయం: లోగో ఎగువ ఎడమవైపు లోపలికి వస్తుంది
+site.brandsystem.morningthelogocomesinatthe = ఉదయం: పై ఎడమ మూల నుంచి లోగో కనిపిస్తుంది
 
 site.brandsystem.numbers = సంఖ్యలు
 
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }ఒక వస్తువుపై,{ $slot-2 } లైన్‌లు కొనలకు సుమారు 3 mm దాటి ఆగుతాయి, నిజమైన దానిపై మీరు సర్దుబాటు చేసే ప్రారంభ బిందువు. చోటు కోసం నమూనా నుండి ఏదీ పంచ్ చేయబడదు.
+site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }వస్తువుపై,{ $slot-2 } గీతలు కొనలు దాటాక దాదాపు 3 mm వద్ద ఆగుతాయి. మొదట ఈ దూరం తీసుకుని నిజమైన వస్తువుపై సరిచూడండి, అవసరమైతే మార్చండి. చోటు చేయడానికి నమూనాలో ఏ భాగాన్నీ కత్తిరించకూడదు.
 
 site.brandsystem.onanobjectthesolarinstrumentclose = ఒక వస్తువుపై: సోలార్ ఇన్‌స్ట్రుమెంట్ దగ్గరగా, దాని లైన్‌లు లోగో కొనలను కొంచెం దాటి ఆగుతాయి
 
@@ -840,19 +840,19 @@ site.brandsystem.onascreenthelogowitha = స్క్రీన్‌పై: క�
 
 site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }ఒక వస్తువుకు ఒక లోగో.{ $slot-2 } దాని పరిమాణం మరియు స్థానం నిజమైన దానిపై కంటితో పెట్టబడతాయి.
 
-site.brandsystem.onscreenthehairlineisinkat = స్క్రీన్‌పై హెయిర్‌లైన్ క్రీమ్‌పై 30 % ఇంక్, ఇంక్‌పై 28 % క్రీమ్, లేదా పూర్తి గోల్డ్, మరియు 1 px కంటే సన్నగా ఎప్పుడూ కాదు. ప్రింట్ దాన్ని ఒక సాలిడ్ రంగుగా మారుస్తుంది, ప్రాసెస్ అనుమతించే దానికంటే సన్నగా ఎప్పుడూ కాదు.
+site.brandsystem.onscreenthehairlineisinkat = స్క్రీన్‌పై సన్నని గీత క్రీమ్‌పై 30 % ఇంక్‌లో, ఇంక్‌పై 28 % క్రీమ్‌లో లేదా పూర్తి బంగారు రంగులో ఉంటుంది. అది 1 px కంటే సన్నగా ఉండకూడదు. ముద్రణలో ఒకే ఘన రంగు వాడండి. ముద్రణ పద్ధతి అనుమతించే మందం కంటే సన్నగా వేయకండి.
 
 site.brandsystem.ontheoutsideofanobjectthe = వస్తువు బయట ఫీల్డ్ ఔట్‌లైన్‌లు మాత్రమే, దాన్ని మేము నిర్మాణ డోస్ అంటాము. లోపల, లైనింగ్‌పై, ఎండ్‌పేపర్‌పై లేదా స్ప్రే చేసిన అంచుపై, అది ఏ డోస్‌లోనైనా రంగు తీసుకోవచ్చు: సన్నని రాంబ్‌లపై గోల్డ్, లావు వాటిపై ఆరెంజ్.
 
 site.brandsystem.outsideconstructiondose = బయట: నిర్మాణ డోస్
 
-site.brandsystem.physicalthingsstartonalightground = భౌతిక వస్తువులు లేత గ్రౌండ్‌పై మొదలవుతాయి, స్టాక్ సరిపోతే ఇంక్ ఉంటుంది. కాపీ చేయడానికి hex విలువలు { $slot-1 }బ్రాండ్ పేజీ{ $slot-2 } పై ఉన్నాయి.
+site.brandsystem.physicalthingsstartonalightground = వస్తువులకు ముందుగా లేత నేపథ్యం వాడండి. మెటీరియల్‌కు సరిపోతే ఇంక్ రంగు వాడవచ్చు. కాపీ చేయాల్సిన hex విలువలు { $slot-1 }బ్రాండ్ పేజీ{ $slot-2 }లో ఉన్నాయి.
 
 site.brandsystem.retiredandnotusedonanythingnew = రిటైర్ అయింది, కొత్త దేనిపైనా వాడబడదు: లాటిస్, టైల్‌లు, రోజెట్, ఫ్యాన్, ఏకకేంద్ర రింగ్‌లు మరియు ప్రతి కటౌట్.
 
 site.brandsystem.seehowagentsreadit = ఏజెంట్‌లు దీన్ని ఎలా చదువుతాయో చూడండి
 
-site.brandsystem.sixdatepathsfromthelongestday = ఆరు తేదీ పాత్‌లు, పొడవైన రోజు నుండి పొట్టి రోజు వరకు, 6:00 నుండి 18:00 వరకు గంటలను దాటుతాయి. చాపలు క్షితిజానికి పైన 20°, 40° మరియు 60°ను గుర్తిస్తాయి, టిక్‌లు దాని చుట్టూ ప్రతి 10°కు నడుస్తాయి. లైన్‌లు లోగో కొనలను కొంచెం దాటి ఆగుతాయి. అది నిజమైన ఆకాశాన్ని అనుసరిస్తుంది, ఐదు దిశలను కాదు.
+site.brandsystem.sixdatepathsfromthelongestday = అతి పొడవైన రోజు నుంచి అతి చిన్న రోజు వరకు ఆరు తేదీల మార్గాలు 6:00 నుంచి 18:00 వరకు గంటలను దాటుతాయి. క్షితిజానికి పైన 20°, 40°, 60° వద్ద చాపలు ఉంటాయి. క్షితిజం చుట్టూ ప్రతి 10°కు ఒక గుర్తు ఉంటుంది. గీతలు లోగో కొనలను కొద్దిగా దాటిన తర్వాత ఆగుతాయి. ఈ చిత్రం నిజమైన ఆకాశాన్ని అనుసరిస్తుంది, ఐదు దిశలను కాదు.
 
 site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol గోల్డ్ #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol ఆరెంజ్ #E8913A
 
@@ -1574,7 +1574,7 @@ site.features.bydefaultaheadsetmicrophoneisused = డిఫాల్ట్‌గ
 
 site.features.calendarsstartoff = క్యాలెండర్‌లు ఆఫ్‌తో మొదలవుతాయి{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } మరియు Gemini ఎక్స్‌పోర్ట్‌లు, Evernote, ఆడియో ఆర్కైవ్‌లు, క్యాలెండర్‌లు, ఫోటోలు మరియు PDFలు. AI చాట్ ఎక్స్‌పోర్ట్‌లు వాటి లోపల ఉన్నదాని వల్ల గుర్తించబడతాయి, ఫైల్ పేర్ల వల్ల కాదు.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 }, Gemini ఎక్స్‌పోర్ట్‌లు, Telegram, Slack చాట్ ఎక్స్‌పోర్ట్‌లు, Evernote, ఆడియో ఆర్కైవ్‌లు, Fireflies, Whisper ట్రాన్స్క్రిప్ట్‌లు, క్యాలెండర్‌లు, ఫోటోలు, PDFలు. AI చాట్ ఎక్స్‌పోర్ట్‌లను గుర్తించేది వాటిలోని కంటెంట్‌ను బట్టి, ఫైల్ పేర్లను బట్టి కాదు.
 
 site.features.checkingandleaving = సరిచూడటం మరియు వెళ్లిపోవడం
 
@@ -1630,7 +1630,7 @@ site.features.exportasanordinaryzip = ఎక్స్‌పోర్ట్, ఒ�
 
 site.features.fixwhospokeorwhathappenedonce = ఎవరు మాట్లాడారో లేదా ఏమి జరిగిందో ఒక్కసారి సరిచేయండి, మీ జర్నల్ మిగతా భాగం అనుసరిస్తుంది.
 
-site.features.foreachagentchoosewhatitmay = ప్రతి ఏజెంట్‌కు, { $slot-1 }అది ఏమి చదవవచ్చో ఎంచుకోండి{ $slot-2 } (ట్రాన్స్క్రిప్ట్‌లు, వ్యక్తులు మరియు ప్రదేశాలు, స్క్రీన్ టెక్స్ట్, శరీరం) మరియు మీ జీవితంలోని ఏ భాగాలు.
+site.features.foreachagentchoosewhatitmay = ప్రతి ఏజెంట్ { $slot-1 }ఏం చదవవచ్చో ఎంచుకోండి{ $slot-2 } (ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, ఫోటోలు, స్థలాలు, వ్యక్తులు, స్క్రీన్ టెక్స్ట్, శరీరం). మీ జీవితంలోని ఏ భాగాలను చదవవచ్చో కూడా ఎంచుకోండి.
 
 site.features.howanagentreachesyourjournal = ఏజెంట్ మీ జర్నల్‌తో ఎలా కనెక్ట్ అవుతుంది.
 
@@ -2236,7 +2236,7 @@ site.featuresdevices.signeddebrpmortarball = సంతకం చేసిన deb
 
 site.featuresdevices.signedintheapp = సంతకం చేసినది, యాప్‌లో
 
-site.featuresdevices.signedpackagesdebrpmoratarball = సంతకం చేసిన ప్యాకేజీలు (deb, rpm లేదా tarball), సంతకం చేసిన జాబితాతో సరిచూడబడతాయి.
+site.featuresdevices.signedpackagesdebrpmoratarball = సంతకం చేసిన ప్యాకేజీలు (deb, rpm లేదా tarball), సంతకం చేసిన జాబితాతో సరిచూస్తారు. install.shతో ఇన్‌స్టాల్ చేస్తే రోజూ అప్‌డేట్‌ల కోసం చూస్తుంది. మీ జర్నల్ మళ్లీ మొదలైనప్పుడు కొత్త వెర్షన్ నడుస్తుంది. రిపోజిటరీ నుంచి ఇన్‌స్టాల్ చేస్తే సిస్టమ్ అప్‌డేటర్ ద్వారా అప్‌డేట్‌లు వస్తాయి.
 
 site.featuresdevices.signedupdatestheappchecksforitself = యాప్ తానే సరిచూసుకునే సంతకం చేసిన అప్‌డేట్‌లు.
 
@@ -2370,8 +2370,6 @@ site.featuresevidence.yourcorrectionyou = మీ సవరణ{ $slot-1 }మీ�
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = మీ జర్నల్ ఆడియోను, అది గుర్తించిందాన్ని, తన సారాంశాన్ని మరియు మీ సవరణలను వేరు వేరు వాటిగా ఉంచుతుంది. మీ రోజు యొక్క ఒక చదువు ఒక జ్ఞాపకానికి చేరుస్తుంది, చెప్పబడిందాన్ని ఎప్పుడూ తిరిగి రాయదు. { $slot-1 }సవరణ{ $slot-2 } మీది, మీరు దాన్ని వెనక్కి తీసుకోవచ్చు.
 
-
-
 site.index.alwayslocal = ఎప్పుడూ లోకల్
 
 site.index.anotefromthefounder = వ్యవస్థాపకుడి నుండి ఒక గమనిక
@@ -2382,17 +2380,13 @@ site.index.awatercolorportraitofjeremie = jeremie miller వాటర్‌క�
 
 site.index.checkitsours = అది మాదని సరిచూడండి
 
-
 site.index.howyourjournalworks = మీ జర్నల్ ఎలా పని చేస్తుంది
 
 site.index.howyourjournalworksin = మీ జర్నల్ ఎలా పని చేస్తుంది, మూడు భాగాల్లో
 
-
 site.index.itsearlysowhen = ఇంకా తొందర, కాబట్టి కఠినమైన అంచు తగిలితే, { $slot-1 }నాకు చెప్పండి{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
-
-
 
 site.index.n100opensource = 100% ఓపెన్ సోర్స్
 
@@ -2403,7 +2397,6 @@ site.index.n2whatgoesin = { $slot-1 }2.{ $slot-2 }లోపలికి వె�
 site.index.n3youragents = { $slot-1 }3.{ $slot-2 }మీ ఏజెంట్‌లు
 
 site.index.nextpart = తర్వాతి భాగం
-
 
 site.index.oneachofyourown = మీ సొంత పరికరాల్లో ఒక్కోదానిలో, మీ జర్నల్ కోసం { $slot-1 } యాప్ ఏమి స్వీకరిస్తుందో మీరు ఎంచుకుంటారు, మరియు కావలసినప్పుడు దాన్ని పాజ్ చేయవచ్చు.
 
@@ -2433,21 +2426,15 @@ site.index.solstonethejournalyouve = { $slot-1 } · మీరు ఎప్పు
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచబడింది
 
-
 site.index.thejournalyouvealways = మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచబడింది.
 
 site.index.thesolstoneapponeachdevicefrom = ప్రతి పరికరంపై { $slot-1 } యాప్, విడుదలైన వెర్షన్‌ల నుండి. { $slot-2 } మరియు { $slot-3 } టెస్ట్ డేటాతో చూపించబడ్డాయి.
 
 site.index.thesolstonemenuona = mac లో { $slot-1 } మెనూ: కనెక్ట్ అయి ఉంది, తాజాగా ఉంది, పాజ్ చేయండి, సెట్టింగ్‌లు తెరవండి, జర్నల్ తెరవండి, { $slot-2 } గురించి, అప్‌డేట్‌లు సరిచూడండి, { $slot-3 } నుండి నిష్క్రమించండి
 
-
-
-
-
 site.index.weaskedclaudecodethisonceand = మేము { $slot-1 } ను ఒకసారి అడిగాం, అది డెమో జర్నల్ నుండి పని చేసింది. సమాధానం వచ్చినట్టే చూపించబడింది, అది అడిగిన దాని సొంత నమోదు జర్నల్{ $slot-2 }s‌లో నమోదు అయింది.
 
 site.index.whatgoesin = లోపలికి వెళ్ళేది
-
 
 site.index.whatyourjournalrecorded = మీ జర్నల్ నమోదు చేసింది
 
@@ -2458,7 +2445,6 @@ site.index.yourdays = మీ రోజులు
 site.index.yourdigitallifeshouldbelong = మీ డిజిటల్ జీవితం మీదే కావాలి, ఏజెంట్‌లు దాని నుండి పని చేసినా. దాన్ని నిజం చేయడానికి నేను { $slot-1 } ను నిర్మిస్తున్నాను.
 
 site.index.yourowndevicesdothe = ఉంచేది మీ సొంత పరికరాలే. మీ స్క్రీన్ నుండి, మీ ఆడియో నుండి, మీరు వెళ్ళే స్థలాల వరకు, ఏమి పంచుకోవాలో మీరు ఎంచుకుంటారు, అదంతా మీ ప్రైవేట్ జర్నల్‌లోకి వెళ్తుంది, హోస్ట్ చేసేది మీరే.
-
 
 site.install.addthesignedrepositoryforyourdistribution = మీ డిస్ట్రిబ్యూషన్ కోసం సంతకం చేసిన రిపోజిటరీని జోడించండి. { $slot-1 } ప్యాకేజీ మీ జర్నల్ ({ $slot-2 })ను మరియు డెస్క్‌టాప్ యాప్ ({ $slot-3 })ను రెండింటినీ ఇన్‌స్టాల్ చేస్తుంది. ఒకటే కావాలంటే, బదులుగా { $slot-4 } లేదా { $slot-5 } ఇన్‌స్టాల్ చేయండి.
 
@@ -2564,7 +2550,7 @@ site.integrate.asignedinagentstays = సైన్ ఇన్ అయిన ఏజ�
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = దీనికి అనుగుణంగా రూపొందించండి: మీరు పెయిరింగ్ కోడ్ తెరిచి ఉంచే వరకు { $slot-1 } మరియు { $slot-2 } 403 ఇస్తాయి, కాబట్టి ముందు ఒకటి చేయమని మీకు చెప్పండి. ప్రతి రిఫ్రెష్ అప్పటి నుండి 30 రోజులు అనుమతిని సజీవంగా ఉంచుతుంది, ఒకటి లేకుండా 30 రోజులు గడిస్తే కనెక్షన్ పాజ్ అవుతుంది. పాజ్ అయిన కనెక్షన్ ఇంకా రిఫ్రెష్ అవ్వగలదు, కానీ ప్రతి టూల్ కాల్ అది పాజ్ అయిందని చెప్పే ఎర్రర్ ఇస్తుంది, కాబట్టి మీ జర్నల్ ఏజెంట్‌ల యాప్‌లో దాన్ని కొనసాగించమని మీకు చెప్పండి. { $slot-3 } అని సమాధానం వచ్చిన రిఫ్రెష్ అంటే ఈ క్రెడెన్షియల్ ఇక పని చేయదు, కాబట్టి మీ జర్నల్ ఏజెంట్‌ల యాప్‌లో మీ క్లయింట్‌ను మళ్ళీ కనెక్ట్ చేయమని మీరు అడగండి.
+site.integrate.designforitregisterand = క్లయింట్‌ను రూపొందించేటప్పుడు ఇది గుర్తుంచుకోండి: జర్నల్ యజమాని పెయిరింగ్ కోడ్ తెరిచి ఉంచేవరకు { $slot-1 }, { $slot-2 } 403 ఇస్తాయి. ముందు ఒక కోడ్ రూపొందించమని వారికి చెప్పండి. ప్రతి రిఫ్రెష్‌తో అప్పటి నుంచి 30 రోజుల వరకు అనుమతి చెల్లుతుంది. 30 రోజులు రిఫ్రెష్ లేకపోతే కనెక్షన్ పాజ్ అవుతుంది. పాజ్‌లోనూ రిఫ్రెష్ చేయవచ్చు. కానీ ప్రతి టూల్ కాల్, రిసోర్స్ రీడ్ కనెక్షన్ పాజ్ అయిందనే ఎర్రర్‌ను ఇస్తాయి. రిసోర్స్ చిరునామాలేవీ జాబితాలో రావు. కనెక్షన్‌ను తమ జర్నల్‌లోని ఏజెంట్‌ల యాప్‌లో మళ్లీ కొనసాగించమని యజమానికి చెప్పండి. రిఫ్రెష్‌కు { $slot-3 } వస్తే ఆ క్రెడెన్షియల్ ఇక పనిచేయదు. తమ జర్నల్‌లోని ఏజెంట్‌ల యాప్‌లో మీ క్లయింట్‌ను మళ్లీ కనెక్ట్ చేయమని వారిని అడగండి.
 
 site.integrate.facetswithtranscriptsorbody = ఫాసెట్‌లు, ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు లేదా శరీరంతో
 
@@ -2576,26 +2562,25 @@ site.integrate.forpeopleincludelistsupto50aday = వ్యక్తుల కో
 
 site.integrate.forphotosincludelistsupto50aday = ఫోటోల కోసం, { $slot-1 } రోజుకు 50 వరకు జాబితా చేస్తుంది, ముందున్నవి ముందు, తెలిస్తే ఒక్కోదాని { $slot-2 } తో, అందుబాటులో ఉంటే { $slot-3 } తో, మరియు దాని వివరణతో. { $slot-4 } అంటే ఒక రోజుకు 50 కంటే ఎక్కువ, మరియు { $slot-5 } అంటే పరిధి సంఖ్య పూర్తి కాలేదు. మిగతావి { $slot-6 } కనుగొంటుంది. { $slot-7 } మరియు { $slot-8 } నుండి ఫోటో ఫలితాలు { $slot-9 } మరియు { $slot-10 } కూడా మోస్తాయి. { $slot-11 } { $slot-12 } తీసుకుంటుంది: { $slot-13 }, డిఫాల్ట్, పొడవైన వైపున గరిష్టం 1024 పిక్సెల్‌లు, లేదా { $slot-14 }, పొడవైన వైపున గరిష్టం 320 పిక్సెల్‌లు, గ్రిడ్‌లు, కాంటాక్ట్ షీట్‌లు మరియు బ్యాచ్‌ల కోసం.
 
-site.integrate.forplacesincludelistsupto50aday = స్థలాల కోసం, { $slot-1 } రోజుకు సందర్శనలు, ఉండడాలు మరియు లొకేషన్ రీడింగ్‌ల వ్యవధులు 50 వరకు జాబితా చేస్తుంది, ఒక్కోదానికి { $slot-3 } పూర్తిగా చదివే { $slot-2 } తో. { $slot-4 }, మరియు { $slot-6 } లో స్థలాలున్న { $slot-5 }, తమ మొదటి పేజీలో { $slot-7 } ను మరియు ఒక్కో స్థలం ఎన్ని రోజులు వచ్చిందో కూడా ఇస్తాయి. స్థలాలను వెతకడం రోజుకు ఒక ఫలితం ఇస్తుంది. వీటిలో ఒక్కోది ఖచ్చితమైన కోఆర్డినేట్‌లు, సుమారు 1 కి.మీ సెల్‌లు, లేదా పేర్లు మాత్రమే మోస్తుంది, మీరు ఎంచుకున్నట్టు.
+site.integrate.forplacesincludelistsupto50aday = స్థలాల కోసం { $slot-1 } రోజుకు 50 సందర్శనలు, బసలు, లొకేషన్ రీడింగ్‌ల వ్యవధుల వరకు చూపిస్తుంది. ఒక్కోదానికి ఉన్న { $slot-2 }ను { $slot-3 } పూర్తిగా చదువుతుంది. { $slot-4 }, అలాగే { $slot-6 }లో స్థలాలు ఉన్న { $slot-5 } మొదటి పేజీలో { $slot-7 }, మీ స్థలాలను కూడా ఇస్తాయి. ఒక్కో స్థలం ఎన్ని రోజులు కనిపించింది, ఎన్ని సందర్శనలు, బసలు ఉన్నాయి, వాటిలో తెలిసిన వ్యవధుల మొత్తం ఎంతో చూపిస్తాయి. స్థలాల శోధన రోజుకు ఒక ఫలితం ఇస్తుంది. మీరు ఎంచుకున్నట్టుగా ఒక్కో ఫలితంలో ఖచ్చితమైన కోఆర్డినేట్‌లు, ~1 km సెల్‌లు లేదా పేర్లు మాత్రమే ఉంటాయి. ఇంపోర్ట్ చేసిన ఫోటోకు కెమెరా స్థలాన్ని, సమయాన్ని నమోదు చేసి ఉంటే, ఆ క్షణంలో ఒక సందర్శన చేరుతుంది. దాని మొదలు, ముగింపు సమయం ఒకటే కాబట్టి ఒక్క ఫోటో ఎప్పుడూ బసగా కనిపించదు.
 
 site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-2 } మరియు { $slot-3 } తో { $slot-1 } 366 రోజుల వరకు తేదీ పరిధిని చదువుతుంది, ఒక నెల లేదా ఒక సంవత్సరం లాంటిది, రోజుకు ఒక వరుస: దాని జర్నల్ లింక్, కార్యకలాపం సంఖ్య మరియు ముందున్న జ్ఞాపకం, అదనంగా రోజు స్థితి మరియు మీ కోట్‌లు, ఒక్కోది వచ్చిన కార్యకలాపంతో, వారానికి వారం పేజీ ఉన్న చోట. పరిధి కార్యకలాపం వరుసలను మినహాయిస్తుంది మరియు ఒకసారి 100 రోజుల వరకు ఇస్తుంది. కొనసాగించడానికి అదే ఆర్గ్యుమెంట్‌లతో { $slot-5 } గా { $slot-4 } పంపండి. ఈ రోజు తర్వాతి రోజులు మినహాయించబడతాయి.
 
 site.integrate.itshouldfindtheoauthsignin = అది OAuth సైన్ ఇన్‌ను తనంతట తానే కనుగొనాలి
 
-site.integrate.journalreadstheagentsownnotes = జర్నల్ చదవడాలు, ఏజెంట్ సొంత నోట్స్ మరియు దాని సూచనలు. రిసోర్స్‌లు లేవు, ప్రాంప్ట్‌లు లేవు, ఈవెంట్ ప్రవాహం లేదు, stdio లేదు.
+site.integrate.journalreadstheagentsownnotes = జర్నల్‌లో చదివే సమాచారం, ఏజెంట్ సొంత నోట్స్, దాని సూచనలు, MCP రిసోర్స్‌లుగా అది చూడగల చిత్రాలు, ఆడియో క్లిప్‌లు. ప్రాంప్ట్‌లు, రిసోర్స్ సబ్‌స్క్రిప్షన్‌లు, ఈవెంట్ ప్రవాహం, stdio ఉండవు.
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 } (అన్నీ తప్పనిసరి)
 
-site.integrate.listactivitiesbydayorinclusivedate = కార్యకలాపాలను రోజు లేదా కలుపుకున్న తేదీ పరిధి ప్రకారం జాబితా చేయండి, వాటి ఫాసెట్, రకం, మూలం, సమయాలు, వ్యవధి, పాల్గొన్నవారు, ఎంటిటీలు మరియు ఒక రిఫరెన్స్‌తో. స్థలాలతో, కార్యకలాపానికి స్థలం ఉంటే అది మీరు ఎంచుకున్న వివరం స్థాయిలో దాన్ని మోస్తుంది. ఇంపోర్ట్ ఫోటోల్లో కనిపించిన వ్యక్తులు స్క్రీన్‌పై వ్యక్తులకు వేరుగా జాబితా అవుతారు. చాలా ఫాసెట్‌లలో ఉన్న కార్యకలాపం ఒకసారి జాబితా అవుతుంది, మిగతావి { $slot-1 } లో. ఒక వ్యక్తి లేదా ఎంటిటీ పేరు, లేదా ఎంటిటీ రిఫరెన్స్‌తో ఫిల్టర్ చేయండి.
+site.integrate.listactivitiesbydayorinclusivedate = కార్యకలాపాలను రోజు వారీగా లేదా మొదటి, చివరి తేదీలను కలుపుకుని తేదీల పరిధిలో జాబితా చేయండి. ఫాసెట్, రకం, మూలం, సమయాలు, వ్యవధి, పాల్గొన్నవారు, ఎంటిటీలు, రిఫరెన్స్ వస్తాయి. స్థలాలను చేరిస్తే, కార్యకలాపానికి స్థలం ఉన్నప్పుడు మీరు ఎంచుకున్న వివరాల స్థాయిలో కనిపిస్తుంది. ఇంపోర్ట్ చేసిన ఫోటోల్లోని వ్యక్తుల జాబితా స్క్రీన్‌పై కనిపించిన వారి జాబితాకు వేరుగా ఉంటుంది. ఒక కార్యకలాపం పలు ఫాసెట్‌లలో ఉంటే ఒక్కసారే కనిపిస్తుంది. మిగతా ఫాసెట్‌లు { $slot-1 }లో ఉంటాయి. వ్యక్తి, ఎంటిటీ, వారు పాల్గొన్న తీరు లేదా చదవడం, సమావేశం వంటి కార్యకలాప రకం ద్వారా ఫిల్టర్ చేయండి. జాబితా బదులు కార్యకలాపాల సంఖ్యను కూడా పొందవచ్చు.
 
 site.integrate.listthepeopleprojectsandotherentities = ఈ కనెక్షన్ చూడగల వ్యక్తులు, ప్రాజెక్ట్‌లు మరియు ఇతర ఎంటిటీలను జాబితా చేయండి, తెలిస్తే ఒక్కోదాని రకంతో, మరియు ఆ ఫాసెట్‌కు చెందిన మూలం ఉన్న ధృవీకరించిన ఫోటో కోసం { $slot-1 }. చాలా ఫాసెట్‌లలో ఉన్నది ఒకసారి జాబితా అవుతుంది, ఏజెంట్ ఒకే ఫాసెట్ గురించి అడిగితే తప్ప
 
-site.integrate.listtranscriptsegmentswiththeirtimessources = ట్రాన్స్క్రిప్ట్ సెగ్మెంట్‌లను వాటి సమయాలు, మూలాలు మరియు ఎంత చెప్పబడిందోతో జాబితా చేయండి, కొత్త రోజులు ముందు. జాబితా అయిన సెగ్మెంట్ నుండి లేదా రోజు { $slot-1 } నుండి ఒక మూలం లేబుల్‌ను { $slot-2 } గా పంపండి, ఒక రోజు ఆ మూలం సెగ్మెంట్‌లను జాబితా చేయడానికి. రోజు జాబితా అది సరిపోలిన దానికి { $slot-3 } ఇస్తుంది.
+site.integrate.listtranscriptsegmentswiththeirtimessources = ట్రాన్స్క్రిప్ట్ సెగ్మెంట్‌లను సమయాలు, మూలాలు, ఎంత మాట్లాడారనే వివరాలతో చూపించండి. కొత్త రోజులు ముందు వస్తాయి. ఒక మూలం సెగ్మెంట్‌ల కోసం జాబితాలోని సెగ్మెంట్ నుంచి లేదా ఆ రోజు { $slot-1 } నుంచి తీసుకున్న మూలం లేబుల్‌ను { $slot-2 }గా పంపండి. శరీరానికి సంబంధించిన మూలం ఒకసారి ఒక రోజునే చూపిస్తుంది. మాట్లాడిన వ్యక్తిని పేర్కొంటే వారు కనీసం ఒక్క మాటైనా చెప్పిన సెగ్మెంట్‌లు మాత్రమే వస్తాయి. ఎవరినీ పేర్కొనకపోతే ఆ రోజు సరిపోలిన వాటికి జాబితా { $slot-3 } ఇస్తుంది.
 
 site.integrate.loopbacklocalhostor127001 = లూప్‌బ్యాక్ ({ $slot-1 } లేదా { $slot-2 }, ఏ పోర్ట్ అయినా), లేదా జర్నల్ గుర్తించే హోస్ట్ చేసిన ఏజెంట్ యొక్క ఖచ్చితమైన కాల్‌బ్యాక్. { $slot-3 }జాబితా{ $slot-4 }
 
 site.integrate.makeapairingcodeforthatroute = ఆ రూట్ కోసం { $slot-1 }పెయిరింగ్ కోడ్ చేయండి{ $slot-2 }. అది 8 అక్షరాలు, ఒకసారి పని చేస్తుంది, 10 నిమిషాల తర్వాత గడువు అవుతుంది. కోడ్ తెరిచి ఉండే వరకు, జర్నల్ ఎవరి సైన్ ఇన్‌కూ సమాధానం ఇవ్వదు.
-
 
 site.integrate.n5persigninattempt20from = సైన్ ఇన్ ప్రయత్నానికి 5. ఒక మూలం నుండి 20 అయితే, మీరు కొత్తది చేసే వరకు కోడ్ లాక్ అవుతుంది.
 
@@ -2615,12 +2600,11 @@ site.integrate.readaweekdrawnfrom = ఒక వారం చదవండి, ల�
 
 site.integrate.readwhatthejournalhasnotedabout = ఒక ఎంటిటీ గురించి, లేదా ఒకసారి 12 వరకు, జర్నల్ నమోదు చేసినది చదవండి: దాని రకం, వివరణ, అది చివరిసారి వచ్చిన రోజు, మరియు నోట్స్. మీరు ఫోటో సూచనలను ఆఫ్ చేసి ఉండకపోతే, { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } లేదా { $slot-6 } అని చెబుతుంది. సూచించిన లేదా ధృవీకరించిన ఫోటో కూడా JPEG చిత్రంగా వస్తుంది, ఏ వైపునైనా గరిష్టం 256 పిక్సెల్‌లు, దాని మూలం ఆ ఫాసెట్‌కు చెందితే
 
-site.integrate.readwhatwassaidinonesegment = ఒక సెగ్మెంట్‌లో చెప్పినది చదవండి, మాట మాటకు. రోజు జాబితా సమయం క్రమంలో సరిపోలినదంతా పేజీలుగా చూడడానికి { $slot-1 } ను { $slot-2 } గా పంపండి: ఆ రోజు చెప్పినది, లేదా శరీరం మూలం రీడింగ్‌లు. స్క్రీన్‌షాట్‌లను చేర్చడంతో, అది ఒక క్షణంలో స్క్రీన్ సెగ్మెంట్ చిత్రాన్ని కూడా ఇవ్వగలదు.
+site.integrate.readwhatwassaidinonesegment = ఒక సెగ్మెంట్‌లో చెప్పిన మాటలను యథాతథంగా చదవండి. లేదా ఒక రోజు, తేదీల పరిధిలో మాట్లాడినదాన్ని సమయ క్రమంలో చదవండి. ఒక రోజు జాబితాకు సరిపోలినవన్నీ సమయ క్రమంలో పేజీలుగా చదవడానికి { $slot-1 }ను { $slot-2 }గా పంపండి. ఆ రోజు మాట్లాడిన మాటలు లేదా శరీరానికి సంబంధించిన మూలం రీడింగ్‌లు వస్తాయి. స్క్రీన్‌షాట్‌లను చేరిస్తే, ఒక స్క్రీన్ సెగ్మెంట్‌లోని ఒక క్షణం చిత్రం కూడా రావచ్చు. ఆడియోను చేరిస్తే, ఒక సెగ్మెంట్ నుంచి 60 సెకన్ల వరకు ఆడియో క్లిప్ రావచ్చు.
 
-site.integrate.saveanoteoftheagents = ఏజెంట్ సొంత నోట్‌ను సేవ్ చేయండి, 32 KB వరకు. అదే { $slot-1 } మరియు కంటెంట్‌తో మళ్ళీ ప్రయత్నిస్తే అది ఒకసారి సేవ్ అవుతుంది.
+site.integrate.saveanoteoftheagents = ఏజెంట్ సొంత నోట్‌ను 32 KB వరకు సేవ్ చేయండి. మళ్లీ వాడగల కీ ఇవ్వండి. అదే కీతో కొత్త నోట్ ఉంటే, తిరిగి చదివేటప్పుడు పాతదాని స్థానంలో కొత్తది వస్తుంది. పాతది తొలగించబడదు. అదే { $slot-1 }, కంటెంట్, కీతో మళ్ళీ ప్రయత్నించినా ఒక్కసారే సేవ్ అవుతుంది.
 
 site.integrate.screenshotsneedscreentextandits = స్క్రీన్‌షాట్‌లకు స్క్రీన్ టెక్స్ట్ మరియు దాని స్క్రీన్‌షాట్‌లను చేర్చండి ఆప్షన్ కావాలి, { $slot-1 } గా అనుమతి ఇవ్వబడుతుంది. ఉన్న స్క్రీన్ టెక్స్ట్ కనెక్షన్‌కు కూడా అది ఆన్ కావాలి. దానితో, ఇంపోర్ట్ స్క్రీన్‌షాట్ యొక్క { $slot-2 } దాని చిత్రాన్ని అదే విధంగా జోడిస్తుంది. లేకుండా, { $slot-3 } { $slot-4 } అని చెబుతుంది. స్క్రీన్ రికార్డింగ్‌లో ఒక క్షణం చూడాలంటే, ఒకే సెగ్మెంట్ { $slot-5 } ను { $slot-6 } కు { $slot-7 } తో పంపండి, సెగ్మెంట్ మొదలు నుండి మిల్లీసెకన్లు ({ $slot-8 } ఒక స్క్రీన్‌షాట్ కోసం). సెగ్మెంట్‌కు చాలా స్క్రీన్‌లు ఉంటే, { $slot-9 } { $slot-10 } అని చెబుతుంది మరియు వాటిని { $slot-11 } లో జాబితా చేస్తుంది. ఒకదాన్ని { $slot-12 } గా, అదే { $slot-13 } తో మళ్ళీ కాల్ చేయండి. { $slot-14 } { $slot-15 } కూడా మోస్తుంది, ఆ క్షణంలో లేదా దానికి ముందు ఆ స్క్రీన్ గురించి జర్నల్ వివరణ, సమయం { $slot-16 } లో, లేదా సెగ్మెంట్ అంతటికీ { $slot-17 }. మీ జర్నల్ రికార్డింగ్‌ను ఇక ఉంచుకోకపోతే, { $slot-18 } { $slot-19 } అని చెబుతుంది, మరియు అది ఉంచుకున్న వివరణ ఒకటి ఉంటే ఇంకా తిరిగి వస్తుంది.
-
 
 site.integrate.signin = సైన్-ఇన్
 
@@ -2632,7 +2616,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = రికార్డిం�
 
 site.integrate.suggestions = సూచనలు
 
-site.integrate.theapprovalformpreselectsallfivekinds = అనుమతి ఫారం ట్రాన్స్క్రిప్ట్‌లు, ఎంటిటీలు మరియు దాని ప్రొఫైల్ చిత్రాలు, సారాంశాలు, స్క్రీన్ టెక్స్ట్ మరియు శరీరాన్ని ముందే ఎంచుకుంటుంది. స్క్రీన్‌షాట్‌లను చేర్చడం, సందేశాలు, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు మరియు ఫోటోలను అది ఎంచుకోకుండా వదులుతుంది. ఉన్న కనెక్షన్‌లు మీరు మార్చే వరకు తమ అనుమతించిన రకాలను ఉంచుకుంటాయి: ఎంటిటీలున్నది ప్రొఫైల్ చిత్రాలను ఉంచుకుంటుంది, స్క్రీన్ టెక్స్ట్ ఉన్నది స్క్రీన్‌షాట్‌లను చేర్చడం ఆన్ చేస్తేనే స్క్రీన్‌షాట్‌లు పొందుతుంది, మరియు ట్రాన్స్క్రిప్ట్‌లున్నది సందేశాలు ఆన్ చేస్తేనే రాసిన చాట్‌లు పొందుతుంది.
+site.integrate.theapprovalformpreselectsallfivekinds = అనుమతి ఫారంలో ట్రాన్స్క్రిప్ట్‌లు, ఎంటిటీలు, వాటి ప్రొఫైల్ చిత్రాలు, సారాంశాలు, స్క్రీన్ టెక్స్ట్, శరీరం ముందే ఎంచుకుని ఉంటాయి. ఆడియోను చేర్చడం, సందేశాలు, లావాదేవీలు, స్క్రీన్‌షాట్‌లను చేర్చడం, నెలసరి చక్రం, గర్భధారణ, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు, ఫోటోలు ఎంచుకుని ఉండవు. మీరు మార్చేదాకా ఇప్పటికే ఉన్న కనెక్షన్‌లకు అనుమతించిన రకాలు అలాగే ఉంటాయి. ఎంటిటీలకు అనుమతి ఉన్న కనెక్షన్‌కు ప్రొఫైల్ చిత్రాలు అందుతూనే ఉంటాయి. స్క్రీన్ టెక్స్ట్‌కు అనుమతి ఉంటే, స్క్రీన్‌షాట్‌లను చేర్చడం ఆన్ చేసినప్పుడే అవి అందుతాయి. ట్రాన్స్క్రిప్ట్‌లకు అనుమతి ఉంటే, సందేశాలు ఆన్ చేసినప్పుడే రాత చాట్‌లు, ఈమెయిల్‌లు అందుతాయి. ఆడియోను చేర్చడం ఆన్ చేసినప్పుడే ఆడియో క్లిప్‌లు అందుతాయి.
 
 site.integrate.thensignin = తర్వాత సైన్ ఇన్ చేయండి
 
@@ -2640,11 +2624,11 @@ site.integrate.thetargetmustbesomethingthisconnection = లక్ష్యం �
 
 site.integrate.topointtoamomentina = రికార్డింగ్‌లో ఒక క్షణాన్ని సూచించాలంటే, మీ ఏజెంట్ తాను చదివిన లైన్‌పై ఉన్న సమయాన్ని వాడి తన లింక్‌కు { $slot-1 } జోడించగలదు: { $slot-2 } { $slot-3 } అవుతుంది. ట్రాన్స్క్రిప్ట్ { $slot-4 } అని చెబితే అది సమయాన్ని వదిలేయాలి.
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, ఫాసెట్‌లు, స్క్రీన్ టెక్స్ట్, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు లేదా ఫోటోలు. ఒక్కో రిఫరెన్స్‌కు ఇంకా తన సొంత అనుమతి కావాలి
+site.integrate.transcriptsfacetsscreentextorbodyeach = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, లావాదేవీలు, ఫాసెట్‌లు, స్క్రీన్ టెక్స్ట్, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు లేదా ఫోటోలు. ప్రతి రిఫరెన్స్‌కు ఇంకా ప్రత్యేక అనుమతి కావాలి
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, ఫోటోలు లేదా స్క్రీన్‌షాట్‌లు. ఒక్కో సెగ్మెంట్‌కు ఇంకా తన సొంత అనుమతి కావాలి
+site.integrate.transcriptsorbodyeachsegmentstillneeds = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, లావాదేవీలు, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, ఫోటోలు లేదా స్క్రీన్‌షాట్‌లు. ప్రతి సెగ్మెంట్‌కు ఇంకా ప్రత్యేక అనుమతి కావాలి
 
-site.integrate.transcriptsscreentextorbody = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, ఫాసెట్‌లు, స్క్రీన్ టెక్స్ట్, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు లేదా ఫోటోలు
+site.integrate.transcriptsscreentextorbody = ట్రాన్స్క్రిప్ట్‌లు, సందేశాలు, లావాదేవీలు, ఫాసెట్‌లు, స్క్రీన్ టెక్స్ట్, శరీరం, నోట్స్, డాక్యుమెంట్‌లు, క్యాలెండర్, స్థలాలు లేదా ఫోటోలు
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 } (దానిలో ఏ రోజైనా, { $slot-2 } లేదా { $slot-3 }; వదిలేస్తే ప్రస్తుత వారం)
 
@@ -3092,7 +3076,7 @@ site.pageindex.whatyouragentsget = మీ ఏజెంట్‌లకు ఏమ�
 
 site.pageindex.youdonthavetotakeour = వీటిలో దేనికీ మా మాట నమ్మనవసరం లేదు. కోడ్ చదవండి, మీరే బిల్డ్ చేయండి. trust.{ $slot-1 } మేము ప్రచురించే సంతకం చేసిన నమోదులను వివరిస్తుంది, mac, { $slot-2 } మరియు { $slot-3 } పై జర్నల్ విడుదలలతో సహా, మరియు అసలు వాటికి తిరిగి లింక్ చేస్తుంది.
 
-site.pageindex.yourjournalkeepstheoriginalsinopen = మీ జర్నల్ అసలు వాటిని ఓపెన్ ఫార్మాట్‌లలో, మీ సొంత డిస్క్‌పైని ఫోల్డర్‌లో ఉంచుకుంటుంది. మీరు దాన్ని బ్యాకప్ చేయవచ్చు, అప్పగించవచ్చు, ఎక్కడికైనా తీసుకెళ్లవచ్చు.
+site.pageindex.yourjournalkeepstheoriginalsinopen = మీ జర్నల్ ఓపెన్ ఫార్మాట్‌లలో, మీ సొంత డిస్క్‌లోని ఫోల్డర్‌లో ఉంటుంది. మీరు దాన్ని బ్యాకప్ చేయవచ్చు, తర్వాతి తరానికి ఇవ్వవచ్చు, ఎక్కడికైనా తీసుకెళ్లవచ్చు.
 
 site.pageindex.yourmeetingstranscribed = మీ సమావేశాలు, ట్రాన్స్క్రిప్ట్ అయినవి
 
@@ -3360,7 +3344,7 @@ site.pageintegrate.authorizewithpkces256andtheresource = { $slot-1 } PKCE S256 �
 
 site.pageintegrate.buildanintegration = ఇంటిగ్రేషన్ నిర్మించండి
 
-site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }అది ఏమి చూడవచ్చో మార్చండి{ $slot-2 }, దాన్ని { $slot-3 }పాజ్ చేయండి{ $slot-4 }, కీ పేరు మార్చండి, లేదా దాన్ని { $slot-5 }డిస్‌కనెక్ట్ చేయండి{ $slot-6 }. దాని కార్యకలాపం (అది ఏ టూల్‌లను ఏవాటితో పిలిచింది, ఎప్పుడు, అది ఎలా ముగిసింది, ఏ ఎంట్రీలు తిరిగి వచ్చాయి, లింక్‌లుగా, ఎప్పుడూ కాపీ కాదు) మీ జర్నల్‌లో ఉంటుంది.
+site.pageintegrate.changewhatitmayseerenamea = అది { $slot-1 }ఏం చూడవచ్చో మార్చండి{ $slot-2 }, దాన్ని { $slot-3 }పాజ్ చేయండి{ $slot-4 }, కీ పేరు మార్చండి లేదా దాన్ని { $slot-5 }డిస్‌కనెక్ట్ చేయండి{ $slot-6 }. దాని కార్యకలాపం మీ జర్నల్‌లో ఉంటుంది: ఏ టూల్‌లను పిలిచింది లేదా ఏ రిసోర్స్‌లను చదివింది, ఏ వివరాలతో, ఎప్పుడు, ఎలా ముగిసింది, ఏ ఎంట్రీలు తిరిగి వచ్చాయి. ఆ ఎంట్రీల లింక్‌లు మాత్రమే ఉంటాయి, కాపీలు ఎప్పుడూ ఉండవు.
 
 site.pageintegrate.changingyourmind = మీ మనసు మార్చుకోవడం
 
@@ -3480,7 +3464,7 @@ site.pageintegrate.protocol = ప్రోటోకాల్
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = ఈ కనెక్షన్ సొంత గమనికలను తిరిగి చదవండి. బ్రౌజ్ చేయడానికి క్వెరీని మినహాయించండి.
+site.pageintegrate.readbackthisconnectionsownnotes = ఈ కనెక్షన్ సొంత నోట్స్‌ను మళ్లీ చదవండి. పాత వెర్షన్‌లూ అడిగితే తప్ప, ఒక్కో కీకి తాజా నోట్ మాత్రమే వస్తుంది. అన్నీ చూడటానికి క్వెరీ ఇవ్వకండి.
 
 site.pageintegrate.readthedocumentoractivityrecordbehind = ఒక రిఫరెన్స్ వెనుక ఉన్న డాక్యుమెంట్‌ను లేదా కార్యకలాప నమోదును చదవండి, లేదా ఒకేసారి 12 వరకు. పొడవైన స్క్రీన్-టెక్స్ట్ నమోదులు తర్వాతి భాగానికి ఒక రిఫరెన్స్‌ను ఇస్తాయి. ఇంపోర్ట్ చేసిన ఫోటో లేదా స్క్రీన్‌షాట్ తన చిత్రం యొక్క చిన్న కాపీతో రావచ్చు.
 
@@ -3502,7 +3486,7 @@ site.pageintegrate.search = వెతకండి
 
 site.pageintegrate.searchfindscalendareventsandanythingelse = వెతకడం క్యాలెండర్ ఈవెంట్‌లను కనుగొంటుంది, మరియు ఏ ఫాసెట్‌కు చెందని మీ జర్నల్‌లోని ఇతరదాన్ని కూడా, మీ జర్నల్ మొత్తం చదివే కనెక్షన్‌కు మాత్రమే. ఒక కనెక్షన్ కొన్ని ఫాసెట్‌లను మాత్రమే చూసినప్పుడు, దాని వెతికే ఫలితాలు అది { $slot-1 } లో చెబుతాయి.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = ఈ కనెక్షన్ చూడగలదాన్ని వెతకండి: స్క్రీన్ టెక్స్ట్, సంభాషణల మరియు పని సెషన్‌ల సారాంశాలు, కార్యకలాపాలు, ఇంపోర్ట్ చేసిన డాక్యుమెంట్‌లు, క్యాలెండర్ ఈవెంట్‌లు, మరియు వ్యక్తులు మరియు ప్రాజెక్ట్‌లపై గమనికలు. ఒక రోజు ఏమి ఉంచుతుందో జాబితా చేయడానికి క్వెరీని మినహాయించండి.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = ఈ కనెక్షన్‌కు కనిపించే వాటిలో వెతకండి: మీ రికార్డింగ్‌లలో మాట్లాడిన మాటలు, తెలిసినప్పుడు సమయం, మాట్లాడిన వ్యక్తి, స్క్రీన్ టెక్స్ట్, సంభాషణలు, పని సెషన్‌ల సారాంశాలు, కార్యకలాపాలు, అనుభవాలు, ఇంపోర్ట్ చేసిన డాక్యుమెంట్‌లు, క్యాలెండర్ ఈవెంట్‌లు, వ్యక్తులు, ప్రాజెక్ట్‌లపై నోట్స్. కీవర్డ్‌లతో వెతికితే బాగా సరిపోలినవి ముందు వస్తాయి. ప్రతి రికార్డింగ్, నోట్, ఫోటో, డాక్యుమెంట్ లేదా స్క్రీన్ టెక్స్ట్ భాగం నుంచి బాగా సరిపోలిన ఒక్క ఫలితమే వస్తుంది. ఒక రోజులో ఉన్నవన్నీ చూడాలంటే క్వెరీ ఇవ్వకండి.
 
 site.pageintegrate.sessions = సెషన్‌లు
 
