@@ -883,7 +883,7 @@ account.scout.keptfornothing = ఏదీ నిల్వ చేయరు
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }scout యాక్సెస్ ఈ సైన్-ఇన్‌కు ఆమోదం పొందింది
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = ఏ కంటెంట్‌నూ నిల్వ చేయరు · ఏ వ్యక్తీ దాన్ని సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
+account.scout.nocontentisretainednohumanreviewsitnothingisus = కంటెంట్ నిల్వ ఉండదు · మనుషులెవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
 
 account.scout.pending = వేచి ఉంది
 
@@ -903,7 +903,7 @@ account.scout.testerprogram = · టెస్టర్ ప్రోగ్రా�
 
 account.scout.yourjournaldoesthechecking = మీ జర్నల్ సరిచూస్తుంది
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. సేవను ధృవీకరించలేకపోతే ఏదీ పంపదు.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
 account.scout.yourservices = మీ సేవలు
 
@@ -1047,9 +1047,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , మీ జ�
 
 account.services.noanalyticsandnotrackingsignin = అనలిటిక్స్ లేదు మరియు ట్రాకింగ్ లేదు. మీరు ఆన్ చేసినవాటిని నిర్వహించడానికి మాత్రమే సైన్ ఇన్ చేయండి. solstone మిమ్మల్ని సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు.
 
-account.services.noanalyticsnobehavioralprofilingandno = అనలిటిక్స్ లేదు, ప్రవర్తనా ప్రొఫైలింగ్ లేదు, మరియు మార్గంలో మూడో పక్షం లేదు, మీ ఫోన్ పుష్ సేవ తప్ప, మరియు iphone కోసం { $slot-1 } తప్ప. దాని నెట్‌వర్క్‌పై మా hop నడుస్తుంది. నోటిఫికేషన్‌లు మిమ్మల్ని గమనించే మార్గం ఎప్పుడూ కావు.
+account.services.noanalyticsnobehavioralprofilingandno = అనలిటిక్స్ లేదు, ప్రవర్తనా ప్రొఫైలింగ్ లేదు, మరియు మార్గంలో మూడో పక్షం లేదు, మీ ఫోన్ పుష్ సేవ తప్ప, మరియు iphone కోసం { $slot-1 } తప్ప. దాని నెట్‌వర్క్‌పై మా మధ్యంతర వ్యవస్థ నడుస్తుంది. నోటిఫికేషన్‌లు మిమ్మల్ని గమనించే మార్గం ఎప్పుడూ కావు.
 
-account.services.nocontentisretainednohumanreviews = కంటెంట్ ఏదీ నిల్వ చేయరు · దాన్ని ఎవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
+account.services.nocontentisretainednohumanreviews = కంటెంట్ నిల్వ ఉండదు · మనుషులెవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
 
 account.services.nocontentisretainednohumanreviews2 = కంటెంట్ ఏదీ ఉంచబడదు · ఏ మనిషీ దాన్ని సమీక్షించడు · శిక్షణకు ఏదీ వాడబడదు.
 
@@ -1291,7 +1291,7 @@ account.services.yourjournalmustverifyservicebeforeanything3 = ఏదైనా �
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
-account.services.yourjournalsagentsappworkswith = మీ జర్నల్ ఏజెంట్‌ల యాప్ మీ సొంత మార్గంతో లేదా { $slot-1 } వద్ద పని చేస్తుంది; { $slot-2 } అనేది చిరునామా, ఏమి కలుస్తుందో మీరు నిర్వహించేది ఏజెంట్‌ల యాప్.
+account.services.yourjournalsagentsappworkswith = మీ జర్నల్ ఏజెంట్‌ల యాప్ మీ సొంత మార్గంతో లేదా { $slot-1 }తో పని చేస్తుంది. { $slot-2 } చిరునామా. ఏ కనెక్షన్‌లను అనుమతించాలో ఏజెంట్‌ల యాప్‌లో నిర్వహించండి.
 
 account.services.yourjournalstaysondeviceitruns = మీ జర్నల్ అది నడిచే పరికరంలోనే ఉంటుంది. వాయిస్‌ప్రింట్‌లు మరియు స్పీకర్ ప్రొఫైల్‌లు మీ పరికరంలోనే గణించబడతాయి, ఎప్పుడూ బయటకు వెళ్లవు. ఏ మూడో పక్షపు ఏఐ ప్రొవైడర్‌కు ఏమీ వెళ్లదు.
 
@@ -1967,4 +1967,4 @@ account.transparency.yoursupportpage = మీ సపోర్ట్ పేజీ
 
 account.transparency.yoursupportrequestsareheldbythesupportservicew = మీ సపోర్ట్ అభ్యర్థనలను { $slot-1 } విడిగా నడిపే సపోర్ట్ సేవలో ఉంచుతారు. మీ అభ్యర్థనలను ఇక్కడ చూడవచ్చు:
 
-account.withdrawal.back = వెనుకకు వెళ్లండి
+account.withdrawal.back = వెనుకకు
