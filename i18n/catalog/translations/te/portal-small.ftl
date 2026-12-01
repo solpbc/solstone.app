@@ -987,21 +987,21 @@ account.services.coveredsince2 = { $date } నుండి వర్తిస్
 
 account.services.datatransparency = డేటా పారదర్శకత
 
-account.services.enabled2 = { $date } నాడు ఎనేబుల్ అయి ఉంది
+account.services.enabled2 = { $date }న ఆన్ చేశారు
 
 account.services.encryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్
 
 account.services.encryptedbackup3 = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్
 
-account.services.encryptedbeforeitleaves = వెళ్లే ముందు ఎన్‌క్రిప్ట్ అయి
+account.services.encryptedbeforeitleaves = పరికరం నుంచి బయటకు వెళ్లే ముందే ఎన్‌క్రిప్ట్ అవుతుంది
 
-account.services.firstturnedon = మొదట ఆన్ చేసినది
+account.services.firstturnedon = మొదటిసారి ఆన్ చేసిన తేదీ
 
-account.services.freefromusyourjournalwalksyou = మా నుండి స్వేచ్ఛ. మీ జర్నల్ మిమ్మల్ని దాని గుండా నడిపిస్తుంది మరియు ప్రతి దశను సరిచూస్తుంది, కాబట్టి మీ స్వంత డొమైన్‌పై ఉన్న చిరునామా వద్ద మీ జర్నల్‌ను చేరుకుంటారు, మరియు { $slot-1 } మార్గంలో అస్సలు ఉండదు. మీ డొమైన్‌కు మరియు మీ స్వంత చిన్న సర్వర్‌కు మీరు చెల్లిస్తారు, అవి కలిసి { $slot-2 } కంటే ఎక్కువ ఖర్చవుతాయి. మీ జర్నల్‌లోని ఏజెంట్స్ యాప్‌లో దీన్ని సెటప్ చేయండి.
+account.services.freefromusyourjournalwalksyou = దీనికి మేము డబ్బు తీసుకోము. మీ జర్నల్ సెటప్‌లో మీకు దారి చూపి ప్రతి దశనూ సరిచూస్తుంది. అలా మీ సొంత డొమైన్‌లోని చిరునామా ద్వారా మీ జర్నల్‌కు చేరుకుంటారు. ఆ కనెక్షన్‌లో { $slot-1 } పాత్ర ఉండదు. మీ డొమైన్‌కూ మీ సొంత చిన్న సర్వర్‌కూ మీరు చెల్లిస్తారు. రెండింటి ఖర్చు కలిపి { $slot-2 } కంటే ఎక్కువ. దీన్ని మీ జర్నల్‌లోని ఏజెంట్ల యాప్‌లో సెటప్ చేయండి.
 
-account.services.freewhileyoureanapprovedscout2 = మీరు ఆమోదించబడిన స్కౌట్‌గా ఉన్నంత వరకు ఉచితం.
+account.services.freewhileyoureanapprovedscout2 = మీ scout ఆమోదం అమల్లో ఉన్నంత కాలం ఉచితం.
 
-account.services.freewhileyoureanapprovedscoutonyourownnetworks = మీరు ఆమోదించబడిన స్కౌట్‌గా ఉన్నంత వరకు ఉచితం · మీ స్వంత నెట్‌వర్క్‌పై (అదే wifi, లేదా మీ స్వంత vpn), మీ జర్నల్‌ను చేరడం ఎల్లప్పుడూ ఉచితం.
+account.services.freewhileyoureanapprovedscoutonyourownnetworks = మీ scout ఆమోదం అమల్లో ఉన్నంత కాలం ఉచితం · మీ సొంత నెట్‌వర్క్‌లో (అదే wifi లేదా మీ సొంత vpn) మీ జర్నల్‌ను చేరుకోవడం ఎప్పుడూ ఉచితం.
 
 account.services.hardware = హార్డ్‌వేర్
 
@@ -1009,7 +1009,7 @@ account.services.helpshapesolstone = solstone‌ను మలచడంలో స
 
 account.services.howitworks = ఎలా పని చేస్తుంది
 
-account.services.ifyourerestoringajournalreturntoitandstartther = మీరు ఒక జర్నల్‌ను రీస్టోర్ చేస్తుంటే, దాని దగ్గరికి తిరిగి వెళ్లి రీస్టోర్‌ను మళ్ళీ ప్రారంభించండి. మీ రికవరీ కీను మరోసారి ఇస్తారు.
+account.services.ifyourerestoringajournalreturntoitandstartther = మీరు జర్నల్‌ను రీస్టోర్ చేస్తుంటే, ఆ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్లీ ప్రారంభించండి. మీ రికవరీ కీని మరోసారి నమోదు చేస్తారు.
 
 account.services.ifyourjournalcantverifyservice = మీ జర్నల్ సేవను సరిచూడలేకపోతే, ట్రాన్స్‌క్రిప్షన్ మీ పరికరంపై వేచి ఉంటుంది. అది మరెక్కడికీ వెళ్లదు, నిశ్శబ్దంగా ఫాల్‌బ్యాక్ అవదు.
 
@@ -1019,17 +1019,17 @@ account.services.keepanencryptedcopyyourjournalsomewhere = మీ జర్న�
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = మీ జర్నల్ యొక్క ఎన్‌క్రిప్ట్ చేసిన కాపీని సురక్షితమైన ప్రదేశంలో ఉంచండి: అది బయటకు వెళ్లే ముందే మీ పరికరంపై ఎన్‌క్రిప్ట్ అయి ఉంటుంది, కాబట్టి దాన్ని మీరు మాత్రమే చదవగలరు.
 
-account.services.keptfornothing = దేని కోసమూ ఉంచబడదు
+account.services.keptfornothing = ఏదీ నిల్వ చేయరు
 
-account.services.keptfornothing2 = దేని కోసమూ ఉంచబడదు
+account.services.keptfornothing2 = ఏదీ నిల్వ చేయరు
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = మీ పరికరం వదిలి వెళ్తాయి. ఆడియో స్విచ్ ఆన్‌లో ఉన్నప్పుడు (అది డిఫాల్ట్), ట్రాన్స్‌క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా వెళ్తాయి. ఆడియోను మీరు ఆఫ్ చేసిన పరికరానికి కూడా ఇది వర్తిస్తుంది: దాని ఆడియోను మీరు మళ్ళీ ఆన్ చేసిన రోజు దాని రికార్డింగ్‌లు వెళ్లడం మొదలవుతుంది. మీ జర్నల్‌లోని థింకింగ్ యాప్‌లో, కాన్ఫిడెన్షియల్ లేన్‌లో, స్విచ్‌ను ఎప్పుడైనా ఆఫ్ చేయండి, అప్పుడు బదులుగా మాట మీ పరికరంపైనే వచనం అవుతుంది. మీ జర్నల్ అది నడిచే పరికరాన్ని ఎప్పుడూ వదలదు. వాయిస్‌ప్రింట్‌లు మరియు స్పీకర్ ప్రొఫైల్‌లు సేవపై ఎప్పుడూ సృష్టించబడవు. అది { $slot-1 } స్వయంగా నడిపే మోడల్‌పై ప్రాసెస్ అవుతుంది, మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేకుండా: కంటెంట్ ఏదీ ఉంచబడదు, ఏ మనిషీ దాన్ని సమీక్షించడు, శిక్షణకు ఏదీ వాడబడదు.
+account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = మీ పరికరం నుంచి బయటకు వెళ్తాయి. డిఫాల్ట్‌గా ఆడియో స్విచ్ ఆన్‌లో ఉంటుంది. అది ఆన్‌లో ఉన్నప్పుడు ట్రాన్స్‌క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా బయటకు వెళ్తాయి. మీరు ఆడియోను ఆఫ్ చేసిన పరికరానికీ ఇది వర్తిస్తుంది: ఆ పరికరంలో ఆడియోను మళ్లీ ఆన్ చేసిన రోజు నుంచే దాని రికార్డింగ్‌లు వెళ్లడం మొదలవుతుంది. మీ జర్నల్‌లోని ఆలోచన యాప్‌లో కాన్ఫిడెన్షియల్ లేన్‌కి వెళ్లి స్విచ్‌ను ఎప్పుడైనా ఆఫ్ చేయండి. అప్పుడు మాటలు మీ పరికరంలోనే టెక్స్ట్‌గా మారతాయి. మీ జర్నల్ మాత్రం అది నడిచే పరికరాన్ని ఎప్పుడూ వదలదు. సేవలో వాయిస్‌ప్రింట్‌లు, స్పీకర్ ప్రొఫైల్‌లు ఎప్పుడూ తయారు కావు. { $slot-1 } స్వయంగా నడిపే మోడల్‌లో ప్రాసెసింగ్ జరుగుతుంది. మూడో పక్ష AI ప్రొవైడర్ ప్రమేయం లేదు: కంటెంట్ ఏదీ నిల్వ చేయరు, దాన్ని ఎవరూ సమీక్షించరు, శిక్షణకు ఏదీ వాడరు.
 
 account.services.modelissameeitherwayparakeettdt = మోడల్ రెండు విధాలా ఒకటే: parakeet-tdt-0.6b-v3, solstone యాప్ మీ పరికరంపై వాడే అదే parakeet తరం. మీ జర్నల్ అందించే మోడల్ గుర్తింపును సరిచూస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } స్వయంగా నడిపే మోడల్. మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేదు.
 
-account.services.modelsolpbcrunsitselfwithno = { $slot-1 } స్వయంగా నడిపే మోడల్, మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేకుండా. అది { $slot-2 } లోపల ఉన్న కాన్ఫిడెన్షియల్ GPU‌లపై నడుస్తుంది, వాటిని { $slot-3 } నడుపుతుంది. అక్కడ హార్డ్‌వేర్ సరిహద్దు, ప్రాసెస్ అయ్యేదాని నుండి క్లౌడ్ హోస్ట్‌ను బయట ఉంచుతుంది.
+account.services.modelsolpbcrunsitselfwithno = మూడో పక్ష AI ప్రొవైడర్ ప్రమేయం లేకుండా { $slot-1 } స్వయంగా నడిపే మోడల్. అది { $slot-2 }లో { $slot-3 } నడిపే కాన్ఫిడెన్షియల్ GPUలపై పనిచేస్తుంది. హార్డ్‌వేర్ రక్షణ వల్ల ప్రాసెస్ అయ్యే కంటెంట్‌ను క్లౌడ్ హోస్ట్ యాక్సెస్ చేయడం సాధ్యం కాదు.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఈ సైన్-ఇన్‌కు అందుబాటులో ఉంది
 
@@ -1037,19 +1037,19 @@ account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }క
 
 account.services.nbspyourencryptedbackupison = { $slot-1 }మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్‌లో ఉంది
 
-account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }మీ చెల్లింపు తాజాగా ఉంది
+account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }మీ చెల్లింపు బకాయి లేదు
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }మీ ప్రైవేట్ నెట్‌వర్క్ ఆన్‌లో ఉంది
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , ఎప్పుడూ మీ జర్నల్ కాదు, అది నడిచే పరికరంపైనే ఉంటుంది. అది { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై నడుస్తుంది, { $slot-2 } స్వయంగా నడిపే మోడల్‌ను వాడుతూ, మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేకుండా.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , మీ జర్నల్‌ను మాత్రం ఎప్పుడూ పంపదు. అది నడిచే పరికరంలోనే ఉంటుంది. { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ప్రాసెసింగ్ జరుగుతుంది. అందుకు { $slot-2 } స్వయంగా నడిపే మోడల్‌ను వాడుతుంది. మూడో పక్ష AI ప్రొవైడర్ ప్రమేయం లేదు.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , ఎప్పుడూ మీ జర్నల్ కాదు, అది నడిచే పరికరంపైనే ఉంటుంది. అది { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై నడుస్తుంది, { $slot-2 } స్వయంగా నడిపే మోడల్‌ను వాడుతూ, మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేకుండా. కంటెంట్ ఏదీ ఉంచబడదు · ఏ మనిషీ దాన్ని సమీక్షించడు · శిక్షణకు ఏదీ వాడబడదు.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , మీ జర్నల్‌ను మాత్రం ఎప్పుడూ పంపదు. అది నడిచే పరికరంలోనే ఉంటుంది. { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ప్రాసెసింగ్ జరుగుతుంది. అందుకు { $slot-2 } స్వయంగా నడిపే మోడల్‌ను వాడుతుంది. మూడో పక్ష AI ప్రొవైడర్ ప్రమేయం లేదు. కంటెంట్ ఏదీ నిల్వ చేయరు · దాన్ని ఎవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు.
 
 account.services.noanalyticsandnotrackingsignin = అనలిటిక్స్ లేదు మరియు ట్రాకింగ్ లేదు. మీరు ఆన్ చేసినవాటిని నిర్వహించడానికి మాత్రమే సైన్ ఇన్ చేయండి. solstone మిమ్మల్ని సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు.
 
 account.services.noanalyticsnobehavioralprofilingandno = అనలిటిక్స్ లేదు, ప్రవర్తనా ప్రొఫైలింగ్ లేదు, మరియు మార్గంలో మూడో పక్షం లేదు, మీ ఫోన్ పుష్ సేవ తప్ప, మరియు iphone కోసం { $slot-1 } తప్ప. దాని నెట్‌వర్క్‌పై మా hop నడుస్తుంది. నోటిఫికేషన్‌లు మిమ్మల్ని గమనించే మార్గం ఎప్పుడూ కావు.
 
-account.services.nocontentisretainednohumanreviews = ఏ కంటెంట్‌నూ ఉంచబడదు · ఏ మనిషీ దాన్ని సమీక్షించదు · శిక్షణకు ఏదీ వాడబడదు
+account.services.nocontentisretainednohumanreviews = కంటెంట్ ఏదీ నిల్వ చేయరు · దాన్ని ఎవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
 
 account.services.nocontentisretainednohumanreviews2 = కంటెంట్ ఏదీ ఉంచబడదు · ఏ మనిషీ దాన్ని సమీక్షించడు · శిక్షణకు ఏదీ వాడబడదు.
 
@@ -1059,9 +1059,9 @@ account.services.notavailable = అందుబాటులో లేదు
 
 account.services.notavailable2 = అందుబాటులో లేదు
 
-account.services.notcovered = పరిధిలో లేదు
+account.services.notcovered = కవరేజ్ లేదు
 
-account.services.notcovered2 = పరిధిలో లేదు
+account.services.notcovered2 = కవరేజ్ లేదు
 
 account.services.notifications = నోటిఫికేషన్‌లు
 
@@ -1075,11 +1075,11 @@ account.services.notificationsreachyouwhentheressomething = నోటిఫి�
 
 account.services.notnow = ఇప్పుడు కాదు
 
-account.services.nottrackingsurface = ట్రాకింగ్ ఉపరితలం కాదు
+account.services.nottrackingsurface = నోటిఫికేషన్‌ల ద్వారా మిమ్మల్ని ట్రాక్ చేయరు
 
 account.services.off = ఆఫ్
 
-account.services.offuntilyouturnitonturn = ఆఫ్, మీరు ఆన్ చేసే వరకు; జర్నల్ నుండి ఎప్పుడైనా ఆఫ్ చేయండి; ఏదీ ఇరుక్కుపోదు (ఇరికించేందుకు ఏదీ ఉంచబడలేదు).
+account.services.offuntilyouturnitonturn = మీరు ఆన్ చేసే వరకు ఆఫ్‌లో ఉంటుంది. జర్నల్ నుంచే ఎప్పుడైనా ఆఫ్ చేయవచ్చు. ఏదీ మిగిలిపోదు, ఎందుకంటే ఏదీ నిల్వ చేయలేదు.
 
 account.services.on = ఆన్
 
@@ -1087,7 +1087,7 @@ account.services.on2 = ఆన్
 
 account.services.onhardwaresolpbcruns = { $slot-1 } నడిపే హార్డ్‌వేర్‌పై
 
-account.services.onsamewifioroveryourown = అదే wifi పై, లేదా మీ స్వంత vpn ద్వారా, మీ పరికరాలు మీ జర్నల్‌ను నేరుగా చేరుకుంటాయి. { $slot-1 } మార్గంలో ఎప్పుడూ లేదు.
+account.services.onsamewifioroveryourown = అదే wifi నెట్‌వర్క్‌లో లేదా మీ సొంత vpn ద్వారా మీ పరికరాలు నేరుగా మీ జర్నల్‌కు కనెక్ట్ అవుతాయి. కనెక్షన్ ఎప్పుడూ { $slot-1 } ద్వారా వెళ్లదు.
 
 account.services.onyourdevices = మీ పరికరాలపై
 
@@ -1097,13 +1097,13 @@ account.services.opensourceselfhostable = ఓపెన్ సోర్స్, �
 
 account.services.operatedbysolpbc = { $slot-1 } నడుపుతుంది
 
-account.services.operatedbysolpbc48year = { $slot-1 } నడుపుతుంది, $48/సంవత్సరం
+account.services.operatedbysolpbc48year = { $slot-1 } నడుపుతుంది, సంవత్సరానికి $48
 
-account.services.or249monthtaxincludedper = లేదా $2.49 / నెల · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
+account.services.or249monthtaxincludedper = లేదా నెలకు $2.49 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
 
-account.services.or499monthtaxincludedoperated = లేదా $4.99 / నెల · పన్నుతో సహా · { $slot-1 } నడుపుతుంది
+account.services.or499monthtaxincludedoperated = లేదా నెలకు $4.99 · పన్నుతో సహా · { $slot-1 } నడుపుతుంది
 
-account.services.or999monthtaxincludedper = లేదా $9.99 / నెల · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
+account.services.or999monthtaxincludedper = లేదా నెలకు $9.99 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
 
 account.services.oruseyourowndomain = లేదా మీ స్వంత డొమైన్‌ను వాడండి
 
@@ -1117,49 +1117,49 @@ account.services.privatenetwork2 = ప్రైవేట్ నెట్‌వ�
 
 account.services.program = ప్రోగ్రామ్
 
-account.services.rathernotrunbucketletsolpbc = బకెట్ నడపడం వద్దనుకుంటున్నారా? ఎన్‌క్రిప్ట్ చేసిన కాపీని మీ కోసం { $slot-1 } ఉంచనివ్వండి, { $slot-2 } నడిపే నిల్వలో. అది ముందు మీ పరికరంలోనే ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి { $slot-3 } ఎప్పుడూ చదవలేని బ్లాబ్‌ను మాత్రమే ఉంచుతుంది.
+account.services.rathernotrunbucketletsolpbc = బకెట్‌ను మీరే నిర్వహించకూడదనుకుంటున్నారా? ఎన్‌క్రిప్ట్ చేసిన కాపీని మీ కోసం { $slot-1 } ఉంచుతుంది. అది { $slot-2 } నడిపే స్టోరేజ్‌లో ఉంటుంది. కాపీ ముందే మీ పరికరంలో ఎన్‌క్రిప్ట్ అవుతుంది. అందుకే { $slot-3 } దగ్గర చదవలేని బ్లాబ్ మాత్రమే ఉంటుంది.
 
-account.services.reachyourjournalfromyourphonefrom = మీ ఫోన్ నుండి, ఎక్కడి నుండైనా, మీ పరికరాలు మాత్రమే ప్రవేశించగలిగే ప్రైవేట్ నెట్‌వర్క్ ద్వారా మీ జర్నల్‌ను చేరుకోండి.
+account.services.reachyourjournalfromyourphonefrom = మీ పరికరాలకు మాత్రమే యాక్సెస్ ఉన్న ప్రైవేట్ నెట్‌వర్క్ ద్వారా మీ ఫోన్ నుంచి ఎక్కడి నుంచైనా మీ జర్నల్‌కు కనెక్ట్ అవ్వండి.
 
-account.services.reachyourjournalfromyourphoneyour = మీ ఫోన్ నుండి, మీ ల్యాప్‌టాప్ నుండి, ఎక్కడి నుండైనా మీ జర్నల్‌ను చేరుకోండి: మీ సొంత పరికరాలు మాత్రమే ప్రవేశించగలిగే ప్రైవేట్ నెట్‌వర్క్, solstone కోసం ప్రత్యేకమైన వీపీఎన్ లాగా.
+account.services.reachyourjournalfromyourphoneyour = మీ ఫోన్ లేదా ల్యాప్‌టాప్ నుంచి ఎక్కడి నుంచైనా మీ జర్నల్‌కు కనెక్ట్ అవ్వండి. అది solstone కోసం ప్రత్యేకమైన vpn లాంటి ప్రైవేట్ నెట్‌వర్క్. మీ సొంత పరికరాలకు మాత్రమే దానిలోకి యాక్సెస్ ఉంటుంది.
 
-account.services.release = రిలీజ్
+account.services.release = విడుదల చేయండి
 
 account.services.releasenoteswhatsshippedandwhat = రిలీజ్ నోట్స్: ఏమి షిప్ అయింది, ఏమి మారుతోంది.
 
 account.services.requestaccess = యాక్సెస్ అభ్యర్థించండి
 
-account.services.requestscout = స్కౌట్ అభ్యర్థించండి
+account.services.requestscout = scout కోసం దరఖాస్తు చేయండి
 
-account.services.requestscoutaccess = స్కౌట్ యాక్సెస్‌ను అభ్యర్థించండి
+account.services.requestscoutaccess = scout యాక్సెస్ కోసం దరఖాస్తు చేయండి
 
-account.services.requestscoutaccessforthissignin = ఈ సైన్-ఇన్‌కు స్కౌట్ యాక్సెస్ అభ్యర్థించండి. ఆమోదించిన స్కౌట్‌లు జర్నల్ నుండి కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఎనేబుల్ చేయగలరు, solstone రూపుదిద్దడానికి తోడ్పడే అభిప్రాయాన్ని పంచుకోగలరు.
+account.services.requestscoutaccessforthissignin = ఈ సైన్-ఇన్‌కు scout యాక్సెస్ కోసం దరఖాస్తు చేయండి. ఆమోదం పొందిన scout సభ్యులు జర్నల్ నుంచే కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఆన్ చేయవచ్చు. solstone‌ను మెరుగుపరచడానికి తమ అభిప్రాయాన్ని పంచుకోవచ్చు.
 
-account.services.requestscoutaccessforthissignin2 = ఈ సైన్-ఇన్‌కు స్కౌట్ యాక్సెస్ అభ్యర్థించండి. ఆమోదించిన స్కౌట్‌లు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితంగా పొందుతారు, solstone రూపుదిద్దడానికి తోడ్పడే అభిప్రాయాన్ని పంచుకుంటారు.
+account.services.requestscoutaccessforthissignin2 = ఈ సైన్-ఇన్‌కు scout యాక్సెస్ కోసం దరఖాస్తు చేయండి. ఆమోదం పొందిన scout సభ్యులకు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితంగా లభిస్తుంది. వారు solstone‌ను మెరుగుపరచడానికి తమ అభిప్రాయాన్ని పంచుకుంటారు.
 
 account.services.restore = రీస్టోర్ చేయండి
 
-account.services.restorefromencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ నుండి రీస్టోర్ చేయండి
+account.services.restorefromencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ నుంచి రీస్టోర్ చేయండి
 
-account.services.scout = స్కౌట్
+account.services.scout = scout
 
-account.services.scout2 = స్కౌట్
+account.services.scout2 = scout
 
-account.services.scoutaccessforthissigninhas = ఈ సైన్-ఇన్‌కు స్కౌట్ యాక్సెస్ ముగిసింది.
+account.services.scoutaccessforthissigninhas = ఈ సైన్-ఇన్‌కు scout యాక్సెస్ ముగిసింది.
 
-account.services.scoutistesterprogramapprovedscoutscan = స్కౌట్ అనేది టెస్టర్ ప్రోగ్రామ్. ఆమోదించిన స్కౌట్‌లు జర్నల్ నుండి కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఎనేబుల్ చేయగలరు, solstone రూపుదిద్దడానికి తోడ్పడే అభిప్రాయాన్ని పంచుకోగలరు.
+account.services.scoutistesterprogramapprovedscoutscan = scout అనేది టెస్టింగ్ ప్రోగ్రామ్. ఆమోదం పొందిన scout సభ్యులు జర్నల్ నుంచే కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఆన్ చేయవచ్చు. solstone‌ను మెరుగుపరచడానికి తమ అభిప్రాయాన్ని పంచుకోవచ్చు.
 
-account.services.scoutistesterprogramapprovedscoutsget = స్కౌట్ అనేది టెస్టర్ ప్రోగ్రామ్. ఆమోదించిన స్కౌట్‌లు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితంగా పొందుతారు, solstone రూపుదిద్దడానికి తోడ్పడే అభిప్రాయాన్ని పంచుకుంటారు.
+account.services.scoutistesterprogramapprovedscoutsget = scout అనేది టెస్టింగ్ ప్రోగ్రామ్. ఆమోదం పొందిన scout సభ్యులకు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితంగా లభిస్తుంది. వారు solstone‌ను మెరుగుపరచడానికి తమ అభిప్రాయాన్ని పంచుకుంటారు.
 
-account.services.scouts = స్కౌట్‌లు
+account.services.scouts = scout సభ్యులు
 
 account.services.services = సేవలు
 
-account.services.serviceturnsspeechtextinmemoryon = సేవ, { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై మెమరీలో, మాట నుండి వచనం చేసి ట్రాన్‌స్క్రిప్ట్‌ను మీ జర్నల్‌కు తిరిగి ఇస్తుంది. ఏమీ రాయబడదు, ఏమీ ఉంచబడదు, మానవ సమీక్ష లేదు, శిక్షణకు ఏమీ వాడబడదు.
+account.services.serviceturnsspeechtextinmemoryon = { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ఈ సేవ మెమరీలోనే మాటలను టెక్స్ట్‌గా మారుస్తుంది. ట్రాన్‌స్క్రిప్ట్‌ను మీ జర్నల్‌కు తిరిగి పంపుతుంది. ఏదీ రాయరు, ఏదీ నిల్వ చేయరు, ఎవరూ సమీక్షించరు, శిక్షణకు ఏదీ వాడరు.
 
-account.services.sessionspasskeysandemailaddresses = సెషన్‌లు, పాస్‌కీలు, మరియు ఈమెయిల్ చిరునామాలు.
+account.services.sessionspasskeysandemailaddresses = సెషన్‌లు, పాస్‌కీలు, ఈమెయిల్ చిరునామాలు.
 
-account.services.setuppasskeyfornexttime = తర్వాతి సారికి పాస్‌కీని సిద్ధం చేయండి
+account.services.setuppasskeyfornexttime = వచ్చే సారి కోసం పాస్‌కీని సెటప్ చేయండి
 
 account.services.signinenable = ఎనేబుల్ చేయడానికి సైన్ ఇన్ చేయండి
 
@@ -1169,7 +1169,7 @@ account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } మీ జర్�
 
 account.services.solpbcrunsblindrelaysoyour = మీ పరికరాలు నిద్రలో ఉన్నా లేదా ఇంటికి దూరంగా ఉన్నా అందుబాటులో ఉండేలా { $slot-1 } బ్లైండ్ రిలే నడుపుతుంది.
 
-account.services.solpbcrunsblindrelaysoyour2 = మీరు ఇంటికి దూరంగా ఉన్నా లేదా నిద్రలో ఉన్నా మీ పరికరాలు అందుబాటులో ఉండేలా { $slot-1 } బ్లైండ్ రిలే నడుపుతుంది, మీ ప్రైవేట్ నెట్‌వర్క్ మీ పరికరాలు ఉన్న చోటంతా విస్తరించి. { $slot-2 } నడుపుతుంది.
+account.services.solpbcrunsblindrelaysoyour2 = మీరు ఇంటికి దూరంగా ఉన్నా, నిద్రలో ఉన్నా మీ పరికరాలకు కనెక్ట్ అవ్వగలిగేలా { $slot-1 } బ్లైండ్ రిలేను నడుపుతుంది. మీ పరికరాలు ఎక్కడ ఉంటే అక్కడికి మీ ప్రైవేట్ నెట్‌వర్క్ విస్తరిస్తుంది. { $slot-2 } నడుపుతుంది.
 
 account.services.solpbcrunssolstonemerelayin = { $slot-1 } మధ్యలో { $slot-2 } రిలే నడుపుతుంది, కాబట్టి మీరు మీ సొంతది ఏమీ నడపకుండా మీ ఏజెంట్ మీ జర్నల్‌ను కనుగొనగలదు. మీరు ఆన్ చేసే వరకు అది ఆఫ్‌లో ఉంటుంది, జర్నల్ నుండి ఎప్పుడైనా మీరు దాన్ని ఆఫ్ చేయవచ్చు.
 
@@ -1185,19 +1185,19 @@ account.services.telluswhatyoureseeingor = మీకు కనిపిస్త
 
 account.services.terms2 = నిబంధనలు
 
-account.services.testerprogramapprovedscoutscanenableconfidential = టెస్టర్ ప్రోగ్రామ్. ఆమోదించిన స్కౌట్‌లు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఎనేబుల్ చేయగలరు.
+account.services.testerprogramapprovedscoutscanenableconfidential = టెస్టింగ్ ప్రోగ్రామ్. ఆమోదం పొందిన scout సభ్యులు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఆన్ చేయవచ్చు.
 
-account.services.testerprogramconfidentialprocessingiscomplimentary = టెస్టర్ ప్రోగ్రామ్. ఆమోదించిన స్కౌట్‌లకు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితం.
+account.services.testerprogramconfidentialprocessingiscomplimentary = టెస్టింగ్ ప్రోగ్రామ్. ఆమోదం పొందిన scout సభ్యులకు కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఉచితం.
 
 account.services.textandimagesthatgomodelfor = ప్రాసెసింగ్ కోసం మోడల్‌కు వెళ్లే వచనం, చిత్రాలు. ఆడియో స్విచ్ ఆన్‌లో ఉన్నప్పుడు (అది డిఫాల్ట్), ట్రాన్‌స్క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా వెళ్తాయి.
 
-account.services.thepublicrecordispermanent = బహిరంగ నమోదు శాశ్వతమైనది
+account.services.thepublicrecordispermanent = పబ్లిక్ రికార్డ్ శాశ్వతంగా ఉంటుంది
 
-account.services.thepublicrecordispermanent2 = బహిరంగ నమోదు శాశ్వతమైనది
+account.services.thepublicrecordispermanent2 = పబ్లిక్ రికార్డ్ శాశ్వతంగా ఉంటుంది
 
-account.services.therelaypassesalongencryptedbytesitcantreadsol = రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్లను ముందుకు పంపుతుంది, రిలే చదవలేదు. { $slot-1 } దాన్ని నడుపుతుంది కానీ
+account.services.therelaypassesalongencryptedbytesitcantreadsol = రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను పంపిస్తుంది. వాటిని రిలే చదవడం సాధ్యం కాదు. { $slot-1 } దాన్ని నడుపుతుంది కానీ
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } బయటపెట్టడానికి కీ లేదు, డిజైన్ వల్ల, వాగ్దానం వల్ల కాదు.
+account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } బయటపెట్టడానికి కీ లేదు. వ్యవస్థను అలానే రూపొందించారు, ఇది కేవలం వాగ్దానం కాదు.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ఇవి { $slot-1 } మీ కోసం నడిపే ఐచ్ఛిక భాగాలు. పనికొస్తే ఒకదాన్ని ఆన్ చేయండి, కావాలనుకున్నప్పుడు ఆఫ్ చేయండి. solstone వాడటానికి ఇక్కడిది ఏదీ తప్పనిసరి కాదు.
 
@@ -1207,29 +1207,29 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone య�
 
 account.services.thetextandimagesthatgotoamodelforprocessing = ప్రాసెసింగ్ కోసం మోడల్‌కు వెళ్లే వచనం, చిత్రాలు
 
-account.services.thinkingleaves = ఆలోచన బయటకు వెళ్తుంది
+account.services.thinkingleaves = ఆలోచన పరికరం బయట జరుగుతుంది
 
-account.services.thinkoffyourdeviceonconfidentialhardware = మీ పరికరం బయట ఆలోచించండి, { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై. సేవ ప్రాంప్ట్ లేదా స్పందన కంటెంట్‌ను ఉంచదు.
+account.services.thinkoffyourdeviceonconfidentialhardware = మీ పరికరం బయట { $slot-1 } నడిపే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ఆలోచన జరుగుతుంది. సేవ ప్రాంప్ట్‌లలోని లేదా సమాధానాల్లోని కంటెంట్‌ను నిల్వ చేయదు.
 
 account.services.torequestaccess = యాక్సెస్ అభ్యర్థించడానికి.
 
-account.services.transcribeaudioonserviceswitchlivesin = "సేవపై ఆడియోను ట్రాన్‌స్క్రైబ్ చేయండి" స్విచ్ జర్నల్‌లోని ఆలోచన యాప్‌లో, కాన్ఫిడెన్షియల్ లేన్‌లో ఉంటుంది: కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ వాడుకలో ఉన్నంతసేపు ఆన్, ఎప్పుడైనా ఆఫ్, ఇప్పటికే సాగుతున్న ట్రాన్‌స్క్రిప్షన్ పూర్తయిన తర్వాత అమలు అవుతుంది.
+account.services.transcribeaudioonserviceswitchlivesin = "సేవలో ఆడియోను ట్రాన్స్‌క్రైబ్ చేయండి" స్విచ్ మీ జర్నల్‌లోని ఆలోచన యాప్‌లో కాన్ఫిడెన్షియల్ లేన్‌లో ఉంటుంది. కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ వాడుతున్నప్పుడు అది ఆన్‌లో ఉంటుంది. ఎప్పుడైనా ఆఫ్ చేయవచ్చు. అప్పటికే ట్రాన్స్‌క్రిప్షన్ జరుగుతుంటే, అది పూర్తయ్యాక మార్పు అమలవుతుంది.
 
-account.services.transcribeaudioonserviceswitchlivesin2 = "సేవపై ఆడియోను ట్రాన్‌స్క్రైబ్ చేయండి" స్విచ్ జర్నల్‌లోని ఆలోచన యాప్‌లో ఉంటుంది.
+account.services.transcribeaudioonserviceswitchlivesin2 = "సేవలో ఆడియోను ట్రాన్స్‌క్రైబ్ చేయండి" స్విచ్ మీ జర్నల్‌లోని ఆలోచన యాప్‌లో ఉంటుంది.
 
 account.services.turnitonfromyourjournal = మీ జర్నల్ నుండి ఆన్ చేయండి
 
-account.services.turnonconfidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ చేయండి
+account.services.turnonconfidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఆన్ చేయండి
 
-account.services.turnonconfidentialprocessing2 = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ చేయండి
+account.services.turnonconfidentialprocessing2 = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఆన్ చేయండి
 
 account.services.turnonencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్ చేయండి
 
 account.services.turnonencryptedbackup2 = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్ చేయండి
 
-account.services.turnonnotificationsoneachdeviceyouwanttohearfr = మీరు వినిపించుకోవాలనుకునే ప్రతి పరికరంలో నోటిఫికేషన్‌లు ఆన్ చేయండి.
+account.services.turnonnotificationsoneachdeviceyouwanttohearfr = ఏ పరికరం నుంచి మీకు సమాచారం కావాలో, ఆ పరికరంలో నోటిఫికేషన్‌లు ఆన్ చేయండి.
 
-account.services.turnonprivatenetwork = ప్రైవేట్ నెట్‌వర్క్ ఆన్ చేయండి
+account.services.turnonprivatenetwork = ప్రైవేట్ నెట్‌వర్క్‌ను ఆన్ చేయండి
 
 account.services.turnonsolstoneme = { $slot-1 } ఆన్ చేయండి
 
@@ -1239,7 +1239,7 @@ account.services.wecouldntdecryptyouremailaddress = మీ ఈమెయిల్
 
 account.services.whatanagentgets = ఏజెంట్ ఏమి పొందుతుంది
 
-account.services.whatdoesnt = ఏది కాదు
+account.services.whatdoesnt = పరికరం నుంచి బయటకు వెళ్లనిది
 
 account.services.whatleavesyourdevice = మీ పరికరం నుండి బయటకు వెళ్ళేది
 
@@ -1251,21 +1251,21 @@ account.services.whatsolpbcholdsforyoursign = మీ సైన్-ఇన్ క�
 
 account.services.whatsolpbcholdsforyoursign2 = మీ సైన్-ఇన్ కోసం { $slot-1 } ఉంచినది.
 
-account.services.whatyoupayforandwhenit = మీరు దేనికి చెల్లిస్తారు, అది ఎప్పుడు రెన్యూ అవుతుంది.
+account.services.whatyoupayforandwhenit = మీరు దేనికి చెల్లిస్తున్నారో, అది ఎప్పుడు రెన్యూ అవుతుందో.
 
-account.services.whenconfidentialprocessingison = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ అయి ఉన్నప్పుడు,
+account.services.whenconfidentialprocessingison = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్‌లో ఉన్నప్పుడు,
 
-account.services.whenconfidentialprocessingisonandaudio = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ అయి ఉన్నప్పుడు, ఆడియో స్విచ్ కూడా ఆన్ అయి ఉన్నప్పుడు, మీ జర్నల్ లిప్యంతరీకరణ కోసం మాటను పంపుతుంది: ఒక్కో భాగం ఐదు నిమిషాల వరకు, మీ జర్నల్ వాటిని ఒకే ప్రామాణిక ఆడియో ఆకృతిలో సిద్ధం చేస్తుంది. సేవ సరిగ్గా ఆ ఆకృతిని మాత్రమే అంగీకరిస్తుంది, మిగతాదంతా తిరస్కరిస్తుంది. అది మీ జర్నల్ సరిచూసిన ఛానెల్ ద్వారా మాత్రమే వెళ్తుంది.
+account.services.whenconfidentialprocessingisonandaudio = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్, ఆడియో స్విచ్ రెండూ ఆన్‌లో ఉంటే, మీ జర్నల్ ట్రాన్స్‌క్రిప్షన్ కోసం మాటలను పంపుతుంది. ఒక్కో సెగ్మెంట్ ఐదు నిమిషాల వరకు ఉంటుంది. మీ జర్నల్ వాటిని ఒకే ప్రామాణిక ఆడియో ఫార్మాట్‌లో సిద్ధం చేస్తుంది. సేవ ఆ ఫార్మాట్‌ను మాత్రమే అంగీకరిస్తుంది, మిగతావన్నీ తిరస్కరిస్తుంది. మీ జర్నల్ ధృవీకరించిన ఛానెల్ ద్వారానే ఆ ఆడియో వెళ్తుంది.
 
 account.services.whereyoumanageit = మీరు దీన్ని నిర్వహించే చోటు
 
 account.services.year = / సంవత్సరం
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = మీరు అది ఏమి చూడవచ్చో ఎంచుకుంటారు: మీ జర్నల్ మొత్తం, లేదా మీరు ఎంచుకున్న ఫేసెట్‌లు మాత్రమే. ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌ను వెతకగలదు, చదవగలదు, అక్కడ తన సొంత గమనికలు ఉంచుకోగలదు. మరేదైనా చేర్చడం, మార్చడం లేదా తుడిచివేయడం దానికి సాధ్యం కాదు.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = ఏది చూడవచ్చో మీరు ఎంచుకుంటారు: మీ జర్నల్ మొత్తాన్నా, మీరు ఎంచుకున్న ఫాసెట్‌లను మాత్రమేనా. ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌లో వెతకగలదు, చదవగలదు, తన సొంత నోట్లు అక్కడ ఉంచుకోగలదు. మరేదీ జోడించడం, మార్చడం లేదా తొలగించడం దానికి సాధ్యం కాదు.
 
 account.services.yougetshortheadsuponyour = మీ ఫోన్‌లో లేదా ల్యాప్‌టాప్‌లో మీకు ఒక చిన్న ముందస్తు సూచన వస్తుంది, అసలు కంటెంట్ ఎప్పుడూ కాదు.
 
-account.services.youneverhavepayusbringyour = మీరు మాకు ఎప్పుడూ చెల్లించాల్సిన అవసరం లేదు. మీ సొంత బకెట్ (backblaze b2, s3, ఏ బకెట్ అయినా) ఉచితంగా తీసుకురండి, మీ జర్నల్ నుండి ఏర్పాటు చేయండి. ఇది { $slot-1 } మీ కోసం నడిపే నిల్వకు మాత్రమే వర్తిస్తుంది.
+account.services.youneverhavepayusbringyour = మీరు మాకు ఎప్పుడూ చెల్లించాల్సిన అవసరం లేదు. మీ సొంత బకెట్‌ను (backblaze b2, s3 లేదా మరేదైనా) మాకు చెల్లించకుండా వాడవచ్చు. మీ జర్నల్ నుంచే దాన్ని సెటప్ చేయండి. ఇది { $slot-1 } మీ కోసం నడిపే స్టోరేజ్‌కు మాత్రమే వర్తిస్తుంది.
 
 account.services.youneverhavepayusonyour = మీరు మాకు ఎప్పుడూ చెల్లించాల్సిన అవసరం లేదు. మీ సొంత నెట్‌వర్క్‌లో (అదే వైఫై, లేదా మీ సొంత వీపీఎన్) మీ జర్నల్‌ను చేరుకోవడం ఎప్పుడూ ఉచితం. ఇది { $slot-1 } మీ కోసం నడిపే రిలేకు మాత్రమే వర్తిస్తుంది.
 
@@ -1281,29 +1281,29 @@ account.services.yourjournaldoeschecking = మీ జర్నల్ సరి�
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = మీ జర్నల్ చేరుకోగలిగేందుకు { $slot-1 } అవసరం లేదు. బైట్లను మాత్రమే దాటించే టన్నెల్ ఈరోజే పని చేస్తుంది, మార్గంలో మాది ఏమీ లేకుండా, మీరు ఒకటి అద్దెకు తీసుకున్నా లేదా మీరు నియంత్రించే యంత్రంలో మీ సొంతది నడిపినా.
 
-account.services.yourjournalgetsanaddressontheinternetanagentsr = మీ జర్నల్‌కు ఇంటర్నెట్‌లో ఒక చిరునామా వస్తుంది. ఏజెంట్ అభ్యర్థనలు ఎన్‌క్రిప్ట్ అయి మీ జర్నల్‌కు ప్రయాణిస్తాయి, అక్కడ మాత్రమే తెరవబడతాయి. { $slot-1 } మధ్యలో రిలేను నడుపుతుంది, దాని గుండా వెళ్లేది రిలే చదవలేదు. { $slot-2 } చూడగలిగేది లోని
+account.services.yourjournalgetsanaddressontheinternetanagentsr = మీ జర్నల్‌కు ఇంటర్నెట్‌లో ఒక చిరునామా వస్తుంది. ఏజెంట్ అభ్యర్థనలు ఎన్‌క్రిప్ట్ అయి మీ జర్నల్‌కు చేరతాయి. వాటిని అక్కడ మాత్రమే తెరుస్తారు. మధ్యలో { $slot-1 } రిలేను నడుపుతుంది. దాని ద్వారా వెళ్లే సమాచారాన్ని రిలే చదవడం సాధ్యం కాదు. { $slot-2 } ఏమి చూడగలదో తెలుసుకోవడానికి ఈ లింక్ చూడండి:
 
 account.services.yourjournalisencryptedonyourdevice = మీ జర్నల్ మీ పరికరంలో, మీరు మాత్రమే ఉంచే కీతో ఎన్‌క్రిప్ట్ అయి ఉంది. కాపీని నిల్వ చేసేవారు ఎప్పుడూ చదవలేని బ్లాబ్‌ను మాత్రమే చూస్తారు.
 
-account.services.yourjournalmustverifyservicebeforeanything = మీ జర్నల్ ఏదైనా పంపే ముందు సేవను సరిచూడాలి. సరిచూడలేకపోతే, అది పంపదు.
+account.services.yourjournalmustverifyservicebeforeanything = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
-account.services.yourjournalmustverifyservicebeforeanything3 = మీ జర్నల్ ఏదైనా పంపే ముందు సేవను సరిచూడాలి; సరిచూడలేకపోతే, అది పంపదు.
+account.services.yourjournalmustverifyservicebeforeanything3 = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = మీ జర్నల్ ఏదైనా పంపే ముందు సేవను సరిచూడాలి. సరిచూడలేకపోతే, అది పంపదు.
+account.services.yourjournalmustverifytheservicebeforeanythingi = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
 account.services.yourjournalsagentsappworkswith = మీ జర్నల్ ఏజెంట్‌ల యాప్ మీ సొంత మార్గంతో లేదా { $slot-1 } వద్ద పని చేస్తుంది; { $slot-2 } అనేది చిరునామా, ఏమి కలుస్తుందో మీరు నిర్వహించేది ఏజెంట్‌ల యాప్.
 
 account.services.yourjournalstaysondeviceitruns = మీ జర్నల్ అది నడిచే పరికరంలోనే ఉంటుంది. వాయిస్‌ప్రింట్‌లు మరియు స్పీకర్ ప్రొఫైల్‌లు మీ పరికరంలోనే గణించబడతాయి, ఎప్పుడూ బయటకు వెళ్లవు. ఏ మూడో పక్షపు ఏఐ ప్రొవైడర్‌కు ఏమీ వెళ్లదు.
 
-account.services.yourlastpaymentdidntgothrough = మీ చివరి చెల్లింపు జరగలేదు, అందుకే కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆగిపోయింది. సరిచేయడానికి బిల్లింగ్ నిర్వహించండి.
+account.services.yourlastpaymentdidntgothrough = మీ గత చెల్లింపు పూర్తి కాలేదు. అందువల్ల కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆగిపోయింది. సమస్యను సరిచేయడానికి బిల్లింగ్‌కు వెళ్లండి.
 
 account.services.yourlastpaymentdidntgothrough2 = మీ చివరి చెల్లింపు జరగలేదు. సరిచేయడానికి బిల్లింగ్ నిర్వహించండి.
 
-account.services.yourlastpaymentdidntgothrough3 = మీ చివరి చెల్లింపు జరగలేదు. ఎన్‌క్రిప్ట్ అయిన బ్యాకప్ నడుస్తూ ఉండేలా బిల్లింగ్ నిర్వహించండి. మీరు దీన్ని సర్దుకునే లోపు మీ ఎన్‌క్రిప్ట్ అయిన కాపీ సురక్షితంగా ఉంటుంది.
+account.services.yourlastpaymentdidntgothrough3 = మీ గత చెల్లింపు పూర్తి కాలేదు. ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ కొనసాగాలంటే బిల్లింగ్‌కు వెళ్లండి. మీరు ఈ సమస్యను సరిచేసేలోపు మీ ఎన్‌క్రిప్ట్ చేసిన కాపీ సురక్షితంగా ఉంటుంది.
 
-account.services.yourlastpaymentdidntgothrough4 = మీ చివరి చెల్లింపు జరగలేదు. మీరు బయట ఉన్నప్పుడు మీ ప్రైవేట్ నెట్‌వర్క్ చేరుకోగలిగేలా బిల్లింగ్ నిర్వహించండి. ఎలా అయినా మీ సొంత నెట్‌వర్క్ ఉచితమే.
+account.services.yourlastpaymentdidntgothrough4 = మీ గత చెల్లింపు పూర్తి కాలేదు. మీరు దూరంగా ఉన్నప్పటికీ ప్రైవేట్ నెట్‌వర్క్‌కు కనెక్ట్ అవ్వగలిగేలా బిల్లింగ్‌ను నిర్వహించండి. మీ సొంత నెట్‌వర్క్ ఎప్పటిలాగే ఉచితం.
 
-account.services.yourlastpaymentneedsattention = మీ చివరి చెల్లింపుకు శ్రద్ధ కావాలి
+account.services.yourlastpaymentneedsattention = మీ గత చెల్లింపును సరిచూడండి
 
 account.services.yourownbucketalwaysfree = మీ సొంత బకెట్, ఎప్పుడూ ఉచితం
 
@@ -1317,7 +1317,7 @@ account.services.yourprivatenetworkfromanywhere = మీ ప్రైవేట�
 
 account.services.yourprivatenetworkreachyourjournalfrom = మీ ప్రైవేట్ నెట్‌వర్క్: ఎక్కడి నుండైనా మీ జర్నల్‌ను చేరుకోండి.
 
-account.services.yourscoutrequestisunderreview = మీ స్కౌట్ అభ్యర్థన సమీక్షలో ఉంది.
+account.services.yourscoutrequestisunderreview = మీ scout దరఖాస్తును సమీక్షిస్తున్నారు.
 
 account.services.yourservices = మీ సేవలు
 
@@ -1333,7 +1333,7 @@ account.settings.added = చేర్చబడింది { $date }
 
 account.settings.device = పరికరం
 
-account.settings.lastused = చివరగా ఉపయోగించింది { $relativeTime }
+account.settings.lastused = చివరిసారి వాడింది { $relativeTime }
 
 account.settings.neverused = ఎప్పుడూ ఉపయోగించలేదు
 
@@ -1347,7 +1347,7 @@ account.signin.addanemail = ఈమెయిల్ చేర్చండి
 
 account.signin.backhome = హోమ్‌కు తిరిగి
 
-account.signin.codesentto = కోడ్ పంపబడింది
+account.signin.codesentto = కోడ్ పంపిన చిరునామా
 
 account.signin.confirmotherdevicessignout = మిగిలిన అన్ని పరికరాల నుండి సైన్ అవుట్ చేయాలా?
 
@@ -1367,13 +1367,13 @@ account.signin.foronetimecodewhenyoudon = పాస్‌కీ అందుబ�
 
 account.signin.howyougetintothispagemanage = మీ సేవలు నిర్వహించడానికి ఈ పేజీలోకి మీరు ఎలా ప్రవేశిస్తారు. solstone తానే మిమ్మల్ని సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు. సైన్-ఇన్ ఉండే ఏకైక చోటు ఇదే.
 
-account.signin.howyousigninaddmorethan = మీరు ఎలా సైన్ ఇన్ చేస్తారు. బ్యాకప్ కోసం లేదా రెండో పరికరం కోసం ఒకటి కంటే ఎక్కువ చేర్చండి.
+account.signin.howyousigninaddmorethan = మీరు సైన్ ఇన్ చేసే విధానం. అవసరానికి మరొకటి ఉండేలా లేదా రెండో పరికరంలో వాడటానికి ఒకటి కంటే ఎక్కువ పాస్‌కీలు జోడించండి.
 
 account.signin.itexpires10minutesafterwesentit = { $slot-1 } మేము దాన్ని పంపిన 10 నిమిషాల తర్వాత దాని గడువు అయిపోతుంది.
 
-account.signin.makeprimary = ప్రధానం చేయండి
+account.signin.makeprimary = ప్రధాన చిరునామాగా చేయండి
 
-account.signin.noanalyticsandnotrackingthisis = అనలిటిక్స్ లేదు, ట్రాకింగ్ లేదు. మీరు ఎవరో తెలిసే ఏకైక solstone ఉపరితలం ఇదే, అదీ మీరు సైన్ ఇన్ చేసిన తర్వాత మాత్రమే.
+account.signin.noanalyticsandnotrackingthisis = అనలిటిక్స్ లేదు, ట్రాకింగ్ లేదు. solstoneలో మీరు ఎవరో తెలిసేది ఇక్కడ మాత్రమే. అదీ మీరు సైన్ ఇన్ చేశాకే.
 
 account.signin.noemailaddressesforyoursignin = మీ సైన్-ఇన్‌కు ఈమెయిల్ చిరునామాలు లేవు.
 
@@ -1381,13 +1381,13 @@ account.signin.notfound = దొరకలేదు
 
 account.signin.nothingatthisaddress = ఈ చిరునామా వద్ద ఏమీ లేదు.
 
-account.signin.openservicessolstoneapp = తెరవండి { $slot-1 }
+account.signin.openservicessolstoneapp = { $slot-1 } తెరవండి
 
 account.signin.requestanewcode = కొత్త కోడ్ అభ్యర్థించండి
 
 account.signin.seeyounexttime = మళ్ళీ కలుద్దాం.
 
-account.signin.signedinas = ఇలా సైన్ ఇన్ అయి ఉన్నారు
+account.signin.signedinas = సైన్ ఇన్ చేసిన ఈమెయిల్
 
 account.signin.signedout = సైన్ అవుట్ అయ్యారు
 
@@ -1409,7 +1409,7 @@ account.signin.wecouldntverifythissignin = ఈ సైన్-ఇన్‌ను �
 
 account.signin.youremailsecuritymayhavemodifiedlink = ఇక్కడికి రావడానికి మీరు వాడిన లింక్‌ను మీ ఈమెయిల్ భద్రత మార్చి ఉండవచ్చు.
 
-account.support.activerequests = చురుకైన అభ్యర్థనలు
+account.support.activerequests = యాక్టివ్ అభ్యర్థనలు
 
 account.support.addreplyorattachscreenshotorlog = సమాధానం చేర్చండి, లేదా స్క్రీన్‌షాట్ లేదా లాగ్ జోడించండి.
 
@@ -1417,7 +1417,7 @@ account.support.attachmentremovedaftertriage2 = ట్రయేజ్ తర్�
 
 account.support.attachments = జోడింపులు
 
-account.support.attachmentsneedanothertry = జోడింపులకు మళ్ళీ ప్రయత్నం కావాలి
+account.support.attachmentsneedanothertry = ఫైల్‌లను జోడించడానికి మళ్లీ ప్రయత్నించండి
 
 account.support.backyoursupport = మీ సపోర్ట్‌కు తిరిగి వెళ్ళండి
 
@@ -1437,23 +1437,23 @@ account.support.created2 = సృష్టించబడింది
 
 account.support.details = వివరాలు
 
-account.support.detailsarescheduledtoberemovedon = వివరాలు తీసివేయడానికి షెడ్యూల్ చేయబడ్డాయి న
+account.support.detailsarescheduledtoberemovedon = వివరాలు తీసివేయడానికి నిర్ణయించిన తేదీ:
 
 account.support.detailsremovedprotectyourprivacy = మీ గోప్యత కాపాడటానికి వివరాలు తీసివేయబడ్డాయి.
 
 account.support.detailsremovedtoprotectyourprivacy = · మీ గోప్యత కాపాడటానికి వివరాలు తీసివేయబడ్డాయి
 
-account.support.fileswerenotconfirmedreselectsamefiles = ఫైల్‌లు నిర్ధారించబడలేదు. మళ్ళీ ప్రయత్నించడానికి అవే ఫైల్‌లను అదే క్రమంలో మళ్ళీ ఎంచుకోండి.
+account.support.fileswerenotconfirmedreselectsamefiles = ఫైల్‌లు నిర్ధారించబడలేదు. మళ్లీ ప్రయత్నించడానికి అవే ఫైల్‌లను అదే క్రమంలో ఎంచుకోండి.
 
 account.support.gotitthisisrequest = అర్థమైంది, ఇది అభ్యర్థన #
 
-account.support.ifaserviceisntworkingthe = ఒక సేవ పని చేయకపోతే, ఆ
+account.support.ifaserviceisntworkingthe = ఏదైనా సేవ పని చేయకపోతే,
 
 account.support.inprogress = జరుగుతోంది
 
 account.support.istillneedhelp = నాకు ఇంకా సహాయం కావాలి
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = సపోర్ట్ సేవ సమర్పించిన అభ్యర్థన వివరాలను—విషయం, సందేశాలు, ఫైల్‌లు, మరియు పని వర్గీకరణతో సహా శాశ్వతంగా తీసివేస్తుందని నేను అర్థం చేసుకున్నాను. ఒక కనీస మూసివేత గుర్తు, దాన్ని నాకు చూపించడానికి అవసరమైన ఇరుకైన యాజమాన్య మరియు మూసివేత నమోదులు, పరిమిత డెలివరీ మరియు మళ్ళీ ప్రయత్న నమోదులు మిగులుతాయి.
+account.support.iunderstandthatsupportservicepermanentlyremoves = సపోర్ట్ సేవ నేను పంపిన అభ్యర్థన వివరాలను శాశ్వతంగా తీసివేస్తుందని అర్థం చేసుకున్నాను. విషయం, సందేశాలు, ఫైల్‌లు, అంతర్గత వర్గీకరణ ఇందులో ఉన్నాయి. అభ్యర్థన మూసివేసినట్లు తెలిపే కనీస గుర్తు, ఆ గుర్తును నాకు చూపడానికి అవసరమైన యాజమాన్య, మూసివేత రికార్డ్‌లు, పరిమిత డెలివరీ, రీట్రై రికార్డ్‌లు మిగులుతాయి.
 
 account.support.messages = సందేశాలు
 
@@ -1497,7 +1497,7 @@ account.support.requestnotfound = అభ్యర్థన దొరకలేద
 
 account.support.resolved = పరిష్కారమైంది
 
-account.support.reviewremoval = తొలగింపును సమీక్షించండి
+account.support.reviewremoval = తీసివేసే వివరాలను సమీక్షించండి
 
 account.support.reviewrequestagain = అభ్యర్థనను మళ్ళీ సమీక్షించండి
 
@@ -1511,7 +1511,7 @@ account.support.servicestatuspage = సేవ స్థితి పేజీ
 
 account.support.showsitslatestcheckandanyincidentsolpbchaspost = దాని తాజా తనిఖీని మరియు { $slot-1 } పోస్ట్ చేసిన ఏ సంఘటననైనా చూపిస్తుంది.
 
-account.support.signinwithyouremailseeyour = మీ సపోర్ట్‌ను చూడటానికి మీ ఈమెయిల్‌తో సైన్ ఇన్ చేయండి. మేము మీకు ఒక కోడ్‌ను ఈమెయిల్ పంపుతాము.
+account.support.signinwithyouremailseeyour = మీ సపోర్ట్ చూడటానికి మీ ఈమెయిల్ చిరునామాతో సైన్ ఇన్ చేయండి. మీకు ఈమెయిల్‌లో కోడ్ పంపుతాం.
 
 account.support.somesenderdetailscouldnotberead = కొన్ని పంపినవారి వివరాలను చదవడం సాధ్యం కాలేదు.
 
@@ -1533,7 +1533,7 @@ account.support.thisactionkeyisnotvalidreview = ఈ చర్య కీ చె�
 
 account.support.thisearlieractioncannolongerbe = ఈ మునుపటి చర్యను ఇకపై పునరావృతం చేయడం సాధ్యం కాదు.
 
-account.support.thisearlieractionispermanentlysuppressedreview = ఈ మునుపటి చర్య శాశ్వతంగా అణచివేయబడింది. కొనసాగడానికి కొత్త చర్యను సమీక్షించండి.
+account.support.thisearlieractionispermanentlysuppressedreview = ఆ మునుపటి చర్య ఇక అమలు కాదు. కొనసాగించడానికి కొత్త చర్యను సమీక్షించండి.
 
 account.support.thisrequestchangedbeforethisactioncould = ఈ చర్య పూర్తయ్యేలోపు ఈ అభ్యర్థన మారింది.
 
@@ -1543,7 +1543,7 @@ account.support.thosefilesdonotmatchearlierbatch = ఆ ఫైళ్ళు ము
 
 account.support.tryagain = మళ్ళీ ప్రయత్నించండి
 
-account.support.tryagainin2 = మళ్ళీ ప్రయత్నించండి లో
+account.support.tryagainin2 = మళ్లీ ప్రయత్నించడానికి వేచి ఉండాల్సిన సమయం:
 
 account.support.unknownsender = పంపినవారు తెలియదు
 
@@ -1557,13 +1557,13 @@ account.support.viewrequest = అభ్యర్థన చూడండి
 
 account.support.waitingonyou = మీ కోసం వేచి ఉంది
 
-account.support.weareremovingsubmitteddetailsthispage = మేము సమర్పించిన వివరాలను తొలగిస్తున్నాము. ఆ పని పూర్తయ్యే వరకు ఈ పేజీ కంటెంట్ లేకుండా ఉంటుంది.
+account.support.weareremovingsubmitteddetailsthispage = మీరు పంపిన వివరాలను తీసివేస్తున్నాం. ఆ పని పూర్తయ్యే వరకు ఈ పేజీలో కంటెంట్ కనిపించదు.
 
-account.support.wecouldnotfindthatrequest = మేము ఆ అభ్యర్థనను కనుగొనడం సాధ్యం కాలేదు.
+account.support.wecouldnotfindthatrequest = ఆ అభ్యర్థన మాకు దొరకలేదు.
 
-account.support.wecouldnotreadthatformreview = మేము ఆ ఫారమ్‌ను చదవడం సాధ్యం కాలేదు. దాన్ని సమీక్షించి మళ్ళీ ప్రయత్నించండి.
+account.support.wecouldnotreadthatformreview = ఆ ఫారమ్‌ను చదవలేకపోయాం. దాన్ని సమీక్షించి మళ్లీ ప్రయత్నించండి.
 
-account.support.wecouldntfindthatrequest = మేము ఆ అభ్యర్థనను కనుగొనడం సాధ్యం కాలేదు.
+account.support.wecouldntfindthatrequest = ఆ అభ్యర్థన మాకు దొరకలేదు.
 
 account.support.wecouldntloadactiverequeststry = మేము యాక్టివ్ అభ్యర్థనలను లోడ్ చేయడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించండి.
 
@@ -1571,7 +1571,7 @@ account.support.wecouldntloadclosedrequeststry = మేము మూసివే
 
 account.support.wecouldntloadyoursupportright = మేము మీ సపోర్ట్‌ను ఇప్పుడు లోడ్ చేయడం సాధ్యం కాలేదు. త్వరలో మళ్ళీ ప్రయత్నించండి.
 
-account.support.weneedverifiedemailbeforeyoucan = మీరు అభ్యర్థనను తెరవడానికి ముందు మాకు ధృవీకరించిన ఈమెయిల్ కావాలి.
+account.support.weneedverifiedemailbeforeyoucan = అభ్యర్థన తెరవడానికి మీకు ధృవీకరించిన ఈమెయిల్ చిరునామా ఉండాలి.
 
 account.support.whatsgoingon = ఏమి జరుగుతోంది?
 
@@ -1589,11 +1589,11 @@ account.supportabout.yourversionsmustbetextpasteblock = మీ వెర్ష�
 
 account.supportdraft.recenterrorstatelines2 = ఇటీవలి లోపం/స్థితి లైన్‌లు:
 
-account.supportdraft.reportfrom2 = నివేదిక నుండి{ $slot-1 }
+account.supportdraft.reportfrom2 = ఈ యాప్ నుంచి నివేదిక:{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = మీ బ్రౌజర్ ఈ నివేదికను సైన్-ఇన్ కోసం సేవ్ చేయడం సాధ్యం కాలేదు. దాన్ని కింద కాపీ చేయండి, ఆపై సైన్ ఇన్ చేసిన తర్వాత సపోర్ట్‌లో పేస్ట్ చేయండి.
 
-account.supportforms.working = పని చేస్తోంది…
+account.supportforms.working = ప్రాసెస్ అవుతోంది…
 
 account.supportforms.yourversionsaretoolongkeepthem = మీ వెర్షన్‌లు చాలా పొడవుగా ఉన్నాయి. వాటిని 8192 బైట్లు లోపు ఉంచండి.
 
@@ -1605,13 +1605,13 @@ account.transparency.added = · చేర్చబడింది
 
 account.transparency.address = చిరునామా
 
-account.transparency.applied = అప్లై అయింది
+account.transparency.applied = దరఖాస్తు చేసిన తేదీ
 
 account.transparency.approved = ఆమోదించబడింది
 
-account.transparency.atmostoncealertsforsolstoneme = { $slot-1 } DNS సామర్థ్య పరిమితుల కోసం గరిష్ఠంగా ఒకసారి అలర్ట్‌లు
+account.transparency.atmostoncealertsforsolstoneme = { $slot-1 } DNS సామర్థ్య పరిమితుల గురించి గరిష్ఠంగా ఒక్కసారే అలర్ట్ పంపుతారు
 
-account.transparency.atmostonceclaimsforidentityfree = గుర్తింపు లేని subscription.created సిగ్నల్ కోసం గరిష్ఠంగా ఒకసారి క్లెయిమ్‌లు
+account.transparency.atmostonceclaimsforidentityfree = గుర్తింపు వివరాలు లేని subscription.created సిగ్నల్‌ను ఒక్కసారి కంటే ఎక్కువ పంపకుండా చూసే రికార్డ్‌లు
 
 account.transparency.authenticationcapabilitymetadata = ప్రామాణీకరణ కెపాబిలిటీ మెటాడేటా
 
@@ -1621,7 +1621,7 @@ account.transparency.authenticationcredentialidentifier = ప్రామాణ�
 
 account.transparency.authenticationhash = ప్రామాణీకరణ హాష్
 
-account.transparency.authenticationmaterial = ప్రామాణీకరణ మెటీరియల్
+account.transparency.authenticationmaterial = ప్రామాణీకరణకు కావాల్సిన సమాచారం
 
 account.transparency.authenticationreplaystate = ప్రామాణీకరణ రీప్లే స్థితి
 
@@ -1645,13 +1645,13 @@ account.transparency.brokerstoragecoordinate = బ్రోకర్ స్ట�
 
 account.transparency.by = ద్వారా
 
-account.transparency.cancellationsyoudeclared = మీరు తెలిపిన రద్దులు
+account.transparency.cancellationsyoudeclared = మీరు తెలియజేసిన రద్దులు
 
-account.transparency.centstaxincluded = సెంట్‌లు, పన్నుతో సహా
+account.transparency.centstaxincluded = సెంట్లు, పన్నుతో సహా
 
-account.transparency.clearedatcompletion = పూర్తయినప్పుడు క్లియర్ అయింది
+account.transparency.clearedatcompletion = పూర్తయినప్పుడు క్లియర్ చేస్తారు
 
-account.transparency.completeddeletionrecordkeptwithoutanautomatic = గుర్తింపు ఫీల్డ్‌లు మరియు రికవరీ ఫీల్డ్‌లు క్లియర్ అయిన తర్వాత స్వయంచాలక గడువు లేకుండా ఉంచబడిన పూర్తయిన తొలగింపు నమోదు
+account.transparency.completeddeletionrecordkeptwithoutanautomatic = గుర్తింపు, రికవరీ ఫీల్డ్‌లను క్లియర్ చేసిన తర్వాత, పూర్తయిన తొలగింపు రికార్డ్‌ను ఉంచుతారు. దానికి ఆటోమేటిక్ గడువు లేదు.
 
 account.transparency.completiontime = పూర్తి సమయం
 
@@ -1669,9 +1669,9 @@ account.transparency.deletionintegritydigest = తొలగింపు ఇం�
 
 account.transparency.deletionmachinery = తొలగింపు యంత్రాంగం
 
-account.transparency.derivedratelimitkey = ఉత్పన్న రేటు-పరిమితి కీ
+account.transparency.derivedratelimitkey = అభ్యర్థనల రేటు పరిమితి కోసం ఉత్పన్నం చేసిన కీ
 
-account.transparency.deviceandbrowserlabel = పరికరం మరియు బ్రౌజర్ లేబుల్
+account.transparency.deviceandbrowserlabel = పరికరం, బ్రౌజర్ లేబుల్
 
 account.transparency.downloadwhatsolpbcholds = { $slot-1 } ఉంచినది డౌన్‌లోడ్ చేయండి
 
@@ -1679,7 +1679,7 @@ account.transparency.downloadwhatsolpbcholds2 = { $slot-1 } ఉంచినద�
 
 account.transparency.eachtimejournalaskedforbackupaccess = ఒక జర్నల్ బ్యాకప్ యాక్సెస్ అడిగిన ప్రతిసారీ, మరియు అది ఇవ్వబడిందా
 
-account.transparency.eachtimejournalaskedforconfidentialprocessing = ఒక జర్నల్ కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ అడిగిన ప్రతిసారీ, మరియు అది ఇవ్వబడిందా
+account.transparency.eachtimejournalaskedforconfidentialprocessing = జర్నల్ కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను కోరిన ప్రతిసారీ, దానికి అనుమతి ఇచ్చారో లేదో
 
 account.transparency.emailaddressesattachedyoursignin = మీ సైన్-ఇన్‌కు జోడించిన ఈమెయిల్ చిరునామాలు
 
@@ -1689,43 +1689,43 @@ account.transparency.emails = ఈమెయిల్‌లు ·
 
 account.transparency.encryptedatrest = నిల్వలో ఎన్‌క్రిప్ట్ అయి ఉంది
 
-account.transparency.encryptedatrestshortenedfordisplay = నిల్వలో ఎన్‌క్రిప్ట్ అయి ఉంది; చూపడానికి కుదించబడింది
+account.transparency.encryptedatrestshortenedfordisplay = నిల్వలో ఎన్‌క్రిప్ట్ అయి ఉంది, చూపించడానికి కుదించారు
 
 account.transparency.encryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్
 
 account.transparency.encryptedhandoffcredential = ఎన్‌క్రిప్ట్ చేసిన హ్యాండ్‌ఆఫ్ క్రెడెన్షియల్
 
-account.transparency.expires = · గడువు అవుతుంది
+account.transparency.expires = · గడువు ముగుస్తుంది
 
 account.transparency.from = నుండి
 
-account.transparency.historyyourscoutstatus = మీ స్కౌట్ స్టేటస్ యొక్క చరిత్ర
+account.transparency.historyyourscoutstatus = మీ scout స్థితి చరిత్ర
 
 account.transparency.hostnamereservationskeptafterdeletionsoan = తొలగింపు తర్వాత ఉంచిన హోస్ట్‌నేమ్ రిజర్వేషన్‌లు, పాత చిరునామా మళ్ళీ కేటాయించబడకుండా
 
 account.transparency.id = ఐడీ
 
-account.transparency.identifierfreecompletionverifier = ఐడెంటిఫయర్ లేని పూర్తి వెరిఫయర్
+account.transparency.identifierfreecompletionverifier = ఐడెంటిఫయర్ లేకుండా పని పూర్తయిందో ధృవీకరించే విలువ
 
 account.transparency.identifierfreedeletionreceiptkeptonlyuntil = దాని నమోదు అయిన గడువు వరకు మాత్రమే ఉంచిన ఐడెంటిఫయర్ లేని తొలగింపు రసీదు
 
-account.transparency.internalownerrelation = అంతర్గత యజమాని రిలేషన్
+account.transparency.internalownerrelation = యజమానితో అంతర్గత అనుబంధం
 
-account.transparency.internalrelationkey = అంతర్గత రిలేషన్ కీ
+account.transparency.internalrelationkey = అంతర్గత అనుబంధ కీ
 
 account.transparency.journal = జర్నల్
 
-account.transparency.journalsconnectedconfidentialprocessingandwhenyou = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌కు కనెక్ట్ అయిన జర్నల్‌లు, మరియు ప్రతి జర్నల్‌కూ మీరు సమ్మతి ఇచ్చినప్పుడు
+account.transparency.journalsconnectedconfidentialprocessingandwhenyou = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌కు కనెక్ట్ అయిన జర్నల్‌లు, ఒక్కో జర్నల్‌కు మీరు సమ్మతి ఇచ్చిన సమయం
 
 account.transparency.journalsconnectedencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌కు కనెక్ట్ అయిన జర్నల్‌లు
 
 account.transparency.journalsconnectedprivatenetwork = ప్రైవేట్ నెట్‌వర్క్‌కు కనెక్ట్ అయిన జర్నల్‌లు
 
-account.transparency.journalsconnectedsolstonemeandwhenyou = { $slot-1 } వద్ద కనెక్ట్ అయిన జర్నల్‌లు, మరియు ప్రతి జర్నల్‌కూ మీరు సమ్మతి ఇచ్చినప్పుడు
+account.transparency.journalsconnectedsolstonemeandwhenyou = { $slot-1 }కు కనెక్ట్ అయిన జర్నల్‌లు, ఒక్కో జర్నల్‌కు మీరు సమ్మతి ఇచ్చిన సమయం
 
-account.transparency.lapsed = గడువు దాటింది
+account.transparency.lapsed = సేవ గడువు ముగిసిన తేదీ
 
-account.transparency.lastactive = · చివరిసారి యాక్టివ్
+account.transparency.lastactive = · చివరిసారి యాక్టివ్‌గా ఉన్న సమయం
 
 account.transparency.lastsignin = · చివరి సైన్-ఇన్
 
@@ -1745,13 +1745,13 @@ account.transparency.managesignin = సైన్-ఇన్‌ను నిర్
 
 account.transparency.managesignin2 = సైన్-ఇన్‌ను నిర్వహించండి
 
-account.transparency.millisecondsclaimnotanexpiry = క్లెయిమ్‌కు చెందిన మిల్లీసెకన్లు; గడువు కాదు
+account.transparency.millisecondsclaimnotanexpiry = రికార్డ్ టైమ్‌స్టాంప్ మిల్లీసెకన్లలో. అది గడువు కాదు.
 
-account.transparency.millisecondssinceunixepoch = Unix ఎపోక్ నుండి మిల్లీసెకన్లు
+account.transparency.millisecondssinceunixepoch = Unix ఎపోక్ నుంచి మిల్లీసెకన్లు
 
 account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = కనిష్ఠ నిర్ధారిత రిలే/సపోర్ట్ ఎన్వలప్ గడువు
 
-account.transparency.nameyougavethispasskeyorits = ఈ పాస్‌కీకి మీరు పెట్టిన పేరు, లేదా పేరు లేనప్పుడు దాని అథెంటికేటర్ మోడల్, లేదా కేవలం పాస్‌కీ
+account.transparency.nameyougavethispasskeyorits = ఈ పాస్‌కీకి మీరు పెట్టిన పేరు. పేరు లేకపోతే ఆథెంటికేటర్ మోడల్, అదీ లేకపోతే కేవలం పాస్‌కీ.
 
 account.transparency.networkaddresshash = నెట్‌వర్క్-చిరునామా హాష్
 
@@ -1761,9 +1761,9 @@ account.transparency.nopasskeys = పాస్‌కీలు లేవు.
 
 account.transparency.nosessions = సెషన్‌లు లేవు.
 
-account.transparency.on = న
+account.transparency.on = తేదీ
 
-account.transparency.operationaldnsverificationstate = ఆపరేషనల్ DNS ధృవీకరణ స్థితి
+account.transparency.operationaldnsverificationstate = కార్యాచరణకు సంబంధించిన DNS ధృవీకరణ స్థితి
 
 account.transparency.operatormarkerforsolpbctestsign = { $slot-1 } పరీక్ష సైన్-ఇన్‌ల కోసం ఆపరేటర్ మార్కర్
 
@@ -1773,17 +1773,17 @@ account.transparency.operatorsessionlabel = ఆపరేటర్-సెషన�
 
 account.transparency.otherrecords = ఇతర నమోదులు
 
-account.transparency.paid = చెల్లించిన
+account.transparency.paid = చెల్లింపు ద్వారా
 
 account.transparency.passkeys = పాస్‌కీలు ·
 
-account.transparency.passkeysincludingrevokedpasskeys = పాస్‌కీలు, రివోక్ అయిన పాస్‌కీలతో సహా
+account.transparency.passkeysincludingrevokedpasskeys = పాస్‌కీలు, రివోక్ చేసిన పాస్‌కీలతో సహా
 
-account.transparency.peppereddigestthatsuppressesduplicatesend = మళ్ళీ అదే పంపకాన్ని అణిచే పెప్పర్డ్ డైజెస్ట్
+account.transparency.peppereddigestthatsuppressesduplicatesend = ఒకే సిగ్నల్ మళ్లీ పంపకుండా చూసే హాష్. దీనికి అదనపు రహస్య విలువ వాడతారు.
 
-account.transparency.permanenthostnamereservationwithnoaccountjoin = తొలగింపు తర్వాత సైన్-ఇన్ జాయిన్ లేని శాశ్వతంగా ఉండే హోస్ట్‌నేమ్ రిజర్వేషన్
+account.transparency.permanenthostnamereservationwithnoaccountjoin = హోస్ట్‌నేమ్ రిజర్వేషన్ శాశ్వతంగా ఉంటుంది. తొలగింపు తర్వాత దానికి సైన్-ఇన్‌తో లింక్ ఉండదు.
 
-account.transparency.pinned = పిన్ అయింది
+account.transparency.pinned = పిన్ చేసిన తేదీ
 
 account.transparency.primary = ప్రధాన
 
@@ -1805,7 +1805,7 @@ account.transparency.renewalnoticessentyou = మీకు పంపిన రె
 
 account.transparency.renews = రెన్యూ అవుతుంది
 
-account.transparency.reservationcreationtimeremainswithpermanentlabel = రిజర్వేషన్ సృష్టి సమయం శాశ్వతంగా ఉండే లేబుల్‌తో ఉంటుంది
+account.transparency.reservationcreationtimeremainswithpermanentlabel = శాశ్వత లేబుల్‌తో పాటు రిజర్వేషన్ సృష్టించిన సమయం కూడా ఉంటుంది
 
 account.transparency.retainedattemptcount = ఉంచిన ప్రయత్నాల సంఖ్య
 
@@ -1815,7 +1815,7 @@ account.transparency.retainedbackupsafetyobservation = ఉంచిన బ్య
 
 account.transparency.retainedbillingdeletionattempttime = ఉంచిన బిల్లింగ్ తొలగింపు ప్రయత్న సమయం
 
-account.transparency.retainedbillingdeletiondisposition = ఉంచిన బిల్లింగ్ తొలగింపు నిర్ణయం
+account.transparency.retainedbillingdeletiondisposition = బిల్లింగ్ డేటా తొలగింపు ఫలితం. ఈ రికార్డ్‌ను ఉంచుతారు.
 
 account.transparency.retainedcancellationboundary = ఉంచిన రద్దు హద్దు
 
@@ -1827,31 +1827,31 @@ account.transparency.retaineddeletionoperationidentifier = ఉంచిన త�
 
 account.transparency.retaineddeletionrequesttime = ఉంచిన తొలగింపు అభ్యర్థన సమయం
 
-account.transparency.retainedfreezetime = ఉంచిన ఫ్రీజ్ సమయం
+account.transparency.retainedfreezetime = ఫ్రీజ్ చేసిన సమయం. ఈ రికార్డ్‌ను ఉంచుతారు.
 
-account.transparency.retainedlastboundederrorcategory = ఉంచిన చివరి పరిమిత లోపం వర్గం
+account.transparency.retainedlastboundederrorcategory = చివరి లోపానికి చెందిన పరిమిత వర్గం. ఈ రికార్డ్‌ను ఉంచుతారు.
 
 account.transparency.retainedlasterrortime = ఉంచిన చివరి లోపం సమయం
 
 account.transparency.retainedlastschedulingcoordinate = ఉంచిన చివరి షెడ్యూలింగ్ కోఆర్డినేట్
 
-account.transparency.retainedterminaldeletiondisposition = ఉంచిన తుది తొలగింపు నిర్ణయం
+account.transparency.retainedterminaldeletiondisposition = తొలగింపు తుది స్థితి. ఈ రికార్డ్‌ను ఉంచుతారు.
 
-account.transparency.retiredauthenticationcoordinate = రిటైర్ అయిన అథెంటికేషన్ కోఆర్డినేట్
+account.transparency.retiredauthenticationcoordinate = వాడుక నుంచి తీసేసిన ప్రామాణీకరణ గుర్తింపు విలువ
 
-account.transparency.retiredbackupauthenticationtokens = రిటైర్ అయిన బ్యాకప్ అథెంటికేషన్ టోకెన్‌లు
+account.transparency.retiredbackupauthenticationtokens = వాడుక నుంచి తీసేసిన బ్యాకప్ ప్రామాణీకరణ టోకెన్‌లు
 
-account.transparency.retiredbrokerauthenticationhash = రిటైర్ అయిన బ్రోకర్ అథెంటికేషన్ హాష్
+account.transparency.retiredbrokerauthenticationhash = వాడుక నుంచి తీసేసిన బ్రోకర్ ప్రామాణీకరణ హాష్
 
-account.transparency.retiredtransientscoutenablecodes = రిటైర్ అయిన తాత్కాలిక స్కౌట్ ఎనేబుల్ కోడ్‌లు
+account.transparency.retiredtransientscoutenablecodes = వాడుక నుంచి తీసేసిన తాత్కాలిక scout యాక్టివేషన్ కోడ్‌లు
 
-account.transparency.revoked2 = రివోక్ అయింది { $date }
+account.transparency.revoked2 = { $date }న రివోక్ చేశారు
 
-account.transparency.revoked3 = ఉపసంహరించబడింది
+account.transparency.revoked3 = రివోక్ చేసిన తేదీ
 
-account.transparency.rotated = రొటేట్ అయింది
+account.transparency.rotated = రొటేట్ చేసిన తేదీ
 
-account.transparency.scout = స్కౌట్
+account.transparency.scout = scout
 
 account.transparency.secondssinceunixepoch = Unix ఎపోక్ నుండి సెకన్లు
 
@@ -1863,7 +1863,7 @@ account.transparency.sessions = సెషన్‌లు ·
 
 account.transparency.signin = సైన్-ఇన్ ·
 
-account.transparency.signinid = సైన్-ఇన్ ఐడి
+account.transparency.signinid = సైన్-ఇన్ ఐడీ
 
 account.transparency.signinmanageyourservices = మీ సేవలను నిర్వహించడానికి సైన్ ఇన్ చేయండి
 
@@ -1871,7 +1871,7 @@ account.transparency.signinsessionsincludingrevokedsessions = సైన్-ఇ�
 
 account.transparency.signintomanageyourservices = మీ సేవలను నిర్వహించడానికి సైన్ ఇన్ చేయండి
 
-account.transparency.singlecapacityslotwithnoaccountid = ఒకే సామర్థ్య స్లాట్, సైన్-ఇన్ ఐడి, ఇన్‌స్టాన్స్ ఐడి లేదా లేబుల్ లేకుండా
+account.transparency.singlecapacityslotwithnoaccountid = ఒకే సామర్థ్య స్లాట్. దానికి సైన్-ఇన్ ఐడీ, ఇన్‌స్టాన్స్ ఐడీ లేదా లేబుల్ ఉండదు.
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } వద్ద మీరు ఎవరో తెలియదు, ఎందుకంటే మీరు ఇంకా సైన్ ఇన్ చేయలేదు. సైన్-ఇన్ లేకుండా, ఇక్కడ మీ కోసం వరుస లేదు.
 
@@ -1897,9 +1897,9 @@ account.transparency.supportrequests = సపోర్ట్ అభ్యర్�
 
 account.transparency.terminalcompletionstate = అంతిమ పూర్తి స్థితి
 
-account.transparency.timestamplastcapacityalertwithnoaccount = సైన్-ఇన్ ఐడి, ఇన్‌స్టాన్స్ ఐడి లేదా లేబుల్ లేని చివరి సామర్థ్య అలర్ట్ యొక్క టైమ్‌స్టాంప్
+account.transparency.timestamplastcapacityalertwithnoaccount = చివరి సామర్థ్య అలర్ట్ టైమ్‌స్టాంప్. సైన్-ఇన్ ఐడీ, ఇన్‌స్టాన్స్ ఐడీ లేదా లేబుల్ ఉండదు.
 
-account.transparency.to = కు
+account.transparency.to = మారిన స్థితి
 
 account.transparency.transientauthenticationstate = తాత్కాలిక అథెంటికేషన్ స్థితి
 
@@ -1929,7 +1929,7 @@ account.transparency.transientratestate = తాత్కాలిక రేట�
 
 account.transparency.transientservicehandoffs = తాత్కాలిక సేవ హ్యాండ్‌ఆఫ్‌లు
 
-account.transparency.transientverificationstate = తాత్కాలిక వెరిఫికేషన్ స్థితి
+account.transparency.transientverificationstate = తాత్కాలిక ధృవీకరణ స్థితి
 
 account.transparency.type = రకం
 
@@ -1943,7 +1943,7 @@ account.transparency.wedonthaveanythingaboutyou = మీ గురించి �
 
 account.transparency.whenyouaskedforservicestartright = మీరు ఒక సేవ వెంటనే మొదలవ్వాలని అడిగినప్పుడు
 
-account.transparency.whetheritendedthesubscriptionthedayitwasmade = అది చేసిన రోజునే సబ్‌స్క్రిప్షన్‌ను ముగించిందా
+account.transparency.whetheritendedthesubscriptionthedayitwasmade = రద్దు కోరిన రోజునే సబ్‌స్క్రిప్షన్ ముగిసిందా
 
 account.transparency.whetheritendsattheendofthepaidperiod = అది చెల్లించిన కాలం చివరన ముగుస్తుందా
 
@@ -1955,7 +1955,7 @@ account.transparency.you = మీరు
 
 account.transparency.yourcustomerreferenceatstripeourpayment = మా చెల్లింపు ప్రాసెసర్ అయిన { $slot-1 } వద్ద మీ కస్టమర్ రిఫరెన్స్
 
-account.transparency.yourscoutapplication = మీ స్కౌట్ దరఖాస్తు
+account.transparency.yourscoutapplication = మీ scout దరఖాస్తు
 
 account.transparency.yourservices = మీ సేవలు
 
