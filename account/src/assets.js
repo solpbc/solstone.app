@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=15';
+export const PORTAL_CSS_HREF = '/portal.css?v=16';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -537,6 +537,25 @@ input.code {
   .meta-dl-row { flex-direction: column; gap: 2px; }
   .meta-dl-row dd { text-align: left; }
 }
+
+/* Closing a sign-in: what happens to each encrypted backup. Getting a kept one back. */
+.closure-backups { margin: 20px 0; }
+.closure-backups .card { padding-top: 4px; padding-bottom: 4px; }
+.reclaim-steps { margin: 24px 0; }
+.reclaim-steps ol { padding-left: 1.3rem; margin: 12px 0; }
+.reclaim-steps li { margin: 0 0 12px; }
+.reclaim-steps li > p { margin: 0 0 6px; }
+.reclaim-cmd {
+  display: flex; gap: 10px; align-items: flex-start;
+  background: var(--hover-fill); border: 1px solid var(--hairline); border-radius: 8px;
+  padding: 10px 12px;
+}
+.reclaim-cmd code {
+  flex: 1; min-width: 0; font-family: var(--font-mono); font-size: 0.85rem;
+  white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink);
+}
+.reclaim-cmd .btn { flex: none; min-height: 44px; }
+.nobr { white-space: nowrap; }
 `;
 
 export const FONT_FILES = {

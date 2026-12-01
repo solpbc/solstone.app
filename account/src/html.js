@@ -203,7 +203,7 @@ ${errorHtml}
     <button class="btn primary block" type="submit">${htmlText('account.signin.verify')}</button>
   </form>
 </div>
-<p class="disclosure">${htmlText('account.signin.didntgetit')} <a href="/">${htmlText('account.signin.requestanewcode')}</a>.</p>`,
+<p class="disclosure">${htmlText('account.signin.didntgetit')} <a href="${reclaim ? '/backup/reclaim' : '/'}">${htmlText('account.signin.requestanewcode')}</a>.</p>`,
   });
 }
 
@@ -2767,11 +2767,18 @@ export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf =
       <div class="reclaim-cmd"><code id="reclaim-cmd-copy"></code><button class="btn secondary" type="button" data-copy-for="reclaim-cmd-copy">${htmlText('account.reclaim.copy')}</button></div></li>
     <li><p>${htmlText('account.reclaim.step3')}</p>
       <div class="reclaim-cmd"><code id="reclaim-cmd-restore"></code><button class="btn secondary" type="button" data-copy-for="reclaim-cmd-restore">${htmlText('account.reclaim.copy')}</button></div></li>
+    <li><p>${htmlText('account.reclaim.step4')}</p>
+      <div class="reclaim-cmd"><code id="reclaim-cmd-setup"></code><button class="btn secondary" type="button" data-copy-for="reclaim-cmd-setup">${htmlText('account.reclaim.copy')}</button></div></li>
   </ol>
   <p class="disclosure">${htmlText('account.reclaim.keystays')}</p>
+  <details class="erase-details" data-reclaim-keep>
+    <summary>${htmlText('account.reclaim.keepsummary')}</summary>
+    <p>${htmlText('account.reclaim.keepbody')}</p>
+  </details>
 </section>`;
   } else if (state === 'list') {
-    main = `<p class="lead">${htmlText('account.reclaim.empty')}</p>`;
+    main = `<p class="lead">${htmlText('account.reclaim.empty')}</p>
+<p>${htmlText('account.reclaim.emptyclosing')} <a href="/?signin">${htmlText('account.reclaim.signinlink')}</a></p>`;
   } else {
     main = `<p class="lead">${htmlText('account.reclaim.listunavailable')}</p>`;
   }

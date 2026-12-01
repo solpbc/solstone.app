@@ -88,7 +88,12 @@ export const BACKUP_RECLAIM_JS = `(function () {
     document.getElementById('reclaim-cmd-copy').textContent =
       'rclone --config ' + file + ' copy solstone-backup:' + path + ' ' + folder;
     document.getElementById('reclaim-cmd-restore').textContent =
-      'restic -r ' + folder + ' restore latest --target ' + target;
+      'restic -r ' + folder + ' restore latest --tag= --target ' + target;
+    // The empty tag picks the newest journal snapshot, not a newer offload archive in the same
+    // repository. The journal lands under the path it had on the old computer, so the owner
+    // finishes the path after the restore folder.
+    document.getElementById('reclaim-cmd-setup').textContent =
+      'solstone journal setup --accept-existing-journal --journal ' + target + '/';
     steps.hidden = false;
     document.getElementById('reclaim-steps-heading').focus();
   }

@@ -9370,6 +9370,18 @@
       "selector": null
     },
     {
+      "id": "account.reclaim.emptyclosing",
+      "resource": "m6163636f756e742e7265636c61696d2e656d707479636c6f73696e67",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.reclaim.errexpired",
       "resource": "m6163636f756e742e7265636c61696d2e65727265787069726564",
       "namespace": "account.reclaim",
@@ -9499,6 +9511,30 @@
       "selector": null
     },
     {
+      "id": "account.reclaim.keepbody",
+      "resource": "m6163636f756e742e7265636c61696d2e6b656570626f6479",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.keepsummary",
+      "resource": "m6163636f756e742e7265636c61696d2e6b65657073756d6d617279",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.reclaim.keystays",
       "resource": "m6163636f756e742e7265636c61696d2e6b65797374617973",
       "namespace": "account.reclaim",
@@ -9591,6 +9627,18 @@
       "selector": null
     },
     {
+      "id": "account.reclaim.signinlink",
+      "resource": "m6163636f756e742e7265636c61696d2e7369676e696e6c696e6b",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.reclaim.step1",
       "resource": "m6163636f756e742e7265636c61696d2e7374657031",
       "namespace": "account.reclaim",
@@ -9617,6 +9665,18 @@
     {
       "id": "account.reclaim.step3",
       "resource": "m6163636f756e742e7265636c61696d2e7374657033",
+      "namespace": "account.reclaim",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.reclaim.step4",
+      "resource": "m6163636f756e742e7265636c61696d2e7374657034",
       "namespace": "account.reclaim",
       "owner": "account",
       "tombstone": false,
