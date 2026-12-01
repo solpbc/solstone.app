@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 import worker from '../src/index.js';
 import { upsertSpbBinding } from '../src/db.js';
-import { captureDeletionSnapshotForAccount } from '../src/deletion.js';
+import { captureDeletionSnapshotForAccount, storedClosureSchedule } from '../src/deletion.js';
 import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
 import { closureBackupSchedule } from '../src/spb-closure.js';
 import { contractService, installS3FetchMock, makeTestEnv, resetDb, seedAccount, seedAccountEmail, seedOtp,
@@ -95,11 +95,26 @@ describe('backup-only sign-in after account closure', () => {
     expect(await response.json()).toMatchObject({prefix:oldPrefix,reconnected_repository:true});
     const next = Date.now();
     await env.DB.prepare(`INSERT INTO account_deletions
-      (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash)
-      VALUES ('second',?,'requested',?,?,?,'second-receipt')`).bind(replacement.accountId,next,next+3*DAY,next).run();
+      (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash,backup_schedule_version)
+      VALUES ('second',?,'requested',?,?,?,'second-receipt',2)`).bind(replacement.accountId,next,next+3*DAY,next).run();
     expect(await captureDeletionSnapshotForAccount(env,replacement.accountId,'second')).toBe(true);
     expect(await env.DB.prepare('SELECT prefix, available_until FROM spb_closure_backups').first())
       .toEqual({prefix:oldPrefix,available_until:next+30*DAY});
+  });
+  it('keeps the confirmed deadline when an old worker leaves snapshot capture to the new worker', async () => {
+    await binding('original', 10);
+    // This is the insert column set available to the previous worker.
+    await env.DB.prepare(`INSERT INTO account_deletions
+      (operation_id, account_id, phase, requested_at, cancellation_deadline_at, next_attempt_at, status_token_hash)
+      VALUES ('legacy', ?, 'requested', ?, ?, ?, 'legacy-receipt')`).bind(accountId, start, start+3*DAY, start).run();
+    const read = () => env.DB.prepare("SELECT * FROM account_deletions WHERE operation_id='legacy'").first();
+    const schedule = [{instance_id:'original', disposition:'ordinary', deadline_at:start+3*DAY}];
+    expect(await storedClosureSchedule(env, await read())).toEqual(schedule);
+    expect(await captureDeletionSnapshotForAccount(env, accountId, 'legacy')).toBe(true);
+    const frozen = await read();
+    expect(frozen.phase).toBe('frozen');
+    expect(await storedClosureSchedule(env, frozen)).toEqual(schedule);
+    expect(await env.DB.prepare('SELECT 1 FROM spb_closure_backups').first()).toBeNull();
   });
   it('recovers on day ten after the old account is erased, without enabling signups or creating an account',async () => {
     await binding('older',10,'original-repository');
@@ -108,8 +123,8 @@ describe('backup-only sign-in after account closure', () => {
     await seedAccountEmail({accountId,address:'removed@example.com',id:'removed',verifiedAt:start,testEnv:env});
     await env.DB.prepare('DELETE FROM account_emails WHERE account_id=? AND id=?').bind(accountId,'removed').run();
     await env.DB.prepare(`INSERT INTO account_deletions
-      (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash)
-      VALUES ('test',?,'requested',?,?,?,'receipt')`).bind(accountId,start,start+3*DAY,start).run();
+      (operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at,status_token_hash,backup_schedule_version)
+      VALUES ('test',?,'requested',?,?,?,'receipt',2)`).bind(accountId,start,start+3*DAY,start).run();
     expect(await captureDeletionSnapshotForAccount(env,accountId,'test')).toBe(true);
     expect(await captureDeletionSnapshotForAccount(env,accountId,'test')).toBe(false);
     const hold = await env.DB.prepare('SELECT * FROM spb_closure_backups').first();

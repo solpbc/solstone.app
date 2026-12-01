@@ -583,7 +583,8 @@ export async function getDeletionByStatusTokenHash(db, statusTokenHash) {
   const row = await db
     .prepare(
       `SELECT operation_id, account_id, phase, lease_token, cancellation_deadline_at, next_attempt_at,
-              backup_empty_verified_at, stripe_purge_state, last_error_code
+              backup_empty_verified_at, stripe_purge_state, last_error_code, requested_at,
+              signing_passkey_created_at, backup_schedule_version
        FROM account_deletions
        WHERE status_token_hash = ?
        LIMIT 1`
@@ -620,9 +621,9 @@ export async function consumeProofsAndCreateDeletionRequest(db, {
     .prepare(
       `INSERT INTO account_deletions (
          operation_id, account_id, phase, requested_at, cancellation_deadline_at,
-         next_attempt_at, attempt_count, status_token_hash, signing_passkey_created_at
+         next_attempt_at, attempt_count, status_token_hash, backup_schedule_version, signing_passkey_created_at
        )
-       SELECT ?, ?, 'requested', ?, ?, ?, 0, ?, (
+       SELECT ?, ?, 'requested', ?, ?, ?, 0, ?, 2, (
          SELECT c.created_at FROM account_deletion_proofs p
          JOIN passkey_credentials c ON c.credential_id = p.signing_credential_id AND c.account_id = p.account_id
          WHERE p.token_hash IN (${proofTokenHashes.map(() => '?').join(',') || 'NULL'})
@@ -679,6 +680,7 @@ export async function consumeProofsAndCancelDeletionRequest(db, {
       `UPDATE account_deletions
        SET phase = 'cancelled', cancelled_at = ?, lease_token = NULL, lease_expires_at = NULL,
            signing_passkey_created_at = NULL,
+           backup_schedule_version = NULL,
            snapshot_encrypted = NULL, snapshot_digest = NULL
        WHERE operation_id = ? AND account_id = ?
          AND phase IN ('requested', 'frozen')

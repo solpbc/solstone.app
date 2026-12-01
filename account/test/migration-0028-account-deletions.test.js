@@ -70,6 +70,8 @@ function deletionSchemaBlock(source) {
 
 function normalizedDeletionSchemaBlock(source) {
   return deletionSchemaBlock(source)
+    // Migration 0060 distinguishes the schedule agreed at confirmation.
+    .replace(",\n  backup_schedule_version INTEGER\n", "\n")
     // Migration 0058 tracks independent disposition of held backups.
     .replace(",\n  backup_disposition_at INTEGER\n", "\n")
     // Migration 0056 adds the closure signer timestamp.

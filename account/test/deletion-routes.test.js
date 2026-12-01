@@ -2,7 +2,7 @@ import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
 import { createDeletionProof, markDeletionProofVerified } from '../src/db.js';
-import { makeTestEnv, resetDb, seedAccount, seedSession } from './helpers.js';
+import { makeTestEnv, resetDb, seedAccount, seedSession, seedSpbBinding } from './helpers.js';
 
 describe('deletion routes', () => {
   beforeEach(resetDb);
@@ -46,6 +46,7 @@ describe('deletion routes', () => {
     const owner = await seedAccount({ testEnv });
     const other = await seedAccount({ email: 'other@example.com', testEnv });
     const session = await seedSession(owner.accountId, { testEnv });
+    await seedSpbBinding({ accountId: owner.accountId, instanceId: 'original' });
     await createDeletionProof(workerEnv.DB, {
       tokenHash: 'proof', accountId: owner.accountId, sessionIdHash: session.idHash, purpose: 'delete', method: 'otp',
       issuedAt: Date.now(), expiresAt: Date.now() + 60_000, otpCodeHash: 'hash',
@@ -54,10 +55,12 @@ describe('deletion routes', () => {
     const response = await worker.fetch(request('/account/delete/confirm', {
       cookie: session.cookie, method: 'POST', form: { account_id: other.accountId },
     }), testEnv);
-    const row = await workerEnv.DB.prepare('SELECT account_id, phase FROM account_deletions').first();
+    const row = await workerEnv.DB.prepare('SELECT account_id, phase, requested_at FROM account_deletions').first();
     expect(response.status).toBe(303);
     expect(response.headers.get('Set-Cookie')).toMatch(/^account_deletion_status=[A-Za-z0-9_-]+;/);
     expect(row).toMatchObject({ account_id: owner.accountId, phase: 'frozen' });
+    const hold = await workerEnv.DB.prepare('SELECT instance_id, available_until FROM spb_closure_backups').first();
+    expect(hold).toEqual({ instance_id: 'original', available_until: row.requested_at + 30 * 86400000 });
   });
 
   it('rejects cancellation after purging without restoring access', async () => {

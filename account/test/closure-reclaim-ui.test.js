@@ -126,7 +126,7 @@ describe('closing a sign-in shows what happens to each encrypted backup', () => 
     const {accountId} = await seedAccount({testEnv:env});
     const now = Date.now();
     await enroll(accountId, A, now-DAY);
-    const row = {account_id:accountId, operation_id:'no-holds-yet', requested_at:now, cancellation_deadline_at:now+3*DAY};
+    const row = {backup_schedule_version:2, account_id:accountId, operation_id:'no-holds-yet', requested_at:now, cancellation_deadline_at:now+3*DAY};
     expect(await storedClosureSchedule(env, {...row,phase:'requested'})).toEqual([
       {instance_id:A,disposition:'protected',deadline_at:now+30*DAY},
     ]);

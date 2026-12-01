@@ -198,6 +198,18 @@ export async function finishPasskeyProof(env, { accountId, sessionIdHash, purpos
   return verified ? { ok: true } : { ok: false, reason: 'proof_expired' };
 }
 
+async function protectedBackupHolds(env, deletion, spb) {
+  const accountId = deletion.account_id;
+  await claimClosureLapses(env.DB, accountId, deletion.requested_at, env.RELAY_GRACE_DAYS);
+  const schedules = await closureBackupSchedule(env, accountId, {
+    signingPasskeyCreatedAt: deletion.signing_passkey_created_at, requestedAt: deletion.requested_at,
+  });
+  const protectedDates = new Map(schedules.filter(row => row.disposition === 'protected')
+    .map(row => [row.instance_id, row.deadline_at]));
+  return Promise.all(spb.filter(row => protectedDates.has(row.instance_id))
+    .map(row => backupHoldFor(env.DB, accountId, row, protectedDates.get(row.instance_id))));
+}
+
 export async function captureDeletionSnapshotForAccount(env, accountId, operationId) {
   const [spl, spb, spp, scout, stripe, emails] = await Promise.all([
     listSplBindings(env.DB, accountId),
@@ -218,14 +230,9 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
   ))].sort();
   const deletion = await getActiveDeletionForAccount(env.DB, accountId);
   if (deletion?.operation_id !== operationId || deletion.phase !== 'requested') return false;
-  await claimClosureLapses(env.DB, accountId, deletion.requested_at, env.RELAY_GRACE_DAYS);
-  const schedules = await closureBackupSchedule(env, accountId, {
-    signingPasskeyCreatedAt: deletion.signing_passkey_created_at, requestedAt: deletion.requested_at,
-  });
-  const protectedDates = new Map(schedules.filter(row => row.disposition === 'protected')
-    .map(row => [row.instance_id, row.deadline_at]));
-  const holds = await Promise.all(spb.filter(row => protectedDates.has(row.instance_id))
-    .map(row => backupHoldFor(env.DB, accountId, row, protectedDates.get(row.instance_id))));
+  const holds = deletion.backup_schedule_version === 2
+    ? await protectedBackupHolds(env, deletion, spb)
+    : [];
   const mailboxHashes = await Promise.all(verifiedEmails.map(address => hashWithPepper(address.trim().toLowerCase(), env)));
   if (holds.length && !mailboxHashes.length) throw new Error('closure recovery mailbox unavailable');
   const snapshot = JSON.stringify({
@@ -276,6 +283,12 @@ export async function closureReviewSchedule(env, { accountId, sessionIdHash, now
 // date; a closure frozen before the recovery window keeps the schedule it was confirmed under.
 export async function storedClosureSchedule(env, row) {
   if (!row) return [];
+  if (row.backup_schedule_version !== 2) {
+    const bindings = await listSpbBindings(env.DB, row.account_id);
+    return bindings.map(({ instance_id }) => ({
+      instance_id, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at,
+    }));
+  }
   const [schedule, holds] = await Promise.all([
     closureBackupSchedule(env, row.account_id, {
       signingPasskeyCreatedAt: row.signing_passkey_created_at ?? null,

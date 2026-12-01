@@ -337,6 +337,7 @@ async function finalizeDeletion(env, deletion, nowMs) {
         `UPDATE ${table}
          SET account_id = NULL,
              signing_passkey_created_at = NULL,
+             backup_schedule_version = NULL,
              snapshot_encrypted = NULL,
              snapshot_digest = NULL,
              status_token_hash = NULL,

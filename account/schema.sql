@@ -389,7 +389,8 @@ CREATE TABLE IF NOT EXISTS account_deletions (
   stripe_purge_state TEXT,
   stripe_purge_attempted_at INTEGER,
   signing_passkey_created_at INTEGER,
-  backup_disposition_at INTEGER
+  backup_disposition_at INTEGER,
+  backup_schedule_version INTEGER
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS idx_account_deletions_active_account_id

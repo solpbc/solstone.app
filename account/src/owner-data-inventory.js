@@ -302,6 +302,7 @@ const TABLES = [
     omitted('status_token_hash', t('account.transparency.clearedatcompletion'), 'transient_deletion'), retained('completed_at', t('account.transparency.retainedcompletiontime')),
     retained('cancelled_at', t('account.transparency.retainedcancellationtime')), retained('last_error_code', t('account.transparency.retainedlastboundederrorcategory')),
     retained('last_error_at', t('account.transparency.retainedlasterrortime')), retained('stripe_purge_state', t('account.transparency.retainedbillingdeletiondisposition')),
+    omitted('backup_schedule_version', t('account.transparency.clearedatcompletion'), 'transient_deletion'),
     omitted('signing_passkey_created_at', t('account.transparency.transientproofstate'), 'transient_deletion'),
     retained('stripe_purge_attempted_at', t('account.transparency.retainedbillingdeletionattempttime')),
   ], {
