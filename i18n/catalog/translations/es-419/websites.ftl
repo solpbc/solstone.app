@@ -1018,7 +1018,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = si no hay respuesta
 
 site.custodybrowser.written = escrito
 
-site.custodybrowser.yourjournalreportsoneveryfileit = tu diario informa sobre cada archivo. ya tenía la ubicación. para el archivo de pantalla respondió 'recibido, no escrito{ $slot-1 }.
+site.custodybrowser.yourjournalreportsoneveryfileit = tu diario informa sobre cada archivo. ya tenía la ubicación. para el archivo de pantalla respondió \'recibido, no escrito{ $slot-1 }.
 
 site.daygroundplayground.afternoon = tarde
 
