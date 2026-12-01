@@ -2533,3 +2533,23 @@ export const writeDeadline = `max(?1,
       AND m.scope <> 'restore'), 0),
   coalesce((SELECT max(reserved_expires_at) FROM spb_mint_reservations m
     WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.scope <> 'restore'), 0))`;
+
+// Browsing a restore does not make the writer active.
+export const spbLastSeenSql = `(SELECT max(m.ts) FROM spb_mint_audit m
+  WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.ts >= b.created_at
+    AND m.outcome='minted' AND m.scope IN ('backup','operated','maintenance')) AS last_seen_at`;
+
+export async function listSpbEraseOptions(db, accountId) {
+  const [bindings, receipts] = await db.batch([
+    db.prepare(`SELECT b.instance_id, e.first_enrolled_at, b.lapsed_at, ${spbLastSeenSql},
+      EXISTS(SELECT 1 FROM passkey_credentials k WHERE k.account_id=b.account_id
+        AND k.revoked_at IS NULL AND k.created_at < e.first_enrolled_at) AS passkey,
+      (b.recovery_verifier IS NOT NULL AND b.recovery_key_object IS NOT NULL) AS recovery_key
+      FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id,instance_id)
+      WHERE b.account_id=? AND ${accountIsOpen}
+      ORDER BY b.created_at, b.instance_id`).bind(accountId),
+    db.prepare(`SELECT id, instance_id, method, accepted_at, verified_at FROM spb_erasures
+      WHERE account_id=? ORDER BY accepted_at DESC`).bind(accountId),
+  ]);
+  return { backups: bindings.results, receipts: receipts.results };
+}

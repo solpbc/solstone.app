@@ -1,5 +1,6 @@
 import {
-  accountIsOpen,
+  listSpbEraseOptions,
+  spbLastSeenSql,
   getEntitlement,
   getScoutApplicationStatusByAccount,
 } from './db.js';
@@ -22,28 +23,12 @@ function notFoundHtml() {
   return html(renderNotFound(), { status: 404, headers: { 'Cache-Control': 'no-store' } });
 }
 
-const LAST_SEEN_SQL = `(SELECT max(m.ts) FROM spb_mint_audit m
-  WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.ts >= b.created_at
-  AND m.outcome='minted' AND m.scope IN ('backup','operated','maintenance')) AS last_seen_at`;
-
 export async function loadServicesSpbBackupData(db, accountId, nowMs) {
   try {
-    const [bindingsRes, receiptsRes, scoutApp] = await Promise.all([
-      db.prepare(`SELECT b.instance_id, e.first_enrolled_at, ${LAST_SEEN_SQL}, b.lapsed_at,
-        EXISTS(SELECT 1 FROM passkey_credentials k WHERE k.account_id=b.account_id
-          AND k.revoked_at IS NULL AND k.created_at < e.first_enrolled_at) AS passkey,
-        (b.recovery_verifier IS NOT NULL AND b.recovery_key_object IS NOT NULL) AS recovery_key
-        FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id,instance_id)
-        WHERE b.account_id=? AND ${accountIsOpen}
-        ORDER BY b.created_at, b.instance_id`).bind(accountId).all(),
-      db.prepare(`SELECT id, instance_id, method, accepted_at, verified_at
-        FROM spb_erasures
-        WHERE account_id=?
-        ORDER BY accepted_at DESC`).bind(accountId).all(),
+    const [{ backups, receipts }, scoutApp] = await Promise.all([
+      listSpbEraseOptions(db, accountId),
       getScoutApplicationStatusByAccount(db, { accountId }),
     ]);
-    const backups = bindingsRes.results || [];
-    const receipts = receiptsRes.results || [];
     const lapsedTimes = backups
       .map((row) => (row.lapsed_at == null ? null : Number(row.lapsed_at)))
       .filter((ts) => Number.isFinite(ts));
@@ -82,7 +67,7 @@ export async function handleBackupErasePage(req, env, rawInstanceId) {
 
   const [binding, pendingErase, latestErase, menu, entitlement, scoutApp, siblingRow, activePasskeysRow, activeDeletion] = await Promise.all([
     env.DB.prepare(`SELECT b.instance_id, b.lapsed_at, b.recovery_verifier, b.recovery_key_object,
-      e.instance_id AS enrollment_instance_id, e.first_enrolled_at, ${LAST_SEEN_SQL}
+      e.instance_id AS enrollment_instance_id, e.first_enrolled_at, ${spbLastSeenSql}
       FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id,instance_id)
       WHERE b.account_id=? AND b.instance_id=?`).bind(accountId, instanceId).first(),
     env.DB.prepare(`SELECT id FROM spb_erasures

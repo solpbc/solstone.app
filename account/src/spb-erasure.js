@@ -1,6 +1,6 @@
 // One selected journal and one fresh proof. A proof never covers another backup.
 import { base64UrlDecode, generateSessionToken } from './crypto.js';
-import { accountIsOpen, getPasskeyCredential, writeDeadline } from './db.js';
+import { accountIsOpen, getPasskeyCredential, listSpbEraseOptions, writeDeadline } from './db.js';
 import { buildPasskeyAuthenticationOptions, verifyPasskeyAssertion } from './passkey.js';
 import { strictDeletionOriginAllowed, checkProofRateLimit } from './deletion.js';
 import { runSpbEraseJobs } from './spb-sweep.js';
@@ -19,22 +19,7 @@ export async function handleBackupErasure(req, env, step, ctx) {
   if (guard instanceof Response) return guard;
   const { account_id: account, id_hash: session } = guard.session;
   if (step === 'options') {
-    const [bindings, receipts] = await env.DB.batch([
-      // Only successful writer credential requests show this backup connection
-      // was used. Browsing the restore portal does not make a journal active.
-      env.DB.prepare(`SELECT b.instance_id, e.first_enrolled_at, b.lapsed_at,
-        (SELECT max(m.ts) FROM spb_mint_audit m
-          WHERE m.account_id=b.account_id AND m.instance_id=b.instance_id AND m.ts >= b.created_at
-          AND m.outcome='minted' AND m.scope IN ('backup','operated','maintenance')) AS last_seen_at,
-        EXISTS(SELECT 1 FROM passkey_credentials k WHERE k.account_id=b.account_id
-          AND k.revoked_at IS NULL AND k.created_at < e.first_enrolled_at) AS passkey,
-        (b.recovery_verifier IS NOT NULL AND b.recovery_key_object IS NOT NULL) AS recovery_key
-        FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id,instance_id)
-        WHERE b.account_id=? AND ${accountIsOpen} ORDER BY b.created_at,b.instance_id`).bind(account),
-      env.DB.prepare(`SELECT id,instance_id,method,accepted_at,verified_at FROM spb_erasures
-        WHERE account_id=? ORDER BY accepted_at DESC`).bind(account),
-    ]);
-    return reply(200, { backups: bindings.results, receipts: receipts.results });
+    return reply(200, await listSpbEraseOptions(env.DB, account));
   }
   const body = await req.json().catch(() => null);
   if (!body || typeof body.instance_id !== 'string' || body.instance_id.length > 256) {
