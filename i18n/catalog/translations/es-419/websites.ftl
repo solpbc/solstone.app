@@ -6,7 +6,7 @@ site.brand.appiconcream = app-icon-cream
 
 site.brand.appiconcreamsquircle = app-icon-cream-squircle
 
-site.brand.appiconqrtilegroundtheonly = fondo de ícono de la app / mosaico QR — la única crema de ícono
+site.brand.appiconqrtilegroundtheonly = fondo del ícono de la app y del mosaico QR — el único tono crema para íconos
 
 site.brand.appicontransparent = app-icon-transparent
 
@@ -16,9 +16,9 @@ site.brand.boxed = en recuadro
 
 site.brand.brandsolstone = marca · { $slot-1 }
 
-site.brand.canonicalencodessolstoneappscanverified = canónico — codifica { $slot-1 }, verificado por escaneo
+site.brand.canonicalencodessolstoneappscanverified = canónico — codifica { $slot-1 }, verificado al escanearlo
 
-site.brand.contentonlyonlightnormalsizetext = solo para contenido, sobre claro — el texto de tamaño normal y los enlaces usan #A15F17; los anillos de foco { $slot-1 } el texto grande pueden usar este (3:1). no es un color de logo, y no es para texto sobre oscuro
+site.brand.contentonlyonlightnormalsizetext = solo para contenido sobre fondos claros — el texto de tamaño normal y los enlaces usan #A15F17; los contornos de enfoque { $slot-1 } el texto grande pueden usar este color (3:1). no se usa en el logo ni en texto sobre fondos oscuros
 
 site.brand.copy = copiar
 
@@ -40,7 +40,7 @@ site.brand.dodont = sí { $slot-1 } no
 
 site.brand.dontboxed = no: en un recuadro
 
-site.brand.dontmodifythelogosnorecoloring = no modifiques los logos — no cambies el color (excepto la regla de accesibilidad de arriba), no los estires, no los rotes ni agregues efectos
+site.brand.dontmodifythelogosnorecoloring = no modifiques los logos — no les cambies el color (salvo según la regla de accesibilidad anterior), no los estires ni los gires ni les agregues efectos
 
 site.brand.dontrecolored = no: con otro color
 
@@ -50,7 +50,7 @@ site.brand.dontshadowed = no: con sombra
 
 site.brand.dontstretched = no: estirado
 
-site.brand.dontuseourlogosornames = no uses nuestros logos o nombres para implicar que { $slot-1 } creó, respaldó o está afiliado a algo que no creamos o de lo que no formamos parte
+site.brand.dontuseourlogosornames = no uses nuestros logos ni nombres para dar a entender que { $slot-1 } creó, respalda o está vinculado con algo que no creamos o de lo que no formamos parte
 
 site.brand.dontusethemasyourown = no los uses como tu propio producto, app o identidad social, ni de una forma que una persona razonable leería como "esto es { $slot-1 }"
 
@@ -82,7 +82,7 @@ site.brand.horizontallockup = composición horizontal
 
 site.brand.howthelogoisbuilt = cómo se construye el logo
 
-site.brand.iossourcefullbleedcreamsquareios = original de iOS { $slot-1 } cuadrado crema a sangre; iOS lo enmascara al squircle. { $slot-2 } { $slot-3 } { $slot-4 } derivan de este original.
+site.brand.iossourcefullbleedcreamsquareios = original para iOS { $slot-1 } cuadrado crema de borde a borde; iOS le redondea las esquinas con una máscara. { $slot-2 } { $slot-3 } { $slot-4 } se derivan de este original.
 
 site.brand.lockup = composición
 
@@ -96,7 +96,7 @@ site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
 
 site.brand.logoswordmarks = logos { $slot-1 } marcas denominativas
 
-site.brand.mark = marca
+site.brand.mark = símbolo
 
 site.brand.markblack = símbolo, negro
 
@@ -106,17 +106,17 @@ site.brand.name = nombre
 
 site.brand.notsurejustasktheresa = ¿no lo tienes claro? solo pregunta. hay un formulario de contacto en { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = un logo en todo el ecosistema — el logo de { $slot-1 } en toda su extensión, el naranja sol { $slot-2 }#E8913A{ $slot-3 } en todas partes. empieza por el squircle integrado (el aspecto del ícono instalado); el cuadrado a sangre es la fuente de iOS, y la variante transparente con centro de crema de mosaico es para { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = un logo para todo el ecosistema — el logo de { $slot-1 } en toda su extensión, todo en naranja sol { $slot-2 }#E8913A{ $slot-3 }. usa de preferencia la versión con esquinas redondeadas (como el ícono de la app instalada). el cuadrado de borde a borde es el original para iOS, y la variante transparente con centro crema de mosaico es para { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un párrafo{ $slot-2 }{ $slot-3 } es una plataforma de diario personal. la app de { $slot-4 } recibe lo que compartes con ella, y todo va a tu diario. de ahí surgen capacidades que nadie tiene por su cuenta: un grafo de conocimiento de cada persona y cada proyecto de tu vida, y búsqueda en todo. recuerdo automático ambiental, para que puedas estar presente por completo. tu diario es siempre privado, solo tuyo. { $slot-5 } es la empresa que está detrás, una corporación de beneficio público con convenios legales que hacen cumplir la privacidad de los datos y el control del propietario. código abierto, autoalojado, y servicios opcionales en los que puedes confiar.
 
-site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }una oración{ $slot-2 }recuerdo ambiental automático para que puedas estar plenamente presente.
+site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }una oración{ $slot-2 }tus recuerdos se guardan solos, en segundo plano, para que puedas estar plenamente presente.
 
 site.brand.orangeink = tinta naranja
 
 site.brand.orangelogovstext = naranja — logo vs texto
 
-site.brand.ourpaletteisdefinedinhexfor = nuestra paleta se define en hex. para la impresión, convierte desde hex en tu flujo de trabajo con gestión de color. hex sigue siendo la referencia: cuando una imprenta necesita un color directo, elígelo en una prueba contra el hex, porque ningún Pantone fijo se reproduce exactamente como el color de la pantalla.
+site.brand.ourpaletteisdefinedinhexfor = nuestra paleta se define con valores hexadecimales. para imprimir, convierte esos valores en tu flujo de trabajo con gestión de color. el valor hexadecimal sigue siendo la referencia: si la imprenta necesita una tinta directa, elígela comparando una prueba de impresión con ese valor, porque ningún color Pantone fijo se ve igual que el color en pantalla.
 
 site.brand.pagewebsurfacebackgroundneveranicon = fondo de página / de superficie web; nunca un fondo de ícono
 
@@ -148,7 +148,7 @@ site.brand.seethefulldesignstoryofthe = ver la historia completa del diseño del
 
 site.brand.shadowed = sombreado
 
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }corto{ $slot-2 }un recuerdo con el que pueden trabajar tus agentes. en tu dispositivo, de tu propiedad.
+site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }breve{ $slot-2 }una memoria que tus agentes pueden usar para trabajar. en tu dispositivo, de tu propiedad.
 
 site.brand.singlecolorblackprintlimitedcolor = negro de un solo color { $slot-1 } impresión / color limitado
 
@@ -164,11 +164,11 @@ site.brand.solstoneappiconsquircle = { $slot-1 } ícono de la app, squircle
 
 site.brand.solstoneappicontransparent = { $slot-1 } ícono de la app, transparente
 
-site.brand.solstoneapplockup = { $slot-1 } composición
+site.brand.solstoneapplockup = composición de { $slot-1 }
 
-site.brand.solstoneapplockupwhite = { $slot-1 } composición, blanco
+site.brand.solstoneapplockupwhite = composición de { $slot-1 }, blanca
 
-site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella, y todo eso va a tu diario, un recuerdo de código abierto y local primero con el que pueden trabajar los agentes que usas. tu diario es siempre privado, solo tuyo.
+site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella y todo va a tu diario, una memoria de código abierto que funciona primero en local y que los agentes que usas pueden tomar como base. tu diario es siempre privado, solo tuyo.
 
 site.brand.solstonelogo = { $slot-1 } logo
 
@@ -188,11 +188,11 @@ site.brand.surfacecream = crema de superficie
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = esa es toda la postura, y es la misma postura que la del producto: una página de marca en la que puedes abrir las herramientas de desarrollador y no encontrar nada. sin cuenta, sin rastreo, sin cookies, sin analítica, sin nada de terceros. preferimos ganarlo antes que medirlo.
+site.brand.thatsthewholestanceandit = esa es nuestra postura y es la misma que seguimos con el producto: una página de marca en la que puedes abrir las herramientas de desarrollo y no encontrar nada. sin cuenta, sin rastreo, sin cookies, sin analítica, sin nada de terceros. preferimos ganarnos tu confianza antes que medirla.
 
-site.brand.thebrandsystemthenumbersthecolors = el sistema de marca: los números, los colores, el instrumento solar, el campo y el tipo
+site.brand.thebrandsystemthenumbersthecolors = el sistema de marca: los números, los colores, el instrumento solar, el campo y la tipografía
 
-site.brand.thecreams = las cremas
+site.brand.thecreams = los tonos crema
 
 site.brand.theinstallediconlookcreamsquirclebaked = el aspecto del ícono instalado { $slot-1 } squircle crema integrado (esquinas transparentes); para diapositivas, documentos { $slot-2 } uso general
 
@@ -226,7 +226,7 @@ site.brand.thetypefacescomfortaaandinterareopen = las tipografías, { $slot-1 }C
 
 site.brand.thewhy = el porqué
 
-site.brand.thispageloadsnothingfromanyoneelse = esta página no carga nada del servidor de nadie más: ni fuentes de terceros, ni analítica, ni rastreo, ni cookies. abre las herramientas de desarrollador y revisa. ese es el punto.
+site.brand.thispageloadsnothingfromanyoneelse = esta página no carga nada de servidores ajenos: ni fuentes de terceros, ni analítica, ni rastreo, ni cookies. abre las herramientas de desarrollo y revísalo. de eso se trata.
 
 site.brand.tilecream = crema de mosaico
 
@@ -284,7 +284,7 @@ site.branddayground.thebrandsystem = el sistema de marca
 
 site.branddayground.thedaygroundissolstonesbackgroundthe = el dayground es el fondo de { $slot-1 }. el logo cruza la pantalla a lo largo del día y las estrellas salen de noche. la especificación completa, una zona de pruebas y archivos que un agente puede usar. esta página no carga nada del servidor de nadie más.
 
-site.branddayground.theplaygroundrunsthesameengineas = la zona de pruebas usa el mismo motor que este sitio. la velocidad es para mirar. en una app real el dayground se mueve una vez por minuto.
+site.branddayground.theplaygroundrunsthesameengineas = la zona de pruebas usa el mismo motor que este sitio. aquí va más rápido para que puedas ver cómo cambia. en una app real, el dayground se mueve una vez por minuto.
 
 site.branddayground.thespec = la especificación
 
@@ -292,7 +292,7 @@ site.branddayground.thewatchhasnolightmodeso = el reloj no tiene modo claro, as�
 
 site.branddayground.timeofday = hora del día
 
-site.branddayground.tryitdragthroughadayswitch = pruébalo. arrastra a lo largo de un día, cambia de pantalla, alterna claro y oscuro, elige un lugar y una fecha.
+site.branddayground.tryitdragthroughadayswitch = pruébalo. arrastra para recorrer el día, cambia de pantalla, alterna entre claro y oscuro y elige un lugar y una fecha.
 
 site.branddayground.usingthedayground = al usar el dayground
 
@@ -302,7 +302,7 @@ site.branddayground.watchtheshower = ver la lluvia
 
 site.branddayground.web = web
 
-site.branddayground.workedoutonyourdevicefromits = se calcula en tu dispositivo a partir de su zona horaria. no se envió nada a ningún lugar.
+site.branddayground.workedoutonyourdevicefromits = se calculó en tu dispositivo a partir de su zona horaria. no se envió nada a ningún lado.
 
 site.brandlogo.acrosstenrepeatsthelogobecomes330 = a lo largo de diez repeticiones, el logo se convierte en { $slot-1 }330° de ritmo de rayo{ $slot-2 } sostenido aparte por { $slot-3 }30° de aire{ $slot-4 }.
 
@@ -330,7 +330,7 @@ site.brandlogo.center = centro
 
 site.brandlogo.chosen = elegido
 
-site.brandlogo.closedformsareconstructiontargetstheselected = las formas cerradas son objetivos de construcción · la fuente seleccionada las guarda con precisión finita
+site.brandlogo.closedformsareconstructiontargetstheselected = las expresiones de forma cerrada son los valores objetivo de la construcción · la fuente seleccionada los guarda con precisión finita
 
 site.brandlogo.closeindex = cerrar índice
 
@@ -360,7 +360,7 @@ site.brandlogo.fiveconcentricradiidescribetheselectedsilhouette = cinco radios c
 
 site.brandlogo.fiveradiusconstructionfield = campo de construcción de cinco radios
 
-site.brandlogo.geometryselected20260815downloadsha256 = geometría seleccionada · 2026-08-15{ $slot-1 }descarga { $slot-2 } ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }presentación construida · 2026-08-17 · geometría seleccionada incrustada exactamente
+site.brandlogo.geometryselected20260815downloadsha256 = geometría seleccionada · 2026-08-15{ $slot-1 }descargar { $slot-2 } ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }presentación creada · 2026-08-17 · geometría seleccionada incorporada con exactitud
 
 site.brandlogo.goldhue45 = dorado · tono 45°
 
@@ -420,13 +420,13 @@ site.brandlogo.n06theringdeterminedclosedformtarget = 06 · el anillo, determina
 
 site.brandlogo.n07cancellation = 07 · cancelación
 
-site.brandlogo.n07targetcancellation = 07 · cancelación del objetivo
+site.brandlogo.n07targetcancellation = 07 · cancelación de términos en los valores objetivo
 
 site.brandlogo.n08thegoldenskeleton = 08 · el esqueleto áureo
 
 site.brandlogo.n09colour = 09 · color
 
-site.brandlogo.n09integercolour = 09 · color entero
+site.brandlogo.n09integercolour = 09 · color con valores enteros
 
 site.brandlogo.n10scale = 10 · escala
 
@@ -564,7 +564,7 @@ site.brandlogo.theirrationaltermsshapethefieldtheir = los términos irracionales
 
 site.brandlogo.themathisthebalance = la matemática es el equilibrio
 
-site.brandlogo.theonlyauthoredcontour = el único contorno de autor
+site.brandlogo.theonlyauthoredcontour = el único contorno dibujado directamente
 
 site.brandlogo.theonlystrokethatsatisfiesbothchoices = el único trazo que satisface las dos elecciones
 
@@ -608,7 +608,7 @@ site.brandlogo.w512 = w = √5 − 1/2
 
 site.brandmerch.acreamhangtagaplainstring = una etiqueta colgante crema: un orificio simple para el cordón arriba, la composición apilada debajo
 
-site.brandmerch.acreamnotebookcoverthelogocomes = una tapa de cuaderno crema: el logo entra arriba a la izquierda
+site.brandmerch.acreamnotebookcoverthelogocomes = una tapa de cuaderno color crema: el logo asoma por la esquina superior izquierda
 
 site.brandmerch.acreamnotebookcoverthelogogoes = una tapa de cuaderno crema: el logo baja a la parte inferior derecha
 
@@ -634,11 +634,11 @@ site.brandmerch.aninkteethelogogoesdown = una camiseta tinta: el logo baja grand
 
 site.brandmerch.aninkteewiththesolarinstrument = una camiseta tinta con el instrumento solar grande en todo el frente, líneas de crema
 
-site.brandmerch.anotebooksendpapersthefieldat = las guardas de un cuaderno: el campo a dosis completa en toda la doble página
+site.brandmerch.anotebooksendpapersthefieldat = las guardas de un cuaderno: el campo en su máxima intensidad ocupa toda la doble página
 
 site.brandmerch.aroundclothoninkwiththe = un paño redondo sobre tinta con el instrumento solar en crema
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }arte.{ $slot-2 } envía arte vectorial con cada forma en contorno y sin texto vivo. donde el fondo llega hasta el borde, agrega sangrado; 1/8 in es un buen comienzo.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }archivo gráfico.{ $slot-2 } envía un archivo vectorial con todas las formas trazadas y sin texto editable. si el fondo llega al borde, agrega sangrado; 1/8 in es un buen punto de partida.
 
 site.brandmerch.asetofthreemorningnoonand = un juego de tres: mañana, mediodía y tarde. cada taza lleva el logo en su momento, grande y recortado por el borde de la taza.
 
@@ -658,7 +658,7 @@ site.brandmerch.coversunset = tapa, atardecer
 
 site.brandmerch.cream = crema
 
-site.brandmerch.endpapersthefieldatfulldose = guardas, el campo a dosis completa
+site.brandmerch.endpapersthefieldatfulldose = guardas, el campo en su máxima intensidad
 
 site.brandmerch.evening = tarde
 
@@ -668,13 +668,13 @@ site.brandmerch.eveningink = tarde, tinta
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }cada tamaño, cada distancia y cada lugar en esta página es una guía de partida.{ $slot-2 } la decisión final se toma a ojo, en el objeto real, al diseñar y en la prueba.
 
-site.brandmerch.howthebrandsystemgoesontophysical = cómo { $slot-1 }el sistema de marca{ $slot-2 } pasa a las cosas físicas: camisetas, bolsas, cuadernos, la funda del teléfono, la taza, paños y etiquetas. es una referencia de trabajo, y seguirá cambiando.
+site.brandmerch.howthebrandsystemgoesontophysical = cómo se aplica { $slot-1 }el sistema de marca{ $slot-2 } a objetos físicos: camisetas, bolsas, cuadernos, la funda del teléfono, la taza, paños y etiquetas. es una referencia de trabajo que seguirá cambiando.
 
-site.brandmerch.howthesolstonebrandsystemgoesonto = cómo el sistema de marca de { $slot-1 } pasa a camisetas, bolsas, cuadernos, la funda del teléfono, la taza, paños y etiquetas. una referencia de trabajo.
+site.brandmerch.howthesolstonebrandsystemgoesonto = cómo se aplica el sistema de marca de { $slot-1 } a camisetas, bolsas, cuadernos, la funda del teléfono, la taza, paños y etiquetas. una referencia de trabajo.
 
 site.brandmerch.ink = tinta
 
-site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }mínimos de línea.{ $slot-2 } ninguna línea más delgada que 0.5 pt para sublimación, 2.4 pt para serigrafía o DTF, o el mínimo propio del proceso, el que sea mayor.
+site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }grosor mínimo de línea.{ $slot-2 } usa al menos 0.5 pt para sublimación y 2.4 pt para serigrafía o DTF. si el mínimo del proceso es mayor, usa ese mínimo.
 
 site.brandmerch.merch = merch
 
@@ -688,13 +688,13 @@ site.brandmerch.morningink = mañana, tinta
 
 site.brandmerch.notebooks = cuadernos
 
-site.brandmerch.oninkstockcreamlinesneedan = { $slot-1 }en soporte de tinta,{ $slot-2 } las líneas de crema necesitan una base de impresión. pide una prueba.
+site.brandmerch.oninkstockcreamlinesneedan = { $slot-1 }sobre material color tinta,{ $slot-2 } las líneas crema necesitan una base de impresión. pide una prueba.
 
 site.brandmerch.pocketcream = bolsillo, crema
 
 site.brandmerch.print = impresión
 
-site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }pruebas.{ $slot-2 } pide una prueba digital antes de que se haga nada, y revísala en el objeto real: tamaño, lugar, los colores contra sus valores hex, y el borde.
+site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }pruebas.{ $slot-2 } pide una prueba digital antes de fabricar nada y revísala sobre el objeto real: el tamaño, la posición, los bordes y si los colores coinciden con sus valores hexadecimales.
 
 site.brandmerch.roundink = redondo, tinta
 
@@ -736,7 +736,7 @@ site.brandmerch.theroundclothcarriesthesolarinstrument = el paño redondo lleva 
 
 site.brandmerch.thesolarinstrument = el instrumento solar
 
-site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }el instrumento solar{ $slot-2 } empieza con líneas de 1.1 mm en una plancha de 12 × 16 in. donde un proceso necesite líneas más pesadas, parte de su peso de impresión, 2 mm, y escala todo el dibujo con el objeto.
+site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }el instrumento solar{ $slot-2 } parte de líneas de 1.1 mm en una plancha de 12 × 16 in. si el proceso requiere líneas más gruesas, parte del grosor de impresión de 2 mm y ajusta todo el dibujo a escala con el objeto.
 
 site.brandmerch.thesolarinstrumenttee = la camiseta del instrumento solar
 
@@ -744,7 +744,7 @@ site.brandmerch.thestackedlockupontilecreambelow = la composición apilada sobre
 
 site.brandmerch.thetimesofdaymug = la taza de los momentos del día
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }los tintes pasan a sólido.{ $slot-2 } una línea fina dibujada como tinta al 30 % sobre crema se imprime como un solo gris cálido sólido: #4C4A46 sobre crema de mosaico, para sublimación.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }los semitonos se imprimen en color pleno.{ $slot-2 } para sublimación, una línea fina de color tinta al 30 % sobre crema se imprime en un único gris cálido uniforme: #4C4A46 sobre crema de mosaico.
 
 site.brandmerch.totes = bolsas
 
@@ -756,13 +756,13 @@ site.brandscript.copyfailed = no se pudo copiar —
 
 site.brandscript.selectandcopy = seleccionar y copiar
 
-site.brandsystem.abuiltaccentispartofhow = { $slot-1 }un acento de construcción{ $slot-2 } es parte de cómo está hecha la cosa: un borde con vivo, un canalé, un canal para la tira, un fuelle, un canto de página. el logo nunca va sobre él.
+site.brandsystem.abuiltaccentispartofhow = { $slot-1 }un detalle constructivo{ $slot-2 } forma parte de cómo se fabrica el objeto: un borde con vivo, un canalé, un canal para la tira, un fuelle o el canto de una página. el logo nunca va encima.
 
-site.brandsystem.amemoryyouragentscanworkfrom = un recuerdo a partir del cual tus agentes pueden trabajar.
+site.brandsystem.amemoryyouragentscanworkfrom = una memoria que tus agentes pueden usar para trabajar.
 
 site.brandsystem.anobject = un objeto
 
-site.brandsystem.anobjectisagroundonelogo = un objeto es un fondo, un logo, como máximo un gráfico y como máximo un acento de construcción, en como máximo dos colores.
+site.brandsystem.anobjectisagroundonelogo = un objeto lleva un fondo, un logo, como máximo un gráfico y como máximo un detalle constructivo, en no más de dos colores.
 
 site.brandsystem.anobjectusesoneortwocolors = un objeto usa uno o dos colores, más su fondo. el dorado y el naranja propios del logo son el logo, así que no cuentan para los dos. un logo en un color, tinta, tono o foil, ocupa uno de los dos.
 
@@ -810,7 +810,7 @@ site.brandsystem.inthelogoandthefieldangles = en el logo y en el campo, los áng
 
 site.brandsystem.kind = clase
 
-site.brandsystem.ledeinter19pxsoftink = { $slot-1 }entradilla{ $slot-2 } · Inter, 19 px, tinta suave
+site.brandsystem.ledeinter19pxsoftink = { $slot-1 }párrafo inicial{ $slot-2 } · Inter, 19 px, tinta suave
 
 site.brandsystem.liketherestofthebrandpages = como el resto de las páginas de marca, esta página no carga nada del servidor de nadie más y no establece cookies.
 
@@ -1574,7 +1574,7 @@ site.features.bydefaultaheadsetmicrophoneisused = de forma predeterminada, el mi
 
 site.features.calendarsstartoff = los calendarios empiezan desactivados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, Evernote, archivos de audio, calendarios, fotos y PDFs. las exportaciones de chats de IA se reconocen por lo que contienen, no por sus nombres de archivo.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, exportaciones de chats de Telegram y Slack, Evernote, archivos de audio, transcripciones de Fireflies y Whisper, calendarios, fotos y PDF. las exportaciones de chats de IA se reconocen por su contenido, no por el nombre del archivo.
 
 site.features.checkingandleaving = revisar y salir
 
@@ -1630,7 +1630,7 @@ site.features.exportasanordinaryzip = exportar, como un zip común.
 
 site.features.fixwhospokeorwhathappenedonce = corrige quién habló o qué pasó una sola vez, y el resto de tu diario lo sigue.
 
-site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }elige qué puede leer{ $slot-2 } (transcripciones, personas y lugares, texto en pantalla, cuerpo) y qué partes de tu vida.
+site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }elige qué puede leer{ $slot-2 } (transcripciones, mensajes, notas, documentos, calendario, fotos, lugares, personas, texto en pantalla, cuerpo) y a qué partes de tu vida puede acceder.
 
 site.features.howanagentreachesyourjournal = cómo llega un agente a tu diario.
 
@@ -2236,7 +2236,7 @@ site.featuresdevices.signeddebrpmortarball = deb, rpm o tarball firmados
 
 site.featuresdevices.signedintheapp = firmadas, en la app
 
-site.featuresdevices.signedpackagesdebrpmoratarball = paquetes firmados (deb, rpm o un tarball), revisados contra una lista firmada.
+site.featuresdevices.signedpackagesdebrpmoratarball = paquetes firmados (deb, rpm o tarball), verificados con una lista firmada. con install.sh, se buscan actualizaciones a diario y la versión nueva se usa al próximo inicio del diario. si usas el repositorio de paquetes, tu sistema gestiona las actualizaciones.
 
 site.featuresdevices.signedupdatestheappchecksforitself = actualizaciones firmadas que la app busca por sí misma.
 
@@ -2370,8 +2370,6 @@ site.featuresevidence.yourcorrectionyou = tu corrección{ $slot-1 }tú{ $slot-2 
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = tu diario guarda el audio, lo que reconoció, su resumen y tus correcciones como cosas separadas. una lectura de tu día se suma a un recuerdo y nunca reescribe lo que se dijo. { $slot-1 }una corrección{ $slot-2 } es tuya, y puedes retirarla.
 
-
-
 site.index.alwayslocal = siempre local
 
 site.index.anotefromthefounder = una nota del fundador
@@ -2382,17 +2380,13 @@ site.index.awatercolorportraitofjeremie = un retrato en acuarela de jeremie mill
 
 site.index.checkitsours = revisar que es nuestro
 
-
 site.index.howyourjournalworks = cómo funciona tu diario
 
 site.index.howyourjournalworksin = cómo funciona tu diario, en tres partes
 
-
 site.index.itsearlysowhen = es pronto, así que cuando te topes con un borde áspero, { $slot-1 }avísame{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
-
-
 
 site.index.n100opensource = 100% código abierto
 
@@ -2403,7 +2397,6 @@ site.index.n2whatgoesin = { $slot-1 }2.{ $slot-2 }qué entra
 site.index.n3youragents = { $slot-1 }3.{ $slot-2 }tus agentes
 
 site.index.nextpart = parte siguiente
-
 
 site.index.oneachofyourown = en cada uno de tus propios dispositivos, eliges lo que la app de { $slot-1 } recibe para tu diario, y puedes pausarla cuando quieras.
 
@@ -2433,21 +2426,15 @@ site.index.solstonethejournalyouve = { $slot-1 } · el diario que siempre quisis
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: el diario que siempre quisiste, guardado para ti
 
-
 site.index.thejournalyouvealways = el diario que siempre quisiste, guardado para ti.
 
 site.index.thesolstoneapponeachdevicefrom = la app de { $slot-1 } en cada dispositivo, de versiones publicadas. el { $slot-2 } y el { $slot-3 } se muestran con datos de prueba.
 
 site.index.thesolstonemenuona = el menú de { $slot-1 } en un mac: conectado, al día, pausar, abrir configuración, abrir el diario, acerca de { $slot-2 }, buscar actualizaciones, salir de { $slot-3 }
 
-
-
-
-
 site.index.weaskedclaudecodethisonceand = le pedimos a { $slot-1 } esto una vez, y trabajó a partir del diario de demostración. la respuesta se muestra tal como volvió, y el propio registro del diario{ $slot-2 } de lo que pidió queda registrado.
 
 site.index.whatgoesin = qué entra
-
 
 site.index.whatyourjournalrecorded = lo que tu diario registró
 
@@ -2458,7 +2445,6 @@ site.index.yourdays = tus días
 site.index.yourdigitallifeshouldbelong = tu vida digital debería pertenecerte, incluso cuando los agentes trabajan a partir de ella. estoy construyendo { $slot-1 } para que eso sea cierto.
 
 site.index.yourowndevicesdothe = tus propios dispositivos son los que guardan. tú eliges qué compartir, desde tu pantalla y tu audio hasta los lugares a los que vas, y todo entra en tu diario privado, alojado solo por ti.
-
 
 site.install.addthesignedrepositoryforyourdistribution = agrega el repositorio firmado de tu distribución. el paquete { $slot-1 } instala tanto tu diario ({ $slot-2 }) como la app de escritorio ({ $slot-3 }). para uno solo, instala { $slot-4 } o { $slot-5 } en su lugar.
 
@@ -2564,11 +2550,11 @@ site.integrate.asignedinagentstays = un agente con la sesión iniciada sigue con
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = diseña para eso: { $slot-1 } y { $slot-2 } responden 403 hasta que el propietario tiene un código de vinculación abierto, así que dile que cree uno primero. cada renovación mantiene la concesión vigente por 30 días desde ese momento, y después de 30 días sin una la conexión se pone en pausa. una conexión en pausa todavía puede renovarse, pero cada llamada de herramienta devuelve un error que dice que está en pausa, así que dile que la reanude en la app de agentes de su diario. una renovación respondida con { $slot-3 } significa que esta credencial ya no funciona, así que pídele que conecte tu cliente de nuevo en la app de agentes de su diario.
+site.integrate.designforitregisterand = tenlo en cuenta al diseñar tu cliente: { $slot-1 } y { $slot-2 } responden 403 mientras la persona que tiene el diario no tenga abierto un código de vinculación. indícale que genere uno primero. cada renovación mantiene el permiso vigente por 30 días a partir de ese momento. si pasan 30 días sin renovar, la conexión se pone en pausa. en pausa todavía se puede renovar, pero cada llamada a una herramienta y cada lectura de un recurso devuelven un error que indica la pausa, y no se listan direcciones de recursos. indícale que reanude la conexión en la app de agentes de su diario. si la renovación devuelve { $slot-3 }, la credencial ya no funciona. pídele que vuelva a conectar tu cliente en la app de agentes de su diario.
 
-site.integrate.facetswithtranscriptsorbody = facetas, con transcripciones o cuerpo
+site.integrate.facetswithtranscriptsorbody = facetas, con transcripciones, mensajes o cuerpo
 
-site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } y { $slot-3 } también toman { $slot-4 }: hasta 12 referencias leídas en una llamada. cada elemento trae su propio resultado o error, en el orden en que los diste. lee un elemento por separado cuando llega al límite de tamaño del lote, y usa { $slot-5 } solo con un único { $slot-6 }. { $slot-7 } toma { $slot-8 } para un resumen dentro de cada día de { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 }. { $slot-14 } da un conteo de las personas listadas como presentes o escuchadas, con hasta 12 nombres. un resumen usa solo lo que la conexión puede leer, y un tipo que no puede leer recibe una nota en su lugar.
+site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } y { $slot-3 } también aceptan { $slot-4 } para leer hasta 12 referencias en una llamada. cada elemento trae su propio resultado o error, en el orden en que los pasaste. lee un elemento por separado si alcanza el límite de tamaño del lote y usa { $slot-5 } solo con una { $slot-6 }. { $slot-7 } acepta { $slot-8 } para incluir un resumen de { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 } en cada día. { $slot-14 } cuenta a las personas que figuran como presentes o cuya voz se oyó, con hasta 50 personas más por día. el resumen usa solo lo que la conexión puede leer. si no puede leer un tipo, devuelve una nota en su lugar.
 
 site.integrate.forexampletheparamsofafew = por ejemplo, los { $slot-1 } de unas pocas solicitudes { $slot-2 }:
 
@@ -2578,20 +2564,19 @@ site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } y 
 
 site.integrate.itshouldfindtheoauthsignin = debería encontrar el inicio de sesión OAuth por sí solo
 
-site.integrate.journalreadstheagentsownnotes = lecturas del diario, las notas propias del agente y sus sugerencias. sin recursos, sin prompts, sin flujo de eventos, sin stdio.
+site.integrate.journalreadstheagentsownnotes = lecturas del diario, notas propias del agente y sus sugerencias, y las imágenes y los clips de audio que puede ver como recursos MCP. sin prompts, sin suscripciones a recursos, sin flujo de eventos, sin stdio.
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 } (todos obligatorios)
 
-site.integrate.listactivitiesbydayorinclusivedate = lista actividades por día o por rango de fechas inclusivo, con su faceta, tipo, fuente, horas, duración, participantes, entidades y una referencia. una actividad en varias facetas se lista una vez, con las otras en { $slot-1 }. filtra por el nombre de una persona o entidad, o por una referencia de entidad.
+site.integrate.listactivitiesbydayorinclusivedate = lista las actividades de un día o de un rango de fechas que incluye ambos extremos, con faceta, tipo, fuente, horas, duración, participantes, entidades y referencia. si incluyes lugares, cada actividad muestra su lugar, si lo tiene, con el nivel de detalle que elegiste. las personas que aparecen en fotos importadas se listan aparte de las que se ven en pantalla. una actividad de varias facetas aparece una sola vez. las otras facetas se indican en { $slot-1 }. filtra por persona, entidad, forma de participación o tipo de actividad, como lectura o reunión. también puedes contar las actividades en vez de listarlas.
 
-site.integrate.listthepeopleprojectsandotherentities = lista las personas, los proyectos y las otras entidades que esta conexión puede ver, con { $slot-1 } para una foto confirmada cuya fuente pertenece a esa faceta
+site.integrate.listthepeopleprojectsandotherentities = lista las personas, los proyectos y las otras entidades que esta conexión puede ver, con su tipo si se conoce y con { $slot-1 } si hay una foto confirmada cuya fuente pertenece a esa faceta. una entidad de varias facetas aparece una sola vez, salvo que el agente consulte una sola faceta
 
-site.integrate.listtranscriptsegmentswiththeirtimessources = lista segmentos de transcripción con sus horas, fuentes y cuánto se dijo, los días más nuevos primero. pasa una etiqueta de fuente, de un segmento listado o del { $slot-1 } del día, como { $slot-2 } para listar los segmentos de esa fuente de un día. la lista de un día devuelve un { $slot-3 } de lo que coincidió.
+site.integrate.listtranscriptsegmentswiththeirtimessources = lista los segmentos de transcripción con sus horas, sus fuentes y cuánto se dijo, con los días más recientes primero. pasa como { $slot-2 } una etiqueta de fuente que venga de un segmento listado o de { $slot-1 } del día. así obtienes los segmentos de esa fuente. para una fuente de cuerpo, se lista un día por vez. indica un hablante para listar solo los segmentos de habla en los que tiene una intervención. si no indicas un hablante, la lista de un día devuelve una { $slot-3 } de lo que coincidió.
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, cualquier puerto), o el callback exacto de un agente alojado que el diario reconoce. { $slot-3 }la lista{ $slot-4 }
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }crear un código de vinculación{ $slot-2 } para esa ruta. tiene 8 caracteres, sirve una vez y vence a los 10 minutos. hasta que haya un código abierto, el diario no va a responder un inicio de sesión de nadie.
-
 
 site.integrate.n5persigninattempt20from = 5 por intento de inicio de sesión. 20 desde un mismo origen bloquean el código hasta que crees uno nuevo.
 
@@ -2607,14 +2592,13 @@ site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-
 
 site.integrate.readaweekdrawnfrom = lee una semana, o un rango de fechas de hasta 366 días como una fila por día. una semana se arma a partir de las actividades, incluso sin una reflexión generada. los recuerdos se derivan de las actividades; las citas, cuando existen, son palabras del propietario. una semana lista algunas de sus actividades; { $slot-1 } las tiene todas.
 
-site.integrate.readwhatthejournalhasnotedabout = lee lo que el diario ha anotado sobre una entidad: su tipo, su descripción, el último día en que apareció y las notas. a menos que el propietario haya desactivado las sugerencias de fotos, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto sugerida o confirmada también llega como imagen JPEG, de a lo más 256 píxeles por lado, cuando su fuente pertenece a esa faceta
+site.integrate.readwhatthejournalhasnotedabout = lee lo que el diario anotó sobre una entidad, o hasta 12 a la vez: su tipo, descripción, el último día en que apareció y las notas. si la persona que tiene el diario no desactivó las sugerencias de fotos, { $slot-1 } indica { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. si su fuente pertenece a esa faceta, una foto sugerida o confirmada llega además como imagen JPEG de hasta 256 píxeles por lado
 
-site.integrate.readwhatwassaidinonesegment = lee lo que se dijo en un segmento, palabra por palabra. pasa un { $slot-1 } como { $slot-2 } para recorrer, en orden de tiempo, todo lo que coincidió con la lista de un día: lo que se dijo ese día, o las mediciones de una fuente de cuerpo. con incluir capturas de pantalla, también puede devolver una imagen de un segmento de pantalla en un momento.
+site.integrate.readwhatwassaidinonesegment = lee palabra por palabra lo que se dijo en un segmento, o en orden cronológico lo que se dijo en un día o rango de fechas. pasa una { $slot-1 } como { $slot-2 } para recorrer por páginas y en orden cronológico todo lo que coincidió con la lista del día: lo que se dijo o las mediciones de una fuente del cuerpo. si activas incluir capturas de pantalla, también puede devolver la imagen de un segmento de pantalla en un momento dado. si activas incluir audio, puede devolver un clip de hasta 60 segundos de un segmento.
 
-site.integrate.saveanoteoftheagents = guarda una nota propia del agente, de hasta 32 KB. reintentar con el mismo { $slot-1 } y el mismo contenido la guarda una sola vez.
+site.integrate.saveanoteoftheagents = guarda una nota propia del agente, de hasta 32 KB. asígnale una clave reutilizable. una nota más nueva con la misma clave reemplaza a la anterior al consultarla, sin eliminarla. si reintentas con los mismos { $slot-1 }, contenido y clave, solo se guarda una vez.
 
 site.integrate.screenshotsneedscreentextandits = las capturas de pantalla necesitan texto de pantalla y su opción de incluir capturas de pantalla, concedida como { $slot-1 }. una conexión de texto de pantalla que ya existe también necesita tenerla activada. con ella, { $slot-2 } de una captura de pantalla importada agrega su imagen del mismo modo; sin ella, { $slot-3 } dice { $slot-4 }. para ver un momento de una grabación de pantalla, pasa un { $slot-5 } de un solo segmento a { $slot-6 } con { $slot-7 }, los milisegundos desde el inicio del segmento ({ $slot-8 } para una captura de pantalla). cuando el segmento tiene varias pantallas, { $slot-9 } dice { $slot-10 } y las lista en { $slot-11 }; llama otra vez con una como { $slot-12 } y el mismo { $slot-13 }. { $slot-14 } también trae { $slot-15 }, la descripción del diario de esa pantalla en ese momento o antes, con su tiempo en { $slot-16 }, o { $slot-17 } para el segmento entero. cuando tu diario ya no guarda la grabación, { $slot-18 } dice { $slot-19 }, y la descripción que conservó igual vuelve cuando tiene una.
-
 
 site.integrate.signin = inicio de sesión
 
@@ -2626,7 +2610,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = sugerir una corrección a un
 
 site.integrate.suggestions = sugerencias
 
-site.integrate.theapprovalformpreselectsallfivekinds = el formulario de aprobación preselecciona transcripciones, entidades y sus fotos de perfil, resúmenes, texto de pantalla y cuerpo. deja sin marcar incluir capturas de pantalla, notas, documentos, calendario, lugares y fotos. las conexiones que ya existen conservan sus tipos aprobados hasta que los cambies: una con entidades conserva las fotos de perfil, y una con texto de pantalla obtiene capturas de pantalla solo cuando activas incluir capturas de pantalla.
+site.integrate.theapprovalformpreselectsallfivekinds = el formulario de aprobación preselecciona transcripciones, entidades y sus fotos de perfil, resúmenes, texto de pantalla y cuerpo. deja sin marcar incluir audio, mensajes, transacciones, incluir capturas de pantalla, ciclo y embarazo, notas, documentos, calendario, lugares y fotos. las conexiones existentes conservan los tipos aprobados hasta que los cambies: las que tienen entidades conservan las fotos de perfil. las que tienen texto de pantalla solo reciben capturas si activas incluir capturas de pantalla. las que tienen transcripciones solo reciben chats escritos y correos si activas mensajes, y clips de audio si activas incluir audio.
 
 site.integrate.thensignin = luego inicia sesión
 
@@ -2634,11 +2618,11 @@ site.integrate.thetargetmustbesomethingthisconnection = el objetivo tiene que se
 
 site.integrate.topointtoamomentina = para señalar un momento en una grabación, tu agente puede agregar { $slot-1 } a su enlace, usando la hora de una línea que ya leyó: { $slot-2 } se vuelve { $slot-3 }. debe dejar la hora fuera cuando la transcripción dice { $slot-4 }.
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = transcripciones, facetas, texto de pantalla, cuerpo, notas, documentos, calendario, lugares o fotos; cada referencia sigue necesitando su propio permiso
+site.integrate.transcriptsfacetsscreentextorbodyeach = transcripciones, mensajes, transacciones, facetas, texto de pantalla, cuerpo, notas, documentos, calendario, lugares o fotos; cada referencia sigue necesitando su propio permiso
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = transcripciones, cuerpo, notas, documentos, calendario, fotos o capturas de pantalla; cada segmento sigue necesitando su propio permiso
+site.integrate.transcriptsorbodyeachsegmentstillneeds = transcripciones, mensajes, transacciones, cuerpo, notas, documentos, calendario, fotos o capturas de pantalla; cada segmento sigue necesitando su propio permiso
 
-site.integrate.transcriptsscreentextorbody = transcripciones, facetas, texto de pantalla, cuerpo, notas, documentos, calendario, lugares o fotos
+site.integrate.transcriptsscreentextorbody = transcripciones, mensajes, transacciones, facetas, texto de pantalla, cuerpo, notas, documentos, calendario, lugares o fotos
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 } (cualquier día dentro, { $slot-2 } o { $slot-3 }; la semana en curso si se omite)
 
@@ -3086,7 +3070,7 @@ site.pageindex.whatyouragentsget = lo que obtienen tus agentes
 
 site.pageindex.youdonthavetotakeour = no tienes que aceptar nuestra palabra sobre nada de esto. lee el código y compílalo por tu cuenta. trust.{ $slot-1 } recorre los registros firmados que publicamos, incluidos los lanzamientos del diario en mac, { $slot-2 } y { $slot-3 }, y enlaza de vuelta a los originales.
 
-site.pageindex.yourjournalkeepstheoriginalsinopen = tu diario guarda los originales en formatos abiertos, en una carpeta de tu propio disco. puedes hacerle una copia de seguridad, heredarlo y llevarlo a cualquier lugar.
+site.pageindex.yourjournalkeepstheoriginalsinopen = tu diario usa formatos abiertos y está en una carpeta en tu propio disco. puedes hacer una copia de seguridad, dejarlo en herencia y llevarlo adonde quieras.
 
 site.pageindex.yourmeetingstranscribed = tus reuniones, transcritas
 
@@ -3354,7 +3338,7 @@ site.pageintegrate.authorizewithpkces256andtheresource = { $slot-1 } con PKCE S2
 
 site.pageintegrate.buildanintegration = construir una integración
 
-site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }cambia lo que puede ver{ $slot-2 }, { $slot-3 }páusalo{ $slot-4 }, renombra una clave, o { $slot-5 }desconéctalo{ $slot-6 }. su actividad (qué herramientas llamó y con qué, cuándo, cómo terminó y qué entradas recibió de vuelta, como enlaces, nunca una copia) permanece en tu diario.
+site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }cambia lo que puede ver{ $slot-2 }, { $slot-3 }páusalo{ $slot-4 }, cambia el nombre de una clave o { $slot-5 }desconéctalo{ $slot-6 }. su actividad queda en tu diario: a qué herramientas llamó o qué recursos leyó y con qué parámetros, cuándo, cómo terminó y qué entradas recibió. las entradas quedan como enlaces, nunca como copias.
 
 site.pageintegrate.changingyourmind = cambiar de idea
 
@@ -3474,7 +3458,7 @@ site.pageintegrate.protocol = protocolo
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = vuelve a leer las notas propias de esta conexión. omite la consulta para recorrerlas.
+site.pageintegrate.readbackthisconnectionsownnotes = vuelve a leer las notas de esta conexión: la última de cada clave, salvo que también pida versiones anteriores. omite la consulta para explorarlas.
 
 site.pageintegrate.readthedocumentoractivityrecordbehind = lee el documento o el registro de actividad detrás de una referencia, o hasta 12 a la vez. los registros largos de texto de pantalla devuelven una referencia para la parte siguiente. una foto importada o una captura de pantalla puede venir con una copia más pequeña de su imagen.
 
@@ -3483,7 +3467,6 @@ site.pageintegrate.readthesource = leer el código fuente
 site.pageintegrate.readthesourcepassagesanactivityspans = lee los pasajes de origen que abarca una actividad, palabra por palabra, con enlaces de fuente
 
 site.pageintegrate.redirects = redirecciones
-
 
 site.pageintegrate.registration = registro
 
@@ -3497,7 +3480,7 @@ site.pageintegrate.search = buscar
 
 site.pageintegrate.searchfindscalendareventsandanythingelse = search encuentra eventos de calendario, y cualquier otra cosa de tu diario que no pertenece a ninguna faceta, solo para una conexión que lee tu diario completo. cuando una conexión ve solo algunas facetas, sus resultados de búsqueda lo dicen en { $slot-1 }.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = busca lo que esta conexión puede ver: texto de pantalla, resúmenes de conversaciones y de sesiones de trabajo, actividades, documentos importados, eventos de calendario, y notas sobre personas y proyectos. omite la consulta para listar lo que guarda un día.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = busca en lo que esta conexión puede ver: intervenciones de tus grabaciones, con hora y hablante si se conocen, texto de pantalla, resúmenes de conversaciones y sesiones de trabajo, actividades, experiencias, documentos importados, eventos de calendario y notas sobre personas y proyectos. con palabras clave, las coincidencias más cercanas van primero y solo se muestra la mejor por grabación, nota, foto, documento o tramo de texto de pantalla. omite la consulta para listar lo que contiene un día.
 
 site.pageintegrate.sessions = sesiones
 
