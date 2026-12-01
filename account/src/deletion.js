@@ -50,10 +50,12 @@ import {
   renderDeletionCancelPage,
   renderDeletionPage,
   renderDeletionProofPage,
+  renderDeletionReviewPage,
   renderDeletionStatus,
   renderDeletionUnavailablePage,
 } from './html.js';
 import { applyDeletionHold, markKeepRestoreOwed, restoreAfterKeep } from './deletion-hold.js';
+import { closureBackupSchedule } from './spb-closure.js';
 import { checkDeletionReadiness } from './deletion-readiness.js';
 import { originAllowed } from './index.js';
 import { rateBucketFamily } from './owner-data-inventory.js';
@@ -251,6 +253,53 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
   });
 }
 
+// What closing does to each hosted backup, from the proof that would actually close the sign-in:
+// the passkey that signed this session's verified delete proof, or none for email alone. Null
+// until every proof the close needs is verified, so the review never guesses at a signer.
+export async function closureReviewSchedule(env, { accountId, sessionIdHash, nowMs }) {
+  const fresh = await requireFreshProof(env.DB, { accountId, sessionIdHash, purpose: 'delete' });
+  if (!fresh.otpVerified || !fresh.passkeyVerified) return null;
+  let signingPasskeyCreatedAt = null;
+  if (fresh.passkeyRequired) {
+    const proof = await getLatestDeletionProof(env.DB, {
+      accountId, sessionIdHash, purpose: 'delete', method: 'passkey', nowMs, verified: true,
+    });
+    const credential = proof?.signing_credential_id
+      ? await getPasskeyCredential(env.DB, proof.signing_credential_id)
+      : null;
+    if (!credential || credential.account_id !== accountId || credential.revoked_at != null) return null;
+    signingPasskeyCreatedAt = Number(credential.created_at);
+  }
+  return closureBackupSchedule(env, accountId, { signingPasskeyCreatedAt, requestedAt: nowMs });
+}
+
+// After confirmation the schedule is what was frozen then: a backup with a recovery record is
+// kept until that record's date, and every other backup goes with the sign-in.
+export async function storedClosureSchedule(env, row) {
+  if (!row) return [];
+  const [bindings, holds] = await Promise.all([
+    listSpbBindings(env.DB, row.account_id),
+    env.DB.prepare('SELECT instance_id, available_until FROM spb_closure_backups WHERE operation_id = ? ORDER BY instance_id')
+      .bind(row.operation_id).all().then((result) => result?.results || []).catch(() => []),
+  ]);
+  const kept = new Map(holds.map((hold) => [hold.instance_id, Number(hold.available_until)]));
+  const schedule = bindings
+    .filter((binding) => !kept.has(binding.instance_id))
+    .map((binding) => ({ instance_id: binding.instance_id, disposition: 'ordinary', deadline_at: row.cancellation_deadline_at }));
+  for (const [instanceId, until] of kept) {
+    schedule.push({ instance_id: instanceId, disposition: 'protected', deadline_at: until });
+  }
+  return schedule.sort((a, b) => a.instance_id.localeCompare(b.instance_id));
+}
+
+async function safeStoredSchedule(env, row) {
+  try {
+    return await storedClosureSchedule(env, row);
+  } catch {
+    return [];
+  }
+}
+
 // Display context for the top bar on deletion and export pages. While a deletion
 // is active the session is confined to /account/delete* and, in requested/frozen,
 // the export carve-out (getValidSession; export also needs OWNER_EXPORT_ENABLED).
@@ -289,6 +338,7 @@ export async function handleAccountDeletionPage(req, env) {
       phase,
       exportEnabled,
       deadline: formatDeadline(active.cancellation_deadline_at),
+      schedule: phase === 'purging' ? [] : await safeStoredSchedule(env, active),
     }));
   }
   return signedInHtml(renderDeletionPage({ menu, rulesOn: subscriptionRulesOn(env) }));
@@ -334,12 +384,51 @@ export async function handleDeletionOtpVerify(req, env) {
     throw error;
   }
   const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
+  if (result.ok && purpose === 'delete') {
+    const schedule = await closureReviewSchedule(env, {
+      accountId: guard.session.account_id,
+      sessionIdHash: guard.session.id_hash,
+      nowMs: Date.now(),
+    });
+    if (schedule) return signedInHtml(renderDeletionReviewPage({ menu, schedule }));
+  }
   return signedInHtml(renderDeletionProofPage({
     menu,
     purpose,
     status: result.ok ? t('account.deletion.codeconfirmed') : '',
     error: result.ok ? '' : t('account.deletion.thatcodeisinvalidorexpired2'),
   }), { status: result.ok ? 200 : 400 });
+}
+
+export async function handleDeletionReview(req, env) {
+  const guard = await requireSignedInSession(req, env);
+  if (guard instanceof Response) return guard;
+  const active = await getActiveDeletionForAccount(env.DB, guard.session.account_id);
+  const schedule = active ? null : await closureReviewSchedule(env, {
+    accountId: guard.session.account_id,
+    sessionIdHash: guard.session.id_hash,
+    nowMs: guard.nowMs,
+  });
+  if (active) {
+    return new Response(null, { status: 303, headers: { Location: '/account/delete', 'Cache-Control': 'no-store' } });
+  }
+  const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
+  if (!schedule) {
+    // Same answer the close itself gives when a proof is missing: stay on the proof step.
+    const fresh = await requireFreshProof(env.DB, {
+      accountId: guard.session.account_id,
+      sessionIdHash: guard.session.id_hash,
+      purpose: 'delete',
+    });
+    return signedInHtml(renderDeletionProofPage({
+      menu,
+      purpose: 'delete',
+      error: fresh.passkeyRequired
+        ? t('account.deletion.confirmwithbothyouremailcodeand')
+        : t('account.deletion.confirmwithyouremailcodecontinue'),
+    }), { status: 400 });
+  }
+  return signedInHtml(renderDeletionReviewPage({ menu, schedule }));
 }
 
 export async function handleDeletionPasskeyStart(req, env) {
@@ -507,6 +596,7 @@ export async function handleDeletionStatus(req, env) {
         && nowMs < row.cancellation_deadline_at;
       return signedInHtml(renderDeletionStatus({
         state: t('account.deletion.yourservicesarestoppingandyoursigninclosesatun', { deadline: formatDeadline(row.cancellation_deadline_at) }),
+        schedule: await safeStoredSchedule(env, row),
         canCancel,
         // Display only: point a receipt-only viewer at sign-in, which during a
         // cancellable hold lands on /account/delete (index.js, passkey.js).
