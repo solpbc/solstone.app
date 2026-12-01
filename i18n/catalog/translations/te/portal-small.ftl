@@ -1968,3 +1968,357 @@ account.transparency.yoursupportpage = మీ సపోర్ట్ పేజీ
 account.transparency.yoursupportrequestsareheldbythesupportservicew = మీ సపోర్ట్ అభ్యర్థనలను { $slot-1 } విడిగా నడిపే సపోర్ట్ సేవలో ఉంచుతారు. మీ అభ్యర్థనలను ఇక్కడ చూడవచ్చు:
 
 account.withdrawal.back = వెనుకకు
+
+account.renewal.foundersolpbc = వ్యవస్థాపకుడు, { $slot-1 }
+
+account.renewal.jer = jer
+
+account.renewal.thankyouforyourservicesubscription = మీ { $slot-1 } సబ్‌స్క్రిప్షన్‌కు ధన్యవాదాలు!
+
+account.renewal.thankyoufromjer = jer నుండి ధన్యవాదాలు
+
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = ప్రతి ఒక్కరి డిజిటల్ జ్ఞాపకాలకు సురక్షితమైన చోటు కల్పించే మా లక్ష్యంలో మీరు భాగమైనందుకు కృతజ్ఞతలు.
+
+account.renewal.yourjournalisalwaysprivateonlyyours = మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
+
+account.transparency.renewalconfirmation = రెన్యూవల్ నిర్ధారణ
+
+account.transparency.thankyounote = ధన్యవాదాల నోట్
+
+account.backuperase.acksolecopy = ఎంచుకున్న బ్యాకప్‌లో మాత్రమే ఉన్న పాత అసలు ప్రతులు శాశ్వతంగా తొలగించబడతాయని నాకు అర్థమైంది.
+
+account.backuperase.backtobackupcta = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌కు తిరిగి వెళ్ళండి
+
+account.backuperase.beaterasedbody = ఎంచుకున్న బ్యాకప్‌లోని ప్రతి రీస్టోర్ పాయింట్, అందులో మాత్రమే ఉన్న పాత అసలు ప్రతులు శాశ్వతంగా తొలగించబడతాయి. మరో కాపీ ఉందో లేదో చూడటానికి { $slot-1 } మీ కంప్యూటర్‌ను సరిచూడలేదు.
+
+account.backuperase.beaterasedtitle = శాశ్వతంగా తొలగించబడతాయి
+
+account.backuperase.beatsafelapsedmany = మీ ఇతర ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు, మీ పరికరాల్లోని జర్నళ్లు, మీ సైన్-ఇన్ అలాగే ఉంటాయి.
+
+account.backuperase.beatsafelapsedone = మీ పరికరాల్లోని జర్నల్, మీ సైన్-ఇన్ అలాగే ఉంటాయి.
+
+account.backuperase.beatsafepaidmany = మీ ఇతర ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు, మీ పరికరాల్లోని జర్నళ్లు, మీ సబ్‌స్క్రిప్షన్, మీ సైన్-ఇన్ అలాగే ఉంటాయి.
+
+account.backuperase.beatsafepaidone = మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటుంది. బ్యాకప్‌ను తొలగిస్తే మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ రద్దు కాదు. మీ సైన్-ఇన్ మూసివేయబడదు.
+
+account.backuperase.beatsafescoutmany = మీ ఇతర ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు, మీ పరికరాల్లోని జర్నళ్లు, మీ scout యాక్సెస్, మీ సైన్-ఇన్ అలాగే ఉంటాయి.
+
+account.backuperase.beatsafescoutone = మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటుంది. బ్యాకప్‌ను తొలగించినా మీ scout యాక్సెస్, మీ సైన్-ఇన్ అలాగే ఉంటాయి.
+
+account.backuperase.beatsafetitle = ఏవి అలాగే ఉంటాయి
+
+account.backuperase.beattimingbody = ఆ జర్నల్‌కు కొత్త బ్యాకప్‌లు, రీస్టోర్‌లు వెంటనే ఆగుతాయి. తర్వాత నిల్వను ఖాళీ చేస్తుంది. ఆ బ్యాకప్ నిల్వ ఖాళీ అయ్యాక దాన్ని ధృవీకరిస్తుంది.
+
+account.backuperase.beattimingtitle = తొలగింపు ఎలా పూర్తవుతుంది
+
+account.backuperase.billingstillonpaidnoneleft = మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ ఇంకా యాక్టివ్‌గా ఉంది. జర్నల్‌ను బ్యాకప్ చేయాలనుకోకపోతే, ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ పేజీలో "ఒప్పందాలను ఇక్కడ రద్దు చేయండి" ద్వారా మీ సబ్‌స్క్రిప్షన్ రద్దు చేయవచ్చు.
+
+account.backuperase.billingstillonpaidothersleft = మీ ఇతర ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు, ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ యాక్టివ్‌గా ఉంటాయి.
+
+account.backuperase.billingstillonscout = మీ scout యాక్సెస్, మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటాయి.
+
+account.backuperase.checkstatuscta = స్థితిని సరిచూడండి
+
+account.backuperase.confirmheading = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగించండి
+
+account.backuperase.emptystate = ప్రస్తుతం { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను ఉంచలేదు.
+
+account.backuperase.erasingbody = ఆ జర్నల్‌కు కొత్త బ్యాకప్‌లు, రీస్టోర్‌లు ఆగాయి. { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను తీసివేస్తోంది. నిల్వ ఖాళీ అయిందని ధృవీకరించాక బ్యాకప్ తొలగించబడినట్లు గుర్తు పెడుతుంది.
+
+account.backuperase.erasingdetailsbody = ఆ జర్నల్ ఇటీవల ఆన్‌లైన్‌లో ఉంటే, దానికి ఇప్పటికే ఇచ్చిన నిల్వ యాక్సెస్ గరిష్ఠంగా 72 గంటలు చెల్లవచ్చు. { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను, పూర్తి కాని అప్‌లోడ్‌లను తీసివేస్తుంది. యాక్సెస్ ఇంకా చెల్లితే దాని గడువు ముగిసే వరకు వేచి ఉంటుంది. క్లీనప్ ధృవీకరించినట్లు గుర్తు పెట్టే ముందు నిల్వ ఖాళీగా ఉందని చివరిసారి సరిచూస్తుంది.
+
+account.backuperase.erasingdetailssummary = ధృవీకరణకు 72 గంటల వరకు ఎందుకు పట్టవచ్చు
+
+account.backuperase.erasingheading = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగిస్తోంది
+
+account.backuperase.erasingheadline = జర్నల్ { $instanceId } కోసం ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగింపు మొదలైంది
+
+account.backuperase.erraccountdeletionactive = మీ సైన్-ఇన్ మూసివేత ఇప్పటికే షెడ్యూల్ అయింది. అది మీ సైన్-ఇన్ కింద ఉంచిన ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లను తొలగిస్తుంది. బదులుగా మీ సైన్-ఇన్ మూసివేత స్థితిని సరిచూడండి.
+
+account.backuperase.errackrequired = కొనసాగించే ముందు, ఎంచుకున్న బ్యాకప్‌లో మాత్రమే ఉన్న పాత అసలు ప్రతులు శాశ్వతంగా తొలగించబడతాయని మీకు అర్థమైందని నిర్ధారించండి.
+
+account.backuperase.errerasureunavailable = బ్యాకప్ తొలగింపు ప్రస్తుతం అందుబాటులో లేదు. ఏదీ తొలగించబడలేదు. తర్వాత మళ్ళీ ప్రయత్నించండి.
+
+account.backuperase.errpasskeycancelled = పాస్‌కీ సరిచూపు రద్దయింది. ఏదీ తొలగించబడలేదు. మీరు సిద్ధంగా ఉన్నప్పుడు మళ్ళీ ప్రయత్నించండి.
+
+account.backuperase.errpasskeytoonewboth = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో ఇక లేదు. ఏదీ తొలగించబడలేదు. బదులుగా ఆ బ్యాకప్ రికవరీ కీని వాడండి.
+
+account.backuperase.errpasskeytoonewonly = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో ఇక లేదు. ఏదీ తొలగించబడలేదు. ఇతర ఆప్షన్‌లు చూడటానికి పేజీని మళ్ళీ లోడ్ చేయండి.
+
+account.backuperase.errpasskeyunavailableboth = మీ బ్రౌజర్ పాస్‌కీ సరిచూపును పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి లేదా రికవరీ కీని వాడండి.
+
+account.backuperase.errpasskeyunavailableonly = మీ బ్రౌజర్ పాస్‌కీ సరిచూపును పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి.
+
+account.backuperase.errratelimited = కొద్ది సమయంలో చాలా ప్రయత్నాలు జరిగాయి. ఏదీ తొలగించబడలేదు. కొంతసేపు వేచి ఉండి మళ్ళీ ప్రయత్నించండి.
+
+account.backuperase.errrecoverykeymalformed = అది 64 అక్షరాల రికవరీ కీలా లేదు. కీని సరిచూసి మళ్ళీ ప్రయత్నించండి. ఏదీ పంపబడలేదు.
+
+account.backuperase.errrecoverykeymismatch = ఆ రికవరీ కీ జర్నల్ { $instanceId }తో సరిపోలలేదు. ఏదీ తొలగించబడలేదు. సరైన జర్నల్ ఎంచుకున్నారో, దాని ప్రస్తుత రికవరీ కీ ఇచ్చారో సరిచూసి మళ్ళీ ప్రయత్నించండి.
+
+account.backuperase.errstateconflict = మీరు నిర్ధారిస్తుండగా ఆ బ్యాకప్ స్థితి మారింది. ప్రస్తుత స్థితిని చూడటానికి పేజీని మళ్ళీ లోడ్ చేయండి.
+
+account.backuperase.errstorageunavailable = ప్రస్తుతం నిల్వలో ఆ బ్యాకప్‌ను { $slot-1 } ధృవీకరించలేకపోయింది. ఏదీ తొలగించబడలేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
+
+account.backuperase.ineligibleclosedistinction = మీ సైన్-ఇన్, సేవలు అన్నీ మూసివేయడానికి వేరే షెడ్యూల్ ఉంది. అది ప్రతి సేవను ముగిస్తుంది, మీ సైన్-ఇన్ కింద { $slot-1 } ఉంచిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగిస్తుంది. దీంతో ఒక్క జర్నల్ బ్యాకప్‌ను మాత్రమే తీసివేయలేరు.
+
+account.backuperase.ineligiblecomputerbody = సేవ వర్తిస్తుండగా, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి ఆ జర్నల్ బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు బ్యాకప్‌లో మాత్రమే ఉన్న పాత అసలు ప్రతుల కోసం అది సరిచూస్తుంది.
+
+account.backuperase.ineligiblecomputertitle = ఆ జర్నల్ నడుస్తున్న కంప్యూటర్ ఇంకా మీ దగ్గర ఉంటే
+
+account.backuperase.ineligibleheading = ఆ బ్యాకప్‌ను వెంటనే తొలగించడం ఇక్కడ అందుబాటులో లేదు
+
+account.backuperase.ineligiblelapsealreadylapsed = మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సేవ { $lapsedDate }న ముగిసింది. మీరు మళ్ళీ సబ్‌స్క్రిప్షన్ తీసుకోకపోతే, మీ సైన్-ఇన్ కింద { $slot-1 } ఉంచిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ { $erasesOn } తర్వాత ఆటోమేటిక్‌గా తొలగించబడేలా షెడ్యూల్ అయింది.
+
+account.backuperase.ineligiblelapsepaidmany = మీరు సబ్‌స్క్రిప్షన్ రద్దు చేస్తే, సేవ ముగిసిన 30 రోజుల తర్వాత మీ సైన్-ఇన్ కింద { $slot-1 } ఉంచిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగించబడుతుంది. ఇతర బ్యాకప్‌లు యాక్టివ్‌గా ఉంచి ఒక్క బ్యాకప్‌ను మాత్రమే తీసివేయడం దీనితో సాధ్యం కాదు.
+
+account.backuperase.ineligiblelapsepaidone = మీరు సబ్‌స్క్రిప్షన్ రద్దు చేస్తే, సేవ ముగిసిన తర్వాత { $slot-1 } బ్యాకప్‌ను 30 రోజులు ఉంచుతుంది. ఆపై ఆటోమేటిక్‌గా తొలగిస్తుంది.
+
+account.backuperase.ineligiblelapsesecondaryscout = మీకు scout ఆమోదం ఉన్నంత వరకు ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ యాక్టివ్‌గా ఉంటుంది. scout యాక్సెస్ ముగిసే వరకు తొలగింపుకు 30 రోజుల గడువు మొదలవదు. చెల్లించే సబ్‌స్క్రిప్షన్ రద్దు చేసినా అది మొదలవదు.
+
+account.backuperase.ineligiblelapsetitle = సేవ ముగిసిన 30 రోజుల తర్వాత ఆటోమేటిక్ తొలగింపు
+
+account.backuperase.ineligibleoptionsheading = మీరు చేయగల ఇతర పనులు
+
+account.backuperase.ineligiblereason = ఒక్క బ్యాకప్‌ను వెంటనే తొలగించడానికి, బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ కావాలి లేదా ఆ బ్యాకప్‌లో రికవరీ కీతో తొలగించే సెటప్ అయి ఉండాలి. జర్నల్ { $instanceId } కోసం { $slot-1 } రెండింటిలో దేన్నీ నిర్ధారించలేకపోయింది.
+
+account.backuperase.ineligiblereasonunknownstart = జర్నల్ { $instanceId } కోసం బ్యాకప్‌లు ఎప్పుడు మొదలయ్యాయో { $slot-1 } నిర్ధారించలేకపోయింది. ఆ బ్యాకప్‌లో రికవరీ కీతో తొలగించే సెటప్ కాలేదు. అందువల్ల వెంటనే తొలగించడం ఇక్కడ అందుబాటులో లేదు.
+
+account.backuperase.ineligiblerestorebody = సేవ వర్తిస్తుండగా, బదులుగా వాడే కంప్యూటర్‌లో { $slot-1 } ఇన్‌స్టాల్ చేసి, మీ రికవరీ కీతో మీ జర్నల్‌ను రీస్టోర్ చేయవచ్చు. మీ జర్నల్‌ను రీస్టోర్ చేస్తే { $slot-2 } ఉంచిన బ్యాకప్ తొలగించబడదు.
+
+account.backuperase.ineligiblerestoretitle = మీ దగ్గర రికవరీ కీ ఉంటే
+
+account.backuperase.ineligiblewhybody = ఈమెయిల్ మాత్రమే ఉన్న సైన్-ఇన్ లేదా బ్యాకప్‌లు మొదలైన తర్వాత చేర్చిన పాస్‌కీ, మీ మెయిల్‌బాక్స్‌కు అతీతంగా మీకు నియంత్రణ ఉందని నిరూపించదు. వెంటనే బ్యాకప్ తొలగించడానికి ముందు { $slot-1 } మరింత బలమైన ఆధారం కోరుతుంది.
+
+account.backuperase.ineligiblewhysummary = ఈమెయిల్ నిర్ధారణ ఒక్కటే ఎందుకు సరిపోదు
+
+account.backuperase.keepbackupcta = బ్యాకప్‌ను ఉంచండి
+
+account.backuperase.keycta = రికవరీ కీతో బ్యాకప్‌ను తొలగించండి
+
+account.backuperase.keyfieldhint = 4 అక్షరాల చొప్పున అక్షరాలు, అంకెలు ఉంటాయి. ఖాళీలు, పెద్ద లేదా చిన్న అక్షరాలు తేడా చేయవు.
+
+account.backuperase.keyfieldlabel = 64 అక్షరాల రికవరీ కీ
+
+account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
+
+account.backuperase.keyintrobrowser = ఆ బ్యాకప్‌కు ప్రస్తుత 64 అక్షరాల రికవరీ కీని ఇవ్వండి. మీ బ్రౌజర్ మీ పరికరంలో ఒక్కసారి చేసే సరిచూపుపై సంతకం చేస్తుంది. కీని { $slot-1 }కు ఎప్పుడూ పంపదు.
+
+account.backuperase.keyonlyemailonly = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో లేదు. అందువల్ల వెంటనే తొలగించాలంటే రికవరీ కీ కావాలి.
+
+account.backuperase.keyonlynewerpasskey = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు మీ పాస్‌కీల్లో ఏదీ రిజిస్టర్ కాలేదు. వెంటనే తొలగించాలంటే రికవరీ కీ కావాలి.
+
+account.backuperase.keyonlyunknownstart = ఆ జర్నల్‌కు బ్యాకప్‌లు మొదట ఎప్పుడు మొదలయ్యాయో { $slot-1 } నిర్ధారించలేకపోయింది. అందువల్ల పాస్‌కీతో తొలగించడం అందుబాటులో లేదు. బదులుగా రికవరీ కీని వాడండి.
+
+account.backuperase.keyprogresscount = 64 అక్షరాల్లో { $count }
+
+account.backuperase.keyprogressready = 64 అక్షరాల్లో 64 · మీ పరికరంలో సంతకం చేయడానికి సిద్ధంగా ఉంది
+
+account.backuperase.keytitle = రికవరీ కీ
+
+account.backuperase.keytrustbody = మీ బ్రౌజర్ ఒక్కసారి చేసే అభ్యర్థనపై సంతకం చేయడానికి మాత్రమే రికవరీ కీని వాడుతుంది. తర్వాత ఫీల్డ్‌ను ఖాళీ చేస్తుంది. కీ నెట్‌వర్క్ ద్వారా ఎప్పుడూ పంపబడదు. { $slot-2 } నుండి { $slot-1 } అందించే కోడ్‌ను వెబ్ పేజీలు నడుపుతాయి. మీ పరికరంలో సంతకం చేయడానికి ఆ కోడ్‌ను నమ్మితేనే రికవరీ కీని ఇవ్వండి.
+
+account.backuperase.keytrustsummary = మీ రికవరీ కీ మీ పరికరంలోనే ఎలా ఉంటుంది
+
+account.backuperase.lapsedrowmeta = { $erasesOn } తర్వాత ఆటోమేటిక్‌గా తొలగించడానికి షెడ్యూల్ అయింది
+
+account.backuperase.legacynokeybody = ఆ బ్యాకప్‌కు రికవరీ కీతో తొలగించే సెటప్ ఇంకా కాలేదు. ఆ జర్నల్ { $slot-1 } వద్ద రికవరీ కీ సరిచూపును రిజిస్టర్ చేయలేదు.
+
+account.backuperase.legacynokeysummary = రికవరీ కీ ఆప్షన్ ఇక్కడ ఎందుకు కనిపించదు
+
+account.backuperase.listheading = { $slot-1 } ఉంచిన బ్యాకప్‌లు
+
+account.backuperase.listleadmany = దాని ఎన్‌క్రిప్ట్ చేసిన కాపీని మాత్రమే తొలగించడానికి కింద ఒక జర్నల్‌ను ఎంచుకోండి. ఒక్క బ్యాకప్ తొలగించినా మీ ఇతర బ్యాకప్‌లు, ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ ఏదైనా, మీ పరికరాల్లోని జర్నళ్లు అలాగే ఉంటాయి.
+
+account.backuperase.listleadone = బ్యాకప్‌ను తొలగిస్తే ఆ ఎన్‌క్రిప్ట్ చేసిన కాపీ మాత్రమే తీసివేయబడుతుంది. అది ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ ఏదీ రద్దు చేయదు. మీ పరికరాల్లోని జర్నల్‌ను మార్చదు.
+
+account.backuperase.listunavailable = ప్రస్తుతం { $slot-1 } మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లను లోడ్ చేయలేకపోయింది. కాసేపట్లో మళ్ళీ లోడ్ చేసి ప్రయత్నించండి.
+
+account.backuperase.metaaccepted = స్టార్ట్ అయింది
+
+account.backuperase.metacleanup = నిల్వ క్లీనప్
+
+account.backuperase.metacleanupinprogress = జరుగుతోంది
+
+account.backuperase.metaconfirmedwith = పద్ధతి
+
+account.backuperase.metaprooflapse = సేవ ముగిసిన తర్వాత 30 రోజులు
+
+account.backuperase.metaproofpasskey = ముందే రిజిస్టర్ చేసిన పాస్‌కీ
+
+account.backuperase.metaproofrecoverykey = రికవరీ కీ
+
+account.backuperase.metaverifiedempty = ఖాళీగా ఉందని ధృవీకరించబడింది
+
+account.backuperase.newerpasskeybody = బ్యాకప్‌లు మొదలైనప్పుడు సైన్-ఇన్‌లో ఈమెయిల్ మాత్రమే ఉంటే, ఆ ఈమెయిల్‌ను చేరుకోగల ఎవరైనా తర్వాత పాస్‌కీ చేర్చవచ్చు. బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ లేదా బ్యాకప్ రికవరీ కీ కావాలన్న నియమం, మీ ఈమెయిల్ మాత్రమే ఉన్నవారు వెంటనే బ్యాకప్ తొలగించకుండా ఆపుతుంది.
+
+account.backuperase.newerpasskeysummary = తర్వాత చేర్చిన పాస్‌కీతో ఆ బ్యాకప్ ఎందుకు తొలగించలేరు
+
+account.backuperase.passkeycta = పాస్‌కీతో బ్యాకప్‌ను తొలగించండి
+
+account.backuperase.passkeydetailmany = { $startedTime }కు ముందు రిజిస్టర్ చేసిన { $count } పాస్‌కీలతో నిర్ధారించవచ్చు.
+
+account.backuperase.passkeydetailone = { $startedTime }కి బ్యాకప్‌లు మొదలవడానికి ముందు, { $passkeyTime }న రిజిస్టర్ అయింది.
+
+account.backuperase.passkeytitle = ముందే రిజిస్టర్ చేసిన పాస్‌కీ
+
+account.backuperase.pillerased = తొలగించబడింది
+
+account.backuperase.pillerasing = తొలగిస్తోంది
+
+account.backuperase.proofbothheading = ముందే రిజిస్టర్ చేసిన పాస్‌కీతో లేదా మీ రికవరీ కీతో నిర్ధారించండి
+
+account.backuperase.proofbothintro = బ్యాకప్‌ను వెంటనే తొలగించడానికి, మీ ఈమెయిల్ సైన్-ఇన్ నుండి మాత్రమే రాని ఆధారం కావాలి.
+
+account.backuperase.proofkeyonlyheading = ఆ బ్యాకప్ రికవరీ కీతో నిర్ధారించండి
+
+account.backuperase.proofpasskeyonlyheading = ముందే రిజిస్టర్ చేసిన పాస్‌కీతో నిర్ధారించండి
+
+account.backuperase.proofpasskeyonlyintro = ఎంచుకున్న బ్యాకప్‌ను వెంటనే తొలగించడానికి, { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీని వాడండి.
+
+account.backuperase.rowdetailnostart = ప్రారంభ తేదీ నమోదు కాలేదు
+
+account.backuperase.rowdetailnostartseen = ప్రారంభ తేదీ నమోదు కాలేదు · చివరిసారి కనిపించింది { $lastSeen }
+
+account.backuperase.rowdetailstarted = { $startedDate }న స్టార్ట్ అయింది
+
+account.backuperase.rowdetailstartedseen = { $startedDate }న స్టార్ట్ అయింది · చివరిసారి కనిపించింది { $lastSeen }
+
+account.backuperase.rowerasearia = జర్నల్ { $instanceId } కోసం ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగించండి
+
+account.backuperase.rowerasecta = తొలగించండి…
+
+account.backuperase.roweraseddetail = { $verifiedTime }కి ఖాళీగా ఉందని ధృవీకరించబడింది
+
+account.backuperase.rowerasingdetail = { $acceptedTime }కి స్టార్ట్ అయింది · నిల్వ క్లీనప్ జరుగుతోంది
+
+account.backuperase.rowviewreceiptcta = రసీదు
+
+account.backuperase.rowviewstatuscta = స్థితి
+
+account.backuperase.stillhavecomputer = సేవ వర్తిస్తుండగా, ఆ జర్నల్ నడుస్తున్న కంప్యూటర్ మీ దగ్గర ఇంకా ఉంటే, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి దాని బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు పాత అసలు ప్రతులు బ్యాకప్‌లో మాత్రమే ఉన్నాయేమో మీ జర్నల్ సరిచూడగలదు.
+
+account.backuperase.timingdisclosurebody = మీరు నిర్ధారించగానే కొత్త బ్యాకప్ యాక్సెస్ ఆగుతుంది. ఆ జర్నల్ ఇటీవల ఆన్‌లైన్‌లో ఉంటే దానికి ఇప్పటికే ఇచ్చిన నిల్వ యాక్సెస్ గరిష్ఠంగా 72 గంటలు చెల్లవచ్చు. అందువల్ల { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను, పూర్తి కాని అప్‌లోడ్‌లను తీసివేసి, ఆ గడువు ముగిసిన తర్వాత ఆ బ్యాకప్ నిల్వ ఖాళీగా ఉందని ధృవీకరిస్తుంది.
+
+account.backuperase.timingdisclosuresummary = నిల్వ ఎప్పుడు ఖాళీ అవుతుంది
+
+account.backuperase.transparencynote = తొలగింపు నమోదు డేటా పారదర్శకత కింద కనిపిస్తుంది.
+
+account.backuperase.verifiedbody = ఆ బ్యాకప్‌కు చెందిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్లాక్, పూర్తి కాని అప్‌లోడ్ తీసివేయబడ్డాయి. దాని నిల్వ ఖాళీగా ఉందని ధృవీకరించబడింది.
+
+account.backuperase.verifiedheading = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగించబడింది
+
+account.backuperase.verifiedheadline = జర్నల్ { $instanceId } ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ { $slot-1 } నిల్వ నుండి తొలగించబడింది
+
+account.backuperase.whathappensheading = మీరు కొనసాగిస్తే ఏమవుతుంది
+
+account.services.backupretentionlapsed = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సేవ { $date }న ముగిసింది. { $slot-1 } మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లను { $erasesOn } వరకు ఉంచుతుంది. ఆపై ఆటోమేటిక్‌గా తొలగిస్తుంది. వాటిని ఉంచుకోడానికి ఆ లోపు మళ్ళీ సబ్‌స్క్రిప్షన్ తీసుకోండి లేదా కింద తొలగింపు ఆప్షన్‌లు చూడండి.
+
+account.services.backupretentionpaid = మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ రద్దు చేస్తే బిల్లింగ్ ఆగుతుంది. సేవ ముగిసిన తర్వాత { $slot-1 } మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లను 30 రోజులు ఉంచుతుంది. వాటిని ఉంచుకోడానికి ఆ 30 రోజుల్లో మళ్ళీ సబ్‌స్క్రిప్షన్ తీసుకోండి. 30 రోజుల తర్వాత మీ సైన్-ఇన్ కింద { $slot-2 } ఉంచిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగించబడుతుంది. ఏదైనా, మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటుంది.
+
+account.services.backupretentionpaidscout = మీ చెల్లించే సబ్‌స్క్రిప్షన్ రద్దు చేస్తే బిల్లింగ్ ఆగుతుంది. ఉచిత scout యాక్సెస్ ఉన్నంత వరకు మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు యాక్టివ్‌గా ఉంటాయి. ఒక్క బ్యాకప్‌ను తొలగిస్తే బిల్లింగ్ రద్దు కాదు.
+
+account.services.backupretentionscout = మీకు scout ఆమోదం ఉన్నంత వరకు ఉచితం. ఒక్క ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగించినా మీ scout యాక్సెస్ ఆన్‌లోనే ఉంటుంది. మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటుంది.
+
+account.services.cancelencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ రద్దు చేయండి
+
+account.transparency.accepted = అంగీకరించబడింది
+
+account.transparency.method = పద్ధతి
+
+account.transparency.verifiedempty = ఖాళీగా ఉందని ధృవీకరించబడింది
+
+account.closurebackup.ruleline = బ్యాకప్ మొదలయ్యే ముందు మీరు చేర్చిన పాస్‌కీతో నిర్ధారిస్తేనే మీ సైన్-ఇన్ మూసివేత ఆ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగిస్తుంది. లేకపోతే మీరు నిర్ధారించిన తర్వాత { $slot-1 } దాన్ని 30 రోజులు ఉంచుతుంది. ఇంకెవరైనా మీ సైన్-ఇన్ మూసివేస్తే, మీ ఈమెయిల్‌తో దాన్ని తిరిగి పొందవచ్చు.
+
+account.closurebackup.medialine = మీరు మీడియాను బ్యాకప్‌కు బయటికి తరలించి ఉంటే, ఆ మీడియా కాపీ ఆ బ్యాకప్‌లో మాత్రమే ఉంటుంది. అందువల్ల నిర్ధారించే ముందు దాన్ని మీ పరికరాలకు రీస్టోర్ చేయండి.
+
+account.closurebackup.reviewheading = ఏవి ఎప్పుడు మూసివేయబడతాయి
+
+account.closurebackup.reviewlead = మీరు నిర్ధారించగానే మీ సేవలు ఆగుతాయి. 72 గంటల తర్వాత మీ సైన్-ఇన్ మూసివేయబడుతుంది, ఏ సబ్‌స్క్రిప్షన్ ఉన్నా ముగుస్తుంది. అప్పటివరకు మీ సైన్-ఇన్‌ను ఉంచుకోవచ్చు.
+
+account.closurebackup.listheading = మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు
+
+account.closurebackup.rowclosesreview = మీ సైన్-ఇన్ మూసివేయగానే తొలగించబడుతుంది
+
+account.closurebackup.rowkeptreview = మీరు నిర్ధారించిన తర్వాత 30 రోజులు ఉంచి, ఆపై తొలగించబడుతుంది
+
+account.closurebackup.rowclosesat = మీ సైన్-ఇన్ మూసివేసే సమయం { $deadline }కి తొలగించబడుతుంది
+
+account.closurebackup.rowkeptuntil = { $until } వరకు ఉంచి, ఆపై తొలగించబడుతుంది
+
+account.closurebackup.keptwhy = మీరు ఈమెయిల్‌తో మాత్రమే లేదా ఆ బ్యాకప్ మొదలైన తర్వాత చేర్చిన పాస్‌కీతో నిర్ధారిస్తే బ్యాకప్ ఉంచబడుతుంది. మీ ఈమెయిల్‌లోకి ప్రవేశించగల ఎవరైనా మీ సైన్-ఇన్ మూసివేయవచ్చు. అందుకే { $slot-1 } ఆ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను 30 రోజులు ఉంచుతుంది.
+
+account.closurebackup.keptreclaim = మీ సైన్-ఇన్ మూసివేసిన తర్వాత, ఆ సైన్-ఇన్‌లోని ఈమెయిల్‌ను నిర్ధారించి దాన్ని తిరిగి పొందవచ్చు. దీంతో మీ సైన్-ఇన్ లేదా ఏ సబ్‌స్క్రిప్షన్ తిరిగి తెరుచుకోదు.
+
+account.closurebackup.keptsooner = ఉంచిన బ్యాకప్‌ను ఇంకా ముందే తొలగించడానికి, ఆ బ్యాకప్‌లో సెటప్ అయి ఉంటే, మీ సైన్-ఇన్ మూసివేసే ముందు దాని రికవరీ కీ వాడవచ్చు:
+
+account.closurebackup.keptsoonerlink = ఒక్క ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగించండి
+
+account.closurebackup.keptafterclose = మీ సైన్-ఇన్ మూసివేసిన తర్వాత, ఆ సైన్-ఇన్‌లోని ఈమెయిల్‌ను నిర్ధారించి ఉంచిన బ్యాకప్‌ను తిరిగి పొందవచ్చు.
+
+account.closurebackup.reclaimlink = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తిరిగి పొందండి
+
+account.reclaim.landinglink = మూసివేసిన సైన్-ఇన్ నుండి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తిరిగి పొందండి
+
+account.reclaim.title = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తిరిగి పొందండి
+
+account.reclaim.lead = సైన్-ఇన్‌ను ఈమెయిల్‌తో మాత్రమే లేదా బ్యాకప్ మొదలైన తర్వాత చేర్చిన పాస్‌కీతో మూసివేస్తే, { $slot-1 } ఆ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను 30 రోజులు ఉంచుతుంది. దాన్ని తిరిగి పొందడానికి ఆ సైన్-ఇన్‌లో ఉన్న ఒక ఈమెయిల్‌ను నిర్ధారించండి.
+
+account.reclaim.costs = బ్యాకప్‌ను తిరిగి పొందడం ఉచితం. దాంతో పాత సైన్-ఇన్ లేదా ఏ సబ్‌స్క్రిప్షన్ తిరిగి తెరుచుకోదు.
+
+account.reclaim.listlead = మీరు నిర్ధారించిన ఈమెయిల్ కోసం ఈ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌లు ఉంచబడ్డాయి. ఒకదాన్ని సేవ్ చేయడానికి టర్మినల్ తెరవగల కంప్యూటర్ కావాలి.
+
+account.reclaim.rowkept = { $until } వరకు ఉంచబడుతుంది
+
+account.reclaim.getaccess = యాక్సెస్ ఫైల్‌ను డౌన్‌లోడ్ చేయండి
+
+account.reclaim.getaccessaria = జర్నల్ { $instanceId } ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌కు యాక్సెస్ ఫైల్‌ను డౌన్‌లోడ్ చేయండి
+
+account.reclaim.empty = మీరు నిర్ధారించిన ఈమెయిల్ కోసం ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఏదీ ఉంచబడలేదు. సైన్-ఇన్‌ను ఈమెయిల్‌తో మాత్రమే లేదా బ్యాకప్ మొదలైన తర్వాత చేర్చిన పాస్‌కీతో మూసివేసినప్పుడే బ్యాకప్ ఉంచబడుతుంది. అదీ 30 రోజులు మాత్రమే.
+
+account.reclaim.listunavailable = ఉంచిన బ్యాకప్‌లను ప్రస్తుతం లోడ్ చేయలేకపోయింది. కాసేపట్లో మళ్ళీ లోడ్ చేసి ప్రయత్నించండి.
+
+account.reclaim.stepsheading = కంప్యూటర్‌లో సేవ్ చేయండి
+
+account.reclaim.filedownloaded = మీ యాక్సెస్ ఫైల్ { $file } పేరుతో డౌన్‌లోడ్ అయింది. అది ఈ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మాత్రమే చదవగలదు. { $expires } వరకు పనిచేస్తుంది. { $until } వరకు ఇక్కడ కొత్త ఫైల్‌ను డౌన్‌లోడ్ చేయవచ్చు.
+
+account.reclaim.downloadagain = మళ్ళీ డౌన్‌లోడ్ చేయండి
+
+account.reclaim.step1 = కంప్యూటర్‌లో rclone, restic ఇన్‌స్టాల్ చేయండి:
+
+account.reclaim.step2 = టర్మినల్‌లో యాక్సెస్ ఫైల్ ఉన్న ఫోల్డర్‌కు వెళ్ళి, పూర్తి ఎన్‌క్రిప్ట్ చేసిన కాపీని సేవ్ చేయండి:
+
+account.reclaim.step3 = ఆ కాపీ నుండి మీ జర్నల్ ఫోల్డర్‌ను రీస్టోర్ చేయండి. restic పాస్‌వర్డ్ అడిగినప్పుడు బ్యాకప్ రికవరీ కీని పెద్ద అక్షరాల్లో, ఖాళీలు లేకుండా ఇవ్వండి.
+
+account.reclaim.keystays = కాపీ ఎన్‌క్రిప్ట్ అయి ఉంటుంది. దాని రికవరీ కీతోనే తెరవగలరు. మీరు కీని మీ కంప్యూటర్‌లో టైప్ చేస్తారు. అందువల్ల అది { $slot-1 }కు ఎప్పుడూ చేరదు.
+
+account.reclaim.copy = కాపీ చేయండి
+
+account.reclaim.copied = కాపీ అయింది
+
+account.reclaim.errexpired = మీ ఈమెయిల్ నిర్ధారణ గడువు అయింది. కొనసాగించడానికి ఈమెయిల్‌ను మళ్ళీ నిర్ధారించండి.
+
+account.reclaim.errgone = ఆ బ్యాకప్ ఇక ఉంచబడలేదు. దాని 30 రోజులు ముగిసి ఉండవచ్చు.
+
+account.reclaim.errunavailable = ప్రస్తుతం యాక్సెస్ ఫైల్‌ను తయారు చేయలేకపోయింది. కొద్ది నిమిషాల్లో మళ్ళీ ప్రయత్నించండి.
+
+account.reclaim.confirmagain = మీ ఈమెయిల్‌ను మళ్ళీ నిర్ధారించండి
+
+account.closurebackup.rowerasing = { $date } నుండి ఇప్పటికే తొలగిస్తోంది
+
+account.reclaim.filedownloadedlast = మీ యాక్సెస్ ఫైల్ { $file } పేరుతో డౌన్‌లోడ్ అయింది. అది ఈ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మాత్రమే చదవగలదు. బ్యాకప్ 30 రోజులు ముగిసే { $expires } వరకు పనిచేస్తుంది.
+
+account.enable.restoreupdateheading = రీస్టోర్ చేయడానికి మీ జర్నల్‌కు అప్‌డేట్ కావాలి
+
+account.enable.restoreupdatebody = { $slot-1 } నడిపే ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ నుండి ఈ జర్నల్ వెర్షన్ రీస్టోర్ చేయలేదు. మీరు రీస్టోర్ చేస్తున్న కంప్యూటర్‌లో జర్నల్‌ను అప్‌డేట్ చేసి, ఆపై మీ జర్నల్ నుండే రీస్టోర్ మళ్ళీ ప్రారంభించండి.
+
+account.enable.restoreupdatelink = తాజా solstone పొందండి
+
+account.reclaim.emptyclosing = ఆ సైన్-ఇన్ మూసివేత 72 గంటల లోపు మొదలై ఉంటే అది ఇంకా మూసివేయబడలేదు. మూసివేసే వరకు దాని బ్యాకప్‌లు ఇక్కడ కనిపించవు. మూసివేసిన తర్వాత తిరిగి రండి లేదా సైన్-ఇన్ ఉంచుకోవడానికి సైన్ ఇన్ చేయండి:
+
+account.reclaim.signinlink = సైన్ ఇన్ చేయండి
+
+account.reclaim.keepsummary = ఈ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను వాడుతూ ఉండండి (ఐచ్ఛికం)
+
+account.reclaim.keepbody = మీరు రీస్టోర్ చేసిన కంప్యూటర్‌లోని బ్రౌజర్‌లో ఇక్కడ అదే ఈమెయిల్‌తో సైన్ ఇన్ చేసి, ఆ సైన్-ఇన్‌లో ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ సబ్‌స్క్రిప్షన్ సెటప్ చేయండి. ఆపై ఈ పేజీలో మీ ఈమెయిల్‌ను మళ్ళీ నిర్ధారించి 10 నిమిషాల లోపు రీస్టోర్ చేసిన జర్నల్‌లో ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్ చేయండి. అప్పుడు ఉంచిన బ్యాకప్, చరిత్రతో సహా, రీస్టోర్ చేసిన జర్నల్ నుండి కొనసాగుతుంది. పాత సైన్-ఇన్, దాని బిల్లింగ్ మూసివేసే ఉంటాయి.
+
+account.reclaim.step4 = తర్వాత జర్నల్ ఇన్‌స్టాల్ చేసి ఉంటే దాన్ని మీ జర్నల్‌గా చేసుకోండి. ఆ ఫోల్డర్ లోపల మీ జర్నల్ పాత కంప్యూటర్‌లో ఉన్న పాత్‌లోనే ఉంటుంది. దీన్ని నడిపే ముందు చివరి / తర్వాత ఆ పాత్‌లో మిగతా భాగాన్ని చేర్చండి. macలో journal యాప్ journal మెనూలో "అడ్మిన్ టర్మినల్ తెరవండి" నుండి దీన్ని నడపండి. నడిపే ముందు యాక్సెస్ ఫైల్ ఉన్న ఫోల్డర్‌కు వెళ్ళండి.
