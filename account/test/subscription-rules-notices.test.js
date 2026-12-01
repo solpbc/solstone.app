@@ -40,13 +40,13 @@ describe('subscription rules: reminders, notices and key information', () => {
     // render that differs by one byte fails here.
     const BEFORE = {
       'spl:false': '01affc7e05fa04edb6e614c84ef610de8819bae066000b5cdd1d1c576023554f',
-      'spb:false': 'cd756918414b53a969535b99cc20e87dd03379001a328aa3334e1f8558d571e1',
-      'spb-restore:false': '67aef5a21292c7a4d374c45dd8bf98775ad5bf2c284ea51759f89cf734c8e390',
+      'spb:false': '5e392f313f9ca755921bc06ad5895029e79ddd99004669addfb4a0e7b7d244e6',
+      'spb-restore:false': '59308d822d198dd978215bdc65100357d13a61a74f5da885df81b633565589e0',
       'sme:false': '7a51e916ec8b91ef99a1e59a8254c4397db460d2b32c83d94712cbf6fba162a6',
       'spp:false': 'dc83b93101ed4fe9fdab84400859362f804211704cf32447b954c60e23a0acdd',
       'spl:true': '0bfb5972cb9bf3dd35069d5bf39938f0b58f3b97cc9785d6a7ac835f09fb390b',
-      'spb:true': 'e0ea68823cff80f8b4ba139a23bfb8cf551471ff371ddea7df3f4b6d675fce19',
-      'spb-restore:true': '2a4e2377d590ab044d194ff87496d4d4c54dd5200447cf1bed76cd4391e5c9eb',
+      'spb:true': '4376ef70caef7bf7168b8dda758123f3e4a3ad938a29c005a8c855eae4601c69',
+      'spb-restore:true': '1b50c5323db2b1be6c590874ae773d56a4e0b26c7acbf5fc36162b55ae12f107',
       'sme:true': '9772c7a671f6f6d66ffa93145c1552ad7e4ff53958ff1fe09763e81de170bc2c',
       'spp:true': 'aa546b4bafcc80302c6b4d78e4bb9235e580bf7d155c8f783aecdc56671895ad',
       notice0: '9bc36dca0bb32eadaa19eee5023dee97b9a6dc01df3c5e25c5d661ed2da968d9',
