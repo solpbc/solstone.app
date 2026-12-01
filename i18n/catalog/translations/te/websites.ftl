@@ -924,7 +924,7 @@ site.brandsystem.whatanobjectorapageis = ఒక వస్తువు లేద�
 
 site.brandsystem.whatgoesintoyourjournal = మీ జర్నల్‌లోకి వెళ్లేవి
 
-site.brandsystem.yourjournalisalwaysprivateonlyyours = మీ జర్నల్ ఎప్పుడూ ప్రైవేట్‌గా ఉంటుంది. అది మీకు మాత్రమే చెందుతుంది.
+site.brandsystem.yourjournalisalwaysprivateonlyyours = మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే.
 
 site.chrome.download = డౌన్‌లోడ్
 
@@ -962,7 +962,7 @@ site.chrome.setupsteps = సెటప్ దశలు
 
 site.chrome.signedbysolpbcnotarizedbyapple = { $slot-1 } సంతకం చేసింది, Apple నోటరైజ్ చేసింది.
 
-site.chrome.skiptocontent = నేరుగా కంటెంట్‌కు వెళ్లండి
+site.chrome.skiptocontent = కంటెంట్‌కు నేరుగా వెళ్లండి
 
 site.chrome.solstonehome = { $slot-1 } హోమ్
 
@@ -3516,7 +3516,7 @@ site.pageintegrate.tokens = టోకెన్‌లు
 
 site.pageintegrate.tool = టూల్
 
-site.pageintegrate.tools = టూల్‌లు
+site.pageintegrate.tools = టూల్స్
 
 site.pageintegrate.transcripttimesusetherecordingdevices = ట్రాన్స్క్రిప్ట్‌లోని సమయాలు రికార్డింగ్ చేసిన పరికరం గడియారం ప్రకారం ఉంటాయి. ఆ పరికరం తెలిపిన UTC ఆఫ్‌సెట్ మీ జర్నల్ ఆఫ్‌సెట్‌తో సరిపోలకపోతే, { $slot-1 } ఆ ఆఫ్‌సెట్‌ను చూపిస్తుంది. అందుబాటులో ఉంటే టైమ్ జోన్ పేరును కూడా చూపిస్తుంది. ఫీల్డ్ లేకపోతే ఆఫ్‌సెట్‌లు సరిపోలాయని లేదా రికార్డింగ్‌లో వాడదగిన టైమ్ జోన్ సమాచారం లేదని అర్థం. మూలానికి లింక్‌లలోనూ అదే సమాచారం ఉంటుంది.
 
@@ -3542,7 +3542,7 @@ site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = మీ ఏజె
 
 site.pageintegrate.yourchoices = మీ ఎంపికలు
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = మీ జర్నల్ ఒక MCP సర్వర్‌ను నడుపుతుంది. దానికి ఏజెంట్‌ను కనెక్ట్ చేయాలన్నా, దాన్ని ఉపయోగించి ఏదైనా తయారు చేయాలన్నా ఈ పేజీ మీకు వర్తిస్తుంది. సర్వర్ ఏమి అందిస్తుంది, మీరు ఏది నియంత్రించగలరు, కోడ్ ఎక్కడ ఉంది అనేవి ఇక్కడ చూడండి.
+site.pageintegrate.yourjournalrunsanmcpserverthis = మీ జర్నల్ ఒక MCP సర్వర్‌ను నడుపుతుంది. దానికి ఏజెంట్‌ను ఎలా కనెక్ట్ చేయాలో, దాని ఆధారంగా ఏదైనా ఎలా తయారు చేయాలో ఈ పేజీ వివరిస్తుంది. సర్వర్ ఏమి అందిస్తుంది, మీరు ఏది నియంత్రించగలరు, కోడ్ ఎక్కడ ఉంది అనేవి ఇక్కడ చూడండి.
 
 site.pageintegrate.yourwholejournalwithtranscriptsandfacets = మీ జర్నల్ మొత్తం, ట్రాన్స్క్రిప్ట్‌లు మరియు ఫాసెట్‌లతో
 
@@ -3718,7 +3718,7 @@ site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } ఒక పబ్ల�
 
 site.skill.solstoneinstallation = { $slot-1 } ఇన్‌స్టాలేషన్
 
-site.skill.theguidecoversplatformsprerequisitesinstallationse = ఈ గైడ్ ప్లాట్‌ఫాంలు, ముందస్తు అవసరాలు, ఇన్‌స్టాలేషన్, సెటప్, సేవ ధృవీకరణ, ఇతర పరికరాల్లో { $slot-1 } యాప్ ఇన్‌స్టాలేషన్, మానవ హ్యాండాఫ్ వంటి అంశాలకు వర్తిస్తుంది.
+site.skill.theguidecoversplatformsprerequisitesinstallationse = ఈ గైడ్ ప్లాట్‌ఫాంలు, ముందస్తు అవసరాలు, ఇన్‌స్టాలేషన్, సెటప్, సేవ ధృవీకరణ, ఇతర పరికరాల్లో { $slot-1 } యాప్ ఇన్‌స్టాలేషన్, మానవ హ్యాండాఫ్ గురించి వివరిస్తుంది.
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **coding-agent skill:** { $slot-1 } సెటప్ దాన్ని { $slot-2 }, { $slot-3 } లేదా { $slot-4 } ఇప్పటికే సెటప్ అయి ఉన్న చోటే చేరుస్తుంది. మరో ఏజెంట్‌ను సెటప్ చేసిన తర్వాత { $slot-5 } నడపండి.
 
