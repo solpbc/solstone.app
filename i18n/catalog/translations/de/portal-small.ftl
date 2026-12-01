@@ -1,3 +1,229 @@
+account.backuperase.acksolecopy = ich verstehe, dass ältere Originale, die nur in der gewählten Sicherung liegen, endgültig gelöscht werden.
+
+account.backuperase.backtobackupcta = zurück zur verschlüsselten Sicherung
+
+account.backuperase.beaterasedbody = jeder Wiederherstellungspunkt und alle älteren Originale, die nur in der gewählten Sicherung liegen, werden endgültig gelöscht. { $slot-1 } kann auf deinem Computer nicht prüfen, ob es noch eine andere Kopie gibt.
+
+account.backuperase.beaterasedtitle = wird endgültig gelöscht
+
+account.backuperase.beatsafelapsedmany = deine anderen verschlüsselten Sicherungen, deine Journale auf deinen Geräten und deine Anmeldung bleiben unverändert.
+
+account.backuperase.beatsafelapsedone = dein Journal auf deinen Geräten und deine Anmeldung bleiben unverändert.
+
+account.backuperase.beatsafepaidmany = deine anderen verschlüsselten Sicherungen, deine Journale auf deinen Geräten, dein Abo und deine Anmeldung bleiben unverändert.
+
+account.backuperase.beatsafepaidone = dein Journal auf deinen Geräten bleibt unverändert. Die Löschung der Sicherung kündigt weder dein Abo für verschlüsselte Sicherungen noch schließt sie deine Anmeldung.
+
+account.backuperase.beatsafescoutmany = deine anderen verschlüsselten Sicherungen, deine Journale auf deinen Geräten, dein scout-Zugang und deine Anmeldung bleiben unverändert.
+
+account.backuperase.beatsafescoutone = dein Journal auf deinen Geräten bleibt unverändert. Die Löschung der Sicherung ändert weder deinen scout-Zugang noch deine Anmeldung.
+
+account.backuperase.beatsafetitle = was unverändert bleibt
+
+account.backuperase.beattimingbody = neue Sicherungen und Wiederherstellungen für dieses Journal werden sofort gestoppt. Danach wird der Speicher bereinigt. Die Bereinigung ist überprüft, sobald der Speicher dieser Sicherung leer ist.
+
+account.backuperase.beattimingtitle = wie die Löschung abgeschlossen wird
+
+account.backuperase.billingstillonpaidnoneleft = dein Abo für verschlüsselte Sicherungen ist noch aktiv. Wenn du kein Journal sichern möchtest, kannst du dein Abo auf der Seite für verschlüsselte Sicherungen über "hier Verträge kündigen" kündigen.
+
+account.backuperase.billingstillonpaidothersleft = deine anderen verschlüsselten Sicherungen und dein Abo für verschlüsselte Sicherungen bleiben aktiv.
+
+account.backuperase.billingstillonscout = dein scout-Zugang und dein Journal auf deinen Geräten bleiben unverändert.
+
+account.backuperase.checkstatuscta = Status prüfen
+
+account.backuperase.confirmheading = verschlüsselte Sicherung löschen
+
+account.backuperase.emptystate = { $slot-1 } hält derzeit keine verschlüsselte Sicherung.
+
+account.backuperase.erasingbody = neue Sicherungen und Wiederherstellungen für dieses Journal wurden gestoppt. { $slot-1 } löscht die verschlüsselten Blöcke und markiert die Sicherung als gelöscht, sobald überprüft wurde, dass ihr Speicher leer ist.
+
+account.backuperase.erasingdetailsbody = wenn dieses Journal vor Kurzem online war, kann ein bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht die verschlüsselten Blöcke und unvollständigen Uploads und wartet, bis ein noch gültiger Zugriff abgelaufen ist. Vor der Bestätigung der Bereinigung wird ein letztes Mal geprüft, ob der Speicher leer ist.
+
+account.backuperase.erasingdetailssummary = warum die Überprüfung bis zu 72 Stunden dauern kann
+
+account.backuperase.erasingheading = verschlüsselte Sicherung wird gelöscht
+
+account.backuperase.erasingheadline = Löschung der verschlüsselten Sicherung für Journal { $instanceId } gestartet
+
+account.backuperase.erraccountdeletionactive = die Schließung deiner Anmeldung ist bereits eingeplant. Damit werden auch die verschlüsselten Sicherungen unter dieser Anmeldung gelöscht. Prüfe stattdessen den Status der Schließung.
+
+account.backuperase.errackrequired = bestätige vor dem Fortfahren, dass du verstehst, dass ältere Originale, die nur in der gewählten Sicherung liegen, endgültig gelöscht werden.
+
+account.backuperase.errerasureunavailable = die Löschung der Sicherung ist gerade nicht verfügbar. Es wurde nichts gelöscht. Versuchs später erneut.
+
+account.backuperase.errpasskeycancelled = die Prüfung des Passkeys wurde abgebrochen. Es wurde nichts gelöscht. Versuch es erneut, wenn du bereit bist.
+
+account.backuperase.errpasskeytoonewboth = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. Es wurde nichts gelöscht. Verwende stattdessen den Wiederherstellungsschlüssel dieser Sicherung.
+
+account.backuperase.errpasskeytoonewonly = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. Es wurde nichts gelöscht. Lade die Seite neu, um deine anderen Möglichkeiten zu sehen.
+
+account.backuperase.errpasskeyunavailableboth = dein Browser konnte die Prüfung des Passkeys nicht abschließen. Es wurde nichts gelöscht. Versuche es auf einem anderen Gerät mit einem früheren Passkey oder verwende den Wiederherstellungsschlüssel.
+
+account.backuperase.errpasskeyunavailableonly = dein Browser konnte die Prüfung des Passkeys nicht abschließen. Es wurde nichts gelöscht. Versuch es auf einem anderen Gerät mit einem früheren Passkey.
+
+account.backuperase.errratelimited = zu viele Versuche in kurzer Zeit. Es wurde nichts gelöscht. Warte eine Weile und versuch es erneut.
+
+account.backuperase.errrecoverykeymalformed = das sieht nicht nach einem Wiederherstellungsschlüssel mit 64 Zeichen aus. Prüfe den Schlüssel und versuch es erneut. Es wurde nichts gesendet.
+
+account.backuperase.errrecoverykeymismatch = dieser Wiederherstellungsschlüssel passt nicht zu Journal { $instanceId }. Es wurde nichts gelöscht. Prüfe, ob du das richtige Journal gewählt und seinen aktuellen Wiederherstellungsschlüssel eingegeben hast. Versuchs dann erneut.
+
+account.backuperase.errstateconflict = der Status dieser Sicherung hat sich während deiner Bestätigung geändert. Lade die Seite neu, um den aktuellen Status zu sehen.
+
+account.backuperase.errstorageunavailable = { $slot-1 } konnte diese Sicherung im Speicher gerade nicht überprüfen. Es wurde nichts gelöscht. Versuch es gleich noch einmal.
+
+account.backuperase.ineligibleclosedistinction = wenn du deine ganze Anmeldung mit allen Diensten schließt, gilt dafür ein eigener Zeitplan. Dabei enden alle Dienste, und alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, werden gelöscht. Auf diesem Weg kannst du nicht nur die Sicherung eines einzelnen Journals entfernen.
+
+account.backuperase.ineligiblecomputerbody = solange der Sicherungsdienst aktiv ist, öffne die Sicherungsseite dieses Journals, um die Sicherung auszuschalten und zu löschen. Bevor etwas gelöscht wird, prüft diese Seite, ob ältere Originale nur in der Sicherung liegen.
+
+account.backuperase.ineligiblecomputertitle = wenn du den Computer mit diesem Journal noch hast
+
+account.backuperase.ineligibleheading = diese Sicherung kann hier nicht sofort gelöscht werden
+
+account.backuperase.ineligiblelapsealreadylapsed = dein Dienst für verschlüsselte Sicherungen endete am { $lapsedDate }. Wenn du kein neues Abo abschließt, werden alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, nach dem { $erasesOn } automatisch gelöscht.
+
+account.backuperase.ineligiblelapsepaidmany = wenn du dein Abo kündigst, werden 30 Tage nach Ende der Leistung alle verschlüsselten Sicherungen gelöscht, die { $slot-1 } unter deiner Anmeldung hält. Auf diesem Weg kannst du keine einzelne Sicherung entfernen und die anderen aktiv lassen.
+
+account.backuperase.ineligiblelapsepaidone = wenn du dein Abo kündigst, behält { $slot-1 } die Sicherung noch 30 Tage nach Ende der Leistung und löscht sie dann automatisch.
+
+account.backuperase.ineligiblelapsesecondaryscout = die verschlüsselte Sicherung bleibt aktiv, solange du als scout zugelassen bist. Die 30 Tage bis zur Löschung beginnen erst, wenn der scout-Zugang endet. Auch die Kündigung eines bezahlten Abos setzt sie nicht in Gang.
+
+account.backuperase.ineligiblelapsetitle = automatische Löschung 30 Tage nach Ende der Leistung
+
+account.backuperase.ineligibleoptionsheading = was du stattdessen tun kannst
+
+account.backuperase.ineligiblereason = um eine Sicherung sofort zu löschen, brauchst du entweder einen Passkey, der vor Beginn der Sicherungen registriert wurde, oder die Löschung per Wiederherstellungsschlüssel muss für diese Sicherung eingerichtet sein. Für Journal { $instanceId } kann { $slot-1 } beides nicht bestätigen.
+
+account.backuperase.ineligiblereasonunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für Journal { $instanceId } begonnen haben. Für diese Sicherung ist auch keine Löschung per Wiederherstellungsschlüssel eingerichtet. Deshalb ist die sofortige Löschung hier nicht verfügbar.
+
+account.backuperase.ineligiblerestorebody = solange der Sicherungsdienst aktiv ist, kannst du { $slot-1 } auf einem Ersatzcomputer installieren und dein Journal mit deinem Wiederherstellungsschlüssel wiederherstellen. Die Wiederherstellung deines Journals löscht die Sicherung bei { $slot-2 } nicht.
+
+account.backuperase.ineligiblerestoretitle = wenn du den Wiederherstellungsschlüssel hast
+
+account.backuperase.ineligiblewhybody = eine Anmeldung nur per E-Mail oder ein Passkey, der erst nach Beginn der Sicherungen hinzugefügt wurde, belegt keinen Zugriff unabhängig von deinem Postfach. { $slot-1 } verlangt einen stärkeren Nachweis, bevor eine Sicherung sofort gelöscht wird.
+
+account.backuperase.ineligiblewhysummary = warum die Bestätigung per E-Mail allein nicht ausreicht
+
+account.backuperase.keepbackupcta = Sicherung behalten
+
+account.backuperase.keycta = Sicherung mit Wiederherstellungsschlüssel löschen
+
+account.backuperase.keyfieldhint = Buchstaben und Ziffern in Vierergruppen. Leerzeichen und Groß- oder Kleinschreibung spielen keine Rolle.
+
+account.backuperase.keyfieldlabel = Wiederherstellungsschlüssel mit 64 Zeichen
+
+account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
+
+account.backuperase.keyintrobrowser = gib den aktuellen Wiederherstellungsschlüssel mit 64 Zeichen für diese Sicherung ein. Dein Browser signiert auf deinem Gerät eine einmalige Prüfanfrage und sendet den Schlüssel nie an { $slot-1 }.
+
+account.backuperase.keyonlyemailonly = für deine Anmeldung ist kein Passkey registriert, der vor dem Beginn der Sicherungen am { $startedTime } eingerichtet wurde. Für die sofortige Löschung brauchst du deshalb den Wiederherstellungsschlüssel.
+
+account.backuperase.keyonlynewerpasskey = keiner deiner Passkeys wurde vor dem Beginn der Sicherungen am { $startedTime } registriert. Für die sofortige Löschung brauchst du den Wiederherstellungsschlüssel.
+
+account.backuperase.keyonlyunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für dieses Journal begonnen haben. Deshalb ist die Löschung per Passkey nicht verfügbar. Verwende stattdessen den Wiederherstellungsschlüssel.
+
+account.backuperase.keyprogresscount = { $count } von 64 Zeichen
+
+account.backuperase.keyprogressready = 64 von 64 Zeichen · bereit zum Signieren auf deinem Gerät
+
+account.backuperase.keytitle = Wiederherstellungsschlüssel
+
+account.backuperase.keytrustbody = dein Browser verwendet den Wiederherstellungsschlüssel nur, um eine einmalige Anfrage zu signieren. Danach leert er das Feld. Der Schlüssel selbst wird nie über das Netzwerk gesendet. Webseiten führen Code aus, den { $slot-1 } über { $slot-2 } bereitstellt. Gib einen Wiederherstellungsschlüssel nur ein, wenn du diesem Code beim Signieren auf deinem Gerät vertraust.
+
+account.backuperase.keytrustsummary = wie dein Wiederherstellungsschlüssel auf deinem Gerät bleibt
+
+account.backuperase.lapsedrowmeta = zur automatischen Löschung nach dem { $erasesOn } eingeplant
+
+account.backuperase.legacynokeybody = für diese Sicherung ist die Löschung mit dem Wiederherstellungsschlüssel noch nicht eingerichtet. Das Journal hat bei { $slot-1 } keine Prüfung per Wiederherstellungsschlüssel registriert.
+
+account.backuperase.legacynokeysummary = warum die Option mit Wiederherstellungsschlüssel hier fehlt
+
+account.backuperase.listheading = Sicherungen, die { $slot-1 } hält
+
+account.backuperase.listleadmany = wähle unten ein Journal, um nur seine verschlüsselte Kopie zu löschen. Deine anderen Sicherungen, ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und deine Journale auf deinen Geräten bleiben unverändert.
+
+account.backuperase.listleadone = beim Löschen einer Sicherung wird nur diese verschlüsselte Kopie entfernt. Ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und dein Journal auf deinen Geräten bleiben unverändert.
+
+account.backuperase.listunavailable = { $slot-1 } konnte deine verschlüsselten Sicherungen gerade nicht laden. Lade die Seite in einem Moment neu, um es erneut zu versuchen.
+
+account.backuperase.metaaccepted = gestartet
+
+account.backuperase.metacleanup = Speicherbereinigung
+
+account.backuperase.metacleanupinprogress = läuft
+
+account.backuperase.metaconfirmedwith = Methode
+
+account.backuperase.metaprooflapse = 30 Tage nach Ablauf
+
+account.backuperase.metaproofpasskey = früherer Passkey
+
+account.backuperase.metaproofrecoverykey = Wiederherstellungsschlüssel
+
+account.backuperase.metaverifiedempty = geprüft und leer
+
+account.backuperase.newerpasskeybody = wenn die Anmeldung bei Beginn der Sicherungen nur per E-Mail möglich war, könnte jede Person mit Zugriff auf dieses Postfach nachträglich einen Passkey hinzufügen. Für die sofortige Löschung brauchst du entweder einen vor Beginn der Sicherungen registrierten Passkey oder den Wiederherstellungsschlüssel der Sicherung. So genügt der Zugriff auf dein Postfach allein nicht.
+
+account.backuperase.newerpasskeysummary = warum ein neuerer Passkey diese Sicherung nicht löschen kann
+
+account.backuperase.passkeycta = Sicherung mit Passkey löschen
+
+account.backuperase.passkeydetailmany = { $count } vor dem { $startedTime } registrierte Passkeys können die Löschung bestätigen.
+
+account.backuperase.passkeydetailone = registriert am { $passkeyTime }, vor dem Beginn der Sicherungen am { $startedTime }.
+
+account.backuperase.passkeytitle = früherer Passkey
+
+account.backuperase.pillerased = gelöscht
+
+account.backuperase.pillerasing = wird gelöscht
+
+account.backuperase.proofbothheading = mit einem früheren Passkey oder deinem Wiederherstellungsschlüssel bestätigen
+
+account.backuperase.proofbothintro = um eine Sicherung sofort zu löschen, brauchst du einen Nachweis, der nicht allein aus deiner E-Mail-Anmeldung stammt.
+
+account.backuperase.proofkeyonlyheading = mit dem Wiederherstellungsschlüssel dieser Sicherung bestätigen
+
+account.backuperase.proofpasskeyonlyheading = mit einem früheren Passkey bestätigen
+
+account.backuperase.proofpasskeyonlyintro = verwende einen Passkey, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde, um die gewählte Sicherung sofort zu löschen.
+
+account.backuperase.rowdetailnostart = Startdatum nicht hinterlegt
+
+account.backuperase.rowdetailnostartseen = Startdatum nicht hinterlegt · zuletzt gesehen: { $lastSeen }
+
+account.backuperase.rowdetailstarted = gestartet am { $startedDate }
+
+account.backuperase.rowdetailstartedseen = gestartet am { $startedDate } · zuletzt gesehen: { $lastSeen }
+
+account.backuperase.rowerasearia = verschlüsselte Sicherung für Journal { $instanceId } löschen
+
+account.backuperase.rowerasecta = löschen…
+
+account.backuperase.roweraseddetail = als leer bestätigt am { $verifiedTime }
+
+account.backuperase.rowerasingdetail = gestartet am { $acceptedTime } · Speicherbereinigung läuft
+
+account.backuperase.rowviewreceiptcta = Beleg
+
+account.backuperase.rowviewstatuscta = Status
+
+account.backuperase.stillhavecomputer = wenn der Sicherungsdienst aktiv ist und du den Computer mit diesem Journal noch hast, öffne dort die Sicherungsseite, um die Sicherung auszuschalten und zu löschen. Dein Journal kann vor dem Löschen prüfen, ob ältere Originale nur in der Sicherung liegen.
+
+account.backuperase.timingdisclosurebody = sobald du bestätigst, wird kein neuer Zugriff auf die Sicherung mehr gewährt. War dieses Journal vor Kurzem online, kann bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht daher die verschlüsselten Blöcke und unvollständigen Uploads und prüft nach Ablauf dieser Frist, ob der Speicher der Sicherung leer ist.
+
+account.backuperase.timingdisclosuresummary = wann der Speicher leer ist
+
+account.backuperase.transparencynote = ein Nachweis der Löschung steht unter Datentransparenz.
+
+account.backuperase.verifiedbody = alle verschlüsselten Blöcke und unvollständigen Uploads dieser Sicherung wurden entfernt. Es wurde geprüft, dass ihr Speicher leer ist.
+
+account.backuperase.verifiedheading = verschlüsselte Sicherung gelöscht
+
+account.backuperase.verifiedheadline = die verschlüsselte Sicherung für Journal { $instanceId } wurde aus dem Speicher von { $slot-1 } gelöscht
+
+account.backuperase.whathappensheading = was passiert, wenn du fortfährst
+
 account.billing.backyourprivatenetwork = zurück zu deinem privaten Netzwerk
 
 account.billing.billing = Abrechnung
@@ -93,6 +319,38 @@ account.cancel.continue = fortfahren
 account.cancel.email = E-Mail
 
 account.cancel.name = Name
+
+account.closurebackup.keptafterclose = nachdem deine Anmeldung geschlossen wurde, kannst du eine aufbewahrte Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst.
+
+account.closurebackup.keptreclaim = nachdem deine Anmeldung geschlossen wurde, kannst du die Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst. Dadurch werden weder deine Anmeldung noch ein Abo wieder geöffnet.
+
+account.closurebackup.keptsooner = wenn du eine aufbewahrte Sicherung früher löschen willst, kannst du vor dem Schließen ihren Wiederherstellungsschlüssel verwenden, sofern das für diese Sicherung eingerichtet ist:
+
+account.closurebackup.keptsoonerlink = eine verschlüsselte Sicherung löschen
+
+account.closurebackup.keptwhy = eine Sicherung wird aufbewahrt, wenn du nur per E-Mail bestätigst oder mit einem Passkey, den du nach Beginn dieser Sicherung hinzugefügt hast. Jede Person mit Zugriff auf dein Postfach könnte deine Anmeldung schließen. Deshalb behält { $slot-1 } diese verschlüsselte Sicherung 30 Tage lang.
+
+account.closurebackup.listheading = deine verschlüsselten Sicherungen
+
+account.closurebackup.medialine = wenn du Medien in eine Sicherung ausgelagert hast, ist diese Sicherung die einzige Kopie dieser Medien. Stelle sie vor der Bestätigung auf deinen Geräten wieder her.
+
+account.closurebackup.reclaimlink = verschlüsselte Sicherung zurückholen
+
+account.closurebackup.reviewheading = was geschlossen wird und wann
+
+account.closurebackup.reviewlead = deine Dienste enden, wenn du bestätigst. Deine Anmeldung wird 72 Stunden später geschlossen, und vorhandene Abos enden dann. Bis dahin kannst du deine Anmeldung behalten.
+
+account.closurebackup.rowclosesat = wird beim Schließen deiner Anmeldung gelöscht, am { $deadline }
+
+account.closurebackup.rowclosesreview = wird gelöscht, wenn deine Anmeldung geschlossen wird
+
+account.closurebackup.rowerasing = wird bereits gelöscht, seit { $date }
+
+account.closurebackup.rowkeptreview = wird nach deiner Bestätigung noch 30 Tage aufbewahrt und dann gelöscht
+
+account.closurebackup.rowkeptuntil = wird bis { $until } aufbewahrt und dann gelöscht
+
+account.closurebackup.ruleline = beim Schließen deiner Anmeldung wird eine verschlüsselte Sicherung nur gelöscht, wenn du mit einem Passkey bestätigst, den du vor Beginn dieser Sicherung hinzugefügt hast. Andernfalls behält { $slot-1 } sie nach deiner Bestätigung noch 30 Tage. So kannst du sie über deine E-Mail zurückholen, falls jemand anderes deine Anmeldung geschlossen hat.
 
 account.credentialchange.emailverifiednowverifyyourpasskeytoo = E-Mail überprüft. überprüfe jetzt auch deinen Passkey.
 
@@ -333,6 +591,12 @@ account.enable.requestscoutaccess = scout-Zugang beantragen
 account.enable.requestscoutaccessorreviewyourscout = beantrage scout-Zugang oder prüfe deinen scout-Status in deinen Diensten.
 
 account.enable.restorefromencryptedbackup = aus verschlüsselter Sicherung wiederherstellen
+
+account.enable.restoreupdatebody = diese Version des Journals kann keine verschlüsselte Sicherung wiederherstellen, die { $slot-1 } betreibt. Aktualisiere das Journal auf dem Zielcomputer und starte die Wiederherstellung dann erneut aus deinem Journal.
+
+account.enable.restoreupdateheading = dein Journal braucht für die Wiederherstellung eine Aktualisierung
+
+account.enable.restoreupdatelink = aktuelle Version von solstone laden
 
 account.enable.scoutapprovalrequired = scout-Anerkennung erforderlich
 
@@ -865,9 +1129,79 @@ account.portal.yoursignin = deine Anmeldung
 
 account.push.youhavenewnotification = du hast eine neue Benachrichtigung.
 
+account.reclaim.confirmagain = E-Mail-Adresse erneut bestätigen
+
+account.reclaim.copied = kopiert
+
+account.reclaim.copy = kopieren
+
+account.reclaim.costs = eine Sicherung zurückzuholen ist kostenlos. Dadurch werden weder die alte Anmeldung noch ein Abo wieder geöffnet.
+
+account.reclaim.downloadagain = erneut herunterladen
+
+account.reclaim.empty = für die bestätigte E-Mail-Adresse wird keine verschlüsselte Sicherung aufbewahrt. Eine Sicherung wird nur aufbewahrt, wenn die Anmeldung allein per E-Mail oder mit einem nach Beginn dieser Sicherung hinzugefügten Passkey geschlossen wurde, und dann nur 30 Tage lang.
+
+account.reclaim.emptyclosing = wenn das Schließen dieser Anmeldung vor weniger als 72 Stunden begonnen hat, ist sie noch offen. Ihre Sicherungen erscheinen hier erst nach dem Schließen. Komm danach wieder oder melde dich an, um die Anmeldung zu behalten:
+
+account.reclaim.errexpired = deine E-Mail-Bestätigung ist abgelaufen. Bestätige deine E-Mail-Adresse erneut, um fortzufahren.
+
+account.reclaim.errgone = diese Sicherung wird nicht mehr aufbewahrt. Die 30 Tage sind möglicherweise abgelaufen.
+
+account.reclaim.errunavailable = die Zugriffsdatei konnte gerade nicht erstellt werden. Versuchs in ein paar Minuten erneut.
+
+account.reclaim.filedownloaded = deine Zugriffsdatei wurde als { $file } heruntergeladen. Mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. Sie gilt bis { $expires }. Bis { $until } kannst du hier eine neue herunterladen.
+
+account.reclaim.filedownloadedlast = deine Zugriffsdatei wurde als { $file } heruntergeladen. Mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. Sie gilt bis { $expires }, wenn die 30 Tage der Sicherung enden.
+
+account.reclaim.getaccess = Zugriffsdatei herunterladen
+
+account.reclaim.getaccessaria = Zugriffsdatei für die verschlüsselte Sicherung von Journal { $instanceId } herunterladen
+
+account.reclaim.keepbody = melde dich nach der Wiederherstellung hier im Browser auf dem Computer an, auf dem du dein Journal wiederhergestellt hast. Verwende dieselbe E-Mail-Adresse und richte für diese Anmeldung ein Abo für verschlüsselte Sicherungen ein. Bestätige deine E-Mail-Adresse dann auf dieser Seite erneut und schalte innerhalb von 10 Minuten die verschlüsselte Sicherung im wiederhergestellten Journal ein. Die aufbewahrte Sicherung wird dann vom wiederhergestellten Journal aus mitsamt ihrem Verlauf fortgeführt. Die alte Anmeldung und ihre Abrechnung bleiben geschlossen.
+
+account.reclaim.keepsummary = diese verschlüsselte Sicherung weiterverwenden (optional)
+
+account.reclaim.keystays = die Kopie bleibt verschlüsselt. Nur ihr Wiederherstellungsschlüssel kann sie öffnen. Du gibst den Schlüssel auf deinem Computer ein, sodass er nie bei { $slot-1 } ankommt.
+
+account.reclaim.landinglink = verschlüsselte Sicherung aus einer geschlossenen Anmeldung zurückholen
+
+account.reclaim.lead = wird eine Anmeldung nur per E-Mail oder mit einem nach Beginn einer Sicherung hinzugefügten Passkey geschlossen, behält { $slot-1 } diese verschlüsselte Sicherung 30 Tage lang. Um eine Sicherung zurückzuholen, bestätige eine E-Mail-Adresse, die zu dieser Anmeldung gehörte.
+
+account.reclaim.listlead = diese verschlüsselten Sicherungen werden für die E-Mail-Adresse aufbewahrt, die du bestätigt hast. Zum Speichern brauchst du einen Computer, auf dem du ein Terminal öffnen kannst.
+
+account.reclaim.listunavailable = die aufbewahrten Sicherungen konnten gerade nicht geladen werden. Lade die Seite in einem Moment neu, um es erneut zu versuchen.
+
+account.reclaim.rowkept = wird bis { $until } aufbewahrt
+
+account.reclaim.signinlink = anmelden
+
+account.reclaim.step1 = installiere rclone und restic auf dem Computer:
+
+account.reclaim.step2 = speichere im Terminal eine vollständige verschlüsselte Kopie. Führe den Befehl im Ordner mit der Zugriffsdatei aus:
+
+account.reclaim.step3 = stelle dann den Ordner deines Journals aus dieser Kopie wieder her. Wenn restic nach einem Passwort fragt, gib den Wiederherstellungsschlüssel der Sicherung in Großbuchstaben und ohne Leerzeichen ein.
+
+account.reclaim.step4 = sobald das Journal installiert ist, mache die Kopie zu deinem Journal. In diesem Ordner liegt dein Journal unter dem Pfad, den es auf dem alten Computer hatte. Ergänze deshalb den Rest dieses Pfads nach dem letzten /, bevor du den Befehl ausführst. Auf dem Mac wählst du im Menü journal der Journal-App "Admin-Terminal öffnen". Wechsle dann in den Ordner mit der Zugriffsdatei, bevor du den Befehl ausführst.
+
+account.reclaim.stepsheading = auf einem Computer speichern
+
+account.reclaim.title = verschlüsselte Sicherung zurückholen
+
+account.renewal.foundersolpbc = Gründer, { $slot-1 }
+
+account.renewal.jer = jer
+
 account.renewal.plusanysalestax = zuzüglich etwaiger Verkaufssteuern
 
 account.renewal.taxincluded = inklusive Steuern
+
+account.renewal.thankyouforyourservicesubscription = vielen Dank für dein Abo für { $slot-1 }!
+
+account.renewal.thankyoufromjer = danke, von jer
+
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = wir freuen uns, dass du zu unserem Ziel beiträgst, allen Menschen einen sicheren Ort für ihre digitalen Erinnerungen zu geben.
+
+account.renewal.yourjournalisalwaysprivateonlyyours = dein Journal ist immer privat, nur deins.
 
 account.scout.apply = beantragen
 
@@ -935,6 +1269,14 @@ account.services.availableenablefromyourjournal = im Journal einschaltbar
 
 account.services.availabletoapprovedscouts = verfügbar für anerkannte scouts
 
+account.services.backupretentionlapsed = dein Dienst für verschlüsselte Sicherungen endete am { $date }. { $slot-1 } behält deine verschlüsselten Sicherungen bis { $erasesOn } und löscht sie dann automatisch. Schließe vorher erneut ein Abo ab, um sie zu behalten, oder sieh dir unten die Möglichkeiten zum Löschen an.
+
+account.services.backupretentionpaid = wenn du dein Abo für verschlüsselte Sicherungen kündigst, endet die Abrechnung. { $slot-1 } behält deine verschlüsselten Sicherungen noch 30 Tage nach Ende der Leistung. Schließe innerhalb dieser 30 Tage ein neues Abo ab, um sie zu behalten. Nach 30 Tagen werden alle verschlüsselten Sicherungen gelöscht, die { $slot-2 } unter deiner Anmeldung hält. Dein Journal auf deinen Geräten bleibt in beiden Fällen unverändert.
+
+account.services.backupretentionpaidscout = wenn du dein bezahltes Abo kündigst, endet die Abrechnung. Mit kostenlosem scout-Zugang bleiben deine verschlüsselten Sicherungen aktiv, bis dein scout-Zugang endet. Die Löschung einer einzelnen Sicherung beendet die Abrechnung nicht.
+
+account.services.backupretentionscout = kostenlos, solange du als scout zugelassen bist. Wenn du eine verschlüsselte Sicherung löschst, bleibt dein scout-Zugang aktiv und dein Journal auf deinen Geräten unverändert.
+
 account.services.billing = Abrechnung
 
 account.services.blindbyconstruction = bauartbedingt blind
@@ -944,6 +1286,8 @@ account.services.builtin = eingebaut
 account.services.builtintosolstone = in solstone eingebaut
 
 account.services.cancel = abbrechen
+
+account.services.cancelencryptedbackup = Abo für verschlüsselte Sicherungen kündigen
 
 account.services.cannotseeyourtraffic = kann deinen Verkehr nicht sehen
 
@@ -1599,6 +1943,8 @@ account.supportforms.yourversionsaretoolongkeepthem = deine Versionen sind zu la
 
 account.supportforms.yourversionsaretoolongkeepthemunder8192bytes = deine Versionen sind zu lang. halte sie unter 8192 Bytes.
 
+account.transparency.accepted = angenommen
+
 account.transparency.active = aktiv
 
 account.transparency.added = · hinzugefügt
@@ -1745,6 +2091,8 @@ account.transparency.managesignin = Anmeldung verwalten
 
 account.transparency.managesignin2 = Anmeldung verwalten
 
+account.transparency.method = Methode
+
 account.transparency.millisecondsclaimnotanexpiry = Zeitstempel des Eintrags in Millisekunden, ohne Ablaufdatum
 
 account.transparency.millisecondssinceunixepoch = Millisekunden seit der Unix-Epoche
@@ -1800,6 +2148,8 @@ account.transparency.reference = Referenz
 account.transparency.refused = abgelehnt
 
 account.transparency.relaysrecordforyourjournalcouldn = der Datensatz des Relays für dein Journal konnte gerade nicht geladen werden. lade neu, um es erneut zu versuchen.
+
+account.transparency.renewalconfirmation = Verlängerungsbestätigung
 
 account.transparency.renewalnoticessentyou = Verlängerungshinweise, die dir gesendet wurden
 
@@ -1897,6 +2247,8 @@ account.transparency.supportrequests = Support-Anfragen
 
 account.transparency.terminalcompletionstate = terminaler Abschlusszustand
 
+account.transparency.thankyounote = Dankesnachricht
+
 account.transparency.timestamplastcapacityalertwithnoaccount = Zeitstempel des letzten Kapazitätshinweises ohne Anmeldungs-ID, Instanz-ID oder Bezeichnung
 
 account.transparency.to = nach
@@ -1938,6 +2290,8 @@ account.transparency.unverified = nicht überprüft
 account.transparency.updated = aktualisiert
 
 account.transparency.verified = überprüft
+
+account.transparency.verifiedempty = geprüft und leer
 
 account.transparency.wedonthaveanythingaboutyou = wir haben nichts über dich
 
