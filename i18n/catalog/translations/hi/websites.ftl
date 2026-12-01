@@ -938,7 +938,7 @@ site.chrome.integrate = इंटीग्रेशन
 
 site.chrome.main = मुख्य
 
-site.chrome.menu = मेनू
+site.chrome.menu = मेन्यू
 
 site.chrome.more = और
 
@@ -1000,7 +1000,7 @@ site.custodybrowser.keptgoesagainlater = रखा है, बाद में �
 
 site.custodybrowser.noanswerkept = जवाब नहीं मिला, रखा है
 
-site.custodybrowser.nothingyet = अभी तक कुछ नहीं
+site.custodybrowser.nothingyet = अभी कुछ नहीं
 
 site.custodybrowser.onitswaystillhere = रास्ते में है, अब भी यहाँ है
 
@@ -3068,7 +3068,7 @@ site.pagedownloadwindows.alreadyusingthesolstoneappupdatingkeeps = { $slot-1 } �
 
 site.pagedownloadwindows.chooseyoursources = अपने डेटा स्रोत चुनें
 
-site.pagedownloadwindows.connectyourjournal = अपना जर्नल कनेक्ट करें
+site.pagedownloadwindows.connectyourjournal = अपने जर्नल से कनेक्शन बनाएँ
 
 site.pagedownloadwindows.downloadthesolstoneappforwindows = { $slot-2 } के लिए { $slot-1 } ऐप डाउनलोड करें
 
@@ -3384,7 +3384,7 @@ site.pageinstall.yourbrowseropensyourjournalspage = ब्राउज़र आ
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = स्क्रीन को डेटा स्रोत के रूप में चालू करने पर डेस्कटॉप पूछता है कि कौन-सी स्क्रीन साझा करनी है।
 
-site.pageinstall.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने रास्ते या { $slot-1 } के साथ काम करता है। पता { $slot-2 } है, और कौन कनेक्ट है यह एजेंट ऐप में सँभालते हैं।
+site.pageinstall.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। { $slot-2 } पता है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = आपका जर्नल सिर्फ़ आपके कंप्यूटर से भी काम करता है, इसलिए यह चरण छोड़ सकते हैं। अपने { $slot-1 }, { $slot-2 } या { $slot-3 } फ़ोन को जोड़ने के लिए उसके स्टोर से { $slot-4 } ऐप लें, फिर अपने Mac, { $slot-5 } या { $slot-6 } कंप्यूटर के जर्नल से उसकी जोड़ी बनाएँ। जर्नल में { $slot-7 }नेटवर्क{ $slot-8 } खोलें और { $slot-9 }डिवाइस की जोड़ी बनाएँ{ $slot-10 } चुनें।
 
@@ -3410,7 +3410,7 @@ site.pageintegrate.anapporagentotherpeopleinstall = ऐप या एजें�
 
 site.pageintegrate.anyothermcpclient = कोई और MCP क्लाइंट
 
-site.pageintegrate.anywhereatyourowndomain = कहीं से भी, अपने डोमेन पर
+site.pageintegrate.anywhereatyourowndomain = कहीं से भी, आपके अपने डोमेन पर
 
 site.pageintegrate.anywherethroughsolstoneme = कहीं से भी, { $slot-1 } के ज़रिए
 

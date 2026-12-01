@@ -900,7 +900,7 @@ account.portal.ifyourjournalstillshows = अगर आपका जर्नल 
 
 account.portal.itsonefilewhatsheld = आपके साइन-इन रिकॉर्ड के साथ जो डेटा रखा है, वह एक फ़ाइल में है। आपकी पहचान की पुष्टि के लिए हम ईमेल से एक कोड भेजेंगे। अगर आपके पास पासकी है, तो उससे भी पुष्टि करनी होगी।
 
-account.portal.iunderstand = मुझे यह समझ में आया है
+account.portal.iunderstand = मुझे समझ आ गया है
 
 account.portal.journal = जर्नल
 
@@ -1237,7 +1237,7 @@ account.scout.testerprogram = · टेस्ट करने वालों �
 
 account.scout.yourjournaldoesthechecking = आपका जर्नल जाँच करता है
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो वह कुछ नहीं भेजता।
+account.scout.yourjournalmustverifytheservicebeforeanythingi = कुछ भी भेजने से पहले आपके जर्नल को सेवा का सत्यापन करना होगा। सत्यापन न हो तो वह कुछ नहीं भेजता।
 
 account.scout.yourservices = आपकी सेवाएँ
 
@@ -1357,7 +1357,7 @@ account.services.ifyourerestoringajournalreturntoitandstartther = अगर आ�
 
 account.services.ifyourjournalcantverifyservice = अगर आपका जर्नल सेवा सत्यापित नहीं कर पाता, तो बोली को टेक्स्ट में बदलने का काम आपके डिवाइस पर रुका रहता है। वह कभी कहीं और नहीं जाता और चुपचाप कोई दूसरा तरीका इस्तेमाल नहीं होता।
 
-account.services.iunderstand = मुझे यह समझ में आया है
+account.services.iunderstand = मुझे समझ आ गया है
 
 account.services.keepanencryptedcopyyourjournalsomewhere = अपने जर्नल की एक एन्क्रिप्टेड कॉपी किसी सुरक्षित जगह पर रखें। इसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
 
@@ -1629,11 +1629,11 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = आपके �
 
 account.services.yourjournalisencryptedonyourdevice = आपका जर्नल आपके डिवाइस पर उस कुंजी से एन्क्रिप्ट होता है जो सिर्फ़ आपके पास है। कॉपी रखने वाले को सिर्फ़ डेटा का ऐसा ब्लॉब दिखता है जिसे वह पढ़ नहीं सकता।
 
-account.services.yourjournalmustverifyservicebeforeanything = कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो वह कुछ नहीं भेजता।
+account.services.yourjournalmustverifyservicebeforeanything = कुछ भी भेजने से पहले आपके जर्नल को सेवा का सत्यापन करना होगा। सत्यापन न हो तो वह कुछ नहीं भेजता।
 
 account.services.yourjournalmustverifyservicebeforeanything3 = कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो वह कुछ नहीं भेजता।
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो वह कुछ नहीं भेजता।
+account.services.yourjournalmustverifytheservicebeforeanythingi = कुछ भी भेजने से पहले आपके जर्नल को सेवा का सत्यापन करना होगा। सत्यापन न हो तो वह कुछ नहीं भेजता।
 
 account.services.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। { $slot-2 } पता है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
 
@@ -1937,7 +1937,7 @@ account.supportdraft.reportfrom2 = इस ऐप से रिपोर्ट{ $
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = आपका ब्राउज़र इस रिपोर्ट को साइन इन करने तक सहेज नहीं सका। इसे नीचे से कॉपी करें और साइन इन करने के बाद सहायता में पेस्ट करें।
 
-account.supportforms.working = काम चल रहा है…
+account.supportforms.working = काम जारी है…
 
 account.supportforms.yourversionsaretoolongkeepthem = वर्शन की जानकारी बहुत लंबी है। इसे 8192 बाइट से कम रखें।
 
