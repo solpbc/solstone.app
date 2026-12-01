@@ -1716,7 +1716,7 @@ site.features.seeeachlayer = ver cada capa →
 
 site.features.seehoweachsolstoneappdoesthese = ver cómo cada app de { $slot-1 } hace esto, dispositivo por dispositivo →
 
-site.features.seeitinajournalacall = verlo en un diario: una llamada con cada línea atribuida
+site.features.seeitinajournalacall = verlo en un diario: una llamada con quién habló en cada línea
 
 site.features.seeitinajournaladay = verlo en un diario: los lugares de un día{ $slot-1 } en el mapa del diario{ $slot-2 }
 
@@ -1728,7 +1728,7 @@ site.features.seeitinajournalanagent = verlo en un diario: los recuerdos de un a
 
 site.features.seeitinajournalaperson = verlo en un diario: la página de una persona{ $slot-1 } en el diario, con la foto elegida para ella
 
-site.features.seeitinajournalapicture = verlo en un diario: una foto en el diario con su leyenda
+site.features.seeitinajournalapicture = verlo en un diario: una imagen en el diario con su pie de foto
 
 site.features.seeitinajournalatranscript = verlo en un diario: una línea de transcripción con un nombre posible junto a una palabra
 
@@ -1752,29 +1752,29 @@ site.features.seeitinajournalthejournalxcef07bc4 = verlo en un diario: la marca 
 
 site.features.seeitinajournalthejournalxd037b82f = verlo en un diario: la configuración de retención del diario{ $slot-1 }
 
-site.features.seeitinajournalthejournalxed61775e = verlo en un diario: la página de razonamiento del diario{ $slot-1 }, con local activo
+site.features.seeitinajournalthejournalxed61775e = verlo en un diario: la página de razonamiento del diario{ $slot-1 }, con la opción local activa
 
 site.features.seeitinajournaltheleave = verlo en un diario: la configuración de dejar fuera otras voces
 
-site.features.seeitinajournaltheways = verlo en un diario: las formas en que un agente llega al diario
+site.features.seeitinajournaltheways = verlo en un diario: las formas en que un agente se conecta al diario
 
 site.features.seeitinajournalyourjournal = verlo en un diario: el relato de tu diario{ $slot-1 } sobre las notas de una bóveda de { $slot-2 }
 
 site.features.show = mostrar
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } lo opera. tu diario verifica la compilación publicada antes de enviar, y si la revisión no puede terminar, no se envía nada. no se retiene ningún contenido, ningún humano lo revisa, y no se usa nada para entrenar.
+site.features.solpbcrunsityourjournalverifies = { $slot-1 } lo opera. tu diario verifica la compilación publicada antes de enviar. si no se puede completar la revisión, no se envía nada. no se retiene ningún contenido, nadie lo revisa y no se usa nada para entrenar.
 
-site.features.somanycapabilitiessearchorfilterby = tantas capacidades. busca, o filtra por dispositivo
+site.features.somanycapabilitiessearchorfilterby = tantas funciones. busca o filtra por dispositivo
 
 site.features.sourcesondevicesyoulivewith = fuentes en dispositivos con los que convives
 
 site.features.streamingvideostepsaside = el video en transmisión se aparta{ $slot-1 }#{ $slot-2 }
 
-site.features.switchingjournalsneverloseswhatson = cambiar de diario nunca pierde lo que hay en un dispositivo{ $slot-1 }#{ $slot-2 }
+site.features.switchingjournalsneverloseswhatson = al cambiar de diario, nunca pierdes lo que hay en un dispositivo{ $slot-1 }#{ $slot-2 }
 
-site.features.thatsnotrightchangesthejournal = "eso no está bien" cambia el diario
+site.features.thatsnotrightchangesthejournal = "eso no es correcto" cambia el diario
 
-site.features.thatsnotrightchangesthejournalx4afc1fa5 = "eso no está bien" cambia el diario{ $slot-1 }#{ $slot-2 }
+site.features.thatsnotrightchangesthejournalx4afc1fa5 = "eso no es correcto" cambia el diario{ $slot-1 }#{ $slot-2 }
 
 site.features.theaudiowhatyourjournalrecognizedin = el audio, lo que tu diario reconoció en él, el resumen del diario y tus correcciones se conservan como cosas distintas.
 
@@ -1804,11 +1804,11 @@ site.features.thejournalsnetworkpageyourown = la página de red del diario{ $slo
 
 site.features.thejournalsretentionsettings = la configuración de retención del diario{ $slot-1 }
 
-site.features.thejournalssummaryofwednesday22 = el resumen del diario{ $slot-1 } del miércoles 22 de octubre en el diario de demostración, con las actividades de la tarde{ $slot-2 } debajo de él
+site.features.thejournalssummaryofwednesday22 = el resumen del diario{ $slot-1 } del miércoles 22 de octubre en el diario de demostración, con las actividades de esa noche{ $slot-2 } debajo
 
-site.features.thejournalsthinkingpagelocalactive = la página de razonamiento del diario{ $slot-1 }: local, activo; procesamiento confidencial y tu propio modelo, desactivados
+site.features.thejournalsthinkingpagelocalactive = la página de razonamiento del diario{ $slot-1 }: opción local activa; procesamiento confidencial y tu propio modelo, desactivados
 
-site.features.thejournalsthinkingpagewithlocal = la página de razonamiento del diario{ $slot-1 }, con local activo
+site.features.thejournalsthinkingpagewithlocal = la página de razonamiento del diario{ $slot-1 }, con la opción local activa
 
 site.features.theleaveoutothervoicessetting = la configuración de dejar fuera otras voces
 
@@ -1818,11 +1818,11 @@ site.features.thelist = la lista
 
 site.features.themicrophoneneverturnsitselfbackon = el micrófono nunca se vuelve a activar solo{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = las que te mostraríamos primero, con pantallas
+site.features.theoneswedshowyoufirst = las que te mostraríamos primero, con imágenes de la interfaz
 
 site.features.thescreenshotsyoutake = las capturas de pantalla que tomas{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = las pantallas que vas a ver son capturas de pantalla reales de un diario de demostración que escribimos: un año en la vida de William Shakespeare, 1595, conservado con fechas de 2025. estilo docudrama, basado en cosas conocidas o inferidas de su vida, con mucho detalle rellenado. { $slot-1 }el diario completo es público{ $slot-2 }, para que puedas leer los días detrás de estas pantallas.
+site.features.thescreensyoullseearereal = verás capturas de pantalla reales de un diario de demostración que escribimos: un año en la vida de William Shakespeare, 1595, registrado con fechas de 2025. es un docudrama basado en lo que se sabe o se infiere sobre su vida, con muchos detalles recreados. { $slot-1 }el diario completo es público{ $slot-2 }, así que puedes leer los días que aparecen en estas capturas.
 
 site.features.thesolstoneappforlinuxtakesin = la app de { $slot-1 } para { $slot-2 } recibe tu propia sesión de escritorio, nunca la pantalla de inicio de sesión, ni otra cuenta, ni un inicio de sesión remoto, y todo va a tu diario.
 
@@ -1830,11 +1830,11 @@ site.features.thesolstoneextensiontakesintextnot = la extensión de { $slot-1 } 
 
 site.features.thesourcesyouaddtoyourjournal = las fuentes que añades a tu diario se conservan tal cual, y los resúmenes generados están siempre separados.
 
-site.features.thethatsnotrightmenuon = el menú { $slot-1 }eso no está bien{ $slot-2 }{ $slot-3 } en una reunión, con sus tres opciones
+site.features.thethatsnotrightmenuon = el menú { $slot-1 }eso no es correcto{ $slot-2 }{ $slot-3 } de una reunión, con sus tres opciones
 
-site.features.thethreeplacesthinkingcanrunwith = los tres lugares donde puede ejecutarse el razonamiento, con local activo. las solicitudes al modelo se quedan en la computadora de tu diario.
+site.features.thethreeplacesthinkingcanrunwith = los tres lugares donde puede ejecutarse el razonamiento, con la opción local activa. las solicitudes al modelo se quedan en la computadora de tu diario.
 
-site.features.thewaysanagentreachesthejournal = las formas en que un agente llega al diario
+site.features.thewaysanagentreachesthejournal = las formas en que un agente se conecta al diario
 
 site.features.thewaysin = las vías de entrada.
 
@@ -1842,13 +1842,13 @@ site.features.theweekof30novemberinthe = la semana del 30 de noviembre en el dia
 
 site.features.theweekof30novemberonememory = la semana del 30 de noviembre, un recuerdo de cada día.
 
-site.features.thewordsandthetimescomefrom = las palabras y los tiempos vienen del archivo. tu diario puede añadir temas y el contexto, y nada más.
+site.features.thewordsandthetimescomefrom = las palabras y las marcas de tiempo vienen del archivo. tu diario puede añadir temas y el contexto, y nada más.
 
 site.features.thewordsastranscribedwithapossible = las palabras tal como se transcribieron, con un nombre posible junto a ellas.
 
 site.features.thewordsofameetingastranscribed = las palabras de una reunión, tal como se transcribieron.
 
-site.features.thewordsofameetingeachline = las palabras de una reunión, cada línea con quién la dijo. el resumen del diario de esos mismos minutos se conserva en su propio lugar.
+site.features.thewordsofameetingeachline = las palabras de una reunión, con el nombre de quien habló en cada línea. el diario guarda por separado el resumen de ese mismo tramo.
 
 site.features.thinkinghappenswhereyouchoose = el razonamiento ocurre donde eliges
 
@@ -1860,9 +1860,9 @@ site.features.toyourownstorageorstoragesol = a tu propio almacenamiento o a un a
 
 site.features.tryvoicescalendarwindowsdelete = prueba voces, calendario, { $slot-1 }, eliminar
 
-site.features.turnitonandeachnewrecording = actívalo, y cada grabación nueva se compara con tu voz guardada. los tramos en los que solo hablan otras personas se dejan fuera antes de que cualquier otra cosa trabaje con ellos.
+site.features.turnitonandeachnewrecording = actívalo y cada grabación nueva se compara con tu voz guardada. los tramos en los que solo hablan otras personas se dejan fuera antes de cualquier otro procesamiento.
 
-site.features.turnitonandstretcheswhereonly = actívalo, y los tramos en los que solo hablan otras personas se dejan fuera antes de que cualquier otra cosa trabaje con ellos.
+site.features.turnitonandstretcheswhereonly = actívalo y los tramos en los que solo hablan otras personas se dejan fuera antes de cualquier otro procesamiento.
 
 site.features.turnonterminalandyourtmuxsessions = activa la terminal y tus sesiones de tmux entran en tu diario { $slot-1 }como texto{ $slot-2 }, no capturas de pantalla, mientras escribes en ellas.
 
@@ -1870,13 +1870,13 @@ site.features.twoiconstwocolorsandtwowords = dos iconos, dos colores y dos palab
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = dos iconos, dos colores y dos palabras, calculados en tu propio dispositivo. si alguien cambiara tu { $slot-1 }enlace de vinculación{ $slot-2 }, verías una marca que no es tuya.
 
-site.features.whatadevicetookinthathasn = lo que recibió un dispositivo y que todavía no ha entrado en un diario va al que vincules después, cuando { $slot-1 }confirmas que es tuyo{ $slot-2 }.
+site.features.whatadevicetookinthathasn = lo que recibió un dispositivo y todavía no pasó a un diario va al siguiente diario que vincules, una vez que { $slot-1 }confirmes que es tuyo{ $slot-2 }.
 
-site.features.whateachapptookinwaitson = lo que recibió cada app { $slot-1 }espera en el dispositivo{ $slot-2 } hasta que { $slot-3 }confirmas la marca{ $slot-4 }. si no coincide, nada va a ningún lado.
+site.features.whateachapptookinwaitson = lo que recibió cada app { $slot-1 }se queda en el dispositivo{ $slot-2 } hasta que { $slot-3 }confirmes la marca{ $slot-4 }. si no coincide, no se envía nada.
 
 site.features.whatmakessolstonedifferent = qué hace diferente a { $slot-1 }
 
-site.features.whatmakessolstonedifferentwithscreensfrom = qué hace diferente a { $slot-1 }, con pantallas de un diario de demostración, y cada capacidad con dónde se ejecuta hoy.
+site.features.whatmakessolstonedifferentwithscreensfrom = qué distingue a { $slot-1 }, con imágenes de un diario de demostración y una lista de todas las funciones y dónde está disponible cada una hoy.
 
 site.features.whatsolstonedoes = lo que hace { $slot-1 }
 
@@ -1890,15 +1890,15 @@ site.features.whenindoubtyourjournalkeepsit = ante la duda, tu diario lo conserv
 
 site.features.whennetflixdisneyorprimevideois = cuando Netflix, Disney+ o Prime Video está en pantalla, la pantalla y el sonido se pausan juntos y se reanudan por su cuenta.
 
-site.features.whereabackupgoesanditsrecovery = adónde va una copia de seguridad, y su clave de recuperación.
+site.features.whereabackupgoesanditsrecovery = adónde va la copia de seguridad y cuál es su clave de recuperación.
 
 site.features.whileasiteyouvelistedis = mientras un sitio que tienes en la lista está en pantalla en { $slot-1 }, { $slot-2 }, Edge o Brave, la app de { $slot-3 } para mac puede dejar ese navegador fuera de lo que recibe.
 
 site.features.whosaidwhatworkedoutstepby = quién dijo qué, resuelto paso a paso{ $slot-1 }#{ $slot-2 }
 
-site.features.withnolimitsetoralimit = sin un límite definido, o con un límite de cero, conserva las cosas para siempre, y donde dos configuraciones se superponen, gana la más larga.
+site.features.withnolimitsetoralimit = si no hay límite o el límite es cero, lo conserva todo para siempre. si se superponen dos configuraciones, se aplica el plazo más largo.
 
-site.features.withscreensfromthedemojournal = con pantallas del diario de demostración
+site.features.withscreensfromthedemojournal = con imágenes del diario de demostración
 
 site.features.workson = funciona en
 
@@ -1908,7 +1908,7 @@ site.features.youragentcangiveyoulinksto = tu agente puede darte enlaces a una a
 
 site.features.youragents = tus agentes
 
-site.features.youragentsreachyourjournaltheway = tus agentes llegan a tu diario como tú eliges{ $slot-1 }#{ $slot-2 }
+site.features.youragentsreachyourjournaltheway = tus agentes se conectan a tu diario como tú elijas{ $slot-1 }#{ $slot-2 }
 
 site.features.youragentsreadonlywhatyoulet = tus agentes leen solo lo que les dejas ver{ $slot-1 }#{ $slot-2 }
 
@@ -1928,9 +1928,9 @@ site.features.yourjournalisjustafolderyouxd4cfecad = tu diario es solo una carpe
 
 site.features.yourjournalsaccountofnotesfrom = el relato de tu diario{ $slot-1 } de las notas de una bóveda de { $slot-2 }
 
-site.features.yourownnetworkbydefaultprivatenetwork = tu propia red de forma predeterminada. red privada, cuando la quieres desde cualquier lugar.
+site.features.yourownnetworkbydefaultprivatenetwork = tu propia red de forma predeterminada. red privada, cuando quieras conectarte desde cualquier lugar.
 
-site.features.yourownvoicefirstthenwhowas = tu propia voz primero, luego quién estaba en la reunión, luego las voces que nombraste, y la mejor suposición del diario solo para lo que queda. cuando dos voces están demasiado cerca para distinguirlas, la línea queda sin nombre.
+site.features.yourownvoicefirstthenwhowas = primero tu propia voz, luego quién estuvo en la reunión y después las voces a las que les pusiste nombre. solo para lo que queda, el diario propone la opción más probable. si dos voces se parecen tanto que no se pueden distinguir, la línea queda sin nombre.
 
 site.features.yoursleepstepsandworkoutsasthey = tu sueño, tus pasos y tus entrenamientos, como llegaron{ $slot-1 }#{ $slot-2 }
 
@@ -1938,29 +1938,29 @@ site.features.yourterminalastext = tu terminal, como texto{ $slot-1 }#{ $slot-2 
 
 site.features.yourwatchhandsoffwithcare = tu reloj traspasa con cuidado{ $slot-1 }#{ $slot-2 }
 
-site.featuresbrowser.capabilities = capacidades
+site.featuresbrowser.capabilities = funciones
 
-site.featuresbrowser.showing = mostrando
+site.featuresbrowser.showing = resultados:
 
-site.featuresbrowser.showing1capability = mostrando 1 capacidad
+site.featuresbrowser.showing1capability = resultados: 1 función
 
 site.featuresbrowser.tryashorterwordoranydevice = . prueba con una palabra más corta, o "cualquier dispositivo".
 
-site.featurescustody.afileyourjournalturnedawayis = un archivo que tu diario no aceptó se vuelve a intentar más tarde, no una y otra vez en tu batería.
+site.featurescustody.afileyourjournalturnedawayis = si tu diario rechaza un archivo, se intenta enviar de nuevo más tarde, sin agotar la batería con intentos repetidos.
 
 site.featurescustody.androidssenderandhowwaitingmaterial = el emisor de { $slot-1 }, y cómo el material en espera sigue tu vinculación
 
 site.featurescustody.anillustrationoffiveminutesona = una ilustración de cinco minutos en un teléfono, no una pantalla de la app
 
-site.featurescustody.anythingelsestaysandgoesagainlater = todo lo demás se queda, y vuelve a ir más tarde
+site.featurescustody.anythingelsestaysandgoesagainlater = todo lo demás se queda donde está y se vuelve a enviar más tarde
 
-site.featurescustody.aquickcheckthatafilelooks = una revisión rápida de que un archivo se ve sin cambios se usa para decidir qué enviar, y nunca se trata como prueba de que el diario lo guarda. una conexión que se logra, una subida que termina y una respuesta que nunca llega dejan la copia donde está.
+site.featurescustody.aquickcheckthatafilelooks = una revisión rápida para ver si un archivo parece no haber cambiado sirve para decidir qué enviar. nunca se toma como prueba de que el diario lo guarda. aunque se establezca la conexión, termine la carga o nunca llegue una respuesta, la copia se queda donde está.
 
 site.featurescustody.areportoneveryfile = un informe de cada archivo
 
 site.featurescustody.available = disponible
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de que nada salga, la app de { $slot-1 } para { $slot-2 } revisa que siga vinculada con el mismo diario, y un envío que ya empezó nunca se cancela.
+site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de enviar nada, la app de { $slot-1 } para { $slot-2 } revisa que siga vinculada con el mismo diario. una vez iniciado, el envío nunca se cancela.
 
 site.featurescustody.checkseachfileagainst = revisa cada archivo contra
 
@@ -1994,11 +1994,11 @@ site.featurescustody.howyourjournalcheckseachfileand = cómo tu diario revisa ca
 
 site.featurescustody.iftheconnectiondrops = si la conexión se corta
 
-site.featurescustody.ifyouunpairormovetoanother = si desvinculas o pasas a otro diario, lo que está en espera va al diario con el que vinculas después, una vez que confirmas { $slot-1 }su marca{ $slot-2 }.
+site.featurescustody.ifyouunpairormovetoanother = si desvinculas el dispositivo o cambias de diario, lo que está en espera pasa al siguiente diario que vincules, una vez que confirmes { $slot-1 }su marca{ $slot-2 }.
 
 site.featurescustody.inyourjournal = en tu diario
 
-site.featurescustody.itremovesonlywhatwaswrittenor = quita solo lo que se escribió o ya estaba guardado. todo lo demás se queda, y vuelve a ir más tarde.
+site.featurescustody.itremovesonlywhatwaswrittenor = solo quita lo que el diario escribió o ya guardaba. todo lo demás se queda donde está y se vuelve a enviar más tarde.
 
 site.featurescustody.itreportsoneveryfilewrittenalready = informa de cada archivo: escrito, ya guardado, o recibido, no escrito.
 
@@ -2010,7 +2010,7 @@ site.featurescustody.n1takenin = 1. recepción
 
 site.featurescustody.n2onitsway = 2. en camino
 
-site.featurescustody.n3answered = 3. respondido
+site.featurescustody.n3answered = 3. respuesta
 
 site.featurescustody.n4after = 4. después
 
@@ -2048,11 +2048,11 @@ site.featurescustody.thesameoniphoneandipad = igual en { $slot-1 } y { $slot-2 }
 
 site.featurescustody.thewatchshandofftothe = el traspaso del reloj al teléfono
 
-site.featurescustody.twolanesthedeviceandyourjournal = dos carriles, el dispositivo y tu diario. el dispositivo calcula la huella de cada archivo, cada archivo va a tu diario con su huella, tu diario revisa cada uno y lo escribe si puede, luego informa de cada archivo: escrito, ya guardado, o recibido y no escrito. el dispositivo revisa su propia copia de nuevo, luego quita solo los archivos respondidos como escrito o ya guardado. cualquier otro archivo se queda y vuelve a ir más tarde.
+site.featurescustody.twolanesthedeviceandyourjournal = dos carriles: el dispositivo y tu diario. el dispositivo calcula la huella de cada archivo y lo envía al diario con su huella. tu diario revisa cada archivo, lo escribe si puede y responde con uno de tres estados: escrito, ya guardado o recibido pero no escrito. el dispositivo vuelve a revisar su propia copia antes de quitar solo los archivos cuya respuesta fue "escrito" o "ya guardado". los demás se quedan donde están y se vuelven a enviar más tarde.
 
 site.featurescustody.whatasolstoneapptakesinwaits = lo que una app de { $slot-1 } recibe espera en ese dispositivo hasta que tu diario confirma que guarda cada archivo.
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = lo que una app de { $slot-1 } recibe espera en ese dispositivo hasta que tu diario confirma que guarda cada archivo. solo entonces se quita la copia. lo que tu diario no ha confirmado se queda donde está y vuelve a ir más tarde.
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = lo que recibe una app de { $slot-1 } se queda en ese dispositivo hasta que tu diario confirma que guarda cada archivo. solo entonces se quita la copia. lo que tu diario no haya confirmado se queda donde está y se vuelve a enviar más tarde.
 
 site.featurescustody.whatthewatchtakesinstayson = lo que el reloj recibe se queda en tu muñeca hasta que está a salvo en tu teléfono y tu teléfono lo ha dicho, y sigue a tu diario bajo la misma regla.
 
@@ -2074,9 +2074,9 @@ site.featuresdevices.apairinglinkoronepressfor = un enlace de vinculación, o un
 
 site.featuresdevices.apairinglinkoronepresson = un enlace de vinculación, o una pulsación en la misma PC.
 
-site.featuresdevices.apauseisonegestureawaywherever = una pausa está a un gesto de distancia, donde el sistema ponga tus controles.
+site.featuresdevices.apauseisonegestureawaywherever = puedes pausar con un solo gesto, dondequiera que el sistema muestre los controles.
 
-site.featuresdevices.appsyouleaveoutareblackedout = las apps que dejas fuera se tapan en negro antes de guardar, y un fotograma con una ventana que no puede identificar se descarta entero.
+site.featuresdevices.appsyouleaveoutareblackedout = antes de guardar, las apps que dejas fuera se cubren de negro. si la app no logra identificar una ventana de un fotograma, descarta todo el fotograma.
 
 site.featuresdevices.ascreenbroadcastyoustartyourselfthe = una transmisión de pantalla que inicias tú. el sistema la termina cuando el teléfono se bloquea.
 
@@ -2108,13 +2108,13 @@ site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = { $slot-2 } privada
 
 site.featuresdevices.encryptedopenedonthephone = cifradas, abiertas en el teléfono
 
-site.featuresdevices.encryptedpaddedtoonesizeanddelivered = cifradas, rellenadas a un mismo tamaño y entregadas por el servicio push de tu teléfono.
+site.featuresdevices.encryptedpaddedtoonesizeanddelivered = las notificaciones se cifran, se rellenan hasta un tamaño fijo y se envían por el servicio push de tu teléfono.
 
-site.featuresdevices.encryptedpaddedtoonesizeandopened = cifradas, rellenadas a un mismo tamaño y abiertas en el teléfono, por un salto que opera { $slot-1 }.
+site.featuresdevices.encryptedpaddedtoonesizeandopened = las notificaciones se cifran, se rellenan hasta un tamaño fijo y se abren en el teléfono. pasan por un intermediario operado por { $slot-1 }.
 
 site.featuresdevices.encryptedthroughyourphonespushservice = cifradas, por el servicio push de tu teléfono
 
-site.featuresdevices.everyappshowsyourjournalsmark = cada app muestra la marca de tu diario, y nada va a tu diario hasta que dices que es tuyo.
+site.featuresdevices.everyappshowsyourjournalsmark = cada app muestra la marca de tu diario. no envía nada al diario hasta que confirmes que es tuyo.
 
 site.featuresdevices.everydisplay = cada pantalla
 
@@ -2132,13 +2132,13 @@ site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-2 } priva
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = desde el Centro de control, un widget, la Actividad en vivo o Siri.
 
-site.featuresdevices.fromthemenubarorashortcut = desde la barra de menú o un atajo, por un tiempo definido o hasta que reanudas. se mantiene tras un reinicio.
+site.featuresdevices.fromthemenubarorashortcut = desde la barra de menú o con un atajo, por un tiempo definido o hasta que reanudes. la pausa se mantiene tras un reinicio.
 
 site.featuresdevices.fromthenotificationorawidget = desde la notificación o un widget.
 
-site.featuresdevices.fromthetrayorahotkeyit = desde la bandeja o un atajo de teclado. se mantiene tras un reinicio.
+site.featuresdevices.fromthetrayorahotkeyit = desde el área de notificación o con un atajo de teclado. la pausa se mantiene tras un reinicio.
 
-site.featuresdevices.fromthetraythecommandlineor = desde la bandeja, la línea de comandos o D-Bus. se mantiene tras un reinicio.
+site.featuresdevices.fromthetraythecommandlineor = desde el área de notificación, la línea de comandos o D-Bus. la pausa se mantiene tras un reinicio.
 
 site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 }, o un APK firmado de { $slot-2 }.
 
@@ -2224,7 +2224,7 @@ site.featuresdevices.protectedbywindowsforyouraccount = protegida por { $slot-1 
 
 site.featuresdevices.pulseaudioorpipewire = PulseAudio o PipeWire
 
-site.featuresdevices.pushnotificationsareencryptedontheway = las notificaciones push van cifradas en el camino y se abren en tu teléfono. están desactivadas hasta que las activas.
+site.featuresdevices.pushnotificationsareencryptedontheway = las notificaciones push se cifran durante el envío y se abren en tu teléfono. se mantienen desactivadas hasta que las actives.
 
 site.featuresdevices.scanacodepastealinkor = escanea un código, pega un enlace o ábrelo.
 
@@ -2258,13 +2258,13 @@ site.featuresdevices.theappsownnoticesshownon = los avisos propios de la app, mo
 
 site.featuresdevices.theappstore = el { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = la clave que un dispositivo usa para conectar con tu diario nunca sale de él.
+site.featuresdevices.thekeyadeviceusestoreach = la clave que un dispositivo usa para conectarse a tu diario nunca sale de ese dispositivo.
 
 site.featuresdevices.themicrophone = el micrófono.
 
 site.featuresdevices.themicrophoneandanapplewatchs = el micrófono, y también el de un { $slot-1 }.
 
-site.featuresdevices.thesolstoneappforlinuxcant = la app de { $slot-1 } para { $slot-2 } no puede dejar fuera ni una sola app, y te lo dice.
+site.featuresdevices.thesolstoneappforlinuxcant = la app de { $slot-1 } para { $slot-2 } no puede dejar fuera apps individuales, y te lo indica.
 
 site.featuresdevices.thesystemitselfstopsthebroadcastwhen = el sistema mismo detiene la transmisión cuando el teléfono se bloquea.
 
@@ -2276,9 +2276,9 @@ site.featuresdevices.throughthedesktopsscreensharingportal = mediante el portal 
 
 site.featuresdevices.tmuxintheapp = tmux, en la app
 
-site.featuresdevices.traycommandlinedbusholds = bandeja, línea de comandos, D-Bus; se mantiene
+site.featuresdevices.traycommandlinedbusholds = área de notificación, línea de comandos, D-Bus; la pausa se mantiene
 
-site.featuresdevices.trayhotkeyholds = bandeja, atajo de teclado; se mantiene
+site.featuresdevices.trayhotkeyholds = área de notificación, atajo de teclado; la pausa se mantiene
 
 site.featuresdevices.updates = actualizaciones
 
@@ -2290,7 +2290,7 @@ site.featuresdevices.windowsforyouraccount = { $slot-1 }, para tu cuenta
 
 site.featuresdevices.withyourconsenteachsessionandnever = con tu consentimiento en cada sesión, y nunca en la pantalla de bloqueo.
 
-site.featuresdevices.wrappedbytheandroidkeystore = envuelta por el keystore de { $slot-1 }.
+site.featuresdevices.wrappedbytheandroidkeystore = protegida mediante envoltura de claves en el keystore de { $slot-1 }.
 
 site.featuresdevices.yourmacsownsoundandevery = el sonido propio de tu mac y cada micrófono que eliges.
 
@@ -2306,7 +2306,7 @@ site.featuresdevices.yourtmuxsessionscomeintoyourjournal = tus sesiones de tmux 
 
 site.featuresevidence.acallwitheachlineattributedto = una llamada con cada línea atribuida a un hablante
 
-site.featuresevidence.acallwithhisbrothertwovoices = una llamada con su hermano: dos voces, cada línea con la suya.
+site.featuresevidence.acallwithhisbrothertwovoices = una llamada con su hermano: dos voces, con el nombre de quien habló en cada línea.
 
 site.featuresevidence.ameetingsaccountintheowner = el relato de una reunión{ $slot-1 } en las propias palabras del propietario{ $slot-2 }, marcado { $slot-3 }corregido por ti{ $slot-4 }
 
@@ -2316,21 +2316,21 @@ site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }corr
 
 site.featuresevidence.featuresremembering = { $slot-1 }funciones{ $slot-2 } / recordar
 
-site.featuresevidence.fromademojournalwewrotea = de un diario de demostración que escribimos: un año en la vida de William Shakespeare, 1595, guardado en fechas de 2025, al estilo docudrama. { $slot-1 }el diario entero es público{ $slot-2 }, así puedes leer los días detrás de estas pantallas.
+site.featuresevidence.fromademojournalwewrotea = de un diario de demostración que escribimos: un año en la vida de William Shakespeare, 1595, registrado con fechas de 2025 en estilo de docudrama. { $slot-1 }el diario entero es público{ $slot-2 }, así que puedes leer los días que aparecen en estas capturas.
 
-site.featuresevidence.howanimportedtranscriptkeepsitsown = cómo una transcripción importada guarda sus propias palabras y sus tiempos
+site.featuresevidence.howanimportedtranscriptkeepsitsown = cómo una transcripción importada conserva las palabras y las marcas de tiempo del archivo
 
 site.featuresevidence.howaquoteiscopiedexactly = cómo una cita se copia exactamente
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = cómo tu diario guarda aparte lo que agregas, el resumen de eso y tus correcciones.
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }transcripciones importadas.{ $slot-2 } las palabras y los tiempos vienen del archivo. se reconocen algunos formatos comunes, y todo lo demás entra entero, marcado sin tiempo, en lugar de recibir tiempos inventados. tu diario puede agregar temas y el entorno, nada más.
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }transcripciones importadas.{ $slot-2 } las palabras y las marcas de tiempo vienen del archivo. se reconocen algunos formatos comunes. los demás se importan completos y se marcan como transcripciones sin marcas de tiempo, sin inventarlas. tu diario puede agregar temas y el contexto, nada más.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } y { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }quién dijo qué, y por qué tu respuesta se queda con su línea{ $slot-8 }
 
 site.featuresevidence.meetingsandacallfromthedemo = reuniones y una llamada del año de demostración, capa por capa. cada capa está etiquetada con lo que la escribió, así queda claro qué parte vino de dónde.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22 de octubre, en tus propias palabras, marcado como corregido por ti. el resumen, las personas y la semana lo siguen, y puedes quitar la corrección después.
+site.featuresevidence.n22octoberinyourownwordsmarked = 22 de octubre, en tus propias palabras, marcado como corregido por ti. la corrección se refleja en el resumen, las personas y la semana. puedes quitarla más adelante.
 
 site.featuresevidence.n6december840thewordsas = 6 de diciembre, 8:40. las palabras, tal como se transcribieron.
 
@@ -2340,7 +2340,7 @@ site.featuresevidence.namesfromameetingeachwitha = nombres de una reunión, cada
 
 site.featuresevidence.nameskeptbesidethewords = nombres guardados junto a las palabras
 
-site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }nombres posibles.{ $slot-2 } un nombre posible se guarda junto a las palabras para que la búsqueda encuentre a la persona. la transcripción nunca se cambia, y los agentes ven nombres posibles solo con permiso para leer personas y lugares.
+site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }nombres posibles.{ $slot-2 } se guarda un nombre posible junto a las palabras para poder encontrar a la persona al buscar. la transcripción nunca se modifica. los agentes solo ven esos nombres si tienen permiso para leer datos de personas y lugares.
 
 site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }citas.{ $slot-2 } cuando tu diario cita un pasaje, el código copia el texto exacto con su lugar en la fuente, y cualquier nota generada sobre él se descarta.
 
@@ -2364,11 +2364,11 @@ site.featuresevidence.whereanagentsnoteslive = dónde están las notas de un age
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = quién lo dijo{ $slot-1 }{ $slot-2 }tu voz guardada primero{ $slot-3 }, luego a quién se invitó, luego las voces que nombraste, y la mejor suposición del diario solo para lo que queda{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quién habló.{ $slot-2 } tu voz guardada primero, luego el contexto, como a quién se invitó, luego las voces que nombraste, y la mejor suposición del diario solo para lo que queda. cuando dos voces están demasiado cerca, la línea queda sin nombre. decir quién habló una línea se aplica a esa línea, y nunca se vuelve evidencia sobre la voz.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quién habló.{ $slot-2 } primero se usa tu voz guardada, luego el contexto, como quiénes recibieron una invitación, y después las voces a las que les pusiste nombre. el diario sugiere quién pudo haber hablado solo en los casos restantes. si dos voces se parecen demasiado, la línea queda sin nombre. indicar quién habló en una línea solo se aplica a esa línea y nunca se usa como evidencia sobre la voz.
 
 site.featuresevidence.yourcorrectionyou = tu corrección{ $slot-1 }tú{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = tu diario guarda el audio, lo que reconoció, su resumen y tus correcciones como cosas separadas. una lectura de tu día se suma a un recuerdo y nunca reescribe lo que se dijo. { $slot-1 }una corrección{ $slot-2 } es tuya, y puedes retirarla.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = tu diario guarda por separado el audio, lo que reconoció, su resumen y tus correcciones. una interpretación de tu día complementa un recuerdo y nunca reescribe lo que se dijo. { $slot-1 }una corrección{ $slot-2 } es tuya y puedes retirarla.
 
 site.index.alwayslocal = siempre local
 
@@ -2384,7 +2384,7 @@ site.index.howyourjournalworks = cómo funciona tu diario
 
 site.index.howyourjournalworksin = cómo funciona tu diario, en tres partes
 
-site.index.itsearlysowhen = es pronto, así que cuando te topes con un borde áspero, { $slot-1 }avísame{ $slot-2 }.
+site.index.itsearlysowhen = esto apenas empieza. si algo no funciona como esperabas, { $slot-1 }cuéntame{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
 
@@ -2408,13 +2408,13 @@ site.index.readbackanydaywhat = vuelve a leer cualquier día: lo que hiciste, co
 
 site.index.readthecode = leer el código
 
-site.index.solpbcacompanyofone = { $slot-1 }, una empresa de uno
+site.index.solpbcacompanyofone = { $slot-1 }, una empresa de una sola persona
 
 site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella, y todo entra en tu diario, un recuerdo de código abierto, local primero, a partir del cual pueden trabajar los agentes que usas. { $slot-3 } se instala en tus propios dispositivos. tu diario es siempre privado, solo tuyo.
 
 site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } es una plataforma de diario personal. lo que compartes entra en tu diario, en tu dispositivo, y te pertenece. código abierto, de { $slot-2 }.
 
-site.index.solstoneisopensourceandfreeall = { $slot-1 } es código abierto y gratis, todo: la app de { $slot-2 } en cada plataforma, tu diario y la conexión entre ellos, bajo la AGPL. { $slot-3 } mismo nunca te pide iniciar sesión.
+site.index.solstoneisopensourceandfreeall = todo { $slot-1 } es de código abierto y gratuito: la app de { $slot-2 } en todas las plataformas, tu diario y la conexión entre ambos, bajo la AGPL. { $slot-3 } nunca te pide que inicies sesión.
 
 site.index.solstoneonanandroidphone = { $slot-1 } en un teléfono { $slot-2 }: audio, activado, recibiéndolo, conectado
 
@@ -2428,33 +2428,33 @@ site.index.solstonethejournalyouve2 = { $slot-1 }: el diario que siempre quisist
 
 site.index.thejournalyouvealways = el diario que siempre quisiste, guardado para ti.
 
-site.index.thesolstoneapponeachdevicefrom = la app de { $slot-1 } en cada dispositivo, de versiones publicadas. el { $slot-2 } y el { $slot-3 } se muestran con datos de prueba.
+site.index.thesolstoneapponeachdevicefrom = la app de { $slot-1 } en cada dispositivo, en versiones publicadas. el { $slot-2 } y el { $slot-3 } se muestran con datos de prueba.
 
 site.index.thesolstonemenuona = el menú de { $slot-1 } en un mac: conectado, al día, pausar, abrir configuración, abrir el diario, acerca de { $slot-2 }, buscar actualizaciones, salir de { $slot-3 }
 
-site.index.weaskedclaudecodethisonceand = le pedimos a { $slot-1 } esto una vez, y trabajó a partir del diario de demostración. la respuesta se muestra tal como volvió, y el propio registro del diario{ $slot-2 } de lo que pidió queda registrado.
+site.index.weaskedclaudecodethisonceand = le hicimos esta pregunta a { $slot-1 } una sola vez y trabajó con el diario de demostración. la respuesta se muestra tal como llegó, junto con el registro que guardó el diario{ $slot-2 } de lo que el agente le pidió.
 
 site.index.whatgoesin = qué entra
 
 site.index.whatyourjournalrecorded = lo que tu diario registró
 
-site.index.youcansafelyletan = puedes dejar con seguridad que un agente que eliges lea de tu diario, y tu diario guarda un registro de todo lo que pidió.
+site.index.youcansafelyletan = puedes permitir de forma segura que un agente que elijas lea de tu diario. el diario guarda un registro de todo lo que el agente le pide.
 
 site.index.yourdays = tus días
 
 site.index.yourdigitallifeshouldbelong = tu vida digital debería pertenecerte, incluso cuando los agentes trabajan a partir de ella. estoy construyendo { $slot-1 } para que eso sea cierto.
 
-site.index.yourowndevicesdothe = tus propios dispositivos son los que guardan. tú eliges qué compartir, desde tu pantalla y tu audio hasta los lugares a los que vas, y todo entra en tu diario privado, alojado solo por ti.
+site.index.yourowndevicesdothe = son tus propios dispositivos los que guardan lo que compartes. tú eliges qué compartir, desde tu pantalla y tu audio hasta los lugares a los que vas. todo va a tu diario privado, que alojas solo tú.
 
 site.install.addthesignedrepositoryforyourdistribution = agrega el repositorio firmado de tu distribución. el paquete { $slot-1 } instala tanto tu diario ({ $slot-2 }) como la app de escritorio ({ $slot-3 }). para uno solo, instala { $slot-4 } o { $slot-5 } en su lugar.
 
 site.install.alreadyhaveoneaddthesolstoneapp = ¿ya tienes uno? agrega la app de { $slot-1 } en otra computadora o en tu teléfono.
 
-site.install.alreadyhavesolstonefortmux = ¿ya tienes { $slot-1 } para tmux? en un mac, o si lo configuraste a mano desde su guía, agrega la app de { $slot-2 } y activa terminal; pregunta antes de moverlo adentro. si no, en { $slot-3 }, ejecuta { $slot-4 } y pregunta antes de moverlo a la app de { $slot-5 }. ¿no hay un comando { $slot-6 } en esa computadora? ejecuta { $slot-7 } en su lugar.
+site.install.alreadyhavesolstonefortmux = ¿ya tienes { $slot-1 } para tmux? si usas un mac o lo configuraste a mano siguiendo su guía, agrega la app de { $slot-2 } y activa la terminal. la app te pregunta antes de migrarlo. en los demás casos, en { $slot-3 }, ejecuta { $slot-4 }. te pregunta antes de migrarlo a la app de { $slot-5 }. ¿esa computadora no tiene el comando { $slot-6 }? ejecuta { $slot-7 }.
 
 site.install.anapplesiliconmacm1ornewer = un mac con apple silicon (M1 o posterior) con { $slot-1 } 15 o posterior. los mac con intel no tienen soporte.
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }revisa que es nuestro.{ $slot-2 } el instalador revisa las firmas de las versiones con { $slot-3 } y hace coincidir los paquetes y los archivos comprimidos con sus sumas de verificación firmadas. los repositorios de paquetes están firmados con nuestra clave OpenPGP ({ $slot-4 }), y su archivo de clave acorazado lleva una firma { $slot-5 } de nuestra clave de publicación. los registros de versión firmados del diario están en { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
+site.install.checkitsourstheinstallerchecks = { $slot-1 }revisa que sea nuestro.{ $slot-2 } el instalador revisa las firmas de las versiones con { $slot-3 } y compara los paquetes y archivos comprimidos con sus sumas de verificación firmadas. firmamos los repositorios de paquetes con nuestra clave OpenPGP ({ $slot-4 }). el archivo de esa clave en formato ASCII lleva una firma { $slot-5 } de nuestra clave de publicación. los registros firmados de las versiones del diario están en { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
 site.install.connecttoyourjournal = conectar con tu diario
 
@@ -2464,7 +2464,7 @@ site.install.copyisunavailablehereselectthetext = no se puede copiar aquí. sele
 
 site.install.getthejournalforwindows = obtener el diario para { $slot-1 }
 
-site.install.ifyouinstalledonlyonepackagerun = si instalaste un solo paquete, ejecuta solo su mitad de ese comando. tu gestor de paquetes actualiza lo que instalaste cada vez que actualizas tu sistema.
+site.install.ifyouinstalledonlyonepackagerun = si instalaste un solo paquete, ejecuta solo la parte del comando correspondiente a ese paquete. tu gestor de paquetes actualiza lo que instalaste cada vez que actualizas el sistema.
 
 site.install.iosoripados26orlaterfree = ios o ipados 26 o posterior. gratis en el { $slot-1 }, donde aparece como { $slot-2 }.
 
@@ -2506,9 +2506,9 @@ site.install.step5 = paso 5
 
 site.install.step6 = paso 6
 
-site.install.systempackagesputtheprogramsinusr = los paquetes del sistema ponen los programas en { $slot-1 } y te dejan los servicios de tu cuenta. después de instalar, configura tu diario e inicia la app de escritorio desde tu propia cuenta:
+site.install.systempackagesputtheprogramsinusr = los paquetes del sistema instalan los programas en { $slot-1 }. tú administras los servicios de tu cuenta. después de instalar, configura tu diario e inicia la app de escritorio desde tu propia cuenta:
 
-site.install.theinstallerverifiesreleaseswith = el instalador verifica las versiones con { $slot-1 } y descarga una copia anclada si no la tienes. tu diario también necesita el runtime de { $slot-2 } de tu sistema: { $slot-3 }, { $slot-4 } o { $slot-5 }. si falta, el instalador te muestra cómo agregarlo.
+site.install.theinstallerverifiesreleaseswith = el instalador verifica las versiones con { $slot-1 } y, si no lo tienes, descarga una copia de una versión fija. tu diario también necesita el entorno de ejecución de { $slot-2 } de tu sistema: { $slot-3 }, { $slot-4 } o { $slot-5 }. si falta, el instalador te muestra cómo agregarlo.
 
 site.install.thejournalrunsonwindows1022h2 = el diario corre en { $slot-1 } 10 (22H2) o 11 en x86_64 (intel o amd, que se muestra como x64 en la configuración de { $slot-2 }), o en { $slot-3 } 11 en arm64 (que se muestra como basado en ARM en la configuración de { $slot-4 }). no hace falta acceso de administrador para instalar.
 
@@ -2540,7 +2540,7 @@ site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstr
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = la clave de publicación de origen en el README de { $slot-1 }:
 
-site.integrate.ahiddenactivityandwhatyourjournal = una actividad oculta y lo que tu diario escribió para ella, como su historia, quedan fuera de la búsqueda, y un agente no puede llegar a ellas. los resultados de búsqueda marcan las actividades con Historias y reflexiones semanales como { $slot-1 }. lee sus pasajes de origen antes de tratar un resumen como palabras de alguien. dejar un recuerdo o una cita fuera de la página de la semana deja su fuente disponible para las otras herramientas.
+site.integrate.ahiddenactivityandwhatyourjournal = una actividad oculta y lo que tu diario escribió sobre ella, como su historia, quedan fuera de la búsqueda. un agente no puede acceder a ese contenido. los resultados de búsqueda marcan como { $slot-1 } las actividades con Historias y las reflexiones semanales. lee los pasajes de origen antes de tomar un resumen como palabras de alguien. si dejas un recuerdo o una cita fuera de la página de la semana, su fuente sigue disponible para las demás herramientas.
 
 site.integrate.aplainlistleavesoutsegmentsthat = una lista simple deja fuera los segmentos que solo tienen registros de cuerpo: las mediciones, los entrenamientos y el sueño importados de Apple Health u Oura. los registros de cuerpo se leen con el permiso de cuerpo; sin él no se lista ni se cuenta ninguno, y { $slot-1 } lo dice. la lista de un día nombra sus fuentes en { $slot-2 }, como { $slot-3 } o { $slot-4 }. para listar los segmentos de una fuente, pasa una de esas etiquetas exactamente como está, como { $slot-5 }, con { $slot-6 } y sin { $slot-7 }. agrega { $slot-8 }, que necesita { $slot-9 }, para quedarte con un tipo de entrada, tal como lo nombran las entradas de la fuente, por ejemplo frecuencia cardíaca en reposo, entrenamiento o sueño. la respuesta entonces agrega { $slot-10 } y { $slot-11 }, los tramos en los que esta conexión no puede leer nada de esa fuente (un hueco significa que no hay segmento, no que no pasó nada). una página de mediciones puede ser corta, así que sigue leyendo mientras { $slot-12 } esté presente. ninguna etiqueta lista los entrenamientos de { $slot-13 }: { $slot-14 } los cuenta, la búsqueda los encuentra, y { $slot-15 } lista la actividad registrada para cada uno, cuando tiene una.
 
