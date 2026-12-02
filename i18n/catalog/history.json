@@ -37600,6 +37600,18 @@
       "selector": null
     },
     {
+      "id": "site.features.androidwatchwhere",
+      "resource": "m736974652e66656174757265732e616e64726f696477617463687768657265",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.features.andtwomore",
       "resource": "m736974652e66656174757265732e616e6474776f6d6f7265",
       "namespace": "site.features",
@@ -38515,6 +38527,18 @@
           "value": "</a>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.garminwhere",
+      "resource": "m736974652e66656174757265732e6761726d696e7768657265",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {

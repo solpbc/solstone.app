@@ -4655,6 +4655,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.androidwatchwhere": {
+    resourceKey: "m736974652e66656174757265732e616e64726f696477617463687768657265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.andtwomore": {
     resourceKey: "m736974652e66656174757265732e616e6474776f6d6f7265",
     formatIntent: "text",
@@ -4951,6 +4957,12 @@ const MESSAGES = {
   },
   "site.features.foreachagentchoosewhatitmay": {
     resourceKey: "m736974652e66656174757265732e666f72656163686167656e7463686f6f73657768617469746d6179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.garminwhere": {
+    resourceKey: "m736974652e66656174757265732e6761726d696e7768657265",
     formatIntent: "text",
     arguments: [
     ],

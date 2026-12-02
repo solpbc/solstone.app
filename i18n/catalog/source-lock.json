@@ -122087,6 +122087,13 @@
       ]
     },
     {
+      "id": "site.features.androidwatchwhere",
+      "source": "9a82b5fd14b4917f1391ff95734b793c2616e34245a925d3aca7f822169f0d68",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.features.andtwomore",
       "source": "c0763c9175e616891ff832e4ba0e13b0b98b9660f5311e529fe0380a3abedfa2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -122646,7 +122653,7 @@
     },
     {
       "id": "site.features.arecordingstaysonyourwristuntil",
-      "source": "ef716d6f1ab64f080216f1187618b56aa215c9638233e86bf49d9494ab2636bb",
+      "source": "012b4791171812d1d99f37e01c8bfd6cc207a94581105d65278c07ea4d6530ba",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "eb71c205e77b2fd243ae8e01a4a7700d1808742385ac8be528416e4c0004d672",
       "locales": [
@@ -125020,6 +125027,13 @@
           "protected": "61cdcd8c49d450defda29dd3232ab56bdd6c8b581d7a0fed6ab407bb89ba4bd7"
         }
       ]
+    },
+    {
+      "id": "site.features.garminwhere",
+      "source": "0e9c00d6fac59e0e233dbef6e608fe2e2c5dd3bc138ce47152e2a9664b11215a",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.howanagentreachesyourjournal",
@@ -134454,7 +134468,7 @@
     },
     {
       "id": "site.features.yourwatchhandsoffwithcare",
-      "source": "aaa3cc65c8867c2723983274bd918cc3e49d63b7b56a0ebbbc57edb699deb082",
+      "source": "d10dd92b2df5a7ec375cf1a8eea07cd03593e10c7733fd485985096e99811955",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "f146bc1973c5ff5eb16711c977cc26b4a9ab832f9c10e6c4598d74e4b759be74",
       "locales": [

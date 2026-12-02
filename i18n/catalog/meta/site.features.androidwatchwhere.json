@@ -1,0 +1,17 @@
+{
+  "description": "Website copy: a device name in a capability's where line.",
+  "context": "features.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "9a82b5fd14b4917f1391ff95734b793c2616e34245a925d3aca7f822169f0d68",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": []
+}
