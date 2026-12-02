@@ -74,7 +74,7 @@ account.backuperase.errstorageunavailable = { $slot-1 } n’a pas pu vérifier c
 
 account.backuperase.ineligibleclosedistinction = la fermeture de ta connexion et de tous tes services suit son propre calendrier. elle met fin à chaque service et supprime toutes les sauvegardes chiffrées que { $slot-1 } détient pour ta connexion. elle ne permet pas de supprimer la sauvegarde d’un seul journal.
 
-account.backuperase.ineligiblecomputerbody = tant que la sauvegarde chiffrée est active, ouvre la page de sauvegarde de ce journal pour la désactiver et la supprimer. la page vérifie si d’anciens fichiers d’origine sont conservés uniquement dans la sauvegarde avant toute suppression.
+account.backuperase.ineligiblecomputerbody = tant que l’accès à la sauvegarde chiffrée est actif, ouvre la page de sauvegarde de ce journal pour désactiver et supprimer la sauvegarde. la page vérifie si d’anciens fichiers d’origine sont conservés uniquement dans la sauvegarde avant toute suppression.
 
 account.backuperase.ineligiblecomputertitle = si tu as encore l’ordinateur qui héberge ce journal
 
@@ -96,7 +96,7 @@ account.backuperase.ineligiblereason = pour supprimer une sauvegarde immédiatem
 
 account.backuperase.ineligiblereasonunknownstart = { $slot-1 } n’a pas pu confirmer la date de début des sauvegardes du journal { $instanceId }. la suppression avec la clé de récupération n’est pas configurée pour cette sauvegarde. la suppression immédiate est donc indisponible ici.
 
-account.backuperase.ineligiblerestorebody = tant que le service est actif, tu peux installer { $slot-1 } sur un autre ordinateur et restaurer ton journal avec ta clé de récupération. restaurer ton journal ne supprime pas la sauvegarde que { $slot-2 } détient.
+account.backuperase.ineligiblerestorebody = tant que l’accès à la sauvegarde chiffrée est actif, tu peux installer { $slot-1 } sur un ordinateur de remplacement pour restaurer ton journal avec ta clé de récupération. restaurer ton journal ne supprime pas la sauvegarde que { $slot-2 } détient.
 
 account.backuperase.ineligiblerestoretitle = si tu as la clé de récupération
 
@@ -154,7 +154,7 @@ account.backuperase.metacleanupinprogress = en cours
 
 account.backuperase.metaconfirmedwith = méthode
 
-account.backuperase.metaprooflapse = délai de 30 jours après expiration
+account.backuperase.metaprooflapse = 30 jours écoulés
 
 account.backuperase.metaproofpasskey = clé d’accès antérieure
 
@@ -190,11 +190,11 @@ account.backuperase.proofpasskeyonlyintro = utilise une clé d’accès enregist
 
 account.backuperase.rowdetailnostart = date de début non consignée
 
-account.backuperase.rowdetailnostartseen = date de début non consignée · dernière détection { $lastSeen }
+account.backuperase.rowdetailnostartseen = date de début non consignée · vu pour la dernière fois { $lastSeen }
 
 account.backuperase.rowdetailstarted = démarrage le { $startedDate }
 
-account.backuperase.rowdetailstartedseen = démarrage le { $startedDate } · dernière détection { $lastSeen }
+account.backuperase.rowdetailstartedseen = démarrage le { $startedDate } · vu pour la dernière fois { $lastSeen }
 
 account.backuperase.rowerasearia = supprimer la sauvegarde chiffrée du journal { $instanceId }
 
@@ -208,7 +208,7 @@ account.backuperase.rowviewreceiptcta = reçu
 
 account.backuperase.rowviewstatuscta = état
 
-account.backuperase.stillhavecomputer = tant que le service est actif, si tu as encore l’ordinateur qui héberge ce journal, ouvre sa page de sauvegarde pour désactiver et supprimer la sauvegarde. ton journal peut vérifier si d’anciens fichiers d’origine se trouvent uniquement dans la sauvegarde avant toute suppression.
+account.backuperase.stillhavecomputer = tant que l’accès à la sauvegarde chiffrée est actif, si tu as encore l’ordinateur sur lequel ce journal tourne, ouvre sa page de sauvegarde pour désactiver et supprimer la sauvegarde à la place. ton journal peut vérifier si d’anciens fichiers d’origine se trouvent uniquement dans la sauvegarde avant toute suppression.
 
 account.backuperase.timingdisclosurebody = dès que tu confirmes, tout nouvel accès à la sauvegarde s’arrête. si ce journal était en ligne récemment, l’accès au stockage qui lui a déjà été accordé peut rester valable jusqu’à 72 heures. { $slot-1 } efface donc les blocs chiffrés et les envois inachevés, puis vérifie que le stockage de cette sauvegarde est vide après l’expiration de ce délai.
 
@@ -258,9 +258,9 @@ account.billing.managebilling = gérer la facturation
 
 account.billing.managebillingtokeepit = { $slot-1 }gère ta facturation pour le conserver.
 
-account.billing.nochargemade = aucun prélèvement.
+account.billing.nochargemade = aucun débit effectué.
 
-account.billing.nochargemadeyoucanturnon = aucun prélèvement. tu peux activer la sauvegarde chiffrée à tout moment.
+account.billing.nochargemadeyoucanturnon = aucun débit effectué. tu peux activer la sauvegarde chiffrée à tout moment.
 
 account.billing.nochargemadeyoucanturnon2 = aucun prélèvement. tu peux activer le relais à tout moment. sur ton propre réseau, l’accès à ton journal reste gratuit.
 
@@ -268,11 +268,11 @@ account.billing.nopaidserviceisonyoursign = ta connexion ne comporte aucun servi
 
 account.billing.paymentreceiveditcantakemomentshow = paiement reçu. il peut mettre un instant à s’afficher ici.
 
-account.billing.paymentreceiveditcantakemomentshow2 = paiement reçu. il peut mettre un instant à s’afficher ici. si ton journal attend l’activation du traitement confidentiel, il termine l’activation automatiquement.
+account.billing.paymentreceiveditcantakemomentshow2 = paiement reçu. il peut mettre un instant à s’afficher ici. si ton journal attend d’activer le traitement confidentiel, il finit de l’activer tout seul.
 
 account.billing.privatenetwork = réseau privé
 
-account.billing.releasedthatjournalnolongerusesyour = c’est fait. ce journal n’utilise plus ton abonnement. active le traitement confidentiel depuis le journal où tu veux l’utiliser.
+account.billing.releasedthatjournalnolongerusesyour = libéré. ce journal n’utilise plus ton abonnement. active le traitement confidentiel depuis le journal où tu veux l’utiliser.
 
 account.billing.renewsautomatically = renouvellement automatique
 
@@ -280,7 +280,7 @@ account.billing.renewsautomaticallyat2 = renouvellement automatique à { $price 
 
 account.billing.renewsonat2 = renouvellement le { $date } à { $price }, { $tax }
 
-account.billing.renewsonthepricedidntloadmanagebillingtoseeit = renouvellement le { $date }. le prix ne s’est pas affiché. ouvre la gestion de la facturation pour le voir.
+account.billing.renewsonthepricedidntloadmanagebillingtoseeit = renouvellement le { $date }. le prix ne s’est pas chargé ; gère la facturation pour le voir.
 
 account.billing.scheduledtostopattheendofthepaidperiod = arrêt prévu à la fin de la période payée.{ $keep }
 
@@ -296,7 +296,7 @@ account.billing.stopped = arrêté
 
 account.billing.stoppedon2 = arrêté le { $date }
 
-account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 } détient ta carte, tes reçus, tes prélèvements passés ainsi que ton adresse e-mail et ton adresse de facturation. le bouton ci-dessous ouvre ces informations chez ce prestataire et te ramène ici.
+account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 } détient ta carte, tes reçus, tes débits passés ainsi que ton adresse e-mail de facturation et ton adresse de facturation. le bouton ci-dessous ouvre ces informations là-bas et te ramène ici.
 
 account.billing.thatjournalwasalreadyreleased = ce journal avait déjà été libéré.
 
@@ -304,7 +304,7 @@ account.billing.thissigninalreadyhassubscription = cette connexion a déjà un a
 
 account.billing.youdontpayforanything = tu ne paies rien
 
-account.billing.yourealreadycoveredfreeasscout = tu bénéficies déjà du service gratuit avec ton accès scout.
+account.billing.yourealreadycoveredfreeasscout = c’est déjà gratuit pour toi en tant que scout.
 
 account.billing.yourprivatenetwork = ton réseau privé
 
@@ -324,7 +324,7 @@ account.closurebackup.keptafterclose = après la fermeture de ta connexion, tu p
 
 account.closurebackup.keptreclaim = après la fermeture de ta connexion, tu peux la récupérer en confirmant une adresse e-mail associée à ta connexion. cela ne rouvre ni ta connexion ni aucun abonnement.
 
-account.closurebackup.keptsooner = pour supprimer plus tôt une sauvegarde conservée, utilise sa clé de récupération avant la fermeture, si la sauvegarde est configurée pour cette méthode :
+account.closurebackup.keptsooner = pour supprimer plus tôt une sauvegarde conservée, tu peux utiliser sa clé de récupération avant la fermeture, si cette clé y est configurée :
 
 account.closurebackup.keptsoonerlink = supprimer une sauvegarde chiffrée
 
@@ -336,7 +336,7 @@ account.closurebackup.medialine = si tu as libéré de l’espace en transféran
 
 account.closurebackup.reclaimlink = récupérer une sauvegarde chiffrée
 
-account.closurebackup.reviewheading = ce qui ferme, et quand
+account.closurebackup.reviewheading = ce qui se ferme, et quand
 
 account.closurebackup.reviewlead = tes services s’arrêtent quand tu confirmes. ta connexion se ferme et tout abonnement prend fin 72 heures plus tard. jusque-là, tu peux conserver ta connexion.
 
@@ -410,7 +410,7 @@ account.deletion.ifyousetuppasskeyconfirmwith = si tu as configuré une clé d�
 
 account.deletion.itexpiresin10minutesafteryou = il expire dans 10 minutes. après ta confirmation, tu auras 72 heures pour changer d’avis.
 
-account.deletion.journalonyourdevicesisnttouched = le journal sur tes appareils reste intact, tout comme une sauvegarde dans ton propre bucket.
+account.deletion.journalonyourdevicesisnttouched = le journal sur tes appareils n’est pas touché, et une sauvegarde dans ton propre bucket non plus.
 
 account.deletion.keepmysignin = conserver ma connexion
 
@@ -450,7 +450,7 @@ account.deletion.thereisproblem = il y a un problème
 
 account.deletion.thisendseveryserviceonyoursign = cela met fin à tous les services de ta connexion et la ferme. { $slot-1 } supprime ensuite ce qu’elle détient pour cette connexion.
 
-account.deletion.thisistakinglongerthanusualsol = cela prend plus de temps que d’habitude. { $slot-1 } poursuit les tentatives jusqu’à ce que toutes les étapes soient terminées.
+account.deletion.thisistakinglongerthanusualsol = cela prend plus de temps que d’habitude. { $slot-1 } poursuit les tentatives jusqu’à ce que toutes les parties soient terminées.
 
 account.deletion.thisstatuslinkhasexpired = ce lien de suivi a expiré.
 
@@ -464,7 +464,7 @@ account.deletion.verifycode = vérifier le code
 
 account.deletion.wecantshowwherethisstands = nous ne pouvons pas afficher l’état pour le moment.
 
-account.deletion.whatsolpbcdeletesandfewthings = ce que { $slot-1 } supprime et les quelques éléments qui subsistent
+account.deletion.whatsolpbcdeletesandfewthings = ce que { $slot-1 } supprime et les quelques éléments qui lui survivent
 
 account.deletion.youaskedcloseyoursigninat = tu as demandé la fermeture de ta connexion sur { $slot-1 }.
 
@@ -476,15 +476,15 @@ account.deletion.yourrequestcantbeconfirmedright = impossible de confirmer ta de
 
 account.deletion.yourrequestcantbeconfirmedright2 = impossible de confirmer ta demande pour le moment. réessaie.
 
-account.deletion.yourrequestwentthroughbutthispage = ta demande a abouti, mais cette page n’a pas terminé l’opération. retourne au portail des services pour voir où en est la demande ou pour changer d’avis.
+account.deletion.yourrequestwentthroughbutthispage = ta demande a abouti, mais cette page n’a pas fini. retourne au portail des services pour voir où en est la demande ou pour changer d’avis.
 
-account.deletion.yourservicesarestoppingandyoursigninclosesatun = tes services sont en cours d’arrêt et ta connexion se ferme le { $deadline }. jusque-là, tu peux changer d’avis.
+account.deletion.yourservicesarestoppingandyoursigninclosesatun = tes services sont en cours d’arrêt et ta connexion se ferme à { $deadline }. jusque-là, tu peux changer d’avis.
 
 account.deletion.yoursignin = ta connexion
 
 account.deletion.yoursignin2 = ta connexion
 
-account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = ta connexion se ferme le { $deadline }. jusque-là, tu peux changer d’avis.
+account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = ta connexion se ferme à { $deadline }. jusque-là, tu peux changer d’avis.
 
 account.deletion.yoursigninisclosedandsol = ta connexion est fermée et { $slot-1 } a supprimé ce qu’elle détenait pour cette connexion, à l’exception des quelques éléments cités dans la politique de confidentialité. ton journal est toujours sur tes appareils.
 
@@ -542,15 +542,15 @@ account.emails.wesentacodeto = nous avons envoyé un code à
 
 account.emails.yoursignin = ta connexion
 
-account.enable.beforeanythingissentyourjournalchecks = avant tout envoi, ton journal vérifie le service à l’autre bout et envoie les données uniquement si la vérification réussit. si la vérification est impossible, rien ne part, y compris les enregistrements en attente de transcription. l’app solstone t’en indique la raison.
+account.enable.beforeanythingissentyourjournalchecks = avant tout envoi, ton journal vérifie le service à l’autre bout et n’envoie que si cette vérification réussit. s’il ne peut pas vérifier, rien n’est envoyé, y compris les enregistrements en attente de transcription. l’app solstone t’en indique la raison.
 
 account.enable.confidentialprocessing = traitement confidentiel
 
-account.enable.confidentialprocessingisavailableapprovedscoutsyou = le traitement confidentiel est accessible avec un accès scout approuvé. ta connexion n’a pas cette approbation pour le moment, tu n’as donc rien à activer ici.
+account.enable.confidentialprocessingisavailableapprovedscoutsyou = le traitement confidentiel est accessible aux scouts approuvés. ta connexion n’est pas approuvée pour le moment, tu n’as donc rien à activer ici.
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = un abonnement actif est nécessaire pour activer le traitement confidentiel. ton consentement est enregistré. si tu t’abonnes pendant que ton journal attend, il termine l’activation tout seul. il attend jusqu’à une heure.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = avec le traitement confidentiel, la réflexion est envoyée hors de ton appareil. ton journal, lui, reste sur l’appareil où il fonctionne. la réflexion utilise un modèle que { $slot-1 } exploite directement et qui ne conserve rien : aucun contenu n’est conservé, personne ne l’examine et rien ne sert à l’entraînement. ton journal doit vérifier le service avant tout envoi. si la vérification échoue, rien n’est envoyé. aucun fournisseur d’IA tiers n’intervient.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = avec le traitement confidentiel, la réflexion est envoyée hors de ton appareil. ton journal, lui, reste sur l’appareil où il fonctionne. la réflexion utilise un modèle que { $slot-1 } exploite directement et qui ne conserve rien : aucun contenu n’est conservé, personne ne l’examine et rien ne sert à l’entraînement. ton journal doit vérifier le service avant tout envoi. s’il ne peut pas vérifier, rien n’est envoyé. aucun fournisseur d’IA tiers n’est sur le trajet.
 
 account.enable.continuewithscout = continuer avec scout
 
@@ -558,7 +558,7 @@ account.enable.encryptedbackup = sauvegarde chiffrée
 
 account.enable.encryptedbackupisoff = la sauvegarde chiffrée est désactivée
 
-account.enable.gobackyourjournalcheckthatit = retourne dans ton journal pour vérifier que le service est actif. si ton journal est toujours en attente, il reçoit la confirmation en quelques secondes.
+account.enable.gobackyourjournalcheckthatit = retourne dans ton journal pour vérifier que le service est actif. si ton journal est toujours en attente, il le prend en compte en quelques secondes.
 
 account.enable.ifyougotherefromyourjournal = si tu as ouvert cette page depuis ton journal, réessaie depuis le journal. sinon, tu peux fermer cet onglet.
 
@@ -578,7 +578,7 @@ account.enable.nothingisselectedyet = aucune sélection pour l’instant.
 
 account.enable.onesubscriptioncoversonejournalandyours = un abonnement couvre un journal. le tien en couvre déjà un autre, donc rien n’a été activé ici.
 
-account.enable.onlyonejournalattimecanback = autoriser l’accès ici te permet de parcourir les points de restauration avec ta clé de récupération sans modifier la sauvegarde. tout autre journal peut continuer à sauvegarder vers cette copie jusqu’à ce que ton journal ait terminé la restauration et prenne le relais des sauvegardes.
+account.enable.onlyonejournalattimecanback = autoriser l’accès ici te permet de parcourir les points de restauration avec ta clé de récupération sans modifier la sauvegarde. tout autre journal peut continuer à sauvegarder vers cette copie jusqu’à ce que ton journal restauré ait terminé la restauration et prenne le relais de la sauvegarde.
 
 account.enable.openscout = ouvrir scout
 
@@ -596,19 +596,19 @@ account.enable.restorefromencryptedbackup = restaurer depuis une sauvegarde chif
 
 account.enable.restoreupdatebody = cette version du journal ne peut pas restaurer une sauvegarde chiffrée exploitée par { $slot-1 }. mets à jour le journal sur l’ordinateur de destination, puis relance la restauration depuis ton journal.
 
-account.enable.restoreupdateheading = mets à jour ton journal pour restaurer la sauvegarde
+account.enable.restoreupdateheading = ton journal a besoin d’une mise à jour pour restaurer
 
 account.enable.restoreupdatelink = télécharger la dernière version de solstone
 
 account.enable.scoutapprovalrequired = approbation de l’accès scout requise
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout est le programme de test. avec un accès scout approuvé, tu peux activer le traitement confidentiel gratuitement depuis ton journal et donner ton avis pour aider à faire évoluer solstone.
+account.enable.scoutistesterprogramapprovedscoutscan = scout est le programme de test. les scouts approuvés peuvent activer le traitement confidentiel gratuitement depuis le journal et partager des retours qui aident à façonner solstone.
 
 account.enable.seeyoursubscription = voir ton abonnement
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } a supprimé une copie chiffrée
 
-account.enable.solpbcisntholdinganencrypted = { $slot-1 } ne détient aucune copie chiffrée associée à ta connexion
+account.enable.solpbcisntholdinganencrypted = { $slot-1 } ne détient aucune copie chiffrée sous ta connexion
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } détient encore une copie chiffrée pour toi. la sauvegarde chiffrée doit être active pour la restauration. { $slot-2 } supprime cette copie à moins que tu réactives la sauvegarde chiffrée. après l’avoir réactivée, retourne dans ton journal et relance la restauration. tu saisiras de nouveau ta clé de récupération.
 
@@ -636,15 +636,15 @@ account.enable.turnonprivatenetwork = activer le réseau privé
 
 account.enable.turnonsolstoneme = activer { $slot-1 }
 
-account.enable.whatanagentgets = ce à quoi un agent peut accéder
+account.enable.whatanagentgets = ce qu’un agent obtient
 
 account.enable.whatitdoesforyourjournal = ce que le service fait pour ton journal
 
 account.enable.whatleavesyourdevice = ce qui quitte ton appareil
 
-account.enable.youchoosewhatitmayseeyour = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. avec cette connexion, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
+account.enable.youchoosewhatitmayseeyour = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
 
-account.enable.yourjournalmustverifybeforeitsends = ton journal doit vérifier le service avant tout envoi
+account.enable.yourjournalmustverifybeforeitsends = ton journal doit vérifier avant d’envoyer
 
 account.enable.yoursubscriptioncoversanotherjournal = ton abonnement couvre un autre journal
 
@@ -664,7 +664,7 @@ account.export.returnedrecorddidnotmatchrequestedrecord = l’élément reçu ne
 
 account.export.serviceunavailable = service indisponible
 
-account.export.someprivatenetworkorconfidentialprocessingdetails = certaines informations sur le réseau privé ou le traitement confidentiel n’ont pas pu être incluses. consulte le suivi des instances.
+account.export.someprivatenetworkorconfidentialprocessingdetails = certaines informations sur le réseau privé ou le traitement confidentiel n’ont pas pu être incluses ; voir instance accounting
 
 account.export.supportrequestchangedwhilethisdownloadwas = une demande d’assistance a changé pendant la préparation de ce téléchargement
 
@@ -720,7 +720,7 @@ account.mail.yourequestedachangetoyourpasskeysoremailaddres = tu as demandé une
 
 account.mail.yourequestedacopyofthedataheldwithyoursolstone = tu as demandé une copie des données détenues pour ta connexion aux services solstone.
 
-account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }ta connexion se ferme le { $deadline } à moins que tu confirmes avant.
+account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }ta connexion se ferme à { $deadline } à moins que tu confirmes avant.
 
 account.mail.yoursolpbcsignincode = ton code pour te connecter à { $slot-1 } : { $code }
 
@@ -738,13 +738,13 @@ account.ownerexport.thatcodeisinvalidorexpired = ce code est invalide ou a expir
 
 account.ownerexportpath.notfound = introuvable
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = le contenu de la sauvegarde chiffrée n’est pas lisible ici. ce fichier contient les associations de sauvegarde conservées pour ta connexion
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = le contenu de la sauvegarde chiffrée n’est pas lisible ici. ce fichier contient les liaisons de sauvegarde conservées avec ta connexion
 
-account.ownerexportretained.supportrequestssentwithoutanemailaddress = les demandes d’assistance envoyées sans adresse e-mail ne peuvent pas être associées à cette connexion
+account.ownerexportretained.supportrequestssentwithoutanemailaddress = les demandes d’assistance envoyées sans adresse e-mail ne peuvent pas être liées à cette connexion
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = le contenu de ton journal reste dans ton journal. il n’est pas conservé avec ta connexion aux services
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = tes reçus et tes prélèvements passés sont détenus par { $slot-1 } et ne figurent pas dans ce fichier. consulte-les et télécharge-les dans le portail de facturation de { $slot-2 } en l’ouvrant avec le bouton de gestion de la facturation sur { $slot-3 }. ce fichier inclut la référence client { $slot-4 } conservée pour ta connexion
+account.ownerexportretained.yourreceiptsandpastchargesareheld = tes reçus et tes débits passés sont détenus par { $slot-1 } et ne figurent pas dans ce fichier. consulte-les et télécharge-les dans le portail de facturation de { $slot-2 } en l’ouvrant avec le bouton de gestion de la facturation sur { $slot-3 }. ce fichier inclut la référence client { $slot-4 } conservée pour ta connexion
 
 account.passkey.addpasskey = ajouter une clé d’accès
 
@@ -754,7 +754,7 @@ account.passkey.devicename = nom de l’appareil
 
 account.passkey.devicenameoptional = nom de l’appareil (facultatif)
 
-account.passkey.howyousigninyoucanhave = les clés d’accès te permettent de te connecter. tu peux en avoir plusieurs, pour en garder une en réserve ou te connecter depuis un autre appareil.
+account.passkey.howyousigninyoucanhave = comment tu te connectes. tu peux en avoir plusieurs, pour en garder une en réserve ou pour te connecter depuis un deuxième appareil.
 
 account.passkey.invalidbody = contenu de la requête invalide
 
@@ -762,7 +762,7 @@ account.passkey.invalidclientdata = données client invalides
 
 account.passkey.invalidrequest = requête invalide
 
-account.passkey.methodnotallowed = méthode interdite
+account.passkey.methodnotallowed = méthode non autorisée
 
 account.passkey.neverused = jamais utilisée
 
@@ -910,7 +910,7 @@ account.portal.journal = journal
 
 account.portal.justnow = à l’instant
 
-account.portal.keepitsigninagainthenconfirm = pour la conserver, reconnecte-toi, puis confirme avec un nouveau code et avec ta clé d’accès si tu en as configuré une.
+account.portal.keepitsigninagainthenconfirm = pour la conserver, connecte-toi de nouveau, puis confirme avec un nouveau code et avec ta clé d’accès si tu en as configuré une.
 
 account.portal.lastactive = · dernière activité
 
@@ -1020,7 +1020,7 @@ account.portal.restated20260501and = (repris le 2026-05-01) et
 
 account.portal.sayswhoelsecanseethemthereandwhy = indique qui d’autre peut les voir à cet endroit et pour quelle raison.
 
-account.portal.scoutacknowledgementsaved = confirmation pour scout enregistrée.
+account.portal.scoutacknowledgementsaved = accusé de réception scout enregistré.
 
 account.portal.scoutrequestreceived = demande d’accès scout reçue.
 
@@ -1034,7 +1034,7 @@ account.portal.setup = configurer
 
 account.portal.shown = (les plus récents).
 
-account.portal.signedin = · ouverture de session
+account.portal.signedin = · connecté
 
 account.portal.signin = se connecter
 
@@ -1042,7 +1042,7 @@ account.portal.signinkeepit = se connecter pour la conserver
 
 account.portal.sizedforonejournalwithcomputerand = prévu pour un journal avec un ordinateur et un téléphone.
 
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } peut approuver la demande parce qu’elle est liée à ta connexion. elle ne contient aucun élément de ton journal, seulement de quoi identifier la demande. ton autorisation est consignée.
+account.portal.solpbccanapproveitbecauseit = { $slot-1 } peut approuver la demande parce qu’elle est liée à ta connexion. elle n’est accompagnée d’aucun contenu de ton journal, seulement de quoi identifier la demande. ton autorisation est consignée.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } a reçu une demande d’activation du service { $service } pour ton journal. il reste désactivé jusqu’à ce que tu l’autorises.
 
@@ -1094,7 +1094,7 @@ account.portal.verifywithpasskey = vérifier avec la clé d’accès
 
 account.portal.verifywithpasskey2 = vérifier avec la clé d’accès
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = nous ne détenons jamais de copie lisible de ton journal et nous ne recueillons pas de numéro de téléphone. nous conservons sous forme chiffrée l’adresse réseau d’origine de chacune de tes sessions. cette page l’affiche sous forme abrégée. si tu paies un service, { $slot-1 } détient ta carte, le nom qui y figure et ton adresse de facturation. pour répondre à une question de facturation, un opérateur peut voir certains détails, comme la marque de la carte, ses quatre derniers chiffres, le nom et l’adresse de facturation dans le tableau de bord de { $slot-2 }. le portail des services et les services hébergés ne demandent jamais les données de ta carte à { $slot-3 } et ne les conservent jamais. la
+account.portal.weneverholdareadablecopyofyourjournalandwedont = nous ne détenons jamais de copie lisible de ton journal et nous ne recueillons pas de numéro de téléphone. nous conservons sous forme chiffrée l’adresse réseau d’origine de chacune de tes sessions. cette page l’affiche sous forme abrégée. si tu paies un service, { $slot-1 } détient ta carte, le nom qui y figure et ton adresse de facturation. pour répondre à une question de facturation, un opérateur peut voir certains détails, comme la marque de la carte, ses quatre derniers chiffres, le nom et l’adresse de facturation dans le tableau de bord de { $slot-2 }. le portail des services et les services hébergés ne demandent jamais les détails de ta carte à { $slot-3 } et ne les conservent jamais. la page
 
 account.portal.whatleavesyourdevice = ce qui quitte ton appareil
 
@@ -1106,7 +1106,7 @@ account.portal.whatwouldyoulikeuseitfor = à quoi voudrais-tu l’utiliser ? (
 
 account.portal.whatyoutoldusyouduse = l’usage que tu as indiqué
 
-account.portal.whereitgoes = où vont les données
+account.portal.whereitgoes = où ça va
 
 account.portal.yes = oui
 
@@ -1118,7 +1118,7 @@ account.portal.youallowed2 = tu as autorisé le service
 
 account.portal.youcanturnitofffromthejournalanytime = tu peux désactiver le service depuis ton journal à tout moment.
 
-account.portal.youneverhavepayusyourjournal = tu n’as aucune obligation de nous payer. ton journal peut faire sa réflexion sur ton ordinateur avec le modèle local, ou avec ton propre modèle. dans les deux cas, { $slot-1 } n’intervient pas. l’abonnement couvre uniquement le matériel de traitement confidentiel que { $slot-2 } exploite pour toi.
+account.portal.youneverhavepayusyourjournal = tu n’as aucune obligation de nous payer. ton journal peut faire sa réflexion sur ton propre ordinateur avec le modèle local, ou avec ton propre modèle. dans les deux cas, { $slot-1 } n’est pas sur le trajet. un abonnement ne sert qu’au matériel de traitement confidentiel que { $slot-2 } exploite pour toi.
 
 account.portal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé, rien qu’à toi.
 
@@ -1146,7 +1146,7 @@ account.reclaim.downloadagain = le télécharger de nouveau
 
 account.reclaim.empty = aucune sauvegarde chiffrée n’est conservée pour l’adresse e-mail que tu as confirmée. une sauvegarde est conservée uniquement si la connexion a été fermée par e-mail seul, ou avec une clé d’accès ajoutée après le début de cette sauvegarde, et pour 30 jours seulement.
 
-account.reclaim.emptyclosing = si la fermeture de cette connexion a commencé il y a moins de 72 heures, elle est encore ouverte. ses sauvegardes n’apparaîtront ici qu’après sa fermeture. reviens après la fermeture ou connecte-toi pour la conserver :
+account.reclaim.emptyclosing = si la fermeture de cette connexion a commencé il y a moins de 72 heures, cette connexion n’est pas encore fermée. ses sauvegardes n’apparaîtront ici qu’après sa fermeture. reviens après la fermeture ou connecte-toi pour la conserver :
 
 account.reclaim.errexpired = la confirmation de ton adresse e-mail a expiré. confirme-la de nouveau pour continuer.
 
@@ -1162,13 +1162,13 @@ account.reclaim.getaccess = télécharger le fichier d’accès
 
 account.reclaim.getaccessaria = télécharger un fichier d’accès à la sauvegarde chiffrée du journal { $instanceId }
 
-account.reclaim.keepbody = après la restauration, connecte-toi ici avec l’adresse e-mail d’origine dans le navigateur de l’ordinateur où tu as restauré le journal. souscris un abonnement à la sauvegarde chiffrée pour cette connexion. confirme de nouveau ton adresse e-mail sur cette page. dans les 10 minutes qui suivent, active la sauvegarde chiffrée depuis le journal restauré. les sauvegardes reprennent depuis ce journal et conservent l’historique de la sauvegarde récupérée. l’ancienne connexion et sa facturation restent closes.
+account.reclaim.keepbody = après la restauration, connecte-toi ici avec l’adresse e-mail d’origine dans le navigateur de l’ordinateur où tu as restauré le journal. souscris un abonnement à la sauvegarde chiffrée pour cette connexion. confirme de nouveau ton adresse e-mail sur cette page. dans les 10 minutes qui suivent, active la sauvegarde chiffrée depuis le journal restauré. la sauvegarde conservée reprend alors depuis le journal restauré, avec son historique. l’ancienne connexion et sa facturation restent closes.
 
 account.reclaim.keepsummary = continuer à utiliser cette sauvegarde chiffrée (facultatif)
 
 account.reclaim.keystays = la copie reste chiffrée et seule sa clé de récupération permet de l’ouvrir. tu saisis la clé sur ton ordinateur. elle ne parvient donc jamais à { $slot-1 }.
 
-account.reclaim.landinglink = récupérer une sauvegarde chiffrée après la fermeture d’une connexion
+account.reclaim.landinglink = récupérer une sauvegarde chiffrée d’une connexion fermée
 
 account.reclaim.lead = si une connexion est fermée par e-mail seul, ou avec une clé d’accès ajoutée après le début d’une sauvegarde, { $slot-1 } conserve cette sauvegarde chiffrée pendant 30 jours. pour la récupérer, confirme une adresse e-mail associée à cette connexion.
 
@@ -1186,7 +1186,7 @@ account.reclaim.step2 = dans un terminal, place-toi dans le dossier du fichier d
 
 account.reclaim.step3 = restaure ensuite le dossier de ton journal depuis cette copie. quand restic demande un mot de passe, saisis la clé de récupération de la sauvegarde en majuscules et sans espaces.
 
-account.reclaim.step4 = une fois le journal installé, définis-le comme ton journal. à l’intérieur de ce dossier, ton journal se trouve sous le chemin qu’il avait sur l’ancien ordinateur. ajoute donc le reste de ce chemin après le dernier / avant d’exécuter la commande. sur mac, ouvre le terminal avec "open admin terminal" dans le menu journal de l’app journal, puis place-toi dans le dossier du fichier d’accès avant d’exécuter la commande.
+account.reclaim.step4 = une fois le journal installé, définis-le comme ton journal. à l’intérieur de ce dossier, ton journal se trouve sous le chemin qu’il avait sur l’ancien ordinateur. ajoute donc le reste de ce chemin après le dernier / avant d’exécuter la commande. sur mac, ouvre le terminal avec "ouvrir le terminal d’administration" dans le menu journal de l’app journal, puis place-toi dans le dossier du fichier d’accès avant d’exécuter la commande.
 
 account.reclaim.stepsheading = enregistrer la sauvegarde sur un ordinateur
 
@@ -1204,7 +1204,7 @@ account.renewal.thankyouforyourservicesubscription = merci d’avoir souscrit un
 
 account.renewal.thankyoufromjer = merci, de la part de jer
 
-account.renewal.weappreciateyoubeingapartofourmissiontogivee = merci de contribuer à notre mission : offrir à chacun un endroit sûr pour ses souvenirs numériques.
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = nous apprécions que tu fasses partie de notre mission : offrir à chacun un endroit sûr pour ses souvenirs numériques.
 
 account.renewal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé, rien qu’à toi.
 
@@ -1284,7 +1284,7 @@ account.services.backupretentionscout = gratuit tant que ton accès scout est ap
 
 account.services.billing = facturation
 
-account.services.blindbyconstruction = conçu pour ne pas pouvoir lire le trafic
+account.services.blindbyconstruction = aveugle par construction
 
 account.services.builtin = intégré
 
@@ -1302,7 +1302,7 @@ account.services.complimentaryforapprovedscoutsturniton = gratuit avec un accès
 
 account.services.complimentarywhileyoureanapprovedscout2 = gratuit tant que ton accès scout est approuvé.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = des GPU confidentiels dans { $slot-1 }, exploités par { $slot-2 }. le cloisonnement matériel empêche l’hébergeur cloud d’accéder à ce qui est traité. le modèle qui y tourne est celui de { $slot-3 }. aucun fournisseur d’IA tiers n’intervient.
+account.services.confidentialgpusinmicrosoftazurethatsol = des GPU confidentiels dans { $slot-1 }, exploités par { $slot-2 }. le cloisonnement matériel exclut l’hébergeur cloud de ce qui est traité. le modèle qui y tourne est celui de { $slot-3 }. aucun fournisseur d’IA tiers n’est sur le trajet.
 
 account.services.confidentialprocessing = traitement confidentiel
 
@@ -1316,13 +1316,13 @@ account.services.confidentialprocessingisavailabletoapprovedsco = le traitement 
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = le traitement confidentiel est gratuit tant que ton accès scout est approuvé. active-le depuis ton journal.
 
-account.services.confidentialprocessingoffyourdeviceonconfidential = traitement confidentiel hors de ton appareil, sur du matériel confidentiel.
+account.services.confidentialprocessingoffyourdeviceonconfidential = traitement confidentiel hors de ton appareil, sur du matériel de traitement confidentiel.
 
 account.services.confidentialprocessingsends = le traitement confidentiel envoie
 
 account.services.confidentialprocessingsends2 = le traitement confidentiel envoie
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = le traitement confidentiel envoie ta réflexion hors de ton appareil. il n’envoie jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement. aucun fournisseur d’IA tiers n’intervient.
+account.services.confidentialprocessingsendsyourthinkingoffyour = le traitement confidentiel envoie ta réflexion hors de ton appareil. il n’envoie jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel de traitement confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement. aucun fournisseur d’IA tiers n’intervient.
 
 account.services.confirmscoutcovenant = confirmer l’engagement scout
 
@@ -1360,7 +1360,7 @@ account.services.howitworks = comment ça marche
 
 account.services.ifyourerestoringajournalreturntoitandstartther = si tu restaures un journal, retournes-y et relance la restauration. tu saisiras de nouveau ta clé de récupération.
 
-account.services.ifyourjournalcantverifyservice = si ton journal ne peut pas vérifier le service, la transcription reste en attente sur ton appareil. elle ne part jamais ailleurs et ne bascule jamais vers une autre solution sans t’en informer.
+account.services.ifyourjournalcantverifyservice = si ton journal ne peut pas vérifier le service, la transcription reste en attente sur ton appareil. elle ne part jamais ailleurs et ne bascule jamais en silence vers une autre solution.
 
 account.services.iunderstand = je comprends
 
@@ -1372,13 +1372,13 @@ account.services.keptfornothing = rien de conservé
 
 account.services.keptfornothing2 = rien de conservé
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = quittent ton appareil. quand le réglage audio est activé (par défaut), tes enregistrements audio à transcrire partent aussi. cela vaut même pour un appareil dont tu as désactivé l’audio : ses enregistrements commencent à partir le jour où tu réactives l’audio. désactive ce réglage à tout moment dans l’app de réflexion du journal, dans la section du traitement confidentiel. la parole est alors transcrite sur ton appareil. ton journal lui-même ne quitte jamais l’appareil où il fonctionne. aucune empreinte vocale ni aucun profil de locuteur ne sont créés sur le service. les données sont traitées par un modèle que { $slot-1 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé, personne ne l’examine et rien ne sert à l’entraînement.
+account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = quittent ton appareil. quand le réglage audio est activé (par défaut), tes enregistrements audio à transcrire partent aussi. cela vaut même pour un appareil dont tu as désactivé l’audio : ses enregistrements commencent à partir le jour où tu réactives l’audio. désactive ce réglage à tout moment dans l’app de réflexion du journal, dans la section du traitement confidentiel. la parole est alors transcrite sur ton appareil. ton journal lui-même ne quitte jamais l’appareil où il fonctionne. aucune empreinte vocale ni aucun profil de locuteur ne sont créés sur le service. ce contenu est traité par un modèle que { $slot-1 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé, personne ne l’examine et rien ne sert à l’entraînement.
 
-account.services.modelissameeitherwayparakeettdt = dans les deux cas, le modèle est le même : parakeet-tdt-0.6b-v3, la même génération de parakeet que celle que l’app solstone utilise sur ton appareil. ton journal vérifie l’identité du modèle servi. il n’y a pas de formule premium et aucun élément n’est réservé au service.
+account.services.modelissameeitherwayparakeettdt = dans les deux cas, le modèle est le même : parakeet-tdt-0.6b-v3, la même génération de parakeet que celle que l’app solstone utilise sur ton appareil. ton journal vérifie l’identité du modèle servi. il n’y a pas de formule premium : rien n’est retenu pour le service.
 
-account.services.modelsolpbcrunsitselfnothird = un modèle que { $slot-1 } exploite directement. aucun fournisseur d’IA tiers n’intervient.
+account.services.modelsolpbcrunsitselfnothird = un modèle que { $slot-1 } exploite directement. aucun fournisseur d’IA tiers n’est sur le trajet.
 
-account.services.modelsolpbcrunsitselfwithno = un modèle que { $slot-1 } exploite directement, sans fournisseur d’IA tiers. il tourne sur des GPU confidentiels dans { $slot-2 }, exploités par { $slot-3 }. le cloisonnement matériel empêche l’hébergeur cloud d’accéder à ce qui est traité.
+account.services.modelsolpbcrunsitselfwithno = un modèle que { $slot-1 } exploite directement, sans fournisseur d’IA tiers sur le trajet. il tourne sur des GPU confidentiels dans { $slot-2 }, exploités par { $slot-3 }. le cloisonnement matériel exclut l’hébergeur cloud de ce qui est traité.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }le traitement confidentiel est disponible pour cette connexion
 
@@ -1390,9 +1390,9 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }ton pai
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }ton réseau privé est actif
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement, sans fournisseur d’IA tiers.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel de traitement confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement, sans fournisseur d’IA tiers.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé · personne ne l’examine · rien ne sert à l’entraînement.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel de traitement confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé · personne ne l’examine · rien ne sert à l’entraînement.
 
 account.services.noanalyticsandnotrackingsignin = aucune analyse d’usage ni aucun suivi. connecte-toi uniquement pour gérer ce que tu as activé. solstone lui-même ne te demande jamais de te connecter.
 
@@ -1414,17 +1414,17 @@ account.services.notcovered2 = non couvert
 
 account.services.notifications = notifications
 
-account.services.notificationsarebuiltintoappturnthem = les notifications sont intégrées à l’app. active-les ou désactive-les par appareil dans l’app.
+account.services.notificationsarebuiltintoappturnthem = les notifications sont intégrées à l’app. active-les ou désactive-les par appareil dans l’app, pas ici.
 
 account.services.notificationscomewithsolstonefreewithno = les notifications sont incluses gratuitement dans solstone, sans service hébergé à activer. active-les par appareil et choisis ce qui te parvient.
 
-account.services.notificationsreachyouonyourdeviceswhen = tes appareils t’envoient une notification quand quelque chose mérite un coup d’œil. c’est un bref aperçu, jamais le contenu complet.
+account.services.notificationsreachyouonyourdeviceswhen = les notifications t’arrivent sur tes appareils quand quelque chose mérite un coup d’œil : une brève alerte, jamais la chose en entier.
 
 account.services.notificationsreachyouwhentheressomething = tu reçois une notification quand quelque chose mérite un coup d’œil.
 
 account.services.notnow = pas maintenant
 
-account.services.nottrackingsurface = sans suivi
+account.services.nottrackingsurface = pas une surface de suivi
 
 account.services.off = désactivé
 
@@ -1504,7 +1504,7 @@ account.services.scouts = scouts
 
 account.services.services = services
 
-account.services.serviceturnsspeechtextinmemoryon = le service transcrit la parole en mémoire vive sur du matériel confidentiel exploité par { $slot-1 }, puis renvoie la transcription à ton journal. rien n’est écrit ni conservé, personne ne l’examine et rien ne sert à l’entraînement.
+account.services.serviceturnsspeechtextinmemoryon = le service transcrit la parole en mémoire vive sur du matériel de traitement confidentiel exploité par { $slot-1 }, puis renvoie la transcription à ton journal. rien n’est écrit ni conservé, personne ne l’examine et rien ne sert à l’entraînement.
 
 account.services.sessionspasskeysandemailaddresses = sessions, clés d’accès et adresses e-mail.
 
@@ -1514,15 +1514,15 @@ account.services.signinenable = se connecter pour activer
 
 account.services.solpbcdeletedthatcopy = , { $slot-1 } a supprimé cette copie.
 
-account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserve une copie chiffrée de ton journal pour toi. ton appareil la chiffre avant l’envoi. personne d’autre que toi ne peut donc la lire.
+account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserve une copie chiffrée de ton journal pour toi. elle est chiffrée sur ton appareil avant d’en partir. personne d’autre que toi ne peut donc la lire.
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } exploite un relais qui ne peut pas lire le trafic, pour que tes appareils restent accessibles quand ils sont en veille ou hors de chez toi.
 
-account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } exploite un relais qui ne peut pas lire le trafic. tes appareils restent ainsi accessibles quand tu es ailleurs ou que tu dors. ton réseau privé s’étend partout où se trouvent tes appareils. exploité par { $slot-2 }.
+account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } exploite un relais qui ne peut pas lire le trafic. tes appareils restent ainsi joignables quand tu es hors de chez toi ou que tu dors. ton réseau privé s’étend partout où se trouvent tes appareils. exploité par { $slot-2 }.
 
 account.services.solpbcrunssolstonemerelayin = { $slot-1 } exploite le relais { $slot-2 } entre les deux. ton agent peut ainsi trouver ton journal sans que tu aies à exploiter quoi que ce soit toi-même. le service est désactivé jusqu’à ce que tu l’actives. tu peux le désactiver depuis ton journal à tout moment.
 
-account.services.solpbcsownmodel = le modèle de { $slot-1 }
+account.services.solpbcsownmodel = le propre modèle de { $slot-1 }
 
 account.services.solstoneservices = services solstone
 
@@ -1534,9 +1534,9 @@ account.services.telluswhatyoureseeingor = dis-nous ce que tu vois ou signale un
 
 account.services.terms2 = conditions
 
-account.services.testerprogramapprovedscoutscanenableconfidential = le programme de test. avec un accès scout approuvé, tu peux activer le traitement confidentiel.
+account.services.testerprogramapprovedscoutscanenableconfidential = le programme de test. les scouts approuvés peuvent activer le traitement confidentiel.
 
-account.services.testerprogramconfidentialprocessingiscomplimentary = le programme de test. le traitement confidentiel est gratuit avec un accès scout approuvé.
+account.services.testerprogramconfidentialprocessingiscomplimentary = le programme de test. le traitement confidentiel est gratuit pour les scouts approuvés.
 
 account.services.textandimagesthatgomodelfor = le texte et les images envoyés à un modèle pour être traités. quand le réglage audio est activé (par défaut), tes enregistrements audio à transcrire partent aussi.
 
@@ -1546,9 +1546,9 @@ account.services.thepublicrecordispermanent2 = la trace publique est permanente
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = le relais laisse passer des octets chiffrés qu’il ne peut pas lire. { $slot-1 } l’exploite, mais
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } cette conception ne laisse aucune clé à révéler. cela tient à son fonctionnement même.
+account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } il n’y a aucune clé à révéler, par conception et non par promesse.
 
-account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = voici les services facultatifs que { $slot-1 } exploite pour toi. active-les quand ils t’aident et désactive-les quand tu veux. tu n’as besoin d’aucun d’eux pour utiliser solstone.
+account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = voici les services facultatifs que { $slot-1 } exploite pour toi. actives-en un quand il t’aide et désactive-le quand tu veux. tu n’as besoin d’aucun d’eux pour utiliser solstone.
 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = ces services sont facultatifs. active-les quand ils t’aident et désactive-les quand tu veux. aucun n’est nécessaire.
 
@@ -1558,13 +1558,13 @@ account.services.thetextandimagesthatgotoamodelforprocessing = le texte et les i
 
 account.services.thinkingleaves = la réflexion quitte l’appareil
 
-account.services.thinkoffyourdeviceonconfidentialhardware = effectue la réflexion hors de ton appareil sur du matériel confidentiel exploité par { $slot-1 }. le service ne conserve aucun contenu des prompts ni des réponses.
+account.services.thinkoffyourdeviceonconfidentialhardware = effectue la réflexion hors de ton appareil sur du matériel de traitement confidentiel exploité par { $slot-1 }. le service ne conserve aucun contenu des prompts ni des réponses.
 
 account.services.torequestaccess = pour demander l’accès.
 
-account.services.transcribeaudioonserviceswitchlivesin = le réglage "transcribe audio on the service" se trouve dans l’app de réflexion du journal, dans la section du traitement confidentiel. il est activé pendant l’utilisation du traitement confidentiel. tu peux le désactiver à tout moment et la désactivation prend effet dès que la transcription en cours est terminée.
+account.services.transcribeaudioonserviceswitchlivesin = le réglage "transcrire l’audio sur le service" se trouve dans l’app de réflexion du journal, dans la section du traitement confidentiel. il est activé pendant l’utilisation du traitement confidentiel. tu peux le désactiver à tout moment et la désactivation prend effet dès que la transcription en cours est terminée.
 
-account.services.transcribeaudioonserviceswitchlivesin2 = le réglage "transcribe audio on the service" se trouve dans l’app de réflexion du journal.
+account.services.transcribeaudioonserviceswitchlivesin2 = le réglage "transcrire l’audio sur le service" se trouve dans l’app de réflexion du journal.
 
 account.services.turnitonfromyourjournal = active-le depuis ton journal
 
@@ -1586,7 +1586,7 @@ account.services.useyourdevicesigninwithouttyping = utilise ton appareil pour te
 
 account.services.wecouldntdecryptyouremailaddress = nous n’avons pas pu déchiffrer ton adresse e-mail. ta session est toujours ouverte.
 
-account.services.whatanagentgets = ce à quoi un agent peut accéder
+account.services.whatanagentgets = ce qu’un agent obtient
 
 account.services.whatdoesnt = ce qui ne quitte pas ton appareil
 
@@ -1600,7 +1600,7 @@ account.services.whatsolpbcholdsforyoursign = ce que { $slot-1 } détient pour t
 
 account.services.whatsolpbcholdsforyoursign2 = ce que { $slot-1 } détient pour ta connexion.
 
-account.services.whatyoupayforandwhenit = ce que tu paies et les dates de renouvellement.
+account.services.whatyoupayforandwhenit = ce que tu paies, et quand cela se renouvelle.
 
 account.services.whenconfidentialprocessingison = quand le traitement confidentiel est activé,
 
@@ -1610,11 +1610,11 @@ account.services.whereyoumanageit = où gérer le service
 
 account.services.year = par an
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. avec cette connexion, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
 
 account.services.yougetshortheadsuponyour = tu reçois une brève notification sur ton téléphone ou ton ordinateur portable. elle ne contient jamais le contenu lui-même.
 
-account.services.youneverhavepayusbringyour = tu n’as aucune obligation de nous payer. utilise gratuitement ton propre bucket (backblaze b2, s3 ou tout autre bucket) en le configurant depuis ton journal. ce service couvre uniquement le stockage que { $slot-1 } exploite pour toi.
+account.services.youneverhavepayusbringyour = tu n’as aucune obligation de nous payer. apporte ton propre bucket (backblaze b2, s3 ou n’importe quel bucket) gratuitement, en le configurant depuis ton journal. ce service couvre uniquement le stockage que { $slot-1 } exploite pour toi.
 
 account.services.youneverhavepayusonyour = tu n’as aucune obligation de nous payer. sur ton propre réseau (le même wifi ou ton propre vpn), l’accès à ton journal reste gratuit. ce service couvre uniquement le relais que { $slot-1 } exploite pour toi.
 
@@ -1628,7 +1628,7 @@ account.services.yourchoice = ton choix
 
 account.services.yourjournaldoeschecking = ton journal effectue la vérification
 
-account.services.yourjournaldoesntneedsolpbctobereachableatunne = ton journal peut être accessible sans { $slot-1 }. un tunnel qui laisse simplement passer les octets fonctionne dès aujourd’hui sans intervention de notre part, que tu le loues ou que tu exploites ton propre tunnel sur une machine que tu contrôles.
+account.services.yourjournaldoesntneedsolpbctobereachableatunne = ton journal n’a pas besoin de { $slot-1 } pour être joignable. un tunnel qui ne fait que laisser passer les octets fonctionne aujourd’hui, sans rien de nous sur le trajet, que tu le loues ou que tu fasses tourner le tien sur une machine que tu contrôles.
 
 account.services.yourjournalgetsanaddressontheinternetanagentsr = ton journal reçoit une adresse sur internet. les requêtes d’un agent sont chiffrées jusqu’à ton journal et ne sont ouvertes que là. { $slot-1 } exploite le relais entre les deux et ne peut pas lire ce qui y passe. ce que { $slot-2 } peut voir est indiqué dans la
 
@@ -1640,9 +1640,9 @@ account.services.yourjournalmustverifyservicebeforeanything3 = ton journal doit 
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = ton journal doit vérifier le service avant tout envoi. s’il n’y parvient pas, il n’envoie rien.
 
-account.services.yourjournalsagentsappworkswith = l’app agents de ton journal fonctionne avec ton propre mode de connexion ou avec { $slot-1 }. { $slot-2 } est l’adresse, et l’app agents te permet de gérer ce qui se connecte.
+account.services.yourjournalsagentsappworkswith = l’app agents de ton journal fonctionne avec ta propre route ou avec { $slot-1 }. { $slot-2 } est l’adresse, et l’app agents te permet de gérer ce qui se connecte.
 
-account.services.yourjournalstaysondeviceitruns = ton journal reste sur l’appareil où il fonctionne. les empreintes vocales et les profils de locuteurs sont calculés sur ton appareil et n’en sortent jamais. rien n’est transmis à un fournisseur d’IA tiers.
+account.services.yourjournalstaysondeviceitruns = ton journal reste sur l’appareil où il fonctionne. les empreintes vocales et les profils de locuteurs sont calculés sur ton appareil et n’en sortent jamais. rien ne part vers un fournisseur d’IA tiers.
 
 account.services.yourlastpaymentdidntgothrough = ton dernier paiement a échoué, donc le traitement confidentiel s’est arrêté. ouvre la gestion de la facturation pour régler le problème.
 
@@ -1656,7 +1656,7 @@ account.services.yourlastpaymentneedsattention = ton dernier paiement est à vé
 
 account.services.yourownbucketalwaysfree = ton propre bucket, toujours gratuit
 
-account.services.yourownmachineholdsprivatekeyand = ta propre machine détient la clé privée et termine le chiffrement. le relais ne peut donc lire aucun octet de ce qui le traverse. { $slot-1 } voit toutefois les adresses réseau depuis lesquelles ton journal et l’agent ont joint le relais, le fait qu’ils se sont connectés, à quel moment et quel volume de données est passé.
+account.services.yourownmachineholdsprivatekeyand = ta propre machine détient la clé privée et le chiffrement s’y termine. le relais ne peut donc lire aucun octet de ce qui le traverse. { $slot-1 } voit toutefois les adresses réseau depuis lesquelles ton journal et l’agent ont joint le relais, le fait qu’ils se sont rencontrés, à quel moment et quelle quantité est passée.
 
 account.services.yourownnetworkalwaysfree = ton propre réseau, toujours gratuit
 
@@ -1702,9 +1702,9 @@ account.signin.confirmotherdevicessignout = déconnecter tous les autres apparei
 
 account.signin.currentdevice = appareil actuel
 
-account.signin.devicesandphonescurrentlysignedinmanage = les appareils et téléphones dont la session est ouverte pour gérer tes services. tu peux les déconnecter. la session de cet appareil reste ouverte.
+account.signin.devicesandphonescurrentlysignedinmanage = les appareils et téléphones dont la session est ouverte pour gérer tes services. déconnecte ceux que tu veux. la session de l’appareil actuel reste ouverte.
 
-account.signin.devicesandphonessignedinrightnow = les appareils et téléphones dont la session est ouverte. tu peux les déconnecter.
+account.signin.devicesandphonessignedinrightnow = les appareils et téléphones dont la session est ouverte. déconnecte ceux que tu veux.
 
 account.signin.didntgetit = tu n’as rien reçu ?
 
@@ -1722,7 +1722,7 @@ account.signin.itexpires10minutesafterwesentit = { $slot-1 } il expire 10 minute
 
 account.signin.makeprimary = définir comme adresse principale
 
-account.signin.noanalyticsandnotrackingthisis = aucune analyse d’usage ni aucun suivi. c’est le seul endroit dans solstone où nous savons que c’est toi, et seulement après ta connexion.
+account.signin.noanalyticsandnotrackingthisis = aucune analyse d’usage ni aucun suivi. c’est le seul endroit dans solstone qui sache que c’est toi, et seulement après ta connexion.
 
 account.signin.noemailaddressesforyoursignin = aucune adresse e-mail pour ta connexion.
 
@@ -1730,7 +1730,7 @@ account.signin.notfound = introuvable
 
 account.signin.nothingatthisaddress = il n’y a rien à cette adresse.
 
-account.signin.openservicessolstoneapp = ouvre { $slot-1 }
+account.signin.openservicessolstoneapp = ouvrir { $slot-1 }
 
 account.signin.requestanewcode = demander un nouveau code
 
@@ -1834,7 +1834,7 @@ account.support.reply = répondre
 
 account.support.replycouldnotbeconfirmedfileswere = impossible de confirmer la réponse. les fichiers n’ont pas été envoyés.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } répondre ou choisir "J’ai encore besoin d’aide" annule cette action.
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } répondre ou choisir "J’ai encore besoin d’aide" annule cette suppression.
 
 account.support.request2 = demande #
 
@@ -1860,7 +1860,7 @@ account.support.servicestatuspage = page d’état des services
 
 account.support.showsitslatestcheckandanyincidentsolpbchaspost = indique sa dernière vérification et tout incident publié par { $slot-1 }.
 
-account.support.signinwithyouremailseeyour = connecte-toi avec ton adresse e-mail pour voir tes demandes d’assistance. nous t’enverrons un code par e-mail.
+account.support.signinwithyouremailseeyour = connecte-toi avec ton adresse e-mail pour voir ton assistance. nous t’enverrons un code par e-mail.
 
 account.support.somesenderdetailscouldnotberead = impossible de lire certains détails sur l’expéditeur.
 
@@ -1896,7 +1896,7 @@ account.support.tryagainin2 = réessaie dans
 
 account.support.unknownsender = expéditeur inconnu
 
-account.support.unreadableattachmentstate = état de la pièce jointe illisible
+account.support.unreadableattachmentstate = état illisible de la pièce jointe
 
 account.support.unreadablestatus = état illisible
 
@@ -1918,7 +1918,7 @@ account.support.wecouldntloadactiverequeststry = nous n’avons pas pu charger l
 
 account.support.wecouldntloadclosedrequeststry = nous n’avons pas pu charger les demandes closes. réessaie.
 
-account.support.wecouldntloadyoursupportright = nous n’avons pas pu charger tes demandes d’assistance pour le moment. réessaie sous peu.
+account.support.wecouldntloadyoursupportright = nous n’avons pas pu charger ton assistance pour le moment. réessaie sous peu.
 
 account.support.weneedverifiedemailbeforeyoucan = il faut une adresse e-mail vérifiée pour ouvrir une demande.
 
@@ -1930,7 +1930,7 @@ account.support.youcanfollowitrighthere = { $slot-1 } tu peux la suivre ici mêm
 
 account.support.yourservices2 = tes services
 
-account.support.yoursupport = tes demandes d’assistance
+account.support.yoursupport = ton assistance
 
 account.support.yourversions = tes versions
 
@@ -1962,7 +1962,7 @@ account.transparency.approved = approuvé
 
 account.transparency.atmostoncealertsforsolstoneme = alertes émises au plus une fois pour les limites de capacité DNS de { $slot-1 }
 
-account.transparency.atmostonceclaimsforidentityfree = réservations d’émission au plus une fois pour le signal subscription.created sans identifiant
+account.transparency.atmostonceclaimsforidentityfree = réservations d’émission au plus une fois pour le signal subscription.created sans identité
 
 account.transparency.authenticationcapabilitymetadata = métadonnées sur les capacités d’authentification
 
@@ -2030,7 +2030,7 @@ account.transparency.downloadwhatsolpbcholds2 = télécharger ce que { $slot-1 }
 
 account.transparency.eachtimejournalaskedforbackupaccess = chaque demande d’accès à une sauvegarde par un journal, et si l’accès a été accordé
 
-account.transparency.eachtimejournalaskedforconfidentialprocessing = chaque demande de traitement confidentiel par un journal, et si elle a été acceptée
+account.transparency.eachtimejournalaskedforconfidentialprocessing = chaque demande de traitement confidentiel par un journal, et si le traitement a été accordé
 
 account.transparency.emailaddressesattachedyoursignin = adresses e-mail associées à ta connexion
 
@@ -2098,7 +2098,7 @@ account.transparency.managesignin2 = gérer la connexion
 
 account.transparency.method = méthode
 
-account.transparency.millisecondsclaimnotanexpiry = date de la réservation en millisecondes, sans correspondre à une expiration
+account.transparency.millisecondsclaimnotanexpiry = millisecondes de la réservation d’émission ; pas une expiration
 
 account.transparency.millisecondssinceunixepoch = millisecondes depuis l’origine Unix
 
@@ -2118,7 +2118,7 @@ account.transparency.on = le
 
 account.transparency.operationaldnsverificationstate = état de vérification du DNS opérationnel
 
-account.transparency.operatormarkerforsolpbctestsign = indicateur d’opération pour les connexions de test de { $slot-1 }
+account.transparency.operatormarkerforsolpbctestsign = repère d’opérateur pour les connexions de test de { $slot-1 }
 
 account.transparency.operatorserviceorinternalowneridentifier = identifiant de l’opérateur, du service ou du propriétaire interne
 
@@ -2166,7 +2166,7 @@ account.transparency.retainedattemptcount = nombre de tentatives conservé
 
 account.transparency.retainedbackupemptyobservation = constat conservé attestant que le stockage de la sauvegarde est vide
 
-account.transparency.retainedbackupsafetyobservation = date conservée à partir de laquelle la sauvegarde peut être supprimée sans risque
+account.transparency.retainedbackupsafetyobservation = date conservée à partir de laquelle la sauvegarde peut être supprimée
 
 account.transparency.retainedbillingdeletionattempttime = date conservée de la tentative de suppression des données de facturation
 
@@ -2228,7 +2228,7 @@ account.transparency.signintomanageyourservices = se connecter pour gérer tes s
 
 account.transparency.singlecapacityslotwithnoaccountid = emplacement de capacité unique sans identifiant de connexion, identifiant d’instance ni libellé
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } ne sait pas qui tu es, car tu n’as pas encore ouvert de session. sans connexion, il n’y a aucune ligne te concernant ici.
+account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } ne sait pas qui tu es, car tu n’as pas encore de connexion. sans connexion, il n’y a aucune ligne te concernant ici.
 
 account.transparency.solstonemeaddressheldforeachjournal = adresse { $slot-1 } conservée pour chaque journal. après la suppression, le nettoyage retire la copie DNS publique dans l’intervalle prévu de 15 minutes.
 
@@ -2244,7 +2244,7 @@ account.transparency.stripeinvoicereference = référence de facture { $slot-1 }
 
 account.transparency.stripesubscriptionreference = référence d’abonnement { $slot-1 }
 
-account.transparency.structureiscommitmentwhatweholdfor = l’engagement tient à la structure : ce que nous détenons pour une connexion figure ici. quand nous ne savons pas qui tu es, il n’y a rien à afficher.
+account.transparency.structureiscommitmentwhatweholdfor = la structure est l’engagement : ce que nous détenons pour une connexion figure ici. quand nous ne savons pas qui tu es, il n’y a rien à afficher.
 
 account.transparency.subscriptionsyouwithdrewfromwithin14days = abonnements pour lesquels tu as exercé ton droit de rétractation dans les 14 jours
 
@@ -2302,7 +2302,7 @@ account.transparency.wedonthaveanythingaboutyou = nous ne détenons aucune infor
 
 account.transparency.whenyouaskedforservicestartright = quand tu as demandé l’activation immédiate d’un service
 
-account.transparency.whetheritendedthesubscriptionthedayitwasmade = si la résiliation a mis fin à l’abonnement le jour de la demande
+account.transparency.whetheritendedthesubscriptionthedayitwasmade = si la résiliation a mis fin à l’abonnement le jour où elle a été faite
 
 account.transparency.whetheritendsattheendofthepaidperiod = si l’abonnement prend fin à la fin de la période payée
 
