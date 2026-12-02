@@ -818,7 +818,7 @@ account.portal.article8ofourarticlesofincorporation = हमारे articles o
 
 account.portal.articleiiiofthebylaws = bylaws का Article III
 
-account.portal.asoffturn = बंद दिखा रहा है, तो चालू करें
+account.portal.asoffturn = को बंद दिखा रहा है, तो
 
 account.portal.audio = ऑडियो
 
@@ -850,7 +850,7 @@ account.portal.continue = जारी रखें
 
 account.portal.couldnotturnon = { $service } चालू नहीं हो सका
 
-account.portal.couldnotturnon2 = चालू नहीं हो सका
+account.portal.couldnotturnon2 = चालू नहीं हो सका:
 
 account.portal.datatermsaccepted = डेटा की शर्तें स्वीकार की गईं
 
@@ -896,7 +896,7 @@ account.portal.ifyouhaveanactivepasskeyyou = अगर आपके पास �
 
 account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = अगर आपके पास चालू पासकी है, तो जारी रखने से पहले उसे भी सत्यापित करना होगा।
 
-account.portal.ifyourjournalstillshows = अगर आपका जर्नल अब भी इसे
+account.portal.ifyourjournalstillshows = अगर आपका जर्नल अब भी
 
 account.portal.itsonefilewhatsheld = आपके साइन-इन रिकॉर्ड के साथ जो डेटा रखा है, वह एक फ़ाइल में है। आपकी पहचान की पुष्टि के लिए हम ईमेल से एक कोड भेजेंगे। अगर आपके पास पासकी है, तो उससे भी पुष्टि करनी होगी।
 
@@ -928,7 +928,7 @@ account.portal.letsencryptaccount = Let's Encrypt खाता
 
 account.portal.linkyouusedmayhaveexpiredor = आपने जो लिंक इस्तेमाल किया, उसकी समय-सीमा खत्म हो गई हो सकती है या आपकी ईमेल सुरक्षा ने आपके पास पहुँचने से पहले उसे बदल दिया हो सकता है। आपकी सेवाओं पर कोई असर नहीं हुआ।
 
-account.portal.menu = मेन्यू
+account.portal.menu = मेनू
 
 account.portal.minuteago = { $count ->
     [one] { $count } मिनट पहले
@@ -939,7 +939,7 @@ account.portal.n6digitcode = 6 अंकों का कोड
 
 account.portal.n72hoursareupsothiscan = 72 घंटे बीत गए हैं, इसलिए अब इसे रोका नहीं जा सकता। { $slot-1 } आपके साइन-इन रिकॉर्ड के लिए रखा डेटा मिटा रहा है।
 
-account.portal.needsanactivesubscriptionbeforeitcanturnonyour = चालू होने के लिए चालू सदस्यता चाहिए। आपकी सहमति सहेज ली गई है। सदस्यता लें, फिर
+account.portal.needsanactivesubscriptionbeforeitcanturnonyour = को चालू होने के लिए सक्रिय सदस्यता चाहिए। आपकी सहमति सहेज ली गई है। सदस्यता लें, फिर
 
 account.portal.newest = सबसे नए
 
@@ -955,9 +955,9 @@ account.portal.off = बंद
 
 account.portal.on = चालू
 
-account.portal.onagainfromyourjournal = अपने जर्नल से फिर चालू करें।
+account.portal.onagainfromyourjournal = को अपने जर्नल से फिर चालू करें।
 
-account.portal.onagaininyourjournal = अपने जर्नल में फिर चालू करें।
+account.portal.onagaininyourjournal = को अपने जर्नल में फिर चालू करें।
 
 account.portal.onceyousigninthispagelists = साइन इन करने के बाद यह पेज आपके साइन-इन रिकॉर्ड के लिए { $slot-1 } के पास रखे हर तरह के रिकॉर्ड की सूची दिखाता है।
 
@@ -1079,7 +1079,7 @@ account.portal.turnsoffatperiodend = अवधि खत्म होने प�
 
 account.portal.unfinisheduploadscleared = अधूरे अपलोड हटा दिए गए
 
-account.portal.updateyourjournalonthecomputeritrunsonthenturn = जिस कंप्यूटर पर जर्नल चलता है, उस पर उसे अपडेट करें। फिर
+account.portal.updateyourjournalonthecomputeritrunsonthenturn = जिस कंप्यूटर पर जर्नल चलता है, उस पर उसे अपडेट करें, फिर
 
 account.portal.validfor = इतने समय तक मान्य
 
@@ -1135,9 +1135,9 @@ account.reclaim.copied = कॉपी हो गया
 
 account.reclaim.copy = कॉपी करें
 
-account.reclaim.costs = इसे फिर डाउनलोड करें
+account.reclaim.costs = बैकअप वापस पाना मुफ़्त है। इससे पुराना साइन-इन रिकॉर्ड या कोई सदस्यता फिर से नहीं खुलती।
 
-account.reclaim.downloadagain = बैकअप वापस पाना मुफ़्त है। इससे पुराना साइन-इन रिकॉर्ड या कोई सदस्यता फिर से नहीं खुलती।
+account.reclaim.downloadagain = इसे फिर डाउनलोड करें
 
 account.reclaim.empty = आपने जिस ईमेल पते की पुष्टि की, उसके लिए कोई एन्क्रिप्टेड बैकअप नहीं रखा गया है। बैकअप सिर्फ़ तब रखा जाता है जब साइन-इन रिकॉर्ड सिर्फ़ ईमेल से या बैकअप शुरू होने के बाद जोड़ी गई पासकी से बंद किया गया हो। वह भी सिर्फ़ 30 दिनों के लिए।
 
@@ -1181,7 +1181,7 @@ account.reclaim.step2 = टर्मिनल में पहुँच फ़�
 
 account.reclaim.step3 = फिर उस कॉपी से अपने जर्नल का फ़ोल्डर रीस्टोर करें। जब restic पासवर्ड माँगे, तो बैकअप की रिकवरी कुंजी बड़े अक्षरों में और खाली जगह के बिना डालें।
 
-account.reclaim.step4 = फिर जर्नल इंस्टॉल होने पर उसे अपना जर्नल बनाएँ। उस फ़ोल्डर के अंदर जर्नल उसी पाथ पर है जहाँ वह पुराने कंप्यूटर पर था। इसे चलाने से पहले आखिरी / के बाद उस पाथ का बाकी हिस्सा जोड़ें। Mac पर जर्नल ऐप के Journal मेन्यू में "open admin terminal" खोलें। कमांड चलाने से पहले पहुँच फ़ाइल वाले फ़ोल्डर में जाएँ।
+account.reclaim.step4 = फिर जर्नल इंस्टॉल होने पर उसे अपना जर्नल बनाएँ। उस फ़ोल्डर के अंदर जर्नल उसी पाथ पर है जहाँ वह पुराने कंप्यूटर पर था। इसे चलाने से पहले आखिरी / के बाद उस पाथ का बाकी हिस्सा जोड़ें। Mac पर जर्नल ऐप के Journal मेनू में "एडमिन टर्मिनल खोलें" चुनें। कमांड चलाने से पहले पहुँच फ़ाइल वाले फ़ोल्डर में जाएँ।
 
 account.reclaim.stepsheading = इसे कंप्यूटर पर सहेजें
 
@@ -1307,7 +1307,7 @@ account.services.confidentialprocessingisavailableapprovedscoutsena = गोप�
 
 account.services.confidentialprocessingisavailableapprovedscoutsena2 = गोपनीय प्रोसेसिंग उन लोगों के लिए उपलब्ध है जिन्हें scout की मंज़ूरी मिली है। उसे जर्नल से चालू करें।
 
-account.services.confidentialprocessingisavailabletoapprovedsco = गोपनीय प्रोसेसिंग उन लोगों के लिए उपलब्ध है जिन्हें scout की मंज़ूरी मिली है। इस साइन-इन रिकॉर्ड को अभी मंज़ूरी नहीं है। यहाँ जाएँ:
+account.services.confidentialprocessingisavailabletoapprovedsco = गोपनीय प्रोसेसिंग उन लोगों के लिए उपलब्ध है जिन्हें scout की मंज़ूरी मिली है। इस साइन-इन रिकॉर्ड को अभी मंज़ूरी नहीं है। पहुँच का अनुरोध करने के लिए
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = आपको scout की मंज़ूरी रहने तक गोपनीय प्रोसेसिंग मुफ़्त है। इसे अपने जर्नल से चालू करें।
 
@@ -1555,7 +1555,7 @@ account.services.thinkingleaves = विश्लेषण का काम ब�
 
 account.services.thinkoffyourdeviceonconfidentialhardware = अपने डिवाइस से बाहर, { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर विश्लेषण करें। सेवा किसी प्रॉम्प्ट या जवाब की सामग्री नहीं रखती।
 
-account.services.torequestaccess = पर पहुँच का अनुरोध करें।
+account.services.torequestaccess = पर जाएँ।
 
 account.services.transcribeaudioonserviceswitchlivesin = "सेवा पर ऑडियो को टेक्स्ट में बदलें" स्विच जर्नल के विश्लेषण ऐप में गोपनीय प्रोसेसिंग के विकल्प में है। गोपनीय प्रोसेसिंग इस्तेमाल होने पर यह चालू रहता है। इसे कभी भी बंद करने का विकल्प है। पहले से चल रहा काम पूरा होने पर बदलाव लागू होता है।
 
@@ -1815,7 +1815,7 @@ account.support.open = खुला
 
 account.support.openrequest = अनुरोध शुरू करें
 
-account.support.optionalopenaboutchoosecopyandpaste = ज़रूरी नहीं। "about" खोलें, "copy" चुनें और यहाँ पेस्ट करें।
+account.support.optionalopenaboutchoosecopyandpaste = ज़रूरी नहीं। "जानकारी" खोलें, "कॉपी करें" चुनें और यहाँ पेस्ट करें।
 
 account.support.optionalscreenshotslogs = स्क्रीनशॉट या लॉग (ज़रूरी नहीं)
 
@@ -1853,7 +1853,7 @@ account.support.sendattachmentsagain = अटैचमेंट फिर भे
 
 account.support.servicestatuspage = सेवा की स्थिति का पेज
 
-account.support.showsitslatestcheckandanyincidentsolpbchaspost = पर उसकी सबसे नई जाँच और { $slot-1 } की प्रकाशित घटनाएँ दिखती हैं।
+account.support.showsitslatestcheckandanyincidentsolpbchaspost = उसकी सबसे नई जाँच और { $slot-1 } की प्रकाशित घटनाएँ दिखाता है।
 
 account.support.signinwithyouremailseeyour = अपने सहायता अनुरोध देखने के लिए अपने ईमेल से साइन इन करें। हम आपको ईमेल से कोड भेजेंगे।
 
@@ -1929,11 +1929,11 @@ account.support.yoursupport = आपके सहायता अनुरोध
 
 account.support.yourversions = आपके वर्शन
 
-account.supportabout.yourversionsmustbetextpasteblock = वर्शन की जानकारी टेक्स्ट में होनी चाहिए। "about" से पूरा टेक्स्ट पेस्ट करें।
+account.supportabout.yourversionsmustbetextpasteblock = वर्शन का विवरण टेक्स्ट में होना चाहिए। "जानकारी" से पूरा ब्लॉक पेस्ट करें।
 
 account.supportdraft.recenterrorstatelines2 = हाल की त्रुटि या स्थिति की पंक्तियाँ:
 
-account.supportdraft.reportfrom2 = इस ऐप से रिपोर्ट{ $slot-1 }
+account.supportdraft.reportfrom2 = रिपोर्ट का स्रोत:{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = आपका ब्राउज़र इस रिपोर्ट को साइन इन करने तक सहेज नहीं सका। इसे नीचे से कॉपी करें और साइन इन करने के बाद सहायता में पेस्ट करें।
 
