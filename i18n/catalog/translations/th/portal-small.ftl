@@ -262,7 +262,7 @@ account.billing.nochargemade = ไม่มีการเรียกเก็�
 
 account.billing.nochargemadeyoucanturnon = ไม่มีการเรียกเก็บเงิน คุณเปิดข้อมูลสำรองที่เข้ารหัสได้ทุกเมื่อ
 
-account.billing.nochargemadeyoucanturnon2 = ไม่มีการเรียกเก็บเงิน คุณเปิดรีเลย์ได้ทุกเมื่อ การเข้าถึง journal ผ่านเครือข่ายของคุณเองไม่มีค่าใช้จ่ายเสมอ
+account.billing.nochargemadeyoucanturnon2 = ไม่มีการเรียกเก็บเงิน คุณเปิดรีเลย์ได้ทุกเมื่อ การเชื่อมต่อกับ journal ผ่านเครือข่ายของคุณเองไม่มีค่าใช้จ่ายเสมอ
 
 account.billing.nopaidserviceisonyoursign = ไม่มีบริการแบบชำระเงินในข้อมูลการลงชื่อเข้าใช้ของคุณ จึงไม่มีบริการที่จะต่ออายุ ทุกบริการเป็นตัวเลือก และบริการแบบชำระเงินแต่ละบริการจะแสดงราคาก่อนที่คุณจ่าย
 
@@ -338,7 +338,7 @@ account.closurebackup.reclaimlink = เรียกคืนข้อมูล�
 
 account.closurebackup.reviewheading = สิ่งที่จะปิดและเวลาที่ปิด
 
-account.closurebackup.reviewlead = บริการของคุณจะหยุดเมื่อคุณยืนยัน การลงชื่อเข้าใช้และการสมัครสมาชิกจะสิ้นสุดหลังจากนั้น 72 ชั่วโมง ก่อนถึงเวลานั้นคุณเลือกเก็บข้อมูลการลงชื่อเข้าใช้ไว้ได้
+account.closurebackup.reviewlead = บริการของคุณจะหยุดเมื่อคุณยืนยัน การลงชื่อเข้าใช้จะปิดและการสมัครสมาชิกใด ๆ จะสิ้นสุดหลังจากนั้น 72 ชั่วโมง ก่อนถึงเวลานั้นคุณเลือกเก็บข้อมูลการลงชื่อเข้าใช้ไว้ได้
 
 account.closurebackup.rowclosesat = ลบเมื่อปิดการลงชื่อเข้าใช้ ณ { $deadline }
 
@@ -402,7 +402,7 @@ account.deletion.entercodewejustemailedyou = ป้อนรหัสที่�
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = คุณมีเวลาเปลี่ยนใจ 72 ชั่วโมงนับจากที่ยืนยัน
 
-account.deletion.ifsolpbcrunsyourencryptedbackup = หาก { $slot-1 } ดำเนินการสำรองข้อมูลที่เข้ารหัสให้คุณ การปิดจะลบสำเนาที่เข้ารหัสในพื้นที่จัดเก็บของผู้ให้บริการด้วย แทนที่จะเก็บไว้ 30 วันหลังการสมัครสมาชิกสิ้นสุด หากคุณย้ายไฟล์สื่อไปไว้ในสำเนานั้น นั่นคือสำเนาเดียวของไฟล์สื่อและจะถูกลบถาวร ให้กู้คืนไปยังอุปกรณ์ของคุณก่อนยืนยัน
+account.deletion.ifsolpbcrunsyourencryptedbackup = หาก { $slot-1 } ดำเนินการสำรองข้อมูลที่เข้ารหัสให้คุณ การปิดจะลบสำเนาที่เข้ารหัสในพื้นที่จัดเก็บนั้นด้วย แทนที่จะเก็บไว้ 30 วันหลังการสมัครสมาชิกสิ้นสุด หากคุณย้ายไฟล์สื่อไปไว้ในสำเนานั้น นั่นคือสำเนาเดียวของไฟล์สื่อและจะหายไปถาวร ให้กู้คืนไปยังอุปกรณ์ของคุณก่อนยืนยัน
 
 account.deletion.ifyoudidntaskforthis = หากคุณไม่ได้ขอ คุณไม่ต้องทำอะไรกับอีเมลนี้
 
@@ -608,13 +608,13 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } ไม่ได้เ�
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ยังเก็บสำเนาที่เข้ารหัสไว้ให้คุณ ต้องเปิดข้อมูลสำรองที่เข้ารหัสจึงจะกู้คืนได้ { $slot-2 } จะลบสำเนานั้นหากคุณไม่เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง เมื่อเปิดแล้ว ให้กลับไปที่ journal และเริ่มกู้คืนอีกครั้ง คุณจะต้องป้อนคีย์กู้คืนอีกครั้ง
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } เก็บสำเนาของ journal ที่เข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว { $slot-2 } ไม่ได้เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ หากทำคีย์หาย จะไม่มีใครกู้คืนข้อมูลสำรองของคุณได้ รวมถึง { $slot-3 }
+account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } เก็บสำเนาของ journal ที่เข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว { $slot-2 } ไม่ได้เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ หากทำคีย์หาย จะไม่มีใครกู้คืนข้อมูลสำรองของคุณได้ แม้แต่ { $slot-3 }
 
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว { $slot-2 } เก็บสำเนาที่เข้ารหัสไว้ให้คุณมากกว่า 1 ชุด เลือกชุดที่จะกู้คืน
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว นี่คือสำเนาที่เข้ารหัสที่ { $slot-2 } เก็บไว้ให้คุณ:
 
-account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } ดำเนินการรีเลย์เพื่อให้คุณยังเข้าถึง journal ได้เมื่ออยู่นอกเครือข่ายของคุณเอง รีเลย์เพียงส่งต่อไบต์ที่เข้ารหัส { $slot-2 } อ่านข้อมูลที่ส่งผ่านไม่ได้ การเข้าถึง journal บนเครือข่ายของคุณเองไม่มีค่าใช้จ่ายและไม่ใช้รีเลย์
+account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } ดำเนินการรีเลย์เพื่อให้ journal ของคุณยังเชื่อมต่อได้เมื่ออยู่นอกเครือข่ายของคุณเอง รีเลย์เพียงส่งต่อไบต์ที่เข้ารหัส { $slot-2 } อ่านข้อมูลที่ส่งผ่านไม่ได้ การเชื่อมต่อกับ journal บนเครือข่ายของคุณเองไม่มีค่าใช้จ่ายและไม่ใช้รีเลย์
 
 account.enable.somethingdidntlookrightwiththat = ดูเหมือนว่าลิงก์นี้มีปัญหา
 
@@ -670,9 +670,9 @@ account.export.thissectioncouldnotbeincluded = เพิ่มส่วนนี
 
 account.export.thissectioncouldnotbeincludedcompletely = เพิ่มส่วนนี้ได้ไม่ครบ
 
-account.export.thissectioncouldnotbereached = เข้าถึงส่วนนี้ไม่ได้
+account.export.thissectioncouldnotbereached = เชื่อมต่อกับส่วนนี้ไม่ได้
 
-account.export.thissectioncouldnotbereachedin = เข้าถึงส่วนนี้ไม่ทันเวลา
+account.export.thissectioncouldnotbereachedin = เชื่อมต่อกับส่วนนี้ไม่ทันเวลา
 
 account.export.thissectionisnotconnectedrightnow = ส่วนนี้ยังไม่ได้เชื่อมต่อในขณะนี้
 
@@ -736,7 +736,7 @@ account.ownerexportpath.notfound = ไม่พบ
 
 account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = อ่านเนื้อหาข้อมูลสำรองที่เข้ารหัสจากที่นี่ไม่ได้ ไฟล์นี้มีข้อมูลการผูกข้อมูลสำรองที่เก็บไว้กับข้อมูลการลงชื่อเข้าใช้ของคุณ
 
-account.ownerexportretained.supportrequestssentwithoutanemailaddress = คำขอความช่วยเหลือที่ส่งโดยไม่ระบุอีเมลไม่สามารถเชื่อมกับข้อมูลการลงชื่อเข้าใช้นี้ได้
+account.ownerexportretained.supportrequestssentwithoutanemailaddress = คำขอความช่วยเหลือที่ส่งโดยไม่ระบุอีเมลเชื่อมกับข้อมูลการลงชื่อเข้าใช้นี้ไม่ได้
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = เนื้อหาของ journal อยู่ใน journal ของคุณ และไม่ได้เก็บไว้กับข้อมูลการลงชื่อเข้าใช้บริการนี้
 
@@ -776,7 +776,7 @@ account.passkey.signinrequired = ต้องลงชื่อเข้าใ�
 
 account.passkey.toomanyattemptstryagainlater = ลองหลายครั้งเกินไป ลองอีกครั้งในภายหลัง
 
-account.passkey.verifyitsyoubeforethischange = ยืนยันว่าเป็นคุณก่อนทำการเปลี่ยนแปลงนี้
+account.passkey.verifyitsyoubeforethischange = ยืนยันว่าเป็นคุณก่อนการเปลี่ยนแปลงนี้
 
 account.passkeyenroll.couldntaddpasskeytryagain2 = เพิ่มพาสคีย์ไม่ได้ ลองอีกครั้ง
 
@@ -834,7 +834,7 @@ account.portal.confidentialprocessingnocontentisretainedno = confidential proces
 
 account.portal.confirmitsyou = ยืนยันว่าเป็นคุณ
 
-account.portal.confirmitsyoufirstifservice = ยืนยันว่าเป็นคุณก่อน หากเข้าถึงข้อมูลส่วนของบริการใดไม่ได้ ไฟล์จะระบุว่าส่วนนั้นไม่สมบูรณ์
+account.portal.confirmitsyoufirstifservice = ยืนยันว่าเป็นคุณก่อน หากเชื่อมต่อกับส่วนของบริการใดไม่ได้ ไฟล์จะระบุว่าส่วนนั้นไม่สมบูรณ์
 
 account.portal.confirmyourdownload = ยืนยันการดาวน์โหลดของคุณ
 
@@ -858,7 +858,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = โดยตรงในแท็บเบราว์เซอร์ใหม่ แล้วขอรหัสใหม่
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = ไฟล์ดาวน์โหลดด้านล่างมีข้อมูลแต่ละประเภท รวมถึงคำขอความช่วยเหลือ แต่จะไม่รวมที่อยู่ IP ฉบับเต็ม รายละเอียดเบราว์เซอร์ฉบับเต็ม รวมถึงคีย์ รหัส และการตรวจสอบชั่วคราวที่ปกป้องการลงชื่อเข้าใช้ของคุณ
+account.portal.downloadbelowcarrieseachthemsupportrequests = ไฟล์ดาวน์โหลดด้านล่างมีข้อมูลแต่ละประเภท รวมถึงคำขอความช่วยเหลือ แต่จะไม่รวมที่อยู่ IP ฉบับเต็ม รายละเอียดเบราว์เซอร์ฉบับเต็ม และคีย์ รหัส และการตรวจสอบชั่วคราวที่ปกป้องการลงชื่อเข้าใช้ของคุณ
 
 account.portal.downloadfile = ดาวน์โหลดไฟล์
 
@@ -912,7 +912,7 @@ account.portal.lastpaymentdidntgothroughmanage = การชำระเงิ�
 
 account.portal.lastpaymentdidntgothroughmanage2 = การชำระเงินครั้งล่าสุดไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อแก้ไข หากการสมัครสมาชิกสิ้นสุด { $slot-1 } จะเก็บสำเนาที่เข้ารหัสของคุณไว้ 30 วัน
 
-account.portal.lastpaymentdidntgothroughreaching = การชำระเงินครั้งล่าสุดไม่สำเร็จ คุณยังเข้าถึง journal บนเครือข่ายของตัวเองได้ฟรี เปิดหน้าจัดการการเรียกเก็บเงินเพื่อแก้ไข
+account.portal.lastpaymentdidntgothroughreaching = การชำระเงินครั้งล่าสุดไม่สำเร็จ คุณยังเชื่อมต่อกับ journal บนเครือข่ายของตัวเองได้ฟรี เปิดหน้าจัดการการเรียกเก็บเงินเพื่อแก้ไข
 
 account.portal.lastpaymentdidntgothroughyour = การชำระเงินครั้งล่าสุดไม่สำเร็จ ที่อยู่จะยังสงวนไว้ให้คุณ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อแก้ไข
 
@@ -1156,7 +1156,7 @@ account.reclaim.keepbody = หลังจากกู้คืน ให้ล�
 
 account.reclaim.keepsummary = ใช้ข้อมูลสำรองที่เข้ารหัสนี้ต่อ (ไม่บังคับ)
 
-account.reclaim.keystays = สำเนานี้ยังเข้ารหัสอยู่และเปิดได้ด้วยคีย์กู้คืนของสำเนานี้เท่านั้น คุณป้อนคีย์บนคอมพิวเตอร์ของคุณ คีย์จึงไม่ถูกส่งถึง { $slot-1 }
+account.reclaim.keystays = สำเนานี้ยังเข้ารหัสอยู่และเปิดได้ด้วยคีย์กู้คืนของสำเนานี้เท่านั้น คุณป้อนคีย์บนคอมพิวเตอร์ของคุณ คีย์จึงไม่ไปถึง { $slot-1 }
 
 account.reclaim.landinglink = เรียกคืนข้อมูลสำรองที่เข้ารหัสจากการลงชื่อเข้าใช้ที่ปิดแล้ว
 
@@ -1176,7 +1176,7 @@ account.reclaim.step2 = ในเทอร์มินัล ให้ไปท�
 
 account.reclaim.step3 = จากนั้นกู้คืนโฟลเดอร์ journal ของคุณจากสำเนานั้น เมื่อ restic ขอรหัสผ่าน ให้ป้อนคีย์กู้คืนของข้อมูลสำรองเป็นตัวพิมพ์ใหญ่โดยไม่เว้นวรรค
 
-account.reclaim.step4 = จากนั้น เมื่อติดตั้ง journal แล้ว ให้ตั้งโฟลเดอร์ที่กู้คืนเป็น journal ของคุณ ภายในโฟลเดอร์นั้น journal อยู่ใต้พาธเดิมบนคอมพิวเตอร์เครื่องเก่า ให้เติมส่วนที่เหลือของพาธหลัง / ตัวสุดท้ายก่อนรันคำสั่งนี้ บน mac ให้เปิด "open admin terminal" จากเมนู journal ในแอป journal แล้วไปที่โฟลเดอร์ที่มีไฟล์สำหรับเข้าถึงก่อนรันคำสั่ง
+account.reclaim.step4 = จากนั้น เมื่อติดตั้ง journal แล้ว ให้ตั้งโฟลเดอร์ที่กู้คืนเป็น journal ของคุณ ภายในโฟลเดอร์นั้น journal อยู่ใต้พาธเดิมบนคอมพิวเตอร์เครื่องเก่า ให้เติมส่วนที่เหลือของพาธหลัง / ตัวสุดท้ายก่อนรันคำสั่งนี้ บน mac ให้รันจาก "เปิดเทอร์มินัลที่เปิดด้วยสิทธิ์ผู้ดูแลระบบ" ในเมนู journal ของแอป journal แล้วไปที่โฟลเดอร์ที่มีไฟล์สำหรับเข้าถึงก่อนรันคำสั่ง
 
 account.reclaim.stepsheading = บันทึกไว้ในคอมพิวเตอร์
 
@@ -1336,11 +1336,11 @@ account.services.encryptedbeforeitleaves = เข้ารหัสก่อน�
 
 account.services.firstturnedon = เปิดใช้ครั้งแรก
 
-account.services.freefromusyourjournalwalksyou = เราไม่คิดค่าบริการ journal จะแนะนำและตรวจสอบทีละขั้น คุณจึงเข้าถึง journal ได้จากที่อยู่บนโดเมนของคุณเอง โดยไม่ผ่าน { $slot-1 } คุณจ่ายค่าโดเมนและเซิร์ฟเวอร์ขนาดเล็กของคุณเอง ซึ่งรวมกันแล้วแพงกว่า { $slot-2 } ตั้งค่าในแอปเอเจนต์ใน journal ของคุณ
+account.services.freefromusyourjournalwalksyou = เราไม่คิดค่าบริการ journal จะแนะนำและตรวจสอบทีละขั้น คุณจึงเชื่อมต่อกับ journal ได้จากที่อยู่บนโดเมนของคุณเอง โดยไม่ผ่าน { $slot-1 } คุณจ่ายค่าโดเมนและเซิร์ฟเวอร์ขนาดเล็กของคุณเอง ซึ่งรวมกันแล้วแพงกว่า { $slot-2 } ตั้งค่าในแอปเอเจนต์ใน journal ของคุณ
 
 account.services.freewhileyoureanapprovedscout2 = ใช้งานฟรีตราบใดที่คุณเป็น scout ที่ได้รับอนุมัติ
 
-account.services.freewhileyoureanapprovedscoutonyourownnetworks = ใช้ฟรีตราบใดที่คุณเป็น scout ที่ได้รับอนุมัติ · การเข้าถึง journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ
+account.services.freewhileyoureanapprovedscoutonyourownnetworks = ใช้ฟรีตราบใดที่คุณเป็น scout ที่ได้รับอนุมัติ · การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ
 
 account.services.hardware = ฮาร์ดแวร์
 
@@ -1356,13 +1356,13 @@ account.services.iunderstand = เข้าใจแล้ว
 
 account.services.keepanencryptedcopyyourjournalsomewhere = เก็บสำเนาที่เข้ารหัสของ journal ไว้ในที่ปลอดภัย คุณอ่านได้เพียงคนเดียว
 
-account.services.keepanencryptedcopyyourjournalsomewhere2 = เก็บสำเนาที่เข้ารหัสของ journal ไว้ในที่ปลอดภัย ข้อมูลจะถูกเข้ารหัสบนอุปกรณ์ก่อนส่งออก คุณจึงอ่านได้เพียงคนเดียว
+account.services.keepanencryptedcopyyourjournalsomewhere2 = เก็บสำเนาที่เข้ารหัสของ journal ไว้ในที่ปลอดภัย ข้อมูลจะเข้ารหัสบนอุปกรณ์ของคุณก่อนส่งออก คุณจึงอ่านได้เพียงคนเดียว
 
 account.services.keptfornothing = ไม่เก็บข้อมูลไว้
 
 account.services.keptfornothing2 = ไม่เก็บข้อมูลไว้
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = ออกจากอุปกรณ์ของคุณ เมื่อเปิดสวิตช์เสียง (ค่าเริ่มต้น) ไฟล์เสียงสำหรับถอดเสียงจะถูกส่งไปด้วย ข้อนี้ใช้กับอุปกรณ์ที่คุณปิดเสียงไว้ด้วย เมื่อเปิดเสียงของอุปกรณ์นั้นอีกครั้ง ก็จะเริ่มส่งไฟล์เสียงตั้งแต่วันนั้น คุณปิดสวิตช์ได้ทุกเมื่อในแอปการคิดของ journal ในส่วน confidential แล้วอุปกรณ์ของคุณจะถอดเสียงเป็นข้อความเอง ตัว journal จะไม่ออกจากอุปกรณ์ที่รันอยู่ บริการจะไม่สร้างลายพิมพ์เสียงหรือโปรไฟล์ผู้พูด ข้อมูลจะประมวลผลบนโมเดลที่ { $slot-1 } รันเอง โดยไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง ไม่มีการเก็บเนื้อหา ไม่มีคนตรวจทาน และไม่มีการนำไปฝึกโมเดล
+account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = จะออกจากอุปกรณ์ของคุณ เมื่อเปิดสวิตช์เสียง (ค่าเริ่มต้น) ไฟล์เสียงสำหรับถอดเสียงก็จะส่งไปด้วย ข้อนี้ใช้กับอุปกรณ์ที่คุณปิดเสียงไว้ด้วย เมื่อเปิดเสียงของอุปกรณ์นั้นอีกครั้ง ก็จะเริ่มส่งไฟล์เสียงตั้งแต่วันนั้น คุณปิดสวิตช์ได้ทุกเมื่อในแอปการคิดของ journal ในตัวเลือก confidential processing แล้วอุปกรณ์ของคุณจะถอดเสียงเป็นข้อความเอง ตัว journal จะไม่ออกจากอุปกรณ์ที่รันอยู่ บริการจะไม่สร้างลายพิมพ์เสียงหรือโปรไฟล์ผู้พูด ข้อมูลจะประมวลผลบนโมเดลที่ { $slot-1 } รันเอง โดยไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง ไม่มีการเก็บเนื้อหา ไม่มีคนตรวจทาน และไม่มีการนำไปฝึกโมเดล
 
 account.services.modelissameeitherwayparakeettdt = ทั้งสองทางใช้โมเดลเดียวกันคือ parakeet-tdt-0.6b-v3 รุ่นเดียวกับ parakeet ที่แอป solstone ใช้บนอุปกรณ์ของคุณ journal ของคุณตรวจสอบตัวตนของโมเดลที่ให้บริการ ไม่มีระดับพรีเมียมและไม่มีส่วนใดสงวนไว้เฉพาะบริการนี้
 
@@ -1404,7 +1404,7 @@ account.services.notcovered2 = ไม่มีสิทธิ์ใช้
 
 account.services.notifications = การแจ้งเตือน
 
-account.services.notificationsarebuiltintoappturnthem = การแจ้งเตือนมีในแอป เปิดหรือปิดทีละอุปกรณ์ในแอป
+account.services.notificationsarebuiltintoappturnthem = การแจ้งเตือนมีในแอป เปิดหรือปิดทีละอุปกรณ์ในแอป ไม่ใช่ที่นี่
 
 account.services.notificationscomewithsolstonefreewithno = การแจ้งเตือนมากับ solstone ฟรี โดยไม่มีบริการโฮสต์ที่ต้องเปิด เปิดแยกบนอุปกรณ์แต่ละเครื่องและเลือกข้อมูลที่จะแจ้งถึงคุณ
 
@@ -1426,7 +1426,7 @@ account.services.on2 = เปิด
 
 account.services.onhardwaresolpbcruns = บนฮาร์ดแวร์ที่ { $slot-1 } ดำเนินการ
 
-account.services.onsamewifioroveryourown = เมื่ออยู่บน Wi-Fi เดียวกันหรือผ่าน vpn ของคุณเอง อุปกรณ์จะเข้าถึง journal โดยตรง โดยไม่มี { $slot-1 } อยู่ในเส้นทาง
+account.services.onsamewifioroveryourown = เมื่ออยู่บน Wi-Fi เดียวกันหรือผ่าน vpn ของคุณเอง อุปกรณ์จะเชื่อมต่อกับ journal โดยตรง โดยไม่มี { $slot-1 } อยู่ในเส้นทาง
 
 account.services.onyourdevices = บนอุปกรณ์ของคุณ
 
@@ -1458,9 +1458,9 @@ account.services.program = โครงการ
 
 account.services.rathernotrunbucketletsolpbc = ถ้าไม่อยากดูแลบักเก็ต ให้ { $slot-1 } เก็บสำเนาที่เข้ารหัสให้ในพื้นที่จัดเก็บที่ { $slot-2 } ดำเนินการ ข้อมูลจะเข้ารหัสบนอุปกรณ์ของคุณก่อน { $slot-3 } จึงเก็บเพียงชุดข้อมูลที่อ่านไม่ได้
 
-account.services.reachyourjournalfromyourphonefrom = เข้าถึง journal จากโทรศัพท์ได้ทุกที่ ผ่านเครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเข้าได้
+account.services.reachyourjournalfromyourphonefrom = เชื่อมต่อกับ journal จากโทรศัพท์ได้ทุกที่ ผ่านเครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเข้าได้
 
-account.services.reachyourjournalfromyourphoneyour = เข้าถึง journal จากโทรศัพท์หรือแล็ปท็อปได้ทุกที่ ผ่านเครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเข้าได้ เหมือน vpn สำหรับ solstone โดยเฉพาะ
+account.services.reachyourjournalfromyourphoneyour = เชื่อมต่อกับ journal จากโทรศัพท์หรือแล็ปท็อปได้ทุกที่ ผ่านเครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเข้าได้ เหมือน vpn สำหรับ solstone โดยเฉพาะ
 
 account.services.release = ยกเลิกการผูก
 
@@ -1506,9 +1506,9 @@ account.services.solpbcdeletedthatcopy = { $slot-1 } ลบสำเนานั
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } เก็บสำเนาที่เข้ารหัสของ journal ไว้ให้คุณ ข้อมูลจะเข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว
 
-account.services.solpbcrunsblindrelaysoyour = { $slot-1 } ดำเนินการรีเลย์ที่อ่านข้อมูลไม่ได้ เพื่อให้ยังเข้าถึงอุปกรณ์ได้เมื่ออยู่ในโหมดพักหรืออยู่นอกบ้าน
+account.services.solpbcrunsblindrelaysoyour = { $slot-1 } ดำเนินการรีเลย์ที่อ่านข้อมูลไม่ได้ เพื่อให้ยังเชื่อมต่อกับอุปกรณ์ได้เมื่ออยู่ในโหมดพักหรืออยู่นอกบ้าน
 
-account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } ดำเนินการรีเลย์ที่อ่านข้อมูลไม่ได้ อุปกรณ์จึงยังเข้าถึงได้เมื่อคุณอยู่นอกบ้านหรือนอนหลับ เครือข่ายส่วนตัวของคุณครอบคลุมทุกที่ที่อุปกรณ์ของคุณอยู่ ดำเนินการโดย { $slot-2 }
+account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } ดำเนินการรีเลย์ที่อ่านข้อมูลไม่ได้ อุปกรณ์จึงยังเชื่อมต่อได้เมื่อคุณอยู่นอกบ้านหรือนอนหลับ เครือข่ายส่วนตัวของคุณครอบคลุมทุกที่ที่อุปกรณ์ของคุณอยู่ ดำเนินการโดย { $slot-2 }
 
 account.services.solpbcrunssolstonemerelayin = { $slot-1 } ดำเนินการรีเลย์ { $slot-2 } เป็นตัวกลาง เอเจนต์จึงหา journal ของคุณได้โดยที่คุณไม่ต้องรันอะไรเอง บริการจะปิดอยู่จนกว่าคุณจะเปิด และคุณปิดจาก journal ได้ทุกเมื่อ
 
@@ -1552,7 +1552,7 @@ account.services.thinkoffyourdeviceonconfidentialhardware = ใช้การ�
 
 account.services.torequestaccess = เพื่อขอสิทธิ์เข้าถึง
 
-account.services.transcribeaudioonserviceswitchlivesin = สวิตช์ "ถอดเสียงบนบริการ" อยู่ในแอปการคิดของ journal ในส่วน confidential สวิตช์เปิดเมื่อใช้ confidential processing ปิดได้ทุกเมื่อ การปิดจะมีผลเมื่อถอดเสียงที่กำลังทำอยู่เสร็จ
+account.services.transcribeaudioonserviceswitchlivesin = สวิตช์ "ถอดเสียงบนบริการ" อยู่ในแอปการคิดของ journal ในตัวเลือก confidential processing สวิตช์เปิดเมื่อใช้ confidential processing ปิดได้ทุกเมื่อ การปิดจะมีผลเมื่อถอดเสียงที่กำลังทำอยู่เสร็จ
 
 account.services.transcribeaudioonserviceswitchlivesin2 = สวิตช์ "ถอดเสียงบนบริการ" อยู่ในแอปการคิดของ journal
 
@@ -1606,21 +1606,21 @@ account.services.yougetshortheadsuponyour = คุณได้รับการ
 
 account.services.youneverhavepayusbringyour = คุณไม่จำเป็นต้องจ่ายเงินให้เรา ใช้บักเก็ตของคุณเองฟรี (backblaze b2, s3 หรือบักเก็ตใดก็ได้) โดยตั้งค่าจาก journal ราคานี้ครอบคลุมเฉพาะพื้นที่จัดเก็บที่ { $slot-1 } ดำเนินการให้คุณ
 
-account.services.youneverhavepayusonyour = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเข้าถึง journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
+account.services.youneverhavepayusonyour = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
 
-account.services.youneverhavepayusyourjournal = คุณไม่จำเป็นต้องจ่ายเงินให้เรา journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เข้าถึงได้
+account.services.youneverhavepayusyourjournal = คุณไม่จำเป็นต้องจ่ายเงินให้เรา journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้
 
 account.services.youneverhavetopayus = คุณไม่จำเป็นต้องจ่ายเงินให้เรา
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเข้าถึง journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
+account.services.youneverhavetopayusonyourownnetworksamewifiory = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
 
 account.services.yourchoice = คุณเลือกได้
 
 account.services.yourjournaldoeschecking = journal ของคุณเป็นผู้ตรวจสอบ
 
-account.services.yourjournaldoesntneedsolpbctobereachableatunne = journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เข้าถึงได้ ทันเนลที่เพียงส่งต่อไบต์ใช้งานได้แล้วโดยไม่มีระบบของเราอยู่ในเส้นทาง ไม่ว่าคุณจะเช่าหรือรันเองบนเครื่องที่คุณควบคุม
+account.services.yourjournaldoesntneedsolpbctobereachableatunne = journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้ ทันเนลที่เพียงส่งต่อไบต์ใช้งานได้แล้วโดยไม่มีระบบของเราอยู่ในเส้นทาง ไม่ว่าคุณจะเช่าหรือรันเองบนเครื่องที่คุณควบคุม
 
-account.services.yourjournalgetsanaddressontheinternetanagentsr = journal ของคุณจะได้ที่อยู่บนอินเทอร์เน็ต คำขอจากเอเจนต์จะถูกเข้ารหัสไปยัง journal และเปิดอ่านได้ที่นั่นเท่านั้น { $slot-1 } ดำเนินการรีเลย์เป็นตัวกลางและอ่านข้อมูลที่ส่งผ่านไม่ได้ ข้อมูลที่ { $slot-2 } มองเห็นได้ระบุใน
+account.services.yourjournalgetsanaddressontheinternetanagentsr = journal ของคุณจะได้ที่อยู่บนอินเทอร์เน็ต คำขอจากเอเจนต์จะส่งแบบเข้ารหัสไปยัง journal และเปิดอ่านได้ที่นั่นเท่านั้น { $slot-1 } ดำเนินการรีเลย์เป็นตัวกลางและอ่านข้อมูลที่ส่งผ่านไม่ได้ ข้อมูลที่ { $slot-2 } มองเห็นได้ระบุใน
 
 account.services.yourjournalisencryptedonyourdevice = journal ของคุณเข้ารหัสบนอุปกรณ์ด้วยคีย์ที่คุณถือเพียงคนเดียว ผู้ที่เก็บสำเนาจะเห็นเพียงชุดข้อมูลที่อ่านไม่ได้
 
@@ -1640,13 +1640,13 @@ account.services.yourlastpaymentdidntgothrough2 = การชำระเงิ
 
 account.services.yourlastpaymentdidntgothrough3 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อให้ข้อมูลสำรองที่เข้ารหัสทำงานต่อ สำเนาที่เข้ารหัสของคุณยังปลอดภัยระหว่างที่คุณแก้ไข
 
-account.services.yourlastpaymentdidntgothrough4 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อให้ยังเข้าถึงเครือข่ายส่วนตัวขณะอยู่นอกบ้านได้ เครือข่ายของคุณเองยังใช้งานได้ฟรี
+account.services.yourlastpaymentdidntgothrough4 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อให้ยังเชื่อมต่อกับเครือข่ายส่วนตัวขณะอยู่นอกบ้านได้ เครือข่ายของคุณเองยังใช้งานได้ฟรี
 
 account.services.yourlastpaymentneedsattention = ตรวจสอบการชำระเงินครั้งล่าสุด
 
 account.services.yourownbucketalwaysfree = ใช้บักเก็ตของคุณเอง ฟรีเสมอ
 
-account.services.yourownmachineholdsprivatekeyand = เครื่องของคุณเองเก็บคีย์ส่วนตัวและเป็นปลายทางของการเข้ารหัส รีเลย์จึงอ่านข้อมูลที่ส่งผ่านไม่ได้แม้แต่ไบต์เดียว { $slot-1 } เห็นที่อยู่เครือข่ายที่ journal กับเอเจนต์ใช้เข้าถึงรีเลย์ เห็นว่าทั้งสองเชื่อมกันเมื่อใด และมีข้อมูลส่งผ่านเท่าไร
+account.services.yourownmachineholdsprivatekeyand = เครื่องของคุณเองเก็บคีย์ส่วนตัวและเป็นปลายทางของการเข้ารหัส รีเลย์จึงอ่านข้อมูลที่ส่งผ่านไม่ได้แม้แต่ไบต์เดียว { $slot-1 } เห็นที่อยู่เครือข่ายที่ journal กับเอเจนต์ใช้เชื่อมต่อกับรีเลย์ เห็นว่าทั้งสองเชื่อมกันเมื่อใด และมีข้อมูลส่งผ่านเท่าไร
 
 account.services.yourownnetworkalwaysfree = ใช้เครือข่ายของคุณเอง ฟรีเสมอ
 
@@ -1654,7 +1654,7 @@ account.services.yourprivatenetwork = เครือข่ายส่วนต
 
 account.services.yourprivatenetworkfromanywhere = เครือข่ายส่วนตัวของคุณจากทุกที่
 
-account.services.yourprivatenetworkreachyourjournalfrom = เครือข่ายส่วนตัวของคุณ ให้เข้าถึง journal จากทุกที่
+account.services.yourprivatenetworkreachyourjournalfrom = เครือข่ายส่วนตัวของคุณ ให้เชื่อมต่อกับ journal จากทุกที่
 
 account.services.yourscoutrequestisunderreview = กำลังตรวจทานคำขอเป็น scout ของคุณ
 
@@ -1870,7 +1870,7 @@ account.support.thisactiondoesnotmatchearlieraction = การดำเนิ�
 
 account.support.thisactionkeyisnotvalidreview = คีย์ของการดำเนินการนี้ใช้ไม่ได้ ตรวจทานการดำเนินการก่อนเริ่มรายการใหม่
 
-account.support.thisearlieractioncannolongerbe = ทำการดำเนินการก่อนหน้านี้ซ้ำไม่ได้แล้ว
+account.support.thisearlieractioncannolongerbe = ดำเนินการก่อนหน้านี้ซ้ำไม่ได้แล้ว
 
 account.support.thisearlieractionispermanentlysuppressedreview = ระงับการดำเนินการก่อนหน้านี้ถาวรแล้ว ตรวจทานการดำเนินการใหม่เพื่อทำต่อ
 
