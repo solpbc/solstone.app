@@ -118,7 +118,7 @@ site.brand.orangelogovstext = สีส้มสำหรับโลโก้�
 
 site.brand.ourpaletteisdefinedinhexfor = ชุดสีของเรากำหนดเป็นรหัส hex สำหรับงานพิมพ์ ให้แปลงจาก hex ในขั้นตอนที่มีการจัดการสี ใช้ hex เป็นค่าอ้างอิงเสมอ หากโรงพิมพ์ต้องใช้สีพิเศษ ให้เลือกจากปรู๊ฟเทียบกับรหัส hex เพราะไม่มีสี Pantone ตายตัวที่ให้สีตรงกับหน้าจอทุกประการ
 
-site.brand.pagewebsurfacebackgroundneveranicon = พื้นหลังหน้าเว็บ ใช้กับหน้าเว็บเท่านั้น
+site.brand.pagewebsurfacebackgroundneveranicon = พื้นหลังหน้าเว็บ / พื้นผิวเว็บ ห้ามใช้เป็นพื้นไอคอน
 
 site.brand.pdf = { $slot-1 }
 
@@ -188,13 +188,13 @@ site.brand.surfacecream = สีครีมสำหรับพื้นหน
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดมัน
+site.brand.thatsthewholestanceandit = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดผล
 
 site.brand.thebrandsystemthenumbersthecolors = ระบบแบรนด์ ตัวเลข สี เครื่องบอกเวลาจากดวงอาทิตย์ พื้นหลัง และแบบอักษร
 
 site.brand.thecreams = สีครีม
 
-site.brand.theinstallediconlookcreamsquirclebaked = เหมือนไอคอนแอปที่ติดตั้งแล้ว { $slot-1 } มีพื้นครีมทรงสี่เหลี่ยมมุมโค้งแบบ squircleในตัว (มุมโปร่งใส) ใช้กับสไลด์ เอกสาร { $slot-2 } งานทั่วไป
+site.brand.theinstallediconlookcreamsquirclebaked = เหมือนไอคอนแอปที่ติดตั้งแล้ว { $slot-1 } มีพื้นครีมทรงสี่เหลี่ยมมุมโค้งแบบ squircle ในตัว (มุมโปร่งใส) ใช้กับสไลด์ เอกสาร { $slot-2 } งานทั่วไป
 
 site.brand.thelogobesidesolstonewithnodomain = โลโก้อยู่ข้าง { $slot-1 }{ $slot-2 }{ $slot-3 } ไม่มีส่วนท้ายของโดเมน และขยายโลโก้ให้สมดุลกับเวิร์ดมาร์ก ใช้กับผนังรายชื่อผู้สนับสนุน ตารางรายชื่อพาร์ตเนอร์ หรือแถวโลโก้ที่แบบซ้อนด้านบนจะดูเบาเกินไปข้างชุดไอคอนและเวิร์ดมาร์กของแบรนด์อื่น แบบซ้อนใช้ { $slot-4 }.app{ $slot-5 } ส่วนแบบนี้ใช้วางข้างชื่อแบรนด์อื่นโดยไม่แสดงโดเมน
 
@@ -598,7 +598,7 @@ site.brandlogo.tipminusringcenter = รัศมีถึงปลายลบ�
 
 site.brandlogo.tipsat36intervalsmakeoneregular = ปลายที่เว้นช่วง 36° ประกอบเป็นรูปสิบเหลี่ยมด้านเท่าหนึ่งรูป
 
-site.brandlogo.twochoicesdeterminethethirdquantity = เมื่อเลือกสองค่า ค่าที่สามจะถูกกำหนดตามไปด้วย
+site.brandlogo.twochoicesdeterminethethirdquantity = สองค่าที่เลือกจะกำหนดค่าที่สาม
 
 site.brandlogo.twoneighboringradii = รัศมีสองค่าที่อยู่ติดกัน
 
@@ -790,7 +790,7 @@ site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = ทุกอย่า�
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }ป้ายเหนือหัวเรื่อง{ $slot-2 } · Inter Bold, 13 px, สีส้มสำหรับตัวอักษร วางหลังเส้นส้มสั้น ๆ ไม่เพิ่มระยะห่างตัวอักษร
 
-site.brandsystem.fromtilecreamforadebossor = สีที่ต่อยอดจากครีมสำหรับไทล์ ใช้กับรอยกดจมหรือพื้นผิวแบบไล่โทน สีโทนนับเป็นพื้นหลัง
+site.brandsystem.fromtilecreamforadebossor = สีที่ต่อยอดจากครีมสำหรับไทล์ ใช้กับรอยกดจมหรือพื้นผิวในโทนสีเดียวกัน สีโทนนับเป็นพื้นหลัง
 
 site.brandsystem.grounds = พื้นหลัง
 
@@ -964,7 +964,7 @@ site.chrome.signedbysolpbcnotarizedbyapple = ลงนามโดย { $slot-1 
 
 site.chrome.skiptocontent = ข้ามไปยังเนื้อหา
 
-site.chrome.solstonehome = หน้าแรกของ { $slot-1 }
+site.chrome.solstonehome = หน้าหลักของ { $slot-1 }
 
 site.chrome.sourcecodeongithub = ซอร์สโค้ดบน { $slot-1 }
 
@@ -1028,7 +1028,7 @@ site.daygroundplayground.night = กลางคืน
 
 site.daygroundplayground.rightnowbyyourclockclocktextm = ตอนนี้ตามนาฬิกาของคุณคือ { $slot-1 } เป็นเวลากลางคืน โลโก้จะกลับมาให้เห็นตอนรุ่งเช้าที่ { $slot-2 }
 
-site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = ตอนนี้ตามนาฬิกาของคุณคือ { $slot-1 } ช่วง{ $slot-2 } โลโก้เคลื่อนไปแล้ว { $slot-3 }% ของระยะทาง
+site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = ตอนนี้ตามนาฬิกาของคุณคือ { $slot-1 } ({ $slot-2 }) โลโก้เคลื่อนไปแล้ว { $slot-3 }% ของระยะทาง
 
 site.daygroundspec.abandthatwouldsitonthe = **แถบที่วางบนพื้นโดยตรง** ให้ใช้แผงทึบตามสีของแถบนั้น
 
@@ -1324,7 +1324,7 @@ site.daygroundspec.thelogomovesabout2pxa = บนโทรศัพท์ โล
 
 site.daygroundspec.thelongexposurewherestreaksdont = | **ภาพเปิดรับแสงนาน** | เมื่อเส้นดาวตกไม่เคลื่อน (§ 10) แต่ละรอยเป็นเส้นนิ่งบาง 0.9 px ที่ 0.42 × แอลฟา วาดตามนาที รอยจึงปรากฏต้นนาทีที่ดาวตก อาจเร็วกว่าที่เส้นเคลื่อนจริงถึง 59 วินาที และรอยทั้งหมดหายเมื่อครบ 10 นาที |
 
-site.daygroundspec.thenightiscachednotredrawneach = **เก็บภาพกลางคืนไว้ในแคช** แต่ละพื้นที่สร้างรายการดาวหนึ่งครั้งต่อขนาด และเก็บภาพแรสเตอร์นิ่งหนึ่งภาพ (แสงเหนือ ดาว จุดปลายลำแสง และภาพเปิดรับแสงนาน) ซึ่งประกอบใหม่ทุกนาที วาดแสงเหนือที่ความละเอียดหนึ่งในสี่แล้วแคชไว้ ไม่มีชุดภาพทั้งคืนและไม่วาดต่อเนื่อง กลางวันข้ามการคำนวณกลางคืนทั้งหมด แผงที่ใช้หน้าจอเดียวกันใช้แรสเตอร์และนาฬิกาฝนดาวตกร่วมกัน แล้วตัดแต่ละส่วนจากฉากเดียว
+site.daygroundspec.thenightiscachednotredrawneach = **เก็บภาพกลางคืนไว้ในแคช ไม่ได้วาดใหม่** แต่ละพื้นที่สร้างรายการดาวหนึ่งครั้งต่อขนาด และเก็บภาพแรสเตอร์นิ่งหนึ่งภาพ (แสงเหนือ ดาว จุดปลายลำแสง และภาพเปิดรับแสงนาน) ซึ่งประกอบใหม่ทุกนาที วาดแสงเหนือที่ความละเอียดหนึ่งในสี่แล้วแคชไว้ ไม่มีชุดภาพทั้งคืนและไม่วาดต่อเนื่อง กลางวันข้ามการคำนวณกลางคืนทั้งหมด แผงที่ใช้หน้าจอเดียวกันใช้แรสเตอร์และนาฬิกาฝนดาวตกร่วมกัน แล้วตัดแต่ละส่วนจากฉากเดียว
 
 site.daygroundspec.thenightskyatsolarmidnighton = **ท้องฟ้ายามค่ำ** ที่เที่ยงคืนตามเวลาสุริยะในเฟรมตัวอย่าง ให้ผลตรงกับ { $slot-1 } ใน { $slot-2 } (ตรงทุกพิกเซลใน { $slot-3 } เมื่อใช้ค่าเฟรมเดียวกัน ส่วนเนทีฟคลาดเคลื่อนได้ตามตัววาดแรสเตอร์) ช่วงกลางวันไม่วาดหรือคำนวณส่วนใดของกลางคืน
 
@@ -1424,7 +1424,7 @@ site.download.takesinwhatyoushare = รับสิ่งที่คุณแ�
 
 site.download.x64notyettestedonarm64 = x64{ $slot-1 }ยังไม่ผ่านการทดสอบบน arm64{ $slot-2 }
 
-site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } จะถามว่าให้แอปที่คุณใช้เปิดไฟล์ติดตั้งแอปได้หรือไม่{ $slot-3 } เมื่อเปิดไฟล์ที่ดาวน์โหลด จะเห็นข้อความนี้{ $slot-4 }{ $slot-5 }{ $slot-6 }ต้องให้สิทธิ์{ $slot-7 }เพื่อความปลอดภัย โทรศัพท์ของคุณยังไม่ได้รับอนุญาตให้ติดตั้งแอปที่ไม่รู้จักจากแหล่งที่มานี้ คุณเปลี่ยนได้ในการตั้งค่า{ $slot-8 }{ $slot-9 }กล่องข้อความระบุชื่อแอปที่คุณใช้เปิดไฟล์ สิทธิ์นี้ให้ได้{ $slot-10 }ทีละแอป{ $slot-11 } หากดาวน์โหลดบนโทรศัพท์ แอปนั้นคือเบราว์เซอร์ หากคัดลอกจากคอมพิวเตอร์ จะเป็นแอปจัดการไฟล์ตามที่หน้าจอแสดง แตะ{ $slot-12 }การตั้งค่า{ $slot-13 } จากนั้นเปิด{ $slot-14 }อนุญาตจากแหล่งที่มานี้{ $slot-15 } ในหน้าจอ{ $slot-16 }ติดตั้งแอปที่ไม่รู้จัก{ $slot-17 } แล้วกลับมาเปิดไฟล์อีกครั้ง การให้สิทธิ์มีผลกับแอปนั้นแอปเดียว และคุณปิดได้หลังติดตั้ง
+site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } จะถามว่าให้แอปที่คุณใช้เปิดไฟล์ติดตั้งแอปได้หรือไม่{ $slot-3 } เมื่อเปิดไฟล์ที่ดาวน์โหลด จะเห็นข้อความนี้{ $slot-4 }{ $slot-5 }{ $slot-6 }ต้องให้สิทธิ์{ $slot-7 }เพื่อความปลอดภัย โทรศัพท์ของคุณยังไม่ได้รับอนุญาตให้ติดตั้งแอปที่ไม่รู้จักจากแหล่งที่มานี้ คุณเปลี่ยนได้ในการตั้งค่า{ $slot-8 }{ $slot-9 }กล่องข้อความระบุชื่อแอปที่คุณใช้เปิดไฟล์ สิทธิ์นี้ให้ได้{ $slot-10 }ทีละแอป{ $slot-11 } หากดาวน์โหลดบนโทรศัพท์ แอปนั้นคือเบราว์เซอร์ หากคัดลอกจากคอมพิวเตอร์ จะเป็นแอปจัดการไฟล์ตามที่หน้าจอแสดง แตะ{ $slot-12 }การตั้งค่า{ $slot-13 } จากนั้นเปิด{ $slot-14 }อนุญาตจากแหล่งนี้{ $slot-15 } ในหน้าจอ{ $slot-16 }ติดตั้งแอปที่ไม่รู้จัก{ $slot-17 } แล้วกลับมาเปิดไฟล์อีกครั้ง การให้สิทธิ์มีผลกับแอปนั้นแอปเดียว และคุณปิดได้หลังติดตั้ง
 
 site.downloadandroid.apermissiononlythisappcanholdapp = สิทธิ์ที่มีได้เฉพาะแอปนี้{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
@@ -1478,7 +1478,7 @@ site.downloadandroid.watchreleasenotes = บันทึกประจำรุ
 
 site.downloadandroid.wearoswatch = นาฬิกา { $slot-1 }
 
-site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }เบราว์เซอร์จะแสดงคำเตือนเกี่ยวกับไฟล์{ $slot-2 } { $slot-3 } จะแสดงว่า{ $slot-4 }{ $slot-5 }{ $slot-6 }ไฟล์อาจเป็นอันตราย{ $slot-7 }คุณยังต้องการดาวน์โหลด "{ $slot-8 }"{ $slot-9 } จาก updates.{ $slot-10 } หรือไม่?{ $slot-11 }{ $slot-12 }เบราว์เซอร์จะแจ้งแบบนี้กับไฟล์แอปทุกไฟล์ที่ไม่ได้มาจากสโตร์ ตรวจว่าที่อยู่ในคำเตือนคือ { $slot-13 } แล้วเลือกดาวน์โหลดต่อ
+site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }เบราว์เซอร์จะแสดงคำเตือนเกี่ยวกับไฟล์{ $slot-2 } { $slot-3 } จะแสดงว่า{ $slot-4 }{ $slot-5 }{ $slot-6 }ไฟล์อาจเป็นอันตราย{ $slot-7 }คุณยังต้องการดาวน์โหลด "{ $slot-8 }"{ $slot-9 } จาก updates.{ $slot-10 } หรือไม่?{ $slot-11 }{ $slot-12 }เบราว์เซอร์จะแจ้งแบบนี้กับไฟล์แอปทุกไฟล์ที่ไม่ได้มาจากสโตร์ ตรวจว่าที่อยู่ในคำเตือนคือ { $slot-13 } แล้วเลือกดาวน์โหลดต่อไป
 
 site.downloadjournalwindows.downloadforarm64 = ดาวน์โหลดสำหรับ arm64
 
@@ -1508,7 +1508,7 @@ site.features.afolderofdateddirectoriesmostlyplain = โฟลเดอร์ท
 
 site.features.afolderofdateddirectoriesmostlyplainx0ef519c1 = โฟลเดอร์ที่มีไดเรกทอรีแยกตามวันที่ ส่วนใหญ่เป็นข้อความธรรมดา อยู่บนคอมพิวเตอร์ที่คุณเลือก และอ่านได้ด้วยเครื่องมือทั่วไป สร้างระบบค้นหาจากข้อมูลนี้
 
-site.features.afteracorrectionthesummaryrewrittenand = หลังแก้ไข สรุปถูกเขียนใหม่และติดป้ายว่าแก้ไขโดยคุณ
+site.features.afteracorrectionthesummaryrewrittenand = หลังแก้ไข ระบบเขียนสรุปใหม่และติดป้ายว่าคุณแก้ไขให้ถูกต้องแล้ว
 
 site.features.afteryourandroidphonerestartsthesolstone = หลังโทรศัพท์ { $slot-1 } รีสตาร์ต แอป { $slot-2 } จะรอให้คุณแตะการแจ้งเตือน ข้อมูลที่ยังไม่ถึง journal จะไม่ติดไปกับการสำรองโทรศัพท์หรือการย้ายเครื่อง
 
@@ -1534,7 +1534,7 @@ site.features.alwaysencryptedintransitwhatadevice = เข้ารหัสร�
 
 site.features.amapofyourdaysthatnever = แผนที่วันต่าง ๆ ของคุณที่ไม่ส่งคำขอไปยังบริการแผนที่{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }แก้ไขโดยคุณ{ $slot-3 }
+site.features.ameetingssummaryrewrittenaftera = สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-3 }
 
 site.features.ameetingtranscripteachlinewithwho = ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
@@ -1558,7 +1558,7 @@ site.features.apictureattheminuteitwas = รูปภาพ ณ นาทีท�
 
 site.features.apictureinthejournalwithits = รูปภาพใน journal พร้อมคำบรรยาย
 
-site.features.applehealthouraandstravashownas = แสดงข้อมูล Apple Health, Oura และ { $slot-1 } ตามที่รับเข้ามา โดยไม่หาค่าเฉลี่ยหรือเปรียบเทียบ
+site.features.applehealthouraandstravashownas = แสดงข้อมูล Apple Health, Oura, { $slot-1 } และ Garmin ตามที่รับเข้ามา โดยไม่หาค่าเฉลี่ยหรือเปรียบเทียบ
 
 site.features.arecordingstaysonyourwristuntil = เสียงที่บันทึกยังอยู่บนนาฬิกาจนกว่า{ $slot-1 }โทรศัพท์ของคุณจะยืนยันว่าได้รับแล้ว{ $slot-2 }
 
@@ -1696,9 +1696,9 @@ site.features.privacybuiltin = มีความเป็นส่วนตั�
 
 site.features.quotessaidbyyouinaweek = คำพูดของคุณในหนึ่งสัปดาห์
 
-site.features.reachyourjournalfromanywhereonany = เข้าถึง journal ของคุณได้จากทุกที่บนทุกอุปกรณ์
+site.features.reachyourjournalfromanywhereonany = เชื่อมต่อกับ journal ของคุณได้จากทุกที่บนทุกอุปกรณ์
 
-site.features.reachyourjournalfromanywhereonanyxfeca493e = เข้าถึง journal ของคุณได้จากทุกที่บนทุกอุปกรณ์{ $slot-1 }#{ $slot-2 }
+site.features.reachyourjournalfromanywhereonanyxfeca493e = เชื่อมต่อกับ journal ของคุณได้จากทุกที่บนทุกอุปกรณ์{ $slot-1 }#{ $slot-2 }
 
 site.features.readthemdeletethemandtheystay = อ่านและลบได้ เมื่อถูกลบแล้วจะไม่กลับมา
 
@@ -1726,7 +1726,7 @@ site.features.seeitinajournaladay = ดูใน journal: สถานที่ 
 
 site.features.seeitinajournalameeting = ดูใน journal: ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
-site.features.seeitinajournalameetingx4ba371bb = ดูใน journal: สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }แก้ไขโดยคุณ{ $slot-3 }
+site.features.seeitinajournalameetingx4ba371bb = ดูใน journal: สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-3 }
 
 site.features.seeitinajournalanagent = ดูใน journal: ความทรงจำของ ‘เอเจนต์{ $slot-1 } ใน journal แต่ละรายการมีปุ่มลบ
 
@@ -1776,9 +1776,9 @@ site.features.streamingvideostepsaside = พักการรับข้อม
 
 site.features.switchingjournalsneverloseswhatson = สลับ journal โดยไม่สูญเสียข้อมูลบนอุปกรณ์{ $slot-1 }#{ $slot-2 }
 
-site.features.thatsnotrightchangesthejournal = "ข้อมูลไม่ถูกต้อง" ช่วยแก้ journal
+site.features.thatsnotrightchangesthejournal = "ข้อมูลนี้ไม่ถูกต้อง" ช่วยแก้ journal
 
-site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ข้อมูลไม่ถูกต้อง" ช่วยแก้ journal{ $slot-1 }#{ $slot-2 }
+site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ข้อมูลนี้ไม่ถูกต้อง" ช่วยแก้ journal{ $slot-1 }#{ $slot-2 }
 
 site.features.theaudiowhatyourjournalrecognizedin = ระบบเก็บเสียง สิ่งที่ journal ของคุณรู้จำจากเสียง สรุปของ journal และคำแก้ไขของคุณแยกกัน
 
@@ -1834,7 +1834,7 @@ site.features.thesolstoneextensiontakesintextnot = ส่วนขยาย { $s
 
 site.features.thesourcesyouaddtoyourjournal = ข้อมูลจากแหล่งที่คุณเพิ่มลงใน journal จะเก็บตามต้นฉบับ และแยกสรุปที่สร้างขึ้นไว้อีกที่เสมอ
 
-site.features.thethatsnotrightmenuon = เมนู { $slot-1 }‘ข้อมูล{ $slot-2 } ไม่ถูกต้อง{ $slot-3 } ในการประชุม มีสามตัวเลือก
+site.features.thethatsnotrightmenuon = เมนู { $slot-1 }‘ข้อมูลนี้ไม่ถูกต้อง{ $slot-2 }{ $slot-3 } ในการประชุม มีสามตัวเลือก
 
 site.features.thethreeplacesthinkingcanrunwith = สามที่ที่การคิดทำงานได้ ตอนนี้ใช้โมเดลบนเครื่อง คำขอถึงโมเดลจะอยู่บนคอมพิวเตอร์ที่ใช้ journal ของคุณ
 
@@ -1864,9 +1864,9 @@ site.features.toyourownstorageorstoragesol = ส่งไปยังพื้�
 
 site.features.tryvoicescalendarwindowsdelete = ลองค้นหา เสียง ปฏิทิน { $slot-1 } หรือลบ
 
-site.features.turnitonandeachnewrecording = เมื่อเปิดใช้ ระบบจะเทียบเสียงบันทึกใหม่แต่ละรายการกับเสียงของคุณที่เก็บไว้ ช่วงที่มีแต่คนอื่นพูดจะถูกตัดออกก่อนการประมวลผลอื่น
+site.features.turnitonandeachnewrecording = เมื่อเปิดใช้ ระบบจะเทียบเสียงบันทึกใหม่แต่ละรายการกับเสียงของคุณที่เก็บไว้ ระบบจะเว้นช่วงที่มีแต่คนอื่นพูดไว้ก่อนการประมวลผลอื่น
 
-site.features.turnitonandstretcheswhereonly = เมื่อเปิดใช้ ช่วงที่มีแต่คนอื่นพูดจะถูกตัดออกก่อนการประมวลผลอื่น
+site.features.turnitonandstretcheswhereonly = เมื่อเปิดใช้ ระบบจะเว้นช่วงที่มีแต่คนอื่นพูดไว้ก่อนการประมวลผลอื่น
 
 site.features.turnonterminalandyourtmuxsessions = เปิดใช้เทอร์มินัล แล้วเซสชัน tmux จะเข้าไปใน journal ของคุณ{ $slot-1 }เป็นข้อความ{ $slot-2 }ระหว่างที่คุณพิมพ์ โดยไม่ใช้ภาพหน้าจอ
 
@@ -2108,7 +2108,7 @@ site.featuresdevices.devicebydevicesolstone = แยกตามอุปกร�
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge และ { $slot-1 } ในภาษาอังกฤษ
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = หน้าต่างส่วนตัวของ Edge และ { $slot-1 } ในภาษาอังกฤษ ({ $slot-2 })
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = หน้าต่างส่วนตัว ({ $slot-2 }) ของ Edge และ { $slot-1 } ในภาษาอังกฤษ
 
 site.featuresdevices.encryptedopenedonthephone = เข้ารหัส เปิดอ่านบนโทรศัพท์
 
@@ -2248,7 +2248,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } บน { $slot
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงบ่าย เปิดเสียงแล้ว ตำแหน่ง หน้าจอ ปฏิทิน { $slot-3 } ภาพหน้าจอ และ { $slot-4 } พร้อมตั้งค่า มีเครื่องหมายของ journal ที่ด้านล่าง
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงเย็น เปิดหน้าจอและแสดงกิจกรรม เปิดเบราว์เซอร์ ปิดเสียงและ { $slot-3 } ภาพหน้าจอพร้อมตั้งค่า เชื่อมต่อแล้ว สถานะส่งครบแล้ว รับข้อมูลหน้าจอ 2 นาทีจนถึงตอนนี้ และรับข้อมูลล่าสุดเมื่อครู่นี้
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงเย็น เปิดหน้าจอและแสดงกิจกรรม เปิดเบราว์เซอร์ ปิดเสียงและ { $slot-3 } ภาพหน้าจอพร้อมตั้งค่า เชื่อมต่อแล้ว สถานะซิงก์ครบแล้ว รับข้อมูลหน้าจอ 2 นาทีจนถึงตอนนี้ และรับข้อมูลล่าสุดเมื่อสักครู่
 
 site.featuresdevices.sound = เสียง
 
@@ -2288,7 +2288,7 @@ site.featuresdevices.updates = อัปเดต
 
 site.featuresdevices.whereasystemletsanapptell = หากระบบให้แอปแยกหน้าต่างส่วนตัวได้ { $slot-1 } จะใช้ความสามารถนั้น
 
-site.featuresdevices.wherethesystemallowsitwhatyou = เมื่อระบบรองรับ สิ่งที่คุณเว้นไว้จะถูกตัดออกก่อนบันทึก
+site.featuresdevices.wherethesystemallowsitwhatyou = เมื่อระบบรองรับ ระบบจะเว้นสิ่งที่คุณเลือกเว้นไว้ตั้งแต่ก่อนบันทึก
 
 site.featuresdevices.windowsforyouraccount = { $slot-1 } สำหรับบัญชีของคุณ
 
@@ -2312,7 +2312,7 @@ site.featuresevidence.acallwitheachlineattributedto = สายสนทนา�
 
 site.featuresevidence.acallwithhisbrothertwovoices = สายสนทนากับพี่น้องผู้ชายของเขา มีสองเสียงและระบุชื่อแยกแต่ละบรรทัด
 
-site.featuresevidence.ameetingsaccountintheowner = เรื่องราว ‘การประชุม{ $slot-1 } จากถ้อยคำของ ‘เจ้าของ{ $slot-2 } เอง ติดป้าย { $slot-3 }แก้ไขโดยคุณ{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner = เรื่องราว ‘การประชุม{ $slot-1 } จากถ้อยคำของ ‘เจ้าของ{ $slot-2 } เอง ติดป้าย { $slot-3 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-4 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
@@ -2334,7 +2334,7 @@ site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $sl
 
 site.featuresevidence.meetingsandacallfromthedemo = การประชุมและสายสนทนาหนึ่งสายจากปีตัวอย่าง แยกทีละชั้น แต่ละชั้นมีป้ายระบุว่าส่วนไหนเขียน เพื่อให้เห็นที่มาของแต่ละส่วน
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22 ตุลาคม เป็นถ้อยคำของคุณเอง ติดป้ายว่าแก้ไขโดยคุณ สรุป รายการคน และสัปดาห์จะเปลี่ยนตาม และคุณนำคำแก้ไขออกทีหลังได้
+site.featuresevidence.n22octoberinyourownwordsmarked = 22 ตุลาคม เป็นถ้อยคำของคุณเอง ติดป้ายว่าคุณแก้ไขให้ถูกต้องแล้ว สรุป รายการคน และสัปดาห์จะเปลี่ยนตาม และคุณนำคำแก้ไขออกทีหลังได้
 
 site.featuresevidence.n6december840thewordsas = 6 ธันวาคม เวลา 8:40 คำพูดตามที่ถอดเสียง
 
@@ -2454,7 +2454,7 @@ site.index.thejournalyouvealways = journal ที่คุณอยากมี�
 
 site.index.thesolstoneapponeachdevicefrom = แอป { $slot-1 } บนอุปกรณ์แต่ละเครื่อง จากรุ่นที่เผยแพร่แล้ว ภาพ { $slot-2 } และ { $slot-3 } ใช้ข้อมูลทดสอบ
 
-site.index.thesolstonemenuona = เมนู { $slot-1 } บน mac มี เชื่อมต่อแล้ว ส่งครบแล้ว หยุดชั่วคราว เปิดการตั้งค่า เปิด journal เกี่ยวกับ { $slot-2 } ตรวจสอบการอัปเดต และออกจาก { $slot-3 }
+site.index.thesolstonemenuona = เมนู { $slot-1 } บน mac มี เชื่อมต่อแล้ว ซิงก์ครบแล้ว พัก เปิดการตั้งค่า เปิด journal เกี่ยวกับ { $slot-2 } ตรวจสอบการอัปเดต และออกจาก { $slot-3 }
 
 site.index.thewholeansweraasitcameback = คำตอบทั้งหมดตามที่ได้รับ
 
@@ -2728,7 +2728,7 @@ site.join.title = คำเชิญให้แชร์ความทรง�
 
 site.llms.docs = เอกสาร
 
-site.llms.optional = เพิ่มเติม
+site.llms.optional = ไม่บังคับ
 
 site.llms.theprojectismaintainedbysolpbc = โครงการนี้ดูแลโดย { $slot-1 } ({ $slot-2 } ซึ่งเป็น public benefit corporation ในรัฐ colorado ข้อผูกพันด้านข้อมูลใน articles of incorporation จะแก้ไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้งเอง และหลังจากผู้ก่อตั้งพ้นหน้าที่ ถ้อยคำจะแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง การเข้าซื้อมีเงื่อนไข ผู้สืบทอดต้องมีข้อผูกพันตามกฎหมายให้คงวัตถุประสงค์เพื่อประโยชน์สาธารณะที่เทียบเท่ากันในสาระสำคัญ และรับข้อผูกพันที่คุ้มครองไม่น้อยกว่า Article 8 โค้ดเป็นโอเพนซอร์ส
 
@@ -2736,7 +2736,7 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = journal ของคุ
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [สภาพแวดล้อมการทำงานของเอเจนต์]({ $slot-1 } วิธีทำงานของเทมเพลตเอเจนต์ของ journal
 
-site.llmstxt.agentsconnecttoajournalfromthe = เอเจนต์เชื่อมจากคอมพิวเตอร์เครื่องเดียวกับ journal ผ่าน MCP (streamable HTTP) ที่ { $slot-1 } บน mac, { $slot-2 } และ { $slot-3 } เจ้าของจับคู่เอเจนต์แต่ละตัวในแอปเอเจนต์ของ journal บน { $slot-4 } คำสั่ง { $slot-5 } จะเปิดแอปบนคอมพิวเตอร์ของ journal บน mac หรือ { $slot-6 } เจ้าของเลือกเปิด journal ของคุณในแอป journal แล้วเปิดเอเจนต์ จากนั้นเลือกเชื่อมต่อเอเจนต์ บนคอมพิวเตอร์เครื่องนี้ สร้างรหัสจับคู่ แล้วเพิ่ม journal ให้เอเจนต์ สำหรับ { $slot-7 } ใช้ { $slot-8 } แล้วรับรองตัวตนจาก { $slot-9 } การเชื่อมต่อนี้ให้เอเจนต์ค้นหาและอ่าน journal และเก็บโน้ตของเอเจนต์เองได้ โดยเพิ่ม แก้ไข หรือลบสิ่งอื่นไม่ได้ บน { $slot-10 } การตั้งค่า journal เพิ่ม skill { $slot-11 } เฉพาะที่มี { $slot-12 }, { $slot-13 } หรือ { $slot-14 } ตั้งค่าแล้ว เมื่อตั้งค่าเอเจนต์อื่น ให้เรียก { $slot-15 } เพื่อเพิ่ม skill ที่นั่น เอเจนต์ที่อยู่อีกเครื่องเข้าถึง journal ผ่าน wifi หรือ VPN ของเจ้าของเมื่อเจ้าของเปิดใช้ หรือจากทุกที่ผ่าน { $slot-16 } ซึ่งเป็นที่อยู่ที่ { $slot-17 } ให้บริการ ({ $slot-18 } หรือผ่านทันเนลของเจ้าของเอง
+site.llmstxt.agentsconnecttoajournalfromthe = เอเจนต์เชื่อมจากคอมพิวเตอร์เครื่องเดียวกับ journal ผ่าน MCP (streamable HTTP) ที่ { $slot-1 } บน mac, { $slot-2 } และ { $slot-3 } เจ้าของจับคู่เอเจนต์แต่ละตัวในแอปเอเจนต์ของ journal บน { $slot-4 } คำสั่ง { $slot-5 } จะเปิดแอปบนคอมพิวเตอร์ของ journal บน mac หรือ { $slot-6 } เจ้าของเลือกเปิด journal ของคุณในแอป journal แล้วเปิดเอเจนต์ จากนั้นเลือกเชื่อมต่อเอเจนต์ บนคอมพิวเตอร์เครื่องนี้ สร้างรหัสจับคู่ แล้วเพิ่ม journal ให้เอเจนต์ สำหรับ { $slot-7 } ใช้ { $slot-8 } แล้วรับรองตัวตนจาก { $slot-9 } การเชื่อมต่อนี้ให้เอเจนต์ค้นหาและอ่าน journal และเก็บโน้ตของเอเจนต์เองได้ โดยเพิ่ม แก้ไข หรือลบสิ่งอื่นไม่ได้ บน { $slot-10 } การตั้งค่า journal เพิ่ม skill { $slot-11 } เฉพาะที่มี { $slot-12 }, { $slot-13 } หรือ { $slot-14 } ตั้งค่าแล้ว เมื่อตั้งค่าเอเจนต์อื่น ให้เรียก { $slot-15 } เพื่อเพิ่ม skill ที่นั่น เอเจนต์ที่อยู่อีกเครื่องเชื่อมต่อกับ journal ผ่าน wifi หรือ VPN ของเจ้าของเมื่อเจ้าของเปิดใช้ หรือจากทุกที่ผ่าน { $slot-16 } ซึ่งเป็นที่อยู่ที่ { $slot-17 } ให้บริการ ({ $slot-18 } หรือผ่านทันเนลของเจ้าของเอง
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [ผู้ให้บริการ AI]({ $slot-1 } การตั้งค่าผู้ให้บริการ
 
@@ -2922,7 +2922,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = สิทธิ�
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = ข้อความในเครื่องหมายคำพูดด้านล่างมาจาก { $slot-1 } โดยตรง บน samsung galaxy ที่ใช้ { $slot-2 } 16 ผู้ผลิตอาจเปลี่ยนข้อความ เครื่องคุณจึงอาจแสดงต่างออกไปเล็กน้อย แต่สิ่งที่ต้องอนุญาตทั้งสองอย่างเหมือนกันบน { $slot-3 } ตั้งแต่ 8.0
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = แอปนี้ไม่มีโค้ดวิเคราะห์หรือติดตาม มีลิงก์ซอร์สด้านล่าง และระบบสร้างแอปจะปฏิเสธไลบรารีวิเคราะห์และรายงานข้อขัดข้องตามรายการที่กำหนด สิ่งที่แอปรับจะไปยัง journal ที่คุณจับคู่ บนคอมพิวเตอร์ที่คุณเก็บเอง การเข้าถึงจากนอกเครือข่ายของคุณใช้เครือข่ายส่วนตัว หากใช้รีเลย์ที่ { $slot-1 } ให้บริการแทนเครือข่ายที่คุณดูแลเอง รีเลย์จะส่งต่อข้อมูลเข้ารหัสที่อ่านไม่ได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = แอปนี้ไม่มีโค้ดวิเคราะห์หรือติดตาม มีลิงก์ซอร์สด้านล่าง และระบบสร้างแอปจะปฏิเสธไลบรารีวิเคราะห์และรายงานข้อขัดข้องตามรายการที่กำหนด สิ่งที่แอปรับจะไปยัง journal ที่คุณจับคู่ บนคอมพิวเตอร์ที่คุณเก็บเอง การเชื่อมต่อกับ journal นั้นจากนอกเครือข่ายของคุณใช้เครือข่ายส่วนตัว หากใช้รีเลย์ที่ { $slot-1 } ให้บริการแทนเครือข่ายที่คุณดูแลเอง รีเลย์จะส่งต่อข้อมูลเข้ารหัสที่อ่านไม่ได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
 site.pagedownloadandroid.thescreensourceisntonthat = แหล่งข้อมูลหน้าจอไม่อยู่ในรายการนั้น { $slot-1 } จะถามแยกเมื่อคุณเปิดใช้ หลังรีสตาร์ตโทรศัพท์ แหล่งนี้จะปิดอยู่จนกว่าคุณจะเปิดอีกครั้ง
 
@@ -2930,7 +2930,7 @@ site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = แอป { $s
 
 site.pagedownloadandroid.thesigningcertificate = ใบรับรองการลงนาม
 
-site.pagedownloadandroid.thetwobuttonsarescanappand = มีสองปุ่ม คือ{ $slot-1 }สแกนแอป{ $slot-2 } และ{ $slot-3 }ไม่ติดตั้งแอป{ $slot-4 } เมื่อเลือกสแกน ระบบจะส่งไฟล์แอปให้ Google เป็นไฟล์เดียวกับที่ทุกคนดาวน์โหลดจากหน้านี้ หากสแกนไม่พบปัญหา จะแสดงว่า{ $slot-5 }แอปนี้ดูปลอดภัย{ $slot-6 } แล้วแตะ{ $slot-7 }ติดตั้ง{ $slot-8 }เพื่อให้เสร็จ หน้านี้แสดงเพราะ Play Protect ยังไม่รู้จักเรา โดยยังไม่ได้รายงานผลเกี่ยวกับไฟล์ วิธีตรวจว่าไฟล์มาจากเราคือตรวจลายเซ็นตามวิธีถัดลงไป ซึ่งคุณทำเองได้
+site.pagedownloadandroid.thetwobuttonsarescanappand = มีสองปุ่ม คือ{ $slot-1 }สแกนแอป{ $slot-2 } และ{ $slot-3 }อย่าติดตั้งแอป{ $slot-4 } เมื่อเลือกสแกน ระบบจะส่งไฟล์แอปให้ Google เป็นไฟล์เดียวกับที่ทุกคนดาวน์โหลดจากหน้านี้ หากสแกนไม่พบปัญหา จะแสดงว่า{ $slot-5 }แอปนี้ดูปลอดภัย{ $slot-6 } แล้วแตะ{ $slot-7 }ติดตั้ง{ $slot-8 }เพื่อให้เสร็จ หน้านี้แสดงเพราะ Play Protect ยังไม่รู้จักเรา โดยยังไม่ได้รายงานผลเกี่ยวกับไฟล์ วิธีตรวจว่าไฟล์มาจากเราคือตรวจลายเซ็นตามวิธีถัดลงไป ซึ่งคุณทำเองได้
 
 site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }ขั้นตอนนี้ต้องใช้คอมพิวเตอร์{ $slot-2 } ดาวน์โหลดไฟล์บนเครื่องนั้น ตรวจสอบ จากนั้นคัดลอกไปโทรศัพท์และติดตั้งจากแอปจัดการไฟล์ { $slot-3 }ควรทำก่อนติดตั้งครั้งแรก{ $slot-4 } เพราะหลังจากนั้น { $slot-5 } จะรับเฉพาะอัปเดตที่ลงนามด้วยคีย์เดียวกับแอปที่มีอยู่ นี่เป็นการป้องกันจริงและเป็นเหตุผลให้ตรวจสำเนาแรกให้ดี เพราะใช้เป็นตัวเทียบกับทุกสำเนาถัดไป
 
@@ -2962,7 +2962,7 @@ site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = ดาวน์
 
 site.pagedownloadjournal.justthesolstoneapp = เฉพาะแอป { $slot-1 }
 
-site.pagedownloadjournal.openthejournalappandchooseupdates = เปิดแอป journal แล้วเลือก{ $slot-1 }อัปเดต{ $slot-2 }ในแถบด้านข้างเพื่อตรวจสอบการอัปเดต
+site.pagedownloadjournal.openthejournalappandchooseupdates = เปิดแอป journal แล้วเลือก{ $slot-1 }การอัปเดต{ $slot-2 }ในแถบด้านข้างเพื่อตรวจสอบการอัปเดต
 
 site.pagedownloadjournal.thejournalisthememoryitsown = journal คือความจำ เป็นแอปใน Dock แยกต่างหาก ลงนามและผ่านการรับรองแล้ว ดาวน์โหลดสำหรับ mac ที่ใช้ Apple silicon
 
@@ -2978,9 +2978,9 @@ site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = หล�
 
 site.pagedownloadjournalwindows.beforeyoudownload = ก่อนดาวน์โหลด
 
-site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = เลือก{ $slot-1 }ทำต่อในแอป { $slot-2 }{ $slot-3 } ลิงก์จับคู่ถูกกรอกไว้แล้ว หากยังไม่มีแอป หน้าต่างจะแสดงแหล่งดาวน์โหลด ติดตั้งแล้วกลับมาทำต่อในหน้าต่าง journal
+site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = เลือก{ $slot-1 }ดำเนินการต่อในแอป { $slot-2 }{ $slot-3 } ลิงก์จับคู่ถูกกรอกไว้แล้ว หากยังไม่มีแอป หน้าต่างจะแสดงแหล่งดาวน์โหลด ติดตั้งแล้วกลับมาทำต่อในหน้าต่าง journal
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = ทำตามขั้นตอนตั้งค่าแหล่งข้อมูลในแอป { $slot-1 } แล้วเลือก{ $slot-2 }เปิด journal ของคุณ{ $slot-3 } เบราว์เซอร์จะเปิดหน้าแรกของ journal ของคุณ
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = ทำตามขั้นตอนตั้งค่าแหล่งข้อมูลในแอป { $slot-1 } แล้วเลือก{ $slot-2 }เปิด journal ของคุณ{ $slot-3 } เบราว์เซอร์จะเปิดหน้าหลักของ journal ของคุณ
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = การคิดบนเครื่องต้องใช้ GPU ที่เข้ากันได้ บน PC แบบ arm64 ยังไม่ได้ทดสอบกับ GPU คุณเลือกวิธีคิดแบบอื่นหรือตั้งค่าทีหลังก็ได้
 
@@ -3132,7 +3132,7 @@ site.pageindex.privatenetwork20yr = เครือข่ายส่วนต�
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation ที่มุ่งส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง
 
-site.pageindex.reachyourjournalfromyourphonefrom = เข้าถึง journal ของคุณจากโทรศัพท์ได้ทุกที่
+site.pageindex.reachyourjournalfromyourphonefrom = เชื่อมต่อกับ journal ของคุณจากโทรศัพท์ได้ทุกที่
 
 site.pageindex.rememberedacrossdayswiththemomentsthat = จดจำเรื่องราวข้ามวัน พร้อมช่วงเวลาที่เชื่อมกัน
 
@@ -3174,7 +3174,7 @@ site.pageinstall.addthedesktopapp = เพิ่มแอปเดสก์ท�
 
 site.pageinstall.addyourjournaltoyouragentwith = เพิ่ม journal ให้เอเจนต์ด้วยบรรทัดที่แอปเอเจนต์แสดง บนทุกเครื่อง บรรทัดนั้นจะชี้เอเจนต์ไปที่ { $slot-1 }
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = หลังเชื่อมต่อ ให้เลือก{ $slot-1 }เปิด journal ของคุณ{ $slot-2 }ในแอป { $slot-3 } เบราว์เซอร์จะเปิดหน้าแรกของ journal ของคุณ
+site.pageinstall.afterconnectingchooseopenyourjournalin = หลังเชื่อมต่อ ให้เลือก{ $slot-1 }เปิด journal ของคุณ{ $slot-2 }ในแอป { $slot-3 } เบราว์เซอร์จะเปิดหน้าหลักของ journal ของคุณ
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = หลังอัปเดต เปิด journal ของคุณใหม่แล้วดูรุ่นในรายละเอียดสถานะ
 
@@ -3232,7 +3232,7 @@ site.pageinstall.dontseeyourplatformtellus = ไม่เห็นแพลต�
 
 site.pageinstall.downloadandrunthejournalinstallerthen = ดาวน์โหลดและเรียกตัวติดตั้ง journal แล้วเปิด { $slot-1 }journal{ $slot-2 } จากเมนูเริ่ม ทำตามขั้นตอนในหน้าต่างเพื่อเลือกเครื่องหมายของ journal และที่ทำงานของการคิด คุณตั้งค่าการคิดทีหลังได้
 
-site.pageinstall.downloadontheappstore = ดาวน์โหลดใน { $slot-1 }
+site.pageinstall.downloadontheappstore = ดาวน์โหลดบน { $slot-1 }
 
 site.pageinstall.forjustonereplaceallwithjournal = หากเอาเพียงแอปเดียว ให้แทน { $slot-1 } ด้วย { $slot-2 } หรือ { $slot-3 } ตัวติดตั้งตรวจไฟล์ดาวน์โหลดและวางแอปใน { $slot-4 } แต่ละแอปจัดการการอัปเดตของตนเอง
 
@@ -3240,7 +3240,7 @@ site.pageinstall.fromyourterminal = จากเทอร์มินัลข�
 
 site.pageinstall.getbothmacapps = ดาวน์โหลดแอป mac ทั้งสอง
 
-site.pageinstall.getitongoogleplay = ดาวน์โหลดใน { $slot-1 }
+site.pageinstall.getitongoogleplay = ดาวน์โหลดบน { $slot-1 }
 
 site.pageinstall.getstartedwithsolstone = เริ่มใช้งาน { $slot-1 }
 
@@ -3268,7 +3268,7 @@ site.pageinstall.installedthejournalfromtheterminalbefore = เคยติด�
 
 site.pageinstall.installthejournalappthenopenit = ติดตั้งแอป journal แล้วเปิด แอปจะรับ journal รุ่นเก่าเข้ามาเฉพาะเมื่อยืนยันการติดตั้งเดิมได้ หากมีอะไรไม่ชัดเจน จะหยุดและบอกสิ่งที่ต้องตรวจสอบ journal ยังอยู่ที่เดิม { $slot-1 }ติดต่อฝ่ายช่วยเหลือ{ $slot-2 }ได้หากต้องการความช่วยเหลือ
 
-site.pageinstall.inthejournalwindowchoosecontinuein = ในหน้าต่าง journal ให้เลือก{ $slot-1 }ทำต่อในแอป { $slot-2 }{ $slot-3 } หากยังไม่มีแอป หน้าต่างจะแสดงแหล่งดาวน์โหลด ติดตั้งแล้วกลับมาทำต่อในหน้าต่าง journal
+site.pageinstall.inthejournalwindowchoosecontinuein = ในหน้าต่าง journal ให้เลือก{ $slot-1 }ดำเนินการต่อในแอป { $slot-2 }{ $slot-3 } หากยังไม่มีแอป หน้าต่างจะแสดงแหล่งดาวน์โหลด ติดตั้งแล้วกลับมาทำต่อในหน้าต่าง journal
 
 site.pageinstall.inthesolstoneappssettingschoose = ในการตั้งค่าของแอป { $slot-1 } ให้เลือก { $slot-2 }journal{ $slot-3 } แล้วเลือก{ $slot-4 }เปิด journal{ $slot-5 }
 
@@ -3298,7 +3298,7 @@ site.pageinstall.onesetupsequencetakesyouthroughboth = ตั้งค่าท�
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }บน { $slot-2 }{ $slot-3 } การตั้งค่า journal จะเพิ่ม skill { $slot-4 } เฉพาะที่มี { $slot-5 }, { $slot-6 } หรือ { $slot-7 } ตั้งค่าไว้แล้ว เมื่อตั้งค่าเอเจนต์อื่น ให้เรียก { $slot-8 } เพื่อเพิ่มให้เอเจนต์นั้นด้วย ดูได้ด้วย { $slot-9 } เมื่อมี skill เอเจนต์ในโครงการใดก็ได้จะค้นหาใน journal ค้นหาคน หรืออ่านข้อความถอดเสียงได้
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }บน mac{ $slot-2 } เปิดแอป journal และเลือก{ $slot-3 }อัปเดต{ $slot-4 }ในแถบด้านข้าง แอป { $slot-5 } มีหน้าอัปเดตของตัวเองในการตั้งค่า ดู{ $slot-6 }วิธีอัปเดต journal ด้วยตนเอง{ $slot-7 }
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }บน mac{ $slot-2 } เปิดแอป journal แล้วเลือก{ $slot-3 }การอัปเดต{ $slot-4 }ในแถบด้านข้าง แอป { $slot-5 } มีหน้าการอัปเดตของตัวเองในการตั้งค่า ดู{ $slot-6 }วิธีอัปเดต journal ด้วยตนเอง{ $slot-7 }
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }บน { $slot-2 }{ $slot-3 } เปิด { $slot-4 }journal{ $slot-5 } จากเมนูเริ่ม แล้วจัดการการอัปเดตที่นั่น
 
