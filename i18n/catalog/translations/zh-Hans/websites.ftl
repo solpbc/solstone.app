@@ -1986,7 +1986,7 @@ site.featurescustody.featuresprivacy = { $slot-1 }功能{ $slot-2 } / 隐私
 
 site.featurescustody.fingerprintseachfile = 为每个文件生成指纹
 
-site.featurescustody.godeeper = 深入看看
+site.featurescustody.godeeper = 深入查看
 
 site.featurescustody.howadevicehandsfilestoyour = 设备如何把文件交到你的 journal
 
@@ -3612,7 +3612,7 @@ site.pageintegrate.what = 什么
 
 site.pageintegrate.whatitis = 它是什么
 
-site.pageintegrate.whatkindsofmaterial = 哪些种类的材料
+site.pageintegrate.whatkindsofmaterial = 哪些种类的内容
 
 site.pageintegrate.whatyoucontrol = 你能控制什么
 

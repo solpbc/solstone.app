@@ -30,7 +30,7 @@ account.backuperase.billingstillonpaidothersleft = 你的其他加密备份和�
 
 account.backuperase.billingstillonscout = 你的 scout 使用权限和你设备上的 journal 不受影响。
 
-account.backuperase.checkstatuscta = 查看状态
+account.backuperase.checkstatuscta = 检查状态
 
 account.backuperase.confirmheading = 删除加密备份
 
@@ -146,7 +146,7 @@ account.backuperase.listleadone = 删除一份备份只移除那份加密副本�
 
 account.backuperase.listunavailable = { $slot-1 } 现在未能加载你的加密备份。过一会儿重新加载再试。
 
-account.backuperase.metaaccepted = 已开始
+account.backuperase.metaaccepted = 已启动
 
 account.backuperase.metacleanup = 存储清理
 
@@ -1110,7 +1110,7 @@ account.portal.youcanturnitofffromthejournalanytime = 你可以随时从 journal
 
 account.portal.youneverhavepayusyourjournal = 你从不必向我们付费。你的 journal 可以用本机模型在你自己的电脑上思考，也可以用你自己的模型，两种方式 { $slot-1 } 都不在路径上。订阅只用于 { $slot-2 } 为你运行的机密硬件。
 
-account.portal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，只属于你。
+account.portal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，而且只属于你。
 
 account.portal.yourjournalneedsanupdatebeforeit = 你的 journal 需要更新，然后才能使用你的 { $slot-1 } 地址。在它运行的那台电脑上更新 journal，你的地址会自己打开。
 
@@ -1196,7 +1196,7 @@ account.renewal.thankyoufromjer = 谢谢，来自 jer
 
 account.renewal.weappreciateyoubeingapartofourmissiontogivee = 感谢你参与我们的使命：给每个人一个安放数字记忆的安全地方。
 
-account.renewal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，只属于你。
+account.renewal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，而且只属于你。
 
 account.scout.apply = 申请
 
@@ -1212,7 +1212,7 @@ account.scout.keptfornothing = 不收费保留
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }这项登录的 scout 使用权限已获准
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = 不保留内容 · 没有人审看 · 不用于训练
+account.scout.nocontentisretainednohumanreviewsitnothingisus = 不保留内容 · 没有人审阅 · 不用于训练
 
 account.scout.pending = 待处理
 
@@ -1232,7 +1232,7 @@ account.scout.testerprogram = · 测试计划
 
 account.scout.yourjournaldoesthechecking = 由你的 journal 来检查
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果它验证不了，就不会发送。
+account.scout.yourjournalmustverifytheservicebeforeanythingi = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果无法验证，它不会发送。
 
 account.scout.yourservices = 你的服务
 
@@ -1388,7 +1388,7 @@ account.services.noanalyticsandnotrackingsignin = 没有分析，也不追踪。
 
 account.services.noanalyticsnobehavioralprofilingandno = 没有分析，没有行为画像，路径上没有第三方，除了你手机的推送服务，以及 iphone 上的 { $slot-1 }，我们的这一跳运行在它的网络上。通知绝不会变成监视你的方式。
 
-account.services.nocontentisretainednohumanreviews = 不保留内容 · 没有人审看 · 不用于训练
+account.services.nocontentisretainednohumanreviews = 不保留内容 · 没有人审阅 · 不用于训练
 
 account.services.nocontentisretainednohumanreviews2 = 不保留内容 · 没有人审看 · 不用于训练。
 
@@ -1624,11 +1624,11 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = 你的 journal
 
 account.services.yourjournalisencryptedonyourdevice = 你的 journal 用一把只有你持有的密钥在你的设备上加密。存放这份副本的人看到的始终只是一份读不了的数据块。
 
-account.services.yourjournalmustverifyservicebeforeanything = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果它验证不了，就不会发送。
+account.services.yourjournalmustverifyservicebeforeanything = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果无法验证，它不会发送。
 
 account.services.yourjournalmustverifyservicebeforeanything3 = 你的 journal 必须先验证这项服务，然后才会发送任何内容；如果它验证不了，就不会发送。
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果它验证不了，就不会发送。
+account.services.yourjournalmustverifytheservicebeforeanythingi = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果无法验证，它不会发送。
 
 account.services.yourjournalsagentsappworkswith = 你的 journal 的智能体应用可以使用你自己的路由，也可以使用 { $slot-1 }；{ $slot-2 } 是地址，智能体应用是你管理连接对象的地方。
 
@@ -1932,7 +1932,7 @@ account.supportdraft.reportfrom2 = 报告来自{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = 你的浏览器未能为登录保存这份报告。先复制下面的内容，登录之后再粘贴到支持里。
 
-account.supportforms.working = 正在处理…
+account.supportforms.working = 正在进行…
 
 account.supportforms.yourversionsaretoolongkeepthem = 你的版本信息太长。保持在 8192 字节以内。
 
