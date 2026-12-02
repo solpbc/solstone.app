@@ -924,7 +924,7 @@ site.brandsystem.whatanobjectorapageis = le support de l’objet ou de la page. 
 
 site.brandsystem.whatgoesintoyourjournal = ce qui va dans ton journal
 
-site.brandsystem.yourjournalisalwaysprivateonlyyours = ton journal reste toujours privé, à toi seul.
+site.brandsystem.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé, rien qu’à toi.
 
 site.chrome.download = télécharger
 
@@ -1000,7 +1000,7 @@ site.custodybrowser.keptgoesagainlater = conservé, nouvel envoi plus tard
 
 site.custodybrowser.noanswerkept = aucune réponse, conservé
 
-site.custodybrowser.nothingyet = rien pour le moment
+site.custodybrowser.nothingyet = rien pour l’instant
 
 site.custodybrowser.onitswaystillhere = en cours d’envoi, toujours ici
 
@@ -3016,7 +3016,7 @@ site.pagedownloadmac.downloadthestandalonejournalapp = télécharger l’app jou
 
 site.pagedownloadmac.downloadthestandalonesolstoneapp = télécharger l’app { $slot-1 } seule
 
-site.pagedownloadmac.experiences = experiences
+site.pagedownloadmac.experiences = expériences
 
 site.pagedownloadmac.installbothappsthenopeneitherone = installe les deux apps puis ouvre l’une d’elles. la configuration te guide pour choisir le dossier de ton journal, sa marque permanente et le mode de réflexion, puis te demande ce que tu veux partager. le micro et l’écran restent désactivés jusqu’à ce que tu les actives. à la fin, ton journal s’ouvre dans ton navigateur.
 
@@ -3370,7 +3370,7 @@ site.pageinstall.whatyousharewiththesolstoneapp = ce que tu partages avec l’ap
 
 site.pageinstall.whenyoucontinuefromthejournalwindow = quand tu continues depuis la fenêtre du journal, son lien d’association est déjà renseigné. si tu installes l’app plus tard, elle trouve ton journal sur cet ordinateur. un clic suffit pour la connecter. pour un journal sur un autre ordinateur, ouvre { $slot-1 }associer un appareil{ $slot-2 } dans ce journal, utilise son lien d’association dans l’app { $slot-3 }, puis compare les marques.
 
-site.pageinstall.wheredoesthethinkinghappen = où se fait la réflexion ?
+site.pageinstall.wheredoesthethinkinghappen = où se passe la réflexion ?
 
 site.pageinstall.whileoursigningreputationbuildswindowsmay = le temps que la réputation de notre signature s’établisse, { $slot-1 } peut prévenir qu’il n’a pas pu vérifier l’app { $slot-2 } car elle est peu téléchargée. l’éditeur affiché est { $slot-3 }. ensuite, choisis ce que tu partages dans l’app { $slot-4 }.
 
@@ -3408,7 +3408,7 @@ site.pageintegrate.anapporagentotherpeopleinstall = pour une app ou un agent que
 
 site.pageintegrate.anyothermcpclient = tout autre client MCP
 
-site.pageintegrate.anywhereatyourowndomain = d’où tu veux, à ton propre domaine
+site.pageintegrate.anywhereatyourowndomain = de n’importe où, via ton propre domaine
 
 site.pageintegrate.anywherethroughsolstoneme = d’où tu veux, via { $slot-1 }
 
@@ -3610,7 +3610,7 @@ site.pageintegrate.what = quoi
 
 site.pageintegrate.whatitis = ce que c’est
 
-site.pageintegrate.whatkindsofmaterial = quels types d’éléments
+site.pageintegrate.whatkindsofmaterial = quels types de contenu
 
 site.pageintegrate.whatyoucontrol = ce que tu contrôles
 

@@ -1120,7 +1120,7 @@ account.portal.youcanturnitofffromthejournalanytime = tu peux désactiver le ser
 
 account.portal.youneverhavepayusyourjournal = tu n’as aucune obligation de nous payer. ton journal peut faire sa réflexion sur ton ordinateur avec le modèle local, ou avec ton propre modèle. dans les deux cas, { $slot-1 } n’intervient pas. l’abonnement couvre uniquement le matériel de traitement confidentiel que { $slot-2 } exploite pour toi.
 
-account.portal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé. il n’appartient qu’à toi.
+account.portal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé, rien qu’à toi.
 
 account.portal.yourjournalneedsanupdatebeforeit = ton journal a besoin d’une mise à jour avant de pouvoir utiliser ton adresse { $slot-1 }. mets à jour ton journal sur l’ordinateur où il fonctionne, et ton adresse s’activera toute seule.
 
@@ -1206,7 +1206,7 @@ account.renewal.thankyoufromjer = merci, de la part de jer
 
 account.renewal.weappreciateyoubeingapartofourmissiontogivee = merci de contribuer à notre mission : offrir à chacun un endroit sûr pour ses souvenirs numériques.
 
-account.renewal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé. il n’appartient qu’à toi.
+account.renewal.yourjournalisalwaysprivateonlyyours = ton journal est toujours privé, rien qu’à toi.
 
 account.scout.apply = déposer une demande
 
@@ -1242,7 +1242,7 @@ account.scout.testerprogram = · programme de test
 
 account.scout.yourjournaldoesthechecking = ton journal effectue la vérification
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = ton journal doit vérifier le service avant tout envoi. s’il ne peut pas le vérifier, il n’envoie rien.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = ton journal doit vérifier le service avant tout envoi. s’il n’y parvient pas, il n’envoie rien.
 
 account.scout.yourservices = tes services
 
@@ -1634,13 +1634,13 @@ account.services.yourjournalgetsanaddressontheinternetanagentsr = ton journal re
 
 account.services.yourjournalisencryptedonyourdevice = ton journal est chiffré sur ton appareil avec une clé que personne d’autre que toi ne détient. qui stocke la copie ne voit jamais qu’un bloc illisible.
 
-account.services.yourjournalmustverifyservicebeforeanything = ton journal doit vérifier le service avant tout envoi. s’il ne peut pas le vérifier, il n’envoie rien.
+account.services.yourjournalmustverifyservicebeforeanything = ton journal doit vérifier le service avant tout envoi. s’il n’y parvient pas, il n’envoie rien.
 
 account.services.yourjournalmustverifyservicebeforeanything3 = ton journal doit vérifier le service avant tout envoi. s’il ne peut pas le vérifier, il n’envoie rien.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = ton journal doit vérifier le service avant tout envoi. s’il ne peut pas le vérifier, il n’envoie rien.
+account.services.yourjournalmustverifytheservicebeforeanythingi = ton journal doit vérifier le service avant tout envoi. s’il n’y parvient pas, il n’envoie rien.
 
-account.services.yourjournalsagentsappworkswith = l’app agents de ton journal fonctionne avec ton propre chemin d’accès ou avec { $slot-1 }. { $slot-2 } est l’adresse. l’app agents te permet de gérer ce qui se connecte.
+account.services.yourjournalsagentsappworkswith = l’app agents de ton journal fonctionne avec ton propre mode de connexion ou avec { $slot-1 }. { $slot-2 } est l’adresse, et l’app agents te permet de gérer ce qui se connecte.
 
 account.services.yourjournalstaysondeviceitruns = ton journal reste sur l’appareil où il fonctionne. les empreintes vocales et les profils de locuteurs sont calculés sur ton appareil et n’en sortent jamais. rien n’est transmis à un fournisseur d’IA tiers.
 
@@ -1942,7 +1942,7 @@ account.supportdraft.reportfrom2 = rapport de{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = ton navigateur n’a pas pu enregistrer ce rapport pour la connexion. copie-le ci-dessous, puis colle-le dans l’assistance une fois ta session ouverte.
 
-account.supportforms.working = traitement en cours…
+account.supportforms.working = opération en cours…
 
 account.supportforms.yourversionsaretoolongkeepthem = tes versions sont trop longues. reste sous 8192 octets.
 
