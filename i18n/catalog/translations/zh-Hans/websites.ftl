@@ -6,7 +6,7 @@ site.brand.appiconcream = app-icon-cream
 
 site.brand.appiconcreamsquircle = app-icon-cream-squircle
 
-site.brand.appiconqrtilegroundtheonly = 应用图标 / 二维码卡片底色 — 唯一用于图标的奶油色
+site.brand.appiconqrtilegroundtheonly = 应用图标 / 二维码卡片底色：唯一用于图标的奶油色
 
 site.brand.appicontransparent = app-icon-transparent
 
@@ -16,9 +16,9 @@ site.brand.boxed = 加框
 
 site.brand.brandsolstone = 品牌 · { $slot-1 }
 
-site.brand.canonicalencodessolstoneappscanverified = 规范 — 编码为 { $slot-1 }，已扫描验证
+site.brand.canonicalencodessolstoneappscanverified = 标准版本，二维码指向 { $slot-1 }，已经过扫码验证
 
-site.brand.contentonlyonlightnormalsizetext = 只用于内容，在浅色上 — 常规字号的文本和链接使用 #A15F17；焦点环 { $slot-1 } 大号文本可以用这个（3:1）。不是标志颜色，也不用于深色上的文本
+site.brand.contentonlyonlightnormalsizetext = 仅用于浅色背景上的内容：常规字号的文字和链接使用 #A15F17；焦点环 { $slot-1 } 大字号文字可用此色（3:1）。此色不用作标志颜色，也不用于深色背景上的文字。
 
 site.brand.copy = 复制
 
@@ -34,13 +34,13 @@ site.brand.copyhexffcc33 = 复制十六进制 #FFCC33
 
 site.brand.copysvg = 复制 { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = dayground：把标志用作一天里不同时刻的背景，带完整规格和试验场
+site.brand.daygroundthelogoasatimeof = dayground：随一天中不同时刻变化的标志背景，附完整规范和交互演示
 
 site.brand.dodont = 要 { $slot-1 } 不要
 
 site.brand.dontboxed = 不要：加框
 
-site.brand.dontmodifythelogosnorecoloring = 不要改动这些标志 — 不要重新着色（上面的无障碍规则除外）、拉伸、旋转或添加效果
+site.brand.dontmodifythelogosnorecoloring = 不要改动这些标志：不要重新着色（上面的无障碍规则除外）、拉伸、旋转或添加效果
 
 site.brand.dontrecolored = 不要：重新着色
 
@@ -50,11 +50,11 @@ site.brand.dontshadowed = 不要：加阴影
 
 site.brand.dontstretched = 不要：拉伸
 
-site.brand.dontuseourlogosornames = 不要用我们的标志或名称来暗示 { $slot-1 } 构建、背书或关联了某个我们并未构建、或我们并不属于其中的事物
+site.brand.dontuseourlogosornames = 不要用我们的标志或名称，暗示 { $slot-1 } 制作或认可了我们并未参与制作的东西，或与我们并无关联的事物有关。
 
-site.brand.dontusethemasyourown = 不要把它们用作你自己的产品、应用或社交身份，也不要以任何会让理性的人读成“这是 { $slot-1 }”的方式使用它们
+site.brand.dontusethemasyourown = 不要把它们用作自己的产品、应用或社交身份标识，也不要以任何容易让人误以为“这就是 { $slot-1 }”的方式使用。
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }下载全部 { $slot-2 }{ $slot-3 } — 每一种变体，完整尺寸阶梯，{ $slot-4 } + { $slot-5 } + { $slot-6 }。
+site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }下载全部 { $slot-2 } 品牌素材{ $slot-3 }：所有变体和尺寸，提供 { $slot-4 } + { $slot-5 } + { $slot-6 }。
 
 site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#1A1A1A{ $slot-4 } 上 { $slot-5 } 7.08:1 — { $slot-6 }通过{ $slot-7 } — 作为文本或标志都可以
 
@@ -110,11 +110,11 @@ site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }一段话{ $slot-2 }{ $slot-3 } 是一个个人 journal 平台。{ $slot-4 } 应用收下你分享给它的内容，全部进入你的 journal。由此产生一个人独自无法拥有的能力：你生活中每一个人和每一个项目的知识图谱，以及对全部内容的搜索。环境自动记忆，让你可以完全在场。你的 journal 始终是私密的，而且只属于你。{ $slot-5 } 是它背后的公司，一家 public benefit corporation，其法律约定落实数据隐私和拥有者的控制。开源、可自行托管，以及你可以信任的可选服务。
 
-site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }一句话{ $slot-2 }环境自动记忆，让你可以完全在场。
+site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }一句话{ $slot-2 }在日常中自动留下记忆，让你专心活在当下。
 
 site.brand.orangeink = 橙墨
 
-site.brand.orangelogovstext = 橙色 — 标志对文本
+site.brand.orangelogovstext = 橙色：标志和文字的用色区别
 
 site.brand.ourpaletteisdefinedinhexfor = 我们的调色板以十六进制定义。印刷时，在你的色彩管理工作流里从十六进制换算。十六进制始终是参照：当印刷方需要专色时，对照十六进制在样张上选定，因为没有固定的 Pantone 能呈现出和屏幕完全一样的颜色。
 
@@ -130,9 +130,9 @@ site.brand.png512 = { $slot-1 } 512
 
 site.brand.qrcode = 二维码
 
-site.brand.qrcream = 二维码 — 奶油色
+site.brand.qrcream = 二维码：奶油色
 
-site.brand.qrwhite = 二维码 — 白色
+site.brand.qrwhite = 二维码：白色
 
 site.brand.recolored = 重新着色
 
@@ -142,7 +142,7 @@ site.brand.rotated = 旋转
 
 site.brand.scanverifiedwithtwodecodersencodessolstone = 经两个解码器扫描验证，编码为 { $slot-1 }{ $slot-2 }{ $slot-3 }。印刷时最小约 2{ $slot-4 }cm / 0.8{ $slot-5 }in；保留静区；不要重新着色或裁切{ $slot-6 }。奶油色规范版用于奶油色或中性表面；另有白色次要版，用于纯白表面。
 
-site.brand.secondaryonlyforpurewhitesurfaces = 次要 — 只用于纯白表面
+site.brand.secondaryonlyforpurewhitesurfaces = 备用版本：仅用于纯白背景
 
 site.brand.seethefulldesignstoryofthe = 看标志的完整设计故事
 
@@ -188,9 +188,9 @@ site.brand.surfacecream = 表面奶油色
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = 这就是全部的立场，而且和产品的立场一样：一个你可以打开开发者工具、却什么也找不到的品牌页。没有账户，没有跟踪，没有 cookie，没有分析，没有任何第三方的东西。我们宁愿赢得它，而不是衡量它。
+site.brand.thatsthewholestanceandit = 这就是我们的立场，也和产品一贯的做法一样：打开开发者工具，这个品牌页里找不到这些东西。无需账户，无跟踪，无 cookie，无访问统计，也不接入任何第三方。信任要靠行动赢得，我们不靠统计来衡量它。
 
-site.brand.thebrandsystemthenumbersthecolors = 品牌系统：数字、颜色、太阳仪器、纹场和字体
+site.brand.thebrandsystemthenumbersthecolors = 品牌系统：数字、颜色、太阳仪、纹样和字体
 
 site.brand.thecreams = 奶油色
 
@@ -202,7 +202,7 @@ site.brand.thelogofullcoloronlight = 标志，全彩 { $slot-1 } 在浅色上
 
 site.brand.thelogosbeams = 标志的光束{ $slot-1 }
 
-site.brand.theseassetsarefreetousefor = 这些品牌资产文件可以自由使用：用于新闻报道，用于写关于 { $slot-1 } 的内容，用于集成，以及用于表明一个项目与 { $slot-2 } 一起工作。不需要账户，不需要表单，不需要许可邮件。取你需要的。
+site.brand.theseassetsarefreetousefor = 这些品牌资产文件可以自由使用：用于媒体报道、撰写有关 { $slot-1 } 的内容、做集成，或展示项目如何与 { $slot-2 } 配合。无需账户、表单或邮件许可。按需取用。
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 } 标志在每个表面上是同一套配方：一个 { $slot-2 }#E8913A{ $slot-3 } 环，配 { $slot-4 }#FFCC33{ $slot-5 } 光束。标志是图形，不是文本，所以文本对比度规则（WCAG SC 1.4.3）并不适用于它，sol 橙在奶油色和白色上都保持不变。橙色{ $slot-6 }文本{ $slot-7 }则不同，在浅色上按字号分开。常规字号的橙色文本，包括链接，使用 { $slot-8 }#A15F17{ $slot-9 }，在白色、表面奶油色和卡片奶油色上都达到 4.5:1。焦点环和大号文本可以用橙墨 { $slot-10 }#B06A1A{ $slot-11 }，它达到 3:1。在深色上规则反过来，达到 4.5:1 的是 sol 橙 { $slot-12 }#E8913A{ $slot-13 }，数值为 7.08:1。
 
@@ -210,7 +210,7 @@ site.brand.thesolstonelogoisthesunitself = { $slot-1 } 标志就是太阳本身�
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。可以自由使用，不需要账户或许可邮件。本页不从任何别人的服务器加载内容。
 
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。取你需要的：用于新闻报道，用于写关于 { $slot-2 } 的内容，用于表明你的项目与它一起工作。不需要账户，不需要表单，不需要许可邮件。
+site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。按需取用：可以用于媒体报道、撰写有关 { $slot-2 } 的内容，或展示你的项目如何与它配合。无需账户、表单或邮件许可。
 
 site.brand.thesolstonelogosringagraphic = { $slot-1 } 标志的环{ $slot-2 }（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
 
@@ -226,7 +226,7 @@ site.brand.thetypefacescomfortaaandinterareopen = 字体 { $slot-1 }Comfortaa{ $
 
 site.brand.thewhy = 为什么
 
-site.brand.thispageloadsnothingfromanyoneelse = 这个页面不从任何别人的服务器加载任何东西：没有第三方字体，没有分析，没有跟踪，没有 cookie。打开开发者工具检查。这就是重点。
+site.brand.thispageloadsnothingfromanyoneelse = 本页不会从第三方服务器加载任何内容：没有第三方字体，没有访问统计，没有跟踪，也没有 cookie。打开开发者工具就能核对。这正是我们的用意。
 
 site.brand.tilecream = 卡片奶油色
 
@@ -270,7 +270,7 @@ site.branddayground.place = 地点
 
 site.branddayground.playadayin20seconds = 用 20 秒播放一天
 
-site.branddayground.playground = 试验场
+site.branddayground.playground = 交互演示
 
 site.branddayground.screen = 屏幕
 
@@ -282,17 +282,17 @@ site.branddayground.tablet = 平板电脑
 
 site.branddayground.thebrandsystem = 品牌系统
 
-site.branddayground.thedaygroundissolstonesbackgroundthe = dayground 是 { $slot-1 } 的背景。标志在一天里穿过屏幕，星星在夜晚出现。完整的规范、一个试验场，以及智能体可以用的文件。这一页不从任何别人的服务器加载任何东西。
+site.branddayground.thedaygroundissolstonesbackgroundthe = dayground 是 { $slot-1 } 的背景。白天，标志穿过屏幕；夜晚，星星出现。这里有完整规范、交互演示，以及智能体可以使用的文件。本页不会从第三方服务器加载任何内容。
 
-site.branddayground.theplaygroundrunsthesameengineas = 试验场用的引擎和这个网站一样。这个速度是为了看。在真正的应用里，dayground 每分钟移动一次。
+site.branddayground.theplaygroundrunsthesameengineas = 交互演示用的引擎与本站相同。这里加快播放，方便观察。在实际应用中，dayground 每分钟移动一次。
 
 site.branddayground.thespec = 规范
 
-site.branddayground.thewatchhasnolightmodeso = 手表没有浅色模式，所以它显示深色行。
+site.branddayground.thewatchhasnolightmodeso = 手表没有浅色模式，因此显示深色样式那一行。
 
 site.branddayground.timeofday = 一天中的时间
 
-site.branddayground.tryitdragthroughadayswitch = 试一试。拖过一天，切换屏幕，切换浅色和深色，选一个地点和日期。
+site.branddayground.tryitdragthroughadayswitch = 试试看。拖动时间滑块，看看一天中的变化；也可以切换屏幕、切换浅色和深色模式，或选择地点和日期。
 
 site.branddayground.usingthedayground = 使用 dayground
 
@@ -302,7 +302,7 @@ site.branddayground.watchtheshower = 看流星雨
 
 site.branddayground.web = web
 
-site.branddayground.workedoutonyourdevicefromits = 按它的时区，在你的设备上算出来。什么都没有发送到任何地方。
+site.branddayground.workedoutonyourdevicefromits = 结果按设备的时区在你的设备上算出。没有向外发送任何内容。
 
 site.brandlogo.acrosstenrepeatsthelogobecomes330 = 经十次重复，标志变成 { $slot-1 }330° 的射线节奏{ $slot-2 }，由 { $slot-3 }30° 的空隙{ $slot-4 }隔开。
 
@@ -330,7 +330,7 @@ site.brandlogo.center = 中心
 
 site.brandlogo.chosen = 选用
 
-site.brandlogo.closedformsareconstructiontargetstheselected = 闭式是构造目标 · 选定的源以有限精度存储它们
+site.brandlogo.closedformsareconstructiontargetstheselected = 闭式表达式给出构造的目标值 · 选定的源文件以有限精度保存这些值
 
 site.brandlogo.closeindex = 关闭索引
 
@@ -348,7 +348,7 @@ site.brandlogo.e8913a = #E8913A
 
 site.brandlogo.each36basesectoriselevenparts = 每个 36° 的底扇形是十一份射线、一份空隙。
 
-site.brandlogo.exactsrgbbytesexacthueanglesno = 精确的 sRGB 字节 · 精确的色相角 · 没有取样的颜色
+site.brandlogo.exactsrgbbytesexacthueanglesno = 精确的 sRGB 字节 · 精确的色相角 · 颜色未经采样
 
 site.brandlogo.exactsvgdownload = 精确的 { $slot-1 } · 下载
 
@@ -378,9 +378,9 @@ site.brandlogo.insideeitherpentagondiagonalsideisthe = 在任一五边形内，�
 
 site.brandlogo.intendedcadencearoundthefullbasecircle = 围绕整个底圆的预定周期 · 一条被重复的源射线
 
-site.brandlogo.intheclosedformconstructionbothboundaries = 在闭式构造里，两条边界带有相同的 { $slot-1 }√5/2{ $slot-2 } 偏移。它们之间可见的空隙则不带有这一偏移。
+site.brandlogo.intheclosedformconstructionbothboundaries = 在闭式表达式给出的构造中，两条边界都有相同的 { $slot-1 }√5/2{ $slot-2 } 偏移项。计算两者之间可见的空隙时，这项会抵消。
 
-site.brandlogo.inwardnotsoft = 向内，而不是柔和。
+site.brandlogo.inwardnotsoft = 侧边内收，轮廓依然利落。
 
 site.brandlogo.inwardraycurvecomparedwithastraight = 向内的射线曲线与直边射线的对照
 
@@ -402,7 +402,7 @@ site.brandlogo.n02grammar = 02 · 语法
 
 site.brandlogo.n02sourcegrammar = 02 · 源语法
 
-site.brandlogo.n03constructionfieldclosedformtargets = 03 · 构造场 · 闭式目标
+site.brandlogo.n03constructionfieldclosedformtargets = 03 · 构造场 · 闭式表达式的目标值
 
 site.brandlogo.n03field = 03 · 场
 
@@ -416,7 +416,7 @@ site.brandlogo.n05tenraycadencesourceprecisiontarget = 05 · 十条射线的周�
 
 site.brandlogo.n06ring = 06 · 环
 
-site.brandlogo.n06theringdeterminedclosedformtarget = 06 · 环，已确定 · 闭式目标
+site.brandlogo.n06theringdeterminedclosedformtarget = 06 · 圆环的确定方式 · 闭式表达式的目标值
 
 site.brandlogo.n07cancellation = 07 · 消去
 
@@ -454,9 +454,9 @@ site.brandlogo.n9rotations = + 9 次旋转
 
 site.brandlogo.onecenter = 一个中心。
 
-site.brandlogo.onehalfofonepercentofthe = 27 个单位的跨度的百分之一的一半，按设计也是尖端半径的百分之一。
+site.brandlogo.onehalfofonepercentofthe = 等于 27 单位跨度的 0.5%，也正好是尖端半径的 1%。
 
-site.brandlogo.oneirrationalunitmovesthroughtheradii = 一个无理数单位穿过这些半径，然后消失。
+site.brandlogo.oneirrationalunitmovesthroughtheradii = 同一个无理数项出现在各个半径里，随后在相减时抵消。
 
 site.brandlogo.onemirroredray = 一条镜像射线
 
@@ -564,11 +564,11 @@ site.brandlogo.theirrationaltermsshapethefieldtheir = 无理项塑造这个场�
 
 site.brandlogo.themathisthebalance = 数学就是平衡
 
-site.brandlogo.theonlyauthoredcontour = 唯一创作的轮廓
+site.brandlogo.theonlyauthoredcontour = 唯一单独绘制的轮廓
 
 site.brandlogo.theonlystrokethatsatisfiesbothchoices = 唯一同时满足这两个选择的描边
 
-site.brandlogo.theraybaseandringouteredge = 射线底和环外缘都包含同一个五的平方根除以二这一项。
+site.brandlogo.theraybaseandringouteredge = 射线底和环外缘都包含同一项：√5/2。
 
 site.brandlogo.theselectedlogoisfadedwhilethe = 选定的标志被淡化，而一条射线预定的扫掠及其相邻的空隙被突出显示。
 
@@ -612,7 +612,7 @@ site.brandmerch.acreamnotebookcoverthelogocomes = cream 笔记本封面：标志
 
 site.brandmerch.acreamnotebookcoverthelogogoes = cream 笔记本封面：标志在右下落下
 
-site.brandmerch.acreamphonecasewiththelogo = cream 手机壳，标志在 10:00，很大，并被边缘裁切
+site.brandmerch.acreamphonecasewiththelogo = 奶油色手机壳，印有上午 10:00 时的放大标志，标志在边缘截断
 
 site.brandmerch.acreamphonecasewiththesolar = cream 手机壳，下半部是太阳仪
 
@@ -634,7 +634,7 @@ site.brandmerch.aninkteethelogogoesdown = ink T 恤：标志大幅地在右下�
 
 site.brandmerch.aninkteewiththesolarinstrument = ink T 恤，正面大幅是太阳仪，cream 线条
 
-site.brandmerch.anotebooksendpapersthefieldat = 笔记本的环衬：场以全剂量铺满跨页
+site.brandmerch.anotebooksendpapersthefieldat = 笔记本的环衬：满铺跨页的着色纹样
 
 site.brandmerch.aroundclothoninkwiththe = 圆布巾以 ink 为底，太阳仪是 cream
 
@@ -658,7 +658,7 @@ site.brandmerch.coversunset = 封面，日落
 
 site.brandmerch.cream = cream
 
-site.brandmerch.endpapersthefieldatfulldose = 环衬，全剂量的场
+site.brandmerch.endpapersthefieldatfulldose = 环衬：着色版纹样
 
 site.brandmerch.evening = 傍晚
 
@@ -666,7 +666,7 @@ site.brandmerch.eveningcream = 傍晚，cream
 
 site.brandmerch.eveningink = 傍晚，ink
 
-site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }本页上的每个尺寸、距离和位置都只是起点。{ $slot-2 }最终用眼睛定，在实物上，在设计和打样的时候。
+site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }本页的尺寸、距离和位置都只是建议起点。{ $slot-2 }最终效果要在设计和打样时看实物来定。
 
 site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }品牌系统{ $slot-2 }如何落到实物上：上衣、包、笔记本、手机壳、马克杯、布巾和吊牌。这是一份使用中的参考，还会继续改。
 
@@ -708,7 +708,7 @@ site.brandmerch.sunrise = 日出
 
 site.brandmerch.sunset = 日落
 
-site.brandmerch.thecovercarriesthelogoatsunrise = 封面在日出或日落带上标志。里面，环衬或喷色书边可以按任何剂量把场带上。
+site.brandmerch.thecovercarriesthelogoatsunrise = 封面可以用日出或日落时的标志。内页可在环衬或喷色书边上使用纹样，着色多少不限。
 
 site.brandmerch.thedrawingacrossthefrontstartingaround = 正面的这幅图，宽度大约从 12 in 开始，在领口以下 3 到 4 in。cream 上是 ink 线条，ink 上是 cream 线条。
 
@@ -716,7 +716,7 @@ site.brandmerch.theeveningmugthelogogoesdown = 傍晚的马克杯：标志在右
 
 site.brandmerch.thehangtag = 吊牌
 
-site.brandmerch.thelogoat1000 = 标志在 10:00
+site.brandmerch.thelogoat1000 = 上午 10:00 时的标志
 
 site.brandmerch.thelogoatonetimeofday = 标志取一天中的一个时刻，沿着它在衣服上的路径，宽度大约从 16 in 开始。早晨，它从穿着者的右肩上方进来。傍晚，按你看着这件衣服的方向，它在右下摆上方落下。没有中午的 T 恤。
 
@@ -748,11 +748,11 @@ site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }淡色改为实地。{
 
 site.brandmerch.totes = 托特包
 
-site.brandmerch.twooptionsbothrightthesolarinstrument = 两种都对：太阳仪在下半部，避开摄像头；或者标志在 10:00，很大，并被边缘裁切。
+site.brandmerch.twooptionsbothrightthesolarinstrument = 两种方案都可以：把太阳仪放在下半部，避开摄像头；或把上午 10:00 时的标志放大，让它在边缘截断。
 
 site.brandscript.copied = 已复制
 
-site.brandscript.copyfailed = 复制失败 —
+site.brandscript.copyfailed = 复制失败：
 
 site.brandscript.selectandcopy = 选择并复制
 
@@ -762,7 +762,7 @@ site.brandsystem.amemoryyouragentscanworkfrom = 一份你的智能体可以据�
 
 site.brandsystem.anobject = 一件物件
 
-site.brandsystem.anobjectisagroundonelogo = 一件物件是一个底、一个标志、至多一个图形和至多一个结构点缀，并且至多两种颜色。
+site.brandsystem.anobjectisagroundonelogo = 一件物件由底色、一个标志、最多一个图形和最多一处结构点缀组成，颜色不超过两种。
 
 site.brandsystem.anobjectusesoneortwocolors = 一件物件用一种或两种颜色，再加上它的底。标志自己的金色和橙色就是标志，所以不计入这两种。用 ink、色调或烫箔做成的单色标志，占这两种里的一种。
 
@@ -804,9 +804,9 @@ site.brandsystem.howthelogoitselfisbuilt = 标志本身是怎么构成的
 
 site.brandsystem.inks = 油墨
 
-site.brandsystem.insidefulldose = 内侧：全剂量
+site.brandsystem.insidefulldose = 内侧：着色版
 
-site.brandsystem.inthelogoandthefieldangles = 在标志和场里，角度是 36°，或其各半 18°、9° 和 4.5°；每条直线都沿着五个方向之一，18°、54°、90°、126° 或 162°；没有东西位于 30°、45° 或 60°。
+site.brandsystem.inthelogoandthefieldangles = 标志和纹样中的角度为 36° 或逐次减半所得的 18°、9° 和 4.5°。每条直线都沿五个方向之一：18°、54°、90°、126° 或 162°。没有线条沿 30°、45° 或 60°。
 
 site.brandsystem.kind = 种类
 
@@ -832,7 +832,7 @@ site.brandsystem.onanobjectthesolarinstrumentclose = 在物件上：太阳仪的
 
 site.brandsystem.onanobjectthewordcomesfrom = 在物件上，这个词来自两种标志与名称的锁定组合之一，做成轮廓，从不用字体排出来。它始终是小写，从不带标语，也不用第二种字体。哪一种标志与名称的锁定组合放在哪里，以及文件，都在{ $slot-1 }品牌页{ $slot-2 }。
 
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }在屏幕上，{ $slot-2 }在标志尖端之外留出一个环半径的空。里面只能是底。
+site.brandsystem.onascreenkeeponeringradius = { $slot-1 }在屏幕上，{ $slot-2 }从标志尖端向外留出一个圆环半径的净空。净空内只保留底色。
 
 site.brandsystem.onascreenthelogocrossesthe = 在屏幕上，标志整天横过屏幕。那就是 { $slot-1 }dayground{ $slot-2 }。印刷或做成的物件只取它的一个时刻。
 
@@ -842,9 +842,9 @@ site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }每个物件一个标�
 
 site.brandsystem.onscreenthehairlineisinkat = 在屏幕上，发丝线是 cream 上 30% 的 ink、ink 上 28% 的 cream，或整色金色，并且不细于 1 px。印刷把它变成一种实地色，不细于工艺所允许的。
 
-site.brandsystem.ontheoutsideofanobjectthe = 在物件外侧，场只有轮廓，我们称之为构造剂量。在内侧，内衬、环衬或喷色书边上，它可以取任何剂量的颜色：瘦菱形上是金色，胖菱形上是橙色。
+site.brandsystem.ontheoutsideofanobjectthe = 物件外侧的纹样只画轮廓，这叫轮廓版。内侧可以按任意程度着色，例如用在内衬、环衬或喷色书边上：窄菱形用金色，宽菱形用橙色。
 
-site.brandsystem.outsideconstructiondose = 外侧：构造剂量
+site.brandsystem.outsideconstructiondose = 外侧：轮廓版
 
 site.brandsystem.physicalthingsstartonalightground = 实物从浅色底开始；当底材合适时，也可以是 ink。要复制的十六进制值在 { $slot-1 }品牌页{ $slot-2 }。
 
@@ -856,7 +856,7 @@ site.brandsystem.sixdatepathsfromthelongestday = 六条日期路径，从最长�
 
 site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
 
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }文字操作{ $slot-2 } · Inter Bold, 16 px, orange ink，下方 3 px 处有一条 1 px 的下划线
+site.brandsystem.textactioninterbold16pxorange = { $slot-1 }文字链接{ $slot-2 } · Inter Bold，16 px，orange ink，下方 3 px 处有一条 1 px 的下划线
 
 site.brandsystem.thebrandsystemsolstone = 品牌系统 · { $slot-1 }
 
@@ -864,15 +864,15 @@ site.brandsystem.thedrawing = 这幅图
 
 site.brandsystem.thedrawingthesolarinstrument = 这幅图：太阳仪
 
-site.brandsystem.thefield = 场
+site.brandsystem.thefield = 纹样
 
-site.brandsystem.thefieldatconstructiondoseinkoutlines = 构造剂量的场：瘦菱形和胖菱形的 ink 轮廓，没有填充
+site.brandsystem.thefieldatconstructiondoseinkoutlines = 轮廓版纹样：窄菱形和宽菱形用 ink 勾边，不填色。
 
-site.brandsystem.thefieldatfulldosethesame = 全剂量的场：同样的菱形，有的填金色，有的填橙色
+site.brandsystem.thefieldatfulldosethesame = 着色版纹样：菱形不变，有的填金色，有的填橙色。
 
-site.brandsystem.thefieldistheothergraphicit = 场是另一种图形。它由两个菱形做成，一个瘦，一个胖，角度来自标志自己。它们边对边铺成从不重复的密铺，每条边都沿着那五个方向。
+site.brandsystem.thefieldistheothergraphicit = 纹样是另一种图形。它用两种菱形拼成，一种窄，一种宽，角度都取自标志。两种菱形沿边紧密铺开，图案不重复，每条边都沿五个方向之一。
 
-site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }图形{ $slot-2 }是{ $slot-3 }太阳仪{ $slot-4 }，或构造剂量的{ $slot-5 }场{ $slot-6 }。当物件在{ $slot-7 }一天中的一个时刻{ $slot-8 }带上标志时，标志也是它的图形。
+site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }图形{ $slot-2 }可用{ $slot-3 }太阳仪{ $slot-4 }，也可用轮廓版{ $slot-5 }纹样{ $slot-6 }。如果物件选用了{ $slot-7 }一天中某个时刻{ $slot-8 }的标志，标志就同时充当图形。
 
 site.brandsystem.theline = 这根线
 
@@ -896,9 +896,9 @@ site.brandsystem.thesolarinstrumentinklinesoncream = 太阳仪：cream 上的 in
 
 site.brandsystem.thesolarinstrumentisachartof = 太阳仪是一幅图，标出太阳一年里真正经过丹佛上空的地方，标志在天顶，天空的最高处。
 
-site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } 应用收下你分享给它的，而且全部进入你的 journal。
+site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } 应用收下你分享给它的内容，全部进入你的 journal。
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 品牌系统：这些数字、颜色和底、一根线、太阳仪、场、一天中一个时刻的标志、这个词和字体。这一页不从别人的服务器加载任何东西。
+site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 品牌系统：数字、颜色和底色、线条、太阳仪、纹样、一天中某个时刻的标志、字样和字体。本页不会从第三方服务器加载任何内容。
 
 site.brandsystem.thesystemisbuiltfromsevenradii = 这套系统由七个半径和一个角度构成。前五个是标志自己的：5.632、6.5、7.368、9.118 和 13.5，在光束达到 13.5 的单位里。另外两个把它带到页面和产品的尺度：13.5 × φ 和 13.5 × φ²。
 
@@ -944,7 +944,7 @@ site.chrome.more = 更多
 
 site.chrome.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · 你的 journal 始终是私密的，而且只属于你。{ $slot-2 } 是 { $slot-3 } 的商标。
 
-site.chrome.n2026solpbcyourjournalisalways2 = © 2026 { $slot-1 } · 你的 journal 始终是私密的，而且只属于你。{ $slot-2 } 是 { $slot-3 } 的商标。Apple 和 Apple 标志是 Apple Inc. 的商标，在美国和其他国家注册。{ $slot-4 } 是 Apple Inc. 的服务标记。{ $slot-5 } 和 { $slot-6 } 标志是 Google LLC 的商标。
+site.chrome.n2026solpbcyourjournalisalways2 = © 2026 { $slot-1 } · 你的 journal 始终是私密的，而且只属于你。{ $slot-2 } 是 { $slot-3 } 的商标。Apple 和 Apple 标志是 Apple Inc. 在美国及其他国家注册的商标。{ $slot-4 } 是 Apple Inc. 的服务商标。{ $slot-5 } 和 { $slot-6 } 标志是 Google LLC 的商标。
 
 site.chrome.onyourwifiorvpn = 在你的无线局域网或 VPN 上
 
@@ -954,7 +954,7 @@ site.chrome.phone = 手机
 
 site.chrome.privacy = 隐私
 
-site.chrome.releases = 发布的版本
+site.chrome.releases = 版本发布
 
 site.chrome.services = 服务
 
@@ -980,29 +980,29 @@ site.chrome.whatsnewinthisversion = 这一版的新内容
 
 site.custodybrowser.alreadyheld = 已经留着
 
-site.custodybrowser.answeredalreadyheld = 已回答：已经留着
+site.custodybrowser.answeredalreadyheld = 已回复：已有副本
 
-site.custodybrowser.answeredreceivednotwritten = 已回答：已收到，未写入
+site.custodybrowser.answeredreceivednotwritten = 已回复：已收到，未写入
 
-site.custodybrowser.answeredwritten = 已回答：已写入
+site.custodybrowser.answeredwritten = 已回复：已写入
 
 site.custodybrowser.audio1405to1410 = 音频，14:05 到 14:10
 
 site.custodybrowser.checking = 正在检查
 
-site.custodybrowser.eachfilegoestoyourjournalwith = 每个文件都带着自己的文件指纹，送到你的 journal。上传完成并不是回答，所以这三个都留在手机上。
+site.custodybrowser.eachfilegoestoyourjournalwith = 每个文件都带着各自的指纹发往你的 journal。上传完不等于收到了 journal 的回复，所以这三份文件都还留在手机上。
 
-site.custodybrowser.fiveminutesaretakeninandwait = 这五分钟已经收下，并在手机上等你的 journal。目前还没有任何东西离开。
+site.custodybrowser.fiveminutesaretakeninandwait = 这五分钟的内容已收下，暂留在手机上，等着发往你的 journal。内容还没有发出去。
 
 site.custodybrowser.held = 已留着
 
 site.custodybrowser.keptgoesagainlater = 留着，稍后再送
 
-site.custodybrowser.noanswerkept = 没有回答，留着
+site.custodybrowser.noanswerkept = 未收到回复，保留副本
 
 site.custodybrowser.nothingyet = 还没有
 
-site.custodybrowser.onitswaystillhere = 在路上，仍在这里
+site.custodybrowser.onitswaystillhere = 正在发送，本机仍有副本
 
 site.custodybrowser.onthisphone = 在这台手机上
 
@@ -1012,11 +1012,11 @@ site.custodybrowser.removedfromthephone = 已从手机上移除
 
 site.custodybrowser.screen1405to1410 = 屏幕，14:05 到 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = 手机再次检查自己的副本，然后移除你的 journal 留着的那两份。屏幕文件留着，稍后再送。
+site.custodybrowser.thephonechecksitsowncopiesagain = 手机再次核对本机副本，然后移除 journal 里已经有的那两份。屏幕文件继续留在手机上，稍后再发。
 
 site.custodybrowser.whereyouwere1405to14 = 你当时在的地方，14:05 到 14:10
 
-site.custodybrowser.withnoanswernothingisremovedeverything = 没有回答，就什么都不移除。一切都在手机上等待，等能连上你的 journal 时再送出。
+site.custodybrowser.withnoanswernothingisremovedeverything = 只要没收到 journal 的回复，手机就不会移除任何文件。所有文件都留在手机上，等能连上你的 journal 时再发。
 
 site.custodybrowser.written = 已写入
 
@@ -1042,11 +1042,11 @@ site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }。** 手机应�
 
 site.daygroundspec.aniossheetdoesnotpausethe = **ios 面板不暂停天空。** 面板可以只有半高，被推入的屏幕共用这片天空，所以共用的时钟一直在走，直到某个平台表明有一块面板把它完全盖住。这是已知的限制，不是对隐藏工作会停止的保证。
 
-site.daygroundspec.anyplatformloadmarksvgviewbox2 = **任何平台。** 加载 { $slot-1 }（viewBox { $slot-2 }，尖端半径 13.5，大约为 { $slot-3 }）。按 { $slot-4 } 缩放，把中心平移到 P(t)，裁剪到表面，不透明度为 α。底色来自 § 6，辉光来自 § 7，时间来自 §§ 4 和 5。§§ 3 到 7 里的一切都是 { $slot-5 } 的纯函数，也就是 { $slot-7 } 里的 { $slot-6 }：按那个函数写一次，并对照 { $slot-8 } 测试。**从系统读取外观，绝不自行设置。** 夜空是同一类函数，即该帧上的 { $slot-9 }，另外只有流星使用小数秒（§ 10）。
+site.daygroundspec.anyplatformloadmarksvgviewbox2 = **任何平台。** 加载 { $slot-1 }（viewBox { $slot-2 }，以 { $slot-3 } 为中心的尖端半径为 13.5）。按 { $slot-4 } 缩放，把中心移到 P(t)，裁剪至画面范围，不透明度设为 α。底色见 § 6，辉光见 § 7，时间见 §§ 4 和 5。§§ 3 至 7 的所有结果都是 { $slot-5 } 的纯函数，即 { $slot-7 } 中的 { $slot-6 }：按这个函数实现一次，并用 { $slot-8 } 核对。**外观从系统读取，绝不自行设置。** 夜空同样按该帧的 { $slot-9 } 求值，只有流星另外用到不足一秒的时间分量（§ 10）。
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **表面出于自己的理由、手头已经有的位置。** 平台自己的太阳时，只要已经有、并且什么都不索取，就算这一级。dayground 从不自己取得位置：没有权限提示，也在任何授权状态下都不调用平台的位置 api。已经授予的权限不会改变这一点，因为只要这次调用是 dayground 发出的，它就仍然是一次位置请求。
+site.daygroundspec.apositionthesurfacealreadyhasin = **界面因自身功能而已经掌握的位置。** 如果平台已有太阳时且无需再请求，也归这一层。dayground 从不主动获取位置：不会请求授权，无论当前授权状态如何，也不会调用平台的位置 api。即使已获授权也一样，因为只要由 dayground 发起调用，它就仍然是一次位置请求。
 
-site.daygroundspec.appearancedaynightduskthewindowthe = | 外观 | 白天 | 夜晚（黄昏 → 时间窗，时间窗 → 黎明） | 真夜 | 其上的文字 |
+site.daygroundspec.appearancedaynightduskthewindowthe = | 外观 | 白天 | 夜晚（黄昏 → 时间窗，时间窗 → 黎明）| 真夜 | 其上的文字 |
 
 site.daygroundspec.appearancetheownerssystemappearancenever = | **外观** | **拥有者的系统外观**，从不看时钟，也没有自己的设置项 | 拥有者的设置就是这项设置 |
 
@@ -1058,7 +1058,7 @@ site.daygroundspec.at0800thetopleftquarter = 08:00 时露出标志的左上四�
 
 site.daygroundspec.atnightthelogoisntdrawn = 夜晚不绘制标志，于是天空作为唯一的图形补上这个位置。一个表面仍然只有一天：标志离开时天空出现，它们只在晨昏共用屏幕。
 
-site.daygroundspec.atranslucentpanelovertheskyis = **天空上的半透明面板，至少是它的浅色的 95%。** 奶油色为 90% 时，面板上的橙色文字 { $slot-1 } 叠在浅色真夜上，测得 4.42:1；为 95% 时，测得 4.67:1。
+site.daygroundspec.atranslucentpanelovertheskyis = **叠在天空上的半透明面板，其浅色底色的不透明度至少为 95%。** 浅色模式进入真夜时，面板以 90% 不透明度使用奶油色，橙色文字 { $slot-1 } 的对比度为 4.42:1；提高到 95% 时为 4.67:1。
 
 site.daygroundspec.att0andt1no = 在 { $slot-1 } 和 { $slot-2 }，标志的任何部分都不可见（尖端恰好碰到角）。
 
@@ -1070,7 +1070,7 @@ site.daygroundspec.awebviewonwindowshasno = **{ $slot-1 } 上的 Web 视图**没
 
 site.daygroundspec.bowdirectiontowardthetopofthe = | **弓高的方向** | 朝向画面的**顶部** | 于是标志在正午最高 |
 
-site.daygroundspec.bowsagittachord007919tan36 = | **弓高**（矢高 ÷ 弦） | **0.07919** | { $slot-1 } |
+site.daygroundspec.bowsagittachord007919tan36 = | **弓高**（矢高 ÷ 弦）| **0.07919** | { $slot-1 } |
 
 site.daygroundspec.brightnesscurveriseholdsetsineease = | **亮度曲线** | **升起 · 保持 · 落下**：路径的前 22% 正弦缓入，中间为满，最后 22% 正弦缓出 | |
 
@@ -1078,7 +1078,7 @@ site.daygroundspec.buildingsomethingforanownerfromtheir = 在用拥有者的 jou
 
 site.daygroundspec.cliptothesurfacenothingofthe = **裁剪**到表面。标志没有任何部分画到画面之外。
 
-site.daygroundspec.colorbeamgoldffcc33everystarboth = | **颜色** | 光束金色 { $slot-1 }，每一颗星，两种外观。不闪烁：一颗星从不改变亮度。 |
+site.daygroundspec.colorbeamgoldffcc33everystarboth = | **颜色** | 光束金色 { $slot-1 }，每一颗星，两种外观。不闪烁：一颗星从不改变亮度。|
 
 site.daygroundspec.colorondarkmixgoldorange0 = **深色上的颜色：** 在 OKLab 中是 { $slot-1 }：太阳离开时为金色，下沉时变暖、趋向橙色，黎明前又冷回金色。
 
@@ -1094,7 +1094,7 @@ site.daygroundspec.contentneverflipseverylightgroundsits = **内容从不反转�
 
 site.daygroundspec.copythesefilesintowhatyoubuild = 把这些文件复制进你构建的东西里。不要从那里链接到这些文件。链接会把拥有者的请求发到我们的服务器，而 dayground 从不需要网络。
 
-site.daygroundspec.dark392e26creammixed080toward = | **深色** | **{ $slot-1 }**：奶油色以 0.80 混向墨色，再以 0.45 混向暖深色 { $slot-2 } · L 0.31 | **{ $slot-3 }**：奶油色以 0.90 混向墨色，再以 0.45 混向暖深色 · L 0.27 | **{ $slot-4 }**: 0.955，然后 0.45 · L 0.25 | 卡片奶油色 ≥ 12.0:1 |
+site.daygroundspec.dark392e26creammixed080toward = | **深色** | **{ $slot-1 }**：奶油色以 0.80 混向墨色，再以 0.45 混向暖深色 { $slot-2 } · L 0.31 | **{ $slot-3 }**：奶油色以 0.90 混向墨色，再以 0.45 混向暖深色 · L 0.27 | **{ $slot-4 }**：0.955，然后 0.45 · L 0.25 | 卡片奶油色 ≥ 12.0:1 |
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **黎明和黄昏** | 黎明 = 日出 − 30 分钟 · 黄昏 = 日落 + 30 分钟 | |
 
@@ -1102,7 +1102,7 @@ site.daygroundspec.dawnduskw1envtfull = **黎明 → 黄昏：** { $slot-1 }，�
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }，{ $slot-2 }，{ $slot-3 }。
 
-site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } 做上面这些事的全部。{ $slot-2 } 在透明背景的页面后面绘制 dayground，并让它停在整分钟上；{ $slot-3 } 给你自己的渲染器返回一帧的数字；{ $slot-4 } 按设备的时区返回日出和日落；{ $slot-5 } 在画布上绘制夜晚。
+site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } 实现了上述功能。{ $slot-2 } 在透明背景的页面下绘制 dayground，并在每个整分钟更新；{ $slot-3 } 返回一帧的数值，供你自己的渲染器使用；{ $slot-4 } 根据设备时区返回日出和日落时间；{ $slot-5 } 在画布上绘制夜空。
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } 引擎，没有依赖
 
@@ -1120,11 +1120,11 @@ site.daygroundspec.elementtherule = | 元素 | 规则 |
 
 site.daygroundspec.endsdawnatthetopleftcorner = | **两端** | 黎明在**左上**角，黄昏在**右下**角 | |
 
-site.daygroundspec.everylabelonthelightnightclears = 浅色夜晚上的每条文字标签，在 { $slot-1 } 上都达到 4.5:1，增强对比度和最大的文字字号也包括在内；天空上的半透明面板至少是它的浅色的 95%（§ 9b）。
+site.daygroundspec.everylabelonthelightnightclears = 在 { $slot-1 } 上，浅色模式下夜间的每条标签都达到 4.5:1 的对比度，包括启用增强对比度或使用最大字号时；叠在天空上的半透明面板，其浅色底色的不透明度至少为 95%（§ 9b）。
 
 site.daygroundspec.everynumberandeveryformulainthe = 每一个数字、每一个公式，按你构建它需要的顺序。演算值由 { $slot-1 } 算出，同样的数字在 { $slot-2 } 里。
 
-site.daygroundspec.everythingsolarstaysonthewholeminute = **跟太阳有关的一切都停在整分钟：** 标志、底色、辉光、星星、尖端、极光和长曝光。只有流星雨里正在移动的流星去读另一套小数时间，所以一条流星在恢复时既不延迟，也不重放，并且第一颗流星在下一个分钟刻度之前就结束的那场流星雨，仍然会画出来。
+site.daygroundspec.everythingsolarstaysonthewholeminute = **与太阳相关的画面元素都按整分钟更新：** 标志、底色、辉光、星星、尖端、极光和长曝光。只有移动的流星另用带小数的时间，因此恢复显示时既不会推迟流星，也不会重播。即使第一条流星在下一次整分钟更新前就结束，也会画出这场流星雨。
 
 site.daygroundspec.flooropacity0 = | **最低不透明度** | **0** | |
 
@@ -1132,15 +1132,15 @@ site.daygroundspec.fromdusktodawntheskycomes = 从黄昏到黎明，天空出现
 
 site.daygroundspec.glowgradientradialalphaaat0 = | **辉光渐变** | 径向：半径的 0% 处 alpha 为 a，38% 处为 0.45 a，100% 处为 0 | |
 
-site.daygroundspec.groundcrossfadedaynightlinearover = | **底色的交叉淡变** | 每个晨昏里，白天 → 夜晚为线性（黎明到日出是 1 → 0，日落到黄昏是 0 → 1）；夜晚 → 真夜按 { $slot-1 }（§ 4） | |
+site.daygroundspec.groundcrossfadedaynightlinearover = | **底色的交叉淡变** | 每个晨昏里，白天 → 夜晚为线性（黎明到日出是 1 → 0，日落到黄昏是 0 → 1）；夜晚 → 真夜按 { $slot-1 }（§ 4）| |
 
-site.daygroundspec.groundslightdayfefcf8nightaea393true = | **底色** | **浅色：** 白天 { $slot-1 } · 夜晚 { $slot-2 } · 真夜 { $slot-3 } · **深色：** 白天 { $slot-4 } · 夜晚 { $slot-5 } · 真夜 { $slot-6 }（§ 6） | |
+site.daygroundspec.groundslightdayfefcf8nightaea393true = | **底色** | **浅色：** 白天 { $slot-1 } · 夜晚 { $slot-2 } · 真夜 { $slot-3 } · **深色：** 白天 { $slot-4 } · 夜晚 { $slot-5 } · 真夜 { $slot-6 }（§ 6）| |
 
 site.daygroundspec.halobydaypeakalpha022 = | **白天的光晕** | 峰值 alpha 为 **0.22** × 亮度曲线 | |
 
 site.daygroundspec.halocolorgoldffcc33 = | **光晕颜色** | 金色 { $slot-1 } | |
 
-site.daygroundspec.haloradiusrrthesuns = | **光晕半径** | **φ × R**（R = 太阳的尖端半径） | φ 阶梯上再高一级 |
+site.daygroundspec.haloradiusrrthesuns = | **光晕半径** | **φ × R**（R = 太阳的尖端半径）| φ 阶梯上再高一级 |
 
 site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **隐藏的工作会停。** 隐藏的浏览器文档，或滚出视野的天空，不运行计时器、动画帧或画布工作，宿主的分钟间隔也包括在内。返回时，它取样当前时间。原生绘制器遵循场景自己的可见性，以及绘制器自己的可见性（在 mac 上，看窗口遮挡和最小化，不看键盘焦点；在手机和 { $slot-1 } 上，看后台状态；手表上未激活的始终显示算作可见，它的后台不算），也遵循系统的减少动态效果和低电量信号。
 
@@ -1160,9 +1160,9 @@ site.daygroundspec.legibilityisfixedinthecontainerand = 易读性固定在容器
 
 site.daygroundspec.letmbelocalminutessincemidnight = 设 **m** 为当地午夜以来的分钟数，**rise** 和 **set** 为同一时钟上的日出和日落，并且 **tw = 30**。
 
-site.daygroundspec.levelsradii1751381 = | **层级** | 半径 1.75 · 1.38 · 1.08 · 0.85 px（每一级 × φ^−½）；深色 alpha 0.92 · 0.64 · 0.45 · 0.31（每一级 × φ^−¾）。层级 *n* 在 { $slot-1 } 越过 0.18 · 0.38 · 0.58 · 0.74 时淡入（在 0.2 上做 smoothstep）：最亮的一级在黄昏出现，真夜里则全部出现。每颗星按 { $slot-2 } 变暗，所以星星在被照亮的角落附近淡去。 |
+site.daygroundspec.levelsradii1751381 = | **层级** | 半径 1.75 · 1.38 · 1.08 · 0.85 px（每一级 × φ^−½）；深色 alpha 0.92 · 0.64 · 0.45 · 0.31（每一级 × φ^−¾）。层级 *n* 在 { $slot-1 } 越过 0.18 · 0.38 · 0.58 · 0.74 时淡入（在 0.2 上做 smoothstep）：最亮的一级在黄昏出现，真夜里则全部出现。每颗星按 { $slot-2 } 变暗，所以星星在被照亮的角落附近淡去。|
 
-site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **浅色** | 表面奶油色 { $slot-1 } | **{ $slot-2 }**：奶油色以 0.70 混向 tone { $slot-3 }，再以 0.30 混向 { $slot-4 }（OKLab）· L 0.72 | **{ $slot-5 }**: tone { $slot-6 } 以 0.45 混向 { $slot-7 } · L 0.61 | 夜晚的墨色为 7.0:1，真夜为 **4.4985:1**（§ 9） |
+site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **浅色** | 表面奶油色 { $slot-1 } | **{ $slot-2 }**：奶油色以 0.70 混向 tone { $slot-3 }，再以 0.30 混向 { $slot-4 }（OKLab）· L 0.72 | **{ $slot-5 }**：tone { $slot-6 } 以 0.45 混向 { $slot-7 } · L 0.61 | 夜晚的墨色为 7.0:1，真夜为 **4.4985:1**（§ 9）|
 
 site.daygroundspec.macthesameswiftrendererasthe = **mac。** 和手机用同一个 Swift 渲染器，放在首次设置屏幕的后面。可见性看窗口遮挡和最小化，不看键盘焦点。
 
@@ -1170,7 +1170,7 @@ site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $sl
 
 site.daygroundspec.motionfollows10aoneverysurfaceno = **每个表面上的运动都遵循 § 10a：** 在浏览器里、在减少动态效果或低电量下，以及手表垂腕时，流星都不移动。完整运动只在一条流星正在下落时做动画，并且不超过 60 fps。极光最多每分钟走一步，在减少动态效果和低电量下保持一个形状；手表垂腕是例外，那里它每分钟走一步。
 
-site.daygroundspec.motiontheminutetickwithoneexception = | **运动** | 分钟刻度，只有一个例外：流星雨的流星，只在 apple 设备上 { $slot-1 } 的应用处于完整运动时做动画（§ 10） | |
+site.daygroundspec.motiontheminutetickwithoneexception = | **运动** | 分钟刻度，只有一个例外：流星雨的流星，只在 apple 设备上 { $slot-1 } 的应用处于完整运动时做动画（§ 10）| |
 
 site.daygroundspec.n0630and1930onlyif = **06:30 和 19:30**，仅当时区标识符不在表中（没有对应行的旧别名）。
 
@@ -1184,7 +1184,7 @@ site.daygroundspec.n12acceptancewhattocheckona = 12 · 验收：一次构建要�
 
 site.daygroundspec.n1theidea = 1 · 想法
 
-site.daygroundspec.n2thevalues = 2 · 这些值
+site.daygroundspec.n2thevalues = 2 · 参数
 
 site.daygroundspec.n3geometrywherethelogogoes = 3 · 几何：标志走到哪里
 
@@ -1216,7 +1216,7 @@ site.daygroundspec.nothingreactstothedaygroundnoshadows = **没有东西会响�
 
 site.daygroundspec.notsurejustasktheresa = 不确定？直接问。联系表单在 [solpbc.org/contact]({ $slot-1 }
 
-site.daygroundspec.oneextendedminuteaxisaboveabout64 = **一条延长的分钟轴。** 大约在 64° 以上，夏天的日落会落在当地午夜之后，而一个返回分钟 mod 1440 的日出方程会把这个日落交回到日出*之下*。把它进位：{ $slot-1 }。然后在同一条轴上，读取一个落在进位后的黄昏之前的时钟分钟：{ $slot-2 }。镜像的情况是日出早于 00:30（黎明在午夜之前）：{ $slot-3 }。下面的一切（t、night、w、时间窗）都在这条轴上计算。
+site.daygroundspec.oneextendedminuteaxisaboveabout64 = **统一使用一条延伸到次日的分钟轴。** 纬度超过约 64° 时，夏季日落可能在当地午夜之后。日出方程若对分钟数取 mod 1440，算出的日落值会比日出值小。先把日落移到次日：{ $slot-1 }。如果钟面分钟早于延伸后的黄昏，也要放到同一条分钟轴上读取：{ $slot-2 }。日出早于 00:30（黎明在午夜前）时反向处理：{ $slot-3 }。下面的 t、night、w 和时间窗都在这条轴上计算。
 
 site.daygroundspec.onelayeronepathonegradientthe = 一个图层，一条路径，一条渐变。标志是一条填充路径，加上一个描边的圆。在做合成的平台上，它是一张静态图像，只做缩放和平移。
 
@@ -1224,9 +1224,9 @@ site.daygroundspec.onelogopersurfacetextincontainers = 每个表面一个标志�
 
 site.daygroundspec.oneslotof36keepsthemidday = 36° 的一个槽位让正午的中心刚好留在右边缘内侧，于是一整天露出来的是环和标志的中部，而不是一楔光束。竖向和横向用同一条规则：角到角，弓高朝上。对角线会变，构造不变。在正方形表面上，弦就是对角线，弓高朝向顶部。
 
-site.daygroundspec.onlightgroundspinholesthesamegold = | **浅色底上：针孔** | 同样的金色，是纸面上的亮点，而不是墨色：alpha 为 { $slot-1 }，并且每一颗星（星场和尖端）都按 **1.1 ×** 画得更大。 |
+site.daygroundspec.onlightgroundspinholesthesamegold = | **浅色底上：针孔** | 同样的金色，是纸面上的亮点，而不是墨色：alpha 为 { $slot-1 }，并且每一颗星（星场和尖端）都按 **1.1 ×** 画得更大。|
 
-site.daygroundspec.onsurfacecreamat055the = 在 0.55 的表面奶油色上，标志在 OKLab L 里比底色低 0.07 / 0.15（光束 / 环）。在同样 0.55 的暖深色上，它会比底色高 0.35 / 0.27，大约重三倍，而且暗金色会看成橄榄色。**在任何 L 低于 0.5 的底色上，峰值是 0.20**，相对 { $slot-1 } 得到 0.12 / 0.09：两种底色上重量相同。颜色不变，只有不透明度在平衡。
+site.daygroundspec.onsurfacecreamat055the = 在表面奶油色背景上，标志的不透明度为 0.55 时，OKLab L 比背景低 0.07 / 0.15（光束 / 圆环）。在暖深色背景上，同样的 0.55 会使标志比背景高出 0.35 / 0.27，视觉上约显眼三倍，暗金色也会显得像橄榄色。**背景的 L 低于 0.5 时，峰值不透明度为 0.20**，与 { $slot-1 } 的明度差为 0.12 / 0.09，两种背景上的视觉分量因此相近。颜色不变，只调节不透明度。
 
 site.daygroundspec.opacity055attheplateauon = 浅色底上，平段的不透明度是 0.55，深色底上是 **0.20**；白天之外是 0。
 
@@ -1236,7 +1236,7 @@ site.daygroundspec.overthecorner10rat = | **越出角落** | **1.0 R** | 在 t =
 
 site.daygroundspec.parametervaluewhy = | 参数 | 值 | 为什么 |
 
-site.daygroundspec.peakopacity055onalight = | **峰值不透明度** | 浅色底上 **0.55** · 深色底上 **0.20** | 相对两种底色，明度的步进相同（§ 9a） |
+site.daygroundspec.peakopacity055onalight = | **峰值不透明度** | 浅色底上 **0.55** · 深色底上 **0.20** | 相对两种底色，明度的步进相同（§ 9a）|
 
 site.daygroundspec.positionattimet01a = **时刻 t ∈ [0, 1] 的位置。** { $slot-1 }，{ $slot-2 }，{ $slot-3 } 是从 θA 到 θB 的有符号短向（它是 ±36°）；{ $slot-4 }。太阳的中心是 P(t)。角速度恒定：标志不沿着路径缓动，只有亮度在缓动。
 
@@ -1248,21 +1248,21 @@ site.daygroundspec.sizesider2risthe = **大小。** { $slot-1 }，{ $slot-2 }。
 
 site.daygroundspec.solarmidnightisthemidpointofdusk = **太阳午夜**是黄昏和下一次黎明的中点，也是日落和下一次日出的中点。**真夜**是以它为中心的时间窗，长度为 { $slot-1 }，其中 { $slot-2 }，并且不低于 0（{ $slot-3 }，{ $slot-4 }）。辉光始终至少留出一小时来缓出，一小时来缓入：短于五小时的夜晚，真夜更短；两小时或更短的白夜则没有真夜。那时辉光只在中点碰到 0。
 
-site.daygroundspec.solstonesappsonappledevicesat = | **{ $slot-1 } 在 apple 设备上的应用，完整运动时**（mac、{ $slot-2 }、{ $slot-3 }、手表抬腕） | 每条流星以**最多 60 fps** 做动画，流星之间休眠：没有流星下落时，不运行帧时钟 | 每分钟变化一次 |
+site.daygroundspec.solstonesappsonappledevicesat = | **{ $slot-1 } 在 apple 设备上的应用，完整运动时**（mac、{ $slot-2 }、{ $slot-3 }、手表抬腕）| 每条流星以**最多 60 fps** 做动画，流星之间休眠：没有流星下落时，不运行帧时钟 | 每分钟变化一次 |
 
-site.daygroundspec.sunriseandsunsetcomefromalatitude = 日出和日落来自纬度、经度，以及今天的日期，在设备上用标准日出方程计算（NOAA，《almanac for computers》，天顶 90.833°）。{ $slot-1 } 在 { $slot-2 } 里，是返回当地分钟数的参考实现。dayground 什么都不发送到任何地方：没有服务器调用，没有日志，没有粗略位置。
+site.daygroundspec.sunriseandsunsetcomefromalatitude = 日出和日落时间根据纬度、经度和当天日期，用标准日出方程在设备上计算（NOAA，《almanac for computers》，天顶 90.833°）。{ $slot-2 } 中的 { $slot-1 } 是参考实现，返回当地时间的分钟值。dayground 不向任何地方发送数据：不请求服务器、不写日志，也不发送粗略位置。
 
-site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **日出和日落** | 来自系统时区的参考点（或手头已有的位置）和日期，在设备上算出（§ 5） | |
+site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **日出和日落** | 来自系统时区的参考点（或手头已有的位置）和日期，在设备上算出（§ 5）| |
 
 site.daygroundspec.surfacetheshowersstreakstheaurora = | 表面 | 流星雨的流星 | 极光的形状 |
 
-site.daygroundspec.terminalsnoskyglowonly11none = | **终端** | 没有天空：只有辉光（§ 11） | 无 |
+site.daygroundspec.terminalsnoskyglowonly11none = | **终端** | 没有天空：只有辉光（§ 11）| 无 |
 
 site.daygroundspec.terminalsthesamefunctionbutaterminal = **终端。** 函数相同，但终端没有可以裁剪的标志，所以那里的 dayground **只有辉光**：白天把辉光放在哪个角，那个角就有一层暖色，并且没有夜空。直接这样说明，而不要画一个低保真的标志。
 
 site.daygroundspec.textneversitsdirectlyonthelogo = **在深色底上，文字从不直接落在标志上：** 夜晚底色上、0.55 的金色上面，奶油色文字测得 3.4:1，低于 AA。在浅色底上，标志上面的墨色可以宽裕地达标，但为了一致，规则相同：给文字一个容器。
 
-site.daygroundspec.theandroidwatchthelongexposurewhile = | **{ $slot-1 } 手表** | 屏幕可交互时用长曝光（§ 11） | 每分钟变化一次 |
+site.daygroundspec.theandroidwatchthelongexposurewhile = | **{ $slot-1 } 手表** | 屏幕可交互时用长曝光（§ 11）| 每分钟变化一次 |
 
 site.daygroundspec.theappearanceequalsthesystemsat = **外观在每一分钟都等于系统的外观：** 在正午切换设备的设置，在午夜也切换，底色都会在一分钟之内跟上。dayground 里没有任何东西去设置它。
 
@@ -1272,13 +1272,13 @@ site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } 始终绘�
 
 site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }。** dayground 始终是手表的背景。抬腕时，它是深色行，标志为 0.20（§ 9a）。垂腕时，它是深色行的标志，为 0.50，画在黑色上，上面没有内容。宿主在场景的整个存续期间保持挂载，所以一次垂腕只改变它怎么绘制。夜晚会到手表上：抬腕时画法和手机一样（§ 10a），垂腕时在长曝光旁边加上极光，每分钟走一步。watchos 没有 Core Image，所以手表上极光的模糊是九次带偏移的相加绘制。手表上的文字只放在衬底上：控件上的系统玻璃，详细信息面板后面的标准材质。
 
-site.daygroundspec.theapplewatchwristdownthelong = | **{ $slot-1 }，垂腕** | 长曝光，画在黑色上 | 每分钟变化一次，这就是始终显示重绘所用的速率（§ 11） |
+site.daygroundspec.theapplewatchwristdownthelong = | **{ $slot-1 }，垂腕时** | 黑底上的长曝光 | 每分钟变化一次，与全天候显示的重绘频率相同（§ 11）|
 
 site.daygroundspec.thearcacirculararcsubtending36 = | **弧** | 张角为 **36°** 的一段圆弧，环上的一个槽位 | 角度是 36°，或是它逐次取半 |
 
 site.daygroundspec.thearcsubtends36001 = 弧的张角为 36.0° ± 0.1°（计算 { $slot-1 }）。
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **极光** | 只在真夜之内，用 45 分钟缓入和缓出（更短的时间窗则用一半）。竖直的光线，下缘沿着弧的圆（折叠处 ± 0.04 side），升起 0.42 × side；下缘是绿色 { $slot-1 }，往上是紫色 { $slot-2 }。峰值 alpha 在深色上是 0.34，在浅色上是 0.42 × 1.3，再乘这段缓动；深色上像光一样相加，浅色上用 screen 混合，于是它托起底色。按大约 3.6 px 的模糊、以四分之一分辨率绘制。**它每分钟改变一次形状**（在刻度上走一步相位），两次刻度之间从不改变。在减少动态效果或低电量下，它整夜保持一个形状。 |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **极光** | 只在真夜之内，用 45 分钟缓入和缓出（更短的时间窗则用一半）。竖直的光线，下缘沿着弧的圆（折叠处 ± 0.04 side），升起 0.42 × side；下缘是绿色 { $slot-1 }，往上是紫色 { $slot-2 }。峰值 alpha 在深色上是 0.34，在浅色上是 0.42 × 1.3，再乘这段缓动；深色上像光一样相加，浅色上用 screen 混合，于是它托起底色。按大约 3.6 px 的模糊、以四分之一分辨率绘制。**它每分钟改变一次形状**（在刻度上走一步相位），两次刻度之间从不改变。在减少动态效果或低电量下，它整夜保持一个形状。|
 
 site.daygroundspec.thebows007919cthe = **弓高。** { $slot-1 }（矢高），在弦朝向画面**顶部**的那一侧：取 { $slot-3 } 的法线 { $slot-2 }，它的 y 分量为负。
 
@@ -1304,7 +1304,7 @@ site.daygroundspec.thedayhalogoldradiusrcentred = **白天的光晕：** 金色�
 
 site.daygroundspec.theendsthedawnendais = **两端。** 黎明一端 **A** 是左上角沿自己的对角线向外推出一个 R：{ $slot-1 }。黄昏一端 **B** 是右下角按同样的方式推出：{ $slot-2 }。
 
-site.daygroundspec.thefieldthedaysroadone = | **星场：一天的路** | 在夜晚扫过的、弧心 { $slot-1 } 周围的极区里，每 9,000 px² 一颗星，分四个层级（混合 7 · 16 · 30 · 47%），另有 2.6 × 那么多更暗的星（层级 2 或 3），沿着弧自己的圆排成一条星流（半径 { $slot-2 }，高斯 σ = side ÷ φ⁴）。种子是表面的尺寸，所以同一种布局每晚得到同一片天空（手机上有 { $slot-3 } 颗星）。移植生成器时，每一次随机抽取都要带上，不管用不用：没有被用到的抽取仍然决定哪些星星存在。 |
+site.daygroundspec.thefieldthedaysroadone = | **星场：太阳一天走过的路** | 夜晚扫过以弧心 { $slot-1 } 为极点的区域，每 9,000 px² 一颗星，按 7 · 16 · 30 · 47% 分成四个亮度等级。另沿该弧所在的圆布置一条较暗的星流，星数为前者的 2.6 倍（等级 2 或 3，半径 { $slot-2 }，高斯 σ = side ÷ φ⁴）。以界面尺寸为随机种子，因此相同布局每晚显示同一片天空（手机上有 { $slot-3 } 颗星）。移植生成器时保留每次随机取值，即使用不到的值也会影响最终生成哪些星星。|
 
 site.daygroundspec.theglowisagroundeffectit = 辉光是底色上的效果。它从不加到标志本身，标志保持所画的样子。
 
@@ -1322,17 +1322,17 @@ site.daygroundspec.thelogoisdrawnwhile002 = 只在 { $slot-1 } 时绘制标志�
 
 site.daygroundspec.thelogomovesabout2pxa = 标志在手机上大约每分钟移动 2 px（手机上的弦在大约 13 小时里大约是 1550 px）。**每分钟一次**地重新计算位置，并在唤醒、恢复，以及时钟或时区变化时重新计算：不要连续动画，不要短于一分钟的计时器。一次重新计算如果跳过了不止几个像素（睡眠之后），就用一段 300 ms 的缓动过渡。
 
-site.daygroundspec.thelongexposurewherestreaksdont = | **长曝光** | 在流星不移动的地方（§ 10），每条尾迹是一条静止的 0.9 px 细线，alpha 为 0.42 × alpha。它画在整分钟上，所以尾迹出现在它的流星所落入的那一分钟的开始，最多比流星本来落下的时刻早 59 秒，并且这 10 分钟结束时每条尾迹都清除。 |
+site.daygroundspec.thelongexposurewherestreaksdont = | **长曝光** | 在流星不移动的地方（§ 10），每条尾迹是一条静止的 0.9 px 细线，alpha 为 0.42 × alpha。它画在整分钟上，所以尾迹出现在它的流星所落入的那一分钟的开始，最多比流星本来落下的时刻早 59 秒，并且这 10 分钟结束时每条尾迹都清除。|
 
 site.daygroundspec.thenightiscachednotredrawneach = **夜晚是缓存的，不是重绘的。** 每个已挂载的表面按每种尺寸构建一次星表，并保留一张静止栅格（极光、星星、尖端、长曝光），在分钟刻度上重新合成。极光按四分之一分辨率绘制，并缓存。没有整夜图集，也没有连续重绘，白天则完全跳过夜晚。共用同一块屏幕的窗格，共用一张栅格和一个流星雨时钟，并各自裁出同一场景里自己的那一部分。
 
 site.daygroundspec.thenightskyatsolarmidnighton = **夜空：** 在演算帧的太阳午夜，天空与 { $slot-2 } 中的 { $slot-1 } 一致（相同的帧输入下，在 { $slot-3 } 里像素精确；原生绘制则在其光栅化器的差异之内）。白天不绘制，也不计算夜晚的任何部分。
 
-site.daygroundspec.thenightskythedaysroad = | **夜空** | 一天之路上的星星随天空转动，十个尖端，太阳午夜的流星雨，真夜里太阳之路上的极光（§ 8） | |
+site.daygroundspec.thenightskythedaysroad = | **夜空** | 一天之路上的星星随天空转动，十个尖端，太阳午夜的流星雨，真夜里太阳之路上的极光（§ 8）| |
 
 site.daygroundspec.theownersappearancepickstherow = 由拥有者的外观选定哪一行；由时间选定这一行三种底色里显示哪一种。dayground 从不设置外观：没有强制的配色方案，没有主题跳变，也不按时钟切换。
 
-site.daygroundspec.theplaygroundonthispageplaysa = 这一页上的试验场用 20 秒播放一天，并在点按时播放流星雨。这些是为了看的：真正的表面按分钟移动。
+site.daygroundspec.theplaygroundonthispageplaysa = 本页的交互演示在 20 秒内播放一天，点按就能播放流星雨。这是加速演示，实际界面按整分钟更新。
 
 site.daygroundspec.thepositionupdatesatmostoncea = 位置最多每分钟更新一次，没有短于一分钟的计时器。
 
@@ -1342,21 +1342,21 @@ site.daygroundspec.thereisnohandsetsunriseor = 没有手动设定的日出或日
 
 site.daygroundspec.thesameunderreducemotionorlow = | **同样的情况，在减少动态效果或低电量下** | 长曝光 | 整夜一个固定的形状 |
 
-site.daygroundspec.theshower11meteorsinthe10 = | **流星雨** | 从**太阳午夜**（真夜的正中）起的 10 分钟里有 11 颗流星，每晚是同样的 11 颗（种子 1021），只在 { $slot-1 } 时绘制。每颗从尖端内部开始，沿十个光束方向之一向外落下，时长 0.75 到 1.25 秒，长度是 0.16 到 0.30 × side：一条 1.4 px 的细线，深色上是奶油色 { $slot-2 }（峰值 alpha 0.95），浅色上是白色（0.98），尾在头后面，长度是自身的 0.42。 |
+site.daygroundspec.theshower11meteorsinthe10 = | **流星雨** | 从**太阳午夜**（真夜的正中）起的 10 分钟里有 11 颗流星，每晚是同样的 11 颗（种子 1021），只在 { $slot-1 } 时绘制。每颗从尖端内部开始，沿十个光束方向之一向外落下，时长 0.75 到 1.25 秒，长度是 0.16 到 0.30 × side：一条 1.4 px 的细线，深色上是奶油色 { $slot-2 }（峰值 alpha 0.95），浅色上是白色（0.98），尾在头后面，长度是自身的 0.42。|
 
-site.daygroundspec.theskyturnsfieldstreamandtips = | **天空在转** | 星场、星流和尖端绕 { $slot-1 } 转过 { $slot-2 }，{ $slot-3 } 是太阳自己的有符号 36°（§ 3）：在手机上大约每分钟 2 px，也就是太阳的速度，在分钟刻度上移动。 |
+site.daygroundspec.theskyturnsfieldstreamandtips = | **天空在转** | 星场、星流和尖端绕 { $slot-1 } 转过 { $slot-2 }，{ $slot-3 } 是太阳自己的有符号 36°（§ 3）：在手机上大约每分钟 2 px，也就是太阳的速度，在分钟刻度上移动。|
 
-site.daygroundspec.thesolstonelogoisasunand = { $slot-1 } 的标志是一个太阳，dayground 是这一天自己的时钟。标志在黎明从左上角进来，沿一道缓弧穿过屏幕，在黄昏从右下角离开。它始终比屏幕大，所以只露出一部分。这道弧是标志自己的环上的一个槽位（36°），大小是屏幕较短边的 φ 倍，颜色就是标志的颜色。它从不要求注意。它不说一个字，就告诉你大致处在一天里的什么位置。
+site.daygroundspec.thesolstonelogoisasunand = { $slot-1 } 的标志是一轮太阳，dayground 用它显示一天中的时间。黎明时标志从左上角出现，沿一条平缓的弧线穿过屏幕，黄昏时从右下角离开。标志始终比屏幕大，所以只能看到一部分。弧线取自标志圆环的一个 36° 扇区。标志的大小是屏幕短边的 φ 倍，沿用标志本身的颜色。无需你留意，它会不声不响地告诉你一天大致到了什么时候。
 
 site.daygroundspec.thesolstonelogoisasunbehind = { $slot-1 } 的标志是一个太阳。在 { $slot-2 } 的各块屏幕后面，它守着一天中的时间。它在黎明从左上角进来，沿一道缓弧穿过屏幕，在黄昏从右下角离开。到了夜晚，底色变暗，一抹辉光停在角落，星星出现。这一页就是整份设计：它怎么工作、怎么构建、什么时候用。
 
-site.daygroundspec.thesunssizetheshorterside = | **太阳的大小** | **φ × 较短的边**，尖端到尖端（Ø） | φ = 1.6180339887 |
+site.daygroundspec.thesunssizetheshorterside = | **太阳的大小** | **φ × 较短的边**，尖端到尖端（Ø）| φ = 1.6180339887 |
 
-site.daygroundspec.thesystemtimezonesreferencepointtzdb = **系统时区的参考点。** tzdb 的 { $slot-1 } 为每个主时区标识符给出坐标（{ $slot-2 } → 39.74° N, 104.98° W；tzdata 2026c 里有 418 个标识符）。{ $slot-3 } 打包这张表，并从该时区的点运行同一个日出方程。用 { $slot-4 }，不要用 { $slot-5 }：后者丢掉每一个自 1970 年以来与另一个时区时间一致过的时区（其中包括 { $slot-6 }），而设备会报告这些标识符。在一个时区内，这样得到的日出与真实值大约相差不超过一小时，30 分钟的晨昏会把它吸收掉。不需要权限，没有提示，没有网络。
+site.daygroundspec.thesystemtimezonesreferencepointtzdb = **系统时区的参考点。** tzdb 的 { $slot-1 } 给出每个主要时区标识符的坐标（{ $slot-2 } → 39.74° N，104.98° W；tzdata 2026c 有 418 个标识符）。{ $slot-3 } 随附此表，用时区参考点的坐标代入同一个日出方程。用 { $slot-4 }，不要用 { $slot-5 }：后者会省略自 1970 年以来一直与另一时区一致的时区（包括 { $slot-6 }），而设备可能报告这些标识符。在一个时区内，算出的日出时间通常与实际相差约一小时以内，由 30 分钟的晨昏过渡消化这项差异。不要求授权，不弹出提示，也不联网。
 
-site.daygroundspec.thetentipstenstarsatthe = | **十个尖端** | 十颗星，在标志光束尖端的角度上（从正上方起，每 36° 一档），半径 { $slot-1 }，这是正午的标志再小一个 φ 级，中心在正午太阳所在的位置 { $slot-2 }，并随天空转动。各尖端的层级是 0 1 0 0 1 0 0 1 0 1；半径 { $slot-3 }，alpha { $slot-4 }，柔和的光晕为 4.2 × r 和 0.14 × alpha。它们在 { $slot-5 } 从 0.3 → 0.65 时淡入。没有线。 |
+site.daygroundspec.thetentipstenstarsatthe = | **十个尖端** | 十颗星，在标志光束尖端的角度上（从正上方起，每 36° 一档），半径 { $slot-1 }，这是正午的标志再小一个 φ 级，中心在正午太阳所在的位置 { $slot-2 }，并随天空转动。各尖端的层级是 0 1 0 0 1 0 0 1 0 1；半径 { $slot-3 }，alpha { $slot-4 }，柔和的光晕为 4.2 × r 和 0.14 × alpha。它们在 { $slot-5 } 从 0.3 → 0.65 时淡入。没有线。|
 
-site.daygroundspec.thetwilightglowradiusralpha0 = | **晨昏辉光** | 半径 **φ² × R**；深色底上 alpha 为 **0.62 × w**，浅色底上为 **0.95 × w**；中心在太阳的位置上，该位置沿自己的圆延伸到 **t ∈ [−0.10, 1.10]**；深色上金色 → 橙色，浅色上 { $slot-1 } → 金色（§ 7） | |
+site.daygroundspec.thetwilightglowradiusralpha0 = | **晨昏辉光** | 半径 **φ² × R**；深色底上 alpha 为 **0.62 × w**，浅色底上为 **0.95 × w**；中心在太阳的位置上，该位置沿自己的圆延伸到 **t ∈ [−0.10, 1.10]**；深色上金色 → 橙色，浅色上 { $slot-1 } → 金色（§ 7）| |
 
 site.daygroundspec.thetwilightglowradiusrcentredon = **晨昏辉光：** 半径 { $slot-1 }，中心在 { $slot-2 }（§ 4a），深色底上为 { $slot-3 }，浅色底上为 { $slot-4 }。
 
@@ -1410,7 +1410,7 @@ site.download.applesiliconm1ornewermacos15 = apple silicon（M1 或更新）{ $s
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.checkitsourstrustsolstoneapp = 检查是我们的：{ $slot-1 }trust.{ $slot-2 }{ $slot-3 } 会逐步说明我们发布的已签名记录，包括 journal 在 mac、{ $slot-4 } 和 { $slot-5 } 上的发布版本。在 { $slot-6 } 上，{ $slot-7 }apt、dnf 和 zypper 软件包仓库{ $slot-8 }用我们的 OpenPGP 密钥（{ $slot-9 }）签名；它在 { $slot-10 } 的 ASCII 封装密钥有一份配套的 { $slot-11 }，由我们的平台发布密钥（{ $slot-12 }）签名。
+site.download.checkitsourstrustsolstoneapp = 验证文件是否来自我们：{ $slot-1 }trust.{ $slot-2 }{ $slot-3 } 介绍我们发布的签名记录，包括 mac、{ $slot-4 } 和 { $slot-5 } 上的 journal 版本。在 { $slot-6 } 上，{ $slot-7 }apt、dnf 和 zypper 软件包仓库{ $slot-8 }使用我们的 OpenPGP 密钥（{ $slot-9 }）签名。{ $slot-10 } 提供其 ASCII 装甲格式的密钥，另附一份 { $slot-11 }，由我们的平台发布密钥（{ $slot-12 }）签名。
 
 site.download.linuxappguide = { $slot-1 } 应用指南
 
@@ -1438,7 +1438,7 @@ site.downloadandroid.calendarreadcalendar = 日历{ $slot-1 }READ_CALENDAR{ $slo
 
 site.downloadandroid.cameracamera = 相机{ $slot-1 }CAMERA{ $slot-2 }
 
-site.downloadandroid.checkthefileisours = 检查这个文件是我们的 →
+site.downloadandroid.checkthefileisours = 验证文件是否来自我们 →
 
 site.downloadandroid.connectyourcomputerandwatchtothe = 把电脑和手表连到同一个无线局域网。在手表上启用开发者选项和无线调试，然后按照 { $slot-1 }Google 的手表连接说明{ $slot-2 }，与 { $slot-3 } 配对并连接。
 
@@ -1446,7 +1446,7 @@ site.downloadandroid.downloadthesolstoneappforwearos = 下载用于 { $slot-2 } 
 
 site.downloadandroid.downloadthewatchapkonyourcomputer = 在电脑上下载手表 APK，并安装 { $slot-1 } 的平台工具。
 
-site.downloadandroid.installingthisdirectcopyonyourwatch = 在手表上安装这份直接副本，需要一台电脑和 { $slot-1 }{ $slot-2 } 的平台工具{ $slot-3 }。和手机的直接副本一样，它不会自行更新。
+site.downloadandroid.installingthisdirectcopyonyourwatch = 要把直接下载的版本安装到手表，需要一台电脑和 { $slot-1 }{ $slot-2 } 的平台工具{ $slot-3 }。和直接下载的手机版本一样，它不会自动更新。
 
 site.downloadandroid.installitonyourwatch = 把它安装到手表上
 
@@ -1460,7 +1460,7 @@ site.downloadandroid.microphonerecordaudio = 麦克风{ $slot-1 }RECORD_AUDIO{ $
 
 site.downloadandroid.notificationspostnotifications = 通知{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = 在 mac 上，{ $slot-1 }。两者都会打印 { $slot-2 }，并以退出码 0 退出，或者明确说明不匹配，并以非零退出码退出。在 { $slot-3 } 上，在 { $slot-8 } 里运行 { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 }，会以大写十六进制打印数字摘要，对比留给你，对照下面的值。
+site.downloadandroid.onamacshasuma256c = 在 mac 上，{ $slot-1 }。两种方法都会在匹配时打印 { $slot-2 } 并以退出码 0 退出；不匹配时会明确提示，并以非零退出码退出。在 { $slot-3 } 上，在 { $slot-8 } 中运行 { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 }，会输出大写十六进制的摘要值。用它与下方的值比较。
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = 持续的工作{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -1470,7 +1470,7 @@ site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = 发送大型导入{ 
 
 site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }然后安装程序会再问一次。{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }要安装此应用吗？{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }新版本会在这一屏之后再多出一屏，那是下一节。然后就会安装，在你打开某项之前，应用本身什么都不问。
 
-site.downloadandroid.thesolstoneappforwearosneeds = 用于 { $slot-2 } 的 { $slot-1 } 应用需要你的 { $slot-4 } 手机上有 { $slot-3 } 应用。两个都从 { $slot-5 } 获取，或两个都直接从我们这里下载。Play 副本和直接副本无法互相连接。你的手机需要 { $slot-5 } 服务才能连上手表。如果你已经有手机应用，设置手表之前先检查更新。
+site.downloadandroid.thesolstoneappforwearosneeds = 用于 { $slot-2 } 的 { $slot-1 } 应用需要与你 { $slot-4 } 手机上的 { $slot-3 } 应用配合。两款应用都从 { $slot-5 } 获取，或者都从我们这里直接下载。两种渠道的版本不能混用。手机需要 { $slot-5 } 服务才能连上手表。如果已经安装手机应用，设置手表前先检查更新。
 
 site.downloadandroid.turnwirelessdebuggingandadbdebuggingback = 安装完成后，把无线调试和 adb 调试重新关闭。
 
@@ -1478,7 +1478,7 @@ site.downloadandroid.watchreleasenotes = 手表发布说明 →
 
 site.downloadandroid.wearoswatch = { $slot-1 } 手表
 
-site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }你的浏览器会就这个文件警告你。{ $slot-2 } { $slot-3 } 会说：{ $slot-4 }{ $slot-5 }{ $slot-6 }文件可能有害{ $slot-7 }仍要从 updates.{ $slot-10 } 下载 "{ $slot-8 }"{ $slot-9 } 吗？{ $slot-11 }{ $slot-12 }浏览器对任何不是从商店获取的应用文件都会这么说。检查它点名的地址是 { $slot-13 }，然后选择仍要下载。
+site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }浏览器会提醒你注意这个文件。{ $slot-2 }{ $slot-3 } 会显示：{ $slot-4 }{ $slot-5 }{ $slot-6 }文件可能有害{ $slot-7 }仍要从 updates.{ $slot-10 } 下载 "{ $slot-8 }"{ $slot-9 } 吗？{ $slot-11 }{ $slot-12 }对于并非来自应用商店的应用文件，浏览器都会显示这类提醒。核对提示中的地址是不是 { $slot-13 }，再选择仍要下载。
 
 site.downloadjournalwindows.downloadforarm64 = 下载 arm64 版
 
@@ -1510,7 +1510,7 @@ site.features.afolderofdateddirectoriesmostlyplainx0ef519c1 = 一个按日期分
 
 site.features.afteracorrectionthesummaryrewrittenand = 一次更正之后：摘要已重写，并标为由你更正。
 
-site.features.afteryourandroidphonerestartsthesolstone = 你的 { $slot-1 } 手机重启之后， { $slot-2 } 应用会等你轻点它的通知。手机备份，以及换到新手机，都带不走还没到达你的 journal 的内容。
+site.features.afteryourandroidphonerestartsthesolstone = 你的 { $slot-1 } 手机重启之后，{ $slot-2 } 应用会等你轻点它的通知。手机备份，以及换到新手机，都带不走还没到达你的 journal 的内容。
 
 site.features.agents = 智能体
 
@@ -1524,13 +1524,13 @@ site.features.ajournalonthesamecomputeris = 同一台电脑上的 journal 会被
 
 site.features.all = 全部
 
-site.features.alocalmodelonyourowncomputer = 你自己电脑上的本机模型。或者自带密钥，用 { $slot-1 } 登录，或使用你自己的端点。或者 { $slot-2 }confidential processing{ $slot-3 }，由 { $slot-4 } 运营。整个 journal 就这一个选择。
+site.features.alocalmodelonyourowncomputer = 可以在你自己的电脑上运行本机模型，也可以用自己的密钥、用 { $slot-1 } 登录，或用自己的端点。也可以选由 { $slot-4 } 运营的 { $slot-2 }confidential processing{ $slot-3 }。整个 journal 统一使用你选的方式。
 
-site.features.alocalmodelonyourowncomputerx75dfb35e = 你自己电脑上的本机模型，你自己的密钥或端点，你的 { $slot-1 } 登录，或 { $slot-2 }confidential processing{ $slot-3 }，由 { $slot-4 } 运营。一个选择涵盖整个 journal，而一次失败绝不会悄悄把你的内容送到别处。
+site.features.alocalmodelonyourowncomputerx75dfb35e = 可以用你电脑上的本机模型、自己的密钥或端点、你的 { $slot-1 } 登录，或由 { $slot-4 } 运营的 { $slot-2 }confidential processing{ $slot-3 }。整个 journal 统一使用你选的方式。处理失败时，也不会悄悄把你的内容发往别处。
 
 site.features.alwaysencryptedintransit = 传输过程中始终加密。
 
-site.features.alwaysencryptedintransitwhatadevice = 传输过程中始终加密。设备收下的内容会留在设备上，直到你的 journal 确认已经收到。
+site.features.alwaysencryptedintransitwhatadevice = 传输途中始终加密。设备收下的内容会留在本机，直到你的 journal 确认已保存。
 
 site.features.amapofyourdaysthatnever = 你那些天的地图，从不向地图服务询问{ $slot-1 }#{ $slot-2 }
 
@@ -1558,11 +1558,11 @@ site.features.apictureattheminuteitwas = 一张图片，就在拍下的那一分
 
 site.features.apictureinthejournalwithits = journal 里的一张图片，带着它的说明文字
 
-site.features.applehealthouraandstravashownas = Apple Health、Oura 和 { $slot-1 }，按进来时的原样呈现，没有平均值，也没有比较。
+site.features.applehealthouraandstravashownas = Apple Health、Oura、{ $slot-1 } 和 Garmin 的读数按导入时的原样呈现，不做平均，也不做比较。
 
-site.features.arecordingstaysonyourwristuntil = 一段录音文件会留在你的手腕上，直到{ $slot-1 }你的手机确认已经拿到{ $slot-2 }。
+site.features.arecordingstaysonyourwristuntil = 录音文件会留在手表上，直到{ $slot-1 }你的手机确认已经收到并保留了它{ $slot-2 }。
 
-site.features.asearchforromeo272matchesacross = 搜索 Romeo: 50 天里有 272 条匹配。
+site.features.asearchforromeo272matchesacross = 搜索 Romeo：50 天里有 272 条匹配。
 
 site.features.atranscriptlinewithapossiblename = 转写的一行，一个词旁边有一个可能的名字
 
@@ -1570,15 +1570,15 @@ site.features.backupsencryptedbeforetheyleave = 备份在离开之前就已加�
 
 site.features.bluetoothheadsetskeeptheirsound = 蓝牙耳机保持原来的声音{ $slot-1 }#{ $slot-2 }
 
-site.features.bringinwhatyoualreadyhave = 把你已经有的迁入{ $slot-1 }#{ $slot-2 }
+site.features.bringinwhatyoualreadyhave = 导入你已有的内容{ $slot-1 }#{ $slot-2 }
 
 site.features.browserextension = 浏览器扩展
 
-site.features.bydefaultaheadsetmicrophoneisused = 默认情况下，只有另一个应用正在使用耳机麦克风时才会用它，这样你的耳机就不会掉成通话音质。
+site.features.bydefaultaheadsetmicrophoneisused = 默认只有在别的应用正在使用耳机麦克风时，solstone 才会使用它。这样耳机不会因为 solstone 切换到通话音质。
 
 site.features.calendarsstartoff = 日历一开始是关闭的{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出， Telegram 和 Slack 的聊天导出， Evernote，音频存档， Fireflies 和 Whisper 的转写，日历、照片和 PDF。AI 聊天导出是按其中的内容识别的，不是按文件名。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。AI 聊天导出是按其中的内容识别的，不是按文件名。
 
 site.features.checkingandleaving = 检查和离开
 
@@ -1608,23 +1608,23 @@ site.features.confidentialprocessingthatchecksbeforeitsends = 发送之前会先
 
 site.features.connectgranolawithyourownpersonalapi = 用你自己的个人 API 密钥连接 { $slot-1 }，这把密钥随 { $slot-2 } Business 和 Enterprise 提供。你的会议会连同转写、摘要和私人笔记一起进来，新的和改过的会议会在一小时内跟上。你的 journal 只用这把密钥去读你在 { $slot-3 } 的会议。
 
-site.features.deletearecordinganimportora = 删除一段录音文件、{ $slot-1 }一次导入{ $slot-2 }或一段时间，它就会进到回收站。一段时间会带走那一段里的全部。你的 journal 会根据剩下的内容，重新写那些天和那些周的活动与记述。在 mac 和 { $slot-3 } 上，当你从回收站抹掉它时，也可以把它从{ $slot-4 }你的备份{ $slot-5 }里移除，这样一次恢复就不能把它带回来。
+site.features.deletearecordinganimportora = 删除录音文件、{ $slot-1 }一次导入{ $slot-2 }或某段时间的内容，都会先移到回收站。按时间删除时，该时段的所有内容都会移入。你的 journal 会用剩余内容重新生成对应日期和周次的活动及记述。在 mac 和 { $slot-3 } 上，从回收站抹掉这些内容时，还可以从{ $slot-4 }你的备份{ $slot-5 }中移除。这样恢复备份也不会把它们带回来。
 
-site.features.deletingreacheswhatwasmadefromit = 删除会作用到由它生成的内容{ $slot-1 }#{ $slot-2 }
+site.features.deletingreacheswhatwasmadefromit = 删除也会影响由原内容生成的内容{ $slot-1 }#{ $slot-2 }
 
 site.features.doesitdothat = 它做得到吗？
 
 site.features.eachagentkeepsitsmemoriesinyour = 每个智能体都把记忆留在你的 journal 里，你可以读，也可以删除。一个你有一阵子没用的智能体，会暂停，直到你让它继续。
 
-site.features.eachdaygetsasummaryofwhat = 每一天都有这一天发生了什么的摘要。每一周展示每一天的一条记忆，按当时保留的原样呈现。一整年放得进一页，每一天按你的 journal 为它留着的多少着色。
+site.features.eachdaygetsasummaryofwhat = 每天都生成一份当天发生事项的摘要。每周从每天选出一条记忆，按保存的原样呈现。一整年可放在一页，每天按 journal 中当天保存的内容量着色。
 
-site.features.eachdaygetsasummaryofwhatx9ce16718 = 每一天都有这一天发生了什么的摘要。每一周展示每一天的一条记忆，按当时保留的原样呈现。一整年放得进一页。
+site.features.eachdaygetsasummaryofwhatx9ce16718 = 每一天都有这一天发生了什么的摘要。每一周展示每一天的一条记忆，按保存的原样呈现。一整年放得进一页。
 
 site.features.eachmemorywithitsdeletebutton = 每一条记忆，带有它的删除按钮。
 
-site.features.eachoneisencryptedpaddedtothe = 每一条都{ $slot-1 }经过加密，并填充到相同大小{ $slot-2 }，这样长度就泄露不出什么，而且只在你的手机上打开。在你打开之前，它是关着的。
+site.features.eachoneisencryptedpaddedtothe = 每条通知都{ $slot-1 }经过加密，并填充到相同大小{ $slot-2 }，不会因长度泄露信息，而且只能在你的手机上解密。默认关闭，直到你打开。
 
-site.features.eachscreenshotyoutakecomesintoyour = 你拍下的每一张截图，都会在拍下的那一分钟进入你的 journal。
+site.features.eachscreenshotyoutakecomesintoyour = 你截取的每一张截图，都会在截取的那一分钟进入你的 journal。
 
 site.features.encryptednotifications = 加密通知{ $slot-1 }#{ $slot-2 }
 
@@ -1634,7 +1634,7 @@ site.features.exportasanordinaryzip = 导出，一份普通的 zip。
 
 site.features.fixwhospokeorwhathappenedonce = 把谁说的或发生了什么更正一次，你的 journal 其余部分就会跟着变。
 
-site.features.foreachagentchoosewhatitmay = 对每个智能体， { $slot-1 }选择它可以读的内容{ $slot-2 }（转写、消息、笔记、文档、日历、照片、地点、人、屏幕文字、身体），以及你生活的哪些部分。
+site.features.foreachagentchoosewhatitmay = 对每个智能体，{ $slot-1 }选择它可以读的内容{ $slot-2 }（转写、消息、笔记、文档、日历、照片、地点、人、屏幕文字、身体），以及你生活的哪些部分。
 
 site.features.howanagentreachesyourjournal = 智能体如何连上你的 journal。
 
@@ -1642,25 +1642,25 @@ site.features.howlongoriginalmediaiskept = 原始媒体保留多久。
 
 site.features.importedtranscriptskeeptheirownwordsand = 导入的转写保留自己的词和时间{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = 它收下页面上的文字和发生的变化，这些全都进入你的 journal。它会从地址里去掉搜索词和登录详情，而且从不在私人 { $slot-1 } 里运行。
+site.features.ittakesinthewordsona = 扩展收下页面上的文字和变化，全部进入你的 journal。它会去掉地址里的搜索词和登录详情，也绝不会在隐私 { $slot-1 } 中运行。
 
 site.features.leaveoutothervoices = 排除其他声音
 
 site.features.leaveoutothervoicesx364e33d3 = 排除其他声音{ $slot-1 }#{ $slot-2 }
 
-site.features.leavingisbuiltin = 离开是内置的{ $slot-1 }#{ $slot-2 }
+site.features.leavingisbuiltin = 告别 solstone 的办法已内置{ $slot-1 }#{ $slot-2 }
 
 site.features.letyouragentsreadfromyourjournal = 让你的智能体读你的 journal，但只读你让它们看的
 
 site.features.linksthatopenyourjournalatthe = 能在正确的地方打开你的 journal 的链接{ $slot-1 }#{ $slot-2 }
 
-site.features.localconfidentialprocessingoryourownmodel = 本机、 confidential processing，或你自己的模型。本机是当前所用。
+site.features.localconfidentialprocessingoryourownmodel = 本机、confidential processing，或你自己的模型。本机是当前所用。
 
 site.features.macbrowserextension = { $slot-1 }mac{ $slot-2 } · 浏览器扩展
 
 site.features.n13mayreadingsandcountsasthey = 5月13日：读数和数量，按进来时的原样。
 
-site.features.n22octoberthejournalssummaryof = 10月22日： journal 对这一天的摘要，以及晚上的活动。
+site.features.n22octoberthejournalssummaryof = 10月22日：journal 对这一天的摘要，以及晚上的活动。
 
 site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }每个平台上的原生应用{ $slot-2 }、浏览器扩展，以及{ $slot-3 }你的手表{ $slot-4 }。
 
@@ -1668,7 +1668,7 @@ site.features.nothingissentuntilyousayit = 在你说这是你的 journal 之前�
 
 site.features.obsidiannotescomeinontheirown = { $slot-1 } 笔记会自己进来{ $slot-2 }#{ $slot-3 }
 
-site.features.offuntilyouturniton = 在你打开之前，它是关着的。
+site.features.offuntilyouturniton = 默认关闭，直到你打开。
 
 site.features.onameetingwhosaiditwhat = 在一次会议上：是谁说的、实际上发生了什么，或者一段正在播放的录音文件。
 
@@ -1684,13 +1684,13 @@ site.features.onthesamecomputeronyourown = 在同一台电脑上，在你自己�
 
 site.features.onyourownvpnorthroughprivate = 通过你自己的 VPN，或通过专用网络，使用 { $slot-1 } 运营的中继，它读不了经过的内容。
 
-site.features.onyourownvpnorthroughprivatexd61cceae = 通过你自己的 VPN，或通过专用网络，使用 { $slot-1 } 运营的中继，它转发自己读不了的加密流量。它的代码是公开的。
+site.features.onyourownvpnorthroughprivatexd61cceae = 可以用你自己的 VPN，也可以用专用网络。专用网络由 { $slot-1 } 运营的中继转发加密流量，中继无法读取流量内容。中继代码是开放的。
 
 site.features.peoplewiththephotoyouchoose = 人，用你选定的照片{ $slot-1 }#{ $slot-2 }
 
-site.features.placesarenamedfromdatathatcomes = 地点的名字来自你的 journal 自带的数据，用词会说明有多确定：附近、在内或在。
+site.features.placesarenamedfromdatathatcomes = journal 根据自带的数据为地点命名，并用“附近”“在……内”或“在……”这类措辞表示它有多确定。
 
-site.features.pointtheappatavaultand = 把应用指向一个仓库，你的笔记就会进入你的 journal。它收下这个仓库，而且从不改动它。
+site.features.pointtheappatavaultand = 在应用中选定一个仓库，你的笔记就会进入你的 journal。应用从仓库收下内容，从不改动仓库。
 
 site.features.privacybuiltin = 内置的隐私
 
@@ -1700,15 +1700,15 @@ site.features.reachyourjournalfromanywhereonany = 从任何地方、在任何设
 
 site.features.reachyourjournalfromanywhereonanyxfeca493e = 从任何地方、在任何设备上连上你的 journal{ $slot-1 }#{ $slot-2 }
 
-site.features.readthemdeletethemandtheystay = 读它们，删除它们，而且删了就一直是删掉的。
+site.features.readthemdeletethemandtheystay = 你可以读取或删除这些记忆，删除后它们不会再出现。
 
 site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }发布的版本{ $slot-2 }有签名，大多数有{ $slot-3 }公开记录{ $slot-4 }，而且{ $slot-5 }{ $slot-6 } 安装程序{ $slot-7 }不检查签名就不会运行。
 
 site.features.releasesyoucancheck = 你可以检查的发布版本{ $slot-1 }#{ $slot-2 }
 
-site.features.remembering = 记得
+site.features.remembering = 如何记下
 
-site.features.saidbyyoutheweekof30 = 你说的， 11月30日那一周。
+site.features.saidbyyoutheweekof30 = 你说的，11月30日那一周。
 
 site.features.samecomputeronepress = 同一台电脑，按一下{ $slot-1 }#{ $slot-2 }
 
@@ -1728,35 +1728,35 @@ site.features.seeitinajournalameeting = 在 journal 里看看：一份会议转�
 
 site.features.seeitinajournalameetingx4ba371bb = 在 journal 里看看：一次会议{ $slot-1 }的摘要，更正之后重写，并标为{ $slot-2 }由你更正{ $slot-3 }
 
-site.features.seeitinajournalanagent = 在 journal 里看看： journal 里一个智能体{ $slot-1 }的记忆，每一条都有删除按钮
+site.features.seeitinajournalanagent = 在 journal 里看看：journal 里一个智能体{ $slot-1 }的记忆，每一条都有删除按钮
 
-site.features.seeitinajournalaperson = 在 journal 里看看： journal 里一个人{ $slot-1 }的页面，带有为她选定的照片
+site.features.seeitinajournalaperson = 在 journal 里看看：journal 里一个人{ $slot-1 }的页面，带有为她选定的照片
 
-site.features.seeitinajournalapicture = 在 journal 里看看： journal 里的一张图片，带着它的说明文字
+site.features.seeitinajournalapicture = 在 journal 里看看：journal 里的一张图片，带着它的说明文字
 
 site.features.seeitinajournalatranscript = 在 journal 里看看：转写的一行，一个词旁边有一个可能的名字
 
-site.features.seeitinajournalclaudeconnected = 在 journal 里看看： { $slot-1 }，已连接，以及它可以看的内容种类
+site.features.seeitinajournalclaudeconnected = 在 journal 里看看：{ $slot-1 }，已连接，以及它可以看的内容种类
 
-site.features.seeitinajournaloneday = 在 journal 里看看： Apple Health 一天的读数和数量
+site.features.seeitinajournaloneday = 在 journal 里看看：Apple Health 一天的读数和数量
 
 site.features.seeitinajournalquotessaid = 在 journal 里看看：一周里你说过的话
 
 site.features.seeitinajournalsearchresults = 在 journal 里看看：演示 journal 里 Romeo 的搜索结果
 
-site.features.seeitinajournalthejournal = 在 journal 里看看： journal{ $slot-1 }的导入页
+site.features.seeitinajournalthejournal = 在 journal 里看看：journal{ $slot-1 }的导入页
 
-site.features.seeitinajournalthejournalx1233b6ba = 在 journal 里看看： journal{ $slot-1 }的网络页
+site.features.seeitinajournalthejournalx1233b6ba = 在 journal 里看看：journal{ $slot-1 }的网络页
 
-site.features.seeitinajournalthejournalx7e394e7e = 在 journal 里看看： journal{ $slot-1 }的备份页
+site.features.seeitinajournalthejournalx7e394e7e = 在 journal 里看看：journal{ $slot-1 }的备份页
 
-site.features.seeitinajournalthejournalx897fd444 = 在 journal 里看看： journal{ $slot-1 }的导出控件
+site.features.seeitinajournalthejournalx897fd444 = 在 journal 里看看：journal{ $slot-1 }的导出控件
 
-site.features.seeitinajournalthejournalxcef07bc4 = 在 journal 里看看： journal{ $slot-1 }的标记：两个图标，以及 crablike 和 cosmos 这两个词
+site.features.seeitinajournalthejournalxcef07bc4 = 在 journal 里看看：journal{ $slot-1 }的标记：两个图标，以及 crablike 和 cosmos 这两个词
 
-site.features.seeitinajournalthejournalxd037b82f = 在 journal 里看看： journal{ $slot-1 }的保留设置
+site.features.seeitinajournalthejournalxd037b82f = 在 journal 里看看：journal{ $slot-1 }的保留设置
 
-site.features.seeitinajournalthejournalxed61775e = 在 journal 里看看： journal{ $slot-1 }的思考页，本机为当前所用
+site.features.seeitinajournalthejournalxed61775e = 在 journal 里看看：journal{ $slot-1 }的思考页，本机为当前所用
 
 site.features.seeitinajournaltheleave = 在 journal 里看看：排除其他声音这项设置
 
@@ -1766,15 +1766,15 @@ site.features.seeitinajournalyourjournal = 在 journal 里看看：你的 journa
 
 site.features.show = 显示
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } 运营它。你的 journal 在发送之前会验证已发布的构建；如果检查完成不了，就什么都不发送。不保留任何内容，没有人审阅，也不用于训练。
+site.features.solpbcrunsityourjournalverifies = 这项服务由 { $slot-1 } 运营。你的 journal 会在发送前验证已发布的构建版本，验证无法完成就什么也不发送。服务不保留内容，无人审阅内容，也不把内容用于训练。
 
 site.features.somanycapabilitiessearchorfilterby = 能力有这么多。搜索，或按设备过滤
 
 site.features.sourcesondevicesyoulivewith = 你天天在用的设备上的来源
 
-site.features.streamingvideostepsaside = 流媒体视频会让开{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = 播放流媒体视频时暂停收下屏幕和声音{ $slot-1 }#{ $slot-2 }
 
-site.features.switchingjournalsneverloseswhatson = 切换时绝不会丢掉设备上已有的内容{ $slot-1 }#{ $slot-2 }
+site.features.switchingjournalsneverloseswhatson = 切换 journal 不会丢失设备上已有的内容{ $slot-1 }#{ $slot-2 }
 
 site.features.thatsnotrightchangesthejournal = “这不对”会改变 journal
 
@@ -1808,9 +1808,9 @@ site.features.thejournalsnetworkpageyourown = journal{ $slot-1 }的网络页：�
 
 site.features.thejournalsretentionsettings = journal{ $slot-1 }的保留设置
 
-site.features.thejournalssummaryofwednesday22 = 演示 journal 里， journal{ $slot-1 }对 10月22日星期三的摘要，下面是晚上{ $slot-2 }的活动
+site.features.thejournalssummaryofwednesday22 = 演示 journal 里，journal{ $slot-1 }对 10月22日星期三的摘要，下面是晚上{ $slot-2 }的活动
 
-site.features.thejournalsthinkingpagelocalactive = journal{ $slot-1 }的思考页：本机，已开启； confidential processing 和你自己的模型，已关闭
+site.features.thejournalsthinkingpagelocalactive = journal{ $slot-1 }的思考页：本机，已开启；confidential processing 和你自己的模型，已关闭
 
 site.features.thejournalsthinkingpagewithlocal = journal{ $slot-1 }的思考页，本机为当前所用
 
@@ -1822,13 +1822,13 @@ site.features.thelist = 列表
 
 site.features.themicrophoneneverturnsitselfbackon = 麦克风绝不会自己再打开{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = 我们会先给你看的那些，带有画面
+site.features.theoneswedshowyoufirst = 先看这些功能和对应的画面
 
 site.features.thescreenshotsyoutake = 你拍的截图{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = 你将看到的画面，是我们写的一份演示 journal 的真实截图：威廉·莎士比亚一生中的一年， 1595年，日期用的是 2025年。纪录剧风格，依据他生平中已知或推断出来的事，并补上了许多细节。{ $slot-1 }整个 journal 是公开的{ $slot-2 }，所以你可以读这些画面背后的那些天。
+site.features.thescreensyoullseearereal = 这些是真实截图，来自我们写的演示 journal：威廉·莎士比亚在 1595 年的生活，按 2025 年的日期记录。演示采用纪实剧手法，以他的已知生平和合理推断为基础，并补写了不少细节。{ $slot-1 }整个 journal 是公开的{ $slot-2 }，你可以阅读截图所对应日期的内容。
 
-site.features.thesolstoneappforlinuxtakesin = 用于 { $slot-2 } 的 { $slot-1 } 应用收下你自己的桌面会话，从不收下登录屏幕、另一个账户或远程登录，而且全部进入你的 journal。
+site.features.thesolstoneappforlinuxtakesin = 用于 { $slot-2 } 的 { $slot-1 } 应用只收下你自己的桌面会话内容，不收下登录屏幕、其他账户的会话或远程登录会话。收下的内容全部进入你的 journal。
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } 扩展收下的是文本，不是图片{ $slot-2 }#{ $slot-3 }
 
@@ -1840,7 +1840,7 @@ site.features.thethreeplacesthinkingcanrunwith = 思考可以运行的三个地�
 
 site.features.thewaysanagentreachesthejournal = 智能体连上 journal 的几种途径
 
-site.features.thewaysin = 进来的途径。
+site.features.thewaysin = 连接途径。
 
 site.features.theweekof30novemberinthe = 演示 journal 里 11月30日那一周，每一天一条记忆
 
@@ -1868,13 +1868,13 @@ site.features.turnitonandeachnewrecording = 打开之后，每一段新的录音
 
 site.features.turnitonandstretcheswhereonly = 打开之后，只有其他人在说话的那些时段，会在任何其他处理之前被排除。
 
-site.features.turnonterminalandyourtmuxsessions = 打开终端之后，你正在其中输入时， tmux 会话会作为{ $slot-1 }文本{ $slot-2 }进入你的 journal，而不是截图。
+site.features.turnonterminalandyourtmuxsessions = 打开终端之后，你正在其中输入时，tmux 会话会作为{ $slot-1 }文本{ $slot-2 }进入你的 journal，而不是截图。
 
 site.features.twoiconstwocolorsandtwowords = 两个图标、两种颜色和两个词，以密码学方式绑定在一起，用来快速目视核对。
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = 两个图标、两种颜色和两个词，在你自己的设备上算出来。如果有人换掉了你的{ $slot-1 }配对链接{ $slot-2 }，你会看到一个不属于你的标记。
 
-site.features.whatadevicetookinthathasn = 设备已经收下、还没有进入 journal 的内容，会在你{ $slot-1 }确认这是你的{ $slot-2 }之后，进入你下一步配对的那个。
+site.features.whatadevicetookinthathasn = 设备收下但尚未进入 journal 的内容，会送到你接下来配对的 journal，前提是你{ $slot-1 }确认它是你的 journal{ $slot-2 }。
 
 site.features.whateachapptookinwaitson = 每个应用收下的内容{ $slot-1 }会在设备上等待{ $slot-2 }，直到你{ $slot-3 }确认标记{ $slot-4 }。如果对不上，什么都不会送出去。
 
@@ -1886,13 +1886,13 @@ site.features.whatsolstonedoes = { $slot-1 } 做什么
 
 site.features.whatsolstonedoessolstone = { $slot-1 } 做什么 · { $slot-2 }
 
-site.features.whatyoucanbringin = 你可以迁入的。
+site.features.whatyoucanbringin = 你可以导入的内容。
 
 site.features.whenanameismisheardyourjournal = 名字被听错时，你的 journal 可以注明可能是谁，这样搜索找得到这个人，而转写仍保留{ $slot-1 }转写下来的原词{ $slot-2 }。
 
 site.features.whenindoubtyourjournalkeepsit = 拿不准时，你的 journal 会把它留着{ $slot-1 }#{ $slot-2 }
 
-site.features.whennetflixdisneyorprimevideois = Netflix、Disney+ 或 Prime Video 出现在屏幕上时，屏幕和声音会一起暂停，然后自己再开始。
+site.features.whennetflixdisneyorprimevideois = 屏幕上播放 Netflix、Disney+ 或 Prime Video 时，应用会同时暂停收下屏幕和声音，之后自动恢复。
 
 site.features.whereabackupgoesanditsrecovery = 备份去向哪里，以及它的恢复密钥。
 
@@ -1934,13 +1934,13 @@ site.features.yourjournalsaccountofnotesfrom = 你的 journal{ $slot-1 }对一�
 
 site.features.yourownnetworkbydefaultprivatenetwork = 默认是你自己的网络。想从任何地方连上时，用专用网络。
 
-site.features.yourownvoicefirstthenwhowas = 先是你自己的声音，然后是当时在会议里的人，然后是你命名过的声音，只对剩下的用 journal 最好的猜测。两种声音近得无法分辨时，这一行就不标名字。
+site.features.yourownvoicefirstthenwhowas = 先识别你自己的声音，再识别参会者，然后识别你已命名的声音。只有其余部分才由 journal 作最有把握的猜测。两种声音太相似、分不清是谁时，那一行不标姓名。
 
 site.features.yoursleepstepsandworkoutsasthey = 你的睡眠、步数和体能训练，按进来时的原样{ $slot-1 }#{ $slot-2 }
 
 site.features.yourterminalastext = 你的终端，作为文本{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = 你的手表会小心地交出{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = 手表稳妥交接内容{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = 项能力
 
@@ -1950,15 +1950,15 @@ site.featuresbrowser.showing1capability = 显示 1 项能力
 
 site.featuresbrowser.tryashorterwordoranydevice = 。试试更短的词，或“任何设备”。
 
-site.featurescustody.afileyourjournalturnedawayis = 你的 journal 拒收的文件会稍后重试，而不是在你的电池上反复重试。
+site.featurescustody.afileyourjournalturnedawayis = journal 未接收的文件会稍后重试，不会为了不断重试而消耗设备电量。
 
 site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } 的发送端，以及待发送的内容如何跟随你的配对
 
 site.featurescustody.anillustrationoffiveminutesona = 手机上五分钟的示意图，不是来自应用的屏幕
 
-site.featurescustody.anythingelsestaysandgoesagainlater = 其他的都留着，并稍后再前往一次
+site.featurescustody.anythingelsestaysandgoesagainlater = 其余文件都留下，稍后再发。
 
-site.featurescustody.aquickcheckthatafilelooks = 快速检查文件是否看起来没有变化，用来决定发送什么，而且绝不会被当作 journal 留着它的证明。连接成功、上传完成，以及始终没有到达的答复，全都把副本留在原地。
+site.featurescustody.aquickcheckthatafilelooks = 设备会快速检查文件看起来有没有变化，以决定发送哪些文件。它不会用这项检查来证明 journal 已保存文件。就算连上了、上传也完成了，只要没收到 journal 确认，副本就会留在设备上。
 
 site.featurescustody.areportoneveryfile = 每个文件的一份报告
 
@@ -1990,7 +1990,7 @@ site.featurescustody.godeeper = 深入查看
 
 site.featurescustody.howadevicehandsfilestoyour = 设备如何把文件交到你的 journal
 
-site.featurescustody.howitschecked = 如何被检查
+site.featurescustody.howitschecked = 如何检查
 
 site.featurescustody.howthesolstoneappformacreads = 用于 mac 的 { $slot-1 } 应用如何在移除任何内容之前读取这些答复
 
@@ -1998,13 +1998,13 @@ site.featurescustody.howyourjournalcheckseachfileand = 你的 journal 如何检�
 
 site.featurescustody.iftheconnectiondrops = 如果连接断开
 
-site.featurescustody.ifyouunpairormovetoanother = 如果你解除配对或换到另一个 journal，正在等待的内容会前往你接下来配对的 journal，一旦你确认{ $slot-1 }它的标记{ $slot-2 }。
+site.featurescustody.ifyouunpairormovetoanother = 如果解除配对或改用另一个 journal，待发内容会送到你接下来配对的 journal，前提是你先确认{ $slot-1 }它的标记{ $slot-2 }。
 
 site.featurescustody.inyourjournal = 在你的 journal 里
 
-site.featurescustody.itremovesonlywhatwaswrittenor = 它只移除已写入的或已留着的。其他的都留着，并稍后再前往一次。
+site.featurescustody.itremovesonlywhatwaswrittenor = 设备只移除 journal 已写入或已有副本的文件。其余文件留在设备上，稍后再发。
 
-site.featurescustody.itreportsoneveryfilewrittenalready = 它报告每个文件：已写入、已留着，或已接收，未写入。
+site.featurescustody.itreportsoneveryfilewrittenalready = journal 逐一报告文件状态：已写入、已有副本，或已收到但未写入。
 
 site.featurescustody.itsfingerprintthenwritesitifit = 它的指纹，然后能写入就写入
 
@@ -2022,7 +2022,7 @@ site.featurescustody.oneachdevice = 在每台设备上
 
 site.featurescustody.onyourphone = 在你的手机上
 
-site.featurescustody.oralreadyheld = 或已留着的
+site.featurescustody.oralreadyheld = 或 journal 已有副本的文件
 
 site.featurescustody.removesonlywhatwaswritten = 只移除已写入的
 
@@ -2032,7 +2032,7 @@ site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = 你的设备
 
 site.featurescustody.seeeachtopicdevicebydevice = 按设备查看每个主题 →
 
-site.featurescustody.seeithappen = 看它发生
+site.featurescustody.seeithappen = 看同步如何进行
 
 site.featurescustody.stepthroughit = 逐步查看
 
@@ -2044,7 +2044,7 @@ site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }设备{ $slot-2
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }设备{ $slot-2 }为每个文件生成指纹。
 
-site.featurescustody.theexactaccount = 确切记述
+site.featurescustody.theexactaccount = 完整过程
 
 site.featurescustody.thefileseachwithitsfingerprint = 这些文件，每个都带着自己的指纹
 
@@ -2052,15 +2052,15 @@ site.featurescustody.thesameoniphoneandipad = 在 { $slot-1 } 和 { $slot-2 } �
 
 site.featurescustody.thewatchshandofftothe = 从手表交接到手机
 
-site.featurescustody.twolanesthedeviceandyourjournal = 两条通路，设备和你的 journal。设备为每个文件生成指纹，每个文件带着自己的指纹前往你的 journal，你的 journal 逐一检查，能写入就写入，然后报告每个文件：已写入、已留着，或已接收且未写入。设备再次检查自己的副本，然后只移除答复为已写入或已留着的文件。其他任何文件都留着，并稍后再前往一次。
+site.featurescustody.twolanesthedeviceandyourjournal = 两条通路分别是设备和你的 journal。设备为每个文件生成指纹，再把文件连同指纹发给 journal。journal 逐个核对，能写入就写入，并回复每个文件的状态：已写入、已有副本，或已收到但未写入。设备会再次核对本机副本，只移除回复为已写入或已有副本的文件。其余文件留在设备上，稍后再发。
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } 应用收下的内容会在那台设备上等待，直到你的 journal 确认它留着每个文件。
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } 应用收下的内容会在那台设备上等待，直到你的 journal 确认它留着每个文件。只有那时，副本才会被移除。你的 journal 还没有确认的内容留在原地，稍后再前往一次。
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } 应用收下的内容会留在原设备上，直到你的 journal 逐个确认文件已经在 journal 里。只有收到确认，设备才会移除自己的副本。未经确认的文件继续留在设备上，稍后再发。
 
-site.featurescustody.whatthewatchtakesinstayson = 手表收下的内容会留在你的手腕上，直到它安全地在你的手机上，并且你的手机已经这样说了，再按同一条规则继续前往你的 journal。
+site.featurescustody.whatthewatchtakesinstayson = 手表收下的内容会留在手表上，直到手机确认已稳妥收到。之后手机按同样的规则把它送往你的 journal。
 
-site.featurescustody.writtenalreadyheldreceivednotwritten = 已写入 · 已留着 · 已接收，未写入
+site.featurescustody.writtenalreadyheldreceivednotwritten = 已写入 · 已有副本 · 已收到但未写入
 
 site.featurescustody.yourjournal = 你的 journal
 
@@ -2080,25 +2080,25 @@ site.featuresdevices.apairinglinkoronepresson = 配对链接，或在同一台 P
 
 site.featuresdevices.apauseisonegestureawaywherever = 暂停只需一个手势，无论系统把你的控件放在哪里。
 
-site.featuresdevices.appsyouleaveoutareblackedout = 你排除的应用在保存前被涂黑，带有它无法识别的窗口的一帧被整帧去掉。
+site.featuresdevices.appsyouleaveoutareblackedout = 你排除的应用会在屏幕帧保存前被遮黑。如果某一帧里有应用识别不了的窗口，就舍弃整帧。
 
 site.featuresdevices.ascreenbroadcastyoustartyourselfthe = 你自己开始的屏幕广播。手机锁定时，系统结束它。
 
 site.featuresdevices.blackedoutdroppedwhenunsure = 涂黑，不确定时去掉
 
-site.featuresdevices.builtintothesolstoneappturnon = 内置在 { $slot-1 } 应用里。打开终端。
+site.featuresdevices.builtintothesolstoneappturnon = 已内置在 { $slot-1 } 应用中。打开终端来源。
 
-site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = 内置在 { $slot-1 } 应用里。打开终端，或运行 { $slot-2 }。
+site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = 已内置在 { $slot-1 } 应用中。打开终端来源，或运行 { $slot-2 }。
 
 site.featuresdevices.checkeddailyandinstalledatthenext = 每天检查，并仅当整个软件包带有 { $slot-1 } 的签名时，在下次启动时安装。
 
 site.featuresdevices.chooseatopic = 选择主题
 
-site.featuresdevices.codepastelink = 码、粘贴、链接
+site.featuresdevices.codepastelink = 扫码、粘贴或打开链接
 
 site.featuresdevices.controlcenterwidgetliveactivitysiri = 控制中心、小组件、实时活动、Siri
 
-site.featuresdevices.dailysignedwholepackage = 每日，整个软件包已签名
+site.featuresdevices.dailysignedwholepackage = 每天检查，验证整个软件包的签名
 
 site.featuresdevices.dataprotectionkeychain = 数据保护钥匙串
 
@@ -2106,7 +2106,7 @@ site.featuresdevices.devicebydevice = 逐台设备
 
 site.featuresdevices.devicebydevicesolstone = 逐台设备 · { $slot-1 }
 
-site.featuresdevices.edgeandfirefoxinenglish = Edge 和 { $slot-1 }，英文
+site.featuresdevices.edgeandfirefoxinenglish = Edge 和 { $slot-1 }（界面为英文时）
 
 site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge 和 { $slot-1 } 的私密 { $slot-2 }，英文。
 
@@ -2118,7 +2118,7 @@ site.featuresdevices.encryptedpaddedtoonesizeandopened = 已加密，填充到�
 
 site.featuresdevices.encryptedthroughyourphonespushservice = 已加密，通过你的手机的推送服务
 
-site.featuresdevices.everyappshowsyourjournalsmark = 每个应用都显示你的 journal 的标记，而且在你说它是你的之前，什么都不会送到你的 journal。
+site.featuresdevices.everyappshowsyourjournalsmark = 每个应用都会显示你的 journal 标记。你确认那是你的 journal 后，内容才会发过去。
 
 site.featuresdevices.everydisplay = 每个显示器
 
@@ -2132,7 +2132,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }功能{ $slot-2 } / 你的
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } 按标题；{ $slot-2 }、{ $slot-3 }、Edge、Brave 借助辅助功能
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } 的私密 { $slot-2 } 按其标题识别。{ $slot-3 }、{ $slot-4 }、Edge 和 Brave 的，在你允许辅助功能之后。
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } 的隐私 { $slot-2 } 按窗口标题识别。{ $slot-3 }、{ $slot-4 }、Edge 和 Brave 的，在你允许辅助功能之后。
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = 从控制中心、小组件、实时活动或 Siri。
 
@@ -2180,7 +2180,7 @@ site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } 不告诉应�
 
 site.featuresdevices.localnotices = 本机通知
 
-site.featuresdevices.lockscreengate = 锁屏为界
+site.featuresdevices.lockscreengate = 锁屏时停止
 
 site.featuresdevices.maindisplay = 主显示器
 
@@ -2224,11 +2224,11 @@ site.featuresdevices.portalorx11 = 门户或 X11
 
 site.featuresdevices.privatewindows = 私密 { $slot-1 }
 
-site.featuresdevices.protectedbywindowsforyouraccount = 由 { $slot-1 } 为你的账户保护。
+site.featuresdevices.protectedbywindowsforyouraccount = 由 { $slot-1 } 提供保护，仅限你的账户访问。
 
 site.featuresdevices.pulseaudioorpipewire = PulseAudio 或 PipeWire
 
-site.featuresdevices.pushnotificationsareencryptedontheway = 推送通知在途中加密，并在你的手机上被打开。直到你打开它们，它们是关闭的。
+site.featuresdevices.pushnotificationsareencryptedontheway = 推送通知在传输中加密，并在你的手机上解密。默认关闭，直到你打开。
 
 site.featuresdevices.scanacodepastealinkor = 扫描一个码，粘贴一条链接，或打开它。
 
@@ -2248,7 +2248,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } 在一块 { $s
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } 在一台 { $slot-2 } 上：下午好，音频已开启，位置、屏幕、日历、{ $slot-3 }，截图和 { $slot-4 } 可以开始设置了，以及底部的 journal 的标记
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } 在 { $slot-2 } 上：晚上好，屏幕已开启并有屏幕活动，浏览器已开启，音频和 { $slot-3 } 已关闭，截图可以开始设置了，已连接，状态：已全部跟上，屏幕到目前为止 2 分钟，最近收下是刚刚
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } 在 { $slot-2 } 上：晚上好。屏幕来源已开启并有活动；浏览器已开启，音频和 { $slot-3 } 已关闭，截图可开始设置。已连接，已同步。已收下 2 分钟的屏幕内容，最近一次就在刚刚。
 
 site.featuresdevices.sound = 声音
 
@@ -2280,9 +2280,9 @@ site.featuresdevices.throughthedesktopsscreensharingportal = 在 Wayland 上通�
 
 site.featuresdevices.tmuxintheapp = tmux，在应用里
 
-site.featuresdevices.traycommandlinedbusholds = 托盘、命令行、D-Bus；保持
+site.featuresdevices.traycommandlinedbusholds = 托盘、命令行、D-Bus；重启后仍暂停
 
-site.featuresdevices.trayhotkeyholds = 托盘、快捷键；保持
+site.featuresdevices.trayhotkeyholds = 托盘、快捷键；重启后仍暂停
 
 site.featuresdevices.updates = 更新
 
@@ -2294,7 +2294,7 @@ site.featuresdevices.windowsforyouraccount = { $slot-1 }，为你的账户
 
 site.featuresdevices.withyourconsenteachsessionandnever = 每次会话都经你同意，而且从不在锁屏上。
 
-site.featuresdevices.wrappedbytheandroidkeystore = 由 { $slot-1 } 密钥库封装。
+site.featuresdevices.wrappedbytheandroidkeystore = 由 { $slot-1 } 密钥库加密封装。
 
 site.featuresdevices.yourmacsownsoundandevery = 你的 mac 自带的声音，以及你选择的每个麦克风。
 
@@ -2310,7 +2310,7 @@ site.featuresdevices.yourtmuxsessionscomeintoyourjournal = 你的 tmux 会话以
 
 site.featuresevidence.acallwitheachlineattributedto = 一通电话，每一行都标有说话人
 
-site.featuresevidence.acallwithhisbrothertwovoices = 和他兄弟的一通电话：两个声音，每一行各有自己的。
+site.featuresevidence.acallwithhisbrothertwovoices = 和他兄弟的一通电话：两个人的声音，每一行都对应自己的说话人。
 
 site.featuresevidence.ameetingsaccountintheowner = 一次会议{ $slot-1 }的记述，用拥有者{ $slot-2 }自己的话，标为{ $slot-3 }由你更正{ $slot-4 }
 
@@ -2318,9 +2318,9 @@ site.featuresevidence.ameetingtranscripteachlinewiththe = 一份会议转写：�
 
 site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }更正。{ $slot-2 }一条更正会显示在它改过的那项活动上，你可以在那里移除它。
 
-site.featuresevidence.featuresremembering = { $slot-1 }功能{ $slot-2 } / 记得
+site.featuresevidence.featuresremembering = { $slot-1 }功能{ $slot-2 } / 如何记下
 
-site.featuresevidence.fromademojournalwewrotea = 来自我们写的一个演示 journal：William Shakespeare 在 1595年的一年，保存在 2025年的日期上，纪实剧风格。{ $slot-1 }整个 journal 是公开的{ $slot-2 }，因此你可以读这些屏幕背后的那些天。
+site.featuresevidence.fromademojournalwewrotea = 来自我们写的演示 journal：威廉·莎士比亚在 1595 年的生活，按 2025 年的日期记录，以纪实剧方式呈现。{ $slot-1 }整个 journal 是公开的{ $slot-2 }，你可以阅读这些截图对应日期的内容。
 
 site.featuresevidence.howanimportedtranscriptkeepsitsown = 导入的转写如何保存它自己的词语和时间
 
@@ -2328,13 +2328,13 @@ site.featuresevidence.howaquoteiscopiedexactly = 引文如何被原样复制
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = 你的 journal 如何把你添加的内容、它对此的摘要和你的更正分开保存。
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }导入的转写。{ $slot-2 }词语和时间都来自这个文件。几种常见布局会被识别，其余则整份进入，标为无时间，而不是被给予编造的时间。你的 journal 可以添加主题和情境，除此之外什么也不添加。
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }导入的转写。{ $slot-2 }原话和时间都取自文件。能识别的几种常见格式会按其时间导入，其余会原样整份导入并标为无时间信息，不会编造时间。你的 journal 可以补上话题和情境，除此之外不添任何内容。
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } 和 { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }谁说了什么，以及你的回答为什么留在它那一行{ $slot-8 }
 
 site.featuresevidence.meetingsandacallfromthedemo = 演示那一年里的会议和一通电话，一层一层。每一层都标明写下它的是什么，因此哪一部分来自哪里始终清楚。
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 10月22日，用你自己的话，标为由你更正。摘要、人和这一周都跟在它后面，你稍后可以移除这条更正。
+site.featuresevidence.n22octoberinyourownwordsmarked = 10月22日，用你自己的话写下，并标为由你更正。摘要、人物和周记都会按更正更新，你之后也可以移除这条更正。
 
 site.featuresevidence.n6december840thewordsas = 12月6日，8:40。这些话，按转写的原样。
 
@@ -2344,7 +2344,7 @@ site.featuresevidence.namesfromameetingeachwitha = 会议里的名字，每个�
 
 site.featuresevidence.nameskeptbesidethewords = 保存在词语旁边的名字
 
-site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }可能的名字。{ $slot-2 }一个可能的名字存储在这些词语旁边，以便搜索能找到这个人。转写绝不会被更改，而且智能体只有在有权限读取人和地点时，才能看到可能的名字。
+site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }可能的姓名。{ $slot-2 }journal 会在原话旁另存一条可能的姓名，便于搜到这个人。转写原文始终不变。智能体只有获得读取人物和地点的权限，才能看到这些可能的姓名。
 
 site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }引文。{ $slot-2 }当你的 journal 引用一段文字时，代码会把确切文本连同它在来源中的位置一起复制，关于它的任何生成笔记都会被丢弃。
 
@@ -2366,13 +2366,13 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = 说过的话{ $
 
 site.featuresevidence.whereanagentsnoteslive = 智能体的笔记放在哪里
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = 谁说的{ $slot-1 }{ $slot-2 }先是你保存的声音{ $slot-3 }，然后是受邀的人，然后是你命名过的声音， journal 的最佳猜测只用于剩下的部分{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = 谁说的{ $slot-1 }{ $slot-2 }先是你保存的声音{ $slot-3 }，然后是受邀的人，然后是你命名过的声音，journal 的最佳猜测只用于剩下的部分{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先是你保存的声音，然后是上下文，例如受邀的人，然后是你命名过的声音， journal 的最佳猜测只用于剩下的部分。两个声音太接近时，这一行保持未命名。指明某一行是谁说的，只作用于那一行，绝不会成为关于这个声音的证据。
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先用你保存的声音，再参考受邀者等上下文，然后用你已命名的声音。只有剩余部分才由 journal 尽量推断。两种声音太相似而无法区分时，那一行不标姓名。你指定某一行是谁说的，只对那一行生效，绝不会被用来判断这个声音属于谁。
 
 site.featuresevidence.yourcorrectionyou = 你的更正{ $slot-1 }你{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = 你的 journal 把音频、它识别出的内容、它的摘要和你的更正作为分开的内容保存。对你这一天的一次解读会添进一条记忆，绝不会改写说过的话。{ $slot-1 }一条更正{ $slot-2 }是你的，你可以收回它。
+site.featuresevidence.yourjournalkeepstheaudiowhatit = 你的 journal 会分别保存音频、从中识别出的内容、摘要和你的更正。对当天内容的解读会补充记忆，但不会改写原话。{ $slot-1 }更正{ $slot-2 }由你作出，也可以撤回。
 
 site.index.adaysactivitieswiththeafternoonofthe = journal 里一天的活动，三艘树皮船的那个下午已经打开到它的摘要和你自己的更正
 
@@ -2384,11 +2384,11 @@ site.index.applewatch = { $slot-1 }
 
 site.index.augustwasthewarmeststretchof = { $slot-1 }八月是这一年最暖和的一段时间。{ $slot-2 } 你在立起构架的第二开间时伤了背，她为此取笑你：“三十一了，还在木匠面前显摆。”然后她把你安顿到床上：{ $slot-3 }“你这个大傻瓜。躺着别动。有我在。”{ $slot-4 } 8月16日，她陪你走到 Chapel Street 的大房子。你终于回答了四月的那个问题：{ $slot-5 }“我在那里工作。我不住在那里。”{ $slot-6 } 她说：“那就这个。”你要了三年，她说她给你的是{ $slot-7 }“直到我相信你”，{ $slot-8 }因为“三年是一个男人想把这问话了结时才会给出的。”你离开时，她在门口说：“把背养好。写信的时候，说点什么。”
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }秋和冬（回到信）。{ $slot-2 } 你在划掉三个开头之后，写下了{ $slot-3 }你 8月31日的那封信{ $slot-4 }。信里仍然提出“三年”。它封好了，准备在 11日随 Hobbins 带走。11月，你了结了冬天的洗衣和圣诞的钱，说这“不是我打算赢的一场争吵”。12月，你告诉家里的人，圣诞不会回家，因为 Richmond 那边需要这班人。
+site.index.autumnandwinterbacktoletters = { $slot-1 }秋冬（又靠书信来往）。{ $slot-2 }你划掉了三种开头，才写成{ $slot-3 }8月31日的信{ $slot-4 }。信里仍提了“三年”。你封好了信，准备在11日请 Hobbins 带走。11月，你把冬天洗衣和圣诞用钱的事安排妥当，说这“不是我想争个输赢的事”。12月，你告诉家里人，圣诞节不能回家，因为 Richmond 那边需要剧团过去。
 
 site.index.awatercolorportraitofjeremie = jeremie miller 的水彩肖像，微笑着，戴着白色眼镜
 
-site.index.checkitsours = 检查是我们的
+site.index.checkitsours = 验证是否来自我们
 
 site.index.howtheyearwent = 这一年是怎么过的
 
@@ -2422,7 +2422,7 @@ site.index.readbackanydaywhat = 回看任何一天：你做了什么、和谁在
 
 site.index.readthecode = 读代码
 
-site.index.shortanswersteadyandaffectionate = 简短的回答：稳定而亲近，大多建立在信上。你们这一年大部分时间不在一起。你们之间还没了结的那一件，是 Anne 在四月问的那个问题，而你直到十二月底才在纸上明白地回答。
+site.index.shortanswersteadyandaffectionate = 简短地说：感情稳定而亲近，主要靠书信维系。你们这一年大部分时间都不在一起。你们之间唯一悬而未决的是 Anne 在四月问的那个问题，直到十二月底，你才在信里把话说明白。
 
 site.index.solpbcacompanyofone = { $slot-1 }，一个人的公司
 
@@ -2454,7 +2454,7 @@ site.index.thejournalyouvealways = 你一直想要的 journal，为你留着。
 
 site.index.thesolstoneapponeachdevicefrom = 每台设备上的 { $slot-1 } 应用，来自已发布的版本。{ $slot-2 } 和 { $slot-3 } 展示的是测试数据。
 
-site.index.thesolstonemenuona = mac 上的 { $slot-1 } 菜单：已连接，已全部跟上，暂停，打开设置，打开 journal，关于 { $slot-2 }，检查更新，退出 { $slot-3 }
+site.index.thesolstonemenuona = mac 上的 { $slot-1 } 菜单：已连接，已同步，暂停，打开设置，打开 journal，关于 { $slot-2 }，检查更新，退出 { $slot-3 }
 
 site.index.thewholeansweraasitcameback = 完整的回答，按它返回时的样子
 
@@ -2466,7 +2466,7 @@ site.index.whatyourjournalrecorded = 你的 journal 记下的
 
 site.index.whereitstoodatyearsend = 到年底时的情形
 
-site.index.whethertheaugustletteractually = 八月的那封信是否真的随 Hobbins 走了
+site.index.whethertheaugustletteractually = 八月的那封信是否真的交给 Hobbins 寄走
 
 site.index.whetherthedecemberonewasever = 十二月的那封是否曾经寄出
 
@@ -2486,17 +2486,17 @@ site.install.addthesignedrepositoryforyourdistribution = 为你的发行版添�
 
 site.install.alreadyhaveoneaddthesolstoneapp = 已经有一个了？在另一台电脑或你的手机上添加 { $slot-1 } 应用。
 
-site.install.alreadyhavesolstonefortmux = 已经有用于 tmux 的 { $slot-1 }？在 mac 上，或者如果你是照着它的指南手动设置的，就添加 { $slot-2 } 应用并打开终端；迁入之前它会先问你。否则，在 { $slot-3 } 上运行 { $slot-4 }，迁入 { $slot-5 } 应用之前它会先问你。这台电脑上没有 { $slot-6 } 命令？改为运行 { $slot-7 }。
+site.install.alreadyhavesolstonefortmux = 已经在用 tmux 版 { $slot-1 }？如果你用 mac，或曾按指南手动设置，添加 { $slot-2 } 应用并打开终端来源，应用会先征求你的同意再迁移。如果你不属于上述情况，在 { $slot-3 } 上运行 { $slot-4 }，它会先问你，再迁移到 { $slot-5 } 应用。如果这台电脑没有 { $slot-6 } 命令，改为运行 { $slot-7 }。
 
 site.install.anapplesiliconmacm1ornewer = 一台 apple silicon mac（M1 或更新的型号），搭载 { $slot-1 } 15 或更高版本。不支持 intel mac。
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }验证是我们的。{ $slot-2 } 安装程序用 { $slot-3 } 检查发布签名，并把软件包和归档文件与它们已签名的校验和相匹配。软件包仓库由我们的 OpenPGP 密钥（{ $slot-4 }）签名，其 ASCII 封装密钥文件带有来自我们发布密钥的 { $slot-5 } 签名。journal 已签名的发布记录在 { $slot-6 }trust.{ $slot-7 }{ $slot-8 }。
+site.install.checkitsourstheinstallerchecks = { $slot-1 }验证是否来自我们。{ $slot-2 }安装程序用 { $slot-3 } 验证发布签名，并对照已签名的校验和核对软件包及归档文件。软件包仓库使用我们的 OpenPGP 密钥（{ $slot-4 }）签名，该密钥的 ASCII 装甲格式文件带有我们的发布密钥所作的 { $slot-5 } 签名。journal 的签名发布记录见 { $slot-6 }trust.{ $slot-7 }{ $slot-8 }。
 
 site.install.connecttoyourjournal = 连接到你的 journal
 
 site.install.copycommands = 复制命令
 
-site.install.copyisunavailablehereselectthetext = 这里无法复制。选择上面的文本，并从你的设备上复制。
+site.install.copyisunavailablehereselectthetext = 这里不能自动复制。选中上方文字，用设备的复制功能复制。
 
 site.install.getthejournalforwindows = 获取用于 { $slot-1 } 的 journal
 
@@ -2514,7 +2514,7 @@ site.install.ondebianorubuntu = 在 debian 或 ubuntu 上：
 
 site.install.onfedoraorrhel = 在 fedora 或 RHEL 上：
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }在 { $slot-2 } 上：{ $slot-3 } 从 journal 2.0.82 起，从 { $slot-4 } 安装的会每天检查一次有没有新版本，并在后台安装（新的安装会打开这项检查，已有的安装会在你的 journal 里问你一次），而且它从不会重启你的 journal：新版本要到你的 journal 下次启动时才开始运行。要马上更新，运行 { $slot-5 }；要关闭每日检查，运行 { $slot-6 }。如果是从软件包仓库安装的，用 { $slot-7 }、{ $slot-8 } 或 { $slot-9 } 升级，然后运行 { $slot-10 }。{ $slot-11 }journal 升级指南{ $slot-12 }。
+site.install.onlinuxfromjournal2082 = { $slot-1 }在 { $slot-2 } 上：{ $slot-3 }从 journal 2.0.82 起，通过 { $slot-4 } 安装的 journal 会每天检查一次新版本，并在后台安装。全新安装会开启此功能，已有安装会在你的 journal 中问你一次。更新绝不会重启 journal，新版本会在 journal 下次启动时运行。要立即更新，运行 { $slot-5 }；要关闭每日检查，运行 { $slot-6 }。如果从软件包仓库安装，用 { $slot-7 }、{ $slot-8 } 或 { $slot-9 } 升级，然后运行 { $slot-10 }。{ $slot-11 }journal 升级指南{ $slot-12 }。
 
 site.install.onopensuse = 在 openSUSE 上：
 
@@ -2528,7 +2528,7 @@ site.install.setupyourjournalonamac = 在你拥有的 mac、{ $slot-1 } 或 { $s
 
 site.install.solstoneonyourphoneortablet = { $slot-1 } 在你的手机或平板电脑上 →
 
-site.install.startajournal = 开始 journal
+site.install.startajournal = 创建 journal
 
 site.install.step1 = 第 1 步
 
@@ -2542,11 +2542,11 @@ site.install.step5 = 第 5 步
 
 site.install.step6 = 第 6 步
 
-site.install.systempackagesputtheprogramsinusr = 系统软件包把程序放在 { $slot-1 }，并把你账户的服务留给你。安装之后，从你自己的账户设置你的 journal，并启动桌面应用：
+site.install.systempackagesputtheprogramsinusr = 系统软件包把程序安装到 { $slot-1 }。账户下的服务由你自己管理。安装后，在你自己的账户中设置 journal 并启动桌面应用：
 
 site.install.theinstallerverifiesreleaseswith = 安装程序用 { $slot-1 } 验证发布的版本，如果你还没有它，就下载一份固定的副本。你的 journal 还需要系统的 { $slot-2 } 运行时：{ $slot-3 }、{ $slot-4 } 或 { $slot-5 }。如果缺少，安装程序会告诉你怎么添加。
 
-site.install.thejournalrunsonwindows1022h2 = journal 运行在 x86_64 的 { $slot-1 } 10（22H2）或 11 上（intel 或 amd，在 { $slot-2 } 设置里显示为 x64），或运行在 arm64 的 { $slot-3 } 11 上（在 { $slot-4 } 设置里显示为基于 ARM）。安装不需要管理员访问权限。
+site.install.thejournalrunsonwindows1022h2 = journal 可在 x86_64 电脑（Intel 或 AMD）上运行，需要 { $slot-1 } 10（22H2）或 11，{ $slot-2 } 设置中会显示 x64。也可在 arm64 电脑上运行，需要 { $slot-3 } 11，{ $slot-4 } 设置的系统类型会显示“基于 ARM 的处理器”。安装无需管理员权限。
 
 site.install.thenopensolstonefromyour = 然后从应用菜单打开 { $slot-1 }。你的 journal 在这台电脑上时，它的 { $slot-2 }journal{ $slot-3 } 标签页会找到它，点按一下就连接。journal 在另一台电脑上时，在那个 journal 里打开 { $slot-4 }网络{ $slot-5 }，选择 { $slot-6 }配对设备{ $slot-7 } 来生成配对链接，并把它粘贴到这个标签页，或打开链接并选择 { $slot-8 }在 { $slot-9 } 应用中打开{ $slot-10 }。如果从应用菜单打不开 { $slot-11 }，{ $slot-12 }{ $slot-13 } 应用指南{ $slot-14 } 会列出它需要的软件包，也说明了从终端配对。
 
@@ -2554,7 +2554,7 @@ site.install.thesolstoneappforlinux = 用于 { $slot-2 } 的 { $slot-1 } 应用
 
 site.install.thesolstoneappformac = 用于 mac 的 { $slot-1 } 应用
 
-site.install.turnonterminalinthe = 在 { $slot-1 } 应用的设置里打开终端，它会收下你的 tmux 会话，并且全部进入你的 journal。在没有桌面的 { $slot-2 } 电脑上，应用只以终端运行。在那里把它和你的 journal 配对，然后运行 { $slot-3 }。
+site.install.turnonterminalinthe = 在 { $slot-1 } 应用的设置中打开终端来源，应用就会收下你的 tmux 会话，全部进入你的 journal。在没有桌面的 { $slot-2 } 电脑上，可以仅通过终端运行应用。先把应用与你的 journal 配对，再运行 { $slot-3 }。
 
 site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = 并包含 libsodium。许可声明在 licenses/。
 
@@ -2562,9 +2562,9 @@ site.installtoolsminisign012sourcetxt.minisign012unmodifiedlinuxbinariesfrom = {
 
 site.installtoolsminisign012sourcetxt.n1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4theexecutablesare = 1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4。这些可执行文件是静态链接的
 
-site.installtoolsminisign012sourcetxt.releasearchiveminisign012linuxtar = 发布归档： { $slot-1 }-0.12-{ $slot-2 }.tar.gz
+site.installtoolsminisign012sourcetxt.releasearchiveminisign012linuxtar = 发布归档：{ $slot-1 }-0.12-{ $slot-2 }.tar.gz
 
-site.installtoolsminisign012sourcetxt.releasesourcecommitb85e15d45ac9eab34e44596fd309f5b07db954 = 发布源码提交： b85e15d45ac9eab34e44596fd309f5b07db9545c
+site.installtoolsminisign012sourcetxt.releasesourcecommitb85e15d45ac9eab34e44596fd309f5b07db954 = 发布源码提交：b85e15d45ac9eab34e44596fd309f5b07db9545c
 
 site.installtoolsminisign012sourcetxt.rwqf6lrcga9i53mlyeco4izt51tgppvwucnsch1cbm0qtaln73y7gfo3 = RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3
 
@@ -2590,7 +2590,7 @@ site.integrate.asignedinagentstays = 已登录的智能体在使用期间保持�
 
 site.integrate.audioclipsneedtranscriptsandits = 音频片段需要转写及其包含音频选项，以 { $slot-1 } 授予。已有的转写连接也需要打开它。打开后，{ $slot-2 } 和 { $slot-3 } 会用 { $slot-4 } 标出你的 journal 仍留着其录音的段。要听其中一部分，把单个段的 { $slot-5 } 传给 { $slot-6 }，并带上 { $slot-7 }，需要时再加 { $slot-8 } 和 { $slot-9 }：除非你另外说明，片段从该段开头起持续 30 秒，且从不超过 60 秒。它是从录音解码得到的新的 16 kHz 单声道 WAV，不含原始文件的任何元数据，在 { $slot-12 } 处作为 { $slot-11 } 里的 MCP { $slot-10 } 块发送，或在你传入 { $slot-14 } 时作为 { $slot-13 } 里的 base64 发送。当 { $slot-15 } 存在时，录音还在继续：把它作为 { $slot-16 } 传入以取得下一部分。含有不止一条录音的段会给出 { $slot-17 }，并在 { $slot-18 } 里列出它们；把其中一个作为 { $slot-19 } 再次调用。当你的 journal 不再留着这段录音时，{ $slot-20 } 为 { $slot-21 }。journal 不会为片段建立公开链接。
 
-site.integrate.cycleandpregnancyneedsbodyandits = 周期与怀孕的条目（月经周期、生育能力、怀孕，以及来自 { $slot-1 } 或 { $slot-2 } 的相关记录）在一项普通的身体访问权限下保持暂扣。它们需要身体及其周期与怀孕选项，以 { $slot-3 } 授予。已有的身体连接会继续暂扣它们，直到你打开该选项。
+site.integrate.cycleandpregnancyneedsbodyandits = 只有普通的身体访问权限时，无法读取周期与怀孕条目，包括月经周期、生育能力、怀孕以及来自 { $slot-1 } 或 { $slot-2 } 的相关记录。必须有身体访问权限，并以 { $slot-3 } 授予周期与怀孕选项。已有的身体连接也要等你打开该选项后才能读取这些条目。
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }，{ $slot-4 } / { $slot-5 }（HH:MM），{ $slot-6 }，{ $slot-7 }，{ $slot-8 }，{ $slot-9 }，{ $slot-10 }，{ $slot-11 }，{ $slot-12 }，{ $slot-13 }
 
@@ -2602,7 +2602,7 @@ site.integrate.facetswithtranscriptsorbody = 分面，带有转写、消息或�
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }、{ $slot-2 } 和 { $slot-3 } 也接受 { $slot-4 }：一次调用最多读取 12 条引用。每一项按你给出的顺序带有自己的结果或错误。某一项达到批大小上限时单独读取它，并且 { $slot-5 } 只与单个 { $slot-6 } 一起使用。{ $slot-7 } 接受 { $slot-8 }，用于 { $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 } 或 { $slot-13 } 中每一天内的一条摘要。{ $slot-14 } 给出列为在场或被听到的人数，以及每天最多 50 个其他人。摘要只使用此连接可以读取的内容；它读不到的种类改为返回一条说明。
 
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = 对于身体，{ $slot-1 } 按来源、以及按测得这些数据的应用或设备，给出你的 journal 每天留着的内容：{ $slot-2 } 含步数、距离和活动热量；{ $slot-3 } 含入睡、醒来、睡眠时长和 { $slot-4 }，即每个睡眠阶段的时长，清醒时间与睡眠时间分开；{ $slot-5 } 含静息心率、心率变异性和心率的最低值、最高值和读数次数，以及当天最低和最高心率出现的时间。每个夜晚记在它结束的那个早晨，因此那个早晨之前的晚上记在前一天，一个跨日的夜晚可以有不止一条条目。不会做平均、比较或打分，你的 journal 读不到的运动合计或读数会以一条说明返回。搜索身体或用 { $slot-6 } 读到的一天的身体文档，显示同样的数值和范围，步数、距离和爬升楼层的每日合计，以及来自 { $slot-7 } 和 { $slot-8 } 的睡眠阶段。{ $slot-9 } 的每日就绪情况、睡眠和活动条目会在那里列出名称，但不带分数或数值。
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = 对于身体，{ $slot-1 } 按来源、以及按测得这些数据的应用或设备，给出你的 journal 每天留着的内容：{ $slot-2 } 含步数、距离和活动热量；{ $slot-3 } 含入睡、醒来、睡眠时长和 { $slot-4 }，即每个睡眠阶段的时长，清醒时间与睡眠时间分开；{ $slot-5 } 含静息心率、心率变异性和心率的最低值、最高值和读数次数，以及当天最低和最高心率出现的时间。每个夜晚记在它结束的那个早晨，因此那个早晨之前的晚上记在前一天，如果一夜的睡眠分成几段，可以有多条记录。不会做平均、比较或打分，你的 journal 读不到的运动合计或读数会以一条说明返回。搜索身体或用 { $slot-6 } 读到的一天的身体文档，显示同样的数值和范围，步数、距离和爬升楼层的每日合计，以及来自 { $slot-7 } 和 { $slot-8 } 的睡眠阶段。{ $slot-9 } 的每日就绪情况、睡眠和活动条目会在那里列出名称，但不带分数或数值。
 
 site.integrate.forexampletheparamsofafew = 例如，几个 { $slot-2 } 请求的 { $slot-1 }：
 
@@ -2616,7 +2616,7 @@ site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } 带上 { $slot-2 }
 
 site.integrate.itshouldfindtheoauthsignin = 它应自己找到 OAuth 登录。
 
-site.integrate.journalreadstheagentsownnotes = 对 journal 的读取、智能体自己的笔记和建议，以及它可以作为 MCP 资源看到的图片和音频片段。没有 prompts，没有资源订阅，没有事件流，没有 stdio。
+site.integrate.journalreadstheagentsownnotes = 读取 journal，使用智能体自己的笔记和建议，以及读取权限允许的图片和音频片段（作为 MCP 资源）。不提供 MCP prompts、资源订阅、事件流或 stdio。
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }，{ $slot-2 }，{ $slot-3 }，{ $slot-4 }，{ $slot-5 }，{ $slot-6 }（均必填）
 
@@ -2626,11 +2626,11 @@ site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } 改为过滤它自�
 
 site.integrate.listthepeopleprojectsandotherentities = 列出此连接能看到的人、项目和其他实体，已知时带上类型，并为来源属于该分面的已确认照片带上 { $slot-1 }。位于多个分面中的一项只列出一次，除非智能体询问单个分面
 
-site.integrate.listtranscriptsegmentswiththeirtimessources = 列出转写段及其时间、来源和说了多少，最近的日期在前。把一个来源标签作为 { $slot-2 } 传入，以列出该来源的段；标签来自已列出的段，或当天的 { $slot-1 }。身体来源一次只列出一天。传入一个说话人，则只列出他们有台词的口语句段。没有说话人时，一天的列表会为它所匹配的内容返回一个 { $slot-3 }。
+site.integrate.listtranscriptsegmentswiththeirtimessources = 按日期从近到远列出转写段，附时间、来源和说话量。要列出指定来源的段，把已列出的段或当天 { $slot-1 } 中的来源标签作为 { $slot-2 } 传入。身体数据来源一次只列出一天。指定说话人时，只列出包含此人发言的语音段。未指定说话人时，一天的列表会为匹配内容返回 { $slot-3 }。
 
 site.integrate.loopbacklocalhostor127001 = 环回（{ $slot-1 } 或 { $slot-2 }，任意端口），或 journal 能识别的托管智能体的精确回调。{ $slot-3 }列表{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }创建配对码{ $slot-2 }，用于那条连接途径。它有 8 个字符，只能用一次，10 分钟后过期。在有配对码开放之前，journal 不会应答任何人的登录。
+site.integrate.makeapairingcodeforthatroute = 为那条连接途径{ $slot-1 }创建配对码{ $slot-2 }。配对码有 8 个字符，只能用一次，10 分钟后失效。没有可用的配对码时，journal 不会响应任何人的登录请求。
 
 site.integrate.mcpoverstreamablehttpprotocol = 基于 Streamable HTTP 的 MCP，协议 { $slot-1 }、{ $slot-2 } 或 { $slot-3 }。POST { $slot-4 }-RPC，并取回 { $slot-5 }。{ $slot-6 } 返回一个 { $slot-7 }，并按你的客户端所要求的版本应答；若客户端要求的版本 journal 不支持，则应答 { $slot-8 }。之后的每个请求都把该版本作为 { $slot-9 } 发送；不支持的版本会得到 400。DELETE 会结束会话。
 
@@ -2658,7 +2658,7 @@ site.integrate.readwhatthejournalhasnotedabout = 读取 journal 对一个实体�
 
 site.integrate.readwhatwassaidinonesegment = 逐字读取一段里说过的话，或按时间顺序读取一天或一个日期范围。把一个 { $slot-1 } 作为 { $slot-2 } 传入，以按时间顺序翻完一天的列表所匹配的全部：那天说过的话，或一个身体来源的读数。有包含截图时，它还可以返回某一时刻屏幕段的一张图片；有包含音频时，返回一段里最长 60 秒的音频片段。
 
-site.integrate.saveanoteoftheagents = 保存一条智能体自己的笔记，最大 32 KB。给它一个可复用的键；同一键上较新的笔记会在找回里替换较早的那条，但不删除它。用相同的 { $slot-1 }、内容和键重试，只会保存一次。
+site.integrate.saveanoteoftheagents = 保存智能体自己的笔记，每条最多 32 KB。为它指定可复用的键。找回笔记时，同一键会显示较新的一条，早先的笔记不会被删除。用相同的 { $slot-1 }、内容和键重试，只会保存一次。
 
 site.integrate.screenshotsneedscreentextandits = 截图需要屏幕文字及其包含截图选项，以 { $slot-1 } 授予。已有的屏幕文字连接也需要打开它。有它时，一张导入截图的 { $slot-2 } 会以同样方式加上图片；没有它时，{ $slot-3 } 为 { $slot-4 }。要看屏幕录制中的某一时刻，把单个段的 { $slot-5 } 传给 { $slot-6 }，并带上 { $slot-7 }，即从该段开始起算的毫秒数（截图用 { $slot-8 }）。当这一段有多个显示器时，{ $slot-9 } 为 { $slot-10 }，并把它们列在 { $slot-11 }；用其中一个作为 { $slot-12 }，并带上相同的 { $slot-13 }，再次调用。{ $slot-14 } 还带有 { $slot-15 }，即 journal 对该屏幕在这一时刻或之前的描述，时间在 { $slot-16 }，或用 { $slot-17 } 表示整段。当你的 journal 不再留着这段录制时，{ $slot-18 } 为 { $slot-19 }，它留着的描述在有的时候仍会返回。
 
@@ -2684,7 +2684,7 @@ site.integrate.thensignin = 然后登录
 
 site.integrate.thetargetmustbesomethingthisconnection = 目标必须是此连接能看到的东西。
 
-site.integrate.tocountamonthorayearinonecall = 要在一次调用里计数一个月或一年，而不是逐页读取：{ $slot-1 } 把 { $slot-2 } 设为 true 时，按种类和来源计数此连接可以读取的内容，并带有按种类的每月计数、有匹配的天数、转写和屏幕文字以秒计的合计长度，以及转写、消息、笔记和文档中的词数。它接受可选的一天或日期范围，以及可选的一个分面，没有其他过滤器；没有一天或范围时，计数你的整个 journal。身体窗口和 Strava 体能训练算作身体，日程只有在此连接可以读取你的整个 journal 且未给出分面时才计数。{ $slot-3 } 带上 { $slot-4 }，即来自 { $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 } 和 { $slot-9 } 的有序列表，最多返回 500 个组，每组带有活动数量、其中有时间的有多少、以秒计的合计时长，加上 { $slot-10 }，以及一个把每项匹配活动只计数一次的 { $slot-11 }。{ $slot-12 } 和 { $slot-13 } 在还有更多组时说明。按人分组会计数 { $slot-14 } 和 { $slot-15 }，除非你传入 { $slot-16 }，并且 { $slot-17 } 不能与 { $slot-18 }、{ $slot-19 } 或 { $slot-20 } 并用。{ $slot-21 } 在 { $slot-22 } 中带有身体并跨一个日期范围时，在第一页加上 { $slot-23 }：对每个来源以及测得这些数据的应用或设备，给出整个范围和每个月的运动、睡眠和心率读数合计，有数据的天数，以及该范围最低值和最高值的日期。在同一个早晨结束的跨日夜晚会合并，不会做平均，也不会变成趋势。
+site.integrate.tocountamonthorayearinonecall = 要在一次调用里计数一个月或一年，而不是逐页读取：{ $slot-1 } 把 { $slot-2 } 设为 true 时，按种类和来源计数此连接可以读取的内容，并带有按种类的每月计数、有匹配的天数、转写和屏幕文字以秒计的合计长度，以及转写、消息、笔记和文档中的词数。它接受可选的一天或日期范围，以及可选的一个分面，没有其他过滤器；没有一天或范围时，计数你的整个 journal。身体数据时段和 Strava 体能训练算作身体，日程只有在此连接可以读取你的整个 journal 且未给出分面时才计数。{ $slot-3 } 带上 { $slot-4 }，即来自 { $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 } 和 { $slot-9 } 的有序列表，最多返回 500 个组，每组带有活动数量、其中有时间的有多少、以秒计的合计时长，加上 { $slot-10 }，以及一个把每项匹配活动只计数一次的 { $slot-11 }。{ $slot-12 } 和 { $slot-13 } 在还有更多组时说明。按人分组会计数 { $slot-14 } 和 { $slot-15 }，除非你传入 { $slot-16 }，并且 { $slot-17 } 不能与 { $slot-18 }、{ $slot-19 } 或 { $slot-20 } 并用。{ $slot-21 } 在 { $slot-22 } 中带有身体并跨一个日期范围时，在第一页加上 { $slot-23 }：对每个来源以及测得这些数据的应用或设备，给出整个范围和每个月的运动、睡眠和心率读数合计，有数据的天数，以及该范围最低值和最高值的日期。同一早晨结束的分段睡眠会合并，不会做平均，也不会变成趋势。
 
 site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，你的智能体可以给它的链接加上 { $slot-1 }，用它已读到的一行上的时间：{ $slot-2 } 变为 { $slot-3 }。当转写为 { $slot-4 } 时，它必须不带这个时间。
 
@@ -2704,11 +2704,11 @@ site.integrate.whensearchoralistreturnsnext = 当搜索或列表返回 { $slot-1
 
 site.integrate.workoutcoordinatesfollowplacesdetaillevel = 从 { $slot-1 } 导入的体能训练起止坐标，随此连接的地点详细程度变化：精确位置分享精确坐标，~1 公里的区域分享大约 1 公里的网格单元，仅名称或没有地点时去掉坐标，同时保留体能训练名称、地点名称和运动统计。
 
-site.integrate.youragentcansuggestacorrectionwhen = 当你告诉智能体有某处不对、当它自己做了这件事，或当你让它去看时，它都可以建议一处更正。建议会写上智能体的名称，并留在你的 journal 的建议里。你可以接受它，在接受前编辑发生了什么或一个名称，或关闭它。接受所用的更正，和你自己可以做的相同，并且可以撤销。当你的智能体建议两个人是同一个人时，由你选择保留哪个名称。接受这条建议会合并这两个人。合并不能撤销。你可以在智能体应用里为一个智能体关闭建议；已经在等的建议会留在那里，供你检查。
+site.integrate.youragentcansuggestacorrectionwhen = 你指出有问题、智能体亲自做过这件事，或你让它查看时，它可以提出更正建议。建议会标明智能体的名称，并留在你的 journal 的建议里等待处理。你可以接受、先修改事件描述或姓名再接受，也可以忽略。接受建议相当于你自己作了更正，可以撤销。如果智能体建议把两个人视为同一个人，由你决定保留哪个名字。接受该建议就会合并这两个人，合并无法撤销。你可以在智能体应用里关闭某个智能体的建议功能，已经提交的建议仍会留在那里供你查看。
 
 site.integrate.yourclientsignsinthewaythe = 你的客户端以上面那些智能体的方式登录。每条连接途径各自提供自己的登录：
 
-site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }你的整个 journal{ $slot-2 }：现在的一切，以及之后加入的任何内容，包括你之后创建的分面。{ $slot-3 }{ $slot-4 }只限你选择的分面{ $slot-5 }：只有这些分面，并随它们增多。你之后创建的分面不包含在内。
+site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }你的整个 journal{ $slot-2 }：包括现在的所有内容和以后加入的内容，也包括将来创建的分面。{ $slot-3 }{ $slot-4 }只限你选择的分面{ $slot-5 }：包括这些分面里以后增加的内容，但不包括你将来创建的分面。
 
 site.join.copied = 空间地址已复制。
 
@@ -2744,7 +2744,7 @@ site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [应用开发]({ $slot
 
 site.llmstxt.brandhttpssolstoneappbrandthesolstone = [品牌]({ $slot-1 } { $slot-2 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。可以自由使用，不需要账户，也不需要许可邮件。
 
-site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [品牌系统]({ $slot-1 } { $slot-2 } 品牌的其余部分：数字、封闭色板、一种线宽、太阳仪器、场域、一天中某个时刻的标志、那个词，以及命名过的文字样式。
+site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [品牌系统]({ $slot-1 } { $slot-2 } 品牌的其他元素：数字、固定色板、统一线宽、太阳仪、纹样、一天中某个时刻的标志、字样和具名文字样式。
 
 site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [Dayground]({ $slot-1 } { $slot-2 } 的随一天变化的背景。完整的规格、一个参考引擎和测试数字，供智能体根据拥有者的 journal 为拥有者构建东西。纯文本在 { $slot-3 }
 
@@ -2786,13 +2786,13 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } 在手机或平板电脑�
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } 在手机或平板电脑上 · { $slot-2 }、{ $slot-3 } 和 { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = 手机或平板电脑上的 { $slot-1 } 应用，与你自己的 mac、{ $slot-2 } 或 { $slot-3 } 电脑上的 journal 配对。如果还没有设置，就设置它；你的记忆就在那里。{ $slot-4 }开始使用{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = 在手机或平板电脑上安装的 { $slot-1 } 应用，要与你自己的 mac、{ $slot-2 } 或 { $slot-3 } 电脑上的 journal 配对。如果还没有创建 journal，先在那台电脑上设置。你的记忆会保存在 journal 中。{ $slot-4 }开始使用{ $slot-5 }
 
 site.n404.brand = 品牌
 
 site.n404.features = 功能
 
-site.n404.mobile = 移动
+site.n404.mobile = 手机和平板
 
 site.page404.backtosolstoneapp = 返回 { $slot-1 }
 
@@ -2804,7 +2804,7 @@ site.page404.pagenotfound = 找不到页面。
 
 site.page404.pagenotfoundsolstone = 找不到页面 · { $slot-1 }
 
-site.page404.thispagedoesntexisthereare = 这个页面不存在。这里有一些确实存在的地方：
+site.page404.thispagedoesntexisthereare = 这个页面不存在。你可以去这些页面：
 
 site.pagedownload.androidfromus = { $slot-1 }（从我们这里）
 
@@ -2834,7 +2834,7 @@ site.pagedownload.mac = mac
 
 site.pagedownload.notshown = 未显示
 
-site.pagedownload.onediskimagewithboth = 一个磁盘映像里有两个
+site.pagedownload.onediskimagewithboth = 一个磁盘映像，内含两个应用
 
 site.pagedownload.platform = 平台
 
@@ -2870,7 +2870,7 @@ site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 } 在�
 
 site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } 要求应用声明，当你在另一个应用里时，它持续在做哪一类工作，并带一条持续显示的通知。这些就是那项声明，它们什么都不授予。麦克风、相机和位置，以及你打开屏幕来源时 { $slot-2 } 的提问，仍然是那道关口。
 
-site.pagedownloadandroid.checkthefileisours = 检查这个文件是我们的
+site.pagedownloadandroid.checkthefileisours = 验证文件是否来自我们
 
 site.pagedownloadandroid.downloadthesolstoneappforandroid = 下载用于 { $slot-2 } 的 { $slot-1 } 应用
 
@@ -2884,7 +2884,7 @@ site.pagedownloadandroid.ifyouhavetheandroidbuildtools = 如果你有 { $slot-1 
 
 site.pagedownloadandroid.ifyourphonehasgoogleplayservices = 如果你的手机有 { $slot-1 } 服务，Play Protect 会在安装时查看这个文件，并且{ $slot-2 }对于 Play Protect 之前没见过的版本，它会停下来询问{ $slot-3 }。我们的每一个发布版本都是它没见过的文件，所以每次安装更新的版本，都要料到会遇到这个：
 
-site.pagedownloadandroid.nothingwhenyouopenittheapp = 打开的时候，什么都没有。应用一开始每个来源都是关闭的，每个来源在你打开它的那一刻请求自己的权限。音频那一屏问的是麦克风，不是相机或位置。
+site.pagedownloadandroid.nothingwhenyouopenittheapp = 刚打开时，应用不请求任何权限。所有来源默认关闭，只有在你打开某个来源时，才请求该来源所需的权限。音频页面请求的是麦克风权限，不请求相机或位置权限。
 
 site.pagedownloadandroid.onadegoogledphonethereis = 在去掉了 Google 组件的手机上，没有 Play Protect 这一步，因为那里没有东西来运行它。第 2 步的 { $slot-1 }安装未知应用{ $slot-2 } 权限是 { $slot-3 } 自己的，仍然适用：它是 { $slot-4 } 的一部分，不是 { $slot-5 } 的一部分。我们没有在 grapheneos 上测试过，所以不会描述我们没见过的屏幕。如果你在用这样的系统，而这一页有对它不成立的地方，{ $slot-6 }告诉我们{ $slot-7 }，我们会改这一页。
 
@@ -2896,13 +2896,13 @@ site.pagedownloadandroid.playprotect = Play Protect
 
 site.pagedownloadandroid.soalargefileyouimportcan = 这样，你导入的大文件就可以在你使用另一个应用时继续向你的 journal 发送，通知会显示进度，并让你可以取消。android 14 及更高版本会用到它。
 
-site.pagedownloadandroid.soaplacecansitalongsidewhat = 这样，一个地点就可以和这个应用在你的 journal 里收下的内容放在一起。应用只请求大致位置，从不要精确的。
+site.pagedownloadandroid.soaplacecansitalongsidewhat = 应用收下的内容可以在你的 journal 里附上地点。应用只请求大致位置，不请求精确位置。
 
 site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } 在 { $slot-2 }{ $slot-3 }{ $slot-4 } 上。这是另一条进来的路：同一个应用，由我们签名，放在我们自己的服务器上，给没有 { $slot-5 } 的手机，或给不想用它的人。它不来自商店，所以 { $slot-6 } 把它当成来自认不出的来源的应用，并在下面的步骤里要求你允许。如果你更想在运行之前自己检查这个文件，那需要一台电脑，就在本页更下面。
 
 site.pagedownloadandroid.sotheappcanremindyouafter = 这样，在你重启手机之后，应用可以提醒你：音频、相机或位置还在等着，因为你让它开着。打开应用会让它重新开始。
 
-site.pagedownloadandroid.sotheappsowninternalmessages = 这样，你手机上的其他应用就读不到这个应用自己的内部消息。应用通过一个 AndroidX 库为自己定义这项权限，其他任何东西永远都不能持有它。
+site.pagedownloadandroid.sotheappsowninternalmessages = 这项权限可以防止手机上的其他应用读取此应用的内部消息。应用通过一个 AndroidX 库为自己定义这项权限，其他应用都不能持有它。
 
 site.pagedownloadandroid.sotheongoingnoticestayswhereyou = 这样，持续显示的通知会留在你看得见的地方，而不是缩起来让开。
 
@@ -2922,7 +2922,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = { $slot-1 } 在�
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = 下面引用的文字是 { $slot-1 } 自己的，取自一台运行 { $slot-2 } 16 的 samsung galaxy。手机制造商会改这些用词，所以你的手机可能说得略有不同。你允许的两件事，在自 8.0 起的每一台 { $slot-3 } 上都一样。
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 这个应用里没有分析代码，也没有跟踪代码。源代码见下方链接，构建会拒绝它点名的分析和崩溃报告依赖。应用收下的内容会送到你所配对的 journal，它在一台你留着的电脑上。从你自己的网络之外连上那个 journal，走的是专用网络；如果那是 { $slot-1 } 运营的中继，而不是你自己运营的网络，它传过去的是它读不了的加密字节。你的 journal 始终是私密的，而且只属于你。
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 应用没有使用情况统计代码，也没有跟踪代码。源代码见下方链接。构建过程会拒绝列出的使用情况统计和崩溃报告依赖。应用收下的内容会送到你配对的 journal，它在你自己保管的电脑上。从你自己的网络之外访问 journal，需要用专用网络。如果用的是 { $slot-1 } 运营的中继，而不是你自己运营的网络，中继转发的是它无法读取的加密字节。你的 journal 始终是私密的，而且只属于你。
 
 site.pagedownloadandroid.thescreensourceisntonthat = 屏幕来源不在那份列表上。你打开它时，{ $slot-1 } 会另外询问。手机重启之后，它保持关闭，直到你再次打开。
 
@@ -2936,13 +2936,13 @@ site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }这需�
 
 site.pagedownloadandroid.tofinishapieceofworkrather = 为了做完一件工作，而不是在屏幕关闭时留下一半。这一项来自 AndroidX 的后台工作库，不是来自我们的代码。
 
-site.pagedownloadandroid.toreachthejournalyoupairedwith = 为了连上你配对的 journal，并把已经不在的网络和已经不在的 journal 区分开。
+site.pagedownloadandroid.toreachthejournalyoupairedwith = 用来连上你配对的 journal，并区分是网络断开了，还是 journal 连不上。
 
 site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = 做完后把 USB 调试重新关闭。两条命令以不同的样子打印同一个值，而且都是上面的指纹：{ $slot-1 } 给的是不带冒号的小写，手机给的是带冒号的大写。
 
 site.pagedownloadandroid.twothingsuseitthecamerasource = 有两样东西用到它：相机来源，以及从你的 journal 读取配对码的扫描器。到达其中任何一个时询问。
 
-site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }更新。{ $slot-2 }这份副本不会自行更新：你安装的会停在那个版本，直到你回到这里安装更新的一份。从这里来的副本和从 { $slot-3 } 来的副本由不同的密钥签名，所以彼此都不能更新对方。要从一个换到另一个，卸载现有的，安装另一个，然后重新配对。手机上还没有送到你的 journal 的内容，卸载时会丢失。
+site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }更新。{ $slot-2 } 这个版本不会自动更新。安装后会一直停在该版本，直到你回到这里安装较新的版本。这里下载的版本和 { $slot-3 } 上的版本用不同的密钥签名，不能相互覆盖更新。要换用另一个渠道，先卸载现有版本，再安装另一版并重新配对。卸载会丢失手机上所有尚未送到你的 journal 的内容。
 
 site.pagedownloadandroid.whatitisfor = 用来做什么
 
@@ -2958,7 +2958,7 @@ site.pagedownloadjournal.applesiliconm1ornewermacos15 = Apple silicon（M1 或�
 
 site.pagedownloadjournal.downloadthejournalappformac = 下载用于 mac 的 journal 应用
 
-site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = 为 Apple silicon mac 下载 journal，它自己的程序坞应用：记忆，{ $slot-1 } 应用收下的一切都去那里。把你的 journal 留在你的 mac 上，像备份其他文件夹一样备份它。开源。
+site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = 为搭载 Apple 芯片的 mac 下载 journal。它有自己的程序坞应用，保存你的记忆，{ $slot-1 } 应用收下的内容都在这里。你可以把 journal 留在 mac 上，像备份普通文件夹一样备份它。开源。
 
 site.pagedownloadjournal.justthesolstoneapp = 只要 { $slot-1 } 应用
 
@@ -3000,7 +3000,7 @@ site.pagedownloadjournalwindows.thejournalforwindowssolstone = 用于 { $slot-1 
 
 site.pagedownloadjournalwindows.whatsnew = 更新内容
 
-site.pagedownloadjournalwindows.windows1022h2or11onan = { $slot-1 } 10（22H2）或 11，在 x64 PC 上（Intel 或 AMD），或 { $slot-2 } 11，在 arm64 PC 上。设置 › 系统 › 关于会显示你用的是哪一种，在系统类型下面（基于 x64 或基于 ARM）。
+site.pagedownloadjournalwindows.windows1022h2or11onan = x64 PC（Intel 或 AMD）需要 { $slot-1 } 10（22H2）或 11，arm64 PC 需要 { $slot-2 } 11。打开“设置”›“系统”›“关于”，在“系统类型”下查看“基于 x64 的处理器”或“基于 ARM 的处理器”。
 
 site.pagedownloadjournalwindows.yourjournalonawindowspcyou = 你的 journal，在一台你自己的 { $slot-1 } PC 上。{ $slot-2 } 应用收下你分享的内容，全部进入你的 journal。
 
@@ -3020,7 +3020,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = 下载独立的 { $slot-
 
 site.pagedownloadmac.experiences = 经历
 
-site.pagedownloadmac.installbothappsthenopeneitherone = 安装两个应用，然后打开任意一个。首次设置会带你过一遍你的 journal 的文件夹、永久标记和思考的选择，然后询问你想分享什么。麦克风和屏幕会保持关闭，直到你打开它们。最后，你的 journal 会在浏览器里打开。
+site.pagedownloadmac.installbothappsthenopeneitherone = 安装两个应用，再打开其中一个。首次设置会引导你选择 journal 的文件夹、永久标记和思考方式，然后问你想分享哪些内容。麦克风和屏幕来源默认关闭，直到你主动打开。完成后，浏览器会打开你的 journal。
 
 site.pagedownloadmac.justoneofthem = 只要其中一个
 
@@ -3052,7 +3052,7 @@ site.pagedownloadmac.thesolstoneapptakesinwhatyou = 在一台你自己的 mac �
 
 site.pagedownloadmac.useinstallsh = 使用 install.sh
 
-site.pagedownloadmac.youliveintheterminaloryour = 你就在终端里，或由你的智能体替你安装
+site.pagedownloadmac.youliveintheterminaloryour = 你常用终端，或者让智能体代你安装。
 
 site.pagedownloadmac.yourjournalalreadylivesonanothermachine = 你的 journal 已经在另一台电脑上
 
@@ -3086,7 +3086,7 @@ site.pagedownloadwindows.thesolstoneapptakesinwhatyou = { $slot-1 } 应用在你
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10（22H2）或 11 · x64
 
-site.pageindex.acopyofyourjournalencryptedbefore = 你的 journal 的一份副本，在离开前加密，只有你能读取。
+site.pageindex.acopyofyourjournalencryptedbefore = journal 的副本会在发出前加密，只有你能读取。
 
 site.pageindex.adailybriefing = 每日简报
 
@@ -3114,11 +3114,11 @@ site.pageindex.fromthecommandlineorfromyour = 从命令行，或从你的智能�
 
 site.pageindex.onthesamecomputer = 在同一台电脑上
 
-site.pageindex.onyourcomputerbydefaultonceyou = 默认在你的电脑上。你一旦确认自己的声音，此后你的 journal 就会标出属于你的那些话。
+site.pageindex.onyourcomputerbydefaultonceyou = 默认在你的电脑上进行。确认自己的声音后，你的 journal 才会从那时起标明哪些是你说的话。
 
 site.pageindex.optionalservices = 可选服务
 
-site.pageindex.oryourownamodelonyour = { $slot-1 }或你自己的：{ $slot-2 } 你电脑上的一个模型，也就是默认的，或者你自己的模型。
+site.pageindex.oryourownamodelonyour = { $slot-1 }也可自己运行：{ $slot-2 }默认用你电脑上的模型，也可以用自己的模型。
 
 site.pageindex.oryourownanystoragebucketyou = { $slot-1 }或你自己的：{ $slot-2 } 你选择的任何一个存储桶。
 
@@ -3134,7 +3134,7 @@ site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit c
 
 site.pageindex.reachyourjournalfromyourphonefrom = 从你的手机、从任何地方连上你的 journal。
 
-site.pageindex.rememberedacrossdayswiththemomentsthat = 跨越多天仍被记得，连同把它们连起来的那些时刻。
+site.pageindex.rememberedacrossdayswiththemomentsthat = 几天发生的事会连同串起它们的各个时刻一起记下来。
 
 site.pageindex.searchacrossallofit = 在全部内容里搜索
 
@@ -3142,15 +3142,15 @@ site.pageindex.seetheservices = 查看服务 →
 
 site.pageindex.solpbccantsellorlicense = { $slot-1 } 不能出售或许可你的数据，即使是匿名化或聚合后的数据，也不能把它用于定向广告或行为画像。这一点写在我们的 { $slot-2 }articles of incorporation{ $slot-3 } 里，没有我们的创始人 jeremie miller 的亲笔签名就不能修改。在他之后，这些文字只能变得更强，绝不会更弱。
 
-site.pageindex.solpbcrunsafewservicesif = { $slot-1 } 运营几项服务，如果你想用的话。每一项都有你可以自己做的免费方式，我们完全支持，没有锁定，你也从不必付钱给我们。
+site.pageindex.solpbcrunsafewservicesif = 你可以选用 { $slot-1 } 运营的服务。每项服务都有免费的自行运行方式，我们也全面支持。没有供应商锁定，你可以一直不付费给我们。
 
 site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/年{ $slot-3 }
 
-site.pageindex.theagentsyoualreadyusecanwork = 你已经在用的智能体可以从你的 journal 工作。哪些可以，由你选择。
+site.pageindex.theagentsyoualreadyusecanwork = 你已经在用的智能体可以根据你的 journal 开展工作。由你决定哪些能连上。
 
 site.pageindex.thepeopleandprojectsinyourdays = 你这些日子里的人和项目
 
-site.pageindex.theresnotelemetrynoanalyticsvendor = 没有遥测，没有分析供应商，也没有行为跟踪。{ $slot-1 } 自己只会为了获取更新、模型和工具而向外联系，留下的日志，和访问任何网站时留下的是同一类。{ $slot-2 }隐私政策{ $slot-3 }
+site.pageindex.theresnotelemetrynoanalyticsvendor = 没有遥测，不接入使用情况统计服务，也不做行为跟踪。{ $slot-1 } 自己联网时，只为下载更新、模型和工具，留下的日志和访问任何网站时一样。{ $slot-2 }隐私政策{ $slot-3 }
 
 site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 在你的设备之外思考，在 { $slot-1 } 运营的 confidential hardware 上，不保留内容。
 
@@ -3166,9 +3166,9 @@ site.pageindex.yourjournalkeepstheoriginalsinopen = 你的 journal 以开放的�
 
 site.pageindex.yourmeetingstranscribed = 你的会议，已转写
 
-site.pageindex.yoursbystructure = 因结构而属于你
+site.pageindex.yoursbystructure = 从设计上就归你所有
 
-site.pageindex.yoursbystructureandopensource = 因结构而属于你，并且开源
+site.pageindex.yoursbystructureandopensource = 开源，从设计上就归你所有
 
 site.pageinstall.addthedesktopapp = 添加桌面应用
 
@@ -3234,7 +3234,7 @@ site.pageinstall.downloadandrunthejournalinstallerthen = 下载并运行 journal
 
 site.pageinstall.downloadontheappstore = 在 { $slot-1 } 下载
 
-site.pageinstall.forjustonereplaceallwithjournal = 如果只要一个，把 { $slot-1 } 替换成 { $slot-2 } 或 { $slot-3 }。安装程序会验证这次下载，并把应用放到 { $slot-4 }。更新留在每个应用里。
+site.pageinstall.forjustonereplaceallwithjournal = 只安装一个应用时，用 { $slot-2 } 或 { $slot-3 } 替换 { $slot-1 }。安装程序会验证下载的文件，并把应用放进 { $slot-4 }。每个应用都在各自的应用内更新。
 
 site.pageinstall.fromyourterminal = 从你的终端
 
@@ -3266,7 +3266,7 @@ site.pageinstall.installbothmacappswithonecommand = 用一条命令安装两个 
 
 site.pageinstall.installedthejournalfromtheterminalbefore = 以前从终端安装过 journal？
 
-site.pageinstall.installthejournalappthenopenit = 安装 journal 应用，然后打开它。journal 应用只有在能够验证它所接管的那次安装时，才会采用更早的 journal。如果有任何不明确之处，它会停下来，并告诉你什么需要处理。你的 journal 留在原地。需要帮忙时，{ $slot-1 }联系支持{ $slot-2 }。
+site.pageinstall.installthejournalappthenopenit = 安装并打开 journal 应用。只有在能核实旧安装的情况下，应用才会接管已有的 journal。如果有任何不明确的地方，它会停下并告诉你哪里需要处理。你的 journal 会留在原来的位置。需要帮助时，{ $slot-1 }联系支持{ $slot-2 }。
 
 site.pageinstall.inthejournalwindowchoosecontinuein = 在 journal 窗口里，选择 { $slot-1 }在 { $slot-2 } 应用中继续{ $slot-3 }。如果需要这个应用，窗口会显示到哪里获取。安装它，然后回到 journal 窗口并继续。
 
@@ -3282,7 +3282,7 @@ site.pageinstall.journalonanothercomputer = journal 在另一台电脑上？
 
 site.pageinstall.localthedefault = 本机（默认）
 
-site.pageinstall.makeyourjournalyours = 让你的 journal 成为你的
+site.pageinstall.makeyourjournalyours = 把 journal 设置为你的
 
 site.pageinstall.microphonesystemaudioandscreenstartoff = 新安装时，麦克风、系统音频和屏幕一开始都是关闭的。把你想分享给你的 journal 的每一项打开，检查它是否可用，或选择 { $slot-1 }现在不要{ $slot-2 }。这三项都关闭时，你也可以完成。
 
@@ -3294,7 +3294,7 @@ site.pageinstall.onamacoronwindowswith = { $slot-1 }在 mac 上或在 { $slot-2 
 
 site.pageinstall.oncethesolstoneappconnectsopenyour = 一旦 { $slot-1 } 应用连上，就在浏览器里打开你的 journal。
 
-site.pageinstall.onesetupsequencetakesyouthroughboth = 一次设置流程会带你完成两者。
+site.pageinstall.onesetupsequencetakesyouthroughboth = 一次设置即可完成两个应用的配置。
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }在 { $slot-2 } 上{ $slot-3 }，设置你的 journal 时，只会在 { $slot-5 }、{ $slot-6 } 或 { $slot-7 } 已经设置好的地方添加一个 { $slot-4 } skill。设置另一个智能体之后，运行 { $slot-8 }，把它也加到那里。{ $slot-9 } 会显示它。有了这个 skill，任何项目里的智能体都可以搜索你的 journal、查找一个人，或阅读转写。
 
@@ -3354,7 +3354,7 @@ site.pageinstall.tmux = tmux
 
 site.pageinstall.tomorrowmorning = 明天早上
 
-site.pageinstall.turnitoninyourjournals = 在你的 journal 的智能体应用里打开它。智能体用来自你的 journal 的一个码配对，并且只在它配对时所经过的路由上可用。
+site.pageinstall.turnitoninyourjournals = 在你的 journal 的智能体应用中打开这项功能。智能体使用 journal 提供的配对码，只能通过配对时选用的连接途径访问。
 
 site.pageinstall.turnonsolstonemeanaddressfor = 打开 { $slot-1 }，一个给你的 journal 用的地址，由 { $slot-2 } 运营，每年 $5。或者用你自己的隧道：你从不必付钱给我们。
 
@@ -3384,7 +3384,7 @@ site.pageinstall.yourbrowseropensyourjournalspage = 你的浏览器会打开你�
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = 当你把屏幕作为来源打开时，桌面会询问要分享哪个屏幕。
 
-site.pageinstall.yourjournalsagentsappworkswith = 你的 journal 的智能体应用可以使用你自己的路由，也可以使用 { $slot-1 }；{ $slot-2 } 是地址，智能体应用是你管理连接对象的地方。
+site.pageinstall.yourjournalsagentsappworkswith = 你的 journal 的智能体应用支持你自己的连接途径，也支持 { $slot-1 }。{ $slot-2 } 是连接地址，你可以在智能体应用中管理哪些智能体连到 journal。
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = 你的 journal 只靠你的电脑就能用，所以你可以跳过这里。要添加你的 { $slot-1 }、{ $slot-2 } 或 { $slot-3 } 手机，从它的商店获取 { $slot-4 } 应用，然后和你的 mac、{ $slot-5 } 或 { $slot-6 } 电脑上的 journal 配对：在你的 journal 里，打开 { $slot-7 }网络{ $slot-8 }，并选择 { $slot-9 }配对设备{ $slot-10 }。
 
@@ -3414,7 +3414,7 @@ site.pageintegrate.anywhereatyourowndomain = 任何地方，在你自己的域�
 
 site.pageintegrate.anywherethroughsolstoneme = 任何地方，经由 { $slot-1 }
 
-site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }批准它。{ $slot-2 } 你的浏览器会打开一个由你的 journal 提供的页面。选择智能体能看到的内容（下一节），输入这个码，然后连接。
+site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }批准连接。{ $slot-2 }浏览器会打开由你的 journal 提供的页面。选择允许智能体看到的内容（见下一节），输入配对码，然后连接。
 
 site.pageintegrate.ascriptonthejournalscomputer = journal 电脑上的脚本：使用密钥
 
@@ -3430,7 +3430,7 @@ site.pageintegrate.authorizewithpkces256andtheresource = 带有 PKCE S256 以及
 
 site.pageintegrate.buildanintegration = 构建集成
 
-site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }更改它能看到的内容{ $slot-2 }，{ $slot-3 }暂停{ $slot-4 } 它，重命名密钥，或 { $slot-5 }断开连接{ $slot-6 } 它。它的活动（它调用了哪些工具或读取了哪些资源、用了什么、何时、如何结束，以及取回了哪些条目，以链接呈现，从不是一份副本）会留在你的 journal 里。
+site.pageintegrate.changewhatitmayseerenamea = 可以{ $slot-1 }更改它能看到的内容{ $slot-2 }、{ $slot-3 }暂停{ $slot-4 }它、重命名密钥，或{ $slot-5 }断开连接{ $slot-6 }。它的活动记录会留在你的 journal 里，包括调用了哪些工具或读取了哪些资源、使用的参数、时间、结果，以及返回了哪些条目。返回的条目只留链接，不留副本。
 
 site.pageintegrate.changingyourmind = 改变主意
 
@@ -3480,7 +3480,7 @@ site.pageintegrate.howagrantshapeswhattheagent = 访问权限如何决定智能�
 
 site.pageintegrate.howlongitlasts = 能维持多久
 
-site.pageintegrate.howmuchofyourjournal = 你的 journal 有多少
+site.pageintegrate.howmuchofyourjournal = 能查看你的 journal 中哪些内容
 
 site.pageintegrate.inputs = 输入
 
@@ -3530,7 +3530,7 @@ site.pageintegrate.offusesacertificatefromyourjournal = 关。使用你的 journ
 
 site.pageintegrate.on = 开
 
-site.pageintegrate.onerecallpage = 一个找回页
+site.pageintegrate.onerecallpage = 一页找回结果
 
 site.pageintegrate.onesavednote = 一条已保存的笔记
 
@@ -3582,7 +3582,7 @@ site.pageintegrate.srcpermissionsrs = src/permissions.rs
 
 site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slot-2 } · 工具代码在 { $slot-3 }src/tools/{ $slot-4 }
 
-site.pageintegrate.theagentruns = 智能体运行
+site.pageintegrate.theagentruns = 智能体运行位置
 
 site.pageintegrate.theagentstooldescriptionsandinput = 智能体的工具说明和输入模式来自 { $slot-1 }工具注册表{ $slot-2 }。你的智能体在调用 { $slot-3 } 时会看到可用的那些。
 
@@ -3640,7 +3640,7 @@ site.pagephone.iphonesourceongithub = { $slot-1 } 源代码在 { $slot-2 }
 
 site.pagephone.oniphoneandipadgetthesolstone = 在 { $slot-1 } 和 { $slot-2 } 上，在 { $slot-4 } 上获取 { $slot-3 } 应用。在 { $slot-5 } 上，在 { $slot-6 } 上获取它。
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } 是开源的。阅读代码，自己运行，验证每一项说法。没有遥测，没有分析服务商，也没有行为跟踪。就它自己而言，{ $slot-2 } 向外联系只是为了获取它的更新、模型和工具，留下的日志和访问任何网站是同一类。
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } 是开源的。你可以读代码、自己运行，并核实每项说法。没有遥测，不接入使用情况统计服务，也不做行为跟踪。{ $slot-2 } 自己联网时，只为下载更新、模型和工具，留下的日志和访问任何网站时一样。
 
 site.pagephone.whattheappneeds = 应用需要什么
 
@@ -3748,7 +3748,7 @@ site.releases.seewearosappreleasesongithub = 查看 { $slot-2 } 上的 { $slot-1
 
 site.releases.seewindowsappreleasesongithub = 查看 { $slot-2 } 上的 { $slot-1 } 应用发布的版本 →
 
-site.releases.storemarks = Apple 和 Apple 标志是 Apple Inc. 的商标，在美国和其他国家注册。{ $slot-1 } 是 Apple Inc. 的服务标记。{ $slot-2 } 和 { $slot-3 } 标志是 Google LLC 的商标。
+site.releases.storemarks = Apple 和 Apple 标志是 Apple Inc. 在美国及其他国家注册的商标。{ $slot-1 } 是 Apple Inc. 的服务商标。{ $slot-2 } 和 { $slot-3 } 标志是 Google LLC 的商标。
 
 site.releases.thesearetheiphoneappsown = 这些是 { $slot-1 } 应用自己的更改：配对、journal 视图、仍在你的手机上等待的内容，以及 { $slot-2 }。应用在 { $slot-3 } 上，列出的名称是 { $slot-4 }。新版本先通过 { $slot-5 } 送达测试人员，所以这里最新的发布说明可能超前于 { $slot-6 } 已有的内容。
 
@@ -3806,7 +3806,7 @@ site.skill.solstoneinstallation = { $slot-1 } 安装
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = 这份指南说明平台、前提条件、安装、设置、服务验证、在其他设备上安装 { $slot-1 } 应用，以及向人交接。
 
-site.tech.description = { $slot-1 } 如何工作：可交互的保管回执、本机感知仪器，以及 William Shakespeare 公开演示 journal 里一个时刻的完整踪迹。
+site.tech.description = { $slot-1 } 如何工作：可交互的保管回执、本机感知工具，以及对威廉·莎士比亚公开演示 journal 中某个时刻的完整追溯。
 
 site.tech.title = { $slot-1 } 如何工作 · { $slot-2 }
 
@@ -3828,7 +3828,7 @@ site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }
 
 site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac：**journal 应用是运行 journal 的唯一受支持方式。它不会安装第二个命令行运行时、PATH 包装程序或 launchd 服务。journal 应用和 { $slot-1 } 应用是分开的应用，各自处理自己的更新。
 
-site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **从 mac 上较旧的命令行安装迁过来：**安装 journal 应用并打开它。只有能够验证即将接管的那次安装时，journal 应用才会采用已有的 journal。如果有任何地方不清楚，它会停下来，告诉拥有者哪里需要处理。journal 留在原来的地方；见 { $slot-1 }
+site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **从 mac 上的旧命令行安装迁移：**安装并打开 journal 应用。只有能核实旧安装时，应用才会接管已有的 journal。如果有任何不明确的地方，它会停下，告诉拥有者哪里需要处理。journal 会留在原来的位置。详见 { $slot-1 }
 
 site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **从 { $slot-1 } 上的 pip、uv 或 pipx 安装迁过来：**不要先停止或卸载旧的运行时。安装程序会运行 journal setup，它会认出并替换旧的服务和启动器，同时保留 journal。两条路径都是这样。INSTALL.md 里写着唯一的例外，给已经手动安装了 { $slot-2 } 或 { $slot-3 } 的 v1.0.22 拥有者。
 
