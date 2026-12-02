@@ -56,13 +56,13 @@ site.brand.dontusethemasyourown = 不要把它们用作自己的产品、应用�
 
 site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }下载全部 { $slot-2 } 品牌素材{ $slot-3 }：所有变体和尺寸，提供 { $slot-4 } + { $slot-5 } + { $slot-6 }。
 
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#1A1A1A{ $slot-4 } 上 { $slot-5 } 7.08:1 — { $slot-6 }通过{ $slot-7 } — 作为文本或标志都可以
+site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#1A1A1A{ $slot-4 } 上 { $slot-5 } 7.08:1，{ $slot-6 }通过{ $slot-7 }，作为文本或标志都可以
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FCF3E4{ $slot-4 }（卡片奶油色）上 { $slot-5 } 2.23:1 — 作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.58:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（3.88:1）；作为{ $slot-12 }标志{ $slot-13 }可以
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FCF3E4{ $slot-4 }（卡片奶油色）上 { $slot-5 } 2.23:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.58:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（3.88:1）；作为{ $slot-12 }标志{ $slot-13 }可以
 
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FEFCF8{ $slot-4 }（表面奶油色）上 { $slot-5 } 2.40:1 — 作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.92:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.16:1）；作为{ $slot-12 }标志{ $slot-13 }可以（是图形，不是文本）
+site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FEFCF8{ $slot-4 }（表面奶油色）上 { $slot-5 } 2.40:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.92:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.16:1）；作为{ $slot-12 }标志{ $slot-13 }可以（是图形，不是文本）
 
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FFFFFF{ $slot-4 } 上 { $slot-5 } 2.46:1 — 作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（5.04:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.27:1）；作为{ $slot-12 }标志{ $slot-13 }可以
+site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FFFFFF{ $slot-4 } 上 { $slot-5 } 2.46:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（5.04:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.27:1）；作为{ $slot-12 }标志{ $slot-13 }可以
 
 site.brand.fcf3e4 = #FCF3E4
 
@@ -106,7 +106,7 @@ site.brand.name = 名称
 
 site.brand.notsurejustasktheresa = 不确定？直接问。联系表单在 { $slot-1 }solpbc.org/contact{ $slot-2 }。
 
-site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志 — { $slot-1 } 标志以完整外形呈现，全程使用 sol 橙 { $slot-2 }#E8913A{ $slot-3 }。优先用已预置的超椭圆（安装后的图标外观）；满版方形是 iOS 源文件，透明、中心为卡片奶油色的变体用于 { $slot-4 } { $slot-5 } { $slot-6 }。
+site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志——{ $slot-1 } 标志以完整外形呈现，全程使用 sol 橙 { $slot-2 }#E8913A{ $slot-3 }。优先用已预置的超椭圆（安装后的图标外观）；满版方形是 iOS 源文件，透明、中心为卡片奶油色的变体用于 { $slot-4 } { $slot-5 } { $slot-6 }。
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }一段话{ $slot-2 }{ $slot-3 } 是一个个人 journal 平台。{ $slot-4 } 应用收下你分享给它的内容，全部进入你的 journal。由此产生一个人独自无法拥有的能力：你生活中每一个人和每一个项目的知识图谱，以及对全部内容的搜索。环境自动记忆，让你可以完全在场。你的 journal 始终是私密的，而且只属于你。{ $slot-5 } 是它背后的公司，一家 public benefit corporation，其法律约定落实数据隐私和拥有者的控制。开源、可自行托管，以及你可以信任的可选服务。
 
@@ -176,9 +176,9 @@ site.brand.solstonelogoblack = { $slot-1 } 标志，黑色
 
 site.brand.solstonelogowhite = { $slot-1 } 标志，白色
 
-site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } 二维码，奶油色 — 编码为 { $slot-2 }
+site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } 二维码，奶油色，编码为 { $slot-2 }
 
-site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } 二维码，白底 — 编码为 { $slot-2 }
+site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } 二维码，白底，编码为 { $slot-2 }
 
 site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
 
@@ -214,7 +214,7 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志�
 
 site.brand.thesolstonelogosringagraphic = { $slot-1 } 标志的环{ $slot-2 }（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } 标志叠在 { $slot-2 }{ $slot-3 }{ $slot-4 } 之上，以 Comfortaa Bold 排版 — 系统里的第一套标志与名称的锁定组合，用于服装、贴纸和印刷。每个表面都用全彩 — 标志是字标，因此品牌橙在奶油色 { $slot-5 } 浅色上保持不变 — 深色服装上则用白色。光束和 URL 留在一起 { $slot-6 } 不要裁切{ $slot-7 }。
+site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } 标志叠在 { $slot-2 }{ $slot-3 }{ $slot-4 } 之上，以 Comfortaa Bold 排版——系统里的第一套标志与名称的锁定组合，用于服装、贴纸和印刷。每个表面都用全彩——标志是字标，因此品牌橙在奶油色 { $slot-5 } 浅色上保持不变，深色服装上则用白色。光束和 URL 留在一起 { $slot-6 } 不要裁切{ $slot-7 }。
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 的调色板。{ $slot-2 } 的文字标志使用同样的金色和橙色。
 
@@ -798,7 +798,7 @@ site.brandsystem.hardwareandengravingneveranink = 五金和雕刻。从不当成
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }标题{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
-site.brandsystem.howitworks = 它如何工作
+site.brandsystem.howitworks = 运作方式
 
 site.brandsystem.howthelogoitselfisbuilt = 标志本身是怎么构成的
 
@@ -978,7 +978,7 @@ site.chrome.trust = 信任
 
 site.chrome.whatsnewinthisversion = 这一版的新内容
 
-site.custodybrowser.alreadyheld = 已经留着
+site.custodybrowser.alreadyheld = 已有副本
 
 site.custodybrowser.answeredalreadyheld = 已回复：已有副本
 
@@ -1608,7 +1608,7 @@ site.features.confidentialprocessingthatchecksbeforeitsends = 发送之前会先
 
 site.features.connectgranolawithyourownpersonalapi = 用你自己的个人 API 密钥连接 { $slot-1 }，这把密钥随 { $slot-2 } Business 和 Enterprise 提供。你的会议会连同转写、摘要和私人笔记一起进来，新的和改过的会议会在一小时内跟上。你的 journal 只用这把密钥去读你在 { $slot-3 } 的会议。
 
-site.features.deletearecordinganimportora = 删除录音文件、{ $slot-1 }一次导入{ $slot-2 }或某段时间的内容，都会先移到回收站。按时间删除时，该时段的所有内容都会移入。你的 journal 会用剩余内容重新生成对应日期和周次的活动及记述。在 mac 和 { $slot-3 } 上，从回收站抹掉这些内容时，还可以从{ $slot-4 }你的备份{ $slot-5 }中移除。这样恢复备份也不会把它们带回来。
+site.features.deletearecordinganimportora = 删除录音文件、{ $slot-1 }一次导入{ $slot-2 }或某段时间的内容，都会先移到回收站。按时间删除时，该时段的所有内容都会移入。你的 journal 会用剩余内容重新生成对应日期和周次的活动及文稿。在 mac 和 { $slot-3 } 上，从回收站抹掉这些内容时，还可以从{ $slot-4 }你的备份{ $slot-5 }中移除。这样恢复备份也不会把它们带回来。
 
 site.features.deletingreacheswhatwasmadefromit = 删除也会影响由原内容生成的内容{ $slot-1 }#{ $slot-2 }
 
@@ -2286,7 +2286,7 @@ site.featuresdevices.trayhotkeyholds = 托盘、快捷键；重启后仍暂停
 
 site.featuresdevices.updates = 更新
 
-site.featuresdevices.whereasystemletsanapptell = 在系统让应用区分私密窗口的地方，{ $slot-1 } 使用这一区分。
+site.featuresdevices.whereasystemletsanapptell = 在系统让应用区分隐私窗口的地方，{ $slot-1 } 使用这一区分。
 
 site.featuresdevices.wherethesystemallowsitwhatyou = 在系统允许的情况下，你排除的，在保存任何内容之前就被排除。
 
@@ -3236,7 +3236,7 @@ site.pageinstall.downloadontheappstore = 在 { $slot-1 } 下载
 
 site.pageinstall.forjustonereplaceallwithjournal = 只安装一个应用时，用 { $slot-2 } 或 { $slot-3 } 替换 { $slot-1 }。安装程序会验证下载的文件，并把应用放进 { $slot-4 }。每个应用都在各自的应用内更新。
 
-site.pageinstall.fromyourterminal = 从你的终端
+site.pageinstall.fromyourterminal = 来自你的终端
 
 site.pageinstall.getbothmacapps = 获取两个 mac 应用
 
@@ -3372,7 +3372,7 @@ site.pageinstall.whatyousharewiththesolstoneapp = 你分享给 { $slot-1 } 应�
 
 site.pageinstall.whenyoucontinuefromthejournalwindow = 从 journal 窗口继续时，它的配对链接已经填好。如果以后再安装应用，它会在这台电脑上找到你的 journal，点按一下就连接。如果 journal 在另一台电脑上，在那里打开 { $slot-1 }配对设备{ $slot-2 }，并在 { $slot-3 } 应用里使用它的配对链接，然后比对标记。
 
-site.pageinstall.wheredoesthethinkinghappen = 思考发生在哪里？
+site.pageinstall.wheredoesthethinkinghappen = 在哪里进行思考？
 
 site.pageinstall.whileoursigningreputationbuildswindowsmay = 在我们的签名信誉建立的过程中，{ $slot-1 } 可能会警告它无法验证 { $slot-2 } 应用，因为这个应用并不常被下载。它显示的发布者是 { $slot-3 }。在那之后，你在 { $slot-4 } 应用里选择要分享的内容。
 
@@ -3384,7 +3384,7 @@ site.pageinstall.yourbrowseropensyourjournalspage = 你的浏览器会打开你�
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = 当你把屏幕作为来源打开时，桌面会询问要分享哪个屏幕。
 
-site.pageinstall.yourjournalsagentsappworkswith = 你的 journal 的智能体应用支持你自己的连接途径，也支持 { $slot-1 }。{ $slot-2 } 是连接地址，你可以在智能体应用中管理哪些智能体连到 journal。
+site.pageinstall.yourjournalsagentsappworkswith = 你的 journal 的智能体应用支持你自选的连接途径，也支持使用 { $slot-1 }。{ $slot-2 } 是连接地址，你可以在智能体应用中管理哪些智能体可以连接。
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = 你的 journal 只靠你的电脑就能用，所以你可以跳过这里。要添加你的 { $slot-1 }、{ $slot-2 } 或 { $slot-3 } 手机，从它的商店获取 { $slot-4 } 应用，然后和你的 mac、{ $slot-5 } 或 { $slot-6 } 电脑上的 journal 配对：在你的 journal 里，打开 { $slot-7 }网络{ $slot-8 }，并选择 { $slot-9 }配对设备{ $slot-10 }。
 

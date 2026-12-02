@@ -190,11 +190,11 @@ account.backuperase.proofpasskeyonlyintro = 使用一个在 { $startedTime } 备
 
 account.backuperase.rowdetailnostart = 没有存档的开始日期
 
-account.backuperase.rowdetailnostartseen = 没有存档的开始日期 · 上次见到 { $lastSeen }
+account.backuperase.rowdetailnostartseen = 没有存档的开始日期 · 上次出现 { $lastSeen }
 
 account.backuperase.rowdetailstarted = 开始于 { $startedDate }
 
-account.backuperase.rowdetailstartedseen = 开始于 { $startedDate } · 上次见到 { $lastSeen }
+account.backuperase.rowdetailstartedseen = 开始于 { $startedDate } · 上次出现 { $lastSeen }
 
 account.backuperase.rowerasearia = 删除 journal { $instanceId } 的加密备份
 
@@ -876,7 +876,7 @@ account.portal.fullmessagewesent = 我们发送的完整消息
 
 account.portal.given = 已授予
 
-account.portal.home = 首页
+account.portal.home = 主页
 
 account.portal.hourago = { $count ->
     *[other] { $count } 小时前
@@ -1346,7 +1346,7 @@ account.services.hardware = 硬件
 
 account.services.helpshapesolstone = 帮助塑造 solstone
 
-account.services.howitworks = 它如何工作
+account.services.howitworks = 运作方式
 
 account.services.ifyourerestoringajournalreturntoitandstartther = 如果你正在恢复一个 journal，返回它并再次开始恢复。你会再输入一次恢复密钥。
 
@@ -1384,9 +1384,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = ，发送的�
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = ，发送的内容不包括你的 journal。journal 始终留在运行它的设备上。处理使用 { $slot-1 } 运营的机密硬件和 { $slot-2 } 自行运行的模型，全程不经过第三方 AI 提供商。不保留内容 · 没有人工审阅 · 不用于训练。
 
-account.services.noanalyticsandnotrackingsignin = 没有分析，也不追踪。登录只为管理你已经打开的内容。solstone 本身从不会要求你登录。
+account.services.noanalyticsandnotrackingsignin = 没有访问统计，也不追踪。登录只为管理你已经打开的内容。solstone 本身从不会要求你登录。
 
-account.services.noanalyticsnobehavioralprofilingandno = 不做分析，不做行为画像。通知传送过程中，第三方只有你手机的推送服务，以及 iphone 上 { $slot-1 } 的网络，我们的中转环节运行在这个网络上。通知绝不会被用于监视你。
+account.services.noanalyticsnobehavioralprofilingandno = 不做访问统计，不做行为画像。通知传送过程中，第三方只有你手机的推送服务，以及 iphone 上 { $slot-1 } 的网络，我们的中转环节运行在这个网络上。通知绝不会被用于监视你。
 
 account.services.nocontentisretainednohumanreviews = 不保留内容 · 没有人审阅 · 不用于训练
 
@@ -1630,7 +1630,7 @@ account.services.yourjournalmustverifyservicebeforeanything3 = 你的 journal �
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果无法验证，它不会发送。
 
-account.services.yourjournalsagentsappworkswith = journal 的智能体应用支持你自选的连接途径，也支持使用 { $slot-1 }。{ $slot-2 } 是连接地址，哪些智能体能连接由你在智能体应用中管理。
+account.services.yourjournalsagentsappworkswith = 你的 journal 的智能体应用支持你自选的连接途径，也支持使用 { $slot-1 }。{ $slot-2 } 是连接地址，你可以在智能体应用中管理哪些智能体可以连接。
 
 account.services.yourjournalstaysondeviceitruns = 你的 journal 留在它运行的那台设备上。声纹和说话人档案在你的设备上计算，并且从不离开。没有任何内容送到第三方 AI 提供商。
 
@@ -1712,7 +1712,7 @@ account.signin.itexpires10minutesafterwesentit = { $slot-1 }它在我们发出�
 
 account.signin.makeprimary = 设为主要地址
 
-account.signin.noanalyticsandnotrackingthisis = 不做分析，也不追踪。solstone 只有在这个页面上才会知道你是谁，而且只有在你登录后才会知道。
+account.signin.noanalyticsandnotrackingthisis = 不做访问统计，也不追踪。solstone 只有在这个页面上才会知道你是谁，而且只有在你登录后才会知道。
 
 account.signin.noemailaddressesforyoursignin = 你的这项登录没有电子邮件地址。
 
