@@ -7,6 +7,7 @@
 - solstone.app/features shows what makes solstone different, with screens from a public demo journal, and lists every capability with where it runs today. it links to pages on how what happened stays apart from what was inferred, on how your devices sync with your journal, and on how each device handles your screen, sound, pairing and the rest.
 - each capability on solstone.app/features has its own link, the devices it works on link to where you get each app, and related capabilities and pages link to each other.
 - a "features" link takes the place of "mobile" in the top bar. the page for phones and tablets is still at solstone.app/mobile, linked from the download page.
+- solstone.app/features lists two more things that come into your journal, your email and the folders you choose, and Garmin as a body source.
 
 ### fixed
 

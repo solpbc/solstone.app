@@ -122584,7 +122584,7 @@
     },
     {
       "id": "site.features.applehealthouraandstravashownas",
-      "source": "1287ff412cc21da352360d3754cea003f1c3cf4d112dabee5c97633c6f0f2287",
+      "source": "89db4b7ac78f633eff1732b6b5ca4a642ea67c43a9db2a8db90769e458cd62f2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "52881e6e2ac9d99b5224e1151fa68591514caacced2cf04b4f362fbe4c64d539",
       "locales": [
@@ -123325,6 +123325,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.features.chooseafolderonyourcomputerphone",
+      "source": "0414a07f62ad6a1f2ef914a3c791ffd61613d0a44156442c8cdbe876d03a2aea",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.choosewhichappsarekeptout",
@@ -124069,6 +124076,13 @@
           "protected": "916f04c5f8db33f0ca85f88aa5783e284e779d0f480f754b97ff5a7d065d9647"
         }
       ]
+    },
+    {
+      "id": "site.features.connectgmailoranotherimapmailbox",
+      "source": "d9edcbf66efd3b5409310418d5c6d81766e97857a599990687b79b25d5d9947a",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "e7c05e3a9d12a087dec066426ed6399aa43ae1e271b518c933b0303641c13638",
+      "locales": []
     },
     {
       "id": "site.features.connectgranolawithyourownpersonalapi",
@@ -124937,6 +124951,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.features.foldersyouchoosecomein",
+      "source": "2343fa6c842847b0f9c1bfb2e5ca11bb6ca87ac5899174ea6b0d3a0c1eee6ef5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "54399440ba5e5bf48c77a6a2b075a45955bea1005d73c61189011ff3ec5ff945",
+      "locales": []
     },
     {
       "id": "site.features.foreachagentchoosewhatitmay",
@@ -133865,6 +133886,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.features.youremailwhatyouwroteandwhat",
+      "source": "2d38560300db60ea45e0a178bdebbd999346d379230390ab52fb40237fabcc3f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "65d56fead37aec18a3ff9ebbd83ad5a46191d263d6f2fded4a03695e080dffce",
+      "locales": []
     },
     {
       "id": "site.features.yourgranolameetingscomein",

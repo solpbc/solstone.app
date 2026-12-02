@@ -37924,6 +37924,18 @@
       "selector": null
     },
     {
+      "id": "site.features.chooseafolderonyourcomputerphone",
+      "resource": "m736974652e66656174757265732e63686f6f736561666f6c6465726f6e796f7572636f6d707574657270686f6e65",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.features.choosewhichappsarekeptout",
       "resource": "m736974652e66656174757265732e63686f6f73657768696368617070736172656b6570746f7574",
       "namespace": "site.features",
@@ -38199,6 +38211,24 @@
       "selector": null
     },
     {
+      "id": "site.features.connectgmailoranotherimapmailbox",
+      "resource": "m736974652e66656174757265732e636f6e6e656374676d61696c6f72616e6f74686572696d61706d61696c626f78",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Gmail"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.features.connectgranolawithyourownpersonalapi",
       "resource": "m736974652e66656174757265732e636f6e6e6563746772616e6f6c6177697468796f75726f776e706572736f6e616c617069",
       "namespace": "site.features",
@@ -38439,6 +38469,29 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.foldersyouchoosecomein",
+      "resource": "m736974652e66656174757265732e666f6c64657273796f7563686f6f7365636f6d65696e",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a class=\"anchor\" href=\"#folders\" aria-hidden=\"true\" tabindex=\"-1\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
       "selector": null
     },
     {
@@ -40938,6 +40991,29 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.youremailwhatyouwroteandwhat",
+      "resource": "m736974652e66656174757265732e796f7572656d61696c77686174796f7577726f7465616e6477686174",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a class=\"anchor\" href=\"#email\" aria-hidden=\"true\" tabindex=\"-1\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
       "selector": null
     },
     {

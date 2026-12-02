@@ -4775,6 +4775,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.chooseafolderonyourcomputerphone": {
+    resourceKey: "m736974652e66656174757265732e63686f6f736561666f6c6465726f6e796f7572636f6d707574657270686f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.choosewhichappsarekeptout": {
     resourceKey: "m736974652e66656174757265732e63686f6f73657768696368617070736172656b6570746f7574",
     formatIntent: "text",
@@ -4843,6 +4849,12 @@ const MESSAGES = {
   },
   "site.features.confidentialprocessingthatchecksbeforeitsends": {
     resourceKey: "m736974652e66656174757265732e636f6e666964656e7469616c70726f63657373696e6774686174636865636b736265666f7265697473656e6473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.connectgmailoranotherimapmailbox": {
+    resourceKey: "m736974652e66656174757265732e636f6e6e656374676d61696c6f72616e6f74686572696d61706d61696c626f78",
     formatIntent: "text",
     arguments: [
     ],
@@ -4927,6 +4939,12 @@ const MESSAGES = {
   },
   "site.features.fixwhospokeorwhathappenedonce": {
     resourceKey: "m736974652e66656174757265732e66697877686f73706f6b656f727768617468617070656e65646f6e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.foldersyouchoosecomein": {
+    resourceKey: "m736974652e66656174757265732e666f6c64657273796f7563686f6f7365636f6d65696e",
     formatIntent: "text",
     arguments: [
     ],
@@ -5791,6 +5809,12 @@ const MESSAGES = {
   },
   "site.features.yourdevices": {
     resourceKey: "m736974652e66656174757265732e796f757264657669636573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.youremailwhatyouwroteandwhat": {
+    resourceKey: "m736974652e66656174757265732e796f7572656d61696c77686174796f7577726f7465616e6477686174",
     formatIntent: "text",
     arguments: [
     ],
