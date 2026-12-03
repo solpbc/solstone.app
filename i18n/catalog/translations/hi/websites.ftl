@@ -1558,11 +1558,11 @@ site.features.apictureattheminuteitwas = एक तस्वीर, ठीक �
 
 site.features.apictureinthejournalwithits = जर्नल में एक तस्वीर, उसके कैप्शन के साथ
 
-site.features.applehealthouraandstravashownas = Apple Health, Oura और { $slot-1 } का डेटा जैसा आया वैसा दिखता है। कोई औसत या तुलना नहीं।
+site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } और Garmin का डेटा जैसा आया वैसा दिखता है। कोई औसत या तुलना नहीं।
 
-site.features.arecordingstaysonyourwristuntil = रिकॉर्डिंग आपकी घड़ी पर रहती है, जब तक { $slot-1 }आपका फ़ोन उसके मिलने की पुष्टि न कर दे{ $slot-2 }।
+site.features.arecordingstaysonyourwristuntil = अपनी Apple Watch, Android घड़ी या Garmin घड़ी पर सत्र शुरू करें, और जो कहा जाए वह आपके फ़ोन से होकर आपके जर्नल में आता है (Garmin अभी Android फ़ोनों के साथ काम करता है)। घड़ी का हर ऐप हल्का बनाया गया है, जो कम से कम काम करता है। रिकॉर्डिंग आपकी कलाई पर रहती है, जब तक { $slot-1 }आपका फ़ोन उसके मिलने की पुष्टि न कर दे{ $slot-2 }।
 
-site.features.asearchforromeo272matchesacross = Romeo की खोज: 50 दिनों में 272 नतीजे।
+site.features.asearchforromeo272matchesacross = डेमो जर्नल में Romeo की खोज करने पर अलग-अलग दिनों में नतीजे मिलते हैं।
 
 site.features.atranscriptlinewithapossiblename = बातचीत के टेक्स्ट की एक पंक्ति, एक शब्द के पास एक संभावित नाम
 
@@ -1606,9 +1606,9 @@ site.features.claudesnotesfromthedemoyear = डेमो वाले साल 
 
 site.features.confidentialprocessingthatchecksbeforeitsends = गोपनीय प्रोसेसिंग, जो भेजने से पहले जाँच करती है{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgranolawithyourownpersonalapi = { $slot-1 } को अपनी व्यक्तिगत API कुंजी से कनेक्ट करें, जो { $slot-2 } Business और Enterprise के साथ मिलती है। आपकी मीटिंग उनके बातचीत के टेक्स्ट, सार और निजी नोट के साथ आती हैं। नई या बदली हुई मीटिंग एक घंटे के अंदर आती हैं। आपका जर्नल कुंजी का इस्तेमाल सिर्फ़ { $slot-3 } से आपकी मीटिंग पढ़ने के लिए करता है।
+site.features.connectgranolawithyourownpersonalapi = { $slot-1 } को अपनी व्यक्तिगत API कुंजी से कनेक्ट करें, जो { $slot-2 } Business और Enterprise के साथ मिलती है। आपकी मीटिंग बातचीत के टेक्स्ट, सार और निजी नोट के साथ आती हैं। नई या बदली हुई मीटिंग एक घंटे के अंदर आती हैं। आपका जर्नल कुंजी का इस्तेमाल सिर्फ़ { $slot-3 } से आपकी मीटिंग पढ़ने के लिए करता है।
 
-site.features.deletearecordinganimportora = रिकॉर्डिंग, { $slot-1 }इंपोर्ट{ $slot-2 } या कोई समयावधि मिटाएँ, और वह ट्रैश में जाती है। समयावधि चुनने पर उस दौरान की सारी सामग्री हटती है। आपका जर्नल बची हुई सामग्री से गतिविधियाँ और उन दिनों व हफ़्तों के लेख फिर लिखता है। Mac और { $slot-3 } पर जब आप उसे ट्रैश से पूरी तरह मिटाएँ, तो उसे { $slot-4 }अपने बैकअप{ $slot-5 } से भी हटा सकते हैं, ताकि रिस्टोर करने पर वह वापस न आए।
+site.features.deletearecordinganimportora = रिकॉर्डिंग, { $slot-1 }इंपोर्ट{ $slot-2 } या कोई समयावधि मिटाएँ, और वह ट्रैश में जाती है। समयावधि चुनने पर उस दौरान की सारी सामग्री हटती है। आपका जर्नल बची हुई सामग्री से गतिविधियाँ और उन दिनों व हफ़्तों के लेख फिर लिखता है। Mac और { $slot-3 } पर जब आप उसे ट्रैश से पूरी तरह मिटाएँ, तो उसे { $slot-4 }अपने बैकअप{ $slot-5 } से भी हटा सकते हैं, ताकि रीस्टोर करने पर वह वापस न आए।
 
 site.features.deletingreacheswhatwasmadefromit = मिटाने पर उससे बनी सामग्री पर भी असर पड़ता है{ $slot-1 }#{ $slot-2 }
 
@@ -1712,7 +1712,7 @@ site.features.saidbyyoutheweekof30 = 30 नवंबर के हफ़्त�
 
 site.features.samecomputeronepress = उसी कंप्यूटर पर, एक बार दबाएँ{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = सुधारें कि किसने कहा, असल में क्या हुआ या क्या वीडियो चल रहा था। दिन का सार, लोगों की जानकारी और { $slot-1 }हफ़्ता{ $slot-2 } उसके मुताबिक बदलते हैं। बाद में सुधार हटा सकते हैं।
+site.features.saywhospokewhatactuallyhappenedor = सुधारें कि किसने कहा, असल में क्या हुआ, या यह कि कोई वीडियो चल रहा था। दिन का सार, लोगों की जानकारी और { $slot-1 }हफ़्ता{ $slot-2 } उसके मुताबिक बदलते हैं। बाद में सुधार हटा सकते हैं।
 
 site.features.searchresultsforromeointhedemo = डेमो जर्नल में Romeo की खोज के नतीजे
 
@@ -1772,7 +1772,7 @@ site.features.somanycapabilitiessearchorfilterby = इतनी सारी क
 
 site.features.sourcesondevicesyoulivewith = आपके रोज़ के डिवाइस पर डेटा स्रोत
 
-site.features.streamingvideostepsaside = स्ट्रीमिंग वीडियो के दौरान काम रुकता है{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = स्ट्रीमिंग वीडियो चलने पर यह अपने आप रुक जाता है{ $slot-1 }#{ $slot-2 }
 
 site.features.switchingjournalsneverloseswhatson = जर्नल बदलने पर डिवाइस पर रखी सामग्री कभी नहीं खोती{ $slot-1 }#{ $slot-2 }
 
@@ -1940,7 +1940,7 @@ site.features.yoursleepstepsandworkoutsasthey = आपकी नींद, क�
 
 site.features.yourterminalastext = आपका टर्मिनल, टेक्स्ट के रूप में{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = आपकी घड़ी सावधानी से सामग्री आगे भेजती है{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = कही गई बातों के लिए घड़ी का हल्का ऐप{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = क्षमताएँ
 
@@ -1964,7 +1964,7 @@ site.featurescustody.areportoneveryfile = हर फ़ाइल की स्�
 
 site.featurescustody.available = उपलब्ध
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = कुछ भी भेजने से पहले { $slot-2 } के लिए { $slot-1 } ऐप देखता है कि जोड़ी अब भी उसी जर्नल से बनी है। जिस बार भेजना शुरू हो जाए, उसे कभी रद्द नहीं किया जाता।
+site.featurescustody.beforeanythinggoesthesolstoneappfor = कुछ भी भेजने से पहले { $slot-2 } के लिए { $slot-1 } ऐप देखता है कि जोड़ी अब भी उसी जर्नल से बनी है, और एक बार भेजना शुरू हो जाने पर उसे कभी रद्द नहीं किया जाता।
 
 site.featurescustody.checkseachfileagainst = हर फ़ाइल का मिलान करता है
 
@@ -2066,7 +2066,7 @@ site.featurescustody.yourjournal = आपका जर्नल
 
 site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }आपका जर्नल{ $slot-2 } हर फ़ाइल का फ़िंगरप्रिंट से मिलान करता है, फिर अगर लिख सकता है तो लिखता है।
 
-site.featuresdevices.abroadcastyoustart = आपकी शुरू की हुई ब्रॉडकास्ट
+site.featuresdevices.abroadcastyoustart = आपका शुरू किया ब्रॉडकास्ट
 
 site.featuresdevices.afolderonlyyouraccountcanopen = ऐसा फ़ोल्डर जिसे सिर्फ़ आपका खाता खोल सकता है
 
@@ -2136,13 +2136,13 @@ site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } क�
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = Control Center, विजेट, Live Activity या Siri से।
 
-site.featuresdevices.fromthemenubarorashortcut = मेनू बार या शॉर्टकट से, तय समय तक या आपके फिर शुरू करने तक। फिर स्टार्ट होने पर भी रोक बनी रहती है।
+site.featuresdevices.fromthemenubarorashortcut = मेनू बार या शॉर्टकट से, तय समय तक या आपके फिर शुरू करने तक। रीस्टार्ट होने पर भी रोक बनी रहती है।
 
 site.featuresdevices.fromthenotificationorawidget = सूचना या विजेट से।
 
-site.featuresdevices.fromthetrayorahotkeyit = ट्रे या हॉटकी से। फिर स्टार्ट होने पर भी रोक बनी रहती है।
+site.featuresdevices.fromthetrayorahotkeyit = ट्रे या हॉटकी से। रीस्टार्ट होने पर भी रोक बनी रहती है।
 
-site.featuresdevices.fromthetraythecommandlineor = ट्रे, कमांड लाइन या D-Bus से। फिर स्टार्ट होने पर भी रोक बनी रहती है।
+site.featuresdevices.fromthetraythecommandlineor = ट्रे, कमांड लाइन या D-Bus से। रीस्टार्ट होने पर भी रोक बनी रहती है।
 
 site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 } से, या { $slot-2 } से हस्ताक्षरित APK।
 
@@ -2150,7 +2150,7 @@ site.featuresdevices.googleplayorsignedapk = { $slot-1 } या हस्ता�
 
 site.featuresdevices.howeachsolstoneappdoeseachthing = हर { $slot-1 } ऐप अपने सिस्टम के टूल से हर काम कैसे करता है। साथ-साथ देखने के लिए कोई विषय चुनें।
 
-site.featuresdevices.howeachsolstoneapphandlesyourscreen = हर { $slot-1 } ऐप अपने सिस्टम के टूल से आपकी स्क्रीन, आवाज़, जोड़ी, कुंजियाँ और अपडेट कैसे सँभालता है।
+site.featuresdevices.howeachsolstoneapphandlesyourscreen = हर { $slot-1 } ऐप अपने सिस्टम के टूल से आपकी स्क्रीन, आवाज़, जोड़ी बनाना, कुंजियाँ और अपडेट कैसे सँभालता है।
 
 site.featuresdevices.inafolderonlyyouraccountcan = ऐसे फ़ोल्डर में जिसे सिर्फ़ आपका खाता खोल सकता है।
 
@@ -2248,7 +2248,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 } पर { $slot
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-2 } पर { $slot-1 }: दोपहर का अभिवादन, ऑडियो चालू, जगह, स्क्रीन, कैलेंडर, { $slot-3 }, स्क्रीनशॉट और { $slot-4 } शुरुआती सेटअप के लिए तैयार, और नीचे जर्नल का निशान
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-2 } पर { $slot-1 }: शाम का अभिवादन, स्क्रीन गतिविधि के साथ चालू, ब्राउज़र चालू, ऑडियो और { $slot-3 } बंद, स्क्रीनशॉट सेटअप के लिए तैयार, कनेक्ट है, और स्थिति में सिंक पूरा है, स्क्रीन के अब तक 2 मिनट, पिछली बार अभी लिया गया
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-2 } के लिए { $slot-1 } ऐप कनेक्ट है, जिसमें स्क्रीन चालू है, ऑडियो और { $slot-3 } बंद हैं, और फ़ोल्डर सेटअप के लिए तैयार हैं
 
 site.featuresdevices.sound = आवाज़
 
