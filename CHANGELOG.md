@@ -12,6 +12,7 @@
 
 ### fixed
 
+- refreshed screenshots on solstone.app/features to show the newest journal release.
 - eleven screens on solstone.app/features are retaken from the newest journal release.
 - solstone.app/features lists the kinds of material you can let an agent read, the Telegram, Slack, Fireflies and Whisper files you can import, and, on its devices page, how a linux install gets updates.
 - the devices page under solstone.app/features says android notifications arrive through your phone's push service.
