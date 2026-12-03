@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
-    <link rel="stylesheet" href="/static/join.css?v=bcf2520283">
+    <link rel="stylesheet" href="/static/join.css?v=7eb9c4239e">
     <script type="module" src="/static/join.js?v=828b761836"></script>
 </head>
 <body class="sun both">
@@ -26,19 +26,29 @@
     <div class="page">
         <main>
             <section class="join-band" aria-labelledby="title">
-                <div class="join-card">
+                <div class="join-card band">
                     <a class="join-lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" width="125" height="32" alt="solstone home"></a>
                     <h1 id="title">shared memory invite</h1>
                     <noscript><p class="lead">turn on JavaScript to open this invite.</p></noscript>
                     <p class="lead" id="invalid" hidden>this invite doesn't have a valid space address. ask the person who sent it for the full link.</p>
                     <div class="join-invite" id="invite" hidden>
+                        <p class="lead">someone invited you to a shared memory space. open it in the solstone app, or copy the space address for another Atmosphere app that reads shared memories.</p>
                         <div class="actions">
                             <a class="btn btn-primary" id="open">open in solstone</a>
                             <button type="button" class="btn btn-secondary" id="copy">copy space address</button>
                         </div>
                         <p class="join-status" role="status" id="status" data-copied="space address copied." data-manual="select the space address below, then copy it."></p>
                         <pre class="join-address" id="address" hidden></pre>
+                        <p class="join-note ts-meta">the part of this link that names the space stays in your browser, so sol pbc never sees which space you were invited to.</p>
                     </div>
+                    <section class="join-new" aria-labelledby="new-heading">
+                        <h2 id="new-heading">don't have a journal yet?</h2>
+                        <p>solstone is a personal journal platform. your journal lives on a computer you own, and you choose what to share from it. once your journal is set up, open the invite link again.</p>
+                        <div class="join-links">
+                            <a class="btn-text" href="/install">get started →</a>
+                            <a class="join-about" href="/">about solstone</a>
+                        </div>
+                    </section>
                 </div>
             </section>
         </main>

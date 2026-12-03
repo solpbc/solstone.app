@@ -1,0 +1,16 @@
+{
+  "description": "Subheading on the invite page introducing the section for someone who does not yet have a journal.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "5371387b44d56bfba1ea41fc843acd06ff65b4751e515e73dcb606173b5c5518",
+  "risk": "routine",
+  "auto_merge": true
+}

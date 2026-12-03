@@ -1,0 +1,16 @@
+{
+  "description": "Secondary link on the invite page to the solstone home page for someone who does not yet have a journal.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "e2da95a6dab94aa91456a081add79540afc8bad1a044ab13d293496fb0e0d2b3",
+  "risk": "routine",
+  "auto_merge": true
+}

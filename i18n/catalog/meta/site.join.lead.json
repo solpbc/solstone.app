@@ -1,0 +1,16 @@
+{
+  "description": "Short lead sentence on the invite page explaining what the invitation is and the two ways to open it.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 280,
+  "source_revision": "e1bd507e73e5b76c2c13e8a26ade39b6af4d6187dc82e7863612b96bec6e3e2d",
+  "risk": "routine",
+  "auto_merge": true
+}

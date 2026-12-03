@@ -1,0 +1,16 @@
+{
+  "description": "Link on the invite page to the install page for someone who does not yet have a journal.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "f87ea2409d6fdce266a3cc3bce7e28767b76d7ed6209818ce559b420f381cbaa",
+  "risk": "routine",
+  "auto_merge": true
+}

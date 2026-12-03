@@ -8231,6 +8231,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.join.about": {
+    resourceKey: "m736974652e6a6f696e2e61626f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.join.copied": {
     resourceKey: "m736974652e6a6f696e2e636f70696564",
     formatIntent: "text",
@@ -8239,6 +8245,12 @@ const MESSAGES = {
   },
   "site.join.copy": {
     resourceKey: "m736974652e6a6f696e2e636f7079",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.getstarted": {
+    resourceKey: "m736974652e6a6f696e2e67657473746172746564",
     formatIntent: "text",
     arguments: [
     ],
@@ -8261,14 +8273,38 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.join.lead": {
+    resourceKey: "m736974652e6a6f696e2e6c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.join.manual": {
     resourceKey: "m736974652e6a6f696e2e6d616e75616c",
     formatIntent: "text",
     arguments: [
     ],
   },
+  "site.join.newbody": {
+    resourceKey: "m736974652e6a6f696e2e6e6577626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.newheading": {
+    resourceKey: "m736974652e6a6f696e2e6e657768656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.join.open": {
     resourceKey: "m736974652e6a6f696e2e6f70656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.join.privacy": {
+    resourceKey: "m736974652e6a6f696e2e70726976616379",
     formatIntent: "text",
     arguments: [
     ],

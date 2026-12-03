@@ -1,0 +1,16 @@
+{
+  "description": "Privacy note on the invite page explaining that the URL fragment naming the space never leaves the browser.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 280,
+  "source_revision": "8c5fbca7563921c793fe3b5571ad1a5357136727990c3004abf63851ec076bc2",
+  "risk": "routine",
+  "auto_merge": true
+}

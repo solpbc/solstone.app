@@ -1,0 +1,16 @@
+{
+  "description": "Explanation on the invite page for someone who does not yet run a solstone journal, describing how to set one up and return to the invite.",
+  "context": "join.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 320,
+  "source_revision": "a8b0bc3262485956222ba782870b0ffd02bafa7efbfd3b2dc6bfe89fb8dcce18",
+  "risk": "routine",
+  "auto_merge": true
+}

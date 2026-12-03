@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { showInvite, spaceFromHash } from '../public/static/join.js';
 
 const space = 'at:space/did:plc:alice/app.solstone.memory.shared/3n2wamhgx6k2n';
@@ -60,4 +61,16 @@ test('makes the address available for manual copying if clipboard access fails',
     ui.window.location.hash = '#invalid';
     ui.window.hashchange();
     assert.equal(ui.address.textContent, '');
+});
+
+test('join page explains setup for non-owners and hides sunrise ground in dark mode', () => {
+    const html = readFileSync(new URL('../public/join.html', import.meta.url), 'utf8');
+    const css = readFileSync(new URL('../public/static/join.css', import.meta.url), 'utf8');
+    assert.match(html, /class="join-card band"/);
+    assert.match(html, /class="join-new"[^>]*aria-labelledby="new-heading"/);
+    assert.match(html, /href="\/install"/);
+    assert.match(html, /class="join-about" href="\/"/);
+    assert.doesNotMatch(html, /\[\[i18n:/);
+    assert.match(css, /\.join-invite\[hidden\]\s*\{\s*display:\s*none;/);
+    assert.match(css, /prefers-color-scheme:\s*dark[\s\S]*\.ground-sunrise\s*\{[^}]*opacity:\s*0/);
 });
