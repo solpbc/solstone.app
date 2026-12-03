@@ -1,4 +1,4 @@
-site.brand.afewthingstoprotectthepeople = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें
+site.brand.afewthingstoprotectthepeople = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें:
 
 site.brand.appicon = ऐप आइकन
 
@@ -282,7 +282,7 @@ site.branddayground.tablet = टैबलेट
 
 site.branddayground.thebrandsystem = ब्रांड प्रणाली
 
-site.branddayground.thedaygroundissolstonesbackgroundthe = दिन के समय के अनुसार बदलने वाली पृष्ठभूमि { $slot-1 } का हिस्सा है। दिन भर लोगो स्क्रीन के एक छोर से दूसरे तक जाता है और रात में तारे निकलते हैं। पूरा विनिर्देश, आज़माने की जगह और एजेंट के काम की फ़ाइलें। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
+site.branddayground.thedaygroundissolstonesbackgroundthe = दिन के समय के अनुसार पृष्ठभूमि, { $slot-1 } की पृष्ठभूमि है। दिन भर लोगो स्क्रीन के एक छोर से दूसरे तक जाता है और रात में तारे निकलते हैं। पूरा विनिर्देश, आज़माने की जगह और एजेंट के काम की फ़ाइलें। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
 
 site.branddayground.theplaygroundrunsthesameengineas = आज़माने की जगह इसी साइट वाले इंजन पर चलती है। देखने के लिए इसे तेज़ रखा है। असली ऐप में दिन के समय के अनुसार पृष्ठभूमि हर मिनट एक बार सरकती है।
 
@@ -322,7 +322,7 @@ site.brandlogo.base852 = आधार · 8 + √5/2
 
 site.brandlogo.base852xa7975ea5 = आधार = 8 + √5/2
 
-site.brandlogo.baseanchor = आधार बिंदु
+site.brandlogo.baseanchor = आधार ऐंकर
 
 site.brandlogo.basecirclecadence = आधार वृत्त की लय
 
@@ -488,7 +488,7 @@ site.brandlogo.outeredge25452 = बाहरी किनारा{ $slot-1 }25/
 
 site.brandlogo.quadraticbziergeometryopticalcorrectionexpressed = द्विघात Bézier की ज्यामिति · देखने में संतुलन के लिए किया गया समायोजन, अनुपात में
 
-site.brandlogo.quadraticcontrol = द्विघात नियंत्रण बिंदु
+site.brandlogo.quadraticcontrol = द्विघात नियंत्रण
 
 site.brandlogo.r132 = r = 13/2
 
@@ -500,7 +500,7 @@ site.brandlogo.raybase = किरण का आधार
 
 site.brandlogo.raybase852 = किरण का आधार{ $slot-1 }8 + √5/2{ $slot-2 }
 
-site.brandlogo.raybaseminusringcenter = किरण के आधार में से रिंग का केंद्र घटाएँ
+site.brandlogo.raybaseminusringcenter = किरण का आधार − रिंग का केंद्र
 
 site.brandlogo.rayonthebasecircle = आधार वृत्त पर किरण
 
@@ -532,7 +532,7 @@ site.brandlogo.slideindex = स्लाइड की अनुक्रमण�
 
 site.brandlogo.sourceconstructionsummary = मूल बनावट का सार
 
-site.brandlogo.straightreference = तुलना के लिए सीधी रेखा
+site.brandlogo.straightreference = सीधी संदर्भ रेखा
 
 site.brandlogo.stroke512 = रेखा की मोटाई = √5 − 1/2
 
@@ -552,7 +552,7 @@ site.brandlogo.thealigneddistinctring = संरेखित और{ $slot-1 }�
 
 site.brandlogo.thealigneddistinctringsollogoconstruction = संरेखित और अलग रिंग · sol लोगो की बनावट
 
-site.brandlogo.theanchorsstayfixedthesideslean = आधार बिंदु अपनी जगह रहते हैं। किनारे भीतर की ओर झुकते हैं।
+site.brandlogo.theanchorsstayfixedthesideslean = ऐंकर बिंदु अपनी जगह रहते हैं। किनारे भीतर की ओर झुकते हैं।
 
 site.brandlogo.thecompletelogo = पूरा लोगो
 
@@ -574,7 +574,7 @@ site.brandlogo.theselectedlogoisfadedwhilethe = चुना गया लोग
 
 site.brandlogo.theselectedlogooverlaidwiththetip = चुने गए लोगो के ऊपर सिरे वाला वृत्त, किरण का आधार, और रिंग का बाहरी किनारा, मध्य रेखा और भीतरी किनारा।
 
-site.brandlogo.theselectedquadraticrayoverlaysastraight = चुनी हुई द्विघात किरण सीधे किनारे वाली तुलना की आकृति पर रखी है। दोनों के सिरे और आधार बिंदु एक ही हैं।
+site.brandlogo.theselectedquadraticrayoverlaysastraight = चुनी हुई द्विघात किरण सीधे किनारे वाली संदर्भ आकृति पर रखी है। दोनों के सिरा और आधार ऐंकर एक ही हैं।
 
 site.brandlogo.thestrokeiswhatremainsafterthe = केंद्र और खाली जगह तय करने के बाद जो बचता है, वही रेखा की मोटाई है।
 
@@ -588,13 +588,13 @@ site.brandlogo.tip272 = सिरा · 27/2
 
 site.brandlogo.tip272xd0cadb7c = सिरा{ $slot-1 }27/2{ $slot-2 }
 
-site.brandlogo.tipanchor = सिरे का आधार बिंदु
+site.brandlogo.tipanchor = सिरा ऐंकर
 
 site.brandlogo.tipcircle = सिरों का वृत्त
 
 site.brandlogo.tipcircle273 = सिरों का वृत्त · 27 = 3³
 
-site.brandlogo.tipminusringcenter = सिरे में से रिंग का केंद्र घटाएँ
+site.brandlogo.tipminusringcenter = सिरा − रिंग का केंद्र
 
 site.brandlogo.tipsat36intervalsmakeoneregular = 36° के फ़ासले पर रखे सिरे एक नियमित दशभुज बनाते हैं।
 
@@ -672,7 +672,7 @@ site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }ब्रां�
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } की ब्रांड प्रणाली शर्ट, बैग, नोटबुक, फ़ोन केस, मग, कपड़े और टैग पर कैसे लगती है। काम के लिए संदर्भ।
 
-site.brandmerch.ink = स्याही जैसा गहरा रंग
+site.brandmerch.ink = गहरा रंग
 
 site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }रेखा की न्यूनतम मोटाई।{ $slot-2 } सब्लिमेशन में 0.5 pt, स्क्रीन प्रिंट या DTF में 2.4 pt, या प्रक्रिया की अपनी न्यूनतम मोटाई में से जो ज़्यादा हो, उससे पतली रेखा न रखें।
 
@@ -756,15 +756,15 @@ site.brandscript.copyfailed = कॉपी नहीं हो सका —
 
 site.brandscript.selectandcopy = चुनें और कॉपी करें
 
-site.brandsystem.abuiltaccentispartofhow = { $slot-1 }बनावट का उभरा हिस्सा{ $slot-2 } चीज़ को बनाने का हिस्सा है। जैसे पाइपिंग वाला किनारा, उभरी पट्टी, पट्टी की नाली, जोड़ का कपड़ा या पन्ने का किनारा। उस पर लोगो कभी नहीं रखा जाता।
+site.brandsystem.abuiltaccentispartofhow = { $slot-1 }बनावट का ख़ास हिस्सा{ $slot-2 } चीज़ के निर्माण में ही जुड़ा होता है: जैसे पाइपिंग वाला किनारा, उभरी धारी, पट्टी डालने का खाँचा, जोड़ का कपड़ा या पन्ने का किनारा। उस पर लोगो कभी नहीं रखा जाता।
 
 site.brandsystem.amemoryyouragentscanworkfrom = एक स्मृति जिससे आपके एजेंट काम कर सकते हैं।
 
 site.brandsystem.anobject = एक चीज़
 
-site.brandsystem.anobjectisagroundonelogo = एक चीज़ में एक पृष्ठभूमि और एक लोगो होता है। उसमें ज़्यादा से ज़्यादा एक ग्राफ़िक और बनावट का एक उभरा हिस्सा, अधिकतम दो रंगों में हो सकता है।
+site.brandsystem.anobjectisagroundonelogo = एक चीज़ में एक पृष्ठभूमि और एक लोगो होता है। उसमें ज़्यादा से ज़्यादा एक ग्राफ़िक और बनावट का एक ख़ास हिस्सा, अधिकतम दो रंगों में हो सकता है।
 
-site.brandsystem.anobjectusesoneortwocolors = एक चीज़ पर उसकी पृष्ठभूमि के अलावा एक या दो रंग इस्तेमाल होते हैं। लोगो के अपने सुनहरे और नारंगी रंग लोगो का हिस्सा हैं, इसलिए उन्हें इन दो में नहीं गिना जाता। एक रंग, स्याही, उसी रंग की छटा या फ़ॉइल वाला लोगो दो में से एक रंग लेता है।
+site.brandsystem.anobjectusesoneortwocolors = एक चीज़ पर उसकी पृष्ठभूमि के अलावा एक या दो रंग इस्तेमाल होते हैं। लोगो के अपने सुनहरे और नारंगी रंग लोगो का हिस्सा हैं, इसलिए उन्हें इन दो में नहीं गिना जाता। गहरे रंग, छटा या फ़ॉइल जैसे किसी एक रंग में बना लोगो दो में से एक रंग लेता है।
 
 site.brandsystem.asyoulookattheobjectthe = चीज़ की ओर देखें तो सूर्योदय पर लोगो ऊपर बाईं ओर आता है और सूर्यास्त पर नीचे दाईं ओर जाता है। वह बड़ा है और किनारे से कटता है। वही उस चीज़ का एकमात्र लोगो और एकमात्र ग्राफ़िक है।
 
@@ -2382,12 +2382,9 @@ site.index.anotefromthefounder = संस्थापक का एक नो�
 
 site.index.applewatch = { $slot-1 }
 
-
-
 site.index.awatercolorportraitofjeremie = सफ़ेद चश्मे में मुस्कुराते jeremie miller का जलरंग चित्र
 
 site.index.checkitsours = पुष्टि करें कि यह हमारी फ़ाइल है
-
 
 site.index.howwerethingsbetweenanneandme = पिछले साल Anne और मेरे बीच क्या हाल था?
 
@@ -2419,7 +2416,6 @@ site.index.readbackanydaywhat = किसी भी दिन को फिर �
 
 site.index.readthecode = कोड पढ़ें
 
-
 site.index.solpbcacompanyofone = { $slot-1 }, एक व्यक्ति की कंपनी
 
 site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप जो साझा करें, { $slot-2 } ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक ओपन सोर्स स्मृति है जो मुख्य रूप से डिवाइस पर काम करती है और जिससे आपके एजेंट काम कर सकते हैं। { $slot-3 } आपके अपने डिवाइस पर इंस्टॉल होता है। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका।
@@ -2438,9 +2434,6 @@ site.index.solstonethejournalyouve = { $slot-1 } · जिस जर्नल �
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: जिस जर्नल की हमेशा चाह थी, वह आपके लिए सँजोया जाता है
 
-
-
-
 site.index.theactivitypagewithclaudecodesfourteen = जर्नल के एजेंट ऐप में गतिविधि पेज। पहले कुल आँकड़े, फिर Claude Code के चौदह अनुरोध, सभी पूरे हुए। इनमें search, list_entities, get_entity, get_week, list_activities और get_transcript इस्तेमाल हुए।
 
 site.index.thejournalyouvealways = जिस जर्नल की हमेशा चाह थी, वह आपके लिए सँजोया जाता है।
@@ -2457,14 +2450,9 @@ site.index.whatgoesin = क्या जाता है
 
 site.index.whatyourjournalrecorded = आपके जर्नल ने क्या दर्ज किया
 
-
-
-
-
 site.index.youcansafelyletan = आप अपने चुने एजेंट को सुरक्षित ढंग से अपना जर्नल पढ़ने दे सकते हैं। उसने जो कुछ माँगा, आपका जर्नल उसका रिकॉर्ड रखता है।
 
 site.index.yourdays = आपके दिन
-
 
 site.index.yourdigitallifeshouldbelong = आपका डिजिटल जीवन आपका होना चाहिए, तब भी जब एजेंट उससे काम करें। इसे सच करने के लिए मैं { $slot-1 } बना रहा हूँ।
 
