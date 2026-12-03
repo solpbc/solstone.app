@@ -1042,7 +1042,7 @@ account.portal.speechtotextisservedwithparakeettdt06bv3create = การถอ�
 
 account.portal.stripecustomer = ลูกค้า { $slot-1 }
 
-account.portal.support = บริการช่วยเหลือ
+account.portal.support = ความช่วยเหลือ
 
 account.portal.terms = ข้อกำหนด
 

@@ -798,7 +798,7 @@ site.brandsystem.hardwareandengravingneveranink = ใช้กับชิ้น
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }หัวเรื่อง{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
-site.brandsystem.howitworks = ทำงานอย่างไร
+site.brandsystem.howitworks = วิธีทำงาน
 
 site.brandsystem.howthelogoitselfisbuilt = ตัวโลโก้สร้างขึ้นอย่างไร
 
