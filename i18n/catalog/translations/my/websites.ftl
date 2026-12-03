@@ -3080,35 +3080,35 @@ site.pageindex.connectyouragent = သင့်အေးဂျင့်ကို 
 
 site.pageindex.encryptedbackup48yr = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ { $slot-1 }$48/yr{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = အခမဲ့ပါ။ သင့်ဂျာနယ်က ကိုယ့် mac၊ { $slot-1 } PC သို့မဟုတ် { $slot-2 } စက်မှာ မူလစနစ်နဲ့ တိုက်ရိုက် လည်ပတ်သည်။ ဖုန်းတွေက အဲဒီဂျာနယ်နဲ့ တွဲချိတ်သည်။
+site.pageindex.freeandopensourceyourjournallives = အခမဲ့ဖြစ်သည်။ သင့်ဂျာနယ်သည် သင့် mac၊ { $slot-1 } PC သို့မဟုတ် { $slot-2 } စက်ပေါ်တွင် မူလစနစ်အဖြစ် တိုက်ရိုက် လည်ပတ်သည်။ ဖုန်းများက ထိုဂျာနယ်နှင့် တွဲချိတ်သည်။
 
-site.pageindex.fromanywhere = ဘယ်နေရာကမဆို
+site.pageindex.fromanywhere = မည်သည့်နေရာမှမဆို
 
-site.pageindex.fromthecommandlineorfromyour = ကွပ်ကဲစာကြောင်း သို့မဟုတ် သင့်အေးဂျင့်မှတစ်ဆင့်။
+site.pageindex.fromthecommandlineorfromyour = ကွန်မန်းလိုင်း သို့မဟုတ် သင့်အေးဂျင့်များမှတစ်ဆင့်။
 
-site.pageindex.onthesamecomputer = ကွန်ပျူတာ တစ်လုံးတည်းပေါ်မှာ
+site.pageindex.onthesamecomputer = ကွန်ပျူတာ တစ်လုံးတည်းပေါ်တွင်
 
-site.pageindex.onyourcomputerbydefaultonceyou = မူလအတိုင်း ကိုယ့်ကွန်ပျူတာပေါ်မှာ လုပ်သည်။ ကိုယ့်အသံ အတည်ပြုပြီးလျှင် ထိုအချိန်မှစ၍ ကိုယ်ပြောသည့် စာကြောင်းများကို ဂျာနယ်က အမည်တပ်သည်။
+site.pageindex.onyourcomputerbydefaultonceyou = မူလအတိုင်း သင့်ကွန်ပျူတာပေါ်တွင် လုပ်ဆောင်သည်။ သင့်အသံကို အတည်ပြုပြီးလျှင် ထိုအချိန်မှစ၍ သင်ပြောသည့် စာကြောင်းများကို သင့်ဂျာနယ်က အမည်တပ်သည်။
 
 site.pageindex.optionalservices = ရွေးသုံးနိုင်သည့် ဝန်ဆောင်မှုများ
 
-site.pageindex.oryourownamodelonyour = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } ပုံသေအားဖြင့် ကိုယ့်ကွန်ပျူတာပေါ်က မော်ဒယ်၊ သို့မဟုတ် ကိုယ်ပိုင် မော်ဒယ်။
+site.pageindex.oryourownamodelonyour = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } သင့်ကွန်ပျူတာပေါ်ရှိ မော်ဒယ် (မူလသတ်မှတ်ချက်) သို့မဟုတ် ကိုယ်ပိုင်မော်ဒယ်။
 
-site.pageindex.oryourownanystoragebucketyou = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } ကိုယ်တိုင် ရွေးထားသော မည်သည့် သိုလှောင်ပုံးမဆို။
+site.pageindex.oryourownanystoragebucketyou = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } သင် ရွေးချယ်သည့် မည်သည့် သိုလှောင်မှု ဘတ်ကတ်မဆို။
 
-site.pageindex.oryourownatunnelthatonly = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } ဘိုက်များကို ဖြတ်သန်းပေးရုံသာဖြစ်သည့် tunnel တစ်ခု။
+site.pageindex.oryourownatunnelthatonly = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } ဘိုက်များကိုသာ ဖြတ်သန်းပို့ပေးသည့် တန်နယ်တစ်ခု။
 
 site.pageindex.oryourownyourwifioryour = { $slot-1 }သို့မဟုတ် ကိုယ်ပိုင်နည်း။{ $slot-2 } ကိုယ်ပိုင် wifi သို့မဟုတ် VPN။
 
-site.pageindex.pairanagentwithacodefrom = သင့်ဂျာနယ် အေးဂျင့်အက်ပ်မှ ကုဒ်နဲ့ အေးဂျင့်ကို တွဲချိတ်ပါ။
+site.pageindex.pairanagentwithacodefrom = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်မှ ကုဒ်ဖြင့် အေးဂျင့်ကို တွဲချိတ်ပါ။
 
 site.pageindex.privatenetwork20yr = သီးသန့်ကွန်ရက် { $slot-1 }$20/yr{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = မိမိ၏ ဒစ်ဂျစ်တယ်အချက်အလက်ကို မိမိဆုံးဖြတ်ခွင့်ရရေး ဆောင်ရွက်သည့် public benefit corporation
 
-site.pageindex.reachyourjournalfromyourphonefrom = ဘယ်နေရာကမဆို ဖုန်းကနေ သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ။
+site.pageindex.reachyourjournalfromyourphonefrom = မည်သည့်နေရာမှမဆို သင့်ဖုန်းမှတစ်ဆင့် သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ။
 
-site.pageindex.rememberedacrossdayswiththemomentsthat = နေ့ရက်တွေကို ဆက်စပ်ပေးသည့် အခိုက်အတန့်တွေနဲ့အတူ တစ်နေ့ပြီးတစ်နေ့ မှတ်ထားပေးသည်။
+site.pageindex.rememberedacrossdayswiththemomentsthat = နေ့ရက်များကို ဆက်စပ်ပေးသည့် အခိုက်အတန့်များနှင့်အတူ တစ်နေ့ပြီးတစ်နေ့ မှတ်ထားပေးသည်။
 
 site.pageindex.searchacrossallofit = အားလုံးထဲ ရှာဖွေပါ
 
@@ -3116,27 +3116,27 @@ site.pageindex.seetheservices = ဝန်ဆောင်မှုများက
 
 site.pageindex.solpbccantsellorlicense = { $slot-1 } က သင့်အချက်အလက်ကို ရောင်းချလို့၊ လိုင်စင်ပေးလို့ မရပါ။ မည်သူဖြစ်ကြောင်း မသိနိုင်အောင် ပြုလုပ်ထားတာနဲ့ စုစည်းထားတာပါ အကျုံးဝင်သည်။ ပစ်မှတ်ထားကြော်ငြာခြင်း သို့မဟုတ် လူတစ်ဦးချင်း အပြုအမူပုံစံ သတ်မှတ်ခြင်းအတွက် သုံးလို့ မရပါ။ ဒါကို { $slot-2 }articles of incorporation{ $slot-3 } မှာ ရေးထားသည်။ တည်ထောင်သူ jeremie miller ကိုယ်တိုင် လက်မှတ်မထိုးဘဲ ပြင်လို့ မရပါ။ သူ့နောက်ပိုင်းမှာ စာသားကို ပိုခိုင်မာအောင်သာ ပြင်နိုင်ပြီး အားလျော့အောင် မပြင်နိုင်ပါ။
 
-site.pageindex.solpbcrunsafewservicesif = လိုချင်လျှင် { $slot-1 } လည်ပတ်ပေးသည့် ဝန်ဆောင်မှု အနည်းငယ် ရှိသည်။ တစ်ခုစီကို ကိုယ်တိုင် လုပ်နိုင်မည့် အခမဲ့နည်း ရှိပြီး ထိုနည်းကို အပြည့် ပံ့ပိုးသည်။ ဝန်ဆောင်မှုနဲ့ ချည်နှောင်မထားပါ။ sol pbc ကို ပေးဖို့ ဘယ်တော့မှ မလိုပါ။
+site.pageindex.solpbcrunsafewservicesif = အသုံးပြုလိုလျှင် { $slot-1 } လည်ပတ်ပေးသည့် ဝန်ဆောင်မှု အနည်းငယ် ရှိသည်။ တစ်ခုစီကို ကိုယ်တိုင် လုပ်နိုင်မည့် အခမဲ့နည်း ရှိပြီး ထိုနည်းကို အပြည့်အဝ ပံ့ပိုးသည်။ မည်သည့် ဝန်ဆောင်မှုနှင့်မျှ ချည်နှောင်မထားဘဲ ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
 
 site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
 
-site.pageindex.theagentsyoualreadyusecanwork = သုံးနေပြီးသား အေးဂျင့်တွေက သင့်ဂျာနယ်ကို အခြေခံပြီး အလုပ်လုပ်နိုင်သည်။ ဘယ်အေးဂျင့်တွေ သုံးမည်ကို ကိုယ်တိုင် ရွေးပါ။
+site.pageindex.theagentsyoualreadyusecanwork = သုံးနေပြီးသား အေးဂျင့်များသည် သင့်ဂျာနယ်ကို အခြေခံ၍ အလုပ်လုပ်နိုင်သည်။ မည်သည့်အေးဂျင့်များကို သုံးမည်ကို သင်ကိုယ်တိုင် ရွေးချယ်သည်။
 
-site.pageindex.thepeopleandprojectsinyourdays = သင့်နေ့ရက်တွေထဲက လူတွေနဲ့ ပရောဂျက်တွေ
+site.pageindex.thepeopleandprojectsinyourdays = သင့်နေ့ရက်များထဲရှိ လူများနှင့် ပရောဂျက်များ
 
-site.pageindex.theresnotelemetrynoanalyticsvendor = အဝေးမှ စနစ်တိုင်းတာမှု၊ အသုံးပြုမှုစာရင်းအင်း ရောင်းချသူနဲ့ အပြုအမူ ခြေရာခံမှု မရှိပါ။ { $slot-1 } ကိုယ်တိုင်က အပ်ဒိတ်၊ မော်ဒယ်နဲ့ ကိရိယာတွေ ရယူရန်သာ ပြင်ပကို ဆက်သွယ်သည်။ မည်သည့်ဝက်ဘ်ဆိုက်မဆို ဝင်ကြည့်ရာမှာ ကျန်သည့် အမျိုးအစားတူ လုပ်ငန်းမှတ်တမ်းတွေ ကျန်သည်။ { $slot-2 }ကိုယ်ရေးကိုယ်တာ မူဝါဒ{ $slot-3 }
+site.pageindex.theresnotelemetrynoanalyticsvendor = အဝေးမှ စနစ်တိုင်းတာမှု၊ အသုံးပြုမှုစာရင်းအင်း ရောင်းချသူနှင့် အပြုအမူ ခြေရာခံမှု မရှိပါ။ { $slot-1 } ကိုယ်တိုင်က အပ်ဒိတ်၊ မော်ဒယ်နှင့် ကိရိယာများ ရယူရန်သာ ပြင်ပကို ဆက်သွယ်သည်။ မည်သည့်ဝဘ်ဆိုက်မဆို ဝင်ကြည့်ရာတွင် ကျန်သည့် အမျိုးအစားတူ လုပ်ငန်းမှတ်တမ်းများ ကျန်သည်။ { $slot-2 }ကိုယ်ရေးကိုယ်တာ မူဝါဒ{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်သည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်မှာ စက်ပြင်ပ စဉ်းစားမှုပြုသည်။ အကြောင်းအရာ မသိမ်းထားပါ။
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်သည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်တွင် စက်ပြင်ပ စဉ်းစားမှုပြုသည်။ အကြောင်းအရာ မသိမ်းထားပါ။
 
-site.pageindex.throughatunnelofyourownor = ကိုယ်ပိုင် tunnel သို့မဟုတ် { $slot-1 } မှတစ်ဆင့်။
+site.pageindex.throughatunnelofyourownor = ကိုယ်ပိုင် တန်နယ် သို့မဟုတ် { $slot-1 } မှတစ်ဆင့်။
 
-site.pageindex.whatyouget = ရရှိနိုင်တာ
+site.pageindex.whatyouget = ရရှိမည့်အရာများ
 
-site.pageindex.whatyouragentsget = သင့်အေးဂျင့်တွေ ရနိုင်တာ
+site.pageindex.whatyouragentsget = သင့်အေးဂျင့်များ ရရှိသည့်အရာများ
 
-site.pageindex.youdonthavetotakeour = ပြောစကားကိုပဲ အားကိုးရန် မလိုပါ။ ကုဒ်ကို ဖတ်ပြီး ကိုယ်တိုင် တည်ဆောက်နိုင်သည်။ trust.{ $slot-1 } မှာ mac၊ { $slot-2 } နဲ့ { $slot-3 } ပေါ်က ဂျာနယ် ထုတ်ဝေမှုများအပါအဝင် ထုတ်ပြန်ထားသော လက်မှတ်ထိုး မှတ်တမ်းတွေကို ရှင်းပြထားပြီး မူရင်းများဆီ လင့်ခ်ပေးထားသည်။
+site.pageindex.youdonthavetotakeour = ကျွန်ုပ်တို့၏ ပြောစကားကိုသာ အားကိုးရန် မလိုပါ။ ကုဒ်ကို ဖတ်၍ ကိုယ်တိုင် တည်ဆောက်နိုင်သည်။ trust.{ $slot-1 } တွင် mac၊ { $slot-2 } နှင့် { $slot-3 } ပေါ်ရှိ ဂျာနယ် ထုတ်ဝေမှုများအပါအဝင် ထုတ်ပြန်ထားသော လက်မှတ်ထိုး မှတ်တမ်းများကို ရှင်းပြထားပြီး မူရင်းများသို့ လင့်ခ်ပေးထားသည်။
 
-site.pageindex.yourjournalkeepstheoriginalsinopen = သင့်ဂျာနယ်ကို ကိုယ်ပိုင်ဒစ်ခ်ပေါ်က ဖိုင်တွဲထဲမှာ ဖွင့်ထားသော ဖိုင်ပုံစံများဖြင့် သိမ်းသည်။ အရန်သိမ်းနိုင်၊ လက်ဆင့်ကမ်းနိုင်ပြီး ဘယ်နေရာကိုမဆို ယူသွားနိုင်သည်။
+site.pageindex.yourjournalkeepstheoriginalsinopen = သင့်ဂျာနယ်သည် ကိုယ်ပိုင်ဒစ်ခ်ပေါ်ရှိ ဖိုင်တွဲတစ်ခုထဲတွင် ပွင့်လင်းသော ဖိုင်ပုံစံများဖြင့် တည်ရှိသည်။ အရန်သိမ်းနိုင်၊ လက်ဆင့်ကမ်းနိုင်ပြီး မည်သည့်နေရာသို့မဆို ယူသွားနိုင်သည်။
 
 site.pageindex.yourmeetingstranscribed = အစည်းအဝေးများကို အသံမှ စာသားပြောင်းထားသည်
 
@@ -3146,47 +3146,47 @@ site.pageindex.yoursbystructureandopensource = ဖွဲ့စည်းပုံ
 
 site.pageinstall.addthedesktopapp = ဒက်စတော့အက်ပ် ထည့်ပါ
 
-site.pageinstall.addyourjournaltoyouragentwith = အေးဂျင့်အက်ပ်မှာ အဲဒီအေးဂျင့်အတွက် ပြထားသော ကွပ်ကဲစာကြောင်းနဲ့ သင့်ဂျာနယ်ကို ထည့်ပါ။ ကွန်ပျူတာတိုင်းမှာ အဲဒီစာကြောင်းက အေးဂျင့်ကို { $slot-1 } ဆီ ညွှန်သည်။
+site.pageinstall.addyourjournaltoyouragentwith = အေးဂျင့်အက်ပ်တွင် ထိုအေးဂျင့်အတွက် ပြထားသော စာကြောင်းဖြင့် သင့်ဂျာနယ်ကို ထည့်ပါ။ ကွန်ပျူတာတိုင်းတွင် ထိုစာကြောင်းက အေးဂျင့်ကို { $slot-1 } သို့ ညွှန်သည်။
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = ချိတ်ဆက်ပြီးမှ { $slot-3 } အက်ပ်ထဲမှာ { $slot-1 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-2 } ကို ရွေးပါ။ ဘရောက်ဇာက သင့်ဂျာနယ် ပင်မစာမျက်နှာကို ဖွင့်မည်။
+site.pageinstall.afterconnectingchooseopenyourjournalin = ချိတ်ဆက်ပြီးနောက် { $slot-3 } အက်ပ်ထဲတွင် { $slot-1 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-2 } ကို ရွေးပါ။ ဘရောက်ဇာက သင့်ဂျာနယ်၏ ပင်မစာမျက်နှာကို ဖွင့်မည်။
 
-site.pageinstall.afterupdatingreopenyourjournalandcheck = အပ်ဒိတ်လုပ်ပြီးမှ သင့်ဂျာနယ်ကို ပြန်ဖွင့်ပြီး အခြေအနေ အသေးစိတ်မှာ ဗားရှင်းကို စစ်ပါ။
+site.pageinstall.afterupdatingreopenyourjournalandcheck = အပ်ဒိတ်လုပ်ပြီးနောက် သင့်ဂျာနယ်ကို ပြန်ဖွင့်ပြီး အခြေအနေ အသေးစိတ်တွင် ဗားရှင်းကို စစ်ဆေးပါ။
 
-site.pageinstall.amodeldownloadsandrunsonyour = မော်ဒယ်တစ်ခုကို ဒေါင်းလုဒ်လုပ်ပြီး ကိုယ့်ကွန်ပျူတာပေါ်မှာ လည်ပတ်သည်။ လိုအပ်သည့် ဂရပ်ဖစ် မမ်မိုရီ ပမာဏ ရှိရမည်။ ကွန်ပျူတာက မလည်ပတ်နိုင်လျှင် စီစဉ်နေစဉ် အသိပေးပြီး အခြားနည်း ရွေးနိုင်သည်။
+site.pageinstall.amodeldownloadsandrunsonyour = မော်ဒယ်တစ်ခုကို ဒေါင်းလုဒ်လုပ်ပြီး သင့်ကွန်ပျူတာပေါ်တွင် လည်ပတ်သည်။ ထိုမော်ဒယ်အတွက် လိုအပ်သည့် ဂရပ်ဖစ် မမ်မိုရီ ပမာဏ ရှိရမည်။ ကွန်ပျူတာက မလည်ပတ်နိုင်လျှင် စီစဉ်သတ်မှတ်မှုက ထိုသို့ အသိပေးပြီး အခြားနည်း ရွေးနိုင်သည်။
 
 site.pageinstall.android = { $slot-1 }
 
-site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 သို့မဟုတ် နောက်ပိုင်း။ { $slot-2 } မှာ အခမဲ့ ရနိုင်သည်။
+site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 သို့မဟုတ် နောက်ပိုင်း။ { $slot-2 } တွင် အခမဲ့ ရနိုင်သည်။
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP သုံးနိုင်သည့် မည်သည့် အေးဂျင့်မဆို စက်တစ်လုံးတည်းမှ သင့်ဂျာနယ်ကို ချိတ်နိုင်သည်။ ထိုချိတ်ဆက်မှုဖြင့် ဂျာနယ်ကို ရှာဖွေဖတ်ရှုနိုင်ပြီး ကိုယ်ပိုင် မှတ်စုတွေ အဲဒီမှာ သိမ်းနိုင်သည်။ ကျန်တဲ့ ဘာကိုမှ ထည့်လို့၊ ပြင်လို့၊ ဖျက်လို့ မရပါ။
+site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP သုံးနိုင်သည့် မည်သည့် အေးဂျင့်မဆို စက်တစ်လုံးတည်းမှ သင့်ဂျာနယ်သို့ ချိတ်ဆက်နိုင်သည်။ ထိုချိတ်ဆက်မှုဖြင့် သင့်အေးဂျင့်က သင့်ဂျာနယ်ကို ရှာဖွေဖတ်ရှုနိုင်ပြီး ထိုနေရာတွင် ကိုယ်ပိုင်မှတ်စုများ သိမ်းနိုင်သည်။ အခြား မည်သည့်အရာကိုမျှ ထည့်ခြင်း၊ ပြောင်းလဲခြင်း သို့မဟုတ် ဖျက်ခြင်း မပြုလုပ်နိုင်ပါ။
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = ကိုယ်ပိုင် ဝန်ဆောင်မှုသော့ ({ $slot-1 }၊ Gemini သို့မဟုတ် GPT) သုံးပါ။ သို့မဟုတ် ကိုယ်တိုင် လည်ပတ်သည့် { $slot-2 } နဲ့ ကိုက်ညီသော ဆက်သွယ်ရာ လိပ်စာ သုံးပါ။ ဝန်ဆောင်မှုပေးသူက သူ့စည်းကမ်းအတိုင်း စဉ်းစားမှုအတွက် ဂျာနယ် ပို့ပေးတာကို မြင်နိုင်သည်။ ပေးချေမှုကိုလည်း ၎င်းဆီ တိုက်ရိုက် ပေးသည်။ { $slot-3 } က ဒီလမ်းကြောင်းမှာ ဘယ်တော့မှ မပါပါ။
+site.pageinstall.bringyourownproviderkeyclaudegemini = ကိုယ်ပိုင် ဝန်ဆောင်မှုပေးသူ ကီး ({ $slot-1 }၊ Gemini သို့မဟုတ် GPT) ကို သုံးပါ၊ သို့မဟုတ် ကိုယ်တိုင် လည်ပတ်သည့် { $slot-2 } နှင့် ကိုက်ညီသော ဆက်သွယ်ရာ လိပ်စာကို သုံးပါ။ သင့်ဝန်ဆောင်မှုပေးသူက ၎င်း၏ ကိုယ်ပိုင် စည်းကမ်းများအတိုင်း စဉ်းစားမှုအတွက် သင့်ဂျာနယ် ပေးပို့သည့်အရာကို မြင်ရပြီး ၎င်းထံသို့ တိုက်ရိုက် ငွေပေးချေရသည်။ { $slot-3 } သည် ဤလမ်းကြောင်းတွင် မည်သည့်အခါမျှ မပါဝင်ပါ။
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } mac အက်ပ် နှစ်ခုလုံးကို { $slot-3 } က လက်မှတ်ထိုးပြီး Apple က အတည်ပြုထားသည်။ ဂျာနယ်ရဲ့ လက်မှတ်ထိုး ထုတ်ဝေမှု မှတ်တမ်းတွေကို { $slot-4 }trust.{ $slot-5 }{ $slot-6 } မှာ ရနိုင်သည်။
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } mac အက်ပ် နှစ်ခုလုံးကို { $slot-3 } က လက်မှတ်ထိုးပြီး Apple က အတည်ပြုထားသည်။ ဂျာနယ်၏ လက်မှတ်ထိုး ထုတ်ဝေမှု မှတ်တမ်းများကို { $slot-4 }trust.{ $slot-5 }{ $slot-6 } တွင် ရနိုင်သည်။
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } { $slot-3 } မှာ ဆော့ဖ်ဝဲရေးသူအဖြစ် { $slot-4 } ကို ပြသည်။ တိုက်ရိုက် ရယူမလား။ { $slot-5 }ဒေါင်းလုဒ်ဖိုင်ကို ကိုယ်တိုင် စစ်ပါ{ $slot-6 }။
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } { $slot-3 } တွင် ဆော့ဖ်ဝဲရေးသူအဖြစ် { $slot-4 } ကို ပြသည်။ ကျွန်ုပ်တို့ထံမှ တိုက်ရိုက် ရယူပါသလား။ { $slot-5 }ဒေါင်းလုဒ်ဖိုင်ကို ကိုယ်တိုင် စစ်ပါ{ $slot-6 }။
 
-site.pageinstall.checkitsourstheappstore = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } { $slot-3 } မှာ ဆော့ဖ်ဝဲရေးသူအဖြစ် { $slot-4 } ကို ပြသည်။
+site.pageinstall.checkitsourstheappstore = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } { $slot-3 } တွင် ဆော့ဖ်ဝဲရေးသူအဖြစ် { $slot-4 } ကို ပြသည်။
 
-site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } ဂျာနယ် ထည့်သွင်းပရိုဂရမ်နဲ့ { $slot-4 } အတွက် { $slot-3 } အက်ပ် နှစ်ခုလုံးကို { $slot-5 } က လက်မှတ်ထိုးသည်။ { $slot-6 } က ထုတ်ဝေသူအဖြစ် { $slot-7 } ကို ပြသည်။ ဂျာနယ်ရဲ့ လက်မှတ်ထိုး ထုတ်ဝေမှု မှတ်တမ်းတွေကို { $slot-8 }trust.{ $slot-9 }{ $slot-10 } မှာ ရနိုင်သည်။
+site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }ဖိုင်ကို sol pbc က ထုတ်ကြောင်း စစ်ပါ။{ $slot-2 } ဂျာနယ် ထည့်သွင်းပရိုဂရမ်နှင့် { $slot-4 } အတွက် { $slot-3 } အက်ပ် နှစ်ခုလုံးကို { $slot-5 } က လက်မှတ်ထိုးသည်။ { $slot-6 } က ထုတ်ဝေသူအဖြစ် { $slot-7 } ကို ပြသည်။ ဂျာနယ်၏ လက်မှတ်ထိုး ထုတ်ဝေမှု မှတ်တမ်းများကို { $slot-8 }trust.{ $slot-9 }{ $slot-10 } တွင် ရနိုင်သည်။
 
-site.pageinstall.chooseconnectanagentthenonthis = { $slot-1 }အေးဂျင့် ချိတ်ဆက်ရန်{ $slot-2 }၊ ထို့နောက် { $slot-3 }ဒီကွန်ပျူတာပေါ်မှာ{ $slot-4 }၊ ပြီးမှ { $slot-5 }တွဲချိတ်ကုဒ် ဖန်တီးရန်{ $slot-6 } ကို ရွေးပါ။ ကုဒ်ကို တစ်ကြိမ် သုံးနိုင်ပြီး 10 မိနစ်နောက် သက်တမ်းကုန်သည်။
+site.pageinstall.chooseconnectanagentthenonthis = { $slot-1 }အေးဂျင့် ချိတ်ဆက်ရန်{ $slot-2 }၊ ထို့နောက် { $slot-3 }ဤကွန်ပျူတာပေါ်တွင်{ $slot-4 }၊ ပြီးနောက် { $slot-5 }တွဲချိတ်ကုဒ် ဖန်တီးရန်{ $slot-6 } ကို ရွေးပါ။ ကုဒ်ကို တစ်ကြိမ် သုံးနိုင်ပြီး 10 မိနစ်နောက် သက်တမ်းကုန်သည်။
 
-site.pageinstall.chooseitsfolderchooseitspermanentmark = ဖိုင်တွဲနဲ့ အမြဲတမ်း အမှတ်အသားကို ရွေးပြီး စဉ်းစားမှု လုပ်မည့်နေရာကို ပြန်ကြည့်ပါ။ စဉ်းစားမှု ရွေးချယ်ချက်ကို ပြောင်းနိုင်သလို နောက်မှ စီစဉ်လည်း ရသည်။
+site.pageinstall.chooseitsfolderchooseitspermanentmark = ၎င်း၏ ဖိုင်တွဲနှင့် အမြဲတမ်း အမှတ်အသားကို ရွေးပြီး စဉ်းစားမှု လုပ်ဆောင်မည့်နေရာကို ပြန်လည်စစ်ဆေးပါ။ စဉ်းစားမှု ရွေးချယ်ချက်ကို ပြောင်းလဲနိုင်သလို နောက်မှ စီစဉ်ရန် ချန်ထားနိုင်သည်။
 
 site.pageinstall.choosethecomputeryourjournalwilllive = သင့်ဂျာနယ် ထားမည့် ကွန်ပျူတာကို ရွေးပါ။
 
-site.pageinstall.choosethedeviceyoureaddingit = ထည့်မည့် စက်ကို ရွေးပါ။ ရှိပြီးသား ဂျာနယ်နဲ့ ချိတ်ဆက်မည်။
+site.pageinstall.choosethedeviceyoureaddingit = ထည့်မည့် စက်ကို ရွေးပါ။ ရှိပြီးသား ဂျာနယ်နှင့် ချိတ်ဆက်မည်။
 
-site.pageinstall.choosewhattoshare = ဘာမျှဝေမည်ကို ရွေးပါ
+site.pageinstall.choosewhattoshare = မည်သည့်အရာ မျှဝေမည်ကို ရွေးပါ
 
-site.pageinstall.choosewhatyoushare = ဘာမျှဝေမည်ကို ရွေးပါ
+site.pageinstall.choosewhatyoushare = သင် မျှဝေမည့်အရာကို ရွေးပါ
 
 site.pageinstall.chooseyourplatform = ပလက်ဖောင်း ရွေးပါ
 
 site.pageinstall.confidentialprocessing = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု
 
-site.pageinstall.connecttheapptoajournalon = ကိုယ့် mac၊ { $slot-1 } သို့မဟုတ် { $slot-2 } ကွန်ပျူတာပေါ်ရှိ ဂျာနယ်နဲ့ အက်ပ်ကို ချိတ်ပါ။ သင့်ဂျာနယ်က အဲဒီကွန်ပျူတာပေါ်မှာပဲ ရှိနေသည်။
+site.pageinstall.connecttheapptoajournalon = သင့် mac၊ { $slot-1 } သို့မဟုတ် { $slot-2 } ကွန်ပျူတာပေါ်ရှိ ဂျာနယ်နှင့် အက်ပ်ကို ချိတ်ပါ။ သင့်ဂျာနယ်သည် ထိုကွန်ပျူတာပေါ်တွင်သာ ရှိနေသည်။
 
 site.pageinstall.connectthesolstoneapp = { $slot-1 } အက်ပ်ကို ချိတ်ပါ
 
@@ -3194,21 +3194,21 @@ site.pageinstall.connectyouragent = သင့်အေးဂျင့်ကိ�
 
 site.pageinstall.copiedtoclipboard = ကလစ်ဘုတ်သို့ ကူးယူပြီး။
 
-site.pageinstall.copycommand = ကွပ်ကဲချက် ကူးယူ
+site.pageinstall.copycommand = ကွန်မန်း ကူးယူ
 
 site.pageinstall.copyforyouragent = သင့်အေးဂျင့်အတွက် ကူးယူ
 
 site.pageinstall.day1 = နေ့ 1
 
-site.pageinstall.day1andtomorrowmorning = နေ့ 1 နဲ့ မနက်ဖြန် မနက်
+site.pageinstall.day1andtomorrowmorning = နေ့ 1 နှင့် မနက်ဖြန် မနက်
 
-site.pageinstall.dontseeyourplatformtellus = ကိုယ့်ပလက်ဖောင်း မတွေ့ဘူးလား။ { $slot-1 }ဘယ်ပလက်ဖောင်း ပံ့ပိုးစေချင်လဲ ပြောပြပါ။{ $slot-2 }
+site.pageinstall.dontseeyourplatformtellus = သင့်ပလက်ဖောင်းကို မတွေ့ပါသလား။ { $slot-1 }မည်သည့်အရာကို ပံ့ပိုးစေလိုကြောင်း ကျွန်ုပ်တို့ထံ ပြောပြပါ။{ $slot-2 }
 
-site.pageinstall.downloadandrunthejournalinstallerthen = ဂျာနယ် ထည့်သွင်းပရိုဂရမ်ကို ဒေါင်းလုဒ်လုပ်ပြီး ဖွင့်ပါ။ ထို့နောက် Start မီနူးမှ { $slot-1 }journal{ $slot-2 } ကို ဖွင့်ပါ။ သင့်ဂျာနယ်အမှတ်အသားနဲ့ စဉ်းစားမှု လုပ်မည့်နေရာ ရွေးရန် ဝင်းဒိုးထဲက အဆင့်တွေကို လိုက်ပါ။ စဉ်းစားမှုကို နောက်မှလည်း စီစဉ်နိုင်သည်။
+site.pageinstall.downloadandrunthejournalinstallerthen = ဂျာနယ် ထည့်သွင်းပရိုဂရမ်ကို ဒေါင်းလုဒ်လုပ်ပြီး ဖွင့်ပါ။ ထို့နောက် Start မီနူးမှ { $slot-1 }journal{ $slot-2 } ကို ဖွင့်ပါ။ သင့်ဂျာနယ်၏ အမှတ်အသားနှင့် စဉ်းစားမှု လုပ်ဆောင်မည့်နေရာကို ရွေးရန် ၎င်း၏ ဝင်းဒိုးထဲရှိ အဆင့်များကို လိုက်ပါ။ စဉ်းစားမှုကို နောက်မှလည်း စီစဉ်နိုင်သည်။
 
 site.pageinstall.downloadontheappstore = { $slot-1 } မှ ဒေါင်းလုဒ်လုပ်ပါ
 
-site.pageinstall.forjustonereplaceallwithjournal = တစ်ခုသာ ထည့်ရန် { $slot-1 } နေရာမှာ { $slot-2 } သို့မဟုတ် { $slot-3 } ထည့်ပါ။ ထည့်သွင်းပရိုဂရမ်က ဒေါင်းလုဒ်ဖိုင်ကို စစ်ပြီး အက်ပ်ကို { $slot-4 } မှာ ထားသည်။ အပ်ဒိတ်တွေကို အက်ပ်တစ်ခုစီထဲမှာပဲ စီမံသည်။
+site.pageinstall.forjustonereplaceallwithjournal = တစ်ခုသာ ထည့်ရန် { $slot-1 } နေရာတွင် { $slot-2 } သို့မဟုတ် { $slot-3 } ဖြင့် အစားထိုးပါ။ ထည့်သွင်းပရိုဂရမ်က ဒေါင်းလုဒ်ဖိုင်ကို စစ်ဆေးပြီး အက်ပ်ကို { $slot-4 } တွင် ထားသည်။ အပ်ဒိတ်များသည် အက်ပ်တစ်ခုစီ၏ အတွင်း၌သာ ရှိနေသည်။
 
 site.pageinstall.fromyourterminal = တာမီနယ်မှတစ်ဆင့်
 
@@ -3218,155 +3218,155 @@ site.pageinstall.getitongoogleplay = { $slot-1 } မှ ရယူပါ
 
 site.pageinstall.getstartedwithsolstone = { $slot-1 } ဖြင့် စတင်ရန်
 
-site.pageinstall.getstartedwithsolstonethesolstoneapp = { $slot-1 } ကို စသုံးပါ။ { $slot-2 } အက်ပ်က မျှဝေသမျှ လက်ခံပြီး အားလုံး မှတ်ဉာဏ်ဖြစ်သည့် သင့်ဂျာနယ်ထဲ ရောက်သည်။ သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။
+site.pageinstall.getstartedwithsolstonethesolstoneapp = { $slot-1 } ဖြင့် စတင်ပါ။ { $slot-2 } အက်ပ်က သင် မျှဝေသမျှကို လက်ခံပြီး အားလုံး မှတ်ဉာဏ်ဖြစ်သည့် သင့်ဂျာနယ်ထဲ ရောက်သည်။ သင့်ဂျာနယ်သည် အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းသာ ပိုင်ဆိုင်ပါသည်။
 
 site.pageinstall.getthesolstoneapp = { $slot-1 } အက်ပ်ကို ရယူပါ
 
 site.pageinstall.getthewindowsapp = { $slot-1 } အက်ပ်ကို ရယူပါ
 
-site.pageinstall.getthewindowsappbelowopenits = အောက်က { $slot-1 } အက်ပ်ကို ရယူပါ။ ထည့်သွင်းပရိုဂရမ်ကို ဖွင့်ပြီး { $slot-2 } အက်ပ်ထဲက အဆင့်တွေကို လိုက်ပါ။
+site.pageinstall.getthewindowsappbelowopenits = အောက်ရှိ { $slot-1 } အက်ပ်ကို ရယူပါ။ ထည့်သွင်းပရိုဂရမ်ကို ဖွင့်ပြီး { $slot-2 } အက်ပ်ထဲရှိ အဆင့်များကို လိုက်ပါ။
 
-site.pageinstall.howareyoustarting = ဘယ်လို စတင်မလဲ။
+site.pageinstall.howareyoustarting = မည်သို့ စတင်လိုသနည်း။
 
 site.pageinstall.howsolstonemeworks = { $slot-1 } အလုပ်လုပ်ပုံ
 
 site.pageinstall.install = ထည့်သွင်း
 
-site.pageinstall.installandopenthesolstoneappin = { $slot-1 } အက်ပ်ကို ထည့်ပြီး ဖွင့်ပါ။ ချိတ်ရန် ဆက်တင်များထဲက { $slot-2 }ဂျာနယ်{ $slot-3 } ကို ရွေးပါ။ ဂျာနယ်က ကိုယ့် mac ပေါ်မှာရှိလျှင် ရှာတွေ့သည့် ဂျာနယ်ကို အတည်ပြုပါ။ မျှဝေမည့်အရာ ရွေးရန် လမ်းညွှန်ချက်များကို လိုက်ပါ။
+site.pageinstall.installandopenthesolstoneappin = { $slot-1 } အက်ပ်ကို ထည့်သွင်းပြီး ဖွင့်ပါ။ ချိတ်ဆက်ရန် ဆက်တင်များထဲမှ { $slot-2 }ဂျာနယ်{ $slot-3 } ကို ရွေးပါ။ သင့် mac ပေါ်ရှိ ဂျာနယ်အတွက် ရှာတွေ့သည့် ဂျာနယ်ကို အတည်ပြုပါ။ သင် မျှဝေမည့်အရာကို ရွေးချယ်ရန် လမ်းညွှန်ချက်များကို လိုက်ပါ။
 
 site.pageinstall.installbothapps = အက်ပ် နှစ်ခုလုံး ထည့်ပါ
 
-site.pageinstall.installbothmacappswithonecommand = ကွပ်ကဲချက် တစ်ခုနဲ့ mac အက်ပ် နှစ်ခုလုံး ထည့်ပါ။
+site.pageinstall.installbothmacappswithonecommand = ကွန်မန်း တစ်ခုတည်းဖြင့် mac အက်ပ် နှစ်ခုလုံး ထည့်ပါ။
 
 site.pageinstall.installedthejournalfromtheterminalbefore = ဂျာနယ်ကို တာမီနယ်မှ ထည့်ခဲ့ဖူးပါသလား။
 
-site.pageinstall.installthejournalappthenopenit = ဂျာနယ်အက်ပ်ကို ထည့်ပြီး ဖွင့်ပါ။ အဟောင်း ထည့်သွင်းမှုကို စစ်၍ရမှ ဂျာနယ်အက်ပ်က ဂျာနယ်အဟောင်းကို လွှဲယူသည်။ မရှင်းတာ ရှိလျှင် ရပ်ပြီး ဘာစစ်ရမည်ကို ပြသည်။ သင့်ဂျာနယ်က ရှိနေသည့်နေရာမှာပဲ ရှိသည်။ အကူအညီ လိုလျှင် { $slot-1 }အကူအညီဌာနကို ဆက်သွယ်ပါ{ $slot-2 }။
+site.pageinstall.installthejournalappthenopenit = ဂျာနယ်အက်ပ်ကို ထည့်သွင်းပြီး ဖွင့်ပါ။ ဂျာနယ်အက်ပ်သည် လွှဲယူမည့် ထည့်သွင်းမှုကို စစ်ဆေးအတည်ပြုနိုင်မှသာ ဂျာနယ်အဟောင်းကို လွှဲယူသည်။ တစ်စုံတစ်ရာ မရှင်းလင်းလျှင် ရပ်တန့်ပြီး မည်သည့်အရာကို ဂရုစိုက်ရန် လိုအပ်ကြောင်း ပြောပြသည်။ သင့်ဂျာနယ်သည် ရှိနေသည့်နေရာတွင်သာ ဆက်ရှိနေသည်။ အကူအညီ လိုအပ်လျှင် { $slot-1 }အကူအညီဌာနကို ဆက်သွယ်ပါ{ $slot-2 }။
 
-site.pageinstall.inthejournalwindowchoosecontinuein = ဂျာနယ်ဝင်းဒိုးမှာ { $slot-1 }{ $slot-2 } အက်ပ်ထဲမှာ ဆက်လုပ်ရန်{ $slot-3 } ကို ရွေးပါ။ အက်ပ် လိုလျှင် ဝင်းဒိုးက ဘယ်မှာ ရနိုင်မလဲ ပြသည်။ အက်ပ် ထည့်ပြီးမှ ဂျာနယ်ဝင်းဒိုးသို့ ပြန်လာပြီး ဆက်လုပ်ပါ။
+site.pageinstall.inthejournalwindowchoosecontinuein = ဂျာနယ်ဝင်းဒိုးတွင် { $slot-1 }{ $slot-2 } အက်ပ်ထဲတွင် ဆက်လုပ်{ $slot-3 } ကို ရွေးပါ။ အက်ပ် လိုအပ်လျှင် ဝင်းဒိုးက မည်သည့်နေရာတွင် ရယူနိုင်ကြောင်း ပြသသည်။ အက်ပ် ထည့်သွင်းပြီးနောက် ဂျာနယ်ဝင်းဒိုးသို့ ပြန်လာပြီး ဆက်လုပ်ပါ။
 
-site.pageinstall.inthesolstoneappssettingschoose = { $slot-1 } အက်ပ် ဆက်တင်များမှာ { $slot-2 }ဂျာနယ်{ $slot-3 }၊ ပြီးရင် { $slot-4 }ဂျာနယ် ဖွင့်ရန်{ $slot-5 } ကို ရွေးပါ။
+site.pageinstall.inthesolstoneappssettingschoose = { $slot-1 } အက်ပ် ဆက်တင်များတွင် { $slot-2 }ဂျာနယ်{ $slot-3 }၊ ထို့နောက် { $slot-4 }ဂျာနယ် ဖွင့်ရန်{ $slot-5 } ကို ရွေးပါ။
 
-site.pageinstall.inyourjournalopennetworkandchoose = သင့်ဂျာနယ်ထဲက { $slot-1 }ကွန်ရက်{ $slot-2 } ကို ဖွင့်ပြီး { $slot-3 }စက် တွဲချိတ်{ $slot-4 } ကို ရွေးပါ။ တွဲချိတ်လင့်ခ် ကူးပါ။ { $slot-5 } အက်ပ်ရဲ့ ဂျာနယ်ဆက်တင်မှာ { $slot-6 }တခြားစက်ပေါ်က ဂျာနယ်နဲ့ တွဲချိတ်ရန်{ $slot-7 } ကို ရွေးပါ။ လင့်ခ် ကူးထည့်ပြီး ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အတည်ပြုပါ။
+site.pageinstall.inyourjournalopennetworkandchoose = သင့်ဂျာနယ်ထဲရှိ { $slot-1 }ကွန်ရက်{ $slot-2 } ကို ဖွင့်ပြီး { $slot-3 }စက် တွဲချိတ်{ $slot-4 } ကို ရွေးပါ။ တွဲချိတ်လင့်ခ်ကို ကူးယူပါ။ { $slot-5 } အက်ပ်၏ ဂျာနယ်ဆက်တင်တွင် { $slot-6 }အခြားစက်ပေါ်ရှိ ဂျာနယ်နှင့် တွဲချိတ်ရန်{ $slot-7 } ကို ရွေးပါ။ လင့်ခ်ကို ကူးထည့်ပြီး သင့်ဂျာနယ် ဟုတ်ကြောင်း အတည်ပြုပါ။
 
-site.pageinstall.iphoneandipad = { $slot-1 } နဲ့ { $slot-2 }
+site.pageinstall.iphoneandipad = { $slot-1 } နှင့် { $slot-2 }
 
 site.pageinstall.iphoneipad = { $slot-1 } / { $slot-2 }
 
-site.pageinstall.journalonanothercomputer = ဂျာနယ်က တခြားကွန်ပျူတာပေါ်မှာလား။
+site.pageinstall.journalonanothercomputer = ဂျာနယ်သည် အခြားကွန်ပျူတာပေါ်တွင် ရှိပါသလား။
 
 site.pageinstall.localthedefault = စက်တွင်း၊ မူလ ရွေးချယ်မှု
 
 site.pageinstall.makeyourjournalyours = သင့်ဂျာနယ်ကို ကိုယ်ပိုင်အဖြစ် သတ်မှတ်ပါ
 
-site.pageinstall.microphonesystemaudioandscreenstartoff = အသစ်ထည့်ချိန် မိုက်ခရိုဖုန်း၊ စနစ်အသံနဲ့ မျက်နှာပြင် ပိတ်ထားသည်။ ဂျာနယ်နဲ့ မျှဝေချင်တာကို တစ်ခုစီ ဖွင့်ပြီး အလုပ်လုပ်ကြောင်း စစ်ပါ။ သို့မဟုတ် { $slot-1 }အခု မလုပ်သေးပါ{ $slot-2 } ကို ရွေးပါ။ သုံးခုလုံး ပိတ်ထားပြီးလည်း အဆုံးသတ်နိုင်သည်။
+site.pageinstall.microphonesystemaudioandscreenstartoff = အသစ်ထည့်သွင်းချိန်တွင် မိုက်ခရိုဖုန်း၊ စနစ်အသံနှင့် မျက်နှာပြင်တို့ကို ပိတ်ထားသည်။ ဂျာနယ်နှင့် မျှဝေလိုသည့်အရာကို တစ်ခုစီ ဖွင့်ပြီး အလုပ်လုပ်ကြောင်း စစ်ဆေးပါ၊ သို့မဟုတ် { $slot-1 }ယခု မလုပ်သေးပါ{ $slot-2 } ကို ရွေးပါ။ သုံးခုလုံး ပိတ်ထားလျက်လည်း အဆုံးသတ်နိုင်သည်။
 
 site.pageinstall.moreaboutsolstoneme = { $slot-1 } အကြောင်း ထပ်ဖတ်ပါ
 
-site.pageinstall.nogoogleplaygetitfromus = { $slot-1 } မပါဘူးလား။ တိုက်ရိုက် ရယူပါ →
+site.pageinstall.nogoogleplaygetitfromus = { $slot-1 } မရှိပါသလား။ ကျွန်ုပ်တို့ထံမှ ရယူပါ →
 
-site.pageinstall.onamacoronwindowswith = { $slot-1 }mac သို့မဟုတ် { $slot-2 } မှာ { $slot-3 } နဲ့ဆို{ $slot-4 } ဒီကွပ်ကဲစာကြောင်း သုံးပါ။
+site.pageinstall.onamacoronwindowswith = { $slot-1 }mac သို့မဟုတ် { $slot-2 } တွင် { $slot-3 } နှင့်ဆိုလျှင်{ $slot-4 } ဤစာကြောင်း ဖြစ်သည်။
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } အက်ပ် ချိတ်ဆက်ပြီးလျှင် သင့်ဂျာနယ်ကို ဘရောက်ဇာမှာ ဖွင့်ပါ။
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } အက်ပ် ချိတ်ဆက်ပြီးလျှင် သင့်ဂျာနယ်ကို ဘရောက်ဇာတွင် ဖွင့်ပါ။
 
-site.pageinstall.onesetupsequencetakesyouthroughboth = တစ်ကြိမ် စီစဉ်ရုံနဲ့ နှစ်ခုလုံး အဆင့်ဆင့် လုပ်ပေးသည်။
+site.pageinstall.onesetupsequencetakesyouthroughboth = တစ်ကြိမ် စီစဉ်သတ်မှတ်ရုံဖြင့် နှစ်ခုလုံးကို အဆင့်ဆင့် လုပ်ဆောင်ပေးသည်။
 
-site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }{ $slot-2 } ပေါ်မှာ{ $slot-3 } သင့်ဂျာနယ် စီစဉ်ချိန် { $slot-5 }၊ { $slot-6 } သို့မဟုတ် { $slot-7 } စီစဉ်ထားပြီးသား နေရာမှာသာ { $slot-4 } skill ကို ထည့်ပေးသည်။ တခြားအေးဂျင့် စီစဉ်ပြီးလျှင် အဲဒီမှာပါ ထည့်ရန် { $slot-8 } ကို လုပ်ဆောင်ပါ။ { $slot-9 } က ပြပေးသည်။ skill နဲ့ဆို ပရောဂျက် မရွေး အေးဂျင့်က သင့်ဂျာနယ်ကို ရှာနိုင်သည်၊ လူတစ်ဦးကို ကြည့်နိုင်သည်၊ အသံမှ ကူးထားသည့်စာကို ဖတ်နိုင်သည်။
+site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }{ $slot-2 } ပေါ်တွင်{ $slot-3 } သင့်ဂျာနယ်ကို စီစဉ်သတ်မှတ်ချိန်၌ { $slot-5 }၊ { $slot-6 } သို့မဟုတ် { $slot-7 } စီစဉ်ထားပြီးသား နေရာတွင်သာ { $slot-4 } skill ကို ထည့်ပေးသည်။ အခြားအေးဂျင့်တစ်ခုကို စီစဉ်ပြီးလျှင် ထိုနေရာတွင်ပါ ထည့်ရန် { $slot-8 } ကို လုပ်ဆောင်ပါ။ { $slot-9 } က ၎င်းကို ပြသပေးသည်။ ထို skill ဖြင့် မည်သည့် ပရောဂျက်ရှိ အေးဂျင့်မဆို သင့်ဂျာနယ်ကို ရှာဖွေနိုင်သည်၊ လူတစ်ဦးကို ရှာကြည့်နိုင်သည်၊ အသံမှ ကူးထားသည့်စာကို ဖတ်နိုင်သည်။
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }mac ပေါ်မှာ။{ $slot-2 } ဂျာနယ်အက်ပ်ကို ဖွင့်ပြီး ဘေးဘားမှာ { $slot-3 }အပ်ဒိတ်များ{ $slot-4 } ကို ရွေးပါ။ { $slot-5 } အက်ပ်ရဲ့ ဆက်တင်များမှာ သီးခြား အပ်ဒိတ်အကွက် ပါသည်။ { $slot-6 }ဂျာနယ်ကို ကိုယ်တိုင် အပ်ဒိတ်လုပ်နည်း{ $slot-7 }။
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }mac ပေါ်တွင်။{ $slot-2 } ဂျာနယ်အက်ပ်ကို ဖွင့်ပြီး ဘေးဘားတွင် { $slot-3 }အပ်ဒိတ်များ{ $slot-4 } ကို ရွေးပါ။ { $slot-5 } အက်ပ်၏ ဆက်တင်များတွင် သီးခြား အပ်ဒိတ်အကွက် ပါရှိသည်။ { $slot-6 }ဂျာနယ်ကို ကိုယ်တိုင် အပ်ဒိတ်လုပ်နည်း{ $slot-7 }။
 
-site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }{ $slot-2 } ပေါ်မှာ။{ $slot-3 } Start မီနူးမှ { $slot-4 }journal{ $slot-5 } ကို ဖွင့်ပြီး အဲဒီမှာ အပ်ဒိတ်တွေ စီမံပါ။
+site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }{ $slot-2 } ပေါ်တွင်။{ $slot-3 } Start မီနူးမှ { $slot-4 }journal{ $slot-5 } ကို ဖွင့်ပြီး ထိုနေရာတွင် အပ်ဒိတ်များကို စီမံပါ။
 
-site.pageinstall.onyourandroidphone = { $slot-1 } ဖုန်းပေါ်မှာ
+site.pageinstall.onyourandroidphone = { $slot-1 } ဖုန်းပေါ်တွင်
 
-site.pageinstall.onyouriphoneoripad = { $slot-1 } သို့မဟုတ် { $slot-2 } ပေါ်မှာ
+site.pageinstall.onyouriphoneoripad = { $slot-1 } သို့မဟုတ် { $slot-2 } ပေါ်တွင်
 
-site.pageinstall.onyourlinuxcomputer = { $slot-1 } ကွန်ပျူတာပေါ်မှာ
+site.pageinstall.onyourlinuxcomputer = { $slot-1 } ကွန်ပျူတာပေါ်တွင်
 
-site.pageinstall.onyourmac = mac ပေါ်မှာ
+site.pageinstall.onyourmac = mac ပေါ်တွင်
 
-site.pageinstall.onyourwindowscomputer = { $slot-1 } ကွန်ပျူတာပေါ်မှာ
+site.pageinstall.onyourwindowscomputer = { $slot-1 } ကွန်ပျူတာပေါ်တွင်
 
-site.pageinstall.openeitherapp = ကြိုက်ရာ အက်ပ်တစ်ခု ဖွင့်ပါ
+site.pageinstall.openeitherapp = အက်ပ်နှစ်ခုအနက် တစ်ခုခုကို ဖွင့်ပါ
 
-site.pageinstall.openthedownloadanddragthesolstone = ဒေါင်းလုဒ်ဖိုင်ကို ဖွင့်ပြီး { $slot-1 } အက်ပ်နဲ့ ဂျာနယ်အက်ပ်ကို Applications ထဲ ဆွဲထည့်ပါ။
+site.pageinstall.openthedownloadanddragthesolstone = ဒေါင်းလုဒ်ဖိုင်ကို ဖွင့်ပြီး { $slot-1 } အက်ပ်နှင့် ဂျာနယ်အက်ပ်တို့ကို Applications ထဲသို့ ဆွဲထည့်ပါ။
 
 site.pageinstall.openyourjournal = သင့်ဂျာနယ်ကို ဖွင့်ပါ
 
 site.pageinstall.pairaphoneifyoulike = လိုလျှင် ဖုန်းတစ်လုံး တွဲချိတ်ပါ
 
-site.pageinstall.pastethisintoclaudecodecodexcli = { $slot-1 }၊ { $slot-2 } CLI၊ { $slot-3 } သို့မဟုတ် အလားတူ တစ်ခုထဲ ကူးထည့်ပါ။
+site.pageinstall.pastethisintoclaudecodecodexcli = { $slot-1 }၊ { $slot-2 } CLI၊ { $slot-3 } သို့မဟုတ် အလားတူ တစ်ခုခုထဲသို့ ဤအရာကို ကူးထည့်ပါ။
 
-site.pageinstall.prefertoinstallwithacodingagent = ဆော့ဖ်ဝဲရေး အေးဂျင့်နဲ့ ထည့်သွင်းချင်ပါသလား။
+site.pageinstall.prefertoinstallwithacodingagent = ဆော့ဖ်ဝဲရေး အေးဂျင့်ဖြင့် ထည့်သွင်းလိုပါသလား။
 
-site.pageinstall.runthiscommandinyourterminalit = ဒီကွပ်ကဲချက်ကို တာမီနယ်မှာ လုပ်ဆောင်ပါ။ သင့်ဂျာနယ်ကို ထည့်ပြီး စတင်ပေးသည်။
+site.pageinstall.runthiscommandinyourterminalit = ဤကွန်မန်းကို တာမီနယ်တွင် လုပ်ဆောင်ပါ။ ၎င်းက သင့်ဂျာနယ်ကို ထည့်သွင်းပြီး စတင်ပေးသည်။
 
-site.pageinstall.setupofferslocalthinkingfirstwhenyour = ကွန်ပျူတာက လည်ပတ်နိုင်လျှင် စီစဉ်မှုမှာ စက်တွင်း စဉ်းစားမှုကို ဒေါင်းလုဒ်အရွယ်နဲ့အတူ အရင် ပြသည်။ ဆက်သုံးနိုင်၊ ပြောင်းနိုင်၊ နောက်မှ ဆုံးဖြတ်နိုင်သည်။ ဘာရွေးရွေး ဂျာနယ်က ကိုယ့်ကွန်ပျူတာပေါ်မှာပဲ ရှိသည်။ ရွေးချယ်မှု တစ်ခုစီက ဘာကို ဘယ်သူ့ဆီ ပို့သည်ကို အောက်မှာ ကြည့်ပါ။
+site.pageinstall.setupofferslocalthinkingfirstwhenyour = သင့်ကွန်ပျူတာက လည်ပတ်နိုင်လျှင် စီစဉ်သတ်မှတ်မှုက စက်တွင်း စဉ်းစားမှုကို ဒေါင်းလုဒ်အရွယ်အစားနှင့်အတူ ဦးစွာ ပြသပေးသည်။ ၎င်းကို ဆက်သုံးနိုင်၊ ပြောင်းလဲနိုင် သို့မဟုတ် နောက်မှ ဆုံးဖြတ်နိုင်သည်။ မည်သည်ကို ရွေးချယ်သည်ဖြစ်စေ သင့်ဂျာနယ်သည် သင့်ကွန်ပျူတာပေါ်တွင်သာ ရှိနေသည်။ ရွေးချယ်မှု တစ်ခုစီက မည်သည့်အရာကို မည်သူ့ထံ ပေးပို့သည်ကို အောက်တွင် ဖော်ပြထားသည်။
 
 site.pageinstall.setupyourjournal = သင့်ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပါ
 
-site.pageinstall.thedailybriefingforday1is = နေ့ 1 အတွက် နေ့စဉ် အနှစ်ချုပ်က သင့်ဂျာနယ်ထဲ စောင့်နေသည်။ ရွေးထားတဲ့ မော်ဒယ်က ကိုယ်ပိုင် အချက်အလက်တွေနဲ့ ရေးထားသည်။ သင့်အေးဂျင့်တွေကလည်း ဖတ်နိုင်သည်။
+site.pageinstall.thedailybriefingforday1is = နေ့ 1 အတွက် နေ့စဉ် အနှစ်ချုပ်သည် သင့်ဂျာနယ်ထဲတွင် စောင့်ကြိုနေသည်။ သင် ရွေးချယ်ထားသည့် မော်ဒယ်က သင့်ကိုယ်ပိုင် အကြောင်းအရာများမှ ရေးသားထားခြင်း ဖြစ်သည်။ သင့်အေးဂျင့်များကလည်း ၎င်းကို ဖတ်ရှုနိုင်သည်။
 
-site.pageinstall.thefullreferenceforconnectinganagent = အေးဂျင့် ချိတ်ဆက်ရန် သို့မဟုတ် သင့်ဂျာနယ်ကို အခြေခံပြီး တည်ဆောက်ရန် ကိုးကားချက် အပြည့်အစုံ →
+site.pageinstall.thefullreferenceforconnectinganagent = အေးဂျင့် ချိတ်ဆက်ရန် သို့မဟုတ် သင့်ဂျာနယ်ကို အခြေခံ၍ တည်ဆောက်ရန် ကိုးကားချက် အပြည့်အစုံ →
 
-site.pageinstall.theinstalleropenssetupinyourbrowser = ထည့်သွင်းပရိုဂရမ်က ဘရောက်ဇာမှာ စီစဉ်မှုကို ဖွင့်ပေးသည်။ ဖွင့်မရလျှင် ပြသည့် လင့်ခ်ကို သုံးပါ။ ဒက်စတော့မပါသော စက်မှာ အခြားစက်မှ စီစဉ်မှု ဖွင့်နည်းကိုလည်း ပြသည်။
+site.pageinstall.theinstalleropenssetupinyourbrowser = ထည့်သွင်းပရိုဂရမ်က ဘရောက်ဇာတွင် စီစဉ်မှုကို ဖွင့်ပေးသည်။ ဖွင့်မရလျှင် ပြသည့် လင့်ခ်ကို သုံးပါ။ ဒက်စတော့မပါသော စက်တွင် အခြားစက်မှ စီစဉ်မှု ဖွင့်နည်းကိုလည်း ပြသသည်။
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန် မိုက်ခရိုဖုန်းနဲ့ တည်နေရာ အတွက် မေးသည်။ ဂျာနယ် တွဲချိတ်ကုဒ် ဖတ်ရန် ကင်မရာ၊ ဂျာနယ်ကို ဆက်သွယ်ရန် စက်တွင်းကွန်ရက်၊ ဖွင့်ထားလျှင် အသိပေးချက်များ အတွက်လည်း မေးသည်။ အက်ပ်က တိကျသော တည်နေရာ တောင်းသည်။ မေးချိန်မှာ သို့မဟုတ် နောက်မှ ဆက်တင်များထဲမှာ အနီးစပ်ဆုံးကို ရွေးနိုင်သည်။ မျက်နှာပြင် ထုတ်လွှင့်နေစဉ်သာ မျက်နှာပြင်က ဂျာနယ်ထဲ ဝင်သည်။ အက်ပ်မှ စတင်သည်၊ { $slot-1 } က ကိုယ်ပိုင် မျက်နှာပြင် ထုတ်လွှင့် အကွက်ကို ပြသည်။ အဲဒီမှာ သို့မဟုတ် မျက်နှာပြင် အပေါ်ဘက် အနီဘားမှ ရပ်နိုင်သည်။
+site.pageinstall.themicrophoneandyourlocationeachwhen = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန်တွင် မိုက်ခရိုဖုန်းနှင့် တည်နေရာအတွက် မေးမြန်းသည်။ သင့်ဂျာနယ်၏ တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် ကင်မရာ၊ သင့်ဂျာနယ်သို့ ဆက်သွယ်ရန် စက်တွင်းကွန်ရက်နှင့် ဖွင့်ထားလျှင် အသိပေးချက်များအတွက်လည်း မေးမြန်းသည်။ အက်ပ်က တိကျသော တည်နေရာကို တောင်းဆိုသည်။ မေးမြန်းချိန်တွင်ဖြစ်စေ၊ နောက်မှ ဆက်တင်များထဲတွင်ဖြစ်စေ အနီးစပ်ဆုံး တည်နေရာကို ရွေးချယ်နိုင်သည်။ သင့်မျက်နှာပြင်ကို ထုတ်လွှင့်နေစဉ်အတွင်းသာ မျက်နှာပြင်သည် သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ အက်ပ်မှ စတင်ပြီး { $slot-1 } က ၎င်း၏ ကိုယ်ပိုင် မျက်နှာပြင်ထုတ်လွှင့် အကွက်ကို ပြသသည်။ ထိုနေရာတွင်ဖြစ်စေ၊ မျက်နှာပြင် အပေါ်ဘက်ရှိ အနီဘားမှဖြစ်စေ ရပ်တန့်နိုင်သည်။
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန် မိုက်ခရိုဖုန်းနဲ့ တည်နေရာကို မေးသည်။ ဂျာနယ် တွဲချိတ်ကုဒ် ဖတ်ရန် သို့မဟုတ် ကင်မရာကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန် ကင်မရာအတွက် မေးသည်။ မျှဝေမှု ပထမဆုံး စချိန်မှာ အသိပေးချက်များအတွက် မေးသည်။
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန်တွင် မိုက်ခရိုဖုန်းနှင့် တည်နေရာကို မေးမြန်းသည်။ သင့်ဂျာနယ်၏ တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် သို့မဟုတ် ကင်မရာကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန်တွင် ကင်မရာအတွက် မေးမြန်းသည်။ မျှဝေမှု ပထမဆုံး စတင်ချိန်တွင် အသိပေးချက်များအတွက် မေးမြန်းသည်။
 
-site.pageinstall.themicrophoneforaudioandscreensystem = အသံအတွက် မိုက်ခရိုဖုန်း၊ မျက်နှာပြင်နဲ့ mac ဖွင့်သော အသံအတွက် { $slot-1 }screen { $slot-2 } system audio recording{ $slot-3 } ကို တောင်းသည်။ { $slot-4 } အက်ပ်က ဂျာနယ်ကို ရှာနိုင်ရန် စက်တွင်း ကွန်ရက်ရှိ စက်များ ရှာခွင့်ကိုလည်း မေးသည်။
+site.pageinstall.themicrophoneforaudioandscreensystem = အသံအတွက် မိုက်ခရိုဖုန်းနှင့် သင့်မျက်နှာပြင်နှင့် mac ဖွင့်သော အသံအတွက် { $slot-1 }screen { $slot-2 } system audio recording{ $slot-3 } ကို တောင်းဆိုသည်။ { $slot-4 } အက်ပ်က သင့်ဂျာနယ်ကို ရှာဖွေနိုင်ရန် စက်တွင်း ကွန်ရက်ရှိ စက်များ ရှာခွင့်ကိုလည်း မေးမြန်းသည်။
 
-site.pageinstall.thentypemcpinclaudecodechoose = ထို့နောက် { $slot-2 } မှာ { $slot-1 } ရိုက်ပါ။ { $slot-3 }journal{ $slot-4 } ကို ရွေးပြီး အထောက်အထား အတည်ပြုပါ။
+site.pageinstall.thentypemcpinclaudecodechoose = ထို့နောက် { $slot-2 } တွင် { $slot-1 } ကို ရိုက်ထည့်ပါ။ { $slot-3 }journal{ $slot-4 } ကို ရွေးပြီး အထောက်အထား စစ်ဆေးအတည်ပြုပါ။
 
-site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က ဒက်စတော့မှ မျှဝေသမျှ လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ရောက်သည်။ အရင် ကွပ်ကဲချက်ကို ပြန်သုံးပြီး desktop ကို ရွေးပါ။ သို့မဟုတ် ဒီကွပ်ကဲချက်ကို လုပ်ဆောင်ပါ။
+site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က သင့်ဒက်စတော့မှ မျှဝေသမျှကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ရောက်သည်။ တူညီသည့် ကွန်မန်းကို လုပ်ဆောင်ပြီး desktop ကို ရွေးပါ၊ သို့မဟုတ် ဤကွန်မန်းကို လုပ်ဆောင်ပါ။
 
-site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } အက်ပ်ကို x64 PC များအတွက် ဖန်တီးထားသည်။ arm64 ပေါ်က { $slot-2 } 11 က မူလပါ အတုယူစနစ်နဲ့ x64 အက်ပ်များကို လည်ပတ်သည်။ ဒီအက်ပ်ကို arm64 မှာ မစမ်းရသေးပါ။
+site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } အက်ပ်ကို x64 PC များအတွက် ဖန်တီးထားသည်။ arm64 ပေါ်ရှိ { $slot-2 } 11 သည် မူလပါ အတုယူစနစ်ဖြင့် x64 အက်ပ်များကို လည်ပတ်နိုင်သော်လည်း ဤအက်ပ်ကို arm64 တွင် မစမ်းသပ်ရသေးပါ။
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်မှာ စက်ပြင်ပ စဉ်းစားမှု ပြုလုပ်ပါ။ တစ်နှစ် $96 သို့မဟုတ် တစ်လ $9.99 ဖြစ်သည်။ အကြောင်းအရာ မသိမ်းပါ၊ လူက မဖတ်စစ်ပါ၊ လေ့ကျင့်ရန် ဘာမှ မသုံးပါ။ { $slot-2 }အလုပ်လုပ်ပုံ{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်တွင် စက်ပြင်ပ စဉ်းစားမှု ပြုလုပ်ပါ။ တစ်နှစ် $96 သို့မဟုတ် တစ်လ $9.99 ဖြစ်သည်။ အကြောင်းအရာ မသိမ်းထားပါ · လူက မဖတ်စစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။ { $slot-2 }အလုပ်လုပ်ပုံ{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
 site.pageinstall.tomorrowmorning = မနက်ဖြန် မနက်
 
-site.pageinstall.turnitoninyourjournals = သင့်ဂျာနယ်ရဲ့ အေးဂျင့်အက်ပ်မှာ ဖွင့်ပါ။ အေးဂျင့်က သင့်ဂျာနယ်ထဲက ကုဒ်နဲ့ တွဲချိတ်ပြီး တွဲချိတ်ခဲ့သည့် လမ်းကြောင်းမှာသာ အလုပ်လုပ်သည်။
+site.pageinstall.turnitoninyourjournals = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်တွင် ဖွင့်ပါ။ အေးဂျင့်သည် သင့်ဂျာနယ်ထဲမှ ကုဒ်ဖြင့် တွဲချိတ်ပြီး တွဲချိတ်ခဲ့သည့် လမ်းကြောင်းတွင်သာ အလုပ်လုပ်သည်။
 
-site.pageinstall.turnonsolstonemeanaddressfor = { $slot-2 } လည်ပတ်ပေးသော သင့်ဂျာနယ်လိပ်စာ { $slot-1 } ကို တစ်နှစ် $5 ဖြင့် ဖွင့်ပါ။ ကိုယ်ပိုင် tunnel လည်း သုံးနိုင်သည်။ sol pbc ကို ပေးဖို့ ဘယ်တော့မှ မလိုပါ။
+site.pageinstall.turnonsolstonemeanaddressfor = { $slot-2 } လည်ပတ်ပေးသော သင့်ဂျာနယ်လိပ်စာ { $slot-1 } ကို တစ်နှစ် $5 ဖြင့် ဖွင့်ပါ။ သို့မဟုတ် ကိုယ်ပိုင် တန်နယ်ကို သုံးနိုင်သည်။ ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
 
-site.pageinstall.turnonyourmicrophoneandscreenone = မိုက်ခရိုဖုန်းနဲ့ မျက်နှာပြင်ကို တစ်ခုစီ ဖွင့်ပါ။ သို့မဟုတ် "အခု မလုပ်သေးပါ" ကို ရွေးပါ။ မျှဝေသမျှ သင့်ဂျာနယ်ထဲ ရောက်သည်။
+site.pageinstall.turnonyourmicrophoneandscreenone = သင့်မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်တို့ကို တစ်ခုစီ ဖွင့်ပါ၊ သို့မဟုတ် "ယခု မလုပ်သေးပါ" ကို ရွေးပါ။ သင် မျှဝေသမျှသည် သင့်ဂျာနယ်ထဲသို့ ရောက်ရှိသည်။
 
-site.pageinstall.updatethejournalonthecomputerthat = ဂျာနယ်ကို ၎င်း လည်ပတ်နေသော ကွန်ပျူတာပေါ်မှာ အပ်ဒိတ်လုပ်ပါ။ { $slot-1 } အက်ပ်နဲ့ ဂျာနယ်က သီးခြား အပ်ဒိတ်လုပ်သဖြင့် ဗားရှင်းနံပါတ် ကွာနိုင်သည်။
+site.pageinstall.updatethejournalonthecomputerthat = ဂျာနယ်ကို ၎င်း လည်ပတ်နေသော ကွန်ပျူတာပေါ်တွင် အပ်ဒိတ်လုပ်ပါ။ { $slot-1 } အက်ပ်နှင့် သင့်ဂျာနယ်တို့သည် သီးခြားစီ အပ်ဒိတ်လုပ်သဖြင့် ၎င်းတို့၏ ဗားရှင်းနံပါတ်များ ကွဲပြားနိုင်သည်။
 
 site.pageinstall.updatingyourjournal = သင့်ဂျာနယ်ကို အပ်ဒိတ်လုပ်ခြင်း
 
-site.pageinstall.whatyourdevicewillask = စက်က ဘာတွေ မေးမလဲ
+site.pageinstall.whatyourdevicewillask = သင့်စက်က မေးမြန်းမည့်အရာများ
 
-site.pageinstall.whatyousharegoesintoyourjournal = မျှဝေသမျှက သုံးနေစဉ် သင့်ဂျာနယ်ထဲ ဝင်သည်။ တစ်နေ့တာကို ဖတ်ရန် ဘရောက်ဇာမှာ ဂျာနယ် ဖွင့်ပါ။ ဝင်လာတာကို ဂျာနယ် စီမံလုပ်ဆောင်သည်နှင့် အသံမှ ကူးထားသည့်စာတွေ ပေါ်လာသည်။ အဆင့် 3 မှာ မော်ဒယ် သတ်မှတ်ထားလျှင် ပါဝင်သူများနဲ့ အစည်းအဝေးများပါ ပေါ်လာသည်။
+site.pageinstall.whatyousharegoesintoyourjournal = သင် မျှဝေသမျှသည် အသုံးပြုနေစဉ် သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ သင့်တစ်နေ့တာကို ဖတ်ရှုရန် ဘရောက်ဇာတွင် ၎င်းကို ဖွင့်ပါ။ ဝင်ရောက်လာသည့်အရာများကို သင့်ဂျာနယ်က စီမံလုပ်ဆောင်သည်နှင့်အမျှ အသံမှ ကူးထားသည့်စာများ ပြည့်စုံလာပြီး အဆင့် 3 တွင် မော်ဒယ် သတ်မှတ်ထားလျှင် ၎င်းတို့ထဲရှိ လူများနှင့် သင့်အစည်းအဝေးများပါ ပေါ်လာသည်။
 
-site.pageinstall.whatyousharewiththesolstoneapp = { $slot-1 } အက်ပ်နဲ့ မျှဝေသမျှက ကိုယ်ပိုင် ကွန်ပျူတာပေါ်က သင့်ဂျာနယ်ထဲ ဝင်သည်။ ကြိုက်တဲ့တစ်ခုနဲ့ စနိုင်သည်။ ဂျာနယ်ကို စီစဉ်ပါ။ သို့မဟုတ် { $slot-2 } အက်ပ် ထည့်ပြီး နောက်မှ နှစ်ခုကို ချိတ်ပါ။
+site.pageinstall.whatyousharewiththesolstoneapp = { $slot-1 } အက်ပ်နှင့် မျှဝေသမျှသည် သင်ပိုင်ဆိုင်သည့် ကွန်ပျူတာပေါ်ရှိ သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ နှစ်ခုအနက် မည်သည့်တစ်ခုနှင့်မဆို စတင်နိုင်သည်။ သင့်ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပါ၊ သို့မဟုတ် { $slot-2 } အက်ပ်ကို ထည့်သွင်းပြီး နောက်မှ နှစ်ခုကို ချိတ်ဆက်ပါ။
 
-site.pageinstall.whenyoucontinuefromthejournalwindow = ဂျာနယ်ဝင်းဒိုးကနေ ဆက်သွားလျှင် တွဲချိတ်လင့်ခ် ဖြည့်ထားပြီးသားပါ။ နောက်မှ အက်ပ် ထည့်လျှင် ဒီကွန်ပျူတာ ပေါ်က သင့်ဂျာနယ်ကို ရှာပြီး တစ်ချက်နှိပ်ရုံနဲ့ ချိတ်သည်။ တခြားစက်ပေါ်မှာ ဂျာနယ်ရှိလျှင် အဲဒီမှာ { $slot-1 }စက် တွဲချိတ်{ $slot-2 } ကို ဖွင့်ပါ။ တွဲချိတ်လင့်ခ်ကို { $slot-3 } အက်ပ်ထဲ သုံးပြီး အမှတ်အသားတွေကို တိုက်စစ်ပါ။
+site.pageinstall.whenyoucontinuefromthejournalwindow = ဂျာနယ်ဝင်းဒိုးမှ ဆက်သွားလျှင် တွဲချိတ်လင့်ခ်ကို ဖြည့်ထားပြီးသား ဖြစ်သည်။ နောက်မှ အက်ပ်ကို ထည့်သွင်းလျှင် ဤကွန်ပျူတာပေါ်ရှိ သင့်ဂျာနယ်ကို ရှာတွေ့ပြီး တစ်ချက်နှိပ်ရုံဖြင့် ချိတ်ဆက်သည်။ အခြားကွန်ပျူတာပေါ်တွင် ဂျာနယ် ရှိလျှင် ထိုနေရာတွင် { $slot-1 }စက် တွဲချိတ်{ $slot-2 } ကို ဖွင့်၍ ၎င်း၏ တွဲချိတ်လင့်ခ်ကို { $slot-3 } အက်ပ်ထဲတွင် သုံးပြီးနောက် အမှတ်အသားများကို နှိုင်းယှဉ်စစ်ဆေးပါ။
 
-site.pageinstall.wheredoesthethinkinghappen = စဉ်းစားမှု ဘယ်နေရာမှာ လုပ်ဆောင်သလဲ။
+site.pageinstall.wheredoesthethinkinghappen = စဉ်းစားမှုကို မည်သည့်နေရာတွင် လုပ်ဆောင်သနည်း။
 
-site.pageinstall.whileoursigningreputationbuildswindowsmay = လက်မှတ်ထိုးသူ ယုံကြည်မှု တည်ဆောက်နေစဉ် ဒေါင်းလုဒ် အသုံးမများသေးလို့ { $slot-1 } က { $slot-2 } အက်ပ်ကို အတည်မပြုနိုင်ကြောင်း သတိပေးနိုင်သည်။ ဖော်ပြသည့် ထုတ်ဝေသူမှာ { $slot-3 } ဖြစ်သည်။ ပြီးမှ { $slot-4 } အက်ပ်ထဲမှာ ဘာမျှဝေမည် ရွေးပါ။
+site.pageinstall.whileoursigningreputationbuildswindowsmay = လက်မှတ်ထိုးသူ ယုံကြည်မှု တည်ဆောက်နေစဉ်တွင် အများအားဖြင့် ဒေါင်းလုဒ်လုပ်လေ့ မရှိသေးသောကြောင့် { $slot-1 } က { $slot-2 } အက်ပ်ကို အတည်မပြုနိုင်ကြောင်း သတိပေးနိုင်သည်။ ၎င်းဖော်ပြသည့် ထုတ်ဝေသူမှာ { $slot-3 } ဖြစ်သည်။ ထို့နောက် { $slot-4 } အက်ပ်ထဲတွင် သင် မျှဝေမည့်အရာကို ရွေးချယ်သည်။
 
-site.pageinstall.withaudioonthevoicesofpeople = အသံ ဖွင့်ထားလျှင် အနီးကလူတွေရဲ့ အသံပါ ဂျာနယ်ထဲ ရောက်နိုင်သည်။ သူတို့ကို အရင် အသိပေးပါ။ { $slot-1 }{ $slot-2 } နဲ့ အသံသွင်းခြင်းဆိုင်ရာ ဥပဒေများ{ $slot-3 }
+site.pageinstall.withaudioonthevoicesofpeople = အသံ ဖွင့်ထားလျှင် သင့်ပတ်ဝန်းကျင်ရှိ လူများ၏ အသံများပါ သင့်ဂျာနယ်ထဲသို့ ရောက်နိုင်သောကြောင့် ၎င်းတို့ကို ဦးစွာ အသိပေးပါ။ { $slot-1 }{ $slot-2 } နှင့် အသံသွင်းခြင်းဆိုင်ရာ ဥပဒေများ{ $slot-3 }
 
-site.pageinstall.youcanpauseanysourceorturn = { $slot-1 } အက်ပ်ထဲမှာ မည်သည့် ရင်းမြစ်မဆို ခေတ္တရပ် သို့မဟုတ် ပိတ်နိုင်သည်။
+site.pageinstall.youcanpauseanysourceorturn = { $slot-1 } အက်ပ်ထဲမှ မည်သည့် ရင်းမြစ်ကိုမဆို ခေတ္တရပ်နိုင် သို့မဟုတ် ပိတ်နိုင်သည်။
 
-site.pageinstall.yourbrowseropensyourjournalspage = ဘရောက်ဇာက သင့်ဂျာနယ်ရဲ့ စာမျက်နှာကို ဖွင့်သည်။ အေးဂျင့် မြင်နိုင်တာကို ရွေး၊ ကုဒ် ထည့်ပြီး ချိတ်ပါ။
+site.pageinstall.yourbrowseropensyourjournalspage = သင့်ဘရောက်ဇာက သင့်ဂျာနယ်၏ စာမျက်နှာကို ဖွင့်သည်။ အေးဂျင့် မြင်နိုင်မည့်အရာကို ရွေး၊ ကုဒ် ထည့်ပြီး ချိတ်ဆက်ပါ။
 
-site.pageinstall.yourdesktopaskswhichscreentoshare = မျက်နှာပြင်ကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန် ဘယ်မျက်နှာပြင် မျှဝေမလဲ ဒက်စတော့က မေးသည်။
+site.pageinstall.yourdesktopaskswhichscreentoshare = မျက်နှာပြင်ကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန်တွင် မည်သည့်မျက်နှာပြင်ကို မျှဝေမည်ကို သင့်ဒက်စတော့က မေးမြန်းသည်။
 
-site.pageinstall.yourjournalsagentsappworkswith = သင့်ဂျာနယ် အေးဂျင့်အက်ပ်က ကိုယ်ပိုင် လမ်းကြောင်း သို့မဟုတ် { $slot-1 } နဲ့ အလုပ်လုပ်သည်။ လိပ်စာက { $slot-2 } ဖြစ်ပြီး ဘာတွေ ချိတ်သလဲကို အေးဂျင့်အက်ပ်မှာ စီမံသည်။
+site.pageinstall.yourjournalsagentsappworkswith = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်သည် ကိုယ်ပိုင် လမ်းကြောင်း သို့မဟုတ် { $slot-1 } နှင့် အလုပ်လုပ်သည်။ { $slot-2 } သည် လိပ်စာ ဖြစ်ပြီး မည်သည့်အရာများ ချိတ်ဆက်သည်ကို အေးဂျင့်အက်ပ်တွင် စီမံခန့်ခွဲသည်။
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = သင့်ဂျာနယ်က ကွန်ပျူတာတစ်လုံးတည်းနဲ့ အလုပ်လုပ်လို့ ဒီအဆင့်ကို ကျော်နိုင်သည်။ { $slot-1 }၊ { $slot-2 } သို့မဟုတ် { $slot-3 } ဖုန်း ထည့်ရန် စတိုးမှ { $slot-4 } အက်ပ် ရယူပါ။ ပြီးလျှင် ကိုယ့် mac၊ { $slot-5 } သို့မဟုတ် { $slot-6 } ကွန်ပျူတာပေါ်က ဂျာနယ်နဲ့ တွဲချိတ်ပါ။ ဂျာနယ်ထဲမှာ { $slot-7 }ကွန်ရက်{ $slot-8 } ဖွင့်ပြီး { $slot-9 }စက် တွဲချိတ်{ $slot-10 } ကို ရွေးပါ။
+site.pageinstall.yourjournalworksfromyourcomputeralone = သင့်ဂျာနယ်သည် သင့်ကွန်ပျူတာတစ်ခုတည်းမှပင် အလုပ်လုပ်သောကြောင့် ဤအဆင့်ကို ကျော်နိုင်သည်။ သင့် { $slot-1 }၊ { $slot-2 } သို့မဟုတ် { $slot-3 } ဖုန်းကို ထည့်ရန် ၎င်း၏ စတိုးမှ { $slot-4 } အက်ပ်ကို ရယူပြီးနောက် သင့် mac၊ { $slot-5 } သို့မဟုတ် { $slot-6 } ကွန်ပျူတာပေါ်ရှိ ဂျာနယ်နှင့် တွဲချိတ်ပါ။ သင့်ဂျာနယ်ထဲတွင် { $slot-7 }ကွန်ရက်{ $slot-8 } ကို ဖွင့်ပြီး { $slot-9 }စက် တွဲချိတ်{ $slot-10 } ကို ရွေးပါ။
 
 site.pageinstall.yourownmodel = ကိုယ်ပိုင်မော်ဒယ်
 
-site.pageintegrate.addacustomconnectorinclaudes = { $slot-1 } ဆက်တင်များမှာ ကိုယ်ပိုင် ချိတ်ဆက်ကိရိယာတစ်ခု ထည့်ပါ။ { $slot-2 } သို့မဟုတ် ကိုယ်ပိုင်ဒိုမိန်း လိပ်စာကို သုံးပါ။
+site.pageintegrate.addacustomconnectorinclaudes = { $slot-1 } ၏ ဆက်တင်များတွင် သင့် { $slot-2 } သို့မဟုတ် ကိုယ်ပိုင်ဒိုမိန်း လိပ်စာဖြင့် ကိုယ်ပိုင် ချိတ်ဆက်ကိရိယာတစ်ခု ထည့်ပါ
 
-site.pageintegrate.addanhttpserverattheaddress = လိပ်စာမှာ HTTP ဆာဗာတစ်ခု ထည့်ပါ
+site.pageintegrate.addanhttpserverattheaddress = ထိုလိပ်စာတွင် HTTP ဆာဗာတစ်ခု ထည့်ပါ
 
 site.pageintegrate.addit = ထည့်ပါ
 
@@ -3376,55 +3376,55 @@ site.pageintegrate.addtheaddresstoyouragent = အေးဂျင့်ထဲ လ
 
 site.pageintegrate.agent = အေးဂျင့်
 
-site.pageintegrate.alwaysoneveryconnectioncansavenotes = ခေတ္တမရပ်သရွေ့ ဖွင့်ထားသည်။ ချိတ်ဆက်မှုတိုင်းက မှတ်စု သိမ်းနိုင်ပြီး ကိုယ်တိုင် သိမ်းခဲ့တာကိုသာ ပြန်ရနိုင်သည်။ အခြားအေးဂျင့်များက ခွင့်ပြုချက် အကျုံးဝင်လျှင် ရှာဖွေတွေ့နိုင်သည်။ သင့်ဂျာနယ်ထဲမှာ ဖတ်နိုင်၊ ဖျက်နိုင်သည်။
+site.pageintegrate.alwaysoneveryconnectioncansavenotes = ခေတ္တမရပ်သရွေ့ ဖွင့်ထားသည်။ ချိတ်ဆက်မှုတိုင်းက မှတ်စု သိမ်းနိုင်ပြီး ၎င်းကိုယ်တိုင် သိမ်းခဲ့သည့် မှတ်စုများကိုသာ ပြန်ယူနိုင်သည်။ အခြားအေးဂျင့်များ၏ ဝင်ရောက်အသုံးပြုခွင့် အကျုံးဝင်လျှင် ရှာဖွေမှုမှတစ်ဆင့် ၎င်းတို့ကို တွေ့နိုင်သည်။ သင့်ဂျာနယ်ထဲတွင် ဖတ်နိုင်၊ ဖျက်နိုင်သည်။
 
-site.pageintegrate.amodelcontextprotocolserverinsideyour = သင့်ဂျာနယ်အတွင်းက Model Context Protocol ဆာဗာ။ မည်သည့် MCP client မဆို သုံးနိုင်သည်။
+site.pageintegrate.amodelcontextprotocolserverinsideyour = သင့်ဂျာနယ်အတွင်းရှိ Model Context Protocol ဆာဗာ။ မည်သည့် MCP client မဆို သုံးနိုင်သည်။
 
-site.pageintegrate.anapporagentotherpeopleinstall = တခြားသူတွေ ထည့်သွင်းမည့် အက်ပ် သို့မဟုတ် အေးဂျင့်အတွက် OAuth သုံးပါ
+site.pageintegrate.anapporagentotherpeopleinstall = အခြားသူများ ထည့်သွင်းမည့် အက်ပ် သို့မဟုတ် အေးဂျင့်အတွက် OAuth သုံးပါ
 
-site.pageintegrate.anyothermcpclient = တခြား MCP client မည်သည့်အမျိုးအစားမဆို
+site.pageintegrate.anyothermcpclient = အခြား မည်သည့် MCP client မဆို
 
-site.pageintegrate.anywhereatyourowndomain = ကိုယ်ပိုင် ဒိုမိန်းဖြင့် ဘယ်နေရာကမဆို
+site.pageintegrate.anywhereatyourowndomain = ကိုယ်ပိုင် ဒိုမိန်းဖြင့် မည်သည့်နေရာမှမဆို
 
-site.pageintegrate.anywherethroughsolstoneme = { $slot-1 } မှတစ်ဆင့် ဘယ်နေရာကမဆို
+site.pageintegrate.anywherethroughsolstoneme = { $slot-1 } မှတစ်ဆင့် မည်သည့်နေရာမှမဆို
 
-site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }အတည်ပြုပါ။{ $slot-2 } ဘရောက်ဇာက သင့်ဂျာနယ်က ပေးသည့် စာမျက်နှာကို ဖွင့်သည်။ အေးဂျင့် ဘာမြင်နိုင်မလဲ ရွေးပါ (နောက်အပိုင်း)။ ကုဒ် ထည့်ပြီး ချိတ်ပါ။
+site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }အတည်ပြုပါ။{ $slot-2 } သင့်ဘရောက်ဇာက သင့်ဂျာနယ်မှ ပေးသည့် စာမျက်နှာကို ဖွင့်သည်။ အေးဂျင့် မြင်နိုင်မည့်အရာကို ရွေးချယ်ပါ (နောက်အပိုင်း)၊ ကုဒ် ထည့်ပြီး ချိတ်ဆက်ပါ။
 
-site.pageintegrate.ascriptonthejournalscomputer = ဂျာနယ် ကွန်ပျူတာပေါ်က script အတွက် သော့ သုံးပါ
+site.pageintegrate.ascriptonthejournalscomputer = ဂျာနယ်၏ ကွန်ပျူတာပေါ်ရှိ script အတွက် ကီး သုံးပါ
 
-site.pageintegrate.asignedinagentonlyworksat = လက်မှတ်ထိုးဝင်ထားသော အေးဂျင့်က တွဲချိတ်ခဲ့သည့် လမ်းကြောင်းမှာသာ အလုပ်လုပ်သည်။ { $slot-1 }အေးဂျင့်များ{ $slot-2 } ထဲမှာ လမ်းကြောင်းတစ်ခု ပိတ်လျှင် အဲဒီလမ်းကနေ သင့်ဂျာနယ်ဆီ ဘာမှ မရောက်ပါ။
+site.pageintegrate.asignedinagentonlyworksat = လက်မှတ်ထိုးဝင်ထားသော အေးဂျင့်က တွဲချိတ်ခဲ့သည့် လမ်းကြောင်းတွင်သာ အလုပ်လုပ်သည်။ { $slot-1 }အေးဂျင့်များ{ $slot-2 } ထဲတွင် လမ်းကြောင်းတစ်ခု ပိတ်လျှင် ထိုလမ်းကြောင်းမှ သင့်ဂျာနယ်ဆီသို့ မည်သည့်အရာမျှ မရောက်ပါ။
 
 site.pageintegrate.ataglance = တစ်ချက်ကြည့်
 
-site.pageintegrate.atoolthatneedsakindyou = ခွင့်မပေးထားသော အမျိုးအစား လိုသည့် ကိရိယာကို အေးဂျင့်၏ ကိရိယာစာရင်းမှာ ချန်ထားသည်
+site.pageintegrate.atoolthatneedsakindyou = ခွင့်မပေးထားသော အမျိုးအစား လိုသည့် ကိရိယာကို အေးဂျင့်၏ ကိရိယာစာရင်းမှ ချန်လှပ်ထားသည်
 
 site.pageintegrate.authorization = ခွင့်ပြုချက်
 
-site.pageintegrate.authorizewithpkces256andtheresource = { $slot-1 } ကို PKCE S256 နဲ့ ကာကွယ်ထားသော ရင်းမြစ် မက်တာဒေတာထဲက { $slot-2 } နဲ့ သုံးပါ။ အများသုံး client များသာ။ client လျှို့ဝှက်ချက် မပါပါ။
+site.pageintegrate.authorizewithpkces256andtheresource = { $slot-1 } ကို PKCE S256 နှင့် ကာကွယ်ထားသော ရင်းမြစ် မက်တာဒေတာထဲမှ { $slot-2 } နှင့်အတူ သုံးပါ။ အများသုံး client များသာ ဖြစ်ပြီး client လျှို့ဝှက်ချက် မပါပါ။
 
 site.pageintegrate.buildanintegration = ချိတ်ဆက်စနစ် တည်ဆောက်ရန်
 
-site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }မြင်နိုင်တာကို ပြောင်းပါ{ $slot-2 }၊ { $slot-3 }ခဏရပ်ပါ{ $slot-4 }၊ သော့ အမည်ပြောင်းပါ သို့မဟုတ် { $slot-5 }ချိတ်ဆက်မှု ဖြုတ်ပါ{ $slot-6 }။ လုပ်ဆောင်ချက် မှတ်တမ်းတွေ သင့်ဂျာနယ်ထဲမှာ ရှိသည်။ ဘယ်ကိရိယာကို ဘာနဲ့ ခေါ်ခဲ့လဲ၊ ဘယ်ရင်းမြစ်ကို ဘာနဲ့ ဖတ်ခဲ့လဲ၊ ဘယ်အချိန်၊ ဘယ်လို ပြီးခဲ့လဲ၊ ဘယ်ထည့်သွင်းချက်တွေ ပြန်ရခဲ့လဲဆိုတာကို လင့်ခ်အဖြစ် ထားပြီး မိတ္တူ မသိမ်းပါ။
+site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }မြင်နိုင်သည့်အရာကို ပြောင်းပါ{ $slot-2 }၊ { $slot-3 }ခေတ္တရပ်ပါ{ $slot-4 }၊ ကီး အမည်ပြောင်းပါ သို့မဟုတ် { $slot-5 }ချိတ်ဆက်မှု ဖြုတ်ပါ{ $slot-6 }။ ၎င်း၏ လုပ်ဆောင်ချက် (မည်သည့်ကိရိယာများကို ခေါ်ခဲ့ကြောင်း သို့မဟုတ် မည်သည့်ရင်းမြစ်များကို ဖတ်ခဲ့ကြောင်းနှင့် မည်သည့်တန်ဖိုးနှင့် ခေါ်ဖတ်ခဲ့ကြောင်း၊ မည်သည့်အချိန်တွင်၊ မည်သို့ ပြီးဆုံးခဲ့ကြောင်းနှင့် မည်သည့်ထည့်သွင်းချက်များ ပြန်ရခဲ့ကြောင်းကို မိတ္တူအဖြစ် မဟုတ်ဘဲ လင့်ခ်များအဖြစ်သာ) သည် သင့်ဂျာနယ်ထဲတွင် ရှိနေသည်။
 
-site.pageintegrate.changingyourmind = ရွေးထားတာ ပြောင်းခြင်း
+site.pageintegrate.changingyourmind = ရွေးချယ်ထားသည်ကို ပြောင်းလဲခြင်း
 
 site.pageintegrate.claudecode = { $slot-1 }
 
-site.pageintegrate.claudeontheweb = ဝက်ဘ်ပေါ်က { $slot-1 }
+site.pageintegrate.claudeontheweb = ဝဘ်ပေါ်ရှိ { $slot-1 }
 
 site.pageintegrate.codex = { $slot-1 }
 
 site.pageintegrate.connectanagent = အေးဂျင့် ချိတ်ဆက်ရန်
 
-site.pageintegrate.connectanagenttoyoursolstonejournal = MCP နဲ့ { $slot-1 } ဂျာနယ်ကို အေးဂျင့် ချိတ်ပါ။ သို့မဟုတ် ဂျာနယ်ပေါ်မှာ ချိတ်ဆက်စနစ် တည်ဆောက်ပါ။ ရနိုင်သော ကိရိယာများ၊ ပိုင်ရှင် ထိန်းချုပ်နိုင်တာနဲ့ ကုဒ်ရှိသောနေရာကို ကြည့်ပါ။
+site.pageintegrate.connectanagenttoyoursolstonejournal = MCP မှတစ်ဆင့် သင့် { $slot-1 } ဂျာနယ်သို့ အေးဂျင့်တစ်ခု ချိတ်ဆက်ပါ၊ သို့မဟုတ် ၎င်းပေါ်တွင် ချိတ်ဆက်စနစ် တည်ဆောက်ပါ။ ၎င်းပေးသည့် ကိရိယာများ၊ ပိုင်ရှင်အနေနှင့် သင် ထိန်းချုပ်နိုင်သည့်အရာများနှင့် ကုဒ် တည်ရှိသည့်နေရာ။
 
-site.pageintegrate.connectitfromthere = အဲဒီကနေ ချိတ်ပါ
+site.pageintegrate.connectitfromthere = ထိုနေရာမှ ချိတ်ဆက်ပါ
 
 site.pageintegrate.contentoperationidbothrequired = { $slot-1 }၊ { $slot-2 } (နှစ်ခုစလုံး လိုသည်)
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = သော့ ဖန်တီးပြီး လိုအပ်သည့် အသုံးပြုခွင့် ပေးပါ။ သော့အသစ်က နောက်ထပ် ခွင့်မပေးမချင်း ကိုယ်ပိုင် မှတ်စုတွေကိုသာ သုံးနိုင်သည်။
+site.pageintegrate.createakeythengrantitwhat = ကီး ဖန်တီးပြီး ၎င်းလိုအပ်သည့် ဝင်ရောက်အသုံးပြုခွင့်ကို ပေးပါ။ ကီးအသစ်သည် နောက်ထပ် ခွင့်မပေးမချင်း ကိုယ်ပိုင် မှတ်စုများကိုသာ သုံးနိုင်သည်။
 
 site.pageintegrate.default = မူလသတ်မှတ်ချက်
 
@@ -3432,49 +3432,49 @@ site.pageintegrate.discovery = အလိုအလျောက် ရှာဖွ
 
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
-site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = အသံမှ ကူးထားသည့်စာ အပိုင်းတစ်ခုစီမှာ { $slot-1 } လည်း ပါသည်။ ဘယ်ကလာလဲဆိုတာ ဂျာနယ်သုံး သတ်မှတ်ချက်အတိုင်း ပြသည်။ ဥပမာ "your mac · audio"။ အချိန်တူပြီး ရင်းမြစ်မတူသော အပိုင်းနှစ်ခုက သီးခြား အသံဖိုင်တွေ ဖြစ်သည်။ ရင်းမြစ် နှစ်ခု အမည်တူနိုင်လျှင် ဂျာနယ်က စက်အမည် သို့မဟုတ် နံပါတ် ထည့်ပေးသည်။ ရင်းမြစ်လင့်ခ်မှာလည်း ပါသည်။
+site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = အသံမှ ကူးထားသည့်စာ အပိုင်းတစ်ခုစီတွင် { $slot-1 } လည်း ပါဝင်သည်။ မည်သည့်နေရာမှ လာကြောင်းကို သင့်ဂျာနယ် သုံးသည့် စကားလုံးများအတိုင်း ဖော်ပြသည် (ဥပမာ "your mac · audio")။ အချိန်တူပြီး ရင်းမြစ်မတူသော အပိုင်းနှစ်ခုသည် သီးခြား အသံဖိုင်များ ဖြစ်သည်။ ရင်းမြစ် နှစ်ခု အမည်ချင်း တူညီနိုင်လျှင် ဂျာနယ်က စက်အမည် သို့မဟုတ် နံပါတ်တစ်ခု ထည့်ပေးသည်။ ရင်းမြစ်လင့်ခ်များတွင်လည်း ၎င်းပါဝင်သည်။
 
-site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }အစောပိုင်းအဆင့်။{ $slot-2 } သင့်ဂျာနယ် လုပ်ပုံနဲ့ မကိုက်တာ တွေ့ပါသလား။ { $slot-3 }အသိပေးပါ{ $slot-4 }။
+site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }အစောပိုင်းအဆင့်။{ $slot-2 } သင့်ဂျာနယ် လုပ်ဆောင်ပုံနှင့် မကိုက်ညီသည်ကို တွေ့ရှိပါသလား။ { $slot-3 }အသိပေးပါ{ $slot-4 }။
 
 site.pageintegrate.entities = မှတ်သားထားသည့် အရာများ
 
-site.pageintegrate.everycallischeckedagainwhenit = ခေါ်မှုတိုင်းကို ဝင်လာချိန်မှာ ထပ်စစ်သောကြောင့် အသုံးပြုခွင့် လျှော့ချမှုက ချက်ချင်း သက်ရောက်သည်
+site.pageintegrate.everycallischeckedagainwhenit = ခေါ်ဆိုမှုတိုင်းကို ဝင်ရောက်လာချိန်တွင် ထပ်မံစစ်ဆေးသောကြောင့် ဝင်ရောက်အသုံးပြုခွင့် လျှော့ချခြင်းသည် ချက်ချင်း သက်ရောက်သည်
 
-site.pageintegrate.everyconnectiongetsitsowngrantyou = ချိတ်ဆက်မှု တစ်ခုစီမှာ ကိုယ်ပိုင် အသုံးပြုခွင့် ရှိသည်။ အေးဂျင့်ကို အတည်ပြုချိန် ရွေးပါ။ နောက်မှ { $slot-1 }အေးဂျင့်များ{ $slot-2 } ထဲမှာ သို့မဟုတ် { $slot-3 } ကွပ်ကဲချက်များနဲ့ ပြောင်းနိုင်သည်။
+site.pageintegrate.everyconnectiongetsitsowngrantyou = ချိတ်ဆက်မှု တစ်ခုစီတွင် ကိုယ်ပိုင် ဝင်ရောက်အသုံးပြုခွင့် ရှိသည်။ အေးဂျင့်ကို အတည်ပြုချိန်တွင် ၎င်းကို ရွေးချယ်ပြီး နောက်မှ { $slot-1 }အေးဂျင့်များ{ $slot-2 } ထဲတွင် သို့မဟုတ် { $slot-3 } ကွန်မန်းများဖြင့် ပြောင်းလဲနိုင်သည်။
 
 site.pageintegrate.facets = ကဏ္ဍများ
 
-site.pageintegrate.forexamplewithtranscriptsonlylimitedto = ဥပမာ ကဏ္ဍနှစ်ခုသာ ဖတ်ခွင့်ရှိပြီး အသံမှ ကူးထားသည့်စာ သက်သက် ခွင့်ပေးထားလျှင် အေးဂျင့်က အောက်ပါအတိုင်း { $slot-1 } ရသည်။ ကဏ္ဍ တန်ဖိုးတွေက ဂျာနယ်ရဲ့ id များ ဖြစ်သည်။ အမည်များ မဟုတ်ပါ။
+site.pageintegrate.forexamplewithtranscriptsonlylimitedto = ဥပမာ အသံမှ ကူးထားသည့်စာသက်သက်သာ ဖြစ်ပြီး ကဏ္ဍနှစ်ခုသာ ကန့်သတ်ထားလျှင် အေးဂျင့်သည် { $slot-1 } ကို အောက်ပါအတိုင်း ရရှိသည်။ ကဏ္ဍတန်ဖိုးများသည် ထိုကဏ္ဍများအတွက် ဂျာနယ်၏ ID များ ဖြစ်ပြီး ၎င်းတို့၏ အမည်များ မဟုတ်ပါ။
 
 site.pageintegrate.geminicli = { $slot-1 }
 
-site.pageintegrate.grantswholejournalfacetskinds = အသုံးပြုခွင့်များ · ဂျာနယ်တစ်ခုလုံး၊ ကဏ္ဍများ၊ အမျိုးအစားများ
+site.pageintegrate.grantswholejournalfacetskinds = ဝင်ရောက်အသုံးပြုခွင့်များ · ဂျာနယ်တစ်ခုလုံး၊ ကဏ္ဍများ၊ အမျိုးအစားများ
 
-site.pageintegrate.howagrantshapeswhattheagent = အသုံးပြုခွင့်က အေးဂျင့် မြင်နိုင်တာကို သတ်မှတ်ပုံ
+site.pageintegrate.howagrantshapeswhattheagent = ဝင်ရောက်အသုံးပြုခွင့်က အေးဂျင့် မြင်နိုင်သည့်အရာကို သတ်မှတ်ပုံ
 
-site.pageintegrate.howlongitlasts = ဘယ်လောက်ကြာ အကျုံးဝင်သလဲ
+site.pageintegrate.howlongitlasts = မည်မျှကြာ အကျုံးဝင်သနည်း
 
-site.pageintegrate.howmuchofyourjournal = သင့်ဂျာနယ်ရဲ့ ဘယ်လောက်ကို ဖတ်နိုင်သလဲ
+site.pageintegrate.howmuchofyourjournal = သင့်ဂျာနယ်၏ မည်မျှကို ဖတ်နိုင်သနည်း
 
 site.pageintegrate.inputs = အဝင်တန်ဖိုးများ
 
-site.pageintegrate.integratewithsolstone = { $slot-1 } နဲ့ ချိတ်ဆက်အသုံးပြုရန်
+site.pageintegrate.integratewithsolstone = { $slot-1 } နှင့် ချိတ်ဆက်အသုံးပြုရန်
 
-site.pageintegrate.integratewithsolstoneconnectanagentover = { $slot-1 } နဲ့ ချိတ်ဆက်အသုံးပြုရန် · MCP နဲ့ အေးဂျင့် ချိတ်ပါ
+site.pageintegrate.integratewithsolstoneconnectanagentover = { $slot-1 } နှင့် ချိတ်ဆက်အသုံးပြုရန် · MCP မှတစ်ဆင့် အေးဂျင့် ချိတ်ဆက်ပါ
 
-site.pageintegrate.itsownnotes = ကိုယ်ပိုင် မှတ်စုများ
+site.pageintegrate.itsownnotes = ၎င်း၏ ကိုယ်ပိုင် မှတ်စုများ
 
-site.pageintegrate.journaltextinwhatthetoolsreturn = ကိရိယာတွေ ပြန်ပေးသည့် ဂျာနယ်စာသားထဲမှာ လင့်ခ်၊ ပုံ သို့မဟုတ် { $slot-1 } အမှတ်အသား ပါလျှင် Markdown escape သုံးသည်။ ရလဒ်၏ { $slot-2 } စာသားမှာလည်း လင့်ခ်၊ ပုံနဲ့ { $slot-3 } အကန့်အသတ် သင်္ကေတများကို { $slot-4 } escape အဖြစ် ရေးသည်။ { $slot-5 } က အေးဂျင့်ရဲ့ ကိုယ်ပိုင် မှတ်စုကို မူလရေးခဲ့သည့်အတိုင်း ပြန်ပေးသည်။
+site.pageintegrate.journaltextinwhatthetoolsreturn = ကိရိယာများ ပြန်ပေးသည့် ဂျာနယ်စာသားထဲတွင် လင့်ခ်၊ ပုံ သို့မဟုတ် { $slot-1 } အမှတ်အသား ပါဝင်လျှင် Markdown escape သုံးသည်။ ရလဒ်၏ { $slot-2 } စာသားတွင်လည်း လင့်ခ်၊ ပုံနှင့် { $slot-3 } အကန့်အသတ် သင်္ကေတများကို { $slot-4 } escape အဖြစ် ရေးသည်။ { $slot-5 } က သင့်အေးဂျင့်၏ ကိုယ်ပိုင် မှတ်စုများကို မူလရေးခဲ့သည့်အတိုင်း ပြန်ပေးသည်။
 
-site.pageintegrate.keysworkatthejournalsown = သော့တွေက ဂျာနယ်ရဲ့ ကိုယ်ပိုင် ကွန်ပျူတာပေါ်မှာနဲ့ { $slot-1 } မှတစ်ဆင့် အလုပ်လုပ်သည်။ wifi သို့မဟုတ် VPN နဲ့ ကိုယ်ပိုင်ဒိုမိန်း လမ်းကြောင်းတွေက လက်မှတ်ထိုးဝင်ထားသော အေးဂျင့်များကိုသာ လက်ခံသည်။ သော့တွေကို { $slot-2 } နဲ့ { $slot-3 }၊ အသုံးပြုခွင့်တွေကို { $slot-4 } / { $slot-5 } နဲ့ စီမံပါ။
+site.pageintegrate.keysworkatthejournalsown = ကီးများသည် ဂျာနယ်၏ ကိုယ်ပိုင် ကွန်ပျူတာပေါ်တွင်နှင့် { $slot-1 } မှတစ်ဆင့် အလုပ်လုပ်သည်။ wifi သို့မဟုတ် VPN နှင့် ကိုယ်ပိုင်ဒိုမိန်း လမ်းကြောင်းများက လက်မှတ်ထိုးဝင်ထားသော အေးဂျင့်များကိုသာ လက်ခံသည်။ ကီးများကို { $slot-2 } နှင့် { $slot-3 } တို့ဖြင့် စီမံပြီး ဝင်ရောက်အသုံးပြုခွင့်များကို { $slot-4 } / { $slot-5 } တို့ဖြင့် စီမံပါ။
 
 site.pageintegrate.limit = ကန့်သတ်ချက်
 
 site.pageintegrate.limits = ကန့်သတ်ချက်များ
 
-site.pageintegrate.listthefacetsthisconnectionmaysee = ဒီချိတ်ဆက်မှု မြင်ခွင့်ရှိသော ကဏ္ဍများကို စာရင်းပြသည်
+site.pageintegrate.listthefacetsthisconnectionmaysee = ဤချိတ်ဆက်မှု မြင်ခွင့်ရှိသော ကဏ္ဍများကို စာရင်းပြပါ
 
-site.pageintegrate.mcponwhicheverrouteyouturnon = ဖွင့်ထားသမျှ လမ်းကြောင်းမှာ { $slot-1 } ကို သုံးသည်။ ဂျာနယ်ရဲ့ ကိုယ်ပိုင် ကွန်ပျူတာပေါ်မှာ { $slot-2 } ကို သုံးပါ။
+site.pageintegrate.mcponwhicheverrouteyouturnon = သင် ဖွင့်ထားသည့် မည်သည့်လမ်းကြောင်းတွင်မဆို { $slot-1 } ကို သုံးသည်။ ဂျာနယ်၏ ကိုယ်ပိုင် ကွန်ပျူတာပေါ်တွင် { $slot-2 } ကို သုံးပါ။
 
 site.pageintegrate.n16peragentendafter30minutes = အေးဂျင့်တစ်ခုလျှင် 16 · မသုံးဘဲ မိနစ် 30 ကြာလျှင် ပိတ်သည်
 
@@ -3482,25 +3482,25 @@ site.pageintegrate.n200kb = 200 KB
 
 site.pageintegrate.n20notes65536bytes = မှတ်စု 20 ခု · 65,536 ဘိုက်
 
-site.pageintegrate.n256atonce64onthewifi = တစ်ကြိမ် 256 (wifi သို့မဟုတ် VPN နဲ့ ကိုယ်ပိုင်ဒိုမိန်း လမ်းကြောင်းများမှာ 64)
+site.pageintegrate.n256atonce64onthewifi = တစ်ကြိမ်လျှင် 256 (wifi သို့မဟုတ် VPN နှင့် ကိုယ်ပိုင်ဒိုမိန်း လမ်းကြောင်းများတွင် 64)
 
 site.pageintegrate.n32768bytes = 32,768 ဘိုက်
 
-site.pageintegrate.n8charactersoneuse10minutesone = အက္ခရာ 8 လုံး · တစ်ကြိမ်သုံး · 10 မိနစ် · လမ်းကြောင်းတစ်ခု · တစ်ကြိမ်မှာ ဖွင့်ထားသည့် ကုဒ်တစ်ခု
+site.pageintegrate.n8charactersoneuse10minutesone = အက္ခရာ 8 လုံး · တစ်ကြိမ်သုံး · 10 မိနစ် · လမ်းကြောင်းတစ်ခု · တစ်ကြိမ်လျှင် ဖွင့်ထားသည့် ကုဒ်တစ်ခု
 
 site.pageintegrate.needs = လိုအပ်သည်
 
-site.pageintegrate.nothing = ဘာမှမလို
+site.pageintegrate.nothing = မည်သည့်အရာမျှ မလို
 
-site.pageintegrate.oauth21hostedbythejournal = ဂျာနယ်က လည်ပတ်ပေးသော OAuth 2.1 (PKCE S256) သို့မဟုတ် script အတွက် ဖန်တီးထားသည့် သော့
+site.pageintegrate.oauth21hostedbythejournal = ဂျာနယ်က လည်ပတ်ပေးသော OAuth 2.1 (PKCE S256) သို့မဟုတ် script အတွက် သင် ဖန်တီးထားသည့် ကီး
 
-site.pageintegrate.off5yrtherelaypassesencrypted = ပိတ်ထားသည်။ $5/yr။ ကြားခံစနစ်က ကုဒ်ဝှက် ဘိုက်တွေကို ဖြတ်သန်းပေးပြီး လက်မှတ်အထောက်အထားကို ဂျာနယ်က သိမ်းထားသည်။
+site.pageintegrate.off5yrtherelaypassesencrypted = ပိတ်ထားသည်။ $5/yr။ ရီလေးက ကုဒ်ဝှက်ထားသည့် ဘိုက်များကို ဖြတ်သန်းပေးပြီး လက်မှတ်အထောက်အထားကို ဂျာနယ်က သိမ်းထားသည်။
 
-site.pageintegrate.offers = ရနိုင်တာ
+site.pageintegrate.offers = ရနိုင်သည့်အရာများ
 
-site.pageintegrate.offneedsalinuxserveryourun = ပိတ်ထားသည်။ အများသုံး IPv4 လိပ်စာ၊ SSH စီမံခန့်ခွဲသူ ဝင်ရောက်ခွင့်၊ ဖွင့်ထားသော port 443၊ A နဲ့ CAA မှတ်တမ်းတို့ ပါသည့် ကိုယ်တိုင် လည်ပတ်သော { $slot-1 } ဆာဗာ လိုသည်။ ဂျာနယ်က ကိုယ့်ဆာဗာဆီ ချိတ်ဆက်မှုနဲ့ ကိုယ့်လက်မှတ်အထောက်အထားကို ထိန်းထားသည်။
+site.pageintegrate.offneedsalinuxserveryourun = ပိတ်ထားသည်။ အများသုံး IPv4 လိပ်စာ၊ SSH စီမံခန့်ခွဲသူ ဝင်ရောက်ခွင့်၊ ဖွင့်ထားသော port 443၊ A နှင့် CAA မှတ်တမ်းတို့ ပါရှိသည့် သင်ကိုယ်တိုင် လည်ပတ်သော { $slot-1 } ဆာဗာ လိုအပ်သည်။ ဂျာနယ်က သင့်ဆာဗာဆီသို့ ချိတ်ဆက်မှုနှင့် ၎င်း၏ ကိုယ်ပိုင် လက်မှတ်အထောက်အထားကို ထိန်းသိမ်းထားသည်။
 
-site.pageintegrate.offusesacertificatefromyourjournal = ပိတ်ထားသည်။ ဂျာနယ်၏ ကိုယ်ပိုင် လက်မှတ်အထောက်အထား ထုတ်ပေးစနစ်မှ လက်မှတ်အထောက်အထား သုံးသည်။ အေးဂျင့်များ စာမျက်နှာမှာ ဒေါင်းလုဒ်လုပ်နိုင်သည်။
+site.pageintegrate.offusesacertificatefromyourjournal = ပိတ်ထားသည်။ သင့်ဂျာနယ်၏ ကိုယ်ပိုင် လက်မှတ်အထောက်အထား ထုတ်ပေးစနစ်မှ လက်မှတ်အထောက်အထားကို သုံးသည်။ ၎င်းကို အေးဂျင့်များ စာမျက်နှာတွင် ဒေါင်းလုဒ်လုပ်နိုင်သည်။
 
 site.pageintegrate.on = ဖွင့်ထားသည်
 
@@ -3508,15 +3508,15 @@ site.pageintegrate.onerecallpage = ပြန်ရှာသည့် စာမ�
 
 site.pageintegrate.onesavednote = သိမ်းထားသည့် မှတ်စုတစ်ခု
 
-site.pageintegrate.onthejournalscomputer = ဂျာနယ်၏ ကွန်ပျူတာပေါ်မှာ
+site.pageintegrate.onthejournalscomputer = ဂျာနယ်၏ ကွန်ပျူတာပေါ်တွင်
 
-site.pageintegrate.onthispage = ဤစာမျက်နှာပေါ်မှာ
+site.pageintegrate.onthispage = ဤစာမျက်နှာပေါ်တွင်
 
 site.pageintegrate.openconnections = ဖွင့်ထားသည့် ချိတ်ဆက်မှုများ
 
 site.pageintegrate.pairingcode = တွဲချိတ်ကုဒ်
 
-site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }အေးဂျင့် လည်ပတ်မည့်နေရာ ရွေးပါ။{ $slot-2 } သင့်ဂျာနယ်မှာ { $slot-3 }အေးဂျင့်များ{ $slot-4 } ကို ဖွင့်ပြီး { $slot-5 }အေးဂျင့် ချိတ်ဆက်ရန်{ $slot-6 } ကို ရွေးပါ။ လမ်းကြောင်းအလိုက် လိပ်စာ ကွာသည်။
+site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }အေးဂျင့် လည်ပတ်မည့်နေရာ ရွေးပါ။{ $slot-2 } သင့်ဂျာနယ်တွင် { $slot-3 }အေးဂျင့်များ{ $slot-4 } ကို ဖွင့်ပြီး { $slot-5 }အေးဂျင့် ချိတ်ဆက်ရန်{ $slot-6 } ကို ရွေးပါ။ လမ်းကြောင်းက လိပ်စာကို သတ်မှတ်သည်။
 
 site.pageintegrate.policy = မူဝါဒ
 
@@ -3524,13 +3524,13 @@ site.pageintegrate.protocol = ပရိုတိုကော
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }၊ { $slot-2 } / { $slot-3 } / { $slot-4 }၊ { $slot-5 }၊ { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = ဒီချိတ်ဆက်မှုရဲ့ ကိုယ်ပိုင် မှတ်စုတွေကို ပြန်ဖတ်ပါ။ အဟောင်းတွေပါ မတောင်းလျှင် သော့တစ်ခုစီအတွက် နောက်ဆုံးမှတ်စု ရသည်။ အားလုံး လှန်ကြည့်ရန် ရှာဖွေစကား မပေးပါနှင့်။
+site.pageintegrate.readbackthisconnectionsownnotes = ဤချိတ်ဆက်မှု၏ ကိုယ်ပိုင် မှတ်စုများကို ပြန်ဖတ်ပါ။ အစောပိုင်း ဗားရှင်းများကိုပါ မတောင်းဆိုလျှင် ကီးတစ်ခုစီ၏ နောက်ဆုံးမှတ်စုကို ရရှိသည်။ အားလုံး လှန်ကြည့်ရန် ရှာဖွေစကားလုံး မပေးပါနှင့်။
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = ကိုးကားချက် နောက်က စာရွက်စာတမ်း သို့မဟုတ် လုပ်ဆောင်ချက် မှတ်တမ်းကို ဖတ်ပါ။ တစ်ကြိမ် 12 ခုအထိ ဖတ်နိုင်သည်။ ရှည်သော မျက်နှာပြင်စာသား မှတ်တမ်းတွေက နောက်အပိုင်းအတွက် ကိုးကားချက် ပေးသည်။ ထည့်သွင်းထားသော ဓာတ်ပုံ သို့မဟုတ် မျက်နှာပြင်ပုံမှာ ပုံမိတ္တူအသေး ပါလာနိုင်သည်။
+site.pageintegrate.readthedocumentoractivityrecordbehind = ကိုးကားချက်တစ်ခု နောက်ရှိ စာရွက်စာတမ်း သို့မဟုတ် လုပ်ဆောင်ချက် မှတ်တမ်းကို ဖတ်ပါ၊ သို့မဟုတ် တစ်ကြိမ်လျှင် 12 ခုအထိ ဖတ်ပါ။ ရှည်လျားသော မျက်နှာပြင်စာသား မှတ်တမ်းများက နောက်အပိုင်းအတွက် ကိုးကားချက် ပေးသည်။ ထည့်သွင်းထားသော ဓာတ်ပုံ သို့မဟုတ် မျက်နှာပြင်ပုံတွင် ၎င်းပုံ၏ ပုံမိတ္တူအသေးတစ်ခု ပါလာနိုင်သည်။
 
 site.pageintegrate.readthesource = အရင်းကုဒ်ကို ဖတ်ပါ
 
-site.pageintegrate.readthesourcepassagesanactivityspans = လုပ်ဆောင်ချက်တစ်ခု ကျယ်ပြန့်သည့် မူရင်းစာပိုဒ်တွေကို စကားလုံးချင်း ဖတ်ပါ။ မူရင်းလင့်ခ်တွေ ပါသည်။
+site.pageintegrate.readthesourcepassagesanactivityspans = လုပ်ဆောင်ချက်တစ်ခု လွှမ်းခြုံသည့် မူရင်းစာပိုဒ်များကို မူရင်းလင့်ခ်များနှင့်အတူ စကားလုံးအတိအကျ ဖတ်ပါ
 
 site.pageintegrate.redirects = လိပ်စာလွှဲပြောင်းမှုများ
 
@@ -3538,15 +3538,15 @@ site.pageintegrate.registration = စာရင်းသွင်းခြင်�
 
 site.pageintegrate.requestbody = တောင်းဆိုချက် အဓိကစာသား
 
-site.pageintegrate.routeskeysandthesolstonejournalmcp = လမ်းကြောင်းများ၊ သော့များနဲ့ { $slot-1 } ကွပ်ကဲချက်များ
+site.pageintegrate.routeskeysandthesolstonejournalmcp = လမ်းကြောင်းများ၊ ကီးများနှင့် { $slot-1 } ကွန်မန်းများ
 
-site.pageintegrate.scopes = ခွင့်ပြုမှု အတိုင်းအတာများ
+site.pageintegrate.scopes = အကျုံးဝင်နယ်ပယ်များ
 
 site.pageintegrate.search = ရှာဖွေ
 
-site.pageintegrate.searchfindscalendareventsandanythingelse = ပြက္ခဒိန် ဖြစ်ရပ်များနဲ့ မည်သည့် ကဏ္ဍမှာမှ မပါသည့် ဂျာနယ်အရာတွေကို ဂျာနယ်တစ်ခုလုံး ဖတ်နိုင်သည့် ချိတ်ဆက်မှုအတွက်သာ ရှာတွေ့သည်။ ကဏ္ဍတချို့ကိုသာ မြင်နိုင်လျှင် ရှာဖွေမှုရလဒ်က { $slot-1 } မှာ အဲဒီလို ပြသည်။
+site.pageintegrate.searchfindscalendareventsandanythingelse = ပြက္ခဒိန် ဖြစ်ရပ်များနှင့် သင့်ဂျာနယ်ထဲမှ မည်သည့် ကဏ္ဍတွင်မျှ မပါဝင်သည့် အခြားမည်သည့်အရာကိုမဆို သင့်ဂျာနယ်တစ်ခုလုံးကို ဖတ်နိုင်သည့် ချိတ်ဆက်မှုတစ်ခုအတွက်သာ ရှာဖွေမှုက ရှာတွေ့သည်။ ချိတ်ဆက်မှုတစ်ခုက ကဏ္ဍအချို့ကိုသာ မြင်နိုင်လျှင် ၎င်း၏ ရှာဖွေမှုရလဒ်များက { $slot-1 } တွင် ထိုအတိုင်း ဖော်ပြသည်။
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = ဒီချိတ်ဆက်မှု မြင်ခွင့်ရှိတာကို ရှာပါ။ အသံဖိုင်ထဲမှ ပြောခဲ့သည့် စာကြောင်း၊ သိလျှင် အချိန်နဲ့ ပြောသူ၊ မျက်နှာပြင်စာသား၊ စကားဝိုင်းနဲ့ အလုပ်ချိန် အနှစ်ချုပ်၊ လုပ်ဆောင်ချက်၊ တွေ့ကြုံမှု၊ ထည့်သွင်းစာရွက်စာတမ်း၊ ပြက္ခဒိန် ဖြစ်ရပ်နဲ့ လူ၊ ပရောဂျက်အကြောင်း မှတ်စုများ။ ရှာဖွေစကားလုံး ပေးလျှင် အကိုက်ညီဆုံးက အရင်ပေါ်သည်။ အသံဖိုင်၊ မှတ်စု၊ ဓာတ်ပုံ၊ စာရွက်စာတမ်း သို့မဟုတ် မျက်နှာပြင်စာသား အပိုင်းတစ်ခုစီက အကိုက်ညီဆုံး တစ်ခုသာ ပြန်ပေးသည်။ တစ်နေ့စာကို စာရင်းပြရန် ရှာဖွေစကား မပေးပါနှင့်။
+site.pageintegrate.searchwhatthisconnectionmayseescreen = ဤချိတ်ဆက်မှု မြင်ခွင့်ရှိသည့်အရာကို ရှာပါ။ သင့်အသံဖိုင်များထဲမှ ပြောခဲ့သည့် စာကြောင်းများ (သိရှိလျှင် ၎င်းတို့၏ အချိန်နှင့် ပြောသူ ပါဝင်သည်)၊ မျက်နှာပြင်စာသား၊ စကားဝိုင်းနှင့် အလုပ်ချိန် အနှစ်ချုပ်များ၊ လုပ်ဆောင်ချက်များ၊ အတွေ့အကြုံများ၊ ထည့်သွင်းထားသည့် စာရွက်စာတမ်းများ၊ ပြက္ခဒိန် ဖြစ်ရပ်များနှင့် လူနှင့် ပရောဂျက်များအကြောင်း မှတ်စုများ ဖြစ်သည်။ ရှာဖွေစကားလုံးများ ပေးလျှင် အကိုက်ညီဆုံး ရလဒ်များ အရင်ပေါ်ပြီး အသံဖိုင်၊ မှတ်စု၊ ဓာတ်ပုံ၊ စာရွက်စာတမ်း သို့မဟုတ် မျက်နှာပြင်စာသား အပိုင်းတစ်ခုစီက အကိုက်ညီဆုံး တစ်ခုသာ ပြန်ပေးသည်။ တစ်နေ့တာတွင် ရှိသည်များကို စာရင်းပြရန် ရှာဖွေစကားလုံး မပေးပါနှင့်။
 
 site.pageintegrate.sessions = ဆက်ရှင်များ
 
@@ -3554,23 +3554,23 @@ site.pageintegrate.srcoauththewrittenreferencedocsmcp = { $slot-1 }src/oauth/{ $
 
 site.pageintegrate.srcpermissionsrs = src/permissions.rs
 
-site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slot-2 } · ကိရိယာကုဒ်ကို { $slot-3 }src/tools/{ $slot-4 } ထဲမှာ ကြည့်ပါ
+site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slot-2 } · { $slot-3 }src/tools/{ $slot-4 } ထဲရှိ ကိရိယာကုဒ်
 
 site.pageintegrate.theagentruns = အေးဂျင့် လည်ပတ်ရာနေရာ
 
-site.pageintegrate.theagentstooldescriptionsandinput = အေးဂျင့်ရဲ့ ကိရိယာ ဖော်ပြချက်နဲ့ အဝင် ပုံစံသတ်မှတ်ချက်တွေကို { $slot-1 }ကိရိယာ စာရင်း{ $slot-2 } မှ ရယူသည်။ { $slot-3 } ကို ခေါ်သောအခါ သင့်အေးဂျင့်က ရနိုင်သည့် ကိရိယာတွေကို မြင်ရသည်။
+site.pageintegrate.theagentstooldescriptionsandinput = အေးဂျင့်၏ ကိရိယာ ဖော်ပြချက်များနှင့် အဝင် ပုံစံသတ်မှတ်ချက်များကို { $slot-1 }ကိရိယာ စာရင်း{ $slot-2 } မှ ရယူသည်။ { $slot-3 } ကို ခေါ်ဆိုသောအခါ သင့်အေးဂျင့်က ရရှိနိုင်သည့် ကိရိယာများကို မြင်ရသည်။
 
-site.pageintegrate.thefacetandcategoryargumentsonlylist = { $slot-1 } နဲ့ { $slot-2 } အငြင်းကိန်းတွေမှာ ခွင့်ပေးထားတာပဲ စာရင်းပါသည်။ ဒါကြောင့် မဖတ်နိုင်သည့် ကဏ္ဍအကြောင်း အေးဂျင့်ကို မပြောပါ။
+site.pageintegrate.thefacetandcategoryargumentsonlylist = { $slot-1 } နှင့် { $slot-2 } ပါရာမီတာများတွင် သင် ခွင့်ပေးထားသည့်အရာများကိုသာ စာရင်းဖော်ပြထားသဖြင့် ၎င်းဖတ်မရသည့် ကဏ္ဍအကြောင်းကို အေးဂျင့်အား မည်သည့်အခါမျှ မပြောပါ
 
 site.pageintegrate.themcpserver = MCP ဆာဗာ
 
-site.pageintegrate.thentalktoitlikeanymcp = ပြီးလျှင် အခြား MCP ဆာဗာတွေလို ဆက်သွယ်ပါ။
+site.pageintegrate.thentalktoitlikeanymcp = ထို့နောက် အခြား မည်သည့် MCP ဆာဗာနှင့်မဆို တူညီစွာ ဆက်သွယ်ပါ။
 
-site.pageintegrate.theserverisopensourceifyou = ဆာဗာက အရင်းကုဒ်ဖွင့်ထားသည်။ ၎င်းနဲ့ ချိတ်ဆက်စနစ် တည်ဆောက်မည် သို့မဟုတ် သင့်အေးဂျင့်ကို နားလည်စေချင်လျှင် ဒီကနေ စပါ။
+site.pageintegrate.theserverisopensourceifyou = ဆာဗာသည် အရင်းကုဒ်ဖွင့်ထားသည်။ ၎င်းနှင့် ချိတ်ဆက်စနစ် တည်ဆောက်မည် သို့မဟုတ် သင့်အေးဂျင့်ကို နားလည်စေလိုလျှင် ဤနေရာမှ စတင်ပါ။
 
-site.pageintegrate.thetoolstheirschemasandhowa = ကိရိယာများ၊ ၎င်းတို့၏ ပုံစံသတ်မှတ်ချက်များနဲ့ အသုံးပြုခွင့်က ၎င်းတို့ကို စစ်ထုတ်ပုံ
+site.pageintegrate.thetoolstheirschemasandhowa = ကိရိယာများ၊ ၎င်းတို့၏ ပုံစံသတ်မှတ်ချက်များနှင့် ဝင်ရောက်အသုံးပြုခွင့်က ၎င်းတို့ကို စစ်ထုတ်ပုံ
 
-site.pageintegrate.tohaveyouragentreaditgive = သင့်အေးဂျင့်ကို ဖတ်စေချင်လျှင် ဒီစာကို ပေးပါ။ { $slot-1 }
+site.pageintegrate.tohaveyouragentreaditgive = သင့်အေးဂျင့်ကို ဖတ်ရှုစေလိုလျှင် ဤစာကို ပေးပါ။ { $slot-1 }
 
 site.pageintegrate.tokens = တိုကင်များ
 
@@ -3578,19 +3578,19 @@ site.pageintegrate.tool = ကိရိယာ
 
 site.pageintegrate.tools = ကိရိယာများ
 
-site.pageintegrate.transcripttimesusetherecordingdevices = အသံမှ ကူးထားသည့်စာရဲ့ အချိန်က ဖိုင်ကို ယူခဲ့သည့် စက်နာရီကို သုံးသည်။ စက် ဖော်ပြသည့် UTC ကွာခြားချက်က ဂျာနယ်နဲ့ မတူချိန် { $slot-1 } မှာ ကွာခြားချက်နဲ့ ရနိုင်လျှင် ဇုန်အမည်ကို ပြသည်။ အကွက် မပါလျှင် ကွာခြားချက်တူသည်၊ သို့မဟုတ် အသံဖိုင်မှာ သုံးနိုင်သည့် ဇုန်အချက်အလက် မရှိပါ။ မူရင်းလင့်ခ်များမှာလည်း အချက်အလက်တူ ပါသည်။
+site.pageintegrate.transcripttimesusetherecordingdevices = အသံမှ ကူးထားသည့်စာ၏ အချိန်များသည် အသံဖမ်းစက်၏ နာရီကို သုံးသည်။ ၎င်းဖော်ပြသည့် UTC ကွာခြားချက်သည် သင့်ဂျာနယ်နှင့် မတူညီသည့်အခါ { $slot-1 } တွင် ကွာခြားချက်နှင့် ရရှိနိုင်လျှင် ဇုန်အမည်ကို ဖော်ပြသည်။ အကွက် မပါဝင်လျှင် ကွာခြားချက်ချင်း တူညီသည်၊ သို့မဟုတ် အသံဖိုင်တွင် သုံးနိုင်သည့် ဇုန်အချက်အလက် မရှိပါ။ ရင်းမြစ်လင့်ခ်များတွင်လည်း အလားတူ အချက်အလက် ပါဝင်သည်။
 
 site.pageintegrate.typemcpchoosejournal = { $slot-1 } ရိုက်ပြီး journal ကို ရွေးပါ။
 
-site.pageintegrate.what = ဘာလဲ
+site.pageintegrate.what = မည်သည့်အရာနည်း
 
-site.pageintegrate.whatitis = ဘာလဲ
+site.pageintegrate.whatitis = မည်သည့်အရာ ဖြစ်သနည်း
 
 site.pageintegrate.whatkindsofmaterial = အကြောင်းအရာ အမျိုးအစားများ
 
 site.pageintegrate.whatyoucontrol = ထိန်းချုပ်နိုင်သည့်အရာများ
 
-site.pageintegrate.where = ဘယ်နေရာလဲ
+site.pageintegrate.where = မည်သည့်နေရာနည်း
 
 site.pageintegrate.whereitconnectsfrom = ချိတ်ဆက်လာသည့်နေရာ
 
@@ -3598,27 +3598,27 @@ site.pageintegrate.writes = ရေးသွင်းသည်
 
 site.pageintegrate.wrongcodes = ကုဒ်မှားခြင်း
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = အေးဂျင့်က သုံးနိုင်သည့် ကိရိယာများကို { $slot-1 } မှတစ်ဆင့် ရှာတွေ့ပါတယ်။ ဘယ်ကိရိယာတွေ ရနိုင်မလဲဆိုတာ ဂျာနယ်ဗားရှင်းနဲ့ ပေးထားသည့် ခွင့်ပြုချက်ပေါ် မူတည်ပါတယ်။ “needs” ဆိုသည်မှာ ကိရိယာတစ်ခု ရရှိဖို့ အရင်ခွင့်ပြုရမည့် အမျိုးအစားပါ။ ရက်စွဲပုံစံက { $slot-2 } သို့မဟုတ် { $slot-3 } ပါ။ ရှာဖွေမှုနဲ့ { $slot-4 } ကိရိယာများက { $slot-5 } ကို 1–100 အတွင်း လက်ခံပြီး ပြန်ဖော်ထုတ်မှုက 1–20 ကို သုံးပါတယ်။
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = သင့်အေးဂျင့်က ရရှိနိုင်သည့် ကိရိယာများကို { $slot-1 } မှတစ်ဆင့် ရှာဖွေတွေ့ရှိသည်။ မည်သည့်ကိရိယာများ ရရှိနိုင်မည်နည်းဟူသည်မှာ သင့်ဂျာနယ်ဗားရှင်းနှင့် ဝင်ရောက်အသုံးပြုခွင့်ပေါ်တွင် မူတည်သည်။ "လိုအပ်သည်" ဆိုသည်မှာ ကိရိယာတစ်ခု ရရှိရန် ဦးစွာ ခွင့်ပြုပေးရမည့် အမျိုးအစား ဖြစ်သည်။ ရက်စွဲများသည် { $slot-2 } သို့မဟုတ် { $slot-3 } ဖြစ်သည်။ ရှာဖွေမှုနှင့် { $slot-4 } ကိရိယာများသည် { $slot-5 } ကို 1–100 အတွင်း လက်ခံပြီး ပြန်ရှာမှုက 1–20 ကို သုံးသည်။
 
 site.pageintegrate.yourchoices = ရွေးချယ်နိုင်သည့်အရာများ
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = ဂျာနယ်က MCP ဆာဗာတစ်ခု လည်ပတ်စေပါတယ်။ ဒီစာမျက်နှာမှာ အေးဂျင့်ချိတ်ဆက်ပုံနဲ့ ဂျာနယ်ပေါ်မှာ တစ်ခုခု တည်ဆောက်ပုံ၊ ရနိုင်သည့်အရာများ၊ ပိုင်ရှင်အနေနဲ့ ထိန်းချုပ်နိုင်သည့်အရာများနဲ့ ကုဒ်ရှိရာနေရာကို ဖော်ပြထားပါတယ်။
+site.pageintegrate.yourjournalrunsanmcpserverthis = သင့်ဂျာနယ်က MCP ဆာဗာတစ်ခုကို လည်ပတ်ပေးသည်။ ဤစာမျက်နှာတွင် ၎င်းသို့ အေးဂျင့်တစ်ခု ချိတ်ဆက်ပုံ သို့မဟုတ် ၎င်းပေါ်တွင် တစ်ခုခု တည်ဆောက်ပုံ၊ ၎င်းပေးစွမ်းနိုင်သည့်အရာများ၊ ပိုင်ရှင်အနေနှင့် သင် ထိန်းချုပ်နိုင်သည့်အရာများနှင့် ကုဒ် တည်ရှိရာနေရာတို့ကို ဖော်ပြထားသည်။
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = အသံမှ ကူးထားသည့်စာများနဲ့ ကဏ္ဍများ အပါအဝင် ဂျာနယ်တစ်ခုလုံး
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = အသံမှ ကူးထားသည့်စာများနှင့် ကဏ္ဍများ အပါအဝင် သင့်ဂျာနယ်တစ်ခုလုံး
 
-site.pagephone.androidsourceongithub = { $slot-1 } အရင်းကုဒ်ကို { $slot-2 } မှာ ကြည့်ပါ။
+site.pagephone.androidsourceongithub = { $slot-1 } အရင်းကုဒ်ကို { $slot-2 } တွင် ကြည့်ပါ
 
-site.pagephone.freeongoogleplayneedsandroid8 = { $slot-1 } မှာ အခမဲ့ရပါတယ်။ { $slot-2 } 8.0 နှင့်အထက် လိုပါတယ်။ ဖုန်းမှာ { $slot-3 } မရှိဘူးလား။ { $slot-4 }လက်မှတ်ထိုးထားသည့် အက်ပ်ကို ကျွန်ုပ်တို့ထံမှ ဒေါင်းလုဒ်လုပ်ပါ{ $slot-5 }။
+site.pagephone.freeongoogleplayneedsandroid8 = { $slot-1 } တွင် အခမဲ့ ရနိုင်သည်။ { $slot-2 } 8.0 နှင့် နောက်ပိုင်း လိုအပ်သည်။ သင့်ဖုန်းတွင် { $slot-3 } မရှိပါသလား။ { $slot-4 }ကျွန်ုပ်တို့ထံမှ လက်မှတ်ထိုးထားသည့် အက်ပ်ကို ဒေါင်းလုဒ်လုပ်ပါ{ $slot-5 }။
 
-site.pagephone.iphonesourceongithub = { $slot-1 } အရင်းကုဒ်ကို { $slot-2 } မှာ ကြည့်ပါ။
+site.pagephone.iphonesourceongithub = { $slot-1 } အရင်းကုဒ်ကို { $slot-2 } တွင် ကြည့်ပါ
 
-site.pagephone.oniphoneandipadgetthesolstone = { $slot-1 } နဲ့ { $slot-2 } အတွက် { $slot-3 } အက်ပ်ကို { $slot-4 } မှာ ရယူပါ။ { $slot-5 } အတွက် { $slot-6 } မှာ ရယူပါ။
+site.pagephone.oniphoneandipadgetthesolstone = { $slot-1 } နှင့် { $slot-2 } တို့တွင် { $slot-3 } အက်ပ်ကို { $slot-4 } မှ ရယူပါ။ { $slot-5 } တွင် { $slot-6 } မှ ရယူပါ။
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } က အရင်းကုဒ်ဖွင့်ထားပါတယ်။ ကုဒ်ကို ဖတ်ပြီး ကိုယ်တိုင် လည်ပတ်စေကာ ပြောထားသမျှကို စစ်ဆေးကြည့်ပါ။ အသုံးပြုမှုဆိုင်ရာ အချက်အလက်ပေးပို့ခြင်း၊ ခွဲခြမ်းစိတ်ဖြာမှု ဝန်ဆောင်မှုပေးသူနဲ့ အပြုအမူ ခြေရာခံခြင်း မရှိပါ။ { $slot-2 } က အပ်ဒိတ်များ၊ မော်ဒယ်များနဲ့ ကိရိယာများကို ရယူဖို့အတွက်သာ ကိုယ်တိုင် အပြင်ဘက်ကို ဆက်သွယ်ပါတယ်။ အဲဒီဆက်သွယ်မှုမှာ မည်သည့်ဝဘ်ဆိုက်ကိုမဆို ဝင်ကြည့်သလို မှတ်တမ်းမျိုး ကျန်ခဲ့ပါတယ်။
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } သည် အရင်းကုဒ်ဖွင့်ထားသည်။ ကုဒ်ကို ဖတ်ရှုပြီး ကိုယ်တိုင် လည်ပတ်စေကာ ပြောဆိုချက်တိုင်းကို စစ်ဆေးအတည်ပြုပါ။ အဝေးမှ စနစ်တိုင်းတာမှု၊ အသုံးပြုမှုစာရင်းအင်း ရောင်းချသူနှင့် အပြုအမူ ခြေရာခံမှု မရှိပါ။ { $slot-2 } ကိုယ်တိုင်က ၎င်း၏ အပ်ဒိတ်များ၊ မော်ဒယ်များနှင့် ကိရိယာများကို ရယူရန်အတွက်သာ ပြင်ပသို့ ဆက်သွယ်ပြီး ထိုသို့ ဆက်သွယ်ရာတွင် မည်သည့်ဝဘ်ဆိုက်ကိုမဆို ဝင်ကြည့်သည့်အခါ ကျန်သည့် အမျိုးအစားတူ မှတ်တမ်းများ ကျန်ရှိသည်။
 
 site.pagephone.whattheappneeds = အက်ပ်အတွက် လိုအပ်ချက်များ
 
-site.pagephone.youdonthavetotakeour = ကျွန်ုပ်တို့ ပြောတာကို ယုံရုံနဲ့ မဆုံးဖြတ်ရပါဘူး။
+site.pagephone.youdonthavetotakeour = ကျွန်ုပ်တို့ ပြောသည့်စကားကိုသာ ယုံကြည်နေရန် မလိုပါ
 
 site.releases.androidappreleases = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များ
 
@@ -3642,11 +3642,11 @@ site.releases.articlethesolstoneappforwindows = { $slot-2 } အတွက် { $s
 
 site.releases.getthewatchapp = နာရီအက်ပ်ကို ရယူရန် →
 
-site.releases.installthesolstoneappforlinux = { $slot-2 } အတွက် { $slot-1 } အက်ပ် ထည့်သွင်းပါ။
+site.releases.installthesolstoneappforlinux = { $slot-2 } အတွက် { $slot-1 } အက်ပ်ကို ထည့်သွင်းပါ
 
-site.releases.introandroid = ဒါတွေက { $slot-1 } အက်ပ်ရဲ့ ရင်းမြစ်တွေ၊ တွဲချိတ်ပုံနဲ့ ဂျာနယ်ကို ဆက်သွယ်ပုံမှာ အက်ပ်ကိုယ်တိုင် ပြောင်းလဲထားတဲ့အချက်တွေပါ။ အက်ပ်ကို { $slot-3 } မှာ ရနိုင်ပါတယ်။ ကျွန်ုပ်တို့ထံမှ လက်မှတ်ထိုးထားသည့် မိတ္တူက သူ့ဘာသာသူ အပ်ဒိတ် မလုပ်ပါ။ လတ်တလော ဗားရှင်းကို { $slot-5 }ဒေါင်းလုဒ် စာမျက်နှာ{ $slot-6 }မှာ အမြဲ ရယူနိုင်ပါတယ်။
+site.releases.introandroid = ဤသည်တို့မှာ { $slot-1 } အက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (၎င်း၏ ရင်းမြစ်များ၊ တွဲချိတ်ပုံနှင့် သင့်ဂျာနယ်သို့ ဆက်သွယ်ပုံ) ဖြစ်သည်။ အက်ပ်ကို { $slot-3 } တွင် ရရှိနိုင်သည်။ ကျွန်ုပ်တို့ထံမှ လက်မှတ်ထိုးထားသည့် မိတ္တူသည် အလိုအလျောက် အပ်ဒိတ် မလုပ်ပါ၊ ထို့ကြောင့် { $slot-5 }၎င်း၏ ဒေါင်းလုဒ် စာမျက်နှာ{ $slot-6 } တွင် လတ်တလော ဗားရှင်း အမြဲ ရှိသည်။
 
-site.releases.introwear = နာရီအက်ပ်မှာ ပြောင်းလဲထားသည့်အချက်များ။ { $slot-3 } ဖုန်းမှာ { $slot-2 } အက်ပ် လိုပါတယ်။ အက်ပ်နှစ်ခုလုံးကို { $slot-5 } မှာ ရယူပါ သို့မဟုတ် { $slot-6 }ကျွန်ုပ်တို့ထံမှ တိုက်ရိုက်{ $slot-7 } ဒေါင်းလုဒ်လုပ်ပါ။ Play က မိတ္တူနဲ့ တိုက်ရိုက်ရယူထားသည့် မိတ္တူတို့ အချင်းချင်း ချိတ်ဆက်လို့ မရပါ။ နာရီနဲ့ ချိတ်ဆက်ဖို့ ဖုန်းမှာ { $slot-5 } ဝန်ဆောင်မှုများ လိုပါတယ်။ တိုက်ရိုက်ရယူထားသည့် မိတ္တူက သူ့ဘာသာသူ အပ်ဒိတ် မလုပ်ပါ။
+site.releases.introwear = နာရီအက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ ဖြစ်သည်။ သင့် { $slot-3 } ဖုန်းတွင် { $slot-2 } အက်ပ် လိုအပ်သည်။ နှစ်ခုလုံးကို { $slot-5 } မှ ရယူပါ၊ သို့မဟုတ် နှစ်ခုလုံးကို { $slot-6 }ကျွန်ုပ်တို့ထံမှ တိုက်ရိုက်{ $slot-7 } ဒေါင်းလုဒ်လုပ်ပါ။ Play မိတ္တူနှင့် တိုက်ရိုက်ရယူထားသည့် မိတ္တူတို့သည် ချိတ်ဆက်၍ မရပါ။ နာရီနှင့် ချိတ်ဆက်ရန် သင့်ဖုန်းတွင် { $slot-5 } ဝန်ဆောင်မှုများ လိုအပ်သည်။ တိုက်ရိုက်ရယူထားသည့် မိတ္တူသည် အလိုအလျောက် အပ်ဒိတ် မလုပ်ပါ။
 
 site.releases.iphoneappreleases = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များ
 
@@ -3692,57 +3692,57 @@ site.releases.monthoctober = အောက်တိုဘာ
 
 site.releases.monthseptember = စက်တင်ဘာ
 
-site.releases.releasenotesforthejournalonmac = mac ပေါ်က ဂျာနယ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ဂျာနယ်ဟာ သီးခြားအက်ပ်တစ်ခုပါ။ { $slot-1 } အက်ပ် လက်ခံသမျှ ရောက်လာတဲ့ မှတ်ဉာဏ်နေရာပါ။
+site.releases.releasenotesforthejournalonmac = mac ပေါ်ရှိ ဂျာနယ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ ဂျာနယ်သည် သီးခြားအက်ပ်တစ်ခု ဖြစ်ပြီး { $slot-1 } အက်ပ် လက်ခံသမျှ ရောက်လာသည့် မှတ်ဉာဏ်နေရာ ဖြစ်သည်။
 
-site.releases.releasenotesforthesolstoneandroidapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ တွဲချိတ်ခြင်းနဲ့ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိခြင်းဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstoneandroidapp = { $slot-1 } { $slot-2 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ တွဲချိတ်ခြင်းနှင့် ထပ်တူညှိခြင်းဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.releasenotesforthesolstoneappfor = mac အတွက် { $slot-1 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းကိရိယာ၊ မီနူးဘား၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်ဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstoneappfor = mac အတွက် { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ ထည့်သွင်းပရိုဂရမ်၊ မီနူးဘား၊ ဆက်တင်များနှင့် အလိုအလျောက် အပ်ဒိတ်ဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.releasenotesforthesolstoneappforx0be66cb8 = { $slot-2 } အတွက် { $slot-1 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း။
+site.releases.releasenotesforthesolstoneappforx0be66cb8 = { $slot-2 } အတွက် { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း။
 
-site.releases.releasenotesforthesolstoneappon = { $slot-2 } နဲ့ { $slot-3 } ပေါ်က { $slot-1 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ တွဲချိတ်ခြင်းနဲ့ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိခြင်းဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstoneappon = { $slot-2 } နှင့် { $slot-3 } ပေါ်ရှိ { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ တွဲချိတ်ခြင်းနှင့် ထပ်တူညှိခြင်းဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းမှု၊ { $slot-3 } ဝန်ဆောင်မှု၊ ဒက်စတော့ပ်နဲ့ ပေါင်းစပ်မှု၊ တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိမှုဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ ထည့်သွင်းမှု၊ { $slot-3 } ဝန်ဆောင်မှု၊ ဒက်စတော့နှင့် ပေါင်းစပ်မှု၊ ထပ်တူညှိမှုဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } အက်ပ်ဗားရှင်းအသစ်တွေအကြောင်း ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ထည့်သွင်းကိရိယာ၊ စနစ်သင်္ကေတနေရာ၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်ဆိုင်ရာ ပြောင်းလဲမှုများ။
+site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } အက်ပ် ဗားရှင်းအသစ်များအကြောင်း ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ ထည့်သွင်းပရိုဂရမ်၊ စနစ်အိုင်ကွန်တန်း၊ ဆက်တင်များနှင့် အလိုအလျောက် အပ်ဒိတ်ဆိုင်ရာ ပြောင်းလဲမှုများ။
 
-site.releases.seeandroidappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } မှာ ကြည့်ရန် →
+site.releases.seeandroidappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } တွင် ကြည့်ရန် →
 
-site.releases.seeiphoneappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } မှာ ကြည့်ရန် →
+site.releases.seeiphoneappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } တွင် ကြည့်ရန် →
 
-site.releases.seejournalappreleasesongithub = ဂျာနယ်အက်ပ် ဗားရှင်းအသစ်များကို { $slot-1 } မှာ ကြည့်ရန် →
+site.releases.seejournalappreleasesongithub = ဂျာနယ်အက်ပ် ဗားရှင်းအသစ်များကို { $slot-1 } တွင် ကြည့်ရန် →
 
-site.releases.seejournalreleasesongithub = ဂျာနယ် ဗားရှင်းအသစ်များကို { $slot-1 } မှာ ကြည့်ရန် →
+site.releases.seejournalreleasesongithub = ဂျာနယ် ဗားရှင်းအသစ်များကို { $slot-1 } တွင် ကြည့်ရန် →
 
-site.releases.seelinuxappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } မှာ ကြည့်ရန် →
+site.releases.seelinuxappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } တွင် ကြည့်ရန် →
 
-site.releases.seemacappreleasesongithub = mac အက်ပ် ဗားရှင်းအသစ်များကို { $slot-1 } မှာ ကြည့်ရန် →
+site.releases.seemacappreleasesongithub = mac အက်ပ် ဗားရှင်းအသစ်များကို { $slot-1 } တွင် ကြည့်ရန် →
 
-site.releases.seewearosappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } မှာ ကြည့်ရန် →
+site.releases.seewearosappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } တွင် ကြည့်ရန် →
 
-site.releases.seewindowsappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } မှာ ကြည့်ရန် →
+site.releases.seewindowsappreleasesongithub = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များကို { $slot-2 } တွင် ကြည့်ရန် →
 
-site.releases.storemarks = Apple နဲ့ Apple အမှတ်တံဆိပ်ပုံဟာ အမေရိကန်နှင့် အခြားနိုင်ငံများမှာ မှတ်ပုံတင်ထားသည့် Apple Inc. ရဲ့ ကုန်အမှတ်တံဆိပ်တွေပါ။ { $slot-1 } ဟာ Apple Inc. ရဲ့ ဝန်ဆောင်မှုအမှတ်တံဆိပ်ပါ။ { $slot-2 } နဲ့ { $slot-3 } အမှတ်တံဆိပ်ပုံဟာ Google LLC ရဲ့ ကုန်အမှတ်တံဆိပ်တွေပါ။
+site.releases.storemarks = Apple နှင့် Apple လိုဂိုတို့သည် U.S. နှင့် အခြားနိုင်ငံများတွင် မှတ်ပုံတင်ထားသည့် Apple Inc. ၏ ကုန်အမှတ်တံဆိပ်များဖြစ်သည်။ { $slot-1 } သည် Apple Inc. ၏ ဝန်ဆောင်မှုအမှတ်တံဆိပ် ဖြစ်သည်။ { $slot-2 } နှင့် { $slot-3 } လိုဂိုတို့သည် Google LLC ၏ ကုန်အမှတ်တံဆိပ်များ ဖြစ်သည်။
 
-site.releases.thesearetheiphoneappsown = ဒါတွေက { $slot-1 } အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ တွဲချိတ်ပုံ၊ ဂျာနယ်မြင်ကွင်း၊ ဖုန်းမှာ စောင့်ဆိုင်းဆဲအရာတွေနဲ့ { $slot-2 } တို့ ပါဝင်ပါတယ်။ { $slot-3 } မှာ အက်ပ်ကို { $slot-4 } အမည်နဲ့ ရရှိနိုင်ပါတယ်။ ဗားရှင်းအသစ်တွေကို စမ်းသပ်သူတွေဆီ { $slot-5 } ကနေ အရင်ရောက်ပါတယ်။ ဒီမှာ နောက်ဆုံးဖော်ပြထားတာတွေက { $slot-6 } မှာ ရနေတာထက် စောနေနိုင်ပါတယ်။
+site.releases.thesearetheiphoneappsown = ဤသည်တို့မှာ { $slot-1 } အက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (တွဲချိတ်ပုံ၊ ဂျာနယ်မြင်ကွင်း၊ သင့်ဖုန်းတွင် စောင့်ဆိုင်းနေသေးသည့်အရာများနှင့် { $slot-2 }) ဖြစ်သည်။ { $slot-3 } တွင် အက်ပ်ကို { $slot-4 } အမည်ဖြင့် ရရှိနိုင်သည်။ ဗားရှင်းအသစ်များသည် စမ်းသပ်သူများထံ { $slot-5 } မှတစ်ဆင့် ဦးစွာ ရောက်ရှိသဖြင့် ဤနေရာရှိ နောက်ဆုံးမှတ်စုများသည် { $slot-6 } တွင် ရှိနေသည်ထက် စောနေနိုင်သည်။
 
-site.releases.thesearethejournalsownchanges = ဒါတွေက mac ပေါ်က ဂျာနယ်၊ ဂျာနယ်ဝင်းဒိုးနဲ့ ဂျာနယ်အပ်ဒိတ်တွေမှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။
+site.releases.thesearethejournalsownchanges = ဤသည်တို့မှာ mac ပေါ်ရှိ ဂျာနယ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (သင့်ဂျာနယ်၊ ၎င်း၏ ဝင်းဒိုးနှင့် ၎င်း၏ အပ်ဒိတ်များ) ဖြစ်သည်။
 
-site.releases.thesearethelinuxappsown = ဒါတွေက { $slot-1 } အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းပုံ၊ { $slot-2 } ဝန်ဆောင်မှု၊ ဒက်စတော့ပ်နဲ့ ပေါင်းစပ်ပုံ၊ ဂျာနယ်ဆီ ဆက်သွယ်ပုံတို့ ပါဝင်ပါတယ်။ { $slot-3 } အက်ပ်က { $slot-4 } ဒက်စတော့ပ်ပေါ်မှာ လည်ပတ်ပါတယ်။
+site.releases.thesearethelinuxappsown = ဤသည်တို့မှာ { $slot-1 } အက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (ထည့်သွင်းပုံ၊ { $slot-2 } ဝန်ဆောင်မှု၊ ဒက်စတော့နှင့် ပေါင်းစပ်ပုံ၊ သင့်ဂျာနယ်သို့ ဆက်သွယ်ပုံ) ဖြစ်သည်။ { $slot-3 } အက်ပ်သည် သင့် { $slot-4 } ဒက်စတော့ပေါ်တွင် လည်ပတ်သည်။
 
-site.releases.thesearethemacappsown = ဒါတွေက mac အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းကိရိယာ၊ မီနူးဘား၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်တို့ ပါဝင်ပါတယ်။ { $slot-1 } အက်ပ်က mac ပေါ်မှာ လည်ပတ်ပါတယ်။
+site.releases.thesearethemacappsown = ဤသည်တို့မှာ mac အက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (ထည့်သွင်းပရိုဂရမ်၊ မီနူးဘား၊ ဆက်တင်များနှင့် အလိုအလျောက် အပ်ဒိတ်) ဖြစ်သည်။ { $slot-1 } အက်ပ်သည် သင့် mac ပေါ်တွင် လည်ပတ်သည်။
 
-site.releases.thesearethewindowsappsown = ဒါတွေက { $slot-1 } အက်ပ်မှာ ပြောင်းလဲထားတဲ့အချက်တွေပါ။ ထည့်သွင်းကိရိယာ၊ စနစ်သင်္ကေတနေရာ၊ ဆက်တင်များနဲ့ အလိုအလျောက် အပ်ဒိတ်တို့ ပါဝင်ပါတယ်။ { $slot-2 } အက်ပ်က { $slot-3 } PC ပေါ်မှာ လည်ပတ်ပါတယ်။
+site.releases.thesearethewindowsappsown = ဤသည်တို့မှာ { $slot-1 } အက်ပ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ (ထည့်သွင်းပရိုဂရမ်၊ စနစ်အိုင်ကွန်တန်း၊ ဆက်တင်များနှင့် အလိုအလျောက် အပ်ဒိတ်) ဖြစ်သည်။ { $slot-2 } အက်ပ်သည် သင့် { $slot-3 } PC ပေါ်တွင် လည်ပတ်သည်။
 
-site.releases.unavailable = ဗားရှင်းအသစ်များအကြောင်းကို လောလောဆယ် ကြည့်လို့ မရပါ။ { $link }
+site.releases.unavailable = ဗားရှင်းအသစ်များအကြောင်းကို ယာယီ မရနိုင်ပါ။ { $link }
 
 site.releases.wearosappreleases = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များ
 
 site.releases.wearosappreleasessolstone = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များ · { $slot-2 }
 
-site.releases.whatsnewinthejournalin = ဂျာနယ်မှာ ဘာအသစ်ပါလဲဆိုတာ ရိုးရိုးစကားနဲ့ ရှင်းပြထားပါတယ်။ ဂျာနယ်ဟာ မှတ်ဉာဏ်ပါ။ သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။
+site.releases.whatsnewinthejournalin = ဂျာနယ်တွင် အသစ်ပါဝင်လာသည့်အရာများကို ရိုးရိုးစကားဖြင့် ရှင်းပြထားသည်။ ဂျာနယ်သည် မှတ်ဉာဏ် ဖြစ်သည်။ သင့်ဂျာနယ်သည် အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းသာ ပိုင်ဆိုင်ပါသည်။
 
-site.releases.whatsnewinthejournalnewest = ဂျာနယ်မှာ ပါဝင်လာသည့်အရာများကို နောက်ဆုံးထွက်တာကစပြီး ဖော်ပြထားပါတယ်။ ကိုယ်တိုင် ရွေးထားတဲ့ ကွန်ပျူတာပေါ်က ဂျာနယ်ဟာ မှတ်ဉာဏ်ပါ။ ပြောင်းလဲမှုတွေက ဂျာနယ်ကိုယ်တိုင်မှာ ပြောင်းထားတာတွေပါ။
+site.releases.whatsnewinthejournalnewest = ဂျာနယ်တွင် အသစ်ပါဝင်လာသည့်အရာများကို နောက်ဆုံးထွက်ရှိသည်မှစ၍ ဖော်ပြထားသည်။ ဂျာနယ်သည် သင်ရွေးချယ်ထားသော ကွန်ပျူတာပေါ်ရှိ မှတ်ဉာဏ် ဖြစ်သည် — ဤသည်တို့မှာ ဂျာနယ်၏ ကိုယ်ပိုင် ပြောင်းလဲချက်များ ဖြစ်သည်။
 
 site.releases.windowsappreleases = { $slot-1 } အက်ပ် ဗားရှင်းအသစ်များ
 
@@ -3764,11 +3764,11 @@ site.releasestreams.wearosapp = { $slot-1 } အက်ပ်
 
 site.releasestreams.windowsapp = { $slot-1 } အက်ပ်
 
-site.releasetemplate.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။ { $slot-2 } ဟာ { $slot-3 } ရဲ့ ကုန်အမှတ်တံဆိပ်ပါ။{ $slot-4 }
+site.releasetemplate.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · သင့်ဂျာနယ်သည် အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းသာ ပိုင်ဆိုင်ပါသည်။ { $slot-2 } သည် { $slot-3 } ၏ ကုန်အမှတ်တံဆိပ် ဖြစ်သည်။{ $slot-4 }
 
 site.releasetemplate.releasehistory = ဗားရှင်းမှတ်တမ်း
 
-site.skill.fetchtheinstallguideandfollowit = ထည့်သွင်းလမ်းညွှန်ကို ရယူပြီး တစ်ဆင့်ချင်း လိုက်လုပ်ပါ။
+site.skill.fetchtheinstallguideandfollowit = ထည့်သွင်းလမ်းညွှန်ကို ရယူပြီး တစ်ဆင့်ချင်း လိုက်နာလုပ်ဆောင်ပါ။
 
 site.skill.instructions = ညွှန်ကြားချက်များ
 
@@ -3778,67 +3778,67 @@ site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } ဟာ public benefit
 
 site.skill.solstoneinstallation = { $slot-1 } ထည့်သွင်းခြင်း
 
-site.skill.theguidecoversplatformsprerequisitesinstallationse = လမ်းညွှန်မှာ သုံးနိုင်သည့် စနစ်များ၊ ကြိုတင်လိုအပ်ချက်များ၊ ထည့်သွင်းပုံ၊ ပြင်ဆင်သတ်မှတ်ပုံ၊ ဝန်ဆောင်မှု အလုပ်လုပ်ကြောင်း စစ်ဆေးပုံ၊ အခြားစက်များပေါ် { $slot-1 } အက်ပ် ထည့်သွင်းပုံနဲ့ လူထံ လုပ်ငန်းလွှဲပေးပုံတို့ ပါဝင်ပါတယ်။
+site.skill.theguidecoversplatformsprerequisitesinstallationse = လမ်းညွှန်တွင် သုံးနိုင်သည့် စနစ်များ၊ ကြိုတင်လိုအပ်ချက်များ၊ ထည့်သွင်းပုံ၊ ကနဦး စီစဉ်သတ်မှတ်ပုံ၊ ဝန်ဆောင်မှု အလုပ်လုပ်ကြောင်း စစ်ဆေးပုံ၊ အခြားစက်များပေါ်တွင် { $slot-1 } အက်ပ် ထည့်သွင်းပုံနှင့် လူထံ လွှဲပေးပုံတို့ ပါဝင်သည်။
 
-site.tech.description = { $slot-1 } အလုပ်လုပ်ပုံ။ ထိန်းသိမ်းကိုင်တွယ်မှုကို စစ်ဆေးကြည့်နိုင်သည့် မှတ်တမ်းများ၊ စက်တွင်း သိမြင်မှု ကိရိယာများနဲ့ William Shakespeare ရဲ့ အများကြည့် နမူနာဂျာနယ်ထဲက အခိုက်အတန့်တစ်ခု ဘယ်လို ဖြတ်သန်းသွားသလဲဆိုတာ အစအဆုံး ဖော်ပြချက်။
+site.tech.description = { $slot-1 } အလုပ်လုပ်ပုံ။ ထိန်းသိမ်းကိုင်တွယ်မှုကို စစ်ဆေးကြည့်နိုင်သည့် မှတ်တမ်းများ၊ စက်တွင်း သိမြင်မှု ကိရိယာများနှင့် William Shakespeare ၏ အများကြည့် နမူနာဂျာနယ်ထဲမှ အခိုက်အတန့်တစ်ခု မည်သို့ ဖြတ်သန်းသွားသည်ကို အစအဆုံး ဖော်ပြချက်။
 
 site.tech.title = { $slot-1 } အလုပ်လုပ်ပုံ · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **ကုဒ်ရေးအေးဂျင့်အတွက် ကျွမ်းကျင်မှု:** { $slot-1 } ပြင်ဆင်သတ်မှတ်မှုက { $slot-2 }၊ { $slot-3 } သို့မဟုတ် { $slot-4 } သတ်မှတ်ပြီးသား နေရာမှာပဲ ထည့်ပေးပါတယ်။ အခြားအေးဂျင့်တစ်ခု သတ်မှတ်ပြီးရင် { $slot-5 } ကို လုပ်ဆောင်ပါ။
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **ကုဒ်ရေးအေးဂျင့် skill:** { $slot-1 } စီစဉ်သတ်မှတ်မှုသည် { $slot-2 }၊ { $slot-3 } သို့မဟုတ် { $slot-4 } စီစဉ်ထားပြီးသား နေရာတွင်သာ ၎င်းကို ထည့်ပေးသည်။ အခြားအေးဂျင့်တစ်ခု စီစဉ်သတ်မှတ်ပြီးလျှင် { $slot-5 } ကို လုပ်ဆောင်ပါ။
 
-site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **ပြင်ဆင်သတ်မှတ်ရန်:** { $slot-1 } ပေါ်မှာ ထည့်သွင်းကိရိယာ ထုတ်ပေးသည့် စာမျက်နှာအတိုင်း လုပ်ပါ။ { $slot-2 } ပေါ်မှာ Start မီနူးက journal ကို ဖွင့်ပါ။ mac ပေါ်မှာ ဂျာနယ်အက်ပ်ကို ဖွင့်ပါ။ ပထမဆုံး ဖွင့်သုံးရာမှာ လုပ်ရသည့် အဆင့်တွေကို ပိုင်ရှင်ကိုယ်တိုင် ပြီးအောင် လုပ်ပါစေ။
+site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **ပြင်ဆင်သတ်မှတ်ရန်:** { $slot-1 } ပေါ်တွင် ထည့်သွင်းပရိုဂရမ် ထုတ်ပေးသည့် စီစဉ်သတ်မှတ်မှု စာမျက်နှာအတိုင်း လိုက်နာလုပ်ဆောင်ပါ။ { $slot-2 } ပေါ်တွင် Start မီနူးမှ journal ကို ဖွင့်ပါ။ mac ပေါ်တွင် ဂျာနယ်အက်ပ်ကို ဖွင့်ပါ။ ပထမဆုံး ဖွင့်သုံးသည့် အဆင့်များကို ပိုင်ရှင်အား ပြီးစီးအောင် လုပ်ဆောင်စေပါ။
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **စာရွက်စာတမ်းများ:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = ကိုယ်ပိုင်ဂျာနယ် ပလက်ဖောင်းဖြစ်တဲ့ { $slot-1 } ကို ထည့်သွင်းပြီး ပြင်ဆင်သတ်မှတ်ပါ။ { $slot-2 } အက်ပ်က မျှဝေပေးတာကို လက်ခံပြီး အားလုံး ဂျာနယ်ထဲ ရောက်ပါတယ်။ { $slot-3 } ထည့်သွင်းဖို့၊ { $slot-4 } ပြင်ဆင်သတ်မှတ်ဖို့ တောင်းဆိုလာချိန် သို့မဟုတ် { $slot-5 } ကို ပြောလာချိန်မှာ သုံးပါ။ { $slot-6 } (x86_64 နှင့် aarch64)၊ apple silicon ပေါ်က { $slot-7 }၊ x64 ပေါ်က { $slot-8 } 10 (22H2) သို့မဟုတ် 11၊ arm64 ပေါ်က { $slot-9 } 11။
+site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = ကိုယ်ပိုင်ဂျာနယ် ပလက်ဖောင်းဖြစ်သည့် { $slot-1 } ကို ထည့်သွင်းပြီး ပြင်ဆင်သတ်မှတ်ပါ။ { $slot-2 } အက်ပ်သည် မျှဝေသမျှကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲသို့ ရောက်ရှိသည်။ { $slot-3 } ကို ထည့်သွင်းရန်၊ { $slot-4 } ကို စီစဉ်သတ်မှတ်ရန် တောင်းဆိုလာချိန် သို့မဟုတ် တစ်စုံတစ်ဦးက { $slot-5 } ကို ရည်ညွှန်းပြောဆိုလာချိန်တွင် သုံးပါ။ { $slot-6 } (x86_64 နှင့် aarch64)၊ apple silicon ပေါ်ရှိ { $slot-7 }၊ x64 ပေါ်ရှိ { $slot-8 } 10 (22H2) သို့မဟုတ် 11၊ သို့မဟုတ် arm64 ပေါ်ရှိ { $slot-9 } 11။
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **{ $slot-1 } ပေါ်တွင် ထည့်သွင်းရန်:** { $slot-2 } လည်ပတ်မှုအစိတ်အပိုင်း မရှိသေးရင် အရင်ထည့်သွင်းပါ ({ $slot-3 }၊ { $slot-4 } သို့မဟုတ် { $slot-5 })။ ထည့်သွင်းကိရိယာက { $slot-6 } သုံးပြီး လိုအပ်လျှင် ဗားရှင်း အတိအကျ သတ်မှတ်ထားသည့် မိတ္တူကို ဒေါင်းလုဒ်လုပ်ပါတယ်။ ပြီးရင် { $slot-7 } ကို လုပ်ဆောင်ပါ။ { $slot-8 } မပါရင် ဘာထည့်သွင်းရမလဲလို့ ထည့်သွင်းကိရိယာက မေးပါတယ်။ ဖြေဖို့ တာမင်နယ် မရှိရင် ရပ်ပါမယ်။ ထည့်သွင်းကိရိယာက ဂျာနယ်ကို ပြင်ဆင်သတ်မှတ်ပေးပါတယ်။ ပြင်ဆင်သတ်မှတ်မှုကို ထပ်မလုပ်ဘဲ ထုတ်ပေးသည့် စာမျက်နှာအတိုင်း လုပ်ပါ။ ထည့်သွင်းကိရိယာက လက်မှတ်ထိုးထားသည့် ဖြန့်ချိမှုနဲ့ ဟက်ရှ်တန်ဖိုးတွေကို စစ်ဆေးပါတယ်။ စနစ်ရဲ့ ပက်ကေ့ချ် စီမံကိရိယာ သုံးဖို့ { $slot-9 } ထည့်ပါ။ အဲဒါက လက်မှတ်ထိုးထားသည့် { $slot-10 } သို့မဟုတ် { $slot-11 } ကို apt သို့မဟုတ် dnf နဲ့ ထည့်သွင်းပါတယ်။ တစ်နည်းအားဖြင့် { $slot-12 } က လက်မှတ်ထိုးထားသည့် apt၊ dnf သို့မဟုတ် zypper ရင်းမြစ်ကို ထည့်ပါ ({ $slot-13 }၊ { $slot-14 } သို့မဟုတ် { $slot-15 } ပြီးရင် ပိုင်ရှင်အကောင့်နဲ့ { $slot-16 } လုပ်ဆောင်ပါ)။ ကိုယ်တိုင် ထည့်သွင်းထားသည့် { $slot-17 } သို့မဟုတ် { $slot-18 } ကို ထည့်သွင်းကိရိယာက { $slot-19 } သို့မဟုတ် { $slot-20 } နဲ့ ပထမဆုံး လည်ပတ်ချိန်မှာ လက်မှတ်ထိုးထားသည့် ဖြန့်ချိမှုနဲ့ တိုက်စစ်ပြီး မှတ်တမ်းတင်ပါတယ်။
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **{ $slot-1 } ပေါ်တွင် ထည့်သွင်းရန်:** { $slot-2 } လည်ပတ်အစိတ်အပိုင်း မရှိသေးလျှင် ဦးစွာ ထည့်သွင်းပါ ({ $slot-3 }၊ { $slot-4 } သို့မဟုတ် { $slot-5 })။ ထည့်သွင်းပရိုဂရမ်သည် { $slot-6 } ကို သုံးပြီး လိုအပ်လျှင် ဗားရှင်း သတ်မှတ်ထားသည့် မိတ္တူကို ဒေါင်းလုဒ်လုပ်သည်။ ထို့နောက် { $slot-7 } ကို လုပ်ဆောင်ပါ။ { $slot-8 } မပါလျှင် မည်သည့်အရာ ထည့်သွင်းရမည်ကို ထည့်သွင်းပရိုဂရမ်က မေးမြန်းပြီး ဖြေကြားရန် တာမီနယ် မရှိလျှင် ရပ်တန့်မည်။ ထည့်သွင်းပရိုဂရမ်က ဂျာနယ် စီစဉ်သတ်မှတ်မှုကို လုပ်ဆောင်ပေးသည် — စီစဉ်သတ်မှတ်မှုကို ထပ်မံမလုပ်ဆောင်ဘဲ ၎င်းဖော်ပြသည့် စီစဉ်သတ်မှတ်မှု စာမျက်နှာအတိုင်း လိုက်နာလုပ်ဆောင်ပါ။ ထည့်သွင်းပရိုဂရမ်သည် လက်မှတ်ထိုးထားသည့် ဖြန့်ချိမှုနှင့် ၎င်း၏ ဟက်ရှ်တန်ဖိုးများကို စစ်ဆေးသည်။ ယင်းအစား စနစ်၏ ပက်ကေ့ချ် စီမံကိရိယာကို သုံးရန် { $slot-9 } ထည့်ပါ (၎င်းက လက်မှတ်ထိုးထားသည့် { $slot-10 } သို့မဟုတ် { $slot-11 } ကို apt သို့မဟုတ် dnf ဖြင့် ထည့်သွင်းပေးသည်)၊ သို့မဟုတ် { $slot-12 } မှ လက်မှတ်ထိုးထားသည့် apt၊ dnf သို့မဟုတ် zypper သိုလှောင်ရာကို ထည့်ပါ ({ $slot-13 }၊ { $slot-14 } သို့မဟုတ် { $slot-15 } ပြီးနောက် ပိုင်ရှင်၏ အကောင့်အောက်တွင် { $slot-16 } လုပ်ဆောင်ပါ)။ ကိုယ်တိုင် ထည့်သွင်းထားသည့် { $slot-17 } သို့မဟုတ် { $slot-18 } ကို ထည့်သွင်းပရိုဂရမ်က { $slot-19 } သို့မဟုတ် { $slot-20 } ဖြင့် ပထမဆုံး အကြိမ် လည်ပတ်ချိန်တွင် လက်မှတ်ထိုးထားသည့် ဖြန့်ချိမှုနှင့် တိုက်ဆိုင်စစ်ဆေးပြီး မှတ်သားထားသည်။
 
-site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **mac ပေါ်တွင် ထည့်သွင်းရန်:** { $slot-1 }။ mac အက်ပ်နှစ်ခုလုံး ထည့်သွင်းဖို့ { $slot-2 } ကို သုံးပါ။ ထည့်သွင်းကိရိယာက လက်မှတ်ထိုးထားပြီး Apple ရဲ့ notarization စစ်ဆေးမှု ဖြတ်ပြီးသား အက်ပ်အစုတွေကို စစ်ဆေးပြီး { $slot-3 } မှာ ထားပေးပါတယ်။
+site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **mac ပေါ်တွင် ထည့်သွင်းရန်:** { $slot-1 }။ mac အက်ပ်နှစ်ခုလုံး ထည့်သွင်းရန် { $slot-2 } ကို သုံးပါ။ ထည့်သွင်းပရိုဂရမ်သည် လက်မှတ်ထိုးထားပြီး Apple က notarization အတည်ပြုထားသည့် ဖိုင်အစုများကို စစ်ဆေးပြီး { $slot-3 } တွင် ထားပေးသည်။
 
-site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **{ $slot-1 } ပေါ်တွင် ထည့်သွင်းရန်:** x64 PC ပေါ်မှာ { $slot-2 } သို့မဟုတ် arm64 PC ပေါ်မှာ { $slot-3 } ကို ဒေါင်းလုဒ်လုပ်ပြီး ဖွင့်ပါ။ ထည့်သွင်းကိရိယာအတွက် စီမံခန့်ခွဲသူ ခွင့်ပြုချက် မလိုပါ။ ပြီးရင် Start မီနူးက **journal** ကို ဖွင့်ပြီး ပထမဆုံး ဖွင့်သုံးရာမှာ ပြထားသည့် အဆင့်တွေအတိုင်း လုပ်ပါ။ ထည့်သွင်းကိရိယာကို { $slot-4 } က လက်မှတ်ထိုးထားပါတယ်။ စက်တွင်း စဉ်းစားမှုမော်ဒယ်မှာ ကိုက်ညီသည့် GPU တစ်ခု လိုပါတယ်။ arm64 PC ပေါ်မှာ GPU နဲ့ အလုပ်လုပ်ပုံကို စမ်းသပ်မထားရသေးပါ။
+site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **{ $slot-1 } ပေါ်တွင် ထည့်သွင်းရန်:** x64 PC ပေါ်တွင် { $slot-2 } သို့မဟုတ် arm64 PC ပေါ်တွင် { $slot-3 } ကို ဒေါင်းလုဒ်လုပ်ပြီး ဖွင့်ပါ။ ထည့်သွင်းပရိုဂရမ်အတွက် စီမံခန့်ခွဲသူ အခွင့်အရေး မလိုပါ။ ထို့နောက် Start မီနူးမှ **journal** ကို ဖွင့်ပြီး ၎င်း၏ ပထမဆုံး ဖွင့်သုံးသည့် အဆင့်များအတိုင်း လိုက်နာလုပ်ဆောင်ပါ။ ထည့်သွင်းပရိုဂရမ်ကို { $slot-4 } က လက်မှတ်ထိုးထားသည်။ စက်တွင်း စဉ်းစားမှုမော်ဒယ်သည် ကိုက်ညီသည့် GPU တစ်ခု လိုအပ်ပြီး arm64 PC များပေါ်တွင် GPU ဖြင့် စမ်းသပ်မထားရသေးပါ။
 
-site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** ဂျာနယ်ကို ကိုယ်ပိုင် အဓိပ္ပာယ်ဖော် လည်ပတ်ပေးသည့် ပရိုဂရမ် သို့မဟုတ် ပက်ကေ့ချ် စီမံကိရိယာ သီးသန့်မလိုသည့် ဖိုင်အစုတစ်ခုတည်းအဖြစ် ဖြန့်ချိပါတယ်။ အဲဒီဖိုင်အစုက { $slot-2 } ကို PATH ထဲ ထည့်ပေးပါတယ်။ ပုံသေ စက်တွင်း အသံကို စာသားပြောင်းပေးသည့် ကိရိယာအတွက် စနစ်ရဲ့ { $slot-3 } လည်ပတ်မှုအစိတ်အပိုင်း ({ $slot-4 }) လိုပါတယ်။
+site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** ဂျာနယ်ကို ကိုယ်ပိုင် အဓိပ္ပာယ်ဖော် လည်ပတ်ပေးသည့် ပရိုဂရမ် သို့မဟုတ် ပက်ကေ့ချ် စီမံကိရိယာ မပါဝင်သည့် ပြည့်စုံသော ဖိုင်ဖွဲ့စည်းပုံတစ်ခုတည်းအဖြစ် ဖြန့်ချိသည်။ ထိုဖိုင်ဖွဲ့စည်းပုံက { $slot-2 } ကို PATH ထဲသို့ ထည့်ပေးပြီး ပုံသေ စက်တွင်း အသံကို စာသားပြောင်းခြင်း အကူကိရိယာအတွက် စနစ်၏ { $slot-3 } လည်ပတ်အစိတ်အပိုင်း ({ $slot-4 }) လိုအပ်သည်။
 
-site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** ဂျာနယ်ကို လည်ပတ်ဖို့ ပံ့ပိုးထားသည့် တစ်ခုတည်းသော နည်းလမ်းက ဂျာနယ်အက်ပ်ပါ။ ဒုတိယ အမိန့်လိုင်း လည်ပတ်မှုပတ်ဝန်းကျင်၊ PATH ကြားခံ သို့မဟုတ် launchd ဝန်ဆောင်မှုကို ထည့်သွင်းမပေးပါ။ ဂျာနယ်အက်ပ်နဲ့ { $slot-1 } အက်ပ်က သီးခြားစီဖြစ်ပြီး အက်ပ်တစ်ခုချင်းစီက သူ့အပ်ဒိတ်ကို သူ စီမံပါတယ်။
+site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** ဂျာနယ်အက်ပ်သည် ဂျာနယ်ကို လည်ပတ်ရန် ပံ့ပိုးထားသည့် တစ်ခုတည်းသော နည်းလမ်း ဖြစ်သည်။ ၎င်းသည် ဒုတိယ ကွန်မန်းလိုင်း လည်ပတ်ပတ်ဝန်းကျင်၊ PATH ကြားခံပရိုဂရမ် သို့မဟုတ် launchd ဝန်ဆောင်မှုကို ထည့်သွင်းမပေးပါ။ ဂျာနယ်အက်ပ်နှင့် { $slot-1 } အက်ပ်တို့သည် သီးခြားအက်ပ်များ ဖြစ်ပြီး တစ်ခုချင်းစီက မိမိ၏ အပ်ဒိတ်များကို စီမံသည်။
 
-site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **mac အဟောင်း အမိန့်လိုင်း ထည့်သွင်းမှုမှ ပြောင်းရန်:** ဂျာနယ်အက်ပ်ကို ထည့်သွင်းပြီး ဖွင့်ပါ။ ဂျာနယ်အက်ပ်က လွှဲယူမည့် ထည့်သွင်းမှုကို မှန်ကန်ကြောင်း စစ်ဆေးနိုင်မှ ရှိပြီးသား ဂျာနယ်ကို ဆက်သုံးပါတယ်။ တစ်ခုခု မရှင်းလင်းရင် ရပ်ပြီး ဘာကို ဂရုစိုက်ဖို့ လိုသလဲဆိုတာ ပိုင်ရှင်ကို ပြောပြပါတယ်။ ဂျာနယ်က မူလနေရာမှာပဲ ရှိနေပါတယ်။ ကြည့်ရန် { $slot-1 }
+site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **mac ပေါ်ရှိ ယခင် ကွန်မန်းလိုင်း ထည့်သွင်းမှုမှ ပြောင်းရန်:** ဂျာနယ်အက်ပ်ကို ထည့်သွင်းပြီး ဖွင့်ပါ။ ဂျာနယ်အက်ပ်သည် ၎င်းလွှဲယူမည့် ထည့်သွင်းမှုကို မှန်ကန်ကြောင်း စစ်ဆေးအတည်ပြုနိုင်မှသာ ရှိပြီးသား ဂျာနယ်ကို ဆက်လက်သုံးစွဲသည်။ တစ်စုံတစ်ရာ မရှင်းလင်းလျှင် ရပ်တန့်ပြီး မည်သည့်အရာကို စစ်ဆေးရန် လိုအပ်သည်ကို ပိုင်ရှင်အား အသိပေးသည်။ ဂျာနယ်သည် ရှိနေရာတွင်ပင် ဆက်ရှိနေသည် — ကြည့်ရန် { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **{ $slot-1 } ပေါ်တွင် pip၊ uv သို့မဟုတ် pipx ထည့်သွင်းမှုမှ ပြောင်းရန်:** အဟောင်း လည်ပတ်မှုပတ်ဝန်းကျင်ကို အရင် မရပ်ပါနဲ့၊ မဖယ်ရှားပါနဲ့။ ထည့်သွင်းကိရိယာက ဂျာနယ် ပြင်ဆင်သတ်မှတ်မှုကို လုပ်ဆောင်ပါတယ်။ အဲဒီလုပ်ဆောင်မှုက ဝန်ဆောင်မှုနဲ့ ဖွင့်သုံးကိရိယာအဟောင်းတွေကို မှတ်မိပြီး ဂျာနယ်ကို ထိန်းထားလျက် အစားထိုးပါတယ်။ ထည့်သွင်းနည်း နှစ်မျိုးလုံးအတွက် အကျုံးဝင်ပါတယ်။ { $slot-2 } သို့မဟုတ် { $slot-3 } ကို ကိုယ်တိုင် ထည့်သွင်းပြီးသား v1.0.22 ပိုင်ရှင်အတွက် ခြွင်းချက်တစ်ခုကို INSTALL.md မှာ ဖော်ပြထားပါတယ်။
+site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **{ $slot-1 } ပေါ်တွင် pip၊ uv သို့မဟုတ် pipx ထည့်သွင်းမှုမှ ပြောင်းရန်:** ယခင် လည်ပတ်ပတ်ဝန်းကျင်ကို ဦးစွာ မရပ်ပါနှင့်၊ မဖြုတ်ပါနှင့်။ ထည့်သွင်းပရိုဂရမ်သည် ဂျာနယ် စီစဉ်သတ်မှတ်မှုကို လုပ်ဆောင်ပြီး ၎င်းက ယခင် ဝန်ဆောင်မှုနှင့် ဖွင့်သုံးကိရိယာများကို မှတ်မိ၍ ဂျာနယ်ကို ထိန်းသိမ်းထားလျက် အစားထိုးသည်။ ဤအချက်သည် လမ်းကြောင်း နှစ်မျိုးလုံးတွင် အကျုံးဝင်သည်။ { $slot-2 } သို့မဟုတ် { $slot-3 } ကို ကိုယ်တိုင် ထည့်သွင်းပြီးသား v1.0.22 ပိုင်ရှင်အတွက် ခြွင်းချက်တစ်ခုကို INSTALL.md တွင် ဖော်ပြထားသည်။
 
-site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **သုံးနိုင်သည့် စနစ်များ:** { $slot-1 } (x86_64 နှင့် aarch64)၊ apple silicon ပေါ်က { $slot-2 } 15 နှင့်အထက်၊ x64 ပေါ်က { $slot-3 } 10 (22H2) သို့မဟုတ် 11၊ arm64 ပေါ်က { $slot-4 } 11။ { $slot-5 } ပေါ်မှာ ဂျာနယ်က အသုံးပြုသူတစ်ဦးချင်း သီးသန့် ထည့်သွင်းမှုဖြစ်ပြီး { $slot-7 } အတွက် { $slot-6 } အက်ပ်နဲ့ သီးခြားစီပါ။ { $slot-9 } အတွက် { $slot-8 } အက်ပ်ကို x64 အတွက် တည်ဆောက်ထားပြီး arm64 ပေါ်မှာ မစမ်းသပ်ရသေးပါ။ arm64 ပေါ်က { $slot-10 } 11 ကတော့ ပါပြီးသား စနစ်တုပ လုပ်ဆောင်မှုနဲ့ x64 အက်ပ်တွေကို လည်ပတ်စေနိုင်ပါတယ်။
+site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **သုံးနိုင်သည့် စနစ်များ:** { $slot-1 } (x86_64 နှင့် aarch64)၊ apple silicon ပေါ်ရှိ { $slot-2 } 15 နှင့်အထက်၊ x64 ပေါ်ရှိ { $slot-3 } 10 (22H2) သို့မဟုတ် 11၊ သို့မဟုတ် arm64 ပေါ်ရှိ { $slot-4 } 11။ { $slot-5 } ပေါ်တွင် ဂျာနယ်သည် အကောင့်တစ်ခုစီ သီးခြား ထည့်သွင်းမှု ဖြစ်ပြီး { $slot-7 } အတွက် { $slot-6 } အက်ပ်နှင့် သီးခြားစီ ဖြစ်သည်။ { $slot-9 } အတွက် { $slot-8 } အက်ပ်ကို x64 အတွက် ဖန်တီးထားပြီး arm64 ပေါ်တွင် မစမ်းသပ်ရသေးသော်လည်း arm64 ပေါ်ရှိ { $slot-10 } 11 သည် မူလပါ အတုယူစနစ်ဖြင့် x64 အက်ပ်များကို လည်ပတ်စေနိုင်သည်။
 
 site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **ကုဒ်သိုလှောင်ရာ:** { $slot-1 }
 
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **{ $slot-1 } အက်ပ် (mac):** { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = ဒီညွှန်ကြားချက်တွေက ကုဒ်ရေးအေးဂျင့်နဲ့ လူ အတူတကွ လုပ်ဆောင်ဖို့ ရည်ရွယ်ပါတယ်။ { $slot-1 } ဟာ ကိုယ်ပိုင်ဂျာနယ် ပလက်ဖောင်းတစ်ခုပါ။ { $slot-2 } အက်ပ်က မျှဝေပေးတာကို လက်ခံပြီး အားလုံး ဂျာနယ်ထဲ ရောက်ပါတယ်။ သင့်ဂျာနယ်က အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းပိုင်ပါတယ်။ အရင်းကုဒ်ဖွင့်ထားပြီး { $slot-3 } က ဖန်တီးထားပါတယ်။
+site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = ဤညွှန်ကြားချက်များသည် ကုဒ်ရေးအေးဂျင့်နှင့် လူ အတူတကွ လုပ်ဆောင်ရန် ရည်ရွယ်ထားသည်။ { $slot-1 } သည် ကိုယ်ပိုင်ဂျာနယ် ပလက်ဖောင်းတစ်ခု ဖြစ်သည်။ { $slot-2 } အက်ပ်သည် မျှဝေသမျှကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲသို့ ရောက်ရှိသည်။ သင့်ဂျာနယ်သည် အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းသာ ပိုင်ဆိုင်ပါသည်။ အရင်းကုဒ်ဖွင့်ထားပြီး { $slot-3 } က ဖန်တီးထားသည်။
 
 site.worker.aboutgb = { $size } GB ခန့်
 
 site.worker.aboutmb = { $size } MB ခန့်
 
-site.worker.androiddigest = ဖိုင်နဲ့ ယှဉ်ပြီး { $slot-1 }{ $url }{ $slot-2 } မှာ ထုတ်ပြန်ထားပါတယ်။
+site.worker.androiddigest = ဖိုင်နှင့် ယှဉ်၍ { $slot-1 }{ $url }{ $slot-2 } တွင် ထုတ်ပြန်ထားသည်။
 
-site.worker.androiddigestfallback = ဖိုင်နဲ့ ယှဉ်ပြီး { $slot-1 }{ $url }{ $slot-2 } မှာ ထုတ်ပြန်ထားပါတယ်။ အဲဒီမိတ္တူနဲ့ တိုက်စစ်ပါ။
+site.worker.androiddigestfallback = ဖိုင်နှင့် ယှဉ်၍ { $slot-1 }{ $url }{ $slot-2 } တွင် ထုတ်ပြန်ထားသည်။ ထိုမိတ္တူနှင့် တိုက်ဆိုင်စစ်ဆေးပါ။
 
 site.worker.androidversion = ဗားရှင်း { $version } { $slot-1 } { $slot-2 } 8.0 နှင့်အထက်အတွက်
 
 site.worker.androidversionsized = ဗားရှင်း { $version } { $slot-1 } { $size } { $slot-2 } { $slot-3 } 8.0 နှင့်အထက်အတွက်
 
-site.worker.downloadunavailableandroid = လတ်တလော { $slot-1 } ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailableandroid = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablejournalmacos = လတ်တလော ဂျာနယ်ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablejournalmacos = လတ်တလော ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablejournalwindows = { $slot-1 } အတွက် လတ်တလော ဂျာနယ်ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablejournalwindows = { $slot-1 } အတွက် လတ်တလော ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablemacboth = လတ်တလော mac ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablemacboth = လတ်တလော mac ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablemacos = လတ်တလော { $slot-1 } ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablemacos = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablewear = { $slot-1 } အတွက် ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablewear = { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablewindows = လတ်တလော { $slot-1 } ဗားရှင်းကို ယာယီ ဒေါင်းလုဒ်လုပ်လို့ မရပါ။ ခဏနေ ပြန်စမ်းပါ။
+site.worker.downloadunavailablewindows = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
 
 site.worker.forandroid80andlater = { $slot-1 } 8.0 နှင့်အထက်အတွက်
 
@@ -3848,4 +3848,4 @@ site.worker.macbothjournal = ဂျာနယ်အက်ပ် { $version }
 
 site.worker.mb = { $size } MB
 
-site.worker.sizelead = { $size } နဲ့
+site.worker.sizelead = { $size } နှင့်
