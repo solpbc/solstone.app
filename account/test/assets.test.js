@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { PORTAL_CSS_HREF, SUNARC_JS_SRC } from '../src/assets.js';
+import { FONT_FILES, PORTAL_CSS_HREF, SUNARC_JS_SRC } from '../src/assets.js';
 import worker from '../src/index.js';
 import { makeTestEnv } from './helpers.js';
 
@@ -48,7 +48,7 @@ describe('public portal assets', () => {
   });
 
   it('serves the versioned portal css href through the same route', async () => {
-    expect(PORTAL_CSS_HREF).toBe('/portal.css?v=16');
+    expect(PORTAL_CSS_HREF).toBe('/portal.css?v=17');
     expect(PORTAL_CSS_HREF).not.toBe('/portal.css');
 
     const response = await worker.fetch(new Request(`https://services.solstone.app${PORTAL_CSS_HREF}`), makeTestEnv());
@@ -58,8 +58,31 @@ describe('public portal assets', () => {
     expect(response.headers.get('Cache-Control')).toBe(PORTAL_CACHE);
   });
 
+  it('wires separate Inter regular and bold faces and serves every @font-face font URL', async () => {
+    const cssRes = await worker.fetch(new Request(`https://services.solstone.app${PORTAL_CSS_HREF}`), makeTestEnv());
+    const css = await cssRes.text();
+    const blocks = css.match(/@font-face\s*\{[^}]+\}/g) || [];
+    const interBlocks = blocks.filter((b) => /font-family:\s*"Inter"/.test(b));
+
+    expect(interBlocks.some((b) => /\/fonts\/inter-latin\.woff2/.test(b) && /font-weight:\s*400\s*;/.test(b))).toBe(true);
+    expect(interBlocks.some((b) => /\/fonts\/inter-latin-bold\.woff2/.test(b) && /font-weight:\s*600 700\s*;/.test(b))).toBe(true);
+    expect(interBlocks.some((b) => /\/fonts\/inter-latin\.woff2/.test(b) && /font-weight:\s*400 700\s*;/.test(b))).toBe(false);
+
+    const referencedFonts = [...new Set([...css.matchAll(/url\("\/fonts\/([^"]+)"\)/g)].map((m) => m[1]))];
+    expect(referencedFonts.length).toBeGreaterThan(0);
+    for (const name of referencedFonts) {
+      expect(Object.hasOwn(FONT_FILES, name)).toBe(true);
+      const response = await worker.fetch(new Request(`https://services.solstone.app/fonts/${name}`), makeTestEnv());
+      const bytes = new Uint8Array(await response.arrayBuffer());
+      expect(response.status).toBe(200);
+      expect(response.headers.get('Content-Type')).toBe('font/woff2');
+      expect(response.headers.get('Cache-Control')).toBe(IMMUTABLE);
+      expect(String.fromCharCode(...bytes.slice(0, 4))).toBe('wOF2');
+    }
+  });
+
   it('serves allowlisted woff2 fonts with immutable public caching', async () => {
-    for (const name of ['comfortaa-latin.woff2', 'inter-latin.woff2']) {
+    for (const name of Object.keys(FONT_FILES).sort()) {
       const response = await worker.fetch(new Request(`https://services.solstone.app/fonts/${name}`), makeTestEnv());
       const bytes = new Uint8Array(await response.arrayBuffer());
 

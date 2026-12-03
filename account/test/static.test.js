@@ -203,7 +203,10 @@ describe('static source checks', () => {
   });
 
   it('keeps embedded font blobs in sync with source files', () => {
-    for (const name of ['comfortaa-latin.woff2', 'inter-latin.woff2']) {
+    const diskFonts = readdirSync(join(srcDir, 'fonts')).filter((n) => n.endsWith('.woff2')).sort();
+    const embeddedFonts = Object.keys(FONT_FILES).sort();
+    expect(embeddedFonts).toEqual(diskFonts);
+    for (const name of diskFonts) {
       expect(Buffer.from(FONT_FILES[name], 'base64')).toEqual(readFileSync(join(srcDir, 'fonts', name)));
     }
   });

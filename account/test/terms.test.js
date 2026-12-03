@@ -30,6 +30,23 @@ describe('terms page', () => {
     expect(body).not.toContain('](');
   });
 
+  it('uses a semantic heading hierarchy inside <main class="terms"> without skipping levels', async () => {
+    expect(hasSkippedHeadingLevel([1, 3])).toBe(true);
+    expect(hasSkippedHeadingLevel([1, 2, 3, 2, 3])).toBe(false);
+
+    const response = await get('/terms', makeTestEnv());
+    const body = await response.text();
+    const mainMatch = body.match(/<main class="terms">([\s\S]*?)<\/main>/);
+    expect(mainMatch).not.toBeNull();
+
+    const levels = headingLevels(mainMatch[1]);
+    expect(levels.filter((n) => n === 1)).toHaveLength(1);
+    expect(levels[0]).toBe(1);
+    expect(levels.some((n) => n === 2)).toBe(true);
+    expect(levels.some((n) => n === 3)).toBe(true);
+    expect(hasSkippedHeadingLevel(levels)).toBe(false);
+  });
+
   // These must keep pointing at /terms, the combined Terms — not a redirect alias.
   // The subscribe surface previously carried no contract link of its own and reached
   // /terms only through the shared footer, so repointing that footer stranded it.
@@ -97,4 +114,15 @@ async function get(path, testEnv, cookie = '') {
   return worker.fetch(new Request(`https://services.solstone.app${path}`, {
     headers: cookie ? { Cookie: cookie } : {},
   }), testEnv);
+}
+
+function headingLevels(html) {
+  return [...html.matchAll(/<h([1-6])\b/gi)].map((m) => Number(m[1]));
+}
+
+function hasSkippedHeadingLevel(levels) {
+  for (let i = 1; i < levels.length; i += 1) {
+    if (levels[i] > levels[i - 1] + 1) return true;
+  }
+  return false;
 }
