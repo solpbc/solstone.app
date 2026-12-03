@@ -872,7 +872,7 @@ account.portal.downloadwhatsolpbcholdsbeforeyour = télécharger ce que { $slot-
 
 account.portal.entercodesentyourverifiedemailaddress = saisis le code envoyé à ton adresse e-mail vérifiée.
 
-account.portal.eventid = identifiant de l’événement
+account.portal.eventid = identifiant de l’évènement
 
 account.portal.filesremoved = fichiers supprimés
 
