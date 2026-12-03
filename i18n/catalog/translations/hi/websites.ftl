@@ -3090,7 +3090,7 @@ site.pageindex.fromthecommandlineorfromyour = कमांड लाइन स�
 
 site.pageindex.onthesamecomputer = उसी कंप्यूटर पर
 
-site.pageindex.onyourcomputerbydefaultonceyou = डिफ़ॉल्ट रूप से आपके कंप्यूटर पर। अपनी आवाज़ की पुष्टि करने के बाद आपका जर्नल आगे की पंक्तियों पर आपका नाम लगाता है।
+site.pageindex.onyourcomputerbydefaultonceyou = डिफ़ॉल्ट रूप से आपके कंप्यूटर पर। अपनी आवाज़ की पुष्टि करने के बाद आपका जर्नल आगे से आपकी अपनी पंक्तियों पर आपका नाम लगाता है।
 
 site.pageindex.optionalservices = वैकल्पिक सेवाएँ
 
@@ -3164,13 +3164,13 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP इस्तेमाल 
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = अपनी प्रदाता कुंजी लाएँ ({ $slot-1 }, Gemini या GPT), या अपना चलाया { $slot-2 }-संगत एंडपॉइंट इस्तेमाल करें। आपका प्रदाता अपने नियमों के तहत वह सामग्री देखता है जो जर्नल विश्लेषण के लिए उसे भेजता है। भुगतान आप सीधे उसे करते हैं। { $slot-3 } कभी इस रास्ते में नहीं आता।
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }पुष्टि करें कि फ़ाइल हमारी है।{ $slot-2 } दोनों Mac ऐप पर { $slot-3 } के हस्ताक्षर हैं और Apple ने उन्हें नोटराइज़ किया है। जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड { $slot-4 }trust.{ $slot-5 }{ $slot-6 } पर हैं।
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }पुष्टि करें कि यह हमारा है।{ $slot-2 } दोनों Mac ऐप पर { $slot-3 } के हस्ताक्षर हैं और Apple ने उन्हें नोटराइज़ किया है। जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड { $slot-4 }trust.{ $slot-5 }{ $slot-6 } पर हैं।
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }पुष्टि करें कि फ़ाइल हमारी है।{ $slot-2 } { $slot-3 } में डेवलपर के रूप में { $slot-4 } है। सीधे हमसे लें तो { $slot-5 }डाउनलोड खुद जाँचें{ $slot-6 }।
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }पुष्टि करें कि यह हमारा है।{ $slot-2 } { $slot-3 } में डेवलपर के रूप में { $slot-4 } है। सीधे हमसे लें तो { $slot-5 }डाउनलोड खुद जाँचें{ $slot-6 }।
 
-site.pageinstall.checkitsourstheappstore = { $slot-1 }पुष्टि करें कि फ़ाइल हमारी है।{ $slot-2 } { $slot-3 } में डेवलपर के रूप में { $slot-4 } है।
+site.pageinstall.checkitsourstheappstore = { $slot-1 }पुष्टि करें कि यह हमारा है।{ $slot-2 } { $slot-3 } में डेवलपर के रूप में { $slot-4 } है।
 
-site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }पुष्टि करें कि फ़ाइल हमारी है।{ $slot-2 } जर्नल का इंस्टॉलर और { $slot-4 } के लिए { $slot-3 } ऐप, दोनों पर { $slot-5 } के हस्ताक्षर हैं। { $slot-6 } में प्रकाशक के रूप में { $slot-7 } दिखता है। जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड { $slot-8 }trust.{ $slot-9 }{ $slot-10 } पर हैं।
+site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }पुष्टि करें कि यह हमारा है।{ $slot-2 } जर्नल का इंस्टॉलर और { $slot-4 } के लिए { $slot-3 } ऐप, दोनों पर { $slot-5 } के हस्ताक्षर हैं। { $slot-6 } में प्रकाशक के रूप में { $slot-7 } दिखता है। जर्नल की रिलीज़ के हस्ताक्षरित रिकॉर्ड { $slot-8 }trust.{ $slot-9 }{ $slot-10 } पर हैं।
 
 site.pageinstall.chooseconnectanagentthenonthis = { $slot-1 }एजेंट कनेक्ट करें{ $slot-2 } चुनें, फिर { $slot-3 }इस कंप्यूटर पर{ $slot-4 }, फिर { $slot-5 }जोड़ी बनाने का कोड बनाएँ{ $slot-6 }। कोड एक बार चलता है और 10 मिनट में खत्म हो जाता है।
 
@@ -3248,7 +3248,7 @@ site.pageinstall.inthejournalwindowchoosecontinuein = जर्नल की व
 
 site.pageinstall.inthesolstoneappssettingschoose = { $slot-1 } ऐप की सेटिंग में { $slot-2 }जर्नल{ $slot-3 } चुनें, फिर { $slot-4 }जर्नल खोलें{ $slot-5 }।
 
-site.pageinstall.inyourjournalopennetworkandchoose = अपने जर्नल में { $slot-1 }नेटवर्क{ $slot-2 } खोलें और { $slot-3 }डिवाइस की जोड़ी बनाएँ{ $slot-4 } चुनें। जोड़ी बनाने का लिंक कॉपी करें। { $slot-5 } ऐप की जर्नल सेटिंग में { $slot-6 }दूसरे डिवाइस के जर्नल से जोड़ी बनाएँ{ $slot-7 } चुनें, लिंक पेस्ट करें और पुष्टि करें कि यह आपका जर्नल है।
+site.pageinstall.inyourjournalopennetworkandchoose = अपने जर्नल में { $slot-1 }नेटवर्क{ $slot-2 } खोलें और { $slot-3 }डिवाइस की जोड़ी बनाएँ{ $slot-4 } चुनें। जोड़ी बनाने का लिंक कॉपी करें। { $slot-5 } ऐप की जर्नल सेटिंग में { $slot-6 }किसी दूसरे डिवाइस के जर्नल से जोड़ी बनाएँ{ $slot-7 } चुनें, लिंक पेस्ट करें और पुष्टि करें कि यह आपका जर्नल है।
 
 site.pageinstall.iphoneandipad = { $slot-1 } और { $slot-2 }
 
@@ -3312,7 +3312,7 @@ site.pageinstall.thefullreferenceforconnectinganagent = एजेंट कन�
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = इंस्टॉलर ब्राउज़र में शुरुआती सेटअप खोलता है। वह न खोल सके तो उसका दिया लिंक इस्तेमाल करें। बिना डेस्कटॉप वाले कंप्यूटर पर वह बताता है कि दूसरे कंप्यूटर से सेटअप कैसे खोलें।
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा आपके जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए। लोकल नेटवर्क जर्नल तक पहुँचने के लिए। सूचनाएँ अगर आप उन्हें चालू करें। ऐप सटीक स्थान माँगता है। पूछे जाने पर या बाद में सेटिंग में लगभग का स्थान चुन सकते हैं। आपकी स्क्रीन सिर्फ़ तब जर्नल में जाती है जब आप उसे ब्रॉडकास्ट करें। ऐप से शुरू करें। { $slot-1 } अपना स्क्रीन ब्रॉडकास्ट पैनल दिखाता है। वहीं से या स्क्रीन के ऊपर लाल पट्टी से उसे रोकें।
+site.pageinstall.themicrophoneandyourlocationeachwhen = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा आपके जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए। लोकल नेटवर्क जर्नल तक पहुँचने के लिए। सूचनाएँ अगर आप उन्हें चालू करें। ऐप सटीक स्थान माँगता है। पूछे जाने पर या बाद में सेटिंग में अनुमानित स्थान चुन सकते हैं। आपकी स्क्रीन सिर्फ़ तब जर्नल में जाती है जब आप उसे ब्रॉडकास्ट करें। ऐप से शुरू करें। { $slot-1 } अपना स्क्रीन ब्रॉडकास्ट पैनल दिखाता है। वहीं से या स्क्रीन के ऊपर लाल पट्टी से उसे रोकें।
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए, या जब आप कैमरा डेटा स्रोत चालू करें। सूचनाएँ पहली बार साझा करना शुरू करने पर।
 
@@ -3360,7 +3360,7 @@ site.pageinstall.yourbrowseropensyourjournalspage = ब्राउज़र आ
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = स्क्रीन को डेटा स्रोत के रूप में चालू करने पर डेस्कटॉप पूछता है कि कौन-सी स्क्रीन साझा करनी है।
 
-site.pageinstall.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। { $slot-2 } पता है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
+site.pageinstall.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। इसका पता { $slot-2 } है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
 
 site.pageinstall.yourjournalworksfromyourcomputeralone = आपका जर्नल सिर्फ़ आपके कंप्यूटर से भी काम करता है, इसलिए यह चरण छोड़ सकते हैं। अपने { $slot-1 }, { $slot-2 } या { $slot-3 } फ़ोन को जोड़ने के लिए उसके स्टोर से { $slot-4 } ऐप लें, फिर अपने Mac, { $slot-5 } या { $slot-6 } कंप्यूटर के जर्नल से उसकी जोड़ी बनाएँ। जर्नल में { $slot-7 }नेटवर्क{ $slot-8 } खोलें और { $slot-9 }डिवाइस की जोड़ी बनाएँ{ $slot-10 } चुनें।
 
@@ -3572,7 +3572,7 @@ site.pageintegrate.theserverisopensourceifyou = सर्वर ओपन सो
 
 site.pageintegrate.thetoolstheirschemasandhowa = टूल, उनके स्कीमा और पहुँच की अनुमति उन्हें कैसे छाँटती है
 
-site.pageintegrate.tohaveyouragentreaditgive = अपने एजेंट को यह पढ़ाने के लिए उसे यह दें: { $slot-1 }
+site.pageintegrate.tohaveyouragentreaditgive = अपने एजेंट से यह पढ़वाने के लिए उसे यह दें: { $slot-1 }
 
 site.pageintegrate.tokens = टोकन
 
@@ -3694,7 +3694,7 @@ site.releases.monthoctober = अक्टूबर
 
 site.releases.monthseptember = सितंबर
 
-site.releases.releasenotesforthejournalonmac = Mac पर जर्नल की रिलीज़ के नोट, आसान भाषा में। जर्नल का अपना ऐप है। वही स्मृति है, जिसमें { $slot-1 } ऐप जो लेता है वह सब जाता है।
+site.releases.releasenotesforthejournalonmac = Mac पर जर्नल की रिलीज़ के नोट, आसान भाषा में। अलग ऐप के रूप में जर्नल: वह स्मृति, जिसमें { $slot-1 } ऐप जो लेता है वह सब जाता है।
 
 site.releases.releasenotesforthesolstoneandroidapp = { $slot-2 } के लिए { $slot-1 } ऐप की रिलीज़ के नोट, आसान भाषा में। जोड़ी बनाने और सिंक में बदलाव।
 
