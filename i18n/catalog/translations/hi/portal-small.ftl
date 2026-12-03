@@ -128,7 +128,7 @@ account.backuperase.keyprogressready = 64 में से 64 वर्ण · �
 
 account.backuperase.keytitle = रिकवरी कुंजी
 
-account.backuperase.keytrustbody = आपका ब्राउज़र रिकवरी कुंजी का इस्तेमाल सिर्फ़ एक बार के अनुरोध पर हस्ताक्षर करने के लिए करता है। फिर वह फ़ील्ड खाली कर देता है। कुंजी ख़ुद कभी नेटवर्क पर नहीं भेजी जाती। वेब पेज उस कोड को चलाते हैं जिसे { $slot-1 }, { $slot-2 } से उपलब्ध कराता है। रिकवरी कुंजी तभी डालें जब आपको भरोसा हो कि वह कोड आपके डिवाइस पर ही हस्ताक्षर करेगा।
+account.backuperase.keytrustbody = आपका ब्राउज़र रिकवरी कुंजी का इस्तेमाल सिर्फ़ एक बार के अनुरोध पर हस्ताक्षर करने के लिए करता है। फिर वह फ़ील्ड खाली कर देता है। कुंजी खुद कभी नेटवर्क पर नहीं भेजी जाती। वेब पेज उस कोड को चलाते हैं जिसे { $slot-1 }, { $slot-2 } से उपलब्ध कराता है। रिकवरी कुंजी तभी डालें जब आपको भरोसा हो कि वह कोड आपके डिवाइस पर ही हस्ताक्षर करेगा।
 
 account.backuperase.keytrustsummary = आपकी रिकवरी कुंजी आपके डिवाइस पर कैसे रहती है
 
@@ -548,7 +548,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = गोपन
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = गोपनीय प्रोसेसिंग चालू करने के लिए चालू सदस्यता चाहिए। आपकी सहमति सहेज ली गई है। सदस्यता लें। अगर आपका जर्नल अब भी इंतज़ार कर रहा है, तो एक घंटे तक वह इसे अपने आप चालू कर सकता है।
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। विश्लेषण उस मॉडल पर होता है जिसे { $slot-1 } ख़ुद चलाता है। मॉडल कुछ भी नहीं रखता। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता। कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो कुछ भी नहीं भेजा जाता। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। विश्लेषण उस मॉडल पर होता है जिसे { $slot-1 } खुद चलाता है। मॉडल कुछ भी नहीं रखता। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता। कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो कुछ भी नहीं भेजा जाता। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 
 account.enable.continuewithscout = scout के साथ जारी रखें
 
@@ -1317,7 +1317,7 @@ account.services.confidentialprocessingsends = गोपनीय प्रो�
 
 account.services.confidentialprocessingsends2 = गोपनीय प्रोसेसिंग में
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग उस गोपनीय हार्डवेयर पर होती है जिसे { $slot-1 } चलाता है। इस पर { $slot-2 } का ख़ुद चलाया मॉडल इस्तेमाल होता है। प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग उस गोपनीय हार्डवेयर पर होती है जिसे { $slot-1 } चलाता है। इस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 
 account.services.confirmscoutcovenant = scout की बाध्यकारी प्रतिबद्धताओं की पुष्टि करें
 
@@ -1367,13 +1367,13 @@ account.services.keptfornothing = कुछ भी रखा नहीं जा
 
 account.services.keptfornothing2 = कुछ भी रखा नहीं जाता
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = आपके डिवाइस से बाहर जाते हैं। ऑडियो का स्विच चालू होने पर (यह शुरू से चालू होता है), बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग भी जाती हैं। यह उस डिवाइस पर भी लागू है जिसका ऑडियो आपने बंद किया है। उसका ऑडियो फिर चालू करने के दिन से उसकी रिकॉर्डिंग जाने लगती हैं। जर्नल के विश्लेषण ऐप में, गोपनीय प्रोसेसिंग के विकल्प में स्विच कभी भी बंद करने का विकल्प है। फिर बोली आपके डिवाइस पर टेक्स्ट में बदलती है। आपका जर्नल ख़ुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर कभी आवाज़ की पहचान के नमूने या वक्ताओं की प्रोफ़ाइल नहीं बनतीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } ख़ुद चलाता है। इसमें कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
+account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = आपके डिवाइस से बाहर जाते हैं। ऑडियो का स्विच चालू होने पर (यह शुरू से चालू होता है), बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग भी जाती हैं। यह उस डिवाइस पर भी लागू है जिसका ऑडियो आपने बंद किया है। उसका ऑडियो फिर चालू करने के दिन से उसकी रिकॉर्डिंग जाने लगती हैं। जर्नल के विश्लेषण ऐप में, गोपनीय प्रोसेसिंग के विकल्प में स्विच कभी भी बंद करने का विकल्प है। फिर बोली आपके डिवाइस पर टेक्स्ट में बदलती है। आपका जर्नल खुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर कभी आवाज़ की पहचान के नमूने या वक्ताओं की प्रोफ़ाइल नहीं बनतीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } खुद चलाता है। इसमें कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
 
 account.services.modelissameeitherwayparakeettdt = दोनों तरीकों में मॉडल वही है: parakeet-tdt-0.6b-v3। यह Parakeet की वही पीढ़ी है जो आपके डिवाइस पर solstone ऐप इस्तेमाल करता है। आपका जर्नल सेवा से मिले मॉडल की पहचान जाँचता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
 
-account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } ख़ुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 
-account.services.modelsolpbcrunsitselfwithno = एक मॉडल जिसे { $slot-1 } ख़ुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। यह { $slot-2 } में { $slot-3 } के संचालन वाले गोपनीय GPU पर चलता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है।
+account.services.modelsolpbcrunsitselfwithno = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। यह { $slot-2 } में { $slot-3 } के संचालन वाले गोपनीय GPU पर चलता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है।
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }इस साइन-इन रिकॉर्ड के लिए गोपनीय प्रोसेसिंग उपलब्ध है
 
@@ -1385,11 +1385,11 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }आप�
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }आपका निजी नेटवर्क चालू है
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का ख़ुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का ख़ुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
 
-account.services.noanalyticsandnotrackingsignin = कोई एनालिटिक्स या ट्रैकिंग नहीं। साइन इन सिर्फ़ अपनी चालू सेवाएँ प्रबंधित करने के लिए करें। solstone ख़ुद आपको कभी साइन इन करने को नहीं कहता।
+account.services.noanalyticsandnotrackingsignin = कोई एनालिटिक्स या ट्रैकिंग नहीं। साइन इन सिर्फ़ अपनी चालू सेवाएँ प्रबंधित करने के लिए करें। solstone खुद आपको कभी साइन इन करने को नहीं कहता।
 
 account.services.noanalyticsnobehavioralprofilingandno = कोई एनालिटिक्स या व्यवहार की प्रोफ़ाइल नहीं। बीच में सिर्फ़ आपके फ़ोन की पुश सेवा है और iPhone के लिए { $slot-1 } है। सूचना पहुँचाने का एक बीच का चरण हमारे लिए उसके नेटवर्क पर चलता है। सूचनाएँ कभी आपकी निगरानी का ज़रिया नहीं बनतीं।
 
@@ -1607,7 +1607,7 @@ account.services.year = / वर्ष
 
 account.services.youchoosewhatitmayseeyourwholejournaloronlythe = यह आपकी पसंद है कि एजेंट क्या देख सकता है: पूरा जर्नल या सिर्फ़ आपके चुने हुए पहलू। इस कनेक्शन से आपका एजेंट जर्नल में खोज सकता है और उसे पढ़ सकता है। वह वहाँ अपने नोट भी रख सकता है। वह किसी और चीज़ को जोड़, बदल या मिटा नहीं सकता।
 
-account.services.yougetshortheadsuponyour = आपके फ़ोन या लैपटॉप पर एक छोटी सूचना आती है। सामग्री ख़ुद कभी नहीं आती।
+account.services.yougetshortheadsuponyour = आपके फ़ोन या लैपटॉप पर एक छोटी सूचना आती है। सामग्री खुद कभी नहीं आती।
 
 account.services.youneverhavepayusbringyour = आपको हमें कभी भुगतान नहीं करना पड़ता। अपना बकेट (Backblaze B2, S3 या कोई भी बकेट) मुफ़्त में इस्तेमाल करें। उसे अपने जर्नल से सेट करें। यहाँ सिर्फ़ उस स्टोरेज के लिए भुगतान है जिसे { $slot-1 } आपके लिए चलाता है।
 
@@ -1635,7 +1635,7 @@ account.services.yourjournalmustverifyservicebeforeanything3 = कुछ भी 
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = कुछ भी भेजने से पहले आपके जर्नल को सेवा का सत्यापन करना होगा। सत्यापन न हो तो वह कुछ नहीं भेजता।
 
-account.services.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। { $slot-2 } पता है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
+account.services.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। इसका पता { $slot-2 } है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
 
 account.services.yourjournalstaysondeviceitruns = आपका जर्नल उसी डिवाइस पर रहता है जिस पर वह चलता है। आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल आपके डिवाइस पर बनती हैं और कभी उससे बाहर नहीं जातीं। कोई सामग्री किसी तीसरे AI प्रदाता के पास नहीं जाती।
 
@@ -1709,7 +1709,7 @@ account.signin.enteryouremailand6digitcode = अपना ईमेल पता
 
 account.signin.foronetimecodewhenyoudon = पासकी पास में न हो तो एक बार का कोड पाने के लिए।
 
-account.signin.howyougetintothispagemanage = अपनी सेवाएँ प्रबंधित करने के लिए इस पेज पर ऐसे आते हैं। solstone ख़ुद आपको कभी साइन इन करने को नहीं कहता। साइन इन सिर्फ़ यहीं होता है।
+account.signin.howyougetintothispagemanage = अपनी सेवाएँ प्रबंधित करने के लिए इस पेज पर ऐसे आते हैं। solstone खुद आपको कभी साइन इन करने को नहीं कहता। साइन इन सिर्फ़ यहीं होता है।
 
 account.signin.howyousigninaddmorethan = पासकी से साइन इन होता है। बैकअप या दूसरे डिवाइस के लिए एक से ज़्यादा पासकी जोड़ें।
 
@@ -1983,9 +1983,9 @@ account.transparency.brokerauthenticationhash = ब्रोकर प्रम�
 
 account.transparency.brokerauthorizationscope = ब्रोकर के प्राधिकरण का दायरा
 
-account.transparency.brokerreservationcoordinate = ब्रोकर में आरक्षण का स्थान
+account.transparency.brokerreservationcoordinate = ब्रोकर में आरक्षित स्लॉट का स्थान
 
-account.transparency.brokerreservationidentifier = ब्रोकर में आरक्षण की पहचान
+account.transparency.brokerreservationidentifier = ब्रोकर में आरक्षित स्लॉट की पहचान
 
 account.transparency.brokerstoragecoordinate = ब्रोकर में स्टोरेज का स्थान
 
@@ -2047,7 +2047,7 @@ account.transparency.from = से
 
 account.transparency.historyyourscoutstatus = आपकी scout स्थिति का इतिहास
 
-account.transparency.hostnamereservationskeptafterdeletionsoan = मिटाने के बाद भी होस्टनाम का आरक्षण रखा जाता है ताकि पुराना पता किसी और को न दिया जा सके
+account.transparency.hostnamereservationskeptafterdeletionsoan = मिटाने के बाद भी होस्टनाम आरक्षित रखा जाता है ताकि पुराना पता किसी और को न दिया जा सके
 
 account.transparency.id = ID
 
@@ -2129,7 +2129,7 @@ account.transparency.passkeysincludingrevokedpasskeys = पासकी, रद�
 
 account.transparency.peppereddigestthatsuppressesduplicatesend = गुप्त मान मिलाकर बनाया गया डाइजेस्ट, जो एक ही चीज़ दोबारा भेजने से रोकता है
 
-account.transparency.permanenthostnamereservationwithnoaccountjoin = स्थायी होस्टनाम आरक्षण जिसका मिटाने के बाद किसी खाते से जुड़ाव नहीं रहता
+account.transparency.permanenthostnamereservationwithnoaccountjoin = स्थायी आरक्षित होस्टनाम जिसका मिटाने के बाद किसी खाते से जुड़ाव नहीं रहता
 
 account.transparency.pinned = पिन किया गया
 
@@ -2155,7 +2155,7 @@ account.transparency.renewalnoticessentyou = आपको भेजे गए �
 
 account.transparency.renews = नवीनीकरण होगा
 
-account.transparency.reservationcreationtimeremainswithpermanentlabel = स्थायी लेबल के साथ आरक्षण बनने का समय रहता है
+account.transparency.reservationcreationtimeremainswithpermanentlabel = स्थायी लेबल के साथ आरक्षित स्लॉट बनने का समय रहता है
 
 account.transparency.retainedattemptcount = कोशिशों की रखी गई संख्या
 
@@ -2255,7 +2255,7 @@ account.transparency.to = तक
 
 account.transparency.transientauthenticationstate = अस्थायी प्रमाणीकरण स्थिति
 
-account.transparency.transientbackupcredentialreservations = बैकअप क्रेडेंशियल के अस्थायी आरक्षण
+account.transparency.transientbackupcredentialreservations = बैकअप क्रेडेंशियल के अस्थायी आरक्षित स्लॉट
 
 account.transparency.transientbrokerstate = ब्रोकर की अस्थायी स्थिति
 
