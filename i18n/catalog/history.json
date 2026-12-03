@@ -48300,6 +48300,59 @@
       "selector": null
     },
     {
+      "id": "site.integrate.calendarresultscarryajournallink",
+      "resource": "m736974652e696e746567726174652e63616c656e646172726573756c74736361727279616a6f75726e616c6c696e6b",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>calendar_version</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>\"latest\"</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>\"recorded\"</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>calendar_changed_to</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>person</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>place</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>activity</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>speaker</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.cycleandpregnancyneedsbodyandits",
       "resource": "m736974652e696e746567726174652e6379636c65616e64707265676e616e63796e65656473626f6479616e64697473",
       "namespace": "site.integrate",
@@ -48910,6 +48963,94 @@
       "selector": null
     },
     {
+      "id": "site.integrate.getentityreturnsupto100notesapage",
+      "resource": "m736974652e696e746567726174652e676574656e7469747972657475726e737570746f3130306e6f7465736170616765",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>get_entity</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>notes_order</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>\"oldest\"</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>reference</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>next_cursor</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>cursor</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>notes_total</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>day_to</code>"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>last_seen</code>"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "<code>include_photo</code>"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "<code>photo.state</code>"
+        },
+        {
+          "name": "slot-12",
+          "kind": "command",
+          "value": "<code>photo.resource_uri</code>"
+        },
+        {
+          "name": "slot-13",
+          "kind": "command",
+          "value": "<code>all_facets</code>"
+        },
+        {
+          "name": "slot-14",
+          "kind": "command",
+          "value": "<code>list_entities</code>"
+        },
+        {
+          "name": "slot-15",
+          "kind": "command",
+          "value": "<code>include_summary</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.getweekwithdayfromanddaytoreadsa",
       "resource": "m736974652e696e746567726174652e6765747765656b7769746864617966726f6d616e64646179746f726561647361",
       "namespace": "site.integrate",
@@ -48943,6 +49084,44 @@
           "name": "slot-5",
           "kind": "command",
           "value": "<code>cursor</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.groupbyalsotakeshoureachactivitys",
+      "resource": "m736974652e696e746567726174652e67726f75706279616c736f74616b6573686f757265616368616374697669747973",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>group_by</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>hour</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>days</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>first_day</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>last_day</code>"
         }
       ],
       "selector": null
@@ -50122,6 +50301,89 @@
       "selector": null
     },
     {
+      "id": "site.integrate.searchwithsummarysettotruecounts",
+      "resource": "m736974652e696e746567726174652e7365617263687769746873756d6d617279736574746f74727565636f756e7473",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>search</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>summary</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>count_is_lower_bound</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>limit</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>cursor</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>compact</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>dedup</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>\"day\"</code>"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>returned</code>"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "<code>days_returned</code>"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "<code>has_more</code>"
+        },
+        {
+          "name": "slot-12",
+          "kind": "command",
+          "value": "<code>next_cursor</code>"
+        },
+        {
+          "name": "slot-13",
+          "kind": "command",
+          "value": "<code>truncated</code>"
+        },
+        {
+          "name": "slot-14",
+          "kind": "command",
+          "value": "<code>list_transcripts</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.signin",
       "resource": "m736974652e696e746567726174652e7369676e696e",
       "namespace": "site.integrate",
@@ -50219,6 +50481,59 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.thefirstpageofaweekorrangewithphotos",
+      "resource": "m736974652e696e746567726174652e7468656669727374706167656f66617765656b6f7272616e67657769746870686f746f73",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>include</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>photos</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>photos_total</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>photos_truncated</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>photos_count_is_lower_bound</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>search</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>kind</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>compact</code>"
+        }
+      ],
       "selector": null
     },
     {
@@ -50402,6 +50717,59 @@
           "name": "slot-4",
           "kind": "command",
           "value": "<code>untimed</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.toreadonekindacrossarangewithout",
+      "resource": "m736974652e696e746567726174652e746f726561646f6e656b696e646163726f73736172616e6765776974686f7574",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>get_week</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>day_from</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>day_to</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>compact</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>include</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>body_totals</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>places_precision</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>visits_by_day</code>"
         }
       ],
       "selector": null

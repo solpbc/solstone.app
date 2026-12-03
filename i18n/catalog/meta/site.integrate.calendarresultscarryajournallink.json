@@ -1,0 +1,58 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1360,
+  "source_revision": "a8f65e27d5ee0aad21cc3728a4201ee5c70274300c9d3b04e8a3bea8642de859",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>calendar_version</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>\"latest\"</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>\"recorded\"</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>calendar_changed_to</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>person</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>place</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>activity</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>speaker</code>"
+    }
+  ]
+}

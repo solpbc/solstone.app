@@ -1,0 +1,43 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 682,
+  "source_revision": "1b679d7ff36a6b0d0502fce5f4321dd5a80cba7448aee7a3e459d52aded7bb00",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>group_by</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>hour</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>days</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>first_day</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>last_day</code>"
+    }
+  ]
+}

@@ -7871,6 +7871,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.calendarresultscarryajournallink": {
+    resourceKey: "m736974652e696e746567726174652e63616c656e646172726573756c74736361727279616a6f75726e616c6c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.cycleandpregnancyneedsbodyandits": {
     resourceKey: "m736974652e696e746567726174652e6379636c65616e64707265676e616e63796e65656473626f6479616e64697473",
     formatIntent: "text",
@@ -7937,8 +7943,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.getentityreturnsupto100notesapage": {
+    resourceKey: "m736974652e696e746567726174652e676574656e7469747972657475726e737570746f3130306e6f7465736170616765",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.getweekwithdayfromanddaytoreadsa": {
     resourceKey: "m736974652e696e746567726174652e6765747765656b7769746864617966726f6d616e64646179746f726561647361",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.groupbyalsotakeshoureachactivitys": {
+    resourceKey: "m736974652e696e746567726174652e67726f75706279616c736f74616b6573686f757265616368616374697669747973",
     formatIntent: "text",
     arguments: [
     ],
@@ -8099,6 +8117,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.searchwithsummarysettotruecounts": {
+    resourceKey: "m736974652e696e746567726174652e7365617263687769746873756d6d617279736574746f74727565636f756e7473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.signin": {
     resourceKey: "m736974652e696e746567726174652e7369676e696e",
     formatIntent: "text",
@@ -8141,6 +8165,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.thefirstpageofaweekorrangewithphotos": {
+    resourceKey: "m736974652e696e746567726174652e7468656669727374706167656f66617765656b6f7272616e67657769746870686f746f73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.thensignin": {
     resourceKey: "m736974652e696e746567726174652e7468656e7369676e696e",
     formatIntent: "text",
@@ -8161,6 +8191,12 @@ const MESSAGES = {
   },
   "site.integrate.topointtoamomentina": {
     resourceKey: "m736974652e696e746567726174652e746f706f696e74746f616d6f6d656e74696e61",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.toreadonekindacrossarangewithout": {
+    resourceKey: "m736974652e696e746567726174652e746f726561646f6e656b696e646163726f73736172616e6765776974686f7574",
     formatIntent: "text",
     arguments: [
     ],

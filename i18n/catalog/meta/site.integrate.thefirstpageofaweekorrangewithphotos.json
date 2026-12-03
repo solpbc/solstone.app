@@ -1,0 +1,58 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 912,
+  "source_revision": "361cff1e9782e283b651a0edf28e1a349694302ad3fd1b13e055fb5af7b8a41d",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>include</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>photos</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>photos_total</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>photos_truncated</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>photos_count_is_lower_bound</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>search</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>kind</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>compact</code>"
+    }
+  ]
+}

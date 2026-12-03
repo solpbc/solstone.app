@@ -1,0 +1,93 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 2040,
+  "source_revision": "183b848260fee5e7d83aa5f41dec94f44990fa8bd0d654cff4359e4739e0d487",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>get_entity</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>notes_order</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>\"oldest\"</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>reference</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>next_cursor</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>cursor</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>notes_total</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>day_to</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>last_seen</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>include_photo</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>photo.state</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>photo.resource_uri</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>all_facets</code>"
+    },
+    {
+      "name": "slot-14",
+      "kind": "command",
+      "value": "<code>list_entities</code>"
+    },
+    {
+      "name": "slot-15",
+      "kind": "command",
+      "value": "<code>include_summary</code>"
+    }
+  ]
+}

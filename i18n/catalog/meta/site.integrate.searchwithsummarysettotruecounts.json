@@ -1,0 +1,88 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1698,
+  "source_revision": "d598263a6f8474b8ee9a543e057b13c4d587179475300d71be301394a94c4ee5",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>search</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>summary</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>count_is_lower_bound</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>limit</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>cursor</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>compact</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>dedup</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>\"day\"</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>returned</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>days_returned</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>has_more</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>next_cursor</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>truncated</code>"
+    },
+    {
+      "name": "slot-14",
+      "kind": "command",
+      "value": "<code>list_transcripts</code>"
+    }
+  ]
+}
