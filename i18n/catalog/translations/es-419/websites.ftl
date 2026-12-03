@@ -2448,29 +2448,17 @@ site.index.yourdigitallifeshouldbelong = tu vida digital debería pertenecerte, 
 
 site.index.yourowndevicesdothe = son tus propios dispositivos los que guardan lo que compartes. tú eliges qué compartir, desde tu pantalla y tu audio hasta los lugares a los que vas. todo va a tu diario privado, que alojas solo tú.
 
-site.index.shortanswersteadyandaffectionate = En pocas palabras: fue una relación constante y afectuosa, sostenida sobre todo por cartas. Estuvieron separados casi todo el año. Lo único que quedaba pendiente entre ustedes era la pregunta que Anne hizo en abril, y solo la contestaste con claridad por escrito a fines de diciembre.
 
-site.index.howtheyearwent = Cómo transcurrió el año
 
-site.index.winterlettersonlyherletterscame = { $slot-1 }Invierno (solo cartas).{ $slot-2 } Sus cartas llegaban con Hobbins, el mensajero, y trataban sobre todo de la casa y el dinero. En febrero dijiste de una de ellas: { $slot-3 }"Solo noticias. Es menos común."{ $slot-4 } En marzo anotó con otra tinta la deuda de 14s 6d de tu padre y escribió que "no tiene por qué preocuparte". Tu respuesta para ti mismo fue: { $slot-5 }"Para eso está."{ $slot-6 }
 
-site.index.springvisitlatemarchtoapril8 = { $slot-1 }Visita de primavera (de fines de marzo al 8 de abril).{ $slot-2 } El 5 de abril, junto al arroyo, te preguntó si Londres era donde trabajabas o donde vivías. Dijiste: "Las dos cosas." Ella respondió { $slot-3 }"Eso fueron tres respuestas. Te pedí una", { $slot-4 }cambió de tema para hablar del precio de la mantequilla y no volvió a preguntar. Ese mismo día le diste 18 chelines y te quedaste con los 60 cosidos a la lona. El 8 de abril { $slot-5 }la dejaste de pie en la entrada{ $slot-6 } y ella dijo: "No estoy haciendo la pregunta."
 
-site.index.summerthefirethenyouwalkedhome = { $slot-1 }Verano (el incendio, luego volviste a casa a pie).{ $slot-2 } En julio escribió sobre el incendio ("Nada de lo nuestro"). En sus cartas te dijo tanto "no vengas" como "ven para la cosecha". Volviste a casa a pie y { $slot-3 }ella te vendó los pies llenos de ampollas{ $slot-4 }.
 
-site.index.augustwasthewarmeststretchof = { $slot-1 }Agosto fue el tramo más cálido del año.{ $slot-2 } Te lastimaste la espalda al levantar el segundo tramo de la estructura y ella se burló: "Treinta y un años, y haciendo alarde frente a los carpinteros." Luego te acostó: { $slot-3 }"Tonto. Quédate quieto. Yo te cuido."{ $slot-4 } El 16 de agosto te acompañó a la casa grande de Chapel Street. Por fin respondiste la pregunta de abril: { $slot-5 }"Trabajo ahí. No vivo ahí."{ $slot-6 } Ella dijo: "Esa, entonces." Pediste tres años y ella dijo que te daría { $slot-7 }"hasta que te crea", { $slot-8 }porque "tres años es lo que ofrece un hombre cuando quiere que dejen de preguntarle". En la puerta, al despedirte, dijo: "Cuídate esa espalda. Y cuando escribas, di algo."
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }Otoño e invierno (de vuelta a las cartas).{ $slot-2 } Escribiste { $slot-3 }tu carta del 31 de agosto{ $slot-4 } después de tachar tres comienzos. Todavía ofrece "tres años". La sellaste para enviarla con Hobbins el 11. En noviembre arreglaste la colada de invierno y el dinero de Navidad. Dijiste que era "una discusión que no pretendo ganar". En diciembre dijiste en casa que no estarías para Navidad porque requerían a la compañía en Richmond.
 
-site.index.whereitstoodatyearsend = Cómo quedaron las cosas al terminar el año
 
-site.index.yourdecember30draftfinallysays = Tu borrador del 30 de diciembre por fin lo dice con claridad: { $slot-1 }"Trabajo en Londres. Vivo donde estás tú. Lo demás es aritmética."{ $slot-2 } También dice que tienes nueve libras más y que no le has preguntado a nadie cuánto cuesta una casa. Pero tu diario registra que no lo enviaste.
 
-site.index.sotherewasnofightshewaspatient = Así que no hubo pelea. Ella fue paciente y práctica, y no insistió. La tensión venía de la distancia, del dinero que te guardabas y de tu costumbre de ofrecer plazos cuando ella te pedía una respuesta clara. Por lo que leí, quedan dos cosas sin aclarar:
 
-site.index.whethertheaugustletteractually = si la carta de agosto realmente salió con Hobbins
 
-site.index.whetherthedecemberonewasever = si alguna vez enviaste la de diciembre
 
 site.index.thewholeansweraasitcameback = la respuesta completa, tal como llegó
 

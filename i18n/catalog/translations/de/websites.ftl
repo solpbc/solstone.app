@@ -2382,15 +2382,12 @@ site.index.anotefromthefounder = eine Notiz vom Gründer
 
 site.index.applewatch = { $slot-1 }
 
-site.index.augustwasthewarmeststretchof = { $slot-1 }Der August war die wärmste Zeit des Jahres.{ $slot-2 } Beim Aufrichten des zweiten Jochs im Gerüst hast du dir den Rücken verletzt, und sie zog dich damit auf: "Einunddreißig, und vor den Zimmerleuten auftrumpfen." Dann brachte sie dich ins Bett: { $slot-3 }"Du großer Dummkopf. Bleib liegen. Ich bin bei dir."{ $slot-4 } Am 16. August ging sie mit dir bis zum großen Haus in der Chapel Street. Endlich hast du die Frage aus dem April beantwortet: { $slot-5 }"Ich arbeite dort. Ich wohne dort nicht."{ $slot-6 } Sie sagte: "Dann also das." Du hast um drei Jahre gebeten, und sie sagte, sie gebe dir Zeit { $slot-7 }"bis ich dir glaube",{ $slot-8 } denn "drei Jahre bietet ein Mann an, wenn er nicht mehr gefragt werden will". Als du an der Tür standest, um zu gehen, sagte sie: "Bring deinen Rücken wieder in Ordnung. Und wenn du schreibst, sag etwas."
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }Herbst und Winter (wieder Briefe).{ $slot-2 } Du schriebst { $slot-3 }deinen Brief vom 31. August{ $slot-4 }, nachdem du drei Anfänge durchgestrichen hattest. Darin bietest du noch immer "drei Jahre" an. Er wurde versiegelt und sollte am 11. mit Hobbins mitgehen. Im November hast du die Winterwäsche und das Weihnachtsgeld abgerechnet und gesagt, das sei "kein Streit, den ich gewinnen will". Im Dezember hast du dem Haushalt geschrieben, dass du zu Weihnachten nicht nach Hause kommst, weil die Truppe in Richmond verlangt wurde.
 
 site.index.awatercolorportraitofjeremie = ein Aquarellporträt von jeremie miller, lächelnd, mit weißer Brille
 
 site.index.checkitsours = prüfen, ob es von uns ist
 
-site.index.howtheyearwent = Wie das Jahr verlief
 
 site.index.howwerethingsbetweenanneandme = Wie stand es letztes Jahr zwischen Anne und mir?
 
@@ -2422,7 +2419,6 @@ site.index.readbackanydaywhat = lies einen beliebigen Tag nach: was du getan has
 
 site.index.readthecode = den Code lesen
 
-site.index.shortanswersteadyandaffectionate = Kurze Antwort: beständig und liebevoll, vor allem in Briefen. Ihr wart fast das ganze Jahr getrennt. Offen blieb zwischen euch die Frage, die Anne im April stellte. Erst Ende Dezember hast du sie auf Papier klar beantwortet.
 
 site.index.solpbcacompanyofone = { $slot-1 }, ein Unternehmen aus einer einzigen Person
 
@@ -2442,11 +2438,8 @@ site.index.solstonethejournalyouve = { $slot-1 } · das Journal, das du dir imme
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: das Journal, das du dir immer gewünscht hast, für dich behalten
 
-site.index.sotherewasnofightshewaspatient = Es gab also keinen Streit. Sie blieb geduldig und pragmatisch und drängte nicht. Die Spannung kam von der Entfernung, dem zurückgehaltenen Geld und deiner Gewohnheit, Fristen vorzuschlagen, wenn sie eine klare Antwort wollte. Zwei Dinge bleiben nach dem, was ich gelesen habe, unklar:
 
-site.index.springvisitlatemarchtoapril8 = { $slot-1 }Besuch im Frühling (Ende März bis 8. April).{ $slot-2 } Am 5. April fragte sie dich am Bach, ob du in London arbeitest oder dort lebst. Du sagtest: "Beides." Sie antwortete: { $slot-3 }"Das waren drei Antworten. Ich habe nach einer gefragt."{ $slot-4 } Dann wechselte sie zum Butterpreis und fragte nicht noch einmal. Am selben Tag gabst du ihr 18 Schilling und behieltest die 60, die ins Segeltuch eingenäht waren. Am 8. April { $slot-5 }ließest du sie im Türrahmen stehen{ $slot-6 }, und sie sagte: "Ich stelle die Frage nicht."
 
-site.index.summerthefirethenyouwalkedhome = { $slot-1 }Sommer (das Feuer, dann dein Fußweg nach Hause).{ $slot-2 } Im Juli schrieb sie vom Brand ("Nichts von uns"). In ihren Briefen stand sowohl "komm nicht" als auch "komm zur Ernte". Du gingst zu Fuß nach Hause, und { $slot-3 }sie verband deine wundgelaufenen Füße{ $slot-4 }.
 
 site.index.theactivitypagewithclaudecodesfourteen = die Aktivitätsseite in der Agenten-App des Journals mit ihren Summen und den vierzehn beantworteten Anfragen von Claude Code an search, list_entities, get_entity, get_week, list_activities und get_transcript
 
@@ -2464,19 +2457,14 @@ site.index.whatgoesin = was eingeht
 
 site.index.whatyourjournalrecorded = was dein Journal festgehalten hat
 
-site.index.whereitstoodatyearsend = Wie es am Jahresende stand
 
-site.index.whethertheaugustletteractually = ob der Augustbrief tatsächlich mit Hobbins mitging
 
-site.index.whetherthedecemberonewasever = ob der Dezemberbrief je abgeschickt wurde
 
-site.index.winterlettersonlyherletterscame = { $slot-1 }Winter (nur Briefe).{ $slot-2 } Ihre Briefe kamen mit dem Boten Hobbins und handelten meist vom Haushalt und vom Geld. Im Februar nanntest du einen davon { $slot-3 }"Nur Neuigkeiten. Das ist seltener."{ $slot-4 } Im März vermerkte sie die Schuld deines Vaters von 14s 6d mit einer anderen Tinte und schrieb, sie "müsse dich nicht beunruhigen". Deine Antwort an dich selbst war: { $slot-5 }"Genau das soll sie."{ $slot-6 }
 
 site.index.youcansafelyletan = du kannst einem Agenten deiner Wahl sicher Lesezugriff auf dein Journal geben. dein Journal bewahrt einen Datensatz über alles auf, was der Agent abgefragt hat.
 
 site.index.yourdays = deine Tage
 
-site.index.yourdecember30draftfinallysays = In deinem Entwurf vom 30. Dezember sagst du es endlich geradeheraus: { $slot-1 }"Ich arbeite in London. Ich lebe dort, wo du bist. Der Rest ist Rechnen."{ $slot-2 } Darin steht auch, dass du neun Pfund mehr hast und niemanden nach dem Preis eines Hauses gefragt hast. Dein Journal hält aber fest, dass du den Brief nicht abgeschickt hast.
 
 site.index.yourdigitallifeshouldbelong = dein digitales Leben sollte dir gehören, auch wenn Agenten damit arbeiten. dafür entwickle ich { $slot-1 }.
 

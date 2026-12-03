@@ -2382,15 +2382,12 @@ site.index.anotefromthefounder = 来自创始人的说明
 
 site.index.applewatch = { $slot-1 }
 
-site.index.augustwasthewarmeststretchof = { $slot-1 }八月是这一年最暖和的一段时间。{ $slot-2 } 你在立起构架的第二开间时伤了背，她为此取笑你：“三十一了，还在木匠面前显摆。”然后她把你安顿到床上：{ $slot-3 }“你这个大傻瓜。躺着别动。有我在。”{ $slot-4 } 8月16日，她陪你走到 Chapel Street 的大房子。你终于回答了四月的那个问题：{ $slot-5 }“我在那里工作。我不住在那里。”{ $slot-6 } 她说：“那就这个。”你要了三年，她说她给你的是{ $slot-7 }“直到我相信你”，{ $slot-8 }因为“三年是一个男人想把这问话了结时才会给出的。”你离开时，她在门口说：“把背养好。写信的时候，说点什么。”
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }秋冬（又靠书信来往）。{ $slot-2 }你划掉了三种开头，才写成{ $slot-3 }8月31日的信{ $slot-4 }。信里仍提了“三年”。你封好了信，准备在11日请 Hobbins 带走。11月，你把冬天洗衣和圣诞用钱的事安排妥当，说这“不是我想争个输赢的事”。12月，你告诉家里人，圣诞节不能回家，因为 Richmond 那边需要剧团过去。
 
 site.index.awatercolorportraitofjeremie = jeremie miller 的水彩肖像，微笑着，戴着白色眼镜
 
 site.index.checkitsours = 验证是否来自我们
 
-site.index.howtheyearwent = 这一年是怎么过的
 
 site.index.howwerethingsbetweenanneandme = 去年 Anne 和我之间怎么样？
 
@@ -2422,7 +2419,6 @@ site.index.readbackanydaywhat = 回看任何一天：你做了什么、和谁在
 
 site.index.readthecode = 读代码
 
-site.index.shortanswersteadyandaffectionate = 简短地说：感情稳定而亲近，主要靠书信维系。你们这一年大部分时间都不在一起。你们之间唯一悬而未决的是 Anne 在四月问的那个问题，直到十二月底，你才在信里把话说明白。
 
 site.index.solpbcacompanyofone = { $slot-1 }，一个人的公司
 
@@ -2442,11 +2438,8 @@ site.index.solstonethejournalyouve = { $slot-1 } · 你一直想要的 journal�
 
 site.index.solstonethejournalyouve2 = { $slot-1 }：你一直想要的 journal，为你留着
 
-site.index.sotherewasnofightshewaspatient = 所以没有争吵。她耐心，也实际，没有逼你。那份紧张来自距离，来自扣下的钱，也来自你的习惯：她要一个明白的回答，你却给出时间表。从我读到的来看，有两件事还不清楚：
 
-site.index.springvisitlatemarchtoapril8 = { $slot-1 }春日来访（3月下旬到 4月8日）。{ $slot-2 } 4月5日在溪边，她问伦敦是你工作的地方，还是你住的地方。你说：“两个都是。”她回答{ $slot-3 }“那是三个答案。我只要一个，”{ $slot-4 } 把话题转到黄油的价钱，并且没有再问。同一天，你给了她 18 先令，把缝在帆布里的 60 留了下来。4月8日，你{ $slot-5 }留下她站在门口{ $slot-6 }，她说：“我不是在问那个问题。”
 
-site.index.summerthefirethenyouwalkedhome = { $slot-1 }夏（那场火，然后你走回了家）。{ $slot-2 } 7月，她写信说起那场火（“没有我们的”）。她的信里既说“别来”，也说“收成的时候来”。你走回了家，{ $slot-3 }她包扎了你起泡的双脚{ $slot-4 }。
 
 site.index.theactivitypagewithclaudecodesfourteen = journal 的智能体应用中的活动页：各项合计，然后是 Claude Code 的 14 次请求，全部已处理，用到 search、list_entities、get_entity、get_week、list_activities 和 get_transcript
 
@@ -2464,19 +2457,14 @@ site.index.whatgoesin = 收进什么
 
 site.index.whatyourjournalrecorded = 你的 journal 记下的
 
-site.index.whereitstoodatyearsend = 到年底时的情形
 
-site.index.whethertheaugustletteractually = 八月的那封信是否真的交给 Hobbins 寄走
 
-site.index.whetherthedecemberonewasever = 十二月的那封是否曾经寄出
 
-site.index.winterlettersonlyherletterscame = { $slot-1 }冬（只有信）。{ $slot-2 } 她的信由送信人 Hobbins 带来，大多是家里的消息和钱。2月，你把其中一封称作{ $slot-3 }“只是消息。这更少见。”{ $slot-4 } 3月，她用另一种墨水记下你父亲 14s 6d 的债，并写道它“不必烦你”。你对自己的回答是{ $slot-5 }“本来就要烦你。”{ $slot-6 }
 
 site.index.youcansafelyletan = 你可以放心地让你选择的智能体读取你的 journal，而你的 journal 会留着它请求过的每一项的记录。
 
 site.index.yourdays = 你的日子
 
-site.index.yourdecember30draftfinallysays = 你 12月30日的草稿终于直说了：{ $slot-1 }“我在伦敦工作。我住在你所在的地方。其余的是算术。”{ $slot-2 } 它还说你多了九英镑，也还没有问过任何人房子的价钱。但 journal 记下了你没有把它寄出。
 
 site.index.yourdigitallifeshouldbelong = 你的数字生活应当属于你，即便智能体在此基础上工作。我在构建 { $slot-1 }，就是为了让这一点成真。
 

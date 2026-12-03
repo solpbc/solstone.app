@@ -7211,14 +7211,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.augustwasthewarmeststretchof": {
-    resourceKey: "m736974652e696e6465782e6175677573747761737468657761726d657374737472657463686f66",
+  "site.index.augustthreeweekshomeandthehouse": {
+    resourceKey: "m736974652e696e6465782e61756775737474687265657765656b73686f6d65616e64746865686f757365",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.index.autumnandwinterbacktoletters": {
-    resourceKey: "m736974652e696e6465782e617574756d6e616e6477696e7465726261636b746f6c657474657273",
+  "site.index.autumnandwinterbyletter": {
+    resourceKey: "m736974652e696e6465782e617574756d6e616e6477696e74657262796c6574746572",
     formatIntent: "text",
     arguments: [
     ],
@@ -7235,8 +7235,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.howtheyearwent": {
-    resourceKey: "m736974652e696e6465782e686f777468657965617277656e74",
+  "site.index.christmasworkkeptyouinlondon": {
+    resourceKey: "m736974652e696e6465782e6368726973746d6173776f726b6b657074796f75696e6c6f6e646f6e",
     formatIntent: "text",
     arguments: [
     ],
@@ -7301,6 +7301,78 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.index.on10augustthewalktoshotteryyou": {
+    resourceKey: "m736974652e696e6465782e6f6e313061756775737474686577616c6b746f73686f7474657279796f75",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on11septemberherreplywaswarmihad": {
+    resourceKey: "m736974652e696e6465782e6f6e313173657074656d6265726865727265706c797761737761726d69686164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on16augustoutsidethebighouseyou": {
+    resourceKey: "m736974652e696e6465782e6f6e31366175677573746f757473696465746865626967686f757365796f75",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on16novemberyouagreedtohowshehad": {
+    resourceKey: "m736974652e696e6465782e6f6e31366e6f76656d626572796f75616772656564746f686f77736865686164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on18augustatthedoorasyouleftmend": {
+    resourceKey: "m736974652e696e6465782e6f6e31386175677573746174746865646f6f726173796f756c6566746d656e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on30decemberyouaskedmeathingat": {
+    resourceKey: "m736974652e696e6465782e6f6e3330646563656d626572796f7561736b65646d65617468696e676174",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on31augustyoucrossedoutthreeopenings": {
+    resourceKey: "m736974652e696e6465782e6f6e3331617567757374796f7563726f737365646f757474687265656f70656e696e6773",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on31julyyouwalkedhomebecauseahorse": {
+    resourceKey: "m736974652e696e6465782e6f6e33316a756c79796f7577616c6b6564686f6d656265636175736561686f727365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on31marchathomeyoupassedonmistress": {
+    resourceKey: "m736974652e696e6465782e6f6e33316d617263686174686f6d65796f757061737365646f6e6d69737472657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on5aprilatthebrooksheaskedislondon": {
+    resourceKey: "m736974652e696e6465782e6f6e35617072696c617474686562726f6f6b73686561736b656469736c6f6e646f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on5aprilmoneyyoudplannedtobring": {
+    resourceKey: "m736974652e696e6465782e6f6e35617072696c6d6f6e6579796f7564706c616e6e6564746f6272696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.on8augustdontpromisemeahousewill": {
+    resourceKey: "m736974652e696e6465782e6f6e38617567757374646f6e7470726f6d6973656d6561686f75736577696c6c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.index.oneachofyourown": {
     resourceKey: "m736974652e696e6465782e6f6e656163686f66796f75726f776e",
     formatIntent: "text",
@@ -7309,6 +7381,18 @@ const MESSAGES = {
   },
   "site.index.onlyyours": {
     resourceKey: "m736974652e696e6465782e6f6e6c79796f757273",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.overallitwentwellthoughnotsmoothly": {
+    resourceKey: "m736974652e696e6465782e6f766572616c6c697477656e7477656c6c74686f7567686e6f74736d6f6f74686c79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.index.overallmoneyandyourtimeinlondon": {
+    resourceKey: "m736974652e696e6465782e6f766572616c6c6d6f6e6579616e64796f757274696d65696e6c6f6e646f6e",
     formatIntent: "text",
     arguments: [
     ],
@@ -7327,12 +7411,6 @@ const MESSAGES = {
   },
   "site.index.readthecode": {
     resourceKey: "m736974652e696e6465782e72656164746865636f6465",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.shortanswersteadyandaffectionate": {
-    resourceKey: "m736974652e696e6465782e73686f7274616e73776572737465616479616e64616666656374696f6e617465",
     formatIntent: "text",
     arguments: [
     ],
@@ -7391,20 +7469,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.sotherewasnofightshewaspatient": {
-    resourceKey: "m736974652e696e6465782e736f74686572657761736e6f666967687473686577617370617469656e74",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.springvisitlatemarchtoapril8": {
-    resourceKey: "m736974652e696e6465782e737072696e6776697369746c6174656d61726368746f617072696c38",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.summerthefirethenyouwalkedhome": {
-    resourceKey: "m736974652e696e6465782e73756d6d6572746865666972657468656e796f7577616c6b6564686f6d65",
+  "site.index.springthequestionyoudodged": {
+    resourceKey: "m736974652e696e6465782e737072696e677468657175657374696f6e796f75646f64676564",
     formatIntent: "text",
     arguments: [
     ],
@@ -7457,30 +7523,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.whereitstoodatyearsend": {
-    resourceKey: "m736974652e696e6465782e7768657265697473746f6f6461747965617273656e64",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.whethertheaugustletteractually": {
-    resourceKey: "m736974652e696e6465782e776865746865727468656175677573746c657474657261637475616c6c79",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.whetherthedecemberonewasever": {
-    resourceKey: "m736974652e696e6465782e77686574686572746865646563656d6265726f6e6577617365766572",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.winterlettersonlyherletterscame": {
-    resourceKey: "m736974652e696e6465782e77696e7465726c6574746572736f6e6c796865726c65747465727363616d65",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "site.index.youcansafelyletan": {
     resourceKey: "m736974652e696e6465782e796f7563616e736166656c796c6574616e",
     formatIntent: "text",
@@ -7489,12 +7531,6 @@ const MESSAGES = {
   },
   "site.index.yourdays": {
     resourceKey: "m736974652e696e6465782e796f757264617973",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.index.yourdecember30draftfinallysays": {
-    resourceKey: "m736974652e696e6465782e796f7572646563656d6265723330647261667466696e616c6c7973617973",
     formatIntent: "text",
     arguments: [
     ],

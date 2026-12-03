@@ -3788,29 +3788,17 @@ site.worker.sizelead = { $size }, e
 
 site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = invia un'importazione di grandi dimensioni{ $slot-1 }RUN_USER_INITIATED_JOBS{ $slot-2 }
 
-site.index.shortanswersteadyandaffectionate = Risposta breve: un rapporto stabile e affettuoso, fatto soprattutto di lettere. Siete stati lontani per quasi tutto l'anno. Tra voi restava aperta una sola cosa, la domanda che Anne ti aveva fatto in aprile, e solo a fine dicembre le hai dato una risposta chiara per iscritto.
 
-site.index.howtheyearwent = Com'è andato l'anno
 
-site.index.winterlettersonlyherletterscame = { $slot-1 }Inverno (solo lettere).{ $slot-2 } Le sue lettere arrivavano con il corriere Hobbins e parlavano per lo più di notizie di casa e di soldi. A febbraio ne definisti una { $slot-3 }"Solo notizie. È più raro."{ $slot-4 } A marzo annotò con un altro inchiostro il debito di tuo padre, 14 scellini e 6 penny, e scrisse che "non c'è bisogno che tu te ne preoccupi." Rispondesti tra te e te: { $slot-5 }"È scritto proprio perché me ne preoccupi."{ $slot-6 }
 
-site.index.springvisitlatemarchtoapril8 = { $slot-1 }Visita di primavera (da fine marzo all'8 aprile).{ $slot-2 } Al ruscello, il 5 aprile, ti chiese se Londra fosse il posto dove lavoravi o quello dove vivevi. Dicesti: "Tutti e due." Lei rispose { $slot-3 }"Queste erano tre risposte. Ne avevo chiesta una",{ $slot-4 } cambiò discorso, parlò del prezzo del burro e non chiese più. Quel giorno le desti 18 scellini e tenesti i 60 cuciti nella tela. L'8 aprile { $slot-5 }la lasciasti sulla soglia{ $slot-6 } e lei disse: "Non sto facendo la domanda."
 
-site.index.summerthefirethenyouwalkedhome = { $slot-1 }Estate (l'incendio, poi il ritorno a casa a piedi).{ $slot-2 } A luglio ti scrisse dell'incendio ("Nessuno dei nostri"). Nelle lettere ti disse sia "non venire" sia "vieni per il raccolto." Tornasti a casa a piedi e { $slot-3 }lei ti medicò i piedi pieni di vesciche{ $slot-4 }.
 
-site.index.augustwasthewarmeststretchof = { $slot-1 }Agosto fu il periodo più caldo dell'anno.{ $slot-2 } Ti facesti male alla schiena alzando la seconda campata della struttura, e lei ti prese in giro: "Trentun anni, e ti metti ancora in mostra davanti ai carpentieri." Poi ti mise a letto: { $slot-3 }"Grande sciocco. Sta' fermo. Ci sono io."{ $slot-4 } Il 16 agosto ti accompagnò alla grande casa di Chapel Street. Finalmente rispondesti alla domanda di aprile: { $slot-5 }"Ci lavoro. Non ci abito."{ $slot-6 } Disse: "Quella, allora." Le chiedesti tre anni, e lei disse che ti avrebbe dato tempo { $slot-7 }"finché non ti crederò",{ $slot-8 } perché "tre anni è quello che offre un uomo quando vuole che si smetta di chiedere." Sulla porta, quando partisti, disse: "Cura la schiena. E quando scrivi, di' qualcosa."
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }Autunno e inverno (di nuovo per lettera).{ $slot-2 } Scrivesti { $slot-3 }la lettera del 31 agosto{ $slot-4 } dopo aver cancellato tre inizi. Offre ancora "tre anni." Fu sigillata perché partisse con Hobbins l'11. A novembre sistemasti il bucato invernale e i soldi per Natale, dicendo che "non è una lite che intendo vincere." A dicembre dicesti a casa che non saresti tornato per Natale perché la compagnia era richiesta a Richmond.
 
-site.index.whereitstoodatyearsend = A che punto eravate a fine anno
 
-site.index.yourdecember30draftfinallysays = Nella bozza del 30 dicembre finalmente lo dici chiaro: { $slot-1 }"Lavoro a Londra. Vivo dove sei tu. Il resto è aritmetica."{ $slot-2 } Dici anche che hai nove sterline in più e non hai chiesto a nessuno il prezzo di una casa. Ma il diario riporta che non l'hai spedita.
 
-site.index.sotherewasnofightshewaspatient = Quindi non ci fu alcun litigio. Fu paziente, pratica e non insistette. La tensione veniva dalla distanza, dai soldi trattenuti e dalla tua abitudine di proporre scadenze quando lei chiedeva una risposta chiara. Da quello che ho letto, due cose restano incerte:
 
-site.index.whethertheaugustletteractually = se la lettera di agosto sia effettivamente partita con Hobbins
 
-site.index.whetherthedecemberonewasever = se quella di dicembre sia mai stata spedita
 
 site.index.thewholeansweraasitcameback = la risposta intera, così come è arrivata
 

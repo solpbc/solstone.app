@@ -2382,15 +2382,12 @@ site.index.anotefromthefounder = un mot du fondateur
 
 site.index.applewatch = { $slot-1 }
 
-site.index.augustwasthewarmeststretchof = { $slot-1 }Août a été la période la plus chaude de l’année.{ $slot-2 } Tu t’es blessé au dos en montant la deuxième travée de la charpente, et elle s’est moquée de toi : "Trente et un ans et tu fais le malin devant les charpentiers." Puis elle t’a mis au lit : { $slot-3 }"Grand idiot. Ne bouge pas. Je te tiens."{ $slot-4 } Le 16 août, elle t’a accompagné jusqu’à la grande maison de Chapel Street. Tu as enfin répondu à sa question d’avril : { $slot-5 }"J’y travaille. Je n’y vis pas."{ $slot-6 } Elle a dit "Celle-là, alors." Tu as demandé trois ans, et elle t’a dit qu’elle te donnerait { $slot-7 }"jusqu’à ce que je te croie",{ $slot-8 } parce que "trois ans, c’est ce qu’un homme propose quand il veut qu’on cesse de lui poser la question." À la porte, quand tu es parti, elle a dit : "Soigne ce dos. Et quand tu écris, dis quelque chose."
 
-site.index.autumnandwinterbacktoletters = { $slot-1 }Automne et hiver (de nouveau des lettres).{ $slot-2 } Tu as écrit { $slot-3 }ta lettre du 31 août{ $slot-4 } après avoir rayé trois débuts. Tu proposes toujours "trois ans". La lettre a été cachetée pour partir avec Hobbins le 11. En novembre, tu as réglé la lessive d’hiver et l’argent de Noël, en disant que ce n’était "pas une querelle que je compte gagner". En décembre, tu as averti les tiens que tu ne serais pas là pour Noël, parce que la troupe était attendue à Richmond.
 
 site.index.awatercolorportraitofjeremie = un portrait à l’aquarelle de jeremie miller, souriant, avec des lunettes blanches
 
 site.index.checkitsours = vérifier que ça vient de chez nous
 
-site.index.howtheyearwent = Comment s’est passée l’année
 
 site.index.howwerethingsbetweenanneandme = Comment ça s’est passé entre Anne et moi l’année dernière ?
 
@@ -2422,7 +2419,6 @@ site.index.readbackanydaywhat = relis n’importe quelle journée : ce que tu a
 
 site.index.readthecode = lire le code
 
-site.index.shortanswersteadyandaffectionate = En bref : une relation stable et tendre, entretenue surtout par lettres. Tu as passé l’essentiel de l’année loin d’elle. La seule question restée ouverte entre Anne et toi était celle qu’elle avait posée en avril. Tu n’y as répondu clairement par écrit qu’à la fin de décembre.
 
 site.index.solpbcacompanyofone = { $slot-1 }, une entreprise d’une seule personne
 
@@ -2442,11 +2438,8 @@ site.index.solstonethejournalyouve = { $slot-1 } · le journal dont tu as toujou
 
 site.index.solstonethejournalyouve2 = { $slot-1 } : le journal dont tu as toujours rêvé, tenu pour toi
 
-site.index.sotherewasnofightshewaspatient = Il n’y a donc pas eu de dispute. Elle était patiente, pragmatique et n’a pas insisté. La tension venait de la distance, de l’argent retenu et de ton habitude de proposer des délais alors qu’elle demandait une réponse simple. Deux choses restent floues d’après ce que j’ai lu :
 
-site.index.springvisitlatemarchtoapril8 = { $slot-1 }Visite de printemps (fin mars au 8 avril).{ $slot-2 } Au bord du ruisseau, le 5 avril, elle t’a demandé si Londres était l’endroit où tu travaillais ou celui où tu vivais. Tu as dit "Les deux." Elle a répondu { $slot-3 }"Ça faisait trois réponses. Je n’en demandais qu’une",{ $slot-4 } puis elle a parlé du prix du beurre et n’a plus posé la question. Le même jour, tu lui as donné 18 shillings et gardé les 60 cousus dans la toile. Le 8 avril, tu { $slot-5 }l’as laissée sur le pas de la porte{ $slot-6 } et elle a dit "Je ne pose pas la question."
 
-site.index.summerthefirethenyouwalkedhome = { $slot-1 }Été (l’incendie, puis le retour à pied).{ $slot-2 } En juillet, elle a parlé de l’incendie par lettre ("Rien de chez nous"). Ses lettres disaient à la fois "ne viens pas" et "viens pour la moisson". Tu es rentré à pied et { $slot-3 }elle a soigné tes pieds couverts d’ampoules{ $slot-4 }.
 
 site.index.theactivitypagewithclaudecodesfourteen = la page d’activité dans l’app agents du journal : les totaux, puis les quatorze requêtes de Claude Code, toutes traitées, utilisant search, list_entities, get_entity, get_week, list_activities et get_transcript
 
@@ -2464,19 +2457,14 @@ site.index.whatgoesin = ce qui y va
 
 site.index.whatyourjournalrecorded = ce que ton journal a consigné
 
-site.index.whereitstoodatyearsend = Où en était la relation en fin d’année
 
-site.index.whethertheaugustletteractually = si la lettre d’août est bien partie avec Hobbins
 
-site.index.whetherthedecemberonewasever = si celle de décembre a jamais été envoyée
 
-site.index.winterlettersonlyherletterscame = { $slot-1 }Hiver (seulement des lettres).{ $slot-2 } Ses lettres arrivaient par Hobbins, le messager, et parlaient surtout du ménage et d’argent. En février, tu as décrit l’une d’elles ainsi : { $slot-3 }"Des nouvelles, c’est tout. C’est plus rare."{ $slot-4 } En mars, elle a noté dans une autre encre la dette de 14s 6d de ton père et a écrit qu’elle "n’a pas à t’inquiéter". Ta réponse pour toi-même a été { $slot-5 }"C’est bien le but."{ $slot-6 }
 
 site.index.youcansafelyletan = tu peux autoriser en toute sécurité l’agent de ton choix à lire dans ton journal. ton journal garde une trace de tout ce qu’il a demandé.
 
 site.index.yourdays = tes journées
 
-site.index.yourdecember30draftfinallysays = Ton brouillon du 30 décembre le dit enfin clairement : { $slot-1 }"Je travaille à Londres. Je vis là où tu es. Le reste, c’est de l’arithmétique."{ $slot-2 } Tu y dis aussi que tu as neuf livres de plus et que tu n’as demandé à personne le prix d’une maison. Mais le journal indique que tu ne l’as pas envoyé.
 
 site.index.yourdigitallifeshouldbelong = ta vie numérique doit t’appartenir, même quand des agents s’en servent. je crée { $slot-1 } pour que ce soit vrai.
 
