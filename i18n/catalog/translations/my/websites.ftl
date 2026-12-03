@@ -1552,19 +1552,19 @@ site.features.annespageinthedemojournal = နမူနာ ဂျာနယ်ထ�
 
 site.features.anydevice = မည်သည့်စက်မဆို
 
-site.features.apersonspageinthejournal = 'လူတစ်ဦး{ $slot-1 } ရဲ့ ဂျာနယ်စာမျက်နှာနဲ့ သူ့အတွက် ရွေးထားသော ဓာတ်ပုံ
+site.features.apersonspageinthejournal = 'လူတစ်ဦး{ $slot-1 } ၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ
 
 site.features.apictureattheminuteitwas = ဓာတ်ပုံတစ်ပုံ၊ ရိုက်ခဲ့သည့် မိနစ်အတိုင်း။
 
-site.features.apictureinthejournalwithits = ဂျာနယ်ထဲက ဓာတ်ပုံတစ်ပုံနဲ့ ပုံစာ
+site.features.apictureinthejournalwithits = ဂျာနယ်ထဲရှိ ဓာတ်ပုံတစ်ပုံနှင့် ပုံစာ
 
-site.features.applehealthouraandstravashownas = Apple Health၊ Oura နဲ့ { $slot-1 } ကို ဝင်လာသည့်အတိုင်း ပြသည်။ ပျမ်းမျှတွက်ခြင်း သို့မဟုတ် နှိုင်းယှဉ်ခြင်း မပါပါ။
+site.features.applehealthouraandstravashownas = Apple Health၊ Oura၊ { $slot-1 } နှင့် Garmin တို့ကို ဝင်လာသည့်အတိုင်း ပြသည်။ ပျမ်းမျှတွက်ခြင်း သို့မဟုတ် နှိုင်းယှဉ်ခြင်း မပါပါ။
 
-site.features.arecordingstaysonyourwristuntil = { $slot-1 }ဖုန်းက ရရှိကြောင်း အတည်ပြု{ $slot-2 } သည်အထိ အသံဖိုင်က လက်ကောက်ဝတ်ပေါ်က နာရီမှာပဲ ရှိသည်။
+site.features.arecordingstaysonyourwristuntil = apple watch၊ android လက်ပတ်နာရီ သို့မဟုတ် Garmin လက်ပတ်နာရီတွင် ဆက်ရှင်တစ်ခု စတင်ပါ။ ပြောဆိုသမျှသည် ဖုန်းမှတစ်ဆင့် သင့်ဂျာနယ်ထဲ ဝင်လာသည် (လက်ရှိတွင် Garmin သည် android ဖုန်းများနှင့် အလုပ်လုပ်သည်)။ လက်ပတ်နာရီ အက်ပ်တစ်ခုစီကို တတ်နိုင်သမျှ အနည်းဆုံးသာ လုပ်ဆောင်ပြီး ပေါ့ပါးစေရန် တည်ဆောက်ထားသည်။ အသံဖိုင်သည် { $slot-1 }ဖုန်းက ရရှိကြောင်း အတည်ပြု{ $slot-2 } သည်အထိ လက်ကောက်ဝတ်ပေါ်တွင် ဆက်ရှိနေသည်။
 
-site.features.asearchforromeo272matchesacross = Romeo ကို ရှာရာမှာ ရက် 50 အတွင်း ကိုက်ညီတာ 272 ခု တွေ့သည်။
+site.features.asearchforromeo272matchesacross = Romeo ကို ရှာဖွေရာတွင် နမူနာ ဂျာနယ်ထဲရှိ နေ့ရက်အမျိုးမျိုး၌ ကိုက်ညီချက်များကို တွေ့ရသည်။
 
-site.features.atranscriptlinewithapossiblename = အသံမှ ကူးထားသည့်စာ တစ်ကြောင်းမှာ စကားလုံးတစ်လုံး ဘေးက ဖြစ်နိုင်သည့် အမည်
+site.features.atranscriptlinewithapossiblename = အသံမှ ကူးထားသည့်စာ တစ်ကြောင်းတွင် စကားလုံးတစ်လုံး ဘေး၌ ဖြစ်နိုင်သည့် အမည်
 
 site.features.backupsencryptedbeforetheyleave = အရန်ဖိုင်များကို စက်မှ မထွက်မီ ကုဒ်ဝှက်ထားသည်{ $slot-1 }#{ $slot-2 }
 
@@ -1574,75 +1574,75 @@ site.features.bringinwhatyoualreadyhave = ရှိပြီးသား အရ�
 
 site.features.browserextension = ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်
 
-site.features.bydefaultaheadsetmicrophoneisused = မူလအတိုင်းဆို အခြားအက်ပ်က နားကြပ်မိုက်ခရိုဖုန်းကို သုံးနေစဉ်မှာသာ အဲဒီမိုက်ခရိုဖုန်းကို သုံးသည်။ ဒါကြောင့် နားကြပ် အသံအရည်အသွေးက ဖုန်းပြောသည့်အဆင့်ထိ မကျပါ။
+site.features.bydefaultaheadsetmicrophoneisused = မူလအတိုင်းဆိုလျှင် အခြားအက်ပ်က နားကြပ်မိုက်ခရိုဖုန်းကို သုံးနေစဉ်တွင်သာ ထိုမိုက်ခရိုဖုန်းကို သုံးသည်။ ထို့ကြောင့် နားကြပ် အသံအရည်အသွေးသည် ဖုန်းပြောသည့်အဆင့်အထိ မကျပါ။
 
 site.features.calendarsstartoff = ပြက္ခဒိန်များက ပိတ်ထားလျက် စသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }၊ { $slot-2 } နဲ့ Gemini မှ ထုတ်ယူထားသော ဖိုင်များ၊ Telegram နဲ့ Slack စကားဝိုင်းများ၊ Evernote၊ အသံစုစည်းဖိုင်များ၊ Fireflies နဲ့ Whisper မှ အသံမှ ကူးထားသည့်စာများ၊ ပြက္ခဒိန်များ၊ ဓာတ်ပုံများနဲ့ PDF များ။ AI စကားဝိုင်း ထုတ်ယူဖိုင်များကို ဖိုင်အမည်အစား အထဲက အကြောင်းအရာနဲ့ ခွဲခြားသိသည်။
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }၊ { $slot-2 } နှင့် Gemini မှ ထုတ်ယူထားသော ဖိုင်များ၊ Telegram နှင့် Slack စကားဝိုင်းများ၊ Evernote၊ အသံစုစည်းဖိုင်များ၊ Fireflies နှင့် Whisper မှ အသံမှ ကူးထားသည့်စာများ၊ ပြက္ခဒိန်များ၊ ဓာတ်ပုံများနှင့် PDF များ။ AI စကားဝိုင်း ထုတ်ယူဖိုင်များကို ဖိုင်အမည်အစား အထဲရှိ အကြောင်းအရာဖြင့် ခွဲခြားသိသည်။
 
-site.features.checkingandleaving = စစ်ဆေးခြင်းနဲ့ ထွက်ခွာခြင်း
+site.features.checkingandleaving = စစ်ဆေးခြင်းနှင့် ထွက်ခွာခြင်း
 
 site.features.choosewhichappsarekeptout = ချန်ထားမည့် အက်ပ်များကို ရွေးပါ{ $slot-1 }#{ $slot-2 }
 
-site.features.choosewhichkindsofmaterialeachagent = အေးဂျင့်တစ်ခုစီ ဖတ်နိုင်သည့် အချက်အလက် အမျိုးအစားနဲ့ ဘဝရဲ့ ဘယ်အပိုင်းလဲဆိုတာ ရွေးပါ။
+site.features.choosewhichkindsofmaterialeachagent = အေးဂျင့်တစ်ခုစီ ဖတ်နိုင်သည့် အချက်အလက် အမျိုးအစားနှင့် ဘဝ၏ မည်သည့်အပိုင်းကို ဖတ်နိုင်မည်ကို ရွေးပါ။
 
-site.features.choosewhichsitesandappsarekept = ဘာမှ မသိမ်းမီ ချန်ထားမည့် { $slot-1 }ဝက်ဘ်ဆိုက်များ{ $slot-2 } နဲ့ { $slot-3 }အက်ပ်များ{ $slot-4 } ကို ရွေးပါ။
+site.features.choosewhichsitesandappsarekept = မည်သည့်အရာမျှ မသိမ်းမီ ချန်ထားမည့် { $slot-1 }ဝဘ်ဆိုက်များ{ $slot-2 } နှင့် { $slot-3 }အက်ပ်များ{ $slot-4 } ကို ရွေးပါ။
 
-site.features.choosewhichwebsitesarekeptout = ချန်ထားမည့် ဝက်ဘ်ဆိုက်များကို ရွေးပါ{ $slot-1 }#{ $slot-2 }
+site.features.choosewhichwebsitesarekeptout = ချန်ထားမည့် ဝဘ်ဆိုက်များကို ရွေးပါ{ $slot-1 }#{ $slot-2 }
 
 site.features.chromefirefoxsafari = { $slot-1 } · { $slot-2 } · { $slot-3 }
 
-site.features.claudeclaudecodecodexandgeminicli = { $slot-1 }၊ { $slot-2 }၊ { $slot-3 } နဲ့ { $slot-4 }။ { $slot-5 }ချိတ်ဆက်နည်း{ $slot-6 }။
+site.features.claudeclaudecodecodexandgeminicli = { $slot-1 }၊ { $slot-2 }၊ { $slot-3 } နှင့် { $slot-4 }။ { $slot-5 }ချိတ်ဆက်နည်း{ $slot-6 }။
 
-site.features.claudeconnectedandthekindsofmaterial = ချိတ်ထားသည့် { $slot-1 } နဲ့ ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ။
+site.features.claudeconnectedandthekindsofmaterial = ချိတ်ထားသည့် { $slot-1 } နှင့် ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ။
 
-site.features.claudeconnectedandwhatitmaysee = ချိတ်ထားသည့် { $slot-1 } နဲ့ ၎င်း မြင်နိုင်သည့် အချက်အလက်။
+site.features.claudeconnectedandwhatitmaysee = ချိတ်ထားသည့် { $slot-1 } နှင့် ၎င်း မြင်နိုင်သည့် အချက်အလက်။
 
-site.features.claudeconnectedonthesamecomputeras = ဂျာနယ်နဲ့ စက်တစ်လုံးတည်းမှာ ချိတ်ထားသည့် { $slot-1 } နဲ့ ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ
+site.features.claudeconnectedonthesamecomputeras = ဂျာနယ်နှင့် စက်တစ်လုံးတည်းတွင် ချိတ်ထားသည့် { $slot-1 } နှင့် ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ
 
-site.features.claudeconnectedwiththekindsofmaterial = ချိတ်ထားသည့် { $slot-1 } နဲ့ ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ
+site.features.claudeconnectedwiththekindsofmaterial = ချိတ်ထားသည့် { $slot-1 } နှင့် ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ
 
 site.features.claudesnotesfromthedemoyear = နမူနာ နှစ်အတွင်း { $slot-1 } သိမ်းထားသည့် မှတ်စုများ။ တစ်ခုစီကို ကိုယ်တိုင် ဖျက်နိုင်သည်။
 
 site.features.confidentialprocessingthatchecksbeforeitsends = မပို့မီ စစ်ဆေးသည့် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgranolawithyourownpersonalapi = { $slot-2 } Business နဲ့ Enterprise မှာ ပါသည့် ကိုယ်ပိုင် API သော့ဖြင့် { $slot-1 } ကို ချိတ်ပါ။ အစည်းအဝေးများနဲ့အတူ အသံမှ ကူးထားသည့်စာ၊ အနှစ်ချုပ်နဲ့ သီးသန့်မှတ်စုများ ပါလာသည်။ အသစ်နဲ့ ပြင်ထားသည့် အစည်းအဝေးတွေက တစ်နာရီအတွင်း လိုက်လာသည်။ ဂျာနယ်က သော့ကို { $slot-3 } မှ အစည်းအဝေးများ ဖတ်ရန်သာ သုံးသည်။
+site.features.connectgranolawithyourownpersonalapi = { $slot-2 } Business နှင့် Enterprise တွင် ပါသည့် ကိုယ်ပိုင် API သော့ဖြင့် { $slot-1 } ကို ချိတ်ပါ။ အစည်းအဝေးများနှင့်အတူ အသံမှ ကူးထားသည့်စာ၊ အနှစ်ချုပ်နှင့် သီးသန့်မှတ်စုများ ပါလာသည်။ အသစ်နှင့် ပြင်ထားသည့် အစည်းအဝေးများက တစ်နာရီအတွင်း လိုက်လာသည်။ ဂျာနယ်က သော့ကို { $slot-3 } မှ အစည်းအဝေးများ ဖတ်ရန်သာ သုံးသည်။
 
-site.features.deletearecordinganimportora = အသံဖိုင်၊ { $slot-1 }ထည့်သွင်းချက်{ $slot-2 } သို့မဟုတ် အချိန်ကာလတစ်ခုကို ဖျက်လျှင် အမှိုက်ပုံးထဲ ရောက်သည်။ အချိန်ကာလဆိုလျှင် ထိုကာလရှိ အားလုံး ပါသွားသည်။ သင့်ဂျာနယ်က ကျန်နေသမျှနဲ့ ထိုနေ့၊ ထိုအပတ်များ၏ လုပ်ဆောင်ချက်နဲ့ အနှစ်ချုပ်များကို ပြန်ရေးသည်။ mac နဲ့ { $slot-3 } မှာ အမှိုက်ပုံးမှ အပြီးဖျက်ချိန် { $slot-4 }အရန်မိတ္တူများ{ $slot-5 } မှပါ ဖယ်နိုင်သောကြောင့် ပြန်ရယူလိုက်လျှင် ပြန်မပါလာနိုင်ပါ။
+site.features.deletearecordinganimportora = အသံဖိုင်၊ { $slot-1 }ထည့်သွင်းချက်{ $slot-2 } သို့မဟုတ် အချိန်ကာလတစ်ခုကို ဖျက်လျှင် အမှိုက်ပုံးထဲ ရောက်သည်။ အချိန်ကာလဆိုလျှင် ထိုကာလရှိ အားလုံး ပါသွားသည်။ သင့်ဂျာနယ်က ကျန်နေသမျှနှင့် ထိုနေ့၊ ထိုအပတ်များ၏ လုပ်ဆောင်ချက်နှင့် အနှစ်ချုပ်များကို ပြန်ရေးသည်။ mac နှင့် { $slot-3 } တွင် အမှိုက်ပုံးမှ အပြီးဖျက်ချိန် { $slot-4 }အရန်မိတ္တူများ{ $slot-5 } မှပါ ဖယ်နိုင်သောကြောင့် ပြန်ရယူလိုက်လျှင် ပြန်မပါလာနိုင်ပါ။
 
 site.features.deletingreacheswhatwasmadefromit = ဖျက်လိုက်သည့်အရာမှ ဆင့်ပွားထားသမျှကိုပါ ဖျက်မှု သက်ရောက်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.doesitdothat = အဲဒါ လုပ်ပေးပါသလား။
+site.features.doesitdothat = ထိုအရာကို လုပ်ပေးပါသလား။
 
-site.features.eachagentkeepsitsmemoriesinyour = အေးဂျင့်တစ်ခုစီက အမှတ်တရများကို သင့်ဂျာနယ်မှာ သိမ်းသည်။ အဲဒီမှာ ဖတ်နိုင်၊ ဖျက်နိုင်သည်။ အတော်ကြာ မသုံးသည့် အေးဂျင့်က ပြန်ဖွင့်သည်အထိ ခေတ္တရပ်သည်။
+site.features.eachagentkeepsitsmemoriesinyour = အေးဂျင့်တစ်ခုစီက အမှတ်တရများကို သင့်ဂျာနယ်တွင် သိမ်းသည်။ ထိုနေရာတွင် ဖတ်နိုင်၊ ဖျက်နိုင်သည်။ အတော်ကြာ မသုံးသည့် အေးဂျင့်က ပြန်ဖွင့်သည်အထိ ခေတ္တရပ်သည်။
 
-site.features.eachdaygetsasummaryofwhat = နေ့တိုင်း အဲဒီနေ့ ဖြစ်ခဲ့သမျှကို အနှစ်ချုပ်ပေးသည်။ အပတ်တိုင်းမှာ တစ်နေ့လျှင် အမှတ်တရတစ်ခုကို သိမ်းထားသည့်အတိုင်း ပြသည်။ တစ်နှစ်လုံးကို စာမျက်နှာတစ်ခုနဲ့ ကြည့်နိုင်သည်။ တစ်နေ့စီကို သင့်ဂျာနယ်ထဲရှိ ပမာဏအလိုက် အရောင်ခြယ်ထားသည်။
+site.features.eachdaygetsasummaryofwhat = နေ့တိုင်း ထိုနေ့တွင် ဖြစ်ခဲ့သမျှကို အနှစ်ချုပ်ပေးသည်။ အပတ်တိုင်းတွင် တစ်နေ့လျှင် အမှတ်တရတစ်ခုကို သိမ်းထားသည့်အတိုင်း ပြသည်။ တစ်နှစ်လုံးကို စာမျက်နှာတစ်ခုတည်းတွင် ကြည့်နိုင်သည်။ တစ်နေ့စီကို သင့်ဂျာနယ်ထဲရှိ ပမာဏအလိုက် အရောင်ခြယ်ထားသည်။
 
-site.features.eachdaygetsasummaryofwhatx9ce16718 = နေ့တိုင်း အဲဒီနေ့ ဖြစ်ခဲ့သမျှကို အနှစ်ချုပ်ပေးသည်။ အပတ်တိုင်းမှာ တစ်နေ့လျှင် အမှတ်တရတစ်ခုကို သိမ်းထားသည့်အတိုင်း ပြသည်။ တစ်နှစ်လုံးကို စာမျက်နှာတစ်ခုနဲ့ ကြည့်နိုင်သည်။
+site.features.eachdaygetsasummaryofwhatx9ce16718 = နေ့တိုင်း ထိုနေ့တွင် ဖြစ်ခဲ့သမျှကို အနှစ်ချုပ်ပေးသည်။ အပတ်တိုင်းတွင် တစ်နေ့လျှင် အမှတ်တရတစ်ခုကို သိမ်းထားသည့်အတိုင်း ပြသည်။ တစ်နှစ်လုံးကို စာမျက်နှာတစ်ခုတည်းတွင် ကြည့်နိုင်သည်။
 
-site.features.eachmemorywithitsdeletebutton = အမှတ်တရတစ်ခုစီမှာ ဖျက်ခလုတ်တစ်ခု ပါသည်။
+site.features.eachmemorywithitsdeletebutton = အမှတ်တရတစ်ခုစီတွင် ဖျက်ခလုတ်တစ်ခု ပါသည်။
 
-site.features.eachoneisencryptedpaddedtothe = အရှည်ကြောင့် အချက်အလက် မပေါက်ကြားစေရန် တစ်ခုချင်းစီကို { $slot-1 }ကုဒ်ဝှက်ပြီး အရွယ်အစားတူအောင် ဖြည့်ထားသည်{ $slot-2 }။ ဖုန်းပေါ်မှာသာ ဖွင့်သည်။ မဖွင့်မချင်း ပိတ်ထားသည်။
+site.features.eachoneisencryptedpaddedtothe = အရှည်ကြောင့် အချက်အလက် မပေါက်ကြားစေရန် တစ်ခုချင်းစီကို { $slot-1 }ကုဒ်ဝှက်ပြီး အရွယ်အစားတူအောင် ဖြည့်ထားသည်{ $slot-2 }။ ဖုန်းပေါ်တွင်သာ ဖွင့်သည်။ မဖွင့်မချင်း ပိတ်ထားသည်။
 
 site.features.eachscreenshotyoutakecomesintoyour = ရိုက်သည့် မျက်နှာပြင်ပုံတိုင်းက ရိုက်ခဲ့သည့် မိနစ်အတိုင်း သင့်ဂျာနယ်ထဲ ဝင်သည်။
 
 site.features.encryptednotifications = ကုဒ်ဝှက်ထားသော အသိပေးချက်များ{ $slot-1 }#{ $slot-2 }
 
-site.features.everycalendarstartsoffincludingonesyou = နောက်မှ ထည့်သည့် ပြက္ခဒိန်အပါအဝင် အားလုံးက ပိတ်ထားလျက် စသည်။ ဘယ်ပြက္ခဒိန် ဝင်မည်နဲ့ ဘယ်အချိန်မှစ၍ ယူမည်ကို ရွေးပါ။
+site.features.everycalendarstartsoffincludingonesyou = နောက်မှ ထည့်သည့် ပြက္ခဒိန်အပါအဝင် အားလုံးက ပိတ်ထားလျက် စသည်။ မည်သည့်ပြက္ခဒိန်များ ဝင်မည်နှင့် မည်သည့်အချိန်မှစ၍ ယူမည်ကို ရွေးပါ။
 
 site.features.exportasanordinaryzip = ရိုးရိုး zip ဖိုင်အဖြစ် ထုတ်ယူသည်။
 
-site.features.fixwhospokeorwhathappenedonce = ဘယ်သူ ပြောခဲ့တာ သို့မဟုတ် ဘာဖြစ်ခဲ့တာကို တစ်ခါ ပြင်ပါ။ သင့်ဂျာနယ် ကျန်အပိုင်းတွေလည်း လိုက်ပြောင်းသည်။
+site.features.fixwhospokeorwhathappenedonce = မည်သူ ပြောခဲ့သည် သို့မဟုတ် မည်သည့်အရာ ဖြစ်ခဲ့သည်ကို တစ်ကြိမ်သာ ပြင်ဆင်ပါ။ သင့်ဂျာနယ် ကျန်အပိုင်းများလည်း လိုက်ပြောင်းသည်။
 
-site.features.foreachagentchoosewhatitmay = အေးဂျင့်တစ်ခုစီအတွက် { $slot-1 }ဖတ်နိုင်သည့် အမျိုးအစား{ $slot-2 } (အသံမှ ကူးထားသည့်စာ၊ မက်ဆေ့ချ်၊ မှတ်စု၊ စာရွက်စာတမ်း၊ ပြက္ခဒိန်၊ ဓာတ်ပုံ၊ နေရာ၊ လူ၊ မျက်နှာပြင်စာသား၊ ခန္ဓာကိုယ်) နဲ့ ဘဝရဲ့ ဘယ်အပိုင်းတွေ ဖတ်နိုင်မည်ကို ရွေးပါ။
+site.features.foreachagentchoosewhatitmay = အေးဂျင့်တစ်ခုစီအတွက် { $slot-1 }ဖတ်နိုင်သည့် အမျိုးအစား{ $slot-2 } (အသံမှ ကူးထားသည့်စာ၊ မက်ဆေ့ချ်၊ မှတ်စု၊ စာရွက်စာတမ်း၊ ပြက္ခဒိန်၊ ဓာတ်ပုံ၊ နေရာ၊ လူ၊ မျက်နှာပြင်စာသား၊ ခန္ဓာကိုယ်) နှင့် ဘဝ၏ မည်သည့်အပိုင်းများ ဖတ်နိုင်မည်ကို ရွေးပါ။
 
 site.features.howanagentreachesyourjournal = အေးဂျင့်က သင့်ဂျာနယ်ကို ဆက်သွယ်ပုံ။
 
-site.features.howlongoriginalmediaiskept = မူရင်းမီဒီယာကို ဘယ်လောက်ကြာ သိမ်းထားသလဲ။
+site.features.howlongoriginalmediaiskept = မူရင်းမီဒီယာကို မည်မျှကြာ သိမ်းထားပုံ။
 
-site.features.importedtranscriptskeeptheirownwordsand = ထည့်သွင်းထားသော အသံမှ ကူးထားသည့်စာများက မူရင်း စကားလုံးနဲ့ အချိန်ကို ဆက်ထိန်းသည်{ $slot-1 }#{ $slot-2 }
+site.features.importedtranscriptskeeptheirownwordsand = ထည့်သွင်းထားသော အသံမှ ကူးထားသည့်စာများက မူရင်း စကားလုံးနှင့် အချိန်ကို ဆက်ထိန်းသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = စာမျက်နှာပေါ်က စာသားနဲ့ ပြောင်းလဲသွားသည့် အရာတွေကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ လိပ်စာမှ ရှာဖွေစကားလုံးနဲ့ ဝင်ရောက်ရန် အသေးစိတ်အချက်များကို ဖယ်သည်။ သီးသန့် { $slot-1 } မှာ ဘယ်တော့မှ မလည်ပါ။
+site.features.ittakesinthewordsona = စာမျက်နှာပေါ်ရှိ စာသားနှင့် ပြောင်းလဲသွားသည့် အရာများကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ လိပ်စာမှ ရှာဖွေစကားလုံးနှင့် ဝင်ရောက်ရန် အသေးစိတ်အချက်များကို ဖယ်သည်။ သီးသန့် { $slot-1 } တွင် မည်သည့်အခါမျှ မလည်ပါ။
 
 site.features.leaveoutothervoices = အခြားအသံများ ချန်ထားပါ
 
@@ -1652,53 +1652,53 @@ site.features.leavingisbuiltin = ထွက်ခွာနိုင်သည့�
 
 site.features.letyouragentsreadfromyourjournal = အေးဂျင့်များကို သင့်ဂျာနယ်မှ ဖတ်ခွင့်ပေးပါ။ ကိုယ်တိုင် ခွင့်ပြုသမျှကိုသာ မြင်ရသည်။
 
-site.features.linksthatopenyourjournalatthe = သင့်ဂျာနယ်ရဲ့ သက်ဆိုင်ရာ နေရာမှာ ဖွင့်ပေးသည့် လင့်ခ်များ{ $slot-1 }#{ $slot-2 }
+site.features.linksthatopenyourjournalatthe = သင့်ဂျာနယ်၏ သက်ဆိုင်ရာ နေရာတွင် ဖွင့်ပေးသည့် လင့်ခ်များ{ $slot-1 }#{ $slot-2 }
 
 site.features.localconfidentialprocessingoryourownmodel = စက်တွင်း၊ လျှို့ဝှက် စီမံလုပ်ဆောင်မှု သို့မဟုတ် ကိုယ်ပိုင် မော်ဒယ်။ စက်တွင်းကို သုံးနေသည်။
 
 site.features.macbrowserextension = { $slot-1 }mac{ $slot-2 } · ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်
 
-site.features.n13mayreadingsandcountsasthey = မေ 13 ရက်။ တိုင်းတာချက်နဲ့ အရေအတွက်များ၊ ဝင်လာသည့်အတိုင်း။
+site.features.n13mayreadingsandcountsasthey = မေ 13 ရက်။ တိုင်းတာချက်နှင့် အရေအတွက်များ၊ ဝင်လာသည့်အတိုင်း။
 
-site.features.n22octoberthejournalssummaryof = အောက်တိုဘာ 22 ရက်။ ဂျာနယ်ရဲ့ တစ်နေ့တာ အနှစ်ချုပ်နဲ့ ညနေခင်း လုပ်ဆောင်ချက်များ။
+site.features.n22octoberthejournalssummaryof = အောက်တိုဘာ 22 ရက်။ ဂျာနယ်၏ တစ်နေ့တာ အနှစ်ချုပ်နှင့် ညနေခင်း လုပ်ဆောင်ချက်များ။
 
-site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }ပလက်ဖောင်းတိုင်းအတွက် မူလစနစ် အက်ပ်များ{ $slot-2 }၊ ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်များနဲ့ { $slot-3 }သင့်နာရီ{ $slot-4 }။
+site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }ပလက်ဖောင်းတိုင်းအတွက် မူလစနစ် အက်ပ်များ{ $slot-2 }၊ ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်များနှင့် { $slot-3 }သင့်နာရီ{ $slot-4 }။
 
-site.features.nothingissentuntilyousayit = ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အတည်မပြုမချင်း ဘာမှ မပို့ပါ{ $slot-1 }#{ $slot-2 }
+site.features.nothingissentuntilyousayit = ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အတည်မပြုမချင်း မည်သည့်အရာမျှ မပို့ပါ{ $slot-1 }#{ $slot-2 }
 
 site.features.obsidiannotescomeinontheirown = { $slot-1 } မှတ်စုများ အလိုအလျောက် ဝင်လာသည်{ $slot-2 }#{ $slot-3 }
 
 site.features.offuntilyouturniton = မဖွင့်မချင်း ပိတ်ထားသည်။
 
-site.features.onameetingwhosaiditwhat = အစည်းအဝေးအကြောင်း။ ဘယ်သူ ပြောခဲ့လဲ၊ တကယ် ဘာဖြစ်ခဲ့လဲ၊ သို့မဟုတ် ဖွင့်ထားသည့် အသံဖိုင်။
+site.features.onameetingwhosaiditwhat = အစည်းအဝေးအကြောင်း။ မည်သူ ပြောခဲ့ကြောင်း၊ အမှန်တကယ် မည်သည့်အရာ ဖြစ်ခဲ့ကြောင်း သို့မဟုတ် ဖွင့်ထားသည့် အသံဖိုင် ဖြစ်ကြောင်း။
 
-site.features.onedayofapplehealthreadingsand = Apple Health တစ်နေ့စာ တိုင်းတာချက်နဲ့ အရေအတွက်များ
+site.features.onedayofapplehealthreadingsand = Apple Health တစ်နေ့တာ တိုင်းတာချက်နှင့် အရေအတွက်များ
 
-site.features.onedayofthedemojournalas = နမူနာ ဂျာနယ်ထဲက တစ်နေ့စာကို ဖိုင်တွဲတစ်ခုအဖြစ် ပြထားသည်။
+site.features.onedayofthedemojournalas = နမူနာ ဂျာနယ်ထဲမှ တစ်နေ့တာကို ဖိုင်တွဲတစ်ခုအဖြစ် ပြထားသည်။
 
-site.features.onlinuxonlyyourowndesktop = { $slot-1 } ပေါ်မှာ ကိုယ်ပိုင် ဒက်စတော့သာ{ $slot-2 }#{ $slot-3 }
+site.features.onlinuxonlyyourowndesktop = { $slot-1 } ပေါ်တွင် ကိုယ်ပိုင် ဒက်စတော့သာ{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = mac နဲ့ { $slot-1 } မှာ ချန်ထားသည့် အက်ပ်များက { $slot-2 }မျက်နှာပြင်ပုံကွက်များမှာ ဘယ်တော့မှ မပေါ်ပါ{ $slot-3 }။ လူသိများသည့် စကားဝှက်စီမံ အက်ပ်များကို အစကတည်းက ချန်ထားသည်။
+site.features.onmacandwindowsappsyouleave = mac နှင့် { $slot-1 } တွင် ချန်ထားသည့် အက်ပ်များက { $slot-2 }မျက်နှာပြင်ပုံကွက်များတွင် မည်သည့်အခါမျှ မပေါ်ပါ{ $slot-3 }။ လူသိများသည့် စကားဝှက်စီမံ အက်ပ်များကို အစကတည်းက ချန်ထားသည်။
 
-site.features.onthesamecomputeronyourown = စက်တစ်လုံးတည်းမှာ၊ ကိုယ်ပိုင်ကွန်ရက်မှာ၊ { $slot-1 } မှာ သို့မဟုတ် ကိုယ်ပိုင် လိပ်စာတစ်ခုမှာ။ { $slot-2 }အေးဂျင့် ချိတ်ဆက်ပါ{ $slot-3 }။
+site.features.onthesamecomputeronyourown = စက်တစ်လုံးတည်းတွင်၊ ကိုယ်ပိုင်ကွန်ရက်တွင်၊ { $slot-1 } တွင် သို့မဟုတ် ကိုယ်ပိုင် လိပ်စာတစ်ခုတွင်။ { $slot-2 }အေးဂျင့် ချိတ်ဆက်ပါ{ $slot-3 }။
 
-site.features.onyourownvpnorthroughprivate = ကိုယ်ပိုင် VPN ပေါ်မှာ သို့မဟုတ် သီးသန့်ကွန်ရက်မှတစ်ဆင့် သုံးနိုင်သည်။ { $slot-1 } လည်ပတ်သည့် ကြားခံစနစ်က ဖြတ်သွားတာကို ဖတ်မရပါ။
+site.features.onyourownvpnorthroughprivate = ကိုယ်ပိုင် VPN ပေါ်တွင် သို့မဟုတ် သီးသန့်ကွန်ရက်မှတစ်ဆင့် သုံးနိုင်သည်။ { $slot-1 } လည်ပတ်သည့် ရီလေးက ဖြတ်သွားသည့်အရာကို ဖတ်မရပါ။
 
-site.features.onyourownvpnorthroughprivatexd61cceae = ကိုယ်ပိုင် VPN ပေါ်မှာ သို့မဟုတ် သီးသန့်ကွန်ရက်မှတစ်ဆင့် သုံးနိုင်သည်။ { $slot-1 } လည်ပတ်သည့် ကြားခံစနစ်က ကုဒ်ဝှက်ထားသည့် ဆက်သွယ်မှုကို ပို့ပေးပြီး ကိုယ်တိုင် ဖတ်လို့ မရပါ။ ၎င်းရဲ့ ကုဒ်ကို ဖွင့်ထားသည်။
+site.features.onyourownvpnorthroughprivatexd61cceae = ကိုယ်ပိုင် VPN ပေါ်တွင် သို့မဟုတ် သီးသန့်ကွန်ရက်မှတစ်ဆင့် သုံးနိုင်သည်။ { $slot-1 } လည်ပတ်သည့် ရီလေးက ကုဒ်ဝှက်ထားသည့် ဆက်သွယ်မှုကို ပို့ပေးပြီး ကိုယ်တိုင် ဖတ်၍ မရပါ။ ၎င်း၏ ကုဒ်ကို ဖွင့်ထားသည်။
 
-site.features.peoplewiththephotoyouchoose = လူများ၊ ကိုယ်တိုင် ရွေးထားသည့် ဓာတ်ပုံနဲ့အတူ{ $slot-1 }#{ $slot-2 }
+site.features.peoplewiththephotoyouchoose = လူများ၊ ကိုယ်တိုင် ရွေးထားသည့် ဓာတ်ပုံနှင့်အတူ{ $slot-1 }#{ $slot-2 }
 
-site.features.placesarenamedfromdatathatcomes = ဂျာနယ်နဲ့အတူ ပါလာသည့် အချက်အလက်ကနေ နေရာအမည် ပေးသည်။ ဘယ်လောက် သေချာလဲဆိုတာ "အနီး"၊ "အတွင်း" သို့မဟုတ် "မှာ" ဟူသော စကားလုံးနဲ့ ပြသည်။
+site.features.placesarenamedfromdatathatcomes = ဂျာနယ်နှင့်အတူ ပါလာသည့် အချက်အလက်မှ နေရာအမည် ပေးသည်။ မည်မျှ သေချာကြောင်းကို "အနီး"၊ "အတွင်း" သို့မဟုတ် "တွင်" ဟူသော စကားလုံးဖြင့် ပြသည်။
 
-site.features.pointtheappatavaultand = အက်ပ်ကို vault တစ်ခုနဲ့ ချိတ်လျှင် မှတ်စုတွေ သင့်ဂျာနယ်ထဲ ဝင်လာသည်။ အက်ပ်က vault ကို လက်ခံပြီး ဘယ်တော့မှ မပြောင်းပါ။
+site.features.pointtheappatavaultand = အက်ပ်ကို vault တစ်ခုနှင့် ချိတ်လျှင် မှတ်စုများ သင့်ဂျာနယ်ထဲ ဝင်လာသည်။ အက်ပ်က vault ကို လက်ခံပြီး မည်သည့်အခါမျှ မပြောင်းပါ။
 
 site.features.privacybuiltin = ကိုယ်ရေးကိုယ်တာ ကာကွယ်မှု ပါပြီးသား
 
 site.features.quotessaidbyyouinaweek = တစ်ပတ်အတွင်း ကိုယ်တိုင် ပြောခဲ့သည့် စကားများ
 
-site.features.reachyourjournalfromanywhereonany = ဘယ်နေရာ၊ ဘယ်စက်ကမဆို သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ
+site.features.reachyourjournalfromanywhereonany = မည်သည့်နေရာ၊ မည်သည့်စက်မှမဆို သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ
 
-site.features.reachyourjournalfromanywhereonanyxfeca493e = ဘယ်နေရာ၊ ဘယ်စက်ကမဆို သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ{ $slot-1 }#{ $slot-2 }
+site.features.reachyourjournalfromanywhereonanyxfeca493e = မည်သည့်နေရာ၊ မည်သည့်စက်မှမဆို သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ{ $slot-1 }#{ $slot-2 }
 
 site.features.readthemdeletethemandtheystay = ဖတ်နိုင်၊ ဖျက်နိုင်သည်။ ဖျက်ပြီးလျှင် ပြန်မပေါ်ပါ။
 
@@ -1708,111 +1708,111 @@ site.features.releasesyoucancheck = ကိုယ်တိုင် စစ်ဆ�
 
 site.features.remembering = မှတ်ထားခြင်း
 
-site.features.saidbyyoutheweekof30 = နိုဝင်ဘာ 30 ရက် ပါသည့် အပတ်မှာ ကိုယ်တိုင် ပြောခဲ့တာ။
+site.features.saidbyyoutheweekof30 = နိုဝင်ဘာ 30 ရက် ပါသည့် အပတ်တွင် ကိုယ်တိုင် ပြောခဲ့သည့် စကားများ။
 
 site.features.samecomputeronepress = စက်တစ်လုံးတည်း၊ တစ်ချက်နှိပ်ရုံ{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = ဘယ်သူ ပြောခဲ့တာ၊ တကယ် ဘာဖြစ်ခဲ့တာ သို့မဟုတ် ဗီဒီယို ဖွင့်ခဲ့တာ ဖြစ်ကြောင်း ပြင်ပြောပါ။ အဲဒီနေ့ အနှစ်ချုပ်၊ လူများနဲ့ { $slot-1 }အဲဒီအပတ်{ $slot-2 } တို့ လိုက်ပြောင်းသည်။ နောက်မှ ပြင်ဆင်ချက်ကို ဖယ်နိုင်သည်။
+site.features.saywhospokewhatactuallyhappenedor = မည်သူ ပြောခဲ့ကြောင်း၊ အမှန်တကယ် မည်သည့်အရာ ဖြစ်ခဲ့ကြောင်း သို့မဟုတ် ဗီဒီယို ဖွင့်ခဲ့ခြင်း ဖြစ်ကြောင်း ပြင်ဆင်ဖော်ပြပါ။ ထိုနေ့ အနှစ်ချုပ်၊ လူများနှင့် { $slot-1 }ထိုအပတ်{ $slot-2 } တို့ လိုက်ပြောင်းသည်။ နောက်မှ ပြင်ဆင်ချက်ကို ဖယ်နိုင်သည်။
 
-site.features.searchresultsforromeointhedemo = နမူနာ ဂျာနယ်ထဲက Romeo ရှာဖွေမှု ရလဒ်များ
+site.features.searchresultsforromeointhedemo = နမူနာ ဂျာနယ်ထဲရှိ Romeo ရှာဖွေမှု ရလဒ်များ
 
 site.features.seeeachlayer = အလွှာတစ်ခုစီ ကြည့်ပါ →
 
 site.features.seehoweachsolstoneappdoesthese = { $slot-1 } အက်ပ်တစ်ခုစီက လုပ်ဆောင်ပုံကို စက်အလိုက် ကြည့်ပါ →
 
-site.features.seeitinajournalacall = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ စာတစ်ကြောင်းစီမှာ ပြောသူ ဖော်ပြထားသည့် ဖုန်းပြောဆိုချက်။
+site.features.seeitinajournalacall = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ စာတစ်ကြောင်းစီတွင် ပြောသူ ဖော်ပြထားသည့် ဖုန်းပြောဆိုချက်။
 
-site.features.seeitinajournaladay = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'တစ်နေ့တာ{ $slot-1 } ရဲ့ နေရာများကို 'ဂျာနယ်{ $slot-2 } မြေပုံပေါ်မှာ ပြထားသည်။
+site.features.seeitinajournaladay = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'တစ်နေ့တာ{ $slot-1 } ၏ နေရာများကို 'ဂျာနယ်{ $slot-2 } မြေပုံပေါ်တွင် ပြထားသည်။
 
-site.features.seeitinajournalameeting = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီမှာ ပြောသူ ပါသည်။
+site.features.seeitinajournalameeting = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီတွင် ပြောသူ ပါသည်။
 
-site.features.seeitinajournalameetingx4ba371bb = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'အစည်းအဝေး{ $slot-1 } အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-2 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-3 } ဟု မှတ်သားထားသည်။
+site.features.seeitinajournalameetingx4ba371bb = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'အစည်းအဝေး{ $slot-1 } အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-2 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-3 } ဟု မှတ်သားထားသည်။
 
-site.features.seeitinajournalanagent = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'အေးဂျင့်{ $slot-1 } ရဲ့ အမှတ်တရများကို ဂျာနယ်မှာ ပြထားသည်။ တစ်ခုစီမှာ ဖျက်ခလုတ် ပါသည်။
+site.features.seeitinajournalanagent = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'အေးဂျင့်{ $slot-1 } ၏ အမှတ်တရများကို ဂျာနယ်တွင် ပြထားသည်။ တစ်ခုစီတွင် ဖျက်ခလုတ် ပါသည်။
 
-site.features.seeitinajournalaperson = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'လူတစ်ဦး{ $slot-1 } ရဲ့ ဂျာနယ်စာမျက်နှာနဲ့ သူ့အတွက် ရွေးထားသော ဓာတ်ပုံ။
+site.features.seeitinajournalaperson = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'လူတစ်ဦး{ $slot-1 } ၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ။
 
-site.features.seeitinajournalapicture = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ ဂျာနယ်ထဲက ဓာတ်ပုံတစ်ပုံနဲ့ ပုံစာ။
+site.features.seeitinajournalapicture = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်ထဲရှိ ဓာတ်ပုံတစ်ပုံနှင့် ပုံစာ။
 
-site.features.seeitinajournalatranscript = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ အသံမှ ကူးထားသည့်စာ တစ်ကြောင်းမှာ စကားလုံးတစ်လုံး ဘေးက ဖြစ်နိုင်သည့် အမည်။
+site.features.seeitinajournalatranscript = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အသံမှ ကူးထားသည့်စာ တစ်ကြောင်းတွင် စကားလုံးတစ်လုံး ဘေး၌ ဖြစ်နိုင်သည့် အမည်။
 
-site.features.seeitinajournalclaudeconnected = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ ချိတ်ထားသည့် { $slot-1 } နဲ့ ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ။
+site.features.seeitinajournalclaudeconnected = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ချိတ်ထားသည့် { $slot-1 } နှင့် ၎င်း မြင်နိုင်သည့် အချက်အလက် အမျိုးအစားများ။
 
-site.features.seeitinajournaloneday = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ Apple Health တစ်နေ့စာ တိုင်းတာချက်နဲ့ အရေအတွက်များ။
+site.features.seeitinajournaloneday = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ Apple Health တစ်နေ့တာ တိုင်းတာချက်နှင့် အရေအတွက်များ။
 
-site.features.seeitinajournalquotessaid = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ တစ်ပတ်အတွင်း ကိုယ်တိုင် ပြောခဲ့သည့် စကားများ။
+site.features.seeitinajournalquotessaid = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ တစ်ပတ်အတွင်း ကိုယ်တိုင် ပြောခဲ့သည့် စကားများ။
 
-site.features.seeitinajournalsearchresults = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ နမူနာ ဂျာနယ်ထဲက Romeo ရှာဖွေမှု ရလဒ်များ။
+site.features.seeitinajournalsearchresults = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ နမူနာ ဂျာနယ်ထဲရှိ Romeo ရှာဖွေမှု ရလဒ်များ။
 
-site.features.seeitinajournalthejournal = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ ထည့်သွင်းရန် စာမျက်နှာ။
+site.features.seeitinajournalthejournal = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ထည့်သွင်းရန် စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx1233b6ba = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ ကွန်ရက်စာမျက်နှာ။
+site.features.seeitinajournalthejournalx1233b6ba = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx7e394e7e = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ အရန်သိမ်း စာမျက်နှာ။
+site.features.seeitinajournalthejournalx7e394e7e = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ အရန်သိမ်း စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx897fd444 = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ ထုတ်ယူရန် ခလုတ်။
+site.features.seeitinajournalthejournalx897fd444 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ထုတ်ယူရန် ခလုတ်။
 
-site.features.seeitinajournalthejournalxcef07bc4 = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနဲ့ crablike၊ cosmos စကားလုံးများ။
+site.features.seeitinajournalthejournalxcef07bc4 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ။
 
-site.features.seeitinajournalthejournalxd037b82f = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ရဲ့ သိမ်းထားမည့်ကာလ ဆက်တင်များ။
+site.features.seeitinajournalthejournalxd037b82f = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ။
 
-site.features.seeitinajournalthejournalxed61775e = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ရဲ့ စဉ်းစားမှုစာမျက်နှာ။
+site.features.seeitinajournalthejournalxed61775e = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ။
 
-site.features.seeitinajournaltheleave = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ အခြားအသံများ ချန်ထားရန် ဆက်တင်။
+site.features.seeitinajournaltheleave = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အခြားအသံများ ချန်ထားရန် ဆက်တင်။
 
-site.features.seeitinajournaltheways = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ အေးဂျင့်တစ်ခုက ဂျာနယ်ကို ဆက်သွယ်နိုင်သည့် နည်းများ။
+site.features.seeitinajournaltheways = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အေးဂျင့်တစ်ခုက ဂျာနယ်ကို ဆက်သွယ်နိုင်သည့် နည်းများ။
 
-site.features.seeitinajournalyourjournal = ဂျာနယ်ထဲမှာ ကြည့်ပါ။ { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုတွေကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ။
+site.features.seeitinajournalyourjournal = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုများကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ။
 
 site.features.show = ပြ
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } က လည်ပတ်ပေးသည်။ သင့်ဂျာနယ်က မပို့မီ ထုတ်ပြန်ထားသည့် တည်ဆောက်မှုကို စစ်သည်။ စစ်၍ မပြီးလျှင် ဘာမှ မပို့ပါ။ အကြောင်းအရာ မသိမ်းထား၊ လူက မဖတ်စစ်၊ လေ့ကျင့်ရန်လည်း ဘာမှ မသုံးပါ။
+site.features.solpbcrunsityourjournalverifies = { $slot-1 } က လည်ပတ်ပေးသည်။ သင့်ဂျာနယ်က မပို့မီ ထုတ်ပြန်ထားသည့် တည်ဆောက်မှုကို စစ်သည်။ စစ်၍ မပြီးလျှင် မည်သည့်အရာမျှ မပို့ပါ။ အကြောင်းအရာ မသိမ်းထား၊ လူက မဖတ်စစ်၊ လေ့ကျင့်ရန်လည်း မည်သည့်အရာမျှ မသုံးပါ။
 
-site.features.somanycapabilitiessearchorfilterby = လုပ်ဆောင်နိုင်တာ အများကြီးပါ။ ရှာဖွေပါ သို့မဟုတ် စက်အလိုက် စစ်ထုတ်ပါ။
+site.features.somanycapabilitiessearchorfilterby = လုပ်ဆောင်နိုင်စွမ်းများစွာ ရှိပါသည်။ ရှာဖွေပါ သို့မဟုတ် စက်အလိုက် စစ်ထုတ်ပါ။
 
-site.features.sourcesondevicesyoulivewith = နေ့စဉ် သုံးသော စက်တွေပေါ်က ရင်းမြစ်များ
+site.features.sourcesondevicesyoulivewith = နေ့စဉ် သုံးသော စက်များပေါ်ရှိ ရင်းမြစ်များ
 
 site.features.streamingvideostepsaside = ဗီဒီယို တိုက်ရိုက်ဖွင့်နေချိန် ဖယ်ထားသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.switchingjournalsneverloseswhatson = ဂျာနယ် ပြောင်းသော်လည်း စက်ပေါ်ရှိ အရာတွေ ဘယ်တော့မှ မပျောက်ပါ{ $slot-1 }#{ $slot-2 }
+site.features.switchingjournalsneverloseswhatson = ဂျာနယ် ပြောင်းသော်လည်း စက်ပေါ်ရှိ အရာများ မည်သည့်အခါမျှ မပျောက်ပါ{ $slot-1 }#{ $slot-2 }
 
-site.features.thatsnotrightchangesthejournal = "ဒါ မမှန်ဘူး" ဆိုလျှင် ဂျာနယ်ကို ပြောင်းပေးသည်
+site.features.thatsnotrightchangesthejournal = "ဤအချက် မမှန်ပါ" ဆိုလျှင် ဂျာနယ်ကို ပြောင်းပေးသည်
 
-site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ဒါ မမှန်ဘူး" ဆိုလျှင် ဂျာနယ်ကို ပြောင်းပေးသည်{ $slot-1 }#{ $slot-2 }
+site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ဤအချက် မမှန်ပါ" ဆိုလျှင် ဂျာနယ်ကို ပြောင်းပေးသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = အသံ၊ အဲဒီထဲက သင့်ဂျာနယ် မှတ်မိသိရှိသည့်အရာ၊ ဂျာနယ် အနှစ်ချုပ်နဲ့ ကိုယ်တိုင် ပြင်ဆင်ချက်များကို သီးခြား သိမ်းသည်။
+site.features.theaudiowhatyourjournalrecognizedin = အသံ၊ ထိုအထဲမှ သင့်ဂျာနယ် မှတ်မိသိရှိသည့်အရာ၊ ဂျာနယ် အနှစ်ချုပ်နှင့် ကိုယ်တိုင် ပြင်ဆင်ချက်များကို သီးခြား သိမ်းသည်။
 
-site.features.thedemojournals2025asa = 'နမူနာ ဂျာနယ်{ $slot-1 } ရဲ့ 2025 ကို နေ့အကွက်များဖြင့် ပြသည်။ တစ်နေ့စီမှာ သိမ်းထားသည့် လုပ်ဆောင်ချက် အရေအတွက်အလိုက် အရောင်ခြယ်ထားသည်။
+site.features.thedemojournals2025asa = 'နမူနာ ဂျာနယ်{ $slot-1 } ၏ နှစ် 2025 ကို နေ့အကွက်များဖြင့် ပြသည်။ တစ်နေ့စီတွင် သိမ်းထားသည့် လုပ်ဆောင်ချက် အရေအတွက်အလိုက် အရောင်ခြယ်ထားသည်။
 
-site.features.thedemojournalsuniquemark = နမူနာ ဂျာနယ်ရဲ့ သီးသန့် အမှတ်အသား။
+site.features.thedemojournalsuniquemark = နမူနာ ဂျာနယ်၏ သီးသန့် အမှတ်အသား။
 
 site.features.thedemoyeareachdaycoloredby = နမူနာ နှစ်၊ နေ့တစ်နေ့စီကို လုပ်ဆောင်ချက်များအလိုက် အရောင်ခြယ်ထားသည်။
 
 site.features.thefulllist = စာရင်း အပြည့်အစုံ
 
-site.features.thejournalsbackuppage = 'ဂျာနယ်{ $slot-1 } ရဲ့ အရန်သိမ်း စာမျက်နှာ
+site.features.thejournalsbackuppage = 'ဂျာနယ်{ $slot-1 } ၏ အရန်သိမ်း စာမျက်နှာ
 
-site.features.thejournalsexportcontrol = 'ဂျာနယ်{ $slot-1 } ရဲ့ ထုတ်ယူရန် ခလုတ်
+site.features.thejournalsexportcontrol = 'ဂျာနယ်{ $slot-1 } ၏ ထုတ်ယူရန် ခလုတ်
 
-site.features.thejournalsimportpage = 'ဂျာနယ်{ $slot-1 } ရဲ့ ထည့်သွင်းရန် စာမျက်နှာ
+site.features.thejournalsimportpage = 'ဂျာနယ်{ $slot-1 } ၏ ထည့်သွင်းရန် စာမျက်နှာ
 
-site.features.thejournalsmarkalwaysconfirmit = ဂျာနယ်ရဲ့ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ။
+site.features.thejournalsmarkalwaysconfirmit = ဂျာနယ်၏ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ။
 
-site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = ဂျာနယ်ရဲ့ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ{ $slot-1 }#{ $slot-2 }
+site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = ဂျာနယ်၏ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = 'ဂျာနယ်{ $slot-1 } ရဲ့ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနဲ့ crablike၊ cosmos စကားလုံးများ
+site.features.thejournalsmarktwoiconsand = 'ဂျာနယ်{ $slot-1 } ၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ
 
-site.features.thejournalsnetworkpage = 'ဂျာနယ်{ $slot-1 } ရဲ့ ကွန်ရက်စာမျက်နှာ
+site.features.thejournalsnetworkpage = 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ
 
-site.features.thejournalsnetworkpageyourown = 'ဂျာနယ်{ $slot-1 } ရဲ့ ကွန်ရက်စာမျက်နှာ။ ကိုယ်ပိုင်ကွန်ရက် သို့မဟုတ် သီးသန့်ကွန်ရက်။
+site.features.thejournalsnetworkpageyourown = 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ။ ကိုယ်ပိုင်ကွန်ရက် သို့မဟုတ် သီးသန့်ကွန်ရက်။
 
-site.features.thejournalsretentionsettings = 'ဂျာနယ်{ $slot-1 } ရဲ့ သိမ်းထားမည့်ကာလ ဆက်တင်များ
+site.features.thejournalsretentionsettings = 'ဂျာနယ်{ $slot-1 } ၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ
 
-site.features.thejournalssummaryofwednesday22 = နမူနာ ဂျာနယ်ထဲက 'ဂျာနယ်{ $slot-1 } ရဲ့ အောက်တိုဘာ 22 ရက် ဗုဒ္ဓဟူးနေ့ အနှစ်ချုပ်။ အောက်မှာ 'ညနေခင်း{ $slot-2 } လုပ်ဆောင်ချက်တွေ ပါသည်။
+site.features.thejournalssummaryofwednesday22 = နမူနာ ဂျာနယ်ထဲရှိ 'ဂျာနယ်{ $slot-1 } ၏ အောက်တိုဘာ 22 ရက် ဗုဒ္ဓဟူးနေ့ အနှစ်ချုပ်။ အောက်တွင် 'ညနေခင်း{ $slot-2 } လုပ်ဆောင်ချက်များ ပါသည်။
 
-site.features.thejournalsthinkingpagelocalactive = 'ဂျာနယ်{ $slot-1 } ရဲ့ စဉ်းစားမှုစာမျက်နှာ။ စက်တွင်းကို သုံးနေသည်။ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနဲ့ ကိုယ်ပိုင် မော်ဒယ်ကို ပိတ်ထားသည်။
+site.features.thejournalsthinkingpagelocalactive = 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ။ စက်တွင်းကို သုံးနေသည်။ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် ကိုယ်ပိုင် မော်ဒယ်ကို ပိတ်ထားသည်။
 
-site.features.thejournalsthinkingpagewithlocal = စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ရဲ့ စဉ်းစားမှုစာမျက်နှာ
+site.features.thejournalsthinkingpagewithlocal = စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ
 
 site.features.theleaveoutothervoicessetting = အခြားအသံများ ချန်ထားရန် ဆက်တင်
 
@@ -1820,43 +1820,43 @@ site.features.theleaveoutothervoicessettingswitched = အခြားအသံ�
 
 site.features.thelist = စာရင်း
 
-site.features.themicrophoneneverturnsitselfbackon = မိုက်ခရိုဖုန်းက အလိုအလျောက် ဘယ်တော့မှ ပြန်မဖွင့်ပါ{ $slot-1 }#{ $slot-2 }
+site.features.themicrophoneneverturnsitselfbackon = မိုက်ခရိုဖုန်းက အလိုအလျောက် မည်သည့်အခါမျှ ပြန်မဖွင့်ပါ{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = မျက်နှာပြင်ပုံနဲ့ အရင်ဆုံး ပြချင်သည့် အရာများ
+site.features.theoneswedshowyoufirst = မျက်နှာပြင်ပုံနှင့် အရင်ဆုံး ပြချင်သည့် အရာများ
 
 site.features.thescreenshotsyoutake = ကိုယ်တိုင် ရိုက်သော မျက်နှာပြင်ပုံများ{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = မြင်ရမည့်ပုံတွေက ရေးသားဖန်တီးထားသည့် နမူနာဂျာနယ်ရဲ့ မျက်နှာပြင်ပုံအစစ်တွေပါ။ William Shakespeare ဘဝထဲက 1595 ခုနှစ်ကို 2025 ရက်စွဲတွေပေါ်မှာ သိမ်းထားသည်။ သူ့ဘဝအကြောင်း သိထားတာနဲ့ ခန့်မှန်းနိုင်တာကို အခြေခံပြီး အသေးစိတ်အများအပြား ဖြည့်ထားသည့် မှတ်တမ်းပြဇာတ်ပုံစံပါ။ { $slot-1 }ဂျာနယ်တစ်ခုလုံးကို အများ ဖတ်နိုင်သည်{ $slot-2 }။ ဒီပုံတွေရဲ့ နောက်က တစ်နေ့ချင်း အကြောင်းကို ဖတ်နိုင်သည်။
+site.features.thescreensyoullseearereal = မြင်ရမည့်ပုံများသည် ရေးသားဖန်တီးထားသည့် နမူနာဂျာနယ်၏ မျက်နှာပြင်ပုံအစစ်များ ဖြစ်သည်။ William Shakespeare ၏ ဘဝထဲမှ 1595 ခုနှစ်ကို 2025 ရက်စွဲများပေါ်တွင် သိမ်းထားသည်။ သူ၏ ဘဝအကြောင်း သိထားသည်များနှင့် ခန့်မှန်းနိုင်သည်များကို အခြေခံပြီး အသေးစိတ်အများအပြား ဖြည့်ထားသည့် မှတ်တမ်းပြဇာတ်ပုံစံ ဖြစ်သည်။ { $slot-1 }ဂျာနယ်တစ်ခုလုံးကို အများ ဖတ်နိုင်သည်{ $slot-2 }။ ဤပုံများ၏ နောက်ရှိ တစ်နေ့ချင်း အကြောင်းကို ဖတ်နိုင်သည်။
 
-site.features.thesolstoneappforlinuxtakesin = { $slot-2 } အတွက် { $slot-1 } အက်ပ်က ကိုယ်ပိုင် ဒက်စတော့ ဆက်ရှင်ကိုသာ လက်ခံသည်။ ဝင်ရောက်ရန် မျက်နှာပြင်၊ တခြားအကောင့် သို့မဟုတ် အဝေးမှ ဝင်ရောက်မှုကို ဘယ်တော့မှ မယူပါ။ လက်ခံသမျှ သင့်ဂျာနယ်ထဲ ရောက်သည်။
+site.features.thesolstoneappforlinuxtakesin = { $slot-2 } အတွက် { $slot-1 } အက်ပ်သည် ကိုယ်ပိုင် ဒက်စတော့ ဆက်ရှင်ကိုသာ လက်ခံသည်။ ဝင်ရောက်ရန် မျက်နှာပြင်၊ အခြားအကောင့် သို့မဟုတ် အဝေးမှ ဝင်ရောက်မှုကို မည်သည့်အခါမျှ မယူပါ။ လက်ခံသမျှ သင့်ဂျာနယ်ထဲ ရောက်သည်။
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } အက်ပ်တိုးချဲ့ချက်က စာသားကို လက်ခံပြီး ပုံများ မယူပါ{ $slot-2 }#{ $slot-3 }
 
 site.features.thesourcesyouaddtoyourjournal = သင့်ဂျာနယ်ထဲ ထည့်ထားသော ရင်းမြစ်များကို စာသားအတိုင်း သိမ်းပြီး ဖန်တီးထားသည့် အနှစ်ချုပ်များကို အမြဲ သီးခြား ထားသည်။
 
-site.features.thethatsnotrightmenuon = အစည်းအဝေးပေါ်က { $slot-1 }'ဒါ{ $slot-2 } မမှန်ဘူး{ $slot-3 } မီနူးနဲ့ ရွေးချယ်စရာ သုံးခု
+site.features.thethatsnotrightmenuon = အစည်းအဝေးပေါ်ရှိ { $slot-1 }'ဤအချက်{ $slot-2 } မမှန်ပါ{ $slot-3 } မီနူးနှင့် ရွေးချယ်စရာ သုံးခု
 
-site.features.thethreeplacesthinkingcanrunwith = စဉ်းစားမှု လည်ပတ်နိုင်သည့် နေရာ သုံးခု။ စက်တွင်းကို သုံးနေသည်။ မော်ဒယ်ဆီ တောင်းဆိုချက်များက သင့်ဂျာနယ် ရှိသည့် ကွန်ပျူတာပေါ်မှာပဲ ရှိသည်။
+site.features.thethreeplacesthinkingcanrunwith = စဉ်းစားမှု လည်ပတ်နိုင်သည့် နေရာ သုံးခု။ စက်တွင်းကို သုံးနေသည်။ မော်ဒယ်ဆီ တောင်းဆိုချက်များက သင့်ဂျာနယ် ရှိသည့် ကွန်ပျူတာပေါ်တွင်သာ ရှိသည်။
 
 site.features.thewaysanagentreachesthejournal = အေးဂျင့်တစ်ခုက ဂျာနယ်ကို ဆက်သွယ်နိုင်သည့် နည်းများ
 
 site.features.thewaysin = ဝင်ရောက်နိုင်သည့် နည်းများ။
 
-site.features.theweekof30novemberinthe = နမူနာဂျာနယ်ထဲက နိုဝင်ဘာ 30 ရက် ပါသော အပတ်၊ တစ်နေ့စီမှ အမှတ်တရတစ်ခု
+site.features.theweekof30novemberinthe = နမူနာဂျာနယ်ထဲရှိ နိုဝင်ဘာ 30 ရက် ပါသော အပတ်၊ တစ်နေ့စီမှ အမှတ်တရတစ်ခု
 
 site.features.theweekof30novemberonememory = နိုဝင်ဘာ 30 ရက် ပါသော အပတ်၊ တစ်နေ့စီမှ အမှတ်တရတစ်ခု။
 
-site.features.thewordsandthetimescomefrom = စကားလုံးတွေနဲ့ အချိန်တွေကို ဖိုင်မှ ယူသည်။ သင့်ဂျာနယ်က အကြောင်းအရာခေါင်းစဉ်များနဲ့ နောက်ခံအခြေအနေကိုသာ ထပ်ထည့်နိုင်သည်။
+site.features.thewordsandthetimescomefrom = စကားလုံးများနှင့် အချိန်များကို ဖိုင်မှ ယူသည်။ သင့်ဂျာနယ်က အကြောင်းအရာခေါင်းစဉ်များနှင့် နောက်ခံအခြေအနေကိုသာ ထပ်ထည့်နိုင်ပြီး အခြားမည်သည့်အရာမျှ မထည့်နိုင်ပါ။
 
-site.features.thewordsastranscribedwithapossible = အသံမှ ကူးထားသည့် စကားလုံးများ၊ ဘေးမှာ ဖြစ်နိုင်သော အမည်တစ်ခု ပါသည်။
+site.features.thewordsastranscribedwithapossible = အသံမှ ကူးထားသည့် စကားလုံးများ၊ ဘေးတွင် ဖြစ်နိုင်သော အမည်တစ်ခု ပါသည်။
 
 site.features.thewordsofameetingastranscribed = အစည်းအဝေး စကားလုံးများ၊ အသံမှ ကူးထားသည့်အတိုင်း။
 
-site.features.thewordsofameetingeachline = အစည်းအဝေး စကားလုံးများ။ တစ်ကြောင်းစီမှာ ပြောသူ ပါသည်။ တူညီသော မိနစ်များအတွက် ဂျာနယ်အနှစ်ချုပ်ကို သီးခြား သိမ်းထားသည်။
+site.features.thewordsofameetingeachline = အစည်းအဝေး စကားလုံးများ။ တစ်ကြောင်းစီတွင် ပြောသူ ပါသည်။ တူညီသော မိနစ်များအတွက် ဂျာနယ်အနှစ်ချုပ်ကို သီးခြား သိမ်းထားသည်။
 
-site.features.thinkinghappenswhereyouchoose = စဉ်းစားမှုက ကိုယ်တိုင် ရွေးထားသည့် နေရာမှာ လုပ်သည်
+site.features.thinkinghappenswhereyouchoose = စဉ်းစားမှုက ကိုယ်တိုင် ရွေးထားသည့် နေရာတွင် လုပ်ဆောင်သည်
 
-site.features.thinkinghappenswhereyouchoosexba0a0c37 = စဉ်းစားမှုက ကိုယ်တိုင် ရွေးထားသည့် နေရာမှာ လုပ်သည်{ $slot-1 }#{ $slot-2 }
+site.features.thinkinghappenswhereyouchoosexba0a0c37 = စဉ်းစားမှုက ကိုယ်တိုင် ရွေးထားသည့် နေရာတွင် လုပ်ဆောင်သည်{ $slot-1 }#{ $slot-2 }
 
 site.features.toptenfeatures = ထိပ်တန်း လုပ်ဆောင်ချက် ဆယ်ခု
 
@@ -1864,83 +1864,83 @@ site.features.toyourownstorageorstoragesol = ကိုယ်ပိုင် သ�
 
 site.features.tryvoicescalendarwindowsdelete = အသံ၊ ပြက္ခဒိန်၊ { $slot-1 }၊ ဖျက် စသည့်စကားများ စမ်းပါ
 
-site.features.turnitonandeachnewrecording = ဖွင့်လိုက်လျှင် အသံဖိုင်အသစ်တိုင်းကို သိမ်းထားသော ကိုယ့်အသံနဲ့ တိုက်စစ်သည်။ အခြားသူများသာ ပြောသည့် အပိုင်းကို နောက်ထပ် ဘာမှ မလုပ်မီ ချန်ထားသည်။
+site.features.turnitonandeachnewrecording = ဖွင့်လိုက်လျှင် အသံဖိုင်အသစ်တိုင်းကို သိမ်းထားသော ကိုယ့်အသံနှင့် တိုက်စစ်သည်။ အခြားသူများသာ ပြောသည့် အပိုင်းကို နောက်ထပ် မည်သည့်အရာမျှ မလုပ်မီ ချန်ထားသည်။
 
-site.features.turnitonandstretcheswhereonly = ဖွင့်လိုက်လျှင် အခြားသူများသာ ပြောသည့် အပိုင်းကို နောက်ထပ် ဘာမှ မလုပ်မီ ချန်ထားသည်။
+site.features.turnitonandstretcheswhereonly = ဖွင့်လိုက်လျှင် အခြားသူများသာ ပြောသည့် အပိုင်းကို နောက်ထပ် မည်သည့်အရာမျှ မလုပ်မီ ချန်ထားသည်။
 
-site.features.turnonterminalandyourtmuxsessions = တာမီနယ်ကို ဖွင့်ထားလျှင် tmux ဆက်ရှင်တွေမှာ စာရိုက်နေစဉ် သင့်ဂျာနယ်ထဲ { $slot-1 }စာသားအဖြစ်{ $slot-2 } ရောက်လာသည်။ မျက်နှာပြင်ပုံ မဟုတ်ပါ။
+site.features.turnonterminalandyourtmuxsessions = တာမီနယ်ကို ဖွင့်ထားလျှင် tmux ဆက်ရှင်များတွင် စာရိုက်နေစဉ် သင့်ဂျာနယ်ထဲ { $slot-1 }စာသားအဖြစ်{ $slot-2 } ရောက်လာသည်။ မျက်နှာပြင်ပုံ မဟုတ်ပါ။
 
-site.features.twoiconstwocolorsandtwowords = အိုင်ကွန်နှစ်ခု၊ အရောင်နှစ်မျိုးနဲ့ စကားလုံးနှစ်လုံးကို ကုဒ်ဝှက်ဆိုင်ရာ နည်းဖြင့် ချိတ်ထားသဖြင့် မျက်မြင် မြန်မြန် စစ်နိုင်သည်။
+site.features.twoiconstwocolorsandtwowords = အိုင်ကွန်နှစ်ခု၊ အရောင်နှစ်မျိုးနှင့် စကားလုံးနှစ်လုံးကို ကုဒ်ဝှက်ဆိုင်ရာ နည်းဖြင့် ချိတ်ထားသဖြင့် မျက်မြင် မြန်မြန် စစ်နိုင်သည်။
 
-site.features.twoiconstwocolorsandtwowordsxb2d93e78 = အိုင်ကွန်နှစ်ခု၊ အရောင်နှစ်မျိုးနဲ့ စကားလုံးနှစ်လုံးကို ကိုယ့်စက်ပေါ်မှာပဲ တွက်သည်။ တစ်ယောက်ယောက်က { $slot-1 }တွဲချိတ်လင့်ခ်{ $slot-2 } ကို အစားထိုးလျှင် ကိုယ့်အမှတ်အသားအစား တခြားအမှတ်အသား မြင်မည်။
+site.features.twoiconstwocolorsandtwowordsxb2d93e78 = အိုင်ကွန်နှစ်ခု၊ အရောင်နှစ်မျိုးနှင့် စကားလုံးနှစ်လုံးကို ကိုယ့်စက်ပေါ်တွင်သာ တွက်သည်။ တစ်ယောက်ယောက်က { $slot-1 }တွဲချိတ်လင့်ခ်{ $slot-2 } ကို အစားထိုးလျှင် ကိုယ့်အမှတ်အသားအစား အခြားအမှတ်အသား မြင်မည်။
 
 site.features.whatadevicetookinthathasn = စက်က လက်ခံပြီး ဂျာနယ်ထဲ မဝင်သေးသောအရာက နောက် တွဲချိတ်သည့် ဂျာနယ်ကို { $slot-1 }ကိုယ့်ဂျာနယ်ဟု အတည်ပြု{ $slot-2 } ပြီးနောက် ရောက်သည်။
 
-site.features.whateachapptookinwaitson = အက်ပ်တစ်ခုစီက လက်ခံထားတာတွေက { $slot-3 }အမှတ်အသားကို အတည်ပြု{ $slot-4 } သည်အထိ { $slot-1 }စက်ပေါ်မှာ စောင့်နေသည်{ $slot-2 }။ မကိုက်ညီလျှင် ဘယ်ကိုမှ ဘာမှ မပို့ပါ။
+site.features.whateachapptookinwaitson = အက်ပ်တစ်ခုစီက လက်ခံထားသည့်အရာများသည် { $slot-3 }အမှတ်အသားကို အတည်ပြု{ $slot-4 } သည်အထိ { $slot-1 }စက်ပေါ်တွင် စောင့်နေသည်{ $slot-2 }။ မကိုက်ညီလျှင် မည်သည့်နေရာသို့မျှ မည်သည့်အရာမျှ မပို့ပါ။
 
-site.features.whatmakessolstonedifferent = { $slot-1 } က ဘာကြောင့် ကွာခြားသလဲ
+site.features.whatmakessolstonedifferent = { $slot-1 } သည် အဘယ်ကြောင့် ကွာခြားသနည်း
 
-site.features.whatmakessolstonedifferentwithscreensfrom = { $slot-1 } က ဘာကြောင့် ကွာခြားသလဲဆိုတာ နမူနာဂျာနယ်ပုံများနဲ့ ကြည့်ပါ။ လုပ်ဆောင်ချက်အားလုံးကို လက်ရှိ သုံးနိုင်သော နေရာနဲ့အတူ ပြထားသည်။
+site.features.whatmakessolstonedifferentwithscreensfrom = { $slot-1 } သည် အဘယ်ကြောင့် ကွာခြားကြောင်း နမူနာဂျာနယ်ပုံများနှင့် ကြည့်ပါ။ လုပ်ဆောင်ချက်အားလုံးကို လက်ရှိ သုံးနိုင်သော နေရာနှင့်အတူ ပြထားသည်။
 
-site.features.whatsolstonedoes = { $slot-1 } လုပ်ဆောင်ပေးတာ
+site.features.whatsolstonedoes = { $slot-1 } လုပ်ဆောင်ပေးသည့်အရာ
 
-site.features.whatsolstonedoessolstone = { $slot-1 } လုပ်ဆောင်ပေးတာ · { $slot-2 }
+site.features.whatsolstonedoessolstone = { $slot-1 } လုပ်ဆောင်ပေးသည့်အရာ · { $slot-2 }
 
 site.features.whatyoucanbringin = ထည့်သွင်းနိုင်သည့် အရာများ။
 
-site.features.whenanameismisheardyourjournal = နာမည် ကြားမှားလျှင် သင့်ဂျာနယ်က ဘယ်သူ ဖြစ်နိုင်လဲ မှတ်ထားနိုင်သည်။ ဒါကြောင့် ရှာလိုက်ရင် အဲဒီလူကို တွေ့သည်။ အသံမှ ကူးထားသည့်စာမှာ { $slot-1 }ကူးထားသော မူရင်း စကားလုံးများ{ $slot-2 } အတိုင်း ဆက်ရှိသည်။
+site.features.whenanameismisheardyourjournal = နာမည် ကြားမှားလျှင် သင့်ဂျာနယ်က မည်သူ ဖြစ်နိုင်ကြောင်း မှတ်ထားနိုင်သည်။ ထို့ကြောင့် ရှာဖွေလျှင် ထိုလူကို တွေ့သည်။ အသံမှ ကူးထားသည့်စာတွင် { $slot-1 }ကူးထားသော မူရင်း စကားလုံးများ{ $slot-2 } အတိုင်း ဆက်ရှိသည်။
 
 site.features.whenindoubtyourjournalkeepsit = မသေချာလျှင် သင့်ဂျာနယ်က ဆက်သိမ်းထားသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.whennetflixdisneyorprimevideois = Netflix၊ Disney+ သို့မဟုတ် Prime Video မျက်နှာပြင်မှာ ပေါ်နေချိန် မျက်နှာပြင်နဲ့ အသံ နှစ်ခုလုံး ခဏရပ်ပြီး အလိုအလျောက် ပြန်စသည်။
+site.features.whennetflixdisneyorprimevideois = Netflix၊ Disney+ သို့မဟုတ် Prime Video မျက်နှာပြင်တွင် ပေါ်နေချိန် မျက်နှာပြင်နှင့် အသံ နှစ်ခုလုံး ခဏရပ်ပြီး အလိုအလျောက် ပြန်စသည်။
 
-site.features.whereabackupgoesanditsrecovery = အရန်မိတ္တူ သွားသည့်နေရာနဲ့ ပြန်ရယူရန် သော့။
+site.features.whereabackupgoesanditsrecovery = အရန်မိတ္တူ သွားသည့်နေရာနှင့် ပြန်ရယူရန် သော့။
 
-site.features.whileasiteyouvelistedis = စာရင်းထည့်ထားသည့် ဝက်ဘ်ဆိုက် { $slot-1 }၊ { $slot-2 }၊ Edge သို့မဟုတ် Brave မှာ ပေါ်နေစဉ် mac အတွက် { $slot-3 } အက်ပ်က အဲဒီ ဘရောက်ဇာကို လက်ခံသည့်အထဲက ချန်ထားနိုင်သည်။
+site.features.whileasiteyouvelistedis = စာရင်းထည့်ထားသည့် ဝဘ်ဆိုက် { $slot-1 }၊ { $slot-2 }၊ Edge သို့မဟုတ် Brave တွင် ပေါ်နေစဉ် mac အတွက် { $slot-3 } အက်ပ်က ထိုဘရောက်ဇာကို လက်ခံသည့်အထဲမှ ချန်ထားနိုင်သည်။
 
-site.features.whosaidwhatworkedoutstepby = ဘယ်သူ ဘာပြောခဲ့သလဲ အဆင့်ဆင့် ဆုံးဖြတ်ပုံ{ $slot-1 }#{ $slot-2 }
+site.features.whosaidwhatworkedoutstepby = မည်သူ မည်သည့်အရာ ပြောခဲ့ကြောင်း အဆင့်ဆင့် ခွဲခြားဆုံးဖြတ်ပုံ{ $slot-1 }#{ $slot-2 }
 
 site.features.withnolimitsetoralimit = အကန့်အသတ် မသတ်မှတ်လျှင် သို့မဟုတ် 0 သတ်မှတ်လျှင် အမြဲ သိမ်းထားသည်။ ဆက်တင်နှစ်ခု ထပ်နေလျှင် ပိုကြာသည့် ကာလကို သုံးသည်။
 
-site.features.withscreensfromthedemojournal = နမူနာဂျာနယ်ရဲ့ မျက်နှာပြင်ပုံများနဲ့အတူ
+site.features.withscreensfromthedemojournal = နမူနာဂျာနယ်၏ မျက်နှာပြင်ပုံများနှင့်အတူ
 
 site.features.workson = သုံးနိုင်သော စက်များ
 
-site.features.workswiththeagentsyoualreadyuse = သုံးနေပြီးသား အေးဂျင့်တွေနဲ့ အလုပ်လုပ်သည်{ $slot-1 }#{ $slot-2 }
+site.features.workswiththeagentsyoualreadyuse = သုံးနေပြီးသား အေးဂျင့်များနှင့် အလုပ်လုပ်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.youragentcangiveyoulinksto = အေးဂျင့်က သင့်ဂျာနယ်ထဲက လုပ်ဆောင်ချက်၊ လူ၊ နေ့ သို့မဟုတ် အသံဖိုင်ဆီ လင့်ခ်ပေးနိုင်သည်။ ဖွင့်လိုက်လျှင် အဲဒီနေရာကို တန်းရောက်သည်။
+site.features.youragentcangiveyoulinksto = အေးဂျင့်က သင့်ဂျာနယ်ထဲရှိ လုပ်ဆောင်ချက်၊ လူ၊ နေ့ သို့မဟုတ် အသံဖိုင်ဆီ လင့်ခ်ပေးနိုင်သည်။ ဖွင့်လိုက်လျှင် ထိုနေရာသို့ တန်းရောက်သည်။
 
 site.features.youragents = သင့်အေးဂျင့်များ
 
 site.features.youragentsreachyourjournaltheway = သင့်အေးဂျင့်များက ရွေးထားသည့် နည်းအတိုင်း သင့်ဂျာနယ်ကို ဆက်သွယ်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.youragentsreadonlywhatyoulet = သင့်အေးဂျင့်များက မြင်ခွင့်ပေးထားတာကိုသာ ဖတ်နိုင်သည်{ $slot-1 }#{ $slot-2 }
+site.features.youragentsreadonlywhatyoulet = သင့်အေးဂျင့်များက မြင်ခွင့်ပေးထားသည့်အရာကိုသာ ဖတ်နိုင်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.yourdayyourweekandyouryear = သင့်တစ်နေ့တာ၊ တစ်ပတ်တာနဲ့ တစ်နှစ်တာ
+site.features.yourdayyourweekandyouryear = သင့်တစ်နေ့တာ၊ တစ်ပတ်တာနှင့် တစ်နှစ်တာ
 
-site.features.yourdayyourweekandyouryearx246a80d2 = သင့်တစ်နေ့တာ၊ တစ်ပတ်တာနဲ့ တစ်နှစ်တာ{ $slot-1 }#{ $slot-2 }
+site.features.yourdayyourweekandyouryearx246a80d2 = သင့်တစ်နေ့တာ၊ တစ်ပတ်တာနှင့် တစ်နှစ်တာ{ $slot-1 }#{ $slot-2 }
 
 site.features.yourdevices = သင့်စက်များ
 
 site.features.yourgranolameetingscomein = { $slot-1 } အစည်းအဝေးများ ဝင်လာသည်{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = သင့်ဂျာနယ်က အစည်းအဝေးဖိုင်တွေထဲက မျက်နှာတွေကို ရှာပြီး လူတစ်ဦးစီရဲ့ စာမျက်နှာမှာ ဓာတ်ပုံတွေ ရွေးပေးသည်။ တစ်ပုံ ရွေးပါ၊ အဲဒီလူ မဟုတ်ကြောင်း ပြောပါ၊ သို့မဟုတ် ဘာမှ မရွေးပါနှင့်။ မူလအတိုင်း ဖွင့်ထားသည်။ ဆက်တင်များထဲမှာ ပိတ်နိုင်ပြီး မျက်နှာအချက်အလက်ကိုလည်း အပြီးဖျက်နိုင်သည်။
+site.features.yourjournalfindsfacesinyourmeeting = သင့်ဂျာနယ်က အစည်းအဝေးဖိုင်များထဲရှိ မျက်နှာများကို ရှာပြီး လူတစ်ဦးစီ၏ စာမျက်နှာတွင် ဓာတ်ပုံများ ရွေးပေးသည်။ တစ်ပုံ ရွေးပါ၊ ထိုလူ မဟုတ်ကြောင်း ပြောပါ၊ သို့မဟုတ် မည်သည့်ပုံမျှ မရွေးပါနှင့်။ မူလအတိုင်း ဖွင့်ထားသည်။ ဆက်တင်များထဲတွင် ပိတ်နိုင်ပြီး မျက်နှာအချက်အလက်ကိုလည်း အပြီးဖျက်နိုင်သည်။
 
-site.features.yourjournalisjustafolderyou = သင့်ဂျာနယ်က ကိုယ်တိုင် သိမ်းထားသည့် ဖိုင်တွဲတစ်ခုပဲ
+site.features.yourjournalisjustafolderyou = သင့်ဂျာနယ်သည် ကိုယ်တိုင် သိမ်းထားသည့် ဖိုင်တွဲတစ်ခုသာ ဖြစ်သည်
 
-site.features.yourjournalisjustafolderyouxd4cfecad = သင့်ဂျာနယ်က ကိုယ်တိုင် သိမ်းထားသည့် ဖိုင်တွဲတစ်ခုပဲ{ $slot-1 }#{ $slot-2 }
+site.features.yourjournalisjustafolderyouxd4cfecad = သင့်ဂျာနယ်သည် ကိုယ်တိုင် သိမ်းထားသည့် ဖိုင်တွဲတစ်ခုသာ ဖြစ်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုတွေကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ
+site.features.yourjournalsaccountofnotesfrom = { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုများကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ
 
-site.features.yourownnetworkbydefaultprivatenetwork = မူလအတိုင်းဆို ကိုယ်ပိုင်ကွန်ရက်ကို သုံးသည်။ ဘယ်နေရာကမဆို ဆက်သွယ်ချင်လျှင် သီးသန့်ကွန်ရက်ကို သုံးပါ။
+site.features.yourownnetworkbydefaultprivatenetwork = မူလအတိုင်းဆိုလျှင် ကိုယ်ပိုင်ကွန်ရက်ကို သုံးသည်။ မည်သည့်နေရာမှမဆို ဆက်သွယ်လိုလျှင် သီးသန့်ကွန်ရက်ကို သုံးပါ။
 
-site.features.yourownvoicefirstthenwhowas = ပထမဆုံး ကိုယ့်အသံကို စစ်သည်။ ပြီးလျှင် အစည်းအဝေး တက်သူများ၊ ထို့နောက် အမည်တပ်ထားသည့် အသံများ၊ ကျန်တာအတွက်သာ ဂျာနယ်ရဲ့ အနီးစပ်ဆုံး ခန့်မှန်းချက်ကို သုံးသည်။ အသံနှစ်ခု ခွဲမရလောက်အောင် ဆင်လျှင် အဲဒီစာကြောင်းမှာ အမည် မတပ်ပါ။
+site.features.yourownvoicefirstthenwhowas = ပထမဆုံး ကိုယ့်အသံကို စစ်သည်။ ပြီးလျှင် အစည်းအဝေး တက်သူများ၊ ထို့နောက် အမည်တပ်ထားသည့် အသံများ၊ ကျန်သည့်အရာအတွက်သာ ဂျာနယ်၏ အနီးစပ်ဆုံး ခန့်မှန်းချက်ကို သုံးသည်။ အသံနှစ်ခု ခွဲမရလောက်အောင် ဆင်လျှင် ထိုစာကြောင်းတွင် အမည် မတပ်ပါ။
 
-site.features.yoursleepstepsandworkoutsasthey = အိပ်စက်မှု၊ ခြေလှမ်းနဲ့ လေ့ကျင့်ခန်းများ၊ ဝင်လာသည့်အတိုင်း{ $slot-1 }#{ $slot-2 }
+site.features.yoursleepstepsandworkoutsasthey = အိပ်စက်မှု၊ ခြေလှမ်းနှင့် လေ့ကျင့်ခန်းများ၊ ဝင်လာသည့်အတိုင်း{ $slot-1 }#{ $slot-2 }
 
 site.features.yourterminalastext = တာမီနယ်ကို စာသားအဖြစ်{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = နာရီက သေချာ စစ်ပြီးမှ လွှဲပေးသည်{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = ပြောဆိုသမျှအတွက် ပေါ့ပါးသော လက်ပတ်နာရီ အက်ပ်{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = ခု ပြထားသည်
 
@@ -1952,35 +1952,35 @@ site.featuresbrowser.tryashorterwordoranydevice = ။ ပိုတိုသေ�
 
 site.featurescustody.afileyourjournalturnedawayis = သင့်ဂျာနယ်က လက်မခံသည့် ဖိုင်ကို နောက်မှ ထပ်စမ်းသည်။ ဘက်ထရီသုံးပြီး ဆက်တိုက် မစမ်းပါ။
 
-site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } ပေးပို့စနစ်နဲ့ စောင့်နေသည့် ဖိုင်များက တွဲချိတ်ထားသည့် ဂျာနယ်ကို လိုက်ပုံ
+site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } ပေးပို့စနစ်နှင့် စောင့်နေသည့် ဖိုင်များက တွဲချိတ်ထားသည့် ဂျာနယ်ကို လိုက်ပုံ
 
-site.featurescustody.anillustrationoffiveminutesona = အက်ပ် မျက်နှာပြင်ပုံအစား ဖုန်းပေါ်က ငါးမိနစ်စာကို သရုပ်ပြထားခြင်း
+site.featurescustody.anillustrationoffiveminutesona = အက်ပ် မျက်နှာပြင်ပုံအစား ဖုန်းပေါ်ရှိ ငါးမိနစ်စာကို သရုပ်ပြထားခြင်း
 
-site.featurescustody.anythingelsestaysandgoesagainlater = ကျန်တဲ့အရာတွေ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်
+site.featurescustody.anythingelsestaysandgoesagainlater = ကျန်သည့်အရာများ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်
 
-site.featurescustody.aquickcheckthatafilelooks = ဘာပို့မည်ကို ဆုံးဖြတ်ရန် ဖိုင်က မပြောင်းလဲပုံရကြောင်း အမြန်စစ်သည်။ ဒါကို ဂျာနယ်မှာ ဖိုင် ရှိပြီးသားဆိုသည့် အထောက်အထားအဖြစ် လုံးဝ မယူပါ။ ချိတ်ဆက်နိုင်ရုံ၊ အပ်လုဒ် ပြီးရုံ၊ အကြောင်းပြန်ချက် မရခြင်းတို့မှာ မိတ္တူကို မဖယ်ပါ။
+site.featurescustody.aquickcheckthatafilelooks = မည်သည့်အရာ ပို့မည်ကို ဆုံးဖြတ်ရန် ဖိုင်က မပြောင်းလဲပုံရကြောင်း အမြန်စစ်သည်။ ၎င်းကို ဂျာနယ်တွင် ဖိုင် ရှိပြီးသားဟူသည့် အထောက်အထားအဖြစ် လုံးဝ မယူပါ။ ချိတ်ဆက်နိုင်ရုံ၊ အပ်လုဒ် ပြီးရုံ၊ အကြောင်းပြန်ချက် မရခြင်းတို့တွင် မိတ္တူကို မဖယ်ပါ။
 
 site.featurescustody.areportoneveryfile = ဖိုင်တစ်ခုစီအတွက် ရလဒ်
 
 site.featurescustody.available = ရနိုင်သည်
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = ဘာမှ မပို့မီ ဂျာနယ်တစ်ခုတည်းနဲ့ တွဲနေဆဲ ဟုတ်မဟုတ် { $slot-2 } အတွက် { $slot-1 } အက်ပ်က စစ်သည်။ စပို့ပြီးလျှင် ဘယ်တော့မှ မရပ်ပါ။
+site.featurescustody.beforeanythinggoesthesolstoneappfor = မည်သည့်အရာမျှ မပို့မီ ဂျာနယ်တစ်ခုတည်းနှင့် တွဲနေဆဲ ဟုတ်မဟုတ် { $slot-2 } အတွက် { $slot-1 } အက်ပ်က စစ်သည်။ စပို့ပြီးလျှင် မည်သည့်အခါမျှ မရပ်ပါ။
 
 site.featurescustody.checkseachfileagainst = ဖိုင်တစ်ခုစီကို စစ်သည်
 
 site.featurescustody.checksitsowncopyagain = ကိုယ့်မိတ္တူကို ထပ်စစ်သည်
 
-site.featurescustody.eachfilegoestoyourjournalwith = ဖိုင်တစ်ခုစီက သူ့ဒစ်ဂျစ်တယ် လက်ဗွေနဲ့အတူ သင့်ဂျာနယ်ဆီ သွားသည်။
+site.featurescustody.eachfilegoestoyourjournalwith = ဖိုင်တစ်ခုစီသည် ၎င်း၏ ဒစ်ဂျစ်တယ် လက်ဗွေနှင့်အတူ သင့်ဂျာနယ်ဆီ သွားသည်။
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = စက်ပေါ်မှာ ဖိုင်တစ်ခုစီကို { $slot-1 } နဲ့ ဒစ်ဂျစ်တယ် လက်ဗွေ ထုတ်သည်။ သင့်ဂျာနယ်က ဖိုင်တိုင်းကို လက်ဗွေရာနဲ့ တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။ ဖိုင်တစ်ခုစီအတွက် အခြေအနေ သုံးမျိုးထဲက တစ်ခု ပြန်ပေးသည်။ { $slot-2 }၊ { $slot-3 } (ဒီဖိုင် အတိအကျ ရှိပြီးသား) သို့မဟုတ် { $slot-4 }။ ပထမနှစ်မျိုးမှာသာ စက်က သူ့မိတ္တူကို ဖယ်နိုင်သည်။ မဖယ်မီ ကိုယ့်ဖိုင်နဲ့ ပို့ခဲ့သည့် လက်ဗွေ ကိုက်ညီနေသေးကြောင်း စစ်သည်။
+site.featurescustody.eachfileisfingerprintedwithsha256 = စက်ပေါ်တွင် ဖိုင်တစ်ခုစီကို { $slot-1 } ဖြင့် ဒစ်ဂျစ်တယ် လက်ဗွေ ထုတ်သည်။ သင့်ဂျာနယ်က ဖိုင်တိုင်းကို လက်ဗွေရာနှင့် တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။ ဖိုင်တစ်ခုစီအတွက် အခြေအနေ သုံးမျိုးထဲမှ တစ်ခု ပြန်ပေးသည်။ { $slot-2 }၊ { $slot-3 } (ဤဖိုင် အတိအကျ ရှိပြီးသား) သို့မဟုတ် { $slot-4 }။ ပထမနှစ်မျိုးတွင်သာ စက်က ၎င်း၏ မိတ္တူကို ဖယ်နိုင်သည်။ မဖယ်မီ ကိုယ့်ဖိုင်နှင့် ပို့ခဲ့သည့် လက်ဗွေ ကိုက်ညီနေသေးကြောင်း စစ်သည်။
 
-site.featurescustody.eachfiletheapptakesinwaits = အက်ပ်က လက်ခံသော ဖိုင်တိုင်း သင့်ဂျာနယ် အတည်ပြုသည်အထိ ကွန်ပျူတာပေါ်မှာ စောင့်သည်။
+site.featurescustody.eachfiletheapptakesinwaits = အက်ပ်က လက်ခံသော ဖိုင်တိုင်း သင့်ဂျာနယ် အတည်ပြုသည်အထိ ကွန်ပျူတာပေါ်တွင် စောင့်သည်။
 
 site.featurescustody.everyapp = အက်ပ်တိုင်း
 
 site.featurescustody.everysolstoneapp = { $slot-1 } အက်ပ်တိုင်း
 
-site.featurescustody.everysolstoneappfollowsthesamerule = { $slot-1 } အက်ပ်တိုင်းမှာ စည်းမျဉ်း တူသည်။ စက်တစ်ခုမှာ သီးခြား လုပ်ပုံရှိလျှင် ဒီမှာ ဖော်ပြထားသည်။
+site.featurescustody.everysolstoneappfollowsthesamerule = { $slot-1 } အက်ပ်တိုင်းတွင် စည်းမျဉ်း တူသည်။ စက်တစ်ခုတွင် သီးခြား လုပ်ပုံရှိလျှင် ဤနေရာတွင် ဖော်ပြထားသည်။
 
 site.featurescustody.featuresprivacy = { $slot-1 }လုပ်ဆောင်ချက်များ{ $slot-2 } / ကိုယ်ရေးကိုယ်တာ
 
@@ -1992,21 +1992,21 @@ site.featurescustody.howadevicehandsfilestoyour = စက်တစ်လုံး
 
 site.featurescustody.howitschecked = စစ်ဆေးပုံ
 
-site.featurescustody.howthesolstoneappformacreads = mac အတွက် { $slot-1 } အက်ပ်က ဘာမှ မဖယ်မီ အကြောင်းပြန်ချက်တွေ ဖတ်ပုံ
+site.featurescustody.howthesolstoneappformacreads = mac အတွက် { $slot-1 } အက်ပ်က မည်သည့်အရာမျှ မဖယ်မီ အကြောင်းပြန်ချက်များ ဖတ်ပုံ
 
 site.featurescustody.howyourjournalcheckseachfileand = သင့်ဂျာနယ်က ဖိုင်တစ်ခုစီကို စစ်ပြီး အကြောင်းပြန်ချက် ရွေးပုံ
 
 site.featurescustody.iftheconnectiondrops = ချိတ်ဆက်မှု ပြတ်လျှင်
 
-site.featurescustody.ifyouunpairormovetoanother = တွဲဖြုတ်ခြင်း သို့မဟုတ် တခြားဂျာနယ် ပြောင်းခြင်း လုပ်လျှင် စောင့်နေသည့်အရာများက { $slot-1 }ဂျာနယ်အမှတ်အသား{ $slot-2 } အတည်ပြုပြီးမှ နောက်တွဲချိတ်သည့် ဂျာနယ်ဆီ သွားသည်။
+site.featurescustody.ifyouunpairormovetoanother = တွဲဖြုတ်ခြင်း သို့မဟုတ် အခြားဂျာနယ် ပြောင်းခြင်း လုပ်လျှင် စောင့်နေသည့်အရာများက { $slot-1 }ဂျာနယ်အမှတ်အသား{ $slot-2 } အတည်ပြုပြီးမှ နောက်တွဲချိတ်သည့် ဂျာနယ်ဆီ သွားသည်။
 
-site.featurescustody.inyourjournal = သင့်ဂျာနယ်ထဲမှာ
+site.featurescustody.inyourjournal = သင့်ဂျာနယ်ထဲတွင်
 
-site.featurescustody.itremovesonlywhatwaswrittenor = ရေးသိမ်းပြီး သို့မဟုတ် သိမ်းထားပြီးသားကိုသာ ဖယ်သည်။ ကျန်တဲ့အရာတွေ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
+site.featurescustody.itremovesonlywhatwaswrittenor = ရေးသိမ်းပြီး သို့မဟုတ် သိမ်းထားပြီးသားကိုသာ ဖယ်သည်။ ကျန်သည့်အရာများ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
 
 site.featurescustody.itreportsoneveryfilewrittenalready = ဖိုင်တစ်ခုစီအတွက် ရလဒ် ပြန်ပေးသည်။ ရေးသိမ်းပြီး၊ သိမ်းထားပြီးသား၊ သို့မဟုတ် ရောက်ပြီး၊ မရေးရသေး။
 
-site.featurescustody.itsfingerprintthenwritesitifit = ဒစ်ဂျစ်တယ် လက်ဗွေနဲ့ တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်
+site.featurescustody.itsfingerprintthenwritesitifit = ဒစ်ဂျစ်တယ် လက်ဗွေနှင့် တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်
 
 site.featurescustody.macwindowslinux = mac၊ { $slot-1 }၊ { $slot-2 }
 
@@ -2018,17 +2018,17 @@ site.featurescustody.n3answered = 3. အကြောင်းပြန်ပြ�
 
 site.featurescustody.n4after = 4. ထို့နောက်
 
-site.featurescustody.oneachdevice = စက်တစ်လုံးစီပေါ်မှာ
+site.featurescustody.oneachdevice = စက်တစ်လုံးစီပေါ်တွင်
 
-site.featurescustody.onyourphone = ဖုန်းပေါ်မှာ
+site.featurescustody.onyourphone = ဖုန်းပေါ်တွင်
 
 site.featurescustody.oralreadyheld = သို့မဟုတ် သိမ်းထားပြီးသား
 
-site.featurescustody.removesonlywhatwaswritten = ရေးသိမ်းပြီးတာကိုသာ ဖယ်သည်
+site.featurescustody.removesonlywhatwaswritten = ရေးသိမ်းပြီးသည့်အရာကိုသာ ဖယ်သည်
 
-site.featurescustody.safesecuresyncbetweenyourdevicesand = စက်တွေနဲ့ သင့်ဂျာနယ်ကြား လုံခြုံစိတ်ချရစွာ ထပ်တူညှိခြင်း · { $slot-1 }
+site.featurescustody.safesecuresyncbetweenyourdevicesand = စက်များနှင့် သင့်ဂျာနယ်ကြား လုံခြုံစိတ်ချရစွာ ထပ်တူညှိခြင်း · { $slot-1 }
 
-site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = စက်တွေနဲ့ သင့်ဂျာနယ်ကြား လုံခြုံစိတ်ချရစွာ ထပ်တူညှိခြင်း
+site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = စက်များနှင့် သင့်ဂျာနယ်ကြား လုံခြုံစိတ်ချရစွာ ထပ်တူညှိခြင်း
 
 site.featurescustody.seeeachtopicdevicebydevice = အကြောင်းအရာတစ်ခုစီကို စက်အလိုက် ကြည့်ပါ →
 
@@ -2038,7 +2038,7 @@ site.featurescustody.stepthroughit = တစ်ဆင့်ချင်း ကြ
 
 site.featurescustody.thedevice = စက်
 
-site.featurescustody.thedeviceandyourjournalcompareeach = စက်နဲ့ သင့်ဂျာနယ်က ဖိုင်ချင်း ဒစ်ဂျစ်တယ် လက်ဗွေနဲ့ တိုက်စစ်သည်။ သင့်ဂျာနယ်က ဖိုင်တစ်ခုစီအတွက် ရလဒ် ပြန်ပေးသည်။ ဘာမှ မဖယ်မီ စက်က ကိုယ့်မိတ္တူကို ထပ်စစ်သည်။
+site.featurescustody.thedeviceandyourjournalcompareeach = စက်နှင့် သင့်ဂျာနယ်က ဖိုင်ချင်း ဒစ်ဂျစ်တယ် လက်ဗွေဖြင့် တိုက်စစ်သည်။ သင့်ဂျာနယ်က ဖိုင်တစ်ခုစီအတွက် ရလဒ် ပြန်ပေးသည်။ မည်သည့်အရာမျှ မဖယ်မီ စက်က ကိုယ့်မိတ္တူကို ထပ်စစ်သည်။
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }စက်{ $slot-2 } က ကိုယ့်မိတ္တူကို ထပ်စစ်သည်။
 
@@ -2046,25 +2046,25 @@ site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }စက်{ $slot
 
 site.featurescustody.theexactaccount = အတိအကျ လုပ်ဆောင်ပုံ
 
-site.featurescustody.thefileseachwithitsfingerprint = ဖိုင်များနဲ့ တစ်ခုစီရဲ့ ဒစ်ဂျစ်တယ် လက်ဗွေ
+site.featurescustody.thefileseachwithitsfingerprint = ဖိုင်များနှင့် တစ်ခုစီ၏ ဒစ်ဂျစ်တယ် လက်ဗွေ
 
-site.featurescustody.thesameoniphoneandipad = { $slot-1 } နဲ့ { $slot-2 } မှာ အတူတူပါ
+site.featurescustody.thesameoniphoneandipad = { $slot-1 } နှင့် { $slot-2 } တွင် တူညီသည်
 
 site.featurescustody.thewatchshandofftothe = နာရီမှ ဖုန်းသို့ လွှဲပေးခြင်း
 
-site.featurescustody.twolanesthedeviceandyourjournal = လမ်းကြောင်း နှစ်ခု၊ စက်နဲ့ သင့်ဂျာနယ်။ စက်က ဖိုင်တစ်ခုစီအတွက် ဒစ်ဂျစ်တယ် လက်ဗွေ ထုတ်သည်။ ဖိုင်တစ်ခုစီက လက်ဗွေရာနဲ့အတူ ဂျာနယ်ဆီ သွားသည်။ ဂျာနယ်က တစ်ခုစီ စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။ ထို့နောက် တစ်ခုစီအတွက် ရလဒ် ပြန်ပေးသည်။ ရေးသိမ်းပြီး၊ သိမ်းထားပြီးသား၊ သို့မဟုတ် ရောက်ပြီး၊ မရေးရသေး။ စက်က ကိုယ့်မိတ္တူကို ထပ်စစ်ပြီး ရေးသိမ်းပြီး သို့မဟုတ် သိမ်းထားပြီးသားလို့ အကြောင်းပြန်သော ဖိုင်များကိုသာ ဖယ်သည်။ ကျန်တဲ့ ဖိုင်တွေ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
+site.featurescustody.twolanesthedeviceandyourjournal = လမ်းကြောင်း နှစ်ခု၊ စက်နှင့် သင့်ဂျာနယ်။ စက်က ဖိုင်တစ်ခုစီအတွက် ဒစ်ဂျစ်တယ် လက်ဗွေ ထုတ်သည်။ ဖိုင်တစ်ခုစီက လက်ဗွေရာနှင့်အတူ ဂျာနယ်ဆီ သွားသည်။ ဂျာနယ်က တစ်ခုစီ စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။ ထို့နောက် တစ်ခုစီအတွက် ရလဒ် ပြန်ပေးသည်။ ရေးသိမ်းပြီး၊ သိမ်းထားပြီးသား၊ သို့မဟုတ် ရောက်ပြီး၊ မရေးရသေး။ စက်က ကိုယ့်မိတ္တူကို ထပ်စစ်ပြီး ရေးသိမ်းပြီး သို့မဟုတ် သိမ်းထားပြီးသားဟု အကြောင်းပြန်သော ဖိုင်များကိုသာ ဖယ်သည်။ ကျန်သည့် ဖိုင်များ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
 
-site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } အက်ပ်က လက်ခံတာတွေက သင့်ဂျာနယ်မှာ ဖိုင်တစ်ခုစီ ရှိကြောင်း အတည်ပြုသည်အထိ အဲဒီစက်ပေါ်မှာ စောင့်သည်။
+site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } အက်ပ်က လက်ခံထားသည့်အရာများသည် သင့်ဂျာနယ်တွင် ဖိုင်တစ်ခုစီ ရှိကြောင်း အတည်ပြုသည်အထိ ထိုစက်ပေါ်တွင် စောင့်သည်။
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } အက်ပ်က လက်ခံတာတွေက သင့်ဂျာနယ်မှာ ဖိုင်တစ်ခုစီ ရှိကြောင်း အတည်ပြုသည်အထိ အဲဒီစက်ပေါ်မှာ စောင့်သည်။ အတည်ပြုပြီးမှ မိတ္တူကို ဖယ်သည်။ ဂျာနယ်က အတည်မပြုသေးသမျှ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } အက်ပ်က လက်ခံထားသည့်အရာများသည် သင့်ဂျာနယ်တွင် ဖိုင်တစ်ခုစီ ရှိကြောင်း အတည်ပြုသည်အထိ ထိုစက်ပေါ်တွင် စောင့်သည်။ အတည်ပြုပြီးမှ မိတ္တူကို ဖယ်သည်။ ဂျာနယ်က အတည်မပြုသေးသမျှ ရှိနေပြီး နောက်မှ ထပ်ပို့သည်။
 
-site.featurescustody.whatthewatchtakesinstayson = နာရီက လက်ခံတာတွေက ဖုန်းပေါ် လုံခြုံစွာ ရောက်ပြီး ဖုန်းက အတည်ပြုသည်အထိ လက်ကောက်ဝတ်ပေါ်က နာရီမှာ ရှိသည်။ တူညီသော စည်းမျဉ်းအတိုင်း သင့်ဂျာနယ်ဆီ ဆက်သွားသည်။
+site.featurescustody.whatthewatchtakesinstayson = နာရီက လက်ခံထားသည့်အရာများသည် ဖုန်းပေါ် လုံခြုံစွာ ရောက်ပြီး ဖုန်းက အတည်ပြုသည်အထိ လက်ကောက်ဝတ်ပေါ်ရှိ နာရီတွင် ရှိသည်။ တူညီသော စည်းမျဉ်းအတိုင်း သင့်ဂျာနယ်ဆီ ဆက်သွားသည်။
 
 site.featurescustody.writtenalreadyheldreceivednotwritten = ရေးသိမ်းပြီး · သိမ်းထားပြီးသား · ရောက်ပြီး၊ မရေးရသေး
 
 site.featurescustody.yourjournal = သင့်ဂျာနယ်
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }သင့်ဂျာနယ်{ $slot-2 } က ဖိုင်တစ်ခုစီကို ၎င်းရဲ့ ဒစ်ဂျစ်တယ် လက်ဗွေနဲ့ တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }သင့်ဂျာနယ်{ $slot-2 } က ဖိုင်တစ်ခုစီကို ၎င်း၏ ဒစ်ဂျစ်တယ် လက်ဗွေနှင့် တိုက်စစ်ပြီး ရေးနိုင်လျှင် ရေးသည်။
 
 site.featuresdevices.abroadcastyoustart = ကိုယ်တိုင် စတင်သည့် မျက်နှာပြင် ထုတ်လွှင့်မှု
 
@@ -2072,25 +2072,25 @@ site.featuresdevices.afolderonlyyouraccountcanopen = ကိုယ့်အကေ
 
 site.featuresdevices.androidkeystore = { $slot-1 } သော့သိုလှောင်ရာ
 
-site.featuresdevices.apairinglinkonepressonthe = တွဲချိတ်လင့်ခ်၊ စက်တစ်လုံးတည်းမှာ တစ်ချက်နှိပ်ခြင်း သို့မဟုတ် ကွပ်ကဲစာကြောင်း။
+site.featuresdevices.apairinglinkonepressonthe = တွဲချိတ်လင့်ခ်၊ စက်တစ်လုံးတည်းတွင် တစ်ချက်နှိပ်ခြင်း သို့မဟုတ် ကွပ်ကဲစာကြောင်း။
 
 site.featuresdevices.apairinglinkoronepressfor = တွဲချိတ်လင့်ခ် သို့မဟုတ် mac တစ်လုံးတည်းပေါ်ရှိ ဂျာနယ်အတွက် တစ်ချက်နှိပ်ပါ။
 
-site.featuresdevices.apairinglinkoronepresson = တွဲချိတ်လင့်ခ် သို့မဟုတ် PC တစ်လုံးတည်းပေါ်မှာ တစ်ချက်နှိပ်ပါ။
+site.featuresdevices.apairinglinkoronepresson = တွဲချိတ်လင့်ခ် သို့မဟုတ် PC တစ်လုံးတည်းပေါ်တွင် တစ်ချက်နှိပ်ပါ။
 
-site.featuresdevices.apauseisonegestureawaywherever = စနစ်က ထိန်းချုပ်ခလုတ်တွေ ဘယ်မှာထားထား လက်ဟန်တစ်ချက်နဲ့ ခဏရပ်နိုင်သည်။
+site.featuresdevices.apauseisonegestureawaywherever = စနစ်က ထိန်းချုပ်ခလုတ်များကို မည်သည့်နေရာတွင် ထားထား လက်ဟန်တစ်ချက်ဖြင့် ခဏရပ်နိုင်သည်။
 
-site.featuresdevices.appsyouleaveoutareblackedout = ချန်ထားသည့် အက်ပ်တွေကို မသိမ်းမီ အနက်ရောင် ဖုံးထားသည်။ ဘယ်ဝင်းဒိုးလဲ မခွဲနိုင်သည့် ပုံကွက်ကို တစ်ခုလုံး ဖယ်သည်။
+site.featuresdevices.appsyouleaveoutareblackedout = ချန်ထားသည့် အက်ပ်များကို မသိမ်းမီ အနက်ရောင် ဖုံးထားသည်။ မည်သည့်ဝင်းဒိုး ဖြစ်ကြောင်း မခွဲနိုင်သည့် ပုံကွက်ကို တစ်ခုလုံး ဖယ်သည်။
 
 site.featuresdevices.ascreenbroadcastyoustartyourselfthe = ကိုယ်တိုင် စတင်သည့် မျက်နှာပြင် ထုတ်လွှင့်မှု။ ဖုန်း သော့ကျလျှင် စနစ်က ရပ်သည်။
 
 site.featuresdevices.blackedoutdroppedwhenunsure = အနက်ရောင် ဖုံးထားသည်၊ မသေချာလျှင် ဖယ်သည်
 
-site.featuresdevices.builtintothesolstoneappturnon = { $slot-1 } အက်ပ်ထဲမှာ ပါပြီးသား။ တာမီနယ်ကို ဖွင့်ပါ။
+site.featuresdevices.builtintothesolstoneappturnon = { $slot-1 } အက်ပ်ထဲတွင် ပါပြီးသား။ တာမီနယ်ကို ဖွင့်ပါ။
 
-site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = { $slot-1 } အက်ပ်ထဲမှာ ပါပြီးသား။ တာမီနယ်ကို ဖွင့်ပါ သို့မဟုတ် { $slot-2 } ကို လုပ်ဆောင်ပါ။
+site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = { $slot-1 } အက်ပ်ထဲတွင် ပါပြီးသား။ တာမီနယ်ကို ဖွင့်ပါ သို့မဟုတ် { $slot-2 } ကို လုပ်ဆောင်ပါ။
 
-site.featuresdevices.checkeddailyandinstalledatthenext = နေ့တိုင်း စစ်ပြီး နောက်တစ်ခါ စချိန်မှာ ထည့်သွင်းသည်။ ဖိုင်အစုံတစ်ခုလုံးမှာ { $slot-1 } လက်မှတ် ပါမှသာ ထည့်သွင်းသည်။
+site.featuresdevices.checkeddailyandinstalledatthenext = နေ့တိုင်း စစ်ပြီး နောက်တစ်ခါ စချိန်တွင် ထည့်သွင်းသည်။ ဖိုင်အစုံတစ်ခုလုံးတွင် { $slot-1 } လက်မှတ် ပါမှသာ ထည့်သွင်းသည်။
 
 site.featuresdevices.chooseatopic = အကြောင်းအရာတစ်ခု ရွေးပါ
 
@@ -2106,23 +2106,23 @@ site.featuresdevices.devicebydevice = စက်အလိုက်
 
 site.featuresdevices.devicebydevicesolstone = စက်အလိုက် · { $slot-1 }
 
-site.featuresdevices.edgeandfirefoxinenglish = Edge နဲ့ { $slot-1 }၊ အင်္ဂလိပ်ဘာသာဖြင့်
+site.featuresdevices.edgeandfirefoxinenglish = Edge နှင့် { $slot-1 }၊ အင်္ဂလိပ်ဘာသာဖြင့်
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge နဲ့ { $slot-1 } ရဲ့ သီးသန့် { $slot-2 }၊ အင်္ဂလိပ်ဘာသာဖြင့်။
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge နှင့် { $slot-1 } ၏ သီးသန့် { $slot-2 }၊ အင်္ဂလိပ်ဘာသာဖြင့်။
 
-site.featuresdevices.encryptedopenedonthephone = ကုဒ်ဝှက်ထားပြီး ဖုန်းမှာ ဖွင့်သည်
+site.featuresdevices.encryptedopenedonthephone = ကုဒ်ဝှက်ထားပြီး ဖုန်းတွင် ဖွင့်သည်
 
-site.featuresdevices.encryptedpaddedtoonesizeanddelivered = ကုဒ်ဝှက်ပြီး အရွယ်တူအောင် ဖြည့်ထားသည်။ ဖုန်းရဲ့ push ဝန်ဆောင်မှုက ပို့ပေးသည်။
+site.featuresdevices.encryptedpaddedtoonesizeanddelivered = ကုဒ်ဝှက်ပြီး အရွယ်တူအောင် ဖြည့်ထားသည်။ ဖုန်း၏ push ဝန်ဆောင်မှုက ပို့ပေးသည်။
 
-site.featuresdevices.encryptedpaddedtoonesizeandopened = ကုဒ်ဝှက်ပြီး အရွယ်တူအောင် ဖြည့်ထားသည်။ { $slot-1 } လည်ပတ်သည့် ကြားခံအဆင့်မှတစ်ဆင့် ရောက်ပြီး ဖုန်းမှာ ဖွင့်သည်။
+site.featuresdevices.encryptedpaddedtoonesizeandopened = ကုဒ်ဝှက်ပြီး အရွယ်တူအောင် ဖြည့်ထားသည်။ { $slot-1 } လည်ပတ်သည့် ကြားခံအဆင့်မှတစ်ဆင့် ရောက်ပြီး ဖုန်းတွင် ဖွင့်သည်။
 
-site.featuresdevices.encryptedthroughyourphonespushservice = ကုဒ်ဝှက်ပြီး ဖုန်းရဲ့ push ဝန်ဆောင်မှုမှတစ်ဆင့် ပို့သည်
+site.featuresdevices.encryptedthroughyourphonespushservice = ကုဒ်ဝှက်ပြီး ဖုန်း၏ push ဝန်ဆောင်မှုမှတစ်ဆင့် ပို့သည်
 
-site.featuresdevices.everyappshowsyourjournalsmark = အက်ပ်တိုင်းမှာ သင့်ဂျာနယ်အမှတ်အသားကို ပြသည်။ ကိုယ့်ဂျာနယ်ဟု အတည်မပြုမချင်း ဘာမှ မပို့ပါ။
+site.featuresdevices.everyappshowsyourjournalsmark = အက်ပ်တိုင်းတွင် သင့်ဂျာနယ်အမှတ်အသားကို ပြသည်။ ကိုယ့်ဂျာနယ်ဟု အတည်မပြုမချင်း မည်သည့်အရာမျှ မပို့ပါ။
 
 site.featuresdevices.everydisplay = မျက်နှာပြင်တိုင်း
 
-site.featuresdevices.everydisplaythroughthemacsown = mac ရဲ့ မူလ မျက်နှာပြင်ကိရိယာများနဲ့ မျက်နှာပြင်တိုင်းကို လက်ခံသည်။
+site.featuresdevices.everydisplaythroughthemacsown = mac ၏ မူလ မျက်နှာပြင်ကိရိယာများဖြင့် မျက်နှာပြင်တိုင်းကို လက်ခံသည်။
 
 site.featuresdevices.everytopicatonce = အကြောင်းအရာ အားလုံး တစ်ခါတည်း
 
@@ -2130,9 +2130,9 @@ site.featuresdevices.everyupdatearrivessigned = အပ်ဒိတ်တို�
 
 site.featuresdevices.featuresyourdevices = { $slot-1 }လုပ်ဆောင်ချက်များ{ $slot-2 } / သင့်စက်များ
 
-site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } ကို ခေါင်းစဉ်အရ ခွဲသည်။ { $slot-2 }၊ { $slot-3 }၊ Edge နဲ့ Brave အတွက် Accessibility လိုသည်
+site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } ကို ခေါင်းစဉ်အရ ခွဲသည်။ { $slot-2 }၊ { $slot-3 }၊ Edge နှင့် Brave အတွက် Accessibility လိုသည်
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } ရဲ့ သီးသန့် { $slot-2 } ကို ခေါင်းစဉ်အရ သိသည်။ { $slot-3 }၊ { $slot-4 }၊ Edge နဲ့ Brave တို့အတွက် Accessibility ကို ခွင့်ပြုပြီးမှ သိသည်။
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } ၏ သီးသန့် { $slot-2 } ကို ခေါင်းစဉ်အရ သိသည်။ { $slot-3 }၊ { $slot-4 }၊ Edge နှင့် Brave တို့အတွက် Accessibility ကို ခွင့်ပြုပြီးမှ သိသည်။
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = Control Center၊ ဝစ်ဂျက်၊ Live Activity သို့မဟုတ် Siri မှတစ်ဆင့်။
 
@@ -2148,15 +2148,15 @@ site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 } သို့မဟ
 
 site.featuresdevices.googleplayorsignedapk = { $slot-1 } သို့မဟုတ် လက်မှတ်ထိုးထားသည့် APK
 
-site.featuresdevices.howeachsolstoneappdoeseachthing = { $slot-1 } အက်ပ်တစ်ခုစီက ကိုယ့်စနစ်ရဲ့ ကိရိယာတွေနဲ့ အလုပ်တစ်ခုစီ လုပ်ပုံ။ ယှဉ်ကြည့်ရန် အကြောင်းအရာတစ်ခု ရွေးပါ။
+site.featuresdevices.howeachsolstoneappdoeseachthing = { $slot-1 } အက်ပ်တစ်ခုစီက ကိုယ့်စနစ်၏ ကိရိယာများဖြင့် အလုပ်တစ်ခုစီ လုပ်ပုံ။ ယှဉ်ကြည့်ရန် အကြောင်းအရာတစ်ခု ရွေးပါ။
 
-site.featuresdevices.howeachsolstoneapphandlesyourscreen = { $slot-1 } အက်ပ်တစ်ခုစီက ကိုယ့်စနစ်ရဲ့ ကိရိယာတွေနဲ့ မျက်နှာပြင်၊ အသံ၊ တွဲချိတ်မှု၊ သော့နဲ့ အပ်ဒိတ်တို့ကို ကိုင်တွယ်ပုံ။
+site.featuresdevices.howeachsolstoneapphandlesyourscreen = { $slot-1 } အက်ပ်တစ်ခုစီက ကိုယ့်စနစ်၏ ကိရိယာများဖြင့် မျက်နှာပြင်၊ အသံ၊ တွဲချိတ်မှု၊ သော့နှင့် အပ်ဒိတ်တို့ကို ကိုင်တွယ်ပုံ။
 
-site.featuresdevices.inafolderonlyyouraccountcan = ကိုယ့်အကောင့်သာ ဖွင့်နိုင်သော ဖိုင်တွဲမှာ။
+site.featuresdevices.inafolderonlyyouraccountcan = ကိုယ့်အကောင့်သာ ဖွင့်နိုင်သော ဖိုင်တွဲတွင်။
 
-site.featuresdevices.inthekeychainonthisdeviceonly = Keychain ထဲမှာ၊ ဒီစက်ပေါ်မှာပဲ။
+site.featuresdevices.inthekeychainonthisdeviceonly = Keychain ထဲတွင်၊ ဤစက်ပေါ်တွင်သာ။
 
-site.featuresdevices.inthemacsdataprotectionkeychain = mac ရဲ့ အချက်အလက် ကာကွယ်ရေး Keychain ထဲမှာ။
+site.featuresdevices.inthemacsdataprotectionkeychain = mac ၏ အချက်အလက် ကာကွယ်ရေး Keychain ထဲတွင်။
 
 site.featuresdevices.iphone = { $slot-1 }
 
@@ -2164,7 +2164,7 @@ site.featuresdevices.keepingkeys = သော့များ သိမ်းထ�
 
 site.featuresdevices.keepingthingsout = မပါစေရန် ချန်ထားခြင်း
 
-site.featuresdevices.keychainthisdeviceonly = Keychain၊ ဒီစက်ပေါ်မှာပဲ
+site.featuresdevices.keychainthisdeviceonly = Keychain၊ ဤစက်ပေါ်တွင်သာ
 
 site.featuresdevices.leftoutfromthefirstframe = ပထမဆုံး ပုံကွက်ကတည်းက ချန်ထားသည်
 
@@ -2174,9 +2174,9 @@ site.featuresdevices.linkorsamepc = လင့်ခ် သို့မဟုတ�
 
 site.featuresdevices.linksamecomputercommandline = လင့်ခ်၊ စက်တစ်လုံးတည်း၊ ကွပ်ကဲစာကြောင်း
 
-site.featuresdevices.linuxdoesnttellapps = { $slot-1 } က အက်ပ်တွေကို မပြောပါ
+site.featuresdevices.linuxdoesnttellapps = { $slot-1 } က အက်ပ်များကို မပြောပါ
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } က ဘယ် { $slot-2 } တွေ သီးသန့်လဲ အက်ပ်တွေကို မပြောပါ။ အက်ပ်က အဲဒီအချက်ကို ဖော်ပြသည်။
+site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } က မည်သည့် { $slot-2 } များ သီးသန့်ဖြစ်ကြောင်း အက်ပ်များကို မပြောပါ။ အက်ပ်က ထိုအချက်ကို ဖော်ပြသည်။
 
 site.featuresdevices.localnotices = စက်တွင်း အသိပေးချက်များ
 
@@ -2188,7 +2188,7 @@ site.featuresdevices.menushortcutholds = မီနူး၊ ဖြတ်လမ�
 
 site.featuresdevices.mic = မိုက်ခရိုဖုန်း
 
-site.featuresdevices.micandthewatchs = မိုက်ခရိုဖုန်းနဲ့ နာရီရဲ့ မိုက်ခရိုဖုန်း
+site.featuresdevices.micandthewatchs = မိုက်ခရိုဖုန်းနှင့် နာရီ၏ မိုက်ခရိုဖုန်း
 
 site.featuresdevices.none = မရှိပါ
 
@@ -2196,19 +2196,19 @@ site.featuresdevices.nopushnotifications = push အသိပေးချက် �
 
 site.featuresdevices.noseparatehandling = သီးခြား ကိုင်တွယ်မှု မရှိပါ။
 
-site.featuresdevices.nothingistakenfromthelockscreen = လော့ခ်မျက်နှာပြင်မှ ဘာမှ မယူပါ။
+site.featuresdevices.nothingistakenfromthelockscreen = လော့ခ်မျက်နှာပြင်မှ မည်သည့်အရာမျှ မယူပါ။
 
 site.featuresdevices.notifications = အသိပေးချက်များ
 
 site.featuresdevices.notificationwidget = အသိပေးချက်၊ ဝစ်ဂျက်
 
-site.featuresdevices.notonandroid = { $slot-1 } ပေါ်မှာ မရပါ။
+site.featuresdevices.notonandroid = { $slot-1 } ပေါ်တွင် မရပါ။
 
-site.featuresdevices.notoniphoneoripad = { $slot-1 } နဲ့ { $slot-2 } ပေါ်မှာ မရပါ။
+site.featuresdevices.notoniphoneoripad = { $slot-1 } သို့မဟုတ် { $slot-2 } ပေါ်တွင် မရပါ။
 
-site.featuresdevices.notonlinuxanditsaysso = { $slot-1 } ပေါ်မှာ မရပါ၊ အက်ပ်မှာလည်း ဖော်ပြသည်
+site.featuresdevices.notonlinuxanditsaysso = { $slot-1 } ပေါ်တွင် မရပါ၊ အက်ပ်တွင်လည်း ဖော်ပြသည်
 
-site.featuresdevices.notonwindows = { $slot-1 } ပေါ်မှာ မရပါ။
+site.featuresdevices.notonwindows = { $slot-1 } ပေါ်တွင် မရပါ။
 
 site.featuresdevices.offwhenlocked = သော့ကျလျှင် ပိတ်သည်
 
@@ -2228,7 +2228,7 @@ site.featuresdevices.protectedbywindowsforyouraccount = ကိုယ့်အက
 
 site.featuresdevices.pulseaudioorpipewire = PulseAudio သို့မဟုတ် PipeWire
 
-site.featuresdevices.pushnotificationsareencryptedontheway = push အသိပေးချက်များကို ပို့ဆောင်စဉ် ကုဒ်ဝှက်ပြီး ဖုန်းပေါ်မှာ ဖွင့်သည်။ မဖွင့်မချင်း ပိတ်ထားသည်။
+site.featuresdevices.pushnotificationsareencryptedontheway = push အသိပေးချက်များကို ပို့ဆောင်စဉ် ကုဒ်ဝှက်ပြီး ဖုန်းပေါ်တွင် ဖွင့်သည်။ မဖွင့်မချင်း ပိတ်ထားသည်။
 
 site.featuresdevices.scanacodepastealinkor = ကုဒ်တစ်ခု စကင်ဖတ်ပါ၊ လင့်ခ်ကူးထည့်ပါ၊ သို့မဟုတ် လင့်ခ်ကို ဖွင့်ပါ။
 
@@ -2238,37 +2238,37 @@ site.featuresdevices.showthewholetable = ဇယားတစ်ခုလုံး
 
 site.featuresdevices.signeddebrpmortarball = လက်မှတ်ထိုးထားသော deb၊ rpm သို့မဟုတ် tarball
 
-site.featuresdevices.signedintheapp = လက်မှတ်ထိုးထားသည်၊ အက်ပ်ထဲမှာ
+site.featuresdevices.signedintheapp = လက်မှတ်ထိုးထားသည်၊ အက်ပ်ထဲတွင်
 
-site.featuresdevices.signedpackagesdebrpmoratarball = လက်မှတ်ထိုးထားသည့် ဖိုင်များ (deb၊ rpm သို့မဟုတ် tarball) ကို လက်မှတ်ထိုးထားသော စာရင်းနဲ့ တိုက်စစ်သည်။ install.sh နဲ့ ထည့်ထားလျှင် နေ့တိုင်း စစ်ပြီး နောက်တစ်ခါ ဂျာနယ် စချိန်မှာ ဗားရှင်းအသစ် စသည်။ သိုလှောင်ရာကနေ ထည့်ထားလျှင် စနစ် အပ်ဒိတ်ကိရိယာက အပ်ဒိတ်ပေးသည်။
+site.featuresdevices.signedpackagesdebrpmoratarball = လက်မှတ်ထိုးထားသည့် ဖိုင်များ (deb၊ rpm သို့မဟုတ် tarball) ကို လက်မှတ်ထိုးထားသော စာရင်းနှင့် တိုက်စစ်သည်။ install.sh ဖြင့် ထည့်ထားလျှင် နေ့တိုင်း စစ်ပြီး နောက်တစ်ခါ ဂျာနယ် စချိန်တွင် ဗားရှင်းအသစ် စသည်။ သိုလှောင်ရာမှ ထည့်ထားလျှင် စနစ် အပ်ဒိတ်ကိရိယာက အပ်ဒိတ်ပေးသည်။
 
-site.featuresdevices.signedupdatestheappchecksforitself = လက်မှတ်ထိုးထားသော အပ်ဒိတ်တွေကို အက်ပ်က ကိုယ်တိုင် စစ်သည်။
+site.featuresdevices.signedupdatestheappchecksforitself = လက်မှတ်ထိုးထားသော အပ်ဒိတ်များကို အက်ပ်က ကိုယ်တိုင် စစ်သည်။
 
-site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 } ပေါ်က { $slot-1 }။ 2 မိနစ်ကြာ လုပ်ဆောင်နေပြီး ရပ်ရန် ခလုတ် ပါသည်။
+site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 } ပေါ်ရှိ { $slot-1 }။ 2 မိနစ်ကြာ လုပ်ဆောင်နေပြီး ရပ်ရန် ခလုတ် ပါသည်။
 
-site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } ကို { $slot-2 } ပေါ်မှာ ပြထားသည်။ နေ့လယ်ခင်း နှုတ်ဆက်စာ၊ အသံ ဖွင့်ထားသည်။ တည်နေရာ၊ မျက်နှာပြင်၊ ပြက္ခဒိန်၊ { $slot-3 }၊ မျက်နှာပြင်ပုံနဲ့ { $slot-4 } ကို စီစဉ်နိုင်သည်။ အောက်မှာ ဂျာနယ်အမှတ်အသား ပါသည်။
+site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } ကို { $slot-2 } ပေါ်တွင် ပြထားသည်။ နေ့လယ်ခင်း နှုတ်ဆက်စာ၊ အသံ ဖွင့်ထားသည်။ တည်နေရာ၊ မျက်နှာပြင်၊ ပြက္ခဒိန်၊ { $slot-3 }၊ မျက်နှာပြင်ပုံနှင့် { $slot-4 } ကို စီစဉ်နိုင်သည်။ အောက်တွင် ဂျာနယ်အမှတ်အသား ပါသည်။
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } ကို { $slot-2 } ပေါ်မှာ ပြထားသည်။ ညနေခင်း နှုတ်ဆက်စာ၊ မျက်နှာပြင် ဖွင့်ထားပြီး အသုံးပြုနေသည်။ ဘရောက်ဇာ ဖွင့်၊ အသံနဲ့ { $slot-3 } ပိတ်၊ မျက်နှာပြင်ပုံ စီစဉ်နိုင်သည်။ ချိတ်ဆက်ပြီး။ အခြေအနေမှာ ပို့ရန် မကျန်တော့၊ မျက်နှာပြင် ယခုထိ 2 မိနစ်စာ၊ နောက်ဆုံး လက်ခံတာ အခုလေးတင်လို့ ပြထားသည်။
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-2 } အတွက် { $slot-1 } အက်ပ်ကို ချိတ်ဆက်ထားပြီး မျက်နှာပြင် ဖွင့်ထားကာ အသံနှင့် { $slot-3 } တို့ကို ပိတ်ထားသည့်အပြင် ဖိုင်တွဲများ စီစဉ်သတ်မှတ်ရန် အသင့်ဖြစ်နေသည်
 
 site.featuresdevices.sound = အသံ
 
 site.featuresdevices.systemendstheshareonlock = သော့ကျလျှင် စနစ်က မျှဝေမှု ရပ်သည်
 
-site.featuresdevices.systemsoundandeverymic = စနစ်အသံနဲ့ မိုက်ခရိုဖုန်းအားလုံး
+site.featuresdevices.systemsoundandeverymic = စနစ်အသံနှင့် မိုက်ခရိုဖုန်းအားလုံး
 
-site.featuresdevices.systemsoundandonemic = စနစ်အသံနဲ့ မိုက်ခရိုဖုန်းတစ်လုံး
+site.featuresdevices.systemsoundandonemic = စနစ်အသံနှင့် မိုက်ခရိုဖုန်းတစ်လုံး
 
-site.featuresdevices.theappsownnoticesshownon = အက်ပ်ရဲ့ ကိုယ်ပိုင် အသိပေးချက်များကို PC ပေါ်မှာ ပြသည်။
+site.featuresdevices.theappsownnoticesshownon = အက်ပ်၏ ကိုယ်ပိုင် အသိပေးချက်များကို PC ပေါ်တွင် ပြသည်။
 
 site.featuresdevices.theappstore = { $slot-1 }။
 
-site.featuresdevices.thekeyadeviceusestoreach = သင့်ဂျာနယ်ကို ဆက်သွယ်ရန် စက်သုံးသော သော့က အဲဒီစက်မှ ဘယ်တော့မှ မထွက်ပါ။
+site.featuresdevices.thekeyadeviceusestoreach = သင့်ဂျာနယ်ကို ဆက်သွယ်ရန် စက်သုံးသော သော့က ထိုစက်မှ မည်သည့်အခါမျှ မထွက်ပါ။
 
 site.featuresdevices.themicrophone = မိုက်ခရိုဖုန်း။
 
-site.featuresdevices.themicrophoneandanapplewatchs = မိုက်ခရိုဖုန်းနဲ့ { $slot-1 } ရဲ့ မိုက်ခရိုဖုန်းလည်း ပါသည်။
+site.featuresdevices.themicrophoneandanapplewatchs = မိုက်ခရိုဖုန်းနှင့် { $slot-1 } ၏ မိုက်ခရိုဖုန်းလည်း ပါသည်။
 
-site.featuresdevices.thesolstoneappforlinuxcant = { $slot-2 } အတွက် { $slot-1 } အက်ပ်က အက်ပ်တစ်ခုတည်းကို သီးခြား ချန်မထားနိုင်ပါ။ အဲဒီအချက်ကို ဖော်ပြသည်။
+site.featuresdevices.thesolstoneappforlinuxcant = { $slot-2 } အတွက် { $slot-1 } အက်ပ်က အက်ပ်တစ်ခုတည်းကို သီးခြား ချန်မထားနိုင်ပါ။ ထိုအချက်ကို ဖော်ပြသည်။
 
 site.featuresdevices.thesystemitselfstopsthebroadcastwhen = ဖုန်း သော့ကျလျှင် စနစ်ကိုယ်တိုင်က ထုတ်လွှင့်မှု ရပ်သည်။
 
@@ -2276,9 +2276,9 @@ site.featuresdevices.thesystemleavesouttheappsyou = ရွေးထားသေ�
 
 site.featuresdevices.throughpulseaudioorpipewire = PulseAudio သို့မဟုတ် PipeWire မှတစ်ဆင့်။
 
-site.featuresdevices.throughthedesktopsscreensharingportal = Wayland ပေါ်မှာ ဒက်စတော့ရဲ့ မျက်နှာပြင် မျှဝေရာမှတစ်ဆင့်၊ X11 ပေါ်မှာ တိုက်ရိုက်။
+site.featuresdevices.throughthedesktopsscreensharingportal = Wayland ပေါ်တွင် ဒက်စတော့၏ မျက်နှာပြင် မျှဝေရာမှတစ်ဆင့်၊ X11 ပေါ်တွင် တိုက်ရိုက်။
 
-site.featuresdevices.tmuxintheapp = အက်ပ်ထဲက tmux
+site.featuresdevices.tmuxintheapp = အက်ပ်ထဲရှိ tmux
 
 site.featuresdevices.traycommandlinedbusholds = စနစ်အိုင်ကွန်တန်း၊ ကွပ်ကဲစာကြောင်း၊ D-Bus။ ဆက်ရပ်နေသည်။
 
@@ -2286,43 +2286,43 @@ site.featuresdevices.trayhotkeyholds = စနစ်အိုင်ကွန်�
 
 site.featuresdevices.updates = အပ်ဒိတ်များ
 
-site.featuresdevices.whereasystemletsanapptell = သီးသန့် ဝင်းဒိုးကို ခွဲခြားပေးသည့် စနစ်မျိုးမှာ { $slot-1 } က ထိုနည်းကို သုံးသည်။
+site.featuresdevices.whereasystemletsanapptell = သီးသန့် ဝင်းဒိုးကို ခွဲခြားပေးသည့် စနစ်မျိုးတွင် { $slot-1 } က ထိုနည်းကို သုံးသည်။
 
-site.featuresdevices.wherethesystemallowsitwhatyou = စနစ်က ခွင့်ပြုသည့်နေရာမှာ ကိုယ်တိုင် ချန်ထားသမျှကို ဘာမှ မသိမ်းမီ ချန်ထားသည်။
+site.featuresdevices.wherethesystemallowsitwhatyou = စနစ်က ခွင့်ပြုသည့်နေရာတွင် ကိုယ်တိုင် ချန်ထားသမျှကို မည်သည့်အရာမျှ မသိမ်းမီ ချန်ထားသည်။
 
 site.featuresdevices.windowsforyouraccount = { $slot-1 }၊ ကိုယ့်အကောင့်အတွက်
 
-site.featuresdevices.withyourconsenteachsessionandnever = ဆက်ရှင်တိုင်းမှာ ကိုယ်တိုင် သဘောတူမှ လုပ်သည်။ လော့ခ်မျက်နှာပြင်မှာ ဘယ်တော့မှ မလုပ်ပါ။
+site.featuresdevices.withyourconsenteachsessionandnever = ဆက်ရှင်တိုင်းတွင် ကိုယ်တိုင် သဘောတူမှ လုပ်သည်။ လော့ခ်မျက်နှာပြင်တွင် မည်သည့်အခါမျှ မလုပ်ပါ။
 
 site.featuresdevices.wrappedbytheandroidkeystore = { $slot-1 } သော့သိုလှောင်ရာက ကုဒ်ဝှက် ကာကွယ်ပေးသည်။
 
-site.featuresdevices.yourmacsownsoundandevery = mac ရဲ့ စနစ်အသံနဲ့ ကိုယ်တိုင် ရွေးသည့် မိုက်ခရိုဖုန်းတိုင်း။
+site.featuresdevices.yourmacsownsoundandevery = mac ၏ စနစ်အသံနှင့် ကိုယ်တိုင် ရွေးသည့် မိုက်ခရိုဖုန်းတိုင်း။
 
-site.featuresdevices.yourmaindisplaythroughwindowsownscreen = { $slot-1 } ရဲ့ မူလ မျက်နှာပြင် ကိရိယာများနဲ့ ပင်မ မျက်နှာပြင်ကို လက်ခံသည်။
+site.featuresdevices.yourmaindisplaythroughwindowsownscreen = { $slot-1 } ၏ မူလ မျက်နှာပြင် ကိရိယာများဖြင့် ပင်မ မျက်နှာပြင်ကို လက်ခံသည်။
 
-site.featuresdevices.yourpcsownsoundandone = ကိုယ့် PC ရဲ့ စနစ်အသံနဲ့ မိုက်ခရိုဖုန်းတစ်လုံးကို သီးခြားထားသည်။
+site.featuresdevices.yourpcsownsoundandone = ကိုယ့် PC ၏ စနစ်အသံနှင့် မိုက်ခရိုဖုန်းတစ်လုံးကို သီးခြားထားသည်။
 
 site.featuresdevices.yourscreen = သင့်မျက်နှာပြင်
 
 site.featuresdevices.yourterminal = တာမီနယ်
 
-site.featuresdevices.yourtmuxsessionscomeintoyourjournal = tmux ဆက်ရှင်တွေက { $slot-1 } အက်ပ်မှတစ်ဆင့် သင့်ဂျာနယ်ထဲ စာသားအဖြစ် ရောက်သည်။ မျက်နှာပြင်ပုံ မပါပါ။
+site.featuresdevices.yourtmuxsessionscomeintoyourjournal = tmux ဆက်ရှင်များသည် { $slot-1 } အက်ပ်မှတစ်ဆင့် သင့်ဂျာနယ်ထဲ စာသားအဖြစ် ရောက်သည်။ မျက်နှာပြင်ပုံ မပါပါ။
 
-site.featuresevidence.acallwitheachlineattributedto = စာတစ်ကြောင်းစီမှာ ပြောသူ ဖော်ပြထားသည့် ဖုန်းပြောဆိုချက်
+site.featuresevidence.acallwitheachlineattributedto = စာတစ်ကြောင်းစီတွင် ပြောသူ ဖော်ပြထားသည့် ဖုန်းပြောဆိုချက်
 
-site.featuresevidence.acallwithhisbrothertwovoices = အစ်ကို သို့မဟုတ် ညီနဲ့ ဖုန်းပြောဆိုချက်။ အသံနှစ်ခု၊ တစ်ကြောင်းစီမှာ သက်ဆိုင်ရာ ပြောသူ ပါသည်။
+site.featuresevidence.acallwithhisbrothertwovoices = အစ်ကို သို့မဟုတ် ညီနှင့် ဖုန်းပြောဆိုချက်။ အသံနှစ်ခု၊ တစ်ကြောင်းစီတွင် သက်ဆိုင်ရာ ပြောသူ ပါသည်။
 
-site.featuresevidence.ameetingsaccountintheowner = 'အစည်းအဝေး{ $slot-1 } အကြောင်းကို 'ပိုင်ရှင်{ $slot-2 } ကိုယ်တိုင် ပြောထားသည့် စကားနဲ့ ဖော်ပြပြီး { $slot-3 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-4 } ဟု မှတ်သားထားသည်။
+site.featuresevidence.ameetingsaccountintheowner = 'အစည်းအဝေး{ $slot-1 } အကြောင်းကို 'ပိုင်ရှင်{ $slot-2 } ကိုယ်တိုင် ပြောထားသည့် စကားနှင့် ဖော်ပြပြီး { $slot-3 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-4 } ဟု မှတ်သားထားသည်။
 
-site.featuresevidence.ameetingtranscripteachlinewiththe = အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီမှာ ပြောသူ ပါသည်
+site.featuresevidence.ameetingtranscripteachlinewiththe = အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီတွင် ပြောသူ ပါသည်
 
-site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }ပြင်ဆင်ချက်များ။{ $slot-2 } ပြင်ဆင်ချက်ကို သက်ဆိုင်ရာ လုပ်ဆောင်ချက်မှာ ပြသည်။ အဲဒီနေရာကနေ ဖယ်နိုင်သည်။
+site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }ပြင်ဆင်ချက်များ။{ $slot-2 } ပြင်ဆင်ချက်ကို သက်ဆိုင်ရာ လုပ်ဆောင်ချက်တွင် ပြသည်။ ထိုနေရာမှ ဖယ်နိုင်သည်။
 
 site.featuresevidence.featuresremembering = { $slot-1 }လုပ်ဆောင်ချက်များ{ $slot-2 } / မှတ်ထားခြင်း
 
-site.featuresevidence.fromademojournalwewrotea = ရေးသားဖန်တီးထားသည့် နမူနာဂျာနယ်မှ။ William Shakespeare ဘဝထဲက 1595 ခုနှစ်ကို 2025 ရက်စွဲများပေါ်မှာ မှတ်တမ်းပြဇာတ်ပုံစံနဲ့ သိမ်းထားသည်။ { $slot-1 }ဂျာနယ်တစ်ခုလုံးကို အများ ဖတ်နိုင်သည်{ $slot-2 }။ ဒီပုံတွေရဲ့ နောက်က တစ်နေ့ချင်း အကြောင်းကို ဖတ်နိုင်သည်။
+site.featuresevidence.fromademojournalwewrotea = ရေးသားဖန်တီးထားသည့် နမူနာဂျာနယ်မှ။ William Shakespeare ၏ ဘဝထဲမှ 1595 ခုနှစ်ကို 2025 ရက်စွဲများပေါ်တွင် မှတ်တမ်းပြဇာတ်ပုံစံဖြင့် သိမ်းထားသည်။ { $slot-1 }ဂျာနယ်တစ်ခုလုံးကို အများ ဖတ်နိုင်သည်{ $slot-2 }။ ဤပုံများ၏ နောက်ရှိ တစ်နေ့ချင်း အကြောင်းကို ဖတ်နိုင်သည်။
 
-site.featuresevidence.howanimportedtranscriptkeepsitsown = ထည့်သွင်းထားသော အသံမှ ကူးထားသည့်စာက မူရင်းစကားလုံးနဲ့ အချိန်ကို ဆက်ထိန်းပုံ
+site.featuresevidence.howanimportedtranscriptkeepsitsown = ထည့်သွင်းထားသော အသံမှ ကူးထားသည့်စာက မူရင်းစကားလုံးနှင့် အချိန်ကို ဆက်ထိန်းပုံ
 
 site.featuresevidence.howaquoteiscopiedexactly = ကိုးကားစာ မူရင်းအတိုင်း ကူးယူပုံ
 
