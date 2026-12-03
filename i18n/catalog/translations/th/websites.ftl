@@ -1376,7 +1376,7 @@ site.daygroundspec.tworadialgradientsbothwiththestops = ใช้การไล
 
 site.daygroundspec.warmthtowardthehorizonnonethelogo = | **ความอุ่นเมื่อเข้าใกล้ขอบฟ้า** | **ไม่มี** สีของโลโก้คงเดิม | ไม่มีสีใหม่ |
 
-site.daygroundspec.webalayercoveringtheviewportfixed = **เว็บ** ใช้เลเยอร์คลุม viewport และยึดไว้เพื่อไม่ให้เลื่อนตามหน้า วางโลโก้ในกล่องที่ P(t) − R ขนาด Ø ใช้ { $slot-1 } ของเลเยอร์เป็นขอบตัด พื้นคลุม viewport หลังแสงเรือง แสงแต่ละดวงเป็นกล่องวางแบบสัมบูรณ์ที่ใช้ { $slot-2 } ตามจุดเปลี่ยนใน § 7 ไม่ใช้ { $slot-3 } ใช้รอบ 60 วินาทีกับตัวฟัง { $slot-4 } อ่านรูปลักษณ์จาก { $slot-5 } แบบสด สีมืดของหน้าใช้คิวรีเดียวกันโดยไม่ตามนาฬิกา เวลากลางคืนเพิ่มเลเยอร์ { $slot-6 } สองชั้นระหว่างรัศมีแสงกับโลโก้ ชั้นท้องฟ้านิ่งวาดใหม่ทุกนาที และชั้นเส้นดาวตกเคลื่อนไหวที่ปล่อยว่างในเบราว์เซอร์ (§ 10a) เมื่อท้องฟ้าถูกซ่อนหรือพ้นจอ ({ $slot-7 }, { $slot-8 }) ให้หยุดทั้งสองชั้นและรอบหนึ่งนาที หนึ่งหน้าคือหนึ่งพื้นที่แสดงผล มีหนึ่งโลโก้ต่อ viewport
+site.daygroundspec.webalayercoveringtheviewportfixed = **เว็บ** ใช้เลเยอร์คลุม viewport และยึดไว้เพื่อไม่ให้เลื่อนตามหน้า วางโลโก้ในกล่องที่ P(t) − R ขนาด Ø ใช้ { $slot-1 } ของเลเยอร์เป็นขอบตัด พื้นคลุม viewport หลังแสงเรือง แสงแต่ละดวงเป็นกล่องวางแบบสัมบูรณ์ที่ใช้ { $slot-2 } ตามจุดเปลี่ยนใน § 7 ไม่ใช้ { $slot-3 } ใช้รอบ 60 วินาทีกับตัวฟัง { $slot-4 } อ่านรูปลักษณ์จาก { $slot-5 } แบบเรียลไทม์ สีมืดของหน้าใช้คิวรีเดียวกันโดยไม่ตามนาฬิกา เวลากลางคืนเพิ่มเลเยอร์ { $slot-6 } สองชั้นระหว่างรัศมีแสงกับโลโก้ ชั้นท้องฟ้านิ่งวาดใหม่ทุกนาที และชั้นเส้นดาวตกเคลื่อนไหวที่ปล่อยว่างในเบราว์เซอร์ (§ 10a) เมื่อท้องฟ้าถูกซ่อนหรือพ้นจอ ({ $slot-7 }, { $slot-8 }) ให้หยุดทั้งสองชั้นและรอบหนึ่งนาที หนึ่งหน้าคือหนึ่งพื้นที่แสดงผล มีหนึ่งโลโก้ต่อ viewport
 
 site.daygroundspec.whatitcostsandwhatisnt = **งานที่เพิ่มขึ้นและสิ่งที่ยังไม่ได้วัด** กลางคืนเพิ่มงานวาดเล็กน้อยและมีขอบเขต ที่วัดแล้วคือ 60 นาทีที่หน้าแสดงอยู่ใน { $slot-1 } แบบ headless ขณะปิด gpu เวลาเธรดหลักเพิ่มจากประมาณ 0.02 วินาทีเป็น 0.24 ถึง 0.27 วินาที เมื่อซ่อน 180 วินาที ไม่มีรอบตัวจับเวลา เฟรมแอนิเมชัน หรือการล้าง canvas การวาดพื้นหลัง mac เต็มจอครั้งแรกที่เที่ยงคืนตามเวลาสุริยะใช้ cpu ค่ามัธยฐานราว 20 ms ที่สเกล 1 และ 36 ms ที่ retina โดยวาดนอกจอบนเครื่องพัฒนา **ยังไม่ได้วัดการใช้แบตเตอรี่ การปลุก os กิจกรรม gpu ผลต่อพลังงานของแอป หรือพลังงานหน้าจอแสดงตลอดของนาฬิกา** จึงไม่มีตัวเลขพลังงานของกลางคืน และไม่มีการอ้างว่าไม่ใช้พลังงานเลย
 
@@ -1560,9 +1560,9 @@ site.features.apictureinthejournalwithits = รูปภาพใน journal พ
 
 site.features.applehealthouraandstravashownas = แสดงข้อมูล Apple Health, Oura, { $slot-1 } และ Garmin ตามที่รับเข้ามา โดยไม่หาค่าเฉลี่ยหรือเปรียบเทียบ
 
-site.features.arecordingstaysonyourwristuntil = เสียงที่บันทึกยังอยู่บนนาฬิกาจนกว่า{ $slot-1 }โทรศัพท์ของคุณจะยืนยันว่าได้รับแล้ว{ $slot-2 }
+site.features.arecordingstaysonyourwristuntil = เริ่มบันทึกเสียงบน apple watch, android watch หรือนาฬิกา Garmin แล้วสิ่งที่พูดจะเข้าสู่ journal ผ่านโทรศัพท์ของคุณ (ตอนนี้ Garmin ใช้กับโทรศัพท์ android ได้เท่านั้น) แอปนาฬิกาแต่ละตัวออกแบบให้เบาและทำเท่าที่จำเป็น เสียงที่บันทึกยังอยู่บนนาฬิกาจนกว่า{ $slot-1 }โทรศัพท์ของคุณจะยืนยันว่าได้รับแล้ว{ $slot-2 }
 
-site.features.asearchforromeo272matchesacross = ค้นหา Romeo พบ 272 รายการจาก 50 วัน
+site.features.asearchforromeo272matchesacross = การค้นหา Romeo พบรายการที่ตรงกันในหลายวันของ journal ตัวอย่าง
 
 site.features.atranscriptlinewithapossiblename = บรรทัดถอดเสียงที่มีชื่อที่อาจตรงกันแสดงข้างคำ
 
@@ -1644,9 +1644,9 @@ site.features.importedtranscriptskeeptheirownwordsand = ข้อความถ
 
 site.features.ittakesinthewordsona = ส่วนขยายรับข้อความในหน้าและสิ่งที่เปลี่ยนไป แล้วส่งทั้งหมดไปยัง journal ของคุณ โดยตัดคำค้นและรายละเอียดการลงชื่อเข้าใช้ออกจากที่อยู่เว็บ และไม่ทำงานใน { $slot-1 } ส่วนตัว
 
-site.features.leaveoutothervoices = เว้นเสียงของคนอื่นไว้
+site.features.leaveoutothervoices = เว้นเสียงของคนอื่น
 
-site.features.leaveoutothervoicesx364e33d3 = เว้นเสียงของคนอื่นไว้{ $slot-1 }#{ $slot-2 }
+site.features.leaveoutothervoicesx364e33d3 = เว้นเสียงของคนอื่น{ $slot-1 }#{ $slot-2 }
 
 site.features.leavingisbuiltin = ย้ายออกได้ในตัว{ $slot-1 }#{ $slot-2 }
 
@@ -1758,7 +1758,7 @@ site.features.seeitinajournalthejournalxd037b82f = ดูใน journal: กา�
 
 site.features.seeitinajournalthejournalxed61775e = ดูใน journal: หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
 
-site.features.seeitinajournaltheleave = ดูใน journal: การตั้งค่าเว้นเสียงของคนอื่นไว้
+site.features.seeitinajournaltheleave = ดูใน journal: การตั้งค่าเว้นเสียงของคนอื่น
 
 site.features.seeitinajournaltheways = ดูใน journal: วิธีที่เอเจนต์เชื่อมถึง journal
 
@@ -1814,9 +1814,9 @@ site.features.thejournalsthinkingpagelocalactive = หน้าการคิ�
 
 site.features.thejournalsthinkingpagewithlocal = หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
 
-site.features.theleaveoutothervoicessetting = การตั้งค่าเว้นเสียงของคนอื่นไว้
+site.features.theleaveoutothervoicessetting = การตั้งค่าเว้นเสียงของคนอื่น
 
-site.features.theleaveoutothervoicessettingswitched = การตั้งค่าเว้นเสียงของคนอื่นไว้ที่ปิดอยู่
+site.features.theleaveoutothervoicessettingswitched = การตั้งค่าเว้นเสียงของคนอื่นที่ปิดอยู่
 
 site.features.thelist = รายการ
 
@@ -1940,7 +1940,7 @@ site.features.yoursleepstepsandworkoutsasthey = การนอน จำนว�
 
 site.features.yourterminalastext = ข้อมูลเทอร์มินัลของคุณในรูปข้อความ{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = นาฬิกาของคุณส่งต่อข้อมูลอย่างระมัดระวัง{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = แอปนาฬิกาที่เบาสำหรับบันทึกสิ่งที่พูด{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = รายการ
 
@@ -2248,7 +2248,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } บน { $slot
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงบ่าย เปิดเสียงแล้ว ตำแหน่ง หน้าจอ ปฏิทิน { $slot-3 } ภาพหน้าจอ และ { $slot-4 } พร้อมตั้งค่า มีเครื่องหมายของ journal ที่ด้านล่าง
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงเย็น เปิดหน้าจอและแสดงกิจกรรม เปิดเบราว์เซอร์ ปิดเสียงและ { $slot-3 } ภาพหน้าจอพร้อมตั้งค่า เชื่อมต่อแล้ว สถานะซิงก์ครบแล้ว รับข้อมูลหน้าจอ 2 นาทีจนถึงตอนนี้ และรับข้อมูลล่าสุดเมื่อสักครู่
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = แอป { $slot-1 } สำหรับ { $slot-2 } เชื่อมต่อแล้ว เปิดหน้าจอ ปิดเสียงและ { $slot-3 } และโฟลเดอร์พร้อมตั้งค่า
 
 site.featuresdevices.sound = เสียง
 
@@ -2374,7 +2374,7 @@ site.featuresevidence.yourcorrectionyou = คำแก้ไขของคุ�
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = journal ของคุณเก็บเสียง สิ่งที่รู้จำได้ สรุป และคำแก้ไขแยกจากกัน การตีความวันของคุณช่วยเติมความทรงจำโดยไม่เขียนทับคำพูด { $slot-1 }คำแก้ไข{ $slot-2 }เป็นของคุณ และคุณถอนคืนได้
 
-site.index.adaysactivitieswiththeafternoonofthe = กิจกรรมหนึ่งวันใน journal เปิดช่วงบ่ายที่มีเรือเปลือกไม้สามลำให้เห็นสรุปและคำแก้ไขของคุณ
+site.index.adaysactivitieswiththeafternoonofthe = กิจกรรมหนึ่งวันใน journal ตัวอย่าง พร้อมสรุปการแกะเรือเปลือกไม้สามลำ คำแก้ไขของ William และลิงก์สถานที่ Clopton Bridge
 
 site.index.alwayslocal = อยู่บนเครื่องเสมอ
 
@@ -2382,12 +2382,9 @@ site.index.anotefromthefounder = ข้อความจากผู้ก่�
 
 site.index.applewatch = { $slot-1 }
 
-
-
 site.index.awatercolorportraitofjeremie = ภาพสีน้ำของ jeremie miller ยิ้มและใส่แว่นสีขาว
 
 site.index.checkitsours = ตรวจว่ามาจากเรา
-
 
 site.index.howwerethingsbetweenanneandme = ความสัมพันธ์ระหว่างผมกับ Anne เมื่อปีที่แล้วเป็นอย่างไร?
 
@@ -2419,7 +2416,6 @@ site.index.readbackanydaywhat = ย้อนอ่านวันไหนก็
 
 site.index.readthecode = อ่านโค้ด
 
-
 site.index.solpbcacompanyofone = { $slot-1 } บริษัทคนเดียว
 
 site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ ติดตั้ง { $slot-3 } บนอุปกรณ์ของคุณเอง journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
@@ -2438,10 +2434,7 @@ site.index.solstonethejournalyouve = { $slot-1 } · journal ที่คุณ�
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: journal ที่คุณอยากมีมาตลอด คอยเก็บเรื่องราวให้คุณ
 
-
-
-
-site.index.theactivitypagewithclaudecodesfourteen = หน้ากิจกรรมในแอปเอเจนต์ของ journal แสดงยอดรวม ตามด้วยคำขอทั้งสิบสี่รายการจาก Claude Code ซึ่งตอบครบ ผ่าน search, list_entities, get_entity, get_week, list_activities และ get_transcript
+site.index.theactivitypagewithclaudecodesfourteen = หน้ากิจกรรมของ journal แสดงคำขอสิบสองรายการจาก Claude Code สำหรับคำตอบนี้ ตอบให้เก้ารายการ สองรายการตอบว่า "ไม่พบรายการที่ตรงกัน" และอีกรายการทำไม่สำเร็จ
 
 site.index.thejournalyouvealways = journal ที่คุณอยากมีมาตลอด คอยเก็บเรื่องราวให้คุณ
 
@@ -2457,14 +2450,9 @@ site.index.whatgoesin = สิ่งที่รับเข้า
 
 site.index.whatyourjournalrecorded = สิ่งที่ journal ของคุณบันทึก
 
-
-
-
-
 site.index.youcansafelyletan = คุณให้เอเจนต์ที่เลือกอ่าน journal ของคุณได้อย่างปลอดภัย และ journal จะเก็บรายการทุกอย่างที่เอเจนต์ขอ
 
 site.index.yourdays = แต่ละวันของคุณ
-
 
 site.index.yourdigitallifeshouldbelong = ชีวิตดิจิทัลของคุณควรเป็นของคุณ แม้ตอนที่เอเจนต์ทำงานจากข้อมูลในนั้น ผมกำลังสร้าง { $slot-1 } ให้เป็นแบบนั้น
 
@@ -2478,7 +2466,7 @@ site.install.alreadyhavesolstonefortmux = มี { $slot-1 } สำหรับ 
 
 site.install.anapplesiliconmacm1ornewer = mac ที่ใช้ apple silicon (M1 หรือใหม่กว่า) และ { $slot-1 } 15 ขึ้นไป ไม่รองรับ mac ที่ใช้ intel
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }ตรวจว่ามาจากเรา{ $slot-2 } ตัวติดตั้งตรวจลายเซ็นรุ่นด้วย { $slot-3 } และเทียบแพ็กเกจกับไฟล์เก็บถาวรกับค่าตรวจสอบที่ลงนาม คลังแพ็กเกจลงนามด้วยคีย์ OpenPGP ของเรา ({ $slot-4 }) และไฟล์คีย์แบบข้อความมีลายเซ็น { $slot-5 } จากคีย์เผยแพร่รุ่นของเรา ดูรายการรุ่นที่ลงนามของ journal ได้ที่ { $slot-6 }trust.{ $slot-7 }{ $slot-8 }
+site.install.checkitsourstheinstallerchecks = { $slot-1 }ตรวจว่ามาจากเรา{ $slot-2 } ตัวติดตั้งตรวจลายเซ็นรุ่นด้วย { $slot-3 } และเทียบแพ็กเกจกับไฟล์เก็บถาวรกับเช็กซัมที่ลงนาม คลังแพ็กเกจลงนามด้วยคีย์ OpenPGP ของเรา ({ $slot-4 }) และไฟล์คีย์แบบข้อความมีลายเซ็น { $slot-5 } จากคีย์เผยแพร่รุ่นของเรา ดูรายการรุ่นที่ลงนามของ journal ได้ที่ { $slot-6 }trust.{ $slot-7 }{ $slot-8 }
 
 site.install.connecttoyourjournal = เชื่อมต่อกับ journal ของคุณ
 
@@ -2866,7 +2854,7 @@ site.pagedownloadandroid.everyotherdevice = อุปกรณ์อื่นท
 
 site.pagedownloadandroid.everyreleaseonthispageissigned = ทุกรุ่นในหน้านี้ลงนามด้วยคีย์เดียว ลายนิ้วมือของใบรับรองคือ
 
-site.pagedownloadandroid.fetchthechecksumwepublishbesidethe = ดาวน์โหลดค่าตรวจสอบที่เราเผยแพร่ข้างไฟล์ แล้วให้เครื่องเปรียบเทียบแทนการเทียบด้วยตา
+site.pagedownloadandroid.fetchthechecksumwepublishbesidethe = ดาวน์โหลดเช็กซัมที่เราเผยแพร่ข้างไฟล์ แล้วให้เครื่องเปรียบเทียบแทนการเทียบด้วยตา
 
 site.pagedownloadandroid.ifyouhavetheandroidbuildtools = หากมีเครื่องมือสร้างแอป { $slot-1 } ให้อ่านค่าจากไฟล์ก่อนติดตั้ง
 
