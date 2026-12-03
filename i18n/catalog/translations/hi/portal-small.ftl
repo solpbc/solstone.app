@@ -30,7 +30,7 @@ account.backuperase.billingstillonpaidothersleft = आपके दूसरे 
 
 account.backuperase.billingstillonscout = आपकी scout पहुँच और आपके डिवाइस पर मौजूद जर्नल वैसे ही रहेंगे।
 
-account.backuperase.checkstatuscta = स्थिति देखें
+account.backuperase.checkstatuscta = स्थिति जाँचें
 
 account.backuperase.confirmheading = एन्क्रिप्टेड बैकअप मिटाएँ
 
