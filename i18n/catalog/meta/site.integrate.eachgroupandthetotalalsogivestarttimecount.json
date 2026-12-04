@@ -1,0 +1,83 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 580,
+  "source_revision": "bf8b7facdfb45b0393dceb8803e2745cbd1b2fa0ea9d99ac729973b4336cc8bf",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>total</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>start_time_count</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>timed_count</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>start_time_count</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>timed_count</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>duration_sec</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>group_by</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>person</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>link</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>last_day</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>attendee</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>heard</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>roles</code>"
+    }
+  ]
+}

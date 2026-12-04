@@ -7895,6 +7895,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.eachgroupandthetotalalsogivestarttimecount": {
+    resourceKey: "m736974652e696e746567726174652e6561636867726f7570616e64746865746f74616c616c736f67697665737461727474696d65636f756e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.entitytakesadisplaynameanentityreference": {
+    resourceKey: "m736974652e696e746567726174652e656e7469747974616b657361646973706c61796e616d65616e656e746974797265666572656e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.experiencesareyourjournalsthirdpersonaccounts": {
     resourceKey: "m736974652e696e746567726174652e657870657269656e636573617265796f75726a6f75726e616c737468697264706572736f6e6163636f756e7473",
     formatIntent: "text",
@@ -7949,6 +7961,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.getweekcompactentitiesreturnsonlypeople": {
+    resourceKey: "m736974652e696e746567726174652e6765747765656b636f6d70616374656e74697469657372657475726e736f6e6c7970656f706c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.getweekwithdayfromanddaytoreadsa": {
     resourceKey: "m736974652e696e746567726174652e6765747765656b7769746864617966726f6d616e64646179746f726561647361",
     formatIntent: "text",
@@ -7991,6 +8009,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.listactivitieswithfieldsreturnsonlythecolumns": {
+    resourceKey: "m736974652e696e746567726174652e6c69737461637469766974696573776974686669656c647372657475726e736f6e6c79746865636f6c756d6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.listthepeopleprojectsandotherentities": {
     resourceKey: "m736974652e696e746567726174652e6c69737474686570656f706c6570726f6a65637473616e646f74686572656e746974696573",
     formatIntent: "text",
@@ -7999,6 +8023,12 @@ const MESSAGES = {
   },
   "site.integrate.listtranscriptsegmentswiththeirtimessources": {
     resourceKey: "m736974652e696e746567726174652e6c6973747472616e7363726970747365676d656e747377697468746865697274696d6573736f7572636573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.listtranscriptswithgroupbysetto": {
+    resourceKey: "m736974652e696e746567726174652e6c6973747472616e736372697074737769746867726f75706279736574746f",
     formatIntent: "text",
     arguments: [
     ],
@@ -8117,8 +8147,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.searchresultskeepwhichagentsavedanote": {
+    resourceKey: "m736974652e696e746567726174652e736561726368726573756c74736b65657077686963686167656e747361766564616e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.searchwithsummarysettotruecounts": {
     resourceKey: "m736974652e696e746567726174652e7365617263687769746873756d6d617279736574746f74727565636f756e7473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.sharedmemoriesexperiencesotherpeople": {
+    resourceKey: "m736974652e696e746567726174652e7368617265646d656d6f72696573657870657269656e6365736f7468657270656f706c65",
     formatIntent: "text",
     arguments: [
     ],
@@ -8239,6 +8281,12 @@ const MESSAGES = {
   },
   "site.integrate.whensearchoralistreturnsnext": {
     resourceKey: "m736974652e696e746567726174652e7768656e7365617263686f72616c69737472657475726e736e657874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.withsharedmemoriessearchalsoreturns": {
+    resourceKey: "m736974652e696e746567726174652e776974687368617265646d656d6f72696573736561726368616c736f72657475726e73",
     formatIntent: "text",
     arguments: [
     ],

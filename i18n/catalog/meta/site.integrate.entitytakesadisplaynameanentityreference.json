@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 318,
+  "source_revision": "a0803e4674fb339a2259e68d805b586849479bbec42d2a31721f5045aa154270",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>entity</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>list_entities</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>slug@facet</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>facet</code>"
+    }
+  ]
+}

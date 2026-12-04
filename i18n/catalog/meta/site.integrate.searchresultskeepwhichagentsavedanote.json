@@ -1,0 +1,58 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 612,
+  "source_revision": "aa8181d7b126d835ea6fd0c63b6e1ed0b0eb977c8ce884b19d331e30dd21d164",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>source</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>origin</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>origin.kind</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>agent_memory</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>origin.creation_label</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>list_transcripts</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>facets</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>list_facets</code>"
+    }
+  ]
+}

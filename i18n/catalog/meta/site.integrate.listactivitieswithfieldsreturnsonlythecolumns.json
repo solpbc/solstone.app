@@ -1,0 +1,163 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 982,
+  "source_revision": "ca6082dadbb7a1bc39213990c393fb98ba35c30351c0d6263e7476049d89cfd7",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>list_activities</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>fields</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>day</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>start</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>local_start</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>end</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>title</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>facet</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>kind</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>source</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>participants</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>heard</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>place_words</code>"
+    },
+    {
+      "name": "slot-14",
+      "kind": "command",
+      "value": "<code>entities</code>"
+    },
+    {
+      "name": "slot-15",
+      "kind": "command",
+      "value": "<code>topics</code>"
+    },
+    {
+      "name": "slot-16",
+      "kind": "command",
+      "value": "<code>description</code>"
+    },
+    {
+      "name": "slot-17",
+      "kind": "command",
+      "value": "<code>link</code>"
+    },
+    {
+      "name": "slot-18",
+      "kind": "command",
+      "value": "<code>local_start</code>"
+    },
+    {
+      "name": "slot-19",
+      "kind": "command",
+      "value": "<code>place_words</code>"
+    },
+    {
+      "name": "slot-20",
+      "kind": "command",
+      "value": "<code>entities</code>"
+    },
+    {
+      "name": "slot-21",
+      "kind": "command",
+      "value": "<code>topics</code>"
+    },
+    {
+      "name": "slot-22",
+      "kind": "command",
+      "value": "<code>description</code>"
+    },
+    {
+      "name": "slot-23",
+      "kind": "command",
+      "value": "<code>next_cursor</code>"
+    },
+    {
+      "name": "slot-24",
+      "kind": "command",
+      "value": "<code>cursor</code>"
+    },
+    {
+      "name": "slot-25",
+      "kind": "command",
+      "value": "<code>fields</code>"
+    },
+    {
+      "name": "slot-26",
+      "kind": "command",
+      "value": "<code>group_by</code>"
+    },
+    {
+      "name": "slot-27",
+      "kind": "command",
+      "value": "<code>compact</code>"
+    },
+    {
+      "name": "slot-28",
+      "kind": "command",
+      "value": "<code>fields</code>"
+    },
+    {
+      "name": "slot-29",
+      "kind": "command",
+      "value": "<code>limit</code>"
+    }
+  ]
+}

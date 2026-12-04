@@ -1,0 +1,108 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 944,
+  "source_revision": "57f39d3bb04b4567ba5a788e144b96e263393952b44498681f5c13e70e5e44dd",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>list_transcripts</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>group_by</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>\"speaker\"</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>day</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>day_from</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>day_to</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>facet</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>owner_lines</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>unattributed_lines</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>total_lines</code>"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "<code>speakers</code>"
+    },
+    {
+      "name": "slot-12",
+      "kind": "command",
+      "value": "<code>unreadable_segments</code>"
+    },
+    {
+      "name": "slot-13",
+      "kind": "command",
+      "value": "<code>truncated</code>"
+    },
+    {
+      "name": "slot-14",
+      "kind": "command",
+      "value": "<code>speakers_total</code>"
+    },
+    {
+      "name": "slot-15",
+      "kind": "command",
+      "value": "<code>total_lines</code>"
+    },
+    {
+      "name": "slot-16",
+      "kind": "command",
+      "value": "<code>summary</code>"
+    },
+    {
+      "name": "slot-17",
+      "kind": "command",
+      "value": "<code>limit</code>"
+    },
+    {
+      "name": "slot-18",
+      "kind": "command",
+      "value": "<code>cursor</code>"
+    }
+  ]
+}
