@@ -154269,7 +154269,7 @@
     },
     {
       "id": "site.integrate.facetswithtranscriptsorbody",
-      "source": "c9f0f8a666008d7ecaad6d1ee318b1576641c4a51a5151d51ced4f1ae45a86b2",
+      "source": "c17dfc044ad191d1057b2a5b9d52d3f3d40f8d9799c1722674955b0b0ff8c694",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -157129,7 +157129,7 @@
     },
     {
       "id": "site.integrate.transcriptsfacetsscreentextorbodyeach",
-      "source": "1d77956f0314115902bbbeda37210e3ef6c8c703cae50dbbfa2b8002344768d2",
+      "source": "8cfffafdca86427c4b4677b76c4a1d6b2b2644cf0a441edff4a44c518deef202",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -157253,7 +157253,7 @@
     },
     {
       "id": "site.integrate.transcriptsscreentextorbody",
-      "source": "a1b0dc8c06f1dd1929619924f6109ddcfaa6d23a5b7a9cca2049b8414fb5a9a5",
+      "source": "e9aca6e4b850b2242de51a7cf8e13c663fe492f93625518a13832c9d1ca2a2ff",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -181346,7 +181346,7 @@
     },
     {
       "id": "site.pageintegrate.facets",
-      "source": "90583cf49330877621f65432fc1a99740af3ed5d6cd18a336657e9db7fe541f6",
+      "source": "872294e3661f2007a2dd708614d3139b2731c76df501c157fcb3baabbb67f8cf",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -186368,7 +186368,7 @@
     },
     {
       "id": "site.pageintegrate.yourwholejournalwithtranscriptsandfacets",
-      "source": "4818b7a847a39333a1c7b942008bbca541b876a6bba67284d6453722df2b50ce",
+      "source": "c213d687a66a7f0720c22d7dafd197a4908f6464eef1f12fdae2a160b2ae0070",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
