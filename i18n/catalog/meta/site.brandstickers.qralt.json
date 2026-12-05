@@ -1,0 +1,28 @@
+{
+  "description": "Website copy.",
+  "context": "brand/stickers.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 240,
+  "source_revision": "b7ec2683f1bdd107987211670a3e63eab2297736cfc97b90bbc30582807c197c",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "solstone"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "solstone.app"
+    }
+  ]
+}

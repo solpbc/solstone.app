@@ -43,8 +43,8 @@ test("every copy button points at a source on the page", () => {
   for (const id of sources) assert.ok(ids.has(id), id);
 });
 
-test("both pages load nothing from another origin", () => {
-  for (const path of ["public/brand.html", "public/brand/logo.html"]) {
+test("the brand, logo and stickers pages load nothing from another origin", () => {
+  for (const path of ["public/brand.html", "public/brand/logo.html", "public/brand/stickers.html"]) {
     const html = read(path);
     const loads = [
       ...html.matchAll(/<(?:script|img|iframe|source|video|audio)\b[^>]*\bsrc="([^"]+)"/g),
@@ -84,10 +84,12 @@ test("/brand is in the sitemap, llms.txt and the site footer", () => {
   }
 });
 
+// Pages answered by the worker or a .html asset rather than a file at the path.
+const PAGES = new Set(["/", "/brand", "/brand/logo", "/brand/system", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
+
 test("same-origin references on /brand resolve to files", () => {
-  const pages = new Set(["/", "/brand", "/brand/logo", "/brand/system", "/download", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
   for (const ref of sameOriginRefs(page)) {
-    if (pages.has(ref)) continue;
+    if (PAGES.has(ref)) continue;
     assert.ok(existsSync(new URL(`public${ref}`, root)), ref);
   }
 });
@@ -168,4 +170,63 @@ test("make deploy does not regenerate the system drawings", () => {
   const deploy = makefile.match(/^deploy:([^\n]*)\n((?:\t[^\n]*\n)*)/m);
   assert.doesNotMatch(deploy[1] + deploy[2], /sbis/);
   assert.match(makefile, /^sbis:\n\tnode scripts\/gen-sbis\.mjs$/m);
+});
+
+// /brand/stickers: the sticker print masters (make brand) and a note for the
+// print shop beside each one.
+const stickers = read("public/brand/stickers.html");
+const STICKER_DIR = "public/brand/assets/solstone/stickers/";
+
+test("/brand/stickers is linked from /brand, links back, and is in the sitemap and llms.txt", () => {
+  assert.match(page, /href="\/brand\/stickers"/);
+  assert.match(stickers, /href="\/brand"/);
+  assert.match(stickers, /<link rel="canonical" href="https:\/\/solstone\.app\/brand\/stickers">/);
+  assert.match(read("scripts/gen-sitemap.mjs"), /\["\/brand\/stickers", "public\/brand\/stickers\.html"\]/);
+  assert.match(read("public/llms.txt"), /\(https:\/\/solstone\.app\/brand\/stickers\)/);
+});
+
+test("every download, image and same-origin link on /brand/stickers resolves, and downloads stay off /static/", () => {
+  const refs = sameOriginRefs(stickers);
+  assert.ok(refs.filter((r) => r.startsWith(`/${STICKER_DIR.slice(7)}`)).length >= 16);
+  for (const ref of refs) {
+    if (PAGES.has(ref)) continue;
+    const file = new URL(`public${ref}`, root);
+    assert.ok(existsSync(file) && statSync(file).size > 0, ref);
+  }
+  const downloads = [...stickers.matchAll(/<a\s[^>]*href="([^"]+)"[^>]*\bdownload\b/g)].map((m) => m[1]);
+  assert.ok(downloads.length > 0);
+  for (const href of downloads) assert.ok(href.startsWith("/brand/assets/"), href);
+});
+
+test("every note on /brand/stickers has its copy button", () => {
+  const ids = new Set([...stickers.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
+  const sources = [...stickers.matchAll(/data-copy-from="#([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(sources.length >= 9);
+  for (const id of sources) assert.ok(ids.has(id), id);
+});
+
+test("sticker masters: PNGs say 1024 dpi, PDF pages match the size in the name, and the zips are separate", async () => {
+  const { readdirSync } = await import("node:fs");
+  const files = readdirSync(new URL(STICKER_DIR, root)).sort();
+  assert.ok(files.length >= 16, `${files.length} sticker files`);
+  for (const name of files) {
+    const buf = readFileSync(new URL(STICKER_DIR + name, root));
+    const inches = Number(name.match(/-(\d+)in\.(?:pdf|png)$/)[1]);
+    if (name.endsWith(".png")) {
+      const at = buf.indexOf("pHYs");
+      assert.ok(at > 0, `${name} has no pHYs`);
+      assert.equal(buf.readUInt32BE(at + 4), 40315, `${name} x dpi`);
+      assert.equal(buf.readUInt32BE(at + 8), 40315, `${name} y dpi`);
+      assert.equal(buf[at + 12], 1, `${name} unit`);
+      assert.equal(buf.readUInt32BE(20), inches * 1024, `${name} height in px`);
+    } else {
+      const box = buf.toString("latin1").match(/\/MediaBox \[ 0 0 ([\d.]+) ([\d.]+) \]/);
+      assert.ok(box, `${name} MediaBox`);
+      assert.equal(Number(box[2]), inches * 72, `${name} page height`);
+    }
+  }
+  const all = readFileSync(new URL("public/brand/assets/solstone.zip", root)).toString("latin1");
+  assert.ok(!all.includes("stickers/"), "solstone.zip leaves the sticker masters out");
+  const zip = readFileSync(new URL("public/brand/assets/solstone-stickers.zip", root)).toString("latin1");
+  for (const name of files) assert.ok(zip.includes(`stickers/${name}`), `solstone-stickers.zip holds ${name}`);
 });

@@ -30259,6 +30259,1165 @@
       "selector": null
     },
     {
+      "id": "site.brandstickers.appiconalt",
+      "resource": "m736974652e6272616e64737469636b6572732e61707069636f6e616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.appiconline",
+      "resource": "m736974652e6272616e64737469636b6572732e61707069636f6e6c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.appiconname",
+      "resource": "m736974652e6272616e64737469636b6572732e61707069636f6e6e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.appiconnote",
+      "resource": "m736974652e6272616e64737469636b6572732e61707069636f6e6e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.appiconspec",
+      "resource": "m736974652e6272616e64737469636b6572732e61707069636f6e73706563",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.bleed",
+      "resource": "m736974652e6272616e64737469636b6572732e626c656564",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.bleedbody",
+      "resource": "m736974652e6272616e64737469636b6572732e626c656564626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.border",
+      "resource": "m736974652e6272616e64737469636b6572732e626f72646572",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.borderbody",
+      "resource": "m736974652e6272616e64737469636b6572732e626f72646572626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.branddownload",
+      "resource": "m736974652e6272616e64737469636b6572732e6272616e64646f776e6c6f6164",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/brand/stickers\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.brandnav",
+      "resource": "m736974652e6272616e64737469636b6572732e6272616e646e6176",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.brandstory",
+      "resource": "m736974652e6272616e64737469636b6572732e6272616e6473746f7279",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.clear",
+      "resource": "m736974652e6272616e64737469636b6572732e636c656172",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.clearbody",
+      "resource": "m736974652e6272616e64737469636b6572732e636c656172626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.colors",
+      "resource": "m736974652e6272616e64737469636b6572732e636f6c6f7273",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.colorsbody",
+      "resource": "m736974652e6272616e64737469636b6572732e636f6c6f7273626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/brand#colors\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "sRGB"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "CMYK"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.copynote",
+      "resource": "m736974652e6272616e64737469636b6572732e636f70796e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.cut",
+      "resource": "m736974652e6272616e64737469636b6572732e637574",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.cutbody",
+      "resource": "m736974652e6272616e64737469636b6572732e637574626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.description",
+      "resource": "m736974652e6272616e64737469636b6572732e6465736372697074696f6e",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.downloadall",
+      "resource": "m736974652e6272616e64737469636b6572732e646f776e6c6f6164616c6c",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/brand/assets/solstone-stickers.zip\" download>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "PDF"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "PNG"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.heading",
+      "resource": "m736974652e6272616e64737469636b6572732e68656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lede",
+      "resource": "m736974652e6272616e64737469636b6572732e6c656465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.llms",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6c6d73",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "https://solstone.app/brand/stickers):"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupalt",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b7570616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupline",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b75706c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupname",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b75706e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupnote",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b75706e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupspec",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b757073706563",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupwhitealt",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b75707768697465616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupwhiteline",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupwhitename",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.lockupwhitenote",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoalt",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoblackalt",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoblackline",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "#1A1A1A"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoblackname",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoblacknote",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "#1A1A1A"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoblackspec",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b73706563",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoline",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f6c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logoname",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f6e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logonote",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f6e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logospec",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f73706563",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logowhitealt",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f7768697465616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logowhiteline",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f77686974656c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logowhitename",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f77686974656e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.logowhitenote",
+      "resource": "m736974652e6272616e64737469636b6572732e6c6f676f77686974656e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.mixedheading",
+      "resource": "m736974652e6272616e64737469636b6572732e6d6978656468656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.mixedintro",
+      "resource": "m736974652e6272616e64737469636b6572732e6d69786564696e74726f",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.mixednote",
+      "resource": "m736974652e6272616e64737469636b6572732e6d697865646e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.navorder",
+      "resource": "m736974652e6272616e64737469636b6572732e6e61766f72646572",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.navother",
+      "resource": "m736974652e6272616e64737469636b6572732e6e61766f74686572",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.navproof",
+      "resource": "m736974652e6272616e64737469636b6572732e6e617670726f6f66",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.navstickers",
+      "resource": "m736974652e6272616e64737469636b6572732e6e6176737469636b657273",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.notelabel",
+      "resource": "m736974652e6272616e64737469636b6572732e6e6f74656c6162656c",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.orderheading",
+      "resource": "m736974652e6272616e64737469636b6572732e6f7264657268656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.otherheading",
+      "resource": "m736974652e6272616e64737469636b6572732e6f7468657268656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.otherintro",
+      "resource": "m736974652e6272616e64737469636b6572732e6f74686572696e74726f",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.png",
+      "resource": "m736974652e6272616e64737469636b6572732e706e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "png"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofcolors",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f66636f6c6f7273",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofcut",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f66637574",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofheading",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f6668656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofintro",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f66696e74726f",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofscan",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f667363616e",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.proofwhite",
+      "resource": "m736974652e6272616e64737469636b6572732e70726f6f667768697465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qr",
+      "resource": "m736974652e6272616e64737469636b6572732e7172",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "https://solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qralt",
+      "resource": "m736974652e6272616e64737469636b6572732e7172616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrbody",
+      "resource": "m736974652e6272616e64737469636b6572732e7172626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrline",
+      "resource": "m736974652e6272616e64737469636b6572732e71726c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrname",
+      "resource": "m736974652e6272616e64737469636b6572732e71726e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrnote",
+      "resource": "m736974652e6272616e64737469636b6572732e71726e6f7465",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrspec",
+      "resource": "m736974652e6272616e64737469636b6572732e717273706563",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrwhitealt",
+      "resource": "m736974652e6272616e64737469636b6572732e71727768697465616c74",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrwhiteline",
+      "resource": "m736974652e6272616e64737469636b6572732e717277686974656c696e65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.qrwhitename",
+      "resource": "m736974652e6272616e64737469636b6572732e717277686974656e616d65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.size",
+      "resource": "m736974652e6272616e64737469636b6572732e73697a65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.sizebody",
+      "resource": "m736974652e6272616e64737469636b6572732e73697a65626f6479",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.stickersheading",
+      "resource": "m736974652e6272616e64737469636b6572732e737469636b65727368656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.stickersintro",
+      "resource": "m736974652e6272616e64737469636b6572732e737469636b657273696e74726f",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.title",
+      "resource": "m736974652e6272616e64737469636b6572732e7469746c65",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandstickers.usingheading",
+      "resource": "m736974652e6272616e64737469636b6572732e7573696e6768656164696e67",
+      "namespace": "site.brandstickers",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.brandsystem.abuiltaccentispartofhow",
       "resource": "m736974652e6272616e6473797374656d2e616275696c74616363656e746973706172746f66686f77",
       "namespace": "site.brandsystem",

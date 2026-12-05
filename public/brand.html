@@ -82,7 +82,7 @@
         .brand .copy-btn[data-state="done"] { color: var(--success-ink); border-color: var(--success-ink); }
         .brand .copy-btn[data-state="manual"] { color: var(--ink-soft); }
         /* copy buttons need the script; without it the value stays visible, selectable text beside a real download link */
-        .copy-btn { display: none; }
+        html:not(.js) .copy-btn { display: none; }
         html.js .brand .copy-btn { display: inline-flex; }
 
         /* colors */
@@ -182,6 +182,7 @@
                         <a href="/brand/logo">how the logo is built</a>
                         <a href="/brand/dayground">dayground</a>
                         <a href="/brand/system">the brand system</a>
+                        <a href="/brand/stickers">stickers</a>
                     </nav>
                 </div>
             </section>
@@ -196,6 +197,7 @@
     <p class="mark-story"><a class="mark-story-link" href="/brand/logo">see the full design story of the logo</a></p>
     <p class="mark-story"><a class="mark-story-link" href="/brand/dayground">dayground: the logo as a time-of-day background, with the full spec and a playground</a></p>
     <p class="mark-story"><a class="mark-story-link" href="/brand/system">the brand system: the numbers, the colors, the solar instrument, the field and type</a></p>
+    <p class="mark-story"><a class="mark-story-link" href="/brand/stickers">stickers: every sticker file, with a note for the print shop</a></p>
 
     <h3 class="sub ts-eyebrow">logos &amp; wordmarks</h3>
     <div class="specimens">
@@ -451,6 +453,7 @@
 
     <h3 class="sub ts-eyebrow">download</h3>
     <p><a href="/brand/assets/solstone.zip" download>download all solstone</a> — every variant, full size ladder, svg + png + pdf.</p>
+    <p>ordering stickers? the print files and a note for the print shop are on <a href="/brand/stickers">the stickers page</a>.</p>
   </div>
             </section>
 

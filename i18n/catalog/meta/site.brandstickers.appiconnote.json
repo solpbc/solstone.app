@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "brand/stickers.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 292,
+  "source_revision": "6d8fe40ac3ab61c8c19ec18d7bc5906db4c876ad3e9b4fbdb1a7249206c0393f",
+  "risk": "routine",
+  "auto_merge": true
+}

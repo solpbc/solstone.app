@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stickers · solstone</title>
+    <meta name="description" content="solstone sticker files for any print shop: the app icon, the qr code, the logo and the lockup, each with a note to paste into the order form. this page loads nothing from anyone else's server.">
+    <meta property="og:title" content="stickers · solstone">
+    <meta property="og:description" content="solstone sticker files for any print shop: the app icon, the qr code, the logo and the lockup, each with a note to paste into the order form. this page loads nothing from anyone else's server.">
+    <meta property="og:url" content="https://solstone.app/brand/stickers">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://solstone.app/static/share-card.png?v=d5755664ab">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="solstone">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://solstone.app/brand/stickers">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
+    <style>
+        /* /brand/stickers: every sticker file with its note for the print shop. Previews
+           are the published files on the ground they print on (checker = clear vinyl). */
+        .stk-intro .trust { margin-top: 20px; max-width: 46em; color: var(--ink-soft); border-left: 3px solid var(--orange); padding-left: 14px; }
+        .stk-nav { display: flex; flex-wrap: wrap; gap: 2px 6px; margin-top: 22px; }
+        .stk-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; margin-left: -10px; margin-right: 10px; font-weight: 600; text-decoration: none; border-radius: 8px; }
+        .stk-nav a:hover { text-decoration: underline; }
+        .stks { scroll-margin-top: 16px; }
+        .stks p { max-width: 68ch; }
+        .stks h3.sub { margin: 38px 0 6px; scroll-margin-top: 16px; }
+        .stks .intro { color: var(--ink-soft); }
+
+        /* sticker cards: objects inside the panel, nothing deeper */
+        .stk-grid { display: grid; gap: 16px; margin: 16px 0 4px; min-width: 0; }
+        .stk-grid.main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .stk-grid.other { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+        .stk { margin: 0; border: 1px solid var(--hairline-2); border-radius: var(--radius, 14px); overflow: hidden; background: var(--paper); display: flex; flex-direction: column; min-width: 0; scroll-margin-top: 16px; }
+        .stk .stage { display: flex; align-items: center; justify-content: center; padding: 30px 20px; min-height: 210px; }
+        .stk-other .stage { min-height: 150px; padding: 22px 14px; }
+        .stk .stage img { display: block; max-width: 100%; height: auto; }
+        .stk .stage.light { background: #FEFCF8; }
+        .stk .stage.white { background: #FFFFFF; }
+        .stk .stage.dark { background: #1A1A1A; }
+        .stk .stage.checker {
+            background-color: #fff;
+            background-image: linear-gradient(45deg, #e6e6e6 25%, transparent 25%), linear-gradient(-45deg, #e6e6e6 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #e6e6e6 75%), linear-gradient(-45deg, transparent 75%, #e6e6e6 75%);
+            background-size: 18px 18px; background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+        }
+        .stk .meta { padding: 14px 16px 16px; border-top: 1px solid var(--hairline); display: flex; flex-direction: column; gap: 8px; flex: 1; }
+        .stk .name { margin: 0; font-size: 19px; line-height: 1.3; }
+        .stk-other .name { font-size: 16px; }
+        .stk .line { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.5; }
+        .stk .spec { margin: 0; font-size: 14px; color: var(--ink); font-weight: 600; }
+        .stk-other .line, .stk-other .spec { font-size: 13.5px; }
+
+        /* downloads and copy buttons: small, flat, one look (as on /brand) */
+        .stks .dl { display: flex; flex-wrap: wrap; gap: 6px; }
+        .stks .dl a, .stks .copy-btn {
+            display: inline-flex; align-items: center; justify-content: center; min-height: 36px; min-width: 44px; padding: 0 12px;
+            border: 1px solid var(--hairline-2); border-radius: 8px; background: transparent;
+            font: 500 14px/1 var(--font-body); color: var(--ink); text-decoration: none; white-space: nowrap; cursor: pointer;
+        }
+        .stks .dl a:hover, .stks .copy-btn:hover { border-color: var(--ink-faint); }
+        .stks .copy-btn[data-state="done"] { color: var(--success-ink); border-color: var(--success-ink); }
+        .stks .copy-btn[data-state="manual"] { color: var(--ink-soft); }
+        /* copy buttons need the script; without it the note stays visible, selectable text */
+        html:not(.js) .copy-btn { display: none; }
+        html.js .stks .copy-btn { display: inline-flex; }
+
+        /* the note for the print shop */
+        .copyrow { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; margin-top: auto; padding-top: 4px; }
+        .copyrow .val { width: 100%; font-size: 14.5px; line-height: 1.5; user-select: all; background: var(--cream); border: 1px solid var(--hairline); border-radius: 10px; padding: 10px 12px; }
+        .copyrow .kind { font-size: 12.5px; font-weight: 600; color: var(--ink-soft); display: block; margin-bottom: 3px; user-select: none; }
+        .stk-other .copyrow .val { font-size: 13.5px; }
+        .mixed { margin-top: 12px; max-width: 68ch; }
+
+        .checks { margin: 14px 0 0; padding: 0; list-style: none; max-width: 68ch; }
+        .checks li { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+        .checks li:first-child { border-top: 1px solid var(--hairline); }
+        .checks strong { font-weight: 600; }
+        .proof { margin: 12px 0 0 1.2em; max-width: 68ch; }
+        .proof li { margin: 6px 0; }
+        .stks .download-all { margin-top: 26px; }
+        .live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+        @media (max-width: 900px) {
+            .stk-grid.other { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 640px) {
+            .stk-grid.main { grid-template-columns: 1fr; }
+            .stk .stage { min-height: 180px; }
+        }
+        @media (max-width: 420px) {
+            .stk-grid.other { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+
+        <main id="main" tabindex="-1">
+            <section class="band wrap stk-intro" aria-labelledby="page-title">
+                <div class="band-inner">
+                    <h1 id="page-title">stickers</h1>
+                    <p class="lede">every solstone sticker, ready for any print shop. pick one, download its file, and paste its note into the order form. the notes cover what shops get wrong by default: an extra white border, the cut line, and white ink under a clear sticker.</p>
+                    <p class="trust">like the rest of the brand pages, this page loads nothing from anyone else's server and sets no cookies.</p>
+                    <nav class="stk-nav" aria-label="on this page">
+                        <a href="#stickers">the stickers</a>
+                        <a href="#other">other versions</a>
+                        <a href="#order">before you order</a>
+                        <a href="#proof">checking the proof</a>
+                        <a href="/brand">brand</a>
+                    </nav>
+                </div>
+            </section>
+
+            <section class="band wrap stks" id="stickers" aria-labelledby="h-stickers">
+                <div class="band-inner">
+    <h2 class="section" id="h-stickers">the stickers</h2>
+    <p class="intro">each file is sized for print, and every one scales, so order the size you want. matte or glossy is your call.</p>
+    <div class="stk-grid main">
+      <figure class="stk stk-main" id="app-icon">
+        <div class="stage light"><img src="/brand/assets/solstone/png/app-icon-cream-squircle-512.png" width="150" height="150" alt="the solstone app icon sticker: the logo on a cream squircle" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">app icon</h3>
+          <p class="line">the solstone app icon on its cream squircle.</p>
+          <p class="spec">2 × 2 in · cut to the edge · matte or glossy vinyl</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-app-icon-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-app-icon-2in.png" download>png</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-app-icon"><span class="kind">note for the print shop</span>please cut to the edge of the artwork, full bleed, no added white border.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-app-icon" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-main" id="qr-code">
+        <div class="stage light"><img src="/brand/assets/solstone/qr/qr-cream-1024.png" width="150" height="150" alt="the solstone qr code sticker, cream. it opens solstone.app" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">qr code</h3>
+          <p class="line">opens solstone.app. the quiet zone around the code is part of the artwork.</p>
+          <p class="spec">2 × 2 in · cut to the edge · no smaller than 0.8 in (2 cm)</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-qr-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-qr-2in.png" download>png</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-qr-code"><span class="kind">note for the print shop</span>please cut to the edge of the artwork, full bleed, no added white border. the code has its own quiet zone inside the artwork; please do not crop it.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-qr-code" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-main" id="logo">
+        <div class="stage checker"><img src="/brand/assets/solstone/svg/mark.svg" width="140" height="140" alt="the solstone logo sticker on clear vinyl" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">logo, clear</h3>
+          <p class="line">the beams and the open ring on clear vinyl. whatever it's stuck to shows through the middle.</p>
+          <p class="spec">2 in tall · clear vinyl · cut around the shape</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-2in.png" download>png</a>
+            <a href="/brand/assets/solstone/svg/mark.svg" download>svg</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-logo"><span class="kind">note for the print shop</span>clear sticker, cut around the shape. please print a white ink layer under the whole logo so the gold and orange stay solid on any surface. if white ink is not available on clear, print without it and note it on the proof.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-logo" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-main" id="lockup">
+        <div class="stage checker"><img src="/brand/assets/solstone/svg/lockup-solstone-app.svg" width="124" height="150" alt="the solstone lockup sticker on clear vinyl: the logo over solstone.app" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">lockup, clear</h3>
+          <p class="line">the logo over solstone.app, so people know where to find it.</p>
+          <p class="spec">3 in tall · clear vinyl · cut as one piece</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-lockup-3in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-lockup-3in.png" download>png</a>
+            <a href="/brand/assets/solstone/svg/lockup-solstone-app.svg" download>svg</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-lockup"><span class="kind">note for the print shop</span>clear sticker, cut as one piece around the logo and the words, not around each letter. please print a white ink layer under the whole design so the gold and orange stay solid on any surface. if white ink is not available on clear, print without it and note it on the proof.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-lockup" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub ts-eyebrow" id="other">other versions</h3>
+    <p class="intro">for dark surfaces, one-color printing and pure white surfaces.</p>
+    <div class="stk-grid other">
+      <figure class="stk stk-other" id="lockup-white">
+        <div class="stage dark"><img src="/brand/assets/solstone/svg/lockup-solstone-app-white.svg" width="83" height="100" alt="the white solstone lockup sticker" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">lockup, white</h3>
+          <p class="line">all white, for dark surfaces.</p>
+          <p class="spec">3 in tall · clear vinyl · cut as one piece</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-lockup-white-3in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-lockup-white-3in.png" download>png</a>
+            <a href="/brand/assets/solstone/svg/lockup-solstone-app-white.svg" download>svg</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-lockup-white"><span class="kind">note for the print shop</span>clear sticker, cut as one piece around the logo and the words, not around each letter. the artwork is all white: please print it in white ink.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-lockup-white" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-other" id="logo-white">
+        <div class="stage dark"><img src="/brand/assets/solstone/svg/mark-white.svg" width="96" height="96" alt="the white solstone logo sticker" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">logo, white</h3>
+          <p class="line">all white, for dark surfaces.</p>
+          <p class="spec">2 in tall · clear vinyl · cut around the shape</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-white-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-white-2in.png" download>png</a>
+            <a href="/brand/assets/solstone/svg/mark-white.svg" download>svg</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-logo-white"><span class="kind">note for the print shop</span>clear sticker, cut around the shape. the artwork is all white: please print it in white ink.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-logo-white" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-other" id="logo-black">
+        <div class="stage light"><img src="/brand/assets/solstone/svg/mark-black.svg" width="96" height="96" alt="the one-color solstone logo sticker" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">logo, one color</h3>
+          <p class="line">one ink, #1A1A1A, for one-color printing.</p>
+          <p class="spec">2 in tall · cut around the shape</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-black-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-logo-black-2in.png" download>png</a>
+            <a href="/brand/assets/solstone/svg/mark-black.svg" download>svg</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-logo-black"><span class="kind">note for the print shop</span>please cut around the shape. the artwork is one color, #1A1A1A.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-logo-black" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="stk stk-other" id="qr-white">
+        <div class="stage white"><img src="/brand/assets/solstone/qr/qr-white-1024.png" width="110" height="110" alt="the solstone qr code sticker on a white ground. it opens solstone.app" loading="lazy"></div>
+        <figcaption class="meta">
+          <h3 class="name">qr code, white</h3>
+          <p class="line">for pure white surfaces only. use the cream one everywhere else.</p>
+          <p class="spec">2 × 2 in · cut to the edge · no smaller than 0.8 in (2 cm)</p>
+          <div class="dl">
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-qr-white-2in.pdf" download>pdf</a>
+            <a href="/brand/assets/solstone/stickers/solstone-sticker-qr-white-2in.png" download>png</a>
+          </div>
+          <div class="copyrow">
+            <div class="val" id="n-qr-white"><span class="kind">note for the print shop</span>please cut to the edge of the artwork, full bleed, no added white border. the code has its own quiet zone inside the artwork; please do not crop it.</div>
+            <button class="btn copy-btn" type="button" data-copy-from="#n-qr-white" data-skip=".kind">copy note</button>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub ts-eyebrow" id="mixed">one note for a mixed order</h3>
+    <p class="intro">if the shop gives you one box for the whole order:</p>
+    <div class="copyrow mixed">
+      <div class="val" id="n-mixed"><span class="kind">note for the print shop</span>app icon and qr code: please cut to the edge of the artwork, full bleed, no added white border. the qr code has its own quiet zone inside the artwork; please do not crop it. logo and lockup on clear: cut around the shape, the lockup as one piece, with a white ink layer under the whole design. if white ink is not available on clear, print without it and note it on the proof. white versions: the artwork is all white; please print it in white ink.</div>
+      <button class="btn copy-btn" type="button" data-copy-from="#n-mixed" data-skip=".kind">copy note</button>
+    </div>
+
+    <p class="download-all"><a href="/brand/assets/solstone-stickers.zip" download>download all stickers</a>: the PDF and PNG of every sticker on this page, in one zip.</p>
+                </div>
+            </section>
+
+            <section class="band wrap stks" id="order" aria-labelledby="h-order">
+                <div class="band-inner">
+    <h2 class="section" id="h-order">before you order</h2>
+    <ul class="checks">
+        <li><strong>ask for no white border.</strong> most shops add one unless you ask for full bleed. the notes above ask for you.</li>
+        <li><strong>the edge of the artwork is the cut line.</strong> the files carry no separate cut path: the shop cuts where the transparent background starts.</li>
+        <li><strong>clear vinyl needs white ink.</strong> without a white layer underneath, gold and orange print see-through.</li>
+        <li><strong>the qr code opens https://solstone.app.</strong> keep it 0.8 in (2 cm) or larger and keep its quiet zone. its eyes are a darker orange on purpose, so phones can read them: leave them as they are.</li>
+        <li><strong>size.</strong> 2 in is what we hand out, and 1 in and 3 in work too. the logo and lockup files are vector and scale to any size. the app icon and qr code are 2048 px, which holds 300 dpi up to about 6.8 in.</li>
+        <li><strong>the files have no bleed area.</strong> the squircles end at their own edge and the qr code's quiet zone sits inside it. if the proof trims into the quiet zone or the tips of the beams, ask the shop to move the cut out.</li>
+        <li><strong>colors.</strong> the hex values on <a href="/brand#colors">the brand page</a> are the reference, and the files are sRGB. if the shop converts to CMYK, ask for a proof that matches them.</li>
+    </ul>
+                </div>
+            </section>
+
+            <section class="band wrap stks" id="proof" aria-labelledby="h-proof">
+                <div class="band-inner">
+    <h2 class="section" id="h-proof">checking the proof</h2>
+    <p>before you approve it:</p>
+    <ul class="proof">
+        <li>the cut follows the edge, with no white border you didn't ask for.</li>
+        <li>on clear vinyl, the proof shows a white ink layer, or the shop has said why not.</li>
+        <li>the colors look like the hex values on the brand page.</li>
+        <li>the qr code scans: point your phone at the proof on screen.</li>
+    </ul>
+                </div>
+            </section>
+
+            <section class="band wrap stks" id="using" aria-labelledby="h-using">
+                <div class="band-inner">
+    <h2 class="section" id="h-using">using these</h2>
+    <p>the same terms as everything on <a href="/brand#using">the brand page</a>: free to use, no account, no permission email. not sure? ask at <a href="https://solpbc.org/contact">solpbc.org/contact</a>.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc. logos for sol pbc and vit are at <a href="https://solpbc.org/brands/">solpbc.org/brands</a>.</p>
+            </div>
+        </footer>
+    </div>
+    <p class="live" aria-live="polite" id="copy-live"></p>
+    <script src="/static/brand.js?v=48d7f46e6e" defer></script>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>

@@ -82,7 +82,7 @@
         .brand .copy-btn[data-state="done"] { color: var(--success-ink); border-color: var(--success-ink); }
         .brand .copy-btn[data-state="manual"] { color: var(--ink-soft); }
         /* copy buttons need the script; without it the value stays visible, selectable text beside a real download link */
-        .copy-btn { display: none; }
+        html:not(.js) .copy-btn { display: none; }
         html.js .brand .copy-btn { display: inline-flex; }
 
         /* colors */
@@ -182,6 +182,7 @@
                         <a href="/brand/logo">[[i18n:site.brand.howthelogoisbuilt]]</a>
                         <a href="/brand/dayground">[[i18n:site.branddayground.dayground]]</a>
                         <a href="/brand/system">[[i18n:site.branddayground.thebrandsystem]]</a>
+                        <a href="/brand/stickers">[[i18n:site.brandstickers.brandnav]]</a>
                     </nav>
                 </div>
             </section>
@@ -196,6 +197,7 @@
     <p class="mark-story"><a class="mark-story-link" href="/brand/logo">[[i18n:site.brand.seethefulldesignstoryofthe]]</a></p>
     <p class="mark-story"><a class="mark-story-link" href="/brand/dayground">[[i18n:site.brand.daygroundthelogoasatimeof]]</a></p>
     <p class="mark-story"><a class="mark-story-link" href="/brand/system">[[i18n:site.brand.thebrandsystemthenumbersthecolors]]</a></p>
+    <p class="mark-story"><a class="mark-story-link" href="/brand/stickers">[[i18n:site.brandstickers.brandstory]]</a></p>
 
     <h3 class="sub ts-eyebrow">[[i18n:site.brand.logoswordmarks]]</h3>
     <div class="specimens">
@@ -451,6 +453,7 @@
 
     <h3 class="sub ts-eyebrow">[[i18n:site.chrome.download]]</h3>
     <p>[[i18n:site.brand.downloadallsolstoneeveryvariantfullsize]]</p>
+    <p>[[i18n:site.brandstickers.branddownload]]</p>
   </div>
             </section>
 

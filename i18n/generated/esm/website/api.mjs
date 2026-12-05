@@ -2290,6 +2290,492 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.brandstickers.appiconalt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e61707069636f6e616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.appiconline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e61707069636f6e6c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.appiconname": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e61707069636f6e6e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.appiconnote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e61707069636f6e6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.appiconspec": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e61707069636f6e73706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.bleed": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e626c656564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.bleedbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e626c656564626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.border": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e626f72646572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.borderbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e626f72646572626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.branddownload": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6272616e64646f776e6c6f6164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.brandnav": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6272616e646e6176",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.brandstory": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6272616e6473746f7279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.clear": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e636c656172",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.clearbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e636c656172626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.colors": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e636f6c6f7273",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.colorsbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e636f6c6f7273626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.copynote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e636f70796e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.cut": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e637574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.cutbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e637574626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.description": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6465736372697074696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.downloadall": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e646f776e6c6f6164616c6c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.heading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lede": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c656465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.llms": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6c6d73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupalt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b7570616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b75706c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupname": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b75706e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupnote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b75706e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupspec": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b757073706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupwhitealt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b75707768697465616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupwhiteline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupwhitename": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.lockupwhitenote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f636b757077686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoalt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoblackalt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoblackline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoblackname": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoblacknote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoblackspec": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f626c61636b73706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f6c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logoname": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f6e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logonote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logospec": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f73706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logowhitealt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f7768697465616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logowhiteline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f77686974656c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logowhitename": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f77686974656e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.logowhitenote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6c6f676f77686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.mixedheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6d6978656468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.mixedintro": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6d69786564696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.mixednote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6d697865646e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.navorder": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6e61766f72646572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.navother": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6e61766f74686572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.navproof": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6e617670726f6f66",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.navstickers": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6e6176737469636b657273",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.notelabel": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6e6f74656c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.orderheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6f7264657268656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.otherheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6f7468657268656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.otherintro": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e6f74686572696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.png": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e706e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofcolors": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f66636f6c6f7273",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofcut": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f66637574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f6668656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofintro": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f66696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofscan": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f667363616e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.proofwhite": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e70726f6f667768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qr": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e7172",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qralt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e7172616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrbody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e7172626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e71726c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrname": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e71726e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrnote": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e71726e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrspec": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e717273706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrwhitealt": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e71727768697465616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrwhiteline": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e717277686974656c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.qrwhitename": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e717277686974656e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.size": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e73697a65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.sizebody": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e73697a65626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.stickersheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e737469636b65727368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.stickersintro": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e737469636b657273696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.title": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandstickers.usingheading": {
+    resourceKey: "m736974652e6272616e64737469636b6572732e7573696e6768656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.brandsystem.abuiltaccentispartofhow": {
     resourceKey: "m736974652e6272616e6473797374656d2e616275696c74616363656e746973706172746f66686f77",
     formatIntent: "text",

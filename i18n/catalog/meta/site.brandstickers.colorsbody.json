@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "brand/stickers.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 704,
+  "source_revision": "47811ddd2c84fe44f5adcb5239619e5636aafc2509008ab7ca6483f0f3e0612f",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<a href=\"/brand#colors\">"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "</a>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "mark-word",
+      "value": "sRGB"
+    },
+    {
+      "name": "slot-4",
+      "kind": "mark-word",
+      "value": "CMYK"
+    }
+  ]
+}

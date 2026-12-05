@@ -22,6 +22,7 @@
 - [[i18n:site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone]]
 - [[i18n:site.llmstxt.brandhttpssolstoneappbrandthesolstone]]
 - [[i18n:site.llmstxt.brandsystemhttpssolstoneappbrandsystem]]
+- [[i18n:site.brandstickers.llms]]
 - [[i18n:site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone]]
 - [[i18n:site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone]]
 - [[i18n:site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone]]

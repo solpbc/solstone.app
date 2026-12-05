@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "brand/stickers.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 476,
+  "source_revision": "77b5331ec2b807353843b81b66bf8dcd1b7937b97b4c4ad0e49a9b281442fe32",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<a href=\"/brand/assets/solstone-stickers.zip\" download>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "</a>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "mark-word",
+      "value": "PDF"
+    },
+    {
+      "name": "slot-4",
+      "kind": "mark-word",
+      "value": "PNG"
+    }
+  ]
+}

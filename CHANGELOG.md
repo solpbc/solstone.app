@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/brand/stickers has every solstone sticker as a file ready for print, each with a note to paste into a print shop's order form, and the brand page links to it.
 - the home page now shows six examples made by AI agents from William Shakespeare's public demo journal with links to open each one, three steps for how the journal works, and a checkable structure table linking to solstone.app/features and the source code.
 - a "gallery" link joins the top bar and footer, opening solstone.app/gallery with examples made from William's demo journal and the raw prompts as run.
 - solstone.app/features adds per-source switches and the agent request record, along with screenshots for those, the journal folder, and excluded apps and websites.
@@ -15,6 +16,7 @@
 
 ### fixed
 
+- with JavaScript off, the brand page no longer shows copy buttons that do nothing.
 - refreshed screenshots on solstone.app/features to show the newest journal release.
 - eleven screens on solstone.app/features are retaken from the newest journal release.
 - solstone.app/features lists the kinds of material you can let an agent read, the Telegram, Slack, Fireflies and Whisper files you can import, and, on its devices page, how a linux install gets updates.

@@ -13,6 +13,10 @@
 # Regenerate only when the brand source changes, review the diff, commit it,
 # then deploy.
 #
+# It also writes the sticker print masters for /brand/stickers (see the
+# sticker block below) and their own zip, solstone-stickers.zip. solstone.zip
+# leaves them out, so it holds exactly what it held before stickers existed.
+#
 # Output lives under public/brand/assets/, never public/static/: /static/* is
 # served immutable and content-stamped, while these paths are published URLs
 # that people link to and must stay stable. File names are part of that
@@ -116,12 +120,14 @@ PY
 # renderer varies run to run (/CreationDate and /ID) pinned.
 ZID="00000000000000000000000000000000"
 PIID="31415926535897932384626433832795"  # qpdf --static-id constant
+# Any further arguments go to rsvg-convert (the sticker masters pass a page
+# size); with no extra arguments the cairosvg fallback renders it the same way.
 render_pdf() {
-  src="$1"; dst="$2"
+  src="$1"; dst="$2"; shift 2
   raw="$(mktemp --suffix=.pdf)"; qa="$(mktemp --suffix=.qdf)"
   qb="$(mktemp --suffix=.qdf)"; sc="$(mktemp --suffix=.pdf)"
   if [ "$RENDERER" = "rsvg" ]; then
-    rsvg-convert -f pdf "$src" -o "$raw"
+    rsvg-convert -f pdf "$@" "$src" -o "$raw"
   else
     "$PY" -c "import sys,cairosvg; cairosvg.svg2pdf(url=sys.argv[1], write_to=sys.argv[2])" "$src" "$raw"
   fi
@@ -165,11 +171,93 @@ for f in "qr-solstone-app.svg" \
 done
 echo "  solstone/qr  (svg + cream/white png 512/1024/2048)"
 
-# Deterministic zip: pinned mode and mtime on every file, sorted entries, -X.
+# Sticker print masters for /brand/stickers: one PDF and one PNG per sticker,
+# each at its reference print size. Every file scales; the size is where a
+# print shop's uploader starts.
+#   vec  a true-vector PDF of the SVG, plus a PNG at 1024 dpi
+#   ren  an SVG with a filter (the app icon's glow): rendered to a 1024 dpi PNG,
+#        and the PDF wraps that PNG, because a PDF renderer rasterizes the filter
+#        at page resolution (72 dpi) and the ring edge pixelates
+#   raw  a scan-verified 2048 px PNG master (the QR codes): copied, and the PDF
+#        wraps it; neither changes a pixel
+# Each PNG's pHYs says 1024 dpi, so an uploader opens it at its print size.
+# One line per sticker: "<name> <inches> <kind> <source relative to BRAND_SRC>"
+STICKERS="
+app-icon      2  ren  solstone/app-icon/app-icon-cream-squircle.svg
+qr            2  raw  solstone/qr/png/qr-cream-2048.png
+logo          2  vec  solstone/mark.svg
+lockup        3  vec  solstone/lockup-solstone-app.svg
+lockup-white  3  vec  solstone/lockup-solstone-app-white.svg
+logo-white    2  vec  solstone/mark-white.svg
+logo-black    2  vec  solstone/mark-black.svg
+qr-white      2  raw  solstone/qr/png/qr-white-2048.png
+"
+STICKER_DPI=1024
+
+if [ "$RENDERER" != "rsvg" ]; then
+  echo "gen-brand-assets: the sticker masters need rsvg-convert (for sized PDF pages). install librsvg." >&2
+  exit 1
+fi
+
+# wrap_png_pdf <src.png> <inches> <dest.pdf>: the PNG on a square page of that
+# size, embedded at its own pixel size (cairo does not resample it).
+wrap_png_pdf() {
+  png="$1"; inches="$2"; dst="$3"
+  px="$(node -e 'const b=require("fs").readFileSync(process.argv[1]);console.log(b.readUInt32BE(16)+" "+b.readUInt32BE(20))' "$png")"
+  w="${px% *}"; h="${px#* }"
+  wrap="$(mktemp --suffix=.svg)"
+  {
+    printf '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="%s" height="%s" viewBox="0 0 %s %s">' "$w" "$h" "$w" "$h"
+    printf '<image width="%s" height="%s" xlink:href="data:image/png;base64,' "$w" "$h"
+    base64 -w0 "$png"
+    printf '"/></svg>'
+  } > "$wrap"
+  render_pdf "$wrap" "$dst" -w "${inches}in" -h "${inches}in"
+  rm -f "$wrap"
+}
+
+SDIR="$BDIR/stickers"
+mkdir -p "$SDIR"
+echo "$STICKERS" | while read -r name inches kind relsrc; do
+  [ -n "${name:-}" ] || continue
+  src="$BRAND_SRC/$relsrc"
+  if [ ! -f "$src" ]; then
+    echo "gen-brand-assets: missing sticker source $src" >&2
+    exit 1
+  fi
+  base="$SDIR/solstone-sticker-$name-${inches}in"
+  px=$((inches * STICKER_DPI))
+  case "$kind" in
+    vec)
+      render_pdf "$src" "$base.pdf" --keep-aspect-ratio -h "${inches}in"
+      rsvg-convert --keep-aspect-ratio -h "$px" "$src" -o "$base.png"
+      ;;
+    ren)
+      rsvg-convert --keep-aspect-ratio -w "$px" -h "$px" "$src" -o "$base.png"
+      wrap_png_pdf "$base.png" "$inches" "$base.pdf"
+      ;;
+    raw)
+      cp "$src" "$base.png"
+      wrap_png_pdf "$src" "$inches" "$base.pdf"
+      ;;
+    *)
+      echo "gen-brand-assets: unknown sticker kind $kind" >&2
+      exit 1
+      ;;
+  esac
+  node "$REPO/scripts/png-dpi.mjs" "$STICKER_DPI" "$base.png"
+  echo "  solstone/stickers/$name  (${inches} in pdf + png at $STICKER_DPI dpi)"
+done
+
+# Deterministic zips: pinned mode and mtime on every file, sorted entries, -X.
+# solstone.zip leaves the sticker masters out; they have their own zip.
 find "$OUT" -type f -exec chmod 644 {} +
 find "$OUT" -type f -exec touch -d "$EPOCH" {} +
-( cd "$OUT" && find solstone -type f | LC_ALL=C sort | zip -X -q solstone.zip -@ )
-chmod 644 "$OUT/solstone.zip"
-touch -d "$EPOCH" "$OUT/solstone.zip"
+( cd "$OUT" && find solstone -path solstone/stickers -prune -o -type f -print | LC_ALL=C sort | zip -X -q solstone.zip -@ )
+( cd "$BDIR" && find stickers -type f | LC_ALL=C sort | zip -X -q ../solstone-stickers.zip -@ )
+for z in solstone.zip solstone-stickers.zip; do
+  chmod 644 "$OUT/$z"
+  touch -d "$EPOCH" "$OUT/$z"
+done
 
 echo "gen-brand-assets: done -> $OUT"
