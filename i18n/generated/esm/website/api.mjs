@@ -7439,8 +7439,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.home.r4check": {
-    resourceKey: "m736974652e686f6d652e7234636865636b",
+  "site.home.r4checkshort": {
+    resourceKey: "m736974652e686f6d652e7234636865636b73686f7274",
     formatIntent: "text",
     arguments: [
     ],

@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 483,
-  "source_revision": "afb59d61b1418b31c17c7983fcae6e806f9b80a73ed77d30109a88feae48ec18",
+  "max_length": 300,
+  "source_revision": "5af07d2aa34feb82bfbff3412f1e83dce3b975be7428c7187a9a23e9ad652a64",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": [
@@ -23,16 +23,6 @@
       "name": "slot-2",
       "kind": "command",
       "value": "</a>"
-    },
-    {
-      "name": "slot-3",
-      "kind": "mark-word",
-      "value": "ChatGPT"
-    },
-    {
-      "name": "slot-4",
-      "kind": "mark-word",
-      "value": "sol pbc"
     }
   ]
 }

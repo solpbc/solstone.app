@@ -45183,6 +45183,29 @@
       "selector": null
     },
     {
+      "id": "site.home.r4checkshort",
+      "resource": "m736974652e686f6d652e7234636865636b73686f7274",
+      "namespace": "site.home",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/features#thinking\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.home.r4true",
       "resource": "m736974652e686f6d652e723474727565",
       "namespace": "site.home",
