@@ -17,6 +17,7 @@
 ### fixed
 
 - with JavaScript off, the brand page no longer shows copy buttons that do nothing.
+- on the brand page, the one-color logo and the app icon squircle now look the same as their downloads, and copying their SVG gives you the same file.
 - refreshed screenshots on solstone.app/features to show the newest journal release.
 - eleven screens on solstone.app/features are retaken from the newest journal release.
 - solstone.app/features lists the kinds of material you can let an agent read, the Telegram, Slack, Fireflies and Whisper files you can import, and, on its devices page, how a linux install gets updates.
