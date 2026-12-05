@@ -31,6 +31,7 @@ const PAGES = [
   ["/download/android", "public/download-android.html"],
   ["/mobile", "public/mobile.html"],
   ["/integrate", "public/integrate.html"],
+  ["/gallery", "public/gallery.html"],
   ["/features", "public/features.html"],
   ["/features/evidence", "public/features/evidence.html"],
   ["/features/custody", "public/features/custody.html"],

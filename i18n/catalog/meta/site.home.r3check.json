@@ -1,0 +1,43 @@
+{
+  "description": "Website copy.",
+  "context": "index.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 636,
+  "source_revision": "1b4ac51ff764609c62c29d5096814dc54d992d532ae317a3995ae72eb47b9a33",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "windows"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<a href=\"/features#apps-out\">"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "</a>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<a href=\"/features#sites\">"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "</a>"
+    }
+  ]
+}

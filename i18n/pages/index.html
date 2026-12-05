@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
-    <link rel="stylesheet" href="/static/surfaces/surfaces.css?v=9b5c9c7317">
+    <link rel="stylesheet" href="/static/home/home.css?v=48c1cad0b6">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -57,7 +57,7 @@
           "installUrl": "https://solstone.app/install",
           "downloadUrl": "https://solstone.app/download",
           "codeRepository": "https://github.com/solpbc/solstone-journal",
-          "screenshot": "https://solstone.app/static/surfaces/img/activities-1830.webp?v=26b3924d00",
+          "screenshot": "https://solstone.app/static/home/hero-day-1600.webp?v=4c7df50891",
           "isAccessibleForFree": true,
           "license": "https://www.gnu.org/licenses/agpl-3.0.html",
           "author": { "@id": "https://solpbc.org/#organization" },
@@ -71,72 +71,6 @@
       ]
     }
     </script>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
-        a { color: var(--ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-        .band { margin-top: var(--band-gap); }
-        .band-inner { padding: clamp(22px, 4vw, 48px); }
-        .prose { max-width: var(--w-prose); }
-        h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(34px, 5.2vw, 56px); line-height: 1.08; letter-spacing: -0.005em; color: var(--ink); max-width: 13em; }
-        h2 { font-family: var(--font-body); font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 14px; }
-        h3, h4 { font-family: var(--font-body); font-weight: 600; font-size: 18px; line-height: 1.3; color: var(--ink); margin-bottom: 6px; }
-        p + p { margin-top: 12px; }
-        .lede { font-size: 19px; color: var(--ink-soft); }
-        .spec { font-size: 15px; color: var(--ink-soft); line-height: 1.5; }
-        .more { margin-top: 14px; }
-        .note { margin-top: 12px; font-size: 15px; color: var(--ink-soft); }
-
-        /* hero: one centered column of type that fills the screen below the header
-           (text never sits on the sun) */
-        .hero .band-inner { display: grid; justify-items: center; align-content: center; text-align: center; min-height: clamp(560px, calc(100svh - 158px), 860px); padding: clamp(28px, 7svh, 76px) clamp(28px, 7vw, 96px); }
-        .hero h1 { max-width: 11.5em; font-size: clamp(46px, min(7.2vw, 10.4svh), 100px); line-height: 1.06; text-wrap: balance; }
-        /* lines break only between phrases, and the separator at the start of a line is clipped */
-        .hero .subs { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 24px; font-family: var(--font-body); font-size: clamp(17px, 1.5vw, 20px); font-weight: 600; line-height: 1.4; color: var(--ink); clip-path: inset(-6px -6px -6px 0); }
-        .hero .subs span { position: relative; white-space: nowrap; margin: 0 0.8em 0 -0.8em; padding-left: 0.8em; }
-        .hero .subs span:last-child { margin-right: 0; }
-        .hero .subs span::before { content: "·" / ""; position: absolute; left: 0.28em; }
-        .hero .lede { margin-top: 18px; max-width: 31em; font-size: clamp(18px, min(1.7vw, 2.5svh), 23px); line-height: 1.5; text-wrap: pretty; }
-        .hero .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-        .hero .actions .btn { font-size: 18px; padding: 16px 30px; }
-        .hero .spec { margin-top: 14px; max-width: 34em; }
-        /* narrower than a laptop: the same order, left-aligned, at its natural height */
-        @media (max-width: 1023px) {
-            .hero .band-inner { justify-items: start; text-align: left; min-height: 0; padding: 36px 22px; }
-            .hero h1 { font-size: clamp(38px, 9.8vw, 84px); }
-            .hero .subs { justify-content: flex-start; margin-top: 20px; }
-            .hero .lede { margin-top: 20px; }
-            .hero .actions { width: 100%; }
-            .hero .actions .btn { width: 100%; justify-content: center; text-align: center; }
-            .hero .spec { margin-top: 16px; }
-        }
-        @media (max-width: 640px) {
-            body { font-size: 17px; }
-        }
-
-        .product { margin: 8px 0 22px; }
-        .frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--hairline-2); background: var(--cream-bright); box-shadow: 0 2px 4px rgb(90 60 20 / 0.04), 0 18px 40px -20px rgb(90 60 20 / 0.22); }
-        .frame img { display: block; width: 100%; height: auto; }
-        .product figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-soft); max-width: 60em; }
-
-        .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 4vw, 48px); }
-        .list { list-style: none; margin-top: 10px; }
-        .list li { padding: 12px 0; border-top: 1px solid var(--hairline); }
-        .list li:first-child { border-top: 0; padding-top: 4px; }
-        .list li p { color: var(--ink-soft); font-size: 16px; }
-        @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
-
-        .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-        .addons-title { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--hairline); font-size: 20px; }
-        .services { list-style: none; margin-top: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-        .services li { padding: 16px 18px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--paper); font-size: 15px; color: var(--ink-soft); display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; }
-        .services h4 { font-size: 16px; display: flex; justify-content: space-between; gap: 8px; margin: 0; }
-        .services h4 span { font-weight: 500; color: var(--ink-soft); white-space: nowrap; }
-        .services .byo { padding-top: 10px; border-top: 1px solid var(--hairline); color: var(--ink); }
-        .services .byo strong { font-weight: 600; }
-        @media (max-width: 1000px) { .services { grid-template-columns: repeat(2, 1fr); } }
-        @media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
-    </style>
 </head>
 <body class="sun both">
     <div class="ground-sunrise" aria-hidden="true"></div>
@@ -152,6 +86,7 @@
                 <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="[[i18n:site.chrome.solstonehome]]" width="125" height="32"></a>
                 <nav class="site-nav" aria-label="[[i18n:site.chrome.main]]">
                     <a href="/download">[[i18n:site.chrome.download]]</a>
+                    <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
                     <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
@@ -164,6 +99,7 @@
                         <summary>[[i18n:site.chrome.menu]]</summary>
                         <nav aria-label="[[i18n:site.chrome.main]]">
                             <a href="/download">[[i18n:site.chrome.download]]</a>
+                            <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                             <a href="/features">[[i18n:site.n404.features]]</a>
                             <a href="/tech">[[i18n:site.chrome.tech]]</a>
                             <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
@@ -178,106 +114,152 @@
 
             <section class="band wrap hero" aria-labelledby="hero-title">
                 <div class="band-inner">
-                        <h1 id="hero-title">[[i18n:site.index.thejournalyouvealways]]</h1>
-                        <p class="subs"><span>[[i18n:site.index.alwayslocal]]</span> <span><a href="https://github.com/solpbc">[[i18n:site.index.n100opensource]]</a></span> <span>[[i18n:site.index.onlyyours]]</span></p>
-                        <p class="lede">[[i18n:site.index.yourowndevicesdothe]]</p>
-                        <div class="actions">
-                            <a class="btn btn-primary" href="/install">[[i18n:site.chrome.getstarted]]</a>
+                    <h1 id="hero-title">[[i18n:site.index.thejournalyouvealways]]</h1>
+                    <p class="subs"><span>[[i18n:site.index.alwayslocal]]</span> <span><a href="https://github.com/solpbc">[[i18n:site.index.n100opensource]]</a></span> <span>[[i18n:site.index.onlyyours]]</span></p>
+                    <p class="lede">[[i18n:site.index.yourowndevicesdothe]]</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="/install">[[i18n:site.chrome.getstarted]]</a>
+                        <a class="btn btn-secondary" href="#william">[[i18n:site.home.readajournalfirst]]</a>
+                    </div>
+                    <p class="spec">[[i18n:site.pageindex.freeandopensourceyourjournallives]]</p>
+
+                    <div class="makes" data-makes>
+                        <p class="makes-head">[[i18n:site.home.makeshead]]</p>
+                        <p class="makes-sub">[[i18n:site.home.makessub]]</p>
+                        <div class="makes-tabs" role="tablist" aria-label="[[i18n:site.home.makestabslabel]]">
+                            <button type="button" class="makes-tab" role="tab" id="tab-day" aria-controls="panel-day" aria-selected="true" tabindex="0" data-open-href="/gallery/items/tuesday-before-light/" data-open-label="[[i18n:site.home.openrealthing]]">[[i18n:site.home.tabday]]</button>
+                            <button type="button" class="makes-tab" role="tab" id="tab-week" aria-controls="panel-week" aria-selected="false" tabindex="-1" data-open-href="/gallery/items/apart-not-untied/" data-open-label="[[i18n:site.home.openrealthing]]">[[i18n:site.home.tabweek]]</button>
+                            <button type="button" class="makes-tab" role="tab" id="tab-people" aria-controls="panel-people" aria-selected="false" tabindex="-1" data-open-href="/gallery/items/people-constellation/" data-open-label="[[i18n:site.home.openrealthing]]">[[i18n:site.home.tabpeople]]</button>
+                            <button type="button" class="makes-tab" role="tab" id="tab-places" aria-controls="panel-places" aria-selected="false" tabindex="-1" data-open-href="/gallery/items/atlas-where-i-spent-2025/" data-open-label="[[i18n:site.home.openrealthing]]">[[i18n:site.home.tabplaces]]</button>
+                            <button type="button" class="makes-tab" role="tab" id="tab-photos" aria-controls="panel-photos" aria-selected="false" tabindex="-1" data-open-href="/gallery/items/year-in-photos/" data-open-label="[[i18n:site.home.watchitplay]]">[[i18n:site.home.tabphotos]]</button>
+                            <button type="button" class="makes-tab" role="tab" id="tab-portrait" aria-controls="panel-portrait" aria-selected="false" tabindex="-1" data-open-href="/gallery/items/portrait-of-the-year/claude.html" data-open-label="[[i18n:site.home.openrealthing]]">[[i18n:site.home.tabportrait]]</button>
                         </div>
-                        <p class="spec">[[i18n:site.pageindex.freeandopensourceyourjournallives]]</p>
-                </div>
-            </section>
-
-            <section class="band wrap" id="how" aria-labelledby="how-title">
-<div class="band-inner">
-<h2 id="how-title">[[i18n:site.index.howyourjournalworks]]</h2>
-<div class="sf" data-sf>
-<div class="sf-tabs" role="tablist" aria-label="[[i18n:site.index.howyourjournalworksin]]">
-<button class="sf-tab" role="tab" id="sf-tab-journal" aria-controls="sf-journal" aria-selected="false" tabindex="-1">[[i18n:site.index.n1yourdays]]</button>
-<button class="sf-tab" role="tab" id="sf-tab-share" aria-controls="sf-share" aria-selected="false" tabindex="-1">[[i18n:site.index.n2whatgoesin]]</button>
-<button class="sf-tab" role="tab" id="sf-tab-agents" aria-controls="sf-agents" aria-selected="false" tabindex="-1">[[i18n:site.index.n3youragents]]</button>
-</div>
-<noscript><style>.sf-panel[hidden] { display: block; }</style></noscript>
-<div class="sf-stage">
-<button type="button" class="sf-arrow sf-prev" data-sf-step="-1" aria-label="[[i18n:site.index.previouspart]]"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button type="button" class="sf-arrow sf-next" data-sf-step="1" aria-label="[[i18n:site.index.nextpart]]"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
-<div class="sf-panel" role="tabpanel" id="sf-journal" aria-labelledby="sf-tab-journal">
-<h3>[[i18n:site.index.yourdays]]</h3><p class="sf-lead">[[i18n:site.index.readbackanydaywhat]]</p>
-<figure class="sf-shot" id="sf-shot-activities"><div class="sf-wide"><div class="sf-laptop-wrap"><div class="sf-dev sf-laptop"><picture><source media="(prefers-color-scheme: dark)" srcset="/static/surfaces/img/activities-dark-1000.webp?v=6ec3cc5ba7 1000w, /static/surfaces/img/activities-dark-1830.webp?v=db57bcca60 1830w" sizes="(max-width: 1120px) 88vw, 960px"><img src="/static/surfaces/img/activities-1000.webp?v=8eb3a545dd" srcset="/static/surfaces/img/activities-1000.webp?v=8eb3a545dd 1000w, /static/surfaces/img/activities-1830.webp?v=26b3924d00 1830w" sizes="(max-width: 1120px) 88vw, 960px" width="1000" height="691" loading="lazy" class="sf-fade-left" decoding="async" alt="[[i18n:site.index.adaysactivitieswiththeafternoonofthe]]"></picture></div></div></div><div class="sf-narrow"><div class="sf-dev sf-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/static/surfaces/img/activities-narrow-dark-560.webp?v=44777adc91 560w, /static/surfaces/img/activities-narrow-dark-840.webp?v=be1dca9290 840w" sizes="280px"><img src="/static/surfaces/img/activities-narrow-560.webp?v=0d8647c6c4" srcset="/static/surfaces/img/activities-narrow-560.webp?v=0d8647c6c4 560w, /static/surfaces/img/activities-narrow-840.webp?v=0b50e98d23 840w" sizes="280px" width="560" height="1212" loading="lazy" decoding="async" alt="[[i18n:site.index.adaysactivitieswiththeafternoonofthe]]"></picture></div></div></figure>
-<p class="sf-source">[[i18n:site.featuresevidence.fromademojournalwewrotea]]</p></div>
-<div class="sf-panel" role="tabpanel" id="sf-share" aria-labelledby="sf-tab-share" hidden>
-<h3>[[i18n:site.index.whatgoesin]]</h3><p class="sf-lead">[[i18n:site.index.oneachofyourown]]</p><div class="sf-row">
-<figure class="sf-item" data-w="watch"><div class="sf-dev sf-watch"><picture><img src="/static/surfaces/img/watch-240.webp?v=7569e9f412" srcset="/static/surfaces/img/watch-240.webp?v=7569e9f412 240w, /static/surfaces/img/watch-422.webp?v=98579fd329 422w" sizes="112px" width="240" height="292" loading="lazy" decoding="async" alt="[[i18n:site.index.solstoneonanapplewatch]]"></picture><span class="sf-crown" aria-hidden="true"></span></div><figcaption><a class="sf-go" href="/mobile">[[i18n:site.index.applewatch]]</a></figcaption></figure>
-<figure class="sf-item" data-w="phone"><div class="sf-dev sf-phone"><picture><img src="/static/surfaces/img/iphone-400.webp?v=459e7179d8" srcset="/static/surfaces/img/iphone-400.webp?v=459e7179d8 400w, /static/surfaces/img/iphone-800.webp?v=1aa9677d44 800w" sizes="190px" width="400" height="869" loading="lazy" decoding="async" alt="[[i18n:site.index.solstoneonaniphonegoodafternoonaudio]]"></picture></div><figcaption><a class="sf-go" href="/mobile">[[i18n:site.featuresdevices.iphone]]</a></figcaption></figure>
-<figure class="sf-item" data-w="phone"><div class="sf-dev sf-phone"><picture><img src="/static/surfaces/img/android-400.webp?v=31252aa139" srcset="/static/surfaces/img/android-400.webp?v=31252aa139 400w, /static/surfaces/img/android-800.webp?v=1fa90b3229 800w" sizes="190px" width="400" height="867" loading="lazy" decoding="async" alt="[[i18n:site.index.solstoneonanandroidphone]]"></picture></div><figcaption><a class="sf-go" href="/mobile">[[i18n:site.pageinstall.android]]</a></figcaption></figure>
-<figure class="sf-item" data-w="menu"><div class="sf-dev sf-menu"><picture><img src="/static/surfaces/img/mac-220.webp?v=b80cdcce24" srcset="/static/surfaces/img/mac-220.webp?v=b80cdcce24 220w, /static/surfaces/img/mac-220.webp?v=b80cdcce24 220w" sizes="230px" width="220" height="246" loading="lazy" decoding="async" alt="[[i18n:site.index.thesolstonemenuona]]"></picture></div><figcaption><a class="sf-go" href="/download/mac">[[i18n:site.pagedownload.mac]]</a></figcaption></figure>
-<figure class="sf-item" data-w="window"><div class="sf-dev sf-window"><picture><img src="/static/surfaces/img/windows-760.webp?v=574aadd80f" srcset="/static/surfaces/img/windows-760.webp?v=574aadd80f 760w, /static/surfaces/img/windows-1024.webp?v=0d7a37b47d 1024w" sizes="380px" width="760" height="470" loading="lazy" decoding="async" alt="[[i18n:site.featuresdevices.solstoneonwindowsgoodeveningscreenon]]"></picture></div><figcaption><a class="sf-go" href="/download/windows">[[i18n:site.pagedownload.windows]]</a></figcaption></figure>
-</div>
-<p class="sf-source">[[i18n:site.index.thesolstoneapponeachdevicefrom]]</p></div>
-<div class="sf-panel" role="tabpanel" id="sf-agents" aria-labelledby="sf-tab-agents" hidden>
-<h3>[[i18n:site.features.youragents]]</h3><p class="sf-lead">[[i18n:site.index.youcansafelyletan]]</p>
-<div class="sf-agent">
-<figure class="sf-qa"><figcaption class="sf-who">[[i18n:site.pageintegrate.claudecode]]</figcaption><dl>
-<dt>[[i18n:site.pageindex.asked]]</dt><dd>[[i18n:site.index.howwerethingsbetweenanneandme]]</dd>
-<dt>[[i18n:site.pageindex.answered]]</dt><dd><p>[[i18n:site.index.overallitwentwellthoughnotsmoothly]]</p><p class="sf-h">[[i18n:site.index.springthequestionyoudodged]]</p><ul><li>[[i18n:site.index.on31marchathomeyoupassedonmistress]]</li><li>[[i18n:site.index.on5aprilmoneyyoudplannedtobring]]</li><li>[[i18n:site.index.on5aprilatthebrooksheaskedislondon]]</li></ul></dd></dl>
-<details><summary>[[i18n:site.index.thewholeansweraasitcameback]]</summary><div class="sf-full"><p>[[i18n:site.index.overallitwentwellthoughnotsmoothly]]</p><p class="sf-h">[[i18n:site.index.springthequestionyoudodged]]</p><ul><li>[[i18n:site.index.on31marchathomeyoupassedonmistress]]</li><li>[[i18n:site.index.on5aprilmoneyyoudplannedtobring]]</li><li>[[i18n:site.index.on5aprilatthebrooksheaskedislondon]]</li></ul><p class="sf-h">[[i18n:site.index.augustthreeweekshomeandthehouse]]</p><ul><li>[[i18n:site.index.on31julyyouwalkedhomebecauseahorse]]</li><li>[[i18n:site.index.on8augustdontpromisemeahousewill]]</li><li>[[i18n:site.index.on10augustthewalktoshotteryyou]]</li><li>[[i18n:site.index.on16augustoutsidethebighouseyou]]</li><li>[[i18n:site.index.on18augustatthedoorasyouleftmend]]</li></ul><p class="sf-h">[[i18n:site.index.autumnandwinterbyletter]]</p><ul><li>[[i18n:site.index.on31augustyoucrossedoutthreeopenings]]</li><li>[[i18n:site.index.on11septemberherreplywaswarmihad]]</li><li>[[i18n:site.index.on16novemberyouagreedtohowshehad]]</li><li>[[i18n:site.index.christmasworkkeptyouinlondon]]</li><li>[[i18n:site.index.on30decemberyouaskedmeathingat]]</li></ul><p>[[i18n:site.index.overallmoneyandyourtimeinlondon]]</p></div></details>
-</figure>
-<figure class="sf-record" style="margin:0"><h4>[[i18n:site.index.whatyourjournalrecorded]]</h4>
-<div class="sf-dev sf-window"><picture><source media="(prefers-color-scheme: dark)" srcset="/static/surfaces/img/record-dark-900.webp?v=281241d04d 900w, /static/surfaces/img/record-dark-1600.webp?v=716405760a 1600w" sizes="(max-width: 900px) 88vw, 600px"><img src="/static/surfaces/img/record-900.webp?v=c416778b42" srcset="/static/surfaces/img/record-900.webp?v=c416778b42 900w, /static/surfaces/img/record-1600.webp?v=9ccc90745f 1600w" sizes="(max-width: 900px) 88vw, 600px" width="900" height="1459" loading="lazy" decoding="async" alt="[[i18n:site.index.theactivitypagewithclaudecodesfourteen]]"></picture></div></figure>
-</div>
-<p class="sf-source">[[i18n:site.index.weaskedclaudecodethisonceand]]</p>
-</div>
-</div></div></div></section>
-
-            <section class="band wrap" aria-labelledby="get-title">
-                <div class="band-inner two">
-                    <div>
-                        <h2 id="get-title">[[i18n:site.pageindex.whatyouget]]</h2>
-                        <ul class="list">
-                            <li><h3>[[i18n:site.pageindex.thepeopleandprojectsinyourdays]]</h3><p>[[i18n:site.pageindex.rememberedacrossdayswiththemomentsthat]]</p></li>
-                            <li><h3>[[i18n:site.pageindex.yourmeetingstranscribed]]</h3><p>[[i18n:site.pageindex.onyourcomputerbydefaultonceyou]]</p></li>
-                            <li><h3>[[i18n:site.pageindex.adailybriefing]]</h3><p>[[i18n:site.pageindex.alookbackatyesterdaywrittenfrom]]</p></li>
-                            <li><h3>[[i18n:site.pageindex.searchacrossallofit]]</h3><p>[[i18n:site.pageindex.fromthecommandlineorfromyour]]</p></li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h2>[[i18n:site.pageindex.whatyouragentsget]]</h2>
-                        <p>[[i18n:site.pageindex.theagentsyoualreadyusecanwork]]</p>
-                        <ul class="list">
-                            <li><h3>[[i18n:site.pageindex.onthesamecomputer]]</h3><p>[[i18n:site.pageindex.alocalconnectionforanyagentthat]]</p></li>
-                            <li><h3>[[i18n:site.chrome.onyourwifiorvpn]]</h3><p>[[i18n:site.pageindex.pairanagentwithacodefrom]]</p></li>
-                            <li><h3>[[i18n:site.pageindex.fromanywhere]]</h3><p>[[i18n:site.pageindex.throughatunnelofyourownor]]</p></li>
-                        </ul>
-                        <p class="more"><a class="btn-text" href="/install#agents">[[i18n:site.pageindex.connectyouragent]]</a></p>
+                        <noscript><style>.makes-panel[hidden] { display: block; margin-top: 14px; }</style></noscript>
+                        <div class="makes-stage">
+                            <div class="makes-panel" role="tabpanel" id="panel-day" aria-labelledby="tab-day">
+                                <figure class="makes-frame"><img src="/static/home/hero-day-1600.webp?v=4c7df50891" srcset="/static/home/hero-day-960.webp?v=4edb417038 960w, /static/home/hero-day-1600.webp?v=4c7df50891 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" fetchpriority="high" decoding="async" alt="[[i18n:site.home.altday]]"></figure>
+                            </div>
+                            <div class="makes-panel" role="tabpanel" id="panel-week" aria-labelledby="tab-week" hidden>
+                                <figure class="makes-frame"><img src="/static/home/hero-week-1600.webp?v=36ff168bd0" srcset="/static/home/hero-week-960.webp?v=106bba1664 960w, /static/home/hero-week-1600.webp?v=36ff168bd0 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" loading="lazy" decoding="async" alt="[[i18n:site.home.altweek]]"></figure>
+                            </div>
+                            <div class="makes-panel" role="tabpanel" id="panel-people" aria-labelledby="tab-people" hidden>
+                                <figure class="makes-frame"><img src="/static/home/hero-people-1600.webp?v=4959296b6a" srcset="/static/home/hero-people-960.webp?v=667507b959 960w, /static/home/hero-people-1600.webp?v=4959296b6a 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" loading="lazy" decoding="async" alt="[[i18n:site.home.altpeople]]"></figure>
+                            </div>
+                            <div class="makes-panel" role="tabpanel" id="panel-places" aria-labelledby="tab-places" hidden>
+                                <figure class="makes-frame"><img src="/static/home/hero-places-1600.webp?v=8c4c0e0159" srcset="/static/home/hero-places-960.webp?v=265454e664 960w, /static/home/hero-places-1600.webp?v=8c4c0e0159 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" loading="lazy" decoding="async" alt="[[i18n:site.home.altplaces]]"></figure>
+                            </div>
+                            <div class="makes-panel" role="tabpanel" id="panel-photos" aria-labelledby="tab-photos" hidden>
+                                <figure class="makes-frame"><img src="/static/home/hero-photos-1600.webp?v=cccf9369ed" srcset="/static/home/hero-photos-960.webp?v=c598772ebe 960w, /static/home/hero-photos-1600.webp?v=cccf9369ed 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" loading="lazy" decoding="async" alt="[[i18n:site.home.altphotos]]"></figure>
+                            </div>
+                            <div class="makes-panel" role="tabpanel" id="panel-portrait" aria-labelledby="tab-portrait" hidden>
+                                <figure class="makes-frame"><img src="/static/home/hero-portrait-1600.webp?v=6d8eeb4852" srcset="/static/home/hero-portrait-960.webp?v=9a45cfabea 960w, /static/home/hero-portrait-1600.webp?v=6d8eeb4852 1600w" sizes="(max-width: 1020px) 92vw, 960px" width="1600" height="1000" loading="lazy" decoding="async" alt="[[i18n:site.home.altportrait]]"></figure>
+                            </div>
+                        </div>
+                        <div class="makes-links">
+                            <a class="btn-text" data-makes-open href="/gallery/items/tuesday-before-light/">[[i18n:site.home.openrealthing]]</a>
+                            <a class="btn-text" href="/gallery">[[i18n:site.home.seegallery]]</a>
+                        </div>
                     </div>
                 </div>
             </section>
 
-            <section class="band wrap" aria-label="[[i18n:site.pageindex.yoursbystructureandopensource]]">
+            <section class="band wrap steps-band" aria-labelledby="steps-title">
                 <div class="band-inner">
-                    <div class="two">
-                        <div>
-                            <h2 id="yours-title">[[i18n:site.pageindex.yoursbystructure]]</h2>
-                            <p>[[i18n:site.pageindex.yourjournalkeepstheoriginalsinopen]]</p>
-                            <p>[[i18n:site.pageindex.solpbccantsellorlicense]]</p>
-                            <p>[[i18n:site.pageindex.theresnotelemetrynoanalyticsvendor]]</p>
-                        </div>
-                        <div id="open-source">
-                            <h2 id="open-title">[[i18n:site.chrome.opensource]]</h2>
-                            <p>[[i18n:site.index.solstoneisopensourceandfreeall]]</p>
-                            <p>[[i18n:site.pageindex.youdonthavetotakeour]]</p>
-                            <p class="links"><a class="btn btn-secondary" href="https://github.com/solpbc">[[i18n:site.index.readthecode]]</a> <a class="btn btn-secondary" href="https://trust.solstone.app">[[i18n:site.index.checkitsours]]</a></p>
+                    <h2 id="steps-title">[[i18n:site.home.itwritesitself]]</h2>
+                    <ol class="steps">
+                        <li class="step">
+                            <h3><span class="step-num">1.</span> [[i18n:site.home.step1head]]</h3>
+                            <p>[[i18n:site.home.step1body]]</p>
+                            <div class="step-vis">
+                                <table class="os-mini">
+                                    <tr><th scope="row">[[i18n:site.pagedownload.mac]]</th><td>[[i18n:site.home.step1mac]]</td></tr>
+                                    <tr><th scope="row">[[i18n:site.pagedownload.windows]]</th><td>[[i18n:site.home.step1win]]</td></tr>
+                                    <tr><th scope="row">[[i18n:site.pagedownload.linux]]</th><td>[[i18n:site.home.step1linux]]</td></tr>
+                                </table>
+                            </div>
+                        </li>
+                        <li class="step">
+                            <h3><span class="step-num">2.</span> [[i18n:site.home.step2head]]</h3>
+                            <p>[[i18n:site.home.step2body]]</p>
+                            <figure class="step-vis">
+                                <img src="/static/home/step-switches-694.webp?v=8da9803778" width="694" height="460" loading="lazy" decoding="async" alt="[[i18n:site.home.step2alt]]">
+                            </figure>
+                        </li>
+                        <li class="step">
+                            <h3><span class="step-num">3.</span> [[i18n:site.home.step3head]]</h3>
+                            <p>[[i18n:site.home.step3body]]</p>
+                            <figure class="step-vis">
+                                <picture>
+                                    <source media="(prefers-color-scheme: dark)" srcset="/static/home/step-day-dark-696.webp?v=ce79cd6655">
+                                    <img src="/static/home/step-day-light-696.webp?v=1990c989ff" width="696" height="724" loading="lazy" decoding="async" alt="[[i18n:site.home.step3alt]]">
+                                </picture>
+                            </figure>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="band wrap check-band" aria-labelledby="yours-title">
+                <div class="band-inner">
+                    <h2 id="yours-title">[[i18n:site.pageindex.yoursbystructure]]</h2>
+                    <p class="lede">[[i18n:site.home.checklede]]</p>
+                    <table class="check-table">
+                        <thead>
+                            <tr><th scope="col">[[i18n:site.home.coltrue]]</th><th scope="col">[[i18n:site.home.colcheck]]</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>[[i18n:site.home.r1true]]</td><td>[[i18n:site.home.r1check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r2true]]</td><td>[[i18n:site.home.r2check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r3true]]</td><td>[[i18n:site.home.r3check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r4true]]</td><td>[[i18n:site.home.r4check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r5true]]</td><td>[[i18n:site.home.r5check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r6true]]</td><td>[[i18n:site.home.r6check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r7true]]</td><td>[[i18n:site.home.r7check]]</td></tr>
+                            <tr><td>[[i18n:site.home.r8true]]</td><td>[[i18n:site.home.r8check]]</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="band wrap william-band" id="william" aria-labelledby="william-title">
+                <div class="band-inner william-grid">
+                    <div class="william-copy">
+                        <h2 id="william-title">[[i18n:site.home.williamhead]]</h2>
+                        <p>[[i18n:site.home.williambody]]</p>
+                        <div class="actions">
+                            <a class="btn btn-secondary" href="https://williams-journal.org">[[i18n:site.home.williamcta]]</a>
                         </div>
                     </div>
-                    <h3 class="addons-title">[[i18n:site.pageindex.optionalservices]]</h3>
-                    <p class="prose">[[i18n:site.pageindex.solpbcrunsafewservicesif]]</p>
-                    <ul class="services">
-                        <li><h4>[[i18n:site.pageindex.privatenetwork20yr]]</h4><p>[[i18n:site.pageindex.reachyourjournalfromyourphonefrom]]</p><p class="byo">[[i18n:site.pageindex.oryourownyourwifioryour]]</p></li>
-                        <li><h4>[[i18n:site.pageindex.encryptedbackup48yr]]</h4><p>[[i18n:site.pageindex.acopyofyourjournalencryptedbefore]]</p><p class="byo">[[i18n:site.pageindex.oryourownanystoragebucketyou]]</p></li>
-                        <li><h4>[[i18n:site.pageindex.solstoneme5yr]]</h4><p>[[i18n:site.pageindex.anaddressforyourjournalsoan]]</p><p class="byo">[[i18n:site.pageindex.oryourownatunnelthatonly]]</p></li>
-                        <li><h4>[[i18n:site.pageindex.confidentialprocessing96yr]]</h4><p>[[i18n:site.pageindex.thinkingoffyourdeviceonconfidentialhardware]]</p><p class="byo">[[i18n:site.pageindex.oryourownamodelonyour]]</p></li>
+                    <figure class="william-shot">
+                        <picture>
+                            <source media="(prefers-color-scheme: dark)" srcset="/static/home/william-reader-dark-960.webp?v=b6d8f66742 960w, /static/home/william-reader-dark-1600.webp?v=b1f298bb21 1600w" sizes="(max-width: 860px) 92vw, 560px">
+                            <img src="/static/home/william-reader-light-1600.webp?v=a88cc59e10" srcset="/static/home/william-reader-light-960.webp?v=52d4813a64 960w, /static/home/william-reader-light-1600.webp?v=a88cc59e10 1600w" sizes="(max-width: 860px) 92vw, 560px" width="1600" height="1013" loading="lazy" decoding="async" alt="[[i18n:site.home.williamalt]]">
+                        </picture>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="band wrap close-band" aria-labelledby="close-title">
+                <div class="band-inner">
+                    <h2 id="close-title">[[i18n:site.home.closehead]]</h2>
+                    <p class="lede">[[i18n:site.home.closelede]]</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="/install">[[i18n:site.chrome.getstarted]]</a>
+                        <a class="btn btn-secondary" href="#william">[[i18n:site.home.readajournalfirst]]</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band wrap get-band" aria-labelledby="get-title">
+                <div class="band-inner">
+                    <h2 id="get-title">[[i18n:site.pageindex.whatyouget]]</h2>
+                    <ul class="list">
+                        <li><h3>[[i18n:site.pageindex.thepeopleandprojectsinyourdays]]</h3><p>[[i18n:site.pageindex.rememberedacrossdayswiththemomentsthat]]</p></li>
+                        <li><h3>[[i18n:site.pageindex.yourmeetingstranscribed]]</h3><p>[[i18n:site.pageindex.onyourcomputerbydefaultonceyou]]</p></li>
+                        <li><h3>[[i18n:site.pageindex.adailybriefing]]</h3><p>[[i18n:site.pageindex.alookbackatyesterdaywrittenfrom]]</p></li>
+                        <li><h3>[[i18n:site.pageindex.searchacrossallofit]]</h3><p>[[i18n:site.pageindex.fromthecommandlineorfromyour]]</p></li>
                     </ul>
-                    <p class="more"><a class="btn-text" href="https://services.solstone.app">[[i18n:site.pageindex.seetheservices]]</a></p>
+                    <p class="more"><a class="btn-text" href="/integrate">[[i18n:site.pageindex.connectyouragent]]</a></p>
                 </div>
             </section>
 
@@ -296,6 +278,7 @@
                 <nav aria-label="[[i18n:site.chrome.footer]]">
                     <a href="/download">[[i18n:site.chrome.download]]</a>
                     <a href="/mobile">[[i18n:site.n404.mobile]]</a>
+                    <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
                     <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="/integrate">[[i18n:site.chrome.integrate]]</a>
@@ -313,6 +296,6 @@
     </div>
     <script src="/static/site.js?v=21a0ea4d62" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
-    <script src="/static/surfaces/surfaces.js?v=3aea8e25fa" defer></script>
+    <script src="/static/home/home.js?v=62243d6f98" defer></script>
 </body>
 </html>

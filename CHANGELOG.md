@@ -4,6 +4,9 @@
 
 ### added
 
+- the home page now shows six examples made by AI agents from William Shakespeare's public demo journal with links to open each one, three steps for how the journal works, and a checkable structure table linking to solstone.app/features and the source code.
+- a "gallery" link joins the top bar and footer, opening solstone.app/gallery with examples made from William's demo journal and the raw prompts as run.
+- solstone.app/features adds per-source switches and the agent request record, along with screenshots for those, the journal folder, and excluded apps and websites.
 - solstone.app/features shows what makes solstone different, with screens from a public demo journal, and lists every capability with where it runs today. it links to pages on how what happened stays apart from what was inferred, on how your devices sync with your journal, and on how each device handles your screen, sound, pairing and the rest.
 - each capability on solstone.app/features has its own link, the devices it works on link to where you get each app, and related capabilities and pages link to each other.
 - a "features" link takes the place of "mobile" in the top bar. the page for phones and tablets is still at solstone.app/mobile, linked from the download page.

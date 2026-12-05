@@ -1,7 +1,6 @@
-// /gallery: unlinked launch invariants, zero third-party asset loads, all 23 keepers resolve cleanly.
+// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 30 hosted items and downloads stay noindex with zero external loads.
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { join } from "node:path";
 import test from "node:test";
 
 const root = new URL("../", import.meta.url);
@@ -18,27 +17,24 @@ function walkFiles(dirUrl) {
   return out;
 }
 
-test("/gallery stays unlinked: noindex, no canonical, no inbound link, no sitemap, llms.txt or robots.txt entry", () => {
-  assert.match(page, /<meta name="robots" content="noindex">/);
-  assert.doesNotMatch(page, /rel="canonical"/);
-  assert.match(read("public/_headers"), /\/gallery\/\*\n\s+X-Robots-Tag: noindex/);
+test("/gallery is indexable, canonical, and linked from sitemap, llms.txt, header nav, and footer while /gallery/items/* stays noindex", () => {
+  assert.doesNotMatch(page, /<meta name="robots" content="noindex">/i);
+  assert.match(page, /<link rel="canonical" href="https:\/\/solstone\.app\/gallery">/);
+  assert.match(read("public/_headers"), /\/gallery\/items\/\*\n\s+X-Robots-Tag: noindex/);
+  assert.doesNotMatch(read("public/_headers"), /^\/gallery\/\*\n\s+X-Robots-Tag: noindex/m);
 
-  const files = [
-    ...readdirSync(new URL("public/", root))
-      .filter((f) => /\.(html|md|txt|xml)$/.test(f) && f !== "gallery.html")
-      .map((f) => `public/${f}`),
-    ...readdirSync(new URL("public/brand/", root))
-      .filter((f) => /\.(html|md)$/.test(f))
-      .map((f) => `public/brand/${f}`),
-    ...readdirSync(new URL("public/features/", root))
-      .filter((f) => /\.(html|md)$/.test(f))
-      .map((f) => `public/features/${f}`),
-    "releases.js",
-    "worker.js",
-    "scripts/gen-sitemap.mjs",
-  ];
-  for (const p of files) {
-    assert.doesNotMatch(read(p), /\/gallery\b/, `${p} mentions /gallery`);
+  assert.match(read("scripts/gen-sitemap.mjs"), /\["\/gallery", "public\/gallery\.html"\]/);
+  assert.match(read("public/sitemap.xml"), /<loc>https:\/\/solstone\.app\/gallery<\/loc>/);
+  assert.match(read("public/llms.txt"), /\(https:\/\/solstone\.app\/gallery\)/);
+
+  for (const p of ["public/index.html", "public/download.html", "public/features.html", "public/gallery.html", "public/brand.html", "releases.js"]) {
+    const html = read(p);
+    const header = html.split('<header class="site-header">')[1]?.split("</header>")[0];
+    const footer = html.split('<footer class="site-footer">')[1];
+    assert.ok(header, p);
+    assert.ok(footer, p);
+    assert.match(header, /href="\/gallery"/, p);
+    assert.match(footer, /href="\/gallery"/, p);
   }
 });
 
@@ -73,17 +69,16 @@ test("all 23 gallery entries, thumbnails, downloads, and interactive links resol
   }
 });
 
-test("/gallery and every hosted gallery HTML item load nothing from another origin and carry noindex with zero sealed j# links", () => {
-  const htmlFiles = [
-    new URL("public/gallery.html", root),
-    ...walkFiles(new URL("public/gallery/items/", root)).filter((u) => u.pathname.endsWith(".html")),
-  ];
-  assert.ok(htmlFiles.length >= 30, `expected >=30 HTML files, got ${htmlFiles.length}`);
+test("/gallery and every hosted gallery HTML item load nothing from another origin, and every item carries noindex with zero sealed j# links", () => {
+  const itemHtmlFiles = walkFiles(new URL("public/gallery/items/", root)).filter((u) => u.pathname.endsWith(".html"));
+  assert.ok(itemHtmlFiles.length >= 29, `expected >=29 item HTML files, got ${itemHtmlFiles.length}`);
 
-  for (const fileUrl of htmlFiles) {
+  for (const fileUrl of [new URL("public/gallery.html", root), ...itemHtmlFiles]) {
     const html = readFileSync(fileUrl, "utf8");
     const rel = fileUrl.pathname.split("/public/")[1];
-    assert.match(html, /<meta name="robots" content="noindex">/i, `${rel} missing noindex`);
+    if (rel.startsWith("gallery/items/")) {
+      assert.match(html, /<meta name="robots" content="noindex">/i, `${rel} missing noindex`);
+    }
     assert.doesNotMatch(html, /go\.solstone\.app\/j#/, `${rel} has residual go.solstone.app/j# link`);
 
     const loads = [

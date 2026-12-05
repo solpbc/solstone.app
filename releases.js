@@ -91,6 +91,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                 <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="[[i18n:site.chrome.solstonehome]]" width="125" height="32"></a>
                 <nav class="site-nav" aria-label="[[i18n:site.chrome.main]]">
                     <a href="/download">[[i18n:site.chrome.download]]</a>
+                    <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
                     <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
@@ -103,6 +104,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                         <summary>[[i18n:site.chrome.menu]]</summary>
                         <nav aria-label="[[i18n:site.chrome.main]]">
                             <a href="/download">[[i18n:site.chrome.download]]</a>
+                            <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                             <a href="/features">[[i18n:site.n404.features]]</a>
                             <a href="/tech">[[i18n:site.chrome.tech]]</a>
                             <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
@@ -142,6 +144,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
                 <nav aria-label="[[i18n:site.chrome.footer]]">
                     <a href="/download">[[i18n:site.chrome.download]]</a>
                     <a href="/mobile">[[i18n:site.n404.mobile]]</a>
+                    <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
                     <a href="/tech">[[i18n:site.chrome.tech]]</a>
                     <a href="/integrate">[[i18n:site.chrome.integrate]]</a>

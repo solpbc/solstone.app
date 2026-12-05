@@ -13,6 +13,7 @@ the project is maintained by sol pbc (https://solpbc.org), a colorado public ben
 ## Docs
 
 - [Get started](https://solstone.app/install): every platform, from installing your journal to connecting your agent
+- [Gallery](https://solstone.app/gallery): things AI agents built from William Shakespeare's public demo journal, with the raw prompts as run
 - [Features](https://solstone.app/features): what solstone does, with screens from a public demo journal, and every capability with where it runs today
 - [Tech](https://solstone.app/tech): how solstone works: interactive custody receipts, local perception instruments, and a full trace of one moment from William Shakespeare's public demo journal
 - [Integrate](https://solstone.app/integrate): connecting an agent over MCP or building an integration: every tool, what the owner controls, sign-in, limits, and links to the MCP server source

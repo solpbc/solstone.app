@@ -1,0 +1,28 @@
+{
+  "description": "Website copy.",
+  "context": "index.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 237,
+  "source_revision": "e0a4e7c895d5240d5538f8790518d08f2ff668cbf2cc32aee9dc949f40a4694a",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "Claude"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "ChatGPT"
+    }
+  ]
+}

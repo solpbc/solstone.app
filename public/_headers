@@ -29,5 +29,5 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
 
-/gallery/*
+/gallery/items/*
   X-Robots-Tag: noindex
