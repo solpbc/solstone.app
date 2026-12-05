@@ -1,0 +1,16 @@
+{
+  "description": "Builder attribution for gallery item #22.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "7c15d8694fddaa74643ca14e9e0a2b2e1b4ceb831d78b088e0f610a59b51cce2",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Plural noun for filtered category count.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "296a81bdf93c4a31b984881e4567a988d3100a202f92c0a816fe89938b464326",
+  "risk": "routine",
+  "auto_merge": true
+}

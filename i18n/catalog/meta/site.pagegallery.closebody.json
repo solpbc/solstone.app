@@ -1,0 +1,16 @@
+{
+  "description": "Gallery closing band body.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 215,
+  "source_revision": "b9772aa1c28f26b3cd08238eb8788f4a5c3a9f2876003d0fa9c7cd2da08dbbf2",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Prefix before William Shakespeare demo journal link.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 44,
+  "source_revision": "9f713798e51de99fddfbcf843a0a5f69e3cf4590c2ad2a9aadd7ffa6e3555d37",
+  "risk": "routine",
+  "auto_merge": true
+}

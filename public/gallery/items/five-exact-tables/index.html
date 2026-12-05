@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My 2025 journal — five exact tables · solstone gallery</title>
+<style>
+:root { --bg: #fafaf8; --card: #ffffff; --ink: #1a1a18; --soft: #64615b; --line: #e5e2da; --accent: #a15f17; --orange: #e8913a; --ink-brand: #1a1a1a; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #181614; --card: #221f1c; --ink: #f6efe4; --soft: #b2aaa0; --line: #39342f; --accent: #f2a451; --orange: #e8913a; --ink-brand: #1a1a1a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 20px 24px 64px; }
+@media (max-width: 640px) { .wrap { padding: 14px 14px 48px; } }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; color: var(--soft); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(24px, 3.2vw, 32px); margin: 0 0 8px; font-weight: 600; }
+.sub { color: var(--soft); max-width: 68ch; margin: 0 0 22px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 16px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+.tab { appearance: none; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--soft); font: 500 14.5px/1.2 inherit; padding: 12px 4px; min-height: 44px; cursor: pointer; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.kpi-label { font-size: 13px; color: var(--soft); margin-bottom: 4px; }
+.kpi-val { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: 13px; color: var(--soft); margin-top: 2px; }
+.rule { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin-bottom: 18px; font-size: 14px; color: var(--ink); max-width: 78ch; line-height: 1.55; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+input[type="search"], select { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
+input[type="search"] { min-width: 240px; flex: 1 1 240px; max-width: 340px; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 13.5px/1 inherit; text-decoration: none; cursor: pointer; }
+.btn:hover { border-color: var(--soft); }
+.btn-primary { background: var(--orange); border-color: var(--orange); color: var(--ink-brand); }
+.count { font-size: 13.5px; color: var(--soft); margin-left: auto; }
+.tbl-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--bg); color: var(--soft); font-weight: 600; white-space: nowrap; cursor: pointer; user-select: none; }
+th:hover { color: var(--ink); }
+tbody tr:last-child td { border-bottom: 0; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td a { color: var(--accent); font-weight: 600; white-space: nowrap; text-underline-offset: 2px; }
+.empty-box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px 26px; max-width: 68ch; line-height: 1.65; }
+.empty-box h2 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="/gallery">&larr; back to gallery</a>
+    <span>data by Claude, shown in a gallery viewer · <a href="five-exact-tables.csv" download>download combined CSV</a></span>
+  </div>
+  <h1>My 2025 journal — five exact tables</h1>
+  <p class="sub">Every row comes from what the journal holds for 1 January – 31 December 2025, read in full, with no sampling. Each link opens the matching day or moment in William Shakespeare's public demo journal. Click any column heading to sort.</p>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div id="panel"></div>
+</div>
+<script>
+(function () {
+  var DATA = null, activeIdx = 0, query = '', filterVal = 'all', mode = 'hours', sortCol = -1, sortAsc = true;
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function renderTabs() {
+    document.getElementById('tabs').innerHTML = DATA.tabs.map(function (t, i) {
+      return '<button type="button" class="tab" role="tab" aria-selected="' + (i === activeIdx) + '" data-i="' + i + '">' + esc(t.label) + '</button>';
+    }).join('');
+  }
+
+  function renderPanel() {
+    var t = DATA.tabs[activeIdx];
+    var el = document.getElementById('panel');
+    if (t.emptyNote) {
+      el.innerHTML = '<div class="empty-box"><h2>Weight &amp; blood pressure</h2><p>' + esc(t.emptyNote) + '</p></div>';
+      return;
+    }
+    var kpis = '<div class="kpis">' + t.kpis.map(function (k) {
+      return '<div class="kpi"><div class="kpi-label">' + esc(k.label) + '</div><div class="kpi-val">' + esc(k.value) + '</div>' + (k.sub ? '<div class="kpi-sub">' + esc(k.sub) + '</div>' : '') + '</div>';
+    }).join('') + '</div>';
+    var rule = '<div class="rule">' + esc(t.rule) + '</div>';
+
+    var rows = (t.filterMode === 'hours_toggle' && mode === 'activities') ? t.rowsAlt : t.rows;
+    var filtered = rows.filter(function (r) {
+      if (t.filterMode === 'month' && filterVal !== 'all') {
+        if (r.c[0].indexOf(filterVal) === -1) return false;
+      }
+      if (t.filterMode === 'facet' && filterVal !== 'all') {
+        if (r.c[3] !== filterVal) return false;
+      }
+      if (query) {
+        var q = query.toLowerCase();
+        if (!r.c.some(function (cell) { return cell.toLowerCase().indexOf(q) !== -1; })) return false;
+      }
+      return true;
+    });
+
+    if (sortCol >= 0) {
+      filtered = filtered.slice().sort(function (a, b) {
+        var av = a.c[sortCol] || '', bv = b.c[sortCol] || '';
+        var an = parseFloat(av.replace(/[^0-9.-]/g, '')), bn = parseFloat(bv.replace(/[^0-9.-]/g, ''));
+        var cmp = (!isNaN(an) && !isNaN(bn) && /^\d/.test(av.trim()) && /^\d/.test(bv.trim())) ? (an - bn) : av.localeCompare(bv);
+        return sortAsc ? cmp : -cmp;
+      });
+    }
+
+    var ctrl = '<div class="controls">';
+    if (t.filterMode === 'month' || t.filterMode === 'facet' || t.filterMode === 'search_only') {
+      ctrl += '<input type="search" id="q" value="' + esc(query) + '" placeholder="Filter rows...">';
+    }
+    if (t.filterMode === 'month') {
+      ctrl += '<select id="flt"><option value="all">All months</option>' + MONTHS.map(function (m, i) {
+        return '<option value="' + m + '"' + (filterVal === m ? ' selected' : '') + '>' + MONTH_NAMES[i] + '</option>';
+      }).join('') + '</select>';
+    } else if (t.filterMode === 'facet') {
+      var facets = ["Plays and Poems", "St Helen's and the Town", "Stratford and Kin", "The Lord Chamberlain's Men"];
+      ctrl += '<select id="flt"><option value="all">All facets</option>' + facets.map(function (f) {
+        return '<option value="' + esc(f) + '"' + (filterVal === f ? ' selected' : '') + '>' + esc(f) + '</option>';
+      }).join('') + '</select>';
+    } else if (t.filterMode === 'hours_toggle') {
+      ctrl += '<select id="mode"><option value="hours"' + (mode === 'hours' ? ' selected' : '') + '>Show hours</option><option value="activities"' + (mode === 'activities' ? ' selected' : '') + '>Show number of activities</option></select>';
+    }
+    var csvHref = (t.filterMode === 'hours_toggle' && mode === 'activities' && t.csvAlt) ? t.csvAlt : t.csv;
+    if (csvHref) {
+      ctrl += '<a class="btn" href="' + esc(csvHref) + '" download>download tab CSV</a>';
+    }
+    ctrl += '<span class="count">Showing ' + filtered.length + ' of ' + rows.length + ' rows</span></div>';
+
+    var thead = '<thead><tr>' + t.headers.map(function (h, ci) {
+      var arrow = sortCol === ci ? (sortAsc ? ' ↑' : ' ↓') : '';
+      return '<th data-col="' + ci + '">' + esc(h) + arrow + '</th>';
+    }).join('') + '</tr></thead>';
+    var tbody = '<tbody>' + filtered.map(function (r) {
+      return '<tr>' + r.c.map(function (cell, ci) {
+        if (t.headers[ci] === 'Journal' && r.l) {
+          return '<td><a href="' + esc(r.l) + '" target="_blank" rel="noopener">Open &#8599;</a></td>';
+        }
+        var isNum = /^(Minutes|Plays|St Helen|Stratford|The Lord|Month total)/.test(t.headers[ci]);
+        return '<td' + (isNum ? ' class="num"' : '') + '>' + esc(cell) + '</td>';
+      }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+
+    el.innerHTML = kpis + rule + ctrl + '<div class="tbl-wrap"><table>' + thead + tbody + '</table></div>';
+
+    var qEl = document.getElementById('q');
+    if (qEl) qEl.addEventListener('input', function (e) { query = e.target.value; renderPanel(); document.getElementById('q').focus(); });
+    var fltEl = document.getElementById('flt');
+    if (fltEl) fltEl.addEventListener('change', function (e) { filterVal = e.target.value; renderPanel(); });
+    var modeEl = document.getElementById('mode');
+    if (modeEl) modeEl.addEventListener('change', function (e) { mode = e.target.value; renderPanel(); });
+  }
+
+  document.getElementById('tabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-i]');
+    if (!b) return;
+    activeIdx = Number(b.dataset.i);
+    query = ''; filterVal = 'all'; sortCol = -1; sortAsc = true;
+    renderTabs(); renderPanel();
+  });
+  document.getElementById('panel').addEventListener('click', function (e) {
+    var th = e.target.closest('th[data-col]');
+    if (!th) return;
+    var c = Number(th.dataset.col);
+    if (sortCol === c) sortAsc = !sortAsc; else { sortCol = c; sortAsc = true; }
+    renderPanel();
+  });
+
+  fetch('data.json').then(function (r) { return r.json(); }).then(function (d) {
+    DATA = d;
+    renderTabs();
+    renderPanel();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "description": "Gallery interest tab: prep.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "444f5743fc6caf172b774e4630e2042b86be2227015e4eb9344452b2733f50de",
+  "risk": "routine",
+  "auto_merge": true
+}

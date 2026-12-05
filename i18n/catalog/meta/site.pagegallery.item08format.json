@@ -1,0 +1,16 @@
+{
+  "description": "Format metadata for gallery item #08.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "5e655082c0776f9954ee7a0b5dea11a55326c8398aa15147e9533c33b4d69aa4",
+  "risk": "routine",
+  "auto_merge": true
+}

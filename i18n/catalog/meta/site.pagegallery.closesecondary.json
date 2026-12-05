@@ -1,0 +1,16 @@
+{
+  "description": "Gallery closing secondary CTA.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "901ea08e6df15e290593143a3c84e9aab7dcbf206eaac3b5574e28668cf580e5",
+  "risk": "routine",
+  "auto_merge": true
+}

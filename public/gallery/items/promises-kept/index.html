@@ -1,0 +1,468 @@
+<!DOCTYPE html><html lang="en" data-theme="light" style="color-scheme: light;"><head>
+<meta name="robots" content="noindex">
+<!-- frame-runtime --><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Promises kept, 2025</title>
+<style>
+:root{
+  color-scheme: light;
+  --paper:#ECEEE7; --leaf:#F5F6F1; --ink:#1E2533; --faded:#5A606C; --rule:#C9CCC0;
+  --kept:#1E2533; --open:#2B6B5F; --broken:#8A2E3A; --mark:#E2E5DA;
+  --fell:"IM Fell English", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans:"Alegreya Sans", "Gill Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --paper:#14171B; --leaf:#1A1E23; --ink:#E4E2D9; --faded:#9C9FA4; --rule:#2C3138;
+    --kept:#E4E2D9; --open:#74B8A9; --broken:#D9858D; --mark:#20252B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper:#14171B; --leaf:#1A1E23; --ink:#E4E2D9; --faded:#9C9FA4; --rule:#2C3138;
+  --kept:#E4E2D9; --open:#74B8A9; --broken:#D9858D; --mark:#20252B;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);}
+*,*::before,*::after{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5;}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--open);outline-offset:2px;border-radius:2px;}
+.wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.25rem 4rem;}
+header h1{font-family:var(--fell);font-weight:400;font-size:clamp(2.6rem,7vw,4.2rem);line-height:1;margin:0 0 .9rem;letter-spacing:-.01em;}
+header p.lede{max-width:38em;margin:0 0 1.75rem;color:var(--faded);font-size:1.05rem;}
+.controls{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.8rem 0;margin-bottom:.5rem;position:sticky;top:0;background:var(--paper);z-index:5;}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10;}
+.filters{display:flex;flex-wrap:wrap;gap:.35rem;}
+.filters button{font:inherit;font-size:.95rem;background:transparent;color:var(--ink);border:1px solid var(--rule);border-radius:999px;padding:.25rem .8rem;cursor:pointer;}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+.filters button .n{opacity:.7;margin-left:.3rem;font-variant-numeric:tabular-nums;}
+.controls input{flex:1 1 14rem;min-width:0;font:inherit;font-size:.95rem;padding:.35rem .7rem;border:1px solid var(--rule);border-radius:4px;background:var(--leaf);color:var(--ink);}
+.month{font-family:var(--fell);font-style:italic;font-weight:400;font-size:1.6rem;margin:2.2rem 0 .4rem;}
+ol.ledger{list-style:none;margin:0;padding:0;}
+.entry{display:grid;grid-template-columns:5.2rem 1fr;gap:0 1.2rem;padding:1.1rem 0 1.2rem;border-bottom:1px solid var(--rule);position:relative;}
+.when{font-variant-numeric:tabular-nums;}
+.when .day{display:block;font-weight:700;}
+.when a{font-size:.9rem;color:var(--faded);}
+.to{font-size:.92rem;color:var(--faded);margin:0 0 .15rem;}
+.what{font-family:var(--fell);font-size:1.32rem;line-height:1.3;margin:0 0 .45rem;}
+.entry.done .what{text-decoration:line-through;text-decoration-color:var(--kept);text-decoration-thickness:1.5px;}
+.entry.open .what::before{content:"☞";position:absolute;left:-1.6rem;color:var(--open);font-family:var(--fell);}
+.entry.open .what{position:relative;}
+blockquote{margin:0 0 .6rem;padding:0 0 0 .9rem;border-left:2px solid var(--rule);font-family:var(--fell);font-style:italic;font-size:1.08rem;line-height:1.45;max-width:40em;}
+.outcome{font-size:.98rem;max-width:42em;}
+.status{font-weight:700;}
+.entry.done .status{color:var(--kept);}
+.entry.open .status{color:var(--open);}
+.entry.not .status{color:var(--broken);}
+.ev{margin:.25rem 0 0;}
+.ev q{font-family:var(--fell);font-style:italic;quotes:"“" "”";}
+.ev a{white-space:nowrap;color:var(--faded);font-size:.9rem;}
+.note{color:var(--faded);font-size:.92rem;margin:.3rem 0 0;}
+.empty{padding:2rem 0;color:var(--faded);}
+section.others{margin-top:3.5rem;}
+section.others h2,section.about h2{font-family:var(--fell);font-weight:400;font-size:2rem;margin:0 0 .3rem;}
+section.others p.sub{color:var(--faded);margin:0 0 .6rem;max-width:38em;}
+section.about{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--faded);font-size:.95rem;max-width:42em;}
+section.about h2{color:var(--ink);font-size:1.5rem;}
+@media (max-width:560px){
+  .entry{grid-template-columns:1fr;}
+  .when{display:flex;gap:.6rem;align-items:baseline;margin-bottom:.2rem;}
+  .entry.open .what::before{position:static;margin-right:.35rem;}
+}
+@media (prefers-reduced-motion:no-preference){
+  .entry{transition:background-color .2s;}
+  .entry:target{background:var(--mark);}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Promises kept</h1>
+  <p class="lede">Everything you told someone else you would do in 2025, in your own words, with what your journal shows came of it. Kept promises are struck through, the way you strike a line in your tables once it is settled.</p>
+</header>
+
+<div class="controls" role="search">
+  <div class="filters" id="filters" aria-label="Show"></div>
+  <input id="q" type="search" placeholder="Filter by person or words" aria-label="Filter by person or words" style="">
+</div>
+
+<main id="ledger"></main>
+
+<section class="others" aria-labelledby="oth">
+  <h2 id="oth">Promises made to you</h2>
+  <p class="sub">A few that stood out, kept separate from your own ledger.</p>
+  <ol class="ledger"><li class="entry done" id="p-2025-02-26-1131-0">
+      <div class="when"><span class="day">26 Feb</span><a href="https://read.williams-journal.org/app/transcripts/20250226?stream=calls#113000_240" target="_blank" rel="noopener" aria-label="Open 26 Feb at 11:31 in your journal">11:31</a></div>
+      <div>
+        <p class="to">From Richard Field</p>
+        <p class="what">Lay by two quires of paper for you at the old price</p>
+        <blockquote>“I will also lay by two quires of the Rochelle crown, at fourpence halfpenny, before the stationers bid it up.”</blockquote>
+        <div class="outcome"><span class="status">Kept.</span><p class="ev"><q>Field laid paper by at the shop, and it can stay there.</q> <a href="https://read.williams-journal.org/app/transcripts/20250308?stream=talk#100000_480" target="_blank" rel="noopener">8 Mar, 10:01</a></p></div>
+      </div></li><li class="entry open" id="p-2025-08-07-1136-1">
+      <div class="when"><span class="day">7 Aug</span><a href="https://read.williams-journal.org/app/transcripts/20250807?stream=talk#113500_720" target="_blank" rel="noopener" aria-label="Open 7 Aug at 11:36 in your journal">11:36</a></div>
+      <div>
+        <p class="to">From Richard Quiney</p>
+        <p class="what">Repay your two-pound loan, no interest: one pound by Martinmas, the rest by Lady Day</p>
+        <blockquote>“A pound by Martinmas or soon after. The rest by Lady Day following.”</blockquote>
+        <div class="outcome"><span class="status">Nothing either way.</span><p class="ev">Half kept so far. The first pound came back on 24 November: <q>One pound. I have counted it. Of the August two, you owe one pound still.</q> <a href="https://read.williams-journal.org/app/transcripts/20251124?stream=talk#180500_720" target="_blank" rel="noopener">24 Nov, 18:05</a></p><p class="note">The second pound is due by Lady Day 1596.</p></div>
+      </div></li><li class="entry done" id="p-2025-08-07-1138-2">
+      <div class="when"><span class="day">7 Aug</span><a href="https://read.williams-journal.org/app/transcripts/20250807?stream=talk#113500_720" target="_blank" rel="noopener" aria-label="Open 7 Aug at 11:38 in your journal">11:38</a></div>
+      <div>
+        <p class="to">From Judith Sadler</p>
+        <p class="what">Mutton and a pie for your three children on Sunday</p>
+        <blockquote>“Bring the three children on Sunday after the sermon instead of thy purse, and I will have a shoulder of mutton in the bread oven and a pie with a crust for them.”</blockquote>
+        <div class="outcome"><span class="status">Kept.</span><p class="ev">Kept that Sunday. <a href="https://read.williams-journal.org/app/transcripts/20250810?stream=talk#121000_660" target="_blank" rel="noopener">10 Aug, 12:10</a></p></div>
+      </div></li></ol>
+</section>
+
+<section class="about">
+  <h2>How to read this</h2>
+  <p>Each date and time opens that moment in your journal. Words in italics are quoted exactly as the transcript has them. People are named only as the transcript names them; where it doesn’t, the entry says so.</p>
+  <p>“Nothing either way” means the journal is silent on whether it happened, and nothing has been guessed to fill the gap. “Kept, so far” marks promises of silence or restraint that the journal shows you keeping, with no end date.</p>
+  <p>The open list (not kept, and nothing either way) is also saved in your solstone journal as a note, so a later chat can recall it and strike items as you finish them.</p>
+</section>
+</div>
+
+<script>
+const J = "";
+const E = [
+ {d:"2025-01-09",t:"16:56",u:"https://read.williams-journal.org/app/transcripts/20250109?stream=talk#165000_840",to:"Richard Burbage",
+  what:"Read him the new last act at the Jackdaw on Saturday",
+  q:"At the Jackdaw, after the boxes are counted. I wrote the messenger in last night. Thou shalt hear it as far as it goes, and it does not go to the end.",
+  s:"done",ev:[{d:"2025-01-11",t:"18:12",u:"https://read.williams-journal.org/app/transcripts/20250111?stream=talk#181200_720",txt:"On Saturday you read it to him over supper at Agnes Tipping’s:",q:"Dick has not heard this act. I am going to read it as far as it goes, and it does not go to the end."}]},
+ {d:"2025-01-10",t:"17:17",u:"https://read.williams-journal.org/app/transcripts/20250110?stream=talk#171500_600",to:"Edith Kettlewood",
+  what:"Write the company’s eight-shilling debt to her into your tables",
+  q:"It is not my debt. I will write it anyway, if writing is what you are waiting on.",
+  s:"done",ev:[{d:"2025-01-10",t:"17:18",u:"https://read.williams-journal.org/app/transcripts/20250110?stream=talk#171500_600",txt:"Written while she watched:",q:"Edith viij s. owing. Lady Day. That is the line. It is in my tables, and it is not my purse."},{d:"2025-03-20",t:"16:12",u:"https://read.williams-journal.org/app/transcripts/20250320?stream=talk#161000_1800",txt:"Struck when the stock paid her:",q:"Struck. The tables have said Edith, eight shillings, owing, Lady Day, since the new year. They can stop saying it."}]},
+ {d:"2025-01-12",t:"10:43",u:"https://read.williams-journal.org/app/transcripts/20250112?stream=talk#104000_360",to:"Master Josias Thwaite",
+  what:"Mark the fourteenth head of his sermon the next time you were in the pew",
+  q:"I will mark it, sir. I am not ill, and I am not promising you a shorter sermon.",
+  s:"not",ev:[{d:"2025-01-26",t:"09:20",u:"https://read.williams-journal.org/app/transcripts/20250126?stream=talk#092000_480",txt:"The next Sunday you were in the pew (you were in bed with fever on the 19th), you admitted drifting:",q:"I had left him. I was in a book that is not this pew."}]},
+ {d:"2025-01-28",t:"09:13",u:"https://read.williams-journal.org/app/transcripts/20250128?stream=talk#091000_960",to:"Augustine Phillips",
+  what:"Give him a pointing of the songs by Friday",
+  q:"You shall have a pointing by Friday, Augustine. I am not copying the verses onto a new sheet.",
+  s:"done",ev:[{d:"2025-01-30",t:"09:10",u:"https://read.williams-journal.org/app/transcripts/20250130?stream=talk#091000_480",txt:"A day early:",q:"Friday is today enough. The pointing is in your hand."}]},
+ {d:"2025-02-02",t:"12:21",u:"https://read.williams-journal.org/app/transcripts/20250202?stream=talk#121500_600",to:"Mistress Dorcas Ansell, at her table (the letter is for Anne and the twins)",
+  what:"Write home for the twins’ birthday and send it by Thursday’s carrier",
+  q:"I will write the day, and the children, and not a sermon about a pump. Thursday for the letter. Not this afternoon.",
+  s:"done",ev:[{d:"2025-02-06",t:"17:20",u:"https://read.williams-journal.org/app/transcripts/20250206?stream=talk#172000_840",txt:"Thursday, at the carrier’s:",q:"Let them drink, Master Hobbins. I have one letter, and two groats sewn in a paper, and I will not shout the rest across the yard."}]},
+ {d:"2025-02-04",t:"08:31",u:"https://read.williams-journal.org/app/transcripts/20250204?stream=talk#083000_240",to:"Richard Field",
+  what:"Come back in Lent to borrow a chronicle and name the day",
+  q:"Then I will not take it off the shelf to prove I can. I will come in Lent and name the day, when I have a day I can keep.",
+  s:"done",ev:[{d:"2025-03-19",t:"11:08",u:"https://read.williams-journal.org/app/transcripts/20250319?stream=talk#110500_1200",txt:"You came in Lent and carried the second volume away:",q:"Both arms. The gap is thine until it comes home, and the day of that is not today’s business."}]},
+ {d:"2025-02-06",t:"09:08",u:"https://read.williams-journal.org/app/transcripts/20250206?stream=talk#090500_720",to:"Nick Sorrell",
+  what:"Move two stops in his roll and change no word",
+  q:"Two stops. I will move them, and no word.",
+  s:"done",ev:[{d:"2025-02-06",t:"09:11",u:"https://read.williams-journal.org/app/transcripts/20250206?stream=talk#090500_720",txt:"Same rehearsal:",q:"They are on it. I will not move a third."}]},
+ {d:"2025-02-25",t:"10:02",u:"https://read.williams-journal.org/app/transcripts/20250225?stream=talk#100000_720",to:"James Burbage and Cuthbert Burbage",
+  what:"Give two Lent mornings in March to help the carpenter with the Theatre’s rotten post",
+  q:"Two mornings in March, in Lent, I will come and hold what a carpenter tells me to hold. The law I leave to the two of you.",
+  s:"open",note:"The journal doesn’t show two mornings on the post. On 18 March you spent a morning pegging a stage throne with James Burbage, which may or may not have been one of them.",noteU:"https://read.williams-journal.org/app/transcripts/20250318?stream=talk#083500_2400",noteD:"2025-03-18",noteT:"08:35"},
+ {d:"2025-02-26",t:"11:30",u:"https://read.williams-journal.org/app/transcripts/20250226?stream=calls#113000_240",to:"Richard Field",
+  what:"Give him your third poem first, whenever there is one",
+  q:"When there is a third, thou shalt have it before a sermon does.",
+  s:"open",note:"No third poem yet. On 15 December you told yourself “The press can want a third poem. I have not got one.”",noteU:"https://read.williams-journal.org/app/transcripts/20251215?stream=memos#211500_60",noteD:"2025-12-15",noteT:"21:15"},
+ {d:"2025-02-26",t:"11:30",u:"https://read.williams-journal.org/app/transcripts/20250226?stream=calls#113000_240",to:"Richard Field",
+  what:"Tell Abel Garnish that Field asked to borrow the comedy",
+  q:"Garnish can spare it when Garnish says he can. I will tell him thou asked.",
+  s:"done",ev:[{d:"2025-04-28",t:"12:22",u:"https://read.williams-journal.org/app/transcripts/20250428?stream=talk#122200_240",txt:"To John Heminges and Abel Garnish:",q:"Then I am gone when I have asked one thing. Field wants the comedy for Sunday."}]},
+ {d:"2025-03-02",t:"10:45",u:"https://read.williams-journal.org/app/transcripts/20250302?stream=talk#104000_540",to:"Mistress Dorcas Ansell",
+  what:"Be home from the Bull close on nine, and wipe your heels",
+  q:"Close on nine. I have said it. If I am later, the purse will have failed before the clock did. I will wipe the heel.",
+  s:"done",ev:[{d:"2025-03-02",t:"21:25",u:"https://read.williams-journal.org/app/transcripts/20250302?stream=memos#212500_60",txt:"You left the Bull at “close on nine” and noted at home:",q:"Shoes wiped. Stair clear. Not a loan. Enough."}]},
+ {d:"2025-03-10",t:"09:47",u:"https://read.williams-journal.org/app/transcripts/20250310?stream=talk#094500_480",to:"Said in the inn-yard with John Heminges, Abel Garnish and others; the question it answers isn’t attributed in the lines I read",
+  what:"Copy Will Kemp’s nine added lines into the book in a fair hand by Wednesday",
+  q:"Wednesday. A fair hand. I have not cut any of them yet.",
+  s:"done",ev:[{d:"2025-03-15",t:"11:42",u:"https://read.williams-journal.org/app/transcripts/20250315?stream=talk#114000_420",txt:"To Will Kemp at the share-out:",q:"You spoke five-and-thirty lines more than I wrote, and a whole song, and I’ve put nine of them in the book."}]},
+ {d:"2025-03-12",t:"10:15",u:"https://read.williams-journal.org/app/transcripts/20250312?stream=talk#101500_720",to:"Will Kemp",
+  what:"Set down anything new he makes up, at Easter",
+  q:"You can make up something new, Will. I’ll set that down at Easter.",
+  s:"open"},
+ {d:"2025-03-15",t:"11:45",u:"https://read.williams-journal.org/app/transcripts/20250315?stream=talk#114000_420",to:"The company at the share-out (John Heminges, Will Kemp, Richard Burbage and others)",
+  what:"Come back to London after Lent at home",
+  q:"I’ll come back. I’ve a king wants writing, and nowhere in Stratford to put him.",
+  s:"done",ev:[{d:"2025-04-11",t:"09:15",u:"https://read.williams-journal.org/app/transcripts/20250411?stream=talk#091500_720",txt:"Back at rehearsal in the new yard:",q:"The yard is three times the Cross Keys. What I wrote for a room is too small, and it is too quick."}]},
+ {d:"2025-03-17",t:"09:05",u:"https://read.williams-journal.org/app/transcripts/20250317?stream=talk#090500_120",to:"Richard Burbage",
+  what:"Tell the boy the lath sword had killed four Richmonds, when you put it in his hand",
+  q:"I will tell him when I put it in his hand. That is not this week. It is mine to carry, and it is not his yet.",
+  s:"done",ev:[{d:"2025-03-28",t:"18:46",u:"https://read.williams-journal.org/app/transcripts/20250328?stream=talk#184500_480",txt:"In the doorway at Henley Street:",q:"It is a lath. It comes out of the cloak and into thy hand. Four Richmonds, on a stage, and nowhere else."}]},
+ {d:"2025-03-17",t:"12:11",u:"https://read.williams-journal.org/app/transcripts/20250317?stream=talk#121000_240",to:"Unnamed; the transcript calls him “the ostler”",
+  what:"Be at the stable gate on the 26th for the hired bay",
+  q:"I will be at the gate on the twenty-sixth. I am not taking him this afternoon.",
+  s:"done",ev:[{d:"2025-03-26",t:"05:50",u:"https://read.williams-journal.org/app/transcripts/20250326?stream=talk#055000_180",txt:"At the gate before six:",q:"The horse leaves now. The paper can keep its hour. I am not paying the twelve pence today."}]},
+ {d:"2025-03-20",t:"12:05",u:"https://read.williams-journal.org/app/transcripts/20250320?stream=talk#120500_1500",to:"Anne Shakespeare, in the four-line letter you gave Thomas Hobbins",
+  what:"Be at Stratford bridge on Friday by dusk",
+  q:"I leave London on Wednesday the twenty-sixth, by Oxford. I look to be at the bridge on Friday by dusk.",
+  s:"done",ev:[{d:"2025-03-28",t:"18:45",u:"https://read.williams-journal.org/app/transcripts/20250328?stream=talk#184500_480",txt:"At the door that Friday evening:",q:"I said Friday."}]},
+ {d:"2025-03-20",t:"12:05",u:"https://read.williams-journal.org/app/transcripts/20250320?stream=talk#120500_1500",to:"Anne Shakespeare, in the same letter (the sixty shillings sewn in canvas)",
+  what:"Bring the Lady Day money home yourself",
+  q:"The money I bring myself.",
+  s:"not",ev:[{d:"2025-04-05",t:"15:40",u:"https://read.williams-journal.org/app/transcripts/20250405?stream=talk#154000_840",txt:"You brought it, but not all of it; most went on your father’s debts:",q:"Eighteen shillings, not sixty. Forty-two went out of it yesterday, inside a payment of five pounds for my father."},{d:"2025-04-05",t:"15:42",u:"https://read.williams-journal.org/app/transcripts/20250405?stream=talk#154000_840",txt:"",q:"I would rather have brought the sixty."}]},
+ {d:"2025-03-23",t:"14:11",u:"https://read.williams-journal.org/app/transcripts/20250323?stream=talk#141000_480",to:"Mistress Dorcas Ansell",
+  what:"Tell Anne what Mistress Ansell thought of the comedy",
+  q:"I will tell her.",
+  s:"done",ev:[{d:"2025-03-31",t:"14:20",u:"https://read.williams-journal.org/app/transcripts/20250331?stream=talk#142000_720",txt:"At the Henley Street table:",q:"I promised Mistress Ansell I would give thee her opinion of the forsworn gentlemen."}]},
+ {d:"2025-03-31",t:"14:23",u:"https://read.williams-journal.org/app/transcripts/20250331?stream=talk#142000_720",to:"Anne Shakespeare",
+  what:"Carry her verdict back to Mistress Ansell, word for word",
+  q:"I will tell Mistress Ansell what thou said, word for word. That the ladies were right to make them wait, and a twelvemonth was short.",
+  s:"done",ev:[{d:"2025-04-12",t:"12:05",u:"https://read.williams-journal.org/app/transcripts/20250412?stream=talk#120500_600",txt:"Back at Mistress Ansell’s table:",q:"She said the ladies were right to make them wait, and a twelvemonth was short."}]},
+ {d:"2025-04-07",t:"19:00",u:"https://read.williams-journal.org/app/transcripts/20250407?stream=talk#190000_720",to:"Susanna, Judith and Hamnet Shakespeare",
+  what:"Bring each of them one thing from London (Susanna asked for an English book with no riddles, Judith for a song nobody in Stratford has)",
+  q:"Before the fire goes down. One thing apiece from London, and no changing it on the stair tomorrow. Susanna first.",
+  s:"done",ev:[{d:"2025-08-02",t:"10:10",u:"https://read.williams-journal.org/app/transcripts/20250802?stream=talk#101000_480",txt:"Delivered on your summer visit:",q:"The fables. There are woodcuts. There are no riddles. Thou asked for a book with none."},{d:"2025-08-02",t:"10:10",u:"https://read.williams-journal.org/app/transcripts/20250802?stream=talk#101000_480",txt:"",q:"The ballad is thine, Judith. I will sing it once. I will sing it badly."}],note:"Hamnet asked only whether the sword had been in a real fight."},
+ {d:"2025-04-11",t:"10:27",u:"https://read.williams-journal.org/app/transcripts/20250411?stream=talk#102500_600",to:"John Heminges, Richard Cowley and Humphrey Larkham",
+  what:"Rewrite the end of the cue line that night so the two copies agree",
+  q:"I will take both. The end of the line changes tonight. One end. Plain English. A word a man could hear through oak. Then you will have a book, Humphrey, and not a pair.",
+  s:"done",ev:[{d:"2025-04-12",t:"09:15",u:"https://read.williams-journal.org/app/transcripts/20250412?stream=talk#091500_600",txt:"Next morning:",q:"Paste it. The end is: and that is enough. The tag is dead. Do not bury it with a speech."}]},
+ {d:"2025-04-15",t:"11:24",u:"https://read.williams-journal.org/app/transcripts/20250415?stream=talk#112000_600",to:"Michael Drayton",
+  what:"Come and talk once you’d read Daniel’s kings against the chronicle",
+  q:"I will come when I have read him against the chronicle, not against you.",
+  s:"open",note:"Drayton turns up again (31 May, 22 and 29 September), but the journal doesn’t show you going to him about Daniel."},
+ {d:"2025-04-28",t:"12:15",u:"https://read.williams-journal.org/app/transcripts/20250428?stream=calls#121500_180",to:"Richard Field",
+  what:"Bring him the comedy to read on Sunday",
+  q:"I’ll bring it. Thou’lt read it with the door shut.",
+  s:"done",ev:[{d:"2025-05-04",t:"12:15",u:"https://read.williams-journal.org/app/transcripts/20250504?stream=talk#121500_480",txt:"At the Fields’ Sunday table:",q:"I came over Paul’s with the comedy under my cloak. All of it."}]},
+ {d:"2025-05-04",t:"12:17",u:"https://read.williams-journal.org/app/transcripts/20250504?stream=talk#121500_480",to:"Richard Field",
+  what:"Come and read Plutarch’s Lives when it hangs in his shop",
+  q:"I will come when it hangs. I am not naming a day, and I am not buying it off a stall to save the walk.",
+  s:"done",ev:[{d:"2025-05-15",t:"10:42",u:"https://read.williams-journal.org/app/transcripts/20250515?stream=talk#104000_480",txt:"At Field’s shop:",q:"I am not drafting a play out of Caesar. I am reading him where he hangs."}]},
+ {d:"2025-05-10",t:"18:10",u:"https://read.williams-journal.org/app/transcripts/20250510?stream=calls#181000_180",to:"Cuthbert Burbage",
+  what:"Answer the lease talk about Allen by saying you have a new king play coming",
+  q:"Then I’ll tell him I’ve a king coming.",
+  s:"done",ev:[{d:"2025-05-12",t:"14:06",u:"https://read.williams-journal.org/app/transcripts/20250512?stream=talk#140500_480",txt:"With the Burbages and the sharers:",q:"I have never seen Allen. I am not cursing a man I have not seen. I have a king coming."}]},
+ {d:"2025-05-13",t:"19:00",u:"https://read.williams-journal.org/app/transcripts/20250513?stream=calls#190000_180",to:"Gilbert Shakespeare",
+  what:"Fetch what the carrier brought on Thursday, since he couldn’t leave the shop",
+  q:"I will fetch it. Thursday.",
+  s:"done",ev:[{d:"2025-05-15",t:"09:05",u:"https://read.williams-journal.org/app/transcripts/20250515?stream=talk#090500_60",txt:"Thursday morning:",q:"Field, then Hobbins. I will be back for two."},{d:"2025-05-15",t:"12:00",u:"https://read.williams-journal.org/app/transcripts/20250515?stream=obsidian#120000_120",txt:"By noon Anne’s letter is copied into your notes:",q:"Hamnet has outrun the Sadler boy to the bridge and back."}]},
+ {d:"2025-05-26",t:"14:51",u:"https://read.williams-journal.org/app/transcripts/20250526?stream=talk#145000_240",to:"Augustine Phillips",
+  what:"Come in on the rhyme on Wednesday, after being a line late",
+  q:"Wednesday I will. Today I was behind.",
+  s:"open"},
+ {d:"2025-06-05",t:"12:52",u:"https://read.williams-journal.org/app/transcripts/20250605?stream=calls#125200_180",to:"Richard Field",
+  what:"Come to Sunday dinner, without the Holinshed",
+  q:"Sunday. Not the Holinshed.",
+  s:"done",ev:[{d:"2025-06-08",t:"12:30",u:"https://read.williams-journal.org/app/transcripts/20250608?stream=talk#123000_720",txt:"At the Fields’:",q:"I came to be angry at this table, as thou bidst me on Thursday. I am hungry first."}]},
+ {d:"2025-06-08",t:"08:06",u:"https://read.williams-journal.org/app/transcripts/20250608?stream=talk#080500_480",to:"Mistress Dorcas Ansell",
+  what:"Be in before dark after dinner at the Fields’",
+  q:"I will be in before dark. That is the whole of my promise.",
+  s:"open"},
+ {d:"2025-06-12",t:"16:11",u:"https://read.williams-journal.org/app/transcripts/20250612?stream=talk#161000_720",to:"Mistress Dorcas Ansell, with Gillis Verbeke there",
+  what:"If anyone asks during the riots, say the back room is let to a man from Norwich",
+  q:"I am not cast tomorrow. I keep the house. If anyone asks, I am in, and the back room is let, and the man is from Norwich.",
+  s:"done",ev:[{d:"2025-06-14",t:"07:30",u:"https://read.williams-journal.org/app/transcripts/20250614?stream=calls#073000_240",txt:"When John Heminges asked:",q:"What Fleming? There’s a man from Norwich lodges here."}]},
+ {d:"2025-07-03",t:"09:05",u:"https://read.williams-journal.org/app/transcripts/20250703?stream=talk#090500_1200",to:"Arthur Meeks",
+  what:"Make him a tall lady when you next write a lady",
+  q:"I will make her tall when I have a lady to make. This morning I have an old man, and he does not care about thy shins.",
+  s:"open"},
+ {d:"2025-07-17",t:"12:20",u:"https://read.williams-journal.org/app/transcripts/20250717?stream=calls#122000_480",to:"John Heminges",
+  what:"Have the king play ready at Michaelmas, cut to the Master’s measure",
+  q:"On the thirty-first of April, John. You shall have a king at Michaelmas, cut to the Master’s measure.",
+  s:"done",ev:[{d:"2025-10-02",t:"09:15",u:"https://read.williams-journal.org/app/transcripts/20251002?stream=talk#091500_720",txt:"It opened on Thursday 2 October, three days after Michaelmas, as cut:",q:"That is the book. I am not putting the scene back because it is Thursday and the doors are kind."}]},
+ {d:"2025-07-23",t:"18:34",u:"https://read.williams-journal.org/app/transcripts/20250723?stream=talk#183000_600",to:"Anne Shakespeare, in a five-line letter for Thomas Hobbins (said at Mistress Ansell’s table)",
+  what:"Walk home and be at Stratford bridge on Thursday, the last of July",
+  q:"Five lines. Saturday, Monday, and the bridge.",
+  s:"done",ev:[{d:"2025-07-31",t:"17:06",u:"https://read.williams-journal.org/app/transcripts/20250731?stream=talk#170500_360",txt:"At the bridge with Judith, Hamnet and your brother Richard:",q:"A hundred, then. From London to this bridge."}]},
+ {d:"2025-07-25",t:"09:31",u:"https://read.williams-journal.org/app/transcripts/20250725?stream=talk#093000_360",to:"Jacqueline Field and Richard Field",
+  what:"Give Hamnet the chipped letter H from their type and tell him where it had been",
+  q:"I will say it has been in Plutarch, and that the foot is chipped, and that you are not sorry.",
+  s:"done",ev:[{d:"2025-08-02",t:"10:12",u:"https://read.williams-journal.org/app/transcripts/20250802?stream=talk#101000_480",txt:"To Hamnet:",q:"This one is for thee. It has been in Plutarch."}]},
+ {d:"2025-08-05",t:"18:35",u:"https://read.williams-journal.org/app/transcripts/20250805?stream=talk#183000_840",to:"Richard Quiney and Abraham Sturley",
+  what:"Give what you could toward Stratford’s fire relief",
+  q:"I will give what I can give.",
+  s:"done",ev:[{d:"2025-08-07",t:"10:42",u:"https://read.williams-journal.org/app/transcripts/20250807?stream=talk#104000_840",txt:"At the burned row:",q:"Twenty shillings toward the timber."},{d:"2025-11-24",t:"19:20",u:"https://read.williams-journal.org/app/transcripts/20251124?stream=talk#192000_720",txt:"And to the town’s collection:",q:"Two pounds. Count them as I counted yours. They are for the collection, and for nothing else on this table."}]},
+ {d:"2025-08-07",t:"10:42",u:"https://read.williams-journal.org/app/transcripts/20250807?stream=talk#104000_840",to:"Unnamed; the transcript calls him “the carpenter” (your father was there)",
+  what:"Be one of the dozen men raising the burned barn’s frame, if it was pegged by Tuesday",
+  q:"And my name for the dozen, if you are pegged by Tuesday.",
+  s:"done",ev:[{d:"2025-08-12",t:"07:11",u:"https://read.williams-journal.org/app/transcripts/20250812?stream=talk#071000_720",txt:"Tuesday at seven:",q:"I am not here to be praised. I am here to be one of the twelve."}],note:"It cost you your back for most of a month."},
+ {d:"2025-08-07",t:"11:41",u:"https://read.williams-journal.org/app/transcripts/20250807?stream=talk#113500_720",to:"Judith Sadler and Hamnet Sadler (about your three children)",
+  what:"Bring the children to the Sadlers’ on Sunday for mutton and pie",
+  q:"Sunday. The three of them have been promised, and I will not unpromise a pie.",
+  s:"done",ev:[{d:"2025-08-10",t:"12:10",u:"https://read.williams-journal.org/app/transcripts/20250810?stream=talk#121000_660",txt:"Sunday at the Sadlers’:",q:"Then I am in good time, and I have brought three critics who were promised a pie on Thursday."}]},
+ {d:"2025-08-10",t:"12:38",u:"https://read.williams-journal.org/app/transcripts/20250810?stream=talk#123500_720",to:"Said at the Sadlers’ table (about Susanna, Judith and Hamnet)",
+  what:"Take the three of them down to the water in the middle of the afternoon",
+  q:"Toward the middle of the afternoon I am taking the three of them to the water. I have told them the end of it.",
+  s:"done",ev:[{d:"2025-08-10",t:"14:32",u:"https://read.williams-journal.org/app/transcripts/20250810?stream=talk#143200_600",txt:"At the river, three willow boats:",q:"Three of them, one each, and the knife is your grandfather’s, so lose it and you may explain the loss in the shop."}]},
+ {d:"2025-08-11",t:"15:13",u:"https://read.williams-journal.org/app/transcripts/20250811?stream=talk#151000_540",to:"John Shakespeare",
+  what:"Walk the six pairs of gloves (you’d written “sheep” for “kid”) back to the whittawer yourself on Wednesday",
+  q:"Wednesday. I’ll take it myself, and I’ll ask for kid, and I’ll bring the sheep home if he will not change them.",
+  s:"not",ev:[{d:"2025-08-15",t:"15:30",u:"https://read.williams-journal.org/app/transcripts/20250815?stream=talk#153000_240",txt:"Your back went at the barn-raising, so your brother Richard carried them for you:",q:"They were mine to walk. I wrote sheep for kid. That was the bargain you set me, and I took it."},{d:"2025-08-15",t:"15:31",u:"https://read.williams-journal.org/app/transcripts/20250815?stream=talk#153000_240",txt:"",q:"Carried. Thank you. Say it was my hand."}]},
+ {d:"2025-08-13",t:"11:01",u:"https://read.williams-journal.org/app/transcripts/20250813?stream=talk#110000_720",to:"Hamnet, Judith and Susanna Shakespeare",
+  what:"Never turn their bobbin-machine mishap into a London story or a stage joke",
+  q:"I will not use it. Not in London, and not on a stage, and not to make any of you the person who was not in the room to say you were mis-told. I mean that.",
+  s:"done",kept:true,ev:[{d:"2025-09-12",t:"18:37",u:"https://read.williams-journal.org/app/transcripts/20250912?stream=talk#183500_900",txt:"A month later, at Alice Brambleby’s, with Will Kemp fishing:",q:"A month ago I promised not to carry every household joke out of Henley Street. I can feel this one assembling in my mouth, and I am not spending it."},{d:"2025-09-12",t:"20:40",u:"https://read.williams-journal.org/app/transcripts/20250912?stream=memos#204000_180",txt:"",q:"A month ago I promised. The promise held. Enough."}]},
+ {d:"2025-08-15",t:"11:00",u:"https://read.williams-journal.org/app/transcripts/20250815?stream=talk#110000_480",to:"Anne Shakespeare",
+  what:"Keep the journey set for the 18th, and promise no other",
+  q:"The eighteenth is arranged. The carrier, the bridge, the horses’ pace. I walk. I carry the pack, the sheets and the inkhorn. That one I will keep, because it is set.",
+  s:"done",ev:[{d:"2025-08-18",t:"06:09",u:"https://read.williams-journal.org/app/transcripts/20250818?stream=talk#060800_480",txt:"At the bridge with Thomas Hobbins on the 18th:",q:"I can walk the first mile."}]},
+ {d:"2025-08-15",t:"11:01",u:"https://read.williams-journal.org/app/transcripts/20250815?stream=talk#110000_480",to:"Anne Shakespeare",
+  what:"Go and look at the house she had in mind",
+  q:"I will look. I will not buy with my mouth while I cannot stand. And I will not promise the looking has an end, until I have done it.",
+  s:"done",ev:[{d:"2025-08-16",t:"20:50",u:"https://read.williams-journal.org/app/transcripts/20250816?stream=memos#205000_60",txt:"After walking out with her the next day:",q:"Three years was a tidy offer. She did not take it. I have given her a look, and I still do not know whose it is."}]},
+ {d:"2025-08-17",t:"18:10",u:"https://read.williams-journal.org/app/transcripts/20250817?stream=talk#181000_600",to:"The children at the Henley Street supper (the request you answered isn’t attributed in the lines I read)",
+  what:"Find a ballad with a murder in it on the London stalls",
+  q:"A ballad with a murder is a murder with a tune. I’ll see what the stalls have, and I won’t promise the corpse.",
+  s:"done",ev:[{d:"2025-12-18",t:"12:04",u:"https://read.williams-journal.org/app/transcripts/20251218?stream=talk#120200_480",txt:"In the Christmas pack, as Thomas Hobbins read it back:",q:"A ballad-sheet for the younger. The tune is named at the head."}],note:"The journal doesn’t say whether this ballad has the murder in it."},
+ {d:"2025-08-17",t:"18:15",u:"https://read.williams-journal.org/app/transcripts/20250817?stream=talk#181000_600",to:"Susanna Shakespeare",
+  what:"Write out her sentence fair and send it",
+  q:"Susanna, the sentence is yours, and it will come written.",
+  s:"open",note:"On 23 August it was still on your table, unsealed: “That is Susanna’s, and it is still on the table upstairs. It is not sealed.” Nothing later says it went.",noteU:"https://read.williams-journal.org/app/transcripts/20250823?stream=memos#211000_120",noteD:"2025-08-23",noteT:"21:10"},
+ {d:"2025-08-17",t:"21:15",u:"https://read.williams-journal.org/app/transcripts/20250817?stream=talk#211500_360",to:"Anne Shakespeare",
+  what:"Put shoes in the Christmas pack, once she sent the size",
+  q:"I’ll put shoes in the Christmas pack, then. Say the size as thou said the bill, and I won’t guess it from London.",
+  s:"not",ev:[{d:"2025-12-18",t:"12:05",u:"https://read.williams-journal.org/app/transcripts/20251218?stream=talk#120200_480",txt:"Thomas Hobbins read the whole Christmas pack back to you item by item (money, sugar and raisins, prunes and a ballad, a kerchief, oranges, cloth for Joan and the house, fables, a ballad-sheet, a ball, three groats). There were no shoes, and you said nothing was missing:",q:"That is the pack. Say if I have missed a thing you are willing to have said aloud."}],note:"The journal doesn’t show whether Anne ever sent the size."},
+ {d:"2025-08-18",t:"05:35",u:"https://read.williams-journal.org/app/transcripts/20250818?stream=talk#053500_120",to:"Anne Shakespeare",
+  what:"When you wrote, say something real, not a price and not a prettier no",
+  q:"I’ll mend what a road can mend. And when I write, I will say something. Not a price. Not a prettier no.",
+  s:"done",ev:[{d:"2025-10-26",t:"17:35",u:"https://read.williams-journal.org/app/transcripts/20251026?stream=memos#173500_60",txt:"The letter of 26 October carried one word:",q:"Likely. A small word to carry a hundred miles. Better small and true."},{d:"2025-11-13",t:"11:50",u:"https://read.williams-journal.org/app/transcripts/20251113?stream=talk#115000_240",txt:"Confirmed gone with the carrier:",q:"I was at Clerkenwell. Is the letter of the 26th gone down?"}]},
+ {d:"2025-08-18",t:"05:36",u:"https://read.williams-journal.org/app/transcripts/20250818?stream=talk#053500_120",to:"Anne Shakespeare",
+  what:"Come back to Stratford (no date given)",
+  q:"I will come back. I am not saying when, and I am not saying with a house.",
+  s:"open",note:"You haven’t been back since August. On 14 December you said you had written that you won’t come at Christmas because the company is wanted at Richmond.",noteU:"https://read.williams-journal.org/app/transcripts/20251214?stream=talk#104000_420",noteD:"2025-12-14",noteT:"10:41"},
+ {d:"2025-08-22",t:"19:30",u:"https://read.williams-journal.org/app/transcripts/20250822?stream=calls#193000_120",to:"Richard Burbage",
+  what:"Give him the orchard scene on Sunday after church",
+  q:"Sunday. After church. Thou shalt have the orchard.",
+  s:"open",note:"That Sunday you were at Bartholomew Fair together; the journal doesn’t show the scene changing hands."},
+ {d:"2025-09-07",t:"12:33",u:"https://read.williams-journal.org/app/transcripts/20250907?stream=talk#123000_900",to:"Richard Field",
+  what:"Bring back the Holinshed you borrowed in March",
+  q:"The book is under a cloth at Mistress Ansell’s. The cat is the keeper. I will bring it when I am not in the middle of a Sunday.",
+  s:"not",ev:[{d:"2025-12-30",t:"19:49",u:"https://read.williams-journal.org/app/transcripts/20251230?stream=talk#194500_840",txt:"Still with you at the year’s end, and you told him so at his fire:",q:"The chronicle does not come with me tonight either. It is on my shelf, and it is staying through the new year."}]},
+ {d:"2025-09-17",t:"08:41",u:"https://read.williams-journal.org/app/transcripts/20250917?stream=calls#084000_180",to:"Richard Field",
+  what:"Write that night to Richard Quiney to send Stratford’s fire certificate up before the Woburn appeal",
+  q:"I’ll write tonight.",
+  s:"open"},
+ {d:"2025-09-28",t:"13:00",u:"https://read.williams-journal.org/app/transcripts/20250928?stream=talk#130000_480",to:"Mistress Dorcas Ansell (you’d said the same to John Heminges on the 25th)",
+  what:"Have the bad tooth seen to once the king had opened",
+  q:"After Thursday, Mistress.",
+  s:"done",ev:[{d:"2025-10-14",t:"10:48",u:"https://read.williams-journal.org/app/transcripts/20251014?stream=talk#104500_360",txt:"Drawn by Barnaby Yaxley twelve days after the opening:",q:"There is no end to tell. The word went. The tooth followed it. Twelve pence."}]},
+ {d:"2025-10-10",t:"08:19",u:"https://read.williams-journal.org/app/transcripts/20251010?stream=talk#081500_600",to:"Barnaby Yaxley",
+  what:"Come Tuesday at ten, and pay the twelve pence once the tooth was out",
+  q:"Tuesday. Ten. Twelve pence. I will thank you after, as you require, and not a minute before.",
+  s:"done",ev:[{d:"2025-10-14",t:"10:07",u:"https://read.williams-journal.org/app/transcripts/20251014?stream=talk#100500_240",txt:"Tuesday at his chair:",q:"Twelve. Tie the clout. I am not taking the tooth."}]},
+ {d:"2025-10-19",t:"11:44",u:"https://read.williams-journal.org/app/transcripts/20251019?stream=talk#114000_720",to:"Mistress Dorcas Ansell",
+  what:"Write three lines home before touching the play again, for Thursday’s carrier",
+  q:"Thursday’s carrier is Thursday. The three lines will be written before I touch the margin again. That is the order.",
+  s:"done",ev:[{d:"2025-10-23",t:"17:32",u:"https://read.williams-journal.org/app/transcripts/20251023?stream=talk#173000_480",txt:"Handed to Thomas Hobbins:",q:"Twopence. Three lines from Sunday, and one more, if you will let me write it on the corner of this table where the ink can dry before your bag."}]},
+ {d:"2025-10-22",t:"10:53",u:"https://read.williams-journal.org/app/transcripts/20251022?stream=talk#105000_300",to:"Alse Pinder",
+  what:"Leave the cat asleep on the shut chronicle",
+  q:"I promise. If the book is shut, the book can survive him.",
+  s:"done",ev:[{d:"2025-10-22",t:"10:59",u:"https://read.williams-journal.org/app/transcripts/20251022?stream=talk#105900_900",txt:"Upstairs:",q:"There he is. Shut, as you said. The chronicle can be a bed for an hour."}]},
+ {d:"2025-11-07",t:"16:50",u:"https://read.williams-journal.org/app/transcripts/20251107?stream=calls#165000_180",to:"Henry Carey, 1st Lord Hunsdon",
+  what:"Have the tragedy of the two lovers ready before Advent",
+  q:"And a tragedy of two lovers, that will be ready before Advent.",
+  s:"done",ev:[{d:"2025-11-12",t:"09:13",u:"https://read.williams-journal.org/app/transcripts/20251112?stream=talk#091000_720",txt:"Handed to Abel Garnish, finished, on 12 November:",q:"It is the book. The fourteen were last night, for my own mouth. The last line was this morning."}]},
+ {d:"2025-11-07",t:"16:52",u:"https://read.williams-journal.org/app/transcripts/20251107?stream=calls#165000_180",to:"Henry Carey, 1st Lord Hunsdon",
+  what:"Mend what he asked to have mended",
+  q:"It shall be mended, my lord.",
+  s:"done",ev:[{d:"2025-11-07",t:"17:11",u:"https://read.williams-journal.org/app/transcripts/20251107?stream=talk#171000_240",txt:"You passed his order to John Heminges as hose:",q:"Slow. And clean hose for all of us. He did not say whose heel."},{d:"2025-12-23",t:"09:30",u:"https://read.williams-journal.org/app/transcripts/20251223?stream=talk#093000_720",txt:"New hose came from the stock, and before Richmond:",q:"Both of mine, John. They are whole."}],note:"The transcript doesn’t show his lordship’s own words, so reading “it” as the hose is mine."},
+ {d:"2025-11-09",t:"10:54",u:"https://read.williams-journal.org/app/transcripts/20251109?stream=talk#105000_720",to:"Mistress Dorcas Ansell",
+  what:"Lend your shoulders on Tuesday to carry the winter stores",
+  q:"Tuesday you have the shoulders. Today I have been to church, and that is the day.",
+  s:"done",ev:[{d:"2025-11-11",t:"10:44",u:"https://read.williams-journal.org/app/transcripts/20251111?stream=talk#104000_840",txt:"Tuesday at the stalls:",q:"Bacon is a mystery. I have not paid. I am carrying."}]},
+ {d:"2025-11-19",t:"11:07",u:"https://read.williams-journal.org/app/transcripts/20251119?stream=talk#110500_600",to:"Will Kemp",
+  what:"Keep Saturday supper free; you’d bring him something new",
+  q:"Keep Saturday supper free, Will. I’ve somewhat for you that’s not in this play.",
+  s:"done",ev:[{d:"2025-11-22",t:"17:34",u:"https://read.williams-journal.org/app/transcripts/20251122?stream=talk#173200_840",txt:"Three sheets of the wood play, with the weaver for him:",q:"I put in the best of thee, Will."}]},
+ {d:"2025-11-22",t:"08:00",u:"https://read.williams-journal.org/app/transcripts/20251122?stream=calls#080000_180",to:"Richard Quiney",
+  what:"Meet him on Monday at six",
+  q:"Monday at six. God keep you.",
+  s:"done",ev:[{d:"2025-11-24",t:"18:05",u:"https://read.williams-journal.org/app/transcripts/20251124?stream=talk#180500_720",txt:"Monday evening, Carter Lane:",q:"Granted, or gathered?"}]},
+ {d:"2025-11-26",t:"17:08",u:"https://read.williams-journal.org/app/transcripts/20251126?stream=talk#170500_840",to:"John Heminges and the sharers",
+  what:"Make no changes to the lovers after the fourth copying, unless a playing fault demands one",
+  q:"I undertake it. No changes after the copying of the fourth, unless a playing fault demands one.",
+  s:"done",kept:true,ev:[{d:"2025-12-04",t:"09:11",u:"https://read.williams-journal.org/app/transcripts/20251204?stream=talk#091000_720",txt:"You fixed the one playing fault and let two changes you liked go:",q:"Liking a change is not a fault in the playing. Put the pen down, Sam. I am putting mine down."}]},
+ {d:"2025-12-02",t:"09:23",u:"https://read.williams-journal.org/app/transcripts/20251202?stream=talk#092000_720",to:"Richard Cowley",
+  what:"Copy his cues clean that night, the blot lifted",
+  q:"Bring it to the lodging after Errors. I will copy the cues clean tonight, the blot lifted, and you shall have it before you need it.",
+  s:"open",note:"Your screen that day shows Benvolio’s cues with “the blot lifted”, but nothing records the roll going back to him."},
+ {d:"2025-12-04",t:"17:20",u:"https://read.williams-journal.org/app/transcripts/20251204?stream=talk#172000_480",to:"Thomas Hobbins (about the Christmas money your letter promised home)",
+  what:"Send the sixty shillings on a later Thursday",
+  q:"I will not add a line to hurry her, and I will not put sixty shillings in this wrapper. That is another Thursday.",
+  s:"done",ev:[{d:"2025-12-18",t:"12:02",u:"https://read.williams-journal.org/app/transcripts/20251218?stream=talk#120200_480",txt:"First item in the Christmas pack:",q:"Sixty shillings, in canvas. The quarter."}]},
+ {d:"2025-12-15",t:"12:20",u:"https://read.williams-journal.org/app/transcripts/20251215?stream=calls#122000_180",to:"Richard Field",
+  what:"Come to the Fields’ on Sunday",
+  q:"Sunday. I will come. I am not on a boat until the week after.",
+  s:"done",ev:[{d:"2025-12-21",t:"12:50",u:"https://read.williams-journal.org/app/transcripts/20251221?stream=talk#125000_600",txt:"Sunday, to the goose:",q:"The sermon stayed at the porch. I brought an appetite and a damp cloak."}]},
+ {d:"2025-12-19",t:"10:48",u:"https://read.williams-journal.org/app/transcripts/20251219?stream=talk#104500_480",to:"James Burbage",
+  what:"Keep the Blackfriars purchase to yourself",
+  q:"You will not hear it from this one.",
+  s:"done",kept:true,ev:[{d:"2025-12-19",t:"10:49",u:"https://read.williams-journal.org/app/transcripts/20251219?stream=talk#104500_480",txt:"",q:"The cup is empty. The book is empty of this. That is the oath, kept."},{d:"2025-12-19",t:"13:05",u:"https://read.williams-journal.org/app/transcripts/20251219?stream=memos#130500_60",txt:"",q:"The printer did not hear it. The tiring-house will not hear it from me."}]}
+];
+
+const O = [
+ {d:"2025-08-07",t:"11:36",u:"https://read.williams-journal.org/app/transcripts/20250807?stream=talk#113500_720",to:"From Richard Quiney",
+  what:"Repay your two-pound loan, no interest: one pound by Martinmas, the rest by Lady Day",
+  q:"A pound by Martinmas or soon after. The rest by Lady Day following.",
+  s:"open",ev:[{d:"2025-11-24",t:"18:05",u:"https://read.williams-journal.org/app/transcripts/20251124?stream=talk#180500_720",txt:"Half kept so far. The first pound came back on 24 November:",q:"One pound. I have counted it. Of the August two, you owe one pound still."}],note:"The second pound is due by Lady Day 1596."},
+ {d:"2025-08-07",t:"11:38",u:"https://read.williams-journal.org/app/transcripts/20250807?stream=talk#113500_720",to:"From Judith Sadler",
+  what:"Mutton and a pie for your three children on Sunday",
+  q:"Bring the three children on Sunday after the sermon instead of thy purse, and I will have a shoulder of mutton in the bread oven and a pie with a crust for them.",
+  s:"done",ev:[{d:"2025-08-10",t:"12:10",u:"https://read.williams-journal.org/app/transcripts/20250810?stream=talk#121000_660",txt:"Kept that Sunday.",q:""}]},
+ {d:"2025-02-26",t:"11:31",u:"https://read.williams-journal.org/app/transcripts/20250226?stream=calls#113000_240",to:"From Richard Field",
+  what:"Lay by two quires of paper for you at the old price",
+  q:"I will also lay by two quires of the Rochelle crown, at fourpence halfpenny, before the stationers bid it up.",
+  s:"done",ev:[{d:"2025-03-08",t:"10:01",u:"https://read.williams-journal.org/app/transcripts/20250308?stream=talk#100000_480",txt:"",q:"Field laid paper by at the shop, and it can stay there."}]}
+];
+
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const SHORT=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const LABEL={done:"Kept.",not:"Not kept.",open:"Nothing either way."};
+function dayLabel(d){const [y,m,dd]=d.split("-");return `${+dd} ${SHORT[+m-1]}`;}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function link(u,d,t){return `<a href="${J}${u}" target="_blank" rel="noopener">${dayLabel(d)}, ${t}</a>`;}
+
+function render(list,el,grouped){
+  if(!list.length){el.innerHTML=`<p class="empty">No promises match that. Clear the filter to see them all.</p>`;return;}
+  let html="",cur=-1;
+  if(!grouped) html+=`<ol class="ledger">`;
+  list.forEach((e,i)=>{
+    const m=+e.d.split("-")[1]-1;
+    if(grouped && m!==cur){ if(cur!==-1) html+=`</ol>`; html+=`<h2 class="month">${MONTHS[m]}</h2><ol class="ledger">`; cur=m; }
+    const id=`p-${e.d}-${e.t.replace(":","")}-${i}`;
+    const status=e.kept?"Kept, so far.":LABEL[e.s];
+    let ev="";
+    (e.ev||[]).forEach(x=>{
+      ev+=`<p class="ev">${x.txt?esc(x.txt)+" ":""}${x.q?`<q>${esc(x.q)}</q> `:""}${link(x.u,x.d,x.t)}</p>`;
+    });
+    let note=e.note?`<p class="note">${esc(e.note)}${e.noteU?" "+link(e.noteU,e.noteD,e.noteT):""}</p>`:"";
+    if(e.s==="open" && !e.note) note=`<p class="note">Your journal doesn’t say either way.</p>`;
+    html+=`<li class="entry ${e.s}" id="${id}">
+      <div class="when"><span class="day">${dayLabel(e.d)}</span><a href="${J}${e.u}" target="_blank" rel="noopener" aria-label="Open ${dayLabel(e.d)} at ${e.t} in your journal">${e.t}</a></div>
+      <div>
+        <p class="to">${grouped?"To ":""}${esc(e.to)}</p>
+        <p class="what">${esc(e.what)}</p>
+        <blockquote>“${esc(e.q)}”</blockquote>
+        <div class="outcome"><span class="status">${status}</span>${ev?"":" "}${ev}${note}</div>
+      </div></li>`;
+  });
+  html+=`</ol>`;
+  el.innerHTML=html;
+}
+
+let filter="all", term="";
+const counts={all:E.length,done:E.filter(e=>e.s==="done").length,not:E.filter(e=>e.s==="not").length,open:E.filter(e=>e.s==="open").length};
+const fEl=document.getElementById("filters");if(fEl)fEl.innerHTML="";
+[["all","All"],["done","Kept"],["not","Not kept"],["open","Nothing either way"]].forEach(([k,l])=>{
+  const b=document.createElement("button");b.type="button";b.dataset.k=k;
+  b.innerHTML=`${l}<span class="n">${counts[k]}</span>`;
+  b.setAttribute("aria-pressed",k==="all");
+  b.onclick=()=>{filter=k;[...fEl.children].forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===k));update();};
+  fEl.appendChild(b);
+});
+document.getElementById("q").addEventListener("input",ev=>{term=ev.target.value.trim().toLowerCase();update();});
+function update(){
+  const list=E.filter(e=>(filter==="all"||e.s===filter)&&(!term||[e.to,e.what,e.q,e.note||""].join(" ").toLowerCase().includes(term)))
+    .sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+  render(list,document.getElementById("ledger"),true);
+}
+update();
+const _oth=document.getElementById("others");if(_oth){render(O.sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t)),_oth,false);_oth.outerHTML=_oth.innerHTML;}
+</script>
+
+
+</body></html>

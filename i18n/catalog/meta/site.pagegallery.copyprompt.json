@@ -1,0 +1,16 @@
+{
+  "description": "Copy prompt button label.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "996b3d856c3e6974ae2abe34fe2d7802fda8623e8fad73e4e278461451db7f04",
+  "risk": "routine",
+  "auto_merge": true
+}

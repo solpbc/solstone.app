@@ -1,0 +1,16 @@
+{
+  "description": "Link text for William Shakespeare demo journal.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "9b0a437d6946fccee38523e33e0ac51f97c631a6066adee3dd967bb64a63fa30",
+  "risk": "routine",
+  "auto_merge": true
+}

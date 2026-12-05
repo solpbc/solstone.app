@@ -1,0 +1,16 @@
+{
+  "description": "Description for gallery item #08.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 167,
+  "source_revision": "7fd8c6978ffceace5e637b700a6c75e48c48fc90d702949a8a2a24fce3febcce",
+  "risk": "routine",
+  "auto_merge": true
+}

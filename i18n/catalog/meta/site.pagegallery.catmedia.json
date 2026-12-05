@@ -1,0 +1,16 @@
+{
+  "description": "Gallery interest tab: media.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "e8dfbb13cb5ae5cad62359ebfd0e62cd0e8761ce2d678f0c82418cf167252e10",
+  "risk": "routine",
+  "auto_merge": true
+}

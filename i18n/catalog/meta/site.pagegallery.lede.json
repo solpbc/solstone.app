@@ -1,0 +1,16 @@
+{
+  "description": "Gallery intro paragraph.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 308,
+  "source_revision": "d615e66c892ebe9431b11eff71590b6dc107b70874b6e5fb86b20ce9ac1328a2",
+  "risk": "routine",
+  "auto_merge": true
+}

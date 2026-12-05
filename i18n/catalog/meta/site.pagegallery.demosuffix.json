@@ -1,0 +1,16 @@
+{
+  "description": "Suffix after William Shakespeare demo journal link.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 223,
+  "source_revision": "a69d26bf3bd30c841b647c287d569833d2cc92a5bddd562b3642cec20803c178",
+  "risk": "routine",
+  "auto_merge": true
+}

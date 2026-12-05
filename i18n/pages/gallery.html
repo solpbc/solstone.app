@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[[i18n:site.pagegallery.title]]</title>
+    <meta name="description" content="[[i18n:site.pagegallery.description]]">
+    <meta property="og:title" content="[[i18n:site.pagegallery.title]]">
+    <meta property="og:description" content="[[i18n:site.pagegallery.description]]">
+    <meta property="og:url" content="https://solstone.app/gallery">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://solstone.app/static/share-card.png?v=d5755664ab">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="solstone">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
+    <link rel="stylesheet" href="/static/gallery.css?v=94fb70f612">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">[[i18n:site.chrome.skiptocontent]]</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="[[i18n:site.chrome.solstonehome]]" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="[[i18n:site.chrome.main]]">
+                    <a href="/download">[[i18n:site.chrome.download]]</a>
+                    <a href="/features">[[i18n:site.n404.features]]</a>
+                    <a href="/tech">[[i18n:site.chrome.tech]]</a>
+                    <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
+                    <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
+                    <a class="btn btn-primary btn-sm" href="/install">[[i18n:site.chrome.getstarted]]</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">[[i18n:site.chrome.getstarted]]</a>
+                    <details class="site-menu">
+                        <summary>[[i18n:site.chrome.menu]]</summary>
+                        <nav aria-label="[[i18n:site.chrome.main]]">
+                            <a href="/download">[[i18n:site.chrome.download]]</a>
+                            <a href="/features">[[i18n:site.n404.features]]</a>
+                            <a href="/tech">[[i18n:site.chrome.tech]]</a>
+                            <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
+                            <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+
+        <main id="main" tabindex="-1">
+            <section class="band wrap gal-hero" aria-labelledby="gal-h1">
+                <div class="band-inner">
+                    <p class="ts-eyebrow">[[i18n:site.pagegallery.eyebrow]]</p>
+                    <h1 id="gal-h1">[[i18n:site.pagegallery.heading]]</h1>
+                    <p class="gal-lede">[[i18n:site.pagegallery.lede]]</p>
+                    <p class="gal-demo-note">[[i18n:site.pagegallery.demoprefix]] <a href="https://williams-journal.org" target="_blank" rel="noopener">[[i18n:site.pagegallery.demolink]]</a> [[i18n:site.pagegallery.demosuffix]]</p>
+                </div>
+            </section>
+
+            <section class="band wrap" id="gal-root" aria-label="[[i18n:site.pagegallery.sectionlabel]]"
+                data-l-showing="[[i18n:site.pagegallery.showing]]"
+                data-l-of="[[i18n:site.pagegallery.of]]"
+                data-l-pieces="[[i18n:site.pagegallery.pieces]]"
+                data-l-show="[[i18n:site.pagegallery.show]]"
+                data-l-more="[[i18n:site.pagegallery.more]]"
+                data-l-show-all="[[i18n:site.pagegallery.showall]]"
+                data-l-prompt-single="[[i18n:site.pagegallery.promptsingle]]"
+                data-l-prompt-multi="[[i18n:site.pagegallery.promptmulti]]"
+                data-l-copy="[[i18n:site.pagegallery.copyprompt]]"
+                data-l-copied="[[i18n:site.pagegallery.copiedprompt]]"
+                data-l-expand="[[i18n:site.pagegallery.expandprompt]]"
+                data-l-collapse="[[i18n:site.pagegallery.collapseprompt]]">
+                <div class="band-inner">
+                    <div class="gal-toolbar">
+                        <div class="gal-tabs" role="tablist" aria-label="[[i18n:site.pagegallery.filterlabel]]">
+            <button type="button" class="gal-tab" role="tab" aria-selected="true" data-cat="all"><span>[[i18n:site.pagegallery.catall]]</span><span class="gal-tab-n">23</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="stories"><span>[[i18n:site.pagegallery.catstories]]</span><span class="gal-tab-n">4</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="people"><span>[[i18n:site.pagegallery.catpeople]]</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="media"><span>[[i18n:site.pagegallery.catmedia]]</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="patterns"><span>[[i18n:site.pagegallery.catpatterns]]</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="prep"><span>[[i18n:site.pagegallery.catprep]]</span><span class="gal-tab-n">4</span></button>
+                        </div>
+                        <div class="gal-status-count" id="gal-count"></div>
+                    </div>
+                    <div class="gal-grid">
+            <article class="gal-card" data-id="03" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/apart-not-untied/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item03title]]">
+                <img src="/gallery/thumbs/03-apart-not-untied.webp" alt="[[i18n:site.pagegallery.item03alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item03builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item03format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item03title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item03hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/apart-not-untied/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item03act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/apart-not-untied/apart-not-untied.pdf" download>[[i18n:site.pagegallery.item03act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="06" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/people-constellation/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item06title]]">
+                <img src="/gallery/thumbs/06-people-constellation.webp" alt="[[i18n:site.pagegallery.item06alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item06builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item06format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item06title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item06hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/people-constellation/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item06act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="07" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/atlas-where-i-spent-2025/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item07title]]">
+                <img src="/gallery/thumbs/07-atlas-where-i-spent-2025.webp" alt="[[i18n:site.pagegallery.item07alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item07builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item07format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item07title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item07hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/atlas-where-i-spent-2025/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item07act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="21" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/year-as-an-object/claude-legend.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item21title]]">
+                <img src="/gallery/thumbs/21-year-as-an-object.webp" alt="[[i18n:site.pagegallery.item21alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item21builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item21format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item21title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item21hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/year-as-an-object/claude-legend.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item21act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/year2025_sleep_walk.stl" download>[[i18n:site.pagegallery.item21act2]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/chatgpt-legend.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item21act3]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/the_shape_of_2025.stl" download>[[i18n:site.pagegallery.item21act4]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="11" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/2025-wrapped/claude/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item11title]]">
+                <img src="/gallery/thumbs/11-2025-wrapped.webp" alt="[[i18n:site.pagegallery.item11alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item11builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item11format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item11title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item11hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/2025-wrapped/claude/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item11act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/2025-wrapped/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item11act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="08" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/year-in-photos/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item08title]]">
+                <img src="/gallery/thumbs/08-year-in-photos.webp" alt="[[i18n:site.pagegallery.item08alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item08builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item08format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item08title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item08hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/year-in-photos/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item08act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-in-photos/contact-sheet.pdf" download>[[i18n:site.pagegallery.item08act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="15" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/tuesday-before-light/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item15title]]">
+                <img src="/gallery/thumbs/15-tuesday-before-light.webp" alt="[[i18n:site.pagegallery.item15alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item15builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item15format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item15title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item15hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/tuesday-before-light/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item15act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="27" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/map-of-the-year/claude.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item27title]]">
+                <img src="/gallery/thumbs/27-map-of-the-year.webp" alt="[[i18n:site.pagegallery.item27alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item27builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item27format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item27title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item27hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/map-of-the-year/claude.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item27act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/map-of-the-year/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item27act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="24" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/idea-trails/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item24title]]">
+                <img src="/gallery/thumbs/24-idea-trails.webp" alt="[[i18n:site.pagegallery.item24alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item24builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item24format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item24title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item24hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/idea-trails/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item24act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="02" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/2025-in-pixels/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item02title]]">
+                <img src="/gallery/thumbs/02-2025-in-pixels.webp" alt="[[i18n:site.pagegallery.item02alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item02builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item02format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item02title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item02hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/2025-in-pixels/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item02act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="10" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/the-week-that-stopped/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item10title]]">
+                <img src="/gallery/thumbs/10-the-week-that-stopped.webp" alt="[[i18n:site.pagegallery.item10alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item10builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item10format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item10title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item10hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/the-week-that-stopped/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item10act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/the-week-that-stopped/week_that_stopped_episode.mp3" download>[[i18n:site.pagegallery.item10act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="23" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/dear-data-postcards/claude.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item23title]]">
+                <img src="/gallery/thumbs/23-dear-data-postcards.webp" alt="[[i18n:site.pagegallery.item23alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item23builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item23format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item23title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item23hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/dear-data-postcards/claude.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item23act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/dear-data-postcards/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item23act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="22" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/my-2025-encyclopedia/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item22title]]">
+                <img src="/gallery/thumbs/22-my-2025-encyclopedia.webp" alt="[[i18n:site.pagegallery.item22alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item22builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item22format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item22title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item22hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/my-2025-encyclopedia/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item22act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="17" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/portrait-of-the-year/claude.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item17title]]">
+                <img src="/gallery/thumbs/17-portrait-of-the-year.webp" alt="[[i18n:site.pagegallery.item17alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item17builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item17format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item17title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item17hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/portrait-of-the-year/claude.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item17act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/portrait-of-the-year/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item17act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="26" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/three-objects-from-a-year/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item26title]]">
+                <img src="/gallery/thumbs/26-three-objects-from-a-year.webp" alt="[[i18n:site.pagegallery.item26alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item26builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item26format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item26title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item26hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/three-objects-from-a-year/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item26act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="04" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/twelve-things-with-receipts/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item04title]]">
+                <img src="/gallery/thumbs/04-twelve-things-with-receipts.webp" alt="[[i18n:site.pagegallery.item04alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item04builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item04format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item04title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item04hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/twelve-things-with-receipts/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item04act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="14" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/brief-me-for-tomorrow/claude.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item14title]]">
+                <img src="/gallery/thumbs/14-brief-me-for-tomorrow.webp" alt="[[i18n:site.pagegallery.item14alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item14builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item14format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item14title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item14hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/brief-me-for-tomorrow/claude.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item14act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/brief-me-for-tomorrow/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item14act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="13" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/keep-in-touch/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item13title]]">
+                <img src="/gallery/thumbs/13-keep-in-touch.webp" alt="[[i18n:site.pagegallery.item13alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item13builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item13format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item13title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item13hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/keep-in-touch/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item13act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="12" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/promises-kept/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item12title]]">
+                <img src="/gallery/thumbs/12-promises-kept.webp" alt="[[i18n:site.pagegallery.item12alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item12builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item12format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item12title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item12hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/promises-kept/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item12act1]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="09" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/five-exact-tables/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item09title]]">
+                <img src="/gallery/thumbs/09-five-exact-tables.webp" alt="[[i18n:site.pagegallery.item09alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item09builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item09format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item09title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item09hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/five-exact-tables/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item09act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/five-exact-tables/five-exact-tables.csv" download>[[i18n:site.pagegallery.item09act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="25" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/every-moment-as-a-dot/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item25title]]">
+                <img src="/gallery/thumbs/25-every-moment-as-a-dot.webp" alt="[[i18n:site.pagegallery.item25alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item25builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item25format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item25title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item25hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/every-moment-as-a-dot/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item25act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/every-moment-as-a-dot/claude-moments.csv" download>[[i18n:site.pagegallery.item25act2]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/every-moment-as-a-dot/claude-sleep.csv" download>[[i18n:site.pagegallery.item25act3]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="05" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/sleep-and-energy/claude.html" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item05title]]">
+                <img src="/gallery/thumbs/05-sleep-and-energy.webp" alt="[[i18n:site.pagegallery.item05alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item05builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item05format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item05title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item05hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/sleep-and-energy/claude.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item05act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/sleep-and-energy/chatgpt.html" target="_blank" rel="noopener">[[i18n:site.pagegallery.item05act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="19" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/ready-for-the-appointment/" target="_blank" rel="noopener" aria-label="[[i18n:site.pagegallery.item19title]]">
+                <img src="/gallery/thumbs/19-ready-for-the-appointment.webp" alt="[[i18n:site.pagegallery.item19alt]]" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">[[i18n:site.pagegallery.item19builder]]</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>[[i18n:site.pagegallery.item19format]]</span>
+                </div>
+                <h2 class="gal-card-title">[[i18n:site.pagegallery.item19title]]</h2>
+                <p class="gal-card-hook">[[i18n:site.pagegallery.item19hook]]</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/ready-for-the-appointment/" target="_blank" rel="noopener">[[i18n:site.pagegallery.item19act1]]</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/ready-for-the-appointment/the-tooth-brief-for-tuesday-at-ten.pdf" download>[[i18n:site.pagegallery.item19act2]]</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+                    </div>
+                    <div class="gal-pager" id="gal-pager" hidden>
+                        <span class="gal-pager-status" id="gal-pager-status"></span>
+                        <div class="gal-pager-group">
+                            <button type="button" class="gal-btn gal-btn-primary" id="gal-load-more"></button>
+                            <button type="button" class="gal-btn-link" id="gal-show-all"></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band wrap gal-close" aria-labelledby="gal-close-h2">
+                <div class="band-inner">
+                    <h2 id="gal-close-h2">[[i18n:site.pagegallery.closeheading]]</h2>
+                    <p>[[i18n:site.pagegallery.closebody]]</p>
+                    <div class="gal-close-actions">
+                        <a class="gal-btn gal-btn-primary" href="https://williams-journal.org" target="_blank" rel="noopener">[[i18n:site.pagegallery.closeprimary]]</a>
+                        <a class="gal-btn gal-btn-secondary" href="/features">[[i18n:site.pagegallery.closesecondary]]</a>
+                    </div>
+                    <p class="gal-colophon">[[i18n:site.pagegallery.colophon]]</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="[[i18n:site.chrome.footer]]">
+                    <a href="/download">[[i18n:site.chrome.download]]</a>
+                    <a href="/mobile">[[i18n:site.n404.mobile]]</a>
+                    <a href="/features">[[i18n:site.n404.features]]</a>
+                    <a href="/tech">[[i18n:site.chrome.tech]]</a>
+                    <a href="/integrate">[[i18n:site.chrome.integrate]]</a>
+                    <a href="https://services.solstone.app">[[i18n:site.chrome.services]]</a>
+                    <a href="https://solpbc.org/privacy">[[i18n:site.chrome.privacy]]</a>
+                    <a href="/releases">[[i18n:site.chrome.releases]]</a>
+                    <a href="https://trust.solstone.app">[[i18n:site.chrome.trust]]</a>
+                    <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
+                    <a href="/brand">[[i18n:site.n404.brand]]</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">[[i18n:site.branddayground.n2026solpbcyourjournalisalways]]</p>
+            </div>
+        </footer>
+    </div>
+    <div id="gal-live" class="visually-hidden" aria-live="polite"></div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+    <script src="/static/gallery.js?v=16c393943d" defer></script>
+</body>
+</html>

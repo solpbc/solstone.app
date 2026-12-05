@@ -1,0 +1,16 @@
+{
+  "description": "Prompt tray heading for one prompt.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "ab05de18ebfd4d7368679aada4510bc65e0d12eacfbe3d82ea20e150a88f1f25",
+  "risk": "routine",
+  "auto_merge": true
+}

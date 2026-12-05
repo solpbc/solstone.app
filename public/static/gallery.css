@@ -1,0 +1,343 @@
+/* /gallery page styles — layered on tokens.css, tokens-dark.css, and site.css */
+.gal-hero .band-inner { padding-block: 30px; }
+.gal-hero .ts-eyebrow {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-text-aa);
+  margin-bottom: 10px;
+}
+.gal-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4.2vw, 44px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+.gal-lede {
+  margin-top: 16px;
+  max-width: 64ch;
+  font-size: clamp(16px, 1.8vw, 18px);
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.gal-demo-note {
+  margin-top: 18px;
+  max-width: 66ch;
+  padding-left: 14px;
+  border-left: 3px solid var(--orange);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.gal-demo-note a {
+  color: var(--orange-text-aa);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gal-demo-note a:hover { color: var(--ink); }
+
+.gal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 24px;
+}
+.gal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.gal-tab {
+  appearance: none;
+  border: 1px solid var(--hairline-2);
+  background: var(--cream);
+  color: var(--ink-soft);
+  font: 500 13.5px/1.2 var(--font-body);
+  min-height: 44px;
+  padding: 0 11px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.14s, border-color 0.14s, color 0.14s;
+}
+.gal-tab:hover { color: var(--ink); border-color: var(--ink-faint); }
+.gal-tab[aria-selected="true"] {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--ink-on-brand);
+  font-weight: 600;
+}
+.gal-tab-n { font-size: 12px; opacity: 0.78; font-variant-numeric: tabular-nums; }
+.gal-tab[aria-selected="true"] .gal-tab-n { opacity: 0.88; }
+.gal-status-count {
+  font-size: 14px;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .gal-toolbar { display: block; min-width: 0; max-width: 100%; }
+  .gal-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    min-width: 0;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .gal-tabs::-webkit-scrollbar { display: none; }
+}
+
+.gal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+@media (max-width: 740px) {
+  .gal-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+.gal-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--cream-bright);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  overflow: hidden;
+  min-width: 0;
+}
+.gal-card[hidden] { display: none; }
+
+.gal-thumb-link {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--cream);
+  border-bottom: 1px solid var(--hairline);
+}
+.gal-thumb-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+.gal-thumb-link:hover img,
+.gal-thumb-link:focus-visible img { transform: scale(1.018); }
+
+.gal-card-body {
+  padding: 18px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+.gal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 13px;
+  color: var(--ink-faint);
+  margin-bottom: 6px;
+}
+.gal-builder { color: var(--orange-text-aa); font-weight: 600; }
+.gal-card-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+.gal-card-hook {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0 0 16px;
+}
+
+.gal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 16px;
+}
+.gal-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 9px;
+  font: 600 14px/1.2 var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.14s, border-color 0.14s;
+}
+.gal-btn-primary {
+  background: var(--orange);
+  border: 1px solid var(--orange);
+  color: var(--ink-on-brand);
+}
+.gal-btn-primary:hover { background: #DB8330; border-color: #DB8330; color: var(--ink-on-brand); }
+.gal-btn-secondary {
+  background: var(--cream);
+  border: 1px solid var(--hairline-2);
+  color: var(--ink);
+}
+.gal-btn-secondary:hover { border-color: var(--ink-faint); background: var(--paper); color: var(--ink); }
+
+.gal-prompt-tray {
+  border-top: 1px solid var(--hairline);
+  padding-top: 12px;
+}
+.gal-prompt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.gal-prompt-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.gal-prompt-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.gal-mini-btn {
+  appearance: none;
+  border: 1px solid var(--hairline-2);
+  background: var(--cream);
+  color: var(--ink-soft);
+  font: 600 13px/1 var(--font-body);
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.gal-mini-btn:hover { color: var(--ink); border-color: var(--ink-faint); }
+.gal-mini-btn.is-copied {
+  background: var(--success-wash);
+  color: var(--success-ink);
+  border-color: var(--success-ink);
+}
+.gal-prompt-switcher { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.gal-prompt-sw-btn {
+  appearance: none;
+  border: 1px solid var(--hairline-2);
+  background: transparent;
+  color: var(--ink-soft);
+  font: 500 12px/1 var(--font-body);
+  min-height: 36px;
+  padding: 0 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.gal-prompt-sw-btn[aria-selected="true"] {
+  background: var(--orange-wash);
+  border-color: var(--orange-text-aa);
+  color: var(--ink);
+  font-weight: 600;
+}
+.gal-prompt-box { background: var(--cream); border-radius: 8px; padding: 10px 12px; }
+.gal-prompt-preview {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+.gal-prompt-preview.is-open {
+  display: block;
+  -webkit-line-clamp: unset;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.gal-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hairline);
+}
+.gal-pager[hidden] { display: none; }
+.gal-pager-group { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.gal-pager-status { font-size: 14px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.gal-btn-link {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--orange-text-aa);
+  font: 600 14px/1 var(--font-body);
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gal-btn-link:hover { color: var(--ink); }
+
+.gal-close h2 {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.8vw, 28px);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.gal-close p {
+  max-width: 62ch;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0 0 18px;
+}
+.gal-close-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.gal-colophon {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+  border-top: 1px solid var(--hairline);
+  padding-top: 14px;
+  margin: 0;
+  max-width: 72ch;
+}
+@media (max-width: 520px) {
+  .gal-card-body { padding: 16px; }
+}

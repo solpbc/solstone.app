@@ -1,0 +1,16 @@
+{
+  "description": "Gallery closing colophon.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 278,
+  "source_revision": "123348aab7dbd9d22275fb2cd359ca43ad7a33e544c3e8e28cda8d0dbb1c9cbe",
+  "risk": "routine",
+  "auto_merge": true
+}

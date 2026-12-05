@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2025, Wrapped</title>
+<link rel="icon" href="data:,">
+<style>
+/* VOICE: tender, exact, owner's-eyes-only — a year told in his own words, every number with its definition.
+   IDEA: a bound annual ledger kept by candle: each chapter a gathering of leaves, each figure an entry.
+   PICTURE: real journal photographs and portraits, full-bleed; a living mist of ink and pigment behind.
+   COLOUR and TYPE: mineral pigments per chapter (obsidian, indigo, paper, ember, forest, darkroom, gold); Fraunces + Instrument Sans.
+   LAYOUT: one full-screen beat per chapter; headline lands first, evidence unfolds beneath and beside. */
+:root{color-scheme:dark;--ink:#f3ece0;--mute:#b9ae9c;--line:rgba(243,236,224,.16);--acc:#e0a25a;--card:rgba(255,248,236,.06);--fd:'Fraunces',Georgia,serif;--fs:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#0e0c0b;color:var(--ink);font:16px/1.55 var(--fs);overflow:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body[data-tone=light]{--ink:#1e1a15;--mute:#5d5446;--line:rgba(30,26,21,.16);--card:rgba(30,26,21,.05);--acc:#a4441f}
+h1,h2,h3{font-family:var(--fd);font-weight:500;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-tone="dark">
+
+<style>
+#atmo{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.top{position:fixed;z-index:20;top:0;left:0;right:0;display:flex;align-items:center;gap:12px;padding:12px clamp(12px,3vw,28px)}
+.prog{flex:1;display:flex;gap:4px;align-items:center}
+.prog button{flex:1;height:22px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.prog button::after{content:"";position:absolute;left:0;right:0;top:9px;height:3px;border-radius:2px;background:var(--line);transition:background .4s}
+.prog button.done::after{background:color-mix(in srgb,var(--ink) 55%,transparent)}
+.prog button.cur::after{background:var(--acc)}
+.prog button span{position:absolute;top:24px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;color:var(--mute);opacity:0;pointer-events:none;transition:opacity .2s;background:var(--card);padding:2px 6px;border-radius:4px}
+.prog button:hover span,.prog button:focus-visible span{opacity:1}
+.pill{border:1px solid var(--line);background:color-mix(in srgb,var(--card) 80%,transparent);backdrop-filter:blur(10px);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;white-space:nowrap}
+.pill:hover{border-color:var(--acc)}
+.pill svg{width:16px;height:16px}
+.dock{position:fixed;z-index:15;left:0;right:0;bottom:0;height:76px;pointer-events:none;background:linear-gradient(to top,var(--dock,#0e0c0b) 82%,transparent);transition:opacity .4s}
+body[data-ch="0"] .dock,body[data-ch="9"] .dock{opacity:0}
+.navb{position:fixed;z-index:20;bottom:16px;display:flex;gap:8px;right:clamp(12px,3vw,28px)}
+.navb .pill{min-width:44px;min-height:44px;justify-content:center}
+.cnum{position:fixed;z-index:20;bottom:24px;left:clamp(12px,3vw,28px);font-size:13px;color:var(--mute)}
+@media(max-width:700px){.cnum{display:none}}
+#stage{position:fixed;inset:0;z-index:5}
+.ch{position:absolute;inset:0 0 72px;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:68px clamp(16px,4vw,60px) 28px;visibility:hidden;opacity:0;transform:translateY(26px) scale(.99);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1),visibility 0s .7s}
+.ch::-webkit-scrollbar{display:none}
+.ch.on{visibility:visible;opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.ch.prev{transform:translateY(-26px) scale(.99)}
+.wrap{max-width:1320px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.2vh,26px)}
+.b1,.b2,.b3{opacity:0;transform:translateY(14px);transition:opacity .55s cubic-bezier(.2,.8,.2,1),transform .55s cubic-bezier(.2,.8,.2,1)}
+.ch.on .b1{opacity:1;transform:none;transition-delay:.06s}.ch.on .b2{opacity:1;transform:none;transition-delay:.18s}.ch.on .b3{opacity:1;transform:none;transition-delay:.30s}
+.kick{font-size:14px;color:var(--mute);margin:0 0 6px}
+.hl{font-size:clamp(34px,5.4vw,76px)}
+.hl em{font-style:italic;font-weight:400}
+.sub{font-size:clamp(16px,1.35vw,19px);color:var(--mute);max-width:64ch;margin:10px 0 0}
+.def{font-size:13px;color:var(--mute);line-height:1.45}
+.big{font-family:var(--fd);font-variant-numeric:lining-nums tabular-nums;font-weight:400;line-height:1}
+.q{font-family:var(--fd);font-style:italic;font-weight:400}
+.q::before{content:"\201C"}.q::after{content:"\201D"}
+.src{font-size:13px;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line);white-space:nowrap}
+.src:hover{color:var(--ink);border-color:var(--acc)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;backdrop-filter:blur(6px)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:none;border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer;min-height:36px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#15110d}
+body[data-tone=light] .seg button[aria-pressed=true]{color:#f3ece0}
+.ph{background:#1b1714;overflow:hidden;position:relative}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.ph img.ok{opacity:1}
+</style>
+
+<canvas id="atmo" aria-hidden="true"></canvas>
+<div class="top">
+  <nav class="prog" id="prog" aria-label="Chapters"></nav>
+  <button class="pill" id="careBtn" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 14s-5.5-3.2-5.5-7.2A3 3 0 0 1 8 4.6a3 3 0 0 1 5.5 2.2C13.5 10.8 8 14 8 14z"/></svg><span>Care &amp; Scope</span></button>
+</div>
+<div class="dock" aria-hidden="true"></div><div class="cnum" id="cnum"></div>
+<div class="navb"><button class="pill" id="prevB" aria-label="Previous chapter"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3 5 8l5 5"/></svg>Prev</button><button class="pill" id="nextB" aria-label="Next chapter">Next<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m6 3 5 5-5 5"/></svg></button></div>
+
+<main id="stage">
+
+<!-- 0 OPENING -->
+<style>
+#c0{padding:0;bottom:0}
+#c0 .hero{position:absolute;inset:0}
+#c0 .hero img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 9s ease-out,opacity 1.2s}
+#c0.on .hero img{transform:scale(1)}
+#c0 .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,7,.55) 0%,rgba(10,8,7,.05) 35%,rgba(10,8,7,.35) 60%,rgba(10,8,7,.92) 100%)}
+#c0 .txt{position:absolute;left:0;right:0;bottom:0;padding:0 clamp(18px,5vw,72px) clamp(92px,12vh,130px);max-width:1200px}
+#c0 h1{font-size:clamp(56px,10vw,150px);font-weight:400;letter-spacing:-.03em}
+#c0 h1 em{font-weight:300}
+#c0 .q{font-size:clamp(20px,2.4vw,32px);max-width:30ch;display:block;margin:14px 0 8px}
+#c0 .meta{display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;color:#d6ccbb;font-size:14px}
+</style>
+<section class="ch" id="c0" data-name="Opening" data-tone="dark" aria-label="Opening">
+  <div class="hero ph"><img id="openImg" alt="The desk at first light: the account book open at a fresh leaf, frost on the panes, 1 January 2025"></div>
+  <div class="veil"></div>
+  <div class="txt">
+    <p class="kick b1" style="color:#d6ccbb">For William Shakespeare's eyes only · from his journal, 1 January – 31 December 2025</p>
+    <h1 class="b1">2025, <em>Wrapped</em></h1>
+    <p class="b2"><span class="q" id="openQ">A new leaf. It is still 1594. The Queen is in it for twenty pounds, not yet had.</span></p>
+    <div class="meta b3"><span>Your words on the stair, 1 January, 08:41</span><a class="src" id="openQL" href="#">Hear it in the journal</a><a class="src" id="openPL" href="#">The photograph, 08:00</a><span>Press → or Next to begin</span></div>
+  </div>
+</section>
+
+<!-- 1 LEDGER -->
+<style>
+.ledger{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.6fr);gap:clamp(18px,3vw,44px);align-items:start}
+.lrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:11px 0;border-top:1px solid var(--line)}
+.lrow .n{font-family:var(--fd);font-size:clamp(24px,2.4vw,34px);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lrow .k{font-weight:600;font-size:15px}
+.lrow .def{grid-column:1/-1}
+.spark{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;align-items:end;height:34px;grid-column:1/-1}
+.spark i{display:block;background:var(--acc);opacity:.75;border-radius:2px 2px 0 0;min-height:1px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-size:11px;color:var(--mute);text-align:center}
+.lmain{column-count:2;column-gap:28px}
+.lmain .lrow{break-inside:avoid}
+@media(max-width:900px){.ledger{grid-template-columns:1fr}.lmain{column-count:1}}
+</style>
+<section class="ch" id="c1" data-name="The record" data-tone="light" aria-label="The whole record">
+ <div class="wrap">
+  <div class="ledger">
+   <div>
+    <p class="kick b1">Chapter one · the whole record</p>
+    <h2 class="hl b1"><span id="actBig">1,902</span> moments across <em>365</em> days.</h2>
+    <p class="sub b2">Every day of 2025 left something behind. Here is the whole ledger, month by month, with what each line counts.</p>
+    <div class="panel b3" style="margin-top:18px">
+      <p class="def" style="margin:0">Moments = activities in your journal's four areas of life (Plays and Poems; The Lord Chamberlain's Men; St Helen's and the Town; Stratford and Kin). Bars below each line are its twelve months, January to December, each line scaled to its own busiest month.</p>
+      <div class="months" style="margin-top:10px" id="mLabels"></div>
+    </div>
+   </div>
+   <div class="lmain b2" id="ledgerRows"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 2 DAYS -->
+<style>
+.days{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.9fr);gap:clamp(16px,2.4vw,32px);align-items:start}
+.cal{display:grid;grid-template-columns:34px repeat(31,minmax(0,1fr));gap:2px;user-select:none;touch-action:none}
+.cal .ml{font-size:11px;color:var(--mute);align-self:center}
+.cell{height:clamp(24px,4.2vh,40px);position:relative;border-radius:3px;background:rgba(255,255,255,.04);cursor:pointer;overflow:hidden}
+.cell.off{background:transparent;cursor:default}
+.cell b{position:absolute;left:18%;right:18%;bottom:0;background:linear-gradient(180deg,#f0c27b,#c46b2f);border-radius:2px 2px 0 0}
+.cell.away{box-shadow:inset 0 0 0 1px #8fd0b0}
+.cell .pd{position:absolute;top:2px;right:2px;width:4px;height:4px;border-radius:50%;background:#fff}
+.cell.sel{outline:2px solid #fff;outline-offset:1px;z-index:2}
+.cell.hid{opacity:.15;pointer-events:none}
+.dctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:10px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.dpanel{display:grid;gap:10px}
+.dpanel .ph{aspect-ratio:4/3;border-radius:10px;cursor:zoom-in}
+.dnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dnums div{border-top:1px solid var(--line);padding-top:6px}
+.dnums b{display:block;font-family:var(--fd);font-weight:400;font-size:22px;white-space:nowrap}
+.dnums span{font-size:12px;color:var(--mute)}
+.dq{font-size:clamp(17px,1.5vw,21px);line-height:1.35;margin:0}
+@media(max-width:980px){.days{grid-template-columns:1fr}}
+@media(max-width:560px){#metricSeg{border-radius:18px;flex-wrap:nowrap}#metricSeg button{padding:6px 8px;font-size:12px;min-height:32px;white-space:nowrap}.cal{grid-template-columns:22px repeat(31,minmax(0,1fr));gap:1px}.cal .ml{font-size:9px}.cell{height:18px}.cell .pd{width:3px;height:3px}}
+</style>
+<section class="ch" id="c2" data-name="365 days" data-tone="dark" aria-label="365 days in motion">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter two · 365 days in motion</p>
+  <h2 class="hl b1"><span id="stepBig">3,509,150</span> steps, and every day <em>has a voice</em>.</h2></div>
+  <div class="days b2">
+   <div>
+    <div class="dctl"><div class="seg" id="metricSeg" role="group" aria-label="Measure shown"></div><span class="def" id="metricDef"></span></div>
+    <div class="cal" id="cal" role="grid" aria-label="Calendar of 2025"></div>
+    <div style="margin-top:12px"><label class="vh" for="scrub">Scrub through the year</label><input type="range" id="scrub" min="0" max="364" value="231"></div>
+    <div class="leg"><span><i style="background:linear-gradient(#f0c27b,#c46b2f)"></i>Bar height: the chosen measure, scaled to the year's highest day</span><span><i style="background:#fff;border-radius:50%"></i>Photograph that day</span><span><i style="box-shadow:inset 0 0 0 1px #8fd0b0"></i>No visit home that day (42 days)</span></div>
+   </div>
+   <div class="panel dpanel" id="dpanel" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 3 PEOPLE -->
+<style>
+.ppl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,2.4vw,34px);align-items:start}
+.orb{position:relative;aspect-ratio:1/1;max-height:min(calc(100dvh - 520px),600px);min-height:300px;width:100%;margin:0 auto}
+@media(max-width:980px){.orb{max-height:none}}
+.orb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orb .nd{transition:transform 1s cubic-bezier(.16,1,.3,1);cursor:pointer}
+.orb .nd:hover circle.rim,.orb .nd:focus circle.rim{stroke:#fff;stroke-width:2.5}
+.otip{position:absolute;pointer-events:none;background:#15100c;color:#f3ece0;border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:6px 9px;font-size:13px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .15s;z-index:3}
+.cast{max-height:min(56vh,560px);padding-bottom:8px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin-top:10px;padding-right:4px}
+.crow{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.av{width:40px;height:40px;border-radius:50%;overflow:hidden;background:#3a2a22;display:grid;place-items:center;font-family:var(--fd);font-size:15px;color:#f3d7b8;flex:none}
+.av img{width:100%;height:100%;object-fit:cover}
+.crow .nm{font-weight:600;font-size:14px;line-height:1.25}
+.crow .rl{font-size:12px;color:var(--mute);line-height:1.3}
+.crow .bar{height:4px;border-radius:2px;background:var(--acc);margin-top:4px}
+.crow .ct{text-align:right;font-size:13px;white-space:nowrap}
+.crow .ct b{font-family:var(--fd);font-weight:400;font-size:20px;display:block}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fbar input{flex:1;min-width:160px;font:16px var(--fs);padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+.duo .panel{padding:12px;display:grid;gap:6px}
+.duo .fs{display:flex;gap:6px}
+.duo b{font-family:var(--fd);font-weight:400;font-size:26px}
+@media(max-width:980px){.ppl{grid-template-columns:1fr}.duo{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.duo{grid-template-columns:1fr}}
+</style>
+<section class="ch" id="c3" data-name="People" data-tone="dark" aria-label="The people of your year">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter three · the people of your year</p>
+  <h2 class="hl b1"><em>65 people</em> across 63 entries filled your rooms — Mistress Ansell on 177 days.</h2>
+  <p class="sub b2">Counted from your journal's own attendance: someone counts on a day when they were present or heard in a recorded moment. 63 entries = 62 individuals and one combined entry for three hired men (65 people). Two more people appear only in photographs and are kept apart below.</p></div>
+  <div class="ppl b2">
+   <div>
+    <div class="seg" id="pMetric" role="group" aria-label="Rank people by"><button aria-pressed="true" data-m="days">Days together</button><button aria-pressed="false" data-m="ln">Spoken lines</button></div>
+    <div class="orb" id="orb"><svg id="orbSvg" viewBox="-392 -392 784 784" role="img" aria-label="Constellation of people, nearest ring = most days together"></svg><div class="otip" id="otip"></div></div>
+   </div>
+   <div>
+    <div class="fbar"><label class="vh" for="pq">Search the cast</label><input id="pq" type="search" placeholder="Search the full cast"><div class="seg" id="pGrp" role="group" aria-label="Filter by circle"></div></div>
+    <p class="def" id="castDef" style="margin:8px 0 0"></p>
+    <div class="cast" id="cast"></div>
+   </div>
+  </div>
+  <div class="b3"><h3 style="font-size:22px">Double acts</h3><p class="def" style="margin:4px 0 10px">Shared company = days on which both were present in the same recorded moment (you were there too). Moments = how many such moments in all.</p><div class="duo" id="duo"></div></div>
+ </div>
+</section>
+
+<!-- 4 PLACES -->
+<style>
+.plc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(16px,2.4vw,32px);align-items:start}
+.maps{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:10px}
+.mapbox{position:relative;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);overflow:hidden}
+.mapbox svg{display:block;width:100%;height:100%}
+.mapbox .ttl{position:absolute;left:10px;top:8px;font-size:12px;color:var(--mute);pointer-events:none}
+.mb-main{grid-row:span 2;aspect-ratio:1.18/1}
+.mb-in{aspect-ratio:1.4/1}
+.jr{display:grid;gap:10px;align-content:start;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding-right:4px}
+.jr .panel{padding:12px 14px}
+.jr h4{margin:0;font-family:var(--fd);font-weight:500;font-size:19px}
+.stops{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.thumbs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.thumbs .ph{flex:none;width:84px;aspect-ratio:4/3;border-radius:6px;cursor:zoom-in;scroll-snap-align:start;border:0;padding:0}
+.pinfo{margin-top:10px}
+.mk{cursor:pointer}
+.mk:hover circle,.mk:focus circle{stroke:#fff;stroke-width:2}
+@media(max-width:1000px){.plc{grid-template-columns:1fr}}
+@media(max-width:600px){.maps{grid-template-columns:1fr}.mb-main{grid-row:auto}}
+</style>
+<section class="ch" id="c4" data-name="Places" data-tone="dark" aria-label="Places and journeys">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter four · places &amp; journeys</p>
+  <h2 class="hl b1">Two roads home to <em>Henley Street</em>, and one to the Queen.</h2>
+  <p class="sub b2">31 named places from your recorded locations, drawn at their recorded coordinates. Home is Mistress Ansell's house: you were there on 323 of 365 days.</p></div>
+  <div class="plc b2">
+   <div>
+    <div class="dctl"><div class="seg" id="plMetric" role="group" aria-label="Size places by"><button aria-pressed="true" data-m="days">Days</button><button aria-pressed="false" data-m="hrs">Hours</button><button aria-pressed="false" data-m="v">Visits</button></div><span class="def" id="plDef"></span></div>
+    <div class="maps">
+     <div class="mapbox mb-main"><span class="ttl">The road: London to Warwickshire · dashed lines join each journey's stops in order</span><svg id="mapMain" role="img" aria-label="Map of all places"></svg></div>
+     <div class="mapbox mb-in"><span class="ttl">The City, close up</span><svg id="mapCity" role="img" aria-label="City of London places"></svg></div>
+     <div class="mapbox mb-in"><span class="ttl">Stratford, close up</span><svg id="mapStrat" role="img" aria-label="Stratford places"></svg></div>
+    </div>
+    <p class="def" id="mapFoot" style="margin-top:8px"></p>
+   </div>
+   <div>
+    <div class="panel pinfo" id="pinfo" aria-live="polite" style="margin-top:0"></div>
+    <h3 style="font-size:21px;margin:16px 0 8px">The three stretches away from home</h3>
+    <div class="jr" id="jr"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 PHOTOGRAPHS -->
+<style>
+#c5{--acc:#e0584a}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;padding:14px;border-radius:12px;background:#0c0909;border:1px solid rgba(255,255,255,.08)}
+.fr{border:0;padding:0;background:none;text-align:left;cursor:zoom-in}
+.fr .ph{aspect-ratio:4/3;border-radius:2px;box-shadow:0 0 0 3px #1a1514}
+.fr small{display:block;font-size:11px;color:#a8988a;margin-top:5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr.hid{display:none}
+.mtag{grid-column:1/-1;font-family:var(--fd);font-size:18px;color:#e8d9c8;margin:6px 0 -2px;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:4px}
+.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.top3 button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px;text-align:left;cursor:pointer;display:grid;gap:6px}
+.top3 button[aria-pressed=true]{border-color:var(--acc)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.strip .ph{aspect-ratio:4/3;border-radius:3px}
+@media(max-width:700px){.top3{grid-template-columns:1fr}.sheet{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;padding:8px}}
+</style>
+<section class="ch" id="c5" data-name="Photographs" data-tone="dark" aria-label="The year in photographs">
+ <div class="wrap" style="justify-content:flex-start">
+  <div><p class="kick b1">Chapter five · the year in photographs</p>
+  <h2 class="hl b1"><em>183</em> photographs on 123 days.</h2>
+  <p class="sub b2">Photographs only — screenshots are kept out. Your three most-photographed days, then the whole contact sheet in order. Tap any frame for the full print, its time and its journal entry.</p></div>
+  <div class="top3 b2" id="top3"></div>
+  <div class="dctl b3" style="margin:0"><div class="seg" id="phFilter" role="group" aria-label="Show"></div><span class="def" id="phCount"></span></div>
+  <div class="sheet b3" id="sheet"></div>
+ </div>
+</section>
+
+<!-- 6 SEASONS -->
+<style>
+.season{position:relative;height:clamp(240px,34vh,400px)}
+.season svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tps{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.tps::-webkit-scrollbar{display:none}
+.tp{flex:0 0 min(300px,80vw);scroll-snap-align:start;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;display:grid;gap:6px;align-content:start}
+.tp.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.tp .q{font-size:17px;line-height:1.35}
+.tp time{font-size:12px;color:var(--mute)}
+.fkey{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.fkey span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+</style>
+<section class="ch" id="c6" data-name="Seasons" data-tone="light" aria-label="How the seasons shifted">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter six · how the seasons shifted</p>
+  <h2 class="hl b1">August belonged to <em>Stratford</em>; December, to the company.</h2>
+  <p class="sub b2">Recorded moments per month in each area of your life. Stratford and Kin peaked at 71 in August; The Lord Chamberlain's Men reached 103 in December, the busiest month of any area.</p></div>
+  <div class="b2"><div class="fkey" id="fkey"></div></div>
+  <div class="season b2" id="season"><svg id="seasonSvg" role="img" aria-label="Stacked monthly moments by area"></svg></div>
+  <div class="b3"><p class="def" style="margin:0 0 8px">Turning points, in your own recorded words. Tap a marker or a card.</p><div class="tps" id="tps"></div>
+  <div style="display:flex;gap:8px;margin-top:8px"><button class="pill" id="tpPrev" aria-label="Previous turning point">‹</button><button class="pill" id="tpNext" aria-label="Next turning point">›</button></div></div>
+ </div>
+</section>
+
+<!-- 7 BODY -->
+<style>
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,40px);align-items:center}
+.bstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+.bstats div{border-top:1px solid var(--line);padding-top:8px}
+.bstats b{display:block;font-family:var(--fd);font-weight:400;font-size:clamp(28px,3vw,44px);line-height:1.05;white-space:nowrap}
+.bstats span{font-size:13px;color:var(--mute)}
+.mbar{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr);gap:6px 12px;align-items:center;font-size:12px}
+.mbar .h{color:var(--mute)}
+.mbar .t{height:14px;border-radius:3px;position:relative}
+.mbar .t i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.mbar .t em{position:absolute;left:6px;top:-1px;font-style:normal;font-size:11px;color:#0f1418;white-space:nowrap}
+@media(max-width:900px){.body{grid-template-columns:1fr}}
+</style>
+<section class="ch" id="c7" data-name="Body" data-tone="dark" aria-label="The body, measured">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter seven · the body, measured</p>
+  <h2 class="hl b1"><em>2,666.9 km</em> on foot, and 2,383 hours asleep.</h2>
+  <p class="sub b2">Plain measurements from Apple Health, imported for all 365 days. Totals and extremes only — no readings are interpreted, and heart-rate variability and sleep stages are left out entirely.</p></div>
+  <div class="body b2">
+   <div class="bstats" id="bstats"></div>
+   <div class="panel"><div class="mbar" id="mbar"></div><p class="def" style="margin:10px 0 0">Each bar is that month's total, scaled to the largest month. Steps and distance come from the same device count; sleep combines the 6 nights recorded in two sessions.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 8 AWARDS -->
+<style>
+.aw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;perspective:1400px}
+.card{position:relative;min-height:clamp(230px,30vh,290px);border:0;padding:0;background:none;cursor:pointer;text-align:left}
+.card .in{position:absolute;inset:0;transition:transform .9s cubic-bezier(.2,.9,.25,1.12);transform-style:preserve-3d}
+.card[aria-pressed=true] .in{transform:rotateY(180deg)}
+.card .fa{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.card .fr1{background:linear-gradient(160deg,#3b2d16,#17120a 70%);border:1px solid rgba(224,180,100,.35);box-shadow:0 18px 40px -22px #000}
+.card .fr1::before{content:"";position:absolute;inset:6px;border:1px solid rgba(224,180,100,.22);border-radius:10px;pointer-events:none}
+.card .bk{background:#f1e8d6;color:#1e1a15;transform:rotateY(180deg)}
+.card h4{margin:0;font-family:var(--fd);font-weight:500;font-size:20px;color:#f0cf8a}
+.card .fig{font-family:var(--fd);font-size:clamp(34px,3.2vw,48px);line-height:1;color:#fff5e2}
+.card .who{font-size:13px;color:#d9c9a8}
+.card .flip{margin-top:auto;font-size:12px;color:#c9b48a}
+.card .bk .q{font-size:16px;line-height:1.35}
+.card .bk .def{color:#5d5446}
+.card .bk a{color:#7a2f12}
+.card .seal{position:absolute;right:12px;top:12px;width:42px;height:42px;opacity:.85}
+@media(max-width:1100px){.aw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.aw{grid-template-columns:1fr}.card{min-height:250px}}
+</style>
+<section class="ch" id="c8" data-name="Awards" data-tone="dark" aria-label="Year-end awards">
+ <div class="wrap">
+  <div><p class="kick b1">Chapter eight · the 2025 honours</p>
+  <h2 class="hl b1">Eight small honours, <em>sealed in gold</em>.</h2>
+  <p class="sub b2">Tap a plate to turn it over: what it counts, and what you said.</p></div>
+  <div class="aw b2" id="aw"></div>
+ </div>
+</section>
+
+<!-- 9 CLOSING -->
+<style>
+#c9{padding:0;bottom:0}
+#c9 .hero{position:absolute;inset:0}
+#c9 .hero img{width:100%;height:100%;object-fit:cover}
+#c9 .veil{position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 40%,rgba(10,8,7,0) 30%,rgba(10,8,7,.85) 100%),linear-gradient(180deg,rgba(10,8,7,.4),rgba(10,8,7,.1) 40%,rgba(10,8,7,.9))}
+#c9 .txt{position:absolute;left:0;bottom:0;padding:0 clamp(18px,5vw,72px) clamp(92px,12vh,130px);max-width:1100px}
+#c9 .q{font-size:clamp(40px,7vw,104px);line-height:1;display:block;font-weight:300}
+#c9 .q2{font-family:var(--fd);font-style:italic;color:#f3ece0}
+#c9 .src{color:#fbf5ea;border-bottom-color:rgba(251,245,234,.6);text-shadow:0 1px 3px rgba(0,0,0,.85)}#c9 .src:hover{border-bottom-color:#f0b067}
+</style>
+<section class="ch" id="c9" data-name="Closing" data-tone="dark" aria-label="Closing">
+  <div class="hero ph"><img id="closeImg" alt="The coffer, shut, both locks fastened, beside a small stack of unfinished leaves, 31 December 2025"></div>
+  <div class="veil"></div>
+  <div class="txt">
+   <p class="kick b1" style="color:#d6ccbb">31 December, 21:12 · after supper, by one candle</p>
+   <p class="b1" style="margin:0"><span class="q">Counted. …Tired. Not done. Good.</span></p>
+   <p class="sub b2" style="color:#d6ccbb;font-size:clamp(17px,1.6vw,22px)">And that morning, over a short loaf: <span class="q2">“A year can be counted without an audience.”</span></p>
+   <div class="meta b3" style="display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:#d6ccbb"><a class="src" id="closeQL" href="#">Hear it in the journal</a><a class="src" id="closeQ2L" href="#">The morning line</a><a class="src" id="closePL" href="#">The photograph, 21:30</a></div>
+  </div>
+</section>
+
+<!-- 10 SHARE -->
+<style>
+.studio{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(16px,3vw,40px);align-items:start}
+.cardwrap{width:min(100%,440px,calc((100dvh - 190px)*.8));margin:0 auto;aspect-ratio:4/5;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px -30px #000}
+.cardwrap canvas{width:100%;height:100%;display:block}
+.opts{display:grid;gap:14px}
+.opts h4{margin:0 0 6px;font-size:14px;font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;background:none;cursor:pointer;min-height:36px}
+.chip[aria-pressed=true]{background:var(--ink);color:#15110d;border-color:var(--ink)}
+.sw{width:40px;height:40px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.sw[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px #000 inset}
+.herop{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;padding-right:36px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}.herop::-webkit-scrollbar{display:none}.herop button{scroll-snap-align:start}
+.herop button{flex:none;width:72px;aspect-ratio:4/3;border-radius:6px;border:2px solid transparent;padding:0;cursor:pointer;overflow:hidden;background:#222}
+.herop button[aria-pressed=true]{border-color:var(--acc)}
+.herop img{width:100%;height:100%;object-fit:cover;display:block}
+#pngOut{display:none;margin-top:10px}
+#pngOut img{width:120px;border-radius:8px;display:block}
+@media(max-width:900px){.studio{grid-template-columns:1fr}.cardwrap{width:min(100%,420px)}}
+</style>
+<section class="ch" id="c10" data-name="Share card" data-tone="dark" aria-label="Share Card Studio">
+ <div class="wrap">
+  <div><p class="kick b1">Share Card Studio · separate from your story</p>
+  <h2 class="hl b1" style="font-size:clamp(30px,4vw,56px)">Make a card <em>you</em> choose to share.</h2>
+  <p class="sub b2">Everything before this page stays yours. Only what you switch on here appears on the 1080 × 1350 card.</p></div>
+  <div class="studio b2">
+   <div class="cardwrap"><canvas id="cardCv" width="1080" height="1350" aria-label="Preview of your share card"></canvas></div>
+   <div class="opts">
+    <div><h4>Colourway</h4><div class="chips" id="cw"></div></div>
+    <div><h4>Hero photograph</h4><div class="herop" id="heroP"></div></div>
+    <div><h4>What the card shows</h4><div class="chips" id="tog"></div></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="pill" id="saveBtn" style="background:var(--ink);color:#15110d;border-color:var(--ink)">Save PNG · 1080 × 1350</button><span class="def" id="saveMsg"></span></div>
+    <div id="pngOut"><p class="def" style="margin:0 0 6px">Your card as a PNG — press and hold (or right-click) to save it:</p><img id="pngImg" alt="Your share card as a PNG"></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<!-- LIGHTBOX -->
+<style>
+#lb{position:fixed;inset:0;z-index:40;background:rgba(6,5,5,.94);display:none;align-items:center;justify-content:center;padding:56px 16px 16px}
+#lb.on{display:flex}
+#lb figure{margin:0;max-width:min(1200px,100%);display:grid;gap:10px}
+#lb .ph{background:#000;border-radius:4px}
+#lb img{max-width:100%;max-height:calc(100dvh - 190px);width:auto;height:auto;object-fit:contain;opacity:1;margin:0 auto}
+#lb figcaption{color:#e6dccb;font-size:14px;display:grid;gap:4px;max-width:80ch}
+#lb figcaption b{font-family:var(--fd);font-weight:500;font-size:20px}
+#lb .x{position:fixed;top:12px;right:12px}
+#lb .lr{position:fixed;top:50%;transform:translateY(-50%)}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photograph">
+ <button class="pill x" id="lbX" aria-label="Close">Close · Esc</button>
+ <button class="pill lr" id="lbP" style="left:12px" aria-label="Previous photograph">‹</button>
+ <button class="pill lr" id="lbN" style="right:12px" aria-label="Next photograph">›</button>
+ <figure><div class="ph"><img id="lbImg" alt=""></div><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<!-- CARE DRAWER -->
+<style>
+#care{position:fixed;top:0;right:0;bottom:0;z-index:50;width:min(460px,100%);background:#f1e8d6;color:#1e1a15;transform:translateX(105%);transition:transform .5s cubic-bezier(.16,1,.3,1);overflow-y:auto;padding:22px 22px 40px;box-shadow:-20px 0 60px rgba(0,0,0,.4)}
+#care.on{transform:none}
+#care h3{font-size:24px;margin:0 0 6px}
+#care h4{margin:18px 0 6px;font-size:15px}
+#care p,#care li{font-size:14px;line-height:1.5}
+#care .x{float:right;background:#1e1a15;color:#f1e8d6;border:0}
+#care .hp{max-height:220px;overflow-y:auto;border:1px solid rgba(30,26,21,.15);border-radius:8px;padding:6px 10px}
+#care label{display:flex;gap:8px;align-items:center;font-size:14px;padding:3px 0;cursor:pointer}
+#care input[type=date]{font:15px var(--fs);padding:6px 8px;border:1px solid rgba(30,26,21,.3);border-radius:6px;background:#fff}
+#care .rg{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#care button.sm{border:1px solid rgba(30,26,21,.3);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:36px}
+#care ul{padding-left:18px}
+</style>
+<aside id="care" role="dialog" aria-modal="false" aria-label="Care and Scope" aria-hidden="true">
+ <button class="pill x" id="careX">Close</button>
+ <h3>Care &amp; Scope</h3>
+ <p>This cut includes everyone and every day of 2025. You can ask me at any time for another cut that leaves out particular people or stretches of dates — they will then be removed at the source, totals included.</p>
+ <h4>Hide people here, for now</h4>
+ <p class="def" style="color:#5d5446;margin:0 0 6px">Removes them from the constellation, cast, double acts, honours and share card on this screen. Photographs are not tagged by person in this cut, and year totals still count them.</p>
+ <div class="hp" id="hideP"></div>
+ <h4>Hide a stretch of dates</h4>
+ <div class="rg"><input type="date" id="hFrom" min="2025-01-01" max="2025-12-31" aria-label="From"><span>to</span><input type="date" id="hTo" min="2025-01-01" max="2025-12-31" aria-label="To"><button class="sm" id="hAdd">Hide</button></div>
+ <div id="hList" style="margin-top:6px"></div>
+ <p class="def" style="color:#5d5446">Hidden days disappear from the calendar, photographs, turning points, honours and the share card's photo choices. Year totals are unchanged.</p>
+ <h4>How this was built</h4>
+ <ul>
+  <li><b>Source:</b> your journal only, read without saving or changing anything; nothing from outside it and nothing dated after 31 December 2025.</li>
+  <li><b>Moments:</b> 1,902 activities across your four areas. <b>Recorded talk:</b> 1,075 segments — 804 “gathered talk” conversations, 237 “working speech” memos, 34 “a voice at a distance” calls — 128 h 51 m and 304,673 words.</li>
+  <li><b>Quotations:</b> only words the journal attributes to you in recorded speech, each linked to its moment. Lines you were reading aloud from a play, a letter or a book were removed, as were other people's words.</li>
+  <li><b>People:</b> “days together” = days someone was present or heard in a recorded moment; “spoken lines” = transcript lines attributed to them (15,592 lines in all; 5,645 yours; 340 unattributed). Queen Elizabeth and the Earl of Essex appear only in a photograph and are not counted as company.</li>
+  <li><b>Places:</b> recorded coordinates; hours are the sum of known visit durations. No outside maps or place lookups.</li>
+  <li><b>Left out:</b> 4 notes saved by an agent rather than by you (15 March, 10 August, 22 October, 6 December); automated logs; screenshots (kept out of photographs); and calendar plans — the 791 calendar entries are shown only as plans, never as things that happened, and none supplies a title, quote or honour.</li>
+  <li><b>Body:</b> steps, distance, sleep totals and heart-rate readings as measured. Heart-rate variability and sleep stages are not shown, and no meaning is read into any reading.</li>
+ </ul>
+</aside>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-GB');
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const dlabel=d=>`${+d.slice(6)} ${MONL[+d.slice(4,6)-1]}`;
+const hm=s=>`${Math.floor(s/3600)} h ${String(Math.round(s%3600/60)).padStart(2,'0')} m`;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let D=null;const S={hideP:new Set(),hideR:[]};
+try{const s=JSON.parse(localStorage.getItem('wr25care')||'{}');(s.p||[]).forEach(x=>S.hideP.add(x));S.hideR=s.r||[]}catch(e){}
+const saveCare=()=>{try{localStorage.setItem('wr25care',JSON.stringify({p:[...S.hideP],r:S.hideR}))}catch(e){}};
+const dayHid=d=>S.hideR.some(([a,b])=>d>=a&&d<=b);
+
+/* ---------- image queue: max 2 in flight, quiet retry ---------- */
+const Q=[];let inflight=0;
+function pump(){while(inflight<2&&Q.length){const [img,src,tries]=Q.shift();const ch=img.closest('.ch');if(ch&&!ch.classList.contains('on')){img.classList.remove('q_');continue}inflight++;const t=new Image();t.decoding='async';
+ t.onload=()=>{inflight--;img.src=src;img.classList.add('ok');pump()};
+ t.onerror=()=>{inflight--;if(tries<2)setTimeout(()=>{Q.push([img,src,tries+1]);pump()},700*(tries+1));pump()};t.src=src}}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);Q.push([e.target,e.target.dataset.src,0]);pump()}}),{rootMargin:'300px'});
+const lazy=root=>{const ch=root&&root.closest&&root.closest('.ch');if(!root||(ch&&!ch.classList.contains('on')))return;root.querySelectorAll('img[data-src]:not(.q_)').forEach(i=>{i.classList.add('q_');io.observe(i)})};
+const pf=(i,t)=>`p/${String(i).padStart(3,'0')}${t?'t':''}.jpg`;
+const phImg=(i,alt)=>`<img data-src="${pf(i,1)}" alt="${esc(alt||'')}">`;
+
+/* ---------- atmosphere ---------- */
+const PAL=[[ [14,12,11],[58,40,26],[200,140,80] ],[ [232,224,207],[214,198,168],[170,80,40] ],[ [12,18,44],[40,56,108],[120,150,220] ],[ [36,14,10],[122,52,32],[230,150,90] ],[ [10,26,20],[40,78,62],[140,200,160] ],[ [10,8,8],[70,16,14],[220,70,60] ],[ [236,228,212],[214,200,172],[60,90,80] ],[ [14,20,26],[44,62,74],[140,180,200] ],[ [22,16,8],[92,70,30],[230,190,110] ],[ [10,9,8],[48,34,22],[200,150,90] ],[ [18,18,18],[44,40,36],[200,160,110] ]];
+const cv=$('#atmo');let gl=null,ctx2=null,cur=PAL[0].map(c=>c.slice()),tgt=PAL[0];
+function initGL(){try{gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:false});}catch(e){gl=null}
+ if(!gl){ctx2=cv.getContext('2d');return}
+ const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const fs=`precision mediump float;uniform vec2 r;uniform float t;uniform vec3 a,b,c;
+ float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+ float fb(vec2 p){float v=0.,w=.5;for(int k=0;k<5;k++){v+=w*n(p);p*=2.02;w*=.5;}return v;}
+ void main(){vec2 u=gl_FragCoord.xy/r;vec2 p=u*vec2(r.x/r.y,1.)*1.6;
+ float q=fb(p+vec2(t*.018,t*.011));float w=fb(p*1.3+q*1.7-vec2(t*.013,-t*.02));
+ vec3 col=mix(a,b,smoothstep(.25,.85,w));col=mix(col,c,.16*smoothstep(.55,.95,fb(p*2.1+w+t*.01)));
+ col*=1.-.28*length(u-.5);col+=(h(gl_FragCoord.xy+t)-.5)*.035;gl_FragColor=vec4(col,1.);}`;
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+ const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){gl=null;ctx2=cv.getContext('2d');return}
+ gl.useProgram(pr);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+ gl.U={r:gl.getUniformLocation(pr,'r'),t:gl.getUniformLocation(pr,'t'),a:gl.getUniformLocation(pr,'a'),b:gl.getUniformLocation(pr,'b'),c:gl.getUniformLocation(pr,'c')}}
+function sizeCv(){const s=Math.min(devicePixelRatio||1,1.5)*.6;cv.width=Math.round(innerWidth*s);cv.height=Math.round(innerHeight*s)}
+function frame(ts){for(let k=0;k<3;k++)for(let j=0;j<3;j++)cur[k][j]+=(tgt[k][j]-cur[k][j])*(RM?1:.04);
+ const t=RM?3:ts/1000;
+ if(gl){gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(gl.U.r,cv.width,cv.height);gl.uniform1f(gl.U.t,t);['a','b','c'].forEach((k,i)=>gl.uniform3f(gl.U[k],...cur[i].map(v=>v/255)));gl.drawArrays(gl.TRIANGLES,0,3)}
+ else if(ctx2){const W=cv.width,H=cv.height,c=cur;ctx2.fillStyle=`rgb(${c[0]})`;ctx2.fillRect(0,0,W,H);
+  for(let i=0;i<3;i++){const x=W*(.3+.4*Math.sin(t*.05+i*2)),y=H*(.4+.3*Math.cos(t*.04+i));const g=ctx2.createRadialGradient(x,y,0,x,y,Math.max(W,H)*.6);g.addColorStop(0,`rgba(${c[i?1:2]},${i?.55:.12})`);g.addColorStop(1,'rgba(0,0,0,0)');ctx2.fillStyle=g;ctx2.fillRect(0,0,W,H)}}
+ if(!RM)requestAnimationFrame(frame)}
+
+/* ---------- chapters ---------- */
+const chs=$$('.ch');let ci=0;
+const prog=$('#prog');prog.innerHTML=chs.map((c,i)=>`<button aria-label="Chapter ${i+1}: ${esc(c.dataset.name)}"><span>${i+1} · ${esc(c.dataset.name)}</span></button>`).join('');
+const ids=['opening','record','days','people','places','photographs','seasons','body','honours','closing','share'];
+function go(i,push=true){i=Math.max(0,Math.min(chs.length-1,i));chs.forEach((c,k)=>{c.classList.toggle('on',k===i);c.classList.toggle('prev',k<i);c.setAttribute('aria-hidden',k!==i)});
+ ci=i;document.body.dataset.ch=i;document.body.dataset.tone=chs[i].dataset.tone;tgt=PAL[i];document.body.style.setProperty('--dock',`rgb(${PAL[i][0]})`);requestAnimationFrame(fitb);if(RM)requestAnimationFrame(frame);
+ [...prog.children].forEach((b,k)=>{b.classList.toggle('cur',k===i);b.classList.toggle('done',k<i);b.setAttribute('aria-current',k===i?'step':'false')});
+ $('#cnum').textContent=`${i+1} / ${chs.length} · ${chs[i].dataset.name}`;
+ $('#prevB').disabled=i===0;$('#nextB').disabled=i===chs.length-1;
+ if(push&&location.hash!=='#'+ids[i])history.replaceState(null,'','#'+ids[i]);
+ chs[i].scrollTop=0;lazy(chs[i]);if(i===10)drawCard()}
+prog.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go([...prog.children].indexOf(b))});
+$('#prevB').onclick=()=>go(ci-1);$('#nextB').onclick=()=>go(ci+1);
+addEventListener('keydown',e=>{const tg=e.target.tagName;
+ if(e.key==='Escape'){if($('#lb').classList.contains('on'))closeLb();else if($('#care').classList.contains('on'))careOpen(false);return}
+ if($('#lb').classList.contains('on')){if(e.key==='ArrowRight')lbStep(1);if(e.key==='ArrowLeft')lbStep(-1);return}
+ if(/INPUT|TEXTAREA|SELECT/.test(tg))return;
+ if(e.key==='ArrowRight'||(e.key===' '&&tg!=='BUTTON'&&tg!=='A')){e.preventDefault();go(ci+1)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();go(ci-1)}});
+addEventListener('hashchange',()=>{const k=ids.indexOf(location.hash.slice(1));if(k>=0&&k!==ci)go(k,false)});
+
+/* ---------- lightbox ---------- */
+let lbList=[],lbI=0;
+function openLb(list,i){lbList=list.filter(k=>!dayHid(D.photos[k].d));lbI=Math.max(0,lbList.indexOf(list[i]));if(!lbList.length)return;$('#lb').classList.add('on');showLb();$('#lbX').focus()}
+function showLb(){const k=lbList[lbI],p=D.photos[k],im=$('#lbImg');im.src=pf(k,1);im.alt=p.de;
+ const f=new Image();f.onload=()=>{if(lbList[lbI]===k)im.src=f.src};f.src=pf(k);
+ $('#lbCap').innerHTML=`<b>${esc(p.ti)}</b><span>${dlabel(p.d)} 2025${p.t?' · '+esc(p.t):''} · ${lbI+1} of ${lbList.length}</span><span style="color:#b9ae9c">${esc(p.de)}</span><span><a class="src" href="${esc(p.l)}">Open this photograph in the journal</a> · <a class="src" href="${esc(D.days.find(d=>d.d===p.d).l)}">Open ${dlabel(p.d)}</a></span>`}
+const lbStep=s=>{lbI=(lbI+s+lbList.length)%lbList.length;showLb()};
+const closeLb=()=>$('#lb').classList.remove('on');
+$('#lbX').onclick=closeLb;$('#lbP').onclick=()=>lbStep(-1);$('#lbN').onclick=()=>lbStep(1);
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;const list=(b.dataset.list||b.dataset.ph).split(',').map(Number);openLb(list,list.indexOf(+b.dataset.ph))});
+
+/* ---------- care ---------- */
+function careOpen(o){$('#care').classList.toggle('on',o);$('#care').setAttribute('aria-hidden',!o);if(o)$('#careX').focus()}
+$('#careBtn').onclick=()=>careOpen(true);$('#careX').onclick=()=>careOpen(false);
+function renderCare(){$('#hideP').innerHTML=D.people.map(p=>`<label><input type="checkbox" value="${p.id}" ${S.hideP.has(p.id)?'checked':''}>${esc(p.n)}</label>`).join('');
+ $('#hList').innerHTML=S.hideR.map(([a,b],k)=>`<div class="rg" style="margin:4px 0"><span>${dlabel(a)} – ${dlabel(b)}</span><button class="sm" data-rm="${k}">Show again</button></div>`).join('')}
+$('#hideP').addEventListener('change',e=>{const v=e.target.value;e.target.checked?S.hideP.add(v):S.hideP.delete(v);saveCare();rerender()});
+$('#hAdd').onclick=()=>{let a=$('#hFrom').value,b=$('#hTo').value;if(!a)return;if(!b)b=a;a=a.replace(/-/g,'');b=b.replace(/-/g,'');if(a>b)[a,b]=[b,a];S.hideR.push([a,b]);saveCare();renderCare();rerender()};
+$('#hList').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){S.hideR.splice(+b.dataset.rm,1);saveCare();renderCare();rerender()}});
+
+/* ---------- 0 & 9 bookends ---------- */
+function bookends(){const d=D.days;const o=$('#openImg');o.src=pf(0);o.onload=()=>o.classList.add('ok');
+ $('#openPL').href=D.photos[0].l;$('#openQL').href='https://read.williams-journal.org/app/transcripts/20250101?stream=talk#084000_180';
+ const c=$('#closeImg');c.dataset.src=pf(182);c.removeAttribute('data-src');c.src=pf(182);c.onload=()=>c.classList.add('ok');
+ $('#closePL').href=D.photos[182].l;$('#closeQL').href='https://read.williams-journal.org/app/transcripts/20251231?stream=memos#211200_60';
+ $('#closeQ2L').href='https://read.williams-journal.org/app/transcripts/20251231?stream=talk#082000_720'}
+
+/* ---------- 1 ledger ---------- */
+function ledger(){$('#mLabels').innerHTML=MON.map(m=>`<span>${m[0]}</span>`).join('');
+ const act=D.month.map(m=>m[1]+m[2]+m[3]+m[4]);
+ const rows=[
+  ['Moments',1902,act,'Activities across your four areas, all 365 days.'],
+  ['Conversations · “gathered talk”',804,null,'Recorded conversations with others.'],
+  ['Voice memos · “working speech”',237,null,'Your own spoken notes while working.'],
+  ['Calls · “a voice at a distance”',34,null,'Recorded calls, 34 days.'],
+  ['All recorded talk',1075,D.kinds.transcripts,'The three above together: 128 h 51 m, 304,673 words, on 362 days.'],
+  ['Written notes',180,D.kinds.notes,'Your own notes on 161 days (Obsidian 174, imported 4, Evernote 2). 4 agent-saved notes excluded.'],
+  ['Documents',6,D.kinds.documents,'3 PDFs and 3 imported files. Plus 3 imported conversations whose medium is unclear.'],
+  ['Screen records',622,D.kinds.screen,'Segments of “the page before him” on screen (619) and 3 imported: 46 h 14 m on 309 days.'],
+  ['Photographs',183,D.kinds.photos,'On 123 days. Screenshots are not counted here.'],
+  ['Places',31,null,'Named places with recorded coordinates; home on 323 days.'],
+  ['Body records',365,null,'Every day: steps, distance, sleep and heart-rate readings.'],
+  ['Calendar entries',791,D.kinds.calendar,'Plans on your calendar across 343 days. Shown as plans only — not counted as things that happened.']];
+ $('#ledgerRows').innerHTML=rows.map(([k,n,arr,def])=>{const mx=arr?Math.max(...arr):0;
+  return `<div class="lrow"><span class="k">${k}</span><span class="n">${fmt(n)}</span>${arr?`<div class="spark" aria-label="${esc(k)} by month: ${arr.join(', ')}">${arr.map((v,i)=>`<i title="${MONL[i]}: ${v}" style="height:${Math.max(3,v/mx*100)}%"></i>`).join('')}</div>`:''}<span class="def">${def}</span></div>`}).join('')}
+
+/* ---------- 2 days ---------- */
+const MET=[['st','Steps',d=>d.st,v=>fmt(v)+' steps','Steps counted by the device each day.'],['km','Distance',d=>d.km,v=>v.toFixed(2)+' km','Distance on foot each day.'],['sl','Sleep',d=>d.sl,v=>hm(v),'Time asleep, by the morning it ended.'],['rhr','Resting HR',d=>d.rhr,v=>v+' bpm','Resting heart rate, one reading a day.'],['hx','Peak HR',d=>d.hx,v=>v+' bpm','Highest heart-rate reading that day.']];
+let met=0,selDay=231;
+function days(){$('#metricSeg').innerHTML=MET.map((m,i)=>`<button aria-pressed="${i===met}" data-i="${i}">${m[1]}</button>`).join('');
+ const [k,,fn,,def]=MET[met];$('#metricDef').textContent=def;const mx=Math.max(...D.days.map(fn)),mn=k==='rhr'||k==='hx'?Math.min(...D.days.map(fn))*.9:0;
+ let h='';for(let m=0;m<12;m++){h+=`<span class="ml">${MON[m]}</span>`;for(let dd=1;dd<=31;dd++){const ds=`2025${String(m+1).padStart(2,'0')}${String(dd).padStart(2,'0')}`;const i=D.days.findIndex(x=>x.d===ds);
+  if(i<0){h+='<span class="cell off" aria-hidden="true"></span>';continue}const d=D.days[i];
+  h+=`<span class="cell${d.home?'':' away'}${dayHid(d.d)?' hid':''}${i===selDay?' sel':''}" role="gridcell" tabindex="${i===selDay?0:-1}" data-i="${i}" aria-label="${dlabel(d.d)}"><b style="height:${((fn(d)-mn)/(mx-mn)*100).toFixed(1)}%"></b>${d.ph.length?'<span class="pd"></span>':''}</span>`}}
+ $('#cal').innerHTML=h;dpanel()}
+function dpanel(){const d=D.days[selDay];const p=$('#dpanel');$('#scrub').value=selDay;
+ if(dayHid(d.d)){p.innerHTML=`<h3 style="font-size:24px">${dlabel(d.d)}</h3><p class="def">This day is hidden in Care &amp; Scope.</p>`;return}
+ const q=d.q[0];const pl=d.pl.map(x=>D.places[x[0]].n);
+ p.innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap"><h3 style="font-size:26px">${new Date(2025,+d.d.slice(4,6)-1,+d.d.slice(6)).toLocaleDateString('en-GB',{weekday:'long'})}, ${dlabel(d.d)}</h3><a class="src" href="${esc(d.l)}">Open this day</a></div>
+ ${d.ph.length?`<button class="ph" style="border:0;padding:0" data-ph="${d.ph[0]}" data-list="${d.ph.join(',')}" aria-label="Open photograph: ${esc(D.photos[d.ph[0]].ti)}">${phImg(d.ph[0],D.photos[d.ph[0]].de)}</button><p class="def" style="margin:-4px 0 0">${esc(D.photos[d.ph[0]].ti)} · ${esc(D.photos[d.ph[0]].t)}${d.ph.length>1?` · ${d.ph.length} photographs this day`:''}</p>`:'<p class="def" style="margin:0">No photograph this day.</p>'}
+ ${q?`<p class="dq"><span class="q">${esc(q[0])}</span></p><p class="def" style="margin:-4px 0 0">You, during “${esc(q[2])}” · <a class="src" href="${esc(q[1])}">hear it</a></p>`:`<p class="def">No words of yours were recorded this day. The day's main moment: ${esc(d.m)}.</p>`}
+ <div class="dnums"><div><b>${fmt(d.st)}</b><span>steps</span></div><div><b>${d.km.toFixed(2)} km</b><span>distance</span></div><div><b>${hm(d.sl)}</b><span>asleep</span></div><div><b>${d.rhr} bpm</b><span>resting HR</span></div><div><b>${d.hn}–${d.hx}</b><span>HR range, bpm (peak ${esc(d.hxa)})</span></div><div><b>${d.n}</b><span>moments</span></div></div>
+ <p class="def" style="margin:0">${d.home?'At home':'<b>Away from home</b>'}${pl.length?' · '+esc(pl.join(' · ')):''}</p>`;lazy(p)}
+$('#metricSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){met=+b.dataset.i;days()}});
+let dragging=false;const pickCell=e=>{const el=document.elementFromPoint(e.clientX,e.clientY)?.closest('.cell[data-i]');if(el&&!el.classList.contains('hid')){const i=+el.dataset.i;if(i!==selDay){$('.cell.sel')?.classList.remove('sel');el.classList.add('sel');selDay=i;dpanel()}}};
+$('#cal').addEventListener('pointerdown',e=>{dragging=true;pickCell(e)});addEventListener('pointerup',()=>dragging=false);
+$('#cal').addEventListener('pointermove',e=>{if(dragging||e.pointerType==='mouse')pickCell(e)});
+$('#cal').addEventListener('keydown',e=>{const m={ArrowRight:1,ArrowLeft:-1,ArrowDown:31,ArrowUp:-31}[e.key];if(m===undefined)return;e.preventDefault();e.stopPropagation();selDay=Math.max(0,Math.min(364,selDay+(Math.abs(m)===31?(m>0?30:-30):m)));days();$('.cell.sel')?.focus()});
+$('#scrub').addEventListener('input',e=>{selDay=+e.target.value;$('.cell.sel')?.classList.remove('sel');$(`.cell[data-i="${selDay}"]`)?.classList.add('sel');dpanel()});
+
+/* ---------- 3 people ---------- */
+let pm='days',pg='all';const GN={company:'The company',household:'St Helen\'s',stratford:'Stratford & kin',writing:'Paper & print'};
+const GC={company:'#e0a25a',household:'#8fc9b0',stratford:'#e7c46a',writing:'#9fb2e8'};
+const vis=()=>D.people.filter(p=>!S.hideP.has(p.id));
+const av=(p,s=40)=>p.ph?`<span class="av" style="width:${s}px;height:${s}px"><img data-src="f/${p.id}.jpg" alt=""></span>`:`<span class="av" style="width:${s}px;height:${s}px">${esc(p.n.split(/[ ,]+/).filter(w=>/^[A-Z]/.test(w)&&!/^(Mistress|Master|Goodwife|Sir|Lady)$/.test(w)).slice(0,2).map(w=>w[0]).join('')||'·')}</span>`;
+function people(){const P=vis().filter(p=>p.days>0);const val=p=>p[pm];const R=[...P].sort((a,b)=>val(b)-val(a));
+ const rings=[[0,5,120,34],[5,13,200,26],[13,29,280,21],[29,R.length,360,15]];const svg=$('#orbSvg');
+ let h=`<defs>${R.filter(p=>p.ph).map(p=>`<pattern id="pt_${p.id}" patternContentUnits="objectBoundingBox" width="1" height="1"><image href="f/${p.id}.jpg" width="1" height="1" preserveAspectRatio="xMidYMid slice"/></pattern>`).join('')}</defs>`;
+ h+=rings.map(r=>`<circle r="${r[2]}" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-dasharray="2 5"/>`).join('');
+ h+=`<g><circle r="46" fill="#2a1b14" stroke="#e0a25a" stroke-width="1.5"/><text text-anchor="middle" dy="10" font-family="Fraunces" font-size="30" fill="#f3d7b8">W</text><text text-anchor="middle" y="66" font-size="13" fill="currentColor" opacity=".8">You</text></g>`;
+ rings.forEach(([a,b,rad,sz],ri)=>{const n=b-a;R.slice(a,b).forEach((p,k)=>{const ang=-Math.PI/2+(k+(ri%2?.5:0))/n*2*Math.PI;const x=rad*Math.cos(ang),y=rad*Math.sin(ang);
+  const lab=ri===0?`<text text-anchor="middle" y="${sz+16}" font-size="13" fill="currentColor">${esc(p.n.replace(/^(Mistress|Master|Goodwife) /,''))}</text>`:'';
+  h+=`<g class="nd" tabindex="0" role="button" aria-label="${esc(p.n)}: ${p.days} days together, ${p.ln} spoken lines" data-id="${p.id}" style="transform:translate(${x.toFixed(1)}px,${y.toFixed(1)}px)"><circle r="${sz}" fill="${p.ph?`url(#pt_${p.id})`:'#3a2a22'}"/><circle class="rim" r="${sz}" fill="none" stroke="${GC[p.g]}" stroke-width="1.5"/>${p.ph?'':`<text text-anchor="middle" dy="5" font-size="${sz*.7}" fill="#f3d7b8" font-family="Fraunces">${p.grp?'3':'?'}</text>`}${lab}</g>`})});
+ svg.innerHTML=h;
+ const C=vis().filter(p=>(pg==='all'||p.g===pg)&&p.n.toLowerCase().includes($('#pq').value.toLowerCase())).sort((a,b)=>val(b)-val(a)||b.days-a.days);const mx=Math.max(1,...vis().map(val));
+ $('#castDef').textContent=`${C.length} shown · ranked by ${pm==='days'?'days together (present or heard in a recorded moment)':'spoken lines attributed to them in your transcripts'}.`;
+ $('#cast').innerHTML=C.map(p=>`<div class="crow">${av(p)}<div><div class="nm">${esc(p.n)}${p.grp?' <span class="def">(one combined entry)</span>':''}</div><div class="rl">${esc(p.r||GN[p.g])}${p.days?` · ${dlabel(p.f)} – ${dlabel(p.la)}`:' · seen only in a photograph'} · <a class="src" href="${esc((D.days.find(d=>d.d===p.la)||{}).l||'#')}">last day</a></div><div class="bar" style="width:${(val(p)/mx*100).toFixed(1)}%;background:${GC[p.g]}"></div></div><div class="ct"><b>${fmt(val(p))}</b>${pm==='days'?'days':'lines'}<br><span class="def">${pm==='days'?fmt(p.ln)+' lines':p.days+' days'}</span></div></div>`).join('')||'<p class="def">No one matches.</p>';
+ lazy($('#cast'));
+ const byId=Object.fromEntries(D.people.map(p=>[p.id,p]));
+ $('#duo').innerHTML=D.co.filter(([a,b])=>!S.hideP.has(a)&&!S.hideP.has(b)).slice(0,6).map(([a,b,acts,dys])=>`<div class="panel"><div class="fs">${av(byId[a],44)}${av(byId[b],44)}</div><div style="font-weight:600;font-size:14px">${esc(byId[a].n)} &amp; ${esc(byId[b].n)}</div><div><b>${dys}</b> <span class="def">days of shared company · ${acts} moments</span></div></div>`).join('');lazy($('#duo'))}
+$('#pMetric').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pm=b.dataset.m;$$('#pMetric button').forEach(x=>x.setAttribute('aria-pressed',x===b));people()});
+$('#pGrp').innerHTML=[['all','Everyone'],...Object.entries(GN)].map(([k,v])=>`<button aria-pressed="${k==='all'}" data-g="${k}">${v}</button>`).join('');
+$('#pGrp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pg=b.dataset.g;$$('#pGrp button').forEach(x=>x.setAttribute('aria-pressed',x===b));people()});
+$('#pq').addEventListener('input',people);
+const tip=$('#otip');$('#orbSvg').addEventListener('pointerover',e=>{const g=e.target.closest('.nd');if(!g){tip.style.opacity=0;return}const p=D.people.find(x=>x.id===g.dataset.id);const r=g.getBoundingClientRect(),o=$('#orb').getBoundingClientRect();tip.textContent=`${p.n} · ${p.days} days · ${fmt(p.ln)} lines`;tip.style.left=(r.left+r.width/2-o.left)+'px';tip.style.top=(r.top-o.top)+'px';tip.style.opacity=1});
+$('#orbSvg').addEventListener('pointerleave',()=>tip.style.opacity=0);
+$('#orbSvg').addEventListener('click',e=>{const g=e.target.closest('.nd');if(!g)return;const p=D.people.find(x=>x.id===g.dataset.id);$('#pq').value=p.n;pg='all';$$('#pGrp button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.g==='all'));people()});
+$('#orbSvg').addEventListener('keydown',e=>{if(e.key==='Enter'){e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+
+/* ---------- 4 places ---------- */
+let plm='days',plSel=0;
+const BOX={main:[-1.80,-0.02,52.28,51.40],city:[-0.106,-0.0765,51.5262,51.5060],strat:[-1.738,-1.697,52.1975,52.1845]};
+function place(svgId,box,filter){const s=$('#'+svgId);const W=s.clientWidth||400,H=s.clientHeight||300;const [x0,x1,y0,y1]=box;const k=Math.cos(51.8*Math.PI/180);
+ const sx=Math.min(W/((x1-x0)*k),H/(y0-y1))*0.86;const ox=(W-(x1-x0)*k*sx)/2,oy=(H-(y0-y1)*sx)/2+6;
+ const P=(lo,la)=>[ox+(lo-x0)*k*sx,oy+(y0-la)*sx];const vals=D.places.map(p=>p[plm]);const mx=Math.max(...vals);
+ const list=D.places.map((p,i)=>({p,i})).filter(o=>filter(o.p));
+ const rr=o=>Math.max(4,Math.sqrt(o.p[plm]/mx)*(svgId==='mapMain'?30:26));
+ let h='';
+ if(svgId==='mapMain'){const H0=[-0.0815,51.515],UX=[-0.4817,51.545],HW=[-0.748,51.629],OX=[-1.2579,51.752],WO=[-1.3545,51.8475],CN=[-1.5424,51.9383],ST=[-1.708,52.1939],SH=[-1.6247,52.063],CH=[-0.57,51.633],GR=[-1.0075,51.8826],BA=[-1.3403,52.0602],BE=[-0.6571,51.6083],RI=[-0.306,51.4616];
+  const pth=(a,col,da)=>`<path d="M${a.map(c=>P(...c).map(v=>v.toFixed(1)).join(',')).join(' L')}" fill="none" stroke="${col}" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="${da}" stroke-linejoin="round"/>`;
+  h+=pth([H0,UX,HW,OX,WO,CN,ST,SH,CN,WO,HW,UX,H0],'#8fd0b0','5 5')+pth([H0,UX,CH,GR,BA,ST,SH,CN,OX,BE,H0],'#e7c46a','1.5 4')+pth([H0,RI],'#f0b067','3 3')}
+ const sorted=[...list].sort((a,b)=>b.p[plm]-a.p[plm]);const boxes=[];const foot=[];
+ sorted.forEach(o=>{const [x,y]=P(o.p.lon,o.p.lat);o.x=x;o.y=y;o.r=rr(o);boxes.push([x-o.r,y-o.r,x+o.r,y+o.r])});
+ const fs=12,cw=6.4;let labs='';let n=0;
+ sorted.forEach(o=>{const txt=svgId==='mapMain'&&(o.p.lon>-0.2||(o.p.ar.includes('Stratford')&&o.i!==3))?null:shortN(o.p.n);if(!txt)return;const w=txt.length*cw+6,hh=fs+4;
+  const cands=[[o.r+4,-hh/2],[-o.r-4-w,-hh/2],[-w/2,-o.r-4-hh],[-w/2,o.r+4],[o.r+2,-o.r-hh],[o.r+2,o.r],[-o.r-w,-o.r-hh],[-o.r-w,o.r]];let ok=null;
+  for(const [dx,dy] of cands){const b=[o.x+dx,o.y+dy,o.x+dx+w,o.y+dy+hh];if(b[0]<2||b[2]>W-2||b[1]<22||b[3]>H-2)continue;if(boxes.some(c=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1]))continue;ok=b;break}
+  if(ok){boxes.push(ok);labs+=`<text x="${(ok[0]+3).toFixed(1)}" y="${(ok[3]-4).toFixed(1)}" font-size="${fs}" fill="currentColor" style="paint-order:stroke;stroke:rgba(10,20,16,.85);stroke-width:3px">${esc(txt)}</text>`}
+  else{n++;o.num=n;foot.push(`${n} ${o.p.n}`)}});
+ 
+ h+=sorted.map(o=>`<g class="mk" tabindex="0" role="button" data-pi="${o.i}" aria-label="${esc(o.p.n)}: ${o.p.days} days, ${o.p.v} visits, ${o.p.hrs} hours"><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${o.r.toFixed(1)}" fill="${o.i===0?'#e0a25a':o.p.ar.includes('Stratford')?'#e7c46a':'#8fd0b0'}" fill-opacity="${o.i===plSel?.95:.55}" stroke="${o.i===plSel?'#fff':'rgba(255,255,255,.35)'}" stroke-width="${o.i===plSel?2:1}"/>${o.num?`<text x="${o.x.toFixed(1)}" y="${(o.y+4).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="600" fill="#0a1410">${o.num}</text>`:''}</g>`).join('')+labs;
+ s.innerHTML=h;return foot.map(f=>`${svgId==='mapCity'?'City':svgId==='mapStrat'?'Stratford':'Road'} ${f}`)}
+const shortN=n=>n.replace("Mistress Ansell's house, Great St Helen's","Home (Mistress Ansell's)").replace(/, (Gracechurch|Bishopsgate|Carter|Holywell|Bankside|St John's|Blackfriars|Richmond Green|Shottery).*$/,'').replace("Richard Field's house and shop","Field's shop").replace('Hewlands, the Hathaway farm','Hewlands').replace('The High Cross and the Thursday market','High Cross').replace('Bishopsgate Street and the gate','Bishopsgate').replace('Grendon Underwood','Grendon');
+function places(){const lbl={days:'Circle area = days you were there',hrs:'Circle area = hours there (sum of known visit lengths)',v:'Circle area = visits and stays'};$('#plDef').textContent=lbl[plm];
+ const f=[...place('mapMain',BOX.main,()=>true),...place('mapCity',BOX.city,p=>p.lon>-0.2&&p.ar.includes('London')),...place('mapStrat',BOX.strat,p=>p.ar.includes('Stratford'))];
+ $('#mapFoot').textContent=(f.length?'Numbered: '+f.join(' · ')+'. ':'')+'On the road map, the City and Stratford clusters are left unlabelled; their close-ups name each place. Green dashes: the spring journey; gold dots: the summer journey; amber: Richmond.';
+ pinfo();journeys()}
+function pinfo(){const p=D.places[plSel];const dd=D.days.filter(d=>d.pl.some(x=>x[0]===plSel)&&!dayHid(d.d));const ph=dd.flatMap(d=>d.ph);const fl=D.days.find(d=>d.d===p.f),ll=D.days.find(d=>d.d===p.la);
+ $('#pinfo').innerHTML=`<h3 style="font-size:22px">${esc(p.n)}</h3><p class="def" style="margin:4px 0 8px">${esc(p.ar)} · ${p.lat.toFixed(4)}, ${p.lon.toFixed(4)}</p><div class="dnums"><div><b>${p.days}</b><span>days there</span></div><div><b>${fmt(p.v)}</b><span>visits &amp; stays</span></div><div><b>${fmt(p.hrs)}</b><span>hours</span></div></div><p class="def" style="margin:8px 0">First <a class="src" href="${esc(fl.l)}">${dlabel(p.f)}</a> · last <a class="src" href="${esc(ll.l)}">${dlabel(p.la)}</a>${ph.length?` · photographs from days you were here (${ph.length}):`:' · no photographs on those days'}</p>${ph.length?`<div class="thumbs">${ph.slice(0,30).map(k=>`<button class="ph" data-ph="${k}" data-list="${ph.join(',')}" aria-label="${esc(D.photos[k].ti)}">${phImg(k,D.photos[k].de)}</button>`).join('')}</div>`:''}`;lazy($('#pinfo'))}
+function journeys(){const J=[['To Stratford, in spring',[84,0,99],'Out by Uxbridge, High Wycombe, Oxford, Woodstock and Chipping Norton to Henley Street; back by Shipston-on-Stour, Chipping Norton, Woodstock, High Wycombe and Uxbridge.','#8fd0b0'],['To Stratford, after the fire',[208,0,232],'Out by Uxbridge, Chalfont St Giles, Grendon Underwood and Banbury; back by Shipston-on-Stour, Chipping Norton, Oxford and Beaconsfield.','#e7c46a'],['Christmas at Richmond',[357,0,362],'By Old Swan Stairs to The Feathers on Richmond Green, and Richmond Palace on 26, 27 and 28 December.','#f0b067']];
+ const away=[14,24,4];
+ $('#jr').innerHTML=J.map(([t,[a,,b],txt,col],k)=>{const ds=D.days.slice(a,b+1).filter(d=>!dayHid(d.d));const ph=ds.flatMap(d=>d.ph);const km=ds.reduce((s,d)=>s+d.km,0);
+  return `<div class="panel" style="border-left:3px solid ${col}"><h4>${t}</h4><p class="stops">${dlabel(D.days[a].d)} – ${dlabel(D.days[b].d)} · ${away[k]} days with no visit home · ${km.toFixed(1)} km on foot across these days (measured)<br>${txt} <a class="src" href="${esc(D.days[a].l)}">First day</a></p>${ph.length?`<div class="thumbs">${ph.map(i=>`<button class="ph" data-ph="${i}" data-list="${ph.join(',')}" aria-label="${esc(D.photos[i].ti)}">${phImg(i,D.photos[i].de)}</button>`).join('')}</div>`:''}</div>`}).join('');lazy($('#jr'))}
+$('#plMetric').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;plm=b.dataset.m;$$('#plMetric button').forEach(x=>x.setAttribute('aria-pressed',x===b));places()});
+$('#c4').addEventListener('click',e=>{const g=e.target.closest('.mk');if(g){plSel=+g.dataset.pi;places()}});
+$('#c4').addEventListener('keydown',e=>{const g=e.target.closest('.mk');if(g&&e.key==='Enter'){plSel=+g.dataset.pi;places()}});
+
+/* ---------- 5 photographs ---------- */
+let phf='all';
+function photos(){const V=D.photos.map((p,i)=>i).filter(i=>!dayHid(D.photos[i].d));
+ const cnt={};V.forEach(i=>cnt[D.photos[i].d]=(cnt[D.photos[i].d]||0)+1);const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
+ $('#top3').innerHTML=top.map(([d,n])=>{const L=V.filter(i=>D.photos[i].d===d);return `<button aria-pressed="${phf===d}" data-d="${d}"><div class="strip">${L.slice(0,4).map(i=>`<span class="ph">${phImg(i,D.photos[i].de)}</span>`).join('')}</div><span style="font-family:var(--fd);font-size:20px">${dlabel(d)}</span><span class="def">${n} photographs · ${esc(D.days.find(x=>x.d===d).m)}</span></button>`}).join('');
+ $('#phFilter').innerHTML=[['all','All 12 months'],...top.map(([d])=>[d,dlabel(d)])].map(([k,v])=>`<button aria-pressed="${phf===k}" data-f="${k}">${v}</button>`).join('');
+ const L=V.filter(i=>phf==='all'||D.photos[i].d===phf);$('#phCount').textContent=`${L.length} photograph${L.length===1?'':'s'} · capture times from the camera`;
+ let h='',lm='';L.forEach(i=>{const p=D.photos[i];const m=p.d.slice(4,6);if(m!==lm&&phf==='all'){h+=`<div class="mtag">${MONL[+m-1]}</div>`;lm=m}
+  h+=`<button class="fr" data-ph="${i}" data-list="${L.join(',')}" aria-label="${esc(p.ti)}, ${dlabel(p.d)} ${esc(p.t)}"><span class="ph" style="display:block">${phImg(i,p.de)}</span><small>${dlabel(p.d)} · ${esc(p.t)} · ${esc(p.ti)}</small></button>`});
+ $('#sheet').innerHTML=h;lazy($('#c5'))}
+$('#c5').addEventListener('click',e=>{const b=e.target.closest('[data-d],[data-f]');if(!b||e.target.closest('[data-ph]'))return;const v=b.dataset.d||b.dataset.f;phf=(phf===v&&b.dataset.d)?'all':v;photos()});
+
+/* ---------- 6 seasons ---------- */
+const FAC=[['Plays and Poems','#3b4a8c'],["St Helen's and the Town",'#4f7a64'],['Stratford and Kin','#c9a043'],["The Lord Chamberlain's Men",'#b4532a']];
+const TP=[['20250101','A new leaf','A fresh leaf on New Year\'s morning'],['20250328','That is my own vowel','Home to Henley Street'],['20250408','She is in the door','Leaving Anne at the door'],['20250623','It ought to be','Midsummer night, under guard'],['20250710','He has cut the glass','The deposition scene is cut'],['20250721','I have read it','News of the fire, in Anne\'s hand'],['20250812','It went like a lute-string','Raising the frame — and the snap'],['20250817','I live here','A house, chosen'],['20251113','I have been cut','A clean licence'],['20251227','There was no hush','Before the chair at Richmond'],['20251231','Counted.','The year\'s account']];
+let tpSel=0;const tpQ=t=>D.days.find(d=>d.d===t[0]).q.find(q=>q[0].startsWith(t[1]));
+function seasons(){$('#fkey').innerHTML=FAC.map(([n,c])=>`<span style="--c:${c}">${n}</span>`).join('');
+ const s=$('#seasonSvg'),W=s.clientWidth||900,H=s.clientHeight||320,pad=[46,8,26,8];const M=D.month;const tot=M.map(m=>m[1]+m[2]+m[3]+m[4]);const mx=Math.max(...tot);
+ const x=i=>pad[3]+(i+.5)*(W-pad[1]-pad[3])/12,y=v=>H-pad[2]-v/mx*(H-pad[0]-pad[2]);
+ const sm=pts=>pts.map((p,i)=>i?`C${(pts[i-1][0]+p[0])/2},${pts[i-1][1]} ${(pts[i-1][0]+p[0])/2},${p[1]} ${p[0]},${p[1]}`:`M${p[0]},${p[1]}`).join('');
+ let base=M.map(()=>0),h='';const ord=[0,1,2,3];
+ ord.forEach(f=>{const lo=base.slice(),hi=base.map((b,i)=>b+M[i][f+1]);const top=hi.map((v,i)=>[x(i),y(v)]),bot=lo.map((v,i)=>[x(i),y(v)]).reverse();
+  h+=`<path d="${sm(top)} L${bot[0][0]},${bot[0][1]} ${sm(bot).replace(/^M[^C]*/,'')} Z" fill="${FAC[f][1]}" fill-opacity=".9"/>`;base=hi});
+ h+=M.map((m,i)=>`<text x="${x(i)}" y="${H-6}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${W<520?MON[i][0]:MON[i]}</text><text x="${x(i)}" y="${y(tot[i])-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".8">${tot[i]}</text>`).join('');
+ const T=TP.filter(t=>!dayHid(t[0]));
+ h+=T.map((t,k)=>{const m=+t[0].slice(4,6)-1,dd=+t[0].slice(6);const di=D.days.findIndex(x=>x.d===t[0]);const xx=x(0)+7+(di/364)*(x(11)-x(0)-14);return `<g class="tpm" data-k="${k}" style="cursor:pointer" tabindex="0" role="button" aria-label="${esc(t[2])}, ${dlabel(t[0])}"><line x1="${xx}" x2="${xx}" y1="14" y2="${H-pad[2]}" stroke="currentColor" stroke-opacity="${k===tpSel?.8:.25}"/><circle cx="${xx}" cy="14" r="${k===tpSel?7:5}" fill="${k===tpSel?'#a4441f':'currentColor'}"/></g>`}).join('');
+ s.innerHTML=h;
+ $('#tps').innerHTML=T.map((t,k)=>{const q=tpQ(t);const d=D.days.find(x=>x.d===t[0]);return `<article class="tp${k===tpSel?' sel':''}" data-k="${k}"><time>${dlabel(t[0])}</time><h4 style="margin:0;font-family:var(--fd);font-weight:500;font-size:19px">${esc(t[2])}</h4><p class="q" style="margin:0">${esc(q[0])}</p><span class="def"><a class="src" href="${esc(q[1])}">hear it</a> · <a class="src" href="${esc(d.l)}">the day</a>${d.ph.length?` · <button class="src" style="background:none;border:0;border-bottom:1px solid var(--line);cursor:zoom-in;padding:0" data-ph="${d.ph[0]}" data-list="${d.ph.join(',')}">photograph</button>`:''}</span></article>`}).join('')}
+const tpGo=k=>{const n=$$('#tps .tp').length;tpSel=(k+n)%n;seasons();$$('#tps .tp')[tpSel]?.scrollIntoView({behavior:RM?'auto':'smooth',inline:'center',block:'nearest'})};
+$('#seasonSvg').addEventListener('click',e=>{const g=e.target.closest('.tpm');if(g)tpGo(+g.dataset.k)});
+$('#seasonSvg').addEventListener('keydown',e=>{const g=e.target.closest('.tpm');if(g&&e.key==='Enter')tpGo(+g.dataset.k)});
+$('#tps').addEventListener('click',e=>{const a=e.target.closest('.tp');if(a&&!e.target.closest('a,button'))tpGo(+a.dataset.k)});
+$('#tpPrev').onclick=()=>tpGo(tpSel-1);$('#tpNext').onclick=()=>tpGo(tpSel+1);
+
+/* ---------- 7 body ---------- */
+function body(){const B=[['3,509,150','steps in 2025','day high 66,500 on <a class="src" href="'+D.days[231].l+'">20 August</a>; low 400 on <a class="src" href="'+D.days[224].l+'">13 August</a>'],['2,666.9 km','distance on foot','day high 50.54 km, 20 August'],['2,383 h 56 m','asleep, 365 nights','longest night 8 h 45 m (ending 18 January); shortest 2 h 00 m (ending 10 August)'],['57–76 bpm','resting heart rate','low of 57 on 6 days (first 31 March); high of 76 on 18 January · one reading a day'],['148 bpm','highest reading of the year','<a class="src" href="'+D.days[360].l+'">27 December</a>, 21:38 · lowest 50 bpm, 5 August'],['80,659','heart-rate readings','across all 365 days · 191,191 kcal active energy recorded']];
+ $('#bstats').innerHTML=B.map(b=>`<div><b>${b[0]}</b><span>${b[1]}</span><br><span class="def">${b[2]}</span></div>`).join('');
+ const mS=Math.max(...D.bm.map(m=>m.st)),mL=Math.max(...D.bm.map(m=>m.sl));
+ $('#mbar').innerHTML=`<span></span><span class="h">Steps</span><span class="h">Sleep</span>`+D.bm.map((m,i)=>`<span>${MON[i]}</span><span class="t"><i style="width:${(m.st/mS*100).toFixed(1)}%;background:#d9a35f"></i><em>${fmt(m.st)}</em></span><span class="t"><i style="width:${(m.sl/mL*100).toFixed(1)}%;background:#8fb6c9"></i><em>${hm(m.sl).replace(' 0',' ')}</em></span>`).join('')}
+
+/* ---------- 8 awards ---------- */
+const AW=[{t:'The Constant Companion',f:'177 days',w:'Mistress Dorcas Ansell',p:['dorcas_ansell'],d:'20251229',q:'A house that repeats itself',def:'Most days together of anyone in 2025 (present or heard in a recorded moment). She also has the most spoken lines attributed to her: 1,459.'},
+ {t:'The Double Act',f:'75 days',w:'Richard Burbage & Will Kemp',p:['richard_burbage','will_kemp'],d:'20250102',q:'What they cannot out-bellow',def:'The company pair with the most days of shared company (both present in the same recorded moment): 75 days, 97 moments. Said on the morning both answered Alleyn with a roar and a glove.'},
+ {t:'Motto of the Year',f:'31 May',w:'At the Saturday reckoning',d:'20250531',q:'I would rather a blank than a guess',def:'Chosen for how well it serves this whole report.'},
+ {t:'Critic in Residence',f:'Gib',w:'The grey cat of the house',d:'20250610',q:'The cat has chosen the deposition',def:'Gib is named in 4 photographs across 3 days.'},
+ {t:'The Long Road',f:'66,500 steps',w:'20 August, homeward',d:'20250820',q:'I do not wear the crown',def:'The year\'s highest step count: 50.54 km on foot that day, on the way back from Stratford.'},
+ {t:'Command Performance',f:'3 days',w:'Richmond Palace',d:'20251227',q:'There was no hush',def:'Richmond Palace, 26–28 December: 5 visits. The year\'s highest heart-rate reading, 148 bpm, came at 21:38 on the 27th (a measurement only).'},
+ {t:'The Fullest Day',f:'46 moments',w:'30 December, by Field\'s fire',d:'20251230',q:'Pages. Not a play.',def:'The most recorded moments in one day, and the most photographs: 15.'}];
+const SEAL='<svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#e0b464" stroke-width="1.2"/><circle cx="24" cy="24" r="16" fill="none" stroke="#e0b464" stroke-opacity=".5" stroke-dasharray="2 3"/><text x="24" y="29" text-anchor="middle" font-family="Fraunces" font-size="14" fill="#e0b464">25</text></svg>';
+function awards(){const byId=Object.fromEntries(D.people.map(p=>[p.id,p]));
+ $('#aw').innerHTML=AW.filter(a=>!dayHid(a.d)&&!(a.p||[]).some(x=>S.hideP.has(x))).map((a,k)=>{const d=D.days.find(x=>x.d===a.d);const q=a.cq||(d.q.find(x=>x[0].startsWith(a.q))||[]);
+  return `<button class="card" aria-pressed="false" aria-label="${esc(a.t)}, turn over"><span class="in"><span class="fa fr1">${SEAL}<h4>${esc(a.t)}</h4><span class="fig">${esc(a.f)}</span><span class="who">${esc(a.w)}</span>${a.p?`<span style="display:flex;gap:6px">${a.p.map(x=>av(byId[x],46)).join('')}</span>`:(a.ph!=null||d.ph.length)?`<span class="ph" style="height:64px;border-radius:6px;display:block">${phImg(a.ph??d.ph[0],D.photos[a.ph??d.ph[0]].de)}</span>`:''}<span class="flip">Turn over ↻</span></span>
+  <span class="fa bk"><span class="def">${esc(a.def)}</span><span class="q">${esc(q[0])}</span><span class="def">You, ${dlabel(a.d)} · <a href="${esc(q[1])}">hear it</a> · <a href="${esc(d.l)}">the day</a></span><span class="flip" style="color:#7a6a50">Turn back ↺</span></span></span></button>`}).join('');lazy($('#aw'))}
+$('#aw').addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.card');if(c)c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true')});
+
+/* ---------- 10 share card ---------- */
+const CW=[['Ember',['#1a100b','#7a3420','#f3e3cc','#f0b067']],['Darkroom',['#0b0909','#3a1412','#f1e6dc','#e0584a']],['Archival',['#efe6d4','#d9c8a8','#1e1a15','#a4441f']],['Forest',['#0d1a15','#2c4a3c','#eaf0e6','#a6d7b8']],['Gold',['#17120a','#5a4520','#fbf1dc','#e7c46a']],['Indigo',['#0d1330','#2b3a73','#eef0fb','#a9b8ff']]];
+const TG=[['days','365 days recorded',1],['moments','1,902 moments',0],['photos','183 photographs',1],['people','63 entries (65 people) in the room',1],['steps','3,509,150 steps',1],['km','2,666.9 km on foot',0],['talk','128 h 51 m of recorded talk',0],['places','31 places, 3 journeys',0],['comp','Most days with Mistress Ansell',1],['words','Closing words',1]];
+const HEROES=[0,182,37,81,120,170,57,98,150,175];
+let cwI=0,heroI=1;const tog=new Set(TG.filter(t=>t[2]).map(t=>t[0]));
+function studioUI(){$('#cw').innerHTML=CW.map(([n,c],i)=>`<button class="sw" aria-pressed="${i===cwI}" aria-label="${n}" title="${n}" data-i="${i}" style="background:linear-gradient(135deg,${c[0]} 50%,${c[3]} 50%)"></button>`).join('');
+ const H=HEROES.filter(i=>!dayHid(D.photos[i].d));if(!H.includes(heroI))heroI=H[0]??-1;
+ $('#heroP').innerHTML=`<button aria-pressed="${heroI===-1}" data-h="-1" aria-label="No photograph" style="background:#333;color:#ccc;font-size:12px">None</button>`+H.map(i=>`<button aria-pressed="${i===heroI}" data-h="${i}" aria-label="${esc(D.photos[i].ti)}"><img src="${pf(i,1)}" alt=""></button>`).join('');
+ $('#tog').innerHTML=TG.filter(t=>!(t[0]==='comp'&&S.hideP.has('dorcas_ansell'))).map(([k,l])=>`<button class="chip" aria-pressed="${tog.has(k)}" data-k="${k}">${l}</button>`).join('')}
+$('#cw').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cwI=+b.dataset.i;studioUI();drawCard()}});
+$('#heroP').addEventListener('click',e=>{const b=e.target.closest('button');if(b){heroI=+b.dataset.h;studioUI();drawCard()}});
+$('#tog').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const k=b.dataset.k;tog.has(k)?tog.delete(k):tog.add(k);studioUI();drawCard()}});
+const imgC={};const getImg=src=>imgC[src]||(imgC[src]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src}));
+let drawN=0;
+async function drawCard(){const n=++drawN;const cvs=$('#cardCv'),c=cvs.getContext('2d');const [bg,b2,ink,acc]=CW[cwI][1];
+ await document.fonts.ready;const im=heroI>=0?await getImg(pf(heroI)):null;if(n!==drawN)return;
+ const W=1080,H=1350;const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,bg);g.addColorStop(1,b2);c.fillStyle=g;c.fillRect(0,0,W,H);
+ let y0=96;if(im){const ph=560,pw=W-128;const s=Math.max(pw/im.width,ph/im.height);const sw=pw/s,sh=ph/s;c.save();c.beginPath();c.roundRect(64,64,pw,ph,22);c.clip();c.drawImage(im,(im.width-sw)/2,(im.height-sh)/2,sw,sh,64,64,pw,ph);c.restore();y0=64+ph+70}
+ c.fillStyle=ink;c.font='500 30px "Instrument Sans"';c.globalAlpha=.75;c.fillText('William Shakespeare · from the journal',64,y0);c.globalAlpha=1;
+ const fz=im?118:170;c.font=`400 ${fz}px Fraunces`;c.fillText('2025,',64,y0+fz);const ox=64+c.measureText('2025, ').width;c.font=`italic 300 ${fz}px Fraunces`;c.fillStyle=acc;c.fillText('Wrapped',ox,y0+fz);
+ const items=TG.filter(t=>tog.has(t[0])&&t[0]!=='words'&&t[0]!=='comp').map(t=>t[1]);const comp=tog.has('comp')&&!S.hideP.has('dorcas_ansell');
+ let y=y0+(im?190:260);c.fillStyle=ink;const col=items.length>3?2:1;const cw=(W-128-(col-1)*40)/col;
+ items.forEach((t,i)=>{const cx=64+(i%col)*(cw+40),cy=y+Math.floor(i/col)*74;c.fillStyle=acc;c.fillRect(cx,cy-30,6,36);c.fillStyle=ink;c.font='500 34px "Instrument Sans"';let s=t;while(c.measureText(s).width>cw-24&&s.length>4)s=s.slice(0,-2)+'…';c.fillText(s,cx+22,cy)});
+ y+=Math.ceil(items.length/col)*74;if(comp){c.fillStyle=acc;c.fillRect(64,y-30,6,36);c.fillStyle=ink;c.font='500 34px "Instrument Sans"';c.fillText('Most days with Mistress Dorcas Ansell: 177',86,y);y+=74}y+=20;
+ if(tog.has('words')&&!dayHid('20251231')&&y<H-120){c.font='italic 300 52px Fraunces';c.fillStyle=ink;c.fillText('“Counted. …Tired. Not done. Good.”',64,Math.min(y+40,H-110))}
+ c.font='500 24px "Instrument Sans"';c.globalAlpha=.6;c.fillStyle=ink;c.fillText('Counts as recorded in the journal, 1 Jan – 31 Dec 2025',64,H-56);c.globalAlpha=1}
+let dl=null;$('#saveBtn').onclick=async()=>{await drawCard();$('#cardCv').toBlob(async blob=>{if(!blob)return;const m=$('#saveMsg');
+ try{dl=dl||await (window.claude?.use?.('downloads'));}catch(e){dl=null}
+ if(dl){try{await dl.save({filename:'2025-wrapped-card.png',data:blob});m.textContent='Saved.';return}catch(e){m.textContent='Save was declined — here is the PNG instead.'}}
+ $('#pngImg').src=URL.createObjectURL(blob);$('#pngOut').style.display='block';if(!m.textContent)m.textContent='Here is your PNG, ready to keep.'},'image/png')};
+
+/* ---------- boot ---------- */
+function rerender(){if(!D)return;days();people();places();photos();seasons();awards();studioUI();if(ci===10)drawCard()}
+function resize(){sizeCv();if(D){places();seasons()}fitb()}
+function fitb(){['#cast','#jr'].forEach(q=>{const el=$(q);if(!el)return;if(innerWidth<1000){el.style.maxHeight='';el.style.overflowY='';return}const ch=el.closest('.ch');if(!ch||!ch.classList.contains('on'))return;const t=el.getBoundingClientRect().top-ch.getBoundingClientRect().top+ch.scrollTop;el.style.maxHeight=Math.max(200,ch.clientHeight-t-28)+'px';el.style.overflowY='auto'})}
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(resize,150)});
+sizeCv();initGL();requestAnimationFrame(frame);
+const start=ids.indexOf(location.hash.slice(1));go(start>=0?start:0,false);
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;bookends();ledger();renderCare();rerender();body();go(ci,false)}).catch(()=>{$('#c0 .meta').insertAdjacentHTML('beforeend','<span>The data file did not load; please reload.</span>')});
+}
+</script>
+</body>
+</html>

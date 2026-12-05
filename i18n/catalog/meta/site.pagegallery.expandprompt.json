@@ -1,0 +1,16 @@
+{
+  "description": "Expand prompt button label.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "3e465ac47a4d46e369c2eee61b8c63ad4e68098c36aebc7b5c92e289789047cf",
+  "risk": "routine",
+  "auto_merge": true
+}

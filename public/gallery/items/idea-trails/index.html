@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea Trails · 2025</title>
+<style>
+/* VOICE: quiet, archival, a reading room — the journal speaks, the page stays out of the way.
+   IDEA: a scholar's commonplace trail: verbatim slips laid in order, joined by one stroke of a highlighter.
+   PICTURE: fanned journal photographs and hand-made folio plates; a gold ribbon running phrase to phrase.
+   COLOUR and TYPE: archival cream #F9F5F0, reading ink, highlighter gold #F6D365; Lora for passages, Nunito for apparatus.
+   LAYOUT: gallery of four trail cards; each trail a two-column ledger of stops, meta left, reading card right. */
+:root{color-scheme:light;--bg:#F9F5F0;--paper:#FFFDF9;--ink:#2A2521;--ink2:#5C534B;--ink3:#8A7F74;--rule:#E6DDD1;--gold:#F6D365;--goldD:#C99A1E;--sepia:#3B312A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--goldD);outline-offset:3px;border-radius:4px}
+.serif{font-family:Lora,Georgia,"Times New Roman",serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+
+/* ---------- gallery ---------- */
+.mast{padding:clamp(36px,6vw,80px) 0 clamp(20px,3vw,36px)}
+.mast h1{font:500 clamp(36px,5.4vw,56px)/1.04 Lora,Georgia,serif;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.mast h1 i{font-weight:400}
+.mast p{max-width:62ch;margin:0;color:var(--ink2);font-size:17px}
+.mast .legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:13.5px;color:var(--ink3)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{display:inline-block;width:26px;height:11px;border-radius:3px}
+.sw.hl{background:linear-gradient(100deg,rgba(246,211,101,.15),rgba(246,211,101,.95) 12%,rgba(246,211,101,.7) 88%,rgba(246,211,101,.15))}
+.sw.dr{border-left:3px solid #B4762F;background:#F4ECDF}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,34px);padding-bottom:40px}
+.tcard{position:relative;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:0 0 22px;cursor:pointer;text-align:left;box-shadow:0 1px 0 rgba(60,40,20,.04),0 12px 28px -18px rgba(60,40,20,.35);transition:transform .25s ease,box-shadow .25s ease;text-decoration:none}
+.tcard:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(60,40,20,.05),0 22px 40px -22px rgba(60,40,20,.45)}
+.deck{position:relative;height:clamp(190px,22vw,240px);margin:0 0 6px;border-radius:14px 14px 0 0;overflow:hidden;background:radial-gradient(120% 90% at 50% 110%,#EFE4D4 0,#F6EFE5 55%,var(--paper) 100%)}
+.deck .pl{position:absolute;top:26px;left:50%;width:40%;aspect-ratio:4/3;border-radius:6px;background:#fff;padding:6px;box-shadow:0 10px 22px -12px rgba(40,25,10,.55),0 1px 2px rgba(40,25,10,.2);transition:transform .35s ease}
+.deck .pl img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px;filter:sepia(.12) saturate(.92)}
+.deck .p0{transform:translateX(-114%) rotate(-6deg) translateY(12px)}
+.deck .p1{transform:translateX(-50%) rotate(1deg);z-index:2}
+.deck .p2{transform:translateX(14%) rotate(6deg) translateY(14px)}
+.tcard:hover .p0{transform:translateX(-116%) rotate(-8deg) translateY(8px)}
+.tcard:hover .p2{transform:translateX(16%) rotate(8deg) translateY(10px)}
+.tcard .body{padding:6px 24px 0}
+.tcard .work{font-size:13px;color:var(--ink3);font-weight:600}
+.tcard h2{font:500 clamp(26px,2.6vw,32px)/1.1 Lora,Georgia,serif;margin:4px 0 8px;text-wrap:balance}
+.tcard .th{margin:0 0 12px;color:var(--ink2);font:400 16px/1.55 Lora,Georgia,serif}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink3);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:999px;background:#F3EBDF;color:#6B5E50;border:1px solid #EADFCF;white-space:nowrap}
+.audit{border-top:1px solid var(--rule);padding:28px 0 60px;color:var(--ink2);font-size:14.5px}
+.audit h3{font:500 20px/1.2 Lora,Georgia,serif;margin:0 0 10px;color:var(--ink)}
+.audit ul{margin:0;padding-left:18px;max-width:80ch}
+.audit li{margin:4px 0}
+
+/* ---------- trail ---------- */
+.tnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 0 0;flex-wrap:wrap}
+.tnav button,.tnav a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;font-size:14.5px;font-weight:600;color:var(--ink2);text-decoration:none}
+.tnav button:hover{border-color:#D9C8B2;color:var(--ink)}
+.tnav .sib{display:flex;gap:8px;flex-wrap:wrap}
+.tnav .sm{display:none}
+@media (max-width:600px){.tnav .lg{display:none}.tnav .sm{display:inline}}
+.thead{padding:clamp(22px,4vw,48px) 0 clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:end}
+.thead .work{font-size:14px;font-weight:600;color:var(--ink3)}
+.thead h1{font:500 clamp(34px,4.6vw,52px)/1.05 Lora,Georgia,serif;margin:6px 0 12px;text-wrap:balance}
+.thead .th{font:400 18px/1.55 Lora,Georgia,serif;color:var(--ink2);margin:0;max-width:60ch}
+.status{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--ink2)}
+.status b{display:block;font-size:13px;color:var(--ink3);font-weight:700;margin-bottom:4px}
+.status .meta-row{margin:10px 0 0}
+.trail{position:relative;padding:8px 0 90px}
+.trail .legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--ink3);margin:0 0 22px}
+#ribbon{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;mix-blend-mode:multiply;overflow:visible}
+body.hl-off #ribbon{display:none}
+.stops{list-style:none;margin:0;padding:0}
+.stop{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(18px,3vw,40px);padding:0 0 clamp(40px,5vw,64px);scroll-margin-top:24px}
+.side{position:relative}
+.date{font:500 24px/1.1 Lora,Georgia,serif;margin:2px 0 4px}
+.date small{display:block;font:600 12.5px/1.4 Nunito,sans-serif;color:var(--ink3);margin-top:3px}
+.badge{display:inline-flex;align-items:center;gap:6px;margin:8px 0 6px;font-size:12.5px;font-weight:700;color:#6B5E50;background:#F1E8DB;border:1px solid #E7DBC9;border-radius:6px;padding:3px 8px}
+.badge i{width:7px;height:7px;border-radius:50%;background:#B4762F;display:inline-block}
+.who{font-size:13.5px;color:var(--ink2);line-height:1.45}
+.where{font-size:12.5px;color:var(--ink3);margin-top:2px}
+.pfig{margin:14px 0 0;max-width:194px}
+.pfig figcaption{font-size:12px;line-height:1.35;color:var(--ink3);margin-top:8px}
+.plate{display:block;width:100%;aspect-ratio:4/3;border-radius:6px;background:#fff;padding:5px;position:relative;box-shadow:0 8px 18px -12px rgba(40,25,10,.55),0 1px 2px rgba(40,25,10,.15);transform:rotate(-1.2deg);text-decoration:none;overflow:hidden}
+.stop:nth-child(even) .plate{transform:rotate(1deg)}
+.folio em{max-width:calc(100% - 16px);white-space:nowrap}
+.plate img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px;filter:sepia(.1)}
+/* hand-made folio plates */
+.folio{display:block;position:relative;width:100%;height:100%;border-radius:2px;overflow:hidden}
+.f-notes{background:repeating-linear-gradient(180deg,transparent 0 13px,#E3D6C3 13px 14px),#FBF6EC}
+.f-notes::before{content:"";position:absolute;left:14%;right:12%;top:18%;height:58%;background:repeating-linear-gradient(180deg,transparent 0 9px,rgba(60,40,25,.55) 9px 10px,transparent 10px 14px);-webkit-mask:linear-gradient(90deg,#000 0 70%,transparent 70% 72%,#000 72% 88%,transparent 88%);mask:linear-gradient(90deg,#000 0 70%,transparent 70% 72%,#000 72% 88%,transparent 88%);opacity:.55}
+.f-notes::after{content:"";position:absolute;right:0;top:0;border-width:0 18px 18px 0;border-style:solid;border-color:#F9F5F0 #F9F5F0 #E8DCC9 #E8DCC9}
+.f-draft{background:#FAF3E6}
+.f-draft::before{content:"";position:absolute;left:18%;top:0;bottom:0;width:1px;background:#C98B6A}
+.f-draft::after{content:"";position:absolute;left:24%;right:10%;top:16%;height:66%;background:repeating-linear-gradient(180deg,transparent 0 8px,rgba(55,35,22,.6) 8px 9px,transparent 9px 13px);-webkit-mask:linear-gradient(90deg,#000 0 82%,transparent 82%);mask:linear-gradient(90deg,#000 0 82%,transparent 82%);opacity:.6}
+.f-voice{background:linear-gradient(160deg,#4A3C31,#2E251F);display:flex;align-items:center;justify-content:center;gap:2px;padding:0 12%}
+.f-voice span{flex:1;background:#E9C76A;border-radius:2px;opacity:.85}
+.f-talk{background:#F7F0E4;display:flex;align-items:center;justify-content:center}
+.f-talk b{font:italic 400 58px/1 Lora,Georgia,serif;color:#C9A56A;opacity:.9}
+.f-talk::after{content:"";position:absolute;left:16%;right:16%;bottom:18%;height:22%;background:repeating-linear-gradient(180deg,transparent 0 6px,rgba(60,40,25,.45) 6px 7px,transparent 7px 10px);opacity:.6}
+.f-call{background:#F3E9D8}
+.f-call::before{content:"";position:absolute;left:12%;right:12%;top:20%;height:44%;background:repeating-linear-gradient(180deg,transparent 0 8px,rgba(60,40,25,.5) 8px 9px,transparent 9px 13px);opacity:.55}
+.f-call::after{content:"";position:absolute;right:16%;bottom:14%;width:26%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#B54A3B,#7E2A21 70%);box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.folio em{position:absolute;left:8px;top:6px;font:600 10px/1 Nunito,sans-serif;font-style:normal;color:rgba(80,60,45,.75);z-index:1}
+.f-voice em{color:rgba(240,225,190,.8)}
+
+.card{align-self:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,2.4vw,28px) clamp(18px,2.6vw,32px);box-shadow:0 1px 0 rgba(60,40,20,.03),0 14px 30px -24px rgba(60,40,20,.45)}
+.pass{margin:0}
+.ln{margin:0 0 12px}
+.ln:last-child{margin-bottom:0}
+.sp{display:block;font:700 12px/1.3 Nunito,sans-serif;color:var(--ink3);margin-bottom:2px}
+.tx{font:400 clamp(17px,1.6vw,19px)/1.62 Lora,Georgia,serif;color:var(--ink)}
+.ln.note .tx{font-size:clamp(16.5px,1.5vw,18px)}
+.ln.draft{border-left:3px solid #B4762F;background:#FBF4E8;padding:8px 12px 8px 14px;border-radius:0 8px 8px 0}
+.ln.draft .tx{font-style:italic;color:#3E2F24}
+.tag{display:inline-block;font:700 10.5px/1 Nunito,sans-serif;color:#8A5A23;background:#F3E2C6;border-radius:4px;padding:3px 6px;margin-left:6px;vertical-align:1px}
+mark.hl{color:inherit;padding:.05em .18em;margin:0 -.1em;border-radius:.35em .2em .4em .25em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(102deg,rgba(246,211,101,0) .5%,rgba(246,211,101,.9) 2.5%,rgba(246,211,101,.62) 7%,rgba(246,211,101,.5) 90%,rgba(246,211,101,.85) 96%,rgba(246,211,101,0) 99.5%),linear-gradient(183deg,rgba(246,211,101,0),rgba(246,211,101,.28) 9%,rgba(246,211,101,0) 22%)}
+body.hl-off mark.hl{background:none;padding:0;margin:0}
+.turn{margin:18px 0 0;padding:14px 0 0;border-top:1px dashed #E2D6C5;font-size:15px;line-height:1.6;color:var(--ink2)}
+.turn b{color:var(--ink);font-weight:700}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:14px}
+.xl{display:flex;flex-wrap:wrap;gap:6px}
+.xl button{min-height:34px;padding:4px 12px;border-radius:999px;border:1px solid #E5D3A8;background:#FCF4DF;color:#6E5214;font-size:13px;font-weight:600;cursor:pointer}
+.xl button:hover{background:#F8EAC4}
+.jl{display:inline-flex;align-items:center;gap:6px;min-height:34px;font-size:13.5px;font-weight:700;color:#7A5A1E;text-decoration:none;border-bottom:1px solid #E5CF96}
+.jl:hover{color:#4F3A12;border-color:#C99A1E}
+.endmark{display:flex;align-items:center;gap:14px;color:var(--ink3);font-size:14px;margin-top:6px}
+.endmark::before{content:"";flex:none;width:40px;height:1px;background:var(--rule)}
+
+/* floating highlighter toggle */
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:20;width:54px;height:54px;border-radius:50%;border:1px solid #E2CB8C;background:#FFF8E2;box-shadow:0 10px 24px -10px rgba(90,60,10,.55);cursor:pointer;display:grid;place-items:center;transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{width:26px;height:26px}
+.fab[aria-pressed=false]{background:var(--paper);border-color:var(--rule)}
+.fab[aria-pressed=false] .tip{fill:#CFC6BA}
+.fab .lbl{position:absolute;right:62px;white-space:nowrap;background:var(--sepia);color:#F7EFE2;font-size:12.5px;padding:5px 10px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s}
+.fab:hover .lbl,.fab:focus-visible .lbl{opacity:1}
+[hidden]{display:none!important}
+
+@media (max-width:900px){.thead{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){
+  .stop{grid-template-columns:minmax(0,1fr);gap:12px;padding-bottom:40px}
+  .side{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px;align-items:start}
+  .side .pfig{grid-column:2;grid-row:1 / span 5;margin-top:4px;max-width:104px}
+  .side > :not(.pfig){grid-column:1}
+  .pfig figcaption{font-size:11.5px}
+  .folio em{display:none}
+  .date{font-size:21px}
+  .deck .pl{width:52%}
+  .tcard .body{padding:6px 18px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app">
+  <section id="gallery" class="wrap" hidden>
+    <header class="mast">
+      <h1>Idea Trails <i>— four threads through 2025</i></h1>
+      <p class="serif">Four ideas from your 2025 journal, each traced from its first appearance to where it stands on 31 December, through desk notes, draft pages, voice memos, conversations, calls and photographs. Every passage is copied exactly from the journal.</p>
+      <div class="legend"><span><i class="sw hl"></i>the turning phrase at each stop</span><span><i class="sw dr"></i>play or poem text (drafted, rehearsed or read), not your own opinion</span></div>
+    </header>
+    <div class="grid" id="cards"></div>
+    <section class="audit">
+      <h3>What was checked, and what was left off on purpose</h3>
+      <ul>
+        <li>Every passage was read in full context before quoting. Clock times are shown only where a timed line was read, and each stop links to that moment in the journal.</li>
+        <li>Nashe's tiny creatures (13 July) are labelled 'sprites' in the journal, but they resurface as Queen Mab two days later, so they sit on the Romeo trail, not the fairy play.</li>
+        <li>'It's a sonnet, Abel' (12 November) refers to the Romeo prologue. It is kept off the private-sonnet trail.</li>
+        <li>'A stillness behind glass' (17 November) is about the Queen at the Accession Day tilt, not the lady of the parish, so it is excluded.</li>
+        <li>Anne's story about the stile (10 August) is left out of the Romeo trail: you stopped yourself turning it into a tale, and she heard you stop.</li>
+        <li>The calendar listed Romeo and Juliet before the Queen on 27 December. That is shown only because the night's own conversation confirms the play took place.</li>
+      </ul>
+    </section>
+  </section>
+
+  <section id="trailView" class="wrap" hidden>
+    <nav class="tnav" aria-label="Trail navigation">
+      <button type="button" id="back">← All trails</button>
+      <div class="sib"><button type="button" id="prev"></button><button type="button" id="next"></button></div>
+    </nav>
+    <header class="thead">
+      <div><div class="work" id="tWork"></div><h1 id="tTitle"></h1><p class="th" id="tThesis"></p></div>
+      <div class="status"><b>Where it stands · 31 December 2025</b><span id="tStatus"></span><div class="meta-row" id="tMeta"></div></div>
+    </header>
+    <div class="trail" id="trail">
+      <div class="legend"><span><i class="sw hl"></i>turning phrase · the ribbon links each one to the next</span><span><i class="sw dr"></i>play or poem text</span></div>
+      <svg id="ribbon" aria-hidden="true">
+        <defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+        <g id="rib" filter="url(#rough)"></g>
+      </svg>
+      <ol class="stops" id="stops"></ol>
+      <p class="endmark serif" id="endmark"></p>
+    </div>
+  </section>
+</main>
+
+<button class="fab" id="fab" type="button" aria-pressed="true" aria-label="Turn the highlighter on or off">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path class="tip" d="M6 26l3-8 11-11 5 5-11 11z" fill="#F6D365" stroke="#8A6A1C" stroke-width="1.4" stroke-linejoin="round"/><path d="M20 7l2-2 5 5-2 2" fill="#E8DCC6" stroke="#8A6A1C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4 28h10" stroke="#C99A1E" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg>
+  <span class="lbl" id="fabLbl">Highlighter on</span>
+</button>
+
+<script src="trails-data.js"></script>
+<script>
+{
+const T = window.TRAILS || [];
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DAY = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const pd = d => { const [y,m,dd] = d.split('-').map(Number); return {y, m, dd, wd: new Date(Date.UTC(y, m-1, dd)).getUTCDay()}; };
+const fd = d => { const p = pd(d); return `${p.dd} ${MON[p.m-1]}`; };
+const span = t => `${fd(t.stops[0].d)} – ${fd(t.stops[t.stops.length-1].d)} 2025`;
+T.forEach(t => t.stops.forEach((s, i) => s.id = `${t.id}-${i}`));
+
+/* same real day touching two trails */
+const byDate = {};
+T.forEach(t => t.stops.forEach(s => (byDate[s.d] ||= []).push({t, s})));
+
+/* ---------- gallery ---------- */
+$('#cards').innerHTML = T.map(t => `
+  <a class="tcard" href="#${t.id}" aria-label="${esc(t.title)}: open trail">
+    <div class="deck">${t.deck.map((p, i) => `<div class="pl p${i}" title="${esc(p.cap)}"><img src="${esc(p.img)}" alt="Journal photograph: ${esc(p.cap)}" loading="lazy"></div>`).join('')}</div>
+    <div class="body">
+      <div class="work">${esc(t.work)}</div>
+      <h2>${esc(t.title)}</h2>
+      <p class="th">${esc(t.thesis)}</p>
+      <div class="meta-row"><span>${span(t)}</span><span>${t.stops.length} stops</span><span>${new Set(t.stops.map(s => s.src)).size} kinds of record</span></div>
+      <div class="chips">${t.chips.map(c => `<span class="chip">${esc(c)}</span>`).join('')}</div>
+    </div>
+  </a>`).join('');
+
+/* ---------- plates ---------- */
+function bars(seed){ let h = 0; for (const c of seed) h = (h*31 + c.charCodeAt(0)) >>> 0;
+  return Array.from({length: 22}, (_, i) => { h = (h*1103515245 + 12345) >>> 0; const v = 18 + (h % 70); return `<span style="height:${v}%"></span>`; }).join(''); }
+function plate(s){
+  if (s.plate) return `<figure class="pfig"><a class="plate" href="${esc(s.plate.link)}" target="_blank" rel="noopener" title="Open this photograph in the journal"><img src="${esc(s.plate.img)}" alt="Journal photograph: ${esc(s.plate.cap)}" loading="lazy"></a><figcaption>Photograph · ${esc(s.plate.cap)} · ${esc(s.plate.time)}</figcaption></figure>`;
+  const m = {'Desk notes':'f-notes','Draft page':'f-draft','Voice memo':'f-voice','Spoken conversation':'f-talk','Call':'f-call'}[s.src] || 'f-notes';
+  const inner = m === 'f-voice' ? bars(s.id) : m === 'f-talk' ? '<b>“ ”</b>' : '';
+  return `<figure class="pfig" aria-hidden="true"><div class="plate"><span class="folio ${m}"><em>${esc(s.src)}</em>${inner}</span></div><figcaption>${esc(s.src)} · ${fd(s.d)}</figcaption></figure>`;
+}
+
+/* ---------- passages ---------- */
+function lineHTML(l, hl, used){
+  let tx = esc(l.x);
+  if (!used.done && l.x.includes(hl)) { tx = tx.replace(esc(hl), `<mark class="hl">${esc(hl)}</mark>`); used.done = true; }
+  const lab = l.k === 'draft' ? `${l.s ? esc(l.s) : 'Draft'}<span class="tag">${l.s ? 'play text' : 'draft text'}</span>` : (l.s ? esc(l.s) : '');
+  return `<p class="ln ${l.k}">${lab ? `<span class="sp">${lab}</span>` : ''}<span class="tx">${tx}</span></p>`;
+}
+let current = null, pendingStop = null;
+function renderTrail(t){
+  current = t;
+  const i = T.indexOf(t), pv = T[(i + T.length - 1) % T.length], nx = T[(i + 1) % T.length];
+  $('#prev').innerHTML = `← <span class="lg">${esc(pv.title)}</span><span class="sm">Previous</span>`; $('#prev').dataset.go = pv.id; $('#prev').setAttribute('aria-label', `Previous trail: ${pv.title}`);
+  $('#next').innerHTML = `<span class="lg">${esc(nx.title)}</span><span class="sm">Next</span> →`; $('#next').dataset.go = nx.id; $('#next').setAttribute('aria-label', `Next trail: ${nx.title}`);
+  $('#tWork').textContent = t.work; $('#tTitle').textContent = t.title; $('#tThesis').textContent = t.thesis;
+  $('#tStatus').textContent = t.status;
+  const kinds = [...new Set(t.stops.map(s => s.src))];
+  $('#tMeta').innerHTML = `<span>${span(t)}</span><span>${t.stops.length} stops</span><span>${esc(kinds.join(' · '))}</span>`;
+  $('#stops').innerHTML = t.stops.map((s, n) => {
+    const p = pd(s.d), used = {done:false};
+    const others = (byDate[s.d] || []).filter(o => o.t !== t);
+    const xl = others.length ? `<div class="xl">${others.filter((o, k, a) => a.findIndex(z => z.t === o.t) === k).map(o => `<button type="button" data-go="${o.t.id}" data-stop="${o.s.id}">Same day · ${esc(o.t.title)} →</button>`).join('')}</div>` : '<span></span>';
+    return `<li class="stop" id="${s.id}">
+      <div class="side">
+        <div class="date">${p.dd} ${MON[p.m-1]}<small>${DAY[p.wd]} · stop ${n+1} of ${t.stops.length}</small></div>
+        <div><span class="badge"><i></i>${esc(s.src)}</span></div>
+        <div class="who">${esc(s.who)}</div>
+        ${s.time || s.place ? `<div class="where">${[s.time ? esc(s.time) : '', s.place ? esc(s.place) : ''].filter(Boolean).join(' · ')}</div>` : ''}
+        ${plate(s)}
+      </div>
+      <article class="card">
+        <div class="pass">${s.lines.map(l => lineHTML(l, s.hl, used)).join('')}</div>
+        <p class="turn"><b>What shifted.</b> ${esc(s.turn)}</p>
+        <div class="foot">${xl}<a class="jl" href="${esc(s.link)}" target="_blank" rel="noopener">Open this moment in the journal${s.time ? ` · ${esc(s.time)}` : ''} ↗</a></div>
+      </article>
+    </li>`;
+  }).join('');
+  $('#endmark').textContent = `End of trail · ${t.status}`;
+  document.title = `${t.title} · Idea Trails`;
+  watchImages();
+  requestAnimationFrame(() => { drawRibbon(); if (pendingStop) { const el = document.getElementById(pendingStop); pendingStop = null; if (el) el.scrollIntoView({block:'start'}); } });
+}
+
+/* ---------- ribbon ---------- */
+const trailEl = $('#trail'), rib = $('#rib'), svg = $('#ribbon');
+function drawRibbon(){
+  if (!current || $('#trailView').hidden) return;
+  const base = trailEl.getBoundingClientRect();
+  svg.setAttribute('viewBox', `0 0 ${Math.max(1, base.width)} ${Math.max(1, base.height)}`);
+  const marks = [...trailEl.querySelectorAll('mark.hl')];
+  const pts = marks.map(m => { const r = m.getClientRects(); if (!r.length) return null;
+    const f = r[0], l = r[r.length-1];
+    return { sx: (l.left + l.right)/2 - base.left, sy: l.bottom - base.top - 3, ex: (f.left + f.right)/2 - base.left, ey: f.top - base.top + 3 }; });
+  let out = '';
+  for (let i = 0; i < pts.length - 1; i++){
+    const a = pts[i], b = pts[i+1]; if (!a || !b) continue;
+    const dy = Math.max(60, (b.ey - a.sy) * 0.5);
+    const d = `M${a.sx.toFixed(1)} ${a.sy.toFixed(1)} C${a.sx.toFixed(1)} ${(a.sy + dy).toFixed(1)} ${b.ex.toFixed(1)} ${(b.ey - dy).toFixed(1)} ${b.ex.toFixed(1)} ${b.ey.toFixed(1)}`;
+    out += `<path d="${d}" fill="none" stroke="rgba(246,211,101,.55)" stroke-width="13" stroke-linecap="round"/><path d="${d}" fill="none" stroke="rgba(236,190,70,.35)" stroke-width="4" stroke-linecap="round" transform="translate(2 1)"/>`;
+  }
+  rib.innerHTML = out;
+}
+let raf = 0; const schedule = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(drawRibbon); };
+const ro = new ResizeObserver(schedule); ro.observe(trailEl);
+window.addEventListener('resize', schedule);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
+function watchImages(){ trailEl.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', schedule, {once:true}); }); }
+
+/* ---------- highlighter toggle ---------- */
+const fab = $('#fab');
+let on = true; try { on = localStorage.getItem('trails-hl') !== 'off'; } catch (e) {}
+function setHL(v){ on = v; document.body.classList.toggle('hl-off', !v); fab.setAttribute('aria-pressed', String(v)); $('#fabLbl').textContent = v ? 'Highlighter on' : 'Highlighter off'; try { localStorage.setItem('trails-hl', v ? 'on' : 'off'); } catch (e) {} schedule(); }
+fab.addEventListener('click', () => setHL(!on));
+setHL(on);
+
+/* ---------- routing ---------- */
+function route(){
+  const id = location.hash.replace('#', '');
+  const t = T.find(x => x.id === id);
+  $('#gallery').hidden = !!t; $('#trailView').hidden = !t;
+  if (t) { renderTrail(t); if (!pendingStop) window.scrollTo(0, 0); }
+  else { current = null; document.title = 'Idea Trails · 2025'; }
+}
+function go(id, stop){ pendingStop = stop || null; if (location.hash === '#' + id) route(); else location.hash = id; }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go, b.dataset.stop); return; }
+});
+$('#back').addEventListener('click', () => { try { history.pushState('', '', location.pathname + location.search); } catch (e) { location.hash = ''; } route(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', route);
+document.addEventListener('keydown', e => { if (!current || e.target.closest('input,textarea')) return;
+  if (e.key === 'ArrowRight' && e.altKey) $('#next').click(); if (e.key === 'ArrowLeft' && e.altKey) $('#prev').click(); });
+route();
+}
+</script>
+</body>
+</html>

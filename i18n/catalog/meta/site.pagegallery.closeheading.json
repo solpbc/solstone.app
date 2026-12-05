@@ -1,0 +1,16 @@
+{
+  "description": "Gallery closing band heading.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "484eae8a20178463e5fa70c12193fd47353d184f0ae3f36907ff80edafac7e42",
+  "risk": "routine",
+  "auto_merge": true
+}

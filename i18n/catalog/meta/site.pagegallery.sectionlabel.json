@@ -1,0 +1,16 @@
+{
+  "description": "Accessible label for gallery items section.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "0c36a6682f8d43143cee7a991bfe5ae7475fd400a3beef58fcacdded815c34be",
+  "risk": "routine",
+  "auto_merge": true
+}

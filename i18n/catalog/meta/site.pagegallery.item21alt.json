@@ -1,0 +1,16 @@
+{
+  "description": "Preview image alt text for gallery item #21.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 111,
+  "source_revision": "dce66cd0a46047f8407cb344e127e8d258b5bf8154b9d1f26362ff3b0a7eb574",
+  "risk": "routine",
+  "auto_merge": true
+}

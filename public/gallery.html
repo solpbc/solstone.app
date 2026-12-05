@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>made from a journal | solstone</title>
+    <meta name="description" content="interactive books, maps, films, tables, audio, and 3D objects built by Claude, ChatGPT, and ElevenLabs from a solstone journal, with the raw prompts to try on your own.">
+    <meta property="og:title" content="made from a journal | solstone">
+    <meta property="og:description" content="interactive books, maps, films, tables, audio, and 3D objects built by Claude, ChatGPT, and ElevenLabs from a solstone journal, with the raw prompts to try on your own.">
+    <meta property="og:url" content="https://solstone.app/gallery">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://solstone.app/static/share-card.png?v=d5755664ab">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="solstone">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
+    <link rel="stylesheet" href="/static/gallery.css?v=94fb70f612">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+
+        <main id="main" tabindex="-1">
+            <section class="band wrap gal-hero" aria-labelledby="gal-h1">
+                <div class="band-inner">
+                    <p class="ts-eyebrow">gallery</p>
+                    <h1 id="gal-h1">made from a journal</h1>
+                    <p class="gal-lede">when you connect a journal to Claude or ChatGPT, you can ask for almost anything: a print-ready book of one week, a map of your year, a 3D object for your desk, or an exact table with links back to the moments behind it.</p>
+                    <p class="gal-demo-note">every piece here was built from <a href="https://williams-journal.org" target="_blank" rel="noopener">William Shakespeare's demo journal</a> (a full year of fictional 1595 records dated in 2025). open any piece to try it, download the raw files, or copy the prompts as run to try on your own journal.</p>
+                </div>
+            </section>
+
+            <section class="band wrap" id="gal-root" aria-label="gallery items"
+                data-l-showing="showing"
+                data-l-of="of"
+                data-l-pieces="pieces"
+                data-l-show="show"
+                data-l-more="more"
+                data-l-show-all="show all"
+                data-l-prompt-single="raw prompt as run"
+                data-l-prompt-multi="raw prompts as run"
+                data-l-copy="copy prompt"
+                data-l-copied="copied"
+                data-l-expand="read full prompt"
+                data-l-collapse="hide full prompt">
+                <div class="band-inner">
+                    <div class="gal-toolbar">
+                        <div class="gal-tabs" role="tablist" aria-label="filter gallery by interest">
+            <button type="button" class="gal-tab" role="tab" aria-selected="true" data-cat="all"><span>all</span><span class="gal-tab-n">23</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="stories"><span>stories & keepsakes</span><span class="gal-tab-n">4</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="people"><span>people & places</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="media"><span>photos, audio & objects</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="patterns"><span>patterns & tables</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="prep"><span>answers & prep</span><span class="gal-tab-n">4</span></button>
+                        </div>
+                        <div class="gal-status-count" id="gal-count"></div>
+                    </div>
+                    <div class="gal-grid">
+            <article class="gal-card" data-id="03" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/apart-not-untied/" target="_blank" rel="noopener" aria-label="apart, not untied">
+                <img src="/gallery/thumbs/03-apart-not-untied.webp" alt="two-page digital book spread of Apart, Not Untied on a dark reading desk" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive book · PDF</span>
+                </div>
+                <h2 class="gal-card-title">apart, not untied</h2>
+                <p class="gal-card-hook">one October week turned into a 27-page print-ready book and interactive reading desk, complete with plates and spoken lines.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/apart-not-untied/" target="_blank" rel="noopener">open book</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/apart-not-untied/apart-not-untied.pdf" download>download PDF</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="06" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/people-constellation/" target="_blank" rel="noopener" aria-label="the people i spent 2025 with">
+                <img src="/gallery/thumbs/06-people-constellation.webp" alt="circular constellation of named portraits around a bright center labeled You" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">the people i spent 2025 with</h2>
+                <p class="gal-card-hook">an interactive constellation of the people around William across the year, sized by days together and spoken lines.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/people-constellation/" target="_blank" rel="noopener">open constellation</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="07" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/atlas-where-i-spent-2025/" target="_blank" rel="noopener" aria-label="where i spent 2025">
+                <img src="/gallery/thumbs/07-atlas-where-i-spent-2025.webp" alt="dark topographic map connecting Stratford-upon-Avon and London with glowing photo pins" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive map</span>
+                </div>
+                <h2 class="gal-card-title">where i spent 2025</h2>
+                <p class="gal-card-hook">an interactive atlas of 31 places, 6 journeys, and 183 photographs spanning London, Stratford, and the road between.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/atlas-where-i-spent-2025/" target="_blank" rel="noopener">open atlas</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="21" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/year-as-an-object/claude-legend.html" target="_blank" rel="noopener" aria-label="a year you can hold">
+                <img src="/gallery/thumbs/21-year-as-an-object.webp" alt="3D render of a white matte circular sculpture resting beside a ruler and pencil" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>3D model (.stl) · legend</span>
+                </div>
+                <h2 class="gal-card-title">a year you can hold</h2>
+                <p class="gal-card-hook">a 3D-printable desk sculpture shaped from every night of sleep and every day of walking, paired with an interactive legend.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/year-as-an-object/claude-legend.html" target="_blank" rel="noopener">open Claude legend</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/year2025_sleep_walk.stl" download>download Claude .stl</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/chatgpt-legend.html" target="_blank" rel="noopener">open ChatGPT legend</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-as-an-object/the_shape_of_2025.stl" download>download ChatGPT .stl</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="11" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/2025-wrapped/claude/" target="_blank" rel="noopener" aria-label="2025, wrapped">
+                <img src="/gallery/thumbs/11-2025-wrapped.webp" alt="wooden writing desk beneath a frosted window with an unlit candle and an open journal titled 2025, Wrapped" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive story</span>
+                </div>
+                <h2 class="gal-card-title">2025, wrapped</h2>
+                <p class="gal-card-hook">a chapter-by-chapter interactive story of the year with photographs, spoken quotes, and links back to the journal.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/2025-wrapped/claude/" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/2025-wrapped/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="08" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/year-in-photos/" target="_blank" rel="noopener" aria-label="2025 year in photos">
+                <img src="/gallery/thumbs/08-year-in-photos.webp" alt="casement window framing a misty orchard above a timeline film scrubber" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive film · PDF</span>
+                </div>
+                <h2 class="gal-card-title">2025 year in photos</h2>
+                <p class="gal-card-hook">all 183 photographs played as a paced film with spoken lines from the same day, plus a contact sheet and printable PDF.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/year-in-photos/" target="_blank" rel="noopener">open photo film</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/year-in-photos/contact-sheet.pdf" download>download contact sheet PDF</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="15" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/tuesday-before-light/" target="_blank" rel="noopener" aria-label="tuesday, before light">
+                <img src="/gallery/thumbs/15-tuesday-before-light.webp" alt="dark room before dawn with a single lit candle on a wooden desk and a vertical candle timeline" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">tuesday, before light</h2>
+                <p class="gal-card-hook">one December Tuesday reconstructed from first light to nightfall with 15 photographs, portraits, spoken lines, and a map.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/tuesday-before-light/" target="_blank" rel="noopener">open day page</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="27" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/map-of-the-year/claude.html" target="_blank" rel="noopener" aria-label="a map of the year">
+                <img src="/gallery/thumbs/27-map-of-the-year.webp" alt="stippled dark dots grouped into six labeled islands over a pale cloudy surface" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive atlas</span>
+                </div>
+                <h2 class="gal-card-title">a map of the year</h2>
+                <p class="gal-card-hook">a full year of journal items gathered by meaning into interactive islands you can zoom, search, and open.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/map-of-the-year/claude.html" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/map-of-the-year/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="24" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/idea-trails/" target="_blank" rel="noopener" aria-label="idea trails">
+                <img src="/gallery/thumbs/24-idea-trails.webp" alt="two trail cards with fanned photographs titled Two Houses, Alike and The King and the Glass" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">idea trails</h2>
+                <p class="gal-card-hook">four creative threads traced across the year through desk notes, drafts, voice memos, conversations, and photographs.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/idea-trails/" target="_blank" rel="noopener">open idea trails</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="02" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/2025-in-pixels/" target="_blank" rel="noopener" aria-label="2025 in pixels">
+                <img src="/gallery/thumbs/02-2025-in-pixels.webp" alt="twelve-month grid of colored daily squares above a fortnightly mood curve" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">2025 in pixels</h2>
+                <p class="gal-card-hook">all 365 days laid out on one screen as a color-coded calendar, with a fortnightly mood curve and clickable day notes.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/2025-in-pixels/" target="_blank" rel="noopener">open year in pixels</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="10" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/the-week-that-stopped/" target="_blank" rel="noopener" aria-label="the week that stopped">
+                <img src="/gallery/thumbs/10-the-week-that-stopped.webp" alt="show notes page titled The Week That Stopped with episode overview table" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">written by Claude, voiced with ElevenLabs</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>audio (MP3) · show notes</span>
+                </div>
+                <h2 class="gal-card-title">the week that stopped</h2>
+                <p class="gal-card-hook">a short two-host audio episode built from one week in the journal, paired with linked show notes and the full script.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/the-week-that-stopped/" target="_blank" rel="noopener">listen & read notes</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/the-week-that-stopped/week_that_stopped_episode.mp3" download>download MP3</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="23" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/dear-data-postcards/claude.html" target="_blank" rel="noopener" aria-label="data postcards">
+                <img src="/gallery/thumbs/23-dear-data-postcards.webp" alt="watercolor radial postcard drawing with hand-drawn ink lines radiating from a center circle" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive postcards</span>
+                </div>
+                <h2 class="gal-card-title">data postcards</h2>
+                <p class="gal-card-hook">one week of conversations drawn as hand-sketched front-and-back data postcards with interactive keys and source links.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/dear-data-postcards/claude.html" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/dear-data-postcards/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="22" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/my-2025-encyclopedia/" target="_blank" rel="noopener" aria-label="my 2025 encyclopedia">
+                <img src="/gallery/thumbs/22-my-2025-encyclopedia.webp" alt="front page of My 2025 encyclopedia showing a year grid and sidebar index" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive encyclopedia</span>
+                </div>
+                <h2 class="gal-card-title">my 2025 encyclopedia</h2>
+                <p class="gal-card-hook">a browsable, cross-linked personal encyclopedia of 72 people, 26 places, works, books, and all twelve months.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/my-2025-encyclopedia/" target="_blank" rel="noopener">open encyclopedia</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="17" data-category="stories">
+              <a class="gal-thumb-link" href="/gallery/items/portrait-of-the-year/claude.html" target="_blank" rel="noopener" aria-label="a portrait of the year">
+                <img src="/gallery/thumbs/17-portrait-of-the-year.webp" alt="concentric 24-hour circular clock chart plotting 1,902 moments by hour" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive essay</span>
+                </div>
+                <h2 class="gal-card-title">a portrait of the year</h2>
+                <p class="gal-card-hook">a candid portrait of habits, hours, and blind spots across the year, backed by verbatim quotes and links to the journal.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/portrait-of-the-year/claude.html" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/portrait-of-the-year/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="26" data-category="media">
+              <a class="gal-thumb-link" href="/gallery/items/three-objects-from-a-year/" target="_blank" rel="noopener" aria-label="three objects from a year">
+                <img src="/gallery/thumbs/26-three-objects-from-a-year.webp" alt="dark indigo festival lineup poster titled The Yard After Hours with tiered billing" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">three objects from a year</h2>
+                <p class="gal-card-hook">one week turned into a paper receipt, plus a year-wide festival lineup poster and roast, with every line tied back to the journal.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/three-objects-from-a-year/" target="_blank" rel="noopener">open three objects</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="04" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/twelve-things-with-receipts/" target="_blank" rel="noopener" aria-label="twelve things, with receipts">
+                <img src="/gallery/thumbs/04-twelve-things-with-receipts.webp" alt="summary table listing twelve questions checked against the journal with Found and Not found statuses" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>linked document</span>
+                </div>
+                <h2 class="gal-card-title">twelve things, with receipts</h2>
+                <p class="gal-card-hook">twelve half-remembered questions checked against the journal, flagging where memory differs and what is not there.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/twelve-things-with-receipts/" target="_blank" rel="noopener">open receipts</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="14" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/brief-me-for-tomorrow/claude.html" target="_blank" rel="noopener" aria-label="brief me for tomorrow">
+                <img src="/gallery/thumbs/14-brief-me-for-tomorrow.webp" alt="editorial briefing page titled Monday, 7 July with people chips and ordered schedule" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive briefing</span>
+                </div>
+                <h2 class="gal-card-title">brief me for tomorrow</h2>
+                <p class="gal-card-hook">a Sunday-evening briefing for Monday: calendar items in order, who you will see, and open threads to keep in mind.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/brief-me-for-tomorrow/claude.html" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/brief-me-for-tomorrow/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="13" data-category="people">
+              <a class="gal-thumb-link" href="/gallery/items/keep-in-touch/" target="_blank" rel="noopener" aria-label="keep in touch">
+                <img src="/gallery/thumbs/13-keep-in-touch.webp" alt="page titled Keep in touch showing portrait cards for Jacqueline Field and Gilbert Shakespeare" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">keep in touch</h2>
+                <p class="gal-card-hook">ten people William spent real time with earlier in the year who have gone quiet since autumn, with context and dates.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/keep-in-touch/" target="_blank" rel="noopener">open page</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="12" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/promises-kept/" target="_blank" rel="noopener" aria-label="promises kept">
+                <img src="/gallery/thumbs/12-promises-kept.webp" alt="filterable list titled Promises kept showing struck-through promises and dated quotes" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">promises kept</h2>
+                <p class="gal-card-hook">sixty-five spoken promises from the year, checked against what followed, with kept items struck through.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/promises-kept/" target="_blank" rel="noopener">open promises</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="09" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/five-exact-tables/" target="_blank" rel="noopener" aria-label="five exact tables">
+                <img src="/gallery/thumbs/09-five-exact-tables.webp" alt="five-tab table view showing 170 dated occasions with Richard Burbage and source links" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">data by Claude, shown in a gallery viewer</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive tables · CSV</span>
+                </div>
+                <h2 class="gal-card-title">five exact tables</h2>
+                <p class="gal-card-hook">five full-year questions answered as sortable, filterable tables with source links, including one question left unanswered where the journal has no data.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/five-exact-tables/" target="_blank" rel="noopener">open tables</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/five-exact-tables/five-exact-tables.csv" download>download CSV</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="25" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/every-moment-as-a-dot/" target="_blank" rel="noopener" aria-label="every moment as a dot">
+                <img src="/gallery/thumbs/25-every-moment-as-a-dot.webp" alt="time-of-day scatter plot of colored dots spanning from 3 am to midnight across twelve months" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">data by Claude, shown in a gallery viewer</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive plot · CSV</span>
+                </div>
+                <h2 class="gal-card-title">every moment as a dot</h2>
+                <p class="gal-card-hook">1,902 moments plotted by day and hour across the year, showing late writing streaks, afternoon plays, and quiet months.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/every-moment-as-a-dot/" target="_blank" rel="noopener">open scatter plot</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/every-moment-as-a-dot/claude-moments.csv" download>download moments CSV</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/every-moment-as-a-dot/claude-sleep.csv" download>download sleep CSV</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="05" data-category="patterns">
+              <a class="gal-thumb-link" href="/gallery/items/sleep-and-energy/claude.html" target="_blank" rel="noopener" aria-label="sleep and energy">
+                <img src="/gallery/thumbs/05-sleep-and-energy.webp" alt="dark editorial header titled What moved my sleep and energy in 2025 beside a 365-night circadian ribbon" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude and ChatGPT</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>interactive page</span>
+                </div>
+                <h2 class="gal-card-title">sleep and energy</h2>
+                <p class="gal-card-hook">365 nights of sleep and resting heart rate set beside playing days, travel, seasons, and what the days actually held.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/sleep-and-energy/claude.html" target="_blank" rel="noopener">open Claude</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/sleep-and-energy/chatgpt.html" target="_blank" rel="noopener">open ChatGPT</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+            <article class="gal-card" data-id="19" data-category="prep">
+              <a class="gal-thumb-link" href="/gallery/items/ready-for-the-appointment/" target="_blank" rel="noopener" aria-label="ready for the appointment">
+                <img src="/gallery/thumbs/19-ready-for-the-appointment.webp" alt="print-ready single-page brief titled The tooth, since the ninth of September with a 50-day chart" width="720" height="450" loading="lazy">
+              </a>
+              <div class="gal-card-body">
+                <div class="gal-meta">
+                  <span class="gal-builder">built by Claude</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>one-page brief · PDF</span>
+                </div>
+                <h2 class="gal-card-title">ready for the appointment</h2>
+                <p class="gal-card-hook">a print-ready one-page brief gathering five weeks of notes, quotes, and questions before a Tuesday morning visit.</p>
+                <div class="gal-actions">
+                <a class="gal-btn gal-btn-primary" href="/gallery/items/ready-for-the-appointment/" target="_blank" rel="noopener">open brief</a>
+                <a class="gal-btn gal-btn-secondary" href="/gallery/items/ready-for-the-appointment/the-tooth-brief-for-tuesday-at-ten.pdf" download>download PDF</a>
+                </div>
+                <div class="gal-prompt-mount"></div>
+              </div>
+            </article>
+                    </div>
+                    <div class="gal-pager" id="gal-pager" hidden>
+                        <span class="gal-pager-status" id="gal-pager-status"></span>
+                        <div class="gal-pager-group">
+                            <button type="button" class="gal-btn gal-btn-primary" id="gal-load-more"></button>
+                            <button type="button" class="gal-btn-link" id="gal-show-all"></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band wrap gal-close" aria-labelledby="gal-close-h2">
+                <div class="band-inner">
+                    <h2 id="gal-close-h2">try any prompt on your own journal</h2>
+                    <p>your journal stays on your device. choose what Claude or ChatGPT may see when you want to ask a question or build something new, and disconnect any time.</p>
+                    <div class="gal-close-actions">
+                        <a class="gal-btn gal-btn-primary" href="https://williams-journal.org" target="_blank" rel="noopener">explore the demo journal</a>
+                        <a class="gal-btn gal-btn-secondary" href="/features">see how solstone works</a>
+                    </div>
+                    <p class="gal-colophon">journal links inside these pieces open the matching day or moment in the public William Shakespeare demo journal. raw prompts are shown verbatim as run (including follow-up polish turns where used).</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc. logos for sol pbc and vit are at <a href="https://solpbc.org/brands/">solpbc.org/brands</a>.</p>
+            </div>
+        </footer>
+    </div>
+    <div id="gal-live" class="visually-hidden" aria-live="polite"></div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+    <script src="/static/gallery.js?v=16c393943d" defer></script>
+</body>
+</html>

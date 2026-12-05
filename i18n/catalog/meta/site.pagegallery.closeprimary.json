@@ -1,0 +1,16 @@
+{
+  "description": "Gallery closing primary CTA.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "3c2086e84d46ee3d14e2551636f50b3f684baca8b2c8dd65bc81a1aaca718624",
+  "risk": "routine",
+  "auto_merge": true
+}

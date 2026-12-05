@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="en" data-theme="light" style="color-scheme: light;"><head>
+<meta name="robots" content="noindex">
+<!-- frame-runtime --><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monday, 7 July — your evening briefing</title>
+<style>
+:root{
+  --paper:#ECEEE8; --card:#F6F7F2; --ink:#2A2622; --muted:#655E55; --rule:#CDCEC3;
+  --accent:#34546A; --candle:#9A6F22; --wash:#E2E5DC; --quote:#3A3430;
+  --display:"IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sc:"IM Fell English SC", "IM Fell English", Georgia, serif;
+  --body:"Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#131920; --card:#19212A; --ink:#E7E0D2; --muted:#A49C8D; --rule:#2C3641;
+    --accent:#9FBACB; --candle:#D9B068; --wash:#1E2731; --quote:#EFE8DA;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#131920; --card:#19212A; --ink:#E7E0D2; --muted:#A49C8D; --rule:#2C3641;
+  --accent:#9FBACB; --candle:#D9B068; --wash:#1E2731; --quote:#EFE8DA;
+  color-scheme: dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px); scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--body); font-size:1.075rem; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--candle); outline-offset:3px; border-radius:2px}
+.wrap{max-width:46rem; margin:0 auto; padding:0 1.25rem}
+
+/* Opening */
+header.open{padding:4.5rem 0 2.25rem}
+.leaf{
+  display:inline-block; font-family:var(--display); font-style:italic;
+  color:var(--candle); font-size:1.15rem; margin:0 0 1.25rem;
+  border-bottom:1px solid var(--rule); padding-bottom:.35rem;
+}
+h1{
+  font-family:var(--display); font-weight:400; font-size:clamp(2.6rem, 8vw, 4.4rem);
+  line-height:1.02; margin:0 0 1rem; letter-spacing:-.01em;
+}
+h1 small{display:block; font-size:.42em; color:var(--muted); margin-top:.5rem; letter-spacing:0}
+.lede{font-size:1.2rem; color:var(--muted); max-width:36rem; margin:0}
+.lede strong{color:var(--ink); font-weight:500}
+
+nav.people-jump{
+  margin:2rem 0 0; display:flex; flex-wrap:wrap; gap:.5rem .5rem;
+}
+nav.people-jump a{
+  font-size:.95rem; text-decoration:none; color:var(--ink);
+  border:1px solid var(--rule); background:var(--card); border-radius:999px; padding:.2rem .8rem;
+}
+nav.people-jump a:hover{border-color:var(--accent)}
+
+h2{
+  font-family:var(--display); font-weight:400; font-size:2rem; line-height:1.15;
+  margin:3.5rem 0 .4rem;
+}
+.sub{color:var(--muted); margin:0 0 1.75rem}
+
+/* Day timeline */
+ol.day{list-style:none; margin:0; padding:0; position:relative}
+ol.day::before{
+  content:""; position:absolute; left:6.1rem; top:.6rem; bottom:.6rem; width:1px; background:var(--rule);
+}
+ol.day > li{display:grid; grid-template-columns:5.4rem 1fr; gap:0 1.6rem; padding:0 0 2.1rem; position:relative}
+ol.day > li::before{
+  content:""; position:absolute; left:calc(6.1rem - 4px); top:.62rem; width:9px; height:9px; border-radius:50%;
+  background:var(--paper); border:1.5px solid var(--candle);
+}
+ol.day > li.allday::before{background:var(--candle)}
+.when{font-family:var(--display); font-size:1.2rem; text-align:right; line-height:1.3; color:var(--ink)}
+.when span{display:block; font-size:.9rem; color:var(--muted)}
+.what h3{font-family:var(--display); font-weight:400; font-size:1.45rem; line-height:1.25; margin:0 0 .35rem}
+.facts{margin:0; display:grid; grid-template-columns:auto 1fr; gap:.15rem .9rem; font-size:1rem}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+.who a{white-space:nowrap}
+.what p{margin:.6rem 0 0; font-size:1rem}
+.jl{font-size:.95rem}
+
+/* Before you walk in */
+.notes{background:var(--wash); border-radius:14px; padding:1.4rem 1.5rem 1.2rem; border:1px solid var(--rule)}
+.notes p{margin:0 0 1rem}
+.notes p:last-child{margin-bottom:0}
+.notes b{font-weight:500}
+
+/* People */
+article.person{
+  background:var(--card); border:1px solid var(--rule); border-radius:18px;
+  padding:1.6rem 1.5rem 1.4rem; margin:0 0 1.5rem;
+}
+.who-head{display:flex; gap:1rem; align-items:center; margin-bottom:1rem}
+.mono{
+  flex:none; width:3.6rem; height:3.6rem; border-radius:50%;
+  display:grid; place-items:center; font-family:var(--sc); font-size:1.35rem;
+  color:var(--candle); border:1.5px solid var(--candle); background:var(--paper);
+}
+.who-head h3{font-family:var(--display); font-weight:400; font-size:1.7rem; line-height:1.1; margin:0}
+.who-head p{margin:.15rem 0 0; color:var(--muted); font-size:.98rem; line-height:1.4}
+.distinct{font-size:.95rem; color:var(--muted); margin:0 0 1.1rem; padding-left:.8rem; border-left:2px solid var(--rule)}
+h4{font-family:var(--body); font-weight:700; font-size:1rem; margin:1.25rem 0 .4rem; color:var(--ink)}
+blockquote{margin:.4rem 0 .8rem; padding:0}
+blockquote p{
+  font-family:var(--display); font-size:1.28rem; line-height:1.45; margin:0; color:var(--quote);
+}
+blockquote footer{font-size:.95rem; color:var(--muted); margin-top:.3rem}
+.person p{margin:0 0 .7rem}
+.person ul{margin:0 0 .5rem; padding-left:1.1rem}
+.person li{margin:0 0 .55rem}
+.none{color:var(--muted)}
+.inline-q{font-family:var(--display); font-size:1.08em}
+
+footer.end{margin:4rem 0 3rem; padding-top:1.5rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.95rem}
+footer.end p{margin:0 0 .6rem}
+
+@media (max-width:560px){
+  header.open{padding-top:3rem}
+  ol.day::before{left:.35rem}
+  ol.day > li{grid-template-columns:1fr; padding-left:1.6rem}
+  ol.day > li::before{left:0}
+  .when{text-align:left; margin-bottom:.25rem}
+  .when span{display:inline; margin-left:.4rem}
+  article.person{padding:1.3rem 1.1rem 1.1rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="open">
+  <p class="leaf">“no cross. Burbage, xxvij.” — your Sunday leaf</p>
+  <h1>Monday, 7 July<small>A briefing to read tonight, before you turn in</small></h1>
+  <p class="lede"><strong>It’s Richard Burbage’s twenty-seventh birthday.</strong> You play Love’s Labour’s Lost at two, sit with the sharers at five on whether to keep playing, and end the day at his supper at the Jackdaw.</p>
+  <nav class="people-jump" aria-label="People tomorrow">
+    <a href="#richard-burbage">Richard Burbage</a>
+    <a href="#will-kemp">Will Kemp</a>
+    <a href="#augustine-phillips">Augustine Phillips</a>
+    <a href="#thomas-pope">Thomas Pope</a>
+    <a href="#george-bryan">George Bryan</a>
+    <a href="#john-heminges">John Heminges</a>
+  </nav>
+</header>
+
+<section aria-labelledby="day-h">
+  <h2 id="day-h">The day, in order</h2>
+  <p class="sub">Four entries in your calendar, “The year’s book”, all as they stood when last set on Saturday evening. Nothing has moved since. Each link opens tomorrow’s page in your journal, where the entry sits.</p>
+
+  <ol class="day">
+    <li class="allday">
+      <div class="when">All day</div>
+      <div class="what">
+        <h3>Burbage, xxvij.</h3>
+        <dl class="facts">
+          <dt>Where</dt><dd>No place set</dd>
+          <dt>Who</dt><dd class="who"><a href="#richard-burbage">Richard Burbage</a> (named in the title; no one invited)</dd>
+        </dl>
+        <p>Your notes on him record that he turns twenty-seven on 7 July. <a class="jl" href="https://read.williams-journal.org/app/activities/20250707">Open in your journal</a></p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2:00 PM<span>to 4:30</span></div>
+      <div class="what">
+        <h3>Play: LLL, the Theatre, 2 of the clock (I play)</h3>
+        <dl class="facts">
+          <dt>Where</dt><dd>The Theatre, Holywell</dd>
+          <dt>Who</dt><dd>No one invited on the entry. You’re playing.</dd>
+        </dl>
+        <p>Your notes give Burbage as Berowne, Kemp as Costard and Pope as Armado. <a class="jl" href="https://read.williams-journal.org/app/activities/20250707">Open in your journal</a></p>
+      </div>
+    </li>
+    <li>
+      <div class="when">5:00 PM<span>to 6:30</span></div>
+      <div class="what">
+        <h3>Sharers: play on, or rest the house?</h3>
+        <dl class="facts">
+          <dt>Where</dt><dd>The Theatre</dd>
+          <dt>Who</dt><dd class="who">You, <a href="#richard-burbage">Richard Burbage</a>, <a href="#will-kemp">Will Kemp</a>, <a href="#augustine-phillips">Augustine Phillips</a>, <a href="#thomas-pope">Thomas Pope</a>, <a href="#george-bryan">George Bryan</a></dd>
+        </dl>
+        <p>This is the “Monday” everyone deferred to on Saturday. John Heminges isn’t on the invite. <a class="jl" href="https://read.williams-journal.org/app/activities/20250707">Open in your journal</a></p>
+      </div>
+    </li>
+    <li>
+      <div class="when">7:00 PM<span>to 9:30</span></div>
+      <div class="what">
+        <h3>Supper for Burbage.</h3>
+        <dl class="facts">
+          <dt>Where</dt><dd>The Jackdaw</dd>
+          <dt>Who</dt><dd class="who"><a href="#richard-burbage">Richard Burbage</a>, <a href="#will-kemp">Will Kemp</a>, <a href="#john-heminges">John Heminges</a> (and you; it’s your calendar, though you’re not on the invite list)</dd>
+        </dl>
+        <p><a class="jl" href="https://read.williams-journal.org/app/activities/20250707">Open in your journal</a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="know-h">
+  <h2 id="know-h">Before you walk in</h2>
+  <p class="sub">What else in your journal bears on tomorrow.</p>
+  <div class="notes">
+    <p><b>The king goes to the Master tomorrow, and not by you.</b> The fair book of the king play is due at Clerkenwell on Monday, carried by John’s man, with seven shillings set by for the fee. As Abel Garnish put it on Thursday: <span class="inline-q">“Monday is the carry. You are not the man who carries.”</span> <a href="https://read.williams-journal.org/app/transcripts/20250703?stream=talk#162000_720">Thu 3 July, 4:23 PM</a></p>
+    <p><b>The paper on the post is the backdrop to five o’clock.</b> You copied its heading at Bishopsgate on Friday: no unlawful assemblies in or about the City, on pain of martial law, with Sir Thomas Wilford named provost marshal, given at Greenwich on 4 July. Master Thwaite read the same out this morning. It’s what George Bryan meant on Saturday by “a marshal’s name is on it.” <a href="https://read.williams-journal.org/app/transcripts/20250704?stream=talk#181000_900">Fri 4 July, 6:11 PM</a></p>
+    <p><b>The question has two sides in the room already.</b> Kemp is for the roads; Bryan doesn’t want to “answer the paper by leaving.” James Burbage, who isn’t invited, said on Saturday he wants his doors open. For context, the Admiral’s men were reported packing hampers for the country on 26 June, and the Rose has been dark since; this afternoon you said of those who’d gone, <span class="inline-q">“Gone into the country. Good. Sensible.”</span> <a href="https://read.williams-journal.org/app/transcripts/20250706?stream=memos#142000_120">Sun 6 July, 2:20 PM</a></p>
+    <p><b>A thought you’ve kept to yourself.</b> On Friday evening you told no one: <span class="inline-q">“A playhouse yard is two thousand people gathered by a flag.”</span> and then, <span class="inline-q">“I have not told John the two thousand.”</span> Worth deciding tonight whether it comes into the five o’clock room. <a href="https://read.williams-journal.org/app/transcripts/20250704?stream=memos#191000_120">Fri 4 July, 7:10 PM</a></p>
+    <p><b>Two Burbages may come up.</b> Richard (the birthday, the player) is on both evening invites; James Burbage spoke at Saturday’s reckoning but is on neither. Everything below about “Burbage” means Richard.</p>
+  </div>
+</section>
+
+<section aria-labelledby="people-h">
+  <h2 id="people-h">The people</h2>
+  <p class="sub">Who you’ll see, in order of first meeting tomorrow. Quotes are word for word, with the speaker named as your transcript names them; each time opens that moment in your journal. Your journal holds a portrait of each of them, reached through their name.</p>
+
+  <article class="person" id="richard-burbage">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">RB</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#richard_burbage">Richard Burbage</a></h3>
+        <p>Leading player and sharer. Sharers at 5, his own supper at 7. Twenty-seven tomorrow.</p>
+      </div>
+    </div>
+    <p class="distinct">Not James Burbage or Cuthbert Burbage, and not Richard Cowley, Richard Field or Richard Quiney. You call him Dick.</p>
+
+    <h4>What you last discussed</h4>
+    <p>Saturday’s reckoning at the Theatre, after you took your ten shillings. He’d noticed you’d been writing.</p>
+    <blockquote>
+      <p>“Thou wert writing, Will. Tell me it was not another king. I have just learned to like an empty arm.”</p>
+      <footer>Richard Burbage, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:51 PM</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>“Empty of a total, and full of a supper I mean to eat. Are we done being a council? Thou canst go back to thy street, Will, if the street will have thee.”</p>
+      <footer>Richard Burbage, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:53 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <ul>
+      <li>The king. After you read it at Holywell on 30 June he said, <span class="inline-q">“Thou hast read him as he is, Will. I would play him as he is.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250630?stream=talk#111500_1800">30 June, 11:16 AM</a>). You agreed to send it whole to the Master and not play it for now; he handed his leaves to Garnish on 1 July. Whether and when he plays it is unsettled.</li>
+      <li>Your new “street.” You told him on Saturday he’d have none of it that night: <span class="inline-q">“Not a king. A street. Thou shalt have none of it tonight, and Kemp shall have none of it either.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">5 July, 4:51 PM</a>). Expect him to ask again.</li>
+      <li>Whether the company plays on, the five o’clock question.</li>
+    </ul>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">None found. Your journal has no promise from you to him since 9 June.</p>
+  </article>
+
+  <article class="person" id="will-kemp">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">WK</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#will_kemp">Will Kemp</a></h3>
+        <p>Clown and sharer. Sharers at 5, supper at 7.</p>
+      </div>
+    </div>
+    <p class="distinct">Not William Sly. When others in your transcripts say “Will” to you, they mean you; lines labelled “Will Kemp” are his.</p>
+
+    <h4>What you last discussed</h4>
+    <p>Saturday’s reckoning. He pressed for the roads and for something of his own in your new writing.</p>
+    <blockquote>
+      <p>“A street is a start, and streets are where a man is useful. You might remember usefulness, Will. Ten shillings is a fine fee for forgetting your friends until Monday.”</p>
+      <footer>Will Kemp, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:51 PM</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>“I have been patient since Sunday night, and patience is not my famous quality. Monday. I will come with my boots, and you may tell me to take them off. I will even listen.”</p>
+      <footer>Will Kemp, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:52 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <ul>
+      <li>The roads. He wants the company on the road and has pressed it all week; tomorrow at five is where he’s been told it will be heard.</li>
+      <li>His entrance. On 30 June he told you, <span class="inline-q">“You owe me a door that opens while there is still play on the other side of it.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250630?stream=talk#111500_1800">30 June, 11:17 AM</a>). You’ve put him off twice, most recently Saturday: <span class="inline-q">“I remember. Another day.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">5 July, 4:51 PM</a>)</li>
+    </ul>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">No promise found. The nearest thing is your “Another day” on 30 June (<a href="https://read.williams-journal.org/app/transcripts/20250630?stream=talk#111500_1800">11:17 AM</a>) and again on 5 July, which defers his ask without naming a day or a part.</p>
+  </article>
+
+  <article class="person" id="augustine-phillips">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">AP</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#augustine_phillips">Augustine Phillips</a></h3>
+        <p>Sharer and musician; keeps the cue whistle and coaches Nick Sorrell. Sharers at 5.</p>
+      </div>
+    </div>
+
+    <h4>What you last discussed</h4>
+    <p>Wednesday in the tiring-house, after Two Gentlemen. He’d walked past the Rose that morning, and saw you off home.</p>
+    <blockquote>
+      <p>“The Rose is still dark. I walked past this morning and the flag was not up. Do not ask me what they took. I do not know it, and I would not repeat it if a doorkeeper had shouted a figure.”</p>
+      <footer>Augustine Phillips, Wed 2 July, <a href="https://read.williams-journal.org/app/transcripts/20250702?stream=talk#161500_1080">4:16 PM</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>“Home, Will. Same road you came. The watch at the gate looks at a face whether the face has played or not.”</p>
+      <footer>Augustine Phillips, Wed 2 July, <a href="https://read.williams-journal.org/app/transcripts/20250702?stream=talk#161500_1080">4:18 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <p>Nothing particular to the two of you in your journal. He wasn’t at Saturday’s reckoning, so he hasn’t heard Kemp, Bryan and James Burbage put their cases as you have.</p>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">None found.</p>
+  </article>
+
+  <article class="person" id="thomas-pope">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">TP</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#thomas_pope">Thomas Pope</a></h3>
+        <p>Sharer; plays Armado. Sharers at 5.</p>
+      </div>
+    </div>
+    <p class="distinct">Not Thomas Nashe, Thomas Morley or Thomas Hobbins.</p>
+
+    <h4>What you last discussed</h4>
+    <p>Three weeks ago, Saturday 14 June, after a thin Shrew. He and Phillips had come over by boat, not the Bridge.</p>
+    <blockquote>
+      <p>“Home, then. And no one is to give me the City on the way to the stair. I have had the City, at second hand, all week.”</p>
+      <footer>Thomas Pope, Sat 14 June, <a href="https://read.williams-journal.org/app/transcripts/20250614?stream=talk#164500_720">4:49 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <p>Nothing open between you. Worth knowing: your journal doesn’t show him at any conversation since, not the 28 June or 5 July reckonings nor the reading at Holywell, so tomorrow may be his first time hearing the roads question argued.</p>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">None found.</p>
+  </article>
+
+  <article class="person" id="george-bryan">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">GB</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#george_bryan">George Bryan</a></h3>
+        <p>Sharer with court experience. Sharers at 5.</p>
+      </div>
+    </div>
+    <p class="distinct">Not George Peele.</p>
+
+    <h4>What you last discussed</h4>
+    <p>Saturday’s reckoning, where he set the proclamation against the talk of roads.</p>
+    <blockquote>
+      <p>“The paper is two days old. A marshal’s name is on it. Players on a road are a Monday question. They are not a decoration for a reckoning that has already gone well.”</p>
+      <footer>George Bryan, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:51 PM</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>“No one is shutting them tonight. I am saying we do not answer the paper by leaving. Not this hour. Monday, if John wants Monday. I will be there, and I will not be hurried by a boot.”</p>
+      <footer>George Bryan, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:52 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <ul>
+      <li>Kettleby at Greenwich. On 28 June he said, <span class="inline-q">“I would send to Kettleby at Greenwich before the Mayor’s letter gets there.”</span> You answered that it wasn’t a decision until that door had answered (<a href="https://read.williams-journal.org/app/transcripts/20250628?stream=talk#170600_840">28 June, 5:07 PM</a>). Your journal records no answer since. Worth asking him before five.</li>
+    </ul>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">None found.</p>
+  </article>
+
+  <article class="person" id="john-heminges">
+    <div class="who-head">
+      <div class="mono" aria-hidden="true">JH</div>
+      <div>
+        <h3><a href="https://read.williams-journal.org/app/entities/#john_heminges">John Heminges</a></h3>
+        <p>Sharer and keeper of the reckoning book. Supper at 7; not on the 5 o’clock invite.</p>
+      </div>
+    </div>
+    <p class="distinct">Not John Sincler, John Florio or John Harrison.</p>
+
+    <h4>What you last discussed</h4>
+    <p>Saturday’s reckoning. He paid your ten shillings and held the roads over to Monday.</p>
+    <blockquote>
+      <p>“The roads stay open as a question. Monday. I am not dividing a company on a Saturday night over oats I have not priced.”</p>
+      <footer>John Heminges, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:52 PM</a></footer>
+    </blockquote>
+    <blockquote>
+      <p>“Once more, for George. Monday. I am not promising any man a road tonight. Will, your ten is on the cloth.”</p>
+      <footer>John Heminges, Sat 5 July, <a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">4:53 PM</a></footer>
+    </blockquote>
+
+    <h4>Still open between you</h4>
+    <ul>
+      <li>The carry. <span class="inline-q">“Six days. My man carries the fair book to Clerkenwell on Monday. Not before Monday, and not by you, Will.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250701?stream=talk#165000_1500">1 July, 4:52 PM</a>). Your seven shillings for the fee are set by with him, to be paid when the book is in the Master’s hand. By supper he should know whether it went.</li>
+      <li>On Saturday you asked him, <span class="inline-q">“Tell him on Monday, John. Do not use my ten shillings as the text.”</span> (<a href="https://read.williams-journal.org/app/transcripts/20250705?stream=talk#165000_1500">5 July, 4:52 PM</a>). The transcript doesn’t say who “him” is.</li>
+      <li>The “two thousand” you haven’t told him (see above).</li>
+      <li>The canvas his man left at the Bell on 26 June: when you asked that evening, nothing had come back, and your journal records nothing since.</li>
+    </ul>
+
+    <h4>What you said you’d do for him (last four weeks)</h4>
+    <p class="none">None found. The seven shillings are a company fee he holds, not a promise from you to him.</p>
+  </article>
+</section>
+
+<footer class="end">
+  <p>Built from your journal as it stood on Sunday evening, 6 July. “Last four weeks” means 9 June to 6 July.</p>
+  <p>Calendar entries in your journal open on tomorrow’s day page rather than on each event, so all four event links go to the same place.</p>
+</footer>
+
+</div>
+
+
+</body></html>

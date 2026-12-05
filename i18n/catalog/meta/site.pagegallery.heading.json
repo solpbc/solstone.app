@@ -1,0 +1,16 @@
+{
+  "description": "Gallery main heading.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "346a2f6667bda63f47e60d92a61da8a63027e466a3a862fd7a81c8d323336f28",
+  "risk": "routine",
+  "auto_merge": true
+}

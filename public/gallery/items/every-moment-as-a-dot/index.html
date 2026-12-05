@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Every Moment as a Dot — 2025 · solstone gallery</title>
+<style>
+:root { --bg: #fafaf7; --card: #ffffff; --ink: #1b1a17; --soft: #66625a; --line: #e4e0d6; --accent: #a15f17; --orange: #e8913a; --ink-brand: #1a1a1a; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171513; --card: #211e1b; --ink: #f5eee3; --soft: #b1a89d; --line: #3a342e; --accent: #f2a451; --orange: #e8913a; --ink-brand: #1a1a1a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1220px; margin: 0 auto; padding: 18px 22px 64px; }
+@media (max-width: 640px) { .wrap { padding: 14px 12px 48px; } }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; color: var(--soft); padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.topbar a:hover { text-decoration: underline; }
+.eyebrow { font-size: 11.5px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--soft); margin: 0 0 6px; font-weight: 600; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(26px, 3.8vw, 38px); margin: 0 0 10px; font-weight: 600; }
+.lede { color: var(--soft); max-width: 70ch; margin: 0 0 20px; font-size: 15.5px; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; background: var(--card); }
+.seg button { appearance: none; border: 0; background: transparent; color: var(--soft); font: 500 13.5px/1 inherit; min-height: 44px; padding: 0 13px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--card); font-weight: 600; }
+select, .toggle-btn { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); color: var(--ink); font: 500 13.5px/1 inherit; cursor: pointer; }
+.toggle-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chart-shell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; position: relative; }
+.months { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
+.m-btn { appearance: none; border: 1px solid transparent; background: transparent; color: var(--soft); font: 500 13px/1 inherit; min-height: 36px; padding: 0 10px; border-radius: 7px; cursor: pointer; }
+.m-btn:hover { color: var(--ink); border-color: var(--line); }
+.m-btn[aria-pressed="true"] { background: var(--orange); color: var(--ink-brand); font-weight: 600; }
+canvas { display: block; width: 100%; height: 520px; cursor: crosshair; touch-action: manipulation; }
+@media (max-width: 640px) { canvas { height: 400px; } }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; font-size: 13px; color: var(--soft); }
+.leg-item { display: inline-flex; align-items: center; gap: 6px; }
+.leg-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.inspector { margin-top: 14px; padding: 14px 16px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); min-height: 62px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 14px; }
+.inspector strong { color: var(--ink); }
+.inspector a { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.notes { margin-top: 32px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 26px 30px; max-width: 78ch; }
+.notes h2 { font-family: Georgia, serif; font-size: 22px; margin: 0 0 14px; }
+.notes p { margin: 0 0 12px; color: var(--soft); white-space: pre-wrap; }
+.notes p strong { color: var(--ink); }
+.dl-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 13.5px/1 inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="/gallery">&larr; back to gallery</a>
+    <span>data by Claude, shown in a gallery viewer · <a href="claude-moments.csv" download>claude-moments.csv</a> &middot; <a href="claude-sleep.csv" download>claude-sleep.csv</a></span>
+  </div>
+  <p class="eyebrow">personal analytics · 1 january – 31 december 2025</p>
+  <h1>Every Moment as a Dot</h1>
+  <p class="lede">Each dot is one moment William's journal recorded in 2025 — 1,902 of them, on 365 days — set at its date across the page and at its London clock time down it, midnight at the top. Point at or tap any dot to inspect the moment and open it in the public demo journal.</p>
+
+  <div class="controls">
+    <div class="seg" id="color-seg" role="group" aria-label="Color mode">
+      <button type="button" data-c="ink" aria-pressed="false">Ink</button>
+      <button type="button" data-c="kind" aria-pressed="true">Kind of moment</button>
+      <button type="button" data-c="area" aria-pressed="false">Area of life</button>
+      <button type="button" data-c="where" aria-pressed="false">Where</button>
+    </div>
+    <select id="person-sel" aria-label="Filter by person"><option value="">Everyone (1,902)</option></select>
+    <button type="button" class="toggle-btn" id="sleep-btn" aria-pressed="true">Recorded sleep overlay</button>
+  </div>
+
+  <div class="chart-shell">
+    <div class="months" id="months"></div>
+    <canvas id="plot"></canvas>
+    <div class="legend" id="legend"></div>
+    <div class="inspector" id="inspector"><span>Hover or tap any dot on the chart to inspect that moment and open it in the journal.</span></div>
+  </div>
+
+  <section class="notes" id="notes">
+    <h2>What the dots show</h2>
+    <div id="notes-body"></div>
+    <div class="dl-row">
+      <a class="btn" href="claude-moments.csv" download>download claude-moments.csv (1,902 rows)</a>
+      <a class="btn" href="claude-sleep.csv" download>download claude-sleep.csv (372 rows)</a>
+    </div>
+  </section>
+</div>
+<script>
+(function () {
+  var DATA = null, colorMode = 'kind', person = '', showSleep = true, monthIdx = -1, selected = null;
+  var MONTH_LABELS = ['Whole year','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var MONTH_STARTS = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334, 365];
+  var PALETTES = {
+    kind: { 'Talk and company': '#e07a2f', 'Writing': '#3b73b9', 'Planning': '#d6a428', 'Reading': '#38997f', 'Photographs': '#cf6888', 'Other': '#7b807a' },
+    area: { "The Lord Chamberlain's Men": '#d96b27', 'Plays and Poems': '#386cb0', "St Helen's and the Town": '#45947a', 'Stratford and Kin': '#9d5fa8' },
+    where: { 'London': '#3b73b9', 'Stratford': '#38997f', 'On the road': '#cf5a45', 'Richmond': '#d6a428', 'Other': '#8e8a82' },
+  };
+  var PAD = { l: 58, r: 16, t: 14, b: 26 };
+  var renderedPts = [];
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function isDark() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }
+
+  function dotColor(m) {
+    if (colorMode === 'ink') return isDark() ? '#e9e1d5' : '#1f1d1a';
+    var key = colorMode === 'kind' ? m[7] : (colorMode === 'area' ? m[6] : m[8]);
+    var pal = PALETTES[colorMode] || {};
+    return pal[key] || '#8e8a82';
+  }
+
+  function rangeDays() {
+    if (monthIdx < 0) return [0, 365];
+    return [MONTH_STARTS[monthIdx], MONTH_STARTS[monthIdx + 1]];
+  }
+
+  function renderLegend() {
+    var leg = document.getElementById('legend');
+    if (colorMode === 'ink') {
+      leg.innerHTML = '<span class="leg-item"><span class="leg-dot" style="background:' + (isDark() ? '#e9e1d5' : '#1f1d1a') + '"></span>Every moment in one ink</span>';
+      return;
+    }
+    var pal = PALETTES[colorMode];
+    var counts = {};
+    DATA.moments.forEach(function (m) {
+      var k = colorMode === 'kind' ? m[7] : (colorMode === 'area' ? m[6] : m[8]);
+      counts[k] = (counts[k] || 0) + 1;
+    });
+    leg.innerHTML = Object.keys(pal).map(function (k) {
+      return '<span class="leg-item"><span class="leg-dot" style="background:' + pal[k] + '"></span>' + esc(k) + ' (' + (counts[k] || 0) + ')</span>';
+    }).join('');
+  }
+
+  function draw() {
+    var canvas = document.getElementById('plot');
+    var rect = canvas.getBoundingClientRect();
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
+    var ctx = canvas.getContext('2d');
+    ctx.scale(dpr, dpr);
+    var W = rect.width, H = rect.height;
+    var pw = W - PAD.l - PAD.r, ph = H - PAD.t - PAD.b;
+    var dark = isDark();
+    ctx.clearRect(0, 0, W, H);
+
+    var rd = rangeDays(), d0 = rd[0], d1 = rd[1], span = Math.max(1, d1 - d0);
+    function xOf(doy) { return PAD.l + ((doy - d0) / span) * pw; }
+    function yOf(hr) { return PAD.t + (hr / 24) * ph; }
+
+    // Sleep bands
+    if (showSleep) {
+      ctx.fillStyle = dark ? 'rgba(255,255,255,0.08)' : 'rgba(26,24,20,0.075)';
+      var bw = Math.max(1.5, pw / span);
+      DATA.sleeps.forEach(function (s) {
+        if (s[0] < d0 || s[0] >= d1) return;
+        var x = xOf(s[0]), bed = s[1], wake = s[2];
+        if (bed > wake) {
+          ctx.fillRect(x, yOf(0), bw, yOf(wake) - yOf(0));
+          ctx.fillRect(x, yOf(bed), bw, yOf(24) - yOf(bed));
+        } else {
+          ctx.fillRect(x, yOf(bed), bw, yOf(wake) - yOf(bed));
+        }
+      });
+    }
+
+    // Hour gridlines
+    ctx.strokeStyle = dark ? 'rgba(255,255,255,0.08)' : 'rgba(26,24,20,0.08)';
+    ctx.fillStyle = dark ? '#b1a89d' : '#66625a';
+    ctx.font = '11.5px -apple-system, sans-serif';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    [[0,'midnight'],[3,'3 am'],[6,'6 am'],[9,'9 am'],[12,'noon'],[15,'3 pm'],[18,'6 pm'],[21,'9 pm'],[24,'midnight']].forEach(function (h) {
+      var y = yOf(h[0]);
+      ctx.beginPath(); ctx.moveTo(PAD.l, y); ctx.lineTo(W - PAD.r, y); ctx.stroke();
+      ctx.fillText(h[1], PAD.l - 8, y);
+    });
+
+    // Month vertical rules
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'top';
+    for (var mi = 0; mi < 12; mi++) {
+      var ms = MONTH_STARTS[mi];
+      if (ms < d0 || ms >= d1) continue;
+      var mx = xOf(ms);
+      ctx.beginPath(); ctx.moveTo(mx, PAD.t); ctx.lineTo(mx, H - PAD.b); ctx.stroke();
+      ctx.fillText(MONTH_LABELS[mi + 1], mx + 4, H - PAD.b + 6);
+    }
+
+    // Dots
+    renderedPts = [];
+    var rDot = monthIdx >= 0 ? 3.4 : 2.2;
+    DATA.moments.forEach(function (m) {
+      if (m[0] < d0 || m[0] >= d1) return;
+      if (person && m[9].indexOf(person) === -1) return;
+      var x = xOf(m[0] + 0.5), y = yOf(m[1]);
+      ctx.fillStyle = dotColor(m);
+      ctx.beginPath();
+      ctx.arc(x, y, rDot, 0, Math.PI * 2);
+      ctx.fill();
+      renderedPts.push({ x: x, y: y, m: m });
+    });
+
+    if (selected) {
+      var sx = xOf(selected[0] + 0.5), sy = yOf(selected[1]);
+      if (selected[0] >= d0 && selected[0] < d1) {
+        ctx.strokeStyle = dark ? '#fcf3e4' : '#1a1a1a';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(sx, sy, rDot + 4, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.lineWidth = 1;
+      }
+    }
+  }
+
+  function showInspector(m) {
+    selected = m;
+    var day = m[2].slice(0,4) + '-' + m[2].slice(4,6) + '-' + m[2].slice(6,8);
+    var mins = m[4] ? (' · ' + Math.max(1, Math.round(m[4] / 60)) + ' min') : '';
+    var withTxt = m[9] ? (' · with ' + m[9]) : '';
+    var placeTxt = m[10] ? (' · ' + m[10]) : '';
+    document.getElementById('inspector').innerHTML =
+      '<div><strong>' + esc(m[5]) + '</strong><br><span style="color:var(--soft)">' + esc(day + ' at ' + m[3] + mins + ' · ' + m[6] + ' · ' + m[7] + withTxt + placeTxt) + '</span></div>' +
+      (m[12] ? '<a href="' + esc(m[12]) + '" target="_blank" rel="noopener">open in journal &#8599;</a>' : '');
+    draw();
+  }
+
+  function pickAt(ev) {
+    var canvas = document.getElementById('plot');
+    var rect = canvas.getBoundingClientRect();
+    var x = ev.clientX - rect.left, y = ev.clientY - rect.top;
+    var best = null, bestD = 18 * 18;
+    for (var i = 0; i < renderedPts.length; i++) {
+      var dx = renderedPts[i].x - x, dy = renderedPts[i].y - y;
+      var d2 = dx * dx + dy * dy;
+      if (d2 < bestD) { bestD = d2; best = renderedPts[i].m; }
+    }
+    if (best) showInspector(best);
+  }
+
+  function renderMonths() {
+    document.getElementById('months').innerHTML = MONTH_LABELS.map(function (lbl, idx) {
+      var val = idx - 1;
+      return '<button type="button" class="m-btn" data-m="' + val + '" aria-pressed="' + (monthIdx === val) + '">' + lbl + '</button>';
+    }).join('');
+  }
+
+  fetch('data.json').then(function (r) { return r.json(); }).then(function (d) {
+    DATA = d;
+    // Populate people dropdown
+    var pCounts = {};
+    DATA.moments.forEach(function (m) {
+      if (!m[9]) return;
+      m[9].split(';').forEach(function (raw) {
+        var name = raw.trim();
+        if (name) pCounts[name] = (pCounts[name] || 0) + 1;
+      });
+    });
+    var sel = document.getElementById('person-sel');
+    Object.keys(pCounts).sort(function (a, b) { return pCounts[b] - pCounts[a]; }).forEach(function (name) {
+      var opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = name + ' · ' + pCounts[name];
+      sel.appendChild(opt);
+    });
+
+    // Render editorial notes
+    var paras = DATA.notes.split(/\n\n+/).filter(Boolean);
+    document.getElementById('notes-body').innerHTML = paras.slice(1).map(function (p) {
+      var clean = p.replace(/· open in journal ↗/g, '').replace(/\(open ↗\)/g, '').trim();
+      if (clean.length < 75 && clean.indexOf('.') === -1 && clean.indexOf('“') === -1) {
+        return '<p><strong>' + esc(clean) + '</strong></p>';
+      }
+      return '<p>' + esc(clean) + '</p>';
+    }).join('');
+
+    renderMonths();
+    renderLegend();
+    draw();
+
+    document.getElementById('color-seg').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-c]');
+      if (!b) return;
+      colorMode = b.dataset.c;
+      document.querySelectorAll('#color-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      renderLegend(); draw();
+    });
+    document.getElementById('months').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-m]');
+      if (!b) return;
+      monthIdx = Number(b.dataset.m);
+      renderMonths(); draw();
+    });
+    sel.addEventListener('change', function (e) { person = e.target.value; draw(); });
+    document.getElementById('sleep-btn').addEventListener('click', function (e) {
+      showSleep = !showSleep;
+      e.currentTarget.setAttribute('aria-pressed', String(showSleep));
+      draw();
+    });
+    var plot = document.getElementById('plot');
+    plot.addEventListener('click', pickAt);
+    plot.addEventListener('mousemove', function (e) { if (!selected || e.buttons) return; });
+    window.addEventListener('resize', draw);
+  });
+})();
+</script>
+</body>
+</html>

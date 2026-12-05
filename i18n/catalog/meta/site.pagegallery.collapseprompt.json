@@ -1,0 +1,16 @@
+{
+  "description": "Collapse prompt button label.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "19069261351389903b0e8e724af8f267010ba04c11c016aa825df831af69e9c6",
+  "risk": "routine",
+  "auto_merge": true
+}

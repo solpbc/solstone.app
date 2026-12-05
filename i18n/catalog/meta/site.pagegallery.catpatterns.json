@@ -1,0 +1,16 @@
+{
+  "description": "Gallery interest tab: patterns.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "5225509f4eeb1e44a5a8a6fa262d24d1c24b32af26653437bfeff22ba83a788a",
+  "risk": "routine",
+  "auto_merge": true
+}

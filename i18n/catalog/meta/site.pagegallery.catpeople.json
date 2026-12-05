@@ -1,0 +1,16 @@
+{
+  "description": "Gallery interest tab: people.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "46e7131e091137ce56b56306f1e2979871f876e75f0ad5acf22adcfcb4e48f2b",
+  "risk": "routine",
+  "auto_merge": true
+}

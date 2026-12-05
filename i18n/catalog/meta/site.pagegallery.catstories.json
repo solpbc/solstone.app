@@ -1,0 +1,16 @@
+{
+  "description": "Gallery interest tab: stories.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "1553239eb31ab603822cb453fd878c03664eea42450c022a4354efd43a5ae7ea",
+  "risk": "routine",
+  "auto_merge": true
+}
