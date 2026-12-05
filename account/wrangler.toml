@@ -120,6 +120,17 @@ service = "spl-relay"
 #   Artifact: account/protocol/service-enable-proof.json
 #   Journal mirror: core/contracts/service-enable-proof.json
 #
+# MCP bridge registration key-binding release gate (set via `wrangler secret put`;
+# rollback via `wrangler secret delete`):
+# MCP_BRIDGE_CNF_JKT_REQUIRED — exact string "true" requires a signed RFC 7638
+#   SHA-256 JWK thumbprint claim (`cnf_jkt`) matching `body.cnf_jwk` on
+#   POST /reach/mcp/bridge-token (returning 426 journal_update_required when
+#   omitted). Any other state, including unset, keeps compatibility mode for
+#   earlier journals while still verifying any presented `cnf_jkt`.
+#   Compatibility window: at least 14 full days after the first journal release
+#   carrying `cnf_jkt` publishes across Linux, macOS, and Windows.
+#   Never a [vars] entry.
+#
 # SPB R2 credential broker secrets (set via `wrangler secret put`):
 # R2_PARENT_ACCESS_KEY_ID — parent R2 S3 access key id used as the minted access_key_id.
 # R2_PARENT_SECRET_ACCESS_KEY — parent R2 S3 secret access key used only as the HS256 signing key;

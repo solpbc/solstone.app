@@ -84,6 +84,7 @@ export function makeTestEnv(overrides = {}) {
     MCP_BRIDGE_ID: overrides.MCP_BRIDGE_ID ?? 'test-mcp-bridge',
     MCP_BRIDGE_ADDRESSES: overrides.MCP_BRIDGE_ADDRESSES ?? V1_MCP_BRIDGE_ADDRESS,
     MCP_BRIDGE_TOKEN_DISABLED: overrides.MCP_BRIDGE_TOKEN_DISABLED,
+    MCP_BRIDGE_CNF_JKT_REQUIRED: overrides.MCP_BRIDGE_CNF_JKT_REQUIRED,
     STRIPE_SECRET_KEY: overrides.STRIPE_SECRET_KEY || 'sk_test_account_portal',
     STRIPE_WEBHOOK_SECRET: overrides.STRIPE_WEBHOOK_SECRET || 'whsec_account_portal',
     STRIPE_PRICE_ANNUAL: overrides.STRIPE_PRICE_ANNUAL || 'price_annual_test',

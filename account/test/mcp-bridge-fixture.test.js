@@ -100,110 +100,150 @@ describe('MCP bridge v2 golden fixture', () => {
   });
 
   it('reproduces every v2 golden case byte for byte', async () => {
-    vi.spyOn(Date, 'now').mockReturnValue(FIXTURE_NOW_MS);
-    vi.spyOn(crypto, 'getRandomValues').mockImplementation((bytes) => {
-      bytes.set([0, 1, 2, 3, 4]);
-      return bytes;
-    });
+    for (const flagValue of [undefined, 'false']) {
+      await resetDb();
+      fakeZone?.restore();
+      fakeZone = installFakeSolstoneMeZone({ zoneId: 'test-zone-id' });
+      vi.restoreAllMocks();
+      vi.spyOn(Date, 'now').mockReturnValue(FIXTURE_NOW_MS);
+      vi.spyOn(crypto, 'getRandomValues').mockImplementation((bytes) => {
+        bytes.set([0, 1, 2, 3, 4]);
+        return bytes;
+      });
 
+      const env = makeTestEnv({
+        MCP_BRIDGE_TOKEN_KID: 'mcp-bridge-fixture-v2',
+        MCP_BRIDGE_ID: 'mcp-bridge-fixture',
+        MCP_BRIDGE_ADDRESSES: V1_MCP_BRIDGE_ADDRESS,
+        SOLSTONE_ME_ZONE_ID: 'test-zone-id',
+        SOLSTONE_ME_DNS_API_TOKEN: 'test-dns-token',
+        ...(flagValue === undefined ? {} : { MCP_BRIDGE_CNF_JKT_REQUIRED: flagValue }),
+      });
+
+      const ca = await parseHomeReachCaPubkey(V2_CA_PUBLIC_KEY);
+      const instanceId = await deriveJournalIdFromSpki(ca.spkiBytes);
+      const account = await seedAccount({ email: 'mcp-bridge-v2-fixture@example.com', testEnv: env });
+      await seedSmeBinding({ accountId: account.accountId, instanceId });
+      await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted' });
+
+      const cases = [];
+
+      async function executeCase(name, assertion, envOverrides = {}) {
+        const requestEnv = { ...env, ...envOverrides };
+        const rawBody = JSON.stringify({
+          instance_id: instanceId,
+          assertion,
+          ca_pubkey: V2_CA_PUBLIC_KEY,
+          cnf_jwk: V2_CNF_JWK,
+        });
+        const req = new Request('https://services.solstone.app/reach/mcp/bridge-token', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: rawBody,
+        });
+        const { response } = await fetchWithCtx(worker, req, requestEnv);
+        const text = await response.text();
+        cases.push({
+          name,
+          request: {
+            method: 'POST',
+            url: 'https://services.solstone.app/reach/mcp/bridge-token',
+            body: rawBody,
+          },
+          response: {
+            status: response.status,
+            cache_control: response.headers.get('Cache-Control'),
+            body_text: text,
+          },
+        });
+        return { status: response.status, text };
+      }
+
+      // 1. first_pin
+      await executeCase('first_pin', V2_PIN_ASSERTION);
+
+      // 2. acme_account_changed (other assertion against pinned 123456)
+      await executeCase('acme_account_changed', V2_OTHER_ASSERTION);
+
+      // 3. replace (replace assertion changing pin to 000789)
+      await executeCase('replace', V2_REPLACE_ASSERTION);
+
+      // 4. journal_update_required
+      await executeCase('journal_update_required', V2_NO_URI_ASSERTION);
+
+      // Reset verification state so case 5 and 6 exercise write-path configuration errors
+      await workerEnv.DB.prepare(
+        'UPDATE mcp_bridge_bindings SET dns_verification_state = NULL, dns_verified_at = NULL WHERE account_id = ?'
+      ).bind(account.accountId).run();
+
+      // 5. hostname_records_unavailable
+      await executeCase('hostname_records_unavailable', V2_REPLACE_ASSERTION, {
+        SOLSTONE_ME_DNS_API_TOKEN: '',
+      });
+
+      await workerEnv.DB.prepare(
+        'UPDATE mcp_bridge_bindings SET dns_verification_state = NULL, dns_verified_at = NULL WHERE account_id = ?'
+      ).bind(account.accountId).run();
+
+      // 6. hostname_capacity: the label has no records of its own and the zone is
+      // at its ceiling, so the write path refuses before writing anything.
+      for (const record of fakeZone.getRecords()) fakeZone.deleteRecord(record.id);
+      fakeZone.setTotalRecordCount(190);
+      const capacity = await executeCase('hostname_capacity', V2_REPLACE_ASSERTION);
+      expect(capacity.text).toBe('{"error":"hostname_capacity"}');
+
+      const artifact = {
+        version: 2,
+        clock_ms: FIXTURE_NOW_MS,
+        ca_pubkey: V2_CA_PUBLIC_KEY,
+        cnf_jwk: V2_CNF_JWK,
+        cases,
+      };
+
+      const bytes = `${JSON.stringify(artifact, null, 2)}\n`;
+
+      if (workerEnv.MCP_BRIDGE_FIXTURE_WRITE === '1' && flagValue === undefined) {
+        const write = await fetch(workerEnv.MCP_BRIDGE_FIXTURE_WRITE_URL, {
+          method: 'POST',
+          body: bytes,
+        });
+        expect(write.status).toBe(204);
+      } else {
+        expect(bytes).toBe(v2FixtureText);
+      }
+    }
+  });
+
+  it('refuses frozen v2 first_pin (missing cnf_jkt) with 426 when MCP_BRIDGE_CNF_JKT_REQUIRED is "true"', async () => {
+    vi.spyOn(Date, 'now').mockReturnValue(FIXTURE_NOW_MS);
     const env = makeTestEnv({
       MCP_BRIDGE_TOKEN_KID: 'mcp-bridge-fixture-v2',
       MCP_BRIDGE_ID: 'mcp-bridge-fixture',
       MCP_BRIDGE_ADDRESSES: V1_MCP_BRIDGE_ADDRESS,
       SOLSTONE_ME_ZONE_ID: 'test-zone-id',
       SOLSTONE_ME_DNS_API_TOKEN: 'test-dns-token',
+      MCP_BRIDGE_CNF_JKT_REQUIRED: 'true',
     });
-
     const ca = await parseHomeReachCaPubkey(V2_CA_PUBLIC_KEY);
     const instanceId = await deriveJournalIdFromSpki(ca.spkiBytes);
-    const account = await seedAccount({ email: 'mcp-bridge-v2-fixture@example.com', testEnv: env });
+    const account = await seedAccount({ email: 'mcp-bridge-v2-enforced@example.com', testEnv: env });
     await seedSmeBinding({ accountId: account.accountId, instanceId });
     await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted' });
 
-    const cases = [];
-
-    async function executeCase(name, assertion, envOverrides = {}) {
-      const requestEnv = { ...env, ...envOverrides };
-      const rawBody = JSON.stringify({
+    const req = new Request('https://services.solstone.app/reach/mcp/bridge-token', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
         instance_id: instanceId,
-        assertion,
+        assertion: V2_PIN_ASSERTION,
         ca_pubkey: V2_CA_PUBLIC_KEY,
         cnf_jwk: V2_CNF_JWK,
-      });
-      const req = new Request('https://services.solstone.app/reach/mcp/bridge-token', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: rawBody,
-      });
-      const { response } = await fetchWithCtx(worker, req, requestEnv);
-      const text = await response.text();
-      cases.push({
-        name,
-        request: {
-          method: 'POST',
-          url: 'https://services.solstone.app/reach/mcp/bridge-token',
-          body: rawBody,
-        },
-        response: {
-          status: response.status,
-          cache_control: response.headers.get('Cache-Control'),
-          body_text: text,
-        },
-      });
-      return { status: response.status, text };
-    }
-
-    // 1. first_pin
-    await executeCase('first_pin', V2_PIN_ASSERTION);
-
-    // 2. acme_account_changed (other assertion against pinned 123456)
-    await executeCase('acme_account_changed', V2_OTHER_ASSERTION);
-
-    // 3. replace (replace assertion changing pin to 000789)
-    await executeCase('replace', V2_REPLACE_ASSERTION);
-
-    // 4. journal_update_required
-    await executeCase('journal_update_required', V2_NO_URI_ASSERTION);
-
-    // Reset verification state so case 5 and 6 exercise write-path configuration errors
-    await workerEnv.DB.prepare(
-      'UPDATE mcp_bridge_bindings SET dns_verification_state = NULL, dns_verified_at = NULL WHERE account_id = ?'
-    ).bind(account.accountId).run();
-
-    // 5. hostname_records_unavailable
-    await executeCase('hostname_records_unavailable', V2_REPLACE_ASSERTION, {
-      SOLSTONE_ME_DNS_API_TOKEN: '',
+      }),
     });
-
-    await workerEnv.DB.prepare(
-      'UPDATE mcp_bridge_bindings SET dns_verification_state = NULL, dns_verified_at = NULL WHERE account_id = ?'
-    ).bind(account.accountId).run();
-
-    // 6. hostname_capacity: the label has no records of its own and the zone is
-    // at its ceiling, so the write path refuses before writing anything.
-    for (const record of fakeZone.getRecords()) fakeZone.deleteRecord(record.id);
-    fakeZone.setTotalRecordCount(190);
-    const capacity = await executeCase('hostname_capacity', V2_REPLACE_ASSERTION);
-    expect(capacity.text).toBe('{"error":"hostname_capacity"}');
-
-    const artifact = {
-      version: 2,
-      clock_ms: FIXTURE_NOW_MS,
-      ca_pubkey: V2_CA_PUBLIC_KEY,
-      cnf_jwk: V2_CNF_JWK,
-      cases,
-    };
-
-    const bytes = `${JSON.stringify(artifact, null, 2)}\n`;
-
-    if (workerEnv.MCP_BRIDGE_FIXTURE_WRITE === '1') {
-      const write = await fetch(workerEnv.MCP_BRIDGE_FIXTURE_WRITE_URL, {
-        method: 'POST',
-        body: bytes,
-      });
-      expect(write.status).toBe(204);
-    } else {
-      expect(bytes).toBe(v2FixtureText);
-    }
+    const { response } = await fetchWithCtx(worker, req, env);
+    expect(response.status).toBe(426);
+    expect(response.headers.get('Cache-Control')).toBe('no-store');
+    await expect(response.json()).resolves.toEqual({ error: 'journal_update_required' });
+    expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
   });
 });

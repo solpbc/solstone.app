@@ -1,5 +1,5 @@
-import { exportJWK, importJWK, importPKCS8, SignJWT } from 'jose';
-import { base64UrlEncode } from './crypto.js';
+import { calculateJwkThumbprint, exportJWK, importJWK, importPKCS8, SignJWT } from 'jose';
+import { base64UrlEncode, timingSafeEqual } from './crypto.js';
 import {
   clearSmeJournalUpdateRefused,
   claimSolstoneMeDnsCapacityAlert,
@@ -120,6 +120,26 @@ export async function handleMcpBridgeToken(req, env, ctx) {
   const cnfJwk = await validateMcpBridgePublicJwk(body.cnf_jwk);
   if (!cnfJwk) return json({ error: 'invalid_input' }, { status: 400 });
 
+  // Bind body.cnf_jwk to the signed assertion's RFC 7638 SHA-256 thumbprint
+  // whenever claims.cnf_jkt is present, regardless of rollout enforcement.
+  // Never read unsigned body.cnf_jkt.
+  const cnfJktClaim = Object.hasOwn(claims, 'cnf_jkt') ? claims.cnf_jkt : undefined;
+  if (cnfJktClaim !== undefined) {
+    if (!isCanonicalBase64Url32(cnfJktClaim)) {
+      return json({ error: 'invalid_input' }, { status: 400 });
+    }
+    let expectedThumbprint;
+    try {
+      expectedThumbprint = await calculateJwkThumbprint(cnfJwk, 'sha256');
+    } catch {
+      return json({ error: 'bridge_configuration_unavailable' }, { status: 503 });
+    }
+    if (!timingSafeEqual(expectedThumbprint, cnfJktClaim)) {
+      return json({ error: 'invalid_token' }, { status: 401 });
+    }
+  }
+  const cnfJktRequired = env.MCP_BRIDGE_CNF_JKT_REQUIRED === 'true';
+
   let signing;
   try {
     signing = await loadMcpBridgeSigningMaterial(env);
@@ -163,7 +183,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'entitlement_lookup_unavailable' }, { status: 503 });
   }
 
-  if (!requestAccountUri) {
+  if (!requestAccountUri || (cnfJktRequired && cnfJktClaim === undefined)) {
     let stamped;
     try {
       stamped = await stampSmeJournalUpdateRefused(env.DB, {
@@ -568,7 +588,7 @@ export async function validateMcpBridgePublicJwk(value) {
   if (Object.keys(value).some((key) => !allowed.has(key))) return null;
   if (Object.hasOwn(value, 'd')) return null;
   if (value.kty !== 'OKP' || value.crv !== 'Ed25519') return null;
-  if (!isCanonicalEd25519X(value.x)) return null;
+  if (!isCanonicalBase64Url32(value.x)) return null;
   if (Object.hasOwn(value, 'alg') && value.alg !== 'EdDSA') return null;
   if (Object.hasOwn(value, 'use') && value.use !== 'sig') return null;
   if (
@@ -597,7 +617,7 @@ export async function loadMcpBridgeSigningMaterial(env) {
   if (
     privateJwk.kty !== 'OKP'
     || privateJwk.crv !== 'Ed25519'
-    || !isCanonicalEd25519X(privateJwk.x)
+    || !isCanonicalBase64Url32(privateJwk.x)
   ) throw new Error('invalid MCP bridge key');
 
   return {
@@ -673,7 +693,7 @@ function isMcpBridgeRequest(body) {
   );
 }
 
-function isCanonicalEd25519X(value) {
+function isCanonicalBase64Url32(value) {
   if (typeof value !== 'string' || !/^[A-Za-z0-9_-]{43}$/.test(value)) return false;
   try {
     const binary = atob(value.replace(/-/g, '+').replace(/_/g, '/') + '=');

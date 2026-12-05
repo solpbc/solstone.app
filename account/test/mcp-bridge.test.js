@@ -26,6 +26,7 @@ import {
   V1_MCP_BRIDGE_ADDRESS,
 } from './helpers.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
+import rustCnfJktFixture from '../test-fixtures/mcp-bridge-cnf-jkt-rust.json';
 
 const FIXED_NOW_MS = 1_700_000_000_000;
 
@@ -594,6 +595,384 @@ describe('MCP bridge token endpoint', () => {
         const response = await fetchBridge(input, makeTestEnv({ MCP_BRIDGE_TOKEN_DISABLED: value }));
         expect(response.status).toBe(200);
       }
+    });
+  });
+
+  describe('cnf_jkt key binding', () => {
+    const VECTORS = [
+      {
+        name: 'RFC 8037 Appendix A.3',
+        x: '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo',
+        jkt: 'kPrK_qmxVWaYVA9wwBF6Iuo3vVzz7TxHCTwXBygrS4k',
+      },
+      {
+        name: 'historical bridge fixture PoP key',
+        x: 'AsjOOYUMUDDGYVvf2a02SDEXab1H9W3Zvc4WXzymL4c',
+        jkt: 'CZbYYt_dBktNcEfOmpeVoe3Q35dI7Dd65Ab4fQyHZ5I',
+      },
+      {
+        name: 'hyphen-bearing Ed25519 key',
+        x: 'WAnp_vbc7Fjw8uOw1n6YgKEZV-CDrOhYNcO2yPuva30',
+        jkt: 'qfvIXA7k3YuuJsjtpSKNA2714HjzM-P52zw5bKl-S80',
+      },
+    ];
+    const ACCOUNT_URI = 'https://acme-v02.api.letsencrypt.org/acme/acct/123456';
+    const OTHER_URI = 'https://acme-v02.api.letsencrypt.org/acme/acct/000789';
+
+    async function signedRequestForKey({
+      home,
+      cnfJwk,
+      claims = {},
+      omitAcmeAccountUri = false,
+      extraBody = {},
+    }) {
+      const assertionClaims = { scope: 'mcp.bridge.register', ...claims };
+      if (!omitAcmeAccountUri && !Object.hasOwn(claims, 'acme_account_uri')) {
+        assertionClaims.acme_account_uri = ACCOUNT_URI;
+      }
+      return {
+        instance_id: home.instanceId,
+        assertion: await mintHomeReachAssertion({
+          instanceId: home.instanceId,
+          privateKey: home.privateKey,
+          claims: assertionClaims,
+        }),
+        ca_pubkey: home.publicKeyPem,
+        cnf_jwk: cnfJwk,
+        ...extraBody,
+      };
+    }
+
+    async function readRefusedAt(accountId, instanceId) {
+      const row = await workerEnv.DB.prepare(
+        'SELECT journal_update_refused_at FROM sme_bindings WHERE account_id = ? AND instance_id = ?'
+      ).bind(accountId, instanceId).first();
+      return row?.journal_update_refused_at ?? null;
+    }
+
+    it('accepts matching RFC 7638 vectors (including optional JWK metadata) and omits cnf_jkt from minted JWT', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      for (const required of [undefined, 'false', 'true']) {
+        for (const vector of VECTORS) {
+          await resetDb();
+          fakeZone.restore();
+          fakeZone = installFakeSolstoneMeZone();
+          const env = makeTestEnv(required === undefined ? {} : { MCP_BRIDGE_CNF_JKT_REQUIRED: required });
+          const home = await generateReachKeyPair();
+          await seedBoundAccount(env, home.instanceId, `${vector.x.slice(0, 8)}@example.com`);
+          const cnfJwk = {
+            kty: 'OKP',
+            crv: 'Ed25519',
+            x: vector.x,
+            alg: 'EdDSA',
+            use: 'sig',
+            key_ops: ['verify'],
+          };
+          const input = await signedRequestForKey({ home, cnfJwk, claims: { cnf_jkt: vector.jkt } });
+          const body = await responseBody(await fetchBridge(input, env));
+          const jwks = await (await fetchJwks(env)).json();
+          const verifyKey = await importJWK(jwks.keys[0], 'EdDSA');
+          const { payload } = await jwtVerify(body.token, verifyKey, {
+            issuer: 'services.solstone.app',
+            audience: env.MCP_BRIDGE_ID,
+            currentDate: new Date(FIXED_NOW_MS),
+          });
+          expect(payload.cnf).toEqual({ jwk: { kty: 'OKP', crv: 'Ed25519', x: vector.x } });
+          expect(payload).not.toHaveProperty('cnf_jkt');
+        }
+      }
+    });
+
+    it('still refuses 426 when MCP_BRIDGE_CNF_JKT_REQUIRED is "true", cnf_jkt matches, and acme_account_uri is omitted', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+      const home = await generateReachKeyPair();
+      const account = await seedBoundAccount(env, home.instanceId);
+      const vector = VECTORS[0];
+      const input = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: vector.x },
+        claims: { cnf_jkt: vector.jkt },
+        omitAcmeAccountUri: true,
+      });
+      await expectError(await fetchBridge(input, env), 426, 'journal_update_required');
+      expect(await readRefusedAt(account.accountId, home.instanceId)).toBe(FIXED_NOW_MS);
+      expect(await rowCount('mcp_bridge_hostname_ledger')).toBe(0);
+      expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it('rejects mismatched cnf_jkt with 401 before signing material, D1, or DNS in both modes', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const input = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[1].x },
+        claims: { cnf_jkt: VECTORS[0].jkt },
+      });
+      for (const required of [undefined, 'false', 'true']) {
+        const env = makeTestEnv({
+          DB: throwingDb(),
+          MCP_BRIDGE_TOKEN_PRIVATE_KEY: '',
+          ...(required === undefined ? {} : { MCP_BRIDGE_CNF_JKT_REQUIRED: required }),
+        });
+        await expectError(await fetchBridge(input, env), 401, 'invalid_token');
+      }
+      expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it('rejects malformed cnf_jkt (including non-canonical trailing padding bits on matching thumbprint) with 400 before signing material or D1', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const rfcVector = VECTORS[0];
+      // Trailing base64url char 'k' (36 = 0b100100) flipped to 'l' (37 = 0b100101):
+      // decodes to the identical 32 SHA-256 bytes, only the 2 unused padding bits differ.
+      const dirtyPaddingMatch = `${rfcVector.jkt.slice(0, 42)}l`;
+      const malformedValues = [
+        null,
+        '',
+        123,
+        true,
+        {},
+        rfcVector.jkt.slice(0, 42),
+        `${rfcVector.jkt}A`,
+        `${rfcVector.jkt}=`,
+        `${rfcVector.jkt.slice(0, 42)}+`,
+        dirtyPaddingMatch,
+      ];
+      for (const bad of malformedValues) {
+        const input = await signedRequestForKey({
+          home,
+          cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: rfcVector.x },
+          claims: { cnf_jkt: bad },
+        });
+        for (const required of [undefined, 'false', 'true']) {
+          const env = makeTestEnv({
+            DB: throwingDb(),
+            MCP_BRIDGE_TOKEN_PRIVATE_KEY: '',
+            ...(required === undefined ? {} : { MCP_BRIDGE_CNF_JKT_REQUIRED: required }),
+          });
+          await expectError(await fetchBridge(input, env), 400, 'invalid_input');
+        }
+      }
+      expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it('ignores unsigned body.cnf_jkt', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+      await seedBoundAccount(env, home.instanceId);
+
+      const omittedClaim = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        extraBody: { cnf_jkt: VECTORS[0].jkt },
+      });
+      await expectError(await fetchBridge(omittedClaim, env), 426, 'journal_update_required');
+
+      const mismatchedClaim = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { cnf_jkt: VECTORS[1].jkt },
+        extraBody: { cnf_jkt: VECTORS[0].jkt },
+      });
+      for (const required of ['false', 'true']) {
+        await expectError(
+          await fetchBridge(mismatchedClaim, makeTestEnv({ DB: throwingDb(), MCP_BRIDGE_CNF_JKT_REQUIRED: required })),
+          401,
+          'invalid_token',
+        );
+      }
+      expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it('orders missing-cnf_jkt 426 after binding (401), deletion (409), and entitlement (402) without burning labels or DNS', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+
+      // 401 unbound
+      const unbound = await validInput();
+      await expectError(await fetchBridge(unbound, env), 401, 'invalid_token');
+
+      // 409 active deletion (refused_at stays NULL)
+      const deleting = await validInput();
+      const deletingAccount = await seedBoundAccount(env, deleting.instance_id, 'del@example.com');
+      await activeDeletion(deletingAccount.accountId);
+      await expectError(await fetchBridge(deleting, env), 409, 'deletion_in_progress');
+      expect(await readRefusedAt(deletingAccount.accountId, deleting.instance_id)).toBeNull();
+
+      // 402 unpaid (refused_at stays NULL)
+      const unpaid = await validInput();
+      const unpaidAccount = await seedBoundAccount(env, unpaid.instance_id, 'unpaid@example.com', null);
+      await expectError(await fetchBridge(unpaid, env), 402, 'needs_subscription');
+      expect(await readRefusedAt(unpaidAccount.accountId, unpaid.instance_id)).toBeNull();
+
+      // 426 bound + entitled (stamps refused_at, burns no label, writes no DNS)
+      const entitled = await validInput();
+      const entitledAccount = await seedBoundAccount(env, entitled.instance_id, 'paid@example.com');
+      await expectError(await fetchBridge(entitled, env), 426, 'journal_update_required');
+      expect(await readRefusedAt(entitledAccount.accountId, entitled.instance_id)).toBe(FIXED_NOW_MS);
+      expect(await rowCount('mcp_bridge_hostname_ledger')).toBe(0);
+      expect(await rowCount('mcp_bridge_bindings')).toBe(0);
+      expect(fakeZone.fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it('refuses already-pinned renewals and acme_account_replace requests omitting cnf_jkt with 426 when enforced', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const compatEnv = makeTestEnv();
+      const account = await seedBoundAccount(compatEnv, home.instanceId);
+      const firstInput = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { cnf_jkt: VECTORS[0].jkt, acme_account_uri: ACCOUNT_URI },
+      });
+      await responseBody(await fetchBridge(firstInput, compatEnv));
+
+      // Mark DNS verified so a renewal would otherwise take the fast path.
+      await workerEnv.DB.prepare(
+        "UPDATE mcp_bridge_bindings SET dns_verification_state = 'verified', dns_verified_at = ? WHERE account_id = ?"
+      ).bind(FIXED_NOW_MS, account.accountId).run();
+      const dnsCallsBefore = fakeZone.fetchSpy.mock.calls.length;
+
+      const enforcedEnv = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+
+      // Legacy fast-path renewal omitting cnf_jkt -> 426
+      const renewalNoJkt = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { acme_account_uri: ACCOUNT_URI },
+      });
+      await expectError(await fetchBridge(renewalNoJkt, enforcedEnv), 426, 'journal_update_required');
+      expect(await readRefusedAt(account.accountId, home.instanceId)).toBe(FIXED_NOW_MS);
+
+      // Legacy acme_account_replace omitting cnf_jkt -> 426, pin unchanged
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS + 5_000);
+      const replaceNoJkt = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { acme_account_uri: OTHER_URI, acme_account_replace: true },
+      });
+      await expectError(await fetchBridge(replaceNoJkt, enforcedEnv), 426, 'journal_update_required');
+      expect(await readRefusedAt(account.accountId, home.instanceId)).toBe(FIXED_NOW_MS + 5_000);
+
+      const binding = await workerEnv.DB.prepare(
+        'SELECT acme_account_uri FROM mcp_bridge_bindings WHERE account_id = ? AND instance_id = ?'
+      ).bind(account.accountId, home.instanceId).first();
+      expect(binding.acme_account_uri).toBe(ACCOUNT_URI);
+      expect(fakeZone.fetchSpy).toHaveBeenCalledTimes(dnsCallsBefore);
+    });
+
+    it('enforces cnf_jkt presence only when MCP_BRIDGE_CNF_JKT_REQUIRED is exact string "true"', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const env = makeTestEnv();
+      const input = await validInput();
+      await seedBoundAccount(env, input.instance_id);
+      for (const value of [undefined, '', 'false', 'TRUE', '1', 'yes']) {
+        const reqEnv = makeTestEnv(value === undefined ? {} : { MCP_BRIDGE_CNF_JKT_REQUIRED: value });
+        const response = await fetchBridge(input, reqEnv);
+        expect(response.status).toBe(200);
+      }
+      await expectError(
+        await fetchBridge(input, makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' })),
+        426,
+        'journal_update_required',
+      );
+    });
+
+    it('stamps journal_update_refused_at on 426 for missing cnf_jkt and clears it on subsequent valid cnf_jkt 200', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+      const account = await seedBoundAccount(env, home.instanceId);
+
+      const legacy = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[2].x },
+      });
+      await expectError(await fetchBridge(legacy, env), 426, 'journal_update_required');
+      expect(await readRefusedAt(account.accountId, home.instanceId)).toBe(FIXED_NOW_MS);
+
+      const updated = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[2].x },
+        claims: { cnf_jkt: VECTORS[2].jkt },
+      });
+      await responseBody(await fetchBridge(updated, env));
+      expect(await readRefusedAt(account.accountId, home.instanceId)).toBeNull();
+    });
+
+    it('does not log cnf_jkt, assertion, CA key, token, or signing key across 200, 400, and 401 paths', async () => {
+      vi.spyOn(Date, 'now').mockReturnValue(FIXED_NOW_MS);
+      const home = await generateReachKeyPair();
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+      await seedBoundAccount(env, home.instanceId);
+      const spy = installConsoleSpy();
+
+      const okInput = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { cnf_jkt: VECTORS[0].jkt },
+      });
+      const okBody = await responseBody(await fetchBridge(okInput, env));
+
+      const badFormatInput = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+        claims: { cnf_jkt: `${VECTORS[0].jkt}=` },
+      });
+      await expectError(await fetchBridge(badFormatInput, env), 400, 'invalid_input');
+
+      const mismatchInput = await signedRequestForKey({
+        home,
+        cnfJwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[1].x },
+        claims: { cnf_jkt: VECTORS[2].jkt },
+      });
+      await expectError(await fetchBridge(mismatchInput, env), 401, 'invalid_token');
+
+      spy.assertNoSecrets([
+        VECTORS[0].jkt,
+        VECTORS[2].jkt,
+        okInput.assertion,
+        badFormatInput.assertion,
+        mismatchInput.assertion,
+        home.publicKeyPem,
+        okBody.token,
+        env.MCP_BRIDGE_TOKEN_PRIVATE_KEY,
+      ]);
+      spy.restore();
+    });
+
+    it('accepts a real Rust-signed mcp.bridge.register fixture under enforcement and rejects a substituted cnf_jwk', async () => {
+      // Captured by solstone-journal account_wire::tests::capture_mcp_bridge_cnf_jkt_fixture
+      // at fixed clock 1700000000.
+      vi.spyOn(Date, 'now').mockReturnValue(rustCnfJktFixture.clock_unix_seconds * 1000);
+      expect(rustCnfJktFixture.ca_pubkey).toBeUndefined();
+      expect(rustCnfJktFixture.request.ca_pubkey).not.toContain('PRIVATE KEY');
+
+      const env = makeTestEnv({ MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' });
+      await seedBoundAccount(env, rustCnfJktFixture.request.instance_id, 'rust-interop@example.com');
+
+      const body = await responseBody(await fetchBridge(rustCnfJktFixture.request, env));
+      const jwks = await (await fetchJwks(env)).json();
+      const verifyKey = await importJWK(jwks.keys[0], 'EdDSA');
+      const { payload } = await jwtVerify(body.token, verifyKey, {
+        issuer: 'services.solstone.app',
+        audience: env.MCP_BRIDGE_ID,
+        currentDate: new Date(rustCnfJktFixture.clock_unix_seconds * 1000),
+      });
+      expect(payload.cnf).toEqual({ jwk: rustCnfJktFixture.request.cnf_jwk });
+      expect(payload).not.toHaveProperty('cnf_jkt');
+
+      const substituted = {
+        ...rustCnfJktFixture.request,
+        cnf_jwk: { kty: 'OKP', crv: 'Ed25519', x: VECTORS[0].x },
+      };
+      await expectError(
+        await fetchBridge(substituted, makeTestEnv({ DB: throwingDb(), MCP_BRIDGE_CNF_JKT_REQUIRED: 'true' })),
+        401,
+        'invalid_token',
+      );
     });
   });
 });

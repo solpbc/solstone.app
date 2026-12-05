@@ -1,0 +1,16 @@
+{
+  "generator": "capture_mcp_bridge_cnf_jkt_fixture",
+  "clock_unix_seconds": 1700000000,
+  "acme_account_uri": "https://acme-v02.api.letsencrypt.org/acme/acct/123456",
+  "expected_cnf_jkt": "qfvIXA7k3YuuJsjtpSKNA2714HjzM-P52zw5bKl-S80",
+  "request": {
+    "instance_id": "9bb09070-3096-8704-98f2-9da4b168ec58",
+    "assertion": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImhvbWUtcmVhY2gifQ.eyJpc3MiOiJob21lOjliYjA5MDcwLTMwOTYtODcwNC05OGYyLTlkYTRiMTY4ZWM1OCIsImF1ZCI6InNvbHN0b25lLXJlYWNoIiwic2NvcGUiOiJtY3AuYnJpZGdlLnJlZ2lzdGVyIiwiaW5zdGFuY2VfaWQiOiI5YmIwOTA3MC0zMDk2LTg3MDQtOThmMi05ZGE0YjE2OGVjNTgiLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMDI0MCwiYWNtZV9hY2NvdW50X3VyaSI6Imh0dHBzOi8vYWNtZS12MDIuYXBpLmxldHNlbmNyeXB0Lm9yZy9hY21lL2FjY3QvMTIzNDU2IiwiY25mX2prdCI6InFmdklYQTdrM1l1dUpzanRwU0tOQTI3MTRIanpNLVA1Mnp3NWJLbC1TODAifQ.RsedVkQxQVNoqfC_c9418HPokQYDOHZQD3xnWR8ntuYlQ4oPCvVJ46eyVigysqJBOpUW5P1GCqpA4_cvO83AIw",
+    "ca_pubkey": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKhiBBC43oMR3m7KzBCjchOxsJ6HH\nt3R0fb/mVdlQKuj8bONQFhoHdwDoGsnV9JxOzqdeVJHpseruAqaAeVS9+A==\n-----END PUBLIC KEY-----",
+    "cnf_jwk": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "WAnp_vbc7Fjw8uOw1n6YgKEZV-CDrOhYNcO2yPuva30"
+    }
+  }
+}
