@@ -70,13 +70,30 @@ export function credentialChangeStepUpPath(next) {
   return `/account/credential-change/proof?next=${encodeURIComponent(safeNext(next))}`;
 }
 
+function proofPageStatuses(fresh) {
+  return {
+    status: fresh.otpVerified && !fresh.passkeyVerified
+      ? t('account.credentialchange.emailverifiednowverifyyourpasskeytoo')
+      : '',
+    passkeyStatus: fresh.passkeyRequired && fresh.passkeyVerified && !fresh.otpVerified
+      ? t('account.portal.passkeyverifiedcheckyouremailforacodetoo')
+      : '',
+  };
+}
+
 export async function handleCredentialChangeRoute(req, env, url = new URL(req.url)) {
   if (url.pathname === '/account/credential-change/proof' && req.method === 'GET') {
     const guard = await requireSignedInSession(req, env);
     if (guard instanceof Response) return guard;
     const next = safeNext(new URL(req.url).searchParams.get('next'));
-    const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
-    return signedInHtml(renderCredentialChangeProofPage({ menu, next }));
+    const [menu, fresh] = await Promise.all([
+      loadMenuContext(env, guard.session.account_id, guard.nowMs),
+      requireFreshCredentialChangeProof(env, {
+        accountId: guard.session.account_id,
+        sessionIdHash: guard.session.id_hash,
+      }),
+    ]);
+    return signedInHtml(renderCredentialChangeProofPage({ menu, next, ...proofPageStatuses(fresh) }));
   }
 
   if (url.pathname === '/account/credential-change/proof/otp' && req.method === 'POST') {
@@ -92,14 +109,43 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
         ip: requestIp(req),
       });
     } catch (error) {
-      const message = error?.message === 'proof_rate_limited'
-        ? t('account.passkey.toomanyattemptstryagainlater')
-        : t('account.deletion.verifiedemailisrequiredcontinue');
-      const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
-      return signedInHtml(renderCredentialChangeProofPage({ menu, next, error: message }), { status: 400 });
+      let sendError = t('account.export.emailverificationcouldntstart');
+      let status = 500;
+      if (error?.message === 'proof_rate_limited') {
+        sendError = t('account.passkey.toomanyattemptstryagainlater');
+        status = 429;
+      } else if (error?.message === 'deletion_proof_email_missing') {
+        sendError = t('account.deletion.verifiedemailisrequiredcontinue');
+        status = 400;
+      } else {
+        console.error('credential change email verification could not start');
+      }
+      const [menu, fresh] = await Promise.all([
+        loadMenuContext(env, guard.session.account_id, guard.nowMs),
+        requireFreshCredentialChangeProof(env, {
+          accountId: guard.session.account_id,
+          sessionIdHash: guard.session.id_hash,
+        }),
+      ]);
+      return signedInHtml(
+        renderCredentialChangeProofPage({ menu, next, ...proofPageStatuses(fresh), sendError }),
+        { status },
+      );
     }
-    const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
-    return signedInHtml(renderCredentialChangeProofPage({ menu, next, status: t('account.deletion.codesent') }));
+    const [menu, fresh] = await Promise.all([
+      loadMenuContext(env, guard.session.account_id, guard.nowMs),
+      requireFreshCredentialChangeProof(env, {
+        accountId: guard.session.account_id,
+        sessionIdHash: guard.session.id_hash,
+      }),
+    ]);
+    return signedInHtml(renderCredentialChangeProofPage({
+      menu,
+      next,
+      passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
+      status: t('account.deletion.codesent'),
+      codeSent: true,
+    }));
   }
 
   if (url.pathname === '/account/credential-change/proof/otp/verify' && req.method === 'POST') {
@@ -118,22 +164,32 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
       });
     } catch (error) {
       if (error?.message !== 'proof_rate_limited') throw error;
-      const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
+      const [menu, fresh] = await Promise.all([
+        loadMenuContext(env, guard.session.account_id, guard.nowMs),
+        requireFreshCredentialChangeProof(env, {
+          accountId: guard.session.account_id,
+          sessionIdHash: guard.session.id_hash,
+        }),
+      ]);
       return signedInHtml(renderCredentialChangeProofPage({
-        menu, next, error: t('account.passkey.toomanyattemptstryagainlater'),
+        menu,
+        next,
+        passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
+        error: t('account.passkey.toomanyattemptstryagainlater'),
       }), { status: 429 });
     }
-    if (result.ok) {
-      const fresh = await requireFreshCredentialChangeProof(env, {
-        accountId: guard.session.account_id,
-        sessionIdHash: guard.session.id_hash,
-      });
-      if (fresh.otpVerified && fresh.passkeyVerified) return noStore(signedInRedirect(next));
+    const fresh = await requireFreshCredentialChangeProof(env, {
+      accountId: guard.session.account_id,
+      sessionIdHash: guard.session.id_hash,
+    });
+    if (result.ok && fresh.otpVerified && fresh.passkeyVerified) {
+      return noStore(signedInRedirect(next));
     }
     const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
     return signedInHtml(renderCredentialChangeProofPage({
       menu,
       next,
+      passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
       status: result.ok ? t('account.credentialchange.emailverifiednowverifyyourpasskeytoo') : '',
       error: result.ok ? '' : t('account.deletion.thatcodeisinvalidorexpired'),
     }), { status: result.ok ? 200 : 400 });

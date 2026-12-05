@@ -2846,36 +2846,63 @@ document.querySelectorAll('[data-export-passkey]').forEach((button) => button.ad
 // session has no fresh 'credential-change' proof. next is one of a small fixed
 // set of settings pages (validated server-side) so the OTP form and the
 // passkey script both know where to send the owner back once fresh.
-export function renderCredentialChangeProofPage({ menu, next = '/sign-in', error = '', status = '' }) {
+export function renderCredentialChangeProofPage({
+  menu,
+  next = '/sign-in',
+  error = '',
+  sendError = '',
+  status = '',
+  passkeyStatus = '',
+  codeSent = false,
+}) {
+  const verifyHintId = 'credential-change-otp-code-hint';
+  const verifyErrorId = 'credential-change-otp-code-error';
+  const verifyDescribedBy = error ? `${verifyHintId} ${verifyErrorId}` : verifyHintId;
+  const errorSummary = sendError
+    ? `<div class="error" role="alert" tabindex="-1" id="deletion-error-summary">
+  <h2>${htmlText('account.deletion.thereisproblem')}</h2>
+  <ul><li>${esc(sendError)}</li></ul>
+</div>`
+    : error
+      ? `<div class="error" role="alert" tabindex="-1" id="deletion-error-summary">
+  <h2>${htmlText('account.deletion.thereisproblem')}</h2>
+  <ul><li><a href="#credential-change-otp-code">${esc(error)}</a></li></ul>
+</div>`
+      : '';
+  const sendButtonClass = codeSent || Boolean(status) || Boolean(error) ? 'btn secondary' : 'btn primary';
+  const verifyButtonClass = codeSent || Boolean(error) ? 'btn primary' : 'btn secondary';
   return layout({
     title: t('account.portal.confirmitsyou'),
     body: `${topbar(menu)}
 <a class="back" href="${escAttr(next)}">${BACK_SVG} ${htmlText('account.portal.back')}</a>
-${renderDeletionForm({
-  heading: t('account.portal.confirmitsyou'),
-  action: '/account/credential-change/proof/otp/verify',
-  submitLabel: t('account.portal.verifycode'),
-  hidden: { next },
-  error,
-  status,
-  statusId: 'credential-change-otp-status',
-  intro: t('account.portal.thischangeneedsfreshcodeentercode'),
-  fields: [{
-    id: 'credential-change-otp-code', name: 'code', label: t('account.portal.n6digitcode'),
-    hint: t('account.portal.thecodeexpiresin10minutes'), type: 'text', inputmode: 'numeric',
-    autocomplete: 'one-time-code', pattern: '[0-9]*',
-  }],
-})}
-${renderDeletionForm({
-  heading: t('account.portal.passkeyverification2'),
-  action: next,
-  method: 'get',
-  submitLabel: t('account.portal.continue'),
-  status: '',
-  statusId: 'credential-change-passkey-status',
-  intro: t('account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef'),
-  extra: `<button class="btn secondary" type="button" data-credential-change-passkey data-next="${escAttr(next)}">${htmlText('account.portal.verifywithpasskey2')}</button>`,
-})}
+<h1>${htmlText('account.portal.confirmitsyou')}</h1>
+${errorSummary}
+<p class="notice" aria-live="polite" id="credential-change-otp-status">${esc(status)}</p>
+<p class="lead">${htmlText('account.deletion.confirmitsyouwithfreshcode')}</p>
+<div class="card"><form method="post" action="/account/credential-change/proof/otp">
+<input type="hidden" name="next" value="${escAttr(next)}">
+<button class="${sendButtonClass}" type="submit">${htmlText('account.deletion.sendcode')}</button>
+</form></div>
+<div class="card"><form method="post" action="/account/credential-change/proof/otp/verify">
+<input type="hidden" name="next" value="${escAttr(next)}">
+<p class="hint">${htmlText('account.portal.thischangeneedsfreshcodeentercode')}</p>
+<div class="field">
+  <label for="credential-change-otp-code">${htmlText('account.portal.n6digitcode')}</label>
+  <p class="hint" id="${verifyHintId}">${htmlText('account.portal.thecodeexpiresin10minutes')}</p>
+  <input id="credential-change-otp-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" required${error ? ` aria-invalid="true" aria-describedby="${verifyDescribedBy}"` : ` aria-describedby="${verifyHintId}"`}>
+  ${error ? `<p class="error" id="${verifyErrorId}">${esc(error)}</p>` : ''}
+</div>
+<button class="${verifyButtonClass}" type="submit">${htmlText('account.portal.verifycode')}</button>
+</form></div>
+<h2 style="margin-top:24px">${htmlText('account.portal.passkeyverification2')}</h2>
+<p class="notice" aria-live="polite" id="credential-change-passkey-status">${esc(passkeyStatus)}</p>
+<p class="lead">${htmlText('account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef')}</p>
+<div class="card"><form method="get" action="${escAttr(next)}">
+<div class="btn-row">
+<button class="btn secondary" type="button" data-credential-change-passkey data-next="${escAttr(next)}">${htmlText('account.portal.verifywithpasskey2')}</button>
+<button class="btn secondary" type="submit">${htmlText('account.portal.continue')}</button>
+</div>
+</form></div>
 ${credentialChangePasskeyScript()}`,
   });
 }
