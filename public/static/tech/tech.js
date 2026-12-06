@@ -842,7 +842,7 @@
     } else if (mode === "solstone-me") {
       lt.textContent = "solstone.me SNI passthrough (optional $5/yr remote address)";
       rt.textContent = "distinct from paired-device mTLS";
-      vis.textContent = "TLS ClientHello SNI: k7m4p9q2.solstone.me (8 random characters)\nedge sees: client IP, hostname, connection times, byte counts\nTLS terminates on William's computer (private key stays on desk)";
+      vis.textContent = "TLS ClientHello SNI: k7m4p6q2.solstone.me (8 random characters)\nedge sees: client IP, hostname, connection times, byte counts\nTLS terminates on William's computer (private key stays on desk)";
       hid.textContent = "sol pbc's edge (spl-bridge) forwards opaque TLS bytes without decrypting.\nOAuth 2.1 tokens and MCP JSON-RPC responses stay encrypted to William's desk.\nnote: Let's Encrypt certs appear in public Certificate Transparency logs.";
       st.className = "status-banner ok";
       st.innerHTML = '<span class="ev-label illus">illustrated protocol boundary:</span> <code>solstone.me</code> mints eight random characters (nothing of your name in it) and uses ordinary HTTPS/SNI passthrough for external MCP agents like Claude. TLS terminates on William\'s desk; the certificate private key never leaves his machine.';
@@ -894,7 +894,7 @@
         st.innerHTML = '<span class="ev-label illus">illustrated contract boundary (' + osLabel + '):</span> all five atomic replacement steps completed (<code>F_FULLFSYNC</code> requested flush through the storage stack).';
       } else {
         st.className = "status-banner ok";
-        st.innerHTML = '<span class="ev-label illus">illustrated contract boundary (' + osLabel + '):</span> file bytes synced, atomic rename published, and parent directory fsynced (<code>Durable</code>).';
+        st.innerHTML = '<span class="ev-label illus">illustrated contract boundary (' + osLabel + '):</span> file bytes synced, atomic rename published, and parent directory fsynced (<code>Published</code>).';
       }
     } else if (step === 1 || step === 2) {
       st.className = "status-banner ok";
@@ -908,7 +908,7 @@
         st.innerHTML = '<span class="ev-label illus">after step 4 on windows:</span> file data was flushed and renamed, while directory-entry durability remains filesystem-dependent on windows volumes -> contract reports <code>PublishedDurabilityUncertain</code> rather than over-claiming POSIX dir-sync.';
       } else {
         st.className = "status-banner ok";
-        st.innerHTML = '<span class="ev-label illus">after step 4 (' + osLabel + '):</span> file bytes and parent directory entry flush both requested -> contract reports <code>Durable</code>.';
+        st.innerHTML = '<span class="ev-label illus">after step 4 (' + osLabel + '):</span> file bytes and parent directory entry flush both requested -> contract reports <code>Published</code>.';
       }
     }
     if (isUserGesture) replaceUrlForSection("plain-files");
@@ -1687,13 +1687,26 @@
     for (var k = 0; k < n; k++) clusterIds[find(k)] = true;
     var clusterCount = Object.keys(clusterIds).length;
 
+    /* Naming against a saved voice uses its own bar (ACOUSTIC_HIGH with a
+       lead over the next voice), not the same-voice link gate above. */
+    var NAME_BAR = D.talk0840.speakerThresholds.acousticHigh;
+    var NAME_LEAD = 0.05;
+    function namedBySavedVoice(t) {
+      var own = t.centroidScores[t.speaker];
+      var next = -1;
+      Object.keys(t.centroidScores).forEach(function (s) {
+        if (s !== t.speaker && t.centroidScores[s] > next) next = t.centroidScores[s];
+      });
+      return own >= NAME_BAR && own - next >= NAME_LEAD;
+    }
+
     /* Draw clickable nodes for the 5 real turns */
     var enrolledMatched = 0;
     turns.forEach(function (t, idx) {
       var pos = SPK_POS[idx];
       var col = SPK_COLOR[t.speaker] || "var(--ink-soft)";
       var ownScore = t.centroidScores[t.speaker];
-      var matched = ownScore >= gate;
+      var matched = namedBySavedVoice(t);
       if (matched) enrolledMatched++;
       var isActive = t.id === state.p2ActiveTurn;
       var lblY = pos.labelAbove ? (pos.y - 31) : (pos.y + 33);
@@ -1722,11 +1735,11 @@
     if (strip) {
       strip.innerHTML = turns.map(function (t, idx) {
         var own = t.centroidScores[t.speaker];
-        var matched = own >= gate;
+        var matched = namedBySavedVoice(t);
         return '<button type="button" class="cosine-cell' + (matched ? '' : ' unmatched') + (t.id === state.p2ActiveTurn ? ' active' : '') + '" data-turn-id="' + t.id + '">' +
           '<strong>T' + t.id + ' · ' + esc(SPK_POS[idx].short) + '</strong>' +
           '<span class="c-score">cos ' + own.toFixed(3) + '</span><br>' +
-          '<span>' + (matched ? 'matched' : 'held back') + '</span>' +
+          '<span>' + (matched ? 'high confidence' : 'below high bar') + '</span>' +
         '</button>';
       }).join("");
       $$(".cosine-cell", strip).forEach(function (cell) {
@@ -1742,12 +1755,12 @@
     if (falseMerges.length) {
       out.className = "status-banner danger";
       out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>false merge at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' cluster' + (clusterCount === 1 ? '' : 's') + ' formed; cross-speaker edge' + (falseMerges.length === 1 ? '' : 's') + ' ' + esc(falseMerges.join(', ')) + ' crossed the gate.';
-    } else if (trueLinks === 0 || enrolledMatched < 5) {
+    } else if (trueLinks === 0) {
       out.className = "status-banner warn";
-      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>over-split at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' clusters (Dorcas\'s T1↔T3 cosine is <code>0.904</code>, below gate) and ' + enrolledMatched + ' of 5 turns match their enrolled voiceprint.';
+      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>over-split at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' clusters (Dorcas\'s T1↔T3 cosine is <code>0.904</code>, below gate). naming at high confidence uses its own bar (&ge; <code>' + NAME_BAR.toFixed(2) + '</code> with a <code>0.05</code> lead over the next-closest voice), so ' + enrolledMatched + ' of 5 turns still clear it.';
     } else {
       out.className = "status-banner ok";
-      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>clean 4-speaker separation</strong> (Dorcas T1↔T3 linked at <code>0.904</code>, 0 impostors above <code>0.207</code>, and all 5 turns match their enrolled voiceprint at <code>0.918–0.959</code>).';
+      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>clean 4-speaker separation</strong> (Dorcas T1↔T3 linked at <code>0.904</code>, 0 impostors above <code>0.207</code>, and ' + enrolledMatched + ' of 5 turns match saved voices at <code>0.918–0.959</code>, above the <code>' + NAME_BAR.toFixed(2) + '</code> high-confidence bar).';
     }
   }
 

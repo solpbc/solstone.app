@@ -119,7 +119,7 @@
           { name: "solstone-core-possible-names", url: CRATE + "possible-names" },
           { name: "solstone-core-mcp-endpoint", url: CRATE + "mcp-endpoint" },
           { name: "solstone-core-mcp-audit", url: CRATE + "mcp-audit" },
-          { name: "solstone-core-oauth", url: CRATE + "oauth" }
+          { name: "solstone-core-mcp-endpoint/src/oauth", url: CRATE + "mcp-endpoint/src/oauth" }
         ],
         docs: [
           { name: "MCP_OAUTH.md", url: DOC + "MCP_OAUTH.md" },
@@ -191,7 +191,6 @@
         label: "memoized daily coverage & WriteIntent gate",
         code: [
           { name: "solstone-core-processing-record", url: CRATE + "processing-record" },
-          { name: "solstone-core-talents", url: CRATE + "talents" },
           { name: "solstone-core-talent-runtime", url: CRATE + "talent-runtime" },
           { name: "solstone-core-cortex", url: CRATE + "cortex" }
         ],
@@ -314,7 +313,7 @@
         rawPreview: "Heminges: \"Twelve pound thirteen... The share is forty shillings. I am saying both. I am not making the one out of the other.\" Kemp: \"Forty shillings is a man's share, John, and twelve pound thirteen is a house.\"",
         derivedPath: "facets/company/activities/20251206.jsonl",
         derivedUrl: WJ + "facets/company/activities/20251206.jsonl",
-        derivedPreview: "activity #meeting_170500_720: \"You heard the box and the share and left them side by side.\" local audio pipeline transcribed speech, clustered voices, and wrote candidate name offers to talents/possible_names.json.",
+        derivedPreview: "activity #meeting_170500_720: \"You heard the box and the share and left them side by side.\" the local audio pipeline transcribed speech and clustered voices; the possible-names step then wrote candidate name offers to talents/possible_names.json through the thinking lane.",
         imgKey: null
       },
       {
@@ -1859,7 +1858,7 @@
         cells: {
           files: { level: "outside", tag: "outside this path", detail: "never holds a copy of your journal on disk." },
           transit: { level: "ephemeral", tag: "RA-TLS into confidential VM", detail: "TLS session terminates inside AMD SEV-SNP / NVIDIA H100 confidential memory in Microsoft Azure after hardware quote and booted VM PCR verification." },
-          thinking: { level: "ephemeral", tag: "reads in memory, retains nothing", detail: "reads one GenerateRequest in volatile encrypted memory while answering; no content is retained, no human reviews it, nothing is used to train, and logs stay in memory carrying no content." },
+          thinking: { level: "ephemeral", tag: "reads in memory, retains nothing", detail: "reads one request in volatile encrypted memory while answering; no content is retained, no human reviews it, nothing is used to train, and logs stay in memory carrying no content." },
           memory: { level: "outside", tag: "outside this path", detail: "no access to SQLite FTS5 beyond excerpts explicitly included in a single request." },
           backup: { level: "outside", tag: "outside this path", detail: "never touches encrypted backups." },
           push: { level: "outside", tag: "outside this path", detail: "never sends push notifications." }
@@ -1886,7 +1885,7 @@
         summary: "an external MCP agent authorized via OAuth 2.1 for the company facet only. unchecked facets return no hits and no hidden-hit count, while granted company excerpts are sent to Claude as plaintext under Anthropic's provider terms.",
         cells: {
           files: { level: "outside", tag: "no raw disk access", detail: "cannot browse chronicle/ directly; calls only typed MCP tools; save_memory writes only into its own agent-memory stream." },
-          transit: { level: "metadata", tag: "MCP HTTPS passthrough only", detail: "connects over HTTPS to William's random 8-character solstone.me address (e.g. k7m4p9q2.solstone.me; TLS terminates on William's desk; edge sees SNI, addresses, timing, volume)." },
+          transit: { level: "metadata", tag: "MCP HTTPS passthrough only", detail: "connects over HTTPS to William's random 8-character solstone.me address (e.g. k7m4p6q2.solstone.me; TLS terminates on William's desk; edge sees SNI, addresses, timing, volume)." },
           thinking: { level: "reads_granted", tag: "external provider terms", detail: "Anthropic's model processes the granted excerpts Claude receives, subject to Anthropic's terms and retention rules." },
           memory: { level: "reads_granted", tag: "reads granted excerpts", detail: "receives plaintext excerpts from company (e.g. #meeting_170500_720); searching 'Anne' with stratford unchecked returns [] with no hidden count." },
           backup: { level: "outside", tag: "outside this path", detail: "no backup access." },
