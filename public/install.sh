@@ -5,7 +5,7 @@
 
 # Solstone POSIX Platform Installer
 
-INSTALLER_REVISION=23
+INSTALLER_REVISION=24
 EMBEDDED_MIN_INSTALLER_REVISION=20
 TEST_SEAM=0
 
@@ -1130,6 +1130,9 @@ OPT_NON_INTERACTIVE=0
 OPT_CONFIRM_PACKAGE_COMMAND=0
 OPT_YES=0
 OPT_NO_START=0
+OPT_NO_START_COMPONENTS=""
+ORIG_OPT_NO_START=""
+TREE_MORE_PENDING=0
 OPT_NO_PATH=0
 OPT_NO_AUTO_UPDATE=0
 AUTO_UPDATE_FRESH=0
@@ -1140,6 +1143,16 @@ OPT_NOTICES_JSON="[]"
 OPT_PREFIX_EXPLICIT=0
 OPT_ORIGIN_EXPLICIT=0
 OPT_LANE_EXPLICIT=0
+OPT_PQ_VERIFIER=""
+OPT_PQ_TRUST=""
+OPT_PQ_OFFER=""
+OPT_PQ_STATE_DIR=""
+PQ_ACTIVE=0
+PQ_VERIFIER=""
+PQ_TRUST=""
+PQ_OFFER=""
+PQ_STATE_DIR=""
+MINISIGN_MODE="cli"
 # The journal's own installer, run by itself, installs into this prefix with
 # only its own receipt. This installer takes such a journal over where it is
 # and records that prefix for it; every other component keeps OPT_PREFIX.
@@ -1525,7 +1538,7 @@ prune_app_versions() {
 # journal too old to know the switch refuses it, and nothing is said.
 enable_automatic_updates() {
     [ "$HOST_OS" = linux ] && [ "$AUTO_UPDATE_FRESH" -eq 1 ] && [ "$OPT_NO_AUTO_UPDATE" -eq 0 ] \
-        && [ "$OPT_NO_START" -eq 0 ] && [ "$OPT_UPGRADE" -eq 0 ] || return 0
+        && [ "$(component_no_start journal)" -eq 0 ] && [ "$OPT_UPGRADE" -eq 0 ] || return 0
     case " $SUCCEEDED_COMPONENTS " in *" journal "*) ;; *) return 0 ;; esac
     eau_bin="${JOURNAL_PREFIX:-$OPT_PREFIX}/current/bin/solstone"
     "$eau_bin" update --automatic on </dev/null >/dev/null 2>&1 || return 0
@@ -2513,6 +2526,11 @@ fetch_file_with_redirect_check() {
             fi
             # Validate redirect URL security and host confinement
             validate_url_security "$loc"
+            case "$loc" in
+                *\?*)
+                    report_exit "refusal" "redirect-refused" "Redirect scheme or authority change forbidden"
+                    ;;
+            esac
             loc_authority=$(printf '%s\n' "$loc" | sed -E 's|^([^:]+://[^/]+).*$|\1|')
             if [ "$loc_authority" != "$init_authority" ]; then
                 report_exit "refusal" "redirect-refused" "Redirect scheme or authority change forbidden"
@@ -2563,9 +2581,388 @@ verify_minisign_signature() {
     sig_path="$2"
     pubkey="$3"
 
+    if [ "$MINISIGN_MODE" = "builtin" ]; then
+        if [ -z "$PQ_VERIFIER" ] || [ ! -f "$PQ_VERIFIER" ] || [ ! -x "$PQ_VERIFIER" ]; then
+            report_exit refusal verifier-missing "solstone became unavailable during verification. Run the installer again."
+        fi
+        if ! "$PQ_VERIFIER" update --verify-minisig --pubkey "$pubkey" --file "$artifact_path" --sig "$sig_path" >/dev/null 2>&1; then
+            report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $artifact_path"
+        fi
+        return 0
+    fi
     [ -x "$MINISIGN" ] || report_exit refusal verifier-missing "Minisign became unavailable during verification. Run the installer again."
     if ! "$MINISIGN" -V -P "$pubkey" -m "$artifact_path" -x "$sig_path" >/dev/null 2>&1; then
         report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $artifact_path"
+    fi
+}
+
+current_receipt_verification() {
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        printf '%s\n' "minisign+ml-dsa-65"
+    else
+        printf '%s\n' "minisign"
+    fi
+}
+
+current_verification_layers() {
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        printf '%s\n' "minisign+ml-dsa-65+digest"
+    else
+        printf '%s\n' "minisign+digest"
+    fi
+}
+
+pq_int_ge() {
+    case "$1" in
+        ""|0|0*|*[!0123456789]*) return 1 ;;
+    esac
+    ! revision_is_older "$1" "$2"
+}
+
+pq_check_safe_path_arg() {
+    case "$1" in
+        ""|*"
+"*|*"$(printf '\r')"*)
+            report_exit "refusal" "missing-value" "$2 needs a value; see --help"
+            ;;
+    esac
+}
+
+pq_stage_input_file() {
+    psif_src="$1"
+    psif_dst="$2"
+    psif_max="$3"
+    psif_label="$4"
+    if [ -L "$psif_src" ] || [ ! -f "$psif_src" ] || [ ! -r "$psif_src" ]; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $psif_label"
+    fi
+    psif_bytes=$(wc -c < "$psif_src" 2>/dev/null | tr -d '[:space:]') || psif_bytes=""
+    case "$psif_bytes" in
+        ""|*[!0123456789]*)
+            report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $psif_label"
+            ;;
+    esac
+    if [ "$psif_bytes" -gt "$psif_max" ]; then
+        report_exit "refusal" "response-too-large" "$psif_label response exceeds $psif_max bytes"
+    fi
+    if ! (umask 077 && cp -- "$psif_src" "$psif_dst" 2>/dev/null); then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $psif_label"
+    fi
+    chmod 0600 "$psif_dst" 2>/dev/null || true
+}
+
+pq_canonicalize_executable() {
+    pce_raw="$1"
+    [ -n "$pce_raw" ] || return 1
+    pce_resolved=$(readlink -f -- "$pce_raw" 2>/dev/null || true)
+    [ -n "$pce_resolved" ] && [ -f "$pce_resolved" ] && [ -x "$pce_resolved" ] || return 1
+    printf '%s\n' "$pce_resolved"
+}
+
+pq_find_installed_verifier() {
+    pfiv_recorded_prefix="$1"
+    for pfiv_cand in \
+        "${pfiv_recorded_prefix:+${pfiv_recorded_prefix}/current/bin/solstone}" \
+        "${OPT_PREFIX}/current/bin/solstone" \
+        "${STANDALONE_PREFIX}/current/bin/solstone" \
+        "${OPT_PREFIX}/bin/solstone"; do
+        [ -n "$pfiv_cand" ] || continue
+        if pq_canonicalize_executable "$pfiv_cand"; then
+            return 0
+        fi
+    done
+    if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_FAKE_ROOT:-}" ]; then
+        for pfiv_cand in \
+            "${SOLSTONE_FAKE_ROOT}/usr/bin/solstone" \
+            "${SOLSTONE_FAKE_ROOT}/usr/local/bin/solstone"; do
+            if pq_canonicalize_executable "$pfiv_cand"; then
+                return 0
+            fi
+        done
+    fi
+    for pfiv_cand in /usr/bin/solstone /usr/local/bin/solstone; do
+        if pq_canonicalize_executable "$pfiv_cand"; then
+            return 0
+        fi
+    done
+    pfiv_path_bin=$(command -v solstone 2>/dev/null || true)
+    if [ -n "$pfiv_path_bin" ] && pq_canonicalize_executable "$pfiv_path_bin"; then
+        return 0
+    fi
+    return 1
+}
+
+pq_owner_data_dir() {
+    case "${XDG_DATA_HOME:-}" in
+        /) printf '/solstone\n' ;;
+        /*) printf '%s/solstone\n' "${XDG_DATA_HOME%/}" ;;
+        *)
+            case "${HOME:-}" in
+                /) printf '/.local/share/solstone\n' ;;
+                /*) printf '%s/.local/share/solstone\n' "${HOME%/}" ;;
+                *) return 1 ;;
+            esac
+            ;;
+    esac
+}
+
+# Return 0 if binary supports --verify-target (bridge), 1 if it emits the exact
+# pre-bridge unrecognized-flag usage error (exit 64), or 2 for any other outcome
+# (unreadable, crashed, wrong exit code, unexpected output -> fail closed).
+pq_probe_verifier_capability() {
+    ppvc_bin="$1"
+    ppvc_rc=0
+    ppvc_out=$(LC_ALL=C LANG=C SOL_SUPERVISOR_SPAWNED=1 "$ppvc_bin" update --verify-target 2>&1) || ppvc_rc=$?
+    if [ "$ppvc_rc" -eq 2 ]; then
+        case "$ppvc_out" in
+            *"--verify-target --trust"*) return 0 ;;
+        esac
+    fi
+    if [ "$ppvc_rc" -eq 64 ]; then
+        case "$ppvc_out" in
+            *"unrecognized flag: --verify-target"*) return 1 ;;
+        esac
+    fi
+    return 2
+}
+
+init_pq_mode() {
+    if [ -n "$OPT_PQ_VERIFIER" ] || [ -n "$OPT_PQ_TRUST" ] || [ -n "$OPT_PQ_OFFER" ] || [ -n "$OPT_PQ_STATE_DIR" ]; then
+        if [ -z "$OPT_PQ_VERIFIER" ] || [ -z "$OPT_PQ_TRUST" ] || [ -z "$OPT_PQ_OFFER" ]; then
+            report_exit "refusal" "missing-value" "--pq-verifier needs a value; see --help"
+        fi
+        pq_check_safe_path_arg "$OPT_PQ_VERIFIER" "--pq-verifier"
+        pq_check_safe_path_arg "$OPT_PQ_TRUST" "--pq-trust"
+        pq_check_safe_path_arg "$OPT_PQ_OFFER" "--pq-offer"
+        # Canonicalize before any component mutation so flipping current never swaps the verifier.
+        PQ_VERIFIER=$(pq_canonicalize_executable "$OPT_PQ_VERIFIER") \
+            || report_exit "refusal" "verifier-missing" "solstone became unavailable during verification. Run the installer again."
+        PQ_TRUST="${SCRATCH_DIR}/pq-trust.cbor"
+        PQ_OFFER="${SCRATCH_DIR}/pq-offer.cose"
+        pq_stage_input_file "$OPT_PQ_TRUST" "$PQ_TRUST" 1048576 "trust.cbor"
+        pq_stage_input_file "$OPT_PQ_OFFER" "$PQ_OFFER" 131072 "offer.cose"
+        if [ -n "$OPT_PQ_STATE_DIR" ]; then
+            pq_check_safe_path_arg "$OPT_PQ_STATE_DIR" "--pq-state-dir"
+            if [ -L "$OPT_PQ_STATE_DIR" ] || [ ! -d "$OPT_PQ_STATE_DIR" ]; then
+                report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $OPT_PQ_STATE_DIR"
+            fi
+            PQ_STATE_DIR=$(readlink -f -- "$OPT_PQ_STATE_DIR" 2>/dev/null || true)
+            if [ -z "$PQ_STATE_DIR" ] || [ ! -d "$PQ_STATE_DIR" ]; then
+                report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $OPT_PQ_STATE_DIR"
+            fi
+        fi
+        PQ_ACTIVE=1
+        return 0
+    fi
+
+    # Early defense-in-depth bridge self-detection before fetching or parsing platform.json.
+    # Hard triggers (verified PQ receipts or update-auth/state.json) never degrade.
+    # Soft triggers (installer_revision >= 24 or bootstrap_revision >= 5 alone) can
+    # appear when a pre-deployed script installed a pre-bridge binary; only enforce
+    # PQ on a soft-only signal when the installed binary supports --verify-target.
+    ipm_hard_detected=0
+    ipm_soft_detected=0
+    ipm_requires_prod_origin=0
+    ipm_recorded_jprefix=""
+
+    ipm_tree_rcpt=$(tree_receipt_path)
+    if [ -f "$ipm_tree_rcpt" ] && [ ! -L "$ipm_tree_rcpt" ] && [ -r "$ipm_tree_rcpt" ]; then
+        ipm_tree_hard=0
+        ipm_tree_soft=0
+        if [ "$(receipt_value "$ipm_tree_rcpt" solstone verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ]; then
+            ipm_tree_hard=1
+        fi
+        for ipm_comp in journal cli desktop tmux; do
+            if [ "$(receipt_value "$ipm_tree_rcpt" "component:${ipm_comp}" verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ]; then
+                ipm_tree_hard=1
+            fi
+        done
+        for ipm_comp in journal cli; do
+            ipm_jp=$(receipt_value "$ipm_tree_rcpt" "component:${ipm_comp}" prefix 2>/dev/null || true)
+            if [ -n "$ipm_jp" ]; then
+                ipm_recorded_jprefix="$ipm_jp"
+                if [ -f "${ipm_jp}/install-receipt" ] && [ ! -L "${ipm_jp}/install-receipt" ] && [ -r "${ipm_jp}/install-receipt" ]; then
+                    if [ "$(plain_receipt_value "${ipm_jp}/install-receipt" pq_verification 2>/dev/null || true)" = "verified" ]; then
+                        ipm_tree_hard=1
+                        if [ "$(plain_receipt_value "${ipm_jp}/install-receipt" origin 2>/dev/null || true)" = "https://updates.solstone.app" ]; then
+                            ipm_requires_prod_origin=1
+                        fi
+                    fi
+                    ipm_brev=$(plain_receipt_value "${ipm_jp}/install-receipt" bootstrap_revision 2>/dev/null || true)
+                    if pq_int_ge "$ipm_brev" 5; then
+                        ipm_tree_soft=1
+                        if [ "$(plain_receipt_value "${ipm_jp}/install-receipt" origin 2>/dev/null || true)" = "https://updates.solstone.app" ]; then
+                            ipm_requires_prod_origin=1
+                        fi
+                    fi
+                fi
+            fi
+        done
+        if [ "$ipm_tree_hard" -eq 1 ]; then
+            ipm_hard_detected=1
+        fi
+        if [ "$ipm_tree_soft" -eq 1 ]; then
+            ipm_soft_detected=1
+        fi
+        if [ "$ipm_tree_hard" -eq 1 ] || [ "$ipm_tree_soft" -eq 1 ]; then
+            if [ "$(receipt_value "$ipm_tree_rcpt" solstone origin 2>/dev/null || true)" = "https://updates.solstone.app" ]; then
+                ipm_requires_prod_origin=1
+            fi
+        fi
+    fi
+
+    for ipm_ir in "${OPT_PREFIX}/install-receipt" "${STANDALONE_PREFIX}/install-receipt"; do
+        if [ -f "$ipm_ir" ] && [ ! -L "$ipm_ir" ] && [ -r "$ipm_ir" ]; then
+            ipm_ir_hit=0
+            if [ "$(plain_receipt_value "$ipm_ir" pq_verification 2>/dev/null || true)" = "verified" ]; then
+                ipm_hard_detected=1
+                ipm_ir_hit=1
+            fi
+            ipm_brev=$(plain_receipt_value "$ipm_ir" bootstrap_revision 2>/dev/null || true)
+            if pq_int_ge "$ipm_brev" 5; then
+                ipm_soft_detected=1
+                ipm_ir_hit=1
+            fi
+            if [ "$ipm_ir_hit" -eq 1 ]; then
+                if [ "$(plain_receipt_value "$ipm_ir" origin 2>/dev/null || true)" = "https://updates.solstone.app" ]; then
+                    ipm_requires_prod_origin=1
+                fi
+            fi
+        fi
+    done
+
+    ipm_pkg_rcpt=$(package_receipt_path)
+    if [ -f "$ipm_pkg_rcpt" ] && [ ! -L "$ipm_pkg_rcpt" ] && [ -r "$ipm_pkg_rcpt" ] \
+        && ! package_receipt_records_nothing "$ipm_pkg_rcpt"; then
+        ipm_pkg_hard=0
+        ipm_pkg_soft=0
+        if [ "$(receipt_value "$ipm_pkg_rcpt" solstone verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ]; then
+            ipm_pkg_hard=1
+        fi
+        for ipm_comp in journal cli desktop tmux; do
+            if [ "$(receipt_value "$ipm_pkg_rcpt" "component:${ipm_comp}" verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ]; then
+                ipm_pkg_hard=1
+            fi
+        done
+        ipm_prev=$(receipt_value "$ipm_pkg_rcpt" solstone installer_revision 2>/dev/null || true)
+        if pq_int_ge "$ipm_prev" 24; then
+            if receipt_value "$ipm_pkg_rcpt" component:journal role >/dev/null 2>&1 \
+                || receipt_value "$ipm_pkg_rcpt" component:cli role >/dev/null 2>&1; then
+                ipm_pkg_soft=1
+            fi
+        fi
+        if [ "$ipm_pkg_hard" -eq 1 ]; then
+            ipm_hard_detected=1
+        fi
+        if [ "$ipm_pkg_soft" -eq 1 ]; then
+            ipm_soft_detected=1
+        fi
+        if [ "$ipm_pkg_hard" -eq 1 ] || [ "$ipm_pkg_soft" -eq 1 ]; then
+            if [ "$(receipt_value "$ipm_pkg_rcpt" solstone origin 2>/dev/null || true)" = "https://updates.solstone.app" ]; then
+                ipm_requires_prod_origin=1
+            fi
+        fi
+    fi
+
+    ipm_data_dir=$(pq_owner_data_dir 2>/dev/null || true)
+    if [ -n "$ipm_data_dir" ]; then
+        if [ -e "${ipm_data_dir}/update-auth/state.json" ] || [ -L "${ipm_data_dir}/update-auth/state.json" ]; then
+            ipm_hard_detected=1
+        fi
+    fi
+
+    if [ "$ipm_hard_detected" -eq 0 ] && [ "$ipm_soft_detected" -eq 0 ]; then
+        return 0
+    fi
+
+    if [ "$ipm_hard_detected" -eq 0 ]; then
+        PQ_VERIFIER=$(pq_find_installed_verifier "$ipm_recorded_jprefix") \
+            || report_exit "refusal" "verifier-missing" "solstone became unavailable during verification. Run the installer again."
+        ipm_cap=0
+        pq_probe_verifier_capability "$PQ_VERIFIER" || ipm_cap=$?
+        case "$ipm_cap" in
+            0) ;;
+            1)
+                PQ_VERIFIER=""
+                return 0
+                ;;
+            *)
+                report_exit "refusal" "verifier-missing" "solstone became unavailable during verification. Run the installer again."
+                ;;
+        esac
+        if [ "$ipm_requires_prod_origin" -eq 1 ] && [ "$OPT_ORIGIN" != "https://updates.solstone.app" ]; then
+            report_exit "refusal" "origin-invalid" "Production installer origin must be https://updates.solstone.app"
+        fi
+    else
+        if [ "$ipm_requires_prod_origin" -eq 1 ] && [ "$OPT_ORIGIN" != "https://updates.solstone.app" ]; then
+            report_exit "refusal" "origin-invalid" "Production installer origin must be https://updates.solstone.app"
+        fi
+        PQ_VERIFIER=$(pq_find_installed_verifier "$ipm_recorded_jprefix") \
+            || report_exit "refusal" "verifier-missing" "solstone became unavailable during verification. Run the installer again."
+    fi
+
+    if [ -z "$ipm_data_dir" ] || [ -L "$ipm_data_dir" ]; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for trust.cbor"
+    fi
+    if [ ! -e "$ipm_data_dir" ]; then
+        if ! (umask 077 && mkdir -p -- "$ipm_data_dir" 2>/dev/null); then
+            report_exit "refusal" "signature-invalid" "Cryptographic verification failed for trust.cbor"
+        fi
+    fi
+    if [ ! -d "$ipm_data_dir" ] || [ -L "$ipm_data_dir" ] || [ -L "${ipm_data_dir}/update-auth" ]; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for trust.cbor"
+    fi
+    ipm_canon_data_dir=$(readlink -f -- "$ipm_data_dir" 2>/dev/null || true)
+    if [ -z "$ipm_canon_data_dir" ] || [ ! -d "$ipm_canon_data_dir" ]; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for trust.cbor"
+    fi
+    PQ_STATE_DIR="$ipm_canon_data_dir"
+
+    PQ_TRUST="${SCRATCH_DIR}/pq-trust.cbor"
+    PQ_OFFER="${SCRATCH_DIR}/pq-offer.cose"
+    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/update-auth/v1/trust.cbor" "$PQ_TRUST" 1048576 "trust.cbor"
+    chmod 0600 "$PQ_TRUST" 2>/dev/null || true
+    if ! "$PQ_VERIFIER" update --verify-trust \
+        --trust "$PQ_TRUST" \
+        --state-dir "$PQ_STATE_DIR" >/dev/null 2>&1; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for trust.cbor"
+    fi
+    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/update-auth/v1/solstone-linux-tree/${OPT_LANE}/offer.cose" "$PQ_OFFER" 131072 "offer.cose"
+    chmod 0600 "$PQ_OFFER" 2>/dev/null || true
+    PQ_ACTIVE=1
+}
+
+verify_pq_target() {
+    [ "$PQ_ACTIVE" -eq 1 ] || return 0
+    vpt_path="$1"
+    vpt_file="$2"
+    vpt_coord="${3:-}"
+    case "$vpt_path" in
+        ""|/*)
+            report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $vpt_path"
+            ;;
+    esac
+    if [ -z "$PQ_VERIFIER" ] || [ ! -f "$PQ_VERIFIER" ] || [ ! -x "$PQ_VERIFIER" ]; then
+        report_exit "refusal" "verifier-missing" "solstone became unavailable during verification. Run the installer again."
+    fi
+    if [ -L "$vpt_file" ] || [ ! -f "$vpt_file" ]; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $vpt_path"
+    fi
+    set -- update --verify-target \
+        --trust "$PQ_TRUST" \
+        --offer "$PQ_OFFER" \
+        --lane "$OPT_LANE" \
+        --arch "$HOST_ARCH" \
+        --path "$vpt_path" \
+        --file "$vpt_file"
+    if [ -n "$vpt_coord" ]; then
+        set -- "$@" --coordinate "$vpt_coord"
+    fi
+    if [ -n "$PQ_STATE_DIR" ]; then
+        set -- "$@" --state-dir "$PQ_STATE_DIR"
+    fi
+    if ! "$PQ_VERIFIER" "$@" >/dev/null 2>&1; then
+        report_exit "refusal" "signature-invalid" "Cryptographic verification failed for $vpt_path"
     fi
 }
 
@@ -2942,9 +3339,13 @@ preflight_journal_authority() {
     j_sums_file="${SCRATCH_DIR}/${j_sums_name}"
 
     fetch_file_with_redirect_check "${j_origin}/${j_manifest_name}" "$j_manifest_file" 65536 "journal native manifest"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${j_manifest_name}" "$j_manifest_file"
     fetch_file_with_redirect_check "${j_origin}/${j_signature_name}" "$j_signature_file" 16384 "journal native signature"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${j_signature_name}" "$j_signature_file"
     fetch_file_with_redirect_check "${j_origin}/${j_release_name}" "$j_release_file" 16384 "journal release metadata"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${j_release_name}" "$j_release_file"
     fetch_file_with_redirect_check "${j_origin}/${j_sums_name}" "$j_sums_file" 65536 "journal checksum sidecar"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${j_sums_name}" "$j_sums_file"
 
     j_authority_root="${manifest_dir}/components/journal/arches/${HOST_ARCH}/${check_var}/authority"
     j_manifest_sha=$(read_plain_value "${j_authority_root}/manifest_sha256")
@@ -3122,7 +3523,9 @@ preflight_desktop_authority() {
     d_signature_file="${SCRATCH_DIR}/${d_signature_name}"
 
     fetch_file_with_redirect_check "${d_origin}/${d_manifest_name}" "$d_manifest_file" 65536 "desktop native manifest"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${d_manifest_name}" "$d_manifest_file"
     fetch_file_with_redirect_check "${d_origin}/${d_signature_name}" "$d_signature_file" 16384 "desktop native signature"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${d_signature_name}" "$d_signature_file"
 
     d_authority_root="${manifest_dir}/components/desktop/arches/${HOST_ARCH}/${check_var}/authority"
     d_manifest_sha=$(read_plain_value "${d_authority_root}/manifest_sha256")
@@ -3268,8 +3671,11 @@ preflight_tmux_authority() {
     t_target_file="${SCRATCH_DIR}/${t_target_name}"
 
     fetch_file_with_redirect_check "${t_origin}/SHA256SUMS" "$t_sums_file" 65536 "tmux checksum manifest"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/SHA256SUMS" "$t_sums_file"
     fetch_file_with_redirect_check "${t_origin}/SHA256SUMS.minisig" "$t_signature_file" 16384 "tmux checksum signature"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/SHA256SUMS.minisig" "$t_signature_file"
     fetch_file_with_redirect_check "${t_origin}/${t_target_name}" "$t_target_file" 65536 "tmux target manifest"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${t_target_name}" "$t_target_file"
 
     t_authority_root="${manifest_dir}/components/tmux/arches/${HOST_ARCH}/${check_var}/authority"
     t_sums_sha=$(read_plain_value "${t_authority_root}/sums_sha256")
@@ -3731,6 +4137,9 @@ package_find_owner() {
 }
 
 package_owner_matches_target() {
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        [ "$(receipt_value "$PACKAGE_RECEIPT_FILE" solstone verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ] || return 1
+    fi
     [ "$PFO_ROLE" = "$PC_ROLE" ] && [ "$PFO_ROUTE" = "$PC_ROUTE" ] \
         && [ "$PFO_POLICY" = "$PC_POLICY" ] && [ "$PFO_NAME" = "$PC_NAME" ] \
         && [ "$PFO_VERSION" = "$PC_VERSION" ] && [ "$PFO_ARCH" = "$PC_ARCH" ] \
@@ -3858,8 +4267,11 @@ package_query_current() {
 
 package_fetch_install() {
     pfi_path="${SCRATCH_DIR}/${PC_FILENAME}"
-    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${PC_FILENAME}" "$pfi_path"
-    verify_sha256 "$pfi_path" "$PC_SHA"
+    if [ "$PQ_ACTIVE" -ne 1 ] || [ ! -f "${SCRATCH_DIR}/.pq-preverified.pkg.${PC_ROLE}" ] || [ ! -f "$pfi_path" ]; then
+        fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${PC_FILENAME}" "$pfi_path"
+        verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${PC_FILENAME}" "$pfi_path"
+        verify_sha256 "$pfi_path" "$PC_SHA"
+    fi
     if [ "$OPT_CONFIRM_PACKAGE_COMMAND" -eq 1 ]; then
         plan_req="PLAN_PKG $PKG_VARIANT $pfi_path"
         [ -z "${PKG_EXTRA_OPT:-}" ] || plan_req="$plan_req $PKG_EXTRA_OPT"
@@ -4118,78 +4530,156 @@ package_candidate_is_older() {
     [ "$pcio_first" = "$pcio_candidate" ] && [ "$pcio_installed" != "$pcio_candidate" ]
 }
 
-# Reject unsupported downgrades before any component or pending receipt changes.
-# The native journal owns compatibility; an absent declaration never permits it.
+semver_is_older() {
+    sio_a="$1"
+    sio_b="$2"
+    is_canonical_version "$sio_a" && is_canonical_version "$sio_b" || return 1
+    LC_ALL=C awk -v a="$sio_a" -v b="$sio_b" '
+        function cmp_dec(x, y) {
+            if (length(x) != length(y)) return (length(x) < length(y)) ? -1 : 1
+            if (x == y) return 0
+            return (x < y) ? -1 : 1
+        }
+        BEGIN {
+            split(a, pa, "."); split(b, pb, ".")
+            for (i = 1; i <= 3; i++) {
+                c = cmp_dec(pa[i], pb[i])
+                if (c != 0) exit (c < 0 ? 0 : 1)
+            }
+            exit 1
+        }
+    '
+}
+
+coordinate_is_older() {
+    cio_cand="$1"
+    cio_inst="$2"
+    is_catalogue_coordinate "$cio_cand" && is_catalogue_coordinate "$cio_inst" || return 1
+    cio_cand_rev=""
+    cio_inst_rev=""
+    if is_revised_coordinate "$cio_cand"; then
+        cio_cand_core="${cio_cand%-r*}"
+        cio_cand_rev="${cio_cand##*-r}"
+    else
+        cio_cand_core="$cio_cand"
+    fi
+    if is_revised_coordinate "$cio_inst"; then
+        cio_inst_core="${cio_inst%-r*}"
+        cio_inst_rev="${cio_inst##*-r}"
+    else
+        cio_inst_core="$cio_inst"
+    fi
+    if [ -n "$cio_cand_rev" ] && [ -z "$cio_inst_rev" ]; then
+        return 1
+    fi
+    if [ -z "$cio_cand_rev" ] && [ -n "$cio_inst_rev" ]; then
+        return 0
+    fi
+    if [ "$cio_cand_core" != "$cio_inst_core" ]; then
+        semver_is_older "$cio_cand_core" "$cio_inst_core"
+        return $?
+    fi
+    if [ -n "$cio_cand_rev" ]; then
+        revision_is_older "$cio_cand_rev" "$cio_inst_rev"
+        return $?
+    fi
+    return 1
+}
+
+# Enforce forward-only updates across tree and package routes before any mutation.
+# Retiring tmux (installed tmux, absent from candidate catalogue) is not a downgrade.
 preflight_journal_downgrade() {
     [ "$OPT_UNINSTALL" -eq 0 ] || return 0
     pjd_version=$(cat "${manifest_dir}/components/journal/version")
-    case " $PACKAGE_SELECTED_COMPONENTS " in
-        *" journal "*|*" cli "*)
-            pjd_name=$(cat "${manifest_dir}/components/journal/arches/${HOST_ARCH}/${PKG_VARIANT}/package_identity/name")
-            pjd_package_version=$(cat "${manifest_dir}/components/journal/arches/${HOST_ARCH}/${PKG_VARIANT}/package_identity/version")
-            package_probe_identity "$pjd_name"
-            if [ "$PPROBE_STATE" = INSTALLED ] && package_candidate_is_older "$PPROBE_VERSION" "$pjd_package_version"; then
-                report_exit refusal downgrade-route-unsupported "this package route cannot install an older journal. nothing was changed. run the installer again without --version to install the latest release."
+    pjd_desktop_version=""
+    if [ -f "${manifest_dir}/components/desktop/version" ]; then
+        pjd_desktop_version=$(cat "${manifest_dir}/components/desktop/version")
+    fi
+
+    # Check recorded platform coordinates on existing tree and package receipts.
+    pjd_tree_rcpt=$(tree_receipt_path)
+    if [ -f "$pjd_tree_rcpt" ] && [ ! -L "$pjd_tree_rcpt" ] && [ -r "$pjd_tree_rcpt" ]; then
+        pjd_tree_coord=$(receipt_value "$pjd_tree_rcpt" solstone platform_version 2>/dev/null || true)
+        if [ -n "$pjd_tree_coord" ] && coordinate_is_older "$RESOLVED_VERSION" "$pjd_tree_coord"; then
+            report_exit refusal downgrade-refused "solstone only updates forward ($RESOLVED_VERSION is older than $pjd_tree_coord). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+        fi
+    fi
+    pjd_pkg_rcpt=$(package_receipt_path)
+    if [ -f "$pjd_pkg_rcpt" ] && [ ! -L "$pjd_pkg_rcpt" ] && [ -r "$pjd_pkg_rcpt" ] \
+        && ! package_receipt_records_nothing "$pjd_pkg_rcpt"; then
+        pjd_pkg_coord=$(receipt_value "$pjd_pkg_rcpt" solstone platform_version 2>/dev/null || true)
+        if [ -n "$pjd_pkg_coord" ] && coordinate_is_older "$RESOLVED_VERSION" "$pjd_pkg_coord"; then
+            report_exit refusal downgrade-refused "solstone only updates forward ($RESOLVED_VERSION is older than $pjd_pkg_coord). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+        fi
+    fi
+
+    # Check package route components (journal, cli, desktop).
+    for pjd_pcomp in $PACKAGE_SELECTED_COMPONENTS; do
+        case "$pjd_pcomp" in
+            journal|cli) pjd_pkey="journal" ;;
+            desktop) pjd_pkey="desktop" ;;
+            *) continue ;;
+        esac
+        pjd_name=$(cat "${manifest_dir}/components/${pjd_pkey}/arches/${HOST_ARCH}/${PKG_VARIANT}/package_identity/name")
+        pjd_package_version=$(cat "${manifest_dir}/components/${pjd_pkey}/arches/${HOST_ARCH}/${PKG_VARIANT}/package_identity/version")
+        package_probe_identity "$pjd_name"
+        if [ "$PPROBE_STATE" = INSTALLED ] && package_candidate_is_older "$PPROBE_VERSION" "$pjd_package_version"; then
+            report_exit refusal downgrade-refused "solstone only updates forward ($pjd_package_version is older than $PPROBE_VERSION). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+        fi
+        if [ -f "$pjd_pkg_rcpt" ] && [ ! -L "$pjd_pkg_rcpt" ] && [ -r "$pjd_pkg_rcpt" ]; then
+            pjd_rec_pver=$(receipt_value "$pjd_pkg_rcpt" "component:${pjd_pcomp}" package_version 2>/dev/null || true)
+            if [ -n "$pjd_rec_pver" ] && package_candidate_is_older "$pjd_rec_pver" "$pjd_package_version"; then
+                report_exit refusal downgrade-refused "solstone only updates forward ($pjd_package_version is older than $pjd_rec_pver). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
             fi
-            return 0
-            ;;
-    esac
+        fi
+    done
+
+    # Check tree route journal/cli version (including standalone takeover).
+    pjd_role=""
     case " $TREE_SELECTED_COMPONENTS " in
         *" journal "*) pjd_role=journal ;;
         *" cli "*) pjd_role=cli ;;
-        *) return 0 ;;
     esac
-    tree_component_authority "$pjd_role" complete
-    [ -n "$TREE_JOURNAL_VERSION" ] || return 0
-    [ "$pjd_version" != "$TREE_JOURNAL_VERSION" ] || return 0
-    pjd_first=$(printf '%s\n%s\n' "$pjd_version" "$TREE_JOURNAL_VERSION" | sort -V | head -n 1)
-    [ "$pjd_first" = "$pjd_version" ] || return 0
-    pjd_release="${JOURNAL_PREFIX:-$OPT_PREFIX}/current/.release"
-    pjd_min=$(plain_receipt_value "$pjd_release" state_reader_min 2>/dev/null || true)
-    pjd_max=$(plain_receipt_value "$pjd_release" state_reader_max 2>/dev/null || true)
-    pjd_state=$(plain_receipt_value "${JOURNAL_PREFIX:-$OPT_PREFIX}/install-receipt" journal_state 2>/dev/null || true)
-    if [ "$pjd_state" != present ] || ! is_canonical_version "$pjd_min" || ! is_canonical_version "$pjd_max" \
-        || [ "$(printf '%s\n%s\n' "$pjd_version" "$pjd_min" | sort -V | head -n 1)" != "$pjd_min" ] \
-        || [ "$(printf '%s\n%s\n' "$pjd_version" "$pjd_max" | sort -V | tail -n 1)" != "$pjd_max" ]; then
-        report_exit refusal compatibility-unknown "the installed journal does not declare this older version able to read its state. nothing was changed. run the installer again without --version to install the latest release."
-    fi
-    pjd_epoch=$(plain_receipt_value "$pjd_release" upgrade_epoch 2>/dev/null || true)
-    pjd_target_epoch=$(cat "${manifest_dir}/components/journal/provenance/upgrade_epoch")
-    pjd_window=$(plain_receipt_value "$pjd_release" retention_window 2>/dev/null || true)
-    pjd_target_window=$(cat "${manifest_dir}/components/journal/provenance/retention_window")
-    pjd_recovery="this older journal cannot be safely installed here. nothing was changed. run the installer again without --version to install the latest release."
-    if [ "$pjd_epoch" != journal-v2 ] || [ "$pjd_target_epoch" != "$pjd_epoch" ]; then
-        report_exit refusal downgrade-epoch "$pjd_recovery"
-    fi
-    if [ "$pjd_window" != 3 ] || [ "$pjd_target_window" != "$pjd_window" ]; then
-        report_exit refusal retention-policy-unsupported "$pjd_recovery"
-    fi
-    pjd_sha=$(cat "${manifest_dir}/components/journal/arches/${HOST_ARCH}/tree/sha256")
-    pjd_dest="${JOURNAL_PREFIX:-$OPT_PREFIX}/versions/${pjd_version}-$(printf '%s' "$pjd_sha" | cut -c1-12)"
-    if [ ! -d "$pjd_dest" ] || [ -L "$pjd_dest" ]; then
-        report_exit refusal downgrade-window "$pjd_recovery"
-    fi
-    # Match the native bootstrap's three-directory window, counting current
-    # first even when an interrupted install left a newer directory behind.
-    pjd_current=$(readlink "${JOURNAL_PREFIX:-$OPT_PREFIX}/current")
-    pjd_kept=1
-    pjd_found=0
-    pjd_ifs=$IFS
-    IFS='
-'
-    # Prefix control characters are refused; owned names are version/digest.
-    # shellcheck disable=SC2045
-    for pjd_entry in $(ls -1dt -- "${JOURNAL_PREFIX:-$OPT_PREFIX}"/versions/* 2>/dev/null); do
-        [ "$pjd_entry" != "${JOURNAL_PREFIX:-$OPT_PREFIX}/${pjd_current}" ] || continue
-        pjd_kept=$((pjd_kept + 1))
-        if [ "$pjd_entry" = "$pjd_dest" ] && [ "$pjd_kept" -le "$pjd_window" ]; then
-            pjd_found=1
-            break
+    if [ -n "$pjd_role" ]; then
+        if [ "$STANDALONE_MOVE" -eq 1 ] && [ -n "$STANDALONE_VERSION" ]; then
+            if semver_is_older "$pjd_version" "$STANDALONE_VERSION"; then
+                report_exit refusal downgrade-refused "solstone only updates forward ($pjd_version is older than $STANDALONE_VERSION). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+            fi
+        else
+            TREE_JOURNAL_VERSION=""
+            tree_component_authority "$pjd_role" complete
+            if [ -n "$TREE_JOURNAL_VERSION" ] && semver_is_older "$pjd_version" "$TREE_JOURNAL_VERSION"; then
+                report_exit refusal downgrade-refused "solstone only updates forward ($pjd_version is older than $TREE_JOURNAL_VERSION). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+            fi
         fi
-        [ "$pjd_kept" -lt "$pjd_window" ] || break
-    done
-    IFS=$pjd_ifs
-    [ "$pjd_found" -eq 1 ] || report_exit refusal downgrade-window "$pjd_recovery"
+        pjd_native_jver=$(plain_receipt_value "${JOURNAL_PREFIX:-$OPT_PREFIX}/install-receipt" journal_version 2>/dev/null || true)
+        if [ -n "$pjd_native_jver" ] && semver_is_older "$pjd_version" "$pjd_native_jver"; then
+            report_exit refusal downgrade-refused "solstone only updates forward ($pjd_version is older than $pjd_native_jver). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+        fi
+    elif [ "$PQ_ACTIVE" -eq 1 ] && [ -f "$pjd_tree_rcpt" ] && [ ! -L "$pjd_tree_rcpt" ] && [ -r "$pjd_tree_rcpt" ]; then
+        for pjd_rec_role in journal cli; do
+            pjd_rec_jver=$(receipt_value "$pjd_tree_rcpt" "component:${pjd_rec_role}" version 2>/dev/null || true)
+            if [ -n "$pjd_rec_jver" ] && semver_is_older "$pjd_version" "$pjd_rec_jver"; then
+                report_exit refusal downgrade-refused "solstone only updates forward ($pjd_version is older than $pjd_rec_jver). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+            fi
+        done
+    fi
+
+    # Check tree route desktop version (even when journal/coordinate advances).
+    pjd_check_desktop=0
+    case " $TREE_SELECTED_COMPONENTS " in
+        *" desktop "*) pjd_check_desktop=1 ;;
+    esac
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        pjd_check_desktop=1
+    fi
+    if [ "$pjd_check_desktop" -eq 1 ] && [ -n "$pjd_desktop_version" ] \
+        && [ -f "$pjd_tree_rcpt" ] && [ ! -L "$pjd_tree_rcpt" ] && [ -r "$pjd_tree_rcpt" ]; then
+        pjd_inst_dver=$(receipt_value "$pjd_tree_rcpt" component:desktop version 2>/dev/null || true)
+        if [ -n "$pjd_inst_dver" ] && semver_is_older "$pjd_desktop_version" "$pjd_inst_dver"; then
+            report_exit refusal downgrade-refused "solstone only updates forward ($pjd_desktop_version is older than $pjd_inst_dver). nothing was changed. if you passed --version, run the installer again without it to install the latest release."
+        fi
+    fi
 }
 
 record_pointer_state() {
@@ -4374,7 +4864,7 @@ EOF
 
 global_receipt_matches_current() {
     gr_receipt="$1"
-    gr_verification="minisign"
+    gr_verification=$(current_receipt_verification)
     [ "$(receipt_value "$gr_receipt" solstone schema_version 2>/dev/null || true)" = "1" ] || return 1
     [ "$(receipt_value "$gr_receipt" solstone platform_version 2>/dev/null || true)" = "$RESOLVED_VERSION" ] || return 1
     [ "$(receipt_value "$gr_receipt" solstone lane 2>/dev/null || true)" = "$OPT_LANE" ] || return 1
@@ -4418,7 +4908,7 @@ tree_component_converged() {
     tc_receipt="$3"
     [ -f "$tc_receipt" ] || return 1
 
-    tc_verification="minisign"
+    tc_verification=$(current_receipt_verification)
     [ "$(receipt_value "$tc_receipt" solstone schema_version 2>/dev/null || true)" = "1" ] || return 1
     [ "$(receipt_value "$tc_receipt" solstone route 2>/dev/null || true)" = "tree" ] || return 1
     [ "$(receipt_value "$tc_receipt" solstone prefix 2>/dev/null || true)" = "$OPT_PREFIX" ] || return 1
@@ -4830,7 +5320,9 @@ detect_standalone_journal() {
     # own prefix, or solstone update could not identify it afterwards. Its
     # bootstrap, built from the same source, says whether it does.
     dsj_bootstrap="${SCRATCH_DIR}/bootstrap.takeover.sh"
+    dsj_boot_jver=$(cat "${manifest_dir}/components/journal/version")
     fetch_file_with_redirect_check "$(cat "${manifest_dir}/components/journal/provenance/bootstrap/url")" "$dsj_bootstrap"
+    verify_pq_target "solstone-journal/${OPT_LANE}/${dsj_boot_jver}/solstone-journal-${dsj_boot_jver}-install.sh" "$dsj_bootstrap"
     verify_sha256 "$dsj_bootstrap" "$(cat "${manifest_dir}/components/journal/provenance/bootstrap/sha256")"
     if ! grep -Fqx 'BOOTSTRAP_PLATFORM_TAKEOVER=1' "$dsj_bootstrap"; then
         report_exit refusal standalone-install "an existing journal installation uses the low-level journal bootstrap; update it with https://updates.solstone.app/solstone-journal/install.sh --upgrade"
@@ -5398,10 +5890,10 @@ parse_args() {
     for arg do [ "$arg" != --json ] || OPT_JSON=1; done
     while [ "$#" -gt 0 ]; do
         case "$1" in
-            --components=|--lane=|--version=|--route=|--prefix=|--origin=)
+            --components=|--no-start-components=|--lane=|--version=|--route=|--prefix=|--origin=|--pq-verifier=|--pq-trust=|--pq-offer=|--pq-state-dir=)
                 report_exit refusal missing-value "${1%=} needs a value; see --help"
                 ;;
-            --components|--lane|--version|--route|--prefix|--origin)
+            --components|--no-start-components|--lane|--version|--route|--prefix|--origin|--pq-verifier|--pq-trust|--pq-offer|--pq-state-dir)
                 if [ "$#" -lt 2 ] || [ -z "$2" ]; then
                     report_exit refusal missing-value "$1 needs a value; see --help"
                 fi
@@ -5470,6 +5962,38 @@ parse_args() {
                 OPT_ORIGIN_EXPLICIT=1
                 shift 1
                 ;;
+            --pq-verifier)
+                OPT_PQ_VERIFIER="$2"
+                shift 2
+                ;;
+            --pq-verifier=*)
+                OPT_PQ_VERIFIER="${1#*=}"
+                shift 1
+                ;;
+            --pq-trust)
+                OPT_PQ_TRUST="$2"
+                shift 2
+                ;;
+            --pq-trust=*)
+                OPT_PQ_TRUST="${1#*=}"
+                shift 1
+                ;;
+            --pq-offer)
+                OPT_PQ_OFFER="$2"
+                shift 2
+                ;;
+            --pq-offer=*)
+                OPT_PQ_OFFER="${1#*=}"
+                shift 1
+                ;;
+            --pq-state-dir)
+                OPT_PQ_STATE_DIR="$2"
+                shift 2
+                ;;
+            --pq-state-dir=*)
+                OPT_PQ_STATE_DIR="${1#*=}"
+                shift 1
+                ;;
             --upgrade)
                 OPT_UPGRADE=1
                 shift 1
@@ -5492,6 +6016,14 @@ parse_args() {
                 ;;
             --no-start)
                 OPT_NO_START=1
+                shift 1
+                ;;
+            --no-start-components)
+                add_no_start_components "$2"
+                shift 2
+                ;;
+            --no-start-components=*)
+                add_no_start_components "${1#*=}"
                 shift 1
                 ;;
             --no-path)
@@ -5527,11 +6059,175 @@ parse_args() {
                 ;;
         esac
     done
+    if [ -n "$OPT_PQ_VERIFIER" ] || [ -n "$OPT_PQ_TRUST" ] || [ -n "$OPT_PQ_OFFER" ] || [ -n "$OPT_PQ_STATE_DIR" ]; then
+        if [ -z "$OPT_PQ_VERIFIER" ] || [ -z "$OPT_PQ_TRUST" ] || [ -z "$OPT_PQ_OFFER" ]; then
+            report_exit refusal missing-value "--pq-verifier needs a value; see --help"
+        fi
+    fi
+}
+
+preverify_pq_tree_components() {
+    [ "$PQ_ACTIVE" -eq 1 ] || return 0
+    pv_list="$1"
+    manifest_dir="${SCRATCH_DIR}/manifest"
+    pv_manifest_dir="$manifest_dir"
+    pv_receipt=$(tree_receipt_path)
+    for pv_comp in $pv_list; do
+        tree_component_authority "$pv_comp" complete
+        if [ "$TREE_CLAIM" -eq 0 ] && [ "$TREE_STATE_PRESENT" -eq 1 ]; then
+            report_exit "refusal" "ownership-unknown" "Tree state for $pv_comp changed before installation"
+        fi
+    done
+    for pv_comp in $pv_list; do
+        if [ "$pv_comp" = "journal" ] || [ "$pv_comp" = "cli" ]; then
+            pv_mark="${SCRATCH_DIR}/.pq-preverified.bootstrap.${pv_comp}"
+            if [ ! -f "$pv_mark" ]; then
+                pv_url=$(cat "${pv_manifest_dir}/components/journal/provenance/bootstrap/url")
+                pv_sha=$(cat "${pv_manifest_dir}/components/journal/provenance/bootstrap/sha256")
+                pv_contract=$(cat "${pv_manifest_dir}/components/journal/provenance/bootstrap/contract_version")
+                if [ "$pv_contract" -lt 2 ]; then
+                    report_exit "refusal" "v1-bootstrap-unsupported" "Bootstrap contract version $pv_contract is unsupported (requires >= 2)"
+                fi
+                pv_jver=$(cat "${pv_manifest_dir}/components/journal/version")
+                pv_script="${SCRATCH_DIR}/bootstrap.${pv_comp}.sh"
+                fetch_file_with_redirect_check "$pv_url" "$pv_script"
+                verify_pq_target "solstone-journal/${OPT_LANE}/${pv_jver}/solstone-journal-${pv_jver}-install.sh" "$pv_script"
+                verify_sha256 "$pv_script" "$pv_sha"
+                chmod 0755 "$pv_script"
+                pv_rev=$(grep '^BOOTSTRAP_REVISION=' "$pv_script" | head -n 1 | cut -d'=' -f2 | tr -d '\r\n ' || echo "1")
+                if [ "${pv_rev:-1}" -lt 2 ]; then
+                    report_exit "refusal" "v1-bootstrap-unsupported" "Bootstrap revision $pv_rev is unsupported (requires >= 2)"
+                fi
+                : > "$pv_mark"
+            fi
+        else
+            if tree_component_converged "$pv_comp" "$pv_manifest_dir" "$pv_receipt"; then
+                continue
+            fi
+            pv_mark="${SCRATCH_DIR}/.pq-preverified.tree.${pv_comp}"
+            if [ ! -f "$pv_mark" ]; then
+                pv_fn=$(cat "${pv_manifest_dir}/components/${pv_comp}/arches/${HOST_ARCH}/tree/filename")
+                pv_sha=$(cat "${pv_manifest_dir}/components/${pv_comp}/arches/${HOST_ARCH}/tree/sha256")
+                pv_archive="${SCRATCH_DIR}/${pv_fn}"
+                fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${pv_fn}" "$pv_archive"
+                verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${pv_fn}" "$pv_archive"
+                verify_sha256 "$pv_archive" "$pv_sha"
+                : > "$pv_mark"
+            fi
+        fi
+    done
+}
+
+preverify_pq_package_components() {
+    [ "$PQ_ACTIVE" -eq 1 ] || return 0
+    pv_list="$1"
+    pv_manifest_dir="${SCRATCH_DIR}/manifest"
+    for pv_comp in $pv_list; do
+        pv_mark="${SCRATCH_DIR}/.pq-preverified.pkg.${pv_comp}"
+        [ ! -f "$pv_mark" ] || continue
+        pv_key="$pv_comp"
+        [ "$pv_comp" != "cli" ] || pv_key="journal"
+        pv_fn=$(cat "${pv_manifest_dir}/components/${pv_key}/arches/${HOST_ARCH}/${PKG_VARIANT}/filename")
+        pv_sha=$(cat "${pv_manifest_dir}/components/${pv_key}/arches/${HOST_ARCH}/${PKG_VARIANT}/sha256")
+        pv_path="${SCRATCH_DIR}/${pv_fn}"
+        fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${pv_fn}" "$pv_path"
+        verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${pv_fn}" "$pv_path"
+        verify_sha256 "$pv_path" "$pv_sha"
+        : > "$pv_mark"
+    done
+}
+
+add_no_start_components() {
+    ansc_raw=$(printf '%s' "$1" | tr ',' ' ')
+    ansc_added=0
+    for ansc_c in $ansc_raw; do
+        case "$ansc_c" in
+            journal|cli|desktop|tmux)
+                case " $OPT_NO_START_COMPONENTS " in
+                    *" $ansc_c "*) ;;
+                    *) OPT_NO_START_COMPONENTS="${OPT_NO_START_COMPONENTS}${OPT_NO_START_COMPONENTS:+ }${ansc_c}" ;;
+                esac
+                ansc_added=1
+                ;;
+            *)
+                report_exit "refusal" "unknown-component" "Unrecognized component: $ansc_c"
+                ;;
+        esac
+    done
+    [ "$ansc_added" -eq 1 ] || report_exit refusal missing-value "--no-start-components needs a value"
+}
+
+component_no_start() {
+    if [ "${ORIG_OPT_NO_START:-$OPT_NO_START}" -eq 1 ]; then
+        printf '1'
+        return 0
+    fi
+    case " $OPT_NO_START_COMPONENTS " in
+        *" $1 "*) printf '1' ;;
+        *) printf '0' ;;
+    esac
+}
+
+finalize_tree_receipt_complete() {
+    ftr_receipt=$(tree_receipt_path)
+    [ -f "$ftr_receipt" ] || return 0
+    [ "$(receipt_value "$ftr_receipt" solstone phase 2>/dev/null || true)" = "pending" ] || return 0
+    ftr_tmp="${ftr_receipt}.final.$$"
+    if ! {
+        printf "[solstone]\n"
+        printf "schema_version=1\n"
+        printf "platform_version=%s\n" "$RESOLVED_VERSION"
+        printf "lane=%s\n" "$OPT_LANE"
+        printf "origin=%s\n" "$OPT_ORIGIN"
+        printf "route=tree\n"
+        printf "prefix=%s\n" "$OPT_PREFIX"
+        printf "arch=%s\n" "$HOST_ARCH"
+        printf "verification=%s\n" "$(current_receipt_verification)"
+        printf "installer_revision=%s\n" "$INSTALLER_REVISION"
+        printf "phase=complete\n"
+    } > "$ftr_tmp"; then
+        rm -f "$ftr_tmp" 2>/dev/null || true
+        report_exit "refusal" "receipt-write-failed" "Could not stage the tree install receipt"
+    fi
+    for ftr_comp in journal cli desktop tmux; do
+        if receipt_value "$ftr_receipt" "component:${ftr_comp}" role >/dev/null 2>&1; then
+            append_receipt_section "$ftr_receipt" "component:${ftr_comp}" "$ftr_tmp" \
+                || { rm -f "$ftr_tmp" 2>/dev/null || true; report_exit "refusal" "receipt-write-failed" "Could not preserve the $ftr_comp receipt section"; }
+        fi
+    done
+    mv -Tf "$ftr_tmp" "$ftr_receipt" \
+        || { rm -f "$ftr_tmp" 2>/dev/null || true; report_exit "refusal" "receipt-write-failed" "Could not atomically publish the tree install receipt"; }
 }
 
 run_tree_install() {
     tree_pending="$SELECTED_COMPONENTS"
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        preverify_pq_tree_components "$tree_pending"
+        pv_first=""
+        pv_rest=""
+        for pv_comp in $tree_pending; do
+            case "$pv_comp" in
+                journal|cli) pv_first="${pv_first}${pv_first:+ }${pv_comp}" ;;
+                *) pv_rest="${pv_rest}${pv_rest:+ }${pv_comp}" ;;
+            esac
+        done
+        tree_pending="${pv_first}${pv_first:+${pv_rest:+ }}${pv_rest}"
+    fi
+    rti_saved_no_start="$OPT_NO_START"
+    rti_saved_orig="$ORIG_OPT_NO_START"
+    rti_saved_more="$TREE_MORE_PENDING"
+    ORIG_OPT_NO_START="$OPT_NO_START"
+    rti_total=0
+    for _tc in $tree_pending; do rti_total=$((rti_total + 1)); done
+    rti_idx=0
     for tree_next in $tree_pending; do
+        rti_idx=$((rti_idx + 1))
+        if [ "$rti_idx" -lt "$rti_total" ] || { [ "${MOVE_DESKTOP_STEP:-0}" -eq 0 ] && [ -n "${PACKAGE_SELECTED_COMPONENTS:-}" ]; }; then
+            TREE_MORE_PENDING=1
+        else
+            TREE_MORE_PENDING=0
+        fi
+        OPT_NO_START=$(component_no_start "$tree_next")
         SELECTED_COMPONENTS="$tree_next"
         ATTEMPTED_COMPONENTS="${ATTEMPTED_COMPONENTS}${ATTEMPTED_COMPONENTS:+ }${tree_next}"
         # Each component owns its receipt and rollback boundary. Earlier success stays usable.
@@ -5549,6 +6245,9 @@ run_tree_install() {
             *) SUCCEEDED_COMPONENTS="${SUCCEEDED_COMPONENTS}${SUCCEEDED_COMPONENTS:+ }${tree_next}" ;;
         esac
     done
+    OPT_NO_START="$rti_saved_no_start"
+    ORIG_OPT_NO_START="$rti_saved_orig"
+    TREE_MORE_PENDING="$rti_saved_more"
     SELECTED_COMPONENTS="$tree_pending"
 }
 
@@ -5680,9 +6379,13 @@ run_tree_component() {
             fi
 
             b_script="${SCRATCH_DIR}/bootstrap.${comp}.sh"
-            fetch_file_with_redirect_check "$b_url" "$b_script"
-            verify_sha256 "$b_script" "$b_sha"
-            chmod 0755 "$b_script"
+            b_component_version=$(cat "${manifest_dir}/components/journal/version")
+            if [ "$PQ_ACTIVE" -ne 1 ] || [ ! -f "${SCRATCH_DIR}/.pq-preverified.bootstrap.${comp}" ] || [ ! -x "$b_script" ]; then
+                fetch_file_with_redirect_check "$b_url" "$b_script"
+                verify_pq_target "solstone-journal/${OPT_LANE}/${b_component_version}/solstone-journal-${b_component_version}-install.sh" "$b_script"
+                verify_sha256 "$b_script" "$b_sha"
+                chmod 0755 "$b_script"
+            fi
 
             b_rev=$(grep '^BOOTSTRAP_REVISION=' "$b_script" | head -n 1 | cut -d'=' -f2 | tr -d '\r\n ' || echo "1")
             if [ "${b_rev:-1}" -lt 2 ]; then
@@ -5690,7 +6393,6 @@ run_tree_component() {
             fi
 
             # Execute bootstrap
-            b_component_version=$(cat "${manifest_dir}/components/journal/version")
             b_native_receipt="${JOURNAL_PREFIX:-$OPT_PREFIX}/install-receipt"
             b_reverify_current=
             if [ "$(plain_receipt_value "$b_native_receipt" signature_verification 2>/dev/null || true)" = skipped ]; then
@@ -5710,6 +6412,12 @@ run_tree_component() {
             if [ "$OPT_NO_START" -eq 1 ] || [ "$STANDALONE_NO_START" -eq 1 ]; then set -- "$@" --no-start; fi
             if [ "$OPT_NO_PATH" -eq 1 ] || [ "$STANDALONE_NO_PATH" -eq 1 ]; then set -- "$@" --no-path; fi
             if [ "$OPT_UPGRADE" -eq 1 ] || [ "$STANDALONE_MOVE" -eq 1 ]; then set -- "$@" --upgrade; fi
+            if [ "$PQ_ACTIVE" -eq 1 ]; then
+                set -- "$@" --pq-verifier "$PQ_VERIFIER" --pq-trust "$PQ_TRUST" --pq-offer "$PQ_OFFER"
+                if [ -n "$PQ_STATE_DIR" ]; then
+                    set -- "$@" --pq-state-dir "$PQ_STATE_DIR"
+                fi
+            fi
             if [ "$STANDALONE_MOVE" -eq 1 ]; then
                 MOVE_RECEIPT_SNAPSHOT="${SCRATCH_DIR}/receipt-before-move"
                 if [ -f "$receipt_file" ]; then
@@ -5720,6 +6428,17 @@ run_tree_component() {
                 fi
                 MOVE_RECEIPT_ACTIVE=1
             fi
+            b_pq_rcpt_snap=""
+            b_pq_cur_before=""
+            b_pq_native_before=""
+            if [ "$PQ_ACTIVE" -eq 1 ] && [ -f "$receipt_file" ]; then
+                b_pq_rcpt_snap="${SCRATCH_DIR}/pq-receipt-before-journal.$$"
+                cp -p "$receipt_file" "$b_pq_rcpt_snap" || b_pq_rcpt_snap=""
+                b_pq_cur_before=$(readlink "${JOURNAL_PREFIX:-$OPT_PREFIX}/current" 2>/dev/null || true)
+                if [ -f "$b_native_receipt" ]; then
+                    b_pq_native_before=$(sha256sum "$b_native_receipt" | awk '{print $1}')
+                fi
+            fi
             record_journal_pending "$comp" "$b_component_version" "$receipt_file"
             NATIVE_ATTEMPTED=1
             b_status=0
@@ -5729,12 +6448,26 @@ run_tree_component() {
                 "$b_script" "$@" >&2 || b_status=$?
             fi
             if [ "$b_status" -eq "$JOURNAL_SETUP_MODELS_UNFINISHED" ]; then
+                rm -f "${b_pq_rcpt_snap:-}" 2>/dev/null || true
                 NATIVE_ATTEMPTED=0
                 report_exit "refusal" "setup-failed" "$(journal_models_unfinished_message "$(installed_journal_command "$b_component_version" "${JOURNAL_PREFIX:-$OPT_PREFIX}/current/bin")" "run the same install.sh command again.")"
             fi
             if [ "$b_status" -ne 0 ]; then
+                if [ "$PQ_ACTIVE" -eq 1 ] && [ -n "$b_pq_rcpt_snap" ] && [ -f "$b_pq_rcpt_snap" ]; then
+                    b_pq_cur_after=$(readlink "${JOURNAL_PREFIX:-$OPT_PREFIX}/current" 2>/dev/null || true)
+                    b_pq_native_after=""
+                    if [ -f "$b_native_receipt" ]; then
+                        b_pq_native_after=$(sha256sum "$b_native_receipt" | awk '{print $1}')
+                    fi
+                    if [ "$b_pq_cur_after" = "$b_pq_cur_before" ] && [ "$b_pq_native_after" = "$b_pq_native_before" ]; then
+                        mv -Tf "$b_pq_rcpt_snap" "$receipt_file" 2>/dev/null || true
+                    else
+                        rm -f "$b_pq_rcpt_snap" 2>/dev/null || true
+                    fi
+                fi
                 report_exit "refusal" "component-failed" "journal installation did not finish; see its output above"
             fi
+            rm -f "${b_pq_rcpt_snap:-}" 2>/dev/null || true
             if [ "$(plain_receipt_value "$b_native_receipt" signature_verification 2>/dev/null || true)" = skipped ]; then
                 report_exit refusal signature-invalid "The Journal installer did not verify the existing files."
             fi
@@ -5794,8 +6527,11 @@ run_tree_component() {
             comp_exec_sha=$(cat "${manifest_dir}/components/${comp}/arches/${HOST_ARCH}/tree/executable/sha256")
 
             archive_path="${SCRATCH_DIR}/${comp_archive_fn}"
-            fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${comp_archive_fn}" "$archive_path"
-            verify_sha256 "$archive_path" "$comp_archive_sha"
+            if [ "$PQ_ACTIVE" -ne 1 ] || [ ! -f "${SCRATCH_DIR}/.pq-preverified.tree.${comp}" ] || [ ! -f "$archive_path" ]; then
+                fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/${comp_archive_fn}" "$archive_path"
+                verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${comp_archive_fn}" "$archive_path"
+                verify_sha256 "$archive_path" "$comp_archive_sha"
+            fi
 
             # Unpack into versioned directory
             comp_digest12=$(printf "%s" "$comp_archive_sha" | cut -c1-12)
@@ -5804,7 +6540,55 @@ run_tree_component() {
             if [ ! -e "$comp_root" ] && [ ! -L "$comp_root" ]; then
                 TREE_CREATED_ROOT="$comp_root"
             fi
-            if [ "$(receipt_value "$receipt_file" "component:$comp" verification 2>/dev/null || true)" = "digest-matched; signatures skipped" ] \
+            if [ "$PQ_ACTIVE" -eq 1 ] && { [ -e "$comp_dest" ] || [ -L "$comp_dest" ]; }; then
+                if [ -L "$comp_dest" ]; then
+                    report_exit refusal digest-mismatch "Could not verify the installed $comp files against the signed release. Install a newer release."
+                fi
+                if [ -L "$comp_current" ] && [ "$(readlink "$comp_current")" = "$comp_current_target" ]; then
+                    comp_recheck="${SCRATCH_DIR}/reverify-${comp}.$$"
+                    rm -rf -- "$comp_recheck"
+                    mkdir -m 0700 "$comp_recheck"
+                    tar -xzf "$archive_path" -C "$comp_recheck" \
+                        || report_exit refusal archive-extract-failed "Could not extract the verified $comp archive."
+                    if ! diff -qr --no-dereference -- "$comp_recheck" "$comp_dest" >/dev/null 2>&1; then
+                        report_exit refusal digest-mismatch "Could not verify the installed $comp files against the signed release. Install a newer release."
+                    fi
+                else
+                    mkdir -p "$comp_root" || report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                    comp_fresh="${comp_root}/.${comp_current_target}.stage.$$"
+                    rm -rf -- "$comp_fresh"
+                    mkdir -p "$comp_fresh" || report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                    if ! tar -xzf "$archive_path" -C "$comp_fresh"; then
+                        rm -rf -- "$comp_fresh" 2>/dev/null || true
+                        report_exit "refusal" "archive-extract-failed" "Could not extract $comp_archive_fn into its content-addressed destination"
+                    fi
+                    comp_stale="${comp_root}/.${comp_current_target}.stale.$$"
+                    rm -rf -- "$comp_stale" 2>/dev/null || true
+                    if ! mv -T "$comp_dest" "$comp_stale"; then
+                        rm -rf -- "$comp_fresh" 2>/dev/null || true
+                        report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                    fi
+                    if ! mv -T "$comp_fresh" "$comp_dest"; then
+                        mv -T "$comp_stale" "$comp_dest" 2>/dev/null || true
+                        rm -rf -- "$comp_fresh" 2>/dev/null || true
+                        report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                    fi
+                    rm -rf -- "$comp_stale" 2>/dev/null || true
+                fi
+            elif [ "$PQ_ACTIVE" -eq 1 ]; then
+                mkdir -p "$comp_root" || report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                comp_fresh="${comp_root}/.${comp_current_target}.stage.$$"
+                rm -rf -- "$comp_fresh"
+                mkdir -p "$comp_fresh" || report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                if ! tar -xzf "$archive_path" -C "$comp_fresh"; then
+                    rm -rf -- "$comp_fresh" 2>/dev/null || true
+                    report_exit "refusal" "archive-extract-failed" "Could not extract $comp_archive_fn into its content-addressed destination"
+                fi
+                if ! mv -T "$comp_fresh" "$comp_dest"; then
+                    rm -rf -- "$comp_fresh" 2>/dev/null || true
+                    report_exit "refusal" "target-write-failed" "Could not create component destination $comp_dest"
+                fi
+            elif [ "$(receipt_value "$receipt_file" "component:$comp" verification 2>/dev/null || true)" = "digest-matched; signatures skipped" ] \
                 && { [ -e "$comp_dest" ] || [ -L "$comp_dest" ]; }; then
                 comp_recheck="${SCRATCH_DIR}/reverify-${comp}"
                 mkdir "$comp_recheck"
@@ -5902,26 +6686,36 @@ run_tree_component() {
         fi
     done
 
-    if [ "$all_selected_unchanged" -eq 1 ] && [ -n "$UNCHANGED_COMPONENTS" ] \
-        && global_receipt_matches_current "$receipt_file"; then
-        return 0
+    if [ "$all_selected_unchanged" -eq 1 ] && [ -n "$UNCHANGED_COMPONENTS" ]; then
+        if [ "${TREE_MORE_PENDING:-0}" -eq 1 ] || global_receipt_matches_current "$receipt_file"; then
+            return 0
+        fi
     fi
 
     # Write the canonical global section and selected component sections while
-    # retaining unselected component custody byte-for-byte.
+    # retaining unselected component custody byte-for-byte. While more selected
+    # components remain in this transaction, keep the global header at phase=pending
+    # and retain the prior platform_version so mixed states never read complete.
+    tr_global_phase="complete"
+    tr_global_platform_version="$RESOLVED_VERSION"
+    if [ "${TREE_MORE_PENDING:-0}" -eq 1 ]; then
+        tr_global_phase="pending"
+        tr_prior_plat=$(receipt_value "$receipt_file" solstone platform_version 2>/dev/null || true)
+        [ -z "$tr_prior_plat" ] || tr_global_platform_version="$tr_prior_plat"
+    fi
     receipt_tmp="${receipt_file}.tmp.$$"
     if ! {
         printf "[solstone]\n"
         printf "schema_version=1\n"
-        printf "platform_version=%s\n" "$RESOLVED_VERSION"
+        printf "platform_version=%s\n" "$tr_global_platform_version"
         printf "lane=%s\n" "$OPT_LANE"
         printf "origin=%s\n" "$OPT_ORIGIN"
         printf "route=tree\n"
         printf "prefix=%s\n" "$OPT_PREFIX"
         printf "arch=%s\n" "$HOST_ARCH"
-        printf "verification=%s\n" "minisign"
+        printf "verification=%s\n" "$(current_receipt_verification)"
         printf "installer_revision=%s\n" "$INSTALLER_REVISION"
-        printf "phase=complete\n"
+        printf "phase=%s\n" "$tr_global_phase"
     } > "$receipt_tmp"; then
         tree_receipt_failure "Could not stage the tree install receipt"
     fi
@@ -5972,7 +6766,7 @@ run_tree_component() {
                 printf "current=%s\n" "$c_current"
                 printf "current_target=%s-%s\n" "$c_version" "$c_digest12"
                 printf "public_path=%s\n" "$c_public"
-                printf "verification=%s\n" "minisign"
+                printf "verification=%s\n" "$(current_receipt_verification)"
                 printf "installer_revision=%s\n" "$INSTALLER_REVISION"
                 printf "no_start=%s\n" "$OPT_NO_START"
                 printf "no_path=%s\n" "$OPT_NO_PATH"
@@ -5991,7 +6785,9 @@ run_tree_component() {
 }
 
 package_receipt_verification() {
-    if [ "$(receipt_value "$PACKAGE_RECEIPT_FILE" solstone verification 2>/dev/null || true)" = "digest-matched; signatures skipped" ]; then
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        printf '%s\n' "minisign+ml-dsa-65"
+    elif [ "$(receipt_value "$PACKAGE_RECEIPT_FILE" solstone verification 2>/dev/null || true)" = "digest-matched; signatures skipped" ]; then
         printf '%s\n' "digest-matched; signatures skipped"
     else
         printf '%s\n' minisign
@@ -6002,8 +6798,13 @@ run_package_install() {
     manifest_dir="${SCRATCH_DIR}/manifest"
     init_package_helper
     package_read_receipt
+    preverify_pq_package_components "$SELECTED_COMPONENTS"
 
+    rpi_saved_no_start="$OPT_NO_START"
+    rpi_saved_orig="$ORIG_OPT_NO_START"
+    ORIG_OPT_NO_START="$OPT_NO_START"
     for comp in $SELECTED_COMPONENTS; do
+        OPT_NO_START=$(component_no_start "$comp")
         ATTEMPTED_COMPONENTS="${ATTEMPTED_COMPONENTS}${ATTEMPTED_COMPONENTS:+ }${comp}"
         PC_PUBLISH_INTENDED=0
         if [ "$comp" = "cli" ]; then
@@ -6103,9 +6904,9 @@ run_package_install() {
             && { [ "$PFO_MATCH" = "target" ] || [ "$PFO_MATCH" = "both" ]; } && [ "$PFO_ROLE" != "$PC_ROLE" ]; then
             report_exit "refusal" "role-conflict" "Installed journal package is owned by role $PFO_ROLE"
         fi
-        if [ "$PC_ROLE" = "journal" ] || [ "$PC_ROLE" = "cli" ]; then
+        if [ "$PC_ROLE" = "journal" ] || [ "$PC_ROLE" = "cli" ] || [ "$PC_ROLE" = "desktop" ]; then
             if package_candidate_is_older "$PQUERY_VERSION" "$PC_VERSION"; then
-                report_exit "refusal" "downgrade-route-unsupported" "Installed package $PC_NAME version $PQUERY_VERSION is newer than candidate $PC_VERSION"
+                report_exit "refusal" "downgrade-refused" "Installed package $PC_NAME version $PQUERY_VERSION is newer than candidate $PC_VERSION"
             fi
         fi
 
@@ -6115,7 +6916,8 @@ run_package_install() {
                     UNCHANGED_COMPONENTS="${UNCHANGED_COMPONENTS}${UNCHANGED_COMPONENTS:+ }${PC_ROLE}"
                     continue
                 fi
-                if [ "$PFO_NAME" = "$PC_NAME" ] && [ "$PFO_VERSION" = "$PC_VERSION" ] \
+                if { [ "$PQ_ACTIVE" -eq 0 ] || [ "$(receipt_value "$PACKAGE_RECEIPT_FILE" solstone verification 2>/dev/null || true)" = "minisign+ml-dsa-65" ]; } \
+                    && [ "$PFO_NAME" = "$PC_NAME" ] && [ "$PFO_VERSION" = "$PC_VERSION" ] \
                     && [ "$PFO_ARCH" = "$PC_ARCH" ] && [ "$PFO_SHA" = "$PC_SHA" ] && [ "$PFO_BUILD" = "$PC_BUILD" ]; then
                     package_publish_phase "$PC_ROLE" payload payload
                     package_complete_after_payload
@@ -6177,6 +6979,8 @@ run_package_install() {
             *) report_exit "refusal" "ownership-unknown" "Installed package $PC_NAME has an invalid receipt phase" ;;
         esac
     done
+    OPT_NO_START="$rpi_saved_no_start"
+    ORIG_OPT_NO_START="$rpi_saved_orig"
 
     # If every selected component was already unchanged and no payload mutation occurred,
     # refresh the global section if needed without modifying component sections or running setup.
@@ -6460,7 +7264,7 @@ settle_empty_package_receipt() {
 # whose only component is a tmux the run kept is otherwise never rewritten,
 # and the tree and package receipts must agree on lane and platform_version.
 refresh_receipt_headers() {
-    rrh_verification="minisign"
+    rrh_verification=$(current_receipt_verification)
     rrh_tree=$(tree_receipt_path)
     if [ -f "$rrh_tree" ] && [ ! -L "$rrh_tree" ] && [ -s "$rrh_tree" ]; then
         rrh_prefix=$(receipt_value "$rrh_tree" solstone prefix 2>/dev/null) || rrh_prefix=""
@@ -6968,8 +7772,22 @@ main() {
         done
     fi
 
-    select_minisign "$HOST_ARCH" "$SCRATCH_DIR" online \
-        || report_exit refusal verifier-missing "Could not download and verify minisign. Check your connection or $(install_hint minisign "$(os_release_path)"), then retry."
+    # Initialize explicit or self-detected ML-DSA-65 verification before select_minisign
+    # and before fetching or parsing platform.json.
+    init_pq_mode
+
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        if MINISIGN=$(command -v minisign 2>/dev/null) && [ -x "$MINISIGN" ]; then
+            MINISIGN_MODE="cli"
+        else
+            MINISIGN=""
+            MINISIGN_MODE="builtin"
+        fi
+    else
+        MINISIGN_MODE="cli"
+        select_minisign "$HOST_ARCH" "$SCRATCH_DIR" online \
+            || report_exit refusal verifier-missing "Could not download and verify minisign. Check your connection or $(install_hint minisign "$(os_release_path)"), then retry."
+    fi
 
     # 1. Resolve version
     if [ -z "$OPT_VERSION" ]; then
@@ -6985,7 +7803,9 @@ main() {
     manifest_sig="${SCRATCH_DIR}/platform.json.minisig"
 
     fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json" "$manifest_file" 4194304 "platform catalogue"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json" "$manifest_file" "$RESOLVED_VERSION"
     fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json.minisig" "$manifest_sig" 16384 "platform signature"
+    verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json.minisig" "$manifest_sig"
 
     # 3. Minisign verification
     verify_minisign_signature "$manifest_file" "$manifest_sig" "$PLATFORM_PUBKEY"
@@ -7019,14 +7839,14 @@ main() {
             if [ "$catalogue_has_tmux" -eq 1 ]; then
                 printf '{"status":"success","root_code":"list","message":"Catalogue retrieved","lane":"%s","platform_version":"%s","arch":"%s","route":"%s","lock_state":"unlocked","snapshot_consistency":"unlocked","receipt_paths":[],"notices":[],"verification_layers":"%s","components":{"journal":{"version":"%s"},"desktop":{"version":"%s"},"tmux":{"version":"%s"}}}\n' \
                     "$OPT_LANE" "$RESOLVED_VERSION" "$HOST_ARCH" "$OPT_ROUTE" \
-                    "minisign+digest" \
+                    "$(current_verification_layers)" \
                     "$(cat "${manifest_dir}/components/journal/version" 2>/dev/null || echo "")" \
                     "$(cat "${manifest_dir}/components/desktop/version" 2>/dev/null || echo "")" \
                     "$(cat "${manifest_dir}/components/tmux/version" 2>/dev/null || echo "")"
             else
                 printf '{"status":"success","root_code":"list","message":"Catalogue retrieved","lane":"%s","platform_version":"%s","arch":"%s","route":"%s","lock_state":"unlocked","snapshot_consistency":"unlocked","receipt_paths":[],"notices":[],"verification_layers":"%s","components":{"journal":{"version":"%s"},"desktop":{"version":"%s"}}}\n' \
                     "$OPT_LANE" "$RESOLVED_VERSION" "$HOST_ARCH" "$OPT_ROUTE" \
-                    "minisign+digest" \
+                    "$(current_verification_layers)" \
                     "$(cat "${manifest_dir}/components/journal/version" 2>/dev/null || echo "")" \
                     "$(cat "${manifest_dir}/components/desktop/version" 2>/dev/null || echo "")"
             fi
@@ -7256,7 +8076,7 @@ main() {
         esac
     done
 
-    VERIFICATION_LAYERS="minisign+digest"
+    VERIFICATION_LAYERS=$(current_verification_layers)
 
     preflight_journal_downgrade
 
@@ -7272,10 +8092,15 @@ main() {
             for package_tool in $(package_route_tools); do
                 command -v "$package_tool" >/dev/null 2>&1 || report_exit refusal missing-package-tool "package route requires $package_tool; install it or use the tree route"
             done
-            if [ "$(id -u)" -eq 0 ] && [ "$OPT_NO_START" -eq 0 ]; then
-                case " $PACKAGE_SELECTED_COMPONENTS " in
-                    *" journal "*|*" desktop "*|*" tmux "*) report_exit refusal user-session-required "run the installer as the person who will use solstone, or pass --no-start and set up services as that person" ;;
-                esac
+            if [ "$(id -u)" -eq 0 ]; then
+                for root_pkg_c in $PACKAGE_SELECTED_COMPONENTS; do
+                    case "$root_pkg_c" in
+                        journal|desktop|tmux)
+                            [ "$(component_no_start "$root_pkg_c")" -eq 1 ] \
+                                || report_exit refusal user-session-required "run the installer as the person who will use solstone, or pass --no-start and set up services as that person"
+                            ;;
+                    esac
+                done
             fi
         fi
     fi
@@ -7299,6 +8124,10 @@ main() {
     esac
 
     # 14. Perform installation
+    if [ "$PQ_ACTIVE" -eq 1 ]; then
+        [ -z "$TREE_SELECTED_COMPONENTS" ] || preverify_pq_tree_components "$TREE_SELECTED_COMPONENTS"
+        [ -z "$PACKAGE_SELECTED_COMPONENTS" ] || preverify_pq_package_components "$PACKAGE_SELECTED_COMPONENTS"
+    fi
     SELECTED_COMPONENTS="$TREE_SELECTED_COMPONENTS"
     if [ -n "$SELECTED_COMPONENTS" ]; then
         run_tree_install
@@ -7306,6 +8135,9 @@ main() {
     SELECTED_COMPONENTS="$PACKAGE_SELECTED_COMPONENTS"
     if [ -n "$SELECTED_COMPONENTS" ]; then
         run_package_install
+    fi
+    if [ -n "$TREE_SELECTED_COMPONENTS" ] && [ -n "$PACKAGE_SELECTED_COMPONENTS" ]; then
+        finalize_tree_receipt_complete
     fi
     SELECTED_COMPONENTS="$requested_components"
 
