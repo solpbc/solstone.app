@@ -4,19 +4,39 @@ import { CATALOGS } from './generated/esm/account/catalogs.mjs';
 const SOURCE_LOCALE = 'en-US';
 const PACKAGED = Object.keys(CATALOGS);
 
-function resolveActiveLocale() {
-  const requested = typeof process !== 'undefined' ? process.env?.SOLSTONE_LOCALE : undefined;
-  if (requested) {
-    const lower = requested.trim().toLowerCase();
-    const exact = PACKAGED.find((loc) => loc.toLowerCase() === lower);
-    if (exact) return exact;
-    const primary = lower.split('-')[0];
-    const byPrimary = PACKAGED.find((loc) => loc.toLowerCase().split('-')[0] === primary);
-    if (byPrimary) return byPrimary;
+function matchPackagedLocale(rawTag, packaged) {
+  const normalized = rawTag.trim().replaceAll('_', '-').toLowerCase();
+  if (!normalized) return undefined;
+  const exact = packaged.find((loc) => loc.toLowerCase() === normalized);
+  if (exact) return exact;
+  const parts = normalized.split('-');
+  const primary = parts[0];
+  if (primary === 'zh') {
+    const sub = parts[1];
+    if (sub === undefined || sub === 'hans' || sub === 'cn' || sub === 'sg' || sub === 'my') {
+      return packaged.find((loc) => loc.toLowerCase() === 'zh-hans')
+        ?? packaged.find((loc) => loc.toLowerCase() === 'zh');
+    }
+    if (sub === 'hant' || sub === 'tw' || sub === 'hk' || sub === 'mo') {
+      return packaged.find((loc) => loc.toLowerCase() === 'zh-hant');
+    }
+    return undefined;
   }
-  const nonSource = PACKAGED.filter((loc) => loc !== SOURCE_LOCALE);
+  return packaged.find((loc) => loc.toLowerCase().split('-')[0] === primary);
+}
+
+export function resolveAccountLocale(requested, packaged = PACKAGED) {
+  if (requested && requested.trim()) {
+    return matchPackagedLocale(requested, packaged) ?? SOURCE_LOCALE;
+  }
+  const nonSource = packaged.filter((loc) => loc !== SOURCE_LOCALE);
   if (nonSource.length === 1) return nonSource[0];
   return SOURCE_LOCALE;
+}
+
+function resolveActiveLocale() {
+  const requested = typeof process !== 'undefined' ? process.env?.SOLSTONE_LOCALE : undefined;
+  return resolveAccountLocale(requested, PACKAGED);
 }
 
 const LOCALE = resolveActiveLocale();
