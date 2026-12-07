@@ -3106,7 +3106,7 @@ site.join.title = 共享记忆邀请 · solstone
 
 site.llms.docs = 文档
 
-site.llms.optional = 可选
+site.llms.optional = Optional
 
 site.llms.theprojectismaintainedbysolpbc = 这个项目由 { $slot-1 } 维护（{ $slot-2 } 一家 colorado public benefit corporation。其 articles of incorporation 中的数据约定，没有创始人的亲笔签名就不能修改，在创始人之后，这些文字只能变得更强，绝不会更弱。任何收购都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并承担保护不低于 Article 8 的约定。代码是开源的。
 
