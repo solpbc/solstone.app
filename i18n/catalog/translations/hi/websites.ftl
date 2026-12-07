@@ -3106,7 +3106,7 @@ site.join.title = साझा स्मृति का न्योता · s
 
 site.llms.docs = दस्तावेज़
 
-site.llms.optional = वैकल्पिक
+site.llms.optional = Optional
 
 site.llms.theprojectismaintainedbysolpbc = प्रोजेक्ट की देखरेख { $slot-1 } ({ $slot-2 } Colorado की एक public benefit corporation, करती है। उसके articles of incorporation में डेटा से जुड़ी बाध्यकारी शर्तें संस्थापक के व्यक्तिगत हस्ताक्षर के बिना नहीं बदल सकतीं। उनके बाद शर्तों की भाषा सिर्फ़ मज़बूत हो सकती है, कमज़ोर कभी नहीं। हर अधिग्रहण की शर्त है कि उत्तराधिकारी लगभग समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी तौर पर बाध्य हो और ऐसी शर्तें अपनाए जो Article 8 से कम सुरक्षा न दें। कोड ओपन सोर्स है।
 
