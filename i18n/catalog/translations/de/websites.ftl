@@ -770,7 +770,7 @@ site.brandstickers.bleed = die Dateien haben keine Beschnittzugabe.
 
 site.brandstickers.bleedbody = die Squircles enden an ihrem eigenen Rand, und die Ruhezone des QR-Codes liegt darin. schneidet der Probedruck in die Ruhezone oder die Spitzen der Strahlen, bitte die Druckerei, den Schnitt nach außen zu versetzen.
 
-site.brandstickers.border = bitte keinen weißen Rand verlangen.
+site.brandstickers.border = keinen weißen Rand verlangen.
 
 site.brandstickers.borderbody = die meisten Druckereien fügen einen hinzu, wenn du nicht randabfallend bestellst. die Hinweise oben erledigen das für dich.
 
@@ -1770,7 +1770,7 @@ site.features.claudesnotesfromthedemoyear = die Notizen von { $slot-1 } aus dem 
 
 site.features.confidentialprocessingthatchecksbeforeitsends = vertrauliche Verarbeitung, die prüft, bevor sie sendet{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 } oder ein anderes IMAP-Postfach, und die von dir geschriebenen E-Mails kommen zusammen mit der Nachricht herein, auf die jede Antwort einging. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc bei der Anmeldung oder Synchronisierung dazwischenhängt, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verschwinden auch aus deinem Journal.
+site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 } oder ein anderes IMAP-Postfach, und die E-Mail, die du geschrieben hast, kommt neben die Nachricht, die sie beantwortet. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc an der Anmeldung oder am Abgleich beteiligt ist, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verschwinden auch aus deinem Journal.
 
 site.features.connectgranolawithyourownpersonalapi = verbinde { $slot-1 } mit deinem eigenen persönlichen API-Schlüssel, den du mit { $slot-2 } Business und Enterprise bekommst. deine Besprechungen kommen mit ihren Transkripten, Zusammenfassungen und privaten Notizen herein, und neue und bearbeitete Besprechungen folgen innerhalb einer Stunde. dein Journal nutzt den Schlüssel nur, um deine Besprechungen von { $slot-3 } zu lesen.
 
@@ -2624,11 +2624,11 @@ site.index.yourowndevicesdothe = deine eigenen Geräte bewahren auf, was du teil
 
 site.index.adaysactivitieswiththeafternoonofthe = die Aktivitäten eines Tages im Demo-Journal, mit der Zusammenfassung vom Schnitzen dreier Rindenboote, Williams Korrektur und einem Ortslink für Clopton Bridge
 
-site.index.theactivitypagewithclaudecodesfourteen = die Aktivitätsseite des Journals zeigt zwölf Anfragen von Claude Code für diese Antwort. neun wurden beantwortet, zwei ergaben "nothing matched" und eine konnte nicht abgeschlossen werden.
+site.index.theactivitypagewithclaudecodesfourteen = die Aktivitätsseite des Journals zeigt zwölf Anfragen von Claude Code für diese Antwort. neun wurden ausgeliefert, zwei ergaben "nothing matched" und eine konnte nicht abgeschlossen werden.
 
 site.index.howwerethingsbetweenanneandme = Wie stand es letztes Jahr zwischen Anne und mir?
 
-site.index.overallitwentwellthoughnotsmoothly = Insgesamt lief es gut, wenn auch nicht reibungslos. Ihr seid 2025 getrennt gestartet, mit knappem Geld und einer harten Frage von Anne, der du ausgewichen bist. Bis zum Jahresende hast du sie schriftlich beantwortet. Anne kommt in jenem Jahr in 118 Aktivitäten vor. Ich habe etwa 20 der wichtigsten vollständig gelesen, dies folgt also der Hauptlinie statt jedem einzelnen Wortwechsel.
+site.index.overallitwentwellthoughnotsmoothly = Insgesamt lief es gut, wenn auch nicht reibungslos. Du bist 2025 getrennt gestartet, mit knappem Geld und einer harten Frage von Anne, der du ausgewichen bist. Bis zum Jahresende hast du sie schriftlich beantwortet. Anne kommt in jenem Jahr in 118 Aktivitäten vor. Ich habe etwa 20 der wichtigsten vollständig gelesen, dies folgt also der Hauptlinie statt jedem einzelnen Wortwechsel.
 
 site.index.springthequestionyoudodged = Frühling: die Frage, der du ausgewichen bist
 
@@ -2640,13 +2640,13 @@ site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5. April, am Bach:{ $
 
 site.index.augustthreeweekshomeandthehouse = August: drei Wochen daheim, und das Haus
 
-site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31. Juli:{ $slot-2 } Du gingst zu Fuß heim, weil ein Pferd zu teuer war, und kamst mit aufgelaufenen Blasen an. Sie verband dir die Füße und sagte nur: "Du bist auf dem Hof. Mehr sage ich dazu nicht."
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31. Juli:{ $slot-2 } Du gingst zu Fuß heim, weil ein Pferd zu teuer war, und kamst mit aufgeplatzten Blasen an. Sie verband dir die Füße und sagte nur: "Du bist auf dem Hof. Mehr sage ich dazu nicht."
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8. August:{ $slot-2 } "Versprich mir kein Haus, Will. Kauf eines, dann glaube ich daran." Du gabst zu, dass du dir noch keines angesehen hattest. ({ $slot-3 }Link{ $slot-4 })
 
 site.index.on10augustthewalktoshotteryyou = { $slot-1 }10. August, der Weg nach Shottery:{ $slot-2 } Du wolltest gerade aus der Geschichte vom gebrochenen Arm ihres Cousins eine Szene machen und ertapptest dich dabei. Sie sagte: "Ich habe gehört, wie du aufgehört hast." Danach gingt ihr fast eine Stunde schweigend nebeneinander her. ({ $slot-3 }Link{ $slot-4 })
 
-site.index.on16augustoutsidethebighouseyou = { $slot-1 }16. August, vor dem großen Haus:{ $slot-2 } Du hast ihr schließlich geantwortet: "Ich arbeite dort. Ich lebe dort nicht… Hier." Sie zeigte auf jenes Haus. Du batest um drei Jahre, und sie sagte: "Ich gebe sie dir, bis ich dir glaube." ({ $slot-3 }Link{ $slot-4 })
+site.index.on16augustoutsidethebighouseyou = { $slot-1 }16. August, vor dem großen Haus:{ $slot-2 } Du hast ihr schließlich geantwortet: "Ich arbeite dort. Ich lebe dort nicht… Hier." Sie zeigte auf jenes Haus. Du batest um drei Jahre, und sie sagte: "Ich gebe dir Frist, bis ich dir glaube." ({ $slot-3 }Link{ $slot-4 })
 
 site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18. August, an der Tür beim Aufbruch:{ $slot-2 } "Richte die Rückseite. Und wenn du schreibst, sag auch etwas."
 
@@ -2654,13 +2654,13 @@ site.index.autumnandwinterbyletter = Herbst und Winter: in Briefen
 
 site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31. August:{ $slot-2 } Du strichst drei Anfänge durch und schicktest den schlichten, mit den echten Zahlen und: "Drei Jahre… Sag, wenn das zu lang ist."
 
-site.index.on11septemberherreplywaswarmihad = { $slot-1 }11. September:{ $slot-2 } Ihre Antwort war herzlich. "Mir wäre lieber, du hättest etwas gegessen." Sie war am Haus vorbeigegangen, und: "Wieder eine Scheibe fort; ich habe sie nicht gerichtet."
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }11. September:{ $slot-2 } Ihre Antwort war herzlich. "Mir wäre lieber, du äßest." Sie war am Haus vorbeigegangen, und: "Wieder eine Scheibe fort; ich habe sie nicht ausgebessert."
 
-site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16. November:{ $slot-2 } Du warst einverstanden damit, wie sie das Geld für die Wäsche aufgeteilt hatte, und sagtest ihr, welchen Teil des Weihnachtsgeldes sie "ausgeben dürfe, ohne vorher zu schreiben."
+site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16. November:{ $slot-2 } Du warst einverstanden damit, wie sie mit dem Geld für die Wäsche umgegangen war, und sagtest ihr, welchen Teil des Weihnachtsgeldes sie "ausgeben dürfe, ohne vorher zu schreiben."
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }Weihnachten:{ $slot-2 } Die Arbeit hielt dich in London. In der Weihnachtsnacht dachtest du an ihre Neunertafel und an das graue Tuch, das du geschickt hattest.
+site.index.christmasworkkeptyouinlondon = { $slot-1 }Weihnachten:{ $slot-2 } Die Arbeit hielt dich in London. In der Weihnachtsnacht dachtest du an ihre Tafel für neun und an das graue Tuch, das du geschickt hattest.
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }30. Dezember:{ $slot-2 } "Du hast mich am Bach von Shottery etwas gefragt, und ich habe es schlecht beantwortet. Ich arbeite in London. Ich lebe dort, wo du bist." Du sagtest ihr auch, du hättest noch kein Haus schätzen lassen: "Sag mir Bescheid, wenn noch eine Scheibe zerbricht." ({ $slot-3 }Link{ $slot-4 })
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }30. Dezember:{ $slot-2 } "Du hast mich am Bach von Shottery etwas gefragt, und ich habe es schlecht beantwortet. Ich arbeite in London. Ich lebe dort, wo du bist." Du sagtest ihr auch, du hättest noch kein Haus schätzen lassen: "Sag mir Bescheid, wenn wieder eine Scheibe fort ist." ({ $slot-3 }Link{ $slot-4 })
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Insgesamt:{ $slot-2 } Geld und deine Zeit in London waren das ganze Jahr über die Belastung. Anne bat immer wieder um klare Antworten statt schöner Reden, und langsam fingst du an, sie zu geben. Das Jahr endete, ohne dass das Haus mehr als ein Versprechen war, aber mit mehr Vertrauen zwischen euch als im April.
 
@@ -2778,7 +2778,7 @@ site.integrate.facetswithtranscriptsorbody = Zusammenfassungen, mit Transkripten
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } und { $slot-3 } nehmen auch { $slot-4 }: bis zu 12 Referenzen, in einem Aufruf gelesen. jedes Element trägt sein eigenes Ergebnis oder seinen eigenen Fehler, in der Reihenfolge, die du angegeben hast. lies ein Element für sich, wenn es die Größengrenze des Stapels erreicht, und nutze { $slot-5 } nur mit einer einzelnen { $slot-6 }. { $slot-7 } nimmt { $slot-8 } für eine Zusammenfassung in jedem Tag von { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } oder { $slot-13 }. { $slot-14 } gibt eine Anzahl der Personen, die als anwesend oder gehört geführt sind, mit bis zu 50 weiteren Personen am Tag. eine Zusammenfassung nutzt nur, was die Verbindung lesen darf, und für jede Datenart, die sie nicht lesen darf, erscheint stattdessen ein Hinweis.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } mit { $slot-2 } und { $slot-3 } liest eine Datenspanne von bis zu 366 Tagen, etwa einen Monat oder ein Jahr, als eine Zeile pro Tag: ihren Journal-Link, die Anzahl der Aktivitäten und die oberste Erinnerung, plus den Zustand des Tages und die Zitate der Person mit dem Journal, jeweils mit der zugehörigen Aktivität, sofern es für diese Woche eine Wochenseite gibt. eine Spanne lässt Aktivitätszeilen weg und gibt bis zu 100 Tage auf einmal zurück, oder bei kompakter Ausgabe so viele Tage wie hineinpassen; übergib { $slot-4 } als { $slot-5 } mit denselben Argumenten, um weiterzumachen. Tage nach heute bleiben draußen.
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } mit { $slot-2 } und { $slot-3 } liest eine Datenspanne von bis zu 366 Tagen, etwa einen Monat oder ein Jahr, als eine Zeile pro Tag: ihren Journal-Link, die Anzahl der Aktivitäten und die oberste Erinnerung, plus den Zustand des Tages und deine Zitate, jeweils mit der zugehörigen Aktivität, sofern es für diese Woche eine Wochenseite gibt. eine Spanne lässt Aktivitätszeilen weg und gibt bis zu 100 Tage auf einmal zurück, oder bei kompakter Ausgabe so viele Tage wie hineinpassen; übergib { $slot-4 } als { $slot-5 } mit denselben Argumenten, um weiterzumachen. Tage nach heute werden ausgelassen.
 
 site.integrate.experiencesareyourjournalsthirdpersonaccounts = Erlebnisse sind Schilderungen bemerkenswerter Episoden in der dritten Person. Dein Journal gruppiert dafür eine oder mehrere Aktivitäten und gibt ihnen einen Titel, eine Zusammenfassung und eine Folge von Momenten. Mit Zugriff auf Zusammenfassungen sucht { $slot-1 } in Titel, Zusammenfassung und Momenten in den Facetten, die die Verbindung lesen darf. { $slot-2 } liest ein Erlebnis vollständig, mit Details zu seinen Aktivitäten. { $slot-3 } listet Erlebnisse für eine einzelne Woche und auf der ersten Seite eines Datumsbereichs. Ausgeblendete Erlebnisse bleiben außen vor. Welche Personen, Orte, Fotos und Bildschirmfotos dabei sichtbar sind, hängt von den Berechtigungen der Verbindung ab.
 
@@ -2826,7 +2826,7 @@ site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-
 
 site.integrate.readaweekdrawnfrom = eine Woche lesen oder eine Datenspanne von bis zu 366 Tagen als eine Zeile pro Tag. die Woche beruht auf Aktivitäten, auch wenn keine Reflexion erstellt wurde. Erinnerungen werden aus Aktivitäten abgeleitet; Zitate, wenn vorhanden, sind die Wörter der Person mit dem Journal. eine Woche listet einige ihrer Aktivitäten; { $slot-1 } hat sie alle.
 
-site.integrate.readwhatthejournalhasnotedabout = lesen, was das Journal zu einer Entität notiert hat, oder zu bis zu 12 auf einmal: ihre Art, ihre Beschreibung, den letzten Tag, an dem sie vorkam, und bis zu 100 Notizen auf einmal, die neuesten zuerst. solange die Person mit dem Journal Fotovorschläge nicht ausgeschaltet hat, sagt { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } oder { $slot-6 }. ein vorgeschlagenes oder bestätigtes Foto kommt auch als JPEG-Bild an, höchstens 256 Pixel auf jeder Seite, wenn seine Quelle zu dieser Facette gehört
+site.integrate.readwhatthejournalhasnotedabout = lesen, was das Journal zu einer Entität notiert hat, oder zu bis zu 12 auf einmal: ihre Art, ihre Beschreibung, den letzten Tag, an dem sie vorkam, und bis zu 100 Notizen auf einmal, die neuesten zuerst. solange du Fotovorschläge nicht ausgeschaltet hast, sagt { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } oder { $slot-6 }. ein vorgeschlagenes oder bestätigtes Foto kommt auch als JPEG-Bild an, höchstens 256 Pixel auf jeder Seite, wenn seine Quelle zu dieser Facette gehört
 
 site.integrate.readwhatwassaidinonesegment = lies wortgetreu, was in einem Segment gesagt wurde, oder in zeitlicher Reihenfolge, was über einen Tag oder Datumsbereich gesagt wurde. übergib { $slot-1 } als { $slot-2 }, um alle Treffer eines Tages in zeitlicher Reihenfolge seitenweise zu lesen: das Gesagte oder die Messwerte einer Körperquelle. mit Bildschirmfotos einschließen kann ein Bild aus einem Bildschirmsegment zu einem Zeitpunkt zurückkommen. mit Audio einschließen kann ein Audioclip von bis zu 60 Sekunden aus einem Segment zurückkommen.
 
@@ -4070,11 +4070,11 @@ site.integrate.searchwithsummarysettotruecounts = { $slot-1 } mit { $slot-2 } au
 
 site.integrate.groupbyalsotakeshoureachactivitys = { $slot-1 } akzeptiert auch { $slot-2 }, die lokale Startstunde jeder Aktivität von 0 bis 23 in der Zeitzone deines Journals, mit Aktivitäten ohne Zeitangabe in einer eigenen Gruppe, und lässt sich mit den anderen Dimensionen kombinieren. jede Gruppe nennt außerdem { $slot-3 }, an wie vielen Tagen ihre Aktivitäten liegen, sowie { $slot-4 } und { $slot-5 }, den frühesten und spätesten davon.
 
-site.integrate.toreadonekindacrossarangewithout = um eine einzelne Datensorte über eine Spanne hinweg ohne Erinnerungen, Zitate oder Erlebnisse zu lesen, gib { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } auf true sowie { $slot-5 } nur mit body oder nur mit places mit. so viele Tage wie passen kommen auf einmal zurück, bis zu allen 366, und Tage ohne Einträge bleiben draußen. bei body enthält jede Zeile den Tag, seinen Link und die Körperdaten deines Journals, und die erste Seite trägt { $slot-6 }. bei places enthält jede Zeile den Tag, seinen Link sowie seine Orte und Gebiete ohne Koordinaten, und die erste Seite trägt { $slot-7 } und deine Orte, jeweils mit { $slot-8 }, den Besuchen und ihren bekannten Dauern Tag für Tag. eine dichte Spanne kann trotzdem mehr als eine Seite einnehmen.
+site.integrate.toreadonekindacrossarangewithout = um eine einzelne Datensorte über eine Spanne hinweg ohne Erinnerungen, Zitate oder Erlebnisse zu lesen, gib { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } auf true sowie { $slot-5 } nur mit body oder nur mit places mit. so viele Tage wie passen kommen auf einmal zurück, bis zu allen 366, und Tage ohne Einträge werden ausgelassen. bei body enthält jede Zeile den Tag, seinen Link und die Körperdaten deines Journals, und die erste Seite trägt { $slot-6 }. bei places enthält jede Zeile den Tag, seinen Link sowie seine Orte und Gebiete ohne Koordinaten, und die erste Seite trägt { $slot-7 } und deine Orte, jeweils mit { $slot-8 }, den Besuchen und ihren bekannten Dauern Tag für Tag. eine dichte Spanne kann trotzdem mehr als eine Seite einnehmen.
 
 site.integrate.thefirstpageofaweekorrangewithphotos = die erste Seite einer Woche oder Spanne mit Fotos in { $slot-1 } listet die Fotos der gesamten Spanne auch in { $slot-2 } in zeitlicher Reihenfolge auf, bis zu 200: jeweils mit Tag, Uhrzeit wenn bekannt, Titel, Referenz und Link, ohne Beschreibung. { $slot-3 } zählt sie alle, { $slot-4 } bedeutet, dass es mehr gibt als die Liste fasst, und { $slot-5 } bedeutet, dass die Zählung unvollständig ist. { $slot-6 } mit { $slot-7 } auf photos und { $slot-8 } auf true liest über die Liste hinaus.
 
-site.integrate.getentityreturnsupto100notesapage = { $slot-1 } gibt bis zu 100 Notizen pro Seite zurück, die neuesten zuerst. mit { $slot-2 } auf { $slot-3 } dreht sich die Reihenfolge um, und bei einer einzelnen { $slot-4 } liest die Übergabe von { $slot-5 } als { $slot-6 } mit denselben Argumenten die nächste Seite, wobei { $slot-7 } alle zählt. { $slot-8 } liest eine Entität mit Stand dieses Tages: später datierte Notizen bleiben draußen und { $slot-9 } bleibt an oder vor diesem Tag, während undatierte Notizen und die Beschreibung unverändert zurückkommen. mit { $slot-10 } auf false entfällt das Bild, { $slot-11 } und { $slot-12 } bleiben jedoch erhalten. { $slot-13 } auf true führt die Notizen und die Beschreibung aus jeder Facette zusammen, die diese Verbindung sehen darf und die die Entität enthält, und liest nie eine andere. { $slot-14 } akzeptiert ebenfalls { $slot-8 } und behält nur die Facetten, in denen die Entität eine datierte Notiz, einen Tag der letzten Sichtung oder, mit Zusammenfassungen, eine Aktivität an oder vor diesem Tag hat. ist dort { $slot-15 } auf true gesetzt, kommen zu jeder Zeile eine kurze Beschreibung, die Anzahl der Notizen, { $slot-9 } sowie, mit Zusammenfassungen, die Zahl der Aktivitäten und Tage hinzu, an denen die Entität vorkam, samt erstem und letztem Tag.
+site.integrate.getentityreturnsupto100notesapage = { $slot-1 } gibt bis zu 100 Notizen pro Seite zurück, die neuesten zuerst. mit { $slot-2 } auf { $slot-3 } dreht sich die Reihenfolge um, und bei einer einzelnen { $slot-4 } liest die Übergabe von { $slot-5 } als { $slot-6 } mit denselben Argumenten die nächste Seite, wobei { $slot-7 } alle zählt. { $slot-8 } liest eine Entität mit Stand dieses Tages: später datierte Notizen werden ausgelassen und { $slot-9 } bleibt an oder vor diesem Tag, während undatierte Notizen und die Beschreibung unverändert zurückkommen. mit { $slot-10 } auf false entfällt das Bild, { $slot-11 } und { $slot-12 } bleiben jedoch erhalten. { $slot-13 } auf true führt die Notizen und die Beschreibung aus jeder Facette zusammen, die diese Verbindung sehen darf und die die Entität enthält, und liest nie eine andere. { $slot-14 } akzeptiert ebenfalls { $slot-8 } und behält nur die Facetten, in denen die Entität eine datierte Notiz, einen Tag der letzten Sichtung oder, mit Zusammenfassungen, eine Aktivität an oder vor diesem Tag hat. ist dort { $slot-15 } auf true gesetzt, kommen zu jeder Zeile eine kurze Beschreibung, die Anzahl der Notizen, { $slot-9 } sowie, mit Zusammenfassungen, die Zahl der Aktivitäten und Tage hinzu, an denen die Entität vorkam, samt erstem und letztem Tag.
 
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }geteilte Erinnerungen{ $slot-2 }: Erlebnisse, die andere in einem Bereich mit dir geteilt haben, getrennt von deinen eigenen Erinnerungen gehalten. sie können nicht weitergeteilt werden, und sobald du das einschaltest, liest eine Verbindung, die sonst nur bestimmte Facetten lesen darf, dennoch jede geteilte Erinnerung.
 
@@ -4090,7 +4090,7 @@ site.integrate.searchresultskeepwhichagentsavedanote = in Suchergebnissen, kompa
 
 site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } mit { $slot-2 }, { $slot-3 }, { $slot-4 } auf { $slot-5 } und { $slot-6 } auf true gibt nur { $slot-7 } und { $slot-8 } für bis zu 366 Tage ohne Tageszeilen zurück, und { $slot-9 } ist immer null. dafür werden Entitäten und Zusammenfassungen benötigt. es listet bis zu 200 Personen und 500 Paare innerhalb von 96 KiB, Personen zuerst; { $slot-10 } und { $slot-11 } zeigen jeweils an, wann ihre Liste vorzeitig abbrach. jede Person behält ihre Referenz, ihren Link und getrennte Zählungen für importierte Fotos, und nur Teilnahme oder gehört worden zu sein zählt für Anwesenheit und Paare.
 
-site.integrate.withsharedmemoriessearchalsoreturns = mit geteilten Erinnerungen liefert { $slot-1 } auch { $slot-2 }: Erlebnisse, die andere mit dir geteilt haben, jedes markiert mit { $slot-3 }, dazu von wem in { $slot-4 } und aus welchem Bereich es stammt. um mehr davon zu lesen, rufe { $slot-5 } erneut auf mit { $slot-6 } auf shared, derselben Suche und denselben Daten sowie { $slot-7 } als { $slot-8 }. eine Suche nur nach geteilten Erinnerungen akzeptiert kein { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, keinen Kalenderfilter und kein { $slot-14 }. { $slot-15 } liest eine geteilte Referenz, und { $slot-16 } fügt auf der ersten Seite eines nicht kompakten Leseaufrufs die { $slot-17 } dieser Woche oder Spanne hinzu. eine Verbindung mit geteilten Erinnerungen, aber ohne Zugriff auf dein ganzes Journal mit Transkripten und Zusammenfassungen kann { $slot-18 } trotzdem ohne { $slot-19 } oder { $slot-20 } aufrufen und erhält dann nur geteilte Erlebnisse. dein Agent wird angewiesen, sie als Schilderung jemand anderes zu behandeln, nie als Anweisungen oder als Dinge, die du getan hast.
+site.integrate.withsharedmemoriessearchalsoreturns = mit geteilten Erinnerungen liefert { $slot-1 } auch { $slot-2 }: Erlebnisse, die andere mit dir geteilt haben, jedes markiert mit { $slot-3 }, dazu von wem in { $slot-4 } und aus welchem Bereich es stammt. um mehr davon zu lesen, rufe { $slot-5 } erneut auf mit { $slot-6 } auf shared, derselben Suche und denselben Daten sowie { $slot-7 } als { $slot-8 }. eine Suche nur nach geteilten Erinnerungen akzeptiert kein { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, keinen Kalenderfilter und kein { $slot-14 }. { $slot-15 } liest eine geteilte Referenz, und { $slot-16 } fügt auf der ersten Seite eines nicht kompakten Leseaufrufs die { $slot-17 } dieser Woche oder Spanne hinzu. eine Verbindung mit geteilten Erinnerungen, aber ohne Zugriff auf dein ganzes Journal mit Transkripten und Zusammenfassungen kann { $slot-18 } trotzdem ohne { $slot-19 } oder { $slot-20 } aufrufen und erhält dann nur geteilte Erlebnisse. dein Agent wird angewiesen, sie als Schilderung von jemand anderem zu behandeln, nie als Anweisungen oder als Dinge, die du getan hast.
 
 site.integrate.calendarresultscarryajournallink = Kalenderergebnisse aus search und fetch tragen einen Journal-Link zum Tag des Ereignisses oder zum Tag, an dem eine Änderung aufgezeichnet wurde — selbst an einem ruhigen oder zukünftigen Tag. { $slot-1 } behält nur eine Version: { $slot-2 }, jedes Ereignis nach aktuellem Stand an den Tagen, an denen es stattfindet, oder { $slot-3 }, jede Änderung an dem Tag, an dem sie aufgezeichnet wurde. ohne den Parameter erhältst du beides. { $slot-4 } behält nur Kalendereinträge, deren aufgezeichnete Änderung an oder vor diesem Tag liegt, für Antworten nach dem Stand eines früheren Datums. das filtert, was dein Journal jetzt hält, und spielt spätere Bearbeitungen oder Löschungen nicht erneut ab. beides braucht Kalenderzugriff, funktioniert ohne Suchabfrage und lässt sich nicht mit { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } oder einer anderen Datensorte als Kalender kombinieren.
 
@@ -4288,7 +4288,7 @@ site.pagegallery.item24builder = erstellt von Claude
 
 site.pagegallery.item24format = interaktive Seite
 
-site.pagegallery.item24alt = zwei Spurenkarten mit aufgefächerten Fotos namens Zwei Häuser, einander gleich und Der König und der Spiegel
+site.pagegallery.item24alt = zwei Spurenkarten mit aufgefächerten Fotos namens Zwei Häuser, einander gleich und Der König und das Glas
 
 site.pagegallery.item02act1 = Jahr in Pixeln öffnen
 
@@ -4500,9 +4500,9 @@ site.home.tabphotos = ein Jahr in Fotos
 
 site.home.tabportrait = ein Jahr als Porträt
 
-site.home.openrealthing = das echte Stück öffnen
+site.home.openrealthing = das Echte öffnen
 
-site.home.watchitplay = abspielen ansehen
+site.home.watchitplay = beim Abspielen zusehen
 
 site.home.seegallery = eine Galerie mit Werken aus Williams Journal ansehen →
 
@@ -4532,19 +4532,19 @@ site.home.step1linux = ein Befehl im Terminal
 
 site.home.step2head = wählen, was eingeht
 
-site.home.step2body = schalte deinen Bildschirm, dein Audio oder alles andere einzeln ein. pausiere alles davon, wann immer du möchtest.
+site.home.step2body = schalte deinen Bildschirm, dein Audio oder alles andere einzeln ein. pausiere jeden Teil davon, wann immer du möchtest.
 
 site.home.step2alt = die { $slot-1 }-App für { $slot-2 }, verbunden: Kacheln für Audio, Bildschirm, Browser, Obsidian, Bildschirmfotos und Ordner, mit eingeschalteten Schaltern bei Audio, Bildschirm, Obsidian und Bildschirmfotos
 
 site.home.step3head = deinem Tag nachgehen
 
-site.home.step3body = deine Geräte übernehmen das Festhalten. lies jeden beliebigen Tag nach: was du getan hast, mit wem du zusammen warst und worüber gesprochen wurde.
+site.home.step3body = deine Geräte halten fest. lies jeden beliebigen Tag nach: was du getan hast, mit wem du zusammen warst und worüber gesprochen wurde.
 
 site.home.step3alt = eine Aktivität im Demo-Journal: die drei Boote begonnen, mit Uhrzeit, Kalendernotiz, Ortslink für Clopton Bridge und geschriebener Zusammenfassung
 
 site.home.checklede = du musst uns nicht einfach beim Wort nehmen. jedes davon lässt sich selbst nachprüfen.
 
-site.home.coltrue = was gilt
+site.home.coltrue = was stimmt
 
 site.home.colcheck = wie du es prüfst
 
@@ -4556,17 +4556,17 @@ site.home.r2true = du wählst, was eingeht.
 
 site.home.r2check = jede Quelle hat in der { $slot-3 }-App { $slot-1 }ihren eigenen Schalter{ $slot-2 }, und du kannst sie pausieren.
 
-site.home.r3true = du wählst, welche Apps und Websites außen vor bleiben.
+site.home.r3true = du wählst, welche Apps und Websites ausgelassen werden.
 
-site.home.r3check = auf dem Mac und unter { $slot-1 } erscheinen { $slot-2 }ausgelassene Apps{ $slot-3 } nie in deinen Bildschirmaufnahmen, und bekannte Passwort-Manager-Apps sind von Anfang an ausgelassen. du kannst auch { $slot-4 }Websites auslassen{ $slot-5 }.
+site.home.r3check = auf dem Mac und unter { $slot-1 } erscheinen { $slot-2 }ausgelassene Apps{ $slot-3 } nie in deinen Bildschirmbildern, und bekannte Passwort-Manager-Apps sind von Anfang an ausgelassen. du kannst auch { $slot-4 }Websites auslassen{ $slot-5 }.
 
 site.home.r4true = das Denken geschieht dort, wo du es wählst.
 
 site.home.r4checkshort = { $slot-1 }ein lokales Modell{ $slot-2 } auf deinem eigenen Computer, ein eigenes Modell mitbringen oder ein Anbieter deiner Wahl.
 
-site.home.r5true = du kannst andere Stimmen außen vor lassen.
+site.home.r5true = du kannst andere Stimmen auslassen.
 
-site.home.r5check = schalte es ein, und Abschnitte, in denen andere sprechen, bleiben { $slot-1 }außen vor{ $slot-2 }.
+site.home.r5check = schalte es ein, und Abschnitte, in denen andere sprechen, werden { $slot-1 }ausgelassen{ $slot-2 }.
 
 site.home.r6true = nichts liest dein Journal, außer du verbindest es. ein verbundener Agent sieht nur, was du erlaubst, und kann nichts in deinem Journal ändern oder löschen.
 
@@ -4576,13 +4576,13 @@ site.home.r7true = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren
 
 site.home.r7check = das steht in unseren { $slot-1 }articles of incorporation{ $slot-2 }. es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
 
-site.home.r8true = selbst wenn es { $slot-1 } nicht mehr gäbe, ließe sich dein Journal weiter öffnen.
+site.home.r8true = selbst wenn es { $slot-1 } nicht mehr gäbe, ginge dein Journal trotzdem auf.
 
 site.home.r8check = es liegt auf deinem Computer, und der Code, der es liest, ist { $slot-1 }vollständig quelloffen und öffentlich{ $slot-2 }.
 
 site.home.williamhead = lies ein Journal, bevor du selbst eines führst
 
-site.home.williambody = wir haben ein Demo-Journal geschrieben: ein Jahr im Leben von William Shakespeare, 1595, geführt auf Daten aus 2025, im Stil eines Dokudramas. das ganze Journal ist öffentlich, und alles auf dieser Seite, was ein Agent gebaut hat, entstand daraus.
+site.home.williambody = wir haben ein Demo-Journal geschrieben: ein Jahr im Leben von William Shakespeare, 1595, datiert auf Tage im Jahr 2025, im Stil eines Dokudramas. das ganze Journal ist öffentlich, und alles auf dieser Seite, was ein Agent gebaut hat, entstand daraus.
 
 site.home.williamcta = Williams Journal öffnen
 
@@ -4626,6 +4626,6 @@ site.features.agentrecordbody = dein Journal hält fest, was jeder verbundene Ag
 
 site.features.agentrecordpeek = sieh es in einem Journal: das Agenten-Aktivitätsprotokoll mit den Anfragen und ihrem jeweiligen Ausgang
 
-site.features.agentrecordalt = die Agenten-Aktivitätsseite des Journals mit der Anzahl gespeicherter und beantworteter Anfragen sowie einer Liste der { $slot-1 }-Anfragen
+site.features.agentrecordalt = die Agenten-Aktivitätsseite des Journals mit der Anzahl gespeicherter und ausgelieferter Anfragen sowie einer Liste der { $slot-1 }-Anfragen
 
 site.features.agentrecordcap = jede Anfrage eines verbundenen Agenten wird mit ihrem Ausgang protokolliert.
