@@ -2317,4 +2317,4 @@ account.transparency.yoursupportpage = 你的支持页面
 account.transparency.yoursupportrequestsareheldbythesupportservicew = 你的支持请求由支持服务保有，该服务由 { $slot-1 } 另行运行，并显示在
 
 account.withdrawal.back = 返回
-account.portal.english.notice = 条款、隐私政策以及结账、取消订阅和撤回步骤为英语。如果你有问题，请在 support.solstone.app 提问。
+account.portal.english.notice = 条款、隐私政策以及结账、取消订阅和撤回步骤为英语。如果你有问题，在 support.solstone.app 提问。
