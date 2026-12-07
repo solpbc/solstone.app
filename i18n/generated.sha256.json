@@ -3867,9 +3867,9 @@
   "catalog/translations/th/websites.ftl": "a2e009cbbeb1ea00a642689262d6801a63ea29c22dcfe4f44140a6f7850c66c0",
   "catalog/translations/zh-Hans/portal-small.ftl": "10304ef26c108053ee087188ce57cc15c486265379fba4feb5826556d233b4f0",
   "catalog/translations/zh-Hans/websites.ftl": "94f55df5530e3aae7e1f2b0b5f20b70bb32f1f11730fd6e1cff73648547bf46d",
-  "compiler.json": "b0a86baf3e3b0fab30cb127ca757c52710b32d9aa3b5f4cfdb75618ae8214447",
-  "generated/esm/account/api.mjs": "b144e625a2a13168caf0d8f0d833ee379ff21e80d700b6499d76aa07c74692bd",
-  "generated/esm/account/catalogs.mjs": "298c886533fac8eb052258c2fe43bd2a5decbc6538f001eaf4b3469fe3373484",
+  "compiler.json": "ecc1184a5163b46c7b549a3f54a3813bb50948412b8e196eb92120c0f769ecd8",
+  "generated/esm/account/api.mjs": "23850477708f7736987daab106f31ec623011a110dbb54d6247517666f1412f7",
+  "generated/esm/account/catalogs.mjs": "86693fd5f15263dcd48dad7cb46fa373d3d5760d7911b4d8f72531f98db0f41b",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
   "generated/esm/vendor/fluent-bundle/VERSION": "f5e9382967c9833066a55808829f3750fc8e1181b170cafd222c37048bb49a77",
   "generated/esm/vendor/fluent-bundle/ast.d.ts": "45d3d5cdac629749c44d3107cc0ff9c1f3e186e2bb2c99014f8d1fe62e520e07",
@@ -3891,6 +3891,6 @@
   "generated/esm/vendor/fluent-bundle/scope.js": "023337744d4d8812536d7c927d08f2af165959169c39c2c50c87f873cdebd95f",
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
-  "generated/esm/website/api.mjs": "a380a80390849e2342dc6e4b624c74e56366fe2e6ba7cf3060dbf1a17602fdd7",
-  "generated/esm/website/catalogs.mjs": "6049b8f10beada04f7542580cf3817bbfc82413b3050aee828b36a811547d1de"
+  "generated/esm/website/api.mjs": "025bf31f1644b0dce1f9b9d5fd1728e9614f29559743608aacf888418f0be5a4",
+  "generated/esm/website/catalogs.mjs": "57894112c71faf16da31945b95de5a5f5c4ae4eab87567432abd630822eb04de"
 }
