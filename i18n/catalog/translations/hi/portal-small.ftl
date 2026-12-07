@@ -945,7 +945,7 @@ account.portal.newest = सबसे नए
 
 account.portal.no = नहीं
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = न एनालिटिक्स, न व्यवहार संबंधी डेटा, न तीसरे पक्ष की ट्रैकिंग। यह सिर्फ़ वादा नहीं, एक संरचनात्मक प्रतिबद्धता है। इसका आधार है
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = no analytics, no behavioral data, no third-party tracking: that isn't a promise, it's a structural commitment under
 
 account.portal.noticeversion = नोटिस का वर्शन
 
