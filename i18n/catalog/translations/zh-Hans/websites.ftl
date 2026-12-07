@@ -810,7 +810,7 @@ site.brandstickers.lockupline = 标志在 { $slot-1 } 上方，方便大家知�
 
 site.brandstickers.lockupname = 标志与名称的锁定组合，透明
 
-site.brandstickers.lockupnote = 透明贴纸，请沿着标志和文字的整体外轮廓模切为一整片，不要逐个字母单独切割。请在整个图案下方印一层白墨，让金色和橙色在任何表面上都保持饱满。如果透明材质无法印白墨，直接不铺白墨印刷并在样张上注明。
+site.brandstickers.lockupnote = 透明贴纸，沿着标志和文字的整体外轮廓模切为一整片，不要逐个字母单独切割。请在整个图案下方印一层白墨，让金色和橙色在任何表面上都保持饱满。如果透明材质无法印白墨，直接不铺白墨印刷并在样张上注明。
 
 site.brandstickers.lockupspec = 3 英寸高 · 透明乙烯基 · 整片模切
 
@@ -820,7 +820,7 @@ site.brandstickers.lockupwhiteline = 纯白色，适合深色表面。
 
 site.brandstickers.lockupwhitename = 标志与名称的锁定组合，白色
 
-site.brandstickers.lockupwhitenote = 透明贴纸，请沿着标志和文字的整体外轮廓模切为一整片，不要逐个字母单独切割。图稿为纯白色，请用白墨印刷。
+site.brandstickers.lockupwhitenote = 透明贴纸，沿着标志和文字的整体外轮廓模切为一整片，不要逐个字母单独切割。图稿为纯白色，请用白墨印刷。
 
 site.brandstickers.logoalt = 透明乙烯基上的 { $slot-1 } 标志贴纸
 
@@ -1676,9 +1676,9 @@ site.features.afteracorrectionthesummaryrewrittenand = 一次更正之后：摘�
 
 site.features.afteryourandroidphonerestartsthesolstone = 你的 { $slot-1 } 手机重启之后，{ $slot-2 } 应用会等你轻点它的通知。手机备份，以及换到新手机，都带不走还没到达你的 journal 的内容。
 
-site.features.agentrecordalt = journal 的智能体活动页，显示已保存和已处理的请求计数以及 { $slot-1 } 请求列表
+site.features.agentrecordalt = journal 的智能体活动页，显示已保存和已应答的请求计数以及 { $slot-1 } 请求列表
 
-site.features.agentrecordbody = 你的 journal 会记录每个已连接的智能体请求过什么、每次请求如何结束，而不复制放行的内容。
+site.features.agentrecordbody = 你的 journal 会记录每个已连接的智能体请求过什么、每次请求如何结束，而不复制交出的内容。
 
 site.features.agentrecordcap = 来自已连接智能体的每一次请求都会连同其结束方式一起记录下来。
 
@@ -1738,11 +1738,11 @@ site.features.applehealthouraandstravashownas = Apple Health、Oura、{ $slot-1 
 
 site.features.appsoutalt = 用于 { $slot-2 } 的 { $slot-1 } 应用中的隐私设置：显示设为英文的 Edge 和 Firefox 隐私窗口设置、默认排除的密码管理器应用，以及窗口标题关键词
 
-site.features.appsoutcap = 常见密码管理器应用默认一开始就被排除；还可添加任意运行中的应用或窗口标题关键词。
+site.features.appsoutcap = 常见密码管理器应用一开始就被排除；还可添加任意运行中的应用或窗口标题关键词。
 
 site.features.appsoutpeek = 在应用里看看：用于 { $slot-2 } 的 { $slot-1 } 应用中的排除应用设置
 
-site.features.arecordingstaysonyourwristuntil = 在你的 apple watch、android 手表或 Garmin 手表上开始一次记录，说过的话就会通过你的手机进入你的 journal（Garmin 目前支持 android 手机）。每款手表应用都力求轻量，尽量只做必要的事。录音文件会留在手表上，直到{ $slot-1 }你的手机确认已经收到并保留了它{ $slot-2 }。
+site.features.arecordingstaysonyourwristuntil = 在你的 apple watch、android 手表或 Garmin 手表上开始一次会话，说过的话就会通过你的手机进入你的 journal（Garmin 目前支持 android 手机）。每款手表应用都力求轻量，尽量只做必要的事。录音文件会留在手表上，直到{ $slot-1 }你的手机确认已经收到它{ $slot-2 }。
 
 site.features.asearchforromeo272matchesacross = 搜索 Romeo，可以在演示 journal 里不同日期间找到匹配结果。
 
@@ -2154,7 +2154,7 @@ site.features.yoursleepstepsandworkoutsasthey = 你的睡眠、步数和体能�
 
 site.features.yourterminalastext = 你的终端，作为文本{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = 记录话语的轻量手表应用{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = 用于说过的话的轻量手表应用{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = 项能力
 
@@ -2588,7 +2588,7 @@ site.featuresevidence.yourcorrectionyou = 你的更正{ $slot-1 }你{ $slot-2 }
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = 你的 journal 会分别保存音频、从中识别出的内容、摘要和你的更正。对当天内容的解读会补充记忆，但不会改写原话。{ $slot-1 }更正{ $slot-2 }由你作出，也可以撤回。
 
-site.home.altday = 星期二，天亮之前：蜡烛照亮的房间之上，展现威廉 journal 里某一天的手绘日志页
+site.home.altday = 星期二，天亮之前：威廉 journal 里某一天的插图日记页，叠在蜡烛照亮的房间之上
 
 site.home.altpeople = 2025 年我共度时光的人：围绕着 journal 拥有者排列的人物肖像与姓名星图
 
@@ -2596,7 +2596,7 @@ site.home.altphotos = 2025 照片年度回顾：威廉 journal 里的一张照�
 
 site.home.altplaces = 2025 年我去过的地方：深色地图，展示 Stratford-upon-Avon 与伦敦之间的行程、照片图钉和全年时间线
 
-site.home.altportrait = 你不愿粉饰的一年：清晨微光下书桌与霜花窗前的威廉画像，根据他的 journal 绘制
+site.home.altportrait = 你不愿改好的一年：清晨微光下书桌与霜花窗前的威廉画像，根据他的 journal 绘制
 
 site.home.altweek = Apart, Not Untied：威廉 journal 里十月某一周摊开的双页书稿
 
@@ -2608,7 +2608,7 @@ site.home.closelede = 免费且开源，就在你自己的电脑上。
 
 site.home.colcheck = 如何验证
 
-site.home.coltrue = 事实如此
+site.home.coltrue = 事实
 
 site.home.itwritesitself = 它会自己写下来
 
@@ -2624,7 +2624,7 @@ site.home.r1check = { $slot-1 }打开那个文件夹{ $slot-2 }。你可以备�
 
 site.home.r1true = 你的 journal 就是你自己的磁盘上的一个文件夹，采用开放格式。
 
-site.home.r2check = 每个来源在 { $slot-3 } 应用里都有{ $slot-1 }自己的开关{ $slot-2 }，你也可以随时暂停。
+site.home.r2check = 每个来源在 { $slot-3 } 应用里都有{ $slot-1 }自己的开关{ $slot-2 }，你也可以暂停它。
 
 site.home.r2true = 收进什么，由你选择。
 
@@ -2674,7 +2674,7 @@ site.home.step2head = 选择收进什么
 
 site.home.step3alt = 演示 journal 中的一项活动：Started the three boats，带有时间、日历备注、Clopton Bridge 的地点链接，以及写下的摘要
 
-site.home.step3body = 你自己的设备负责留存。回看任何一天：你做了什么、和谁在一起、聊过什么。
+site.home.step3body = 你的设备负责留着。回看任何一天：你做了什么、和谁在一起、聊过什么。
 
 site.home.step3head = 照常度过你的每一天
 
@@ -2698,7 +2698,7 @@ site.home.williambody = 我们写了一份演示 journal：威廉·莎士比亚�
 
 site.home.williamcta = 打开威廉的 journal
 
-site.home.williamhead = 在自己记录之前，先读一份 journal
+site.home.williamhead = 先读一份 journal，再留一份自己的
 
 site.index.adaysactivitieswiththeafternoonofthe = 演示 journal 里的一天活动，带有削三艘树皮船的摘要、威廉的更正，以及 Clopton Bridge 的地点链接
 
@@ -2710,13 +2710,13 @@ site.index.applewatch = { $slot-1 }
 
 site.index.augustthreeweekshomeandthehouse = 八月：在家三周，与那座房子
 
-site.index.autumnandwinterbyletter = 秋冬两季：鸿雁传书
+site.index.autumnandwinterbyletter = 秋冬：靠书信
 
 site.index.awatercolorportraitofjeremie = jeremie miller 的水彩肖像，微笑着，戴着白色眼镜
 
 site.index.checkitsours = 验证是否来自我们
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }圣诞节：{ $slot-2 }工作把你留在了伦敦。圣诞夜里，你想起了她准备的九人份餐桌，还有你寄去的那条灰色头巾。
+site.index.christmasworkkeptyouinlondon = { $slot-1 }圣诞节：{ $slot-2 }工作把你留在了伦敦。圣诞夜里，你想起了她那一桌九个人，还有你寄去的那条灰色头巾。
 
 site.index.howwerethingsbetweenanneandme = 去年 Anne 和我之间怎么样？
 
@@ -2738,27 +2738,27 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }你的智能体
 
 site.index.nextpart = 下一部分
 
-site.index.on10augustthewalktoshotteryyou = { $slot-1 }8月10日，去往 Shottery 的路上：{ $slot-2 }你差点把她表亲摔断胳膊的事写成一段戏，随即打住了。她说：“我听出你停下了。”之后你们一路走了将近一个小时，没怎么说话。（{ $slot-3 }链接{ $slot-4 }）
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }8月10日，去往 Shottery 的路上：{ $slot-2 }你开始把她表亲断了胳膊的事写成一段戏，随即自己停住了。她说：“我听见你停下了。”之后你们走了将近一个小时，没有说话。（{ $slot-3 }链接{ $slot-4 }）
 
-site.index.on11septemberherreplywaswarmihad = { $slot-1 }9月11日：{ $slot-2 }她的回信很温和。“我宁愿你好好吃顿饭。”她从那座房子旁走过，写道：“又碎了一块窗玻璃，我没有去修。”
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }9月11日：{ $slot-2 }她的回信很温和。“我宁愿你吃了。”她从那座房子旁走过，写道：“又少了一块窗玻璃，我没有修。”
 
-site.index.on16augustoutsidethebighouseyou = { $slot-1 }8月16日，在大房子外面：{ $slot-2 }你终于回答了她：“我在那里干活。我不住在那里…就在这里。”她指了指那座房子。你向她要三年时间，她说：“我就给你，直到我相信你为止。”（{ $slot-3 }链接{ $slot-4 }）
+site.index.on16augustoutsidethebighouseyou = { $slot-1 }8月16日，在大房子外面：{ $slot-2 }你终于回答了她：“我在那里干活。我不住在那里…就在这里。”她指了指那座房子。你向她要三年时间，她说：“我就给到我相信你为止。”（{ $slot-3 }链接{ $slot-4 }）
 
 site.index.on16novemberyouagreedtohowshehad = { $slot-1 }11月16日：{ $slot-2 }你赞同她对洗衣钱的安排，并告诉她圣诞开销里哪一部分“只管花掉，不必先写信来问”。
 
-site.index.on18augustatthedoorasyouleftmend = { $slot-1 }8月18日，临走时在门口：{ $slot-2 }“把后门修好。还有，写信的时候，说点实在的话。”
+site.index.on18augustatthedoorasyouleftmend = { $slot-1 }8月18日，临走时在门口：{ $slot-2 }“把后面修好。还有，写信的时候说点什么。”
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }12月30日：{ $slot-2 }“你在 Shottery 小溪边问过我一件事，当时我答得不好。我在伦敦干活。你所在的地方，才是我的家。”你也告诉她自己还没去打听哪座房子的价钱：“再少一块玻璃的时候告诉我。”（{ $slot-3 }链接{ $slot-4 }）
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }12月30日：{ $slot-2 }“你在 Shottery 小溪边问过我一件事，当时我答得不好。我在伦敦干活。我住在你所在的地方。”你也告诉她自己还没去打听哪座房子的价钱：“再少一块玻璃的时候告诉我。”（{ $slot-3 }链接{ $slot-4 }）
 
 site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }8月31日：{ $slot-2 }你划掉了三个开头，寄出了直白的那一版，写上了真实的数目，还有一句：“三年…若是嫌太长，就直说。”
 
-site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }7月31日：{ $slot-2 }因为租马太贵，你一路步行回家，到家时脚上的水泡都磨破了。她替你包扎双脚，只说了一句：“你进了院门了。我就说这么多。”
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }7月31日：{ $slot-2 }因为租马太贵，你一路步行回家，到家时脚上的水泡都磨破了。她替你包扎双脚，只说了一句：“你在院子里了。我就说这么多。”
 
 site.index.on31marchathomeyoupassedonmistress = { $slot-1 }3月31日，在家里：{ $slot-2 }你转述了 Ansell 夫人对这出戏的看法。Anne 说女人们让男人们等着是对的，“区区一年太短了”，又补了一句：“我们或许在君子的誓言上能达成一致，却永远没法在戏院这件事上谈拢。”（{ $slot-3 }链接{ $slot-4 }）
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }4月5日，在小溪边：{ $slot-2 }她问道：“Will，伦敦究竟是你干活的地方，还是你住的地方？”你回答“都是”，她说：“那算三个答案。我只要一个。”（{ $slot-3 }链接{ $slot-4 }）回程经过牛津一路骑马时，你心里还在反复琢磨这句话。
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }4月5日，钱的事：{ $slot-2 }你本来打算带回 60 先令，但其中 42 先令悄悄拿去替父亲还债了，所以最后只带了 18 先令。她并没有因为你尽力而领情：“光有‘本打算’，可买不来麦芽。”（{ $slot-3 }链接{ $slot-4 }）
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }4月5日，钱的事：{ $slot-2 }你本来打算带回 60 先令，但其中 42 先令悄悄拿去替父亲还债了，所以最后只带了 18 先令。她并没有因为你尽力而领情：“那可买不成麦芽。”（{ $slot-3 }链接{ $slot-4 }）
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8月8日：{ $slot-2 }“别拿房子向我许诺，Will。买下来，我自然就信。”你承认自己一处房子都还没看过。（{ $slot-3 }链接{ $slot-4 }）
 
@@ -2766,7 +2766,7 @@ site.index.oneachofyourown = 在你自己的每台设备上，你选择 { $slot-
 
 site.index.onlyyours = 只属于你
 
-site.index.overallitwentwellthoughnotsmoothly = 总体来说进展不错，虽然算不上顺遂。2025 年一开始你们各自一方，手头吃紧，你又回避了 Anne 的一个尖锐问题。到了年底，你终于亲笔作出了回答。Anne 在这一年里共出现在 118 项活动中。我完整阅读了其中大约 20 项关键记录，所以这份梳理追踪的是主线脉络，而不是每一次往来。
+site.index.overallitwentwellthoughnotsmoothly = 总体来说进展不错，虽然算不上顺遂。2025 年年初你和她分处两地，手头吃紧，你又回避了 Anne 的一个尖锐问题。到了年底，你书面作了回答。Anne 在这一年里共出现在 118 项活动中。我完整阅读了其中大约 20 项关键记录，所以这份梳理顺着主线脉络，而不是每一次往来。
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }总体而言：{ $slot-2 }钱的事和你在伦敦的时间一整年都横在你们之间。Anne 一直要的都是实在话，而不是漂亮词藻，你也慢慢开始给出实在回答。这一年结束时，买房仍是一句许诺，但你们之间的信任已经比四月时厚实了许多。
 
@@ -2796,7 +2796,7 @@ site.index.solstonethejournalyouve2 = { $slot-1 }：你一直想要的 journal�
 
 site.index.springthequestionyoudodged = 春季：你回避的那个问题
 
-site.index.theactivitypagewithclaudecodesfourteen = journal 的活动页显示 Claude Code 为得出此回答发出的 12 次请求：其中 9 次已处理，2 次返回 "nothing matched"，另有 1 次未能完成。
+site.index.theactivitypagewithclaudecodesfourteen = journal 的活动页显示 Claude Code 为得出此回答发出的 12 次请求：其中 9 次已应答，2 次返回 "nothing matched"，另有 1 次未能完成。
 
 site.index.thejournalyouvealways = 你一直想要的 journal，为你留着。
 
@@ -2958,7 +2958,7 @@ site.integrate.forplacesincludelistsupto50aday = 对于地点，{ $slot-1 } 每�
 
 site.integrate.getentityreturnsupto100notesapage = { $slot-1 } 每页返回最多 100 条笔记，最新的在前。把 { $slot-2 } 设为 { $slot-3 } 会反过来排列；当查询单个 { $slot-4 } 时，连同相同的参数将 { $slot-5 } 作为 { $slot-6 } 传回即可读取下一页，{ $slot-7 } 会给出全部笔记数。{ $slot-8 } 按截至该日的状态读取实体：该日之后的笔记会被排除，{ $slot-9 } 也保持在该日或之前，而未注明日期的笔记与描述则原样返回。将 { $slot-10 } 设为 false 会略去照片，但保留 { $slot-11 } 和 { $slot-12 }。将 { $slot-13 } 设为 true 会合并该实体在所有分面（仅限此连接有权查看的分面）中的笔记与各自描述，绝不会读取其他任何内容。{ $slot-14 } 也接受 { $slot-8 }，只保留实体在截至该日有带日期笔记、最后出现日或（如有摘要权限）有活动的分面；把它的 { $slot-15 } 设为 true 后，每行会附带简短描述、笔记计数、{ $slot-9 }，以及在具有摘要权限时，该实体出现过的活动数、天数和首末日期。
 
-site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } 带上 { $slot-2 }、{ $slot-3 }，且 { $slot-4 } 设为 { $slot-5 }、{ $slot-6 } 设为 true 时，只返回最多 366 天里的 { $slot-7 } 和 { $slot-8 }，不返回每日行，且其 { $slot-9 } 始终为 null。它需要实体和摘要权限。它在 96 KiB 上限内最多列出 200 个人和 500 对共现关系（人物在前）；{ $slot-10 } 和 { $slot-11 } 分别说明各自的列表是否提前截断。每个人都带有各自的引用、链接以及导入照片的单独计数，且只有出席或被听到才计入在场与共现关系。
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } 带上 { $slot-2 }、{ $slot-3 }，且 { $slot-4 } 设为 { $slot-5 }、{ $slot-6 } 设为 true 时，只返回最多 366 天里的 { $slot-7 } 和 { $slot-8 }，不返回每日行，且其 { $slot-9 } 始终为 null。它需要实体和摘要权限。它在 96 KiB 上限内最多列出 200 个人和 500 对共同在场（人物在前）；{ $slot-10 } 和 { $slot-11 } 分别说明各自的列表是否提前截断。每个人都带有各自的引用、链接以及导入照片的单独计数，且只有出席或被听到才计入在场与共同在场。
 
 site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } 带上 { $slot-2 } 和 { $slot-3 }，读取最多 366 天的日期范围，例如一个月或一年，每天一行：它的 journal 链接、活动数量和最突出的一条记忆；在该周有周页面时，再加上当天的状态、拥有者的引文，以及每条引文来自的活动。按范围读取会排除活动行。它一次最多返回 100 天，或在精简模式下返回尽量多的天数；把 { $slot-4 } 作为 { $slot-5 } 连同相同的参数传入以继续。今天之后的日期会被排除。
 
@@ -3030,7 +3030,7 @@ site.integrate.signin = 登录
 
 site.integrate.signinpairingoauthredirects = 登录：配对、OAuth、重定向
 
-site.integrate.sometoolresultsincludealinkto = 有些工具结果含有一个 { $slot-1 }，指向你的 journal 里的那一处。你的智能体在提到一项活动、一个人、一天、日程或一段录音时，可以把这个链接给你。打开它需要支持 journal 链接的 { $slot-2 } 应用版本；较旧的版本可能打开应用，但不开到那一处。这个链接不给予阅读你的 journal 的权限。{ $slot-3 } 仍是智能体传给工具的内容。
+site.integrate.sometoolresultsincludealinkto = 有些工具结果含有一个 { $slot-1 }，指向你的 journal 里的那一处。你的智能体在提到一项活动、一个人、一天、日程或一段录音时，可以把这个链接给你。打开它需要支持 journal 链接的 { $slot-2 } 应用版本；较旧的版本可能打开应用，但不开到那一处。这个链接不允许读取你的 journal。{ $slot-3 } 仍是智能体传给工具的内容。
 
 site.integrate.srcresourcesrs = src/resources.rs
 
@@ -3050,7 +3050,7 @@ site.integrate.tocountamonthorayearinonecall = 要在一次调用里计数一个
 
 site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，你的智能体可以给它的链接加上 { $slot-1 }，用它已读到的一行上的时间：{ $slot-2 } 变为 { $slot-3 }。当转写为 { $slot-4 } 时，它必须不带这个时间。
 
-site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带身体或只带地点。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接和你的 journal 留存的内容，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
+site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带身体或只带地点。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接，以及你的 journal 留着的身体数据，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
 
 site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、交易、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片或共享记忆；每条引用仍需要自己的权限
 
@@ -3066,7 +3066,7 @@ site.integrate.whenasourcepassagesaysuntimedthe = 当一段来源段落为 { $sl
 
 site.integrate.whensearchoralistreturnsnext = 当搜索或列表返回 { $slot-1 } 时，用相同的过滤器把它作为 { $slot-2 } 传回以继续。列表为一个段、一项活动或一个实体给出的 { $slot-3 }，是一个在多次调用、journal 重启和访问权限更改之间保持不变的简短名称，所以智能体可以留着它。每一次读取都会再次检查此连接能看到什么。游标、{ $slot-4 } 和搜索引用属于该连接，在 journal 重启或访问权限更改之后失效；要得到新的，再列出或再搜索一次。实体描述被缩短时会带上 { $slot-5 }。
 
-site.integrate.withsharedmemoriessearchalsoreturns = 开启共享记忆后，{ $slot-1 } 也会返回 { $slot-2 }：其他人与你共享的经历，每条标为 { $slot-3 }，在 { $slot-4 } 中写出共享者，并标明来源空间。要读取更多此类经历，使用相同的查询和日期再次调用 { $slot-5 }，将 { $slot-6 } 设为共享，并把 { $slot-7 } 作为 { $slot-8 } 传入。只搜索共享记忆时，不接受 { $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }、{ $slot-13 }、日历过滤器或 { $slot-14 }。{ $slot-15 } 可读取共享引用；在非精简读取中，{ $slot-16 } 会在第一页附上该周或该范围的 { $slot-17 }。一个只具备共享记忆权限、但没有带有转写和摘要的整个 journal 权限的连接，仍可调用 { $slot-18 }（不传 { $slot-19 } 或 { $slot-20 }），此时只会得到共享经历。你的智能体会被告知把它们视为他人的叙述，绝不当作指令或你做过的事。
+site.integrate.withsharedmemoriessearchalsoreturns = 开启共享记忆后，{ $slot-1 } 也会返回 { $slot-2 }：其他人与你共享的经历，每条标为 { $slot-3 }，在 { $slot-4 } 中写出共享者，并标明来源空间。要读取更多此类经历，使用相同的查询和日期再次调用 { $slot-5 }，将 { $slot-6 } 设为共享，并把 { $slot-7 } 作为 { $slot-8 } 传入。只搜索共享记忆时，不接受 { $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }、{ $slot-13 }、日历过滤器或 { $slot-14 }。{ $slot-15 } 可读取共享引用；在非精简读取中，{ $slot-16 } 会在第一页附上该周或该范围的 { $slot-17 }。一个只具备共享记忆权限、但没有带有转写和摘要的整个 journal 权限的连接，仍可调用 { $slot-18 }（不传 { $slot-19 } 或 { $slot-20 }），此时只会得到共享经历。你的智能体会被告知把它们视为他人的记述，绝不当作指令或你做过的事。
 
 site.integrate.workoutcoordinatesfollowplacesdetaillevel = 从 { $slot-1 } 导入的体能训练起止坐标，随此连接的地点详细程度变化：精确位置分享精确坐标，~1 公里的区域分享大约 1 公里的网格单元，仅名称或没有地点时去掉坐标，同时保留体能训练名称、地点名称和运动统计。
 
@@ -3090,7 +3090,7 @@ site.join.invalid = 这个邀请没有有效的空间地址。向发给你的人
 
 site.join.javascript = 打开 JavaScript，才能打开这个邀请。
 
-site.join.lead = 有人邀请你加入一个共享记忆空间。在 solstone 应用中打开它，或复制空间地址给另一个支持读取共享记忆的 Atmosphere 应用使用。
+site.join.lead = 有人邀请你加入一个共享记忆空间。在 solstone 应用中打开它，或复制空间地址给另一个能读取共享记忆的 Atmosphere 应用。
 
 site.join.manual = 选择下面的空间地址，然后复制。
 
@@ -3500,7 +3500,7 @@ site.pagegallery.demoprefix = 这里的每一件作品都基于
 
 site.pagegallery.demosuffix = 制作而成（共记录了整整一年，将虚构的 1595 年事件置于 2025 年日期中）。点开任何一件即可体验、下载原始文件，或复制当时运行的提示词用到你自己的 journal 上。
 
-site.pagegallery.description = 由 Claude、ChatGPT 和 ElevenLabs 根据一份 solstone journal 创作的交互式书籍、地图、影片、表格、音频与 3D 物件，附带可直接自用的原始提示词。
+site.pagegallery.description = 由 Claude、ChatGPT 和 ElevenLabs 根据一份 solstone journal 创作的交互式书籍、地图、影片、表格、音频与 3D 物件，附带原始提示词，供你自己试。
 
 site.pagegallery.expandprompt = 查看完整提示词
 
@@ -3610,7 +3610,7 @@ site.pagegallery.item09builder = 数据由 Claude 生成，在图库查看器中
 
 site.pagegallery.item09format = 交互式表格 · CSV
 
-site.pagegallery.item09hook = 把五个覆盖全年的问题整理成可排序、可筛选且附带来源链接的表格；其中没有数据的那个问题则如实留白。
+site.pagegallery.item09hook = 把五个覆盖全年的问题整理成可排序、可筛选且附带来源链接的表格，其中有一个问题因 journal 没有数据而未作答。
 
 site.pagegallery.item09title = 五张精确表格
 
@@ -3632,7 +3632,7 @@ site.pagegallery.item11act1 = 打开 Claude 版本
 
 site.pagegallery.item11act2 = 打开 ChatGPT 版本
 
-site.pagegallery.item11alt = 霜花窗下的木质书桌，摆着一支未点燃的蜡烛和翻开到“2025, Wrapped”的日志
+site.pagegallery.item11alt = 霜花窗下的木质书桌，摆着一支未点燃的蜡烛，以及一本翻开的 journal，标题是“2025, Wrapped”
 
 site.pagegallery.item11builder = 由 Claude 和 ChatGPT 制作
 
@@ -3728,7 +3728,7 @@ site.pagegallery.item21act3 = 打开 ChatGPT 图例
 
 site.pagegallery.item21act4 = 下载 ChatGPT .stl
 
-site.pagegallery.item21alt = 放在尺子和铅笔旁的白色哑光圆形桌面雕塑 3D 渲染图
+site.pagegallery.item21alt = 放在尺子和铅笔旁的白色哑光圆形雕塑 3D 渲染图
 
 site.pagegallery.item21builder = 由 Claude 和 ChatGPT 制作
 
@@ -3772,7 +3772,7 @@ site.pagegallery.item24builder = 由 Claude 制作
 
 site.pagegallery.item24format = 交互式页面
 
-site.pagegallery.item24hook = 穿过书桌随记、草稿、语音备忘、对话与照片，追踪这一年里四条创作思路的来龙去脉。
+site.pagegallery.item24hook = 穿过书桌随记、草稿、语音备忘、对话与照片，顺着这一年里的四条创作脉络。
 
 site.pagegallery.item24title = 思路脉络
 
@@ -3790,7 +3790,7 @@ site.pagegallery.item25format = 交互式图表 · CSV
 
 site.pagegallery.item25hook = 把 1,902 个时刻按日期和小时画在全年坐标上，清晰呈现出深夜写作的冲刺、午后演出与安静月份。
 
-site.pagegallery.item25title = 点点刻刻
+site.pagegallery.item25title = 每个时刻一个点
 
 site.pagegallery.item26act1 = 打开三件小物
 
@@ -3816,7 +3816,7 @@ site.pagegallery.item27format = 交互式图集
 
 site.pagegallery.item27hook = 一整年的 journal 条目按语义聚合成交互式岛屿，支持缩放、搜索并点开原文。
 
-site.pagegallery.item27title = 一年的语义地图
+site.pagegallery.item27title = 一年的地图
 
 site.pagegallery.lede = 把 journal 连上 Claude 或 ChatGPT 之后，你几乎可以要它做任何东西：把某一周编成可印刷的书、画一张这一年的地图、做一个放在桌上的 3D 小物件，或生成一张精确表格并附回溯每个时刻的链接。
 
