@@ -762,7 +762,7 @@ site.brandstickers.appiconline = l'icona dell'app { $slot-1 } sul suo squircle c
 
 site.brandstickers.appiconname = icona dell'app
 
-site.brandstickers.appiconnote = tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto.
+site.brandstickers.appiconnote = per favore tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto.
 
 site.brandstickers.appiconspec = 2 × 2 in · taglio al bordo · vinile opaco o lucido
 
@@ -782,7 +782,7 @@ site.brandstickers.brandstory = adesivi: ogni file di adesivo, con una nota per 
 
 site.brandstickers.clear = il vinile trasparente richiede inchiostro bianco.
 
-site.brandstickers.clearbody = senza uno strato bianco sotto, l'oro e l'arancione risultano semitrasparenti alla stampa.
+site.brandstickers.clearbody = senza uno strato bianco sotto, l'oro e l'arancione si stampano in trasparenza.
 
 site.brandstickers.colors = colori.
 
@@ -810,7 +810,7 @@ site.brandstickers.lockupline = il logo sopra { $slot-1 }, così si sa dove trov
 
 site.brandstickers.lockupname = lockup, trasparente
 
-site.brandstickers.lockupnote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. stampare uno strato di inchiostro bianco sotto l'intera grafica in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
+site.brandstickers.lockupnote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. per favore stampare uno strato di inchiostro bianco sotto l'intera grafica in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
 
 site.brandstickers.lockupspec = 3 in di altezza · vinile trasparente · taglio in un unico pezzo
 
@@ -820,7 +820,7 @@ site.brandstickers.lockupwhiteline = tutto bianco, per superfici scure.
 
 site.brandstickers.lockupwhitename = lockup, bianco
 
-site.brandstickers.lockupwhitenote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. la grafica è tutta bianca: stampare con inchiostro bianco.
+site.brandstickers.lockupwhitenote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. la grafica è tutta bianca: per favore stampare con inchiostro bianco.
 
 site.brandstickers.logoalt = l'adesivo con il logo { $slot-1 } su vinile trasparente
 
@@ -830,7 +830,7 @@ site.brandstickers.logoblackline = un solo inchiostro, { $slot-1 }, per stampa m
 
 site.brandstickers.logoblackname = logo, un colore
 
-site.brandstickers.logoblacknote = tagliare attorno alla sagoma. la grafica è a un solo colore, { $slot-1 }.
+site.brandstickers.logoblacknote = per favore tagliare attorno alla sagoma. la grafica è a un solo colore, { $slot-1 }.
 
 site.brandstickers.logoblackspec = 2 in di altezza · taglio attorno alla sagoma
 
@@ -838,7 +838,7 @@ site.brandstickers.logoline = i raggi e l'anello aperto su vinile trasparente. c
 
 site.brandstickers.logoname = logo, trasparente
 
-site.brandstickers.logonote = adesivo trasparente, tagliare attorno alla sagoma. stampare uno strato di inchiostro bianco sotto l'intero logo in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
+site.brandstickers.logonote = adesivo trasparente, tagliare attorno alla sagoma. per favore stampare uno strato di inchiostro bianco sotto l'intero logo in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
 
 site.brandstickers.logospec = 2 in di altezza · vinile trasparente · taglio attorno alla sagoma
 
@@ -848,13 +848,13 @@ site.brandstickers.logowhiteline = tutto bianco, per superfici scure.
 
 site.brandstickers.logowhitename = logo, bianco
 
-site.brandstickers.logowhitenote = adesivo trasparente, tagliare attorno alla sagoma. la grafica è tutta bianca: stampare con inchiostro bianco.
+site.brandstickers.logowhitenote = adesivo trasparente, tagliare attorno alla sagoma. la grafica è tutta bianca: per favore stampare con inchiostro bianco.
 
 site.brandstickers.mixedheading = una sola nota per un ordine misto
 
 site.brandstickers.mixedintro = se la tipografia ti dà un solo campo per l'intero ordine:
 
-site.brandstickers.mixednote = icona dell'app e codice qr: tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice qr ha la propria zona di quiete dentro la grafica; non ritagliarla. logo e lockup su trasparente: tagliare attorno alla sagoma, il lockup in un unico pezzo, con uno strato di inchiostro bianco sotto l'intera grafica. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa. versioni bianche: la grafica è tutta bianca; stampare con inchiostro bianco.
+site.brandstickers.mixednote = icona dell'app e codice qr: per favore tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice qr ha la propria zona di quiete dentro la grafica; per favore non ritagliarla. logo e lockup su trasparente: tagliare attorno alla sagoma, il lockup in un unico pezzo, con uno strato di inchiostro bianco sotto l'intera grafica. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa. versioni bianche: la grafica è tutta bianca; per favore stampare con inchiostro bianco.
 
 site.brandstickers.navorder = prima di ordinare
 
@@ -896,7 +896,7 @@ site.brandstickers.qrline = apre { $slot-1 }. la zona di quiete attorno al codic
 
 site.brandstickers.qrname = codice qr
 
-site.brandstickers.qrnote = tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice ha la propria zona di quiete dentro la grafica; non ritagliarla.
+site.brandstickers.qrnote = per favore tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice ha la propria zona di quiete dentro la grafica; per favore non ritagliarla.
 
 site.brandstickers.qrspec = 2 × 2 in · taglio al bordo · non più piccolo di 0.8 in (2 cm)
 
@@ -2600,7 +2600,7 @@ site.home.altportrait = L'anno che non miglioreresti: un ritratto di William dis
 
 site.home.altweek = Distanti, non sciolti: una doppia pagina di libro aperta su una settimana di ottobre del diario di William
 
-site.home.checklede = non devi fidarti della nostra parola. ognuna di queste cose puoi verificarla tu stesso.
+site.home.checklede = non devi crederci sulla parola. ognuna di queste cose la puoi controllare.
 
 site.home.closehead = il tuo diario può iniziare oggi
 
@@ -2614,11 +2614,11 @@ site.home.itwritesitself = si scrive da solo
 
 site.home.makeshead = poi un agente IA che scegli tu, come { $slot-1 } o { $slot-2 }, può lavorarci sopra.
 
-site.home.makessub = ciascuno di questi è stato creato da un diario demo che abbiamo scritto, un anno della vita di William Shakespeare.
+site.home.makessub = ciascuno di questi è tratto da un diario demo che abbiamo scritto, un anno della vita di William Shakespeare.
 
 site.home.makestabslabel = cose che un agente ha creato dal diario di William
 
-site.home.openrealthing = apri l'originale
+site.home.openrealthing = apri l'opera vera
 
 site.home.r1check = { $slot-1 }apri la cartella{ $slot-2 }. fanne un backup, tramandala, portala ovunque.
 
@@ -2632,7 +2632,7 @@ site.home.r3check = su mac e { $slot-1 }, le { $slot-2 }app che lasci fuori{ $sl
 
 site.home.r3true = scegli tu quali app e siti tenere fuori.
 
-site.home.r4checkshort = { $slot-1 }un modello in locale{ $slot-2 } sul tuo computer, oppure porta il tuo, o scegli un provider.
+site.home.r4checkshort = { $slot-1 }un modello in locale{ $slot-2 } sul tuo computer, oppure porta il tuo, oppure un fornitore che scegli.
 
 site.home.r4true = il ragionamento avviene dove scegli.
 
@@ -2654,9 +2654,9 @@ site.home.r8true = se { $slot-1 } sparisse, il tuo diario continuerebbe comunque
 
 site.home.readajournalfirst = leggi prima un diario
 
-site.home.seegallery = vedi una galleria di cose create dal diario di William →
+site.home.seegallery = vedi una galleria di cose tratte dal diario di William →
 
-site.home.step1body = gratuito, su un computer tuo. i tuoi dispositivi possono abbinarsi in seguito.
+site.home.step1body = gratuito, su un computer tuo. i tuoi dispositivi possono abbinarsi a esso in seguito.
 
 site.home.step1head = installalo
 
@@ -2674,7 +2674,7 @@ site.home.step2head = scegli cosa entra
 
 site.home.step3alt = un'attività nel diario demo: Avviate le tre barche, con il suo orario, nota del calendario, link al luogo per Clopton Bridge e riepilogo scritto
 
-site.home.step3body = sono i tuoi dispositivi a tenere tutto. rileggi qualsiasi giorno: cosa hai fatto, con chi eri e di cosa si è parlato.
+site.home.step3body = sono i tuoi dispositivi a tenere. rileggi qualsiasi giorno: cosa hai fatto, con chi eri e di cosa si è parlato.
 
 site.home.step3head = vivi la tua giornata
 
@@ -2690,7 +2690,7 @@ site.home.tabportrait = un anno in un ritratto
 
 site.home.tabweek = una settimana
 
-site.home.watchitplay = guardalo dal vivo
+site.home.watchitplay = guardalo scorrere
 
 site.home.williamalt = il diario demo di William aperto su mercoledì 22 ottobre, con la sequenza della sua giornata e il riepilogo di una prova mattutina al The Theatre
 
@@ -2744,11 +2744,11 @@ site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 settembre:{ $slot-2 
 
 site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 agosto, fuori dalla casa grande:{ $slot-2 } Alla fine le hai risposto: "Lavoro lì. Non vivo lì… Qui". Lei ha indicato quella casa. Le hai chiesto tre anni e lei ha detto: "Te li do finché non arriverò a crederti". ({ $slot-3 }link{ $slot-4 })
 
-site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 novembre:{ $slot-2 } Hai approvato il modo in cui aveva gestito i soldi del bucato e le hai detto quale parte dei soldi di Natale poteva "spendere, senza scrivere prima".
+site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 novembre:{ $slot-2 } Hai accettato il modo in cui aveva gestito i soldi del bucato e le hai detto quale parte dei soldi di Natale poteva "spendere, senza scrivere prima".
 
 site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 agosto, sulla porta mentre uscivi:{ $slot-2 } "Ripara il retro. E quando scrivi, di' qualcosa".
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 dicembre:{ $slot-2 } "Mi hai chiesto una cosa al ruscello di Shottery e ho risposto male. Lavoro a Londra. Vivo dove sei tu". Le hai anche detto che non avevi ancora chiesto il prezzo di nessuna casa: "Dimmi quando salta un altro vetro". ({ $slot-3 }link{ $slot-4 })
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 dicembre:{ $slot-2 } "Mi hai chiesto una cosa al ruscello di Shottery e ho risposto male. Lavoro a Londra. Vivo dove sei tu". Le hai anche detto che non avevi ancora chiesto il prezzo di nessuna casa: "Dimmi quando se ne va un altro vetro". ({ $slot-3 }link{ $slot-4 })
 
 site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 agosto:{ $slot-2 } Hai cancellato tre inizi di lettera e hai mandato quello semplice, con le cifre vere e: "Tre anni… Di' se sono troppi".
 
@@ -2758,7 +2758,7 @@ site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 marzo, a casa:{ $s
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 aprile, al ruscello:{ $slot-2 } Lei ha chiesto: "Londra è dove lavori, Will, o dove vivi?". Hai detto "Entrambe le cose", e lei ha ribattuto: "Erano tre risposte. Io ne avevo chiesta una". ({ $slot-3 }link{ $slot-4 }) Ci stavi ancora rimuginando lungo il ritorno a cavallo da Oxford.
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 aprile, i soldi:{ $slot-2 } Avevi pensato di portare 60 scellini, ma 42 erano andati in silenzio a saldare i debiti di tuo padre, così ne hai portati 18. Lei non ti ha concesso attenuanti per averci provato: "Con i buoni propositi non si compra il malto". ({ $slot-3 }link{ $slot-4 })
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 aprile, i soldi:{ $slot-2 } Avevi pensato di portare 60 scellini, ma 42 erano andati in silenzio a saldare i debiti di tuo padre, così ne hai portati 18. Lei non ti ha dato merito per averci provato: "Piuttosto non comprerà il malto". ({ $slot-3 }link{ $slot-4 })
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 agosto:{ $slot-2 } "Non promettermi una casa, Will. Comprane una e ci crederò". Hai ammesso di non averne vista nessuna. ({ $slot-3 }link{ $slot-4 })
 
@@ -2766,7 +2766,7 @@ site.index.oneachofyourown = su ciascuno dei tuoi dispositivi, scegli cosa l'app
 
 site.index.onlyyours = solo tuo
 
-site.index.overallitwentwellthoughnotsmoothly = Nel complesso è andata bene, anche se non senza intoppi. Avete iniziato il 2025 distanti, con pochi soldi e una domanda difficile di Anne a cui ti sei sottratto. Entro la fine dell'anno le avevi risposto per iscritto. Anne compare in 118 attività di quell'anno. Ho letto per intero circa 20 di quelle principali, quindi questo resoconto segue il filo conduttore più che ogni singolo scambio.
+site.index.overallitwentwellthoughnotsmoothly = Nel complesso è andata bene, anche se non senza intoppi. Hai iniziato il 2025 distante, con pochi soldi e una domanda difficile di Anne a cui ti sei sottratto. Entro la fine dell'anno le avevi risposto per iscritto. Anne compare in 118 attività di quell'anno. Ho letto per intero circa 20 di quelle principali, quindi questo resoconto segue il filo conduttore più che ogni singolo scambio.
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Nel complesso:{ $slot-2 } I soldi e il tuo tempo a Londra sono stati la tensione di tutto l'anno. Anne continuava a chiedere risposte schiette invece che bei discorsi, e tu hai iniziato piano piano a darle. L'anno si è chiuso con la casa ancora promessa, ma con più fiducia tra voi rispetto ad aprile.
 
@@ -2928,7 +2928,7 @@ site.integrate.asignedinagentstays = un agente che ha eseguito l'accesso resta c
 
 site.integrate.audioclipsneedtranscriptsandits = le clip audio richiedono le trascrizioni e l'opzione includi audio, concessa come { $slot-1 }. va attivata anche per una connessione alle trascrizioni già esistente. con questa opzione, { $slot-2 } e { $slot-3 } contrassegnano con { $slot-4 } un segmento la cui registrazione è ancora nel tuo diario. per ascoltarne una parte, passa un singolo { $slot-5 } del segmento a { $slot-6 } con { $slot-7 }, più { $slot-8 } e { $slot-9 } quando servono. salvo diversa indicazione, la clip parte dall'inizio del segmento e dura 30 secondi, con un massimo di 60. è un nuovo WAV mono a 16 kHz decodificato dalla registrazione, senza i metadati del file originale, inviato come blocco MCP { $slot-10 } in { $slot-11 } a { $slot-12 }, o come base64 in { $slot-13 } se passi { $slot-14 }. se compare { $slot-15 }, la registrazione continua: passalo come { $slot-16 } per la parte successiva. un segmento con più registrazioni indica { $slot-17 } e le elenca in { $slot-18 }. ripeti la chiamata passandone una come { $slot-19 }. quando il tuo diario non conserva più la registrazione, { $slot-20 } indica { $slot-21 }. il diario non crea link pubblici per le clip.
 
-site.integrate.calendarresultscarryajournallink = i risultati del calendario da search e fetch portano un link del diario al giorno dell'evento, o al giorno in cui è stata registrata una modifica, anche un giorno tranquillo o futuro. { $slot-1 } conserva una sola versione: { $slot-2 }, ogni evento per com'è ora nei giorni in cui si svolge, oppure { $slot-3 }, ogni modifica nel giorno in cui è stata registrata. senza questo parametro ottieni entrambe. { $slot-4 } conserva solo le voci del calendario la cui modifica registrata cade in quel giorno o prima, per rispondere a una data precedente. filtra ciò che il tuo diario contiene ora e non riproduce modifiche o rimozioni successive. entrambi richiedono calendario, funzionano senza una query e non si possono combinare con { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } o un tipo diverso dal calendario.
+site.integrate.calendarresultscarryajournallink = i risultati del calendario da search e fetch portano un link del diario al giorno dell'evento, o al giorno in cui è stata annotata una modifica, anche un giorno tranquillo o futuro. { $slot-1 } conserva una sola versione: { $slot-2 }, ogni evento per com'è ora nei giorni in cui si svolge, oppure { $slot-3 }, ogni modifica nel giorno in cui è stata annotata. senza questo parametro ottieni entrambe. { $slot-4 } conserva solo le voci del calendario la cui modifica annotata cade in quel giorno o prima, per rispondere a una data precedente. filtra ciò che il tuo diario contiene ora e non riproduce modifiche o rimozioni successive. entrambi richiedono calendario, funzionano senza una query e non si possono combinare con { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } o un tipo diverso dal calendario.
 
 site.integrate.cycleandpregnancyneedsbodyandits = le voci su ciclo e gravidanza (ciclo mestruale, fertilità, gravidanza e relative annotazioni da { $slot-1 } o { $slot-2 }) restano escluse con il solo accesso a corpo. servono corpo e l'opzione ciclo e gravidanza, concessa come { $slot-3 }. le connessioni a corpo già esistenti le lasciano escluse finché non attivi l'opzione.
 
@@ -2958,9 +2958,9 @@ site.integrate.forplacesincludelistsupto50aday = per i luoghi, { $slot-1 } elenc
 
 site.integrate.getentityreturnsupto100notesapage = { $slot-1 } restituisce fino a 100 note a pagina, dalla più recente. { $slot-2 } impostato su { $slot-3 } inverte l'ordine e, con un singolo { $slot-4 }, passare { $slot-5 } come { $slot-6 } con gli stessi argomenti legge la pagina successiva, mentre { $slot-7 } le conta tutte. { $slot-8 } legge un'entità a quel giorno: le note datate dopo vengono escluse e { $slot-9 } resta fermo a quel giorno o prima, mentre le note senza data e la descrizione tornano invariate. { $slot-10 } impostato su false esclude l'immagine ma mantiene { $slot-11 } e { $slot-12 }. { $slot-13 } impostato su true unisce le note e la descrizione di ciascuna faccetta da ogni faccetta visibile da questa connessione che contiene l'entità, e non legge mai altre faccette. anche { $slot-14 } accetta { $slot-8 }, mantenendo solo le faccette in cui l'entità ha una nota datata, un giorno in cui è stata vista l'ultima volta o, con i riepiloghi, un'attività in quel giorno o prima. il suo parametro { $slot-15 } impostato su true aggiunge a ogni riga una breve descrizione, il numero di note, { $slot-9 } e, con i riepiloghi, in quante attività e in quanti giorni è comparsa l'entità con il suo primo e l'ultimo giorno.
 
-site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } con { $slot-2 }, { $slot-3 }, { $slot-4 } impostato su { $slot-5 } e { $slot-6 } impostato su true restituisce solo { $slot-7 } e { $slot-8 } fino a 366 giorni, senza le righe dei giorni, e il suo { $slot-9 } è sempre null. richiede entità e riepiloghi. elenca fino a 200 persone e 500 coppie entro 96 KiB, prima le persone; { $slot-10 } e { $slot-11 } dicono ciascuno quando il proprio elenco si è fermato prima. ogni persona mantiene il riferimento, il link e conteggi separati per le foto importate, e solo la presenza o l'essere stati uditi conta per presenza e coppie.
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } con { $slot-2 }, { $slot-3 }, { $slot-4 } impostato su { $slot-5 } e { $slot-6 } impostato su true restituisce solo { $slot-7 } e { $slot-8 } fino a 366 giorni, senza le righe dei giorni, e il suo { $slot-9 } è sempre null. richiede entità e riepiloghi. elenca fino a 200 persone e 500 coppie entro 96 KiB, prima le persone; { $slot-10 } e { $slot-11 } dicono ciascuno quando il proprio elenco si è fermato prima. ogni persona mantiene il riferimento, il link e conteggi separati per le foto importate, e solo chi è presente o di cui si è sentita la voce conta per la presenza e le coppie.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le citazioni del titolare, ciascuna con l'attività da cui proviene, se per quella settimana esiste una pagina. un intervallo lascia fuori le righe delle attività. restituisce fino a 100 giorni alla volta, o quanti giorni entrano in modalità compatta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le tue citazioni, ciascuna con l'attività da cui proviene, se per quella settimana esiste una pagina. un intervallo lascia fuori le righe delle attività. restituisce fino a 100 giorni alla volta, o quanti giorni entrano in modalità compatta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
 
 site.integrate.groupbyalsotakeshoureachactivitys = { $slot-1 } accetta anche { $slot-2 }, l'ora di inizio locale di ogni attività da 0 a 23 nel fuso orario del tuo diario, con le attività senza orario in un gruppo a parte, e si combina con le altre dimensioni. ogni gruppo dà anche { $slot-3 }, su quanti giorni ricadono le sue attività, più { $slot-4 } e { $slot-5 }, il primo e l'ultimo di quei giorni.
 
@@ -2972,7 +2972,7 @@ site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 },
 
 site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con faccetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. con i luoghi, un'attività porta il proprio luogo quando ne ha uno, al livello di dettaglio che hai scelto. le persone viste nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più faccette compare una volta sola, con le altre in { $slot-1 }. filtra per una persona o un'entità, per come hanno partecipato o per tipo di attività, per esempio lettura o riunione. può anche restituire solo le colonne che chiedi, oppure contare le attività invece di elencarle.
 
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } invece filtra le proprie righe e non ha { $slot-2 } né { $slot-3 }. { $slot-4 } e { $slot-5 } accettano un nome o un riferimento. un'entità può essere una persona, un progetto, un libro, un luogo o qualsiasi altra cosa che il tuo diario tiene, cercata in ogni faccetta che questa connessione può leggere. { $slot-6 } conserva solo i modi di partecipare che elenchi: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } o { $slot-12 }. { $slot-13 } accetta un tipo di attività, per esempio lettura o riunione, o un elenco di massimo 20. { $slot-14 } impostato su true restituisce righe più brevi, con solo titolo, faccetta, giorno, inizio, durata, tipo, fonte, riferimento, link, altre faccette e { $slot-15 } di ogni attività, per leggerne molte insieme. una riga con { $slot-15 } non ha fonti leggibili da questa connessione, quindi { $slot-16 } non ne restituisce nessuna.
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } invece filtra le proprie righe e non ha { $slot-2 } né { $slot-3 }. { $slot-4 } e { $slot-5 } accettano un nome o un riferimento. un'entità può essere una persona, un progetto, un libro, un luogo o qualsiasi altra cosa che il tuo diario tiene, riconosciuta in ogni faccetta che questa connessione può leggere. { $slot-6 } conserva solo i modi di partecipare che elenchi: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } o { $slot-12 }. { $slot-13 } accetta un tipo di attività, per esempio lettura o riunione, o un elenco di massimo 20. { $slot-14 } impostato su true restituisce righe più brevi, con solo titolo, faccetta, giorno, inizio, durata, tipo, fonte, riferimento, link, altre faccette e { $slot-15 } di ogni attività, per leggerne molte insieme. una riga con { $slot-15 } non ha fonti leggibili da questa connessione, quindi { $slot-16 } non ne restituisce nessuna.
 
 site.integrate.listactivitieswithfieldsreturnsonlythecolumns = { $slot-1 } con { $slot-2 } restituisce solo le colonne che scegli per ogni attività: { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, { $slot-14 }, { $slot-15 }, { $slot-16 } e { $slot-17 }. { $slot-18 } è l'ora dell'orologio, HH:MM:SS, nel fuso orario del tuo diario. { $slot-19 } richiede i luoghi e { $slot-20 } richiede le entità; { $slot-21 } e { $slot-22 } vengono dall'attività, e una colonna senza nulla da mostrare viene omessa da quella riga. una pagina contiene fino a 1.000 attività e fino a 192 KiB di righe di attività, a seconda di quale limite arriva prima. passa { $slot-23 } come { $slot-24 } con gli stessi filtri e campi per leggere la pagina successiva. un'attività troppo grande per una pagina da sola restituisce un errore: chiedi meno campi o leggi le righe complete di quel giorno. { $slot-25 } non si può combinare con { $slot-26 } o { $slot-27 }. con { $slot-28 }, { $slot-29 } ha come valore predefinito 1.000; senza, 10, fino a 100.
 
@@ -3008,7 +3008,7 @@ site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-
 
 site.integrate.readaweekdrawnfrom = leggi una settimana, o un intervallo di date fino a 366 giorni come una riga al giorno. una settimana è ricavata dalle attività, anche senza una riflessione generata. i ricordi sono derivati dalle attività; le citazioni, quando ci sono, sono le parole del titolare. una settimana elenca alcune delle sue attività; { $slot-1 } le ha tutte.
 
-site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa e fino a 100 note alla volta, dalla più recente. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella faccetta
+site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa e fino a 100 note alla volta, dalla più recente. a meno che tu non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella faccetta
 
 site.integrate.readwhatwassaidinonesegment = leggi parola per parola ciò che è stato detto in un segmento, oppure in ordine cronologico ciò che è stato detto in un giorno o un intervallo di date. passa un { $slot-1 } come { $slot-2 } per scorrere, in ordine cronologico e per pagine, tutti i risultati dell'elenco di quel giorno: il parlato o le rilevazioni di una fonte relativa al corpo. con l'opzione per includere gli screenshot può restituire anche un'immagine di un segmento dello schermo in un dato momento. con includi audio può restituire un clip di massimo 60 secondi da un segmento.
 
@@ -3024,7 +3024,7 @@ site.integrate.searchresultskeepwhichagentsavedanote = nei risultati di ricerca,
 
 site.integrate.searchwithsummarysettotruecounts = { $slot-1 } con { $slot-2 } impostato su true conta invece di elencare: il totale delle corrispondenze, i giorni con una corrispondenza, il primo e l'ultimo di essi e i conteggi per mese e per tipo, su fino a 10.000 voci con ogni filtro applicato. { $slot-3 } segnala che il conteggio si è fermato prima. non si può combinare con { $slot-4 }, { $slot-5 } o { $slot-6 }. { $slot-6 } impostato su true dà righe più brevi, senza anteprime, descrizioni né elenchi di persone e luoghi. { $slot-7 } impostato su { $slot-8 } conserva la corrispondenza migliore di ogni giorno, così pochi giorni pieni non sovrastano quelli più tranquilli. senza un riepilogo, ogni pagina dà { $slot-9 } e { $slot-10 }, quanti risultati e giorni contiene; { $slot-11 } indica se { $slot-12 } legge altri risultati, e { $slot-13 } segnala che restano altre corrispondenze o che la ricerca non ha potuto controllare tutto. { $slot-14 } dà lo stesso quando usa un filtro find.
 
-site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }ricordi condivisi{ $slot-2 }: esperienze che altre persone hanno condiviso con te in uno spazio, tenute separate dai tuoi ricordi. non possono essere ricondivise e, una volta attivati, una connessione autorizzata a leggere solo certe faccette legge comunque ogni ricordo condiviso.
+site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }ricordi condivisi{ $slot-2 }: esperienze che altre persone hanno condiviso con te in uno spazio, tenute separate dai tuoi ricordi. non possono essere ricondivise e, una volta che le attivi, una connessione che può leggere solo certe faccette legge comunque ogni ricordo condiviso.
 
 site.integrate.signin = accesso
 
@@ -3090,7 +3090,7 @@ site.join.invalid = questo invito non ha un indirizzo dello spazio valido. chied
 
 site.join.javascript = attiva JavaScript per aprire questo invito.
 
-site.join.lead = qualcuno ti ha invitato in uno spazio di ricordi condivisi. aprilo nell'app solstone, oppure copia l'indirizzo dello spazio per un'altra app Atmosphere che legge i ricordi condivisi.
+site.join.lead = qualcuno ti ha invitato in uno spazio di ricordi condivisi. aprilo nell'app di solstone, oppure copia l'indirizzo dello spazio per un'altra app Atmosphere che legge i ricordi condivisi.
 
 site.join.manual = seleziona l'indirizzo dello spazio qui sotto, poi copialo.
 
@@ -3100,7 +3100,7 @@ site.join.newheading = non hai ancora un diario?
 
 site.join.open = apri in solstone
 
-site.join.privacy = la parte di questo link che nomina lo spazio resta nel tuo browser, così sol pbc non vede mai a quale spazio sei stato invitato.
+site.join.privacy = la parte di questo link che nomina lo spazio resta nel tuo browser, così sol pbc non vede mai a quale spazio ti hanno invitato.
 
 site.join.title = invito a una memoria condivisa · solstone
 
@@ -3496,11 +3496,11 @@ site.pagegallery.copyprompt = copia prompt
 
 site.pagegallery.demolink = diario demo di William Shakespeare
 
-site.pagegallery.demoprefix = ogni opera qui è stata creata dal
+site.pagegallery.demoprefix = ogni opera qui è tratta dal
 
 site.pagegallery.demosuffix = (un anno intero di annotazioni fittizie del 1595 datate al 2025). apri qualsiasi opera per provarla, scarica i file sorgente o copia i prompt così come sono stati eseguiti per provarli sul tuo diario.
 
-site.pagegallery.description = libri interattivi, mappe, filmati, tabelle, audio e oggetti 3D creati da Claude, ChatGPT ed ElevenLabs a partire da un diario solstone, con i prompt originali da provare sul tuo.
+site.pagegallery.description = libri interattivi, mappe, filmati, tabelle, audio e oggetti 3D creati da Claude, ChatGPT ed ElevenLabs a partire da un diario solstone, con i prompt originali da provare per conto tuo.
 
 site.pagegallery.expandprompt = leggi il prompt completo
 
@@ -3508,7 +3508,7 @@ site.pagegallery.eyebrow = galleria
 
 site.pagegallery.filterlabel = filtra la galleria per interesse
 
-site.pagegallery.heading = creato da un diario
+site.pagegallery.heading = tratto da un diario
 
 site.pagegallery.item02act1 = apri anno in pixel
 
@@ -3536,15 +3536,15 @@ site.pagegallery.item03hook = una settimana di ottobre trasformata in un libro p
 
 site.pagegallery.item03title = distanti, non sciolti
 
-site.pagegallery.item04act1 = apri ricevute
+site.pagegallery.item04act1 = apri prove
 
-site.pagegallery.item04alt = tabella riepilogativa con dodici domande verificate nel diario e stati Trovato e Non trovato
+site.pagegallery.item04alt = tabella riepilogativa con dodici domande controllate nel diario e stati Trovato e Non trovato
 
 site.pagegallery.item04builder = creato da Claude
 
 site.pagegallery.item04format = documento collegato
 
-site.pagegallery.item04hook = dodici domande ricordate a metà verificate nel diario, segnalando dove il ricordo diverge e che cosa non c'è.
+site.pagegallery.item04hook = dodici domande ricordate a metà controllate nel diario, segnalando dove il ricordo diverge e che cosa non c'è.
 
 site.pagegallery.item04title = dodici cose, con prove
 
@@ -3610,7 +3610,7 @@ site.pagegallery.item09builder = dati di Claude, in un visualizzatore della gall
 
 site.pagegallery.item09format = tabelle interattive · CSV
 
-site.pagegallery.item09hook = cinque domande sull'intero anno risolte come tabelle ordinabili e filtrabili con link alle fonti, inclusa una domanda lasciata senza risposta dove il diario non ha dati.
+site.pagegallery.item09hook = cinque domande sull'intero anno con risposta in tabelle ordinabili e filtrabili con link alle fonti, inclusa una domanda lasciata senza risposta dove il diario non ha dati.
 
 site.pagegallery.item09title = cinque tabelle esatte
 
@@ -3624,7 +3624,7 @@ site.pagegallery.item10builder = scritto da Claude, doppiato con ElevenLabs
 
 site.pagegallery.item10format = audio (MP3) · note dell'episodio
 
-site.pagegallery.item10hook = un breve episodio audio a due voci creato da una settimana del diario, affiancato dalle note collegate e dal copione completo.
+site.pagegallery.item10hook = un breve episodio audio a due voci tratto da una settimana del diario, affiancato dalle note collegate e dal copione completo.
 
 site.pagegallery.item10title = la settimana che si è fermata
 
@@ -3650,7 +3650,7 @@ site.pagegallery.item12builder = creato da Claude
 
 site.pagegallery.item12format = pagina interattiva
 
-site.pagegallery.item12hook = sessantacinque promesse dette nell'anno, verificate rispetto a ciò che è seguito, con quelle mantenute barrate.
+site.pagegallery.item12hook = sessantacinque promesse dette nell'anno, controllate rispetto a ciò che è seguito, con quelle mantenute barrate.
 
 site.pagegallery.item12title = promesse mantenute
 
@@ -3662,7 +3662,7 @@ site.pagegallery.item13builder = creato da Claude
 
 site.pagegallery.item13format = pagina interattiva
 
-site.pagegallery.item13hook = dieci persone con cui William ha passato davvero del tempo all'inizio dell'anno e che non si sentono dall'autunno, con contesto e date.
+site.pagegallery.item13hook = dieci persone con cui William ha passato davvero del tempo all'inizio dell'anno e che non si fanno sentire dall'autunno, con contesto e date.
 
 site.pagegallery.item13title = resta in contatto
 
@@ -3728,7 +3728,7 @@ site.pagegallery.item21act3 = apri legenda ChatGPT
 
 site.pagegallery.item21act4 = scarica .stl ChatGPT
 
-site.pagegallery.item21alt = render 3D di una scultura circolare bianco opaco poggiata accanto a un righello e a una matita
+site.pagegallery.item21alt = render 3D di una scultura circolare bianca opaca poggiata accanto a un righello e a una matita
 
 site.pagegallery.item21builder = creato da Claude e ChatGPT
 
@@ -3834,11 +3834,11 @@ site.pagegallery.sectionlabel = elementi della galleria
 
 site.pagegallery.show = mostra
 
-site.pagegallery.showall = mostra tutte:
+site.pagegallery.showall = mostra tutte
 
-site.pagegallery.showing = visualizzazione di
+site.pagegallery.showing = in mostra
 
-site.pagegallery.title = creato da un diario | solstone
+site.pagegallery.title = tratto da un diario | solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = una copia del tuo diario, cifrata prima di uscire, che solo tu puoi leggere.
 
