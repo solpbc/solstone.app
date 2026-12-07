@@ -345,7 +345,7 @@ describe('/enable/spp', () => {
       instance_id: VALID_INSTANCE,
       token_hash: await hashWithPepper(payload.credential, testEnv),
       consent_acked_at: expect.any(Number),
-      consent_disclosure_version: 'spp-consent-v4-audio-return',
+      consent_disclosure_version: 'spp-consent-v4-audio-return@en-US',
     });
     expect(binding.consent_acked_at).toBe(binding.last_seen_at);
     expect(JSON.stringify(binding)).not.toContain(payload.credential);

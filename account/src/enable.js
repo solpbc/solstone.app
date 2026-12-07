@@ -1,3 +1,4 @@
+import { accountLocale } from '../../i18n/account.mjs';
 import { recoverableRootForEnable } from './spb-closure.js';
 import { createRestoreGrant } from './spb-restore-grant.js';
 import {
@@ -102,7 +103,28 @@ const ENABLE_SPL_PATH = '/enable/spl';
 const ENABLE_SPB_PATH = '/enable/backup';
 const ENABLE_SPP_PATH = '/enable/spp';
 const ENABLE_SME_PATH = '/enable/solstone-me';
+const CONSENT_VERSION_PART_REGEX = /^[^\s@\x00-\x1f\x7f]+$/;
+const LOCALIZED_CONSENT_VERSION_REGEX = /^[^\s@\x00-\x1f\x7f]+@[^\s@\x00-\x1f\x7f]+$/;
+// Frozen bare version admitted solely for in-flight waiting handoffs across rollout.
+const LEGACY_SPP_WAITING_DISCLOSURE_VERSION = 'spp-consent-v4-audio-return';
 const encoder = new TextEncoder();
+
+export function consentDisclosureVersion(baseVersion, locale = accountLocale()) {
+  if (typeof baseVersion !== 'string' || !CONSENT_VERSION_PART_REGEX.test(baseVersion)) {
+    throw new Error('invalid consent disclosure base version');
+  }
+  if (typeof locale !== 'string' || !CONSENT_VERSION_PART_REGEX.test(locale)) {
+    throw new Error('invalid consent disclosure locale');
+  }
+  return `${baseVersion}@${locale}`;
+}
+
+function isValidWaitingSppDisclosureVersion(value) {
+  return typeof value === 'string' && (
+    LOCALIZED_CONSENT_VERSION_REGEX.test(value)
+    || value === LEGACY_SPP_WAITING_DISCLOSURE_VERSION
+  );
+}
 const decoder = new TextDecoder();
 const RESUME_PATH_WHITELIST = new Map([
   [ENABLE_SPL_PATH, validateSplResumeParams],
@@ -874,6 +896,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
 
   if (standing === 'not_entitled') {
     if (!onSale) return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
+    const disclosureVersion = consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION);
     // On sale: the consent is kept on a waiting handoff, not a binding, and no credential is
     // made. Each time the journal asks, the answer is worked out again, so the journal finishes
     // turning it on by itself once the subscription is active.
@@ -885,7 +908,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
         state: 'awaiting_subscription',
         instance_id: instance,
         consent_acked_at: nowMs,
-        consent_disclosure_version: SPP_CONSENT_DISCLOSURE_VERSION,
+        consent_disclosure_version: disclosureVersion,
         // Server-held authorization admitted by the verification above. Client fields
         // never supply this marker, and no signed assertion needs to be retained.
         possession_proved: proof.kind === 'supplied',
@@ -912,10 +935,17 @@ export async function handleEnableSppConfirm(req, env, ctx) {
     return noStoreHtml(renderEnableSppJournalLimit());
   }
 
+  const disclosureVersion = consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION);
   let payload;
   try {
     payload = await bindAndMintSpp(env, {
-      accountId, instance, consentAckedAt: nowMs, nowMs, capped: standing === 'entitled_capped', nonce,
+      accountId,
+      instance,
+      consentAckedAt: nowMs,
+      nowMs,
+      capped: standing === 'entitled_capped',
+      consentDisclosureVersion: disclosureVersion,
+      nonce,
     });
   } catch {
     // The transaction rolled back; a losing submit cannot replace the token
@@ -945,9 +975,15 @@ async function bindAndMintSpp(env, {
   consentAckedAt,
   nowMs,
   capped = false,
-  consentDisclosureVersion = SPP_CONSENT_DISCLOSURE_VERSION,
+  consentDisclosureVersion,
+  allowLegacyVersion = false,
   nonce,
 }) {
+  const validVersion = typeof consentDisclosureVersion === 'string' && (
+    LOCALIZED_CONSENT_VERSION_REGEX.test(consentDisclosureVersion)
+    || (allowLegacyVersion && consentDisclosureVersion === LEGACY_SPP_WAITING_DISCLOSURE_VERSION)
+  );
+  if (!validVersion) throw new Error('invalid consent disclosure version');
   const token = generateSessionToken();
   const tokenHash = await hashWithPepper(token, env);
   const payload = {
@@ -1008,6 +1044,10 @@ async function resolveWaitingSpp(env, { handoffHash, accountId, waiting, nowMs }
     ? waiting.instance_id
     : null;
   if (!instance) return handoffJson({ error: 'gone' }, { status: 410 });
+  const disclosureVersion = isValidWaitingSppDisclosureVersion(waiting.consent_disclosure_version)
+    ? waiting.consent_disclosure_version
+    : null;
+  if (!disclosureVersion) return handoffJson({ error: 'gone' }, { status: 410 });
   // An unsigned consent admitted before enforcement cannot later create a first
   // binding. A verified consent can finish within this handoff's existing TTL.
   if (env.SERVICE_ENABLE_PROOF_REQUIRED === 'true'
@@ -1041,9 +1081,8 @@ async function resolveWaitingSpp(env, { handoffHash, accountId, waiting, nowMs }
     consentAckedAt,
     nowMs,
     capped: standing === 'entitled_capped',
-    consentDisclosureVersion: typeof waiting.consent_disclosure_version === 'string'
-      ? waiting.consent_disclosure_version
-      : SPP_CONSENT_DISCLOSURE_VERSION,
+    consentDisclosureVersion: disclosureVersion,
+    allowLegacyVersion: true,
   });
   if (payload === 'journal_limit') return handoffJson(limit, noCache);
   if (!payload) return handoffJson({ error: 'gone' }, { status: 410 });
@@ -1157,12 +1196,13 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   // The binding records the owner's consent for this journal; it does not depend on
   // payment. Whether this journal can actually connect is the mint's entitlement gate,
   // so an owner who consents before subscribing is not asked again afterward.
+  const disclosureVersion = consentDisclosureVersion(SME_CONSENT_DISCLOSURE_VERSION);
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,
     nowMs,
     consentAckedAt: nowMs,
-    consentDisclosureVersion: SME_CONSENT_DISCLOSURE_VERSION,
+    consentDisclosureVersion: disclosureVersion,
   });
   // This journal is already held by another active sign-in: nothing is bound or reconciled.
   if (!bound) return smeError(409);
