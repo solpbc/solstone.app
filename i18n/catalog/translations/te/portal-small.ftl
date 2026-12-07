@@ -550,9 +550,9 @@ account.portal.all = మొత్తం
 
 account.portal.arein = నమోదులూ ఇక్కడ ఉన్నాయి:
 
-account.portal.article8ofourarticlesofincorporation = మా నమోదు పత్రాలలోని ఆర్టికల్ 8
+account.portal.article8ofourarticlesofincorporation = Article 8 of our articles of incorporation
 
-account.portal.articleiiiofthebylaws = నియమావళిలోని ఆర్టికల్ III
+account.portal.articleiiiofthebylaws = Article III of the bylaws
 
 account.portal.asoffturn = ఆఫ్‌లో ఉన్నట్టు చూపిస్తే,
 
@@ -747,7 +747,7 @@ account.portal.renewsonat = { $date } న { $price } ధరకు రెన్�
 
 account.portal.requestistiedyoursignin = ఈ అభ్యర్థన మీ సైన్-ఇన్‌కు ముడిపడి ఉంది
 
-account.portal.restated20260501and = (2026-05-01 పునఃప్రకటన) మరియు
+account.portal.restated20260501and = (restated 2026-05-01) and
 
 account.portal.sayswhoelsecanseethemthereandwhy = ఆ వివరాలు అక్కడ ఇంకెవరు చూడగలరో, ఎందుకో చెబుతుంది.
 

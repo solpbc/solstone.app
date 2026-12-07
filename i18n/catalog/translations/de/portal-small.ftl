@@ -1011,7 +1011,7 @@ account.portal.renewsonat = verlängert sich am { $date } für { $price }, { $ta
 
 account.portal.requestistiedyoursignin = die Anfrage ist an deine Anmeldung gebunden
 
-account.portal.restated20260501and = (neu gefasst am 2026-05-01) und
+account.portal.restated20260501and = (restated 2026-05-01) and
 
 account.portal.sayswhoelsecanseethemthereandwhy = erklärt, wer diese Angaben dort außerdem sehen kann und warum.
 

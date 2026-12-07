@@ -1011,7 +1011,7 @@ account.portal.renewsonat = { $date } को { $price } पर नवीनी�
 
 account.portal.requestistiedyoursignin = अनुरोध आपके साइन-इन रिकॉर्ड से जुड़ा है
 
-account.portal.restated20260501and = (2026-05-01 को फिर से लिखकर जारी) और
+account.portal.restated20260501and = (restated 2026-05-01) and
 
 account.portal.sayswhoelsecanseethemthereandwhy = बताती है कि वहाँ उन्हें और कौन देख सकता है और क्यों।
 

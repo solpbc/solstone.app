@@ -108,7 +108,7 @@ site.brand.notsurejustasktheresa = hai un dubbio? chiedi. c'è un modulo di cont
 
 site.brand.onelogoacrosstheecosystemthesolstone = un solo logo in tutto l'ecosistema — il logo { $slot-1 } a piena estensione, sol orange { $slot-2 }#E8913A{ $slot-3 } ovunque. parti dallo squircle incorporato (l'aspetto dell'icona installata); il quadrato al vivo è la sorgente iOS, e la variante trasparente con centro in tile crema è per { $slot-4 } { $slot-5 } { $slot-6 }.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un paragrafo{ $slot-2 }{ $slot-3 } è una piattaforma di diario personale. l'app di { $slot-4 } prende ciò che condividi con lei, e tutto va nel tuo diario. da lì emergono capacità che nessuno ha per conto proprio: un grafo della conoscenza di ogni persona e di ogni progetto nella tua vita, e la ricerca su tutto. ricordo ambientale automatico, così puoi essere pienamente presente. il tuo diario è sempre privato, solo tuo. { $slot-5 } è l'azienda che c'è dietro, una società benefit con patti legali che fanno valere la privacy dei dati e il controllo di chi lo tiene. open source, self-hosted, e servizi opzionali di cui ti puoi fidare.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }one paragraph{ $slot-2 }{ $slot-3 } is a personal journal platform. the { $slot-4 } app takes in what you share with it, and all of it goes into your journal. from that emerge capabilities no one has on their own: a knowledge graph of every person and project in your life, and search across everything. ambient automatic memory so you can be fully present. your journal is always private, only yours. { $slot-5 } is the company behind it, a public benefit corporation with legal covenants that enforce data privacy and owner control. open source, self-hosted, and optional services you can trust.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }una frase{ $slot-2 }una memoria che si forma da sé, in sottofondo, così puoi vivere appieno il momento.
 
@@ -3108,7 +3108,7 @@ site.llms.docs = Documentazione
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = il progetto è mantenuto da { $slot-1 } ({ $slot-2 } una società benefit del colorado. i patti sui dati nel suo atto costitutivo non possono essere modificati senza la firma personale del fondatore, e dopo il fondatore il linguaggio può solo diventare più forte, mai più debole. ogni acquisizione è condizionata: il successore deve essere legalmente vincolato a preservare uno scopo di beneficio sostanzialmente equivalente e ad assumere patti non meno protettivi dell'articolo 8. il codice è open source.
+site.llms.theprojectismaintainedbysolpbc = the project is maintained by { $slot-1 } ({ $slot-2 } a colorado public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8. the code is open source.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = il tuo diario tiene trascrizioni, persone e progetti, riunioni, un grafo della conoscenza e insight quotidiani. è una cartella di directory datate. il tuo diario ha la ricerca full-text, la consultazione delle trascrizioni e viste di calendario.
 
@@ -4554,7 +4554,7 @@ site.skill.instructions = istruzioni
 
 site.skill.quickreference = riferimento rapido
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } è una società benefit. i patti sui dati nel suo atto costitutivo non si possono modificare senza la firma personale del fondatore, e dopo il fondatore il linguaggio può solo diventare più forte, mai più debole. ogni acquisizione è condizionata: il successore deve essere legalmente vincolato a preservare uno scopo di beneficio sostanzialmente equivalente e ad assumere patti non meno protettivi dell'articolo 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } is a public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8.
 
 site.skill.solstoneinstallation = installazione di { $slot-1 }
 
