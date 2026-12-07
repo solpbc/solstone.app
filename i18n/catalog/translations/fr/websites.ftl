@@ -908,7 +908,7 @@ site.brandstickers.qrwhitename = code QR, blanc
 
 site.brandstickers.size = format.
 
-site.brandstickers.sizebody = nous distribuons du 2 po, et 1 po et 3 po fonctionnent aussi. les fichiers du logo et du bloc-signature sont vectoriels et s’agrandissent à n’importe quelle taille. l’icône de l’app et le code QR font 2048 px, ce qui tient 300 dpi jusqu’à environ 6,8 po.
+site.brandstickers.sizebody = nous distribuons du 2 po, et 1 po et 3 po fonctionnent aussi. les fichiers du logo et du bloc-signature sont vectoriels et s’adaptent à n’importe quelle taille. l’icône de l’app et le code QR font 2048 px, ce qui tient 300 dpi jusqu’à environ 6,8 po.
 
 site.brandstickers.stickersheading = les autocollants
 
@@ -1682,9 +1682,9 @@ site.features.agentrecordbody = ton journal consigne ce que chaque agent connect
 
 site.features.agentrecordcap = chaque requête d’un agent connecté est consignée avec son issue.
 
-site.features.agentrecordhead = une trace de chaque requête d’agent
+site.features.agentrecordhead = un enregistrement de chaque requête d’agent
 
-site.features.agentrecordpeek = voir dans un journal : le relevé d’activité des agents montrant les requêtes et comment chacune s’est terminée
+site.features.agentrecordpeek = voir dans un journal : l’enregistrement d’activité des agents montrant les requêtes et comment chacune s’est terminée
 
 site.features.agents = agents
 
@@ -1736,9 +1736,9 @@ site.features.apictureinthejournalwithits = une photo dans le journal avec sa l�
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } et Garmin, tels qu’ils ont été reçus, sans moyenne ni comparaison.
 
-site.features.appsoutalt = paramètres de confidentialité dans l’app { $slot-1 } pour { $slot-2 }, montrant l’option de fenêtre privée pour Edge et Firefox définie en anglais, les gestionnaires de mots de passe exclus par défaut et les mots-clés de titre
+site.features.appsoutalt = paramètres de confidentialité dans l’app { $slot-1 } pour { $slot-2 }, montrant l’option de fenêtre privée pour Edge et Firefox définie en anglais, les apps de gestionnaires de mots de passe exclues par défaut et les mots-clés de titre
 
-site.features.appsoutcap = les gestionnaires de mots de passe connus sont exclus par défaut ; ajoute n’importe quelle app en cours d’exécution ou un mot-clé de titre de fenêtre.
+site.features.appsoutcap = les apps de gestionnaires de mots de passe connues sont exclues par défaut ; ajoute n’importe quelle app en cours d’exécution ou un mot-clé de titre de fenêtre.
 
 site.features.appsoutpeek = voir dans l’app : paramètres des apps exclues dans l’app { $slot-1 } pour { $slot-2 }
 
@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = les notes de { $slot-1 } sur l’ann
 
 site.features.confidentialprocessingthatchecksbeforeitsends = traitement confidentiel, avec vérification avant l’envoi{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 } ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel chaque réponse correspond. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails importer. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
+site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 } ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel chaque réponse correspond. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
 
 site.features.connectgranolawithyourownpersonalapi = connecte { $slot-1 } avec ta propre clé d’API personnelle, incluse dans { $slot-2 } Business et Enterprise. tes réunions arrivent avec leurs transcriptions, résumés et notes privées. les réunions nouvelles ou modifiées suivent dans l’heure. ton journal utilise la clé uniquement pour lire tes réunions sur { $slot-3 }.
 
@@ -2628,7 +2628,7 @@ site.home.r2check = chaque source a { $slot-1 }son propre interrupteur{ $slot-2 
 
 site.home.r2true = tu choisis ce qui y va.
 
-site.home.r3check = sur mac et { $slot-1 }, { $slot-2 }les apps que tu exclus{ $slot-3 } n’apparaissent jamais dans tes captures d’écran, et les gestionnaires de mots de passe connus sont exclus par défaut. tu peux aussi { $slot-4 }exclure des sites web{ $slot-5 }.
+site.home.r3check = sur mac et { $slot-1 }, { $slot-2 }les apps que tu exclus{ $slot-3 } n’apparaissent jamais dans tes images de l’écran, et les apps de gestionnaires de mots de passe connues sont exclues par défaut. tu peux aussi { $slot-4 }exclure des sites web{ $slot-5 }.
 
 site.home.r3true = tu choisis quelles apps et quels sites restent exclus.
 
@@ -2640,7 +2640,7 @@ site.home.r5check = active l’option, et les passages où d’autres personnes 
 
 site.home.r5true = tu peux exclure les autres voix.
 
-site.home.r6check = tu choisis l’agent et ce qu’il peut voir. ce qu’il lit part vers le service qui fait tourner cet agent, et ton journal garde { $slot-1 }une trace de chaque requête{ $slot-2 }.
+site.home.r6check = tu choisis l’agent et ce qu’il peut voir. ce qu’il lit part vers le service qui fait tourner cet agent, et ton journal garde { $slot-1 }un enregistrement de chaque requête{ $slot-2 }.
 
 site.home.r6true = rien ne lit ton journal tant que tu ne le connectes pas. un agent que tu connectes ne voit que ce que tu autorises, et ne peut ni modifier ni supprimer ce qui s’y trouve.
 
@@ -2650,7 +2650,7 @@ site.home.r7true = { $slot-1 } ne peut ni vendre tes données ni les concéder s
 
 site.home.r8check = il vit sur ton ordinateur, et le code qui le lit est { $slot-1 }entièrement open source et public{ $slot-2 }.
 
-site.home.r8true = si { $slot-1 } disparaissait, ton journal s’ouvrirait toujours.
+site.home.r8true = si { $slot-1 } disparaissait, ton journal s’ouvrirait quand même.
 
 site.home.readajournalfirst = lire un journal d’abord
 
@@ -2672,9 +2672,9 @@ site.home.step2body = active ton écran, ton audio ou autre chose, un élément 
 
 site.home.step2head = choisis ce qui y va
 
-site.home.step3alt = une activité dans le journal de démonstration : taille de trois bateaux d’écorce, avec son heure, sa note de calendrier, son lien de lieu vers Clopton Bridge et son résumé écrit
+site.home.step3alt = une activité dans le journal de démonstration : démarrage des trois bateaux, avec son heure, sa note de calendrier, son lien de lieu vers Clopton Bridge et son résumé écrit
 
-site.home.step3body = tes appareils se chargent de tout retenir. relis n’importe quelle journée : ce que tu as fait, avec qui tu étais et ce dont il a été question.
+site.home.step3body = tes appareils gardent. relis n’importe quelle journée : ce que tu as fait, avec qui tu étais et ce dont il a été question.
 
 site.home.step3head = vaque à ta journée
 
@@ -2694,13 +2694,13 @@ site.home.watchitplay = regarder la lecture
 
 site.home.williamalt = le journal de démonstration de William ouvert au mercredi 22 octobre, montrant sa chronologie du jour et le résumé d’une répétition du matin à The Theatre
 
-site.home.williambody = nous avons écrit un journal de démonstration : une année de la vie de William Shakespeare, 1595, consignée sur les dates de 2025, façon docufiction. le journal entier est public, et tout ce qu’un agent a produit sur cette page en provient.
+site.home.williambody = nous avons écrit un journal de démonstration : une année de la vie de William Shakespeare, 1595, consignée sur les dates de 2025, façon docudrame. le journal entier est public, et tout ce qu’un agent a produit sur cette page en provient.
 
 site.home.williamcta = ouvrir le journal de William
 
 site.home.williamhead = lis un journal avant d’en tenir un
 
-site.index.adaysactivitieswiththeafternoonofthe = les activités d’une journée dans le journal de démonstration, avec un résumé de la taille de trois bateaux d’écorce, la correction de William et un lien de lieu vers Clopton Bridge
+site.index.adaysactivitieswiththeafternoonofthe = les activités d’une journée dans le journal de démonstration, avec un résumé de la découpe de trois bateaux d’écorce, la correction de William et un lien de lieu vers Clopton Bridge
 
 site.index.alwayslocal = toujours en local
 
@@ -2740,7 +2740,7 @@ site.index.nextpart = partie suivante
 
 site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 août, la promenade vers Shottery :{ $slot-2 } tu as commencé à transformer l’histoire du bras cassé de son cousin en scène et tu t’es arrêté à temps. Elle a dit : "Je t’ai entendu t’arrêter." Après cela, vous avez marché près d’une heure sans parler. ({ $slot-3 }lien{ $slot-4 })
 
-site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 septembre :{ $slot-2 } sa réponse était chaleureuse. "J’aimerais mieux que tu manges." Elle était passée devant la maison, et : "Un autre carreau est cassé ; je ne l’ai pas fait réparer."
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 septembre :{ $slot-2 } sa réponse était chaleureuse. "J’aimerais mieux que tu manges." Elle était passée devant la maison, et : "Un autre carreau est cassé ; je ne l’ai pas réparé."
 
 site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 août, devant la grande maison :{ $slot-2 } tu lui as enfin répondu : "Je travaille là-bas. Je n’y vis pas… Ici." Elle a montré cette maison du doigt. Tu as demandé trois ans, et elle a dit : "Je te les donne jusqu’à ce que je te croie." ({ $slot-3 }lien{ $slot-4 })
 
@@ -2758,7 +2758,7 @@ site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 mars, à la maison
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 avril, au ruisseau :{ $slot-2 } elle a demandé : "Londres, Will, c’est là où tu travailles ou là où tu vis ?" Tu as répondu "Les deux", et elle a répliqué : "Ça fait trois réponses. Je n’en demandais qu’une." ({ $slot-3 }lien{ $slot-4 }) Tu y repensais encore à cheval sur la route du retour par Oxford.
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 avril, l’argent :{ $slot-2 } tu avais prévu d’apporter 60 shillings, mais 42 étaient discrètement partis rembourser les dettes de ton père, alors tu en as apporté 18. Elle ne t’a pas su gré de l’intention : ""Plutôt" n’achète pas le malt." ({ $slot-3 }lien{ $slot-4 })
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 avril, l’argent :{ $slot-2 } tu avais prévu d’apporter 60 shillings, mais 42 étaient discrètement partis rembourser les dettes de ton père, alors tu en as apporté 18. Elle ne t’a pas su gré de l’intention : "Plutôt n’achètera pas le malt." ({ $slot-3 }lien{ $slot-4 })
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 août :{ $slot-2 } "Ne me promets pas une maison, Will. Achètes-en une et j’y croirai." Tu as reconnu n’en avoir encore visité aucune. ({ $slot-3 }lien{ $slot-4 })
 
@@ -2766,7 +2766,7 @@ site.index.oneachofyourown = sur chacun de tes appareils, tu choisis ce que l’
 
 site.index.onlyyours = rien qu’à toi
 
-site.index.overallitwentwellthoughnotsmoothly = Dans l’ensemble ça s’est bien passé, sans être tout lisse. Vous avez commencé 2025 séparés, avec peu d’argent et une question difficile d’Anne que tu as esquivée. À la fin de l’année, tu y avais répondu par écrit. Anne apparaît dans 118 activités cette année-là. J’ai lu environ 20 des plus importantes en entier, donc ce récit suit le fil principal plutôt que chaque échange.
+site.index.overallitwentwellthoughnotsmoothly = Dans l’ensemble ça s’est bien passé, sans être tout lisse. Tu as commencé 2025 séparé, avec peu d’argent et une question difficile d’Anne que tu as esquivée. À la fin de l’année, tu y avais répondu par écrit. Anne apparaît dans 118 activités cette année-là. J’ai lu environ 20 des plus importantes en entier, donc ce récit suit le fil principal plutôt que chaque échange.
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Dans l’ensemble :{ $slot-2 } l’argent et ton temps passé à Londres ont créé des tensions toute l’année. Anne n’a cessé de réclamer des réponses franches plutôt que de beaux discours, et tu as peu à peu commencé à les lui donner. L’année s’est terminée avec la maison toujours à l’état de promesse, mais avec plus de confiance entre vous qu’en avril.
 
@@ -2796,7 +2796,7 @@ site.index.solstonethejournalyouve2 = { $slot-1 } : le journal dont tu as toujo
 
 site.index.springthequestionyoudodged = Printemps : la question que tu as esquivée
 
-site.index.theactivitypagewithclaudecodesfourteen = la page d’activité du journal montre les douze requêtes de Claude Code pour cette réponse. neuf ont été traitées, deux ont renvoyé "rien ne correspond", et une n’a pas pu aboutir.
+site.index.theactivitypagewithclaudecodesfourteen = la page d’activité du journal montre les douze requêtes de Claude Code pour cette réponse. neuf ont été servies, deux ont renvoyé "rien ne correspond", et une n’a pas pu aboutir.
 
 site.index.thejournalyouvealways = le journal dont tu as toujours rêvé, tenu pour toi.
 
@@ -2958,7 +2958,7 @@ site.integrate.forplacesincludelistsupto50aday = pour les lieux, { $slot-1 } lis
 
 site.integrate.getentityreturnsupto100notesapage = { $slot-1 } renvoie jusqu’à 100 notes par page, les plus récentes d’abord. { $slot-2 } à { $slot-3 } inverse cet ordre, et avec un seul { $slot-4 }, repasser { $slot-5 } dans { $slot-6 } avec les mêmes arguments lit la page suivante, { $slot-7 } donnant le total. { $slot-8 } lit une entité telle qu’à ce jour : les notes datées après sont omises et { $slot-9 } reste à ce jour ou avant, tandis que les notes sans date et la description reviennent inchangées. { $slot-10 } à false omet l’image tout en gardant { $slot-11 } et { $slot-12 }. { $slot-13 } à true réunit les notes et la description de chaque facette que cette connexion peut voir et qui contient l’entité, sans jamais en lire d’autre. { $slot-14 } accepte aussi { $slot-8 }, en ne gardant que les facettes où l’entité a une note datée, un dernier jour vu ou, avec les résumés, une activité à cette date ou avant. son { $slot-15 } à true ajoute à chaque ligne une courte description, un nombre de notes, { $slot-9 } et, avec les résumés, dans combien d’activités et sur combien de jours l’entité est apparue ainsi que ses premier et dernier jours.
 
-site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } avec { $slot-2 }, { $slot-3 }, { $slot-4 } à { $slot-5 } et { $slot-6 } à true renvoie uniquement { $slot-7 } et { $slot-8 } sur 366 jours au plus, sans lignes de jour, et son { $slot-9 } est toujours null. cela exige les entités et les résumés. il liste jusqu’à 200 personnes et 500 paires dans la limite de 96 Kio, personnes d’abord ; { $slot-10 } et { $slot-11 } indiquent chacun si leur liste s’est arrêtée plus tôt. chaque personne garde sa référence, son lien et des décomptes séparés pour les photos importées, et seules la présence ou la prise de parole comptent pour la présence et les paires.
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } avec { $slot-2 }, { $slot-3 }, { $slot-4 } à { $slot-5 } et { $slot-6 } à true renvoie uniquement { $slot-7 } et { $slot-8 } sur 366 jours au plus, sans lignes de jour, et son { $slot-9 } est toujours null. cela exige les entités et les résumés. il liste jusqu’à 200 personnes et 500 paires dans la limite de 96 Kio, personnes d’abord ; { $slot-10 } et { $slot-11 } indiquent chacun si leur liste s’est arrêtée plus tôt. chaque personne garde sa référence, son lien et des décomptes séparés pour les photos importées, et seul le fait d’y assister ou d’être entendu compte pour la présence et les paires.
 
 site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } avec { $slot-2 } et { $slot-3 } lit une plage de dates de 366 jours au plus, par exemple un mois ou un an, à raison d’une ligne par jour : lien dans le journal, nombre d’activités et souvenir principal, ainsi que l’état du jour et les citations du propriétaire, avec leur activité d’origine, si la semaine a une page. une plage omet les lignes d’activité et renvoie jusqu’à 100 jours à la fois, ou autant de jours qu’il en tient en mode compact ; repasse { $slot-4 } dans { $slot-5 } avec les mêmes arguments pour continuer. les jours après aujourd’hui sont omis.
 
@@ -2972,7 +2972,7 @@ site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 },
 
 site.integrate.listactivitiesbydayorinclusivedate = lister les activités d’un jour ou d’une plage de dates inclusive, avec leur facette, type, source, heures, durée, participants, entités et une référence. avec les lieux, une activité indique son lieu quand elle en a un, au niveau de détail choisi. les personnes vues dans les photos importées sont listées à part de celles vues à l’écran. une activité dans plusieurs facettes est listée une fois, avec les autres dans { $slot-1 }. filtre par personne ou entité, selon leur rôle ou par type d’activité, comme lecture ou réunion. l’outil peut aussi renvoyer uniquement les colonnes demandées, ou compter les activités au lieu de les lister.
 
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } filtre ses propres lignes et n’a ni { $slot-2 } ni { $slot-3 }. { $slot-4 } et { $slot-5 } acceptent un nom ou une référence. une entité peut être une personne, un projet, un livre, un lieu ou tout autre élément suivi par ton journal, recherché dans chaque facette lisible par cette connexion. { $slot-6 } ne garde que les rôles indiqués : { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } ou { $slot-12 }. { $slot-13 } accepte un type d’activité, comme lecture ou réunion, ou une liste de 20 au plus. { $slot-14 } à true raccourcit les lignes aux titre, facette, jour, début, durée, type, source, référence, lien, autres facettes et { $slot-15 }, pour en lire beaucoup à la fois. une ligne avec { $slot-15 } n’a pas de source lisible par cette connexion, donc { $slot-16 } n’en renvoie aucune.
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } filtre ses propres lignes et n’a ni { $slot-2 } ni { $slot-3 }. { $slot-4 } et { $slot-5 } acceptent un nom ou une référence. une entité peut être une personne, un projet, un livre, un lieu ou tout autre élément que ton journal garde, recherché dans chaque facette lisible par cette connexion. { $slot-6 } ne garde que les rôles indiqués : { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } ou { $slot-12 }. { $slot-13 } accepte un type d’activité, comme lecture ou réunion, ou une liste de 20 au plus. { $slot-14 } à true raccourcit les lignes aux titre, facette, jour, début, durée, type, source, référence, lien, autres facettes et { $slot-15 }, pour en lire beaucoup à la fois. une ligne avec { $slot-15 } n’a pas de source lisible par cette connexion, donc { $slot-16 } n’en renvoie aucune.
 
 site.integrate.listactivitieswithfieldsreturnsonlythecolumns = { $slot-1 } avec { $slot-2 } ne renvoie que les colonnes que tu choisis pour chaque activité : { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, { $slot-14 }, { $slot-15 }, { $slot-16 } et { $slot-17 }. { $slot-18 } est l’heure sur l’horloge, HH:MM:SS, dans le fuseau horaire de ton journal. { $slot-19 } exige les lieux et { $slot-20 } exige les entités ; { $slot-21 } et { $slot-22 } proviennent de l’activité, et toute colonne sans donnée à afficher est omise de cette ligne. une page contient jusqu’à 1 000 activités et jusqu’à 192 Kio de lignes d’activité, selon la première limite atteinte. repasse { $slot-23 } dans { $slot-24 } avec les mêmes filtres et champs pour lire la page suivante. une activité trop volumineuse pour tenir seule dans une page renvoie une erreur : demande moins de champs ou lis les lignes complètes de ce jour. { $slot-25 } ne se combine ni avec { $slot-26 } ni avec { $slot-27 }. avec { $slot-28 }, { $slot-29 } vaut 1 000 par défaut ; sans cela, 10, jusqu’à 100.
 
@@ -3100,7 +3100,7 @@ site.join.newheading = tu n’as pas encore de journal ?
 
 site.join.open = ouvrir dans solstone
 
-site.join.privacy = la partie de ce lien qui nomme l’espace reste dans ton navigateur, de sorte que sol pbc ne sait jamais à quel espace tu as été invité.
+site.join.privacy = la partie de ce lien qui nomme l’espace reste dans ton navigateur, de sorte que sol pbc ne voit jamais à quel espace tu as été invité.
 
 site.join.title = invitation à une mémoire partagée · solstone
 
@@ -3478,7 +3478,7 @@ site.pagegallery.catprep = réponses et préparation
 
 site.pagegallery.catstories = récits et souvenirs
 
-site.pagegallery.closebody = ton journal reste sur ton appareil. choisis ce que Claude ou ChatGPT peut voir quand tu veux poser une question ou créer quelque chose de nouveau, et déconnecte-le quand tu veux.
+site.pagegallery.closebody = ton journal reste sur ton appareil. choisis ce que Claude ou ChatGPT peut voir quand tu veux poser une question ou créer quelque chose de nouveau, et déconnecte quand tu veux.
 
 site.pagegallery.closeheading = essaie n’importe quel prompt sur ton propre journal
 
@@ -3500,7 +3500,7 @@ site.pagegallery.demoprefix = chaque création ici a été réalisée à partir 
 
 site.pagegallery.demosuffix = (une année complète d’entrées fictives de 1595 datées en 2025). ouvre n’importe quelle création pour l’essayer, télécharge les fichiers bruts ou copie les prompts tels qu’exécutés pour les essayer sur ton propre journal.
 
-site.pagegallery.description = livres, cartes, films, tableaux, audio et objets 3D interactifs créés par Claude, ChatGPT et ElevenLabs à partir d’un journal solstone, avec les prompts bruts pour les essayer chez toi.
+site.pagegallery.description = livres, cartes, films, tableaux, audio et objets 3D interactifs créés par Claude, ChatGPT et ElevenLabs à partir d’un journal solstone, avec les prompts bruts pour les essayer toi-même.
 
 site.pagegallery.expandprompt = lire le prompt complet
 
@@ -3728,7 +3728,7 @@ site.pagegallery.item21act3 = ouvrir la légende ChatGPT
 
 site.pagegallery.item21act4 = télécharger le .stl ChatGPT
 
-site.pagegallery.item21alt = rendu 3D d’une sculpture circulaire blanc mat posée à côté d’une règle et d’un crayon
+site.pagegallery.item21alt = rendu 3D d’une sculpture circulaire blanche mate posée à côté d’une règle et d’un crayon
 
 site.pagegallery.item21builder = créé par Claude et ChatGPT
 
@@ -3772,7 +3772,7 @@ site.pagegallery.item24builder = créé par Claude
 
 site.pagegallery.item24format = page interactive
 
-site.pagegallery.item24hook = quatre fils créatifs suivis tout au long de l’année à travers notes de bureau, brouillons, mémos vocaux, conversations et photographies.
+site.pagegallery.item24hook = quatre fils créatifs retracés tout au long de l’année à travers notes de bureau, brouillons, mémos vocaux, conversations et photographies.
 
 site.pagegallery.item24title = pistes d’idées
 
@@ -3814,7 +3814,7 @@ site.pagegallery.item27builder = créé par Claude et ChatGPT
 
 site.pagegallery.item27format = atlas interactif
 
-site.pagegallery.item27hook = une année entière d’éléments du journal regroupés par sens en îlots interactifs à zoomer, explorer et ouvrir.
+site.pagegallery.item27hook = une année entière d’éléments du journal regroupés par sens en îlots interactifs à zoomer, rechercher et ouvrir.
 
 site.pagegallery.item27title = une carte de l’année
 
