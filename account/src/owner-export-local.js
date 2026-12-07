@@ -1,5 +1,5 @@
 import { decryptEmail } from './crypto.js';
-import { OWNER_DATA_INVENTORY } from './owner-data-inventory.js';
+import { ownerDataInventory } from './owner-data-inventory.js';
 import { passkeyLabel, truncateIp, uaLabel } from './settings.js';
 
 const IDENTIFIER_RE = /^[A-Za-z_][A-Za-z0-9_]*$/;
@@ -116,14 +116,15 @@ export async function collectOwnerLocalExport({
   db,
   env,
   accountId,
-  inventory = OWNER_DATA_INVENTORY,
+  inventory,
   clock = Date.now,
 }) {
   if (!db || !env || typeof accountId !== 'string' || !accountId) {
     return { ok: false, error: 'invalid_identifier' };
   }
 
-  const exportableClasses = (inventory || []).filter(
+  const activeInventory = inventory === undefined ? ownerDataInventory() : inventory;
+  const exportableClasses = (activeInventory || []).filter(
     (entry) => entry && entry.exportTreatment === 'exportable'
   );
 

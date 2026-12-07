@@ -1,4 +1,5 @@
-import { t } from '../../i18n/account.mjs';
+import { english, t as rawT } from '../../i18n/account.mjs';
+const t = (id, values) => english(() => rawT(id, values));
 
 // The cancel function: one page per paid subscription, reachable from its service's page and
 // the billing page, where the owner sees what they are canceling, may give their name, picks the

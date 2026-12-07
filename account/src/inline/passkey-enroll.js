@@ -1,4 +1,4 @@
-import { scriptText } from '../../../i18n/account.mjs';
+import { appendExplicitLang, scriptText } from '../../../i18n/account.mjs';
 
 // source:
 // (function () {
@@ -14,7 +14,11 @@ import { scriptText } from '../../../i18n/account.mjs';
 //   proof) — follow its step_up_url instead of showing the generic error.
 // })();
 
-export const ENROLL_JS = `(function () {
+export function enrollJs() {
+  const homeUrl = JSON.stringify(appendExplicitLang('/'));
+  const startUrl = JSON.stringify(appendExplicitLang('/passkey/register/start'));
+  const finishUrl = JSON.stringify(appendExplicitLang('/passkey/register/finish'));
+  return `(function () {
   if (typeof window.PublicKeyCredential !== 'function') return;
   var addButton = document.getElementById('passkey-add');
   var skipButton = document.getElementById('passkey-skip');
@@ -87,7 +91,7 @@ export const ENROLL_JS = `(function () {
     };
   }
 
-  if (skipButton) skipButton.addEventListener('click', function () { location.href = '/'; });
+  if (skipButton) skipButton.addEventListener('click', function () { location.href = ${homeUrl}; });
 
   addButton.addEventListener('click', function () {
     if (errorEl) { errorEl.hidden = true; errorEl.textContent = ''; }
@@ -95,7 +99,7 @@ export const ENROLL_JS = `(function () {
     if (skipButton) skipButton.disabled = true;
     var friendlyName = friendlyNameInput ? friendlyNameInput.value.trim() : '';
 
-    fetch('/passkey/register/start', {
+    fetch(${startUrl}, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: '{}',
     }).then(function (response) {
       if (!response.ok) return followStepUpOrThrow(response, 'start');
@@ -105,7 +109,7 @@ export const ENROLL_JS = `(function () {
       return navigator.credentials.create({ publicKey: decodeCreationOptions(body.options) });
     }).then(function (credential) {
       if (!credential) return null;
-      return fetch('/passkey/register/finish', {
+      return fetch(${finishUrl}, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'same-origin',
@@ -114,7 +118,8 @@ export const ENROLL_JS = `(function () {
     }).then(function (response) {
       if (!response) return null;
       if (!response.ok) return followStepUpOrThrow(response, 'finish');
-      location.href = '/';
+      location.href = ${homeUrl};
     }).catch(showError);
   });
 })();`;
+}

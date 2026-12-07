@@ -1,6 +1,9 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import {
   TEST_CSRF,
   installRelayFetchMock,
@@ -49,11 +52,23 @@ describe.each(SERVICES)('$name: one account holds an instance at a time', (svc) 
     return { env, owner, stranger, strangerSession, ownerSession };
   }
 
-  const confirm = (env, session, nonce = NONCE) => worker.fetch(new Request(`https://services.solstone.app${svc.path}`, {
-    method: 'POST',
-    headers: { Origin: 'https://services.solstone.app', Cookie: session.cookie, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ csrf: TEST_CSRF, nonce, action: 'allow', instance: INSTANCE, ...svc.form }),
-  }), env, { waitUntil() {} });
+  const confirm = async (env, session, nonce = NONCE) => {
+    const formFields = { csrf: TEST_CSRF, nonce, action: 'allow', instance: INSTANCE, ...svc.form };
+    if (svc.name === 'spp' || svc.name === 'sme') {
+      formFields.consent_disclosure = await signConsentDisclosure({
+        accountId: session.accountId,
+        baseVersion: svc.name === 'spp' ? SPP_CONSENT_DISCLOSURE_VERSION : SME_CONSENT_DISCLOSURE_VERSION,
+        instanceId: INSTANCE,
+        nonce,
+        service: svc.name,
+      }, env);
+    }
+    return worker.fetch(new Request(`https://services.solstone.app${svc.path}`, {
+      method: 'POST',
+      headers: { Origin: 'https://services.solstone.app', Cookie: session.cookie, 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(formFields),
+    }), env, { waitUntil() {} });
+  };
 
   const holders = async () => (await workerEnv.DB
     .prepare(`SELECT account_id FROM ${svc.table} WHERE instance_id = ?`).bind(INSTANCE).all()).results.map((r) => r.account_id);

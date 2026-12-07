@@ -2,7 +2,8 @@ import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { decryptEmail, encryptEmail, hashServiceHandoffNonce } from '../src/crypto.js';
-import { verifyEnableResume } from '../src/enable.js';
+import { signConsentDisclosure, verifyEnableResume } from '../src/enable.js';
+import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
 import {
   TEST_CSRF,
   installConsoleSpy,
@@ -159,7 +160,7 @@ describe('/enable/solstone-me', () => {
     const session = await seedSession(account.accountId, { testEnv });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
 
-    const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
     const body = await response.text();
 
     expect(response.status).toBe(200);
@@ -190,7 +191,7 @@ describe('/enable/solstone-me', () => {
       sourceRef: 'sub_sme_paid',
     });
 
-    const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
 
     expect(response.status).toBe(200);
     await expect(decryptedHandoff(VALID_NONCE, testEnv)).resolves.toMatchObject({ state: 'approved' });
@@ -207,7 +208,7 @@ describe('/enable/solstone-me', () => {
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
 
-    const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
     const body = await response.text();
 
     expect(response.status).toBe(200);
@@ -240,7 +241,7 @@ describe('/enable/solstone-me', () => {
       currentPeriodEnd: Math.floor(Date.now() / 1000) - 15 * 86400,
     });
 
-    await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
 
     await expect(decryptedHandoff(VALID_NONCE, testEnv)).resolves.toMatchObject({ state: 'needs_subscription' });
   });
@@ -252,7 +253,7 @@ describe('/enable/solstone-me', () => {
     await seedSplBinding({ accountId: account.accountId, instanceId: OTHER_INSTANCE });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
 
-    await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
 
     await expect(rowCount('mcp_bridge_hostname_ledger')).resolves.toBe(0);
     await expect(rowCount('mcp_bridge_bindings')).resolves.toBe(0);
@@ -265,8 +266,8 @@ describe('/enable/solstone-me', () => {
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
 
-    await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
-    await worker.fetch(confirmRequest({ cookie: session.cookie, nonce: OTHER_NONCE }), testEnv);
+    await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
+    await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, nonce: OTHER_NONCE, testEnv }), testEnv);
 
     await expect(rowCount('sme_bindings')).resolves.toBe(1);
     await expect(rowCount('service_handoffs')).resolves.toBe(2);
@@ -279,7 +280,7 @@ describe('/enable/solstone-me', () => {
     const sentinel = { service: 'sme', state: 'sentinel' };
     await insertSmeHandoff({ testEnv, accountId: account.accountId, nonce: VALID_NONCE, payload: sentinel });
 
-    const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
 
     expect(response.status).toBe(503);
     await expect(decryptedHandoff(VALID_NONCE, testEnv)).resolves.toEqual(sentinel);
@@ -301,7 +302,7 @@ describe('/enable/solstone-me', () => {
       const testEnv = makeTestEnv();
       const account = await seedAccount({ testEnv });
       const session = await seedSession(account.accountId, { testEnv });
-      await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+      await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
       spy.assertNoSecrets([VALID_NONCE, VALID_INSTANCE]);
     } finally {
       spy.restore();
@@ -317,6 +318,17 @@ function smeUrl(overrides = {}) {
   });
   for (const [key, value] of [...params]) if (value === 'undefined') params.delete(key);
   return `https://services.solstone.app/enable/solstone-me?${params.toString()}`;
+}
+
+async function signedConfirmRequest({ accountId, testEnv, nonce = VALID_NONCE, extraForm = { instance: VALID_INSTANCE, data_ack: 'yes' }, ...rest }) {
+  const consentDisclosure = await signConsentDisclosure({
+    accountId,
+    baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+    instanceId: extraForm.instance || '',
+    nonce,
+    service: 'sme',
+  }, testEnv);
+  return confirmRequest({ nonce, extraForm: { ...extraForm, consent_disclosure: consentDisclosure }, ...rest });
 }
 
 function confirmRequest({

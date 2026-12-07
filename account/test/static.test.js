@@ -318,3 +318,43 @@ describe('portal colour literals', () => {
     expect(colourLiterals('style="--x:#A15F17;color:var(--x)"')).not.toEqual([]);
   });
 });
+
+describe('per-request i18n discipline', () => {
+  const I18N_CALL_RE = /\b(t|tPlain|htmlText|attrText|scriptText|countText|termsText|htmlLang|accountLocale)\s*\(/;
+
+  it('has no unpinned module-load i18n calls in account/src', () => {
+    const violations = [];
+    const scan = (dir) => {
+      for (const entry of readdirSync(dir, { withFileTypes: true })) {
+        const full = join(dir, entry.name);
+        if (entry.isDirectory()) { scan(full); continue; }
+        if (!entry.name.endsWith('.js')) continue;
+        const src = readFileSync(full, 'utf8');
+        if (!src.includes('i18n/account.mjs')) continue;
+        // Contract-path modules that locally alias t -> english(() => rawT(...)) are pinned.
+        if (/^const t = \([^)]*\) => english\(\(\) => rawT\(/m.test(src)) continue;
+        let topKind = 'none';
+        let topHeader = '';
+        const lines = src.split('\n');
+        for (let i = 0; i < lines.length; i++) {
+          const line = lines[i];
+          if (/^(export\s+)?(async\s+)?function\b/.test(line)) { topKind = 'fn'; continue; }
+          if (/^(export\s+)?class\b/.test(line)) { topKind = 'class'; continue; }
+          if (/^(export\s+)?const\s+[A-Za-z0-9_]+\s*=\s*(\([^)]*\)|[A-Za-z0-9_]+)\s*=>/.test(line)) { topKind = 'arrow'; continue; }
+          if (/^(export\s+)?(const|let)\s+[A-Za-z0-9_]+\s*=/.test(line)) {
+            topKind = 'decl';
+            topHeader = line;
+          }
+          if (topKind !== 'decl') continue;
+          const trimmed = line.trim();
+          if (trimmed.startsWith('//') || trimmed.startsWith('import ')) continue;
+          if (I18N_CALL_RE.test(line) && !line.includes('english(') && !topHeader.includes('english(') && !/\benT\(/.test(line)) {
+            violations.push(`${relative(srcDir, full)}:${i + 1}: ${trimmed}`);
+          }
+        }
+      }
+    };
+    scan(srcDir);
+    expect(violations).toEqual([]);
+  });
+});

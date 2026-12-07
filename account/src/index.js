@@ -1,3 +1,17 @@
+import {
+  appendExplicitLang,
+  appendExplicitLangOrigin,
+  english,
+  explicitLocaleSlug,
+  htmlLang,
+  isUnsafePathname,
+  PORTAL_ORIGIN,
+  requestMethod,
+  requestUrl,
+  resolveRequestLocale,
+  shouldSkipLangPath,
+  withRequestLocale,
+} from '../../i18n/account.mjs';
 import { reclaimApi, reclaimProofCookie, sweepClosureBackups } from './spb-closure.js';
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import {
@@ -126,7 +140,7 @@ import {
   renderSmeLanding,
   renderServicesTerms,
   renderVerify,
-  VERIFY_ERROR,
+  verifyError,
 } from './html.js';
 import {
   handleSupportCreate,
@@ -302,11 +316,88 @@ export async function verifyTurnstile(env, token, ip) {
   }
 }
 
+export { appendExplicitLang, appendExplicitLangOrigin };
+
+function mergeVary(existing, token) {
+  if (!existing) return token;
+  const parts = existing.split(',').map((part) => part.trim()).filter(Boolean);
+  if (parts.some((part) => part.toLowerCase() === token.toLowerCase() || part === '*')) {
+    return parts.join(', ');
+  }
+  return [...parts, token].join(', ');
+}
+
+function isRewritableLangTarget(target, origin) {
+  if (typeof target !== 'string' || !target) return false;
+  if (target.startsWith('/')) {
+    if (isUnsafePathname(target)) return false;
+    try {
+      const parsed = new URL(target, PORTAL_ORIGIN);
+      return parsed.origin === PORTAL_ORIGIN && !shouldSkipLangPath(parsed.pathname);
+    } catch {
+      return false;
+    }
+  }
+  try {
+    const parsed = new URL(target);
+    return parsed.origin === origin && !shouldSkipLangPath(parsed.pathname);
+  } catch {
+    return false;
+  }
+}
+
+function rewriteExplicitLangHtml(response, slug, origin) {
+  const safeSlug = slug.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  return new HTMLRewriter()
+    .on('a[href]', {
+      element(el) {
+        if (el.hasAttribute('data-lang-choice')) return;
+        const href = el.getAttribute('href');
+        if (!href) return;
+        const rewritten = appendExplicitLangOrigin(href, slug, origin);
+        if (rewritten !== href) el.setAttribute('href', rewritten);
+      },
+    })
+    .on('form[action]', {
+      element(el) {
+        const action = el.getAttribute('action');
+        if (!action || !isRewritableLangTarget(action, origin)) return;
+        const method = el.getAttribute('method');
+        const isGet = !method || method.trim().toLowerCase() === 'get';
+        if (isGet) {
+          el.append(`<input type="hidden" name="lang" value="${safeSlug}">`, { html: true });
+        } else {
+          const rewritten = appendExplicitLangOrigin(action, slug, origin);
+          if (rewritten !== action) el.setAttribute('action', rewritten);
+        }
+      },
+    })
+    .transform(response);
+}
+
 export function html(body, init = {}) {
-  return new Response(body, {
-    status: init.status || 200,
-    headers: { 'Content-Type': 'text/html; charset=utf-8', ...SECURITY_HEADERS, ...init.headers },
+  const headers = new Headers({
+    'Content-Type': 'text/html; charset=utf-8',
+    ...SECURITY_HEADERS,
   });
+  if (init.headers) {
+    for (const [key, value] of new Headers(init.headers).entries()) {
+      if (key === 'set-cookie') headers.append(key, value);
+      else headers.set(key, value);
+    }
+  }
+  headers.set('Cache-Control', 'no-store');
+  headers.set('Content-Language', htmlLang());
+  const slug = explicitLocaleSlug();
+  if (slug === null) {
+    headers.set('Vary', mergeVary(headers.get('Vary'), 'Accept-Language'));
+  }
+  const response = new Response(body, {
+    status: init.status || 200,
+    headers,
+  });
+  if (!slug || requestMethod() === 'HEAD') return response;
+  return rewriteExplicitLangHtml(response, slug, requestUrl()?.origin ?? PORTAL_ORIGIN);
 }
 
 export function json(data, init = {}) {
@@ -324,7 +415,7 @@ export function json(data, init = {}) {
 export function redirect(to, status = 303, headers = {}) {
   return new Response(null, {
     status,
-    headers: { Location: to, ...SECURITY_HEADERS, ...headers },
+    headers: { Location: appendExplicitLang(to), ...SECURITY_HEADERS, ...headers },
   });
 }
 
@@ -1217,32 +1308,42 @@ export class OwnerPurgeOrigin extends WorkerEntrypoint {
 export default {
   async fetch(req, env, ctx) {
     const isHead = req.method === 'HEAD';
-    const response = await routeRequest(isHead ? new Request(req, { method: 'GET' }) : req, env, ctx);
-    if (isHead) {
-      return new Response(null, { status: response.status, statusText: response.statusText, headers: response.headers });
-    }
-    return response;
+    const url = new URL(req.url);
+    const { locale, explicitSlug } = resolveRequestLocale(
+      req.headers.get('Accept-Language'),
+      url.searchParams.get('lang'),
+    );
+    return withRequestLocale({ locale, explicitSlug, url, method: req.method }, async () => {
+      const response = await routeRequest(isHead ? new Request(req, { method: 'GET' }) : req, env, ctx);
+      if (isHead) {
+        await response.body?.cancel();
+        return new Response(null, { status: response.status, statusText: response.statusText, headers: response.headers });
+      }
+      return response;
+    });
   },
   async scheduled(event, env, ctx) {
-    if (event.cron === DELETION_CRON) {
-      try {
-        await runAccountDeletionCoordinator(env);
-        await runSpbEraseJobs(env, ctx);
-        await runWithdrawalRecovery(env, ctx);
-        await runCancellationRecovery(env, ctx);
-        await runSolstoneMeOrphanDnsSweep(env);
-      } finally {
-        // A retained repository has its own deadline, independent of the
-        // old account's billing, DNS or service-purge reconciliation.
-        await sweepClosureBackups(env);
+    return english(async () => {
+      if (event.cron === DELETION_CRON) {
+        try {
+          await runAccountDeletionCoordinator(env);
+          await runSpbEraseJobs(env, ctx);
+          await runWithdrawalRecovery(env, ctx);
+          await runCancellationRecovery(env, ctx);
+          await runSolstoneMeOrphanDnsSweep(env);
+        } finally {
+          // A retained repository has its own deadline, independent of the
+          // old account's billing, DNS or service-purge reconciliation.
+          await sweepClosureBackups(env);
+        }
+      } else if (event.cron === SWEEP_CRON) {
+        await runSpbLapseSweep(env, ctx);
+      } else if (event.cron === RENEWAL_NOTICE_CRON) {
+        await runRenewalReminders(env);
+      } else {
+        await runRetention(env);
       }
-    } else if (event.cron === SWEEP_CRON) {
-      await runSpbLapseSweep(env, ctx);
-    } else if (event.cron === RENEWAL_NOTICE_CRON) {
-      await runRenewalReminders(env);
-    } else {
-      await runRetention(env);
-    }
+    });
   },
 };
 
@@ -1368,7 +1469,7 @@ async function handleSigninVerifyPost(req, env, reclaim = false) {
     const response = html(renderVerify({ reclaim,
       email: renderEmail,
       emailInputValue: emailOk ? '' : emailForEcho,
-      error: VERIFY_ERROR,
+      error: verifyError(),
       csrf,
       next: resume?.next || '',
       nextSig: resume?.nextSig || '',
@@ -1385,7 +1486,7 @@ async function handleSigninVerifyPost(req, env, reclaim = false) {
     await bumpOtpAttempts(env.DB, { emailLowerHash, nowMs, maxAttempts: OTP_MAX_ATTEMPTS });
     const response = html(renderVerify({ reclaim,
       email: emailLower,
-      error: VERIFY_ERROR,
+      error: verifyError(),
       csrf,
       next: resume?.next || '',
       nextSig: resume?.nextSig || '',
@@ -1408,7 +1509,7 @@ async function handleSigninVerifyPost(req, env, reclaim = false) {
     }));
     const response = html(renderVerify({ reclaim,
       email: emailLower,
-      error: VERIFY_ERROR,
+      error: verifyError(),
       csrf,
       next: resume?.next || '',
       nextSig: resume?.nextSig || '',
@@ -1428,7 +1529,7 @@ async function handleSigninVerifyPost(req, env, reclaim = false) {
   // own fresh proof. Past the deadline, sign-in stays refused.
   const deletion = await getActiveDeletionForAccount(env.DB, accountId);
   if (deletion && !deletionIsCancellable(deletion, nowMs)) {
-    const response = html(renderVerify({ reclaim, email: emailLower, error: VERIFY_ERROR, csrf, next: resume?.next || '', nextSig: resume?.nextSig || '' }));
+    const response = html(renderVerify({ reclaim, email: emailLower, error: verifyError(), csrf, next: resume?.next || '', nextSig: resume?.nextSig || '' }));
     return applyProofHeaders(response, carries);
   }
   await updateAccountLastSignin(env.DB, accountId, nowMs);

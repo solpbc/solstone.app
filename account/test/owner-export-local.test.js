@@ -6,7 +6,8 @@ import {
   OWNER_LOCAL_DEADLINE_MS,
   OWNER_LOCAL_RECORD_LIMIT,
 } from '../src/owner-export-local.js';
-import { OWNER_DATA_INVENTORY } from '../src/owner-data-inventory.js';
+import { ownerDataInventory } from '../src/owner-data-inventory.js';
+const OWNER_DATA_INVENTORY = ownerDataInventory();
 import { encryptEmail } from '../src/crypto.js';
 import {
   createDeletionProof,

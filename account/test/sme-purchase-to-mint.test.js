@@ -2,6 +2,8 @@ import { env as workerEnv } from 'cloudflare:test';
 import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
 import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
 import {
   TEST_CSRF,
@@ -48,8 +50,15 @@ describe('the agent connector: consent, purchase, and the mint', () => {
     await expectMint(home, env, 401, 'invalid_token');
 
     // The owner consents in the browser. They have not subscribed.
+    const consentToken = await signConsentDisclosure({
+      accountId: account.accountId,
+      baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+      instanceId: home.instanceId,
+      nonce: NONCE,
+      service: 'sme',
+    }, env);
     const consent = await postForm('/enable/solstone-me/confirm', env, session.cookie, {
-      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: home.instanceId, data_ack: 'yes',
+      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: home.instanceId, data_ack: 'yes', consent_disclosure: consentToken,
     });
     expect(consent.status).toBe(200);
     expect(await consent.text()).toContain('a subscription is needed');
@@ -124,8 +133,15 @@ describe('the agent connector: consent, purchase, and the mint', () => {
     const { calls } = installStripeFetchMock();
     installFakeSolstoneMeZone();
 
+    const consentToken = await signConsentDisclosure({
+      accountId: account.accountId,
+      baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+      instanceId: home.instanceId,
+      nonce: NONCE,
+      service: 'sme',
+    }, env);
     const consent = await postForm('/enable/solstone-me/confirm', env, session.cookie, {
-      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: home.instanceId, data_ack: 'yes',
+      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: home.instanceId, data_ack: 'yes', consent_disclosure: consentToken,
     });
     expect(consent.status).toBe(200);
     expect(await consent.text()).toContain('data-enable-state="done"');

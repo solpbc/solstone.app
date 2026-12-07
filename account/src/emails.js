@@ -8,7 +8,7 @@ import {
   hashWithPepper,
   normalizeCode,
 } from './crypto.js';
-import { OWNER_DATA_INVENTORY, rateBucketFamily } from './owner-data-inventory.js';
+import { ownerDataInventory, rateBucketFamily } from './owner-data-inventory.js';
 import { collectOwnerLocalExport } from './owner-export-local.js';
 import { smeOnSale } from './sme-service.js';
 import { collectOwnerRelayExport, relayExpectedInstanceIds } from './owner-export-relay.js';
@@ -36,7 +36,7 @@ import {
   renderEmailVerify,
   renderSignInEmails,
   renderTransparency,
-  VERIFY_ERROR,
+  verifyError,
 } from './html.js';
 import { forbidden, isValidEmail, originAllowed } from './index.js';
 import { getValidSession } from './session.js';
@@ -178,7 +178,7 @@ export async function handleVerifyEmailPost(req, env) {
     return signedInHtml(renderEmailVerify({
       address: addressOk ? addressLower : '',
       addressInputValue: addressOk ? '' : rawAddress.trim(),
-      error: VERIFY_ERROR,
+      error: verifyError(),
       alreadyVerified: false,
       menu,
     }));
@@ -205,7 +205,7 @@ export async function handleVerifyEmailPost(req, env) {
   return signedInHtml(renderEmailVerify({
     address: addressLower,
     addressInputValue: '',
-    error: VERIFY_ERROR,
+    error: verifyError(),
     alreadyVerified: false,
     menu,
   }));
@@ -320,21 +320,24 @@ export async function handleTransparency(req, env) {
 // download's own collector, one class per call and all at once, so one unreadable class is
 // named on the page instead of hiding the rest.
 const TRANSPARENCY_SIGN_IN_CLASSES = new Set(['accounts', 'account_emails', 'sessions', 'passkey_credentials']);
-const TRANSPARENCY_RECORD_INVENTORY = OWNER_DATA_INVENTORY
-  .filter((entry) => entry.exportTreatment === 'exportable' && !TRANSPARENCY_SIGN_IN_CLASSES.has(entry.name));
+function transparencyRecordInventory() {
+  return ownerDataInventory()
+    .filter((entry) => entry.exportTreatment === 'exportable' && !TRANSPARENCY_SIGN_IN_CLASSES.has(entry.name));
+}
 const RELAY_SOURCE_CLASSES = new Set(['spl_bindings', 'spp_bindings']);
 // A page load, not a download the owner asked for: the relay gets a page-sized budget.
 const TRANSPARENCY_RELAY_DEADLINE_MS = 3_000;
 
 async function collectTransparencyRecords(env, accountId) {
-  const results = await Promise.all(TRANSPARENCY_RECORD_INVENTORY.map(async (entry) => {
+  const inventory = transparencyRecordInventory();
+  const results = await Promise.all(inventory.map(async (entry) => {
     const one = await collectOwnerLocalExport({ db: env.DB, env, accountId, inventory: [entry] });
     return one.ok ? { cls: one.classes[0] } : { failed: entry.name, error: one.error };
   }));
   return {
     classes: results.filter((r) => r.cls).map((r) => r.cls),
     failed: results.filter((r) => r.failed).map((r) => r.failed),
-    descriptions: Object.fromEntries(TRANSPARENCY_RECORD_INVENTORY.map((entry) => [entry.name, entry.description])),
+    descriptions: Object.fromEntries(inventory.map((entry) => [entry.name, entry.description])),
   };
 }
 

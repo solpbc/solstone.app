@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { SME_PERMANENCE_PARTS } from '../src/html.js';
+import { smePermanenceParts } from '../src/html.js';
 import {
   installStripeFetchMock,
   makeTestEnv,
@@ -62,8 +62,9 @@ describe('the solstone.me service page and its catalog row', () => {
       expect(response.headers.get('Cache-Control')).toBe('no-store');
       expect(html).toContain('<h1>solstone.me</h1>');
       // § 14 promises the permanence is shown before any subscription is taken.
-      const disclosure = html.indexOf(SME_PERMANENCE_PARTS[0]);
-      for (const part of SME_PERMANENCE_PARTS) expect(html).toContain(part);
+      const parts = smePermanenceParts();
+      const disclosure = html.indexOf(parts[0]);
+      for (const part of parts) expect(html).toContain(part);
       const checkout = html.indexOf('action="/services/solstone-me/checkout"');
       expect(disclosure).toBeGreaterThan(-1);
       expect(checkout).toBeGreaterThan(disclosure);

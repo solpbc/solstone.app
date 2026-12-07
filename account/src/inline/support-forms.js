@@ -6,7 +6,8 @@ import { scriptText } from '../../../i18n/account.mjs';
 //   progress. Native form submission remains the authorization path.
 // })();
 
-export const SUPPORT_FORMS_JS = String.raw`(function () {
+export function supportFormsJs() {
+  return String.raw`(function () {
   document.addEventListener('submit', function (event) {
     var form = event.target;
     if (!(form instanceof HTMLFormElement) || !form.matches('form[data-support-form]')) return;
@@ -37,3 +38,4 @@ export const SUPPORT_FORMS_JS = String.raw`(function () {
     document.querySelectorAll('form[data-support-form] button[type="submit"]').forEach(function (button) { button.disabled = false; });
   });
 })();`;
+}

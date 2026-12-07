@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { LANDING_JS } from '../src/inline/passkey-landing.js';
+import { landingJs } from '../src/inline/passkey-landing.js';
+const LANDING_JS = landingJs();
 
 describe('inline passkey bundle size', () => {
   it('keeps landing passkey JavaScript under 10KB', () => {

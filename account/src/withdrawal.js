@@ -1,4 +1,5 @@
-import { t } from '../../i18n/account.mjs';
+import { english, t as rawT } from '../../i18n/account.mjs';
+const t = (id, values) => english(() => rawT(id, values));
 
 // Withdrawal from a paid subscription within 14 days of buying it: the owner's own page, one
 // confirm, and then, in this order, the withdrawal recorded, the service ended, and an emailed

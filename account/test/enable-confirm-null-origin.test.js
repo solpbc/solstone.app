@@ -1,6 +1,8 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker, { originAllowed } from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import {
   TEST_CSRF,
   makeTestEnv,
@@ -89,8 +91,15 @@ describe('service-enable confirms under Origin null', () => {
     const session = await seedSession(account.accountId, { testEnv });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
 
+    const consentDisclosure = await signConsentDisclosure({
+      accountId: account.accountId,
+      baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+      instanceId: INSTANCE,
+      nonce: NONCE,
+      service: 'spp',
+    }, testEnv);
     const response = await worker.fetch(post('/enable/spp/confirm', { ...SAME_ORIGIN_NULL, Cookie: session.cookie }, {
-      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: INSTANCE, data_ack: 'yes',
+      csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: INSTANCE, data_ack: 'yes', consent_disclosure: consentDisclosure,
     }), testEnv);
 
     expect(response.status).toBe(200);

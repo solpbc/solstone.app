@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { SUPPORT_DRAFT_JS } from '../src/inline/support-draft.js';
-import { SUPPORT_FORMS_JS } from '../src/inline/support-forms.js';
+import { supportDraftJs } from '../src/inline/support-draft.js';
+import { supportFormsJs } from '../src/inline/support-forms.js';
 import { parseAbout } from '../src/support-about.js';
 
 const BLOCK = '\nios app 1.2.3 (42) · ios 18.6 · arm64\njournal 2.0.29\n ';
@@ -16,7 +16,7 @@ function draftPage({ hash = '', saved = storage(), returned = false, created = f
   const appended = [];
   const document = {querySelector: selector => selector === '[data-support-created]' ? created : selector === 'main' ? {append: (...values) => appended.push(...values)} : form ? supportForm : null, createElement: () => ({})};
   const history = {replaceState() {}};
-  const run = () => new Function('window', 'document', 'sessionStorage', 'history', SUPPORT_DRAFT_JS)({location: {hash, pathname: '/support', search: ''}}, document, saved, history);
+  const run = () => new Function('window', 'document', 'sessionStorage', 'history', supportDraftJs())({location: {hash, pathname: '/support', search: ''}}, document, saved, history);
   return {run, fields, events, saved, appended};
 }
 
@@ -73,7 +73,7 @@ describe('support draft stays local through sign-in and owner edits', () => {
     let restart;
     const button = {dataset: {operationKey: 'fresh', attachmentKey: 'fresh-batch'}, closest: () => form, addEventListener: (_, handler) => {restart = handler;}};
     const document = {addEventListener: (_, handler) => {submit = handler;}, querySelectorAll: selector => selector === '[data-support-restart]' ? [button] : []};
-    new Function('window', 'document', 'HTMLFormElement', SUPPORT_FORMS_JS)({addEventListener() {}}, document, Form);
+    new Function('window', 'document', 'HTMLFormElement', supportFormsJs())({addEventListener() {}}, document, Form);
     let prevented = false;
     submit({target: form, preventDefault() {prevented = true;}});
     expect(prevented).toBe(true);

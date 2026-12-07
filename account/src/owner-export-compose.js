@@ -2,35 +2,39 @@ import { t } from '../../i18n/account.mjs';
 
 import { ownerExportNotIncluded, ownerExportRetainedMechanics } from './owner-export-retained.js';
 
-export const SUPPORT_CLOSED_EXPLANATION = {
-  code: 'content_removed',
-  description: t('account.export.afterrequestclosesonlyitsidentifierdates'),
-};
+export function supportClosedExplanation() {
+  return {
+    code: 'content_removed',
+    description: t('account.export.afterrequestclosesonlyitsidentifierdates'),
+  };
+}
 
-const REASON_DESCRIPTIONS = Object.freeze({
-  deadline: t('account.export.thissectioncouldnotbereachedin'),
-  resource_limit: t('account.export.thissectionwastoolargeincludesafely'),
-  unconfigured: t('account.export.thissectionisnotconnectedrightnow'),
-  throw: t('account.export.thissectioncouldnotbereached'),
-  redirect: t('account.export.thissectionreturnedanunexpectedresponse'),
-  malformed_body: t('account.export.thissectionreturnedanunreadableresponse'),
-  duplicate_member: t('account.export.thissectionreturnedanunreadableresponse'),
-  invalid_envelope: t('account.export.thissectionreturnedanunreadableresponse'),
-  invalid_shape: t('account.export.thissectionreturnedanunreadableresponse'),
-  invalid_field: t('account.export.thissectionreturnedanunreadableresponse'),
-  mismatch: t('account.export.returnedrecorddidnotmatchrequestedrecord'),
-  duplicate: t('account.export.thissectionreturnedconflictingrecords'),
-  cursor: t('account.export.closedsupportrequestscouldnotberead'),
-  over_limit: t('account.export.closedsupportrequestscouldnotberead'),
-  unstable: t('account.export.supportrequestchangedwhilethisdownloadwas'),
-  decrypt: t('account.export.oneormoreverifiedemailaddressescould'),
-  incomplete: t('account.export.thissectioncouldnotbeincludedcompletely'),
-  failed: t('account.export.thissectioncouldnotbeincluded'),
-});
+function reasonDescriptions() {
+  return {
+    deadline: t('account.export.thissectioncouldnotbereachedin'),
+    resource_limit: t('account.export.thissectionwastoolargeincludesafely'),
+    unconfigured: t('account.export.thissectionisnotconnectedrightnow'),
+    throw: t('account.export.thissectioncouldnotbereached'),
+    redirect: t('account.export.thissectionreturnedanunexpectedresponse'),
+    malformed_body: t('account.export.thissectionreturnedanunreadableresponse'),
+    duplicate_member: t('account.export.thissectionreturnedanunreadableresponse'),
+    invalid_envelope: t('account.export.thissectionreturnedanunreadableresponse'),
+    invalid_shape: t('account.export.thissectionreturnedanunreadableresponse'),
+    invalid_field: t('account.export.thissectionreturnedanunreadableresponse'),
+    mismatch: t('account.export.returnedrecorddidnotmatchrequestedrecord'),
+    duplicate: t('account.export.thissectionreturnedconflictingrecords'),
+    cursor: t('account.export.closedsupportrequestscouldnotberead'),
+    over_limit: t('account.export.closedsupportrequestscouldnotberead'),
+    unstable: t('account.export.supportrequestchangedwhilethisdownloadwas'),
+    decrypt: t('account.export.oneormoreverifiedemailaddressescould'),
+    incomplete: t('account.export.thissectioncouldnotbeincludedcompletely'),
+    failed: t('account.export.thissectioncouldnotbeincluded'),
+  };
+}
 
 function reasonDescription(code) {
   if (typeof code === 'string' && code.startsWith('http_')) return t('account.export.thissectioncouldnotbereached');
-  return REASON_DESCRIPTIONS[code] || t('account.export.thissectioncouldnotbeincludedcompletely');
+  return reasonDescriptions()[code] || t('account.export.thissectioncouldnotbeincludedcompletely');
 }
 
 function reason(code) {
@@ -84,7 +88,7 @@ export function composeOwnerExportDocument({
   const supportSection = {
     tickets: support?.tickets || [],
     tombstones: support?.tombstones || [],
-    closed_explanation: SUPPORT_CLOSED_EXPLANATION,
+    closed_explanation: supportClosedExplanation(),
   };
 
   return {

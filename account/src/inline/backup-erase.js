@@ -1,4 +1,4 @@
-import { scriptText } from '../../../i18n/account.mjs';
+import { explicitLocaleSlug, scriptText } from '../../../i18n/account.mjs';
 import { signBackupErasure } from '../spb-recovery-proof.js';
 
 // Browser-side proof orchestration for erasing one journal's encrypted backup.
@@ -6,7 +6,10 @@ import { signBackupErasure } from '../spb-recovery-proof.js';
 // directly from spb-recovery-proof.js so there is one derivation/signing source)
 // and cleared immediately in finally; only the single-use signature is POSTed.
 
-export const BACKUP_ERASE_JS = `(function () {
+export function backupEraseJs() {
+  const slug = explicitLocaleSlug();
+  const langSuffix = slug ? JSON.stringify(`&lang=${encodeURIComponent(slug)}`) : "''";
+  return `(function () {
   var root = document.getElementById('backup-erase-root');
   if (!root) return;
   var instanceId = root.dataset.instanceId || '';
@@ -59,7 +62,7 @@ export const BACKUP_ERASE_JS = `(function () {
 
   function statusUrl(receiptId) {
     return '/services/backup/erase/' + encodeURIComponent(instanceId)
-      + '/status?id=' + encodeURIComponent(receiptId);
+      + '/status?id=' + encodeURIComponent(receiptId) + ${langSuffix};
   }
 
   function normalizeCrockford(raw) {
@@ -273,3 +276,4 @@ export const BACKUP_ERASE_JS = `(function () {
     });
   }
 })();`;
+}

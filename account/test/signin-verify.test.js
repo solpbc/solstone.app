@@ -1,7 +1,7 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
-import { VERIFY_ERROR } from '../src/html.js';
+import { verifyError } from '../src/html.js';
 import { signEnableResume } from '../src/enable.js';
 import {
   extractCookieToken,
@@ -125,7 +125,7 @@ describe('/signin/verify', () => {
     );
     const body = await response.text();
     expect(response.status).toBe(200);
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(body).toContain('type="email" name="email" value="not-an-email"');
     expect(await rowCount('accounts')).toBe(0);
     expect(await rowCount('sessions')).toBe(0);
@@ -138,7 +138,7 @@ describe('/signin/verify', () => {
     );
     const body = await response.text();
     expect(response.status).toBe(200);
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(await rowCount('accounts')).toBe(0);
     expect(await rowCount('sessions')).toBe(0);
   });
@@ -161,7 +161,7 @@ describe('/signin/verify', () => {
 
     expect(noRow.status).toBe(200);
     expect(noRow.headers.has('Set-Cookie')).toBe(false);
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(noRowSnapshot).toEqual(wrongCodeSnapshot);
     expect(await rowCount('accounts')).toBe(0);
     expect(await rowCount('sessions')).toBe(0);
@@ -248,7 +248,7 @@ describe('/signin/verify', () => {
 
     expect(first.status).toBe(303);
     expect(second.status).toBe(200);
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(await rowCount('accounts')).toBe(1);
   });
 
@@ -265,7 +265,7 @@ describe('/signin/verify', () => {
     const row = await otpRow(seeded.emailLowerHash);
 
     expect(response.status).toBe(200);
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(row.attempts).toBe(0);
     expect(row.consumed).toBe(0);
     expect(await rowCount('accounts')).toBe(0);

@@ -1,4 +1,4 @@
-import { t } from '../../i18n/account.mjs';
+import { english, t } from '../../i18n/account.mjs';
 
 // The owner-facing identity of the spp service (confidential processing), in one place:
 // its page, what its plan says at checkout, and whether it is on sale.
@@ -9,7 +9,7 @@ export const SPP_SUBSCRIBE_URL = `https://services.solstone.app${SPP_SERVICE_PAT
 // checkout to show. The deployed variable selects the reviewed catalog message.
 export function sppPlanTerms(env) {
   const configured = typeof env.SPP_PLAN_TERMS === 'string' ? env.SPP_PLAN_TERMS.trim() : '';
-  return configured === 'account.checkout.yourplancoversonejournalandevery' ? t(configured) : configured;
+  return configured === 'account.checkout.yourplancoversonejournalandevery' ? english(() => t(configured)) : configured;
 }
 
 // The service is on sale exactly when both Stripe prices have been created and their ids

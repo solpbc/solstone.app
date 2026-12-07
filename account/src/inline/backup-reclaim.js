@@ -6,7 +6,8 @@ import { scriptText } from '../../../i18n/account.mjs';
 // shown only name that file. The recovery key is never asked for here: restic asks for it on
 // the owner's computer.
 
-export const BACKUP_RECLAIM_JS = `(function () {
+export function backupReclaimJs() {
+  return `(function () {
   var errorEl = document.getElementById('reclaim-error');
   var againEl = document.getElementById('reclaim-again');
   var steps = document.getElementById('reclaim-steps');
@@ -138,3 +139,4 @@ export const BACKUP_RECLAIM_JS = `(function () {
 
   window.addEventListener('pagehide', function () { current = null; });
 })();`;
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Short accessible label naming the language picker control and navigation landmark in the services portal footer.",
+  "context": "Used inside a screen-reader span before the current language autonym (e.g. 'language: English') and as the aria-label on the footer language picker <nav>. Keep lowercase and concise to match sibling footer links.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "a22707f5d7a090b1298317080a3b74f4259a3a6831f5d050ccbcce825da1e148",
+  "risk": "routine",
+  "auto_merge": true
+}

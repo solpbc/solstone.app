@@ -19,8 +19,12 @@ import { collectOwnerSupportExport } from './owner-export-support.js';
 import { requireSignedInSession, signedInHtml } from './settings.js';
 
 const PURPOSE = 'export';
-export const EXPORT_SERVICE_UNAVAILABLE = t('account.export.serviceunavailable');
-export const EXPORT_PROOF_INVALID = t('account.export.thisdownloadrequestisntvalid');
+export function exportServiceUnavailable() {
+  return t('account.export.serviceunavailable');
+}
+export function exportProofInvalid() {
+  return t('account.export.thisdownloadrequestisntvalid');
+}
 export const EXPORT_FILENAME = 'solstone-owner-export.json';
 export const EXPORT_DOCUMENT_BYTE_LIMIT = 10 * 1024 * 1024;
 const EXPORT_SECURITY_HEADERS = {
@@ -51,7 +55,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       sessionIdHash: guard.session.id_hash,
       purpose: PURPOSE,
     });
-    if (!fresh.otpVerified || !fresh.passkeyVerified) return refusal(403, EXPORT_PROOF_INVALID);
+    if (!fresh.otpVerified || !fresh.passkeyVerified) return refusal(403, exportProofInvalid());
 
     const local = await collectOwnerLocalExport({
       db: env.DB,
@@ -59,7 +63,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       accountId: guard.session.account_id,
     });
     if (!local.ok) {
-      return refusal(503, EXPORT_SERVICE_UNAVAILABLE);
+      return refusal(503, exportServiceUnavailable());
     }
 
     const splClass = local.classes.find((c) => c.name === 'spl_bindings');
@@ -102,7 +106,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
 
     const encodedDocument = new TextEncoder().encode(JSON.stringify(document));
     if (encodedDocument.byteLength > EXPORT_DOCUMENT_BYTE_LIMIT) {
-      return refusal(503, EXPORT_SERVICE_UNAVAILABLE);
+      return refusal(503, exportServiceUnavailable());
     }
 
     const consumeResult = await consumeFreshExportProofs(env.DB, {
@@ -111,7 +115,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       nowMs: Date.now(),
     });
     if (!consumeResult.authorized) {
-      return refusal(403, EXPORT_PROOF_INVALID);
+      return refusal(403, exportProofInvalid());
     }
 
     return new Response(encodedDocument, {
@@ -212,7 +216,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
 }
 
 async function exportGuard(req, env) {
-  if (!strictDeletionOriginAllowed(req)) return refusal(403, EXPORT_PROOF_INVALID);
+  if (!strictDeletionOriginAllowed(req)) return refusal(403, exportProofInvalid());
   return requireSignedInSession(req, env);
 }
 

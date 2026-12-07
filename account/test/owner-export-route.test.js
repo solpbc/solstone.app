@@ -4,8 +4,8 @@ import { createDeletionProof } from '../src/db.js';
 import worker from '../src/index.js';
 import {
   EXPORT_FILENAME,
-  EXPORT_PROOF_INVALID,
-  EXPORT_SERVICE_UNAVAILABLE,
+  exportProofInvalid,
+  exportServiceUnavailable,
 } from '../src/owner-export.js';
 import {
   installConsoleSpy,
@@ -156,7 +156,7 @@ describe('POST /account/export route integration', () => {
       envGateOn,
     );
     expect(resBadOrigin.status).toBe(403);
-    expect(await resBadOrigin.text()).toBe(EXPORT_PROOF_INVALID);
+    expect(await resBadOrigin.text()).toBe(exportProofInvalid());
 
     // 2b. Missing Origin header -> 403, no-store, no JSON document
     const reqNoOrigin = new Request('https://services.solstone.app/account/export', {
@@ -167,7 +167,7 @@ describe('POST /account/export route integration', () => {
     expect(resNoOrigin.status).toBe(403);
     expect(resNoOrigin.headers.get('Cache-Control')).toBe('no-store');
     const noOriginText = await resNoOrigin.text();
-    expect(noOriginText).toBe(EXPORT_PROOF_INVALID);
+    expect(noOriginText).toBe(exportProofInvalid());
     expect(() => JSON.parse(noOriginText)).toThrow();
 
     // 3. Signed out -> 303
@@ -210,7 +210,7 @@ describe('POST /account/export route integration', () => {
     // 1. No proof seeded -> 403
     const resNoProof = await worker.fetch(makeExportRequest(session), env);
     expect(resNoProof.status).toBe(403);
-    expect(await resNoProof.text()).toBe(EXPORT_PROOF_INVALID);
+    expect(await resNoProof.text()).toBe(exportProofInvalid());
 
     // 2. Cross-purpose proof (purpose = 'delete') -> 403
     await seedVerifiedProof(account.accountId, session.idHash, 'otp', 'delete-otp', { purpose: 'delete' });
@@ -310,7 +310,7 @@ describe('POST /account/export route integration', () => {
 
     const res = await worker.fetch(makeExportRequest(session), brokenEnv);
     expect(res.status).toBe(503);
-    expect(await res.text()).toBe(EXPORT_SERVICE_UNAVAILABLE);
+    expect(await res.text()).toBe(exportServiceUnavailable());
 
     // Assert proof in real DB is still unconsumed
     const proofRow = await workerEnv.DB.prepare('SELECT consumed FROM account_deletion_proofs WHERE token_hash = ?')
@@ -439,7 +439,7 @@ describe('POST /account/export route integration', () => {
     const res = await worker.fetch(makeExportRequest(session), interceptedEnv);
 
     expect(res.status).toBe(403);
-    expect(await res.text()).toBe(EXPORT_PROOF_INVALID);
+    expect(await res.text()).toBe(exportProofInvalid());
 
     const proofRow = await workerEnv.DB.prepare('SELECT consumed FROM account_deletion_proofs WHERE token_hash = ?')
       .bind('race-session-otp')
@@ -481,7 +481,7 @@ describe('POST /account/export route integration', () => {
     const res = await worker.fetch(makeExportRequest(session), interceptedEnv);
 
     expect(res.status).toBe(403);
-    expect(await res.text()).toBe(EXPORT_PROOF_INVALID);
+    expect(await res.text()).toBe(exportProofInvalid());
 
     const proofRow = await workerEnv.DB.prepare('SELECT consumed FROM account_deletion_proofs WHERE token_hash = ?')
       .bind('race-purging-otp')

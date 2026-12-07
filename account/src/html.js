@@ -1,13 +1,34 @@
-import { accountLocale, attrText, countText, htmlLang, htmlText, scriptText, t, termsText } from '../../i18n/account.mjs';
+import {
+  accountLocale,
+  appendExplicitLang,
+  attrText,
+  countText,
+  english,
+  explicitLocaleSlug,
+  htmlLang,
+  htmlText,
+  isUnsafePathname,
+  localeAutonym,
+  localeDir,
+  pickerLocales,
+  PORTAL_ORIGIN,
+  requestMethod,
+  requestUrl,
+  scriptText,
+  t,
+  termsText,
+} from '../../i18n/account.mjs';
+
+const enT = (id, values) => english(() => t(id, values));
 
 // Page renderers for the served portal.css design system and same-origin brand assets.
 
 import { PORTAL_CSS_HREF, SUNARC_JS_SRC } from './assets.js';
-import { BACKUP_ERASE_JS } from './inline/backup-erase.js';
-import { BACKUP_RECLAIM_JS } from './inline/backup-reclaim.js';
-import { ENROLL_JS } from './inline/passkey-enroll.js';
-import { LANDING_JS } from './inline/passkey-landing.js';
-import { SUPPORT_DRAFT_JS } from './inline/support-draft.js';
+import { backupEraseJs } from './inline/backup-erase.js';
+import { backupReclaimJs } from './inline/backup-reclaim.js';
+import { enrollJs } from './inline/passkey-enroll.js';
+import { landingJs } from './inline/passkey-landing.js';
+import { supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
 import { SPP_SERVICE_PATH } from './spp-service.js';
 import { KEY_FACTS_PAGE_HEADING, KEY_FACTS_SHARED_LINES, keyFactsLines, keyFactsPlanLines } from './rules-words.js';
@@ -16,7 +37,9 @@ import { formatLongDate, formatMomentUtc } from './withdrawal-rules.js';
 // The cancel function's path, as cancel-contract.js serves it.
 const CANCEL_CONTRACT_PATH_HTML = '/billing/cancel-contract';
 
-export const VERIFY_ERROR = t('account.portal.thatcodedidntworktryagain');
+export function verifyError() {
+  return t('account.portal.thatcodedidntworktryagain');
+}
 const MARK_SVG = '<svg class="mark" viewBox="2.5 2.5 27 27" role="img" aria-label="solstone"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg>'
 const CHEVRON_SVG = '<svg class="chevron" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l6 6-6 6"/></svg>';
 const CARET_SVG = '<svg class="caret" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4.5 4.5L10 1"/></svg>';
@@ -37,13 +60,13 @@ const IC_VAULT = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="curren
 const IC_CHIP = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10.5" y="10.5" width="3" height="3"/><path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/></svg>';
 const IC_GLOBE = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
 const CHECK_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--orange-ink)"><circle cx="12" cy="12" r="9.5" stroke="currentColor"/><path d="M8 12.2l2.6 2.6L16 9" stroke="currentColor"/></svg>';
-const SCOUT_PROGRAM_COVENANT = t('account.portal.confidentialprocessingnocontentisretainedno');
+const scoutProgramCovenant = () => t('account.portal.confidentialprocessingnocontentisretainedno');
 // The signed-in page lists every class the download carries (see handleTransparency), newest
 // rows first and long histories shortened, so the lead claims kinds of record, not every row;
 // support requests live on /support and the lead points there.
-const TRANSPARENCY_LEAD_SIGNED_IN = t('account.portal.thispagelistseverykindrecordsol');
-const TRANSPARENCY_LEAD_DOWNLOAD = t('account.portal.downloadbelowcarrieseachthemsupportrequests');
-const TRANSPARENCY_LEAD_SIGNED_OUT = t('account.portal.onceyousigninthispagelists');
+const transparencyLeadSignedIn = () => t('account.portal.thispagelistseverykindrecordsol');
+const transparencyLeadDownload = () => t('account.portal.downloadbelowcarrieseachthemsupportrequests');
+const transparencyLeadSignedOut = () => t('account.portal.onceyousigninthispagelists');
 // Only what Article 8 and bylaws Article III commit sits under their sentence. What Stripe holds and
 // the network address we keep are facts about this service, stated before it, never covenants.
 const transparencyIntro = (lead) => `<p class="intro" style="margin-bottom:12px">${lead} ${htmlText('account.portal.weneverholdareadablecopyofyourjournalandwedont')} <a href="https://solpbc.org/privacy#billing">${htmlText('account.portal.privacypolicy')}</a> ${htmlText('account.portal.sayswhoelsecanseethemthereandwhy')}</p>
@@ -62,12 +85,43 @@ function portalEnglishNotice(style = 'margin:0 0 16px') {
   return `\n<p class="disclosure english-notice" style="${style}">${htmlText('account.portal.english.notice')}</p>`;
 }
 
-function footer({ deletionActive = false } = {}) {
+function languagePicker({ pickerHref = null } = {}) {
+  const locales = pickerLocales();
+  if (locales.length <= 1) return '';
+  const method = requestMethod();
+  if (method !== null && method !== 'GET' && method !== 'HEAD') return '';
+  const url = pickerHref ? new URL(pickerHref, PORTAL_ORIGIN) : requestUrl();
+  const pathname = url ? url.pathname : '/';
+  if (isUnsafePathname(pathname)) return '';
+  const baseParams = url ? new URLSearchParams(url.searchParams) : new URLSearchParams();
+  baseParams.delete('lang');
+  const buildHref = (slug) => {
+    const params = new URLSearchParams(baseParams);
+    if (slug) params.set('lang', slug);
+    const query = params.toString();
+    return query ? `${pathname}?${query}` : pathname;
+  };
+  const current = accountLocale();
+  const currentLang = htmlLang(current);
+  const currentAutonym = localeAutonym(current);
+  const explicit = explicitLocaleSlug();
+  const resetItem = explicit !== null
+    ? `<li class="lang-picker-reset"><a href="${escAttr(buildHref(null))}" data-lang-choice>${htmlText('account.portal.language.browser')}</a></li>`
+    : '';
+  const items = locales.map((item) => {
+    const active = item.locale === current ? ' aria-current="page"' : '';
+    return `<li><a href="${escAttr(buildHref(item.slug))}" lang="${escAttr(item.htmlLang)}" dir="${escAttr(item.dir)}" data-lang-choice${active}>${esc(item.autonym)}</a></li>`;
+  }).join('');
+  return `<details class="lang-picker"><summary><span class="sr-only">${htmlText('account.portal.language.label')}: </span><span lang="${escAttr(currentLang)}">${esc(currentAutonym)}</span>${CARET_SVG}</summary><nav aria-label="${attrText('account.portal.language.label')}"><ul>${resetItem}${items}</ul></nav></details>`;
+}
+
+function footer({ deletionActive = false, showPicker = true, pickerHref = null } = {}) {
   const portalLinks = deletionActive ? '' : '<a href="/transparency">' + htmlText('account.deletion.datatransparency') + '</a><a href="/support">' + htmlText('account.portal.support') + '</a>';
+  const picker = showPicker ? languagePicker({ pickerHref }) : '';
   const notice = accountLocale() === 'en-US'
     ? ''
     : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${htmlText('account.portal.english.notice')}</p>`;
-  return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${notice}</footer>`;
+  return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${picker}${notice}</footer>`;
 }
 
 // `deletion` is display context from loadDeletionMenuContext: present only while
@@ -105,7 +159,9 @@ export function topbar({ email = null, lastSignInAt = null, now = null, deletion
 </div>`;
 }
 
-const BRANDLOCK = `<p class="brandlock"><span class="dot"></span>${htmlText('account.portal.yourjournalisalwaysprivateonlyyours')}</p>`;
+function brandlock() {
+  return `<p class="brandlock"><span class="dot"></span>${htmlText('account.portal.yourjournalisalwaysprivateonlyyours')}</p>`;
+}
 
 function brandbarSignin() {
   return `<div class="topbar"><a class="home" href="/">${MARK_SVG}<span class="wordmark">solstone</span></a><a href="/?signin" style="color:var(--orange-text-aa);font-weight:600;text-decoration:none">${htmlText('account.portal.signin')}</a></div>`;
@@ -124,9 +180,9 @@ function beat(ic, t, d) {
   return `<div class="beat">${ic.replace('class="ic"', 'class="ic bi"')}<div><p class="bt">${t}</p><p class="bd">${d}</p></div></div>`;
 }
 
-export function layout({ title, body, afterMain = '', showFooter = true, mainClass = '', deletionActive = false }) {
+export function layout({ title, body, afterMain = '', showFooter = true, showPicker = true, pickerHref = null, mainClass = '', deletionActive = false }) {
   return `<!DOCTYPE html>
-<html lang="${htmlLang()}">
+<html lang="${htmlLang()}" dir="${localeDir()}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -146,7 +202,7 @@ export function layout({ title, body, afterMain = '', showFooter = true, mainCla
     <div class="sunarc-glow"></div>
     <div class="sunarc-sun">${MARK_SVG}</div>
   </div>
-  <main${mainClass ? ` class="${escAttr(mainClass)}"` : ''}>${body}${showFooter ? footer({ deletionActive }) : ''}</main>
+  <main${mainClass ? ` class="${escAttr(mainClass)}"` : ''}>${body}${showFooter ? footer({ deletionActive, showPicker, pickerHref }) : ''}</main>
   ${afterMain}
   <script src="${SUNARC_JS_SRC}" defer></script>
 </body>
@@ -178,7 +234,7 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
 <p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${portalEnglishNotice('margin-top:10px')}
 <p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
     afterMain: `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>${SUPPORT_DRAFT_JS}</script><script>${LANDING_JS}</script>`,
+<script>${supportDraftJs()}</script><script>${landingJs()}</script>`,
   });
 }
 
@@ -218,6 +274,7 @@ ${errorHtml}
 export function renderError() {
   return layout({
     title: t('account.portal.thatlinkdidntwork'),
+    showPicker: false,
     body: `${brandbar()}
 <h1>${htmlText('account.portal.thatlinkdidntwork')}</h1>
 <p class="lead">${htmlText('account.portal.linkyouusedmayhaveexpiredor')}</p>
@@ -251,13 +308,15 @@ export function renderEnableScout() {
 
 // Card 1 is one shared constant on every turn-on screen: the request is tied to the
 // owner's sign-in, no journal content comes with it, and allowing it is recorded.
-const TURN_ON_CARD_1 = `<div class="grant">
+function turnOnCard1() {
+  return `<div class="grant">
     <div class="n">1</div>
     <div>
       <div class="gt">${htmlText('account.portal.requestistiedyoursignin')}</div>
       <div class="gd">${htmlText('account.portal.solpbccanapproveitbecauseit')}</div>
     </div>
   </div>`;
+}
 
 // A surface that can't draw the mark names a journal by this label and its id.
 function journalIdLabel(id) {
@@ -324,6 +383,7 @@ function enableErrorTemplate(service, { journalUpdate = false } = {}) {
   <p>${htmlText('account.enable.ifyougotherefromyourjournal')}</p>`;
   return layout({
     title: t('account.portal.couldnotturnon', { service }),
+    showPicker: false,
     body: `${brandbar()}
 <div class="card">
   <h1>${htmlText('account.portal.couldnotturnon2')} ${service}</h1>
@@ -354,7 +414,7 @@ export function renderEnableSplConsent({ csrf, nonce, instance = '', proof = nul
 <h1>${htmlText('account.services.turnonprivatenetwork')}</h1>
 <p class="lead">${turnOnLead(t('account.services.privatenetwork'), instance)}</p>
 <div class="card">
-  ${TURN_ON_CARD_1}
+  ${turnOnCard1()}
   <div class="grant">
     <div class="n">2</div>
     <div>
@@ -407,7 +467,7 @@ export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = nul
 <h1>${htmlText('account.services.turnonencryptedbackup')}</h1>
 <p class="lead">${turnOnLead(t('account.services.encryptedbackup'), instance)}</p>
 <div class="card">
-  ${TURN_ON_CARD_1}
+  ${turnOnCard1()}
   <div class="grant">
     <div class="n">2</div>
     <div>
@@ -527,7 +587,7 @@ export function renderEnableSpbError(options) {
   return enableErrorTemplate(t('account.services.encryptedbackup'), options);
 }
 
-export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null }) {
+export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '' }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
     : '';
@@ -537,7 +597,7 @@ export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = fa
 <h1>${htmlText('account.services.turnonconfidentialprocessing')}</h1>
 <p class="lead">${turnOnLead(t('account.services.confidentialprocessing'), instance)}</p>
 <div class="card">
-  ${TURN_ON_CARD_1}
+  ${turnOnCard1()}
   <div class="grant">
     <div class="n">2</div>
     <div>
@@ -555,6 +615,7 @@ export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = fa
   <form method="post" action="/enable/spp/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
+    <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
     ${renderProofInputs(proof)}${instanceInput}
     ${ackField(t('account.enable.iunderstandwhatthissendsandthat'))}
     <div class="btn-row" style="margin-top:20px">
@@ -621,18 +682,20 @@ export function renderEnableSppError(options) {
 // renderServicesSme and renderSmeLanding), so they cannot drift apart. Calmed 2026-09-21
 // with operator approval: the certificate-log mechanics are not owner education. The floor is the privacy policy's
 // own sentence: the address's existence stays public for good, which stays below.
-export const SME_PERMANENCE_PARTS = [
-  t('account.portal.addressispubliconceitsissued'),
-];
+export function smePermanenceParts() {
+  return [
+    t('account.portal.addressispubliconceitsissued'),
+  ];
+}
 
-export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null }) {
+export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null, consentDisclosure = '' }) {
   return layout({
     title: t('account.enable.turnonsolstoneme'),
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonsolstoneme')}</h1>
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
 <div class="card">
-  ${TURN_ON_CARD_1}
+  ${turnOnCard1()}
   <div class="grant">
     <div class="n">2</div>
     <div>
@@ -651,7 +714,7 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null }) 
     <div class="n">4</div>
     <div>
       <div class="gt">${htmlText('account.enable.publicrecordispermanent')}</div>
-      ${SME_PERMANENCE_PARTS.map((part, i) => `<div class="gd"${i ? ' style="margin-top:8px"' : ''}>${esc(part)}</div>`).join('')}
+      ${smePermanenceParts().map((part, i) => `<div class="gd"${i ? ' style="margin-top:8px"' : ''}>${esc(part)}</div>`).join('')}
       <div class="gd" style="margin-top:8px">${htmlText('account.enable.turningthisoffkeepsaddressturningit')}</div>
     </div>
   </div>
@@ -659,6 +722,7 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null }) 
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     <input type="hidden" name="instance" value="${escAttr(instance)}">
+    <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
     ${renderProofInputs(proof)}${ackField(t('account.enable.iunderstandthatpublicrecordthisaddress'))}
     <div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
@@ -690,7 +754,7 @@ export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, ne
       title: t('account.services.solstoneservices2'),
       body: `${brandbarSignin()}
 <h1>${htmlText('account.services.solstoneservices2')}</h1>
-${BRANDLOCK}
+${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.thesearetheoptionalpartssolpbcrunsforyouturnon')}</p>
 <div class="group">
   ${row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">$20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
@@ -734,7 +798,7 @@ ${BRANDLOCK}
     body: `${topbar(menu)}
 <h1>${htmlText('account.services.yourservices')}</h1>
 ${notice}
-${BRANDLOCK}
+${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.theseservicesareoptionalturnthemonwhentheyhelp')}</p>
 ${welcomePanel}
 <div class="group">
@@ -750,7 +814,7 @@ ${welcomePanel}
   ${row('/billing', IC_BILLING_SVG, t('account.services.billing'), t('account.services.whatyoupayforandwhenit'), '')}
   ${row('/transparency', IC_EMPTY_DATA_SVG, t('account.services.datatransparency'), menu.exportEnabled ? t('account.services.whatsolpbcholdsforyoursign') : t('account.services.whatsolpbcholdsforyoursign2'), '')}
 </div>`,
-    afterMain: welcome ? `<script>${ENROLL_JS}</script>` : '',
+    afterMain: welcome ? `<script>${enrollJs()}</script>` : '',
   });
 }
 
@@ -762,7 +826,7 @@ export function renderPrivateNetworkLanding() {
 <h1>${htmlText('account.services.privatenetwork')}</h1>
 <p class="hero-tag">${htmlText('account.billing.yourprivatenetwork')}</p>
 <p class="lead">${htmlText('account.services.reachyourjournalfromyourphoneyour')}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_NET, t('account.services.yourownnetworkalwaysfree'), t('account.services.onsamewifioroveryourown'))}
   ${beat(IC_GLOBE, t('account.services.yourprivatenetworkfromanywhere'), t('account.services.solpbcrunsblindrelaysoyour2'))}
@@ -786,7 +850,7 @@ export function renderBackupLanding() {
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.encryptedbackup')}</h1>
 <p class="lead">${htmlText('account.services.keepanencryptedcopyyourjournalsomewhere2')}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_BACKUP, t('account.services.yourownbucketalwaysfree'), t('account.services.pointsolstoneatyourownstoragebackblaze'))}
   ${beat(IC_GLOBE, t('account.services.operatedbysolpbc48year'), t('account.services.rathernotrunbucketletsolpbc'))}
@@ -811,7 +875,7 @@ export function renderNotificationsLanding() {
 <h1>${htmlText('account.services.notifications')}</h1>
 <p class="hero-tag">${htmlText('account.services.builtin')}</p>
 <p class="lead">${htmlText('account.services.notificationsreachyouonyourdeviceswhen')}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_PUSH_SVG, t('account.services.builtintosolstone'), t('account.services.notificationscomewithsolstonefreewithno'))}
   ${beat(IC_GLOBE, t('account.services.onyourdevices'), t('account.services.yougetshortheadsuponyour'))}
@@ -828,10 +892,10 @@ export function renderConfidentialProcessingLanding({ onSale = false } = {}) {
   const offer = onSale
     ? `<div class="card">
   <div class="pricecard">
-    <div><div class="big">$96 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or999monthtaxincludedper')}</div><div class="alt">${esc(SPP_SIZE)}</div></div>
+    <div><div class="big">$96 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or999monthtaxincludedper')}</div><div class="alt">${esc(sppSize())}</div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
   </div>
-  <p class="free-note" style="margin:14px 0 0">${esc(SPP_NEVER_PAY)}</p>
+  <p class="free-note" style="margin:14px 0 0">${esc(sppNeverPay())}</p>
 </div>`
     : `<div class="card">
   <div class="statusline"><span class="tag free">${htmlText('account.services.availabletoapprovedscouts')}</span><span>${htmlText('account.services.confidentialprocessingisavailableapprovedscoutsena')}</span></div>
@@ -842,7 +906,7 @@ export function renderConfidentialProcessingLanding({ onSale = false } = {}) {
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.confidentialprocessing')}</h1>
 <p class="lead">${htmlText('account.services.confidentialprocessingsends')} <a href="/confidential-processing/data">${htmlText('account.services.yourthinkingoffyourdevice')}</a>${htmlText('account.services.neveryourjournalwhichstaysonthedeviceitrunsoni')}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_CHIP, t('account.services.onhardwaresolpbcruns'), t('account.services.thinkoffyourdeviceonconfidentialhardware'))}
   ${beat(IC_VAULT, t('account.services.solpbcsownmodel'), t('account.services.modelsolpbcrunsitselfwithno'))}
@@ -899,7 +963,7 @@ export function renderScoutLanding({ sppOnSale = false } = {}) {
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.scout.services')}</a>
 <h1>${htmlText('account.scout.scout')}</h1>
 <p class="lead">${esc(lead)}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_CHIP, t('account.scout.confidentialprocessing'), esc(benefit))}
   ${beat(IC_NET, t('account.scout.yourjournaldoesthechecking'), t('account.scout.yourjournalmustverifytheservicebeforeanythingi'))}
@@ -911,7 +975,7 @@ ${BRANDLOCK}
     <div><div class="big" style="font-size:1.15rem">${htmlText('account.scout.free')} <span class="price"><span class="per">${htmlText('account.scout.testerprogram')}</span></span></div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.requestscout')}</a>
   </div>
-  <p class="free-note" style="margin:14px 0 0">${SCOUT_PROGRAM_COVENANT}</p>
+  <p class="free-note" style="margin:14px 0 0">${scoutProgramCovenant()}</p>
 </div>
 <p class="disclosure"><a href="/terms">${htmlText('account.scout.terms')}</a></p>`,
   });
@@ -924,7 +988,7 @@ export function renderSmeLanding() {
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>solstone.me</h1>
 <p class="lead">${htmlText('account.services.anaddressoninternetforyourjournal2')}</p>
-${BRANDLOCK}
+${brandlock()}
 <div class="card">
   ${beat(IC_GLOBE, t('account.services.anaddressforyourjournal'), t('account.services.solpbcrunssolstonemerelayin'))}
   ${beat(IC_VAULT, t('account.services.blindbyconstruction'), t('account.services.yourownmachineholdsprivatekeyand'))}
@@ -933,7 +997,7 @@ ${BRANDLOCK}
 </div>
 <div class="card">
   <h2>${htmlText('account.services.thepublicrecordispermanent')}</h2>
-  ${SME_PERMANENCE_PARTS.map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
+  ${smePermanenceParts().map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
 </div>
 <div class="card">
   <div class="pricecard">
@@ -1500,7 +1564,7 @@ ${erasureAvailable ? '' : `<p class="notice" data-erase-banner="erasure-unavaila
   </div>
 </div>
 </div>`,
-    afterMain: `<script>${BACKUP_ERASE_JS}</script>`,
+    afterMain: `<script>${backupEraseJs()}</script>`,
   });
 }
 
@@ -1591,7 +1655,9 @@ export function renderBackupEraseStatusPage({
   });
 }
 
-export const SME_JOURNAL_UPDATE_NOTICE = t('account.portal.yourjournalneedsanupdatebeforeit');
+export function smeJournalUpdateNotice() {
+  return t('account.portal.yourjournalneedsanupdatebeforeit');
+}
 
 // solstone.me is sold yearly only, from its own form.
 const SME_PLAN = { plan: 'annual', unitAmount: 500 };
@@ -1599,7 +1665,7 @@ const SME_PLAN = { plan: 'annual', unitAmount: 500 };
 export function renderServicesSme({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, journalUpdateNotice = false }) {
   const flashes = smeBillingFlashMessages(flash) + withdrawalFlashMessages(flash, 'solstone.me');
   const updateNotice = journalUpdateNotice
-    ? `<p class="notice" data-notice="sme-journal-update">${esc(SME_JOURNAL_UPDATE_NOTICE)}</p>`
+    ? `<p class="notice" data-notice="sme-journal-update">${esc(smeJournalUpdateNotice())}</p>`
     : '';
   const status = entitlement?.status || '';
   const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
@@ -1667,7 +1733,7 @@ ${withdrawalDoor(withdrawal)}
     content: `<p class="lead">${htmlText('account.services.anaddressoninternetforyourjournal')}</p>
 <div class="card">
   <h2>${htmlText('account.services.thepublicrecordispermanent2')}</h2>
-  ${SME_PERMANENCE_PARTS.map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
+  ${smePermanenceParts().map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
 </div>
 <div class="card">
   <form method="post" action="${escAttr(`${SME_SERVICE_PATH}/checkout`)}">
@@ -1688,14 +1754,16 @@ ${withdrawalDoor(withdrawal)}
 
 // Why no one has to pay for confidential processing: the same thinking runs on the owner's own
 // machine, or with their own provider, with sol pbc out of the path.
-export const SPP_NEVER_PAY = t('account.portal.youneverhavepayusyourjournal');
+export function sppNeverPay() {
+  return t('account.portal.youneverhavepayusyourjournal');
+}
 
 // What a plan is sized for, on the price card. The unit is the journal; a computer and a phone
 // describe its size. The checkout card carries the plan terms, which already say it.
-const SPP_SIZE = t('account.portal.sizedforonejournalwithcomputerand');
+const sppSize = () => t('account.portal.sizedforonejournalwithcomputerand');
 
 // One subscription covers one journal (terms § 3: per journal, not per device).
-const SPP_ONE_JOURNAL = t('account.portal.onesubscriptioncoversonejournalturnit');
+const sppOneJournal = () => t('account.portal.onesubscriptioncoversonejournalturnit');
 
 export function renderServicesSpp({
   entitlement,
@@ -1830,9 +1898,9 @@ ${withdrawalDoor(withdrawal)}
     { plan: 'annual', unitAmount: 9600, buttonText: t('account.services.payyearly'), primary: true },
     { plan: 'monthly', unitAmount: 999, buttonText: t('account.services.paymonthly'), primary: false },
   ] })}
-  <p class="disclosure">${esc(SPP_ONE_JOURNAL)} ${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
+  <p class="disclosure">${esc(sppOneJournal())} ${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
-<p class="disclosure" style="margin-top:24px">${esc(SPP_NEVER_PAY)}</p>`,
+<p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
   });
 }
 
@@ -1867,17 +1935,20 @@ export function billingEntryState(entitlement) {
 }
 
 // What keeps working through a failed payment, as each service page says it.
-const BILLING_PAST_DUE = {
-  spl_hosted: t('account.portal.lastpaymentdidntgothroughreaching'),
-  spb_hosted: t('account.portal.lastpaymentdidntgothroughmanage2'),
-  sme_hosted: t('account.portal.lastpaymentdidntgothroughyour'),
-  spp_hosted: t('account.portal.lastpaymentdidntgothroughmanage'),
-};
+function billingPastDue(service) {
+  const messages = {
+    spl_hosted: t('account.portal.lastpaymentdidntgothroughreaching'),
+    spb_hosted: t('account.portal.lastpaymentdidntgothroughmanage2'),
+    sme_hosted: t('account.portal.lastpaymentdidntgothroughyour'),
+    spp_hosted: t('account.portal.lastpaymentdidntgothroughmanage'),
+  };
+  return messages[service];
+}
 
 function billingStateLine({ service, entitlement, state, plan }, nowSeconds, rulesCancel = '') {
   const date = formatUnixSecondsDate(entitlement.current_period_end);
   if (state === 'scout') return service === 'spp_hosted' ? t('account.billing.complimentarywhileyoureanapprovedscout') : t('account.billing.freewhileyoureanapprovedscout');
-  if (state === 'past_due') return BILLING_PAST_DUE[service];
+  if (state === 'past_due') return billingPastDue(service);
   if (state === 'stopping') {
     const keep = keepItOn(rulesCancel, t('account.billing.managebillingtokeepit'));
     return date ? t('account.billing.scheduledtostopon', { date, keep }) : t('account.billing.scheduledtostopattheendofthepaidperiod', { keep });
@@ -1999,17 +2070,20 @@ export function renderSignInShell({ sessionCount, passkeyCount, emailCount = 0, 
   });
 }
 
-const EMAIL_BADGES = Object.freeze({
-  primary: t('account.emails.primary'),
-  verified: t('account.emails.verified'),
-  unverified: t('account.emails.unverified'),
-});
+function emailBadgeLabel(badge) {
+  const badges = {
+    primary: t('account.emails.primary'),
+    verified: t('account.emails.verified'),
+    unverified: t('account.emails.unverified'),
+  };
+  return badges[badge] ?? badge;
+}
 
 export function renderSignInEmails({ rows, addError = '', removeError = '', menu }) {
   const rowHtml = rows.map((row) => {
     const actionBase = `/sign-in/emails/${escAttr(row.id)}`;
     const badgeClass = row.badge === 'unverified' ? 'off' : 'on';
-    const badge = `<span class="pill ${badgeClass}" style="margin-left:4px"><span class="dot"></span>${esc(EMAIL_BADGES[row.badge] ?? row.badge)}</span>`;
+    const badge = `<span class="pill ${badgeClass}" style="margin-left:4px"><span class="dot"></span>${esc(emailBadgeLabel(row.badge))}</span>`;
     const expiry = row.expiryText ? `<div class="meta">${esc(row.expiryText)}</div>` : '';
     const makePrimary = row.badge === 'verified'
       ? `<form method="post" action="${actionBase}/make-primary"><button class="btn secondary" type="submit">${htmlText('account.signin.makeprimary')}</button></form>`
@@ -2100,11 +2174,13 @@ ${errorHtml}
 // === transparency / data ===
 
 // The one signed-in entry point to /account/export outside a deletion hold.
-const TRANSPARENCY_EXPORT_CARD = `<div class="card">
+function transparencyExportCard() {
+  return `<div class="card">
   <h2>${htmlText('account.transparency.downloadwhatsolpbcholds2')}</h2>
   <p>${htmlText('account.portal.itsonefilewhatsheld')}</p>
   <a class="btn primary block" href="/account/export">${htmlText('account.transparency.downloadwhatsolpbcholds2')}</a>
 </div>`;
+}
 
 export function renderTransparency({
   signedIn = true,
@@ -2125,7 +2201,7 @@ export function renderTransparency({
       title: t('account.transparency.datatransparency'),
       body: `${brandbar()}
 <h1>${htmlText('account.transparency.datatransparency')}</h1>
-${transparencyIntro(TRANSPARENCY_LEAD_SIGNED_OUT)}
+${transparencyIntro(transparencyLeadSignedOut())}
 <div class="card">
   <div class="empty">
     ${IC_EMPTY_DATA_SVG}
@@ -2161,8 +2237,8 @@ ${transparencyIntro(TRANSPARENCY_LEAD_SIGNED_OUT)}
     body: `${topbar(menu)}
 <a class="back" href="/">${BACK_SVG} ${htmlText('account.transparency.yourservices')}</a>
 <h1>${htmlText('account.transparency.datatransparency')}</h1>
-${transparencyIntro(exportEnabled ? `${TRANSPARENCY_LEAD_SIGNED_IN} ${TRANSPARENCY_LEAD_DOWNLOAD}` : TRANSPARENCY_LEAD_SIGNED_IN)}
-${exportEnabled ? TRANSPARENCY_EXPORT_CARD : ''}
+${transparencyIntro(exportEnabled ? `${transparencyLeadSignedIn()} ${transparencyLeadDownload()}` : transparencyLeadSignedIn())}
+${exportEnabled ? transparencyExportCard() : ''}
 <h2 style="margin-top:34px">${htmlText('account.transparency.signin')} <a href="/sign-in" aria-label="${attrText('account.transparency.managesignin2')}" style="${TRANSPARENCY_LINK_STYLE}">${htmlText('account.transparency.manage3')}</a></h2>
 <h3 class="section-label">${htmlText('account.transparency.signinid')}</h3>
 <div class="group">
@@ -2189,32 +2265,36 @@ ${exportEnabled ? '<p style="margin-top:28px"><a class="btn secondary block" hre
 // named in no group still renders under "other records", and every exported field renders, so
 // a class or column added to the inventory reaches this page without an edit here.
 
-const TRANSPARENCY_GROUPS = [
-  { heading: t('account.portal.servicesandbilling'), classes: ['entitlements', 'renewal_notices', 'subscription_withdrawals', 'subscription_start_requests', 'subscription_cancellations', 'stripe_customers'] },
-  { heading: t('account.transparency.privatenetwork'), href: '/private-network', classes: ['spl_bindings'] },
-  { heading: t('account.portal.privatenetworkrelay'), classes: [], relay: true },
-  { heading: t('account.transparency.encryptedbackup'), href: '/services/backup', classes: ['spb_bindings', 'spb_enrollments', 'spb_erasures', 'spb_mint_audit', 'spb_sweep_audit'] },
-  { heading: t('account.transparency.confidentialprocessing'), href: '/confidential-processing', classes: ['spp_bindings', 'spp_mint_audit'] },
-  { heading: 'solstone.me', href: SME_SERVICE_PATH, hrefWhen: 'smeOnSale', classes: ['sme_bindings', 'mcp_bridge_bindings'] },
-  { heading: t('account.transparency.scout'), href: '/scout', classes: ['scout_applications', 'scout_lifecycle_events'] },
-];
+function transparencyGroups() {
+  return [
+    { heading: t('account.portal.servicesandbilling'), classes: ['entitlements', 'renewal_notices', 'subscription_withdrawals', 'subscription_start_requests', 'subscription_cancellations', 'stripe_customers'] },
+    { heading: t('account.transparency.privatenetwork'), href: '/private-network', classes: ['spl_bindings'] },
+    { heading: t('account.portal.privatenetworkrelay'), classes: [], relay: true },
+    { heading: t('account.transparency.encryptedbackup'), href: '/services/backup', classes: ['spb_bindings', 'spb_enrollments', 'spb_erasures', 'spb_mint_audit', 'spb_sweep_audit'] },
+    { heading: t('account.transparency.confidentialprocessing'), href: '/confidential-processing', classes: ['spp_bindings', 'spp_mint_audit'] },
+    { heading: 'solstone.me', href: SME_SERVICE_PATH, hrefWhen: 'smeOnSale', classes: ['sme_bindings', 'mcp_bridge_bindings'] },
+    { heading: t('account.transparency.scout'), href: '/scout', classes: ['scout_applications', 'scout_lifecycle_events'] },
+  ];
+}
 
 // Normal-size orange link text. --orange-text-aa clears 4.5:1 on cream.
 const TRANSPARENCY_LINK_STYLE = 'font-weight:400;color:var(--orange-text-aa)';
 const TRANSPARENCY_MONO = 'font-size:.84rem;font-family:ui-monospace,Menlo,monospace;font-weight:400;overflow-wrap:anywhere';
-const TRANSPARENCY_UNAVAILABLE = t('account.portal.thesecouldntbeloadedjustnow');
+const transparencyUnavailable = () => t('account.portal.thesecouldntbeloadedjustnow');
 
-const TRANSPARENCY_SERVICE_NAMES = {
-  spl_hosted: t('account.transparency.privatenetwork'),
-  spb_hosted: t('account.transparency.encryptedbackup'),
-  spp_hosted: t('account.transparency.confidentialprocessing'),
-  sme_hosted: 'solstone.me',
-};
-const TRANSPARENCY_SOURCE_NAMES = { comp: t('account.portal.freeasscout'), stripe: t('account.transparency.paid'), apple: t('account.portal.paidthroughappstore'), google: t('account.portal.paidthroughgoogleplay') };
-const TRANSPARENCY_NOTICE_KINDS = { ack: t('account.transparency.confirmation'), catch_up: t('account.portal.catchupnotice'), reminder: t('account.portal.renewalreminder'), early_reminder: t('account.portal.renewalreminder'), cooling_off: t('account.transparency.renewalconfirmation'), oneoff: t('account.portal.oneoffnotice'), thanks: t('account.transparency.thankyounote') };
-const TRANSPARENCY_ACTORS = { owner: t('account.transparency.you'), operator: 'sol pbc', service: t('account.transparency.solstoneservices') };
+function transparencyServiceNames() {
+  return {
+    spl_hosted: t('account.transparency.privatenetwork'),
+    spb_hosted: t('account.transparency.encryptedbackup'),
+    spp_hosted: t('account.transparency.confidentialprocessing'),
+    sme_hosted: 'solstone.me',
+  };
+}
+const transparencySourceNames = () => ({ comp: t('account.portal.freeasscout'), stripe: t('account.transparency.paid'), apple: t('account.portal.paidthroughappstore'), google: t('account.portal.paidthroughgoogleplay') });
+const transparencyNoticeKinds = () => ({ ack: t('account.transparency.confirmation'), catch_up: t('account.portal.catchupnotice'), reminder: t('account.portal.renewalreminder'), early_reminder: t('account.portal.renewalreminder'), cooling_off: t('account.transparency.renewalconfirmation'), oneoff: t('account.portal.oneoffnotice'), thanks: t('account.transparency.thankyounote') });
+const transparencyActors = () => ({ owner: t('account.transparency.you'), operator: 'sol pbc', service: t('account.transparency.solstoneservices') });
 // The refusals recorded against a sign-in; the others happen before the journal is identified.
-const TRANSPARENCY_REFUSALS = { refused_entitlement: t('account.portal.refusedservicewasnton'), refused_scope: t('account.portal.refusednotanallowedkindaccess') };
+const transparencyRefusals = () => ({ refused_entitlement: t('account.portal.refusedservicewasnton'), refused_scope: t('account.portal.refusednotanallowedkindaccess') });
 
 // The field a row leads with; a class not listed leads with its first field.
 const TRANSPARENCY_TITLE_FIELD = {
@@ -2236,50 +2316,52 @@ const TRANSPARENCY_TITLE_FIELD = {
 // Free text the owner wrote, or a message we sent them: its own line, quoted or disclosed.
 const TRANSPARENCY_OWN_LINE_FIELDS = new Set(['use_case']);
 
-const TRANSPARENCY_FIELD_LABELS = {
-  instance_id: t('account.transparency.journal'),
-  created_at: t('account.transparency.created'),
-  updated_at: t('account.transparency.updated'),
-  last_seen_at: t('account.portal.lastseen'),
-  lapsed_at: t('account.transparency.lapsed'),
-  revoked_at: t('account.transparency.revoked3'),
-  rotated_at: t('account.transparency.rotated'),
-  consent_acked_at: t('account.portal.consentgiven'),
-  consent_disclosure_version: t('account.portal.consenttextversion'),
-  occurred_at: t('account.transparency.on'),
-  current_period_end: t('account.portal.paidthrough'),
-  cancel_at_period_end: t('account.portal.turnsoffatperiodend'),
-  enabled_at: t('account.portal.turnedon'),
-  source: '',
-  source_ref: t('account.transparency.reference'),
-  renewal_at: t('account.transparency.renews'),
-  content_key: t('account.portal.noticeversion'),
-  body: t('account.portal.fullmessagewesent'),
-  use_case: t('account.portal.whatyoutoldusyouduse'),
-  data_acked_at: t('account.portal.datatermsaccepted'),
-  applied_at: t('account.transparency.applied'),
-  approved_at: t('account.transparency.approved'),
-  correlation_id: t('account.portal.eventid'),
-  kind: t('account.transparency.type'),
-  from_status: t('account.transparency.from'),
-  to_status: t('account.transparency.to'),
-  actor_kind: t('account.transparency.by'),
-  reason_code: t('account.transparency.reason'),
-  entitled_until: t('account.portal.relayaccessuntil'),
-  entitled: t('account.portal.relayaccess'),
-  objects_deleted: t('account.portal.filesremoved'),
-  multipart_aborted: t('account.portal.unfinisheduploadscleared'),
-  ttl: t('account.portal.validfor'),
-  stripe_customer_id: t('account.portal.stripecustomer'),
-  label: t('account.transparency.address'),
-  acme_account_uri: t('account.portal.letsencryptaccount'),
-  acme_account_pinned_at: t('account.transparency.pinned'),
-  acme_account_replaced_at: t('account.portal.accountreplaced'),
-  journal_update_refused_at: t('account.head.updaterefused'),
-  accepted_at: t('account.transparency.accepted'),
-  verified_at: t('account.transparency.verifiedempty'),
-  method: t('account.transparency.method'),
-};
+function transparencyFieldLabels() {
+  return {
+    instance_id: t('account.transparency.journal'),
+    created_at: t('account.transparency.created'),
+    updated_at: t('account.transparency.updated'),
+    last_seen_at: t('account.portal.lastseen'),
+    lapsed_at: t('account.transparency.lapsed'),
+    revoked_at: t('account.transparency.revoked3'),
+    rotated_at: t('account.transparency.rotated'),
+    consent_acked_at: t('account.portal.consentgiven'),
+    consent_disclosure_version: t('account.portal.consenttextversion'),
+    occurred_at: t('account.transparency.on'),
+    current_period_end: t('account.portal.paidthrough'),
+    cancel_at_period_end: t('account.portal.turnsoffatperiodend'),
+    enabled_at: t('account.portal.turnedon'),
+    source: '',
+    source_ref: t('account.transparency.reference'),
+    renewal_at: t('account.transparency.renews'),
+    content_key: t('account.portal.noticeversion'),
+    body: t('account.portal.fullmessagewesent'),
+    use_case: t('account.portal.whatyoutoldusyouduse'),
+    data_acked_at: t('account.portal.datatermsaccepted'),
+    applied_at: t('account.transparency.applied'),
+    approved_at: t('account.transparency.approved'),
+    correlation_id: t('account.portal.eventid'),
+    kind: t('account.transparency.type'),
+    from_status: t('account.transparency.from'),
+    to_status: t('account.transparency.to'),
+    actor_kind: t('account.transparency.by'),
+    reason_code: t('account.transparency.reason'),
+    entitled_until: t('account.portal.relayaccessuntil'),
+    entitled: t('account.portal.relayaccess'),
+    objects_deleted: t('account.portal.filesremoved'),
+    multipart_aborted: t('account.portal.unfinisheduploadscleared'),
+    ttl: t('account.portal.validfor'),
+    stripe_customer_id: t('account.portal.stripecustomer'),
+    label: t('account.transparency.address'),
+    acme_account_uri: t('account.portal.letsencryptaccount'),
+    acme_account_pinned_at: t('account.transparency.pinned'),
+    acme_account_replaced_at: t('account.portal.accountreplaced'),
+    journal_update_refused_at: t('account.head.updaterefused'),
+    accepted_at: t('account.transparency.accepted'),
+    verified_at: t('account.transparency.verifiedempty'),
+    method: t('account.transparency.method'),
+  };
+}
 
 const TRANSPARENCY_SHOW_NEWEST = 20;
 const TRANSPARENCY_LONG_TEXT = 120;
@@ -2296,16 +2378,26 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
   if (name === 'renewal_at') return typeof value === 'number' && value > 0 ? formatDate(value * 1000) : null;
   if (name === 'cancel_at_period_end') return value ? t('account.portal.yes') : null;
   if (name === 'ttl' && typeof value === 'number') return t('account.portal.hours', { value1: Math.round(value / 3600) });
-  if (name === 'service' && TRANSPARENCY_SERVICE_NAMES[value]) return TRANSPARENCY_SERVICE_NAMES[value];
+  const serviceNames = name === 'service' ? transparencyServiceNames() : null;
+  if (serviceNames && serviceNames[value]) return serviceNames[value];
   // "paid" beside "paid through <date>" says it twice; the date alone carries it.
   if (name === 'source' && value !== 'comp' && record.current_period_end) return null;
-  if (name === 'source' && TRANSPARENCY_SOURCE_NAMES[value]) return TRANSPARENCY_SOURCE_NAMES[value];
-  if (name === 'kind' && TRANSPARENCY_NOTICE_KINDS[value]) return TRANSPARENCY_NOTICE_KINDS[value];
-  if (name === 'actor_kind' && TRANSPARENCY_ACTORS[value]) return TRANSPARENCY_ACTORS[value];
+  if (name === 'source') {
+    const sourceNames = transparencySourceNames();
+    if (sourceNames[value]) return sourceNames[value];
+  }
+  if (name === 'kind') {
+    const noticeKinds = transparencyNoticeKinds();
+    if (noticeKinds[value]) return noticeKinds[value];
+  }
+  if (name === 'actor_kind') {
+    const actors = transparencyActors();
+    if (actors[value]) return actors[value];
+  }
   if (name === 'outcome') {
     const text = String(value);
     if (text === 'minted') return t('account.portal.given');
-    if (text.startsWith('refused_')) return TRANSPARENCY_REFUSALS[text] || t('account.transparency.refused');
+    if (text.startsWith('refused_')) return transparencyRefusals()[text] || t('account.transparency.refused');
     return text.replaceAll('_', ' ');
   }
   if (className === 'spb_erasures' && name === 'method') {
@@ -2319,7 +2411,7 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
 }
 
 function transparencyFieldLabel(name) {
-  return TRANSPARENCY_FIELD_LABELS[name] ?? name.replaceAll('_', ' ');
+  return transparencyFieldLabels()[name] ?? name.replaceAll('_', ' ');
 }
 
 function transparencyRecordRow(className, record, fields) {
@@ -2370,7 +2462,7 @@ ${transparencyRecordList(cls.name, cls.records || [], cls.fields || {}, exportEn
 
 function transparencyRelayBlock(relay) {
   const label = '<h3 class="section-label">' + htmlText('account.portal.therelaysrecordforeachofyourjournals') + '</h3>';
-  if (!relay) return `${label}\n<p class="meta" style="margin:0 2px">${TRANSPARENCY_UNAVAILABLE}</p>`;
+  if (!relay) return `${label}\n<p class="meta" style="margin:0 2px">${transparencyUnavailable()}</p>`;
   const instances = relay.instances || [];
   const accounting = relay.accounting || [];
   if (!instances.length && !accounting.length) return `${label}\n<p class="meta" style="margin:0 2px">${htmlText('account.transparency.noneheld')}</p>`;
@@ -2392,10 +2484,10 @@ export function renderTransparencyRecords({ records, relay = null, smeOnSale = f
     placed.add(name);
     if (byName.has(name)) return transparencyClassBlock(byName.get(name), exportEnabled);
     return `<h3 class="section-label">${esc(descriptions[name] || name.replaceAll('_', ' '))}</h3>
-<p class="meta" style="margin:0 2px">${TRANSPARENCY_UNAVAILABLE}</p>`;
+<p class="meta" style="margin:0 2px">${transparencyUnavailable()}</p>`;
   };
   const known = (name) => byName.has(name) || failed.has(name);
-  const sections = TRANSPARENCY_GROUPS.map((group) => {
+  const sections = transparencyGroups().map((group) => {
     const blocks = group.classes.filter(known).map(block);
     if (group.relay) blocks.push(transparencyRelayBlock(relay));
     if (!blocks.length) return '';
@@ -2469,12 +2561,14 @@ ${extra}
 // backup credential already issued for a running backup or restore, and a solstone.me token
 // already issued (it lasts up to 600 s). Operator approval of the tails, 2026-10-02. The line says
 // 15 minutes, the bound the services Terms (section 14) and the close notice state; 600 s sits inside it.
-export const CLOSE_TIMING_LINE = t('account.portal.yourservicesstopassoonasyou');
+export function closeTimingLine() {
+  return t('account.portal.yourservicesstopassoonasyou');
+}
 
 // What closing does to a paid subscription: before the subscription rules, and under them, where a
 // renewed annual year's whole months left are refunded and the cancel is "cancel contracts here".
-const CLOSE_PAID_LINE = t('account.deletion.ifyoupayforservicenothingrenews');
-const CLOSE_PAID_LINE_RULES = t('account.deletion.ifyoupayforaservicenothingrenewswhileyoursigni');
+const closePaidLine = () => t('account.deletion.ifyoupayforservicenothingrenews');
+const closePaidLineRules = () => t('account.deletion.ifyoupayforaservicenothingrenewswhileyoursigni');
 
 export function renderDeletionPage({ menu, error = '', status = '', rulesOn = false }) {
   return layout({
@@ -2494,8 +2588,8 @@ ${renderDeletionForm({
   intro: t('account.deletion.thisendseveryserviceonyoursign'),
 })}
 <p>${htmlText('account.deletion.journalonyourdevicesisnttouched')}</p>
-<p>${esc(CLOSE_TIMING_LINE)} ${htmlText('account.deletion.fromthemomentyouconfirmyouhave72hourstochangey')}</p>
-<p class="notice">${esc(rulesOn ? CLOSE_PAID_LINE_RULES : CLOSE_PAID_LINE)}</p>
+<p>${esc(closeTimingLine())} ${htmlText('account.deletion.fromthemomentyouconfirmyouhave72hourstochangey')}</p>
+<p class="notice">${esc(rulesOn ? closePaidLineRules() : closePaidLine())}</p>
 <p class="notice">${htmlText('account.closurebackup.ruleline')} ${htmlText('account.closurebackup.medialine')}</p>
 <p class="disclosure"><a href="https://solpbc.org/privacy#your-rights">${htmlText('account.deletion.whatsolpbcdeletesandfewthings')}</a></p>`,
   });
@@ -2596,7 +2690,9 @@ ${exportPasskeyScript()}`,
   });
 }
 
-export const DELETION_EXPORT_PROMPT_LINK = t('account.portal.downloadwhatsolpbcholdsbeforeyour');
+export function deletionExportPromptLink() {
+  return t('account.portal.downloadwhatsolpbcholdsbeforeyour');
+}
 
 export function renderDeletionCancelPage({ menu, phase, exportEnabled = false, deadline = '', schedule = [] }) {
   if (phase === 'purging') {
@@ -2604,11 +2700,11 @@ export function renderDeletionCancelPage({ menu, phase, exportEnabled = false, d
       title: t('account.deletion.closingyoursignin2'),
       mainClass: 'deletion-surface',
       deletionActive: Boolean(menu?.deletion),
-      body: `${topbar(menu)}<h1>${htmlText('account.deletion.closingyoursignin2')}</h1><p>${esc(DELETION_PAST_DEADLINE_LINE)}</p>`,
+      body: `${topbar(menu)}<h1>${htmlText('account.deletion.closingyoursignin2')}</h1><p>${esc(deletionPastDeadlineLine())}</p>`,
     });
   }
   const exportLink = exportEnabled
-    ? `<p><a href="/account/export">${esc(DELETION_EXPORT_PROMPT_LINK)}</a></p>`
+    ? `<p><a href="/account/export">${esc(deletionExportPromptLink())}</a></p>`
     : '';
   return layout({
     title: t('account.deletion.keepyoursignin'),
@@ -2627,9 +2723,15 @@ ${renderDeletionForm({
   });
 }
 
-export const DELETION_STATUS_SIGN_IN_LINE = t('account.portal.keepitsigninagainthenconfirm');
-export const DELETION_STATUS_SIGN_IN_LINK = t('account.portal.signinkeepit');
-export const DELETION_PAST_DEADLINE_LINE = t('account.portal.n72hoursareupsothiscan');
+export function deletionStatusSignInLine() {
+  return t('account.portal.keepitsigninagainthenconfirm');
+}
+export function deletionStatusSignInLink() {
+  return t('account.portal.signinkeepit');
+}
+export function deletionPastDeadlineLine() {
+  return t('account.portal.n72hoursareupsothiscan');
+}
 
 // canSignInToCancel: the hold is still cancellable but this viewer holds only the
 // receipt (or a session that cannot cancel). A fresh sign-in during the hold lands
@@ -2642,7 +2744,7 @@ export function renderDeletionStatus({ state = t('account.deletion.wecantshowwhe
   const action = canCancel
     ? '<p><a class="btn primary" href="/account/delete">' + htmlText('account.deletion.keepmysignin') + '</a></p>'
     : canSignInToCancel
-      ? `<p>${esc(DELETION_STATUS_SIGN_IN_LINE)}</p><p><a class="btn primary" href="/?signin">${esc(DELETION_STATUS_SIGN_IN_LINK)}</a></p>`
+      ? `<p>${esc(deletionStatusSignInLine())}</p><p><a class="btn primary" href="/?signin">${esc(deletionStatusSignInLink())}</a></p>`
       : '';
   return layout({
     title: t('account.deletion.yoursignin2'),
@@ -2799,7 +2901,7 @@ ${main}
     afterMain: state === 'signin'
       ? '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
       : state === 'list' && backups.length
-        ? `<script>${BACKUP_RECLAIM_JS}</script>`
+        ? `<script>${backupReclaimJs()}</script>`
         : '',
   });
 }
@@ -2822,7 +2924,7 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
     const finish = await fetch('/account/delete/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose,response})});
     if (!finish.ok) throw new Error('finish');
     status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
-    if (purpose === 'delete') window.location.assign('/account/delete/review');
+    if (purpose === 'delete') window.location.assign('${appendExplicitLang('/account/delete/review').replaceAll('\\', '\\\\').replaceAll("'", "\\'")}');
   } catch (_) { window.location.reload(); }
 }));
 </script>`;
@@ -2881,6 +2983,7 @@ export function renderCredentialChangeProofPage({
   const verifyButtonClass = codeSent || Boolean(error) ? 'btn primary' : 'btn secondary';
   return layout({
     title: t('account.portal.confirmitsyou'),
+    pickerHref: `/account/credential-change/proof?next=${encodeURIComponent(next)}`,
     body: `${topbar(menu)}
 <a class="back" href="${escAttr(next)}">${BACK_SVG} ${htmlText('account.portal.back')}</a>
 <h1>${htmlText('account.portal.confirmitsyou')}</h1>
@@ -2907,7 +3010,7 @@ ${errorSummary}
 <p class="lead">${htmlText('account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef')}</p>
 <div class="card"><form method="get" action="${escAttr(next)}">
 <div class="btn-row">
-<button class="btn secondary" type="button" data-credential-change-passkey data-next="${escAttr(next)}">${htmlText('account.portal.verifywithpasskey2')}</button>
+<button class="btn secondary" type="button" data-credential-change-passkey data-next="${escAttr(appendExplicitLang(next))}">${htmlText('account.portal.verifywithpasskey2')}</button>
 <button class="btn secondary" type="submit">${htmlText('account.portal.continue')}</button>
 </div>
 </form></div>
@@ -3011,7 +3114,7 @@ ${groupHtml}
   <div class="btn-row"><button id="passkey-add" class="btn primary" type="button">${htmlText('account.passkeys.addapasskey')}</button></div>
   <div id="passkey-enroll-error" class="error" hidden></div>
   </div>`,
-    afterMain: enrollJsIncluded ? `<script>${ENROLL_JS}</script>` : '',
+    afterMain: enrollJsIncluded ? `<script>${enrollJs()}</script>` : '',
   });
 }
 
@@ -3120,7 +3223,7 @@ export function ackField(copy) {
 }
 
 function scoutCovenantFields() {
-  return `<p class="gd" style="margin:16px 0 12px">${SCOUT_PROGRAM_COVENANT}</p>
+  return `<p class="gd" style="margin:16px 0 12px">${scoutProgramCovenant()}</p>
     ${ackField(t('account.portal.iunderstand'))}`;
 }
 
@@ -3138,12 +3241,13 @@ export function renderGoodbye() {
 // Keep top-level divisions (Short version, How to read, Part one, Part two, statutory annex) at <h2>
 // and numbered clauses (1–16) at <h3>; never alter the published legal wording here.
 export function renderServicesTerms() {
-  const title = t('account.terms.solstoneservicesterms');
-  return layout({
-    title,
-    mainClass: 'terms',
-    body: `${brandbar()}
-<h1>${esc(title)}</h1>${portalEnglishNotice('margin:10px 0 18px')}
+  const notice = portalEnglishNotice('margin:10px 0 18px');
+  const { title, body } = english(() => {
+    const enTitle = t('account.terms.solstoneservicesterms');
+    return {
+      title: enTitle,
+      body: `${brandbar()}
+<h1>${esc(enTitle)}</h1>${notice}
 <p class="meta"><em>${esc(t('account.terms.effectivenovember102026solpbcacoloradopublicbe'))}</em></p>
 <p>${termsText('account.terms.thesetermscover1servicessolstoneapp2theplaceyo', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p class="terms-box"><strong>${esc(t('account.terms.paidservicesrenewautomaticallyasubscriptionren'))}</strong></p>
@@ -3344,7 +3448,9 @@ export function renderServicesTerms() {
 <p>${esc(t('account.terms.lesdispositionsdupresentchapitresontegalementa'))}</p>
 <p><strong>${esc(t('account.terms.articlel2413'))}</strong></p>
 <p>${esc(t('account.terms.lorsqueleprofessionnelnapasprocedeauremboursem'))}</p>`,
+    };
   });
+  return layout({ title, mainClass: 'terms', body });
 }
 
 // Shown when the CSRF synchronizer token is missing or doesn't match, the
@@ -3355,6 +3461,7 @@ export function renderServicesTerms() {
 export function renderForbidden() {
   return layout({
     title: t('account.signin.wecouldntverifythissignin'),
+    showPicker: false,
     body: `${brandbar()}
 <div class="card">
   <h1>${htmlText('account.signin.wecouldntverifythissignin')}</h1>
@@ -3368,6 +3475,7 @@ export function renderForbidden() {
 export function renderNotFound() {
   return layout({
     title: t('account.signin.notfound'),
+    showPicker: false,
     body: `${brandbar()}
 <h1>${htmlText('account.signin.notfound')}</h1>
 <p class="lead">${htmlText('account.signin.nothingatthisaddress')}</p>
@@ -3525,11 +3633,11 @@ function checkoutGroup({ csrf, rows, service, startNowBox = false, keyInfo = fal
 
 // PLACEHOLDER pending the approved wording: the drafted words for the door, its page, the confirm
 // button and the start-now box. Nothing here renders while the withdrawal door is off.
-export const WITHDRAWAL_DOOR_LABEL = t('account.portal.withdrawfromcontracthere2');
-export const WITHDRAWAL_CONFIRM_LABEL = t('account.portal.confirmwithdrawal');
-export const BACKUP_WITHDRAWAL_RETENTION = t('account.portal.wekeepyourencryptedbackupcopyfor');
-const START_NOW_LEAD = t('account.portal.startmyservicenow');
-const START_NOW_BODY = t('account.portal.imaskingsolpbcstartthis');
+export const WITHDRAWAL_DOOR_LABEL = enT('account.portal.withdrawfromcontracthere2');
+export const WITHDRAWAL_CONFIRM_LABEL = enT('account.portal.confirmwithdrawal');
+export const BACKUP_WITHDRAWAL_RETENTION = enT('account.portal.wekeepyourencryptedbackupcopyfor');
+const START_NOW_LEAD = enT('account.portal.startmyservicenow');
+const START_NOW_BODY = enT('account.portal.imaskingsolpbcstartthis');
 
 function startNowField() {
   return `<label class="ack">
@@ -3541,29 +3649,33 @@ function startNowField() {
 // The door. It restates the rule with its date only while that can't read as already passed.
 function withdrawalDoor(withdrawal, { serviceName = '', service = '' } = {}) {
   if (!withdrawal) return '';
-  const what = serviceName ? `${serviceName}: ` : '';
-  const date = withdrawal.purchasedAt != null ? formatLongDate(withdrawal.purchasedAt) : '';
-  let lead = t('account.withdrawal.youcanstillwithdrawhereforafullrefund', { what });
-  if (date && withdrawal.renewed) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterthed', { what, date });
-  else if (date) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterfora', { what, date });
-  return `<div class="card" style="margin-top:16px">
+  return english(() => {
+    const what = serviceName ? `${serviceName}: ` : '';
+    const date = withdrawal.purchasedAt != null ? formatLongDate(withdrawal.purchasedAt) : '';
+    let lead = t('account.withdrawal.youcanstillwithdrawhereforafullrefund', { what });
+    if (date && withdrawal.renewed) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterthed', { what, date });
+    else if (date) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterfora', { what, date });
+    return `<div class="card" style="margin-top:16px">
   <p>${esc(lead)}</p>
   ${service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : ''}
   <a class="btn secondary" href="${escAttr(withdrawal.path)}">${esc(WITHDRAWAL_DOOR_LABEL)}</a>
 </div>`;
+  });
 }
 
 // `flash.renewed` is when a withdrawn renewal was paid, in Unix seconds, given only for a renewed
 // annual year with the subscription rules on.
 function withdrawalFlashMessages(flash, serviceName) {
-  const messages = [];
-  const renewedOn = /^[1-9][0-9]*$/.test(flash.renewed || '') ? formatLongDate(Number(flash.renewed)) : '';
-  const refunding = renewedOn ? t('account.withdrawal.wererefundingeverythingyoupaidforitsrenewalon', { date: renewedOn }) : t('account.withdrawal.wererefundingeverythingyoupaidforit');
-  if (flash.checkout === 'start_now') messages.push(t('account.withdrawal.tickstartmyservicenowcontinue'));
-  if (flash.withdrawal === 'done') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew', { serviceName, refunding }));
-  if (flash.withdrawal === 'done_unsent') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew2', { serviceName, refunding }));
-  if (flash.withdrawal === 'missing') messages.push(t('account.withdrawal.thereisnosubscriptionherewithdrawfrom'));
-  return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
+  return english(() => {
+    const messages = [];
+    const renewedOn = /^[1-9][0-9]*$/.test(flash.renewed || '') ? formatLongDate(Number(flash.renewed)) : '';
+    const refunding = renewedOn ? t('account.withdrawal.wererefundingeverythingyoupaidforitsrenewalon', { date: renewedOn }) : t('account.withdrawal.wererefundingeverythingyoupaidforit');
+    if (flash.checkout === 'start_now') messages.push(t('account.withdrawal.tickstartmyservicenowcontinue'));
+    if (flash.withdrawal === 'done') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew', { serviceName, refunding }));
+    if (flash.withdrawal === 'done_unsent') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew2', { serviceName, refunding }));
+    if (flash.withdrawal === 'missing') messages.push(t('account.withdrawal.thereisnosubscriptionherewithdrawfrom'));
+    return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
+  });
 }
 
 // The owner's own withdrawal page: who is signed in, the subscription, where the acknowledgement
@@ -3572,49 +3684,36 @@ function withdrawalFlashMessages(flash, serviceName) {
 // `purchasedAt` is when the window opened: the purchase or, in a renewed annual year, when the
 // renewal was paid, and then `boughtAt` is the purchase.
 export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submittedAt = null, purchasedAt = null, renewed = false, boughtAt = null, monthsLeft = 0, ruleShown = false, plan = null, statement = '' }) {
-  const title = t('account.withdrawal.withdrawfromyoursubscription2', { service: def.name });
-  const page = (content) => layout({
-    title,
-    body: `${topbar(menu)}
-<a class="back" href="${escAttr(def.path)}">${BACK_SVG} ${htmlText('account.withdrawal.back')}</a>
-<div class="pagehead">
-  <h1>${esc(title)}</h1>
-</div>${portalEnglishNotice()}
-${content}`,
-  });
-  const retention = def.service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : '';
-  const submitted = submittedAt != null ? formatMomentUtc(Math.floor(submittedAt / 1000)) : '';
-
-  if (state === 'none') {
-    return page(`<p class="lead">${htmlText('account.withdrawal.thereisnopaid')} ${esc(def.name)} ${htmlText('account.withdrawal.subscriptiononthissignintowithdrawfrom')}</p>`);
-  }
-  if (state === 'finishing') {
-    return page(`<p class="lead">${esc(t('account.withdrawal.wereceivedyourwithdrawalonandwerefinishingityo', { date: submitted }))}</p>`);
-  }
-  if (state === 'failed') {
-    return page(`<p class="lead">${esc(t('account.withdrawal.wereceivedyourwithdrawalonfinishingithitaprobl', { date: submitted }))}</p>`);
-  }
-  if (state === 'unavailable') {
-    return page(`<p class="lead">${esc(t('account.withdrawal.yoursubscriptiondetailsdidntloadso'))}</p>`);
-  }
-  if (state === 'closed' && renewed) {
-    // With no whole month left to refund, the refund clause drops, as every refund line does.
-    const refund = monthsLeft > 0 ? t('account.withdrawal.andwerefundthewholemonthsleft') : '';
-    const closed = t('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service: def.name, date: formatLongDate(purchasedAt), refund });
-    return page(`<p class="lead">${esc(closed)}</p>`);
-  }
-  if (state === 'closed') {
-    return page(`<p class="lead">${esc(t('account.withdrawal.the14daystowithdrawfromthissubscriptionboughto', { service: def.name, date: formatLongDate(purchasedAt) }))}</p>`);
-  }
-  if (!primaryEmail) {
-    return page(`<p class="lead">${esc(t('account.withdrawal.thissigninhasnoemailaddress'))}</p>`);
-  }
-  const until = ruleShown ? t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: formatLongDate(purchasedAt) }) : '';
-  const lead = renewed
-    ? t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo', { service: def.name, date: formatLongDate(purchasedAt), until })
-    : t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo2', { service: def.name, until });
-  const subscriptionLine = t('account.withdrawal.subscriptioneveryboughton2', { service: def.name, price: formatPlanPrice(plan), interval: plan.interval, date: formatLongDate(renewed ? boughtAt : purchasedAt) });
-  return page(`<div class="card">
+  const { title, backLabel, content } = english(() => {
+    const enTitle = t('account.withdrawal.withdrawfromyoursubscription2', { service: def.name });
+    const enBack = htmlText('account.withdrawal.back');
+    const retention = def.service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : '';
+    const submitted = submittedAt != null ? formatMomentUtc(Math.floor(submittedAt / 1000)) : '';
+    let inner;
+    if (state === 'none') {
+      inner = `<p class="lead">${htmlText('account.withdrawal.thereisnopaid')} ${esc(def.name)} ${htmlText('account.withdrawal.subscriptiononthissignintowithdrawfrom')}</p>`;
+    } else if (state === 'finishing') {
+      inner = `<p class="lead">${esc(t('account.withdrawal.wereceivedyourwithdrawalonandwerefinishingityo', { date: submitted }))}</p>`;
+    } else if (state === 'failed') {
+      inner = `<p class="lead">${esc(t('account.withdrawal.wereceivedyourwithdrawalonfinishingithitaprobl', { date: submitted }))}</p>`;
+    } else if (state === 'unavailable') {
+      inner = `<p class="lead">${esc(t('account.withdrawal.yoursubscriptiondetailsdidntloadso'))}</p>`;
+    } else if (state === 'closed' && renewed) {
+      // With no whole month left to refund, the refund clause drops, as every refund line does.
+      const refund = monthsLeft > 0 ? t('account.withdrawal.andwerefundthewholemonthsleft') : '';
+      const closed = t('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service: def.name, date: formatLongDate(purchasedAt), refund });
+      inner = `<p class="lead">${esc(closed)}</p>`;
+    } else if (state === 'closed') {
+      inner = `<p class="lead">${esc(t('account.withdrawal.the14daystowithdrawfromthissubscriptionboughto', { service: def.name, date: formatLongDate(purchasedAt) }))}</p>`;
+    } else if (!primaryEmail) {
+      inner = `<p class="lead">${esc(t('account.withdrawal.thissigninhasnoemailaddress'))}</p>`;
+    } else {
+      const until = ruleShown ? t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: formatLongDate(purchasedAt) }) : '';
+      const lead = renewed
+        ? t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo', { service: def.name, date: formatLongDate(purchasedAt), until })
+        : t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo2', { service: def.name, until });
+      const subscriptionLine = t('account.withdrawal.subscriptioneveryboughton2', { service: def.name, price: formatPlanPrice(plan), interval: plan.interval, date: formatLongDate(renewed ? boughtAt : purchasedAt) });
+      inner = `<div class="card">
   <p class="signed-in">${esc(t('account.withdrawal.signedinas2', { primaryEmail }))}</p>
   <p>${esc(subscriptionLine)}</p>
   <p>${esc(t('account.withdrawal.wellsendtheacknowledgementto', { primaryEmail }))}</p>
@@ -3627,53 +3726,65 @@ ${content}`,
       <button class="btn danger" type="submit">${esc(WITHDRAWAL_CONFIRM_LABEL)}</button>
     </div>
   </form>
-</div>`);
+</div>`;
+    }
+    return { title: enTitle, backLabel: enBack, content: inner };
+  });
+  return layout({
+    title,
+    body: `${topbar(menu)}
+<a class="back" href="${escAttr(def.path)}">${BACK_SVG} ${backLabel}</a>
+<div class="pagehead">
+  <h1>${esc(title)}</h1>
+</div>${portalEnglishNotice()}
+${content}`,
+  });
 }
 
 // The cancel function's link, its page, its summary and its done page, in the approved wording.
 // Nothing here renders while the subscription rules are off. The values arrive formatted.
-export const CANCEL_CONTRACT_LABEL = t('account.cancel.cancelcontractshere');
-export const CANCEL_NOW_LABEL = t('account.cancel.cancelnow');
-const monthsWord = (months) => (months === 1 ? t('account.portal.month') : t('account.portal.months'));
+export const CANCEL_CONTRACT_LABEL = enT('account.cancel.cancelcontractshere');
+export const CANCEL_NOW_LABEL = enT('account.cancel.cancelnow');
+const monthsWord = (months) => (months === 1 ? enT('account.portal.month') : enT('account.portal.months'));
 const CANCEL_WORDS = {
-  title: (service) => t('account.portal.cancelyoursubscription', { service }),
-  signedInAs: (email) => t('account.portal.signedinas', { email }),
-  subscription: (v) => t('account.portal.subscriptioneveryboughton', { serviceName: v.serviceName, price: v.price, interval: v.interval, purchaseDate: v.purchaseDate }),
-  name: t('account.portal.yournameoptionalitgoesonlyintoyourconfirmation'),
-  typeCancel: t('account.portal.cancel'),
-  typeCause: t('account.portal.cancelforaseriousreasonsuchassomethingwedidwro'),
-  reason: t('account.portal.tellusthereason'),
-  earliest: (date) => t('account.portal.itendsontheearliestitcan', { date }),
-  earliestCause: (date) => t('account.portal.itendsontheearliestanordinarycancelcan', { date }),
-  yearEnd: (date) => t('account.portal.attheendofthisplanyear', { date }),
-  today: t('account.portal.today'),
-  keepsFirst: (service) => t('account.portal.keepsworkinguntilthentheendoftheperiodyouvepai', { service }),
-  keepsRenewed: (service, months, amount) => t('account.portal.keepsworkinguntilthenandwerefundwholethesamewa', { service, months, monthsLabel: monthsWord(months), amount }),
-  endsToday: t('account.portal.itendstodaywellansweryourreasonandwhetherweref'),
-  endsTodayRefund: (amount) => t('account.portal.werefundthewholemonthslefteitherway', { amount }),
-  next: t('account.portal.cancelcontinue'),
+  title: (service) => enT('account.portal.cancelyoursubscription', { service }),
+  signedInAs: (email) => enT('account.portal.signedinas', { email }),
+  subscription: (v) => enT('account.portal.subscriptioneveryboughton', { serviceName: v.serviceName, price: v.price, interval: v.interval, purchaseDate: v.purchaseDate }),
+  name: enT('account.portal.yournameoptionalitgoesonlyintoyourconfirmation'),
+  typeCancel: enT('account.portal.cancel'),
+  typeCause: enT('account.portal.cancelforaseriousreasonsuchassomethingwedidwro'),
+  reason: enT('account.portal.tellusthereason'),
+  earliest: (date) => enT('account.portal.itendsontheearliestitcan', { date }),
+  earliestCause: (date) => enT('account.portal.itendsontheearliestanordinarycancelcan', { date }),
+  yearEnd: (date) => enT('account.portal.attheendofthisplanyear', { date }),
+  today: enT('account.portal.today'),
+  keepsFirst: (service) => enT('account.portal.keepsworkinguntilthentheendoftheperiodyouvepai', { service }),
+  keepsRenewed: (service, months, amount) => enT('account.portal.keepsworkinguntilthenandwerefundwholethesamewa', { service, months, monthsLabel: monthsWord(months), amount }),
+  endsToday: enT('account.portal.itendstodaywellansweryourreasonandwhetherweref'),
+  endsTodayRefund: (amount) => enT('account.portal.werefundthewholemonthslefteitherway', { amount }),
+  next: enT('account.portal.cancelcontinue'),
   summary: (d) => [
-    t('account.portal.yourecancelingevery', { serviceName: d.serviceName, price: d.price, interval: d.interval }),
-    d.reason != null ? t('account.portal.foraseriousreason', { reason: d.reason }) : '',
-    t('account.portal.itendson', { endDate: d.endDate }),
-    d.refund ? t('account.portal.werefund', { refund: d.refund }) : '',
-    t('account.portal.wellsendtheconfirmationto', { email: d.email }),
+    enT('account.portal.yourecancelingevery', { serviceName: d.serviceName, price: d.price, interval: d.interval }),
+    d.reason != null ? enT('account.portal.foraseriousreason', { reason: d.reason }) : '',
+    enT('account.portal.itendson', { endDate: d.endDate }),
+    d.refund ? enT('account.portal.werefund', { refund: d.refund }) : '',
+    enT('account.portal.wellsendtheconfirmationto', { email: d.email }),
   ].filter(Boolean).join(' '),
-  back: t('account.portal.back'),
-  received: (moment) => t('account.portal.wereceivedyourcancellationon', { moment }),
-  emailed: t('account.portal.weveemailedyouacopy'),
-  save: t('account.portal.savethispage'),
+  back: enT('account.portal.back'),
+  received: (moment) => enT('account.portal.wereceivedyourcancellationon', { moment }),
+  emailed: enT('account.portal.weveemailedyouacopy'),
+  save: enT('account.portal.savethispage'),
   // Not in the approved wording: the dark build's short states for a page that can't offer the
   // cancel, kept as they were for review before the switch turns on.
-  noEmail: t('account.cancel.thissigninhasnoemailaddressto'),
+  noEmail: enT('account.cancel.thissigninhasnoemailaddressto'),
   pending: (name, date) => `${name}: already set to end on ${date}.`,
   unavailable: (name) => `${name}: its details didn't load. reload to try again.`,
-  unavailableError: t('account.cancel.yoursubscriptiondetailsdidntloadtryagain'),
+  unavailableError: enT('account.cancel.yoursubscriptiondetailsdidntloadtryagain'),
 };
 
 // A cancel for a serious reason opens a support request carrying its type and the summary line.
 export function cancelCauseTicket(declaration) {
-  return { subject: CANCEL_WORDS.typeCause, description: CANCEL_WORDS.summary(declaration) };
+  return english(() => ({ subject: CANCEL_WORDS.typeCause, description: CANCEL_WORDS.summary(declaration) }));
 }
 
 // Under the subscription rules (a cancel-contract href is present) the billing portal can no longer
@@ -3703,12 +3814,14 @@ function billingCancelContract(entry) {
 // Inside a withdrawal window, what each of the two routes does: the door, and the cancel.
 function withdrawalPointer(withdrawal, serviceName) {
   if (withdrawal?.purchasedAt == null || !serviceName || withdrawal.cancelPending) return '';
-  const date = formatLongDate(withdrawal.purchasedAt);
-  if (!withdrawal.renewed) {
-    return t('account.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte', { date, serviceName });
-  }
-  if (!Number.isInteger(withdrawal.renewalPaid) || withdrawal.renewalPaid <= 0) return '';
-  return t('account.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo', { date, serviceName, price: formatPlanPrice({ unitAmount: withdrawal.renewalPaid }) });
+  return english(() => {
+    const date = formatLongDate(withdrawal.purchasedAt);
+    if (!withdrawal.renewed) {
+      return t('account.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte', { date, serviceName });
+    }
+    if (!Number.isInteger(withdrawal.renewalPaid) || withdrawal.renewalPaid <= 0) return '';
+    return t('account.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo', { date, serviceName, price: formatPlanPrice({ unitAmount: withdrawal.renewalPaid }) });
+  });
 }
 
 // The type of cancel decides what shows without script: the reason field, the earliest line's

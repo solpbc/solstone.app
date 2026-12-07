@@ -30,12 +30,14 @@ const BILLING_PATH = '/billing';
 const PORTAL_RETURN_URL = `https://services.solstone.app${BILLING_PATH}`;
 
 // The paid services, in the order the home page lists them.
-export const BILLING_SERVICES = Object.freeze([
-  { service: SPL_HOSTED_SERVICE, name: t('account.billing.privatenetwork'), href: '/private-network' },
-  { service: SPB_HOSTED_SERVICE, name: t('account.enable.encryptedbackup'), href: '/services/backup' },
-  { service: SME_HOSTED_SERVICE, name: 'solstone.me', href: SME_SERVICE_PATH },
-  { service: SPP_HOSTED_SERVICE, name: t('account.enable.confidentialprocessing'), href: SPP_SERVICE_PATH },
-]);
+export function billingServices() {
+  return Object.freeze([
+    { service: SPL_HOSTED_SERVICE, name: t('account.billing.privatenetwork'), href: '/private-network' },
+    { service: SPB_HOSTED_SERVICE, name: t('account.enable.encryptedbackup'), href: '/services/backup' },
+    { service: SME_HOSTED_SERVICE, name: 'solstone.me', href: SME_SERVICE_PATH },
+    { service: SPP_HOSTED_SERVICE, name: t('account.enable.confidentialprocessing'), href: SPP_SERVICE_PATH },
+  ]);
+}
 
 // A stopped subscription shows no price, so only a live one is read.
 const PRICED_STATES = new Set(['renews', 'stopping', 'past_due']);
@@ -52,14 +54,15 @@ export async function handleBilling(req, env) {
   if (guard instanceof Response) return guard;
   const { session, nowMs } = guard;
   const accountId = session.account_id;
+  const services = billingServices();
   const [menu, customer, csrf, ...entitlements] = await Promise.all([
     loadMenuContext(env, accountId, nowMs),
     getStripeCustomerByAccount(env.DB, { accountId }),
     csrfToken(env),
-    ...BILLING_SERVICES.map(({ service }) => getEntitlement(env.DB, { accountId, service })),
+    ...services.map(({ service }) => getEntitlement(env.DB, { accountId, service })),
   ]);
   const nowSeconds = Math.floor(nowMs / 1000);
-  const entries = await Promise.all(BILLING_SERVICES.map(async (def, index) => {
+  const entries = await Promise.all(services.map(async (def, index) => {
     const entitlement = entitlements[index];
     const state = billingEntryState(entitlement);
     if (!state) return null;

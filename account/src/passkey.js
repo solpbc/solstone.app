@@ -1,4 +1,4 @@
-import { t } from '../../i18n/account.mjs';
+import { appendExplicitLang, t } from '../../i18n/account.mjs';
 
 import {
   generateAuthenticationOptions,
@@ -288,7 +288,7 @@ export async function passkeyAuthFinish(req, env) {
       }
     }
     return applyProofHeaders(jsonResponse(
-      { ok: true, redirect },
+      { ok: true, redirect: appendExplicitLang(redirect) },
       200,
       { 'Set-Cookie': sessionCookie(sessionToken) }
     ), carriesProof);
@@ -372,7 +372,7 @@ async function requirePasskeySession(req, env, tagBase) {
     return jsonResponse({
       error: t('account.passkey.verifyitsyoubeforethischange'),
       step_up_required: true,
-      step_up_url: '/account/credential-change/proof?next=/sign-in/passkeys',
+      step_up_url: appendExplicitLang('/account/credential-change/proof?next=/sign-in/passkeys'),
     }, 403);
   }
   return { accountId: session.account_id, nowMs };

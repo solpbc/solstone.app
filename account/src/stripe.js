@@ -1,4 +1,4 @@
-import { t } from '../../i18n/account.mjs';
+import { appendExplicitLangOrigin, english, explicitLocaleSlug, PORTAL_ORIGIN, requestUrl, t } from '../../i18n/account.mjs';
 
 import { timingSafeEqual } from './crypto.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
@@ -7,16 +7,16 @@ export const STRIPE_API_VERSION = '2024-09-30.acacia';
 
 const STRIPE_API_BASE = 'https://api.stripe.com/v1';
 const encoder = new TextEncoder();
-const CHECKOUT_DISCLOSURE = t('account.checkout.bypurchasingthisserviceyouagreeenroll');
+const CHECKOUT_DISCLOSURE = english(() => t('account.checkout.bypurchasingthisserviceyouagreeenroll'));
 
 // PLACEHOLDER pending the approved withdrawal wording. It is appended to the renewal
 // disclosure above, which stays exactly as it is, and only while the withdrawal door is on.
-export const CHECKOUT_WITHDRAWAL_DISCLOSURE = t('account.checkout.youcanalsowithdrawforfullrefund');
+export const CHECKOUT_WITHDRAWAL_DISCLOSURE = english(() => t('account.checkout.youcanalsowithdrawforfullrefund'));
 
 // The approved wording under the subscription rules: the renewal disclosure, and the withdrawal
 // disclosure appended to it while the withdrawal door is on.
-const RULES_CHECKOUT_DISCLOSURE = t('account.checkout.bypurchasingthisserviceyouagreetoenrollinanaut');
-const RULES_CHECKOUT_WITHDRAWAL_DISCLOSURE = t('account.checkout.youcanalsowithdrawforafullrefundwhereveryouliv');
+const RULES_CHECKOUT_DISCLOSURE = english(() => t('account.checkout.bypurchasingthisserviceyouagreetoenrollinanaut'));
+const RULES_CHECKOUT_WITHDRAWAL_DISCLOSURE = english(() => t('account.checkout.youcanalsowithdrawforafullrefundwhereveryouliv'));
 
 // The one language of every contract surface: Checkout, the billing portal, and receipts.
 export const CONTRACT_LOCALE = 'en';
@@ -82,8 +82,10 @@ export async function createCheckoutSession(env, {
   // button, for a service whose terms require checkout to say so.
   if (planTerms) body.set('custom_text[after_submit][message]', planTerms);
   if (termsAssent) body.set('consent_collection[terms_of_service]', 'required');
-  body.set('success_url', successUrl);
-  body.set('cancel_url', cancelUrl);
+  const slug = explicitLocaleSlug();
+  const origin = requestUrl()?.origin ?? PORTAL_ORIGIN;
+  body.set('success_url', appendExplicitLangOrigin(successUrl, slug, origin));
+  body.set('cancel_url', appendExplicitLangOrigin(cancelUrl, slug, origin));
   if (customer) {
     body.set('customer', customer);
   } else if (customerEmail) {
@@ -99,15 +101,18 @@ export async function createCheckoutSession(env, {
 }
 
 export async function createPortalSession(env, { customer, returnUrl, subscriptionId = '' }) {
+  const slug = explicitLocaleSlug();
+  const origin = requestUrl()?.origin ?? PORTAL_ORIGIN;
+  const localizedReturnUrl = appendExplicitLangOrigin(returnUrl, slug, origin);
   const body = new URLSearchParams();
   body.set('customer', customer);
-  body.set('return_url', returnUrl);
+  body.set('return_url', localizedReturnUrl);
   body.set('locale', CONTRACT_LOCALE);
   if (subscriptionId) {
     body.set('flow_data[type]', 'subscription_cancel');
     body.set('flow_data[subscription_cancel][subscription]', subscriptionId);
     body.set('flow_data[after_completion][type]', 'redirect');
-    body.set('flow_data[after_completion][redirect][return_url]', returnUrl);
+    body.set('flow_data[after_completion][redirect][return_url]', localizedReturnUrl);
   }
   return stripeRequest(env, '/billing_portal/sessions', { method: 'POST', body });
 }

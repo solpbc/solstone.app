@@ -1,4 +1,4 @@
-import { htmlText, t } from '../../i18n/account.mjs';
+import { english, htmlText, t, tPlain } from '../../i18n/account.mjs';
 
 // OTP transactional email via Cloudflare Email Workers send_email binding.
 // FROM: support@solstone.app (display: "solstone services"), the one address an owner
@@ -7,16 +7,17 @@ import { htmlText, t } from '../../i18n/account.mjs';
 // The operator alert alone stays on services@ (no inbound route): support triage keys its
 // never-dropped withdrawal rule on that sender, which mail from support@ to itself would lose.
 
-import { CLOSE_TIMING_LINE } from './html.js';
+import { closeTimingLine } from './html.js';
 
 const FROM_ADDRESS = 'support@solstone.app';
 const ALERT_FROM_ADDRESS = 'services@solstone.app';
-const FROM_NAME = t('account.services.solstoneservices');
+// Keep display name ASCII across all locales so RFC 5322 From headers never carry raw UTF-8.
+const FROM_NAME = english(() => t('account.services.solstoneservices'));
 const REPLY_TO = 'support@solstone.app';
 
 export async function sendOtpEmail({ env, address, code }) {
   const formatted = `${code.slice(0, 3)} ${code.slice(3)}`;
-  const subject = t('account.mail.yoursolpbcsignincode', { code: formatted });
+  const subject = tPlain('account.mail.yoursolpbcsignincode', { code: formatted });
   const text = `${t('account.mail.yoursolpbcsignincodeis')}
 
     ${formatted}
@@ -45,7 +46,7 @@ ${t('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}`;
 export async function sendDeletionProofEmail({ env, address, code, purpose, deadline = '' }) {
   const formatted = `${code.slice(0, 3)} ${code.slice(3)}`;
   if (purpose === 'export') {
-    const subject = t('account.mail.confirmyourdownloadfromsolstoneservices', { code: formatted });
+    const subject = tPlain('account.mail.confirmyourdownloadfromsolstoneservices', { code: formatted });
     const text = `${t('account.mail.yourequestedacopyofthedataheldwithyoursolstone')}
 
 ${t('account.mail.enterthiscodetocontinue')}
@@ -74,7 +75,7 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
     return { sent: true, messageId: response?.messageId };
   }
   if (purpose === 'credential-change') {
-    const subject = t('account.mail.verifyachangetoyoursignin', { code: formatted });
+    const subject = tPlain('account.mail.verifyachangetoyoursignin', { code: formatted });
     const text = `${t('account.mail.yourequestedachangetoyourpasskeysoremailaddres')}
 
 ${t('account.mail.enterthiscodetocontinue')}
@@ -104,7 +105,7 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
   }
   // The owner closes a sign-in and keeps it; "delete" is kept for what is gone for good.
   const keeping = purpose === 'cancel';
-  const subject = t('account.mail.confirmyoursignin', { action: keeping ? t('account.mail.keeping') : t('account.mail.closing'), code: formatted });
+  const subject = tPlain('account.mail.confirmyoursignin', { action: keeping ? tPlain('account.mail.keeping') : tPlain('account.mail.closing'), code: formatted });
   const lines = keeping
     ? [
         t('account.deletion.youaskedkeepyoursigninat'),
@@ -118,7 +119,7 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
         t('account.mail.enterthiscodetocontinue'),
         formatted,
         t('account.deletion.itexpiresin10minutesafteryou'),
-        CLOSE_TIMING_LINE,
+        closeTimingLine(),
         t('account.deletion.closingyoursignindoesnttouch'),
         t('account.deletion.ifyoudidntaskforthis'),
       ];
@@ -142,7 +143,7 @@ ${lines.map((line) => (line === formatted
 
 export async function sendVerifyEmail({ env, address, code }) {
   const formatted = `${code.slice(0, 3)} ${code.slice(3)}`;
-  const subject = t('account.mail.verifyyoursolpbcemail', { code: formatted });
+  const subject = tPlain('account.mail.verifyyoursolpbcemail', { code: formatted });
   const text = `${t('account.mail.toverifythisemailaddressforyoursolpbcsigninent')}
 
     ${formatted}

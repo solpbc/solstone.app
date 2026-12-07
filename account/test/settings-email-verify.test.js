@@ -1,7 +1,7 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { VERIFY_ERROR } from '../src/html.js';
+import { verifyError } from '../src/html.js';
 import {
   emailVerifyRequest,
   makeTestEnv,
@@ -117,7 +117,7 @@ describe('settings email verify flow', () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
-    expect(body).toContain(VERIFY_ERROR);
+    expect(body).toContain(verifyError());
     expect(row.verification_attempts).toBe(1);
     expect(row.verified_at).toBeNull();
   });
@@ -149,7 +149,7 @@ describe('settings email verify flow', () => {
     expect(row.verification_code_hash).toBeNull();
     expect(row.verification_expires_at).toBeNull();
     expect(sixth.status).toBe(200);
-    expect(sixthBody).toContain(VERIFY_ERROR);
+    expect(sixthBody).toContain(verifyError());
   });
 
   it('rejects expired, cross-account, and no-row codes generically', async () => {
@@ -184,9 +184,9 @@ describe('settings email verify flow', () => {
     );
     const foreignRow = await emailRow(foreignEmail.id);
 
-    expect(await expired.text()).toContain(VERIFY_ERROR);
-    expect(await foreign.text()).toContain(VERIFY_ERROR);
-    expect(await missing.text()).toContain(VERIFY_ERROR);
+    expect(await expired.text()).toContain(verifyError());
+    expect(await foreign.text()).toContain(verifyError());
+    expect(await missing.text()).toContain(verifyError());
     expect(foreignRow.verified_at).toBeNull();
     expect(foreignRow.verification_attempts).toBe(0);
     expect(foreignRow.verification_code_hash).toMatch(/^[A-Za-z0-9_-]+$/);

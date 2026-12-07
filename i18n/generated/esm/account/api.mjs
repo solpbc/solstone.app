@@ -3142,6 +3142,18 @@ const MESSAGES = {
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.portal.language.browser": {
+    resourceKey: "m6163636f756e742e706f7274616c2e6c616e67756167652e62726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.portal.language.label": {
+    resourceKey: "m6163636f756e742e706f7274616c2e6c616e67756167652e6c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.portal.lastactive": {
     resourceKey: "m6163636f756e742e706f7274616c2e6c617374616374697665",
     formatIntent: "text",

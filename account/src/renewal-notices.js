@@ -1,4 +1,5 @@
-import { t } from '../../i18n/account.mjs';
+import { english, t as rawT } from '../../i18n/account.mjs';
+const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
 import {

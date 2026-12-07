@@ -589,3 +589,53 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
 }
 .reclaim-cmd .btn { flex: none; min-height: 44px; }
 .nobr { white-space: nowrap; }
+
+/* screen-reader-only utility */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* footer language picker — native zero-JS <details> */
+.lang-picker { position: relative; margin-left: auto; }
+.lang-picker > summary {
+  list-style: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 0 4px;
+  color: var(--ink-faint); font-size: 0.86rem; line-height: 1.2;
+  border-radius: var(--radius-sm);
+}
+.lang-picker > summary::-webkit-details-marker { display: none; }
+.lang-picker > summary:hover { color: var(--orange-text-aa); }
+.lang-picker > summary:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 2px; }
+.lang-picker .caret { width: 9px; height: 6px; transition: transform 0.15s ease; }
+.lang-picker[open] .caret { transform: rotate(180deg); }
+.lang-picker:not([open]) > nav { display: none; }
+.lang-picker nav {
+  position: absolute; bottom: calc(100% + 6px); right: 0; z-index: 20;
+  min-width: 220px; max-width: calc(100vw - 32px);
+  max-height: min(75vh, 540px); overflow-y: auto;
+  background: var(--paper); border: 1px solid var(--hairline-2);
+  border-radius: var(--radius-sm); padding: 6px;
+  box-shadow: 0 8px 24px var(--shadow-menu);
+}
+.lang-picker ul { list-style: none; margin: 0; padding: 0; }
+.lang-picker li + li { margin-top: 2px; }
+.lang-picker li.lang-picker-reset {
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 4px; padding-bottom: 4px;
+}
+.footer .lang-picker a {
+  display: flex; align-items: center;
+  min-height: 44px; padding: 8px 12px;
+  color: var(--ink); font-size: 0.9rem; text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.footer .lang-picker a:hover { background: var(--hover-fill); color: var(--ink); text-decoration: none; }
+.footer .lang-picker a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: -2px; }
+.footer .lang-picker a[aria-current="page"] { font-weight: 600; color: var(--orange-text-aa); }
+
+@media (max-width: 520px) {
+  .lang-picker { margin-left: 0; flex-basis: 100%; }
+  .lang-picker nav { left: 0; right: auto; }
+}

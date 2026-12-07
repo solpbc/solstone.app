@@ -1,9 +1,9 @@
 import { t } from '../../i18n/account.mjs';
 
-import { OWNER_DATA_INVENTORY } from './owner-data-inventory.js';
+import { ownerDataInventory } from './owner-data-inventory.js';
 
 export function ownerExportRetainedMechanics() {
-  return Object.fromEntries(OWNER_DATA_INVENTORY
+  return Object.fromEntries(ownerDataInventory()
     .filter((entry) => entry.retainedMechanics)
     .map((entry) => {
       const retainedColumns = entry.columns.filter((column) => column.treatment === 'retained_only').map(({ name }) => name);

@@ -46,7 +46,7 @@ import {
 } from './passkey.js';
 import {
   formatDeadline,
-  DELETION_PAST_DEADLINE_LINE,
+  deletionPastDeadlineLine,
   renderDeletionCancelPage,
   renderDeletionPage,
   renderDeletionProofPage,
@@ -56,7 +56,7 @@ import {
 } from './html.js';
 import { applyDeletionHold, markKeepRestoreOwed, restoreAfterKeep } from './deletion-hold.js';
 import { checkDeletionReadiness } from './deletion-readiness.js';
-import { originAllowed } from './index.js';
+import { originAllowed, redirect } from './index.js';
 import { rateBucketFamily } from './owner-data-inventory.js';
 import { loadMenuContext, requireSignedInSession, signedInHtml } from './settings.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
@@ -66,10 +66,10 @@ const PROOF_MAX_ATTEMPTS = 5;
 const PROOF_ACCOUNT_LIMIT = 10;
 const PROOF_IP_LIMIT = 20;
 const STATUS_COOKIE = 'account_deletion_status';
-const KEEP_FAILED = t('account.deletion.thatdidntgothroughgoback');
-const DELETION_RUNNING_LINE = t('account.deletion.solpbcisdeletingwhatitheld');
-const DELETION_DELAYED_LINE = t('account.deletion.thisistakinglongerthanusualsol');
-const DELETION_COMPLETE_LINE = t('account.deletion.yoursigninisclosedandsol');
+const keepFailed = () => t('account.deletion.thatdidntgothroughgoback');
+const deletionRunningLine = () => t('account.deletion.solpbcisdeletingwhatitheld');
+const deletionDelayedLine = () => t('account.deletion.thisistakinglongerthanusualsol');
+const deletionCompleteLine = () => t('account.deletion.yoursigninisclosedandsol');
 
 function isUniqueViolation(error) {
   return typeof error?.message === 'string' && error.message.includes('UNIQUE constraint failed');
@@ -423,7 +423,7 @@ export async function handleDeletionReview(req, env) {
     nowMs: guard.nowMs,
   });
   if (active) {
-    return new Response(null, { status: 303, headers: { Location: '/account/delete', 'Cache-Control': 'no-store' } });
+    return redirect('/account/delete', 303, { 'Cache-Control': 'no-store' });
   }
   const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
   if (!schedule) {
@@ -538,13 +538,9 @@ export async function handleDeletionConfirm(req, env) {
   // Every service stops here and no renewal is charged. The coordinator applies the hold again
   // on its next pass, which also covers a failure here.
   if (current?.operation_id === operationId) await applyDeletionHold(env, current);
-  return new Response(null, {
-    status: 303,
-    headers: {
-      Location: '/account/delete/status',
-      'Cache-Control': 'no-store',
-      'Set-Cookie': statusCookie(statusToken),
-    },
+  return redirect('/account/delete/status', 303, {
+    'Cache-Control': 'no-store',
+    'Set-Cookie': statusCookie(statusToken),
   });
 }
 
@@ -553,7 +549,7 @@ export async function handleDeletionCancel(req, env) {
   if (guard instanceof Response) return guard;
   const active = await getActiveDeletionForAccount(env.DB, guard.session.account_id);
   if (!deletionIsCancellable(active, guard.nowMs)) {
-    return refusal(409, active ? DELETION_PAST_DEADLINE_LINE : KEEP_FAILED);
+    return refusal(409, active ? deletionPastDeadlineLine() : keepFailed());
   }
   const fresh = await requireFreshProof(env.DB, {
     accountId: guard.session.account_id,
@@ -576,14 +572,14 @@ export async function handleDeletionCancel(req, env) {
     cancelledAt: guard.nowMs,
     nowMs: guard.nowMs,
   });
-  if (!result.cancelled) return refusal(409, KEEP_FAILED);
+  if (!result.cancelled) return refusal(409, keepFailed());
   // Keeping the sign-in gives back what the hold stopped. The restore is marked owed first, so
   // the coordinator finishes it if this request does not.
   await markKeepRestoreOwed(env, active.operation_id, guard.nowMs);
   const kept = await env.DB.prepare('SELECT * FROM account_deletions WHERE operation_id = ?')
     .bind(active.operation_id).first();
   if (kept) await restoreAfterKeep(env, kept, guard.nowMs);
-  return new Response(null, { status: 303, headers: { Location: '/account/delete', 'Cache-Control': 'no-store' } });
+  return redirect('/account/delete', 303, { 'Cache-Control': 'no-store' });
 }
 
 export async function handleDeletionStatus(req, env) {
@@ -594,12 +590,12 @@ export async function handleDeletionStatus(req, env) {
     const completion = await getCompletionVerifier(env.DB, tokenHash);
     if (completion) {
       if (completion.expires_at <= Date.now()) return signedInHtml(renderDeletionStatus({ state: t('account.deletion.thisstatuslinkhasexpired') }), { status: 410 });
-      return signedInHtml(renderDeletionStatus({ state: DELETION_COMPLETE_LINE }));
+      return signedInHtml(renderDeletionStatus({ state: deletionCompleteLine() }));
     }
     const row = await getDeletionByStatusTokenHash(env.DB, tokenHash);
     if (!row) return signedInHtml(renderDeletionStatus({ state: t('account.deletion.thisstatuslinkhasexpired') }), { status: 410 });
     if ((row.phase === 'requested' || row.phase === 'frozen') && Date.now() >= row.cancellation_deadline_at) {
-      return signedInHtml(renderDeletionStatus({ state: DELETION_PAST_DEADLINE_LINE }));
+      return signedInHtml(renderDeletionStatus({ state: deletionPastDeadlineLine() }));
     }
     if (row.phase === 'requested' || row.phase === 'frozen') {
       const guard = await requireSignedInSession(req, env);
@@ -619,7 +615,7 @@ export async function handleDeletionStatus(req, env) {
     if (row.phase === 'cancelled') return signedInHtml(renderDeletionStatus({ state: t('account.deletion.youkeptyoursigninandsol') }));
     if (row.phase === 'purging') {
       // Between passes a purge is waiting on a part that is not done yet: slow, not stuck.
-      return signedInHtml(renderDeletionStatus({ state: row.lease_token ? DELETION_RUNNING_LINE : DELETION_DELAYED_LINE }));
+      return signedInHtml(renderDeletionStatus({ state: row.lease_token ? deletionRunningLine() : deletionDelayedLine() }));
     }
     return signedInHtml(renderDeletionStatus());
   } catch {

@@ -1,7 +1,7 @@
 import { env } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { BACKUP_ERASE_JS } from '../src/inline/backup-erase.js';
+import { backupEraseJs } from '../src/inline/backup-erase.js';
 import { base64UrlEncode } from '../src/crypto.js';
 import { insertSpbMintAudit, upsertSpbBinding } from '../src/db.js';
 import {
@@ -310,8 +310,9 @@ describe('spb selected-backup erasure UI', () => {
     expect(transHtml).not.toContain('other records');
   });
 
-  it('compiles BACKUP_ERASE_JS cleanly without syntax errors or script-closing tags', () => {
-    expect(BACKUP_ERASE_JS).not.toContain('</script');
-    expect(() => new Function(BACKUP_ERASE_JS)).not.toThrow();
+  it('compiles backupEraseJs() cleanly without syntax errors or script-closing tags', () => {
+    const code = backupEraseJs();
+    expect(code).not.toContain('</script');
+    expect(() => new Function(code)).not.toThrow();
   });
 });

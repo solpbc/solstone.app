@@ -17,11 +17,11 @@ import { SUPPORT_ID_REGEX } from './support-constants.js';
 import { parseAbout } from './support-about.js';
 import { acknowledgeSupport, callSupport, decodeCursor, mergeTickets } from './support-wire.js';
 
-const SUPPORT_LOAD_FAILURE = t('account.support.wecouldntloadyoursupportright');
-const SUPPORT_PARTIAL_NOTICE = t('account.support.somesupporthistorycouldnotbeloaded');
-const SUPPORT_EMAIL_LIMITATION = t('account.support.weneedverifiedemailbeforeyoucan');
-const ACTIVE_FAILURE = t('account.support.wecouldntloadactiverequeststry');
-const CLOSED_FAILURE = t('account.support.wecouldntloadclosedrequeststry');
+const supportLoadFailure = () => t('account.support.wecouldntloadyoursupportright');
+const supportPartialNotice = () => t('account.support.somesupporthistorycouldnotbeloaded');
+const supportEmailLimitation = () => t('account.support.weneedverifiedemailbeforeyoucan');
+const activeFailure = () => t('account.support.wecouldntloadactiverequeststry');
+const closedFailure = () => t('account.support.wecouldntloadclosedrequeststry');
 const NO_STORE = { 'Cache-Control': 'no-store' };
 const OPERATION_KEY = /^[A-Za-z0-9_-]{43}$/;
 
@@ -64,7 +64,7 @@ export async function handleSupportCreate(req, env) {
   if (about.value) values.about = about.value;
   if (!validCreate(values) || !keys) return renderCreateState(env, guard, { values, outcome: errorOutcome(t('account.support.reviewrequestbeforesendingit')) });
   const usable = await usableVerifiedEmails(env, guard.session.account_id);
-  if (!usable.emails.length) return renderCreateState(env, guard, { values, keys, message: SUPPORT_EMAIL_LIMITATION });
+  if (!usable.emails.length) return renderCreateState(env, guard, { values, keys, message: supportEmailLimitation() });
   const email = (usable.emails.find((row) => row.isPrimary) || usable.emails[0]).address;
   const parent = await runMutation(env, {
     ownerId: guard.session.account_id,
@@ -227,7 +227,7 @@ export async function handleSupportClose(req, env, id) {
 async function renderSupportListForSession(env, session, nowMs, { section = null } = {}) {
   const csrf = await csrfToken(env);
   const usable = await usableVerifiedEmails(env, session.account_id);
-  const create = createSection(usable.emails.length ? '' : SUPPORT_EMAIL_LIMITATION);
+  const create = createSection(usable.emails.length ? '' : supportEmailLimitation());
   if (section === 'active') {
     return supportHtml(renderSupportList({ csrf, nowMs, sections: {
       active: await loadActiveRequests(env, session.account_id, usable), closed: hiddenSection(), create,
@@ -242,9 +242,9 @@ async function renderSupportDetailForSession(env, session, id, nowMs, { forms = 
   const detail = await loadDetailOwnerFirst(env, session.account_id, id, usable);
   if (detail.classification === 'notFound') return supportNotFoundResponse();
   if (detail.classification === 'closeInProgress') return supportHtml(renderSupportRemoving({ id, retryAfter: detail.retryAfter }));
-  if (detail.classification !== 'success') return renderCreateState(env, { session, nowMs }, { outcome: errorOutcome(SUPPORT_LOAD_FAILURE) });
+  if (detail.classification !== 'success') return renderCreateState(env, { session, nowMs }, { outcome: errorOutcome(supportLoadFailure()) });
   if (detail.data.type === 'tombstone') return supportHtml(renderSupportTombstone({ tombstone: detail.data.tombstone }));
-  return renderActiveDetail(env, { session, nowMs }, detail.data, forms || freshForms(), usable.decryptSkipped ? [SUPPORT_PARTIAL_NOTICE] : []);
+  return renderActiveDetail(env, { session, nowMs }, detail.data, forms || freshForms(), usable.decryptSkipped ? [supportPartialNotice()] : []);
 }
 
 async function renderActiveDetail(env, guard, detail, overrides = {}, notices = []) {
@@ -335,20 +335,20 @@ async function loadActiveRequests(env, ownerId, usable) {
     const discovery = await callSupport(env, { method: 'GET', path: '/api/services/tickets', ownerId, verifiedEmail: row.address });
     if (discovery.classification === 'success') loaded.push(...discovery.data); else failures += 1;
   }
-  if (!loaded.length && failures) return errorActive(ACTIVE_FAILURE);
+  if (!loaded.length && failures) return errorActive(activeFailure());
   const active = readyActive(mergeTickets(loaded));
-  if (failures || usable.decryptSkipped) Object.assign(active, { error: SUPPORT_PARTIAL_NOTICE, retryHref: '/support?section=active' });
+  if (failures || usable.decryptSkipped) Object.assign(active, { error: supportPartialNotice(), retryHref: '/support?section=active' });
   return active;
 }
 
 async function loadClosedHistory(env, ownerId, cursor, suppliedRetryHref = null) {
-  if (cursor === undefined || (cursor !== null && !decodeCursor(cursor).ok)) return errorClosed(CLOSED_FAILURE, suppliedRetryHref || '/support/closed');
+  if (cursor === undefined || (cursor !== null && !decodeCursor(cursor).ok)) return errorClosed(closedFailure(), suppliedRetryHref || '/support/closed');
   const path = cursor === null ? '/api/services/tickets/closed' : `/api/services/tickets/closed?cursor=${encodeURIComponent(cursor)}`;
   const result = await callSupport(env, { method: 'GET', path, ownerId });
   const retryHref = cursor === null ? '/support/closed' : `/support/closed?cursor=${encodeURIComponent(cursor)}`;
   return result.classification === 'success' && result.data.tickets.length <= 25
     ? { state: 'ready', requests: result.data.tickets, nextCursor: result.data.nextCursor }
-    : errorClosed(CLOSED_FAILURE, retryHref);
+    : errorClosed(closedFailure(), retryHref);
 }
 
 async function loadDetailOwnerFirst(env, ownerId, id, usable) {

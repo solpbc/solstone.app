@@ -9,16 +9,18 @@ import {
   layout,
   topbar,
 } from './html.js';
-import { SUPPORT_FORMS_JS } from './inline/support-forms.js';
-import { SUPPORT_DRAFT_JS } from './inline/support-draft.js';
+import { supportFormsJs } from './inline/support-forms.js';
+import { supportDraftJs } from './inline/support-draft.js';
 
-const SUPPORT_STATUS_LABELS = {
-  open: t('account.support.open'),
-  'in-progress': t('account.support.inprogress'),
-  waiting: t('account.support.waitingonyou'),
-  proposed: t('account.support.proposalready'),
-  resolved: t('account.support.resolved'),
-};
+function supportStatusLabels() {
+  return {
+    open: t('account.support.open'),
+    'in-progress': t('account.support.inprogress'),
+    waiting: t('account.support.waitingonyou'),
+    proposed: t('account.support.proposalready'),
+    resolved: t('account.support.resolved'),
+  };
+}
 
 export function renderSupportList({ sections, nowMs = Date.now(), csrf = '' }) {
   return supportLayout(t('account.support.yoursupport'), `${supportTopbar()}
@@ -97,7 +99,7 @@ export function renderSupportNotFound() {
   return supportLayout(t('account.support.requestnotfound'), `${supportTopbar()}
 <a class="back" href="/">${BACK_SVG} ${htmlText('account.support.yourservices2')}</a>
 <h1>${htmlText('account.support.requestnotfound')}</h1><p>${htmlText('account.support.wecouldntfindthatrequest')}</p>
-<a class="btn secondary" href="/support">${htmlText('account.support.backyoursupport')}</a>`);
+<a class="btn secondary" href="/support">${htmlText('account.support.backyoursupport')}</a>`, false, false, { showPicker: false });
 }
 
 function renderDetailActions({ request, id, csrf, forms }) {
@@ -213,7 +215,7 @@ function supportNotices(notices) {
 
 function supportStatusLabel(status) {
   // support-wire rejects unknown statuses; make a bypass visible rather than inventing one.
-  return SUPPORT_STATUS_LABELS[status] ?? t('account.support.unreadablestatus');
+  return supportStatusLabels()[status] ?? t('account.support.unreadablestatus');
 }
 
 function hidden(name, value) {
@@ -224,7 +226,7 @@ function supportTopbar() {
   return topbar();
 }
 
-function supportLayout(title, body, clearDraft = false, withDraft = false) {
-  const draftScript = withDraft ? SUPPORT_DRAFT_JS : clearDraft ? "try { sessionStorage.removeItem('solstone-support-draft-v1'); } catch (_) {}" : '';
-  return layout({ title, body, afterMain: `${clearDraft && withDraft ? '<div data-support-created hidden></div>' : ''}${draftScript ? `<script>${draftScript}</script>` : ''}<script>${SUPPORT_FORMS_JS}</script>` });
+function supportLayout(title, body, clearDraft = false, withDraft = false, { showPicker = true } = {}) {
+  const draftScript = withDraft ? supportDraftJs() : clearDraft ? "try { sessionStorage.removeItem('solstone-support-draft-v1'); } catch (_) {}" : '';
+  return layout({ title, body, showPicker, afterMain: `${clearDraft && withDraft ? '<div data-support-created hidden></div>' : ''}${draftScript ? `<script>${draftScript}</script>` : ''}<script>${supportFormsJs()}</script>` });
 }

@@ -4,6 +4,9 @@ import { exportJWK, exportPKCS8, exportSPKI, generateKeyPair } from 'jose';
 import rawContract from '../protocol/service-enable-proof.json?raw';
 import contract from '../protocol/service-enable-proof.json';
 import worker from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import { base64UrlEncode } from '../src/crypto.js';
 import { signEnableResume, verifyEnableResume } from '../src/enable.js';
 import {
@@ -115,6 +118,18 @@ function serviceConfirmPath(svc) {
 function serviceFormExtra(svc) {
   if (svc === 'spp' || svc === 'sme') return { data_ack: 'yes' };
   return {};
+}
+
+async function signedServiceFormExtra(svc, { accountId, instanceId, nonce = VALID_NONCE }, testEnv) {
+  if (svc !== 'spp' && svc !== 'sme') return {};
+  const consentDisclosure = await signConsentDisclosure({
+    accountId,
+    baseVersion: svc === 'spp' ? SPP_CONSENT_DISCLOSURE_VERSION : SME_CONSENT_DISCLOSURE_VERSION,
+    instanceId,
+    nonce,
+    service: svc,
+  }, testEnv);
+  return { data_ack: 'yes', consent_disclosure: consentDisclosure };
 }
 
 function unescapeAttr(str) {
@@ -303,7 +318,7 @@ describe('service enable proof of possession', () => {
             nonce: VALID_NONCE,
             action: 'allow',
             instance: kp.instanceId,
-            ...serviceFormExtra(svc),
+            ...(await signedServiceFormExtra(svc, { accountId: account.accountId, instanceId: kp.instanceId }, testEnv)),
           }),
         }), testEnv);
 
@@ -345,7 +360,7 @@ describe('service enable proof of possession', () => {
               instance: kp.instanceId,
               assertion,
               ca_pubkey: kp.publicKeyPem,
-              ...serviceFormExtra(svc),
+              ...(await signedServiceFormExtra(svc, { accountId: account.accountId, instanceId: kp.instanceId }, testEnv)),
             }),
           }), testEnv);
 
@@ -802,6 +817,14 @@ describe('service enable proof of possession', () => {
         claims: { iat: now, exp: now + contract.lifetime_seconds },
       });
 
+      const acceptedDisclosure = await signConsentDisclosure({
+        accountId: account.accountId,
+        baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+        instanceId: kp.instanceId,
+        nonce: VALID_NONCE,
+        service: 'spp',
+      }, testEnv);
+
       const okResponse = await worker.fetch(new Request(`https://services.solstone.app${serviceConfirmPath('spp')}`, {
         method: 'POST',
         headers: {
@@ -817,6 +840,7 @@ describe('service enable proof of possession', () => {
           assertion: acceptedAssertion,
           ca_pubkey: kp.publicKeyPem,
           data_ack: 'yes',
+          consent_disclosure: acceptedDisclosure,
         }),
       }), testEnv);
       expect(okResponse.status).toBe(200);
@@ -986,6 +1010,13 @@ describe('service enable proof of possession', () => {
       const session = await seedSession(account.accountId, { testEnv });
       const kp = await generateReachKeyPair();
       const assertion = await validProofFor({ service: 'spp', instanceId: kp.instanceId, privateKey: kp.privateKey });
+      const consentDisclosure = await signConsentDisclosure({
+        accountId: account.accountId,
+        baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+        instanceId: kp.instanceId,
+        nonce: VALID_NONCE,
+        service: 'spp',
+      }, testEnv);
 
       const res = await worker.fetch(new Request('https://services.solstone.app/enable/spp/confirm', {
         method: 'POST',
@@ -1002,6 +1033,7 @@ describe('service enable proof of possession', () => {
           assertion,
           ca_pubkey: kp.publicKeyPem,
           data_ack: 'yes',
+          consent_disclosure: consentDisclosure,
         }),
       }), testEnv);
 
@@ -1188,7 +1220,7 @@ describe('service enable proof of possession', () => {
           nonce: VALID_NONCE,
           action: 'allow',
           instance: kp.instanceId,
-          ...serviceFormExtra(svc),
+          ...(await signedServiceFormExtra(svc, { accountId: account.accountId, instanceId: kp.instanceId }, testEnv)),
         }),
       }), testEnv);
 
@@ -1449,6 +1481,10 @@ describe('service enable proof of possession', () => {
       const readCaPubkey = unescapeAttr(caPubkeyMatch[1]);
       expect(readAssertion).toBe(assertion);
       expect(readCaPubkey).toBe(kp.publicKeyPem);
+      const disclosureMatch = consentHtml.match(/<input type="hidden" name="consent_disclosure" value="([^"]*)">/);
+      const disclosureField = svc === 'spp' || svc === 'sme'
+        ? { consent_disclosure: unescapeAttr(disclosureMatch[1]) }
+        : {};
 
       // 5. POST them to confirm
       const confirmRes = await worker.fetch(new Request(`https://services.solstone.app${serviceConfirmPath(svc)}`, {
@@ -1467,6 +1503,7 @@ describe('service enable proof of possession', () => {
           // WHATWG native form encoding normalizes hidden PEM values to CRLF.
           ca_pubkey: readCaPubkey.replace(/\n/g, '\r\n'),
           ...serviceFormExtra(svc),
+          ...disclosureField,
         }),
       }), testEnv);
 

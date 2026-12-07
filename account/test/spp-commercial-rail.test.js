@@ -1,7 +1,8 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { reconcileSppEntitlement, isSppEntitledToServe } from '../src/spp-entitlement.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION, reconcileSppEntitlement, isSppEntitledToServe } from '../src/spp-entitlement.js';
 import { sppOnSale } from '../src/spp-service.js';
 import { getEntitlement, upsertSppBinding } from '../src/db.js';
 import { hashWithPepper } from '../src/crypto.js';
@@ -34,10 +35,17 @@ function onSaleEnv(extra = {}) {
 }
 
 async function confirm(testEnv, session, { nonce = NONCE, instance = INSTANCE_A } = {}) {
+  const consentDisclosure = await signConsentDisclosure({
+    accountId: session.accountId,
+    baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+    instanceId: instance,
+    nonce,
+    service: 'spp',
+  }, testEnv);
   return worker.fetch(new Request(`${ORIGIN}/enable/spp/confirm`, {
     method: 'POST',
     headers: { Cookie: session.cookie, Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ csrf: TEST_CSRF, nonce, action: 'allow', instance, data_ack: 'yes' }),
+    body: new URLSearchParams({ csrf: TEST_CSRF, nonce, action: 'allow', instance, data_ack: 'yes', consent_disclosure: consentDisclosure }),
   }), testEnv, { waitUntil() {} });
 }
 

@@ -694,7 +694,7 @@ export async function seedSession(accountId, { nowMs = Date.now(), testEnv = mak
   const token = generateSessionToken();
   const idHash = await hashWithPepper(token, testEnv);
   await createSession(env.DB, { idHash, accountId, nowMs });
-  return { token, cookie: `account_session=${token}`, idHash };
+  return { token, cookie: `account_session=${token}`, idHash, accountId };
 }
 
 // Seeds a fresh 'credential-change' proof directly, the same shape a real

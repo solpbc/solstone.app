@@ -2,9 +2,10 @@ import { scriptText } from '../../../i18n/account.mjs';
 
 // The report fragment stays in this tab until the owner submits the support form.
 // Sign-in requests never carry these values.
-export const SUPPORT_DRAFT_JS = String.raw`(function () {
+export function supportDraftJs() {
+  return String.raw`(function () {
   var key = 'solstone-support-draft-v1';
-  var form = document.querySelector('form[action="/support"][data-support-form]');
+  var form = document.querySelector('form[action="/support"][data-support-form],form[action^="/support?"][data-support-form]');
   var fragment = window.location.hash;
   var params = new URLSearchParams(fragment.slice(1));
   var report = params.get('report') === 'v1';
@@ -54,3 +55,4 @@ export const SUPPORT_DRAFT_JS = String.raw`(function () {
   form.addEventListener('input', function () { save(current()); });
   form.addEventListener('submit', function () { save(current()); });
 })();`;
+}

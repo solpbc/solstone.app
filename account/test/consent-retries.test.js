@@ -1,6 +1,8 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import { TEST_CSRF, makeTestEnv, resetDb, seedAccount, seedScoutApplication, seedSession } from './helpers.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 
@@ -8,11 +10,21 @@ const ORIGIN = 'https://services.solstone.app';
 const NONCE = '7'.repeat(52);
 const INSTANCE = '11111111-1111-1111-1111-111111111111';
 
-function confirm(service, session, nonce = NONCE, proof = {}) {
+async function confirm(service, session, testEnv, nonce = NONCE, proof = {}) {
+  const fields = { csrf: TEST_CSRF, action: 'allow', nonce, instance: INSTANCE, data_ack: 'yes', ...proof };
+  if (service === 'spp') {
+    fields.consent_disclosure = await signConsentDisclosure({
+      accountId: session.accountId,
+      baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+      instanceId: fields.instance,
+      nonce,
+      service: 'spp',
+    }, testEnv);
+  }
   return new Request(`${ORIGIN}/enable/${service === 'spb' ? 'backup' : service}/confirm`, {
     method: 'POST',
     headers: { Cookie: session.cookie, Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ csrf: TEST_CSRF, action: 'allow', nonce, instance: INSTANCE, data_ack: 'yes', ...proof }),
+    body: new URLSearchParams(fields),
   });
 }
 
@@ -50,11 +62,11 @@ describe('service consent retries preserve the delivered credential', () => {
 
   it('duplicate backup confirmation preserves the credential before and after handoff consumption', async () => {
     const { testEnv, session } = await ready();
-    expect((await worker.fetch(confirm('spb', session), testEnv)).status).toBe(200);
-    await worker.fetch(confirm('spb', session), testEnv);
+    expect((await worker.fetch(await confirm('spb', session, testEnv), testEnv)).status).toBe(200);
+    await worker.fetch(await confirm('spb', session, testEnv), testEnv);
     const payload = await delivered('spb', testEnv);
     await accepted('spb', payload, testEnv);
-    await worker.fetch(confirm('spb', session), testEnv);
+    await worker.fetch(await confirm('spb', session, testEnv), testEnv);
     await accepted('spb', payload, testEnv);
   });
 
@@ -87,8 +99,8 @@ describe('service consent retries preserve the delivered credential', () => {
       },
       batch: db.batch.bind(db),
     } };
-    const first = worker.fetch(confirm(service, session), racingEnv);
-    const second = worker.fetch(confirm(service, session), racingEnv);
+    const first = worker.fetch(await confirm(service, session, testEnv), racingEnv);
+    const second = worker.fetch(await confirm(service, session, testEnv), racingEnv);
     try {
       expect((await Promise.race([first, second])).status).toBe(200);
     } finally {
@@ -106,13 +118,13 @@ describe('service consent retries preserve the delivered credential', () => {
     const { testEnv, session } = await ready();
     const journal = service === 'spb' ? await generateReachKeyPair() : null;
     async function confirmation(nonce) {
-      if (!journal) return confirm(service, session, nonce);
+      if (!journal) return confirm(service, session, testEnv, nonce);
       const assertion = await mintHomeReachAssertion({
         instanceId: journal.instanceId,
         privateKey: journal.privateKey,
         claims: { scope: 'services.enable', service, nonce },
       });
-      return confirm(service, session, nonce, {
+      return confirm(service, session, testEnv, nonce, {
         instance: journal.instanceId, assertion, ca_pubkey: journal.publicKeyPem,
       });
     }

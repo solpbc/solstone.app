@@ -1,4 +1,4 @@
-import { t } from '../../i18n/account.mjs';
+import { english, t } from '../../i18n/account.mjs';
 
 // The approved subscription-rules wording that more than one surface carries, and the branch
 // resolver every one of those surfaces uses.
@@ -27,19 +27,19 @@ export function resolveBranches(text, keep) {
 // Lines are markdown: **bold**, *italic*, and a link to the terms. {{service}}, {{price}},
 // {{interval}} and {{monthly_equivalent}} are filled by the surface, which formats them as it
 // formats its other prices.
-export const KEY_FACTS_PAGE_HEADING = t('account.checkout.beforeyousubscribethekeyfacts');
-export const KEY_FACTS_EMAIL_HEADING = t('account.checkout.thekeyfacts');
+export const KEY_FACTS_PAGE_HEADING = english(() => t('account.checkout.beforeyousubscribethekeyfacts'));
+export const KEY_FACTS_EMAIL_HEADING = english(() => t('account.checkout.thekeyfacts'));
 
-const KEY_FACTS_CONTINUES = t('account.checkout.itcontinuesuntilyouenditserviceisasubscription');
-const KEY_FACTS_PAY = t('account.checkout.whatyoupaypriceeveryintervaltaxincludedannualt');
-const KEY_FACTS_LEAST = t('account.checkout.theleastyoullpayispriceforthefirstintervalunle');
-const KEY_FACTS_END = t('account.checkout.howtoenditsigninatservicessolstoneappandusecan');
-const KEY_FACTS_REMINDERS = t('account.checkout.renewalremindersannual60to70daysandagain35to40');
-const KEY_FACTS_CHANGE_MIND = t('account.checkout.youcanchangeyourmindyoucanwithdrawforafullrefu');
-const KEY_FACTS_TERMS = t('account.checkout.thedetailsareinthetermswitheverythingelseservi');
+const KEY_FACTS_CONTINUES = english(() => t('account.checkout.itcontinuesuntilyouenditserviceisasubscription'));
+const KEY_FACTS_PAY = english(() => t('account.checkout.whatyoupaypriceeveryintervaltaxincludedannualt'));
+const KEY_FACTS_LEAST = english(() => t('account.checkout.theleastyoullpayispriceforthefirstintervalunle'));
+const KEY_FACTS_END = english(() => t('account.checkout.howtoenditsigninatservicessolstoneappandusecan'));
+const KEY_FACTS_REMINDERS = english(() => t('account.checkout.renewalremindersannual60to70daysandagain35to40'));
+const KEY_FACTS_CHANGE_MIND = english(() => t('account.checkout.youcanchangeyourmindyoucanwithdrawforafullrefu'));
+const KEY_FACTS_TERMS = english(() => t('account.checkout.thedetailsareinthetermswitheverythingelseservi'));
 
-const ON_THIS_PAGE = t('account.checkout.onthispage');
-const ON_YOUR_SERVICE_PAGE = t('account.checkout.onyourservicepagethere');
+const ON_THIS_PAGE = english(() => t('account.checkout.onthispage'));
+const ON_YOUR_SERVICE_PAGE = english(() => t('account.checkout.onyourservicepagethere'));
 
 function fill(text, values) {
   const out = text.replaceAll(/\{\{([a-z_]+)\}\}/g, (match, key) => values[key] || match);

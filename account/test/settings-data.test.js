@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { encryptEmail } from '../src/crypto.js';
 import { renderTransparencyRecords } from '../src/html.js';
-import { OWNER_DATA_INVENTORY } from '../src/owner-data-inventory.js';
+import { ownerDataInventory } from '../src/owner-data-inventory.js';
 import {
   makeTestEnv,
   resetDb,
@@ -168,7 +168,7 @@ describe('settings transparency data view', () => {
 
     expect(response.status).toBe(200);
     const signIn = new Set(['accounts', 'account_emails', 'sessions', 'passkey_credentials']);
-    const exportable = OWNER_DATA_INVENTORY.filter((t) => t.exportTreatment === 'exportable' && !signIn.has(t.name));
+    const exportable = ownerDataInventory().filter((t) => t.exportTreatment === 'exportable' && !signIn.has(t.name));
     expect(exportable.length).toBeGreaterThan(0);
     for (const entry of exportable) {
       expect(body, entry.name).toContain(`<h3 class="section-label">${entry.description}</h3>`);
@@ -264,7 +264,7 @@ describe('settings transparency data view', () => {
 
   it('renders every exported field of every class, so a new column reaches the page without an edit', () => {
     const signIn = new Set(['accounts', 'account_emails', 'sessions', 'passkey_credentials']);
-    const classes = OWNER_DATA_INVENTORY
+    const classes = ownerDataInventory()
       .filter((t) => t.exportTreatment === 'exportable' && !signIn.has(t.name))
       .map((t) => {
         const exported = t.columns.filter((c) => c.treatment === 'exported');

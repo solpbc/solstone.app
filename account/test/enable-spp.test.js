@@ -2,7 +2,8 @@ import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { decryptEmail, encryptEmail, hashServiceHandoffNonce, hashWithPepper } from '../src/crypto.js';
-import { verifyEnableResume } from '../src/enable.js';
+import { signConsentDisclosure, verifyEnableResume } from '../src/enable.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import {
   TEST_CSRF,
   installConsoleSpy,
@@ -314,8 +315,10 @@ describe('/enable/spp', () => {
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
     const contentSentinel = 'private-journal-content-sentinel';
 
-    const response = await worker.fetch(confirmRequest({
+    const response = await worker.fetch(await signedConfirmRequest({
       cookie: session.cookie,
+      accountId: account.accountId,
+      testEnv,
       extraForm: {
         instance: VALID_INSTANCE,
         data_ack: 'yes',
@@ -403,7 +406,7 @@ describe('/enable/spp', () => {
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
 
-    const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+    const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
     const body = await response.text();
 
     expect(response.status).toBe(200);
@@ -426,7 +429,7 @@ describe('/enable/spp', () => {
     const session = await seedSession(account.accountId, { testEnv });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
     try {
-      const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
+      const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
       const payload = await decryptedHandoff(VALID_NONCE, testEnv);
       const row = await serviceHandoffRow(VALID_NONCE, testEnv);
       const body = await response.text();
@@ -454,6 +457,17 @@ function sppUrl(overrides = {}) {
     ...overrides,
   });
   return `https://services.solstone.app/enable/spp?${params.toString()}`;
+}
+
+async function signedConfirmRequest({ accountId, testEnv, nonce = VALID_NONCE, extraForm = { instance: VALID_INSTANCE, data_ack: 'yes' }, ...rest }) {
+  const consentDisclosure = await signConsentDisclosure({
+    accountId,
+    baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+    instanceId: extraForm.instance || '',
+    nonce,
+    service: 'spp',
+  }, testEnv);
+  return confirmRequest({ nonce, extraForm: { ...extraForm, consent_disclosure: consentDisclosure }, ...rest });
 }
 
 function confirmRequest({

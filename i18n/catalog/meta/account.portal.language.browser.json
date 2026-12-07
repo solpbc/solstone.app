@@ -1,0 +1,16 @@
+{
+  "description": "Option inside the services portal footer language picker that clears an explicit language selection and returns to automatic browser language negotiation.",
+  "context": "Shown as the first item inside the open footer language picker menu only when an explicit ?lang= query parameter is active. Links to the bare URL without ?lang=. Keep lowercase and plain.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "5822f03349ec9856d7ef8fd5d2348c5e003448d7d3dbcea36ac10bf18c048f26",
+  "risk": "routine",
+  "auto_merge": true
+}

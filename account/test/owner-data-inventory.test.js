@@ -2,7 +2,7 @@ import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import {
   OWNER_DATA_ENUMS,
-  OWNER_DATA_INVENTORY,
+  ownerDataInventory,
   RATE_BUCKET_FAMILIES,
   ownerDeletionPlan,
 } from '../src/owner-data-inventory.js';
@@ -16,11 +16,11 @@ describe('owner data inventory', () => {
       "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' AND substr(name, 1, 4) != '_cf_' ORDER BY name"
     ).all();
     const actualTables = results.map(({ name }) => name);
-    const inventoryTables = OWNER_DATA_INVENTORY.map(({ name }) => name).sort();
+    const inventoryTables = ownerDataInventory().map(({ name }) => name).sort();
     expect(inventoryTables).toEqual(actualTables);
     expect(new Set(inventoryTables).size).toBe(inventoryTables.length);
 
-    for (const entry of OWNER_DATA_INVENTORY) {
+    for (const entry of ownerDataInventory()) {
       expect(OWNER_DATA_ENUMS.associations).toContain(entry.association);
       expect(OWNER_DATA_ENUMS.deletionTreatments).toContain(entry.deletion);
       expect(OWNER_DATA_ENUMS.exportTreatments).toContain(entry.exportTreatment);
@@ -41,7 +41,7 @@ describe('owner data inventory', () => {
   });
 
   it('makes deletion execution and rate families derive from the same inventory', () => {
-    const directTables = OWNER_DATA_INVENTORY
+    const directTables = ownerDataInventory()
       .filter(({ deletion }) => deletion === 'direct_owner_purge')
       .map(({ name }) => name).sort();
     const plannedTables = ownerDeletionPlan()
@@ -58,7 +58,7 @@ describe('owner data inventory', () => {
   });
 
   it('redacts the non-owner Scout actor principal by construction', () => {
-    const actor = OWNER_DATA_INVENTORY.find(({ name }) => name === 'scout_lifecycle_events')
+    const actor = ownerDataInventory().find(({ name }) => name === 'scout_lifecycle_events')
       .columns.find(({ name }) => name === 'actor_principal');
     expect(actor).toMatchObject({ treatment: 'non_owner_identity' });
     expect(actor.publicName).toBeUndefined();

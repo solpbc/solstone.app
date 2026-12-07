@@ -1,11 +1,13 @@
-import { accountLocale } from '../../i18n/account.mjs';
+import { accountLocale, isPackagedLocale } from '../../i18n/account.mjs';
 import { recoverableRootForEnable } from './spb-closure.js';
 import { createRestoreGrant } from './spb-restore-grant.js';
 import {
   base64UrlDecode,
   base64UrlEncode,
+  canonicalJson,
   decryptEmail,
   encryptEmail,
+  framedHmacSha256Base64Url,
   generateSessionToken,
   hashKey,
   hashServiceHandoffNonce,
@@ -117,6 +119,69 @@ export function consentDisclosureVersion(baseVersion, locale = accountLocale()) 
     throw new Error('invalid consent disclosure locale');
   }
   return `${baseVersion}@${locale}`;
+}
+
+const CONSENT_DISCLOSURE_DOMAIN = 'enable-consent-disclosure-v1';
+const CONSENT_DISCLOSURE_SIG_REGEX = /^[A-Za-z0-9_-]{43}$/;
+const CONSENT_DISCLOSURE_SERVICES = new Set(['spp', 'sme']);
+const CONSENT_DISCLOSURE_MAX_LEN = 256;
+
+export async function signConsentDisclosure(
+  { accountId, baseVersion, locale = accountLocale(), instanceId = '', nonce, service },
+  env,
+) {
+  if (!CONSENT_DISCLOSURE_SERVICES.has(service)) throw new Error('invalid consent disclosure service');
+  if (typeof accountId !== 'string' || !accountId) throw new Error('invalid consent disclosure account');
+  if (typeof instanceId !== 'string') throw new Error('invalid consent disclosure instance');
+  if (typeof nonce !== 'string' || !NONCE_REGEX.test(nonce)) throw new Error('invalid consent disclosure nonce');
+  if (!isPackagedLocale(locale)) throw new Error('invalid consent disclosure locale');
+  const secret = env?.HMAC_PEPPER;
+  if (typeof secret !== 'string' || !secret) throw new Error('HMAC_PEPPER is required');
+  const disclosureVersion = consentDisclosureVersion(baseVersion, locale);
+  if (disclosureVersion.includes('.')) throw new Error('invalid consent disclosure version');
+  const payload = canonicalJson({ accountId, disclosureVersion, instanceId, nonce, service });
+  const sig = await framedHmacSha256Base64Url(secret, CONSENT_DISCLOSURE_DOMAIN, payload);
+  return `${disclosureVersion}.${sig}`;
+}
+
+export async function verifyConsentDisclosure(
+  rawToken,
+  { accountId, baseVersion, instanceId = '', nonce, service } = {},
+  env,
+) {
+  if (typeof rawToken !== 'string' || rawToken.length < 1 || rawToken.length > CONSENT_DISCLOSURE_MAX_LEN) {
+    return null;
+  }
+  if (!CONSENT_DISCLOSURE_SERVICES.has(service)) return null;
+  if (typeof accountId !== 'string' || !accountId) return null;
+  if (typeof baseVersion !== 'string' || !CONSENT_VERSION_PART_REGEX.test(baseVersion)) return null;
+  if (typeof instanceId !== 'string') return null;
+  if (typeof nonce !== 'string' || !NONCE_REGEX.test(nonce)) return null;
+  const secret = env?.HMAC_PEPPER;
+  if (typeof secret !== 'string' || !secret) return null;
+
+  const dot = rawToken.indexOf('.');
+  if (dot <= 0 || rawToken.indexOf('.', dot + 1) !== -1) return null;
+  const version = rawToken.slice(0, dot);
+  const sig = rawToken.slice(dot + 1);
+  if (!CONSENT_DISCLOSURE_SIG_REGEX.test(sig)) return null;
+  if (!LOCALIZED_CONSENT_VERSION_REGEX.test(version)) return null;
+
+  const at = version.indexOf('@');
+  const tokenBase = version.slice(0, at);
+  const tokenLocale = version.slice(at + 1);
+  if (tokenBase !== baseVersion) return null;
+  if (!isPackagedLocale(tokenLocale)) return null;
+
+  const payload = canonicalJson({ accountId, disclosureVersion: version, instanceId, nonce, service });
+  const expected = await framedHmacSha256Base64Url(secret, CONSENT_DISCLOSURE_DOMAIN, payload);
+  return timingSafeEqual(sig, expected) ? version : null;
+}
+
+function singleConsentDisclosureField(form) {
+  const values = form.getAll('consent_disclosure');
+  if (values.length !== 1 || typeof values[0] !== 'string') return null;
+  return values[0];
 }
 
 function isValidWaitingSppDisclosureVersion(value) {
@@ -834,7 +899,17 @@ export async function handleEnableSppGet(req, env) {
   }
 
   const csrf = await csrfToken(env);
-  return applyProofHeaders(noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof })), carries);
+  const consentDisclosure = await signConsentDisclosure({
+    accountId: session.account_id,
+    baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+    instanceId: instance ?? '',
+    nonce,
+    service: 'spp',
+  }, env);
+  return applyProofHeaders(
+    noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof, consentDisclosure })),
+    carries,
+  );
 }
 
 export async function handleEnableSppConfirm(req, env, ctx) {
@@ -885,18 +960,38 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   const existing = await findServiceHandoffStatus(env.DB, { handoffHash: await hashServiceHandoffNonce(nonce, env), service: 'spp' });
   if (existing) return existing.account_id === accountId ? noStoreHtml(renderEnableSppDone()) : sppError(409);
 
-  // Entitlement gate, re-read at the head of the issuance branch. Before the sale, a sign-in
-  // that may not turn it on gets the content-free terminal refusal, exactly as before, and
-  // nothing is written for it.
+  // Entitlement gate (read-only) paired with consent-locale HMAC verification so
+  // an invalid or stale token never writes handoffs, audit rows, or bindings.
   const onSale = sppOnSale(env);
-  if (!onSale && !await sppAllowedBeforeSale(env, { accountId, nowMs })) {
+  const allowedBeforeSale = onSale ? true : await sppAllowedBeforeSale(env, { accountId, nowMs });
+
+  const disclosureVersion = await verifyConsentDisclosure(
+    singleConsentDisclosureField(form),
+    { accountId, baseVersion: SPP_CONSENT_DISCLOSURE_VERSION, instanceId: instance, nonce, service: 'spp' },
+    env,
+  );
+  if (!disclosureVersion) {
+    if (!allowedBeforeSale) return applyProofHeaders(sppError(400), proof.kind === 'supplied');
+    const freshToken = await signConsentDisclosure({
+      accountId,
+      baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+      instanceId: instance,
+      nonce,
+      service: 'spp',
+    }, env);
+    return applyProofHeaders(
+      noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof, consentDisclosure: freshToken }), { status: 400 }),
+      proof.kind === 'supplied',
+    );
+  }
+
+  if (!allowedBeforeSale) {
     return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
   }
   const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
 
   if (standing === 'not_entitled') {
     if (!onSale) return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
-    const disclosureVersion = consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION);
     // On sale: the consent is kept on a waiting handoff, not a binding, and no credential is
     // made. Each time the journal asks, the answer is worked out again, so the journal finishes
     // turning it on by itself once the subscription is active.
@@ -935,7 +1030,6 @@ export async function handleEnableSppConfirm(req, env, ctx) {
     return noStoreHtml(renderEnableSppJournalLimit());
   }
 
-  const disclosureVersion = consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION);
   let payload;
   try {
     payload = await bindAndMintSpp(env, {
@@ -1148,7 +1242,17 @@ export async function handleEnableSmeGet(req, env) {
   if (!session) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
 
   const csrf = await csrfToken(env);
-  return applyProofHeaders(noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof })), carries);
+  const consentDisclosure = await signConsentDisclosure({
+    accountId: session.account_id,
+    baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+    instanceId: instance,
+    nonce,
+    service: 'sme',
+  }, env);
+  return applyProofHeaders(
+    noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, consentDisclosure })),
+    carries,
+  );
 }
 
 export async function handleEnableSmeConfirm(req, env, ctx) {
@@ -1196,7 +1300,24 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   // The binding records the owner's consent for this journal; it does not depend on
   // payment. Whether this journal can actually connect is the mint's entitlement gate,
   // so an owner who consents before subscribing is not asked again afterward.
-  const disclosureVersion = consentDisclosureVersion(SME_CONSENT_DISCLOSURE_VERSION);
+  const disclosureVersion = await verifyConsentDisclosure(
+    singleConsentDisclosureField(form),
+    { accountId, baseVersion: SME_CONSENT_DISCLOSURE_VERSION, instanceId: instance, nonce, service: 'sme' },
+    env,
+  );
+  if (!disclosureVersion) {
+    const freshToken = await signConsentDisclosure({
+      accountId,
+      baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+      instanceId: instance,
+      nonce,
+      service: 'sme',
+    }, env);
+    return applyProofHeaders(
+      noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, consentDisclosure: freshToken }), { status: 400 }),
+      proof.kind === 'supplied',
+    );
+  }
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,

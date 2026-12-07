@@ -4,16 +4,18 @@ const mockAccountLocale = vi.hoisted(() => vi.fn(() => 'en-US'));
 
 vi.mock('../../i18n/account.mjs', async (importOriginal) => {
   const actual = await importOriginal();
+  const TEST_LOCALES = new Set(['en-US', 'de', 'es-419', 'zh-Hans']);
   return {
     ...actual,
     accountLocale: (...args) => mockAccountLocale(...args),
+    isPackagedLocale: (tag) => typeof tag === 'string' && (TEST_LOCALES.has(tag) || actual.isPackagedLocale(tag)),
   };
 });
 
 import { env as workerEnv } from 'cloudflare:test';
 import worker from '../src/index.js';
 import { decryptEmail, encryptEmail } from '../src/crypto.js';
-import { consentDisclosureVersion } from '../src/enable.js';
+import { consentDisclosureVersion, signConsentDisclosure } from '../src/enable.js';
 import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
 import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import {
@@ -59,24 +61,44 @@ function postConfirm(path, cookie, body, extraHeaders = {}) {
   });
 }
 
-function confirmSpp(testEnv, session, { nonce = NONCE_A, instance = INSTANCE_A, extra = {}, headers = {} } = {}) {
+async function confirmSpp(testEnv, session, { nonce = NONCE_A, instance = INSTANCE_A, extra = {}, headers = {} } = {}) {
+  const consentDisclosure = Object.hasOwn(extra, 'consent_disclosure')
+    ? extra.consent_disclosure
+    : await signConsentDisclosure({
+        accountId: session.accountId,
+        baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+        instanceId: instance,
+        nonce,
+        service: 'spp',
+      }, testEnv);
   return worker.fetch(postConfirm('/enable/spp/confirm', session.cookie, {
     csrf: TEST_CSRF,
     nonce,
     action: 'allow',
     instance,
     data_ack: 'yes',
+    consent_disclosure: consentDisclosure,
     ...extra,
   }, headers), testEnv);
 }
 
-function confirmSme(testEnv, session, { nonce = NONCE_A, instance = INSTANCE_A, extra = {}, headers = {} } = {}) {
+async function confirmSme(testEnv, session, { nonce = NONCE_A, instance = INSTANCE_A, extra = {}, headers = {} } = {}) {
+  const consentDisclosure = Object.hasOwn(extra, 'consent_disclosure')
+    ? extra.consent_disclosure
+    : await signConsentDisclosure({
+        accountId: session.accountId,
+        baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+        instanceId: instance,
+        nonce,
+        service: 'sme',
+      }, testEnv);
   return worker.fetch(postConfirm('/enable/solstone-me/confirm', session.cookie, {
     csrf: TEST_CSRF,
     nonce,
     action: 'allow',
     instance,
     data_ack: 'yes',
+    consent_disclosure: consentDisclosure,
     ...extra,
   }, headers), testEnv);
 }

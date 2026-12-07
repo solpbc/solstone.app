@@ -2,7 +2,9 @@ import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
 import { hashWithPepper } from '../src/crypto.js';
-import { DELETION_STATUS_SIGN_IN_LINE as SIGN_IN_LINE, DELETION_STATUS_SIGN_IN_LINK as SIGN_IN_LINK } from '../src/html.js';
+import { deletionStatusSignInLine, deletionStatusSignInLink } from '../src/html.js';
+const SIGN_IN_LINE = deletionStatusSignInLine();
+const SIGN_IN_LINK = deletionStatusSignInLink();
 import { makeTestEnv, resetDb, seedAccount, seedSession } from './helpers.js';
 
 const NEXT_RETRY = Date.parse('2024-12-03T12:00:00.000Z');

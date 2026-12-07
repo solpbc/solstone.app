@@ -23,7 +23,7 @@ import {
   deleteRenewalNotice,
   hasRenewalAck,
 } from '../src/db.js';
-import { OWNER_DATA_INVENTORY } from '../src/owner-data-inventory.js';
+import { ownerDataInventory } from '../src/owner-data-inventory.js';
 import {
   installConsoleSpy,
   installStripeFetchMock,
@@ -67,7 +67,7 @@ describe('Colorado Renewal Notices', () => {
 
   describe('Schema, Inventory, Cascade Deletion', () => {
     it('has renewal_notices registered in OWNER_DATA_INVENTORY with deletionOrder 175', () => {
-      const entry = OWNER_DATA_INVENTORY.find((t) => t.name === 'renewal_notices');
+      const entry = ownerDataInventory().find((t) => t.name === 'renewal_notices');
       expect(entry).toBeDefined();
       expect(entry.deletionOrder).toBe(175);
       expect(entry.association).toBe('account_id');

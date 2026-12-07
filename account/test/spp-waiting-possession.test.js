@@ -1,6 +1,8 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { signConsentDisclosure } from '../src/enable.js';
+import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
 import { decryptEmail, encryptEmail } from '../src/crypto.js';
 import { upsertSplBinding, upsertSppBinding } from '../src/db.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
@@ -20,10 +22,17 @@ async function snapshot() {
   return rows;
 }
 async function pending(testEnv, session, kp, extra = {}) {
+  const consentDisclosure = await signConsentDisclosure({
+    accountId: session.accountId,
+    baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+    instanceId: kp.instanceId,
+    nonce: NONCE,
+    service: 'spp',
+  }, testEnv);
   return worker.fetch(new Request(`${ORIGIN}/enable/spp/confirm`, {
     method: 'POST',
     headers: { Cookie: session.cookie, Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: kp.instanceId, data_ack: 'yes', ...extra }),
+    body: new URLSearchParams({ csrf: TEST_CSRF, nonce: NONCE, action: 'allow', instance: kp.instanceId, data_ack: 'yes', consent_disclosure: consentDisclosure, ...extra }),
   }), testEnv);
 }
 async function poll(testEnv) {

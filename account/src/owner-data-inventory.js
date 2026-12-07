@@ -1,4 +1,4 @@
-import { t } from '../../i18n/account.mjs';
+import { accountLocale, english, t } from '../../i18n/account.mjs';
 
 const ASSOCIATIONS = Object.freeze([
   'account_primary_key',
@@ -62,7 +62,8 @@ function table(name, association, deletion, exportTreatment, columns, options = 
 
 // A table's `description` is owner-facing copy: the download prints it for each class and the
 // data transparency page uses it as the section label. Edit it as product copy (voice-checked).
-const TABLES = [
+function buildTables() {
+  return [
   table('accounts', 'account_primary_key', 'direct_owner_purge', 'exportable', [
     exported('id', 'identity', t('account.transparency.stableidentifier'), 'account_id'),
     omitted('primary_email_id', t('account.transparency.internalrelationkey')),
@@ -370,6 +371,7 @@ const TABLES = [
     exported('ts', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch'), 'occurred_at'),
   ], { deletionOrder: 125, description: t('account.transparency.backupsdeletedafterencryptedbackupended') }),
 ];
+}
 
 export const RATE_BUCKET_FAMILIES = deepFreeze([
   { scope: 'signin_email', association: 'verified_email_derived', deletion: 'derived_key_purge' },
@@ -386,7 +388,18 @@ export const RATE_BUCKET_FAMILIES = deepFreeze([
   ])),
 ]);
 
-export const OWNER_DATA_INVENTORY = deepFreeze(TABLES);
+const INVENTORY_CACHE = new Map();
+
+export function ownerDataInventory() {
+  const locale = accountLocale();
+  let cached = INVENTORY_CACHE.get(locale);
+  if (!cached) {
+    cached = deepFreeze(buildTables());
+    INVENTORY_CACHE.set(locale, cached);
+  }
+  return cached;
+}
+
 export const OWNER_DATA_ENUMS = deepFreeze({
   associations: ASSOCIATIONS,
   deletionTreatments: DELETION_TREATMENTS,
@@ -395,7 +408,7 @@ export const OWNER_DATA_ENUMS = deepFreeze({
 });
 
 export function ownerDeletionPlan() {
-  const direct = OWNER_DATA_INVENTORY
+  const direct = english(() => ownerDataInventory())
     .filter((entry) => entry.deletion === 'direct_owner_purge' && entry.deletionOrder != null)
     .sort((left, right) => left.deletionOrder - right.deletionOrder)
     .map((entry) => ({ kind: entry.association === 'account_primary_key' ? 'account_primary_key' : 'account_id', table: entry.name }));

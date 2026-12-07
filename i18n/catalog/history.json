@@ -7418,6 +7418,30 @@
       "selector": null
     },
     {
+      "id": "account.portal.language.browser",
+      "resource": "m6163636f756e742e706f7274616c2e6c616e67756167652e62726f77736572",
+      "namespace": "account.portal.language",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.language.label",
+      "resource": "m6163636f756e742e706f7274616c2e6c616e67756167652e6c6162656c",
+      "namespace": "account.portal.language",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.portal.lastactive",
       "resource": "m6163636f756e742e706f7274616c2e6c617374616374697665",
       "namespace": "account.portal",

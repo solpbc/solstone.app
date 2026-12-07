@@ -60,6 +60,7 @@ export default defineConfig({
           SPB_MINT_ENABLED: 'true',
           MCP_BRIDGE_FIXTURE_WRITE: process.env.MCP_BRIDGE_FIXTURE_WRITE || '',
           MCP_BRIDGE_FIXTURE_WRITE_URL: fixtureWriterUrl,
+          REQUIRE_MULTILOCALE: process.env.REQUIRE_MULTILOCALE || '',
         },
       },
     }),
