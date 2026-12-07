@@ -1,4 +1,4 @@
-.PHONY: deploy render render-dev i18n-dev check dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
+.PHONY: deploy dist render render-dev i18n-dev check dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
 
 # `deploy` regenerates the sitemap first so <lastmod> can never drift from the
 # pages' real last-modified dates (see scripts/gen-sitemap.mjs).
@@ -6,7 +6,11 @@ deploy: sitemap sunarc
 	node i18n/update.mjs --check
 	node scripts/stamp-assets.mjs --check
 	node scripts/render-website.mjs --check
+	node scripts/render-website.mjs --dist dist/public
 	wrangler deploy
+
+dist:
+	node scripts/render-website.mjs --dist dist/public
 
 render:
 	node scripts/render-website.mjs
@@ -23,7 +27,7 @@ check:
 	node scripts/render-website.mjs --check
 	node --test test/*.test.js
 
-dev:
+dev: dist
 	wrangler dev
 
 sitemap:

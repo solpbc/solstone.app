@@ -180,6 +180,66 @@ body.sun, body.sunrise { background: var(--sunarc-mixed, var(--sunarc-ground-lig
 .site-footer nav a:hover { text-decoration: underline; }
 .site-footer .fine { font-size: 13.5px; line-height: 1.5; color: var(--ink-faint); max-width: 46ch; margin: 0; }
 .site-footer .fine a { color: var(--ink-faint); }
+.site-footer .footer-english-notice { margin: 12px 4px 0; font-size: 12.5px; line-height: 1.45; color: var(--ink-faint); }
+
+/* ---- zero-js language picker ---- */
+.lang-picker { position: relative; font-family: var(--font-body); font-size: 14px; }
+.lang-picker summary {
+  list-style: none; cursor: pointer; min-height: 40px; padding: 0 12px;
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--ink); background: var(--cream-bright);
+  border: 1px solid var(--hairline-2); border-radius: var(--radius-sm, 9px);
+  font-size: 14px; font-weight: 500; line-height: 1.2; white-space: nowrap;
+}
+.lang-picker summary::-webkit-details-marker { display: none; }
+.lang-picker summary::after {
+  content: ""; width: 6px; height: 6px; margin-top: -2px;
+  border-right: 1.5px solid var(--ink-soft); border-bottom: 1.5px solid var(--ink-soft);
+  transform: rotate(45deg); transition: transform 120ms ease;
+}
+.lang-picker[open] summary::after { margin-top: 2px; transform: rotate(-135deg); }
+.lang-picker summary:hover { border-color: var(--ink-faint); }
+.lang-picker summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.site-footer .lang-picker nav,
+.lang-picker nav {
+  position: absolute; inset-inline-end: 0; bottom: calc(100% + 8px); z-index: 20;
+  display: block; min-width: 240px; max-width: min(290px, calc(100vw - 2 * var(--gutter)));
+  max-height: 60vh; overflow-y: auto; padding: 6px;
+  background: var(--sheet-solid); border: 1px solid var(--hairline-2);
+  border-radius: var(--radius, 14px); box-shadow: var(--pop-shadow);
+  font-size: 14px;
+}
+.lang-picker ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.lang-picker li { margin: 0; padding: 0; }
+.lang-picker li.lang-picker-auto { margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px solid var(--hairline); }
+.site-footer .lang-picker ul a,
+.lang-picker ul a {
+  display: flex; align-items: center; min-height: 36px; padding: 7px 10px;
+  border-radius: 8px; color: var(--ink); text-decoration: none;
+  line-height: 1.3; white-space: nowrap;
+}
+.site-footer .lang-picker ul a:hover,
+.lang-picker ul a:hover { background: rgb(26 26 26 / 0.06); text-decoration: none; }
+.site-footer .lang-picker ul a:focus-visible,
+.lang-picker ul a:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; text-decoration: none; }
+.site-footer .lang-picker ul a[aria-current="page"],
+.lang-picker ul a[aria-current="page"] { background: var(--orange-wash); font-weight: 600; }
+.site-footer .lang-picker .lang-picker-auto a,
+.lang-picker .lang-picker-auto a { color: var(--ink-soft); }
+@media (prefers-color-scheme: dark) {
+  body.both .site-footer .lang-picker ul a:hover,
+  body.both .lang-picker ul a:hover { background: rgb(252 243 228 / 0.08); }
+}
+@media (max-width: 640px) {
+  .lang-picker { width: 100%; }
+  .site-footer .lang-picker nav,
+  .lang-picker nav {
+    position: static; margin-top: 8px; min-width: 0; max-width: none;
+    width: 100%; max-height: none; box-shadow: none;
+  }
+  .site-footer .lang-picker ul a,
+  .lang-picker ul a { white-space: normal; min-height: 44px; }
+}
 
 /* ---- the page: type, links, bands ----
    Every page carries body.sun.both and these defaults. Ink links with an

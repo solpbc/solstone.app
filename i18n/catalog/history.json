@@ -32929,6 +32929,30 @@
       "selector": null
     },
     {
+      "id": "site.chrome.language",
+      "resource": "m736974652e6368726f6d652e6c616e6775616765",
+      "namespace": "site.chrome",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.chrome.language.auto",
+      "resource": "m736974652e6368726f6d652e6c616e67756167652e6175746f",
+      "namespace": "site.chrome.language",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.chrome.main",
       "resource": "m736974652e6368726f6d652e6d61696e",
       "namespace": "site.chrome",

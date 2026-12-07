@@ -108509,6 +108509,20 @@
       ]
     },
     {
+      "id": "site.chrome.language",
+      "source": "a22707f5d7a090b1298317080a3b74f4259a3a6831f5d050ccbcce825da1e148",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.chrome.language.auto",
+      "source": "5822f03349ec9856d7ef8fd5d2348c5e003448d7d3dbcea36ac10bf18c048f26",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.chrome.main",
       "source": "4c7ef8c19f9a0958b5425654b042b129ff762f4dbd396e9c879e13621e2cc18e",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",

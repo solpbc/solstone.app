@@ -17,7 +17,7 @@ function makeEnv() {
             headers: { "Content-Type": "text/html; charset=utf-8" },
           });
         }
-        if (path === "/install.html") {
+        if (path === "/install") {
           return new Response("<h1>install</h1>", { status: 200 });
         }
         return new Response("not found", { status: 404 });

@@ -690,7 +690,7 @@ test("/beta and /phone, with their .html and slash forms, 301 to /mobile with th
     assert.equal(res.headers.get("location"), "https://solstone.app/mobile");
   }
   const phoneEnv = { ASSETS: { async fetch(req) {
-    assert.equal(new URL(req.url).pathname, "/mobile.html");
+    assert.equal(new URL(req.url).pathname, "/mobile");
     return new Response("phone page", { headers: { "content-type": "text/html; charset=utf-8" } });
   } } };
   const page = await worker.fetch(new Request("https://solstone.app/mobile"), phoneEnv);

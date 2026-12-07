@@ -1,0 +1,16 @@
+{
+  "description": "Reset link in the website footer language picker that returns to the bare auto-negotiated URL.",
+  "context": "First item in the footer language picker list on explicit /<locale>/ URLs. Navigates back to the bare URL so the visitor's browser Accept-Language header decides the language. Keep lowercase.",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 48,
+  "source_revision": "5822f03349ec9856d7ef8fd5d2348c5e003448d7d3dbcea36ac10bf18c048f26",
+  "risk": "routine",
+  "auto_merge": true
+}

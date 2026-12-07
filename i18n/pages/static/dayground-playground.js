@@ -18,23 +18,36 @@ const FRAMES = {
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 const wrap = (m) => ((m % 1440) + 1440) % 1440;
-const timeFormat = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' });
+const timeFormat = new Intl.DateTimeFormat(document.documentElement.lang || undefined, { hour: 'numeric', minute: '2-digit' });
 const clockText = (m) => { const x = Math.round(wrap(m)) % 1440; return timeFormat.format(new Date(2000, 0, 1, Math.floor(x / 60), x % 60)); };
 const clockOf = (m) => {
   const x = wrap(m);
   return { getHours: () => Math.floor(x / 60), getMinutes: () => Math.floor(x % 60), getSeconds: () => (x - Math.floor(x)) * 60 };
 };
+const escapeXml = (text) => String(text).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+const nowLine = $('dg-now-line');
+const labels = (nowLine && nowLine.dataset) || {};
+const WORD = {
+  night: labels.night || '[[i18n:site.daygroundplayground.night]]',
+  dawn: labels.dawn || '[[i18n:site.branddayground.dawn]]',
+  dusk: labels.dusk || '[[i18n:site.branddayground.dusk]]',
+  midday: labels.midday || '[[i18n:site.brandsystem.midday]]',
+  morning: labels.morning || '[[i18n:site.brandmerch.morning]]',
+  afternoon: labels.afternoon || '[[i18n:site.daygroundplayground.afternoon]]',
+};
+const READOUT_NIGHT = labels.readoutNight || '[[i18n:site.daygroundplayground.rightnowbyyourclockclocktextm]]';
+const READOUT_DAY = labels.readoutDay || '[[i18n:site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693]]';
 
 // The D5 phase words: dawn and dusk are the twilights, midday the hour either side of solar noon.
 function phaseOf(m, rise, set) {
   const time = calculateSunTime(clockOf(m), rise, set, VALUES.twilightMinutes);
   const setX = set < rise ? set + 1440 : set;
-  if (time.m < time.dawn || time.m > time.dusk) return { word: '[[i18n:site.daygroundplayground.night]]', time };
-  if (time.m < rise) return { word: '[[i18n:site.branddayground.dawn]]', time };
-  if (time.m > setX) return { word: '[[i18n:site.branddayground.dusk]]', time };
+  if (time.m < time.dawn || time.m > time.dusk) return { key: 'night', word: WORD.night, time };
+  if (time.m < rise) return { key: 'dawn', word: WORD.dawn, time };
+  if (time.m > setX) return { key: 'dusk', word: WORD.dusk, time };
   const noon = (rise + setX) / 2;
-  if (Math.abs(time.m - noon) <= 60) return { word: '[[i18n:site.brandsystem.midday]]', time };
-  return { word: time.m < noon ? '[[i18n:site.brandmerch.morning]]' : '[[i18n:site.daygroundplayground.afternoon]]', time };
+  if (Math.abs(time.m - noon) <= 60) return { key: 'midday', word: WORD.midday, time };
+  return time.m < noon ? { key: 'morning', word: WORD.morning, time } : { key: 'afternoon', word: WORD.afternoon, time };
 }
 
 // A zone's UTC offset on a date, from the browser's own timezone data.
@@ -79,13 +92,21 @@ function readout() {
   const m = now.getHours() * 60 + now.getMinutes();
   const sun = sunTimes(now);
   const p = phaseOf(m, sun.rise, sun.set);
-  if (p.word === '[[i18n:site.daygroundplayground.night]]') {
+  if (p.key === 'night') {
     let dawn = sun.rise - 30;
     if (p.time.m > p.time.dusk) dawn = sunTimes(new Date(now.getTime() + 86400000)).rise - 30;
-    el.textContent = `[[i18n:site.daygroundplayground.rightnowbyyourclockclocktextm]]`;
+    const nowClock = clockText(m);
+    const dawnClock = clockText(dawn);
+    el.textContent = READOUT_NIGHT
+      .replaceAll('${clockText(m)}', () => nowClock)
+      .replaceAll('${clockText(dawn)}', () => dawnClock);
   } else {
-    const pct = Math.round(Math.max(0, Math.min(1, p.time.t)) * 100);
-    el.textContent = `[[i18n:site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693]]`;
+    const pct = String(Math.round(Math.max(0, Math.min(1, p.time.t)) * 100));
+    const nowClock = clockText(m);
+    el.textContent = READOUT_DAY
+      .replaceAll('${clockText(m)}', () => nowClock)
+      .replaceAll('${p.word}', () => p.word)
+      .replaceAll('${pct}', () => pct);
   }
   $('dg-now').hidden = false;
 }
@@ -172,8 +193,8 @@ function drawBuild(F, fr, appearance) {
   for (let i = 1; i < 10; i += 1) { const p = at(i / 10); svg += `<circle cx="${n(p.x)}" cy="${n(p.y)}" r="${n(3 * s)}" fill="${ink}" fill-opacity=".7"/>`; }
   svg += `<circle cx="${n(g.ax)}" cy="${n(g.ay)}" r="${n(5 * s)}" fill="${o}"/><circle cx="${n(g.bx)}" cy="${n(g.by)}" r="${n(5 * s)}" fill="${o}"/>`;
   const fs = n(13 * s);
-  svg += `<text x="${n(g.ax + 10 * s)}" y="${n(g.ay - 8 * s)}" font-size="${fs}" fill="${ink}" font-family="Inter, system-ui, sans-serif">[[i18n:site.branddayground.dawn]]</text>` +
-    `<text x="${n(g.bx - 52 * s)}" y="${n(g.by - 14 * s)}" font-size="${fs}" fill="${ink}" font-family="Inter, system-ui, sans-serif">[[i18n:site.branddayground.dusk]]</text>`;
+  svg += `<text x="${n(g.ax + 10 * s)}" y="${n(g.ay - 8 * s)}" font-size="${fs}" fill="${ink}" font-family="Inter, system-ui, sans-serif">${escapeXml(WORD.dawn)}</text>` +
+    `<text x="${n(g.bx - 52 * s)}" y="${n(g.by - 14 * s)}" font-size="${fs}" fill="${ink}" font-family="Inter, system-ui, sans-serif">${escapeXml(WORD.dusk)}</text>`;
   els.build.innerHTML = svg;
 }
 

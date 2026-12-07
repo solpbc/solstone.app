@@ -3341,6 +3341,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.chrome.language": {
+    resourceKey: "m736974652e6368726f6d652e6c616e6775616765",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.chrome.language.auto": {
+    resourceKey: "m736974652e6368726f6d652e6c616e67756167652e6175746f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.chrome.main": {
     resourceKey: "m736974652e6368726f6d652e6d61696e",
     formatIntent: "text",

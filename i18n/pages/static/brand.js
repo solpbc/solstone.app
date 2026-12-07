@@ -13,8 +13,10 @@
   document.documentElement.classList.add('js');
 
   var live = document.getElementById('copy-live');
-  var SUCCESS = '[[i18n:site.brandscript.copied]]';
-  var FALLBACK = '[[i18n:site.brandscript.selectandcopy]]';
+  var labels = (live && live.dataset) || {};
+  var SUCCESS = labels.copied || '[[i18n:site.brandscript.copied]]';
+  var FALLBACK = labels.fallback || '[[i18n:site.brandscript.selectandcopy]]';
+  var COPY_FAILED = labels.copyFailed || '[[i18n:site.brandscript.copyfailed]]';
   var HOLD_MS = 1500;
 
   function announce(msg) { if (live) { live.textContent = ''; live.textContent = msg; } }
@@ -86,7 +88,7 @@
     var fail = function () {
       selectSource(btn);
       flash(btn, FALLBACK, 'manual');
-      announce('[[i18n:site.brandscript.copyfailed]] ' + FALLBACK);
+      announce(COPY_FAILED + ' ' + FALLBACK);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(ok, fail);

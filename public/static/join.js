@@ -28,6 +28,31 @@ export function showInvite(window, document) {
     const status = document.getElementById("status");
     const address = document.getElementById("address");
 
+    const pickerLinks = typeof document.querySelectorAll === "function"
+        ? [...document.querySelectorAll(".lang-picker a")]
+        : [];
+    const baseHrefs = new Map();
+    for (const link of pickerLinks) {
+        const raw = typeof link.getAttribute === "function" ? link.getAttribute("href") : link.href;
+        if (typeof raw !== "string") continue;
+        const cut = raw.indexOf("#");
+        baseHrefs.set(link, cut === -1 ? raw : raw.slice(0, cut));
+        if (typeof link.addEventListener === "function") {
+            link.addEventListener("click", syncPickerHashes);
+        }
+    }
+
+    function syncPickerHashes() {
+        const hash = typeof window.location.hash === "string" && window.location.hash.length > 1
+            ? window.location.hash
+            : "";
+        for (const [link, base] of baseHrefs) {
+            const next = base + hash;
+            if (typeof link.setAttribute === "function") link.setAttribute("href", next);
+            else link.href = next;
+        }
+    }
+
     function render() {
         const space = spaceFromHash(window.location.hash);
         invite.hidden = !space;
@@ -37,6 +62,7 @@ export function showInvite(window, document) {
         address.textContent = "";
         address.hidden = true;
         status.textContent = "";
+        syncPickerHashes();
     }
 
     copy.addEventListener("click", async () => {

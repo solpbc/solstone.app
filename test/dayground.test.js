@@ -92,7 +92,10 @@ test("the page loads nothing from another origin, and /brand, llms.txt and the s
     ...html.matchAll(/<(?:script|img|iframe|source|video|audio)\b[^>]*\bsrc="([^"]+)"/g),
     ...html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g),
     ...html.matchAll(/url\(\s*['"]?([^'")]+)/g),
-  ].filter((m) => !/rel="canonical"/.test(m[0])).map((m) => m[1]);
+  ].filter((m) => (
+    !/rel="canonical"/.test(m[0]) &&
+    !(/\brel="alternate"/.test(m[0]) && /\bhreflang="[A-Za-z0-9-]+"/.test(m[0]) && /\bhref="https:\/\/solstone\.app\//.test(m[0]))
+  )).map((m) => m[1]);
   for (const url of loads) assert.ok(!/^(https?:)?\/\//.test(url), `loads ${url}`);
   assert.match(html, /<link rel="canonical" href="https:\/\/solstone\.app\/brand\/dayground">/);
   assert.match(read("public/brand.html"), /href="\/brand\/dayground"/);

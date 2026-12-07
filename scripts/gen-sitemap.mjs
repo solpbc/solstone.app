@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 // Regenerate public/sitemap.xml with <lastmod> derived from each page's real
 // last-modified date — the date of the last git commit that touched the page's
-// source file. This makes the sitemap drift-proof: the lastmod can never again
-// be frozen while the page content moves underneath it (the 2026-04-07 stale
-// homepage snippet bug). Run via `make sitemap`; `make deploy` runs it first.
+// source file (plus the locale's translation catalog for prefixed URLs).
+// Run via `make sitemap`; `make deploy` runs it first.
 //
 // Ordering note: run AFTER committing page changes so the committed date is
 // fresh. As a safety net, a file with uncommitted edits falls back to today's
@@ -12,17 +11,18 @@
 //
 // Dynamic /releases* pages are generated from upstream release data; their
 // lastmod tracks the releases.js template's last change (the only static
-// signal available without a network fetch). Documented in the site runbook.
+// signal available without a network fetch).
 
 import { execSync } from "node:child_process";
-import { writeFileSync } from "node:fs";
+import { existsSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { orderedLocales, PACKAGED_LOCALES, SOURCE_LOCALE, websiteLocaleSlug } from "../i18n/website.mjs";
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 // sitemap URL path → source file whose last-modified date drives <lastmod>
-const PAGES = [
+export const PAGES = [
   ["/", "public/index.html"],
   ["/install", "public/install.html"],
   ["/download", "public/download.html"],
@@ -61,7 +61,7 @@ const PAGES = [
 // The icons are part of every page's crawl-facing presentation, so an icon
 // change bumps every page's lastmod (the site runbook's rule). Stylesheets and
 // the header mark are not: a page's lastmod is its own content's date.
-const GLOBAL_LASTMOD_FILES = [
+export const GLOBAL_LASTMOD_FILES = [
   "public/favicon.ico",
   "public/apple-touch-icon.png",
 ];
@@ -77,31 +77,67 @@ function todayLocal() {
   return new Date().toLocaleDateString("en-CA");
 }
 
+const lastmodCache = new Map();
 function lastmod(file) {
+  if (lastmodCache.has(file)) return lastmodCache.get(file);
   const dirty = git(`status --porcelain -- "${file}"`);
-  if (dirty) return todayLocal();
-  const committed = git(`log -1 --format=%cs -- "${file}"`);
-  return committed || todayLocal();
+  const value = dirty ? todayLocal() : (git(`log -1 --format=%cs -- "${file}"`) || todayLocal());
+  lastmodCache.set(file, value);
+  return value;
 }
 
-function newestLastmod(files) {
-  return files.map(lastmod).sort().at(-1);
-}
+export function buildSitemap({
+  packaged = PACKAGED_LOCALES,
+  lastmodFor = lastmod,
+  checkExists = (rel) => existsSync(resolve(repoRoot, rel)),
+} = {}) {
+  const newest = (files) => files.map(lastmodFor).sort().at(-1);
+  const entries = [];
 
-const urls = PAGES.map(([path, file]) => {
-  const loc = path === "/" ? `${BASE}/` : `${BASE}${path}`;
-  return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${newestLastmod([file, ...GLOBAL_LASTMOD_FILES])}</lastmod>\n  </url>`;
-}).join("\n");
+  for (const [path, file] of PAGES) {
+    const loc = path === "/" ? `${BASE}/` : `${BASE}${path}`;
+    entries.push({ path, file, loc, lastmod: newest([file, ...GLOBAL_LASTMOD_FILES]) });
+  }
 
-const xml = `<?xml version="1.0" encoding="UTF-8"?>
+  // Emit non-English prefixed URLs (excluding /en/* and unlocalized /tech).
+  for (const locale of orderedLocales(packaged)) {
+    if (locale === SOURCE_LOCALE) continue;
+    const translationFile = `i18n/catalog/translations/${locale}/websites.ftl`;
+    if (!checkExists(translationFile)) {
+      throw new Error(`Missing translation catalog for sitemap locale ${locale}: ${translationFile}`);
+    }
+    const slug = websiteLocaleSlug(locale);
+    for (const [path, file] of PAGES) {
+      if (path === "/tech") continue;
+      const prefixedPath = path === "/" ? `/${slug}/` : `/${slug}${path}`;
+      entries.push({
+        path: prefixedPath,
+        file,
+        loc: `${BASE}${prefixedPath}`,
+        lastmod: newest([file, translationFile, ...GLOBAL_LASTMOD_FILES]),
+      });
+    }
+  }
+
+  const urls = entries
+    .map((entry) => `  <url>\n    <loc>${entry.loc}</loc>\n    <lastmod>${entry.lastmod}</lastmod>\n  </url>`)
+    .join("\n");
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls}
 </urlset>
 `;
+  return { xml, entries };
+}
 
-const out = resolve(repoRoot, "public/sitemap.xml");
-writeFileSync(out, xml);
-console.log(`wrote ${out}`);
-for (const [path, file] of PAGES) {
-  console.log(`  ${path.padEnd(16)} ← ${file.padEnd(20)} ${newestLastmod([file, ...GLOBAL_LASTMOD_FILES])}`);
+const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
+  const { xml, entries } = buildSitemap();
+  const out = resolve(repoRoot, "public/sitemap.xml");
+  writeFileSync(out, xml);
+  console.log(`wrote ${out} (${entries.length} urls)`);
+  for (const entry of entries) {
+    console.log(`  ${entry.path.padEnd(28)} ← ${entry.file.padEnd(28)} ${entry.lastmod}`);
+  }
 }

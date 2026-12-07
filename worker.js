@@ -1,5 +1,21 @@
-import { websiteText } from './i18n/website.mjs';
-import { RELEASE_PAGE_CONFIGS, parseAppcastItems, parseChangelogItems, parseGitHubReleaseItems, renderReleasesPage } from "./releases.js";
+import {
+  PACKAGED_LOCALES,
+  SOURCE_LOCALE,
+  STATIC_PAGE_ROUTES,
+  localizedHref,
+  negotiateWebsiteLocale,
+  parseLocalePrefix,
+  stripLocaleLinksForAuto,
+  websiteHtmlLangFor,
+  websiteLocaleSlug,
+  websiteTextFor,
+} from './i18n/website.mjs';
+import {
+  parseAppcastItems,
+  parseChangelogItems,
+  parseGitHubReleaseItems,
+  renderReleasesPage,
+} from "./releases.js";
 
 const APPCAST_URL = "https://updates.solstone.app/solstone-macos/appcast.xml";
 const JOURNAL_MACOS_APPCAST_URL = "https://updates.solstone.app/journal-macos/appcast.xml";
@@ -29,12 +45,6 @@ const ANDROID_RELEASES_URL = "https://api.github.com/repos/solpbc/solstone-andro
 const IOS_RELEASES_URL = "https://api.github.com/repos/solpbc/solstone-swift/releases";
 const RELEASE_CACHE_TTL = 300; // 5 minutes at the edge
 
-// publish-appcast.py prepends new <item>s, so the first <enclosure ... .dmg> is
-// the latest. Its length attribute is the DMG's size in bytes; a missing or
-// malformed one leaves the size null rather than guessing. The version is the
-// shortVersionString of the item that enclosure sits in, and the signature is
-// the enclosure's own Sparkle ed25519 signature over that exact DMG; either
-// comes back null when it isn't there in the expected shape.
 async function latestAppcastDmg(appcastUrl) {
   try {
     const res = await fetch(appcastUrl, {
@@ -96,12 +106,12 @@ async function installerSize(url) {
   }
 }
 
-function megabytes(size) {
-  return websiteText('site.worker.aboutmb', { size: Math.round(size / 1e6) });
+function megabytes(size, text) {
+  return text('site.worker.aboutmb', { size: Math.round(size / 1e6) });
 }
 
-function gigabytes(size) {
-  return websiteText('site.worker.aboutgb', { size: (size / 1e9).toFixed(1) });
+function gigabytes(size, text) {
+  return text('site.worker.aboutgb', { size: (size / 1e9).toFixed(1) });
 }
 
 // A download page's size slot is an HTML comment, so the flat asset path
@@ -109,18 +119,12 @@ function gigabytes(size) {
 // with no size rather than a stale one. The joining words travel with the
 // size, so a missing size leaves no dangling dot or comma. SIZE_FACT sits at
 // the end of a helper line; SIZE_LEAD opens a requirements item.
-function renderSizedPage(html, sizeText) {
+function renderSizedPage(html, sizeText, text) {
   return html
     .replace("<!--SIZE_FACT-->", sizeText ? ` · ${sizeText}` : "")
-    .replace("<!--SIZE_LEAD-->", sizeText ? websiteText('site.worker.sizelead', { size: sizeText }) + ' ' : "");
+    .replace("<!--SIZE_LEAD-->", sizeText ? text('site.worker.sizelead', { size: sizeText }) + ' ' : "");
 }
 
-// The disk image that carries both mac apps is in neither app's appcast: each
-// app updates itself after install, over its own feed. The image has its own
-// pointer, republished whenever either app publishes, and the pointer's length
-// is the image's measured size. Only a plain .dmg name under the image's own
-// releases prefix is accepted, so the pointer can never steer this redirect
-// anywhere else.
 async function latestMacBothImage() {
   try {
     const res = await fetch(MAC_BOTH_POINTER_URL, {
@@ -137,11 +141,9 @@ async function latestMacBothImage() {
     return {
       url,
       size: Number.isSafeInteger(length) && length > 0 ? length : null,
-      // The pointer's digest is of the image itself, the file this URL serves.
       sha256: /^[0-9a-f]{64}$/.test(sha256) ? sha256 : null,
       appVersion: plainVersion(pointer.apps?.solstone?.version),
       journalVersion: plainVersion(pointer.apps?.journal?.version),
-      // The pointer also records each app's own disk image and its digest.
       appSource: sourceDigest(pointer.apps?.solstone),
       journalSource: sourceDigest(pointer.apps?.journal),
     };
@@ -150,19 +152,11 @@ async function latestMacBothImage() {
   }
 }
 
-// The size is the one fact the page reads from the origin. Its slot is an HTML
-// comment, so the flat asset path (served without this worker) and an
-// unreadable pointer both render the page with no size rather than a stale one.
-function renderMacBothPage(html, image) {
-  const size = image?.size ? `<span>${megabytes(image.size)}</span>` : "";
+function renderMacBothPage(html, image, text) {
+  const size = image?.size ? `<span>${megabytes(image.size, text)}</span>` : "";
   return html.replace("<!--SIZE_FACT-->", size);
 }
 
-// A Velopack feed lists newest release first, so the first "Full" asset is the
-// current version. Deltas carry a Version too but aren't standalone
-// installers, so scan for the first Full rather than taking Assets[0]. The
-// feed's hashes and sizes are for the .nupkg packages the updater fetches, not
-// for the Setup a visitor downloads, so only the version is read from it.
 async function velopackFullVersion(feedUrl) {
   try {
     const res = await fetch(feedUrl, {
@@ -184,24 +178,16 @@ async function latestWindowsSetupUrl() {
   return `https://updates.solstone.app/solstone-windows/solstone-setup-${version}.exe`;
 }
 
-// The Windows journal is its own per-user Velopack product with its own feeds,
-// separate from the solstone app for windows. The newest Full asset in an
-// architecture's feed names the version; the Setup is published beside it
-// under the journal's artifact name for that architecture.
 function journalWindowsSetupUrl(target, version) {
   return `${JOURNAL_WIN_ORIGIN}/solstone-journal-${version}-windows-${target.arch}-setup.exe`;
 }
 
-// Only a plain x.y.z version is accepted, so the feed can never steer this
-// redirect anywhere but that one prefix.
 async function latestJournalWindowsSetupUrl(target) {
   const version = await velopackFullVersion(target.feedUrl);
   if (!version || !/^\d+\.\d+\.\d+$/.test(version)) return null;
   return journalWindowsSetupUrl(target, version);
 }
 
-// A release pointer of the form `version=x.y.z`, one line. null when it can't
-// be read or isn't that shape.
 async function releasePointerVersion(pointerUrl) {
   try {
     const res = await fetch(pointerUrl, {
@@ -215,12 +201,6 @@ async function releasePointerVersion(pointerUrl) {
   }
 }
 
-// The journal version the linux installer installs today: the catalogue's
-// latest coordinate, then that coordinate's platform.json, then the journal
-// component pinned in it. install.sh refuses a catalogue whose own version and
-// revision don't name the coordinate it was fetched by, or a revised one whose
-// version isn't its journal's, so neither is read here. null when any step
-// can't be read or isn't that shape.
 async function catalogueJournalVersion() {
   try {
     const pointer = await fetch(CATALOGUE_LATEST_URL, {
@@ -244,14 +224,6 @@ async function catalogueJournalVersion() {
   }
 }
 
-// The android app has no auto-updater: an app installed from a file stays at
-// that version until someone installs a newer one. So the release origin's
-// `latest` pointer is the only thing that knows the current version, and both
-// the permalink and the download page read it rather than hard-coding one.
-//
-// Returns null rather than stale facts if anything is unreadable. A download
-// page that names a version and a digest is a page someone checks a file
-// against; it must not be able to name the wrong ones.
 async function latestAndroidRelease() {
   try {
     const pointer = await fetch(`${ANDROID_ORIGIN_PREFIX}/latest`, {
@@ -268,16 +240,10 @@ async function latestAndroidRelease() {
   }
 }
 
-// The page's extras, kept separate from the permalink above on purpose: an
-// unreadable SHA256SUMS must not stop someone getting the app, and an
-// unverified digest must never reach the page. Each failure gets its own
-// degradation.
 async function latestAndroidFacts() {
   const release = await latestAndroidRelease();
   if (!release) return null;
   try {
-    // The digest is published beside the artifact, by the same publisher, in
-    // the same transaction. Read it rather than carrying a copy here.
     const sums = await fetch(`${ANDROID_ORIGIN_PREFIX}/${release.version}/SHA256SUMS`, {
       cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
     });
@@ -306,52 +272,37 @@ async function latestAndroidFacts() {
 // Fill the download page's slots from the origin. Every slot has a second
 // reading that is still true when the origin cannot be read, so the page never
 // has to choose between going blank and stating something it did not verify.
-function renderAndroidPage(html, facts) {
-  const megabytes = facts?.size ? websiteText('site.worker.mb', { size: (facts.size / 1e6).toFixed(2) }) : null;
+function renderAndroidPage(html, facts, text) {
+  const mb = facts?.size ? text('site.worker.mb', { size: (facts.size / 1e6).toFixed(2) }) : null;
   const versionPath = facts ? facts.version : "&lt;version&gt;";
   const sumsUrl = `updates.solstone.app/solstone-android/release/${versionPath}/SHA256SUMS`;
   const digestBlock = facts?.sha256
     ? `<pre><code class="fingerprint">${facts.sha256}</code></pre>\n` +
-      `            <p>${websiteText('site.worker.androiddigest', { url: sumsUrl })}</p>`
-    : `<p>${websiteText('site.worker.androiddigestfallback', { url: sumsUrl })}</p>`;
+      `            <p>${text('site.worker.androiddigest', { url: sumsUrl })}</p>`
+    : `<p>${text('site.worker.androiddigestfallback', { url: sumsUrl })}</p>`;
   return html
     .replaceAll("{{VERSION}}", versionPath)
     .replaceAll("{{APK_NAME}}", facts ? facts.apkName : "solstone-android-&lt;version&gt;.apk")
-    .replaceAll("{{SIZE_PAREN}}", megabytes ? ` (${megabytes})` : "")
+    .replaceAll("{{SIZE_PAREN}}", mb ? ` (${mb})` : "")
     .replaceAll(
       "{{VERSION_LINE}}",
       facts
-        ? (megabytes ? websiteText('site.worker.androidversionsized', { version: facts.version, size: megabytes }) : websiteText('site.worker.androidversion', { version: facts.version }))
-        : websiteText('site.worker.forandroid80andlater'),
+        ? (mb ? text('site.worker.androidversionsized', { version: facts.version, size: mb }) : text('site.worker.androidversion', { version: facts.version }))
+        : text('site.worker.forandroid80andlater'),
     )
     .replaceAll("{{DIGEST_BLOCK}}", digestBlock);
 }
 
-// /download is the index of every download: one row per artifact, and every
-// version, size and fingerprint on it read from the same release feeds the
-// apps and installers read. Nothing here is typed in by hand.
-//
-// The page template marks each live cell as a slot:
-//   <!--slot NAME-->fallback<!--/slot-->
-// A slot this function can fill is replaced by its value; any other keeps its
-// fallback, which is a dash (or nothing, where the cell already says something
-// true without the value). So a feed that can't be read costs its row its live
-// values and nothing else, and the template served on its own reads as all
-// dashes rather than as stale numbers.
 function sourceDigest(app) {
   const url = String(app?.source_url ?? "");
   const sha256 = String(app?.source_sha256 ?? "");
   return url && /^[0-9a-f]{64}$/.test(sha256) ? { url, sha256 } : null;
 }
 
-// A digest for one mac app's disk image, only when the combined image's record
-// names the exact file the app's own feed serves today.
 function macDmgDigest(feed, source) {
   return feed?.url && source?.url === feed.url ? source.sha256 : null;
 }
 
-// The windows journal publishes a .sha256 file beside its installer; take the
-// line for the Setup itself, not the update package listed with it.
 async function windowsJournalSetupDigest(target, version) {
   if (!version) return null;
   try {
@@ -370,7 +321,7 @@ async function windowsJournalSetupDigest(target, version) {
   }
 }
 
-async function downloadIndexSlots() {
+async function downloadIndexSlots(text) {
   const [macApp, macJournal, macBoth, winApp, winJournal, winJournalArm, linuxJournal, linuxApp, android] = await Promise.all([
     latestAppcastDmg(APPCAST_URL),
     latestAppcastDmg(JOURNAL_MACOS_APPCAST_URL),
@@ -391,59 +342,54 @@ async function downloadIndexSlots() {
   };
 
   fill("macos-version", macApp?.version);
-  fill("macos-size", sizeCell(macApp?.size));
+  fill("macos-size", sizeCell(macApp?.size, text));
   fill("macos-check", fingerprintCell("sha256", macDmgDigest(macApp, macBoth?.appSource)));
 
   fill("journal-macos-version", macJournal?.version);
-  fill("journal-macos-size", sizeCell(macJournal?.size));
+  fill("journal-macos-size", sizeCell(macJournal?.size, text));
   fill("journal-macos-check", fingerprintCell("sha256", macDmgDigest(macJournal, macBoth?.journalSource)));
 
   fill(
     "mac-both-version",
     macBoth?.appVersion && macBoth?.journalVersion
-      ? `<span class="line">${websiteText('site.worker.macbothapp', { version: macBoth.appVersion })}</span><span class="line">${websiteText('site.worker.macbothjournal', { version: macBoth.journalVersion })}</span>`
+      ? `<span class="line">${text('site.worker.macbothapp', { version: macBoth.appVersion })}</span><span class="line">${text('site.worker.macbothjournal', { version: macBoth.journalVersion })}</span>`
       : null,
   );
-  fill("mac-both-size", sizeCell(macBoth?.size));
+  fill("mac-both-size", sizeCell(macBoth?.size, text));
   fill("mac-both-check", fingerprintCell("sha256", macBoth?.sha256));
 
   fill("windows-version", winApp?.version);
-  fill("windows-size", sizeCell(winApp?.size));
+  fill("windows-size", sizeCell(winApp?.size, text));
 
   fill("journal-windows-version", winJournal?.version);
-  fill("journal-windows-size", sizeCell(winJournal?.size));
+  fill("journal-windows-size", sizeCell(winJournal?.size, text));
   fill("journal-windows-check", fingerprintCell("sha256", await windowsJournalSetupDigest(JOURNAL_WIN_X64, winJournal?.version)));
 
   fill("journal-windows-arm64-version", winJournalArm?.version);
-  fill("journal-windows-arm64-size", sizeCell(winJournalArm?.size));
+  fill("journal-windows-arm64-size", sizeCell(winJournalArm?.size, text));
   fill("journal-windows-arm64-check", fingerprintCell("sha256", await windowsJournalSetupDigest(JOURNAL_WIN_ARM64, winJournalArm?.version)));
 
   fill("journal-linux-version", linuxJournal);
   fill("linux-version", linuxApp);
 
   fill("android-version", plainVersion(android?.version));
-  fill("android-size", sizeCell(android?.size));
+  fill("android-size", sizeCell(android?.size, text));
   fill("android-check", fingerprintCell("sha256", android?.sha256));
 
   return { slots, complete };
 }
 
-// A windows Setup's version comes from its Velopack feed and its size from the
-// Setup's own response headers; the feed's own sizes are the .nupkg's.
 async function windowsSetupFacts(feedUrl, setupUrlFor) {
   const version = plainVersion(await velopackFullVersion(feedUrl));
   if (!version) return null;
   return { version, size: await installerSize(setupUrlFor(version)) };
 }
 
-function sizeCell(size) {
+function sizeCell(size, text) {
   if (!size) return null;
-  return size >= 1e9 ? gigabytes(size) : megabytes(size);
+  return size >= 1e9 ? gigabytes(size, text) : megabytes(size, text);
 }
 
-// A fingerprint is shown short, with the whole value one tap away, and says
-// what kind of fingerprint it is. Callers pass only values already checked to
-// be plain hex or base64, so nothing here can carry markup.
 function fingerprintCell(kind, value) {
   if (!value) return null;
   const short = `${value.slice(0, 8)}…${value.slice(-8)}`;
@@ -470,8 +416,6 @@ const SECURITY_HEADERS = {
 };
 
 function withSecurityHeaders(response) {
-  // Response.redirect() and asset responses can carry immutable headers, so
-  // copy into a fresh response rather than mutating in place.
   const secured = new Response(response.body, response);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     secured.headers.set(name, value);
@@ -479,314 +423,203 @@ function withSecurityHeaders(response) {
   return secured;
 }
 
-export default {
-  async fetch(request, env) {
-    return withSecurityHeaders(await route(request, env));
-  },
-};
+export function suffixEtag(etag, suffix) {
+  if (!etag) return null;
+  const match = String(etag).trim().match(/^(W\/)?"([^"]*)"$/);
+  if (!match) return null;
+  return `${match[1] ?? ""}"${match[2]}-${suffix}"`;
+}
 
-async function route(request, env) {
-    const url = new URL(request.url);
+function appendVary(headers, token) {
+  const current = headers.get("Vary");
+  if (!current) {
+    headers.set("Vary", token);
+    return;
+  }
+  const parts = current.split(",").map((p) => p.trim()).filter(Boolean);
+  if (!parts.some((p) => p.toLowerCase() === token.toLowerCase())) {
+    parts.push(token);
+    headers.set("Vary", parts.join(", "));
+  }
+}
 
-    // solstone.app is a static/redirect site — every route is GET/HEAD only.
-    // Reject other methods up front with a 405 so a body-bearing request (e.g.
-    // bot POSTs to /wp-login.php, /.env, /xmlrpc.php) never reaches the asset
-    // fallbacks below: env.ASSETS.fetch(request) disturbs the body stream, and
-    // reconstructing a Request from it then throws "ReadableStream is disturbed"
-    // (scriptThrewException). Same class as the solpbc.org fix.
-    if (request.method !== "GET" && request.method !== "HEAD") {
-      return methodNotAllowed("GET, HEAD");
-    }
+function cleanAssetHeaders(sourceHeaders) {
+  const headers = new Headers(sourceHeaders);
+  headers.delete("cf-cache-status");
+  headers.delete("age");
+  return headers;
+}
 
-    // Binary URL: /download/macos/latest (and the legacy .dmg alias) 302 to the
-    // current versioned DMG on updates.solstone.app. Sparkle auto-update does
-    // NOT use this path — it reads updates.solstone.app/.../appcast.xml directly.
-    if (url.pathname === "/download/macos/latest" || url.pathname === "/download/macos.dmg") {
+function applyLocaleHeaders(headers, localeCtx, { cacheControl = null, rewritten = false, etagSuffix = null } = {}) {
+  headers.set("Content-Type", "text/html; charset=utf-8");
+  headers.set("Content-Language", websiteHtmlLangFor(localeCtx.locale));
+  if (cacheControl) headers.set("Cache-Control", cacheControl);
+  if (!localeCtx.explicit && localeCtx.multiLocale) {
+    appendVary(headers, "Accept-Language");
+  }
+  if (rewritten) {
+    headers.delete("etag");
+    headers.delete("content-length");
+    headers.delete("content-encoding");
+  } else if (etagSuffix) {
+    const suffixed = suffixEtag(headers.get("etag"), etagSuffix);
+    if (suffixed) headers.set("etag", suffixed);
+    else headers.delete("etag");
+  }
+  return headers;
+}
+
+function assetPathFor(basePath, localeCtx) {
+  if (!localeCtx.explicit && localeCtx.locale === SOURCE_LOCALE) return basePath;
+  return localizedHref(basePath, localeCtx.slug);
+}
+
+function makeLocaleCtx(locale, explicit, packaged, textFor) {
+  return {
+    locale,
+    slug: websiteLocaleSlug(locale),
+    explicit,
+    packaged,
+    multiLocale: packaged.length > 1,
+    textFor,
+    text: (id, values) => textFor(locale, id, values),
+  };
+}
+
+function unavailableResponse(request, messageKey, packaged, textFor) {
+  const locale = negotiateWebsiteLocale(request.headers.get("Accept-Language"), packaged);
+  const headers = new Headers({
+    "Content-Type": "text/plain; charset=utf-8",
+    "Cache-Control": "no-store",
+    "Content-Language": websiteHtmlLangFor(locale),
+  });
+  if (packaged.length > 1) headers.set("Vary", "Accept-Language");
+  return new Response(request.method === "HEAD" ? null : textFor(locale, messageKey), {
+    status: 503,
+    headers,
+  });
+}
+
+export function createWorker({ packaged = PACKAGED_LOCALES, textFor = websiteTextFor } = {}) {
+  return {
+    async fetch(request, env) {
+      return withSecurityHeaders(await route(request, env, { packaged, textFor }));
+    },
+  };
+}
+
+export default createWorker();
+
+async function route(request, env, { packaged, textFor }) {
+  const url = new URL(request.url);
+
+  // Every route on solstone.app is GET/HEAD only. Reject other methods up front
+  // with 405 before touching env.ASSETS.fetch so body streams are never disturbed.
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return methodNotAllowed("GET, HEAD");
+  }
+
+  // Detect explicit /<locale>/... prefix (and 301-normalize uppercase or en-us aliases).
+  const prefixed = packaged.length > 1 ? parseLocalePrefix(url.pathname, packaged) : null;
+  if (prefixed?.redirectPathname) {
+    const target = new URL(request.url);
+    target.pathname = prefixed.redirectPathname;
+    return Response.redirect(target.toString(), 301);
+  }
+
+  const pathname = prefixed ? prefixed.rest : url.pathname;
+  const isExplicit = Boolean(prefixed);
+  const resolvedLocale = prefixed
+    ? prefixed.locale
+    : negotiateWebsiteLocale(request.headers.get("Accept-Language"), packaged);
+  const localeCtx = makeLocaleCtx(resolvedLocale, isExplicit, packaged, textFor);
+  const prefixOut = isExplicit ? `/${localeCtx.slug}` : "";
+
+  // Bare-only binary download permalinks and legacy site redirects.
+  if (!isExplicit) {
+    if (pathname === "/download/macos/latest" || pathname === "/download/macos.dmg") {
       const dmgUrl = await latestMacosDmgUrl();
-      if (!dmgUrl) {
-        return new Response(websiteText('site.worker.downloadunavailablemacos'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!dmgUrl) return unavailableResponse(request, 'site.worker.downloadunavailablemacos', packaged, textFor);
       return Response.redirect(dmgUrl, 302);
     }
 
-    // Human-shareable URL: /download/macos is an HTML page so link unfurlers
-    // (Slack, iMessage, Bluesky, etc.) get Open Graph tags and render a rich
-    // preview. It never starts a download on its own: the download is a
-    // button, with the size beside it. The binary is at /download/macos/latest.
-    if (url.pathname === "/download/macos") {
-      const dmg = await latestAppcastDmg(APPCAST_URL);
-      return sizedPageResponse(request, env, "/download-macos", dmg?.size ? megabytes(dmg.size) : null);
-    }
-
-    // Binary URL: /download/mac/latest 302s to the current disk image carrying
-    // both mac apps. Neither app's updater uses this path.
-    if (url.pathname === "/download/mac/latest") {
+    if (pathname === "/download/mac/latest") {
       const image = await latestMacBothImage();
-      if (!image) {
-        return new Response(websiteText('site.worker.downloadunavailablemacboth'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!image) return unavailableResponse(request, 'site.worker.downloadunavailablemacboth', packaged, textFor);
       return Response.redirect(image.url, 302);
     }
 
-    // Human-shareable URL: /download/mac is the page for both mac apps. It does
-    // not auto-download: it offers both in one image, and each app on its own
-    // (/download/macos, /download/journal) below. The binary is at
-    // /download/mac/latest, behind a visible button.
-    if (url.pathname === "/download/mac") {
-      const pageUrl = new URL(request.url);
-      pageUrl.pathname = "/download-mac";
-      const pageResponse = await env.ASSETS.fetch(assetRequest(pageUrl, request));
-      if (!pageResponse.ok) return pageResponse;
-      const image = await latestMacBothImage();
-      const headers = new Headers(pageResponse.headers);
-      headers.set("Content-Type", "text/html; charset=utf-8");
-      // A page rendered without its size must not sit at the edge after the
-      // pointer comes back.
-      headers.set("Cache-Control", image?.size ? "public, max-age=300" : "no-store");
-      return new Response(renderMacBothPage(await pageResponse.text(), image), { status: 200, headers });
-    }
-
-    // Binary URL: /download/journal/latest 302s to the current versioned
-    // journal DMG on updates.solstone.app, mirroring /download/macos/latest.
-    // sol and the journal are separate macOS apps with their own Sparkle feeds.
-    if (url.pathname === "/download/journal/latest") {
+    if (pathname === "/download/journal/latest") {
       const dmgUrl = await latestJournalDmgUrl();
-      if (!dmgUrl) {
-        return new Response(websiteText('site.worker.downloadunavailablejournalmacos'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!dmgUrl) return unavailableResponse(request, 'site.worker.downloadunavailablejournalmacos', packaged, textFor);
       return Response.redirect(dmgUrl, 302);
     }
 
-    // Windows journal installer permalinks: resolve the current version from
-    // the journal's own Windows feed for that architecture and 302 to the
-    // versioned Setup on R2. /latest stays the x64 installer; arm64 has its own.
-    if (url.pathname === "/download/journal/windows/latest" || url.pathname === "/download/journal/windows/arm64/latest") {
-      const target = url.pathname === "/download/journal/windows/latest" ? JOURNAL_WIN_X64 : JOURNAL_WIN_ARM64;
+    if (pathname === "/download/journal/windows/latest" || pathname === "/download/journal/windows/arm64/latest") {
+      const target = pathname === "/download/journal/windows/latest" ? JOURNAL_WIN_X64 : JOURNAL_WIN_ARM64;
       const setupUrl = await latestJournalWindowsSetupUrl(target);
-      if (!setupUrl) {
-        return new Response(websiteText('site.worker.downloadunavailablejournalwindows'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!setupUrl) return unavailableResponse(request, 'site.worker.downloadunavailablejournalwindows', packaged, textFor);
       return Response.redirect(setupUrl, 302);
     }
 
-    // Human-shareable URL: /download/journal mirrors /download/macos: an HTML
-    // page for link unfurlers with the download behind a button. The binary
-    // lives at /download/journal/latest.
-    if (url.pathname === "/download/journal") {
-      const dmg = await latestAppcastDmg(JOURNAL_MACOS_APPCAST_URL);
-      return sizedPageResponse(request, env, "/download-journal", dmg?.size ? megabytes(dmg.size) : null);
-    }
-
-    // The windows journal's page: requirements first, then the button. Its
-    // binaries stay at /download/journal/windows/latest (x64) and
-    // /download/journal/windows/arm64/latest above. The size shown is x64's.
-    if (url.pathname === "/download/journal/windows") {
-      const size = await installerSize(await latestJournalWindowsSetupUrl(JOURNAL_WIN_X64));
-      return sizedPageResponse(request, env, "/download-journal-windows", size ? gigabytes(size) : null);
-    }
-
-    // Windows installer permalink: resolve the current version from the live
-    // Velopack feed and 302 to the constructed versioned Setup.exe on R2.
-    // Velopack auto-update does NOT use this path; it reads
-    // updates.solstone.app/solstone-windows/releases.win.json directly. The
-    // legacy /download/windows.exe alias 302s here too so old links keep working.
-    if (url.pathname === "/download/windows/latest" || url.pathname === "/download/windows.exe") {
+    if (pathname === "/download/windows/latest" || pathname === "/download/windows.exe") {
       const setupUrl = await latestWindowsSetupUrl();
-      if (!setupUrl) {
-        return new Response(websiteText('site.worker.downloadunavailablewindows'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!setupUrl) return unavailableResponse(request, 'site.worker.downloadunavailablewindows', packaged, textFor);
       return Response.redirect(setupUrl, 302);
     }
 
-    // Human-shareable URL: /download/windows is an HTML page (mirrors
-    // /download/macos) so link unfurlers get Open Graph tags and render a rich
-    // preview, with the download behind a button. The binary itself lives at
-    // /download/windows/latest.
-    if (url.pathname === "/download/windows") {
-      const size = await installerSize(await latestWindowsSetupUrl());
-      return sizedPageResponse(request, env, "/download-windows", size ? megabytes(size) : null);
-    }
-
-    // Binary URL: /download/android/latest 302s to the current versioned APK on
-    // updates.solstone.app, mirroring /download/macos/latest. There is no
-    // auto-updater on android to bypass this path — this IS how an owner gets a
-    // newer version.
-    if (url.pathname === "/download/android/latest" || url.pathname === "/download/android.apk") {
+    if (pathname === "/download/android/latest" || pathname === "/download/android.apk") {
       const release = await latestAndroidRelease();
-      if (!release) {
-        return new Response(websiteText('site.worker.downloadunavailableandroid'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!release) return unavailableResponse(request, 'site.worker.downloadunavailableandroid', packaged, textFor);
       return Response.redirect(release.apkUrl, 302);
     }
 
-    if (url.pathname === "/download/wear/latest") {
+    if (pathname === "/download/wear/latest") {
       const version = await releasePointerVersion(`${WEAR_ORIGIN_PREFIX}/latest`);
-      if (!version) {
-        return new Response(websiteText('site.worker.downloadunavailablewear'), {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
-        });
-      }
+      if (!version) return unavailableResponse(request, 'site.worker.downloadunavailablewear', packaged, textFor);
       return Response.redirect(`${WEAR_ORIGIN_PREFIX}/${version}/solstone-wear-${version}.apk`, 302);
     }
-    if (url.pathname === "/download/wear") {
-      return Response.redirect(`${url.origin}/download/android#wear`, 302);
-    }
 
-    // Public requests for the template go to the rendered page. The ASSETS
-    // binding still reads the template directly, bypassing this router.
-    if (/^\/download-android(?:\.html)?\/?$/.test(url.pathname)) {
-      url.pathname = "/download/android";
-      return Response.redirect(url.toString(), 301);
-    }
-
-    // Human-shareable URL: /download/android mirrors /download/macos, with one
-    // deliberate difference — it does NOT auto-download. The page explains what
-    // android asks before it will install an app it did not get from a store,
-    // and a page whose job is to be read before a decision must not start the
-    // download out from under the reader. The binary is at
-    // /download/android/latest, behind a visible button.
-    if (url.pathname === "/download/android") {
-      const pageUrl = new URL(request.url);
-      pageUrl.pathname = "/download-android";
-      const pageResponse = await env.ASSETS.fetch(assetRequest(pageUrl, request));
-      if (!pageResponse.ok) return pageResponse;
-      const facts = await latestAndroidFacts();
-      const headers = new Headers(pageResponse.headers);
-      headers.set("Content-Type", "text/html; charset=utf-8");
-      // Only cache a page that resolved everything. A degraded render must not
-      // sit at the edge for five minutes after the origin has come back.
-      headers.set("Cache-Control", facts?.sha256 && facts?.size ? "public, max-age=300" : "no-store");
-      return new Response(renderAndroidPage(await pageResponse.text(), facts), { status: 200, headers });
-    }
-
-    // /download is the index of the /download/* family: every download, with
-    // its version, size and fingerprint filled from the release feeds.
-    // /observers is the retired pre-2026-07-03 name and /downloads a likely
-    // guess — both 301 here so old links keep working.
-    if (url.pathname === "/download") {
-      const pageUrl = new URL(request.url);
-      pageUrl.pathname = "/download";
-      const pageResponse = await env.ASSETS.fetch(assetRequest(pageUrl, request));
-      if (!pageResponse.ok) return pageResponse;
-      const { slots, complete } = await downloadIndexSlots();
-      const headers = new Headers(pageResponse.headers);
-      headers.set("Content-Type", "text/html; charset=utf-8");
-      // A page missing any live value must not sit at the edge after the feed
-      // comes back.
-      headers.set("Cache-Control", complete ? "public, max-age=300" : "no-store");
-      return new Response(renderDownloadIndex(await pageResponse.text(), slots), { status: 200, headers });
-    }
-
-    if (url.pathname === "/observers" || url.pathname === "/downloads") {
+    if (pathname === "/observers" || pathname === "/downloads") {
       return Response.redirect(`${url.origin}/download`, 301);
     }
 
-    // The one published privacy policy lives at solpbc.org; this app never
-    // mints its own (see PhonePaneParts.kt's "do not mint a second privacy
-    // page for this app"). Permanent consolidation, not a temporary alias --
-    // 301, matching the /observers and /downloads precedent above.
-    if (url.pathname === "/privacy") {
+    if (pathname === "/privacy") {
       return Response.redirect("https://solpbc.org/privacy", 301);
     }
 
-    // /install.md was a third, unlinked copy of the install page: nothing in
-    // the site, llms.txt or the .well-known skill ever referenced it, so it
-    // drifted unread and was still telling owners "the tree is not published
-    // yet" hours after 2.0.0 published. Retired rather than re-synced --
-    // llms.txt and .well-known/skills/default/SKILL.md are the agent-facing
-    // surfaces, and install.html is the one install page. 301, matching the
-    // /privacy precedent above: permanent consolidation, not an alias.
-    if (url.pathname === "/install.md") {
+    if (pathname === "/install.md") {
       const target = new URL(request.url);
       target.pathname = "/install";
       return Response.redirect(target.toString(), 301);
     }
 
-    if (url.pathname === "/install") {
-      const rewritten = new URL(request.url);
-      rewritten.pathname = "/install.html";
-      return env.ASSETS.fetch(assetRequest(rewritten, request));
-    }
-
-    // /mobile is the page for phones and tablets: iPhone and iPad go to the
-    // App Store, Android to Google Play, with the signed APK as the second way
-    // in. Workers Assets serves mobile.html at /mobile before this router runs;
-    // this rewrite is the fallback, matching /install.
-    if (url.pathname === "/mobile") {
-      const rewritten = new URL(request.url);
-      rewritten.pathname = "/mobile.html";
-      return env.ASSETS.fetch(assetRequest(rewritten, request));
-    }
-
-    // /phone was this page's first address and is linked from outside, so it
-    // 301s to /mobile for good, query kept. No asset may be named phone.html,
-    // for the same reason as beta.html below.
-    if (/^\/phone(?:\.html)?\/?$/.test(url.pathname)) {
+    if (/^\/phone(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/mobile";
       return Response.redirect(url.toString(), 301);
     }
 
-    // /beta is printed on QR codes, so it has to keep working: it 301s to
-    // /mobile with the query preserved. The asset is deliberately not named
-    // beta.html. Workers Assets answers an exact or .html match before the
-    // worker runs, so while a beta.html asset existed this branch could never
-    // fire, and node --test (which calls worker.fetch directly) can't see that.
-    if (/^\/beta(?:\.html)?\/?$/.test(url.pathname)) {
+    if (/^\/beta(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/mobile";
       return Response.redirect(url.toString(), 301);
     }
 
-    // The logo's design story lives at /brand/logo. /brand/mark is the name
-    // people guess from the old solpbc.org/brands/mark address, so it 301s
-    // here for good, query kept. No asset may be named brand/mark.html, for
-    // the same reason as beta.html above.
-    if (/^\/brand\/mark(?:\.html)?\/?$/.test(url.pathname)) {
+    if (/^\/brand\/mark(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/brand/logo";
       return Response.redirect(url.toString(), 301);
     }
 
-    // solstone's brand page used to be solpbc.org/brands/, so people swap the
-    // domain and keep the plural. /brands 301s to /brand and /brands/mark to
-    // the design story, query kept.
-    if (/^\/brands(?:\.html)?\/?$/.test(url.pathname)) {
+    if (/^\/brands(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/brand";
       return Response.redirect(url.toString(), 301);
     }
-    if (/^\/brands\/mark(?:\.html)?\/?$/.test(url.pathname)) {
+
+    if (/^\/brands\/mark(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/brand/logo";
       return Response.redirect(url.toString(), 301);
     }
 
-    // The authoritative installer URL: install.sh must be
-    // served as plain text, never HTML. The live content-type override is
-    // public/_headers (Workers Assets serves this exact-matching static file
-    // directly, so this handler never runs while the asset exists -- verified
-    // live, `run_worker_first` is unset/false here). This branch is a
-    // defense-in-depth fallback for the case the asset is ever missing: if
-    // this ever fell through to the SPA shell or a styled 404 page,
-    // `curl ... | sh` would pipe markup into a shell -- the worst possible
-    // failure for a piped installer. A missing asset still 404s untouched,
-    // so a typo'd sibling path never serves the script.
-    if (url.pathname === "/install.sh" || url.pathname === "/platform-install.sh") {
+    if (pathname === "/install.sh" || pathname === "/platform-install.sh") {
       const assetResponse = await env.ASSETS.fetch(assetRequest(url, request));
       if (assetResponse.status === 404) {
         return assetResponse;
@@ -795,145 +628,264 @@ async function route(request, env) {
       headers.set("Content-Type", "text/plain; charset=utf-8");
       return new Response(assetResponse.body, { status: assetResponse.status, headers });
     }
+  }
 
-    // Human-shareable release history: always returns a valid page, with
-    // no-store graceful copy if the upstream source is temporarily unavailable.
-    // Reads the release origin's own CHANGELOG.md mirror, not GitHub — GitHub
-    // Releases stopped being kept current here 2026-09-07 (an optional,
-    // decoupled mirror step that silently lapsed); the origin's copy is
-    // updated in the same publish that ships the binaries, so it can't drift.
-    if (url.pathname === "/releases") {
-      const items = await changelogReleaseItems(JOURNAL_CHANGELOG_URL);
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.journal);
-    }
+  // Wear download page redirects to Android page #wear in the matching locale lane.
+  if (pathname === "/download/wear") {
+    return Response.redirect(`${url.origin}${prefixOut}/download/android#wear`, 302);
+  }
 
-    if (url.pathname === "/releases/linux") {
-      const items = await changelogReleaseItems(LINUX_CHANGELOG_URL);
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.linux);
-    }
+  // Redirect template/trailing-slash spellings of /download-android so raw {{...}}
+  // slots are never served.
+  if (/^\/download-android(?:\.html)?\/?$/.test(pathname)) {
+    const target = new URL(request.url);
+    target.pathname = `${prefixOut}/download/android`;
+    return Response.redirect(target.toString(), 301);
+  }
 
-    // Android reads GitHub releases (same path as journal/linux) — per-release notes
-    // ride in each release body (the cut CHANGELOG section), tag `vX.Y.Z`.
-    if (url.pathname === "/releases/android") {
-      const items = await githubReleaseItems(ANDROID_RELEASES_URL, "v");
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.android);
-    }
+  // Redirect /download.html and /download/ spellings so the unfilled all-dashes
+  // template is never served directly.
+  if (pathname === "/download.html" || pathname === "/download.html/" || pathname === "/download/") {
+    const target = new URL(request.url);
+    target.pathname = `${prefixOut}/download`;
+    return Response.redirect(target.toString(), 301);
+  }
 
-    if (url.pathname === "/releases/wear") {
-      const items = await githubReleaseItems(ANDROID_RELEASES_URL, "wear-v");
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.wear);
-    }
+  // Dynamic download HTML pages (both bare negotiated and explicit /<slug>/...).
+  if (pathname === "/download/macos") {
+    const dmg = await latestAppcastDmg(APPCAST_URL);
+    return sizedPageResponse(request, env, "/download-macos", dmg?.size ? megabytes(dmg.size, localeCtx.text) : null, localeCtx);
+  }
 
-    // iOS reads GitHub releases (same path as journal/linux/android). An external
-    // TestFlight beta submission is the release event on iOS, so the stream can run
-    // ahead of the App Store build; the page intro says so. Internal builds are dev
-    // checkpoints and are never tagged, so they never appear here. Tag `vX.Y.Z`,
-    // notes ride in the release body. See the internal Swift release runbook.
-    if (url.pathname === "/releases/ios") {
-      const items = await githubReleaseItems(IOS_RELEASES_URL);
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.ios);
-    }
+  if (pathname === "/download/mac") {
+    const image = await latestMacBothImage();
+    return filledTemplateResponse(request, env, "/download-mac", localeCtx, {
+      cacheControl: image?.size ? "public, max-age=300" : "no-store",
+      fill: (html) => renderMacBothPage(html, image, localeCtx.text),
+    });
+  }
 
-    if (url.pathname === "/releases/journal-macos") {
-      let items = [];
-      try {
-        const res = await fetch(JOURNAL_MACOS_APPCAST_URL, {
-          cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
-        });
-        if (res.ok) {
-          items = parseAppcastItems(await res.text());
-        }
-      } catch {
-        items = [];
-      }
+  if (pathname === "/download/journal") {
+    const dmg = await latestAppcastDmg(JOURNAL_MACOS_APPCAST_URL);
+    return sizedPageResponse(request, env, "/download-journal", dmg?.size ? megabytes(dmg.size, localeCtx.text) : null, localeCtx);
+  }
 
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.journalMacos);
-    }
+  if (pathname === "/download/journal/windows") {
+    const size = await installerSize(await latestJournalWindowsSetupUrl(JOURNAL_WIN_X64));
+    return sizedPageResponse(request, env, "/download-journal-windows", size ? gigabytes(size, localeCtx.text) : null, localeCtx);
+  }
 
-    if (url.pathname === "/releases/macos") {
-      let items = [];
-      try {
-        const res = await fetch(APPCAST_URL, {
-          cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
-        });
-        if (res.ok) {
-          items = parseAppcastItems(await res.text());
-        }
-      } catch {
-        items = [];
-      }
+  if (pathname === "/download/windows") {
+    const size = await installerSize(await latestWindowsSetupUrl());
+    return sizedPageResponse(request, env, "/download-windows", size ? megabytes(size, localeCtx.text) : null, localeCtx);
+  }
 
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.macos);
-    }
+  if (pathname === "/download/android") {
+    const facts = await latestAndroidFacts();
+    return filledTemplateResponse(request, env, "/download-android", localeCtx, {
+      cacheControl: facts?.sha256 && facts?.size ? "public, max-age=300" : "no-store",
+      fill: (html) => renderAndroidPage(html, facts, localeCtx.text),
+    });
+  }
 
-    // Reads the release origin's own CHANGELOG.md mirror (same pattern as
-    // /releases and /releases/linux), not the Velopack feed — that feed only
-    // ever carries the single current version, which is exactly the "renders
-    // 2.0.2 only" gap this replaces. The feed itself is untouched and still
-    // the app's own auto-update source (see WIN_FEED_URL above).
-    if (url.pathname === "/releases/windows") {
-      const items = await changelogReleaseItems(WIN_CHANGELOG_URL);
-      return releasesResponse(items, RELEASE_PAGE_CONFIGS.windows);
-    }
+  if (pathname === "/download") {
+    const { slots, complete } = await downloadIndexSlots(localeCtx.text);
+    return filledTemplateResponse(request, env, "/download", localeCtx, {
+      cacheControl: complete ? "public, max-age=300" : "no-store",
+      fill: (html) => renderDownloadIndex(html, slots),
+    });
+  }
 
-    // The not-found page's own path is not a page: it answers 404 like any
-    // other missing path. run_worker_first sends both spellings here.
-    if (url.pathname === "/404" || url.pathname === "/404.html") {
-      return notFound(request, env);
-    }
+  // Dynamic release-history pages (both bare negotiated and explicit /<slug>/...).
+  if (pathname === "/releases") {
+    const items = await changelogReleaseItems(JOURNAL_CHANGELOG_URL);
+    return releasesResponse(request, items, "journal", localeCtx);
+  }
+  if (pathname === "/releases/linux") {
+    const items = await changelogReleaseItems(LINUX_CHANGELOG_URL);
+    return releasesResponse(request, items, "linux", localeCtx);
+  }
+  if (pathname === "/releases/android") {
+    const items = await githubReleaseItems(ANDROID_RELEASES_URL, "v");
+    return releasesResponse(request, items, "android", localeCtx);
+  }
+  if (pathname === "/releases/wear") {
+    const items = await githubReleaseItems(ANDROID_RELEASES_URL, "wear-v");
+    return releasesResponse(request, items, "wear", localeCtx);
+  }
+  if (pathname === "/releases/ios") {
+    const items = await githubReleaseItems(IOS_RELEASES_URL);
+    return releasesResponse(request, items, "ios", localeCtx);
+  }
+  if (pathname === "/releases/journal-macos") {
+    const items = await appcastReleaseItems(JOURNAL_MACOS_APPCAST_URL);
+    return releasesResponse(request, items, "journalMacos", localeCtx);
+  }
+  if (pathname === "/releases/macos") {
+    const items = await appcastReleaseItems(APPCAST_URL);
+    return releasesResponse(request, items, "macos", localeCtx);
+  }
+  if (pathname === "/releases/windows") {
+    const items = await changelogReleaseItems(WIN_CHANGELOG_URL);
+    return releasesResponse(request, items, "windows", localeCtx);
+  }
 
-    const response = await env.ASSETS.fetch(request);
+  // The not-found page's own path is not a page: it answers 404 like any
+  // other missing path.
+  if (pathname === "/404" || pathname === "/404.html") {
+    return notFound(request, env, localeCtx);
+  }
 
-    if (response.status === 404) {
-      return notFound(request, env);
-    }
+  // Bare /index.html redirects to / so negotiation happens on the canonical path.
+  if (!isExplicit && pathname === "/index.html") {
+    const target = new URL(request.url);
+    target.pathname = "/";
+    return Response.redirect(target.toString(), 301);
+  }
 
-    if (url.pathname.endsWith(".md")) {
-      const headers = new Headers(response.headers);
-      headers.set("Content-Type", "text/markdown; charset=utf-8");
-      return new Response(response.body, { status: response.status, headers });
-    }
+  // Bare static localized HTML pages: negotiate Accept-Language in place (HTTP 200).
+  if (!isExplicit && STATIC_PAGE_ROUTES.has(pathname)) {
+    return staticLocalizedResponse(request, env, pathname, localeCtx);
+  }
 
-    return response;
+  const response = await env.ASSETS.fetch(request);
+
+  if (response.status === 404) {
+    return notFound(request, env, localeCtx);
+  }
+
+  if (url.pathname.endsWith(".md")) {
+    const headers = new Headers(response.headers);
+    headers.set("Content-Type", "text/markdown; charset=utf-8");
+    return new Response(response.body, { status: response.status, headers });
+  }
+
+  return response;
 }
 
-async function notFound(request, env) {
-  const notFoundUrl = new URL(request.url);
-  notFoundUrl.pathname = "/404";
-  const notFoundResponse = await env.ASSETS.fetch(assetRequest(notFoundUrl, request));
-  return new Response(notFoundResponse.body, {
-    status: 404,
-    headers: notFoundResponse.headers,
+async function fetchHtmlAsset(request, env, targetPathname) {
+  const pageUrl = new URL(request.url);
+  pageUrl.pathname = targetPathname;
+  return env.ASSETS.fetch(htmlAssetRequest(pageUrl, request));
+}
+
+async function handleNonOkAsset(request, env, pageResponse, localeCtx) {
+  if (pageResponse.status === 404) {
+    return notFound(request, env, localeCtx);
+  }
+  const headers = cleanAssetHeaders(pageResponse.headers);
+  return new Response(request.method === "HEAD" ? null : pageResponse.body, {
+    status: pageResponse.status,
+    headers,
   });
 }
 
-// Render a download page with its size slot filled. A page rendered without
-// its size must not sit at the edge after the origin comes back.
-async function sizedPageResponse(request, env, assetPath, sizeText) {
-  const pageUrl = new URL(request.url);
-  pageUrl.pathname = assetPath;
-  const pageResponse = await env.ASSETS.fetch(assetRequest(pageUrl, request));
-  if (!pageResponse.ok) return pageResponse;
-  const headers = new Headers(pageResponse.headers);
-  headers.set("Content-Type", "text/html; charset=utf-8");
-  headers.set("Cache-Control", sizeText ? "public, max-age=300" : "no-store");
-  return new Response(renderSizedPage(await pageResponse.text(), sizeText), { status: 200, headers });
+async function staticLocalizedResponse(request, env, basePath, localeCtx) {
+  const targetPath = assetPathFor(basePath, localeCtx);
+  const pageResponse = await fetchHtmlAsset(request, env, targetPath);
+  if (!pageResponse.ok) {
+    return handleNonOkAsset(request, env, pageResponse, localeCtx);
+  }
+  const needsStrip = !localeCtx.explicit && localeCtx.locale !== SOURCE_LOCALE;
+  const headers = cleanAssetHeaders(pageResponse.headers);
+  applyLocaleHeaders(headers, localeCtx, {
+    cacheControl: "public, max-age=0, must-revalidate",
+    rewritten: needsStrip,
+    etagSuffix: !needsStrip && localeCtx.multiLocale ? localeCtx.slug : null,
+  });
+  if (request.method === "HEAD") {
+    return new Response(null, { status: 200, headers });
+  }
+  if (needsStrip) {
+    const stripped = stripLocaleLinksForAuto(await pageResponse.text(), localeCtx.slug);
+    return new Response(stripped, { status: 200, headers });
+  }
+  return new Response(pageResponse.body, { status: 200, headers });
+}
+
+async function filledTemplateResponse(request, env, baseAssetPath, localeCtx, { cacheControl, fill }) {
+  const targetPath = assetPathFor(baseAssetPath, localeCtx);
+  const pageResponse = await fetchHtmlAsset(request, env, targetPath);
+  if (!pageResponse.ok) {
+    return handleNonOkAsset(request, env, pageResponse, localeCtx);
+  }
+  const headers = cleanAssetHeaders(pageResponse.headers);
+  applyLocaleHeaders(headers, localeCtx, {
+    cacheControl,
+    rewritten: true,
+  });
+  if (request.method === "HEAD") {
+    return new Response(null, { status: 200, headers });
+  }
+  let html = await pageResponse.text();
+  if (!localeCtx.explicit && localeCtx.locale !== SOURCE_LOCALE) {
+    html = stripLocaleLinksForAuto(html, localeCtx.slug);
+  }
+  return new Response(fill(html), { status: 200, headers });
+}
+
+async function notFound(request, env, localeCtx) {
+  const targetPath = assetPathFor("/404", localeCtx);
+  const notFoundResponse = await fetchHtmlAsset(request, env, targetPath);
+  const needsStrip = !localeCtx.explicit && localeCtx.locale !== SOURCE_LOCALE;
+  const headers = cleanAssetHeaders(notFoundResponse.headers);
+  applyLocaleHeaders(headers, localeCtx, {
+    rewritten: needsStrip,
+    etagSuffix: !needsStrip && localeCtx.multiLocale ? localeCtx.slug : null,
+  });
+  if (request.method === "HEAD") {
+    return new Response(null, { status: 404, headers });
+  }
+  if (needsStrip) {
+    const stripped = stripLocaleLinksForAuto(await notFoundResponse.text(), localeCtx.slug);
+    return new Response(stripped, { status: 404, headers });
+  }
+  return new Response(notFoundResponse.body, { status: 404, headers });
+}
+
+async function sizedPageResponse(request, env, assetPath, sizeText, localeCtx) {
+  return filledTemplateResponse(request, env, assetPath, localeCtx, {
+    cacheControl: sizeText ? "public, max-age=300" : "no-store",
+    fill: (html) => renderSizedPage(html, sizeText, localeCtx.text),
+  });
 }
 
 function methodNotAllowed(allow) {
   return new Response(null, { status: 405, headers: { Allow: allow } });
 }
 
-// Reconstruct an asset-fallback request with only method + headers — never the
-// body. Cloning the original Request (its body) after env.ASSETS.fetch() has
-// disturbed the stream throws "ReadableStream is disturbed"; copying method/
-// headers only is body-free and safe. Belt-and-suspenders behind the GET/HEAD
-// guard above. Mirrors solpbc.org's assetRequest().
+// Reconstruct an asset request with only method + headers — never the body —
+// so disturbed request streams can never throw.
 function assetRequest(url, request) {
   return new Request(url, {
     method: request.method,
     headers: request.headers,
   });
+}
+
+// Strip conditional validators when fetching HTML templates or negotiated assets
+// so Workers Assets never answers an internal read with 304 Not Modified.
+function htmlAssetRequest(url, request) {
+  const headers = new Headers(request.headers);
+  headers.delete("if-none-match");
+  headers.delete("if-modified-since");
+  headers.delete("range");
+  return new Request(url, {
+    method: request.method,
+    headers,
+  });
+}
+
+async function appcastReleaseItems(appcastUrl) {
+  try {
+    const res = await fetch(appcastUrl, {
+      cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
+    });
+    if (res.ok) return parseAppcastItems(await res.text());
+  } catch {
+    return [];
+  }
+  return [];
 }
 
 async function githubReleaseItems(apiUrl, tagPrefix = null) {
@@ -964,12 +916,18 @@ async function changelogReleaseItems(changelogUrl) {
   }
 }
 
-function releasesResponse(items, config) {
-  return new Response(renderReleasesPage(items, config), {
-    status: 200,
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-      "Cache-Control": items.length ? "public, max-age=300" : "no-store",
-    },
+function releasesResponse(request, items, configKey, localeCtx) {
+  const headers = new Headers();
+  applyLocaleHeaders(headers, localeCtx, {
+    cacheControl: items.length ? "public, max-age=300" : "no-store",
   });
+  const body = request.method === "HEAD"
+    ? null
+    : renderReleasesPage(items, configKey, {
+        locale: localeCtx.locale,
+        explicit: localeCtx.explicit,
+        packaged: localeCtx.packaged,
+        textFor: localeCtx.textFor,
+      });
+  return new Response(body, { status: 200, headers });
 }

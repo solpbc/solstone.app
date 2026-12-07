@@ -5,6 +5,13 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import worker from "../worker.js";
+import { PACKAGED_LOCALES, websiteLocaleSlug } from "../i18n/website.mjs";
+
+const isSelfHreflang = (tag) =>
+  /\brel="alternate"/.test(tag) &&
+  /\bhreflang="[A-Za-z0-9-]+"/.test(tag) &&
+  /\bhref="https:\/\/solstone\.app\//.test(tag);
+const LOCALE_SLUGS = new Set(PACKAGED_LOCALES.map(websiteLocaleSlug));
 
 const root = new URL("../", import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), "utf8");
@@ -51,7 +58,7 @@ test("the brand, logo and stickers pages load nothing from another origin", () =
       ...html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g),
       ...html.matchAll(/url\(\s*['"]?([^'")]+)/g),
     ]
-      .filter((m) => !/rel="canonical"/.test(m[0]))
+      .filter((m) => !/rel="canonical"/.test(m[0]) && !isSelfHreflang(m[0]))
       .map((m) => m[1]);
     for (const url of loads) {
       assert.ok(!/^(https?:)?\/\//.test(url), `${path} loads ${url}`);
@@ -87,9 +94,18 @@ test("/brand is in the sitemap, llms.txt and the site footer", () => {
 // Pages answered by the worker or a .html asset rather than a file at the path.
 const PAGES = new Set(["/", "/brand", "/brand/logo", "/brand/system", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
 
+function isKnownPage(ref) {
+  if (PAGES.has(ref)) return true;
+  const slash = ref.indexOf("/", 1);
+  if (slash === -1) return false;
+  const slug = ref.slice(1, slash);
+  const rest = ref.slice(slash) || "/";
+  return LOCALE_SLUGS.has(slug) && PAGES.has(rest);
+}
+
 test("same-origin references on /brand resolve to files", () => {
   for (const ref of sameOriginRefs(page)) {
-    if (PAGES.has(ref)) continue;
+    if (isKnownPage(ref)) continue;
     assert.ok(existsSync(new URL(`public${ref}`, root)), ref);
   }
 });
@@ -131,7 +147,7 @@ test("the system and merch pages load nothing from another origin", () => {
       ...html.matchAll(/<(?:use|image)\b[^>]*\bhref="([^"]+)"/g),
       ...html.matchAll(/url\(\s*['"]?([^'")]+)/g),
     ]
-      .filter((m) => !/rel="canonical"/.test(m[0]))
+      .filter((m) => !/rel="canonical"/.test(m[0]) && !isSelfHreflang(m[0]))
       .map((m) => m[1]);
     for (const url of loads) assert.ok(!/^(https?:)?\/\//.test(url), `${path} loads ${url}`);
   }
@@ -189,7 +205,7 @@ test("every download, image and same-origin link on /brand/stickers resolves, an
   const refs = sameOriginRefs(stickers);
   assert.ok(refs.filter((r) => r.startsWith(`/${STICKER_DIR.slice(7)}`)).length >= 16);
   for (const ref of refs) {
-    if (PAGES.has(ref)) continue;
+    if (isKnownPage(ref)) continue;
     const file = new URL(`public${ref}`, root);
     assert.ok(existsSync(file) && statSync(file).size > 0, ref);
   }

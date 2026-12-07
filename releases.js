@@ -1,21 +1,32 @@
-import { websiteTemplate, websiteText } from './i18n/website.mjs';
+import {
+  PACKAGED_LOCALES,
+  SOURCE_LOCALE,
+  canonicalUrlFor,
+  finalizeWebsitePage,
+  localizedHref,
+  websiteLocaleSlug,
+  websiteTemplate,
+  websiteTextFor,
+} from './i18n/website.mjs';
 
-const MONTHS = {
-  jan: websiteText('site.releases.monthjanuary'),
-  feb: websiteText('site.releases.monthfebruary'),
-  mar: websiteText('site.releases.monthmarch'),
-  apr: websiteText('site.releases.monthapril'),
-  may: websiteText('site.releases.monthmay'),
-  jun: websiteText('site.releases.monthjune'),
-  jul: websiteText('site.releases.monthjuly'),
-  aug: websiteText('site.releases.monthaugust'),
-  sep: websiteText('site.releases.monthseptember'),
-  oct: websiteText('site.releases.monthoctober'),
-  nov: websiteText('site.releases.monthnovember'),
-  dec: websiteText('site.releases.monthdecember'),
-};
+function monthsFor(text) {
+  return {
+    jan: text('site.releases.monthjanuary'),
+    feb: text('site.releases.monthfebruary'),
+    mar: text('site.releases.monthmarch'),
+    apr: text('site.releases.monthapril'),
+    may: text('site.releases.monthmay'),
+    jun: text('site.releases.monthjune'),
+    jul: text('site.releases.monthjuly'),
+    aug: text('site.releases.monthaugust'),
+    sep: text('site.releases.monthseptember'),
+    oct: text('site.releases.monthoctober'),
+    nov: text('site.releases.monthnovember'),
+    dec: text('site.releases.monthdecember'),
+  };
+}
 
-const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
+const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -42,7 +53,7 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=8e347260e1">
+    <link rel="stylesheet" href="/static/site.css?v=f92d735dd4">
     <style>
         .page-intro .btn, .page-intro .store-badge { margin-top: 18px; }
         .stream-switch {
@@ -163,150 +174,180 @@ const PAGE_TEMPLATE = websiteTemplate(`<!DOCTYPE html>
     <script src="/static/site.js?v=21a0ea4d62" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
-</html>`);
+</html>`;
 
 const RELEASES_PLACEHOLDER = "            <!-- per-version <article> blocks here, newest first -->";
 
-export const RELEASE_PAGE_CONFIGS = {
-  journal: {
-    pageTitle: websiteText('site.releases.journalreleasessolstone'),
-    ogTitle: websiteText('site.releases.journalreleasessolstone'),
-    metaDescription: websiteText('site.releases.whatsnewinthejournalin'),
-    ogUrl: "https://solstone.app/releases",
-    canonicalUrl: "https://solstone.app/releases",
-    stream: "journal",
-    heading: websiteText('site.releases.journalreleases'),
-    intro: websiteText('site.releases.whatsnewinthejournalnewest'),
-    primaryLink: { href: "/install", text: websiteText('site.chrome.getstarted') },
-    sourceUrl: "https://github.com/solpbc/solstone-journal",
-    unavailableUrl: "https://github.com/solpbc/solstone-journal/releases",
-    unavailableLabel: websiteText('site.releases.seejournalreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlejournal', { version }),
-    linkifyBundledJournal: false,
-  },
-  macos: {
-    pageTitle: websiteText('site.releases.macappreleasessolstone'),
-    ogTitle: websiteText('site.releases.macappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstoneappfor'),
-    ogUrl: "https://solstone.app/releases/macos",
-    canonicalUrl: "https://solstone.app/releases/macos",
-    stream: "macos",
-    heading: websiteText('site.releases.macappreleases'),
-    intro: websiteText('site.releases.thesearethemacappsown'),
-    primaryLink: { href: "/download/macos", text: websiteText('site.pagedownloadmacos.downloadthesolstoneappformac') },
-    sourceUrl: "https://github.com/solpbc/solstone-macos",
-    unavailableUrl: "https://github.com/solpbc/solstone-macos/releases",
-    unavailableLabel: websiteText('site.releases.seemacappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappformac', { version }),
-    linkifyBundledJournal: true,
-  },
-  journalMacos: {
-    pageTitle: websiteText('site.releases.journalappreleasessolstone'),
-    ogTitle: websiteText('site.releases.journalappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthejournalonmac'),
-    ogUrl: "https://solstone.app/releases/journal-macos",
-    canonicalUrl: "https://solstone.app/releases/journal-macos",
-    stream: "journal-macos",
-    heading: websiteText('site.releases.journalappreleases'),
-    intro: websiteText('site.releases.thesearethejournalsownchanges'),
-    primaryLink: { href: "/download/journal", text: websiteText('site.pagedownloadjournal.downloadthejournalappformac') },
-    sourceUrl: "https://github.com/solpbc/solstone-journal/tree/main/platforms/macos",
-    unavailableUrl: "https://github.com/solpbc/solstone-journal/releases",
-    unavailableLabel: websiteText('site.releases.seejournalappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethejournalappformac', { version }),
-    linkifyBundledJournal: true,
-  },
-  linux: {
-    pageTitle: websiteText('site.releases.linuxappreleasessolstone'),
-    ogTitle: websiteText('site.releases.linuxappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstonelinuxapp'),
-    ogUrl: "https://solstone.app/releases/linux",
-    canonicalUrl: "https://solstone.app/releases/linux",
-    stream: "linux",
-    heading: websiteText('site.releases.linuxappreleases'),
-    intro: websiteText('site.releases.thesearethelinuxappsown'),
-    primaryLink: { href: "/install#linux", text: websiteText('site.releases.installthesolstoneappforlinux') },
-    sourceUrl: "https://github.com/solpbc/solstone-linux",
-    unavailableUrl: "https://github.com/solpbc/solstone-linux/releases",
-    unavailableLabel: websiteText('site.releases.seelinuxappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappforlinux', { version }),
-    linkifyBundledJournal: true,
-  },
-  windows: {
-    pageTitle: websiteText('site.releases.windowsappreleasessolstone'),
-    ogTitle: websiteText('site.releases.windowsappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstonewindowsapp'),
-    ogUrl: "https://solstone.app/releases/windows",
-    canonicalUrl: "https://solstone.app/releases/windows",
-    stream: "windows",
-    heading: websiteText('site.releases.windowsappreleases'),
-    intro: websiteText('site.releases.thesearethewindowsappsown'),
-    primaryLink: { href: "/download/windows", text: websiteText('site.pagedownloadwindows.downloadthesolstoneappforwindows') },
-    sourceUrl: "https://github.com/solpbc/solstone-windows",
-    unavailableUrl: "https://github.com/solpbc/solstone-windows/releases",
-    unavailableLabel: websiteText('site.releases.seewindowsappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappforwindows', { version }),
-    // The Windows observer is a pairing client, not a journal host — its notes
-    // never say "updated the bundled solstone journal to X", so keep linkify off.
-    linkifyBundledJournal: false,
-  },
-  android: {
-    pageTitle: websiteText('site.releases.androidappreleasessolstone'),
-    ogTitle: websiteText('site.releases.androidappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstoneandroidapp'),
-    ogUrl: "https://solstone.app/releases/android",
-    canonicalUrl: "https://solstone.app/releases/android",
-    stream: "android",
-    heading: websiteText('site.releases.androidappreleases'),
-    introHtml: websiteText('site.releases.introandroid'),
-    // Google Play is the first way in on Android, so the CTA is the store
-    // listing. The signed APK on our own origin stays as the second way in, for
-    // a phone without Google Play, and the intro links its download page.
-    primaryLink: { href: "https://play.google.com/store/apps/details?id=app.solstone.observer.phone", text: websiteText('site.pageinstall.getitongoogleplay'), badge: "google-play" },
-    sourceUrl: "https://github.com/solpbc/solstone-android",
-    unavailableUrl: "https://github.com/solpbc/solstone-android/releases",
-    unavailableLabel: websiteText('site.releases.seeandroidappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappforandroid', { version }),
-    // The Android app is a pairing client, not a journal host — keep linkify off.
-    linkifyBundledJournal: false,
-  },
-  wear: {
-    pageTitle: websiteText('site.releases.wearosappreleasessolstone'),
-    ogTitle: websiteText('site.releases.wearosappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstoneappforx0be66cb8'),
-    ogUrl: "https://solstone.app/releases/wear",
-    canonicalUrl: "https://solstone.app/releases/wear",
-    stream: "wear",
-    heading: websiteText('site.releases.wearosappreleases'),
-    introHtml: websiteText('site.releases.introwear'),
-    primaryLink: { href: "/download/android#wear", text: websiteText('site.releases.getthewatchapp') },
-    sourceUrl: "https://github.com/solpbc/solstone-android",
-    unavailableUrl: "https://github.com/solpbc/solstone-android/releases?q=wear-v",
-    unavailableLabel: websiteText('site.releases.seewearosappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappforwearos', { version }),
-    linkifyBundledJournal: false,
-  },
-  ios: {
-    pageTitle: websiteText('site.releases.iphoneappreleasessolstone'),
-    ogTitle: websiteText('site.releases.iphoneappreleasessolstone'),
-    metaDescription: websiteText('site.releases.releasenotesforthesolstoneappon'),
-    ogUrl: "https://solstone.app/releases/ios",
-    canonicalUrl: "https://solstone.app/releases/ios",
-    stream: "ios",
-    heading: websiteText('site.releases.iphoneappreleases'),
-    intro: websiteText('site.releases.thesearetheiphoneappsown'),
-    // The App Store is the one public way in on iPhone, so the CTA is the store
-    // listing. TestFlight builds are tagged here too, which is why the intro says
-    // the newest notes can run ahead of the store.
-    primaryLink: { href: "https://apps.apple.com/app/id6776850664", text: websiteText('site.pageinstall.downloadontheappstore'), badge: "app-store" },
-    sourceUrl: "https://github.com/solpbc/solstone-swift",
-    unavailableUrl: "https://github.com/solpbc/solstone-swift/releases",
-    unavailableLabel: websiteText('site.releases.seeiphoneappreleasesongithub'),
-    articleTitle: (version) => websiteText('site.releases.articlethesolstoneappforiphone', { version }),
-    // The iPhone app is a pairing client, not a journal host — keep linkify off.
-    linkifyBundledJournal: false,
-  },
+const STREAM_TO_KEY = {
+  journal: "journal",
+  macos: "macos",
+  "journal-macos": "journalMacos",
+  linux: "linux",
+  windows: "windows",
+  android: "android",
+  wear: "wear",
+  ios: "ios",
 };
+
+export function releasePageConfigsFor(locale = SOURCE_LOCALE, textFor = websiteTextFor) {
+  const text = (id, values) => textFor(locale, id, values);
+  const urlFor = (route) => canonicalUrlFor(route, locale);
+  return {
+    journal: {
+      route: "/releases",
+      pageTitle: text('site.releases.journalreleasessolstone'),
+      ogTitle: text('site.releases.journalreleasessolstone'),
+      metaDescription: text('site.releases.whatsnewinthejournalin'),
+      ogUrl: urlFor("/releases"),
+      canonicalUrl: urlFor("/releases"),
+      stream: "journal",
+      heading: text('site.releases.journalreleases'),
+      intro: text('site.releases.whatsnewinthejournalnewest'),
+      primaryLink: { href: "/install", text: text('site.chrome.getstarted') },
+      sourceUrl: "https://github.com/solpbc/solstone-journal",
+      unavailableUrl: "https://github.com/solpbc/solstone-journal/releases",
+      unavailableLabel: text('site.releases.seejournalreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlejournal', { version }),
+      linkifyBundledJournal: false,
+    },
+    macos: {
+      route: "/releases/macos",
+      pageTitle: text('site.releases.macappreleasessolstone'),
+      ogTitle: text('site.releases.macappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstoneappfor'),
+      ogUrl: urlFor("/releases/macos"),
+      canonicalUrl: urlFor("/releases/macos"),
+      stream: "macos",
+      heading: text('site.releases.macappreleases'),
+      intro: text('site.releases.thesearethemacappsown'),
+      primaryLink: { href: "/download/macos", text: text('site.pagedownloadmacos.downloadthesolstoneappformac') },
+      sourceUrl: "https://github.com/solpbc/solstone-macos",
+      unavailableUrl: "https://github.com/solpbc/solstone-macos/releases",
+      unavailableLabel: text('site.releases.seemacappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappformac', { version }),
+      linkifyBundledJournal: true,
+    },
+    journalMacos: {
+      route: "/releases/journal-macos",
+      pageTitle: text('site.releases.journalappreleasessolstone'),
+      ogTitle: text('site.releases.journalappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthejournalonmac'),
+      ogUrl: urlFor("/releases/journal-macos"),
+      canonicalUrl: urlFor("/releases/journal-macos"),
+      stream: "journal-macos",
+      heading: text('site.releases.journalappreleases'),
+      intro: text('site.releases.thesearethejournalsownchanges'),
+      primaryLink: { href: "/download/journal", text: text('site.pagedownloadjournal.downloadthejournalappformac') },
+      sourceUrl: "https://github.com/solpbc/solstone-journal/tree/main/platforms/macos",
+      unavailableUrl: "https://github.com/solpbc/solstone-journal/releases",
+      unavailableLabel: text('site.releases.seejournalappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethejournalappformac', { version }),
+      linkifyBundledJournal: true,
+    },
+    linux: {
+      route: "/releases/linux",
+      pageTitle: text('site.releases.linuxappreleasessolstone'),
+      ogTitle: text('site.releases.linuxappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstonelinuxapp'),
+      ogUrl: urlFor("/releases/linux"),
+      canonicalUrl: urlFor("/releases/linux"),
+      stream: "linux",
+      heading: text('site.releases.linuxappreleases'),
+      intro: text('site.releases.thesearethelinuxappsown'),
+      primaryLink: { href: "/install#linux", text: text('site.releases.installthesolstoneappforlinux') },
+      sourceUrl: "https://github.com/solpbc/solstone-linux",
+      unavailableUrl: "https://github.com/solpbc/solstone-linux/releases",
+      unavailableLabel: text('site.releases.seelinuxappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforlinux', { version }),
+      linkifyBundledJournal: true,
+    },
+    windows: {
+      route: "/releases/windows",
+      pageTitle: text('site.releases.windowsappreleasessolstone'),
+      ogTitle: text('site.releases.windowsappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstonewindowsapp'),
+      ogUrl: urlFor("/releases/windows"),
+      canonicalUrl: urlFor("/releases/windows"),
+      stream: "windows",
+      heading: text('site.releases.windowsappreleases'),
+      intro: text('site.releases.thesearethewindowsappsown'),
+      primaryLink: { href: "/download/windows", text: text('site.pagedownloadwindows.downloadthesolstoneappforwindows') },
+      sourceUrl: "https://github.com/solpbc/solstone-windows",
+      unavailableUrl: "https://github.com/solpbc/solstone-windows/releases",
+      unavailableLabel: text('site.releases.seewindowsappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforwindows', { version }),
+      // The Windows client is a pairing client, not a journal host — its notes
+      // never say "updated the bundled solstone journal to X", so keep linkify off.
+      linkifyBundledJournal: false,
+    },
+    android: {
+      route: "/releases/android",
+      pageTitle: text('site.releases.androidappreleasessolstone'),
+      ogTitle: text('site.releases.androidappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstoneandroidapp'),
+      ogUrl: urlFor("/releases/android"),
+      canonicalUrl: urlFor("/releases/android"),
+      stream: "android",
+      heading: text('site.releases.androidappreleases'),
+      introHtml: text('site.releases.introandroid'),
+      // Google Play is the first way in on Android, so the CTA is the store
+      // listing. The signed APK on our own origin stays as the second way in, for
+      // a phone without Google Play, and the intro links its download page.
+      primaryLink: { href: "https://play.google.com/store/apps/details?id=app.solstone.observer.phone", text: text('site.pageinstall.getitongoogleplay'), badge: "google-play" },
+      sourceUrl: "https://github.com/solpbc/solstone-android",
+      unavailableUrl: "https://github.com/solpbc/solstone-android/releases",
+      unavailableLabel: text('site.releases.seeandroidappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforandroid', { version }),
+      // The Android app is a pairing client, not a journal host — keep linkify off.
+      linkifyBundledJournal: false,
+    },
+    wear: {
+      route: "/releases/wear",
+      pageTitle: text('site.releases.wearosappreleasessolstone'),
+      ogTitle: text('site.releases.wearosappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstoneappforx0be66cb8'),
+      ogUrl: urlFor("/releases/wear"),
+      canonicalUrl: urlFor("/releases/wear"),
+      stream: "wear",
+      heading: text('site.releases.wearosappreleases'),
+      introHtml: text('site.releases.introwear'),
+      primaryLink: { href: "/download/android#wear", text: text('site.releases.getthewatchapp') },
+      sourceUrl: "https://github.com/solpbc/solstone-android",
+      unavailableUrl: "https://github.com/solpbc/solstone-android/releases?q=wear-v",
+      unavailableLabel: text('site.releases.seewearosappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforwearos', { version }),
+      linkifyBundledJournal: false,
+    },
+    ios: {
+      route: "/releases/ios",
+      pageTitle: text('site.releases.iphoneappreleasessolstone'),
+      ogTitle: text('site.releases.iphoneappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstoneappon'),
+      ogUrl: urlFor("/releases/ios"),
+      canonicalUrl: urlFor("/releases/ios"),
+      stream: "ios",
+      heading: text('site.releases.iphoneappreleases'),
+      intro: text('site.releases.thesearetheiphoneappsown'),
+      // The App Store is the one public way in on iPhone, so the CTA is the store
+      // listing. TestFlight builds are tagged here too, which is why the intro says
+      // the newest notes can run ahead of the store.
+      primaryLink: { href: "https://apps.apple.com/app/id6776850664", text: text('site.pageinstall.downloadontheappstore'), badge: "app-store" },
+      sourceUrl: "https://github.com/solpbc/solstone-swift",
+      unavailableUrl: "https://github.com/solpbc/solstone-swift/releases",
+      unavailableLabel: text('site.releases.seeiphoneappreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforiphone', { version }),
+      // The iPhone app is a pairing client, not a journal host — keep linkify off.
+      linkifyBundledJournal: false,
+    },
+  };
+}
+
+export const RELEASE_PAGE_CONFIGS = releasePageConfigsFor(SOURCE_LOCALE);
+
+export function releasePageConfig(key, locale = SOURCE_LOCALE, textFor = websiteTextFor) {
+  const configs = releasePageConfigsFor(locale, textFor);
+  return configs[key] ?? configs.journal;
+}
 
 export function parseAppcastItems(xml) {
   if (typeof xml !== "string") return [];
@@ -337,23 +378,24 @@ export function parseAppcastItems(xml) {
   return items;
 }
 
-export function formatReleaseDate(pubDate) {
+export function formatReleaseDate(pubDate, locale = SOURCE_LOCALE, textFor = websiteTextFor) {
   if (!pubDate) return null;
+  const months = monthsFor((id, values) => textFor(locale, id, values));
 
   const match = String(pubDate).match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
-  if (!match) return formatIsoReleaseDate(pubDate);
+  if (!match) return formatIsoReleaseDate(pubDate, months);
 
-  const month = MONTHS[match[2].toLowerCase()];
+  const month = months[match[2].toLowerCase()];
   if (!month) return null;
 
   return `${month} ${Number(match[1])}, ${match[3]}`;
 }
 
-function formatIsoReleaseDate(pubDate) {
+function formatIsoReleaseDate(pubDate, months) {
   const date = new Date(pubDate);
   if (Number.isNaN(date.getTime())) return null;
 
-  const month = Object.values(MONTHS)[date.getUTCMonth()];
+  const month = Object.values(months)[date.getUTCMonth()];
   if (!month) return null;
 
   return `${month} ${date.getUTCDate()}, ${date.getUTCFullYear()}`;
@@ -381,15 +423,6 @@ export function parseGitHubReleaseItems(releases, tagPrefix = null) {
     .filter(Boolean);
 }
 
-// Parse a Keep-a-Changelog CHANGELOG.md (mirrored to the release origin
-// alongside binaries) into the shared item
-// shape. Every historical GitHub release body was already lifted verbatim
-// from one of these sections, so the same downstream renderer (stripped
-// heading -> renderNotesMarkdown) applies unchanged; this function just does
-// the splitting stripReleaseHeading used to do per-item, but over one
-// multi-section file instead of one release body at a time. Sections whose
-// bracket text isn't a bare x.y.z (e.g. "[Unreleased]") are skipped — there
-// is no shipped version to key them by.
 const CHANGELOG_HEADING = /^## \[([^\]]+)\](?:\s*-\s*(\d{4}-\d{2}-\d{2}))?\s*$/;
 
 export function parseChangelogItems(text) {
@@ -426,13 +459,6 @@ export function parseChangelogItems(text) {
   return items;
 }
 
-// Parse a Velopack release feed (releases.win.json) into the shared item shape.
-// The feed is a single { Assets: [...] } array, newest release first, with both a
-// "Full" and a "Delta" asset per version; per-release notes live in NotesMarkdown
-// (omitted/empty when a release was packed without notes), and there is no date
-// field. We keep one row per version (the Full asset), map NotesMarkdown ->
-// description, and — mirroring parseAppcastItems' empty-<description> skip — drop
-// note-less releases so the page never shows a hollow list of bare versions.
 export function parseWinFeedItems(feed) {
   const assets = feed?.Assets;
   if (!Array.isArray(assets)) return [];
@@ -489,23 +515,51 @@ export function renderNotesMarkdown(md, options = {}) {
   return blocks.join("\n");
 }
 
-export function renderReleasesPage(items, config = RELEASE_PAGE_CONFIGS.journal) {
-  const pageConfig = config ?? RELEASE_PAGE_CONFIGS.journal;
+export function renderReleasesPage(items, config = "journal", options = {}) {
+  const locale = options.locale ?? SOURCE_LOCALE;
+  const explicit = Boolean(options.explicit);
+  const packaged = options.packaged ?? PACKAGED_LOCALES;
+  const textFor = options.textFor ?? websiteTextFor;
+  const message = (id, values) => textFor(locale, id, values);
+
+  let pageConfig;
+  if (typeof config === "string") {
+    pageConfig = releasePageConfig(config, locale, textFor);
+  } else if (config && options.locale !== undefined && STREAM_TO_KEY[config.stream]) {
+    pageConfig = releasePageConfig(STREAM_TO_KEY[config.stream], locale, textFor);
+  } else {
+    pageConfig = config ?? releasePageConfig("journal", locale, textFor);
+  }
+
+  const route = pageConfig.route ?? (pageConfig.stream === "journal" ? "/releases" : `/releases/${pageConfig.stream}`);
+  const releasesHref = explicit ? localizedHref("/releases", websiteLocaleSlug(locale)) : "/releases";
   const sectionInner = items.length
-    ? items.map((item) => renderArticle(item, pageConfig)).join("\n")
-    : renderUnavailableBody(pageConfig);
+    ? items.map((item) => renderArticle(item, pageConfig, { locale, textFor, releasesHref })).join("\n")
+    : renderUnavailableBody(pageConfig, message);
   const indentedSection = sectionInner
     .split("\n")
     .map((line) => `            ${line}`)
     .join("\n");
 
+  const template = websiteTemplate(RAW_PAGE_TEMPLATE, message, locale);
+  const filled = fillTemplate(template, pageConfig, locale, message);
+  const finalized = finalizeWebsitePage(filled, {
+    route,
+    locale,
+    explicit,
+    indexable: true,
+    packaged,
+    message,
+  });
+
   // Replacer is a function (not a string) so a `$`-sequence in the rendered
   // notes (e.g. a shell example like `$'…'`) is inserted literally and never
   // interpreted as a `String.replace` special pattern ($&, $', $`, $$).
-  return fillTemplate(PAGE_TEMPLATE, pageConfig).replace(RELEASES_PLACEHOLDER, () => indentedSection);
+  return finalized.replace(RELEASES_PLACEHOLDER, () => indentedSection);
 }
 
-function fillTemplate(template, config) {
+function fillTemplate(template, config, locale, message) {
+  const storeMarks = " " + message('site.releases.storemarks');
   return template
     .replaceAll("{{pageTitle}}", escapeHtml(config.pageTitle))
     .replaceAll("{{metaDescription}}", escapeHtml(config.metaDescription))
@@ -515,8 +569,8 @@ function fillTemplate(template, config) {
     .replaceAll("{{heading}}", escapeHtml(config.heading))
     .replaceAll("{{intro}}", renderIntro(config))
     .replaceAll("{{primaryLink}}", renderPrimaryLink(config.primaryLink))
-    .replaceAll("{{storeMarks}}", config.primaryLink?.badge ? STORE_MARKS : "")
-    .replaceAll("{{streamSwitcher}}", streamSwitcher(config.stream))
+    .replaceAll("{{storeMarks}}", config.primaryLink?.badge ? storeMarks : "")
+    .replaceAll("{{streamSwitcher}}", streamSwitcher(config.stream, locale, message))
     .replaceAll("{{sourceUrl}}", escapeHtml(config.sourceUrl));
 }
 
@@ -531,7 +585,6 @@ const STORE_BADGES = {
   "app-store": { src: "/static/badge-app-store.svg?v=a26fc5b383", width: 144 },
   "google-play": { src: "/static/badge-google-play.png?v=6e629c8fa7", width: 161 },
 };
-const STORE_MARKS = " " + websiteText('site.releases.storemarks');
 
 function renderPrimaryLink(link) {
   if (!link) return "";
@@ -543,7 +596,7 @@ function renderPrimaryLink(link) {
   return `<a href="${escapeHtml(link.href)}" class="btn btn-primary btn-block-sm intro-dl">${escapeHtml(link.text)}</a>`;
 }
 
-function streamSwitcher(currentStream) {
+function streamSwitcher(currentStream, locale, message) {
   const pill = (key, label, href, extraClass = "") => {
     const activeClass = key === currentStream ? " ss-active" : "";
     const suffixClass = extraClass ? " " + extraClass : "";
@@ -557,33 +610,28 @@ function streamSwitcher(currentStream) {
   };
 
   return [
-    websiteTemplate(`<nav class="stream-switch" aria-label="[[i18n:site.releasestreams.releasestreams]]">`),
-    websiteTemplate(`            <span class="ss-lead">[[i18n:site.releasestreams.releasenotesfor]]</span>`),
-    pill("journal", websiteText('site.install.journal'), "/releases", "ss-home"),
-    pill("macos", websiteText('site.releasestreams.macapp'), "/releases/macos"),
-    pill("journal-macos", websiteText('site.install.journalapp'), "/releases/journal-macos"),
-    pill("windows", websiteText('site.releasestreams.windowsapp'), "/releases/windows"),
-    pill("linux", websiteText('site.releasestreams.linuxapp'), "/releases/linux"),
-    pill("android", websiteText('site.releasestreams.androidapp'), "/releases/android"),
-    pill("wear", websiteText('site.releasestreams.wearosapp'), "/releases/wear"),
-    pill("ios", websiteText('site.releasestreams.iphoneapp'), "/releases/ios"),
+    websiteTemplate(`<nav class="stream-switch" aria-label="[[i18n:site.releasestreams.releasestreams]]">`, message, locale),
+    websiteTemplate(`            <span class="ss-lead">[[i18n:site.releasestreams.releasenotesfor]]</span>`, message, locale),
+    pill("journal", message('site.install.journal'), "/releases", "ss-home"),
+    pill("macos", message('site.releasestreams.macapp'), "/releases/macos"),
+    pill("journal-macos", message('site.install.journalapp'), "/releases/journal-macos"),
+    pill("windows", message('site.releasestreams.windowsapp'), "/releases/windows"),
+    pill("linux", message('site.releasestreams.linuxapp'), "/releases/linux"),
+    pill("android", message('site.releasestreams.androidapp'), "/releases/android"),
+    pill("wear", message('site.releasestreams.wearosapp'), "/releases/wear"),
+    pill("ios", message('site.releasestreams.iphoneapp'), "/releases/ios"),
     "</nav>",
   ].join("\n");
 }
 
-// The empty section has two very different meanings and they must not share copy.
-// For a stream with a release history, zero items means the upstream fetch failed —
-// "temporarily unavailable" is right. For a stream that has never cut a release yet,
-// that sentence reads as "we are broken" when the truth is "not yet." A config can
-// override with `emptyBody` to say so plainly.
-function renderUnavailableBody(config) {
+function renderUnavailableBody(config, message) {
   const link = `<a href="${escapeHtml(config.unavailableUrl)}">${escapeHtml(config.unavailableLabel)}</a>`;
   if (config.emptyBody) return `<p>${escapeHtml(config.emptyBody)} ${link}</p>`;
-  return `<p>${websiteText('site.releases.unavailable', { link })}</p>`;
+  return `<p>${message('site.releases.unavailable', { link })}</p>`;
 }
 
-function renderArticle(item, config) {
-  const date = formatReleaseDate(item.pubDate);
+function renderArticle(item, config, { locale, textFor, releasesHref }) {
+  const date = formatReleaseDate(item.pubDate, locale, textFor);
   const lines = [
     '<article class="release">',
     `    <h2 id="v${escapeHtml(item.version)}">${escapeHtml(config.articleTitle(item.version))}</h2>`,
@@ -593,6 +641,7 @@ function renderArticle(item, config) {
 
   const notes = renderNotesMarkdown(item.description, {
     linkifyBundledJournal: config.linkifyBundledJournal,
+    releasesHref,
   });
   if (notes) {
     lines.push(
@@ -639,10 +688,11 @@ function renderInline(text, options = {}) {
     return `<a href="${url}">${linkText}</a>`;
   });
 
+  const releasesHref = options.releasesHref || "/releases";
   const withBundledJournal = options.linkifyBundledJournal
     ? withLinks.replace(
         /\b(updated the bundled solstone journal to )(\d+\.\d+\.\d+)\b/gi,
-        (_match, prefix, version) => `${prefix}<a href="/releases#v${version}">${version}</a>`,
+        (_match, prefix, version) => `${prefix}<a href="${releasesHref}#v${version}">${version}</a>`,
       )
     : withLinks;
 

@@ -3861,3 +3861,5 @@ site.features.agentrecordalt = the journal's agent activity page showing counts 
 site.features.agentrecordcap = every request from a connected agent is logged with how it ended.
 account.portal.english.notice = the terms, privacy policy, and the checkout, cancel and withdraw steps are in English. if you have questions, ask at support.solstone.app.
 site.chrome.english.notice = the privacy policy, and the terms and contract steps in the services portal, are in English. if you have questions, ask at support.solstone.app.
+site.chrome.language = language
+site.chrome.language.auto = browser language

@@ -18,10 +18,19 @@
 // `make dayground` runs the first, `make deploy` runs the second: a deploy never
 // regenerates these files, and refuses to ship a stale copy.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import * as engine from '../account/src/sunarc.js';
 import { installNightSky } from '../account/src/night-sky.js';
 import { installNightLayer } from '../account/src/night-layer.js';
-import { websiteTemplate, websiteText } from '../i18n/website.mjs';
+import {
+  finalizeWebsitePage,
+  PACKAGED_LOCALES,
+  SOURCE_LOCALE,
+  websiteTemplate,
+  websiteText,
+  websiteTextFor,
+} from '../i18n/website.mjs';
 import { renderMarkdown } from './dayground/markdown.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -292,10 +301,10 @@ const f1 = (v) => (Math.round(v * 10) / 10).toFixed(1).replace(/^-0\.0$/, '0.0')
 const f3 = (v) => v.toFixed(3);
 const pt = (p) => `(${f1(p[0])}, ${f1(p[1])})`;
 
-function tables(vec) {
+function tables(vec, message = websiteText) {
   const out = {};
   out['table:geometry'] = [
-    websiteText('site.daygroundtables.framewhsidelogora'),
+    message('site.daygroundtables.framewhsidelogora'),
     '|---|---|---|---|---|---|---|---|---|---|---|---|---|',
     ...vec.geometry.map((v) => {
       const e = v.expect;
@@ -305,26 +314,26 @@ function tables(vec) {
   out['line:path'] = vec.path.filter((v) => v.input.t > 0 && v.input.t < 1 && v.input.t !== 0.5)
     .map((v) => `t = ${v.input.t} → ${pt(v.expect.position)}`).join(' · ');
   const d19 = vec.sunTimes[0].expect;
-  out['line:denver19'] = websiteText('site.daygroundtables.dawnanddusk', { rise: d19.riseClock, set: d19.setClock, dawn: hmOf(d19.rise - 30), dusk: hmOf(d19.set + 30) });
+  out['line:denver19'] = message('site.daygroundtables.dawnanddusk', { rise: d19.riseClock, set: d19.setClock, dawn: hmOf(d19.rise - 30), dusk: hmOf(d19.set + 30) });
   out['table:day'] = [
-    websiteText('site.daygroundtables.clocktnightenv'),
+    message('site.daygroundtables.clocktnightenv'),
     '|---|---|---|---|',
     ...vec.day.map((v) => `| ${v.input.clock} | ${f3(v.expect.t)} | ${v.expect.night.toFixed(2)} | ${f3(v.expect.env)} |`),
   ].join('\n');
   const d23 = vec.sunTimes[1].expect;
   const nightRow = vec.nightSky.expect;
-  out['line:denver23'] = websiteText('site.daygroundtables.solarmidnight', { rise: d23.riseClock, set: d23.setClock, midnight: nightRow.solarMidnightClock });
+  out['line:denver23'] = message('site.daygroundtables.solarmidnight', { rise: d23.riseClock, set: d23.setClock, midnight: nightRow.solarMidnightClock });
   const rows = [];
   for (let i = 0; i < vec.frames.length; i += 2) {
     const L = vec.frames[i], D = vec.frames[i + 1];
     const glow = (v) => v.expect.twilight
       ? `${pt(v.expect.twilight.position)} · ${f3(v.expect.twilight.alpha)} \`${v.expect.twilight.color}\``
-      : websiteText('site.featuresdevices.none');
+      : message('site.featuresdevices.none');
     const corner = L.expect.twilight ? `${f3(L.expect.twilight.cornerAlpha)} · ${f3(D.expect.twilight.cornerAlpha)}` : '0';
     rows.push(`| ${L.input.clock} | \`${L.expect.ground}\` · \`${D.expect.ground}\` | ${f3(L.expect.sunOpacity)} · ${f3(D.expect.sunOpacity)} | ${f3(L.expect.w)} · ${L.expect.phase} | ${glow(L)} | ${glow(D)} | ${corner} |`);
   }
   out['table:frames'] = [
-    websiteText('site.daygroundtables.clockgroundlightdarklogoopacitylight'),
+    message('site.daygroundtables.clockgroundlightdarklogoopacitylight'),
     '|---|---|---|---|---|---|---|',
     ...rows,
   ].join('\n');
@@ -334,8 +343,8 @@ function tables(vec) {
 }
 const hmOf = (m) => hm(m);
 
-export function fillSource(src, vec) {
-  const t = tables(vec);
+export function fillSource(src, vec, message = websiteText) {
+  const t = tables(vec, message);
   return src.replace(/\{\{([a-z]+:[A-Za-z0-9]+)\}\}/g, (all, key) => {
     if (!(key in t)) throw new Error(`unknown slot ${all}`);
     return t[key];
@@ -366,22 +375,59 @@ export function buildPage(page, secs) {
   return out;
 }
 
-export async function buildAll() {
+export function buildDaygroundPage({
+  locale = SOURCE_LOCALE,
+  explicit = false,
+  packaged = PACKAGED_LOCALES,
+  textFor = websiteTextFor,
+  vec,
+}) {
+  const message = (id, values) => textFor(locale, id, values);
+  const filled = fillSource(
+    websiteTemplate(read('scripts/dayground/dayground.src.md'), message, locale),
+    vec,
+    message,
+  );
+  const secs = sections(filled);
+  delete secs.title;
+  const html = buildPage(
+    websiteTemplate(read('i18n/pages/brand/dayground.html'), message, locale),
+    secs,
+  );
+  return finalizeWebsitePage(html, {
+    route: '/brand/dayground',
+    locale,
+    explicit,
+    indexable: true,
+    packaged,
+    message,
+  });
+}
+
+export async function buildAll({
+  locale = SOURCE_LOCALE,
+  explicit = false,
+  packaged = PACKAGED_LOCALES,
+  textFor = websiteTextFor,
+} = {}) {
   const source = buildModule();
   const mod = await importModule(source);
   const vec = buildVectors(mod);
-  const filled = fillSource(websiteTemplate(read('scripts/dayground/dayground.src.md')), vec);
-  const secs = sections(filled);
-  delete secs.title;
+  const englishMessage = (id, values) => textFor(SOURCE_LOCALE, id, values);
+  const filledEnglish = fillSource(
+    websiteTemplate(read('scripts/dayground/dayground.src.md'), englishMessage, SOURCE_LOCALE),
+    vec,
+    englishMessage,
+  );
   return {
     [OUT.module]: source,
     [OUT.vectors]: JSON.stringify(vec, null, 2) + '\n',
-    [OUT.markdown]: buildMarkdown(filled),
-    [OUT.page]: buildPage(websiteTemplate(read('i18n/pages/brand/dayground.html')), secs),
+    [OUT.markdown]: buildMarkdown(filledEnglish),
+    [OUT.page]: buildDaygroundPage({ locale, explicit, packaged, textFor, vec }),
   };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const check = process.argv.includes('--check');
   const files = await buildAll();
   const stale = [];

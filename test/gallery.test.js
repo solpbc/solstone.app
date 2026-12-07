@@ -85,7 +85,10 @@ test("/gallery and every hosted gallery HTML item load nothing from another orig
       ...html.matchAll(/<(?:script|img|iframe|source|video|audio)\b[^>]*\bsrc="([^"]+)"/gi),
       ...html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/gi),
     ]
-      .filter((m) => !/rel="canonical"/i.test(m[0]))
+      .filter((m) => (
+        !/rel="canonical"/i.test(m[0]) &&
+        !(/\brel="alternate"/i.test(m[0]) && /\bhreflang="[A-Za-z0-9-]+"/i.test(m[0]) && /\bhref="https:\/\/solstone\.app\//i.test(m[0]))
+      ))
       .map((m) => m[1]);
     for (const url of loads) {
       assert.ok(!/^(https?:)?\/\//.test(url), `${rel} loads external asset ${url}`);
