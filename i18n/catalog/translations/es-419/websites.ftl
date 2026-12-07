@@ -3848,9 +3848,9 @@ site.chrome.tech = tecnología
 
 site.tech.title = cómo funciona { $slot-1 } · { $slot-2 }
 
-site.tech.description = cómo funciona { $slot-1 }: comprobantes interactivos de custodia, instrumentos de percepción local y el rastro completo de un momento del diario de demostración público de William Shakespeare.
+site.tech.description = cómo funciona { $slot-1 }: pruebas interactivas de custodia, instrumentos de percepción local y el rastro completo de un momento del diario de demostración público de William Shakespeare.
 
-site.llmstxt.techhttpssolstoneapptechhowsolstone = [Tecnología]({ $slot-1 } cómo funciona { $slot-2 }: comprobantes interactivos de custodia, instrumentos de percepción local y el rastro completo de un momento del diario de demostración público de William Shakespeare
+site.llmstxt.techhttpssolstoneapptechhowsolstone = [Tecnología]({ $slot-1 } cómo funciona { $slot-2 }: pruebas interactivas de custodia, instrumentos de percepción local y el rastro completo de un momento del diario de demostración público de William Shakespeare
 
 site.brandstickers.appiconalt = la calcomanía del ícono de la app de { $slot-1 }: el logo sobre un squircle crema
 
