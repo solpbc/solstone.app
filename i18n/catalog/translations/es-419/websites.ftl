@@ -3084,7 +3084,7 @@ site.pageindex.pairanagentwithacodefrom = vincula un agente con un código de la
 
 site.pageindex.privatenetwork20yr = red privada { $slot-1 }$20/yr{ $slot-2 }
 
-site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Corporación de beneficio público dedicada a la autodeterminación digital
+site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation dedicada a la autodeterminación digital
 
 site.pageindex.reachyourjournalfromyourphonefrom = conecta con tu diario desde tu teléfono, desde cualquier lugar.
 
@@ -4629,4 +4629,5 @@ site.pagegallery.showall = mostrar las
 site.pagegallery.showing = mostrando
 
 site.pagegallery.title = creado a partir de un diario | solstone
+
 site.chrome.english.notice = la política de privacidad, así como los términos y los pasos del contrato en el portal de servicios, están en inglés. si tienes preguntas, consulta en support.solstone.app.
