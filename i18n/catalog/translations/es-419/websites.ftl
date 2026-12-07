@@ -2684,7 +2684,7 @@ site.join.title = invitación para compartir recuerdos · solstone
 
 site.llms.docs = Documentación
 
-site.llms.optional = Opcional
+site.llms.optional = Optional
 
 site.llms.theprojectismaintainedbysolpbc = el proyecto lo mantiene { $slot-1 } ({ $slot-2 } una corporación de beneficio público de colorado. los convenios sobre datos en sus artículos de incorporación no se pueden enmendar sin la firma personal del fundador, y después del fundador el lenguaje solo puede volverse más fuerte, nunca más débil. cualquier adquisición es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y a asumir convenios no menos protectores que el artículo 8. el código es código abierto.
 
