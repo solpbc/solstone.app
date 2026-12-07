@@ -2322,3 +2322,4 @@ account.transparency.yoursupportpage = deiner Support-Seite
 account.transparency.yoursupportrequestsareheldbythesupportservicew = deine Supportanfragen verwahrt der Support-Dienst, den { $slot-1 } separat betreibt. du findest sie auf
 
 account.withdrawal.back = zurück
+account.portal.english.notice = die Nutzungsbedingungen, die Datenschutzerklärung sowie die Schritte für Kasse, Kündigung und Widerruf sind auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.

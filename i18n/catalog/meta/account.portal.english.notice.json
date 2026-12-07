@@ -1,0 +1,16 @@
+{
+  "description": "One-line notice shown only in non-English locales in the services portal footer and at the top of contract-path pages.",
+  "context": "Services portal footer, sign-in assent, Terms, billing, withdrawal, cancel-contract, and service pages, rendered only when locale is not en-US. Do not summarize any term; keep support.solstone.app verbatim.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 210,
+  "source_revision": "e2aaaa9831b9000ae65742cd473c8dca09304980c4b50a4dba3df912410f3cca",
+  "risk": "consent",
+  "auto_merge": false
+}

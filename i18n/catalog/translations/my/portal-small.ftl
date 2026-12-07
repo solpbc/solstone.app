@@ -2317,3 +2317,4 @@ account.transparency.yoursupportpage = ပံ့ပိုးကူညီမှ�
 account.transparency.yoursupportrequestsareheldbythesupportservicew = အကူအညီတောင်းဆိုချက်များကို { $slot-1 } သီးခြား လည်ပတ်ပေးသည့် ပံ့ပိုးကူညီမှု ဝန်ဆောင်မှုက သိမ်းထားသည်။ ပြသထားသည့် နေရာမှာ
 
 account.withdrawal.back = နောက်သို့
+account.portal.english.notice = စည်းကမ်းချက်များ၊ ကိုယ်ရေးကိုယ်တာ လုံခြုံမှု မူဝါဒနှင့် ငွေရှင်းခြင်း၊ စာရင်းသွင်းမှု ပယ်ဖျက်ခြင်း၊ စာချုပ်မှ နုတ်ထွက်ခြင်း အဆင့်များသည် အင်္ဂလိပ်ဘာသာဖြင့် ဖြစ်သည်။ မေးစရာရှိပါက support.solstone.app တွင် မေးပါ။

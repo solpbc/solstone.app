@@ -3298,6 +3298,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.chrome.english.notice": {
+    resourceKey: "m736974652e6368726f6d652e656e676c6973682e6e6f74696365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.chrome.footer": {
     resourceKey: "m736974652e6368726f6d652e666f6f746572",
     formatIntent: "text",

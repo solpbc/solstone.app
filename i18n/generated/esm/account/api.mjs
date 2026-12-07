@@ -2949,6 +2949,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.portal.english.notice": {
+    resourceKey: "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f74696365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.portal.entercodesentyourverifiedemailaddress": {
     resourceKey: "m6163636f756e742e706f7274616c2e656e746572636f646573656e74796f75727665726966696564656d61696c61646472657373",
     formatIntent: "text",

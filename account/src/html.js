@@ -1,4 +1,4 @@
-import { attrText, countText, htmlLang, htmlText, scriptText, t, termsText } from '../../i18n/account.mjs';
+import { accountLocale, attrText, countText, htmlLang, htmlText, scriptText, t, termsText } from '../../i18n/account.mjs';
 
 // Page renderers for the served portal.css design system and same-origin brand assets.
 
@@ -57,9 +57,17 @@ function brandbar() {
 // the hold is open, the export carve-out (getValidSession). Portal links that
 // need an ordinary session would sign the owner out on arrival, so deletion
 // pages leave out the footer links to /transparency and /support.
+function portalEnglishNotice(style = 'margin:0 0 16px') {
+  if (accountLocale() === 'en-US') return '';
+  return `\n<p class="disclosure english-notice" style="${style}">${htmlText('account.portal.english.notice')}</p>`;
+}
+
 function footer({ deletionActive = false } = {}) {
   const portalLinks = deletionActive ? '' : '<a href="/transparency">' + htmlText('account.deletion.datatransparency') + '</a><a href="/support">' + htmlText('account.portal.support') + '</a>';
-  return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a></footer>`;
+  const notice = accountLocale() === 'en-US'
+    ? ''
+    : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${htmlText('account.portal.english.notice')}</p>`;
+  return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${notice}</footer>`;
 }
 
 // `deletion` is display context from loadDeletionMenuContext: present only while
@@ -167,7 +175,7 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
   </form>
 </div>
 <p class="disclosure">${htmlText('account.signin.noanalyticsandnotrackingthisis')}</p>
-<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>
+<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${portalEnglishNotice('margin-top:10px')}
 <p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
     afterMain: `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>${SUPPORT_DRAFT_JS}</script><script>${LANDING_JS}</script>`,
@@ -962,7 +970,7 @@ ${flashes}
 <div class="pagehead">
   <h1>${htmlText('account.services.privatenetwork2')}</h1>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
-</div>
+</div>${portalEnglishNotice()}
 ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.privatenetwork2'))}`,
   });
   const turnOff = cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.turnoff'), buttonClass: 'btn danger', action: '/billing/cancel' });
@@ -1206,7 +1214,7 @@ ${restoreCheckout ? '<p class="notice">' + htmlText('account.services.ifyoureres
   <h1>${htmlText('account.services.encryptedbackup3')}</h1>
   <p class="meta">${htmlText('account.services.operatedbysolpbc')}</p>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
-</div>
+</div>${portalEnglishNotice()}
 ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.encryptedbackup3'))}`,
   });
 
@@ -1620,7 +1628,7 @@ ${updateNotice}
   <h1>solstone.me</h1>
   <p class="meta">${htmlText('account.services.operatedbysolpbc')}</p>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
-</div>
+</div>${portalEnglishNotice()}
 ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 'solstone.me')}`,
   });
 
@@ -1715,7 +1723,7 @@ ${flashes}
   <h1>${htmlText('account.services.confidentialprocessing2')}</h1>
   ${onSale ? '<p class="meta">' + htmlText('account.services.operatedbysolpbc') + '</p>' : ''}
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
-</div>
+</div>${portalEnglishNotice()}
 ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.confidentialprocessing2'))}`,
   });
 
@@ -1929,7 +1937,7 @@ export function renderBilling({ entries, hasCustomer, csrf, flash = {}, menu, no
 ${flashes.map((message) => `<p class="notice">${esc(message)}</p>`).join('')}
 <div class="pagehead">
   <h1>${htmlText('account.billing.billing')}</h1>
-</div>
+</div>${portalEnglishNotice()}
 <p class="intro">${htmlText('account.billing.servicesyoupaysolpbcforwhat')}</p>
 ${list}
 ${manage}${cancelLink}`,
@@ -3135,7 +3143,7 @@ export function renderServicesTerms() {
     title,
     mainClass: 'terms',
     body: `${brandbar()}
-<h1>${esc(title)}</h1>
+<h1>${esc(title)}</h1>${portalEnglishNotice('margin:10px 0 18px')}
 <p class="meta"><em>${esc(t('account.terms.effectivenovember102026solpbcacoloradopublicbe'))}</em></p>
 <p>${termsText('account.terms.thesetermscover1servicessolstoneapp2theplaceyo', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p class="terms-box"><strong>${esc(t('account.terms.paidservicesrenewautomaticallyasubscriptionren'))}</strong></p>
@@ -3571,7 +3579,7 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
 <a class="back" href="${escAttr(def.path)}">${BACK_SVG} ${htmlText('account.withdrawal.back')}</a>
 <div class="pagehead">
   <h1>${esc(title)}</h1>
-</div>
+</div>${portalEnglishNotice()}
 ${content}`,
   });
   const retention = def.service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : '';
@@ -3722,7 +3730,7 @@ ${back}
 ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
 <div class="pagehead">
   <h1>${esc(title)}</h1>
-</div>
+</div>${portalEnglishNotice()}
 ${content}`,
   });
 }

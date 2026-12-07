@@ -55,12 +55,25 @@ export function websiteText(id, values = {}) {
   });
 }
 
-export function websiteTemplate(source, message = websiteText) {
+function escapeHtml(text) {
+  return text.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+}
+
+export function websiteTemplate(source, message = websiteText, activeLocale = locale) {
   let rendered = source.replace(/\[\[i18n:([a-z0-9.-]+)\]\]/g, (_, id) => (
-    websiteTemplate(message(id), message)
+    websiteTemplate(message(id), message, activeLocale)
   ));
-  if (locale !== SOURCE_LOCALE && rendered.includes('<html lang="en">')) {
-    rendered = rendered.replace('<html lang="en">', `<html lang="${websiteHtmlLang()}">`);
+  if (activeLocale !== SOURCE_LOCALE) {
+    if (rendered.includes('<html lang="en">')) {
+      rendered = rendered.replace('<html lang="en">', `<html lang="${escapeHtml(activeLocale)}">`);
+    }
+    if (rendered.includes('</footer>') && !rendered.includes('footer-english-notice')) {
+      const notice = escapeHtml(message('site.chrome.english.notice'));
+      rendered = rendered.replace(
+        '</footer>',
+        `<p class="footer-english-notice" style="margin:10px 0 0;font-size:0.84rem">${notice}</p></footer>`,
+      );
+    }
   }
   return rendered;
 }

@@ -2317,3 +2317,4 @@ account.transparency.yoursupportpage = หน้าช่วยเหลือ�
 account.transparency.yoursupportrequestsareheldbythesupportservicew = บริการช่วยเหลือที่ { $slot-1 } ดำเนินการแยกต่างหากจะเก็บคำขอความช่วยเหลือของคุณไว้ และแสดงที่
 
 account.withdrawal.back = ย้อนกลับ
+account.portal.english.notice = ข้อกำหนด นโยบายความเป็นส่วนตัว และขั้นตอนการชำระเงิน การยกเลิกการสมัครสมาชิก และการถอนตัวจากสัญญาเป็นภาษาอังกฤษ หากคุณมีคำถาม ถามได้ที่ support.solstone.app

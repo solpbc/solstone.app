@@ -2322,3 +2322,4 @@ account.transparency.yoursupportpage = आपका सहायता पेज
 account.transparency.yoursupportrequestsareheldbythesupportservicew = आपके सहायता अनुरोध सहायता सेवा के पास रखे जाते हैं। { $slot-1 } वह सेवा अलग से चलाता है। अनुरोध यहाँ दिखते हैं:
 
 account.withdrawal.back = वापस
+account.portal.english.notice = शर्तें, निजता नीति और भुगतान, सदस्यता रद्द करने व सेवा से हटने के चरण अंग्रेज़ी में हैं। अगर आपका कोई सवाल हो, तो support.solstone.app पर पूछें।

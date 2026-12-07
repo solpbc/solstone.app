@@ -4629,3 +4629,4 @@ site.features.agentrecordpeek = sieh es in einem Journal: das Agenten-Aktivität
 site.features.agentrecordalt = die Agenten-Aktivitätsseite des Journals mit der Anzahl gespeicherter und ausgelieferter Anfragen sowie einer Liste der { $slot-1 }-Anfragen
 
 site.features.agentrecordcap = jede Anfrage eines verbundenen Agenten wird mit ihrem Ausgang protokolliert.
+site.chrome.english.notice = die Datenschutzerklärung sowie die Nutzungsbedingungen und die Vertragsschritte im Diensteportal sind auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.

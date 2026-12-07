@@ -4629,3 +4629,4 @@ site.worker.macbothjournal = జర్నల్ యాప్ { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, మరియు
+site.chrome.english.notice = గోప్యతా విధానం, అలాగే సేవల పోర్టల్‌లోని నిబంధనలు మరియు ఒప్పంద దశలు ఇంగ్లీష్‌లో ఉన్నాయి. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.

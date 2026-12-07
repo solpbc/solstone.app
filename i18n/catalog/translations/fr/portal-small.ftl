@@ -2327,3 +2327,4 @@ account.transparency.yoursupportpage = ta page d’assistance
 account.transparency.yoursupportrequestsareheldbythesupportservicew = tes demandes d’assistance sont détenues par le service d’assistance, que { $slot-1 } exploite séparément, et apparaissent sur
 
 account.withdrawal.back = retour
+account.portal.english.notice = les conditions, la politique de confidentialité et les étapes de paiement, de résiliation et de rétractation sont en anglais. si tu as des questions, pose-les sur support.solstone.app.

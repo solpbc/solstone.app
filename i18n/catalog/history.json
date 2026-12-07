@@ -6986,6 +6986,18 @@
       "selector": null
     },
     {
+      "id": "account.portal.english.notice",
+      "resource": "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f74696365",
+      "namespace": "account.portal.english",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.portal.entercodesentyourverifiedemailaddress",
       "resource": "m6163636f756e742e706f7274616c2e656e746572636f646573656e74796f75727665726966696564656d61696c61646472657373",
       "namespace": "account.portal",
@@ -32854,6 +32866,18 @@
           "value": "</a>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.chrome.english.notice",
+      "resource": "m736974652e6368726f6d652e656e676c6973682e6e6f74696365",
+      "namespace": "site.chrome.english",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {

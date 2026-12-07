@@ -3859,3 +3859,5 @@ site.features.agentrecordbody = your journal records what each connected agent a
 site.features.agentrecordpeek = see it in a journal: the agent activity record showing requests and how each ended
 site.features.agentrecordalt = the journal's agent activity page showing counts of stored and served requests and a list of { $slot-1 } requests
 site.features.agentrecordcap = every request from a connected agent is logged with how it ended.
+account.portal.english.notice = the terms, privacy policy, and the checkout, cancel and withdraw steps are in English. if you have questions, ask at support.solstone.app.
+site.chrome.english.notice = the privacy policy, and the terms and contract steps in the services portal, are in English. if you have questions, ask at support.solstone.app.
