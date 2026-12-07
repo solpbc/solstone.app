@@ -3884,7 +3884,7 @@ site.pageindex.pairanagentwithacodefrom = మీ జర్నల్ ఏజెం
 
 site.pageindex.privatenetwork20yr = ప్రైవేట్ నెట్‌వర్క్ { $slot-1 }$20/yr{ $slot-2 }
 
-site.pageindex.publicbenefitcorporationdedicatedtodigitalself = డిజిటల్ స్వీయ-నిర్ణయానికి అంకితమైన పబ్లిక్ బెనిఫిట్ కార్పొరేషన్
+site.pageindex.publicbenefitcorporationdedicatedtodigitalself = డిజిటల్ స్వీయ-నిర్ణయానికి అంకితమైన public benefit corporation
 
 site.pageindex.reachyourjournalfromyourphonefrom = మీ ఫోన్ నుండి, ఎక్కడి నుండైనా, మీ జర్నల్‌తో కనెక్ట్ అవ్వండి.
 
@@ -4629,4 +4629,5 @@ site.worker.macbothjournal = జర్నల్ యాప్ { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, మరియు
+
 site.chrome.english.notice = గోప్యతా విధానం, అలాగే సేవల పోర్టల్‌లోని నిబంధనలు మరియు ఒప్పంద దశలు ఇంగ్లీష్‌లో ఉన్నాయి. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.
