@@ -3884,7 +3884,7 @@ site.pageindex.pairanagentwithacodefrom = abbina un agente con un codice dall'ap
 
 site.pageindex.privatenetwork20yr = rete privata { $slot-1 }$20/anno{ $slot-2 }
 
-site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Società benefit dedicata all'autodeterminazione digitale
+site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation dedicata all'autodeterminazione digitale
 
 site.pageindex.reachyourjournalfromyourphonefrom = connettiti al tuo diario dal tuo telefono, da ovunque.
 
@@ -4629,4 +4629,5 @@ site.worker.macbothjournal = app del diario { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, e
+
 site.chrome.english.notice = l'informativa sulla privacy, e i termini e i passaggi del contratto nel portale dei servizi, sono in inglese. se hai domande, chiedi su support.solstone.app.
