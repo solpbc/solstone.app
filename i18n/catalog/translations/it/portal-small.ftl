@@ -552,9 +552,9 @@ account.portal.all = tutti i
 
 account.portal.arein = sono nel
 
-account.portal.article8ofourarticlesofincorporation = Articolo 8 del nostro atto costitutivo
+account.portal.article8ofourarticlesofincorporation = Article 8 dei nostri articles of incorporation
 
-account.portal.articleiiiofthebylaws = Articolo III dello statuto
+account.portal.articleiiiofthebylaws = Article III dei bylaws
 
 account.portal.asoffturn = come disattivo, attiva
 
@@ -752,7 +752,7 @@ account.portal.renewsonat = si rinnova il { $date } a { $price }, { $tax } ·{ $
 
 account.portal.requestistiedyoursignin = la richiesta è legata al tuo accesso
 
-account.portal.restated20260501and = (riformulato il 2026-05-01) e
+account.portal.restated20260501and = (riformulati il 2026-05-01) e
 
 account.portal.sayswhoelsecanseethemthereandwhy = dice chi altro può vederli lì, e perché.
 

@@ -550,9 +550,9 @@ account.portal.all = మొత్తం
 
 account.portal.arein = నమోదులూ ఇక్కడ ఉన్నాయి:
 
-account.portal.article8ofourarticlesofincorporation = Article 8 of our articles of incorporation
+account.portal.article8ofourarticlesofincorporation = మా articles of incorporation లోని Article 8
 
-account.portal.articleiiiofthebylaws = Article III of the bylaws
+account.portal.articleiiiofthebylaws = bylaws లోని Article III
 
 account.portal.asoffturn = ఆఫ్‌లో ఉన్నట్టు చూపిస్తే,
 
@@ -681,7 +681,7 @@ account.portal.newest = చూపుతున్నవి
 
 account.portal.no = కాదు
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = no analytics, no behavioral data, no third-party tracking: that isn't a promise, it's a structural commitment under
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = అనలిటిక్స్ లేవు, ప్రవర్తనా డేటా లేదు, మూడవ పక్షం ట్రాకింగ్ లేదు: ఇది వాగ్దానం కాదు, ఒక నిర్మాణాత్మక నిబద్ధత — దీనికి ఆధారం
 
 account.portal.noticeversion = నోటీసు వెర్షన్
 
@@ -747,7 +747,7 @@ account.portal.renewsonat = { $date } న { $price } ధరకు రెన్�
 
 account.portal.requestistiedyoursignin = ఈ అభ్యర్థన మీ సైన్-ఇన్‌కు ముడిపడి ఉంది
 
-account.portal.restated20260501and = (restated 2026-05-01) and
+account.portal.restated20260501and = (2026-05-01 పునఃకథితం) మరియు
 
 account.portal.sayswhoelsecanseethemthereandwhy = ఆ వివరాలు అక్కడ ఇంకెవరు చూడగలరో, ఎందుకో చెబుతుంది.
 

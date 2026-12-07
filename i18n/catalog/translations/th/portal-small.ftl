@@ -1006,7 +1006,7 @@ account.portal.renewsonat = ต่ออายุวันที่ { $date } �
 
 account.portal.requestistiedyoursignin = คำขอนี้ผูกกับข้อมูลการลงชื่อเข้าใช้ของคุณ
 
-account.portal.restated20260501and = (restated 2026-05-01) and
+account.portal.restated20260501and = (ฉบับจัดทำใหม่เมื่อ 2026-05-01) และ
 
 account.portal.sayswhoelsecanseethemthereandwhy = ระบุว่าใครอีกบ้างที่เห็นข้อมูลเหล่านั้นได้และเพราะอะไร
 

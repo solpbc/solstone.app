@@ -108,7 +108,7 @@ site.brand.notsurejustasktheresa = ¿no lo tienes claro? solo pregunta. hay un f
 
 site.brand.onelogoacrosstheecosystemthesolstone = un logo para todo el ecosistema — el logo de { $slot-1 } en toda su extensión, todo en naranja sol { $slot-2 }#E8913A{ $slot-3 }. usa de preferencia la versión con esquinas redondeadas (como el ícono de la app instalada). el cuadrado de borde a borde es el original para iOS, y la variante transparente con centro crema de mosaico es para { $slot-4 } { $slot-5 } { $slot-6 }.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un párrafo{ $slot-2 }{ $slot-3 } es una plataforma de diario personal. la app de { $slot-4 } recibe lo que compartes con ella, y todo va a tu diario. de ahí surgen capacidades que nadie tiene por su cuenta: un grafo de conocimiento de cada persona y cada proyecto de tu vida, y búsqueda en todo. recuerdo automático ambiental, para que puedas estar presente por completo. tu diario es siempre privado, solo tuyo. { $slot-5 } es la empresa que está detrás, una corporación de beneficio público con convenios legales que hacen cumplir la privacidad de los datos y el control del propietario. código abierto, autoalojado, y servicios opcionales en los que puedes confiar.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un párrafo{ $slot-2 }{ $slot-3 } es una plataforma de diario personal. la app de { $slot-4 } recibe lo que compartes con ella, y todo va a tu diario. de ahí surgen capacidades que nadie tiene por su cuenta: un grafo de conocimiento de cada persona y cada proyecto de tu vida, y búsqueda en todo. recuerdo automático ambiental, para que puedas estar presente por completo. tu diario es siempre privado, solo tuyo. { $slot-5 } es la empresa que está detrás, una public benefit corporation (forma societaria en Colorado) con convenios legales que hacen cumplir la privacidad de los datos y el control del propietario. código abierto, autoalojado, y servicios opcionales en los que puedes confiar.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }una oración{ $slot-2 }tus recuerdos se guardan solos, en segundo plano, para que puedas estar plenamente presente.
 
@@ -2686,7 +2686,7 @@ site.llms.docs = Documentación
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = el proyecto lo mantiene { $slot-1 } ({ $slot-2 } una corporación de beneficio público de colorado. los convenios sobre datos en sus artículos de incorporación no se pueden enmendar sin la firma personal del fundador, y después del fundador el lenguaje solo puede volverse más fuerte, nunca más débil. cualquier adquisición es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y a asumir convenios no menos protectores que el artículo 8. el código es código abierto.
+site.llms.theprojectismaintainedbysolpbc = el proyecto lo mantiene { $slot-1 } ({ $slot-2 } una public benefit corporation de colorado (forma societaria estadounidense). los convenios sobre datos en sus articles of incorporation (documento constitutivo societario) no se pueden enmendar sin la firma personal del fundador, y después del fundador el lenguaje solo puede volverse más fuerte, nunca más débil. cualquier adquisición es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y a asumir convenios no menos protectores que article 8. el código es código abierto.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = tu diario guarda transcripciones, personas y proyectos, reuniones, un grafo de conocimiento y percepciones diarias. es una carpeta de directorios con fecha. tu diario tiene búsqueda de texto completo, navegación por las transcripciones y vistas de calendario.
 
@@ -3094,7 +3094,7 @@ site.pageindex.searchacrossallofit = buscar en todo
 
 site.pageindex.seetheservices = ver los servicios →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } no puede vender ni licenciar tus datos, ni siquiera anonimizados o agregados, y no puede usarlos para publicidad dirigida ni para perfiles de comportamiento. eso está escrito en nuestros { $slot-2 }artículos de incorporación{ $slot-3 }, y no se puede enmendar sin la firma personal de nuestro fundador, jeremie miller. después de él, el lenguaje solo puede volverse más fuerte, nunca más débil.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } no puede vender ni licenciar tus datos, ni siquiera anonimizados o agregados, y no puede usarlos para publicidad dirigida ni para perfiles de comportamiento. eso está escrito en nuestros { $slot-2 }articles of incorporation{ $slot-3 } (documento constitutivo de sol pbc en Colorado), y no se puede enmendar sin la firma personal de nuestro fundador, jeremie miller. después de él, el lenguaje solo puede volverse más fuerte, nunca más débil.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } opera algunos servicios que puedes usar si quieres. cada uno tiene una forma gratuita de hacerlo por tu cuenta, que apoyamos por completo, no hay atadura, y nunca tienes que pagarnos.
 
@@ -3754,7 +3754,7 @@ site.skill.instructions = instrucciones
 
 site.skill.quickreference = referencia rápida
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } es una corporación de beneficio público. los convenios sobre datos en sus artículos de incorporación no se pueden enmendar sin la firma personal del fundador, y después del fundador el lenguaje solo puede volverse más fuerte, nunca más débil. cualquier adquisición es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y a asumir convenios no menos protectores que el artículo 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } es una public benefit corporation (forma societaria en Colorado). los convenios sobre datos en sus articles of incorporation (documento constitutivo societario) no se pueden enmendar sin la firma personal del fundador, y después del fundador el lenguaje solo puede volverse más fuerte, nunca más débil. cualquier adquisición es condicional: el sucesor tiene que estar legalmente obligado a preservar un propósito de beneficio sustancialmente equivalente y a asumir convenios no menos protectores que article 8.
 
 site.skill.solstoneinstallation = instalación de { $slot-1 }
 
@@ -4122,7 +4122,7 @@ site.home.r6check = tú eliges el agente y lo que puede ver. lo que lee va al se
 
 site.home.r6true = nada lee tu diario a menos que lo conectes. un agente que conectas ve solo lo que permites y no puede cambiar ni eliminar lo que hay en tu diario.
 
-site.home.r7check = está en nuestros { $slot-1 }artículos de incorporación{ $slot-2 }. no se puede enmendar sin la firma personal de nuestro fundador, jeremie miller, y después de él el lenguaje solo puede volverse más fuerte, nunca más débil.
+site.home.r7check = está en nuestros { $slot-1 }articles of incorporation{ $slot-2 } (documento constitutivo de sol pbc en Colorado). no se puede enmendar sin la firma personal de nuestro fundador, jeremie miller, y después de él el lenguaje solo puede volverse más fuerte, nunca más débil.
 
 site.home.r7true = { $slot-1 } no puede vender ni licenciar tus datos, ni siquiera anonimizados o agregados.
 

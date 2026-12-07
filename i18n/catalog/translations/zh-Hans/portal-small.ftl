@@ -940,7 +940,7 @@ account.portal.newest = 最新的
 
 account.portal.no = 否
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = no analytics, no behavioral data, no third-party tracking: that isn't a promise, it's a structural commitment under
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 不做访问统计，没有行为数据，没有第三方追踪：这不是许诺，而是结构性约束，依据
 
 account.portal.noticeversion = 通知版本
 

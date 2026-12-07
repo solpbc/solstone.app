@@ -3108,7 +3108,7 @@ site.llms.docs = दस्तावेज़
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = the project is maintained by { $slot-1 } ({ $slot-2 } a colorado public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8. the code is open source.
+site.llms.theprojectismaintainedbysolpbc = प्रोजेक्ट की देखरेख { $slot-1 } ({ $slot-2 } colorado की एक public benefit corporation (Colorado का कॉरपोरेट रूप) करती है। उसके articles of incorporation (कंपनी के निगमन दस्तावेज़) में डेटा से जुड़ी बाध्यकारी शर्तें संस्थापक के व्यक्तिगत हस्ताक्षर के बिना नहीं बदली जा सकतीं, और संस्थापक के बाद शर्तों की भाषा सिर्फ़ मज़बूत हो सकती है, कभी कमज़ोर नहीं। हर अधिग्रहण सशर्त है: उत्तराधिकारी को सारभूत रूप से समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी रूप से बाध्य होना होगा और ऐसी शर्तें स्वीकार करनी होंगी जो article 8 से कम सुरक्षा न दें। कोड ओपन सोर्स है।
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = आपका जर्नल बातचीत का टेक्स्ट, लोग और प्रोजेक्ट, मीटिंग, नॉलेज ग्राफ़ और रोज़ की समझ रखता है। इसमें तारीख वाले फ़ोल्डरों का एक फ़ोल्डर है। जर्नल में पूरे टेक्स्ट की खोज, बातचीत का टेक्स्ट पढ़ने और कैलेंडर देखने के विकल्प हैं।
 
@@ -4554,7 +4554,7 @@ site.skill.instructions = निर्देश
 
 site.skill.quickreference = झटपट संदर्भ
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } is a public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } एक public benefit corporation (Colorado का कॉरपोरेट रूप) है। उसके articles of incorporation (कंपनी के निगमन दस्तावेज़) में डेटा से जुड़ी बाध्यकारी शर्तें संस्थापक के व्यक्तिगत हस्ताक्षर के बिना नहीं बदली जा सकतीं, और संस्थापक के बाद शर्तों की भाषा सिर्फ़ मज़बूत हो सकती है, कभी कमज़ोर नहीं। हर अधिग्रहण सशर्त है: उत्तराधिकारी को सारभूत रूप से समकक्ष लोकहित उद्देश्य बनाए रखने के लिए कानूनी रूप से बाध्य होना होगा और ऐसी शर्तें स्वीकार करनी होंगी जो article 8 से कम सुरक्षा न दें।
 
 site.skill.solstoneinstallation = { $slot-1 } इंस्टॉल करना
 

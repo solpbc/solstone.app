@@ -108,7 +108,7 @@ site.brand.notsurejustasktheresa = సందేహమా? అడగండి. �
 
 site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి పరిమాణంలో, అంతటా sol నారింజ { $slot-2 }#E8913A{ $slot-3 }. ముందుగా మూలలు గుండ్రంగా ఉన్న squircle రూపాన్ని వాడండి (ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా). అంచు వరకు నిండిన చతురస్రం iOS మూల రూపం. మధ్యలో tile క్రీమ్ రంగు ఉన్న పారదర్శక రూపం { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ఒక పేరా{ $slot-2 }{ $slot-3 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. దాని నుండి, ఎవరికీ ఒంటరిగా లేని సామర్థ్యాలు వస్తాయి: మీ జీవితంలోని ప్రతి వ్యక్తి మరియు ప్రాజెక్ట్ యొక్క నాలెడ్జ్ గ్రాఫ్, మరియు అంతటా వెతకడం. మీరు పూర్తిగా ఉండేలా యాంబియంట్ స్వయంచాలక జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-5 } దీని వెనుక ఉన్న కంపెనీ, డేటా గోప్యతను మరియు మీ నియంత్రణను అమలు చేసే చట్టపరమైన ఒప్పందాలున్న పబ్లిక్ బెనిఫిట్ కార్పొరేషన్. ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి, మరియు మీరు నమ్మగల ఐచ్ఛిక సేవలు.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ఒక పేరా{ $slot-2 }{ $slot-3 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. దాని నుండి, ఎవరికీ ఒంటరిగా లేని సామర్థ్యాలు వస్తాయి: మీ జీవితంలోని ప్రతి వ్యక్తి మరియు ప్రాజెక్ట్ యొక్క నాలెడ్జ్ గ్రాఫ్, మరియు అంతటా వెతకడం. మీరు పూర్తిగా ఉండేలా యాంబియంట్ స్వయంచాలక జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-5 } దీని వెనుక ఉన్న కంపెనీ, డేటా గోప్యతను మరియు మీ నియంత్రణను అమలు చేసే చట్టపరమైన ఒప్పందాలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి, మరియు మీరు నమ్మగల ఐచ్ఛిక సేవలు.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ఒక వాక్యం{ $slot-2 }జ్ఞాపకాలు వాటంతటవే నేపథ్యంలో నిలుస్తాయి, మీరు ఆ క్షణంలో పూర్తిగా ఉండగలుగుతారు.
 
@@ -2644,9 +2644,9 @@ site.home.r6check = ఏ ఏజెంట్ కావాలో, అది ఏం 
 
 site.home.r6true = మీరు కనెక్ట్ చేయనంత వరకు ఏదీ మీ జర్నల్‌ను చదవదు. మీరు కనెక్ట్ చేసిన ఏజెంట్ మీరు అనుమతించినది మాత్రమే చూస్తుంది, మీ జర్నల్‌లో ఉన్నదాన్ని మార్చదు లేదా తొలగించదు.
 
-site.home.r7check = it's in our { $slot-1 }articles of incorporation{ $slot-2 }. it can't be amended without the personal signature of our founder, jeremie miller, and after him the language can only get stronger, never weaker.
+site.home.r7check = ఇది మా { $slot-1 }articles of incorporation{ $slot-2 } (sol pbc యొక్క Colorado స్థాపన పత్రాలు)లో ఉంది. మా వ్యవస్థాపకుడు jeremie miller వ్యక్తిగత సంతకం లేకుండా దీన్ని సవరించడం సాధ్యం కాదు, మరియు ఆయన తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు.
 
-site.home.r7true = { $slot-1 } can't sell or license your data, even anonymized or aggregated.
+site.home.r7true = { $slot-1 } మీ డేటాను అమ్మజాలదు లేదా లైసెన్స్ ఇవ్వజాలదు — అనామకీకరించినదైనా లేదా సమూహీకరించినదైనా సరే.
 
 site.home.r8check = ఇది మీ కంప్యూటర్‌పై ఉంటుంది, దీన్ని చదివే కోడ్ { $slot-1 }పూర్తిగా ఓపెన్ సోర్స్, పబ్లిక్{ $slot-2 }.
 
@@ -3108,7 +3108,7 @@ site.llms.docs = డాక్యుమెంటేషన్
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = the project is maintained by { $slot-1 } ({ $slot-2 } a colorado public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8. the code is open source.
+site.llms.theprojectismaintainedbysolpbc = ఈ ప్రాజెక్ట్‌ను { $slot-1 } నిర్వహిస్తుంది ({ $slot-2 } ఒక colorado public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). దాని articles of incorporation (Colorado స్థాపన పత్రాలు)లోని డేటా ఒప్పందాలను వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా సవరించడం సాధ్యం కాదు, మరియు వ్యవస్థాపకుడి తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు. ఏ కొనుగోలైనా షరతుతో కూడుకున్నది: సక్సెసర్ సారాంశంలో సమానమైన ప్రయోజన లక్ష్యాన్ని కాపాడేందుకు చట్టబద్ధంగా బద్ధంగా ఉండాలి, మరియు article 8 కంటే తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి. కోడ్ ఓపెన్ సోర్స్.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = మీ జర్నల్ ట్రాన్స్క్రిప్ట్‌లు, వ్యక్తులు మరియు ప్రాజెక్ట్‌లు, మీటింగ్‌లు, నాలెడ్జ్ గ్రాఫ్, మరియు రోజువారీ అంతర్దృష్టులను ఉంచుతుంది. అది తేదీల వారీగా డైరెక్టరీలు ఉన్న ఫోల్డర్. మీ జర్నల్‌లో పూర్తి టెక్స్ట్‌ను వెతకవచ్చు, ట్రాన్స్క్రిప్ట్‌లను చూడవచ్చు, క్యాలెండర్ వ్యూలను తెరవవచ్చు.
 
@@ -3894,7 +3894,7 @@ site.pageindex.searchacrossallofit = అంతటా వెతకడం
 
 site.pageindex.seetheservices = సేవలు చూడండి →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } can't sell or license your data, even anonymized or aggregated, and can't use it for targeted advertising or behavioral profiling. that's written into our { $slot-2 }articles of incorporation{ $slot-3 }, and it can't be amended without the personal signature of our founder, jeremie miller. after him, the language can only get stronger, never weaker.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } మీ డేటాను అమ్మజాలదు లేదా లైసెన్స్ ఇవ్వజాలదు — అనామకీకరించినా లేదా సమూహీకరించినా సరే — మరియు దాన్ని లక్ష్యిత ప్రకటనలకు లేదా ప్రవర్తనా ప్రొఫైలింగ్‌కు ఉపయోగించజాలదు. అది మా { $slot-2 }articles of incorporation{ $slot-3 } (sol pbc యొక్క Colorado స్థాపన పత్రాలు)లో రాయబడి ఉంది, మరియు మా వ్యవస్థాపకుడు jeremie miller వ్యక్తిగత సంతకం లేకుండా దాన్ని సవరించడం సాధ్యం కాదు. ఆయన తర్వాత, ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } కొన్ని సేవలను నడుపుతుంది, మీకు కావాలంటే. ప్రతిదానికి మీరే చేసుకునే ఉచిత మార్గం ఉంది, దానికి మేము పూర్తిగా సపోర్ట్ ఇస్తాం, లాక్-ఇన్ లేదు, మరియు మాకు ఎప్పుడూ చెల్లించనవసరం లేదు.
 
@@ -4554,7 +4554,7 @@ site.skill.instructions = సూచనలు
 
 site.skill.quickreference = త్వరిత సూచిక
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } is a public benefit corporation. the data covenants in its articles of incorporation can't be amended without the founder's personal signature, and after the founder the language can only get stronger, never weaker. any acquisition is conditional: the successor must be legally bound to preserve a substantially equivalent benefit purpose and assume covenants no less protective than article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } ఒక public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). దాని articles of incorporation (Colorado స్థాపన పత్రాలు)లోని డేటా ఒప్పందాలను వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా సవరించడం సాధ్యం కాదు, మరియు వ్యవస్థాపకుడి తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు. ఏ కొనుగోలైనా షరతుతో కూడుకున్నది: సక్సెసర్ సారాంశంలో సమానమైన ప్రయోజన లక్ష్యాన్ని కాపాడేందుకు చట్టబద్ధంగా బద్ధంగా ఉండాలి, మరియు article 8 కంటే తక్కువ రక్షణ లేని ఒప్పందాలను స్వీకరించాలి.
 
 site.skill.solstoneinstallation = { $slot-1 } ఇన్‌స్టాలేషన్
 

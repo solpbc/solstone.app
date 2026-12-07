@@ -1016,7 +1016,7 @@ account.portal.renewsonat = renouvellement le { $date } à { $price }, { $tax } 
 
 account.portal.requestistiedyoursignin = la demande est liée à ta connexion
 
-account.portal.restated20260501and = (restated 2026-05-01) and
+account.portal.restated20260501and = (refondus le 2026-05-01) et
 
 account.portal.sayswhoelsecanseethemthereandwhy = indique qui d’autre peut les voir à cet endroit et pour quelle raison.
 

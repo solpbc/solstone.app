@@ -550,9 +550,9 @@ account.portal.all = todos los
 
 account.portal.arein = están en
 
-account.portal.article8ofourarticlesofincorporation = Artículo 8 de nuestros artículos de incorporación
+account.portal.article8ofourarticlesofincorporation = Article 8 de nuestros articles of incorporation
 
-account.portal.articleiiiofthebylaws = el Artículo III de los estatutos
+account.portal.articleiiiofthebylaws = Article III de los bylaws
 
 account.portal.asoffturn = sin activar, activa
 

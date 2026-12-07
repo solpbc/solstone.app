@@ -814,9 +814,9 @@ account.portal.all = alle
 
 account.portal.arein = sind in
 
-account.portal.article8ofourarticlesofincorporation = Article 8 of our articles of incorporation
+account.portal.article8ofourarticlesofincorporation = Article 8 unserer articles of incorporation
 
-account.portal.articleiiiofthebylaws = Article III of the bylaws
+account.portal.articleiiiofthebylaws = Article III der bylaws
 
 account.portal.asoffturn = als aus anzeigt, schalte
 
@@ -945,7 +945,7 @@ account.portal.newest = angezeigt:
 
 account.portal.no = nein
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = no analytics, no behavioral data, no third-party tracking: that isn't a promise, it's a structural commitment under
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = keine Analytik, keine Verhaltensdaten, kein Tracking durch Dritte: das ist kein Versprechen, sondern eine strukturelle Verpflichtung nach
 
 account.portal.noticeversion = Hinweisversion
 
@@ -1011,7 +1011,7 @@ account.portal.renewsonat = verlängert sich am { $date } für { $price }, { $ta
 
 account.portal.requestistiedyoursignin = die Anfrage ist an deine Anmeldung gebunden
 
-account.portal.restated20260501and = (restated 2026-05-01) and
+account.portal.restated20260501and = (neu gefasst am 2026-05-01) und
 
 account.portal.sayswhoelsecanseethemthereandwhy = erklärt, wer diese Angaben dort außerdem sehen kann und warum.
 
