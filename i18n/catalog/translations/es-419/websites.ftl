@@ -3836,7 +3836,7 @@ site.integrate.tocountamonthorayearinonecall = para contar un mes o un año en u
 
 site.integrate.agentsthatsupportmcpresourcescanalso = los agentes compatibles con recursos MCP también pueden leer estas imágenes y fragmentos como recursos. cada uno que devuelve una herramienta lleva un { $slot-1 } en su { $slot-2 }, { $slot-3 } o { $slot-4 }. una sesión de { $slot-5 } o posterior también recibe un bloque MCP { $slot-6 } después de la imagen o el fragmento incorporado. esto no ocurre en { $slot-7 } ni con { $slot-8 }. { $slot-9 } lista las direcciones { $slot-10 } que esta conexión puede leer: fotos y capturas de pantalla importadas, fotos de perfil, imágenes de un momento en pantalla y fragmentos de audio, cada uno solo con los tipos y opciones que necesita. { $slot-11 } devuelve uno como { $slot-12 } en base64, con los mismos permisos, pausas y verificaciones que las herramientas. la actividad del agente lo muestra como { $slot-13 }. { $slot-14 } siempre está vacío y no hay suscripciones. estas direcciones solo se leen a través de una conexión y según su permiso. el diario no crea enlaces públicos.
 
-site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } y { $slot-3 } aceptan { $slot-4 } para conservar solo las líneas dichas por un hablante: { $slot-5 } para ti, la referencia de entidad de una persona, que también requiere entidades, o un nombre o etiqueta de hablante tal como la da una transcripción, por ejemplo { $slot-6 }. se necesitan transcripciones. en la búsqueda no puede combinarse con { $slot-7 }, { $slot-8 }, { $slot-9 } ni un tipo distinto de transcripciones, y en { $slot-2 } con ninguno de esos, ningún tipo ni un resumen. { $slot-10 } con { $slot-11 }, o { $slot-12 } y { $slot-13 }, lee transcripciones habladas a lo largo de esos días en orden cronológico, opcionalmente acotadas por { $slot-14 }, { $slot-15 } o { $slot-16 }, y pagina con { $slot-17 }. con un hablante, { $slot-18 } de 0 a 5 agrega las líneas alrededor de cada coincidencia en el mismo segmento. en la búsqueda, { $slot-19 } en { $slot-20 } devuelve todas las líneas coincidentes en una grabación en lugar de solo la coincidencia más cercana; un documento sigue dando un solo resultado. una transcripción también puede sugerir quién habló. una sugerencia marcada como "tal vez" queda fuera de los totales de hablante y de los filtros de nombre de esa persona. conserva la incertidumbre si citas la línea.
+site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } y { $slot-3 } aceptan { $slot-4 } para conservar solo las líneas dichas por un hablante: { $slot-5 } para ti, la referencia de entidad de una persona, que también requiere entidades, o un nombre o etiqueta de hablante tal como la da una transcripción, por ejemplo { $slot-6 }. se necesitan transcripciones. en la búsqueda no puede combinarse con { $slot-7 }, { $slot-8 }, { $slot-9 } ni un tipo distinto de transcripciones, y en { $slot-2 } con ninguno de esos, ningún tipo ni un resumen. { $slot-10 } con { $slot-11 }, o { $slot-12 } y { $slot-13 }, lee transcripciones habladas a lo largo de esos días en orden cronológico, opcionalmente acotadas por { $slot-14 }, { $slot-15 } o { $slot-16 }, y pagina con { $slot-17 }. con un hablante, { $slot-18 } de 0 a 5 agrega las líneas alrededor de cada coincidencia en el mismo segmento. en la búsqueda, { $slot-19 } en { $slot-20 } devuelve todas las líneas coincidentes en una grabación en lugar de solo la coincidencia más cercana; un documento sigue dando un solo resultado. una transcripción también puede sugerir quién habló. una sugerencia marcada como "maybe" queda fuera de los totales de hablante y de los filtros de nombre de esa persona. conserva la incertidumbre si citas la línea.
 
 site.integrate.mcpresourcesthepictureandaudioaddresses = recursos MCP: direcciones de imágenes y audio
 
@@ -4126,15 +4126,15 @@ site.home.r7check = está en nuestros { $slot-1 }artículos de incorporación{ $
 
 site.home.r7true = { $slot-1 } no puede vender ni licenciar tus datos, ni siquiera anonimizados o agregados.
 
-site.home.r8check = vive en tu computadora y el código que lo lee es { $slot-1 }todo de código abierto y público{ $slot-2 }.
+site.home.r8check = tu diario vive en tu computadora, y el código que lo lee es { $slot-1 }todo de código abierto y público{ $slot-2 }.
 
-site.home.r8true = si { $slot-1 } dejara de existir, tu diario seguiría abriendo.
+site.home.r8true = si { $slot-1 } dejara de existir, tu diario se abriría igual.
 
 site.home.readajournalfirst = lee un diario primero
 
 site.home.seegallery = ver una galería de cosas creadas a partir del diario de William →
 
-site.home.step1body = gratis, en una computadora tuya. tus dispositivos pueden vincularse con ella más adelante.
+site.home.step1body = gratis, en una computadora tuya. tus dispositivos pueden vincularse con tu diario más adelante.
 
 site.home.step1head = instálalo
 
@@ -4182,17 +4182,17 @@ site.index.augustthreeweekshomeandthehouse = Agosto: tres semanas en casa, y la 
 
 site.index.autumnandwinterbyletter = Otoño e invierno: por carta
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }Navidad:{ $slot-2 } El trabajo te retuvo en Londres. En Nochebuena pensaste en su mesa de nueve y en el pañuelo gris que le mandaste.
+site.index.christmasworkkeptyouinlondon = { $slot-1 }Navidad:{ $slot-2 } El trabajo te retuvo en Londres. La noche de Navidad pensaste en su mesa de nueve y en el pañuelo gris que le mandaste.
 
-site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 de agosto, caminata a Shottery:{ $slot-2 } Empezaste a convertir la historia del brazo roto de su primo en una escena y te descubriste a tiempo. Ella dijo: "Te oí detenerte". Después caminaron casi una hora sin hablar. ({ $slot-3 }enlace{ $slot-4 })
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 de agosto, caminata a Shottery:{ $slot-2 } Empezaste a convertir la historia del brazo roto de su primo en una escena y te detuviste. Ella dijo: "Te oí detenerte". Después caminaron casi una hora sin hablar. ({ $slot-3 }enlace{ $slot-4 })
 
-site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 de septiembre:{ $slot-2 } Su respuesta fue cálida. "Preferiría que comieras". Había pasado frente a la casa y escribió: "Otro vidrio se rompió; no lo arreglé".
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 de septiembre:{ $slot-2 } Su respuesta fue cálida. "Preferiría que comieras". Había pasado frente a la casa y "Falta otro vidrio; no lo arreglé".
 
 site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 de agosto, frente a la casa grande:{ $slot-2 } Por fin le respondiste: "Trabajo allí. No vivo allí… Aquí". Ella señaló aquella casa. Pediste tres años, y respondió: "Te daré hasta que te crea". ({ $slot-3 }enlace{ $slot-4 })
 
-site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 de noviembre:{ $slot-2 } Estuviste de acuerdo con cómo administró el dinero del lavado y le dijiste qué parte del dinero de Navidad podía "gastar, sin escribir primero".
+site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 de noviembre:{ $slot-2 } Estuviste de acuerdo con cómo administró el dinero de lavar la ropa y le dijiste qué parte del dinero de Navidad podía "gastar, sin escribir primero".
 
-site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 de agosto, en la puerta al marcharte:{ $slot-2 } "Arregla la parte trasera. Y cuando escribas, di algo de verdad".
+site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 de agosto, en la puerta al marcharte:{ $slot-2 } "Arregla la parte trasera. Y cuando escribas, di algo".
 
 site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 de diciembre:{ $slot-2 } "Me preguntaste algo en el arroyo de Shottery y lo respondí mal. Trabajo en Londres. Vivo donde estás tú". También le contaste que todavía no habías averiguado precios de ninguna casa: "Avísame cuando pierda otro vidrio". ({ $slot-3 }enlace{ $slot-4 })
 
@@ -4206,9 +4206,9 @@ site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 de abril, junto al 
 
 site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 de abril, dinero:{ $slot-2 } Habías pensado llevar 60 chelines, pero 42 se fueron en silencio a pagar deudas de tu padre, así que llevaste 18. Ella no te dio crédito por intentarlo: "Con buenas intenciones no se compra malta". ({ $slot-3 }enlace{ $slot-4 })
 
-site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 de agosto:{ $slot-2 } "No me prometas una casa, Will. Compra una y entonces te creeré". Admitiste que no habías visto ninguna. ({ $slot-3 }enlace{ $slot-4 })
+site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 de agosto:{ $slot-2 } "No me prometas una casa, Will. Compra una y creeré en ella". Admitiste que no habías visto ninguna. ({ $slot-3 }enlace{ $slot-4 })
 
-site.index.overallitwentwellthoughnotsmoothly = En conjunto salió bien, aunque no sin tropiezos. Empezaron 2025 separados, con el dinero justo y una pregunta difícil de Anne que esquivaste. Para fin de año ya la habías respondido por escrito. Anne aparece en 118 actividades ese año. Leí unas 20 de las principales por completo, así que esto sigue el hilo central más que cada intercambio.
+site.index.overallitwentwellthoughnotsmoothly = En conjunto salió bien, aunque no sin tropiezos. Empezaste 2025 separado, con el dinero escaso y una pregunta difícil de Anne que esquivaste. Para fin de año ya la habías respondido por escrito. Anne aparece en 118 actividades ese año. Leí unas 20 de las principales por completo, así que esto sigue el hilo central más que cada intercambio.
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }En general:{ $slot-2 } El dinero y tu tiempo en Londres fueron la tensión de todo el año. Anne siguió pidiendo respuestas claras en lugar de discursos bonitos, y poco a poco empezaste a dárselas. El año terminó con la casa todavía como promesa, pero con más confianza entre ustedes que en abril.
 
@@ -4322,11 +4322,11 @@ site.pagegallery.item03builder = creado por Claude
 
 site.pagegallery.item03format = libro interactivo · PDF
 
-site.pagegallery.item03hook = una semana de octubre convertida en un libro de 27 páginas listo para imprimir y mesa de lectura interactiva, con láminas y líneas habladas.
+site.pagegallery.item03hook = una semana de octubre convertida en un libro de 27 páginas listo para imprimir y una mesa de lectura interactiva, con láminas y líneas habladas.
 
 site.pagegallery.item03title = separados, no desatados
 
-site.pagegallery.item04act1 = abrir comprobantes
+site.pagegallery.item04act1 = abrir pruebas
 
 site.pagegallery.item04alt = tabla de resumen con doce preguntas contrastadas con el diario y los estados Encontrada y No encontrada
 
@@ -4336,7 +4336,7 @@ site.pagegallery.item04format = documento enlazado
 
 site.pagegallery.item04hook = doce preguntas recordadas a medias contrastadas con el diario, marcando dónde difiere la memoria y qué no está ahí.
 
-site.pagegallery.item04title = doce cosas, con comprobantes
+site.pagegallery.item04title = doce cosas, con pruebas
 
 site.pagegallery.item05act1 = abrir Claude
 
@@ -4386,7 +4386,7 @@ site.pagegallery.item08builder = creado por Claude
 
 site.pagegallery.item08format = película interactiva · PDF
 
-site.pagegallery.item08hook = las 183 fotografías reproducidas como una película pausada con líneas habladas del mismo día, más una hoja de contactos y PDF imprimible.
+site.pagegallery.item08hook = las 183 fotografías reproducidas como una película acompasada con líneas habladas del mismo día, más una hoja de contactos y PDF imprimible.
 
 site.pagegallery.item08title = 2025 en fotos
 
@@ -4400,7 +4400,7 @@ site.pagegallery.item09builder = datos de Claude, en un visor de la galería
 
 site.pagegallery.item09format = tablas interactivas · CSV
 
-site.pagegallery.item09hook = cinco preguntas de todo el año respondidas como tablas ordenables y filtrables con enlaces a fuentes, incluida una sin respuesta donde no hay datos.
+site.pagegallery.item09hook = cinco preguntas de todo el año respondidas como tablas ordenables y filtrables con enlaces a fuentes, incluida una sin respuesta donde el diario no tiene datos.
 
 site.pagegallery.item09title = cinco tablas exactas
 
@@ -4408,7 +4408,7 @@ site.pagegallery.item10act1 = escuchar y leer notas
 
 site.pagegallery.item10act2 = descargar MP3
 
-site.pagegallery.item10alt = página de notas del episodio titulada La semana que se detuvo con tabla general de episodios
+site.pagegallery.item10alt = página de notas del episodio titulada La semana que se detuvo con tabla general del episodio
 
 site.pagegallery.item10builder = escrito por Claude, con voz de ElevenLabs
 
@@ -4452,7 +4452,7 @@ site.pagegallery.item13builder = creado por Claude
 
 site.pagegallery.item13format = página interactiva
 
-site.pagegallery.item13hook = diez personas con las que William pasó tiempo real a comienzos del año y que se quedaron en silencio desde el otoño, con contexto y fechas.
+site.pagegallery.item13hook = diez personas con las que William pasó tiempo de verdad más temprano en el año y que se quedaron en silencio desde el otoño, con contexto y fechas.
 
 site.pagegallery.item13title = seguir en contacto
 
@@ -4472,7 +4472,7 @@ site.pagegallery.item14title = prepárame para mañana
 
 site.pagegallery.item15act1 = abrir página del día
 
-site.pagegallery.item15alt = cuarto oscuro antes del amanecer con una sola vela encendida sobre un escritorio de madera y una línea vertical de velas
+site.pagegallery.item15alt = cuarto oscuro antes del amanecer con una sola vela encendida sobre un escritorio de madera y una línea de tiempo vertical de velas
 
 site.pagegallery.item15builder = creado por Claude
 
@@ -4584,13 +4584,13 @@ site.pagegallery.item25title = cada momento como un punto
 
 site.pagegallery.item26act1 = abrir tres objetos
 
-site.pagegallery.item26alt = afiche índigo oscuro de cartel de festival titulado El patio después de medianoche con orden escalonado de artistas
+site.pagegallery.item26alt = cartel índigo oscuro de cartelera del festival titulado El patio fuera de horario con orden escalonado de artistas
 
 site.pagegallery.item26builder = creado por ChatGPT
 
 site.pagegallery.item26format = página interactiva
 
-site.pagegallery.item26hook = una semana convertida en recibo de papel, más un cartel de festival y sátira de todo el año, con cada línea ligada al diario.
+site.pagegallery.item26hook = una semana convertida en recibo de papel, más un cartel de festival de todo el año y una sátira, con cada línea ligada al diario.
 
 site.pagegallery.item26title = tres objetos de un año
 
