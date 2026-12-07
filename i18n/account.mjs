@@ -222,13 +222,26 @@ export function localeDir(locale = accountLocale()) {
   return loc && RTL_LANGUAGES.has(loc.language.toLowerCase()) ? 'rtl' : 'ltr';
 }
 
+const PICKER_LOCALE_ORDER = [
+  'en-US',
+  'de',
+  'es-419',
+  'fr',
+  'it',
+  'hi',
+  'te',
+  'th',
+  'my',
+  'zh-Hans',
+];
+
 export function pickerLocales(packaged = PACKAGED_LOCALES) {
-  const ordered = [];
-  if (packaged.includes(SOURCE_LOCALE)) ordered.push(SOURCE_LOCALE);
-  const rest = packaged
-    .filter((loc) => loc !== SOURCE_LOCALE)
-    .sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
-  for (const loc of rest) ordered.push(loc);
+  const rank = new Map(PICKER_LOCALE_ORDER.map((loc, idx) => [loc, idx]));
+  const ordered = [...new Set(packaged)].sort((a, b) => {
+    const ra = rank.has(a) ? rank.get(a) : PICKER_LOCALE_ORDER.length;
+    const rb = rank.has(b) ? rank.get(b) : PICKER_LOCALE_ORDER.length;
+    return ra !== rb ? ra - rb : a.localeCompare(b, 'en');
+  });
   return ordered.map((locale) => ({
     locale,
     slug: localeSlug(locale),

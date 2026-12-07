@@ -374,26 +374,29 @@
     .closing-proof { margin-top: 18px; color: #BFB6AD; font-size: 12.5px; line-height: 1.52; overflow-wrap: anywhere; }
 
     .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; clip: rect(0 0 0 0); clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
-    .logo-lang-wrap { width: min(1056px, calc(100% - 32px)); margin: 0 auto 40px; display: flex; justify-content: flex-end; }
-    .lang-picker { position: relative; color: #F8F0DF; font-size: 13px; }
-    .lang-picker summary { list-style: none; cursor: pointer; min-height: 40px; padding: 0 14px; display: inline-flex; align-items: center; gap: 8px; background: rgba(39, 33, 29, .95); border: 1px solid rgba(255,255,255,.18); border-radius: 9px; font-weight: 500; white-space: nowrap; }
+    .logo-lang-wrap { width: min(1056px, calc(100% - 32px)); margin: 0 auto 40px; }
+    .lang-picker { display: block; color: #F8F0DF; font-size: 13.5px; }
+    .lang-picker summary { list-style: none; cursor: pointer; min-height: 44px; padding: 0 12px; display: inline-flex; align-items: center; gap: 7px; background: rgba(39, 33, 29, .95); border: 1px solid rgba(255,255,255,.18); border-radius: 9px; font-weight: 500; line-height: 1.2; white-space: nowrap; text-transform: none; }
     .lang-picker summary::-webkit-details-marker { display: none; }
-    .lang-picker summary::after { content: ""; width: 6px; height: 6px; margin-top: -2px; border-right: 1.5px solid #C8BAA6; border-bottom: 1.5px solid #C8BAA6; transform: rotate(45deg); }
-    .lang-picker[open] summary::after { margin-top: 2px; transform: rotate(-135deg); }
+    .lang-picker-globe { width: 15px; height: 15px; flex: none; color: #C8BAA6; }
+    .lang-picker summary::after { content: ""; width: 6px; height: 6px; flex: none; margin-inline-start: 1px; border-right: 1.5px solid #C8BAA6; border-bottom: 1.5px solid #C8BAA6; transform: translateY(-1.5px) rotate(45deg); transition: transform 120ms ease; }
+    .lang-picker[open] summary::after { transform: translateY(1.5px) rotate(-135deg); }
+    .lang-picker summary:hover { border-color: rgba(255,255,255,.36); }
     .lang-picker summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-    .lang-picker nav { position: absolute; inset-inline-end: 0; bottom: calc(100% + 8px); z-index: 30; min-width: 240px; max-height: 60vh; overflow-y: auto; padding: 6px; background: #27211D; border: 1px solid rgba(255,255,255,.18); border-radius: 12px; box-shadow: 0 14px 36px rgba(0,0,0,.38); }
-    .lang-picker ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
-    .lang-picker li.lang-picker-auto { margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,.12); }
-    .lang-picker ul a { display: flex; align-items: center; min-height: 36px; padding: 7px 10px; border-radius: 7px; color: #F8F0DF; text-decoration: none; white-space: nowrap; }
-    .lang-picker ul a:hover, .lang-picker ul a:focus-visible { background: rgba(255,255,255,.1); outline: 0; }
-    .lang-picker ul a[aria-current="page"] { background: rgba(255,204,51,.18); color: var(--gold); font-weight: 600; }
+    .lang-picker nav { display: block; width: fit-content; max-width: 100%; margin-top: 8px; padding: 6px; background: #27211D; border: 1px solid rgba(255,255,255,.18); border-radius: 9px; }
+    .lang-picker ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 4px; }
+    .lang-picker li { margin: 0; padding: 0; }
+    .lang-picker li.lang-picker-auto { flex: 1 0 100%; display: flex; margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .lang-picker ul a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 11px; border-radius: 6px; color: #F8F0DF; text-decoration: none; line-height: 1.3; white-space: nowrap; text-transform: none; }
+    .lang-picker ul a:hover { background: rgba(255,255,255,.1); }
+    .lang-picker ul a:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+    .lang-picker ul a[aria-current] { background: rgba(255,204,51,.18); color: var(--gold); font-weight: 600; }
     .lang-picker .lang-picker-auto a { color: #C8BAA6; }
+    @media (max-width: 420px) { .lang-picker ul a { white-space: normal; } }
+    @media (prefers-reduced-motion: reduce) { .lang-picker summary::after { transition: none; } }
 
     @media (max-width: 760px) {
-      .logo-lang-wrap { width: calc(100% - 32px); margin: 20px auto 32px; justify-content: stretch; }
-      .lang-picker { width: 100%; }
-      .lang-picker nav { position: static; margin-top: 8px; min-width: 0; width: 100%; max-height: none; box-shadow: none; }
-      .lang-picker ul a { white-space: normal; min-height: 44px; }
+      .logo-lang-wrap { width: calc(100% - 32px); margin: 20px auto 32px; }
       :root { --pad: 20px; }
       .index-nav { position: relative; width: 100%; border-right: 0; border-left: 0; }
       .progress { width: 110px; }
@@ -793,6 +796,6 @@
       <div class="footer"><span>selected geometry · static, self-contained, and drawn from one source</span><span>10 / 10</span></div>
     </section>
   </main>
-  <div class="logo-lang-wrap"><details class="lang-picker"><summary><span class="visually-hidden">language</span> <span lang="en">English</span></summary><nav aria-label="language"><ul><li><a href="/en/brand/logo" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/de/brand/logo" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es-419/brand/logo" lang="es-419" hreflang="es">español (Latinoamérica)</a></li><li><a href="/fr/brand/logo" lang="fr" hreflang="fr">français</a></li><li><a href="/hi/brand/logo" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/it/brand/logo" lang="it" hreflang="it">italiano</a></li><li><a href="/my/brand/logo" lang="my" hreflang="my">မြန်မာ</a></li><li><a href="/te/brand/logo" lang="te" hreflang="te">తెలుగు</a></li><li><a href="/th/brand/logo" lang="th" hreflang="th">ไทย</a></li><li><a href="/zh-hans/brand/logo" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li></ul></nav></details></div>
+  <div class="logo-lang-wrap"><details class="lang-picker"><summary><svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg><span class="visually-hidden">language</span> <span lang="en">English</span></summary><nav aria-label="language"><ul><li><a href="/en/brand/logo" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/de/brand/logo" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es-419/brand/logo" lang="es-419" hreflang="es">español (Latinoamérica)</a></li><li><a href="/fr/brand/logo" lang="fr" hreflang="fr">français</a></li><li><a href="/it/brand/logo" lang="it" hreflang="it">italiano</a></li><li><a href="/hi/brand/logo" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/te/brand/logo" lang="te" hreflang="te">తెలుగు</a></li><li><a href="/th/brand/logo" lang="th" hreflang="th">ไทย</a></li><li><a href="/my/brand/logo" lang="my" hreflang="my">မြန်မာ</a></li><li><a href="/zh-hans/brand/logo" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li></ul></nav></details></div>
 </body>
 </html>

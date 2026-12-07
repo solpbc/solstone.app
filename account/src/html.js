@@ -59,6 +59,7 @@ const IC_BACKUP = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="curre
 const IC_VAULT = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="12" cy="12" r="3.2"/><path d="M12 12v3"/></svg>';
 const IC_CHIP = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10.5" y="10.5" width="3" height="3"/><path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/></svg>';
 const IC_GLOBE = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
+const PICKER_GLOBE_SVG = '<svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
 const CHECK_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--orange-ink)"><circle cx="12" cy="12" r="9.5" stroke="currentColor"/><path d="M8 12.2l2.6 2.6L16 9" stroke="currentColor"/></svg>';
 const scoutProgramCovenant = () => t('account.portal.confidentialprocessingnocontentisretainedno');
 // The signed-in page lists every class the download carries (see handleTransparency), newest
@@ -112,7 +113,7 @@ function languagePicker({ pickerHref = null } = {}) {
     const active = item.locale === current ? ' aria-current="page"' : '';
     return `<li><a href="${escAttr(buildHref(item.slug))}" lang="${escAttr(item.htmlLang)}" dir="${escAttr(item.dir)}" data-lang-choice${active}>${esc(item.autonym)}</a></li>`;
   }).join('');
-  return `<details class="lang-picker"><summary><span class="sr-only">${htmlText('account.portal.language.label')}: </span><span lang="${escAttr(currentLang)}">${esc(currentAutonym)}</span>${CARET_SVG}</summary><nav aria-label="${attrText('account.portal.language.label')}"><ul>${resetItem}${items}</ul></nav></details>`;
+  return `<details class="lang-picker"><summary>${PICKER_GLOBE_SVG}<span class="sr-only">${htmlText('account.portal.language.label')}: </span><span lang="${escAttr(currentLang)}">${esc(currentAutonym)}</span></summary><nav aria-label="${attrText('account.portal.language.label')}"><ul>${resetItem}${items}</ul></nav></details>`;
 }
 
 function footer({ deletionActive = false, showPicker = true, pickerHref = null } = {}) {

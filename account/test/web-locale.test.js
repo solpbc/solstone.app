@@ -284,7 +284,19 @@ describe('AC1: BCP 47 / Accept-Language negotiator parity', () => {
     expect(htmlLang('zh-Hans')).toBe('zh-Hans');
 
     const items = pickerLocales(TEN_LOCALES);
-    expect(items.map((item) => item.locale)).toEqual(TEN_LOCALES);
+    expect(items.map((item) => item.locale)).toEqual([
+      'en-US',
+      'de',
+      'es-419',
+      'fr',
+      'it',
+      'hi',
+      'te',
+      'th',
+      'my',
+      'zh-Hans',
+    ]);
+    expect(pickerLocales([...TEN_LOCALES, 'zz', 'aa']).map((item) => item.locale).slice(-2)).toEqual(['aa', 'zz']);
     expect(localeAutonym('en-US')).toBe('English');
     expect(localeAutonym('de')).toBe('Deutsch');
     expect(localeAutonym('es-419')).toBe('español (Latinoamérica)');

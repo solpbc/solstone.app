@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=18';
+export const PORTAL_CSS_HREF = '/portal.css?v=19';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -599,48 +599,63 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 
-/* footer language picker — native zero-JS <details> */
-.lang-picker { position: relative; margin-left: auto; }
+/* footer language picker — native zero-JS <details> inline disclosure */
+.lang-picker { flex: 1 0 100%; margin-top: 6px; font-family: var(--font-body); }
 .lang-picker > summary {
   list-style: none; cursor: pointer;
-  display: inline-flex; align-items: center; gap: 6px;
-  min-height: 44px; padding: 0 4px;
-  color: var(--ink-faint); font-size: 0.86rem; line-height: 1.2;
-  border-radius: var(--radius-sm);
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 44px; padding: 0 12px;
+  background: var(--cream-bright); color: var(--ink);
+  border: 1px solid var(--hairline-2); border-radius: var(--radius-sm);
+  font-size: 0.86rem; font-weight: 500; line-height: 1.2;
+  white-space: nowrap; text-transform: none;
 }
 .lang-picker > summary::-webkit-details-marker { display: none; }
-.lang-picker > summary:hover { color: var(--orange-text-aa); }
-.lang-picker > summary:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 2px; }
-.lang-picker .caret { width: 9px; height: 6px; transition: transform 0.15s ease; }
-.lang-picker[open] .caret { transform: rotate(180deg); }
+.lang-picker-globe { width: 15px; height: 15px; flex: none; color: var(--ink-soft); }
+.lang-picker > summary::after {
+  content: ""; width: 6px; height: 6px; flex: none; margin-inline-start: 1px;
+  border-right: 1.5px solid var(--ink-soft); border-bottom: 1.5px solid var(--ink-soft);
+  transform: translateY(-1.5px) rotate(45deg); transition: transform 120ms ease;
+}
+.lang-picker[open] > summary::after { transform: translateY(1.5px) rotate(-135deg); }
+.lang-picker > summary:hover { border-color: var(--ink-faint); }
+.lang-picker > summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .lang-picker:not([open]) > nav { display: none; }
 .lang-picker nav {
-  position: absolute; bottom: calc(100% + 6px); right: 0; z-index: 20;
-  min-width: 220px; max-width: calc(100vw - 32px);
-  max-height: min(75vh, 540px); overflow-y: auto;
+  display: block; width: fit-content; max-width: 100%;
+  margin-top: 8px; padding: 6px;
   background: var(--paper); border: 1px solid var(--hairline-2);
-  border-radius: var(--radius-sm); padding: 6px;
-  box-shadow: 0 8px 24px var(--shadow-menu);
+  border-radius: var(--radius-sm);
 }
-.lang-picker ul { list-style: none; margin: 0; padding: 0; }
-.lang-picker li + li { margin-top: 2px; }
+.lang-picker ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 2px 4px;
+}
+.lang-picker li { margin: 0; padding: 0; }
 .lang-picker li.lang-picker-reset {
+  flex: 1 0 100%; display: flex;
   border-bottom: 1px solid var(--hairline);
   margin-bottom: 4px; padding-bottom: 4px;
 }
 .footer .lang-picker a {
-  display: flex; align-items: center;
-  min-height: 44px; padding: 8px 12px;
-  color: var(--ink); font-size: 0.9rem; text-decoration: none;
-  border-radius: var(--radius-sm);
+  display: inline-flex; align-items: center;
+  min-height: 44px; padding: 0 11px;
+  color: var(--ink); font-size: 0.86rem; line-height: 1.3;
+  text-decoration: none; white-space: nowrap; text-transform: none;
+  border-radius: 6px;
 }
 .footer .lang-picker a:hover { background: var(--hover-fill); color: var(--ink); text-decoration: none; }
-.footer .lang-picker a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: -2px; }
-.footer .lang-picker a[aria-current="page"] { font-weight: 600; color: var(--orange-text-aa); }
-
-@media (max-width: 520px) {
-  .lang-picker { margin-left: 0; flex-basis: 100%; }
-  .lang-picker nav { left: 0; right: auto; }
+.footer .lang-picker a:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.footer .lang-picker a[aria-current] { background: var(--orange-wash); color: var(--ink); font-weight: 600; }
+.footer .lang-picker li.lang-picker-reset a { color: var(--ink-soft); }
+@media (max-width: 420px) {
+  .footer .lang-picker a { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-picker > summary::after { transition: none; }
+}
+@media print {
+  .lang-picker { display: none; }
 }
 `;
 

@@ -299,10 +299,19 @@ export function websiteTemplate(source, message = websiteText, activeLocale = de
     }
     if (rendered.includes('</footer>') && !rendered.includes('footer-english-notice')) {
       const notice = escapeHtml(message('site.chrome.english.notice'));
-      rendered = rendered.replace(
-        '</footer>',
-        `<p class="footer-english-notice">${notice}</p></footer>`,
-      );
+      const noticeHtml = `<p class="footer-english-notice">${notice}</p>`;
+      const footerStart = rendered.lastIndexOf('<footer class="site-footer">');
+      const footerEnd = footerStart !== -1 ? rendered.indexOf('</footer>', footerStart) : -1;
+      const footer = footerEnd !== -1 ? rendered.slice(footerStart, footerEnd) : '';
+      const rowClose = footer.lastIndexOf('</div>');
+      if (rowClose !== -1) {
+        rendered =
+          `${rendered.slice(0, footerStart)}` +
+          `${footer.slice(0, rowClose)}    ${noticeHtml}\n            ${footer.slice(rowClose)}` +
+          `${rendered.slice(footerEnd)}`;
+      } else {
+        rendered = rendered.replace('</footer>', `${noticeHtml}</footer>`);
+      }
     }
   }
   return rendered;
@@ -330,6 +339,31 @@ export function renderHreflangTags(route, packaged = PACKAGED_LOCALES, indent = 
   return lines.join('\n');
 }
 
+const PICKER_LOCALE_ORDER = [
+  'en-US',
+  'de',
+  'es-419',
+  'fr',
+  'it',
+  'hi',
+  'te',
+  'th',
+  'my',
+  'zh-Hans',
+];
+
+const PICKER_GLOBE_SVG =
+  '<svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
+
+function pickerDisplayOrder(packaged) {
+  const rank = new Map(PICKER_LOCALE_ORDER.map((loc, idx) => [loc, idx]));
+  return [...new Set(packaged)].sort((a, b) => {
+    const ra = rank.has(a) ? rank.get(a) : PICKER_LOCALE_ORDER.length;
+    const rb = rank.has(b) ? rank.get(b) : PICKER_LOCALE_ORDER.length;
+    return ra !== rb ? ra - rb : a.localeCompare(b, 'en');
+  });
+}
+
 export function renderLanguagePicker({
   route,
   locale: activeLocale = SOURCE_LOCALE,
@@ -348,7 +382,7 @@ export function renderLanguagePicker({
       `<li class="lang-picker-auto"><a href="${escapeHtml(route)}" hreflang="x-default">${autoLabel}</a></li>`,
     );
   }
-  for (const loc of orderedLocales(packaged)) {
+  for (const loc of pickerDisplayOrder(packaged)) {
     const slug = websiteLocaleSlug(loc);
     const href = localizedHref(route, slug);
     const langAttr = escapeHtml(websiteHtmlLangFor(loc));
@@ -361,7 +395,7 @@ export function renderLanguagePicker({
   }
   return (
     `<details class="lang-picker">` +
-    `<summary><span class="visually-hidden">${label}</span> <span lang="${currentLang}">${currentAutonym}</span></summary>` +
+    `<summary>${PICKER_GLOBE_SVG}<span class="visually-hidden">${label}</span> <span lang="${currentLang}">${currentAutonym}</span></summary>` +
     `<nav aria-label="${label}"><ul>${items.join('')}</ul></nav>` +
     `</details>`
   );
@@ -429,9 +463,12 @@ function insertPicker(html, picker, placement) {
   const footerEnd = html.indexOf('</footer>', footerStart);
   if (footerEnd === -1) return html;
   const footer = html.slice(footerStart, footerEnd);
-  const rowClose = footer.lastIndexOf('</div>');
+  const noticeAt = footer.indexOf('<p class="footer-english-notice">');
+  const rowClose = noticeAt !== -1 ? noticeAt : footer.lastIndexOf('</div>');
   if (rowClose === -1) return html;
-  const updatedFooter = `${footer.slice(0, rowClose)}    ${picker}\n            ${footer.slice(rowClose)}`;
+  const updatedFooter = noticeAt !== -1
+    ? `${footer.slice(0, rowClose)}${picker}\n                ${footer.slice(rowClose)}`
+    : `${footer.slice(0, rowClose)}    ${picker}\n            ${footer.slice(rowClose)}`;
   return `${html.slice(0, footerStart)}${updatedFooter}${html.slice(footerEnd)}`;
 }
 

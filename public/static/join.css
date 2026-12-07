@@ -21,21 +21,19 @@
 .join-lang-wrap {
     width: 100%;
     max-width: 34rem;
-    display: flex;
-    justify-content: center;
+}
+
+.join-lang-wrap .lang-picker {
+    text-align: center;
 }
 
 .join-lang-wrap .lang-picker nav {
-    inset-inline-end: auto;
-    left: 50%;
-    transform: translateX(-50%);
+    margin-inline: auto;
 }
 
-@media (max-width: 640px) {
-    .join-lang-wrap .lang-picker nav {
-        left: auto;
-        transform: none;
-    }
+.join-lang-wrap .lang-picker ul,
+.join-lang-wrap .lang-picker li.lang-picker-auto {
+    justify-content: center;
 }
 
 .join-card {
