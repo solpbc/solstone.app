@@ -2318,3 +2318,7 @@ account.transparency.yoursupportrequestsareheldbythesupportservicew = บริ�
 
 account.withdrawal.back = ย้อนกลับ
 account.portal.english.notice = ข้อกำหนด นโยบายความเป็นส่วนตัว และขั้นตอนการชำระเงิน การยกเลิกการสมัครสมาชิก และการถอนตัวจากสัญญาเป็นภาษาอังกฤษ หากคุณมีคำถาม ถามได้ที่ support.solstone.app
+
+account.portal.language.label = ภาษา
+
+account.portal.language.browser = ภาษาของเบราว์เซอร์

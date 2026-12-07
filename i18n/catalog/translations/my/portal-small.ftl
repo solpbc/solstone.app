@@ -2318,3 +2318,7 @@ account.transparency.yoursupportrequestsareheldbythesupportservicew = အကူ�
 
 account.withdrawal.back = နောက်သို့
 account.portal.english.notice = စည်းကမ်းချက်များ၊ ကိုယ်ရေးကိုယ်တာ လုံခြုံမှု မူဝါဒနှင့် ငွေရှင်းခြင်း၊ စာရင်းသွင်းမှု ပယ်ဖျက်ခြင်း၊ စာချုပ်မှ နုတ်ထွက်ခြင်း အဆင့်များသည် အင်္ဂလိပ်ဘာသာဖြင့် ဖြစ်သည်။ မေးစရာရှိပါက support.solstone.app တွင် မေးပါ။
+
+account.portal.language.label = ဘာသာစကား
+
+account.portal.language.browser = ဘရောက်ဇာ ဘာသာစကား

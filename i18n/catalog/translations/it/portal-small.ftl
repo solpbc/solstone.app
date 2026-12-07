@@ -2328,3 +2328,7 @@ account.reclaim.keepbody = dopo il ripristino, accedi qui dal browser del comput
 
 account.reclaim.step4 = poi, con il diario installato, rendilo il tuo diario. in quella cartella, il diario si trova sotto il percorso che aveva sul vecchio computer, quindi aggiungi quel percorso dopo l'ultima / prima di eseguire il comando. su mac, scegli "apri terminale di amministrazione" dal menu journal dell'app del diario, poi vai nella cartella con il file di accesso ed esegui il comando.
 account.portal.english.notice = i termini, l'informativa sulla privacy e i passaggi di pagamento, disdetta e recesso sono in inglese. se hai domande, chiedi su support.solstone.app.
+
+account.portal.language.label = lingua
+
+account.portal.language.browser = lingua del browser

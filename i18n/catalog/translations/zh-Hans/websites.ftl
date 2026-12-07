@@ -4630,3 +4630,7 @@ site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }，以及
 site.chrome.english.notice = 隐私政策以及服务门户中的条款和合同步骤为英语。如果你有问题，在 support.solstone.app 提问。
+
+site.chrome.language = 语言
+
+site.chrome.language.auto = 浏览器语言

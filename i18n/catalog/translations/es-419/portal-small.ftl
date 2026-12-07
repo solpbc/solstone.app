@@ -2328,3 +2328,7 @@ account.reclaim.keepbody = después de restaurar, inicia sesión aquí en el nav
 
 account.reclaim.step4 = luego, con el diario instalado, configúralo como tu diario. dentro de esa carpeta, tu diario está en la ruta que tenía en la computadora anterior, así que agrega el resto de esa ruta después de la última / antes de ejecutar el comando. en una mac, selecciona "abrir la terminal de administración" en el menú journal de la app del diario y ve a la carpeta que contiene el archivo de acceso antes de ejecutar el comando.
 account.portal.english.notice = los términos, la política de privacidad y los pasos de pago, cancelación y desistimiento están en inglés. si tienes preguntas, consulta en support.solstone.app.
+
+account.portal.language.label = idioma
+
+account.portal.language.browser = idioma del navegador

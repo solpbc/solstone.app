@@ -2323,3 +2323,7 @@ account.transparency.yoursupportrequestsareheldbythesupportservicew = deine Supp
 
 account.withdrawal.back = zurück
 account.portal.english.notice = die Nutzungsbedingungen, die Datenschutzerklärung sowie die Schritte für Kasse, Kündigung und Widerruf sind auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.
+
+account.portal.language.label = Sprache
+
+account.portal.language.browser = Browsersprache

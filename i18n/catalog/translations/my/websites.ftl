@@ -4630,3 +4630,7 @@ site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size } နှင့်
 site.chrome.english.notice = ကိုယ်ရေးကိုယ်တာ လုံခြုံမှု မူဝါဒ၊ ဝန်ဆောင်မှုစာမျက်နှာရှိ စည်းကမ်းချက်များနှင့် စာချုပ်အဆင့်များသည် အင်္ဂလိပ်ဘာသာဖြင့် ဖြစ်သည်။ မေးခွန်းများ ရှိပါက support.solstone.app တွင် မေးမြန်းပါ။
+
+site.chrome.language = ဘာသာစကား
+
+site.chrome.language.auto = ဘရောက်ဇာ ဘာသာစကား

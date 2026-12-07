@@ -2328,3 +2328,7 @@ account.transparency.yoursupportrequestsareheldbythesupportservicew = tes demand
 
 account.withdrawal.back = retour
 account.portal.english.notice = les conditions, la politique de confidentialité et les étapes de paiement, de résiliation et de rétractation sont en anglais. si tu as des questions, pose-les sur support.solstone.app.
+
+account.portal.language.label = langue
+
+account.portal.language.browser = langue du navigateur

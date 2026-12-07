@@ -2323,3 +2323,7 @@ account.transparency.yoursupportrequestsareheldbythesupportservicew = आपक�
 
 account.withdrawal.back = वापस
 account.portal.english.notice = शर्तें, निजता नीति और भुगतान, सदस्यता रद्द करने व सेवा से हटने के चरण अंग्रेज़ी में हैं। अगर आपका कोई सवाल हो, तो support.solstone.app पर पूछें।
+
+account.portal.language.label = भाषा
+
+account.portal.language.browser = ब्राउज़र की भाषा

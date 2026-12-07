@@ -4631,3 +4631,7 @@ site.pagegallery.showing = mostrando
 site.pagegallery.title = creado a partir de un diario | solstone
 
 site.chrome.english.notice = la política de privacidad, así como los términos y los pasos del contrato en el portal de servicios, están en inglés. si tienes preguntas, consulta en support.solstone.app.
+
+site.chrome.language = idioma
+
+site.chrome.language.auto = idioma del navegador
