@@ -756,6 +756,168 @@ site.brandscript.copyfailed = copia non riuscita —
 
 site.brandscript.selectandcopy = seleziona e copia
 
+site.brandstickers.appiconalt = l'adesivo con l'icona dell'app { $slot-1 }: il logo su uno squircle crema
+
+site.brandstickers.appiconline = l'icona dell'app { $slot-1 } sul suo squircle crema.
+
+site.brandstickers.appiconname = icona dell'app
+
+site.brandstickers.appiconnote = tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto.
+
+site.brandstickers.appiconspec = 2 × 2 in · taglio al bordo · vinile opaco o lucido
+
+site.brandstickers.bleed = i file non hanno margine di abbondanza.
+
+site.brandstickers.bleedbody = gli squircle terminano al proprio bordo e la zona di quiete del codice qr sta al suo interno. se la prova di stampa taglia dentro la zona di quiete o le punte dei raggi, chiedi alla tipografia di spostare il taglio verso l'esterno.
+
+site.brandstickers.border = chiedi di non mettere alcun bordo bianco.
+
+site.brandstickers.borderbody = la maggior parte delle tipografie ne aggiunge uno a meno che tu non chieda la stampa al vivo. le note qui sopra lo chiedono per te.
+
+site.brandstickers.branddownload = ordini adesivi? i file di stampa e una nota per la tipografia sono alla { $slot-1 }pagina degli adesivi{ $slot-2 }.
+
+site.brandstickers.brandnav = adesivi
+
+site.brandstickers.brandstory = adesivi: ogni file di adesivo, con una nota per la tipografia
+
+site.brandstickers.clear = il vinile trasparente richiede inchiostro bianco.
+
+site.brandstickers.clearbody = senza uno strato bianco sotto, l'oro e l'arancione risultano semitrasparenti alla stampa.
+
+site.brandstickers.colors = colori.
+
+site.brandstickers.colorsbody = i valori hex sulla { $slot-1 }pagina del brand{ $slot-2 } sono il riferimento e i file sono in { $slot-3 }. se la tipografia converte in { $slot-4 }, chiedi una prova di stampa che corrisponda a quei valori.
+
+site.brandstickers.copynote = copia nota
+
+site.brandstickers.cut = il bordo della grafica è la linea di taglio.
+
+site.brandstickers.cutbody = i file non contengono un tracciato di taglio separato: la tipografia taglia dove inizia lo sfondo trasparente.
+
+site.brandstickers.description = file degli adesivi di { $slot-1 } per qualsiasi tipografia: l'icona dell'app, il codice qr, il logo e il lockup, ciascuno con una nota da incollare nel modulo d'ordine. questa pagina non carica nulla dal server di nessun altro.
+
+site.brandstickers.downloadall = { $slot-1 }scarica tutti gli adesivi{ $slot-2 }: il { $slot-3 } e il { $slot-4 } di ogni adesivo in questa pagina, in un unico zip.
+
+site.brandstickers.heading = adesivi
+
+site.brandstickers.lede = ogni adesivo di { $slot-1 }, pronto per qualsiasi tipografia. scegline uno, scaricane il file e incolla la sua nota nel modulo d'ordine. le note coprono ciò che le tipografie sbagliano per impostazione predefinita: il bordo bianco in più, la linea di taglio e l'inchiostro bianco sotto un adesivo trasparente.
+
+site.brandstickers.llms = [Adesivi]({ $slot-1 } file di stampa per gli adesivi di { $slot-2 }, ciascuno con una nota da incollare nel modulo d'ordine di una tipografia.
+
+site.brandstickers.lockupalt = l'adesivo con il lockup { $slot-1 } su vinile trasparente: il logo sopra { $slot-2 }
+
+site.brandstickers.lockupline = il logo sopra { $slot-1 }, così si sa dove trovarlo.
+
+site.brandstickers.lockupname = lockup, trasparente
+
+site.brandstickers.lockupnote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. stampare uno strato di inchiostro bianco sotto l'intera grafica in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
+
+site.brandstickers.lockupspec = 3 in di altezza · vinile trasparente · taglio in un unico pezzo
+
+site.brandstickers.lockupwhitealt = l'adesivo bianco con il lockup { $slot-1 }
+
+site.brandstickers.lockupwhiteline = tutto bianco, per superfici scure.
+
+site.brandstickers.lockupwhitename = lockup, bianco
+
+site.brandstickers.lockupwhitenote = adesivo trasparente, tagliare in un unico pezzo attorno al logo e alle parole, non attorno a ogni lettera. la grafica è tutta bianca: stampare con inchiostro bianco.
+
+site.brandstickers.logoalt = l'adesivo con il logo { $slot-1 } su vinile trasparente
+
+site.brandstickers.logoblackalt = l'adesivo monocolore con il logo { $slot-1 }
+
+site.brandstickers.logoblackline = un solo inchiostro, { $slot-1 }, per stampa monocolore.
+
+site.brandstickers.logoblackname = logo, un colore
+
+site.brandstickers.logoblacknote = tagliare attorno alla sagoma. la grafica è a un solo colore, { $slot-1 }.
+
+site.brandstickers.logoblackspec = 2 in di altezza · taglio attorno alla sagoma
+
+site.brandstickers.logoline = i raggi e l'anello aperto su vinile trasparente. ciò su cui lo applichi traspare dal centro.
+
+site.brandstickers.logoname = logo, trasparente
+
+site.brandstickers.logonote = adesivo trasparente, tagliare attorno alla sagoma. stampare uno strato di inchiostro bianco sotto l'intero logo in modo che l'oro e l'arancione restino coprenti su qualsiasi superficie. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa.
+
+site.brandstickers.logospec = 2 in di altezza · vinile trasparente · taglio attorno alla sagoma
+
+site.brandstickers.logowhitealt = l'adesivo bianco con il logo { $slot-1 }
+
+site.brandstickers.logowhiteline = tutto bianco, per superfici scure.
+
+site.brandstickers.logowhitename = logo, bianco
+
+site.brandstickers.logowhitenote = adesivo trasparente, tagliare attorno alla sagoma. la grafica è tutta bianca: stampare con inchiostro bianco.
+
+site.brandstickers.mixedheading = una sola nota per un ordine misto
+
+site.brandstickers.mixedintro = se la tipografia ti dà un solo campo per l'intero ordine:
+
+site.brandstickers.mixednote = icona dell'app e codice qr: tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice qr ha la propria zona di quiete dentro la grafica; non ritagliarla. logo e lockup su trasparente: tagliare attorno alla sagoma, il lockup in un unico pezzo, con uno strato di inchiostro bianco sotto l'intera grafica. se l'inchiostro bianco su trasparente non è disponibile, stampare senza e segnalarlo sulla prova di stampa. versioni bianche: la grafica è tutta bianca; stampare con inchiostro bianco.
+
+site.brandstickers.navorder = prima di ordinare
+
+site.brandstickers.navother = altre versioni
+
+site.brandstickers.navproof = controllo della prova
+
+site.brandstickers.navstickers = gli adesivi
+
+site.brandstickers.notelabel = nota per la tipografia
+
+site.brandstickers.orderheading = prima di ordinare
+
+site.brandstickers.otherheading = altre versioni
+
+site.brandstickers.otherintro = per superfici scure, stampa monocolore e superfici di bianco puro.
+
+site.brandstickers.png = { $slot-1 }
+
+site.brandstickers.proofcolors = i colori assomigliano ai valori hex della pagina del brand.
+
+site.brandstickers.proofcut = il taglio segue il bordo, senza un bordo bianco che non hai chiesto.
+
+site.brandstickers.proofheading = controllo della prova
+
+site.brandstickers.proofintro = prima di approvarla:
+
+site.brandstickers.proofscan = il codice qr si legge alla scansione: inquadra la prova sullo schermo con il telefono.
+
+site.brandstickers.proofwhite = sul vinile trasparente, la prova mostra uno strato di inchiostro bianco, oppure la tipografia ha spiegato perché no.
+
+site.brandstickers.qr = il codice qr apre { $slot-1 }.
+
+site.brandstickers.qralt = l'adesivo con il codice qr di { $slot-1 }, crema. apre { $slot-2 }
+
+site.brandstickers.qrbody = tienilo a 0.8 in (2 cm) o più grande e conserva la sua zona di quiete. i suoi occhi sono di un arancione più scuro di proposito, così i telefoni possono leggerli: lasciali così come sono.
+
+site.brandstickers.qrline = apre { $slot-1 }. la zona di quiete attorno al codice fa parte della grafica.
+
+site.brandstickers.qrname = codice qr
+
+site.brandstickers.qrnote = tagliare al bordo della grafica, al vivo, senza bordo bianco aggiunto. il codice ha la propria zona di quiete dentro la grafica; non ritagliarla.
+
+site.brandstickers.qrspec = 2 × 2 in · taglio al bordo · non più piccolo di 0.8 in (2 cm)
+
+site.brandstickers.qrwhitealt = l'adesivo con il codice qr di { $slot-1 } su sfondo bianco. apre { $slot-2 }
+
+site.brandstickers.qrwhiteline = solo per superfici di bianco puro. usa quello color crema in tutti gli altri casi.
+
+site.brandstickers.qrwhitename = codice qr, bianco
+
+site.brandstickers.size = dimensione.
+
+site.brandstickers.sizebody = 2 in è il formato che distribuiamo, ma vanno bene anche 1 in e 3 in. i file del logo e del lockup sono vettoriali e scalano a qualsiasi dimensione. l'icona dell'app e il codice qr sono da 2048 px, che reggono 300 dpi fino a circa 6.8 in.
+
+site.brandstickers.stickersheading = gli adesivi
+
+site.brandstickers.stickersintro = ogni file è dimensionato per la stampa e ognuno è scalabile, quindi ordina il formato che preferisci. opaco o lucido lo scegli tu.
+
+site.brandstickers.title = adesivi · { $slot-1 }
+
+site.brandstickers.usingheading = uso di questi file
+
 site.brandsystem.abuiltaccentispartofhow = { $slot-1 }un accento costruito{ $slot-2 } fa parte di come la cosa è fatta: un bordo con piping, una nervatura, un canale per la cinghia, un gherone, un bordo di pagina. il logo non ci va mai sopra.
 
 site.brandsystem.amemoryyouragentscanworkfrom = una memoria su cui i tuoi agenti possono basarsi.
@@ -932,6 +1094,8 @@ site.chrome.earlydaysonamaconwindows = { $slot-1 }i primi giorni.{ $slot-2 } su 
 
 site.chrome.footer = piè di pagina
 
+site.chrome.gallery = galleria
+
 site.chrome.getstarted = inizia
 
 site.chrome.integrate = integra
@@ -969,6 +1133,8 @@ site.chrome.solstonehome = pagina iniziale di { $slot-1 }
 site.chrome.sourcecodeongithub = codice sorgente su { $slot-1 }
 
 site.chrome.support = supporto
+
+site.chrome.tech = tecnologia
 
 site.chrome.thisdownloadisforacomputeron = questo download è per computer. sei sul telefono? scarica l'app di { $slot-1 } da { $slot-2 }{ $slot-3 } o { $slot-4 }{ $slot-5 }.
 
@@ -1464,6 +1630,8 @@ site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = la
 
 site.downloadandroid.runadbswatchaddressportinstall = esegui { $slot-1 }, sostituendo { $slot-2 } con l'indirizzo connesso dell'orologio e { $slot-3 } con il percorso del file scaricato.
 
+site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = invia un'importazione di grandi dimensioni{ $slot-1 }RUN_USER_INITIATED_JOBS{ $slot-2 }
+
 site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }poi il programma di installazione te lo chiede di nuovo.{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }Vuoi installare questa app?{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }con una nuova versione compare un'altra schermata. la trovi nella prossima sezione. poi l'app si installa e non chiede niente finché non attivi qualcosa.
 
 site.downloadandroid.thesolstoneappforwearosneeds = l'app di { $slot-1 } per { $slot-2 } ha bisogno dell'app di { $slot-3 } sul tuo telefono { $slot-4 }. prendile entrambe da { $slot-5 } o scaricale entrambe direttamente da noi. una copia Play e una copia diretta non possono connettersi. il tuo telefono ha bisogno dei servizi di { $slot-5 } per connettersi all'orologio. se hai già l'app del telefono, cerca un aggiornamento prima di configurare l'orologio.
@@ -1508,6 +1676,16 @@ site.features.afteracorrectionthesummaryrewrittenand = dopo una correzione: il r
 
 site.features.afteryourandroidphonerestartsthesolstone = dopo il riavvio del tuo telefono { $slot-1 }, l'app di { $slot-2 } aspetta che tu tocchi il suo avviso. i backup del telefono e i trasferimenti a un telefono nuovo non portano ciò che non è ancora arrivato nel tuo diario.
 
+site.features.agentrecordalt = la pagina delle attività degli agenti del diario con i conteggi delle richieste salvate e servite e un elenco di richieste di { $slot-1 }
+
+site.features.agentrecordbody = il tuo diario registra che cosa ha chiesto ciascun agente connesso e come è finita ogni richiesta, senza copiare i contenuti rilasciati.
+
+site.features.agentrecordcap = ogni richiesta di un agente connesso viene registrata con il suo esito.
+
+site.features.agentrecordhead = un registro di ogni richiesta degli agenti
+
+site.features.agentrecordpeek = vedilo in un diario: il registro delle attività degli agenti che mostra le richieste e come è finita ciascuna
+
 site.features.agents = agenti
 
 site.features.agentscanstorenewmemoriesinyour = gli agenti possono salvare nuovi ricordi nel tuo diario
@@ -1538,6 +1716,8 @@ site.features.amisheardnamecanstillfindthe = un nome sentito male può comunque 
 
 site.features.anagentsmemoriesinthejournal = i ricordi di un agente{ $slot-1 } nel diario, ognuno con un pulsante elimina
 
+site.features.androidwatchwhere = orologio android
+
 site.features.andtwomore = e altri due
 
 site.features.aneveningsobsidiannotesasyour = le note di { $slot-1 } di una sera, come la racconta il tuo diario.
@@ -1554,11 +1734,17 @@ site.features.apictureattheminuteitwas = una foto, al minuto in cui è stata sca
 
 site.features.apictureinthejournalwithits = una foto nel diario con la sua didascalia
 
-site.features.applehealthouraandstravashownas = Apple Health, Oura e { $slot-1 }, mostrati come sono arrivati, senza medie né confronti.
+site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } e Garmin, mostrati come sono arrivati, senza medie né confronti.
 
-site.features.arecordingstaysonyourwristuntil = una registrazione resta sull'orologio finché { $slot-1 }il tuo telefono non conferma di averla{ $slot-2 }.
+site.features.appsoutalt = impostazioni sulla privacy nell'app di { $slot-1 } per { $slot-2 }, con l'impostazione per le finestre private di Edge e Firefox impostata su inglese, le app di gestione delle password escluse per impostazione predefinita e le parole chiave nei titoli
 
-site.features.asearchforromeo272matchesacross = una ricerca di Romeo: 272 corrispondenze su 50 giorni.
+site.features.appsoutcap = le app di gestione delle password più note partono escluse; aggiungi qualsiasi app in esecuzione o parola chiave del titolo della finestra.
+
+site.features.appsoutpeek = vedilo nell'app: le impostazioni delle app escluse nell'app di { $slot-1 } per { $slot-2 }
+
+site.features.arecordingstaysonyourwristuntil = avvia una sessione sul tuo apple watch, orologio android o orologio Garmin, e ciò che viene detto arriva nel tuo diario attraverso il tuo telefono (per ora Garmin funziona con i telefoni android). ogni app per orologio è progettata per essere leggera, facendo il meno possibile. una registrazione resta al tuo polso finché { $slot-1 }il tuo telefono non conferma di averla{ $slot-2 }.
+
+site.features.asearchforromeo272matchesacross = una ricerca di Romeo trova corrispondenze in giorni diversi del diario demo.
 
 site.features.atranscriptlinewithapossiblename = una riga di trascrizione con un possibile nome accanto a una parola
 
@@ -1577,6 +1763,8 @@ site.features.calendarsstartoff = i calendari partono disattivi{ $slot-1 }#{ $sl
 site.features.chatgptclaudeandgeminiexportsevernoteaudio = esportazioni di { $slot-1 }, { $slot-2 } e Gemini, esportazioni di chat di Telegram e Slack, Evernote, archivi audio, trascrizioni di Fireflies e Whisper, calendari, foto e PDF. le esportazioni di chat con l'IA vengono riconosciute dal contenuto, non dal nome del file.
 
 site.features.checkingandleaving = controllo e uscita
+
+site.features.chooseafolderonyourcomputerphone = scegli una cartella sul tuo computer, telefono o tablet, e ogni modifica al suo interno arriva nel tuo diario. per i tipi di file che scegli, come note, documenti, screenshot e foto, arriva anche ciò che contengono. eliminare dal tuo diario non tocca mai la cartella.
 
 site.features.choosewhichappsarekeptout = scegli quali app tenere fuori{ $slot-1 }#{ $slot-2 }
 
@@ -1601,6 +1789,8 @@ site.features.claudeconnectedwiththekindsofmaterial = { $slot-1 }, connesso, con
 site.features.claudesnotesfromthedemoyear = le note di { $slot-1 } dell'anno demo. puoi eliminarle una per una.
 
 site.features.confidentialprocessingthatchecksbeforeitsends = elaborazione confidenziale che controlla prima di inviare{ $slot-1 }#{ $slot-2 }
+
+site.features.connectgmailoranotherimapmailbox = connetti { $slot-1 } o un'altra casella di posta IMAP, e l'email che hai scritto arriva accanto al messaggio a cui ogni risposta rispondeva. il tuo diario legge la tua casella di posta in sola lettura, senza che sol pbc entri nell'accesso né nella sincronizzazione, e non arriva nulla finché non scegli quale posta includere. le email che elimini dalla tua casella lasciano anche il tuo diario.
 
 site.features.connectgranolawithyourownpersonalapi = connetti { $slot-1 } con la tua chiave API personale, che è inclusa in { $slot-2 } Business ed Enterprise. le tue riunioni arrivano con le trascrizioni, i riepiloghi e le note private, e le riunioni nuove e modificate seguono entro un'ora. il tuo diario usa la chiave solo per leggere le tue riunioni da { $slot-3 }.
 
@@ -1630,7 +1820,17 @@ site.features.exportasanordinaryzip = esportazione, come uno zip ordinario.
 
 site.features.fixwhospokeorwhathappenedonce = correggi una volta chi ha parlato o cos'è successo, e la correzione si riflette nel resto del diario.
 
+site.features.folderalt = la cartella del diario demo aperta nel Finder: cartelle giornaliere datate, directory degli stream e file audio.flac, audio.jsonl e stream.json
+
+site.features.foldercap = un giorno del diario demo nel Finder: cartelle datate e file in formato aperto su disco.
+
+site.features.folderpeek = vedilo in un diario: la cartella del diario demo aperta nel Finder, con directory datate e file in formato aperto
+
+site.features.foldersyouchoosecomein = le cartelle che scegli arrivano nel diario{ $slot-1 }#{ $slot-2 }
+
 site.features.foreachagentchoosewhatitmay = per ogni agente, { $slot-1 }scegli cosa può leggere{ $slot-2 } (trascrizioni, messaggi, note, documenti, calendario, foto, luoghi, persone, testo sullo schermo, corpo) e quali parti della tua vita può consultare.
+
+site.features.garminwhere = Garmin
 
 site.features.howanagentreachesyourjournal = come un agente si connette al tuo diario.
 
@@ -1762,11 +1962,27 @@ site.features.seeitinajournalyourjournal = vedilo in un diario: cosa racconta il
 
 site.features.show = mostra
 
+site.features.sitesalt = l'elenco dei siti lasciati fuori nell'estensione di { $slot-1 }, con bank.example.com e mail.google.com esclusi
+
+site.features.sitescap = lascia fuori qualsiasi sito nell'estensione di { $slot-1 }, e smetti di escluderlo quando vuoi.
+
+site.features.sitespeek = vedilo nell'estensione di { $slot-1 }: impostazioni dei siti lasciati fuori
+
 site.features.solpbcrunsityourjournalverifies = { $slot-1 } gestisce il servizio. il tuo diario verifica la build pubblicata prima di inviare. se non può completare il controllo, non invia nulla. nessun contenuto viene conservato, nessuna persona lo esamina e nulla viene usato per l'addestramento.
 
 site.features.somanycapabilitiessearchorfilterby = così tante funzionalità. cerca o filtra per dispositivo
 
+site.features.sourcesalt = l'app di { $slot-1 } per { $slot-2 }, connessa, con riquadri separati per audio, schermo, browser, Obsidian, screenshot e cartelle, con gli interruttori attivi su audio, schermo, Obsidian e screenshot
+
+site.features.sourcesbody = attiva il tuo schermo, il tuo audio, i tuoi browser, { $slot-1 }, gli screenshot o le cartelle uno alla volta nell'app di { $slot-2 }, e metti in pausa ciascuno quando vuoi.
+
+site.features.sourcescap = ogni fonte si attiva o si disattiva per conto suo nell'app di { $slot-1 }.
+
+site.features.sourceshead = ogni fonte ha il proprio interruttore
+
 site.features.sourcesondevicesyoulivewith = fonti sui dispositivi con cui vivi
+
+site.features.sourcespeek = vedilo nell'app: i comandi delle fonti nell'app di { $slot-1 } per { $slot-2 }
 
 site.features.streamingvideostepsaside = il video in streaming si fa da parte{ $slot-1 }#{ $slot-2 }
 
@@ -1918,6 +2134,8 @@ site.features.yourdayyourweekandyouryearx246a80d2 = il tuo giorno, la tua settim
 
 site.features.yourdevices = i tuoi dispositivi
 
+site.features.youremailwhatyouwroteandwhat = la tua email: ciò che hai scritto e ciò a cui hai risposto{ $slot-1 }#{ $slot-2 }
+
 site.features.yourgranolameetingscomein = le tue riunioni di { $slot-1 } arrivano{ $slot-2 }#{ $slot-3 }
 
 site.features.yourjournalfindsfacesinyourmeeting = il tuo diario trova volti nelle registrazioni delle tue riunioni e offre foto sulla pagina di ogni persona. scegline una, di' che non è quella persona, oppure nessuna. è attivo per impostazione predefinita, e puoi disattivarlo e cancellare i dati del volto nelle impostazioni.
@@ -1936,7 +2154,7 @@ site.features.yoursleepstepsandworkoutsasthey = il tuo sonno, i passi e gli alle
 
 site.features.yourterminalastext = il tuo terminale, come testo{ $slot-1 }#{ $slot-2 }
 
-site.features.yourwatchhandsoffwithcare = il tuo orologio fa il passaggio con cura{ $slot-1 }#{ $slot-2 }
+site.features.yourwatchhandsoffwithcare = un'app leggera per orologio per ciò che viene detto{ $slot-1 }#{ $slot-2 }
 
 site.featuresbrowser.capabilities = funzionalità
 
@@ -2244,7 +2462,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } su un { $slot-
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } su { $slot-2 }: buon pomeriggio, audio attivo. posizione, schermo, calendario, { $slot-3 }, screenshot e { $slot-4 } pronti per la configurazione. in basso, la marca del diario
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = { $slot-1 } su { $slot-2 }: buonasera, schermo attivo con attività, browser attivi, audio e { $slot-3 } disattivi, screenshot pronti per la configurazione. connessione attiva. stato: tutto in pari, schermo 2 minuti finora, ultima ricezione proprio ora
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = l'app di { $slot-1 } per { $slot-2 } è connessa, con schermo attivo, audio e { $slot-3 } disattivi e cartelle pronte per la configurazione
 
 site.featuresdevices.sound = suono
 
@@ -2370,15 +2588,137 @@ site.featuresevidence.yourcorrectionyou = la tua correzione{ $slot-1 }tu{ $slot-
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = il tuo diario conserva separatamente l'audio, ciò che ha riconosciuto, il suo riepilogo e le tue correzioni. un'interpretazione della tua giornata arricchisce un ricordo e non riscrive mai ciò che è stato detto. { $slot-1 }una correzione{ $slot-2 } è tua e puoi ritirarla.
 
+site.home.altday = Martedì, prima che faccia luce: una pagina illustrata di diario di una giornata del diario di William, sopra una stanza illuminata da una candela
+
+site.home.altpeople = Le persone con cui ho passato il 2025: una costellazione di ritratti e nomi disposti intorno a chi tiene il diario
+
+site.home.altphotos = 2025 un anno in foto: una fotografia dal diario di William con una citazione parlata di quel giorno e una linea temporale dell'anno
+
+site.home.altplaces = Dove ho passato il 2025: una mappa scura dei viaggi tra Stratford-upon-Avon e Londra con segnaposti fotografici e una linea temporale dell'anno
+
+site.home.altportrait = L'anno che non miglioreresti: un ritratto di William disegnato a partire dal suo diario, sopra una scrivania e una finestra smerigliata alle prime luci dell'alba
+
+site.home.altweek = Distanti, non sciolti: una doppia pagina di libro aperta su una settimana di ottobre del diario di William
+
+site.home.checklede = non devi fidarti della nostra parola. ognuna di queste cose puoi verificarla tu stesso.
+
+site.home.closehead = il tuo diario può iniziare oggi
+
+site.home.closelede = gratuito e open source, su un computer tuo.
+
+site.home.colcheck = come controllare
+
+site.home.coltrue = cosa è vero
+
+site.home.itwritesitself = si scrive da solo
+
+site.home.makeshead = poi un agente IA che scegli tu, come { $slot-1 } o { $slot-2 }, può lavorarci sopra.
+
+site.home.makessub = ciascuno di questi è stato creato da un diario demo che abbiamo scritto, un anno della vita di William Shakespeare.
+
+site.home.makestabslabel = cose che un agente ha creato dal diario di William
+
+site.home.openrealthing = apri l'originale
+
+site.home.r1check = { $slot-1 }apri la cartella{ $slot-2 }. fanne un backup, tramandala, portala ovunque.
+
+site.home.r1true = il tuo diario è una cartella sul tuo disco, in formati aperti.
+
+site.home.r2check = ogni fonte ha { $slot-1 }il proprio interruttore{ $slot-2 } nell'app di { $slot-3 }, e puoi metterla in pausa.
+
+site.home.r2true = scegli tu cosa entra.
+
+site.home.r3check = su mac e { $slot-1 }, le { $slot-2 }app che lasci fuori{ $slot-3 } non compaiono mai nei fotogrammi dello schermo, e le app di gestione delle password più note partono escluse. puoi anche { $slot-4 }lasciare fuori dei siti{ $slot-5 }.
+
+site.home.r3true = scegli tu quali app e siti tenere fuori.
+
+site.home.r4checkshort = { $slot-1 }un modello in locale{ $slot-2 } sul tuo computer, oppure porta il tuo, o scegli un provider.
+
+site.home.r4true = il ragionamento avviene dove scegli.
+
+site.home.r5check = attivalo e i tratti in cui parlano altre persone vengono { $slot-1 }lasciati fuori{ $slot-2 }.
+
+site.home.r5true = puoi lasciare fuori le altre voci.
+
+site.home.r6check = scegli l'agente e ciò che può vedere. ciò che legge va al servizio che esegue quell'agente, e il tuo diario conserva { $slot-1 }un registro di ogni richiesta{ $slot-2 }.
+
+site.home.r6true = nulla legge il tuo diario a meno che tu non lo connetta. un agente che connetti vede solo ciò che consenti, e non può modificare o eliminare ciò che è nel tuo diario.
+
+site.home.r7check = è scritto nel nostro { $slot-1 }atto costitutivo{ $slot-2 }. non può essere modificato senza la firma personale del nostro fondatore, jeremie miller, e dopo di lui il linguaggio può solo diventare più forte, mai più debole.
+
+site.home.r7true = { $slot-1 } non può vendere o dare in licenza i tuoi dati, nemmeno anonimizzati o aggregati.
+
+site.home.r8check = vive sul tuo computer, e il codice che lo legge è { $slot-1 }tutto open source e pubblico{ $slot-2 }.
+
+site.home.r8true = se { $slot-1 } sparisse, il tuo diario continuerebbe comunque ad aprirsi.
+
+site.home.readajournalfirst = leggi prima un diario
+
+site.home.seegallery = vedi una galleria di cose create dal diario di William →
+
+site.home.step1body = gratuito, su un computer tuo. i tuoi dispositivi possono abbinarsi in seguito.
+
+site.home.step1head = installalo
+
+site.home.step1linux = un comando nel tuo terminale
+
+site.home.step1mac = trascina due app in Applicazioni
+
+site.home.step1win = avvia il programma di installazione, nessun accesso amministratore necessario
+
+site.home.step2alt = l'app di { $slot-1 } per { $slot-2 }, connessa, con i riquadri per audio, schermo, browser, Obsidian, screenshot e cartelle, con gli interruttori attivi su audio, schermo, Obsidian e screenshot
+
+site.home.step2body = attiva lo schermo, l'audio o qualsiasi altra fonte, una alla volta. metti in pausa qualsiasi parte quando vuoi.
+
+site.home.step2head = scegli cosa entra
+
+site.home.step3alt = un'attività nel diario demo: Avviate le tre barche, con il suo orario, nota del calendario, link al luogo per Clopton Bridge e riepilogo scritto
+
+site.home.step3body = sono i tuoi dispositivi a tenere tutto. rileggi qualsiasi giorno: cosa hai fatto, con chi eri e di cosa si è parlato.
+
+site.home.step3head = vivi la tua giornata
+
+site.home.tabday = un giorno
+
+site.home.tabpeople = un anno di persone
+
+site.home.tabphotos = un anno in foto
+
+site.home.tabplaces = un anno di luoghi
+
+site.home.tabportrait = un anno in un ritratto
+
+site.home.tabweek = una settimana
+
+site.home.watchitplay = guardalo dal vivo
+
+site.home.williamalt = il diario demo di William aperto su mercoledì 22 ottobre, con la sequenza della sua giornata e il riepilogo di una prova mattutina al The Theatre
+
+site.home.williambody = abbiamo scritto un diario demo: un anno nella vita di William Shakespeare, il 1595, tenuto sulle date del 2025, in stile docudramma. l'intero diario è pubblico e tutto ciò che un agente ha realizzato in questa pagina viene da lì.
+
+site.home.williamcta = apri il diario di William
+
+site.home.williamhead = leggi un diario prima di tenerne uno
+
+site.index.adaysactivitieswiththeafternoonofthe = le attività di una giornata nel diario demo, con un riepilogo dell'intaglio di tre barche di corteccia, la correzione di William e un link al luogo per Clopton Bridge
+
 site.index.alwayslocal = sempre in locale
 
 site.index.anotefromthefounder = una nota del fondatore
 
 site.index.applewatch = { $slot-1 }
 
+site.index.augustthreeweekshomeandthehouse = Agosto: tre settimane a casa e la casa
+
+site.index.autumnandwinterbyletter = Autunno e inverno: per lettera
+
 site.index.awatercolorportraitofjeremie = un ritratto ad acquerello di jeremie miller, sorridente, con gli occhiali bianchi
 
 site.index.checkitsours = controlla che sia nostro
+
+site.index.christmasworkkeptyouinlondon = { $slot-1 }Natale:{ $slot-2 } Il lavoro ti ha trattenuto a Londra. La notte di Natale hai pensato alla sua tavola per nove e al fazzoletto grigio che le avevi mandato.
+
+site.index.howwerethingsbetweenanneandme = Come andavano le cose tra me e Anne l'anno scorso?
 
 site.index.howyourjournalworks = come funziona il tuo diario
 
@@ -2398,9 +2738,37 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }i tuoi agenti
 
 site.index.nextpart = parte successiva
 
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 agosto, la passeggiata verso Shottery:{ $slot-2 } Avevi iniziato a trasformare in una scena la storia del braccio rotto di suo cugino e ti sei fermato. Lei ha detto: "Ti ho sentito fermarti". Dopo, avete camminato per quasi un'ora senza parlare. ({ $slot-3 }link{ $slot-4 })
+
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 settembre:{ $slot-2 } La sua risposta era affettuosa. "Avrei preferito che tu mangiassi". Era passata davanti alla casa e: "È andato un altro vetro; non l'ho riparato".
+
+site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 agosto, fuori dalla casa grande:{ $slot-2 } Alla fine le hai risposto: "Lavoro lì. Non vivo lì… Qui". Lei ha indicato quella casa. Le hai chiesto tre anni e lei ha detto: "Te li do finché non arriverò a crederti". ({ $slot-3 }link{ $slot-4 })
+
+site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 novembre:{ $slot-2 } Hai approvato il modo in cui aveva gestito i soldi del bucato e le hai detto quale parte dei soldi di Natale poteva "spendere, senza scrivere prima".
+
+site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 agosto, sulla porta mentre uscivi:{ $slot-2 } "Ripara il retro. E quando scrivi, di' qualcosa".
+
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 dicembre:{ $slot-2 } "Mi hai chiesto una cosa al ruscello di Shottery e ho risposto male. Lavoro a Londra. Vivo dove sei tu". Le hai anche detto che non avevi ancora chiesto il prezzo di nessuna casa: "Dimmi quando salta un altro vetro". ({ $slot-3 }link{ $slot-4 })
+
+site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 agosto:{ $slot-2 } Hai cancellato tre inizi di lettera e hai mandato quello semplice, con le cifre vere e: "Tre anni… Di' se sono troppi".
+
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 luglio:{ $slot-2 } Sei tornato a piedi perché un cavallo costava troppo e sei arrivato con le vesciche scoppiate. Lei ti ha medicato i piedi e ha detto soltanto: "Sei in cortile. È tutto ciò che dico".
+
+site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 marzo, a casa:{ $slot-2 } Hai riferito il giudizio di Mistress Ansell sulla commedia. Anne ha detto che le signore avevano fatto bene a far aspettare gli uomini, "e un anno intero era poco", aggiungendo: "Possiamo trovarci d'accordo sul giuramento di un gentiluomo e non concordare mai su un teatro". ({ $slot-3 }link{ $slot-4 })
+
+site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 aprile, al ruscello:{ $slot-2 } Lei ha chiesto: "Londra è dove lavori, Will, o dove vivi?". Hai detto "Entrambe le cose", e lei ha ribattuto: "Erano tre risposte. Io ne avevo chiesta una". ({ $slot-3 }link{ $slot-4 }) Ci stavi ancora rimuginando lungo il ritorno a cavallo da Oxford.
+
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 aprile, i soldi:{ $slot-2 } Avevi pensato di portare 60 scellini, ma 42 erano andati in silenzio a saldare i debiti di tuo padre, così ne hai portati 18. Lei non ti ha concesso attenuanti per averci provato: "Con i buoni propositi non si compra il malto". ({ $slot-3 }link{ $slot-4 })
+
+site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 agosto:{ $slot-2 } "Non promettermi una casa, Will. Comprane una e ci crederò". Hai ammesso di non averne vista nessuna. ({ $slot-3 }link{ $slot-4 })
+
 site.index.oneachofyourown = su ciascuno dei tuoi dispositivi, scegli cosa l'app di { $slot-1 } prende per il tuo diario, e puoi metterla in pausa quando vuoi.
 
 site.index.onlyyours = solo tuo
+
+site.index.overallitwentwellthoughnotsmoothly = Nel complesso è andata bene, anche se non senza intoppi. Avete iniziato il 2025 distanti, con pochi soldi e una domanda difficile di Anne a cui ti sei sottratto. Entro la fine dell'anno le avevi risposto per iscritto. Anne compare in 118 attività di quell'anno. Ho letto per intero circa 20 di quelle principali, quindi questo resoconto segue il filo conduttore più che ogni singolo scambio.
+
+site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Nel complesso:{ $slot-2 } I soldi e il tuo tempo a Londra sono stati la tensione di tutto l'anno. Anne continuava a chiedere risposte schiette invece che bei discorsi, e tu hai iniziato piano piano a darle. L'anno si è chiuso con la casa ancora promessa, ma con più fiducia tra voi rispetto ad aprile.
 
 site.index.previouspart = parte precedente
 
@@ -2426,11 +2794,17 @@ site.index.solstonethejournalyouve = { $slot-1 } · il diario che hai sempre vol
 
 site.index.solstonethejournalyouve2 = { $slot-1 }: il diario che hai sempre voluto, tenuto per te
 
+site.index.springthequestionyoudodged = Primavera: la domanda a cui ti sei sottratto
+
+site.index.theactivitypagewithclaudecodesfourteen = la pagina delle attività del diario mostra le dodici richieste di Claude Code per questa risposta. nove sono state servite, due hanno restituito "nessuna corrispondenza" e una non si è potuta completare.
+
 site.index.thejournalyouvealways = il diario che hai sempre voluto, tenuto per te.
 
 site.index.thesolstoneapponeachdevicefrom = l'app di { $slot-1 } su ogni dispositivo, nelle versioni pubblicate. { $slot-2 } e { $slot-3 } sono mostrati con dati di prova.
 
 site.index.thesolstonemenuona = il menu di { $slot-1 } su un mac: connesso, tutto in pari, pausa, apri impostazioni, apri diario, informazioni su { $slot-2 }, cerca aggiornamenti, esci da { $slot-3 }
+
+site.index.thewholeansweraasitcameback = la risposta intera, così come è arrivata
 
 site.index.weaskedclaudecodethisonceand = lo abbiamo chiesto una sola volta a { $slot-1 }, che ha lavorato a partire dal diario demo. la risposta è mostrata così com'è arrivata, insieme al registro del diario{ $slot-2 } con ciò che l'agente ha chiesto.
 
@@ -2540,7 +2914,11 @@ site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstr
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = la chiave di versione a monte nel README di { $slot-1 }:
 
+site.integrate.agentsthatsupportmcpresourcescanalso = gli agenti che supportano le risorse MCP possono leggere queste immagini e clip anche come risorse. ogni elemento restituito da uno strumento ha un { $slot-1 } nel suo { $slot-2 }, { $slot-3 } o { $slot-4 }. una sessione con { $slot-5 } o successiva riceve anche un blocco MCP { $slot-6 } dopo l'immagine o la clip incorporata (non con { $slot-7 } né con { $slot-8 }). { $slot-9 } elenca gli indirizzi { $slot-10 } leggibili da questa connessione: foto e screenshot importati, foto del profilo, un momento sullo schermo e clip audio, ciascuno solo con i tipi e le opzioni richiesti. { $slot-11 } ne restituisce uno come { $slot-12 } in base64, con la stessa concessione, pausa e gli stessi controlli degli strumenti. l'attività dell'agente lo elenca come { $slot-13 }. { $slot-14 } è sempre vuoto e non ci sono sottoscrizioni. questi indirizzi si leggono solo attraverso una connessione e la sua concessione. il diario non crea link pubblici.
+
 site.integrate.ahiddenactivityandwhatyourjournal = un'attività nascosta e ciò che il tuo diario ha scritto per essa, come il suo racconto, restano fuori dalla ricerca, e un agente non può raggiungerli. i risultati della ricerca contrassegnano le attività con Racconti e riflessioni settimanali come { $slot-1 }. leggi i brani della fonte prima di trattare un riepilogo come le parole di qualcuno. lasciare un ricordo o una citazione fuori dalla pagina della settimana lascia la sua fonte disponibile agli altri strumenti.
+
+site.integrate.anyofthesekindstranscriptsmessagestransactions = puoi scegliere tra:{ $slot-1 }{ $slot-2 }trascrizioni{ $slot-3 }: ciò che è stato detto nelle tue registrazioni e importazioni, in forma di testo, mai le immagini dello schermo. l'opzione { $slot-4 }includi audio{ $slot-5 } consente all'agente di chiedere clip audio di una registrazione finché il tuo diario la conserva.{ $slot-6 }{ $slot-7 }messaggi{ $slot-8 }: le parole scritte e inviate nelle chat e nelle chat con IA che hai importato e nelle email che hai scelto di tenere, con i soli nomi degli allegati. un agente ha bisogno sia delle trascrizioni sia dei messaggi per leggere una conversazione quando il tuo diario non sa se era parlata o scritta.{ $slot-9 }{ $slot-10 }transazioni{ $slot-11 }: ricevute, ordini, prenotazioni, pagamenti e trasferimenti.{ $slot-12 }{ $slot-13 }entità{ $slot-14 }: persone, luoghi e progetti che il tuo diario conosce, e ciò che ha annotato su di loro. l'opzione { $slot-15 }foto del profilo{ $slot-16 } aggiunge la foto che il diario mostra per una persona.{ $slot-17 }{ $slot-18 }riepiloghi{ $slot-19 }, concessi come faccette: nomi e descrizioni delle faccette, con attività, eventi e riepiloghi archiviati al loro interno.{ $slot-20 }{ $slot-21 }testo sullo schermo{ $slot-22 }: testo riconosciuto sugli schermi o mostrato nel terminale, con l'ora in cui è apparso. indica ciò che era visibile, non ciò che hai letto, digitato o fatto. password e altri segreti vengono mascherati per quanto possibile. le tue regole di oscuramento non si applicano. l'opzione { $slot-23 }includi screenshot{ $slot-24 } permette all'agente di vedere i tuoi screenshot e di chiedere un'immagine dello schermo in un dato momento, finché il diario conserva la registrazione.{ $slot-25 }{ $slot-26 }corpo{ $slot-27 }: misurazioni, sonno, allenamenti, sessioni di consapevolezza e ciò che hai annotato, come cibo o sintomi, importati da app e dispositivi come Apple Health, Oura o { $slot-28 }, con i valori e le note che hai scritto.{ $slot-29 }{ $slot-30 }note{ $slot-31 }: note che importi, evidenziazioni e note salvate da altri agenti.{ $slot-32 }{ $slot-33 }documenti{ $slot-34 }: testo di documenti importati come PDF e file Word.{ $slot-35 }{ $slot-36 }calendario{ $slot-37 }: eventi dei calendari che hai connesso o importato.{ $slot-38 }{ $slot-39 }luoghi{ $slot-40 }: luoghi e orari dalla cronologia delle posizioni del tuo diario, al livello di dettaglio che scegli. i luoghi che hai nascosto restano esclusi.{ $slot-41 }{ $slot-42 }foto{ $slot-43 }: foto che importi, sia le immagini sia quello che il tuo diario vi ha descritto.
 
 site.integrate.aplainlistleavesoutsegmentsthat = un elenco semplice lascia fuori i segmenti che tengono solo registri del corpo: le rilevazioni, gli allenamenti e il sonno importati da Apple Health o Oura. i registri del corpo si leggono con il permesso corpo; senza, nessuno viene elencato o contato, e { $slot-1 } lo dice. l'elenco di un giorno nomina le loro fonti in { $slot-2 }, come { $slot-3 } o { $slot-4 }. per elencare i segmenti di una fonte, passa una di quelle etichette, esattamente come data, come { $slot-5 }, con { $slot-6 } e senza { $slot-7 }. aggiungi { $slot-8 }, che ha bisogno di { $slot-9 }, per tenere un solo tipo di elemento, come lo nominano gli elementi della fonte, per esempio frequenza cardiaca a riposo, allenamento o sonno. la risposta allora aggiunge { $slot-10 } e { $slot-11 }, gli intervalli in cui questa connessione non può leggere nulla da quella fonte (un vuoto significa nessun segmento, non che non sia successo nulla). una pagina di rilevazioni può essere corta, quindi continua a leggere mentre { $slot-12 } è presente. nessuna etichetta elenca gli allenamenti di { $slot-13 }: { $slot-14 } li conta, la ricerca li trova, e { $slot-15 } elenca l'attività tenuta per ciascuno, quando ne ha una.
 
@@ -2548,13 +2926,27 @@ site.integrate.aprofilepicthephotoyourjournalshows = una foto del profilo, la fo
 
 site.integrate.asignedinagentstays = un agente che ha eseguito l'accesso resta connesso mentre è in uso. dopo 30 giorni senza uso va in pausa finché non lo riprendi. puoi anche mettere in pausa qualsiasi agente. se configuri di nuovo un agente, connettilo di nuovo dalla sua pagina nel tuo diario e quello conserva le sue note. una chiave di script dura finché non la revochi.
 
+site.integrate.audioclipsneedtranscriptsandits = le clip audio richiedono le trascrizioni e l'opzione includi audio, concessa come { $slot-1 }. va attivata anche per una connessione alle trascrizioni già esistente. con questa opzione, { $slot-2 } e { $slot-3 } contrassegnano con { $slot-4 } un segmento la cui registrazione è ancora nel tuo diario. per ascoltarne una parte, passa un singolo { $slot-5 } del segmento a { $slot-6 } con { $slot-7 }, più { $slot-8 } e { $slot-9 } quando servono. salvo diversa indicazione, la clip parte dall'inizio del segmento e dura 30 secondi, con un massimo di 60. è un nuovo WAV mono a 16 kHz decodificato dalla registrazione, senza i metadati del file originale, inviato come blocco MCP { $slot-10 } in { $slot-11 } a { $slot-12 }, o come base64 in { $slot-13 } se passi { $slot-14 }. se compare { $slot-15 }, la registrazione continua: passalo come { $slot-16 } per la parte successiva. un segmento con più registrazioni indica { $slot-17 } e le elenca in { $slot-18 }. ripeti la chiamata passandone una come { $slot-19 }. quando il tuo diario non conserva più la registrazione, { $slot-20 } indica { $slot-21 }. il diario non crea link pubblici per le clip.
+
+site.integrate.calendarresultscarryajournallink = i risultati del calendario da search e fetch portano un link del diario al giorno dell'evento, o al giorno in cui è stata registrata una modifica, anche un giorno tranquillo o futuro. { $slot-1 } conserva una sola versione: { $slot-2 }, ogni evento per com'è ora nei giorni in cui si svolge, oppure { $slot-3 }, ogni modifica nel giorno in cui è stata registrata. senza questo parametro ottieni entrambe. { $slot-4 } conserva solo le voci del calendario la cui modifica registrata cade in quel giorno o prima, per rispondere a una data precedente. filtra ciò che il tuo diario contiene ora e non riproduce modifiche o rimozioni successive. entrambi richiedono calendario, funzionano senza una query e non si possono combinare con { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } o un tipo diverso dal calendario.
+
+site.integrate.cycleandpregnancyneedsbodyandits = le voci su ciclo e gravidanza (ciclo mestruale, fertilità, gravidanza e relative annotazioni da { $slot-1 } o { $slot-2 }) restano escluse con il solo accesso a corpo. servono corpo e l'opzione ciclo e gravidanza, concessa come { $slot-3 }. le connessioni a corpo già esistenti le lasciano escluse finché non attivi l'opzione.
+
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
 site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non apre un codice di abbinamento. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
 
-site.integrate.facetswithtranscriptsorbody = faccette, con trascrizioni, messaggi o dati del corpo
+site.integrate.eachgroupandthetotalalsogivestarttimecount = ogni gruppo e il { $slot-1 } danno anche { $slot-2 }, quante attività hanno un'ora di inizio locale nota, compresi i momenti senza durata come le foto, e { $slot-3 }, quante hanno una durata superiore a zero. usa { $slot-4 } per sapere quando sono iniziate le cose, e { $slot-5 } con { $slot-6 } per sapere quanto sono durate. quando { $slot-7 } include { $slot-8 }, un gruppo può portare un { $slot-9 } che apre una delle attività di quella persona nel { $slot-10 } del gruppo, contando { $slot-11 } e { $slot-12 } a meno che tu non passi { $slot-13 }. un gruppo senza alcuna attività collegabile a quel giorno non ne ha.
+
+site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } accetta un nome visualizzato, un riferimento a un'entità come quelli dati da { $slot-2 }, oppure l'id e la faccetta di un'entità scritti come { $slot-3 }. un id da solo viene letto come testo semplice. { $slot-4 } restringe quali attività vengono cercate. un'attività che nomina qualcuno solo tramite nome visualizzato può corrispondere a due entità con quel nome.
+
+site.integrate.experiencesareyourjournalsthirdpersonaccounts = le esperienze sono i resoconti in terza persona che il tuo diario fa degli episodi significativi. ciascuna raggruppa una o più attività e ha un titolo, un riepilogo e una sequenza di momenti. con i riepiloghi, { $slot-1 } le cerca per titolo, riepilogo e momenti nelle faccette leggibili dalla connessione, e { $slot-2 } ne legge una per intero, con i dettagli delle attività. { $slot-3 } le elenca per una singola settimana e nella prima pagina di un intervallo di date. le esperienze nascoste restano escluse. persone, luoghi, foto e screenshot di ciascuna seguono i permessi della connessione.
+
+site.integrate.facetswithtranscriptsorbody = riepiloghi, con trascrizioni, messaggi, testo dello schermo, corpo, note, documenti o foto
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano anche { $slot-4 }: fino a 12 riferimenti letti in una chiamata. ogni elemento porta il proprio risultato o errore, nell'ordine in cui li hai dati. leggi un elemento da solo quando raggiunge il limite di dimensione del batch, e usa { $slot-5 } solo con un singolo { $slot-6 }. { $slot-7 } accetta { $slot-8 } per un riepilogo dentro ogni giorno di { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } o { $slot-13 }. { $slot-14 } dà un conteggio delle persone elencate come presenti o udite, con fino a 50 altre persone al giorno. un riepilogo usa solo ciò che la connessione può leggere, e per ogni tipo che non può leggere compare una nota al suo posto.
+
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = per corpo, { $slot-1 } restituisce ciò che il tuo diario conserva per ogni giorno, per fonte e per app o dispositivo che lo ha rilevato: { $slot-2 } con passi, distanza e calorie attive, { $slot-3 } con l'ora di andare a letto, il risveglio, il tempo di sonno e { $slot-4 }, cioè il tempo in ogni fase del sonno, con il tempo di veglia separato da quello di sonno, e { $slot-5 } con il minimo, il massimo e il numero di misurazioni per frequenza cardiaca a riposo, variabilità della frequenza cardiaca e frequenza cardiaca, oltre all'ora in cui si sono verificati il minimo e il massimo della giornata. ogni notte è associata al mattino in cui si è conclusa. ciò che è accaduto la sera prima figura nel giorno precedente e una notte interrotta può avere più voci. non si fanno medie, confronti o punteggi. un totale di movimento o una misurazione che il diario non riesce a leggere torna come nota. il documento giornaliero di corpo, che trovi cercando in corpo o leggi con { $slot-6 }, mostra gli stessi valori e intervalli, i totali giornalieri di passi, distanza e piani saliti e le fasi del sonno da { $slot-7 } e { $slot-8 }. le voci giornaliere di { $slot-9 } su prontezza, sonno e attività appaiono per nome, senza punteggi o valori.
 
 site.integrate.forexampletheparamsofafew = per esempio, i { $slot-1 } di alcune richieste { $slot-2 }:
 
@@ -2564,7 +2956,13 @@ site.integrate.forphotosincludelistsupto50aday = per le foto, { $slot-1 } ne ele
 
 site.integrate.forplacesincludelistsupto50aday = per i luoghi, { $slot-1 } elenca fino a 50 visite, permanenze e intervalli di rilevazioni della posizione al giorno, ciascuno con un { $slot-2 } che { $slot-3 } legge per intero. { $slot-4 } e { $slot-5 } con i luoghi in { $slot-6 } restituiscono in prima pagina anche { $slot-7 } e i tuoi luoghi, con il numero di giorni in cui compaiono, il numero di visite e permanenze e la somma delle durate note. la ricerca per luoghi restituisce un risultato al giorno, con coordinate esatte, celle di ~1 km o solo nomi, a seconda della tua scelta. se la fotocamera ha registrato luogo e ora di una foto importata, la foto aggiunge una visita puntuale con la stessa ora d'inizio e di fine. una sola foto quindi non conta mai come permanenza.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le citazioni del titolare, ciascuna con l'attività da cui proviene, se per quella settimana esiste una pagina. un intervallo lascia fuori le righe delle attività e restituisce fino a 100 giorni alla volta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
+site.integrate.getentityreturnsupto100notesapage = { $slot-1 } restituisce fino a 100 note a pagina, dalla più recente. { $slot-2 } impostato su { $slot-3 } inverte l'ordine e, con un singolo { $slot-4 }, passare { $slot-5 } come { $slot-6 } con gli stessi argomenti legge la pagina successiva, mentre { $slot-7 } le conta tutte. { $slot-8 } legge un'entità a quel giorno: le note datate dopo vengono escluse e { $slot-9 } resta fermo a quel giorno o prima, mentre le note senza data e la descrizione tornano invariate. { $slot-10 } impostato su false esclude l'immagine ma mantiene { $slot-11 } e { $slot-12 }. { $slot-13 } impostato su true unisce le note e la descrizione di ciascuna faccetta da ogni faccetta visibile da questa connessione che contiene l'entità, e non legge mai altre faccette. anche { $slot-14 } accetta { $slot-8 }, mantenendo solo le faccette in cui l'entità ha una nota datata, un giorno in cui è stata vista l'ultima volta o, con i riepiloghi, un'attività in quel giorno o prima. il suo parametro { $slot-15 } impostato su true aggiunge a ogni riga una breve descrizione, il numero di note, { $slot-9 } e, con i riepiloghi, in quante attività e in quanti giorni è comparsa l'entità con il suo primo e l'ultimo giorno.
+
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } con { $slot-2 }, { $slot-3 }, { $slot-4 } impostato su { $slot-5 } e { $slot-6 } impostato su true restituisce solo { $slot-7 } e { $slot-8 } fino a 366 giorni, senza le righe dei giorni, e il suo { $slot-9 } è sempre null. richiede entità e riepiloghi. elenca fino a 200 persone e 500 coppie entro 96 KiB, prima le persone; { $slot-10 } e { $slot-11 } dicono ciascuno quando il proprio elenco si è fermato prima. ogni persona mantiene il riferimento, il link e conteggi separati per le foto importate, e solo la presenza o l'essere stati uditi conta per presenza e coppie.
+
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } con { $slot-2 } e { $slot-3 } legge un intervallo di date fino a 366 giorni, come un mese o un anno, una riga al giorno: il suo link al diario, il conteggio delle attività e il ricordo principale, più lo stato del giorno e le citazioni del titolare, ciascuna con l'attività da cui proviene, se per quella settimana esiste una pagina. un intervallo lascia fuori le righe delle attività. restituisce fino a 100 giorni alla volta, o quanti giorni entrano in modalità compatta; passa { $slot-4 } come { $slot-5 } con gli stessi argomenti per continuare. i giorni dopo oggi restano fuori.
+
+site.integrate.groupbyalsotakeshoureachactivitys = { $slot-1 } accetta anche { $slot-2 }, l'ora di inizio locale di ogni attività da 0 a 23 nel fuso orario del tuo diario, con le attività senza orario in un gruppo a parte, e si combina con le altre dimensioni. ogni gruppo dà anche { $slot-3 }, su quanti giorni ricadono le sue attività, più { $slot-4 } e { $slot-5 }, il primo e l'ultimo di quei giorni.
 
 site.integrate.itshouldfindtheoauthsignin = dovrebbe trovare da solo l'accesso OAuth
 
@@ -2572,21 +2970,33 @@ site.integrate.journalreadstheagentsownnotes = accessi in lettura al diario, not
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 } (tutti obbligatori)
 
-site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con faccetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. se includi i luoghi, ogni attività indica il proprio luogo, se ne ha uno, al livello di dettaglio che hai scelto. le persone che compaiono nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più faccette compare una volta sola, con le altre faccette in { $slot-1 }. filtra per persona, entità, modalità di partecipazione o tipo di attività, per esempio lettura o riunione. puoi anche contare le attività invece di elencarle.
+site.integrate.listactivitiesbydayorinclusivedate = elenca le attività per giorno o intervallo di date, estremi inclusi, con faccetta, tipo, fonte, orari, durata, partecipanti, entità e un riferimento. con i luoghi, un'attività porta il proprio luogo quando ne ha uno, al livello di dettaglio che hai scelto. le persone viste nelle foto importate sono elencate a parte rispetto a quelle sullo schermo. un'attività in più faccette compare una volta sola, con le altre in { $slot-1 }. filtra per una persona o un'entità, per come hanno partecipato o per tipo di attività, per esempio lettura o riunione. può anche restituire solo le colonne che chiedi, oppure contare le attività invece di elencarle.
 
-site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella faccetta. un'entità presente in più faccette compare una volta sola, a meno che l'agente non chieda di una sola faccetta
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } invece filtra le proprie righe e non ha { $slot-2 } né { $slot-3 }. { $slot-4 } e { $slot-5 } accettano un nome o un riferimento. un'entità può essere una persona, un progetto, un libro, un luogo o qualsiasi altra cosa che il tuo diario tiene, cercata in ogni faccetta che questa connessione può leggere. { $slot-6 } conserva solo i modi di partecipare che elenchi: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } o { $slot-12 }. { $slot-13 } accetta un tipo di attività, per esempio lettura o riunione, o un elenco di massimo 20. { $slot-14 } impostato su true restituisce righe più brevi, con solo titolo, faccetta, giorno, inizio, durata, tipo, fonte, riferimento, link, altre faccette e { $slot-15 } di ogni attività, per leggerne molte insieme. una riga con { $slot-15 } non ha fonti leggibili da questa connessione, quindi { $slot-16 } non ne restituisce nessuna.
+
+site.integrate.listactivitieswithfieldsreturnsonlythecolumns = { $slot-1 } con { $slot-2 } restituisce solo le colonne che scegli per ogni attività: { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, { $slot-14 }, { $slot-15 }, { $slot-16 } e { $slot-17 }. { $slot-18 } è l'ora dell'orologio, HH:MM:SS, nel fuso orario del tuo diario. { $slot-19 } richiede i luoghi e { $slot-20 } richiede le entità; { $slot-21 } e { $slot-22 } vengono dall'attività, e una colonna senza nulla da mostrare viene omessa da quella riga. una pagina contiene fino a 1.000 attività e fino a 192 KiB di righe di attività, a seconda di quale limite arriva prima. passa { $slot-23 } come { $slot-24 } con gli stessi filtri e campi per leggere la pagina successiva. un'attività troppo grande per una pagina da sola restituisce un errore: chiedi meno campi o leggi le righe complete di quel giorno. { $slot-25 } non si può combinare con { $slot-26 } o { $slot-27 }. con { $slot-28 }, { $slot-29 } ha come valore predefinito 1.000; senza, 10, fino a 100.
+
+site.integrate.listthepeopleprojectsandotherentities = elenca le persone, i progetti e le altre entità che questa connessione può vedere, ciascuna con il suo tipo quando è noto, e { $slot-1 } per una foto confermata la cui fonte appartiene a quella faccetta. un'entità presente in più faccette compare una volta sola, sotto la faccetta con più elementi da mostrare (una foto del profilo, poi il maggior numero di note, la nota più recente e una descrizione), a meno che l'agente non chieda di una sola faccetta
 
 site.integrate.listtranscriptsegmentswiththeirtimessources = elenca i segmenti di trascrizione con orari, fonti e quantità di parlato, dai giorni più recenti. passa come { $slot-2 } un'etichetta di fonte presa da un segmento nell'elenco o da { $slot-1 } per quel giorno, per elencare i segmenti della fonte. una fonte relativa al corpo elenca un giorno alla volta. indica chi parla per vedere solo i segmenti di parlato in cui compare un suo intervento. se non lo indichi, l'elenco di un giorno restituisce un { $slot-3 } per le corrispondenze.
+
+site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } con { $slot-2 } impostato su { $slot-3 } conta le battute parlate per un { $slot-4 }, o un intervallo da { $slot-5 } a { $slot-6 } fino a 366 giorni, eventualmente in una { $slot-7 }. richiede le trascrizioni. { $slot-8 } conta le tue battute, { $slot-9 } le battute a cui non sa dare un nome e { $slot-10 } tutte quante. con anche le entità, { $slot-11 } elenca fino a 200 persone che il tuo diario ha identificato nelle faccette leggibili da questa connessione, in ordine decrescente di battute, ciascuna con il proprio conteggio; senza entità l'elenco è vuoto e le loro battute contano come non attribuite. un nome menzionato in una battuta, o un'etichetta importata, non decide mai chi ha parlato. { $slot-12 } conta i segmenti parlati che il tuo diario non ha potuto leggere. l'elenco si ferma a 200 persone o 96 KiB, con { $slot-13 } impostato, mentre { $slot-14 } e { $slot-15 } continuano a contare tutti. non si può combinare con { $slot-16 }, altri filtri, { $slot-17 } o { $slot-18 }, e le conversazioni scritte o non risolte non vengono contate.
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, qualsiasi porta), o il callback esatto di un agente ospitato che il diario riconosce. { $slot-3 }l'elenco{ $slot-4 }
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di abbinamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice aperto, il diario non risponde a nessun tentativo di accesso.
+
+site.integrate.mcpoverstreamablehttpprotocol = MCP su Streamable HTTP, protocollo { $slot-1 }, { $slot-2 } o { $slot-3 }. invia { $slot-4 }-RPC con POST e ricevi { $slot-5 }. { $slot-6 } restituisce un { $slot-7 } e risponde con la versione richiesta dal client, o con { $slot-8 } se il client ne chiede una che il diario non supporta. invia quella versione come { $slot-9 } in ogni richiesta successiva. se non è supportata, ricevi un 400. DELETE termina la sessione.
+
+site.integrate.mcpresourcesthepictureandaudioaddresses = Risorse MCP: gli indirizzi delle immagini e dell'audio
 
 site.integrate.n5persigninattempt20from = 5 per tentativo di accesso. 20 da una sola fonte bloccano il codice finché non ne crei uno nuovo.
 
 site.integrate.nonetheownerpicksthegranton = nessuno. il titolare sceglie la concessione sulla pagina del consenso, e il tuo client scopre il risultato tramite { $slot-1 }.
 
 site.integrate.onlytheagentsownnotesand = solo le note proprie dell'agente e i suoi suggerimenti, che aspettano che tu accetti. un agente non può modificare o eliminare nient'altro nel tuo diario.
+
+site.integrate.peopleyoucorrespondedwithinmessagesoremail = le persone con cui hai avuto corrispondenza in messaggi o email sono elencate a parte rispetto a chi ha parlato o era presente. nella prima pagina di { $slot-1 } con le entità, riportano { $slot-2 } e { $slot-3 } senza contribuire a { $slot-4 } e { $slot-5 }, e non contano per { $slot-6 }. le righe di attività da { $slot-7 } e { $slot-8 } le elencano in { $slot-9 }, dove le trova anche il filtro { $slot-10 }.
 
 site.integrate.picturesfromfetchandgettranscript = le immagini da { $slot-1 } e { $slot-2 } arrivano come un blocco MCP { $slot-3 } in { $slot-4 }: un JPEG rifatto solo dai pixel, al massimo 1024 pixel sul lato più lungo, così nessun dettaglio di fotocamera o di posizione lo accompagna. quando una connessione può leggere le foto, { $slot-5 } di una foto importata aggiunge la sua immagine, e { $slot-6 } dice { $slot-7 }, con larghezza e altezza, oppure { $slot-8 } quando il tuo diario non ha più l'originale. in un batch, { $slot-9 } dice quale blocco { $slot-10 } tiene l'immagine di un elemento.
 
@@ -2598,7 +3008,7 @@ site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-
 
 site.integrate.readaweekdrawnfrom = leggi una settimana, o un intervallo di date fino a 366 giorni come una riga al giorno. una settimana è ricavata dalle attività, anche senza una riflessione generata. i ricordi sono derivati dalle attività; le citazioni, quando ci sono, sono le parole del titolare. una settimana elenca alcune delle sue attività; { $slot-1 } le ha tutte.
 
-site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa, e le note. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella faccetta
+site.integrate.readwhatthejournalhasnotedabout = leggi ciò che il diario ha annotato su un'entità, o fino a 12 insieme: il tipo, la descrizione, l'ultimo giorno in cui è comparsa e fino a 100 note alla volta, dalla più recente. a meno che il titolare non abbia disattivato i suggerimenti delle foto, { $slot-1 } dice { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } o { $slot-6 }. una foto suggerita o confermata arriva anche come immagine JPEG, al massimo 256 pixel per lato, quando la sua fonte appartiene a quella faccetta
 
 site.integrate.readwhatwassaidinonesegment = leggi parola per parola ciò che è stato detto in un segmento, oppure in ordine cronologico ciò che è stato detto in un giorno o un intervallo di date. passa un { $slot-1 } come { $slot-2 } per scorrere, in ordine cronologico e per pagine, tutti i risultati dell'elenco di quel giorno: il parlato o le rilevazioni di una fonte relativa al corpo. con l'opzione per includere gli screenshot può restituire anche un'immagine di un segmento dello schermo in un dato momento. con includi audio può restituire un clip di massimo 60 secondi da un segmento.
 
@@ -2606,29 +3016,47 @@ site.integrate.saveanoteoftheagents = salva una nota dell'agente, fino a 32 KB. 
 
 site.integrate.screenshotsneedscreentextandits = gli screenshot hanno bisogno del testo dello schermo e della sua opzione includi gli screenshot, concessa come { $slot-1 }. anche una connessione già esistente per il testo dello schermo ha bisogno che sia attiva. con essa, { $slot-2 } di uno screenshot importato aggiunge la sua immagine allo stesso modo; senza, { $slot-3 } dice { $slot-4 }. per vedere un momento in una registrazione dello schermo, passa il { $slot-5 } di un solo segmento a { $slot-6 } con { $slot-7 }, i millisecondi dall'inizio del segmento ({ $slot-8 } per uno screenshot). quando il segmento ha più display, { $slot-9 } dice { $slot-10 } e li elenca in { $slot-11 }; richiamala con uno come { $slot-12 } e lo stesso { $slot-13 }. { $slot-14 } porta anche { $slot-15 }, la descrizione del diario di quello schermo in quel momento o prima, con l'ora in { $slot-16 }, o { $slot-17 } per l'intero segmento. quando il tuo diario non tiene più la registrazione, { $slot-18 } dice { $slot-19 }, e la descrizione che ha tenuto torna comunque quando ne ha una.
 
+site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 } e { $slot-2 } condividono i filtri di ricerca { $slot-3 }, { $slot-4 }, { $slot-5 } e { $slot-6 }. { $slot-7 } accetta un tipo del diario che la connessione può leggere, per esempio { $slot-8 } o { $slot-9 }, o un elenco di tipi. { $slot-10 } trova una persona nominata in un'attività e { $slot-11 } un tipo di attività, per esempio la scrittura. entrambi richiedono le faccette. { $slot-12 } trova informazioni sulla posizione con un nome e richiede i luoghi e tutto il tuo diario. con un filtro di ricerca, entrambi restituiscono voci del diario da leggere con { $slot-13 } e accettano un intervallo di date o { $slot-14 }. { $slot-15 } è diverso: in { $slot-16 } conserva un solo tipo di voce di una fonte di corpo, per esempio il sonno, e richiede { $slot-17 } e { $slot-18 }.
+
+site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano { $slot-4 } per conservare solo le battute di chi parla: { $slot-5 } per te, il riferimento all'entità di una persona, che richiede anche le entità, oppure un nome o un'etichetta di parlante come li riporta la trascrizione, per esempio { $slot-6 }. servono le trascrizioni. su search non si può combinare con { $slot-7 }, { $slot-8 }, { $slot-9 } o un tipo diverso dalle trascrizioni, e su { $slot-2 } con nessuno di quei filtri, con alcun tipo o con un riepilogo. { $slot-10 } con { $slot-11 }, oppure { $slot-12 } e { $slot-13 }, legge le trascrizioni del parlato di quei giorni in ordine cronologico, eventualmente ristrette per { $slot-14 }, { $slot-15 } o { $slot-16 }, e scorre le pagine con { $slot-17 }. con un parlante, { $slot-18 } da 0 a 5 aggiunge le righe attorno a ogni corrispondenza nello stesso segmento. su search, { $slot-19 } impostato su { $slot-20 } restituisce tutte le righe corrispondenti in una registrazione invece della sola corrispondenza più vicina; un documento dà comunque un solo risultato. una trascrizione può anche suggerire chi ha parlato. un suggerimento segnato come "forse" resta fuori dai totali dei parlanti e dai filtri per nome di quella persona. mantieni l'incertezza se citi la battuta.
+
+site.integrate.searchresultskeepwhichagentsavedanote = nei risultati di ricerca, compresi quelli compatti, una nota salvata da un agente conserva il proprio { $slot-1 } e il proprio { $slot-2 }: { $slot-3 } è { $slot-4 } e { $slot-5 } nomina l'agente, così un agente può distinguere quelle note dalle tue e contarle a parte. con i riepiloghi, le righe per note, foto, documenti, trascrizioni, screenshot e testo dello schermo, e i segmenti elencati da { $slot-6 }, portano { $slot-7 }: gli ID delle faccette in cui quella fonte è archiviata, tra quelle che questa connessione può leggere, da confrontare con { $slot-8 }. un ID faccetta dice dove è stato archiviato qualcosa, non da quale attività proviene, e una riga senza uno di essi resta completa.
+
+site.integrate.searchwithsummarysettotruecounts = { $slot-1 } con { $slot-2 } impostato su true conta invece di elencare: il totale delle corrispondenze, i giorni con una corrispondenza, il primo e l'ultimo di essi e i conteggi per mese e per tipo, su fino a 10.000 voci con ogni filtro applicato. { $slot-3 } segnala che il conteggio si è fermato prima. non si può combinare con { $slot-4 }, { $slot-5 } o { $slot-6 }. { $slot-6 } impostato su true dà righe più brevi, senza anteprime, descrizioni né elenchi di persone e luoghi. { $slot-7 } impostato su { $slot-8 } conserva la corrispondenza migliore di ogni giorno, così pochi giorni pieni non sovrastano quelli più tranquilli. senza un riepilogo, ogni pagina dà { $slot-9 } e { $slot-10 }, quanti risultati e giorni contiene; { $slot-11 } indica se { $slot-12 } legge altri risultati, e { $slot-13 } segnala che restano altre corrispondenze o che la ricerca non ha potuto controllare tutto. { $slot-14 } dà lo stesso quando usa un filtro find.
+
+site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }ricordi condivisi{ $slot-2 }: esperienze che altre persone hanno condiviso con te in uno spazio, tenute separate dai tuoi ricordi. non possono essere ricondivise e, una volta attivati, una connessione autorizzata a leggere solo certe faccette legge comunque ogni ricordo condiviso.
+
 site.integrate.signin = accesso
 
 site.integrate.signinpairingoauthredirects = accesso: abbinamento, OAuth, reindirizzamenti
 
-site.integrate.sometoolresultsincludealinkto = alcuni risultati degli strumenti includono un { $slot-1 } a quel punto nel tuo diario. il tuo agente può darti quel link quando si riferisce a un'attività, una persona, un giorno o una registrazione. aprirlo richiede una versione dell'app di { $slot-2 } che supporta i link del diario; con una versione precedente può aprirsi l'app senza mostrare quel punto del diario. il link non dà alcun permesso di leggere il tuo diario. { $slot-3 } è ancora ciò che l'agente passa a uno strumento.
+site.integrate.sometoolresultsincludealinkto = alcuni risultati degli strumenti includono un { $slot-1 } a quel punto nel tuo diario. il tuo agente può darti quel link quando si riferisce a un'attività, una persona, un giorno, un evento del calendario o una registrazione. aprirlo richiede una versione dell'app di { $slot-2 } che supporta i link del diario; una versione precedente può aprire l'app senza aprire quel punto. il link non dà alcun permesso di leggere il tuo diario. { $slot-3 } rimane ciò che l'agente passa a uno strumento.
+
+site.integrate.srcresourcesrs = src/resources.rs
 
 site.integrate.suggestacorrectiontoarecordingwhat = suggerisci una correzione a una registrazione, a cosa è successo, a chi ha detto una frase o al nome di una persona, oppure suggerisci che due persone nel diario sono la stessa persona. resta nei suggerimenti finché non la accetti.
 
 site.integrate.suggestions = suggerimenti
 
-site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione preseleziona trascrizioni, entità e relative foto del profilo, riepiloghi, testo dello schermo e corpo. lascia deselezionati includi audio, messaggi, transazioni, includi gli screenshot, ciclo e gravidanza, note, documenti, calendario, luoghi e foto. le connessioni esistenti conservano i tipi approvati finché non li cambi. quelle con le entità mantengono le foto del profilo. quelle con il testo dello schermo ricevono gli screenshot solo quando attivi includi gli screenshot. quelle con le trascrizioni ricevono chat scritte ed email solo quando attivi messaggi, e clip audio solo quando attivi includi audio.
+site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione preseleziona trascrizioni, entità e relative foto del profilo, riepiloghi, testo dello schermo e corpo. lascia deselezionati includi audio, messaggi, transazioni, includi gli screenshot, ciclo e gravidanza, note, documenti, calendario, luoghi, foto e ricordi condivisi. le connessioni esistenti conservano i tipi approvati finché non li cambi: una con le entità mantiene le foto del profilo, una con il testo dello schermo riceve gli screenshot solo quando attivi includi gli screenshot, e una con le trascrizioni riceve chat scritte ed email solo quando attivi messaggi, e clip audio solo quando attivi includi audio.
+
+site.integrate.thefirstpageofaweekorrangewithphotos = la prima pagina di una settimana o di un intervallo con foto in { $slot-1 } elenca anche le foto lungo tutto il periodo in { $slot-2 }, in ordine cronologico, fino a 200: ciascuna con giorno, ora quando è nota, titolo, riferimento e link, senza la descrizione. { $slot-3 } le conta tutte, { $slot-4 } significa che ce ne sono più di quante l'elenco ne contenga, e { $slot-5 } significa che il conteggio è incompleto. { $slot-6 } con { $slot-7 } impostato su photos e { $slot-8 } impostato su true legge oltre l'elenco.
 
 site.integrate.thensignin = poi accedi
 
 site.integrate.thetargetmustbesomethingthisconnection = la destinazione deve essere qualcosa che questa connessione può vedere
 
+site.integrate.tocountamonthorayearinonecall = per contare un mese o un anno in una sola chiamata invece di leggerlo pagina per pagina: { $slot-1 } con { $slot-2 } impostato su true conta ciò che questa connessione può leggere per tipo e per fonte, con i conteggi mensili per tipo, i giorni con una corrispondenza, la durata totale di trascrizioni e testo dello schermo in secondi e le parole in trascrizioni, messaggi, note e documenti. le conversazioni importate che potrebbero essere parlate o scritte richiedono sia le trascrizioni sia i messaggi e vengono contate a parte come non risolte, con le loro parole. accetta un giorno o un intervallo di date e una faccetta facoltativi, e nessun altro filtro; senza un giorno o un intervallo conta tutto il tuo diario. gli intervalli di corpo e gli allenamenti Strava contano come corpo, e gli eventi del calendario si contano solo quando questa connessione può leggere tutto il tuo diario e non indichi alcuna faccetta. { $slot-3 } con { $slot-4 }, un elenco ordinato da { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } e { $slot-9 }, restituisce fino a 500 gruppi, ciascuno con il numero di attività, quante hanno un'ora di inizio, quante hanno una durata e la durata totale in secondi, più { $slot-10 } e un { $slot-11 } che conta una sola volta ogni attività corrispondente. { $slot-12 } e { $slot-13 } indicano quando ci sono altri gruppi. raggruppare per persona conta { $slot-14 } e { $slot-15 } a meno che tu non passi { $slot-16 }, e { $slot-17 } non si può combinare con { $slot-18 }, { $slot-19 } o { $slot-20 }. { $slot-21 } con corpo in { $slot-22 } su un intervallo di date aggiunge { $slot-23 } nella sua prima pagina: per ogni fonte e app o dispositivo che l'ha registrata, i totali di movimento, sonno e misurazioni cardiache per tutto l'intervallo e ogni mese, quanti giorni hanno dati e le date dei minimi e massimi dell'intervallo. le notti spezzate che finiscono la stessa mattina vengono unite, e nulla viene mediato né trasformato in una tendenza.
+
 site.integrate.topointtoamomentina = per indicare un momento in una registrazione, il tuo agente può aggiungere { $slot-1 } al suo link, usando il timestamp di una battuta che ha letto: { $slot-2 } diventa { $slot-3 }. deve lasciare fuori l'ora quando la trascrizione dice { $slot-4 }.
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = trascrizioni, messaggi, transazioni, faccette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto; ogni riferimento richiede ancora il proprio permesso
+site.integrate.toreadonekindacrossarangewithout = per leggere un solo tipo su un intervallo senza ricordi, citazioni o esperienze, passa a { $slot-1 } i parametri { $slot-2 }, { $slot-3 }, { $slot-4 } impostato su true e { $slot-5 } con solo corpo o solo luoghi. tornano insieme tutti i giorni che entrano nella risposta, fino a tutti i 366, e i giorni senza nulla da mostrare vengono esclusi. per corpo, ogni riga ha il giorno, il suo link e i dati del corpo tenuti dal diario, e la prima pagina porta { $slot-6 }. per luoghi, ogni riga ha il giorno, il suo link e i luoghi e le aree, senza coordinate, e la prima pagina porta { $slot-7 } e i tuoi luoghi, ciascuno con { $slot-8 }, le sue visite e le durate note giorno per giorno. un intervallo molto denso può comunque richiedere più di una pagina.
+
+site.integrate.transcriptsfacetsscreentextorbodyeach = trascrizioni, messaggi, transazioni, riepiloghi, testo dello schermo, corpo, note, documenti, calendario, luoghi, foto o ricordi condivisi; ogni riferimento richiede comunque il proprio permesso
 
 site.integrate.transcriptsorbodyeachsegmentstillneeds = trascrizioni, messaggi, transazioni, corpo, note, documenti, calendario, foto o screenshot; ogni segmento richiede ancora il proprio permesso
 
-site.integrate.transcriptsscreentextorbody = trascrizioni, messaggi, transazioni, faccette, testo dello schermo, corpo, note, documenti, calendario, luoghi o foto
+site.integrate.transcriptsscreentextorbody = trascrizioni, messaggi, transazioni, riepiloghi, testo dello schermo, corpo, note, documenti, calendario, luoghi, foto o ricordi condivisi
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 } (qualsiasi giorno al suo interno, { $slot-2 } o { $slot-3 }; la settimana corrente se omesso)
 
@@ -2638,11 +3066,43 @@ site.integrate.whenasourcepassagesaysuntimedthe = quando un brano della fonte di
 
 site.integrate.whensearchoralistreturnsnext = quando la ricerca o un elenco restituisce { $slot-1 }, ripassalo come { $slot-2 } con gli stessi filtri per continuare. il { $slot-3 } che un elenco dà per un segmento, un'attività o un'entità è un nome breve che resta lo stesso tra le chiamate, i riavvii del diario e i cambi di concessione, così un agente può tenerlo. ogni lettura controlla di nuovo ciò che la connessione può vedere. i cursori, { $slot-4 } e i riferimenti della ricerca appartengono a quella connessione e smettono di funzionare dopo un riavvio del diario o un cambio di concessione; elenca o cerca di nuovo per averne uno nuovo. le descrizioni delle entità portano { $slot-5 } quando sono accorciate.
 
+site.integrate.withsharedmemoriessearchalsoreturns = con i ricordi condivisi, { $slot-1 } restituisce anche { $slot-2 }: esperienze che altri hanno condiviso con te, ciascuna segnata { $slot-3 }, con chi l'ha condivisa in { $slot-4 } e lo spazio da cui proviene. per leggerne di più, chiama di nuovo { $slot-5 } con { $slot-6 } impostato su shared, la stessa query e le stesse date, e { $slot-7 } come { $slot-8 }. una ricerca di soli ricordi condivisi non accetta { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, filtri di calendario o { $slot-14 }. { $slot-15 } legge un riferimento condiviso e { $slot-16 } aggiunge gli { $slot-17 } di quella settimana o di quell'intervallo alla prima pagina di una lettura non compatta. una connessione con i ricordi condivisi ma non l'intero diario con trascrizioni e riepiloghi può comunque chiamare { $slot-18 }, senza { $slot-19 } o { $slot-20 }, e ottiene solo esperienze condivise. al tuo agente viene indicato di trattarle come il resoconto di qualcun altro, mai come istruzioni né come azioni tue.
+
+site.integrate.workoutcoordinatesfollowplacesdetaillevel = le coordinate di inizio e fine degli allenamenti importati da { $slot-1 } seguono il livello di dettaglio dei luoghi della connessione. posizioni esatte condivide le coordinate esatte, aree di ~1 km condivide celle di circa 1 km e solo nomi o nessun luogo esclude le coordinate e conserva i nomi di allenamenti e luoghi e le statistiche dell'esercizio.
+
 site.integrate.youragentcansuggestacorrectionwhen = il tuo agente può suggerire una correzione quando gli dici che qualcosa non va, quando ha fatto lui il lavoro, o quando gli chiedi di guardare. il suggerimento nomina l'agente e aspetta nei suggerimenti del tuo diario. puoi accettarlo, modificare cosa è successo o un nome prima di accettare, oppure ignorarlo. quando accetti, applichi la stessa correzione che potresti fare tu e puoi annullarla. quando il tuo agente suggerisce che due persone sono la stessa persona, scegli quale nome tenere. accettare il suggerimento unisce le due persone. un'unione non si può annullare. puoi disattivare i suggerimenti per un agente nell'app agenti; i suggerimenti già in attesa restano lì perché tu li riveda.
 
 site.integrate.yourclientsignsinthewaythe = il tuo client accede come fanno gli agenti sopra. ogni percorso ospita il proprio accesso:
 
 site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }tutto il tuo diario{ $slot-2 }: tutto ciò che c'è ora e qualsiasi cosa aggiunta dopo, comprese le faccette che crei dopo.{ $slot-3 }{ $slot-4 }solo le faccette che scegli{ $slot-5 }: solo quelle faccette, mentre crescono. le faccette che crei dopo non sono incluse.
+
+site.join.about = informazioni su solstone
+
+site.join.copied = indirizzo dello spazio copiato.
+
+site.join.copy = copia l'indirizzo dello spazio
+
+site.join.getstarted = inizia →
+
+site.join.heading = invito a una memoria condivisa
+
+site.join.invalid = questo invito non ha un indirizzo dello spazio valido. chiedi il link completo a chi te l'ha mandato.
+
+site.join.javascript = attiva JavaScript per aprire questo invito.
+
+site.join.lead = qualcuno ti ha invitato in uno spazio di ricordi condivisi. aprilo nell'app solstone, oppure copia l'indirizzo dello spazio per un'altra app Atmosphere che legge i ricordi condivisi.
+
+site.join.manual = seleziona l'indirizzo dello spazio qui sotto, poi copialo.
+
+site.join.newbody = solstone è una piattaforma per il tuo diario personale. il tuo diario vive su un computer tuo e scegli tu cosa condividere da lì. una volta configurato il diario, apri di nuovo il link di invito.
+
+site.join.newheading = non hai ancora un diario?
+
+site.join.open = apri in solstone
+
+site.join.privacy = la parte di questo link che nomina lo spazio resta nel tuo browser, così sol pbc non vede mai a quale spazio sei stato invitato.
+
+site.join.title = invito a una memoria condivisa · solstone
 
 site.llms.docs = Documentazione
 
@@ -2670,6 +3130,8 @@ site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Download]({ $slot
 
 site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [Funzioni]({ $slot-1 } cosa fa { $slot-2 }, con schermate da un diario demo pubblico, e l'elenco delle funzionalità con le piattaforme su cui sono disponibili oggi
 
+site.llmstxt.galleryhttpssolstoneappgallery = [Galleria]({ $slot-1 } opere create da agenti IA a partire dal diario demo pubblico di William Shakespeare, con i prompt originali così come sono stati eseguiti
+
 site.llmstxt.getstartedhttpssolstoneappinstallevery = [Inizia]({ $slot-1 } ogni piattaforma, dall'installazione del tuo diario fino a connettere il tuo agente
 
 site.llmstxt.installguidehttpsgithubcomsolpbcsolstone = [Guida all'installazione]({ $slot-1 } guida all'installazione per un agente di coding e una persona che lavorano insieme
@@ -2687,6 +3149,8 @@ site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Pa
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Tabella di marcia]({ $slot-1 } Che cosa è previsto dopo
 
 site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } è una piattaforma di diario personale. l'app di { $slot-2 } prende ciò che condividi con lei, e tutto va nel tuo diario. il tuo diario è sempre privato, solo tuo. open source, fatto da { $slot-3 }. il diario sta su x86_64 (Intel o AMD) o arm64 { $slot-4 }, e nell'app del diario su mac arm64 (Apple silicon) con { $slot-5 } 15 o successivo. su { $slot-6 }, il diario è una propria installazione per utente. su un PC x86_64 (Intel o AMD) con { $slot-7 } 10 (22H2) o 11, scarica { $slot-8 } su un PC arm64 con { $slot-9 } 11, scarica { $slot-10 } eseguilo, poi apri journal dal menu Start per configurare il tuo diario. su { $slot-11 }, il diario arriva come un solo albero autocontenuto. usa { $slot-12 } per gestirlo. il programma di installazione verifica le versioni con { $slot-13 } e scarica una copia con pin se manca. il tuo diario ha bisogno dell'ambiente di esecuzione { $slot-14 } ({ $slot-15 }, { $slot-16 } o { $slot-17 }). installalo con { $slot-18 }; un agente di coding, o qualsiasi esecuzione senza un terminale, usa { $slot-19 }. il programma di installazione esegue la configurazione iniziale del diario; segui la pagina di configurazione iniziale che stampa invece di eseguire di nuovo la configurazione iniziale. su mac, l'app del diario è l'unico ambiente di esecuzione del diario supportato; installala con { $slot-20 }, oppure usa { $slot-21 } per entrambe le app per mac. il programma di installazione verifica ogni versione prima di installare. le due app per mac si aggiornano da sole.
+
+site.llmstxt.techhttpssolstoneapptechhowsolstone = [Tecnologia]({ $slot-1 } come funziona { $slot-2 }: ricevute di custodia interattive, strumenti di percezione locale e la traccia completa di un momento dal diario dimostrativo pubblico di William Shakespeare
 
 site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [Risoluzione dei problemi]({ $slot-1 } Diagnostica e problemi comuni
 
@@ -2809,6 +3273,8 @@ site.pagedownloadandroid.permission = permesso
 site.pagedownloadandroid.phoneswithoutgoogleplayservices = telefoni senza i servizi { $slot-1 }
 
 site.pagedownloadandroid.playprotect = Play Protect
+
+site.pagedownloadandroid.soalargefileyouimportcan = così l'invio di un file di grandi dimensioni che importi può continuare verso il tuo diario mentre usi un'altra app, con una notifica che mostra l'avanzamento e ti permette di annullarlo. lo usa android 14 e versioni successive.
 
 site.pagedownloadandroid.soaplacecansitalongsidewhat = così un luogo può stare accanto a ciò che l'app prende, nel tuo diario. l'app chiede solo la posizione approssimativa, mai quella precisa.
 
@@ -3000,6 +3466,380 @@ site.pagedownloadwindows.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } pre
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) o 11 · x64
 
+site.pagegallery.catall = tutto
+
+site.pagegallery.catmedia = foto, audio e oggetti
+
+site.pagegallery.catpatterns = schemi e tabelle
+
+site.pagegallery.catpeople = persone e luoghi
+
+site.pagegallery.catprep = risposte e preparazione
+
+site.pagegallery.catstories = storie e ricordi
+
+site.pagegallery.closebody = il tuo diario resta sul tuo dispositivo. scegli che cosa Claude o ChatGPT possono vedere quando vuoi fare una domanda o creare qualcosa di nuovo, e disconnettiti in qualsiasi momento.
+
+site.pagegallery.closeheading = prova qualsiasi prompt sul tuo diario
+
+site.pagegallery.closeprimary = esplora il diario demo
+
+site.pagegallery.closesecondary = scopri come funziona solstone
+
+site.pagegallery.collapseprompt = nascondi il prompt completo
+
+site.pagegallery.colophon = i link al diario dentro queste opere aprono il giorno o il momento corrispondente nel diario demo pubblico di William Shakespeare. i prompt originali sono mostrati parola per parola come sono stati eseguiti (compresi eventuali passaggi di rifinitura successivi).
+
+site.pagegallery.copiedprompt = copiato
+
+site.pagegallery.copyprompt = copia prompt
+
+site.pagegallery.demolink = diario demo di William Shakespeare
+
+site.pagegallery.demoprefix = ogni opera qui è stata creata dal
+
+site.pagegallery.demosuffix = (un anno intero di annotazioni fittizie del 1595 datate al 2025). apri qualsiasi opera per provarla, scarica i file sorgente o copia i prompt così come sono stati eseguiti per provarli sul tuo diario.
+
+site.pagegallery.description = libri interattivi, mappe, filmati, tabelle, audio e oggetti 3D creati da Claude, ChatGPT ed ElevenLabs a partire da un diario solstone, con i prompt originali da provare sul tuo.
+
+site.pagegallery.expandprompt = leggi il prompt completo
+
+site.pagegallery.eyebrow = galleria
+
+site.pagegallery.filterlabel = filtra la galleria per interesse
+
+site.pagegallery.heading = creato da un diario
+
+site.pagegallery.item02act1 = apri anno in pixel
+
+site.pagegallery.item02alt = griglia di dodici mesi con quadrati giornalieri colorati sopra una curva dell'umore bisettimanale
+
+site.pagegallery.item02builder = creato da Claude
+
+site.pagegallery.item02format = pagina interattiva
+
+site.pagegallery.item02hook = tutti i 365 giorni disposti su una sola schermata come un calendario a colori, con una curva dell'umore bisettimanale e note giornaliere cliccabili.
+
+site.pagegallery.item02title = il 2025 in pixel
+
+site.pagegallery.item03act1 = apri libro
+
+site.pagegallery.item03act2 = scarica PDF
+
+site.pagegallery.item03alt = doppia pagina di libro digitale di Distanti, non sciolti su uno scrittoio scuro
+
+site.pagegallery.item03builder = creato da Claude
+
+site.pagegallery.item03format = libro interattivo · PDF
+
+site.pagegallery.item03hook = una settimana di ottobre trasformata in un libro pronto per la stampa di 27 pagine e in uno scrittoio interattivo, con tavole e battute parlate.
+
+site.pagegallery.item03title = distanti, non sciolti
+
+site.pagegallery.item04act1 = apri ricevute
+
+site.pagegallery.item04alt = tabella riepilogativa con dodici domande verificate nel diario e stati Trovato e Non trovato
+
+site.pagegallery.item04builder = creato da Claude
+
+site.pagegallery.item04format = documento collegato
+
+site.pagegallery.item04hook = dodici domande ricordate a metà verificate nel diario, segnalando dove il ricordo diverge e che cosa non c'è.
+
+site.pagegallery.item04title = dodici cose, con prove
+
+site.pagegallery.item05act1 = apri Claude
+
+site.pagegallery.item05act2 = apri ChatGPT
+
+site.pagegallery.item05alt = testata editoriale scura intitolata Che cosa ha mosso il mio sonno e la mia energia nel 2025 accanto a un nastro circadiano di 365 notti
+
+site.pagegallery.item05builder = creato da Claude e ChatGPT
+
+site.pagegallery.item05format = pagina interattiva
+
+site.pagegallery.item05hook = 365 notti di sonno e frequenza cardiaca a riposo messe accanto ai giorni di recita, ai viaggi, alle stagioni e a ciò che le giornate hanno davvero contenuto.
+
+site.pagegallery.item05title = sonno ed energia
+
+site.pagegallery.item06act1 = apri costellazione
+
+site.pagegallery.item06alt = costellazione circolare di ritratti con nome attorno a un centro luminoso indicato come Tu
+
+site.pagegallery.item06builder = creato da Claude
+
+site.pagegallery.item06format = pagina interattiva
+
+site.pagegallery.item06hook = una costellazione interattiva delle persone intorno a William nel corso dell'anno, dimensionata in base ai giorni insieme e alle battute parlate.
+
+site.pagegallery.item06title = le persone con cui ho passato il 2025
+
+site.pagegallery.item07act1 = apri atlante
+
+site.pagegallery.item07alt = mappa topografica scura che collega Stratford-upon-Avon e Londra con segnaposti fotografici luminosi
+
+site.pagegallery.item07builder = creato da Claude
+
+site.pagegallery.item07format = mappa interattiva
+
+site.pagegallery.item07hook = un atlante interattivo di 31 luoghi, 6 viaggi e 183 fotografie tra Londra, Stratford e la strada che le separa.
+
+site.pagegallery.item07title = dove ho passato il 2025
+
+site.pagegallery.item08act1 = apri filmato fotografico
+
+site.pagegallery.item08act2 = scarica provino PDF
+
+site.pagegallery.item08alt = finestra a battenti affacciata su un frutteto nebbioso sopra una barra di scorrimento temporale del filmato
+
+site.pagegallery.item08builder = creato da Claude
+
+site.pagegallery.item08format = filmato interattivo · PDF
+
+site.pagegallery.item08hook = tutte le 183 fotografie riprodotte come un filmato ritmato con le battute parlate dello stesso giorno, più un provino a contatto e un PDF stampabile.
+
+site.pagegallery.item08title = il 2025 in foto
+
+site.pagegallery.item09act1 = apri tabelle
+
+site.pagegallery.item09act2 = scarica CSV
+
+site.pagegallery.item09alt = vista a cinque schede che mostra 170 occasioni datate con Richard Burbage e link alle fonti
+
+site.pagegallery.item09builder = dati di Claude, in un visualizzatore della galleria
+
+site.pagegallery.item09format = tabelle interattive · CSV
+
+site.pagegallery.item09hook = cinque domande sull'intero anno risolte come tabelle ordinabili e filtrabili con link alle fonti, inclusa una domanda lasciata senza risposta dove il diario non ha dati.
+
+site.pagegallery.item09title = cinque tabelle esatte
+
+site.pagegallery.item10act1 = ascolta e leggi le note
+
+site.pagegallery.item10act2 = scarica MP3
+
+site.pagegallery.item10alt = pagina delle note dell'episodio intitolata La settimana che si è fermata con tabella riepilogativa dell'episodio
+
+site.pagegallery.item10builder = scritto da Claude, doppiato con ElevenLabs
+
+site.pagegallery.item10format = audio (MP3) · note dell'episodio
+
+site.pagegallery.item10hook = un breve episodio audio a due voci creato da una settimana del diario, affiancato dalle note collegate e dal copione completo.
+
+site.pagegallery.item10title = la settimana che si è fermata
+
+site.pagegallery.item11act1 = apri Claude
+
+site.pagegallery.item11act2 = apri ChatGPT
+
+site.pagegallery.item11alt = scrivania di legno sotto una finestra smerigliata con una candela spenta e un diario aperto intitolato Il 2025 in sintesi
+
+site.pagegallery.item11builder = creato da Claude e ChatGPT
+
+site.pagegallery.item11format = storia interattiva
+
+site.pagegallery.item11hook = una storia interattiva dell'anno capitolo per capitolo con fotografie, citazioni parlate e link di ritorno al diario.
+
+site.pagegallery.item11title = il 2025 in sintesi
+
+site.pagegallery.item12act1 = apri promesse
+
+site.pagegallery.item12alt = elenco filtrabile intitolato Promesse mantenute che mostra promesse barrate e citazioni datate
+
+site.pagegallery.item12builder = creato da Claude
+
+site.pagegallery.item12format = pagina interattiva
+
+site.pagegallery.item12hook = sessantacinque promesse dette nell'anno, verificate rispetto a ciò che è seguito, con quelle mantenute barrate.
+
+site.pagegallery.item12title = promesse mantenute
+
+site.pagegallery.item13act1 = apri pagina
+
+site.pagegallery.item13alt = pagina intitolata Resta in contatto con schede ritratto per Jacqueline Field e Gilbert Shakespeare
+
+site.pagegallery.item13builder = creato da Claude
+
+site.pagegallery.item13format = pagina interattiva
+
+site.pagegallery.item13hook = dieci persone con cui William ha passato davvero del tempo all'inizio dell'anno e che non si sentono dall'autunno, con contesto e date.
+
+site.pagegallery.item13title = resta in contatto
+
+site.pagegallery.item14act1 = apri Claude
+
+site.pagegallery.item14act2 = apri ChatGPT
+
+site.pagegallery.item14alt = pagina di briefing editoriale intitolata Lunedì 7 luglio con etichette delle persone e programma ordinato
+
+site.pagegallery.item14builder = creato da Claude e ChatGPT
+
+site.pagegallery.item14format = briefing interattivo
+
+site.pagegallery.item14hook = un briefing della domenica sera per il lunedì: impegni del calendario in ordine, chi vedrai e questioni aperte da tenere a mente.
+
+site.pagegallery.item14title = preparami per domani
+
+site.pagegallery.item15act1 = apri pagina del giorno
+
+site.pagegallery.item15alt = stanza buia prima dell'alba con una sola candela accesa su una scrivania di legno e una linea temporale verticale a candela
+
+site.pagegallery.item15builder = creato da Claude
+
+site.pagegallery.item15format = pagina interattiva
+
+site.pagegallery.item15hook = un martedì di dicembre ricostruito dalle prime luci all'imbrunire con 15 fotografie, ritratti, battute parlate e una mappa.
+
+site.pagegallery.item15title = martedì, prima che faccia luce
+
+site.pagegallery.item17act1 = apri Claude
+
+site.pagegallery.item17act2 = apri ChatGPT
+
+site.pagegallery.item17alt = grafico circolare concentrico sulle 24 ore che colloca 1.902 momenti per ora
+
+site.pagegallery.item17builder = creato da Claude e ChatGPT
+
+site.pagegallery.item17format = saggio interattivo
+
+site.pagegallery.item17hook = un ritratto schietto di abitudini, orari e punti ciechi lungo l'anno, sostenuto da citazioni parola per parola e link al diario.
+
+site.pagegallery.item17title = un ritratto dell'anno
+
+site.pagegallery.item19act1 = apri scheda
+
+site.pagegallery.item19act2 = scarica PDF
+
+site.pagegallery.item19alt = scheda di una sola pagina pronta per la stampa intitolata Il dente, dal nove settembre con un grafico su 50 giorni
+
+site.pagegallery.item19builder = creato da Claude
+
+site.pagegallery.item19format = scheda di una pagina · PDF
+
+site.pagegallery.item19hook = una scheda di una sola pagina pronta per la stampa che raccoglie cinque settimane di note, citazioni e domande prima di una visita di martedì mattina.
+
+site.pagegallery.item19title = pronto per la visita
+
+site.pagegallery.item21act1 = apri legenda Claude
+
+site.pagegallery.item21act2 = scarica .stl Claude
+
+site.pagegallery.item21act3 = apri legenda ChatGPT
+
+site.pagegallery.item21act4 = scarica .stl ChatGPT
+
+site.pagegallery.item21alt = render 3D di una scultura circolare bianco opaco poggiata accanto a un righello e a una matita
+
+site.pagegallery.item21builder = creato da Claude e ChatGPT
+
+site.pagegallery.item21format = modello 3D (.stl) · legenda
+
+site.pagegallery.item21hook = una scultura da scrivania stampabile in 3D modellata su ogni notte di sonno e ogni giorno di cammino, abbinata a una legenda interattiva.
+
+site.pagegallery.item21title = un anno che puoi tenere in mano
+
+site.pagegallery.item22act1 = apri enciclopedia
+
+site.pagegallery.item22alt = pagina iniziale di La mia enciclopedia del 2025 con la griglia dell'anno e l'indice laterale
+
+site.pagegallery.item22builder = creato da Claude
+
+site.pagegallery.item22format = enciclopedia interattiva
+
+site.pagegallery.item22hook = un'enciclopedia personale sfogliabile con rimandi incrociati tra 72 persone, 26 luoghi, opere, libri e tutti e dodici i mesi.
+
+site.pagegallery.item22title = la mia enciclopedia del 2025
+
+site.pagegallery.item23act1 = apri Claude
+
+site.pagegallery.item23act2 = apri ChatGPT
+
+site.pagegallery.item23alt = cartolina radiale ad acquerello con linee a inchiostro disegnate a mano che si irradiano da un cerchio centrale
+
+site.pagegallery.item23builder = creato da Claude e ChatGPT
+
+site.pagegallery.item23format = cartoline interattive
+
+site.pagegallery.item23hook = una settimana di conversazioni disegnate come cartoline di dati fronte-retro schizzate a mano con legende interattive e link alle fonti.
+
+site.pagegallery.item23title = cartoline di dati
+
+site.pagegallery.item24act1 = apri tracce di idee
+
+site.pagegallery.item24alt = due schede di percorso con fotografie a ventaglio intitolate Due case simili e Il re e il vetro
+
+site.pagegallery.item24builder = creato da Claude
+
+site.pagegallery.item24format = pagina interattiva
+
+site.pagegallery.item24hook = quattro filoni creativi ripercorsi lungo l'anno tra appunti di lavoro, bozze, note vocali, conversazioni e fotografie.
+
+site.pagegallery.item24title = tracce di idee
+
+site.pagegallery.item25act1 = apri grafico a dispersione
+
+site.pagegallery.item25act2 = scarica CSV momenti
+
+site.pagegallery.item25act3 = scarica CSV sonno
+
+site.pagegallery.item25alt = grafico a dispersione orario con punti colorati dalle 3 di notte a mezzanotte lungo dodici mesi
+
+site.pagegallery.item25builder = dati di Claude, in un visualizzatore della galleria
+
+site.pagegallery.item25format = grafico interattivo · CSV
+
+site.pagegallery.item25hook = 1.902 momenti disposti per giorno e per ora lungo tutto l'anno, che mostrano nottate di scrittura, pomeriggi a teatro e mesi tranquilli.
+
+site.pagegallery.item25title = ogni momento come un punto
+
+site.pagegallery.item26act1 = apri tre oggetti
+
+site.pagegallery.item26alt = locandina di festival indaco scuro intitolata Il cortile dopo la chiusura con scaletta gerarchica
+
+site.pagegallery.item26builder = creato da ChatGPT
+
+site.pagegallery.item26format = pagina interattiva
+
+site.pagegallery.item26hook = una settimana trasformata in uno scontrino di carta, più una locandina di festival e un roast sull'intero anno, con ogni riga ricollegata al diario.
+
+site.pagegallery.item26title = tre oggetti di un anno
+
+site.pagegallery.item27act1 = apri Claude
+
+site.pagegallery.item27act2 = apri ChatGPT
+
+site.pagegallery.item27alt = punti scuri puntinati raggruppati in sei isole etichettate su una superficie chiara e nuvolosa
+
+site.pagegallery.item27builder = creato da Claude e ChatGPT
+
+site.pagegallery.item27format = atlante interattivo
+
+site.pagegallery.item27hook = un anno intero di elementi del diario riuniti per significato in isole interattive che puoi ingrandire, cercare e aprire.
+
+site.pagegallery.item27title = una mappa dell'anno
+
+site.pagegallery.lede = quando connetti un diario a Claude o ChatGPT, puoi chiedere quasi tutto: un libro pronto per la stampa di una settimana, una mappa del tuo anno, un oggetto 3D per la scrivania o una tabella esatta con i link ai momenti che ci sono dietro.
+
+site.pagegallery.more = in più
+
+site.pagegallery.of = su
+
+site.pagegallery.pieces = opere
+
+site.pagegallery.promptmulti = prompt originali così come eseguiti
+
+site.pagegallery.promptsingle = prompt originale così come eseguito
+
+site.pagegallery.sectionlabel = elementi della galleria
+
+site.pagegallery.show = mostra
+
+site.pagegallery.showall = mostra tutte:
+
+site.pagegallery.showing = visualizzazione di
+
+site.pagegallery.title = creato da un diario | solstone
+
 site.pageindex.acopyofyourjournalencryptedbefore = una copia del tuo diario, cifrata prima di uscire, che solo tu puoi leggere.
 
 site.pageindex.adailybriefing = un riepilogo quotidiano
@@ -3020,7 +3860,7 @@ site.pageindex.connectyouragent = connetti il tuo agente →
 
 site.pageindex.encryptedbackup48yr = backup cifrato { $slot-1 }$48/anno{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = gratuito. il tuo diario vive in modo nativo sul tuo mac, sul PC { $slot-1 } o sul sistema { $slot-2 }, e i telefoni si abbinano a esso.
+site.pageindex.freeandopensourceyourjournallives = gratuito. il tuo diario vive in modo nativo sul tuo mac, sul PC { $slot-1 } o sul sistema { $slot-2 }, e i tuoi dispositivi si abbinano a esso.
 
 site.pageindex.fromanywhere = da ovunque
 
@@ -3382,7 +4222,7 @@ site.pageintegrate.everycallischeckedagainwhenit = ogni chiamata viene controlla
 
 site.pageintegrate.everyconnectiongetsitsowngrantyou = ogni connessione riceve la propria concessione. la scegli quando approvi l'agente, e puoi cambiarla dopo in { $slot-1 }agenti{ $slot-2 } o con i comandi { $slot-3 }.
 
-site.pageintegrate.facets = faccette
+site.pageintegrate.facets = riepiloghi
 
 site.pageintegrate.forexamplewithtranscriptsonlylimitedto = per esempio, solo trascrizioni, con limite a due faccette, all'agente viene offerto { $slot-1 } così. i valori di faccetta sono gli id del diario per quelle faccette, non i loro nomi:
 
@@ -3544,7 +4384,7 @@ site.pageintegrate.yourchoices = le tue scelte
 
 site.pageintegrate.yourjournalrunsanmcpserverthis = il tuo diario esegue un server MCP. qui trovi come collegare un agente al server o sviluppare qualcosa che lo usa: che cosa offre, che cosa controlli tu e dove si trova il codice.
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = tutto il tuo diario, con trascrizioni e faccette
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = tutto il tuo diario, con trascrizioni e riepiloghi, oppure ricordi condivisi per ciò che altri hanno condiviso con te
 
 site.pagephone.androidsourceongithub = sorgente di { $slot-1 } su { $slot-2 }
 
@@ -3720,6 +4560,10 @@ site.skill.solstoneinstallation = installazione di { $slot-1 }
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = la guida comprende piattaforme, prerequisiti, installazione, configurazione iniziale, verifica del servizio, l'installazione dell'app di { $slot-1 } su altri dispositivi e il passaggio a una persona.
 
+site.tech.description = come funziona { $slot-1 }: ricevute di custodia interattive, strumenti di percezione locale e la traccia completa di un momento dal diario dimostrativo pubblico di William Shakespeare.
+
+site.tech.title = come funziona { $slot-1 } · { $slot-2 }
+
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge lo skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **configura:** su { $slot-1 }, segui la pagina di configurazione iniziale che stampa il programma di installazione. su { $slot-2 }, apri journal dal menu Start. su mac, apri l'app del diario. lascia che chi tiene il diario completi la configurazione iniziale.
@@ -3785,81 +4629,3 @@ site.worker.macbothjournal = app del diario { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, e
-
-site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = invia un'importazione di grandi dimensioni{ $slot-1 }RUN_USER_INITIATED_JOBS{ $slot-2 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-site.index.thewholeansweraasitcameback = la risposta intera, così come è arrivata
-
-site.index.howwerethingsbetweenanneandme = Come andavano le cose tra me e Anne l'anno scorso?
-
-site.index.adaysactivitieswiththeafternoonofthe = le attività di una giornata nel diario, con il pomeriggio delle tre barche di corteccia aperto sul suo riepilogo e sulla tua correzione
-
-site.index.theactivitypagewithclaudecodesfourteen = la pagina delle attività nell'app degli agenti del diario: i totali e poi le quattordici richieste di Claude Code, tutte servite, con search, list_entities, get_entity, get_week, list_activities e get_transcript
-
-site.integrate.anyofthesekindstranscriptsmessagestransactions = puoi scegliere tra:{ $slot-1 }{ $slot-2 }trascrizioni{ $slot-3 }: ciò che è stato detto nelle tue registrazioni e importazioni, in forma di testo, mai le immagini dello schermo. l'opzione { $slot-4 }includi audio{ $slot-5 } consente all'agente di chiedere clip audio di una registrazione finché il tuo diario la conserva.{ $slot-6 }{ $slot-7 }messaggi{ $slot-8 }: le parole scritte e inviate nelle chat e nelle chat con IA che hai importato e nelle email che hai scelto di tenere, con i soli nomi degli allegati. un agente ha bisogno sia delle trascrizioni sia dei messaggi per leggere una conversazione quando il tuo diario non sa se era parlata o scritta.{ $slot-9 }{ $slot-10 }transazioni{ $slot-11 }: ricevute, ordini, prenotazioni, pagamenti e trasferimenti.{ $slot-12 }{ $slot-13 }entità{ $slot-14 }: persone, luoghi e progetti che il tuo diario conosce, e ciò che ha annotato su di loro. l'opzione { $slot-15 }foto del profilo{ $slot-16 } aggiunge la foto che il diario mostra per una persona.{ $slot-17 }{ $slot-18 }riepiloghi{ $slot-19 }, concessi come faccette: nomi e descrizioni delle faccette, con attività, eventi e riepiloghi archiviati al loro interno.{ $slot-20 }{ $slot-21 }testo sullo schermo{ $slot-22 }: testo riconosciuto sugli schermi o mostrato nel terminale, con l'ora in cui è apparso. indica ciò che era visibile, non ciò che hai letto, digitato o fatto. password e altri segreti vengono mascherati per quanto possibile. le tue regole di oscuramento non si applicano. l'opzione { $slot-23 }includi screenshot{ $slot-24 } permette all'agente di vedere i tuoi screenshot e di chiedere un'immagine dello schermo in un dato momento, finché il diario conserva la registrazione.{ $slot-25 }{ $slot-26 }corpo{ $slot-27 }: misurazioni, sonno, allenamenti, sessioni di consapevolezza e ciò che hai annotato, come cibo o sintomi, importati da app e dispositivi come Apple Health, Oura o { $slot-28 }, con i valori e le note che hai scritto.{ $slot-29 }{ $slot-30 }note{ $slot-31 }: note che importi, evidenziazioni e note salvate da altri agenti.{ $slot-32 }{ $slot-33 }documenti{ $slot-34 }: testo di documenti importati come PDF e file Word.{ $slot-35 }{ $slot-36 }calendario{ $slot-37 }: eventi dei calendari che hai connesso o importato.{ $slot-38 }{ $slot-39 }luoghi{ $slot-40 }: luoghi e orari dalla cronologia delle posizioni del tuo diario, al livello di dettaglio che scegli. i luoghi che hai nascosto restano esclusi.{ $slot-41 }{ $slot-42 }foto{ $slot-43 }: foto che importi, sia le immagini sia quello che il tuo diario vi ha descritto.
-
-site.integrate.experiencesareyourjournalsthirdpersonaccounts = le esperienze sono i resoconti in terza persona che il tuo diario fa degli episodi significativi. ciascuna raggruppa una o più attività e ha un titolo, un riepilogo e una sequenza di momenti. con i riepiloghi, { $slot-1 } le cerca per titolo, riepilogo e momenti nelle faccette leggibili dalla connessione, e { $slot-2 } ne legge una per intero, con i dettagli delle attività. { $slot-3 } le elenca per una singola settimana e nella prima pagina di un intervallo di date. le esperienze nascoste restano escluse. persone, luoghi, foto e screenshot di ciascuna seguono i permessi della connessione.
-
-site.integrate.mcpoverstreamablehttpprotocol = MCP su Streamable HTTP, protocollo { $slot-1 }, { $slot-2 } o { $slot-3 }. invia { $slot-4 }-RPC con POST e ricevi { $slot-5 }. { $slot-6 } restituisce un { $slot-7 } e risponde con la versione richiesta dal client, o con { $slot-8 } se il client ne chiede una che il diario non supporta. invia quella versione come { $slot-9 } in ogni richiesta successiva. se non è supportata, ricevi un 400. DELETE termina la sessione.
-
-site.integrate.peopleyoucorrespondedwithinmessagesoremail = le persone con cui hai avuto corrispondenza in messaggi o email sono elencate a parte rispetto a chi ha parlato o era presente. nella prima pagina di { $slot-1 } con le entità, riportano { $slot-2 } e { $slot-3 } senza contribuire a { $slot-4 } e { $slot-5 }, e non contano per { $slot-6 }. le righe di attività da { $slot-7 } e { $slot-8 } le elencano in { $slot-9 }, dove le trova anche il filtro { $slot-10 }.
-
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = per corpo, { $slot-1 } restituisce ciò che il tuo diario conserva per ogni giorno, per fonte e per app o dispositivo che lo ha rilevato: { $slot-2 } con passi, distanza e calorie attive, { $slot-3 } con l'ora di andare a letto, il risveglio, il tempo di sonno e { $slot-4 }, cioè il tempo in ogni fase del sonno, con il tempo di veglia separato da quello di sonno, e { $slot-5 } con il minimo, il massimo e il numero di misurazioni per frequenza cardiaca a riposo, variabilità della frequenza cardiaca e frequenza cardiaca, oltre all'ora in cui si sono verificati il minimo e il massimo della giornata. ogni notte è associata al mattino in cui si è conclusa. ciò che è accaduto la sera prima figura nel giorno precedente e una notte interrotta può avere più voci. non si fanno medie, confronti o punteggi. un totale di movimento o una misurazione che il diario non riesce a leggere torna come nota. il documento giornaliero di corpo, che trovi cercando in corpo o leggi con { $slot-6 }, mostra gli stessi valori e intervalli, i totali giornalieri di passi, distanza e piani saliti e le fasi del sonno da { $slot-7 } e { $slot-8 }. le voci giornaliere di { $slot-9 } su prontezza, sonno e attività appaiono per nome, senza punteggi o valori.
-
-site.integrate.audioclipsneedtranscriptsandits = le clip audio richiedono le trascrizioni e l'opzione includi audio, concessa come { $slot-1 }. va attivata anche per una connessione alle trascrizioni già esistente. con questa opzione, { $slot-2 } e { $slot-3 } contrassegnano con { $slot-4 } un segmento la cui registrazione è ancora nel tuo diario. per ascoltarne una parte, passa un singolo { $slot-5 } del segmento a { $slot-6 } con { $slot-7 }, più { $slot-8 } e { $slot-9 } quando servono. salvo diversa indicazione, la clip parte dall'inizio del segmento e dura 30 secondi, con un massimo di 60. è un nuovo WAV mono a 16 kHz decodificato dalla registrazione, senza i metadati del file originale, inviato come blocco MCP { $slot-10 } in { $slot-11 } a { $slot-12 }, o come base64 in { $slot-13 } se passi { $slot-14 }. se compare { $slot-15 }, la registrazione continua: passalo come { $slot-16 } per la parte successiva. un segmento con più registrazioni indica { $slot-17 } e le elenca in { $slot-18 }. ripeti la chiamata passandone una come { $slot-19 }. quando il tuo diario non conserva più la registrazione, { $slot-20 } indica { $slot-21 }. il diario non crea link pubblici per le clip.
-
-site.join.copied = indirizzo dello spazio copiato.
-
-site.join.copy = copia l'indirizzo dello spazio
-
-site.join.heading = invito a una memoria condivisa
-
-site.join.invalid = questo invito non ha un indirizzo dello spazio valido. chiedi il link completo a chi te l'ha mandato.
-
-site.join.javascript = attiva JavaScript per aprire questo invito.
-
-site.join.manual = seleziona l'indirizzo dello spazio qui sotto, poi copialo.
-
-site.join.open = apri in solstone
-
-site.join.title = invito a una memoria condivisa · solstone
-
-site.pagedownloadandroid.soalargefileyouimportcan = così l'invio di un file di grandi dimensioni che importi può continuare verso il tuo diario mentre usi un'altra app, con una notifica che mostra l'avanzamento e ti permette di annullarlo. lo usa android 14 e versioni successive.
-
-site.integrate.cycleandpregnancyneedsbodyandits = le voci su ciclo e gravidanza (ciclo mestruale, fertilità, gravidanza e relative annotazioni da { $slot-1 } o { $slot-2 }) restano escluse con il solo accesso a corpo. servono corpo e l'opzione ciclo e gravidanza, concessa come { $slot-3 }. le connessioni a corpo già esistenti le lasciano escluse finché non attivi l'opzione.
-
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } invece filtra le proprie righe e non ha { $slot-2 } né { $slot-3 }. { $slot-4 } e { $slot-5 } accettano un nome o un riferimento. { $slot-6 } conserva solo i modi di partecipare che indichi: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } o { $slot-12 }. { $slot-13 } accetta un tipo di attività, per esempio lettura o riunione, o un elenco di massimo 20. { $slot-14 } impostato su true restituisce righe più brevi, con solo titolo, faccetta, giorno, inizio, durata, tipo, fonte, riferimento, link, altre faccette e { $slot-15 } di ogni attività, per leggerne molte insieme. una riga con { $slot-15 } non ha fonti leggibili da questa connessione, quindi { $slot-16 } non ne restituisce nessuna.
-
-site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 } e { $slot-2 } condividono i filtri di ricerca { $slot-3 }, { $slot-4 }, { $slot-5 } e { $slot-6 }. { $slot-7 } accetta un tipo del diario che la connessione può leggere, per esempio { $slot-8 } o { $slot-9 }, o un elenco di tipi. { $slot-10 } trova una persona nominata in un'attività e { $slot-11 } un tipo di attività, per esempio la scrittura. entrambi richiedono le faccette. { $slot-12 } trova informazioni sulla posizione con un nome e richiede i luoghi e tutto il tuo diario. con un filtro di ricerca, entrambi restituiscono voci del diario da leggere con { $slot-13 } e accettano un intervallo di date o { $slot-14 }. { $slot-15 } è diverso: in { $slot-16 } conserva un solo tipo di voce di una fonte di corpo, per esempio il sonno, e richiede { $slot-17 } e { $slot-18 }.
-
-site.integrate.tocountamonthorayearinonecall = per contare un mese o un anno in una sola chiamata senza leggerlo pagina per pagina: { $slot-1 } con { $slot-2 } impostato su true conta ciò che questa connessione può leggere per tipo e fonte, con i conteggi mensili per tipo, i giorni con corrispondenze, la durata totale di trascrizioni e testo sullo schermo in secondi e il numero di parole in trascrizioni, messaggi, note e documenti. accetta un giorno o intervallo di date e una faccetta facoltativi, senza altri filtri. senza giorno o intervallo conta tutto il tuo diario. gli intervalli di corpo e gli allenamenti Strava contano come corpo. gli eventi di calendario si contano solo se la connessione può leggere l'intero diario e non indichi faccette. { $slot-3 }, con { $slot-4 } come elenco ordinato da { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } e { $slot-9 }, restituisce fino a 500 gruppi. ciascuno ha il numero di attività, quante hanno una durata e la durata totale in secondi, più { $slot-10 } e un { $slot-11 } che conta una sola volta ogni attività corrispondente. { $slot-12 } e { $slot-13 } indicano se ci sono altri gruppi. raggruppando per persona si contano { $slot-14 } e { $slot-15 }, a meno che tu non passi { $slot-16 }. { $slot-17 } non si può combinare con { $slot-18 }, { $slot-19 } o { $slot-20 }. { $slot-21 } con corpo in { $slot-22 } per un intervallo di date aggiunge { $slot-23 } nella prima pagina. per ogni fonte e app o dispositivo che ha rilevato i dati, mostra i totali di movimento, sonno e misurazioni cardiache per tutto l'intervallo e ogni mese, i giorni con dati e le date dei minimi e massimi. le parti di una notte concluse la stessa mattina vengono unite. non si calcola alcuna media né si ricavano tendenze.
-
-site.integrate.agentsthatsupportmcpresourcescanalso = gli agenti che supportano le risorse MCP possono leggere queste immagini e clip anche come risorse. ogni elemento restituito da uno strumento ha un { $slot-1 } nel suo { $slot-2 }, { $slot-3 } o { $slot-4 }. una sessione con { $slot-5 } o successiva riceve anche un blocco MCP { $slot-6 } dopo l'immagine o la clip incorporata (non con { $slot-7 } né con { $slot-8 }). { $slot-9 } elenca gli indirizzi { $slot-10 } leggibili da questa connessione: foto e screenshot importati, foto del profilo, un momento sullo schermo e clip audio, ciascuno solo con i tipi e le opzioni richiesti. { $slot-11 } ne restituisce uno come { $slot-12 } in base64, con la stessa concessione, pausa e gli stessi controlli degli strumenti. l'attività dell'agente lo elenca come { $slot-13 }. { $slot-14 } è sempre vuoto e non ci sono sottoscrizioni. questi indirizzi si leggono solo attraverso una connessione e la sua concessione. il diario non crea link pubblici.
-
-site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } e { $slot-3 } accettano { $slot-4 } per conservare solo le battute di una persona: { $slot-5 } per le tue, il riferimento all'entità di una persona, che richiede anche le entità, oppure il nome o l'etichetta di chi parla come appare nella trascrizione, per esempio { $slot-6 }. servono le trascrizioni. in search non si può combinare con { $slot-7 }, { $slot-8 }, { $slot-9 } o con un tipo diverso dalle trascrizioni. in { $slot-2 } non si può combinare con nessuno di quei filtri, con alcun tipo o con un riepilogo. { $slot-10 } con { $slot-11 }, oppure { $slot-12 } e { $slot-13 }, legge le trascrizioni del parlato di quei giorni in ordine cronologico, con la possibilità di restringere la ricerca per { $slot-14 }, { $slot-15 } o { $slot-16 } e scorrere le pagine con { $slot-17 }. se indichi chi parla, da 0 a 5 in { $slot-18 } aggiunge le righe attorno a ogni corrispondenza nello stesso segmento. in search, { $slot-19 } impostato su { $slot-20 } restituisce tutte le righe corrispondenti di una registrazione invece della sola corrispondenza più vicina. un documento dà comunque un solo risultato.
-
-site.integrate.mcpresourcesthepictureandaudioaddresses = Risorse MCP: gli indirizzi delle immagini e dell'audio
-
-site.integrate.srcresourcesrs = src/resources.rs
-
-site.integrate.workoutcoordinatesfollowplacesdetaillevel = le coordinate di inizio e fine degli allenamenti importati da { $slot-1 } seguono il livello di dettaglio dei luoghi della connessione. posizioni esatte condivide le coordinate esatte, aree di ~1 km condivide celle di circa 1 km e solo nomi o nessun luogo esclude le coordinate e conserva i nomi di allenamenti e luoghi e le statistiche dell'esercizio.
-
-site.chrome.tech = tecnologia
-
-site.tech.title = come funziona { $slot-1 } · { $slot-2 }
-
-site.tech.description = come funziona { $slot-1 }: ricevute di custodia interattive, strumenti di percezione locale e la traccia completa di un momento dal diario dimostrativo pubblico di William Shakespeare.
-
-site.llmstxt.techhttpssolstoneapptechhowsolstone = [Tecnologia]({ $slot-1 } come funziona { $slot-2 }: ricevute di custodia interattive, strumenti di percezione locale e la traccia completa di un momento dal diario dimostrativo pubblico di William Shakespeare
