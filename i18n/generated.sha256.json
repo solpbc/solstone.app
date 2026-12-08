@@ -3871,8 +3871,8 @@
   "catalog/translations/th/websites.ftl": "48916bcb12770883be111c8454e0464c58ee321aef4295ae0db1e72b4f8fd261",
   "catalog/translations/zh-Hans/portal-small.ftl": "4aeb6090c211b5ad61758bee08dd78640004f4f7d9d4228b5feeb49c9c268472",
   "catalog/translations/zh-Hans/websites.ftl": "0c25266608c85b09bc83b4148866e119adefac6c3a9663f303f3ba439aee8c3a",
-  "compiler.json": "ecc1184a5163b46c7b549a3f54a3813bb50948412b8e196eb92120c0f769ecd8",
-  "generated/esm/account/api.mjs": "8a1bee19fdc6ed4cb1485ed619ef47c0db9072c934cc1b36694bafe938bdc366",
+  "compiler.json": "5e6e5d623685abdbcdb742501e674b96909608c5527ae0733ed132517dab0e52",
+  "generated/esm/account/api.mjs": "5c911978c51a8f6ea5ae602a3263c2394e2b026c166e460ad5a639bea3c0486a",
   "generated/esm/account/catalogs.mjs": "55a89da7cf96244f31b30a89f4b135cc6da116364dd1a2a37fcec98ba0833639",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
   "generated/esm/vendor/fluent-bundle/VERSION": "f5e9382967c9833066a55808829f3750fc8e1181b170cafd222c37048bb49a77",
@@ -3895,6 +3895,6 @@
   "generated/esm/vendor/fluent-bundle/scope.js": "023337744d4d8812536d7c927d08f2af165959169c39c2c50c87f873cdebd95f",
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
-  "generated/esm/website/api.mjs": "3bffdf44f565523039bb04dcd50443a09a55549f42e9988bd1ee5c7688b46275",
+  "generated/esm/website/api.mjs": "f6529b934e7e990ca5534424b05b66eda4c1fb657496560cea613097660c4682",
   "generated/esm/website/catalogs.mjs": "447569ad1b6917bda983c27971632733f91f1dca38f4c5e91b53b0ed1a7d4155"
 }

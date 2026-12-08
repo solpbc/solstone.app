@@ -194,7 +194,15 @@ describe('AC1: BCP 47 / Accept-Language negotiator parity', () => {
     ['de;q=1.5,fr;q=0.5', 'fr'],
     ['de;q=abc,it;q=0.5', 'it'],
     ['de;q=0.,th;q=0.5', 'th'],
+    ['de;q=1.,fr;q=0.9', 'de'],
     ['de;q=0.9;q=0.5,my;q=0.4', 'my'],
+    ['de;,fr;q=0.5', 'fr'],
+    ['de;ext=1,fr;q=0.5', 'fr'],
+    ['en-Cyrl-US,de;q=0.8', 'de'],
+    ['es-JP', 'es-419'],
+    ['es-1996', 'en-US'],
+    ['es-ES-1996', 'en-US'],
+    ['zh-TW,zh-Hans;q=0.8', 'zh-Hans'],
     ['*,te;q=0.5', 'te'],
     ['fr;q=0.7,de;q=0.7', 'fr'],
     ['fr;q=0.5,de;q=0.9', 'de'],
@@ -232,6 +240,19 @@ describe('AC1: BCP 47 / Accept-Language negotiator parity', () => {
     // Must not inherit resolveAccountLocale's single-non-source preview fallback.
     expect(resolveRequestLocale(null, null, ['en-US', 'de'])).toEqual({
       locale: 'en-US',
+      explicitSlug: null,
+    });
+    // Shared negotiator parity: bare zh suppressed before exact match; zh parent beats zh-Hans; en beats en-US.
+    expect(resolveRequestLocale('zh-TW,zh;q=0.9,de;q=0.8', null, ['en-US', 'zh', 'de'])).toEqual({
+      locale: 'de',
+      explicitSlug: null,
+    });
+    expect(resolveRequestLocale('zh-CN', null, ['en-US', 'zh', 'zh-Hans'])).toEqual({
+      locale: 'zh',
+      explicitSlug: null,
+    });
+    expect(resolveRequestLocale('en-GB', null, ['en', 'en-US'])).toEqual({
+      locale: 'en',
       explicitSlug: null,
     });
   });
