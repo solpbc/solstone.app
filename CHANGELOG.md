@@ -13,6 +13,7 @@
 - a "features" link takes the place of "mobile" in the top bar. the page for phones and tablets is still at solstone.app/mobile, linked from the download page.
 - solstone.app/features lists two more things that come into your journal, your email and the folders you choose, and Garmin as a body source.
 - the watch capability on solstone.app/features covers the apple watch, android watch and Garmin watch apps, and says each is built to be lightweight.
+- solstone.app/features lists three more things you can do: connect your iphone or ipad photo library, lock your dashboard, and share an experience with people you choose. the import, speaker, screenshot and agent capabilities cover what the newest releases added.
 
 ### fixed
 

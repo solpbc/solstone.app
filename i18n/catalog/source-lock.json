@@ -129218,7 +129218,7 @@
     },
     {
       "id": "site.features.chatgptclaudeandgeminiexportsevernoteaudio",
-      "source": "0fea0e3c35e76716e42af8adb88067403dbc52c9618719ca03a54162364c44aa",
+      "source": "7f71e9579a5895b1741e1f9ef39328fd1be2be394538088a5b69b2bc82377e15",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "444547a9d05f0e386ad294f512b72da1901b09a1e9bda97621615a357cd93946",
       "locales": [
@@ -130768,7 +130768,7 @@
     },
     {
       "id": "site.features.eachscreenshotyoutakecomesintoyour",
-      "source": "69af9352a5bbde1bd47c16639c2e42fda97d158c4c3885f14bbcec0a28a923eb",
+      "source": "c2a8e8133ec5866a079f8ef50dda558503ab06435be3ed18a1e121eea69824a6",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -131326,7 +131326,7 @@
     },
     {
       "id": "site.features.foreachagentchoosewhatitmay",
-      "source": "e493a8902840a1fedde6cb639969c263dc8099e57f9e6c28b3f0db1233e6c7ae",
+      "source": "3c202cd6576196a29383d9cd70b1a8ed3b27474bc137c02896693fba1ab2e712",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "61cdcd8c49d450defda29dd3232ab56bdd6c8b581d7a0fed6ab407bb89ba4bd7",
       "locales": [
@@ -132067,6 +132067,20 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.features.lockbody",
+      "source": "776922faa0106a04026c6feeca066b443a7b3bd09d586415843f22ed41d31b21",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.lockhead",
+      "source": "619cb73bef1633782da23976c349f93e0fa014ad74d059089e488912441009d2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.macbrowserextension",
@@ -133059,6 +133073,20 @@
           "protected": "0e37fc85a9140ff034d00dc3d9b6b82e21754c7f069c8fd9ee8a13a50f138c85"
         }
       ]
+    },
+    {
+      "id": "site.features.photosbody",
+      "source": "22bb6f500acbf769d94620a32f86fc13ddb0f35cf153010c60abaf17ae7f8250",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.photoshead",
+      "source": "e99602a192b86369a2e892851643ee2c323684cdc001a9cb9116aa34a20e31c5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.placesarenamedfromdatathatcomes",
@@ -135415,6 +135443,20 @@
           "protected": "36967e359a3931922ddf336bb794de671912d993640b5b74e82f6b3a8c1af373"
         }
       ]
+    },
+    {
+      "id": "site.features.sharingbody",
+      "source": "a16aa5b122b7d7029f18aee223d6eaffdc8afd6a38d767b574ecac877c0c29e3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.sharinghead",
+      "source": "07b6bef6100c9c011c041b9afe5b6a0d4028b29b5b87267e5069b4b473798e94",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.show",
@@ -141246,7 +141288,7 @@
     },
     {
       "id": "site.features.yourownvoicefirstthenwhowas",
-      "source": "1df4f3e1ba77d1e8e347e75707708bdc3d5d0c5edac2218c7abddfaa89a7fecc",
+      "source": "e5b79342ea5ba76390ab7b76dfc7ec3400601419764ae91ae585082762364175",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

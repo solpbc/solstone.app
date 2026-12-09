@@ -5616,6 +5616,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.lockbody": {
+    resourceKey: "m736974652e66656174757265732e6c6f636b626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.lockhead": {
+    resourceKey: "m736974652e66656174757265732e6c6f636b68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.macbrowserextension": {
     resourceKey: "m736974652e66656174757265732e6d616362726f77736572657874656e73696f6e",
     formatIntent: "text",
@@ -5708,6 +5720,18 @@ const MESSAGES = {
   },
   "site.features.peoplewiththephotoyouchoose": {
     resourceKey: "m736974652e66656174757265732e70656f706c657769746874686570686f746f796f7563686f6f7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.photosbody": {
+    resourceKey: "m736974652e66656174757265732e70686f746f73626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.photoshead": {
+    resourceKey: "m736974652e66656174757265732e70686f746f7368656164",
     formatIntent: "text",
     arguments: [
     ],
@@ -5936,6 +5960,18 @@ const MESSAGES = {
   },
   "site.features.seeitinajournalyourjournal": {
     resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c796f75726a6f75726e616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.sharingbody": {
+    resourceKey: "m736974652e66656174757265732e73686172696e67626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.sharinghead": {
+    resourceKey: "m736974652e66656174757265732e73686172696e6768656164",
     formatIntent: "text",
     arguments: [
     ],

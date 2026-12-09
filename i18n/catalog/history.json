@@ -40115,6 +40115,30 @@
       "selector": null
     },
     {
+      "id": "site.features.lockbody",
+      "resource": "m736974652e66656174757265732e6c6f636b626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.lockhead",
+      "resource": "m736974652e66656174757265732e6c6f636b68656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.features.macbrowserextension",
       "resource": "m736974652e66656174757265732e6d616362726f77736572657874656e73696f6e",
       "namespace": "site.features",
@@ -40434,6 +40458,30 @@
           "value": "</a>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.photosbody",
+      "resource": "m736974652e66656174757265732e70686f746f73626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.photoshead",
+      "resource": "m736974652e66656174757265732e70686f746f7368656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -41074,6 +41122,30 @@
           "value": "Obsidian"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.sharingbody",
+      "resource": "m736974652e66656174757265732e73686172696e67626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.sharinghead",
+      "resource": "m736974652e66656174757265732e73686172696e6768656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
