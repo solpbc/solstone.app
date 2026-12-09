@@ -17,6 +17,7 @@
 
 ### fixed
 
+- three screens on solstone.app/features are retaken from the newest releases: the import page, the day summary and the source switches in the solstone app for windows.
 - with JavaScript off, the brand page no longer shows copy buttons that do nothing.
 - on the brand page, the one-color logo and the app icon squircle now look the same as their downloads, and copying their SVG gives you the same file.
 - refreshed screenshots on solstone.app/features to show the newest journal release.

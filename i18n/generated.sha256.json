@@ -2528,7 +2528,7 @@
   "catalog/meta/site.features.sitespeek.json": "13fbdc60d43a6a6797cb371816f4a4b8bc4bf31acef5918b73870f3361ec4193",
   "catalog/meta/site.features.solpbcrunsityourjournalverifies.json": "1ebefcd002c5e3d8cda6c479da44ddd5844f4eab23717d4e04580353a402e979",
   "catalog/meta/site.features.somanycapabilitiessearchorfilterby.json": "c07082c392170e9196bed55219463b2e09e5190529e9cef4e7346a48adb59afc",
-  "catalog/meta/site.features.sourcesalt.json": "2a9c8b3a6a22dbf3f2c1ed2389561c05b39a63a24bcdef6de4de564c4a2699ed",
+  "catalog/meta/site.features.sourcesalt.json": "b2d06f9eaa861da25a96361a31237646993e0c081e62409fb278aa76a6514bd5",
   "catalog/meta/site.features.sourcesbody.json": "a71e9cb7ffa7ecb0712ee83219944a9f6c96596b7f15ae7d0f7cb03bdc90dfb9",
   "catalog/meta/site.features.sourcescap.json": "b24bb50c08acdf5621dfff8fe3d226785ebfe6020e08fbe37dc1e3aeb9d410d7",
   "catalog/meta/site.features.sourceshead.json": "a7f729667497089e70e5dad3bebf1544912c0096a71e5effa63e06a4087c050e",
@@ -3857,8 +3857,8 @@
   "catalog/meta/site.worker.macbothjournal.json": "5cb6807ad2abe57bd3e4dff6060faded8e7246f2f6334dc4607983b53e0816ed",
   "catalog/meta/site.worker.mb.json": "2e768d3a0315e1cd8494e82d832abf09e32b200da4486814eae1d6b8c9fcdd7b",
   "catalog/meta/site.worker.sizelead.json": "902e00158525d1629edb8440950862dc183932aafed5224df49a85d80e51ac89",
-  "catalog/source-lock.json": "2936fe166284977191393d67c4beb6fff4730b8a5499a96d3037c555ea743385",
-  "catalog/source/en-US.ftl": "8d770c772cfb0eb9f6d6fc8afc5a3b5555de3001fc00d3349eb971310df6d124",
+  "catalog/source-lock.json": "ddbca205d02a19a0f2bfa4fb32e84fef5c8e5845a20bbf23df3430c37dc39584",
+  "catalog/source/en-US.ftl": "9f9e63e055b8b52cc6915636ae149ef50f9cd6323522335bb064e95af4cea7e0",
   "catalog/translations/de/portal-small.ftl": "26fcc24fb8d7e690584e86ad4e0775f9d0331c0ca429313ef75e95a37fed225c",
   "catalog/translations/de/websites.ftl": "3b90c90008632f5d1abdaa74ac2c0fa6243b693662dac19451c5fec401fa52bf",
   "catalog/translations/es-419/portal-small.ftl": "8a844d32cda70df4ca16061a40e26360bab13ceb16b9318b3f4e35e9b5120be2",
@@ -3902,5 +3902,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "6d171cae2ab87b5726253c82355ad114a6a4c07f6f6ec811ab4f7c71b03a2eb4",
-  "generated/esm/website/catalogs.mjs": "efcd7cfd6166b9ed519877beccaba0711cc8c8fb590f5d8489ae35703f625cd6"
+  "generated/esm/website/catalogs.mjs": "c886d4a6e09928c7dcc45472eb7b0e986a693f2222e1271d2f461d6c798fd546"
 }
