@@ -168,11 +168,21 @@
                                     <tr><td>Codex</td><td><code>codex mcp add journal --url &lt;address&gt;</code></td><td><code>codex mcp login journal</code></td></tr>
                                     <tr><td>Gemini CLI</td><td><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td><code>/mcp auth journal</code></td></tr>
                                     <tr><td>Claude on the web</td><td>add a custom connector in Claude's settings, with your solstone.me or own-domain address</td><td>connect it from there</td></tr>
+                                    <tr><td>Thunderbolt</td><td>open Settings, Connections, +, MCP server with your local, solstone.me or own-domain address (on desktop; app.thunderbolt.io over solstone.me arrives in the next journal release)</td><td>click Test connection then Add &amp; Authorize (make the pairing code first)</td></tr>
                                     <tr><td>any other MCP client</td><td>add an HTTP server at the address</td><td>it should find the OAuth sign-in on its own</td></tr>
                                 </table>
                             </li>
                             <li><strong>approve it.</strong> your browser opens a page served by your journal. choose what the agent may see (next section), enter the code, and connect.</li>
                         </ol>
+                        <p class="small" style="margin-top:14px">in Thunderbolt desktop (and on app.thunderbolt.io once the next journal release ships), you can also paste this under Settings, Connections, +, MCP server, Advanced (JSON), then click Import Servers and Authorize on the connection card (make the pairing code first):</p>
+<pre>{
+  "mcpServers": {
+    "solstone": {
+      "url": "https://&lt;8 characters&gt;.solstone.me/mcp"
+    }
+  }
+}</pre>
+                        <p class="small" style="margin-top:12px">three notes for Thunderbolt: keep the connection name short (such as solstone) so tool names stay within model limits. Thunderbolt turns its own Saved memories on during setup, so asking it to "remember that" writes to Thunderbolt's built-in memory unless you ask to save it in your solstone journal or turn Saved memories off in Thunderbolt's Memory settings. with Thunderbolt's default desktop settings (Use Cloud Proxy off), requests, responses and tokens do not pass through Thunderbolt's server; the same applies to app.thunderbolt.io local mode over solstone.me once the next journal release ships. when Use Cloud Proxy is on, or when signed into Thunderbolt Cloud on the web, requests, responses and tokens pass through Thunderbolt's server.</p>
                     </section>
 
                     <section id="control" aria-labelledby="h-control">

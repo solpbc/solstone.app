@@ -9234,6 +9234,36 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.thunderbolt": {
+    resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.thunderboltadd": {
+    resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c74616464",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.thunderboltauth": {
+    resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c7461757468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.thunderboltjsonintro": {
+    resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c746a736f6e696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.thunderboltnotes": {
+    resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c746e6f746573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.tocountamonthorayearinonecall": {
     resourceKey: "m736974652e696e746567726174652e746f636f756e74616d6f6e74686f726179656172696e6f6e6563616c6c",
     formatIntent: "text",

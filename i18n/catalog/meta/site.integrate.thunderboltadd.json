@@ -1,0 +1,28 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 512,
+  "source_revision": "3a71a120d41620dc942ce4607c9fccd28ca6daf47519d8bc5590a811a2ea37f7",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "solstone.me"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "app.thunderbolt.io"
+    }
+  ]
+}

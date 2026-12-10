@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/integrate adds Thunderbolt setup steps, a JSON block to paste in, and notes on short connection names, Saved memories and when traffic passes through Thunderbolt's server.
 - solstone.app/brand/stickers has every solstone sticker as a file ready for print, each with a note to paste into a print shop's order form, and the brand page links to it.
 - the home page now shows six examples made by AI agents from William Shakespeare's public demo journal with links to open each one, three steps for how the journal works, and a checkable structure table linking to solstone.app/features and the source code.
 - a "gallery" link joins the top bar and footer, opening solstone.app/gallery with examples made from William's demo journal and the raw prompts as run.

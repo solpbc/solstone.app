@@ -1,0 +1,28 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 512,
+  "source_revision": "2e350c13dafd6276b284236bff7177437e47aca1e47749228345cfb10851b6bf",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "Thunderbolt"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "app.thunderbolt.io"
+    }
+  ]
+}
