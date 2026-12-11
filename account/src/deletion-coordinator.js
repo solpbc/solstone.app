@@ -19,6 +19,9 @@ const MAX_BACKOFF = 6 * 60 * 60 * 1000;
 const SERVICE_RECONCILIATION_PENDING = 'service_reconciliation_pending';
 
 export async function runAccountDeletionCoordinator(env, nowMs = Date.now()) {
+  // A stuck snapshot, a leased purge or another service's retry schedule
+  // must not postpone the zone-wide alert. Check before claiming one job.
+  await checkOverdueDns(env, nowMs);
   await env.DB.prepare('DELETE FROM account_deletion_completions WHERE expires_at <= ?').bind(nowMs).run();
   await runOwedKeepRestores(env, nowMs);
   const leaseToken = generateSessionToken();
@@ -48,7 +51,6 @@ export async function runAccountDeletionCoordinator(env, nowMs = Date.now()) {
     const deletion = await env.DB.prepare('SELECT * FROM account_deletions WHERE operation_id = ? AND lease_token = ?').bind(claim.operation_id, leaseToken).first();
     if (!deletion) return { claimed: false };
     const dnsDone = await purgePdsHandles(env, deletion, nowMs).catch(() => false);
-    if (!dnsDone) await alertOverdueDns(env, deletion.requested_at, nowMs);
     const serviceOps = await Promise.all(DELETION_SERVICES.map((service) => latestServiceOperation(env.DB, deletion.operation_id, service)));
     const reconciliationService = expiredReconciliationService(serviceOps, nowMs);
     if (reconciliationService) {
@@ -361,10 +363,14 @@ async function finalizeDeletion(env, deletion, nowMs) {
 
 // Only an acknowledged request starts the zone-wide quiet period. A failed
 // delivery leaves deletion retryable. The event has no customer identifier.
-export async function alertOverdueDns(env, requested, now) {
+export async function checkOverdueDns(env, now) {
   const day = 86_400_000;
-  if (now < requested + 7*day) return;
   try {
+    const overdue = await env.DB.prepare(`SELECT 1 FROM account_deletions d
+      JOIN pds_handles h ON d.account_id=h.account_id
+      WHERE d.phase IN ('requested','frozen','purging') AND d.requested_at<=?
+      AND h.did IS NOT NULL LIMIT 1`).bind(now-7*day).first();
+    if (!overdue) return;
     const key = await hashKey('pds_dns_alert','zone',env);
     if (await getRateBucketCount(env.DB,key,day,now)) return;
     const response = await emitSecurityEvent(env,null,{

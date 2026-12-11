@@ -1,4 +1,4 @@
-import { alertOverdueDns } from '../src/deletion-coordinator.js';
+import { runAccountDeletionCoordinator } from '../src/deletion-coordinator.js';
 import { decidePdsReview, purgePdsHandles } from '../src/pds-handles.js';
 import { ownerDeletionPlan } from '../src/owner-data-inventory.js';
 import { collectOwnerLocalExport } from '../src/owner-export-local.js';
@@ -342,6 +342,9 @@ describe('independent PDS and TXT names', () => {
   it('delivers the seven-day operator alert without identifiers and retries until a request exists',async()=>{
     const day=86400000;
     const events=[];
+    await activate('example');
+    await env.DB.prepare(`INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at)
+      VALUES ('op',?,'purging',?,?,?)`).bind(owner.accountId,day,day,11*day).run();
     env.HUB_WEBHOOK_URL='https://hooks.example.test/security';
     const errors=vi.spyOn(console,'error').mockImplementation(()=>{});
     vi.stubGlobal('fetch',async (url,opts)=>{
@@ -351,13 +354,13 @@ describe('independent PDS and TXT names', () => {
       if(events.length===2)return Response.json({status:'ok',skipped:true});
       return Response.json({status:'ok',request_id:'synthetic'});
     });
-    await alertOverdueDns(env,day,8*day-1);
+    await runAccountDeletionCoordinator(env,8*day-1);
     expect(events).toHaveLength(0);
-    for (let i=0;i<4;i++) await alertOverdueDns(env,day,8*day+i);
+    for (let i=0;i<4;i++) await runAccountDeletionCoordinator(env,8*day+i);
     expect(errors).toHaveBeenCalledTimes(2);
     expect(events).toHaveLength(3);
     expect(events[0]).toEqual({type:'pds_dns_deletion_overdue',office:'vpe',tier:'T4',ts:expect.any(String)});
-    await alertOverdueDns(env,day,10*day);
+    await runAccountDeletionCoordinator(env,10*day);
     expect(events).toHaveLength(4);
   });
 
