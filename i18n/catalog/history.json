@@ -60407,6 +60407,78 @@
       "selector": null
     },
     {
+      "id": "site.pagegallery.item29act1",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d323961637431",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pagegallery.item29alt",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d3239616c74",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pagegallery.item29builder",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d32396275696c646572",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pagegallery.item29format",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d3239666f726d6174",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pagegallery.item29hook",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d3239686f6f6b",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pagegallery.item29title",
+      "resource": "m736974652e7061676567616c6c6572792e6974656d32397469746c65",
+      "namespace": "site.pagegallery",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.pagegallery.lede",
       "resource": "m736974652e7061676567616c6c6572792e6c656465",
       "namespace": "site.pagegallery",

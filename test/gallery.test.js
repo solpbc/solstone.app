@@ -1,4 +1,4 @@
-// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 31 hosted items and downloads stay noindex with zero external loads.
+// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 32 hosted items and downloads stay noindex with zero external loads.
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
@@ -38,19 +38,19 @@ test("/gallery is indexable, canonical, and linked from sitemap, llms.txt, heade
   }
 });
 
-test("all 24 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
+test("all 25 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
   const cards = [...page.matchAll(/class="gal-card"\s+data-id="(\d+)"/g)].map((m) => m[1]);
-  assert.equal(cards.length, 24, `expected 24 gallery cards, got ${cards.length}`);
+  assert.equal(cards.length, 25, `expected 25 gallery cards, got ${cards.length}`);
 
   const imgs = [...page.matchAll(/<img[^>]+src="(\/gallery\/thumbs\/[^"]+)"/g)].map((m) => m[1]);
-  assert.equal(imgs.length, 24);
+  assert.equal(imgs.length, 25);
   for (const src of imgs) {
     const f = new URL(`public${src}`, root);
     assert.ok(existsSync(f) && statSync(f).size > 0, `missing thumb ${src}`);
   }
 
   const itemLinks = [...page.matchAll(/href="(\/gallery\/items\/[^"]+)"/g)].map((m) => m[1]);
-  assert.ok(itemLinks.length >= 24);
+  assert.ok(itemLinks.length >= 25);
   for (const href of itemLinks) {
     const target = href.endsWith("/") ? `public${href}index.html` : `public${href}`;
     const f = new URL(target, root);
@@ -71,7 +71,7 @@ test("all 24 gallery entries, thumbnails, downloads, and interactive links resol
 
 test("/gallery and every hosted gallery HTML item load nothing from another origin, and every item carries noindex with zero sealed j# links", () => {
   const itemHtmlFiles = walkFiles(new URL("public/gallery/items/", root)).filter((u) => u.pathname.endsWith(".html"));
-  assert.ok(itemHtmlFiles.length >= 30, `expected >=30 item HTML files, got ${itemHtmlFiles.length}`);
+  assert.ok(itemHtmlFiles.length >= 31, `expected >=31 item HTML files, got ${itemHtmlFiles.length}`);
 
   for (const fileUrl of [new URL("public/gallery.html", root), ...itemHtmlFiles]) {
     const html = readFileSync(fileUrl, "utf8");
@@ -94,4 +94,47 @@ test("/gallery and every hosted gallery HTML item load nothing from another orig
       assert.ok(!/^(https?:)?\/\//.test(url), `${rel} loads external asset ${url}`);
     }
   }
+});
+
+test("living-cells rewrites all window.JOURNAL link fields to /app/... with zero leftover bare link tokens", () => {
+  const html = read("public/gallery/items/living-cells/index.html");
+  const m = html.match(/window\.JOURNAL\s*=\s*(\{[\s\S]*?\});\s*<\/script>/);
+  assert.ok(m, "living-cells missing window.JOURNAL");
+  const journal = JSON.parse(m[1]);
+  assert.equal(journal.linkPrefix, "https://read.williams-journal.org");
+
+  const checkLink = (val, label) => {
+    if (!val) return;
+    assert.ok(val.startsWith("/app/"), `${label} not rewritten to /app/...: ${val}`);
+  };
+  for (const [i, p] of journal.people.entries()) checkLink(p[3], `people[${i}][3]`);
+  for (const [i, a] of journal.acts.entries()) checkLink(a[9], `acts[${i}][9]`);
+  for (const [d, dv] of Object.entries(journal.days)) {
+    checkLink(dv.l, `days.${d}.l`);
+    for (const [qi, q] of (dv.q || []).entries()) checkLink(q[1], `days.${d}.q[${qi}][1]`);
+  }
+  for (const [i, ph] of journal.photos.entries()) checkLink(ph[4], `photos[${i}][4]`);
+  for (const [i, n] of journal.notes.entries()) checkLink(n[4], `notes[${i}][4]`);
+  for (const [i, c] of journal.calls.entries()) checkLink(c[5], `calls[${i}][5]`);
+
+  const bareToken = /^A[A-Za-z0-9_-]{30,130}$/;
+  const scan = (val, path) => {
+    if (typeof val === "string") {
+      assert.ok(!bareToken.test(val), `residual bare link token at ${path}`);
+    } else if (Array.isArray(val)) {
+      for (let i = 0; i < val.length; i++) {
+        if (path === "photos" && Array.isArray(val[i])) {
+          for (let j = 0; j < val[i].length; j++) {
+            if (j === 7) continue;
+            scan(val[i][j], `photos[${i}][${j}]`);
+          }
+        } else {
+          scan(val[i], `${path}[${i}]`);
+        }
+      }
+    } else if (val && typeof val === "object") {
+      for (const [k, v] of Object.entries(val)) scan(v, path ? `${path}.${k}` : k);
+    }
+  };
+  scan(journal, "");
 });

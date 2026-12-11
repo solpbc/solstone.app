@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/gallery adds "living cells," an interactive mosaic built by Claude from William's 2025 demo journal, along with the raw prompt as run.
 - solstone.app/gallery adds "the rest is arithmetic," an interactive flow built by Claude from William's year-end account, along with the raw prompt as run.
 - solstone.app/integrate adds Thunderbolt setup steps, a JSON block to paste in, and notes on short connection names, Saved memories and when traffic passes through Thunderbolt's server.
 - solstone.app/brand/stickers has every solstone sticker as a file ready for print, each with a note to paste into a print shop's order form, and the brand page links to it.
