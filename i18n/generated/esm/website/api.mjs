@@ -11616,6 +11616,42 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pagegallery.item29act1": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d323961637431",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.item29alt": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d3239616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.item29builder": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d32396275696c646572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.item29format": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d3239666f726d6174",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.item29hook": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d3239686f6f6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.item29title": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6974656d32397469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pagegallery.lede": {
     resourceKey: "m736974652e7061676567616c6c6572792e6c656465",
     formatIntent: "text",

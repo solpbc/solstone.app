@@ -1,0 +1,16 @@
+{
+  "description": "Action button 1 for gallery item #29.",
+  "context": "gallery.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 40,
+  "source_revision": "88979473ccee6edce3a9f430d91306822e4ac4ffe819c4a15ae91236683fa698",
+  "risk": "routine",
+  "auto_merge": true
+}
