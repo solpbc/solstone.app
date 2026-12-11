@@ -238,6 +238,7 @@ export async function resetDb() {
     'renewal_notices',
     'entitlements',
     'stripe_customers',
+    'pds_dns_notice',
     'pds_handles',
     'pds_handle_ledger',
     'mcp_bridge_bindings',

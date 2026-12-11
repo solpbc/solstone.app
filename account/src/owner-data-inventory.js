@@ -230,6 +230,9 @@ function buildTables() {
       deletion_treatment: 'direct_owner_purge',
     },
   }),
+  table('pds_dns_notice', 'transient_unassociated', 'transient_cleanup', 'unassociated', [
+    omitted('pending', t('account.transparency.transientdnsleasestate'), 'transient_deletion'),
+  ], { description: t('account.transparency.transientdnsleasestate') }),
   table('pds_handle_ledger', 'globally_identifier_free', 'deliberately_retained', 'retained_only', [
     retained('label', t('account.transparency.permanenthostnamereservationwithnoaccountjoin')),
   ], {

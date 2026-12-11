@@ -364,6 +364,29 @@ describe('independent PDS and TXT names', () => {
     expect(events).toHaveLength(4);
   });
 
+  it('retains the zone notice after a failed delivery and a successful purge on the same tick',async()=>{
+    await activate('example');
+    const now=Date.now(), day=86400000;
+    await env.DB.prepare(`INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at,next_attempt_at)
+      VALUES ('op',?,'purging',?,?,?)`).bind(owner.accountId,now-7*day,now-day,now).run();
+    const provider=globalThis.fetch;
+    env.HUB_WEBHOOK_URL='https://hooks.example.test/security';
+    let deliveries=0;
+    vi.spyOn(console,'error').mockImplementation(()=>{});
+    vi.stubGlobal('fetch',async(url,opts)=>{
+      if (url!==env.HUB_WEBHOOK_URL) return provider(url,opts);
+      return ++deliveries===1 ? new Response(null,{status:503}) : Response.json({status:'ok',request_id:'receipt'});
+    });
+    await runAccountDeletionCoordinator(env,now);
+    expect(deliveries).toBe(1);
+    expect(zone.getRecords()).toEqual([]);
+    expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
+    expect(await env.DB.prepare('SELECT * FROM pds_dns_notice').first()).toEqual({pending:1});
+    await runAccountDeletionCoordinator(env,now+60000);
+    expect(deliveries).toBe(2);
+    expect(await env.DB.prepare('SELECT * FROM pds_dns_notice').first()).toBeNull();
+  });
+
   it('preserves the original expiring hold until capacity allows a public write',async()=>{
     const hold={action:'reserve',confirm:true,label:'example'};
     const row=await owner.action(hold);

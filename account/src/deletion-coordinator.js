@@ -363,22 +363,32 @@ async function finalizeDeletion(env, deletion, nowMs) {
 
 // Only an acknowledged request starts the zone-wide quiet period. A failed
 // delivery leaves deletion retryable. The event has no customer identifier.
-export async function checkOverdueDns(env, now) {
+async function checkOverdueDns(env, now) {
   const day = 86_400_000;
   try {
-    const overdue = await env.DB.prepare(`SELECT 1 FROM account_deletions d
+    // Commit the obligation before cleanup can erase the last linked row.
+    const [, pending] = await env.DB.batch([
+      env.DB.prepare(`INSERT OR IGNORE INTO pds_dns_notice(pending)
+      SELECT 1 FROM account_deletions d
       JOIN pds_handles h ON d.account_id=h.account_id
       WHERE d.phase IN ('requested','frozen','purging') AND d.requested_at<=?
-      AND h.did IS NOT NULL LIMIT 1`).bind(now-7*day).first();
-    if (!overdue) return;
+      AND h.did IS NOT NULL LIMIT 1`).bind(now-7*day),
+      env.DB.prepare('SELECT pending FROM pds_dns_notice'),
+    ]);
+    if (!pending.results.length) return;
     const key = await hashKey('pds_dns_alert','zone',env);
-    if (await getRateBucketCount(env.DB,key,day,now)) return;
+    if (await getRateBucketCount(env.DB,key,day,now)) {
+      // The acknowledged incident covers every deletion in this window.
+      await env.DB.prepare('DELETE FROM pds_dns_notice').run();
+      return;
+    }
     const response = await emitSecurityEvent(env,null,{
       office:'vpe',type:'pds_dns_deletion_overdue',tier:'T4',
     });
     const ack = response?.ok && await response.json();
     if (ack?.status !== 'ok' || !ack.request_id) throw new Error();
     await bumpRateBucket(env.DB,key,day,now);
+    await env.DB.prepare('DELETE FROM pds_dns_notice').run();
   } catch {
     console.error('pds_dns_alert_unconfirmed');
   }

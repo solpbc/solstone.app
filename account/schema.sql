@@ -722,3 +722,7 @@ WHEN EXISTS (SELECT 1 FROM pds_handle_ledger WHERE label = NEW.label)
 BEGIN
   SELECT RAISE(ABORT, 'zone label reserved');
 END;
+-- One zone-wide obligation. No account or identity survives in this row.
+CREATE TABLE IF NOT EXISTS pds_dns_notice (
+  pending INTEGER PRIMARY KEY CHECK (pending=1)
+);
