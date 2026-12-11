@@ -1,3 +1,4 @@
+import { bumpRateBucket, getRateBucketCount } from './db.js';
 import { purgePdsHandles } from './pds-handles.js';
 import { emitSecurityEvent } from './hub.js';
 import { decryptEmail, generateSessionToken, hashKey, hashWithPepper } from './crypto.js';
@@ -47,9 +48,7 @@ export async function runAccountDeletionCoordinator(env, nowMs = Date.now()) {
     const deletion = await env.DB.prepare('SELECT * FROM account_deletions WHERE operation_id = ? AND lease_token = ?').bind(claim.operation_id, leaseToken).first();
     if (!deletion) return { claimed: false };
     const dnsDone = await purgePdsHandles(env, deletion, nowMs).catch(() => false);
-    if (!dnsDone && nowMs >= deletion.requested_at + 7 * 86400_000) {
-      await emitSecurityEvent(env, null, { type: 'pds_dns_deletion_overdue', tier: 'T4' });
-    }
+    if (!dnsDone) await alertOverdueDns(env, deletion.requested_at, nowMs);
     const serviceOps = await Promise.all(DELETION_SERVICES.map((service) => latestServiceOperation(env.DB, deletion.operation_id, service)));
     const reconciliationService = expiredReconciliationService(serviceOps, nowMs);
     if (reconciliationService) {
@@ -358,4 +357,23 @@ async function finalizeDeletion(env, deletion, nowMs) {
   });
   const results = await env.DB.batch(statements);
   return results.at(-1)?.meta?.changes === 1;
+}
+
+// Only an acknowledged request starts the zone-wide quiet period. A failed
+// delivery leaves deletion retryable. The event has no customer identifier.
+export async function alertOverdueDns(env, requested, now) {
+  const day = 86_400_000;
+  if (now < requested + 7*day) return;
+  try {
+    const key = await hashKey('pds_dns_alert','zone',env);
+    if (await getRateBucketCount(env.DB,key,day,now)) return;
+    const response = await emitSecurityEvent(env,null,{
+      office:'vpe',type:'pds_dns_deletion_overdue',tier:'T4',
+    });
+    const ack = response?.ok && await response.json();
+    if (ack?.status !== 'ok' || !ack.request_id) throw new Error();
+    await bumpRateBucket(env.DB,key,day,now);
+  } catch {
+    console.error('pds_dns_alert_unconfirmed');
+  }
 }

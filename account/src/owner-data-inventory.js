@@ -244,6 +244,7 @@ function buildTables() {
     omitted('account_id', t('account.transparency.internalownerrelation')),
     exported('instance_id'), exported('label'), exported('state'), exported('did'),
     exported('skeleton'), exported('ticket'),
+    omitted('write_pending', t('account.transparency.transientdnsleasestate')),
     omitted('write_until', t('account.transparency.transientdnsleasestate')),
     exported('policy_version'), exported('expires_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
     omitted('attempt', t('account.transparency.transientdnsleasestate')),
@@ -401,6 +402,7 @@ function buildTables() {
 }
 
 export const RATE_BUCKET_FAMILIES = deepFreeze([
+  { scope: 'pds_dns_alert', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'pds_lookup', association: 'account_id', deletion: 'derived_key_purge' },
   { scope: 'pds_claim', association: 'account_id', deletion: 'derived_key_purge' },
   { scope: 'pds_review', association: 'account_id', deletion: 'derived_key_purge' },

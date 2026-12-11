@@ -1,3 +1,4 @@
+import { alertOverdueDns } from '../src/deletion-coordinator.js';
 import { decidePdsReview, purgePdsHandles } from '../src/pds-handles.js';
 import { ownerDeletionPlan } from '../src/owner-data-inventory.js';
 import { collectOwnerLocalExport } from '../src/owner-export-local.js';
@@ -224,14 +225,15 @@ describe('independent PDS and TXT names', () => {
     expect((await decision(row.ticket)).decision).toBe('approve');
     expect((await decision(row.ticket,'deny')).error).toBe('attempt_changed');
     expect((await owner.action(first)).state).toBe('update_required');
-    // A different journal cannot reuse this DID. Remove the uncompleted
-    // original association before exercising the second host's own proof.
-    await owner.action({action:'withdraw',attempt:first.attempt,confirm:true});
+    // Use a valid proof from the second journal while the first still owns the DID.
     doc.service[0].serviceEndpoint='https://'+other.hostname;
     expect((await other.action({action:'publish',attempt:row.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('attempt_expired');
     const approved=(await other.action({action:'status'})).handles[0];
     expect(approved.attempt).not.toBe(row.attempt);
     expect((await other.action({action:'publish',attempt:approved.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('invalid_proof');
+    expect((await other.action({action:'publish',attempt:approved.attempt,confirm:true,did,proof:sign(approved.attempt)})).error).toBe('attempt_changed');
+    expect(zone.getRecords().map(r=>r.name)).toEqual(['_atproto.maria.solstone.me']);
+    await owner.action({action:'withdraw',attempt:first.attempt,confirm:true});
     expect((await other.action({action:'publish',attempt:approved.attempt,confirm:true,did,proof:sign(approved.attempt)})).state).toBe('update_required');
     expect(zone.getRecords()).toHaveLength(1);
   });
@@ -265,7 +267,18 @@ describe('independent PDS and TXT names', () => {
     answers=undefined;
     const restore={...live,action:'restore',attempt:parked.attempt,proof:sign(parked.attempt)};
     expect((await owner.action({...restore,did:'did:plc:bbbbbbbbbbbbbbbbbbbbbbbb'})).error).toBe('identity_conflict');
+    let competing;
+    const provider=globalThis.fetch;
+    vi.stubGlobal('fetch',async (url,opts)=>{
+      if (!competing && String(url).includes('dns_records?name=')) {
+        competing=true;
+        competing=await owner.action(restore);
+      }
+      return provider(url,opts);
+    });
     expect((await owner.action(restore)).state).toBe('update_required');
+    expect(competing).toEqual({error:'dns_pending'});
+    expect(zone.getRecords()).toHaveLength(1);
     doc.alsoKnownAs=['at://sunshine.solstone.me'];
     expect((await owner.action({...restore,action:'verify'})).state).toBe('verified');
     await activate('example');
@@ -324,5 +337,53 @@ describe('independent PDS and TXT names', () => {
     expect((await run('verified')).state).toBe('withdrawn');
     expect(zone.getRecords()).toHaveLength(0);
     expect((await owner.action({action:'availability',label:'example'})).error).toBe('taken');
+  });
+
+  it('delivers the seven-day operator alert without identifiers and retries until a request exists',async()=>{
+    const day=86400000;
+    const events=[];
+    env.HUB_WEBHOOK_URL='https://hooks.example.test/security';
+    const errors=vi.spyOn(console,'error').mockImplementation(()=>{});
+    vi.stubGlobal('fetch',async (url,opts)=>{
+      expect(url).toBe(env.HUB_WEBHOOK_URL);
+      events.push(JSON.parse(opts.body));
+      if(events.length===1)return new Response(null,{status:503});
+      if(events.length===2)return Response.json({status:'ok',skipped:true});
+      return Response.json({status:'ok',request_id:'synthetic'});
+    });
+    await alertOverdueDns(env,day,8*day-1);
+    expect(events).toHaveLength(0);
+    for (let i=0;i<4;i++) await alertOverdueDns(env,day,8*day+i);
+    expect(errors).toHaveBeenCalledTimes(2);
+    expect(events).toHaveLength(3);
+    expect(events[0]).toEqual({type:'pds_dns_deletion_overdue',office:'vpe',tier:'T4',ts:expect.any(String)});
+    await alertOverdueDns(env,day,10*day);
+    expect(events).toHaveLength(4);
+  });
+
+  it('preserves the original expiring hold until capacity allows a public write',async()=>{
+    const hold={action:'reserve',confirm:true,label:'example'};
+    const row=await owner.action(hold);
+    env.SOLSTONE_ME_DNS_RECORD_CEILING='1';
+    zone.addRecord({name:'other.solstone.me',type:'TXT',content:'unrelated'});
+    const input={action:'publish',attempt:row.attempt,proof:sign(row.attempt),confirm:true,did};
+    expect((await owner.action(input)).error).toBe('dns_capacity');
+    expect(await owner.action(hold)).toEqual(row);
+    expect(await env.DB.prepare('SELECT * FROM pds_handle_ledger').first()).toBeNull();
+    await owner.action({action:'withdraw',attempt:row.attempt,confirm:true});
+    expect((await owner.action(hold)).state).toBe('pending');
+  });
+  it('keeps an uncertain write through an empty closure read after the worker lease expires',async()=>{
+    const {attempt}=await owner.action({action:'reserve',confirm:true,label:'example'});
+    zone.forceNextBatch({status:503,body:{success:false}});
+    const input={action:'publish',attempt,did,proof:sign(attempt),confirm:true};
+    expect((await owner.action(input)).error).toBe('dns_pending');
+    const deletion={operation_id:'op',account_id:owner.accountId};
+    await env.DB.prepare("INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at) VALUES ('op',?,'purging',0,0)").bind(owner.accountId).run();
+    expect(await purgePdsHandles(env,deletion,Date.now()+90000)).toBe(false);
+    zone.addRecord({name:'_atproto.example.solstone.me',type:'TXT',content:'"did='+did+'"',comment:'solstone-pds-v1',ttl:60});
+    expect(await purgePdsHandles(env,deletion,Date.now()+100000)).toBe(true);
+    expect(zone.getRecords()).toEqual([]);
+    expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
   });
 });

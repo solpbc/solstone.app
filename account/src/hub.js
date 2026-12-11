@@ -14,6 +14,7 @@ export function emitSecurityEvent(env, ctx, payload) {
       'X-Hub-Secret': env.HUB_WEBHOOK_SECRET || '',
     },
     body,
+    signal: AbortSignal.timeout(5000),
   }).catch(() => {});
   if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(task);
   return task;

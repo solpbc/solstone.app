@@ -206,26 +206,12 @@ async function publish(env, owner, hostname, input) {
     if (!parked) return fail('attempt_changed');
     return json({ state:'parked', attempt:parked.attempt, cleanup_pending: !await cleanRetiredLabel(env,label) });
   }
-  if (['pending','approved','parked'].includes(row.state)) {
+  if (['pending','approved'].includes(row.state)) {
     const policy = handlePolicy(env,label);
-    if (row.state !== 'parked' && (policy.version !== row.policy_version ||
-        (policy.state === 'review' && row.state !== 'approved'))) return fail('policy_declined');
-    if (row.state === 'parked' && !await cleanRetiredLabel(env,label)) return fail('cleanup_pending');
-    const now = Date.now();
-    const [change] = await db.batch([
-      db.prepare(`UPDATE OR IGNORE pds_handles SET state='publishing', expires_at=NULL, did=?
-        WHERE attempt=? AND state=? AND (expires_at IS NULL OR expires_at>?) AND ${openAccount}
-        AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.did=? AND (h.account_id!=? OR h.instance_id!=?))
-        AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.account_id=? AND h.instance_id=? AND h.did!=?)
-        AND (state!='pending' OR NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.skeleton=pds_handles.skeleton
-          AND h.rowid<pds_handles.rowid AND (h.expires_at IS NULL OR h.expires_at>?)))`)
-        .bind(did, attempt, row.state, now, did,accountId,instanceId,accountId,instanceId,did,now),
-      db.prepare(`INSERT OR IGNORE INTO pds_handle_ledger(label)
-        SELECT label FROM pds_handles WHERE attempt=? AND did=? AND state='publishing'`).bind(attempt, did),
-    ]);
-    if (!change.meta.changes) return fail('attempt_changed');
+    if (policy.version !== row.policy_version ||
+        (policy.state === 'review' && row.state !== 'approved')) return fail('policy_declined');
   }
-  const error = await ensureTxt(env, label, did, attempt);
+  const error = await ensureTxt(env, row, did, controlled, doc);
   if (error) return fail(error);
   const publicError = await checkTxt(handle, did);
   if (publicError) return fail(publicError);
@@ -245,65 +231,94 @@ async function publish(env, owner, hostname, input) {
   return json({ state: 'verified', handle, cleanup_pending: cleanupPending });
 }
 
-async function ensureTxt(env, label, did, attempt) {
+async function lockDns(db,label,state,attempt) {
+  const now=Date.now();
+  return db.prepare(`UPDATE pds_handles SET write_until=? WHERE label=? AND state=? AND attempt=?
+    AND (write_until IS NULL OR write_until<=?) AND ${openAccount} RETURNING write_until,write_pending`)
+    .bind(now+45_000,label,state,attempt,now).first();
+}
+
+async function unlockDns(db,label,until) {
+  await db.prepare('UPDATE pds_handles SET write_until=NULL WHERE label=? AND write_until=?')
+    .bind(label,until).run();
+}
+
+async function ensureTxt(env, row, did, controlled, doc) {
   if (!solstoneMeDnsReady(env)) return 'dns_unavailable';
+  const {label,attempt,account_id:accountId,instance_id:instanceId}=row;
+  const db=env.DB;
   const name = '_atproto.' + label + suffix;
   const content = '"did=' + did + '"';
-  const now = Date.now();
-  const until = now + 30_000;
-  const lease = await env.DB.prepare(`UPDATE pds_handles SET write_until=? WHERE attempt=? AND did=?
-    AND (write_until IS NULL OR write_until<=?) AND state IN ('active','publishing') AND ${openAccount} RETURNING attempt`)
-    .bind(until,attempt,did,now).first();
+  const lease=await lockDns(db,label,row.state,attempt);
   if (!lease) return 'dns_pending';
-  let uncertain = false;
+  const until=lease.write_until;
   try {
-    // Read under the same lease as the write. A second caller may have
-    // completed the operation between availability and this transaction.
-    let list = await listLabelRecords(env, name);
+    if (row.state==='parked' && !await removeTxt(env,label,did,lease.write_pending)) return 'cleanup_pending';
+    let list=await listLabelRecords(env,name);
     if (!list.ok) return 'dns_unavailable';
     if (!list.records.length) {
-      const count = await countZoneRecords(env);
-      if (!count.ok || count.totalCount + 1 > readDnsRecordCeiling(env)) return 'dns_capacity';
-      if (!await env.DB.prepare(`SELECT 1 FROM pds_handles WHERE attempt=? AND write_until=?
-        AND state IN ('active','publishing') AND ${openAccount}`).bind(attempt,until).first() ||
-          Date.now() + 11_000 >= until) return 'attempt_changed';
-      uncertain = true;
-      await applyLabelBatch(env, { posts: [{ name, type: 'TXT', content, ttl: 60, comment: marker }] });
-      list = await listLabelRecords(env, name);
+      // An expired Worker lease is not a negative receipt from the provider.
+      // A write with no known result must be reconciled, never blindly repeated.
+      if (lease.write_pending) return 'dns_pending';
+      const count=await countZoneRecords(env);
+      if (!count.ok || count.totalCount+1>readDnsRecordCeiling(env)) return 'dns_capacity';
+      const now=Date.now();
+      if (now+11_000>=until || !controlled(doc)) return 'attempt_changed';
+      // Preserve an expiring hold on preflight failures. Make the name
+      // permanent in the last transaction before a possible public write.
+      const [change] = await db.batch([
+        db.prepare(`UPDATE OR IGNORE pds_handles SET state='publishing', expires_at=NULL, did=?,write_pending=1
+          WHERE attempt=? AND state=? AND write_until=? AND (expires_at IS NULL OR expires_at>?) AND ${openAccount}
+          AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.did=? AND (h.account_id!=? OR h.instance_id!=?))
+          AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.account_id=? AND h.instance_id=? AND h.did!=?)
+          AND (state!='pending' OR NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.skeleton=pds_handles.skeleton
+            AND h.rowid<pds_handles.rowid AND (h.expires_at IS NULL OR h.expires_at>?)))`)
+          .bind(did, attempt, row.state, until, now, did,accountId,instanceId,accountId,instanceId,did,now),
+        db.prepare(`INSERT OR IGNORE INTO pds_handle_ledger(label)
+          SELECT label FROM pds_handles WHERE attempt=? AND did=? AND state='publishing' AND write_pending=1`).bind(attempt, did),
+      ]);
+      if (!change.meta.changes) return 'attempt_changed';
+      await applyLabelBatch(env,{ posts:[{name,type:'TXT',content,ttl:60,comment:marker}] });
+      list=await listLabelRecords(env,name);
       if (!list.ok || !list.records.length) return 'dns_pending';
-    }
+    } else if (!['publishing','active'].includes(row.state)) return 'dns_conflict';
     const [record] = list.records;
     if (list.records.length !== 1 || record.name !== name || record.type !== 'TXT' ||
         record.comment !== marker || record.content !== content) return 'dns_conflict';
-    uncertain = false;
-    if (!await env.DB.prepare(`SELECT 1 FROM pds_handles WHERE attempt=? AND write_until=?
-        AND state IN ('active','publishing') AND ${openAccount}`).bind(attempt,until).first()) return 'attempt_changed';
-    return null;
+    const confirmed=await db.prepare(`UPDATE pds_handles SET write_pending=0 WHERE attempt=? AND write_until=?
+      AND state IN ('active','publishing') AND ${openAccount} RETURNING label`).bind(attempt,until).first();
+    return confirmed ? null : 'attempt_changed';
   } finally {
-    // Leave the short lease in force if the provider may still commit.
-    if (!uncertain) await env.DB.prepare('UPDATE pds_handles SET write_until=NULL WHERE attempt=? AND write_until=?')
-      .bind(attempt,until).run();
+    await unlockDns(db,label,until);
   }
 }
 
 async function cleanRetiredLabel(env, label) {
-  const row = await env.DB.prepare("SELECT state,did,write_until FROM pds_handles WHERE label=? AND state IN ('parked','retiring')")
+  const row = await env.DB.prepare("SELECT state,did,attempt FROM pds_handles WHERE label=? AND state IN ('parked','retiring')")
     .bind(label).first();
-  if (!row || row.write_until > Date.now() || !solstoneMeDnsReady(env)) return false;
-  if (!await removeTxt(env,label,row.did)) return false;
-  // Keep the existing assignment visible and unpublishable through all retries.
-  // No separate customer-linked deletion history is created.
-  if (row.state === 'retiring') await env.DB.prepare("DELETE FROM pds_handles WHERE label=? AND state='retiring'")
-    .bind(label).run();
-  return true;
+  if (!row || !solstoneMeDnsReady(env)) return false;
+  const lease=await lockDns(env.DB,label,row.state,row.attempt);
+  if (!lease) return false;
+  try {
+    if (!await removeTxt(env,label,row.did,lease.write_pending)) return false;
+    if (row.state === 'retiring') await env.DB.prepare("DELETE FROM pds_handles WHERE label=? AND state='retiring' AND write_until=?")
+      .bind(label,lease.write_until).run();
+    return true;
+  } finally {
+    await unlockDns(env.DB,label,lease.write_until);
+  }
 }
 
-async function removeTxt(env,label,did) {
+async function removeTxt(env,label,did,uncertain) {
   const name = '_atproto.' + label + suffix;
   const before = await listLabelRecords(env, name);
   if (!before.ok) return false;
   const ours = r => r.name === name && r.type === 'TXT' && r.comment === marker && r.content === '"did=' + did + '"';
   const deletes = before.records.filter(ours).map(r => ({ id:r.id }));
+  if (uncertain) {
+    if (!deletes.length) return false;
+    await env.DB.prepare('UPDATE pds_handles SET write_pending=0 WHERE label=? AND did=?').bind(label,did).run();
+  }
   if (deletes.length) await applyLabelBatch(env,{ deletes });
   const after = deletes.length ? await listLabelRecords(env,name) : before;
   return after.ok && !after.records.some(r => r.type === 'TXT' &&
@@ -321,8 +336,11 @@ export async function sweepRetiredHandles(env, records) {
     const label = /^_atproto\.([a-z0-9-]{1,63})\.solstone\.me$/.exec(record.name)?.[1];
     if (!label || pending.results.some(row => row.label === label)) continue;
     const retired = await env.DB.prepare(`SELECT 1 FROM pds_handle_ledger WHERE label=?
-      AND NOT EXISTS (SELECT 1 FROM pds_handles WHERE label=? AND state!='parked')`).bind(label, label).first();
+      AND NOT EXISTS (SELECT 1 FROM pds_handles WHERE label=?)`).bind(label, label).first();
     if (retired) deletes.push({ id: record.id });
+    else if (await env.DB.prepare("SELECT 1 FROM pds_handles WHERE label=? AND state='parked'").bind(label).first()) {
+      if (!await cleanRetiredLabel(env,label)) complete=false;
+    }
   }
   return (!deletes.length || (await applyLabelBatch(env, { deletes })).ok) && complete;
 }
@@ -330,16 +348,16 @@ export async function sweepRetiredHandles(env, records) {
 // The purging phase is irreversible. New TXT leases check this same row.
 // Finish independently of the other deletion services, even on their retries.
 export async function purgePdsHandles(env, deletion, now) {
-  const rows = await env.DB.prepare(`SELECT label,did,write_until FROM pds_handles
+  const rows = await env.DB.prepare(`SELECT label,did,write_until,write_pending FROM pds_handles
     WHERE account_id=? AND did IS NOT NULL AND EXISTS
     (SELECT 1 FROM account_deletions WHERE operation_id=? AND phase='purging' AND account_id=?)`)
     .bind(deletion.account_id, deletion.operation_id, deletion.account_id).all();
   if (!rows.results.length) return true;
   if (!solstoneMeDnsReady(env)) return false;
   let done = true;
-  for (const { label, did, write_until } of rows.results) {
+  for (const { label, did, write_until, write_pending } of rows.results) {
     if (write_until > now) { done = false; continue; }
-    if (!await removeTxt(env,label,did)) { done = false; continue; }
+    if (!await removeTxt(env,label,did,write_pending)) { done = false; continue; }
     await env.DB.prepare('DELETE FROM pds_handles WHERE account_id=? AND label=? AND did=?')
       .bind(deletion.account_id,label,did).run();
   }
