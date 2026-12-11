@@ -13681,6 +13681,20 @@
       ]
     },
     {
+      "id": "account.deletion.pdsremoving",
+      "source": "0739db61b5beaecfa4e266a3f839ca22f312afe38464714f5c8f69d3123dd92b",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.deletion.pdsretirement",
+      "source": "f169da6e285026058c679d4c571ba4da4c0dcb0613de3940189acddc138a494f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.deletion.pleasetryagainlater",
       "source": "ef5e4bb217da123b0eb4eadf0329239b51020a29cdb129f16ce836ee7e4fd605",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",

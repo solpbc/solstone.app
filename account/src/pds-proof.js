@@ -15,7 +15,7 @@ export function verifiesControl(doc, did, hostname, attempt, proof, now) {
       m.id?.endsWith('#atproto') && m.type === 'Multikey' && m.controller === did);
     if (!method?.publicKeyMultibase?.startsWith('z')) return false;
     const key = base58.decode(method.publicKeyMultibase.slice(1));
-    if (key.length !== 35 || key[1] !== 1) return false;
+    if (key.length !== 35) return false;
     const parts = proof.split('.');
     if (parts.length !== 3) return false;
     const header = JSON.parse(utf8.decode(base64UrlDecode(parts[0])));
@@ -25,8 +25,8 @@ export function verifiesControl(doc, did, hostname, attempt, proof, now) {
         !Number.isSafeInteger(claims.iat) || !Number.isSafeInteger(claims.exp) ||
         claims.iat > now + 30 || claims.exp <= now || claims.exp <= claims.iat ||
         claims.exp - claims.iat > 120) return false;
-    const curve = key[0] === 0xe7 && header.alg === 'ES256K' ? secp256k1 :
-      key[0] === 0x80 && header.alg === 'ES256' ? p256 : null;
+    const curve = key[0] === 0xe7 && key[1] === 0x01 && header.alg === 'ES256K' ? secp256k1 :
+      key[0] === 0x80 && key[1] === 0x24 && header.alg === 'ES256' ? p256 : null;
     if (!curve || header.crit || header.b64 !== undefined) return false;
     return curve.verify(base64UrlDecode(parts[2]), new TextEncoder().encode(parts[0] + '.' + parts[1]),
       key.subarray(2), { format: 'compact', prehash: true });

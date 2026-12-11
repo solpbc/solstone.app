@@ -1,3 +1,5 @@
+import { purgePdsHandles } from './pds-handles.js';
+import { emitSecurityEvent } from './hub.js';
 import { decryptEmail, generateSessionToken, hashKey, hashWithPepper } from './crypto.js';
 import { captureDeletionSnapshotForAccount } from './deletion.js';
 import { advanceDeletionServiceOperation, remintExpiredDeletionServiceOperation } from './deletion-contract.js';
@@ -44,6 +46,10 @@ export async function runAccountDeletionCoordinator(env, nowMs = Date.now()) {
   if (claim.phase === 'purging') {
     const deletion = await env.DB.prepare('SELECT * FROM account_deletions WHERE operation_id = ? AND lease_token = ?').bind(claim.operation_id, leaseToken).first();
     if (!deletion) return { claimed: false };
+    const dnsDone = await purgePdsHandles(env, deletion, nowMs).catch(() => false);
+    if (!dnsDone && nowMs >= deletion.requested_at + 7 * 86400_000) {
+      await emitSecurityEvent(env, null, { type: 'pds_dns_deletion_overdue', tier: 'T4' });
+    }
     const serviceOps = await Promise.all(DELETION_SERVICES.map((service) => latestServiceOperation(env.DB, deletion.operation_id, service)));
     const reconciliationService = expiredReconciliationService(serviceOps, nowMs);
     if (reconciliationService) {
@@ -60,13 +66,13 @@ export async function runAccountDeletionCoordinator(env, nowMs = Date.now()) {
     ]);
     const servicesConfirmed = states.every((state) => state === 'confirmed');
     if (servicesConfirmed) await clearServiceReconciliationPending(env.DB, deletion);
-    if (servicesConfirmed && backup === 'complete' && stripe === 'complete') {
+    if (dnsDone && servicesConfirmed && backup === 'complete' && stripe === 'complete') {
       const completed = await finalizeDeletion(env, deletion, nowMs);
       return completed
         ? { claimed: true, phase: 'complete', states, backup, stripe }
         : { claimed: false };
     }
-    const retryable = states.includes('retryable') || backup === 'retryable' || stripe === 'retryable';
+    const retryable = !dnsDone || states.includes('retryable') || backup === 'retryable' || stripe === 'retryable';
     const backoff = retryable ? retryBackoff(claim.attempt_count) : FIFTEEN_MINUTES;
     await reschedule(env.DB, claim.operation_id, leaseToken, nowMs + backoff, nowMs, retryable);
     return { claimed: true, phase: 'purging', states, backup, stripe };

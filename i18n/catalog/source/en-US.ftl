@@ -3897,3 +3897,5 @@ account.enable.splretired.working = if private network was already working, it k
 account.enable.splretired.back = back to services
 account.billing.privatenetworksubscription = private network subscription
 account.billing.currentperiodends = billing period end date: { $date }
+account.deletion.pdsretirement = closing your sign-in retires your solstone.me handle for good, even for you, and we can't erase its history from public records or copies others keep.
+account.deletion.pdsremoving = we're still removing your solstone.me handle from DNS.

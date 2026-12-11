@@ -232,7 +232,6 @@ function buildTables() {
   }),
   table('pds_handle_ledger', 'globally_identifier_free', 'deliberately_retained', 'retained_only', [
     retained('label', t('account.transparency.permanenthostnamereservationwithnoaccountjoin')),
-    retained('created_at', t('account.transparency.reservationcreationtimeremainswithpermanentlabel')),
   ], {
     description: t('account.transparency.hostnamereservationskeptafterdeletionsoan'),
     retainedMechanics: {
@@ -244,6 +243,8 @@ function buildTables() {
   table('pds_handles', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')),
     exported('instance_id'), exported('label'), exported('state'), exported('did'),
+    exported('skeleton'), exported('ticket'),
+    omitted('write_until', t('account.transparency.transientdnsleasestate')),
     exported('policy_version'), exported('expires_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
     omitted('attempt', t('account.transparency.transientdnsleasestate')),
   ], { deletionOrder: 158, description: t('account.transparency.solstonemeaddressheldforeachjournal') }),
@@ -400,6 +401,9 @@ function buildTables() {
 }
 
 export const RATE_BUCKET_FAMILIES = deepFreeze([
+  { scope: 'pds_lookup', association: 'account_id', deletion: 'derived_key_purge' },
+  { scope: 'pds_claim', association: 'account_id', deletion: 'derived_key_purge' },
+  { scope: 'pds_review', association: 'account_id', deletion: 'derived_key_purge' },
   { scope: 'signin_email', association: 'verified_email_derived', deletion: 'derived_key_purge' },
   { scope: 'signin_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'add_email_per_day', association: 'account_id', deletion: 'derived_key_purge' },

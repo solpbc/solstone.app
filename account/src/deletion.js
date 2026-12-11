@@ -403,7 +403,7 @@ export async function handleDeletionOtpVerify(req, env) {
       sessionIdHash: guard.session.id_hash,
       nowMs: Date.now(),
     });
-    if (schedule) return signedInHtml(renderDeletionReviewPage({ menu, schedule }));
+    if (schedule) return signedInHtml(renderDeletionReviewPage({ menu, schedule, hasHandle: await hasHostedHandle(env,guard.session.account_id) }));
   }
   return signedInHtml(renderDeletionProofPage({
     menu,
@@ -441,7 +441,7 @@ export async function handleDeletionReview(req, env) {
         : t('account.deletion.confirmwithyouremailcodecontinue'),
     }), { status: 400 });
   }
-  return signedInHtml(renderDeletionReviewPage({ menu, schedule }));
+  return signedInHtml(renderDeletionReviewPage({ menu, schedule, hasHandle: await hasHostedHandle(env,guard.session.account_id) }));
 }
 
 export async function handleDeletionPasskeyStart(req, env) {
@@ -615,7 +615,10 @@ export async function handleDeletionStatus(req, env) {
     if (row.phase === 'cancelled') return signedInHtml(renderDeletionStatus({ state: t('account.deletion.youkeptyoursigninandsol') }));
     if (row.phase === 'purging') {
       // Between passes a purge is waiting on a part that is not done yet: slow, not stuck.
-      return signedInHtml(renderDeletionStatus({ state: row.lease_token ? deletionRunningLine() : deletionDelayedLine() }));
+      const line = row.lease_token ? deletionRunningLine() : deletionDelayedLine();
+      return signedInHtml(renderDeletionStatus({
+        state: await hasHostedHandle(env,row.account_id) ? line + ' ' + t('account.deletion.pdsremoving') : line,
+      }));
     }
     return signedInHtml(renderDeletionStatus());
   } catch {
@@ -714,4 +717,9 @@ function jsonError(status, message) {
     status,
     headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
   });
+}
+
+async function hasHostedHandle(env, accountId) {
+  return !!await env.DB.prepare('SELECT 1 FROM pds_handles WHERE account_id=? AND did IS NOT NULL LIMIT 1')
+    .bind(accountId).first();
 }

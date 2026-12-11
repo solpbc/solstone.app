@@ -1628,6 +1628,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.deletion.pdsremoving": {
+    resourceKey: "m6163636f756e742e64656c6574696f6e2e70647372656d6f76696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.deletion.pdsretirement": {
+    resourceKey: "m6163636f756e742e64656c6574696f6e2e7064737265746972656d656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.deletion.pleasetryagainlater": {
     resourceKey: "m6163636f756e742e64656c6574696f6e2e706c65617365747279616761696e6c61746572",
     formatIntent: "text",

@@ -488,3 +488,17 @@ function supportIdFromPath(path) { const parts = typeof path === 'string' ? path
 function supportHtml(body, init = {}) { return html(body, { ...init, headers: { ...NO_STORE, 'X-Robots-Tag': 'noindex', ...(init.headers || {}) } }); }
 function supportNotFoundResponse() { return supportHtml(renderSupportNotFound(), { status: 404 }); }
 function noStore(response) { response.headers.set('Cache-Control', 'no-store'); return response; }
+
+// Keep the owner's explanation and any appeal entirely in normal support.
+export async function submitPdsReview(env, ownerId, { label, attempt }, explanation) {
+  const { emails } = await usableVerifiedEmails(env, ownerId);
+  if (!emails.length) return null;
+  const result = await runMutation(env, {
+    ownerId, mutation: 'ticket.create', path: '/api/services/tickets',
+    idempotencyKey: await hashKey('pds_ticket', attempt, env),
+    verifiedEmail: (emails.find(row => row.isPrimary) || emails[0]).address,
+    json: { product: 'solstone', subject: '@' + label + '.solstone.me',
+      description: explanation + '\n\n' + attempt },
+  });
+  return result.classification === 'success' ? String(result.data.id) : null;
+}

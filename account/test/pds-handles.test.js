@@ -1,6 +1,8 @@
+import { decidePdsReview, purgePdsHandles } from '../src/pds-handles.js';
 import { ownerDeletionPlan } from '../src/owner-data-inventory.js';
 import { collectOwnerLocalExport } from '../src/owner-export-local.js';
 import { beforeEach, afterEach, describe, expect, it, vi } from 'vitest';
+import { p256 } from '@noble/curves/nist.js';
 import { secp256k1 } from '@noble/curves/secp256k1.js';
 import { base58 } from '@scure/base';
 import { calculateJwkThumbprint, decodeJwt, exportJWK, generateKeyPair } from 'jose';
@@ -15,10 +17,10 @@ import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js'
 const did = 'did:plc:abcdefghijklmnopqrstuvwx';
 const key = new Uint8Array(32).fill(5);
 const encode = value => base64UrlEncode(new TextEncoder().encode(JSON.stringify(value)));
-function sign(attempt, now = Math.floor(Date.now()/1000)) {
-  const msg = encode({ alg:'ES256K' }) + '.' + encode({ iss: did, iat: now, exp: now+60,
+function sign(attempt, now = Math.floor(Date.now()/1000),curve=secp256k1) {
+  const msg = encode({ alg:curve===p256?'ES256':'ES256K' }) + '.' + encode({ iss: did, iat: now, exp: now+60,
     aud:'did:web:services.solstone.app:pds:' + attempt, lxm:'app.solstone.pds.claim' });
-  return msg + '.' + base64UrlEncode(secp256k1.sign(new TextEncoder().encode(msg), key, { prehash: true }));
+  return msg + '.' + base64UrlEncode(curve.sign(new TextEncoder().encode(msg), key, { prehash: true }));
 }
 
 describe('independent PDS and TXT names', () => {
@@ -75,6 +77,7 @@ describe('independent PDS and TXT names', () => {
   it('previews privately, enforces independent signed scopes, keeps both addresses through sweep',async()=>{
     expect(owner.hostname).toMatch(/^[a-z2-7]{8}\.solstone\.me$/);
     expect(zone.getRecords()).toHaveLength(0);
+    expect((await owner.action({action:'ready'})).error).toBe('endpoint_pending');
     const agent = await owner.bridge('mcp',owner.hostname);
     expect(agent.hostname).not.toBe(owner.hostname);
     expect(decodeJwt(agent.token).purpose).toBeUndefined();
@@ -83,30 +86,55 @@ describe('independent PDS and TXT names', () => {
     expect((await owner.bridge('pds',agent.hostname)).error).toBe('address_confirmation_required');
     const pds = await owner.bridge('pds',owner.hostname);
     expect(pds.hostname).toBe(owner.hostname);
+    expect((await owner.action({action:'ready'})).hostname).toBe(owner.hostname);
     expect(decodeJwt(pds.token).purpose).toBe('pds');
     await runSolstoneMeOrphanDnsSweep(env);
     for (const host of [agent.hostname,pds.hostname]) expect(zone.getRecords(host).map(r=>r.type).sort()).toEqual(['A','CAA']);
+    env.MCP_BRIDGE_TOKEN_DISABLED='true';
+    expect((await owner.bridge('pds',owner.hostname)).hostname).toBe(owner.hostname);
+    env.MCP_BRIDGE_TOKEN_DISABLED='false';
     env.PDS_ENABLED='false';
     expect((await owner.bridge('pds',owner.hostname)).error).toBe('pds_disabled');
     expect((await owner.bridge('mcp',owner.hostname)).hostname).toBe(agent.hostname);
   });
+  it('checks both P-256 codec bytes, proof key, and a fresh document after a DNS write',async()=>{
+    const {attempt}=await owner.action({action:'reserve',confirm:true,label:'example'});
+    const proof=sign(attempt,Math.floor(Date.now()/1000),p256);
+    const input={action:'publish',attempt,did,confirm:true,proof};
+    const method=doc.verificationMethod[0];
+    for (const [codec,secret] of [[1,key],[36,new Uint8Array(32).fill(3)]]) {
+      method.publicKeyMultibase='z'+base58.encode(Uint8Array.from([128,codec,...p256.getPublicKey(secret)]));
+      expect((await owner.action(input)).error).toBe('invalid_proof');
+    }
+    method.publicKeyMultibase='z'+base58.encode(Uint8Array.from([128,36,...p256.getPublicKey(key)]));
+    zone.afterBatchStep(step=>{
+      if(step==='posts'){
+        doc.service[0].serviceEndpoint='https://elsewhere.example.org';
+        throw new Error('response lost');
+      }
+    });
+    expect((await owner.action(input)).error).toBe('invalid_proof');
+    doc.service[0].serviceEndpoint='https://'+owner.hostname;
+    expect((await owner.action(input)).state).toBe('update_required');
+    expect(zone.getRecords()).toHaveLength(1);
+  });
   it('serializes competing and generated names, expires a pending attempt, and rejects unapproved labels',async()=>{
     const other = await journal('b@example.org');
-    expect((await owner.action({action:'reserve',label:'bridge'})).error).toBe('reserved');
-    expect((await owner.action({action:'reserve',label:'new'})).error).toBe('policy_declined');
-    const attempts = await Promise.all([owner.action({action:'reserve',label:'AAAAAAAA'}),other.action({action:'reserve',label:'aaaaaaaa'})]);
+    expect((await owner.action({action:'reserve',confirm:true,label:'bridge'})).error).toBe('reserved');
+    expect((await owner.action({action:'reserve',confirm:true,label:'new'})).error).toBe('policy_declined');
+    const attempts = await Promise.all([owner.action({action:'reserve',confirm:true,label:'AAAAAAAA'}),other.action({action:'reserve',confirm:true,label:'aaaaaaaa'})]);
     expect(attempts.filter(r=>r.error==='taken')).toHaveLength(1);
     let counter=0;
     const label = await allocateMcpBridgeLabel(env.DB,{accountId:other.accountId,instanceId:'another',nowMs:Date.now()},
       ()=>new Uint8Array(5).fill(counter++));
     expect(label).not.toBe('aaaaaaaa');
     await env.DB.prepare('UPDATE pds_handles SET expires_at=1').run();
-    const fresh = await owner.action({action:'reserve',label:'aaaaaaaa'});
+    const fresh = await owner.action({action:'reserve',confirm:true,label:'aaaaaaaa'});
     expect(fresh.attempt).toBeTruthy();
     expect(fresh.attempt).not.toBe(attempts.find(r=>r.attempt).attempt);
   });
   it('rejects stale or unrelated proofs, recovers publishing, checks both directions and retires on closure',async()=>{
-    const {attempt} = await owner.action({action:'reserve',label:'Sunshine'});
+    const {attempt} = await owner.action({action:'reserve',confirm:true,label:'Sunshine'});
     const publish = {action:'publish',attempt,did,confirm:true,proof:sign(attempt)};
     for (const proof of [sign('other'),sign(attempt,10),'']) {
       expect((await owner.action({...publish,proof})).error).toBe('invalid_proof');
@@ -134,6 +162,105 @@ describe('independent PDS and TXT names', () => {
     expect(zone.getRecords()).toHaveLength(0);
     expect(await env.DB.prepare('SELECT 1 FROM pds_handles').first()).toBeNull();
     const next = await journal('next@example.org');
-    expect((await next.action({action:'reserve',label:'sunshine'})).error).toBe('taken');
+    expect((await next.action({action:'reserve',confirm:true,label:'sunshine'})).error).toBe('taken');
+  });
+  async function activate(label) {
+    const { attempt } = await owner.action({ action:'reserve',confirm:true,label });
+    const input = { action:'publish',attempt,confirm:true,did,proof:sign(attempt) };
+    expect((await owner.action(input)).state).toBe('update_required');
+    doc.alsoKnownAs=['at://'+label+'.solstone.me'];
+    expect((await owner.action({...input,action:'verify'})).state).toBe('verified');
+    return input;
+  }
+
+  it('checks the IDNA spelling privately and never extends a claim',async()=>{
+    env.PDS_TEST_LABELS+=',xn--bcher-kva';
+    expect(await owner.action({action:'availability',label:'BÜCHER'})).toMatchObject({label:'xn--bcher-kva',state:'eligible'});
+    expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
+    const hold={action:'reserve',confirm:true,label:'bücher'};
+    const row=await owner.action(hold);
+    expect(row.state).toBe('pending');
+    expect(await owner.action({...hold,label:'xn--bcher-kva'})).toEqual(row);
+    expect((await owner.action({...hold,label:'example'})).error).toBe('attempt_in_progress');
+    expect((await owner.action({action:'availability',label:hold.label})).error).toBe('taken');
+    expect(zone.getRecords()).toHaveLength(0);
+  });
+
+  it('uses a deliberate, nonrenewable support case for visual collisions, then requires fresh proof',async()=>{
+    env.PDS_TEST_LABELS+=',maria,rnaria';
+    await activate('maria');
+    const other=await journal('b@example.org');
+    const check={action:'availability',label:'rnaria'};
+    expect((await other.action(check)).state).toBe('review_unavailable');
+    const keys=[];
+    env.PDS_REVIEWS_ENABLED='true';
+    env.SERVICES_AUTH_TOKEN='synthetic';
+    env.SUPPORT_WORKER={fetch:async req=>{
+      if (req.url.endsWith('/ack')) return new Response(null,{status:keys.length===1?503:204});
+      keys.push(req.headers.get('Idempotency-Key'));
+      return Response.json({id:'ticket1',created_at:'2026-12-11T03:04:00.000Z',status:'open'},
+        {status:201,headers:{'Idempotency-Replay':String(keys.length>1)}});
+    }};
+    expect((await other.action(check)).state).toBe('review');
+    expect((await other.action({...check,action:'reserve',confirm:true})).error).toBe('review');
+    expect(keys).toEqual([]);
+    const request={...check,action:'review',confirm:true,explanation:'my name'};
+    expect((await other.action(request)).error).toBe('review_unconfirmed');
+    const pending=(await other.action({action:'status'})).handles[0];
+    const row=await other.action(request);
+    expect(row).toMatchObject({state:'review',attempt:pending.attempt,ticket:'ticket1',expires_at:pending.expires_at+172800000-900000});
+    expect(keys).toHaveLength(2);
+    expect(keys[0]).toBe(keys[1]);
+    expect(await other.action(request)).toEqual(row);
+    const decision=async (ticket,decision='approve')=>(await decidePdsReview(new Request('https://services.solstone.app/admin/pds/review',{
+      method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({ticket,decision,attempt:row.attempt})}),env)).json();
+    expect((await decision('wrong')).error).toBe('attempt_changed');
+    expect((await decision(row.ticket)).decision).toBe('approve');
+    expect((await decision(row.ticket,'deny')).error).toBe('attempt_changed');
+    expect((await other.action({action:'publish',attempt:row.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('invalid_proof');
+    expect(zone.getRecords()).toHaveLength(1);
+  });
+
+  it('parks only after reciprocal external DNS, fences stale publication and restores to the same DID',async()=>{
+    const live=await activate('sunshine');
+    const park={...live,action:'park',handle:'nested.solstone.me'};
+    doc.alsoKnownAs=['at://'+park.handle];
+    expect((await owner.action(park)).error).toBe('domain_required');
+    park.handle='custom.example.org';
+    doc.alsoKnownAs=['at://'+park.handle];
+    expect((await owner.action(park)).error).toBe('dns_pending');
+    answers=[{name:'_atproto.'+park.handle,type:16,data:'"did='+did+'"'}];
+    const parked=await owner.action(park);
+    expect(parked.state).toBe('parked');
+    expect(parked.attempt).not.toBe(live.attempt);
+    expect(zone.getRecords()).toHaveLength(0);
+    expect((await owner.action(live)).error).toBe('attempt_expired');
+    answers=undefined;
+    const restore={...live,action:'restore',attempt:parked.attempt,proof:sign(parked.attempt)};
+    expect((await owner.action({...restore,did:'did:plc:bbbbbbbbbbbbbbbbbbbbbbbb'})).error).toBe('identity_conflict');
+    expect((await owner.action(restore)).state).toBe('update_required');
+    doc.alsoKnownAs=['at://sunshine.solstone.me'];
+    expect((await owner.action({...restore,action:'verify'})).state).toBe('verified');
+    await activate('example');
+    expect(zone.getRecords().map(r=>r.name)).toEqual(['_atproto.example.solstone.me']);
+    expect((await owner.action(restore)).error).toBe('attempt_expired');
+    expect((await owner.action({action:'availability',label:'sunshine'})).error).toBe('taken');
+  });
+
+  it('waits for active writes and confirms authoritative removal before discarding links',async()=>{
+    const live=await activate('sunshine');
+    const deletion={operation_id:'op',account_id:owner.accountId};
+    await env.DB.prepare("INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at) VALUES ('op',?,'purging',0,0)").bind(owner.accountId).run();
+    expect((await owner.action(live)).error).toBe('deletion_in_progress');
+    await env.DB.prepare('UPDATE pds_handles SET write_until=100').run();
+    expect(await purgePdsHandles(env,deletion,90)).toBe(false);
+    zone.forceNextBatch({status:503,body:{success:false}});
+    expect(await purgePdsHandles(env,deletion,110)).toBe(false);
+    expect(zone.getRecords()).toHaveLength(1);
+    zone.afterBatchStep(step=>{ if (step==='deletes') throw new Error('reply lost'); });
+    expect(await purgePdsHandles(env,deletion,120)).toBe(true);
+    expect(zone.getRecords()).toHaveLength(0);
+    expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
+    expect(await env.DB.prepare('SELECT * FROM pds_handle_ledger').first()).toEqual({label:'sunshine'});
   });
 });

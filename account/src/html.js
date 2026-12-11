@@ -2879,7 +2879,7 @@ ${keptNote}
 </section>`;
 }
 
-export function renderDeletionReviewPage({ menu, schedule = [] }) {
+export function renderDeletionReviewPage({ menu, schedule = [], hasHandle = false }) {
   return layout({
     title: t('account.closurebackup.reviewheading'),
     mainClass: 'deletion-surface',
@@ -2889,6 +2889,7 @@ export function renderDeletionReviewPage({ menu, schedule = [] }) {
 <h1>${htmlText('account.closurebackup.reviewheading')}</h1>
 <p class="lead">${htmlText('account.closurebackup.reviewlead')}</p>
 ${closureScheduleList(schedule, 'review')}
+${hasHandle ? `<p class="disclosure">${htmlText('account.deletion.pdsretirement')}</p>` : ''}
 <div class="card"><form method="post" action="/account/delete/confirm">
 <input type="hidden" name="purpose" value="delete">
 <button class="btn danger" type="submit">${htmlText('account.deletion.closemysignin')}</button>

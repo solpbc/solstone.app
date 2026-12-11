@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "Hosted handle closure warning or DNS removal status",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 300,
+  "source_revision": "0739db61b5beaecfa4e266a3f839ca22f312afe38464714f5c8f69d3123dd92b",
+  "risk": "legal",
+  "auto_merge": false
+}

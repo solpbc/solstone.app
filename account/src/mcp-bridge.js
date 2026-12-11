@@ -82,7 +82,7 @@ function logBridgeTokenFailure(step, err) {
 export async function handleMcpBridgeToken(req, env, ctx, pds = false) {
   // Break-glass stop, set via `wrangler secret put` only while the route must be dark.
   // Unset is normal operation; any value other than the exact string "true" is ignored.
-  if (env.MCP_BRIDGE_TOKEN_DISABLED === 'true') {
+  if (!pds && env.MCP_BRIDGE_TOKEN_DISABLED === 'true') {
     return json({ error: 'bridge_token_disabled' }, { status: 503 });
   }
   const body = await readJson(req);

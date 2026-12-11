@@ -1,3 +1,4 @@
+import { decidePdsReview } from './pds-handles.js';
 import { jwtVerify, createRemoteJWKSet } from 'jose';
 import {
   decryptEmail,
@@ -170,6 +171,7 @@ export async function handleAdmin(request, env, url, ctx) {
 
   try {
     const parts = url.pathname.split('/');
+    if (url.pathname === '/admin/pds/review') return await decidePdsReview(request, env);
     if (parts[2] === 'scouts') {
       return await handleScoutAdmin(request, env, url, parts, admin, ctx);
     }

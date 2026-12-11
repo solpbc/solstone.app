@@ -16,4 +16,5 @@ export function emitSecurityEvent(env, ctx, payload) {
     body,
   }).catch(() => {});
   if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(task);
+  return task;
 }

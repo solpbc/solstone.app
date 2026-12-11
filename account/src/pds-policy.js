@@ -1,20 +1,24 @@
-// Until the naming policy is approved, only explicitly configured fixtures
-// can be reserved. The input here is one canonical DNS A-label.
-const infrastructure = new Set(['www', 'bridge', 'zone-watch-probe', 'mail', 'ns1', 'ns2', 'agent', 'pds', 'relay', 'status', 'atproto']);
-const labelShape = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/;
+import policyModule from '../policy/policy.wasm';
 
-export function validLabel(label) {
-  if (typeof label !== 'string' || !labelShape.test(label)) return false;
-  try {
-    return new URL('https://' + label + '.solstone.me').hostname === label + '.solstone.me';
-  } catch {
-    return false;
-  }
+const encoder = new TextEncoder();
+const decoder = new TextDecoder();
+
+export function classify(input) {
+  if (typeof input !== 'string' || input.length > 1024) return { state: 'invalid' };
+  const raw = encoder.encode(input);
+  if (raw.length > 1024) return { state: 'invalid' };
+  const wasm = new WebAssembly.Instance(policyModule).exports;
+  const offset = wasm.buffer();
+  new Uint8Array(wasm.memory.buffer, offset, raw.length).set(raw);
+  const n = wasm.classify(raw.length);
+  if (!n) return { state: 'invalid' };
+  return JSON.parse(decoder.decode(new Uint8Array(wasm.memory.buffer, offset, n)));
 }
 
-export function handlePolicy(env, label) {
-  if (!validLabel(label)) return { error: 'invalid_name' };
-  if (infrastructure.has(label)) return { error: 'reserved' };
-  if (!(env.PDS_TEST_LABELS || '').split(',').includes(label)) return { error: 'policy_declined' };
-  return { version: 'restricted-1' };
+export function handlePolicy(env, input) {
+  const policy = classify(input);
+  if (policy.state === 'invalid') return { error: 'invalid_name', reason: policy.reason };
+  if (policy.state === 'unavailable') return { error: 'reserved' };
+  if (!(env.PDS_TEST_LABELS || '').split(',').includes(policy.label)) return { error: 'policy_declined' };
+  return policy;
 }
