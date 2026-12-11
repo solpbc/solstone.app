@@ -73,6 +73,17 @@ export function makeTestEnv(overrides = {}) {
     SPP_AUTHORIZE_ENGINE_LIMIT: Object.prototype.hasOwnProperty.call(overrides, 'SPP_AUTHORIZE_ENGINE_LIMIT')
       ? overrides.SPP_AUTHORIZE_ENGINE_LIMIT
       : makeFakeRateLimit(1000),
+    SPL_REACH_ISSUE_LIMIT: Object.prototype.hasOwnProperty.call(overrides, 'SPL_REACH_ISSUE_LIMIT')
+      ? overrides.SPL_REACH_ISSUE_LIMIT
+      : makeFakeRateLimit(4),
+    SPL_REACH_SIGNING_JWK: overrides.SPL_REACH_SIGNING_JWK,
+    SPL_REACH_PRIOR_JWKS: overrides.SPL_REACH_PRIOR_JWKS,
+    SPL_REACH_AUDIENCE: overrides.SPL_REACH_AUDIENCE,
+    SPL_REACH_TTL_SECONDS: overrides.SPL_REACH_TTL_SECONDS,
+    SPL_REACH_ALLOW_CONNS: overrides.SPL_REACH_ALLOW_CONNS,
+    SPL_REACH_ALLOW_BYTES: overrides.SPL_REACH_ALLOW_BYTES,
+    SPL_NEW_HOMES_PAUSED: overrides.SPL_NEW_HOMES_PAUSED,
+    SPL_SALES_RETIRED: overrides.SPL_SALES_RETIRED,
     APNS_TEAM_ID: overrides.APNS_TEAM_ID,
     APNS_KEY_ID: overrides.APNS_KEY_ID,
     APNS_KEY_P8: overrides.APNS_KEY_P8 ?? overrides.APNS_P8_PEM,
@@ -211,6 +222,7 @@ export function makeFakeKv() {
 
 export async function resetDb() {
   const drops = [
+    'spl_reach_abuse_flags',
     'spb_reconnected_roots',
     'spb_closure_backups',
     'account_deletion_completions',

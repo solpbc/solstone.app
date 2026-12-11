@@ -65,6 +65,12 @@ service = "spl-relay"
 # APNS_BUNDLE_ID — App bundle id used as apns-topic (e.g. app.solstone.swift).
 # APNS_ENV — APNs environment: "production" or "sandbox".
 # REACH_RELAY_TOKEN_SECRET — HS256 signing secret for minted 24h reach relay tokens (POST /reach/push/relay-token).
+# SPL_REACH_SIGNING_JWK — Ed25519 private JWK (kty OKP, crv Ed25519, alg EdDSA, kid, x, d) used to sign
+#   accountless 24h private network home credentials (POST /reach/spl/credential). Leaving this secret unset
+#   keeps the route dark (returns 503).
+# SPL_NEW_HOMES_PAUSED — break-glass secret (set via `wrangler secret put` only, never a [vars] entry so an
+#   active pause survives deploys). Exact string "true" pauses new home enrollments on POST /reach/spl/credential
+#   while still renewing homes presenting an eligible `prior` credential.
 # MCP_BRIDGE_TOKEN_PRIVATE_KEY — Ed25519 PKCS#8 PEM used to sign MCP bridge admission JWTs.
 #
 # MCP bridge token break-glass (set via `wrangler secret put` only when stopping the route):
@@ -152,6 +158,16 @@ remote = true
 # MCP_BRIDGE_ID — bridge audience identifier for MCP admission JWTs.
 # MCP_BRIDGE_ADDRESSES — comma-separated bridge IP addresses; v1 is 20.186.92.169.
 # SOLSTONE_ME_DNS_RECORD_CEILING — optional non-secret positive integer safety ceiling for total records in the zone; unset or empty means 190.
+# Optional non-secret vars for accountless private network credentials and sales retirement:
+# SPL_REACH_AUDIENCE — relay audience identifier (defaults to "link.solstone.app").
+# SPL_REACH_TTL_SECONDS — issued credential lifetime in seconds (defaults to "86400", bounded 3600..86400).
+# SPL_REACH_ALLOW_CONNS — v1 concurrent-tunnel allowance per issuance (defaults to "16", bounded 1..64).
+# SPL_REACH_ALLOW_BYTES — v1 forwarded-bytes allowance per issuance (defaults to "10737418240", bounded 1..1e13).
+# SPL_REACH_PRIOR_JWKS — optional public JWKS JSON ({ keys: [...] }, each entry pinning alg="EdDSA") holding
+#   retired non-compromised public keys kept for 31 days after ordinary rotation to verify `prior` during pauses.
+# SPL_SALES_RETIRED — exact string "true" closes new private network purchases, blocks un-entitled legacy
+#   /enable/spl checkout waits, suppresses private network renewal notices, and preserves working legacy homes.
+#   Leave unset until the coordinated cutover.
 TURNSTILE_SITE_KEY = "0x4AAAAAADPn7-wnLZnFjshK"
 CF_ACCESS_AUD = "a48343311f9157cfb056e5aa70878dc8aab4962769a8e1743486b6a884054104"
 EMAIL_PATH_DISABLED = "false"
@@ -230,6 +246,14 @@ simple = { limit = 1000, period = 10 }
 name = "SPP_ACCESS_LIMIT"
 namespace_id = "26100801"
 simple = { limit = 120, period = 10 }
+
+# POST /reach/spl/credential: ephemeral per-location burst limit keyed by proven home
+# instance_id (4 requests per 60 seconds). Counters are Cloudflare-local and leave no
+# database or Logpush trace.
+[[ratelimits]]
+name = "SPL_REACH_ISSUE_LIMIT"
+namespace_id = "26121001"
+simple = { limit = 4, period = 60 }
 
 [triggers]
 # 0 4 * * * is daily on purpose so the 15-day window cannot be missed; empty event.cron still falls through to retention.

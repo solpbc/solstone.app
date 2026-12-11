@@ -89,6 +89,7 @@ describe('static source checks', () => {
       'spb-restore-grant.js',
       'spb-sweep.js',
       'spb-verifier.js',
+      'spl-reach-issuer.js',
       'spp-allowance.js',
       'spp-authorize.js',
       'spp-billing.js',
@@ -138,6 +139,14 @@ describe('static source checks', () => {
 
     expect(toml).toContain('service = "extro-support"');
     expect(toml).not.toContain(['support', 'worker'].join('-'));
+  });
+
+  it('configures SPL_REACH_ISSUE_LIMIT (4/60s) and keeps SPL cutover and pause switches out of [vars]', () => {
+    const toml = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'wrangler.toml'), 'utf8');
+    expect(toml).toMatch(/name = "SPL_REACH_ISSUE_LIMIT"[\s\S]*?simple = \{ limit = 4, period = 60 \}/);
+    const varsSection = toml.split('[vars]')[1].split('[[ratelimits]]')[0];
+    expect(varsSection).not.toMatch(/^\s*SPL_SALES_RETIRED\s*=/m);
+    expect(varsSection).not.toMatch(/^\s*SPL_NEW_HOMES_PAUSED\s*=/m);
   });
 
   it('refuses the subscription rules on while any of their placeholder wording remains', () => {

@@ -22,6 +22,7 @@ const COUNT_KEYS = [
   'dispatch_tokens_revoked',
   'service_handoffs_swept',
   'start_requests_unattached',
+  'spl_reach_abuse_flags',
 ];
 
 export async function runRetention(env, nowMs = Date.now()) {
@@ -139,6 +140,14 @@ export async function runRetention(env, nowMs = Date.now()) {
       sql: 'DELETE FROM subscription_start_requests WHERE subscription_ref IS NULL AND requested_at < ?',
       cutoff: nowMs - 2 * DAY_MS,
       key: 'start_requests_unattached',
+    },
+    {
+      // Short-lived abuse flags on the accountless private network credential issuer;
+      // the 161-hour write ceiling plus this 6-hour sweep keeps active storage <= 7 days.
+      index: 18,
+      sql: 'DELETE FROM spl_reach_abuse_flags WHERE expires_at <= ?',
+      cutoff: nowMs,
+      key: 'spl_reach_abuse_flags',
     },
   ];
 

@@ -68,6 +68,7 @@ import {
 } from './devices.js';
 import { handlePushDispatch } from './push.js';
 import { handleReachRelayToken } from './reach.js';
+import { handleSplReachCredential } from './spl-reach-issuer.js';
 import { handleMcpBridgeJwks, handleMcpBridgeToken } from './mcp-bridge.js';
 import { handleBackupErasure } from './spb-erasure.js';
 import { handleBackupErasePage, handleBackupEraseStatusPage } from './spb-erase-page.js';
@@ -1162,6 +1163,16 @@ async function routeRequest(req, env, ctx) {
         req.method === 'POST'
       ) {
         return handleMcpBridgeToken(req, env, ctx);
+      }
+
+      if (
+        parts.length === 4 &&
+        parts[1] === 'reach' &&
+        parts[2] === 'spl' &&
+        parts[3] === 'credential' &&
+        req.method === 'POST'
+      ) {
+        return handleSplReachCredential(req, env);
       }
 
       if (

@@ -2,6 +2,8 @@ import {
   getEntitlement,
   getActiveDeletionForAccount,
   getScoutApplicationStatusByAccount,
+  isSubscriptionEndedToday,
+  isSubscriptionWithdrawn,
   listSplBindings,
   upsertEntitlement,
 } from './db.js';
@@ -9,9 +11,23 @@ import {
 export const SPL_HOSTED_SERVICE = 'spl_hosted';
 export const COMP_ENTITLED_THROUGH = 4102444800;
 
+export function splSalesRetired(env) {
+  return env?.SPL_SALES_RETIRED === 'true';
+}
+
 export function entitledUntilFor(entitlementRow, nowSeconds, env) {
   const grace = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
   if (!entitlementRow) return 0;
+  if (splSalesRetired(env)) {
+    if (entitlementRow.legacy_free_preserved === 1) return COMP_ENTITLED_THROUGH;
+    if (
+      entitlementRow.status === 'active'
+      && entitlementRow.source === 'stripe'
+      && Boolean(entitlementRow.cancel_at_period_end)
+    ) {
+      return COMP_ENTITLED_THROUGH;
+    }
+  }
   if (entitlementRow.status === 'active') {
     if (entitlementRow.source === 'comp') return COMP_ENTITLED_THROUGH;
     return entitlementRow.current_period_end || nowSeconds + grace;
@@ -40,44 +56,163 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
     return;
   }
   const row = await getEntitlement(env.DB, { accountId, service: SPL_HOSTED_SERVICE });
-  const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
+  const deletedRef = typeof opts.deletedSubscriptionRef === 'string' && opts.deletedSubscriptionRef
+    ? opts.deletedSubscriptionRef
+    : null;
+  // Ignore stale cancellation/deletion webhooks for an older subscription when the account
+  // already holds a different subscription reference.
+  if (deletedRef && row?.source_ref && row.source_ref !== deletedRef) {
+    return;
+  }
 
-  if (paid) {
-    await upsertEntitlement(env.DB, {
-      accountId,
-      service: SPL_HOSTED_SERVICE,
-      status: paid.status,
-      currentPeriodEnd: paid.currentPeriodEnd ?? null,
-      source: paid.source,
-      sourceRef: paid.sourceRef ?? null,
-      cancelAtPeriodEnd: paid.cancelAtPeriodEnd ?? null,
-      nowMs,
-    });
-  } else {
-    const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
-    if (application?.status === 'approved') {
+  const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
+  const retired = splSalesRetired(env);
+
+  if (!retired) {
+    if (paid) {
       await upsertEntitlement(env.DB, {
         accountId,
         service: SPL_HOSTED_SERVICE,
-        status: 'active',
-        currentPeriodEnd: null,
-        source: 'comp',
-        sourceRef: null,
-        cancelAtPeriodEnd: false,
+        status: paid.status,
+        currentPeriodEnd: paid.currentPeriodEnd ?? null,
+        source: paid.source,
+        sourceRef: paid.sourceRef ?? null,
+        cancelAtPeriodEnd: paid.cancelAtPeriodEnd ?? null,
         nowMs,
       });
     } else {
+      const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
+      if (application?.status === 'approved') {
+        await upsertEntitlement(env.DB, {
+          accountId,
+          service: SPL_HOSTED_SERVICE,
+          status: 'active',
+          currentPeriodEnd: null,
+          source: 'comp',
+          sourceRef: null,
+          cancelAtPeriodEnd: false,
+          nowMs,
+        });
+      } else {
+        await upsertEntitlement(env.DB, {
+          accountId,
+          service: SPL_HOSTED_SERVICE,
+          status: 'lapsed',
+          currentPeriodEnd: null,
+          source: row?.source ?? 'comp',
+          sourceRef: null,
+          cancelAtPeriodEnd: false,
+          nowMs,
+        });
+      }
+    }
+  } else {
+    const nowSeconds = Math.floor(nowMs / 1000);
+    const grace = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
+    const subRef = paid?.sourceRef ?? deletedRef ?? (row?.source === 'stripe' ? row.source_ref : null);
+    const explicitlyEnded = Boolean(
+      subRef && (
+        await isSubscriptionWithdrawn(env.DB, subRef)
+        || await isSubscriptionEndedToday(env.DB, subRef)
+      )
+    );
+
+    if (paid && !explicitlyEnded) {
+      const stampPreserved = paid.status === 'active' && Boolean(paid.cancelAtPeriodEnd) ? true : null;
+      await upsertEntitlement(env.DB, {
+        accountId,
+        service: SPL_HOSTED_SERVICE,
+        status: paid.status,
+        currentPeriodEnd: paid.currentPeriodEnd ?? null,
+        source: paid.source,
+        sourceRef: paid.sourceRef ?? null,
+        cancelAtPeriodEnd: paid.cancelAtPeriodEnd ?? null,
+        legacyFreePreserved: stampPreserved,
+        nowMs,
+      });
+    } else if (explicitlyEnded) {
       await upsertEntitlement(env.DB, {
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: 'lapsed',
         currentPeriodEnd: null,
-        source: row?.source ?? 'comp',
+        source: row?.source ?? 'stripe',
         sourceRef: null,
         cancelAtPeriodEnd: false,
+        legacyFreePreserved: false,
+        nowMs,
+      });
+    } else if (row?.legacy_free_preserved === 1) {
+      await upsertEntitlement(env.DB, {
+        accountId,
+        service: SPL_HOSTED_SERVICE,
+        status: 'lapsed',
+        currentPeriodEnd: null,
+        source: row.source,
+        sourceRef: null,
+        cancelAtPeriodEnd: false,
+        legacyFreePreserved: true,
+        nowMs,
+      });
+    } else if (
+      row
+      && row.source === 'stripe'
+      && (row.status === 'active' || row.status === 'past_due')
+      && (!deletedRef || row.source_ref === deletedRef)
+      && (row.current_period_end == null || nowSeconds <= row.current_period_end + grace)
+    ) {
+      await upsertEntitlement(env.DB, {
+        accountId,
+        service: SPL_HOSTED_SERVICE,
+        status: 'lapsed',
+        currentPeriodEnd: null,
+        source: 'stripe',
+        sourceRef: null,
+        cancelAtPeriodEnd: false,
+        legacyFreePreserved: true,
+        nowMs,
+      });
+    } else if (row && row.source === 'comp' && row.status === 'active') {
+      const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
+      if (application?.status === 'approved') {
+        await upsertEntitlement(env.DB, {
+          accountId,
+          service: SPL_HOSTED_SERVICE,
+          status: 'active',
+          currentPeriodEnd: null,
+          source: 'comp',
+          sourceRef: null,
+          cancelAtPeriodEnd: false,
+          nowMs,
+        });
+      } else {
+        await upsertEntitlement(env.DB, {
+          accountId,
+          service: SPL_HOSTED_SERVICE,
+          status: 'lapsed',
+          currentPeriodEnd: null,
+          source: 'comp',
+          sourceRef: null,
+          cancelAtPeriodEnd: false,
+          legacyFreePreserved: true,
+          nowMs,
+        });
+      }
+    } else if (row) {
+      await upsertEntitlement(env.DB, {
+        accountId,
+        service: SPL_HOSTED_SERVICE,
+        status: 'lapsed',
+        currentPeriodEnd: null,
+        source: row.source,
+        sourceRef: null,
+        cancelAtPeriodEnd: false,
+        legacyFreePreserved: false,
         nowMs,
       });
     }
+    // When SPL_SALES_RETIRED is active and row is null, do not insert a lapsed/comp
+    // placeholder row; still sync 0 to any stale binding below.
   }
 
   const sync = syncAccountEntitlementToRelay(env, accountId);

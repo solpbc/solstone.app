@@ -29,7 +29,7 @@ import {
   termsAssentRequired,
   verifyWebhookSignature,
 } from './stripe.js';
-import { SPL_HOSTED_SERVICE as SERVICE, reconcileSplEntitlement } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE as SERVICE, reconcileSplEntitlement, splSalesRetired } from './relay-grant.js';
 import { TAG_TO_HOSTED_SERVICE, maybeSendRenewalPaidNotice, maybeSendSubscriptionAck } from './renewal-notices.js';
 import { reconcileSmeEntitlement } from './sme-entitlement.js';
 import { reconcileSpbEntitlement } from './spb-entitlement.js';
@@ -90,6 +90,7 @@ export async function handleBillingCheckout(req, env) {
   if (guard instanceof Response) return guard;
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
+  if (splSalesRetired(env)) return signedInRedirect('/private-network?checkout=retired');
 
   const plan = form.get('plan')?.toString() || '';
   const priceId = plan === 'annual'
@@ -346,7 +347,10 @@ export async function reconcileSubscription(env, accountId, obj, nowMs, ctx) {
         sourceRef: obj?.id || null,
       };
   const tag = serviceTag(obj);
-  await reconcileForService(tag, env, accountId, nowMs, ctx, { paid });
+  const reconcileOpts = paid
+    ? { paid }
+    : { paid: null, deletedSubscriptionRef: typeof obj?.id === 'string' && obj.id ? obj.id : null };
+  await reconcileForService(tag, env, accountId, nowMs, ctx, reconcileOpts);
   return { status, paid, tag };
 }
 
@@ -372,7 +376,8 @@ async function handleSubscriptionDeleted(env, obj, nowMs, ctx) {
   const accountRow = await accountForStripeCustomer(env, obj?.customer);
   if (!accountRow) return;
   const accountId = accountRow.account_id;
-  await reconcileForService(serviceTag(obj), env, accountId, nowMs, ctx, { paid: null });
+  const deletedSubscriptionRef = typeof obj?.id === 'string' && obj.id ? obj.id : null;
+  await reconcileForService(serviceTag(obj), env, accountId, nowMs, ctx, { paid: null, deletedSubscriptionRef });
 }
 
 // Where an invoice names its subscription depends on the Stripe API version the webhook

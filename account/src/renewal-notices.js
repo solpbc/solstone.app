@@ -16,7 +16,7 @@ import {
   thanksNoteRuledOut,
 } from './db.js';
 import { sendRenewalNoticeEmail } from './email.js';
-import { SPL_HOSTED_SERVICE } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
 import { SPB_HOSTED_SERVICE } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE } from './spp-entitlement.js';
@@ -553,6 +553,7 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
   const nowMs = Date.now();
   const hostedService = TAG_TO_HOSTED_SERVICE[tag];
   if (!hostedService) return;
+  if (hostedService === SPL_HOSTED_SERVICE && splSalesRetired(env)) return;
   if (typeof sourceRef !== 'string' || sourceRef.trim() === '') return;
 
   try {
@@ -574,6 +575,12 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
     const parsed = validateSubscription(sub);
     if (!parsed || sub.id !== sourceRef) {
       await logSkip(env, { kind: 'ack', accountId, service: hostedService, reason: 'stripe_unusable' });
+      return;
+    }
+
+    // Never send a "you just subscribed / renews on its own" confirmation (or retry thanks)
+    // when a private-network subscription is already scheduled to end.
+    if (hostedService === SPL_HOSTED_SERVICE && (sub.cancel_at_period_end || sub.cancel_at != null)) {
       return;
     }
 
@@ -724,6 +731,9 @@ export async function runRenewalReminders(env, nowMs = Date.now()) {
 
     for (const candidate of page) {
       const { account_id: accountId, service: hostedService, source_ref: sourceRef } = candidate;
+      if (hostedService === SPL_HOSTED_SERVICE && splSalesRetired(env)) {
+        continue;
+      }
       try {
         const deletion = await getActiveDeletionForAccount(env.DB, accountId);
         if (deletion) {
@@ -910,6 +920,7 @@ export async function maybeSendRenewalPaidNotice(env, { accountId, tag, subscrip
   if (!subscriptionRulesOn(env) || invoice?.billing_reason !== 'subscription_cycle') return;
   const service = TAG_TO_HOSTED_SERVICE[tag];
   if (!service) return;
+  if (service === SPL_HOSTED_SERVICE && splSalesRetired(env)) return;
   try {
     const parsed = validateSubscription(subscription);
     if (!parsed || parsed.interval !== 'year') return;
@@ -948,6 +959,9 @@ export async function runRenewalCatchUp(env, nowMs = Date.now()) {
 
     for (const candidate of page) {
       const { account_id: accountId, service: hostedService, source_ref: sourceRef } = candidate;
+      if (hostedService === SPL_HOSTED_SERVICE && splSalesRetired(env)) {
+        continue;
+      }
       try {
         const deletion = await getActiveDeletionForAccount(env.DB, accountId);
         if (deletion) {

@@ -33,6 +33,7 @@ const COUNT_KEYS = [
   'dispatch_tokens_revoked',
   'service_handoffs_swept',
   'start_requests_unattached',
+  'spl_reach_abuse_flags',
 ];
 
 describe('retention cron', () => {
@@ -237,6 +238,16 @@ describe('retention cron', () => {
       },
       gone: () => rowExists('service_handoffs', 'handoff_hash', 'delete-consumed-handoff'),
       kept: () => rowExists('service_handoffs', 'handoff_hash', 'keep-consumed-handoff'),
+    },
+    {
+      name: 'deletes expired spl_reach_abuse_flags rows',
+      key: 'spl_reach_abuse_flags',
+      seed: async () => {
+        await insertSplReachAbuseFlag('delete-expired-flag', { createdAt: NOW - DAY_MS, expiresAt: NOW });
+        await insertSplReachAbuseFlag('keep-active-flag', { createdAt: NOW - HOUR_MS, expiresAt: NOW + 1 });
+      },
+      gone: () => rowExists('spl_reach_abuse_flags', 'instance_id_hash', 'delete-expired-flag'),
+      kept: () => rowExists('spl_reach_abuse_flags', 'instance_id_hash', 'keep-active-flag'),
     },
   ];
 
@@ -595,5 +606,15 @@ async function insertServiceHandoff(handoffHash, accountId, {
        VALUES (?, ?, ?, ?, ?, ?, ?)`
     )
     .bind(handoffHash, accountId, service, new Uint8Array([1, 2, 3]), createdAt, expiresAt, consumedAt)
+    .run();
+}
+
+async function insertSplReachAbuseFlag(instanceIdHash, { createdAt, expiresAt }) {
+  await workerEnv.DB
+    .prepare(
+      `INSERT INTO spl_reach_abuse_flags (instance_id_hash, action, allow_conns, allow_bytes, created_at, expires_at)
+       VALUES (?, 'refuse', NULL, NULL, ?, ?)`
+    )
+    .bind(instanceIdHash, createdAt, expiresAt)
     .run();
 }

@@ -9,18 +9,31 @@ import {
 import {
   createAccountWithEmail,
   createSession,
+  deleteSplReachAbuseFlag,
   findEmailByHash,
   getAccountTransparencyRow,
   getActiveDeletionForAccount,
+  getActiveSplReachAbuseFlag,
   getScoutApplicationByAccount,
   getScoutLifecycleMaxSequence,
   listEntitlementsForAccount,
   listScoutApplications,
   listScoutLifecycleEvents,
   transitionScoutStatusWithEvent,
+  upsertSplReachAbuseFlag,
 } from './db.js';
+import { INSTANCE_ID_REGEX } from './enable-constants.js';
 import { json } from './index.js';
-import { SPL_HOSTED_SERVICE } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
+import {
+  hasNonEmptyPepper,
+  hashSplReachAbuseKey,
+  SPL_REACH_MAX_ABUSE_TTL_SECONDS,
+  SPL_REACH_MAX_ALLOW_BYTES,
+  SPL_REACH_MAX_ALLOW_CONNS,
+  SPL_REACH_MIN_ALLOW_BYTES,
+  SPL_REACH_MIN_ALLOW_CONNS,
+} from './spl-reach-issuer.js';
 import { SPB_HOSTED_SERVICE, reconcileAllServices } from './spb-entitlement.js';
 import { SESSION_COOKIE } from './session.js';
 import { aaguidLabel, sessionDisplayLabel, truncateIp } from './settings.js';
@@ -148,6 +161,11 @@ export async function handleAdmin(request, env, url, ctx) {
   const admin = await validateCfAccess(request, env);
   if (!admin) {
     return json({ error: 'cloudflare access required' }, { status: 403, headers: SECURITY_HEADERS });
+  }
+
+  const earlyParts = url.pathname.split('/');
+  if (earlyParts.length === 5 && earlyParts[1] === 'admin' && earlyParts[2] === 'reach' && earlyParts[3] === 'abuse-flags') {
+    return await handleReachAbuseFlagsAdmin(request, env, earlyParts[4]);
   }
 
   try {
@@ -747,7 +765,7 @@ async function showAccount(env, seg) {
       source_basis: !row ? 'none' : (row.source === 'comp' ? 'complimentary' : 'paid'),
     };
   });
-  const consistencyWarnings = computeConsistencyWarnings(scoutStatus, rowsByService);
+  const consistencyWarnings = computeConsistencyWarnings(scoutStatus, rowsByService, env);
 
   return json(
     {
@@ -769,11 +787,13 @@ async function showAccount(env, seg) {
   );
 }
 
-export function computeConsistencyWarnings(scoutStatus, rowsByService) {
+export function computeConsistencyWarnings(scoutStatus, rowsByService, env = {}) {
   const warnings = [];
+  const retiredSpl = splSalesRetired(env);
   for (const service of HOSTED_SERVICES) {
     const row = rowsByService[service];
     if (scoutStatus === 'approved') {
+      if (retiredSpl && service === SPL_HOSTED_SERVICE) continue;
       const paid = row && row.source !== 'comp' && (row.status === 'active' || row.status === 'past_due');
       const complimentary = row && row.source === 'comp' && row.status === 'active';
       if (!(paid || complimentary)) warnings.push(`approved_scout_missing_entitlement:${service}`);
@@ -782,6 +802,117 @@ export function computeConsistencyWarnings(scoutStatus, rowsByService) {
     }
   }
   return warnings;
+}
+
+async function handleReachAbuseFlagsAdmin(request, env, rawSegment) {
+  let decoded;
+  try {
+    decoded = decodeURIComponent(rawSegment);
+  } catch {
+    return json({ error: 'invalid_instance_id' }, { status: 400, headers: SECURITY_HEADERS });
+  }
+  if (!INSTANCE_ID_REGEX.test(decoded)) {
+    return json({ error: 'invalid_instance_id' }, { status: 400, headers: SECURITY_HEADERS });
+  }
+  const instanceId = decoded.toLowerCase();
+
+  if (request.method !== 'GET' && request.method !== 'PUT' && request.method !== 'DELETE') {
+    return json({ error: 'method_not_allowed' }, { status: 405, headers: SECURITY_HEADERS });
+  }
+
+  let validatedPut = null;
+  if (request.method === 'PUT') {
+    let body;
+    try {
+      body = await request.json();
+    } catch {
+      return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+    }
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+    }
+    const { action, ttl_seconds: ttlSeconds, allow_conns: allowConns = null, allow_bytes: allowBytes = null } = body;
+    if (action !== 'refuse' && action !== 'override') {
+      return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+    }
+    if (!Number.isInteger(ttlSeconds) || ttlSeconds < 1 || ttlSeconds > SPL_REACH_MAX_ABUSE_TTL_SECONDS) {
+      return json({ error: 'invalid_ttl' }, { status: 400, headers: SECURITY_HEADERS });
+    }
+    if (action === 'refuse') {
+      if (allowConns !== null || allowBytes !== null) {
+        return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+      }
+    } else {
+      if (allowConns === null && allowBytes === null) {
+        return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+      }
+      if (
+        allowConns !== null
+        && (!Number.isInteger(allowConns) || allowConns < SPL_REACH_MIN_ALLOW_CONNS || allowConns > SPL_REACH_MAX_ALLOW_CONNS)
+      ) {
+        return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+      }
+      if (
+        allowBytes !== null
+        && (!Number.isInteger(allowBytes) || allowBytes < SPL_REACH_MIN_ALLOW_BYTES || allowBytes > SPL_REACH_MAX_ALLOW_BYTES)
+      ) {
+        return json({ error: 'invalid_input' }, { status: 400, headers: SECURITY_HEADERS });
+      }
+    }
+    validatedPut = { action, ttlSeconds, allowConns, allowBytes };
+  }
+
+  if (!hasNonEmptyPepper(env)) {
+    return json({ error: 'abuse_flag_unavailable' }, { status: 503, headers: SECURITY_HEADERS });
+  }
+
+  try {
+    const instanceIdHash = await hashSplReachAbuseKey(instanceId, env);
+    const nowMs = Date.now();
+    if (request.method === 'GET') {
+      const flag = await getActiveSplReachAbuseFlag(env.DB, { instanceIdHash, nowMs });
+      if (!flag) {
+        return json({ active: false }, { status: 200, headers: SECURITY_HEADERS });
+      }
+      return json(
+        {
+          active: true,
+          action: flag.action,
+          allow_conns: flag.allow_conns,
+          allow_bytes: flag.allow_bytes,
+          expires_at: new Date(flag.expires_at).toISOString(),
+        },
+        { status: 200, headers: SECURITY_HEADERS }
+      );
+    }
+
+    if (request.method === 'DELETE') {
+      const deleted = await deleteSplReachAbuseFlag(env.DB, { instanceIdHash });
+      return json({ ok: true, deleted }, { status: 200, headers: SECURITY_HEADERS });
+    }
+
+    const expiresAt = nowMs + validatedPut.ttlSeconds * 1000;
+    await upsertSplReachAbuseFlag(env.DB, {
+      instanceIdHash,
+      action: validatedPut.action,
+      allowConns: validatedPut.allowConns,
+      allowBytes: validatedPut.allowBytes,
+      createdAt: nowMs,
+      expiresAt,
+    });
+    return json(
+      {
+        ok: true,
+        action: validatedPut.action,
+        allow_conns: validatedPut.allowConns,
+        allow_bytes: validatedPut.allowBytes,
+        expires_at: new Date(expiresAt).toISOString(),
+      },
+      { status: 200, headers: SECURITY_HEADERS }
+    );
+  } catch {
+    return json({ error: 'abuse_flag_unavailable' }, { status: 503, headers: SECURITY_HEADERS });
+  }
 }
 
 async function resolveAccount(env, seg) {

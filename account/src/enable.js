@@ -71,7 +71,7 @@ import {
   renderEnableSppNeedsSubscription,
 } from './html.js';
 import { forbidden, html, json, originAllowed, redirect } from './index.js';
-import { SPL_HOSTED_SERVICE, paidSignalFromRow, reconcileSplEntitlement } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE, paidSignalFromRow, reconcileSplEntitlement, splSalesRetired } from './relay-grant.js';
 import { clearSessionCookie, getValidSession } from './session.js';
 import {
   SME_CONSENT_DISCLOSURE_VERSION,
@@ -325,6 +325,16 @@ export async function handleEnableSplGet(req, env) {
   const session = await getValidSession(req, env, Date.now());
   if (!session) return signInRedirect(env, ENABLE_SPL_PATH, resumeQuery);
 
+  if (splSalesRetired(env)) {
+    const existingEntitlement = await getEntitlement(env.DB, {
+      accountId: session.account_id,
+      service: SPL_HOSTED_SERVICE,
+    });
+    if (!isSplEntitled(existingEntitlement)) {
+      return applyProofHeaders(noStoreHtml(renderEnableSplError({ journalUpdate: true }), { status: 410 }), carries);
+    }
+  }
+
   const csrf = await csrfToken(env);
   return applyProofHeaders(noStoreHtml(renderEnableSplConsent({ csrf, nonce, instance, proof })), carries);
 }
@@ -364,6 +374,16 @@ export async function handleEnableSplConfirm(req, env, ctx) {
     proof,
   });
   if (!allowed) return splError(400, proof);
+
+  if (splSalesRetired(env)) {
+    const existingEntitlement = await getEntitlement(env.DB, {
+      accountId: session.account_id,
+      service: SPL_HOSTED_SERVICE,
+    });
+    if (!isSplEntitled(existingEntitlement)) {
+      return noStoreHtml(renderEnableSplError({ journalUpdate: true }), { status: 410 });
+    }
+  }
 
   const nowMs = Date.now();
   if (instance) {
@@ -444,6 +464,9 @@ async function resolveWaitingSpl(env, { handoffHash, accountId, waiting, nowMs }
   const noCache = { headers: { Pragma: 'no-cache' } };
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPL_HOSTED_SERVICE });
   if (!isSplEntitled(entitlement)) {
+    if (splSalesRetired(env)) {
+      return handoffJson({ error: 'gone' }, { status: 410 });
+    }
     return handoffJson({ service: 'spl', state: 'needs_subscription', subscribe_url: waiting.subscribe_url }, noCache);
   }
   const consumed = await consumeServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spl' });

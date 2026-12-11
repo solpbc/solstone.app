@@ -4,6 +4,7 @@ import { json } from './index.js';
 const REACH_RELAY_TOKEN_TTL_SECONDS = 86400;
 export const PUSH_RELAY_ENROLL_SCOPE = 'push.relay.enroll';
 export const MCP_BRIDGE_REGISTER_SCOPE = 'mcp.bridge.register';
+export const SPL_CREDENTIAL_SCOPE = 'spl.credential';
 const encoder = new TextEncoder();
 
 export async function handleReachRelayToken(req, env) {

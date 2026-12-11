@@ -1212,7 +1212,7 @@ export async function getEntitlement(db, { accountId, service }) {
   const row = await db
     .prepare(
       `SELECT account_id, service, status, current_period_end, source, source_ref,
-              cancel_at_period_end, enabled_at, updated_at
+              cancel_at_period_end, legacy_free_preserved, enabled_at, updated_at
        FROM entitlements
        WHERE account_id = ? AND service = ?`
     )
@@ -1241,15 +1241,18 @@ export async function upsertEntitlement(db, {
   source,
   sourceRef,
   cancelAtPeriodEnd = null,
+  legacyFreePreserved = null,
   nowMs,
 }) {
   const enabledAt = status === 'active' ? nowMs : null;
+  const cancelFlag = cancelAtPeriodEnd == null ? null : Number(Boolean(cancelAtPeriodEnd));
+  const preservedFlag = legacyFreePreserved == null ? null : Number(Boolean(legacyFreePreserved));
   await db
     .prepare(
       `INSERT INTO entitlements (
          account_id, service, status, current_period_end, source, source_ref,
-         cancel_at_period_end, enabled_at, updated_at
-       ) SELECT ?, ?, ?, ?, ?, ?, COALESCE(?, 0), ?, ?
+         cancel_at_period_end, legacy_free_preserved, enabled_at, updated_at
+       ) SELECT ?, ?, ?, ?, ?, ?, COALESCE(?, 0), COALESCE(?, 0), ?, ?
        WHERE EXISTS (SELECT 1 FROM accounts WHERE id = ?)
        ON CONFLICT(account_id, service) DO UPDATE SET
          status = excluded.status,
@@ -1257,6 +1260,7 @@ export async function upsertEntitlement(db, {
          source = excluded.source,
          source_ref = COALESCE(excluded.source_ref, entitlements.source_ref),
          cancel_at_period_end = COALESCE(?, entitlements.cancel_at_period_end),
+         legacy_free_preserved = COALESCE(?, entitlements.legacy_free_preserved),
          enabled_at = COALESCE(entitlements.enabled_at, excluded.enabled_at),
          updated_at = excluded.updated_at`
     )
@@ -1267,11 +1271,13 @@ export async function upsertEntitlement(db, {
       currentPeriodEnd,
       source,
       sourceRef,
-      cancelAtPeriodEnd == null ? null : Number(Boolean(cancelAtPeriodEnd)),
+      cancelFlag,
+      preservedFlag,
       enabledAt,
       nowMs,
       accountId,
-      cancelAtPeriodEnd == null ? null : Number(Boolean(cancelAtPeriodEnd))
+      cancelFlag,
+      preservedFlag
     )
     .run();
 }
@@ -2587,4 +2593,50 @@ export async function listSpbEraseOptions(db, accountId) {
       WHERE account_id=? ORDER BY accepted_at DESC`).bind(accountId),
   ]);
   return { backups: bindings.results, receipts: receipts.results };
+}
+
+// --- Accountless private network credential abuse flags ---
+
+export async function getActiveSplReachAbuseFlag(db, { instanceIdHash, nowMs }) {
+  const row = await db
+    .prepare(
+      `SELECT action, allow_conns, allow_bytes, created_at, expires_at
+       FROM spl_reach_abuse_flags
+       WHERE instance_id_hash = ? AND expires_at > ?`
+    )
+    .bind(instanceIdHash, nowMs)
+    .first();
+  return row || null;
+}
+
+export async function upsertSplReachAbuseFlag(db, {
+  instanceIdHash,
+  action,
+  allowConns = null,
+  allowBytes = null,
+  createdAt,
+  expiresAt,
+}) {
+  await db
+    .prepare(
+      `INSERT INTO spl_reach_abuse_flags (
+         instance_id_hash, action, allow_conns, allow_bytes, created_at, expires_at
+       ) VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT(instance_id_hash) DO UPDATE SET
+         action = excluded.action,
+         allow_conns = excluded.allow_conns,
+         allow_bytes = excluded.allow_bytes,
+         created_at = excluded.created_at,
+         expires_at = excluded.expires_at`
+    )
+    .bind(instanceIdHash, action, allowConns, allowBytes, createdAt, expiresAt)
+    .run();
+}
+
+export async function deleteSplReachAbuseFlag(db, { instanceIdHash }) {
+  const result = await db
+    .prepare('DELETE FROM spl_reach_abuse_flags WHERE instance_id_hash = ?')
+    .bind(instanceIdHash)
+    .run();
+  return (result?.meta?.changes || 0) > 0;
 }

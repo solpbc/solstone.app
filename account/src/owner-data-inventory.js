@@ -160,6 +160,7 @@ function buildTables() {
     exported('source_ref'), exported('cancel_at_period_end'),
     exported('enabled_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
     exported('updated_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    omitted('legacy_free_preserved', t('account.transparency.internalownerrelation'), 'transient_deletion'),
   ], { deletionOrder: 170, description: t('account.transparency.yourservicesandtheirstatus') }),
   table('renewal_notices', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')),
@@ -370,6 +371,14 @@ function buildTables() {
     exported('objects_deleted'), exported('multipart_aborted'),
     exported('ts', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch'), 'occurred_at'),
   ], { deletionOrder: 125, description: t('account.transparency.backupsdeletedafterencryptedbackupended') }),
+  table('spl_reach_abuse_flags', 'transient_unassociated', 'transient_cleanup', 'unassociated', [
+    omitted('instance_id_hash', t('account.transparency.derivedratelimitkey')),
+    omitted('action', t('account.transparency.transientratestate'), 'transient_deletion'),
+    omitted('allow_conns', t('account.transparency.transientratestate'), 'transient_deletion'),
+    omitted('allow_bytes', t('account.transparency.transientratestate'), 'transient_deletion'),
+    omitted('created_at', t('account.transparency.transientratestate'), 'transient_deletion'),
+    omitted('expires_at', t('account.transparency.transientratestate'), 'transient_deletion'),
+  ], { description: t('account.transparency.transientratelimits') }),
 ];
 }
 
