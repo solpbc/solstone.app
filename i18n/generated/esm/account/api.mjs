@@ -816,6 +816,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.billing.currentperiodends": {
+    resourceKey: "m6163636f756e742e62696c6c696e672e63757272656e74706572696f64656e6473",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.billing.freewhileyoureanapprovedscout": {
     resourceKey: "m6163636f756e742e62696c6c696e672e667265657768696c65796f757265616e617070726f76656473636f7574",
     formatIntent: "text",
@@ -872,6 +879,12 @@ const MESSAGES = {
   },
   "account.billing.privatenetwork": {
     resourceKey: "m6163636f756e742e62696c6c696e672e707269766174656e6574776f726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.billing.privatenetworksubscription": {
+    resourceKey: "m6163636f756e742e62696c6c696e672e707269766174656e6574776f726b737562736372697074696f6e",
     formatIntent: "text",
     arguments: [
     ],

@@ -1858,6 +1858,26 @@
       "selector": null
     },
     {
+      "id": "account.billing.currentperiodends",
+      "resource": "m6163636f756e742e62696c6c696e672e63757272656e74706572696f64656e6473",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.billing.freewhileyoureanapprovedscout",
       "resource": "m6163636f756e742e62696c6c696e672e667265657768696c65796f757265616e617070726f76656473636f7574",
       "namespace": "account.billing",
@@ -1974,6 +1994,18 @@
     {
       "id": "account.billing.privatenetwork",
       "resource": "m6163636f756e742e62696c6c696e672e707269766174656e6574776f726b",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.privatenetworksubscription",
+      "resource": "m6163636f756e742e62696c6c696e672e707269766174656e6574776f726b737562736372697074696f6e",
       "namespace": "account.billing",
       "owner": "account",
       "tombstone": false,

@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "Retired private network billing history and withdrawal confirmation",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "date",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "1953661742aba007a58225f5aeed5698b78e20a03333b7c1d72a90737a881d26",
+  "risk": "payment",
+  "auto_merge": false
+}

@@ -1059,7 +1059,8 @@ ${brandlock()}
 }
 
 export function renderServicesSpl({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, splRetired = false }) {
-  const flashes = billingFlashMessages(flash) + withdrawalFlashMessages(flash, t('account.services.privatenetwork2'));
+  const subscriptionName = splRetired ? t('account.billing.privatenetworksubscription') : t('account.services.privatenetwork2');
+  const flashes = billingFlashMessages(flash) + withdrawalFlashMessages(flash, subscriptionName);
   const status = entitlement?.status || '';
   const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
@@ -1079,15 +1080,18 @@ ${flashes}
   <h1>${htmlText('account.services.privatenetwork2')}</h1>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
 </div>${portalEnglishNotice()}
-${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.privatenetwork2'))}`,
+${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, subscriptionName)}`,
   });
   const turnOff = cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.turnoff'), buttonClass: 'btn danger', action: '/billing/cancel' });
 
-  if (splRetired && !(entitlement?.source === 'stripe' && (status === 'active' || status === 'past_due'))) {
+  if (splRetired) {
+    const paidSubscription = entitlement?.source === 'stripe' && (status === 'active' || status === 'past_due');
     return page({
       content: `<p class="lead">${htmlText('account.services.privatenetworkfreelead')}</p>
 ${brandlock()}
-${privateNetworkFreeBeatsAndStatus()}`,
+${privateNetworkFreeBeatsAndStatus()}
+${paidSubscription ? billingPortalForm({ csrf }) : ''}
+${withdrawalDoor(withdrawal)}`,
     });
   }
 
@@ -1997,12 +2001,20 @@ function billingPastDue(service) {
   return messages[service];
 }
 
-function billingStateLine({ service, entitlement, state, plan }, nowSeconds, rulesCancel = '') {
+function billingStateLine({ service, entitlement, state, plan, retiredRelay }, nowSeconds, rulesCancel = '') {
   const date = formatUnixSecondsDate(entitlement.current_period_end);
+  if (retiredRelay) {
+    if (state === 'scout') return t('account.services.privatenetworkfreebuiltinrowsignedin');
+    if (state === 'renews' || state === 'past_due') {
+      const period = date ? t('account.billing.currentperiodends', { date }) : '';
+      if (state === 'past_due') return [t('account.services.yourlastpaymentneedsattention'), period].filter(Boolean).join(' · ');
+      return period || t('account.services.privatenetworkfreebuiltinrowsignedin');
+    }
+  }
   if (state === 'scout') return service === 'spp_hosted' ? t('account.billing.complimentarywhileyoureanapprovedscout') : t('account.billing.freewhileyoureanapprovedscout');
   if (state === 'past_due') return billingPastDue(service);
   if (state === 'stopping') {
-    const keep = keepItOn(rulesCancel, t('account.billing.managebillingtokeepit'));
+    const keep = retiredRelay ? '' : keepItOn(rulesCancel, t('account.billing.managebillingtokeepit'));
     return date ? t('account.billing.scheduledtostopon', { date, keep }) : t('account.billing.scheduledtostopattheendofthepaidperiod', { keep });
   }
   if (state === 'stopped') {
@@ -2012,7 +2024,8 @@ function billingStateLine({ service, entitlement, state, plan }, nowSeconds, rul
   return plan ? t('account.billing.renewsonat2', { date, price: formatPlanPrice(plan), tax: taxWords(plan) }) : t('account.billing.renewsonthepricedidntloadmanagebillingtoseeit', { date });
 }
 
-function billingTrail({ state, plan }) {
+function billingTrail({ state, plan, retiredRelay }) {
+  if (retiredRelay) return '';
   if (state === 'scout') return '<span class="tag free">' + htmlText('account.billing.scout') + '</span>';
   if (state === 'stopped') return pill('off', t('account.billing.stopped'));
   if (!plan) return '';

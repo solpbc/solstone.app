@@ -100,7 +100,12 @@ describe('Private network free built-in portal views (SPL_SALES_RETIRED)', () =>
     expect(paidPage.status).toBe(200);
     const paidHtml = await paidPage.text();
     expect(paidHtml).toContain('/billing/portal');
-    expect(paidHtml).not.toContain('data-spl-state="free-builtin"');
+    expect(paidHtml).toContain('data-spl-state="free-builtin"');
+
+    for (const outcome of ['done', 'done_unsent']) {
+      const receipt = await callWorker(new Request('https://services.solstone.app/private-network?withdrawal=' + outcome, { headers: { Cookie: paidCookie } }), retiredEnv);
+      expect(await receipt.text()).toContain('private network subscription has stopped');
+    }
 
     // Un-entitled older journal hitting /enable/spl gets 410 with the dedicated update card.
     const older = await seedAccount({ email: 'older-journal@example.com', testEnv: retiredEnv });

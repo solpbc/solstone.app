@@ -7876,6 +7876,13 @@
       ]
     },
     {
+      "id": "account.billing.currentperiodends",
+      "source": "1953661742aba007a58225f5aeed5698b78e20a03333b7c1d72a90737a881d26",
+      "contract": "62b40d2a9bcacdd386d5105aa93d46746f10ff9efcfae5ec2ea39133009a3368",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.billing.freewhileyoureanapprovedscout",
       "source": "a23389b6d661a22103c8b0a72c395903544aa6709b1454a2c9474c6ea916cf52",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -8494,6 +8501,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.billing.privatenetworksubscription",
+      "source": "d3ce92c121512c67152e11d7ae08b80a535c516ac138146668eee480b6282afc",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.billing.releasedthatjournalnolongerusesyour",

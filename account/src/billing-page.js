@@ -9,7 +9,7 @@ import { hashKey, timingSafeEqual } from './crypto.js';
 import { getEntitlement, getStripeCustomerByAccount } from './db.js';
 import { billingEntryState, renderBilling } from './html.js';
 import { forbidden, originAllowed } from './index.js';
-import { SPL_HOSTED_SERVICE } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import {
   loadMenuContext,
   noStore,
@@ -66,17 +66,19 @@ export async function handleBilling(req, env) {
     const entitlement = entitlements[index];
     const state = billingEntryState(entitlement);
     if (!state) return null;
+    const retiredRelay = def.service === SPL_HOSTED_SERVICE && splSalesRetired(env);
     // Before confidential processing is on sale, a scout's complimentary row stays off this page,
     // as it always has. A paid one always shows.
     if (def.service === SPP_HOSTED_SERVICE && entitlement.source !== 'stripe' && !sppOnSale(env)) return null;
     const { plan, withdrawal } = await billingEntryView(env, entitlement, {
-      priced: PRICED_STATES.has(state),
+      priced: !retiredRelay && PRICED_STATES.has(state),
       readPlan: readSubscriptionPlan,
     }, nowSeconds);
     // Each paid subscription carries its own way to the cancel function ('' with the rules off).
     const slug = WITHDRAWAL_SERVICES.find((service) => service.service === def.service)?.slug;
     const cancelContract = await cancelOffered(env, entitlement) ? cancelContractHref(env, slug) : '';
-    return { ...def, entitlement, state, plan, withdrawal, cancelContract };
+    const name = retiredRelay && entitlement.source === 'stripe' ? t('account.billing.privatenetworksubscription') : def.name;
+    return { ...def, name, entitlement, state, plan, withdrawal, cancelContract, retiredRelay };
   }));
   const url = new URL(req.url);
   return signedInHtml(renderBilling({

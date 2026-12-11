@@ -3894,3 +3894,5 @@ account.enable.splretired.lead = private network is now free, and you turn it on
 account.enable.splretired.body = your journal is running an older version that still turns private network on through the services portal. update your journal, then turn private network on in its network view.
 account.enable.splretired.working = if private network was already working, it keeps working while you update.
 account.enable.splretired.back = back to services
+account.billing.privatenetworksubscription = private network subscription
+account.billing.currentperiodends = billing period end date: { $date }

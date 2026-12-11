@@ -90,6 +90,28 @@ describe('the billing page', () => {
     for (const { url } of calls) expect(url.search).toBe('');
   });
 
+  it.each([
+    ['active', false, 'billing period end date: 2027-01-15'],
+    ['active', true, 'scheduled to stop on 2027-01-15'],
+    ['past_due', true, 'your last payment needs attention'],
+    ['lapsed', false, 'stopped on 2023-11-14'],
+  ])('keeps relay billing independent of reach after retirement (%s, cancel pending %s)', async (status, cancelAtPeriodEnd, history) => {
+    const { testEnv, session, accountId } = await signedIn('mixed-owner@example.com');
+    const retired = { ...testEnv, SPL_SALES_RETIRED: 'true' };
+    await seedEntitlement({ accountId, service: 'spl_hosted', sourceRef: 'sub_network', status, cancelAtPeriodEnd, currentPeriodEnd: status === 'lapsed' ? 1_700_000_000 : PERIOD_END });
+    await seedEntitlement({ accountId, service: 'sme_hosted', sourceRef: 'sub_sme', cancelAtPeriodEnd: true });
+    installStripeFetchMock({ default: async () => stripeJson(subscription({ unitAmount: 500, interval: 'year' })) });
+
+    const page = await (await get('/private-network', retired, session.cookie)).text();
+    expect(page).toContain('data-spl-state="free-builtin"');
+    if (status !== 'lapsed') expect(page).toContain('/billing/portal');
+    expect(visibleText(page)).not.toMatch(/scheduled to turn off|manage billing to keep|renews on|last payment didn't go through/i);
+
+    const billing = visibleText(await (await get('/billing', retired, session.cookie)).text());
+    expect(billing).toContain('private network subscription ' + history);
+    expect(billing).toContain('solstone.me scheduled to stop');
+  });
+
   it('names a scheduled stop, a failed payment and a stop, each with what still holds', async () => {
     const { testEnv, session, accountId } = await signedIn('states@example.com');
     await seedStripeCustomer(accountId, 'cus_states');
