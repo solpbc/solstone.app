@@ -9186,6 +9186,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.socialmedia": {
+    resourceKey: "m736974652e696e746567726174652e736f6369616c6d65646961",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.sometoolresultsincludealinkto": {
     resourceKey: "m736974652e696e746567726174652e736f6d65746f6f6c726573756c7473696e636c756465616c696e6b746f",
     formatIntent: "text",

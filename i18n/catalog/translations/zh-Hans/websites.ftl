@@ -2942,7 +2942,7 @@ site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } 接受显�
 
 site.integrate.experiencesareyourjournalsthirdpersonaccounts = 经历是你的 journal 对值得注意的事件所作的第三人称叙述，每一段由一项或多项活动归组而成，带有标题、摘要和按顺序排列的时刻。带有摘要时，{ $slot-1 } 在此连接可以读取的分面里按标题、摘要和时刻匹配它们，{ $slot-2 } 完整读取一段，并带上其活动的详细信息。{ $slot-3 } 为单独的一周列出它们，也在日期范围的第一页列出。已隐藏的经历会被排除，每一段上的人、地点、照片和截图都遵循该连接的权限。
 
-site.integrate.facetswithtranscriptsorbody = 摘要，带有转写、消息、屏幕文字、身体、笔记、文档或照片
+site.integrate.facetswithtranscriptsorbody = 摘要，带有转写、消息、屏幕文字、身体、笔记、文档、照片或社交媒体
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }、{ $slot-2 } 和 { $slot-3 } 也接受 { $slot-4 }：一次调用最多读取 12 条引用。每一项按你给出的顺序带有自己的结果或错误。某一项达到批大小上限时单独读取它，并且 { $slot-5 } 只与单个 { $slot-6 } 一起使用。{ $slot-7 } 接受 { $slot-8 }，用于 { $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 } 或 { $slot-13 } 中每一天内的一条摘要。{ $slot-14 } 给出列为在场或被听到的人数，以及每天最多 50 个其他人。摘要只使用此连接可以读取的内容；它读不到的种类改为返回一条说明。
 
@@ -3024,6 +3024,7 @@ site.integrate.searchresultskeepwhichagentsavedanote = 在搜索结果（包括�
 
 site.integrate.searchwithsummarysettotruecounts = { $slot-1 } 把 { $slot-2 } 设为 true 时改为统计而不列出结果：应用全部过滤条件后，统计最多 10,000 条记录的总匹配数、有匹配的天数、首末出现日期，以及按月与按种类的计数；{ $slot-3 } 表示计数提前停止。它不能与 { $slot-4 }、{ $slot-5 } 或 { $slot-6 } 并用。将 { $slot-6 } 设为 true 会返回更短的行，不带预览、描述以及人员和地点列表。将 { $slot-7 } 设为 { $slot-8 } 会每天保留最佳匹配，避免几天密集活动挤占其余较平静日子的结果。不做汇总统计时，每页返回 { $slot-9 } 和 { $slot-10 }（即当前页包含多少结果和天数）；{ $slot-11 } 说明是否可通过 { $slot-12 } 读取更多，{ $slot-13 } 说明还有更多匹配或搜索未能查完所有内容。使用查找过滤器时，{ $slot-14 } 也给出同样的字段。
 
+site.integrate.socialmedia = { $slot-1 }社交媒体{ $slot-2 }（授予为 social）：来自已连接的 Bluesky 和 Atmosphere 账号的公开帖子、回复、引用、转发、点赞和 Standard.site 文章及其附件。如果连接仅获准读取特定分面，它就只读取归档在那些分面里的内容。
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }共享记忆{ $slot-2 }：其他人在一个空间里与你共享的经历，与你自己的记忆分开存放。它们不能再被转分享；一旦开启这一项，只获准读取特定分面的连接仍会读到全部共享记忆。
 
 site.integrate.signin = 登录
@@ -3038,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、�
 
 site.integrate.suggestions = 建议
 
-site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、屏幕文字和身体。它不勾选包含音频、消息、交易、包含截图、周期与怀孕、笔记、文档、日历、地点、照片和共享记忆。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会得到截图；有转写的连接，只有在你打开消息之后才会得到写下的聊天和电子邮件，并且只有在你打开包含音频之后才会得到音频片段。
+site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、交易、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设同样会保持社交媒体和共享记忆处于关闭状态，直到你在自定义或代理应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会得到截图；有转写的连接，只有在你打开消息之后才会得到写下的聊天和电子邮件，并且只有在你打开包含音频之后才会得到音频片段。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = 当 { $slot-1 } 包含照片时，单独一周或日期范围的第一页还会在 { $slot-2 } 中按时间顺序列出整个跨度内的照片（最多 200 张），每张带有日期、已知时间、标题、引用和链接，不带描述。{ $slot-3 } 给出总数，{ $slot-4 } 表示实际数量超出列表容量，{ $slot-5 } 表示该计数不完整。调用 { $slot-6 } 时将 { $slot-7 } 设为照片且 { $slot-8 } 设为 true，即可读取超出列表的其余照片。
 
@@ -3052,11 +3053,11 @@ site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，�
 
 site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带身体或只带地点。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接，以及你的 journal 留着的身体数据，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、交易、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片或共享记忆；每条引用仍需要自己的权限
+site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、交易、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、交易、身体、笔记、文档、日历、照片或截图；每一段仍需要自己的权限
+site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、交易、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
 
-site.integrate.transcriptsscreentextorbody = 转写、消息、交易、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片或共享记忆
+site.integrate.transcriptsscreentextorbody = 转写、消息、交易、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 }（其中任意一天，{ $slot-2 } 或 { $slot-3 }；省略时为当前这一周）
 

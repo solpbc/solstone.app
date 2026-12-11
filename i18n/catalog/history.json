@@ -53597,6 +53597,29 @@
       "selector": null
     },
     {
+      "id": "site.integrate.socialmedia",
+      "resource": "m736974652e696e746567726174652e736f6369616c6d65646961",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.sometoolresultsincludealinkto",
       "resource": "m736974652e696e746567726174652e736f6d65746f6f6c726573756c7473696e636c756465616c696e6b746f",
       "namespace": "site.integrate",
