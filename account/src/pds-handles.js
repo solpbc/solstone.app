@@ -212,15 +212,18 @@ async function publish(env, owner, hostname, input) {
     const current = await readPlc(did);
     if (!controlled(current) || preferredHandle(current) !== custom) return fail('domain_required');
     const next=crypto.randomUUID();
-    const [parked] = await db.batch([
+    const [parked, interrupted] = await db.batch([
       db.prepare(`UPDATE pds_handles SET state='parked',attempt=?
         WHERE attempt=? AND state='active' AND (write_until IS NULL OR write_until<=?) AND ${openAccount}`)
         .bind(next,attempt,Date.now()),
       db.prepare(`UPDATE pds_handles SET state='retiring' WHERE did=? AND state='publishing'
-        AND EXISTS (SELECT 1 FROM pds_handles WHERE attempt=? AND state='parked')`).bind(did,next),
+        AND EXISTS (SELECT 1 FROM pds_handles WHERE attempt=? AND state='parked') RETURNING label`).bind(did,next),
     ]);
     if (!parked.meta.changes) return fail('attempt_changed');
-    return json({ state:'parked', attempt:next, cleanup_pending: !await cleanRetiredLabel(env,label) });
+    const removed = await cleanRetiredLabel(env,label);
+    const rename = interrupted.results[0];
+    const cancelled = !rename || await cleanRetiredLabel(env,rename.label);
+    return json({ state:'parked', attempt:next, cleanup_pending: !removed || !cancelled });
   }
   if (['pending','approved'].includes(row.state)) {
     const policy = handlePolicy(env,label);
@@ -359,7 +362,8 @@ async function removeTxt(env,label,did,uncertain,now=Date.now()) {
 
 export async function sweepRetiredHandles(env, records) {
   await env.DB.prepare('DELETE FROM pds_handles WHERE expires_at <= ?').bind(Date.now()).run();
-  const pending = await env.DB.prepare("SELECT label FROM pds_handles WHERE state='retiring' AND (write_until IS NULL OR write_until<=?) ORDER BY write_until,rowid LIMIT 8").bind(Date.now()).all();
+  const pending = await env.DB.prepare(`SELECT label FROM pds_handles WHERE state='retiring'
+    AND ${openAccount} AND (write_until IS NULL OR write_until<=?) ORDER BY write_until,rowid LIMIT 8`).bind(Date.now()).all();
   let complete = true;
   for (const row of pending.results) if (!await cleanRetiredLabel(env,row.label)) complete = false;
   const deletes = [];

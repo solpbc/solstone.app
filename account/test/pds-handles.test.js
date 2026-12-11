@@ -427,6 +427,8 @@ describe('independent PDS and TXT names', () => {
     const stale=await owner.action({...input,action:'verify'});
     expect(parked.state).toBe('parked');
     expect(stale.error).toBe('attempt_changed');
+    expect(parked.cleanup_pending).toBe(false);
+    expect(zone.getRecords()).toEqual([]);
     await runSolstoneMeOrphanDnsSweep(env);
     expect(zone.getRecords()).toEqual([]);
     expect((await owner.action({action:'status'})).handles).toMatchObject([{label:'sunshine',state:'parked'}]);
@@ -442,6 +444,13 @@ describe('independent PDS and TXT names', () => {
     const outstanding=()=>env.DB.prepare("SELECT label FROM pds_handles WHERE label='former8'").first();
     await runSolstoneMeOrphanDnsSweep(env);
     expect(await outstanding()).toBeTruthy();
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(await outstanding()).toBeNull();
+    const other=await journal('other@example.org');
+    await env.DB.prepare("INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at) VALUES ('op',?,'requested',0,0)").bind(owner.accountId).run();
+    await env.DB.prepare("UPDATE pds_handles SET write_until=NULL").run();
+    await env.DB.prepare("INSERT INTO pds_handles(label,account_id,instance_id,attempt,policy_version,skeleton,state,did) VALUES ('former8',?,'j','new','1','former8','retiring',?)")
+      .bind(other.accountId,did).run();
     await runSolstoneMeOrphanDnsSweep(env);
     expect(await outstanding()).toBeNull();
   });
