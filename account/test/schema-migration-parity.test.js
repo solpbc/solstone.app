@@ -52,7 +52,7 @@ async function dropEverything() {
 
 async function runSql(source) {
   const executable = source.split('\n').filter((line) => !line.trim().startsWith('--')).join('\n');
-  for (const statement of executable.split(';').map((part) => part.trim()).filter(Boolean)) {
+  for (const statement of executable.split(/;(?!\s*END;)/).map((part) => part.trim()).filter(Boolean)) {
     await workerEnv.DB.prepare(statement).run();
   }
 }

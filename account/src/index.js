@@ -69,6 +69,7 @@ import {
 import { handlePushDispatch } from './push.js';
 import { handleReachRelayToken } from './reach.js';
 import { handleSplReachCredential } from './spl-reach-issuer.js';
+import { handlePdsAction } from './pds-handles.js';
 import { handleMcpBridgeJwks, handleMcpBridgeToken } from './mcp-bridge.js';
 import { handleBackupErasure } from './spb-erasure.js';
 import { handleBackupErasePage, handleBackupEraseStatusPage } from './spb-erase-page.js';
@@ -1153,6 +1154,12 @@ async function routeRequest(req, env, ctx) {
         req.method === 'POST'
       ) {
         return handleReachRelayToken(req, env);
+      }
+
+      if (parts.length === 4 && parts[1] === 'reach' && parts[2] === 'pds' && req.method === 'POST') {
+        if (env.PDS_ENABLED !== 'true') return json({ error: 'pds_disabled' }, { status: 503 });
+        if (parts[3] === 'bridge-token') return handleMcpBridgeToken(req, env, ctx, true);
+        if (parts[3] === 'identity') return handlePdsAction(req, env);
       }
 
       if (

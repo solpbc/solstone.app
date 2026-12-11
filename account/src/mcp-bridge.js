@@ -79,7 +79,7 @@ function logBridgeTokenFailure(step, err) {
   console.error('mcp_bridge_token_failed', step, name, kind, reason);
 }
 
-export async function handleMcpBridgeToken(req, env, ctx) {
+export async function handleMcpBridgeToken(req, env, ctx, pds = false) {
   // Break-glass stop, set via `wrangler secret put` only while the route must be dark.
   // Unset is normal operation; any value other than the exact string "true" is ignored.
   if (env.MCP_BRIDGE_TOKEN_DISABLED === 'true') {
@@ -96,7 +96,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     ca.key,
     ca.spkiBytes,
     body.instance_id,
-    MCP_BRIDGE_REGISTER_SCOPE
+    pds ? "pds.bridge.register" : MCP_BRIDGE_REGISTER_SCOPE
   );
   if (!claims) return json({ error: 'invalid_token' }, { status: 401 });
 
@@ -183,6 +183,9 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'entitlement_lookup_unavailable' }, { status: 503 });
   }
 
+  if (pds && (!requestAccountUri || !cnfJktClaim)) {
+    return json({ error: 'invalid_token' }, { status: 401 });
+  }
   if (!requestAccountUri || (cnfJktRequired && cnfJktClaim === undefined)) {
     let stamped;
     try {
@@ -202,7 +205,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'journal_update_required' }, { status: 426 });
   }
 
-  try {
+  if (!pds) try {
     await clearSmeJournalUpdateRefused(env.DB, {
       accountId: account.accountId,
       instanceId: body.instance_id,
@@ -212,11 +215,16 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'binding_lookup_unavailable' }, { status: 503 });
   }
 
+  // Real instance IDs are derived from the public key. Only the verified
+  // PDS scope can enter this disjoint storage namespace.
+  const bindingId = pds ? pdsBindingId(body.instance_id) : body.instance_id;
+  const issue = (hostname, replacedAt) =>
+    mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, replacedAt, pds);
   let binding;
   try {
     binding = await getMcpBridgeBinding(env.DB, {
       accountId: account.accountId,
-      instanceId: body.instance_id,
+      instanceId: bindingId,
     });
   } catch (err) {
     logBridgeTokenFailure('get_bridge_binding', err);
@@ -224,16 +232,19 @@ export async function handleMcpBridgeToken(req, env, ctx) {
   }
 
   let label = binding?.label;
+  if (pds && (!label || claims.jti !== label)) {
+    return json({ error: 'address_confirmation_required' }, { status: 409 });
+  }
   if (!label) {
     try {
       label = await allocateMcpBridgeLabel(env.DB, {
         accountId: account.accountId,
-        instanceId: body.instance_id,
+        instanceId: bindingId,
         nowMs: Date.now(),
       });
       binding = await getMcpBridgeBinding(env.DB, {
         accountId: account.accountId,
-        instanceId: body.instance_id,
+        instanceId: bindingId,
       });
     } catch (err) {
       logBridgeTokenFailure('allocate_label', err);
@@ -246,14 +257,14 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     try {
       const ok = await setMcpBridgeFirstPin(env.DB, {
         accountId: account.accountId,
-        instanceId: body.instance_id,
+        instanceId: bindingId,
         accountUri: requestAccountUri,
         nowMs: Date.now(),
       });
       if (!ok) {
         binding = await getMcpBridgeBinding(env.DB, {
           accountId: account.accountId,
-          instanceId: body.instance_id,
+          instanceId: bindingId,
         });
         if (binding?.acme_account_uri !== requestAccountUri) {
           return json({ error: 'acme_account_changed' }, { status: 409 });
@@ -273,7 +284,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     try {
       const ok = await replaceMcpBridgePin(env.DB, {
         accountId: account.accountId,
-        instanceId: body.instance_id,
+        instanceId: bindingId,
         newAccountUri: requestAccountUri,
         oldAccountUri: binding.acme_account_uri,
         nowMs: Date.now(),
@@ -281,7 +292,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
       if (!ok) {
         binding = await getMcpBridgeBinding(env.DB, {
           accountId: account.accountId,
-          instanceId: body.instance_id,
+          instanceId: bindingId,
         });
         if (binding?.acme_account_uri !== requestAccountUri) {
           return json({ error: 'acme_account_changed' }, { status: 409 });
@@ -314,7 +325,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
       (binding.dns_verification_state === 'provisional' && verifiedAge < 60 * 1000));
 
   if (isFastPath) {
-    return mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, binding.acme_account_replaced_at);
+    return issue(hostname, binding.acme_account_replaced_at);
   }
 
   // Re-verify check
@@ -326,18 +337,18 @@ export async function handleMcpBridgeToken(req, env, ctx) {
   if (isReVerifyCandidate) {
     if (!solstoneMeDnsReady(env)) {
       console.error('mcp_bridge_dns_failed', 'not_configured');
-      return mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, binding.acme_account_replaced_at);
+      return issue(hostname, binding.acme_account_replaced_at);
     }
     const listRes = await listLabelRecords(env, hostname);
     if (!listRes.ok) {
       console.error('mcp_bridge_dns_failed', listRes.reason);
-      return mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, binding.acme_account_replaced_at);
+      return issue(hostname, binding.acme_account_replaced_at);
     }
     if (labelRecordsMatch(listRes.records, { hostname, accountUri: binding.acme_account_uri, addresses: signing.addresses })) {
       try {
         await confirmRefreshMcpBridgeVerification(env.DB, {
           accountId: account.accountId,
-          instanceId: body.instance_id,
+          instanceId: bindingId,
           leaseGeneration: binding.dns_lease_generation,
           verifiedUri: binding.dns_verified_uri,
           verifiedAddressesJson: binding.dns_verified_addresses,
@@ -346,7 +357,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
       } catch {
         // ignore error
       }
-      const fresh = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+      const fresh = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
       if (fresh?.acme_account_uri !== requestAccountUri) {
         return json({ error: 'acme_account_changed' }, { status: 409 });
       }
@@ -356,7 +367,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
         fresh.dns_verified_addresses === canonicalAddressesJson &&
         (fresh.dns_lease_expires_at === null || fresh.dns_lease_expires_at <= Date.now())
       ) {
-        return mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, fresh.acme_account_replaced_at);
+        return issue(hostname, fresh.acme_account_replaced_at);
       }
       console.error('mcp_bridge_dns_failed', 'lease_held');
       return json({ error: 'hostname_records_unavailable' }, { status: 503 });
@@ -373,7 +384,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
 
   const lease = await takeMcpBridgeDnsLease(env.DB, {
     accountId: account.accountId,
-    instanceId: body.instance_id,
+    instanceId: bindingId,
     nowMs: Date.now(),
   });
   if (!lease.ok) {
@@ -385,13 +396,13 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     try {
       await releaseMcpBridgeDnsLease(env.DB, {
         accountId: account.accountId,
-        instanceId: body.instance_id,
+        instanceId: bindingId,
         leaseGeneration: lease.generation,
       });
     } catch {}
   }
 
-  let currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+  let currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
   let currentNow = Date.now();
   if (
     currentBinding?.dns_lease_generation !== lease.generation ||
@@ -410,7 +421,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'hostname_records_unavailable' }, { status: 503 });
   }
 
-  currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+  currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
   currentNow = Date.now();
   if (
     currentBinding?.dns_lease_generation !== lease.generation ||
@@ -461,7 +472,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
   });
 
   if (plan !== null) {
-    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
     currentNow = Date.now();
     if (
       currentBinding?.dns_lease_generation !== lease.generation ||
@@ -480,7 +491,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
       return json({ error: 'hostname_records_unavailable' }, { status: 503 });
     }
 
-    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
     currentNow = Date.now();
     if (
       currentBinding?.dns_lease_generation !== lease.generation ||
@@ -510,7 +521,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
   try {
     commitOk = await commitMcpBridgeProvisionalVerification(env.DB, {
       accountId: account.accountId,
-      instanceId: body.instance_id,
+      instanceId: bindingId,
       leaseGeneration: lease.generation,
       verifiedUri: targetPinUri,
       verifiedAddressesJson: canonicalAddressesJson,
@@ -522,7 +533,7 @@ export async function handleMcpBridgeToken(req, env, ctx) {
 
   if (!commitOk) {
     await safeRelease();
-    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
+    currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
     if (currentBinding?.acme_account_uri === requestAccountUri) {
       console.error('mcp_bridge_dns_failed', 'commit_failed');
       return json({ error: 'hostname_records_unavailable' }, { status: 503 });
@@ -535,11 +546,15 @@ export async function handleMcpBridgeToken(req, env, ctx) {
     return json({ error: 'acme_account_changed' }, { status: 409 });
   }
 
-  currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: body.instance_id });
-  return mintAndReturnResponse(signing, body.instance_id, hostname, cnfJwk, currentBinding?.acme_account_replaced_at);
+  currentBinding = await getMcpBridgeBinding(env.DB, { accountId: account.accountId, instanceId: bindingId });
+  return issue(hostname, currentBinding?.acme_account_replaced_at);
 }
 
-async function mintAndReturnResponse(signing, instanceId, hostname, cnfJwk, acmeAccountReplacedAt) {
+export function pdsBindingId(instanceId) {
+  return 'pds:' + instanceId;
+}
+
+async function mintAndReturnResponse(signing, instanceId, hostname, cnfJwk, acmeAccountReplacedAt, pds) {
   const iat = Math.floor(Date.now() / 1000);
   const exp = iat + BRIDGE_TOKEN_TTL_SECONDS;
   let token;
@@ -548,6 +563,7 @@ async function mintAndReturnResponse(signing, instanceId, hostname, cnfJwk, acme
       instanceId,
       hostname,
       cnfJwk,
+      pds,
       iat,
     });
   } catch (err) {
@@ -636,8 +652,9 @@ export async function loadMcpBridgeSigningMaterial(env) {
   };
 }
 
-export async function mintMcpBridgeToken(signing, { instanceId, hostname, cnfJwk, iat }) {
+export async function mintMcpBridgeToken(signing, { instanceId, hostname, cnfJwk, iat, pds = false }) {
   return new SignJWT({
+    ...(pds ? { purpose: 'pds' } : {}),
     hostname,
     cnf: { jwk: cnfJwk },
   })
@@ -727,7 +744,7 @@ function randomLabelBytes() {
 }
 
 function isUniqueViolation(error) {
-  return typeof error?.message === 'string' && error.message.includes('UNIQUE constraint failed');
+  return typeof error?.message === 'string' && (error.message.includes('UNIQUE constraint failed') || error.message.includes('zone label reserved'));
 }
 
 async function readJson(req) {

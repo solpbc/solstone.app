@@ -2337,7 +2337,7 @@ function transparencyGroups() {
     { heading: t('account.portal.privatenetworkrelay'), classes: [], relay: true },
     { heading: t('account.transparency.encryptedbackup'), href: '/services/backup', classes: ['spb_bindings', 'spb_enrollments', 'spb_erasures', 'spb_mint_audit', 'spb_sweep_audit'] },
     { heading: t('account.transparency.confidentialprocessing'), href: '/confidential-processing', classes: ['spp_bindings', 'spp_mint_audit'] },
-    { heading: 'solstone.me', href: SME_SERVICE_PATH, hrefWhen: 'smeOnSale', classes: ['sme_bindings', 'mcp_bridge_bindings'] },
+    { heading: 'solstone.me', href: SME_SERVICE_PATH, hrefWhen: 'smeOnSale', classes: ['sme_bindings', 'mcp_bridge_bindings', 'pds_handles'] },
     { heading: t('account.transparency.scout'), href: '/scout', classes: ['scout_applications', 'scout_lifecycle_events'] },
   ];
 }
@@ -2376,6 +2376,7 @@ const TRANSPARENCY_TITLE_FIELD = {
   spp_mint_audit: 'outcome',
   spb_sweep_audit: 'occurred_at',
   mcp_bridge_bindings: 'label',
+  pds_handles: 'label',
 };
 
 // Free text the owner wrote, or a message we sent them: its own line, quoted or disclosed.
@@ -2469,7 +2470,7 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
     if (value === 'passkey' || value === 'recovery_key' || value === 'lapse') return backupProofMethodLabel(value);
     return String(value);
   }
-  if (name === 'label' && className === 'mcp_bridge_bindings') return `${value}.solstone.me`;
+  if (name === 'label' && (className === 'mcp_bridge_bindings' || className === 'pds_handles')) return `${value}.solstone.me`;
   if (name === 'reason_code') return String(value).replaceAll('_', ' ');
   if (name === 'sequence' && className === 'scout_lifecycle_events') return null;
   return String(value);

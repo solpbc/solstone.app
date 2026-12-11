@@ -238,6 +238,8 @@ export async function resetDb() {
     'renewal_notices',
     'entitlements',
     'stripe_customers',
+    'pds_handles',
+    'pds_handle_ledger',
     'mcp_bridge_bindings',
     'mcp_bridge_hostname_ledger',
     'spl_bindings',
@@ -271,7 +273,7 @@ export async function resetDb() {
     .filter((line) => !line.trim().startsWith('--'))
     .join('\n');
   const creates = executableSchema
-    .split(';')
+    .split(/;(?!\s*END;)/)
     .map((part) => part.trim())
     .filter(Boolean)
     .map((statement) => env.DB.prepare(statement));

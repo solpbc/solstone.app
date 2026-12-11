@@ -230,6 +230,23 @@ function buildTables() {
       deletion_treatment: 'direct_owner_purge',
     },
   }),
+  table('pds_handle_ledger', 'globally_identifier_free', 'deliberately_retained', 'retained_only', [
+    retained('label', t('account.transparency.permanenthostnamereservationwithnoaccountjoin')),
+    retained('created_at', t('account.transparency.reservationcreationtimeremainswithpermanentlabel')),
+  ], {
+    description: t('account.transparency.hostnamereservationskeptafterdeletionsoan'),
+    retainedMechanics: {
+      account_join: false,
+      owner_bindings_table: 'pds_handles',
+      deletion_treatment: 'direct_owner_purge',
+    },
+  }),
+  table('pds_handles', 'account_id', 'direct_owner_purge', 'exportable', [
+    omitted('account_id', t('account.transparency.internalownerrelation')),
+    exported('instance_id'), exported('label'), exported('state'), exported('did'),
+    exported('policy_version'), exported('expires_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    omitted('attempt', t('account.transparency.transientdnsleasestate')),
+  ], { deletionOrder: 158, description: t('account.transparency.solstonemeaddressheldforeachjournal') }),
   table('subscription_created_claims', 'globally_identifier_free', 'deliberately_retained', 'retained_only', [
     retained('claim_key', t('account.transparency.peppereddigestthatsuppressesduplicatesend')),
     retained('created_at', t('account.transparency.millisecondsclaimnotanexpiry')),

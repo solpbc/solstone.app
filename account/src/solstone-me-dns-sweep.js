@@ -1,3 +1,4 @@
+import { sweepRetiredHandles } from './pds-handles.js';
 import {
   getMcpBridgeBindingLabel,
   listMcpBridgeBindingLabels,
@@ -62,6 +63,9 @@ export async function runSolstoneMeOrphanDnsSweep(env, hooks = {}) {
       return;
     }
 
+    if (!await sweepRetiredHandles(env, listRes.records)) {
+      console.error(JSON.stringify({ event: "solstone_me_orphan_dns_sweep", reason: "txt_cleanup_failed" }));
+    }
     const [bindingLabels, ledgerLabels] = await Promise.all([
       listMcpBridgeBindingLabels(env.DB),
       listMcpBridgeHostnameLedgerLabels(env.DB),

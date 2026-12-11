@@ -190,6 +190,7 @@ export function installFakeSolstoneMeZone({
             type: post.type,
             name: post.name,
             content: post.content,
+            comment: post.comment,
             data: post.data,
             proxied: post.proxied ?? false,
             ttl: post.ttl ?? 60,
