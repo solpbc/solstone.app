@@ -365,17 +365,17 @@ async function finalizeDeletion(env, deletion, nowMs) {
 // delivery leaves deletion retryable. The event has no customer identifier.
 async function checkOverdueDns(env, now) {
   const day = 86_400_000;
+  // Commit the obligation before cleanup can erase the last linked row.
+  const [, pending] = await env.DB.batch([
+    env.DB.prepare(`INSERT OR IGNORE INTO pds_dns_notice(pending)
+    SELECT 1 FROM account_deletions d
+    JOIN pds_handles h ON d.account_id=h.account_id
+    WHERE d.phase IN ('requested','frozen','purging') AND d.requested_at<=?
+    AND h.did IS NOT NULL LIMIT 1`).bind(now-7*day),
+    env.DB.prepare('SELECT pending FROM pds_dns_notice'),
+  ]);
+  if (!pending.results.length) return;
   try {
-    // Commit the obligation before cleanup can erase the last linked row.
-    const [, pending] = await env.DB.batch([
-      env.DB.prepare(`INSERT OR IGNORE INTO pds_dns_notice(pending)
-      SELECT 1 FROM account_deletions d
-      JOIN pds_handles h ON d.account_id=h.account_id
-      WHERE d.phase IN ('requested','frozen','purging') AND d.requested_at<=?
-      AND h.did IS NOT NULL LIMIT 1`).bind(now-7*day),
-      env.DB.prepare('SELECT pending FROM pds_dns_notice'),
-    ]);
-    if (!pending.results.length) return;
     const key = await hashKey('pds_dns_alert','zone',env);
     if (await getRateBucketCount(env.DB,key,day,now)) {
       // The acknowledged incident covers every deletion in this window.
