@@ -2496,7 +2496,6 @@
   function renderRig(isUserGesture) {
     var r = state.p2Rig;
     var cost = 0;
-    if (r.net === "relay") cost += 20;
     if (r.think === "conf") cost += 96;
     if (r.bak === "operated") cost += 48;
     if (r.addr === "solstone-me") cost += 5;
@@ -2506,7 +2505,7 @@
     $$("[data-rig-bak]").forEach(function (b) { var on = b.getAttribute("data-rig-bak") === r.bak; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
     $$("[data-rig-addr]").forEach(function (b) { var on = b.getAttribute("data-rig-addr") === r.addr; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
 
-    var netLabel = r.net === "relay" ? "private network ($20/yr)" : (r.net === "offline" ? "no phone sync ($0)" : "LAN / own VPN ($0)");
+    var netLabel = r.net === "relay" ? "private network ($0)" : (r.net === "offline" ? "no phone sync ($0)" : "LAN / own VPN ($0)");
     var thinkLabel = r.think === "conf" ? "confidential processing ($96/yr)" : (r.think === "byok" ? "your own model ($0 to sol pbc)" : (r.think === "off" ? "thinking off ($0)" : "local model ($0)"));
     var bakLabel = r.bak === "operated" ? "operated by sol pbc ($48/yr)" : "own S3 / disk ($0)";
     var addrLabel = r.addr === "solstone-me" ? "solstone.me ($5/yr)" : "local MCP / own domain ($0)";
@@ -2552,14 +2551,17 @@
       "<li><strong>journal disk &rarr; remote MCP address:</strong> " + esc(addrLabel) + "</li>";
 
     $("p2-rig-price").textContent = "$" + cost + "/yr";
-    if (cost === 0) {
+    if (cost === 0 && r.net !== "relay") {
       $("p2-rig-headline").textContent = "DIY / local choices: $0/yr in annual fees to sol pbc";
       $("p2-rig-detail").textContent = (r.think === "byok"
         ? "note: your own model provider (and any remote S3 bucket) still sends outbound traffic under those third-party providers' terms and billing."
         : "everything selected runs locally or on infrastructure you operate yourself.");
-    } else if (cost === 169) {
-      $("p2-rig-headline").textContent = "all four optional services enabled: $169/yr in annual fees to sol pbc";
-      $("p2-rig-detail").textContent = "private network ($20) + confidential processing ($96, per journal) + encrypted backup ($48) + solstone.me ($5). swap any single service back to DIY at any time.";
+    } else if (cost === 0) {
+      $("p2-rig-headline").textContent = "private network on: $0/yr in annual fees to sol pbc";
+      $("p2-rig-detail").textContent = "your devices reach your journal through a relay sol pbc runs; every other branch stays local or on your own provider.";
+    } else if (cost === 149 && r.net === "relay") {
+      $("p2-rig-headline").textContent = "all four optional services enabled: $149/yr in annual fees to sol pbc";
+      $("p2-rig-detail").textContent = "private network (free) + confidential processing ($96, per journal) + encrypted backup ($48) + solstone.me ($5). swap any single service back to DIY at any time.";
     } else {
       $("p2-rig-headline").textContent = "mixed DIY + optional services: $" + cost + "/yr in annual fees to sol pbc";
       $("p2-rig-detail").textContent = "only the services you turned on touch sol pbc infrastructure; every other branch stays local or on your own provider.";
