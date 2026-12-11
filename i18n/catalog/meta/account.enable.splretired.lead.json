@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSplRetired (older journal lead and retired checkout notice)",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 364,
+  "source_revision": "2147071d1fec1cc6c17f917931ec0cc2588f3302297e1779043eedd3e38cc306",
+  "risk": "routine",
+  "auto_merge": true
+}

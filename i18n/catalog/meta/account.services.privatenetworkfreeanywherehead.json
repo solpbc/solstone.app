@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPrivateNetworkLanding (free built-in beat heading)",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "773941f938154a879ecbef627bec55cd64ac095d269425cb30d1479f2f13ae7c",
+  "risk": "routine",
+  "auto_merge": true
+}

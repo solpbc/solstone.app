@@ -162,7 +162,7 @@ import {
 } from './passkey.js';
 import { runRetention } from './retention.js';
 import { runRenewalReminders } from './renewal-notices.js';
-import { SPL_HOSTED_SERVICE } from './relay-grant.js';
+import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import { runSpbEraseJobs, runSpbLapseSweep } from './spb-sweep.js';
 import { runAccountDeletionCoordinator } from './deletion-coordinator.js';
 import { runSolstoneMeOrphanDnsSweep } from './solstone-me-dns-sweep.js';
@@ -549,7 +549,7 @@ async function routeRequest(req, env, ctx) {
           });
           return applyProofHeaders(landing, resumeCarriesProof(resume?.queryString));
         }
-        return html(renderServicesCatalog({ signedIn: false, smeOnSale: smeOnSale(env), sppOnSale: sppOnSale(env) }));
+        return html(renderServicesCatalog({ signedIn: false, smeOnSale: smeOnSale(env), sppOnSale: sppOnSale(env), splRetired: splSalesRetired(env) }));
       }
 
       if (url.pathname === '/backup/reclaim' && req.method === 'GET') {
@@ -796,7 +796,7 @@ async function routeRequest(req, env, ctx) {
 
       if (url.pathname === '/private-network' && req.method === 'GET') {
         const session = await getValidSession(req, env, Date.now());
-        if (!session) return html(renderPrivateNetworkLanding());
+        if (!session) return html(renderPrivateNetworkLanding({ splRetired: splSalesRetired(env) }));
         return handleServicesSpl(req, env);
       }
 
@@ -1378,6 +1378,7 @@ async function handleServicesCatalog(req, env, session) {
     welcome: url.searchParams.get('welcome') === '1' || !hasPasskey,
     menu, networkActive, backupActive, sppActive,
     smeOnSale: smeOnSale(env), smeActive, sppOnSale: sppOnSale(env),
+    splRetired: splSalesRetired(env),
   }), { headers: { 'Cache-Control': 'no-store' } });
 }
 

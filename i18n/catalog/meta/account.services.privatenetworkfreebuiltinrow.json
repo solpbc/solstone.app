@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderServicesCatalog (signed out, private network built in)",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 352,
+  "source_revision": "50df4027e0bf4827b563ccab66ac5217cebbe36fb1784e462c0331b7a36a9e48",
+  "risk": "routine",
+  "auto_merge": true
+}

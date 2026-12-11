@@ -458,6 +458,21 @@ export function renderEnableSplError(options) {
   return enableErrorTemplate(t('account.services.privatenetwork'), options);
 }
 
+export function renderEnableSplRetired() {
+  return layout({
+    title: t('account.enable.splretired.heading'),
+    showPicker: false,
+    body: `${brandbar()}
+<div class="card" data-enable-state="retired">
+  <h1>${htmlText('account.enable.splretired.heading')}</h1>
+  <p data-notice="journal-update">${htmlText('account.enable.splretired.lead')}</p>
+  <p>${htmlText('account.enable.splretired.body')}</p>
+  <p>${htmlText('account.enable.splretired.working')}</p>
+  <a class="btn secondary" href="/">${htmlText('account.enable.splretired.back')}</a>
+</div>`,
+  });
+}
+
 export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
@@ -749,7 +764,7 @@ export function renderEnableSmeError(options) {
 
 // === services surfaces ===
 
-export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, networkActive = false, backupActive = false, sppActive = false, smeOnSale = false, smeActive = false, sppOnSale = false } = {}) {
+export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, networkActive = false, backupActive = false, sppActive = false, smeOnSale = false, smeActive = false, sppOnSale = false, splRetired = false } = {}) {
   if (!signedIn) {
     return layout({
       title: t('account.services.solstoneservices2'),
@@ -758,7 +773,9 @@ export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, ne
 ${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.thesearetheoptionalpartssolpbcrunsforyouturnon')}</p>
 <div class="group">
-  ${row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">$20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
+  ${splRetired
+    ? row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.privatenetworkfreebuiltinrow'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')
+    : row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">$20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
   ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.keepanencryptedcopyyourjournalsomewhere'), '<span class="price">$48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
   ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), '<span class="price">$5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsreachyouwhentheressomething'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')}
@@ -774,7 +791,9 @@ ${brandlock()}
   const notice = menu.decryptOk === false
     ? `<p class="notice">${htmlText('account.services.wecouldntdecryptyouremailaddress')}</p>`
     : '';
-  const networkPill = pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on') : t('account.services.off'));
+  const networkPill = splRetired
+    ? '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>'
+    : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on') : t('account.services.off'));
   const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on') : t('account.services.off'));
   const notifPill = pill('on', t('account.services.on'));
   const sppPill = sppOnSale
@@ -803,7 +822,7 @@ ${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.theseservicesareoptionalturnthemonwhentheyhelp')}</p>
 ${welcomePanel}
 <div class="group">
-  ${row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.yourprivatenetworkreachyourjournalfrom'), networkPill)}
+  ${row('/private-network', IC_NET, t('account.services.privatenetwork'), splRetired ? t('account.services.privatenetworkfreebuiltinrowsignedin') : t('account.services.yourprivatenetworkreachyourjournalfrom'), networkPill)}
   ${row('/services/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.anencryptedcopyonlyyoucanread'), backupPill)}
   ${smeOnSale ? row(SME_SERVICE_PATH, IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), smePill) : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsarebuiltintoappturnthem'), notifPill)}
@@ -819,7 +838,31 @@ ${welcomePanel}
   });
 }
 
-export function renderPrivateNetworkLanding() {
+function privateNetworkFreeBeatsAndStatus() {
+  return `<div class="card" data-spl-state="free-builtin">
+  ${beat(IC_NET, t('account.services.yourownnetworkalwaysfree'), t('account.services.onsamewifioroveryourown'))}
+  ${beat(IC_GLOBE, t('account.services.privatenetworkfreeanywherehead'), t('account.services.privatenetworkfreeanywherebody'))}
+  ${beat(IC_VAULT, t('account.services.blindbyconstruction'), t('account.services.privatenetworkfreeblindbody'))}
+</div>
+<div class="card">
+  <div class="statusline"><span class="tag builtin">${htmlText('account.services.builtin')}</span> <span>${htmlText('account.services.privatenetworkfreeturnonline')}</span></div>
+</div>
+<p class="disclosure"><a href="/terms">${htmlText('account.services.terms2')}</a> · <a href="https://solpbc.org/privacy#private-network">${htmlText('account.portal.privacy')}</a></p>`;
+}
+
+export function renderPrivateNetworkLanding({ splRetired = false } = {}) {
+  if (splRetired) {
+    return layout({
+      title: t('account.services.privatenetwork'),
+      body: brandbarSignin()
+        + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
+<h1>${htmlText('account.services.privatenetwork')}</h1>
+<p class="hero-tag">${htmlText('account.services.builtin')}</p>
+<p class="lead">${htmlText('account.services.privatenetworkfreelead')}</p>
+${brandlock()}
+${privateNetworkFreeBeatsAndStatus()}`,
+    });
+  }
   return layout({
     title: t('account.services.privatenetwork'),
     body: brandbarSignin()
@@ -1015,7 +1058,7 @@ ${brandlock()}
   });
 }
 
-export function renderServicesSpl({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu }) {
+export function renderServicesSpl({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, splRetired = false }) {
   const flashes = billingFlashMessages(flash) + withdrawalFlashMessages(flash, t('account.services.privatenetwork2'));
   const status = entitlement?.status || '';
   const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
@@ -1039,6 +1082,14 @@ ${flashes}
 ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.privatenetwork2'))}`,
   });
   const turnOff = cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.turnoff'), buttonClass: 'btn danger', action: '/billing/cancel' });
+
+  if (splRetired && !(entitlement?.source === 'stripe' && (status === 'active' || status === 'past_due'))) {
+    return page({
+      content: `<p class="lead">${htmlText('account.services.privatenetworkfreelead')}</p>
+${brandlock()}
+${privateNetworkFreeBeatsAndStatus()}`,
+    });
+  }
 
   if (entitlement?.source === 'comp' && status === 'active') {
     return page({
@@ -3959,6 +4010,7 @@ function billingPortalForm({ csrf, buttonText = t('account.billing.managebilling
 
 function billingFlashMessages(flash) {
   const messages = [];
+  if (flash.checkout === 'retired') messages.push(t('account.enable.splretired.lead'));
   if (flash.checkout === 'invalid') messages.push(t('account.billing.chooseyearlyormonthlybilling'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingcouldntstarttryagain'));
   if (flash.checkout === 'error') messages.push(t('account.billing.billingcouldntstarttryagain'));

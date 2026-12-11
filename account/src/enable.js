@@ -49,6 +49,7 @@ import {
   renderEnableSplConsent,
   renderEnableSplDone,
   renderEnableSplError,
+  renderEnableSplRetired,
   renderEnableSmeConsent,
   renderEnableSmeDone,
   renderEnableSmeError,
@@ -331,7 +332,7 @@ export async function handleEnableSplGet(req, env) {
       service: SPL_HOSTED_SERVICE,
     });
     if (!isSplEntitled(existingEntitlement)) {
-      return applyProofHeaders(noStoreHtml(renderEnableSplError({ journalUpdate: true }), { status: 410 }), carries);
+      return applyProofHeaders(noStoreHtml(renderEnableSplRetired(), { status: 410 }), carries);
     }
   }
 
@@ -381,7 +382,7 @@ export async function handleEnableSplConfirm(req, env, ctx) {
       service: SPL_HOSTED_SERVICE,
     });
     if (!isSplEntitled(existingEntitlement)) {
-      return noStoreHtml(renderEnableSplError({ journalUpdate: true }), { status: 410 });
+      return noStoreHtml(renderEnableSplRetired(), { status: 410 });
     }
   }
 

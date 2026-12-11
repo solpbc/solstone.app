@@ -2174,6 +2174,36 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.splretired.back": {
+    resourceKey: "m6163636f756e742e656e61626c652e73706c726574697265642e6261636b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.splretired.body": {
+    resourceKey: "m6163636f756e742e656e61626c652e73706c726574697265642e626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.splretired.heading": {
+    resourceKey: "m6163636f756e742e656e61626c652e73706c726574697265642e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.splretired.lead": {
+    resourceKey: "m6163636f756e742e656e61626c652e73706c726574697265642e6c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.splretired.working": {
+    resourceKey: "m6163636f756e742e656e61626c652e73706c726574697265642e776f726b696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.subscriptionisneeded": {
     resourceKey: "m6163636f756e742e656e61626c652e737562736372697074696f6e69736e6565646564",
     formatIntent: "text",
@@ -5335,6 +5365,48 @@ const MESSAGES = {
   },
   "account.services.privatenetwork2": {
     resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b32",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreeanywherebody": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b66726565616e797768657265626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreeanywherehead": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b66726565616e79776865726568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreeblindbody": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b66726565626c696e64626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreebuiltinrow": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b667265656275696c74696e726f77",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreebuiltinrowsignedin": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b667265656275696c74696e726f777369676e6564696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreelead": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b667265656c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.privatenetworkfreeturnonline": {
+    resourceKey: "m6163636f756e742e73657276696365732e707269766174656e6574776f726b667265657475726e6f6e6c696e65",
     formatIntent: "text",
     arguments: [
     ],

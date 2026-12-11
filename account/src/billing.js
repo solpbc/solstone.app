@@ -81,6 +81,7 @@ export async function handleServicesSpl(req, env) {
       renewed: subscriptionRulesOn(env) ? url.searchParams.get('renewed') || '' : '',
     },
     menu,
+    splRetired: splSalesRetired(env),
   }));
 }
 

@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSplRetired (older journal instructions)",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 704,
+  "source_revision": "9ffb807f7f98b67f566eba160ce5d18ea8c0efaa24b50cd54f2f593d2457464c",
+  "risk": "routine",
+  "auto_merge": true
+}
