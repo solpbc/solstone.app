@@ -167,7 +167,7 @@ remote = true
 #   retired non-compromised public keys kept for 31 days after ordinary rotation to verify `prior` during pauses.
 # SPL_SALES_RETIRED — exact string "true" closes new private network purchases, blocks un-entitled legacy
 #   /enable/spl checkout waits, suppresses private network renewal notices, and preserves working legacy homes.
-#   Leave unset until the coordinated cutover.
+SPL_SALES_RETIRED = "true"
 TURNSTILE_SITE_KEY = "0x4AAAAAADPn7-wnLZnFjshK"
 CF_ACCESS_AUD = "a48343311f9157cfb056e5aa70878dc8aab4962769a8e1743486b6a884054104"
 EMAIL_PATH_DISABLED = "false"

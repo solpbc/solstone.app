@@ -141,11 +141,11 @@ describe('static source checks', () => {
     expect(toml).not.toContain(['support', 'worker'].join('-'));
   });
 
-  it('configures SPL_REACH_ISSUE_LIMIT (4/60s) and keeps SPL cutover and pause switches out of [vars]', () => {
+  it('configures SPL_REACH_ISSUE_LIMIT (4/60s) and retires SPL sales while keeping the enrollment pause operator-controlled', () => {
     const toml = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'wrangler.toml'), 'utf8');
     expect(toml).toMatch(/name = "SPL_REACH_ISSUE_LIMIT"[\s\S]*?simple = \{ limit = 4, period = 60 \}/);
-    const varsSection = toml.split('[vars]')[1].split('[[ratelimits]]')[0];
-    expect(varsSection).not.toMatch(/^\s*SPL_SALES_RETIRED\s*=/m);
+    const varsSection = toml.split(/^\[vars\]\s*$/m)[1].split(/^\[/m)[0];
+    expect(varsSection).toMatch(/^SPL_SALES_RETIRED = "true"$/m);
     expect(varsSection).not.toMatch(/^\s*SPL_NEW_HOMES_PAUSED\s*=/m);
   });
 
