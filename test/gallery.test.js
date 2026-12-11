@@ -1,4 +1,4 @@
-// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 30 hosted items and downloads stay noindex with zero external loads.
+// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 31 hosted items and downloads stay noindex with zero external loads.
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
@@ -38,19 +38,19 @@ test("/gallery is indexable, canonical, and linked from sitemap, llms.txt, heade
   }
 });
 
-test("all 23 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
+test("all 24 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
   const cards = [...page.matchAll(/class="gal-card"\s+data-id="(\d+)"/g)].map((m) => m[1]);
-  assert.equal(cards.length, 23, `expected 23 gallery cards, got ${cards.length}`);
+  assert.equal(cards.length, 24, `expected 24 gallery cards, got ${cards.length}`);
 
   const imgs = [...page.matchAll(/<img[^>]+src="(\/gallery\/thumbs\/[^"]+)"/g)].map((m) => m[1]);
-  assert.equal(imgs.length, 23);
+  assert.equal(imgs.length, 24);
   for (const src of imgs) {
     const f = new URL(`public${src}`, root);
     assert.ok(existsSync(f) && statSync(f).size > 0, `missing thumb ${src}`);
   }
 
   const itemLinks = [...page.matchAll(/href="(\/gallery\/items\/[^"]+)"/g)].map((m) => m[1]);
-  assert.ok(itemLinks.length >= 23);
+  assert.ok(itemLinks.length >= 24);
   for (const href of itemLinks) {
     const target = href.endsWith("/") ? `public${href}index.html` : `public${href}`;
     const f = new URL(target, root);
@@ -71,7 +71,7 @@ test("all 23 gallery entries, thumbnails, downloads, and interactive links resol
 
 test("/gallery and every hosted gallery HTML item load nothing from another origin, and every item carries noindex with zero sealed j# links", () => {
   const itemHtmlFiles = walkFiles(new URL("public/gallery/items/", root)).filter((u) => u.pathname.endsWith(".html"));
-  assert.ok(itemHtmlFiles.length >= 29, `expected >=29 item HTML files, got ${itemHtmlFiles.length}`);
+  assert.ok(itemHtmlFiles.length >= 30, `expected >=30 item HTML files, got ${itemHtmlFiles.length}`);
 
   for (const fileUrl of [new URL("public/gallery.html", root), ...itemHtmlFiles]) {
     const html = readFileSync(fileUrl, "utf8");
