@@ -11,7 +11,7 @@ CREATE TABLE IF NOT EXISTS pds_handles (
   skeleton TEXT NOT NULL,
   ticket TEXT UNIQUE,
   write_until INTEGER,
-  write_pending INTEGER NOT NULL DEFAULT 0 CHECK (write_pending IN (0,1)),
+  write_pending INTEGER NOT NULL DEFAULT 0 CHECK (write_pending >= 0),
   state TEXT NOT NULL CHECK (state IN ('submitting','review','approved','pending','publishing','active','parked','retiring')),
   expires_at INTEGER,
   did TEXT,

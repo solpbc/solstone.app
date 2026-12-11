@@ -7,7 +7,7 @@ import { parseHomeReachCaPubkey, readHomeReachAssertion } from './reach.js';
 import { bumpRateBucket, findUniqueSmeBindingAccount, getActiveDeletionForAccount, getEntitlement, getMcpBridgeBinding } from './db.js';
 import { SME_HOSTED_SERVICE, isSmeEntitledToServe } from './sme-entitlement.js';
 import { allocateMcpBridgeLabel, pdsBindingId } from './mcp-bridge.js';
-import { labelRecordsMatch, applyLabelBatch, countZoneRecords, listLabelRecords, readDnsRecordCeiling, solstoneMeDnsReady } from './solstone-me-dns.js';
+import { listZoneRecords, labelRecordsMatch, applyLabelBatch, countZoneRecords, listLabelRecords, readDnsRecordCeiling, solstoneMeDnsReady } from './solstone-me-dns.js';
 import { classify, handlePolicy } from './pds-policy.js';
 import { checkTxt, readPlc, preferredHandle, verifiesControl, PLC_DID } from './pds-proof.js';
 
@@ -165,6 +165,17 @@ export async function decidePdsReview(req, env) {
     if (!row) return fail('attempt_changed');
     return json({ state: await cleanRetiredLabel(env, row.label) ? 'withdrawn' : 'cleanup_pending' });
   }
+  if (body.decision === 'deny') {
+    const pending = await env.DB.prepare(`SELECT account_id,label FROM pds_handles
+      WHERE attempt=? AND ticket=? AND state='review' AND expires_at>? AND ${openAccount}`)
+      .bind(body.attempt,body.ticket,Date.now()).first();
+    if (!pending || !SUPPORT_ID_REGEX.test(body.ticket)) return fail('attempt_changed');
+    const reply = await callSupport(env, {method:'GET',ownerId:pending.account_id,
+      path:'/api/services/tickets/' + encodeURIComponent(body.ticket)});
+    if (reply.classification !== 'success' || reply.data?.request?.id !== body.ticket ||
+        !reply.data.messages.some(m => m.author_kind === 'operator' &&
+          m.content.split('\n').includes('@' + pending.label + suffix + ' ' + body.attempt))) return fail('notice_required');
+  }
   const update = body.decision === 'approve' ? "UPDATE pds_handles SET state='approved',attempt=?" : 'DELETE FROM pds_handles';
   const args = body.decision === 'approve' ? [crypto.randomUUID()] : [];
   const row = await env.DB.prepare(`${update} WHERE attempt=? AND ticket=? AND state='review' AND expires_at>? AND ${openAccount} RETURNING label`)
@@ -200,11 +211,16 @@ async function publish(env, owner, hostname, input) {
     if (problem) return fail(problem);
     const current = await readPlc(did);
     if (!controlled(current) || preferredHandle(current) !== custom) return fail('domain_required');
-    const parked = await db.prepare(`UPDATE pds_handles SET state='parked',attempt=?
-      WHERE attempt=? AND state='active' AND (write_until IS NULL OR write_until<=?) AND ${openAccount} RETURNING attempt`)
-      .bind(crypto.randomUUID(),attempt,Date.now()).first();
-    if (!parked) return fail('attempt_changed');
-    return json({ state:'parked', attempt:parked.attempt, cleanup_pending: !await cleanRetiredLabel(env,label) });
+    const next=crypto.randomUUID();
+    const [parked] = await db.batch([
+      db.prepare(`UPDATE pds_handles SET state='parked',attempt=?
+        WHERE attempt=? AND state='active' AND (write_until IS NULL OR write_until<=?) AND ${openAccount}`)
+        .bind(next,attempt,Date.now()),
+      db.prepare(`UPDATE pds_handles SET state='retiring' WHERE did=? AND state='publishing'
+        AND EXISTS (SELECT 1 FROM pds_handles WHERE attempt=? AND state='parked')`).bind(did,next),
+    ]);
+    if (!parked.meta.changes) return fail('attempt_changed');
+    return json({ state:'parked', attempt:next, cleanup_pending: !await cleanRetiredLabel(env,label) });
   }
   if (['pending','approved'].includes(row.state)) {
     const policy = handlePolicy(env,label);
@@ -221,9 +237,9 @@ async function publish(env, owner, hostname, input) {
   if (preferredHandle(current) !== handle) return json({ state: 'update_required', handle });
   const [old, active] = await db.batch([
     db.prepare(`UPDATE pds_handles SET state='retiring' WHERE account_id=? AND instance_id=? AND state IN ('active','parked') AND attempt!=?
-      AND EXISTS (SELECT 1 FROM pds_handles WHERE attempt=? AND state='publishing' AND did=?) RETURNING label`)
+      AND ${openAccount} AND EXISTS (SELECT 1 FROM pds_handles WHERE attempt=? AND state='publishing' AND did=?) RETURNING label`)
       .bind(accountId, instanceId, attempt, attempt, did),
-    db.prepare("UPDATE pds_handles SET state='active' WHERE attempt=? AND did=? AND state IN ('active','publishing')").bind(attempt, did),
+    db.prepare(`UPDATE pds_handles SET state='active' WHERE attempt=? AND did=? AND state IN ('active','publishing') AND ${openAccount}`).bind(attempt, did),
   ]);
   if (!active.meta.changes) return fail('attempt_changed');
   const previous = old.results[0];
@@ -239,8 +255,19 @@ async function lockDns(db,label,state,attempt) {
 }
 
 async function unlockDns(db,label,until) {
-  await db.prepare('UPDATE pds_handles SET write_until=NULL WHERE label=? AND write_until=?')
-    .bind(label,until).run();
+  await db.prepare(`UPDATE pds_handles SET write_until=CASE WHEN state='retiring' THEN ? ELSE NULL END
+    WHERE label=? AND write_until=?`).bind(Date.now(),label,until).run();
+}
+
+// A lost request and a delayed commit are indistinguishable on the first
+// empty read. Keep the obligation through a full quiet window, then require
+// an independent complete inventory as well as an exact provider lookup.
+// A later orphan is still covered by the permanent non-reuse reservation.
+async function settledAbsent(env,name,pending,now) {
+  if (!pending) return true;
+  if (now < pending+15*MINUTE) return false;
+  const zone=await listZoneRecords(env);
+  return zone.ok && !zone.records.some(record=>record.name===name && record.type==='TXT');
 }
 
 async function ensureTxt(env, row, did, controlled, doc) {
@@ -259,7 +286,7 @@ async function ensureTxt(env, row, did, controlled, doc) {
     if (!list.records.length) {
       // An expired Worker lease is not a negative receipt from the provider.
       // A write with no known result must be reconciled, never blindly repeated.
-      if (lease.write_pending) return 'dns_pending';
+      if (!await settledAbsent(env,name,lease.write_pending,Date.now())) return 'dns_pending';
       const count=await countZoneRecords(env);
       if (!count.ok || count.totalCount+1>readDnsRecordCeiling(env)) return 'dns_capacity';
       const now=Date.now();
@@ -267,18 +294,23 @@ async function ensureTxt(env, row, did, controlled, doc) {
       // Preserve an expiring hold on preflight failures. Make the name
       // permanent in the last transaction before a possible public write.
       const [change] = await db.batch([
-        db.prepare(`UPDATE OR IGNORE pds_handles SET state='publishing', expires_at=NULL, did=?,write_pending=1
+        db.prepare(`UPDATE OR IGNORE pds_handles SET state='publishing', expires_at=NULL, did=?,write_pending=?
           WHERE attempt=? AND state=? AND write_until=? AND (expires_at IS NULL OR expires_at>?) AND ${openAccount}
           AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.did=? AND (h.account_id!=? OR h.instance_id!=?))
           AND NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.account_id=? AND h.instance_id=? AND h.did!=?)
           AND (state!='pending' OR NOT EXISTS (SELECT 1 FROM pds_handles h WHERE h.skeleton=pds_handles.skeleton
             AND h.rowid<pds_handles.rowid AND (h.expires_at IS NULL OR h.expires_at>?)))`)
-          .bind(did, attempt, row.state, until, now, did,accountId,instanceId,accountId,instanceId,did,now),
+          .bind(did, now, attempt, row.state, until, now, did,accountId,instanceId,accountId,instanceId,did,now),
         db.prepare(`INSERT OR IGNORE INTO pds_handle_ledger(label)
-          SELECT label FROM pds_handles WHERE attempt=? AND did=? AND state='publishing' AND write_pending=1`).bind(attempt, did),
+          SELECT label FROM pds_handles WHERE attempt=? AND did=? AND state='publishing' AND write_pending>0`).bind(attempt, did),
       ]);
       if (!change.meta.changes) return 'attempt_changed';
-      await applyLabelBatch(env,{ posts:[{name,type:'TXT',content,ttl:60,comment:marker}] });
+      const post=await applyLabelBatch(env,{ posts:[{name,type:'TXT',content,ttl:60,comment:marker}] },true);
+      if (post.reason==='rejected') {
+        await db.prepare('UPDATE pds_handles SET write_pending=0 WHERE attempt=? AND write_until=?')
+          .bind(attempt,until).run();
+        return 'dns_unavailable';
+      }
       list=await listLabelRecords(env,name);
       if (!list.ok || !list.records.length) return 'dns_pending';
     } else if (!['publishing','active'].includes(row.state)) return 'dns_conflict';
@@ -309,14 +341,14 @@ async function cleanRetiredLabel(env, label) {
   }
 }
 
-async function removeTxt(env,label,did,uncertain) {
+async function removeTxt(env,label,did,uncertain,now=Date.now()) {
   const name = '_atproto.' + label + suffix;
   const before = await listLabelRecords(env, name);
   if (!before.ok) return false;
   const ours = r => r.name === name && r.type === 'TXT' && r.comment === marker && r.content === '"did=' + did + '"';
   const deletes = before.records.filter(ours).map(r => ({ id:r.id }));
   if (uncertain) {
-    if (!deletes.length) return false;
+    if (!deletes.length && !await settledAbsent(env,name,uncertain,now)) return false;
     await env.DB.prepare('UPDATE pds_handles SET write_pending=0 WHERE label=? AND did=?').bind(label,did).run();
   }
   if (deletes.length) await applyLabelBatch(env,{ deletes });
@@ -327,7 +359,7 @@ async function removeTxt(env,label,did,uncertain) {
 
 export async function sweepRetiredHandles(env, records) {
   await env.DB.prepare('DELETE FROM pds_handles WHERE expires_at <= ?').bind(Date.now()).run();
-  const pending = await env.DB.prepare("SELECT label FROM pds_handles WHERE state='retiring' ORDER BY rowid LIMIT 8").all();
+  const pending = await env.DB.prepare("SELECT label FROM pds_handles WHERE state='retiring' AND (write_until IS NULL OR write_until<=?) ORDER BY write_until,rowid LIMIT 8").bind(Date.now()).all();
   let complete = true;
   for (const row of pending.results) if (!await cleanRetiredLabel(env,row.label)) complete = false;
   const deletes = [];
@@ -357,7 +389,7 @@ export async function purgePdsHandles(env, deletion, now) {
   let done = true;
   for (const { label, did, write_until, write_pending } of rows.results) {
     if (write_until > now) { done = false; continue; }
-    if (!await removeTxt(env,label,did,write_pending)) { done = false; continue; }
+    if (!await removeTxt(env,label,did,write_pending,now)) { done = false; continue; }
     await env.DB.prepare('DELETE FROM pds_handles WHERE account_id=? AND label=? AND did=?')
       .bind(deletion.account_id,label,did).run();
   }

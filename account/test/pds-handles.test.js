@@ -386,4 +386,97 @@ describe('independent PDS and TXT names', () => {
     expect(zone.getRecords()).toEqual([]);
     expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
   });
+
+  it('retries a definitive refusal and eventually reconciles a lost request with no commit',async()=>{
+    const {attempt}=await owner.action({action:'reserve',confirm:true,label:'example'});
+    const input={action:'publish',attempt,did,proof:sign(attempt),confirm:true};
+    zone.forceNextBatch({status:403,body:{success:false}});
+    expect((await owner.action(input)).error).toBe('dns_unavailable');
+    expect((await owner.action(input)).state).toBe('update_required');
+    expect((await owner.action({...input,action:'withdraw'})).state).toBe('withdrawn');
+    const next=await owner.action({action:'reserve',confirm:true,label:'sunshine'});
+    zone.forceNextBatch({status:503,body:{success:false}});
+    expect((await owner.action({...input,attempt:next.attempt,proof:sign(next.attempt)})).error).toBe('dns_pending');
+    const deletion={operation_id:'op',account_id:owner.accountId};
+    await env.DB.prepare("INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at) VALUES ('op',?,'purging',0,0)").bind(owner.accountId).run();
+    expect(await purgePdsHandles(env,deletion,Date.now()+14*60000)).toBe(false);
+    expect(await purgePdsHandles(env,deletion,Date.now()+16*60000)).toBe(true);
+    expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
+    zone.addRecord({name:'_atproto.sunshine.solstone.me',type:'TXT',content:'"did='+did+'"',comment:'solstone-pds-v1',ttl:60});
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(zone.getRecords()).toEqual([]);
+  });
+
+  it('keeps a parked assignment if a pending rename completes a stale lookup',async()=>{
+    const live=await activate('sunshine');
+    const {attempt}=await owner.action({action:'reserve',confirm:true,label:'example'});
+    const input={action:'publish',attempt,did,proof:sign(attempt),confirm:true};
+    expect((await owner.action(input)).state).toBe('update_required');
+    doc.alsoKnownAs=['at://example.solstone.me'];
+    const delegate=globalThis.fetch;
+    let reads=0, parked;
+    vi.stubGlobal('fetch',async (url,opts)=>{
+      const result=await delegate(url,opts);
+      if (url==='https://plc.directory/'+did && ++reads===2) {
+        doc.alsoKnownAs=['at://name.example.org'];
+        answers=[{name:'_atproto.name.example.org',type:16,data:'"did='+did+'"'}];
+        parked=await owner.action({...live,action:'park',handle:'name.example.org'});
+      }
+      return result;
+    });
+    const stale=await owner.action({...input,action:'verify'});
+    expect(parked.state).toBe('parked');
+    expect(stale.error).toBe('attempt_changed');
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(zone.getRecords()).toEqual([]);
+    expect((await owner.action({action:'status'})).handles).toMatchObject([{label:'sunshine',state:'parked'}]);
+  });
+
+  it('makes progress beyond a batch of unconfirmed removals',async()=>{
+    for(let i=0;i<9;i++){
+      const label='former'+i;
+      await env.DB.prepare("INSERT INTO pds_handles(label,account_id,instance_id,attempt,policy_version,skeleton,state,did,write_pending) VALUES (?,?,'j',?,'1',?,'retiring',?,?)")
+        .bind(label,owner.accountId,label,label,did,i<8?Date.now():0).run();
+      await env.DB.prepare('INSERT INTO pds_handle_ledger(label) VALUES (?)').bind(label).run();
+    }
+    const outstanding=()=>env.DB.prepare("SELECT label FROM pds_handles WHERE label='former8'").first();
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(await outstanding()).toBeTruthy();
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(await outstanding()).toBeNull();
+  });
+
+  it('requires an operator reply for denial and never grants a claim on appeal or after expiry',async()=>{
+    env.PDS_TEST_LABELS+=',maria,rnaria';
+    await owner.action({action:'reserve',label:'maria',confirm:true});
+    const other=await journal('second@example.org');
+    env.PDS_REVIEWS_ENABLED='true';
+    env.SERVICES_AUTH_TOKEN='synthetic';
+    const ts='2026-12-11T00:00:00.000Z';
+    const messages=[];
+    let tickets=0;
+    env.SUPPORT_WORKER={fetch:async req=>{
+      if(req.url.endsWith('/ack'))return new Response(null,{status:204});
+      if(req.method==='GET') return Response.json({ticket:{id:'case1',subject:'request',status:'open',updated_at:ts},messages});
+      return Response.json({id:'case'+(++tickets),created_at:ts,status:'open'},{status:201,headers:{'Idempotency-Replay':'false'}});
+    }};
+    const request={action:'review',label:'rnaria',confirm:true,explanation:'my name'};
+    const row=await other.action(request);
+    expect(row.ticket).toBe('case1');
+    const decide=async (claim,decision)=>(await decidePdsReview(new Request('https://services.solstone.app/admin/pds/review',{
+      method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({ticket:claim.ticket,attempt:claim.attempt,decision})}),env)).json();
+    const content='@rnaria.solstone.me '+row.attempt;
+    messages.push({author_kind:'human',content,created_at:ts});
+    expect((await decide(row,'deny')).error).toBe('notice_required');
+    messages.push({author_kind:'operator',content,created_at:ts});
+    expect((await decide(row,'deny')).decision).toBe('deny');
+    messages.push({author_kind:'human',content:'appeal',created_at:ts});
+    expect((await decide(row,'approve')).error).toBe('attempt_changed');
+    expect((await other.action({action:'status'})).handles).toEqual([]);
+    const fresh=await other.action(request);
+    expect(fresh.ticket).toBe('case2');
+    await env.DB.prepare('UPDATE pds_handles SET expires_at=1 WHERE attempt=?').bind(fresh.attempt).run();
+    expect((await decide(fresh,'approve')).error).toBe('attempt_changed');
+    expect(zone.getRecords()).toEqual([]);
+  });
 });

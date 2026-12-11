@@ -138,7 +138,7 @@ export async function countZoneRecords(env) {
   }
 }
 
-export async function applyLabelBatch(env, body) {
+export async function applyLabelBatch(env, body, reportRejection = false) {
   const zoneId = env.SOLSTONE_ME_ZONE_ID;
   const token = env.SOLSTONE_ME_DNS_API_TOKEN;
   const url = `${CLOUDFLARE_API_BASE}/zones/${encodeURIComponent(zoneId)}/dns_records/batch`;
@@ -153,6 +153,10 @@ export async function applyLabelBatch(env, body) {
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(DNS_FETCH_TIMEOUT_MS),
     });
+    if (reportRejection && [400,401,403,404,422,429].includes(res.status)) {
+      const rejection = await res.json();
+      if (rejection.success === false) return {ok:false, reason:'rejected'};
+    }
     if (!res.ok) return { ok: false, reason: 'batch_failed' };
     const data = await res.json();
     if (!data || data.success !== true) return { ok: false, reason: 'batch_failed' };
