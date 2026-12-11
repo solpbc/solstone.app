@@ -1,5 +1,5 @@
 mod policy;
-pub use policy::classify;
+pub use policy::{classify, external_domain};
 
 #[cfg(target_arch = "wasm32")]
 mod wasm {
@@ -12,7 +12,7 @@ mod wasm {
         BUFFER.with_borrow_mut(|v| v.as_mut_ptr())
     }
     #[unsafe(no_mangle)]
-    pub extern "C" fn classify(length: usize) -> usize {
+    pub extern "C" fn classify(length: usize, domain: bool) -> usize {
         BUFFER.with_borrow_mut(|buf| {
             if length > 1024 {
                 return 0;
@@ -20,7 +20,12 @@ mod wasm {
             let Ok(input) = std::str::from_utf8(&buf[..length]) else {
                 return 0;
             };
-            let result = super::classify(input).to_string();
+            let result = if domain {
+                serde_json::json!({"domain":super::external_domain(input)})
+            } else {
+                super::classify(input)
+            }
+            .to_string();
             buf[..length].fill(0);
             if result.len() > buf.len() {
                 return 0;

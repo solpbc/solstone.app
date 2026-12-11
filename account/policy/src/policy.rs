@@ -188,3 +188,40 @@ pub fn classify(input: &str) -> Value {
     };
     json!({"state":state,"label":label,"display":display,"skeleton":visual,"version":VERSION})
 }
+
+pub fn external_domain(input: &str) -> Option<String> {
+    use unicode_security::{RestrictionLevel, RestrictionLevelDetection};
+    let allowed = |c| c == '.' || !forbidden(c);
+    if input.len() > 1024 || !input.chars().all(allowed) {
+        return None;
+    }
+    let host = idna::domain_to_ascii_strict(input).ok()?;
+    let (display, ok) = idna::domain_to_unicode(&host);
+    let tld = host.rsplit('.').next()?;
+    if ok.is_err()
+        || host.len() > 244
+        || !host.contains('.')
+        || !display.chars().all(allowed)
+        || host == "solstone.me"
+        || host.ends_with(".solstone.me")
+        || matches!(
+            tld,
+            "local" | "arpa" | "invalid" | "localhost" | "internal" | "example" | "alt" | "onion"
+        )
+        || !tld.as_bytes().first().is_some_and(u8::is_ascii_lowercase)
+        || idna::domain_to_ascii_strict(&display).ok().as_ref() != Some(&host)
+        || display.split('.').any(|label| {
+            !label.check_restriction_level(RestrictionLevel::HighlyRestrictive)
+                || label.chars().any(|c| {
+                    matches!(
+                        unicode_general_category::get_general_category(c),
+                        unicode_general_category::GeneralCategory::OtherSymbol
+                            | unicode_general_category::GeneralCategory::MathSymbol
+                    )
+                })
+        })
+    {
+        return None;
+    }
+    Some(host)
+}

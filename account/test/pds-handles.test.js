@@ -145,6 +145,10 @@ describe('independent PDS and TXT names', () => {
     expect(zone.getRecords()).toHaveLength(0);
     zone.forceNextBatch({status:503,body:{success:false}});
     expect((await owner.action(publish)).error).toBe('dns_pending');
+    expect((await owner.action(publish)).error).toBe('dns_pending');
+    // The provider completes after the response was lost.
+    zone.addRecord({name:'_atproto.sunshine.solstone.me',type:'TXT',content:'"did='+did+'"',comment:'solstone-pds-v1',ttl:60});
+    await env.DB.prepare('UPDATE pds_handles SET write_until=1').run();
     expect((await owner.action(publish)).state).toBe('update_required');
     doc.alsoKnownAs=['at://sunshine.solstone.me'];
     answers = [{type:16},{type:16}];
@@ -188,7 +192,7 @@ describe('independent PDS and TXT names', () => {
 
   it('uses a deliberate, nonrenewable support case for visual collisions, then requires fresh proof',async()=>{
     env.PDS_TEST_LABELS+=',maria,rnaria';
-    await activate('maria');
+    const original=await owner.action({action:'reserve',label:'maria',confirm:true});
     const other=await journal('b@example.org');
     const check={action:'availability',label:'rnaria'};
     expect((await other.action(check)).state).toBe('review_unavailable');
@@ -206,6 +210,8 @@ describe('independent PDS and TXT names', () => {
     expect(keys).toEqual([]);
     const request={...check,action:'review',confirm:true,explanation:'my name'};
     expect((await other.action(request)).error).toBe('review_unconfirmed');
+    const first={action:'publish',attempt:original.attempt,did,proof:sign(original.attempt),confirm:true};
+    expect((await owner.action(first)).state).toBe('update_required');
     const pending=(await other.action({action:'status'})).handles[0];
     const row=await other.action(request);
     expect(row).toMatchObject({state:'review',attempt:pending.attempt,ticket:'ticket1',expires_at:pending.expires_at+172800000-900000});
@@ -217,21 +223,42 @@ describe('independent PDS and TXT names', () => {
     expect((await decision('wrong')).error).toBe('attempt_changed');
     expect((await decision(row.ticket)).decision).toBe('approve');
     expect((await decision(row.ticket,'deny')).error).toBe('attempt_changed');
-    expect((await other.action({action:'publish',attempt:row.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('invalid_proof');
+    expect((await owner.action(first)).state).toBe('update_required');
+    // A different journal cannot reuse this DID. Remove the uncompleted
+    // original association before exercising the second host's own proof.
+    await owner.action({action:'withdraw',attempt:first.attempt,confirm:true});
+    doc.service[0].serviceEndpoint='https://'+other.hostname;
+    expect((await other.action({action:'publish',attempt:row.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('attempt_expired');
+    const approved=(await other.action({action:'status'})).handles[0];
+    expect(approved.attempt).not.toBe(row.attempt);
+    expect((await other.action({action:'publish',attempt:approved.attempt,confirm:true,did,proof:sign(row.attempt)})).error).toBe('invalid_proof');
+    expect((await other.action({action:'publish',attempt:approved.attempt,confirm:true,did,proof:sign(approved.attempt)})).state).toBe('update_required');
     expect(zone.getRecords()).toHaveLength(1);
   });
 
   it('parks only after reciprocal external DNS, fences stale publication and restores to the same DID',async()=>{
     const live=await activate('sunshine');
+    const other=await journal('other@example.org');
+    const lookup=()=>other.action({action:'availability',label:'sunshine'});
+    expect(await lookup()).toEqual({error:'taken'});
+    await env.DB.prepare('DELETE FROM entitlements WHERE account_id=?').bind(owner.accountId).run();
+    expect(await lookup()).toEqual({error:'taken'});
+    expect((await owner.action(live)).error).toBe('needs_subscription');
+    expect(zone.getRecords()).toHaveLength(1);
+    await seedEntitlement({accountId:owner.accountId,service:'sme_hosted'});
     const park={...live,action:'park',handle:'nested.solstone.me'};
     doc.alsoKnownAs=['at://'+park.handle];
     expect((await owner.action(park)).error).toBe('domain_required');
-    park.handle='custom.example.org';
+    park.handle='xn--a.example.org';
+    doc.alsoKnownAs=['at://'+park.handle];
+    expect((await owner.action(park)).error).toBe('domain_required');
+    park.handle='xn--bcher-kva.example.org';
     doc.alsoKnownAs=['at://'+park.handle];
     expect((await owner.action(park)).error).toBe('dns_pending');
     answers=[{name:'_atproto.'+park.handle,type:16,data:'"did='+did+'"'}];
     const parked=await owner.action(park);
     expect(parked.state).toBe('parked');
+    expect(await lookup()).toEqual({error:'taken'});
     expect(parked.attempt).not.toBe(live.attempt);
     expect(zone.getRecords()).toHaveLength(0);
     expect((await owner.action(live)).error).toBe('attempt_expired');
@@ -244,11 +271,15 @@ describe('independent PDS and TXT names', () => {
     await activate('example');
     expect(zone.getRecords().map(r=>r.name)).toEqual(['_atproto.example.solstone.me']);
     expect((await owner.action(restore)).error).toBe('attempt_expired');
+    expect(await lookup()).toEqual({error:'taken'});
     expect((await owner.action({action:'availability',label:'sunshine'})).error).toBe('taken');
   });
 
   it('waits for active writes and confirms authoritative removal before discarding links',async()=>{
     const live=await activate('sunshine');
+    zone.forceNextBatch({status:503,body:{success:false}});
+    expect((await owner.action({action:'withdraw',attempt:live.attempt,confirm:true})).state).toBe('cleanup_pending');
+    expect((await owner.action(live)).error).toBe('attempt_expired');
     const deletion={operation_id:'op',account_id:owner.accountId};
     await env.DB.prepare("INSERT INTO account_deletions(operation_id,account_id,phase,requested_at,cancellation_deadline_at) VALUES ('op',?,'purging',0,0)").bind(owner.accountId).run();
     expect((await owner.action(live)).error).toBe('deletion_in_progress');
@@ -262,5 +293,36 @@ describe('independent PDS and TXT names', () => {
     expect(zone.getRecords()).toHaveLength(0);
     expect(await env.DB.prepare('SELECT * FROM pds_handles').first()).toBeNull();
     expect(await env.DB.prepare('SELECT * FROM pds_handle_ledger').first()).toEqual({label:'sunshine'});
+  });
+
+  it('serializes overlapping DNS writers and never posts from a stale empty lookup',async()=>{
+    const {attempt}=await owner.action({action:'reserve',confirm:true,label:'example'});
+    const publish={action:'publish',attempt,did,proof:sign(attempt),confirm:true};
+    let nested;
+    zone.afterBatchStep(async step=>{
+      if(step==='posts') nested=await owner.action(publish);
+    });
+    expect((await owner.action(publish)).state).toBe('update_required');
+    expect(nested).toEqual({error:'dns_pending'});
+    expect((await owner.action(publish)).state).toBe('update_required');
+    expect(zone.getRecords()).toHaveLength(1);
+  });
+
+  it('requires a matching operator notice on the holder case for complaint withdrawal',async()=>{
+    const {attempt}=await activate('example');
+    env.SERVICES_AUTH_TOKEN='synthetic';
+    env.SUPPORT_WORKER={fetch:async req=>{
+      const id=req.url.split('/').at(-1);
+      const ts='2026-12-11T00:00:00.000Z';
+      const content='@example.solstone.me '+did+' '+attempt;
+      return Response.json({ticket:{id,subject:'notice',status:'open',updated_at:ts},
+        messages:[{content:id==='other'?'unrelated':content,author_kind:id==='owner'?'human':'operator',created_at:ts}]});
+    }};
+    const run=async ticket=>(await decidePdsReview(new Request('https://services.solstone.app/admin/pds/review',{
+      method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({ticket,attempt,did,label:'example',decision:'withdraw'})}),env)).json();
+    for(const ticket of ['other','owner']) expect(await run(ticket)).toEqual({error:'notice_required'});
+    expect((await run('verified')).state).toBe('withdrawn');
+    expect(zone.getRecords()).toHaveLength(0);
+    expect((await owner.action({action:'availability',label:'example'})).error).toBe('taken');
   });
 });

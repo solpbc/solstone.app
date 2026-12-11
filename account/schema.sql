@@ -703,13 +703,13 @@ CREATE TABLE IF NOT EXISTS pds_handles (
   skeleton TEXT NOT NULL,
   ticket TEXT UNIQUE,
   write_until INTEGER,
-  state TEXT NOT NULL CHECK (state IN ('submitting','review','approved','pending','publishing','active','parked')),
+  state TEXT NOT NULL CHECK (state IN ('submitting','review','approved','pending','publishing','active','parked','retiring')),
   expires_at INTEGER,
   did TEXT,
   CHECK ((state IN ('pending','submitting','review','approved') AND expires_at IS NOT NULL AND did IS NULL)
-      OR (state IN ('publishing','active','parked') AND expires_at IS NULL AND did IS NOT NULL))
+      OR (state IN ('publishing','active','parked','retiring') AND expires_at IS NULL AND did IS NOT NULL))
 );
-CREATE UNIQUE INDEX IF NOT EXISTS idx_pds_stage ON pds_handles(account_id) WHERE state NOT IN ('active','parked');
+CREATE UNIQUE INDEX IF NOT EXISTS idx_pds_stage ON pds_handles(account_id) WHERE state NOT IN ('active','parked','retiring');
 CREATE UNIQUE INDEX IF NOT EXISTS idx_pds_assigned ON pds_handles(did) WHERE state IN ('active','parked');
 CREATE UNIQUE INDEX IF NOT EXISTS idx_pds_publication ON pds_handles(did) WHERE state = 'publishing';
 CREATE INDEX IF NOT EXISTS idx_pds_skeleton ON pds_handles(skeleton);
