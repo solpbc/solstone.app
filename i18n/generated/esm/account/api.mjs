@@ -2151,6 +2151,36 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.shared.ack": {
+    resourceKey: "m6163636f756e742e656e61626c652e7368617265642e61636b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.shared.privacy": {
+    resourceKey: "m6163636f756e742e656e61626c652e7368617265642e70726976616379",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.shared.public": {
+    resourceKey: "m6163636f756e742e656e61626c652e7368617265642e7075626c6963",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.shared.reach": {
+    resourceKey: "m6163636f756e742e656e61626c652e7368617265642e7265616368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.shared.relay": {
+    resourceKey: "m6163636f756e742e656e61626c652e7368617265642e72656c6179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.solpbcdeletedanencryptedcopy": {
     resourceKey: "m6163636f756e742e656e61626c652e736f6c70626364656c65746564616e656e63727970746564636f7079",
     formatIntent: "text",

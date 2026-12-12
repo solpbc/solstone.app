@@ -36,8 +36,22 @@ export async function handlePdsAction(req, env) {
     const storage = { accountId, instanceId: pdsBindingId(instanceId) };
     const binding = await getMcpBridgeBinding(env.DB, storage);
     if (input.action === 'status') {
-      const { results } = await env.DB.prepare('SELECT label, attempt, state, expires_at, ticket, did FROM pds_handles WHERE account_id=? AND instance_id=? AND (expires_at IS NULL OR expires_at>?)')
+      const { results } = await env.DB.prepare('SELECT label, attempt, state, expires_at, ticket, did, write_pending, write_until FROM pds_handles WHERE account_id=? AND instance_id=? AND (expires_at IS NULL OR expires_at>?)')
         .bind(accountId, instanceId, Date.now()).all();
+      // A parked name survives a domain switch. Do not report cleanup
+      // complete on an unknown provider result or a writer still in flight.
+      for (const row of results) {
+        if (row.state === 'parked') {
+          row.cleanup_pending = true;
+          if (!row.write_pending && !(row.write_until > Date.now()) && solstoneMeDnsReady(env)) {
+            const records = await listLabelRecords(env, '_atproto.' + row.label + suffix);
+            row.cleanup_pending = !records.ok || records.records.some(r => r.type === 'TXT' &&
+              (r.comment === marker || r.content === '"did=' + row.did + '"'));
+          }
+        }
+        delete row.write_pending;
+        delete row.write_until;
+      }
       return json({ hostname: binding ? binding.label + suffix : null, handles: results });
     }
     if (input.action === 'withdraw') {

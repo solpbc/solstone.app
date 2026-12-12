@@ -225,6 +225,16 @@ account.enable.turningthisoffkeepsaddressturningit = turning this off keeps the 
 account.enable.turnonconfidentialprocessing = turn on confidential processing
 account.enable.turnonencryptedbackup = turn on encrypted backup
 account.enable.turnonprivatenetwork = turn on private network
+account.enable.shared.ack = i understand that the public record of my journal's solstone.me addresses stays public for good.
+
+account.enable.shared.privacy = your journal holds its own TLS key. sol pbc sees that there was an encrypted connection, along with network addresses, timing and volume. details are in the privacy policy.
+
+account.enable.shared.public = your journal's solstone.me addresses are public once issued, and their existence stays public for good, even after you turn them off, cancel, or close your sign-in. turning a capability off in your journal keeps its address reserved so turning it back on returns the same address.
+
+account.enable.shared.reach = gives your journal addresses under solstone.me so your own agents or Atmosphere apps can reach your journal from anywhere, for whichever capabilities you turn on. each keeps its own controls inside your journal.
+
+account.enable.shared.relay = the relay can't read what passes through
+
 account.enable.turnonsolstoneme = turn on { $slot-1 }
 account.enable.whatanagentgets = what an agent gets
 account.enable.whatitdoesforyourjournal = what it does for your journal

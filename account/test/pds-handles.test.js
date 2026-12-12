@@ -262,6 +262,9 @@ describe('independent PDS and TXT names', () => {
     expect(parked.state).toBe('parked');
     expect(await lookup()).toEqual({error:'taken'});
     expect(parked.attempt).not.toBe(live.attempt);
+    const status = await owner.action({action:'status'});
+    expect(status.handles).toMatchObject([{state:'parked', cleanup_pending:false}]);
+    expect(status.handles[0]).not.toHaveProperty('write_until');
     expect(zone.getRecords()).toHaveLength(0);
     expect((await owner.action(live)).error).toBe('attempt_expired');
     answers=undefined;

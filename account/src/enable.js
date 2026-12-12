@@ -1252,6 +1252,11 @@ export async function handleHandoffSpp(req, env) {
   return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
 }
 
+// A consent token can only complete the disclosure the owner actually saw.
+function smeDisclosure(env) {
+  return env.PDS_ENABLED === 'true' ? 'sme-consent-v5-shared' : SME_CONSENT_DISCLOSURE_VERSION;
+}
+
 export async function handleEnableSmeGet(req, env) {
   const url = new URL(req.url);
   const carries = url.searchParams.has('assertion') || url.searchParams.has('ca_pubkey');
@@ -1268,13 +1273,13 @@ export async function handleEnableSmeGet(req, env) {
   const csrf = await csrfToken(env);
   const consentDisclosure = await signConsentDisclosure({
     accountId: session.account_id,
-    baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+    baseVersion: smeDisclosure(env),
     instanceId: instance,
     nonce,
     service: 'sme',
   }, env);
   return applyProofHeaders(
-    noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, consentDisclosure })),
+    noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true', consentDisclosure })),
     carries,
   );
 }
@@ -1326,19 +1331,19 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   // so an owner who consents before subscribing is not asked again afterward.
   const disclosureVersion = await verifyConsentDisclosure(
     singleConsentDisclosureField(form),
-    { accountId, baseVersion: SME_CONSENT_DISCLOSURE_VERSION, instanceId: instance, nonce, service: 'sme' },
+    { accountId, baseVersion: smeDisclosure(env), instanceId: instance, nonce, service: 'sme' },
     env,
   );
   if (!disclosureVersion) {
     const freshToken = await signConsentDisclosure({
       accountId,
-      baseVersion: SME_CONSENT_DISCLOSURE_VERSION,
+      baseVersion: smeDisclosure(env),
       instanceId: instance,
       nonce,
       service: 'sme',
     }, env);
     return applyProofHeaders(
-      noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, consentDisclosure: freshToken }), { status: 400 }),
+      noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true', consentDisclosure: freshToken }), { status: 400 }),
       proof.kind === 'supplied',
     );
   }

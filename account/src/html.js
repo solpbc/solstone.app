@@ -704,7 +704,7 @@ export function smePermanenceParts() {
   ];
 }
 
-export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null, consentDisclosure = '' }) {
+export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '' }) {
   return layout({
     title: t('account.enable.turnonsolstoneme'),
     body: `${brandbar()}
@@ -712,7 +712,27 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null, co
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
 <div class="card">
   ${turnOnCard1()}
+  ${shared ? `<div class="grant">
+    <div class="n">2</div>
+    <div>
+      <div class="gt">${htmlText('account.enable.whatitdoesforyourjournal')}</div>
+      <div class="gd">${htmlText('account.enable.shared.reach')}</div>
+    </div>
+  </div>
   <div class="grant">
+    <div class="n">3</div>
+    <div>
+      <div class="gt">${htmlText('account.enable.shared.relay')}</div>
+      <div class="gd">${htmlText('account.enable.shared.privacy')}</div>
+    </div>
+  </div>
+  <div class="grant">
+    <div class="n">4</div>
+    <div>
+      <div class="gt">${htmlText('account.enable.publicrecordispermanent')}</div>
+      <div class="gd">${htmlText('account.enable.shared.public')}</div>
+    </div>
+  </div>` : `<div class="grant">
     <div class="n">2</div>
     <div>
       <div class="gt">${htmlText('account.enable.whatanagentgets')}</div>
@@ -733,13 +753,13 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, proof = null, co
       ${smePermanenceParts().map((part, i) => `<div class="gd"${i ? ' style="margin-top:8px"' : ''}>${esc(part)}</div>`).join('')}
       <div class="gd" style="margin-top:8px">${htmlText('account.enable.turningthisoffkeepsaddressturningit')}</div>
     </div>
-  </div>
+  </div>`}
   <form method="post" action="/enable/solstone-me/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     <input type="hidden" name="instance" value="${escAttr(instance)}">
     <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
-    ${renderProofInputs(proof)}${ackField(t('account.enable.iunderstandthatpublicrecordthisaddress'))}
+    ${renderProofInputs(proof)}${ackField(shared ? t('account.enable.shared.ack') : t('account.enable.iunderstandthatpublicrecordthisaddress'))}
     <div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
