@@ -198,6 +198,30 @@ export async function decidePdsReview(req, env) {
 }
 
 
+async function confirmsDefault(response, did) {
+  if (response.status !== 200 || !response.body) {
+    await response.body?.cancel();
+    return false;
+  }
+  const reader = response.body.getReader();
+  const bytes = new Uint8Array(512);
+  let size = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) return new TextDecoder().decode(bytes.subarray(0, size)).trim() === did;
+      if (value.byteLength > bytes.byteLength - size) {
+        await reader.cancel();
+        return false;
+      }
+      bytes.set(value, size);
+      size += value.byteLength;
+    }
+  } finally {
+    reader.releaseLock();
+  }
+}
+
 async function publish(env, owner, hostname, input) {
   const { accountId, instanceId } = owner;
   const { did, attempt, proof, action } = input;
@@ -226,7 +250,7 @@ async function publish(env, owner, hostname, input) {
       const response = await fetch('https://' + hostname + '/.well-known/atproto-did', {
         redirect:'error', signal:AbortSignal.timeout(5000),
       });
-      if (response.status !== 200 || (await response.text()).trim() !== did) return fail('dns_pending');
+      if (!await confirmsDefault(response, did)) return fail('dns_pending');
     } else {
       if (classify(custom,true).domain !== custom) return fail('domain_required');
       const problem = await checkTxt(custom, did);

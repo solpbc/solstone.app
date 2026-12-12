@@ -248,6 +248,10 @@ describe('independent PDS and TXT names', () => {
       ? new Response(value) : provider(url,opts));
     expect((await owner.action(park)).error).toBe('dns_pending');
     expect(zone.getRecords()).toHaveLength(1);
+    value=did+' '.repeat(512);
+    expect((await owner.action(park)).error).toBe('dns_pending');
+    expect((await owner.action({action:'status'})).handles[0].state).toBe('active');
+    expect(zone.getRecords()).toHaveLength(1);
     value=did;
     expect((await owner.action(park)).state).toBe('parked');
     expect(zone.getRecords()).toHaveLength(0);
