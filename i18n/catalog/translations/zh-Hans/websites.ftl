@@ -3037,7 +3037,7 @@ site.integrate.srcresourcesrs = src/resources.rs
 
 site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、发生了什么、谁说了某一句，或一个人的名字，或者建议 journal 里的两个人是同一个人。它留在建议里，直到你接受。
 
-site.integrate.suggestions = 建议
+site.integrate.suggestions = 更正建议
 
 site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、交易、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设同样会保持社交媒体和共享记忆处于关闭状态，直到你在自定义或代理应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会得到截图；有转写的连接，只有在你打开消息之后才会得到写下的聊天和电子邮件，并且只有在你打开包含音频之后才会得到音频片段。
 
@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }，{ $slot-2 }（
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = 先创建密钥，再授予它需要的访问权限。在你授予更多之前，新密钥只能使用它自己的笔记。
+site.pageintegrate.createakeythengrantitwhat = 创建密钥，然后授予所需权限。默认情况下，新密钥可以使用自己的笔记、读取卡片文件并建议添加或更新卡片。
 
 site.pageintegrate.default = 默认
 
@@ -4640,3 +4640,21 @@ site.integrate.thunderboltadd = 打开 Settings、Connections、+、MCP server�
 site.integrate.thunderboltjsonintro = 在 { $slot-1 } 桌面端或 { $slot-2 } 上，你也可以在 Settings、Connections、+、MCP server、Advanced (JSON) 中粘贴以下内容，然后点击 Import Servers，并在连接卡片上点击 Authorize（请先生成配对码）：
 site.integrate.thunderboltnotes = 关于 { $slot-1 } 的三点说明：请保持连接名称简短（例如 { $slot-2 }），以免工具名称超出模型限制。{ $slot-1 } 在设置时会默认开启自身的 Saved memories，因此让它“记住这个”会写入 { $slot-1 } 内置记忆，除非你明确要求保存到你的 { $slot-2 } journal，或在 { $slot-1 } 的 Memory 设置中关闭 Saved memories。在 { $slot-1 } 桌面端默认设置下（关闭 Use Cloud Proxy），请求、响应和令牌不会经过 { $slot-1 } 的服务器；通过 { $slot-4 } 使用 { $slot-3 } 本地模式也是如此。开启 Use Cloud Proxy 或在网页端登录 { $slot-1 } Cloud 时，请求、响应和令牌会经过 { $slot-1 } 的服务器。
 site.integrate.listactivitiespagination = 不使用 { $slot-1 } 时，{ $slot-2 } 的每一页都会在活动列表之前返回 { $slot-3 } 和 { $slot-4 }，说明当前页包含多少项活动以及多少个不同的日期；{ $slot-5 } 说明是否可用 { $slot-6 } 读取下一页，仅在还有更多页面时才会将 { $slot-7 } 设为 { $slot-8 }。
+
+site.integrate.tiles = 卡片
+
+site.integrate.tileview = 卡片是 journal 中的一个小视图，你可以在 { $slot-1 } 应用中打开它。journal 只自带一张诊断卡片，默认未固定。
+
+site.integrate.tileupload = 要上传文件，请在 journal 中打开 { $slot-1 }，依次选择{ $slot-2 }添加卡片{ $slot-3 }和{ $slot-4 }选择 .tile 文件{ $slot-5 }。选好文件后，选择{ $slot-6 }添加卡片{ $slot-7 }。
+
+site.integrate.tileask = 试着对已连接的智能体说："用 { $slot-1 } 和 { $slot-2 } 帮我做一张卡片，并排显示我过去两周的睡眠和步数。"这两项技能都已公开（{ $slot-3 }，{ $slot-4 } 许可）。
+
+site.integrate.tileaccess = 默认情况下，每个已连接的智能体都能读取任意卡片的文件，也能建议添加或更新卡片。要为某个连接关闭这两个工具，请在 journal 中打开{ $slot-1 }智能体{ $slot-2 }，关闭该连接的卡片建议。
+
+site.integrate.tilereview = 在{ $slot-1 }卡片{ $slot-2 }中查看建议。你可以忽略建议。只有你能添加或更新卡片，也只有你能在 { $slot-3 } 应用中打开卡片。
+
+site.integrate.readtiles = 列出卡片、查看某张卡片的详情，或读取卡片包中某个文件的部分内容。此工具不会读取卡片保存的数据。
+
+site.integrate.edittile = 建议添加新卡片、复制任意卡片作为建议，或建议更新此连接创建的卡片。
+
+site.integrate.tilesneeded = 已开启卡片建议

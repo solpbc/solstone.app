@@ -2928,7 +2928,7 @@ site.integrate.signin = sign-in
 site.integrate.signinpairingoauthredirects = sign-in: pairing, OAuth, redirects
 site.integrate.sometoolresultsincludealinkto = some tool results include a { $slot-1 } to that place in your journal. your agent can give you that link when it refers to an activity, person, day, calendar event or recording. opening it needs a version of the { $slot-2 } app that supports journal links; an older version may open the app without opening the place. the link gives no permission to read your journal. { $slot-3 } is still what the agent passes to a tool.
 site.integrate.suggestacorrectiontoarecordingwhat = suggest a correction to a recording, what happened, who said a line or a person's name, or suggest that two people in the journal are the same person. it waits in suggestions until you accept it.
-site.integrate.suggestions = suggestions
+site.integrate.suggestions = suggested corrections
 site.integrate.theapprovalformpreselectsallfivekinds = the approval form preselects transcripts, entities and its profile pics, summaries, notes, documents and calendar. it leaves include audio, messages, transactions, screen text, include screenshots, body, cycle and pregnancy, places, photos, social media and shared memories unchecked. the everything preset also leaves social media and shared memories off until you turn them on in custom or in the agents app. existing connections keep their approved kinds until you change them: one with entities keeps profile pics, one with screen text gets screenshots only once you turn on include screenshots, and one with transcripts gets written chats and email only once you turn on messages, and audio clips only once you turn on include audio.
 site.integrate.placeshasthreedetaillevels = places needs your whole journal, and has three detail levels. exact locations, the default when you turn places on, gives coordinates. ~1 km areas gives roughly 1 km grid cells instead of exact coordinates. names only gives place names, area names and times, with no coordinates or grid cells. choose one when you connect an agent, in the agents app, or with { $slot-1 } and { $slot-2 }, { $slot-3 } or { $slot-4 }. a connection that had places before this choice stays at names only until you change it, and places you hid stay out at every level.
 site.integrate.thensignin = then sign in
@@ -3324,7 +3324,7 @@ site.pageintegrate.connectanagenttoyoursolstonejournal = connect an agent to you
 site.pageintegrate.connectitfromthere = connect it from there
 site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (both required)
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
-site.pageintegrate.createakeythengrantitwhat = create a key, then grant it what it needs. a new key can only use its own notes until you grant it more.
+site.pageintegrate.createakeythengrantitwhat = create a key, then grant it what it needs. by default, a new key can use its own notes, read tile files and suggest tiles and updates.
 site.pageintegrate.default = default
 site.pageintegrate.discovery = discovery
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
@@ -3916,3 +3916,21 @@ account.billing.privatenetworksubscription = private network subscription
 account.billing.currentperiodends = billing period end date: { $date }
 account.deletion.pdsretirement = closing your sign-in retires your solstone.me handle for good, even for you, and we can't erase its history from public records or copies others keep.
 account.deletion.pdsremoving = we're still removing your solstone.me handle from DNS.
+
+site.integrate.tiles = tiles
+
+site.integrate.tileview = a tile is a small view of your journal that you open in the { $slot-1 } app. your journal comes with one diagnostic tile, unpinned.
+
+site.integrate.tileupload = to upload a file, open { $slot-1 } in your journal. select { $slot-2 }add tile{ $slot-3 }, then { $slot-4 }choose .tile file{ $slot-5 }. pick the file and select { $slot-6 }add tile{ $slot-7 }.
+
+site.integrate.tileask = try asking a connected agent, "use { $slot-1 } and { $slot-2 } to make me a tile showing my sleep and steps side by side for the past two weeks." both skills are public ({ $slot-3 }, { $slot-4 } license).
+
+site.integrate.tileaccess = by default, each connected agent can read the files in any tile and suggest tiles and updates. to turn off both tools for a connection, open { $slot-1 }agents{ $slot-2 } in your journal and turn off tile suggestions for that connection.
+
+site.integrate.tilereview = review suggestions in { $slot-1 }tiles{ $slot-2 }. you can dismiss them. only you can add or update a tile, and only you can open it in the { $slot-3 } app.
+
+site.integrate.readtiles = list tiles, inspect a tile or read part of a file in its package. this tool doesn't read the tile's saved data.
+
+site.integrate.edittile = suggest a new tile, copy any tile into a suggestion or suggest an update to a tile this connection made.
+
+site.integrate.tilesneeded = tile suggestions on

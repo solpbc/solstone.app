@@ -8910,6 +8910,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.edittile": {
+    resourceKey: "m736974652e696e746567726174652e6564697474696c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.entitytakesadisplaynameanentityreference": {
     resourceKey: "m736974652e696e746567726174652e656e7469747974616b657361646973706c61796e616d65616e656e746974797265666572656e6365",
     formatIntent: "text",
@@ -9126,6 +9132,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.readtiles": {
+    resourceKey: "m736974652e696e746567726174652e7265616474696c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.readwhatthejournalhasnotedabout": {
     resourceKey: "m736974652e696e746567726174652e72656164776861747468656a6f75726e616c6861736e6f74656461626f7574",
     formatIntent: "text",
@@ -9272,6 +9284,48 @@ const MESSAGES = {
   },
   "site.integrate.thunderboltnotes": {
     resourceKey: "m736974652e696e746567726174652e7468756e646572626f6c746e6f746573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tileaccess": {
+    resourceKey: "m736974652e696e746567726174652e74696c65616363657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tileask": {
+    resourceKey: "m736974652e696e746567726174652e74696c6561736b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tilereview": {
+    resourceKey: "m736974652e696e746567726174652e74696c65726576696577",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tiles": {
+    resourceKey: "m736974652e696e746567726174652e74696c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tilesneeded": {
+    resourceKey: "m736974652e696e746567726174652e74696c65736e6565646564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tileupload": {
+    resourceKey: "m736974652e696e746567726174652e74696c6575706c6f6164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.tileview": {
+    resourceKey: "m736974652e696e746567726174652e74696c6576696577",
     formatIntent: "text",
     arguments: [
     ],

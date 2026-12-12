@@ -129,6 +129,7 @@
                     <a href="#glance">at a glance</a>
                     <a href="#connect">connect an agent</a>
                     <a href="#control">what you control</a>
+                    <a href="#tiles">tiles</a>
                     <a href="#tools">tools</a>
                     <a href="#build">build an integration</a>
                     <a href="#limits">limits</a>
@@ -203,8 +204,15 @@
                         <p class="small" style="margin-top:12px">cycle and pregnancy entries (menstrual cycle, fertility, pregnancy and related logs from Garmin or Apple Health) stay withheld under a plain body grant. they need body and its cycle and pregnancy option, granted as <code>womens_health</code>. existing body connections keep them withheld until you turn that option on.</p>
                         <p class="small" style="margin-top:12px">workout start and end coordinates imported from Garmin follow the connection's places detail level: exact locations shares exact coordinates, ~1 km areas shares roughly 1 km grid cells, and names only or no places leaves coordinates out while keeping workout names, place names and exercise stats.</p>
 
-                        <h3>suggestions</h3>
+                        <h3>suggested corrections</h3>
                         <p class="small">your agent can suggest a correction when you tell it something is wrong, when it did the work itself, or when you ask it to look. the suggestion names the agent and waits in your journal's suggestions. you can accept it, edit what happened or a name before accepting, or dismiss it. accepting uses the same correction you can make yourself, with undo. when your agent suggests that two people are the same person, you choose which name to keep. accepting the suggestion merges the two people. a merge can't be undone. you can turn suggestions off for an agent in the agents app; suggestions already waiting stay there for you to review.</p>
+
+                        <h3 id="tiles">tiles</h3>
+                        <p class="small">a tile is a small view of your journal that you open in the solstone app. your journal comes with one diagnostic tile, unpinned.</p>
+                        <p class="small" style="margin-top:12px">to upload a file, open <code>/app/tiles/</code> in your journal. select <strong>add tile</strong>, then <strong>choose .tile file</strong>. pick the file and select <strong>add tile</strong>.</p>
+                        <p class="small" style="margin-top:12px">try asking a connected agent, "use <a href="https://github.com/solpbc/web-tiles-skill/tree/v0.1.0">solpbc/web-tiles-skill</a> and <a href="https://github.com/solpbc/solstone-tiles-skill/tree/v0.1.0">solpbc/solstone-tiles-skill</a> to make me a tile showing my sleep and steps side by side for the past two weeks." both skills are public (v0.1.0, MIT license).</p>
+                        <p class="small" style="margin-top:12px">by default, each connected agent can read the files in any tile and suggest tiles and updates. to turn off both tools for a connection, open <strong>agents</strong> in your journal and turn off tile suggestions for that connection.</p>
+                        <p class="small" style="margin-top:12px">review suggestions in <strong>tiles</strong>. you can dismiss them. only you can add or update a tile, and only you can open it in the solstone app.</p>
 
                         <h3>how a grant shapes what the agent sees</h3>
                         <ul class="small" style="margin:10px 0 0 1.2rem">
@@ -247,6 +255,8 @@
                             <tr><td><code>get_week</code></td><td>read a week, or a date range of up to 366 days as one row per day. a week is drawn from activities, even without a generated reflection. memories are derived from activities; quotes, when available, are the owner's words. a week lists some of its activities; <code>list_activities</code> has them all.</td><td>your whole journal, with transcripts and summaries, or shared memories for what others shared with you</td><td><code>week</code> (any day in it, <code>YYYYMMDD</code> or <code>YYYY-MM-DD</code>; the current week when omitted) / <code>day_from</code> / <code>day_to</code>, <code>cursor</code>, <code>include</code>, <code>compact</code></td></tr>
                             <tr><td><code>save_memory</code></td><td>save a note of the agent's own, up to 32 KB. give it a reusable key, and a newer note with the same key replaces the earlier one in recall without deleting it. retrying with the same <code>operation_id</code>, content and key saves it once.</td><td>nothing</td><td><code>content</code>, <code>operation_id</code> (both required), <code>key</code></td></tr>
                             <tr><td><code>suggest_correction</code></td><td>suggest a correction to a recording, what happened, who said a line or a person's name, or suggest that two people in the journal are the same person. it waits in suggestions until you accept it.</td><td>the target must be something this connection may see</td><td><code>kind</code>, <code>target</code>, <code>value</code>, <code>basis</code>, <code>reason</code>, <code>operation_id</code> (all required)</td></tr>
+                            <tr><td><code>read_tiles</code></td><td>list tiles, inspect a tile or read part of a file in its package. this tool doesn't read the tile's saved data.</td><td><a href="#tiles">tile suggestions on</a></td><td><code>tile_id</code>, <code>origin</code>, <code>state</code>, <code>version</code>, <code>path</code>, <code>start_line</code>, <code>line_count</code>, <code>offset</code>, <code>max_bytes</code>, <code>encoding</code></td></tr>
+                            <tr><td><code>edit_tile</code></td><td>suggest a new tile, copy any tile into a suggestion or suggest an update to a tile this connection made.</td><td><a href="#tiles">tile suggestions on</a></td><td><code>tile_id</code>, <code>base_manifest_cid</code>, <code>fork_from</code>, <code>operation_id</code>, <code>resources</code>, <code>delete_paths</code>, <code>patches</code>, <code>manifest</code>, <code>car_base64</code>, <code>dry_run</code></td></tr>
                             <tr><td><code>recall_memory</code></td><td>read back this connection's own notes: the latest of each key, unless it asks for earlier versions too. leave out the query to browse.</td><td>nothing</td><td><code>query</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>continuation</code>, <code>limit</code> 1–20, <code>key</code>, <code>include_superseded</code></td></tr>
                         </table>
                         <p class="small" style="margin-top:12px">when search or a list returns <code>next_cursor</code>, pass it back as <code>cursor</code> with the same filters to continue. the <code>reference</code> a list gives for a segment, an activity or an entity is a short name that stays the same across calls, journal restarts and grant changes, so an agent can keep it. every read checks again what the connection may see. cursors, <code>span_reference</code> and search references belong to that connection and stop working after a journal restart or grant change; list or search again for a new one. entity descriptions carry <code>description_truncated: true</code> when shortened.</p>
@@ -381,7 +391,7 @@
                         <h2 id="h-build">build an integration</h2>
 
                         <h3>a script on the journal's computer: use a key</h3>
-                        <p class="small">create a key, then grant it what it needs. a new key can only use its own notes until you grant it more.</p>
+                        <p class="small">create a key, then grant it what it needs. by default, a new key can use its own notes, read tile files and suggest tiles and updates.</p>
 <pre>solstone journal mcp token create --label my-script
 solstone journal mcp permission set --token my-script --category transcripts --category entities
 # or: transcripts from one facet only

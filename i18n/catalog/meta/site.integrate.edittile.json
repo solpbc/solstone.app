@@ -1,0 +1,16 @@
+{
+  "description": "Journal tiles on the integration guide. Match the journal’s tiles and agents controls.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 650,
+  "source_revision": "d663d4ac532ddd1a63afebd8263a5cd55490cc72bdc387bd975f30cfafd1e783",
+  "risk": "routine",
+  "auto_merge": true
+}

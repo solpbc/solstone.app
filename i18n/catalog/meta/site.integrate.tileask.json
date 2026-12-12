@@ -1,0 +1,38 @@
+{
+  "description": "Journal tiles on the integration guide. Match the journal’s tiles and agents controls.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 650,
+  "source_revision": "a35bda24093d07245ed8080fbd0c97ab1ec9ed9dd733e8aaaca6856dda674f2f",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<a href=\"https://github.com/solpbc/web-tiles-skill/tree/v0.1.0\">solpbc/web-tiles-skill</a>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<a href=\"https://github.com/solpbc/solstone-tiles-skill/tree/v0.1.0\">solpbc/solstone-tiles-skill</a>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "mark-word",
+      "value": "v0.1.0"
+    },
+    {
+      "name": "slot-4",
+      "kind": "mark-word",
+      "value": "MIT"
+    }
+  ]
+}

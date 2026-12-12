@@ -51370,6 +51370,18 @@
       "selector": null
     },
     {
+      "id": "site.integrate.edittile",
+      "resource": "m736974652e696e746567726174652e6564697474696c65",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.integrate.entitytakesadisplaynameanentityreference",
       "resource": "m736974652e696e746567726174652e656e7469747974616b657361646973706c61796e616d65616e656e746974797265666572656e6365",
       "namespace": "site.integrate",
@@ -53035,6 +53047,18 @@
       "selector": null
     },
     {
+      "id": "site.integrate.readtiles",
+      "resource": "m736974652e696e746567726174652e7265616474696c6573",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.integrate.readwhatthejournalhasnotedabout",
       "resource": "m736974652e696e746567726174652e72656164776861747468656a6f75726e616c6861736e6f74656461626f7574",
       "namespace": "site.integrate",
@@ -54020,6 +54044,180 @@
           "name": "slot-4",
           "kind": "mark-word",
           "value": "solstone.me"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tileaccess",
+      "resource": "m736974652e696e746567726174652e74696c65616363657373",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tileask",
+      "resource": "m736974652e696e746567726174652e74696c6561736b",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"https://github.com/solpbc/web-tiles-skill/tree/v0.1.0\">solpbc/web-tiles-skill</a>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<a href=\"https://github.com/solpbc/solstone-tiles-skill/tree/v0.1.0\">solpbc/solstone-tiles-skill</a>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "v0.1.0"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "MIT"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tilereview",
+      "resource": "m736974652e696e746567726174652e74696c65726576696577",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tiles",
+      "resource": "m736974652e696e746567726174652e74696c6573",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tilesneeded",
+      "resource": "m736974652e696e746567726174652e74696c65736e6565646564",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tileupload",
+      "resource": "m736974652e696e746567726174652e74696c6575706c6f6164",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>/app/tiles/</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.tileview",
+      "resource": "m736974652e696e746567726174652e74696c6576696577",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
         }
       ],
       "selector": null

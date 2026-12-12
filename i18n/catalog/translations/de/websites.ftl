@@ -2844,7 +2844,7 @@ site.integrate.sometoolresultsincludealinkto = manche Werkzeugergebnisse enthalt
 
 site.integrate.suggestacorrectiontoarecordingwhat = schlage eine Korrektur zu einer Aufnahme vor: was geschehen ist, wer etwas gesagt hat oder wie eine Person heißt. du kannst auch vorschlagen, dass zwei Personen im Journal dieselbe Person sind. der Vorschlag bleibt unter den Vorschlägen, bis du ihn annimmst.
 
-site.integrate.suggestions = Vorschläge
+site.integrate.suggestions = vorgeschlagene Korrekturen
 
 site.integrate.theapprovalformpreselectsallfivekinds = im Freigabeformular sind Transkripte, Entitäten samt Profilfotos, Zusammenfassungen, Notizen, Dokumente und Kalender vorausgewählt. Audio einschließen, Nachrichten, Transaktionen, Bildschirmtext, Bildschirmfotos einschließen, Körper, Zyklus und Schwangerschaft, Orte, Fotos, soziale Medien und geteilte Erinnerungen bleiben abgewählt. auch die Auswahl alles lässt soziale Medien und geteilte Erinnerungen aus, bis du sie unter benutzerdefiniert oder in der Agenten-App einschaltest. bestehende Verbindungen behalten ihre freigegebenen Arten, bis du sie änderst. mit Entitäten bleiben Profilfotos freigegeben. mit Bildschirmtext kommen Bildschirmfotos erst hinzu, wenn du Bildschirmfotos einschließen aktivierst. mit Transkripten kommen geschriebene Chats und E-Mails erst hinzu, wenn du Nachrichten aktivierst, und Audioclips erst, wenn du Audio einschließen aktivierst.
 
@@ -3626,7 +3626,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (be
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = erstelle einen Schlüssel und gewähre ihm dann, was er braucht. ein neuer Schlüssel kann nur seine eigenen Notizen verwenden, bis du ihm mehr gewährst.
+site.pageintegrate.createakeythengrantitwhat = erstelle einen Schlüssel und gib ihm die nötigen Berechtigungen. ein neuer Schlüssel kann standardmäßig seine eigenen Notizen nutzen, Kacheldateien lesen und Kacheln und Updates vorschlagen.
 
 site.pageintegrate.default = Standard
 
@@ -4640,3 +4640,21 @@ site.integrate.thunderboltadd = öffne Settings, Connections, +, MCP server mit 
 site.integrate.thunderboltjsonintro = in { $slot-1 } für den Desktop oder auf { $slot-2 } kannst du dies auch unter Settings, Connections, +, MCP server, Advanced (JSON) einfügen und dann auf der Verbindungskarte auf Import Servers und Authorize klicken (erstelle zuerst den Kopplungscode):
 site.integrate.thunderboltnotes = drei Hinweise für { $slot-1 }: halte den Verbindungsnamen kurz (etwa { $slot-2 }), damit Werkzeugnamen innerhalb der Modellgrenzen bleiben. { $slot-1 } schaltet bei der Einrichtung seine eigenen Saved memories ein; wenn du es bittest, sich etwas zu merken, schreibt es in den eingebauten Speicher von { $slot-1 }, außer du bittest darum, es in deinem { $slot-2 }-Journal zu speichern, oder schaltest Saved memories in den Memory-Einstellungen von { $slot-1 } aus. mit den Standard-Desktop-Einstellungen von { $slot-1 } (Use Cloud Proxy aus) laufen Anfragen, Antworten und Token nicht über den Server von { $slot-1 }; dasselbe gilt für den lokalen Modus von { $slot-3 } über { $slot-4 }. wenn Use Cloud Proxy eingeschaltet ist oder du im Web bei { $slot-1 } Cloud angemeldet bist, laufen Anfragen, Antworten und Token über den Server von { $slot-1 }.
 site.integrate.listactivitiespagination = ohne { $slot-1 } liefert jede Seite von { $slot-2 } vor der Aktivitätenliste { $slot-3 } und { $slot-4 }, also wie viele Aktivitäten und verschiedene Tage sie enthält; { $slot-5 } sagt, ob { $slot-6 } eine weitere Seite liest, und { $slot-7 } wird nur auf { $slot-8 } gesetzt, wenn weitere Seiten übrig sind.
+
+site.integrate.tiles = Kacheln
+
+site.integrate.tileview = eine Kachel ist eine kleine Ansicht deines Journals, die du in der { $slot-1 } App öffnest. dein Journal enthält eine einzelne Diagnosekachel. sie ist nicht angeheftet.
+
+site.integrate.tileupload = zum Hochladen öffne { $slot-1 } in deinem Journal. wähle { $slot-2 }Kachel hinzufügen{ $slot-3 } und dann { $slot-4 }.tile-Datei wählen{ $slot-5 }. wähle die Datei aus und dann { $slot-6 }Kachel hinzufügen{ $slot-7 }.
+
+site.integrate.tileask = bitte einen verbundenen Agenten zum Beispiel darum: "nutze { $slot-1 } und { $slot-2 } und erstelle mir eine Kachel, die meinen Schlaf und meine Schritte der letzten zwei Wochen nebeneinander zeigt." beide Skills sind öffentlich ({ $slot-3 }, { $slot-4 }-Lizenz).
+
+site.integrate.tileaccess = standardmäßig kann jeder verbundene Agent die Dateien jeder Kachel lesen und Kacheln und Updates vorschlagen. um beide Werkzeuge für eine Verbindung abzuschalten, öffne { $slot-1 }Agenten{ $slot-2 } in deinem Journal und deaktiviere die Kachelvorschläge für diese Verbindung.
+
+site.integrate.tilereview = unter { $slot-1 }Kacheln{ $slot-2 } kannst du Vorschläge prüfen und verwerfen. nur du kannst eine Kachel hinzufügen, aktualisieren oder in der { $slot-3 } App öffnen.
+
+site.integrate.readtiles = Kacheln auflisten, eine Kachel untersuchen oder einen Teil einer Datei aus ihrem Paket lesen. das Werkzeug liest keine von der Kachel gespeicherten Daten.
+
+site.integrate.edittile = eine neue Kachel vorschlagen, eine beliebige Kachel als Vorschlag kopieren oder ein Update für eine über diese Verbindung erstellte Kachel vorschlagen.
+
+site.integrate.tilesneeded = Kachelvorschläge aktiviert
