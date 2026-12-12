@@ -3361,7 +3361,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = 下载之前
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = 选择 { $slot-1 }在 { $slot-2 } 应用里继续{ $slot-3 }。配对链接已经填好。如果你需要这个应用，窗口会显示到哪里获取。安装它，然后回到 journal 窗口继续。
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = 按照 { $slot-1 } 应用里的来源步骤做，然后选择 { $slot-2 }打开你的 journal{ $slot-3 }。你的浏览器会打开你的 journal 的主页。
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = 按照 { $slot-1 } 应用里的来源步骤做，然后选择 { $slot-2 }打开你的 journal{ $slot-3 }。
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = 本机思考需要兼容的 GPU。在 arm64 PC 上，还没有在 GPU 上测试过。你可以选择另一种思考方式，或以后再设置。
 
@@ -3401,7 +3401,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = 下载独立的 { $slot-
 
 site.pagedownloadmac.experiences = 经历
 
-site.pagedownloadmac.installbothappsthenopeneitherone = 安装两个应用，再打开其中一个。首次设置会引导你选择 journal 的文件夹、永久标记和思考方式，然后问你想分享哪些内容。麦克风和屏幕来源默认关闭，直到你主动打开。完成后，浏览器会打开你的 journal。
+site.pagedownloadmac.installbothappsthenopeneitherone = 安装两个应用，再打开其中一个。首次设置会引导你选择 journal 的文件夹、永久标记和思考方式，然后问你想分享哪些内容。麦克风和屏幕来源默认关闭，直到你主动打开。完成后，你的 journal 会打开。
 
 site.pagedownloadmac.justoneofthem = 只要其中一个
 
@@ -3929,7 +3929,7 @@ site.pageinstall.addthedesktopapp = 添加桌面应用
 
 site.pageinstall.addyourjournaltoyouragentwith = 用智能体应用为它显示的那一行，把你的 journal 添加到你的智能体。在每台电脑上，那一行都把你的智能体指向 { $slot-1 }。
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = 连接之后，在 { $slot-3 } 应用里选择 { $slot-1 }打开你的 journal{ $slot-2 }。你的浏览器会打开你的 journal 的主页。
+site.pageinstall.afterconnectingchooseopenyourjournalin = 连接之后，在 { $slot-3 } 应用里选择 { $slot-1 }打开你的 journal{ $slot-2 }。
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = 更新之后，重新打开你的 journal，并在它的状态详细信息里检查版本。
 
@@ -4047,7 +4047,7 @@ site.pageinstall.nogoogleplaygetitfromus = 没有 { $slot-1 }？从我们这里�
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }在 mac 上或在 { $slot-2 } 上，使用 { $slot-3 } 时{ $slot-4 }，这一行是：
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = 一旦 { $slot-1 } 应用连上，就在浏览器里打开你的 journal。
+site.pageinstall.oncethesolstoneappconnectsopenyour = 一旦 { $slot-1 } 应用连上，选择“打开你的 journal”。
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = 一次设置即可完成两个应用的配置。
 
@@ -4121,7 +4121,7 @@ site.pageinstall.updatingyourjournal = 更新你的 journal
 
 site.pageinstall.whatyourdevicewillask = 你的设备会问什么
 
-site.pageinstall.whatyousharegoesintoyourjournal = 你分享的内容会陆续进入你的 journal。在浏览器里打开它，阅读你的这一天。随着你的 journal 处理进来的内容，转写会补上；如果在第 3 步设置了模型，其中的人和你的会议也会补上。
+site.pageinstall.whatyousharegoesintoyourjournal = 你分享的内容会陆续进入你的 journal。打开它，阅读你的这一天。随着你的 journal 处理进来的内容，转写会补上；如果在第 3 步设置了模型，其中的人和你的会议也会补上。
 
 site.pageinstall.whatyousharewiththesolstoneapp = 你分享给 { $slot-1 } 应用的内容会进入你的 journal，在你拥有的一台电脑上。你可以从任意一个开始：设置你的 journal，或添加 { $slot-2 } 应用，以后再把两者连起来。
 

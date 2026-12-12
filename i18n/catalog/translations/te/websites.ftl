@@ -3361,7 +3361,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = డౌన్‌లోడ్ 
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = { $slot-1 }{ $slot-2 } యాప్‌లో కొనసాగించండి{ $slot-3 } ఎంచుకోండి. పెయిరింగ్ లింక్ ముందే నింపి ఉంటుంది. యాప్ కావాలంటే, దాన్ని ఎక్కడ పొందాలో విండో చూపిస్తుంది. దాన్ని ఇన్‌స్టాల్ చేసి, జర్నల్ విండోకు తిరిగి వెళ్లి కొనసాగించండి.
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } యాప్‌లో మూలాలను సెటప్ చేసే దశలను అనుసరించండి, తర్వాత { $slot-2 }మీ జర్నల్‌ను తెరవండి{ $slot-3 } ఎంచుకోండి. మీ బ్రౌజర్ మీ జర్నల్ హోమ్ పేజీలో తెరుచుకుంటుంది.
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } యాప్‌లో మూలాలను సెటప్ చేసే దశలను అనుసరించండి, తర్వాత { $slot-2 }మీ జర్నల్‌ను తెరవండి{ $slot-3 } ఎంచుకోండి.
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = లోకల్ ఆలోచనకు అనుకూలమైన GPU కావాలి. arm64 PCలపై, అది GPUపై పరీక్షించబడలేదు. మీరు మరో ఆలోచన విధానాన్ని ఎంచుకోవచ్చు, లేదా తర్వాత సెటప్ చేయవచ్చు.
 
@@ -3401,7 +3401,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = విడిగా ఉ�
 
 site.pagedownloadmac.experiences = అనుభవిస్తుంది
 
-site.pagedownloadmac.installbothappsthenopeneitherone = రెండు యాప్‌లను ఇన్‌స్టాల్ చేసి, ఏదైనా ఒకదాన్ని తెరవండి. సెటప్‌లో మీ జర్నల్ ఫోల్డర్, శాశ్వత మార్క్, ఆలోచన ఎలా జరగాలో ఎంచుకుంటారు, తర్వాత మీరు ఏమి పంచుకోవాలనుకుంటున్నారో అడుగుతుంది. మీరు ఆన్ చేసే వరకు మీ మైక్రోఫోన్ మరియు స్క్రీన్ ఆఫ్‌లో ఉంటాయి. చివర్లో మీ జర్నల్ మీ బ్రౌజర్‌లో తెరుచుకుంటుంది.
+site.pagedownloadmac.installbothappsthenopeneitherone = రెండు యాప్‌లను ఇన్‌స్టాల్ చేసి, ఏదైనా ఒకదాన్ని తెరవండి. సెటప్‌లో మీ జర్నల్ ఫోల్డర్, శాశ్వత మార్క్, ఆలోచన ఎలా జరగాలో ఎంచుకుంటారు, తర్వాత మీరు ఏమి పంచుకోవాలనుకుంటున్నారో అడుగుతుంది. మీరు ఆన్ చేసే వరకు మీ మైక్రోఫోన్ మరియు స్క్రీన్ ఆఫ్‌లో ఉంటాయి. చివర్లో మీ జర్నల్ తెరుచుకుంటుంది.
 
 site.pagedownloadmac.justoneofthem = వాటిలో ఒకటి మాత్రమే
 
@@ -3929,7 +3929,7 @@ site.pageinstall.addthedesktopapp = డెస్క్‌టాప్ యాప�
 
 site.pageinstall.addyourjournaltoyouragentwith = ఏజెంట్‌ల యాప్ దాని కోసం చూపించే లైన్‌తో మీ జర్నల్‌ను మీ ఏజెంట్‌కు జోడించండి. ప్రతి కంప్యూటర్‌లో, ఆ కమాండ్ మీ ఏజెంట్‌ను { $slot-1 } చిరునామాకు మళ్లిస్తుంది.
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = కనెక్ట్ అయిన తర్వాత, { $slot-3 } యాప్‌లో { $slot-1 }మీ జర్నల్‌ను తెరవండి{ $slot-2 } ఎంచుకోండి. మీ బ్రౌజర్ మీ జర్నల్ హోమ్ పేజీలో తెరుచుకుంటుంది.
+site.pageinstall.afterconnectingchooseopenyourjournalin = కనెక్ట్ అయిన తర్వాత, { $slot-3 } యాప్‌లో { $slot-1 }మీ జర్నల్‌ను తెరవండి{ $slot-2 } ఎంచుకోండి.
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = అప్‌డేట్ చేసిన తర్వాత, మీ జర్నల్‌ను మళ్ళీ తెరిచి, దాని స్థితి వివరాల్లో వెర్షన్‌ను సరిచూడండి.
 
@@ -4047,7 +4047,7 @@ site.pageinstall.nogoogleplaygetitfromus = { $slot-1 } లేదా? మా ద�
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }mac పై లేదా { $slot-2 } పై, { $slot-3 } తో{ $slot-4 }, లైన్ ఇది:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } యాప్ కనెక్ట్ అయిన తర్వాత, మీ జర్నల్‌ను మీ బ్రౌజర్‌లో తెరవండి.
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } యాప్ కనెక్ట్ అయిన తర్వాత, "మీ జర్నల్‌ను తెరవండి" ఎంచుకోండి.
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = రెండు యాప్‌లనూ ఒకే సెటప్‌లో సిద్ధం చేసుకోవచ్చు.
 
@@ -4121,7 +4121,7 @@ site.pageinstall.updatingyourjournal = మీ జర్నల్‌ను అప
 
 site.pageinstall.whatyourdevicewillask = మీ పరికరం ఏమి అడుగుతుంది
 
-site.pageinstall.whatyousharegoesintoyourjournal = మీరు పంచుకున్నది మీరు కొనసాగుతుండగా మీ జర్నల్‌లోకి వెళ్తుంది. మీ రోజును చదవడానికి దాన్ని మీ బ్రౌజర్‌లో తెరవండి. మీ జర్నల్ అందిన సమాచారాన్ని ప్రాసెస్ చేసేకొద్దీ ట్రాన్స్క్రిప్ట్‌లు సిద్ధమవుతాయి. 3వ దశలో మోడల్‌ను సెటప్ చేసి ఉంటే, ట్రాన్స్క్రిప్ట్‌లలోని వ్యక్తులు, మీ సమావేశాలు కూడా కనిపిస్తాయి.
+site.pageinstall.whatyousharegoesintoyourjournal = మీరు పంచుకున్నది మీరు కొనసాగుతుండగా మీ జర్నల్‌లోకి వెళ్తుంది. మీ రోజును చదవడానికి దాన్ని తెరవండి. మీ జర్నల్ అందిన సమాచారాన్ని ప్రాసెస్ చేసేకొద్దీ ట్రాన్స్క్రిప్ట్‌లు సిద్ధమవుతాయి. 3వ దశలో మోడల్‌ను సెటప్ చేసి ఉంటే, ట్రాన్స్క్రిప్ట్‌లలోని వ్యక్తులు, మీ సమావేశాలు కూడా కనిపిస్తాయి.
 
 site.pageinstall.whatyousharewiththesolstoneapp = మీరు { $slot-1 } యాప్‌తో పంచుకున్నది మీ జర్నల్‌లోకి వెళ్తుంది, మీ సొంత కంప్యూటర్‌లో. మీరు దేనితోనైనా ప్రారంభించవచ్చు: మీ జర్నల్‌ను సెటప్ చేయండి, లేదా { $slot-2 } యాప్‌ను జోడించి రెండింటినీ తర్వాత కనెక్ట్ చేయండి.
 

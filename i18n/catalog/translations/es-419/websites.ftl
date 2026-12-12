@@ -2934,7 +2934,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = antes de descargar
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = elige { $slot-1 }continuar en la app de { $slot-2 }{ $slot-3 }. su enlace de vinculación ya está completado. si necesitas la app, la ventana te muestra dónde obtenerla. instálala, luego vuelve a la ventana del diario y continúa.
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = sigue los pasos de las fuentes en la app de { $slot-1 }, luego elige { $slot-2 }abrir tu diario{ $slot-3 }. tu navegador se abre en la página de inicio de tu diario.
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = sigue los pasos de las fuentes en la app de { $slot-1 }, luego elige { $slot-2 }abrir tu diario{ $slot-3 }.
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = el razonamiento local necesita una GPU compatible. en las PC arm64 no se ha probado en una GPU. puedes elegir otra forma de razonamiento, o configurarlo más tarde.
 
@@ -2974,7 +2974,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = descargar la app indepen
 
 site.pagedownloadmac.experiences = vive
 
-site.pagedownloadmac.installbothappsthenopeneitherone = instala las dos apps y luego abre cualquiera de las dos. la configuración inicial te guía para elegir la carpeta de tu diario, su marca permanente y cómo quieres usar el razonamiento, y luego pregunta qué quieres compartir. tu micrófono y tu pantalla siguen desactivados hasta que los actives. tu diario se abre en tu navegador al final.
+site.pagedownloadmac.installbothappsthenopeneitherone = instala las dos apps y luego abre cualquiera de las dos. la configuración inicial te guía para elegir la carpeta de tu diario, su marca permanente y cómo quieres usar el razonamiento, y luego pregunta qué quieres compartir. tu micrófono y tu pantalla siguen desactivados hasta que los actives. tu diario se abre al final.
 
 site.pagedownloadmac.justoneofthem = solo una de las dos
 
@@ -3128,7 +3128,7 @@ site.pageinstall.addthedesktopapp = agrega la app de escritorio
 
 site.pageinstall.addyourjournaltoyouragentwith = agrega tu diario a tu agente con la línea que la app de agentes muestra para él. en cada computadora, esa línea dirige a tu agente a { $slot-1 }.
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = después de conectar, elige { $slot-1 }abrir tu diario{ $slot-2 } en la app de { $slot-3 }. tu navegador se abre en la página de inicio de tu diario.
+site.pageinstall.afterconnectingchooseopenyourjournalin = después de conectar, elige { $slot-1 }abrir tu diario{ $slot-2 } en la app de { $slot-3 }.
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = después de actualizar, vuelve a abrir tu diario y revisa la versión en los detalles de su estado.
 
@@ -3246,7 +3246,7 @@ site.pageinstall.nogoogleplaygetitfromus = ¿sin { $slot-1 }? descárgala desde 
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }en una mac o en { $slot-2 }, con { $slot-3 }{ $slot-4 }, la línea es:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = cuando la app de { $slot-1 } se conecta, abre tu diario en tu navegador.
+site.pageinstall.oncethesolstoneappconnectsopenyour = cuando la app de { $slot-1 } se conecta, elige "abrir tu diario".
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = puedes configurar las dos apps en el mismo proceso.
 
@@ -3320,7 +3320,7 @@ site.pageinstall.updatingyourjournal = actualizar tu diario
 
 site.pageinstall.whatyourdevicewillask = lo que va a pedir tu dispositivo
 
-site.pageinstall.whatyousharegoesintoyourjournal = lo que compartes entra en tu diario sobre la marcha. ábrelo en tu navegador para leer tu día. a medida que tu diario procesa lo que recibió, aparecen las transcripciones. si configuraste un modelo en el paso 3, también aparecen las personas de esas transcripciones y tus reuniones.
+site.pageinstall.whatyousharegoesintoyourjournal = lo que compartes entra en tu diario sobre la marcha. ábrelo para leer tu día. a medida que tu diario procesa lo que recibió, aparecen las transcripciones. si configuraste un modelo en el paso 3, también aparecen las personas de esas transcripciones y tus reuniones.
 
 site.pageinstall.whatyousharewiththesolstoneapp = lo que compartes con la app de { $slot-1 } entra en tu diario, en una computadora que es tuya. puedes empezar por cualquiera de los dos: configura tu diario, o agrega la app de { $slot-2 } y conecta los dos después.
 

@@ -3361,7 +3361,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = डाउनलोड कर
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = { $slot-1 }{ $slot-2 } ऐप में जारी रखें{ $slot-3 } चुनें। जोड़ी बनाने का लिंक पहले से भरा है। ऐप चाहिए तो विंडो बताएगी कि कहाँ से लें। ऐप इंस्टॉल करें, फिर जर्नल की विंडो में लौटकर जारी रखें।
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } ऐप में डेटा स्रोतों के चरण पूरे करें, फिर { $slot-2 }अपना जर्नल खोलें{ $slot-3 } चुनें। ब्राउज़र आपके जर्नल के होम पेज पर खुलेगा।
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } ऐप में डेटा स्रोतों के चरण पूरे करें, फिर { $slot-2 }अपना जर्नल खोलें{ $slot-3 } चुनें।
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = लोकल विश्लेषण के लिए संगत GPU चाहिए। arm64 PC पर GPU के साथ इसकी जाँच नहीं हुई है। विश्लेषण का दूसरा तरीका चुन सकते हैं या बाद में सेट अप कर सकते हैं।
 
@@ -3401,7 +3401,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = अलग से { $slot
 
 site.pagedownloadmac.experiences = अनुभव
 
-site.pagedownloadmac.installbothappsthenopeneitherone = दोनों ऐप इंस्टॉल करें, फिर कोई एक खोलें। शुरुआती सेटअप में जर्नल का फ़ोल्डर, उसका स्थायी निशान और विश्लेषण का तरीका चुनें। फिर पूछा जाता है कि क्या साझा करना है। माइक्रोफ़ोन और स्क्रीन तब तक बंद रहते हैं जब तक आप इन्हें चालू न करें। आखिर में आपका जर्नल ब्राउज़र में खुलता है।
+site.pagedownloadmac.installbothappsthenopeneitherone = दोनों ऐप इंस्टॉल करें, फिर कोई एक खोलें। शुरुआती सेटअप में जर्नल का फ़ोल्डर, उसका स्थायी निशान और विश्लेषण का तरीका चुनें। फिर पूछा जाता है कि क्या साझा करना है। माइक्रोफ़ोन और स्क्रीन तब तक बंद रहते हैं जब तक आप इन्हें चालू न करें। आखिर में आपका जर्नल खुलता है।
 
 site.pagedownloadmac.justoneofthem = इनमें से सिर्फ़ एक
 
@@ -3929,7 +3929,7 @@ site.pageinstall.addthedesktopapp = डेस्कटॉप ऐप जोड़
 
 site.pageinstall.addyourjournaltoyouragentwith = एजेंट ऐप आपके एजेंट के लिए जो पंक्ति दिखाता है, उससे अपने एजेंट में जर्नल जोड़ें। हर कंप्यूटर पर वह पंक्ति एजेंट को { $slot-1 } पर ले जाती है।
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = कनेक्ट होने के बाद { $slot-3 } ऐप में { $slot-1 }अपना जर्नल खोलें{ $slot-2 } चुनें। आपका ब्राउज़र जर्नल के होम पेज पर खुलता है।
+site.pageinstall.afterconnectingchooseopenyourjournalin = कनेक्ट होने के बाद { $slot-3 } ऐप में { $slot-1 }अपना जर्नल खोलें{ $slot-2 } चुनें।
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = अपडेट के बाद अपना जर्नल फिर खोलें और स्थिति के विवरण में उसका वर्शन जाँचें।
 
@@ -4047,7 +4047,7 @@ site.pageinstall.nogoogleplaygetitfromus = { $slot-1 } नहीं है? स�
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }Mac या { $slot-2 } पर, { $slot-3 } के साथ{ $slot-4 }, पंक्ति यह है:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } ऐप कनेक्ट हो जाए तो अपना जर्नल ब्राउज़र में खोलें।
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } ऐप कनेक्ट हो जाए तो "अपना जर्नल खोलें" चुनें।
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = एक ही सेटअप में दोनों के चरण पूरे होते हैं।
 
@@ -4121,7 +4121,7 @@ site.pageinstall.updatingyourjournal = अपना जर्नल अपडे
 
 site.pageinstall.whatyourdevicewillask = आपका डिवाइस क्या पूछेगा
 
-site.pageinstall.whatyousharegoesintoyourjournal = आप जो साझा करें वह उसी दौरान आपके जर्नल में जाता है। अपना दिन पढ़ने के लिए उसे ब्राउज़र में खोलें। जो सामग्री आई उस पर जर्नल काम करे तो बातचीत का टेक्स्ट आने लगता है। चरण 3 में मॉडल चुना था तो उसमें मौजूद लोगों और आपकी मीटिंग की जानकारी भी आती है।
+site.pageinstall.whatyousharegoesintoyourjournal = आप जो साझा करें वह उसी दौरान आपके जर्नल में जाता है। अपना दिन पढ़ने के लिए उसे खोलें। जो सामग्री आई उस पर जर्नल काम करे तो बातचीत का टेक्स्ट आने लगता है। चरण 3 में मॉडल चुना था तो उसमें मौजूद लोगों और आपकी मीटिंग की जानकारी भी आती है।
 
 site.pageinstall.whatyousharewiththesolstoneapp = आप { $slot-1 } ऐप के साथ जो साझा करें वह आपके जर्नल में जाता है, आपके अपने कंप्यूटर पर। किसी एक से शुरू करें। अपना जर्नल सेट अप करें, या { $slot-2 } ऐप जोड़ें और बाद में दोनों कनेक्ट करें।
 
