@@ -9018,6 +9018,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.listactivitiespagination": {
+    resourceKey: "m736974652e696e746567726174652e6c69737461637469766974696573706167696e6174696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.listactivitieswithfieldsreturnsonlythecolumns": {
     resourceKey: "m736974652e696e746567726174652e6c69737461637469766974696573776974686669656c647372657475726e736f6e6c79746865636f6c756d6e73",
     formatIntent: "text",

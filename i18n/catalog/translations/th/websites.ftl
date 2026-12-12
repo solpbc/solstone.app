@@ -4634,3 +4634,8 @@ site.chrome.english.notice = นโยบายความเป็นส่ว
 site.chrome.language = ภาษา
 
 site.chrome.language.auto = ภาษาของเบราว์เซอร์
+
+site.integrate.thunderboltadd = เปิด Settings, Connections, +, MCP server แล้วใส่ที่อยู่บนเครื่อง ที่อยู่ { $slot-1 } หรือที่อยู่โดเมนของคุณบนเดสก์ท็อป หรือใส่ที่อยู่ { $slot-1 } บน { $slot-2 }
+site.integrate.thunderboltjsonintro = ใน { $slot-1 } บนเดสก์ท็อปหรือบน { $slot-2 } คุณยังวางข้อความนี้ใต้ Settings, Connections, +, MCP server, Advanced (JSON) แล้วคลิก Import Servers และ Authorize บนการ์ดการเชื่อมต่อได้ด้วย (สร้างรหัสจับคู่ก่อน):
+site.integrate.thunderboltnotes = ข้อสังเกตสามข้อสำหรับ { $slot-1 }: ตั้งชื่อการเชื่อมต่อให้สั้น (เช่น { $slot-2 }) เพื่อให้ชื่อเครื่องมืออยู่ในขีดจำกัดของโมเดล ระหว่างตั้งค่า { $slot-1 } จะเปิด Saved memories ของตัวเองไว้ ดังนั้นหากสั่งให้จดจำอะไร ระบบจะบันทึกลงหน่วยความจำในตัวของ { $slot-1 } เว้นแต่คุณจะระบุให้บันทึกใน journal { $slot-2 } ของคุณ หรือปิด Saved memories ในการตั้งค่า Memory ของ { $slot-1 } ด้วยการตั้งค่าเริ่มต้นบนเดสก์ท็อปของ { $slot-1 } (ปิด Use Cloud Proxy) คำขอ คำตอบ และโทเค็นจะไม่ผ่านเซิร์ฟเวอร์ของ { $slot-1 } เช่นเดียวกับโหมดโลคัลของ { $slot-3 } ผ่าน { $slot-4 } เมื่อเปิด Use Cloud Proxy หรือเมื่อลงชื่อเข้าใช้ { $slot-1 } Cloud บนเว็บ คำขอ คำตอบ และโทเค็นจะผ่านเซิร์ฟเวอร์ของ { $slot-1 }
+site.integrate.listactivitiespagination = เมื่อไม่ใช้ { $slot-1 } แต่ละหน้าของ { $slot-2 } จะคืน { $slot-3 } และ { $slot-4 } ซึ่งบอกจำนวนกิจกรรมและจำนวนวันไม่ซ้ำกันในหน้านั้นไว้ก่อนรายการกิจกรรม { $slot-5 } บอกว่า { $slot-6 } อ่านหน้าถัดไปได้หรือไม่ และ { $slot-7 } จะถูกตั้งเป็น { $slot-8 } เฉพาะเมื่อยังมีหน้าอื่นเหลืออยู่
