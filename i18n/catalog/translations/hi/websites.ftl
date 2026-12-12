@@ -4635,3 +4635,8 @@ site.chrome.english.notice = निजता नीति, और सेवा �
 site.chrome.language = भाषा
 
 site.chrome.language.auto = ब्राउज़र की भाषा
+
+site.integrate.thunderboltadd = डेस्कटॉप पर Settings, Connections, +, MCP server खोलें और अपना स्थानीय, { $slot-1 } या अपने डोमेन का पता डालें, या { $slot-2 } पर अपना { $slot-1 } पता डालें
+site.integrate.thunderboltjsonintro = { $slot-1 } डेस्कटॉप या { $slot-2 } पर, आप इसे Settings, Connections, +, MCP server, Advanced (JSON) में भी पेस्ट कर सकते हैं, फिर कनेक्शन कार्ड पर Import Servers और Authorize पर क्लिक करें (पहले पेयरिंग कोड बना लें):
+site.integrate.thunderboltnotes = { $slot-1 } के लिए तीन बातें: कनेक्शन का नाम छोटा रखें (जैसे { $slot-2 }) ताकि टूल के नाम मॉडल की सीमा के भीतर रहें। { $slot-1 } सेटअप के दौरान अपनी Saved memories चालू कर देता है, इसलिए उसे कुछ याद रखने को कहने पर वह { $slot-1 } की अंतर्निहित मेमोरी में लिखता है, जब तक आप उसे अपने { $slot-2 } जर्नल में सहेजने को न कहें या { $slot-1 } की Memory सेटिंग में Saved memories बंद न कर दें। { $slot-1 } की डिफ़ॉल्ट डेस्कटॉप सेटिंग (Use Cloud Proxy बंद) में अनुरोध, जवाब और टोकन { $slot-1 } के सर्वर से नहीं गुज़रते; यही बात { $slot-4 } के ज़रिए { $slot-3 } के लोकल मोड पर भी लागू होती है। जब Use Cloud Proxy चालू हो, या वेब पर { $slot-1 } Cloud में साइन इन हों, तो अनुरोध, जवाब और टोकन { $slot-1 } के सर्वर से गुज़रते हैं।
+site.integrate.listactivitiespagination = { $slot-1 } के बिना, { $slot-2 } का हर पेज गतिविधि सूची से पहले { $slot-3 } और { $slot-4 } देता है, यानी उसमें कितनी गतिविधियाँ और कितने अलग-अलग दिन हैं; { $slot-5 } बताता है कि { $slot-6 } अगला पेज पढ़ेगा या नहीं, और { $slot-7 } तभी { $slot-8 } होता है जब और पेज बाकी हों।

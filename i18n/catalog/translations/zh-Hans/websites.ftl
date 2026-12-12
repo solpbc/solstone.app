@@ -4635,3 +4635,8 @@ site.chrome.english.notice = 隐私政策以及服务门户中的条款和合同
 site.chrome.language = 语言
 
 site.chrome.language.auto = 浏览器语言
+
+site.integrate.thunderboltadd = 打开 Settings、Connections、+、MCP server，在桌面端填入本地地址、{ $slot-1 } 地址或自有域名地址，或在 { $slot-2 } 上填入你的 { $slot-1 } 地址
+site.integrate.thunderboltjsonintro = 在 { $slot-1 } 桌面端或 { $slot-2 } 上，你也可以在 Settings、Connections、+、MCP server、Advanced (JSON) 中粘贴以下内容，然后点击 Import Servers，并在连接卡片上点击 Authorize（请先生成配对码）：
+site.integrate.thunderboltnotes = 关于 { $slot-1 } 的三点说明：请保持连接名称简短（例如 { $slot-2 }），以免工具名称超出模型限制。{ $slot-1 } 在设置时会默认开启自身的 Saved memories，因此让它“记住这个”会写入 { $slot-1 } 内置记忆，除非你明确要求保存到你的 { $slot-2 } journal，或在 { $slot-1 } 的 Memory 设置中关闭 Saved memories。在 { $slot-1 } 桌面端默认设置下（关闭 Use Cloud Proxy），请求、响应和令牌不会经过 { $slot-1 } 的服务器；通过 { $slot-4 } 使用 { $slot-3 } 本地模式也是如此。开启 Use Cloud Proxy 或在网页端登录 { $slot-1 } Cloud 时，请求、响应和令牌会经过 { $slot-1 } 的服务器。
+site.integrate.listactivitiespagination = 不使用 { $slot-1 } 时，{ $slot-2 } 的每一页都会在活动列表之前返回 { $slot-3 } 和 { $slot-4 }，说明当前页包含多少项活动以及多少个不同的日期；{ $slot-5 } 说明是否可用 { $slot-6 } 读取下一页，仅在还有更多页面时才会将 { $slot-7 } 设为 { $slot-8 }。

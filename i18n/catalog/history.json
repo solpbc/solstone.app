@@ -52241,6 +52241,59 @@
       "selector": null
     },
     {
+      "id": "site.integrate.listactivitiespagination",
+      "resource": "m736974652e696e746567726174652e6c69737461637469766974696573706167696e6174696f6e",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>group_by</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>list_activities</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>returned</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>days_returned</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>has_more</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>next_cursor</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>truncated</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>true</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.listactivitieswithfieldsreturnsonlythecolumns",
       "resource": "m736974652e696e746567726174652e6c69737461637469766974696573776974686669656c647372657475726e736f6e6c79746865636f6c756d6e73",
       "namespace": "site.integrate",
