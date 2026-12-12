@@ -3156,7 +3156,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = ก่อนดาวน์�
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = เลือก{ $slot-1 }ดำเนินการต่อในแอป { $slot-2 }{ $slot-3 } ลิงก์จับคู่ถูกกรอกไว้แล้ว หากยังไม่มีแอป หน้าต่างจะแสดงแหล่งดาวน์โหลด ติดตั้งแล้วกลับมาทำต่อในหน้าต่าง journal
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = ทำตามขั้นตอนตั้งค่าแหล่งข้อมูลในแอป { $slot-1 } แล้วเลือก{ $slot-2 }เปิด journal ของคุณ{ $slot-3 } เบราว์เซอร์จะเปิดหน้าหลักของ journal ของคุณ
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = ทำตามขั้นตอนตั้งค่าแหล่งข้อมูลในแอป { $slot-1 } แล้วเลือก{ $slot-2 }เปิด journal ของคุณ{ $slot-3 }
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = การคิดบนเครื่องต้องใช้ GPU ที่เข้ากันได้ บน PC แบบ arm64 ยังไม่ได้ทดสอบกับ GPU คุณเลือกวิธีคิดแบบอื่นหรือตั้งค่าทีหลังก็ได้
 
@@ -3196,7 +3196,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = ดาวน์โหล
 
 site.pagedownloadmac.experiences = ประสบการณ์
 
-site.pagedownloadmac.installbothappsthenopeneitherone = ติดตั้งทั้งสองแอปแล้วเปิดแอปใดก็ได้ ระบบจะพาเลือกโฟลเดอร์ของ journal เครื่องหมายถาวร และวิธีคิด แล้วถามว่าคุณต้องการแชร์อะไร ไมโครโฟนและหน้าจอจะปิดไว้จนกว่าจะเปิดใช้ สุดท้าย journal จะเปิดในเบราว์เซอร์
+site.pagedownloadmac.installbothappsthenopeneitherone = ติดตั้งทั้งสองแอปแล้วเปิดแอปใดก็ได้ ระบบจะพาเลือกโฟลเดอร์ของ journal เครื่องหมายถาวร และวิธีคิด แล้วถามว่าคุณต้องการแชร์อะไร ไมโครโฟนและหน้าจอจะปิดไว้จนกว่าจะเปิดใช้ สุดท้าย journal จะเปิดขึ้น
 
 site.pagedownloadmac.justoneofthem = เฉพาะแอปใดแอปหนึ่ง
 
@@ -3350,7 +3350,7 @@ site.pageinstall.addthedesktopapp = เพิ่มแอปเดสก์ท�
 
 site.pageinstall.addyourjournaltoyouragentwith = เพิ่ม journal ให้เอเจนต์ด้วยบรรทัดที่แอปเอเจนต์แสดง บนทุกเครื่อง บรรทัดนั้นจะชี้เอเจนต์ไปที่ { $slot-1 }
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = หลังเชื่อมต่อ ให้เลือก{ $slot-1 }เปิด journal ของคุณ{ $slot-2 }ในแอป { $slot-3 } เบราว์เซอร์จะเปิดหน้าหลักของ journal ของคุณ
+site.pageinstall.afterconnectingchooseopenyourjournalin = หลังเชื่อมต่อ ให้เลือก{ $slot-1 }เปิด journal ของคุณ{ $slot-2 }ในแอป { $slot-3 }
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = หลังอัปเดต เปิด journal ของคุณใหม่แล้วดูรุ่นในรายละเอียดสถานะ
 
@@ -3468,7 +3468,7 @@ site.pageinstall.nogoogleplaygetitfromus = ไม่มี { $slot-1 }? ดา�
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }บน mac หรือ { $slot-2 } เมื่อใช้ { $slot-3 }{ $slot-4 } ให้ใช้บรรทัดนี้
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = เมื่อแอป { $slot-1 } เชื่อมต่อแล้ว ให้เปิด journal ของคุณในเบราว์เซอร์
+site.pageinstall.oncethesolstoneappconnectsopenyour = เมื่อแอป { $slot-1 } เชื่อมต่อแล้ว ให้เลือก "เปิด journal ของคุณ"
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = ตั้งค่าทั้งคู่ในขั้นตอนชุดเดียว
 
@@ -3542,7 +3542,7 @@ site.pageinstall.updatingyourjournal = การอัปเดต journal ข�
 
 site.pageinstall.whatyourdevicewillask = สิ่งที่อุปกรณ์จะถาม
 
-site.pageinstall.whatyousharegoesintoyourjournal = สิ่งที่คุณแชร์จะเข้า journal ระหว่างใช้งาน เปิดในเบราว์เซอร์เพื่ออ่านเรื่องราวของวัน เมื่อ journal ประมวลผลข้อมูล ข้อความถอดเสียงจะทยอยปรากฏ หากตั้งโมเดลในขั้นตอน 3 แล้ว รายชื่อคนและการประชุมก็จะปรากฏด้วย
+site.pageinstall.whatyousharegoesintoyourjournal = สิ่งที่คุณแชร์จะเข้า journal ระหว่างใช้งาน เปิดเพื่ออ่านเรื่องราวของวัน เมื่อ journal ประมวลผลข้อมูล ข้อความถอดเสียงจะทยอยปรากฏ หากตั้งโมเดลในขั้นตอน 3 แล้ว รายชื่อคนและการประชุมก็จะปรากฏด้วย
 
 site.pageinstall.whatyousharewiththesolstoneapp = สิ่งที่คุณแชร์กับแอป { $slot-1 } จะเข้า journal บนคอมพิวเตอร์ที่คุณเป็นเจ้าของ เริ่มจากอันไหนก็ได้ ตั้งค่า journal หรือเพิ่มแอป { $slot-2 } แล้วเชื่อมทั้งสองอย่างภายหลัง
 

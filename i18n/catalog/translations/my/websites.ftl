@@ -3360,7 +3360,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = ဒေါင်းလုဒ�
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = { $slot-1 }{ $slot-2 } အက်ပ်ထဲတွင် ဆက်လုပ်ရန်{ $slot-3 } ကို ရွေးပါ။ တွဲချိတ်လင့်ခ်ကို ဖြည့်ထားပြီး ဖြစ်သည်။ အက်ပ် လိုအပ်လျှင် မည်သည့်နေရာမှ ရယူနိုင်ကြောင်း ဝင်းဒိုးက ပြသမည်။ အက်ပ် ထည့်သွင်းပြီးမှ ဂျာနယ်ဝင်းဒိုးသို့ ပြန်လာပြီး ဆက်လုပ်ပါ။
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } အက်ပ်ထဲရှိ ရင်းမြစ် အဆင့်များကို လိုက်နာပြီး { $slot-2 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-3 } ကို ရွေးပါ။ သင့်ဘရောက်ဇာက သင့်ဂျာနယ် ပင်မစာမျက်နှာကို ဖွင့်မည်။
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } အက်ပ်ထဲရှိ ရင်းမြစ် အဆင့်များကို လိုက်နာပြီး { $slot-2 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-3 } ကို ရွေးပါ။
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = စက်တွင်း စဉ်းစားမှုအတွက် ကိုက်ညီသော GPU လိုအပ်သည်။ arm64 PC များပေါ်ရှိ GPU ဖြင့် မစမ်းသပ်ရသေးပါ။ အခြား စဉ်းစားနည်း ရွေးနိုင်သည် သို့မဟုတ် နောက်မှ စီစဉ်နိုင်သည်။
 
@@ -3400,7 +3400,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = သီးခြား { 
 
 site.pagedownloadmac.experiences = အတွေ့အကြုံများ
 
-site.pagedownloadmac.installbothappsthenopeneitherone = အက်ပ် နှစ်ခုလုံးကို ထည့်သွင်းပြီး ကြိုက်ရာတစ်ခုကို ဖွင့်ပါ။ စီစဉ်သတ်မှတ်မှုက ဂျာနယ် ဖိုင်တွဲ၊ အမြဲတမ်း အမှတ်အသားနှင့် စဉ်းစားမည့် နည်းလမ်း ရွေးရန် လမ်းညွှန်ပြီးနောက် မည်သည့်အရာ မျှဝေလိုသည်ကို မေးမြန်းသည်။ မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်တို့ကို ကိုယ်တိုင် မဖွင့်မချင်း ပိတ်ထားသည်။ အဆုံးတွင် ဘရောက်ဇာထဲ၌ သင့်ဂျာနယ် ပွင့်လာသည်။
+site.pagedownloadmac.installbothappsthenopeneitherone = အက်ပ် နှစ်ခုလုံးကို ထည့်သွင်းပြီး ကြိုက်ရာတစ်ခုကို ဖွင့်ပါ။ စီစဉ်သတ်မှတ်မှုက ဂျာနယ် ဖိုင်တွဲ၊ အမြဲတမ်း အမှတ်အသားနှင့် စဉ်းစားမည့် နည်းလမ်း ရွေးရန် လမ်းညွှန်ပြီးနောက် မည်သည့်အရာ မျှဝေလိုသည်ကို မေးမြန်းသည်။ မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်တို့ကို ကိုယ်တိုင် မဖွင့်မချင်း ပိတ်ထားသည်။ အဆုံးတွင် သင့်ဂျာနယ် ပွင့်လာသည်။
 
 site.pagedownloadmac.justoneofthem = နှစ်ခုအနက် တစ်ခုသာ
 
@@ -3928,7 +3928,7 @@ site.pageinstall.addthedesktopapp = ဒက်စတော့အက်ပ် ထ�
 
 site.pageinstall.addyourjournaltoyouragentwith = အေးဂျင့်အက်ပ်တွင် ထိုအေးဂျင့်အတွက် ပြထားသော စာကြောင်းဖြင့် သင့်ဂျာနယ်ကို ထည့်ပါ။ ကွန်ပျူတာတိုင်းတွင် ထိုစာကြောင်းက အေးဂျင့်ကို { $slot-1 } သို့ ညွှန်သည်။
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = ချိတ်ဆက်ပြီးနောက် { $slot-3 } အက်ပ်ထဲတွင် { $slot-1 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-2 } ကို ရွေးပါ။ ဘရောက်ဇာက သင့်ဂျာနယ်၏ ပင်မစာမျက်နှာကို ဖွင့်မည်။
+site.pageinstall.afterconnectingchooseopenyourjournalin = ချိတ်ဆက်ပြီးနောက် { $slot-3 } အက်ပ်ထဲတွင် { $slot-1 }သင့်ဂျာနယ်ကို ဖွင့်ပါ{ $slot-2 } ကို ရွေးပါ။
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = အပ်ဒိတ်လုပ်ပြီးနောက် သင့်ဂျာနယ်ကို ပြန်ဖွင့်ပြီး အခြေအနေ အသေးစိတ်တွင် ဗားရှင်းကို စစ်ဆေးပါ။
 
@@ -4046,7 +4046,7 @@ site.pageinstall.nogoogleplaygetitfromus = { $slot-1 } မရှိပါသလ�
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }mac သို့မဟုတ် { $slot-2 } တွင် { $slot-3 } နှင့်ဆိုလျှင်{ $slot-4 } ဤစာကြောင်း ဖြစ်သည်။
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } အက်ပ် ချိတ်ဆက်ပြီးလျှင် သင့်ဂျာနယ်ကို ဘရောက်ဇာတွင် ဖွင့်ပါ။
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } အက်ပ် ချိတ်ဆက်ပြီးလျှင် "ဂျာနယ်ကို ဖွင့်" ကို ရွေးပါ။
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = တစ်ကြိမ် စီစဉ်သတ်မှတ်ရုံဖြင့် နှစ်ခုလုံးကို အဆင့်ဆင့် လုပ်ဆောင်ပေးသည်။
 
@@ -4120,7 +4120,7 @@ site.pageinstall.updatingyourjournal = သင့်ဂျာနယ်ကို �
 
 site.pageinstall.whatyourdevicewillask = သင့်စက်က မေးမြန်းမည့်အရာများ
 
-site.pageinstall.whatyousharegoesintoyourjournal = သင် မျှဝေသမျှသည် အသုံးပြုနေစဉ် သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ သင့်တစ်နေ့တာကို ဖတ်ရှုရန် ဘရောက်ဇာတွင် ၎င်းကို ဖွင့်ပါ။ ဝင်ရောက်လာသည့်အရာများကို သင့်ဂျာနယ်က စီမံလုပ်ဆောင်သည်နှင့်အမျှ အသံမှ ကူးထားသည့်စာများ ပြည့်စုံလာပြီး အဆင့် 3 တွင် မော်ဒယ် သတ်မှတ်ထားလျှင် ၎င်းတို့ထဲရှိ လူများနှင့် သင့်အစည်းအဝေးများပါ ပေါ်လာသည်။
+site.pageinstall.whatyousharegoesintoyourjournal = သင် မျှဝေသမျှသည် အသုံးပြုနေစဉ် သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ သင့်တစ်နေ့တာကို ဖတ်ရှုရန် ၎င်းကို ဖွင့်ပါ။ ဝင်ရောက်လာသည့်အရာများကို သင့်ဂျာနယ်က စီမံလုပ်ဆောင်သည်နှင့်အမျှ အသံမှ ကူးထားသည့်စာများ ပြည့်စုံလာပြီး အဆင့် 3 တွင် မော်ဒယ် သတ်မှတ်ထားလျှင် ၎င်းတို့ထဲရှိ လူများနှင့် သင့်အစည်းအဝေးများပါ ပေါ်လာသည်။
 
 site.pageinstall.whatyousharewiththesolstoneapp = { $slot-1 } အက်ပ်နှင့် မျှဝေသမျှသည် သင်ပိုင်ဆိုင်သည့် ကွန်ပျူတာပေါ်ရှိ သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ နှစ်ခုအနက် မည်သည့်တစ်ခုနှင့်မဆို စတင်နိုင်သည်။ သင့်ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပါ၊ သို့မဟုတ် { $slot-2 } အက်ပ်ကို ထည့်သွင်းပြီး နောက်မှ နှစ်ခုကို ချိတ်ဆက်ပါ။
 

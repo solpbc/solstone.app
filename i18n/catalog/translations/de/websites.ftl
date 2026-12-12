@@ -3156,7 +3156,7 @@ site.pagedownloadjournalwindows.beforeyoudownload = bevor du herunterlädst
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = wähle { $slot-1 }in der { $slot-2 }-App fortfahren{ $slot-3 }. ihr Kopplungslink ist schon ausgefüllt. wenn du die App brauchst, zeigt das Fenster dir, wo du sie bekommst. installiere sie, kehre dann zum Journal-Fenster zurück und fahre fort.
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = folge den Schritten zu den Quellen in der { $slot-1 }-App und wähle dann { $slot-2 }dein Journal öffnen{ $slot-3 }. dein Browser öffnet die Startseite deines Journals.
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = folge den Schritten zu den Quellen in der { $slot-1 }-App und wähle dann { $slot-2 }dein Journal öffnen{ $slot-3 }.
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = lokales Denken braucht eine kompatible GPU. auf arm64-PCs wurde es bisher nicht mit einer GPU getestet. du kannst eine andere Art des Denkens wählen oder es später einrichten.
 
@@ -3196,7 +3196,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = die eigenständige { $sl
 
 site.pagedownloadmac.experiences = erlebt
 
-site.pagedownloadmac.installbothappsthenopeneitherone = installiere beide Apps und öffne dann eine davon. die Ersteinrichtung führt dich durch den Ordner deines Journals, die dauerhafte mark und die Wahl des Denkens und fragt dann, was du teilen willst. Mikrofon und Bildschirm bleiben aus, bis du sie einschaltest. dein Journal öffnet sich am Ende in deinem Browser.
+site.pagedownloadmac.installbothappsthenopeneitherone = installiere beide Apps und öffne dann eine davon. die Ersteinrichtung führt dich durch den Ordner deines Journals, die dauerhafte mark und die Wahl des Denkens und fragt dann, was du teilen willst. Mikrofon und Bildschirm bleiben aus, bis du sie einschaltest. dein Journal öffnet sich am Ende.
 
 site.pagedownloadmac.justoneofthem = nur eine davon
 
@@ -3350,7 +3350,7 @@ site.pageinstall.addthedesktopapp = die Desktop-App hinzufügen
 
 site.pageinstall.addyourjournaltoyouragentwith = füge dein Journal deinem Agenten mit der Zeile hinzu, die die Agenten-App dafür zeigt. auf jedem Computer weist diese Zeile deinen Agenten auf { $slot-1 }.
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = nach dem Verbinden wähle { $slot-1 }dein Journal öffnen{ $slot-2 } in der { $slot-3 }-App. dein Browser öffnet die Startseite deines Journals.
+site.pageinstall.afterconnectingchooseopenyourjournalin = nach dem Verbinden wähle { $slot-1 }dein Journal öffnen{ $slot-2 } in der { $slot-3 }-App.
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = nach dem Aktualisieren öffne dein Journal wieder und prüfe die Version in seinen Statusdetails.
 
@@ -3468,7 +3468,7 @@ site.pageinstall.nogoogleplaygetitfromus = kein { $slot-1 }? hol es dir bei uns 
 
 site.pageinstall.onamacoronwindowswith = { $slot-1 }auf einem Mac oder auf { $slot-2 }, mit { $slot-3 }{ $slot-4 }, lautet die Zeile:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = sobald die { $slot-1 }-App verbunden ist, öffne dein Journal in deinem Browser.
+site.pageinstall.oncethesolstoneappconnectsopenyour = sobald die { $slot-1 }-App verbunden ist, wähle "dein Journal öffnen".
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = ein Einrichtungsablauf führt dich durch beides.
 
@@ -3542,7 +3542,7 @@ site.pageinstall.updatingyourjournal = dein Journal aktualisieren
 
 site.pageinstall.whatyourdevicewillask = was dein Gerät fragen wird
 
-site.pageinstall.whatyousharegoesintoyourjournal = was du teilst, geht dabei in dein Journal. öffne es in deinem Browser, um deinen Tag zu lesen. während dein Journal verarbeitet, was angekommen ist, erscheinen nach und nach die Transkripte. wenn du in Schritt 3 ein Modell eingerichtet hast, kommen die darin vorkommenden Personen und deine Besprechungen hinzu.
+site.pageinstall.whatyousharegoesintoyourjournal = was du teilst, geht dabei in dein Journal. öffne es, um deinen Tag zu lesen. während dein Journal verarbeitet, was angekommen ist, erscheinen nach und nach die Transkripte. wenn du in Schritt 3 ein Modell eingerichtet hast, kommen die darin vorkommenden Personen und deine Besprechungen hinzu.
 
 site.pageinstall.whatyousharewiththesolstoneapp = was du mit der { $slot-1 }-App teilst, geht in dein Journal, auf einem Computer, der dir gehört. du kannst mit einem von beiden anfangen: richte dein Journal ein, oder füge die { $slot-2 }-App hinzu und verbinde die beiden später.
 
