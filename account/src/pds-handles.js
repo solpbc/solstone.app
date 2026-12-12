@@ -220,9 +220,18 @@ async function publish(env, owner, hostname, input) {
   if (!controlled(doc)) return fail('invalid_proof', 403);
   if (action === 'park') {
     const custom = preferredHandle(doc);
-    if (row.state !== 'active' || !custom || classify(custom,true).domain !== custom || custom !== input.handle) return fail('domain_required');
-    const problem = await checkTxt(custom, did);
-    if (problem) return fail(problem);
+    if (row.state !== 'active' || !custom || custom !== input.handle) return fail('domain_required');
+    if (custom === hostname) {
+      // Only the address allocated to this authenticated PDS can use HTTPS.
+      const response = await fetch('https://' + hostname + '/.well-known/atproto-did', {
+        redirect:'error', signal:AbortSignal.timeout(5000),
+      });
+      if (response.status !== 200 || (await response.text()).trim() !== did) return fail('dns_pending');
+    } else {
+      if (classify(custom,true).domain !== custom) return fail('domain_required');
+      const problem = await checkTxt(custom, did);
+      if (problem) return fail(problem);
+    }
     const current = await readPlc(did);
     if (!controlled(current) || preferredHandle(current) !== custom) return fail('domain_required');
     const next=crypto.randomUUID();

@@ -71,18 +71,20 @@ describe('/enable/solstone-me', () => {
     const { accountId } = await seedAccount({ testEnv });
     const { cookie } = await seedSession(accountId, { testEnv });
     const previous = await signedConfirmRequest({ accountId, testEnv, cookie });
+    previous.headers.set('Accept-Language', 'de');
     const stale = await worker.fetch(previous, testEnv);
     expect(stale.status).toBe(400);
+    expect(await stale.text()).toContain('sme-consent-v5-shared@en-US.');
     expect(await smeBindingRow(accountId, VALID_INSTANCE)).toBeNull();
-    const page = await worker.fetch(new Request(smeUrl(), { headers: { Cookie: cookie } }), testEnv);
+    const page = await worker.fetch(new Request(smeUrl(), { headers: { Cookie: cookie, 'Accept-Language': 'de' } }), testEnv);
     const html = await page.text();
     const token = html.match(/name="consent_disclosure" value="([^"]+)"/)?.[1];
-    expect(token).toMatch(/^sme-consent-v5-shared/);
+    expect(token).toMatch(/^sme-consent-v5-shared@en-US\./);
     const response = await worker.fetch(confirmRequest({
       cookie, extraForm: { instance: VALID_INSTANCE, data_ack: 'yes', consent_disclosure: token },
     }), testEnv);
     expect(response.status).toBe(200);
-    expect(await smeBindingRow(accountId, VALID_INSTANCE)).toBeTruthy();
+    expect((await smeBindingRow(accountId, VALID_INSTANCE)).consent_disclosure_version).toBe('sme-consent-v5-shared@en-US');
   });
 
   it('renders the consent screen around the mechanism, with hidden fields and a required acknowledgment', async () => {

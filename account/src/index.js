@@ -689,7 +689,10 @@ async function routeRequest(req, env, ctx) {
         parts[2] === 'solstone-me' &&
         req.method === 'GET'
       ) {
-        return handleEnableSmeGet(req, env, ctx);
+        // Shared v5 has reviewed English copy only. Render and sign in
+        // that language, including the replacement form on stale consent.
+        const show = () => handleEnableSmeGet(req, env, ctx);
+        return env.PDS_ENABLED === 'true' ? english(show) : show();
       }
 
       if (
@@ -699,7 +702,8 @@ async function routeRequest(req, env, ctx) {
         parts[3] === 'confirm' &&
         req.method === 'POST'
       ) {
-        return handleEnableSmeConfirm(req, env, ctx);
+        const confirm = () => handleEnableSmeConfirm(req, env, ctx);
+        return env.PDS_ENABLED === 'true' ? english(confirm) : confirm();
       }
 
       if (

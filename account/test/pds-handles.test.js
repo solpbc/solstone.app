@@ -238,6 +238,21 @@ describe('independent PDS and TXT names', () => {
     expect(zone.getRecords()).toHaveLength(1);
   });
 
+  it('checks the assigned HTTPS handle before parking a chosen name',async()=>{
+    const live=await activate('sunshine');
+    const park={...live,action:'park',handle:owner.hostname};
+    doc.alsoKnownAs=['at://'+owner.hostname];
+    const provider=globalThis.fetch;
+    let value='did:plc:bbbbbbbbbbbbbbbbbbbbbbbb';
+    vi.stubGlobal('fetch',async (url,opts)=>url==='https://'+owner.hostname+'/.well-known/atproto-did'
+      ? new Response(value) : provider(url,opts));
+    expect((await owner.action(park)).error).toBe('dns_pending');
+    expect(zone.getRecords()).toHaveLength(1);
+    value=did;
+    expect((await owner.action(park)).state).toBe('parked');
+    expect(zone.getRecords()).toHaveLength(0);
+  });
+
   it('parks only after reciprocal external DNS, fences stale publication and restores to the same DID',async()=>{
     const live=await activate('sunshine');
     const other=await journal('other@example.org');
@@ -258,7 +273,16 @@ describe('independent PDS and TXT names', () => {
     doc.alsoKnownAs=['at://'+park.handle];
     expect((await owner.action(park)).error).toBe('dns_pending');
     answers=[{name:'_atproto.'+park.handle,type:16,data:'"did='+did+'"'}];
+    zone.forceNextBatch({status:503,body:{success:false}});
     const parked=await owner.action(park);
+    expect(parked.cleanup_pending).toBe(true);
+    expect(zone.getRecords()).toHaveLength(1);
+    const pending = async () => (await owner.action({action:'status'})).handles[0].cleanup_pending;
+    expect(await pending()).toBe(true);
+    await runSolstoneMeOrphanDnsSweep(env);
+    expect(zone.getRecords()).toHaveLength(0);
+    zone.forceNextList({status:503,body:{success:false}});
+    expect(await pending()).toBe(true);
     expect(parked.state).toBe('parked');
     expect(await lookup()).toEqual({error:'taken'});
     expect(parked.attempt).not.toBe(live.attempt);
