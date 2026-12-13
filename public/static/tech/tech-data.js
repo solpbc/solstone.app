@@ -119,7 +119,8 @@
           { name: "solstone-core-possible-names", url: CRATE + "possible-names" },
           { name: "solstone-core-mcp-endpoint", url: CRATE + "mcp-endpoint" },
           { name: "solstone-core-mcp-audit", url: CRATE + "mcp-audit" },
-          { name: "solstone-core-mcp-endpoint/src/oauth", url: CRATE + "mcp-endpoint/src/oauth" }
+          { name: "solstone-core-mcp-endpoint/src/oauth", url: CRATE + "mcp-endpoint/src/oauth" },
+          { name: "solstone-core-social-memory", url: CRATE + "social-memory" }
         ],
         docs: [
           { name: "MCP_OAUTH.md", url: DOC + "MCP_OAUTH.md" },
@@ -150,7 +151,7 @@
         specimens: []
       },
       audio: {
-        label: "local ONNX audio perception & speaker similarity",
+        label: "local audio perception & speaker similarity",
         code: [
           { name: "solstone-core-vad-analyze", url: CRATE + "vad-analyze" },
           { name: "solstone-core-observe-audio", url: CRATE + "observe-audio" },
@@ -183,7 +184,7 @@
         ],
         specimens: [
           { name: "20251205/desk/193000_300/stream.json", url: WJ + "chronicle/20251205/desk/193000_300/stream.json" },
-          { name: "20251205/desk/193000_300/screen.jsonl", url: WJ + "chronicle/20251205/desk/193000_300/screen.jsonl" },
+          { name: "20251205/desk/193000_300/screenshot_screen.jsonl", url: WJ + "chronicle/20251205/desk/193000_300/screenshot_screen.jsonl" },
           { name: "desktop/index.html", url: GH + "/william_journal/blob/main/desktop/index.html" }
         ]
       },
@@ -205,7 +206,8 @@
       graph: {
         label: "entity salience & 90-day half-life",
         code: [
-          { name: "solstone-core-social-memory", url: CRATE + "social-memory" },
+          { name: "solstone-core-indexer-query", url: CRATE + "indexer-query" },
+          { name: "solstone-core-indexer-store", url: CRATE + "indexer-store" },
           { name: "solstone-core-entity-matching", url: CRATE + "entity-matching" },
           { name: "solstone-core-facets", url: CRATE + "facets" }
         ],
@@ -767,7 +769,7 @@
         rebuildKind: "deterministic",
         size: "1.4 MB",
         role: "journal-wide SQLite FTS5 BM25 index, rebuilt deterministically offline with zero LLM",
-        preview: "SQLite 3 · FTS5 virtual table (bm25 ranking, Porter tokenizer)\n0 text vector columns · 0 external index services\ngenerated locally at runtime (not committed to git); rebuilds deterministically from surviving plain files."
+        preview: "SQLite 3 · FTS5 virtual table (bm25 ranking, unicode61 tokenizer)\n0 text vector columns · 0 external index services\ngenerated locally at runtime (not committed to git); rebuilds deterministically from surviving plain files."
       },
       {
         slug: "stats",
@@ -835,7 +837,11 @@
   "speakerModel": "wespeaker-resnet34-256.onnx",
   "speakerThresholds": {
     "acousticHigh": 0.36,
+    "acousticMedium": 0.22,
     "ownerThreshold": 0.43,
+    "policyHighUnfamiliar": 0.70,
+    "policyOwnerLeadUnfamiliar": 0.44,
+    "policyGuestLeadUnfamiliar": 0.25,
     "consolidateMerge": 0.65,
     "runMatch": 0.72
   },
@@ -1792,7 +1798,7 @@
         id: "inner_mtls",
         label: "3 · inner mTLS 1.3",
         layerTag: "phone <-> desk (pinned CA)",
-        hex: "TLS 1.3 ciphertext (AES-256-GCM / ChaCha20-Poly1305)",
+        hex: "TLS 1.3 ciphertext (X25519MLKEM768 hybrid or P-384 key exchange; AES-256-GCM / ChaCha20-Poly1305)",
         tone: "cipher",
         relaySees: "indistinguishable ciphertext. the relay holds neither the phone's client certificate key nor William's desk key.",
         deskSees: "verifies the peer leaf signature against the CA fingerprint pinned at pairing, then decrypts.",

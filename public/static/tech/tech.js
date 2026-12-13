@@ -250,8 +250,8 @@
       }
     }
 
-    /* Tier 6: TokenSubset (every query token appears as a whole token in entity name/aka; catches "Burbage" & "Mr Burbage") */
-    if (qToks.length >= 1) {
+    /* Tier 6: TokenSubset (>= 2 tokens; every query token appears as a whole token in entity name/aka, refusing single-surname guesses) */
+    if (qToks.length >= 2) {
       var subsetMatches = D.entities.filter(function (e) {
         return candidateStrings(e).some(function (s) {
           var st = tokenSet(stripHonorific(s));
@@ -1687,17 +1687,26 @@
     for (var k = 0; k < n; k++) clusterIds[find(k)] = true;
     var clusterCount = Object.keys(clusterIds).length;
 
-    /* Naming against a saved voice uses its own bar (ACOUSTIC_HIGH with a
-       lead over the next voice), not the same-voice link gate above. */
-    var NAME_BAR = D.talk0840.speakerThresholds.acousticHigh;
-    var NAME_LEAD = 0.05;
-    function namedBySavedVoice(t) {
+    /* Naming against a saved voice follows attribution_policy.rs (three states:
+       high-confidence match, maybe suggestion, or unknown), not the same-voice
+       link gate above. On a general microphone, a high-confidence match needs
+       >= 0.70 with a 0.44 owner / 0.25 guest lead; lower scores stay maybe
+       suggestions or unknown instead of settled names. */
+    var TH = D.talk0840.speakerThresholds;
+    var HIGH_BAR = TH.policyHighUnfamiliar;
+    var OWNER_LEAD = TH.policyOwnerLeadUnfamiliar;
+    var GUEST_LEAD = TH.policyGuestLeadUnfamiliar;
+    function classifySavedVoice(t) {
       var own = t.centroidScores[t.speaker];
       var next = -1;
       Object.keys(t.centroidScores).forEach(function (s) {
         if (s !== t.speaker && t.centroidScores[s] > next) next = t.centroidScores[s];
       });
-      return own >= NAME_BAR && own - next >= NAME_LEAD;
+      var lead = own - next;
+      var isOwner = t.speaker === "william_shakespeare";
+      if (own >= HIGH_BAR && lead >= (isOwner ? OWNER_LEAD : GUEST_LEAD)) return "matched";
+      if (isOwner ? (own >= TH.ownerThreshold && lead >= 0.05) : (own >= TH.acousticMedium && lead >= 0.10)) return "maybe";
+      return "unknown";
     }
 
     /* Draw clickable nodes for the 5 real turns */
@@ -1706,7 +1715,7 @@
       var pos = SPK_POS[idx];
       var col = SPK_COLOR[t.speaker] || "var(--ink-soft)";
       var ownScore = t.centroidScores[t.speaker];
-      var matched = namedBySavedVoice(t);
+      var matched = classifySavedVoice(t) === "matched";
       if (matched) enrolledMatched++;
       var isActive = t.id === state.p2ActiveTurn;
       var lblY = pos.labelAbove ? (pos.y - 31) : (pos.y + 33);
@@ -1735,11 +1744,13 @@
     if (strip) {
       strip.innerHTML = turns.map(function (t, idx) {
         var own = t.centroidScores[t.speaker];
-        var matched = namedBySavedVoice(t);
+        var verdict = classifySavedVoice(t);
+        var matched = verdict === "matched";
+        var verdictText = verdict === "matched" ? "high confidence" : (verdict === "maybe" ? "maybe suggestion" : "unknown");
         return '<button type="button" class="cosine-cell' + (matched ? '' : ' unmatched') + (t.id === state.p2ActiveTurn ? ' active' : '') + '" data-turn-id="' + t.id + '">' +
           '<strong>T' + t.id + ' · ' + esc(SPK_POS[idx].short) + '</strong>' +
           '<span class="c-score">cos ' + own.toFixed(3) + '</span><br>' +
-          '<span>' + (matched ? 'high confidence' : 'below high bar') + '</span>' +
+          '<span>' + verdictText + '</span>' +
         '</button>';
       }).join("");
       $$(".cosine-cell", strip).forEach(function (cell) {
@@ -1757,10 +1768,10 @@
       out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>false merge at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' cluster' + (clusterCount === 1 ? '' : 's') + ' formed; cross-speaker edge' + (falseMerges.length === 1 ? '' : 's') + ' ' + esc(falseMerges.join(', ')) + ' crossed the gate.';
     } else if (trueLinks === 0) {
       out.className = "status-banner warn";
-      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>over-split at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' clusters (Dorcas\'s T1↔T3 cosine is <code>0.904</code>, below gate). naming at high confidence uses its own bar (&ge; <code>' + NAME_BAR.toFixed(2) + '</code> with a <code>0.05</code> lead over the next-closest voice), so ' + enrolledMatched + ' of 5 turns still clear it.';
+      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>over-split at ' + gate.toFixed(2) + ':</strong> ' + clusterCount + ' clusters (Dorcas\'s T1↔T3 cosine is <code>0.904</code>, below gate). naming uses a separate three-state policy (matched, maybe, or unknown): on a general microphone, a high-confidence match requires &ge; <code>' + HIGH_BAR.toFixed(2) + '</code> with a <code>' + OWNER_LEAD.toFixed(2) + '</code> owner or <code>' + GUEST_LEAD.toFixed(2) + '</code> guest lead, and lower scores stay <code>maybe</code> suggestions or <code>unknown</code>, so ' + enrolledMatched + ' of 5 turns still clear it.';
     } else {
       out.className = "status-banner ok";
-      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>clean 4-speaker separation</strong> (Dorcas T1↔T3 linked at <code>0.904</code>, 0 impostors above <code>0.207</code>, and ' + enrolledMatched + ' of 5 turns match saved voices at <code>0.918–0.959</code>, above the <code>' + NAME_BAR.toFixed(2) + '</code> high-confidence bar).';
+      out.innerHTML = '<span class="ev-label calc">real 256-d cosines:</span> <strong>clean 4-speaker separation</strong> (Dorcas T1↔T3 linked at <code>0.904</code>, 0 impostors above <code>0.207</code>, and ' + enrolledMatched + ' of 5 turns clear the <code>' + HIGH_BAR.toFixed(2) + '</code> high-confidence naming bar at <code>0.918–0.959</code>; lower scores stay <code>maybe</code> suggestions or <code>unknown</code>).';
     }
   }
 
