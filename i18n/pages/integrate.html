@@ -118,6 +118,7 @@
                     <a href="#glance">[[i18n:site.pageintegrate.ataglance]]</a>
                     <a href="#connect">[[i18n:site.pageintegrate.connectanagent]]</a>
                     <a href="#control">[[i18n:site.pageintegrate.whatyoucontrol]]</a>
+                    <a href="#tiles">[[i18n:site.integrate.tiles]]</a>
                     <a href="#tools">[[i18n:site.pageintegrate.tools]]</a>
                     <a href="#build">[[i18n:site.pageintegrate.buildanintegration]]</a>
                     <a href="#limits">[[i18n:site.pageintegrate.limits]]</a>
@@ -196,6 +197,13 @@
                         <h3>[[i18n:site.integrate.suggestions]]</h3>
                         <p class="small">[[i18n:site.integrate.youragentcansuggestacorrectionwhen]]</p>
 
+                        <h3 id="tiles">[[i18n:site.integrate.tiles]]</h3>
+                        <p class="small">[[i18n:site.integrate.tileview]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.tileupload]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.tileask]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.tileaccess]]</p>
+                        <p class="small" style="margin-top:12px">[[i18n:site.integrate.tilereview]]</p>
+
                         <h3>[[i18n:site.pageintegrate.howagrantshapeswhattheagent]]</h3>
                         <ul class="small" style="margin:10px 0 0 1.2rem">
                             <li>[[i18n:site.pageintegrate.atoolthatneedsakindyou]]</li>
@@ -237,6 +245,8 @@
                             <tr><td><code>get_week</code></td><td>[[i18n:site.integrate.readaweekdrawnfrom]]</td><td>[[i18n:site.pageintegrate.yourwholejournalwithtranscriptsandfacets]]</td><td>[[i18n:site.integrate.weekanydayinityyyymmddor]] / <code>day_from</code> / <code>day_to</code>, <code>cursor</code>, <code>include</code>, <code>compact</code></td></tr>
                             <tr><td><code>save_memory</code></td><td>[[i18n:site.integrate.saveanoteoftheagents]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.contentoperationidbothrequired]], <code>key</code></td></tr>
                             <tr><td><code>suggest_correction</code></td><td>[[i18n:site.integrate.suggestacorrectiontoarecordingwhat]]</td><td>[[i18n:site.integrate.thetargetmustbesomethingthisconnection]]</td><td>[[i18n:site.integrate.kindtargetvaluebasisreasonoperationid]]</td></tr>
+                            <tr><td><code>read_tiles</code></td><td>[[i18n:site.integrate.readtiles]]</td><td><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td><code>tile_id</code>, <code>origin</code>, <code>state</code>, <code>version</code>, <code>path</code>, <code>start_line</code>, <code>line_count</code>, <code>offset</code>, <code>max_bytes</code>, <code>encoding</code></td></tr>
+                            <tr><td><code>edit_tile</code></td><td>[[i18n:site.integrate.edittile]]</td><td><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td><code>tile_id</code>, <code>base_manifest_cid</code>, <code>fork_from</code>, <code>operation_id</code>, <code>resources</code>, <code>delete_paths</code>, <code>patches</code>, <code>manifest</code>, <code>car_base64</code>, <code>dry_run</code></td></tr>
                             <tr><td><code>recall_memory</code></td><td>[[i18n:site.pageintegrate.readbackthisconnectionsownnotes]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.querydaydayfromdaytocontinuation]], <code>key</code>, <code>include_superseded</code></td></tr>
                         </table>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.whensearchoralistreturnsnext]]</p>

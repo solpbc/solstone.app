@@ -1,0 +1,53 @@
+{
+  "description": "Journal tiles on the integration guide. Match the journal’s tiles and agents controls.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 650,
+  "source_revision": "02bab71faf80329a959e304bad232950bf1a5f1a1e0aa9e33a3672e961b2828c",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>/app/tiles/</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<strong>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "</strong>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<strong>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "</strong>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<strong>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "</strong>"
+    }
+  ]
+}

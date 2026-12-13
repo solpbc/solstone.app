@@ -3037,7 +3037,7 @@ site.integrate.srcresourcesrs = src/resources.rs
 
 site.integrate.suggestacorrectiontoarecordingwhat = suggerisci una correzione a una registrazione, a cosa è successo, a chi ha detto una frase o al nome di una persona, oppure suggerisci che due persone nel diario sono la stessa persona. resta nei suggerimenti finché non la accetti.
 
-site.integrate.suggestions = suggerimenti
+site.integrate.suggestions = correzioni suggerite
 
 site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione preseleziona trascrizioni, entità e relative foto del profilo, riepiloghi, note, documenti e calendario. lascia deselezionati includi audio, messaggi, transazioni, testo dello schermo, includi gli screenshot, corpo, ciclo e gravidanza, luoghi, foto, social media e ricordi condivisi. anche l'impostazione tutto lascia disattivati social media e ricordi condivisi finché non li attivi in personalizza o nell'app agenti. le connessioni esistenti conservano i tipi approvati finché non li cambi: una con le entità mantiene le foto del profilo, una con il testo dello schermo riceve gli screenshot solo quando attivi includi gli screenshot, e una con le trascrizioni riceve chat scritte ed email solo quando attivi messaggi, e clip audio solo quando attivi includi audio.
 
@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (en
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crea una chiave, poi concedile ciò che le serve. una chiave nuova può usare solo le proprie note finché non le concedi di più.
+site.pageintegrate.createakeythengrantitwhat = crea una chiave e concedile i permessi necessari. per impostazione predefinita, una nuova chiave può usare le proprie note, leggere i file dei riquadri e suggerire riquadri e aggiornamenti.
 
 site.pageintegrate.default = predefinito
 
@@ -4641,3 +4641,21 @@ site.integrate.thunderboltadd = apri Settings, Connections, +, MCP server con il
 site.integrate.thunderboltjsonintro = in { $slot-1 } desktop o su { $slot-2 }, puoi anche incollare questo in Settings, Connections, +, MCP server, Advanced (JSON), poi fare clic su Import Servers e su Authorize nella scheda di connessione (crea prima il codice di abbinamento):
 site.integrate.thunderboltnotes = tre note per { $slot-1 }: tieni corto il nome della connessione (come { $slot-2 }) così i nomi degli strumenti restano entro i limiti dei modelli. { $slot-1 } attiva le proprie Saved memories durante la configurazione, quindi chiedergli di ricordare qualcosa scrive nella memoria integrata di { $slot-1 } a meno che tu non chieda di salvarlo nel tuo diario { $slot-2 } o non disattivi Saved memories nelle impostazioni Memory di { $slot-1 }. con le impostazioni desktop predefinite di { $slot-1 } (Use Cloud Proxy disattivato), richieste, risposte e token non passano dal server di { $slot-1 }; lo stesso vale per la modalità locale di { $slot-3 } tramite { $slot-4 }. quando Use Cloud Proxy è attivo, o quando accedi a { $slot-1 } Cloud sul web, richieste, risposte e token passano dal server di { $slot-1 }.
 site.integrate.listactivitiespagination = senza { $slot-1 }, ogni pagina di { $slot-2 } restituisce { $slot-3 } e { $slot-4 }, cioè quante attività e quanti giorni distinti contiene, prima dell'elenco delle attività; { $slot-5 } indica se { $slot-6 } legge un'altra pagina, e { $slot-7 } è impostato su { $slot-8 } solo quando restano altre pagine.
+
+site.integrate.tiles = riquadri
+
+site.integrate.tileview = un riquadro è una piccola vista del tuo diario che apri nell'app { $slot-1 }. il diario include un solo riquadro di diagnostica, non fissato.
+
+site.integrate.tileupload = per caricare un file, apri { $slot-1 } nel diario. seleziona { $slot-2 }aggiungi riquadro{ $slot-3 }, poi { $slot-4 }scegli file .tile{ $slot-5 }. scegli il file e seleziona { $slot-6 }aggiungi riquadro{ $slot-7 }.
+
+site.integrate.tileask = prova a chiedere a un agente collegato "usa { $slot-1 } e { $slot-2 } per creare un riquadro che mostri fianco a fianco il mio sonno e i miei passi delle ultime due settimane." entrambe le competenze sono pubbliche ({ $slot-3 }, licenza { $slot-4 }).
+
+site.integrate.tileaccess = per impostazione predefinita, ogni agente collegato può leggere i file di qualsiasi riquadro e suggerire riquadri e aggiornamenti. per disattivare entrambi gli strumenti per una connessione, apri { $slot-1 }agenti{ $slot-2 } nel diario e disattiva i suggerimenti di riquadri per quella connessione.
+
+site.integrate.tilereview = esamina i suggerimenti in { $slot-1 }riquadri{ $slot-2 }. puoi scartarli. solo tu puoi aggiungere o aggiornare un riquadro e aprirlo nell'app { $slot-3 }.
+
+site.integrate.readtiles = elenca i riquadri, esamina un riquadro o leggi parte di un file del suo pacchetto. lo strumento non legge i dati salvati dal riquadro.
+
+site.integrate.edittile = suggerisci un nuovo riquadro, copia un riquadro qualsiasi come suggerimento o proponi un aggiornamento di un riquadro creato da questa connessione.
+
+site.integrate.tilesneeded = suggerimenti di riquadri attivi

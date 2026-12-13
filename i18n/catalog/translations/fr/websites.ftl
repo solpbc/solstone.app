@@ -3037,7 +3037,7 @@ site.integrate.srcresourcesrs = src/resources.rs
 
 site.integrate.suggestacorrectiontoarecordingwhat = suggérer une correction sur un enregistrement, ce qui s’est passé, la personne qui a dit une réplique ou le nom d’une personne, ou suggérer que deux personnes du journal sont la même. elle attend dans les suggestions jusqu’à ton acceptation.
 
-site.integrate.suggestions = suggestions
+site.integrate.suggestions = corrections proposées
 
 site.integrate.theapprovalformpreselectsallfivekinds = le formulaire d’approbation présélectionne les transcriptions, les entités avec leurs photos de profil, les résumés, les notes, les documents et le calendrier. il laisse décochés : inclure l’audio, messages, transactions, texte à l’écran, inclure les captures d’écran, données corporelles, cycle et grossesse, lieux, photos, réseaux sociaux et souvenirs partagés. le préréglage tout laisse aussi réseaux sociaux et souvenirs partagés désactivés tant que tu ne les actives pas dans personnalisé ou dans l’app agents. les connexions existantes gardent les catégories approuvées jusqu’à ce que tu les modifies : une connexion avec les entités garde les photos de profil, une avec le texte à l’écran ne reçoit les captures qu’une fois inclure les captures d’écran activé, et une avec les transcriptions ne reçoit les discussions écrites et les e-mails qu’une fois messages activé, et les extraits audio qu’une fois inclure l’audio activé.
 
@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (to
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crée une clé puis accorde-lui ce dont elle a besoin. une nouvelle clé ne peut utiliser que ses propres notes tant que tu ne lui donnes pas davantage d’accès.
+site.pageintegrate.createakeythengrantitwhat = crée une clé et accorde-lui les permissions nécessaires. par défaut, une nouvelle clé peut utiliser ses propres notes, lire les fichiers des tuiles et proposer des tuiles et des mises à jour.
 
 site.pageintegrate.default = par défaut
 
@@ -4640,3 +4640,21 @@ site.integrate.thunderboltadd = ouvre Settings, Connections, +, MCP server avec 
 site.integrate.thunderboltjsonintro = dans { $slot-1 } sur ordinateur ou sur { $slot-2 }, tu peux aussi coller ceci sous Settings, Connections, +, MCP server, Advanced (JSON), puis cliquer sur Import Servers et sur Authorize sur la carte de connexion (crée d’abord le code d’appairage) :
 site.integrate.thunderboltnotes = trois notes pour { $slot-1 } : garde un nom de connexion court (comme { $slot-2 }) pour que les noms d’outils restent sous les limites des modèles. { $slot-1 } active ses propres Saved memories lors de la configuration ; lui demander de retenir quelque chose écrit donc dans la mémoire intégrée de { $slot-1 }, sauf si tu demandes de l’enregistrer dans ton journal { $slot-2 } ou si tu désactives Saved memories dans les réglages Memory de { $slot-1 }. avec les réglages ordinateur par défaut de { $slot-1 } (Use Cloud Proxy désactivé), les requêtes, réponses et jetons ne passent pas par le serveur de { $slot-1 } ; il en va de même pour le mode local de { $slot-3 } via { $slot-4 }. lorsque Use Cloud Proxy est activé, ou en étant connecté à { $slot-1 } Cloud sur le web, les requêtes, réponses et jetons passent par le serveur de { $slot-1 }.
 site.integrate.listactivitiespagination = sans { $slot-1 }, chaque page de { $slot-2 } donne { $slot-3 } et { $slot-4 }, le nombre d’activités et de jours distincts qu’elle contient, avant la liste des activités ; { $slot-5 } indique si { $slot-6 } lit une autre page, et { $slot-7 } n’est défini à { $slot-8 } que s’il reste d’autres pages.
+
+site.integrate.tiles = tuiles
+
+site.integrate.tileview = une tuile est une petite vue de ton journal que tu ouvres dans l'application { $slot-1 }. ton journal contient une seule tuile de diagnostic. elle n'est pas épinglée.
+
+site.integrate.tileupload = pour importer un fichier, ouvre { $slot-1 } dans ton journal. sélectionne { $slot-2 }ajouter une tuile{ $slot-3 }, puis { $slot-4 }choisir un fichier .tile{ $slot-5 }. choisis le fichier et sélectionne { $slot-6 }ajouter une tuile{ $slot-7 }.
+
+site.integrate.tileask = essaie de demander à un agent connecté de faire ceci : "utilise { $slot-1 } et { $slot-2 } pour me créer une tuile qui montre côte à côte mon sommeil et mes pas des deux dernières semaines." les deux compétences sont publiques ({ $slot-3 }, licence { $slot-4 }).
+
+site.integrate.tileaccess = par défaut, chaque agent connecté peut lire les fichiers de toutes les tuiles et proposer des tuiles et des mises à jour. pour désactiver ces deux outils pour une connexion, ouvre { $slot-1 }agents{ $slot-2 } dans ton journal et désactive les suggestions de tuiles pour cette connexion.
+
+site.integrate.tilereview = examine les suggestions dans { $slot-1 }tuiles{ $slot-2 }. tu peux les ignorer. toi seul peux ajouter ou mettre à jour une tuile et l'ouvrir dans l'application { $slot-3 }.
+
+site.integrate.readtiles = lister les tuiles, examiner une tuile ou lire une partie d'un fichier de son paquet. cet outil ne lit pas les données enregistrées par la tuile.
+
+site.integrate.edittile = proposer une nouvelle tuile, copier une tuile au choix pour en faire une suggestion ou proposer une mise à jour d'une tuile créée par cette connexion.
+
+site.integrate.tilesneeded = suggestions de tuiles activées

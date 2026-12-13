@@ -1,0 +1,23 @@
+{
+  "description": "Journal tiles on the integration guide. Match the journal’s tiles and agents controls.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 650,
+  "source_revision": "831e7f80ea26802008456aac6684343600a689c584fa6b7166c5cfee77d6c636",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "solstone"
+    }
+  ]
+}

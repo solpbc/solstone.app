@@ -2634,7 +2634,7 @@ site.integrate.sometoolresultsincludealinkto = algunos resultados de herramienta
 
 site.integrate.suggestacorrectiontoarecordingwhat = sugerir una corrección a una grabación, a lo que pasó, a quién dijo una línea o al nombre de una persona, o sugerir que dos personas del diario son la misma. queda en sugerencias hasta que la aceptes.
 
-site.integrate.suggestions = sugerencias
+site.integrate.suggestions = correcciones sugeridas
 
 site.integrate.theapprovalformpreselectsallfivekinds = el formulario de aprobación preselecciona transcripciones, entidades y sus fotos de perfil, resúmenes, notas, documentos y calendario. deja sin marcar incluir audio, mensajes, transacciones, texto en pantalla, incluir capturas de pantalla, cuerpo, ciclo y embarazo, lugares, fotos, redes sociales y recuerdos compartidos. el ajuste todo también deja desactivados redes sociales y recuerdos compartidos hasta que los actives en personalizado o en la app de agentes. las conexiones existentes conservan sus tipos aprobados hasta que los cambies: una con entidades conserva las fotos de perfil, una con texto en pantalla recibe capturas solo cuando activas incluir capturas de pantalla, y una con transcripciones recibe chats escritos y correo solo cuando activas mensajes, y clips de audio solo cuando activas incluir audio.
 
@@ -3404,7 +3404,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (lo
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crea una clave y luego concédele los permisos que necesita. una clave nueva solo puede usar sus propias notas hasta que le concedas más.
+site.pageintegrate.createakeythengrantitwhat = crea una clave y dale los permisos que necesita. de forma predeterminada, una clave nueva puede usar sus propias notas, leer archivos de mosaicos y sugerir mosaicos y actualizaciones.
 
 site.pageintegrate.default = predeterminado
 
@@ -4641,3 +4641,21 @@ site.integrate.thunderboltadd = abre Settings, Connections, +, MCP server con tu
 site.integrate.thunderboltjsonintro = en { $slot-1 } de escritorio o en { $slot-2 }, también puedes pegar esto en Settings, Connections, +, MCP server, Advanced (JSON), y luego hacer clic en Import Servers y en Authorize en la tarjeta de conexión (crea primero el código de vinculación):
 site.integrate.thunderboltnotes = tres notas para { $slot-1 }: usa un nombre de conexión corto (como { $slot-2 }) para que los nombres de herramientas no superen los límites del modelo. { $slot-1 } activa sus propias Saved memories durante la configuración, así que pedirle que recuerde algo guarda en la memoria integrada de { $slot-1 } salvo que le pidas guardarlo en tu diario de { $slot-2 } o desactives Saved memories en los ajustes de Memory de { $slot-1 }. con los ajustes predeterminados de escritorio de { $slot-1 } (Use Cloud Proxy desactivado), las solicitudes, respuestas y tokens no pasan por el servidor de { $slot-1 }; lo mismo aplica al modo local de { $slot-3 } a través de { $slot-4 }. cuando Use Cloud Proxy está activado, o al iniciar sesión en { $slot-1 } Cloud en la web, las solicitudes, respuestas y tokens pasan por el servidor de { $slot-1 }.
 site.integrate.listactivitiespagination = sin { $slot-1 }, cada página de { $slot-2 } entrega { $slot-3 } y { $slot-4 }, cuántas actividades y días distintos contiene, antes de la lista de actividades; { $slot-5 } indica si { $slot-6 } lee otra página, y { $slot-7 } se establece en { $slot-8 } solo cuando quedan más páginas.
+
+site.integrate.tiles = mosaicos
+
+site.integrate.tileview = un mosaico es una pequeña vista de tu diario que abres en la app de { $slot-1 }. tu diario incluye un solo mosaico de diagnóstico. viene sin fijar.
+
+site.integrate.tileupload = para subir un archivo, abre { $slot-1 } en tu diario. selecciona { $slot-2 }agregar mosaico{ $slot-3 } y luego { $slot-4 }elegir archivo .tile{ $slot-5 }. elige el archivo y selecciona { $slot-6 }agregar mosaico{ $slot-7 }.
+
+site.integrate.tileask = prueba a pedirle a un agente conectado que haga esto: "usa { $slot-1 } y { $slot-2 } para crear un mosaico que muestre lado a lado mis horas de sueño y mis pasos de las últimas dos semanas". ambas habilidades son públicas ({ $slot-3 }, licencia { $slot-4 }).
+
+site.integrate.tileaccess = de forma predeterminada, cada agente conectado puede leer los archivos de cualquier mosaico y sugerir mosaicos y actualizaciones. para desactivar ambas herramientas para una conexión, abre { $slot-1 }agentes{ $slot-2 } en tu diario y desactiva las sugerencias de mosaicos para esa conexión.
+
+site.integrate.tilereview = revisa las sugerencias en { $slot-1 }mosaicos{ $slot-2 }. puedes descartarlas. solo tú puedes agregar o actualizar un mosaico y abrirlo en la app de { $slot-3 }.
+
+site.integrate.readtiles = listar mosaicos, inspeccionar uno o leer parte de un archivo de su paquete. esta herramienta no lee los datos que guarda el mosaico.
+
+site.integrate.edittile = sugerir un mosaico nuevo, copiar cualquier mosaico como sugerencia o sugerir una actualización de un mosaico creado por esta conexión.
+
+site.integrate.tilesneeded = sugerencias de mosaicos activadas
