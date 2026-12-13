@@ -3924,15 +3924,15 @@
   "catalog/translations/it/websites.ftl": "78e684abbb4e625196ff0841064e85ba7b99e8e333e5852913ca546c6e8a24ab",
   "catalog/translations/my/portal-small.ftl": "aa74b57bddf844a70cff8667c47cbe6687266b80a9d10bc1cd87a7e8da2cf0b4",
   "catalog/translations/my/websites.ftl": "e6932079fdea29f9b28e65000ccfaaa6037b5747306e430cdaeaf21b233e224e",
-  "catalog/translations/te/portal-small.ftl": "6efb0e4b9e4f197d8c00d35d61cc9ccb0c6d8a3e742bffa0beeeffe6c1e3bbea",
-  "catalog/translations/te/websites.ftl": "d36d5cb4b47a3da7b220af1b4aad643c3316ac1db3120c6f7af6c3c128358e08",
+  "catalog/translations/te/portal-small.ftl": "a845eca930644d1d8930295949120113eb502bd2a0bf25aafb53a3acfe58f599",
+  "catalog/translations/te/websites.ftl": "610cfae8988410fc95c50eab5d1e44494fa1c5a9d39d65d35ef9daa7e0b42d20",
   "catalog/translations/th/portal-small.ftl": "310254743bf3a65500f26d8ce3fb53ef5e991cdf144483f7ca3c2813310e6132",
   "catalog/translations/th/websites.ftl": "cb2467984c465c4aebe76b56bbd3b0e8e886bf20656f2e12a83e9c6158a7e353",
   "catalog/translations/zh-Hans/portal-small.ftl": "4aeb6090c211b5ad61758bee08dd78640004f4f7d9d4228b5feeb49c9c268472",
   "catalog/translations/zh-Hans/websites.ftl": "d950eded8d561dd093773683954772bc9ed3d94bbe60e4b31bc2c0be161d4e31",
   "compiler.json": "5e6e5d623685abdbcdb742501e674b96909608c5527ae0733ed132517dab0e52",
   "generated/esm/account/api.mjs": "426ac196eec819cd664bc3d6766ea2b021312c2521c1f2ec91cfc709d83d6b52",
-  "generated/esm/account/catalogs.mjs": "ed713d35d5bb62f2ae24aaa54419e4044a785dee2c3c09dcb64da3c4f0905182",
+  "generated/esm/account/catalogs.mjs": "cadbbd48a439bc3e3a238e969cd3da6a0ce730d29d4e6d1320a5ff10964464c1",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
   "generated/esm/vendor/fluent-bundle/VERSION": "f5e9382967c9833066a55808829f3750fc8e1181b170cafd222c37048bb49a77",
   "generated/esm/vendor/fluent-bundle/ast.d.ts": "45d3d5cdac629749c44d3107cc0ff9c1f3e186e2bb2c99014f8d1fe62e520e07",
@@ -3955,5 +3955,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "6362ce5886902a2db8643e2f64b0895ec034a8ac8d542799319e732809ef5096",
-  "generated/esm/website/catalogs.mjs": "9d188136707d4490e820edec5c76ed0a9fd4faa1b70c0bbe0c831abbb46b3e2c"
+  "generated/esm/website/catalogs.mjs": "5f424587d7b116a2e0f49065e0501f05a535239e0af5fd1acaedf369b436f9f5"
 }

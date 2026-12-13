@@ -1907,7 +1907,7 @@ account.transparency.transientbackupcredentialreservations = తాత్కా�
 
 account.transparency.transientbrokerstate = తాత్కాలిక బ్రోకర్ స్థితి
 
-account.transparency.transientdeletionexportandcredentialchangeproofs = తాత్కాలిక తొలగింపు, ఎక్స్‌పోర్ట్ మరియు క్రెడెన్షియల్ మార్పు రుజువులు
+account.transparency.transientdeletionexportandcredentialchangeproofs = తాత్కాలిక తొలగింపు, ఎగుమతి, క్రెడెన్షియల్ మార్పు రుజువులు
 
 account.transparency.transientdevicedispatchtokens = తాత్కాలిక పరికర డిస్పాచ్ టోకెన్‌లు
 
