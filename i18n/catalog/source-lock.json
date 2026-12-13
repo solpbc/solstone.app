@@ -166070,7 +166070,7 @@
     },
     {
       "id": "site.integrate.facetswithtranscriptsorbody",
-      "source": "232644f515a9e3e01f25e132c4d9c350ac94399f6eb953a978e303d6e7364de0",
+      "source": "90cdf6ac5f610772c190beab1d0991a36f24b6c964e12ac581e59f6db6da4370",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -166687,6 +166687,13 @@
           "protected": "43ea509a2dcc2077b6ff7b002b7dcf4f53aac9ff8f353d68e23838c386a508bc"
         }
       ]
+    },
+    {
+      "id": "site.integrate.glows",
+      "source": "be7bb6b2bd308fe4cc454222967d13983a6465c8002810db39d4fb6dde78e1d8",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "34692dfac7b34db20fa450f072cf4a99abe9484a15910e4e7714aac958e05c1e",
+      "locales": []
     },
     {
       "id": "site.integrate.groupbyalsotakeshoureachactivitys",
@@ -169170,7 +169177,7 @@
     },
     {
       "id": "site.integrate.theapprovalformpreselectsallfivekinds",
-      "source": "c1dc21048a355c059755d4e5e58031c8506220366cdd5ef2d551876711af8dd8",
+      "source": "d3aa5b73c05a3de04d67c5e78a74706fe4c4bdda52aa791015cec718f0a4f7c4",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -169804,7 +169811,7 @@
     },
     {
       "id": "site.integrate.transcriptsfacetsscreentextorbodyeach",
-      "source": "1e23f1bf558951217a5f330eae321004b74b288425a1637e8e8d1c43f42a67d5",
+      "source": "100d1fdbc1957456624031514e2c20e2bd1b8c915baf4d6a7e42c1391cd02565",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -169866,7 +169873,7 @@
     },
     {
       "id": "site.integrate.transcriptsorbodyeachsegmentstillneeds",
-      "source": "72bfeb88870d0ef7a5aa9da497d7d93eea3ca00525e6aa3672250a4f073f3832",
+      "source": "c4f22eeeb97f7a47c919cdbf01ecc89f4ef0a75e7dd716357303200eb199b020",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -169928,7 +169935,7 @@
     },
     {
       "id": "site.integrate.transcriptsscreentextorbody",
-      "source": "9eb910b90e9c648e7592cf58574825fa2e9d8395d5ac8835d29ebe8dab6bffaf",
+      "source": "6376495323402255f8af5bfa57139cbb310cbb420d2b4008f2188f63446fd8aa",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

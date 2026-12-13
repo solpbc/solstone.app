@@ -52083,6 +52083,29 @@
       "selector": null
     },
     {
+      "id": "site.integrate.glows",
+      "resource": "m736974652e696e746567726174652e676c6f7773",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.groupbyalsotakeshoureachactivitys",
       "resource": "m736974652e696e746567726174652e67726f75706279616c736f74616b6573686f757265616368616374697669747973",
       "namespace": "site.integrate",

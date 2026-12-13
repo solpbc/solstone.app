@@ -9000,6 +9000,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.glows": {
+    resourceKey: "m736974652e696e746567726174652e676c6f7773",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.groupbyalsotakeshoureachactivitys": {
     resourceKey: "m736974652e696e746567726174652e67726f75706279616c736f74616b6573686f757265616368616374697669747973",
     formatIntent: "text",
