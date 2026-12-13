@@ -20,6 +20,10 @@ import {
   websiteTemplate,
   websiteTextFor,
 } from '../i18n/website.mjs';
+import {
+  installCommandLanguageActive,
+  prefixInstallCommands,
+} from './install-command-lang.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const pages = join(root, 'i18n/pages');
@@ -33,20 +37,35 @@ function* templates(directory) {
   }
 }
 
-function renderTemplate(relPath, { locale, explicit, packaged, textFor }) {
+function renderTemplate(relPath, {
+  locale,
+  explicit,
+  packaged,
+  textFor,
+  commandLanguageActive = installCommandLanguageActive,
+}) {
   const message = (id, values) => textFor(locale, id, values);
-  const rendered = websiteTemplate(readFileSync(join(pages, relPath), 'utf8'), message, locale);
+  let rendered = websiteTemplate(readFileSync(join(pages, relPath), 'utf8'), message, locale);
   const entry = LOCALIZED_BY_TEMPLATE.get(relPath);
-  if (!entry) return rendered;
-  return finalizeWebsitePage(rendered, {
-    route: entry.route,
-    locale,
-    explicit,
-    indexable: entry.indexable,
-    pickerPlacement: entry.pickerPlacement ?? 'footer',
-    packaged,
-    message,
-  });
+  if (entry) {
+    rendered = finalizeWebsitePage(rendered, {
+      route: entry.route,
+      locale,
+      explicit,
+      indexable: entry.indexable,
+      pickerPlacement: entry.pickerPlacement ?? 'footer',
+      packaged,
+      message,
+    });
+  }
+  if (relPath === 'install.html' && commandLanguageActive) {
+    rendered = prefixInstallCommands(rendered, locale);
+  }
+  return rendered;
+}
+
+export function renderWebsiteFile(relPath, options) {
+  return renderTemplate(relPath, options);
 }
 
 function appendLocaleHeaders(baseHeaders, packaged) {
@@ -60,6 +79,7 @@ export async function buildDist({
   outDir = 'dist/public',
   packaged = PACKAGED_LOCALES,
   textFor = websiteTextFor,
+  commandLanguageActive = installCommandLanguageActive,
 } = {}) {
   const targetDir = resolve(root, outDir);
   rmSync(targetDir, { recursive: true, force: true });
@@ -78,7 +98,9 @@ export async function buildDist({
   for (const entry of LOCALIZED_TEMPLATES) {
     const html = entry.isDayground
       ? buildDaygroundPage({ locale: SOURCE_LOCALE, explicit: false, packaged, textFor, vec })
-      : renderTemplate(entry.template, { locale: SOURCE_LOCALE, explicit: false, packaged, textFor });
+      : renderTemplate(entry.template, {
+        locale: SOURCE_LOCALE, explicit: false, packaged, textFor, commandLanguageActive,
+      });
     writeTarget(entry.template, html);
   }
 
@@ -88,7 +110,9 @@ export async function buildDist({
     for (const entry of LOCALIZED_TEMPLATES) {
       const html = entry.isDayground
         ? buildDaygroundPage({ locale, explicit: true, packaged, textFor, vec })
-        : renderTemplate(entry.template, { locale, explicit: true, packaged, textFor });
+        : renderTemplate(entry.template, {
+          locale, explicit: true, packaged, textFor, commandLanguageActive,
+        });
       writeTarget(join(slug, entry.template), html);
     }
   }
