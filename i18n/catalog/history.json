@@ -51110,6 +51110,64 @@
       "selector": null
     },
     {
+      "id": "site.integrate.chatgpt",
+      "resource": "m736974652e696e746567726174652e63686174677074",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "ChatGPT"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.chatgptadd",
+      "resource": "m736974652e696e746567726174652e63686174677074616464",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "chatgpt.com"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "solstone.me"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.chatgptauth",
+      "resource": "m736974652e696e746567726174652e6368617467707461757468",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.integrate.cycleandpregnancyneedsbodyandits",
       "resource": "m736974652e696e746567726174652e6379636c65616e64707265676e616e63796e65656473626f6479616e64697473",
       "namespace": "site.integrate",

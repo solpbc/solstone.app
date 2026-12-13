@@ -8886,6 +8886,24 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.chatgpt": {
+    resourceKey: "m736974652e696e746567726174652e63686174677074",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.chatgptadd": {
+    resourceKey: "m736974652e696e746567726174652e63686174677074616464",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.chatgptauth": {
+    resourceKey: "m736974652e696e746567726174652e6368617467707461757468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.cycleandpregnancyneedsbodyandits": {
     resourceKey: "m736974652e696e746567726174652e6379636c65616e64707265676e616e63796e65656473626f6479616e64697473",
     formatIntent: "text",

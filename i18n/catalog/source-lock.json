@@ -165676,6 +165676,27 @@
       ]
     },
     {
+      "id": "site.integrate.chatgpt",
+      "source": "a6901478f90b00cb33b7d221e9f6c2bccb6b826c06cd99cd364c1a6b2d8a3c0d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "9d2b2de5f50b2fb46d5830ef7f5d5abd06a2ee3b7d37e31a58d12ce4dbf1c702",
+      "locales": []
+    },
+    {
+      "id": "site.integrate.chatgptadd",
+      "source": "1ef8fd165d0eba46909205aab68010078a2ed0493306455c0869efdc22639634",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "20ae81750086a7e6ab17f71a769bfa8bd8f4793ece57a314c6e3daba161a48d5",
+      "locales": []
+    },
+    {
+      "id": "site.integrate.chatgptauth",
+      "source": "5ea67b286bd92cdf2e0d32ea890087602228f8bdf43e6f902d9867555d79a202",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.integrate.cycleandpregnancyneedsbodyandits",
       "source": "9e266cd2dd3de6b30977232b00a3c0d5d579841c888a4521727aa898fec55d06",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
