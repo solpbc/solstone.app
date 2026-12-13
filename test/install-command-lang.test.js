@@ -173,8 +173,8 @@ async function copiedCommands(html) {
   return written;
 }
 
-test("the install-command switch is off and the renderer does not read the installer scripts", () => {
-  assert.equal(installCommandLanguageActive, false);
+test("the install-command switch is on and the renderer does not read the installer scripts", () => {
+  assert.equal(installCommandLanguageActive, true);
   for (const rel of ["scripts/render-website.mjs", "scripts/install-command-lang.mjs"]) {
     const src = read(rel);
     assert.doesNotMatch(src, /readFileSync\([^)]*install\.sh/);
@@ -182,8 +182,8 @@ test("the install-command switch is off and the renderer does not read the insta
   }
   const install = read("public/install.sh");
   const platform = read("public/platform-install.sh");
-  assert.equal(install.includes("SOLSTONE_INSTALL_LANG"), false);
-  assert.equal(platform.includes("SOLSTONE_INSTALL_LANG"), false);
+  assert.equal(install.includes("SOLSTONE_INSTALL_LANG"), true);
+  assert.equal(platform.includes("SOLSTONE_INSTALL_LANG"), true);
 });
 
 test("with the switch off, every packaged install page keeps today's pipes", () => {

@@ -1,9 +1,8 @@
 import { PACKAGED_LOCALES } from '../i18n/website.mjs';
 
-// The copied install command stays as written until both live installer
-// URLs honor SOLSTONE_INSTALL_LANG. Turning this on is a separate change,
-// after those URLs have been checked.
-export const installCommandLanguageActive = false;
+// Both public installer URLs honor SOLSTONE_INSTALL_LANG. The install page
+// sets that variable to the packaged locale on each install.sh pipe.
+export const installCommandLanguageActive = true;
 
 const PACKAGED = new Set(PACKAGED_LOCALES);
 const PIPE = 'https://solstone.app/install.sh | sh';

@@ -206,7 +206,7 @@
                             <summary>prefer the terminal?</summary>
                             <div class="detail-body">
                                 <p>install both mac apps with one command:</p>
-                                <pre id="macos-commands">curl -fsSL https://solstone.app/install.sh | sh -s -- --components all</pre>
+                                <pre id="macos-commands">curl -fsSL https://solstone.app/install.sh | SOLSTONE_INSTALL_LANG=en-US sh -s -- --components all</pre>
                                 <div class="actions"><button class="btn btn-secondary btn-sm copy-btn" data-target="macos-commands" hidden>copy command</button></div>
                                 <p class="copy-message" role="status" id="macos-commands-status"></p>
                                 <p>for just one, replace <code>all</code> with <code>journal</code> or <code>app</code>. the installer verifies the download and puts the app in <code>/Applications</code>. updates stay inside each app.</p>
@@ -230,7 +230,7 @@
                                 <h4>set up your journal</h4>
                                 <p>the installer verifies releases with minisign and downloads a pinned copy if you don't have it. your journal also needs your system's OpenMP runtime: <code>sudo apt install libgomp1</code>, <code>sudo dnf install libgomp</code> or <code>sudo pacman -S gcc-libs</code>. if it's missing, the installer shows you how to add it.</p>
                                 <p>run this command in your terminal. it installs your journal and starts it.</p>
-                                <pre id="linux-commands">curl -fsSL https://solstone.app/install.sh | sh</pre>
+                                <pre id="linux-commands">curl -fsSL https://solstone.app/install.sh | SOLSTONE_INSTALL_LANG=en-US sh</pre>
                                 <div class="actions"><button class="btn btn-secondary btn-sm copy-btn" data-target="linux-commands" hidden>copy command</button></div>
                                 <p class="copy-message" role="status" id="linux-commands-status"></p>
                                 <p>the installer opens setup in your browser. if it cannot, use the link it prints. on a computer without a desktop, it also prints how to open setup from another computer.</p>
@@ -238,7 +238,7 @@
                             <li id="linux-app">
                                 <h4>add the desktop app</h4>
                                 <p>the solstone app takes in what you share from your desktop, and all of it goes into your journal. run the same command and choose desktop, or run this one:</p>
-                                <pre id="linux-app-commands">curl -fsSL https://solstone.app/install.sh | sh -s -- --components desktop</pre>
+                                <pre id="linux-app-commands">curl -fsSL https://solstone.app/install.sh | SOLSTONE_INSTALL_LANG=en-US sh -s -- --components desktop</pre>
                                 <div class="actions"><button class="btn btn-secondary btn-sm copy-btn" data-target="linux-app-commands" hidden>copy command</button></div>
                                 <p class="copy-message" role="status" id="linux-app-commands-status"></p>
                                 <p>then open solstone from your app menu. with your journal on this computer, its <strong>journal</strong> tab finds it and one press connects. with a journal on another computer, open <strong>network</strong> in that journal, choose <strong>pair a device</strong> to make a pairing link, and paste it in the tab, or open the link and choose <strong>open in the solstone app</strong>. if solstone doesn't open from your app menu, the <a href="https://github.com/solpbc/solstone-linux/blob/main/INSTALL.md">linux app guide</a> lists the packages it needs, and it also covers pairing from a terminal.</p>
@@ -325,7 +325,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                         <h3 id="tmux-heading">from your terminal</h3>
                         <p class="requirements">part of the solstone app on mac and linux, for a computer with tmux on it and a journal already set up.</p>
                         <p>turn on terminal in the solstone app's settings and it takes in your tmux sessions, and all of it goes into your journal. on a linux computer with no desktop, the app runs with terminal alone. there, pair it with your journal, then run <code>solstone-linux terminal on</code>.</p>
-                        <p>already have solstone for tmux? on a mac, or if you set it up by hand from its guide, add the solstone app and turn on terminal; it asks before moving it in. otherwise, on linux, run <code>solstone update --lane release</code> and it asks before moving it into the solstone app. no <code>solstone</code> command on that computer? run <code>curl -fsSL https://solstone.app/install.sh | sh -s -- --upgrade --components tmux</code> instead.</p>
+                        <p>already have solstone for tmux? on a mac, or if you set it up by hand from its guide, add the solstone app and turn on terminal; it asks before moving it in. otherwise, on linux, run <code>solstone update --lane release</code> and it asks before moving it into the solstone app. no <code>solstone</code> command on that computer? run <code>curl -fsSL https://solstone.app/install.sh | SOLSTONE_INSTALL_LANG=en-US sh -s -- --upgrade --components tmux</code> instead.</p>
                         <div class="actions"><a class="btn btn-primary" href="#macos">the solstone app for mac</a> <a class="btn btn-secondary" href="#linux">the solstone app for linux</a></div>
                     </section>
 
