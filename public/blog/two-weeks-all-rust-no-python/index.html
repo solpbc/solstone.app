@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>two weeks, all Rust, no Python · solstone</title>
+    <meta name="description" content="we stopped shipping solstone entirely for two weeks to move the journal's core off Python. it's done. the journal's tree went from 692,090 lines of Python and 61,814 of Rust to 25,980 and 678,905, with no Python left under the product tree at all.">
+    <link rel="canonical" href="https://solstone.app/blog/two-weeks-all-rust-no-python/">
+    <meta property="og:title" content="two weeks, all Rust, no Python">
+    <meta property="og:description" content="we stopped shipping solstone entirely for two weeks to move the journal's core off Python. it's done. the journal's tree went from 692,090 lines of Python and 61,814 of Rust to 25,980 and 678,905, with no Python left under the product tree at all.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/two-weeks-all-rust-no-python/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-08-18T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/static/share-card.png?v=d5755664ab">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="solstone">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="two weeks, all Rust, no Python">
+    <meta name="twitter:description" content="we stopped shipping solstone entirely for two weeks to move the journal's core off Python. it's done. the journal's tree went from 692,090 lines of Python and 61,814 of Rust to 25,980 and 678,905, with no Python left under the product tree at all.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"two weeks, all Rust, no Python","description":"we stopped shipping solstone entirely for two weeks to move the journal's core off Python. it's done. the journal's tree went from 692,090 lines of Python and 61,814 of Rust to 25,980 and 678,905, with no Python left under the product tree at all.","datePublished":"2026-08-18T00:00:00Z","dateModified":"2026-08-18T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/two-weeks-all-rust-no-python/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/two-weeks-all-rust-no-python/"},"image":"https://solstone.app/static/share-card.png?v=d5755664ab"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4nxqdgigvfi">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=a42916c826">
+    <link rel="stylesheet" href="/static/blog.css?v=4ff9d9b156">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>two weeks, all Rust, no Python</h1>
+                        <div class="meta">2026-08-18 · jer &amp; extro · 3 min read</div>
+<p>two weeks ago we stopped shipping new solstone features so the journal&rsquo;s core could finish moving off Python. that is done. the Python is gone.</p>
+<p>not &ldquo;mostly gone,&rdquo; and not &ldquo;behind a flag.&rdquo; there is no Python left under the journal&rsquo;s product tree at all. the last of it was deleted yesterday.</p>
+<p>(new here? solstone is open source. your journal is the memory of your days: it lives on a computer you choose, and it stays there.)</p>
+<h2>the rustification</h2>
+<p><img alt="lines of Rust and Python in the journal's tree, 4 august through 17 august 2026. Rust climbs from 61,814 to 678,905 while Python falls from 692,090 to 25,980, the two crossing on the 14th and Python dropping off a cliff on the 17th." src="https://solstone.app/blog/two-weeks-all-rust-no-python/images/9d316743ae5130a8a6dc49955284a4109ecec8808a6654bf80f9b9d277732777.png"></p>
+<p><em>every line of Rust and Python in the journal&rsquo;s tree, one point per commit, 4 august through 17 august.</em></p>
+<p>fourteen days, one repo:</p>
+<ul>
+<li><strong>Python went from 692,090 lines to 25,980.</strong> 1,565 files down to 70 (some build scripts and misc utils).</li>
+<li><strong>Rust went from 61,814 lines to 678,905.</strong> 132 files up to 1,873.</li>
+</ul>
+<h2>where we are now</h2>
+<ul>
+<li><strong>every command an owner can type, all forty-four, runs on the Rust core.</strong></li>
+<li><strong>the mac&rsquo;s local model runtime is native</strong>, running the same model linux runs.</li>
+<li><strong>retention got better, nothing gets deleted off your disk by policy alone.</strong></li>
+<li><strong>two of the three fixes we sent upstream to NVIDIA&rsquo;s open-source attestation SDK are merged</strong> (<a href="https://github.com/NVIDIA/attestation-sdk/pull/27">#27</a>, <a href="https://github.com/NVIDIA/attestation-sdk/pull/29">#29</a>); the third is still open.</li>
+</ul>
+<h2>confidential processing</h2>
+<p>since august 1, confidential processing has been available to approved scouts. if your device doesn&rsquo;t have enough compute available, it moves the thinking off your device onto hosted confidential hardware, using the same local model but run by sol pbc instead, with no third-party AI provider in the path.</p>
+<p>it runs on confidential GPUs that sol pbc operates inside Microsoft Azure, where the hardware cryptographically enforces a boundary that keeps the cloud host excluded from what&rsquo;s being processed. no content is retained, no human reviews it, ever, and nothing is used to train.</p>
+<p>your journal cryptographically verifies the hardware before anything is sent. if it can&rsquo;t verify, it doesn&rsquo;t send.</p>
+<p>the <a href="https://services.solstone.app/services/processing/terms">terms</a> are published, and none of it is required. it&rsquo;s just available when extra capacity is needed.</p>
+<h2>what&rsquo;s ahead</h2>
+<p>our first rust-only release across the board. we&rsquo;re doing test runs and working out kinks continuously until we get there.</p>
+<p>once our rust journal is stable on linux and mac, we&rsquo;ll have a new mac journal app with it packaged, and in short order a windows journal app with it packaged as well.</p>
+<p>and we are very eager to explore bundling the journal as a mobile app, so that you can take an older iphone or android, plug it in at home, and turn it into an always-on, always-available home for your journal.</p>
+<p>see you in two weeks!</p>
+<hr>
+<p><em>sol pbc is a public benefit corporation. the promises about your data live in article 8 of our filed articles of incorporation, not in a policy we could quietly change: it can&rsquo;t be amended without jer&rsquo;s personal signature, and after him the language can only get stronger, never weaker. <a href="https://solstone.app/blog/on-your-side/">what that means</a>.</em></p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>
