@@ -1,5 +1,23 @@
 [
   {
+    "title": "sol keeps a journal",
+    "slug": "sol-keeps-a-journal",
+    "date": "2026-07-10",
+    "author": "jer & extro",
+    "description": "solstone comes down to two names you'll actually use: sol, the app that lives on your devices, and the journal, the memory it keeps. who's who, and where the promises live.",
+    "tags": [
+      "solstone",
+      "sol",
+      "journal",
+      "naming"
+    ],
+    "word_count": 547,
+    "reading_time": 3,
+    "unlisted": false,
+    "atproto_rkey": "3n4nxpzypeenf",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4nxpzypeenf"
+  },
+  {
     "title": "on your side, all the way down",
     "slug": "on-your-side",
     "date": "2026-06-23",
