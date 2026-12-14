@@ -4673,3 +4673,4 @@ site.releases.introgarmin = hier stehen die Änderungen an der { $slot-1 }-Uhr-A
 site.releases.getitonconnectiq = bei { $slot-1 } holen →
 site.releases.articlethesolstoneappforgarmin = die { $slot-1 }-App für { $slot-2 } { $version }
 site.releases.seegarminwatchappreleasenotesongithub = Versionshinweise der { $slot-1 }-Uhr-App auf { $slot-2 } ansehen →
+site.chrome.blog = Blog

@@ -92,7 +92,7 @@ test("/brand is in the sitemap, llms.txt and the site footer", () => {
 });
 
 // Pages answered by the worker or a .html asset rather than a file at the path.
-const PAGES = new Set(["/", "/brand", "/brand/logo", "/brand/system", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
+const PAGES = new Set(["/", "/blog/", "/brand", "/brand/logo", "/brand/system", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
 
 function isKnownPage(ref) {
   if (PAGES.has(ref)) return true;

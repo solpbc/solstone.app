@@ -4673,3 +4673,4 @@ site.releases.introgarmin = 这些是 { $slot-1 } 手表应用自己的更改：
 site.releases.getitonconnectiq = 在 { $slot-1 } 获取 →
 site.releases.articlethesolstoneappforgarmin = 用于 { $slot-2 } 的 { $slot-1 } 应用 { $version }
 site.releases.seegarminwatchappreleasenotesongithub = 查看 { $slot-2 } 上的 { $slot-1 } 手表应用发布说明 →
+site.chrome.blog = 博客

@@ -4674,3 +4674,4 @@ site.releases.introgarmin = ఇవి { $slot-1 } వాచ్ యాప్ య�
 site.releases.getitonconnectiq = { $slot-1 } లో పొందండి →
 site.releases.articlethesolstoneappforgarmin = { $slot-2 } కోసం { $slot-1 } యాప్ { $version }
 site.releases.seegarminwatchappreleasenotesongithub = { $slot-2 } లో { $slot-1 } వాచ్ యాప్ రిలీజ్ నోట్స్ చూడండి →
+site.chrome.blog = బ్లాగ్

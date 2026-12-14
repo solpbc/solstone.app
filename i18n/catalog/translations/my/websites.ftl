@@ -4673,3 +4673,4 @@ site.releases.introgarmin = ဤသည်တို့မှာ { $slot-1 } နာ
 site.releases.getitonconnectiq = { $slot-1 } တွင် ရယူရန် →
 site.releases.articlethesolstoneappforgarmin = { $slot-2 } အတွက် { $slot-1 } အက်ပ် { $version }
 site.releases.seegarminwatchappreleasenotesongithub = { $slot-1 } နာရီအက်ပ် ဗားရှင်းအသစ် မှတ်စုများကို { $slot-2 } တွင် ကြည့်ရန် →
+site.chrome.blog = ဘလော့ဂ်

@@ -14,7 +14,7 @@
 // signal available without a network fetch).
 
 import { execSync } from "node:child_process";
-import { existsSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { orderedLocales, PACKAGED_LOCALES, SOURCE_LOCALE, websiteLocaleSlug } from "../i18n/website.mjs";
@@ -88,10 +88,22 @@ function lastmod(file) {
   return value;
 }
 
+export function readBlogPosts(rootDir = repoRoot) {
+  const manifest = resolve(rootDir, "public/blog/posts.json");
+  if (!existsSync(manifest)) return [];
+  const raw = JSON.parse(readFileSync(manifest, "utf8"));
+  if (!Array.isArray(raw)) {
+    throw new Error(`Invalid blog manifest (expected array): ${manifest}`);
+  }
+  return raw;
+}
+
 export function buildSitemap({
   packaged = PACKAGED_LOCALES,
   lastmodFor = lastmod,
   checkExists = (rel) => existsSync(resolve(repoRoot, rel)),
+  blogIndexExists = undefined,
+  blogPosts = undefined,
 } = {}) {
   const newest = (files) => files.map(lastmodFor).sort().at(-1);
   const entries = [];
@@ -101,7 +113,34 @@ export function buildSitemap({
     entries.push({ path, file, loc, lastmod: newest([file, ...GLOBAL_LASTMOD_FILES]) });
   }
 
-  // Emit non-English prefixed URLs (excluding /en/* and unlocalized /tech).
+  // English-only blog routes (/blog/ and every listed post from public/blog/posts.json).
+  const hasBlogIndex =
+    blogIndexExists !== undefined ? Boolean(blogIndexExists) : checkExists("public/blog/index.html");
+  if (hasBlogIndex) {
+    entries.push({
+      path: "/blog/",
+      file: "public/blog/index.html",
+      loc: `${BASE}/blog/`,
+      lastmod: newest(["public/blog/index.html", ...GLOBAL_LASTMOD_FILES]),
+    });
+  }
+
+  const posts = blogPosts !== undefined ? blogPosts : readBlogPosts(repoRoot);
+  for (const post of posts) {
+    if (post.unlisted) continue;
+    const postFile = `public/blog/${post.slug}/index.html`;
+    if (!checkExists(postFile)) {
+      throw new Error(`Missing blog post HTML for sitemap slug ${post.slug}: ${postFile}`);
+    }
+    entries.push({
+      path: `/blog/${post.slug}/`,
+      file: postFile,
+      loc: `${BASE}/blog/${post.slug}/`,
+      lastmod: newest([postFile, ...GLOBAL_LASTMOD_FILES]),
+    });
+  }
+
+  // Emit non-English prefixed URLs (excluding /en/* and unlocalized /tech and /blog/*).
   for (const locale of orderedLocales(packaged)) {
     if (locale === SOURCE_LOCALE) continue;
     const translationFile = `i18n/catalog/translations/${locale}/websites.ftl`;

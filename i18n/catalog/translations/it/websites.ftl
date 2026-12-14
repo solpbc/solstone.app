@@ -4674,3 +4674,4 @@ site.releases.introgarmin = qui trovi le novità dell'app per orologio { $slot-1
 site.releases.getitonconnectiq = scarica su { $slot-1 } →
 site.releases.articlethesolstoneappforgarmin = l'app di { $slot-1 } per { $slot-2 } { $version }
 site.releases.seegarminwatchappreleasenotesongithub = vedi le note di versione dell'app per orologio { $slot-1 } su { $slot-2 } →
+site.chrome.blog = blog

@@ -4673,3 +4673,4 @@ site.releases.introgarmin = ये { $slot-1 } घड़ी ऐप के अप
 site.releases.getitonconnectiq = { $slot-1 } से प्राप्त करें →
 site.releases.articlethesolstoneappforgarmin = { $slot-2 } के लिए { $slot-1 } ऐप { $version }
 site.releases.seegarminwatchappreleasenotesongithub = { $slot-2 } पर { $slot-1 } घड़ी ऐप के रिलीज़ नोट देखें →
+site.chrome.blog = ब्लॉग

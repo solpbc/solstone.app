@@ -16,6 +16,7 @@
 - [[i18n:site.llmstxt.galleryhttpssolstoneappgallery]]
 - [[i18n:site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone]]
 - [[i18n:site.llmstxt.techhttpssolstoneapptechhowsolstone]]
+- [[i18n:site.llmstxt.blog]]
 - [[i18n:site.llmstxt.integratehttpssolstoneappintegrateconnectingan]]
 - [[i18n:site.llmstxt.installguidehttpsgithubcomsolpbcsolstone]]
 - [[i18n:site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal]]

@@ -3956,3 +3956,6 @@ site.releases.articlethesolstoneappforgarmin = the { $slot-1 } app for { $slot-2
 site.releases.seegarminwatchappreleasenotesongithub = see { $slot-1 } watch app release notes on { $slot-2 } →
 
 site.integrate.home = { $slot-1 }home{ $slot-2 } covers arrivals, departures, named zones and household events from Home Assistant. an agent can read these moments only if you select home and give it access across the whole journal.
+
+site.chrome.blog = blog
+site.llmstxt.blog = [blog]({ $slot-1 } updates, walkthroughs, and notes on { $slot-2 }, the journal, the apps, and how they work

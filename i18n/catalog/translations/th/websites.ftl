@@ -4673,3 +4673,4 @@ site.releases.introgarmin = การเปลี่ยนแปลงเฉพ�
 site.releases.getitonconnectiq = ดาวน์โหลดบน { $slot-1 } →
 site.releases.articlethesolstoneappforgarmin = แอป { $slot-1 } สำหรับ { $slot-2 } รุ่น { $version }
 site.releases.seegarminwatchappreleasenotesongithub = ดูบันทึกประจำรุ่นของแอปนาฬิกา { $slot-1 } บน { $slot-2 } →
+site.chrome.blog = บล็อก

@@ -56,7 +56,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=471195247b">
+    <link rel="stylesheet" href="/static/site.css?v=a42916c826">
     <style>
         .page-intro .btn, .page-intro .store-badge { margin-top: 18px; }
         .stream-switch {
@@ -108,6 +108,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
                     <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                     <a href="/features">[[i18n:site.n404.features]]</a>
                     <a href="/tech">[[i18n:site.chrome.tech]]</a>
+                    <a href="/blog/">[[i18n:site.chrome.blog]]</a>
                     <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
                     <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
                     <a class="btn btn-primary btn-sm" href="/install">[[i18n:site.chrome.getstarted]]</a>
@@ -121,6 +122,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
                             <a href="/gallery">[[i18n:site.chrome.gallery]]</a>
                             <a href="/features">[[i18n:site.n404.features]]</a>
                             <a href="/tech">[[i18n:site.chrome.tech]]</a>
+                            <a href="/blog/">[[i18n:site.chrome.blog]]</a>
                             <a href="https://github.com/solpbc">[[i18n:site.chrome.opensource]]</a>
                             <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
                         </nav>
@@ -165,6 +167,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
                     <a href="https://services.solstone.app">[[i18n:site.chrome.services]]</a>
                     <a href="https://solpbc.org/privacy">[[i18n:site.chrome.privacy]]</a>
                     <a href="/releases">[[i18n:site.chrome.releases]]</a>
+                    <a href="/blog/">[[i18n:site.chrome.blog]]</a>
                     <a href="https://trust.solstone.app">[[i18n:site.chrome.trust]]</a>
                     <a href="https://support.solstone.app">[[i18n:site.chrome.support]]</a>
                     <a href="/brand">[[i18n:site.n404.brand]]</a>

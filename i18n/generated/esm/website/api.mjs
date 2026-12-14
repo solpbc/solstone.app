@@ -3299,6 +3299,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.chrome.blog": {
+    resourceKey: "m736974652e6368726f6d652e626c6f67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.chrome.download": {
     resourceKey: "m736974652e6368726f6d652e646f776e6c6f6164",
     formatIntent: "text",
@@ -9578,6 +9584,12 @@ const MESSAGES = {
   },
   "site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone": {
     resourceKey: "m736974652e6c6c6d737478742e617070646576656c6f706d656e746874747073676974687562636f6d736f6c706263736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.llmstxt.blog": {
+    resourceKey: "m736974652e6c6c6d737478742e626c6f67",
     formatIntent: "text",
     arguments: [
     ],

@@ -310,6 +310,7 @@ test("prefixLocalizedLinks and stripLocaleLinksForAuto preserve picker links and
     '<a href="/brand/dayground.md">md</a>' +
     '<a href="/static/site.css">css</a>' +
     '<a href="/tech">tech</a>' +
+    '<a href="/blog/">blog</a>' +
     '<a href="https://example.com/install">ext</a>';
   const prefixed = prefixLocalizedLinks(input, "de");
   assert.ok(prefixed.includes('<a class="lockup" href="/de/">home</a>'));
@@ -320,6 +321,7 @@ test("prefixLocalizedLinks and stripLocaleLinksForAuto preserve picker links and
   assert.ok(prefixed.includes('href="/brand/dayground.md"'));
   assert.ok(prefixed.includes('href="/static/site.css"'));
   assert.ok(prefixed.includes('href="/tech"'));
+  assert.ok(prefixed.includes('href="/blog/"'));
   assert.ok(prefixed.includes('href="https://example.com/install"'));
 
   const withPicker =
@@ -334,6 +336,7 @@ test("prefixLocalizedLinks and stripLocaleLinksForAuto preserve picker links and
   const auto = stripLocaleLinksForAuto(withPicker, "de");
   assert.ok(auto.includes('<a class="lockup" href="/">home</a>'));
   assert.ok(auto.includes('<a href="/install#macos">install</a>'));
+  assert.ok(auto.includes('href="/blog/"'));
   assert.doesNotMatch(auto, /lang-picker-auto/);
   assert.ok(auto.includes('<a href="/de/install" lang="de" hreflang="de" aria-current="page">Deutsch</a>'));
   assert.ok(auto.includes('<a href="/en/install" lang="en" hreflang="en">English</a>'));
@@ -804,6 +807,8 @@ test("buildSitemap scales with packaged locales, excludes /en/* and /tech prefix
       seen.push(file);
       return file.includes("zh-Hans") ? "2026-12-07" : "2026-11-01";
     },
+    blogIndexExists: false,
+    blogPosts: [],
   });
   const localizedPageCount = PAGES.filter(([p]) => p !== "/tech").length;
   const expectedTotal = PAGES.length + (ALL_TEN.length - 1) * localizedPageCount;
@@ -819,8 +824,45 @@ test("buildSitemap scales with packaged locales, excludes /en/* and /tech prefix
   assert.ok(seen.includes("i18n/catalog/translations/zh-Hans/websites.ftl"));
 
   assert.throws(
-    () => buildSitemap({ packaged: ["en-US", "xx-Missing"], lastmodFor: () => "2026-12-07" }),
+    () => buildSitemap({ packaged: ["en-US", "xx-Missing"], lastmodFor: () => "2026-12-07", blogIndexExists: false, blogPosts: [] }),
     /Missing translation catalog/,
+  );
+});
+
+test("buildSitemap includes English-only /blog/ and listed posts, excludes unlisted posts, and throws on missing post HTML", () => {
+  const present = new Set([
+    "i18n/catalog/translations/de/websites.ftl",
+    "public/blog/index.html",
+    "public/blog/post-one/index.html",
+    "public/blog/post-two/index.html",
+  ]);
+  const { xml } = buildSitemap({
+    packaged: ["en-US", "de"],
+    lastmodFor: () => "2026-12-14",
+    checkExists: (rel) => present.has(rel),
+    blogIndexExists: true,
+    blogPosts: [
+      { slug: "post-one", unlisted: false },
+      { slug: "post-two" },
+      { slug: "secret-post", unlisted: true },
+    ],
+  });
+  assert.match(xml, /<loc>https:\/\/solstone\.app\/blog\/<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/solstone\.app\/blog\/post-one\/<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/solstone\.app\/blog\/post-two\/<\/loc>/);
+  assert.doesNotMatch(xml, /secret-post/);
+  assert.doesNotMatch(xml, /<loc>https:\/\/solstone\.app\/de\/blog/);
+
+  assert.throws(
+    () =>
+      buildSitemap({
+        packaged: ["en-US"],
+        lastmodFor: () => "2026-12-14",
+        checkExists: () => false,
+        blogIndexExists: true,
+        blogPosts: [{ slug: "missing-post", unlisted: false }],
+      }),
+    /Missing blog post HTML for sitemap slug missing-post/,
   );
 });
 
@@ -864,6 +906,9 @@ test("wrangler.toml run_worker_first matches negotiated/dynamic routes and exclu
     "/oauth/mcp-client-metadata.json",
     "/oauth/mail-client-metadata.json",
     "/.well-known/site.standard.publication/releases",
+    "/.well-known/site.standard.publication/blog",
+    "/blog/",
+    "/blog/feed.xml",
     "/install.sh",
     "/platform-install.sh",
     "/robots.txt",

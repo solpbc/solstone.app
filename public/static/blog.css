@@ -1,0 +1,229 @@
+/* solstone.app/blog — blog index and article styling on the shared site system.
+   Load after tokens.css, tokens-dark.css, and site.css. Every colour comes from
+   the canon tokens; no literals, no backdrop blur. */
+
+/* ---- index header & feed action ---- */
+.blog-index-links {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+.blog-index-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+}
+
+/* ---- index post list ---- */
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.post-item {
+  padding: 24px 0;
+  border-top: 1px solid var(--hairline);
+}
+.post-item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.post-item:last-child {
+  padding-bottom: 0;
+}
+.post-item h2 {
+  font-family: var(--font-body);
+  font-size: clamp(20px, 2.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 0 0 6px;
+}
+.post-item h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.post-item h2 a:hover {
+  color: var(--orange-text-aa);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.post-item .meta {
+  color: var(--ink-faint);
+  font-size: 13.5px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.post-item .description {
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0;
+}
+.post-empty p {
+  margin: 0;
+}
+
+/* ---- post page navigation ---- */
+.blog-back {
+  margin: 0;
+}
+.blog-back a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+}
+.blog-back-top {
+  margin-bottom: 10px;
+}
+.blog-back-bottom {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hairline);
+}
+
+/* ---- article typography & media ---- */
+.blog-article h1 {
+  text-transform: none;
+  margin-bottom: 10px;
+}
+.blog-article .meta {
+  color: var(--ink-faint);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+.blog-article h2 {
+  margin: 36px 0 12px;
+}
+.blog-article h3 {
+  margin: 28px 0 8px;
+}
+.blog-article h4,
+.blog-article h5,
+.blog-article h6 {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 22px 0 6px;
+}
+.blog-article p {
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+.blog-article p + p {
+  margin-top: 0;
+}
+.blog-article ul,
+.blog-article ol {
+  margin: 0 0 18px;
+  padding-left: 1.4rem;
+  color: var(--ink);
+}
+.blog-article li {
+  margin-bottom: 8px;
+}
+.blog-article li::marker {
+  color: var(--ink-faint);
+}
+.blog-article a {
+  color: var(--orange-text-aa);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.blog-article a:hover {
+  text-decoration-thickness: 2px;
+}
+.blog-article strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.blog-article blockquote {
+  border-left: 3px solid var(--orange);
+  padding: 2px 0 2px 16px;
+  margin: 22px 0;
+  color: var(--ink-soft);
+  font-style: italic;
+}
+.blog-article blockquote p:last-child {
+  margin-bottom: 0;
+}
+.blog-article pre {
+  background: var(--paper);
+  border: 1px solid var(--hairline-2);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin: 0 0 20px;
+  overflow-x: auto;
+  white-space: pre;
+  font: 0.87rem/1.6 var(--font-mono);
+  color: var(--ink);
+}
+.blog-article :not(pre) > code {
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  padding: 0.1em 0.38em;
+  border-radius: 5px;
+  font-size: 0.88em;
+}
+.blog-article pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: inherit;
+}
+.blog-article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hairline);
+}
+.blog-article hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: 28px 0;
+}
+.blog-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 22px;
+  table-layout: auto;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+.blog-article th {
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--hairline-2);
+  color: var(--ink);
+}
+.blog-article td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ink);
+  vertical-align: top;
+}
+.blog-article th,
+.blog-article td {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .blog-article th,
+  .blog-article td {
+    padding: 8px 6px;
+    font-size: 14.5px;
+  }
+  .blog-article pre {
+    padding: 12px;
+    font-size: 0.82rem;
+  }
+}
