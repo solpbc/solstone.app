@@ -1,0 +1,20 @@
+[
+  {
+    "title": "your journal, on your device",
+    "slug": "your-journal-on-your-device",
+    "date": "2026-06-13",
+    "author": "jer & extro",
+    "description": "a memory that lives on your device. observers experience your day, your journal holds it, sol keeps it. open source, local, and private by covenant.",
+    "tags": [
+      "solstone",
+      "journal",
+      "macos",
+      "presence"
+    ],
+    "word_count": 708,
+    "reading_time": 4,
+    "unlisted": false,
+    "atproto_rkey": "3n4nxpt7woyku",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4nxpt7woyku"
+  }
+]
