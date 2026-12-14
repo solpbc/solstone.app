@@ -1,5 +1,24 @@
 [
   {
+    "title": "a preview of v2",
+    "slug": "a-preview-of-v2",
+    "date": "2026-09-02",
+    "author": "jer & extro",
+    "description": "two weeks after the Rust conversion landed, here's what it unblocked: one coordinated v2 across every platform, aimed at the end of this week. and what's coming right behind it: your own agents reaching your journal, confidential processing you can verify, and a trust portal live at trust.solstone.app.",
+    "tags": [
+      "solstone",
+      "v2",
+      "rust",
+      "mobile",
+      "mcp"
+    ],
+    "word_count": 1001,
+    "reading_time": 6,
+    "unlisted": false,
+    "atproto_rkey": "3n4nxqghmkid7",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4nxqghmkid7"
+  },
+  {
     "title": "two weeks, all Rust, no Python",
     "slug": "two-weeks-all-rust-no-python",
     "date": "2026-08-18",
