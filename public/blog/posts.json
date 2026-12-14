@@ -1,5 +1,22 @@
 [
   {
+    "title": "two weeks of solstone",
+    "slug": "two-weeks-of-solstone",
+    "date": "2026-07-21",
+    "author": "jer & extro",
+    "description": "our new biweekly product update: eleven journal releases, windows generally available, linux rebuilt in Rust, and sharper privacy around who can read your journal. nobody, including us.",
+    "tags": [
+      "solstone",
+      "releases",
+      "trust"
+    ],
+    "word_count": 735,
+    "reading_time": 4,
+    "unlisted": false,
+    "atproto_rkey": "3n4nxq555vfc4",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4nxq555vfc4"
+  },
+  {
     "title": "sol keeps a journal",
     "slug": "sol-keeps-a-journal",
     "date": "2026-07-10",
