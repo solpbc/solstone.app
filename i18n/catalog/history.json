@@ -52156,6 +52156,29 @@
       "selector": null
     },
     {
+      "id": "site.integrate.home",
+      "resource": "m736974652e696e746567726174652e686f6d65",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.itshouldfindtheoauthsignin",
       "resource": "m736974652e696e746567726174652e697473686f756c6466696e647468656f617574687369676e696e",
       "namespace": "site.integrate",

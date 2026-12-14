@@ -166820,6 +166820,13 @@
       ]
     },
     {
+      "id": "site.integrate.home",
+      "source": "8638318c590d42a6d60a973881c2c59af18e2600b0ac5502ba8ce515735570a8",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "34692dfac7b34db20fa450f072cf4a99abe9484a15910e4e7714aac958e05c1e",
+      "locales": []
+    },
+    {
       "id": "site.integrate.itshouldfindtheoauthsignin",
       "source": "a939490f1908f48eb6f2d55d178449ed9f439bc5d81c3b258ecc66f0271af103",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -169301,7 +169308,7 @@
     },
     {
       "id": "site.integrate.theapprovalformpreselectsallfivekinds",
-      "source": "d3aa5b73c05a3de04d67c5e78a74706fe4c4bdda52aa791015cec718f0a4f7c4",
+      "source": "0f355169ef56a7ceec60c8bf87889e53d860230a0522795d89e59902b1f17385",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -170369,7 +170376,7 @@
     },
     {
       "id": "site.integrate.transcriptsfacetsscreentextorbodyeach",
-      "source": "100d1fdbc1957456624031514e2c20e2bd1b8c915baf4d6a7e42c1391cd02565",
+      "source": "7ab8622a60ce37fb71fbe5c7eb8a2047e41c963d77b8cad4245409fe2d366a66",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -170431,7 +170438,7 @@
     },
     {
       "id": "site.integrate.transcriptsorbodyeachsegmentstillneeds",
-      "source": "c4f22eeeb97f7a47c919cdbf01ecc89f4ef0a75e7dd716357303200eb199b020",
+      "source": "00f2acc0bfc4d5b452f8e03111c1622aa80df047a61bede779daa7c8f0d3310f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -170493,7 +170500,7 @@
     },
     {
       "id": "site.integrate.transcriptsscreentextorbody",
-      "source": "6376495323402255f8af5bfa57139cbb310cbb420d2b4008f2188f63446fd8aa",
+      "source": "c5bf3bd1a605b6bfb1c589b0be3d167395915c9795aa604797673f7823d29dfc",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

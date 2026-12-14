@@ -9018,6 +9018,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.home": {
+    resourceKey: "m736974652e696e746567726174652e686f6d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.itshouldfindtheoauthsignin": {
     resourceKey: "m736974652e696e746567726174652e697473686f756c6466696e647468656f617574687369676e696e",
     formatIntent: "text",
