@@ -101,4 +101,10 @@ test("standard.site well-known blog publication file matches headers, static byp
   const distFile = join(tmp, ".well-known/site.standard.publication/blog");
   assert.ok(existsSync(distFile), "buildDist must preserve .well-known/site.standard.publication/blog");
   assert.equal(readFileSync(distFile, "utf8").trim(), body);
+
+  const blogIndex = read("public/blog/index.html");
+  assert.ok(
+    blogIndex.includes(`<link rel="site.standard.publication" href="${body}">`),
+    "public/blog/index.html must carry matching site.standard.publication link",
+  );
 });

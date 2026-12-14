@@ -149,3 +149,40 @@ test("stamp-assets anchors to same-origin solstone.app, skips blog prose/post-li
   );
   assert.deepEqual(runStamp({ repoRoot: repo, check: true }).stale, ["public/blog/demo/index.html"]);
 });
+
+function blogHtmlFiles() {
+  const out = [];
+  const walk = (relDir) => {
+    for (const entry of readdirSync(new URL(relDir, root), { withFileTypes: true })) {
+      const next = `${relDir}${entry.name}`;
+      if (entry.isDirectory()) walk(`${next}/`);
+      else if (entry.name.endsWith(".html")) out.push(next);
+    }
+  };
+  walk("public/blog/");
+  return out.sort();
+}
+
+test("published public/blog HTML pages load assets strictly from https://solstone.app or relative same-origin paths", () => {
+  const files = blogHtmlFiles();
+  assert.ok(files.length >= 2, `expected at least 2 blog HTML files, found ${files.length}`);
+
+  for (const path of files) {
+    const html = read(path);
+    const loads = [
+      ...html.matchAll(/<(?:script|img|iframe|source|video|audio)\b[^>]*\bsrc="([^"]+)"/g),
+      ...html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g),
+      ...html.matchAll(/url\(\s*['"]?([^'")]+)/g),
+    ]
+      .filter((m) => !/rel="(?:canonical|site\.standard\.(?:publication|document))"/.test(m[0]))
+      .map((m) => m[1]);
+
+    for (const raw of loads) {
+      assert.ok(!raw.startsWith("//"), `${path} loads protocol-relative URL ${raw}`);
+      if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(raw)) {
+        const parsed = new URL(raw);
+        assert.equal(parsed.origin, "https://solstone.app", `${path} loads off-origin asset ${raw}`);
+      }
+    }
+  }
+});
