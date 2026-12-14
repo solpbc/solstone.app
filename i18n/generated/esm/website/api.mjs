@@ -13521,6 +13521,13 @@ const MESSAGES = {
       { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "site.releases.articlethesolstoneappforgarmin": {
+    resourceKey: "m736974652e72656c65617365732e61727469636c65746865736f6c73746f6e65617070666f726761726d696e",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "site.releases.articlethesolstoneappforiphone": {
     resourceKey: "m736974652e72656c65617365732e61727469636c65746865736f6c73746f6e65617070666f726970686f6e65",
     formatIntent: "text",
@@ -13556,6 +13563,43 @@ const MESSAGES = {
       { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "site.releases.articlethesolstoneextension": {
+    resourceKey: "m736974652e72656c65617365732e61727469636c65746865736f6c73746f6e65657874656e73696f6e",
+    formatIntent: "text",
+    arguments: [
+      { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "site.releases.browserextensionreleases": {
+    resourceKey: "m736974652e72656c65617365732e62726f77736572657874656e73696f6e72656c6561736573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.browserextensionreleasessolstone": {
+    resourceKey: "m736974652e72656c65617365732e62726f77736572657874656e73696f6e72656c6561736573736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.garminwatchappreleases": {
+    resourceKey: "m736974652e72656c65617365732e6761726d696e776174636861707072656c6561736573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.garminwatchappreleasessolstone": {
+    resourceKey: "m736974652e72656c65617365732e6761726d696e776174636861707072656c6561736573736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.getitonconnectiq": {
+    resourceKey: "m736974652e72656c65617365732e67657469746f6e636f6e6e6563746971",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.getthewatchapp": {
     resourceKey: "m736974652e72656c65617365732e6765747468657761746368617070",
     formatIntent: "text",
@@ -13570,6 +13614,18 @@ const MESSAGES = {
   },
   "site.releases.introandroid": {
     resourceKey: "m736974652e72656c65617365732e696e74726f616e64726f6964",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.introbrowser": {
+    resourceKey: "m736974652e72656c65617365732e696e74726f62726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.introgarmin": {
+    resourceKey: "m736974652e72656c65617365732e696e74726f6761726d696e",
     formatIntent: "text",
     arguments: [
     ],
@@ -13742,6 +13798,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.releases.releasenotesforthesolstonebrowserextension": {
+    resourceKey: "m736974652e72656c65617365732e72656c656173656e6f746573666f72746865736f6c73746f6e6562726f77736572657874656e73696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.releasenotesforthesolstonegarminwatchapp": {
+    resourceKey: "m736974652e72656c65617365732e72656c656173656e6f746573666f72746865736f6c73746f6e656761726d696e7761746368617070",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.releasenotesforthesolstonelinuxapp": {
     resourceKey: "m736974652e72656c65617365732e72656c656173656e6f746573666f72746865736f6c73746f6e656c696e7578617070",
     formatIntent: "text",
@@ -13756,6 +13824,18 @@ const MESSAGES = {
   },
   "site.releases.seeandroidappreleasesongithub": {
     resourceKey: "m736974652e72656c65617365732e736565616e64726f696461707072656c65617365736f6e676974687562",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.seebrowserextensionreleasesongithub": {
+    resourceKey: "m736974652e72656c65617365732e73656562726f77736572657874656e73696f6e72656c65617365736f6e676974687562",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.seegarminwatchappreleasenotesongithub": {
+    resourceKey: "m736974652e72656c65617365732e7365656761726d696e776174636861707072656c656173656e6f7465736f6e676974687562",
     formatIntent: "text",
     arguments: [
     ],
@@ -13883,6 +13963,18 @@ const MESSAGES = {
   },
   "site.releasestreams.androidapp": {
     resourceKey: "m736974652e72656c6561736573747265616d732e616e64726f6964617070",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releasestreams.browserextension": {
+    resourceKey: "m736974652e72656c6561736573747265616d732e62726f77736572657874656e73696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releasestreams.garminwatchapp": {
+    resourceKey: "m736974652e72656c6561736573747265616d732e6761726d696e7761746368617070",
     formatIntent: "text",
     arguments: [
     ],

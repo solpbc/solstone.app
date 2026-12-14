@@ -13,7 +13,6 @@ import {
 import {
   parseAppcastItems,
   parseChangelogItems,
-  parseGitHubReleaseItems,
   renderReleasesPage,
 } from "./releases.js";
 
@@ -32,6 +31,11 @@ const WEAR_ORIGIN_PREFIX = "https://updates.solstone.app/solstone-wear/release";
 const JOURNAL_CHANGELOG_URL = "https://updates.solstone.app/solstone-journal/CHANGELOG.md";
 const LINUX_CHANGELOG_URL = "https://updates.solstone.app/solstone-linux/CHANGELOG.md";
 const WIN_CHANGELOG_URL = "https://updates.solstone.app/solstone-windows/CHANGELOG.md";
+const ANDROID_CHANGELOG_URL = "https://updates.solstone.app/solstone-android/CHANGELOG.md";
+const WEAR_CHANGELOG_URL = "https://updates.solstone.app/solstone-wear/CHANGELOG.md";
+const IOS_CHANGELOG_URL = "https://updates.solstone.app/solstone-ios/CHANGELOG.md";
+const BROWSER_CHANGELOG_URL = "https://updates.solstone.app/solstone-browser/CHANGELOG.md";
+const GARMIN_CHANGELOG_URL = "https://updates.solstone.app/solstone-garmin/CHANGELOG.md";
 // The linux journal is installed by install.sh, and install.sh installs what
 // the platform catalogue pins, not what the journal's own release pointer says:
 // it follows this pointer (a bare catalogue coordinate, `x.y.z` or `x.y.z-rN`)
@@ -41,8 +45,6 @@ const CATALOGUE_RELEASE_PREFIX = "https://updates.solstone.app/solstone/release/
 // The linux app's own release pointer: one line,
 // `version=x.y.z`. Their install guides read these, not the catalogue.
 const LINUX_APP_LATEST_URL = "https://updates.solstone.app/solstone-linux/release/latest";
-const ANDROID_RELEASES_URL = "https://api.github.com/repos/solpbc/solstone-android/releases";
-const IOS_RELEASES_URL = "https://api.github.com/repos/solpbc/solstone-swift/releases";
 const RELEASE_CACHE_TTL = 300; // 5 minutes at the edge
 
 async function latestAppcastDmg(appcastUrl) {
@@ -696,6 +698,18 @@ async function route(request, env, { packaged, textFor }) {
     });
   }
 
+  // Normalize trailing slashes on /releases/ and /releases/<stream>/ (both bare
+  // and explicit locale lanes) so publication.url + "/#v..." links never 404.
+  if (
+    /^\/releases(?:\/(?:macos|journal-macos|windows|linux|android|wear|ios|browser|garmin))?\/$/.test(
+      pathname,
+    )
+  ) {
+    const target = new URL(request.url);
+    target.pathname = `${prefixOut}${pathname.slice(0, -1)}`;
+    return Response.redirect(target.toString(), 301);
+  }
+
   // Dynamic release-history pages (both bare negotiated and explicit /<slug>/...).
   if (pathname === "/releases") {
     const items = await changelogReleaseItems(JOURNAL_CHANGELOG_URL);
@@ -706,16 +720,24 @@ async function route(request, env, { packaged, textFor }) {
     return releasesResponse(request, items, "linux", localeCtx);
   }
   if (pathname === "/releases/android") {
-    const items = await githubReleaseItems(ANDROID_RELEASES_URL, "v");
+    const items = await changelogReleaseItems(ANDROID_CHANGELOG_URL);
     return releasesResponse(request, items, "android", localeCtx);
   }
   if (pathname === "/releases/wear") {
-    const items = await githubReleaseItems(ANDROID_RELEASES_URL, "wear-v");
+    const items = await changelogReleaseItems(WEAR_CHANGELOG_URL);
     return releasesResponse(request, items, "wear", localeCtx);
   }
   if (pathname === "/releases/ios") {
-    const items = await githubReleaseItems(IOS_RELEASES_URL);
+    const items = await changelogReleaseItems(IOS_CHANGELOG_URL);
     return releasesResponse(request, items, "ios", localeCtx);
+  }
+  if (pathname === "/releases/browser") {
+    const items = await changelogReleaseItems(BROWSER_CHANGELOG_URL);
+    return releasesResponse(request, items, "browser", localeCtx);
+  }
+  if (pathname === "/releases/garmin") {
+    const items = await changelogReleaseItems(GARMIN_CHANGELOG_URL);
+    return releasesResponse(request, items, "garmin", localeCtx);
   }
   if (pathname === "/releases/journal-macos") {
     const items = await appcastReleaseItems(JOURNAL_MACOS_APPCAST_URL);
@@ -886,22 +908,6 @@ async function appcastReleaseItems(appcastUrl) {
     return [];
   }
   return [];
-}
-
-async function githubReleaseItems(apiUrl, tagPrefix = null) {
-  try {
-    const res = await fetch(apiUrl, {
-      headers: {
-        Accept: "application/vnd.github+json",
-        "User-Agent": "solstone.app",
-      },
-      cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
-    });
-    if (!res.ok) return [];
-    return parseGitHubReleaseItems(await res.json(), tagPrefix);
-  } catch {
-    return [];
-  }
 }
 
 async function changelogReleaseItems(changelogUrl) {

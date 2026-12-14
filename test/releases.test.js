@@ -3,10 +3,10 @@ import test from "node:test";
 
 import {
   RELEASE_PAGE_CONFIGS,
+  STANDARD_PUBLICATION_URI,
   formatReleaseDate,
   parseAppcastItems,
   parseChangelogItems,
-  parseGitHubReleaseItems,
   parseWinFeedItems,
   renderNotesMarkdown,
   renderReleasesPage,
@@ -94,24 +94,108 @@ test("formatReleaseDate formats RFC-822 dates with GMT calendar components", () 
   assert.equal(formatReleaseDate("garbage"), null);
 });
 
-test("parseGitHubReleaseItems normalizes public GitHub release JSON", () => {
-  const items = parseGitHubReleaseItems([
-    {
-      tag_name: "v0.4.8",
-      published_at: "2026-06-01T05:56:31Z",
-      body: "## [0.4.8] - 2026-06-01\n\n### Fixed\n- one",
-    },
-    { tag_name: "", published_at: "2026-06-01T05:56:31Z", body: "missing tag" },
-    { tag_name: "v0.4.7", published_at: "2026-05-31T20:00:00Z", body: "" },
-  ]);
+test("parseChangelogItems handles every real solstone heading format and never bleeds unrecognized headings", () => {
+  const changelog = `# Changelog
 
-  assert.deepEqual(items, [
-    {
-      version: "0.4.8",
-      pubDate: "2026-06-01T05:56:31Z",
-      description: "### Fixed\n- one",
-    },
-  ]);
+## [Unreleased]
+
+- must not render
+
+## Unreleased
+
+- also must not render
+
+## [2.0.33 (189)] - 2026-12-13
+
+### Fixed
+- iphone fix
+
+## [0.5.11] (2026-12-13)
+
+- browser fix
+
+## [0.2.0] (2026-10-11, Chrome Web Store)
+
+- store launch
+
+## 0.2.0 (2026-07-30)
+
+- early release
+
+## [0.4.0] — 2026-05-26
+
+- em dash bracketed
+
+## 0.0.11 — 2026-07-01
+
+- em dash bare
+
+## 0.0.7 — 2026-06-30 (prototype, dogfooded)
+
+- prototype note
+
+## [1.2] - 2026-12-09
+
+- garmin two-part
+
+## Notes
+
+- unrecognized heading must not bleed into 1.2
+`;
+
+  const items = parseChangelogItems(changelog);
+  assert.deepEqual(
+    items.map(({ version, pubDate }) => ({ version, pubDate })),
+    [
+      { version: "2.0.33-189", pubDate: "2026-12-13" },
+      { version: "0.5.11", pubDate: "2026-12-13" },
+      { version: "0.2.0", pubDate: "2026-10-11" },
+      { version: "0.2.0", pubDate: "2026-07-30" },
+      { version: "0.4.0", pubDate: "2026-05-26" },
+      { version: "0.0.11", pubDate: "2026-07-01" },
+      { version: "0.0.7", pubDate: "2026-06-30" },
+      { version: "1.2", pubDate: "2026-12-09" },
+    ],
+  );
+  assert.doesNotMatch(items.at(-1).description, /unrecognized heading/);
+});
+
+test("renderReleasesPage deduplicates duplicate version anchor IDs across changelog and appcast streams", () => {
+  const browserItems = parseChangelogItems(`
+## [0.2.0] (2026-10-11, Chrome Web Store)
+- cws build
+## 0.2.0 (2026-07-30)
+- early build
+`);
+  const browserHtml = renderReleasesPage(browserItems, RELEASE_PAGE_CONFIGS.browser);
+  const browserIds = [...browserHtml.matchAll(/<h2 id="([^"]+)">/g)].map((m) => m[1]);
+  assert.deepEqual(browserIds, ["v0.2.0", "v0.2.0-2026-07-30"]);
+
+  const appcastItems = parseAppcastItems(`<rss><channel>
+    <item>
+      <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
+      <pubDate>Sun, 27 Sep 2026 12:00:00 GMT</pubDate>
+      <description>- build 64</description>
+    </item>
+    <item>
+      <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
+      <pubDate>Sun, 27 Sep 2026 08:00:00 GMT</pubDate>
+      <description>- build 62</description>
+    </item>
+    <item>
+      <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
+      <pubDate>Sun, 27 Sep 2026 04:00:00 GMT</pubDate>
+      <description>- build 61</description>
+    </item>
+  </channel></rss>`);
+  const appcastHtml = renderReleasesPage(appcastItems, RELEASE_PAGE_CONFIGS.journalMacos);
+  const appcastIds = [...appcastHtml.matchAll(/<h2 id="([^"]+)">/g)].map((m) => m[1]);
+  assert.equal(appcastIds.length, 3);
+  assert.equal(new Set(appcastIds).size, 3);
+  assert.deepEqual(appcastIds, ["v2.0.27", "v2.0.27-2026-09-27", "v2.0.27-2"]);
+  for (const id of [...browserIds, ...appcastIds]) {
+    assert.match(id, /^[A-Za-z0-9._-]+$/);
+  }
 });
 
 test("parseChangelogItems splits Keep-a-Changelog sections in document order and skips Unreleased", () => {
@@ -545,14 +629,10 @@ test("renderReleasesPage renders the windows stream from its origin CHANGELOG.md
   );
 });
 
-test("renderReleasesPage renders the android stream from github releases with an active Android pill", () => {
-  const items = parseGitHubReleaseItems([
-    {
-      tag_name: "v0.1.0",
-      published_at: "2026-06-27T00:00:00Z",
-      body: "## [0.1.0] - 2026-06-27\n\n### Added\n- an android thing",
-    },
-  ]);
+test("renderReleasesPage renders the android stream from its origin CHANGELOG.md with an active Android pill", () => {
+  const items = parseChangelogItems(
+    "## [0.1.0] - 2026-06-27\n\n### Added\n- an android thing",
+  );
   const html = renderReleasesPage(items, RELEASE_PAGE_CONFIGS.android);
 
   assert.equal(RELEASE_PAGE_CONFIGS.android.stream, "android");
@@ -560,7 +640,6 @@ test("renderReleasesPage renders the android stream from github releases with an
   assert.match(html, /<title>android app releases · solstone<\/title>/);
   assert.match(html, /<h2 id="v0\.1\.0">the solstone app for android 0\.1\.0<\/h2>/);
   assert.match(html, /an android thing/);
-  // GitHub releases carry a date; the release heading is stripped from the body.
   assert.match(html, /class="rel-date"/);
   assert.doesNotMatch(html, /## \[0\.1\.0\]/);
   // Google Play is the first way in on Android, so the CTA is the store
@@ -588,24 +667,19 @@ test("renderReleasesPage renders the android stream from github releases with an
   );
 });
 
-test("renderReleasesPage renders the ios stream from github releases with an active iPhone pill", () => {
-  const items = parseGitHubReleaseItems([
-    {
-      tag_name: "v0.1.1",
-      published_at: "2026-07-26T00:00:00Z",
-      body: "## [0.1.1] - 2026-07-26\n\n### Fixed\n- an iphone thing",
-    },
-  ]);
+test("renderReleasesPage renders the ios stream from its origin CHANGELOG.md with normalized build anchors", () => {
+  const items = parseChangelogItems(
+    "## [2.0.33 (189)] - 2026-12-13\n\n### Fixed\n- an iphone thing",
+  );
   const html = renderReleasesPage(items, RELEASE_PAGE_CONFIGS.ios);
 
   assert.equal(RELEASE_PAGE_CONFIGS.ios.stream, "ios");
   assert.match(html, /<link rel="canonical" href="https:\/\/solstone\.app\/releases\/ios">/);
   assert.match(html, /<title>iphone app releases · solstone<\/title>/);
-  assert.match(html, /<h2 id="v0\.1\.1">the solstone app for iphone 0\.1\.1<\/h2>/);
+  assert.match(html, /<h2 id="v2\.0\.33-189">the solstone app for iphone 2\.0\.33-189<\/h2>/);
   assert.match(html, /an iphone thing/);
-  // GitHub releases carry a date; the release heading is stripped from the body.
   assert.match(html, /class="rel-date"/);
-  assert.doesNotMatch(html, /## \[0\.1\.1\]/);
+  assert.doesNotMatch(html, /## \[2\.0\.33/);
   // The App Store is the one public way in on iPhone, so the intro's primary
   // link is the store listing (not TestFlight, not a download).
   assert.match(html, /<a href="https:\/\/apps\.apple\.com\/app\/id6776850664" class="store-badge intro-dl"><img src="\/static\/badge-app-store\.svg/);
@@ -620,6 +694,39 @@ test("renderReleasesPage renders the ios stream from github releases with an act
 
   // The iPhone app is a pairing client — it never narrates a bundled journal pin.
   assert.equal(RELEASE_PAGE_CONFIGS.ios.linkifyBundledJournal, false);
+});
+
+test("renderReleasesPage renders the browser extension and Garmin watch app streams structurally across locales", () => {
+  const browserItems = parseChangelogItems("## [0.5.11] (2026-12-13)\n\n### Fixed\n- browser note");
+  const browserHtml = renderReleasesPage(browserItems, "browser");
+  assert.match(browserHtml, /<link rel="canonical" href="https:\/\/solstone\.app\/releases\/browser">/);
+  assert.match(browserHtml, new RegExp(`<link rel="site\\.standard\\.publication" href="${STANDARD_PUBLICATION_URI.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}">`));
+  assert.match(browserHtml, /<h2 id="v0\.5\.11">the solstone extension 0\.5\.11<\/h2>/);
+  assert.match(browserHtml, /<a href="https:\/\/chromewebstore\.google\.com\/detail\/solstone\/eibbeeoifjoabddfmgeggnageolkcnim">Chrome Web Store<\/a>/);
+  assert.match(browserHtml, /<a href="https:\/\/addons\.mozilla\.org\/en-US\/firefox\/addon\/solstone\/">Firefox Add-ons<\/a>/);
+  assert.doesNotMatch(browserHtml, /&lt;a href=/);
+  assert.doesNotMatch(browserHtml, /trademarks of Apple Inc\./);
+  assert.match(browserHtml, /<span class="ss-pill ss-active" aria-current="page">browser extension<\/span>/);
+  assert.match(browserHtml, /<a class="ss-pill" href="\/releases\/garmin">Garmin watch app<\/a>/);
+
+  const garminItems = parseChangelogItems("## [1.2.1] - 2026-12-11\n\n### Fixed\n- garmin note\n\n## [1.2] - 2026-12-09\n\n- continuous capture");
+  const garminHtml = renderReleasesPage(garminItems, "garmin");
+  assert.match(garminHtml, /<link rel="canonical" href="https:\/\/solstone\.app\/releases\/garmin">/);
+  assert.match(garminHtml, /<h2 id="v1\.2\.1">the solstone app for Garmin 1\.2\.1<\/h2>/);
+  assert.match(garminHtml, /<h2 id="v1\.2">the solstone app for Garmin 1\.2<\/h2>/);
+  assert.match(garminHtml, /<a href="https:\/\/apps\.garmin\.com\/apps\/460c00fe-ce74-44bc-b305-3ade8e474d57" class="btn btn-primary btn-block-sm intro-dl">/);
+  assert.doesNotMatch(garminHtml, /trademarks of Apple Inc\./);
+  assert.match(garminHtml, /<span class="ss-pill ss-active" aria-current="page">Garmin watch app<\/span>/);
+  assert.match(garminHtml, /<a class="ss-pill" href="\/releases\/browser">browser extension<\/a>/);
+
+  // Explicit German locale localizes switcher links and canonical URL cleanly.
+  const deBrowser = renderReleasesPage(browserItems, "browser", { locale: "de", explicit: true });
+  assert.match(deBrowser, /<link rel="canonical" href="https:\/\/solstone\.app\/de\/releases\/browser">/);
+  assert.match(deBrowser, /href="\/de\/releases\/garmin"/);
+  assert.match(deBrowser, /<a href="https:\/\/chromewebstore\.google\.com\/detail\/solstone\/eibbeeoifjoabddfmgeggnageolkcnim">Chrome Web Store<\/a>/);
+
+  const garminEmpty = renderReleasesPage([], "garmin");
+  assert.match(garminEmpty, /https:\/\/github\.com\/solpbc\/solstone-garmin\/blob\/main\/CHANGELOG\.md/);
 });
 
 test("an empty stream falls back to the shared unavailable message once a stream has shipped releases", () => {

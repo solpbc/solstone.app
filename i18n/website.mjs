@@ -64,6 +64,8 @@ export const RELEASE_ROUTES = [
   '/releases/android',
   '/releases/wear',
   '/releases/ios',
+  '/releases/browser',
+  '/releases/garmin',
 ];
 
 export const LOCALIZED_ROUTES = new Set([

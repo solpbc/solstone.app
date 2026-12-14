@@ -863,6 +863,7 @@ test("wrangler.toml run_worker_first matches negotiated/dynamic routes and exclu
     "/oauth-client-metadata.json",
     "/oauth/mcp-client-metadata.json",
     "/oauth/mail-client-metadata.json",
+    "/.well-known/site.standard.publication/releases",
     "/install.sh",
     "/platform-install.sh",
     "/robots.txt",

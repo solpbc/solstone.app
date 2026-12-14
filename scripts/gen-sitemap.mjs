@@ -50,6 +50,8 @@ export const PAGES = [
   ["/releases/android", "releases.js"],
   ["/releases/wear", "releases.js"],
   ["/releases/ios", "releases.js"],
+  ["/releases/browser", "releases.js"],
+  ["/releases/garmin", "releases.js"],
 ];
 
 // The single-app download pages (/download/macos, /download/journal,

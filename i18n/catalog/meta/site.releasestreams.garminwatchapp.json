@@ -1,0 +1,23 @@
+{
+  "description": "Website copy.",
+  "context": "release-streams",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "6276c2138c43844a0c49a4f6e650be4d05f8ee78e6a1007d71f441bffc5f6af1",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "Garmin"
+    }
+  ]
+}

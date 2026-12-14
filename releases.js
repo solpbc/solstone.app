@@ -26,6 +26,8 @@ function monthsFor(text) {
   };
 }
 
+export const STANDARD_PUBLICATION_URI = "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.publication/3n4lwjea7sy2z";
+
 const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -43,6 +45,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <meta property="og:image:alt" content="solstone">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="{{canonicalUrl}}">
+    <link rel="site.standard.publication" href="${STANDARD_PUBLICATION_URI}">
     <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <meta name="color-scheme" content="light dark">
@@ -187,6 +190,8 @@ const STREAM_TO_KEY = {
   android: "android",
   wear: "wear",
   ios: "ios",
+  browser: "browser",
+  garmin: "garmin",
 };
 
 export function releasePageConfigsFor(locale = SOURCE_LOCALE, textFor = websiteTextFor) {
@@ -339,6 +344,43 @@ export function releasePageConfigsFor(locale = SOURCE_LOCALE, textFor = websiteT
       // The iPhone app is a pairing client, not a journal host — keep linkify off.
       linkifyBundledJournal: false,
     },
+    browser: {
+      route: "/releases/browser",
+      pageTitle: text('site.releases.browserextensionreleasessolstone'),
+      ogTitle: text('site.releases.browserextensionreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstonebrowserextension'),
+      ogUrl: urlFor("/releases/browser"),
+      canonicalUrl: urlFor("/releases/browser"),
+      stream: "browser",
+      heading: text('site.releases.browserextensionreleases'),
+      introHtml: text('site.releases.introbrowser'),
+      primaryLink: null,
+      sourceUrl: "https://github.com/solpbc/solstone-browser",
+      unavailableUrl: "https://github.com/solpbc/solstone-browser/releases",
+      unavailableLabel: text('site.releases.seebrowserextensionreleasesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneextension', { version }),
+      linkifyBundledJournal: false,
+    },
+    garmin: {
+      route: "/releases/garmin",
+      pageTitle: text('site.releases.garminwatchappreleasessolstone'),
+      ogTitle: text('site.releases.garminwatchappreleasessolstone'),
+      metaDescription: text('site.releases.releasenotesforthesolstonegarminwatchapp'),
+      ogUrl: urlFor("/releases/garmin"),
+      canonicalUrl: urlFor("/releases/garmin"),
+      stream: "garmin",
+      heading: text('site.releases.garminwatchappreleases'),
+      intro: text('site.releases.introgarmin'),
+      primaryLink: {
+        href: "https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57",
+        text: text('site.releases.getitonconnectiq'),
+      },
+      sourceUrl: "https://github.com/solpbc/solstone-garmin",
+      unavailableUrl: "https://github.com/solpbc/solstone-garmin/blob/main/CHANGELOG.md",
+      unavailableLabel: text('site.releases.seegarminwatchappreleasenotesongithub'),
+      articleTitle: (version) => text('site.releases.articlethesolstoneappforgarmin', { version }),
+      linkifyBundledJournal: false,
+    },
   };
 }
 
@@ -401,29 +443,13 @@ function formatIsoReleaseDate(pubDate, months) {
   return `${month} ${date.getUTCDate()}, ${date.getUTCFullYear()}`;
 }
 
-export function parseGitHubReleaseItems(releases, tagPrefix = null) {
-  if (!Array.isArray(releases)) return [];
+const CHANGELOG_VERSION_HEADING =
+  /^##\s+\[?(\d+\.\d+(?:\.\d+)?(?:\s*\(\d+\))?)\]?(?:\s*(?:[-–—]\s*(\d{4}-\d{2}-\d{2})(?:\s+\([^)]*\))?|\(\s*(\d{4}-\d{2}-\d{2})(?:[^)]*)\)))?\s*$/;
 
-  return releases
-    .map((release) => {
-      const tag = String(release?.tag_name ?? "").trim();
-      const version = tagPrefix === null
-        ? (tag.startsWith("v") ? tag.slice(1) : tag)
-        : (tag.startsWith(tagPrefix) ? tag.slice(tagPrefix.length) : "");
-      if (tagPrefix !== null && !/^\d+\.\d+\.\d+$/.test(version)) return null;
-      const description = stripReleaseHeading(release?.body ?? "");
-      if (!version || !description.trim()) return null;
-
-      return {
-        version,
-        pubDate: release?.published_at ?? null,
-        description,
-      };
-    })
-    .filter(Boolean);
+function normalizeChangelogVersion(raw) {
+  const match = String(raw).trim().match(/^(\d+\.\d+(?:\.\d+)?)\s*\((\d+)\)$/);
+  return match ? `${match[1]}-${match[2]}` : String(raw).trim();
 }
-
-const CHANGELOG_HEADING = /^## \[([^\]]+)\](?:\s*-\s*(\d{4}-\d{2}-\d{2}))?\s*$/;
 
 export function parseChangelogItems(text) {
   if (typeof text !== "string") return [];
@@ -441,15 +467,18 @@ export function parseChangelogItems(text) {
   };
 
   for (const line of text.split(/\r?\n/)) {
-    const heading = line.match(CHANGELOG_HEADING);
-    if (heading) {
+    if (line.startsWith("## ")) {
       flush();
-      const [, bracket, date] = heading;
-      current = {
-        version: /^\d+\.\d+\.\d+$/.test(bracket) ? bracket : null,
-        pubDate: date ?? null,
-        body: [],
-      };
+      const heading = line.match(CHANGELOG_VERSION_HEADING);
+      if (heading) {
+        current = {
+          version: normalizeChangelogVersion(heading[1]),
+          pubDate: heading[2] ?? heading[3] ?? null,
+          body: [],
+        };
+      } else {
+        current = null;
+      }
       continue;
     }
     if (current) current.body.push(line);
@@ -476,10 +505,6 @@ export function parseWinFeedItems(feed) {
   }
 
   return items;
-}
-
-function stripReleaseHeading(body) {
-  return String(body).replace(/^##\s+\[[^\]]+\]\s+-\s+\d{4}-\d{2}-\d{2}\s*\n+/u, "");
 }
 
 export function renderNotesMarkdown(md, options = {}) {
@@ -533,8 +558,9 @@ export function renderReleasesPage(items, config = "journal", options = {}) {
 
   const route = pageConfig.route ?? (pageConfig.stream === "journal" ? "/releases" : `/releases/${pageConfig.stream}`);
   const releasesHref = explicit ? localizedHref("/releases", websiteLocaleSlug(locale)) : "/releases";
+  const seenIds = new Set();
   const sectionInner = items.length
-    ? items.map((item) => renderArticle(item, pageConfig, { locale, textFor, releasesHref })).join("\n")
+    ? items.map((item) => renderArticle(item, pageConfig, { locale, textFor, releasesHref, seenIds })).join("\n")
     : renderUnavailableBody(pageConfig, message);
   const indentedSection = sectionInner
     .split("\n")
@@ -620,6 +646,8 @@ function streamSwitcher(currentStream, locale, message) {
     pill("android", message('site.releasestreams.androidapp'), "/releases/android"),
     pill("wear", message('site.releasestreams.wearosapp'), "/releases/wear"),
     pill("ios", message('site.releasestreams.iphoneapp'), "/releases/ios"),
+    pill("browser", message('site.releasestreams.browserextension'), "/releases/browser"),
+    pill("garmin", message('site.releasestreams.garminwatchapp'), "/releases/garmin"),
     "</nav>",
   ].join("\n");
 }
@@ -630,11 +658,42 @@ function renderUnavailableBody(config, message) {
   return `<p>${message('site.releases.unavailable', { link })}</p>`;
 }
 
-function renderArticle(item, config, { locale, textFor, releasesHref }) {
+function isoDateForAnchor(pubDate) {
+  if (!pubDate) return null;
+  const direct = String(pubDate).trim().match(/^(\d{4}-\d{2}-\d{2})/);
+  if (direct) return direct[1];
+  const date = new Date(pubDate);
+  if (Number.isNaN(date.getTime())) return null;
+  return date.toISOString().slice(0, 10);
+}
+
+function uniqueArticleId(item, seenIds) {
+  const base = `v${String(item.version).replace(/[^A-Za-z0-9._-]+/g, "-")}`;
+  if (!seenIds.has(base)) {
+    seenIds.add(base);
+    return base;
+  }
+  const iso = isoDateForAnchor(item.pubDate);
+  if (iso) {
+    const dated = `${base}-${iso}`;
+    if (!seenIds.has(dated)) {
+      seenIds.add(dated);
+      return dated;
+    }
+  }
+  let suffix = 2;
+  while (seenIds.has(`${base}-${suffix}`)) suffix += 1;
+  const candidate = `${base}-${suffix}`;
+  seenIds.add(candidate);
+  return candidate;
+}
+
+function renderArticle(item, config, { locale, textFor, releasesHref, seenIds }) {
   const date = formatReleaseDate(item.pubDate, locale, textFor);
+  const anchorId = uniqueArticleId(item, seenIds);
   const lines = [
     '<article class="release">',
-    `    <h2 id="v${escapeHtml(item.version)}">${escapeHtml(config.articleTitle(item.version))}</h2>`,
+    `    <h2 id="${escapeHtml(anchorId)}">${escapeHtml(config.articleTitle(item.version))}</h2>`,
   ];
 
   if (date) lines.push(`    <p class="rel-date">${date}</p>`);
