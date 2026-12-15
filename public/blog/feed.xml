@@ -5,7 +5,41 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-14T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <entry>
+        <title>bring your Bluesky and Atmosphere into your journal</title>
+        <link href="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/" rel="alternate"/>
+        <id>https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/</id>
+        <updated>2026-12-15T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.</summary>
+        <content type="html">&lt;p&gt;day 2 of 24 days of solstone is for everyone thinking out loud on Bluesky and the Atmosphere.&lt;/p&gt;
+&lt;p&gt;a lot of real thinking happens in public replies, quote posts, and long-form articles, yet months later it sits apart from the meetings, notes, and photos from the same week. since journal 2.0.108, you can connect Bluesky and Atmosphere accounts straight into your journal from &lt;strong&gt;sources&lt;/strong&gt; (or through &lt;strong&gt;add more&lt;/strong&gt; in the solstone apps on mac, windows, linux, iphone, ipad, and android) and keep your public writing and reactions searchable beside the rest of your life.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Bluesky and Atmosphere view in your journal's sources showing the identity-only trust notice and connected solstone.app and solpbc.org accounts&quot; src=&quot;https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/d8eea93d3add3eb2f5317c753f5e922abdb5ae1083a5eba1658dd4a276a9b0e1.webp&quot;&gt;&lt;/p&gt;
+&lt;h2&gt;identity proof only, read straight from your host&lt;/h2&gt;
+&lt;p&gt;enter a Bluesky handle, custom domain, or self-hosted Atmosphere account and confirm in your browser. signing in uses only the base identity-only &lt;code&gt;atproto&lt;/code&gt; scope to prove you control the account, and the sign-in token isn&amp;rsquo;t kept for syncing. your journal asks for no permission to post, like, send direct messages, or change anything on your account.&lt;/p&gt;
+&lt;p&gt;once verified, your journal reads public records directly from your account&amp;rsquo;s host by permanent ID (DID), so changing your handle or moving to another host later keeps your history intact. sol pbc is out of the sign-in and sync. your account&amp;rsquo;s host sees the public requests your journal makes to it, and everything brought in stays in your journal. experience sharing also stays completely separate, so disconnecting either leaves the other working.&lt;/p&gt;
+&lt;h2&gt;choose what comes in before anything is saved&lt;/h2&gt;
+&lt;p&gt;before anything enters your journal, you see what your journal found and pick what you want to keep:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;your writing:&lt;/strong&gt; posts, replies and quotes, and &lt;strong&gt;Standard.site&lt;/strong&gt; articles&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;your reactions:&lt;/strong&gt; reposts and likes, kept as your action separate from the original author&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;from before today:&lt;/strong&gt; &lt;strong&gt;all of it&lt;/strong&gt;, the last year, the last 6 months, the last 30 days, or &lt;strong&gt;from now on only&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt=&quot;change what comes in panel in your journal showing checkboxes for posts, replies and quotes, Standard.site articles, reposts, likes, and five history range options&quot; src=&quot;https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/5018234d4cfc7803a81eb1db1c5ff8c7cc03d096f00aa6b0c907524f74ee7942.webp&quot;&gt;&lt;/p&gt;
+&lt;p&gt;you can connect more than one account (for example, a personal handle and a project or publication account), each with its own selection, pause control, and sync status. widening your selection later fills in what&amp;rsquo;s missing; narrowing, pausing, or disconnecting keeps everything already in your journal.&lt;/p&gt;
+&lt;p&gt;private direct messages, bookmarks, and other collections in your repository stay out.&lt;/p&gt;
+&lt;h2&gt;searchable beside the rest of your life&lt;/h2&gt;
+&lt;p&gt;everything lands on its original local day in &lt;strong&gt;transcripts&lt;/strong&gt; and full-text &lt;strong&gt;search&lt;/strong&gt;, keeping exact attribution intact: who posted, which account published a Standard.site article (alongside any credited writer), gallery order and alt text, and direct links back to the original on Bluesky or the web. self-threads stay linked together even across midnight without moving late-night replies to the wrong day.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;search your journal view showing the Bluesky and Atmosphere filter pills and matching Bluesky post and Standard.site article results for William Shakespeare&quot; src=&quot;https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/6001341fd48d4163693ec1771041f3fe8c2eb5c0052832ccd9302565d04cc58c.webp&quot;&gt;&lt;/p&gt;
+&lt;p&gt;both &lt;strong&gt;search&lt;/strong&gt; and &lt;strong&gt;transcripts&lt;/strong&gt; include an inline &lt;strong&gt;all / writing only / reactions&lt;/strong&gt; filter, so you can focus strictly on your own posts and articles or browse things you liked and reposted without mixing them up.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;transcripts day view reading a Standard.site article titled 25 things an agent built from one year of memory beside the day timeline&quot; src=&quot;https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/b5e77a0a8fd9c441b77b50dfa2790f3cf043a94d8fff2c8d023228835be795c1.webp&quot;&gt;&lt;/p&gt;
+&lt;p&gt;edits to a post or article already in your journal update it in place. if you later delete a post or undo a reaction on Bluesky, your journal keeps the copy you already saved. if you remove an item to &lt;strong&gt;trash&lt;/strong&gt; inside your journal, nothing on Bluesky changes, and deleted items won&amp;rsquo;t come back on a later sync even after they&amp;rsquo;re erased.&lt;/p&gt;
+&lt;h2&gt;separate agent access, off by default&lt;/h2&gt;
+&lt;p&gt;connecting a Bluesky account doesn&amp;rsquo;t quietly hand years of likes and posts to every AI agent paired with your journal. &lt;strong&gt;social media&lt;/strong&gt; is its own permission kind in &lt;strong&gt;agents&lt;/strong&gt; (documented at &lt;a href=&quot;https://solstone.app/integrate&quot;&gt;solstone.app/integrate&lt;/a&gt;), left unchecked by default under both the &lt;strong&gt;everyday&lt;/strong&gt; and &lt;strong&gt;everything&lt;/strong&gt; presets until you turn it on explicitly under &lt;strong&gt;custom&lt;/strong&gt; or in &lt;strong&gt;agents&lt;/strong&gt;. when an agent connection is scoped to specific facets, it reads only items filed in those facets.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;agents permissions view in your journal showing everyday context checked and social media unchecked under personal and sensitive&quot; src=&quot;https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/b5ecc22bd5db608c6543037e558950f9194ad60198df0056303a53a1fbb2e0c5.webp&quot;&gt;&lt;/p&gt;
+&lt;p&gt;update to journal 2.0.108 or newer at &lt;a href=&quot;https://solstone.app/download&quot;&gt;solstone.app/download&lt;/a&gt;, open &lt;strong&gt;sources → Bluesky and Atmosphere&lt;/strong&gt;, and connect an account you control.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>25 things an agent built from one year of memory</title>
         <link href="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/" rel="alternate"/>

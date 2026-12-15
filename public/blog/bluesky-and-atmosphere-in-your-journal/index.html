@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bring your Bluesky and Atmosphere into your journal · solstone</title>
+    <meta name="description" content="day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.">
+    <link rel="canonical" href="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/">
+    <meta property="og:title" content="bring your Bluesky and Atmosphere into your journal">
+    <meta property="og:description" content="day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-15T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="bring your Bluesky and Atmosphere into your journal">
+    <meta name="twitter:description" content="day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"bring your Bluesky and Atmosphere into your journal","description":"day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.","datePublished":"2026-12-15T00:00:00Z","dateModified":"2026-12-15T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/"},"image":"https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4pt43uuefbc">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=a42916c826">
+    <link rel="stylesheet" href="/static/blog.css?v=4ff9d9b156">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>bring your Bluesky and Atmosphere into your journal</h1>
+                        <div class="meta">2026-12-15 · jer &amp; extro · 4 min read</div>
+<p>day 2 of 24 days of solstone is for everyone thinking out loud on Bluesky and the Atmosphere.</p>
+<p>a lot of real thinking happens in public replies, quote posts, and long-form articles, yet months later it sits apart from the meetings, notes, and photos from the same week. since journal 2.0.108, you can connect Bluesky and Atmosphere accounts straight into your journal from <strong>sources</strong> (or through <strong>add more</strong> in the solstone apps on mac, windows, linux, iphone, ipad, and android) and keep your public writing and reactions searchable beside the rest of your life.</p>
+<p><img alt="Bluesky and Atmosphere view in your journal's sources showing the identity-only trust notice and connected solstone.app and solpbc.org accounts" src="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/d8eea93d3add3eb2f5317c753f5e922abdb5ae1083a5eba1658dd4a276a9b0e1.webp"></p>
+<h2>identity proof only, read straight from your host</h2>
+<p>enter a Bluesky handle, custom domain, or self-hosted Atmosphere account and confirm in your browser. signing in uses only the base identity-only <code>atproto</code> scope to prove you control the account, and the sign-in token isn&rsquo;t kept for syncing. your journal asks for no permission to post, like, send direct messages, or change anything on your account.</p>
+<p>once verified, your journal reads public records directly from your account&rsquo;s host by permanent ID (DID), so changing your handle or moving to another host later keeps your history intact. sol pbc is out of the sign-in and sync. your account&rsquo;s host sees the public requests your journal makes to it, and everything brought in stays in your journal. experience sharing also stays completely separate, so disconnecting either leaves the other working.</p>
+<h2>choose what comes in before anything is saved</h2>
+<p>before anything enters your journal, you see what your journal found and pick what you want to keep:</p>
+<ul>
+<li><strong>your writing:</strong> posts, replies and quotes, and <strong>Standard.site</strong> articles</li>
+<li><strong>your reactions:</strong> reposts and likes, kept as your action separate from the original author</li>
+<li><strong>from before today:</strong> <strong>all of it</strong>, the last year, the last 6 months, the last 30 days, or <strong>from now on only</strong></li>
+</ul>
+<p><img alt="change what comes in panel in your journal showing checkboxes for posts, replies and quotes, Standard.site articles, reposts, likes, and five history range options" src="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/5018234d4cfc7803a81eb1db1c5ff8c7cc03d096f00aa6b0c907524f74ee7942.webp"></p>
+<p>you can connect more than one account (for example, a personal handle and a project or publication account), each with its own selection, pause control, and sync status. widening your selection later fills in what&rsquo;s missing; narrowing, pausing, or disconnecting keeps everything already in your journal.</p>
+<p>private direct messages, bookmarks, and other collections in your repository stay out.</p>
+<h2>searchable beside the rest of your life</h2>
+<p>everything lands on its original local day in <strong>transcripts</strong> and full-text <strong>search</strong>, keeping exact attribution intact: who posted, which account published a Standard.site article (alongside any credited writer), gallery order and alt text, and direct links back to the original on Bluesky or the web. self-threads stay linked together even across midnight without moving late-night replies to the wrong day.</p>
+<p><img alt="search your journal view showing the Bluesky and Atmosphere filter pills and matching Bluesky post and Standard.site article results for William Shakespeare" src="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/6001341fd48d4163693ec1771041f3fe8c2eb5c0052832ccd9302565d04cc58c.webp"></p>
+<p>both <strong>search</strong> and <strong>transcripts</strong> include an inline <strong>all / writing only / reactions</strong> filter, so you can focus strictly on your own posts and articles or browse things you liked and reposted without mixing them up.</p>
+<p><img alt="transcripts day view reading a Standard.site article titled 25 things an agent built from one year of memory beside the day timeline" src="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/b5e77a0a8fd9c441b77b50dfa2790f3cf043a94d8fff2c8d023228835be795c1.webp"></p>
+<p>edits to a post or article already in your journal update it in place. if you later delete a post or undo a reaction on Bluesky, your journal keeps the copy you already saved. if you remove an item to <strong>trash</strong> inside your journal, nothing on Bluesky changes, and deleted items won&rsquo;t come back on a later sync even after they&rsquo;re erased.</p>
+<h2>separate agent access, off by default</h2>
+<p>connecting a Bluesky account doesn&rsquo;t quietly hand years of likes and posts to every AI agent paired with your journal. <strong>social media</strong> is its own permission kind in <strong>agents</strong> (documented at <a href="https://solstone.app/integrate">solstone.app/integrate</a>), left unchecked by default under both the <strong>everyday</strong> and <strong>everything</strong> presets until you turn it on explicitly under <strong>custom</strong> or in <strong>agents</strong>. when an agent connection is scoped to specific facets, it reads only items filed in those facets.</p>
+<p><img alt="agents permissions view in your journal showing everyday context checked and social media unchecked under personal and sensitive" src="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/images/b5ecc22bd5db608c6543037e558950f9194ad60198df0056303a53a1fbb2e0c5.webp"></p>
+<p>update to journal 2.0.108 or newer at <a href="https://solstone.app/download">solstone.app/download</a>, open <strong>sources → Bluesky and Atmosphere</strong>, and connect an account you control.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>

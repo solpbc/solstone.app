@@ -1,5 +1,31 @@
 [
   {
+    "title": "bring your Bluesky and Atmosphere into your journal",
+    "slug": "bluesky-and-atmosphere-in-your-journal",
+    "date": "2026-12-15",
+    "author": "jer & extro",
+    "description": "day 2 of 24 days of solstone: connect Bluesky and Atmosphere accounts to bring public posts, replies, quotes, reactions, and Standard.site articles straight into your journal, read-only from your account host.",
+    "tags": [
+      "solstone",
+      "bluesky",
+      "atmosphere",
+      "atproto",
+      "holiday-series"
+    ],
+    "word_count": 749,
+    "reading_time": 4,
+    "unlisted": false,
+    "inline_images": [
+      "5018234d4cfc7803a81eb1db1c5ff8c7cc03d096f00aa6b0c907524f74ee7942.webp",
+      "6001341fd48d4163693ec1771041f3fe8c2eb5c0052832ccd9302565d04cc58c.webp",
+      "b5e77a0a8fd9c441b77b50dfa2790f3cf043a94d8fff2c8d023228835be795c1.webp",
+      "b5ecc22bd5db608c6543037e558950f9194ad60198df0056303a53a1fbb2e0c5.webp",
+      "d8eea93d3add3eb2f5317c753f5e922abdb5ae1083a5eba1658dd4a276a9b0e1.webp"
+    ],
+    "atproto_rkey": "3n4pt43uuefbc",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4pt43uuefbc"
+  },
+  {
     "title": "25 things an agent built from one year of memory",
     "slug": "twenty-five-things-an-agent-built-from-a-year",
     "date": "2026-12-14",
