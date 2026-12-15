@@ -26,7 +26,7 @@
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=754dcb2569">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
     <style>
         /* /brand/dayground: the dayground's spec, playground and files. The words between the
            gen markers come from scripts/dayground/dayground.src.md (make dayground). */
@@ -43,7 +43,8 @@
         .dg-studio { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; margin-top: 18px; align-items: start; }
         .dg-stage { position: relative; overflow: hidden; width: 100%; min-height: 200px; }
         .dg-view { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
-        .dg-screen { position: absolute; overflow: hidden; box-shadow: 0 0 0 1px var(--hairline-2); }
+        .dg-screen { position: absolute; overflow: hidden; }
+        .dg-screen::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--hairline-2); pointer-events: none; z-index: 2; }
         .dg-twilight, .dg-halo, .dg-sun { position: absolute; pointer-events: none; opacity: 0; }
         .dg-sun svg { width: 100%; height: 100%; display: block; }
         .dg-sky, .dg-streaks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }

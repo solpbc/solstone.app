@@ -5,30 +5,33 @@
   --stroke-wire: #8f7b65;
   --ocr-teal: #1e6e7c;
   --ocr-wash: rgba(30, 110, 124, 0.11);
-  --cut-accent: #c44a1c;
-  --cut-wash: rgba(196, 74, 28, 0.11);
+  --cut-accent: #b53d12;
+  --cut-wash: rgba(181, 61, 18, 0.11);
   --stride-amber: #a36b15;
   --stride-wash: rgba(163, 107, 21, 0.11);
+  --dhash-bit-ink: #fff;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --stroke-wire: #b39b80;
     --ocr-teal: #62c4d4;
     --ocr-wash: rgba(98, 196, 212, 0.14);
-    --cut-accent: #f08256;
-    --cut-wash: rgba(240, 130, 86, 0.14);
+    --cut-accent: #f59469;
+    --cut-wash: rgba(245, 148, 105, 0.14);
     --stride-amber: #e2ad54;
     --stride-wash: rgba(226, 173, 84, 0.14);
+    --dhash-bit-ink: var(--ink-on-brand, #1A1A1A);
   }
 }
 :root[data-theme="dark"] {
   --stroke-wire: #b39b80;
   --ocr-teal: #62c4d4;
   --ocr-wash: rgba(98, 196, 212, 0.14);
-  --cut-accent: #f08256;
-  --cut-wash: rgba(240, 130, 86, 0.14);
+  --cut-accent: #f59469;
+  --cut-wash: rgba(245, 148, 105, 0.14);
   --stride-amber: #e2ad54;
   --stride-wash: rgba(226, 173, 84, 0.14);
+  --dhash-bit-ink: var(--ink-on-brand, #1A1A1A);
 }
 
 .sr-only {
@@ -1171,13 +1174,13 @@ input[type="range"] {
 .dhash-bit.flip {
   background: var(--cut-accent);
   border-color: var(--cut-accent);
-  color: #fff;
+  color: var(--dhash-bit-ink);
   font-weight: 700;
 }
 .dhash-bit.ref {
-  background: var(--success);
-  border-color: var(--success);
-  color: #fff;
+  background: var(--success-ink);
+  border-color: var(--success-ink);
+  color: var(--dhash-bit-ink);
   font-weight: 700;
 }
 .dhash-hex-readout {
@@ -1211,14 +1214,14 @@ input[type="range"] {
   padding: 2px 7px;
   border-radius: 5px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
-.dhash-verdict-pill.v-kept { background: var(--ok-wash, rgba(46, 125, 82, 0.14)); color: var(--success); }
+.dhash-verdict-pill.v-kept { background: var(--success-wash); color: var(--success-ink); }
 .dhash-verdict-pill.v-cut { background: var(--cut-wash); color: var(--cut-accent); }
 .dhash-verdict-pill.v-ocr { background: var(--ocr-wash); color: var(--ocr-teal); }
-.dhash-verdict-pill.v-stride { background: var(--stride-wash); color: var(--stride-amber); }
+.dhash-verdict-pill.v-stride { background: var(--warn-wash); color: var(--warn-ink); }
 .dhash-verdict-pill.v-skip { background: var(--cream); color: var(--ink-soft); border: 1px solid var(--hairline); }
 
 .dhash-strip-head {

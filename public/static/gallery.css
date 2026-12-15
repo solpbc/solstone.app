@@ -1,12 +1,6 @@
 /* /gallery page styles — layered on tokens.css, tokens-dark.css, and site.css */
 .gal-hero .band-inner { padding-block: 30px; }
 .gal-hero .ts-eyebrow {
-  font-family: var(--font-body);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--orange-text-aa);
   margin-bottom: 10px;
 }
 .gal-hero h1 {
@@ -94,10 +88,10 @@
   .gal-tabs {
     flex-wrap: nowrap;
     overflow-x: auto;
-    max-width: 100%;
     min-width: 0;
+    margin-inline: calc(-1 * clamp(22px, 4vw, 44px));
+    padding: 0 clamp(22px, 4vw, 44px) 6px;
     -webkit-overflow-scrolling: touch;
-    padding-bottom: 6px;
     margin-bottom: 8px;
     scrollbar-width: none;
   }
@@ -259,6 +253,9 @@
   padding: 0 10px;
   border-radius: 6px;
   cursor: pointer;
+}
+@media (max-width: 760px), (pointer: coarse) {
+  .gal-prompt-sw-btn { min-height: 44px; }
 }
 .gal-prompt-sw-btn[aria-selected="true"] {
   background: var(--orange-wash);

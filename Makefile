@@ -1,4 +1,4 @@
-.PHONY: deploy dist render render-dev i18n-dev check dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
+.PHONY: deploy dist render render-dev i18n-dev check check-layout dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
 
 # `deploy` regenerates the sitemap first so <lastmod> can never drift from the
 # pages' real last-modified dates (see scripts/gen-sitemap.mjs).
@@ -26,6 +26,12 @@ check:
 	node scripts/stamp-assets.mjs --check
 	node scripts/render-website.mjs --check
 	node --test test/*.test.js
+
+# Real-browser Playwright layout/responsive/locale/contrast check.
+# Pass BASE_URL=https://solstone.app to check live, or run against local `make dev`.
+BASE_URL ?= http://127.0.0.1:8787
+check-layout:
+	uv run --with playwright python3 scripts/check-layout.py --base-url "$(BASE_URL)"
 
 dev: dist
 	wrangler dev

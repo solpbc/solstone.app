@@ -56,13 +56,15 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=754dcb2569">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
     <style>
         .page-intro .btn, .page-intro .store-badge { margin-top: 18px; }
         .stream-switch {
-            position: sticky; top: 8px; z-index: 5;
             display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
             padding: 10px clamp(22px, 4vw, 44px);
+        }
+        @media (min-width: 1081px) {
+            .stream-switch-wrap { position: sticky; top: 8px; z-index: 5; }
         }
         .ss-lead { font-size: 14px; color: var(--ink-soft); margin-right: 4px; }
         .ss-pill {
@@ -71,13 +73,16 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
             text-decoration: none; padding: 0 12px; border-radius: 999px;
             color: var(--ink); border: 1.5px solid transparent;
         }
+        @media (max-width: 1080px), (pointer: coarse) {
+            .ss-pill { min-height: 44px; }
+        }
         a.ss-pill:hover { border-color: var(--hairline-2); }
         .ss-active { background: var(--ink); color: var(--cream); font-weight: 600; }
         .ss-home:not(.ss-active) { background: var(--orange-wash); }
         .releases .band-inner { max-width: calc(760px + 2 * clamp(22px, 4vw, 44px)); }
         .release { padding: 26px 0; border-top: 1px solid var(--hairline); }
         .release:first-of-type { border-top: none; padding-top: 0; }
-        .release h2 { margin-bottom: 2px; scroll-margin-top: 80px; overflow-wrap: anywhere; }
+        .release h2 { margin-bottom: 2px; scroll-margin-top: 124px; overflow-wrap: anywhere; }
         .release .rel-date { font-size: 15px; color: var(--ink-soft); margin-bottom: 14px; }
         .release h3.rel-section { font-size: 15px; font-weight: 600; color: var(--ink-soft); margin: 18px 0 6px; text-transform: lowercase; }
         .release p { margin: 8px 0; }
@@ -85,7 +90,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
         .release li { margin-bottom: 8px; }
         .release li::marker { color: var(--ink-faint); }
         .release code { background: var(--cream-bright); padding: 1px 5px; border-radius: 4px; border: 0; }
-        .rel-links { margin-top: var(--band-gap); padding: 0 clamp(22px, 4vw, 44px); }
+        .rel-links { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--hairline); }
         @media (max-width: 640px) {
             .ss-lead { flex-basis: 100%; }
         }
@@ -139,21 +144,18 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
             </div>
         </section>
 
-        <div class="band wrap">
+        <div class="band wrap stream-switch-wrap">
         {{streamSwitcher}}
         </div>
 
         <section class="band wrap releases" aria-label="[[i18n:site.releasetemplate.releasehistory]]">
             <div class="band-inner">
             <!-- per-version <article> blocks here, newest first -->
-            </div>
-        </section>
-
-        <div class="wrap">
             <nav class="links rel-links" aria-label="[[i18n:site.chrome.more]]">
                 <a href="{{sourceUrl}}">[[i18n:site.chrome.sourcecodeongithub]]</a>
             </nav>
-        </div>
+            </div>
+        </section>
     </main>
         <footer class="site-footer">
             <div class="footer-row">

@@ -5,6 +5,7 @@
 /* ---- hero + what agents make ---- */
 .hero .band-inner {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   text-align: center;
   padding: clamp(28px, 4.5vw, 52px) clamp(22px, 4.5vw, 56px) clamp(28px, 4vw, 44px);
@@ -66,6 +67,7 @@
   padding-top: clamp(24px, 3vw, 32px);
   border-top: 1px solid var(--hairline);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
 }
 .makes-head {
@@ -234,7 +236,7 @@
 }
 @media (max-width: 860px) {
   .steps {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: none;
     row-gap: 28px;
   }
@@ -350,13 +352,14 @@
   height: auto;
 }
 @media (max-width: 860px) {
-  .william-grid { grid-template-columns: 1fr; }
+  .william-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---- closing call to act ---- */
 .close-band .band-inner {
   text-align: center;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
 }
 .close-band .lede {
@@ -398,5 +401,5 @@
 }
 .get-band .more { margin-top: 18px; }
 @media (max-width: 760px) {
-  .get-band .list { grid-template-columns: 1fr; }
+  .get-band .list { grid-template-columns: minmax(0, 1fr); }
 }

@@ -25,7 +25,7 @@
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=754dcb2569">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
     <style>
         .soft { color: var(--ink-soft); }
         .small { font-size: 15px; }
@@ -53,13 +53,21 @@
         .seq > li::before { content: counter(q) "."; position: absolute; left: 0; top: 0; font-weight: 600; color: var(--ink-faint); }
         @media (max-width: 860px) {
             .doc { grid-template-columns: minmax(0, 1fr); }
-            .toc { position: static; padding-bottom: 0; }
+            .toc { position: static; padding: clamp(22px, 4vw, 44px) clamp(22px, 4vw, 44px) 0; }
+        }
+        @media (max-width: 640px) {
+            .tbl, .tbl tbody, .tbl tr, .tbl td { display: block; width: 100%; }
+            .tbl thead { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+            .tbl tbody tr { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--hairline-2); border-radius: 10px; background: var(--cream-bright); }
+            .tbl tbody tr:first-child { margin-top: 0; }
+            .tbl td { border-bottom: 0; padding: 6px 0; min-width: 0; overflow-wrap: anywhere; }
+            .tbl td:first-child { font-weight: 600; color: var(--ink); font-size: 15px; padding-top: 0; padding-bottom: 6px; border-bottom: 1px solid var(--hairline); margin-bottom: 4px; }
+            .tbl td:first-child code { white-space: normal; }
+            .tbl td[data-label]::before { display: block; margin-bottom: 2px; content: attr(data-label); color: var(--ink-soft); font-size: 12.5px; font-weight: 600; }
         }
         @media (max-width: 560px) {
-            .kv { grid-template-columns: 1fr; gap: 2px; }
+            .kv { grid-template-columns: minmax(0, 1fr); gap: 2px; }
             .kv dd { margin-bottom: 8px; }
-            .tbl { display: block; overflow-x: auto; }
-            .tbl td:first-child code { white-space: normal; overflow-wrap: anywhere; }
             .doc-body pre { font-size: 12px; }
         }
     </style>
@@ -145,24 +153,28 @@
                         <ol class="seq">
                             <li>[[i18n:site.pageintegrate.pickwheretheagentrunsinyour]]
                                 <table class="tbl">
-                                    <tr><th>[[i18n:site.pageintegrate.theagentruns]]</th><th>[[i18n:site.pageintegrate.address]]</th><th>[[i18n:site.pageintegrate.default]]</th></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.onthejournalscomputer]]</td><td><code>http://127.0.0.1:7659/mcp</code></td><td>[[i18n:site.pageintegrate.on]]</td></tr>
-                                    <tr><td>[[i18n:site.chrome.onyourwifiorvpn]]</td><td><code>https://&lt;private address&gt;:7660/mcp</code></td><td>[[i18n:site.pageintegrate.offusesacertificatefromyourjournal]]</td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.anywherethroughsolstoneme]]</td><td><code>https://&lt;8 characters&gt;.solstone.me/mcp</code></td><td>[[i18n:site.pageintegrate.off5yrtherelaypassesencrypted]]</td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.anywhereatyourowndomain]]</td><td><code>https://&lt;your domain&gt;/mcp</code></td><td>[[i18n:site.pageintegrate.offneedsalinuxserveryourun]]</td></tr>
+                                    <thead><tr><th>[[i18n:site.pageintegrate.theagentruns]]</th><th>[[i18n:site.pageintegrate.address]]</th><th>[[i18n:site.pageintegrate.default]]</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>[[i18n:site.pageintegrate.onthejournalscomputer]]</td><td data-label="[[i18n:site.pageintegrate.address]]"><code>http://127.0.0.1:7659/mcp</code></td><td data-label="[[i18n:site.pageintegrate.default]]">[[i18n:site.pageintegrate.on]]</td></tr>
+                                    <tr><td>[[i18n:site.chrome.onyourwifiorvpn]]</td><td data-label="[[i18n:site.pageintegrate.address]]"><code>https://&lt;private address&gt;:7660/mcp</code></td><td data-label="[[i18n:site.pageintegrate.default]]">[[i18n:site.pageintegrate.offusesacertificatefromyourjournal]]</td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.anywherethroughsolstoneme]]</td><td data-label="[[i18n:site.pageintegrate.address]]"><code>https://&lt;8 characters&gt;.solstone.me/mcp</code></td><td data-label="[[i18n:site.pageintegrate.default]]">[[i18n:site.pageintegrate.off5yrtherelaypassesencrypted]]</td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.anywhereatyourowndomain]]</td><td data-label="[[i18n:site.pageintegrate.address]]"><code>https://&lt;your domain&gt;/mcp</code></td><td data-label="[[i18n:site.pageintegrate.default]]">[[i18n:site.pageintegrate.offneedsalinuxserveryourun]]</td></tr>
+                                    </tbody>
                                 </table>
                             </li>
                             <li>[[i18n:site.integrate.makeapairingcodeforthatroute]]</li>
                             <li><strong>[[i18n:site.pageintegrate.addtheaddresstoyouragent]]</strong>
                                 <table class="tbl">
-                                    <tr><th>[[i18n:site.pageintegrate.agent]]</th><th>[[i18n:site.pageintegrate.addit]]</th><th>[[i18n:site.integrate.thensignin]]</th></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.claudecode]]</td><td><code>claude mcp add --transport http journal &lt;address&gt;</code></td><td>[[i18n:site.pageintegrate.typemcpchoosejournal]]</td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.codex]]</td><td><code>codex mcp add journal --url &lt;address&gt;</code></td><td><code>codex mcp login journal</code></td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.geminicli]]</td><td><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td><code>/mcp auth journal</code></td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.claudeontheweb]]</td><td>[[i18n:site.pageintegrate.addacustomconnectorinclaudes]]</td><td>[[i18n:site.pageintegrate.connectitfromthere]]</td></tr>
-                                    <tr><td>[[i18n:site.integrate.chatgpt]]</td><td>[[i18n:site.integrate.chatgptadd]]</td><td>[[i18n:site.integrate.chatgptauth]]</td></tr>
-                                    <tr><td>[[i18n:site.integrate.thunderbolt]]</td><td>[[i18n:site.integrate.thunderboltadd]]</td><td>[[i18n:site.integrate.thunderboltauth]]</td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.anyothermcpclient]]</td><td>[[i18n:site.pageintegrate.addanhttpserverattheaddress]]</td><td>[[i18n:site.integrate.itshouldfindtheoauthsignin]]</td></tr>
+                                    <thead><tr><th>[[i18n:site.pageintegrate.agent]]</th><th>[[i18n:site.pageintegrate.addit]]</th><th>[[i18n:site.integrate.thensignin]]</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>[[i18n:site.pageintegrate.claudecode]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>claude mcp add --transport http journal &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.pageintegrate.typemcpchoosejournal]]</td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.codex]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>codex mcp add journal --url &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]"><code>codex mcp login journal</code></td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.geminicli]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]"><code>/mcp auth journal</code></td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.claudeontheweb]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.pageintegrate.addacustomconnectorinclaudes]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.pageintegrate.connectitfromthere]]</td></tr>
+                                    <tr><td>[[i18n:site.integrate.chatgpt]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.integrate.chatgptadd]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.chatgptauth]]</td></tr>
+                                    <tr><td>[[i18n:site.integrate.thunderbolt]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.integrate.thunderboltadd]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.thunderboltauth]]</td></tr>
+                                    <tr><td>[[i18n:site.pageintegrate.anyothermcpclient]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.pageintegrate.addanhttpserverattheaddress]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.itshouldfindtheoauthsignin]]</td></tr>
+                                    </tbody>
                                 </table>
                             </li>
                             <li>[[i18n:site.pageintegrate.approveityourbrowseropensapage]]</li>
@@ -182,13 +194,15 @@
                         <h2 id="h-control">[[i18n:site.pageintegrate.whatyoucontrol]]</h2>
                         <p class="small">[[i18n:site.pageintegrate.everyconnectiongetsitsowngrantyou]]</p>
                         <table class="tbl">
-                            <tr><th>[[i18n:site.pageintegrate.policy]]</th><th>[[i18n:site.pageintegrate.yourchoices]]</th></tr>
-                            <tr><td>[[i18n:site.pageintegrate.howmuchofyourjournal]]</td><td>[[i18n:site.integrate.yourwholejournaleverythingnowandanything]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.whatkindsofmaterial]]</td><td>[[i18n:site.integrate.anyofthesekindstranscriptsmessagestransactions]]<br>[[i18n:site.integrate.glows]]<br>[[i18n:site.integrate.home]]<br>[[i18n:site.integrate.socialmedia]]<br>[[i18n:site.integrate.sharedmemoriesexperiencesotherpeople]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.itsownnotes]]</td><td>[[i18n:site.pageintegrate.alwaysoneveryconnectioncansavenotes]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.whereitconnectsfrom]]</td><td>[[i18n:site.pageintegrate.asignedinagentonlyworksat]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.howlongitlasts]]</td><td>[[i18n:site.integrate.asignedinagentstays]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.changingyourmind]]</td><td>[[i18n:site.pageintegrate.changewhatitmayseerenamea]]</td></tr>
+                            <thead><tr><th>[[i18n:site.pageintegrate.policy]]</th><th>[[i18n:site.pageintegrate.yourchoices]]</th></tr></thead>
+                            <tbody>
+                            <tr><td>[[i18n:site.pageintegrate.howmuchofyourjournal]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.integrate.yourwholejournaleverythingnowandanything]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.whatkindsofmaterial]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.integrate.anyofthesekindstranscriptsmessagestransactions]]<br>[[i18n:site.integrate.glows]]<br>[[i18n:site.integrate.home]]<br>[[i18n:site.integrate.socialmedia]]<br>[[i18n:site.integrate.sharedmemoriesexperiencesotherpeople]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.itsownnotes]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.pageintegrate.alwaysoneveryconnectioncansavenotes]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.whereitconnectsfrom]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.pageintegrate.asignedinagentonlyworksat]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.howlongitlasts]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.integrate.asignedinagentstays]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.changingyourmind]]</td><td data-label="[[i18n:site.pageintegrate.yourchoices]]">[[i18n:site.pageintegrate.changewhatitmayseerenamea]]</td></tr>
+                            </tbody>
                         </table>
 
                         <p class="small">[[i18n:site.integrate.theapprovalformpreselectsallfivekinds]]</p>
@@ -234,22 +248,24 @@
                         <h2 id="h-tools">[[i18n:site.pageintegrate.tools]]</h2>
                         <p class="small soft">[[i18n:site.pageintegrate.youragentdiscoverstheavailabletoolsthrough]]</p>
                         <table class="tbl">
-                            <tr><th>[[i18n:site.pageintegrate.tool]]</th><th>[[i18n:site.pagedownload.whatitdoes]]</th><th>[[i18n:site.pageintegrate.needs]]</th><th>[[i18n:site.pageintegrate.inputs]]</th></tr>
-                            <tr><td><code>search</code></td><td>[[i18n:site.pageintegrate.searchwhatthisconnectionmayseescreen]]</td><td>[[i18n:site.integrate.transcriptsscreentextorbody]]</td><td><code>query</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>category</code>, <code>kind</code>, <code>person</code>, <code>place</code>, <code>activity</code>, <code>facet</code>, <code>speaker</code>, <code>dedup</code>, <code>calendar_version</code>, <code>calendar_changed_to</code>, <code>summary</code>, <code>compact</code>, <code>cursor</code></td></tr>
-                            <tr><td><code>fetch</code></td><td>[[i18n:site.pageintegrate.readthedocumentoractivityrecordbehind]]</td><td>[[i18n:site.integrate.transcriptsfacetsscreentextorbodyeach]]</td><td><code>reference</code> / <code>references</code>, <code>size</code></td></tr>
-                            <tr><td><code>list_transcripts</code></td><td>[[i18n:site.integrate.listtranscriptsegmentswiththeirtimessources]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td>[[i18n:site.integrate.daydayfromdaytotimefromtimeto]], <code>summary</code>, <code>speaker</code>, <code>group_by</code></td></tr>
-                            <tr><td><code>get_transcript</code></td><td>[[i18n:site.integrate.readwhatwassaidinonesegment]]</td><td>[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td><code>reference</code> / <code>references</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>source</code>, <code>speaker</code>, <code>context_lines</code>, <code>cursor</code>, <code>offset_ms</code>, <code>display</code>, <code>audio</code>, <code>audio_start_ms</code>, <code>audio_duration_ms</code>, <code>audio_track</code>, <code>audio_encoding</code></td></tr>
-                            <tr><td><code>list_activities</code></td><td>[[i18n:site.integrate.listactivitiesbydayorinclusivedate]]</td><td>[[i18n:site.pageintegrate.facets]]</td><td><code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>entity</code>, <code>person</code>, <code>roles</code>, <code>activity</code>, <code>group_by</code>, <code>fields</code>, <code>compact</code>, <code>limit</code>, <code>cursor</code></td></tr>
-                            <tr><td><code>get_activity_sources</code></td><td>[[i18n:site.pageintegrate.readthesourcepassagesanactivityspans]]</td><td>[[i18n:site.integrate.facetswithtranscriptsorbody]]</td><td><code>reference</code> / <code>references</code>, <code>cursor</code></td></tr>
-                            <tr><td><code>list_entities</code></td><td>[[i18n:site.integrate.listthepeopleprojectsandotherentities]]</td><td>[[i18n:site.pageintegrate.entities]]</td><td><code>facet</code>, <code>day_to</code>, <code>include_summary</code>, <code>cursor</code></td></tr>
-                            <tr><td><code>get_entity</code></td><td>[[i18n:site.integrate.readwhatthejournalhasnotedabout]]</td><td>[[i18n:site.pageintegrate.entities]]</td><td><code>reference</code> / <code>references</code>, <code>day_to</code>, <code>notes_order</code>, <code>include_photo</code>, <code>all_facets</code>, <code>cursor</code></td></tr>
-                            <tr><td><code>list_facets</code></td><td>[[i18n:site.pageintegrate.listthefacetsthisconnectionmaysee]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td><code>cursor</code></td></tr>
-                            <tr><td><code>get_week</code></td><td>[[i18n:site.integrate.readaweekdrawnfrom]]</td><td>[[i18n:site.pageintegrate.yourwholejournalwithtranscriptsandfacets]]</td><td>[[i18n:site.integrate.weekanydayinityyyymmddor]] / <code>day_from</code> / <code>day_to</code>, <code>cursor</code>, <code>include</code>, <code>compact</code></td></tr>
-                            <tr><td><code>save_memory</code></td><td>[[i18n:site.integrate.saveanoteoftheagents]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.contentoperationidbothrequired]], <code>key</code></td></tr>
-                            <tr><td><code>suggest_correction</code></td><td>[[i18n:site.integrate.suggestacorrectiontoarecordingwhat]]</td><td>[[i18n:site.integrate.thetargetmustbesomethingthisconnection]]</td><td>[[i18n:site.integrate.kindtargetvaluebasisreasonoperationid]]</td></tr>
-                            <tr><td><code>read_tiles</code></td><td>[[i18n:site.integrate.readtiles]]</td><td><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td><code>tile_id</code>, <code>origin</code>, <code>state</code>, <code>version</code>, <code>path</code>, <code>start_line</code>, <code>line_count</code>, <code>offset</code>, <code>max_bytes</code>, <code>encoding</code></td></tr>
-                            <tr><td><code>edit_tile</code></td><td>[[i18n:site.integrate.edittile]]</td><td><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td><code>tile_id</code>, <code>base_manifest_cid</code>, <code>fork_from</code>, <code>operation_id</code>, <code>resources</code>, <code>delete_paths</code>, <code>patches</code>, <code>manifest</code>, <code>car_base64</code>, <code>dry_run</code></td></tr>
-                            <tr><td><code>recall_memory</code></td><td>[[i18n:site.pageintegrate.readbackthisconnectionsownnotes]]</td><td>[[i18n:site.pageintegrate.nothing]]</td><td>[[i18n:site.pageintegrate.querydaydayfromdaytocontinuation]], <code>key</code>, <code>include_superseded</code></td></tr>
+                            <thead><tr><th>[[i18n:site.pageintegrate.tool]]</th><th>[[i18n:site.pagedownload.whatitdoes]]</th><th>[[i18n:site.pageintegrate.needs]]</th><th>[[i18n:site.pageintegrate.inputs]]</th></tr></thead>
+                            <tbody>
+                            <tr><td><code>search</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.pageintegrate.searchwhatthisconnectionmayseescreen]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.transcriptsscreentextorbody]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>query</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>category</code>, <code>kind</code>, <code>person</code>, <code>place</code>, <code>activity</code>, <code>facet</code>, <code>speaker</code>, <code>dedup</code>, <code>calendar_version</code>, <code>calendar_changed_to</code>, <code>summary</code>, <code>compact</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>fetch</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.pageintegrate.readthedocumentoractivityrecordbehind]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.transcriptsfacetsscreentextorbodyeach]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>reference</code> / <code>references</code>, <code>size</code></td></tr>
+                            <tr><td><code>list_transcripts</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.listtranscriptsegmentswiththeirtimessources]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]">[[i18n:site.integrate.daydayfromdaytotimefromtimeto]], <code>summary</code>, <code>speaker</code>, <code>group_by</code></td></tr>
+                            <tr><td><code>get_transcript</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.readwhatwassaidinonesegment]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.transcriptsorbodyeachsegmentstillneeds]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>reference</code> / <code>references</code>, <code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>source</code>, <code>speaker</code>, <code>context_lines</code>, <code>cursor</code>, <code>offset_ms</code>, <code>display</code>, <code>audio</code>, <code>audio_start_ms</code>, <code>audio_duration_ms</code>, <code>audio_track</code>, <code>audio_encoding</code></td></tr>
+                            <tr><td><code>list_activities</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.listactivitiesbydayorinclusivedate]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.facets]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>day</code> / <code>day_from</code> / <code>day_to</code>, <code>facet</code>, <code>entity</code>, <code>person</code>, <code>roles</code>, <code>activity</code>, <code>group_by</code>, <code>fields</code>, <code>compact</code>, <code>limit</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>get_activity_sources</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.pageintegrate.readthesourcepassagesanactivityspans]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.facetswithtranscriptsorbody]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>reference</code> / <code>references</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>list_entities</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.listthepeopleprojectsandotherentities]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.entities]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>facet</code>, <code>day_to</code>, <code>include_summary</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>get_entity</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.readwhatthejournalhasnotedabout]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.entities]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>reference</code> / <code>references</code>, <code>day_to</code>, <code>notes_order</code>, <code>include_photo</code>, <code>all_facets</code>, <code>cursor</code></td></tr>
+                            <tr><td><code>list_facets</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.pageintegrate.listthefacetsthisconnectionmaysee]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.nothing]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>cursor</code></td></tr>
+                            <tr><td><code>get_week</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.readaweekdrawnfrom]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.yourwholejournalwithtranscriptsandfacets]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]">[[i18n:site.integrate.weekanydayinityyyymmddor]] / <code>day_from</code> / <code>day_to</code>, <code>cursor</code>, <code>include</code>, <code>compact</code></td></tr>
+                            <tr><td><code>save_memory</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.saveanoteoftheagents]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.nothing]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]">[[i18n:site.pageintegrate.contentoperationidbothrequired]], <code>key</code></td></tr>
+                            <tr><td><code>suggest_correction</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.suggestacorrectiontoarecordingwhat]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.integrate.thetargetmustbesomethingthisconnection]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]">[[i18n:site.integrate.kindtargetvaluebasisreasonoperationid]]</td></tr>
+                            <tr><td><code>read_tiles</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.readtiles]]</td><td data-label="[[i18n:site.pageintegrate.needs]]"><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>tile_id</code>, <code>origin</code>, <code>state</code>, <code>version</code>, <code>path</code>, <code>start_line</code>, <code>line_count</code>, <code>offset</code>, <code>max_bytes</code>, <code>encoding</code></td></tr>
+                            <tr><td><code>edit_tile</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.integrate.edittile]]</td><td data-label="[[i18n:site.pageintegrate.needs]]"><a href="#tiles">[[i18n:site.integrate.tilesneeded]]</a></td><td data-label="[[i18n:site.pageintegrate.inputs]]"><code>tile_id</code>, <code>base_manifest_cid</code>, <code>fork_from</code>, <code>operation_id</code>, <code>resources</code>, <code>delete_paths</code>, <code>patches</code>, <code>manifest</code>, <code>car_base64</code>, <code>dry_run</code></td></tr>
+                            <tr><td><code>recall_memory</code></td><td data-label="[[i18n:site.pagedownload.whatitdoes]]">[[i18n:site.pageintegrate.readbackthisconnectionsownnotes]]</td><td data-label="[[i18n:site.pageintegrate.needs]]">[[i18n:site.pageintegrate.nothing]]</td><td data-label="[[i18n:site.pageintegrate.inputs]]">[[i18n:site.pageintegrate.querydaydayfromdaytocontinuation]], <code>key</code>, <code>include_superseded</code></td></tr>
+                            </tbody>
                         </table>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.whensearchoralistreturnsnext]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.fetchgettranscriptandgetactivitysourcesalso]]</p>
@@ -434,14 +450,16 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                     <section id="limits" aria-labelledby="h-limits">
                         <h2 id="h-limits">[[i18n:site.pageintegrate.limits]]</h2>
                         <table class="tbl">
-                            <tr><th></th><th>[[i18n:site.pageintegrate.limit]]</th></tr>
-                            <tr><td>[[i18n:site.pageintegrate.pairingcode]]</td><td>[[i18n:site.pageintegrate.n8charactersoneuse10minutesone]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.wrongcodes]]</td><td>[[i18n:site.integrate.n5persigninattempt20from]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.sessions]]</td><td>[[i18n:site.pageintegrate.n16peragentendafter30minutes]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.openconnections]]</td><td>[[i18n:site.pageintegrate.n256atonce64onthewifi]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.requestbody]]</td><td>[[i18n:site.pageintegrate.n200kb]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.onesavednote]]</td><td>[[i18n:site.pageintegrate.n32768bytes]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.onerecallpage]]</td><td>[[i18n:site.pageintegrate.n20notes65536bytes]]</td></tr>
+                            <thead><tr><th></th><th>[[i18n:site.pageintegrate.limit]]</th></tr></thead>
+                            <tbody>
+                            <tr><td>[[i18n:site.pageintegrate.pairingcode]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n8charactersoneuse10minutesone]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.wrongcodes]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.integrate.n5persigninattempt20from]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.sessions]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n16peragentendafter30minutes]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.openconnections]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n256atonce64onthewifi]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.requestbody]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n200kb]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.onesavednote]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n32768bytes]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.onerecallpage]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n20notes65536bytes]]</td></tr>
+                            </tbody>
                         </table>
                     </section>
 
@@ -449,13 +467,15 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                         <h2 id="h-source">[[i18n:site.pageintegrate.readthesource]]</h2>
                         <p class="small">[[i18n:site.pageintegrate.theserverisopensourceifyou]]</p>
                         <table class="tbl">
-                            <tr><th>[[i18n:site.pageintegrate.what]]</th><th>[[i18n:site.pageintegrate.where]]</th></tr>
-                            <tr><td>[[i18n:site.pageintegrate.themcpserver]]</td><td><a href="https://github.com/solpbc/solstone-journal/tree/main/core/crates/solstone-core-mcp-endpoint">[[i18n:site.pageintegrate.corecratessolstonecoremcpendpoint]]</a></td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.thetoolstheirschemasandhowa]]</td><td>[[i18n:site.pageintegrate.srcregistryrstoolcodeinsrc]]</td></tr>
-                            <tr><td>[[i18n:site.integrate.mcpresourcesthepictureandaudioaddresses]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/resources.rs">[[i18n:site.integrate.srcresourcesrs]]</a></td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.grantswholejournalfacetskinds]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/permissions.rs">[[i18n:site.pageintegrate.srcpermissionsrs]]</a></td></tr>
-                            <tr><td>[[i18n:site.integrate.signinpairingoauthredirects]]</td><td>[[i18n:site.pageintegrate.srcoauththewrittenreferencedocsmcp]]</td></tr>
-                            <tr><td>[[i18n:site.pageintegrate.routeskeysandthesolstonejournalmcp]]</td><td><a href="https://github.com/solpbc/solstone-journal/blob/main/docs/SOLCLI.md#journal-mcp-endpoint">[[i18n:site.pageintegrate.docssolclimd]]</a></td></tr>
+                            <thead><tr><th>[[i18n:site.pageintegrate.what]]</th><th>[[i18n:site.pageintegrate.where]]</th></tr></thead>
+                            <tbody>
+                            <tr><td>[[i18n:site.pageintegrate.themcpserver]]</td><td data-label="[[i18n:site.pageintegrate.where]]"><a href="https://github.com/solpbc/solstone-journal/tree/main/core/crates/solstone-core-mcp-endpoint">[[i18n:site.pageintegrate.corecratessolstonecoremcpendpoint]]</a></td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.thetoolstheirschemasandhowa]]</td><td data-label="[[i18n:site.pageintegrate.where]]">[[i18n:site.pageintegrate.srcregistryrstoolcodeinsrc]]</td></tr>
+                            <tr><td>[[i18n:site.integrate.mcpresourcesthepictureandaudioaddresses]]</td><td data-label="[[i18n:site.pageintegrate.where]]"><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/resources.rs">[[i18n:site.integrate.srcresourcesrs]]</a></td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.grantswholejournalfacetskinds]]</td><td data-label="[[i18n:site.pageintegrate.where]]"><a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/permissions.rs">[[i18n:site.pageintegrate.srcpermissionsrs]]</a></td></tr>
+                            <tr><td>[[i18n:site.integrate.signinpairingoauthredirects]]</td><td data-label="[[i18n:site.pageintegrate.where]]">[[i18n:site.pageintegrate.srcoauththewrittenreferencedocsmcp]]</td></tr>
+                            <tr><td>[[i18n:site.pageintegrate.routeskeysandthesolstonejournalmcp]]</td><td data-label="[[i18n:site.pageintegrate.where]]"><a href="https://github.com/solpbc/solstone-journal/blob/main/docs/SOLCLI.md#journal-mcp-endpoint">[[i18n:site.pageintegrate.docssolclimd]]</a></td></tr>
+                            </tbody>
                         </table>
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.tohaveyouragentreaditgive]]</p>
                     </section>
