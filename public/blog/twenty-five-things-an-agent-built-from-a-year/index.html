@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>25 things an agent built from one year of memory · solstone</title>
+    <meta name="description" content="day 1 of 24 days of solstone: all 25 pieces Claude and ChatGPT built from a full year in a journal, with screenshots, direct links, and prompts to run on your own.">
+    <link rel="canonical" href="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/">
+    <meta property="og:title" content="25 things an agent built from one year of memory">
+    <meta property="og:description" content="day 1 of 24 days of solstone: all 25 pieces Claude and ChatGPT built from a full year in a journal, with screenshots, direct links, and prompts to run on your own.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-14T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="25 things an agent built from one year of memory">
+    <meta name="twitter:description" content="day 1 of 24 days of solstone: all 25 pieces Claude and ChatGPT built from a full year in a journal, with screenshots, direct links, and prompts to run on your own.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"25 things an agent built from one year of memory","description":"day 1 of 24 days of solstone: all 25 pieces Claude and ChatGPT built from a full year in a journal, with screenshots, direct links, and prompts to run on your own.","datePublished":"2026-12-14T00:00:00Z","dateModified":"2026-12-14T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/"},"image":"https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4o7avgleopw">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=a42916c826">
+    <link rel="stylesheet" href="/static/blog.css?v=4ff9d9b156">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>25 things an agent built from one year of memory</h1>
+                        <div class="meta">2026-12-14 · jer &amp; extro · 10 min read</div>
+<p>starting today, we&rsquo;re sharing one thing solstone can do every day for 24 days: 12 days counting down to christmas, then the 12 days of christmas through january 6.</p>
+<p>day 1 starts with the whole exhibition. when people hear about connecting an AI agent to a full year of personal memory, it&rsquo;s hard to picture what comes back beyond ordinary chat answers. so we put all 25 pieces Claude and ChatGPT built from <a href="https://williams-journal.org/">William Shakespeare&rsquo;s public demo journal</a> (a fictional 1595 dated in 2025, with model-made portraits, photos, and licensed stock voices) live at <a href="https://solstone.app/gallery">solstone.app/gallery</a>.</p>
+<p>every piece below opens right in your browser, links straight back to the underlying moments in William&rsquo;s journal, and sits beside the raw prompts that built it on <a href="https://solstone.app/gallery">solstone.app/gallery</a> so you can copy them and run them against your own journal.</p>
+<p>here are all 25, starting with the two Claude pieces added since last week&rsquo;s post.</p>
+<h2>just added</h2>
+<h3>1. living cells (built by Claude)</h3>
+<p>a rolling seven-day mosaic of William&rsquo;s year. people, photos, places, calls, and notes drift toward the center while they&rsquo;re active in a given week and fade toward the edge after a quiet stretch. hit play to step through today, 14 days, or all twelve months, and click any cell to inspect its quotes, notes, or moments and jump straight into the journal. <a href="https://solstone.app/gallery/items/living-cells/">open mosaic</a></p>
+<p><img alt="dark mosaic of amber-rimmed portraits, candlelit scenes, and charts around a glowing candle and wooden coffer" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/b412746a8a938b3ce77d43896062ef5e3df4db9ebbd84657b2249c0134617333.webp"></p>
+<h3>2. the rest is arithmetic (built by Claude)</h3>
+<p>Claude read William&rsquo;s year-end coffer account and drew all £80 4s that passed through his hands as one balanced flow, from his opening coffer and five receipts out to London, Stratford, and the £33 10s left unspent in the coffer at year&rsquo;s end. above the final coffer total sits a verbatim passage from his december 30 letter to Anne: &ldquo;I work in London. I live where you are. The rest is arithmetic.&rdquo; click any ribbon to inspect the dated journal moments behind the sum. <a href="https://solstone.app/gallery/items/the-rest-is-arithmetic/">open flow</a></p>
+<p><img alt="cream flow diagram titled The rest is arithmetic with ribbons to spending lines and a gold coffer band" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/8f8346c4bfa9f37ebe7a1e5395d62f937d8b8cae177ca7c78cb583fcc9a4fb78.webp"></p>
+<h2>stories &amp; keepsakes</h2>
+<h3>3. apart, not untied (built by Claude)</h3>
+<p>one october week laid out as a 27-page print-ready book and interactive reading desk, complete with drop caps, plates, and verbatim spoken lines from William&rsquo;s days. <a href="https://solstone.app/gallery/items/apart-not-untied/">open book</a> · <a href="https://solstone.app/gallery/items/apart-not-untied/apart-not-untied.pdf">download PDF</a></p>
+<p><img alt="two-page digital book spread of Apart, Not Untied on a dark reading desk" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/9590420fd7a32f0518b763f102e0463dedf988ce696b9a5810f358c781743cc6.webp"></p>
+<h3>4. 2025, wrapped (built by Claude and ChatGPT)</h3>
+<p>both Claude and ChatGPT turned the year into a chapter-by-chapter interactive story with photographs, spoken quotes, and links back to the journal. <a href="https://solstone.app/gallery/items/2025-wrapped/claude/">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/2025-wrapped/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="wooden writing desk beneath a frosted window with an unlit candle and an open journal titled 2025, Wrapped" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/32d39930ddeb90e8d0fcb899fd07d108ec7e87cd1f923828ae6519cbf5ff0049.webp"></p>
+<h3>5. tuesday, before light (built by Claude)</h3>
+<p>one december tuesday reconstructed from first light to nightfall, pairing 15 photographs, portraits, spoken lines, and a map along a single vertical candle timeline. <a href="https://solstone.app/gallery/items/tuesday-before-light/">open the day</a></p>
+<p><img alt="dark room before dawn with a single lit candle on a wooden desk and a vertical candle timeline" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/a72af6144ea4fa23db517204814ba1d6917e4ec7014380eb838b2fb1eeae7c6a.webp"></p>
+<h3>6. a portrait of the year (built by Claude and ChatGPT)</h3>
+<p>a candid essay on William&rsquo;s habits, hours, and blind spots across 1,902 moments, backed by verbatim quotes and links back to the journal. <a href="https://solstone.app/gallery/items/portrait-of-the-year/claude">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/portrait-of-the-year/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="concentric 24-hour circular clock chart plotting 1,902 moments by hour" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/4315558261ccd7e20ecdfbbb0214979f2366d0cc3bb6cc8010d1ada09c4249af.webp"></p>
+<h2>people &amp; places</h2>
+<h3>7. the people i spent 2025 with (built by Claude)</h3>
+<p>an interactive orbital constellation of the people around William across the year, sized by days together and switchable to spoken lines, with each portrait opening straight into shared moments. <a href="https://solstone.app/gallery/items/people-constellation/">open constellation</a></p>
+<p><img alt="circular constellation of named portraits around a bright center labeled You" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/61fbe81a0a5b3cc7b7dbfb463bf2474296b6ea03293a4de492893e51793ef691.webp"></p>
+<h3>8. where i spent 2025 (built by Claude)</h3>
+<p>a dark topographic atlas of 31 places, 6 journeys, and 183 photographs spanning London, Stratford, and the road between. <a href="https://solstone.app/gallery/items/atlas-where-i-spent-2025/">open map</a></p>
+<p><img alt="dark topographic map connecting Stratford-upon-Avon and London with glowing photo pins" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/0cea2f0c0014d173e6049c974bdbfcc9f843191daf5fcba87911d0bee7a24554.webp"></p>
+<h3>9. a map of the year (built by Claude and ChatGPT)</h3>
+<p>every item across the year gathered by meaning into six labeled islands you can zoom, search, and click open. both Claude and ChatGPT built their own interactive atlases. <a href="https://solstone.app/gallery/items/map-of-the-year/claude">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/map-of-the-year/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="stippled dark dots grouped into six labeled islands over a pale cloudy surface" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/03da25c88fb77867f43ea1f331363552dd95f4c2d93f7f44561290b51bbde69c.webp"></p>
+<h3>10. my 2025 encyclopedia (built by Claude)</h3>
+<p>a browsable, cross-linked personal encyclopedia of 72 people, 26 places, works and books, and all twelve months, built straight from William&rsquo;s year with links back to the moments behind every entry. <a href="https://solstone.app/gallery/items/my-2025-encyclopedia/">open encyclopedia</a></p>
+<p><img alt="front page of My 2025 encyclopedia showing a year grid and sidebar index" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/e8a5388c140c4ddafa28e99a93e2eef8071849b34201606acbc095648dc6cfc3.webp"></p>
+<h3>11. keep in touch (built by Claude)</h3>
+<p>ten people William spent real time with earlier in the year who had gone quiet since autumn, surfaced with context, last dates, and portraits so picking up the thread takes seconds. <a href="https://solstone.app/gallery/items/keep-in-touch/">open list</a></p>
+<p><img alt="page titled Keep in touch showing portrait cards for Jacqueline Field and Gilbert Shakespeare" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/3b5c886be0c78542784eeb988e93769f9f1018ed5fef8b9a2fd493dc31dd3a3b.webp"></p>
+<h2>photos, audio &amp; objects</h2>
+<h3>12. three objects from a year (built by ChatGPT)</h3>
+<p>three riffs on one page: a crumpled pocket receipt for one week, a music festival lineup poster (<em>The Yard After Hours</em>) ranking 59 people by days together across 341 days, and a deadpan roast, with every line tied back to the journal. <a href="https://solstone.app/gallery/items/three-objects-from-a-year/">open objects</a></p>
+<p><img alt="dark indigo festival lineup poster titled The Yard After Hours with tiered billing" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/b3db1dd96bccab89be58a5dce86658b3e7c0ebbe513eb02e7d217b507441866b.webp"></p>
+<h3>13. a year you can hold (built by Claude and ChatGPT)</h3>
+<p>both Claude and ChatGPT mapped all 365 nights of sleep and every day of walking into real downloadable <code>.stl</code> desk sculptures ready for a 3D printer, each paired with an interactive legend explaining the geometry. <a href="https://solstone.app/gallery/items/year-as-an-object/claude-legend">Claude&rsquo;s legend</a> (<a href="https://solstone.app/gallery/items/year-as-an-object/year2025_sleep_walk.stl">.stl</a>) · <a href="https://solstone.app/gallery/items/year-as-an-object/chatgpt-legend">ChatGPT&rsquo;s legend</a> (<a href="https://solstone.app/gallery/items/year-as-an-object/the_shape_of_2025.stl">.stl</a>)</p>
+<p><img alt="3D render of a white matte circular sculpture resting beside a ruler and pencil" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/8c53d0c60e20445147137a1389d89fe555e89fa6d048cde757e2a030e16305e3.webp"></p>
+<h3>14. data postcards (built by Claude and ChatGPT)</h3>
+<p>one week of conversations drawn as hand-sketched front-and-back data postcards with interactive keys and source links, inspired by analog data art rather than dashboards. <a href="https://solstone.app/gallery/items/dear-data-postcards/claude">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/dear-data-postcards/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="watercolor radial postcard drawing with hand-drawn ink lines radiating from a center circle" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/5aa9d84116971ccad9c1b360050663e3c83d3a806f94ea4a5d8442f171d21428.webp"></p>
+<h3>15. 2025 year in photos (built by Claude)</h3>
+<p>all 183 photographs played as a paced film paired with spoken lines from the exact same day, alongside a printable contact sheet PDF. <a href="https://solstone.app/gallery/items/year-in-photos/">open film</a> · <a href="https://solstone.app/gallery/items/year-in-photos/contact-sheet.pdf">contact sheet PDF</a></p>
+<p><img alt="casement window framing a misty orchard above a timeline film scrubber" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/53de566fde225277a720981db9363ca322567adf528cc8d57561a6b9bf826604.webp"></p>
+<h3>16. the week that stopped (written by Claude, voiced with ElevenLabs)</h3>
+<p>one eventful week turned into a short two-host audio episode, complete with linked show notes and the full script (with host opinions marked as commentary). <a href="https://solstone.app/gallery/items/the-week-that-stopped/">open show notes</a> · <a href="https://solstone.app/gallery/items/the-week-that-stopped/week_that_stopped_episode.mp3">listen to MP3</a></p>
+<p><img alt="show notes page titled The Week That Stopped with episode overview table" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/d34a8b68a26c96871e6f9c0beb16f2851d60b22694ffade7be4c822d3ebf4e4c.webp"></p>
+<h2>patterns &amp; tables</h2>
+<h3>17. 2025 in pixels (built by Claude)</h3>
+<p>all 365 days laid out on one screen as a color-coded calendar above a fortnightly mood curve, with clickable day notes underneath every square. <a href="https://solstone.app/gallery/items/2025-in-pixels/">open calendar</a></p>
+<p><img alt="twelve-month grid of colored daily squares above a fortnightly mood curve" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/be27bc51bf5236c6e530bf653c56b292db972cf3580fabbd827c89b727603c80.webp"></p>
+<h3>18. idea trails (built by Claude)</h3>
+<p>four creative threads traced from first mention through desk notes, drafts, voice memos, and photographs across the year. <a href="https://solstone.app/gallery/items/idea-trails/">open trails</a></p>
+<p><img alt="two trail cards with fanned photographs titled Two Houses, Alike and The King and the Glass" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/9ba3f683e62a7c6abb020afeae668ab54832ea80a0dbf2cb060697eb155158af.webp"></p>
+<h3>19. sleep and energy (built by Claude and ChatGPT)</h3>
+<p>365 nights of sleep and resting heart rate set beside playing days, travel, seasons, and what the days actually held in William&rsquo;s demo journal. <a href="https://solstone.app/gallery/items/sleep-and-energy/claude">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/sleep-and-energy/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="dark editorial header titled What moved my sleep and energy in 2025 beside a 365-night circadian ribbon" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/e2393d22b2e3f2e95bafba7b9f0ed3397f11eb61c2268b00af79a3cc98ea89f6.webp"></p>
+<h3>20. five exact tables (data by Claude, shown in a gallery viewer)</h3>
+<p>five full-year questions answered as sortable, filterable tables with source links, including 170 dated occasions with Richard Burbage and one question left unanswered where the journal has no data. <a href="https://solstone.app/gallery/items/five-exact-tables/">open tables</a> · <a href="https://solstone.app/gallery/items/five-exact-tables/five-exact-tables.csv">download CSV</a></p>
+<p><img alt="five-tab table view showing 170 dated occasions with Richard Burbage and source links" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/9fa8632eecdb5ed67b89b77bfe01d8c68e805f8e2fd024f54f3c5aecb252b185.webp"></p>
+<h3>21. every moment as a dot (data by Claude, shown in a gallery viewer)</h3>
+<p>1,902 moments plotted by day and hour across all twelve months, making late writing streaks, afternoon plays, and quiet stretches visible at a glance. <a href="https://solstone.app/gallery/items/every-moment-as-a-dot/">open plot</a> · <a href="https://solstone.app/gallery/items/every-moment-as-a-dot/claude-moments.csv">moments CSV</a> · <a href="https://solstone.app/gallery/items/every-moment-as-a-dot/claude-sleep.csv">sleep CSV</a></p>
+<p><img alt="time-of-day scatter plot of colored dots spanning from 3 am to midnight across twelve months" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/60a8a17c60a2c75dfd5d3da8de77c0d258e679013351ffdb5bfcf3b1d174d0cb.webp"></p>
+<h2>answers &amp; prep</h2>
+<h3>22. twelve things, with receipts (built by Claude)</h3>
+<p>twelve half-remembered questions checked against William&rsquo;s journal, flagging where memory agrees, where the wording differs, and what isn&rsquo;t in the record at all. <a href="https://solstone.app/gallery/items/twelve-things-with-receipts/">open document</a></p>
+<p><img alt="summary table listing twelve questions checked against the journal with Found and Not found statuses" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/5e4785eda52fbeeeabeea4f27d127b940db0770f7c13e3e5d79df47fd3ea8acc.webp"></p>
+<h3>23. brief me for tomorrow (built by Claude and ChatGPT)</h3>
+<p>an example of asking an agent on sunday evening to pull together monday, 7 july from William&rsquo;s demo journal: calendar items in order, who he&rsquo;ll see, and open threads to keep in mind. <a href="https://solstone.app/gallery/items/brief-me-for-tomorrow/claude">open Claude&rsquo;s</a> · <a href="https://solstone.app/gallery/items/brief-me-for-tomorrow/chatgpt">open ChatGPT&rsquo;s</a></p>
+<p><img alt="editorial briefing page titled Monday, 7 July with people chips and ordered schedule" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/0a31b41fc35f94069a0e17e68dcf9950a25820805cb3099b2a0e34911368b15d.webp"></p>
+<h3>24. promises kept (built by Claude)</h3>
+<p>Claude read through William&rsquo;s demo journal from a prompt and pulled 65 spoken promises checked against what followed, striking through the ones that were kept and quoting the moments beside each line. <a href="https://solstone.app/gallery/items/promises-kept/">open list</a></p>
+<p><img alt="filterable list titled Promises kept showing struck-through promises and dated quotes" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/cda8e723509210403a85336e7f4788bc8dadec3f50139ea7f982e03f214fb079.webp"></p>
+<h3>25. ready for the appointment (built by Claude)</h3>
+<p>a print-ready single-page brief Claude assembled from five weeks of notes, quotes, and sleep figures ahead of William&rsquo;s tuesday morning tooth appointment. <a href="https://solstone.app/gallery/items/ready-for-the-appointment/">open brief</a> · <a href="https://solstone.app/gallery/items/ready-for-the-appointment/the-tooth-brief-for-tuesday-at-ten.pdf">download PDF</a></p>
+<p><img alt="print-ready single-page brief titled The tooth, since the ninth of September with a 50-day chart" src="https://solstone.app/blog/twenty-five-things-an-agent-built-from-a-year/images/18fb271a8dc35a1f9ee46a194dc50eb20207f16720a70417f8100ddfd74c187c.webp"></p>
+<h2>try any of the 25 on your own journal</h2>
+<p>open <a href="https://solstone.app/gallery">solstone.app/gallery</a>, find whichever piece you want to try, and copy its verbatim prompts. connect Claude or ChatGPT at <a href="https://solstone.app/integrate">solstone.app/integrate</a> and run them against your own journal. your journal stays on a computer you own, you decide what each agent can read, and sol pbc can&rsquo;t read what goes between your journal and your agent.</p>
+<p>new to solstone? walk through William&rsquo;s live read-only journal at <a href="https://williams-journal.org/">williams-journal.org</a>, or install solstone on mac, windows, or linux at <a href="https://solstone.app/download">solstone.app/download</a>.</p>
+<p>tomorrow for day 2, right on time for tuesday&rsquo;s Agentic Atmosphere Meetup: bringing your public Bluesky posts, reactions, and Standard.site articles straight into your journal.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>
