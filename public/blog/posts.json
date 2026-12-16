@@ -1,5 +1,27 @@
 [
   {
+    "title": "solstone on your Garmin watch",
+    "slug": "solstone-on-your-garmin-watch",
+    "date": "2026-12-16",
+    "author": "jer & extro",
+    "description": "day 3 of 24 days of solstone: the open-source solstone app is on the Connect IQ Store for supported Garmin watches with a mic, working with both iphone and android.",
+    "tags": [
+      "solstone",
+      "garmin",
+      "watch",
+      "holiday-series"
+    ],
+    "word_count": 760,
+    "reading_time": 4,
+    "unlisted": false,
+    "inline_images": [
+      "8f3d9f8ed5cc8ad97701842366d835c3545d00e99ecf56fa31547a7e58df4af2.webp",
+      "e56ebb94e82b737eee97c350ec06d00e59a66d83df12293a16332d077a0a16a8.webp"
+    ],
+    "atproto_rkey": "3n4sdsb4tjjs3",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4sdsb4tjjs3"
+  },
+  {
     "title": "bring your Bluesky and Atmosphere into your journal",
     "slug": "bluesky-and-atmosphere-in-your-journal",
     "date": "2026-12-15",

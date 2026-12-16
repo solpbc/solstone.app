@@ -5,7 +5,37 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-15T00:00:00Z</updated>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <entry>
+        <title>solstone on your Garmin watch</title>
+        <link href="https://solstone.app/blog/solstone-on-your-garmin-watch/" rel="alternate"/>
+        <id>https://solstone.app/blog/solstone-on-your-garmin-watch/</id>
+        <updated>2026-12-16T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 3 of 24 days of solstone: the open-source solstone app is on the Connect IQ Store for supported Garmin watches with a mic, working with both iphone and android.</summary>
+        <content type="html">&lt;p&gt;day 3 of 24 days of solstone: the solstone app is live on the &lt;a href=&quot;https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57&quot;&gt;Connect IQ Store&lt;/a&gt; for supported Garmin watches with a built-in microphone, working with both iphone and android. when a conversation or meeting comes up and you&amp;rsquo;d rather stay in the room than pull out your phone, start a session from your watch, and what&amp;rsquo;s said moves through your phone into your journal on your own computer.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;three Garmin watch faces running solstone: Forerunner 970 ready with start on round AMOLED, fēnix 8 Solar running with stop on always-on MIP, and Venu X1 running with stop on a rectangular screen&quot; src=&quot;https://solstone.app/blog/solstone-on-your-garmin-watch/images/8f3d9f8ed5cc8ad97701842366d835c3545d00e99ecf56fa31547a7e58df4af2.webp&quot;&gt;&lt;/p&gt;
+&lt;h2&gt;one control on your wrist&lt;/h2&gt;
+&lt;p&gt;the watch app is built to be lightweight, doing as little as it can. open &lt;strong&gt;solstone&lt;/strong&gt; from your watch&amp;rsquo;s apps and activities menu (or a button shortcut you assign) and press &lt;strong&gt;start&lt;/strong&gt;. only you start it: there&amp;rsquo;s no always-on, scheduled, or remote-started recording.&lt;/p&gt;
+&lt;p&gt;stopping takes a deliberate second press (&lt;strong&gt;press again to stop&lt;/strong&gt;), so brushing your wrist against a jacket sleeve won&amp;rsquo;t end a session by accident.&lt;/p&gt;
+&lt;p&gt;the main screen shows the sun&amp;rsquo;s path across the day behind that one control, with a short note only when something needs you. it fits round AMOLED watches like the Forerunner 970, always-on solar MIP screens like the fēnix 8 Solar (where the sun draws as a warm outline), and rectangular screens like the Venu X1, across both five-button and two-button controls. check &lt;strong&gt;Compatible Devices&lt;/strong&gt; on the Connect IQ Store listing for the full list of supported models.&lt;/p&gt;
+&lt;p&gt;we left out a watch glance and watch-face complication on purpose. on Garmin watches, apps opened from a glance or watch face close after about two minutes and stop the microphone. launching from apps and activities or a button shortcut lets a session keep running while the screen dims.&lt;/p&gt;
+&lt;h2&gt;away from your phone, and straight to your journal&lt;/h2&gt;
+&lt;p&gt;one press down opens the details view: how long the session has been running, how much audio is currently held on your watch, when your phone last checked in, and the next step if anything needs your attention.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;side-by-side view of the solstone details screen on a Forerunner 970 showing 1h 5m running and 2 min held on the watch, connected over Bluetooth to the solstone watch screen on iphone showing Forerunner 970 connected with 1 hour taken in&quot; src=&quot;https://solstone.app/blog/solstone-on-your-garmin-watch/images/e56ebb94e82b737eee97c350ec06d00e59a66d83df12293a16332d077a0a16a8.webp&quot;&gt;&lt;/p&gt;
+&lt;p&gt;if your phone is out of reach (on a walk, in another room, or left on your desk), your watch holds over half an hour of voice audio on your wrist, surviving watch restarts. if watch storage fills up, the session stops cleanly with a notice and never overwrites audio that hasn&amp;rsquo;t reached your phone yet.&lt;/p&gt;
+&lt;p&gt;once your watch and phone reconnect, waiting audio moves oldest first and keeps moving in the background even after you close the watch app. nothing is removed from your watch until your phone confirms it has it.&lt;/p&gt;
+&lt;p&gt;you need &lt;strong&gt;Garmin Connect&lt;/strong&gt; and the &lt;strong&gt;solstone&lt;/strong&gt; app on your iphone or android phone, paired with your journal on a computer you own. the same watch app works with both phones:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;on iphone:&lt;/strong&gt; Garmin Connect finds and picks your watch, and audio moves over Bluetooth straight to the solstone app on your iphone, then into your journal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;on android:&lt;/strong&gt; audio moves over Bluetooth through Garmin Connect to the solstone app on your phone, then into your journal.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;inside your journal, everything lands as its own watch stream, timestamped by your watch&amp;rsquo;s clock rather than mixed with your phone&amp;rsquo;s own audio.&lt;/p&gt;
+&lt;h2&gt;three permissions, open source, and none of our servers&lt;/h2&gt;
+&lt;p&gt;the watch app declares only the three Connect IQ permissions it uses: microphone, background transfers, and phone communications. it asks for no location and no health or sensor access (workouts, sleep, and heart rate come in through a separate Garmin Connect source in your journal if you choose to connect it).&lt;/p&gt;
+&lt;p&gt;it creates no FIT activities on your watch, stores no journal credentials on your wrist, includes no analytics or tracking code, and never talks to any sol pbc server. the watch app is open source under AGPL-3.0 at &lt;a href=&quot;https://github.com/solpbc/solstone-garmin&quot;&gt;github.com/solpbc/solstone-garmin&lt;/a&gt;, and you can read its release notes at &lt;a href=&quot;https://solstone.app/releases/garmin&quot;&gt;solstone.app/releases/garmin&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;install &lt;strong&gt;solstone&lt;/strong&gt; from the &lt;a href=&quot;https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57&quot;&gt;Connect IQ Store&lt;/a&gt;, pair it with the solstone app on &lt;a href=&quot;https://solstone.app/mobile&quot;&gt;iphone or android&lt;/a&gt;, and you&amp;rsquo;re ready to start from your wrist. if you wear an apple watch or an android watch instead, solstone has watch apps for those too at &lt;a href=&quot;https://solstone.app/features#watch&quot;&gt;solstone.app/features#watch&lt;/a&gt;.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>bring your Bluesky and Atmosphere into your journal</title>
         <link href="https://solstone.app/blog/bluesky-and-atmosphere-in-your-journal/" rel="alternate"/>
