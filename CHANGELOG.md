@@ -23,6 +23,7 @@
 
 ### fixed
 
+- eleven screens on solstone.app/features are retaken from the newest releases of the journal and the solstone extension: a person view, thinking, network, agent access, the journal's mark, the agent request record, the map, the year view, the import view, the day summary, and sites left out in the solstone extension.
 - the install page, the mac download page, and the windows journal download page no longer say your journal opens in your browser at the end of setup, or call its first page "home".
 - the watch capability on solstone.app/features no longer says Garmin works only with android phones, and the dashboard lock capability now includes iphone and ipad.
 - three screens on solstone.app/features are retaken from the newest releases: the import page, the day summary and the source switches in the solstone app for windows.
