@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/features adds Bluesky and Atmosphere posts, in-place Google Takeout photo imports, and solstone in your language, and updates the Photos library, folder, import, agent access, and private network entries to cover what the newest releases added.
 - solstone.app/integrate adds ChatGPT setup steps to the agent connection table.
 - solstone.app/integrate documents the pagination fields on list_activities pages (returned, days_returned, has_more and truncated) and removes the "next journal release" note from the Thunderbolt web instructions now that the journal supports it.
 - solstone.app/gallery adds "living cells," an interactive mosaic built by Claude from William's 2025 demo journal, along with the raw prompt as run.

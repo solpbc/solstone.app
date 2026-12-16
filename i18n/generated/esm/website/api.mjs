@@ -5316,6 +5316,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.blueskybody": {
+    resourceKey: "m736974652e66656174757265732e626c7565736b79626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.blueskyhead": {
+    resourceKey: "m736974652e66656174757265732e626c7565736b7968656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.bluetoothheadsetskeeptheirsound": {
     resourceKey: "m736974652e66656174757265732e626c7565746f6f746868656164736574736b6565707468656972736f756e64",
     formatIntent: "text",
@@ -5582,6 +5594,18 @@ const MESSAGES = {
   },
   "site.features.ittakesinthewordsona": {
     resourceKey: "m736974652e66656174757265732e697474616b6573696e746865776f7264736f6e61",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.languagesbody": {
+    resourceKey: "m736974652e66656174757265732e6c616e677561676573626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.languageshead": {
+    resourceKey: "m736974652e66656174757265732e6c616e67756167657368656164",
     formatIntent: "text",
     arguments: [
     ],
@@ -6062,6 +6086,18 @@ const MESSAGES = {
   },
   "site.features.switchingjournalsneverloseswhatson": {
     resourceKey: "m736974652e66656174757265732e737769746368696e676a6f75726e616c736e657665726c6f73657377686174736f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.takeoutphotosbody": {
+    resourceKey: "m736974652e66656174757265732e74616b656f757470686f746f73626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.takeoutphotoshead": {
+    resourceKey: "m736974652e66656174757265732e74616b656f757470686f746f7368656164",
     formatIntent: "text",
     arguments: [
     ],

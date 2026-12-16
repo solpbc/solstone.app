@@ -129116,6 +129116,20 @@
       ]
     },
     {
+      "id": "site.features.blueskybody",
+      "source": "ba0d9ae35985a5fa0cc3ab4204f8af487a32a44ae05f966c55fd9c4cef91fa04",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.blueskyhead",
+      "source": "12d6cfd05c06c006a8fd23c1c3e3f85a5a89509827909092a9e19566d462164e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.features.bluetoothheadsetskeeptheirsound",
       "source": "081b8ea60c6acc16a1b40f6a7d26f0210dc188d601fe4108e0363a0748ac955b",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -129427,7 +129441,7 @@
     },
     {
       "id": "site.features.chatgptclaudeandgeminiexportsevernoteaudio",
-      "source": "7f71e9579a5895b1741e1f9ef39328fd1be2be394538088a5b69b2bc82377e15",
+      "source": "8389438729141981d6cd1d8bbd764c41b82fca7fd112aeb06644ec2331b3504e",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "444547a9d05f0e386ad294f512b72da1901b09a1e9bda97621615a357cd93946",
       "locales": [
@@ -129551,7 +129565,7 @@
     },
     {
       "id": "site.features.chooseafolderonyourcomputerphone",
-      "source": "0414a07f62ad6a1f2ef914a3c791ffd61613d0a44156442c8cdbe876d03a2aea",
+      "source": "d47722bd5dbc4099a3fb64a23b61049a5fb9369cdfa94470b0c643127ebd887e",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -131535,7 +131549,7 @@
     },
     {
       "id": "site.features.foreachagentchoosewhatitmay",
-      "source": "3c202cd6576196a29383d9cd70b1a8ed3b27474bc137c02896693fba1ab2e712",
+      "source": "4bedcbdf66c43c27a85929f7734ff7b9ee92ffe3e2685b0d29c11a44f5ac30d7",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "61cdcd8c49d450defda29dd3232ab56bdd6c8b581d7a0fed6ab407bb89ba4bd7",
       "locales": [
@@ -131904,6 +131918,20 @@
           "protected": "38c7ba625055b28f5bc16a56c6749a22a101e25f382c5e7e20c22b505e8d7403"
         }
       ]
+    },
+    {
+      "id": "site.features.languagesbody",
+      "source": "37b14bab4d148a5455ef087de0736e3c7541951a463e06a8ad97a86e319b810e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.languageshead",
+      "source": "0f487bca39c746139cdfb5442932c613e525931623ece1a2bfd4935e9594d13c",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.leaveoutothervoices",
@@ -133161,7 +133189,7 @@
     },
     {
       "id": "site.features.onyourownvpnorthroughprivatexd61cceae",
-      "source": "009d91f7477528d6d5bb59d5c77e10f7b0b1f36bdc61f821df3c37fae19cfed9",
+      "source": "493742f88a8c98160f2dba54e9618519e4a9f70ea728a5d943a3fbe51d2d315f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
       "locales": [
@@ -133285,7 +133313,7 @@
     },
     {
       "id": "site.features.photosbody",
-      "source": "22bb6f500acbf769d94620a32f86fc13ddb0f35cf153010c60abaf17ae7f8250",
+      "source": "b62c9c4d710d6f3f85ed1c776d889b8dd6afb2c19af9f6b4fc343a58175e2f06",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
@@ -136534,6 +136562,20 @@
           "protected": "33cdcaaad129aed4006ddad6647b1b63ffe74390e7d2cb363612b49f6bd27d42"
         }
       ]
+    },
+    {
+      "id": "site.features.takeoutphotosbody",
+      "source": "0012a1c41d60949d003858757bbd5f48a4cb3a1200496a1d06a17dfe3bf9734a",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.takeoutphotoshead",
+      "source": "f032f318358c8eaec0a916b4aec3da2b36760852e44839e8b6ea5e78eeee62f1",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.thatsnotrightchangesthejournal",

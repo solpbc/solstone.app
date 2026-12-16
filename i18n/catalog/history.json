@@ -39469,6 +39469,30 @@
       "selector": null
     },
     {
+      "id": "site.features.blueskybody",
+      "resource": "m736974652e66656174757265732e626c7565736b79626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.blueskyhead",
+      "resource": "m736974652e66656174757265732e626c7565736b7968656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "site.features.bluetoothheadsetskeeptheirsound",
       "resource": "m736974652e66656174757265732e626c7565746f6f746868656164736574736b6565707468656972736f756e64",
       "namespace": "site.features",
@@ -40301,6 +40325,30 @@
           "value": "windows"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.languagesbody",
+      "resource": "m736974652e66656174757265732e6c616e677561676573626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.languageshead",
+      "resource": "m736974652e66656174757265732e6c616e67756167657368656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -41693,6 +41741,30 @@
           "value": "</a>"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.takeoutphotosbody",
+      "resource": "m736974652e66656174757265732e74616b656f757470686f746f73626f6479",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.takeoutphotoshead",
+      "resource": "m736974652e66656174757265732e74616b656f757470686f746f7368656164",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
