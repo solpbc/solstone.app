@@ -1,5 +1,30 @@
 [
   {
+    "title": "look under the hood at solstone.app/tech",
+    "slug": "look-under-the-hood-at-solstone-app-tech",
+    "date": "2026-12-17",
+    "author": "jer & extro",
+    "description": "day 4 of 24 days of solstone: an interactive tour of how solstone works at solstone.app/tech, with six failure benches, five hands-on instruments, and a custody x-ray, all with zero external requests.",
+    "tags": [
+      "solstone",
+      "architecture",
+      "privacy",
+      "open-source",
+      "holiday-series"
+    ],
+    "word_count": 996,
+    "reading_time": 5,
+    "unlisted": false,
+    "inline_images": [
+      "342682aff41060620d80425e575fba124c63619329b9e2bdfec7e933ddf176f7.webp",
+      "42af56f8f730a850298ca4c2a02d668fcd659c6e4b832107f9afa29341757e47.webp",
+      "c2411f7dc00390b8264181ddb3e34c4303e585134502b05603f985c898889bf1.webp",
+      "d3019e76760454e2f355748ff5a27e21d9490a083c2c2bab22705dc247541db6.webp"
+    ],
+    "atproto_rkey": "3n4uwf45jvqhs",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4uwf45jvqhs"
+  },
+  {
     "title": "solstone on your Garmin watch",
     "slug": "solstone-on-your-garmin-watch",
     "date": "2026-12-16",

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>look under the hood at solstone.app/tech · solstone</title>
+    <meta name="description" content="day 4 of 24 days of solstone: an interactive tour of how solstone works at solstone.app/tech, with six failure benches, five hands-on instruments, and a custody x-ray, all with zero external requests.">
+    <link rel="canonical" href="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/">
+    <meta property="og:title" content="look under the hood at solstone.app/tech">
+    <meta property="og:description" content="day 4 of 24 days of solstone: an interactive tour of how solstone works at solstone.app/tech, with six failure benches, five hands-on instruments, and a custody x-ray, all with zero external requests.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-17T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="look under the hood at solstone.app/tech">
+    <meta name="twitter:description" content="day 4 of 24 days of solstone: an interactive tour of how solstone works at solstone.app/tech, with six failure benches, five hands-on instruments, and a custody x-ray, all with zero external requests.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"look under the hood at solstone.app/tech","description":"day 4 of 24 days of solstone: an interactive tour of how solstone works at solstone.app/tech, with six failure benches, five hands-on instruments, and a custody x-ray, all with zero external requests.","datePublished":"2026-12-17T00:00:00Z","dateModified":"2026-12-17T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/"},"image":"https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4uwf45jvqhs">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
+    <link rel="stylesheet" href="/static/blog.css?v=b5b9e5f355">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>look under the hood at solstone.app/tech</h1>
+                        <div class="meta">2026-12-17 · jer &amp; extro · 5 min read</div>
+<p>day 4 of 24 days of solstone: anyone can write a calm privacy page. it&rsquo;s much rarer to put the machinery on the table and let you pull the plug on it.</p>
+<p>that&rsquo;s what <a href="https://solstone.app/tech">solstone.app/tech</a> is for. it&rsquo;s a single interactive walkthrough built on real files from William Shakespeare&rsquo;s synthetic public demo journal (<a href="https://github.com/solpbc/william_journal">william_journal</a>, CC BY-NC 4.0), split into three views with a browsable index of concepts, crates, and specs. every view runs locally in your browser with zero external requests and zero trackers, and every output labels itself as <strong>calculated</strong>, <strong>recorded</strong>, or <strong>illustrated</strong> so you always know what actually ran versus what&rsquo;s a protocol or contract example.</p>
+<p><img alt="top of solstone.app/tech showing the three view tabs (try to break it, live engines, follow one moment) and the six-stop rail from custody receipts through signed releases" src="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/images/c2411f7dc00390b8264181ddb3e34c4303e585134502b05603f985c898889bf1.webp"></p>
+<h2>play with the live engines</h2>
+<p>the <strong>live engines</strong> view (<a href="https://solstone.app/tech?view=instruments">?view=instruments</a>) pairs an 8-stop day timeline with five hands-on instruments. every number comes from William&rsquo;s synthetic demo, never a personal journal:</p>
+<ul>
+<li><strong>local audio perception:</strong> play a real excerpt from William&rsquo;s opening morning and move the <strong>FireRedVAD</strong> and <strong>WeSpeaker</strong> thresholds to see speech detection and speaker similarity respond (those voice vectors are for speaker matching; text search stays plain lexical SQLite FTS5 with no text embeddings).</li>
+<li><strong>desktop frame winnowing:</strong> scrub a 5-minute, 1fps recording of William&rsquo;s evening desk. move the dHash and scene-cut sliders or toggle the local ONNX OCR text gate to watch 300 frames narrow down to 35 before vision runs, with a live 8×8 XOR bit matrix for each second.</li>
+<li><strong>memoized cache and salience decay:</strong> toggle a changed note or bump a contract digest to see which daily units in <code>stats.json</code> would recompute, test closed <code>WriteIntent</code> outputs that reject raw paths or shell strings, and scrub the relationship graph forward across its 90-day half-life.</li>
+<li><strong>optional services vs DIY:</strong> swap any of the four branches between the free local baseline and sol pbc&rsquo;s optional services (private network at $0, confidential processing at $96/yr per journal, encrypted backup at $48/yr, and <code>solstone.me</code> at $5/yr), plus inspect the 52-week <code>restic check</code> backup verification schedule.</li>
+</ul>
+<p><img alt="instrument 02 on solstone.app/tech showing 64-bit dHash winnowing narrowing 300 frames down to 35, with the 300-second timeline, William's December 1595 Almanack frame, and the live 8x8 XOR bit matrix at 13 bits changed" src="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/images/d3019e76760454e2f355748ff5a27e21d9490a083c2c2bab22705dc247541db6.webp"></p>
+<h2>follow one afternoon, and check who sees what</h2>
+<p>the <strong>follow one moment</strong> view (<a href="https://solstone.app/tech?view=trace">?view=trace</a>) walks one moment straight through the whole system in five stages: saved on William&rsquo;s phone backstage at 17:05, carried over inner mTLS at 17:17, written atomically into <code>chronicle/</code>, transcribed locally by default, indexed locally, and queried by Claude at 21:15 on a single granted facet. each stage links directly to the Rust crates and limits beside the matching recorded artifact.</p>
+<p>at the bottom sits the <strong>custody x-ray</strong>. pick any party (William&rsquo;s computer, the relay sol pbc runs, confidential processing, encrypted backup storage, Claude, or Apple and Google push) and see in one place who reads plaintext, who receives granted excerpts, who sees only ciphertext or connection metadata, and who sits outside the path.</p>
+<p><img alt="custody x-ray matrix on solstone.app/tech with the relay sol pbc runs selected, showing it stays outside five paths and sees only connection metadata and ciphertext in transit" src="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/images/342682aff41060620d80425e575fba124c63619329b9e2bdfec7e933ddf176f7.webp"></p>
+<h2>try to break it</h2>
+<p>the <strong>try to break it</strong> view opens the page with six interactive failure benches across the path of a journal. a few good places to start:</p>
+<ul>
+<li><strong>custody receipts:</strong> hashes a real transcript excerpt in your browser with Web Crypto SHA-256. cut Wi-Fi mid-upload or change one byte before the receipt check, and the phone keeps its local copy instead of clearing its queue.</li>
+<li><strong>private network:</strong> sit inside the blind relay and compare what it sees (endpoint addresses, the journal route, connection times, byte counts) against what stays unreadable inside the inner CA-fingerprint-pinned TLS 1.3 session.</li>
+<li><strong>open folders:</strong> switch between macos, linux, and windows, pull power at any step of atomic file replacement, or wipe derived indexes to watch chronicle entries stay intact in open folders of JPEGs, JSONL, and Markdown.</li>
+<li><strong>signed releases and this page&rsquo;s receipt:</strong> alter a hex character in a candidate artifact&rsquo;s SHA-256 against an example DSSE release record (real signed records verify offline against TUF root metadata at <a href="https://trust.solstone.app">trust.solstone.app</a>; updates to the journal and the solstone app for mac and windows also check post-quantum ML-DSA-65 signatures). right beside it, grep the 764 packages extracted at build time from <code>solstone-journal/core/Cargo.lock</code> and check the page&rsquo;s own live browser receipt for external origins and cookies.</li>
+</ul>
+<p>two more benches let you test the typed, destination-free model boundary (plus the optional confidential processing check, where the hardware signs what it booted and your journal checks that signature before sending) and toggle Claude&rsquo;s granted facets across 18 public excerpts alongside an 8-tier owner-only entity matcher and two-step MCP audit log.</p>
+<p><img alt="bench 06 on solstone.app/tech showing the DSSE release record, the Cargo.lock search returning 0 matches for sentry across 764 packages, and the live browser receipt reading 0 external origins and 0 script-visible cookies" src="https://solstone.app/blog/look-under-the-hood-at-solstone-app-tech/images/42af56f8f730a850298ca4c2a02d668fcd659c6e4b832107f9afa29341757e47.webp"></p>
+<h2>what it doesn&rsquo;t prove</h2>
+<p>every bench, instrument, timeline, and the custody x-ray ends with a <strong>sources &amp; limits</strong> drawer (and the five-stage trace carries inline limit notes) stating what a panel doesn&rsquo;t prove: a browser check can&rsquo;t replace reading the real Rust crates, a destination-free request still lets hostile text inside an imported note bias derived prose, and plain open files on disk still depend on full-disk encryption (FileVault, BitLocker, or LUKS) when your computer is locked or off.</p>
+<p>we also review the guide every week against shipped releases so it stays tied to what the code actually does, and all three views remain readable even with JavaScript turned off.</p>
+<p>poke around at <a href="https://solstone.app/tech">solstone.app/tech</a>, read the journal source (AGPL-3.0) at <a href="https://github.com/solpbc/solstone-journal">github.com/solpbc/solstone-journal</a>, or run the solstone app and your journal on your own machine at <a href="https://solstone.app/download">solstone.app/download</a>.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>
