@@ -1,0 +1,33 @@
+{
+  "description": "Website copy.",
+  "context": "install.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 284,
+  "source_revision": "9f80112dddcb361fe8734e341c69577da80e3e6bd4e1a34694470a78aed44183",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "<strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot2",
+      "value": "Claude Code",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot3",
+      "value": "</strong>",
+      "kind": "command"
+    }
+  ]
+}

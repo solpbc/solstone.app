@@ -38,5 +38,5 @@ https://github.com/solpbc/solstone-journal/blob/main/INSTALL.md
 - [[i18n:site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx]]
 - [[i18n:site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall]]
 - [[i18n:site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage]]
-- [[i18n:site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit]]
+- [[i18n:site.wellknownskillsdefaultskillmd.codingagentskill.v2]]
 - [[i18n:site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt]]

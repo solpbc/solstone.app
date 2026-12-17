@@ -1,0 +1,23 @@
+{
+  "description": "Website copy.",
+  "context": "install.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1000,
+  "source_revision": "5a8155ff52708bdfa2bb8ec44a7705b1e0eb713e0042d6ac0bdc456c24a9d1ee",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "MCP",
+      "kind": "mark-word"
+    }
+  ]
+}

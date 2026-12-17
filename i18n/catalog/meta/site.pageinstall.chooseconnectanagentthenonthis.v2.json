@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "install.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 900,
+  "source_revision": "cbe59855e916a3073f1a9bf0e5320f2cb1a9446c64ac938673a3223f742b9989",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "<strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot2",
+      "value": "</strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot3",
+      "value": "<strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot4",
+      "value": "</strong>",
+      "kind": "command"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 711,
+  "source_revision": "d4d078281a75353b18e8ceb8b56fef3d3805959fae7d8d4ba8eaec60762e60b3",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "linux",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot2",
+      "value": "windows",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot3",
+      "value": "<code>solstone mcp</code>",
+      "kind": "command"
+    },
+    {
+      "name": "slot4",
+      "value": "<code>solstone mcp --json</code>",
+      "kind": "command"
+    }
+  ]
+}

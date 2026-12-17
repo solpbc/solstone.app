@@ -167551,6 +167551,13 @@
       ]
     },
     {
+      "id": "site.integrate.localmcpcli",
+      "source": "d4d078281a75353b18e8ceb8b56fef3d3805959fae7d8d4ba8eaec60762e60b3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "92ed6e5ee372ac99f43d609148dbd3df18b6a9fa2aec0a72bd6f2f1d58b7cde1",
+      "locales": []
+    },
+    {
       "id": "site.integrate.loopbacklocalhostor127001",
       "source": "d5b4b9114358b7e40524301bc64735341a70276a37b1a35fce4f15c46249017b",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -172461,6 +172468,13 @@
           "protected": "120e527271f456dc7d998e65fc6119ff3d5dada8d52888e9a869e1f849f4d5de"
         }
       ]
+    },
+    {
+      "id": "site.llmstxt.agentsconnecttoajournalfromthe.v2",
+      "source": "12e548404f9e269c1b17f58299a1f6c76bdc27894a71449bb29bf46fd5d41089",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "b3656b15e69bacb5f87dec114188ebade7536ed953fd37179cbcc0aedd6aa7c7",
+      "locales": []
     },
     {
       "id": "site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone",
@@ -198098,6 +198112,13 @@
       ]
     },
     {
+      "id": "site.pageinstall.anyagentthatspeaksmcpcanconnect.v2",
+      "source": "5a8155ff52708bdfa2bb8ec44a7705b1e0eb713e0042d6ac0bdc456c24a9d1ee",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "2e8890bf067a6c60827d1594cb580265b044d7c15977fcdb6b2ebf8d9a888a64",
+      "locales": []
+    },
+    {
       "id": "site.pageinstall.bringyourownproviderkeyclaudegemini",
       "source": "1036f3b257d3cbd0351a71ef389e35c4c77a8627e2c5e41ae2581516f80d5b54",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -198470,6 +198491,13 @@
       ]
     },
     {
+      "id": "site.pageinstall.chooseconnectanagentthenonthis.v2",
+      "source": "cbe59855e916a3073f1a9bf0e5320f2cb1a9446c64ac938673a3223f742b9989",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "31b5c628a4581aa617bff9132e74bbdead55f7039beaa93a3c76d522a45a6800",
+      "locales": []
+    },
+    {
       "id": "site.pageinstall.chooseitsfolderchooseitspermanentmark",
       "source": "8afe638663aaaeef88527f77e83baadfa3b43c00b76f9a192a4586f3c1d28e85",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -198840,6 +198868,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.pageinstall.codingagentskill.v2",
+      "source": "367f6709b58ddbd2ef8ffd35264197c667c16bab70ed7b44635bbf7b3224e568",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "f86fb93f6a778b1d3486c6d690439f39e96ccb3b0e1d71e6ddbca61d769c72d4",
+      "locales": []
     },
     {
       "id": "site.pageinstall.confidentialprocessing",
@@ -201382,6 +201417,13 @@
           "protected": "c1ad75f85bd5284a19518d2eb553f3ff464ef7229e03d4b0f3b813c59d70f56e"
         }
       ]
+    },
+    {
+      "id": "site.pageinstall.onamacoronwindowswith.v2",
+      "source": "9f80112dddcb361fe8734e341c69577da80e3e6bd4e1a34694470a78aed44183",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "09ab6c11597bf9261424264890503440b143fe6d155cd7cf96531832af33a6c5",
+      "locales": []
     },
     {
       "id": "site.pageinstall.oncethesolstoneappconnectsopenyour",
@@ -218370,6 +218412,13 @@
           "protected": "b237c84899e85932616e7bc4dd381e2c5eee21abd017c51a19337d8c1043500f"
         }
       ]
+    },
+    {
+      "id": "site.wellknownskillsdefaultskillmd.codingagentskill.v2",
+      "source": "acb0af45b9eb45e469c463ed7676f91674896a721c1409a2d51eb17ef487f6b9",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "4124daedffeac00a2b477cf11291c5be283c3e7c342d8691e3250eed0157e926",
+      "locales": []
     },
     {
       "id": "site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit",

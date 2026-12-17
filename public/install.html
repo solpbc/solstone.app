@@ -375,19 +375,19 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     <h2 id="agents-heading">connect your agent</h2>
                     <p>the agents you already use can work from your journal. you choose which ones.</p>
                     <h3>on the same computer</h3>
-                    <p>any agent that speaks MCP can connect to your journal from the same computer. through this connection, your agent can search and read your journal and keep notes of its own there. it can't add, change, or delete anything else.</p>
+                    <p>any agent that speaks MCP can connect to your journal from the same computer. through this connection, your agent can search and read your journal and keep notes of its own or leave suggestions that wait for you to accept them. it can't change or delete anything else.</p>
                     <ol class="agent-steps">
                         <li>open your journal, then open <strong>agents</strong>. on a mac or on windows, choose <strong>open your journal</strong> in the journal app. on linux, <code>solstone journal open /app/agents</code> goes straight there.</li>
-                        <li>choose <strong>connect an agent</strong>, then <strong>on this computer</strong>, then <strong>make a pairing code</strong>. the code works once and expires after 10 minutes.</li>
+                        <li>choose <strong>connect an agent</strong>, pick your agent (and <strong>on the device running your journal</strong> if asked for a route), then copy or make a pairing code. the code works once and expires after 10 minutes.</li>
                         <li>add your journal to your agent with the line the agents app shows for it. on every computer, that line points your agent at <code>http://127.0.0.1:7659/mcp</code>.</li>
                         <li>your browser opens your journal's page. choose what the agent may see, enter the code, and connect.</li>
                     </ol>
-                    <p><strong>on a mac or on windows, with Claude Code</strong>, the line is:</p>
+                    <p>with <strong>Claude Code</strong>, the line is:</p>
                     <pre id="claude-mcp">claude mcp add --transport http journal "http://127.0.0.1:7659/mcp"</pre>
                     <div class="actions"><button class="btn btn-secondary btn-sm copy-btn" data-target="claude-mcp" hidden>copy command</button></div>
                     <p class="copy-message" role="status" id="claude-mcp-status"></p>
                     <p>then type <code>/mcp</code> in Claude Code, choose <strong>journal</strong>, and authenticate.</p>
-                    <p><strong>on linux</strong>, setting up your journal adds a solstone skill only where Claude Code, Codex or Gemini CLI is already set up. after setting up another agent, run <code>solstone skills install</code> to add it there too. <code>solstone skills list</code> shows it. with the skill, an agent in any project can search your journal, look up a person, or read a transcript.</p>
+                    <p><strong>coding-agent skill:</strong> on mac, windows, and linux, setup installs the solstone skill in Claude Code, Codex, Gemini CLI, and <code>~/.agents/skills</code> wherever an agent folder exists. journal startup refreshes it and adds it for newly configured agents, while leaving it gone if you uninstall or remove it. the skill guides your agent to connect over MCP with your approval in the agents view. on linux and windows (or in the journal app's admin terminal on a mac), run <code>solstone mcp</code> to check whether local MCP is ready and print local setup commands, or <code>solstone skills list</code> to inspect installed skills.</p>
             <h3>on your wifi or VPN</h3>
             <p>turn it on in your journal's agents app. an agent pairs with a code from your journal, and it only works on the route it paired through.</p>
             <h3>from anywhere</h3>

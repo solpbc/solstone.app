@@ -1,0 +1,93 @@
+{
+  "description": "Website copy.",
+  "context": "install.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1779,
+  "source_revision": "367f6709b58ddbd2ef8ffd35264197c667c16bab70ed7b44635bbf7b3224e568",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "<strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot2",
+      "value": "</strong>",
+      "kind": "command"
+    },
+    {
+      "name": "slot3",
+      "value": "windows",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot4",
+      "value": "linux",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot5",
+      "value": "solstone",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot6",
+      "value": "Claude Code",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot7",
+      "value": "Codex",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot8",
+      "value": "Gemini CLI",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot9",
+      "value": "<code>~/.agents/skills</code>",
+      "kind": "command"
+    },
+    {
+      "name": "slot10",
+      "value": "MCP",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot11",
+      "value": "linux",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot12",
+      "value": "windows",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot13",
+      "value": "<code>solstone mcp</code>",
+      "kind": "command"
+    },
+    {
+      "name": "slot14",
+      "value": "MCP",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot15",
+      "value": "<code>solstone skills list</code>",
+      "kind": "command"
+    }
+  ]
+}

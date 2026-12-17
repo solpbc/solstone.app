@@ -1,0 +1,88 @@
+{
+  "description": "Website copy.",
+  "context": ".well-known/skills/default/SKILL.md",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1614,
+  "source_revision": "acb0af45b9eb45e469c463ed7676f91674896a721c1409a2d51eb17ef487f6b9",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot1",
+      "value": "windows",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot2",
+      "value": "linux",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot3",
+      "value": "`solstone`",
+      "kind": "command"
+    },
+    {
+      "name": "slot4",
+      "value": "Claude Code",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot5",
+      "value": "Codex",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot6",
+      "value": "Gemini CLI",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot7",
+      "value": "`~/.agents/skills`",
+      "kind": "command"
+    },
+    {
+      "name": "slot8",
+      "value": "MCP",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot9",
+      "value": "`http://127.0.0.1:7659/mcp`",
+      "kind": "url"
+    },
+    {
+      "name": "slot10",
+      "value": "linux",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot11",
+      "value": "windows",
+      "kind": "mark-word"
+    },
+    {
+      "name": "slot12",
+      "value": "`solstone mcp`",
+      "kind": "command"
+    },
+    {
+      "name": "slot13",
+      "value": "`solstone mcp --json`",
+      "kind": "command"
+    },
+    {
+      "name": "slot14",
+      "value": "`/Applications/journal.app/Contents/Resources/solstone-runtime/bin/solstone mcp`",
+      "kind": "command"
+    }
+  ]
+}

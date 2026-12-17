@@ -9126,6 +9126,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.localmcpcli": {
+    resourceKey: "m736974652e696e746567726174652e6c6f63616c6d6370636c69",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.loopbacklocalhostor127001": {
     resourceKey: "m736974652e696e746567726174652e6c6f6f706261636b6c6f63616c686f73746f72313237303031",
     formatIntent: "text",
@@ -9608,6 +9614,12 @@ const MESSAGES = {
   },
   "site.llmstxt.agentsconnecttoajournalfromthe": {
     resourceKey: "m736974652e6c6c6d737478742e6167656e7473636f6e6e656374746f616a6f75726e616c66726f6d746865",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.llmstxt.agentsconnecttoajournalfromthe.v2": {
+    resourceKey: "m736974652e6c6c6d737478742e6167656e7473636f6e6e656374746f616a6f75726e616c66726f6d7468652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -12162,6 +12174,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pageinstall.anyagentthatspeaksmcpcanconnect.v2": {
+    resourceKey: "m736974652e70616765696e7374616c6c2e616e796167656e7474686174737065616b736d637063616e636f6e6e6563742e7632",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pageinstall.bringyourownproviderkeyclaudegemini": {
     resourceKey: "m736974652e70616765696e7374616c6c2e6272696e67796f75726f776e70726f76696465726b6579636c6175646567656d696e69",
     formatIntent: "text",
@@ -12198,6 +12216,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pageinstall.chooseconnectanagentthenonthis.v2": {
+    resourceKey: "m736974652e70616765696e7374616c6c2e63686f6f7365636f6e6e656374616e6167656e747468656e6f6e746869732e7632",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pageinstall.chooseitsfolderchooseitspermanentmark": {
     resourceKey: "m736974652e70616765696e7374616c6c2e63686f6f7365697473666f6c64657263686f6f73656974737065726d616e656e746d61726b",
     formatIntent: "text",
@@ -12230,6 +12254,12 @@ const MESSAGES = {
   },
   "site.pageinstall.chooseyourplatform": {
     resourceKey: "m736974652e70616765696e7374616c6c2e63686f6f7365796f7572706c6174666f726d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pageinstall.codingagentskill.v2": {
+    resourceKey: "m736974652e70616765696e7374616c6c2e636f64696e676167656e74736b696c6c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -12476,6 +12506,12 @@ const MESSAGES = {
   },
   "site.pageinstall.onamacoronwindowswith": {
     resourceKey: "m736974652e70616765696e7374616c6c2e6f6e616d61636f726f6e77696e646f777377697468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pageinstall.onamacoronwindowswith.v2": {
+    resourceKey: "m736974652e70616765696e7374616c6c2e6f6e616d61636f726f6e77696e646f7773776974682e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -14131,6 +14167,12 @@ const MESSAGES = {
   },
   "site.tech.title": {
     resourceKey: "m736974652e746563682e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.wellknownskillsdefaultskillmd.codingagentskill.v2": {
+    resourceKey: "m736974652e77656c6c6b6e6f776e736b696c6c7364656661756c74736b696c6c6d642e636f64696e676167656e74736b696c6c2e7632",
     formatIntent: "text",
     arguments: [
     ],

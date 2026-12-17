@@ -52801,6 +52801,39 @@
       "selector": null
     },
     {
+      "id": "site.integrate.localmcpcli",
+      "resource": "m736974652e696e746567726174652e6c6f63616c6d6370636c69",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot2",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot3",
+          "kind": "command",
+          "value": "<code>solstone mcp</code>"
+        },
+        {
+          "name": "slot4",
+          "kind": "command",
+          "value": "<code>solstone mcp --json</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.loopbacklocalhostor127001",
       "resource": "m736974652e696e746567726174652e6c6f6f706261636b6c6f63616c686f73746f72313237303031",
       "namespace": "site.integrate",
@@ -55329,6 +55362,154 @@
           "name": "slot-18",
           "kind": "url",
           "value": "https://services.solstone.app/solstone-me),"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.llmstxt.agentsconnecttoajournalfromthe.v2",
+      "resource": "m736974652e6c6c6d737478742e6167656e7473636f6e6e656374746f616a6f75726e616c66726f6d7468652e7632",
+      "namespace": "site.llmstxt.agentsconnecttoajournalfromthe",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot2",
+          "kind": "mark-word",
+          "value": "HTTP"
+        },
+        {
+          "name": "slot3",
+          "kind": "url",
+          "value": "http://127.0.0.1:7659/mcp"
+        },
+        {
+          "name": "slot4",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot5",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot6",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot7",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot8",
+          "kind": "command",
+          "value": "`solstone journal open /app/agents`"
+        },
+        {
+          "name": "slot9",
+          "kind": "command",
+          "value": "`solstone mcp`"
+        },
+        {
+          "name": "slot10",
+          "kind": "command",
+          "value": "`solstone mcp --json`"
+        },
+        {
+          "name": "slot11",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot12",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot13",
+          "kind": "command",
+          "value": "`claude mcp add --transport http journal \"http://127.0.0.1:7659/mcp\"`"
+        },
+        {
+          "name": "slot14",
+          "kind": "command",
+          "value": "`/mcp`"
+        },
+        {
+          "name": "slot15",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot16",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot17",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot18",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot19",
+          "kind": "mark-word",
+          "value": "Codex"
+        },
+        {
+          "name": "slot20",
+          "kind": "mark-word",
+          "value": "Gemini CLI"
+        },
+        {
+          "name": "slot21",
+          "kind": "command",
+          "value": "`~/.agents/skills`"
+        },
+        {
+          "name": "slot22",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot23",
+          "kind": "mark-word",
+          "value": "VPN"
+        },
+        {
+          "name": "slot24",
+          "kind": "mark-word",
+          "value": "solstone.me"
+        },
+        {
+          "name": "slot25",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot26",
+          "kind": "url",
+          "value": "https://services.solstone.app/solstone-me"
+        },
+        {
+          "name": "slot27",
+          "kind": "mark-word",
+          "value": "MCP"
         }
       ],
       "selector": null
@@ -61968,6 +62149,24 @@
       "selector": null
     },
     {
+      "id": "site.pageinstall.anyagentthatspeaksmcpcanconnect.v2",
+      "resource": "m736974652e70616765696e7374616c6c2e616e796167656e7474686174737065616b736d637063616e636f6e6e6563742e7632",
+      "namespace": "site.pageinstall.anyagentthatspeaksmcpcanconnect",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "mark-word",
+          "value": "MCP"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.pageinstall.bringyourownproviderkeyclaudegemini",
       "resource": "m736974652e70616765696e7374616c6c2e6272696e67796f75726f776e70726f76696465726b6579636c6175646567656d696e69",
       "namespace": "site.pageinstall",
@@ -62221,6 +62420,39 @@
       "selector": null
     },
     {
+      "id": "site.pageinstall.chooseconnectanagentthenonthis.v2",
+      "resource": "m736974652e70616765696e7374616c6c2e63686f6f7365636f6e6e656374616e6167656e747468656e6f6e746869732e7632",
+      "namespace": "site.pageinstall.chooseconnectanagentthenonthis",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot2",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot3",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot4",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.pageinstall.chooseitsfolderchooseitspermanentmark",
       "resource": "m736974652e70616765696e7374616c6c2e63686f6f7365697473666f6c64657263686f6f73656974737065726d616e656e746d61726b",
       "namespace": "site.pageinstall",
@@ -62290,6 +62522,94 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.pageinstall.codingagentskill.v2",
+      "resource": "m736974652e70616765696e7374616c6c2e636f64696e676167656e74736b696c6c2e7632",
+      "namespace": "site.pageinstall.codingagentskill",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot2",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot3",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot4",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot5",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot6",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot7",
+          "kind": "mark-word",
+          "value": "Codex"
+        },
+        {
+          "name": "slot8",
+          "kind": "mark-word",
+          "value": "Gemini CLI"
+        },
+        {
+          "name": "slot9",
+          "kind": "command",
+          "value": "<code>~/.agents/skills</code>"
+        },
+        {
+          "name": "slot10",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot11",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot12",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot13",
+          "kind": "command",
+          "value": "<code>solstone mcp</code>"
+        },
+        {
+          "name": "slot14",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot15",
+          "kind": "command",
+          "value": "<code>solstone skills list</code>"
+        }
+      ],
       "selector": null
     },
     {
@@ -63067,6 +63387,34 @@
         },
         {
           "name": "slot-4",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.pageinstall.onamacoronwindowswith.v2",
+      "resource": "m736974652e70616765696e7374616c6c2e6f6e616d61636f726f6e77696e646f7773776974682e7632",
+      "namespace": "site.pageinstall.onamacoronwindowswith",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot2",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot3",
           "kind": "command",
           "value": "</strong>"
         }
@@ -68112,6 +68460,89 @@
           "name": "slot-2",
           "kind": "mark-word",
           "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.wellknownskillsdefaultskillmd.codingagentskill.v2",
+      "resource": "m736974652e77656c6c6b6e6f776e736b696c6c7364656661756c74736b696c6c6d642e636f64696e676167656e74736b696c6c2e7632",
+      "namespace": "site.wellknownskillsdefaultskillmd.codingagentskill",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot2",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot3",
+          "kind": "command",
+          "value": "`solstone`"
+        },
+        {
+          "name": "slot4",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot5",
+          "kind": "mark-word",
+          "value": "Codex"
+        },
+        {
+          "name": "slot6",
+          "kind": "mark-word",
+          "value": "Gemini CLI"
+        },
+        {
+          "name": "slot7",
+          "kind": "command",
+          "value": "`~/.agents/skills`"
+        },
+        {
+          "name": "slot8",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot9",
+          "kind": "url",
+          "value": "`http://127.0.0.1:7659/mcp`"
+        },
+        {
+          "name": "slot10",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot11",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot12",
+          "kind": "command",
+          "value": "`solstone mcp`"
+        },
+        {
+          "name": "slot13",
+          "kind": "command",
+          "value": "`solstone mcp --json`"
+        },
+        {
+          "name": "slot14",
+          "kind": "command",
+          "value": "`/Applications/journal.app/Contents/Resources/solstone-runtime/bin/solstone mcp`"
         }
       ],
       "selector": null
