@@ -710,7 +710,7 @@
   /* BENCH 1: CUSTODY RECEIPTS (LIVE SHA-256 + EXACT BYTES)             */
   /* ================================================================== */
   var b1CleanHash = "";
-  var b1FlippedPayload = D.segmentPayload.replace("two hundred and fifty-three", "two hundred and fifty-four");
+  var b1FlippedPayload = D.segmentPayload.replace('"t": "17:05:00"', '"t": "17:05:01"');
   var b1CleanLen = new TextEncoder().encode(D.segmentPayload).length;
   var b1FlipLen = new TextEncoder().encode(b1FlippedPayload).length;
 
@@ -750,12 +750,12 @@
       st.className = "status-banner warn";
       st.innerHTML = '<span class="ev-label illus">illustrated outcome:</span> link dropped mid-upload, so no receipt returned. because the phone clears only after verifying the returned segment receipt and SHA-256, the audio segment stays queued for retry.';
     } else if (mode === "flip") {
-      delta.innerHTML = '1 character changed (<code>fifty-three</code> &rarr; <code>fifty-four</code>; digest changed completely)';
+      delta.innerHTML = '1 byte changed (<code>17:05:00</code> &rarr; <code>17:05:01</code>, 1 character; digest changed completely)';
       rcpt.innerHTML = 'phone digest mismatch (or desk <code>content_conflict</code> on conflicting retry)';
       q.textContent = "retained locally on phone; queue does not clear on mismatched SHA-256";
-      dsk.textContent = "desk returns actual written SHA-256 in receipt (or refuses conflicting retry with <code>content_conflict</code>)";
+      dsk.innerHTML = 'desk returns actual written SHA-256 in receipt (or refuses conflicting retry with <code>content_conflict</code>)';
       st.className = "status-banner danger";
-      st.innerHTML = '<span class="ev-label calc">calculated here:</span> changing <code>three</code> to <code>four</code> changed SHA-256 from <code>' + b1CleanHash.slice(0, 12) + '...</code> to <code>' + hex.slice(0, 12) + '...</code>. <strong>receipt check:</strong> phone sees the SHA-256 mismatch and refuses to clear its queue (and a conflicting retry for the same upload ID returns <code>content_conflict</code>).';
+      st.innerHTML = '<span class="ev-label calc">calculated here:</span> changing <code>17:05:00</code> to <code>17:05:01</code> (1 byte) changed SHA-256 from <code>' + b1CleanHash.slice(0, 12) + '...</code> to <code>' + hex.slice(0, 12) + '...</code>. <strong>receipt check:</strong> phone sees the SHA-256 mismatch and refuses to clear its queue (and a conflicting retry for the same upload ID returns <code>content_conflict</code>).';
     } else if (mode === "dup") {
       delta.textContent = "identical excerpt resent after a lost acknowledgement";
       rcpt.innerHTML = '<code>already_held</code> (idempotent match on segment + SHA-256)';
