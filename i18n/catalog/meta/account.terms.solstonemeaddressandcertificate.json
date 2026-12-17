@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 5896,
-  "source_revision": "ab87c11c5cef6e87d497ac089a5a1bf37ccf29e3b40294d1ce7471d58410e246",
+  "source_revision": "4389b867190c1e6aac76af6585a859839998b908d78087cef8169771d3934a98",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [
@@ -48,21 +48,6 @@
       "name": "slot-7",
       "kind": "flag",
       "value": "[4]"
-    },
-    {
-      "name": "slot-8",
-      "kind": "flag",
-      "value": "[5]"
-    },
-    {
-      "name": "slot-9",
-      "kind": "url",
-      "value": "solstone.me"
-    },
-    {
-      "name": "slot-10",
-      "kind": "flag",
-      "value": "[6]"
     }
   ]
 }

@@ -62048,13 +62048,6 @@
       "locales": []
     },
     {
-      "id": "account.terms.n1yourjournalsaddressandthepartofitthatisperman",
-      "source": "ab87c11c5cef6e87d497ac089a5a1bf37ccf29e3b40294d1ce7471d58410e246",
-      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "0b92d605aaae11f1fd3384ecedc9b2b38b9317332d2faaba7b58231489e225d7",
-      "locales": []
-    },
-    {
       "id": "account.terms.n1yourrecoverykeyistheonlykey2whenyousetupbacku",
       "source": "37121b69c7d236ff840bca84e42c08633acca64ad208a8baf67802e6e866741f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -62269,6 +62262,13 @@
       "source": "73d4c5223509e8661adbc8d43f5b301d0cec60388944608fd4f142c10250a108",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "d4bbcc0f73a5798f22f926bf0535eeec6dc1828e1a570263b32a12e650d6f10b",
+      "locales": []
+    },
+    {
+      "id": "account.terms.solstonemeaddressandcertificate",
+      "source": "4389b867190c1e6aac76af6585a859839998b908d78087cef8169771d3934a98",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "3f012ec7d7a314552924b7969d334a5b8518e2e27cd4be1d8ce40bd9931f6f18",
       "locales": []
     },
     {

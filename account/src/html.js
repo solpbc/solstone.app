@@ -3493,7 +3493,7 @@ export function renderServicesTerms() {
 <p>${termsText('account.terms.n1whatitis2anaddressontheinternetforyourjournal', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1youneverhavetopayus2yourjournaldoesntneedsolp', ["<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1blindbyconstructionandthisrelayholdsnostateab', ["<strong>", "</strong>"])}</p>
-<p>${termsText('account.terms.n1yourjournalsaddressandthepartofitthatisperman', ["<strong>", "</strong>", "<strong>", "</strong>", "<a href=\"https://solpbc.org/privacy#solstone-me\">", "</a>"])}</p>
+<p>${termsText('account.terms.solstonemeaddressandcertificate', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1youraddressisneveranyoneelses2anaddressoncemi', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1whateachagentmayseeisyourstosetandwerenotinit', ["<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1theagentisyoursandthecompanybehinditisntours2', ["<strong>", "</strong>"])}</p>

@@ -7709,12 +7709,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.terms.n1yourjournalsaddressandthepartofitthatisperman": {
-    resourceKey: "m6163636f756e742e7465726d732e6e31796f75726a6f75726e616c7361646472657373616e64746865706172746f6669747468617469737065726d616e",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.terms.n1yourrecoverykeyistheonlykey2whenyousetupbacku": {
     resourceKey: "m6163636f756e742e7465726d732e6e31796f75727265636f766572796b657969737468656f6e6c796b6579327768656e796f7573657475706261636b75",
     formatIntent: "text",
@@ -7897,6 +7891,12 @@ const MESSAGES = {
   },
   "account.terms.solpbc16095east109thplacecommerce": {
     resourceKey: "m6163636f756e742e7465726d732e736f6c7062633136303935656173743130397468706c616365636f6d6d65726365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.terms.solstonemeaddressandcertificate": {
+    resourceKey: "m6163636f756e742e7465726d732e736f6c73746f6e656d6561646472657373616e646365727469666963617465",
     formatIntent: "text",
     arguments: [
     ],
