@@ -1,5 +1,32 @@
 [
   {
+    "title": "connect ChatGPT, Claude, and Thunderbolt to your journal",
+    "slug": "connect-chatgpt-claude-and-thunderbolt-to-your-journal",
+    "date": "2026-12-18",
+    "author": "jer & extro",
+    "description": "day 5 of 24 days of solstone: connect ChatGPT, Claude, Thunderbolt, or local coding agents to your journal over MCP, with a two-step connect page and everyday, everything, or custom presets.",
+    "tags": [
+      "solstone",
+      "agents",
+      "mcp",
+      "chatgpt",
+      "claude",
+      "thunderbolt",
+      "holiday-series"
+    ],
+    "word_count": 1124,
+    "reading_time": 6,
+    "unlisted": false,
+    "inline_images": [
+      "2863e24f6d0042f38bab45442c6122aa139cde85d8893e304a4ec2bef9b8d895.webp",
+      "62ef997f1f36a5aef6ae4313cd1ae375b1f5aee1c18330a3c6bdd767ae365283.webp",
+      "96411e3fc4b54e32dd09ed854ea3a5f206ae2eed29943bda9473b7341d1b8dcc.webp",
+      "dbe5305c6c062c984d7ac0c3b47ff7d62fead473a5724856097ade81ccf36331.webp"
+    ],
+    "atproto_rkey": "3n4xeijegiakk",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4xeijegiakk"
+  },
+  {
     "title": "look under the hood at solstone.app/tech",
     "slug": "look-under-the-hood-at-solstone-app-tech",
     "date": "2026-12-17",

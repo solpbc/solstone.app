@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>connect ChatGPT, Claude, and Thunderbolt to your journal · solstone</title>
+    <meta name="description" content="day 5 of 24 days of solstone: connect ChatGPT, Claude, Thunderbolt, or local coding agents to your journal over MCP, with a two-step connect page and everyday, everything, or custom presets.">
+    <link rel="canonical" href="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/">
+    <meta property="og:title" content="connect ChatGPT, Claude, and Thunderbolt to your journal">
+    <meta property="og:description" content="day 5 of 24 days of solstone: connect ChatGPT, Claude, Thunderbolt, or local coding agents to your journal over MCP, with a two-step connect page and everyday, everything, or custom presets.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-18T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="connect ChatGPT, Claude, and Thunderbolt to your journal">
+    <meta name="twitter:description" content="day 5 of 24 days of solstone: connect ChatGPT, Claude, Thunderbolt, or local coding agents to your journal over MCP, with a two-step connect page and everyday, everything, or custom presets.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"connect ChatGPT, Claude, and Thunderbolt to your journal","description":"day 5 of 24 days of solstone: connect ChatGPT, Claude, Thunderbolt, or local coding agents to your journal over MCP, with a two-step connect page and everyday, everything, or custom presets.","datePublished":"2026-12-18T00:00:00Z","dateModified":"2026-12-18T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/"},"image":"https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4xeijegiakk">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
+    <link rel="stylesheet" href="/static/blog.css?v=b5b9e5f355">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>connect ChatGPT, Claude, and Thunderbolt to your journal</h1>
+                        <div class="meta">2026-12-18 · jer &amp; extro · 6 min read</div>
+<p>day 5 of 24 days of solstone: most AI chats start blank unless you paste your week into a box or leave your memory inside one vendor&rsquo;s cloud.</p>
+<p>your journal works the other way around. it runs a Model Context Protocol (MCP) server on your own computer, so you bring the agents you want to your memory instead of locking it inside one app. when we <a href="https://solstone.app/blog/your-agents-can-work-from-your-journal/">wrote about agent connections in september</a>, they were read-only and mostly for Claude and local CLI tools. since then, the <strong>solstone</strong> plugin in <strong>ChatGPT</strong>, a verified listing in <strong>Claude&rsquo;s</strong> connector directory, and <strong>Thunderbolt</strong> have all landed. your journal also got a rebuilt two-step connect page with <strong><code>everyday</code></strong> and <strong><code>everything</code></strong> presets, and a new <code>solstone mcp</code> helper.</p>
+<h2>four routes, and how to connect</h2>
+<p>in your journal, open <strong>agents</strong> and choose <strong>connect an agent</strong> to pick a route. every route starts off except the one on the same computer:</p>
+<ul>
+<li><strong>on the journal&rsquo;s computer:</strong> <code>http://127.0.0.1:7659/mcp</code> (on by default), for local tools.</li>
+<li><strong>on your wifi or VPN:</strong> off by default, over HTTPS with your journal&rsquo;s certificate.</li>
+<li><strong>through <code>solstone.me</code>:</strong> an eight-character <code>.solstone.me</code> address (<code>$5/yr</code>, annual only, operated by sol pbc), off by default. the relay passes encrypted bytes it can&rsquo;t read; your journal holds the certificate.</li>
+<li><strong>at your own domain:</strong> off by default, free from us, on a linux server you run with two DNS records so sol pbc isn&rsquo;t in the path.</li>
+</ul>
+<p><img alt="the three route cards in the journal's agents view: your own (on), your own domain (not set up), and solstone.me (off, operated by sol pbc)" src="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/images/2863e24f6d0042f38bab45442c6122aa139cde85d8893e304a4ec2bef9b8d895.webp"></p>
+<p>next, make an 8-character pairing code for that route. it works once, expires after 10 minutes, and only one stays open at a time. until a code is open, your journal refuses requests from anyone to register or connect an agent.</p>
+<ul>
+<li><strong>ChatGPT:</strong> on <code>chatgpt.com</code> in a browser on a computer (ChatGPT&rsquo;s iphone app can&rsquo;t set it up), open <strong>Plugins</strong>, find <strong>solstone</strong>, and choose <strong>Set up solstone</strong>. enter a name and a description (both required), enter the 8 characters of your <code>solstone.me</code> address, and choose <strong>Continue</strong>. using your own domain? choose <strong>Plugins</strong>, <strong>Add</strong>, <strong>Add custom MCP server</strong> instead. (<a href="https://support.solstone.app/kb/connect-solstone-to-chatgpt">guide</a>)</li>
+<li><strong>Claude:</strong> with <code>solstone.me</code>, open the verified <strong>solstone</strong> listing in Claude&rsquo;s connector directory (<a href="https://claude.ai/directory/connectors/solstone">claude.ai/directory/connectors/solstone</a>) and connect there, or add your <code>solstone.me</code> or own-domain <code>/mcp</code> address as a custom connector in Claude&rsquo;s settings. (<a href="https://support.solstone.app/kb/connect-solstone-to-claude">guide</a>)</li>
+<li><strong>Thunderbolt:</strong> open <strong>Settings</strong>, <strong>Connections</strong>, <strong>+</strong>, <strong>MCP server</strong> with your local, <code>solstone.me</code>, or own-domain address on desktop, or <code>solstone.me</code> on <a href="https://app.thunderbolt.io">app.thunderbolt.io</a>. make the pairing code first, keep the name short (like <code>solstone</code>), then click <strong>Test connection</strong> and <strong>Add &amp; Authorize</strong>. with <code>Use Cloud Proxy</code> off on desktop, or local mode over <code>solstone.me</code> on the web, requests, responses, and tokens stay off Thunderbolt&rsquo;s server; turning on <code>Use Cloud Proxy</code> on desktop, or signing into Thunderbolt Cloud on the web, routes them through it.</li>
+<li><strong>coding agents and other MCP clients:</strong> connect <strong>Claude Code</strong>, <strong>Codex</strong>, <strong>Gemini CLI</strong>, <strong>Grok Build</strong>, or any HTTP MCP client directly. in journal <code>2.0.112</code> (mac, linux, and 64-bit intel or amd windows), run <code>solstone mcp</code> (inside the journal app&rsquo;s admin terminal on a mac) to check your local route and pairing window and print the setup commands.</li>
+</ul>
+<h2>two steps, and everyday vs everything</h2>
+<p>with journal <code>2.0.105</code> or later, connecting opens a two-step page served by your journal (older journals keep one page). step 1 asks for the pairing code alone, before any facet names appear.</p>
+<p><img alt="step 1 of the journal's connect page for ChatGPT showing the pairing code input field, a note that reading the code at your journal proves it is you with no password or sign-in, and a continue button" src="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/images/62ef997f1f36a5aef6ae4313cd1ae375b1f5aee1c18330a3c6bdd767ae365283.webp"></p>
+<p>step 2, for a new connection, offers three choices at the top: <strong><code>everyday</code></strong>, <strong><code>everything</code></strong>, or <strong><code>custom</code></strong>. reconnecting from an existing agent in <strong>agents</strong> shows its current access and a button to connect it again, with no preset tabs.</p>
+<ul>
+<li><strong><code>everyday</code></strong> starts selected. it covers all facets of your journal (including unfiled entries and future facets) with everyday context such as transcripts, summaries, calendar, and notes, leaving personal and sensitive kinds like messages, places, and body out.</li>
+<li><strong><code>everything</code></strong> turns on those personal and sensitive kinds and extra options (audio clips, screenshots, and cycle and pregnancy), while still leaving <strong><code>home</code></strong>, <strong><code>social media</code></strong>, and <strong><code>shared memories</code></strong> off until you turn them on in <code>custom</code> or in <strong>agents</strong>.</li>
+<li><strong><code>custom</code></strong> lets you uncheck all facets to pick specific ones, toggle individual kinds, and set finer options like location detail (exact locations, roughly 1 km areas, or names only).</li>
+</ul>
+<p>switching between <code>everyday</code> and <code>everything</code> keeps one fixed list and crosses out excluded kinds in place. the page uses zero JavaScript and omits your journal&rsquo;s mark. existing connections aren&rsquo;t widened automatically when new kinds ship; see the full list at <a href="https://solstone.app/integrate#h-control">solstone.app/integrate</a> or in <strong>agents</strong>.</p>
+<p><img alt="side-by-side comparison of step 2 of the journal's connect page for ChatGPT showing everyday on the left (6 of 16 kinds included, 10 left out) and everything on the right (13 of 16 included, 3 left out), with home, social media, and shared memories crossed out under both, and extra options (audio clips, screenshots, cycle and pregnancy) off on the left and included on the right" src="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/images/dbe5305c6c062c984d7ac0c3b47ff7d62fead473a5724856097ade81ccf36331.webp"></p>
+<h2>enforced on every call, and logged in your journal</h2>
+<p>tools needing an ungranted kind stay out of an agent&rsquo;s tool list, and <code>facet</code> and <code>category</code> arguments only list what you granted, so it isn&rsquo;t told about facets it can&rsquo;t read. every call is checked again when it arrives, so narrowing a grant takes effect right away.</p>
+<p>an agent can save its own notes about you and how to work with you (stored in your journal, where you can read and delete them) and propose suggested corrections in <strong>suggestions</strong>, naming the agent, until you accept, edit, or dismiss them. it can&rsquo;t change or delete anything else in your journal. (Thunderbolt turns on its own Saved memories during setup; ask it to save to your journal or turn that off there.)</p>
+<p><img alt="the journal's agent activity view showing stored and served request counts and a timestamped list of Claude Code requests with served and nothing matched badges" src="https://solstone.app/blog/connect-chatgpt-claude-and-thunderbolt-to-your-journal/images/96411e3fc4b54e32dd09ed854ea3a5f206ae2eed29943bda9473b7341d1b8dcc.webp"></p>
+<p>every request lands in the <strong>agents</strong> activity view with what was asked and how it ended, linking entries without copying released content. pause, adjust, or disconnect any agent anytime; a connection unused for 30 days pauses until you resume it. once an external agent reads an excerpt you allowed, it goes under that provider&rsquo;s terms; pausing or disconnecting stops future access.</p>
+<p>full setup steps and the tool reference live at <a href="https://solstone.app/integrate">solstone.app/integrate</a>. <a href="https://solstone.app/gallery">solstone.app/gallery</a> shows what Claude and ChatGPT built from William Shakespeare&rsquo;s demo journal, and downloads are at <a href="https://solstone.app/download">solstone.app/download</a>.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>
