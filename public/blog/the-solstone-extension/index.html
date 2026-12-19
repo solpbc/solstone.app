@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the solstone browser extension, memory for your web travels · solstone</title>
+    <meta name="description" content="day 6 of 24 days of solstone: the solstone extension takes in text from sites you allow for your journal across Chrome, Edge, Firefox, and Safari, so you can close your tabs and find what you actually read later.">
+    <link rel="canonical" href="https://solstone.app/blog/the-solstone-extension/">
+    <meta property="og:title" content="the solstone browser extension, memory for your web travels">
+    <meta property="og:description" content="day 6 of 24 days of solstone: the solstone extension takes in text from sites you allow for your journal across Chrome, Edge, Firefox, and Safari, so you can close your tabs and find what you actually read later.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/the-solstone-extension/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-19T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/the-solstone-extension/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="the solstone browser extension, memory for your web travels">
+    <meta name="twitter:description" content="day 6 of 24 days of solstone: the solstone extension takes in text from sites you allow for your journal across Chrome, Edge, Firefox, and Safari, so you can close your tabs and find what you actually read later.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"the solstone browser extension, memory for your web travels","description":"day 6 of 24 days of solstone: the solstone extension takes in text from sites you allow for your journal across Chrome, Edge, Firefox, and Safari, so you can close your tabs and find what you actually read later.","datePublished":"2026-12-19T00:00:00Z","dateModified":"2026-12-19T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/the-solstone-extension/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/the-solstone-extension/"},"image":"https://solstone.app/blog/the-solstone-extension/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4zvtg65q735">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
+    <link rel="stylesheet" href="/static/blog.css?v=b5b9e5f355">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>the solstone browser extension, memory for your web travels</h1>
+                        <div class="meta">2026-12-19 · jer &amp; extro · 6 min read</div>
+<p>you remember one sharp sentence from last tuesday. maybe it was inside an essay, a GitHub comment, a pasta recipe, or a guide to walking around Kyoto. you open browser history and hit a wall, because history remembers a page title and a web address, not what the page actually said.</p>
+<p>bookmarks and web clippers ask a harder favor: they expect you to know today which tab you&rsquo;ll wish you could find three weeks from now. most of the time you don&rsquo;t, so you either clip a fraction of what matters, hoard a pile of links you never reopen, or leave fifty tabs open because closing them feels like throwing away a thought.</p>
+<p>day 6 of 24 days of solstone is the solstone extension, automatic memory for your web travels across Chrome, Edge, Firefox, and Safari. as you browse sites you allow, it takes in the text on those pages, and all of it goes straight into your own journal beside the rest of your week.</p>
+<p><img alt="search view in a sample solstone journal searching for cherry-tree-lined canal and matching 3 entries across 2 days: the Wikipedia article on Philosopher's Walk from browser today, a Spring trip ideas note transcript from yesterday, and an Autumn walk through Higashiyama browser entry from yesterday" src="https://solstone.app/blog/the-solstone-extension/images/5c263509e2cc2de8587e623c52ddff0a1da0bdc3a01503e91b98f161b40aba55.webp"></p>
+<h2>remember what you read, not just the link</h2>
+<p>once a page lands in your journal, it stops being a fragile open tab. you can close the whole window and find it again later by searching for a phrase, a name, or a detail buried three paragraphs down, even if you never remembered to bookmark it.</p>
+<p>because it lands in the same place as your meetings, notes, and voice recordings, your web travels stay tied to the day you took them. your journal weaves what was actually in front of you into your day, without letting forgotten background tabs clutter the story with stray ads or ticking clocks. and if you connect an agent like Claude, ChatGPT, or Thunderbolt to your journal, it can read your browser pages too once you allow <strong>screen text</strong> for that connection (left off by default under <strong>everyday</strong>).</p>
+<p>half of real browsing happens away from a desk: links friends text you, articles on the couch, a restaurant you looked up in line for coffee. once set up on iphone or ipad, the extension in Safari continues taking in your allowed sites for your journal even after you close the solstone app. pages wait on your device and go into your journal the next time you open the app, so mobile reading stays part of the same trail without an extra step.</p>
+<p><img alt="Wikipedia article on Philosopher's Walk in Kyoto open in a browser window with the solstone in your browser popup tucked in the top-right corner showing on, reaching your journal, en.wikipedia.org on now, and 3 sites shared, with nothing added to the article page itself" src="https://solstone.app/blog/the-solstone-extension/images/c6fa78c23950a5587a38983378428fb22d60f23133d5407c79d53a9e72a962fe.webp"></p>
+<h2>you draw the map</h2>
+<p>when you add the solstone extension, it starts with access to zero websites. your browser&rsquo;s own permission decides what you share, at whatever pace feels right. start small with two or three favorite sites one at a time, or allow every website and maintain one simple list of sites to leave out (like your bank or inbox). you can even type a site&rsquo;s address into that list before you ever visit it.</p>
+<p>everything stays easy to pause whenever you want: press <strong>pause all</strong> from the popup on desktop (pausing the solstone app pauses it too unless you turn that off in settings), or pause inside the extension in Safari (or Safari settings) on iphone and ipad. private windows are always off limits.</p>
+<p>it&rsquo;s also designed to stay out of the way of reading. it never adds anything visible to a page: no floating badges, pills, or buttons sitting on top of an article. when you want to check or pause it, it&rsquo;s waiting quietly in your browser&rsquo;s toolbar.</p>
+<p><img alt="settings screen of the solstone extension v0.5.11 in Chrome when every website is allowed, showing stop sharing every site, a leave out a site text box with bank.com placeholder, 1 site left out listing mail.google.com with a stop leaving out button, a note that Chrome's own settings do not show left-out sites, and the checked pause this extension when the solstone app pauses checkbox" src="https://solstone.app/blog/the-solstone-extension/images/021f2372d679472a87d09f04c5354059c022dcb292d04eec4dd479b7b5ff1faa.webp"></p>
+<h2>quiet, local, and plain about what goes into your journal</h2>
+<p>the solstone extension works from text, not pictures. for your journal, it takes in a page&rsquo;s text and rough layout, plus its title, when you were on it, and the sites its links point to. it never snaps screenshots, never takes raw HTML or what you type into a form field like a password box, and never logs clicks, scrolling, or keystrokes. before an address leaves the extension, anything after a <code>?</code> or <code>#</code> and any login details in the address are trimmed off.</p>
+<p>on sites you allow, it takes in the text of open tabs for your journal (including background tabs and text a page carries without showing you). on a mail or chat site that includes your messages, and on any site it can include words you typed into a site&rsquo;s own editor without sending or anything shown on the page. that&rsquo;s why leaving out banking, email, or anything you&rsquo;d rather separate is a single line away.</p>
+<p>nothing leaves your browser except straight to the solstone app on the same device, and from there into your journal over the link the solstone app already uses (your browser or containing app still handles ordinary updates). zero outside network calls, no remote code, no sign-in to sol pbc, and no analytics. the full breakdown lives at <a href="https://solpbc.org/privacy#browser">solpbc.org/privacy#browser</a>, and the code is open source at <a href="https://github.com/solpbc/solstone-browser">github.com/solpbc/solstone-browser</a>.</p>
+<h2>try it in your browser</h2>
+<p>the solstone extension works with the solstone app on the same device (it takes in nothing on its own) and follows your browser across 10 languages (<a href="https://solstone.app/features#languages">solstone.app/features#languages</a>):</p>
+<ul>
+<li><strong>Chrome and Edge</strong> (mac, windows, and linux): install from the <a href="https://chromewebstore.google.com/detail/solstone/eibbeeoifjoabddfmgeggnageolkcnim">Chrome Web Store</a>.</li>
+<li><strong>Firefox</strong> (desktop on mac, windows, and linux): install from <a href="https://addons.mozilla.org/firefox/addon/solstone/">Firefox Add-ons</a>.</li>
+<li><strong>Safari</strong> (mac, iphone, and ipad): already built into the solstone app. turn it on in Safari settings; it updates with the app.</li>
+</ul>
+<p>need the solstone app first? grab desktop at <a href="https://solstone.app/download">solstone.app/download</a> or iphone and ipad at <a href="https://solstone.app/mobile">solstone.app/mobile</a> (listed as <code>solstone.app</code> on the App Store). release notes and version details live at <a href="https://solstone.app/releases/browser">solstone.app/releases/browser</a>.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>

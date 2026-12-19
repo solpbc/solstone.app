@@ -1,5 +1,31 @@
 [
   {
+    "title": "the solstone browser extension, memory for your web travels",
+    "slug": "the-solstone-extension",
+    "date": "2026-12-19",
+    "author": "jer & extro",
+    "description": "day 6 of 24 days of solstone: the solstone extension takes in text from sites you allow for your journal across Chrome, Edge, Firefox, and Safari, so you can close your tabs and find what you actually read later.",
+    "tags": [
+      "solstone",
+      "browser-extension",
+      "privacy",
+      "chrome",
+      "firefox",
+      "safari",
+      "holiday-series"
+    ],
+    "word_count": 1092,
+    "reading_time": 6,
+    "unlisted": false,
+    "inline_images": [
+      "021f2372d679472a87d09f04c5354059c022dcb292d04eec4dd479b7b5ff1faa.webp",
+      "5c263509e2cc2de8587e623c52ddff0a1da0bdc3a01503e91b98f161b40aba55.webp",
+      "c6fa78c23950a5587a38983378428fb22d60f23133d5407c79d53a9e72a962fe.webp"
+    ],
+    "atproto_rkey": "3n4zvtg65q735",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n4zvtg65q735"
+  },
+  {
     "title": "connect ChatGPT, Claude, and Thunderbolt to your journal",
     "slug": "connect-chatgpt-claude-and-thunderbolt-to-your-journal",
     "date": "2026-12-18",
