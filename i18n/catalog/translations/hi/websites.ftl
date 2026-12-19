@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (�
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = कुंजी बनाएँ, फिर उसे ज़रूरी अनुमति दें। डिफ़ॉल्ट रूप से नई कुंजी अपने नोट इस्तेमाल कर सकती है, टाइल की फ़ाइलें पढ़ सकती है और टाइलें व अपडेट सुझा सकती है।
+site.pageintegrate.createakeythengrantitwhat = कुंजी बनाएँ, फिर चुनें कि वह किस चीज़ तक पहुँच सकती है। जब तक आप अनुमतियाँ सेट नहीं करते, नई कुंजी सिर्फ़ अपने नोट्स के साथ शुरू होती है।
 
 site.pageintegrate.default = डिफ़ॉल्ट
 
@@ -4649,7 +4649,7 @@ site.integrate.tileupload = फ़ाइल अपलोड करने के 
 
 site.integrate.tileask = किसी जुड़े एजेंट से कहें, "{ $slot-1 } और { $slot-2 } की मदद से मेरे लिए एक टाइल बनाएँ जो पिछले दो हफ़्तों की मेरी नींद और कदम साथ-साथ दिखाए।" दोनों स्किल सार्वजनिक हैं ({ $slot-3 }, { $slot-4 } लाइसेंस)।
 
-site.integrate.tileaccess = डिफ़ॉल्ट रूप से हर जुड़ा एजेंट किसी भी टाइल की फ़ाइलें पढ़ सकता है और टाइलें व अपडेट सुझा सकता है। किसी कनेक्शन के लिए दोनों टूल बंद करने के लिए अपने जर्नल में { $slot-1 }एजेंट{ $slot-2 } खोलें और उस कनेक्शन के लिए टाइल के सुझाव बंद करें।
+site.integrate.tileaccess = टाइलें एक मानक अनुमति है जो टाइल की फ़ाइलें पढ़ने और टाइलें या अपडेट सुझाने को शामिल करती है। यह रोज़मर्रा और सब कुछ प्रीसेट में शामिल है, कनेक्ट करते समय कस्टम में अनचेक रहती है, और नई कुंजियों के लिए तब तक बंद रहती है जब तक आप इसे चालू न करें। किसी कनेक्शन के लिए इसे बदलने के लिए अपने जर्नल में { $slot-1 }एजेंट{ $slot-2 } खोलें और उस कनेक्शन की अनुमतियाँ संपादित करें।
 
 site.integrate.tilereview = { $slot-1 }टाइलें{ $slot-2 } में सुझाव देखें। आप इन्हें खारिज कर सकते हैं। सिर्फ़ आप ही टाइल जोड़ सकते हैं, उसे अपडेट कर सकते हैं या { $slot-3 } ऐप में खोल सकते हैं।
 
@@ -4657,7 +4657,7 @@ site.integrate.readtiles = टाइलों की सूची देखे�
 
 site.integrate.edittile = नई टाइल सुझाएँ, किसी भी टाइल की कॉपी बनाकर सुझाएँ या इस कनेक्शन से बनाई गई टाइल का अपडेट सुझाएँ।
 
-site.integrate.tilesneeded = टाइल के सुझाव चालू
+site.integrate.tilesneeded = टाइलों की अनुमति
 site.releasestreams.browserextension = ब्राउज़र एक्सटेंशन
 site.releases.browserextensionreleases = ब्राउज़र एक्सटेंशन की रिलीज़
 site.releases.browserextensionreleasessolstone = ब्राउज़र एक्सटेंशन की रिलीज़ · { $slot-1 }

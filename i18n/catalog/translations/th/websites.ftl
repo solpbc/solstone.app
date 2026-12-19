@@ -3626,7 +3626,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (�
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = สร้างคีย์แล้วให้สิทธิ์ตามที่จำเป็น โดยค่าเริ่มต้น คีย์ใหม่ใช้โน้ตของตัวเอง อ่านไฟล์ไทล์ และเสนอไทล์กับรายการอัปเดตได้
+site.pageintegrate.createakeythengrantitwhat = สร้างคีย์แล้วเลือกว่าให้เข้าถึงอะไรได้บ้าง คีย์ใหม่จะเริ่มต้นด้วยโน้ตของตัวเองเท่านั้นจนกว่าคุณจะตั้งค่าสิทธิ์
 
 site.pageintegrate.default = ค่าเริ่มต้น
 
@@ -4649,7 +4649,7 @@ site.integrate.tileupload = หากต้องการอัปโหลด�
 
 site.integrate.tileask = ลองขอให้เอเจนต์ที่เชื่อมต่ออยู่ "ใช้ { $slot-1 } และ { $slot-2 } ทำไทล์ที่แสดงการนอนและจำนวนก้าวของฉันคู่กันในช่วงสองสัปดาห์ที่ผ่านมา" ทักษะทั้งสองเปิดให้ทุกคนใช้ได้ ({ $slot-3 } สัญญาอนุญาต { $slot-4 })
 
-site.integrate.tileaccess = โดยค่าเริ่มต้น เอเจนต์แต่ละตัวที่เชื่อมต่ออยู่จะอ่านไฟล์ของไทล์ใดก็ได้และเสนอไทล์กับรายการอัปเดตได้ หากต้องการปิดเครื่องมือทั้งสองสำหรับการเชื่อมต่อใด ให้เปิด { $slot-1 }เอเจนต์{ $slot-2 } ใน journal แล้วปิดคำแนะนำไทล์สำหรับการเชื่อมต่อนั้น
+site.integrate.tileaccess = ไทล์เป็นสิทธิ์มาตรฐานที่ครอบคลุมการอ่านไฟล์ไทล์และการแนะนำไทล์หรือรายการอัปเดต สิทธิ์นี้รวมอยู่ในค่าที่ตั้งไว้ล่วงหน้าทั่วไปและทั้งหมด ไม่ได้ทำเครื่องหมายไว้ในกำหนดเองเมื่อเชื่อมต่อ และปิดอยู่สำหรับคีย์ใหม่จนกว่าคุณจะเปิดใช้งาน หากต้องการเปลี่ยนสำหรับการเชื่อมต่อใด ให้เปิด { $slot-1 }เอเจนต์{ $slot-2 } ใน journal แล้วแก้ไขสิทธิ์ของการเชื่อมต่อนั้น
 
 site.integrate.tilereview = ตรวจดูคำแนะนำใน { $slot-1 }ไทล์{ $slot-2 } คุณเลือกปฏิเสธได้ มีเพียงคุณเท่านั้นที่เพิ่มหรืออัปเดตไทล์และเปิดไทล์ในแอป { $slot-3 } ได้
 
@@ -4657,7 +4657,7 @@ site.integrate.readtiles = ดูรายการไทล์ ตรวจส�
 
 site.integrate.edittile = เสนอไทล์ใหม่ คัดลอกไทล์ใดก็ได้เพื่อเสนอเป็นไทล์ใหม่ หรือเสนอการอัปเดตไทล์ที่สร้างผ่านการเชื่อมต่อนี้
 
-site.integrate.tilesneeded = เปิดคำแนะนำไทล์อยู่
+site.integrate.tilesneeded = สิทธิ์ไทล์
 site.releasestreams.browserextension = ส่วนขยายเบราว์เซอร์
 site.releases.browserextensionreleases = รุ่นที่เผยแพร่ของส่วนขยายเบราว์เซอร์
 site.releases.browserextensionreleasessolstone = รุ่นที่เผยแพร่ของส่วนขยายเบราว์เซอร์ · { $slot-1 }

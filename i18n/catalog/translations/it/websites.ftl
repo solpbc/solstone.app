@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (en
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crea una chiave e concedile i permessi necessari. per impostazione predefinita, una nuova chiave può usare le proprie note, leggere i file dei riquadri e suggerire riquadri e aggiornamenti.
+site.pageintegrate.createakeythengrantitwhat = crea una chiave, poi scegli a cosa può accedere. una nuova chiave inizia solo con le proprie note finché non imposti i permessi.
 
 site.pageintegrate.default = predefinito
 
@@ -4650,7 +4650,7 @@ site.integrate.tileupload = per caricare un file, apri { $slot-1 } nel diario. s
 
 site.integrate.tileask = prova a chiedere a un agente collegato "usa { $slot-1 } e { $slot-2 } per creare un riquadro che mostri fianco a fianco il mio sonno e i miei passi delle ultime due settimane." entrambe le competenze sono pubbliche ({ $slot-3 }, licenza { $slot-4 }).
 
-site.integrate.tileaccess = per impostazione predefinita, ogni agente collegato può leggere i file di qualsiasi riquadro e suggerire riquadri e aggiornamenti. per disattivare entrambi gli strumenti per una connessione, apri { $slot-1 }agenti{ $slot-2 } nel diario e disattiva i suggerimenti di riquadri per quella connessione.
+site.integrate.tileaccess = riquadri è un permesso standard che copre la lettura dei file dei riquadri e il suggerimento di riquadri o aggiornamenti. è incluso nelle preimpostazioni uso quotidiano e tutto, deselezionato in personalizzato durante la connessione e disattivato per le nuove chiavi finché non lo attivi. per modificarlo per una connessione, apri { $slot-1 }agenti{ $slot-2 } nel diario e modifica i permessi di quella connessione.
 
 site.integrate.tilereview = esamina i suggerimenti in { $slot-1 }riquadri{ $slot-2 }. puoi scartarli. solo tu puoi aggiungere o aggiornare un riquadro e aprirlo nell'app { $slot-3 }.
 
@@ -4658,7 +4658,7 @@ site.integrate.readtiles = elenca i riquadri, esamina un riquadro o leggi parte 
 
 site.integrate.edittile = suggerisci un nuovo riquadro, copia un riquadro qualsiasi come suggerimento o proponi un aggiornamento di un riquadro creato da questa connessione.
 
-site.integrate.tilesneeded = suggerimenti di riquadri attivi
+site.integrate.tilesneeded = permesso riquadri
 site.releasestreams.browserextension = estensione del browser
 site.releases.browserextensionreleases = versioni dell'estensione del browser
 site.releases.browserextensionreleasessolstone = versioni dell'estensione del browser · { $slot-1 }

@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }，{ $slot-2 }（
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = 创建密钥，然后授予所需权限。默认情况下，新密钥可以使用自己的笔记、读取卡片文件并建议添加或更新卡片。
+site.pageintegrate.createakeythengrantitwhat = 创建密钥，然后选择它可以访问的内容。在你设置权限之前，新密钥一开始只能使用自己的笔记。
 
 site.pageintegrate.default = 默认
 
@@ -4649,7 +4649,7 @@ site.integrate.tileupload = 要上传文件，请在 journal 中打开 { $slot-1
 
 site.integrate.tileask = 试着对已连接的智能体说："用 { $slot-1 } 和 { $slot-2 } 帮我做一张卡片，并排显示我过去两周的睡眠和步数。"这两项技能都已公开（{ $slot-3 }，{ $slot-4 } 许可）。
 
-site.integrate.tileaccess = 默认情况下，每个已连接的智能体都能读取任意卡片的文件，也能建议添加或更新卡片。要为某个连接关闭这两个工具，请在 journal 中打开{ $slot-1 }智能体{ $slot-2 }，关闭该连接的卡片建议。
+site.integrate.tileaccess = 卡片是一项标准权限，涵盖读取卡片文件以及建议添加或更新卡片。它包含在日常和全部预设中，连接时在自定义中默认未勾选，且新密钥默认关闭直到你将其开启。要为某个连接更改该权限，请在 journal 中打开{ $slot-1 }智能体{ $slot-2 }并编辑该连接的权限。
 
 site.integrate.tilereview = 在{ $slot-1 }卡片{ $slot-2 }中查看建议。你可以忽略建议。只有你能添加或更新卡片，也只有你能在 { $slot-3 } 应用中打开卡片。
 
@@ -4657,7 +4657,7 @@ site.integrate.readtiles = 列出卡片、查看某张卡片的详情，或读�
 
 site.integrate.edittile = 建议添加新卡片、复制任意卡片作为建议，或建议更新此连接创建的卡片。
 
-site.integrate.tilesneeded = 已开启卡片建议
+site.integrate.tilesneeded = 卡片权限
 site.releasestreams.browserextension = 浏览器扩展
 site.releases.browserextensionreleases = 浏览器扩展发布的版本
 site.releases.browserextensionreleasessolstone = 浏览器扩展发布的版本 · { $slot-1 }

@@ -3626,7 +3626,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (be
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = erstelle einen Schlüssel und gib ihm die nötigen Berechtigungen. ein neuer Schlüssel kann standardmäßig seine eigenen Notizen nutzen, Kacheldateien lesen und Kacheln und Updates vorschlagen.
+site.pageintegrate.createakeythengrantitwhat = erstelle einen Schlüssel und wähle dann, worauf er zugreifen darf. ein neuer Schlüssel startet nur mit seinen eigenen Notizen, bis du Berechtigungen festlegst.
 
 site.pageintegrate.default = Standard
 
@@ -4649,7 +4649,7 @@ site.integrate.tileupload = zum Hochladen öffne { $slot-1 } in deinem Journal. 
 
 site.integrate.tileask = bitte einen verbundenen Agenten zum Beispiel darum: "nutze { $slot-1 } und { $slot-2 } und erstelle mir eine Kachel, die meinen Schlaf und meine Schritte der letzten zwei Wochen nebeneinander zeigt." beide Skills sind öffentlich ({ $slot-3 }, { $slot-4 }-Lizenz).
 
-site.integrate.tileaccess = standardmäßig kann jeder verbundene Agent die Dateien jeder Kachel lesen und Kacheln und Updates vorschlagen. um beide Werkzeuge für eine Verbindung abzuschalten, öffne { $slot-1 }Agenten{ $slot-2 } in deinem Journal und deaktiviere die Kachelvorschläge für diese Verbindung.
+site.integrate.tileaccess = Kacheln sind eine Standardberechtigung zum Lesen von Kacheldateien und Vorschlagen von Kacheln oder Updates. sie ist in den Voreinstellungen Alltag und alles enthalten, beim Verbinden unter benutzerdefiniert nicht angehakt und für neue Schlüssel aus, bis du sie einschaltest. um sie für eine Verbindung zu ändern, öffne { $slot-1 }Agenten{ $slot-2 } in deinem Journal und bearbeite die Berechtigungen dieser Verbindung.
 
 site.integrate.tilereview = unter { $slot-1 }Kacheln{ $slot-2 } kannst du Vorschläge prüfen und verwerfen. nur du kannst eine Kachel hinzufügen, aktualisieren oder in der { $slot-3 } App öffnen.
 
@@ -4657,7 +4657,7 @@ site.integrate.readtiles = Kacheln auflisten, eine Kachel untersuchen oder einen
 
 site.integrate.edittile = eine neue Kachel vorschlagen, eine beliebige Kachel als Vorschlag kopieren oder ein Update für eine über diese Verbindung erstellte Kachel vorschlagen.
 
-site.integrate.tilesneeded = Kachelvorschläge aktiviert
+site.integrate.tilesneeded = Kachel-Berechtigung
 site.releasestreams.browserextension = Browser-Erweiterung
 site.releases.browserextensionreleases = Veröffentlichungen der Browser-Erweiterung
 site.releases.browserextensionreleasessolstone = Veröffentlichungen der Browser-Erweiterung · { $slot-1 }

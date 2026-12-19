@@ -3404,7 +3404,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (lo
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crea una clave y dale los permisos que necesita. de forma predeterminada, una clave nueva puede usar sus propias notas, leer archivos de mosaicos y sugerir mosaicos y actualizaciones.
+site.pageintegrate.createakeythengrantitwhat = crea una clave y luego elige a qué puede acceder. una clave nueva empieza solo con sus propias notas hasta que establezcas permisos.
 
 site.pageintegrate.default = predeterminado
 
@@ -4650,7 +4650,7 @@ site.integrate.tileupload = para subir un archivo, abre { $slot-1 } en tu diario
 
 site.integrate.tileask = prueba a pedirle a un agente conectado que haga esto: "usa { $slot-1 } y { $slot-2 } para crear un mosaico que muestre lado a lado mis horas de sueño y mis pasos de las últimas dos semanas". ambas habilidades son públicas ({ $slot-3 }, licencia { $slot-4 }).
 
-site.integrate.tileaccess = de forma predeterminada, cada agente conectado puede leer los archivos de cualquier mosaico y sugerir mosaicos y actualizaciones. para desactivar ambas herramientas para una conexión, abre { $slot-1 }agentes{ $slot-2 } en tu diario y desactiva las sugerencias de mosaicos para esa conexión.
+site.integrate.tileaccess = mosaicos es un permiso estándar que cubre leer archivos de mosaicos y sugerir mosaicos o actualizaciones. está incluido en los ajustes preestablecidos cotidiano y todo, desmarcado en personalizado al conectar y desactivado para claves nuevas hasta que lo actives. para cambiarlo en una conexión, abre { $slot-1 }agentes{ $slot-2 } en tu diario y edita los permisos de esa conexión.
 
 site.integrate.tilereview = revisa las sugerencias en { $slot-1 }mosaicos{ $slot-2 }. puedes descartarlas. solo tú puedes agregar o actualizar un mosaico y abrirlo en la app de { $slot-3 }.
 
@@ -4658,7 +4658,7 @@ site.integrate.readtiles = listar mosaicos, inspeccionar uno o leer parte de un 
 
 site.integrate.edittile = sugerir un mosaico nuevo, copiar cualquier mosaico como sugerencia o sugerir una actualización de un mosaico creado por esta conexión.
 
-site.integrate.tilesneeded = sugerencias de mosaicos activadas
+site.integrate.tilesneeded = permiso de mosaicos
 site.releasestreams.browserextension = extensión del navegador
 site.releases.browserextensionreleases = versiones de la extensión del navegador
 site.releases.browserextensionreleasessolstone = versiones de la extensión del navegador · { $slot-1 }

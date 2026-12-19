@@ -3327,7 +3327,7 @@ site.pageintegrate.connectanagenttoyoursolstonejournal = connect an agent to you
 site.pageintegrate.connectitfromthere = connect it from there
 site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (both required)
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
-site.pageintegrate.createakeythengrantitwhat = create a key, then grant it what it needs. by default, a new key can use its own notes, read tile files and suggest tiles and updates.
+site.pageintegrate.createakeythengrantitwhat = create a key, then choose what it can access. a new key starts with only its own notes until you set permissions.
 site.pageintegrate.default = default
 site.pageintegrate.discovery = discovery
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
@@ -3930,7 +3930,7 @@ site.integrate.tileupload = to upload a file, open { $slot-1 } in your journal. 
 
 site.integrate.tileask = try asking a connected agent, "use { $slot-1 } and { $slot-2 } to make me a tile showing my sleep and steps side by side for the past two weeks." both skills are public ({ $slot-3 }, { $slot-4 } license).
 
-site.integrate.tileaccess = by default, each connected agent can read the files in any tile and suggest tiles and updates. to turn off both tools for a connection, open { $slot-1 }agents{ $slot-2 } in your journal and turn off tile suggestions for that connection.
+site.integrate.tileaccess = tiles is a standard permission covering reading tile files and suggesting tiles or updates. it is included in the everyday and everything presets, unchecked in custom when connecting, and off for new keys until you turn it on. to change it for a connection, open { $slot-1 }agents{ $slot-2 } in your journal and edit that connection's permissions.
 
 site.integrate.tilereview = review suggestions in { $slot-1 }tiles{ $slot-2 }. you can dismiss them. only you can add or update a tile, and only you can open it in the { $slot-3 } app.
 
@@ -3938,7 +3938,7 @@ site.integrate.readtiles = list tiles, inspect a tile or read part of a file in 
 
 site.integrate.edittile = suggest a new tile, copy any tile into a suggestion or suggest an update to a tile this connection made.
 
-site.integrate.tilesneeded = tile suggestions on
+site.integrate.tilesneeded = tiles permission
 site.releasestreams.browserextension = browser extension
 site.releases.browserextensionreleases = browser extension releases
 site.releases.browserextensionreleasessolstone = browser extension releases · { $slot-1 }

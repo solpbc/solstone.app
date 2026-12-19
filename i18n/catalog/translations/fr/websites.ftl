@@ -4205,7 +4205,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (to
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = crée une clé et accorde-lui les permissions nécessaires. par défaut, une nouvelle clé peut utiliser ses propres notes, lire les fichiers des tuiles et proposer des tuiles et des mises à jour.
+site.pageintegrate.createakeythengrantitwhat = crée une clé, puis choisis ce à quoi elle peut accéder. une nouvelle clé commence uniquement avec ses propres notes jusqu'à ce que tu définisses des autorisations.
 
 site.pageintegrate.default = par défaut
 
@@ -4649,7 +4649,7 @@ site.integrate.tileupload = pour importer un fichier, ouvre { $slot-1 } dans ton
 
 site.integrate.tileask = essaie de demander à un agent connecté de faire ceci : "utilise { $slot-1 } et { $slot-2 } pour me créer une tuile qui montre côte à côte mon sommeil et mes pas des deux dernières semaines." les deux compétences sont publiques ({ $slot-3 }, licence { $slot-4 }).
 
-site.integrate.tileaccess = par défaut, chaque agent connecté peut lire les fichiers de toutes les tuiles et proposer des tuiles et des mises à jour. pour désactiver ces deux outils pour une connexion, ouvre { $slot-1 }agents{ $slot-2 } dans ton journal et désactive les suggestions de tuiles pour cette connexion.
+site.integrate.tileaccess = tuiles est une autorisation standard couvrant la lecture des fichiers des tuiles et la proposition de tuiles ou de mises à jour. elle est incluse dans les préréglages quotidien et tout, décochée dans personnalisé lors de la connexion et désactivée pour les nouvelles clés jusqu'à ce que tu l'actives. pour la modifier pour une connexion, ouvre { $slot-1 }agents{ $slot-2 } dans ton journal et modifie les autorisations de cette connexion.
 
 site.integrate.tilereview = examine les suggestions dans { $slot-1 }tuiles{ $slot-2 }. tu peux les ignorer. toi seul peux ajouter ou mettre à jour une tuile et l'ouvrir dans l'application { $slot-3 }.
 
@@ -4657,7 +4657,7 @@ site.integrate.readtiles = lister les tuiles, examiner une tuile ou lire une par
 
 site.integrate.edittile = proposer une nouvelle tuile, copier une tuile au choix pour en faire une suggestion ou proposer une mise à jour d'une tuile créée par cette connexion.
 
-site.integrate.tilesneeded = suggestions de tuiles activées
+site.integrate.tilesneeded = autorisation des tuiles
 site.releasestreams.browserextension = extension de navigateur
 site.releases.browserextensionreleases = versions de l’extension de navigateur
 site.releases.browserextensionreleasessolstone = versions de l’extension de navigateur · { $slot-1 }
