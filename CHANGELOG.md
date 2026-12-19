@@ -23,6 +23,8 @@
 
 ### fixed
 
+- solstone.app/integrate links to the verified solstone listing in Claude's connector directory alongside the custom-connector option. both solstone.app/integrate and solstone.app/install put entering the pairing code before choosing what an agent may see. solstone.app/install and llms.txt name the own-domain route instead of a tunnel, and llms.txt adds the Claude directory listing, the ChatGPT plugin and Thunderbolt.
+- solstone.app/features lists ChatGPT, Thunderbolt and Grok Build under agents, and Edge beside Chrome, Firefox and Safari for the solstone extension.
 - eleven screens on solstone.app/features are retaken from the newest releases of the journal and the solstone extension: a person view, thinking, network, agent access, the journal's mark, the agent request record, the map, the year view, the import view, the day summary, and sites left out in the solstone extension.
 - the install page, the mac download page, and the windows journal download page no longer say your journal opens in your browser at the end of setup, or call its first page "home".
 - the watch capability on solstone.app/features no longer says Garmin works only with android phones, and the dashboard lock capability now includes iphone and ipad.

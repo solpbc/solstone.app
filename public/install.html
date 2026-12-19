@@ -380,7 +380,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                         <li>open your journal, then open <strong>agents</strong>. on a mac or on windows, choose <strong>open your journal</strong> in the journal app. on linux, <code>solstone journal open /app/agents</code> goes straight there.</li>
                         <li>choose <strong>connect an agent</strong>, pick your agent (and <strong>on the device running your journal</strong> if asked for a route), then copy or make a pairing code. the code works once and expires after 10 minutes.</li>
                         <li>add your journal to your agent with the line the agents app shows for it. on every computer, that line points your agent at <code>http://127.0.0.1:7659/mcp</code>.</li>
-                        <li>your browser opens your journal's page. choose what the agent may see, enter the code, and connect.</li>
+                        <li>your browser opens your journal's page. enter the code, choose what the agent may see, and connect.</li>
                     </ol>
                     <p>with <strong>Claude Code</strong>, the line is:</p>
                     <pre id="claude-mcp">claude mcp add --transport http journal "http://127.0.0.1:7659/mcp"</pre>
@@ -391,7 +391,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             <h3>on your wifi or VPN</h3>
             <p>turn it on in your journal's agents app. an agent pairs with a code from your journal, and it only works on the route it paired through.</p>
             <h3>from anywhere</h3>
-            <p>turn on solstone.me, an address for your journal that sol pbc runs, for $5 a year. or use a tunnel of your own: you never have to pay us.</p>
+            <p>turn on solstone.me, an address for your journal that sol pbc runs, for $5 a year. or use your own domain: you never have to pay us.</p>
             <p>your journal's agents app works with your own route or with solstone.me; solstone.me is the address, and the agents app is where you manage what connects.</p>
             <nav class="references" aria-label="more about solstone.me"><a href="https://services.solstone.app/solstone-me">how solstone.me works</a></nav>
             <p class="more"><a class="btn-text" href="/integrate">the full reference for connecting an agent or building on your journal →</a></p>

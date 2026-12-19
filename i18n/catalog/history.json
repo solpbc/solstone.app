@@ -55563,6 +55563,189 @@
       "selector": null
     },
     {
+      "id": "site.llmstxt.agentsconnecttoajournalfromthe.v3",
+      "resource": "m736974652e6c6c6d737478742e6167656e7473636f6e6e656374746f616a6f75726e616c66726f6d7468652e7633",
+      "namespace": "site.llmstxt.agentsconnecttoajournalfromthe",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot1",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot2",
+          "kind": "mark-word",
+          "value": "HTTP"
+        },
+        {
+          "name": "slot3",
+          "kind": "url",
+          "value": "http://127.0.0.1:7659/mcp"
+        },
+        {
+          "name": "slot4",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot5",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot6",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot7",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot8",
+          "kind": "command",
+          "value": "`solstone journal open /app/agents`"
+        },
+        {
+          "name": "slot9",
+          "kind": "command",
+          "value": "`solstone mcp`"
+        },
+        {
+          "name": "slot10",
+          "kind": "command",
+          "value": "`solstone mcp --json`"
+        },
+        {
+          "name": "slot11",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot12",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot13",
+          "kind": "command",
+          "value": "`claude mcp add --transport http journal \"http://127.0.0.1:7659/mcp\"`"
+        },
+        {
+          "name": "slot14",
+          "kind": "command",
+          "value": "`/mcp`"
+        },
+        {
+          "name": "slot15",
+          "kind": "mark-word",
+          "value": "windows"
+        },
+        {
+          "name": "slot16",
+          "kind": "mark-word",
+          "value": "linux"
+        },
+        {
+          "name": "slot17",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot18",
+          "kind": "mark-word",
+          "value": "Claude Code"
+        },
+        {
+          "name": "slot19",
+          "kind": "mark-word",
+          "value": "Codex"
+        },
+        {
+          "name": "slot20",
+          "kind": "mark-word",
+          "value": "Gemini CLI"
+        },
+        {
+          "name": "slot21",
+          "kind": "command",
+          "value": "`~/.agents/skills`"
+        },
+        {
+          "name": "slot22",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot23",
+          "kind": "mark-word",
+          "value": "VPN"
+        },
+        {
+          "name": "slot24",
+          "kind": "mark-word",
+          "value": "solstone.me"
+        },
+        {
+          "name": "slot25",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot26",
+          "kind": "url",
+          "value": "https://services.solstone.app/solstone-me"
+        },
+        {
+          "name": "slot27",
+          "kind": "mark-word",
+          "value": "MCP"
+        },
+        {
+          "name": "slot28",
+          "kind": "mark-word",
+          "value": "Claude"
+        },
+        {
+          "name": "slot29",
+          "kind": "url",
+          "value": "https://claude.ai/directory/connectors/solstone"
+        },
+        {
+          "name": "slot30",
+          "kind": "command",
+          "value": "/mcp"
+        },
+        {
+          "name": "slot31",
+          "kind": "mark-word",
+          "value": "ChatGPT"
+        },
+        {
+          "name": "slot32",
+          "kind": "mark-word",
+          "value": "chatgpt.com"
+        },
+        {
+          "name": "slot33",
+          "kind": "mark-word",
+          "value": "Thunderbolt"
+        },
+        {
+          "name": "slot34",
+          "kind": "mark-word",
+          "value": "app.thunderbolt.io"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone",
       "resource": "m736974652e6c6c6d737478742e616970726f7669646572736874747073676974687562636f6d736f6c706263736f6c73746f6e65",
       "namespace": "site.llmstxt",
@@ -64471,6 +64654,49 @@
           "name": "slot-2",
           "kind": "mark-word",
           "value": "solstone.me"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.pageintegrate.addacustomconnectorinclaudes.v2",
+      "resource": "m736974652e70616765696e746567726174652e61646461637573746f6d636f6e6e6563746f72696e636c61756465732e7632",
+      "namespace": "site.pageintegrate.addacustomconnectorinclaudes",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone.me"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<a href=\"https://claude.ai/directory/connectors/solstone\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "Claude"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "</a>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "/mcp"
         }
       ],
       "selector": null

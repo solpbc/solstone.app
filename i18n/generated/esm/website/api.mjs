@@ -9624,6 +9624,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.llmstxt.agentsconnecttoajournalfromthe.v3": {
+    resourceKey: "m736974652e6c6c6d737478742e6167656e7473636f6e6e656374746f616a6f75726e616c66726f6d7468652e7633",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone": {
     resourceKey: "m736974652e6c6c6d737478742e616970726f7669646572736874747073676974687562636f6d736f6c706263736f6c73746f6e65",
     formatIntent: "text",
@@ -12812,6 +12818,12 @@ const MESSAGES = {
   },
   "site.pageintegrate.addacustomconnectorinclaudes": {
     resourceKey: "m736974652e70616765696e746567726174652e61646461637573746f6d636f6e6e6563746f72696e636c6175646573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pageintegrate.addacustomconnectorinclaudes.v2": {
+    resourceKey: "m736974652e70616765696e746567726174652e61646461637573746f6d636f6e6e6563746f72696e636c61756465732e7632",
     formatIntent: "text",
     arguments: [
     ],

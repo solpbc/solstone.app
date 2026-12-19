@@ -181,14 +181,14 @@
                                     <tr><td>Claude Code</td><td data-label="add it"><code>claude mcp add --transport http journal &lt;address&gt;</code></td><td data-label="then sign in">type <code>/mcp</code>, choose journal</td></tr>
                                     <tr><td>Codex</td><td data-label="add it"><code>codex mcp add journal --url &lt;address&gt;</code></td><td data-label="then sign in"><code>codex mcp login journal</code></td></tr>
                                     <tr><td>Gemini CLI</td><td data-label="add it"><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td data-label="then sign in"><code>/mcp auth journal</code></td></tr>
-                                    <tr><td>Claude on the web</td><td data-label="add it">add a custom connector in Claude's settings, with your solstone.me or own-domain address</td><td data-label="then sign in">connect it from there</td></tr>
+                                    <tr><td>Claude on the web</td><td data-label="add it">with solstone.me, open the verified solstone listing in <a href="https://claude.ai/directory/connectors/solstone">Claude's connector directory</a>, or add your solstone.me or own-domain /mcp address as a custom connector in Claude's settings</td><td data-label="then sign in">connect it from there</td></tr>
                                     <tr><td>ChatGPT</td><td data-label="add it">on chatgpt.com, open Plugins, find solstone and choose Set up solstone. give the setup a name and a description, then enter the 8 characters of your solstone.me address</td><td data-label="then sign in">choose Continue</td></tr>
                                     <tr><td>Thunderbolt</td><td data-label="add it">open Settings, Connections, +, MCP server with your local, solstone.me or own-domain address on desktop, or your solstone.me address on app.thunderbolt.io</td><td data-label="then sign in">click Test connection then Add &amp; Authorize (make the pairing code first)</td></tr>
                                     <tr><td>any other MCP client</td><td data-label="add it">add an HTTP server at the address</td><td data-label="then sign in">it should find the OAuth sign-in on its own</td></tr>
                                     </tbody>
                                 </table>
                             </li>
-                            <li><strong>approve it.</strong> your browser opens a page served by your journal. choose what the agent may see (next section), enter the code, and connect.</li>
+                            <li><strong>approve it.</strong> your browser opens a page served by your journal. enter the code, choose what the agent may see (next section), and connect.</li>
                         </ol>
                         <p class="small" style="margin-top:12px">on linux and windows (or in the journal app's admin terminal on a mac), run <code>solstone mcp</code> (or <code>solstone mcp --json</code>) to check whether the local route and pairing window are ready and print the local setup commands.</p>
                         <p class="small" style="margin-top:14px">in Thunderbolt desktop or on app.thunderbolt.io, you can also paste this under Settings, Connections, +, MCP server, Advanced (JSON), then click Import Servers and Authorize on the connection card (make the pairing code first):</p>

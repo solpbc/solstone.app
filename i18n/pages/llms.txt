@@ -4,7 +4,7 @@
 
 [[i18n:site.llmstxt.oniphoneandipadiosoripados]]
 
-[[i18n:site.llmstxt.agentsconnecttoajournalfromthe.v2]]
+[[i18n:site.llmstxt.agentsconnecttoajournalfromthe.v3]]
 
 [[i18n:site.llms.yourjournalholdstranscriptspeopleandprojects]]
 

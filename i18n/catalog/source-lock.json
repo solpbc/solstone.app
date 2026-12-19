@@ -129875,7 +129875,7 @@
     },
     {
       "id": "site.features.chromefirefoxsafari",
-      "source": "d8f3ea675511cdf7089723cd83283c2136bdc4dff0729c627e445e7f24682ad4",
+      "source": "3adcc70521caccdee095b6e4f17b96c3707fe3e24623ecbca9a9cf8ed1453029",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "88a6a7ff00a41680de9b308a1130e579589d3f50a7091ce9ab6873aeb8dc4be7",
       "locales": [
@@ -129937,7 +129937,7 @@
     },
     {
       "id": "site.features.claudeclaudecodecodexandgeminicli",
-      "source": "cc47673ac1b0bea4e27266ca71b66ba1b1502792e81180f0bec180406c7a2d44",
+      "source": "0258fb6737e06c9b6001d7a6d05737958aa17678de032665ea8908b4dfba705c",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "5243fc703e81999e5dba34b1c76085c60158e116c1ecd567ba3798e7cf019b88",
       "locales": [
@@ -172477,6 +172477,13 @@
       "locales": []
     },
     {
+      "id": "site.llmstxt.agentsconnecttoajournalfromthe.v3",
+      "source": "307a701d51a003e0110521528b5c2ff5f2cfeb5dfb19b2fe7565a0a983259ba3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "7b2041b1b59742ccac7f9f81195f3b0bbf5089dc0872186e398f8093deabb06d",
+      "locales": []
+    },
+    {
       "id": "site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone",
       "source": "5251ac55dd1eaeaddeab9616d4cd6383fcd9fea9456d100a0eaf08c53e934ffa",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -203411,7 +203418,7 @@
     },
     {
       "id": "site.pageinstall.turnonsolstonemeanaddressfor",
-      "source": "7201f79a0b2498e467d9153cd98d5f77d5f7b6e1121dc42e9f728181f2854079",
+      "source": "b4fabf0456eac3ef4f512069dccb1e9a6ff241a5cde80565daa327fffce303ac",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "885074155fd732fd2dcdd1e2b6b70849a568436d8882b7ca69b042aa84ba02b7",
       "locales": [
@@ -204155,7 +204162,7 @@
     },
     {
       "id": "site.pageinstall.yourbrowseropensyourjournalspage",
-      "source": "551ab979cd0e8142d456d99224cc782d16a1d03d23b642c0ec83f01bc16afc8f",
+      "source": "95574a286ac18ce0126f5fe2ce157b09281255768085ada6ef5331c9ee7750a2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -204524,6 +204531,13 @@
           "protected": "532e410a71e3108ee0cb2f65348ac61e11217f0bc97f2ed40d4702cad996c4af"
         }
       ]
+    },
+    {
+      "id": "site.pageintegrate.addacustomconnectorinclaudes.v2",
+      "source": "3e90983d6216ffa85048fc61f2449047be3488e7a7f64b39ddc6971ebb3f1bcc",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "91dd1f04f5b9d227c32b3d2d6bd2ee827dc4ad195bc712e8b9239a0d5e5bc714",
+      "locales": []
     },
     {
       "id": "site.pageintegrate.addanhttpserverattheaddress",
@@ -205209,7 +205223,7 @@
     },
     {
       "id": "site.pageintegrate.approveityourbrowseropensapage",
-      "source": "b0ada10b8870922b724ccc505745c4710f42bc0b2972c540f90768ab810f39e8",
+      "source": "37314fce4cfc7a82b63c01f415d08a0a0eaa773c7fcc339fa5e9d60428f09129",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "34692dfac7b34db20fa450f072cf4a99abe9484a15910e4e7714aac958e05c1e",
       "locales": [
