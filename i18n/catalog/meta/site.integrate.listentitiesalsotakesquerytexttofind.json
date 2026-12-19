@@ -1,0 +1,33 @@
+{
+  "description": "The list_entities query input on the integration guide.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 380,
+  "source_revision": "5ed581b30fdc62cbf37e8d9a26146e7b8687d8f0eef16b6d9e86acfcf3736533",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>list_entities</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>query</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>cursor</code>"
+    }
+  ]
+}

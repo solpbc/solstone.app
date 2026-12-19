@@ -9108,6 +9108,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.listentitiesalsotakesquerytexttofind": {
+    resourceKey: "m736974652e696e746567726174652e6c697374656e746974696573616c736f74616b6573717565727974657874746f66696e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.listthepeopleprojectsandotherentities": {
     resourceKey: "m736974652e696e746567726174652e6c69737474686570656f706c6570726f6a65637473616e646f74686572656e746974696573",
     formatIntent: "text",
@@ -9164,6 +9170,12 @@ const MESSAGES = {
   },
   "site.integrate.nonetheownerpicksthegranton": {
     resourceKey: "m736974652e696e746567726174652e6e6f6e657468656f776e65727069636b737468656772616e746f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.onaconnectionthatreadsyourwholejournaland": {
+    resourceKey: "m736974652e696e746567726174652e6f6e61636f6e6e656374696f6e746861747265616473796f757277686f6c656a6f75726e616c616e64",
     formatIntent: "text",
     arguments: [
     ],

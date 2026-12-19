@@ -52700,6 +52700,34 @@
       "selector": null
     },
     {
+      "id": "site.integrate.listentitiesalsotakesquerytexttofind",
+      "resource": "m736974652e696e746567726174652e6c697374656e746974696573616c736f74616b6573717565727974657874746f66696e64",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>list_entities</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>query</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>cursor</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.integrate.listthepeopleprojectsandotherentities",
       "resource": "m736974652e696e746567726174652e6c69737474686570656f706c6570726f6a65637473616e646f74686572656e746974696573",
       "namespace": "site.integrate",
@@ -53066,6 +53094,69 @@
           "name": "slot-1",
           "kind": "command",
           "value": "<code>tools/list</code>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.integrate.onaconnectionthatreadsyourwholejournaland",
+      "resource": "m736974652e696e746567726174652e6f6e61636f6e6e656374696f6e746861747265616473796f757277686f6c656a6f75726e616c616e64",
+      "namespace": "site.integrate",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<code>person</code>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "<code>search</code>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<code>list_activities</code>"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "<code>entity</code>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<code>speaker</code>"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "<code>entity_matches</code>"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "<code>list_transcripts</code>"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "<code>compact</code>"
+        },
+        {
+          "name": "slot-9",
+          "kind": "command",
+          "value": "<code>list_entities</code>"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "<code>query</code>"
         }
       ],
       "selector": null

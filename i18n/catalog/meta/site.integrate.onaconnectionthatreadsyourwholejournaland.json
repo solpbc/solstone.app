@@ -1,0 +1,68 @@
+{
+  "description": "Whole-journal alias matching on the integration guide.",
+  "context": "integrate.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 858,
+  "source_revision": "1b6cf87492a61065584f1c0a0d9d661c86d2b0101a6c219fee10bc7c1d85e9a7",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>person</code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "<code>search</code>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<code>list_activities</code>"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "<code>entity</code>"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "<code>speaker</code>"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "<code>entity_matches</code>"
+    },
+    {
+      "name": "slot-7",
+      "kind": "command",
+      "value": "<code>list_transcripts</code>"
+    },
+    {
+      "name": "slot-8",
+      "kind": "command",
+      "value": "<code>compact</code>"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "<code>list_entities</code>"
+    },
+    {
+      "name": "slot-10",
+      "kind": "command",
+      "value": "<code>query</code>"
+    }
+  ]
+}

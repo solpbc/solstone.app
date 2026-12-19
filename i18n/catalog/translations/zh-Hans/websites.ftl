@@ -4674,3 +4674,7 @@ site.releases.getitonconnectiq = 在 { $slot-1 } 获取 →
 site.releases.articlethesolstoneappforgarmin = 用于 { $slot-2 } 的 { $slot-1 } 应用 { $version }
 site.releases.seegarminwatchappreleasenotesongithub = 查看 { $slot-2 } 上的 { $slot-1 } 手表应用发布说明 →
 site.chrome.blog = 博客
+
+site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } 还接受 { $slot-2 }：在实体名称任意位置查找的文本，不区分大小写。它不能为空，去掉两端空格之前最长 256 字节。对读取你整个 journal 的连接，它也会在别名的任意位置查找。要读取下一页，传入 { $slot-3 }，并原样重复同一个 { $slot-2 }，两端的空格除外。
+
+site.integrate.onaconnectionthatreadsyourwholejournaland = 对于读取你整个 journal 且拥有实体权限的连接，智能体也可以通过为某个人或其他实体保存的别名找到它。在这些输入中，别名必须完整匹配：{ $slot-2 }、{ $slot-7 } 和 { $slot-3 } 的 { $slot-1 }，{ $slot-3 } 的 { $slot-4 }，以及 { $slot-5 }（你自己的别名在这里也有效）。只有 { $slot-9 } 的 { $slot-10 } 还能匹配别名的一部分。词语为普通文本、且恰好是某个别名的搜索，会把该实体连同结果一起放在 { $slot-6 } 中返回，除非它带有日期、把 { $slot-8 } 设为 true，或限定了不含实体的类型。搜索仍然使用你给出的词语。{ $slot-1 } 和 { $slot-4 } 不会匹配你自己的别名，也不会匹配你已隐藏的实体的别名。只能读取部分分面的连接，或没有实体权限的连接，不会匹配别名。结果不会显示别名本身。
