@@ -1760,7 +1760,7 @@ site.features.bydefaultaheadsetmicrophoneisused = 默认只有在别的应用正
 
 site.features.calendarsstartoff = 日历一开始是关闭的{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Apple Journal、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每条记录或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Apple Journal、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
 
 site.features.checkingandleaving = 检查和离开
 
@@ -3039,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、�
 
 site.integrate.suggestions = 更正建议
 
-site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、glows、交易、原始交易明细、家庭、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会获得截图；有转写的连接，只有在你打开消息之后才会获得写下的聊天和电子邮件，并且只有在你打开包含音频之后才会获得音频片段。
+site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、glows、交易、原始交易明细、家、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得摘要，直到你添加原始交易明细。“全部”预设会让家、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会获得截图；有转写的连接，只有在你打开消息之后才会获得写下的聊天和电子邮件，并且只有在你打开包含音频之后才会获得音频片段。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = 当 { $slot-1 } 包含照片时，单独一周或日期范围的第一页还会在 { $slot-2 } 中按时间顺序列出整个跨度内的照片（最多 200 张），每张带有日期、已知时间、标题、引用和链接，不带描述。{ $slot-3 } 给出总数，{ $slot-4 } 表示实际数量超出列表容量，{ $slot-5 } 表示该计数不完整。调用 { $slot-6 } 时将 { $slot-7 } 设为照片且 { $slot-8 } 设为 true，即可读取超出列表的其余照片。
 
@@ -3053,11 +3053,11 @@ site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，�
 
 site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带身体或只带地点。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接，以及你的 journal 留着的身体数据，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
+site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glows、交易、家、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glows、交易、家庭、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
+site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glows、交易、家、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
 
-site.integrate.transcriptsscreentextorbody = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
+site.integrate.transcriptsscreentextorbody = 转写、消息、glows、交易、家、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 }（其中任意一天，{ $slot-2 } 或 { $slot-3 }；省略时为当前这一周）
 
@@ -4678,11 +4678,11 @@ site.chrome.blog = 博客
 site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } 还接受 { $slot-2 }：在实体名称任意位置查找的文本，不区分大小写。它不能为空，去掉两端空格之前最长 256 字节。对读取你整个 journal 的连接，它也会在别名的任意位置查找。要读取下一页，传入 { $slot-3 }，并原样重复同一个 { $slot-2 }，两端的空格除外。
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = 对于读取你整个 journal 且拥有实体权限的连接，智能体也可以通过为某个人或其他实体保存的别名找到它。在这些输入中，别名必须完整匹配：{ $slot-2 }、{ $slot-7 } 和 { $slot-3 } 的 { $slot-1 }，{ $slot-3 } 的 { $slot-4 }，以及 { $slot-5 }（你自己的别名在这里也有效）。只有 { $slot-9 } 的 { $slot-10 } 还能匹配别名的一部分。词语为普通文本、且恰好是某个别名的搜索，会把该实体连同结果一起放在 { $slot-6 } 中返回，除非它带有日期、把 { $slot-8 } 设为 true，或限定了不含实体的类型。搜索仍然使用你给出的词语。{ $slot-1 } 和 { $slot-4 } 不会匹配你自己的别名，也不会匹配你已隐藏的实体的别名。只能读取部分分面的连接，或没有实体权限的连接，不会匹配别名。结果不会显示别名本身。
-site.features.blueskybody = 连接一个或多个 Bluesky 或 Atmosphere 账号，收进公开帖子、回复、引用、转发、点赞和 Standard.site 文章。登录仅用于验证账号，不会请求发帖或更改账号上的任何内容，你的 journal 会直接从托管你账号的服务器读取。在保存任何内容之前，你可以选择收进哪些种类以及回溯多久；断开连接会保留 journal 中已有的内容。
+site.features.blueskybody = 连接一个或多个 Bluesky 或 Atmosphere 账户，收进公开帖子、回复、引用、转发、点赞和 Standard.site 文章。登录仅用于验证账户，不会请求发帖或更改账户上的任何内容，你的 journal 会直接从托管你账户的服务器读取。在保存任何内容之前，你可以选择收进哪些种类以及回溯多久；断开连接会保留 journal 中已有的内容。
 site.features.blueskyhead = 你的 Bluesky 和 Atmosphere 帖子
 site.features.languagesbody = 英语、拉丁美洲西班牙语、德语、意大利语、法语、泰语、印地语、泰卢固语、缅甸语和简体中文。各款应用、网站和浏览器扩展会跟随你设备或浏览器的语言；从 journal 应用、solstone 命令，或 windows、linux、iphone、ipad、android 上的 solstone 应用打开时，你的 journal 也会跟随该语言。在设置中，你可以选择除缅甸语之外的上述任一语言用于 journal 摘要；转写支持英语及多种欧洲语言。
 site.features.languageshead = 用你的语言使用 solstone
-site.features.lockbody = 为你的仪表盘设置 PIN 码，或在 mac、windows、android、iphone 和 ipad 上使用指纹、面容或密码解锁。这是为了防止有人拿起你的手机或坐到你的电脑前。你分享的内容仍会进入你的 journal，你的智能体也会继续工作。
+site.features.lockbody = 为你的仪表盘设置 PIN 码，或在 mac、windows、android、iphone 和 ipad 上使用指纹、面容或密码解锁。这是为了有人拿起你的手机或坐到你的电脑前的时候。你分享的内容仍会进入你的 journal，你的智能体也会继续工作。
 site.features.lockhead = 锁定你的仪表盘
 site.features.photosbody = 连接 mac、iphone 或 ipad 上的“照片”图库。应用会先仅读取照片信息，由你选择回溯多久，你的 journal 只会收进它从你的每一天里挑选出的照片。隐藏的照片绝不会被读取，你图库里的任何内容都不会改变。
 site.features.photoshead = 你的照片图库，无需全部复制
@@ -4694,12 +4694,12 @@ site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = 在 { $slot-1 } 上打开 Plugins，找到 { $slot-2 } 并选择 Set up { $slot-2 }。填写名称和描述，然后输入你 { $slot-3 } 地址中的 8 个字符
 site.integrate.chatgptauth = 选择 Continue
 site.integrate.glows = { $slot-1 }glows{ $slot-2 }：来自你的 glows 的口述文字、键入的想法和相机画面描述。不包含原始音频和相机画面。即使关闭了 glows，用到你 glows 的摘要和实体仍遵循各自的权限。
-site.integrate.home = { $slot-1 }家庭{ $slot-2 }包含来自 Home Assistant 的到达、离开、命名区域和家庭事件。只有在你勾选“家庭”并授予整个 journal 的访问权限时，智能体才能读取这些时刻。
-site.integrate.localmcpcli = 在 { $slot1 } 和 { $slot2 } 上（或在 mac 上 journal 应用的管理终端中），运行 { $slot3 }（或 { $slot4 }），检查本地连接途径和配对窗口是否就绪，并输出本地设置命令。
+site.integrate.home = { $slot-1 }家{ $slot-2 }包含来自 Home Assistant 的到达、离开、命名区域和家庭事件。只有在你勾选“家”并授予整个 journal 的访问权限时，智能体才能读取这些时刻。
+site.integrate.localmcpcli = 在 { $slot1 } 和 { $slot2 } 上（或在 mac 上 journal 应用的管理员终端中），运行 { $slot3 }（或 { $slot4 }），检查本机途径和配对窗口是否就绪，并输出本地设置命令。
 site.integrate.thunderbolt = { $slot-1 }
 site.integrate.thunderboltauth = 点按 Test connection，然后点按 Add { $slot-1 } Authorize（先生成配对码）
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = 智能体可以从同一台电脑经由 { $slot1 }（streamable { $slot2 }）连接 journal，在 mac、{ $slot4 } 和 { $slot5 } 上地址为 { $slot3 }。拥有者在 journal 的智能体应用里逐一配对。在 { $slot6 } 和 { $slot7 } 上，{ $slot8 } 会在 journal 所在的电脑上打开它，{ $slot9 }（或 { $slot10 }）可检查本地 { $slot27 } 和配对窗口是否就绪。在 mac 上或在 { $slot11 } 上，拥有者在 journal 应用里选择打开你的 journal，然后打开智能体。在那里：连接智能体，选定智能体，复制或生成配对码，然后把这个 journal 添加到智能体。对 { $slot12 } 来说，就是 { $slot13 }，然后从 { $slot14 } 验证身份。通过这个连接，智能体可以搜索并阅读 journal，也可以留下自己的笔记或留下等待拥有者接受的建议；它不能更改或删除任何其他内容。在 mac、{ $slot15 } 和 { $slot16 } 上，只要存在智能体文件夹，安装程序就会在 { $slot18 }、{ $slot19 }、{ $slot20 } 和 { $slot21 } 中安装 { $slot17 } skill；journal 启动时会刷新它，并为新配置的智能体添加它（如果已卸载或移除，则保持移除状态），以便本地智能体知道如何经由 { $slot22 } 连接。其他地方的智能体在拥有者开启后，可经由拥有者的 Wi-Fi 或 { $slot23 } 连上 journal，也可从任何地方经由 { $slot24 }（{ $slot25 } 运营的地址，{ $slot26 }）或拥有者自己的隧道连上。
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = 智能体可以从同一台电脑经由 { $slot1 }（streamable { $slot2 }）连接 journal，在 mac、{ $slot4 } 和 { $slot5 } 上地址为 { $slot3 }。拥有者在 journal 的智能体应用里逐一配对。在 { $slot6 } 和 { $slot7 } 上，{ $slot8 } 会在 journal 所在的电脑上打开它，{ $slot9 }（或 { $slot10 }）可检查本地 { $slot27 } 和配对窗口是否就绪。在 mac 上或在 { $slot11 } 上，拥有者在 journal 应用里选择打开你的 journal，然后打开智能体。在那里：连接智能体，选定智能体，复制或生成配对码，然后把这个 journal 添加到智能体。对 { $slot12 } 来说，就是 { $slot13 }，然后从 { $slot14 } 验证身份。通过这个连接，智能体可以搜索并阅读 journal，也可以留下自己的笔记或留下等待拥有者接受的建议；它不能更改或删除任何其他内容。在 mac、{ $slot15 } 和 { $slot16 } 上，只要存在智能体文件夹，安装程序就会在 { $slot18 }、{ $slot19 }、{ $slot20 } 和 { $slot21 } 中安装 { $slot17 } skill；journal 启动时会刷新它，并为新配置的智能体添加它（如果已卸载或移除，则保持移除状态），以便本地智能体知道如何经由 { $slot22 } 连接。其他地方的智能体在拥有者开启后，可经由拥有者的 Wi-Fi 或 { $slot23 } 连上 journal，也可从任何地方经由 { $slot24 }（{ $slot25 } 运营的地址，{ $slot26 }）或拥有者自己的域名连上。使用 { $slot24 } 时，{ $slot28 } 通过 { $slot28 } 连接器目录中已验证的 { $slot17 } 条目（{ $slot29 }）连接，或使用 { $slot30 } 地址作为自定义连接器连接；{ $slot31 } 通过 { $slot32 } 上的 { $slot17 } 插件连接。使用拥有者自己的域名时，{ $slot28 } 使用自定义连接器，{ $slot31 } 使用自定义 { $slot1 } 服务器。{ $slot33 } 在桌面端通过 { $slot1 } 使用本地地址、{ $slot24 } 地址或自有域名地址连接，或在 { $slot34 } 上使用 { $slot24 } 连接。
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = 智能体可以从同一台电脑经由 { $slot1 }（streamable { $slot2 }）连接 journal，在 mac、{ $slot4 } 和 { $slot5 } 上地址为 { $slot3 }。拥有者在 journal 的智能体应用里逐一配对。在 { $slot6 } 和 { $slot7 } 上，{ $slot8 } 会在 journal 所在的电脑上打开它，{ $slot9 }（或 { $slot10 }）可检查本地 { $slot27 } 和配对窗口是否就绪。在 mac 上或在 { $slot11 } 上，拥有者在 journal 应用里选择打开你的 journal，然后打开智能体。在那里：连接智能体，选定智能体，复制或生成配对码，然后把这个 journal 添加到智能体。对 { $slot12 } 来说，就是 { $slot13 }，然后从 { $slot14 } 验证身份。通过这个连接，智能体可以搜索并阅读 journal，也可以留下自己的笔记或留下等待拥有者接受的建议；它不能更改或删除任何其他内容。在 mac、{ $slot15 } 和 { $slot16 } 上，只要存在智能体文件夹，安装程序就会在 { $slot18 }、{ $slot19 }、{ $slot20 } 和 { $slot21 } 中安装 { $slot17 } skill；journal 启动时会刷新它，并为新配置的智能体添加它（如果已卸载或移除，则保持移除状态），以便本地智能体知道如何经由 { $slot22 } 连接。其他地方的智能体在拥有者开启后，可经由拥有者的无线局域网或 { $slot23 } 连上 journal，也可从任何地方经由 { $slot24 }（{ $slot25 } 运营的地址，{ $slot26 }）或拥有者自己的隧道连上。
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = 智能体可以从同一台电脑经由 { $slot1 }（streamable { $slot2 }）连接 journal，在 mac、{ $slot4 } 和 { $slot5 } 上地址为 { $slot3 }。拥有者在 journal 的智能体应用里逐一配对。在 { $slot6 } 和 { $slot7 } 上，{ $slot8 } 会在 journal 所在的电脑上打开它，{ $slot9 }（或 { $slot10 }）可检查本地 { $slot27 } 和配对窗口是否就绪。在 mac 上或在 { $slot11 } 上，拥有者在 journal 应用里选择打开你的 journal，然后打开智能体。在那里：连接智能体，选定智能体，复制或生成配对码，然后把这个 journal 添加到智能体。对 { $slot12 } 来说，就是 { $slot13 }，然后从 { $slot14 } 验证身份。通过这个连接，智能体可以搜索并阅读 journal，也可以留下自己的笔记或留下等待拥有者接受的建议；它不能更改或删除任何其他内容。在 mac、{ $slot15 } 和 { $slot16 } 上，只要存在智能体文件夹，安装程序就会在 { $slot18 }、{ $slot19 }、{ $slot20 } 和 { $slot21 } 中安装 { $slot17 } skill；journal 启动时会刷新它，并为新配置的智能体添加它（如果已卸载或移除，则保持移除状态），以便本地智能体知道如何经由 { $slot22 } 连接。其他地方的智能体在拥有者开启后，可经由拥有者的无线局域网或 { $slot23 } 连上 journal，也可从任何地方经由 { $slot24 }（{ $slot25 } 运营的地址，{ $slot26 }）或拥有者自己的域名连上。使用 { $slot24 } 时，{ $slot28 } 通过 { $slot28 } 连接器目录中已验证的 { $slot17 } 条目（{ $slot29 }）连接，或使用 { $slot30 } 地址作为自定义连接器连接；{ $slot31 } 通过 { $slot32 } 上的 { $slot17 } 插件连接。使用拥有者自己的域名时，{ $slot28 } 使用自定义连接器，{ $slot31 } 使用自定义 { $slot1 } 服务器。{ $slot33 } 在桌面端通过 { $slot1 } 使用本地地址、{ $slot24 } 地址或自有域名地址连接，或在 { $slot34 } 上使用 { $slot24 } 连接。
 site.llmstxt.blog = [博客]({ $slot-1 } 关于 { $slot-2 }、journal、各款应用及其工作原理的更新、操作指南和说明
 site.pagegallery.item28act1 = 打开流程图
 site.pagegallery.item28alt = 标题为“The rest is arithmetic”的米黄色流程图，丝带连向各项支出，并配有金色钱箱色带
@@ -4715,7 +4715,7 @@ site.pagegallery.item29hook = 以滚动七天窗口呈现威廉的一年：肖�
 site.pagegallery.item29title = 鲜活细胞
 site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = 任何支持 { $slot1 } 的智能体，都可以从同一台电脑连接到你的 journal。通过这个连接，你的智能体可以搜索并阅读你的 journal，也可以留下自己的笔记，或留下等待你接受的建议。它不能更改或删除任何其他内容。
 site.pageinstall.chooseconnectanagentthenonthis.v2 = 选择 { $slot1 }连接智能体{ $slot2 }，选定你的智能体（如果系统询问连接途径，选择 { $slot3 }在运行你 journal 的设备上{ $slot4 }），然后复制或生成配对码。该配对码仅限使用一次，10 分钟后过期。
-site.pageinstall.codingagentskill.v2 = { $slot1 }编程智能体 skill：{ $slot2 }在 mac、{ $slot3 } 和 { $slot4 } 上，只要存在智能体文件夹，安装程序就会在 { $slot6 }、{ $slot7 }、{ $slot8 } 和 { $slot9 } 中安装 { $slot5 } skill。journal 启动时会刷新它，并为新配置的智能体添加它；如果你将其卸载或移除，它就会保持移除状态。该 skill 会引导你的智能体在智能体视图中经你批准后通过 { $slot10 } 连接。在 { $slot11 } 和 { $slot12 } 上（或在 mac 上 journal 应用的管理终端中），运行 { $slot13 } 可检查本地 { $slot14 } 是否就绪并输出本地设置命令，或运行 { $slot15 } 查看已安装的 skill。
+site.pageinstall.codingagentskill.v2 = { $slot1 }编程智能体 skill：{ $slot2 }在 mac、{ $slot3 } 和 { $slot4 } 上，只要存在智能体文件夹，安装程序就会在 { $slot6 }、{ $slot7 }、{ $slot8 } 和 { $slot9 } 中安装 { $slot5 } skill。journal 启动时会刷新它，并为新配置的智能体添加它；如果你将其卸载或移除，它就会保持移除状态。该 skill 会引导你的智能体在智能体视图中经你批准后通过 { $slot10 } 连接。在 { $slot11 } 和 { $slot12 } 上（或在 mac 上 journal 应用的管理员终端中），运行 { $slot13 } 可检查本地 { $slot14 } 是否就绪并输出本地设置命令，或运行 { $slot15 } 查看已安装的 skill。
 site.pageinstall.onamacoronwindowswith.v2 = 使用 { $slot1 }{ $slot2 }{ $slot3 } 时，这一行是：
 site.pageintegrate.addacustomconnectorinclaudes.v2 = 使用 { $slot-1 } 时，在 { $slot-3 }{ $slot-4 } 的连接器目录{ $slot-5 }中打开已验证的 { $slot-2 } 条目，或在 { $slot-4 } 的设置中将你的 { $slot-1 } 或自有域名 { $slot-6 } 地址添加为自定义连接器
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **编程智能体 skill：** 在 mac、{ $slot1 } 和 { $slot2 } 上，只要存在智能体文件夹，安装程序就会在 { $slot4 }、{ $slot5 }、{ $slot6 } 和 { $slot7 } 中安装 { $slot3 } skill；journal 启动时会刷新它，并为新配置的智能体添加它，如果你将其卸载或移除，它就会保持移除状态。该 skill 会引导智能体通过本地 { $slot8 }（{ $slot9 }）连接。在 { $slot10 } 和 { $slot11 } 上，运行 { $slot12 }（或 { $slot13 }）检查就绪状态和本地设置命令；在 mac 上，调用 { $slot14 }。
