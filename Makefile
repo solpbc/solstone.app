@@ -1,4 +1,4 @@
-.PHONY: deploy dist render render-dev i18n-dev check check-layout dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
+.PHONY: deploy dist render render-dev i18n-dev check check-layout pseudo-locale dev install sitemap sunarc stamp brand sbis dayground publish-install-sh check-install-sh-served build-install-sh
 
 # `deploy` regenerates the sitemap first so <lastmod> can never drift from the
 # pages' real last-modified dates (see scripts/gen-sitemap.mjs).
@@ -32,6 +32,11 @@ check:
 BASE_URL ?= http://127.0.0.1:8787
 check-layout:
 	uv run --with playwright python3 scripts/check-layout.py --base-url "$(BASE_URL)"
+
+# Offline synthetic en-XA pseudo-locale sweep across both Workers plus real-browser
+# PNG overflow/error check (leaves i18n/generated/ and account/src/ untouched).
+pseudo-locale:
+	node scripts/pseudo-locale.mjs --strict
 
 dev: dist
 	wrangler dev
