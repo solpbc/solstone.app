@@ -303,6 +303,32 @@ describe('confidential processing: turning it on once on sale', () => {
     expect(await hashWithPepper(credential, testEnv)).toBe(before.token_hash);
   });
 
+  it('a second submit shows what the first one got, never "on" for a journal that is not', async () => {
+    const testEnv = onSaleEnv();
+    const account = await seedAccount({ testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+
+    // Waiting for a subscription.
+    expect(await (await confirm(testEnv, session)).text()).toContain('data-enable-state="needs-subscription"');
+    const waiting = await confirm(testEnv, session);
+    expect(waiting.status).toBe(200);
+    expect(await waiting.text()).toContain('data-enable-state="needs-subscription"');
+
+    // The wait ran out: the journal can no longer collect this answer.
+    await workerEnv.DB.prepare('UPDATE service_handoffs SET created_at = 0, expires_at = 1').run();
+    expect((await confirm(testEnv, session)).status).toBe(409);
+
+    // Refused because the subscription covers another journal, before and after the journal asks.
+    await paidSpp(account.accountId);
+    await confirm(testEnv, session, { nonce: '7'.repeat(52), instance: INSTANCE_A });
+    const limited = { nonce: '8'.repeat(52), instance: INSTANCE_B };
+    expect(await (await confirm(testEnv, session, limited)).text()).toContain('data-enable-state="journal-limit"');
+    expect(await (await confirm(testEnv, session, limited)).text()).toContain('data-enable-state="journal-limit"');
+    expect((await poll(testEnv, limited.nonce).then((r) => r.json())).state).toBe('journal_limit');
+    expect((await confirm(testEnv, session, limited)).status).toBe(409);
+    expect(await sppBindings(account.accountId)).toEqual([INSTANCE_A]);
+  });
+
   it('a turn-on left waiting when the sale is switched off gets the before-sale answer', async () => {
     const account = await seedAccount({ testEnv: onSaleEnv() });
     const session = await seedSession(account.accountId, { testEnv: onSaleEnv() });

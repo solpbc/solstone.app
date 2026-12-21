@@ -388,7 +388,7 @@ describe('/enable/spp', () => {
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
-    const sentinel = { state: 'sentinel', marker: 'pre-existing-spp-handoff' };
+    const sentinel = { state: 'approved', marker: 'pre-existing-spp-handoff' };
     await insertSppHandoff({ testEnv, accountId: account.accountId, nonce: VALID_NONCE, payload: sentinel });
 
     const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);

@@ -168,7 +168,7 @@ import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import { runSpbEraseJobs, runSpbLapseSweep } from './spb-sweep.js';
 import { runAccountDeletionCoordinator } from './deletion-coordinator.js';
 import { runSolstoneMeOrphanDnsSweep } from './solstone-me-dns-sweep.js';
-import { SPB_HOSTED_SERVICE } from './spb-entitlement.js';
+import { isSpbEntitledToServe, SPB_HOSTED_SERVICE } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE, isSppEntitledToServe } from './spp-entitlement.js';
 import { handleSppAccess, handleSppAuthorizePublic } from './spp-authorize.js';
 import { clearSessionCookie, getSessionToken, getValidSession, sessionCookie } from './session.js';
@@ -1382,7 +1382,7 @@ async function handleServicesCatalog(req, env, session) {
     getEntitlement(env.DB, { accountId: session.account_id, service: SME_HOSTED_SERVICE }),
   ]);
   const networkActive = entitlement?.status === 'active' || entitlement?.status === 'past_due';
-  const backupActive = spbEntitlement?.status === 'active' || spbEntitlement?.status === 'past_due';
+  const backupActive = isSpbEntitledToServe(spbEntitlement, Math.floor(now / 1000), env);
   const sppActive = isSppEntitledToServe(sppEntitlement, Math.floor(now / 1000), env);
   const smeActive = isSmeEntitledToServe(smeEntitlement, Math.floor(now / 1000), env);
   return html(renderServicesCatalog({

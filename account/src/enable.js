@@ -388,6 +388,9 @@ export async function handleEnableSplConfirm(req, env, ctx) {
   }
 
   const nowMs = Date.now();
+  // A used nonce already has its answer: refuse it before the binding or entitlement changes.
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spl' })) return splError(409);
   if (instance) {
     const bound = await upsertSplBinding(env.DB, { accountId: session.account_id, instanceId: instance, nowMs });
     // This journal is already held by another active sign-in: nothing is bound, granted or pushed.
@@ -407,7 +410,6 @@ export async function handleEnableSplConfirm(req, env, ctx) {
         state: 'awaiting_subscription',
         subscribe_url: `${new URL(req.url).origin}/private-network`,
       };
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const inserted = await insertServiceHandoff(env.DB, {
@@ -563,8 +565,9 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const tokenHash = await hashWithPepper(brokerToken, env);
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
   // Read the same standing reconciliation will write, without changing anything
-  // for a losing submit or a refused cross-account binding.
-  const entitled = !!paidSignalFromRow(entitlement)
+  // for a losing submit or a refused cross-account binding. A paid row counts only while the
+  // broker would serve it, so the handoff never says approved for a journal it will refuse.
+  const entitled = (!!paidSignalFromRow(entitlement) && isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env))
     || (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
   const origin = new URL(req.url).origin;
   const enrollment = await env.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
@@ -766,7 +769,7 @@ async function resolveSpbRestore({ env, accountId, nowMs }) {
   }
 
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
-  if (!isSpbEntitled(entitlement)) return { kind: 'needs_subscription', candidate: recoverable[0] };
+  if (!isSpbEntitledToServe(entitlement, Math.floor(Date.now() / 1000), env)) return { kind: 'needs_subscription', candidate: recoverable[0] };
   return { kind: 'consent', candidates: recoverable };
 }
 
@@ -988,8 +991,9 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   // A second submit of the same turn-on (a double click, a resubmitted form) changes nothing: the
   // first one's answer is already waiting for the journal, and binding again would replace the
   // credential it carries.
-  const existing = await findServiceHandoffStatus(env.DB, { handoffHash: await hashServiceHandoffNonce(nonce, env), service: 'spp' });
-  if (existing) return existing.account_id === accountId ? noStoreHtml(renderEnableSppDone()) : sppError(409);
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  const existing = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spp' });
+  if (existing) return repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs });
 
   // Entitlement gate (read-only) paired with consent-locale HMAC verification so
   // an invalid or stale token never writes handoffs, audit rows, or bindings.
@@ -1089,6 +1093,26 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   await reconcileSppEntitlement(env, accountId, nowMs, ctx);
   await insertSppMintAudit(env.DB, { accountId, instanceId: instance, scope: 'inference', outcome: 'minted', nowMs });
   return noStoreHtml(renderEnableSppDone());
+}
+
+// The page for a turn-on that was already submitted: what the first submit's answer says now,
+// never "on" for a journal that is still waiting, was refused, or never collected its answer.
+async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs }) {
+  if (existing.account_id !== accountId) return sppError(409);
+  if (existing.consumed_at != null) {
+    // The journal has its answer. It is on only if that answer bound it.
+    return await accountHoldsServiceBinding(env.DB, 'spp', accountId, instance)
+      ? noStoreHtml(renderEnableSppDone())
+      : sppError(409);
+  }
+  const live = await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
+  if (!live) return sppError(409);
+  const { state } = JSON.parse(await decryptEmail(live.payload_encrypted, env));
+  if (state === 'approved') return noStoreHtml(renderEnableSppDone());
+  if (state === 'awaiting_subscription') return noStoreHtml(renderEnableSppNeedsSubscription());
+  if (state === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
+  if (state === 'early_access') return noStoreHtml(renderEnableSppApprovalRequired());
+  return sppError(409);
 }
 
 // Binds the journal to the sign-in and makes its credential. 'journal_limit' when a paid
@@ -1354,6 +1378,9 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
       proof.kind === 'supplied',
     );
   }
+  // A used nonce already has its answer: refuse it before the binding or entitlement changes.
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'sme' })) return smeError(409);
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,
@@ -1375,7 +1402,6 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
         state: 'needs_subscription',
         subscribe_url: `${new URL(req.url).origin}${SME_SERVICE_PATH}`,
       };
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
   let inserted;
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
@@ -1474,10 +1500,6 @@ function isRestoreIntent(value) {
 }
 
 function isSplEntitled(entitlement) {
-  return entitlement?.status === 'active' || entitlement?.status === 'past_due';
-}
-
-function isSpbEntitled(entitlement) {
   return entitlement?.status === 'active' || entitlement?.status === 'past_due';
 }
 

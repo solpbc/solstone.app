@@ -160,6 +160,20 @@ describe('/enable/spl', () => {
     }
   });
 
+  it('refuses a used nonce before anything is written', async () => {
+    const testEnv = makeTestEnv();
+    const account = await seedAccount({ testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+    await worker.fetch(confirmRequest({ cookie: session.cookie, extraForm: { instance: VALID_INSTANCE } }), testEnv);
+    await workerEnv.DB.prepare('DELETE FROM spl_bindings').run();
+
+    const again = await worker.fetch(confirmRequest({ cookie: session.cookie, extraForm: { instance: VALID_INSTANCE } }), testEnv);
+
+    expect(again.status).toBe(409);
+    const row = await workerEnv.DB.prepare('SELECT COUNT(*) AS n FROM spl_bindings').first();
+    expect(row.n).toBe(0);
+  });
+
   it('returns 503 and writes no consumable handoff when insert fails', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ testEnv });

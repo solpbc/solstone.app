@@ -305,6 +305,9 @@ describe('/enable/solstone-me', () => {
 
     expect(response.status).toBe(409);
     await expect(decryptedHandoff(VALID_NONCE, testEnv)).resolves.toEqual(sentinel);
+    // Refused before anything is written, not after.
+    await expect(rowCount('sme_bindings')).resolves.toBe(0);
+    await expect(entitlementRow(account.accountId)).resolves.toBeNull();
   });
 
   it('sends a signed-out confirm back through sign-in and writes nothing', async () => {

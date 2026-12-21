@@ -213,6 +213,26 @@ describe('/enable/backup', () => {
     expect(binding.lapsed_at).toBeNull();
   });
 
+  it('says approved for a past-due subscription only while the broker still serves it', async () => {
+    const testEnv = makeTestEnv();
+    for (const [email, nonce, instance, days, status] of [
+      ['past-due-inside@example.com', VALID_NONCE, VALID_INSTANCE, 13, 'approved'],
+      ['past-due-beyond@example.com', OTHER_NONCE, OTHER_INSTANCE, 15, 'needs_subscription'],
+    ]) {
+      const account = await seedAccount({ email, testEnv });
+      const session = await seedSession(account.accountId, { testEnv });
+      await seedEntitlement({
+        accountId: account.accountId,
+        service: SPB_SERVICE,
+        status: 'past_due',
+        currentPeriodEnd: Math.floor(Date.now() / 1000) - days * 86400,
+      });
+      await worker.fetch(confirmRequest({ cookie: session.cookie, nonce, extraForm: { instance } }), testEnv);
+      const payload = await decryptedHandoff(nonce, testEnv);
+      expect(payload.status).toBe(status);
+    }
+  });
+
   it('approves comped scouts through reconcileSpbEntitlement', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ testEnv });

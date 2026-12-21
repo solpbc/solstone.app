@@ -362,6 +362,27 @@ describe('/enable/backup?intent=restore-v2', () => {
     expect(await remainsLapsed.text()).toContain('encrypted backup is off');
   });
 
+  it('stops offering a restore once a past-due subscription is past the days the broker still serves', async () => {
+    const testEnv = makeTestEnv();
+    const account = await seedAccount({ email: 'restore-past-due@example.com', testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+    await seedSpbBinding({ accountId: account.accountId, instanceId: INSTANCE_A, createdAt: 1_000 });
+    installRestoreS3(testEnv, { [prefix(account.accountId, INSTANCE_A)]: objects('first') });
+    const open = async (nonce, daysPastDue) => {
+      await workerEnv.DB.prepare('DELETE FROM entitlements').run();
+      await seedEntitlement({
+        accountId: account.accountId,
+        service: SERVICE,
+        status: 'past_due',
+        currentPeriodEnd: Math.floor(Date.now() / 1000) - daysPastDue * 86400,
+      });
+      const response = await worker.fetch(new Request(restoreUrl({ nonce }), { headers: { Cookie: session.cookie } }), testEnv);
+      return response.text();
+    };
+    expect(await open(NONCE_A, 13)).toContain('restore from encrypted backup');
+    expect(await open(NONCE_B, 15)).toContain('encrypted backup is off');
+  });
+
   it('creates encrypted one-time approved, refused, and needs_subscription handoffs without secret leakage', async () => {
     const spy = installConsoleSpy();
     const testEnv = makeTestEnv();
