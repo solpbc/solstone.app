@@ -175,9 +175,8 @@ echo "  solstone/qr  (svg + cream/white png 512/1024/2048)"
 # each at its reference print size. Every file scales; the size is where a
 # print shop's uploader starts.
 #   vec  a true-vector PDF of the SVG, plus a PNG at 1024 dpi
-#   ren  an SVG with a filter (the app icon's glow): rendered to a 1024 dpi PNG,
-#        and the PDF wraps that PNG, because a PDF renderer rasterizes the filter
-#        at page resolution (72 dpi) and the ring edge pixelates
+#   ren  an SVG rendered to a 1024 dpi PNG, with the PDF wrapping that PNG (the
+#        app icon, whose files the stickers page describes as 2048 px)
 #   raw  a scan-verified 2048 px PNG master (the QR codes): copied, and the PDF
 #        wraps it; neither changes a pixel
 # Each PNG's pHYs says 1024 dpi, so an uploader opens it at its print size.

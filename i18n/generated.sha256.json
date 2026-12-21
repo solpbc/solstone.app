@@ -1676,7 +1676,7 @@
   "catalog/meta/site.brand.markwhite.json": "d4b77f17582c3d9928a0a9761a5230165836ba118066240fb4711980897288d4",
   "catalog/meta/site.brand.name.json": "998c8ef02dff3490afd568bb2c2da8e2e64fe57854bc7f3a03a6e0e7d407c4ca",
   "catalog/meta/site.brand.notsurejustasktheresa.json": "d2e13390b0897c4c414e1e64dcd6fe054ece45521a7efccb9a68aa9322346220",
-  "catalog/meta/site.brand.onelogoacrosstheecosystemthesolstone.json": "c7e1a4e3285dc68b7513ed3c46d8a52e42f0cc0749e0de83f76d2f1c8d10a8c9",
+  "catalog/meta/site.brand.onelogoacrosstheecosystemthesolstone.json": "32da80179669fc1a27952bc4ea02b30b157454bb7cc7526918243372c0479477",
   "catalog/meta/site.brand.oneparagraphsolstoneisapersonaljournalplatform.json": "ff352fbf8f1b670380dfb4b40e1b96d65b0eb321fa1cc987266b8ee3fecf0092",
   "catalog/meta/site.brand.onesentenceambientautomaticmemorysoyoucan.json": "86ce5fcd5467497cebecc3041cfb00a0bdafb91cd459d773be04c70292d63640",
   "catalog/meta/site.brand.orangeink.json": "8e209283874375ab4e0afc1e7092629c559109749b97b09aada626336009f42f",
@@ -1742,7 +1742,7 @@
   "catalog/meta/site.brand.usingthese.json": "4d7466a2b3e07ac646df326d4eca351e367a20b2081a5992d02847d9eed0e04b",
   "catalog/meta/site.brand.whitefordarkbackgrounds.json": "a6aa07b54a3bd078576d1a1d98446f1f0dccf6660e2a5843453fc7c51fffd27b",
   "catalog/meta/site.brand.whitefordarkbackgroundsgarments.json": "4a481903610a65351580ed341e033f4277780e5bcafcf959b9e6c23fc0168d91",
-  "catalog/meta/site.brand.windowslinuxtransparenttilecreamcenter.json": "88ae9dc63253a65a01fd1227ee02698e18b6ee4f322c8479efa3f84d483044b2",
+  "catalog/meta/site.brand.windowslinuxtransparenttilecreamcenter.json": "07d09eb8a0f203d7304a21161370a46cf5db68a6426ce59033d46cca8c6148b7",
   "catalog/meta/site.branddayground.abrowserdrawsthemidnightshoweras.json": "bc6d2a0b833bc6d07a71936af5bd1ef12f0e34248a4525fc4c9d33a9bd21b83d",
   "catalog/meta/site.branddayground.appearance.json": "c7f462675061e450a837305868e27a03d561795080321a80ef5413ef42e1b981",
   "catalog/meta/site.branddayground.dark.json": "dbcc53fd199d1f05b86addfd307e91caa6ed7146aefe8af334e62b6693fc41f2",
@@ -4020,8 +4020,8 @@
   "catalog/meta/site.worker.macbothjournal.json": "5cb6807ad2abe57bd3e4dff6060faded8e7246f2f6334dc4607983b53e0816ed",
   "catalog/meta/site.worker.mb.json": "2e768d3a0315e1cd8494e82d832abf09e32b200da4486814eae1d6b8c9fcdd7b",
   "catalog/meta/site.worker.sizelead.json": "902e00158525d1629edb8440950862dc183932aafed5224df49a85d80e51ac89",
-  "catalog/source-lock.json": "97a8f33148f9361d055137c218cff2538b2b45485a6b8f34fb7de10fbef262a2",
-  "catalog/source/en-US.ftl": "fac73a2da78f9a859e49c85dd7c99f9abe3cc8676da827e6f95e02ed28a2a11f",
+  "catalog/source-lock.json": "e0fbc64c2b9b791e810214c48018efbd3eb23950867656c5fd3e97d0d49b533f",
+  "catalog/source/en-US.ftl": "d7f0b6756fe462769388a077d16099f077eb800137822fa23224ca4ca7a7861a",
   "catalog/translations/de/portal-small.ftl": "7748d8c3b88c94d9492ba8791bedc6ca0f81cfc0d5284df8b9feb2a99fcb2b32",
   "catalog/translations/de/websites.ftl": "e0f04209ca9dfd8309bc92807212a553c04f6d653789b7d3a0ddccf48339d872",
   "catalog/translations/es-419/portal-small.ftl": "98712a39c4a0ff93bd01e815bf6b8ce552ad6d84456e1d72dd525e955ec7cb69",
@@ -4065,5 +4065,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "441d14e41597136b06439b7c4a9a28985c76d9ae941b6c100f85c43603117257",
-  "generated/esm/website/catalogs.mjs": "8bd3c4154d4df9e65e32ed890efe111055375fb917c4102fcd8e44800160520b"
+  "generated/esm/website/catalogs.mjs": "81b8dbf6daf3f0ca32c9b9e236df9711ebe374046c19565c2b531d82c6cca263"
 }

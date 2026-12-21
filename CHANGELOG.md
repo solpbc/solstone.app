@@ -22,6 +22,10 @@
 - the watch capability on solstone.app/features covers the apple watch, android watch and Garmin watch apps, and says each is built to be lightweight.
 - solstone.app/features lists three more things you can do: connect your iphone or ipad photo library, lock your dashboard, and share an experience with people you choose. the import, speaker, screenshot and agent capabilities cover what the newest releases added.
 
+### changed
+
+- the solstone app icon is now the logo on flat cream, and the transparent version has an open center. the downloads and the app icon sticker on solstone.app/brand, the icon on the mac download page, and the site's browser tab and home screen icons all use it.
+
 ### fixed
 
 - solstone.app/integrate links to the verified solstone listing in Claude's connector directory alongside the custom-connector option. both solstone.app/integrate and solstone.app/install put entering the pairing code before choosing what an agent may see. solstone.app/install and llms.txt name the own-domain route instead of a tunnel, and llms.txt adds the Claude directory listing, the ChatGPT plugin and Thunderbolt.
