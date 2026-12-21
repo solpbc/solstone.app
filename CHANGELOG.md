@@ -24,7 +24,7 @@
 
 ### changed
 
-- the solstone app icon is now the logo on flat cream, and the transparent version has an open center. the downloads and the app icon sticker on solstone.app/brand, the icon on the mac download page, and the site's browser tab and home screen icons all use it.
+- solstone.app now shows the solstone app icon as the logo on flat cream, and the transparent version has an open center. the downloads and the app icon sticker on solstone.app/brand, the icon on the mac download page, and the site's home screen icon all use it.
 
 ### fixed
 
