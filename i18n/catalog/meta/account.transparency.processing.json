@@ -1,0 +1,16 @@
+{
+  "description": "Transparency scope label for confidential processing mint audit entries.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "64634c47193d7e61a625a268a9b2785a561ac01f34796d8c6d54e94a51686c1a",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -29,7 +29,7 @@ const OPERATION_KEY = /^[A-Za-z0-9_-]{43}$/;
 export function supportSignInPrompt(path) {
   if (path === '/support') return t('account.support.signinwithyouremailseeyour');
   const id = supportIdFromPath(path);
-  return id ? `sign in with your email to see request #${id}. we'll email you a code.` : null;
+  return id ? t('account.support.signinwithyouremailseerequest', { id }) : null;
 }
 
 export async function handleSupportList(req, env) {

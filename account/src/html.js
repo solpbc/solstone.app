@@ -2428,6 +2428,37 @@ const transparencyNoticeKinds = () => ({ ack: t('account.transparency.confirmati
 const transparencyActors = () => ({ owner: t('account.transparency.you'), operator: 'sol pbc', service: t('account.transparency.solstoneservices') });
 // The refusals recorded against a sign-in; the others happen before the journal is identified.
 const transparencyRefusals = () => ({ refused_entitlement: t('account.portal.refusedservicewasnton'), refused_scope: t('account.portal.refusednotanallowedkindaccess') });
+const transparencyEntitlementStatuses = () => ({
+  active: t('account.transparency.active'),
+  past_due: t('account.transparency.pastdue'),
+  lapsed: t('account.transparency.lapsed'),
+  canceled: t('account.transparency.canceled'),
+});
+const transparencyScoutStatuses = () => ({
+  pending: t('account.transparency.pending'),
+  approved: t('account.transparency.approved'),
+  revoked: t('account.transparency.revoked3'),
+});
+const transparencyScoutActions = () => ({
+  apply: t('account.transparency.applied'),
+  approve: t('account.transparency.approved'),
+  revoke: t('account.transparency.revoked3'),
+  ack_data: t('account.portal.datatermsaccepted'),
+});
+const transparencyPdsHandleStates = () => ({
+  pending: t('account.transparency.pending'),
+  active: t('account.transparency.active'),
+  review: t('account.transparency.inreview'),
+  approved: t('account.transparency.approved'),
+  parked: t('account.transparency.parked'),
+  retiring: t('account.transparency.retiring'),
+  publishing: t('account.transparency.publishing'),
+});
+const transparencyMintScopes = () => ({
+  backup: t('account.transparency.backup'),
+  restore: t('account.transparency.restore'),
+  inference: t('account.transparency.processing'),
+});
 
 // The field a row leads with; a class not listed leads with its first field.
 const TRANSPARENCY_TITLE_FIELD = {
@@ -2569,6 +2600,30 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
     if (text === 'minted') return t('account.portal.given');
     if (text.startsWith('refused_')) return transparencyRefusals()[text] || t('account.transparency.refused');
     return text.replaceAll('_', ' ');
+  }
+  if (className === 'entitlements' && name === 'status') {
+    const statuses = transparencyEntitlementStatuses();
+    if (statuses[value]) return statuses[value];
+  }
+  if (className === 'scout_applications' && name === 'status') {
+    const statuses = transparencyScoutStatuses();
+    if (statuses[value]) return statuses[value];
+  }
+  if (className === 'scout_lifecycle_events' && (name === 'from_status' || name === 'to_status')) {
+    const statuses = transparencyScoutStatuses();
+    if (statuses[value]) return statuses[value];
+  }
+  if (className === 'scout_lifecycle_events' && name === 'action') {
+    const actions = transparencyScoutActions();
+    if (actions[value]) return actions[value];
+  }
+  if (className === 'pds_handles' && name === 'state') {
+    const states = transparencyPdsHandleStates();
+    if (states[value]) return states[value];
+  }
+  if ((className === 'spb_mint_audit' || className === 'spp_mint_audit') && name === 'scope') {
+    const scopes = transparencyMintScopes();
+    if (scopes[value]) return scopes[value];
   }
   if (className === 'spb_erasures' && name === 'method') {
     if (value === 'passkey' || value === 'recovery_key' || value === 'lapse') return backupProofMethodLabel(value);
@@ -3084,7 +3139,7 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
   const status = document.getElementById('deletion-passkey-status');
   const purpose = button.dataset.purpose;
   try {
-    const start = await fetch('/account/delete/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose})});
+    const start = await fetch(${JSON.stringify(appendExplicitLang('/account/delete/proof/passkey/start'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose})});
     const startBody = await start.json().catch(() => ({}));
     if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.deletion.passkeyproofcouldnotstart', "'")}; return; }
     const options = startBody.options;
@@ -3093,7 +3148,7 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
     const credential = await navigator.credentials.get({publicKey:options});
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
-    const finish = await fetch('/account/delete/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose,response})});
+    const finish = await fetch(${JSON.stringify(appendExplicitLang('/account/delete/proof/passkey/finish'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose,response})});
     const finishBody = await finish.json().catch(() => ({}));
     if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.deletion.passkeyproofcouldnotbeverified', "'")}; return; }
     status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
@@ -3108,7 +3163,7 @@ function exportPasskeyScript() {
 document.querySelectorAll('[data-export-passkey]').forEach((button) => button.addEventListener('click', async () => {
   const status = document.getElementById('export-passkey-status');
   try {
-    const start = await fetch('/account/export/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
+    const start = await fetch(${JSON.stringify(appendExplicitLang('/account/export/proof/passkey/start'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
     const startBody = await start.json().catch(() => ({}));
     if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.export.passkeyverificationcouldntstart', "'")}; return; }
     const options = startBody.options;
@@ -3117,7 +3172,7 @@ document.querySelectorAll('[data-export-passkey]').forEach((button) => button.ad
     const credential = await navigator.credentials.get({publicKey:options});
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
-    const finish = await fetch('/account/export/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
+    const finish = await fetch(${JSON.stringify(appendExplicitLang('/account/export/proof/passkey/finish'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
     const finishBody = await finish.json().catch(() => ({}));
     if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.ownerexport.passkeycouldntbeverified', "'")}; return; }
     status.textContent = ${scriptText('account.portal.passkeyproofverified', "'")};
@@ -3198,7 +3253,7 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
   const status = document.getElementById('credential-change-passkey-status');
   const next = button.dataset.next;
   try {
-    const start = await fetch('/account/credential-change/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
+    const start = await fetch(${JSON.stringify(appendExplicitLang('/account/credential-change/proof/passkey/start'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
     const startBody = await start.json().catch(() => ({}));
     if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.credentialchange.passkeyverificationcouldnotstart', "'")}; return; }
     const options = startBody.options;
@@ -3207,7 +3262,7 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
     const credential = await navigator.credentials.get({publicKey:options});
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
-    const finish = await fetch('/account/credential-change/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
+    const finish = await fetch(${JSON.stringify(appendExplicitLang('/account/credential-change/proof/passkey/finish'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
     const finishBody = await finish.json().catch(() => ({}));
     if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; return; }
     if (finishBody.ready) { window.location.href = next; return; }

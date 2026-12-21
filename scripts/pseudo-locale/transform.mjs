@@ -118,7 +118,7 @@ function ftlStringLiteral(value) {
   return `{ "${escaped}" }`;
 }
 
-function serializeExpr(expr) {
+function serializeExpr(expr, transformed = false, opts = {}) {
   switch (expr.type) {
     case 'var':
       return `{ $${expr.name} }`;
@@ -150,7 +150,7 @@ function serializeExpr(expr) {
       const variants = expr.variants.map((variant, idx) => {
         const star = idx === expr.star ? '*' : '';
         const key = variant.key.value;
-        const body = serializePattern(variant.value, true);
+        const body = serializePattern(variant.value, transformed, opts);
         return `    ${star}[${key}] ${body}`;
       });
       return `{ ${selector} ->\n${variants.join('\n')}\n}`;
@@ -227,55 +227,6 @@ function serializePattern(pattern, transformed = false, opts = {}) {
 
 function escapeRegExp(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-}
-
-function stripMarkdownMarkup(text) {
-  return text
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/\*\*([^*]+)\*\*/g, '$1')
-    .replace(/\*([^*\n]+)\*/g, '$1');
-}
-
-// Build exact full-message regex matchers for risk=legal / risk=statutory messages.
-// Unlike adding raw text fragments to a global allowlist, whole-message regexes
-// cannot accidentally swallow short UI words like "your", "month", "cancel", or "you".
-function compileLegalRegexes(pattern, meta, { isTerms = false } = {}) {
-  const parts = Array.isArray(pattern) ? pattern : [pattern];
-  const slots = new Map((meta?.protected_slots || []).map((s) => [s.name, s.value]));
-  let full = '';
-  for (const part of parts) {
-    if (typeof part === 'string') {
-      full += part;
-    } else if (part && typeof part === 'object') {
-      if (part.type === 'var') {
-        const val = slots.get(part.name);
-        if (typeof val === 'string') {
-          full += val.startsWith('<') ? '\u0000' : val;
-        } else {
-          full += '\u0001';
-        }
-      } else if (part.type === 'str') {
-        full += part.value;
-      }
-    }
-  }
-  const regexes = [];
-  // Split at HTML tag boundaries (\u0000) so inline <strong>/<a> links match clause-by-clause.
-  const segments = full.split('\u0000');
-  for (const rawSeg of segments) {
-    const cleaned = decodeHtmlEntities(isTerms ? stripMarkdownMarkup(rawSeg) : rawSeg).trim();
-    if (!cleaned || !/[A-Za-z]{2,}/.test(cleaned)) continue;
-    // Skip very short non-terms fragments so ordinary UI words are never swallowed.
-    if (!isTerms && cleaned.replace(/[\u0001\s]/g, '').length < 18) continue;
-    const body = cleaned
-      .split('\u0001')
-      .map((chunk) => escapeRegExp(chunk).replace(/\s+/g, '\\s+'))
-      .join('[^\\n]{0,80}');
-    const lead = /^[A-Za-z]/.test(cleaned) ? '(?<![A-Za-z])' : '';
-    const trail = /[A-Za-z]$/.test(cleaned) ? '(?![A-Za-z])' : '';
-    regexes.push(new RegExp(`${lead}${body}${trail}`, 'g'));
-  }
-  return regexes;
 }
 
 function collectStringLiterals(pattern, out) {
@@ -438,7 +389,6 @@ export const SURGICAL_ALLOWLIST_PHRASES = [
   'EXE',
   'AppImage',
   'ARM',
-  'arm',
   'x86',
   'macOS',
   'iOS',
@@ -570,8 +520,8 @@ export function buildAllowlist(protectedLiterals, legalRegexes = [], extra = [])
 export function findUnbracketedDefects(text, allowlist) {
   const decoded = decodeHtmlEntities(text);
   const issues = [];
-  if (decoded.includes('[[i18n:')) {
-    issues.push({ kind: 'unrendered-token', sample: decoded.match(/\[\[i18n:[^\]]*\]\]/)?.[0] || '[[i18n:' });
+  if (/\[\[i18n(?:-attr)?:/.test(decoded)) {
+    issues.push({ kind: 'unrendered-token', sample: decoded.match(/\[\[i18n(?:-attr)?:[^\]]*\]\]/)?.[0] || '[[i18n:' });
   }
   const { balanced, unbracketed } = parseBracketedRuns(decoded);
   if (!balanced) {

@@ -244,7 +244,7 @@ describe('/enable/backup?intent=restore-v2', () => {
     const secondHash = (await bindingRow(account.accountId, INSTANCE_A)).token_hash;
 
     expect(first.status).toBe(200);
-    expect(second.status).toBe(503);
+    expect(second.status).toBe(409);
     expect(await handoffPayload(NONCE_A, testEnv)).toEqual(payload);
     expect(secondHash).toBe(firstHash);
     expect(await rowCount('spb_retired_tokens')).toBe(0);

@@ -187,9 +187,19 @@ export function escapeHtml(text) {
 }
 
 export function websiteTemplate(source, message = websiteText, activeLocale = defaultLocale) {
-  let rendered = source.replace(/\[\[i18n:([a-z0-9.-]+)\]\]/g, (_, id) => (
-    websiteTemplate(message(id), message, activeLocale)
-  ));
+  const resolveToken = (rawId, rawArgs) => {
+    if (!rawArgs) return websiteTemplate(message(rawId), message, activeLocale);
+    const values = Object.fromEntries(
+      rawArgs.split('|').filter(Boolean).map((pair) => {
+        const eq = pair.indexOf('=');
+        return eq === -1 ? [pair, ''] : [pair.slice(0, eq), pair.slice(eq + 1)];
+      }),
+    );
+    return websiteTemplate(message(rawId, values), message, activeLocale);
+  };
+  let rendered = source
+    .replace(/\[\[i18n-attr:([a-z0-9.-]+)(?:\|([^\]]+))?\]\]/g, (_, id, args) => escapeHtml(resolveToken(id, args)))
+    .replace(/\[\[i18n:([a-z0-9.-]+)(?:\|([^\]]+))?\]\]/g, (_, id, args) => resolveToken(id, args));
   if (activeLocale !== SOURCE_LOCALE) {
     if (rendered.includes('<html lang="en">')) {
       rendered = rendered.replace('<html lang="en">', `<html lang="${escapeHtml(activeLocale)}">`);

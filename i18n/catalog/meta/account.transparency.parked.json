@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a parked handle.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "25515d549974871c560257746303aaccfcc16fa6b75fd01ed3e3baa4cd1af4bf",
+  "risk": "routine",
+  "auto_merge": true
+}

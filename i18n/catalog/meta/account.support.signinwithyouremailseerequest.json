@@ -1,0 +1,21 @@
+{
+  "description": "Sign-in prompt when following a direct link to a specific support request.",
+  "context": "support.js: supportSignInPrompt",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 140,
+  "source_revision": "5274739ea52964a69085afaac7fbfc4307cc3ec38dfa142de3cf42020dd779f8",
+  "risk": "routine",
+  "auto_merge": true
+}

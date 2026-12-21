@@ -5,3 +5,5 @@ node_modules/
 **/.dev.vars
 scripts/.brand-venv/
 dist/
+__pycache__/
+*.pyc

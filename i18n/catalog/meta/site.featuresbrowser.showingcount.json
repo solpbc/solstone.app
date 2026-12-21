@@ -1,0 +1,21 @@
+{
+  "description": "Capability list count line when showing multiple capabilities.",
+  "context": "i18n/pages/features.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [
+    {
+      "name": "count",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "ac79b15668b0206c787ba8b211ba6d2448b0875fb756e9c30860fc83c31dee37",
+  "risk": "routine",
+  "auto_merge": true
+}

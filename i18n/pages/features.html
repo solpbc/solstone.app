@@ -191,7 +191,7 @@
                         <button class="chip" type="button" data-chip="devices" aria-pressed="false">[[i18n:site.features.yourdevices]]</button>
                         <button class="chip" type="button" data-chip="check" aria-pressed="false">[[i18n:site.features.checkingandleaving]]</button>
                     </div>
-                    <p class="count" id="count" aria-live="polite"></p>
+                    <p class="count" id="count" aria-live="polite" data-showing-zero="[[i18n-attr:site.featuresbrowser.showingzero]]" data-showing-one="[[i18n-attr:site.featuresbrowser.showing1capability]]" data-showing-many="[[i18n-attr:site.featuresbrowser.showingcount|count=__COUNT__]]"></p>
 
                     <div class="group" data-group="remember">
                         <h2>[[i18n:site.features.remembering]]</h2>
@@ -331,10 +331,10 @@
       shown += any;
     });
     count.textContent = shown === 0
-      ? '[[i18n:site.featuresbrowser.showingzero]]'
+      ? (count.dataset.showingZero || '')
       : shown === 1
-        ? '[[i18n:site.featuresbrowser.showing1capability]]'
-        : '[[i18n:site.featuresbrowser.showingmany]]'.replace('__COUNT__', String(shown));
+        ? (count.dataset.showingOne || '')
+        : (count.dataset.showingMany || '').replace('__COUNT__', String(shown));
   }
   chips.forEach(function (b) {
     b.addEventListener('click', function () {

@@ -24,7 +24,10 @@ export function enrollJs() {
   var friendlyNameInput = document.getElementById('passkey-friendly-name');
   var errorEl = document.getElementById('passkey-enroll-error');
   if (typeof window.PublicKeyCredential !== 'function') {
-    if (addButton) addButton.hidden = true;
+    var card = addButton && addButton.closest ? addButton.closest('.card') : null;
+    if (card) card.hidden = true;
+    else if (addButton) addButton.hidden = true;
+    if (skipButton) skipButton.addEventListener('click', function () { location.href = ${homeUrl}; });
     return;
   }
   if (!addButton) return;

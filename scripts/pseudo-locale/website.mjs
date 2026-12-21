@@ -12,7 +12,7 @@ import {
 
 const EXPECTED_WEBSITE_STATIC_COUNT = 23; // 22 pages + 404.html
 const EXPECTED_RELEASE_STREAM_COUNT = 10;
-const EXPECTED_PERMALINK_503_COUNT = 7;
+const EXPECTED_PERMALINK_503_COUNT = 8;
 const EXPECTED_DYNAMIC_DOWNLOAD_COUNT = 7;
 
 const NON_LOCALIZED_FILES = [
@@ -79,13 +79,6 @@ export async function runWebsitePseudoLocale(repoRoot) {
     'tar.gz',
     'Ctrl',
     'Cmd',
-    'Option',
-    'Alt',
-    'Shift',
-    'Escape',
-    'Space',
-    'Enter',
-    'Tab',
     // Demo folder names shown in /features pre.listing (labels use site.features.listinginside).
     'chronicle',
     'agent-memory-56ef',
@@ -141,8 +134,25 @@ export async function runWebsitePseudoLocale(repoRoot) {
           'dayground.md', 'dayground.js', 'dayground.json', 'mark.svg',
           'phone', 'tablet', 'web', 'watch', 'day', 'evening', 'true', 'dark', 'before', 'dawn',
         ])
-      : allowlist;
+      : key === '/install'
+        ? buildAllowlist(transformed.protectedLiterals, [], [
+            ...allowlist.phrases,
+            'Option', 'Alt', 'Shift', 'Escape', 'Space', 'Enter', 'Tab',
+          ])
+        : allowlist;
     findings.push(...scanHtml(html, pageAllowlist, { skipPre: isCodeDoc, skipCode: isCodeDoc, route: `site:${key}` }));
+  }
+
+  // Self-assertion: verify per-text-node bracketing leaves Fluent { $count } arg outside ⟦...⟧.
+  const renderedCount = textFor(sourceLocale, 'site.featuresbrowser.showingcount', { count: 'FixtureArgProbe' });
+  const countOutside = renderedCount.replace(/⟦[^⟦⟧]*⟧/g, '');
+  if (!renderedCount.includes('⟦') || !countOutside.includes('FixtureArgProbe')) {
+    findings.push({
+      route: 'site:pre-interpolation-self-check',
+      surface: 'i18n',
+      kind: 'arg-swallowed-by-brackets',
+      sample: renderedCount,
+    });
   }
 
   // 2. All 10 /releases* routes (populated synthetic + empty/unavailable)
@@ -208,7 +218,7 @@ export async function runWebsitePseudoLocale(repoRoot) {
   };
   const realFetch = globalThis.fetch;
   try {
-    // Failing origin: verify all 7 download pages degrade cleanly AND all 7 503 permalinks localize.
+    // Failing origin: verify all 7 download pages degrade cleanly AND all 8 503 permalinks localize.
     globalThis.fetch = async () => {
       throw new Error('offline');
     };
@@ -217,6 +227,7 @@ export async function runWebsitePseudoLocale(repoRoot) {
       '/download/mac/latest',
       '/download/journal/latest',
       '/download/journal/windows/latest',
+      '/download/journal/windows/arm64/latest',
       '/download/windows/latest',
       '/download/android/latest',
       '/download/wear/latest',
@@ -318,6 +329,8 @@ export async function runWebsitePseudoLocale(repoRoot) {
     if (dynamicRoutes.length !== EXPECTED_DYNAMIC_DOWNLOAD_COUNT) {
       throw new Error(`Expected ${EXPECTED_DYNAMIC_DOWNLOAD_COUNT} dynamic download routes, got ${dynamicRoutes.length}`);
     }
+    var verifiedPermalink503Count = permalink503Routes.length;
+    var verifiedDynamicCount = dynamicRoutes.length;
   } finally {
     globalThis.fetch = realFetch;
   }
@@ -365,16 +378,12 @@ export async function runWebsitePseudoLocale(repoRoot) {
       ...transformed.stats,
       staticTemplates: renderedStatic.length,
       releaseStreams: releaseKeys.length,
-      permalink503Routes: permalink503RoutesCount(),
-      dynamicDownloads: EXPECTED_DYNAMIC_DOWNLOAD_COUNT,
+      permalink503Routes: verifiedPermalink503Count,
+      dynamicDownloads: verifiedDynamicCount,
       clientJsTemplates: clientJsRendered.length,
     },
     nonLocalizedStatus,
     findings,
     pages,
   };
-}
-
-function permalink503RoutesCount() {
-  return EXPECTED_PERMALINK_503_COUNT;
 }

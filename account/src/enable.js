@@ -655,7 +655,10 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
     const payload = approvedSpbPayload({
       env, origin: new URL(req.url).origin, accountId: session.account_id, candidate: selected, brokerToken,
     });
-    await insertSpbHandoff({ env, nonce, accountId: session.account_id, payload, nowMs, requireNew: true });
+    const inserted = await insertSpbHandoff({ env, nonce, accountId: session.account_id, payload, nowMs, requireNew: true });
+    if (!inserted.ok) {
+      return spbError(inserted.reason === 'duplicate' ? 409 : 503);
+    }
   } catch {
     return spbError(503);
   }
@@ -811,9 +814,11 @@ async function insertSpbHandoff({ env, nonce, accountId, payload, nowMs, require
     createdAt: nowMs,
     expiresAt: nowMs + HANDOFF_TTL_MS,
   });
-  if (!inserted.ok && (requireNew || inserted.reason !== 'duplicate')) {
-    throw new Error('could not create SPB handoff');
+  if (!inserted.ok) {
+    if (requireNew) return inserted;
+    if (inserted.reason !== 'duplicate') throw new Error('could not create SPB handoff');
   }
+  return { ok: true };
 }
 
 export async function handleHandoffSpb(req, env) {

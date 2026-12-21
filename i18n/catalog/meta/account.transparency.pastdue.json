@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a past-due service entitlement.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "1a2621da1dd080002461325fb85a5f424427ceff810bcb67628081bbeb2467d8",
+  "risk": "routine",
+  "auto_merge": true
+}

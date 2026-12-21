@@ -165,11 +165,17 @@ export function backupEraseJs() {
       }
       setBusy(true);
       try {
-        var start = await postJson('/services/backup/erase/start', {
-          instance_id: instanceId,
-          method: 'passkey',
-          ack_sole_copy: true,
-        });
+        var start;
+        try {
+          start = await postJson('/services/backup/erase/start', {
+            instance_id: instanceId,
+            method: 'passkey',
+            ack_sole_copy: true,
+          });
+        } catch (_) {
+          showError(MSG.erasureUnavailable);
+          return;
+        }
         if (!start.ok || !start.body || !start.body.options) {
           showError(mapServerError(start.status, start.body, 'passkey'));
           return;

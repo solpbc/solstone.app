@@ -6630,6 +6630,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.featuresbrowser.showingcount": {
+    resourceKey: "m736974652e666561747572657362726f777365722e73686f77696e67636f756e74",
+    formatIntent: "text",
+    arguments: [
+      { name: "count", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "site.featuresbrowser.showingmany": {
     resourceKey: "m736974652e666561747572657362726f777365722e73686f77696e676d616e79",
     formatIntent: "text",

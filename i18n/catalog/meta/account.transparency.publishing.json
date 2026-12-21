@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a handle being published.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "d4c6e314e34177b0d1bd5db635c2752943f42d3206544d1a53f40d2722627787",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,6 +1,7 @@
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { registerHooks } from 'node:module';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   buildAllowlist,
   buildCatalogModuleSource,
@@ -9,7 +10,7 @@ import {
   transformCatalogFtl,
 } from './transform.mjs';
 
-const EXPECTED_SCENARIO_COUNT = 87;
+const EXPECTED_SCENARIO_COUNT = 109;
 
 export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}) {
   const accCatalogUrl = pathToFileURL(join(repoRoot, 'i18n/generated/esm/account/catalogs.mjs')).href;
@@ -22,9 +23,24 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
     globalThis.__solstonePseudoAccountHooked = true;
     globalThis.__solstonePseudoAccountSource = () => activeSource;
     registerHooks({
+      resolve(specifier, context, nextResolve) {
+        if (specifier === 'cloudflare:workers') {
+          return { url: 'cloudflare:workers', shortCircuit: true };
+        }
+        return nextResolve(specifier, context);
+      },
       load(url, context, nextLoad) {
         if (url === accCatalogUrl) {
           return { format: 'module', source: globalThis.__solstonePseudoAccountSource(), shortCircuit: true };
+        }
+        if (url === 'cloudflare:workers') {
+          return { format: 'module', source: 'export class WorkerEntrypoint {}', shortCircuit: true };
+        }
+        if (url.endsWith('.wasm')) {
+          return { format: 'module', source: 'export default {};', shortCircuit: true };
+        }
+        if (url.endsWith('.json') && url.startsWith('file://') && !context.importAttributes?.type) {
+          return { format: 'json', source: readFileSync(fileURLToPath(url), 'utf8'), shortCircuit: true };
         }
         return nextLoad(url, context);
       },
@@ -35,6 +51,7 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
 
   const htmlMod = await import(pathToFileURL(join(repoRoot, 'account/src/html.js')).href);
   const supportHtmlMod = await import(pathToFileURL(join(repoRoot, 'account/src/support-html.js')).href);
+  const supportMod = await import(pathToFileURL(join(repoRoot, 'account/src/support.js')).href);
   const emailMod = await import(pathToFileURL(join(repoRoot, 'account/src/email.js')).href);
   const inventoryMod = await import(pathToFileURL(join(repoRoot, 'account/src/owner-data-inventory.js')).href);
   const exportComposeMod = await import(pathToFileURL(join(repoRoot, 'account/src/owner-export-compose.js')).href);
@@ -107,8 +124,8 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   const menu = {
     email: 'fixture@example.invalid',
     initial: 'F',
-    lastSigninAt: Date.UTC(2026, 11, 19, 12, 0, 0),
-    nowMs: Date.UTC(2026, 11, 20, 12, 0, 0),
+    lastSignInAt: Date.UTC(2026, 11, 19, 12, 0, 0),
+    now: Date.UTC(2026, 11, 20, 12, 0, 0),
     csrf: 'fixture-csrf',
   };
   const baseDateSec = Math.floor(Date.UTC(2027, 5, 1, 0, 0, 0) / 1000);
@@ -127,7 +144,8 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
 
   // --- Public / signed-out views ---
   add('landing', htmlMod.renderLanding('fixture-site-key', 'fixture-csrf', {}), { captureKey: 'account:/' });
-  add('landing-signin-resume', htmlMod.renderLanding('fixture-site-key', 'fixture-csrf', { next: '/support', nextSig: 'sig123' }));
+  add('landing-signin-resume', htmlMod.renderLanding('fixture-site-key', 'fixture-csrf', { next: '/support', nextSig: 'sig123', subhead: supportMod.supportSignInPrompt('/support') }));
+  add('landing-support-detail', htmlMod.renderLanding('fixture-site-key', 'fixture-csrf', { next: '/support/fixture-req-1', nextSig: 'sig123', subhead: supportMod.supportSignInPrompt('/support/fixture-req-1') }));
   add('verify-normal', htmlMod.renderVerify({ email: 'fixture@example.invalid', csrf: 'fixture-csrf' }));
   add('verify-error', htmlMod.renderVerify({ email: 'fixture@example.invalid', error: htmlMod.verifyError(), csrf: 'fixture-csrf' }));
   add('verify-reclaim', htmlMod.renderVerify({ reclaim: true, email: 'fixture@example.invalid', csrf: 'fixture-csrf' }));
@@ -154,7 +172,7 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
     signedIn: true, welcome: true, menu, networkActive: true, backupActive: true, sppActive: true, smeOnSale: true, smeActive: true, sppOnSale: true, splRetired: true,
   }), { captureKey: 'account:/catalog-signedin' });
   add('catalog-signedin-decrypt-fail', htmlMod.renderServicesCatalog({
-    signedIn: true, menu: { ...menu, email: '', initial: '?' }, splRetired: true, sppOnSale: true, smeOnSale: true,
+    signedIn: true, menu: { ...menu, email: '', initial: '?', decryptOk: false }, splRetired: true, sppOnSale: true, smeOnSale: true,
   }));
   add('spl-signedin-retired-paid', htmlMod.renderServicesSpl({
     entitlement: { status: 'active', current_period_end: baseDateSec, source: 'stripe', cancel_at_period_end: 0 },
@@ -169,7 +187,7 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   add('spb-signedin-active', htmlMod.renderServicesSpb({
     entitlement: { status: 'active', current_period_end: baseDateSec, source: 'stripe', cancel_at_period_end: 0 },
     plan: samplePlan,
-    backups: [{ instance_id: instanceA, mark: 'afoot·unfixed', createdAt: nowMs - 86400000, bytes: 1024 * 1024 * 12, state: 'active' }],
+    backups: [{ instance_id: instanceA, mark: 'afoot·unfixed', first_enrolled_at: nowMs - 86400000, last_seen_at: nowMs - 3600000 }],
     receipts: [],
     csrf: 'fixture-csrf', menu,
   }), { captureKey: 'account:/services/backup' });
@@ -178,29 +196,33 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
     backups: [], receipts: [], listLoadError: true, restoreIntent: true, csrf: 'fixture-csrf', menu,
   }));
   add('backup-erase-none', htmlMod.renderBackupErasePage({
-    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, label: 'afoot·unfixed', createdAt: nowMs - 86400000 },
-    proofMode: 'none', billingNote: 'paidOne',
+    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, firstEnrolledAt: nowMs - 86400000, lastSeenAt: nowMs - 3600000 },
+    proofMode: 'none', entitlement: { status: 'active', source: 'stripe' }, startKnown: true,
   }), { captureKey: 'account:/services/backup/erase' });
   add('backup-erase-both', htmlMod.renderBackupErasePage({
-    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, label: 'afoot·unfixed', createdAt: nowMs - 86400000 },
-    proofMode: 'both', startedTime: '2026-12-01', billingNote: 'compOne',
+    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, firstEnrolledAt: nowMs - 86400000, lastSeenAt: nowMs - 3600000 },
+    proofMode: 'both', startedTime: '2026-12-01', entitlement: { status: 'active', source: 'comp' }, startKnown: true,
   }));
   add('backup-erase-passkey-only', htmlMod.renderBackupErasePage({
-    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, label: 'afoot·unfixed', createdAt: nowMs - 86400000 },
-    proofMode: 'passkeyOnly', startedTime: '', billingNote: 'lapsedOne',
+    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, firstEnrolledAt: nowMs - 86400000, lastSeenAt: nowMs - 3600000 },
+    proofMode: 'passkeyOnly', startedTime: '', entitlement: { status: 'lapsed', source: 'stripe' }, startKnown: false,
+  }));
+  add('backup-erase-key-only', htmlMod.renderBackupErasePage({
+    menu, csrf: 'fixture-csrf', backup: { instanceId: instanceA, firstEnrolledAt: nowMs - 86400000, lastSeenAt: nowMs - 3600000 },
+    proofMode: 'keyOnly', startedTime: '2026-12-01', entitlement: { status: 'active', source: 'stripe' }, startKnown: true,
   }));
   add('backup-erase-status-erasing', htmlMod.renderBackupEraseStatusPage({
     menu, entitlement: { status: 'active', source: 'stripe' }, remainingActiveBackups: 1,
-    receipt: { instanceId: instanceA, requestedAt: nowMs - 60000, method: 'passkey', verifiedAt: null },
+    receipt: { id: 'rcpt-1', instanceId: instanceA, acceptedAt: nowMs - 60000, method: 'passkey', verifiedAt: null },
   }));
   add('backup-erase-status-verified', htmlMod.renderBackupEraseStatusPage({
     menu, entitlement: { status: 'active', source: 'comp' }, remainingActiveBackups: 1,
-    receipt: { instanceId: instanceA, requestedAt: nowMs - 3600000, method: 'recovery_key', verifiedAt: nowMs - 60000 },
+    receipt: { id: 'rcpt-2', instanceId: instanceA, acceptedAt: nowMs - 3600000, method: 'recovery_key', verifiedAt: nowMs - 60000 },
   }));
   add('backup-reclaim-signin', htmlMod.renderBackupReclaimPage({ state: 'signin', csrf: 'fixture-csrf', turnstileSiteKey: 'fixture-key' }));
   add('backup-reclaim-list', htmlMod.renderBackupReclaimPage({
     state: 'list', csrf: 'fixture-csrf',
-    backups: [{ id: 'fixture-backup-1', instance_id: instanceA, mark: 'afoot·unfixed', lastWriteAt: nowMs - 3600000, purgeAt: nowMs + 86400000 * 10 }],
+    backups: [{ id: 'fixture-backup-1', instance_id: instanceA, mark: 'afoot·unfixed', lastWriteAt: nowMs - 3600000, available_until: nowMs + 86400000 * 10 }],
   }));
   add('backup-reclaim-empty', htmlMod.renderBackupReclaimPage({ state: 'list', backups: [], csrf: 'fixture-csrf' }));
   add('backup-reclaim-unavailable', htmlMod.renderBackupReclaimPage({ state: 'unavailable' }));
@@ -256,8 +278,8 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   add('enable-spb-restore-consent', htmlMod.renderEnableSpbRestoreConsent({
     csrf: 'fixture-csrf', nonce: nonceA, error: true,
     candidates: [
-      { instanceId: instanceA, mark: 'afoot·unfixed', lastWriteAt: nowMs - 3600000 },
-      { instanceId: instanceB, mark: 'afoot·unfixed', lastWriteAt: nowMs - 7200000 },
+      { instanceId: instanceA, createdAt: nowMs - 86400000 * 5, lastBackupMs: nowMs - 3600000, sizeBytes: 1024 * 1024 * 12 },
+      { instanceId: instanceB, createdAt: nowMs - 86400000 * 10, lastBackupMs: nowMs - 7200000, sizeBytes: 1024 * 512 },
     ],
   }));
   add('enable-spb-restore-none', htmlMod.renderEnableSpbRestoreNoHostedBackup());
@@ -277,12 +299,16 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   add('enable-sme-error', htmlMod.renderEnableSmeError());
 
   // --- Sign-in, emails, passkeys, sessions, credential-change ---
+  add('signin-shell', htmlMod.renderSignInShell({ sessionCount: 2, passkeyCount: 1, emailCount: 2, menu }));
   add('signin-sessions', htmlMod.renderSignInSessions({
-    rows: [{ id_hash: 'cur', is_current: true, label: 'FixtureDevice', created_at: nowMs - 7200000, last_seen_at: nowMs - 60000 }],
+    rows: [
+      { id_hash: 'cur', deviceLabel: 'FixtureDevice', ipLabel: '203.0.113.1', created_at: nowMs - 7200000, last_active_at: nowMs - 60000, expires_at: nowMs + 86400000 },
+      { id_hash: 'other', deviceLabel: 'FixtureDevice', ipLabel: '<decrypt failed>', created_at: nowMs - 86400000, last_active_at: nowMs - 3600000, expires_at: nowMs + 86400000 },
+    ],
     currentIdHash: 'cur', now: nowMs, menu,
   }));
   add('signin-passkeys', htmlMod.renderSignInPasskeys({
-    rows: [{ id: 'pk1', label: 'FixtureDevice', created_at: nowMs - 86400000, last_used_at: nowMs - 3600000 }],
+    rows: [{ credential_id: 'pk1', name: 'FixtureDevice', friendlyNameInput: 'FixtureDevice', addedText: '2026-12-19', lastUsedText: '2026-12-20' }],
     enrollJsIncluded: true, menu,
   }));
   add('signin-emails-decrypt-fail', htmlMod.renderSignInEmails({
@@ -297,21 +323,36 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   // --- Transparency & export ---
   const inventory = inventoryMod.ownerDataInventory();
   const sampleClasses = inventory.map((entry) => {
-    let rows = [];
+    const exported = (entry.columns || []).filter((c) => c.treatment === 'exported');
+    const fields = Object.fromEntries(exported.map((c) => [c.publicName, { transform: c.transform, semantics: c.semantics }]));
+    let records = [];
     if (entry.name === 'entitlements') {
-      rows = [{ service: 'spb_hosted', status: 'past_due', source: 'stripe', current_period_end: baseDateSec }];
+      records = [
+        { service: 'spb_hosted', status: 'past_due', source: 'stripe', current_period_end: baseDateSec },
+        { service: 'spp_hosted', status: 'canceled', source: 'comp', current_period_end: null },
+      ];
+    } else if (entry.name === 'scout_applications') {
+      records = [{ status: 'pending', applied_at: nowMs - 86400000, use_case: 'FixtureSummary' }];
     } else if (entry.name === 'scout_lifecycle_events') {
-      rows = [{ action: 'approve', from_status: 'pending', to_status: 'approved', reason_code: 'fixture_reason', at: nowMs }];
+      records = [
+        { action: 'approve', from_status: 'pending', to_status: 'approved', actor_kind: 'operator', reason_code: 'FixtureReason', occurred_at: nowMs },
+        { action: 'ack_data', from_status: 'approved', to_status: 'approved', actor_kind: 'owner', occurred_at: nowMs },
+      ];
     } else if (entry.name === 'subscription_cancellations') {
-      rows = [{ subscription_ref: 'sub_fixture', issued_at: nowMs, cause: false, ends_today: false, ends_at: baseDateSec * 1000, at_period_end: true, refund_amount: 4800, refund_months: 6, submitted_at: nowMs, failure_alerted_at: null, stuck_alerted_at: null }];
+      records = [{ service: 'spb_hosted', subscription_ref: 'fixture-op', issued_at: nowMs, cause: 1, ends_today: 0, ends_at: baseDateSec * 1000, at_period_end: 1, refund_amount: 4800, refund_months: 6, submitted_at: nowMs, failure_alerted_at: null, stuck_alerted_at: null }];
     } else if (entry.name === 'pds_handles') {
-      rows = [{ handle: 'fixture.solstone.me', state: 'active', did: 'did:plc:fixture123456', skeleton: 'fixture', policy_version: 'v1', expires_at: nowMs + 86400000 }];
+      records = [
+        { label: 'fixture-alpha', state: 'active', did: 'did:plc:fixture123456', skeleton: 'fixture-alpha', policy_version: 'v1', expires_at: nowMs + 86400000 },
+        { label: 'fixture-beta', state: 'review', did: 'did:plc:fixture654321', skeleton: 'fixture-beta', policy_version: 'v1', expires_at: nowMs + 86400000 },
+      ];
     } else if (entry.name === 'spb_erasures') {
-      rows = [{ id: 'er-1', instance_id: instanceA, method: 'passkey', outcome: 'verified', verified_at: null }];
+      records = [{ id: 'fixture-req', instance_id: instanceA, method: 'passkey', accepted_at: nowMs - 3600000, verified_at: null }];
     } else if (entry.name === 'spb_mint_audit') {
-      rows = [{ instance_id: instanceA, scope: 'operated', outcome: 'mint_ok', at: nowMs }];
+      records = [{ instance_id: instanceA, scope: 'backup', ttl: 259200, outcome: 'minted', occurred_at: nowMs }];
+    } else if (entry.name === 'spp_mint_audit') {
+      records = [{ instance_id: instanceA, scope: 'inference', ttl: 3600, outcome: 'refused_entitlement', occurred_at: nowMs }];
     }
-    return { name: entry.name, description: entry.description, rows, truncated: false };
+    return { name: entry.name, description: entry.description, fields, records };
   });
   const descriptions = Object.fromEntries(inventory.map((e) => [e.name, e.description]));
   add('transparency-signed-out', htmlMod.renderTransparency({ signedIn: false }));
@@ -321,24 +362,41 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
       { address: 'fixture@example.invalid', isPrimary: true, verifiedAt: nowMs - 86400000 * 29, createdAt: nowMs - 86400000 * 30 },
       { address: '<decrypt failed>', isPrimary: false, verifiedAt: null, createdAt: nowMs - 86400000 },
     ],
-    passkeys: [{ label: 'FixtureDevice', createdAt: nowMs - 86400000 * 10, lastUsedAt: nowMs - 3600000 }],
-    sessions: [{ createdAt: nowMs - 3600000, lastSeenAt: nowMs - 60000, ipLabel: '<decrypt failed>', label: 'FixtureDevice', isCurrent: true }],
+    passkeys: [{ name: 'FixtureDevice', createdAt: nowMs - 86400000 * 10, lastUsedAt: nowMs - 3600000 }],
+    sessions: [{ createdAt: nowMs - 3600000, lastActiveAt: nowMs - 60000, expiresAt: nowMs + 86400000, ipLabel: '<decrypt failed>', deviceLabel: 'FixtureDevice', revokedAt: null }],
     menu, exportEnabled: true, smeOnSale: true,
     records: { classes: sampleClasses, failed: ['renewal_notices'], descriptions },
-    relay: { ok: false, reason: 'unavailable' },
+    relay: {
+      instances: [{ instance_id: instanceA, created_at: new Date(nowMs - 86400000).toISOString(), rotated_at: null, revoked_at: null, entitled_until: null, entitled: true }],
+      accounting: [{ instance_id: instanceB }],
+    },
   }), { captureKey: 'account:/transparency' });
+  add('transparency-relay-unavailable', htmlMod.renderTransparency({
+    signedIn: true, accountId: 'fixture-account-id', accountCreatedAt: nowMs - 86400000 * 30, lastSigninAt: null,
+    emails: [], passkeys: [], sessions: [], menu, exportEnabled: false, smeOnSale: false,
+    records: { classes: [], failed: [], descriptions },
+    relay: null,
+  }));
   add('export-page', htmlMod.renderExportPage({ menu }));
   add('export-proof', htmlMod.renderExportProofPage({ menu }));
 
-  // Check owner-export-compose reason mapping (specifically oversize)
+  // Check owner-export-compose reason mapping (specifically oversize via relay.accounting)
   const exportDoc = exportComposeMod.composeOwnerExportDocument({
     local: { ok: true, classes: [] },
-    relay: { ok: false, reason: 'oversize' },
-    support: { ok: true, requests: [] },
+    relay: { complete: false, instances: [], accounting: [{ instance_id: instanceA, reason: 'oversize' }] },
+    support: { complete: true, tickets: [], tombstones: [] },
   });
   const exportFindings = [];
-  for (const issue of findUnbracketedDefects(exportDoc.legs?.relay?.reason?.description || '', allowlist)) {
-    exportFindings.push({ route: 'account:export-compose[oversize]', surface: 'json', ...issue });
+  for (const text of [
+    exportDoc.legs?.relay?.reason?.description || '',
+    exportDoc.relay?.accounting?.[0]?.description || '',
+  ]) {
+    if (!text.includes('⟦')) {
+      exportFindings.push({ route: 'account:export-compose[oversize]', surface: 'json', kind: 'missing-pseudo', sample: text });
+    }
+    for (const issue of findUnbracketedDefects(text, allowlist)) {
+      exportFindings.push({ route: 'account:export-compose[oversize]', surface: 'json', ...issue });
+    }
   }
 
   // --- Closure / deletion ---
@@ -347,17 +405,18 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   add('deletion-review', htmlMod.renderDeletionReviewPage({
     menu, hasHandle: true,
     schedule: [
-      { instanceId: instanceA, mark: 'afoot·unfixed', outcome: 'keep_30_days', untilMs: nowMs + 86400000 * 30 },
-      { instanceId: instanceB, mark: 'afoot·unfixed', outcome: 'erase_at_close' },
+      { instance_id: instanceA, disposition: 'protected', deadline_at: nowMs + 86400000 * 30 },
+      { instance_id: instanceB, disposition: 'erase_at_close' },
     ],
   }), { captureKey: 'account:/account/delete/review' });
   add('deletion-cancel', htmlMod.renderDeletionCancelPage({
     menu, phase: 'frozen', exportEnabled: true, deadline: '2026-12-23', schedule: [],
   }));
   add('deletion-status', htmlMod.renderDeletionStatus({ canCancel: true, deadline: '2026-12-23', schedule: [] }));
+  add('deletion-status-schedule-unavailable', htmlMod.renderDeletionStatus({ canCancel: true, deadline: '2026-12-23', schedule: null }));
   add('deletion-unavailable', htmlMod.renderDeletionUnavailablePage({ menu }));
 
-  // --- Support views (ALL author_kinds + retryAfter!) ---
+  // --- Support views (ALL author_kinds + retryAfter + real attachment states!) ---
   add('support-list', supportHtmlMod.renderSupportList({
     sections: {
       active: { state: 'ready', requests: [{ id: 'fixture-req-1', subject: 'FixtureSubject', status: 'open', updatedAtMs: nowMs }] },
@@ -376,7 +435,10 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
       { id: 'm5', author_kind: 'internal', content: 'FixtureMessage', createdAtMs: nowMs - 500000 },
       { id: 'm6', author_kind: 'unknown', content: 'FixtureMessage', createdAtMs: nowMs - 250000 },
     ],
-    attachments: [{ id: 'att-1', filename: 'fixture-log.txt', sizeBytes: 120, triageSummary: 'FixtureSummary' }],
+    attachments: [
+      { id: 'att-1', filename: 'fixture-log.txt', sizeBytes: 120, status: 'pending', triage_summary: 'FixtureSummary' },
+      { id: 'att-2', filename: 'fixture-log.txt', sizeBytes: 120, status: 'removed' },
+    ],
     forms: { reply: { operationKey: 'reply' }, resolution: { operationKey: 'res', solvedOperationKey: 'sol' }, close: { operationKey: 'close' } },
     csrf: 'fixture-csrf', nowMs,
   }), { captureKey: 'account:/support' });
@@ -439,11 +501,16 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
     findings.push(...scanHtml(msg.html || '', allowlist, { route: tag }));
   }
 
-  // Sanity check that fluent plural select stays wired on countText
+  // Sanity check that fluent plural select AND per-text-node arg bracketing stay wired.
   const pluralOne = accountI18n.countText('account.portal.minuteago', { count: 1 });
   const pluralFive = accountI18n.countText('account.portal.minuteago', { count: 5 });
   if (!pluralOne.includes('⟦') || !pluralFive.includes('⟦') || pluralOne === pluralFive) {
     findings.push({ route: 'account:plural-select', surface: 'i18n', kind: 'select-branch-failed', sample: `${pluralOne} | ${pluralFive}` });
+  }
+  const promptArg = supportMod.supportSignInPrompt('/support/FixtureArgProbe');
+  const promptOutside = (promptArg || '').replace(/⟦[^⟦⟧]*⟧/g, '');
+  if (!promptArg || !promptArg.includes('⟦') || !promptOutside.includes('FixtureArgProbe')) {
+    findings.push({ route: 'account:pre-interpolation-self-check', surface: 'i18n', kind: 'arg-swallowed-by-brackets', sample: String(promptArg) });
   }
 
   return {

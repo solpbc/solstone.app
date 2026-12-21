@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a retiring handle.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "799e0e51834c58f1fce1ab03a8ddc3b93b657a04af9290a2613272973fdddee2",
+  "risk": "routine",
+  "auto_merge": true
+}

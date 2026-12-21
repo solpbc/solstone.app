@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a handle in review.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "6b39367c0e6de32f3811b807cedee5d81ffa24d3a4eddaca9253ed8055954bcf",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -135,7 +135,7 @@
             </div>
         </header>
 
-        <main id="main" tabindex="-1">
+        <main id="main" tabindex="-1" data-copied="copied to clipboard." data-copy-unavailable="copy is unavailable here. select the text above and copy it from your device's menu, or press Ctrl+C (⌘C on mac).">
             <section class="band wrap intro" aria-labelledby="page-title">
                 <div class="band-inner">
                     <h1 id="page-title">get started</h1>
@@ -570,6 +570,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             history.replaceState(null, '', shown[next].hash);
         });
         window.addEventListener('hashchange', fromHash);
+        const installMain = document.getElementById('main');
         document.querySelectorAll('.copy-btn').forEach(button => {
             button.hidden = false;
             button.addEventListener('click', async () => {
@@ -578,14 +579,14 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                 status.textContent = '';
                 try {
                     await navigator.clipboard.writeText(source.textContent);
-                    status.textContent = 'copied to clipboard.';
+                    status.textContent = installMain ? (installMain.dataset.copied || '') : '';
                 } catch {
                     const range = document.createRange();
                     range.selectNodeContents(source);
                     const selection = window.getSelection();
                     selection.removeAllRanges();
                     selection.addRange(range);
-                    status.textContent = "copy is unavailable here. select the text above and copy it from your device's menu, or press Ctrl+C (⌘C on mac).";
+                    status.textContent = installMain ? (installMain.dataset.copyUnavailable || '') : '';
                 }
             });
         });

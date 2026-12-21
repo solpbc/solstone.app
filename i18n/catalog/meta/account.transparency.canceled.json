@@ -1,0 +1,16 @@
+{
+  "description": "Transparency status label for a canceled service entitlement.",
+  "context": "html.js: transparencyFieldValue",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "6d55714c4fa262b3b0536a4514452b1b385c9685743a896c43291e1ca81924ba",
+  "risk": "routine",
+  "auto_merge": true
+}

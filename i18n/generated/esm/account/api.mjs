@@ -6885,6 +6885,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.support.signinwithyouremailseerequest": {
+    resourceKey: "m6163636f756e742e737570706f72742e7369676e696e77697468796f7572656d61696c73656572657175657374",
+    formatIntent: "text",
+    arguments: [
+      { name: "id", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.support.signinwithyouremailseeyour": {
     resourceKey: "m6163636f756e742e737570706f72742e7369676e696e77697468796f7572656d61696c736565796f7572",
     formatIntent: "text",
@@ -8349,6 +8356,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.backup": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e6261636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.backupsdeletedafterencryptedbackupended": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e6261636b75707364656c657465646166746572656e637279707465646261636b7570656e646564",
     formatIntent: "text",
@@ -8393,6 +8406,12 @@ const MESSAGES = {
   },
   "account.transparency.by": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e6279",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.canceled": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e63616e63656c6564",
     formatIntent: "text",
     arguments: [
     ],
@@ -8649,6 +8668,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.inreview": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e696e726576696577",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.internalownerrelation": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e696e7465726e616c6f776e657272656c6174696f6e",
     formatIntent: "text",
@@ -8865,6 +8890,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.parked": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e7061726b6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.passkeys": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e706173736b657973",
     formatIntent: "text",
@@ -8873,6 +8904,18 @@ const MESSAGES = {
   },
   "account.transparency.passkeysincludingrevokedpasskeys": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e706173736b657973696e636c7564696e677265766f6b6564706173736b657973",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.pastdue": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e70617374647565",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.pending": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e70656e64696e67",
     formatIntent: "text",
     arguments: [
     ],
@@ -8913,6 +8956,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.processing": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e70726f63657373696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.proofauthenticationchallenge": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e70726f6f6661757468656e7469636174696f6e6368616c6c656e6765",
     formatIntent: "text",
@@ -8921,6 +8970,12 @@ const MESSAGES = {
   },
   "account.transparency.proofauthenticationhash": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e70726f6f6661757468656e7469636174696f6e68617368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.publishing": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e7075626c697368696e67",
     formatIntent: "text",
     arguments: [
     ],
@@ -9005,6 +9060,12 @@ const MESSAGES = {
   },
   "account.transparency.reservationcreationtimeremainswithpermanentlabel": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e7265736572766174696f6e6372656174696f6e74696d6572656d61696e73776974687065726d616e656e746c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.restore": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e726573746f7265",
     formatIntent: "text",
     arguments: [
     ],
@@ -9119,6 +9180,12 @@ const MESSAGES = {
   },
   "account.transparency.retiredtransientscoutenablecodes": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e726574697265647472616e7369656e7473636f7574656e61626c65636f646573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.retiring": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e7265746972696e67",
     formatIntent: "text",
     arguments: [
     ],
