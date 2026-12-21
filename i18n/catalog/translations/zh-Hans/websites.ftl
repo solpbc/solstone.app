@@ -4721,8 +4721,8 @@ site.pageintegrate.addacustomconnectorinclaudes.v2 = 使用 { $slot-1 } 时，�
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **编程智能体 skill：** 在 mac、{ $slot1 } 和 { $slot2 } 上，只要存在智能体文件夹，安装程序就会在 { $slot4 }、{ $slot5 }、{ $slot6 } 和 { $slot7 } 中安装 { $slot3 } skill；journal 启动时会刷新它，并为新配置的智能体添加它，如果你将其卸载或移除，它就会保持移除状态。该 skill 会引导智能体通过本地 { $slot8 }（{ $slot9 }）连接。在 { $slot10 } 和 { $slot11 } 上，运行 { $slot12 }（或 { $slot13 }）检查就绪状态和本地设置命令；在 mac 上，调用 { $slot14 }。
 
 site.features.listinginside = 项
-site.featuresbrowser.showingcount = 显示 { $count } 项功能
-site.featuresbrowser.showingmany = 显示 __COUNT__ 项功能
-site.featuresbrowser.showingzero = 显示 0 项功能。试试更短的词，或选择“任何设备”。
+site.featuresbrowser.showingcount = 显示 { $count } 项能力
+site.featuresbrowser.showingmany = 显示 __COUNT__ 项能力
+site.featuresbrowser.showingzero = 显示 0 项能力。试试更短的词，或“任何设备”。
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 版约 { $size } GB

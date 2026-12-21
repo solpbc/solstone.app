@@ -2342,7 +2342,7 @@ account.services.privatenetworkfreebuiltinrowsignedin = 免费且无需登录。
 account.services.privatenetworkfreelead = 从手机或笔记本电脑随时随地连上你的 journal：这是一个只有你自己的设备才能进入的专用网络。
 account.services.privatenetworkfreeturnonline = 在你 journal 的网络视图中打开或关闭专用网络。无需登录。
 
-account.backuperase.finishcheckstatus = 无法确认请求是否已成功。重试前重新加载此页面，或检查你的加密备份页。
+account.backuperase.finishcheckstatus = 无法确认请求是否已送达。重试前重新加载此页面，或检查你的加密备份页。
 account.billing.backtobilling = 返回账单
 account.billing.month = 月
 account.billing.permonthshort = 月
@@ -2386,7 +2386,7 @@ account.transparency.handle = 用户名
 account.transparency.inreview = 审核中
 account.transparency.issued = 签发时间
 account.transparency.outcome = 结果
-account.transparency.parked = 已保留
+account.transparency.parked = 已停放
 account.transparency.pastdue = 已逾期
 account.transparency.pending = 待处理
 account.transparency.policyversion = 策略版本

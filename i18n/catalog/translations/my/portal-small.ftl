@@ -1824,7 +1824,7 @@ account.support.reply = အကြောင်းပြန်
 
 account.support.replycouldnotbeconfirmedfileswere = အကြောင်းပြန်စာကို အတည်မပြုနိုင်ပါ။ ဖိုင်များကို မပို့ခဲ့ပါ။
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤလုပ်ဆောင်ချက်ကို ပယ်ဖျက်မည်။
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤအရာကို ပယ်ဖျက်မည်။
 
 account.support.request2 = တောင်းဆိုချက် #
 
@@ -2343,7 +2343,7 @@ account.services.privatenetworkfreelead = သင့်ကိုယ်ပို�
 account.services.privatenetworkfreeturnonline = သင့်ဂျာနယ်၏ ကွန်ရက်မျက်နှာပြင်တွင် သီးသန့်ကွန်ရက်ကို ဖွင့် သို့မဟုတ် ပိတ်ပါ။ ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု မလိုအပ်ပါ။
 
 account.backuperase.finishcheckstatus = တောင်းဆိုချက် အောင်မြင်ခဲ့ခြင်း ရှိမရှိ အတည်မပြုနိုင်ပါ။ ထပ်မကြိုးစားမီ ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ သို့မဟုတ် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ စာမျက်နှာကို စစ်ဆေးပါ။
-account.billing.backtobilling = ငွေပေးချေမှုသို့ ပြန်သွား
+account.billing.backtobilling = ငွေတောင်းခံမှုသို့ ပြန်သွား
 account.billing.month = လ
 account.billing.permonthshort = လ
 account.billing.peryearshort = နှစ်
@@ -2383,10 +2383,10 @@ account.transparency.expireslabel = သက်တမ်းကုန်ချိ�
 account.transparency.failurealerted = မအောင်မြင်ကြောင်း အသိပေးချိန်
 account.transparency.firstenrolled = ပထမဆုံး စာရင်းသွင်းချိန်
 account.transparency.handle = handle
-account.transparency.inreview = ပြန်စစ်နေဆဲ
+account.transparency.inreview = သုံးသပ်နေဆဲ
 account.transparency.issued = ထုတ်ပေးချိန်
 account.transparency.outcome = ရလဒ်
-account.transparency.parked = ယာယီသိမ်းထားသည်
+account.transparency.parked = ရပ်နားထားသည်
 account.transparency.pastdue = ငွေပေးချေရန် ရက်လွန်နေသည်
 account.transparency.pending = စောင့်ဆိုင်းနေဆဲ
 account.transparency.policyversion = မူဝါဒ ဗားရှင်း

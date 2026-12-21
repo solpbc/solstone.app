@@ -314,7 +314,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ho capito che la registr
 
 account.enable.iunderstandwhatthissendsandthat = ho capito quali dati vengono inviati e che il mio diario verifica il servizio prima di inviarli.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare il tuo abbonamento su un altro diario, libera quello attuale nella pagina dell'elaborazione confidenziale, poi riattivalo dal diario che vuoi. per usarli entrambi, usa un altro accesso e abbonati lì per il secondo diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare il tuo abbonamento su un altro diario, rilascia quello attuale nella pagina dell'elaborazione confidenziale, poi riattivalo dal diario che vuoi. per usarli entrambi, usa un altro accesso e abbonati lì per il secondo diario.
 
 account.enable.nothingisselectedyet = non è ancora selezionato niente.
 
@@ -1490,7 +1490,7 @@ account.support.reply = rispondi
 
 account.support.replycouldnotbeconfirmedfileswere = non è stato possibile confermare la risposta. i file non sono stati inviati.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } rispondere o scegliere "mi serve ancora aiuto" annulla questa operazione.
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } rispondere o scegliere "mi serve ancora aiuto" annulla questo.
 
 account.support.request2 = richiesta #
 
@@ -2397,7 +2397,7 @@ account.transparency.inreview = in revisione
 account.transparency.issued = emesso
 account.transparency.outcome = esito
 account.transparency.parked = parcheggiato
-account.transparency.pastdue = scaduto
+account.transparency.pastdue = in ritardo
 account.transparency.pending = in attesa
 account.transparency.policyversion = versione dell'informativa
 account.transparency.processing = elaborazione

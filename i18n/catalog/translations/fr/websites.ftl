@@ -4611,7 +4611,7 @@ site.worker.downloadunavailableandroid = le téléchargement { $slot-1 } le plus
 
 site.worker.downloadunavailablejournalmacos = le téléchargement du journal le plus récent est temporairement indisponible. réessaie dans un instant.
 
-site.worker.downloadunavailablejournalwindows = le téléchargement du journal pour { $slot-1 } le plus récent est temporairement indisponible. réessaie dans un instant.
+site.worker.downloadunavailablejournalwindows = le téléchargement le plus récent du journal pour { $slot-1 } est temporairement indisponible. réessaie dans un instant.
 
 site.worker.downloadunavailablemacboth = le téléchargement mac le plus récent est temporairement indisponible. réessaie dans un instant.
 

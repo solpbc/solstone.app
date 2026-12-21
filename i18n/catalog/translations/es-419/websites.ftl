@@ -3804,9 +3804,9 @@ site.worker.androidversionsized = versión { $version } { $slot-1 } { $size } { 
 
 site.worker.downloadunavailableandroid = la descarga más reciente de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablejournalmacos = la descarga más reciente de journal no está disponible temporalmente. vuelve a intentarlo en unos instantes.
+site.worker.downloadunavailablejournalmacos = la descarga más reciente del diario no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablejournalwindows = la descarga más reciente de journal para { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
+site.worker.downloadunavailablejournalwindows = la descarga más reciente del diario para { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
 site.worker.downloadunavailablemacboth = la descarga más reciente de mac no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
