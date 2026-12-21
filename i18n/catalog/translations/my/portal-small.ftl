@@ -568,7 +568,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ဤလိပ်စာ၏
 
 account.enable.iunderstandwhatthissendsandthat = ဤလုပ်ဆောင်ချက်က မည်သည်တို့ကို ပို့မည်နှင့် မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုမည်ကို နားလည်ပါသည်။
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = စာရင်းသွင်းမှုကို ဤဂျာနယ်သို့ ပြောင်းရန် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စာမျက်နှာတွင် အခြားဂျာနယ်၏ အသုံးပြုခွင့်ကို ဖြုတ်ပြီး ဤဂျာနယ်မှ ပြန်ဖွင့်ပါ။ နှစ်ခုစလုံးတွင် သုံးရန် အခြား ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို သုံးပြီး ဤဂျာနယ်အတွက် ထိုနေရာတွင် စာရင်းသွင်းပါ။
+account.enable.moveyoursubscriptionthisjournalreleaseother = စာရင်းသွင်းမှုကို အခြားဂျာနယ်သို့ ပြောင်းရန် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု စာမျက်နှာတွင် လက်ရှိဂျာနယ်ကို ဖြုတ်ပြီး အလိုရှိသည့် ဂျာနယ်မှ ပြန်ဖွင့်ပါ။ နှစ်ခုလုံးတွင် သုံးရန် အခြား ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို သုံးပြီး ဒုတိယဂျာနယ်အတွက် ထိုနေရာတွင် စာရင်းသွင်းပါ။
 
 account.enable.nothingisselectedyet = မည်သည့်အရာမျှ မရွေးရသေးပါ။
 
@@ -802,7 +802,7 @@ account.passkeys.toomanyattemptstryagainlater = ကြိုးစားမှ�
 
 account.passkeys.yoursignin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု
 
-account.portal.accountreplaced = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို အစားထိုးပြီး
+account.portal.accountreplaced = Let's Encrypt အကောင့်ကို အစားထိုးပြီး
 
 account.portal.active = အသက်ဝင်နေသည်
 
@@ -1824,7 +1824,7 @@ account.support.reply = အကြောင်းပြန်
 
 account.support.replycouldnotbeconfirmedfileswere = အကြောင်းပြန်စာကို အတည်မပြုနိုင်ပါ။ ဖိုင်များကို မပို့ခဲ့ပါ။
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းက ဤလုပ်ဆောင်မှုကို ပယ်ဖျက်မည်။
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤလုပ်ဆောင်ချက်ကို ပယ်ဖျက်မည်။
 
 account.support.request2 = တောင်းဆိုချက် #
 
@@ -2341,3 +2341,73 @@ account.services.privatenetworkfreebuiltinrow = မည်သည့်နေရ�
 account.services.privatenetworkfreebuiltinrowsignedin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု မလိုဘဲ အခမဲ့။ ဤနေရာတွင် မဟုတ်ဘဲ သင့်ဂျာနယ်၏ ကွန်ရက်မျက်နှာပြင်တွင် ဖွင့် သို့မဟုတ် ပိတ်ပါ။
 account.services.privatenetworkfreelead = သင့်ကိုယ်ပိုင် စက်များသာ ဝင်ရောက်နိုင်သည့် သီးသန့်ကွန်ရက်တစ်ခုဖြင့် မည်သည့်နေရာမှမဆို သင့်ဖုန်း သို့မဟုတ် လက်ပ်တော့မှ သင့်ဂျာနယ်သို့ ချိတ်ဆက်ပါ။
 account.services.privatenetworkfreeturnonline = သင့်ဂျာနယ်၏ ကွန်ရက်မျက်နှာပြင်တွင် သီးသန့်ကွန်ရက်ကို ဖွင့် သို့မဟုတ် ပိတ်ပါ။ ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု မလိုအပ်ပါ။
+
+account.backuperase.finishcheckstatus = တောင်းဆိုချက် အောင်မြင်ခဲ့ခြင်း ရှိမရှိ အတည်မပြုနိုင်ပါ။ ထပ်မကြိုးစားမီ ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ သို့မဟုတ် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ စာမျက်နှာကို စစ်ဆေးပါ။
+account.billing.backtobilling = ငွေပေးချေမှုသို့ ပြန်သွား
+account.billing.month = လ
+account.billing.permonthshort = လ
+account.billing.peryearshort = နှစ်
+account.billing.year = နှစ်
+account.deletion.couldntsendcode = အတည်ပြုကုဒ်ကို ယခု ပို့မရခဲ့ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
+account.deletion.scheduleunavailable = အရန်မိတ္တူ အသေးစိတ်ကို ယခု ဖွင့်မရခဲ့ပါ။ ထပ်စမ်းရန် စာမျက်နှာကို ပြန်ဖွင့်ပါ။
+account.enable.alreadyusedorconflict = ထိုတောင်းဆိုချက်ကို အသုံးပြုပြီးသား ဖြစ်သည် သို့မဟုတ် လက်ရှိချိတ်ဆက်မှုနှင့် ထပ်တိုက်ဖြစ်နေသည်။
+account.enable.encryptedbackuprestoreready = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ပြန်ယူရန် အဆင်သင့်ဖြစ်ပြီ
+account.enable.restorecompletelead = အရန်မိတ္တူ ပြန်ယူမှုကို အပြီးသတ်ရန် သင့်ဂျာနယ်သို့ ပြန်သွားပါ။
+account.enable.serviceunavailabletryagain = ထိုတောင်းဆိုချက်ကို ယခု အပြီးသတ်မရခဲ့ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
+account.portal.actioninprogressretry = ဤလုပ်ဆောင်ချက်ကို လုပ်ဆောင်နေဆဲ ဖြစ်သည်။ ထိုလုပ်ဆောင်ချက်အတိုင်းပင် ထပ်စမ်းပါ။
+account.portal.actioninprogresswait = ဤလုပ်ဆောင်ချက်ကို လုပ်ဆောင်နေဆဲ ဖြစ်သည်။ { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
+account.portal.actioninprogresswait1second = ဤလုပ်ဆောင်ချက်ကို လုပ်ဆောင်နေဆဲ ဖြစ်သည်။ { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
+account.portal.servererrorlead = ထိုတောင်းဆိုချက်ကို ယခု အပြီးသတ်မရခဲ့ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
+account.portal.somethingwentwrong = ပြဿနာတစ်ခု ဖြစ်သွားသည်
+account.portal.tryagainin1second = { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
+account.portal.tryagaininseconds = { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
+account.portal.tryagainsoon = ခဏနေပြီး ထပ်စမ်းပါ။
+account.support.authoragent = sol
+account.support.authoranonymous = သင် (ဖောင်မှတစ်ဆင့်)
+account.support.authorhuman = သင်
+account.support.authorinternal = ပံ့ပိုးကူညီမှု အပ်ဒိတ်
+account.support.authoroperator = solstone ပံ့ပိုးကူညီမှု
+account.support.signinwithyouremailseerequest = တောင်းဆိုချက် #{ $id } ကို ကြည့်ရန် သင့်အီးမေးလ်လိပ်စာဖြင့် လက်မှတ်ထိုးဝင်ပါ။ ကုဒ်တစ်ခု အီးမေးလ်ပို့ပေးပါမည်။
+account.transparency.acknowledged = အသိအမှတ်ပြုပြီး
+account.transparency.action = လုပ်ဆောင်ချက်
+account.transparency.atperiodend = ကာလကုန်တွင် ပြီးဆုံးမည်
+account.transparency.backup = အရန်မိတ္တူ
+account.transparency.canceled = ပယ်ဖျက်ပြီး
+account.transparency.cause = ခိုင်လုံသည့် အကြောင်းရင်းဖြင့်
+account.transparency.checkoutsessionref = ငွေရှင်း ဆက်ရှင် ရည်ညွှန်းချက်
+account.transparency.completed = ပြီးပြီ
+account.transparency.did = DID
+account.transparency.endsat = ပြီးဆုံးချိန်
+account.transparency.endstoday = ယနေ့ ပြီးဆုံးမည်
+account.transparency.expireslabel = သက်တမ်းကုန်ချိန်
+account.transparency.failurealerted = မအောင်မြင်ကြောင်း အသိပေးချိန်
+account.transparency.firstenrolled = ပထမဆုံး စာရင်းသွင်းချိန်
+account.transparency.handle = handle
+account.transparency.inreview = ပြန်စစ်နေဆဲ
+account.transparency.issued = ထုတ်ပေးချိန်
+account.transparency.outcome = ရလဒ်
+account.transparency.parked = ယာယီသိမ်းထားသည်
+account.transparency.pastdue = ငွေပေးချေရန် ရက်လွန်နေသည်
+account.transparency.pending = စောင့်ဆိုင်းနေဆဲ
+account.transparency.policyversion = မူဝါဒ ဗားရှင်း
+account.transparency.processing = စီမံလုပ်ဆောင်မှု
+account.transparency.publishing = ထုတ်ဝေနေသည်
+account.transparency.purchased = ဝယ်ယူချိန်
+account.transparency.refundamount = ငွေပြန်အမ်း ပမာဏ
+account.transparency.refunded = ငွေပြန်အမ်းချိန်
+account.transparency.refundinvoice = ငွေပြန်အမ်း ပြေစာ
+account.transparency.refundmonths = ငွေပြန်အမ်း လအရေအတွက်
+account.transparency.requested = တောင်းဆိုချိန်
+account.transparency.restore = ပြန်ယူခြင်း
+account.transparency.retiring = ရပ်စဲနေဆဲ
+account.transparency.scope = အကျုံးဝင်နယ်ပယ်
+account.transparency.service = ဝန်ဆောင်မှု
+account.transparency.skeleton = စံပုံစံပြောင်းထားသည့် handle
+account.transparency.state = အခြေအနေ
+account.transparency.status = အခြေအနေ
+account.transparency.stuckalerted = ဆက်မလုပ်နိုင်ကြောင်း အသိပေးချိန်
+account.transparency.subject = ခေါင်းစဉ်
+account.transparency.submitted = တင်ပြချိန်
+account.transparency.subscriptionref = စာရင်းသွင်းမှု ရည်ညွှန်းချက်
+account.transparency.ticket = တောင်းဆိုချက် နံပါတ်
+account.transparency.windowat = အချိန်ကာလ

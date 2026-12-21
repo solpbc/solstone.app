@@ -312,7 +312,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ఈ చిరునా�
 
 account.enable.iunderstandwhatthissendsandthat = ఏది పంపబడుతుందో నాకు అర్థమైంది. పంపే ముందు నా జర్నల్ సేవను ధృవీకరిస్తుందని కూడా నాకు తెలుసు.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = మీ సబ్‌స్క్రిప్షన్‌ను ఈ జర్నల్‌కు మార్చాలంటే, కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ పేజీలో మరో జర్నల్‌ను విడుదల చేయండి. తర్వాత ఈ జర్నల్ నుండే సేవను మళ్ళీ ఆన్ చేయండి. రెండింటిలోనూ సేవను వాడాలంటే, వేరే సైన్-ఇన్‌తో ఈ జర్నల్ కోసం సబ్‌స్క్రిప్షన్ తీసుకోండి.
+account.enable.moveyoursubscriptionthisjournalreleaseother = మీ సబ్‌స్క్రిప్షన్‌ను మరో జర్నల్‌కు మార్చాలంటే, మీ కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ పేజీలో ప్రస్తుత జర్నల్‌ను విడుదల చేయండి. తర్వాత మీకు కావాల్సిన జర్నల్ నుండి మళ్ళీ ఆన్ చేయండి. రెండూ వాడాలంటే, వేరే సైన్-ఇన్ వాడి అక్కడ రెండో జర్నల్ కోసం సబ్‌స్క్రైబ్ చేయండి.
 
 account.enable.nothingisselectedyet = ఇంకా ఏదీ ఎంచుకోలేదు.
 
@@ -540,7 +540,7 @@ account.passkeys.toomanyattemptstryagainlater = చాలా ఎక్కువ 
 
 account.passkeys.yoursignin = మీ సైన్-ఇన్
 
-account.portal.accountreplaced = సైన్-ఇన్ భర్తీ అయింది
+account.portal.accountreplaced = Let's Encrypt ఖాతా భర్తీ అయింది
 
 account.portal.active = యాక్టివ్
 
@@ -2346,3 +2346,73 @@ account.services.privatenetworkfreebuiltinrow = ఎక్కడి నుండ�
 account.services.privatenetworkfreebuiltinrowsignedin = ఉచితం, సైన్-ఇన్ అవసరం లేదు. ఇక్కడ కాదు, మీ జర్నల్ నెట్‌వర్క్ వీక్షణలో దీన్ని ఆన్ లేదా ఆఫ్ చేయండి.
 account.services.privatenetworkfreelead = ఎక్కడి నుండైనా మీ ఫోన్ లేదా ల్యాప్‌టాప్ నుండి మీ జర్నల్‌తో కనెక్ట్ అవ్వండి: మీ సొంత పరికరాలు మాత్రమే ప్రవేశించగల ప్రైవేట్ నెట్‌వర్క్.
 account.services.privatenetworkfreeturnonline = మీ జర్నల్ నెట్‌వర్క్ వీక్షణలో ప్రైవేట్ నెట్‌వర్క్ ఆన్ లేదా ఆఫ్ చేయండి. సైన్-ఇన్ అవసరం లేదు.
+
+account.backuperase.finishcheckstatus = అభ్యర్థన పూర్తయిందో లేదో నిర్ధారించడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించే ముందు ఈ పేజీని మళ్ళీ లోడ్ చేయండి లేదా మీ ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ పేజీని సరిచూడండి.
+account.billing.backtobilling = బిల్లింగ్‌కు వెనుకకు
+account.billing.month = నెల
+account.billing.permonthshort = నెలకు
+account.billing.peryearshort = సంవత్సరానికి
+account.billing.year = సంవత్సరం
+account.deletion.couldntsendcode = ప్రస్తుతం మేము ధృవీకరణ కోడ్ పంపలేకపోయాము. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
+account.deletion.scheduleunavailable = ప్రస్తుతం బ్యాకప్ వివరాలు లోడ్ చేయడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించడానికి రీలోడ్ చేయండి.
+account.enable.alreadyusedorconflict = ఆ అభ్యర్థనను ఇప్పటికే వాడారు లేదా అది ఉన్న కనెక్షన్‌తో విభేదిస్తోంది.
+account.enable.encryptedbackuprestoreready = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ రీస్టోర్ సిద్ధంగా ఉంది
+account.enable.restorecompletelead = మీ బ్యాకప్ రీస్టోర్ పూర్తి చేయడానికి మీ జర్నల్‌కు తిరిగి వెళ్ళండి.
+account.enable.serviceunavailabletryagain = ప్రస్తుతం మేము ఆ అభ్యర్థనను పూర్తి చేయలేకపోయాము. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
+account.portal.actioninprogressretry = ఈ చర్య ఇంకా జరుగుతోంది. అదే చర్యతో మళ్ళీ ప్రయత్నించండి.
+account.portal.actioninprogresswait = ఈ చర్య ఇంకా జరుగుతోంది. { $seconds } సెకన్లలో మళ్ళీ ప్రయత్నించండి.
+account.portal.actioninprogresswait1second = ఈ చర్య ఇంకా జరుగుతోంది. { $seconds } సెకనులో మళ్ళీ ప్రయత్నించండి.
+account.portal.servererrorlead = ప్రస్తుతం మేము ఆ అభ్యర్థనను పూర్తి చేయలేకపోయాము. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
+account.portal.somethingwentwrong = ఏదో తప్పు జరిగింది
+account.portal.tryagainin1second = { $seconds } సెకనులో మళ్ళీ ప్రయత్నించండి.
+account.portal.tryagaininseconds = { $seconds } సెకన్లలో మళ్ళీ ప్రయత్నించండి.
+account.portal.tryagainsoon = కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి.
+account.support.authoragent = sol
+account.support.authoranonymous = మీరు (ఫారం ద్వారా)
+account.support.authorhuman = మీరు
+account.support.authorinternal = సపోర్ట్ అప్‌డేట్
+account.support.authoroperator = solstone సపోర్ట్
+account.support.signinwithyouremailseerequest = అభ్యర్థన #{ $id } చూడటానికి మీ ఈమెయిల్‌తో సైన్ ఇన్ చేయండి. మీకు ఒక కోడ్ ఈమెయిల్ చేస్తాము.
+account.transparency.acknowledged = గుర్తించింది
+account.transparency.action = చర్య
+account.transparency.atperiodend = గడువు ముగిసే సమయానికి ముగుస్తుంది
+account.transparency.backup = బ్యాకప్
+account.transparency.canceled = రద్దు అయింది
+account.transparency.cause = సరైన కారణంతో
+account.transparency.checkoutsessionref = చెక్‌అవుట్ సెషన్ రిఫరెన్స్
+account.transparency.completed = పూర్తయింది
+account.transparency.did = DID
+account.transparency.endsat = ముగింపు
+account.transparency.endstoday = ఈ రోజు ముగుస్తుంది
+account.transparency.expireslabel = గడువు ముగిసే సమయం
+account.transparency.failurealerted = వైఫల్య అలర్ట్
+account.transparency.firstenrolled = మొదటిసారి చేరిన తేదీ
+account.transparency.handle = హ్యాండిల్
+account.transparency.inreview = సమీక్షలో ఉంది
+account.transparency.issued = జారీ చేసిన సమయం
+account.transparency.outcome = ఫలితం
+account.transparency.parked = పార్క్ అయి ఉంది
+account.transparency.pastdue = గడువు దాటింది
+account.transparency.pending = వేచి ఉంది
+account.transparency.policyversion = విధానం వెర్షన్
+account.transparency.processing = ప్రాసెసింగ్
+account.transparency.publishing = ప్రచురణ జరుగుతోంది
+account.transparency.purchased = కొనుగోలు చేసిన సమయం
+account.transparency.refundamount = రీఫండ్ మొత్తం
+account.transparency.refunded = రీఫండ్ అయింది
+account.transparency.refundinvoice = రీఫండ్ ఇన్‌వాయిస్
+account.transparency.refundmonths = రీఫండ్ నెలలు
+account.transparency.requested = అభ్యర్థించిన సమయం
+account.transparency.restore = రీస్టోర్
+account.transparency.retiring = రిటైర్ అవుతోంది
+account.transparency.scope = స్కోప్
+account.transparency.service = సేవ
+account.transparency.skeleton = సాధారణీకరించిన హ్యాండిల్
+account.transparency.state = స్థితి
+account.transparency.status = స్థితి
+account.transparency.stuckalerted = ఇరుక్కున్న అలర్ట్
+account.transparency.subject = విషయం
+account.transparency.submitted = సమర్పించిన సమయం
+account.transparency.subscriptionref = సబ్‌స్క్రిప్షన్ రిఫరెన్స్
+account.transparency.ticket = టికెట్
+account.transparency.windowat = కాల వ్యవధి

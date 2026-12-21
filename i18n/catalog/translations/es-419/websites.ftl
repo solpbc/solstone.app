@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = dos opciones, las dos co
 
 site.brandscript.copied = copiado
 
-site.brandscript.copyfailed = no se pudo copiar —
+site.brandscript.copyfailed = no se pudo copiar.
 
 site.brandscript.selectandcopy = seleccionar y copiar
 
@@ -2470,7 +2470,7 @@ site.install.connecttoyourjournal = conectar con tu diario
 
 site.install.copycommands = copiar comandos
 
-site.install.copyisunavailablehereselectthetext = no se puede copiar aquí. selecciona el texto de arriba y cópialo desde tu dispositivo
+site.install.copyisunavailablehereselectthetext = no se puede copiar aquí. selecciona el texto de arriba y cópialo desde el menú de tu dispositivo, o presiona Ctrl+C (⌘C en mac).
 
 site.install.getthejournalforwindows = obtener el diario para { $slot-1 }
 
@@ -3802,19 +3802,19 @@ site.worker.androidversion = versión { $version } { $slot-1 } para { $slot-2 } 
 
 site.worker.androidversionsized = versión { $version } { $slot-1 } { $size } { $slot-2 } para { $slot-3 } 8.0 y posterior
 
-site.worker.downloadunavailableandroid = La descarga más reciente de { $slot-1 } no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailableandroid = la descarga más reciente de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablejournalmacos = La descarga más reciente del diario no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailablejournalmacos = la descarga más reciente de journal no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablejournalwindows = La descarga más reciente del diario para { $slot-1 } no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailablejournalwindows = la descarga más reciente de journal para { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablemacboth = La descarga más reciente de mac no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailablemacboth = la descarga más reciente de mac no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablemacos = La descarga más reciente de { $slot-1 } no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailablemacos = la descarga más reciente de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablewear = la descarga de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo pronto.
+site.worker.downloadunavailablewear = la descarga más reciente de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
-site.worker.downloadunavailablewindows = La descarga más reciente de { $slot-1 } no está disponible temporalmente. Vuelve a intentarlo pronto.
+site.worker.downloadunavailablewindows = la descarga más reciente de { $slot-1 } no está disponible temporalmente. vuelve a intentarlo en unos instantes.
 
 site.worker.forandroid80andlater = para { $slot-1 } 8.0 y posterior
 
@@ -4720,3 +4720,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }skill de agente de programació
 site.pageinstall.onamacoronwindowswith.v2 = con { $slot1 }{ $slot2 }{ $slot3 }, la línea es:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = con { $slot-1 }, abre la ficha verificada de { $slot-2 } en el { $slot-3 }directorio de conectores de { $slot-4 }{ $slot-5 }, o agrega tu dirección { $slot-6 } de { $slot-1 } o de dominio propio como conector personalizado en la configuración de { $slot-4 }
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill de agente de programación:** en mac, { $slot1 } y { $slot2 }, la configuración inicial instala el skill de { $slot3 } en { $slot4 }, { $slot5 }, { $slot6 } y { $slot7 } donde exista una carpeta de agente; el inicio del diario lo actualiza y lo agrega para agentes recién configurados, sin volver a agregarlo si lo desinstalas o lo quitas. el skill guía a los agentes para conectarse por { $slot8 } local ({ $slot9 }). en { $slot10 } y { $slot11 }, ejecuta { $slot12 } (o { $slot13 }) para revisar si todo está listo y ver los comandos de configuración local; en mac, llama a { $slot14 }.
+
+site.features.listinginside = dentro
+site.featuresbrowser.showingcount = mostrando { $count } capacidades
+site.featuresbrowser.showingmany = mostrando __COUNT__ capacidades
+site.featuresbrowser.showingzero = mostrando 0 capacidades. prueba con una palabra más corta o con "cualquier dispositivo".
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = aproximadamente { $size } GB para x64

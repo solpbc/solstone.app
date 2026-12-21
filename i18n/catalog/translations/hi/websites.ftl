@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = दोनों रू�
 
 site.brandscript.copied = कॉपी हो गया
 
-site.brandscript.copyfailed = कॉपी नहीं हो सका —
+site.brandscript.copyfailed = कॉपी नहीं हो सका।
 
 site.brandscript.selectandcopy = चुनें और कॉपी करें
 
@@ -2834,7 +2834,7 @@ site.install.connecttoyourjournal = अपने जर्नल से कन�
 
 site.install.copycommands = कमांड कॉपी करें
 
-site.install.copyisunavailablehereselectthetext = यहाँ कॉपी करने का विकल्प उपलब्ध नहीं है। ऊपर का टेक्स्ट चुनें और अपने डिवाइस से कॉपी करें।
+site.install.copyisunavailablehereselectthetext = यहाँ कॉपी करने का विकल्प उपलब्ध नहीं है। ऊपर का टेक्स्ट चुनें और अपने डिवाइस के मेनू से कॉपी करें, या Ctrl+C दबाएँ (Mac पर ⌘C)।
 
 site.install.getthejournalforwindows = { $slot-1 } के लिए जर्नल लें
 
@@ -4607,19 +4607,19 @@ site.worker.androidversion = वर्शन { $version } { $slot-1 } { $slot-2 
 
 site.worker.androidversionsized = वर्शन { $version } { $slot-1 } { $size } { $slot-2 } { $slot-3 } 8.0 और बाद के वर्शन के लिए
 
-site.worker.downloadunavailableandroid = { $slot-1 } का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailableandroid = { $slot-1 } का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablejournalmacos = जर्नल का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablejournalmacos = जर्नल का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablejournalwindows = { $slot-1 } के लिए जर्नल का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablejournalwindows = { $slot-1 } के लिए जर्नल का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablemacboth = Mac का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablemacboth = Mac का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablemacos = { $slot-1 } का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablemacos = { $slot-1 } का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablewear = { $slot-1 } का डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablewear = { $slot-1 } का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
-site.worker.downloadunavailablewindows = { $slot-1 } का सबसे नया डाउनलोड अभी उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
+site.worker.downloadunavailablewindows = { $slot-1 } का सबसे नया डाउनलोड अस्थायी रूप से उपलब्ध नहीं है। थोड़ी देर में फिर कोशिश करें।
 
 site.worker.forandroid80andlater = { $slot-1 } 8.0 और बाद के वर्शन के लिए
 
@@ -4719,3 +4719,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }कोडिंग-एजें
 site.pageinstall.onamacoronwindowswith.v2 = { $slot1 }{ $slot2 }{ $slot3 } के साथ, पंक्ति यह है:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = { $slot-1 } के साथ, { $slot-3 }{ $slot-4 } की कनेक्टर डायरेक्ट्री{ $slot-5 } में सत्यापित { $slot-2 } लिस्टिंग खोलें, या { $slot-4 } की सेटिंग में अपना { $slot-1 } या अपने डोमेन का { $slot-6 } पता कस्टम कनेक्टर के रूप में जोड़ें
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **कोडिंग-एजेंट skill:** Mac, { $slot1 } और { $slot2 } पर सेटअप जहाँ भी कोई एजेंट फ़ोल्डर मौजूद हो, वहाँ { $slot4 }, { $slot5 }, { $slot6 } और { $slot7 } में { $slot3 } skill इंस्टॉल करता है। जर्नल शुरू होने पर इसे ताज़ा करता है और नए सेट किए गए एजेंटों के लिए जोड़ता है, जबकि अनइंस्टॉल करने या हटाने पर यह हटा ही रहता है। यह skill एजेंटों को स्थानीय { $slot8 } ({ $slot9 }) पर कनेक्ट होने का मार्गदर्शन देती है। { $slot10 } और { $slot11 } पर तैयारी और स्थानीय सेटअप कमांड जाँचने के लिए { $slot12 } (या { $slot13 }) चलाएँ। Mac पर { $slot14 } चलाएँ।
+
+site.features.listinginside = अंदर
+site.featuresbrowser.showingcount = { $count } क्षमताएँ दिख रही हैं
+site.featuresbrowser.showingmany = __COUNT__ क्षमताएँ दिख रही हैं
+site.featuresbrowser.showingzero = 0 क्षमताएँ दिख रही हैं। कोई छोटा शब्द या "कोई भी डिवाइस" आज़माएँ।
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = x64 के लिए लगभग { $size } GB

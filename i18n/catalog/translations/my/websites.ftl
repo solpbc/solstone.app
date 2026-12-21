@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = နှစ်မျို
 
 site.brandscript.copied = ကူးယူပြီး
 
-site.brandscript.copyfailed = ကူးယူ၍မရပါ —
+site.brandscript.copyfailed = ကူးယူမအောင်မြင်ပါ။
 
 site.brandscript.selectandcopy = ရွေးပြီး ကူးယူ
 
@@ -2834,7 +2834,7 @@ site.install.connecttoyourjournal = သင့်ဂျာနယ်ကို ခ�
 
 site.install.copycommands = ကွန်မန်းများ ကူးယူ
 
-site.install.copyisunavailablehereselectthetext = ဤနေရာတွင် ကူးယူ၍ မရပါ။ အပေါ်ရှိ စာသားကို ရွေးပြီး စက်ပေါ်တွင် ကူးယူပါ။
+site.install.copyisunavailablehereselectthetext = ဤနေရာတွင် ကူးယူ၍ မရနိုင်ပါ။ အပေါ်ရှိ စာသားကို ရွေးပြီး စက်၏ မီနူးမှ ကူးယူပါ၊ သို့မဟုတ် Ctrl+C (mac တွင် ⌘C) ကို နှိပ်ပါ။
 
 site.install.getthejournalforwindows = { $slot-1 } အတွက် ဂျာနယ် ရယူပါ
 
@@ -4607,19 +4607,19 @@ site.worker.androidversion = ဗားရှင်း { $version } { $slot-1 } {
 
 site.worker.androidversionsized = ဗားရှင်း { $version } { $slot-1 } { $size } { $slot-2 } { $slot-3 } 8.0 နှင့်အထက်အတွက်
 
-site.worker.downloadunavailableandroid = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailableandroid = နောက်ဆုံးထွက် { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablejournalmacos = လတ်တလော ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablejournalmacos = နောက်ဆုံးထွက် ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablejournalwindows = { $slot-1 } အတွက် လတ်တလော ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablejournalwindows = { $slot-1 } အတွက် နောက်ဆုံးထွက် ဂျာနယ် ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablemacboth = လတ်တလော mac ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablemacboth = နောက်ဆုံးထွက် mac ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablemacos = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablemacos = နောက်ဆုံးထွက် { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablewear = { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablewear = နောက်ဆုံးထွက် { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
-site.worker.downloadunavailablewindows = လတ်တလော { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏအကြာတွင် ထပ်စမ်းပါ။
+site.worker.downloadunavailablewindows = နောက်ဆုံးထွက် { $slot-1 } ဒေါင်းလုဒ်ကို ယာယီ မရနိုင်ပါ။ ခဏနေပြီး ထပ်စမ်းပါ။
 
 site.worker.forandroid80andlater = { $slot-1 } 8.0 နှင့်အထက်အတွက်
 
@@ -4719,3 +4719,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }ကုဒ်ရေးအေး�
 site.pageinstall.onamacoronwindowswith.v2 = { $slot1 }{ $slot2 }{ $slot3 } ဖြင့် ဆိုလျှင် ဤစာကြောင်း ဖြစ်သည်:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = { $slot-1 } ဖြင့် { $slot-3 }{ $slot-4 } ၏ ချိတ်ဆက်ကိရိယာ လမ်းညွှန်စာရင်း{ $slot-5 } ရှိ စစ်ဆေးအတည်ပြုပြီး { $slot-2 } စာရင်းကို ဖွင့်ပါ သို့မဟုတ် { $slot-4 } ၏ ဆက်တင်များတွင် သင့် { $slot-1 } သို့မဟုတ် ကိုယ်ပိုင်ဒိုမိန်း { $slot-6 } လိပ်စာကို ကိုယ်ပိုင် ချိတ်ဆက်ကိရိယာအဖြစ် ထည့်ပါ
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **ကုဒ်ရေးအေးဂျင့် skill:** mac၊ { $slot1 } နှင့် { $slot2 } တွင် အေးဂျင့်ဖိုင်တွဲ ရှိရာနေရာတိုင်း၌ စီစဉ်သတ်မှတ်မှုသည် { $slot4 }၊ { $slot5 }၊ { $slot6 } နှင့် { $slot7 } တွင် { $slot3 } skill ကို ထည့်သွင်းပေးသည်။ ဂျာနယ် စတင်ချိန်တိုင်း ယင်းကို ပြန်လည်ဆန်းသစ်ပေးပြီး အသစ်စီစဉ်ထားသည့် အေးဂျင့်များအတွက် ထပ်ထည့်ပေးသော်လည်း သင် ဖြုတ်ချ သို့မဟုတ် ဖယ်ရှားထားပါက ပျောက်နေသည့်အတိုင်း ထားသည်။ ယင်း skill သည် စက်တွင်း { $slot8 } ({ $slot9 }) မှတစ်ဆင့် ချိတ်ဆက်ရန် အေးဂျင့်များကို လမ်းညွှန်ပေးသည်။ { $slot10 } နှင့် { $slot11 } တွင် အဆင်သင့် ဖြစ်မဖြစ်နှင့် စက်တွင်း စီစဉ်သတ်မှတ်မှု ကွန်မန်းများကို စစ်ဆေးရန် { $slot12 } (သို့မဟုတ် { $slot13 }) ကို လုပ်ဆောင်ပါ။ mac တွင် { $slot14 } ကို ခေါ်သုံးပါ။
+
+site.features.listinginside = ခု ပါဝင်သည်
+site.featuresbrowser.showingcount = လုပ်ဆောင်နိုင်စွမ်း { $count } ခု ပြနေသည်
+site.featuresbrowser.showingmany = လုပ်ဆောင်နိုင်စွမ်း __COUNT__ ခု ပြနေသည်
+site.featuresbrowser.showingzero = လုပ်ဆောင်နိုင်စွမ်း 0 ခု ပြနေသည်။ ပိုတိုသည့် စကားလုံး သို့မဟုတ် "မည်သည့်စက်မဆို" ကို စမ်းကြည့်ပါ။
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = x64 အတွက် { $size } GB ခန့်

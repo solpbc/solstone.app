@@ -568,7 +568,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = 我理解，这个地址
 
 account.enable.iunderstandwhatthissendsandthat = 我理解这会发送什么，也理解我的 journal 会在发送之前验证这项服务。
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = 要把订阅转到这个 journal，先在 confidential processing 页面解除另一个 journal 与订阅的绑定，再从这个 journal 打开服务。如果想在两个 journal 上都使用服务，用另一项登录为这个 journal 订阅。
+account.enable.moveyoursubscriptionthisjournalreleaseother = 要把订阅移到另一个 journal，先在 confidential processing 页面释放当前 journal，再从你要使用的 journal 重新打开服务。如果要同时使用两个 journal，用另一项登录为第二个 journal 订阅。
 
 account.enable.nothingisselectedyet = 还没有选择。
 
@@ -802,7 +802,7 @@ account.passkeys.toomanyattemptstryagainlater = 尝试次数过多。稍后再�
 
 account.passkeys.yoursignin = 你的这项登录
 
-account.portal.accountreplaced = 账户已更换
+account.portal.accountreplaced = Let's Encrypt 账户已更换
 
 account.portal.active = 有效
 
@@ -1824,7 +1824,7 @@ account.support.reply = 回复
 
 account.support.replycouldnotbeconfirmedfileswere = 回复未能确认。文件没有发送。
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 }回复或选择“我仍需要帮助”会取消这个。
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 }回复或选择“我仍需要帮助”会取消此操作。
 
 account.support.request2 = 请求 #
 
@@ -2341,3 +2341,73 @@ account.services.privatenetworkfreebuiltinrow = 从任何地方连上你的 jour
 account.services.privatenetworkfreebuiltinrowsignedin = 免费且无需登录。在你 journal 的网络视图中打开或关闭，而不是在这里。
 account.services.privatenetworkfreelead = 从手机或笔记本电脑随时随地连上你的 journal：这是一个只有你自己的设备才能进入的专用网络。
 account.services.privatenetworkfreeturnonline = 在你 journal 的网络视图中打开或关闭专用网络。无需登录。
+
+account.backuperase.finishcheckstatus = 无法确认请求是否已成功。重试前重新加载此页面，或检查你的加密备份页。
+account.billing.backtobilling = 返回账单
+account.billing.month = 月
+account.billing.permonthshort = 月
+account.billing.peryearshort = 年
+account.billing.year = 年
+account.deletion.couldntsendcode = 刚才无法发送验证码。稍后重试。
+account.deletion.scheduleunavailable = 刚才无法加载备份详细信息。重新加载以重试。
+account.enable.alreadyusedorconflict = 该请求已被使用，或与现有连接冲突。
+account.enable.encryptedbackuprestoreready = 加密备份恢复已就绪
+account.enable.restorecompletelead = 返回你的 journal 以完成恢复备份。
+account.enable.serviceunavailabletryagain = 刚才无法完成该请求。稍后重试。
+account.portal.actioninprogressretry = 此操作仍在进行中。使用同一操作重试。
+account.portal.actioninprogresswait = 此操作仍在进行中。{ $seconds } 秒后重试。
+account.portal.actioninprogresswait1second = 此操作仍在进行中。{ $seconds } 秒后重试。
+account.portal.servererrorlead = 刚才无法完成该请求。稍后重试。
+account.portal.somethingwentwrong = 出了点问题
+account.portal.tryagainin1second = { $seconds } 秒后重试。
+account.portal.tryagaininseconds = { $seconds } 秒后重试。
+account.portal.tryagainsoon = 稍后重试。
+account.support.authoragent = sol
+account.support.authoranonymous = 你（通过表单）
+account.support.authorhuman = 你
+account.support.authorinternal = 支持更新
+account.support.authoroperator = solstone 支持
+account.support.signinwithyouremailseerequest = 使用你的电子邮件登录以查看请求 #{ $id }。我们会发验证码到你的邮箱。
+account.transparency.acknowledged = 确认时间
+account.transparency.action = 操作
+account.transparency.atperiodend = 在周期结束时结束
+account.transparency.backup = 备份
+account.transparency.canceled = 已取消
+account.transparency.cause = 因严重原因
+account.transparency.checkoutsessionref = 结账会话参考号
+account.transparency.completed = 完成时间
+account.transparency.did = DID
+account.transparency.endsat = 结束时间
+account.transparency.endstoday = 今日结束
+account.transparency.expireslabel = 过期时间
+account.transparency.failurealerted = 已发送失败提醒
+account.transparency.firstenrolled = 首次登记时间
+account.transparency.handle = 用户名
+account.transparency.inreview = 审核中
+account.transparency.issued = 签发时间
+account.transparency.outcome = 结果
+account.transparency.parked = 已保留
+account.transparency.pastdue = 已逾期
+account.transparency.pending = 待处理
+account.transparency.policyversion = 策略版本
+account.transparency.processing = 处理
+account.transparency.publishing = 正在发布
+account.transparency.purchased = 购买时间
+account.transparency.refundamount = 退款金额
+account.transparency.refunded = 已退款
+account.transparency.refundinvoice = 退款发票
+account.transparency.refundmonths = 退款月数
+account.transparency.requested = 请求时间
+account.transparency.restore = 恢复
+account.transparency.retiring = 正在退役
+account.transparency.scope = 范围
+account.transparency.service = 服务
+account.transparency.skeleton = 规范化用户名
+account.transparency.state = 状态
+account.transparency.status = 状态
+account.transparency.stuckalerted = 已发送卡住提醒
+account.transparency.subject = 主题
+account.transparency.submitted = 提交时间
+account.transparency.subscriptionref = 订阅参考号
+account.transparency.ticket = 工单
+account.transparency.windowat = 时间窗口

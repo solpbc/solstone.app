@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = రెండు రూ�
 
 site.brandscript.copied = కాపీ అయింది
 
-site.brandscript.copyfailed = కాపీ సాధ్యం కాలేదు —
+site.brandscript.copyfailed = కాపీ విఫలమైంది.
 
 site.brandscript.selectandcopy = ఎంచుకుని కాపీ చేయండి
 
@@ -2834,7 +2834,7 @@ site.install.connecttoyourjournal = మీ జర్నల్‌తో కనె
 
 site.install.copycommands = కమాండ్‌లు కాపీ చేయండి
 
-site.install.copyisunavailablehereselectthetext = ఇక్కడ కాపీ అందుబాటులో లేదు. పైన ఉన్న టెక్స్ట్‌ను ఎంచుకుని మీ పరికరం నుండి కాపీ చేయండి
+site.install.copyisunavailablehereselectthetext = ఇక్కడ కాపీ అందుబాటులో లేదు. పైన ఉన్న వచనాన్ని ఎంచుకుని మీ పరికరం మెనూ నుండి కాపీ చేయండి, లేదా Ctrl+C నొక్కండి (macలో ⌘C).
 
 site.install.getthejournalforwindows = { $slot-1 } కోసం జర్నల్‌ను పొందండి
 
@@ -4607,19 +4607,19 @@ site.worker.androidversion = వెర్షన్ { $version } { $slot-1 } { $s
 
 site.worker.androidversionsized = వెర్షన్ { $version } { $slot-1 } { $size } { $slot-2 } { $slot-3 } 8.0 మరియు తర్వాతి వాటి కోసం
 
-site.worker.downloadunavailableandroid = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailableandroid = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablejournalmacos = తాజా జర్నల్ డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablejournalmacos = తాజా journal డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablejournalwindows = { $slot-1 } కోసం తాజా జర్నల్ డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablejournalwindows = { $slot-1 } కోసం తాజా journal డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablemacboth = తాజా mac డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablemacboth = తాజా mac డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablemacos = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablemacos = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablewear = { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablewear = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
-site.worker.downloadunavailablewindows = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కొద్ది సేపట్లో మళ్ళీ ప్రయత్నించండి.
+site.worker.downloadunavailablewindows = తాజా { $slot-1 } డౌన్‌లోడ్ తాత్కాలికంగా అందుబాటులో లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి.
 
 site.worker.forandroid80andlater = { $slot-1 } 8.0 మరియు తర్వాతి వాటి కోసం
 
@@ -4720,3 +4720,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }coding-agent skill:{ $slot2 } m
 site.pageinstall.onamacoronwindowswith.v2 = { $slot1 }{ $slot2 }{ $slot3 } తో, ఆ లైన్ ఇది:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = { $slot-1 } తో, { $slot-3 }{ $slot-4 } కనెక్టర్ డైరెక్టరీలోని{ $slot-5 } ధృవీకరించిన { $slot-2 } జాబితాను తెరవండి, లేదా { $slot-4 } సెట్టింగ్‌లలో మీ { $slot-1 } లేదా సొంత డొమైన్ { $slot-6 } చిరునామాను కస్టమ్ కనెక్టర్‌గా చేర్చండి
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **coding-agent skill:** mac, { $slot1 }, { $slot2 } లలో, ఏజెంట్ ఫోల్డర్ ఉన్న ప్రతిచోటా సెటప్ { $slot4 }, { $slot5 }, { $slot6 }, { $slot7 } లలో { $slot3 } skill ను ఇన్‌స్టాల్ చేస్తుంది; జర్నల్ స్టార్టప్ దాన్ని రిఫ్రెష్ చేసి కొత్తగా కాన్ఫిగర్ చేసిన ఏజెంట్‌ల కోసం చేర్చుతుంది, మీరు అన్‌ఇన్‌స్టాల్ చేసినా లేదా తీసివేసినా దాన్ని మళ్ళీ వేయదు. లోకల్ { $slot8 } ({ $slot9 }) ద్వారా కనెక్ట్ అవ్వడానికి ఈ skill ఏజెంట్‌లకు మార్గనిర్దేశం చేస్తుంది. { $slot10 }, { $slot11 } లలో, సిద్ధత, లోకల్ సెటప్ కమాండ్‌లను సరిచూడడానికి { $slot12 } (లేదా { $slot13 }) నడపండి; mac లో, { $slot14 } కాల్ చేయండి.
+
+site.features.listinginside = లోపల
+site.featuresbrowser.showingcount = { $count } సామర్థ్యాలను చూపిస్తోంది
+site.featuresbrowser.showingmany = __COUNT__ సామర్థ్యాలను చూపిస్తోంది
+site.featuresbrowser.showingzero = 0 సామర్థ్యాలను చూపిస్తోంది. చిన్న పదాన్ని, లేదా "ఏదైనా పరికరం" ప్రయత్నించండి.
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = x64 కోసం సుమారు { $size } GB

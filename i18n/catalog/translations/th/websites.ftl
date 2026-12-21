@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = ใช้ได้สอ
 
 site.brandscript.copied = คัดลอกแล้ว
 
-site.brandscript.copyfailed = คัดลอกไม่ได้ —
+site.brandscript.copyfailed = คัดลอกไม่สำเร็จ
 
 site.brandscript.selectandcopy = เลือกแล้วคัดลอก
 
@@ -2680,7 +2680,7 @@ site.install.connecttoyourjournal = เชื่อมต่อกับ journal
 
 site.install.copycommands = คัดลอกคำสั่ง
 
-site.install.copyisunavailablehereselectthetext = คัดลอกจากตรงนี้ไม่ได้ เลือกข้อความด้านบนแล้วคัดลอกด้วยอุปกรณ์ของคุณ
+site.install.copyisunavailablehereselectthetext = คัดลอกจากตรงนี้ไม่ได้ เลือกข้อความด้านบนแล้วคัดลอกผ่านเมนูของอุปกรณ์ หรือกด Ctrl+C (⌘C บน mac)
 
 site.install.getthejournalforwindows = ดาวน์โหลด journal สำหรับ { $slot-1 }
 
@@ -4024,19 +4024,19 @@ site.worker.androidversion = รุ่น { $version } { $slot-1 } สำหร�
 
 site.worker.androidversionsized = รุ่น { $version } { $slot-1 } { $size } { $slot-2 } สำหรับ { $slot-3 } 8.0 ขึ้นไป
 
-site.worker.downloadunavailableandroid = ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailableandroid = ตอนนี้ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablejournalmacos = ดาวน์โหลด journal รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablejournalmacos = ตอนนี้ดาวน์โหลด journal รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablejournalwindows = ดาวน์โหลด journal รุ่นล่าสุดสำหรับ { $slot-1 } ไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablejournalwindows = ตอนนี้ดาวน์โหลด journal รุ่นล่าสุดสำหรับ { $slot-1 } ไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablemacboth = ดาวน์โหลดรุ่นล่าสุดสำหรับ mac ไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablemacboth = ตอนนี้ดาวน์โหลดรุ่นล่าสุดสำหรับ mac ไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablemacos = ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablemacos = ตอนนี้ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablewear = ดาวน์โหลด { $slot-1 } ไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablewear = ตอนนี้ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
-site.worker.downloadunavailablewindows = ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
+site.worker.downloadunavailablewindows = ตอนนี้ดาวน์โหลด { $slot-1 } รุ่นล่าสุดไม่ได้ชั่วคราว ลองอีกครั้งในอีกสักครู่
 
 site.worker.forandroid80andlater = สำหรับ { $slot-1 } 8.0 ขึ้นไป
 
@@ -4719,3 +4719,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }skill สำหรับเอ�
 site.pageinstall.onamacoronwindowswith.v2 = เมื่อใช้ { $slot1 }{ $slot2 }{ $slot3 } ให้ใช้บรรทัดนี้
 site.pageintegrate.addacustomconnectorinclaudes.v2 = เมื่อใช้ { $slot-1 } ให้เปิดรายการ { $slot-2 } ที่ยืนยันแล้วใน{ $slot-3 }ไดเรกทอรีตัวเชื่อมต่อของ { $slot-4 }{ $slot-5 } หรือเพิ่มที่อยู่ { $slot-1 } ของคุณ หรือที่อยู่ { $slot-6 } บนโดเมนของคุณเองเป็นตัวเชื่อมต่อแบบกำหนดเองในการตั้งค่าของ { $slot-4 }
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill สำหรับเอเจนต์เขียนโค้ด:** บน mac, { $slot1 } และ { $slot2 } การตั้งค่าจะติดตั้ง skill { $slot3 } ใน { $slot4 }, { $slot5 }, { $slot6 } และ { $slot7 } ทุกที่ที่มีโฟลเดอร์เอเจนต์ ตอนเริ่มทำงาน journal จะอัปเดต skill นี้และเพิ่มให้เอเจนต์ที่ตั้งค่าใหม่ โดยไม่ติดตั้งซ้ำหากคุณถอนการติดตั้งหรือนำออกไปแล้ว skill นี้จะแนะนำให้เอเจนต์เชื่อมต่อผ่าน { $slot8 } ภายในเครื่อง ({ $slot9 }) บน { $slot10 } และ { $slot11 } ให้รัน { $slot12 } (หรือ { $slot13 }) เพื่อเช็กความพร้อมและคำสั่งตั้งค่าภายในเครื่อง ส่วนบน mac ให้เรียก { $slot14 }
+
+site.features.listinginside = ด้านใน
+site.featuresbrowser.showingcount = แสดงความสามารถ { $count } รายการ
+site.featuresbrowser.showingmany = แสดงความสามารถ __COUNT__ รายการ
+site.featuresbrowser.showingzero = แสดงความสามารถ 0 รายการ ลองใช้คำที่สั้นลง หรือเลือก "อุปกรณ์ใดก็ได้"
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = ประมาณ { $size } GB สำหรับ x64

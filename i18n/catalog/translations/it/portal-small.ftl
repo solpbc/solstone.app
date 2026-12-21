@@ -314,7 +314,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ho capito che la registr
 
 account.enable.iunderstandwhatthissendsandthat = ho capito quali dati vengono inviati e che il mio diario verifica il servizio prima di inviarli.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare l'abbonamento su questo diario, libera l'altro dalla pagina dell'elaborazione confidenziale. poi riattiva l'elaborazione da questo diario. per usarla su entrambi, usa un altro accesso e sottoscrivi lì un abbonamento per questo diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare il tuo abbonamento su un altro diario, libera quello attuale nella pagina dell'elaborazione confidenziale, poi riattivalo dal diario che vuoi. per usarli entrambi, usa un altro accesso e abbonati lì per il secondo diario.
 
 account.enable.nothingisselectedyet = non è ancora selezionato niente.
 
@@ -542,7 +542,7 @@ account.passkeys.toomanyattemptstryagainlater = troppi tentativi; riprova più t
 
 account.passkeys.yoursignin = il tuo accesso
 
-account.portal.accountreplaced = account sostituito
+account.portal.accountreplaced = account Let's Encrypt sostituito
 
 account.portal.active = attive
 
@@ -1456,7 +1456,7 @@ account.support.ifaserviceisntworkingthe = se un servizio non funziona, la
 
 account.support.inprogress = in corso
 
-account.support.istillneedhelp = Mi serve ancora aiuto
+account.support.istillneedhelp = mi serve ancora aiuto
 
 account.support.iunderstandthatsupportservicepermanentlyremoves = capisco che il servizio di supporto rimuove definitivamente i dettagli inviati con la richiesta, compresi l'oggetto, i messaggi, i file e la classificazione interna. restano un contrassegno essenziale di chiusura, solo i dati di titolarità e chiusura necessari per mostrarmelo e dati limitati sulle consegne e sui nuovi tentativi.
 
@@ -1490,7 +1490,7 @@ account.support.reply = rispondi
 
 account.support.replycouldnotbeconfirmedfileswere = non è stato possibile confermare la risposta. i file non sono stati inviati.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } rispondere o scegliere "Mi serve ancora aiuto" annulla la rimozione programmata.
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } rispondere o scegliere "mi serve ancora aiuto" annulla questa operazione.
 
 account.support.request2 = richiesta #
 
@@ -2351,3 +2351,73 @@ account.services.privatenetworkfreebuiltinrow = connettiti al tuo diario da qual
 account.services.privatenetworkfreebuiltinrowsignedin = gratuito, senza accesso. attivalo o disattivalo nella vista rete del tuo diario, non qui.
 account.services.privatenetworkfreelead = connettiti al tuo diario dal telefono o dal portatile, da qualsiasi luogo: una rete privata in cui solo i tuoi dispositivi possono entrare.
 account.services.privatenetworkfreeturnonline = attiva o disattiva la rete privata nella vista rete del tuo diario. non serve accedere.
+
+account.backuperase.finishcheckstatus = non è stato possibile confermare se la richiesta sia andata a buon fine. ricarica questa pagina o controlla la tua pagina del backup cifrato prima di riprovare.
+account.billing.backtobilling = torna alla fatturazione
+account.billing.month = mese
+account.billing.permonthshort = mese
+account.billing.peryearshort = anno
+account.billing.year = anno
+account.deletion.couldntsendcode = non siamo riusciti a inviare un codice di verifica ora. riprova tra un momento.
+account.deletion.scheduleunavailable = non è stato possibile caricare i dettagli del backup ora. ricarica per riprovare.
+account.enable.alreadyusedorconflict = quella richiesta è già stata usata o è in conflitto con una connessione esistente.
+account.enable.encryptedbackuprestoreready = il ripristino del backup cifrato è pronto
+account.enable.restorecompletelead = torna al tuo diario per completare il ripristino del backup.
+account.enable.serviceunavailabletryagain = non siamo riusciti a completare questa richiesta ora. riprova tra un momento.
+account.portal.actioninprogressretry = questa azione è ancora in corso. riprova con la stessa azione.
+account.portal.actioninprogresswait = questa azione è ancora in corso. riprova tra { $seconds } secondi.
+account.portal.actioninprogresswait1second = questa azione è ancora in corso. riprova tra { $seconds } secondo.
+account.portal.servererrorlead = non siamo riusciti a completare questa richiesta ora. riprova tra un momento.
+account.portal.somethingwentwrong = qualcosa è andato storto
+account.portal.tryagainin1second = riprova tra { $seconds } secondo.
+account.portal.tryagaininseconds = riprova tra { $seconds } secondi.
+account.portal.tryagainsoon = riprova tra poco.
+account.support.authoragent = sol
+account.support.authoranonymous = tu (tramite il modulo)
+account.support.authorhuman = tu
+account.support.authorinternal = aggiornamento del supporto
+account.support.authoroperator = supporto solstone
+account.support.signinwithyouremailseerequest = accedi con la tua email per vedere la richiesta #{ $id }. ti invieremo un codice via email.
+account.transparency.acknowledged = ricevuto
+account.transparency.action = azione
+account.transparency.atperiodend = termina a fine periodo
+account.transparency.backup = backup
+account.transparency.canceled = disdetto
+account.transparency.cause = per giusta causa
+account.transparency.checkoutsessionref = riferimento sessione di pagamento
+account.transparency.completed = completato
+account.transparency.did = DID
+account.transparency.endsat = termina
+account.transparency.endstoday = termina oggi
+account.transparency.expireslabel = scade
+account.transparency.failurealerted = avviso errore inviato
+account.transparency.firstenrolled = prima iscrizione
+account.transparency.handle = handle
+account.transparency.inreview = in revisione
+account.transparency.issued = emesso
+account.transparency.outcome = esito
+account.transparency.parked = parcheggiato
+account.transparency.pastdue = scaduto
+account.transparency.pending = in attesa
+account.transparency.policyversion = versione dell'informativa
+account.transparency.processing = elaborazione
+account.transparency.publishing = pubblicazione in corso
+account.transparency.purchased = acquistato
+account.transparency.refundamount = importo del rimborso
+account.transparency.refunded = rimborsato
+account.transparency.refundinvoice = fattura di rimborso
+account.transparency.refundmonths = mesi rimborsati
+account.transparency.requested = richiesto
+account.transparency.restore = ripristino
+account.transparency.retiring = in dismissione
+account.transparency.scope = ambito
+account.transparency.service = servizio
+account.transparency.skeleton = handle normalizzato
+account.transparency.state = stato
+account.transparency.status = stato
+account.transparency.stuckalerted = avviso blocco inviato
+account.transparency.subject = oggetto
+account.transparency.submitted = inviato
+account.transparency.subscriptionref = riferimento abbonamento
+account.transparency.ticket = ticket
+account.transparency.windowat = finestra

@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = 两种方案都可以：
 
 site.brandscript.copied = 已复制
 
-site.brandscript.copyfailed = 复制失败：
+site.brandscript.copyfailed = 复制失败。
 
 site.brandscript.selectandcopy = 选择并复制
 
@@ -2834,7 +2834,7 @@ site.install.connecttoyourjournal = 连接到你的 journal
 
 site.install.copycommands = 复制命令
 
-site.install.copyisunavailablehereselectthetext = 这里不能自动复制。选中上方文字，用设备的复制功能复制。
+site.install.copyisunavailablehereselectthetext = 这里无法复制。选中上方文字并从设备菜单复制，或按 Ctrl+C（mac 上按 ⌘C）。
 
 site.install.getthejournalforwindows = 获取用于 { $slot-1 } 的 journal
 
@@ -4617,7 +4617,7 @@ site.worker.downloadunavailablemacboth = 最新的 mac 下载暂时不可用。�
 
 site.worker.downloadunavailablemacos = 最新的 { $slot-1 } 下载暂时不可用。稍后重试。
 
-site.worker.downloadunavailablewear = { $slot-1 } 下载暂时不可用。稍后重试。
+site.worker.downloadunavailablewear = 最新的 { $slot-1 } 下载暂时不可用。稍后重试。
 
 site.worker.downloadunavailablewindows = 最新的 { $slot-1 } 下载暂时不可用。稍后重试。
 
@@ -4719,3 +4719,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }编程智能体 skill：{ $slot
 site.pageinstall.onamacoronwindowswith.v2 = 使用 { $slot1 }{ $slot2 }{ $slot3 } 时，这一行是：
 site.pageintegrate.addacustomconnectorinclaudes.v2 = 使用 { $slot-1 } 时，在 { $slot-3 }{ $slot-4 } 的连接器目录{ $slot-5 }中打开已验证的 { $slot-2 } 条目，或在 { $slot-4 } 的设置中将你的 { $slot-1 } 或自有域名 { $slot-6 } 地址添加为自定义连接器
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **编程智能体 skill：** 在 mac、{ $slot1 } 和 { $slot2 } 上，只要存在智能体文件夹，安装程序就会在 { $slot4 }、{ $slot5 }、{ $slot6 } 和 { $slot7 } 中安装 { $slot3 } skill；journal 启动时会刷新它，并为新配置的智能体添加它，如果你将其卸载或移除，它就会保持移除状态。该 skill 会引导智能体通过本地 { $slot8 }（{ $slot9 }）连接。在 { $slot10 } 和 { $slot11 } 上，运行 { $slot12 }（或 { $slot13 }）检查就绪状态和本地设置命令；在 mac 上，调用 { $slot14 }。
+
+site.features.listinginside = 项
+site.featuresbrowser.showingcount = 显示 { $count } 项功能
+site.featuresbrowser.showingmany = 显示 __COUNT__ 项功能
+site.featuresbrowser.showingzero = 显示 0 项功能。试试更短的词，或选择“任何设备”。
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = x64 版约 { $size } GB

@@ -752,7 +752,7 @@ site.brandmerch.twooptionsbothrightthesolarinstrument = zwei Möglichkeiten, bei
 
 site.brandscript.copied = kopiert
 
-site.brandscript.copyfailed = das Kopieren ist nicht gelungen —
+site.brandscript.copyfailed = Kopieren fehlgeschlagen.
 
 site.brandscript.selectandcopy = auswählen und kopieren
 
@@ -2680,7 +2680,7 @@ site.install.connecttoyourjournal = mit deinem Journal verbinden
 
 site.install.copycommands = Befehle kopieren
 
-site.install.copyisunavailablehereselectthetext = Kopieren ist hier nicht möglich. wähle den Text oben aus und kopiere ihn von deinem Gerät
+site.install.copyisunavailablehereselectthetext = Kopieren ist hier nicht verfügbar. wähle den Text oben aus und kopiere ihn über das Menü deines Geräts, oder drücke Strg+C (⌘C auf dem Mac).
 
 site.install.getthejournalforwindows = das Journal für { $slot-1 } holen
 
@@ -4024,19 +4024,19 @@ site.worker.androidversion = Version { $version } { $slot-1 } für { $slot-2 } 8
 
 site.worker.androidversionsized = Version { $version } { $slot-1 } { $size } { $slot-2 } für { $slot-3 } 8.0 und neuer
 
-site.worker.downloadunavailableandroid = Der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailableandroid = der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablejournalmacos = Der neueste Journal-Download ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailablejournalmacos = der neueste Journal-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablejournalwindows = Der neueste Journal-Download für { $slot-1 } ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailablejournalwindows = der neueste Journal-Download für { $slot-1 } ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablemacboth = Der neueste Mac-Download ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailablemacboth = der neueste Mac-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablemacos = Der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailablemacos = der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablewear = der { $slot-1 }-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
+site.worker.downloadunavailablewear = der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
-site.worker.downloadunavailablewindows = Der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. Versuch es in Kürze noch einmal.
+site.worker.downloadunavailablewindows = der neueste { $slot-1 }-Download ist vorübergehend nicht verfügbar. versuch es in Kürze noch einmal.
 
 site.worker.forandroid80andlater = für { $slot-1 } 8.0 und neuer
 
@@ -4719,3 +4719,10 @@ site.pageinstall.codingagentskill.v2 = { $slot1 }Coding-Agent-Skill:{ $slot2 } a
 site.pageinstall.onamacoronwindowswith.v2 = mit { $slot1 }{ $slot2 }{ $slot3 } lautet die Zeile:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = öffne mit { $slot-1 } den verifizierten { $slot-2 }-Eintrag im { $slot-3 }Connector-Verzeichnis von { $slot-4 }{ $slot-5 }, oder füge deine { $slot-1 }-Adresse oder die { $slot-6 }-Adresse deiner eigenen Domain als eigenen Connector in den Einstellungen von { $slot-4 } hinzu
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **Coding-Agent-Skill:** auf dem Mac, unter { $slot1 } und { $slot2 } installiert die Einrichtung überall dort, wo ein Agentenordner vorhanden ist, den { $slot3 }-Skill in { $slot4 }, { $slot5 }, { $slot6 } und { $slot7 }; beim Start des Journals wird er aktualisiert und für neu eingerichtete Agenten hinzugefügt und bleibt weg, wenn du ihn deinstallierst oder entfernst. der Skill führt Agenten dazu, sich über lokales { $slot8 } ({ $slot9 }) zu verbinden. führe unter { $slot10 } und { $slot11 } { $slot12 } (oder { $slot13 }) aus, um Bereitschaft und lokale Einrichtungsbefehle zu prüfen; auf dem Mac rufe { $slot14 } auf.
+
+site.features.listinginside = darin
+site.featuresbrowser.showingcount = angezeigt: { $count } Funktionen
+site.featuresbrowser.showingmany = angezeigt: __COUNT__ Funktionen
+site.featuresbrowser.showingzero = angezeigt: 0 Funktionen. versuch es mit einem kürzeren Wort oder mit "jedes Gerät".
+site.featuresdevices.appstore = { $slot-1 }
+site.worker.aboutgbx64 = etwa { $size } GB für x64

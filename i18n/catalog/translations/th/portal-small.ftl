@@ -568,7 +568,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ฉันเข้าใ
 
 account.enable.iunderstandwhatthissendsandthat = ฉันเข้าใจว่าระบบนี้ส่งอะไร และ journal ของฉันตรวจสอบบริการก่อนส่ง
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = หากต้องการย้ายการสมัครสมาชิกมาที่ journal นี้ ให้ยกเลิกการผูก journal อีกอันในหน้า confidential processing แล้วเปิดบริการจาก journal นี้อีกครั้ง หากต้องการใช้ทั้งสอง ให้ใช้ข้อมูลการลงชื่อเข้าใช้อื่นและสมัครสมาชิกสำหรับ journal นี้ที่นั่น
+account.enable.moveyoursubscriptionthisjournalreleaseother = หากต้องการย้ายการสมัครสมาชิกไปยัง journal อื่น ให้ยกเลิกการผูก journal ปัจจุบันในหน้า confidential processing แล้วเปิดบริการอีกครั้งจาก journal ที่ต้องการ หากต้องการใช้ทั้งสอง ให้ใช้ข้อมูลการลงชื่อเข้าใช้อื่นและสมัครสมาชิกสำหรับ journal ที่สองที่นั่น
 
 account.enable.nothingisselectedyet = ยังไม่ได้เลือกอะไร
 
@@ -802,7 +802,7 @@ account.passkeys.toomanyattemptstryagainlater = ลองหลายครั�
 
 account.passkeys.yoursignin = ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
-account.portal.accountreplaced = เปลี่ยนบัญชีแล้ว
+account.portal.accountreplaced = เปลี่ยนบัญชี Let's Encrypt แล้ว
 
 account.portal.active = ใช้งานอยู่
 
@@ -1790,7 +1790,7 @@ account.support.ifaserviceisntworkingthe = หากบริการทำง�
 
 account.support.inprogress = กำลังดำเนินการ
 
-account.support.istillneedhelp = ฉันยังต้องการความช่วยเหลือ
+account.support.istillneedhelp = ยังต้องการความช่วยเหลือ
 
 account.support.iunderstandthatsupportservicepermanentlyremoves = ฉันเข้าใจว่าบริการช่วยเหลือจะลบรายละเอียดคำขอที่ส่งมาอย่างถาวร รวมถึงหัวข้อ ข้อความ ไฟล์ และการจัดประเภทขณะดำเนินการ จะเหลือเพียงข้อมูลขั้นต่ำที่ระบุว่าคำขอปิดแล้ว รายการข้อมูลเกี่ยวกับเจ้าของและการปิดที่จำเป็นเพื่อแสดงข้อมูลให้ฉันเห็น และบันทึกการส่งกับการลองใหม่ที่จำกัดไว้
 
@@ -1824,7 +1824,7 @@ account.support.reply = ตอบกลับ
 
 account.support.replycouldnotbeconfirmedfileswere = ยืนยันการตอบกลับไม่ได้ ระบบยังไม่ได้ส่งไฟล์
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } การตอบกลับหรือเลือก "ฉันยังต้องการความช่วยเหลือ" จะยกเลิกการลบนี้
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } การตอบกลับหรือเลือก "ยังต้องการความช่วยเหลือ" จะยกเลิกการลบนี้
 
 account.support.request2 = คำขอ #
 
@@ -2341,3 +2341,73 @@ account.services.privatenetworkfreebuiltinrow = เชื่อมต่อก�
 account.services.privatenetworkfreebuiltinrowsignedin = ฟรี ไม่ต้องลงชื่อเข้าใช้ เปิดหรือปิดได้ในมุมมองเครือข่ายของ journal ไม่ใช่ที่นี่
 account.services.privatenetworkfreelead = เชื่อมต่อกับ journal จากโทรศัพท์หรือแล็ปท็อปของคุณได้จากทุกที่ เครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเองเท่านั้นที่เข้าได้
 account.services.privatenetworkfreeturnonline = เปิดหรือปิดเครือข่ายส่วนตัวได้ในมุมมองเครือข่ายของ journal ไม่ต้องลงชื่อเข้าใช้
+
+account.backuperase.finishcheckstatus = ยืนยันไม่ได้ว่าคำขอส่งผ่านหรือไม่ โหลดหน้านี้ใหม่หรือตรวจสอบหน้าข้อมูลสำรองที่เข้ารหัสก่อนลองอีกครั้ง
+account.billing.backtobilling = กลับไปที่การเรียกเก็บเงิน
+account.billing.month = เดือน
+account.billing.permonthshort = เดือน
+account.billing.peryearshort = ปี
+account.billing.year = ปี
+account.deletion.couldntsendcode = ตอนนี้ส่งรหัสยืนยันไม่ได้ ลองอีกครั้งในอีกสักครู่
+account.deletion.scheduleunavailable = ตอนนี้โหลดรายละเอียดข้อมูลสำรองไม่ได้ โหลดหน้าใหม่เพื่อลองอีกครั้ง
+account.enable.alreadyusedorconflict = คำขอนั้นถูกใช้ไปแล้วหรือขัดแย้งกับการเชื่อมต่อที่มีอยู่
+account.enable.encryptedbackuprestoreready = พร้อมกู้คืนข้อมูลสำรองที่เข้ารหัสแล้ว
+account.enable.restorecompletelead = กลับไปที่ journal ของคุณเพื่อกู้คืนข้อมูลสำรองให้เสร็จ
+account.enable.serviceunavailabletryagain = ตอนนี้ดำเนินการตามคำขอนั้นไม่สำเร็จ ลองอีกครั้งในอีกสักครู่
+account.portal.actioninprogressretry = การดำเนินการนี้ยังทำอยู่ ลองอีกครั้งด้วยคำสั่งเดิม
+account.portal.actioninprogresswait = การดำเนินการนี้ยังทำอยู่ ลองอีกครั้งในอีก { $seconds } วินาที
+account.portal.actioninprogresswait1second = การดำเนินการนี้ยังทำอยู่ ลองอีกครั้งในอีก { $seconds } วินาที
+account.portal.servererrorlead = ตอนนี้ดำเนินการตามคำขอนั้นไม่สำเร็จ ลองอีกครั้งในอีกสักครู่
+account.portal.somethingwentwrong = เกิดข้อผิดพลาด
+account.portal.tryagainin1second = ลองอีกครั้งในอีก { $seconds } วินาที
+account.portal.tryagaininseconds = ลองอีกครั้งในอีก { $seconds } วินาที
+account.portal.tryagainsoon = ลองอีกครั้งในอีกสักครู่
+account.support.authoragent = sol
+account.support.authoranonymous = คุณ (ผ่านแบบฟอร์ม)
+account.support.authorhuman = คุณ
+account.support.authorinternal = อัปเดตจากฝ่ายช่วยเหลือ
+account.support.authoroperator = ฝ่ายช่วยเหลือ solstone
+account.support.signinwithyouremailseerequest = ลงชื่อเข้าใช้ด้วยอีเมลของคุณเพื่อดูคำขอ #{ $id } เราจะส่งรหัสไปที่อีเมลของคุณ
+account.transparency.acknowledged = รับทราบแล้ว
+account.transparency.action = การดำเนินการ
+account.transparency.atperiodend = สิ้นสุดเมื่อครบรอบ
+account.transparency.backup = ข้อมูลสำรอง
+account.transparency.canceled = ยกเลิกแล้ว
+account.transparency.cause = มีเหตุอันควร
+account.transparency.checkoutsessionref = เลขอ้างอิงเซสชันการชำระเงิน
+account.transparency.completed = เสร็จสมบูรณ์แล้ว
+account.transparency.did = DID
+account.transparency.endsat = สิ้นสุด
+account.transparency.endstoday = สิ้นสุดวันนี้
+account.transparency.expireslabel = หมดอายุ
+account.transparency.failurealerted = แจ้งเตือนเมื่อล้มเหลว
+account.transparency.firstenrolled = ลงทะเบียนครั้งแรก
+account.transparency.handle = แฮนเดิล
+account.transparency.inreview = กำลังตรวจทาน
+account.transparency.issued = ออกให้เมื่อ
+account.transparency.outcome = ผลลัพธ์
+account.transparency.parked = พักใช้งานอยู่
+account.transparency.pastdue = ค้างชำระ
+account.transparency.pending = รอดำเนินการ
+account.transparency.policyversion = เวอร์ชันนโยบาย
+account.transparency.processing = การประมวลผล
+account.transparency.publishing = กำลังเผยแพร่
+account.transparency.purchased = ซื้อเมื่อ
+account.transparency.refundamount = จำนวนเงินคืน
+account.transparency.refunded = คืนเงินแล้ว
+account.transparency.refundinvoice = ใบแจ้งหนี้การคืนเงิน
+account.transparency.refundmonths = จำนวนเดือนที่คืนเงิน
+account.transparency.requested = ร้องขอเมื่อ
+account.transparency.restore = การกู้คืน
+account.transparency.retiring = กำลังเลิกใช้
+account.transparency.scope = ขอบเขต
+account.transparency.service = บริการ
+account.transparency.skeleton = แฮนเดิลที่ปรับรูปแบบแล้ว
+account.transparency.state = สถานะ
+account.transparency.status = สถานะ
+account.transparency.stuckalerted = แจ้งเตือนเมื่อค้าง
+account.transparency.subject = หัวข้อ
+account.transparency.submitted = ส่งเมื่อ
+account.transparency.subscriptionref = เลขอ้างอิงการสมัครสมาชิก
+account.transparency.ticket = คำขอช่วยเหลือ
+account.transparency.windowat = ช่วงเวลา

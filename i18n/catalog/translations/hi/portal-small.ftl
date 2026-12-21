@@ -570,7 +570,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = मुझे यह स�
 
 account.enable.iunderstandwhatthissendsandthat = मुझे यह समझ में आया है कि इससे क्या भेजा जाता है और मेरा जर्नल भेजने से पहले सेवा सत्यापित करता है।
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = सदस्यता इस जर्नल पर लाने के लिए, गोपनीय प्रोसेसिंग पेज से दूसरे जर्नल को सदस्यता से हटाएँ। फिर इस जर्नल से इसे दोबारा चालू करें। दोनों पर इस्तेमाल करने के लिए दूसरा साइन-इन रिकॉर्ड इस्तेमाल करें और वहाँ इस जर्नल के लिए सदस्यता लें।
+account.enable.moveyoursubscriptionthisjournalreleaseother = अपनी सदस्यता दूसरे जर्नल पर ले जाने के लिए अपने गोपनीय प्रोसेसिंग पेज से मौजूदा जर्नल को मुक्त करें, फिर जिस जर्नल पर इसे चाहिए वहाँ से इसे फिर चालू करें। दोनों पर इस्तेमाल करने के लिए कोई अलग साइन-इन रिकॉर्ड इस्तेमाल करें और वहाँ दूसरे जर्नल के लिए सदस्यता लें।
 
 account.enable.nothingisselectedyet = अभी कुछ भी नहीं चुना गया है।
 
@@ -804,7 +804,7 @@ account.passkeys.toomanyattemptstryagainlater = बहुत ज़्याद�
 
 account.passkeys.yoursignin = आपका साइन-इन रिकॉर्ड
 
-account.portal.accountreplaced = खाता बदला गया
+account.portal.accountreplaced = Let's Encrypt खाता बदला गया
 
 account.portal.active = सक्रिय
 
@@ -1795,7 +1795,7 @@ account.support.ifaserviceisntworkingthe = कोई सेवा काम न 
 
 account.support.inprogress = जारी है
 
-account.support.istillneedhelp = मुझे अभी भी मदद चाहिए
+account.support.istillneedhelp = मुझे अब भी मदद चाहिए
 
 account.support.iunderstandthatsupportservicepermanentlyremoves = मुझे यह समझ में आया है कि सहायता सेवा अनुरोध में भेजी गई जानकारी हमेशा के लिए हटा देती है। इसमें विषय, संदेश, फ़ाइलें और काम के लिए किया गया वर्गीकरण शामिल हैं। सिर्फ़ बंद होने का एक संक्षिप्त निशान, उसे मुझे दिखाने के लिए ज़रूरी सीमित स्वामित्व और बंद होने के रिकॉर्ड, और भेजने व फिर कोशिश करने के सीमित रिकॉर्ड बचे रहते हैं।
 
@@ -1829,7 +1829,7 @@ account.support.reply = जवाब दें
 
 account.support.replycouldnotbeconfirmedfileswere = जवाब की पुष्टि नहीं हो सकी। फ़ाइलें नहीं भेजी गईं।
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } जवाब देने या "मुझे अभी भी मदद चाहिए" चुनने से यह रद्द हो जाता है।
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } जवाब देने या "मुझे अब भी मदद चाहिए" चुनने से यह रद्द हो जाता है।
 
 account.support.request2 = अनुरोध #
 
@@ -2346,3 +2346,73 @@ account.services.privatenetworkfreebuiltinrow = कहीं से भी अ�
 account.services.privatenetworkfreebuiltinrowsignedin = मुफ़्त और बिना साइन-इन के। इसे यहाँ नहीं, बल्कि अपने जर्नल के नेटवर्क व्यू में चालू या बंद करें।
 account.services.privatenetworkfreelead = अपने फ़ोन या लैपटॉप से, कहीं से भी अपने जर्नल तक पहुँचें: एक ऐसा निजी नेटवर्क जिसमें सिर्फ़ आपके अपने डिवाइस शामिल हो सकते हैं।
 account.services.privatenetworkfreeturnonline = अपने जर्नल के नेटवर्क व्यू में निजी नेटवर्क चालू या बंद करें। साइन-इन की ज़रूरत नहीं।
+
+account.backuperase.finishcheckstatus = पुष्टि नहीं हो सकी कि अनुरोध पूरा हुआ या नहीं। फिर कोशिश करने से पहले यह पेज फिर लोड करें या अपना एन्क्रिप्टेड बैकअप पेज जाँचें।
+account.billing.backtobilling = बिलिंग पर वापस जाएँ
+account.billing.month = महीना
+account.billing.permonthshort = माह
+account.billing.peryearshort = वर्ष
+account.billing.year = वर्ष
+account.deletion.couldntsendcode = हम अभी सत्यापन कोड नहीं भेज सके। थोड़ी देर में फिर कोशिश करें।
+account.deletion.scheduleunavailable = अभी बैकअप का विवरण लोड नहीं हो सका। फिर कोशिश करने के लिए पेज फिर लोड करें।
+account.enable.alreadyusedorconflict = वह अनुरोध पहले ही इस्तेमाल हो चुका है या किसी मौजूदा कनेक्शन से टकराता है।
+account.enable.encryptedbackuprestoreready = एन्क्रिप्टेड बैकअप रीस्टोर के लिए तैयार है
+account.enable.restorecompletelead = अपना बैकअप रीस्टोर करने का काम पूरा करने के लिए अपने जर्नल पर वापस जाएँ।
+account.enable.serviceunavailabletryagain = हम अभी वह अनुरोध पूरा नहीं कर सके। थोड़ी देर में फिर कोशिश करें।
+account.portal.actioninprogressretry = यह कार्रवाई अभी जारी है। इसी कार्रवाई के साथ फिर कोशिश करें।
+account.portal.actioninprogresswait = यह कार्रवाई अभी जारी है। { $seconds } सेकंड में फिर कोशिश करें।
+account.portal.actioninprogresswait1second = यह कार्रवाई अभी जारी है। { $seconds } सेकंड में फिर कोशिश करें।
+account.portal.servererrorlead = हम अभी वह अनुरोध पूरा नहीं कर सके। थोड़ी देर में फिर कोशिश करें।
+account.portal.somethingwentwrong = कुछ गड़बड़ी हुई
+account.portal.tryagainin1second = { $seconds } सेकंड में फिर कोशिश करें।
+account.portal.tryagaininseconds = { $seconds } सेकंड में फिर कोशिश करें।
+account.portal.tryagainsoon = थोड़ी देर में फिर कोशिश करें।
+account.support.authoragent = sol
+account.support.authoranonymous = आप (फ़ॉर्म से)
+account.support.authorhuman = आप
+account.support.authorinternal = सहायता अपडेट
+account.support.authoroperator = solstone सहायता
+account.support.signinwithyouremailseerequest = अनुरोध #{ $id } देखने के लिए अपने ईमेल से साइन इन करें। हम आपको ईमेल पर कोड भेजेंगे।
+account.transparency.acknowledged = पुष्टि की गई
+account.transparency.action = कार्रवाई
+account.transparency.atperiodend = अवधि के अंत में समाप्त होता है
+account.transparency.backup = बैकअप
+account.transparency.canceled = रद्द
+account.transparency.cause = कारण सहित
+account.transparency.checkoutsessionref = भुगतान सत्र संदर्भ
+account.transparency.completed = पूरा हुआ
+account.transparency.did = DID
+account.transparency.endsat = समाप्ति
+account.transparency.endstoday = आज समाप्त होता है
+account.transparency.expireslabel = समय सीमा समाप्ति
+account.transparency.failurealerted = विफलता की सूचना भेजी गई
+account.transparency.firstenrolled = पहली बार रजिस्टर हुआ
+account.transparency.handle = हैंडल
+account.transparency.inreview = समीक्षा जारी है
+account.transparency.issued = जारी हुआ
+account.transparency.outcome = नतीजा
+account.transparency.parked = रोका गया
+account.transparency.pastdue = भुगतान बकाया
+account.transparency.pending = लंबित
+account.transparency.policyversion = नीति वर्शन
+account.transparency.processing = प्रोसेसिंग
+account.transparency.publishing = प्रकाशित हो रहा है
+account.transparency.purchased = खरीदा गया
+account.transparency.refundamount = रिफ़ंड राशि
+account.transparency.refunded = रिफ़ंड हुआ
+account.transparency.refundinvoice = रिफ़ंड इनवॉइस
+account.transparency.refundmonths = रिफ़ंड के महीने
+account.transparency.requested = अनुरोध किया गया
+account.transparency.restore = रीस्टोर
+account.transparency.retiring = बंद किया जा रहा है
+account.transparency.scope = दायरा
+account.transparency.service = सेवा
+account.transparency.skeleton = मानकीकृत हैंडल
+account.transparency.state = अवस्था
+account.transparency.status = स्थिति
+account.transparency.stuckalerted = अटकने की सूचना भेजी गई
+account.transparency.subject = विषय
+account.transparency.submitted = सबमिट किया गया
+account.transparency.subscriptionref = सदस्यता संदर्भ
+account.transparency.ticket = टिकट
+account.transparency.windowat = समयावधि

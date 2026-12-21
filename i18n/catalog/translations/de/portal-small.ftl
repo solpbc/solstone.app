@@ -570,7 +570,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = ich verstehe, dass der �
 
 account.enable.iunderstandwhatthissendsandthat = ich verstehe, was das sendet, und dass mein Journal den Dienst überprüft, bevor es sendet.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = um dein Abo auf dieses Journal zu verschieben, gib das andere auf deiner Seite für vertrauliche Verarbeitung frei, und schalte es dann erneut in diesem Journal ein. um beide zu nutzen, benutze eine andere Anmeldung und schließ dort ein Abo für dieses Journal ab.
+account.enable.moveyoursubscriptionthisjournalreleaseother = um dein Abo auf ein anderes Journal zu verschieben, gib das aktuelle auf deiner Seite für vertrauliche Verarbeitung frei und schalte es dann erneut in dem Journal ein, das du möchtest. um beide zu nutzen, verwende eine andere Anmeldung und schließe dort ein Abo für das zweite Journal ab.
 
 account.enable.nothingisselectedyet = noch nichts ausgewählt.
 
@@ -804,7 +804,7 @@ account.passkeys.toomanyattemptstryagainlater = zu viele Versuche; versuch es sp
 
 account.passkeys.yoursignin = deine Anmeldung
 
-account.portal.accountreplaced = Anmeldung ersetzt
+account.portal.accountreplaced = Let's Encrypt-Konto ersetzt
 
 account.portal.active = aktiv
 
@@ -1795,7 +1795,7 @@ account.support.ifaserviceisntworkingthe = ein Dienst funktioniert nicht? die
 
 account.support.inprogress = läuft
 
-account.support.istillneedhelp = Ich brauche weiter Hilfe
+account.support.istillneedhelp = ich brauche weiter Hilfe
 
 account.support.iunderstandthatsupportservicepermanentlyremoves = ich verstehe, dass der Support die eingereichten Angaben zur Anfrage dauerhaft entfernt, einschließlich Betreff, Nachrichten, Dateien und interner Einstufung. übrig bleiben eine minimale Kennzeichnung als geschlossen, nur die Angaben zu Zuordnung und Abschluss, die nötig sind, um mir diese Kennzeichnung zu zeigen, und begrenzte Zustell- und Wiederholungsdaten.
 
@@ -1829,7 +1829,7 @@ account.support.reply = antworten
 
 account.support.replycouldnotbeconfirmedfileswere = die Antwort konnte nicht bestätigt werden. die Dateien wurden nicht gesendet.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } antworten oder "Ich brauche weiter Hilfe" wählen bricht das ab.
+account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } wenn du antwortest oder "ich brauche weiter Hilfe" wählst, wird das abgebrochen.
 
 account.support.request2 = Anfrage #
 
@@ -2346,3 +2346,73 @@ account.services.privatenetworkfreebuiltinrow = erreiche dein Journal von übera
 account.services.privatenetworkfreebuiltinrowsignedin = kostenlos und ohne Anmeldung. schalte es in der Ansicht Netzwerk deines Journals ein oder aus, nicht hier.
 account.services.privatenetworkfreelead = erreiche dein Journal von deinem Telefon oder Laptop aus, von überall: ein privates Netzwerk, dem nur deine eigenen Geräte beitreten können.
 account.services.privatenetworkfreeturnonline = schalte das private Netzwerk in der Ansicht Netzwerk deines Journals ein oder aus. keine Anmeldung nötig.
+
+account.backuperase.finishcheckstatus = es konnte nicht bestätigt werden, ob die Anfrage durchgegangen ist. lade diese Seite neu oder prüfe deine Seite für verschlüsselte Sicherung, bevor du es noch einmal versuchst.
+account.billing.backtobilling = zurück zur Abrechnung
+account.billing.month = Monat
+account.billing.permonthshort = Monat
+account.billing.peryearshort = Jahr
+account.billing.year = Jahr
+account.deletion.couldntsendcode = wir konnten gerade keinen Bestätigungscode senden. versuch es in einem Moment noch einmal.
+account.deletion.scheduleunavailable = die Sicherungsdetails konnten gerade nicht geladen werden. lade neu, um es noch einmal zu versuchen.
+account.enable.alreadyusedorconflict = diese Anfrage wurde bereits verwendet oder steht im Konflikt mit einer bestehenden Verbindung.
+account.enable.encryptedbackuprestoreready = Wiederherstellung der verschlüsselten Sicherung ist bereit
+account.enable.restorecompletelead = geh zurück zu deinem Journal, um die Wiederherstellung deiner Sicherung abzuschließen.
+account.enable.serviceunavailabletryagain = wir konnten diese Anfrage gerade nicht abschließen. versuch es in einem Moment noch einmal.
+account.portal.actioninprogressretry = diese Aktion läuft noch. versuch es noch einmal mit derselben Aktion.
+account.portal.actioninprogresswait = diese Aktion läuft noch. versuch es in { $seconds } Sekunden noch einmal.
+account.portal.actioninprogresswait1second = diese Aktion läuft noch. versuch es in { $seconds } Sekunde noch einmal.
+account.portal.servererrorlead = wir konnten diese Anfrage gerade nicht abschließen. versuch es in einem Moment noch einmal.
+account.portal.somethingwentwrong = da ist etwas schiefgelaufen
+account.portal.tryagainin1second = versuch es in { $seconds } Sekunde noch einmal.
+account.portal.tryagaininseconds = versuch es in { $seconds } Sekunden noch einmal.
+account.portal.tryagainsoon = versuch es gleich noch einmal.
+account.support.authoragent = sol
+account.support.authoranonymous = du (über das Formular)
+account.support.authorhuman = du
+account.support.authorinternal = Support-Update
+account.support.authoroperator = solstone-Support
+account.support.signinwithyouremailseerequest = melde dich mit deiner E-Mail an, um Anfrage #{ $id } zu sehen. wir senden dir einen Code per E-Mail.
+account.transparency.acknowledged = bestätigt
+account.transparency.action = Aktion
+account.transparency.atperiodend = endet am Ende des Zeitraums
+account.transparency.backup = Sicherung
+account.transparency.canceled = gekündigt
+account.transparency.cause = aus wichtigem Grund
+account.transparency.checkoutsessionref = Sitzungsreferenz zum Bezahlvorgang
+account.transparency.completed = abgeschlossen
+account.transparency.did = DID
+account.transparency.endsat = endet
+account.transparency.endstoday = endet heute
+account.transparency.expireslabel = läuft ab
+account.transparency.failurealerted = Fehler gemeldet
+account.transparency.firstenrolled = zuerst registriert
+account.transparency.handle = Handle
+account.transparency.inreview = in Prüfung
+account.transparency.issued = ausgestellt
+account.transparency.outcome = Ergebnis
+account.transparency.parked = geparkt
+account.transparency.pastdue = überfällig
+account.transparency.pending = ausstehend
+account.transparency.policyversion = Richtlinienversion
+account.transparency.processing = Verarbeitung
+account.transparency.publishing = wird veröffentlicht
+account.transparency.purchased = gekauft
+account.transparency.refundamount = Erstattungsbetrag
+account.transparency.refunded = erstattet
+account.transparency.refundinvoice = Erstattungsrechnung
+account.transparency.refundmonths = Erstattungsmonate
+account.transparency.requested = angefragt
+account.transparency.restore = Wiederherstellung
+account.transparency.retiring = wird zurückgezogen
+account.transparency.scope = Bereich
+account.transparency.service = Dienst
+account.transparency.skeleton = normalisierter Handle
+account.transparency.state = Zustand
+account.transparency.status = Status
+account.transparency.stuckalerted = Stillstand gemeldet
+account.transparency.subject = Betreff
+account.transparency.submitted = eingereicht
+account.transparency.subscriptionref = Abo-Referenz
+account.transparency.ticket = Ticket
+account.transparency.windowat = Zeitfenster
