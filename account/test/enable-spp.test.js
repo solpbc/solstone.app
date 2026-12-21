@@ -393,8 +393,8 @@ describe('/enable/spp', () => {
 
     const response = await worker.fetch(confirmRequest({ cookie: session.cookie }), testEnv);
 
-    // A resubmitted turn-on: the answer already waiting for the journal is left as it is.
-    expect(response.status).toBe(200);
+    // A resubmitted turn-on leaves the waiting answer as it is, and never says "on" with no binding.
+    expect(response.status).toBe(409);
     await expect(rowCount('spp_bindings')).resolves.toBe(0);
     await expect(sppMintAuditRow(account.accountId, VALID_INSTANCE)).resolves.toBeNull();
     await expect(rowCount('spp_mint_audit')).resolves.toBe(0);

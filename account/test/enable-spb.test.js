@@ -215,9 +215,12 @@ describe('/enable/backup', () => {
 
   it('says approved for a past-due subscription only while the broker still serves it', async () => {
     const testEnv = makeTestEnv();
-    for (const [email, nonce, instance, days, status] of [
-      ['past-due-inside@example.com', VALID_NONCE, VALID_INSTANCE, 13, 'approved'],
-      ['past-due-beyond@example.com', OTHER_NONCE, OTHER_INSTANCE, 15, 'needs_subscription'],
+    const third = '33333333-3333-4333-8333-333333333333';
+    for (const [email, nonce, instance, days, status, scout] of [
+      ['past-due-inside@example.com', VALID_NONCE, VALID_INSTANCE, 13, 'approved', false],
+      ['past-due-beyond@example.com', OTHER_NONCE, OTHER_INSTANCE, 15, 'needs_subscription', false],
+      // Reconciliation keeps the paid row over scout status, and the broker reads only that row.
+      ['past-due-scout@example.com', '7'.repeat(52), third, 15, 'needs_subscription', true],
     ]) {
       const account = await seedAccount({ email, testEnv });
       const session = await seedSession(account.accountId, { testEnv });
@@ -227,6 +230,7 @@ describe('/enable/backup', () => {
         status: 'past_due',
         currentPeriodEnd: Math.floor(Date.now() / 1000) - days * 86400,
       });
+      if (scout) await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
       await worker.fetch(confirmRequest({ cookie: session.cookie, nonce, extraForm: { instance } }), testEnv);
       const payload = await decryptedHandoff(nonce, testEnv);
       expect(payload.status).toBe(status);

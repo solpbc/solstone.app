@@ -93,6 +93,29 @@ describe('services catalog', () => {
     expect(sppRow).toContain('<span class="pill off"><span class="dot"></span>not available</span>');
   });
 
+  it('shows a past-due backup as on only while the broker still serves it, like the page behind it', async () => {
+    const testEnv = makeTestEnv();
+    for (const [email, days, serving] of [['inside@example.com', 13, true], ['beyond@example.com', 15, false]]) {
+      const account = await seedAccount({ email, testEnv });
+      await seedEntitlement({
+        accountId: account.accountId,
+        service: 'spb_hosted',
+        status: 'past_due',
+        currentPeriodEnd: Math.floor(Date.now() / 1000) - days * 86400,
+      });
+      const session = await seedSession(account.accountId, { testEnv });
+      const row = extractCatalogRow(await (await worker.fetch(catalogRequest(session.cookie), testEnv)).text(), '/services/backup');
+      expect(row.includes('class="pill on"')).toBe(serving);
+      const page = await (await worker.fetch(new Request('https://services.solstone.app/services/backup', {
+        headers: { Cookie: session.cookie },
+      }), testEnv)).text();
+      expect(page.includes('your encrypted backup is on')).toBe(serving);
+      expect(page.includes('not covered')).toBe(!serving);
+      expect(page).toContain("your last payment didn't go through");
+      expect(page).toContain('action="/services/backup/portal"');
+    }
+  });
+
   it('renders the sign-in form at /?signin', async () => {
     const response = await worker.fetch(new Request('https://services.solstone.app/?signin'), makeTestEnv());
     const body = await response.text();

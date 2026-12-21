@@ -1350,6 +1350,7 @@ export function renderServicesSpb({
   hasScoutComp = false,
   lapsedAtMs = null,
   autoEraseAfterMs = null,
+  serving = false,
   nowMs = Date.now(),
   listLoadError = false,
 }) {
@@ -1418,9 +1419,9 @@ ${retentionDisclosure}
   if (status === 'past_due') {
     const backupsSection = renderServicesSpbBackupsSection({ backups, receipts, nowMs, listLoadError, showWhenEmpty: true });
     return page({
-      statusLine: onStatusLine,
+      statusLine: serving ? onStatusLine : '<span class="pill off" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.notcovered2') + '</span>',
       content: `${controlGroup}
-<p class="notice">${htmlText('account.services.yourlastpaymentdidntgothrough3')}</p>
+<p class="notice">${serving ? htmlText('account.services.yourlastpaymentdidntgothrough3') : htmlText('account.services.yourlastpaymentdidntgothrough2')}</p>
 ${cancellationNotice}
 ${portalActions}
 ${backupsSection}

@@ -24,6 +24,7 @@ import {
   getEntitlement,
   getScoutApplicationByAccount,
   getScoutApplicationStatusByAccount,
+  getSppBindingConsent,
   insertServiceHandoff,
   insertSppMintAudit,
   hasOtherSppBinding,
@@ -565,10 +566,11 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const tokenHash = await hashWithPepper(brokerToken, env);
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
   // Read the same standing reconciliation will write, without changing anything
-  // for a losing submit or a refused cross-account binding. A paid row counts only while the
-  // broker would serve it, so the handoff never says approved for a journal it will refuse.
-  const entitled = (!!paidSignalFromRow(entitlement) && isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env))
-    || (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
+  // for a losing submit or a refused cross-account binding. Reconciliation keeps a paid row over
+  // scout status, so a paid row alone decides, and only while the broker would serve it.
+  const entitled = paidSignalFromRow(entitlement)
+    ? isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env)
+    : (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
   const origin = new URL(req.url).origin;
   const enrollment = await env.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
     .bind(accountId, instance).first();
@@ -1099,19 +1101,24 @@ export async function handleEnableSppConfirm(req, env, ctx) {
 // never "on" for a journal that is still waiting, was refused, or never collected its answer.
 async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs }) {
   if (existing.account_id !== accountId) return sppError(409);
-  if (existing.consumed_at != null) {
-    // The journal has its answer. It is on only if that answer bound it.
-    return await accountHoldsServiceBinding(env.DB, 'spp', accountId, instance)
-      ? noStoreHtml(renderEnableSppDone())
-      : sppError(409);
+  // A collected answer stays readable until it is swept; an uncollected one only while it is live.
+  const stored = existing.consumed_at != null
+    ? existing
+    : await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
+  if (!stored) return sppError(409);
+  const answer = JSON.parse(await decryptEmail(stored.payload_encrypted, env));
+  if (answer.state === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
+  if (answer.state === 'early_access') return noStoreHtml(renderEnableSppApprovalRequired());
+  if (answer.state === 'awaiting_subscription' && existing.consumed_at == null) {
+    return noStoreHtml(renderEnableSppNeedsSubscription());
   }
-  const live = await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
-  if (!live) return sppError(409);
-  const { state } = JSON.parse(await decryptEmail(live.payload_encrypted, env));
-  if (state === 'approved') return noStoreHtml(renderEnableSppDone());
-  if (state === 'awaiting_subscription') return noStoreHtml(renderEnableSppNeedsSubscription());
-  if (state === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
-  if (state === 'early_access') return noStoreHtml(renderEnableSppApprovalRequired());
+  const binding = await getSppBindingConsent(env.DB, { accountId, instanceId: instance });
+  if (answer.state === 'approved' && binding) return noStoreHtml(renderEnableSppDone());
+  // A wait that ended does not say how. It turned the journal on only if the binding carries this
+  // consent: an older binding outlives a lapsed subscription and proves nothing here.
+  if (answer.state === 'awaiting_subscription' && binding?.consent_acked_at === answer.consent_acked_at) {
+    return noStoreHtml(renderEnableSppDone());
+  }
   return sppError(409);
 }
 

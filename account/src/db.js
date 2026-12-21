@@ -872,7 +872,7 @@ export async function peekServiceHandoff(db, { handoffHash, nowMs, service }) {
 export async function findServiceHandoffStatus(db, { handoffHash, service }) {
   const row = await db
     .prepare(
-      `SELECT account_id, expires_at, consumed_at
+      `SELECT account_id, expires_at, consumed_at, payload_encrypted
        FROM service_handoffs
        WHERE handoff_hash = ?
          AND service = ?`
@@ -1871,6 +1871,15 @@ export async function hasSppBinding(db, { accountId, instanceId }) {
     .bind(accountId, instanceId)
     .first();
   return Boolean(row);
+}
+
+// When the consent behind this journal's current binding was given; null when it is not bound.
+export async function getSppBindingConsent(db, { accountId, instanceId }) {
+  const row = await db
+    .prepare('SELECT consent_acked_at FROM spp_bindings WHERE account_id = ? AND instance_id = ?')
+    .bind(accountId, instanceId)
+    .first();
+  return row || null;
 }
 
 // The journals this sign-in has confidential processing bound to, oldest first.

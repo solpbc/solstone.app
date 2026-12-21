@@ -325,8 +325,40 @@ describe('confidential processing: turning it on once on sale', () => {
     expect(await (await confirm(testEnv, session, limited)).text()).toContain('data-enable-state="journal-limit"');
     expect(await (await confirm(testEnv, session, limited)).text()).toContain('data-enable-state="journal-limit"');
     expect((await poll(testEnv, limited.nonce).then((r) => r.json())).state).toBe('journal_limit');
-    expect((await confirm(testEnv, session, limited)).status).toBe(409);
+    expect(await (await confirm(testEnv, session, limited)).text()).toContain('data-enable-state="journal-limit"');
     expect(await sppBindings(account.accountId)).toEqual([INSTANCE_A]);
+  });
+
+  it('an older binding never turns a collected refusal into "on"', async () => {
+    const testEnv = onSaleEnv();
+    const account = await seedAccount({ testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+    await paidSpp(account.accountId);
+    await confirm(testEnv, session, { nonce: '7'.repeat(52) });
+    await paidSpp(account.accountId, { status: 'lapsed' });
+    expect(await sppBindings(account.accountId)).toEqual([INSTANCE_A]);
+
+    // Refused before the sale, then collected.
+    const offSale = makeTestEnv();
+    const refused = { nonce: '8'.repeat(52) };
+    await confirm(offSale, session, refused);
+    expect((await poll(offSale, refused.nonce).then((r) => r.json())).state).toBe('early_access');
+    const repeated = await (await confirm(offSale, session, refused)).text();
+    expect(repeated).toContain('scout approval required');
+    expect(repeated).not.toContain('data-enable-state="done"');
+
+    // Waiting, then ended as a refusal because the sale was switched off.
+    const ended = { nonce: '9'.repeat(52) };
+    await confirm(testEnv, session, ended);
+    expect((await poll(offSale, ended.nonce).then((r) => r.json())).state).toBe('early_access');
+    expect((await confirm(testEnv, session, ended)).status).toBe(409);
+
+    // Waiting, then ended by the subscription: this answer did turn it on.
+    const paid = { nonce: 'A'.repeat(52) };
+    await confirm(testEnv, session, paid);
+    await paidSpp(account.accountId);
+    expect((await poll(testEnv, paid.nonce).then((r) => r.json())).state).toBe('approved');
+    expect(await (await confirm(testEnv, session, paid)).text()).toContain('data-enable-state="done"');
   });
 
   it('a turn-on left waiting when the sale is switched off gets the before-sale answer', async () => {
