@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "support-html.js: supportAuthorLabel",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "e324b0cb8fdee93090a50fad6f7fa7707765916a09265e54d1311963a873a178",
+  "risk": "account",
+  "auto_merge": true
+}

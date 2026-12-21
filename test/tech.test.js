@@ -57,4 +57,8 @@ test("/static/tech/tech-data.js evaluates cleanly with real Cargo.lock, talk-084
   assert.equal(d.cargoLockRaw.split("\n").length, d.cargoLockCount, "cargoLockCount matches line count");
   assert.ok(d.talk0840 && d.talk0840.buckets.length > 0 && d.talk0840.turns.length > 0, "expected real talk-0840 data");
   assert.ok(d.screencast && d.screencast.stills.length > 0 && d.screencast.acts.length > 0, "expected real screencast data");
+  const expectedBytes = `${Buffer.byteLength(d.segmentPayload, "utf8").toLocaleString("en-US")} B`;
+  const byteSpan = page.match(/<span id="b1-byte-len">([^<]+)<\/span>/);
+  assert.ok(byteSpan, "missing #b1-byte-len span");
+  assert.equal(byteSpan[1], expectedBytes);
 });

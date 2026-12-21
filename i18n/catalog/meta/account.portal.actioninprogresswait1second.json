@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "support.js: outcomeFor",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "seconds",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 268,
+  "source_revision": "b94efbd44596db1fd825c31588dfc8710afef9204825086ba1348df9a26f25ab",
+  "risk": "account",
+  "auto_merge": true
+}

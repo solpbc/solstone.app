@@ -59,7 +59,7 @@ describe('support resolution', () => {
     const body = await (await worker.fetch(resolutionRequest(session.cookie, 'still_need_help'), testEnv)).text();
 
     expect(body).toContain('scheduled to be removed on 2026-09-01');
-    expect(body).toContain('I still need help');
+    expect(body).toContain('i still need help');
   });
 
   it('renders the backend-refreshed close schedule after a confirmed still-needed action', async () => {

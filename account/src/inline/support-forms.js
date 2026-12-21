@@ -36,6 +36,10 @@ export function supportFormsJs() {
   });
   window.addEventListener('pageshow', function () {
     document.querySelectorAll('form[data-support-form] button[type="submit"]').forEach(function (button) { button.disabled = false; });
+    document.querySelectorAll('form[data-support-form] [data-support-progress]').forEach(function (el) {
+      el.hidden = true;
+      el.textContent = '';
+    });
   });
 })();`;
 }

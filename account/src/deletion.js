@@ -309,7 +309,7 @@ async function safeStoredSchedule(env, row) {
   try {
     return await storedClosureSchedule(env, row);
   } catch {
-    return [];
+    return null;
   }
 }
 
@@ -371,7 +371,8 @@ export async function handleDeletionOtpStart(req, env) {
     });
   } catch (error) {
     if (error?.message === 'proof_rate_limited') return refusal(429, t('account.deletion.toomanytriespleasewaitwhileand'));
-    return refusal(400, t('account.deletion.averifiedemailisrequiredtocontinue'));
+    if (error?.message === 'deletion_proof_email_missing') return refusal(400, t('account.deletion.averifiedemailisrequiredtocontinue'));
+    return refusal(500, t('account.deletion.couldntsendcode'));
   }
   const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
   return signedInHtml(renderDeletionProofPage({ menu, purpose, status: t('account.deletion.codesent2') }));

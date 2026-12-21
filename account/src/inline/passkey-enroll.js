@@ -19,11 +19,14 @@ export function enrollJs() {
   const startUrl = JSON.stringify(appendExplicitLang('/passkey/register/start'));
   const finishUrl = JSON.stringify(appendExplicitLang('/passkey/register/finish'));
   return `(function () {
-  if (typeof window.PublicKeyCredential !== 'function') return;
   var addButton = document.getElementById('passkey-add');
   var skipButton = document.getElementById('passkey-skip');
   var friendlyNameInput = document.getElementById('passkey-friendly-name');
   var errorEl = document.getElementById('passkey-enroll-error');
+  if (typeof window.PublicKeyCredential !== 'function') {
+    if (addButton) addButton.hidden = true;
+    return;
+  }
   if (!addButton) return;
 
   function showError() {

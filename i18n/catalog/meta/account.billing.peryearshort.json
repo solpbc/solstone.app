@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: billingTrail",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "5ff4b3f78364f7c4f015db41e1579e74e4b6e8c8a91f5fdec310253a37557075",
+  "risk": "routine",
+  "auto_merge": true
+}

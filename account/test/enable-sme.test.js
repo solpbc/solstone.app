@@ -303,7 +303,7 @@ describe('/enable/solstone-me', () => {
 
     const response = await worker.fetch(await signedConfirmRequest({ cookie: session.cookie, accountId: account.accountId, testEnv }), testEnv);
 
-    expect(response.status).toBe(503);
+    expect(response.status).toBe(409);
     await expect(decryptedHandoff(VALID_NONCE, testEnv)).resolves.toEqual(sentinel);
   });
 

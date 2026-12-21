@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "deletion.js: handleDeletionOtpStart",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 276,
+  "source_revision": "96f7467913e0decd2019291c079a9ed0fa9c565a8f0185773ef26781d0e74fe0",
+  "risk": "account",
+  "auto_merge": true
+}

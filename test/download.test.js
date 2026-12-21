@@ -4,7 +4,7 @@ import test from "node:test";
 import worker from "../worker.js";
 
 const DOWNLOAD_PATHS = ["/download/macos/latest", "/download/macos.dmg"];
-const UNAVAILABLE_MESSAGE = "Latest macOS download is temporarily unavailable. Try again shortly.";
+const UNAVAILABLE_MESSAGE = "latest macOS download is temporarily unavailable. try again shortly.";
 
 async function fetchDownload(path) {
   return worker.fetch(new Request("https://solstone.app" + path), {});
@@ -81,7 +81,7 @@ test("macOS download redirects to the latest dmg enclosure", async (t) => {
 // /download/journal mirrors /download/macos — sol and the journal are separate
 // macOS apps with their own Sparkle feeds and their own DMG download routes.
 const JOURNAL_PATHS = ["/download/journal/latest"];
-const JOURNAL_UNAVAILABLE_MESSAGE = "Latest journal download is temporarily unavailable. Try again shortly.";
+const JOURNAL_UNAVAILABLE_MESSAGE = "latest journal download is temporarily unavailable. try again shortly.";
 
 test("journal download returns 503 when appcast fetch rejects", async (t) => {
   const realFetch = globalThis.fetch;
@@ -155,7 +155,7 @@ test("/download/journal serves the HTML page (200, text/html), never the binary"
 // the binary permalink moved to /download/windows/latest, with the legacy
 // /download/windows.exe alias still 302ing to the installer.
 const WINDOWS_PATHS = ["/download/windows/latest", "/download/windows.exe"];
-const WIN_UNAVAILABLE_MESSAGE = "Latest Windows download is temporarily unavailable. Try again shortly.";
+const WIN_UNAVAILABLE_MESSAGE = "latest Windows download is temporarily unavailable. try again shortly.";
 
 async function assertWinUnavailableResponse(res) {
   assert.equal(res.status, 503);
@@ -310,7 +310,7 @@ test("/download/windows serves the HTML page (200, text/html), never the binary"
 // get from a store, and starting the download would pre-empt that.
 const ANDROID_PATHS = ["/download/android/latest", "/download/android.apk"];
 const ANDROID_PREFIX = "https://updates.solstone.app/solstone-android/release";
-const ANDROID_UNAVAILABLE_MESSAGE = "Latest Android download is temporarily unavailable. Try again shortly.";
+const ANDROID_UNAVAILABLE_MESSAGE = "latest Android download is temporarily unavailable. try again shortly.";
 const ANDROID_APK = `${ANDROID_PREFIX}/2.1.0/solstone-android-2.1.0.apk`;
 const ANDROID_DIGEST = "e1a8dc023a85c099e051fdee1c2cf0d291fb75c540191f4c7d96a3c985e06fcd";
 const ANDROID_PAGE = `
@@ -575,7 +575,7 @@ test("/download/android omits the size rather than guessing when the HEAD fails"
   assert.match(html, new RegExp(`<code class="fingerprint">${ANDROID_DIGEST}</code>`));
 });
 
-const JOURNAL_WINDOWS_UNAVAILABLE = "Latest journal download for windows is temporarily unavailable. Try again shortly.";
+const JOURNAL_WINDOWS_UNAVAILABLE = "latest journal download for windows is temporarily unavailable. try again shortly.";
 
 test("/download/journal/windows/latest 302s to the versioned journal Setup from its own feed", async (t) => {
   const realFetch = globalThis.fetch;
@@ -705,7 +705,7 @@ test("/beta and /phone, with their .html and slash forms, 301 to /mobile with th
 const MAC_BOTH_POINTER = "https://updates.solstone.app/macos-both/latest.json";
 const MAC_BOTH_DMG =
   "https://updates.solstone.app/macos-both/releases/solstone-app-2.0.23-journal-app-2.0.30-build-68.dmg";
-const MAC_BOTH_UNAVAILABLE = "Latest mac download is temporarily unavailable. Try again shortly.";
+const MAC_BOTH_UNAVAILABLE = "latest mac download is temporarily unavailable. try again shortly.";
 
 function macBothOrigin(pointer) {
   return (input) => {

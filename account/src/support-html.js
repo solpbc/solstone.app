@@ -32,9 +32,20 @@ ${renderClosedSection(sections.closed)}
 ${renderCreateSection(sections.create, csrf)}`, Boolean(sections.create.createConfirmation || sections.create.attachmentRetry), sections.create.state !== 'hidden');
 }
 
+function supportAuthorLabel(message) {
+  switch (message.author_kind) {
+    case 'human': return t('account.support.authorhuman');
+    case 'operator': return t('account.support.authoroperator');
+    case 'agent': return t('account.support.authoragent');
+    case 'anonymous': return t('account.support.authoranonymous');
+    case 'internal': return t('account.support.authorinternal');
+    default: return t('account.support.unknownsender');
+  }
+}
+
 export function renderSupportDetail({ request, messages = [], attachments = [], csrf = '', nowMs = Date.now(), notices = [], forms = {}, outcome = null }) {
   const messageRows = messages.map((message) => `<div class="row" style="cursor:default">
-  <div class="body"><div class="title">${esc(message.authorLabel || t('account.support.unknownsender'))}</div>
+  <div class="body"><div class="title">${esc(supportAuthorLabel(message))}</div>
   <p>${esc(message.content || '')}</p><div class="meta">${esc(formatRelativeTime(message.createdAtMs, nowMs))}</div></div>
 </div>${message.authorWarning ? '<p class="notice">' + htmlText('account.support.somesenderdetailscouldnotberead') + '</p>' : ''}`).join('');
   const attachmentRows = attachments.length ? attachments.map(renderSupportAttachment).join('') : '<p>' + htmlText('account.support.noattachments') + '</p>';
@@ -63,6 +74,17 @@ export function renderSupportTombstone({ tombstone, clearDraft = false } = {}) {
 <p>${htmlText('account.support.detailsremovedprotectyourprivacy')}</p>`, clearDraft);
 }
 
+function retryAfterHint(retryAfter) {
+  const raw = String(retryAfter || '').trim();
+  if (!raw) return '';
+  if (/^[1-9]\d*$/.test(raw)) {
+    const n = Number(raw);
+    const key = n === 1 ? 'account.portal.tryagainin1second' : 'account.portal.tryagaininseconds';
+    return t(key, { seconds: raw });
+  }
+  return t('account.portal.tryagainsoon');
+}
+
 export function renderSupportRemoving({
   id,
   retryAfter = null,
@@ -78,7 +100,8 @@ export function renderSupportRemoving({
   <button class="btn secondary" type="submit">${htmlText('account.support.checkagain')}</button>
 </form>`
     : `<a class="btn secondary" href="/support/${escAttr(id)}">${htmlText('account.support.checkagain')}</a>`;
-  const hint = retryAfter ? `<p>${htmlText('account.support.tryagainin2')} ${esc(retryAfter)}.</p>` : '';
+  const hintText = retryAfterHint(retryAfter);
+  const hint = hintText ? `<p>${esc(hintText)}</p>` : '';
   return supportLayout(t('account.support.removingdetails'), `${supportTopbar()}
 <a class="back" href="/support">${BACK_SVG} ${htmlText('account.support.yoursupport')}</a>
 <h1>${htmlText('account.support.removingdetails')}</h1>
@@ -99,6 +122,13 @@ export function renderSupportNotFound() {
   return supportLayout(t('account.support.requestnotfound'), `${supportTopbar()}
 <a class="back" href="/">${BACK_SVG} ${htmlText('account.support.yourservices2')}</a>
 <h1>${htmlText('account.support.requestnotfound')}</h1><p>${htmlText('account.support.wecouldntfindthatrequest')}</p>
+<a class="btn secondary" href="/support">${htmlText('account.support.backyoursupport')}</a>`, false, false, { showPicker: false });
+}
+
+export function renderSupportUnavailable() {
+  return supportLayout(t('account.portal.somethingwentwrong'), `${supportTopbar()}
+<a class="back" href="/">${BACK_SVG} ${htmlText('account.support.yourservices2')}</a>
+<h1>${htmlText('account.portal.somethingwentwrong')}</h1><p>${htmlText('account.support.wecouldntloadyoursupportright')}</p>
 <a class="btn secondary" href="/support">${htmlText('account.support.backyoursupport')}</a>`, false, false, { showPicker: false });
 }
 

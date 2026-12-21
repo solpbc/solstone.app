@@ -10,6 +10,7 @@ import {
   renderSupportNotFound,
   renderSupportRemoving,
   renderSupportTombstone,
+  renderSupportUnavailable,
 } from './support-html.js';
 import { forbidden, html, supportOriginAllowed } from './index.js';
 import { getValidSession } from './session.js';
@@ -305,7 +306,7 @@ async function ownedActiveDetail(env, ownerId, id) {
   const result = await loadDetailOwnerFirst(env, ownerId, id, usable);
   if (result.classification === 'notFound') return supportNotFoundResponse();
   if (result.classification === 'closeInProgress') return supportHtml(renderSupportRemoving({ id, retryAfter: result.retryAfter }));
-  if (result.classification !== 'success') return supportHtml(renderSupportNotFound());
+  if (result.classification !== 'success') return supportHtml(renderSupportUnavailable(), { status: 502 });
   if (result.data.type === 'tombstone') return supportHtml(renderSupportTombstone({ tombstone: result.data.tombstone }));
   return result.data;
 }
@@ -428,9 +429,18 @@ function hiddenSection() { return { state: 'hidden' }; }
 function errorOutcome(message) { return { kind: 'error', message }; }
 function reviewOutcome(message) { return { ...errorOutcome(message), requiresReview: true }; }
 
+function actionInProgressMessage(retryAfter) {
+  const raw = String(retryAfter || '').trim();
+  if (/^[1-9]\d*$/.test(raw)) {
+    const key = Number(raw) === 1 ? 'account.portal.actioninprogresswait1second' : 'account.portal.actioninprogresswait';
+    return t(key, { seconds: raw });
+  }
+  return t('account.portal.actioninprogressretry');
+}
+
 function outcomeFor(result, fallback = t('account.support.thisactioncouldnotbeconfirmedtry')) {
   const messages = {
-    operationInProgress: `this action is still in progress.${result.retryAfter ? ` try again in ${result.retryAfter}.` : ' try again with the same action.'}`,
+    operationInProgress: actionInProgressMessage(result.retryAfter),
     idempotencyConflict: t('account.support.thisactiondoesnotmatchearlieraction'),
     invalidIdempotencyKey: t('account.support.thisactionkeyisnotvalidreview'),
     invalidState: t('account.support.thisrequestchangedbeforethisactioncould'),

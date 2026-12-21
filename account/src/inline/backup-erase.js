@@ -36,6 +36,7 @@ export function backupEraseJs() {
     rateLimited: ${scriptText('account.backuperase.errratelimited', '"')},
     storageUnavailable: ${scriptText('account.backuperase.errstorageunavailable', '"')},
     erasureUnavailable: ${scriptText('account.backuperase.errerasureunavailable', '"')},
+    finishCheckStatus: ${scriptText('account.backuperase.finishcheckstatus', '"')},
     keyProgressCount: root.dataset.keyProgressTemplate || '',
     keyProgressReady: ${scriptText('account.backuperase.keyprogressready', '"')},
   };
@@ -110,7 +111,8 @@ export function backupEraseJs() {
     var code = body && typeof body.error === 'string' ? body.error : '';
     if (code === 'ack_required') return MSG.ackRequired;
     if (code === 'earlier_passkey_required') {
-      return hasRecoveryOption ? MSG.passkeyTooNewBoth : MSG.passkeyTooNewOnly;
+      var tooNew = hasRecoveryOption ? MSG.passkeyTooNewBoth : MSG.passkeyTooNewOnly;
+      return tooNew || MSG.stateConflict;
     }
     if (code === 'invalid_proof') {
       if (method === 'recovery_key') return MSG.keyMismatch;
@@ -205,11 +207,17 @@ export function backupEraseJs() {
             userHandle: credential.response.userHandle ? toBase64Url(credential.response.userHandle) : null,
           },
         };
-        var finish = await postJson('/services/backup/erase/finish', {
-          instance_id: instanceId,
-          id: start.body.id,
-          assertion: assertion,
-        });
+        var finish;
+        try {
+          finish = await postJson('/services/backup/erase/finish', {
+            instance_id: instanceId,
+            id: start.body.id,
+            assertion: assertion,
+          });
+        } catch (_) {
+          showError(MSG.finishCheckStatus);
+          return;
+        }
         if (!finish.ok || !finish.body || !finish.body.id) {
           showError(mapServerError(finish.status, finish.body, 'passkey'));
           return;
@@ -255,11 +263,17 @@ export function backupEraseJs() {
           keyInput.value = '';
           updateKeyProgress();
         }
-        var finish = await postJson('/services/backup/erase/finish', {
-          instance_id: instanceId,
-          id: start.body.id,
-          signature: signature,
-        });
+        var finish;
+        try {
+          finish = await postJson('/services/backup/erase/finish', {
+            instance_id: instanceId,
+            id: start.body.id,
+            signature: signature,
+          });
+        } catch (_) {
+          showError(MSG.finishCheckStatus);
+          return;
+        }
         if (!finish.ok || !finish.body || !finish.body.id) {
           showError(mapServerError(finish.status, finish.body, 'recovery_key'));
           return;

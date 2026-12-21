@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: transparencyFieldLabels",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "f3200c66909066b4cf9f0f1bf1e788a6b7e47d311ff3ddab9f8db847abe389b0",
+  "risk": "account",
+  "auto_merge": true
+}

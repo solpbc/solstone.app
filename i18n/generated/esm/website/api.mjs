@@ -5640,6 +5640,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.listinginside": {
+    resourceKey: "m736974652e66656174757265732e6c697374696e67696e73696465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.localconfidentialprocessingoryourownmodel": {
     resourceKey: "m736974652e66656174757265732e6c6f63616c636f6e666964656e7469616c70726f63657373696e676f72796f75726f776e6d6f64656c",
     formatIntent: "text",
@@ -6624,6 +6630,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.featuresbrowser.showingmany": {
+    resourceKey: "m736974652e666561747572657362726f777365722e73686f77696e676d616e79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.featuresbrowser.showingzero": {
+    resourceKey: "m736974652e666561747572657362726f777365722e73686f77696e677a65726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.featuresbrowser.tryashorterwordoranydevice": {
     resourceKey: "m736974652e666561747572657362726f777365722e7472796173686f72746572776f72646f72616e79646576696365",
     formatIntent: "text",
@@ -7016,6 +7034,12 @@ const MESSAGES = {
   },
   "site.featuresdevices.apauseisonegestureawaywherever": {
     resourceKey: "m736974652e6665617475726573646576696365732e61706175736569736f6e6567657374757265617761797768657265766572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.featuresdevices.appstore": {
+    resourceKey: "m736974652e6665617475726573646576696365732e61707073746f7265",
     formatIntent: "text",
     arguments: [
     ],
@@ -14293,6 +14317,13 @@ const MESSAGES = {
   },
   "site.worker.aboutgb": {
     resourceKey: "m736974652e776f726b65722e61626f75746762",
+    formatIntent: "text",
+    arguments: [
+      { name: "size", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "site.worker.aboutgbx64": {
+    resourceKey: "m736974652e776f726b65722e61626f75746762783634",
     formatIntent: "text",
     arguments: [
       { name: "size", type: "string", min: null, max: null, numericStyle: "ungrouped" },

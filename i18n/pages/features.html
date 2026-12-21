@@ -88,20 +88,20 @@
                         <li class="side">
                             <div><h3><a href="#folder">[[i18n:site.features.yourjournalisjustafolderyou]]</a></h3><p>[[i18n:site.features.afolderofdateddirectoriesmostlyplain]]</p></div>
                             <figure class="shot"><div class="frame"><pre class="listing" aria-label="[[i18n:site.features.adirectorylistingofonedayin]]">chronicle/20251206/
-  agent-memory-56ef…/    1 inside
-  body/                  1 inside
+  agent-memory-56ef…/    1 [[i18n:site.features.listinginside]]
+  body/                  1 [[i18n:site.features.listinginside]]
   body.md
-  calendar/              1 inside
-  desk/                  2 inside
-  health/                3 inside
+  calendar/              1 [[i18n:site.features.listinginside]]
+  desk/                  2 [[i18n:site.features.listinginside]]
+  health/                3 [[i18n:site.features.listinginside]]
   location.md
-  mcp.agent/             2 inside
-  notes/                 1 inside
-  phone/                15 inside
-  screenshots/           3 inside
+  mcp.agent/             2 [[i18n:site.features.listinginside]]
+  notes/                 1 [[i18n:site.features.listinginside]]
+  phone/                15 [[i18n:site.features.listinginside]]
+  screenshots/           3 [[i18n:site.features.listinginside]]
   stats.json
-  talents/               2 inside
-  talk/                  2 inside</pre></div><figcaption>[[i18n:site.features.onedayofthedemojournalas]]</figcaption></figure>
+  talents/               2 [[i18n:site.features.listinginside]]
+  talk/                  2 [[i18n:site.features.listinginside]]</pre></div><figcaption>[[i18n:site.features.onedayofthedemojournalas]]</figcaption></figure>
                         </li>
                         <li class="wide">
                             <div><h3><a href="/features/evidence">[[i18n:site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011]]</a></h3><p>[[i18n:site.features.thesourcesyouaddtoyourjournal]]</p><a class="btn-text" href="/features/evidence">[[i18n:site.features.seeeachlayer]]</a></div>
@@ -330,7 +330,11 @@
       g.hidden = any === 0;
       shown += any;
     });
-    count.textContent = shown === 1 ? '[[i18n:site.featuresbrowser.showing1capability]]' : '[[i18n:site.featuresbrowser.showing]] ' + shown + ' [[i18n:site.featuresbrowser.capabilities]]' + (shown === 0 ? '[[i18n:site.featuresbrowser.tryashorterwordoranydevice]]' : '');
+    count.textContent = shown === 0
+      ? '[[i18n:site.featuresbrowser.showingzero]]'
+      : shown === 1
+        ? '[[i18n:site.featuresbrowser.showing1capability]]'
+        : '[[i18n:site.featuresbrowser.showingmany]]'.replace('__COUNT__', String(shown));
   }
   chips.forEach(function (b) {
     b.addEventListener('click', function () {

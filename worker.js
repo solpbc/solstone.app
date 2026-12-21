@@ -176,7 +176,7 @@ async function velopackFullVersion(feedUrl) {
 
 async function latestWindowsSetupUrl() {
   const version = await velopackFullVersion(WIN_FEED_URL);
-  if (!version) return null;
+  if (!version || !/^\d+\.\d+\.\d+$/.test(version)) return null;
   return `https://updates.solstone.app/solstone-windows/solstone-setup-${version}.exe`;
 }
 
@@ -674,7 +674,8 @@ async function route(request, env, { packaged, textFor }) {
 
   if (pathname === "/download/journal/windows") {
     const size = await installerSize(await latestJournalWindowsSetupUrl(JOURNAL_WIN_X64));
-    return sizedPageResponse(request, env, "/download-journal-windows", size ? gigabytes(size, localeCtx.text) : null, localeCtx);
+    const sizeText = size ? localeCtx.text('site.worker.aboutgbx64', { size: (size / 1e9).toFixed(1) }) : null;
+    return sizedPageResponse(request, env, "/download-journal-windows", sizeText, localeCtx);
   }
 
   if (pathname === "/download/windows") {

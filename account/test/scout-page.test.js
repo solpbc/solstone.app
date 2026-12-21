@@ -174,7 +174,7 @@ describe('scout page', () => {
     expect(response.status).toBe(500);
     expect(response.headers.get('Location')).toBeNull();
     expect(response.headers.get('Content-Type')).toContain('text/html');
-    await expect(response.text()).resolves.toContain("that link didn't work");
+    await expect(response.text()).resolves.toContain('something went wrong');
     await expect(rowCount(testEnv, 'scout_applications')).resolves.toBe(0);
     await expect(rowCount(testEnv, 'scout_lifecycle_events')).resolves.toBe(0);
   });

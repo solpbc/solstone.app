@@ -16,7 +16,7 @@
   var labels = (live && live.dataset) || {};
   var SUCCESS = labels.copied || 'copied';
   var FALLBACK = labels.fallback || 'select and copy';
-  var COPY_FAILED = labels.copyFailed || 'copy failed —';
+  var COPY_FAILED = labels.copyFailed || 'copy failed.';
   var HOLD_MS = 1500;
 
   function announce(msg) { if (live) { live.textContent = ''; live.textContent = msg; } }
@@ -74,9 +74,11 @@
       btn.textContent = label;
     }
     if (state) { btn.setAttribute('data-state', state); }
+    if (isChip && state === 'done') { btn.setAttribute('data-copied', label); }
     btn._t = setTimeout(function () {
       if (!isChip) { btn.textContent = btn._orig; }
       btn.removeAttribute('data-state');
+      if (isChip) { btn.removeAttribute('data-copied'); }
       btn._t = null;
     }, HOLD_MS);
   }

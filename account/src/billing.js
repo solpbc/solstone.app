@@ -207,6 +207,7 @@ export async function handleBillingReturn(req, env) {
   return signedInHtml(renderBillingReturn({
     status: url.searchParams.get('status') || '',
     menu,
+    splRetired: splSalesRetired(env),
   }));
 }
 

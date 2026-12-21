@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderServerError",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 80,
+  "source_revision": "e420826b7992e512a018b6c0063f25bf77b5253602e58a86af0fcf61c39ea133",
+  "risk": "routine",
+  "auto_merge": true
+}

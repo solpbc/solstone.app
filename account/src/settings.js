@@ -22,6 +22,7 @@ import {
   formatDate,
   formatRelativeTime,
   renderError,
+  renderServerError,
   renderServicesScout,
   renderSignInPasskeys,
   renderSignInSessions,
@@ -135,7 +136,7 @@ export async function handleServicesScoutApply(req, env) {
     try {
       await applyScoutPendingWithEvent(env.DB, { accountId, useCase, dataAckedAt: guard.nowMs, nowMs: guard.nowMs });
     } catch {
-      return signedInHtml(renderError(), { status: 500 });
+      return signedInHtml(renderServerError(), { status: 500 });
     }
     return signedInRedirect('/scout?apply=ok');
   }

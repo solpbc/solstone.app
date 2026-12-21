@@ -74,9 +74,11 @@
       btn.textContent = label;
     }
     if (state) { btn.setAttribute('data-state', state); }
+    if (isChip && state === 'done') { btn.setAttribute('data-copied', label); }
     btn._t = setTimeout(function () {
       if (!isChip) { btn.textContent = btn._orig; }
       btn.removeAttribute('data-state');
+      if (isChip) { btn.removeAttribute('data-copied'); }
       btn._t = null;
     }, HOLD_MS);
   }

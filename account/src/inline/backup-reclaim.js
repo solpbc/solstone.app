@@ -133,7 +133,7 @@ export function backupReclaimJs() {
       navigator.clipboard.writeText(code.textContent).then(function () {
         button.textContent = MSG.copied;
         setTimeout(function () { button.textContent = MSG.copy; }, 2000);
-      });
+      }).catch(function () {});
     });
   });
 

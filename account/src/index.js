@@ -138,6 +138,7 @@ import {
   renderNotificationsLanding,
   renderPrivateNetworkLanding,
   renderScoutLanding,
+  renderServerError,
   renderServicesCatalog,
   renderSmeLanding,
   renderServicesTerms,
@@ -1314,7 +1315,7 @@ async function routeRequest(req, env, ctx) {
       return html(renderNotFound(), { status: 404 });
     } catch (error) {
       console.error('account portal request failed');
-      return html(renderError(), { status: 500 });
+      return html(renderServerError(), { status: 500 });
     }
 }
 

@@ -69,7 +69,7 @@ describe('services catalog', () => {
     expect(body).toContain('href="/sign-in"');
     expect(body).toContain('href="/transparency"');
     expect(body).toMatch(/href="\/private-network"[\s\S]*?<span class="pill on"><span class="dot"><\/span>on<\/span>/);
-    expect(body).toMatch(/href="\/notifications"[\s\S]*?<span class="pill on"><span class="dot"><\/span>on<\/span>/);
+    expect(body).toMatch(/href="\/notifications"[\s\S]*?<span class="tag builtin">built in<\/span>/);
     expect(body).toMatch(/href="\/confidential-processing"[\s\S]*?<span class="pill on"><span class="dot"><\/span>available<\/span>/);
     expect(extractCatalogRow(body, '/scout')).toContain('<span class="tag free">program</span>');
     expect(body).not.toContain('last seen');

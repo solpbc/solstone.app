@@ -12,6 +12,7 @@ export function supportClosedExplanation() {
 function reasonDescriptions() {
   return {
     deadline: t('account.export.thissectioncouldnotbereachedin'),
+    oversize: t('account.export.thissectionwastoolargeincludesafely'),
     resource_limit: t('account.export.thissectionwastoolargeincludesafely'),
     unconfigured: t('account.export.thissectionisnotconnectedrightnow'),
     throw: t('account.export.thissectioncouldnotbereached'),

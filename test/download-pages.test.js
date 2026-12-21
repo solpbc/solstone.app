@@ -101,7 +101,7 @@ test("/download/journal/windows renders its page with the installer size in GB",
   assert.equal(res.status, 200);
   assert.equal(res.headers.get("content-type"), "text/html; charset=utf-8");
   const html = await res.text();
-  assert.match(html, /about 1\.1 GB, and /);
+  assert.match(html, /about 1\.1 GB for x64, and /);
   assert.match(html, /href="\/download\/journal\/windows\/latest"/);
   assert.match(html, /href="\/download\/journal\/windows\/arm64\/latest"/);
 });

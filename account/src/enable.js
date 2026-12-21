@@ -57,6 +57,7 @@ import {
   renderEnableSplNeedsSubscription,
   renderEnableSpbConsent,
   renderEnableSpbDone,
+  renderEnableSpbRestoreDone,
   renderEnableSpbError,
   renderEnableSpbRestoreUpdate,
   renderEnableSpbNeedsSubscription,
@@ -409,7 +410,7 @@ export async function handleEnableSplConfirm(req, env, ctx) {
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
-    await insertServiceHandoff(env.DB, {
+    const inserted = await insertServiceHandoff(env.DB, {
       handoffHash,
       accountId: session.account_id,
       service: 'spl',
@@ -417,6 +418,7 @@ export async function handleEnableSplConfirm(req, env, ctx) {
       createdAt: nowMs,
       expiresAt: nowMs + (entitled ? HANDOFF_TTL_MS : SUBSCRIBE_WAIT_MS),
     });
+    if (!inserted.ok) return splError(409);
   } catch {
     return splError(503);
   }
@@ -657,7 +659,7 @@ async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
   } catch {
     return spbError(503);
   }
-  return noStoreHtml(renderEnableSpbDone());
+  return noStoreHtml(renderEnableSpbRestoreDone());
 }
 
 async function handleSpbRestoreResolution({ req, env, nonce, accountId, csrf }) {
@@ -1035,7 +1037,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
       nowMs,
       ttlMs: SUBSCRIBE_WAIT_MS,
     });
-    if (!inserted) return sppError(503);
+    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
     await insertSppMintAudit(env.DB, { accountId, instanceId: instance, scope: 'inference', outcome: 'refused_entitlement', nowMs });
     return noStoreHtml(renderEnableSppNeedsSubscription());
   }
@@ -1049,7 +1051,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
       nowMs,
       ttlMs: HANDOFF_TTL_MS,
     });
-    if (!inserted) return sppError(503);
+    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
     await insertSppMintAudit(env.DB, { accountId, instanceId: instance, scope: 'inference', outcome: 'refused_entitlement', nowMs });
     return noStoreHtml(renderEnableSppJournalLimit());
   }
@@ -1074,7 +1076,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
     const inserted = await insertSppHandoff({
       env, nonce, accountId, payload: { state: 'journal_limit', subscribe_url: SPP_SUBSCRIBE_URL }, nowMs, ttlMs: HANDOFF_TTL_MS,
     });
-    if (!inserted) return sppError(503);
+    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
     return noStoreHtml(renderEnableSppJournalLimit());
   }
   if (!payload) return sppError(409);
@@ -1148,9 +1150,9 @@ async function insertSppHandoff({ env, nonce, accountId, payload, nowMs, ttlMs }
       createdAt: nowMs,
       expiresAt: nowMs + ttlMs,
     });
-    return inserted.ok;
+    return inserted.ok ? { ok: true } : { ok: false, reason: 'duplicate' };
   } catch {
-    return false;
+    return { ok: false, reason: 'error' };
   }
 }
 
@@ -1384,7 +1386,7 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
     return smeError(503);
   }
   // A duplicate nonce means the outcome was not landed in a handoff; fail closed.
-  if (!inserted.ok) return smeError(503);
+  if (!inserted.ok) return smeError(409);
   if (!entitled) return noStoreHtml(renderEnableSmeNeedsSubscription());
   return noStoreHtml(renderEnableSmeDone());
 }
@@ -1558,20 +1560,26 @@ function validateSmeResumeParams(params) {
   return instanceValues.length === 1 && INSTANCE_ID_REGEX.test(instanceValues[0]);
 }
 
+function enableErrorReason(status) {
+  if (status === 409) return 'conflict';
+  if (status >= 500) return 'unavailable';
+  return 'invalid';
+}
+
 function splError(status, proof = null) {
-  return noStoreHtml(renderEnableSplError({ journalUpdate: proof?.kind === 'absent' }), { status });
+  return noStoreHtml(renderEnableSplError({ journalUpdate: proof?.kind === 'absent', reason: enableErrorReason(status) }), { status });
 }
 
 function spbError(status, proof = null) {
-  return noStoreHtml(renderEnableSpbError({ journalUpdate: proof?.kind === 'absent' }), { status });
+  return noStoreHtml(renderEnableSpbError({ journalUpdate: proof?.kind === 'absent', reason: enableErrorReason(status) }), { status });
 }
 
 function sppError(status, proof = null) {
-  return noStoreHtml(renderEnableSppError({ journalUpdate: proof?.kind === 'absent' }), { status });
+  return noStoreHtml(renderEnableSppError({ journalUpdate: proof?.kind === 'absent', reason: enableErrorReason(status) }), { status });
 }
 
 function smeError(status, proof = null) {
-  return noStoreHtml(renderEnableSmeError({ journalUpdate: proof?.kind === 'absent' }), { status });
+  return noStoreHtml(renderEnableSmeError({ journalUpdate: proof?.kind === 'absent', reason: enableErrorReason(status) }), { status });
 }
 
 function noStoreHtml(body, init = {}) {

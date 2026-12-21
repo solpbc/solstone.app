@@ -342,7 +342,11 @@
       g.hidden = any === 0;
       shown += any;
     });
-    count.textContent = shown === 1 ? 'showing 1 capability' : 'showing ' + shown + ' capabilities' + (shown === 0 ? '. try a shorter word, or "any device".' : '');
+    count.textContent = shown === 0
+      ? 'showing 0 capabilities. try a shorter word, or "any device".'
+      : shown === 1
+        ? 'showing 1 capability'
+        : 'showing __COUNT__ capabilities'.replace('__COUNT__', String(shown));
   }
   chips.forEach(function (b) {
     b.addEventListener('click', function () {

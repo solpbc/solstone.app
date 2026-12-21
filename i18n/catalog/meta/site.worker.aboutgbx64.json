@@ -1,0 +1,21 @@
+{
+  "description": "Website copy.",
+  "context": "worker.js",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [
+    {
+      "name": "size",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 104,
+  "source_revision": "653d8701ac6f39e7920f8fb35ec214bf4b9a2dd8de3404c528467c0367159398",
+  "risk": "routine",
+  "auto_merge": true
+}

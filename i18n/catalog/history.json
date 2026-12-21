@@ -4503,8 +4503,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0.0,
-          "max": 2147483647.0
+          "min": 0,
+          "max": 2147483647
         }
       ],
       "protected_slots": [],
@@ -4528,8 +4528,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0.0,
-          "max": 2147483647.0
+          "min": 0,
+          "max": 2147483647
         }
       ],
       "protected_slots": [],
@@ -7095,8 +7095,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0.0,
-          "max": 2147483647.0
+          "min": 0,
+          "max": 2147483647
         }
       ],
       "protected_slots": [],
@@ -7290,8 +7290,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0.0,
-          "max": 2147483647.0
+          "min": 0,
+          "max": 2147483647
         }
       ],
       "protected_slots": [],
@@ -7790,8 +7790,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0.0,
-          "max": 2147483647.0
+          "min": 0,
+          "max": 2147483647
         }
       ],
       "protected_slots": [],
@@ -69837,6 +69837,808 @@
       "arguments": [
         {
           "name": "size",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.permonthshort",
+      "resource": "m6163636f756e742e62696c6c696e672e7065726d6f6e746873686f7274",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.peryearshort",
+      "resource": "m6163636f756e742e62696c6c696e672e7065727965617273686f7274",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.month",
+      "resource": "m6163636f756e742e62696c6c696e672e6d6f6e7468",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.year",
+      "resource": "m6163636f756e742e62696c6c696e672e79656172",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.billing.backtobilling",
+      "resource": "m6163636f756e742e62696c6c696e672e6261636b746f62696c6c696e67",
+      "namespace": "account.billing",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.deletion.couldntsendcode",
+      "resource": "m6163636f756e742e64656c6574696f6e2e636f756c646e7473656e64636f6465",
+      "namespace": "account.deletion",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.deletion.scheduleunavailable",
+      "resource": "m6163636f756e742e64656c6574696f6e2e7363686564756c65756e617661696c61626c65",
+      "namespace": "account.deletion",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.encryptedbackuprestoreready",
+      "resource": "m6163636f756e742e656e61626c652e656e637279707465646261636b7570726573746f72657265616479",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.restorecompletelead",
+      "resource": "m6163636f756e742e656e61626c652e726573746f7265636f6d706c6574656c656164",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.alreadyusedorconflict",
+      "resource": "m6163636f756e742e656e61626c652e616c7265616479757365646f72636f6e666c696374",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.enable.serviceunavailabletryagain",
+      "resource": "m6163636f756e742e656e61626c652e73657276696365756e617661696c61626c65747279616761696e",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.somethingwentwrong",
+      "resource": "m6163636f756e742e706f7274616c2e736f6d657468696e6777656e7477726f6e67",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.servererrorlead",
+      "resource": "m6163636f756e742e706f7274616c2e7365727665726572726f726c656164",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.tryagaininseconds",
+      "resource": "m6163636f756e742e706f7274616c2e747279616761696e696e7365636f6e6473",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "seconds",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.actioninprogresswait",
+      "resource": "m6163636f756e742e706f7274616c2e616374696f6e696e70726f677265737377616974",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "seconds",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.actioninprogressretry",
+      "resource": "m6163636f756e742e706f7274616c2e616374696f6e696e70726f67726573737265747279",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.support.authorhuman",
+      "resource": "m6163636f756e742e737570706f72742e617574686f7268756d616e",
+      "namespace": "account.support",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.support.authoroperator",
+      "resource": "m6163636f756e742e737570706f72742e617574686f726f70657261746f72",
+      "namespace": "account.support",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.support.authoragent",
+      "resource": "m6163636f756e742e737570706f72742e617574686f726167656e74",
+      "namespace": "account.support",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.support.authoranonymous",
+      "resource": "m6163636f756e742e737570706f72742e617574686f72616e6f6e796d6f7573",
+      "namespace": "account.support",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.support.authorinternal",
+      "resource": "m6163636f756e742e737570706f72742e617574686f72696e7465726e616c",
+      "namespace": "account.support",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.backuperase.finishcheckstatus",
+      "resource": "m6163636f756e742e6261636b757065726173652e66696e697368636865636b737461747573",
+      "namespace": "account.backuperase",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.service",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e73657276696365",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.status",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e737461747573",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.action",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e616374696f6e",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.state",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e7374617465",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.outcome",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6f7574636f6d65",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.scope",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e73636f7065",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.handle",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e68616e646c65",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.did",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e646964",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.skeleton",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e736b656c65746f6e",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.policyversion",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e706f6c69637976657273696f6e",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.expireslabel",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e657870697265736c6162656c",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.refundinvoice",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e726566756e64696e766f696365",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.refundamount",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e726566756e64616d6f756e74",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.refundmonths",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e726566756e646d6f6e746873",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.subscriptionref",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e737562736372697074696f6e726566",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.checkoutsessionref",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e636865636b6f757473657373696f6e726566",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.issued",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e697373756564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.cause",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6361757365",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.endstoday",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e656e6473746f646179",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.endsat",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e656e64736174",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.atperiodend",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6174706572696f64656e64",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.windowat",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e77696e646f776174",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.submitted",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e7375626d6974746564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.refunded",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e726566756e646564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.completed",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e636f6d706c65746564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.acknowledged",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e61636b6e6f776c6564676564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.purchased",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e707572636861736564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.requested",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e726571756573746564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.firstenrolled",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6669727374656e726f6c6c6564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.subject",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e7375626a656374",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.ticket",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e7469636b6574",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.failurealerted",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6661696c757265616c6572746564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.stuckalerted",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e737475636b616c6572746564",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.features.listinginside",
+      "resource": "m736974652e66656174757265732e6c697374696e67696e73696465",
+      "namespace": "site.features",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.featuresdevices.appstore",
+      "resource": "m736974652e6665617475726573646576696365732e61707073746f7265",
+      "namespace": "site.featuresdevices",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "App Store"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.featuresbrowser.showingzero",
+      "resource": "m736974652e666561747572657362726f777365722e73686f77696e677a65726f",
+      "namespace": "site.featuresbrowser",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.featuresbrowser.showingmany",
+      "resource": "m736974652e666561747572657362726f777365722e73686f77696e676d616e79",
+      "namespace": "site.featuresbrowser",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.worker.aboutgbx64",
+      "resource": "m736974652e776f726b65722e61626f75746762783634",
+      "namespace": "site.worker",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "size",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.tryagainin1second",
+      "resource": "m6163636f756e742e706f7274616c2e747279616761696e696e317365636f6e64",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "seconds",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.tryagainsoon",
+      "resource": "m6163636f756e742e706f7274616c2e747279616761696e736f6f6e",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.actioninprogresswait1second",
+      "resource": "m6163636f756e742e706f7274616c2e616374696f6e696e70726f677265737377616974317365636f6e64",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "seconds",
           "type": "string",
           "numeric_style": null,
           "min": null,

@@ -272,6 +272,19 @@ ${errorHtml}
   });
 }
 
+export function renderServerError() {
+  return layout({
+    title: t('account.portal.somethingwentwrong'),
+    showPicker: false,
+    body: `${brandbar()}
+<h1>${htmlText('account.portal.somethingwentwrong')}</h1>
+<p class="lead">${htmlText('account.portal.servererrorlead')}</p>
+<div class="card">
+  <a class="btn primary block" href="/">${htmlText('account.portal.openyourservices')}</a>
+</div>`,
+  });
+}
+
 export function renderError() {
   return layout({
     title: t('account.portal.thatlinkdidntwork'),
@@ -376,12 +389,21 @@ function enableNeedsSubscriptionTemplate({ service, href }) {
   });
 }
 
-function enableErrorTemplate(service, { journalUpdate = false } = {}) {
-  const message = journalUpdate
-    ? `<p data-notice="journal-update">${htmlText('account.portal.yourjournalneedsanupdatebeforeitcanturnthison')}</p>
-  <p>${htmlText('account.portal.updateyourjournalonthecomputeritrunsonthenturn')} ${service} ${htmlText('account.portal.onagainfromyourjournal')}</p>`
-    : `<p>${htmlText('account.enable.somethingdidntlookrightwiththat')}</p>
+function enableErrorTemplate(service, { journalUpdate = false, reason = 'invalid' } = {}) {
+  let message;
+  if (journalUpdate) {
+    message = `<p data-notice="journal-update">${htmlText('account.portal.yourjournalneedsanupdatebeforeitcanturnthison')}</p>
+  <p>${htmlText('account.portal.updateyourjournalonthecomputeritrunsonthenturn')} ${service} ${htmlText('account.portal.onagainfromyourjournal')}</p>`;
+  } else if (reason === 'conflict') {
+    message = `<p>${htmlText('account.enable.alreadyusedorconflict')}</p>
   <p>${htmlText('account.enable.ifyougotherefromyourjournal')}</p>`;
+  } else if (reason === 'unavailable') {
+    message = `<p>${htmlText('account.enable.serviceunavailabletryagain')}</p>
+  <p>${htmlText('account.enable.ifyougotherefromyourjournal')}</p>`;
+  } else {
+    message = `<p>${htmlText('account.enable.somethingdidntlookrightwiththat')}</p>
+  <p>${htmlText('account.enable.ifyougotherefromyourjournal')}</p>`;
+  }
   return layout({
     title: t('account.portal.couldnotturnon', { service }),
     showPicker: false,
@@ -507,6 +529,17 @@ ${turnOnFooter({ paid: true, policyAnchor: 'encrypted-backup' })}`,
 
 export function renderEnableSpbDone() {
   return enableDoneTemplate(t('account.services.encryptedbackup'));
+}
+
+export function renderEnableSpbRestoreDone() {
+  return layout({
+    title: t('account.enable.encryptedbackuprestoreready'),
+    body: `${brandbar()}
+<div class="card">
+  <h2>${htmlText('account.enable.encryptedbackuprestoreready')}</h2>
+  <p>${htmlText('account.enable.restorecompletelead')}</p>
+</div>`,
+  });
 }
 
 export function renderEnableSpbNeedsSubscription() {
@@ -815,7 +848,7 @@ ${brandlock()}
     ? '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>'
     : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on') : t('account.services.off'));
   const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on') : t('account.services.off'));
-  const notifPill = pill('on', t('account.services.on'));
+  const notifPill = '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>';
   const sppPill = sppOnSale
     ? pill(sppActive ? 'on' : 'off', sppActive ? t('account.services.covered') : t('account.services.notcovered'))
     : pill(sppActive ? 'on' : 'off', sppActive ? t('account.services.available') : t('account.services.notavailable'));
@@ -2049,7 +2082,7 @@ function billingTrail({ state, plan, retiredRelay }) {
   if (state === 'scout') return '<span class="tag free">' + htmlText('account.billing.scout') + '</span>';
   if (state === 'stopped') return pill('off', t('account.billing.stopped'));
   if (!plan) return '';
-  return `<span class="price">${formatPlanPrice(plan)}<span class="per">/${plan.interval === 'year' ? 'yr' : 'mo'}</span></span>`;
+  return `<span class="price">${formatPlanPrice(plan)}<span class="per">/${htmlText(plan.interval === 'year' ? 'account.billing.peryearshort' : 'account.billing.permonthshort')}</span></span>`;
 }
 
 const BILLING_ICONS = { spl_hosted: IC_NET, spb_hosted: IC_BACKUP, sme_hosted: IC_GLOBE, spp_hosted: IC_CHIP };
@@ -2100,8 +2133,23 @@ ${manage}${cancelLink}`,
   });
 }
 
-export function renderBillingReturn({ status, menu }) {
+export function renderBillingReturn({ status, menu, splRetired = false }) {
   const success = status === 'success';
+  if (splRetired) {
+    const message = success
+      ? t('account.billing.paymentreceiveditcantakemomentshow')
+      : t('account.billing.nochargemade');
+    return layout({
+      title: t('account.billing.billing'),
+      body: `${topbar(menu)}
+<a class="back" href="/billing">${BACK_SVG} ${htmlText('account.billing.backtobilling')}</a>
+<div class="card">
+  <h1>${htmlText('account.billing.billing')}</h1>
+  <p>${esc(message)}</p>
+  <a class="btn secondary" href="/billing">${htmlText('account.billing.backtobilling')}</a>
+</div>`,
+    });
+  }
   const message = success
     ? t('account.billing.paymentreceiveditcantakemomentshow')
     : t('account.billing.nochargemadeyoucanturnon2');
@@ -2176,7 +2224,7 @@ export function renderSignInEmails({ rows, addError = '', removeError = '', menu
     const remove = row.badge === 'primary'
       ? ''
       : `<form method="post" action="${actionBase}/remove"><button class="btn danger" type="submit">${htmlText('account.emails.remove')}</button></form>`;
-    const verify = row.badge === 'unverified'
+    const verify = row.badge === 'unverified' && row.address !== '<decrypt failed>'
       ? `<a class="btn secondary" href="/sign-in/emails/verify?address=${escAttr(row.encodedAddress)}">${htmlText('account.emails.verify')}</a>`
       : '';
     const actions = [verify, makePrimary, remove].filter(Boolean).join('');
@@ -2446,6 +2494,40 @@ function transparencyFieldLabels() {
     accepted_at: t('account.transparency.accepted'),
     verified_at: t('account.transparency.verifiedempty'),
     method: t('account.transparency.method'),
+    service: t('account.transparency.service'),
+    status: t('account.transparency.status'),
+    action: t('account.transparency.action'),
+    state: t('account.transparency.state'),
+    outcome: t('account.transparency.outcome'),
+    scope: t('account.transparency.scope'),
+    handle: t('account.transparency.handle'),
+    did: t('account.transparency.did'),
+    skeleton: t('account.transparency.skeleton'),
+    policy_version: t('account.transparency.policyversion'),
+    expires_at: t('account.transparency.expireslabel'),
+    refund_invoice_ref: t('account.transparency.refundinvoice'),
+    refund_amount: t('account.transparency.refundamount'),
+    refund_months: t('account.transparency.refundmonths'),
+    subscription_ref: t('account.transparency.subscriptionref'),
+    checkout_session_ref: t('account.transparency.checkoutsessionref'),
+    issued_at: t('account.transparency.issued'),
+    cause: t('account.transparency.cause'),
+    ends_today: t('account.transparency.endstoday'),
+    ends_at: t('account.transparency.endsat'),
+    at_period_end: t('account.transparency.atperiodend'),
+    window_at: t('account.transparency.windowat'),
+    submitted_at: t('account.transparency.submitted'),
+    refunded_at: t('account.transparency.refunded'),
+    completed_at: t('account.transparency.completed'),
+    acknowledged_at: t('account.transparency.acknowledged'),
+    purchased_at: t('account.transparency.purchased'),
+    requested_at: t('account.transparency.requested'),
+    first_enrolled_at: t('account.transparency.firstenrolled'),
+    id: t('account.transparency.id'),
+    subject: t('account.transparency.subject'),
+    ticket: t('account.transparency.ticket'),
+    failure_alerted_at: t('account.transparency.failurealerted'),
+    stuck_alerted_at: t('account.transparency.stuckalerted'),
   };
 }
 
@@ -2457,12 +2539,14 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
   const transform = field?.transform;
   if (className === 'relay' && name === 'entitled') return record.entitled_until ? null : (value ? t('account.portal.on') : t('account.portal.off'));
   if (typeof value === 'boolean') return value ? t('account.portal.yes') : t('account.portal.no');
+  if (transform === 'sqlite_boolean' && (value === 0 || value === 1)) return value === 1 ? t('account.portal.yes') : t('account.portal.no');
   if (transform === 'epoch_ms_to_iso' || transform === 'epoch_s_to_iso' || (className === 'relay' && (name.endsWith('_at') || name === 'entitled_until'))) {
     const ms = typeof value === 'number' ? value : Date.parse(value);
     return formatDate(ms);
   }
   if (name === 'renewal_at') return typeof value === 'number' && value > 0 ? formatDate(value * 1000) : null;
   if (name === 'cancel_at_period_end') return value ? t('account.portal.yes') : null;
+  if (name === 'refund_amount' && typeof value === 'number') return formatPlanPrice({ unitAmount: value });
   if (name === 'ttl' && typeof value === 'number') return t('account.portal.hours', { value1: Math.round(value / 3600) });
   const serviceNames = name === 'service' ? transparencyServiceNames() : null;
   if (serviceNames && serviceNames[value]) return serviceNames[value];
@@ -2864,6 +2948,7 @@ function withNobrDate(message, date) {
 // confirmation (relative times, since the clock starts at confirm); `held` is during the 72 hours
 // (exact times from the frozen schedule).
 function closureScheduleList(schedule, mode) {
+  if (schedule === null) return `<p class="notice">${htmlText('account.deletion.scheduleunavailable')}</p>`;
   if (!Array.isArray(schedule) || !schedule.length) return '';
   const kept = schedule.filter((row) => row.disposition === 'protected');
   const rows = schedule.map((row) => {
@@ -3000,8 +3085,8 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
   const purpose = button.dataset.purpose;
   try {
     const start = await fetch('/account/delete/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose})});
-    const startBody = await start.json();
-    if (!start.ok) throw new Error('start');
+    const startBody = await start.json().catch(() => ({}));
+    if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.deletion.passkeyproofcouldnotstart', "'")}; return; }
     const options = startBody.options;
     options.challenge = Uint8Array.from(atob(options.challenge.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
     options.allowCredentials = (options.allowCredentials || []).map((item) => ({...item,id:Uint8Array.from(atob(item.id.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0))}));
@@ -3009,10 +3094,11 @@ document.querySelectorAll('[data-deletion-passkey]').forEach((button) => button.
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
     const finish = await fetch('/account/delete/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({purpose,response})});
-    if (!finish.ok) throw new Error('finish');
+    const finishBody = await finish.json().catch(() => ({}));
+    if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.deletion.passkeyproofcouldnotbeverified', "'")}; return; }
     status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
     if (purpose === 'delete') window.location.assign('${appendExplicitLang('/account/delete/review').replaceAll('\\', '\\\\').replaceAll("'", "\\'")}');
-  } catch (_) { window.location.reload(); }
+  } catch (_) { status.textContent = ${scriptText('account.deletion.passkeyproofcouldnotbeverified', "'")}; }
 }));
 </script>`;
 }
@@ -3023,8 +3109,8 @@ document.querySelectorAll('[data-export-passkey]').forEach((button) => button.ad
   const status = document.getElementById('export-passkey-status');
   try {
     const start = await fetch('/account/export/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
-    const startBody = await start.json();
-    if (!start.ok) throw new Error('start');
+    const startBody = await start.json().catch(() => ({}));
+    if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.export.passkeyverificationcouldntstart', "'")}; return; }
     const options = startBody.options;
     options.challenge = Uint8Array.from(atob(options.challenge.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
     options.allowCredentials = (options.allowCredentials || []).map((item) => ({...item,id:Uint8Array.from(atob(item.id.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0))}));
@@ -3032,9 +3118,10 @@ document.querySelectorAll('[data-export-passkey]').forEach((button) => button.ad
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
     const finish = await fetch('/account/export/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
-    if (!finish.ok) throw new Error('finish');
+    const finishBody = await finish.json().catch(() => ({}));
+    if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.ownerexport.passkeycouldntbeverified', "'")}; return; }
     status.textContent = ${scriptText('account.portal.passkeyproofverified', "'")};
-  } catch (_) { window.location.reload(); }
+  } catch (_) { status.textContent = ${scriptText('account.ownerexport.passkeycouldntbeverified', "'")}; }
 }));
 </script>`;
 }
@@ -3112,8 +3199,8 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
   const next = button.dataset.next;
   try {
     const start = await fetch('/account/credential-change/proof/passkey/start', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:'{}'});
-    const startBody = await start.json();
-    if (!start.ok) throw new Error('start');
+    const startBody = await start.json().catch(() => ({}));
+    if (!start.ok) { status.textContent = typeof startBody.error === 'string' && startBody.error ? startBody.error : ${scriptText('account.credentialchange.passkeyverificationcouldnotstart', "'")}; return; }
     const options = startBody.options;
     options.challenge = Uint8Array.from(atob(options.challenge.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
     options.allowCredentials = (options.allowCredentials || []).map((item) => ({...item,id:Uint8Array.from(atob(item.id.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0))}));
@@ -3121,11 +3208,11 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
     const b64 = (value) => btoa(String.fromCharCode(...new Uint8Array(value))).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');
     const response = {id:credential.id,rawId:b64(credential.rawId),type:credential.type,response:{clientDataJSON:b64(credential.response.clientDataJSON),authenticatorData:b64(credential.response.authenticatorData),signature:b64(credential.response.signature),userHandle:credential.response.userHandle ? b64(credential.response.userHandle) : null},clientExtensionResults:credential.getClientExtensionResults()};
     const finish = await fetch('/account/credential-change/proof/passkey/finish', {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
-    const finishBody = await finish.json();
-    if (!finish.ok) throw new Error('finish');
+    const finishBody = await finish.json().catch(() => ({}));
+    if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; return; }
     if (finishBody.ready) { window.location.href = next; return; }
     status.textContent = ${scriptText('account.portal.passkeyverifiedcheckyouremailforacodetoo', "'")};
-  } catch (_) { window.location.reload(); }
+  } catch (_) { status.textContent = ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; }
 }));
 </script>`;
 }
@@ -3633,7 +3720,7 @@ function formatPlanPrice(plan) {
 
 // A checkout plan's price line, "$20 / year" or "$2.49 / month", from its unit amount in cents.
 function planTitle(row) {
-  return `${formatPlanPrice(row)} / ${row.plan === 'annual' ? 'year' : 'month'}`;
+  return `${formatPlanPrice(row)} / ${t(row.plan === 'annual' ? 'account.billing.year' : 'account.billing.month')}`;
 }
 
 // The key facts shown before checkout, all together and apart from the rest of the page, beside
