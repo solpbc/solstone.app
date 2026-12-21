@@ -212,7 +212,7 @@ describe('support wire', () => {
   it('maps all author kinds and flags missing or unknown authors', () => {
     expect(parseAuthorKind('human')).toEqual({ label: 'you', warning: false });
     expect(parseAuthorKind('operator')).toEqual({ label: 'solstone support', warning: false });
-    expect(parseAuthorKind('agent')).toEqual({ label: 'sol', warning: false });
+    expect(parseAuthorKind('agent')).toEqual({ label: 'solstone support', warning: false });
     expect(parseAuthorKind('anonymous')).toEqual({ label: 'you (via the form)', warning: false });
     expect(parseAuthorKind('internal')).toEqual({ label: 'support update', warning: false });
     expect(parseAuthorKind()).toEqual({ label: 'unknown sender', warning: true });

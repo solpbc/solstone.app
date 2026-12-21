@@ -255,7 +255,7 @@ export function parseAuthorKind(value) {
   const labels = {
     human: 'you',
     operator: 'solstone support',
-    agent: 'sol',
+    agent: 'solstone support',
     anonymous: 'you (via the form)',
     internal: 'support update',
   };

@@ -41,7 +41,8 @@ describe('support detail', () => {
     expect(body).toContain('proposal ready');
     expect(body).toContain('you');
     expect(body).toContain('solstone support');
-    expect(body).toContain('<div class="title">sol</div>');
+    expect(body.match(/<div class="title">solstone support<\/div>/g)).toHaveLength(2);
+    expect(body).not.toContain('<div class="title">sol</div>');
     expect(body).toContain('you (via the form)');
     expect(body).toContain('pending');
     expect(body).toContain('attachment removed after triage');
@@ -80,7 +81,8 @@ describe('support detail', () => {
     expect(body).toContain('looked at the log');
     expect(body).toContain('you');
     expect(body).toContain('solstone support');
-    expect(body).toContain('<div class="title">sol</div>');
+    expect(body.match(/<div class="title">solstone support<\/div>/g)).toHaveLength(2);
+    expect(body).not.toContain('<div class="title">sol</div>');
     expect(body).toContain('you (via the form)');
     expect(body).toContain('first');
     expect(body).toContain('second');
