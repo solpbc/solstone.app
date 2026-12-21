@@ -193,6 +193,19 @@
   border-radius: var(--radius-sm);
   border: 1px solid var(--hairline);
 }
+.blog-article p:has(> img + em) {
+  margin: 24px 0 30px;
+}
+.blog-article p:has(> img + em) > img {
+  margin: 0 auto 8px;
+}
+.blog-article p:has(> img + em) > em {
+  display: block;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  text-align: center;
+}
 .blog-article hr {
   border: 0;
   border-top: 1px solid var(--hairline);
