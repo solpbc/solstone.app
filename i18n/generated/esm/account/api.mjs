@@ -5785,6 +5785,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.services.solpbcseesanencryptedconnection": {
+    resourceKey: "m6163636f756e742e73657276696365732e736f6c70626373656573616e656e63727970746564636f6e6e656374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.services.solpbcsownmodel": {
     resourceKey: "m6163636f756e742e73657276696365732e736f6c706263736f776e6d6f64656c",
     formatIntent: "text",
@@ -6033,6 +6039,12 @@ const MESSAGES = {
   },
   "account.services.whatsnewinsolstone": {
     resourceKey: "m6163636f756e742e73657276696365732e77686174736e6577696e736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.services.whatsolpbccansee": {
+    resourceKey: "m6163636f756e742e73657276696365732e77686174736f6c70626363616e736565",
     formatIntent: "text",
     arguments: [
     ],
@@ -8377,6 +8389,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.transparency.backupkeptafterclose": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e6261636b75706b6570746166746572636c6f7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.transparency.backupsdeletedafterencryptedbackupended": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e6261636b75707364656c657465646166746572656e637279707465646261636b7570656e646564",
     formatIntent: "text",
@@ -8595,6 +8613,12 @@ const MESSAGES = {
   },
   "account.transparency.encryptedbackup": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e656e637279707465646261636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.encryptedbackupdeletions": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e656e637279707465646261636b757064656c6574696f6e73",
     formatIntent: "text",
     arguments: [
     ],

@@ -155,7 +155,7 @@ describe('consentDisclosureVersion helper', () => {
     expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'en-US')).toBe('spp-consent-v4-audio-return@en-US');
     expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'de')).toBe('spp-consent-v4-audio-return@de');
     expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'es-419')).toBe('spp-consent-v4-audio-return@es-419');
-    expect(consentDisclosureVersion(SME_CONSENT_DISCLOSURE_VERSION, 'zh-Hans')).toBe('sme-consent-v4-nothing-of-yours@zh-Hans');
+    expect(consentDisclosureVersion(SME_CONSENT_DISCLOSURE_VERSION, 'zh-Hans')).toBe(`${SME_CONSENT_DISCLOSURE_VERSION}@zh-Hans`);
   });
 
   it('throws on missing, empty, non-string, whitespace, control-char, or @-containing baseVersion', () => {

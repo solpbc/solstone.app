@@ -292,8 +292,8 @@ function buildTables() {
   ], { deletionOrder: 133, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_closure_backups', 'verified_email_derived', 'deliberately_retained', 'retained_only', [
     ...['id','operation_id','instance_id','prefix','mailbox_hashes','available_until','retry_at','lease_id','original_started_at']
-      .map(field => retained(field, t('account.transparency.journalsconnectedencryptedbackup'))),
-  ], { description: t('account.transparency.journalsconnectedencryptedbackup'),
+      .map(field => retained(field, t('account.transparency.backupkeptafterclose'))),
+  ], { description: t('account.transparency.backupkeptafterclose'),
     retainedMechanics: { has_expires_at: true, expiry_field: 'available_until' } }),
   table('spb_enrollments', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')), exported('instance_id'),
@@ -309,7 +309,7 @@ function buildTables() {
     exported('accepted_at', 'epoch_ms_to_iso'), exported('verified_at', 'epoch_ms_to_iso'),
     ...['binding_created_at','repository_generation','safe_after','objects_deleted','multipart_aborted','lease_id','lease_until']
       .map(field => omitted(field, t('account.transparency.deletionmachinery'), 'transient_deletion')),
-  ], { deletionOrder: 132, description: t('account.transparency.journalsconnectedencryptedbackup') }),
+  ], { deletionOrder: 132, description: t('account.transparency.encryptedbackupdeletions') }),
   table('spb_retired_tokens', 'account_id', 'direct_owner_purge', 'transient_auth_rate', [
     omitted('token_hash', t('account.transparency.retiredbrokerauthenticationhash')), omitted('account_id', t('account.transparency.internalownerrelation')),
     omitted('instance_id', t('account.transparency.retiredauthenticationcoordinate')), omitted('retired_at', t('account.transparency.transientauthenticationstate'), 'transient_deletion'),

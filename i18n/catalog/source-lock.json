@@ -20206,7 +20206,7 @@
     },
     {
       "id": "account.enable.solpbcisstillholdinganencrypted",
-      "source": "fe3daba95cef1780fc42d8b6f879630fa74e5822d06829934b26466a0cb9986d",
+      "source": "1bf613b77701259f2e42e746c643397152dc6981c65a1e4294e92051489e65b1",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "7f40e78b34b678fb439c671528ef3c03c771f7e2224adc4208b8eff84c479cec",
       "locales": [
@@ -50231,6 +50231,13 @@
       ]
     },
     {
+      "id": "account.services.solpbcseesanencryptedconnection",
+      "source": "bee0090d004cd4aab4667e5bdb701c250e6b48cde942d2a5650c68a483b0d821",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
       "id": "account.services.solpbcsownmodel",
       "source": "82a223596ea5254db0c905aaa3d0b40a8f3660521d1fda83aae567f3d52516c8",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -52558,6 +52565,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.services.whatsolpbccansee",
+      "source": "132aace10c1b0944b7f54d614691bc393e815a2e572392c82a2dff5597dae6e1",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
     },
     {
       "id": "account.services.whatsolpbcholdsforyoursign",
@@ -59299,7 +59313,7 @@
     },
     {
       "id": "account.support.iunderstandthatsupportservicepermanentlyremoves",
-      "source": "2fec4ceb99425342996b8c04e5f2f8ee10b3f920113ae1536e8c54905f963f44",
+      "source": "629f1eee884a85858af11478de39b31bd8c5867cc0482c962fccb097ab99fe70",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -66393,8 +66407,15 @@
       ]
     },
     {
+      "id": "account.transparency.backupkeptafterclose",
+      "source": "dac8d6a6995982e67cdb0190bde83706b834448eaa8a81d9d60092b44809a515",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
       "id": "account.transparency.backupsdeletedafterencryptedbackupended",
-      "source": "71bde72fd28143e015b0356f7564c494f5e9db0ea25c19735606046c5823c340",
+      "source": "bfc3e869ce9d0e111ace38953d72a86f73468f531d7ca5ad3f6ecc70395d1b46",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -68685,6 +68706,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.transparency.encryptedbackupdeletions",
+      "source": "c0fe888cd3d4c7e6a31044290709041dfd4b9becb5bdfe62ea4e26dc8d12a93e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.transparency.encryptedhandoffcredential",
@@ -76066,7 +76094,7 @@
     },
     {
       "id": "account.transparency.solstonemeaddressheldforeachjournal",
-      "source": "37e23edcc2a05c11677e7c97841ea98c4f54739ca85fbdaed058ba20f81b8fef",
+      "source": "16702e978443c0c4f6a6cc9552c481d2b22969d0c5d7cbd3bfe12ff7b483d9a1",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6d849341d74e8da7ec2817b7f0968e87915cfb27d0de31734fa3ad754adabaec",
       "locales": [

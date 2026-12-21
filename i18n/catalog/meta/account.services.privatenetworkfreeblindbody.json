@@ -11,8 +11,8 @@
   "format_intent": "text",
   "max_length": 1084,
   "source_revision": "00391e1af57fbd2ad5f139dba534d84184cab37852b15137f5ad1b8767135b8d",
-  "risk": "routine",
-  "auto_merge": true,
+  "risk": "consent",
+  "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",

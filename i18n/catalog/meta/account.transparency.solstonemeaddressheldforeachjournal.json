@@ -10,9 +10,9 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 588,
-  "source_revision": "37e23edcc2a05c11677e7c97841ea98c4f54739ca85fbdaed058ba20f81b8fef",
-  "risk": "account",
-  "auto_merge": true,
+  "source_revision": "16702e978443c0c4f6a6cc9552c481d2b22969d0c5d7cbd3bfe12ff7b483d9a1",
+  "risk": "consent",
+  "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",

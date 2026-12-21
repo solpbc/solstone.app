@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "owner-data-inventory.js: TABLES, spb_erasures. Heading above the records and description in the download.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 492,
+  "source_revision": "c0fe888cd3d4c7e6a31044290709041dfd4b9becb5bdfe62ea4e26dc8d12a93e",
+  "risk": "account",
+  "auto_merge": true
+}

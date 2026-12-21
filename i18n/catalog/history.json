@@ -4646,8 +4646,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0,
-          "max": 2147483647
+          "min": 0.0,
+          "max": 2147483647.0
         }
       ],
       "protected_slots": [],
@@ -4671,8 +4671,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0,
-          "max": 2147483647
+          "min": 0.0,
+          "max": 2147483647.0
         }
       ],
       "protected_slots": [],
@@ -7338,8 +7338,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0,
-          "max": 2147483647
+          "min": 0.0,
+          "max": 2147483647.0
         }
       ],
       "protected_slots": [],
@@ -7533,8 +7533,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0,
-          "max": 2147483647
+          "min": 0.0,
+          "max": 2147483647.0
         }
       ],
       "protected_slots": [],
@@ -8033,8 +8033,8 @@
           "name": "count",
           "type": "cardinal",
           "numeric_style": "ungrouped",
-          "min": 0,
-          "max": 2147483647
+          "min": 0.0,
+          "max": 2147483647.0
         }
       ],
       "protected_slots": [],
@@ -14474,6 +14474,24 @@
       "selector": null
     },
     {
+      "id": "account.services.solpbcseesanencryptedconnection",
+      "resource": "m6163636f756e742e73657276696365732e736f6c70626373656573616e656e63727970746564636f6e6e656374696f6e",
+      "namespace": "account.services",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.services.solpbcsownmodel",
       "resource": "m6163636f756e742e73657276696365732e736f6c706263736f776e6d6f64656c",
       "namespace": "account.services",
@@ -15029,6 +15047,24 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.services.whatsolpbccansee",
+      "resource": "m6163636f756e742e73657276696365732e77686174736f6c70626363616e736565",
+      "namespace": "account.services",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
       "selector": null
     },
     {
@@ -22274,6 +22310,24 @@
       "selector": null
     },
     {
+      "id": "account.transparency.backupkeptafterclose",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e6261636b75706b6570746166746572636c6f7365",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.transparency.backupsdeletedafterencryptedbackupended",
       "resource": "m6163636f756e742e7472616e73706172656e63792e6261636b75707364656c657465646166746572656e637279707465646261636b7570656e646564",
       "namespace": "account.transparency",
@@ -22720,6 +22774,18 @@
     {
       "id": "account.transparency.encryptedbackup",
       "resource": "m6163636f756e742e7472616e73706172656e63792e656e637279707465646261636b7570",
+      "namespace": "account.transparency",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.transparency.encryptedbackupdeletions",
+      "resource": "m6163636f756e742e7472616e73706172656e63792e656e637279707465646261636b757064656c6574696f6e73",
       "namespace": "account.transparency",
       "owner": "account",
       "tombstone": false,

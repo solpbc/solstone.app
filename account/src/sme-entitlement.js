@@ -15,7 +15,9 @@ export const SME_HOSTED_SERVICE = 'sme_hosted';
 // v3: SME_PERMANENCE_PARTS says "close your sign-in" for the owner's act.
 // v4: SME_PERMANENCE_PARTS drops "an identifier, not your data"; the address is
 // "eight random characters with nothing of yours in it".
-export const SME_CONSENT_DISCLOSURE_VERSION = 'sme-consent-v4-nothing-of-yours';
+// v6: the relay card says sol pbc sees that there was an encrypted connection.
+// (v5 is the shared-address card in enable.js.)
+export const SME_CONSENT_DISCLOSURE_VERSION = 'sme-consent-v6-connection-seen';
 
 // A paid service keeps working through a failed payment for the same 14-day grace
 // spb uses (RELAY_GRACE_DAYS), counted from the end of the paid period. This is the

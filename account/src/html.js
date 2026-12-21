@@ -776,7 +776,8 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, 
     <div class="n">3</div>
     <div>
       <div class="gt">${htmlText('account.enable.relaycantreadwhatpassesthrough')}</div>
-      <div class="gd">${htmlText('account.services.yourjournalgetsanaddressontheinternetanagentsr')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.</div>
+      <div class="gd">${htmlText('account.services.solpbcseesanencryptedconnection')}</div>
+      <div class="gd" style="margin-top:8px">${htmlText('account.services.yourjournalgetsanaddressontheinternetanagentsr')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.</div>
     </div>
   </div>
   <div class="grant">
@@ -1841,6 +1842,14 @@ ${withdrawalDoor(withdrawal)}
 
   return page({
     content: `<p class="lead">${htmlText('account.services.anaddressoninternetforyourjournal')}</p>
+<div class="card">
+  <h2>${htmlText('account.enable.relaycantreadwhatpassesthrough')}</h2>
+  <p>${htmlText('account.services.solpbcseesanencryptedconnection')}</p>
+  <details class="erase-details">
+    <summary>${htmlText('account.services.whatsolpbccansee')}</summary>
+    <p>${htmlText('account.services.yourownmachineholdsprivatekeyand')}</p>
+  </details>
+</div>
 <div class="card">
   <h2>${htmlText('account.services.thepublicrecordispermanent2')}</h2>
   ${smePermanenceParts().map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
