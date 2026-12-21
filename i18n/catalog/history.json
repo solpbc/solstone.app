@@ -2493,6 +2493,33 @@
       "selector": null
     },
     {
+      "id": "account.cancel.alreadysettoendon",
+      "resource": "m6163636f756e742e63616e63656c2e616c7265616479736574746f656e646f6e",
+      "namespace": "account.cancel",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.cancel.cancelcontractshere",
       "resource": "m6163636f756e742e63616e63656c2e63616e63656c636f6e74726163747368657265",
       "namespace": "account.cancel",
@@ -2576,6 +2603,26 @@
         },
         {
           "name": "endDate",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.itsdetailsdidntload",
+      "resource": "m6163636f756e742e63616e63656c2e69747364657461696c736469646e746c6f6164",
+      "namespace": "account.cancel",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
           "type": "string",
           "numeric_style": null,
           "min": null,
@@ -62937,7 +62984,7 @@
       "resource": "m736974652e70616765696e6465782e707269766174656e6574776f726b32307972",
       "namespace": "site.pageindex",
       "owner": "website",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],

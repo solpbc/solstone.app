@@ -63,9 +63,6 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
   const contractExtras = [
     ...Object.values(rulesWordsMod.KEY_FACTS_SHARED_LINES || {}),
     rulesWordsMod.KEY_FACTS_PAGE_HEADING || '',
-    // Held for legal review (English-only contract strings in html.js CANCEL_WORDS):
-    'already set to end on',
-    "its details didn't load. reload to try again.",
     'withdraw from contract here',
     'cancel contracts here',
     'terms of service',

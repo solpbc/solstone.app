@@ -3883,7 +3883,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }o il tuo:{ $slot-2 } il tuo 
 
 site.pageindex.pairanagentwithacodefrom = abbina un agente con un codice dall'app agenti del tuo diario.
 
-site.pageindex.privatenetwork20yr = rete privata { $slot-1 }$20/anno{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation dedicata all'autodeterminazione digitale
 

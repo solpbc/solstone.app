@@ -12049,12 +12049,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.pageindex.privatenetwork20yr": {
-    resourceKey: "m736974652e70616765696e6465782e707269766174656e6574776f726b32307972",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "site.pageindex.publicbenefitcorporationdedicatedtodigitalself": {
     resourceKey: "m736974652e70616765696e6465782e7075626c696362656e65666974636f72706f726174696f6e646564696361746564746f6469676974616c73656c66",
     formatIntent: "text",

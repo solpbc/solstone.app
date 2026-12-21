@@ -3883,7 +3883,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }या आपका अप�
 
 site.pageindex.pairanagentwithacodefrom = अपने जर्नल के एजेंट ऐप से कोड लें और उससे एजेंट की जोड़ी बनाएँ।
 
-site.pageindex.privatenetwork20yr = निजी नेटवर्क { $slot-1 }$20 प्रति वर्ष{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए काम करने वाली public benefit corporation
 

@@ -3304,7 +3304,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }หรือใช้ขอ�
 
 site.pageindex.pairanagentwithacodefrom = จับคู่เอเจนต์ด้วยรหัสจากแอปเอเจนต์ใน journal ของคุณ
 
-site.pageindex.privatenetwork20yr = เครือข่ายส่วนตัว { $slot-1 }$20 ต่อปี{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation ที่มุ่งส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง
 

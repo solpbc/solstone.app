@@ -1,0 +1,25 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: CANCEL_WORDS, shown in place of the cancel form when the cancel can't be offered",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "date",
+      "type": "string"
+    },
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "44d7bbb3b2817e7c5d6685208cc94a0407ae2296181272ca27a58a9551297346",
+  "risk": "legal",
+  "auto_merge": false
+}

@@ -3883,7 +3883,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }或你自己的：{ $slot-2 
 
 site.pageindex.pairanagentwithacodefrom = 用你的 journal 的智能体应用给出的配对码来配对智能体。
 
-site.pageindex.privatenetwork20yr = 专用网络 { $slot-1 }$20/年{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation，致力于数字自决
 

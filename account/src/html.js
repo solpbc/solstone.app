@@ -4006,8 +4006,8 @@ const CANCEL_WORDS = {
   // Not in the approved wording: the dark build's short states for a page that can't offer the
   // cancel, kept as they were for review before the switch turns on.
   noEmail: enT('account.cancel.thissigninhasnoemailaddressto'),
-  pending: (name, date) => `${name}: already set to end on ${date}.`,
-  unavailable: (name) => `${name}: its details didn't load. reload to try again.`,
+  pending: (service, date) => enT('account.cancel.alreadysettoendon', { service, date }),
+  unavailable: (service) => enT('account.cancel.itsdetailsdidntload', { service }),
   unavailableError: enT('account.cancel.yoursubscriptiondetailsdidntloadtryagain'),
 };
 

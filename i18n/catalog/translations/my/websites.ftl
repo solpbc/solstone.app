@@ -3883,7 +3883,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }သို့မဟုတ် 
 
 site.pageindex.pairanagentwithacodefrom = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်မှ ကုဒ်ဖြင့် အေးဂျင့်ကို တွဲချိတ်ပါ။
 
-site.pageindex.privatenetwork20yr = သီးသန့်ကွန်ရက် { $slot-1 }$20/yr{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = မိမိ၏ ဒစ်ဂျစ်တယ်အချက်အလက်ကို မိမိဆုံးဖြတ်ခွင့်ရရေး ဆောင်ရွက်သည့် public benefit corporation
 

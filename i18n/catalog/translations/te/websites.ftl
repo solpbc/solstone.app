@@ -3883,7 +3883,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }లేదా మీ సొ�
 
 site.pageindex.pairanagentwithacodefrom = మీ జర్నల్ ఏజెంట్‌ల యాప్ నుండి వచ్చిన కోడ్‌తో ఒక ఏజెంట్‌ను పెయిరింగ్ చేయండి.
 
-site.pageindex.privatenetwork20yr = ప్రైవేట్ నెట్‌వర్క్ { $slot-1 }$20/yr{ $slot-2 }
 
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = డిజిటల్ స్వీయ-నిర్ణయానికి అంకితమైన public benefit corporation
 

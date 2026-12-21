@@ -1077,6 +1077,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.cancel.alreadysettoendon": {
+    resourceKey: "m6163636f756e742e63616e63656c2e616c7265616479736574746f656e646f6e",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.cancel.cancelcontractshere": {
     resourceKey: "m6163636f756e742e63616e63656c2e63616e63656c636f6e74726163747368657265",
     formatIntent: "text",
@@ -1113,6 +1121,13 @@ const MESSAGES = {
     arguments: [
       { name: "serviceName", type: "string", min: null, max: null, numericStyle: "ungrouped" },
       { name: "endDate", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.cancel.itsdetailsdidntload": {
+    resourceKey: "m6163636f756e742e63616e63656c2e69747364657461696c736469646e746c6f6164",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
   "account.cancel.keepsworkinguntilthenstopsanditwontrenew": {
