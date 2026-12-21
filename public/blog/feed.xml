@@ -5,7 +5,54 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-19T00:00:00Z</updated>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <entry>
+        <title>solstone in ten languages</title>
+        <link href="https://solstone.app/blog/ten-languages/" rel="alternate"/>
+        <id>https://solstone.app/blog/ten-languages/</id>
+        <updated>2026-12-20T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 7 of 24 days of solstone: solstone now works across ten languages, from websites and installers to your journal, apps, and browser extension, following your device or browser language without cookies.</summary>
+        <content type="html">&lt;p&gt;the way you think, talk, and remember happens in your own language. when a personal journal only speaks English, every button, setting, and summary makes you translate your own day just to read it.&lt;/p&gt;
+&lt;p&gt;day 7 of 24 days of solstone is ten languages across solstone: &lt;strong&gt;English&lt;/strong&gt;, &lt;strong&gt;Latin American Spanish&lt;/strong&gt; (español), &lt;strong&gt;German&lt;/strong&gt; (Deutsch), &lt;strong&gt;Italian&lt;/strong&gt; (italiano), &lt;strong&gt;French&lt;/strong&gt; (français), &lt;strong&gt;Thai&lt;/strong&gt; (ไทย), &lt;strong&gt;Hindi&lt;/strong&gt; (हिन्दी), &lt;strong&gt;Telugu&lt;/strong&gt; (తెలుగు), &lt;strong&gt;Burmese&lt;/strong&gt; (မြန်မာ), and &lt;strong&gt;Simplified Chinese&lt;/strong&gt; (中文（简体）).&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone.app home page in Latin American Spanish showing the headline el diario que siempre quisiste, guardado para ti., navigation links in Spanish, and empezar and lee un diario primero buttons&quot; src=&quot;https://solstone.app/blog/ten-languages/images/340382f8e5c386eb5604a0e6c77d525e626bf488575b74a6ab33b7b69e1763ef.webp&quot;&gt;
+&lt;em&gt;Latin American Spanish (español): the solstone.app home page.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;from the first page through setup&lt;/h2&gt;
+&lt;p&gt;our public websites (&lt;code&gt;solstone.app&lt;/code&gt;, &lt;code&gt;services.solstone.app&lt;/code&gt;, &lt;code&gt;trust.solstone.app&lt;/code&gt;, and &lt;code&gt;support.solstone.app&lt;/code&gt;) follow your browser&amp;rsquo;s language automatically without setting a cookie, with a language switcher in the footer if you want to browse in another one.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone.app download page in Thai showing the heading ดาวน์โหลด and localized download table for solstone apps and journal for mac and windows&quot; src=&quot;https://solstone.app/blog/ten-languages/images/24162578d11cc12e1b199b8561188187680df90c00be939508118b82160ff348.webp&quot;&gt;
+&lt;em&gt;Thai (ไทย): the solstone.app download table for mac and windows.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone.app mobile page in Telugu showing the heading solstone మీ ఫోన్ లేదా టాబ్లెట్‌లో with iphone and ipad and android sections in Telugu&quot; src=&quot;https://solstone.app/blog/ten-languages/images/aab93e540bd5f78a8867534b0b27f12a6d4c7d5259292cafc20c28d2f3985996.webp&quot;&gt;
+&lt;em&gt;Telugu (తెలుగు): the solstone.app mobile page for iphone, ipad, and android.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;that carries straight into installation. on mac and linux, one self-contained install script speaks all ten languages, picking up the language from the page&amp;rsquo;s install command with no cookie and no separate language download. on windows, our installer toolkit did not ship Telugu or Burmese yet, so we added both translations and preferred-language support ourselves (and submitted the translations upstream to Velopack) so windows setup and first-run setup speak them natively too.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;windows 11 first-run setup window for solstone journal in Burmese showing the heading solstone မှ ကြိုဆိုပါသည်။, three setup items for your journal, solstone app, and thinking, a start on sign-in toggle, and step 1 of 8&quot; src=&quot;https://solstone.app/blog/ten-languages/images/94bc2629e9a3ef28a534c174b12fc0532be3f994392773ff2aae3185ac9d2ca5.webp&quot;&gt;
+&lt;em&gt;Burmese (မြန်မာ): windows 11 first-run setup for your journal.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;across your journal, apps, and browser&lt;/h2&gt;
+&lt;p&gt;once installed, the solstone apps on mac, windows, linux, iphone, ipad, and android, plus the solstone extension in Safari, Firefox, Chrome, and Edge, follow your device&amp;rsquo;s or browser&amp;rsquo;s language automatically. your journal follows it too whenever you open it from the journal app, the &lt;code&gt;solstone&lt;/code&gt; command, or the solstone app on windows, linux, iphone, ipad, or android.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone journal import screen in German showing Dateien hier ablegen, search and category pills, and import cards for Day One, ChatGPT, Claude, Google Takeout, alte Blogs, and Strava&quot; src=&quot;https://solstone.app/blog/ten-languages/images/2b9cafd1a2b220f7c15c3350f0ee959a41798ef36d932b995ba1fc14d0593886.webp&quot;&gt;
+&lt;em&gt;German (Deutsch): the import view inside your journal.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone journal encrypted backup screen in Hindi showing आपका जर्नल हमेशा निजी है, सिर्फ़ आपका। and एन्क्रिप्टेड बैकअप with device-first encryption, always-optional, and delete-anytime pills, and start button&quot; src=&quot;https://solstone.app/blog/ten-languages/images/0e78b24a6f737c08d8d47e5b80f4f9e9e957003b3fe8127889f2d77d5591a466.webp&quot;&gt;
+&lt;em&gt;Hindi (हिन्दी): the encrypted backup view inside your journal.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the solstone extension settings screen in Firefox in French showing solstone dans ton navigateur, arrive dans ton journal, activé, ce que tu partages, site list controls, and 2 sites exclus&quot; src=&quot;https://solstone.app/blog/ten-languages/images/d8455f0dfdd79f40688bf2fee7668a2c4c52a54a884b16ddf13cc7100aa5f10b.webp&quot;&gt;
+&lt;em&gt;French (français): the solstone extension settings in Firefox.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;technical pages and release checks follow your language too: the agent integration guide on &lt;code&gt;solstone.app/integrate&lt;/code&gt; and the signing keys and verification pages at &lt;code&gt;trust.solstone.app&lt;/code&gt; render natively across all ten.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone.app integrate page in Italian showing the heading integra con solstone and MCP server overview in Italian&quot; src=&quot;https://solstone.app/blog/ten-languages/images/1805cf83c57dcae77d70c8c3c4832090c2107359fafe2cc73b8f56bcb38ec0e5.webp&quot;&gt;
+&lt;em&gt;Italian (italiano): the agent integration guide on solstone.app/integrate.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;trust.solstone.app signing keys page in Simplified Chinese showing the headings 签名密钥 and v1 签名密钥, a sol pbc note, the ed25519 key details table, and the full minisign public key block&quot; src=&quot;https://solstone.app/blog/ten-languages/images/5a787ae57c8174f72629308848acf8db978df979d0466c84aa3e7ccb43833113.webp&quot;&gt;
+&lt;em&gt;Simplified Chinese (中文（简体）): signing keys on trust.solstone.app/keys.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;summaries, speech, and what we&amp;rsquo;re still building&lt;/h2&gt;
+&lt;p&gt;translating screens is only part of making a journal feel native. where the deeper pieces stand today:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;journal write-ups and summaries:&lt;/strong&gt; in your journal&amp;rsquo;s &lt;strong&gt;settings&lt;/strong&gt; under &lt;strong&gt;profile&lt;/strong&gt;, you can pick any of the ten languages except Burmese for your journal&amp;rsquo;s summaries and write-ups (Burmese covers the interface for now). existing entries stay as written, and quotes and transcripts aren&amp;rsquo;t translated.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;spoken transcription:&lt;/strong&gt; transcription handles English and 24 other European languages today (including Spanish, German, Italian, and French). we are actively building full transcription support for Chinese, Hindi, Thai, Telugu, and Burmese, with no release date promised yet. your journal states that right inside &lt;strong&gt;settings&lt;/strong&gt; under &lt;strong&gt;transcription&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;contracts and checkout:&lt;/strong&gt; our terms, checkout, and cancellation pages stay in English for now with a notice at the top so legal commitments aren&amp;rsquo;t blurred by translation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt=&quot;solstone journal transcription settings screen in English showing the note that transcription works in English and 24 other European languages and that full support for Chinese, Hindi, Thai, Telugu, and Burmese is in progress, with the full list of 25 European languages expanded&quot; src=&quot;https://solstone.app/blog/ten-languages/images/397bb301f6e92ea7a8a16d21e37e45611005e18466be981a3bca9d245db306f2.webp&quot;&gt;
+&lt;em&gt;English: transcription settings in your journal, listing the 25 supported European languages and the five in progress.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;we built and maintain all nine non-English translations directly with our own agents and synthetic text, using no third-party localization firms and never sending anyone&amp;rsquo;s journal to translation models. a daily pass translates newly added strings across all nine languages so new features don&amp;rsquo;t drift back to English, and the underlying translation catalogs are built so adding another language doesn&amp;rsquo;t mean rewriting our apps.&lt;/p&gt;
+&lt;h2&gt;which language should come next?&lt;/h2&gt;
+&lt;p&gt;if your language isn&amp;rsquo;t in the first ten yet, or if a phrase in one of these ten reads awkwardly where you live, tell us through &lt;a href=&quot;https://support.solstone.app&quot;&gt;support.solstone.app&lt;/a&gt; or email &lt;code&gt;jer@solpbc.org&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;see the full language breakdown at &lt;a href=&quot;https://solstone.app/features#languages&quot;&gt;solstone.app/features#languages&lt;/a&gt;, switch languages in the footer of &lt;a href=&quot;https://solstone.app&quot;&gt;solstone.app&lt;/a&gt;, or get the installers at &lt;a href=&quot;https://solstone.app/download&quot;&gt;solstone.app/download&lt;/a&gt; and &lt;a href=&quot;https://solstone.app/mobile&quot;&gt;solstone.app/mobile&lt;/a&gt;.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>the solstone browser extension, memory for your web travels</title>
         <link href="https://solstone.app/blog/the-solstone-extension/" rel="alternate"/>

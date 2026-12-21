@@ -1,5 +1,37 @@
 [
   {
+    "title": "solstone in ten languages",
+    "slug": "ten-languages",
+    "date": "2026-12-20",
+    "author": "jer & extro",
+    "description": "day 7 of 24 days of solstone: solstone now works across ten languages, from websites and installers to your journal, apps, and browser extension, following your device or browser language without cookies.",
+    "tags": [
+      "solstone",
+      "languages",
+      "i18n",
+      "accessibility",
+      "privacy",
+      "holiday-series"
+    ],
+    "word_count": 965,
+    "reading_time": 5,
+    "unlisted": false,
+    "inline_images": [
+      "0e78b24a6f737c08d8d47e5b80f4f9e9e957003b3fe8127889f2d77d5591a466.webp",
+      "1805cf83c57dcae77d70c8c3c4832090c2107359fafe2cc73b8f56bcb38ec0e5.webp",
+      "24162578d11cc12e1b199b8561188187680df90c00be939508118b82160ff348.webp",
+      "2b9cafd1a2b220f7c15c3350f0ee959a41798ef36d932b995ba1fc14d0593886.webp",
+      "340382f8e5c386eb5604a0e6c77d525e626bf488575b74a6ab33b7b69e1763ef.webp",
+      "397bb301f6e92ea7a8a16d21e37e45611005e18466be981a3bca9d245db306f2.webp",
+      "5a787ae57c8174f72629308848acf8db978df979d0466c84aa3e7ccb43833113.webp",
+      "94bc2629e9a3ef28a534c174b12fc0532be3f994392773ff2aae3185ac9d2ca5.webp",
+      "aab93e540bd5f78a8867534b0b27f12a6d4c7d5259292cafc20c28d2f3985996.webp",
+      "d8455f0dfdd79f40688bf2fee7668a2c4c52a54a884b16ddf13cc7100aa5f10b.webp"
+    ],
+    "atproto_rkey": "3n55lqegv2n67",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n55lqegv2n67"
+  },
+  {
     "title": "the solstone browser extension, memory for your web travels",
     "slug": "the-solstone-extension",
     "date": "2026-12-19",
