@@ -4041,7 +4041,7 @@
   "catalog/translations/my/websites.ftl": "f538249f7bcd811c4e3d988385d679ac45d80b05f51ce6d8d2a4c40237fa3dff",
   "catalog/translations/pt-BR/app-account.ftl": "a078fc7dc67df4b0659f6b58884d3982378c57a8e3dbce809d5cce079034d34d",
   "catalog/translations/te/portal-small.ftl": "ce3a9b971a5f49fe973c80b6ffc1caa3faf2aa1affdf4c05e2f2901bb3226c0e",
-  "catalog/translations/te/websites.ftl": "44f44cf371040f40efc2edbbbca5edfdf92d76bd42b57f48dea348b627d45b3d",
+  "catalog/translations/te/websites.ftl": "7131e9a2a795e18ba1199e12551f446dc743a7c670323fa1aa991c7dcf6b1f44",
   "catalog/translations/th/portal-small.ftl": "ad622e6d71dfe35fddbe02b3983f8f8c96e722dba0870d89cd0e874033acd00f",
   "catalog/translations/th/websites.ftl": "22bc5af128f658e58d598b48c0e48b874b212980e7cd372533351759874d3931",
   "catalog/translations/zh-Hans/portal-small.ftl": "75cb2b4f2b159640ddbfb115baf77fdeabf6522bbc20cab0742915cbe9c8b011",
@@ -4071,5 +4071,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "79c21c6aa5606577cd0141affe869a98deb476e71a339fa926e20ccaebdd7000",
-  "generated/esm/website/catalogs.mjs": "887978325c9464b8110a3b1414284bd979ec234cbaaec0df271a3cf6498590a6"
+  "generated/esm/website/catalogs.mjs": "d888fd589161d133f66774fee2778b66f06f5dde4d575119b5ea0979dae2790f"
 }
