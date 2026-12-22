@@ -608,7 +608,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ने एक एन�
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } के पास आपके साइन-इन रिकॉर्ड से जुड़ी कोई एन्क्रिप्टेड कॉपी नहीं है
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } के पास आपके लिए अभी एक एन्क्रिप्टेड कॉपी है। रीस्टोर के लिए एन्क्रिप्टेड बैकअप चालू होना चाहिए। अगर आप इसे फिर से चालू नहीं करते, तो { $slot-2 } वह कॉपी मिटा देता है। बैकअप फिर से चालू होने पर अपने जर्नल में लौटें और रीस्टोर दोबारा शुरू करें। आपको अपनी रिकवरी कुंजी फिर डालनी होगी।
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } के पास आपके लिए अभी एक एन्क्रिप्टेड कॉपी है। रीस्टोर के लिए एन्क्रिप्टेड बैकअप चालू होना चाहिए। अगर एन्क्रिप्टेड बैकअप फिर चालू नहीं किया जाता, तो सेवा की अवधि खत्म होने के 30 दिन बाद { $slot-2 } वह कॉपी मिटा देता है। बैकअप फिर चालू होने पर अपने जर्नल में लौटें और रीस्टोर फिर शुरू करें। आपको अपनी रिकवरी कुंजी एक बार फिर डालनी होगी।
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } आपके जर्नल की एक कॉपी रखता है। डिवाइस से बाहर जाने से पहले वह उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है। { $slot-2 } के पास आपकी रिकवरी कुंजी की कोई कॉपी नहीं है। रीस्टोर के लिए दो चीज़ें चाहिए: आपकी रिकवरी कुंजी और सेवा पोर्टल में साइन इन। कुंजी खो जाने पर कोई भी आपका बैकअप रीस्टोर नहीं कर सकता, { $slot-3 } भी नहीं।
 
@@ -1797,7 +1797,7 @@ account.support.inprogress = जारी है
 
 account.support.istillneedhelp = मुझे अब भी मदद चाहिए
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = मुझे यह समझ में आया है कि सहायता सेवा अनुरोध में भेजी गई जानकारी हमेशा के लिए हटा देती है। इसमें विषय, संदेश, फ़ाइलें और काम के लिए किया गया वर्गीकरण शामिल हैं। सिर्फ़ बंद होने का एक संक्षिप्त निशान, उसे मुझे दिखाने के लिए ज़रूरी सीमित स्वामित्व और बंद होने के रिकॉर्ड, और भेजने व फिर कोशिश करने के सीमित रिकॉर्ड बचे रहते हैं।
+account.support.iunderstandthatsupportservicepermanentlyremoves = मुझे यह समझ में आया है कि सहायता सेवा अनुरोध में भेजी गई जानकारी हमेशा के लिए हटा देती है। इसमें विषय, संदेश, फ़ाइलें और काम के लिए किया गया वर्गीकरण शामिल हैं। बंद होने का न्यूनतम संकेतक, उसे मुझे दिखाने के लिए ज़रूरी सीमित स्वामित्व और बंद होने के रिकॉर्ड, और पहुँचाने और फिर कोशिश करने के सीमित रिकॉर्ड बचे रहते हैं।
 
 account.support.messages = संदेश
 
@@ -1975,7 +1975,7 @@ account.transparency.authenticationtransportmetadata = प्रमाणीक�
 
 account.transparency.authenticatorfingerprint = ऑथेंटिकेटर का फ़िंगरप्रिंट
 
-account.transparency.backupsdeletedafterencryptedbackupended = एन्क्रिप्टेड बैकअप सेवा खत्म होने के बाद मिटाए गए बैकअप
+account.transparency.backupsdeletedafterencryptedbackupended = एन्क्रिप्टेड बैकअप मिटाने की पूरी हुई कार्रवाइयाँ
 
 account.transparency.boolean = बूलियन
 
@@ -2225,7 +2225,7 @@ account.transparency.singlecapacityslotwithnoaccountid = क्षमता क�
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } को पता नहीं है कि आप कौन हैं क्योंकि आपने अभी साइन इन नहीं किया है। साइन-इन रिकॉर्ड के बिना यहाँ आपकी कोई प्रविष्टि नहीं है।
 
-account.transparency.solstonemeaddressheldforeachjournal = हर जर्नल के लिए रखा { $slot-1 } का पता। मिटाने के बाद तय 15 मिनट के अंतराल के भीतर सफ़ाई प्रक्रिया उसकी सार्वजनिक DNS कॉपी हटा देती है।
+account.transparency.solstonemeaddressheldforeachjournal = हर जर्नल के लिए रखा गया { $slot-1 } पता, जिसकी सार्वजनिक DNS कॉपी मिटाने के बाद हटा दी जाती है
 
 account.transparency.solstoneservices = solstone सेवाएँ
 
@@ -2367,7 +2367,7 @@ account.portal.somethingwentwrong = कुछ गड़बड़ी हुई
 account.portal.tryagainin1second = { $seconds } सेकंड में फिर कोशिश करें।
 account.portal.tryagaininseconds = { $seconds } सेकंड में फिर कोशिश करें।
 account.portal.tryagainsoon = थोड़ी देर में फिर कोशिश करें।
-account.support.authoragent = sol
+account.support.authoragent = solstone सहायता
 account.support.authoranonymous = आप (फ़ॉर्म से)
 account.support.authorhuman = आप
 account.support.authorinternal = सहायता अपडेट
@@ -2416,3 +2416,8 @@ account.transparency.submitted = सबमिट किया गया
 account.transparency.subscriptionref = सदस्यता संदर्भ
 account.transparency.ticket = टिकट
 account.transparency.windowat = समयावधि
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } को दिखता है कि एक एन्क्रिप्टेड कनेक्शन हुआ था।
+account.services.whatsolpbccansee = { $slot-1 } क्या देख सकता है
+account.transparency.backupkeptafterclose = अपना साइन-इन रिकॉर्ड बंद करने के अनुरोध से 30 दिन तक रखा गया एन्क्रिप्टेड बैकअप, और उसे आपको वापस देने के लिए { $slot-1 } को जो चाहिए, बशर्ते आपने उस बैकअप के शुरू होने से पहले जोड़ी गई पासकी से बंद करने की पुष्टि न की हो
+account.transparency.encryptedbackupdeletions = एन्क्रिप्टेड बैकअप मिटाने की कार्रवाइयाँ, जिनमें यह दर्ज होता है कि हर कार्रवाई आपने शुरू की थी या सेवा की अवधि समाप्त हो गई थी, और हर एक कब स्वीकार की गई और खाली सत्यापित हुई

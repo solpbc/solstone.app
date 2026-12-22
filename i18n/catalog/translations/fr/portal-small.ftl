@@ -610,7 +610,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } a supprimé une copie 
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } ne détient aucune copie chiffrée sous ta connexion
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } détient encore une copie chiffrée pour toi. la sauvegarde chiffrée doit être active pour la restauration. { $slot-2 } supprime cette copie à moins que tu réactives la sauvegarde chiffrée. après l’avoir réactivée, retourne dans ton journal et relance la restauration. tu saisiras de nouveau ta clé de récupération.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } détient encore une copie chiffrée pour toi. la sauvegarde chiffrée doit être active pour la restauration. { $slot-2 } supprime cette copie 30 jours après la fin de l’abonnement, à moins que tu ne réactives la sauvegarde chiffrée. une fois réactivée, retourne dans ton journal et relance la restauration. tu saisiras de nouveau ta clé de récupération.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } conserve une copie de ton journal, chiffrée sur ton appareil avant l’envoi. tu es la seule personne à pouvoir la lire. { $slot-2 } ne détient aucune copie de ta clé de récupération. la restauration exige deux choses : ta clé de récupération et une connexion au portail des services. si tu perds la clé, personne ne peut restaurer ta sauvegarde, pas même { $slot-3 }.
 
@@ -1802,7 +1802,7 @@ account.support.inprogress = en cours
 
 account.support.istillneedhelp = j’ai encore besoin d’aide
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = je comprends que le service d’assistance supprime définitivement les détails transmis avec la demande, dont le sujet, les messages, les fichiers et la classification de travail. il reste un indicateur minimal de clôture, les seuls éléments d’attribution et de clôture nécessaires pour me l’afficher, ainsi que des traces limitées de livraison et de nouvelle tentative.
+account.support.iunderstandthatsupportservicepermanentlyremoves = je comprends que le service d’assistance supprime définitivement les détails transmis avec la demande, dont le sujet, les messages, les fichiers et la classification de travail. il reste un repère minimal de clôture, les seuls éléments d’appartenance et de clôture nécessaires pour me l’afficher, ainsi que des éléments limités d’acheminement et de nouvelle tentative.
 
 account.support.messages = messages
 
@@ -1980,7 +1980,7 @@ account.transparency.authenticationtransportmetadata = métadonnées du transpor
 
 account.transparency.authenticatorfingerprint = empreinte de l’authentificateur
 
-account.transparency.backupsdeletedafterencryptedbackupended = sauvegardes supprimées après la fin de la sauvegarde chiffrée
+account.transparency.backupsdeletedafterencryptedbackupended = suppressions terminées de sauvegardes chiffrées
 
 account.transparency.boolean = booléen
 
@@ -2230,7 +2230,7 @@ account.transparency.singlecapacityslotwithnoaccountid = emplacement de capacit�
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } ne sait pas qui tu es, car tu n’as pas encore de connexion. sans connexion, il n’y a aucune ligne te concernant ici.
 
-account.transparency.solstonemeaddressheldforeachjournal = adresse { $slot-1 } conservée pour chaque journal. après la suppression, le nettoyage retire la copie DNS publique dans l’intervalle prévu de 15 minutes.
+account.transparency.solstonemeaddressheldforeachjournal = l’adresse { $slot-1 } conservée pour chaque journal, dont la copie DNS publique est retirée après la suppression
 
 account.transparency.solstoneservices = services solstone
 
@@ -2372,7 +2372,7 @@ account.portal.somethingwentwrong = une erreur est survenue
 account.portal.tryagainin1second = réessaie dans { $seconds } seconde.
 account.portal.tryagaininseconds = réessaie dans { $seconds } secondes.
 account.portal.tryagainsoon = réessaie dans un instant.
-account.support.authoragent = sol
+account.support.authoragent = assistance solstone
 account.support.authoranonymous = toi (via le formulaire)
 account.support.authorhuman = toi
 account.support.authorinternal = mise à jour de l’assistance
@@ -2421,3 +2421,8 @@ account.transparency.submitted = soumis
 account.transparency.subscriptionref = référence d’abonnement
 account.transparency.ticket = ticket
 account.transparency.windowat = fenêtre
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } voit qu’il y a eu une connexion chiffrée.
+account.services.whatsolpbccansee = ce que { $slot-1 } peut voir
+account.transparency.backupkeptafterclose = une sauvegarde chiffrée conservée pendant 30 jours à compter de la demande de fermeture de ta connexion, avec ce dont { $slot-1 } a besoin pour te la rendre, sauf si tu confirmes la fermeture avec une clé d’accès ajoutée avant le début de cette sauvegarde
+account.transparency.encryptedbackupdeletions = suppressions de sauvegardes chiffrées, précisant si tu as lancé chacune d’elles ou si l’abonnement avait expiré, et quand chacune a été acceptée et vérifiée vide

@@ -106,7 +106,7 @@ site.brand.name = Name
 
 site.brand.notsurejustasktheresa = unsicher? frag einfach. ein Kontaktformular gibt es unter { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = ein Logo für das ganze Ökosystem — das { $slot-1 }-Logo in voller Größe, durchgehend in sol-Orange { $slot-2 }#E8913A{ $slot-3 }. verwende vorrangig die Version mit bereits abgerundeten Ecken (wie beim installierten App-Symbol). das randfüllende Quadrat ist die iOS-Vorlage, und die transparente Variante mit tile-Creme in der Mitte ist für { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = ein Logo für das ganze Ökosystem – das { $slot-1 }-Logo in voller Größe, durchgehend in sol-Orange { $slot-2 }#E8913A{ $slot-3 }. verwende vorrangig die Version mit bereits abgerundeten Ecken (wie beim installierten App-Symbol). das randfüllende Quadrat ist die iOS-Vorlage, und die transparente Variante mit offener Mitte ist für { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ein Absatz{ $slot-2 }{ $slot-3 } ist eine persönliche Journal-Plattform. die { $slot-4 }-App nimmt entgegen, was du mit ihr teilst, und all das geht in dein Journal. daraus entstehen Fähigkeiten, die niemand für sich allein hat: ein Wissensgraph jeder Person und jedes Projekts in deinem Leben, und eine Suche über alles. umgebendes automatisches Gedächtnis, damit du ganz da sein kannst. dein Journal ist immer privat, nur deins. { $slot-5 } ist das Unternehmen dahinter, eine public benefit corporation mit rechtlichen Verpflichtungen, die Datenschutz und deine Kontrolle durchsetzen. quelloffen, selbst betrieben und optionale Dienste, denen du vertrauen kannst.
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = weiß, für dunkle Hintergründe
 
 site.brand.whitefordarkbackgroundsgarments = weiß { $slot-1 } für dunkle Hintergründe { $slot-2 } Kleidung
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparent, Mitte in tile-Creme
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparent, offene Mitte
 
 site.branddayground.abrowserdrawsthemidnightshoweras = ein Browser zeichnet den Mitternachtsschauer als stillstehende Spuren. dieser Button spielt die Streifen so ab, wie es die { $slot-1 }-Apps auf Apple-Geräten tun.
 

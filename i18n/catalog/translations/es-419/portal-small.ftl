@@ -346,7 +346,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } eliminó una copia cif
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } no guarda ninguna copia cifrada asociada a tu acceso
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } todavía guarda una copia cifrada para ti. para restaurarla, la copia de seguridad cifrada debe estar activada. { $slot-2 } elimina esa copia si no vuelves a activar la copia de seguridad cifrada. cuando la actives, regresa a tu diario y vuelve a iniciar la restauración. tendrás que ingresar otra vez tu clave de recuperación.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } todavía guarda una copia cifrada para ti. la restauración necesita que la copia de seguridad cifrada esté activada. { $slot-2 } elimina esa copia 30 días después de que termine la cobertura, a menos que vuelvas a activar la copia de seguridad cifrada. una vez que esté activada de nuevo, regresa a tu diario y vuelve a iniciar la restauración. ingresarás tu clave de recuperación una vez más.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } conserva una copia de tu diario, cifrada en tu dispositivo antes de que salga, para que solo tú puedas leerla. { $slot-2 } no guarda ninguna copia de tu clave de recuperación. restaurar requiere dos cosas: tu clave de recuperación y un inicio de sesión en el portal de servicios. si pierdes la clave, nadie puede restaurar tu copia de seguridad, ni siquiera { $slot-3 }.
 
@@ -1466,7 +1466,7 @@ account.support.inprogress = en curso
 
 account.support.istillneedhelp = todavía necesito ayuda
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = entiendo que el servicio de soporte quita permanentemente los detalles que envié con la solicitud, incluidos el asunto, los mensajes, los archivos y la clasificación interna. se conserva una marca mínima de cierre, solo los registros de titularidad y cierre necesarios para mostrármela, y registros limitados de entrega y reintentos.
+account.support.iunderstandthatsupportservicepermanentlyremoves = entiendo que el servicio de soporte quita permanentemente los detalles de la solicitud enviada, incluidos el asunto, los mensajes, los archivos y la clasificación de trabajo. permanecen una marca mínima de cierre, los registros acotados de titularidad y cierre necesarios para mostrármela y registros limitados de entrega y reintentos.
 
 account.support.messages = mensajes
 
@@ -1642,7 +1642,7 @@ account.transparency.authenticationtransportmetadata = metadatos de transporte d
 
 account.transparency.authenticatorfingerprint = huella del autenticador
 
-account.transparency.backupsdeletedafterencryptedbackupended = copias de seguridad eliminadas después de que terminó la copia de seguridad cifrada
+account.transparency.backupsdeletedafterencryptedbackupended = eliminaciones completadas de copias de seguridad cifradas
 
 account.transparency.boolean = booleano
 
@@ -1890,7 +1890,7 @@ account.transparency.singlecapacityslotwithnoaccountid = una sola ranura de capa
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } no sabe quién eres porque todavía no has iniciado sesión. sin un acceso, aquí no hay ningún registro tuyo.
 
-account.transparency.solstonemeaddressheldforeachjournal = la dirección de { $slot-1 } que se guarda para cada diario, con la copia pública de dns quitada por el barrido dentro del intervalo programado de 15 minutos después de la eliminación
+account.transparency.solstonemeaddressheldforeachjournal = la dirección de { $slot-1 } que se guarda para cada diario, con su copia pública de DNS quitada después de la eliminación
 
 account.transparency.solstoneservices = servicios de solstone
 
@@ -2372,7 +2372,7 @@ account.portal.somethingwentwrong = algo salió mal
 account.portal.tryagainin1second = vuelve a intentarlo en { $seconds } segundo.
 account.portal.tryagaininseconds = vuelve a intentarlo en { $seconds } segundos.
 account.portal.tryagainsoon = vuelve a intentarlo en unos instantes.
-account.support.authoragent = sol
+account.support.authoragent = soporte de solstone
 account.support.authoranonymous = tú (desde el formulario)
 account.support.authorhuman = tú
 account.support.authorinternal = actualización de soporte
@@ -2421,3 +2421,8 @@ account.transparency.submitted = enviado
 account.transparency.subscriptionref = referencia de suscripción
 account.transparency.ticket = ticket
 account.transparency.windowat = ventana
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } ve que hubo una conexión cifrada.
+account.services.whatsolpbccansee = lo que { $slot-1 } puede ver
+account.transparency.backupkeptafterclose = una copia de seguridad cifrada que se conserva durante 30 días desde la solicitud para cerrar tu acceso, con lo que { $slot-1 } necesita para devolvértela, a menos que confirmes el cierre con una llave de acceso que agregaste antes de que comenzara esa copia de seguridad
+account.transparency.encryptedbackupdeletions = eliminaciones de copias de seguridad cifradas, indicando si iniciaste cada una o si la cobertura había vencido, y cuándo se aceptó cada una y se verificó que estaba vacía

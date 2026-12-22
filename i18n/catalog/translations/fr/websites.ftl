@@ -106,7 +106,7 @@ site.brand.name = nom
 
 site.brand.notsurejustasktheresa = un doute ? demande-nous. le formulaire de contact est sur { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = un seul logo pour tout l’écosystème : le logo { $slot-1 } dans ses dimensions complètes, tout en orange sol { $slot-2 }#E8913A{ $slot-3 }. utilise en priorité le carré aux courbes continues déjà intégré (l’aspect de l’icône installée). le carré à fond perdu sert de source pour iOS, et la version transparente à centre en crème de l’icône est prévue pour { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = un seul logo pour tout l’écosystème : le logo { $slot-1 } dans ses dimensions complètes, tout en orange sol { $slot-2 }#E8913A{ $slot-3 }. utilise en priorité le carré aux courbes continues déjà intégré (l’aspect de l’icône installée). le carré à fond perdu sert de source pour iOS, et la version transparente à centre évidé est prévue pour { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un paragraphe{ $slot-2 }{ $slot-3 } est une plateforme de journal personnel. l’app { $slot-4 } reçoit ce que tu partages avec elle, et tout va dans ton journal. de là naissent des possibilités que personne n’a seul : un graphe de connaissances de chaque personne et projet de ta vie et une recherche dans le tout. une mémoire automatique en arrière-plan pour que tu puisses être pleinement là. ton journal reste toujours privé, à toi seul. { $slot-5 } est la société à l’origine du projet, une public benefit corporation dont les engagements juridiques garantissent la confidentialité des données et le contrôle par leurs propriétaires. open source, auto-hébergé, avec des services facultatifs auxquels tu peux faire confiance.
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = blanc, sur fond sombre
 
 site.brand.whitefordarkbackgroundsgarments = blanc { $slot-1 } pour les fonds sombres { $slot-2 } les vêtements
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparent, centre en crème de l’icône
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparent, centre évidé
 
 site.branddayground.abrowserdrawsthemidnightshoweras = le navigateur dessine la pluie de minuit sous forme de traînées fixes. ce bouton les anime comme dans les apps { $slot-1 } sur les appareils apple.
 

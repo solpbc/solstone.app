@@ -106,7 +106,7 @@ site.brand.name = नाम
 
 site.brand.notsurejustasktheresa = कोई सवाल है? { $slot-1 }solpbc.org/contact{ $slot-2 } पर संपर्क फ़ॉर्म में पूछें।
 
-site.brand.onelogoacrosstheecosystemthesolstone = पूरे परिवार में एक ही लोगो है। { $slot-1 } लोगो अपने पूरे आकार में और हर जगह sol का नारंगी रंग { $slot-2 }#E8913A{ $slot-3 }। पहले स्क्वर्कल वाला रूप रखें, जैसा इंस्टॉल किए गए आइकन में दिखता है। किनारों तक भरा चौकोर iOS के लिए मूल रूप है। टाइल के क्रीम रंग वाले केंद्र का पारदर्शी रूप { $slot-4 } { $slot-5 } { $slot-6 } के लिए है।
+site.brand.onelogoacrosstheecosystemthesolstone = पूरे परिवार में एक ही लोगो है। { $slot-1 } लोगो अपने पूरे आकार में और हर जगह sol का नारंगी रंग { $slot-2 }#E8913A{ $slot-3 }। पहले स्क्वर्कल वाला रूप रखें, जैसा इंस्टॉल किए गए आइकन में दिखता है। किनारों तक भरा चौकोर iOS के लिए मूल रूप है, और खुले केंद्र वाला पारदर्शी रूप { $slot-4 } { $slot-5 } { $slot-6 } के लिए है।
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }एक अनुच्छेद{ $slot-2 }{ $slot-3 } एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप जो साझा करें, { $slot-4 } ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। इससे ऐसी क्षमताएँ मिलती हैं जो अकेले किसी के पास नहीं हैं। आपके जीवन के हर व्यक्ति और प्रोजेक्ट का नॉलेज ग्राफ़, और सभी चीज़ों में खोज। स्मृति अपने आप सँजोई जाती है, ताकि आप उस पल पर पूरा ध्यान दे सकें। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका। इसके पीछे की कंपनी { $slot-5 } एक public benefit corporation है। उसकी कानूनी शर्तें डेटा की निजता और जर्नल के मालिक का नियंत्रण सुनिश्चित करती हैं। ओपन सोर्स, अपने सिस्टम पर होस्ट किया गया और भरोसेमंद वैकल्पिक सेवाओं के साथ।
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = सफ़ेद, गहरी पृष्�
 
 site.brand.whitefordarkbackgroundsgarments = सफ़ेद { $slot-1 } गहरी पृष्ठभूमि { $slot-2 } कपड़ों के लिए
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } पारदर्शी, बीच में टाइल का क्रीम रंग
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } पारदर्शी, खुला केंद्र
 
 site.branddayground.abrowserdrawsthemidnightshoweras = ब्राउज़र आधी रात की बौछार को ठहरी हुई लकीरों की तरह दिखाता है। यह बटन लकीरों को वैसे चलाकर दिखाता है जैसे Apple डिवाइस पर { $slot-1 } ऐप में दिखती हैं।
 

@@ -106,7 +106,7 @@ site.brand.name = nome
 
 site.brand.notsurejustasktheresa = hai un dubbio? chiedi. c'è un modulo di contatto su { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = un solo logo in tutto l'ecosistema — il logo { $slot-1 } a piena estensione, sol orange { $slot-2 }#E8913A{ $slot-3 } ovunque. parti dallo squircle incorporato (l'aspetto dell'icona installata); il quadrato al vivo è la sorgente iOS, e la variante trasparente con centro in tile crema è per { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = un solo logo in tutto l'ecosistema — il logo { $slot-1 } a piena estensione, sol orange { $slot-2 }#E8913A{ $slot-3 } ovunque. parti dallo squircle incorporato (l'aspetto dell'icona installata); il quadrato al vivo è la sorgente iOS, e la variante trasparente con centro aperto è per { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un paragrafo{ $slot-2 }{ $slot-3 } è una piattaforma di diario personale. l'app { $slot-4 } riceve ciò che condividi con lei, e tutto va nel tuo diario. da lì emergono capacità che nessuno ha da solo: un grafo della conoscenza di ogni persona e progetto della tua vita, e la ricerca su tutto. memoria ambientale automatica, così puoi essere pienamente presente. il tuo diario è sempre privato, solo tuo. { $slot-5 } è l'azienda che c'è dietro, una public benefit corporation (forma societaria in Colorado) con patti legali che fanno rispettare la privacy dei dati e il controllo del proprietario. open source, self-hosted e servizi opzionali di cui ti puoi fidare.
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = bianco, per sfondi scuri
 
 site.brand.whitefordarkbackgroundsgarments = bianco { $slot-1 } per sfondi scuri { $slot-2 } capi
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } trasparente, centro tile crema
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } trasparente, centro aperto
 
 site.branddayground.abrowserdrawsthemidnightshoweras = un browser disegna la pioggia di mezzanotte come scie ferme. questo pulsante riproduce le scie come fanno le app di { $slot-1 } sui dispositivi apple.
 

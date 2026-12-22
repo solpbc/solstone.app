@@ -606,7 +606,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } 删除了一份加密�
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项登录下保有加密副本
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保有一份加密副本。恢复需要打开加密备份。除非你把加密备份重新打开，否则 { $slot-2 } 会删除那份副本。重新打开之后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保有一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } 保存你的 journal 副本。副本在离开你的设备前就已在设备上加密，只有你能读取。{ $slot-2 } 不保存你的恢复密钥副本。恢复时，需要用恢复密钥，并登录服务门户。如果丢失密钥，任何人都无法恢复备份，{ $slot-3 } 也不能。
 
@@ -1970,7 +1970,7 @@ account.transparency.authenticationtransportmetadata = 身份验证传输元数�
 
 account.transparency.authenticatorfingerprint = 验证器指纹
 
-account.transparency.backupsdeletedafterencryptedbackupended = 加密备份结束后被删除的备份
+account.transparency.backupsdeletedafterencryptedbackupended = 已完成的加密备份删除
 
 account.transparency.boolean = 布尔值
 
@@ -2220,7 +2220,7 @@ account.transparency.singlecapacityslotwithnoaccountid = 单个容量槽，没�
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } 不知道你是谁，因为你还没有登录。没有登录，这里就没有属于你的一行。
 
-account.transparency.solstonemeaddressheldforeachjournal = 为各个 journal 保存的 { $slot-1 } 地址。删除后，定期清理任务会在计划的 15 分钟间隔内移除公开 DNS 副本。
+account.transparency.solstonemeaddressheldforeachjournal = 为各个 journal 保存的 { $slot-1 } 地址，删除后会移除其公开 DNS 副本
 
 account.transparency.solstoneservices = solstone 服务
 
@@ -2362,7 +2362,7 @@ account.portal.somethingwentwrong = 出了点问题
 account.portal.tryagainin1second = { $seconds } 秒后重试。
 account.portal.tryagaininseconds = { $seconds } 秒后重试。
 account.portal.tryagainsoon = 稍后重试。
-account.support.authoragent = sol
+account.support.authoragent = solstone 支持
 account.support.authoranonymous = 你（通过表单）
 account.support.authorhuman = 你
 account.support.authorinternal = 支持更新
@@ -2411,3 +2411,8 @@ account.transparency.submitted = 提交时间
 account.transparency.subscriptionref = 订阅参考号
 account.transparency.ticket = 工单
 account.transparency.windowat = 时间窗口
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } 能看到曾有一次加密连接。
+account.services.whatsolpbccansee = { $slot-1 } 能看到的内容
+account.transparency.backupkeptafterclose = 自请求关闭你的这项登录起保留 30 天的加密备份，连同 { $slot-1 } 将其交还给你所需的内容，除非你使用在该备份开始前添加的通行密钥确认关闭
+account.transparency.encryptedbackupdeletions = 加密备份删除记录，包括每次是由你发起还是因服务到期所致，以及每次何时获接受并验证为空

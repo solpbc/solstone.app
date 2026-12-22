@@ -344,7 +344,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ఒక ఎన్‌క
 
 account.enable.solpbcisntholdinganencrypted = మీ సైన్-ఇన్‌కు సంబంధించిన ఎన్‌క్రిప్ట్ చేసిన కాపీ ఏదీ { $slot-1 } ఉంచడం లేదు
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } మీ కోసం ఎన్‌క్రిప్ట్ చేసిన కాపీని ఇంకా ఉంచుతోంది. రీస్టోర్ చేయాలంటే ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్‌లో ఉండాలి. మీరు ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయకపోతే { $slot-2 } ఆ కాపీని తొలగిస్తుంది. అది మళ్ళీ ఆన్ అయిన తర్వాత, మీ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్ళీ ప్రారంభించండి. మీరు మీ రికవరీ కీని మరోసారి ఇవ్వాలి.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } మీ కోసం ఎన్‌క్రిప్ట్ చేసిన కాపీని ఇంకా ఉంచుతోంది. రీస్టోర్ చేయాలంటే ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్‌లో ఉండాలి. మీరు ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయకపోతే, సేవ ముగిసిన 30 రోజుల తర్వాత { $slot-2 } ఆ కాపీని తొలగిస్తుంది. అది మళ్ళీ ఆన్ అయిన తర్వాత, మీ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్ళీ ప్రారంభించండి. మీరు మీ రికవరీ కీని మరోసారి ఇవ్వాలి.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } మీ జర్నల్ కాపీని ఉంచుతుంది. అది బయటకు వెళ్ళే ముందు మీ పరికరంపైనే ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి దాన్ని మీరు మాత్రమే చదవగలరు. { $slot-2 } మీ రికవరీ కీ కాపీని ఉంచదు. రీస్టోర్ చేయడానికి రెండు కావాలి: మీ రికవరీ కీ, మరియు సేవల పోర్టల్‌కు సైన్-ఇన్. కీ పోతే మీ బ్యాకప్‌ను ఎవరూ రీస్టోర్ చేయలేరు, { $slot-3 } కూడా కాదు.
 
@@ -1453,7 +1453,7 @@ account.support.inprogress = జరుగుతోంది
 
 account.support.istillneedhelp = నాకు ఇంకా సహాయం కావాలి
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = సపోర్ట్ సేవ నేను పంపిన అభ్యర్థన వివరాలను శాశ్వతంగా తీసివేస్తుందని అర్థం చేసుకున్నాను. విషయం, సందేశాలు, ఫైల్‌లు, అంతర్గత వర్గీకరణ ఇందులో ఉన్నాయి. అభ్యర్థన మూసివేసినట్లు తెలిపే కనీస గుర్తు, ఆ గుర్తును నాకు చూపడానికి అవసరమైన యాజమాన్య, మూసివేత రికార్డ్‌లు, పరిమిత డెలివరీ, రీట్రై రికార్డ్‌లు మిగులుతాయి.
+account.support.iunderstandthatsupportservicepermanentlyremoves = సపోర్ట్ సేవ నేను పంపిన అభ్యర్థన వివరాలను శాశ్వతంగా తీసివేస్తుందని అర్థం చేసుకున్నాను. విషయం, సందేశాలు, ఫైల్‌లు, పని వర్గీకరణ ఇందులో ఉన్నాయి. అభ్యర్థన మూసివేసినట్లు తెలిపే కనీస గుర్తు, ఆ గుర్తును నాకు చూపడానికి అవసరమైన కొద్దిపాటి యాజమాన్య, మూసివేత నమోదులు, పరిమిత చేరవేత, మళ్ళీ ప్రయత్నం నమోదులు మిగులుతాయి.
 
 account.support.messages = సందేశాలు
 
@@ -1629,7 +1629,7 @@ account.transparency.authenticationtransportmetadata = ప్రామాణీ�
 
 account.transparency.authenticatorfingerprint = ఆథెంటికేటర్ ఫింగర్‌ప్రింట్
 
-account.transparency.backupsdeletedafterencryptedbackupended = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ముగిసిన తర్వాత తొలగించిన బ్యాకప్‌లు
+account.transparency.backupsdeletedafterencryptedbackupended = పూర్తయిన ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగింపులు
 
 account.transparency.boolean = బూలియన్
 
@@ -1875,7 +1875,7 @@ account.transparency.singlecapacityslotwithnoaccountid = ఒకే సామర�
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } వద్ద మీరు ఎవరో తెలియదు, ఎందుకంటే మీరు ఇంకా సైన్ ఇన్ చేయలేదు. సైన్-ఇన్ లేకుండా, ఇక్కడ మీ కోసం వరుస లేదు.
 
-account.transparency.solstonemeaddressheldforeachjournal = ప్రతి జర్నల్‌కు ఉంచిన { $slot-1 } చిరునామా, తొలగింపు తర్వాత 15 నిమిషాల షెడ్యూల్ చేసిన విరామంలోపు స్వీప్ తీసివేసిన బహిరంగ dns కాపీతో
+account.transparency.solstonemeaddressheldforeachjournal = ప్రతి జర్నల్‌కు ఉంచిన { $slot-1 } చిరునామా, తొలగింపు తర్వాత తీసివేసిన దాని బహిరంగ DNS కాపీతో
 
 account.transparency.solstoneservices = solstone సేవలు
 
@@ -2367,7 +2367,7 @@ account.portal.somethingwentwrong = ఏదో తప్పు జరిగిం
 account.portal.tryagainin1second = { $seconds } సెకనులో మళ్ళీ ప్రయత్నించండి.
 account.portal.tryagaininseconds = { $seconds } సెకన్లలో మళ్ళీ ప్రయత్నించండి.
 account.portal.tryagainsoon = కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి.
-account.support.authoragent = sol
+account.support.authoragent = solstone సపోర్ట్
 account.support.authoranonymous = మీరు (ఫారం ద్వారా)
 account.support.authorhuman = మీరు
 account.support.authorinternal = సపోర్ట్ అప్‌డేట్
@@ -2416,3 +2416,8 @@ account.transparency.submitted = సమర్పించిన సమయం
 account.transparency.subscriptionref = సబ్‌స్క్రిప్షన్ రిఫరెన్స్
 account.transparency.ticket = టికెట్
 account.transparency.windowat = కాల వ్యవధి
+
+account.services.solpbcseesanencryptedconnection = ఎన్‌క్రిప్ట్ చేసిన కనెక్షన్ జరిగిందని { $slot-1 } చూస్తుంది.
+account.services.whatsolpbccansee = { $slot-1 } ఏమి చూడగలదు
+account.transparency.backupkeptafterclose = మీ సైన్-ఇన్ మూసివేసే అభ్యర్థన నుండి 30 రోజుల పాటు ఉంచిన ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్, దాన్ని మీకు తిరిగి ఇవ్వడానికి { $slot-1 } కు అవసరమైన వివరాలతో (ఆ బ్యాకప్ మొదలయ్యే ముందు మీరు చేర్చిన పాస్‌కీతో మూసివేతను నిర్ధారించకపోతే)
+account.transparency.encryptedbackupdeletions = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగింపులు; ప్రతిదాన్ని మీరు ప్రారంభించారా లేక సేవ గడువు ముగిసిందా, అలాగే ప్రతిదీ ఎప్పుడు అంగీకరించబడి, ఖాళీగా ఉందని ధృవీకరించబడిందో అన్న వివరాలతో

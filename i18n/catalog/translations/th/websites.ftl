@@ -106,7 +106,7 @@ site.brand.name = ชื่อ
 
 site.brand.notsurejustasktheresa = ไม่แน่ใจ? ถามได้ทางแบบฟอร์มติดต่อที่ { $slot-1 }solpbc.org/contact{ $slot-2 }
 
-site.brand.onelogoacrosstheecosystemthesolstone = ใช้โลโก้เดียวกันทุกที่ คือโลโก้ { $slot-1 } ขนาดเต็ม ใช้สีส้ม sol { $slot-2 }#E8913A{ $slot-3 } ทั้งหมด ใช้แบบสี่เหลี่ยมมุมโค้งแบบ squircle สำเร็จรูปเป็นหลัก (เหมือนไอคอนแอปที่ติดตั้งแล้ว) แบบสี่เหลี่ยมเต็มขอบเป็นต้นฉบับของ iOS ส่วนแบบโปร่งใสที่มีไทล์ครีมตรงกลางใช้กับ { $slot-4 } { $slot-5 } { $slot-6 }
+site.brand.onelogoacrosstheecosystemthesolstone = ใช้โลโก้เดียวกันทุกที่ คือโลโก้ { $slot-1 } ขนาดเต็ม ใช้สีส้ม sol { $slot-2 }#E8913A{ $slot-3 } ทั้งหมด ใช้แบบสี่เหลี่ยมมุมโค้งแบบ squircle สำเร็จรูปเป็นหลัก (เหมือนไอคอนแอปที่ติดตั้งแล้ว) แบบสี่เหลี่ยมเต็มขอบเป็นต้นฉบับของ iOS ส่วนแบบโปร่งใสตรงกลางโล่งใช้กับ { $slot-4 } { $slot-5 } { $slot-6 }
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ย่อหน้าเดียว{ $slot-2 }{ $slot-3 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-4 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ จากข้อมูลนั้นเกิดความสามารถที่ไม่มีใครทำได้ด้วยตัวเอง ทั้งกราฟความรู้ของทุกคนและทุกโครงการในชีวิตคุณ และการค้นหาได้ทั่วทั้ง journal ความจำอัตโนมัติที่ทำงานอยู่เบื้องหลัง คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว บริษัทที่สร้างคือ { $slot-5 } ซึ่งเป็น public benefit corporation ที่มีข้อผูกพันทางกฎหมายคุ้มครองความเป็นส่วนตัวของข้อมูลและให้เจ้าของควบคุมเอง เป็นโอเพนซอร์ส โฮสต์เองได้ และมีบริการเสริมที่คุณไว้วางใจได้
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = แบบสีขาวสำหรับ�
 
 site.brand.whitefordarkbackgroundsgarments = แบบสีขาว { $slot-1 } สำหรับพื้นหลังสีเข้ม { $slot-2 } เสื้อผ้า
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } แบบโปร่งใส มีสีครีมสำหรับไทล์ตรงกลาง
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } แบบโปร่งใส ตรงกลางโล่ง
 
 site.branddayground.abrowserdrawsthemidnightshoweras = เบราว์เซอร์วาดฝนดาวตกช่วงเที่ยงคืนเป็นเส้นนิ่ง ปุ่มนี้จะเล่นภาพเส้นดาวตกแบบเดียวกับแอป { $slot-1 } บนอุปกรณ์ apple
 

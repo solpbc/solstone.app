@@ -606,7 +606,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ลบสำเนา�
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } ไม่ได้เก็บสำเนาที่เข้ารหัสไว้ภายใต้ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ยังเก็บสำเนาที่เข้ารหัสไว้ให้คุณ ต้องเปิดข้อมูลสำรองที่เข้ารหัสจึงจะกู้คืนได้ { $slot-2 } จะลบสำเนานั้นหากคุณไม่เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง เมื่อเปิดแล้ว ให้กลับไปที่ journal และเริ่มกู้คืนอีกครั้ง คุณจะต้องป้อนคีย์กู้คืนอีกครั้ง
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ยังเก็บสำเนาที่เข้ารหัสไว้ให้คุณ ต้องเปิดข้อมูลสำรองที่เข้ารหัสจึงจะกู้คืนได้ { $slot-2 } จะลบสำเนานั้นเมื่อครบ 30 วันหลังสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง หากคุณไม่เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง เมื่อเปิดแล้ว ให้กลับไปที่ journal และเริ่มกู้คืนอีกครั้ง คุณจะต้องป้อนคีย์กู้คืนอีกครั้ง
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } เก็บสำเนาของ journal ที่เข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว { $slot-2 } ไม่ได้เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ หากทำคีย์หาย จะไม่มีใครกู้คืนข้อมูลสำรองของคุณได้ แม้แต่ { $slot-3 }
 
@@ -1792,7 +1792,7 @@ account.support.inprogress = กำลังดำเนินการ
 
 account.support.istillneedhelp = ยังต้องการความช่วยเหลือ
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = ฉันเข้าใจว่าบริการช่วยเหลือจะลบรายละเอียดคำขอที่ส่งมาอย่างถาวร รวมถึงหัวข้อ ข้อความ ไฟล์ และการจัดประเภทขณะดำเนินการ จะเหลือเพียงข้อมูลขั้นต่ำที่ระบุว่าคำขอปิดแล้ว รายการข้อมูลเกี่ยวกับเจ้าของและการปิดที่จำเป็นเพื่อแสดงข้อมูลให้ฉันเห็น และบันทึกการส่งกับการลองใหม่ที่จำกัดไว้
+account.support.iunderstandthatsupportservicepermanentlyremoves = ฉันเข้าใจว่าบริการช่วยเหลือจะลบรายละเอียดคำขอที่ส่งมาอย่างถาวร รวมถึงหัวข้อ ข้อความ ไฟล์ และการจัดประเภทขณะดำเนินการ จะเหลือเพียงข้อมูลขั้นต่ำที่ระบุว่าคำขอปิดแล้ว รายการข้อมูลความเป็นเจ้าของและการปิดเท่าที่จำเป็นเพื่อแสดงให้ฉันเห็น และรายการข้อมูลการส่งและการลองอีกครั้งในวงจำกัด
 
 account.support.messages = ข้อความ
 
@@ -1970,7 +1970,7 @@ account.transparency.authenticationtransportmetadata = เมทาดาทา�
 
 account.transparency.authenticatorfingerprint = ลายนิ้วมือของตัวตรวจสอบตัวตน
 
-account.transparency.backupsdeletedafterencryptedbackupended = ลบข้อมูลสำรองหลังสิ้นสุดการสำรองข้อมูลที่เข้ารหัส
+account.transparency.backupsdeletedafterencryptedbackupended = การลบข้อมูลสำรองที่เข้ารหัสที่เสร็จสิ้นแล้ว
 
 account.transparency.boolean = บูลีน
 
@@ -2220,7 +2220,7 @@ account.transparency.singlecapacityslotwithnoaccountid = ช่องควา�
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } ไม่รู้ว่าคุณเป็นใครเพราะคุณยังไม่ได้ลงชื่อเข้าใช้ หากยังไม่ลงชื่อเข้าใช้ ที่นี่จะไม่มีรายการของคุณ
 
-account.transparency.solstonemeaddressheldforeachjournal = ที่อยู่ { $slot-1 } ที่เก็บไว้สำหรับ journal แต่ละรายการ ระบบจะกวาดล้างสำเนา dns สาธารณะภายในรอบที่กำหนดไว้ 15 นาทีหลังการลบ
+account.transparency.solstonemeaddressheldforeachjournal = ที่อยู่ { $slot-1 } ที่เก็บไว้สำหรับ journal แต่ละรายการ โดยนำสำเนา DNS สาธารณะออกหลังการลบ
 
 account.transparency.solstoneservices = บริการของ solstone
 
@@ -2362,7 +2362,7 @@ account.portal.somethingwentwrong = เกิดข้อผิดพลาด
 account.portal.tryagainin1second = ลองอีกครั้งในอีก { $seconds } วินาที
 account.portal.tryagaininseconds = ลองอีกครั้งในอีก { $seconds } วินาที
 account.portal.tryagainsoon = ลองอีกครั้งในอีกสักครู่
-account.support.authoragent = sol
+account.support.authoragent = ฝ่ายช่วยเหลือ solstone
 account.support.authoranonymous = คุณ (ผ่านแบบฟอร์ม)
 account.support.authorhuman = คุณ
 account.support.authorinternal = อัปเดตจากฝ่ายช่วยเหลือ
@@ -2411,3 +2411,8 @@ account.transparency.submitted = ส่งเมื่อ
 account.transparency.subscriptionref = เลขอ้างอิงการสมัครสมาชิก
 account.transparency.ticket = คำขอช่วยเหลือ
 account.transparency.windowat = ช่วงเวลา
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } เห็นว่ามีการเชื่อมต่อที่เข้ารหัส
+account.services.whatsolpbccansee = สิ่งที่ { $slot-1 } เห็นได้
+account.transparency.backupkeptafterclose = ข้อมูลสำรองที่เข้ารหัสซึ่งเก็บไว้ 30 วันนับจากคำขอปิดการลงชื่อเข้าใช้ของคุณ พร้อมข้อมูลที่ { $slot-1 } ต้องใช้เพื่อส่งคืนให้คุณ เว้นแต่คุณจะยืนยันการปิดด้วยพาสคีย์ที่เพิ่มไว้ก่อนเริ่มข้อมูลสำรองชุดนั้น
+account.transparency.encryptedbackupdeletions = การลบข้อมูลสำรองที่เข้ารหัส พร้อมระบุว่าคุณเป็นผู้เริ่มแต่ละรายการหรือสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง และเวลาที่แต่ละรายการได้รับการยอมรับและยืนยันว่าว่างเปล่าแล้ว

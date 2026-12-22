@@ -608,7 +608,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } hat eine verschlüssel
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } hat für deine Anmeldung keine verschlüsselte Kopie gespeichert
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } hält noch eine verschlüsselte Kopie für dich. zum Wiederherstellen muss die verschlüsselte Sicherung eingeschaltet sein. { $slot-2 } löscht die Kopie, wenn du die verschlüsselte Sicherung nicht wieder einschaltest. sobald sie wieder eingeschaltet ist, geh zu deinem Journal zurück und starte die Wiederherstellung erneut. dabei gibst du deinen Wiederherstellungsschlüssel noch einmal ein.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } hält noch eine verschlüsselte Kopie für dich. zum Wiederherstellen muss die verschlüsselte Sicherung eingeschaltet sein. { $slot-2 } löscht diese Kopie 30 Tage nach Ende der Leistung, sofern du die verschlüsselte Sicherung nicht wieder einschaltest. sobald sie wieder eingeschaltet ist, geh zu deinem Journal zurück und starte die Wiederherstellung erneut. dabei gibst du deinen Wiederherstellungsschlüssel noch einmal ein.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } behält eine Kopie deines Journals, auf deinem Gerät verschlüsselt, bevor sie es verlässt, sodass nur du sie lesen kannst. { $slot-2 } hält keine Kopie deines Wiederherstellungsschlüssels. zum Wiederherstellen brauchst du zwei Dinge: deinen Wiederherstellungsschlüssel und eine Anmeldung im Diensteportal. wenn du den Schlüssel verlierst, kann niemand deine Sicherung wiederherstellen, auch { $slot-3 } nicht.
 
@@ -1797,7 +1797,7 @@ account.support.inprogress = läuft
 
 account.support.istillneedhelp = ich brauche weiter Hilfe
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = ich verstehe, dass der Support die eingereichten Angaben zur Anfrage dauerhaft entfernt, einschließlich Betreff, Nachrichten, Dateien und interner Einstufung. übrig bleiben eine minimale Kennzeichnung als geschlossen, nur die Angaben zu Zuordnung und Abschluss, die nötig sind, um mir diese Kennzeichnung zu zeigen, und begrenzte Zustell- und Wiederholungsdaten.
+account.support.iunderstandthatsupportservicepermanentlyremoves = ich verstehe, dass der Support-Dienst die eingereichten Angaben zur Anfrage dauerhaft entfernt, einschließlich Betreff, Nachrichten, Dateien und Arbeitseinstufung. übrig bleiben eine minimale Kennzeichnung als geschlossen, die eng gefassten Zuordnungs- und Abschlussdatensätze, die nötig sind, um sie mir zu zeigen, und begrenzte Zustell- und Wiederholungsdatensätze.
 
 account.support.messages = Nachrichten
 
@@ -1975,7 +1975,7 @@ account.transparency.authenticationtransportmetadata = Authentifizierungs-Transp
 
 account.transparency.authenticatorfingerprint = Authenticator-Fingerabdruck
 
-account.transparency.backupsdeletedafterencryptedbackupended = nach Ende des Dienstes für verschlüsselte Sicherungen gelöschte Sicherungen
+account.transparency.backupsdeletedafterencryptedbackupended = abgeschlossene Löschungen verschlüsselter Sicherungen
 
 account.transparency.boolean = Wahrheitswert
 
@@ -2225,7 +2225,7 @@ account.transparency.singlecapacityslotwithnoaccountid = ein einzelner Kapazitä
 
 account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } weiß nicht, wer du bist, weil du dich noch nicht angemeldet hast. ohne Anmeldung gibt es hier keine Zeile für dich.
 
-account.transparency.solstonemeaddressheldforeachjournal = die { $slot-1 }-Adresse, die für jedes Journal gehalten wird, wobei die öffentliche DNS-Kopie vom Aufräumlauf innerhalb des geplanten 15-Minuten-Intervalls nach der Löschung entfernt wird
+account.transparency.solstonemeaddressheldforeachjournal = die { $slot-1 }-Adresse, die für jedes Journal gehalten wird, wobei ihre öffentliche DNS-Kopie nach der Löschung entfernt wird
 
 account.transparency.solstoneservices = solstone-Dienste
 
@@ -2367,7 +2367,7 @@ account.portal.somethingwentwrong = da ist etwas schiefgelaufen
 account.portal.tryagainin1second = versuch es in { $seconds } Sekunde noch einmal.
 account.portal.tryagaininseconds = versuch es in { $seconds } Sekunden noch einmal.
 account.portal.tryagainsoon = versuch es gleich noch einmal.
-account.support.authoragent = sol
+account.support.authoragent = solstone-Support
 account.support.authoranonymous = du (über das Formular)
 account.support.authorhuman = du
 account.support.authorinternal = Support-Update
@@ -2416,3 +2416,8 @@ account.transparency.submitted = eingereicht
 account.transparency.subscriptionref = Abo-Referenz
 account.transparency.ticket = Ticket
 account.transparency.windowat = Zeitfenster
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } sieht, dass eine verschlüsselte Verbindung bestanden hat.
+account.services.whatsolpbccansee = was { $slot-1 } sehen kann
+account.transparency.backupkeptafterclose = eine verschlüsselte Sicherung, die 30 Tage ab dem Antrag auf Schließen deiner Anmeldung aufbewahrt wird, zusammen mit dem, was { $slot-1 } braucht, um sie dir zurückzugeben, sofern du das Schließen nicht mit einem Passkey bestätigst, den du vor Beginn dieser Sicherung hinzugefügt hast
+account.transparency.encryptedbackupdeletions = Löschungen verschlüsselter Sicherungen, mit der Angabe, ob du sie jeweils selbst gestartet hast oder die Leistung abgelaufen war, sowie wann jede angenommen und als leer überprüft wurde

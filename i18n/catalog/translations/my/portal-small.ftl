@@ -606,7 +606,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } က ကုဒ်ဝှ
 
 account.enable.solpbcisntholdinganencrypted = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအောက်တွင် { $slot-1 } ထံ ကုဒ်ဝှက်မိတ္တူ မရှိပါ
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ထံတွင် ကုဒ်ဝှက်မိတ္တူတစ်ခု ရှိနေသေးသည်။ ပြန်ယူရန် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ဖွင့်ထားရမည်။ ဝန်ဆောင်မှုကို ပြန်မဖွင့်လျှင် { $slot-2 } က ထိုမိတ္တူကို ဖျက်မည်။ ပြန်ဖွင့်ပြီး ဂျာနယ်သို့ ပြန်သွားကာ ပြန်ယူခြင်းကို ထပ်စတင်ပါ။ ပြန်ရယူကီးကို ထပ်ထည့်ရပါမည်။
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ထံတွင် သင့်အတွက် ကုဒ်ဝှက်ထားသည့် မိတ္တူတစ်ခု ရှိနေသေးသည်။ ပြန်ယူရန် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ဖွင့်ထားရမည်။ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှုကို ပြန်မဖွင့်ပါက ဝန်ဆောင်မှု ကုန်ဆုံးပြီး ရက် 30 အကြာတွင် { $slot-2 } က ထိုမိတ္တူကို ဖျက်မည်။ ပြန်ဖွင့်ပြီးသည်နှင့် ဂျာနယ်သို့ ပြန်သွားကာ ပြန်ယူခြင်းကို ထပ်စတင်ပါ။ ပြန်ရယူကီးကို နောက်တစ်ကြိမ် ထပ်ထည့်ရမည်။
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } က ဂျာနယ်မိတ္တူတစ်ခုကို သိမ်းထားသည်။ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။ { $slot-2 } ထံတွင် ပြန်ရယူကီး မိတ္တူမရှိပါ။ ပြန်ယူရန် ပြန်ရယူကီးနှင့် ဝန်ဆောင်မှုစာမျက်နှာတွင် လက်မှတ်ထိုးဝင်မှု နှစ်ခုစလုံး လိုသည်။ ကီးပျောက်လျှင် { $slot-3 } အပါအဝင် မည်သူမျှ အရန်မိတ္တူကို ပြန်မယူနိုင်ပါ။
 
@@ -1792,7 +1792,7 @@ account.support.inprogress = လုပ်ဆောင်နေသည်
 
 account.support.istillneedhelp = အကူအညီ လိုနေသေးသည်
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = ပံ့ပိုးကူညီမှု ဝန်ဆောင်မှုက ပေးပို့ထားသည့် တောင်းဆိုချက်၏ အကြောင်းအရာခေါင်းစဉ်၊ မက်ဆေ့ချ်များ၊ ဖိုင်များနှင့် စိစစ်ရန် သတ်မှတ်ထားသည့် အမျိုးအစား အပါအဝင် အသေးစိတ်အချက်များကို အပြီး ဖယ်ရှားမည်ကို နားလည်ပါသည်။ ပိတ်ပြီးကြောင်း အနည်းဆုံး အမှတ်အသား၊ ၎င်းကို ပြရန် လိုအပ်သည့် ပိုင်ဆိုင်မှုနှင့် ပိတ်သိမ်းမှု မှတ်တမ်းအနည်းငယ်၊ ပေးပို့မှုနှင့် ထပ်ကြိုးစားမှု မှတ်တမ်းအချို့သာ ကျန်မည်။
+account.support.iunderstandthatsupportservicepermanentlyremoves = ပံ့ပိုးကူညီမှု ဝန်ဆောင်မှုက ပေးပို့ထားသည့် တောင်းဆိုချက်၏ အကြောင်းအရာခေါင်းစဉ်၊ မက်ဆေ့ချ်များ၊ ဖိုင်များနှင့် စိစစ်ရန် သတ်မှတ်ထားသည့် အမျိုးအစား အပါအဝင် အသေးစိတ်အချက်အလက်များကို အပြီး ဖယ်ရှားမည်ဖြစ်ကြောင်း နားလည်ပါသည်။ ပိတ်ပြီးကြောင်း အနည်းဆုံး အမှတ်အသား၊ ၎င်းကို မိမိအား ပြရန် လိုအပ်သည့် အကန့်အသတ်ရှိသော ပိုင်ဆိုင်မှုနှင့် ပိတ်သိမ်းမှု မှတ်တမ်းများနှင့် အကန့်အသတ်ရှိသော ပေးပို့မှုနှင့် ထပ်စမ်းမှု မှတ်တမ်းများ ကျန်ရှိမည်။
 
 account.support.messages = မက်ဆေ့ချ်များ
 
@@ -1970,7 +1970,7 @@ account.transparency.authenticationtransportmetadata = အတည်ပြု အ
 
 account.transparency.authenticatorfingerprint = အတည်ပြုကိရိယာ လက်ဗွေ
 
-account.transparency.backupsdeletedafterencryptedbackupended = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ကုန်ဆုံးပြီးနောက် ဖျက်ခဲ့သည့် အရန်မိတ္တူများ
+account.transparency.backupsdeletedafterencryptedbackupended = ပြီးဆုံးသည့် ကုဒ်ဝှက်ထားသော အရန်မိတ္တူ ဖျက်မှုများ
 
 account.transparency.boolean = မှန်/မှား တန်ဖိုး
 
@@ -2220,7 +2220,7 @@ account.transparency.singlecapacityslotwithnoaccountid = ဝင်ရောက�
 
 account.transparency.solpbcdoesntknowwhoyou = လက်မှတ်ထိုး မဝင်ရသေးသဖြင့် မည်သူဖြစ်ကြောင်း { $slot-1 } က မသိပါ။ လက်မှတ်ထိုး မဝင်ဘဲ ဤနေရာတွင် သက်ဆိုင်ရာ အတန်း မရှိပါ။
 
-account.transparency.solstonemeaddressheldforeachjournal = ဂျာနယ်တစ်ခုစီအတွက် ဆက်သိမ်းထားသော { $slot-1 } လိပ်စာ။ ဖျက်ပြီးနောက် သတ်မှတ်ထားသည့် 15 မိနစ် ကြားကာလအတွင်း အလိုအလျောက် ရှင်းလင်းမှုက အများသုံး dns မိတ္တူကို ဖယ်ရှားသည်။
+account.transparency.solstonemeaddressheldforeachjournal = ဂျာနယ်တစ်ခုစီအတွက် ဆက်သိမ်းထားသည့် { $slot-1 } လိပ်စာ (ဖျက်ပြီးနောက် အများသုံး DNS မိတ္တူကို ဖယ်ရှားသည်)
 
 account.transparency.solstoneservices = solstone ဝန်ဆောင်မှုများ
 
@@ -2362,7 +2362,7 @@ account.portal.somethingwentwrong = ပြဿနာတစ်ခု ဖြစ်�
 account.portal.tryagainin1second = { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
 account.portal.tryagaininseconds = { $seconds } စက္ကန့်အကြာတွင် ထပ်စမ်းပါ။
 account.portal.tryagainsoon = ခဏနေပြီး ထပ်စမ်းပါ။
-account.support.authoragent = sol
+account.support.authoragent = solstone ပံ့ပိုးကူညီမှု
 account.support.authoranonymous = သင် (ဖောင်မှတစ်ဆင့်)
 account.support.authorhuman = သင်
 account.support.authorinternal = ပံ့ပိုးကူညီမှု အပ်ဒိတ်
@@ -2411,3 +2411,8 @@ account.transparency.submitted = တင်ပြချိန်
 account.transparency.subscriptionref = စာရင်းသွင်းမှု ရည်ညွှန်းချက်
 account.transparency.ticket = တောင်းဆိုချက် နံပါတ်
 account.transparency.windowat = အချိန်ကာလ
+
+account.services.solpbcseesanencryptedconnection = { $slot-1 } က ကုဒ်ဝှက်ထားသည့် ချိတ်ဆက်မှု ရှိခဲ့ကြောင်း မြင်ရသည်။
+account.services.whatsolpbccansee = { $slot-1 } မြင်နိုင်သည့်အရာ
+account.transparency.backupkeptafterclose = ထိုအရန်မိတ္တူ စတင်မသိမ်းမီ ထည့်ထားသည့် ပတ်စ်ကီးဖြင့် ပိတ်သိမ်းမှုကို အတည်မပြုပါက ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို ပိတ်ရန် တောင်းဆိုသည့်အချိန်မှ စ၍ ရက် 30 ဆက်သိမ်းထားသည့် ကုဒ်ဝှက်ထားသော အရန်မိတ္တူနှင့် ယင်းကို သင့်ထံ ပြန်ပေးရန် { $slot-1 } လိုအပ်သည့် အချက်အလက်များ
+account.transparency.encryptedbackupdeletions = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဖျက်မှုများ — တစ်ခုစီကို သင် စတင်ခဲ့ခြင်း သို့မဟုတ် ဝန်ဆောင်မှု သက်တမ်းကုန်သွားခြင်းကြောင့် ဖြစ်သည်ကိုလည်းကောင်း၊ တစ်ခုစီကို လက်ခံခဲ့ချိန်နှင့် မည်သည့်အရာမျှ မကျန်ကြောင်း အတည်ပြုခဲ့ချိန်ကိုလည်းကောင်း ပါဝင်သည်

@@ -106,7 +106,7 @@ site.brand.name = nombre
 
 site.brand.notsurejustasktheresa = ¿no lo tienes claro? solo pregunta. hay un formulario de contacto en { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = un logo para todo el ecosistema — el logo de { $slot-1 } en toda su extensión, todo en naranja sol { $slot-2 }#E8913A{ $slot-3 }. usa de preferencia la versión con esquinas redondeadas (como el ícono de la app instalada). el cuadrado de borde a borde es el original para iOS, y la variante transparente con centro crema de mosaico es para { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = un logo para todo el ecosistema — el logo de { $slot-1 } en toda su extensión, todo en naranja sol { $slot-2 }#E8913A{ $slot-3 }. usa de preferencia la versión con esquinas redondeadas (como el ícono de la app instalada). el cuadrado de borde a borde es el original para iOS, y la variante transparente con centro abierto es para { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un párrafo{ $slot-2 }{ $slot-3 } es una plataforma de diario personal. la app de { $slot-4 } recibe lo que compartes con ella, y todo va a tu diario. de ahí surgen capacidades que nadie tiene por su cuenta: un grafo de conocimiento de cada persona y cada proyecto de tu vida, y búsqueda en todo. recuerdo automático ambiental, para que puedas estar presente por completo. tu diario es siempre privado, solo tuyo. { $slot-5 } es la empresa que está detrás, una public benefit corporation (forma societaria en Colorado) con convenios legales que hacen cumplir la privacidad de los datos y el control del propietario. código abierto, autoalojado, y servicios opcionales en los que puedes confiar.
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = blanco, para fondos oscuros
 
 site.brand.whitefordarkbackgroundsgarments = blanco { $slot-1 } para fondos oscuros { $slot-2 } prendas
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparente, centro de crema de mosaico
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparente, centro abierto
 
 site.branddayground.abrowserdrawsthemidnightshoweras = un navegador dibuja la lluvia de medianoche como rastros inmóviles. este botón reproduce las estelas como lo hacen las apps de { $slot-1 } en dispositivos apple.
 

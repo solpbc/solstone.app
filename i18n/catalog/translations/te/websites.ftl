@@ -106,7 +106,7 @@ site.brand.name = పేరు
 
 site.brand.notsurejustasktheresa = సందేహమా? అడగండి. సంప్రదింపు ఫారం { $slot-1 }solpbc.org/contact{ $slot-2 } వద్ద ఉంది.
 
-site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి పరిమాణంలో, అంతటా sol నారింజ { $slot-2 }#E8913A{ $slot-3 }. ముందుగా మూలలు గుండ్రంగా ఉన్న squircle రూపాన్ని వాడండి (ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా). అంచు వరకు నిండిన చతురస్రం iOS మూల రూపం. మధ్యలో tile క్రీమ్ రంగు ఉన్న పారదర్శక రూపం { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
+site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి పరిమాణంలో, అంతటా sol నారింజ { $slot-2 }#E8913A{ $slot-3 }. ముందుగా మూలలు గుండ్రంగా ఉన్న squircle రూపాన్ని వాడండి (ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా). అంచు వరకు నిండిన చతురస్రం iOS మూల రూపం. మధ్యభాగం తెరిచి ఉన్న పారదర్శక రూపం { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ఒక పేరా{ $slot-2 }{ $slot-3 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. దాని నుండి, ఎవరికీ ఒంటరిగా లేని సామర్థ్యాలు వస్తాయి: మీ జీవితంలోని ప్రతి వ్యక్తి మరియు ప్రాజెక్ట్ యొక్క నాలెడ్జ్ గ్రాఫ్, మరియు అంతటా వెతకడం. మీరు పూర్తిగా ఉండేలా యాంబియంట్ స్వయంచాలక జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-5 } దీని వెనుక ఉన్న కంపెనీ, డేటా గోప్యతను మరియు మీ నియంత్రణను అమలు చేసే చట్టపరమైన ఒప్పందాలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి, మరియు మీరు నమ్మగల ఐచ్ఛిక సేవలు.
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = తెలుపు, ముదురు న�
 
 site.brand.whitefordarkbackgroundsgarments = తెలుపు { $slot-1 } ముదురు నేపథ్యాలకు { $slot-2 } దుస్తులు
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } పారదర్శకం, మధ్యలో tile క్రీమ్ రంగు
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } పారదర్శకం, తెరిచిన మధ్యభాగం
 
 site.branddayground.abrowserdrawsthemidnightshoweras = బ్రౌజర్ అర్ధరాత్రి నక్షత్రాల జల్లును కదలని కాంతి రేఖలుగా చూపిస్తుంది. ఈ బటన్ నొక్కితే apple పరికరాల్లోని { $slot-1 } యాప్‌లలోలాగే ఆ రేఖలు కదులుతాయి.
 

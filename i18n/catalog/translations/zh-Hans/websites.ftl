@@ -106,7 +106,7 @@ site.brand.name = 名称
 
 site.brand.notsurejustasktheresa = 不确定？直接问。联系表单在 { $slot-1 }solpbc.org/contact{ $slot-2 }。
 
-site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志——{ $slot-1 } 标志以完整外形呈现，全程使用 sol 橙 { $slot-2 }#E8913A{ $slot-3 }。优先用已预置的超椭圆（安装后的图标外观）；满版方形是 iOS 源文件，透明、中心为卡片奶油色的变体用于 { $slot-4 } { $slot-5 } { $slot-6 }。
+site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志——{ $slot-1 } 标志以完整外形呈现，全程使用 sol 橙 { $slot-2 }#E8913A{ $slot-3 }。优先用已预置的超椭圆（安装后的图标外观）；满版方形是 iOS 源文件，透明、中心镂空的变体用于 { $slot-4 } { $slot-5 } { $slot-6 }。
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }一段话{ $slot-2 }{ $slot-3 } 是一个个人 journal 平台。{ $slot-4 } 应用收下你分享给它的内容，全部进入你的 journal。由此产生一个人独自无法拥有的能力：你生活中每一个人和每一个项目的知识图谱，以及对全部内容的搜索。环境自动记忆，让你可以完全在场。你的 journal 始终是私密的，而且只属于你。{ $slot-5 } 是它背后的公司，一家 public benefit corporation，其法律约定落实数据隐私和拥有者的控制。开源、可自行托管，以及你可以信任的可选服务。
 
@@ -238,7 +238,7 @@ site.brand.whitefordarkbackgrounds = 白色，用于深色背景
 
 site.brand.whitefordarkbackgroundsgarments = 白色 { $slot-1 } 用于深色背景 { $slot-2 } 服装
 
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 透明，中心为卡片奶油色
+site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 透明，中心镂空
 
 site.branddayground.abrowserdrawsthemidnightshoweras = 浏览器把午夜的流星雨画成静止的尾迹。这个按钮按 apple 设备上的 { $slot-1 } 应用那样播放流星。
 
