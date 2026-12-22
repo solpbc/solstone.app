@@ -270,7 +270,7 @@ account.billing.nochargemade = nenhuma cobrança feita.
 
 account.billing.nochargemadeyoucanturnon = nenhuma cobrança feita. você pode ativar o backup criptografado a qualquer momento.
 
-account.billing.nochargemadeyoucanturnon2 = nenhuma cobrança feita. você pode ativar o retransmissor a qualquer momento. na sua própria rede, alcançar o seu diário é sempre grátis.
+account.billing.nochargemadeyoucanturnon2 = nenhuma cobrança feita. você pode ativar o retransmissor a qualquer momento. na sua própria rede, conectar ao seu diário é sempre grátis.
 
 account.billing.nopaidserviceisonyoursign = nenhum serviço pago está no seu acesso, então nada se renova. cada serviço é opcional, e cada um pago mostra o preço antes de você pagar.
 
@@ -286,7 +286,7 @@ account.billing.privatenetwork = rede privada
 
 account.billing.privatenetworksubscription = assinatura da rede privada
 
-account.billing.releasedthatjournalnolongerusesyour = liberado. esse diário não usa mais a sua assinatura. ative o processamento confidencial a partir do diário em que você quer usá-lo.
+account.billing.releasedthatjournalnolongerusesyour = desvinculado. esse diário não usa mais a sua assinatura. ative o processamento confidencial a partir do diário em que você quer usá-lo.
 
 account.billing.renewsautomatically = renova automaticamente
 
@@ -312,7 +312,7 @@ account.billing.stoppedon2 = parado em { $date }
 
 account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 } guarda o seu cartão, seus recibos e cobranças anteriores, e o e-mail e o endereço de faturamento. o botão abaixo abre isso lá e traz você de volta para cá.
 
-account.billing.thatjournalwasalreadyreleased = esse diário já foi liberado.
+account.billing.thatjournalwasalreadyreleased = esse diário já foi desvinculado.
 
 account.billing.thissigninalreadyhassubscription = este acesso já tem uma assinatura.
 
@@ -596,7 +596,7 @@ account.enable.iunderstandthatpublicrecordthisaddress = entendo que o registro p
 
 account.enable.iunderstandwhatthissendsandthat = entendo o que isto envia, e que o meu diário verifica o serviço antes de enviar.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, libere o atual na página de processamento confidencial e ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e assine o segundo diário por lá.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, desvincule o atual na página de processamento confidencial e ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e assine o segundo diário por lá.
 
 account.enable.nothingisselectedyet = nada foi selecionado ainda.
 
@@ -632,7 +632,7 @@ account.enable.scoutistesterprogramapprovedscoutscan = scout é o programa de te
 
 account.enable.seeyoursubscription = ver a sua assinatura
 
-account.enable.serviceunavailabletryagain = não conseguimos concluir esse pedido agora. tente novamente daqui a pouco.
+account.enable.serviceunavailabletryagain = não conseguimos concluir esse pedido agora há pouco. tente novamente daqui a pouco.
 
 account.enable.shared.ack = entendo que o registro público dos endereços solstone.me do meu diário permanece público de vez.
 
@@ -662,7 +662,7 @@ account.enable.somethingdidntlookrightwiththat = algo não parecia certo nesse l
 
 account.enable.splretired.back = voltar aos serviços
 
-account.enable.splretired.body = o seu diário está numa versão mais antiga, que ainda ativa a rede privada pelo portal de serviços. atualize o seu diário e depois ative a rede privada na tela de rede.
+account.enable.splretired.body = o seu diário está numa versão mais antiga, que ainda ativa a rede privada pelo portal de serviços. atualize o seu diário e depois ative a rede privada na página de rede.
 
 account.enable.splretired.heading = atualize o seu diário para ativar a rede privada
 
@@ -1084,7 +1084,7 @@ account.portal.scoutacknowledgementsaved = confirmação de scout salva.
 
 account.portal.scoutrequestreceived = pedido de scout recebido.
 
-account.portal.servererrorlead = não conseguimos concluir esse pedido agora. tente novamente daqui a pouco.
+account.portal.servererrorlead = não conseguimos concluir esse pedido agora há pouco. tente novamente daqui a pouco.
 
 account.portal.servicesandbilling = serviços e faturamento
 
@@ -1132,7 +1132,7 @@ account.portal.thedownload = download
 
 account.portal.therelaysrecordforeachofyourjournals = o registro do retransmissor para cada um dos seus diários
 
-account.portal.thesecouldntbeloadedjustnow = não foi possível carregar estes agora. recarregue para tentar novamente.
+account.portal.thesecouldntbeloadedjustnow = não foi possível carregar estes agora há pouco. recarregue para tentar novamente.
 
 account.portal.thischangeneedsfreshcodeentercode = esta mudança precisa de um código novo. digite o código enviado ao seu endereço de e-mail verificado.
 
@@ -1164,7 +1164,7 @@ account.portal.verifywithpasskey = verificar com chave de acesso
 
 account.portal.verifywithpasskey2 = verificar com chave de acesso
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de telefone. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; o
+account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de celular. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; o
 
 account.portal.whatleavesyourdevice = o que sai do seu dispositivo
 
@@ -1542,11 +1542,11 @@ account.services.privatenetworkfreeblindbody = o retransmissor repassa bytes cri
 
 account.services.privatenetworkfreebuiltinrow = conecte ao seu diário de qualquer lugar. ative dentro do seu diário, grátis, sem entrar.
 
-account.services.privatenetworkfreebuiltinrowsignedin = grátis, sem entrar. ative ou desative na visão de rede do seu diário, não aqui.
+account.services.privatenetworkfreebuiltinrowsignedin = grátis, sem entrar. ative ou desative na página de rede do seu diário, não aqui.
 
 account.services.privatenetworkfreelead = conecte ao seu diário a partir do celular ou do notebook, de qualquer lugar: uma rede privada em que só os seus dispositivos entram.
 
-account.services.privatenetworkfreeturnonline = ative ou desative a rede privada na visão de rede do seu diário. não é preciso entrar.
+account.services.privatenetworkfreeturnonline = ative ou desative a rede privada na página de rede do seu diário. não é preciso entrar.
 
 account.services.program = programa
 
@@ -1556,7 +1556,7 @@ account.services.reachyourjournalfromyourphonefrom = conecte ao seu diário a pa
 
 account.services.reachyourjournalfromyourphoneyour = conecte ao seu diário a partir do celular ou do notebook, de qualquer lugar: uma rede privada em que só os seus dispositivos entram, como uma vpn só do solstone.
 
-account.services.release = liberar
+account.services.release = desvincular
 
 account.services.releasenoteswhatsshippedandwhat = notas de versão: o que saiu e o que está mudando.
 
@@ -1702,7 +1702,7 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = você escolhe 
 
 account.services.yougetshortheadsuponyour = você recebe um aviso curto no celular ou no notebook, nunca o conteúdo em si.
 
-account.services.youneverhavepayusbringyour = você nunca precisa pagar a gente. traga o seu próprio bucket (backblaze b2, s3, qualquer bucket) de graça, configurado a partir do seu diário. isto cobre só o armazenamento que { $slot-1 } opera para você.
+account.services.youneverhavepayusbringyour = você nunca precisa pagar a gente. importe o seu próprio bucket (backblaze b2, s3, qualquer bucket) de graça, configurado a partir do seu diário. isto cobre só o armazenamento que { $slot-1 } opera para você.
 
 account.services.youneverhavepayusonyour = você nunca precisa pagar a gente. na sua própria rede (o mesmo wifi, ou a sua própria vpn), conectar ao seu diário é sempre grátis. isto cobre só o retransmissor que { $slot-1 } opera para você.
 
@@ -2252,7 +2252,7 @@ account.transparency.nopasskeys = nenhuma chave de acesso.
 
 account.transparency.nosessions = nenhuma sessão.
 
-account.transparency.on = em
+account.transparency.on = ativado
 
 account.transparency.operationaldnsverificationstate = estado operacional da verificação de DNS
 
@@ -2314,7 +2314,7 @@ account.transparency.refundmonths = meses do reembolso
 
 account.transparency.refused = recusado
 
-account.transparency.relaysrecordforyourjournalcouldn = não foi possível carregar o registro do retransmissor do seu diário agora. recarregue para tentar novamente.
+account.transparency.relaysrecordforyourjournalcouldn = não foi possível carregar o registro do retransmissor do seu diário agora há pouco. recarregue para tentar novamente.
 
 account.transparency.renewalconfirmation = confirmação de renovação
 
@@ -2372,7 +2372,7 @@ account.transparency.revoked2 = revogado em { $date }
 
 account.transparency.revoked3 = revogado
 
-account.transparency.rotated = rotacionado
+account.transparency.rotated = substituída
 
 account.transparency.scope = escopo
 
@@ -2426,7 +2426,7 @@ account.transparency.structureiscommitmentwhatweholdfor = a estrutura é o compr
 
 account.transparency.stuckalerted = travamento alertado
 
-account.transparency.subject = assunto
+account.transparency.subject = sujeito
 
 account.transparency.submitted = enviado
 

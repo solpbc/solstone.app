@@ -582,7 +582,7 @@ site.features.afteryourandroidphonerestartsthesolstone = depois que o seu celula
 
 site.features.agentrecordalt = a página de atividade dos agentes do diário, com contagens de pedidos armazenados e atendidos e uma lista de pedidos do { $slot-1 } recebidos
 
-site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada pedido terminou, sem copiar o conteúdo que foi liberado.
+site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada pedido terminou, sem copiar o conteúdo que foi desvinculado.
 
 site.features.agentrecordcap = cada pedido de um agente conectado fica registrado, com o modo como terminou.
 
@@ -602,7 +602,7 @@ site.features.ajournalonthesamecomputeris = um diário no mesmo computador é en
 
 site.features.all = tudo
 
-site.features.alocalmodelonyourowncomputer = um modelo local no seu próprio computador. ou traga a sua própria chave, entre com o { $slot-1 }, ou use o seu próprio endpoint. ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha para o diário inteiro.
+site.features.alocalmodelonyourowncomputer = um modelo local no seu próprio computador. ou importe a sua própria chave, entre com o { $slot-1 }, ou use o seu próprio endpoint. ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha para o diário inteiro.
 
 site.features.alocalmodelonyourowncomputerx75dfb35e = um modelo local no seu próprio computador, a sua própria chave ou endpoint, a entrada com o { $slot-1 } ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha cobre o diário inteiro, e uma falha nunca manda o seu material para outro lugar em silêncio.
 
@@ -638,7 +638,7 @@ site.features.apictureattheminuteitwas = uma foto, no minuto em que foi tirada.
 
 site.features.apictureinthejournalwithits = uma foto no diário, com a legenda
 
-site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } e Garmin, mostrados como chegaram, sem médias nem comparações.
+site.features.applehealthouraandstravashownas = app Saúde, Oura, { $slot-1 } e Garmin, mostrados como chegaram, sem médias nem comparações.
 
 site.features.appsoutalt = configurações de privacidade no app { $slot-1 } para { $slot-2 }, com a opção de janela privada do Edge e do Firefox em inglês, apps de gerenciador de senha excluídos por padrão, e palavras-chave de título
 
@@ -654,13 +654,13 @@ site.features.atranscriptlinewithapossiblename = uma fala da transcrição com u
 
 site.features.backupsencryptedbeforetheyleave = backups criptografados antes de saírem{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para trazer posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do host da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
+site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para importar posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do host da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
 
 site.features.blueskyhead = os seus posts no Bluesky e no Atmosphere
 
 site.features.bluetoothheadsetskeeptheirsound = fones bluetooth mantêm o som{ $slot-1 }#{ $slot-2 }
 
-site.features.bringinwhatyoualreadyhave = traga o que você já tem{ $slot-1 }#{ $slot-2 }
+site.features.bringinwhatyoualreadyhave = importe o que você já tem{ $slot-1 }#{ $slot-2 }
 
 site.features.browserextension = extensão de navegador
 
@@ -668,11 +668,11 @@ site.features.bydefaultaheadsetmicrophoneisused = por padrão, o microfone de um
 
 site.features.calendarsstartoff = calendários começam desligados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } e exportações do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Apple Notes pelo app solstone para mac, arquivos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que trazer.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } e exportações do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Apple Notes pelo app solstone para mac, arquivos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
 
 site.features.checkingandleaving = conferir e sair
 
-site.features.chooseafolderonyourcomputerphone = escolha uma pasta no computador, no celular ou no tablet, e cada mudança nela vai para o seu diário. para os tipos de arquivo que você escolhe, como notas, documentos, capturas de tela e fotos, o que está neles também entra. no mac, no windows, no linux e no android, uma pasta de fotos pode deixar o seu diário escolher quais fotos trazer nos dias em que foram tiradas. excluir do seu diário nunca mexe na pasta.
+site.features.chooseafolderonyourcomputerphone = escolha uma pasta no computador, no celular ou no tablet, e cada mudança nela vai para o seu diário. para os tipos de arquivo que você escolhe, como notas, documentos, capturas de tela e fotos, o que está neles também entra. no mac, no windows, no linux e no android, uma pasta de fotos pode deixar o seu diário escolher quais fotos importar nos dias em que foram tiradas. excluir do seu diário nunca mexe na pasta.
 
 site.features.choosewhichappsarekeptout = escolha quais apps ficam de fora{ $slot-1 }#{ $slot-2 }
 
@@ -786,7 +786,7 @@ site.features.offuntilyouturniton = desligado até você ligar.
 
 site.features.onameetingwhosaiditwhat = numa reunião: quem disse, o que de fato aconteceu, ou uma gravação tocando.
 
-site.features.onedayofapplehealthreadingsand = um dia de leituras e contagens do Apple Health
+site.features.onedayofapplehealthreadingsand = um dia de leituras e contagens do app Saúde
 
 site.features.onedayofthedemojournalas = um dia do diário de demonstração, como uma pasta.
 
@@ -802,7 +802,7 @@ site.features.onyourownvpnorthroughprivatexd61cceae = na sua própria VPN, ou pe
 
 site.features.peoplewiththephotoyouchoose = pessoas, com a foto que você escolhe{ $slot-1 }#{ $slot-2 }
 
-site.features.photosbody = conecte a biblioteca do Photos no mac, no iphone ou no ipad. o app lê só os detalhes da foto primeiro, você escolhe até onde voltar, e o seu diário traz apenas as fotos que escolhe dos seus dias. fotos ocultas nunca são lidas, e nada na sua biblioteca muda.
+site.features.photosbody = conecte a biblioteca do Photos no mac, no iphone ou no ipad. o app lê só os detalhes da foto primeiro, você escolhe até onde voltar, e o seu diário importa apenas as fotos que escolhe dos seus dias. fotos ocultas nunca são lidas, e nada na sua biblioteca muda.
 
 site.features.photoshead = a sua biblioteca de fotos, sem copiar tudo
 
@@ -856,7 +856,7 @@ site.features.seeitinajournalatranscript = veja num diário: uma fala da transcr
 
 site.features.seeitinajournalclaudeconnected = veja num diário: { $slot-1 }, conectado, com os tipos de material que pode ver
 
-site.features.seeitinajournaloneday = veja num diário: um dia de leituras e contagens do Apple Health
+site.features.seeitinajournaloneday = veja num diário: um dia de leituras e contagens do app Saúde
 
 site.features.seeitinajournalquotessaid = veja num diário: falas suas numa semana
 
@@ -914,9 +914,9 @@ site.features.streamingvideostepsaside = vídeo em streaming fica de lado{ $slot
 
 site.features.switchingjournalsneverloseswhatson = trocar de diário nunca perde o que está num dispositivo{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = importe fotos de um arquivo do Google Takeout no app solstone no mac, no windows ou no linux sem copiar a exportação inteira. o app examina as partes ZIP ou TGZ, ou uma pasta descompactada, no lugar, e o seu diário traz só as fotos memoráveis que escolhe. a sua exportação fica onde está, como a sua cópia principal.
+site.features.takeoutphotosbody = importe fotos de um arquivo do Google Takeout no app solstone no mac, no windows ou no linux sem copiar a exportação inteira. o app analisa as partes ZIP ou TGZ, ou uma pasta descompactada, no lugar, e o seu diário importa só as fotos memoráveis que escolhe. a sua exportação fica onde está, como a sua cópia principal.
 
-site.features.takeoutphotoshead = fotos do Google Takeout, examinadas no lugar
+site.features.takeoutphotoshead = fotos do Google Takeout, analisadas no lugar
 
 site.features.thatsnotrightchangesthejournal = "isto não está certo" muda o diário
 
@@ -1028,7 +1028,7 @@ site.features.whatsolstonedoes = o que o { $slot-1 } faz
 
 site.features.whatsolstonedoessolstone = o que o { $slot-1 } faz · { $slot-2 }
 
-site.features.whatyoucanbringin = o que você pode trazer.
+site.features.whatyoucanbringin = o que você pode importar.
 
 site.features.whenanameismisheardyourjournal = quando um nome é ouvido errado, o seu diário pode anotar quem pode ser, para a busca achar a pessoa enquanto a transcrição mantém { $slot-1 }as palavras como foram transcritas{ $slot-2 }.
 
@@ -1274,7 +1274,7 @@ site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 de março, em casa
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 de abril, no riacho:{ $slot-2 } Ela perguntou: "Londres é onde você trabalha, Will, ou onde você mora?" Você disse "Os dois", e ela respondeu: "Isso foi três respostas. Eu pedi uma." ({ $slot-3 }link{ $slot-4 }) Você ainda revirava isso na volta a cavalo por Oxford.
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 de abril, dinheiro:{ $slot-2 } Você tinha planejado trazer 60 xelins, mas 42 tinham ido em silêncio para pagar as dívidas do seu pai, então você trouxe 18. Ela não deu crédito por você ter tentado: "Antes não compra malte." ({ $slot-3 }link{ $slot-4 })
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 de abril, dinheiro:{ $slot-2 } Você tinha planejado importar 60 xelins, mas 42 tinham ido em silêncio para pagar as dívidas do seu pai, então você trouxe 18. Ela não deu crédito por você ter tentado: "Antes não compra malte." ({ $slot-3 }link{ $slot-4 })
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 de agosto:{ $slot-2 } "Não me prometa uma casa, Will. Compre uma, e eu acredito nela." Você admitiu que não tinha olhado nenhuma. ({ $slot-3 }link{ $slot-4 })
 
@@ -1732,7 +1732,7 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect = qualquer agente que fale MCP 
 
 site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = qualquer agente que fale { $slot1 } pode conectar ao seu diário a partir do mesmo computador. por esta conexão, o seu agente pode buscar e ler o seu diário e guardar notas próprias, ou deixar sugestões que esperam você aceitar. não pode mudar nem excluir mais nada.
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = traga a sua própria chave de provedor ({ $slot-1 }, Gemini ou GPT), ou use um { $slot-2 }-compatível endpoint que você opera. o seu provedor vê o que o seu diário envia para o pensamento, nos termos dele, e você paga direto a ele. { $slot-3 } nunca está no caminho.
+site.pageinstall.bringyourownproviderkeyclaudegemini = importe a sua própria chave de provedor ({ $slot-1 }, Gemini ou GPT), ou use um { $slot-2 }-compatível endpoint que você opera. o seu provedor vê o que o seu diário envia para o pensamento, nos termos dele, e você paga direto a ele. { $slot-3 } nunca está no caminho.
 
 site.pageinstall.checkitsoursbothmacapps = { $slot-1 }confira que é nosso.{ $slot-2 } os dois apps para mac são assinados por { $slot-3 } e notarizados pela Apple. os registros de lançamento assinados do diário estão em { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
@@ -1888,9 +1888,9 @@ site.pageinstall.thefullreferenceforconnectinganagent = a referência completa p
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = o instalador abre a configuração no seu navegador. se não conseguir, use o link que ele imprime. num computador sem área de trabalho, também imprime como abrir a configuração a partir de outro computador.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = o microfone e a sua localização, cada um quando você liga a origem que precisa; a câmera, para ler o código de pareamento do seu diário; a sua rede local, para chegar ao seu diário; e as notificações, se você ligar. o app pede a sua localização precisa; você pode escolher a aproximada quando ele pedir, ou depois nas configurações. a sua tela vai para o seu diário só enquanto você a transmite: você começa pelo app, o { $slot-1 } mostra a própria folha de transmissão de tela, e você para ali ou pela barra vermelha no alto da sua tela.
+site.pageinstall.themicrophoneandyourlocationeachwhen = o microfone e a sua localização, cada um quando você liga a origem que precisa; a câmera, para escanear o código de pareamento do seu diário; a sua rede local, para chegar ao seu diário; e as notificações, se você ligar. o app pede a sua localização precisa; você pode escolher a aproximada quando ele pedir, ou depois nas configurações. a sua tela vai para o seu diário só enquanto você a transmite: você começa pelo app, o { $slot-1 } mostra a própria folha de transmissão de tela, e você para ali ou pela barra vermelha no alto da sua tela.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = o microfone e a sua localização, cada um quando você liga a origem que precisa; a câmera, para ler o código de pareamento do seu diário ou quando você liga como origem; e as notificações, na primeira vez que você começa a compartilhar.
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = o microfone e a sua localização, cada um quando você liga a origem que precisa; a câmera, para escanear o código de pareamento do seu diário ou quando você liga como origem; e as notificações, na primeira vez que você começa a compartilhar.
 
 site.pageinstall.themicrophoneforaudioandscreensystem = o microfone para o áudio, e { $slot-1 }tela { $slot-2 } gravação do áudio do sistema{ $slot-3 } para a sua tela e o som que o seu mac toca. também pede para achar dispositivos na sua rede local, para o app { $slot-4 } achar o seu diário.
 
@@ -2012,7 +2012,7 @@ site.pageintegrate.discovery = descoberta
 
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
-site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = cada segmento da transcrição também traz { $slot-1 }: de onde veio, nas palavras que o seu diário usa, como "seu mac · áudio". dois segmentos ao mesmo tempo, com origens diferentes, são gravações separadas. quando duas origens ficariam parecidas, o diário acrescenta um nome de dispositivo ou um número. os links de origem também trazem isso.
+site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = cada segmento da transcrição também traz { $slot-1 }: de onde veio, nas palavras que o seu diário usa, como "your mac · audio". dois segmentos ao mesmo tempo, com origens diferentes, são gravações separadas. quando duas origens ficariam parecidas, o diário acrescenta um nome de dispositivo ou um número. os links de origem também trazem isso.
 
 site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }começo.{ $slot-2 } achou algo que não corresponde ao que o seu diário faz? { $slot-3 }conte para nós{ $slot-4 }.
 
@@ -2082,7 +2082,7 @@ site.pageintegrate.offneedsalinuxserveryourun = desligado. precisa de um servido
 
 site.pageintegrate.offusesacertificatefromyourjournal = desligado. usa um certificado da própria autoridade do seu diário, que a página de agentes oferece para baixar.
 
-site.pageintegrate.on = ligado
+site.pageintegrate.on = ativado
 
 site.pageintegrate.onerecallpage = uma página de encontrar de novo
 
