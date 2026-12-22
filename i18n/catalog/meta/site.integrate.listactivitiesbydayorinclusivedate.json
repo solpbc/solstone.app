@@ -1,6 +1,6 @@
 {
   "description": "Website copy.",
-  "context": "integrate.html",
+  "context": "integrate.html. Keep in English, because a caller passes or matches it exactly: reading, meeting.",
   "surfaces": [
     "website"
   ],
