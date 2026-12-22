@@ -84,10 +84,6 @@ export async function handleSmeCheckout(req, env) {
   const scoutApp = await getScoutApplicationStatusByAccount(env.DB, { accountId });
   if (scoutApp?.status === 'approved') return signedInRedirect(`${SME_SERVICE_PATH}?checkout=comped`);
 
-  // The permanent public record is disclosed on the page and acknowledged here, before any
-  // subscription is taken. Enforced on the server, not by the form's required attribute.
-  if (form.get('data_ack')?.toString() !== 'yes') return signedInRedirect(`${SME_SERVICE_PATH}?checkout=ack`);
-
   const startNow = startNowRequest(env, form);
   if (startNow.refused) return signedInRedirect(`${SME_SERVICE_PATH}?checkout=start_now`);
 

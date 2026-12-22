@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = ไม่มีค่�
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = คุณใช้ confidential processing ฟรีอยู่แล้วในฐานะ scout ที่ได้รับอนุมัติ
 
-account.billing.confirmyouunderstandbeforecontinuing = ยืนยันว่าคุณเข้าใจก่อนดำเนินการต่อ
-
 account.billing.freewhileyoureanapprovedscout = ใช้งานฟรีตราบใดที่คุณเป็น scout ที่ได้รับอนุมัติ
 
 account.billing.managebilling = จัดการการเรียกเก็บเงิน
@@ -538,8 +536,6 @@ account.emails.wesentacodeto = เราส่งรหัสไปที่
 
 account.emails.yoursignin = ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
-account.enable.beforeanythingissentyourjournalchecks = ก่อนส่งข้อมูล journal ของคุณจะตรวจสอบบริการปลายทางและส่งเฉพาะเมื่อตรวจสอบผ่าน หากยืนยันไม่ได้ จะไม่มีการส่งข้อมูลใด ๆ รวมถึงไฟล์บันทึกที่รอถอดเสียง และแอป solstone จะบอกเหตุผล
-
 account.enable.confidentialprocessing = confidential processing
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = scout ที่ได้รับอนุมัติใช้ confidential processing ได้ ข้อมูลการลงชื่อเข้าใช้ของคุณยังไม่ได้รับอนุมัติ จึงไม่มีอะไรให้เปิดที่นี่
@@ -563,8 +559,6 @@ account.enable.ifyouhavemorethanoneway = ถ้าคุณลงชื่อเ
 account.enable.ifyourjournalstoppedwaitingturnconfidential = หาก journal หยุดรอแล้ว ให้เปิด confidential processing อีกครั้งจาก journal หลังสมัครสมาชิก
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = หาก journal หยุดรอแล้ว ให้เปิดเครือข่ายส่วนตัวอีกครั้งจาก journal หลังสมัครสมาชิก
-
-account.enable.iunderstandthatpublicrecordthisaddress = ฉันเข้าใจว่ารายการข้อมูลสาธารณะของที่อยู่นี้จะคงอยู่ถาวร
 
 account.enable.iunderstandwhatthissendsandthat = ฉันเข้าใจว่าระบบนี้ส่งอะไร และ journal ของฉันตรวจสอบบริการก่อนส่ง
 
@@ -608,8 +602,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } ไม่ได้เ�
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ยังเก็บสำเนาที่เข้ารหัสไว้ให้คุณ ต้องเปิดข้อมูลสำรองที่เข้ารหัสจึงจะกู้คืนได้ { $slot-2 } จะลบสำเนานั้นเมื่อครบ 30 วันหลังสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง หากคุณไม่เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง เมื่อเปิดแล้ว ให้กลับไปที่ journal และเริ่มกู้คืนอีกครั้ง คุณจะต้องป้อนคีย์กู้คืนอีกครั้ง
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } เก็บสำเนาของ journal ที่เข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว { $slot-2 } ไม่ได้เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ หากทำคีย์หาย จะไม่มีใครกู้คืนข้อมูลสำรองของคุณได้ แม้แต่ { $slot-3 }
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว { $slot-2 } เก็บสำเนาที่เข้ารหัสไว้ให้คุณมากกว่า 1 ชุด เลือกชุดที่จะกู้คืน
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว นี่คือสำเนาที่เข้ารหัสที่ { $slot-2 } เก็บไว้ให้คุณ:
@@ -621,8 +613,6 @@ account.enable.somethingdidntlookrightwiththat = ดูเหมือนว่�
 account.enable.subscriptionisneeded = ต้องสมัครสมาชิก
 
 account.enable.turnencryptedbackupbackon = เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง
-
-account.enable.turningthisoffkeepsaddressturningit = เมื่อปิดบริการนี้ ที่อยู่จะยังคงอยู่ เมื่อเปิดอีกครั้งจะใช้ที่อยู่เดิม
 
 account.enable.turnonconfidentialprocessing = เปิด confidential processing
 
@@ -637,8 +627,6 @@ account.enable.whatanagentgets = ข้อมูลที่เอเจนต�
 account.enable.whatitdoesforyourjournal = บริการนี้ช่วย journal ของคุณอย่างไร
 
 account.enable.whatleavesyourdevice = ข้อมูลที่ออกจากอุปกรณ์ของคุณ
-
-account.enable.youchoosewhatitmayseeyour = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก เมื่อเชื่อมต่อแล้ว เอเจนต์ค้นหาและอ่าน journal ของคุณได้ และเก็บบันทึกของตัวเองไว้ที่นั่นได้ เอเจนต์เพิ่ม เปลี่ยน หรือลบสิ่งอื่นไม่ได้
 
 account.enable.yourjournalmustverifybeforeitsends = journal ของคุณต้องตรวจสอบก่อนส่ง
 
@@ -805,8 +793,6 @@ account.passkeys.yoursignin = ข้อมูลการลงชื่อเ�
 account.portal.accountreplaced = เปลี่ยนบัญชี Let's Encrypt แล้ว
 
 account.portal.active = ใช้งานอยู่
-
-account.portal.addressispubliconceitsissued = ที่อยู่จะเป็นสาธารณะทันทีที่ออกให้ และจะเป็นสาธารณะถาวรแม้คุณจะปิดบริการนี้ ยกเลิก หรือปิดการลงชื่อเข้าใช้ของคุณ ที่อยู่เป็นอักขระสุ่ม 8 ตัวและไม่มีข้อมูลของคุณ
 
 account.portal.all = ทั้ง
 
@@ -1031,8 +1017,6 @@ account.portal.signin = ลงชื่อเข้าใช้
 account.portal.signinkeepit = ลงชื่อเข้าใช้เพื่อเก็บข้อมูลไว้
 
 account.portal.sizedforonejournalwithcomputerand = รองรับ journal 1 รายการที่ใช้กับคอมพิวเตอร์และโทรศัพท์
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } อนุมัติได้เพราะคำขอผูกกับข้อมูลการลงชื่อเข้าใช้ของคุณ คำขอมีเพียงข้อมูลที่ใช้ระบุคำขอ ไม่มีเนื้อหาจาก journal และระบบจะบันทึกเมื่อคุณอนุญาต
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } ได้รับคำขอเปิด { $service } สำหรับ journal ของคุณ บริการจะยังปิดอยู่จนกว่าคุณจะอนุญาต
 
@@ -1362,8 +1346,6 @@ account.services.keptfornothing = ไม่เก็บข้อมูลไว�
 
 account.services.keptfornothing2 = ไม่เก็บข้อมูลไว้
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = จะออกจากอุปกรณ์ของคุณ เมื่อเปิดสวิตช์เสียง (ค่าเริ่มต้น) ไฟล์เสียงสำหรับถอดเสียงก็จะส่งไปด้วย ข้อนี้ใช้กับอุปกรณ์ที่คุณปิดเสียงไว้ด้วย เมื่อเปิดเสียงของอุปกรณ์นั้นอีกครั้ง ก็จะเริ่มส่งไฟล์เสียงตั้งแต่วันนั้น คุณปิดสวิตช์ได้ทุกเมื่อในแอปการคิดของ journal ในตัวเลือก confidential processing แล้วอุปกรณ์ของคุณจะถอดเสียงเป็นข้อความเอง ตัว journal จะไม่ออกจากอุปกรณ์ที่รันอยู่ บริการจะไม่สร้างลายพิมพ์เสียงหรือโปรไฟล์ผู้พูด ข้อมูลจะประมวลผลบนโมเดลที่ { $slot-1 } รันเอง โดยไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง ไม่มีการเก็บเนื้อหา ไม่มีคนตรวจทาน และไม่มีการนำไปฝึกโมเดล
-
 account.services.modelissameeitherwayparakeettdt = ทั้งสองทางใช้โมเดลเดียวกันคือ parakeet-tdt-0.6b-v3 รุ่นเดียวกับ parakeet ที่แอป solstone ใช้บนอุปกรณ์ของคุณ journal ของคุณตรวจสอบตัวตนของโมเดลที่ให้บริการ ไม่มีระดับพรีเมียมและไม่มีส่วนใดสงวนไว้เฉพาะบริการนี้
 
 account.services.modelsolpbcrunsitselfnothird = โมเดลที่ { $slot-1 } รันเอง ไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง
@@ -1530,10 +1512,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = โคร�
 
 account.services.textandimagesthatgomodelfor = ข้อความและรูปภาพที่ส่งไปให้โมเดลประมวลผล เมื่อเปิดสวิตช์เสียง (ค่าเริ่มต้น) ระบบจะส่งไฟล์เสียงสำหรับถอดเสียงไปด้วย
 
-account.services.thepublicrecordispermanent = รายการข้อมูลสาธารณะจะคงอยู่ถาวร
-
-account.services.thepublicrecordispermanent2 = รายการข้อมูลสาธารณะจะคงอยู่ถาวร
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = รีเลย์ส่งต่อไบต์ที่เข้ารหัสโดยอ่านไม่ได้ { $slot-1 } เป็นผู้ดำเนินการ แต่
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ระบบออกแบบให้ไม่มีคีย์ที่เปิดเผยได้ เรื่องนี้จึงไม่ขึ้นอยู่กับคำสัญญา
@@ -1543,8 +1521,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = บริก�
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = บริการเหล่านี้เป็นตัวเลือก เปิดเมื่อมีประโยชน์และปิดได้ทุกเมื่อ คุณไม่จำเป็นต้องใช้บริการเหล่านี้
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = แอป solstone ทำงานบนอุปกรณ์ของคุณ ส่วน journal อยู่บนอุปกรณ์เครื่องหนึ่งของคุณ
-
-account.services.thetextandimagesthatgotoamodelforprocessing = ข้อความและรูปภาพที่ส่งไปให้โมเดลประมวลผล
 
 account.services.thinkingleaves = งานคิดออกจากอุปกรณ์
 
@@ -1592,8 +1568,6 @@ account.services.whatsolpbcholdsforyoursign2 = ข้อมูลที่ { $sl
 
 account.services.whatyoupayforandwhenit = บริการที่คุณจ่ายเงินและเวลาที่ต่ออายุ
 
-account.services.whenconfidentialprocessingison = เมื่อเปิด confidential processing
-
 account.services.whenconfidentialprocessingisonandaudio = เมื่อเปิด confidential processing และสวิตช์เสียง journal ของคุณจะส่งเสียงพูดเพื่อถอดเสียงเป็นช่วงละไม่เกิน 5 นาที โดย journal จัดให้อยู่ในรูปแบบเสียงมาตรฐานเดียว บริการรับเฉพาะรูปแบบนั้นและปฏิเสธรูปแบบอื่น ข้อมูลจะผ่านช่องทางที่ journal ตรวจสอบแล้วเท่านั้น
 
 account.services.whereyoumanageit = จัดการได้ที่ไหน
@@ -1619,8 +1593,6 @@ account.services.yourchoice = คุณเลือกได้
 account.services.yourjournaldoeschecking = journal ของคุณเป็นผู้ตรวจสอบ
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้ ทันเนลที่เพียงส่งต่อไบต์ใช้งานได้แล้วโดยไม่มีระบบของเราอยู่ในเส้นทาง ไม่ว่าคุณจะเช่าหรือรันเองบนเครื่องที่คุณควบคุม
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = journal ของคุณจะได้ที่อยู่บนอินเทอร์เน็ต คำขอจากเอเจนต์จะส่งแบบเข้ารหัสไปยัง journal และเปิดอ่านได้ที่นั่นเท่านั้น { $slot-1 } ดำเนินการรีเลย์เป็นตัวกลางและอ่านข้อมูลที่ส่งผ่านไม่ได้ ข้อมูลที่ { $slot-2 } มองเห็นได้ระบุใน
 
 account.services.yourjournalisencryptedonyourdevice = journal ของคุณเข้ารหัสบนอุปกรณ์ด้วยคีย์ที่คุณถือเพียงคนเดียว ผู้ที่เก็บสำเนาจะเห็นเพียงชุดข้อมูลที่อ่านไม่ได้
 

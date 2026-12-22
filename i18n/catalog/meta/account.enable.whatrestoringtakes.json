@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSpbConsent. Label of a control that opens more text in place, under the line above it.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "c5475b37f32f8c9da847a2f86014f8a28a77a6e7e987ac7a73210e397902c521",
+  "risk": "consent",
+  "auto_merge": false
+}

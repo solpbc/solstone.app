@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSppConsent",
+  "context": "html.js: renderEnableSppConsent. Under the label \"if the check fails\".",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 912,
-  "source_revision": "7f75f12e7fdfe3329be7b36e96d916c49340cacb45c4b6675a36667af87a698f",
+  "max_length": 348,
+  "source_revision": "576ac0050060e98c16b98c58a9e76c875a0082d4dc03e22e1c1b01bde1b386cd",
   "risk": "consent",
   "auto_merge": false
 }

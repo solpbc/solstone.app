@@ -1,0 +1,23 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnCard1. \"It\" is the request to turn a service on.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 321,
+  "source_revision": "31ba9b2bf429e25be28e3b1d8f3d92200754054ee70fd6eb777e1d69e90f11c2",
+  "risk": "consent",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ]
+}

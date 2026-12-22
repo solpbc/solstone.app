@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSppConsent (review contract or consent classification before translation)",
+  "context": "html.js: renderEnableSpbConsent. Answers the heading \"what leaves your device\".",
   "surfaces": [
     "account"
   ],
@@ -9,13 +9,18 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 2608,
-  "source_revision": "215118e59b45dcd37b25ee6011296d0a1a60d7219f9264d956ccd75efe63ee90",
+  "max_length": 618,
+  "source_revision": "392e32a44aa1ef84850fd2e8699a40cbb625d4ba9bf7e8b093731ddeb9c882fa",
   "risk": "consent",
   "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    },
+    {
+      "name": "slot-2",
       "kind": "mark-word",
       "value": "sol pbc"
     }

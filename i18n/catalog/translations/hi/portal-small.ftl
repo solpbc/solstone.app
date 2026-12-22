@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = आपको scout क�
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = scout की मंज़ूरी के साथ गोपनीय प्रोसेसिंग आपके लिए पहले से मुफ़्त है।
 
-account.billing.confirmyouunderstandbeforecontinuing = जारी रखने से पहले पुष्टि करें कि आपको यह समझ में आया है।
-
 account.billing.freewhileyoureanapprovedscout = आपको scout की मंज़ूरी रहने तक मुफ़्त
 
 account.billing.managebilling = बिलिंग प्रबंधित करें
@@ -540,8 +538,6 @@ account.emails.wesentacodeto = हमने यहाँ कोड भेजा:
 
 account.emails.yoursignin = आपका साइन-इन रिकॉर्ड
 
-account.enable.beforeanythingissentyourjournalchecks = कुछ भी भेजने से पहले आपका जर्नल दूसरी तरफ़ की सेवा जाँचता है। जाँच सही होने पर ही वह कुछ भेजता है। सत्यापन न हो सके तो कुछ भी नहीं भेजा जाता, उन रिकॉर्डिंग को भी नहीं जिन्हें टेक्स्ट में बदलना बाकी है। solstone ऐप आपको वजह बताता है।
-
 account.enable.confidentialprocessing = गोपनीय प्रोसेसिंग
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = गोपनीय प्रोसेसिंग उन लोगों के लिए उपलब्ध है जिन्हें scout की मंज़ूरी मिली है। आपके साइन-इन रिकॉर्ड को अभी मंज़ूरी नहीं है, इसलिए यहाँ चालू करने के लिए कुछ नहीं है।
@@ -565,8 +561,6 @@ account.enable.ifyouhavemorethanoneway = अगर साइन इन करन
 account.enable.ifyourjournalstoppedwaitingturnconfidential = अगर आपके जर्नल ने इंतज़ार करना बंद कर दिया है, तो सदस्यता लेने के बाद जर्नल से गोपनीय प्रोसेसिंग फिर चालू करें।
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = अगर आपके जर्नल ने इंतज़ार करना बंद कर दिया है, तो सदस्यता लेने के बाद जर्नल से निजी नेटवर्क फिर चालू करें।
-
-account.enable.iunderstandthatpublicrecordthisaddress = मुझे यह समझ में आया है कि इस पते का सार्वजनिक रिकॉर्ड स्थायी है।
 
 account.enable.iunderstandwhatthissendsandthat = मुझे यह समझ में आया है कि इससे क्या भेजा जाता है और मेरा जर्नल भेजने से पहले सेवा सत्यापित करता है।
 
@@ -610,8 +604,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } के पास आ�
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } के पास आपके लिए अभी एक एन्क्रिप्टेड कॉपी है। रीस्टोर के लिए एन्क्रिप्टेड बैकअप चालू होना चाहिए। अगर एन्क्रिप्टेड बैकअप फिर चालू नहीं किया जाता, तो सेवा की अवधि खत्म होने के 30 दिन बाद { $slot-2 } वह कॉपी मिटा देता है। बैकअप फिर चालू होने पर अपने जर्नल में लौटें और रीस्टोर फिर शुरू करें। आपको अपनी रिकवरी कुंजी एक बार फिर डालनी होगी।
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } आपके जर्नल की एक कॉपी रखता है। डिवाइस से बाहर जाने से पहले वह उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है। { $slot-2 } के पास आपकी रिकवरी कुंजी की कोई कॉपी नहीं है। रीस्टोर के लिए दो चीज़ें चाहिए: आपकी रिकवरी कुंजी और सेवा पोर्टल में साइन इन। कुंजी खो जाने पर कोई भी आपका बैकअप रीस्टोर नहीं कर सकता, { $slot-3 } भी नहीं।
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } को आपका जर्नल रीस्टोर करने का अनुरोध मिला। { $slot-2 } के पास आपके लिए एक से ज़्यादा एन्क्रिप्टेड कॉपी हैं। चुनें कि कौन-सी रीस्टोर करनी है।
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } को आपका जर्नल रीस्टोर करने का अनुरोध मिला। { $slot-2 } के पास आपके लिए यह एन्क्रिप्टेड कॉपी है:
@@ -623,8 +615,6 @@ account.enable.somethingdidntlookrightwiththat = उस लिंक में �
 account.enable.subscriptionisneeded = सदस्यता चाहिए
 
 account.enable.turnencryptedbackupbackon = एन्क्रिप्टेड बैकअप फिर चालू करें
-
-account.enable.turningthisoffkeepsaddressturningit = इसे बंद करने पर पता बना रहता है। फिर चालू करने पर वही पता इस्तेमाल होता है।
 
 account.enable.turnonconfidentialprocessing = गोपनीय प्रोसेसिंग चालू करें
 
@@ -639,8 +629,6 @@ account.enable.whatanagentgets = एजेंट को क्या मिल�
 account.enable.whatitdoesforyourjournal = यह आपके जर्नल के लिए क्या करता है
 
 account.enable.whatleavesyourdevice = आपके डिवाइस से क्या बाहर जाता है
-
-account.enable.youchoosewhatitmayseeyour = यह आपकी पसंद है कि एजेंट क्या देख सकता है: पूरा जर्नल या सिर्फ़ आपके चुने हुए पहलू। इस कनेक्शन से आपका एजेंट जर्नल में खोज सकता है और उसे पढ़ सकता है। वह वहाँ अपने नोट भी रख सकता है। वह किसी और चीज़ को जोड़, बदल या मिटा नहीं सकता।
 
 account.enable.yourjournalmustverifybeforeitsends = भेजने से पहले आपके जर्नल को सत्यापन करना होता है
 
@@ -807,8 +795,6 @@ account.passkeys.yoursignin = आपका साइन-इन रिकॉर�
 account.portal.accountreplaced = Let's Encrypt खाता बदला गया
 
 account.portal.active = सक्रिय
-
-account.portal.addressispubliconceitsissued = पता जारी होते ही सार्वजनिक हो जाता है। इसे बंद करने, सदस्यता रद्द करने या साइन-इन रिकॉर्ड बंद करने के बाद भी पता हमेशा सार्वजनिक रहता है। उसमें बिना किसी तय क्रम के चुने गए 8 वर्ण हैं और आपकी कोई जानकारी नहीं है।
 
 account.portal.all = सभी
 
@@ -1036,8 +1022,6 @@ account.portal.signin = साइन इन करें
 account.portal.signinkeepit = इसे रखने के लिए साइन इन करें
 
 account.portal.sizedforonejournalwithcomputerand = एक कंप्यूटर और एक फ़ोन वाले एक जर्नल के लिए बनाया गया।
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } इसकी मंज़ूरी दे सकता है क्योंकि यह आपके साइन-इन रिकॉर्ड से जुड़ा है। इसके साथ जर्नल की कोई सामग्री नहीं आती, सिर्फ़ अनुरोध की पहचान करने वाली जानकारी आती है। आपकी दी अनुमति दर्ज होती है।
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } को आपके जर्नल के लिए { $service } चालू करने का अनुरोध मिला। जब तक आप अनुमति नहीं देते, यह बंद रहता है।
 
@@ -1367,8 +1351,6 @@ account.services.keptfornothing = कुछ भी रखा नहीं जा
 
 account.services.keptfornothing2 = कुछ भी रखा नहीं जाता
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = आपके डिवाइस से बाहर जाते हैं। ऑडियो का स्विच चालू होने पर (यह शुरू से चालू होता है), बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग भी जाती हैं। यह उस डिवाइस पर भी लागू है जिसका ऑडियो आपने बंद किया है। उसका ऑडियो फिर चालू करने के दिन से उसकी रिकॉर्डिंग जाने लगती हैं। जर्नल के विश्लेषण ऐप में, गोपनीय प्रोसेसिंग के विकल्प में स्विच कभी भी बंद करने का विकल्प है। फिर बोली आपके डिवाइस पर टेक्स्ट में बदलती है। आपका जर्नल खुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर कभी आवाज़ की पहचान के नमूने या वक्ताओं की प्रोफ़ाइल नहीं बनतीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } खुद चलाता है। इसमें कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
-
 account.services.modelissameeitherwayparakeettdt = दोनों तरीकों में मॉडल वही है: parakeet-tdt-0.6b-v3। यह Parakeet की वही पीढ़ी है जो आपके डिवाइस पर solstone ऐप इस्तेमाल करता है। आपका जर्नल सेवा से मिले मॉडल की पहचान जाँचता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
 
 account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
@@ -1535,10 +1517,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = टेस�
 
 account.services.textandimagesthatgomodelfor = प्रोसेसिंग के लिए मॉडल को जाने वाले टेक्स्ट और तस्वीरें। ऑडियो का स्विच चालू होने पर (यह शुरू से चालू होता है), बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग भी जाती हैं।
 
-account.services.thepublicrecordispermanent = सार्वजनिक रिकॉर्ड स्थायी है
-
-account.services.thepublicrecordispermanent2 = सार्वजनिक रिकॉर्ड स्थायी है
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = रिले ऐसे एन्क्रिप्टेड बाइट आगे भेजता है जिन्हें वह पढ़ नहीं सकता। उसका संचालन { $slot-1 } करता है, पर वह
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ज़ाहिर करने के लिए कोई कुंजी ही नहीं है। यह सेवा की बनावट से तय है, सिर्फ़ वादे से नहीं।
@@ -1548,8 +1526,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ये वे 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = ये सेवाएँ वैकल्पिक हैं। काम आएँ तो चालू करें, जब चाहें बंद करें। इनमें से कुछ भी ज़रूरी नहीं है।
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone ऐप आपके डिवाइस पर चलता है और आपका जर्नल उनमें से एक पर रहता है।
-
-account.services.thetextandimagesthatgotoamodelforprocessing = प्रोसेसिंग के लिए मॉडल को जाने वाले टेक्स्ट और तस्वीरें
 
 account.services.thinkingleaves = विश्लेषण का काम बाहर जाता है
 
@@ -1597,8 +1573,6 @@ account.services.whatsolpbcholdsforyoursign2 = आपके साइन-इन 
 
 account.services.whatyoupayforandwhenit = आपका भुगतान किसके लिए है और उसका नवीनीकरण कब होता है।
 
-account.services.whenconfidentialprocessingison = गोपनीय प्रोसेसिंग चालू होने पर,
-
 account.services.whenconfidentialprocessingisonandaudio = जब गोपनीय प्रोसेसिंग और ऑडियो का स्विच, दोनों चालू हों, तो आपका जर्नल बोली को टेक्स्ट में बदलने के लिए भेजता है। वह अधिकतम 5 मिनट के खंड एक मानक ऑडियो फ़ॉर्मैट में तैयार करता है। सेवा सिर्फ़ उसी फ़ॉर्मैट को स्वीकार करती है और बाकी सभी को अस्वीकार करती है। ऑडियो सिर्फ़ उस चैनल से जाता है जिसे आपके जर्नल ने सत्यापित किया है।
 
 account.services.whereyoumanageit = इसे कहाँ प्रबंधित करें
@@ -1624,8 +1598,6 @@ account.services.yourchoice = आपकी पसंद
 account.services.yourjournaldoeschecking = आपका जर्नल जाँच करता है
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = आपके जर्नल तक पहुँचने के लिए { $slot-1 } की ज़रूरत नहीं है। सिर्फ़ बाइट आगे भेजने वाली टनल अभी काम करती है और बीच में हमारी कोई भूमिका नहीं होती। टनल को किराये पर लेने या अपने नियंत्रण वाले कंप्यूटर पर चलाने का विकल्प है।
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = आपके जर्नल को इंटरनेट पर एक पता मिलता है। एजेंट के अनुरोध एन्क्रिप्ट होकर जर्नल तक जाते हैं और सिर्फ़ वहीं खुलते हैं। बीच का रिले { $slot-1 } चलाता है और उससे गुज़रने वाली सामग्री नहीं पढ़ सकता। { $slot-2 } क्या देख सकता है, उसकी जानकारी यहाँ है:
 
 account.services.yourjournalisencryptedonyourdevice = आपका जर्नल आपके डिवाइस पर उस कुंजी से एन्क्रिप्ट होता है जो सिर्फ़ आपके पास है। कॉपी रखने वाले को सिर्फ़ डेटा का ऐसा ब्लॉब दिखता है जिसे वह पढ़ नहीं सकता।
 

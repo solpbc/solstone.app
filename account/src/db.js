@@ -1605,7 +1605,9 @@ export async function reserveMcpBridgeBinding(db, { accountId, instanceId, label
   ]);
 }
 
-export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false, repositoryGeneration = null, reclaim = null }) {
+export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, nowMs, handoff, allowReplacement = false, repositoryGeneration = null, reclaim = null, serving = true }) {
+  // Turning backup on again without a subscription doesn't move the date the copy is deleted:
+  // only a sign-in that is served starts clean.
   const statement = db.prepare(
     `INSERT INTO spb_bindings (account_id, instance_id, created_at, last_seen_at, token_hash, lapsed_at)
      SELECT ?1, ?2, ?3, ?3, ?4, NULL
@@ -1628,12 +1630,13 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
        AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ?1 AND instance_id = ?2 AND verified_at IS NULL)
        AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1 AND phase IN ('requested','frozen','purging'))
      ON CONFLICT(account_id, instance_id) DO UPDATE SET
-       token_hash = excluded.token_hash, last_seen_at = excluded.last_seen_at, lapsed_at = NULL
+       token_hash = excluded.token_hash, last_seen_at = excluded.last_seen_at,
+       lapsed_at = CASE WHEN ?12 THEN NULL ELSE spb_bindings.lapsed_at END
      WHERE ?11`
   ).bind(
     accountId, instanceId, nowMs, tokenHash, reclaim?.id ?? null, reclaim?.prefix ?? null,
     reclaim?.mailbox ?? null, reclaim?.graceSeconds ?? 0, Math.floor(nowMs / 1000),
-    repositoryGeneration, allowReplacement ? 1 : 0,
+    repositoryGeneration, allowReplacement ? 1 : 0, serving ? 1 : 0,
   );
   const enrollment = db.prepare(
     `INSERT INTO spb_enrollments (account_id, instance_id, first_enrolled_at)

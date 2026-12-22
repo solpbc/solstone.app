@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSmeConsent",
+  "context": "html.js: turnOnCard1. \"It\" is the request named in the heading above.",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 908,
-  "source_revision": "3bad48ab4971f255aefd1582cdfa5e1cb95eed708a4e68a514331a2d16123ea2",
+  "max_length": 261,
+  "source_revision": "80722455bd2c01309bc8f3504ea1ba27f7b7471bfaf7bb3f30463709110182eb",
   "risk": "consent",
   "auto_merge": false
 }

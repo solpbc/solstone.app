@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSpbConsent",
+  "context": "html.js: renderEnableSmeConsent. A link reading \"privacy policy\" and a full stop follow.",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 1216,
-  "source_revision": "78c7b5d69719334850c3e1324416e7f3fad398453f286b33ea91a51f91bb7ccd",
+  "max_length": 1086,
+  "source_revision": "c5c33089d6564fddad77c2b4af30d7e03aa97ee43aaba628f3b21a8197e58fe8",
   "risk": "consent",
   "auto_merge": false,
   "protected_slots": [
@@ -21,11 +21,6 @@
     },
     {
       "name": "slot-2",
-      "kind": "mark-word",
-      "value": "sol pbc"
-    },
-    {
-      "name": "slot-3",
       "kind": "mark-word",
       "value": "sol pbc"
     }

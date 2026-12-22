@@ -1,6 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import worker from '../src/index.js';
-import { smePermanenceParts } from '../src/html.js';
 import { makeTestEnv, resetDb, rowCount, seedAccount, seedEntitlement, seedSession, stripScripts } from './helpers.js';
 
 describe('service landing pages', () => {
@@ -37,10 +36,7 @@ describe('service landing pages', () => {
     expect(response.status).toBe(200);
     expect(body).toContain('<h1>solstone.me</h1>');
     expect(body).toContain('an address on the internet for your journal, so an agent you already use can read from it');
-    expect(body).toContain('the public record is permanent');
-    for (const part of smePermanenceParts()) {
-      expect(body).toContain(part);
-    }
+    expect(body).not.toMatch(/public record/i);
     expect(body).toContain('sign in to enable');
     expect(body).toContain('$5');
     expect(body).not.toMatch(/\$[0-9.]+\s*\/\s*month/);

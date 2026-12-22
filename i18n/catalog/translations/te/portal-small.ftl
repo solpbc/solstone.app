@@ -24,8 +24,6 @@ account.billing.complimentarywhileyoureanapprovedscout = మీకు scout ఆ�
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = మీకు scout ఆమోదం ఉంది కాబట్టి కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఇప్పటికే ఉచితం.
 
-account.billing.confirmyouunderstandbeforecontinuing = కొనసాగించే ముందు మీరు అర్థం చేసుకున్నారని నిర్ధారించండి.
-
 account.billing.freewhileyoureanapprovedscout = మీకు scout ఆమోదం ఉన్నంతకాలం ఉచితం
 
 account.billing.managebilling = బిల్లింగ్ నిర్వహించండి
@@ -282,8 +280,6 @@ account.emails.wesentacodeto = మేము కోడ్ పంపిన చి�
 
 account.emails.yoursignin = మీ సైన్-ఇన్
 
-account.enable.beforeanythingissentyourjournalchecks = ఏదైనా పంపే ముందు మీ జర్నల్ అవతలి వైపు ఉన్న సేవను సరిచూస్తుంది. ఆ తనిఖీ సఫలమైతేనే పంపుతుంది. సేవను ధృవీకరించలేకపోతే ఏదీ పంపదు. లిప్యంతరీకరణ కోసం వేచి ఉన్న రికార్డింగ్‌లను కూడా పంపదు. ఎందుకో solstone యాప్ మీకు చెబుతుంది.
-
 account.enable.confidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆమోదం పొందిన scout సభ్యులకు అందుబాటులో ఉంది. మీ సైన్-ఇన్‌కు ప్రస్తుతం ఆమోదం లేదు కాబట్టి ఇక్కడ ఆన్ చేయడానికి ఏమీ లేదు.
@@ -307,8 +303,6 @@ account.enable.ifyouhavemorethanoneway = సైన్ ఇన్ చేయడా�
 account.enable.ifyourjournalstoppedwaitingturnconfidential = మీ జర్నల్ వేచి ఉండటం ఆపేసి ఉంటే, సబ్‌స్క్రైబ్ చేసిన తర్వాత మీ జర్నల్ నుండి కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను మళ్ళీ ఆన్ చేయండి.
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = మీ జర్నల్ వేచి ఉండటం ఆపేసి ఉంటే, సబ్‌స్క్రైబ్ చేసిన తర్వాత మీ జర్నల్ నుండి ప్రైవేట్ నెట్‌వర్క్‌ను మళ్ళీ ఆన్ చేయండి.
-
-account.enable.iunderstandthatpublicrecordthisaddress = ఈ చిరునామా బహిరంగ రికార్డు శాశ్వతమని నేను అర్థం చేసుకున్నాను.
 
 account.enable.iunderstandwhatthissendsandthat = ఏది పంపబడుతుందో నాకు అర్థమైంది. పంపే ముందు నా జర్నల్ సేవను ధృవీకరిస్తుందని కూడా నాకు తెలుసు.
 
@@ -346,8 +340,6 @@ account.enable.solpbcisntholdinganencrypted = మీ సైన్-ఇన్‌�
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } మీ కోసం ఎన్‌క్రిప్ట్ చేసిన కాపీని ఇంకా ఉంచుతోంది. రీస్టోర్ చేయాలంటే ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్‌లో ఉండాలి. మీరు ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయకపోతే, సేవ ముగిసిన 30 రోజుల తర్వాత { $slot-2 } ఆ కాపీని తొలగిస్తుంది. అది మళ్ళీ ఆన్ అయిన తర్వాత, మీ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్ళీ ప్రారంభించండి. మీరు మీ రికవరీ కీని మరోసారి ఇవ్వాలి.
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } మీ జర్నల్ కాపీని ఉంచుతుంది. అది బయటకు వెళ్ళే ముందు మీ పరికరంపైనే ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి దాన్ని మీరు మాత్రమే చదవగలరు. { $slot-2 } మీ రికవరీ కీ కాపీని ఉంచదు. రీస్టోర్ చేయడానికి రెండు కావాలి: మీ రికవరీ కీ, మరియు సేవల పోర్టల్‌కు సైన్-ఇన్. కీ పోతే మీ బ్యాకప్‌ను ఎవరూ రీస్టోర్ చేయలేరు, { $slot-3 } కూడా కాదు.
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } మీ జర్నల్ కోసం రీస్టోర్ అభ్యర్థనను అందుకుంది. { $slot-2 } మీ కోసం ఒకటి కంటే ఎక్కువ ఎన్‌క్రిప్ట్ చేసిన కాపీలను ఉంచుతోంది. ఏది రీస్టోర్ చేయాలో ఎంచుకోండి.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } మీ జర్నల్ కోసం రీస్టోర్ అభ్యర్థనను అందుకుంది. { $slot-2 } మీ కోసం ఉంచుతున్న ఎన్‌క్రిప్ట్ చేసిన కాపీ ఇది:
@@ -359,8 +351,6 @@ account.enable.somethingdidntlookrightwiththat = ఆ లింక్‌తో �
 account.enable.subscriptionisneeded = ఒక సబ్‌స్క్రిప్షన్ అవసరం
 
 account.enable.turnencryptedbackupbackon = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయండి
-
-account.enable.turningthisoffkeepsaddressturningit = మీరు దీన్ని ఆఫ్ చేసినా చిరునామా అలాగే ఉంటుంది. మళ్ళీ ఆన్ చేసినప్పుడు అదే చిరునామా వాడబడుతుంది.
 
 account.enable.turnonconfidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ చేయండి
 
@@ -375,8 +365,6 @@ account.enable.whatanagentgets = ఏజెంట్ ఏమి పొందుత
 account.enable.whatitdoesforyourjournal = ఇది మీ జర్నల్‌కు ఏమి చేస్తుంది
 
 account.enable.whatleavesyourdevice = మీ పరికరం నుండి బయటకు వెళ్ళేది
-
-account.enable.youchoosewhatitmayseeyour = ఏది చూడవచ్చో మీరు ఎంచుకుంటారు: మీ జర్నల్ మొత్తం లేదా మీరు ఎంచుకున్న ఫాసెట్‌లు మాత్రమే. ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌లో వెతకగలదు, దాన్ని చదవగలదు, అక్కడ తన సొంత గమనికలను ఉంచగలదు. మరేదైనా జోడించడం, మార్చడం లేదా తొలగించడం ఏజెంట్‌కు సాధ్యం కాదు.
 
 account.enable.yourjournalmustverifybeforeitsends = పంపే ముందు మీ జర్నల్ తప్పక ధృవీకరించాలి
 
@@ -543,8 +531,6 @@ account.passkeys.yoursignin = మీ సైన్-ఇన్
 account.portal.accountreplaced = Let's Encrypt ఖాతా భర్తీ అయింది
 
 account.portal.active = యాక్టివ్
-
-account.portal.addressispubliconceitsissued = చిరునామా జారీ అయినప్పటి నుంచి శాశ్వతంగా బహిరంగంగానే ఉంటుంది. మీరు సేవను ఆఫ్ చేసినా, సబ్‌స్క్రిప్షన్‌ను రద్దు చేసినా, మీ సైన్-ఇన్‌ను మూసివేసినా అది బహిరంగంగానే ఉంటుంది. చిరునామాలో యాదృచ్ఛికంగా ఎంచుకున్న ఎనిమిది అక్షరాలు ఉంటాయి. అందులో మీది ఏదీ ఉండదు.
 
 account.portal.all = మొత్తం
 
@@ -772,8 +758,6 @@ account.portal.signin = సైన్ ఇన్ చేయండి
 account.portal.signinkeepit = దీన్ని ఉంచడానికి సైన్ ఇన్ చేయండి
 
 account.portal.sizedforonejournalwithcomputerand = కంప్యూటర్ మరియు ఫోన్‌తో ఉన్న ఒక జర్నల్‌కు సరిపోయేలా.
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } దీన్ని ఆమోదించగలదు, ఎందుకంటే ఇది మీ సైన్-ఇన్‌కు ముడిపడి ఉంది. దీనితో జర్నల్ కంటెంట్ రాదు, అభ్యర్థనను గుర్తించేది మాత్రమే వస్తుంది, మరియు మీరు దీన్ని అనుమతించడం నమోదు అవుతుంది.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } మీ జర్నల్ కోసం { $service } ఆన్ చేయమని అభ్యర్థన అందుకుంది. మీరు అనుమతించే వరకు అది ఆఫ్‌లోనే ఉంటుంది.
 
@@ -1023,8 +1007,6 @@ account.services.keptfornothing = ఏదీ నిల్వ చేయరు
 
 account.services.keptfornothing2 = ఏదీ నిల్వ చేయరు
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = మీ పరికరం నుంచి బయటకు వెళ్తాయి. డిఫాల్ట్‌గా ఆడియో స్విచ్ ఆన్‌లో ఉంటుంది. అది ఆన్‌లో ఉన్నప్పుడు ట్రాన్స్‌క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా బయటకు వెళ్తాయి. మీరు ఆడియోను ఆఫ్ చేసిన పరికరానికీ ఇది వర్తిస్తుంది: ఆ పరికరంలో ఆడియోను మళ్లీ ఆన్ చేసిన రోజు నుంచే దాని రికార్డింగ్‌లు వెళ్లడం మొదలవుతుంది. మీ జర్నల్‌లోని ఆలోచన యాప్‌లో కాన్ఫిడెన్షియల్ లేన్‌కి వెళ్లి స్విచ్‌ను ఎప్పుడైనా ఆఫ్ చేయండి. అప్పుడు మాటలు మీ పరికరంలోనే టెక్స్ట్‌గా మారతాయి. మీ జర్నల్ మాత్రం అది నడిచే పరికరాన్ని ఎప్పుడూ వదలదు. సేవలో వాయిస్‌ప్రింట్‌లు, స్పీకర్ ప్రొఫైల్‌లు ఎప్పుడూ తయారు కావు. { $slot-1 } స్వయంగా నడిపే మోడల్‌లో ప్రాసెసింగ్ జరుగుతుంది. మూడో పక్ష AI ప్రొవైడర్ ప్రమేయం లేదు: కంటెంట్ ఏదీ నిల్వ చేయరు, దాన్ని మనుషులెవరూ సమీక్షించరు, శిక్షణకు ఏదీ వాడరు.
-
 account.services.modelissameeitherwayparakeettdt = మోడల్ రెండు విధాలా ఒకటే: parakeet-tdt-0.6b-v3, solstone యాప్ మీ పరికరంపై వాడే అదే parakeet తరం. మీ జర్నల్ అందించే మోడల్ గుర్తింపును సరిచూస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } స్వయంగా నడిపే మోడల్. మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేదు.
@@ -1191,10 +1173,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = టెస�
 
 account.services.textandimagesthatgomodelfor = ప్రాసెసింగ్ కోసం మోడల్‌కు వెళ్లే వచనం, చిత్రాలు. ఆడియో స్విచ్ ఆన్‌లో ఉన్నప్పుడు (అది డిఫాల్ట్), ట్రాన్‌స్క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా వెళ్తాయి.
 
-account.services.thepublicrecordispermanent = పబ్లిక్ రికార్డ్ శాశ్వతంగా ఉంటుంది
-
-account.services.thepublicrecordispermanent2 = పబ్లిక్ రికార్డ్ శాశ్వతంగా ఉంటుంది
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను పంపిస్తుంది. వాటిని రిలే చదవడం సాధ్యం కాదు. { $slot-1 } దాన్ని నడుపుతుంది కానీ
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } బయటపెట్టడానికి కీ లేదు. వ్యవస్థను అలానే రూపొందించారు, ఇది కేవలం వాగ్దానం కాదు.
@@ -1204,8 +1182,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ఇవి { $s
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = ఈ సేవలు ఐచ్ఛికం. అవి పనికొస్తే వాటిని ఆన్ చేయండి, కావాలనుకున్నప్పుడు ఆఫ్ చేయండి. ఇక్కడిది ఏదీ తప్పనిసరి కాదు.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone యాప్ మీ పరికరాలపై నడుస్తుంది, మీ జర్నల్ వాటిలో ఒకదానిపై ఉంటుంది.
-
-account.services.thetextandimagesthatgotoamodelforprocessing = ప్రాసెసింగ్ కోసం మోడల్‌కు వెళ్లే వచనం, చిత్రాలు
 
 account.services.thinkingleaves = ఆలోచన పరికరం బయట జరుగుతుంది
 
@@ -1253,8 +1229,6 @@ account.services.whatsolpbcholdsforyoursign2 = మీ సైన్-ఇన్ క
 
 account.services.whatyoupayforandwhenit = మీరు దేనికి చెల్లిస్తున్నారో, అది ఎప్పుడు రెన్యూ అవుతుందో.
 
-account.services.whenconfidentialprocessingison = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్‌లో ఉన్నప్పుడు,
-
 account.services.whenconfidentialprocessingisonandaudio = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్, ఆడియో స్విచ్ రెండూ ఆన్‌లో ఉంటే, మీ జర్నల్ ట్రాన్స్‌క్రిప్షన్ కోసం మాటలను పంపుతుంది. ఒక్కో సెగ్మెంట్ ఐదు నిమిషాల వరకు ఉంటుంది. మీ జర్నల్ వాటిని ఒకే ప్రామాణిక ఆడియో ఫార్మాట్‌లో సిద్ధం చేస్తుంది. సేవ ఆ ఫార్మాట్‌ను మాత్రమే అంగీకరిస్తుంది, మిగతావన్నీ తిరస్కరిస్తుంది. మీ జర్నల్ ధృవీకరించిన ఛానెల్ ద్వారానే ఆ ఆడియో వెళ్తుంది.
 
 account.services.whereyoumanageit = మీరు దీన్ని నిర్వహించే చోటు
@@ -1280,8 +1254,6 @@ account.services.yourchoice = మీ ఎంపిక
 account.services.yourjournaldoeschecking = మీ జర్నల్ సరిచూస్తుంది
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = మీ జర్నల్ చేరుకోగలిగేందుకు { $slot-1 } అవసరం లేదు. బైట్లను మాత్రమే దాటించే టన్నెల్ ఈరోజే పని చేస్తుంది, మార్గంలో మాది ఏమీ లేకుండా, మీరు ఒకటి అద్దెకు తీసుకున్నా లేదా మీరు నియంత్రించే యంత్రంలో మీ సొంతది నడిపినా.
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = మీ జర్నల్‌కు ఇంటర్నెట్‌లో ఒక చిరునామా వస్తుంది. ఏజెంట్ అభ్యర్థనలు ఎన్‌క్రిప్ట్ అయి మీ జర్నల్‌కు చేరతాయి. వాటిని అక్కడ మాత్రమే తెరుస్తారు. మధ్యలో { $slot-1 } రిలేను నడుపుతుంది. దాని ద్వారా వెళ్లే సమాచారాన్ని రిలే చదవడం సాధ్యం కాదు. { $slot-2 } ఏమి చూడగలదో తెలుసుకోవడానికి ఈ లింక్ చూడండి:
 
 account.services.yourjournalisencryptedonyourdevice = మీ జర్నల్ మీ పరికరంలో, మీరు మాత్రమే ఉంచే కీతో ఎన్‌క్రిప్ట్ అయి ఉంది. కాపీని నిల్వ చేసేవారు ఎప్పుడూ చదవలేని బ్లాబ్‌ను మాత్రమే చూస్తారు.
 

@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = gratuit tant que ton ac
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = tu bénéficies déjà du traitement confidentiel gratuit grâce à ton accès scout approuvé.
 
-account.billing.confirmyouunderstandbeforecontinuing = confirme que tu as compris avant de continuer.
-
 account.billing.freewhileyoureanapprovedscout = gratuit tant que ton accès scout est approuvé
 
 account.billing.managebilling = gérer la facturation
@@ -542,8 +540,6 @@ account.emails.wesentacodeto = nous avons envoyé un code à
 
 account.emails.yoursignin = ta connexion
 
-account.enable.beforeanythingissentyourjournalchecks = avant tout envoi, ton journal vérifie le service à l’autre bout et n’envoie que si cette vérification réussit. s’il ne peut pas vérifier, rien n’est envoyé, y compris les enregistrements en attente de transcription. l’app solstone t’en indique la raison.
-
 account.enable.confidentialprocessing = traitement confidentiel
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = le traitement confidentiel est accessible aux scouts approuvés. ta connexion n’est pas approuvée pour le moment, tu n’as donc rien à activer ici.
@@ -567,8 +563,6 @@ account.enable.ifyouhavemorethanoneway = si tu as plusieurs façons de te connec
 account.enable.ifyourjournalstoppedwaitingturnconfidential = si ton journal a cessé d’attendre, réactive le traitement confidentiel depuis ton journal après avoir souscrit ton abonnement.
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = si ton journal a cessé d’attendre, réactive le réseau privé depuis ton journal après avoir souscrit ton abonnement.
-
-account.enable.iunderstandthatpublicrecordthisaddress = je comprends que la trace publique de cette adresse est permanente.
 
 account.enable.iunderstandwhatthissendsandthat = je comprends ce qui est envoyé et que mon journal vérifie le service avant l’envoi.
 
@@ -612,8 +606,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } ne détient aucune cop
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } détient encore une copie chiffrée pour toi. la sauvegarde chiffrée doit être active pour la restauration. { $slot-2 } supprime cette copie 30 jours après la fin de l’abonnement, à moins que tu ne réactives la sauvegarde chiffrée. une fois réactivée, retourne dans ton journal et relance la restauration. tu saisiras de nouveau ta clé de récupération.
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } conserve une copie de ton journal, chiffrée sur ton appareil avant l’envoi. tu es la seule personne à pouvoir la lire. { $slot-2 } ne détient aucune copie de ta clé de récupération. la restauration exige deux choses : ta clé de récupération et une connexion au portail des services. si tu perds la clé, personne ne peut restaurer ta sauvegarde, pas même { $slot-3 }.
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } a reçu une demande de restauration pour ton journal. { $slot-2 } détient plusieurs copies chiffrées pour toi. choisis celle à restaurer.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } a reçu une demande de restauration pour ton journal. voici la copie chiffrée que { $slot-2 } détient pour toi :
@@ -625,8 +617,6 @@ account.enable.somethingdidntlookrightwiththat = ce lien semble incorrect.
 account.enable.subscriptionisneeded = un abonnement est nécessaire
 
 account.enable.turnencryptedbackupbackon = réactiver la sauvegarde chiffrée
-
-account.enable.turningthisoffkeepsaddressturningit = si tu désactives le service, tu conserves l’adresse. si tu le réactives, il utilise la même adresse.
 
 account.enable.turnonconfidentialprocessing = activer le traitement confidentiel
 
@@ -641,8 +631,6 @@ account.enable.whatanagentgets = ce qu’un agent obtient
 account.enable.whatitdoesforyourjournal = ce que le service fait pour ton journal
 
 account.enable.whatleavesyourdevice = ce qui quitte ton appareil
-
-account.enable.youchoosewhatitmayseeyour = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
 
 account.enable.yourjournalmustverifybeforeitsends = ton journal doit vérifier avant d’envoyer
 
@@ -809,8 +797,6 @@ account.passkeys.yoursignin = ta connexion
 account.portal.accountreplaced = compte Let’s Encrypt remplacé
 
 account.portal.active = active
-
-account.portal.addressispubliconceitsissued = l’adresse devient publique dès son attribution et le reste définitivement, même si tu désactives le service, résilies ton abonnement ou fermes ta connexion. elle comporte huit caractères aléatoires et aucune de tes informations.
 
 account.portal.all = les
 
@@ -1041,8 +1027,6 @@ account.portal.signin = se connecter
 account.portal.signinkeepit = se connecter pour la conserver
 
 account.portal.sizedforonejournalwithcomputerand = prévu pour un journal avec un ordinateur et un téléphone.
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } peut approuver la demande parce qu’elle est liée à ta connexion. elle n’est accompagnée d’aucun contenu de ton journal, seulement de quoi identifier la demande. ton autorisation est consignée.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } a reçu une demande d’activation du service { $service } pour ton journal. il reste désactivé jusqu’à ce que tu l’autorises.
 
@@ -1372,8 +1356,6 @@ account.services.keptfornothing = rien de conservé
 
 account.services.keptfornothing2 = rien de conservé
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = quittent ton appareil. quand le réglage audio est activé (par défaut), tes enregistrements audio à transcrire partent aussi. cela vaut même pour un appareil dont tu as désactivé l’audio : ses enregistrements commencent à partir le jour où tu réactives l’audio. désactive ce réglage à tout moment dans l’app de réflexion du journal, dans la section du traitement confidentiel. la parole est alors transcrite sur ton appareil. ton journal lui-même ne quitte jamais l’appareil où il fonctionne. aucune empreinte vocale ni aucun profil de locuteur ne sont créés sur le service. ce contenu est traité par un modèle que { $slot-1 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé, personne ne l’examine et rien ne sert à l’entraînement.
-
 account.services.modelissameeitherwayparakeettdt = dans les deux cas, le modèle est le même : parakeet-tdt-0.6b-v3, la même génération de parakeet que celle que l’app solstone utilise sur ton appareil. ton journal vérifie l’identité du modèle servi. il n’y a pas de formule premium : rien n’est retenu pour le service.
 
 account.services.modelsolpbcrunsitselfnothird = un modèle que { $slot-1 } exploite directement. aucun fournisseur d’IA tiers n’est sur le trajet.
@@ -1540,10 +1522,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = le program
 
 account.services.textandimagesthatgomodelfor = le texte et les images envoyés à un modèle pour être traités. quand le réglage audio est activé (par défaut), tes enregistrements audio à transcrire partent aussi.
 
-account.services.thepublicrecordispermanent = la trace publique est permanente
-
-account.services.thepublicrecordispermanent2 = la trace publique est permanente
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = le relais laisse passer des octets chiffrés qu’il ne peut pas lire. { $slot-1 } l’exploite, mais
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } il n’y a aucune clé à révéler, par conception et non par promesse.
@@ -1553,8 +1531,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = voici les serv
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = ces services sont facultatifs. active-les quand ils t’aident et désactive-les quand tu veux. aucun n’est nécessaire.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = l’app solstone fonctionne sur tes appareils, et ton journal se trouve sur l’un d’eux.
-
-account.services.thetextandimagesthatgotoamodelforprocessing = le texte et les images envoyés à un modèle pour être traités
 
 account.services.thinkingleaves = la réflexion quitte l’appareil
 
@@ -1602,8 +1578,6 @@ account.services.whatsolpbcholdsforyoursign2 = ce que { $slot-1 } détient pour 
 
 account.services.whatyoupayforandwhenit = ce que tu paies, et quand cela se renouvelle.
 
-account.services.whenconfidentialprocessingison = quand le traitement confidentiel est activé,
-
 account.services.whenconfidentialprocessingisonandaudio = quand le traitement confidentiel et le réglage audio sont activés, ton journal envoie la parole à transcrire. il prépare chaque segment, d’une durée maximale de cinq minutes, dans un seul format audio standard. le service accepte exactement ce format et refuse tous les autres. l’audio ne transite que par le canal que ton journal a vérifié.
 
 account.services.whereyoumanageit = où gérer le service
@@ -1629,8 +1603,6 @@ account.services.yourchoice = ton choix
 account.services.yourjournaldoeschecking = ton journal effectue la vérification
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = ton journal n’a pas besoin de { $slot-1 } pour être joignable. un tunnel qui ne fait que laisser passer les octets fonctionne aujourd’hui, sans rien de nous sur le trajet, que tu le loues ou que tu fasses tourner le tien sur une machine que tu contrôles.
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = ton journal reçoit une adresse sur internet. les requêtes d’un agent sont chiffrées jusqu’à ton journal et ne sont ouvertes que là. { $slot-1 } exploite le relais entre les deux et ne peut pas lire ce qui y passe. ce que { $slot-2 } peut voir est indiqué dans la
 
 account.services.yourjournalisencryptedonyourdevice = ton journal est chiffré sur ton appareil avec une clé que personne d’autre que toi ne détient. qui stocke la copie ne voit jamais qu’un bloc illisible.
 

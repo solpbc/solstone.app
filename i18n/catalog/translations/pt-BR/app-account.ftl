@@ -254,8 +254,6 @@ account.billing.complimentarywhileyoureanapprovedscout = cortesia enquanto o sco
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = o processamento confidencial já é cortesia para você como scout aprovado.
 
-account.billing.confirmyouunderstandbeforecontinuing = confirme que você entende antes de continuar.
-
 account.billing.currentperiodends = data de fim do período de faturamento: { $date }
 
 account.billing.freewhileyoureanapprovedscout = grátis enquanto o scout estiver aprovado
@@ -564,8 +562,6 @@ account.emails.yoursignin = seu acesso
 
 account.enable.alreadyusedorconflict = esse pedido já foi usado ou entra em conflito com uma conexão que já existe.
 
-account.enable.beforeanythingissentyourjournalchecks = antes de qualquer coisa ser enviada, o seu diário verifica o serviço do outro lado e só envia se essa verificação passar. se não conseguir verificar, nada é enviado, inclusive gravações que esperam transcrição, e o app solstone diz o motivo.
-
 account.enable.confidentialprocessing = processamento confidencial
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = o processamento confidencial está disponível para scouts aprovados. o seu acesso não está aprovado agora, então não há nada para ativar aqui.
@@ -591,8 +587,6 @@ account.enable.ifyouhavemorethanoneway = se você tem mais de um jeito de entrar
 account.enable.ifyourjournalstoppedwaitingturnconfidential = se o seu diário parou de esperar, ative o processamento confidencial de novo a partir do seu diário depois de assinar.
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = se o seu diário parou de esperar, ative a rede privada de novo a partir do seu diário depois de assinar.
-
-account.enable.iunderstandthatpublicrecordthisaddress = entendo que o registro público deste endereço é permanente.
 
 account.enable.iunderstandwhatthissendsandthat = entendo o que isto envia, e que o meu diário verifica o serviço antes de enviar.
 
@@ -650,8 +644,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } não está guardando u
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ainda está guardando uma cópia criptografada para você. a restauração precisa do backup criptografado ativado. { $slot-2 } exclui essa cópia 30 dias depois que a cobertura termina, a menos que você ative o backup criptografado de novo. quando ele estiver ativo de novo, volte ao seu diário e comece a restauração outra vez. você vai digitar a sua chave de recuperação mais uma vez.
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } guarda uma cópia do seu diário, criptografada no seu dispositivo antes de sair, para só você poder lê-la. { $slot-2 } não guarda cópia da sua chave de recuperação. restaurar exige duas coisas: a sua chave de recuperação e entrar no portal de serviços. se você perder a chave, ninguém consegue restaurar o seu backup, nem { $slot-3 }.
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } recebeu um pedido de restauração do seu diário. { $slot-2 } está guardando mais de uma cópia criptografada para você. escolha qual restaurar.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recebeu um pedido de restauração do seu diário. esta é a cópia criptografada que { $slot-2 } está guardando para você:
@@ -674,8 +666,6 @@ account.enable.subscriptionisneeded = é preciso uma assinatura
 
 account.enable.turnencryptedbackupbackon = ativar o backup criptografado de novo
 
-account.enable.turningthisoffkeepsaddressturningit = desativar isto mantém o endereço. ativar de novo usa o mesmo.
-
 account.enable.turnonconfidentialprocessing = ativar o processamento confidencial
 
 account.enable.turnonencryptedbackup = ativar o backup criptografado
@@ -689,8 +679,6 @@ account.enable.whatanagentgets = o que um agente recebe
 account.enable.whatitdoesforyourjournal = o que faz pelo seu diário
 
 account.enable.whatleavesyourdevice = o que sai do seu dispositivo
-
-account.enable.youchoosewhatitmayseeyour = você escolhe o que ele pode ver: o seu diário inteiro, ou só as facetas que você escolher. por esta conexão, o seu agente pode buscar e ler o seu diário e guardar notas próprias nele. ele não pode adicionar, alterar nem excluir mais nada.
 
 account.enable.yourjournalmustverifybeforeitsends = o seu diário precisa verificar antes de enviar
 
@@ -863,8 +851,6 @@ account.portal.actioninprogresswait = esta ação ainda está em andamento. tent
 account.portal.actioninprogresswait1second = esta ação ainda está em andamento. tente novamente em { $seconds } segundo.
 
 account.portal.active = ativo
-
-account.portal.addressispubliconceitsissued = o endereço é público depois de emitido e permanece público de vez, mesmo depois que você desativa isto, cancela ou fecha o seu acesso. são oito caracteres aleatórios, sem nada seu neles.
 
 account.portal.all = todos os
 
@@ -1103,8 +1089,6 @@ account.portal.signin = entrar
 account.portal.signinkeepit = entrar para mantê-lo
 
 account.portal.sizedforonejournalwithcomputerand = feito para um diário, com um computador e um celular.
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } pode aprovar porque está ligado ao seu acesso. nenhum conteúdo do diário vem junto, só o que identifica o pedido, e o seu aceite fica registrado.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recebeu um pedido para ativar { $service } para o seu diário. fica desativado até você permitir.
 
@@ -1442,8 +1426,6 @@ account.services.keptfornothing = mantido sem custo
 
 account.services.keptfornothing2 = mantido sem custo
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = saem do seu dispositivo. quando o interruptor de áudio está ativado (é o padrão), as suas gravações de áudio para transcrição também saem. isso vale até para um dispositivo cujo áudio você desativou: as gravações dele começam a sair no dia em que você ativar o áudio de novo. desative o interruptor a qualquer momento no app de pensamento do diário, na faixa confidencial, e a fala vira texto no seu dispositivo. o seu diário em si nunca sai do dispositivo em que ele roda. impressões de voz e perfis de falante nunca são criados no serviço. o processamento é feito num modelo que { $slot-1 } opera por conta própria, sem provedor de IA de terceiros no caminho: nenhum conteúdo é retido, nenhuma pessoa revisa, nada é usado para treinar.
-
 account.services.modelissameeitherwayparakeettdt = o modelo é o mesmo nos dois casos: parakeet-tdt-0.6b-v3, a mesma geração parakeet que o app solstone usa no seu dispositivo. o seu diário verifica a identidade do modelo servido. não há um plano premium: nada fica reservado para o serviço.
 
 account.services.modelsolpbcrunsitselfnothird = um modelo que { $slot-1 } opera por conta própria. nenhum provedor de IA de terceiros está no caminho.
@@ -1626,10 +1608,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = o programa
 
 account.services.textandimagesthatgomodelfor = o texto e as imagens que vão a um modelo para processamento. quando o interruptor de áudio está ativado (é o padrão), as suas gravações de áudio para transcrição também vão.
 
-account.services.thepublicrecordispermanent = o registro público é permanente
-
-account.services.thepublicrecordispermanent2 = o registro público é permanente
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = o retransmissor repassa bytes criptografados que não consegue ler. { $slot-1 } o opera, mas
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } não há chave para revelar, por desenho, não por promessa.
@@ -1639,8 +1617,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas são as 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = estes serviços são opcionais. ative quando ajudam, desative quando quiser. nada aqui é obrigatório.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = o app solstone roda nos seus dispositivos, e o seu diário fica em um deles.
-
-account.services.thetextandimagesthatgotoamodelforprocessing = o texto e as imagens que vão a um modelo para processamento
 
 account.services.thinkingleaves = o pensamento sai
 
@@ -1690,8 +1666,6 @@ account.services.whatsolpbcholdsforyoursign2 = o que { $slot-1 } guarda para o s
 
 account.services.whatyoupayforandwhenit = o que você paga, e quando renova.
 
-account.services.whenconfidentialprocessingison = quando o processamento confidencial está ativado,
-
 account.services.whenconfidentialprocessingisonandaudio = quando o processamento confidencial está ativado e o interruptor de áudio está ativado, o seu diário envia fala para transcrição: trechos de até cinco minutos cada, preparados pelo seu diário num formato de áudio padrão. o serviço aceita exatamente esse formato e recusa qualquer outro. a fala segue só pelo canal que o seu diário verificou.
 
 account.services.whereyoumanageit = onde você gerencia
@@ -1717,8 +1691,6 @@ account.services.yourchoice = a sua escolha
 account.services.yourjournaldoeschecking = o seu diário faz a verificação
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = o seu diário não precisa de { $slot-1 } para ser alcançado. um túnel que só deixa os bytes passarem já funciona hoje, sem nada nosso no caminho, seja alugado ou operado por você numa máquina que você controla.
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = o seu diário ganha um endereço na internet. os pedidos de um agente viajam criptografados até o seu diário e só são abertos lá. { $slot-1 } opera o retransmissor no meio e não consegue ler o que passa por ele. o que { $slot-2 } pode ver está na
 
 account.services.yourjournalisencryptedonyourdevice = o seu diário é criptografado no seu dispositivo com uma chave que só você tem. quem guarda a cópia só vê um bloco ilegível.
 

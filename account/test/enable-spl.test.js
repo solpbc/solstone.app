@@ -81,7 +81,8 @@ describe('/enable/spl', () => {
     expect(response.status).toBe(200);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
     expect(body).toContain('sol pbc received a request to turn on private network for your journal. it stays off until you allow it.');
-    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. no journal content comes with it, only what identifies the request, and your allowing it is recorded.");
+    expect(body).toContain('no journal content comes with it, only what identifies the request.');
+    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. your allowing it is recorded.");
     expect(body).toContain("sol pbc runs a relay so your journal stays reachable when it's away from your own network.");
     expect(body).not.toContain('taken in alongside you');
     expect(body).toContain('name="csrf" value=');

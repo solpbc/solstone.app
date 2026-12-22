@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = 在你是获准的 scou
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = 作为获准的 scout，confidential processing 已经无偿提供给你。
 
-account.billing.confirmyouunderstandbeforecontinuing = 继续之前，确认你已经理解。
-
 account.billing.freewhileyoureanapprovedscout = 在你是获准的 scout 期间免费
 
 account.billing.managebilling = 管理账单
@@ -538,8 +536,6 @@ account.emails.wesentacodeto = 我们已把验证码发到
 
 account.emails.yoursignin = 你的这项登录
 
-account.enable.beforeanythingissentyourjournalchecks = 发送任何内容前，你的 journal 会先验证另一端的服务，验证通过才发送。若无法验证，任何内容都不会发送，包括等待转写的录音。solstone 应用会说明原因。
-
 account.enable.confidentialprocessing = confidential processing
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = confidential processing 向获准的 scout 提供。你的这项登录尚未获准，因此无法在这里打开此服务。
@@ -563,8 +559,6 @@ account.enable.ifyouhavemorethanoneway = 如果你有多种登录方式，先退
 account.enable.ifyourjournalstoppedwaitingturnconfidential = 如果你的 journal 已经不再等待，订阅之后从 journal 里再次打开 confidential processing。
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = 如果你的 journal 已经不再等待，订阅之后从 journal 里再次打开专用网络。
-
-account.enable.iunderstandthatpublicrecordthisaddress = 我理解，这个地址的公开记录是永久的。
 
 account.enable.iunderstandwhatthissendsandthat = 我理解这会发送什么，也理解我的 journal 会在发送之前验证这项服务。
 
@@ -608,8 +602,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项�
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保存一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } 保存你的 journal 副本。副本在离开你的设备前就已在设备上加密，只有你能读取。{ $slot-2 } 不保存你的恢复密钥副本。恢复时，需要用恢复密钥，并登录服务门户。如果丢失密钥，任何人都无法恢复备份，{ $slot-3 } 也不能。
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } 收到了恢复你的 journal 的请求。{ $slot-2 } 为你保存了不止一份加密副本。选择要恢复哪一份。
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } 收到了恢复你的 journal 的请求。这是 { $slot-2 } 为你保存的加密副本：
@@ -621,8 +613,6 @@ account.enable.somethingdidntlookrightwiththat = 那个链接看起来不对。
 account.enable.subscriptionisneeded = 需要订阅
 
 account.enable.turnencryptedbackupbackon = 重新打开加密备份
-
-account.enable.turningthisoffkeepsaddressturningit = 关闭这个会保留地址。再次打开时用的是同一个。
 
 account.enable.turnonconfidentialprocessing = 打开 confidential processing
 
@@ -637,8 +627,6 @@ account.enable.whatanagentgets = 智能体能得到什么
 account.enable.whatitdoesforyourjournal = 它为你的 journal 做什么
 
 account.enable.whatleavesyourdevice = 什么会离开你的设备
-
-account.enable.youchoosewhatitmayseeyour = 你可以决定智能体能看到哪些内容：你的整个 journal，或仅限你选定的分面。通过此连接，智能体可以搜索和阅读你的 journal，也能在其中保存自己的笔记。除此之外，它不能添加、更改或删除任何内容。
 
 account.enable.yourjournalmustverifybeforeitsends = 你的 journal 必须在发送之前先验证
 
@@ -805,8 +793,6 @@ account.passkeys.yoursignin = 你的这项登录
 account.portal.accountreplaced = Let's Encrypt 账户已更换
 
 account.portal.active = 有效
-
-account.portal.addressispubliconceitsissued = 地址一经分配就会公开。即使之后关闭服务、取消订阅或关闭你的这项登录，该地址也会一直公开。地址由 8 个随机字符组成，不含你的任何信息。
 
 account.portal.all = 全部
 
@@ -1031,8 +1017,6 @@ account.portal.signin = 登录
 account.portal.signinkeepit = 登录以保留它
 
 account.portal.sizedforonejournalwithcomputerand = 按一个 journal、一台电脑和一台手机来配置。
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } 可以批准此请求，因为请求与你的这项登录关联。请求只附带用于识别它的信息，不包含任何 journal 内容。你授予的许可会有记录。
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } 收到了为你的 journal 打开 { $service } 的请求。在你允许之前，它保持关闭。
 
@@ -1362,8 +1346,6 @@ account.services.keptfornothing = 不保留任何内容
 
 account.services.keptfornothing2 = 不保留任何内容
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = 会离开你的设备。音频开关默认开启，开启时也会发送需要转写的录音。即使某台设备的音频目前已关闭，也会从你重新打开该设备音频的当天开始发送录音。你可以随时在 journal 的思考应用的机密处理选项中关闭这个开关，改在你的设备上将语音转成文字。journal 本身始终留在运行它的设备上。服务不会创建声纹或说话人档案。处理使用 { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商：不保留内容，没有人工审阅，也不用于训练。
-
 account.services.modelissameeitherwayparakeettdt = 两种方式使用同一个模型：parakeet-tdt-0.6b-v3，与设备上的 solstone 应用使用同一代 parakeet。你的 journal 会核验服务所用模型的身份。没有更高级的版本，也没有任何功能留给这项服务独享。
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商。
@@ -1530,10 +1512,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = 测试计�
 
 account.services.textandimagesthatgomodelfor = 送到模型进行处理的文字和图像。当音频开关已开启时（这是默认状态），你用于转写的录音也会送去。
 
-account.services.thepublicrecordispermanent = 公开记录是永久的
-
-account.services.thepublicrecordispermanent2 = 公开记录是永久的
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = 中继传递它读不了的加密字节。{ $slot-1 } 运营它，但
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } 没有可以揭示的密钥，这是设计使然，不是承诺。
@@ -1543,8 +1521,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = 这些是 { $s
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = 这些服务是可选的。有帮助时就打开，想关时随时关闭。这里没有必需的内容。
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone 应用运行在你的设备上，而你的 journal 留在其中一台设备上。
-
-account.services.thetextandimagesthatgotoamodelforprocessing = 送到模型进行处理的文字和图像
 
 account.services.thinkingleaves = 思考会离开
 
@@ -1592,8 +1568,6 @@ account.services.whatsolpbcholdsforyoursign2 = { $slot-1 } 为你的这项登录
 
 account.services.whatyoupayforandwhenit = 你的付费项目及其续订时间。
 
-account.services.whenconfidentialprocessingison = 当 confidential processing 已开启时，
-
 account.services.whenconfidentialprocessingisonandaudio = confidential processing 和音频开关都已开启时，你的 journal 会发送语音以供转写。journal 会将音频整理成统一的标准格式，每段最长 5 分钟。服务只接受这种格式，其他格式一律拒绝。音频只通过你的 journal 已验证的通道发送。
 
 account.services.whereyoumanageit = 你在哪里管理它
@@ -1619,8 +1593,6 @@ account.services.yourchoice = 你的选择
 account.services.yourjournaldoeschecking = 由你的 journal 来检查
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = 无需经过 { $slot-1 }，也能连上你的 journal。现在就可以使用只转发字节的隧道，连接全程无需经过我们。你可以租用这样的隧道，也可以在自己控制的电脑上运行。
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = 你的 journal 会得到一个互联网地址。智能体的请求加密后传到你的 journal，并且只在那里被打开。{ $slot-1 } 运行中间的中继，读不了经过它的内容。{ $slot-2 } 能看到的内容在
 
 account.services.yourjournalisencryptedonyourdevice = 你的 journal 用一把只有你持有的密钥在你的设备上加密。存放这份副本的人看到的始终只是一份读不了的数据块。
 

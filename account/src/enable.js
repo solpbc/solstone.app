@@ -591,7 +591,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const bound = await upsertSpbBinding(env.DB, {
-      accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, reclaim, allowReplacement: proof.kind === 'supplied',
+      accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, reclaim, allowReplacement: proof.kind === 'supplied', serving: entitled,
       handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
     });
     if (!bound) {
@@ -1350,8 +1350,8 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
     return smeError(403);
   }
 
-  // The consent is enforced here, not by the form: no acknowledgement, no binding.
-  if (form.get('data_ack')?.toString() !== 'yes') return smeError(400);
+  // The shared variant's acknowledgement is enforced here, not by the form: without it, no binding.
+  if (env.PDS_ENABLED === 'true' && form.get('data_ack')?.toString() !== 'yes') return smeError(400);
 
   const allowed = await serviceEnableProofAllows(env, {
     service: 'sme',

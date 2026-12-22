@@ -38,7 +38,6 @@ import {
   renderServicesTerms,
   renderWithdrawal,
   smeJournalUpdateNotice,
-  smePermanenceParts,
   sppNeverPay,
   verifyError,
 } from '../src/html.js';
@@ -697,7 +696,6 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     const run = (locale) => withRequestLocale({ locale, explicitSlug: null, url: new URL(`${ORIGIN}/`), method: 'GET' }, () => ({
       billing: billingServices().map((s) => s.name),
       verify: verifyError(),
-      smePerm: smePermanenceParts(),
       smeUpd: smeJournalUpdateNotice(),
       sppNever: sppNeverPay(),
       closeLine: closeTimingLine(),
@@ -730,7 +728,6 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     expect(de.inventory[0].description).not.toBe(en.inventory[0].description);
     expect(de.billing).not.toEqual(en.billing);
     expect(de.verify).not.toBe(en.verify);
-    expect(de.smePerm).not.toEqual(en.smePerm);
     expect(de.smeUpd).not.toBe(en.smeUpd);
     expect(de.sppNever).not.toBe(en.sppNever);
     expect(de.closeLine).not.toBe(en.closeLine);

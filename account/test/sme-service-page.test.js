@@ -1,6 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
-import { smePermanenceParts } from '../src/html.js';
 import {
   installStripeFetchMock,
   makeTestEnv,
@@ -50,7 +49,7 @@ describe('the solstone.me service page and its catalog row', () => {
       expect(response.headers.get('Location')).toBe('/');
     });
 
-    it('shows the permanence disclosure before any way to pay, and sells one annual price', async () => {
+    it('sells one annual price, with no public-record text or box', async () => {
       const testEnv = makeTestEnv();
       const account = await seedAccount({ email: 'buyer@example.com', testEnv });
       const session = await seedSession(account.accountId, { testEnv });
@@ -61,21 +60,14 @@ describe('the solstone.me service page and its catalog row', () => {
       expect(response.status).toBe(200);
       expect(response.headers.get('Cache-Control')).toBe('no-store');
       expect(html).toContain('<h1>solstone.me</h1>');
-      // § 14 promises the permanence is shown before any subscription is taken.
-      const parts = smePermanenceParts();
-      const disclosure = html.indexOf(parts[0]);
-      for (const part of parts) expect(html).toContain(part);
       const checkout = html.indexOf('action="/services/solstone-me/checkout"');
-      expect(disclosure).toBeGreaterThan(-1);
-      expect(checkout).toBeGreaterThan(disclosure);
+      expect(checkout).toBeGreaterThan(-1);
+      expect(html).not.toMatch(/public record/i);
       // One annual rung. A monthly price would fall below Stripe's minimum charge.
       expect(html).toContain('$5 / year');
       expect(html).toContain('name="plan" value="annual"');
       expect(html.match(/name="plan"/g)).toHaveLength(1);
-      // Nothing is taken until the permanent record is acknowledged; the checkbox is in the pay form.
-      const form = html.slice(checkout, html.indexOf('</form>', checkout));
-      expect(form).toContain('name="data_ack" value="yes" required');
-      expect(form).toContain('i understand that the public record of this address is permanent.');
+      expect(html).not.toContain('name="data_ack"');
       expect(html).not.toMatch(/month/i);
       expect(html).toContain('complimentary for approved scouts');
       // The always-free alternative is stated.
@@ -178,7 +170,6 @@ describe('the solstone.me service page and its catalog row', () => {
         ['?checkout=cancel', 'no charge made.'],
         ['?checkout=invalid', "billing couldn't start. try again."],
         ['?checkout=email', 'billing needs an email address on your sign-in.'],
-        ['?checkout=ack', 'confirm you understand before continuing.'],
         ['?checkout=error', "billing couldn't start. try again."],
         ['?checkout=comped', "you're already covered free as a scout."],
         ['?billing=missing', 'billing management is available once a payment has been made.'],
@@ -204,7 +195,7 @@ describe('the solstone.me service page and its catalog row', () => {
       const response = await worker.fetch(new Request('https://services.solstone.app/services/solstone-me/checkout', {
         method: 'POST',
         headers: { Origin: 'https://services.solstone.app', Cookie: session.cookie, 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({ csrf, plan: 'annual', data_ack: 'yes' }),
+        body: new URLSearchParams({ csrf, plan: 'annual' }),
       }), testEnv);
 
       expect(response.headers.get('Location')).toBe('https://checkout.stripe.test/sme');

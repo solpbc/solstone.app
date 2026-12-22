@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = အတည်ပြု�
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = အတည်ပြုထားသော scout အဖြစ် လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အခမဲ့ ရနေပြီးသား ဖြစ်သည်။
 
-account.billing.confirmyouunderstandbeforecontinuing = နားလည်ကြောင်း အတည်ပြုပြီးမှ ဆက်လုပ်ပါ။
-
 account.billing.freewhileyoureanapprovedscout = အတည်ပြုထားသော scout ဖြစ်နေသရွေ့ အခမဲ့
 
 account.billing.managebilling = ငွေတောင်းခံမှု စီမံ
@@ -538,8 +536,6 @@ account.emails.wesentacodeto = ကုဒ် ပို့လိုက်သည့
 
 account.emails.yoursignin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု
 
-account.enable.beforeanythingissentyourjournalchecks = မည်သည့်အရာမျှ မပို့မီ ဂျာနယ်က တစ်ဖက်ရှိ ဝန်ဆောင်မှုကို စစ်ဆေးပြီး စစ်ဆေးမှု အောင်မြင်မှသာ ပို့သည်။ အတည်ပြုမရလျှင် စာသားပြောင်းရန် စောင့်နေသည့် အသံမှတ်တမ်းများ အပါအဝင် မည်သည့်အရာကိုမျှ မပို့ပါ။ မည်သည့်အတွက်ကြောင့် ဖြစ်သည်ကို solstone အက်ပ်က ရှင်းပြပေးသည်။
-
 account.enable.confidentialprocessing = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အတည်ပြုပြီးသော scout များ သုံးနိုင်သည်။ ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို လောလောဆယ် အတည်မပြုရသေးသဖြင့် ဤနေရာတွင် ဖွင့်စရာ မရှိပါ။
@@ -563,8 +559,6 @@ account.enable.ifyouhavemorethanoneway = လက်မှတ်ထိုးဝင
 account.enable.ifyourjournalstoppedwaitingturnconfidential = ဂျာနယ်က မစောင့်တော့လျှင် စာရင်းသွင်းပြီးမှ ဂျာနယ်ထဲမှ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို ထပ်ဖွင့်ပါ။
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = ဂျာနယ်က မစောင့်တော့လျှင် စာရင်းသွင်းပြီးမှ ဂျာနယ်ထဲမှ သီးသန့်ကွန်ရက်ကို ထပ်ဖွင့်ပါ။
-
-account.enable.iunderstandthatpublicrecordthisaddress = ဤလိပ်စာ၏ အများသုံးမှတ်တမ်းက အမြဲတမ်း ကျန်မည်ကို နားလည်ပါသည်။
 
 account.enable.iunderstandwhatthissendsandthat = ဤလုပ်ဆောင်ချက်က မည်သည်တို့ကို ပို့မည်နှင့် မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို စစ်ဆေးအတည်ပြုမည်ကို နားလည်ပါသည်။
 
@@ -608,8 +602,6 @@ account.enable.solpbcisntholdinganencrypted = ဝင်ရောက်ရန် 
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ထံတွင် သင့်အတွက် ကုဒ်ဝှက်ထားသည့် မိတ္တူတစ်ခု ရှိနေသေးသည်။ ပြန်ယူရန် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ဖွင့်ထားရမည်။ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှုကို ပြန်မဖွင့်ပါက ဝန်ဆောင်မှု ကုန်ဆုံးပြီး ရက် 30 အကြာတွင် { $slot-2 } က ထိုမိတ္တူကို ဖျက်မည်။ ပြန်ဖွင့်ပြီးသည်နှင့် ဂျာနယ်သို့ ပြန်သွားကာ ပြန်ယူခြင်းကို ထပ်စတင်ပါ။ ပြန်ရယူကီးကို နောက်တစ်ကြိမ် ထပ်ထည့်ရမည်။
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } က ဂျာနယ်မိတ္တူတစ်ခုကို သိမ်းထားသည်။ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။ { $slot-2 } ထံတွင် ပြန်ရယူကီး မိတ္တူမရှိပါ။ ပြန်ယူရန် ပြန်ရယူကီးနှင့် ဝန်ဆောင်မှုစာမျက်နှာတွင် လက်မှတ်ထိုးဝင်မှု နှစ်ခုစလုံး လိုသည်။ ကီးပျောက်လျှင် { $slot-3 } အပါအဝင် မည်သူမျှ အရန်မိတ္တူကို ပြန်မယူနိုင်ပါ။
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } က ဂျာနယ် ပြန်ယူရန် တောင်းဆိုချက် ရရှိခဲ့သည်။ { $slot-2 } ထံတွင် ကုဒ်ဝှက်မိတ္တူ တစ်ခုထက်ပို ရှိသည်။ ပြန်ယူမည့် တစ်ခုကို ရွေးပါ။
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } သည် ဂျာနယ် ပြန်ယူရန် တောင်းဆိုချက် ရရှိခဲ့သည်။ ဤသည်မှာ { $slot-2 } ထံတွင် ရှိသည့် ကုဒ်ဝှက်မိတ္တူ ဖြစ်သည်:
@@ -621,8 +613,6 @@ account.enable.somethingdidntlookrightwiththat = ထိုလင့်ခ်တ�
 account.enable.subscriptionisneeded = စာရင်းသွင်းမှု လိုသည်
 
 account.enable.turnencryptedbackupbackon = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ပြန်ဖွင့်
-
-account.enable.turningthisoffkeepsaddressturningit = ပိတ်လိုက်လျှင် လိပ်စာကို ဆက်ထားပေးသည်။ ပြန်ဖွင့်လျှင် ထိုလိပ်စာကိုပင် သုံးသည်။
 
 account.enable.turnonconfidentialprocessing = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု ဖွင့်
 
@@ -637,8 +627,6 @@ account.enable.whatanagentgets = အေးဂျင့် မည်သည်တ�
 account.enable.whatitdoesforyourjournal = ဂျာနယ်အတွက် မည်သည့်အရာ လုပ်ဆောင်ပေးသနည်း
 
 account.enable.whatleavesyourdevice = စက်မှ မည်သည့်အရာ ထွက်သွားသနည်း
-
-account.enable.youchoosewhatitmayseeyour = အေးဂျင့် ကြည့်နိုင်သည်ကို ရွေးပါ။ ဂျာနယ်တစ်ခုလုံး သို့မဟုတ် ရွေးထားသည့် ကဏ္ဍများသာ ဖြစ်နိုင်သည်။ ဤချိတ်ဆက်မှုမှ အေးဂျင့်က ဂျာနယ်ကို ရှာဖွေဖတ်ရှုနိုင်ပြီး ၎င်း၏ မှတ်စုများကို ထိုနေရာတွင် သိမ်းထားနိုင်သည်။ အခြားအရာများကို ထည့်၊ ပြောင်း၊ ဖျက်၍ မရပါ။
 
 account.enable.yourjournalmustverifybeforeitsends = မပို့မီ ဂျာနယ်က စစ်ဆေးအတည်ပြုရမည်
 
@@ -805,8 +793,6 @@ account.passkeys.yoursignin = ဝင်ရောက်ရန် မှတ်ပ�
 account.portal.accountreplaced = Let's Encrypt အကောင့်ကို အစားထိုးပြီး
 
 account.portal.active = အသက်ဝင်နေသည်
-
-account.portal.addressispubliconceitsissued = လိပ်စာကို ထုတ်ပေးသည်နှင့် အများမြင်နိုင်ပြီး ပိတ်လိုက်ခြင်း၊ စာရင်းသွင်းမှု ပယ်ဖျက်ခြင်း သို့မဟုတ် ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု ပိတ်လိုက်ခြင်းနောက်တွင်ပါ အမြဲတမ်း အများမြင်နိုင်မည်။ ကျပန်း အက္ခရာ 8 လုံး ဖြစ်ပြီး ပိုင်ရှင်နှင့် သက်ဆိုင်သည့် အချက် မပါဝင်ပါ။
 
 account.portal.all = စုစုပေါင်း
 
@@ -1031,8 +1017,6 @@ account.portal.signin = လက်မှတ်ထိုးဝင်
 account.portal.signinkeepit = ဆက်ထားရန် လက်မှတ်ထိုးဝင်
 
 account.portal.sizedforonejournalwithcomputerand = ကွန်ပျူတာတစ်လုံးနှင့် ဖုန်းတစ်လုံးရှိသည့် ဂျာနယ်တစ်ခုအတွက် ချိန်ထားသည်။
-
-account.portal.solpbccanapproveitbecauseit = တောင်းဆိုချက်ကို ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုနှင့် တွဲထားသည့်အတွက် { $slot-1 } က အတည်ပြုပေးနိုင်သည်။ ဂျာနယ်အကြောင်းအရာ မပါလာပါ။ တောင်းဆိုချက်ကို ခွဲခြားသိနိုင်သည့် အချက်သာ ပါသည်။ ခွင့်ပြုပေးကြောင်းကိုလည်း မှတ်တမ်းတင်သည်။
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = ဂျာနယ်အတွက် { $service } ဖွင့်ရန် တောင်းဆိုချက်ကို { $slot-1 } က လက်ခံရရှိသည်။ ခွင့်မပြုမချင်း ပိတ်ထားမည်။
 
@@ -1362,8 +1346,6 @@ account.services.keptfornothing = မည်သည့်အရာမျှ မသ
 
 account.services.keptfornothing2 = မည်သည့်အရာမျှ မသိမ်းထားပါ
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = သည် စက်အပြင်ဘက်သို့ ထွက်သွားသည်။ အသံခလုတ် ဖွင့်ထားလျှင် (မူလသတ်မှတ်ချက်) အသံကို စာသားပြောင်းရန် အသံမှတ်တမ်းများပါ ပို့သည်။ အသံ ပိတ်ထားသည့် စက်အတွက်လည်း သက်ဆိုင်သည်။ ထိုစက်၏ အသံကို ပြန်ဖွင့်သည့်နေ့မှစ၍ အသံမှတ်တမ်းများ ပို့သည်။ ဂျာနယ်၏ စဉ်းစားမှု အက်ပ်တွင် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု လမ်းကြောင်းအောက်ရှိ ခလုတ်ကို အချိန်မရွေး ပိတ်နိုင်သည်။ ထိုအခါ စက်ပေါ်တွင်သာ စကားသံကို စာသားပြောင်းမည်။ ဂျာနယ်ကိုယ်တိုင်သည် ၎င်း လည်ပတ်နေသော စက်မှ လုံးဝ မထွက်ပါ။ ဝန်ဆောင်မှုတွင် အသံလက္ခဏာများနှင့် ပြောသူ ပရိုဖိုင်များကို လုံးဝ မဖန်တီးပါ။ { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်က စီမံလုပ်ဆောင်ပေးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ အကြောင်းအရာ မသိမ်းထားပါ၊ လူက ပြန်မစစ်ပါ၊ လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
-
 account.services.modelissameeitherwayparakeettdt = နည်းနှစ်မျိုးစလုံးတွင် မော်ဒယ်တူသည်။ parakeet-tdt-0.6b-v3 သည် စက်ပေါ်တွင် solstone အက်ပ်သုံးသည့် parakeet မျိုးဆက်အတူတူ ဖြစ်သည်။ အသုံးပြုခွင့်ပေးထားသည့် မော်ဒယ်သည် မည်သည့်မော်ဒယ် ဖြစ်ကြောင်း ဂျာနယ်က စစ်ဆေးသည်။ အဆင့်မြင့် သီးသန့်အစီအစဉ် မရှိပါ။ ဝန်ဆောင်မှုအတွက် မည်သည့်အရာကိုမျှ သီးသန့် ချန်မထားပါ။
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
@@ -1530,10 +1512,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = စမ်�
 
 account.services.textandimagesthatgomodelfor = မော်ဒယ်သို့ စီမံလုပ်ဆောင်ရန် ပို့သည့် စာသားနှင့် ပုံများ။ အသံခလုတ် ဖွင့်ထားလျှင် (မူလသတ်မှတ်ချက်) အသံကို စာသားပြောင်းရန် အသံမှတ်တမ်းများပါ ပို့သည်။
 
-account.services.thepublicrecordispermanent = အများသုံးမှတ်တမ်းက အမြဲတမ်း ကျန်မည်
-
-account.services.thepublicrecordispermanent2 = အများသုံးမှတ်တမ်းက အမြဲတမ်း ကျန်မည်
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = ရီလေးက ၎င်းမဖတ်နိုင်သည့် ကုဒ်ဝှက်ဘိုက်များကို ဖြတ်သန်းပို့သည်။ { $slot-1 } က ၎င်းကို လည်ပတ်ပေးသော်လည်း
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ကတိပေးထားရုံ မဟုတ်ပါ။ ဖွဲ့စည်းပုံအရ ဖော်ပြပေးနိုင်သည့် ကီး မရှိပါ။
@@ -1543,8 +1521,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = { $slot-1 } �
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = ဤဝန်ဆောင်မှုများက ရွေးချယ်နိုင်သည်။ လိုအပ်လျှင် ဖွင့်ပြီး အချိန်မရွေး ပိတ်နိုင်သည်။ ဤထဲရှိ မည်သည့်အရာမျှ မလိုအပ်ပါ။
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone အက်ပ်က စက်များပေါ်တွင် လည်ပတ်ပြီး ဂျာနယ်က ထိုအထဲရှိ စက်တစ်လုံးတွင် ရှိသည်။
-
-account.services.thetextandimagesthatgotoamodelforprocessing = မော်ဒယ်သို့ စီမံလုပ်ဆောင်ရန် ပို့သည့် စာသားနှင့် ပုံများ
 
 account.services.thinkingleaves = စဉ်းစားမှုက စက်အပြင်ဘက်သို့ ထွက်သည်
 
@@ -1592,8 +1568,6 @@ account.services.whatsolpbcholdsforyoursign2 = ဝင်ရောက်ရန်
 
 account.services.whatyoupayforandwhenit = ငွေပေးထားသည့်အရာနှင့် သက်တမ်းတိုးမည့်အချိန်။
 
-account.services.whenconfidentialprocessingison = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု ဖွင့်ထားချိန်တွင်
-
 account.services.whenconfidentialprocessingisonandaudio = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် အသံခလုတ် ဖွင့်ထားလျှင် ဂျာနယ်က စကားသံကို စာသားပြောင်းရန် ပို့သည်။ ဂျာနယ်က အသံကို တစ်ပိုင်းလျှင် ငါးမိနစ်အထိ အပိုင်းခွဲပြီး သတ်မှတ်ထားသည့် အသံဖော်မတ်တစ်မျိုးနှင့် ပြင်ဆင်သည်။ ဝန်ဆောင်မှုက ထိုဖော်မတ် အတိအကျကိုသာ လက်ခံပြီး အခြားဖော်မတ်များကို လက်မခံပါ။ ဂျာနယ်က စစ်ဆေးအတည်ပြုပြီးသား လမ်းကြောင်းမှသာ ပို့သည်။
 
 account.services.whereyoumanageit = မည်သည့်နေရာတွင် စီမံရသနည်း
@@ -1619,8 +1593,6 @@ account.services.yourchoice = စိတ်ကြိုက် ရွေးချ�
 account.services.yourjournaldoeschecking = ဂျာနယ်က စစ်ဆေးပေးသည်
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = ဂျာနယ်ကို ချိတ်ဆက်နိုင်ရန် { $slot-1 } မလိုပါ။ ဘိုက်များကိုသာ ဖြတ်သန်းပို့ပေးသည့် တန်နယ်တစ်ခုကို ငှားရမ်းအသုံးပြုသည်ဖြစ်စေ၊ ထိန်းချုပ်နိုင်သည့် စက်တစ်လုံးပေါ်တွင် ကိုယ်တိုင် လည်ပတ်သည်ဖြစ်စေ ယနေ့ပင် ဝန်ဆောင်မှုဘက်မှ မည်သည့်အရာမျှ မပါဝင်ဘဲ အလုပ်လုပ်ပါသည်။
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = ဂျာနယ်သည် အင်တာနက်ပေါ်တွင် လိပ်စာတစ်ခု ရရှိသည်။ အေးဂျင့်၏ တောင်းဆိုချက်များကို ကုဒ်ဝှက်ပြီး ဂျာနယ်သို့ ပို့ကာ ထိုနေရာတွင်သာ ကုဒ်ဖြည်သည်။ ရီလေးကို ကြားတွင် { $slot-1 } က လည်ပတ်ပေးပြီး ဖြတ်သန်းသည်များကို ဖတ်၍မရပါ။ { $slot-2 } မြင်နိုင်သည့် အချက်များ:
 
 account.services.yourjournalisencryptedonyourdevice = ဂျာနယ်ကို ပိုင်ရှင်တစ်ဦးတည်း ထားရှိသည့် ကီးဖြင့် စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသည်။ မိတ္တူကို သိမ်းထားသူက ဖတ်မရသည့် ဒေတာအစုကိုသာ မြင်နိုင်သည်။
 

@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: TURN_ON_CARD_1",
+  "context": "html.js: renderEnableSppConsent. ",
   "surfaces": [
     "account"
   ],
@@ -9,10 +9,10 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 636,
-  "source_revision": "d235d6c7b070d765f900bfbefd49acda1c5aa84f478484d92d24fa47ad57175f",
-  "risk": "routine",
-  "auto_merge": true,
+  "max_length": 1140,
+  "source_revision": "39873a3a3b89ae60b6365762d0d255a660c9f14ba3c78d29febff273855502ea",
+  "risk": "consent",
+  "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",

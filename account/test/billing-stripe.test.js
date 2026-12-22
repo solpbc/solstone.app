@@ -310,7 +310,7 @@ describe('billing stripe core', () => {
   it.each([
     ['spl', '/billing/checkout', { plan: 'annual' }],
     ['spb', '/services/backup/checkout', { plan: 'annual' }],
-    ['sme', '/services/solstone-me/checkout', { plan: 'annual', data_ack: 'yes' }],
+    ['sme', '/services/solstone-me/checkout', { plan: 'annual' }],
   ])('%s checkout asks Stripe to collect terms assent only when STRIPE_TERMS_ASSENT is exactly "required"', async (_service, path, fields) => {
     const logged = installConsoleSpy();
     const checkoutFor = async (overrides) => {
@@ -345,7 +345,7 @@ describe('billing stripe core', () => {
   it.each([
     ['spl', '/billing/checkout', { plan: 'annual' }, '/private-network?checkout=error'],
     ['spb', '/services/backup/checkout', { plan: 'annual' }, '/services/backup?checkout=error'],
-    ['sme', '/services/solstone-me/checkout', { plan: 'annual', data_ack: 'yes' }, '/services/solstone-me?checkout=error'],
+    ['sme', '/services/solstone-me/checkout', { plan: 'annual' }, '/services/solstone-me?checkout=error'],
   ])('%s checkout returns to the service page when Stripe refuses the session', async (_service, path, fields, location) => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: `refused-${Math.random().toString(36).slice(2)}@example.com`, testEnv });

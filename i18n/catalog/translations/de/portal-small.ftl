@@ -250,8 +250,6 @@ account.billing.complimentarywhileyoureanapprovedscout = unentgeltlich, solange 
 
 account.billing.confidentialprocessingisalreadycomplimentaryforyou = vertrauliche Verarbeitung ist für dich als anerkannter scout schon unentgeltlich.
 
-account.billing.confirmyouunderstandbeforecontinuing = bestätige, dass du es verstehst, bevor du fortfährst.
-
 account.billing.freewhileyoureanapprovedscout = kostenlos, solange du ein anerkannter scout bist
 
 account.billing.managebilling = Abrechnung verwalten
@@ -540,8 +538,6 @@ account.emails.wesentacodeto = wir haben einen Code gesendet an
 
 account.emails.yoursignin = deine Anmeldung
 
-account.enable.beforeanythingissentyourjournalchecks = bevor dein Journal etwas sendet, prüft es den Dienst am anderen Ende. es sendet nur, wenn die Prüfung erfolgreich ist. kann es den Dienst nicht überprüfen, wird nichts gesendet, auch keine Aufnahmen, die noch transkribiert werden müssen. die solstone-App sagt dir, warum.
-
 account.enable.confidentialprocessing = vertrauliche Verarbeitung
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. deine Anmeldung ist gerade nicht anerkannt, also gibt es hier nichts einzuschalten.
@@ -565,8 +561,6 @@ account.enable.ifyouhavemorethanoneway = wenn du dich auf mehrere Arten anmelden
 account.enable.ifyourjournalstoppedwaitingturnconfidential = wenn dein Journal nicht mehr wartet, schalte vertrauliche Verarbeitung erneut in deinem Journal ein, sobald du ein Abo abgeschlossen hast.
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = wenn dein Journal nicht mehr wartet, schalte das private Netzwerk erneut in deinem Journal ein, sobald du ein Abo abgeschlossen hast.
-
-account.enable.iunderstandthatpublicrecordthisaddress = ich verstehe, dass der öffentliche Eintrag dieser Adresse dauerhaft ist.
 
 account.enable.iunderstandwhatthissendsandthat = ich verstehe, was das sendet, und dass mein Journal den Dienst überprüft, bevor es sendet.
 
@@ -610,8 +604,6 @@ account.enable.solpbcisntholdinganencrypted = { $slot-1 } hat für deine Anmeldu
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } hält noch eine verschlüsselte Kopie für dich. zum Wiederherstellen muss die verschlüsselte Sicherung eingeschaltet sein. { $slot-2 } löscht diese Kopie 30 Tage nach Ende der Leistung, sofern du die verschlüsselte Sicherung nicht wieder einschaltest. sobald sie wieder eingeschaltet ist, geh zu deinem Journal zurück und starte die Wiederherstellung erneut. dabei gibst du deinen Wiederherstellungsschlüssel noch einmal ein.
 
-account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } behält eine Kopie deines Journals, auf deinem Gerät verschlüsselt, bevor sie es verlässt, sodass nur du sie lesen kannst. { $slot-2 } hält keine Kopie deines Wiederherstellungsschlüssels. zum Wiederherstellen brauchst du zwei Dinge: deinen Wiederherstellungsschlüssel und eine Anmeldung im Diensteportal. wenn du den Schlüssel verlierst, kann niemand deine Sicherung wiederherstellen, auch { $slot-3 } nicht.
-
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } hat eine Wiederherstellungsanfrage für dein Journal erhalten. { $slot-2 } hält mehr als eine verschlüsselte Kopie für dich. wähle, welche du wiederherstellst.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } hat eine Wiederherstellungsanfrage für dein Journal erhalten. das ist die verschlüsselte Kopie, die { $slot-2 } für dich hält:
@@ -623,8 +615,6 @@ account.enable.somethingdidntlookrightwiththat = mit diesem Link stimmte etwas n
 account.enable.subscriptionisneeded = ein Abo ist nötig
 
 account.enable.turnencryptedbackupbackon = verschlüsselte Sicherung wieder einschalten
-
-account.enable.turningthisoffkeepsaddressturningit = wenn du es ausschaltest, bleibt die Adresse erhalten. schaltest du es wieder ein, nutzt du dieselbe Adresse.
 
 account.enable.turnonconfidentialprocessing = vertrauliche Verarbeitung einschalten
 
@@ -639,8 +629,6 @@ account.enable.whatanagentgets = was ein Agent bekommt
 account.enable.whatitdoesforyourjournal = was es für dein Journal tut
 
 account.enable.whatleavesyourdevice = was dein Gerät verlässt
-
-account.enable.youchoosewhatitmayseeyour = du wählst, was er sehen darf: dein ganzes Journal oder nur die Facetten, die du wählst. über diese Verbindung kann dein Agent dein Journal durchsuchen und lesen und dort eigene Notizen behalten. er kann nichts anderes hinzufügen, ändern oder löschen.
 
 account.enable.yourjournalmustverifybeforeitsends = dein Journal muss überprüfen, bevor es sendet
 
@@ -807,8 +795,6 @@ account.passkeys.yoursignin = deine Anmeldung
 account.portal.accountreplaced = Let's Encrypt-Konto ersetzt
 
 account.portal.active = aktiv
-
-account.portal.addressispubliconceitsissued = sobald die Adresse ausgegeben wird, ist sie öffentlich und bleibt es dauerhaft. das gilt auch, wenn du den Dienst ausschaltest, kündigst oder deine Anmeldung schließt. die Adresse besteht aus acht zufälligen Zeichen und enthält nichts von dir.
 
 account.portal.all = alle
 
@@ -1036,8 +1022,6 @@ account.portal.signin = anmelden
 account.portal.signinkeepit = anmelden, um es zu behalten
 
 account.portal.sizedforonejournalwithcomputerand = ausgelegt für ein Journal mit einem Computer und einem Telefon.
-
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } kann die Anfrage genehmigen, weil sie mit deiner Anmeldung verknüpft ist. dabei wird nur übermittelt, was die Anfrage identifiziert. es werden keine Inhalte deines Journals übermittelt. deine Zustimmung wird festgehalten.
 
 account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } hat eine Anfrage erhalten, { $service } für dein Journal einzuschalten. der Dienst bleibt aus, bis du das erlaubst.
 
@@ -1367,8 +1351,6 @@ account.services.keptfornothing = nichts wird aufbewahrt
 
 account.services.keptfornothing2 = nichts wird aufbewahrt
 
-account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = verlassen dein Gerät. wenn der Audio-Schalter an ist (seine Vorgabe), gehen deine Audioaufnahmen zur Transkription ebenfalls mit. das gilt auch für ein Gerät, dessen Audio du ausgeschaltet hast: seine Aufnahmen gehen an dem Tag mit, an dem du sein Audio wieder einschaltest. schalte den Schalter jederzeit in der Denken-App des Journals aus, in der vertraulichen Bahn, und Sprache wird stattdessen auf deinem Gerät zu Text. dein Journal selbst verlässt nie das Gerät, auf dem es läuft. Stimmabdrücke und Sprecherprofile werden auf dem Dienst nie erzeugt. verarbeitet wird auf einem Modell, das { $slot-1 } selbst betreibt, ohne Drittanbieter für KI auf dem Weg: kein Inhalt wird aufbewahrt, kein Mensch prüft ihn, nichts wird zum Trainieren verwendet.
-
 account.services.modelissameeitherwayparakeettdt = das Modell ist so oder so dasselbe: parakeet-tdt-0.6b-v3, dieselbe parakeet-Generation, die die solstone-App auf deinem Gerät benutzt. dein Journal prüft die Identität des bereitgestellten Modells. es gibt keine Premium-Stufe: für den Dienst wird nichts zurückgehalten.
 
 account.services.modelsolpbcrunsitselfnothird = ein Modell, das { $slot-1 } selbst betreibt. daran ist kein externer KI-Anbieter beteiligt.
@@ -1535,10 +1517,6 @@ account.services.testerprogramconfidentialprocessingiscomplimentary = das Testpr
 
 account.services.textandimagesthatgomodelfor = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen. wenn der Audio-Schalter an ist (seine Vorgabe), gehen deine Audioaufnahmen zur Transkription ebenfalls mit.
 
-account.services.thepublicrecordispermanent = der öffentliche Eintrag ist dauerhaft
-
-account.services.thepublicrecordispermanent2 = der öffentliche Eintrag ist dauerhaft
-
 account.services.therelaypassesalongencryptedbytesitcantreadsol = das Relay reicht verschlüsselte Bytes weiter, die es nicht lesen kann. { $slot-1 } betreibt es, aber
 
 account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } es gibt keinen Schlüssel zum Zeigen, von der Bauart her, nicht als Versprechen.
@@ -1548,8 +1526,6 @@ account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = das sind die o
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = diese Dienste sind optional. schalte sie ein, wenn sie helfen, und aus, wann du willst. nichts davon ist nötig.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = die solstone-App läuft auf deinen Geräten, und dein Journal liegt auf einem davon.
-
-account.services.thetextandimagesthatgotoamodelforprocessing = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen
 
 account.services.thinkingleaves = Denken außerhalb deines Geräts
 
@@ -1597,8 +1573,6 @@ account.services.whatsolpbcholdsforyoursign2 = was { $slot-1 } für deine Anmeld
 
 account.services.whatyoupayforandwhenit = wofür du zahlst, und wann es sich verlängert.
 
-account.services.whenconfidentialprocessingison = wenn vertrauliche Verarbeitung an ist,
-
 account.services.whenconfidentialprocessingisonandaudio = wenn vertrauliche Verarbeitung an ist und der Audio-Schalter an ist, sendet dein Journal Sprache zur Transkription: Abschnitte von jeweils bis zu fünf Minuten, von deinem Journal in ein einheitliches Audioformat gebracht. der Dienst nimmt genau dieses Format an und weist alles andere zurück. es geht nur über den Kanal, den dein Journal überprüft hat.
 
 account.services.whereyoumanageit = wo du es verwaltest
@@ -1624,8 +1598,6 @@ account.services.yourchoice = deine Wahl
 account.services.yourjournaldoeschecking = dein Journal prüft
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = dein Journal braucht { $slot-1 } nicht, um erreichbar zu sein. ein Tunnel, der die Bytes nur durchreicht, funktioniert heute ohne etwas von uns auf dem Weg, ob du einen mietest oder einen eigenen auf einer Maschine betreibst, die du kontrollierst.
-
-account.services.yourjournalgetsanaddressontheinternetanagentsr = dein Journal bekommt eine Adresse im Internet. die Anfragen eines Agenten gelangen verschlüsselt zu deinem Journal und werden nur dort geöffnet. { $slot-1 } betreibt das Relay dazwischen und kann nicht lesen, was hindurchgeht. was { $slot-2 } sehen kann, steht hier:
 
 account.services.yourjournalisencryptedonyourdevice = dein Journal wird auf deinem Gerät mit einem Schlüssel verschlüsselt, den nur du hältst. wer die Kopie speichert, sieht immer nur einen unlesbaren Blob.
 

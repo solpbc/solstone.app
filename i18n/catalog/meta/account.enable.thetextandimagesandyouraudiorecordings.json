@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSmeConsent (review contract or consent classification before translation)",
+  "context": "html.js: renderEnableSppConsent. Answers the heading \"what leaves your device\". \"It covers\" is the audio switch.",
   "surfaces": [
     "account"
   ],
@@ -9,18 +9,13 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 916,
-  "source_revision": "ab178c4660bcaf2a35f9cfd31b043eb6fd97d181a55c5f53199ecc031fdceefb",
+  "max_length": 1020,
+  "source_revision": "c77f7acbfe9269a91ee858bb62771950803a16e85597076dd6f5c86b17283dd5",
   "risk": "consent",
   "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",
-      "kind": "mark-word",
-      "value": "sol pbc"
-    },
-    {
-      "name": "slot-2",
       "kind": "mark-word",
       "value": "sol pbc"
     }

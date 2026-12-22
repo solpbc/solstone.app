@@ -98,24 +98,21 @@ describe('/enable/solstone-me', () => {
     expect(response.status).toBe(200);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
     expect(body).toContain('sol pbc received a request to turn on solstone.me for your journal. it stays off until you allow it.');
-    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. no journal content comes with it, only what identifies the request, and your allowing it is recorded.");
-    expect(body).toContain("you choose what it may see: your whole journal, or only the facets you choose. through this connection, your agent can search and read your journal and keep notes of its own there. it can't add, change, or delete anything else.");
+    expect(body).toContain('no journal content comes with it, only what identifies the request.');
+    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. your allowing it is recorded.");
+    // Each card keeps its line in view and opens the rest in place.
+    const inView = body.replace(/<details class="fold">[\s\S]*?<\/details>/g, '');
+    expect(inView).toContain('you choose what it may see: your whole journal, or only the facets you choose.');
+    expect(inView).toContain('sol pbc sees that there was an encrypted connection.');
+    expect(body.match(/<details class="fold">/g)).toHaveLength(3);
+    expect(body).toContain("through this connection, your agent can search and read your journal and keep notes of its own there. it can't add, change, or delete anything else.");
     expect(body).toContain("an agent's requests travel encrypted to your journal and are opened only there.");
-    expect(body).toContain("sol pbc runs the relay in between and can't read what passes through it.");
-    expect(body).toContain('what sol pbc can see is in the <a href="https://solpbc.org/privacy#solstone-me">privacy policy</a>.');
-    expect(body).toContain('the public record is permanent');
-    expect(body).toContain('i understand that the public record of this address is permanent.');
-    expect(body).toContain("the address is public once it's issued, and stays public for good");
-    expect(body).toContain("it's eight random characters with nothing of yours in it.");
-    // The operator-approved calm (2026-09-21) drops the certificate-log mechanics; only the
-    // privacy policy's floor sentence, the address's existence stays public for good, remains.
-    expect(body).not.toMatch(/certificate log/i);
-    const ack = body.match(/<label class="ack">[\s\S]*?<\/label>/)[0];
-    expect(ack).not.toMatch(/reserv/i);
-    expect(body).toContain('turning this off keeps the address. turning it back on uses the same one.');
+    expect(body).toContain("sol pbc runs the relay in between and can't read what passes through it. sol pbc does see the network addresses your journal and the agent reached it from, that they met, when, and how much passed.");
+    expect(body).toContain('the rest is in the <a href="https://solpbc.org/privacy#solstone-me">privacy policy</a>.');
+    // The public-record card and its box are gone; the Terms and the privacy policy explain it.
+    expect(body).not.toMatch(/public record/i);
+    expect(body).not.toContain('name="data_ack"');
     expect(body).toContain("turning it off doesn't cancel a subscription.");
-    expect(body).toContain('<label class="ack">');
-    expect(body).toContain('name="data_ack" value="yes" required');
     expect(body).toContain('name="action" value="cancel" type="submit" formnovalidate');
     expect(body).toContain('action="/enable/solstone-me/confirm"');
     expect(body).toContain('name="csrf" value=');
@@ -147,8 +144,8 @@ describe('/enable/solstone-me', () => {
     expect(cancel.headers.get('Location')).toBe('/');
 
     for (const request of [
-      confirmRequest({ cookie: session.cookie, extraForm: { data_ack: 'yes' } }),
-      confirmRequest({ cookie: session.cookie, extraForm: { instance: 'bad', data_ack: 'yes' } }),
+      confirmRequest({ cookie: session.cookie, extraForm: {} }),
+      confirmRequest({ cookie: session.cookie, extraForm: { instance: 'bad' } }),
       repeatedInstanceConfirmRequest(session.cookie),
     ]) {
       const response = await worker.fetch(request, testEnv);
@@ -159,8 +156,8 @@ describe('/enable/solstone-me', () => {
     await expect(rowCount('entitlements')).resolves.toBe(0);
   });
 
-  it('records no binding, handoff or entitlement without the acknowledgment, enforced server-side', async () => {
-    const testEnv = makeTestEnv();
+  it('records no binding, handoff or entitlement for the shared variant without its acknowledgment, enforced server-side', async () => {
+    const testEnv = { ...makeTestEnv(), PDS_ENABLED: 'true' };
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
     await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });

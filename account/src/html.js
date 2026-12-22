@@ -320,16 +320,34 @@ export function renderEnableScout() {
 // === one pattern for every turn-on screen ===
 // (adopted 2026-09-21 with operator approval; the sign-in-bound push consent retired with it)
 
+// One card of a turn-on screen: a title, what the owner reads without opening anything, and an
+// expander that opens more in place. `view` and `fold.body` are lists of HTML paragraphs.
+// Whatever a checkbox or a payment button on the page rests on belongs in `view`.
+function turnOnCard(n, title, view, fold = null) {
+  const paragraphs = (list) => list
+    .map((part, i) => `<div class="gd"${i ? ' style="margin-top:8px"' : ''}>${part}</div>`).join('');
+  return `<div class="grant">
+    <div class="n">${n}</div>
+    <div class="gb">
+      <div class="gt">${title}</div>
+      ${paragraphs(view)}${fold ? `
+      <details class="fold">
+        <summary>${fold.label}</summary>
+        ${paragraphs(fold.body)}
+      </details>` : ''}
+    </div>
+  </div>`;
+}
+
 // Card 1 is one shared constant on every turn-on screen: the request is tied to the
 // owner's sign-in, no journal content comes with it, and allowing it is recorded.
 function turnOnCard1() {
-  return `<div class="grant">
-    <div class="n">1</div>
-    <div>
-      <div class="gt">${htmlText('account.portal.requestistiedyoursignin')}</div>
-      <div class="gd">${htmlText('account.portal.solpbccanapproveitbecauseit')}</div>
-    </div>
-  </div>`;
+  return turnOnCard(1, htmlText('account.portal.requestistiedyoursignin'), [
+    htmlText('account.enable.nojournalcontentcomeswithit'),
+  ], {
+    label: htmlText('account.enable.whatsrecorded'),
+    body: [htmlText('account.enable.solpbccanapproveitandallowingitisrecorded')],
+  });
 }
 
 // A surface that can't draw the mark names a journal by this label and its id.
@@ -495,6 +513,15 @@ export function renderEnableSplRetired() {
   });
 }
 
+function spbCards() {
+  return turnOnCard(2, htmlText('account.enable.whatleavesyourdevice'), [
+    htmlText('account.enable.solpbckeepsacopyonlyyoucanread'),
+  ], {
+    label: htmlText('account.enable.whatrestoringtakes'),
+    body: [htmlText('account.enable.restoringtakestwothings')],
+  });
+}
+
 export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
@@ -506,13 +533,7 @@ export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = nul
 <p class="lead">${turnOnLead(t('account.services.encryptedbackup'), instance)}</p>
 <div class="card">
   ${turnOnCard1()}
-  <div class="grant">
-    <div class="n">2</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.whatleavesyourdevice')}</div>
-      <div class="gd">${htmlText('account.enable.solpbckeepscopyyourjournalencrypted')}</div>
-    </div>
-  </div>
+  ${spbCards()}
   <form method="post" action="/enable/backup/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
@@ -636,6 +657,23 @@ export function renderEnableSpbError(options) {
   return enableErrorTemplate(t('account.services.encryptedbackup'), options);
 }
 
+function sppCards() {
+  return turnOnCard(2, htmlText('account.enable.whatleavesyourdevice'), [
+    htmlText('account.enable.thetextandimagesandyouraudiorecordings'),
+  ], {
+    label: htmlText('account.enable.howitshandled'),
+    body: [
+      htmlText('account.enable.turntheaudioswitchoffanytime'),
+      `<a href="/confidential-processing/data">${htmlText('account.services.whatleavesyourdevice')}</a>`,
+    ],
+  }) + turnOnCard(3, htmlText('account.enable.yourjournalmustverifybeforeitsends'), [
+    htmlText('account.enable.yourjournalchecksthenonlysends'),
+  ], {
+    label: htmlText('account.enable.ifthecheckfails'),
+    body: [htmlText('account.enable.nothingissentincludingrecordingswaiting')],
+  });
+}
+
 export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '' }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
@@ -647,20 +685,7 @@ export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = fa
 <p class="lead">${turnOnLead(t('account.services.confidentialprocessing'), instance)}</p>
 <div class="card">
   ${turnOnCard1()}
-  <div class="grant">
-    <div class="n">2</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.whatleavesyourdevice')}</div>
-      <div class="gd">${htmlText('account.services.whenconfidentialprocessingison')} <a href="/confidential-processing/data">${htmlText('account.services.thetextandimagesthatgotoamodelforprocessing')}</a> ${htmlText('account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul')}</div>
-    </div>
-  </div>
-  <div class="grant">
-    <div class="n">3</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.yourjournalmustverifybeforeitsends')}</div>
-      <div class="gd">${htmlText('account.enable.beforeanythingissentyourjournalchecks')}</div>
-    </div>
-  </div>
+  ${sppCards()}
   <form method="post" action="/enable/spp/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
@@ -726,15 +751,23 @@ export function renderEnableSppError(options) {
   return enableErrorTemplate(t('account.services.confidentialprocessing'), options);
 }
 
-// The disclosure that must reach an owner before any subscription is taken, and again where
-// they turn the service on. One string, used by three surfaces (this consent card,
-// renderServicesSme and renderSmeLanding), so they cannot drift apart. Calmed 2026-09-21
-// with operator approval: the certificate-log mechanics are not owner education. The floor is the privacy policy's
-// own sentence: the address's existence stays public for good, which stays below.
-export function smePermanenceParts() {
-  return [
-    t('account.portal.addressispubliconceitsissued'),
-  ];
+function smeCards(shared) {
+  if (shared) {
+    return turnOnCard(2, htmlText('account.enable.whatitdoesforyourjournal'), [htmlText('account.enable.shared.reach')])
+      + turnOnCard(3, htmlText('account.enable.shared.relay'), [htmlText('account.enable.shared.privacy')])
+      + turnOnCard(4, htmlText('account.enable.publicrecordispermanent'), [htmlText('account.enable.shared.public')]);
+  }
+  return turnOnCard(2, htmlText('account.enable.whatanagentgets'), [
+    htmlText('account.enable.youchoosewhatitmaysee'),
+  ], {
+    label: htmlText('account.enable.whatitcanandcantdo'),
+    body: [htmlText('account.enable.throughthisconnectionyouragentcan')],
+  }) + turnOnCard(3, htmlText('account.enable.relaycantreadwhatpassesthrough'), [
+    htmlText('account.services.solpbcseesanencryptedconnection'),
+  ], {
+    label: htmlText('account.enable.howtherelayworks'),
+    body: [`${htmlText('account.enable.yourjournalgetsanaddressandwhatwesee')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.`],
+  });
 }
 
 export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '' }) {
@@ -745,55 +778,13 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, 
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
 <div class="card">
   ${turnOnCard1()}
-  ${shared ? `<div class="grant">
-    <div class="n">2</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.whatitdoesforyourjournal')}</div>
-      <div class="gd">${htmlText('account.enable.shared.reach')}</div>
-    </div>
-  </div>
-  <div class="grant">
-    <div class="n">3</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.shared.relay')}</div>
-      <div class="gd">${htmlText('account.enable.shared.privacy')}</div>
-    </div>
-  </div>
-  <div class="grant">
-    <div class="n">4</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.publicrecordispermanent')}</div>
-      <div class="gd">${htmlText('account.enable.shared.public')}</div>
-    </div>
-  </div>` : `<div class="grant">
-    <div class="n">2</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.whatanagentgets')}</div>
-      <div class="gd">${htmlText('account.enable.youchoosewhatitmayseeyour')}</div>
-    </div>
-  </div>
-  <div class="grant">
-    <div class="n">3</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.relaycantreadwhatpassesthrough')}</div>
-      <div class="gd">${htmlText('account.services.solpbcseesanencryptedconnection')}</div>
-      <div class="gd" style="margin-top:8px">${htmlText('account.services.yourjournalgetsanaddressontheinternetanagentsr')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.</div>
-    </div>
-  </div>
-  <div class="grant">
-    <div class="n">4</div>
-    <div>
-      <div class="gt">${htmlText('account.enable.publicrecordispermanent')}</div>
-      ${smePermanenceParts().map((part, i) => `<div class="gd"${i ? ' style="margin-top:8px"' : ''}>${esc(part)}</div>`).join('')}
-      <div class="gd" style="margin-top:8px">${htmlText('account.enable.turningthisoffkeepsaddressturningit')}</div>
-    </div>
-  </div>`}
+  ${smeCards(shared)}
   <form method="post" action="/enable/solstone-me/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     <input type="hidden" name="instance" value="${escAttr(instance)}">
     <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
-    ${renderProofInputs(proof)}${ackField(shared ? t('account.enable.shared.ack') : t('account.enable.iunderstandthatpublicrecordthisaddress'))}
+    ${renderProofInputs(proof)}${shared ? ackField(t('account.enable.shared.ack')) : ''}
     <div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
@@ -1092,10 +1083,6 @@ ${brandlock()}
   ${beat(IC_VAULT, t('account.services.blindbyconstruction'), t('account.services.yourownmachineholdsprivatekeyand'))}
   ${beat(IC_NET, t('account.services.whatanagentgets'), t('account.services.youchoosewhatitmayseeyourwholejournaloronlythe'))}
   ${beat(IC_GLOBE, t('account.services.whereyoumanageit'), t('account.services.yourjournalsagentsappworkswith'))}
-</div>
-<div class="card">
-  <h2>${htmlText('account.services.thepublicrecordispermanent')}</h2>
-  ${smePermanenceParts().map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
 </div>
 <div class="card">
   <div class="pricecard">
@@ -1851,15 +1838,10 @@ ${withdrawalDoor(withdrawal)}
   </details>
 </div>
 <div class="card">
-  <h2>${htmlText('account.services.thepublicrecordispermanent2')}</h2>
-  ${smePermanenceParts().map((part) => `<p>${esc(part)}</p>`).join('\n  ')}
-</div>
-<div class="card">
   <form method="post" action="${escAttr(`${SME_SERVICE_PATH}/checkout`)}">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="plan" value="annual">
     <p><strong>${esc(planTitle(SME_PLAN))}</strong></p>
-    ${ackField(t('account.enable.iunderstandthatpublicrecordthisaddress'))}
     ${keyInfo ? keyInformation([SME_PLAN], 'solstone.me') : ''}${startNowBox ? startNowField() : ''}
     <div class="btn-row" style="margin-top:16px">
       <button class="btn primary" type="submit">${htmlText('account.services.payyearly')}</button>
@@ -4211,7 +4193,6 @@ function smeBillingFlashMessages(flash) {
   const messages = [];
   if (flash.checkout === 'success') messages.push(t('account.billing.paymentreceiveditcantakemomentshow'));
   if (flash.checkout === 'cancel') messages.push(t('account.billing.nochargemade'));
-  if (flash.checkout === 'ack') messages.push(t('account.billing.confirmyouunderstandbeforecontinuing'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingneedsanemailaddressonyour'));
   if (['invalid', 'error'].includes(flash.checkout)) messages.push(t('account.billing.billingcouldntstarttryagain'));
   if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));

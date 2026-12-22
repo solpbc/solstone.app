@@ -822,12 +822,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.billing.confirmyouunderstandbeforecontinuing": {
-    resourceKey: "m6163636f756e742e62696c6c696e672e636f6e6669726d796f75756e6465727374616e646265666f7265636f6e74696e75696e67",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.billing.currentperiodends": {
     resourceKey: "m6163636f756e742e62696c6c696e672e63757272656e74706572696f64656e6473",
     formatIntent: "text",
@@ -2028,12 +2022,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.beforeanythingissentyourjournalchecks": {
-    resourceKey: "m6163636f756e742e656e61626c652e6265666f7265616e797468696e67697373656e74796f75726a6f75726e616c636865636b73",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.enable.confidentialprocessing": {
     resourceKey: "m6163636f756e742e656e61626c652e636f6e666964656e7469616c70726f63657373696e67",
     formatIntent: "text",
@@ -2088,6 +2076,24 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.howitshandled": {
+    resourceKey: "m6163636f756e742e656e61626c652e686f7769747368616e646c6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.howtherelayworks": {
+    resourceKey: "m6163636f756e742e656e61626c652e686f7774686572656c6179776f726b73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.ifthecheckfails": {
+    resourceKey: "m6163636f756e742e656e61626c652e6966746865636865636b6661696c73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.ifyougotherefromyourjournal": {
     resourceKey: "m6163636f756e742e656e61626c652e6966796f75676f746865726566726f6d796f75726a6f75726e616c",
     formatIntent: "text",
@@ -2112,12 +2118,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.iunderstandthatpublicrecordthisaddress": {
-    resourceKey: "m6163636f756e742e656e61626c652e69756e6465727374616e64746861747075626c69637265636f72647468697361646472657373",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.enable.iunderstandwhatthissendsandthat": {
     resourceKey: "m6163636f756e742e656e61626c652e69756e6465727374616e64776861747468697373656e6473616e6474686174",
     formatIntent: "text",
@@ -2130,8 +2130,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.nojournalcontentcomeswithit": {
+    resourceKey: "m6163636f756e742e656e61626c652e6e6f6a6f75726e616c636f6e74656e74636f6d6573776974686974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.nothingisselectedyet": {
     resourceKey: "m6163636f756e742e656e61626c652e6e6f7468696e67697373656c6563746564796574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.nothingissentincludingrecordingswaiting": {
+    resourceKey: "m6163636f756e742e656e61626c652e6e6f7468696e67697373656e74696e636c7564696e677265636f7264696e677377616974696e67",
     formatIntent: "text",
     arguments: [
     ],
@@ -2214,6 +2226,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.restoringtakestwothings": {
+    resourceKey: "m6163636f756e742e656e61626c652e726573746f72696e6774616b657374776f7468696e6773",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.scoutapprovalrequired": {
     resourceKey: "m6163636f756e742e656e61626c652e73636f7574617070726f76616c7265717569726564",
     formatIntent: "text",
@@ -2268,6 +2286,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.solpbccanapproveitandallowingitisrecorded": {
+    resourceKey: "m6163636f756e742e656e61626c652e736f6c70626363616e617070726f76656974616e64616c6c6f77696e67697469737265636f72646564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.solpbcdeletedanencryptedcopy": {
     resourceKey: "m6163636f756e742e656e61626c652e736f6c70626364656c65746564616e656e63727970746564636f7079",
     formatIntent: "text",
@@ -2286,8 +2310,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.solpbckeepscopyyourjournalencrypted": {
-    resourceKey: "m6163636f756e742e656e61626c652e736f6c7062636b65657073636f7079796f75726a6f75726e616c656e63727970746564",
+  "account.enable.solpbckeepsacopyonlyyoucanread": {
+    resourceKey: "m6163636f756e742e656e61626c652e736f6c7062636b6565707361636f70796f6e6c79796f7563616e72656164",
     formatIntent: "text",
     arguments: [
     ],
@@ -2352,14 +2376,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.turnencryptedbackupbackon": {
-    resourceKey: "m6163636f756e742e656e61626c652e7475726e656e637279707465646261636b75706261636b6f6e",
+  "account.enable.thetextandimagesandyouraudiorecordings": {
+    resourceKey: "m6163636f756e742e656e61626c652e74686574657874616e64696d61676573616e64796f7572617564696f7265636f7264696e6773",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "account.enable.turningthisoffkeepsaddressturningit": {
-    resourceKey: "m6163636f756e742e656e61626c652e7475726e696e67746869736f66666b65657073616464726573737475726e696e676974",
+  "account.enable.throughthisconnectionyouragentcan": {
+    resourceKey: "m6163636f756e742e656e61626c652e7468726f75676874686973636f6e6e656374696f6e796f75726167656e7463616e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.turnencryptedbackupbackon": {
+    resourceKey: "m6163636f756e742e656e61626c652e7475726e656e637279707465646261636b75706261636b6f6e",
     formatIntent: "text",
     arguments: [
     ],
@@ -2388,8 +2418,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.turntheaudioswitchoffanytime": {
+    resourceKey: "m6163636f756e742e656e61626c652e7475726e746865617564696f7377697463686f6666616e7974696d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.enable.whatanagentgets": {
     resourceKey: "m6163636f756e742e656e61626c652e77686174616e6167656e7467657473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.whatitcanandcantdo": {
+    resourceKey: "m6163636f756e742e656e61626c652e77686174697463616e616e6463616e74646f",
     formatIntent: "text",
     arguments: [
     ],
@@ -2406,8 +2448,32 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.youchoosewhatitmayseeyour": {
-    resourceKey: "m6163636f756e742e656e61626c652e796f7563686f6f73657768617469746d6179736565796f7572",
+  "account.enable.whatrestoringtakes": {
+    resourceKey: "m6163636f756e742e656e61626c652e77686174726573746f72696e6774616b6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.whatsrecorded": {
+    resourceKey: "m6163636f756e742e656e61626c652e77686174737265636f72646564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.youchoosewhatitmaysee": {
+    resourceKey: "m6163636f756e742e656e61626c652e796f7563686f6f73657768617469746d6179736565",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.yourjournalchecksthenonlysends": {
+    resourceKey: "m6163636f756e742e656e61626c652e796f75726a6f75726e616c636865636b737468656e6f6e6c7973656e6473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.enable.yourjournalgetsanaddressandwhatwesee": {
+    resourceKey: "m6163636f756e742e656e61626c652e796f75726a6f75726e616c67657473616e61646472657373616e64776861747765736565",
     formatIntent: "text",
     arguments: [
     ],
@@ -2934,12 +3000,6 @@ const MESSAGES = {
   },
   "account.portal.active": {
     resourceKey: "m6163636f756e742e706f7274616c2e616374697665",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.portal.addressispubliconceitsissued": {
-    resourceKey: "m6163636f756e742e706f7274616c2e6164647265737369737075626c69636f6e6365697473697373756564",
     formatIntent: "text",
     arguments: [
     ],
@@ -3773,12 +3833,6 @@ const MESSAGES = {
   },
   "account.portal.solpbc": {
     resourceKey: "m6163636f756e742e706f7274616c2e736f6c706263",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.portal.solpbccanapproveitbecauseit": {
-    resourceKey: "m6163636f756e742e706f7274616c2e736f6c70626363616e617070726f76656974626563617573656974",
     formatIntent: "text",
     arguments: [
     ],
@@ -5262,12 +5316,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul": {
-    resourceKey: "m6163636f756e742e73657276696365732e6c65617665796f75726465766963657768656e746865617564696f73776974636869736f6e69747364656661756c",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.services.managebillingtokeepit": {
     resourceKey: "m6163636f756e742e73657276696365732e6d616e61676562696c6c696e67746f6b6565706974",
     formatIntent: "text",
@@ -5869,18 +5917,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.thepublicrecordispermanent": {
-    resourceKey: "m6163636f756e742e73657276696365732e7468657075626c69637265636f726469737065726d616e656e74",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.services.thepublicrecordispermanent2": {
-    resourceKey: "m6163636f756e742e73657276696365732e7468657075626c69637265636f726469737065726d616e656e7432",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.services.therelaypassesalongencryptedbytesitcantreadsol": {
     resourceKey: "m6163636f756e742e73657276696365732e74686572656c6179706173736573616c6f6e67656e637279707465646279746573697463616e7472656164736f6c",
     formatIntent: "text",
@@ -5907,12 +5943,6 @@ const MESSAGES = {
   },
   "account.services.thesolstoneapprunsonyourdevicesandyourjournall": {
     resourceKey: "m6163636f756e742e73657276696365732e746865736f6c73746f6e6561707072756e736f6e796f757264657669636573616e64796f75726a6f75726e616c6c",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.services.thetextandimagesthatgotoamodelforprocessing": {
-    resourceKey: "m6163636f756e742e73657276696365732e74686574657874616e64696d6167657374686174676f746f616d6f64656c666f7270726f63657373696e67",
     formatIntent: "text",
     arguments: [
     ],
@@ -6067,12 +6097,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.whenconfidentialprocessingison": {
-    resourceKey: "m6163636f756e742e73657276696365732e7768656e636f6e666964656e7469616c70726f63657373696e6769736f6e",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.services.whenconfidentialprocessingisonandaudio": {
     resourceKey: "m6163636f756e742e73657276696365732e7768656e636f6e666964656e7469616c70726f63657373696e6769736f6e616e64617564696f",
     formatIntent: "text",
@@ -6153,12 +6177,6 @@ const MESSAGES = {
   },
   "account.services.yourjournaldoesntneedsolpbctobereachableatunne": {
     resourceKey: "m6163636f756e742e73657276696365732e796f75726a6f75726e616c646f65736e746e656564736f6c706263746f6265726561636861626c656174756e6e65",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.services.yourjournalgetsanaddressontheinternetanagentsr": {
-    resourceKey: "m6163636f756e742e73657276696365732e796f75726a6f75726e616c67657473616e616464726573736f6e746865696e7465726e6574616e6167656e747372",
     formatIntent: "text",
     arguments: [
     ],

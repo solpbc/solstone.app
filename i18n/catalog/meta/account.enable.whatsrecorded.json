@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnCard1. Label of a control that opens more text in place, under the line above it.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 105,
+  "source_revision": "3f204d40015567f3917568b03ddc5501a62bdbd67e941c50a3d4b4d02b034c87",
+  "risk": "consent",
+  "auto_merge": false
+}

@@ -85,13 +85,20 @@ describe('/enable/spp', () => {
     expect(response.status).toBe(200);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
     expect(body).toContain('sol pbc received a request to turn on confidential processing for your journal. it stays off until you allow it.');
-    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. no journal content comes with it, only what identifies the request, and your allowing it is recorded.");
+    expect(body).toContain('no journal content comes with it, only what identifies the request.');
+    expect(body).toContain("sol pbc can approve it because it's tied to your sign-in. your allowing it is recorded.");
     expect(body).not.toContain('taken in alongside you');
     expect(body).toContain('href="/confidential-processing/data"');
-    expect(body).toContain('<a href="/confidential-processing/data">the text and images that go to a model for processing</a>');
-    expect(body).toContain('when the audio switch is on (its default), your audio recordings for transcription go too');
+    // Everything the box confirms is in view; the folds only explain it.
+    const inView = body.replace(/<details class="fold">[\s\S]*?<\/details>/g, '');
+    expect(inView).toContain('the text and images that go to a model sol pbc runs, and your audio recordings for transcription while the audio switch is on (on by default; you can turn it off).');
+    expect(inView).toContain("it covers a device whose audio you've turned off, from the day you turn that back on.");
+    expect(inView).toContain('your journal checks the service on the other end before anything is sent, and only sends if that check passes.');
+    expect(inView).toContain('name="data_ack" value="yes" required');
+    expect(body.match(/<details class="fold">/g)).toHaveLength(3);
+    expect(body).toContain('<a href="/confidential-processing/data">what leaves your device</a>');
     expect(body).toContain('voiceprints and speaker profiles are never created on the service.');
-    expect(body).toContain("if it can't verify, nothing is sent, including recordings waiting to transcribe, and the solstone app tells you why.");
+    expect(body).toContain('nothing is sent, including recordings waiting to transcribe, and the solstone app tells you why.');
     expect(body).not.toContain('local handoff');
     expect(body).toContain('<label class="ack">');
     expect(body).toContain('name="data_ack" value="yes" required');

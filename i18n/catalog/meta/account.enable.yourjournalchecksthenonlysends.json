@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSmeConsent",
+  "context": "html.js: renderEnableSppConsent. ",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 292,
-  "source_revision": "41ef3dd551b6abe8d704f6bb95bad173ca2703b4108e2f76e48f57524d86671e",
+  "max_length": 390,
+  "source_revision": "55aaf807b95bf3c34c126c1342d650e03cbee3cc538eb54040368bf69bdd2434",
   "risk": "consent",
   "auto_merge": false
 }

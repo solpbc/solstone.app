@@ -33,6 +33,8 @@ export async function runSpbLapseSweep(env, ctx, nowMs = Date.now()) {
       AND NOT EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id=b.account_id
         AND t.service='spb_hosted' AND (t.status='active' OR
           (t.status='past_due' AND coalesce(t.current_period_end,0) + ?3 >= ?4)))
+      AND NOT EXISTS (SELECT 1 FROM service_handoffs w WHERE w.account_id=b.account_id
+        AND w.service='spb' AND w.consumed_at IS NULL AND w.expires_at > ?1)
     ORDER BY b.lapsed_at, b.rowid ON CONFLICT DO NOTHING`).bind(nowMs, nowMs - LAPSE_RETENTION_MS, Number(env.RELAY_GRACE_DAYS || 14)*86400, Math.floor(nowMs/1000)).run();
   await env.DB.prepare('DELETE FROM spb_erase_challenges WHERE expires_at <= ?').bind(nowMs).run();
   return runSpbEraseJobs(env, ctx, nowMs, { reportLapse:true });

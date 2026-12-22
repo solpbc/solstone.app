@@ -463,6 +463,26 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
 }
 .grant .gt { font-weight: 600; color: var(--ink); margin-bottom: 2px; }
 .grant .gd { color: var(--ink-soft); font-size: 0.93rem; }
+.grant .gb { flex: 1; min-width: 0; }
+
+/* an expander inside a card: native <details>, opens in place. Ink, a caret that turns and no
+   underline, so it never reads as a link that leaves the page. */
+.fold > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
+  min-height: 44px; color: var(--ink); font-size: 0.9rem; font-weight: 600;
+}
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after {
+  content: ""; width: 7px; height: 7px; flex: none;
+  border-right: 1.75px solid var(--ink-soft); border-bottom: 1.75px solid var(--ink-soft);
+  transform: translateY(-2px) rotate(45deg); transition: transform 120ms ease;
+}
+.fold[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.fold > summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+.fold[open] { padding-bottom: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  .fold > summary::after { transition: none; }
+}
 
 /* standard footer — the quiet trust/transparency links live here, not in the menu */
 .footer {

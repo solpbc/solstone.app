@@ -141,6 +141,42 @@ describe('spb lapse sweep', () => {
     expect(calls).toEqual([]);
   });
 
+  it('waits for a turn-on that is under way, then sweeps the copy on its original date', async () => {
+    const service = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv: service });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_A, lapsedAt: OLD_LAPSE });
+    const prefix = prefixFor(accountId, INSTANCE_A);
+    const { calls } = installSweepS3State(service, { objectsByPrefix: { [prefix]: [prefix + 'original'] } });
+    const claims = async () => (await service.DB.prepare('SELECT COUNT(*) AS n FROM spb_erasures WHERE account_id=?').bind(accountId).first()).n;
+
+    const handoff = { handoffHash: 'waiting-turn-on', payloadEncrypted: 'sealed', createdAt: NOW, expiresAt: NOW + 30 * 60 * 1000 };
+    // Turned on again without a subscription: a new credential, and the same deletion date.
+    expect(await upsertSpbBinding(service.DB, {
+      accountId, instanceId: INSTANCE_A, tokenHash: 'again', nowMs: NOW, allowReplacement: true, serving: false, handoff,
+    })).toBe(true);
+    expect(await bindingRow(accountId, INSTANCE_A)).toMatchObject({ lapsed_at: OLD_LAPSE });
+
+    await runSpbLapseSweep(service, createExecutionContext(), NOW + 1);
+    expect(await claims()).toBe(0);
+    expect(calls).toEqual([]);
+
+    await runSpbLapseSweep(service, createExecutionContext(), handoff.expiresAt + 1);
+    expect(await claims()).toBe(1);
+  });
+
+  it('starts the lapse clock clean only for a sign-in that is served', async () => {
+    const service = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv: service });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_A, lapsedAt: RECENT_LAPSE });
+    const again = { accountId, instanceId: INSTANCE_A, nowMs: NOW, allowReplacement: true };
+    for (const tokenHash of ['first', 'second']) {
+      await upsertSpbBinding(service.DB, { ...again, tokenHash, serving: false });
+      expect(await bindingRow(accountId, INSTANCE_A)).toMatchObject({ lapsed_at: RECENT_LAPSE });
+    }
+    await upsertSpbBinding(service.DB, { ...again, tokenHash: 'paid', serving: true });
+    expect(await bindingRow(accountId, INSTANCE_A)).toMatchObject({ lapsed_at: null });
+  });
+
   it('starts re-enabled backups in a new prefix and ignores the completed erase on retry', async () => {
     const service = makeTestEnv();
     const { accountId } = await seedAccount({ testEnv: service });
