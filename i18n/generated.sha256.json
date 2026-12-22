@@ -4044,11 +4044,11 @@
   "catalog/translations/te/websites.ftl": "950dc95e98f2b5d8e6dc481e47dd1d56a878e016867f3b73399db90e95504f83",
   "catalog/translations/th/portal-small.ftl": "ad622e6d71dfe35fddbe02b3983f8f8c96e722dba0870d89cd0e874033acd00f",
   "catalog/translations/th/websites.ftl": "22bc5af128f658e58d598b48c0e48b874b212980e7cd372533351759874d3931",
-  "catalog/translations/zh-Hans/portal-small.ftl": "b9674fcba740e917c1fa5721500128c9a69487e37ef2a6b94796447721be98e0",
-  "catalog/translations/zh-Hans/websites.ftl": "b492c4999b5ecbdded6d421a7a1173d2ebd28c8020fe6608fced97be7528cd53",
+  "catalog/translations/zh-Hans/portal-small.ftl": "75cb2b4f2b159640ddbfb115baf77fdeabf6522bbc20cab0742915cbe9c8b011",
+  "catalog/translations/zh-Hans/websites.ftl": "82e024246157c8f7427e47cd36788b13ed417547a277e64ece1558eb5957b790",
   "compiler.json": "1ad5ec246fcf7d96a7e153bc39cbae677d6fab0f9fa067ca701fa886bcf38a32",
   "generated/esm/account/api.mjs": "a66d252ca5c9a8032ac005d750f58728156f379c4ac6848b9726d5cf150c9c73",
-  "generated/esm/account/catalogs.mjs": "e750ddb89265bfa09141ae64c7bdf1ec09f757ba0a2553d31e75327274fbcdef",
+  "generated/esm/account/catalogs.mjs": "9806b1dfe7143a5c0ad3ae79be7e63e2149cd6317ae158fd400333f1034083a3",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
   "generated/esm/vendor/fluent-bundle/VERSION": "f5e9382967c9833066a55808829f3750fc8e1181b170cafd222c37048bb49a77",
   "generated/esm/vendor/fluent-bundle/ast.d.ts": "45d3d5cdac629749c44d3107cc0ff9c1f3e186e2bb2c99014f8d1fe62e520e07",
@@ -4071,5 +4071,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "79c21c6aa5606577cd0141affe869a98deb476e71a339fa926e20ccaebdd7000",
-  "generated/esm/website/catalogs.mjs": "e4c76d06a02e357de401a3414f483c817fc3fae78d38662edd8eafa6f2dd72d5"
+  "generated/esm/website/catalogs.mjs": "28bcf80cf6df22f7017847b3f5be570b264b1766e7d5d4583e947aac391f6735"
 }

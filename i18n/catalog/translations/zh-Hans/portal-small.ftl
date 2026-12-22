@@ -116,19 +116,19 @@ account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
 
 account.backuperase.keyintrobrowser = 输入这份备份当前的 64 字符恢复密钥。浏览器会在你的设备上为一次性验证签名，绝不会将密钥发送给 { $slot-1 }。
 
-account.backuperase.keyonlyemailonly = 你的这项登录没有在 { $startedTime } 备份开始之前登记的通行密钥，所以立刻删除需要恢复密钥。
+account.backuperase.keyonlyemailonly = 你的这项登录没有在备份开始（{ $startedTime }）前登记的通行密钥，所以立刻删除需要恢复密钥。
 
-account.backuperase.keyonlynewerpasskey = 你的通行密钥都不是在 { $startedTime } 备份开始之前登记的。立刻删除需要恢复密钥。
+account.backuperase.keyonlynewerpasskey = 你的通行密钥都不是在备份开始（{ $startedTime }）前登记的。立刻删除需要恢复密钥。
 
 account.backuperase.keyonlyunknownstart = { $slot-1 } 未能确认那个 journal 的备份最初是何时开始的，所以不能用通行密钥删除。改用恢复密钥。
 
-account.backuperase.keyprogresscount = 64 个字符中的 { $count } 个
+account.backuperase.keyprogresscount = { $count } / 64 个字符
 
-account.backuperase.keyprogressready = 64 个字符中的 64 个 · 可以在你的设备上签名
+account.backuperase.keyprogressready = 64 / 64 个字符 · 可以在你的设备上签名
 
 account.backuperase.keytitle = 恢复密钥
 
-account.backuperase.keytrustbody = 你的浏览器只用恢复密钥签署一次请求，然后清空这个字段。密钥本身从不通过网络发送。网页运行的是 { $slot-1 } 从 { $slot-2 } 提供的代码，所以只有在你信任那段代码会在你的设备上签名时，才输入恢复密钥。
+account.backuperase.keytrustbody = 你的浏览器只用恢复密钥为一次性请求签名，然后清空这个字段。密钥本身从不通过网络发送。网页运行的是 { $slot-1 } 从 { $slot-2 } 提供的代码，所以只有在你信任那段代码会在你的设备上签名时，才输入恢复密钥。
 
 account.backuperase.keytrustsummary = 你的恢复密钥如何留在你的设备上
 
@@ -138,7 +138,7 @@ account.backuperase.legacynokeybody = 那份备份还不能用恢复密钥删除
 
 account.backuperase.legacynokeysummary = 为什么这里不显示恢复密钥这一项
 
-account.backuperase.listheading = { $slot-1 } 保有的备份
+account.backuperase.listheading = { $slot-1 } 保存的备份
 
 account.backuperase.listleadmany = 在下面选择一个 journal，只删除它的加密副本。删除一份备份不会影响你的其他备份、任何加密备份订阅，以及你设备上的 journal。
 
@@ -186,7 +186,7 @@ account.backuperase.proofkeyonlyheading = 用那份备份的恢复密钥确认
 
 account.backuperase.proofpasskeyonlyheading = 用更早的通行密钥确认
 
-account.backuperase.proofpasskeyonlyintro = 使用一个在 { $startedTime } 备份开始之前登记的通行密钥，立刻删除所选备份。
+account.backuperase.proofpasskeyonlyintro = 使用在备份开始（{ $startedTime }）前登记的通行密钥，立刻删除所选备份。
 
 account.backuperase.rowdetailnostart = 没有存档的开始日期
 
@@ -336,7 +336,7 @@ account.closurebackup.medialine = 如果你已将媒体移出本机并存入备�
 
 account.closurebackup.reclaimlink = 取回一份加密备份
 
-account.closurebackup.reviewheading = 关闭什么，以及何时
+account.closurebackup.reviewheading = 关闭的内容与时间
 
 account.closurebackup.reviewlead = 你一确认，服务就停止。72 小时后，你的这项登录关闭，任何订阅也结束。在那之前，你可以保留这项登录。
 
@@ -396,7 +396,7 @@ account.deletion.datatransparency = 数据透明
 
 account.deletion.datatransparency2 = 数据透明
 
-account.deletion.downloadwhatsolpbcholds = 下载 { $slot-1 } 保有的内容
+account.deletion.downloadwhatsolpbcholds = 下载 { $slot-1 } 保存的内容
 
 account.deletion.entercodewejustemailedyou = 输入我们刚刚发给你的验证码。
 
@@ -404,7 +404,7 @@ account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = 从你确认�
 
 account.deletion.ifsolpbcrunsyourencryptedbackup = 如果 { $slot-1 } 运营你的加密备份，关闭时还会删除其存储中的加密副本，不再按订阅通常结束时的做法保留 30 天。如果你把媒体移出本机并存入这份备份，备份就是这些媒体的唯一副本。副本将永久消失，因此在确认前把这些媒体恢复到你的设备上。
 
-account.deletion.ifyoudidntaskforthis = 如果你没有要求这个，可以忽略这封电子邮件。
+account.deletion.ifyoudidntaskforthis = 如果你没有发起此请求，可以忽略这封电子邮件。
 
 account.deletion.ifyousetuppasskeyconfirmwith = 如果你设置了通行密钥，也用它确认。
 
@@ -436,7 +436,7 @@ account.deletion.sendcode = 发送验证码
 
 account.deletion.sendconfirmationcode = 发送确认验证码
 
-account.deletion.solpbcisdeletingwhatitheld = { $slot-1 } 正在删除它为你的这项登录保有的内容。
+account.deletion.solpbcisdeletingwhatitheld = { $slot-1 } 正在删除它为你的这项登录保存的内容。
 
 account.deletion.thatcodeisinvalidorexpired = 这个验证码无效或已过期。
 
@@ -448,7 +448,7 @@ account.deletion.thatrequestdidntgothroughgo = 那个请求没有成功。返回
 
 account.deletion.thereisproblem = 出了点问题
 
-account.deletion.thisendseveryserviceonyoursign = 这会结束你的这项登录上的每一项服务，并关闭这项登录。然后 { $slot-1 } 删除它为这项登录保有的内容。
+account.deletion.thisendseveryserviceonyoursign = 这会结束你的这项登录上的每一项服务，并关闭这项登录。然后 { $slot-1 } 删除它为这项登录保存的内容。
 
 account.deletion.thisistakinglongerthanusualsol = 这比平时更久。{ $slot-1 } 会继续尝试，直到每一部分都完成。
 
@@ -460,7 +460,7 @@ account.deletion.useyourpasskey = 使用你的通行密钥
 
 account.deletion.verifiedemailisrequiredcontinue = 需要已验证的电子邮件地址才能继续
 
-account.deletion.verifycode = 验证验证码
+account.deletion.verifycode = 确认验证码
 
 account.deletion.wecantshowwherethisstands = 我们现在无法显示当前处理状态。
 
@@ -486,7 +486,7 @@ account.deletion.yoursignin2 = 你的这项登录
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = 你的这项登录将在 { $deadline } 关闭。在那之前，你可以改变主意。
 
-account.deletion.yoursigninisclosedandsol = 你的这项登录已关闭，{ $slot-1 } 已删除它为这项登录保有的内容，隐私政策点名的少数记录除外。你的 journal 仍在你的设备上。
+account.deletion.yoursigninisclosedandsol = 你的这项登录已关闭，{ $slot-1 } 已删除它为这项登录保存的内容，隐私政策点名的少数记录除外。你的 journal 仍在你的设备上。
 
 account.deletion.youvealreadyaskedcloseyoursign = 你已经要求关闭这项登录。
 
@@ -572,7 +572,7 @@ account.enable.moveyoursubscriptionthisjournalreleaseother = 要把订阅移到�
 
 account.enable.nothingisselectedyet = 还没有选择。
 
-account.enable.onesubscriptioncoversonejournalandyours = 一份订阅覆盖一个 journal，而你的订阅已经覆盖了另一个，所以这里没有打开任何东西。
+account.enable.onesubscriptioncoversonejournalandyours = 一份订阅仅适用于一个 journal，而你的订阅已绑定到另一个 journal，因此这里没有打开任何服务。
 
 account.enable.onlyonejournalattimecanback = 在这里允许访问后，你可以用恢复密钥浏览恢复点，而不改变这份备份。在你恢复的 journal 完成恢复并接手备份之前，任何其他 journal 都可以继续向那份副本备份。
 
@@ -604,15 +604,15 @@ account.enable.seeyoursubscription = 查看你的订阅
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } 删除了一份加密副本
 
-account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项登录下保有加密副本
+account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项登录下保存加密副本
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保有一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } 保存你的 journal 副本。副本在离开你的设备前就已在设备上加密，只有你能读取。{ $slot-2 } 不保存你的恢复密钥副本。恢复时，需要用恢复密钥，并登录服务门户。如果丢失密钥，任何人都无法恢复备份，{ $slot-3 } 也不能。
 
-account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } 收到了恢复你的 journal 的请求。{ $slot-2 } 为你保有不止一份加密副本。选择要恢复哪一份。
+account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } 收到了恢复你的 journal 的请求。{ $slot-2 } 为你保存了不止一份加密副本。选择要恢复哪一份。
 
-account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } 收到了恢复你的 journal 的请求。这是 { $slot-2 } 为你保有的加密副本：
+account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } 收到了恢复你的 journal 的请求。这是 { $slot-2 } 为你保存的加密副本：
 
 account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } 运行中继，让你在自己的网络之外也能连上你的 journal。中继只转发加密字节：{ $slot-2 } 无法读取经过中继的内容。在你自己的网络上，连接你的 journal 始终免费，也不经过中继。
 
@@ -642,7 +642,7 @@ account.enable.youchoosewhatitmayseeyour = 你可以决定智能体能看到哪�
 
 account.enable.yourjournalmustverifybeforeitsends = 你的 journal 必须在发送之前先验证
 
-account.enable.yoursubscriptioncoversanotherjournal = 你的订阅覆盖的是另一个 journal
+account.enable.yoursubscriptioncoversanotherjournal = 你的订阅已绑定另一个 journal
 
 account.export.afterrequestclosesonlyitsidentifierdates = 请求关闭之后，只留下它的标识、日期、状态，以及内容已移除的标记
 
@@ -740,7 +740,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = 未带电
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = 你的 journal 内容留在 journal 中，服务门户不会为这项登录保存这些内容。
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = 你的收据和过往扣款由 { $slot-1 } 保有，不包含在内。到 { $slot-2 } 的账单门户查看并下载：用 { $slot-3 } 处的管理账单按钮打开它。此文件包含与你的这项登录一起保有的 { $slot-4 } 客户参考号。
+account.ownerexportretained.yourreceiptsandpastchargesareheld = 你的收据和过往扣款由 { $slot-1 } 保存，不包含在内。到 { $slot-2 } 的账单门户查看并下载：用 { $slot-3 } 处的管理账单按钮打开它。此文件包含与你的这项登录一起保存的 { $slot-4 } 客户参考号。
 
 account.passkey.addpasskey = 添加通行密钥
 
@@ -862,7 +862,7 @@ account.portal.downloadbelowcarrieseachthemsupportrequests = 下面的下载包�
 
 account.portal.downloadfile = 下载文件
 
-account.portal.downloadwhatsolpbcholdsbeforeyour = 在你的这项登录关闭之前，下载 { $slot-1 } 保有的内容
+account.portal.downloadwhatsolpbcholdsbeforeyour = 在你的这项登录关闭之前，下载 { $slot-1 } 保存的内容
 
 account.portal.entercodesentyourverifiedemailaddress = 输入发送到你已验证的电子邮件地址的验证码。
 
@@ -894,7 +894,7 @@ account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = 如果你有一�
 
 account.portal.ifyourjournalstillshows = 如果你的 journal 仍把
 
-account.portal.itsonefilewhatsheld = 这是一份文件，装着为你的这项登录保有的内容。我们会用电子邮件发给你一个验证码，以确认是你；如果你有通行密钥，也要用它确认。
+account.portal.itsonefilewhatsheld = 这是一份文件，包含为你的这项登录保存的内容。我们会用电子邮件发给你一个验证码，以确认是你本人；如果你有通行密钥，也要用它确认。
 
 account.portal.iunderstand = 我理解
 
@@ -916,7 +916,7 @@ account.portal.lastpaymentdidntgothroughreaching = 上一笔付款未能完成�
 
 account.portal.lastpaymentdidntgothroughyour = 上一笔付款未能完成。无论哪种情况，你的地址都会为你保留。管理账单即可修复。
 
-account.portal.lastseen = 最近出现
+account.portal.lastseen = 上次出现
 
 account.portal.lastsignin = 最近登录
 
@@ -932,7 +932,7 @@ account.portal.minuteago = { $count ->
 
 account.portal.n6digitcode = 6 位验证码
 
-account.portal.n72hoursareupsothiscan = 72 小时已到，所以现在无法停止。{ $slot-1 } 正在删除它为你的这项登录保有的内容。
+account.portal.n72hoursareupsothiscan = 72 小时已到，所以现在无法停止。{ $slot-1 } 正在删除它为你的这项登录保存的内容。
 
 account.portal.needsanactivesubscriptionbeforeitcanturnonyour = 要先有有效的订阅才能打开。你的同意已保存。先设置一项，然后把
 
@@ -958,7 +958,7 @@ account.portal.onceyousigninthispagelists = 你一旦登录，这个页面会列
 
 account.portal.oneoffnotice = 一次性通知
 
-account.portal.onesubscriptioncoversonejournalturnit = 一份订阅覆盖一个 journal。从那个 journal 打开它。
+account.portal.onesubscriptioncoversonejournalturnit = 一份订阅仅适用于一个 journal。从那个 journal 打开这项服务。
 
 account.portal.openyourservices = 打开你的服务
 
@@ -1046,9 +1046,9 @@ account.portal.support = 支持
 
 account.portal.terms = 条款
 
-account.portal.thatcodedidntworktryagain = 那个验证码没用。重试，或申请一个新的。
+account.portal.thatcodedidntworktryagain = 这个验证码无效。重试，或申请一个新的。
 
-account.portal.thatlinkdidntwork = 那个链接没用
+account.portal.thatlinkdidntwork = 这个链接无法使用
 
 account.portal.thecodeexpiresin10minutes = 验证码将在 10 分钟后过期。
 
@@ -1078,7 +1078,7 @@ account.portal.updateyourjournalonthecomputeritrunsonthenturn = 在运行 journa
 
 account.portal.validfor = 有效期
 
-account.portal.verifycode = 验证验证码
+account.portal.verifycode = 确认验证码
 
 account.portal.verifywithpasskey = 用通行密钥验证
 
@@ -1088,15 +1088,15 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = 我们从不保�
 
 account.portal.whatleavesyourdevice = 什么会离开你的设备
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保有的内容在
+account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保存的内容在
 
-account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保有的内容在
+account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存的内容在
 
 account.portal.whatwouldyoulikeuseitfor = 你想用它做什么？（可选）
 
 account.portal.whatyoutoldusyouduse = 你告诉我们你会用它做什么
 
-account.portal.whereitgoes = 它去向哪里
+account.portal.whereitgoes = 发往哪里
 
 account.portal.yes = 是
 
@@ -1108,7 +1108,7 @@ account.portal.youallowed2 = 你已允许
 
 account.portal.youcanturnitofffromthejournalanytime = 你可以随时从 journal 关闭它。
 
-account.portal.youneverhavepayusyourjournal = 你从不必向我们付费。你的 journal 可以用本机模型在你自己的电脑上思考，也可以用你自己的模型，两种方式 { $slot-1 } 都不在路径上。订阅只用于 { $slot-2 } 为你运行的机密硬件。
+account.portal.youneverhavepayusyourjournal = 你从不必向我们付费。你的 journal 可以用本机模型在你自己的电脑上思考，也可以用你自己的模型，两种方式都不经过 { $slot-1 }。订阅只用于 { $slot-2 } 为你运行的机密硬件。
 
 account.portal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，而且只属于你。
 
@@ -1366,9 +1366,9 @@ account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = 会离开你�
 
 account.services.modelissameeitherwayparakeettdt = 两种方式使用同一个模型：parakeet-tdt-0.6b-v3，与设备上的 solstone 应用使用同一代 parakeet。你的 journal 会核验服务所用模型的身份。没有更高级的版本，也没有任何功能留给这项服务独享。
 
-account.services.modelsolpbcrunsitselfnothird = { $slot-1 } 自己运行的模型。路径上没有第三方 AI 提供商。
+account.services.modelsolpbcrunsitselfnothird = { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商。
 
-account.services.modelsolpbcrunsitselfwithno = { $slot-1 } 自己运行的模型，路径上没有第三方 AI 提供商。它运行在 { $slot-2 } 中由 { $slot-3 } 运营的机密 GPU 上，硬件边界把云主机排除在所处理的内容之外。
+account.services.modelsolpbcrunsitselfwithno = { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商。它运行在 { $slot-2 } 中由 { $slot-3 } 运营的机密 GPU 上，硬件边界把云主机排除在所处理的内容之外。
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }confidential processing 可用于这项登录
 
@@ -1410,7 +1410,7 @@ account.services.notificationscomewithsolstonefreewithno = 通知随 solstone �
 
 account.services.notificationsreachyouonyourdeviceswhen = 当有值得看一眼的事情时，通知会到达你的设备：一条简短的提示，从不是完整的内容。
 
-account.services.notificationsreachyouwhentheressomething = 当有值得看一眼的事情时，通知会到达你。
+account.services.notificationsreachyouwhentheressomething = 当有值得看一眼的事情时，你会收到通知。
 
 account.services.notnow = 暂不
 
@@ -1446,7 +1446,7 @@ account.services.or999monthtaxincludedper = 或 $9.99 / 月 · 含税 · 按 jou
 
 account.services.oruseyourowndomain = 或使用你自己的域名
 
-account.services.pointsolstoneatyourownstoragebackblaze = 把 solstone 指向你自己的存储：backblaze b2、s3，或任何存储桶。{ $slot-1 } 始终不在路径上。
+account.services.pointsolstoneatyourownstoragebackblaze = 把 solstone 指向你自己的存储：backblaze b2、s3，或任何存储桶。全程不经过 { $slot-1 }。
 
 account.services.privacypolicy = 隐私政策
 
@@ -1578,7 +1578,7 @@ account.services.wecouldntdecryptyouremailaddress = 我们无法解密你的电�
 
 account.services.whatanagentgets = 智能体能得到什么
 
-account.services.whatdoesnt = 什么不会
+account.services.whatdoesnt = 什么不会离开
 
 account.services.whatleavesyourdevice = 什么会离开你的设备
 
@@ -1586,9 +1586,9 @@ account.services.whatskept = 保留了什么
 
 account.services.whatsnewinsolstone = solstone 的新内容
 
-account.services.whatsolpbcholdsforyoursign = { $slot-1 } 为你的这项登录保有的内容，附有一份下载。
+account.services.whatsolpbcholdsforyoursign = { $slot-1 } 为你的这项登录保存的内容，附有一份下载。
 
-account.services.whatsolpbcholdsforyoursign2 = { $slot-1 } 为你的这项登录保有的内容。
+account.services.whatsolpbcholdsforyoursign2 = { $slot-1 } 为你的这项登录保存的内容。
 
 account.services.whatyoupayforandwhenit = 你的付费项目及其续订时间。
 
@@ -1640,7 +1640,7 @@ account.services.yourlastpaymentdidntgothrough2 = 你的上一笔付款未能完
 
 account.services.yourlastpaymentdidntgothrough3 = 你的上一笔付款未能完成。管理账单，让加密备份继续运行。在你处理此事期间，你的加密副本是安全的。
 
-account.services.yourlastpaymentdidntgothrough4 = 你的上一笔付款未能完成。管理账单，让你的专用网络在你离开时仍可到达。无论哪种情况，你自己的网络都保持免费。
+account.services.yourlastpaymentdidntgothrough4 = 你的上一笔付款未能完成。管理账单，让你的专用网络在你离开时仍可连接。无论哪种情况，你自己的网络都保持免费。
 
 account.services.yourlastpaymentneedsattention = 你的上一笔付款需要处理
 
@@ -1704,9 +1704,9 @@ account.signin.enteryouremailand6digitcode = 输入你的电子邮件地址和�
 
 account.signin.foronetimecodewhenyoudon = 通行密钥不在手边时，用于接收一次性验证码。
 
-account.signin.howyougetintothispagemanage = 你如何进入此页面来管理你的服务。solstone 本身从不要求你登录。登录只存在于这里。
+account.signin.howyougetintothispagemanage = 用于进入此页面管理你的服务。solstone 本身从不要求你登录。登录只存在于这里。
 
-account.signin.howyousigninaddmorethan = 你如何登录。添加不止一个，用于备份或第二台设备。
+account.signin.howyousigninaddmorethan = 用于登录。添加多个，用作备用或供第二台设备使用。
 
 account.signin.itexpires10minutesafterwesentit = { $slot-1 }它在我们发出之后 10 分钟过期。
 
@@ -1876,7 +1876,7 @@ account.support.thisearlieractionispermanentlysuppressedreview = 先前的操作
 
 account.support.thisrequestchangedbeforethisactioncould = 这个操作完成之前，请求已经变了。
 
-account.support.thissolvedit = 这就解决了
+account.support.thissolvedit = 问题已解决
 
 account.support.thosefilesdonotmatchearlierbatch = 这些文件与先前的一批不符。查看一个新的附件操作。
 
@@ -1908,7 +1908,7 @@ account.support.wecouldntloadactiverequeststry = 我们未能加载进行中的�
 
 account.support.wecouldntloadclosedrequeststry = 我们未能加载已关闭的请求。重试。
 
-account.support.wecouldntloadyoursupportright = 我们现在未能加载你的支持。过一会儿重试。
+account.support.wecouldntloadyoursupportright = 我们现在未能加载你的支持请求。过一会儿重试。
 
 account.support.weneedverifiedemailbeforeyoucan = 需要已验证的电子邮件地址才能发起请求。
 
@@ -2014,9 +2014,9 @@ account.transparency.derivedratelimitkey = 派生的速率限制密钥
 
 account.transparency.deviceandbrowserlabel = 设备和浏览器标签
 
-account.transparency.downloadwhatsolpbcholds = 下载 { $slot-1 } 保有的内容
+account.transparency.downloadwhatsolpbcholds = 下载 { $slot-1 } 保存的内容
 
-account.transparency.downloadwhatsolpbcholds2 = 下载 { $slot-1 } 保有的内容
+account.transparency.downloadwhatsolpbcholds2 = 下载 { $slot-1 } 保存的内容
 
 account.transparency.eachtimejournalaskedforbackupaccess = journal 每次请求访问备份的记录，以及是否获准访问。
 
@@ -2092,13 +2092,13 @@ account.transparency.millisecondsclaimnotanexpiry = 发送登记时间（毫秒�
 
 account.transparency.millisecondssinceunixepoch = 自 Unix 纪元起的毫秒数
 
-account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = 已确认的中继与支持信封的最早到期
+account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = 已确认的中继与支持信封的最早到期时间
 
 account.transparency.nameyougavethispasskeyorits = 你给这个通行密钥起的名称，未命名时用它的验证器型号，或者只写通行密钥
 
 account.transparency.networkaddresshash = 网络地址哈希
 
-account.transparency.noneheld = 未保有任何内容。
+account.transparency.noneheld = 未保存任何内容。
 
 account.transparency.nopasskeys = 没有通行密钥。
 
@@ -2182,7 +2182,7 @@ account.transparency.retainedlastschedulingcoordinate = 保留的最近一次安
 
 account.transparency.retainedterminaldeletiondisposition = 保留的删除最终状态
 
-account.transparency.retiredauthenticationcoordinate = 已退役的身份验证坐标
+account.transparency.retiredauthenticationcoordinate = 已退役身份验证对应的实例标识
 
 account.transparency.retiredbackupauthenticationtokens = 已退役的备份身份验证令牌
 
@@ -2240,7 +2240,7 @@ account.transparency.subscriptionsyouwithdrewfromwithin14days = 你在 14 天内
 
 account.transparency.supportrequests = 支持请求
 
-account.transparency.terminalcompletionstate = 终止完成状态
+account.transparency.terminalcompletionstate = 最终完成状态
 
 account.transparency.thankyounote = 感谢说明
 
@@ -2310,11 +2310,11 @@ account.transparency.yourservices = 你的服务
 
 account.transparency.yourservicesandtheirstatus = 你的服务及其状态
 
-account.transparency.yoursolstoneservicessignin = 你的 solstone 服务这项登录
+account.transparency.yoursolstoneservicessignin = 你的这项 solstone 服务登录
 
 account.transparency.yoursupportpage = 你的支持页面
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = 你的支持请求由支持服务保有，该服务由 { $slot-1 } 另行运行，并显示在
+account.transparency.yoursupportrequestsareheldbythesupportservicew = 你的支持请求由支持服务保存，该服务由 { $slot-1 } 另行运行，并显示在
 
 account.withdrawal.back = 返回
 account.portal.english.notice = 条款、隐私政策以及结账、取消订阅和撤回步骤为英语。如果你有问题，在 support.solstone.app 提问。

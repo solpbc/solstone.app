@@ -196,7 +196,7 @@ site.brand.thecreams = 奶油色
 
 site.brand.theinstallediconlookcreamsquirclebaked = 安装后的图标外观 { $slot-1 } 奶油色超椭圆已预置在内（转角透明）；用于幻灯片、文档 { $slot-2 } 一般使用
 
-site.brand.thelogobesidesolstonewithnodomain = 标志放在 { $slot-1 }{ $slot-2 }{ $slot-3 } 旁边，没有域名后缀，并把标志放大到与文字标志相称。它用于赞助墙、合作方网格，以及任何一排标志中，上面那套叠放的标志与名称的锁定组合，挨着另一个品牌自己的图标加文字标志的锁定组合时会显得分量不足。叠放的那套保留 { $slot-4 }.app{ $slot-5 }；这一套挨着其他品牌的名称，而不是它们的域名。
+site.brand.thelogobesidesolstonewithnodomain = 标志放在 { $slot-1 }{ $slot-2 }{ $slot-3 } 旁边，没有域名后缀，并把标志放大到与文字标志相称。它用于赞助墙、合作方网格，以及任何这样的一排标志：上面那套叠放的标志与名称的锁定组合挨着另一个品牌自己的图标加文字标志的锁定组合时，会显得分量不足。叠放的那套保留 { $slot-4 }.app{ $slot-5 }；这一套挨着其他品牌的名称，而不是它们的域名。
 
 site.brand.thelogofullcoloronlight = 标志，全彩 { $slot-1 } 在浅色上
 
@@ -640,7 +640,7 @@ site.brandmerch.aroundclothoninkwiththe = 圆布巾以 ink 为底，太阳仪是
 
 site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }图稿。{ $slot-2 }发送矢量图，每个形状都转成轮廓，不要未转曲的文字。底铺到边缘的地方，加上出血；1/8 in 是一个合适的起点。
 
-site.brandmerch.asetofthreemorningnoonand = 一套三只：早晨、正午和傍晚。每只马克杯在自己的时刻带上标志，很大，并被杯子的边缘裁切。
+site.brandmerch.asetofthreemorningnoonand = 一套三只：早晨、正午和傍晚。每只马克杯带有各自时刻的标志，很大，并被杯子的边缘裁切。
 
 site.brandmerch.ashirtcarriesthelogoasa = 上衣把标志做成随面料起伏的大幅叠印，所以只有衣服的边缘裁切它。从不在胸口，从不在口袋上。每个设计都做在 cream 上，也做在 ink 上。
 
@@ -732,7 +732,7 @@ site.brandmerch.thenoonmugthelogohighin = 正午的马克杯：标志高高地�
 
 site.brandmerch.thephonecase = 手机壳
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = 圆布巾在 ink 上以 cream 带上太阳仪。口袋布巾的标志在上午中间从左上进来，{ $slot-1 } 在右下。方布巾把上下叠放的标志与名称的锁定组合放在右下偏低处，离边缘大约 0.4 in，用 cream 或 ink。
+site.brandmerch.theroundclothcarriesthesolarinstrument = 圆布巾在 ink 底色上带有 cream 色的太阳仪。口袋布巾的标志在上午中间从左上进来，{ $slot-1 } 在右下。方布巾把上下叠放的标志与名称的锁定组合放在右下偏低处，离边缘大约 0.4 in，用 cream 或 ink。
 
 site.brandmerch.thesolarinstrument = 太阳仪
 
