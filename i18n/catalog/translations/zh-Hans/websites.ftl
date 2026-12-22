@@ -732,7 +732,7 @@ site.brandmerch.thenoonmugthelogohighin = 正午的马克杯：标志高高地�
 
 site.brandmerch.thephonecase = 手机壳
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = 圆布巾在 ink 底色上带有 cream 色的太阳仪。口袋布巾的标志在上午中间从左上进来，{ $slot-1 } 在右下。方布巾把上下叠放的标志与名称的锁定组合放在右下偏低处，离边缘大约 0.4 in，用 cream 或 ink。
+site.brandmerch.theroundclothcarriesthesolarinstrument = 圆布巾在 ink 底色上带有 cream 色的太阳仪。口袋布巾上是上午时分的标志，从左上角进来，{ $slot-1 } 在右下。方布巾把上下叠放的标志与名称的锁定组合放在右下偏低处，离边缘大约 0.4 in，底色为 cream 或 ink。
 
 site.brandmerch.thesolarinstrument = 太阳仪
 
@@ -2930,7 +2930,7 @@ site.integrate.audioclipsneedtranscriptsandits = 音频片段需要转写及其�
 
 site.integrate.calendarresultscarryajournallink = 来自搜索和获取结果的日历条目会带有一个 journal 链接，指向该日程所在的日子，或记录某次变更的日子——哪怕是安静的日子或未来的日子。{ $slot-1 } 只保留一种版本：{ $slot-2 } 表示按目前状态列在发生当天，{ $slot-3 } 表示每条变更按其记录当天列出；不传则两者都返回。{ $slot-4 } 只保留变更记录在指定日期或之前的日历条目，用于按更早日期回溯；它过滤的是你 journal 目前留存的内容，不会重放之后的编辑或移除。两者都需要日历权限、无需查询词即可工作，且不能与 { $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 } 或 calendar 以外的种类并用。
 
-site.integrate.cycleandpregnancyneedsbodyandits = 只有普通的身体访问权限时，无法读取周期与怀孕条目，包括月经周期、生育能力、怀孕以及来自 { $slot-1 } 或 { $slot-2 } 的相关记录。必须有身体访问权限，并以 { $slot-3 } 授予周期与怀孕选项。已有的身体连接也要等你打开该选项后才能读取这些条目。
+site.integrate.cycleandpregnancyneedsbodyandits = 只有普通的身体访问权限时，无法读取经期与怀孕条目，包括月经周期、生育能力、怀孕以及来自 { $slot-1 } 或 { $slot-2 } 的相关记录。必须有身体访问权限，并以 { $slot-3 } 授予经期与怀孕选项。已有的身体连接也要等你打开该选项后才能读取这些条目。
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }，{ $slot-4 } / { $slot-5 }（HH:MM），{ $slot-6 }，{ $slot-7 }，{ $slot-8 }，{ $slot-9 }，{ $slot-10 }，{ $slot-11 }，{ $slot-12 }，{ $slot-13 }
 
@@ -2942,7 +2942,7 @@ site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } 接受显�
 
 site.integrate.experiencesareyourjournalsthirdpersonaccounts = 经历是你的 journal 对值得注意的事件所作的第三人称叙述，每一段由一项或多项活动归组而成，带有标题、摘要和按顺序排列的时刻。带有摘要时，{ $slot-1 } 在此连接可以读取的分面里按标题、摘要和时刻匹配它们，{ $slot-2 } 完整读取一段，并带上其活动的详细信息。{ $slot-3 } 为单独的一周列出它们，也在日期范围的第一页列出。已隐藏的经历会被排除，每一段上的人、地点、照片和截图都遵循该连接的权限。
 
-site.integrate.facetswithtranscriptsorbody = 摘要，带有转写、消息、glows、交易、屏幕文字、身体、笔记、文档、照片或社交媒体
+site.integrate.facetswithtranscriptsorbody = 摘要，带有转写、消息、glow、交易、屏幕文字、身体、笔记、文档、照片或社交媒体
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }、{ $slot-2 } 和 { $slot-3 } 也接受 { $slot-4 }：一次调用最多读取 12 条引用。每一项按你给出的顺序带有自己的结果或错误。某一项达到批大小上限时单独读取它，并且 { $slot-5 } 只与单个 { $slot-6 } 一起使用。{ $slot-7 } 接受 { $slot-8 }，用于 { $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 } 或 { $slot-13 } 中每一天内的一条摘要。{ $slot-14 } 给出列为在场或被听到的人数，以及每天最多 50 个其他人。摘要只使用此连接可以读取的内容；它读不到的种类改为返回一条说明。
 
@@ -2990,7 +2990,7 @@ site.integrate.mcpoverstreamablehttpprotocol = 基于 Streamable HTTP 的 MCP，
 
 site.integrate.mcpresourcesthepictureandaudioaddresses = MCP 资源：图片和音频地址
 
-site.integrate.n5persigninattempt20from = 每次登录尝试 5 次。同一来源达到 20 次，就会锁定这个码，直到你新建一个。
+site.integrate.n5persigninattempt20from = 每次登录尝试 5 次。同一来源达到 20 次，就会锁定这个配对码，直到你新建一个。
 
 site.integrate.nonetheownerpicksthegranton = 无。拥有者在同意页上选择访问权限，你的客户端通过 { $slot-1 } 得知结果。
 
@@ -3039,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、�
 
 site.integrate.suggestions = 更正建议
 
-site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、glows、交易、原始交易明细、家庭、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会获得截图；有转写的连接，只有在你打开消息之后才会获得写下的聊天和电子邮件，并且只有在你打开包含音频之后才会获得音频片段。
+site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选“包含音频”、消息、glow、交易、原始交易明细、家庭、屏幕文字、“包含截图”、身体、经期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得交易摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开“包含截图”之后才会获得截图；有转写的连接，只有在你打开“消息”之后才会获得写下的聊天和电子邮件，并且只有在你打开“包含音频”之后才会获得音频片段。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = 当 { $slot-1 } 包含 photos 时，单独一周或日期范围的第一页还会在 { $slot-2 } 中按时间顺序列出整个跨度内的照片（最多 200 张），每张带有日期、已知时间、标题、引用和链接，不带描述。{ $slot-3 } 给出总数，{ $slot-4 } 表示实际数量超出列表容量，{ $slot-5 } 表示该计数不完整。调用 { $slot-6 } 时将 { $slot-7 } 设为 photos 且 { $slot-8 } 设为 true，即可读取超出列表的其余照片。
 
@@ -3053,11 +3053,11 @@ site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，�
 
 site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带 body 或只带 places。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接，以及你的 journal 留着的身体数据，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
+site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glow、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glows、交易、家庭、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
+site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glow、交易、家庭、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
 
-site.integrate.transcriptsscreentextorbody = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
+site.integrate.transcriptsscreentextorbody = 转写、消息、glow、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 }（其中任意一天，{ $slot-2 } 或 { $slot-3 }；省略时为当前这一周）
 
@@ -4426,7 +4426,7 @@ site.releases.installthesolstoneappforlinux = 安装用于 { $slot-2 } 的 { $sl
 
 site.releases.introandroid = 这些是 { $slot-1 } 应用自己的更改：它的来源、配对，以及它如何连上你的 journal。应用在 { $slot-3 } 上。来自我们的已签名副本不会自行更新，所以当前的那一份始终在{ $slot-5 }它的下载页{ $slot-6 }。
 
-site.releases.introwear = 手表应用自己的更改。它需要你的 { $slot-3 } 手机上的 { $slot-2 } 应用。从 { $slot-5 } 获取两者，或{ $slot-6 }直接从我们这里{ $slot-7 }下载两者。Play 副本和直接下载的副本无法相互连接。你的手机需要 { $slot-5 } 服务才能连接到手表。直接下载的副本不会自行更新。
+site.releases.introwear = 手表应用自己的更改。它需要你的 { $slot-3 } 手机上的 { $slot-2 } 应用。从 { $slot-5 } 获取两者，或{ $slot-6 }直接从我们这里{ $slot-7 }下载两者。Play 版和直接下载版无法相互连接。你的手机需要 { $slot-5 } 服务才能连接到手表。直接下载版不会自行更新。
 
 site.releases.iphoneappreleases = { $slot-1 } 应用发布的版本
 
@@ -4692,7 +4692,7 @@ site.features.takeoutphotoshead = Google Takeout 照片，原地扫描
 site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = 在 { $slot-1 } 上打开 Plugins，找到 { $slot-2 } 并选择 Set up { $slot-2 }。填写名称和描述，然后输入你 { $slot-3 } 地址中的 8 个字符
 site.integrate.chatgptauth = 选择 Continue
-site.integrate.glows = { $slot-1 }glows{ $slot-2 }：来自你的 glows 的口述文字、键入的想法和相机画面描述。不包含原始音频和相机画面。即使关闭了 glows，用到你 glows 的摘要和实体仍遵循各自的权限。
+site.integrate.glows = { $slot-1 }glow{ $slot-2 }：来自你的 glow 的口述文字、键入的想法和相机画面描述。不包含原始音频和相机画面。即使关闭了 glow，用到你 glow 的摘要和实体仍遵循各自的权限。
 site.integrate.home = { $slot-1 }家庭{ $slot-2 }包含来自 Home Assistant 的到达、离开、命名区域和家庭事件。只有在你勾选“家庭”并授予整个 journal 的访问权限时，智能体才能读取这些时刻。
 site.integrate.localmcpcli = 在 { $slot1 } 和 { $slot2 } 上（或在 mac 上 journal 应用的管理员终端中），运行 { $slot3 }（或 { $slot4 }），检查本机途径和配对窗口是否就绪，并输出本地设置命令。
 site.integrate.thunderbolt = { $slot-1 }

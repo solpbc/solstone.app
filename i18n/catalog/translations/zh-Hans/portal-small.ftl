@@ -486,7 +486,7 @@ account.deletion.yoursignin2 = 你的这项登录
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = 你的这项登录将在 { $deadline } 关闭。在那之前，你可以改变主意。
 
-account.deletion.yoursigninisclosedandsol = 你的这项登录已关闭，{ $slot-1 } 已删除它为这项登录保存的内容，隐私政策点名的少数记录除外。你的 journal 仍在你的设备上。
+account.deletion.yoursigninisclosedandsol = 你的这项登录已关闭，{ $slot-1 } 已删除它为这项登录保存的内容，隐私政策中列明的少数记录除外。你的 journal 仍在你的设备上。
 
 account.deletion.youvealreadyaskedcloseyoursign = 你已经要求关闭这项登录。
 
@@ -606,7 +606,7 @@ account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } 删除了一份加密�
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项登录下保存加密副本
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保有一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保存一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } 保存你的 journal 副本。副本在离开你的设备前就已在设备上加密，只有你能读取。{ $slot-2 } 不保存你的恢复密钥副本。恢复时，需要用恢复密钥，并登录服务门户。如果丢失密钥，任何人都无法恢复备份，{ $slot-3 } 也不能。
 
@@ -740,7 +740,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = 未带电
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = 你的 journal 内容留在 journal 中，服务门户不会为这项登录保存这些内容。
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = 你的收据和过往扣款由 { $slot-1 } 保存，不包含在内。到 { $slot-2 } 的账单门户查看并下载：用 { $slot-3 } 处的管理账单按钮打开它。此文件包含与你的这项登录一起保存的 { $slot-4 } 客户参考号。
+account.ownerexportretained.yourreceiptsandpastchargesareheld = 你的收据和过往扣款记录由 { $slot-1 } 保存，不包含在内。到 { $slot-2 } 的账单门户查看并下载：用 { $slot-3 } 处的管理账单按钮打开它。此文件包含与你的这项登录一起保存的 { $slot-4 } 客户参考号。
 
 account.passkey.addpasskey = 添加通行密钥
 
@@ -1088,9 +1088,9 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = 我们从不保�
 
 account.portal.whatleavesyourdevice = 什么会离开你的设备
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保存的内容在
+account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保存哪些内容，见
 
-account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存的内容在
+account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存哪些内容，见
 
 account.portal.whatwouldyoulikeuseitfor = 你想用它做什么？（可选）
 
@@ -1108,7 +1108,7 @@ account.portal.youallowed2 = 你已允许
 
 account.portal.youcanturnitofffromthejournalanytime = 你可以随时从 journal 关闭它。
 
-account.portal.youneverhavepayusyourjournal = 你从不必向我们付费。你的 journal 可以用本机模型在你自己的电脑上思考，也可以用你自己的模型，两种方式都不经过 { $slot-1 }。订阅只用于 { $slot-2 } 为你运行的机密硬件。
+account.portal.youneverhavepayusyourjournal = 你永远不必向我们付费。你的 journal 可以用本机模型在你自己的电脑上思考，也可以用你自己的模型，两种方式都不经过 { $slot-1 }。订阅只用于 { $slot-2 } 为你运行的机密硬件。
 
 account.portal.yourjournalisalwaysprivateonlyyours = 你的 journal 始终是私密的，而且只属于你。
 
@@ -1586,7 +1586,7 @@ account.services.whatskept = 保留了什么
 
 account.services.whatsnewinsolstone = solstone 的新内容
 
-account.services.whatsolpbcholdsforyoursign = { $slot-1 } 为你的这项登录保存的内容，附有一份下载。
+account.services.whatsolpbcholdsforyoursign = { $slot-1 } 为你的这项登录保存的内容，可下载。
 
 account.services.whatsolpbcholdsforyoursign2 = { $slot-1 } 为你的这项登录保存的内容。
 
@@ -1742,7 +1742,7 @@ account.signin.startover = 重新开始
 
 account.signin.verify = 验证
 
-account.signin.verifyyourcode = 验证你的验证码
+account.signin.verifyyourcode = 确认你的验证码
 
 account.signin.wecouldntverifythissignin = 我们未能验证这项登录
 
@@ -2314,7 +2314,7 @@ account.transparency.yoursolstoneservicessignin = 你的这项 solstone 服务�
 
 account.transparency.yoursupportpage = 你的支持页面
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = 你的支持请求由支持服务保存，该服务由 { $slot-1 } 另行运行，并显示在
+account.transparency.yoursupportrequestsareheldbythesupportservicew = 你的支持请求保存在由 { $slot-1 } 另行运行的支持服务中，并显示在
 
 account.withdrawal.back = 返回
 account.portal.english.notice = 条款、隐私政策以及结账、取消订阅和撤回步骤为英语。如果你有问题，在 support.solstone.app 提问。
