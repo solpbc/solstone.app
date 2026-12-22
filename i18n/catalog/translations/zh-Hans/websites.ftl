@@ -1706,7 +1706,7 @@ site.features.alwaysencryptedintransit = 传输过程中始终加密。
 
 site.features.alwaysencryptedintransitwhatadevice = 传输途中始终加密。设备收下的内容会留在本机，直到你的 journal 确认已保存。
 
-site.features.amapofyourdaysthatnever = 你那些天的地图，从不向地图服务询问{ $slot-1 }#{ $slot-2 }
+site.features.amapofyourdaysthatnever = 你每天去过哪里的地图，从不向地图服务查询{ $slot-1 }#{ $slot-2 }
 
 site.features.ameetingssummaryrewrittenaftera = 一次会议{ $slot-1 }的摘要，更正之后重写，并标为{ $slot-2 }由你更正{ $slot-3 }
 
@@ -1742,7 +1742,7 @@ site.features.appsoutcap = 常见密码管理器应用一开始就被排除；�
 
 site.features.appsoutpeek = 在应用里看看：用于 { $slot-2 } 的 { $slot-1 } 应用中的排除应用设置
 
-site.features.arecordingstaysonyourwristuntil = 在你的 apple watch、android 手表或 Garmin 手表上开始一次会话，说过的话就会通过你的手机进入你的 journal（Garmin 目前支持 android 手机）。每款手表应用都力求轻量，尽量只做必要的事。录音文件会留在手表上，直到{ $slot-1 }你的手机确认已经收到它{ $slot-2 }。
+site.features.arecordingstaysonyourwristuntil = 在你的 apple watch、android 手表或 Garmin 手表上开始一次会话，说过的话就会通过你的手机进入你的 journal。每款手表应用都力求轻量，尽量只做必要的事。录音文件会留在手表上，直到{ $slot-1 }你的手机确认已经收到它{ $slot-2 }。
 
 site.features.asearchforromeo272matchesacross = 搜索 Romeo，可以在演示 journal 里不同日期间找到匹配结果。
 
@@ -1750,7 +1750,7 @@ site.features.atranscriptlinewithapossiblename = 转写的一行，一个词旁�
 
 site.features.backupsencryptedbeforetheyleave = 备份在离开之前就已加密{ $slot-1 }#{ $slot-2 }
 
-site.features.bluetoothheadsetskeeptheirsound = 蓝牙耳机保持原来的声音{ $slot-1 }#{ $slot-2 }
+site.features.bluetoothheadsetskeeptheirsound = 蓝牙耳机保持原有音质{ $slot-1 }#{ $slot-2 }
 
 site.features.bringinwhatyoualreadyhave = 导入你已有的内容{ $slot-1 }#{ $slot-2 }
 
@@ -1810,7 +1810,7 @@ site.features.eachmemorywithitsdeletebutton = 每一条记忆，带有它的删�
 
 site.features.eachoneisencryptedpaddedtothe = 每条通知都{ $slot-1 }经过加密，并填充到相同大小{ $slot-2 }，不会因长度泄露信息，而且只能在你的手机上解密。默认关闭，直到你打开。
 
-site.features.eachscreenshotyoutakecomesintoyour = 你截取的每一张截图，都会在截取的那一分钟进入你的 journal。
+site.features.eachscreenshotyoutakecomesintoyour = 你截取的每一张截图，都会在截取的那一分钟进入你的 journal。设置好思考后，你的 journal 会把截图和照片放到它们能帮你回忆起的活动旁边；你从某个活动移走的图片，或移到另一个活动的图片，都会保持更改后的状态。
 
 site.features.encryptednotifications = 加密通知{ $slot-1 }#{ $slot-2 }
 
@@ -1972,7 +1972,7 @@ site.features.solpbcrunsityourjournalverifies = 这项服务由 { $slot-1 } 运�
 
 site.features.somanycapabilitiessearchorfilterby = 能力有这么多。搜索，或按设备过滤
 
-site.features.sourcesalt = 用于 { $slot-2 } 的 { $slot-1 } 应用，已连接，分别显示音频、屏幕、浏览器、Obsidian、截图和文件夹各区块，其中音频、屏幕、Obsidian 和截图处于开启状态
+site.features.sourcesalt = 用于 { $slot-2 } 的 { $slot-1 } 应用，已连接，分别显示带开关的来源卡片：音频关闭，屏幕、Obsidian 和截图开启，旁边是“导入”和“添加更多”
 
 site.features.sourcesbody = 在 { $slot-2 } 应用里一次开启一项：屏幕、音频、浏览器、{ $slot-1 }、截图或文件夹，也可以随时暂停其中任何一项。
 
@@ -2028,7 +2028,7 @@ site.features.thejournalsthinkingpagewithlocal = journal{ $slot-1 }的思考页�
 
 site.features.theleaveoutothervoicessetting = 排除其他声音这项设置
 
-site.features.theleaveoutothervoicessettingswitched = 排除其他声音这项设置，处于关闭
+site.features.theleaveoutothervoicessettingswitched = 排除其他声音这项设置，处于关闭状态
 
 site.features.thelist = 列表
 
@@ -2036,7 +2036,7 @@ site.features.themicrophoneneverturnsitselfbackon = 麦克风绝不会自己再�
 
 site.features.theoneswedshowyoufirst = 先看这些功能和对应的画面
 
-site.features.thescreenshotsyoutake = 你拍的截图{ $slot-1 }#{ $slot-2 }
+site.features.thescreenshotsyoutake = 你截的图{ $slot-1 }#{ $slot-2 }
 
 site.features.thescreensyoullseearereal = 这些是真实截图，来自我们写的演示 journal：威廉·莎士比亚在 1595 年的生活，按 2025 年的日期记录。演示采用纪实剧手法，以他的已知生平和合理推断为基础，并补写了不少细节。{ $slot-1 }整个 journal 是公开的{ $slot-2 }，你可以阅读截图所对应日期的内容。
 
@@ -2148,7 +2148,7 @@ site.features.yourjournalsaccountofnotesfrom = 你的 journal{ $slot-1 }对一�
 
 site.features.yourownnetworkbydefaultprivatenetwork = 默认是你自己的网络。想从任何地方连上时，用专用网络。
 
-site.features.yourownvoicefirstthenwhowas = 先识别你自己的声音，再识别参会者，然后识别你已命名的声音。只有其余部分才由 journal 作最有把握的猜测。两种声音太相似、分不清是谁时，那一行不标姓名。
+site.features.yourownvoicefirstthenwhowas = 先识别你自己的声音，再识别参会者，然后识别你已命名的声音。只有其余部分才由 journal 作最有把握的猜测。如果某个声音只是可能匹配，journal 会建议一个你可以确认或更改的名字；两种声音太相似、分不清是谁时，那一行不标姓名。
 
 site.features.yoursleepstepsandworkoutsasthey = 你的睡眠、步数和体能训练，按进来时的原样{ $slot-1 }#{ $slot-2 }
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = 逐台设备 · { $slot-1 }
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge 和 { $slot-1 }（界面为英文时）
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge 和 { $slot-1 } 的私密 { $slot-2 }，英文。
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge 和 { $slot-1 } 的隐私 { $slot-2 }（界面为英文时）。
 
 site.featuresdevices.encryptedopenedonthephone = 已加密，在手机上打开
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = 链接、同一台电脑、�
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } 不告诉应用
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } 不告诉应用哪些 { $slot-2 } 是私密的，而且应用会这样说明。
+site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } 不告诉应用哪些 { $slot-2 } 是隐私窗口，而且应用会这样说明。
 
 site.featuresdevices.localnotices = 本机通知
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = 暂停
 
 site.featuresdevices.portalorx11 = 门户或 X11
 
-site.featuresdevices.privatewindows = 私密 { $slot-1 }
+site.featuresdevices.privatewindows = 隐私 { $slot-1 }
 
 site.featuresdevices.protectedbywindowsforyouraccount = 由 { $slot-1 } 提供保护，仅限你的账户访问。
 
@@ -3024,7 +3024,7 @@ site.integrate.searchresultskeepwhichagentsavedanote = 在搜索结果（包括�
 
 site.integrate.searchwithsummarysettotruecounts = { $slot-1 } 把 { $slot-2 } 设为 true 时改为统计而不列出结果：应用全部过滤条件后，统计最多 10,000 条记录的总匹配数、有匹配的天数、首末出现日期，以及按月与按种类的计数；{ $slot-3 } 表示计数提前停止。它不能与 { $slot-4 }、{ $slot-5 } 或 { $slot-6 } 并用。将 { $slot-6 } 设为 true 会返回更短的行，不带预览、描述以及人员和地点列表。将 { $slot-7 } 设为 { $slot-8 } 会每天保留最佳匹配，避免几天密集活动挤占其余较平静日子的结果。不做汇总统计时，每页返回 { $slot-9 } 和 { $slot-10 }（即当前页包含多少结果和天数）；{ $slot-11 } 说明是否可通过 { $slot-12 } 读取更多，{ $slot-13 } 说明还有更多匹配或搜索未能查完所有内容。使用查找过滤器时，{ $slot-14 } 也给出同样的字段。
 
-site.integrate.socialmedia = { $slot-1 }社交媒体{ $slot-2 }（授予为 social）：来自已连接的 Bluesky 和 Atmosphere 账号的公开帖子、回复、引用、转发、点赞和 Standard.site 文章及其附件。如果连接仅获准读取特定分面，它就只读取归档在那些分面里的内容。
+site.integrate.socialmedia = { $slot-1 }社交媒体{ $slot-2 }（授予为 social）：来自已连接的 Bluesky 和 Atmosphere 账户的公开帖子、回复、引用、转发、点赞和 Standard.site 文章及其附件。如果连接仅获准读取特定分面，它就只读取归档在那些分面里的内容。
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }共享记忆{ $slot-2 }：其他人在一个空间里与你共享的经历，与你自己的记忆分开存放。它们不能再被转分享；一旦开启这一项，只获准读取特定分面的连接仍会读到全部共享记忆。
 
 site.integrate.signin = 登录
@@ -3039,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、�
 
 site.integrate.suggestions = 更正建议
 
-site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、glows、交易、原始交易明细、家、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得摘要，直到你添加原始交易明细。“全部”预设会让家、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会获得截图；有转写的连接，只有在你打开消息之后才会获得写下的聊天和电子邮件，并且只有在你打开包含音频之后才会获得音频片段。
+site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选包含音频、消息、glows、交易、原始交易明细、家庭、屏幕文字、包含截图、身体、周期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开包含截图之后才会获得截图；有转写的连接，只有在你打开消息之后才会获得写下的聊天和电子邮件，并且只有在你打开包含音频之后才会获得音频片段。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = 当 { $slot-1 } 包含 photos 时，单独一周或日期范围的第一页还会在 { $slot-2 } 中按时间顺序列出整个跨度内的照片（最多 200 张），每张带有日期、已知时间、标题、引用和链接，不带描述。{ $slot-3 } 给出总数，{ $slot-4 } 表示实际数量超出列表容量，{ $slot-5 } 表示该计数不完整。调用 { $slot-6 } 时将 { $slot-7 } 设为 photos 且 { $slot-8 } 设为 true，即可读取超出列表的其余照片。
 
@@ -3053,11 +3053,11 @@ site.integrate.topointtoamomentina = 要指向一段录音中的某一时刻，�
 
 site.integrate.toreadonekindacrossarangewithout = 若要在一段日期范围内只读一种内容（不带记忆、引文或经历），调用 { $slot-1 } 并传入 { $slot-2 }、{ $slot-3 }，将 { $slot-4 } 设为 true，并只在 { $slot-5 } 中带 body 或只带 places。每页一次会尽量多返回几天（最多涵盖全部 366 天），没有任何内容可显示的日子则略去。对于身体，每行给出日期、链接，以及你的 journal 留着的身体数据，且第一页附带 { $slot-6 }；对于地点，每行给出日期、链接及所在地点和区域（不含坐标），且第一页附带 { $slot-7 } 以及你的地点，每个地点按日列出 { $slot-8 }、访问记录与已知时长。记录非常密集的时段仍可能需要不止一页。
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glows、交易、家、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
+site.integrate.transcriptsfacetsscreentextorbodyeach = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆；每条引用仍需要自己的权限
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glows、交易、家、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
+site.integrate.transcriptsorbodyeachsegmentstillneeds = 转写、消息、glows、交易、家庭、身体、笔记、文档、日历、照片、社交媒体或截图；每一段仍需要自己的权限
 
-site.integrate.transcriptsscreentextorbody = 转写、消息、glows、交易、家、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
+site.integrate.transcriptsscreentextorbody = 转写、消息、glows、交易、家庭、摘要、屏幕文字、身体、笔记、文档、日历、地点、照片、社交媒体或共享记忆
 
 site.integrate.weekanydayinityyyymmddor = { $slot-1 }（其中任意一天，{ $slot-2 } 或 { $slot-3 }；省略时为当前这一周）
 
@@ -3906,7 +3906,7 @@ site.pageindex.thepeopleandprojectsinyourdays = 你这些日子里的人和项�
 
 site.pageindex.theresnotelemetrynoanalyticsvendor = 没有遥测，不接入使用情况统计服务，也不做行为跟踪。{ $slot-1 } 自己联网时，只为下载更新、模型和工具，留下的日志和访问任何网站时一样。{ $slot-2 }隐私政策{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 在你的设备之外思考，在 { $slot-1 } 运营的 confidential hardware 上，不保留内容。
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 在你的设备之外思考，在 { $slot-1 } 运营的机密硬件上，不保留内容。
 
 site.pageindex.throughatunnelofyourownor = 经由你自己的隧道，或经由 { $slot-1 }。
 
@@ -3942,13 +3942,13 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect = 任何使用 MCP 的智能体
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = 自带你的提供商密钥（{ $slot-1 }、Gemini 或 GPT），或使用你自己运行的、与 { $slot-2 } 兼容的端点。你的提供商会看到你的 journal 为了思考而发给它的内容，按其自己的条款，并且你直接向它付费。{ $slot-3 } 从不在这条路径上。
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }验证是我们的。{ $slot-2 } 两个 mac 应用都由 { $slot-3 } 签名，并经 Apple 公证。journal 已签名的发布记录在 { $slot-4 }trust.{ $slot-5 }{ $slot-6 }。
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }验证是否来自我们。{ $slot-2 }两个 mac 应用都由 { $slot-3 } 签名，并经 Apple 公证。journal 已签名的发布记录在 { $slot-4 }trust.{ $slot-5 }{ $slot-6 }。
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }验证是我们的。{ $slot-2 } { $slot-3 } 把 { $slot-4 } 列为开发者。改为从我们这里获取？{ $slot-5 }自己检查这次下载{ $slot-6 }。
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }验证是否来自我们。{ $slot-2 }{ $slot-3 } 把 { $slot-4 } 列为开发者。改为从我们这里获取？{ $slot-5 }自己检查这次下载{ $slot-6 }。
 
-site.pageinstall.checkitsourstheappstore = { $slot-1 }验证是我们的。{ $slot-2 } { $slot-3 } 把 { $slot-4 } 列为开发者。
+site.pageinstall.checkitsourstheappstore = { $slot-1 }验证是否来自我们。{ $slot-2 }{ $slot-3 } 把 { $slot-4 } 列为开发者。
 
-site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }验证是我们的。{ $slot-2 } journal 安装程序和用于 { $slot-4 } 的 { $slot-3 } 应用都由 { $slot-5 } 签名，并且 { $slot-6 } 把 { $slot-7 } 显示为发布者。journal 已签名的发布记录在 { $slot-8 }trust.{ $slot-9 }{ $slot-10 }。
+site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }验证是否来自我们。{ $slot-2 }journal 安装程序和用于 { $slot-4 } 的 { $slot-3 } 应用都由 { $slot-5 } 签名，并且 { $slot-6 } 把 { $slot-7 } 显示为发布者。journal 已签名的发布记录在 { $slot-8 }trust.{ $slot-9 }{ $slot-10 }。
 
 site.pageinstall.chooseconnectanagentthenonthis = 选择 { $slot-1 }连接智能体{ $slot-2 }，然后 { $slot-3 }在这台电脑上{ $slot-4 }，然后 { $slot-5 }生成配对码{ $slot-6 }。这个码只能用一次，并在 10 分钟后过期。
 
@@ -4052,9 +4052,9 @@ site.pageinstall.onesetupsequencetakesyouthroughboth = 一次设置即可完成�
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }在 { $slot-2 } 上{ $slot-3 }，设置你的 journal 时，只会在 { $slot-5 }、{ $slot-6 } 或 { $slot-7 } 已经设置好的地方添加一个 { $slot-4 } skill。设置另一个智能体之后，运行 { $slot-8 }，把它也加到那里。{ $slot-9 } 会显示它。有了这个 skill，任何项目里的智能体都可以搜索你的 journal、查找一个人，或阅读转写。
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }在 mac 上：{ $slot-2 } 打开 journal 应用，并在它的边栏里选择 { $slot-3 }更新{ $slot-4 }。{ $slot-5 } 应用在设置里有自己的更新窗格。{ $slot-6 }journal 手动更新说明{ $slot-7 }。
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }在 mac 上：{ $slot-2 }打开 journal 应用，并在它的边栏里选择{ $slot-3 }更新{ $slot-4 }。{ $slot-5 } 应用在设置里有自己的更新窗格。{ $slot-6 }journal 手动更新说明{ $slot-7 }。
 
-site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }在 { $slot-2 } 上：{ $slot-3 } 从开始菜单打开 { $slot-4 }journal{ $slot-5 }，并在那里管理更新。
+site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }在 { $slot-2 } 上：{ $slot-3 }从开始菜单打开 { $slot-4 }journal{ $slot-5 }，并在那里管理更新。
 
 site.pageinstall.onyourandroidphone = 在你的 { $slot-1 } 手机上
 
@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } 应用收下你从�
 
 site.pageinstall.thewindowsappisbuiltforx64 = 这个 { $slot-1 } 应用是为 x64 PC 构建的；arm64 上的 { $slot-2 } 11 会通过内置模拟运行 x64 应用，但这个应用尚未在 arm64 上测试。
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 在你的设备之外、在 confidential hardware 上思考，由 { $slot-1 } 运营，每年 $96，或每月 $9.99。不保留内容 · 没有人审阅 · 不用于训练。{ $slot-2 }工作方式{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 在你的设备之外、在 { $slot-1 } 运营的机密硬件上思考，每年 $96，或每月 $9.99。不保留内容 · 没有人审阅 · 不用于训练。{ $slot-2 }工作方式{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -4214,7 +4214,7 @@ site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
 site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = 每一段转写还带有 { $slot-1 }：它来自哪里，用你的 journal 所用的说法，例如 "your mac · audio"。同一时间、来源不同的两段是各自独立的录音。当两个来源本来会读起来一样时，journal 会加上设备名或一个数字。来源链接也会带上它。
 
-site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }早期。{ $slot-2 } 发现了和你的 journal 的做法不一致的地方吗？{ $slot-3 }告诉我们{ $slot-4 }。
+site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }早期。{ $slot-2 }发现了和你的 journal 的做法不一致的地方吗？{ $slot-3 }告诉我们{ $slot-4 }。
 
 site.pageintegrate.entities = 实体
 
@@ -4296,7 +4296,7 @@ site.pageintegrate.openconnections = 打开的连接
 
 site.pageintegrate.pairingcode = 配对码
 
-site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }选择智能体运行的位置。{ $slot-2 } 在你的 journal 里，打开 { $slot-3 }智能体{ $slot-4 }，并选择 { $slot-5 }连接智能体{ $slot-6 }。连接途径决定地址：
+site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }选择智能体运行的位置。{ $slot-2 }在你的 journal 里，打开{ $slot-3 }智能体{ $slot-4 }，并选择{ $slot-5 }连接智能体{ $slot-6 }。连接途径决定地址：
 
 site.pageintegrate.policy = 策略
 
@@ -4344,7 +4344,7 @@ site.pageintegrate.thefacetandcategoryargumentsonlylist = { $slot-1 } 和 { $slo
 
 site.pageintegrate.themcpserver = MCP 服务器
 
-site.pageintegrate.thentalktoitlikeanymcp = 然后像对任何 MCP 服务器一样与它交谈：
+site.pageintegrate.thentalktoitlikeanymcp = 然后像对任何 MCP 服务器一样与它对话：
 
 site.pageintegrate.theserverisopensourceifyou = 服务器是开源的。如果你在基于它构建，或者想让你的智能体理解它，从这里开始：
 
@@ -4376,7 +4376,7 @@ site.pageintegrate.whereitconnectsfrom = 它从哪里连接
 
 site.pageintegrate.writes = 写入
 
-site.pageintegrate.wrongcodes = 错误的码
+site.pageintegrate.wrongcodes = 输错配对码
 
 site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = 你的智能体通过 { $slot-1 } 发现可用的工具；它们取决于你的 journal 的版本和访问权限。“需要”是一个工具被提供之前你必须授予的种类。日期是 { $slot-2 } 或 { $slot-3 }。搜索和 { $slot-4 } 工具接受 1–100 的 { $slot-5 }；找回使用 1–20。
 
@@ -4426,7 +4426,7 @@ site.releases.installthesolstoneappforlinux = 安装用于 { $slot-2 } 的 { $sl
 
 site.releases.introandroid = 这些是 { $slot-1 } 应用自己的更改：它的来源、配对，以及它如何连上你的 journal。应用在 { $slot-3 } 上。来自我们的已签名副本不会自行更新，所以当前的那一份始终在{ $slot-5 }它的下载页{ $slot-6 }。
 
-site.releases.introwear = 手表应用自己的更改。它需要你的 { $slot-3 } 手机上的 { $slot-2 } 应用。从 { $slot-5 } 获取两者，或{ $slot-6 }直接从我们{ $slot-7 }下载两者。Play 副本和直接下载的副本无法相互连接。你的手机需要 { $slot-5 } 服务才能连接到手表。直接下载的副本不会自行更新。
+site.releases.introwear = 手表应用自己的更改。它需要你的 { $slot-3 } 手机上的 { $slot-2 } 应用。从 { $slot-5 } 获取两者，或{ $slot-6 }直接从我们这里{ $slot-7 }下载两者。Play 副本和直接下载的副本无法相互连接。你的手机需要 { $slot-5 } 服务才能连接到手表。直接下载的副本不会自行更新。
 
 site.releases.iphoneappreleases = { $slot-1 } 应用发布的版本
 
@@ -4474,17 +4474,17 @@ site.releases.monthseptember = 9月
 
 site.releases.releasenotesforthejournalonmac = mac 上 journal 的发布说明，用平实的语言。journal 作为它自己的应用：它是记忆，{ $slot-1 } 应用收下的一切都进入这里。
 
-site.releases.releasenotesforthesolstoneandroidapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。配对和同步的更改
+site.releases.releasenotesforthesolstoneandroidapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。配对和同步的更改。
 
-site.releases.releasenotesforthesolstoneappfor = 用于 mac 的 { $slot-1 } 应用的发布说明，用平实的语言。有关安装程序、菜单栏、设置、自动更新的更改
+site.releases.releasenotesforthesolstoneappfor = 用于 mac 的 { $slot-1 } 应用的发布说明，用平实的语言。有关安装程序、菜单栏、设置、自动更新的更改。
 
 site.releases.releasenotesforthesolstoneappforx0be66cb8 = 用于 { $slot-2 } 的 { $slot-1 } 应用的发布说明。
 
-site.releases.releasenotesforthesolstoneappon = 在 { $slot-2 } 和 { $slot-3 } 上的 { $slot-1 } 应用的发布说明，用平实的语言。配对和同步的更改
+site.releases.releasenotesforthesolstoneappon = 在 { $slot-2 } 和 { $slot-3 } 上的 { $slot-1 } 应用的发布说明，用平实的语言。配对和同步的更改。
 
-site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。有关安装、{ $slot-3 } 服务、桌面集成、同步的更改
+site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。有关安装、{ $slot-3 } 服务、桌面集成、同步的更改。
 
-site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。有关安装程序、托盘、设置、自动更新的更改
+site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } 应用的发布说明，用平实的语言。有关安装程序、托盘、设置、自动更新的更改。
 
 site.releases.seeandroidappreleasesongithub = 查看 { $slot-2 } 上的 { $slot-1 } 应用发布的版本 →
 
@@ -4636,19 +4636,19 @@ site.chrome.language = 语言
 site.chrome.language.auto = 浏览器语言
 
 site.integrate.thunderboltadd = 打开 Settings、Connections、+、MCP server，在桌面端填入本地地址、{ $slot-1 } 地址或自有域名地址，或在 { $slot-2 } 上填入你的 { $slot-1 } 地址
-site.integrate.thunderboltjsonintro = 在 { $slot-1 } 桌面端或 { $slot-2 } 上，你也可以在 Settings、Connections、+、MCP server、Advanced (JSON) 中粘贴以下内容，然后点击 Import Servers，并在连接卡片上点击 Authorize（请先生成配对码）：
-site.integrate.thunderboltnotes = 关于 { $slot-1 } 的三点说明：请保持连接名称简短（例如 { $slot-2 }），以免工具名称超出模型限制。{ $slot-1 } 在设置时会默认开启自身的 Saved memories，因此让它“记住这个”会写入 { $slot-1 } 内置记忆，除非你明确要求保存到你的 { $slot-2 } journal，或在 { $slot-1 } 的 Memory 设置中关闭 Saved memories。在 { $slot-1 } 桌面端默认设置下（关闭 Use Cloud Proxy），请求、响应和令牌不会经过 { $slot-1 } 的服务器；通过 { $slot-4 } 使用 { $slot-3 } 本地模式也是如此。开启 Use Cloud Proxy 或在网页端登录 { $slot-1 } Cloud 时，请求、响应和令牌会经过 { $slot-1 } 的服务器。
+site.integrate.thunderboltjsonintro = 在 { $slot-1 } 桌面端或 { $slot-2 } 上，你也可以在 Settings、Connections、+、MCP server、Advanced (JSON) 中粘贴以下内容，然后点按 Import Servers，并在连接卡片上点按 Authorize（先生成配对码）：
+site.integrate.thunderboltnotes = 关于 { $slot-1 } 的三点说明：保持连接名称简短（例如 { $slot-2 }），以免工具名称超出模型限制。{ $slot-1 } 在设置时会默认开启自身的 Saved memories，因此让它“记住这个”会写入 { $slot-1 } 内置记忆，除非你明确要求保存到你的 { $slot-2 } journal，或在 { $slot-1 } 的 Memory 设置中关闭 Saved memories。在 { $slot-1 } 桌面端默认设置下（关闭 Use Cloud Proxy），请求、响应和令牌不会经过 { $slot-1 } 的服务器；通过 { $slot-4 } 使用 { $slot-3 } 本地模式也是如此。开启 Use Cloud Proxy 或在网页端登录 { $slot-1 } Cloud 时，请求、响应和令牌会经过 { $slot-1 } 的服务器。
 site.integrate.listactivitiespagination = 不使用 { $slot-1 } 时，{ $slot-2 } 的每一页都会在活动列表之前返回 { $slot-3 } 和 { $slot-4 }，说明当前页包含多少项活动以及多少个不同的日期；{ $slot-5 } 说明是否可用 { $slot-6 } 读取下一页，仅在还有更多页面时才会将 { $slot-7 } 设为 { $slot-8 }。
 
 site.integrate.tiles = 卡片
 
 site.integrate.tileview = 卡片是 journal 中的一个小视图，你可以在 { $slot-1 } 应用中打开它。journal 只自带一张诊断卡片，默认未固定。
 
-site.integrate.tileupload = 要上传文件，请在 journal 中打开 { $slot-1 }，依次选择{ $slot-2 }添加卡片{ $slot-3 }和{ $slot-4 }选择 .tile 文件{ $slot-5 }。选好文件后，选择{ $slot-6 }添加卡片{ $slot-7 }。
+site.integrate.tileupload = 要上传文件，在 journal 中打开 { $slot-1 }，依次选择{ $slot-2 }添加卡片{ $slot-3 }和{ $slot-4 }选择 .tile 文件{ $slot-5 }。选好文件后，选择{ $slot-6 }添加卡片{ $slot-7 }。
 
-site.integrate.tileask = 试着对已连接的智能体说："用 { $slot-1 } 和 { $slot-2 } 帮我做一张卡片，并排显示我过去两周的睡眠和步数。"这两项技能都已公开（{ $slot-3 }，{ $slot-4 } 许可）。
+site.integrate.tileask = 试着对已连接的智能体说：“用 { $slot-1 } 和 { $slot-2 } 帮我做一张卡片，并排显示我过去两周的睡眠和步数。”这两个 skill 都已公开（{ $slot-3 }，{ $slot-4 } 许可）。
 
-site.integrate.tileaccess = 卡片是一项标准权限，涵盖读取卡片文件以及建议添加或更新卡片。它包含在日常和全部预设中，连接时在自定义中默认未勾选，且新密钥默认关闭直到你将其开启。要为某个连接更改该权限，请在 journal 中打开{ $slot-1 }智能体{ $slot-2 }并编辑该连接的权限。
+site.integrate.tileaccess = 卡片是一项标准权限，涵盖读取卡片文件以及建议添加或更新卡片。它包含在日常和全部预设中，连接时在自定义中默认未勾选，且新密钥默认关闭直到你将其开启。要为某个连接更改该权限，在 journal 中打开{ $slot-1 }智能体{ $slot-2 }并编辑该连接的权限。
 
 site.integrate.tilereview = 在{ $slot-1 }卡片{ $slot-2 }中查看建议。你可以忽略建议。只有你能添加或更新卡片，也只有你能在 { $slot-3 } 应用中打开卡片。
 
@@ -4693,7 +4693,7 @@ site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = 在 { $slot-1 } 上打开 Plugins，找到 { $slot-2 } 并选择 Set up { $slot-2 }。填写名称和描述，然后输入你 { $slot-3 } 地址中的 8 个字符
 site.integrate.chatgptauth = 选择 Continue
 site.integrate.glows = { $slot-1 }glows{ $slot-2 }：来自你的 glows 的口述文字、键入的想法和相机画面描述。不包含原始音频和相机画面。即使关闭了 glows，用到你 glows 的摘要和实体仍遵循各自的权限。
-site.integrate.home = { $slot-1 }家{ $slot-2 }包含来自 Home Assistant 的到达、离开、命名区域和家庭事件。只有在你勾选“家”并授予整个 journal 的访问权限时，智能体才能读取这些时刻。
+site.integrate.home = { $slot-1 }家庭{ $slot-2 }包含来自 Home Assistant 的到达、离开、命名区域和家庭事件。只有在你勾选“家庭”并授予整个 journal 的访问权限时，智能体才能读取这些时刻。
 site.integrate.localmcpcli = 在 { $slot1 } 和 { $slot2 } 上（或在 mac 上 journal 应用的管理员终端中），运行 { $slot3 }（或 { $slot4 }），检查本机途径和配对窗口是否就绪，并输出本地设置命令。
 site.integrate.thunderbolt = { $slot-1 }
 site.integrate.thunderboltauth = 点按 Test connection，然后点按 Add { $slot-1 } Authorize（先生成配对码）

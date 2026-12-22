@@ -4045,7 +4045,7 @@
   "catalog/translations/th/portal-small.ftl": "ad622e6d71dfe35fddbe02b3983f8f8c96e722dba0870d89cd0e874033acd00f",
   "catalog/translations/th/websites.ftl": "5b21ba7cb7df2906a1e07af0b3af1e3e1b1633d3bb880f69eb4821bbbde39194",
   "catalog/translations/zh-Hans/portal-small.ftl": "75cb2b4f2b159640ddbfb115baf77fdeabf6522bbc20cab0742915cbe9c8b011",
-  "catalog/translations/zh-Hans/websites.ftl": "78385a70974444a9a876d94b4c8350f43efadb5c84ec8c710b0a0d03e0a41f57",
+  "catalog/translations/zh-Hans/websites.ftl": "4fc90ec31758936c9dc8f2b75e4afeee1c616d2fb97d1adacc4361e779d0e834",
   "compiler.json": "1ad5ec246fcf7d96a7e153bc39cbae677d6fab0f9fa067ca701fa886bcf38a32",
   "generated/esm/account/api.mjs": "a66d252ca5c9a8032ac005d750f58728156f379c4ac6848b9726d5cf150c9c73",
   "generated/esm/account/catalogs.mjs": "b7cb6a7d64d680544603be461f9d310aafa7341578b8914712f611ca3b98cace",
@@ -4071,5 +4071,5 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "79c21c6aa5606577cd0141affe869a98deb476e71a339fa926e20ccaebdd7000",
-  "generated/esm/website/catalogs.mjs": "a4e27289467d50426951cb081fa12df54fcb9569d3b0aab8e32370f54523a219"
+  "generated/esm/website/catalogs.mjs": "b87489899273bc6034a69f4d59a2377592afc7e8db43c3063b750ee43db24b91"
 }
