@@ -29091,6 +29091,13 @@
       "locales": []
     },
     {
+      "id": "account.pay.yourconfirmationgoesto",
+      "source": "053af167fe854dd2a7dcabab9cdf373d465a0c713b56635408fc86611d0fd216",
+      "contract": "64ce776eeb95e3a6c4392b339a6316a61418b9fe272818d7bc814c27d8b526fb",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.youremailwasntchanged",
       "source": "5e837f4dc67d867477ba169568f8d6ce2d77fa1d9cb14ce20926ee7268b996f8",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -29115,13 +29122,6 @@
       "id": "account.pay.yourpurchasegoeswithyouremail",
       "source": "9ddc19eca20904cc15aa1545728a47d8652a11b8042b9121821b55bd374b2bc6",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
-    },
-    {
-      "id": "account.pay.yourreceiptgoesto",
-      "source": "743d78be1bfa961fe68dffe41dc7db7a081be0a0ab08ff15b29cb74b4e4fed2a",
-      "contract": "64ce776eeb95e3a6c4392b339a6316a61418b9fe272818d7bc814c27d8b526fb",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
     },

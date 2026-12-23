@@ -7662,6 +7662,26 @@
       "selector": null
     },
     {
+      "id": "account.pay.yourconfirmationgoesto",
+      "resource": "m6163636f756e742e7061792e796f7572636f6e6669726d6174696f6e676f6573746f",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "email",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.pay.youremailwasntchanged",
       "resource": "m6163636f756e742e7061792e796f7572656d61696c7761736e746368616e676564",
       "namespace": "account.pay",
@@ -7706,26 +7726,6 @@
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
-      "protected_slots": [],
-      "selector": null
-    },
-    {
-      "id": "account.pay.yourreceiptgoesto",
-      "resource": "m6163636f756e742e7061792e796f757272656365697074676f6573746f",
-      "namespace": "account.pay",
-      "owner": "account",
-      "tombstone": false,
-      "replacement": null,
-      "format_intent": "text",
-      "arguments": [
-        {
-          "name": "email",
-          "type": "string",
-          "numeric_style": null,
-          "min": null,
-          "max": null
-        }
-      ],
       "protected_slots": [],
       "selector": null
     },

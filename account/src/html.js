@@ -482,7 +482,7 @@ function purchaseEmailCard({ email = '', canFix = false, problem = '', moved = f
     : problem ? htmlText('account.pay.youremailwasntchanged') : '';
   return `<div class="card" data-purchase-email>
   ${moved ? `<p class="notice" role="status">${htmlText('account.pay.emailchanged')}</p>` : ''}
-  <p>${t('account.pay.yourreceiptgoesto', { email: shownEmail(email) })} ${htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
+  <p>${t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) })} ${htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
   <details class="fold"${message ? ' open' : ''}>
     <summary>${htmlText('account.pay.wrongemailfixit')}</summary>
     <form method="post" action="/enable/solstone-me/email">

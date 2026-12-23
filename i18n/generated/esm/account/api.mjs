@@ -3192,6 +3192,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.yourconfirmationgoesto": {
+    resourceKey: "m6163636f756e742e7061792e796f7572636f6e6669726d6174696f6e676f6573746f",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.pay.youremailwasntchanged": {
     resourceKey: "m6163636f756e742e7061792e796f7572656d61696c7761736e746368616e676564",
     formatIntent: "text",
@@ -3214,13 +3221,6 @@ const MESSAGES = {
     resourceKey: "m6163636f756e742e7061792e796f75727075726368617365676f657377697468796f7572656d61696c",
     formatIntent: "text",
     arguments: [
-    ],
-  },
-  "account.pay.yourreceiptgoesto": {
-    resourceKey: "m6163636f756e742e7061792e796f757272656365697074676f6573746f",
-    formatIntent: "text",
-    arguments: [
-      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
   "account.pay.yousigninwiththatemail": {

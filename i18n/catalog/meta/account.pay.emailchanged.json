@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderPaidReturn: a notice above \"your receipt goes to\" and the new address.",
+  "context": "html.js: renderPaidReturn: a notice above \"your confirmation goes to\" and the new address.",
   "surfaces": [
     "account"
   ],
