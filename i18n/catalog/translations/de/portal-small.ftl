@@ -2173,7 +2173,7 @@ account.transparency.proofauthenticationchallenge = Nachweis-Authentifizierungs-
 
 account.transparency.proofauthenticationhash = Nachweis-Authentifizierungs-Hash
 
-account.transparency.purchaseswithoutsignin = ein vorübergehender Datensatz zu jedem Kauf ohne Anmeldung, der bis zu zwei Tage lang aufbewahrt wird
+account.transparency.purchaseswithoutsignin = ein vorübergehender, bis zu zwei Tage lang aufbewahrter Datensatz zu jedem Kauf ohne Anmeldung
 account.transparency.reason = Grund
 
 account.transparency.reference = Referenz

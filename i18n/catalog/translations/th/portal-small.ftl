@@ -620,7 +620,7 @@ account.enable.somethingdidntlookrightwiththat = ดูเหมือนว่�
 account.enable.subscriptionisneeded = ต้องสมัครสมาชิก
 
 account.enable.thetextandimagesandyouraudiorecordings = ข้อความและรูปภาพที่ส่งไปยังโมเดลที่ { $slot-1 } รัน และไฟล์เสียงของคุณสำหรับถอดเสียงขณะที่สวิตช์เสียงเปิดอยู่ (เปิดเป็นค่าเริ่มต้น ปิดได้) หากคุณเปิดเสียงของอุปกรณ์อีกครั้ง ไฟล์เสียงของอุปกรณ์นั้นก็จะส่งไปด้วยตั้งแต่วันนั้น ไม่มีการเก็บเนื้อหา ไม่มีคนตรวจทาน และไม่มีการนำไปฝึกโมเดล
-account.enable.throughthisconnectionyouragentcan = ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณ เก็บโน้ตของตัวเอง หรือฝากข้อเสนอแนะที่รอให้คุณยอมรับได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
+account.enable.throughthisconnectionyouragentcan = ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณได้ และเก็บโน้ตของตัวเองหรือฝากข้อเสนอแนะที่รอการยอมรับจากคุณได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
 account.enable.turnencryptedbackupbackon = เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง
 
 account.enable.turnonconfidentialprocessing = เปิด confidential processing
@@ -631,7 +631,7 @@ account.enable.turnonprivatenetwork = เปิดเครือข่ายส
 
 account.enable.turnonsolstoneme = เปิด { $slot-1 }
 
-account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย จะไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้ โดยประมวลผลบนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
+account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน และ journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย ไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้เลย การประมวลผลอยู่บนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
 account.enable.whatanagentgets = ข้อมูลที่เอเจนต์ได้รับ
 
 account.enable.whatitcanandcantdo = สิ่งที่เอเจนต์ทำได้และทำไม่ได้
@@ -840,7 +840,7 @@ account.pay.usethisemail = ใช้อีเมลนี้
 account.pay.werereturningyourpayment = เรากำลังคืนเงินให้คุณ
 account.pay.wrongemailfixit = อีเมลผิดไหม? แก้ไข
 account.pay.youcanchangethisonce = คุณเปลี่ยนอีเมลได้ 1 ครั้ง
-account.pay.yougivestripeyouremail = { $slot-1 } ส่งอีเมลที่คุณป้อนตอนชำระเงินให้ { $slot-2 } การซื้อของคุณจะผูกกับข้อมูลการลงชื่อเข้าใช้ของอีเมลนั้น หรือจะสร้างข้อมูลการลงชื่อเข้าใช้ใหม่หากยังไม่มี ไม่มีเนื้อหาจาก journal ติดมากับคำขอนี้ มีเพียงข้อมูลที่ใช้ระบุตัวคำขอเท่านั้น
+account.pay.yougivestripeyouremail = { $slot-1 } ให้ { $slot-2 } ที่อยู่อีเมลที่คุณป้อนตอนชำระเงิน การซื้อของคุณจะผูกกับข้อมูลการลงชื่อเข้าใช้ของอีเมลนั้น หรือจะสร้างข้อมูลการลงชื่อเข้าใช้ใหม่หากยังไม่มี ไม่มีเนื้อหาจาก journal ติดมากับคำขอนี้ มีเพียงข้อมูลที่ใช้ระบุตัวคำขอเท่านั้น
 account.pay.yourallowingitiskept = ระบบบันทึกการอนุญาตของคุณไว้ และเก็บไว้กับข้อมูลการลงชื่อเข้าใช้นั้นเมื่อคุณชำระเงินแล้ว
 account.pay.yourallowingitisrecorded = ระบบบันทึกการอนุญาตของคุณไว้
 account.pay.yourconfirmationgoesto = อีเมลยืนยันจะส่งไปที่ { $email }
@@ -1634,7 +1634,7 @@ account.services.whereyoumanageit = จัดการได้ที่ไห�
 
 account.services.year = ต่อปี
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณ เก็บโน้ตของตัวเอง หรือฝากข้อเสนอแนะที่รอให้คุณยอมรับได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณได้ และเก็บโน้ตของตัวเองหรือฝากข้อเสนอแนะที่รอการยอมรับจากคุณได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
 
 account.services.yougetshortheadsuponyour = คุณได้รับการแจ้งเตือนสั้น ๆ บนโทรศัพท์หรือแล็ปท็อป โดยไม่ได้รับเนื้อหาจริง
 

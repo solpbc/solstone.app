@@ -310,7 +310,7 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = se il tuo diario non è 
 
 account.enable.iunderstandwhatthissendsandthat = ho capito quali dati vengono inviati e che il mio diario verifica il servizio prima di inviarli.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare il tuo abbonamento su un altro diario, rilascia il diario che copre ora nella tua pagina dell'elaborazione confidenziale, poi attiva di nuovo l'elaborazione confidenziale dal diario che vuoi. per usarli entrambi, usa un altro accesso e abbonati lì per il secondo diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = per spostare il tuo abbonamento su un altro diario, rilascia nella tua pagina dell'elaborazione confidenziale il diario che il tuo abbonamento copre ora, poi attiva di nuovo l'elaborazione confidenziale dal diario che vuoi. per usarli entrambi, usa un altro accesso e abbonati lì per il secondo diario.
 
 account.enable.nojournalcontentcomeswithit = nessun contenuto del diario la accompagna, solo ciò che identifica la richiesta.
 account.enable.nothingisselectedyet = non è ancora selezionato niente.

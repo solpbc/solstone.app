@@ -310,7 +310,7 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = si tu diario dejó de es
 
 account.enable.iunderstandwhatthissendsandthat = entiendo qué se envía y que mi diario verifica el servicio antes de enviarlo.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para mover tu suscripción a otro diario, libera el diario que cubre ahora en tu página de procesamiento confidencial y luego vuelve a activar el procesamiento confidencial desde el diario que quieras. para usar ambos, usa otro acceso y suscríbete ahí para el segundo diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para mover tu suscripción a otro diario, libera en tu página de procesamiento confidencial el diario que tu suscripción cubre ahora y luego vuelve a activar el procesamiento confidencial desde el diario que quieras. para usar ambos, usa otro acceso y suscríbete ahí para el segundo diario.
 
 account.enable.nojournalcontentcomeswithit = no trae contenido del diario, solo lo que identifica la solicitud.
 account.enable.nothingisselectedyet = todavía no hay nada seleccionado.

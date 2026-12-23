@@ -556,7 +556,7 @@ account.enable.encryptedbackupisoff = la sauvegarde chiffrée est désactivée
 
 account.enable.gobackyourjournalcheckthatit = retourne dans ton journal pour vérifier que le service est actif. si ton journal est toujours en attente, il le prend en compte en quelques secondes.
 
-account.enable.howitshandled = comment c’est traité
+account.enable.howitshandled = comment c’est géré
 account.enable.ifthecheckfails = si la vérification échoue
 account.enable.ifyougotherefromyourjournal = si tu as ouvert cette page depuis ton journal, réessaie depuis le journal. sinon, tu peux fermer cet onglet.
 
@@ -645,7 +645,7 @@ account.enable.whatleavesyourdevice = ce qui quitte ton appareil
 
 account.enable.whatrestoringtakes = ce qu’il faut pour restaurer
 account.enable.whatsrecorded = ce qui est enregistré
-account.enable.youchoosewhatitmaysee = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis.
+account.enable.youchoosewhatitmaysee = tu choisis ce à quoi ton agent peut accéder : tout ton journal ou seulement les facettes que tu choisis.
 account.enable.yourjournalchecksthenonlysends = ton journal vérifie le service à l’autre bout avant tout envoi, et n’envoie que si cette vérification réussit.
 account.enable.yourjournalgetsanaddressandwhatwesee = ton journal obtient une adresse sur internet. les requêtes d’un agent voyagent chiffrées jusqu’à ton journal et ne sont ouvertes que là. { $slot-1 } exploite le relais entre les deux et ne peut pas lire ce qui le traverse. { $slot-2 } voit toutefois les adresses réseau depuis lesquelles ton journal et l’agent l’ont joint, le fait qu’ils se sont rencontrés, à quel moment et quelle quantité est passée. le reste figure dans la
 account.enable.yourjournalmustverifybeforeitsends = ton journal doit vérifier avant d’envoyer
@@ -1644,7 +1644,7 @@ account.services.whereyoumanageit = où gérer le service
 
 account.services.year = par an
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal et le lire, garder ses propres notes ou laisser des suggestions qui attendent que tu les acceptes. il ne peut rien modifier ni supprimer d’autre.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce à quoi ton agent peut accéder : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal et le lire, garder ses propres notes ou laisser des suggestions qui attendent que tu les acceptes. il ne peut rien modifier ni supprimer d’autre.
 
 account.services.yougetshortheadsuponyour = tu reçois une brève notification sur ton téléphone ou ton ordinateur portable. elle ne contient jamais le contenu lui-même.
 
