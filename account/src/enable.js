@@ -110,6 +110,7 @@ import {
   guestCheckoutOn,
   guestCredential,
   guestHandoff,
+  guestPaidLocation,
   guestPaidPath,
   guestStoppedPath,
   openGuestCheckout,
@@ -1581,7 +1582,11 @@ async function guestPage(env, tag, { nonce, instance, proof, resumeQuery, proble
   const nowMs = Date.now();
   const { held, covered } = await guestHolder(env, tag, instance, nowMs);
   if (held && !covered) return signInRedirect(env, path, resumeQuery);
-  if (waitMs && await waitEnds(tag, waitMs, { proof, instance, nonce, nowMs }) <= nowMs) return guestStillOff(env, tag);
+  if (waitMs && await waitEnds(tag, waitMs, { proof, instance, nonce, nowMs }) <= nowMs) {
+    // Someone who paid and came back is told what became of it, not that nothing was charged.
+    const paid = await guestPaidLocation(env, tag, { handoffHash: await hashServiceHandoffNonce(nonce, env), instance });
+    return paid ? redirect(paid, 303, { 'Cache-Control': 'no-store' }) : guestStillOff(env, tag);
+  }
   const resume = await signEnableResume(path, resumeQuery, env);
   const consentDisclosure = await signConsentDisclosure({
     accountId: GUEST_ACCOUNT,

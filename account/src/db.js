@@ -2827,7 +2827,7 @@ const GUEST_FIELDS = Object.freeze([
 
 // `from`, when given, is the outcome the row must still have, so two deliveries can't both decide.
 // `unbound` holds only while the purchase has bound nothing, and `signIn` only while it still names
-// that sign-in (null: none yet).
+// that sign-in (null: none yet). `standing` holds only while that sign-in has the purchase's address.
 export async function updateGuestPurchase(db, id, fields, { from = null, unbound = false, signIn = undefined, standing = '' } = {}) {
   const names = Object.keys(fields);
   if (names.length === 0 || names.some((name) => !GUEST_FIELDS.includes(name))) {
@@ -2835,7 +2835,8 @@ export async function updateGuestPurchase(db, id, fields, { from = null, unbound
   }
   const result = await db
     .prepare(`UPDATE guest_purchases SET ${names.map((name) => `${name} = ?`).join(', ')}
-      WHERE id = ?${from === null ? '' : ' AND outcome = ?'}${unbound ? ' AND binding_token_hash IS NULL' : ''}${signIn === undefined ? '' : ' AND account_id IS ?'}${standing ? ' AND EXISTS (SELECT 1 FROM accounts WHERE id = ?)' : ''}`)
+      WHERE id = ?${from === null ? '' : ' AND outcome = ?'}${unbound ? ' AND binding_token_hash IS NULL' : ''}${signIn === undefined ? '' : ' AND account_id IS ?'}${standing ? ` AND EXISTS (SELECT 1 FROM account_emails e
+        WHERE e.account_id = ? AND e.address_lower_hash = guest_purchases.email_hash AND e.verified_at IS NOT NULL)` : ''}`)
     .bind(...names.map((name) => fields[name]), id, ...(from === null ? [] : [from]), ...(signIn === undefined ? [] : [signIn]), ...(standing ? [standing] : []))
     .run();
   return result.meta.changes > 0;
@@ -3014,14 +3015,16 @@ export async function sweepGuestPurchaseRows(db, { unpaidBefore, anyBefore }) {
 export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowMs }) {
   const from = purchase.move_from_account_id;
   // Every write holds only while the claim this was computed for still stands, and while nothing
-  // checked before it has changed: no sign-in closing, no cancel or withdrawal on record.
+  // checked before it has changed: the target has the corrected address, no sign-in closing, no
+  // cancel or withdrawal on record.
   const claimed = `EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND outcome = 'moving'
     AND move_email_hash = ? AND moves = 0)
+    AND EXISTS (SELECT 1 FROM account_emails WHERE account_id = ? AND address_lower_hash = ? AND verified_at IS NOT NULL)
     AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id IN (?, ?)
       AND phase IN ('requested', 'frozen', 'purging'))
     AND NOT EXISTS (SELECT 1 FROM subscription_withdrawals WHERE subscription_ref = ?)
     AND NOT EXISTS (SELECT 1 FROM subscription_cancellations WHERE subscription_ref = ?)`;
-  const claim = [purchase.id, purchase.move_email_hash, from, toAccountId,
+  const claim = [purchase.id, purchase.move_email_hash, toAccountId, purchase.move_email_hash, from, toAccountId,
     purchase.subscription_ref, purchase.subscription_ref];
   if (purchase.service === 'spp') return moveSppPurchaseRecords(db, purchase, { toAccountId, claimed, claim });
   await db.batch([

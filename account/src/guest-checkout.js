@@ -175,6 +175,12 @@ export async function resumeGuestCheckout(env, { tag, handoffHash, instance, pla
   return over ? { over } : { row };
 }
 
+// The page of the purchase this turn-on was paid with, or ''.
+export async function guestPaidLocation(env, tag, { handoffHash, instance }) {
+  const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
+  return row && row.service === tag && row.instance_id === instance && row.outcome !== '' ? guestPaidPath(tag, row.id) : '';
+}
+
 // Closes a checkout nobody has paid and says what became of it.
 async function closeCheckout(env, ref) {
   let session = await getCheckoutSession(env, ref);
@@ -315,9 +321,11 @@ export async function guestHandoff(env, handoffHash, nowMs) {
 // that can't be read is never spent, and collected only while the purchase is on a sign-in that has
 // the service. Null also when this turn-on's answer came from a sign-in and not from the purchase.
 export async function guestCredential(env, tag, handoffHash, nowMs) {
+  // The answer is read before the purchase. A purchase marks itself in the write that stores its
+  // answer, so an answer read first and then no mark means a sign-in gave it.
+  const stored = await findServiceHandoffStatus(env.DB, { handoffHash, service: tag });
   const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
   if (!row || row.service !== tag) return null;
-  const stored = await findServiceHandoffStatus(env.DB, { handoffHash, service: tag });
   if (stored && row.binding_token_hash == null) return null;
   if (row.outcome === 'refunding' || row.outcome === 'refunded'
     || row.handoff_consumed_at != null || row.handoff_expires_at <= nowMs) return { gone: true };
@@ -690,17 +698,15 @@ async function paidPage(req, env, row, { problem = '', moved = false, closed = f
       : row.handoff_consumed_at == null && row.handoff_expires_at <= nowMs ? 'late' : 'paid';
   // The address is shown only to the browser that paid.
   const mine = await ownsPurchase(req, env, row);
-  // A claimed correction only goes forward from here, so it is shown as made. A backup's can still be
-  // turned down, so until it is over the page shows the address it has.
+  // A claimed correction can still be turned down or refunded until it is made, so until then the
+  // page shows the address the purchase has.
   const claimed = row.outcome === 'moving';
-  const moving = claimed && row.service !== 'spb';
-  const address = moving ? row.move_email_encrypted : row.email_encrypted;
   const buyer = {
-    email: mine && address ? await decryptEmail(address, env) : '',
+    email: mine && row.email_encrypted ? await decryptEmail(row.email_encrypted, env) : '',
     canFix: mine && !closed && canMove(row, nowMs),
     problem,
-    moved: moving || (moved && !claimed),
-    pending: claimed && !moving,
+    moved: claimed ? row.moves === 1 : moved,
+    pending: claimed && row.moves === 0,
     declined: Boolean(row.move_declined),
     csrf: await csrfToken(env),
   };
@@ -770,8 +776,8 @@ export async function handleGuestEmailMove(req, env, ctx, tag) {
     log('guest_purchase_move_failed', failure(error));
   }
   const after = await reload();
-  // Unfinished, and it can still be turned down. The page to look at again is one that can be reopened.
-  if (tag === 'spb' && after.outcome === 'moving') {
+  // Unfinished. The page to look at again is one that can be reopened.
+  if (after.outcome === 'moving') {
     return new Response(null, { status: 303, headers: { Location: `${GUEST[tag].path}/paid?p=${row.id}`, 'Cache-Control': 'no-store' } });
   }
   if (result === 'closed') return paidPage(req, env, after, { closed: true, status: 409 });

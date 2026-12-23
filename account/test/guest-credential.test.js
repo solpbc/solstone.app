@@ -403,6 +403,38 @@ describe.each(Object.keys(SERVICES))('buying %s without signing in', (tag) => {
       expect((await purchase(id)).handoff_consumed_at).toBeNull();
     });
 
+    it('the journal hears nothing when the purchase is bound between the reads of one poll', async () => {
+      const s = await scene({}, tag);
+      const page = await open(s);
+      const { sessionId, id } = await payAt(s, page);
+      const real = s.env.DB;
+      let met = 0;
+      s.env.DB = new Proxy(real, { get(target, key) {
+        const value = target[key];
+        if (key === 'prepare' && !met) {
+          return (sql) => (/FROM (guest_purchases|service_handoffs)\b/.test(sql)
+            ? { bind: (...values) => ({ first: async () => {
+              const row = await target.prepare(sql).bind(...values).first();
+              if (!met) {
+                met = 1;
+                await interrupted(s, sessionId);
+              }
+              return row;
+            } }) }
+            : target.prepare(sql));
+        }
+        return typeof value === 'function' ? value.bind(target) : value;
+      } });
+      expect(await nothingYet(s, page)).toBe(true);
+      s.env.DB = real;
+      expect(met).toBe(1);
+      expect(await rows('SELECT consumed_at FROM service_handoffs')).toEqual([{ consumed_at: null }]);
+      expect((await webhook(s, sessionId)).status).toBe(200);
+      expect(await works(s, await taken(s, page))).toBe(true);
+      expect((await purchase(id)).handoff_consumed_at).toBeTruthy();
+      expect((await paidPage(s, id)).state).toBe('paid');
+    });
+
     it('is refunded, all of it taken off, when the sign-in is covered or closing before a retry', async () => {
       for (const change of ['paid', 'scout', 'closing']) {
         await resetDb();
@@ -783,6 +815,72 @@ describe('correcting the address on confidential processing', () => {
     }
   });
 
+  it('two bought with one mistyped address: the other never follows a sign-in to its corrected address', async () => {
+    const s = await scene({}, 'spb');
+    const first = await buy(s);
+    const made = await accountFor(s, BUYER);
+    const other = turningOn(s, 'spp');
+    const sessionId = sessionOf(await pay(other, await open(other)));
+    s.stripe.pay(sessionId);
+    const real = s.env.DB;
+    let met = 0;
+    // The other payment has read the sign-in and is about to note it when that sign-in's address changes.
+    s.env.DB = new Proxy(real, { get(target, key) {
+      const value = target[key];
+      if (key === 'prepare') {
+        return (sql) => {
+          if (met || !/^UPDATE guest_purchases SET account_id/.test(sql)) return target.prepare(sql);
+          met = 1;
+          return { bind: (...values) => ({ run: async () => {
+            await correct(s, first, RIGHT);
+            return target.prepare(sql).bind(...values).run();
+          } }) };
+        };
+      }
+      return typeof value === 'function' ? value.bind(target) : value;
+    } });
+    await expect(webhook(other, sessionId)).rejects.toThrow('guest sign-in went away');
+    s.env.DB = real;
+    expect(await accountFor(s, RIGHT)).toBe(made);
+    expect((await webhook(other, sessionId)).status).toBe(200);
+    const row = await purchase(boughtId(s, sessionId));
+    expect(row).toMatchObject({ outcome: 'attached', account_id: await accountFor(s, BUYER) });
+    expect(row.account_id).not.toBe(made);
+  });
+
+  it('moves nothing onto a sign-in that no longer has the corrected address', async () => {
+    for (const tag of ['sme', 'spp']) {
+      await resetDb();
+      const s = await scene({}, tag);
+      const bought = await buy(s);
+      const { accountId } = await seedAccount({ email: RIGHT, testEnv: s.env });
+      await claimGuestMove(workerEnv.DB, {
+        id: bought.id, emailEncrypted: 'sealed', emailHash: await hashWithPepper(RIGHT, s.env), nowMs: Date.now(),
+      });
+      await db("UPDATE account_emails SET address_lower_hash = 'changed' WHERE account_id = ?", accountId);
+      const before = await purchase(bought.id);
+      await moveGuestPurchaseRecords(workerEnv.DB, before, { toAccountId: accountId, nowMs: Date.now() });
+      expect(await purchase(bought.id)).toEqual(before);
+      expect(await rows('SELECT account_id FROM stripe_customers')).toEqual([{ account_id: before.account_id }]);
+    }
+  });
+
+  it('says a correction is made only once it is', async () => {
+    const s = await scene({}, 'spp');
+    const bought = await buy(s);
+    s.stripe.subReads = [false];
+    expect((await correct(s, bought, RIGHT)).response.headers.get('Location')).toBe(`/enable/spp/paid?p=${bought.id}`);
+    const waiting = (await paidPage(s, bought.id, bought.cookie)).html;
+    expect(waiting).toContain('check this page again');
+    expect(waiting).toContain(BUYER);
+    expect(waiting).not.toContain(RIGHT);
+    expect(waiting).not.toContain('email changed');
+    // It ends before the schedule gets to it, so nothing changes, and nothing had said it would.
+    s.stripe.subscriptions.get('sub_1').cancel_at_period_end = true;
+    await sweepGuestPurchases(s.env, { nowMs: later() });
+    expect(await purchase(bought.id)).toMatchObject({ outcome: 'attached', moves: 0 });
+  });
+
   it('finishes in the schedule when it was interrupted, and refunds if a journal turned up there meanwhile', async () => {
     const s = await scene({}, 'spp');
     const bought = await buy(s);
@@ -794,6 +892,32 @@ describe('correcting the address on confidential processing', () => {
     await sweepGuestPurchases(s.env, { nowMs: later() });
     expect(await purchase(bought.id)).toMatchObject({ outcome: 'refunded', refund_reason: 'other' });
     expect((await held()).map((row) => row.token_hash)).toEqual(['theirs']);
+  });
+});
+
+describe('going back to the page after paying', () => {
+  beforeEach(resetDb);
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  it('never says no charge was made once a refunded buyer has paid', async () => {
+    const s = await scene({}, 'spp');
+    const { accountId } = await seedAccount({ email: BUYER, testEnv: s.env });
+    await seedEntitlement({ accountId, service: 'spp_hosted', status: 'active', source: 'stripe', sourceRef: 'sub_theirs' });
+    const nonce = nextNonce();
+    const proof = await proofFor(s, nonce);
+    const page = await open(s, { nonce, proof });
+    const sessionId = sessionOf(await pay(s, page));
+    vi.useFakeTimers({ toFake: ['Date'], now: Date.now() + 16 * MINUTE });
+    // The journal has stopped waiting. Unpaid, the page says so.
+    expect((await open(s, { nonce, proof })).response.headers.get('Location')).toContain('/stopped');
+    s.stripe.pay(sessionId);
+    expect((await webhook(s, sessionId)).status).toBe(200);
+    const id = boughtId(s, sessionId);
+    expect((await purchase(id)).outcome).toBe('refunded');
+    expect((await open(s, { nonce, proof })).response.headers.get('Location')).toBe(`/enable/spp/paid?p=${id}`);
   });
 });
 
@@ -1109,11 +1233,14 @@ describe('encrypted backup bought without signing in', () => {
         const token = credential(await collect(s, bought));
         const other = await seedAccount({ email: 'other@example.com', testEnv: s.env });
         if (reads.length === 1) await seedAccountEmail({ accountId: other.accountId, address: RIGHT, testEnv: s.env });
-        s.stripe.subReads = reads;
+        s.stripe.subReads = [...reads];
         const answered = await correct(s, bought, RIGHT);
         expect(answered.html).not.toContain('email changed');
         expect((await purchase(bought.id)).outcome).toBe('moving');
-        expect((await paidPage(s, bought.id, bought.cookie)).html).not.toContain('email changed');
+        // Said once the address has changed, whatever is still left to finish.
+        const { moves } = await purchase(bought.id);
+        expect(moves).toBe(reads.length - 1);
+        expect((await paidPage(s, bought.id, bought.cookie)).html.includes('email changed')).toBe(moves === 1);
         s.stripe.subReads = [];
         await sweepGuestPurchases(s.env, { nowMs: later() });
         expect((await purchase(bought.id)).outcome).toBe('attached');
@@ -1239,7 +1366,7 @@ describe('encrypted backup bought without signing in', () => {
     it('an unfinished one leaves the browser on a page it can load again', async () => {
       const s = await scene({}, 'spb');
       const bought = await buy(s);
-      s.stripe.subReads = [true, false];
+      s.stripe.subReads = [false];
       const answered = await correct(s, bought, RIGHT);
       expect((await purchase(bought.id)).outcome).toBe('moving');
       expect(answered.response.status).toBe(303);

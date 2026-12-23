@@ -518,12 +518,12 @@ describe('buying solstone.me without signing in', () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       s.stripe.subReads = [false];
-      const answer = await move(s, cookie, RIGHT);
-      expect(answer.status).toBe(200);
-      const page = await answer.text();
-      expect(page).toContain(RIGHT);
-      expect(page).toContain('email changed');
+      expect((await move(s, cookie, RIGHT)).headers.get('Location')).toBe(`/enable/solstone-me/paid?p=${id}`);
       expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0 });
+      // It isn't made yet, so the page doesn't say it is.
+      const { html } = await paidPage(s, id, cookie);
+      expect(html).toContain('check this page again');
+      expect(html).not.toContain(RIGHT);
       // Neither a second tap nor the schedule runs it while the first request may still be.
       expect((await move(s, cookie, 'other@example.com')).status).toBe(409);
       await sweepGuestPurchases(s.env);
@@ -538,8 +538,11 @@ describe('buying solstone.me without signing in', () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       s.stripe.subReads = [true, false];
-      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect((await move(s, cookie, RIGHT)).status).toBe(303);
       expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 1 });
+      const { html } = await paidPage(s, id, cookie);
+      expect(html).toContain('email changed');
+      expect(html).toContain(RIGHT);
       await sweepGuestPurchases(s.env, { nowMs: later() });
       expect((await purchase(id)).outcome).toBe('attached');
       expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active', source_ref: 'sub_1' });
@@ -680,10 +683,10 @@ describe('buying solstone.me without signing in', () => {
       const fetchNow = globalThis.fetch;
       let fail = true;
       vi.stubGlobal('fetch', async (input, init) => {
-        if (fail && String(input).includes('/v1/customers/') && init?.method === 'POST') return reply({ error: {} }, 500);
+        if (fail && String(input).includes('/v1/customers/') && init?.method === 'POST') return new Response('{}', { status: 500 });
         return fetchNow(input, init);
       });
-      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect((await move(s, cookie, RIGHT)).status).toBe(303);
       expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0 });
       fail = false;
       await sweepGuestPurchases(s.env, { nowMs: later() });
