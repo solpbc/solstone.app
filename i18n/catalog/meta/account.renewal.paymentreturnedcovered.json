@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 1482,
-  "source_revision": "3aeb8161bf7d9403f8136fc3eed977d6acd419e21ab175b82f50b156b2b69411",
+  "max_length": 1746,
+  "source_revision": "f13bb5952e9c194ad4685e4e830177f0a283c574e64cd57decc9a950bff6148d",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [

@@ -186,6 +186,11 @@ export function escapeHtml(text) {
   return String(text).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
 }
 
+// For text placed inside a quoted JavaScript string in a page's inline script.
+export function escapeJsString(text) {
+  return JSON.stringify(String(text)).slice(1, -1).replace(/'/g, "\\'").replace(/</g, '\\x3C');
+}
+
 export function websiteTemplate(source, message = websiteText, activeLocale = defaultLocale) {
   const resolveToken = (rawId, rawArgs) => {
     if (!rawArgs) return websiteTemplate(message(rawId), message, activeLocale);
@@ -199,6 +204,7 @@ export function websiteTemplate(source, message = websiteText, activeLocale = de
   };
   let rendered = source
     .replace(/\[\[i18n-attr:([a-z0-9.-]+)(?:\|([^\]]+))?\]\]/g, (_, id, args) => escapeHtml(resolveToken(id, args)))
+    .replace(/\[\[i18n-js:([a-z0-9.-]+)(?:\|([^\]]+))?\]\]/g, (_, id, args) => escapeJsString(resolveToken(id, args)))
     .replace(/\[\[i18n:([a-z0-9.-]+)(?:\|([^\]]+))?\]\]/g, (_, id, args) => resolveToken(id, args));
   if (activeLocale !== SOURCE_LOCALE) {
     if (rendered.includes('<html lang="en">')) {

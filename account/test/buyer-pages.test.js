@@ -24,10 +24,15 @@ describe('allow and pay without a sign-in', () => {
   });
 
   it('keeps the payment part a signed-in owner sees', () => {
-    for (const part of ['data-key-info', 'name="start_now"', 'value="pay"', 'use an email you can open.']) expect(html).toContain(part);
+    for (const part of ['data-key-info', 'name="start_now"', 'value="pay"']) expect(html).toContain(part);
     const signedIn = renderEnableSmeConsent({ ...base, payment: {} });
     expect(signedIn).toContain('tied to your sign-in');
-    for (const part of ['sign in first', 'use an email you can open.']) expect(signedIn).not.toContain(part);
+    for (const part of ['sign in first', 'use an email you can open']) expect(signedIn).not.toContain(part);
+  });
+
+  it('says in view, before paying, who else can see the purchase', () => {
+    expect(html.replace(/<details[\s\S]*?<\/details>/g, '')).toContain('anyone else who can open it can see your billing details and cancel.');
+    expect(html.indexOf('data-email-note')).toBeLessThan(html.indexOf('value="pay"'));
   });
 
   it('asks a journal that is already covered for nothing but its allow', () => {

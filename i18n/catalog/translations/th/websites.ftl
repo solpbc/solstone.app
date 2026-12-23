@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = หมุน
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = ทดสอบสแกนด้วยตัวถอดรหัสสองตัวแล้ว เข้ารหัส { $slot-1 }{ $slot-2 }{ $slot-3 } ขนาดพิมพ์ขั้นต่ำประมาณ 2{ $slot-4 }ซม. / 0.8{ $slot-5 }นิ้ว เว้นขอบว่างไว้ ‘ห้ามเปลี่ยนสีหรือตัดขอบ{ $slot-6 } แบบมาตรฐานสีครีมใช้กับพื้นครีมหรือสีกลาง ส่วนแบบรองสีขาวใช้กับพื้นขาวล้วน
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = ทดสอบสแกนด้วยตัวถอดรหัสสองตัวแล้ว เข้ารหัส { $slot-1 }{ $slot-2 }{ $slot-3 } ขนาดพิมพ์ขั้นต่ำประมาณ 2{ $slot-4 }ซม. / 0.8{ $slot-5 }นิ้ว เว้นขอบว่างไว้ ห้ามเปลี่ยนสีหรือตัดขอบ แบบมาตรฐานสีครีมใช้กับพื้นครีมหรือสีกลาง ส่วนแบบรองสีขาวใช้กับพื้นขาวล้วน
 
 site.brand.secondaryonlyforpurewhitesurfaces = แบบรอง สำหรับพื้นขาวล้วนเท่านั้น
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = โลโก้อยู่ข้
 
 site.brand.thelogofullcoloronlight = โลโก้แบบสีเต็ม { $slot-1 } บนพื้นสว่าง
 
-site.brand.thelogosbeams = ‘ลำแสงของโลโก้{ $slot-1 }
+site.brand.thelogosbeams.v2 = ลำแสงของโลโก้
 
 site.brand.theseassetsarefreetousefor = ใช้ไฟล์เหล่านี้ได้ฟรี ทั้งสำหรับสื่อ เขียนถึง { $slot-1 } เชื่อมระบบ หรือแสดงว่าโครงการใช้กับ { $slot-2 } ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต เลือกใช้ตามต้องการ
 
 site.brand.thesolstonelogoisonerecipeon = โลโก้ { $slot-1 } ใช้สูตรเดียวกันทุกที่ วงแหวนสี { $slot-2 }#E8913A{ $slot-3 } กับลำแสงสี { $slot-4 }#FFCC33{ $slot-5 } โลโก้เป็นกราฟิก จึงไม่อยู่ภายใต้กฎคอนทราสต์ข้อความ (WCAG SC 1.4.3) และใช้สีส้ม sol บนพื้นครีมหรือขาวได้ ส่วน{ $slot-6 }ข้อความ{ $slot-7 }สีส้มบนพื้นสว่างต้องเลือกตามขนาด ข้อความขนาดปกติและลิงก์ใช้ { $slot-8 }#A15F17{ $slot-9 } ซึ่งผ่าน 4.5:1 บนพื้นขาว พื้นครีมสำหรับหน้าเว็บ และพื้นครีมสำหรับไทล์ เส้นกรอบโฟกัสและข้อความขนาดใหญ่ใช้สีส้มสำหรับตัวอักษร { $slot-10 }#B06A1A{ $slot-11 } ได้เพราะผ่าน 3:1 บนพื้นเข้มให้สลับไปใช้สีส้ม sol { $slot-12 }#E8913A{ $slot-13 } ซึ่งผ่าน 4.5:1 ด้วยอัตราส่วน 7.08:1
 
-site.brand.thesolstonelogoisthesunitself = โลโก้ { $slot-1 } คือดวงอาทิตย์ มีลำแสงสิบแฉกรอบวงแหวนเปิด และไม่มีอะไรอยู่ข้างใน { $slot-2 }เวิร์ดมาร์กบริษัท{ $slot-3 } ใช้ลำแสงและวงแหวนแบบเดียวกัน แต่ขยายวงให้กว้างพอใส่ "pbc" เราตั้งใจให้วงแหวนของ ‘{ $slot-4 }{ $slot-5 } เปิดไว้ จึงไม่ต้องมีกรอบหรือแผ่นรองด้านหลัง
+site.brand.thesolstonelogoisthesunitself.v2 = โลโก้ { $slot-1 } คือดวงอาทิตย์ มีลำแสงสิบแฉกรอบวงแหวนเปิด และไม่มีอะไรอยู่ข้างใน { $slot-2 }เวิร์ดมาร์กบริษัท{ $slot-3 } ใช้ลำแสงและวงแหวนแบบเดียวกัน แต่ขยายวงให้กว้างพอใส่ "pbc" เราตั้งใจให้วงแหวนของ { $slot-4 } เปิดไว้ จึงไม่ต้องมีกรอบหรือแผ่นรองด้านหลัง
 
 site.brand.thesolstonelogolockupsappiconcolors = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } เลือกใช้ตามต้องการ สำหรับสื่อ เขียนถึง { $slot-2 } หรือแสดงว่าโครงการของคุณใช้กับแพลตฟอร์มนี้ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต
 
-site.brand.thesolstonelogosringagraphic = วงแหวนของโลโก้ ‘{ $slot-1 }{ $slot-2 } (เป็นกราฟิกจึงอยู่นอกกฎคอนทราสต์ข้อความ) ใช้ตกแต่งเท่านั้น
+site.brand.thesolstonelogosringagraphic.v2 = วงแหวนของโลโก้ { $slot-1 } (เป็นกราฟิก ไม่ใช่ข้อความ จึงอยู่นอกกฎคอนทราสต์ข้อความ) ใช้ตกแต่งเท่านั้น
 
-site.brand.thesolstonelogostackedoversolstoneapp = โลโก้ { $slot-1 } อยู่เหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้ Comfortaa Bold เป็นชุดจัดวางตราและชื่อแรกของระบบ ใช้กับเสื้อผ้า สติกเกอร์ และของพิมพ์ ใช้แบบสีเต็มได้ทุกพื้น โลโก้เป็นเครื่องหมาย จึงใช้สีส้มแบรนด์บนพื้นครีม { $slot-5 } พื้นสว่างได้ ส่วนเสื้อผ้าสีเข้มใช้แบบขาว ให้ลำแสงอยู่กับ URL เสมอ { $slot-6 } ‘ห้ามตัดขอบ{ $slot-7 }
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = โลโก้ { $slot-1 } อยู่เหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้ Comfortaa Bold เป็นชุดจัดวางตราและชื่อแรกของระบบ ใช้กับเสื้อผ้า สติกเกอร์ และของพิมพ์ ใช้แบบสีเต็มได้ทุกพื้น โลโก้เป็นตราสัญลักษณ์แบบตัวอักษร จึงใช้สีส้มแบรนด์บนพื้นครีม { $slot-5 } พื้นสว่างได้ ส่วนเสื้อผ้าสีเข้มใช้แบบขาว ให้ลำแสงอยู่กับ URL เสมอ { $slot-6 } ห้ามตัดขอบ
 
 site.brand.thesolstonepalettethesolpbcwordmark = ชุดสีของ { $slot-1 } เวิร์ดมาร์ก { $slot-2 } ใช้สีทองและสีส้มเดียวกัน
 
@@ -1180,7 +1180,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = หากไม่�
 
 site.custodybrowser.written = เขียนแล้ว
 
-site.custodybrowser.yourjournalreportsoneveryfileit = journal ของคุณรายงานผลทุกไฟล์ มีข้อมูลตำแหน่งอยู่แล้ว ส่วนไฟล์หน้าจอมาถึงแล้วแต่ ‘ยังไม่ได้เขียน{ $slot-1 }
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = journal ของคุณรายงานผลทุกไฟล์ มีข้อมูลตำแหน่งอยู่แล้ว ส่วนไฟล์หน้าจอมาถึงแล้วแต่ยังไม่ได้เขียน
 
 site.daygroundplayground.afternoon = ช่วงบ่าย
 
@@ -1660,7 +1660,7 @@ site.features.aconnectedagentcansuggestacorrection = เอเจนต์ที
 
 site.features.adayontheroadplaceby = หนึ่งวันบนท้องถนน แยกทีละสถานที่
 
-site.features.adaysplacesonthejournal = สถานที่ ‘ในหนึ่งวัน{ $slot-1 } บนแผนที่ของ ‘journal{ $slot-2 }
+site.features.adaysplacesonthejournal.v2 = สถานที่ในหนึ่งวันบนแผนที่ของ journal
 
 site.features.adirectorylistingofonedayin = รายชื่อไดเรกทอรีของหนึ่งวันใน journal ตัวอย่าง
 
@@ -1694,13 +1694,13 @@ site.features.alwaysencryptedintransitwhatadevice = เข้ารหัสร�
 
 site.features.amapofyourdaysthatnever = แผนที่วันต่าง ๆ ของคุณที่ไม่ส่งคำขอไปยังบริการแผนที่{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-3 }
+site.features.ameetingssummaryrewrittenaftera.v2 = สรุปการประชุมที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-1 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-2 }
 
 site.features.ameetingtranscripteachlinewithwho = ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
 site.features.amisheardnamecanstillfindthe = แม้ได้ยินชื่อผิดก็ยังค้นเจอคนคนนั้นได้{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = ความทรงจำของ ‘เอเจนต์{ $slot-1 } ใน journal แต่ละรายการมีปุ่มลบ
+site.features.anagentsmemoriesinthejournal.v2 = ความทรงจำของเอเจนต์ใน journal แต่ละรายการมีปุ่มลบ
 
 site.features.androidwatchwhere = android watch
 
@@ -1714,7 +1714,7 @@ site.features.annespageinthedemojournal = หน้าของ Anne ใน jour
 
 site.features.anydevice = อุปกรณ์ใดก็ได้
 
-site.features.apersonspageinthejournal = หน้าของ ‘บุคคล{ $slot-1 } ใน journal พร้อมรูปที่เลือกให้เธอ
+site.features.apersonspageinthejournal.v2 = หน้าของบุคคลใน journal พร้อมรูปที่เลือกให้เธอ
 
 site.features.apictureattheminuteitwas = รูปภาพ ณ นาทีที่ถ่าย
 
@@ -1892,15 +1892,15 @@ site.features.seehoweachsolstoneappdoesthese = ดูว่าแอป { $slot-
 
 site.features.seeitinajournalacall = ดูใน journal: สายสนทนาที่มีชื่อคนพูดกำกับทุกบรรทัด
 
-site.features.seeitinajournaladay = ดูใน journal: สถานที่ ‘ในหนึ่งวัน{ $slot-1 } บนแผนที่ของ ‘journal{ $slot-2 }
+site.features.seeitinajournaladay.v2 = ดูใน journal: สถานที่ในหนึ่งวันบนแผนที่ของ journal
 
 site.features.seeitinajournalameeting = ดูใน journal: ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
-site.features.seeitinajournalameetingx4ba371bb = ดูใน journal: สรุป ‘การประชุม{ $slot-1 } ที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-2 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-3 }
+site.features.seeitinajournalameetingx4ba371bb.v2 = ดูใน journal: สรุปการประชุมที่เขียนใหม่หลังแก้ไขและติดป้าย { $slot-1 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-2 }
 
-site.features.seeitinajournalanagent = ดูใน journal: ความทรงจำของ ‘เอเจนต์{ $slot-1 } ใน journal แต่ละรายการมีปุ่มลบ
+site.features.seeitinajournalanagent.v2 = ดูใน journal: ความทรงจำของเอเจนต์ใน journal แต่ละรายการมีปุ่มลบ
 
-site.features.seeitinajournalaperson = ดูใน journal: หน้าของ ‘บุคคล{ $slot-1 } ใน journal พร้อมรูปที่เลือกให้เธอ
+site.features.seeitinajournalaperson.v2 = ดูใน journal: หน้าของบุคคลใน journal พร้อมรูปที่เลือกให้เธอ
 
 site.features.seeitinajournalapicture = ดูใน journal: รูปภาพใน journal พร้อมคำบรรยาย
 
@@ -1914,25 +1914,25 @@ site.features.seeitinajournalquotessaid = ดูใน journal: คำพูด�
 
 site.features.seeitinajournalsearchresults = ดูใน journal: ผลค้นหา Romeo ใน journal ตัวอย่าง
 
-site.features.seeitinajournalthejournal = ดูใน journal: หน้านำเข้าของ ‘journal{ $slot-1 }
+site.features.seeitinajournalthejournal.v2 = ดูใน journal: หน้านำเข้าของ journal
 
-site.features.seeitinajournalthejournalx1233b6ba = ดูใน journal: หน้าเครือข่ายของ ‘journal{ $slot-1 }
+site.features.seeitinajournalthejournalx1233b6ba.v2 = ดูใน journal: หน้าเครือข่ายของ journal
 
-site.features.seeitinajournalthejournalx7e394e7e = ดูใน journal: หน้าข้อมูลสำรองของ ‘journal{ $slot-1 }
+site.features.seeitinajournalthejournalx7e394e7e.v2 = ดูใน journal: หน้าข้อมูลสำรองของ journal
 
-site.features.seeitinajournalthejournalx897fd444 = ดูใน journal: ตัวควบคุมการส่งออกของ ‘journal{ $slot-1 }
+site.features.seeitinajournalthejournalx897fd444.v2 = ดูใน journal: ตัวควบคุมการส่งออกของ journal
 
-site.features.seeitinajournalthejournalxcef07bc4 = ดูใน journal: เครื่องหมายของ ‘journal{ $slot-1 } มีไอคอนสองรูปและคำว่า crablike กับ cosmos
+site.features.seeitinajournalthejournalxcef07bc4.v2 = ดูใน journal: เครื่องหมายของ journal มีไอคอนสองรูปและคำว่า crablike กับ cosmos
 
-site.features.seeitinajournalthejournalxd037b82f = ดูใน journal: การตั้งค่าการเก็บรักษาของ ‘journal{ $slot-1 }
+site.features.seeitinajournalthejournalxd037b82f.v2 = ดูใน journal: การตั้งค่าการเก็บรักษาของ journal
 
-site.features.seeitinajournalthejournalxed61775e = ดูใน journal: หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
+site.features.seeitinajournalthejournalxed61775e.v2 = ดูใน journal: หน้าการคิดของ journal ขณะใช้โมเดลบนเครื่อง
 
 site.features.seeitinajournaltheleave = ดูใน journal: การตั้งค่าเว้นเสียงของคนอื่น
 
 site.features.seeitinajournaltheways = ดูใน journal: วิธีที่เอเจนต์เชื่อมถึง journal
 
-site.features.seeitinajournalyourjournal = ดูใน journal: เรื่องที่ ‘journal ของคุณ{ $slot-1 } สรุปจากโน้ตใน vault ของ { $slot-2 }
+site.features.seeitinajournalyourjournal.v2 = ดูใน journal: เรื่องที่ journal ของคุณสรุปจากโน้ตใน vault ของ { $slot-1 }
 
 site.features.show = แสดง
 
@@ -1952,7 +1952,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ข้อมูลน�
 
 site.features.theaudiowhatyourjournalrecognizedin = ระบบเก็บเสียง สิ่งที่ journal ของคุณรู้จำจากเสียง สรุปของ journal และคำแก้ไขของคุณแยกกัน
 
-site.features.thedemojournals2025asa = ปี 2025 ของ ‘journal ตัวอย่าง{ $slot-1 } แสดงเป็นตารางวัน แต่ละวันมีสีตามจำนวนกิจกรรมที่เก็บไว้
+site.features.thedemojournals2025asa.v2 = ปี 2025 ของ journal ตัวอย่าง แสดงเป็นตารางวัน แต่ละวันมีสีตามจำนวนกิจกรรมที่เก็บไว้
 
 site.features.thedemojournalsuniquemark = เครื่องหมายเฉพาะของ journal ตัวอย่าง
 
@@ -1960,29 +1960,29 @@ site.features.thedemoyeareachdaycoloredby = ปีตัวอย่าง แ�
 
 site.features.thefulllist = รายการทั้งหมด
 
-site.features.thejournalsbackuppage = หน้าข้อมูลสำรองของ ‘journal{ $slot-1 }
+site.features.thejournalsbackuppage.v2 = หน้าข้อมูลสำรองของ journal
 
-site.features.thejournalsexportcontrol = ตัวควบคุมการส่งออกของ ‘journal{ $slot-1 }
+site.features.thejournalsexportcontrol.v2 = ตัวควบคุมการส่งออกของ journal
 
-site.features.thejournalsimportpage = หน้านำเข้าของ ‘journal{ $slot-1 }
+site.features.thejournalsimportpage.v2 = หน้านำเข้าของ journal
 
 site.features.thejournalsmarkalwaysconfirmit = เครื่องหมายของ journal ให้ยืนยันเสมอว่าเป็น journal ของคุณ
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = เครื่องหมายของ journal ให้ยืนยันเสมอว่าเป็น journal ของคุณ{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = เครื่องหมายของ ‘journal{ $slot-1 } มีไอคอนสองรูปและคำว่า crablike กับ cosmos
+site.features.thejournalsmarktwoiconsand.v2 = เครื่องหมายของ journal มีไอคอนสองรูปและคำว่า crablike กับ cosmos
 
-site.features.thejournalsnetworkpage = หน้าเครือข่ายของ ‘journal{ $slot-1 }
+site.features.thejournalsnetworkpage.v2 = หน้าเครือข่ายของ journal
 
-site.features.thejournalsnetworkpageyourown = หน้าเครือข่ายของ ‘journal{ $slot-1 } ใช้เครือข่ายของคุณเองหรือเครือข่ายส่วนตัว
+site.features.thejournalsnetworkpageyourown.v2 = หน้าเครือข่ายของ journal ใช้เครือข่ายของคุณเองหรือเครือข่ายส่วนตัว
 
-site.features.thejournalsretentionsettings = การตั้งค่าการเก็บรักษาของ ‘journal{ $slot-1 }
+site.features.thejournalsretentionsettings.v2 = การตั้งค่าการเก็บรักษาของ journal
 
-site.features.thejournalssummaryofwednesday22 = สรุปวันพุธที่ 22 ตุลาคมของ ‘journal ตัวอย่าง{ $slot-1 } มีกิจกรรม ‘ช่วงเย็น{ $slot-2 } อยู่ด้านล่าง
+site.features.thejournalssummaryofwednesday22.v2 = สรุปวันพุธที่ 22 ตุลาคมของ journal ตัวอย่าง มีกิจกรรมช่วงเย็นอยู่ด้านล่าง
 
-site.features.thejournalsthinkingpagelocalactive = หน้าการคิดของ ‘journal{ $slot-1 } เปิดใช้โมเดลบนเครื่อง ปิด confidential processing และโมเดลของคุณเอง
+site.features.thejournalsthinkingpagelocalactive.v2 = หน้าการคิดของ journal เปิดใช้โมเดลบนเครื่อง ปิด confidential processing และโมเดลของคุณเอง
 
-site.features.thejournalsthinkingpagewithlocal = หน้าการคิดของ ‘journal{ $slot-1 } ขณะใช้โมเดลบนเครื่อง
+site.features.thejournalsthinkingpagewithlocal.v2 = หน้าการคิดของ journal ขณะใช้โมเดลบนเครื่อง
 
 site.features.theleaveoutothervoicessetting = การตั้งค่าเว้นเสียงของคนอื่น
 
@@ -2004,7 +2004,7 @@ site.features.thesolstoneextensiontakesintextnot = ส่วนขยาย { $s
 
 site.features.thesourcesyouaddtoyourjournal = ข้อมูลจากแหล่งที่คุณเพิ่มลงใน journal จะเก็บตามต้นฉบับ และแยกสรุปที่สร้างขึ้นไว้อีกที่เสมอ
 
-site.features.thethatsnotrightmenuon = เมนู { $slot-1 }‘ข้อมูลนี้ไม่ถูกต้อง{ $slot-2 }{ $slot-3 } ในการประชุม มีสามตัวเลือก
+site.features.thethatsnotrightmenuon.v2 = เมนู { $slot-1 }ข้อมูลนี้ไม่ถูกต้อง{ $slot-2 } ในการประชุม มีสามตัวเลือก
 
 site.features.thethreeplacesthinkingcanrunwith = สามที่ที่การคิดทำงานได้ ตอนนี้ใช้โมเดลบนเครื่อง คำขอถึงโมเดลจะอยู่บนคอมพิวเตอร์ที่ใช้ journal ของคุณ
 
@@ -2102,7 +2102,7 @@ site.features.yourjournalisjustafolderyou = journal ของคุณคือ�
 
 site.features.yourjournalisjustafolderyouxd4cfecad = journal ของคุณคือโฟลเดอร์ที่คุณเก็บไว้เอง{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = เรื่องที่ ‘journal ของคุณ{ $slot-1 } สรุปจากโน้ตใน vault ของ { $slot-2 }
+site.features.yourjournalsaccountofnotesfrom.v2 = เรื่องที่ journal ของคุณสรุปจากโน้ตใน vault ของ { $slot-1 }
 
 site.features.yourownnetworkbydefaultprivatenetwork = ใช้เครือข่ายของคุณเองเป็นค่าเริ่มต้น ใช้เครือข่ายส่วนตัวเมื่อต้องการเข้าจากที่ไหนก็ได้
 
@@ -2484,7 +2484,7 @@ site.featuresevidence.acallwitheachlineattributedto = สายสนทนา�
 
 site.featuresevidence.acallwithhisbrothertwovoices = สายสนทนากับพี่น้องผู้ชายของเขา มีสองเสียงและระบุชื่อแยกแต่ละบรรทัด
 
-site.featuresevidence.ameetingsaccountintheowner = เรื่องราว ‘การประชุม{ $slot-1 } จากถ้อยคำของ ‘เจ้าของ{ $slot-2 } เอง ติดป้าย { $slot-3 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner.v2 = เรื่องราวการประชุมจากถ้อยคำของเจ้าของเอง ติดป้าย { $slot-1 }คุณแก้ไขให้ถูกต้องแล้ว{ $slot-2 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = ข้อความถอดเสียงการประชุมพร้อมชื่อคนพูดทุกบรรทัด
 
@@ -2522,7 +2522,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }คำพ
 
 site.featuresevidence.seeitinajournal = ดูใน journal
 
-site.featuresevidence.thejournalssummaryofameeting = สรุปการประชุมของ ‘journal{ $slot-1 }
+site.featuresevidence.thejournalssummaryofameeting.v2 = สรุปการประชุมของ journal
 
 site.featuresevidence.thejournalssummaryoftheafternoon = สรุปการประชุมช่วงบ่ายจาก journal อยู่ข้างคำพูดโดยไม่แทนที่คำพูด
 
@@ -2596,7 +2596,7 @@ site.index.solstoneonanandroidphone = { $slot-1 } บนโทรศัพท์
 
 site.index.solstoneonanapplewatch = { $slot-1 } บน { $slot-2 } ทำงานมา 2 นาที และมีปุ่มหยุด
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงบ่าย เปิดเสียงแล้ว ตำแหน่ง หน้าจอ ปฏิทิน { $slot-3 } ภาพหน้าจอ และ { $slot-4 } พร้อมตั้งค่า มีเครื่องหมายของ ‘journal{ $slot-5 } ที่ด้านล่าง
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } บน { $slot-2 } แสดงคำทักทายช่วงบ่าย เปิดเสียงแล้ว ตำแหน่ง หน้าจอ ปฏิทิน { $slot-3 } ภาพหน้าจอ และ { $slot-4 } พร้อมตั้งค่า มีเครื่องหมายของ journal ที่ด้านล่าง
 
 site.index.solstonethejournalyouve = { $slot-1 } · journal ที่คุณอยากมีมาตลอด คอยเก็บเรื่องราวให้คุณ
 
@@ -2608,7 +2608,7 @@ site.index.thesolstoneapponeachdevicefrom = แอป { $slot-1 } บนอุ�
 
 site.index.thesolstonemenuona = เมนู { $slot-1 } บน mac มี เชื่อมต่อแล้ว ซิงก์ครบแล้ว พัก เปิดการตั้งค่า เปิด journal เกี่ยวกับ { $slot-2 } ตรวจสอบการอัปเดต และออกจาก { $slot-3 }
 
-site.index.weaskedclaudecodethisonceand = เราถาม { $slot-1 } หนึ่งครั้ง และเอเจนต์ทำงานจาก journal ตัวอย่าง คำตอบแสดงตามที่ได้รับ และแสดงสิ่งที่ ‘journal{ $slot-2 } บันทึกไว้เกี่ยวกับคำขอของเอเจนต์
+site.index.weaskedclaudecodethisonceand.v2 = เราถามคำถามนี้กับ { $slot-1 } หนึ่งครั้ง โดยเอเจนต์ใช้ข้อมูลจาก journal ตัวอย่าง เราแสดงคำตอบตามที่ได้รับ และ journal เองก็บันทึกไว้ว่าเอเจนต์ถามอะไรบ้าง
 
 site.index.whatgoesin = สิ่งที่รับเข้า
 

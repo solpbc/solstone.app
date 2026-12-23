@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = తిప్పిన
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = రెండు డీకోడర్‌లతో స్కాన్ చేసి నిర్ధారించారు. ఇది { $slot-1 }{ $slot-2 }{ $slot-3 }ను ఎన్‌కోడ్ చేస్తుంది. ముద్రణలో కనీస పరిమాణం దాదాపు 2{ $slot-4 }cm / 0.8{ $slot-5 }in. చుట్టూ ఖాళీ అంచును ఉంచండి. ‘రంగు మార్చవద్దు, కత్తిరించవద్దు{ $slot-6 }. క్రీమ్ రంగులోని ప్రామాణిక రూపాన్ని క్రీమ్ లేదా తటస్థ రంగు ఉపరితలాలపై వాడండి. పూర్తిగా తెల్లని ఉపరితలాల కోసం మరో తెలుపు రూపం ఉంది.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = రెండు డీకోడర్‌లతో స్కాన్ చేసి నిర్ధారించారు. ఇది { $slot-1 }{ $slot-2 }{ $slot-3 }ను ఎన్‌కోడ్ చేస్తుంది. ముద్రణలో కనీస పరిమాణం దాదాపు 2{ $slot-4 }cm / 0.8{ $slot-5 }in. చుట్టూ ఖాళీ అంచును ఉంచండి. రంగు మార్చవద్దు, కత్తిరించవద్దు. క్రీమ్ రంగులోని ప్రామాణిక రూపాన్ని క్రీమ్ లేదా తటస్థ రంగు ఉపరితలాలపై వాడండి. పూర్తిగా తెల్లని ఉపరితలాల కోసం మరో తెలుపు రూపం ఉంది.
 
 site.brand.secondaryonlyforpurewhitesurfaces = ప్రత్యామ్నాయ రూపం — పూర్తిగా తెల్లని ఉపరితలాలకే
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 }
 
 site.brand.thelogofullcoloronlight = లోగో, పూర్తి రంగు { $slot-1 } లేతపై
 
-site.brand.thelogosbeams = ‘లోగో{ $slot-1 } కిరణాలు
+site.brand.thelogosbeams.v2 = లోగో కిరణాలు
 
 site.brand.theseassetsarefreetousefor = ఈ అసెట్‌లను స్వేచ్ఛగా వాడుకోవచ్చు: ప్రెస్‌కు, { $slot-1 } గురించి రాయడానికి, ఇంటిగ్రేషన్‌లకు, ఒక ప్రాజెక్ట్ { $slot-2 }తో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు. కావలసింది తీసుకోండి.
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 } లోగో ప్రతి ఉపరితలంపై ఒకే పద్ధతి: { $slot-2 }#E8913A{ $slot-3 } రింగ్, { $slot-4 }#FFCC33{ $slot-5 } కిరణాలతో. లోగో గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం (WCAG SC 1.4.3) దానికి వర్తించదు, sol నారింజ క్రీమ్‌పైనా తెలుపుపైనా నిలుస్తుంది. నారింజ { $slot-6 }టెక్స్ట్{ $slot-7 } వేరు, లేతపై అది పరిమాణాన్ని బట్టి విడిపోతుంది. సాధారణ పరిమాణపు నారింజ టెక్స్ట్, లింక్‌లతో సహా, { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది. అది తెలుపుపై, సర్ఫేస్ క్రీమ్‌పై, tile క్రీమ్‌పై 4.5:1 దాటుతుంది. ఫోకస్ రింగ్‌లు మరియు పెద్ద టెక్స్ట్ నారింజ ఇంక్ { $slot-10 }#B06A1A{ $slot-11 } వాడవచ్చు. అది 3:1 దాటుతుంది. ముదురుపై నియమం తిరగబడుతుంది, sol నారింజ { $slot-12 }#E8913A{ $slot-13 } 4.5:1 దాటేది, 7.08:1 వద్ద.
 
-site.brand.thesolstonelogoisthesunitself = { $slot-1 } లోగో సూర్యుడే: లోపల ఏమీ లేని రింగ్ చుట్టూ పది కిరణాలు. { $slot-2 }కంపెనీ వర్డ్‌మార్క్{ $slot-3 }లోనూ అవే కిరణాలు, అదే రింగ్ ఉంటాయి. లోపల "pbc" పట్టేలా దాన్ని వెడల్పుగా గీశారు. ‘{ $slot-4 }{ $slot-5 } రింగ్‌ను ఉద్దేశపూర్వకంగా ఖాళీగా ఉంచారు. దాని వెనుక చట్రం గానీ, పలక గానీ అవసరం లేదు.
+site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } లోగో సూర్యుడే: లోపల ఏమీ లేని రింగ్ చుట్టూ పది కిరణాలు. { $slot-2 }కంపెనీ వర్డ్‌మార్క్{ $slot-3 }లోనూ అవే కిరణాలు, అదే రింగ్ ఉంటాయి. లోపల "pbc" పట్టేలా దాన్ని వెడల్పుగా గీశారు. { $slot-4 } రింగ్‌ను ఉద్దేశపూర్వకంగా ఖాళీగా ఉంచారు. దాని వెనుక చట్రం గానీ, పలక గానీ అవసరం లేదు.
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు, పదాలు. స్వేచ్ఛగా వాడుకోవచ్చు, ఖాతా అవసరం లేదు, ఇమెయిల్ ద్వారా అనుమతి తీసుకోనక్కర్లేదు. ఈ పేజీ మరెవరి సర్వర్ నుంచీ ఏదీ లోడ్ చేయదు.
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు పదాలు. కావలసింది తీసుకోండి: ప్రెస్‌కు, { $slot-2 } గురించి రాయడానికి, మీ ప్రాజెక్ట్ దానితో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు.
 
-site.brand.thesolstonelogosringagraphic = ‘{ $slot-1 } లోగో{ $slot-2 } రింగ్ (ఇది గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం దీనికి వర్తించదు); అలంకారానికి మాత్రమే
+site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } లోగో రింగ్ (ఇది గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం దీనికి వర్తించదు); అలంకారానికి మాత్రమే
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } లోగో, Comfortaa Boldలో ఉన్న { $slot-2 }{ $slot-3 }{ $slot-4 } పైన ఉంటుంది — దుస్తులు, స్టిక్కర్‌లు, ముద్రణ కోసం ఈ సిస్టమ్‌లో మొదటి లాకప్. అన్ని ఉపరితలాలపైనా పూర్తి రంగు రూపాన్ని వాడండి — ఇది లోగోటైప్ కాబట్టి క్రీమ్ { $slot-5 } లేత నేపథ్యాలపై బ్రాండ్ నారింజను ఉంచవచ్చు — ముదురు దుస్తులపై తెలుపును వాడండి. కిరణాలు, URL కలిసే ఉండాలి { $slot-6 } ‘కత్తిరించవద్దు{ $slot-7 }.
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } లోగో, Comfortaa Boldలో ఉన్న { $slot-2 }{ $slot-3 }{ $slot-4 } పైన ఉంటుంది — దుస్తులు, స్టిక్కర్‌లు, ముద్రణ కోసం ఈ సిస్టమ్‌లో మొదటి లాకప్. అన్ని ఉపరితలాలపైనా పూర్తి రంగు రూపాన్ని వాడండి — ఇది లోగోటైప్ కాబట్టి క్రీమ్ { $slot-5 } లేత నేపథ్యాలపై బ్రాండ్ నారింజను ఉంచవచ్చు — ముదురు దుస్తులపై తెలుపును వాడండి. కిరణాలు, URL కలిసే ఉండాలి { $slot-6 } కత్తిరించవద్దు.
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } పాలెట్. { $slot-2 } వర్డ్‌మార్క్ అదే బంగారం మరియు నారింజ వాడుతుంది.
 
@@ -1184,7 +1184,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = సమాధాన�
 
 site.custodybrowser.written = రాయబడింది
 
-site.custodybrowser.yourjournalreportsoneveryfileit = మీ జర్నల్ ప్రతి ఫైల్ స్థితినీ తెలియజేస్తుంది. స్థానం అప్పటికే జర్నల్‌లో ఉంది. స్క్రీన్ ఫైల్‌కు సమాధానం: \'అందింది, రాయబడలేదు{ $slot-1 }.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = మీ జర్నల్ ప్రతి ఫైల్ స్థితినీ తెలియజేస్తుంది. స్థానం అప్పటికే జర్నల్‌లో ఉంది. స్క్రీన్ ఫైల్ అందింది కానీ దాన్ని రాయలేదు.
 
 site.daygroundplayground.afternoon = మధ్యాహ్నం
 
@@ -1664,7 +1664,7 @@ site.features.aconnectedagentcansuggestacorrection = ఏదైనా తప్�
 
 site.features.adayontheroadplaceby = ప్రయాణంలో ఒక రోజు, ప్రదేశం ప్రదేశంగా.
 
-site.features.adaysplacesonthejournal = జర్నల్{ $slot-2 } మ్యాప్‌పై ఒక రోజు{ $slot-1 } ప్రదేశాలు
+site.features.adaysplacesonthejournal.v2 = జర్నల్ మ్యాప్‌పై ఒక రోజు ప్రదేశాలు
 
 site.features.adirectorylistingofonedayin = డెమో జర్నల్‌లో ఒక రోజు యొక్క డైరెక్టరీ లిస్టింగ్
 
@@ -1708,13 +1708,13 @@ site.features.alwaysencryptedintransitwhatadevice = పంపేటప్పు�
 
 site.features.amapofyourdaysthatnever = మ్యాప్ సేవను ఎప్పుడూ అడగని మీ రోజుల మ్యాప్{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = ఒక సవరణ తర్వాత మళ్ళీ రాసిన మీటింగ్{ $slot-1 } సారాంశం, { $slot-2 }మీరు సవరించారు{ $slot-3 } అని గుర్తు పెట్టబడింది
+site.features.ameetingssummaryrewrittenaftera.v2 = ఒక సవరణ తర్వాత మళ్ళీ రాసిన మీటింగ్ సారాంశం, { $slot-1 }మీరు సవరించారు{ $slot-2 } అని గుర్తు పెట్టబడింది
 
 site.features.ameetingtranscripteachlinewithwho = ఒక మీటింగ్ ట్రాన్స్క్రిప్ట్, ప్రతి పంక్తిలో ఎవరు చెప్పారో
 
 site.features.amisheardnamecanstillfindthe = పేరు తప్పుగా వినిపించినా ఆ వ్యక్తిని కనుగొనవచ్చు{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = జర్నల్‌లో ఒక ఏజెంట్{ $slot-1 } జ్ఞాపకాలు, ప్రతిదానికి తొలగించే బటన్
+site.features.anagentsmemoriesinthejournal.v2 = జర్నల్‌లో ఒక ఏజెంట్ జ్ఞాపకాలు, ప్రతిదానికి తొలగించే బటన్
 
 site.features.androidwatchwhere = android వాచ్
 
@@ -1728,7 +1728,7 @@ site.features.annespageinthedemojournal = డెమో జర్నల్‌ల�
 
 site.features.anydevice = ఏ పరికరమైనా
 
-site.features.apersonspageinthejournal = జర్నల్‌లో ఒక వ్యక్తి{ $slot-1 } పేజీ, ఆమె కోసం ఎంచుకున్న ఫోటోతో
+site.features.apersonspageinthejournal.v2 = జర్నల్‌లో ఒక వ్యక్తి పేజీ, ఆమె కోసం ఎంచుకున్న ఫోటోతో
 
 site.features.apictureattheminuteitwas = ఒక చిత్రం, అది తీసిన నిమిషంలో.
 
@@ -1918,15 +1918,15 @@ site.features.seehoweachsolstoneappdoesthese = ప్రతి పరికర�
 
 site.features.seeitinajournalacall = ఒక జర్నల్‌లో చూడండి: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపించే కాల్
 
-site.features.seeitinajournaladay = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-2 } మ్యాప్‌పై ఒక రోజు{ $slot-1 } ప్రదేశాలు
+site.features.seeitinajournaladay.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ మ్యాప్‌పై ఒక రోజు ప్రదేశాలు
 
 site.features.seeitinajournalameeting = ఒక జర్నల్‌లో చూడండి: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో చూపించే మీటింగ్ ట్రాన్స్క్రిప్ట్
 
-site.features.seeitinajournalameetingx4ba371bb = ఒక జర్నల్‌లో చూడండి: ఒక సవరణ తర్వాత మళ్ళీ రాసిన మీటింగ్{ $slot-1 } సారాంశం, { $slot-2 }మీరు సవరించారు{ $slot-3 } అని గుర్తు పెట్టబడింది
+site.features.seeitinajournalameetingx4ba371bb.v2 = ఒక జర్నల్‌లో చూడండి: ఒక సవరణ తర్వాత మళ్ళీ రాసిన మీటింగ్ సారాంశం, { $slot-1 }మీరు సవరించారు{ $slot-2 } అని గుర్తు పెట్టబడింది
 
-site.features.seeitinajournalanagent = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక ఏజెంట్{ $slot-1 } జ్ఞాపకాలు, ప్రతిదానికి తొలగించే బటన్
+site.features.seeitinajournalanagent.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక ఏజెంట్ జ్ఞాపకాలు, ప్రతిదానికి తొలగించే బటన్
 
-site.features.seeitinajournalaperson = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక వ్యక్తి{ $slot-1 } పేజీ, ఆమె కోసం ఎంచుకున్న ఫోటోతో
+site.features.seeitinajournalaperson.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక వ్యక్తి పేజీ, ఆమె కోసం ఎంచుకున్న ఫోటోతో
 
 site.features.seeitinajournalapicture = ఒక జర్నల్‌లో చూడండి: జర్నల్‌లో ఒక చిత్రం, దాని క్యాప్షన్‌తో
 
@@ -1940,25 +1940,25 @@ site.features.seeitinajournalquotessaid = ఒక జర్నల్‌లో చ
 
 site.features.seeitinajournalsearchresults = ఒక జర్నల్‌లో చూడండి: డెమో జర్నల్‌లో Romeo కోసం వెతికిన ఫలితాలు
 
-site.features.seeitinajournalthejournal = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } దిగుమతి పేజీ
+site.features.seeitinajournalthejournal.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ దిగుమతి పేజీ
 
-site.features.seeitinajournalthejournalx1233b6ba = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } నెట్‌వర్క్ పేజీ
+site.features.seeitinajournalthejournalx1233b6ba.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ నెట్‌వర్క్ పేజీ
 
-site.features.seeitinajournalthejournalx7e394e7e = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } బ్యాకప్ పేజీ
+site.features.seeitinajournalthejournalx7e394e7e.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ బ్యాకప్ పేజీ
 
-site.features.seeitinajournalthejournalx897fd444 = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } ఎగుమతి ఎంపిక
+site.features.seeitinajournalthejournalx897fd444.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ ఎగుమతి ఎంపిక
 
-site.features.seeitinajournalthejournalxcef07bc4 = ఒక జర్నల్‌లో చూడండి: జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
+site.features.seeitinajournalthejournalxcef07bc4.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
 
-site.features.seeitinajournalthejournalxd037b82f = ఒక జర్నల్‌లో చూడండి: 'జర్నల్ నిలుపుదల సెట్టింగ్‌లు{ $slot-1 }
+site.features.seeitinajournalthejournalxd037b82f.v2 = ఒక జర్నల్‌లో చూడండి: జర్నల్ నిలుపుదల సెట్టింగ్‌లు
 
-site.features.seeitinajournalthejournalxed61775e = ఒక జర్నల్‌లో చూడండి: స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్{ $slot-1 } ఆలోచన పేజీ
+site.features.seeitinajournalthejournalxed61775e.v2 = ఒక జర్నల్‌లో చూడండి: స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్ ఆలోచన పేజీ
 
 site.features.seeitinajournaltheleave = ఒక జర్నల్‌లో చూడండి: ఇతర గొంతులను మినహాయించే సెట్టింగ్
 
 site.features.seeitinajournaltheways = ఒక జర్నల్‌లో చూడండి: ఏజెంట్ జర్నల్‌తో కనెక్ట్ అయ్యే మార్గాలు
 
-site.features.seeitinajournalyourjournal = ఒక జర్నల్‌లో చూడండి: { $slot-2 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్{ $slot-1 } చెప్పినది
+site.features.seeitinajournalyourjournal.v2 = ఒక జర్నల్‌లో చూడండి: { $slot-1 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్ చెప్పినది
 
 site.features.show = చూపించేవి
 
@@ -1994,7 +1994,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "అది సరైన�
 
 site.features.theaudiowhatyourjournalrecognizedin = ఆడియో, అందులో మీ జర్నల్ గుర్తించిన విషయాలు, జర్నల్ సారాంశం, మీ సవరణలు విడివిడిగా ఉంచబడతాయి.
 
-site.features.thedemojournals2025asa = డెమో జర్నల్{ $slot-1 }లో 2025 సంవత్సరం ఒక రోజుల గ్రిడ్‌గా. ఆయా రోజుల కార్యకలాపాల సంఖ్యను బట్టి ఒక్కో రోజుకు ఒక రంగు
+site.features.thedemojournals2025asa.v2 = డెమో జర్నల్‌లో 2025 సంవత్సరం ఒక రోజుల గ్రిడ్‌గా. ఆయా రోజుల కార్యకలాపాల సంఖ్యను బట్టి ఒక్కో రోజుకు ఒక రంగు
 
 site.features.thedemojournalsuniquemark = డెమో జర్నల్‌కు ప్రత్యేకమైన మార్క్.
 
@@ -2002,29 +2002,29 @@ site.features.thedemoyeareachdaycoloredby = డెమో సంవత్సర�
 
 site.features.thefulllist = పూర్తి జాబితా
 
-site.features.thejournalsbackuppage = జర్నల్{ $slot-1 } బ్యాకప్ పేజీ
+site.features.thejournalsbackuppage.v2 = జర్నల్ బ్యాకప్ పేజీ
 
-site.features.thejournalsexportcontrol = జర్నల్{ $slot-1 } ఎగుమతి ఎంపిక
+site.features.thejournalsexportcontrol.v2 = జర్నల్ ఎగుమతి ఎంపిక
 
-site.features.thejournalsimportpage = జర్నల్{ $slot-1 } దిగుమతి పేజీ
+site.features.thejournalsimportpage.v2 = జర్నల్ దిగుమతి పేజీ
 
 site.features.thejournalsmarkalwaysconfirmit = జర్నల్ మార్క్: ఇది మీ జర్నల్ అని ఎప్పుడూ నిర్ధారించండి
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = జర్నల్ మార్క్: ఇది మీ జర్నల్ అని ఎప్పుడూ నిర్ధారించండి{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = జర్నల్{ $slot-1 } మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
+site.features.thejournalsmarktwoiconsand.v2 = జర్నల్ మార్క్: రెండు ఐకాన్‌లు, crablike, cosmos అనే పదాలు
 
-site.features.thejournalsnetworkpage = జర్నల్{ $slot-1 } నెట్‌వర్క్ పేజీ
+site.features.thejournalsnetworkpage.v2 = జర్నల్ నెట్‌వర్క్ పేజీ
 
-site.features.thejournalsnetworkpageyourown = జర్నల్{ $slot-1 } నెట్‌వర్క్ పేజీ: మీ సొంత నెట్‌వర్క్, లేదా ప్రైవేట్ నెట్‌వర్క్
+site.features.thejournalsnetworkpageyourown.v2 = జర్నల్ నెట్‌వర్క్ పేజీ: మీ సొంత నెట్‌వర్క్, లేదా ప్రైవేట్ నెట్‌వర్క్
 
-site.features.thejournalsretentionsettings = 'జర్నల్ నిలుపుదల సెట్టింగ్‌లు{ $slot-1 }
+site.features.thejournalsretentionsettings.v2 = జర్నల్ నిలుపుదల సెట్టింగ్‌లు
 
-site.features.thejournalssummaryofwednesday22 = డెమో జర్నల్‌లో అక్టోబర్ 22, బుధవారం నాటి జర్నల్{ $slot-1 } సారాంశం. దాని కింద ఆ సాయంత్రం{ $slot-2 } కార్యకలాపాలు
+site.features.thejournalssummaryofwednesday22.v2 = డెమో జర్నల్‌లో అక్టోబర్ 22, బుధవారం నాటి జర్నల్ సారాంశం. దాని కింద ఆ సాయంత్రం కార్యకలాపాలు
 
-site.features.thejournalsthinkingpagelocalactive = జర్నల్{ $slot-1 } ఆలోచన పేజీ: లోకల్, ఆక్టివ్; కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ మరియు మీ సొంత మోడల్, ఆఫ్
+site.features.thejournalsthinkingpagelocalactive.v2 = జర్నల్ ఆలోచన పేజీ: లోకల్, ఆక్టివ్; కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ మరియు మీ సొంత మోడల్, ఆఫ్
 
-site.features.thejournalsthinkingpagewithlocal = స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్{ $slot-1 } ఆలోచన పేజీ
+site.features.thejournalsthinkingpagewithlocal.v2 = స్థానిక ఎంపిక యాక్టివ్‌గా ఉన్న జర్నల్ ఆలోచన పేజీ
 
 site.features.theleaveoutothervoicessetting = ఇతర గొంతులను మినహాయించే సెట్టింగ్
 
@@ -2046,7 +2046,7 @@ site.features.thesolstoneextensiontakesintextnot = { $slot-1 } ఎక్స్�
 
 site.features.thesourcesyouaddtoyourjournal = మీరు మీ జర్నల్‌కు జోడించే మూలాలు ఉన్నట్టే ఉంచబడతాయి, తయారైన సారాంశాలు ఎప్పుడూ వేరుగా ఉంటాయి.
 
-site.features.thethatsnotrightmenuon = ఒక మీటింగ్‌పై { $slot-1 }అది{ $slot-2 } సరైనది కాదు{ $slot-3 } మెనూ, దాని మూడు ఎంపికలతో
+site.features.thethatsnotrightmenuon.v2 = ఒక మీటింగ్‌పై { $slot-1 }అది సరైనది కాదు{ $slot-2 } మెనూ, దాని మూడు ఎంపికలతో
 
 site.features.thethreeplacesthinkingcanrunwith = ఆలోచన నడిచే మూడు చోట్లు. స్థానిక ఎంపిక యాక్టివ్‌గా ఉంది. మోడల్‌కు చేసే అభ్యర్థనలు మీ జర్నల్ నడిచే కంప్యూటర్‌లోనే ఉంటాయి.
 
@@ -2144,7 +2144,7 @@ site.features.yourjournalisjustafolderyou = మీ జర్నల్ మీర�
 
 site.features.yourjournalisjustafolderyouxd4cfecad = మీ జర్నల్ మీరు ఉంచుకునే ఒక ఫోల్డర్ మాత్రమే{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = { $slot-2 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్{ $slot-1 } చెప్పినది
+site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 } వాల్ట్‌లోని నోట్స్ గురించి మీ జర్నల్ చెప్పినది
 
 site.features.yourownnetworkbydefaultprivatenetwork = డిఫాల్ట్‌గా మీ సొంత నెట్‌వర్క్. ఎక్కడి నుంచైనా కనెక్ట్ కావాలంటే ప్రైవేట్ నెట్‌వర్క్.
 
@@ -2526,7 +2526,7 @@ site.featuresevidence.acallwitheachlineattributedto = ప్రతి పంక�
 
 site.featuresevidence.acallwithhisbrothertwovoices = అతని సోదరుడితో కాల్: రెండు గొంతులు. ప్రతి పంక్తికీ ఎవరు మాట్లాడారో కనిపిస్తుంది.
 
-site.featuresevidence.ameetingsaccountintheowner = మీటింగ్{ $slot-1 } వృత్తాంతం మీ{ $slot-2 } సొంత మాటల్లో, { $slot-3 }మీరు సరిదిద్దారు{ $slot-4 } అని గుర్తు
+site.featuresevidence.ameetingsaccountintheowner.v2 = మీటింగ్ వృత్తాంతం మీ సొంత మాటల్లో, { $slot-1 }మీరు సరిదిద్దారు{ $slot-2 } అని గుర్తు
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = మీటింగ్ ట్రాన్స్క్రిప్ట్: ప్రతి పంక్తికీ ఎవరు మాట్లాడారో కనిపిస్తుంది
 
@@ -2564,7 +2564,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }కోట
 
 site.featuresevidence.seeitinajournal = ఒక జర్నల్‌లో చూడండి
 
-site.featuresevidence.thejournalssummaryofameeting = ఒక మీటింగ్ గురించి జర్నల్{ $slot-1 } రాసిన సారాంశం
+site.featuresevidence.thejournalssummaryofameeting.v2 = ఒక మీటింగ్ గురించి జర్నల్ రాసిన సారాంశం
 
 site.featuresevidence.thejournalssummaryoftheafternoon = మధ్యాహ్నం మీటింగ్ గురించి జర్నల్ రాసిన సారాంశం. అది మాటల పక్కనే ఉంటుంది, వాటి స్థానంలో ఎప్పుడూ రాదు.
 
@@ -2788,7 +2788,7 @@ site.index.solstoneonanandroidphone = { $slot-1 }, ఒక { $slot-2 } ఫోన�
 
 site.index.solstoneonanapplewatch = { $slot-2 }లో { $slot-1 }: 2 ని, నడుస్తోంది, ఆపే బటన్
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-2 }లో { $slot-1 }: శుభ మధ్యాహ్నం, ఆడియో ఆన్‌లో ఉంది. లొకేషన్, స్క్రీన్, క్యాలెండర్, { $slot-3 }, స్క్రీన్‌షాట్‌లు, { $slot-4 } సెటప్ చేయడానికి సిద్ధంగా ఉన్నాయి. కింద జర్నల్{ $slot-5 } మార్క్
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 }లో { $slot-1 }: శుభ మధ్యాహ్నం, ఆడియో ఆన్‌లో ఉంది. లొకేషన్, స్క్రీన్, క్యాలెండర్, { $slot-3 }, స్క్రీన్‌షాట్‌లు, { $slot-4 } సెటప్ చేయడానికి సిద్ధంగా ఉన్నాయి. కింద జర్నల్ మార్క్
 
 site.index.solstonethejournalyouve = { $slot-1 } · మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసం ఉంచినది
 
@@ -2806,7 +2806,7 @@ site.index.thesolstonemenuona = mac లో { $slot-1 } మెనూ: కనె�
 
 site.index.thewholeansweraasitcameback = వచ్చిన పూర్తి జవాబు
 
-site.index.weaskedclaudecodethisonceand = మేము ఈ ప్రశ్నను { $slot-1 } ను ఒక్కసారే అడిగాం. అది డెమో జర్నల్‌ ఆధారంగా పని చేసింది. వచ్చిన సమాధానాన్ని ఉన్నట్టే చూపిస్తున్నాం. ఏజెంట్ ఏం అడిగిందో జర్నల్{ $slot-2 } తన సొంత నమోదులో ఉంచింది.
+site.index.weaskedclaudecodethisonceand.v2 = మేము ఈ ప్రశ్నను { $slot-1 } ను ఒక్కసారే అడిగాం. అది డెమో జర్నల్‌ ఆధారంగా పని చేసింది. వచ్చిన సమాధానాన్ని ఉన్నట్టే చూపిస్తున్నాం. ఏజెంట్ ఏం అడిగిందో జర్నల్ తన సొంత నమోదులో ఉంచింది.
 
 site.index.whatgoesin = లోపలికి వెళ్ళేది
 
