@@ -4102,7 +4102,7 @@
   "catalog/translations/th/websites.ftl": "dcc0740d06200c2d923a9960f678344ed7e47e5561acae804e9a8469ef61b2d0",
   "catalog/translations/zh-Hans/portal-small.ftl": "774b070d9c695b2935d2677f95774d10abf80e808d428f4c61e9ac0c1dc99845",
   "catalog/translations/zh-Hans/websites.ftl": "e0ec77e5a8d5caae020637bdc5e7c58a654f2a01c18d6ad4be7d55d16232bec6",
-  "compiler.json": "b083d0fd322001966a381c0ade1c254fee4f7ae30a55a6c586b74c0cf652d920",
+  "compiler.json": "5aa138d5bcee5df247edd64752f498765f42b9456f0efb413776886d9f729963",
   "generated/esm/account/api.mjs": "21cffde882e934c5e795a00c980c22d3df3aef9c94a2b48855d50d99bfa3b440",
   "generated/esm/account/catalogs.mjs": "222eb094682fd4b04908ebfbf889faf89f1ca6b3dd3626ab094484f36685e667",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
