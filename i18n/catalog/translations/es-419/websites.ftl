@@ -4057,7 +4057,7 @@ site.features.sourcesalt = la app de { $slot-1 } para { $slot-2 }, conectada, co
 
 site.features.sourcesbody = activa la pantalla, el audio, los navegadores, { $slot-1 }, las capturas de pantalla o las carpetas de uno en uno en la app de { $slot-2 }, y pausa cualquiera cuando quieras.
 
-site.features.sourcescap = cada fuente se activa o desactiva por su cuenta en la app de { $slot-1 }.
+site.features.sourcescap = cada fuente tiene su propio interruptor en la app de { $slot-1 }.
 
 site.features.sourceshead = cada fuente tiene su propio interruptor
 

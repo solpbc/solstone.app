@@ -1976,7 +1976,7 @@ site.features.sourcesalt = l’app { $slot-1 } pour { $slot-2 }, connectée, aff
 
 site.features.sourcesbody = active ton écran, ton audio, tes navigateurs, { $slot-1 }, les captures d’écran ou les dossiers un par un dans l’app { $slot-2 }, et mets n’importe lequel en pause quand tu veux.
 
-site.features.sourcescap = chaque source s’active ou se désactive indépendamment dans l’app { $slot-1 }.
+site.features.sourcescap = chaque source a son propre interrupteur dans l’app { $slot-1 }.
 
 site.features.sourceshead = chaque source a son propre interrupteur
 

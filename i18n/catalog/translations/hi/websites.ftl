@@ -1976,7 +1976,7 @@ site.features.sourcesalt = { $slot-2 } के लिए { $slot-1 } ऐप क�
 
 site.features.sourcesbody = { $slot-2 } ऐप में अपनी स्क्रीन, ऑडियो, ब्राउज़र, { $slot-1 }, स्क्रीनशॉट या फ़ोल्डर एक-एक करके चालू करें, और जब चाहें उनमें से किसी को भी रोक दें।
 
-site.features.sourcescap = { $slot-1 } ऐप में हर डेटा स्रोत अलग-अलग चालू या बंद होता है।
+site.features.sourcescap = { $slot-1 } ऐप में हर डेटा स्रोत का अपना स्विच है।
 
 site.features.sourceshead = हर डेटा स्रोत का अपना स्विच है
 
