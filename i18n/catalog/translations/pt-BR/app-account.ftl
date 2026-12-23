@@ -990,6 +990,8 @@ account.portal.lastsignin = último acesso
 
 account.portal.letsencryptaccount = conta Let's Encrypt
 
+account.portal.linkedsentence = { $lead } { $link }.
+
 account.portal.linkyouusedmayhaveexpiredor = o link que você usou pode ter expirado, ou a segurança do seu e-mail pode tê-lo alterado no caminho. nada aconteceu com os seus serviços.
 
 account.portal.menu = menu
