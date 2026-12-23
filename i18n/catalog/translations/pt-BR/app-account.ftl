@@ -590,11 +590,11 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = se o seu diário parou d
 
 account.enable.iunderstandwhatthissendsandthat = entendo o que isto envia, e que o meu diário verifica o serviço antes de enviar.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, desvincule o atual na página de processamento confidencial e ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e assine o segundo diário por lá.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, desvincule o diário que ela cobre agora na sua página de processamento confidencial e depois ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e assine o segundo diário por lá.
 
 account.enable.nothingisselectedyet = nada foi selecionado ainda.
 
-account.enable.onesubscriptioncoversonejournalandyours = uma assinatura cobre um diário, e a sua já cobre outro, então nada foi ativado aqui.
+account.enable.onesubscriptioncoversonejournalandyours = uma assinatura cobre um diário, e a sua já cobre outro, então nada foi ativado para o diário de onde você veio.
 
 account.enable.onlyonejournalattimecanback = permitir o acesso aqui deixa você consultar os pontos de restauração com a sua chave de recuperação, sem mudar o backup. qualquer outro diário pode continuar fazendo backup nessa cópia até o diário restaurado terminar de restaurar e assumir o backup.
 
@@ -1670,7 +1670,7 @@ account.services.whereyoumanageit = onde você gerencia
 
 account.services.year = / ano
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = você escolhe o que ele pode ver: o seu diário inteiro, ou só as facetas que você escolher. por esta conexão, o seu agente pode buscar e ler o seu diário e guardar notas próprias nele. ele não pode adicionar, alterar nem excluir mais nada.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = você escolhe o que ele pode ver: o seu diário inteiro, ou só as facetas que você escolher. por esta conexão, o seu agente pode buscar e ler o seu diário e guardar notas próprias ou deixar sugestões que aguardam você aceitá-las. ele não pode alterar nem excluir mais nada.
 
 account.services.yougetshortheadsuponyour = você recebe um aviso curto no celular ou no notebook, nunca o conteúdo em si.
 
@@ -2487,3 +2487,137 @@ account.transparency.yoursupportpage = sua página de suporte
 account.transparency.yoursupportrequestsareheldbythesupportservicew = as suas solicitações de suporte são guardadas pelo serviço de suporte, que { $slot-1 } opera à parte, e aparecem na
 
 account.withdrawal.back = voltar
+
+account.emails.enteritbelow.v2 = . digite-o abaixo.
+
+account.enable.howitshandled = como isso é tratado
+
+account.enable.ifthecheckfails = se a verificação falhar
+
+account.enable.nojournalcontentcomeswithit = nenhum conteúdo do diário vem junto, só o que identifica a solicitação.
+
+account.enable.nothingissentincludingrecordingswaiting = nada é enviado, nem as gravações aguardando transcrição, e o app solstone explica o motivo.
+
+account.enable.restoringtakestwothings = { $slot-1 } não guarda cópia da sua chave de recuperação. restaurar exige duas coisas: a sua chave de recuperação e entrar no portal de serviços.
+
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } pode aprová-la porque ela está vinculada ao seu acesso. a sua permissão fica registrada.
+
+account.enable.solpbcdeletedthatcopyon = em { $date }, { $slot-1 } excluiu essa cópia.
+
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } guarda uma cópia do seu diário, criptografada no seu dispositivo antes de sair, para só você poder lê-la. se você perder a sua chave de recuperação, ninguém consegue restaurar o seu backup, nem { $slot-2 }.
+
+account.enable.thetextandimagesandyouraudiorecordings = o texto e as imagens que vão para um modelo que { $slot-1 } opera, e as suas gravações de áudio para transcrição enquanto o interruptor de áudio estiver ativado (ativado por padrão; você pode desativá-lo). se você ativar de novo o áudio de um dispositivo, as gravações dele também vão a partir daquele dia. nenhum conteúdo é retido, nenhuma pessoa revisa isso e nada é usado para treinamento.
+
+account.enable.throughthisconnectionyouragentcan = por esta conexão, o seu agente pode buscar e ler o seu diário e guardar notas próprias ou deixar sugestões que aguardam você aceitá-las. ele não pode alterar nem excluir mais nada.
+
+account.enable.turntheaudioswitchoffanytime = desative o interruptor de áudio quando quiser na página de pensamento do diário, em processamento confidencial, e a fala vira texto no seu dispositivo em vez disso. seu diário em si nunca sai do dispositivo em que está em execução. impressões de voz e perfis de falante nunca são criados no serviço. isso é processado em um modelo que { $slot-1 } opera por conta própria, sem nenhum provedor de IA de terceiros no caminho.
+
+account.enable.whatitcanandcantdo = o que ele pode e o que não pode fazer
+
+account.enable.whatrestoringtakes = o que restaurar exige
+
+account.enable.whatsrecorded = o que fica registrado
+
+account.enable.youchoosewhatitmaysee = você escolhe o que ele pode ver: o seu diário inteiro, ou só as facetas que você escolher.
+
+account.enable.yourjournalchecksthenonlysends = seu diário verifica o serviço na outra ponta antes que qualquer coisa seja enviada, e só envia se essa verificação passar.
+
+account.enable.yourjournalgetsanaddressandwhatwesee = seu diário recebe um endereço na internet. as solicitações de um agente viajam criptografadas até o seu diário e só são abertas lá. { $slot-1 } opera o retransmissor no meio do caminho e não consegue ler o que passa por ele. { $slot-2 } vê os endereços de rede de onde o seu diário e o agente se conectaram a ele, que os dois se encontraram, quando e quanto passou. o resto está na
+
+account.pay.allowandgotopayment = permitir e ir para o pagamento
+
+account.pay.alreadyhaveasignin = para tentar novamente, comece pelo seu diário e verifique o e-mail que você digitar. se você já tem um acesso, escolha "entrar primeiro".
+
+account.pay.alreadyhavesolstoneme = já tem solstone.me?
+
+account.pay.anemailsayswhy = um e-mail para { $email } explica o motivo.
+
+account.pay.ayear = { $price } por ano, com impostos inclusos
+
+account.pay.ayearoramonth = { $year } por ano, ou { $month } por mês, com impostos inclusos
+
+account.pay.backtoyourjournal = voltar para o seu diário
+
+account.pay.chooseaplan = escolha um plano
+
+account.pay.confirming = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. se ele ainda mostrar { $service } como desativado depois que o pagamento for confirmado, ative de novo por lá. não será pedido que você pague novamente.
+
+account.pay.confirmingsolstoneme = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. o solstone.me termina de ativar lá depois que o pagamento for confirmado.
+
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } cancelou essa compra e está reembolsando o valor total, pelo mesmo meio que você usou para pagar.
+
+account.pay.emailchanged = e-mail alterado.
+
+account.pay.enteranemailaddresslike = digite um endereço de e-mail como you@example.com.
+
+account.pay.finishes = volte para o seu diário. { $service } termina de ativar lá sozinho, geralmente em até um minuto.
+
+account.pay.finishessolstoneme = volte para o seu diário. o solstone.me termina de ativar lá sozinho. isso pode levar uns cinco minutos.
+
+account.pay.ifyoustartedinabrowser = se você começou em um navegador, volte para aquela aba.
+
+account.pay.nochargemadeturnitonanytime = nenhuma cobrança foi feita. você pode ativar pelo seu diário quando quiser.
+
+account.pay.nothingischargeduntil = nada é cobrado até você pagar na próxima página, operada pelo { $slot-1 }.
+
+account.pay.paymentreceived = pagamento recebido
+
+account.pay.planmonth = { $price } por mês
+
+account.pay.planyear = { $price } por ano
+
+account.pay.signinfirst = entrar primeiro
+
+account.pay.signinwiththeemailyougave = para ver sua assinatura, cancelar ou pedir reembolso, entre com o e-mail da sua compra.
+
+account.pay.solstonemeisstilloff = o solstone.me ainda está desativado
+
+account.pay.stilloff = se o seu diário ainda mostrar { $service } como desativado depois de alguns minutos, ative de novo por lá. não será pedido que você pague novamente.
+
+account.pay.stilloffsolstoneme = se o seu diário ainda disser que o solstone.me não está ativado depois de dez minutos, desative e ative de novo lá. não será pedido que você pague novamente.
+
+account.pay.stoppedwaiting = seu diário parou de esperar, então { $service } continua desativado. ative de novo pelo seu diário. não será pedido que você pague novamente.
+
+account.pay.theresnothingtopay = não há nada a pagar pelo solstone.me. nenhum conteúdo do diário vem com a solicitação, só o que a identifica.
+
+account.pay.therightemail = o e-mail certo
+
+account.pay.useanemailyoucanopen = na próxima página, use um e-mail que você consiga abrir e confira a ortografia antes de pagar. você entra com ele para ver sua assinatura, cancelar ou pedir reembolso. qualquer outra pessoa que consiga abri-lo pode ver os seus detalhes de faturamento e cancelar.
+
+account.pay.usethisemail = usar este e-mail
+
+account.pay.werereturningyourpayment = estamos reembolsando o seu pagamento
+
+account.pay.wrongemailfixit = e-mail errado? corrigir
+
+account.pay.youcanchangethisonce = você pode alterar isso uma vez.
+
+account.pay.yougivestripeyouremail = { $slot-1 } passa para { $slot-2 } o e-mail que você digitar ao pagar. a sua compra vai para o acesso desse e-mail, ou para um acesso novo se ainda não existir um. nenhum conteúdo do diário vem com a solicitação, só o que a identifica.
+
+account.pay.yourallowingitiskept = a sua permissão fica registrada e guardada junto com esse acesso depois que você pagar.
+
+account.pay.yourallowingitisrecorded = a sua permissão fica registrada.
+
+account.pay.yourconfirmationgoesto = a sua confirmação vai para { $email }.
+
+account.pay.youremailwasntchanged = seu e-mail não foi alterado. tente novamente.
+
+account.pay.yourjournalisalreadycovered = seu diário já tem serviço vigente
+
+account.pay.yourpaymentisbeingconfirmed = seu pagamento está sendo confirmado
+
+account.pay.yourpurchasegoeswithyouremail = a sua compra fica vinculada ao seu e-mail
+
+account.pay.yousigninwiththatemail = você entra com esse e-mail para ver sua assinatura, cancelar ou pedir reembolso.
+
+account.portal.whatsolpbckeepsisinthe.v2 = . o que { $slot-1 } guarda está na
+
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . não há chave para revelar, por desenho, não por promessa.
+
+account.signin.itexpires10minutesafterwesentit.v2 = . ele expira 10 minutos depois que enviamos.
+
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . responder ou escolher "ainda preciso de ajuda" cancela isto.
+
+account.support.youcanfollowitrighthere.v2 = . você pode acompanhar aqui.
+
+account.transparency.purchaseswithoutsignin = um registro temporário de cada compra feita sem entrar, guardado por até dois dias

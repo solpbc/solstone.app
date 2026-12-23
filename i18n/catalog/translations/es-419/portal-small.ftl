@@ -2455,3 +2455,5 @@ account.services.solpbcseesanencryptedconnection = { $slot-1 } ve que hubo una c
 account.services.whatsolpbccansee = lo que { $slot-1 } puede ver
 account.transparency.backupkeptafterclose = una copia de seguridad cifrada que se conserva durante 30 días desde la solicitud para cerrar tu acceso, con lo que { $slot-1 } necesita para devolvértela, a menos que confirmes el cierre con una llave de acceso que agregaste antes de que comenzara esa copia de seguridad
 account.transparency.encryptedbackupdeletions = eliminaciones de copias de seguridad cifradas, indicando si iniciaste cada una o si la cobertura había vencido, y cuándo se aceptó cada una y se verificó que estaba vacía
+
+account.enable.solpbcdeletedthatcopyon = el { $date }, { $slot-1 } eliminó esa copia.

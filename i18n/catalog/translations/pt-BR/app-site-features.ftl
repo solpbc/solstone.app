@@ -598,7 +598,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = agentes podem guardar l
 
 site.features.agentscansuggestandyoudecide = agentes podem sugerir, e você decide{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = um diário no mesmo computador é encontrado e { $slot-1 }conectado{ $slot-2 } com um botão.
+site.features.ajournalonthesamecomputeris = um diário no mesmo computador é encontrado e fica pronto para { $slot-1 }conectar{ $slot-2 } com um botão, sem precisar de link de pareamento. antes de parear, você verifica se a marca que o app mostra corresponde à que aparece na página de rede do seu diário.
 
 site.features.all = tudo
 
@@ -698,7 +698,7 @@ site.features.claudesnotesfromthedemoyear = as notas do { $slot-1 } no ano de de
 
 site.features.confidentialprocessingthatchecksbeforeitsends = processamento confidencial que confere antes de enviar{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 } ou outra caixa IMAP, e o e-mail que você escreveu entra ao lado da mensagem que ele respondeu. o seu diário acessa a caixa somente para leitura, com sol pbc fora do acesso e da sincronização, e nada entra até você escolher quais e-mails. e-mail que você exclui da caixa também sai do seu diário.
+site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 }, uma conta pessoal Outlook.com, Hotmail, Live ou MSN, ou outra caixa IMAP, e o e-mail que você escreveu entra ao lado da mensagem que cada resposta respondeu. seu diário lê a sua caixa somente para leitura, com sol pbc fora do acesso e da sincronização, e nada entra até você escolher quais e-mails. e-mail que você exclui da sua caixa também sai do seu diário.
 
 site.features.connectgranolawithyourownpersonalapi = conecte o { $slot-1 } com a sua própria chave de API pessoal, que vem com o { $slot-2 } Business e o Enterprise. as suas reuniões entram com as transcrições, os resumos e as notas privadas, e reuniões novas e editadas chegam em até uma hora. o seu diário usa a chave só para ler as suas reuniões no { $slot-3 }.
 
@@ -736,7 +736,7 @@ site.features.folderpeek = veja num diário: a pasta do diário de demonstraçã
 
 site.features.foldersyouchoosecomein = as pastas que você escolhe entram{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }escolha o que ele pode ler{ $slot-2 } (transcrições, mensagens, notas, documentos, calendário, fotos, lugares, pessoas, texto da tela, corpo, redes sociais, o que outras pessoas compartilham com você) e quais partes da sua vida.
+site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }escolha o que ele pode ler{ $slot-2 } (transcrições, mensagens, notas, documentos, calendário, lançamentos, fotos, lugares, pessoas, texto da tela, corpo, redes sociais, o que outras pessoas compartilham com você) e quais partes da sua vida.
 
 site.features.garminwhere = Garmin
 
@@ -902,7 +902,7 @@ site.features.sourcesalt = o app { $slot-1 } para { $slot-2 }, conectado, com ti
 
 site.features.sourcesbody = ative a tela, o áudio, os navegadores, o { $slot-1 }, as capturas de tela ou as pastas, um de cada vez, no app { $slot-2 }, e pause qualquer um quando quiser.
 
-site.features.sourcescap = cada fonte é ativada ou desativada separadamente no app { $slot-1 }.
+site.features.sourcescap = cada fonte tem o próprio interruptor no app { $slot-1 }.
 
 site.features.sourceshead = cada fonte tem o próprio interruptor
 
@@ -2393,3 +2393,11 @@ site.worker.macbothjournal = app do diário { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, e
+
+site.features.codingsessionsbody = o que você digitou no Claude Code ou no Codex entra no seu diário junto com a resposta anterior, e a última resposta de cada sessão também. importe o histórico que você já tem uma vez, ou mantenha a fonte ativada para novas sessões também. a saída de ferramentas e as sessões não interativas ficam de fora.
+
+site.features.codingsessionshead = suas sessões do Claude Code e do Codex
+
+site.features.lunchmoneybody = conecte o Lunch Money com o seu próprio token de API e escolha quais contas entram. todo o seu histórico chega do mais recente para o mais antigo, cada lançamento cai no próprio dia, e os novos e os editados vêm em seguida. seu diário nunca altera nada no Lunch Money e não mostra totais, orçamentos nem tendências. os resumos deixam os valores de fora, e um agente só vê valores se você permitir isso.
+
+site.features.lunchmoneyhead = seus lançamentos do Lunch Money

@@ -2450,3 +2450,5 @@ account.services.solpbcseesanencryptedconnection = ఎన్‌క్రిప�
 account.services.whatsolpbccansee = { $slot-1 } ఏమి చూడగలదు
 account.transparency.backupkeptafterclose = మీ సైన్-ఇన్ మూసివేసే అభ్యర్థన నుండి 30 రోజుల పాటు ఉంచిన ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్, దాన్ని మీకు తిరిగి ఇవ్వడానికి { $slot-1 } కు అవసరమైన వివరాలతో (ఆ బ్యాకప్ మొదలయ్యే ముందు మీరు చేర్చిన పాస్‌కీతో మూసివేతను నిర్ధారించకపోతే)
 account.transparency.encryptedbackupdeletions = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగింపులు; ప్రతిదాన్ని మీరు ప్రారంభించారా లేక సేవ గడువు ముగిసిందా, అలాగే ప్రతిదీ ఎప్పుడు అంగీకరించబడి, ఖాళీగా ఉందని ధృవీకరించబడిందో అన్న వివరాలతో
+
+account.enable.solpbcdeletedthatcopyon = { $date } న { $slot-1 } ఆ కాపీని తొలగించింది.

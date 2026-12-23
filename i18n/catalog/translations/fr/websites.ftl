@@ -1694,7 +1694,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = les agents peuvent cons
 
 site.features.agentscansuggestandyoudecide = les agents suggèrent, tu décides{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = un journal sur le même ordinateur est détecté et { $slot-1 }connecté{ $slot-2 } d’un seul clic.
+site.features.ajournalonthesamecomputeris = un journal sur le même ordinateur est détecté et prêt à se { $slot-1 }connecter{ $slot-2 } en un bouton, sans lien d’association nécessaire. avant l’association, tu vérifies que la marque affichée par l’app correspond à celle de la vue réseau de ton journal.
 
 site.features.all = tout
 
@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = les notes de { $slot-1 } sur l’ann
 
 site.features.confidentialprocessingthatchecksbeforeitsends = traitement confidentiel, avec vérification avant l’envoi{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 } ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel chaque réponse correspond. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
+site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 }, un compte personnel Outlook.com, Hotmail, Live ou MSN, ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel chaque réponse correspond. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
 
 site.features.connectgranolawithyourownpersonalapi = connecte { $slot-1 } avec ta propre clé d’API personnelle, incluse dans { $slot-2 } Business et Enterprise. tes réunions arrivent avec leurs transcriptions, résumés et notes privées. les réunions nouvelles ou modifiées suivent dans l’heure. ton journal utilise la clé uniquement pour lire tes réunions sur { $slot-3 }.
 
@@ -1828,7 +1828,7 @@ site.features.folderpeek = voir dans un journal : le dossier du journal de dém
 
 site.features.foldersyouchoosecomein = les dossiers que tu choisis entrent{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = pour chaque agent, { $slot-1 }choisis ce qu’il peut lire{ $slot-2 } (transcriptions, messages, notes, documents, calendrier, photos, lieux, personnes, texte à l’écran, données corporelles, réseaux sociaux, ce que d’autres partagent avec toi) et quelles parties de ta vie.
+site.features.foreachagentchoosewhatitmay = pour chaque agent, { $slot-1 }choisis ce qu’il peut lire{ $slot-2 } (transcriptions, messages, notes, documents, calendrier, transactions, photos, lieux, personnes, texte à l’écran, données corporelles, réseaux sociaux, ce que d’autres partagent avec toi) et quelles parties de ta vie.
 
 site.features.garminwhere = Garmin
 
@@ -4725,3 +4725,11 @@ site.featuresbrowser.showingmany = affichage de __COUNT__ fonctionnalités
 site.featuresbrowser.showingzero = affichage de 0 fonctionnalité. essaie un mot plus court ou "n’importe quel appareil".
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = environ { $size } Go pour x64
+
+site.features.codingsessionsbody = ce que tu as saisi dans Claude Code ou Codex arrive dans ton journal avec la réponse qui précède, ainsi que la dernière réponse de chaque session. importe ton historique existant une fois, ou laisse la source activée pour les nouvelles sessions aussi. la sortie des outils et les sessions non interactives restent exclues.
+
+site.features.codingsessionshead = tes sessions Claude Code et Codex
+
+site.features.lunchmoneybody = connecte Lunch Money avec ton propre jeton d’API et choisis quels comptes importer. ton historique complet arrive en commençant par les entrées les plus récentes, chaque transaction apparaît à sa date, et les nouvelles ou modifiées suivent. ton journal ne modifie jamais rien dans Lunch Money et n’affiche ni totaux, ni budgets, ni tendances. les résumés excluent les montants, et un agent ne voit les montants que si tu l’autorises.
+
+site.features.lunchmoneyhead = tes transactions Lunch Money

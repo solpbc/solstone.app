@@ -1680,7 +1680,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = เอเจนต์�
 
 site.features.agentscansuggestandyoudecide = เอเจนต์เสนอได้ คุณเป็นคนตัดสินใจ{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = ระบบหา journal บนคอมพิวเตอร์เครื่องเดียวกันและ{ $slot-1 }เชื่อมต่อ{ $slot-2 }ได้ด้วยปุ่มเดียว
+site.features.ajournalonthesamecomputeris = ระบบหา journal บนคอมพิวเตอร์เครื่องเดียวกันและพร้อมให้{ $slot-1 }เชื่อมต่อ{ $slot-2 }ได้ด้วยปุ่มเดียว โดยไม่ต้องใช้ลิงก์จับคู่ ก่อนจับคู่ คุณตรวจสอบได้ว่าเครื่องหมายที่แอปแสดงตรงกับเครื่องหมายในหน้าเครือข่ายของ journal
 
 site.features.all = ทั้งหมด
 
@@ -1770,7 +1770,7 @@ site.features.claudesnotesfromthedemoyear = โน้ตของ { $slot-1 } �
 
 site.features.confidentialprocessingthatchecksbeforeitsends = confidential processing ที่ตรวจสอบก่อนส่ง{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = เชื่อมต่อ { $slot-1 } หรือกล่องจดหมาย IMAP อื่น แล้วอีเมลที่คุณเขียนจะเข้ามาอยู่ข้างข้อความที่คุณตอบกลับ journal อ่านกล่องจดหมายแบบอ่านอย่างเดียว โดย sol pbc ไม่ยุ่งเกี่ยวกับการลงชื่อเข้าใช้หรือการซิงก์ และไม่มีอะไรเข้ามาจนกว่าคุณจะเลือกเมลที่ต้องการ อีเมลที่คุณลบออกจากกล่องจดหมายจะออกจาก journal ด้วย
+site.features.connectgmailoranotherimapmailbox = เชื่อมต่อ { $slot-1 }, บัญชี Outlook.com, Hotmail, Live หรือ MSN ส่วนบุคคล หรือกล่องจดหมาย IMAP อื่น แล้วอีเมลที่คุณเขียนจะเข้ามาอยู่ข้างข้อความที่คุณตอบกลับ journal อ่านกล่องจดหมายแบบอ่านอย่างเดียว โดย sol pbc ไม่ยุ่งเกี่ยวกับการลงชื่อเข้าใช้หรือการซิงก์ และไม่มีข้อมูลใดเข้ามาจนกว่าคุณจะเลือกเมลที่ต้องการ อีเมลที่คุณลบออกจากกล่องจดหมายจะออกจาก journal ด้วย
 
 site.features.connectgranolawithyourownpersonalapi = เชื่อมต่อ { $slot-1 } ด้วยคีย์ API ส่วนตัวของคุณ ซึ่งมีใน { $slot-2 } Business และ Enterprise การประชุมจะเข้ามาพร้อมข้อความถอดเสียง สรุป และโน้ตส่วนตัว การประชุมใหม่หรือที่แก้ไขจะตามมาภายในหนึ่งชั่วโมง journal ของคุณใช้คีย์เพื่ออ่านการประชุมของคุณจาก { $slot-3 } เท่านั้น
 
@@ -1802,7 +1802,7 @@ site.features.fixwhospokeorwhathappenedonce = แก้ว่าใครพู�
 
 site.features.foldersyouchoosecomein = โฟลเดอร์ที่คุณเลือกจะเข้ามา{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = สำหรับเอเจนต์แต่ละตัว ให้{ $slot-1 }เลือกสิ่งที่อ่านได้{ $slot-2 } (ข้อความถอดเสียง ข้อความ โน้ต เอกสาร ปฏิทิน รูปภาพ สถานที่ ผู้คน ข้อความบนหน้าจอ ร่างกาย โซเชียลมีเดีย และสิ่งที่คนอื่นแชร์กับคุณ) และเลือกส่วนต่าง ๆ ในชีวิตที่จะให้เข้าถึง
+site.features.foreachagentchoosewhatitmay = สำหรับเอเจนต์แต่ละตัว ให้{ $slot-1 }เลือกสิ่งที่อ่านได้{ $slot-2 } (ข้อความถอดเสียง ข้อความ โน้ต เอกสาร ปฏิทิน ธุรกรรม รูปภาพ สถานที่ ผู้คน ข้อความบนหน้าจอ ร่างกาย โซเชียลมีเดีย และสิ่งที่คนอื่นแชร์กับคุณ) และเลือกส่วนต่าง ๆ ในชีวิตที่จะให้เข้าถึง
 
 site.features.garminwhere = Garmin
 
@@ -4725,3 +4725,11 @@ site.featuresbrowser.showingmany = แสดงความสามารถ __
 site.featuresbrowser.showingzero = แสดงความสามารถ 0 รายการ ลองใช้คำที่สั้นลง หรือเลือก "อุปกรณ์ใดก็ได้"
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = ประมาณ { $size } GB สำหรับ x64
+
+site.features.codingsessionsbody = ข้อความที่คุณพิมพ์ใน Claude Code หรือ Codex จะเข้า journal ของคุณพร้อมคำตอบก่อนหน้า รวมถึงคำตอบสุดท้ายของแต่ละเซสชัน นำเข้าประวัติที่มีอยู่ครั้งเดียว หรือเปิดแหล่งข้อมูลนี้ค้างไว้สำหรับเซสชันใหม่ได้ แต่ไม่นำผลลัพธ์จากเครื่องมือและเซสชันแบบไม่โต้ตอบเข้ามา
+
+site.features.codingsessionshead = เซสชัน Claude Code และ Codex ของคุณ
+
+site.features.lunchmoneybody = เชื่อมต่อ Lunch Money ด้วยโทเค็น API ของคุณเอง แล้วเลือกบัญชีที่จะนำเข้า ประวัติทั้งหมดจะเข้ามาโดยเรียงจากใหม่ไปเก่า ธุรกรรมแต่ละรายการจะลงในวันของรายการนั้น และรายการใหม่หรือที่แก้ไขแล้วจะตามเข้ามา journal ของคุณไม่เปลี่ยนแปลงสิ่งใดใน Lunch Money เลย และไม่แสดงยอดรวม งบประมาณ หรือแนวโน้ม สรุปจะเว้นจำนวนเงินไว้ และเอเจนต์จะเห็นจำนวนเงินได้เฉพาะเมื่อคุณอนุญาตเท่านั้น
+
+site.features.lunchmoneyhead = ธุรกรรม Lunch Money ของคุณ

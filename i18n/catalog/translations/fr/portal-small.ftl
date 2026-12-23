@@ -2455,3 +2455,5 @@ account.services.solpbcseesanencryptedconnection = { $slot-1 } voit qu’il y a 
 account.services.whatsolpbccansee = ce que { $slot-1 } peut voir
 account.transparency.backupkeptafterclose = une sauvegarde chiffrée conservée pendant 30 jours à compter de la demande de fermeture de ta connexion, avec ce dont { $slot-1 } a besoin pour te la rendre, sauf si tu confirmes la fermeture avec une clé d’accès ajoutée avant le début de cette sauvegarde
 account.transparency.encryptedbackupdeletions = suppressions de sauvegardes chiffrées, précisant si tu as lancé chacune d’elles ou si l’abonnement avait expiré, et quand chacune a été acceptée et vérifiée vide
+
+account.enable.solpbcdeletedthatcopyon = le { $date }, { $slot-1 } a supprimé cette copie.

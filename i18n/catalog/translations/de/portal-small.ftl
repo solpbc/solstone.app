@@ -2450,3 +2450,5 @@ account.services.solpbcseesanencryptedconnection = { $slot-1 } sieht, dass eine 
 account.services.whatsolpbccansee = was { $slot-1 } sehen kann
 account.transparency.backupkeptafterclose = eine verschlüsselte Sicherung, die 30 Tage ab dem Antrag auf Schließen deiner Anmeldung aufbewahrt wird, zusammen mit dem, was { $slot-1 } braucht, um sie dir zurückzugeben, sofern du das Schließen nicht mit einem Passkey bestätigst, den du vor Beginn dieser Sicherung hinzugefügt hast
 account.transparency.encryptedbackupdeletions = Löschungen verschlüsselter Sicherungen, mit der Angabe, ob du sie jeweils selbst gestartet hast oder die Leistung abgelaufen war, sowie wann jede angenommen und als leer überprüft wurde
+
+account.enable.solpbcdeletedthatcopyon = am { $date } hat { $slot-1 } diese Kopie gelöscht.

@@ -2445,3 +2445,5 @@ account.services.solpbcseesanencryptedconnection = { $slot-1 } 能看到曾有�
 account.services.whatsolpbccansee = { $slot-1 } 能看到的内容
 account.transparency.backupkeptafterclose = 自请求关闭你的这项登录起保留 30 天的加密备份，连同 { $slot-1 } 将其交还给你所需的内容，除非你使用在该备份开始前添加的通行密钥确认关闭
 account.transparency.encryptedbackupdeletions = 加密备份删除记录，包括每次是由你发起还是因服务到期所致，以及每次何时获接受并验证为空
+
+account.enable.solpbcdeletedthatcopyon = { $slot-1 } 已于 { $date } 删除了该副本。

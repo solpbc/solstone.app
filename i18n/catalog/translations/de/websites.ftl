@@ -1680,7 +1680,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = Agenten können neue Er
 
 site.features.agentscansuggestandyoudecide = Agenten können vorschlagen, und du entscheidest{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = ein Journal auf demselben Computer wird gefunden und { $slot-1 }verbunden{ $slot-2 } mit einer Schaltfläche.
+site.features.ajournalonthesamecomputeris = ein Journal auf demselben Computer wird gefunden und lässt sich mit einer Schaltfläche { $slot-1 }verbinden{ $slot-2 }, ohne Kopplungslink. bevor es gekoppelt wird, prüfst du, ob die mark, die die App zeigt, mit der in der Ansicht Netzwerk deines Journals übereinstimmt.
 
 site.features.all = alle
 
@@ -1770,7 +1770,7 @@ site.features.claudesnotesfromthedemoyear = die Notizen von { $slot-1 } aus dem 
 
 site.features.confidentialprocessingthatchecksbeforeitsends = vertrauliche Verarbeitung, die prüft, bevor sie sendet{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 } oder ein anderes IMAP-Postfach, und die E-Mail, die du geschrieben hast, kommt neben die Nachricht, die sie beantwortet. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc an der Anmeldung oder am Abgleich beteiligt ist, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verschwinden auch aus deinem Journal.
+site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 }, ein persönliches Outlook.com-, Hotmail-, Live- oder MSN-Konto oder ein anderes IMAP-Postfach, und die E-Mail, die du geschrieben hast, kommt neben die Nachricht, die jede Antwort beantwortet hat. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc an der Anmeldung oder am Abgleich beteiligt ist, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verlassen auch dein Journal.
 
 site.features.connectgranolawithyourownpersonalapi = verbinde { $slot-1 } mit deinem eigenen persönlichen API-Schlüssel, den du mit { $slot-2 } Business und Enterprise bekommst. deine Besprechungen kommen mit ihren Transkripten, Zusammenfassungen und privaten Notizen herein, und neue und bearbeitete Besprechungen folgen innerhalb einer Stunde. dein Journal nutzt den Schlüssel nur, um deine Besprechungen von { $slot-3 } zu lesen.
 
@@ -1802,7 +1802,7 @@ site.features.fixwhospokeorwhathappenedonce = korrigiere einmal, wer gesprochen 
 
 site.features.foldersyouchoosecomein = Ordner, die du wählst, kommen hinein{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = wähle für jeden Agenten, { $slot-1 }was er lesen darf{ $slot-2 } (Transkripte, Nachrichten, Notizen, Dokumente, Kalender, Fotos, Orte, Personen, Bildschirmtext, Körper, soziale Medien, was andere mit dir teilen) und welche Bereiche deines Lebens.
+site.features.foreachagentchoosewhatitmay = wähle für jeden Agenten, { $slot-1 }was er lesen darf{ $slot-2 } (Transkripte, Nachrichten, Notizen, Dokumente, Kalender, Transaktionen, Fotos, Orte, Personen, Bildschirmtext, Körper, soziale Medien, was andere mit dir teilen) und welche Bereiche deines Lebens.
 
 site.features.garminwhere = Garmin
 
@@ -4725,3 +4725,11 @@ site.featuresbrowser.showingmany = angezeigt: __COUNT__ Funktionen
 site.featuresbrowser.showingzero = angezeigt: 0 Funktionen. versuch es mit einem kürzeren Wort oder mit "jedes Gerät".
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = etwa { $size } GB für x64
+
+site.features.codingsessionsbody = was du in Claude Code oder Codex eingetippt hast, kommt zusammen mit der Antwort davor in dein Journal, ebenso die letzte Antwort jeder Sitzung. importiere deinen bisherigen Verlauf einmal oder lass die Quelle auch für neue Sitzungen an. Werkzeugausgaben und nicht interaktive Sitzungen bleiben draußen.
+
+site.features.codingsessionshead = deine Claude Code- und Codex-Sitzungen
+
+site.features.lunchmoneybody = verbinde Lunch Money mit deinem eigenen API-Token und wähle, welche Konten hereinkommen. dein gesamter Verlauf trifft neueste zuerst ein, jede Transaktion landet an ihrem Tag, und neue sowie bearbeitete folgen. dein Journal ändert niemals etwas in Lunch Money und zeigt keine Summen, Budgets oder Trends. Zusammenfassungen lassen Beträge aus, und ein Agent sieht Beträge nur, wenn du das erlaubst.
+
+site.features.lunchmoneyhead = deine Lunch Money-Transaktionen

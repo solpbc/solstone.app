@@ -1694,7 +1694,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = एजेंट आप�
 
 site.features.agentscansuggestandyoudecide = एजेंट सुझाव दे सकते हैं, फ़ैसला आपका{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = उसी कंप्यूटर पर मौजूद जर्नल एक बटन से मिल जाता है और { $slot-1 }कनेक्ट हो जाता है{ $slot-2 }।
+site.features.ajournalonthesamecomputeris = उसी कंप्यूटर पर मौजूद जर्नल मिल जाता है और बिना जोड़ी बनाने के लिंक के एक बटन से { $slot-1 }कनेक्ट होने{ $slot-2 } के लिए तैयार रहता है। जोड़ी बनने से पहले जाँच लें कि ऐप जो निशान दिखाता है, वह आपके जर्नल के नेटवर्क व्यू वाले निशान से मेल खाता है।
 
 site.features.all = सभी
 
@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = डेमो वाले साल 
 
 site.features.confidentialprocessingthatchecksbeforeitsends = गोपनीय प्रोसेसिंग, जो भेजने से पहले जाँच करती है{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = { $slot-1 } या कोई दूसरा IMAP मेलबॉक्स जोड़ें, और आपने जो ईमेल लिखे वे हर उस संदेश के साथ आते हैं जिसका जवाब आपने दिया। आपका जर्नल आपके मेलबॉक्स को सिर्फ़ पढ़ने की अनुमति के साथ देखता है, साइन-इन और सिंक से sol pbc बाहर रहता है, और जब तक आप न चुनें कि कौन-सा मेल आए तब तक कुछ नहीं आता। आप अपने मेलबॉक्स से जो ईमेल मिटाएँ, वह आपके जर्नल से भी हट जाता है।
+site.features.connectgmailoranotherimapmailbox = { $slot-1 }, व्यक्तिगत Outlook.com, Hotmail, Live या MSN खाता, या कोई दूसरा IMAP मेलबॉक्स जोड़ें, और आपने जो ईमेल लिखे वे हर उस संदेश के साथ आते हैं जिसका जवाब आपने दिया। आपका जर्नल आपके मेलबॉक्स को सिर्फ़ पढ़ने की अनुमति के साथ देखता है, साइन-इन और सिंक से sol pbc बाहर रहता है, और जब तक आप न चुनें कि कौन-सा मेल आए तब तक कुछ नहीं आता। आप अपने मेलबॉक्स से जो ईमेल मिटाएँ, वह आपके जर्नल से भी हट जाता है।
 
 site.features.connectgranolawithyourownpersonalapi = { $slot-1 } को अपनी व्यक्तिगत API कुंजी से कनेक्ट करें, जो { $slot-2 } Business और Enterprise के साथ मिलती है। आपकी मीटिंग बातचीत के टेक्स्ट, सार और निजी नोट के साथ आती हैं। नई या बदली हुई मीटिंग एक घंटे के अंदर आती हैं। आपका जर्नल कुंजी का इस्तेमाल सिर्फ़ { $slot-3 } से आपकी मीटिंग पढ़ने के लिए करता है।
 
@@ -1828,7 +1828,7 @@ site.features.folderpeek = जर्नल में देखें: Finder म
 
 site.features.foldersyouchoosecomein = आपके चुने फ़ोल्डर आते हैं{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = हर एजेंट के लिए { $slot-1 }चुनें कि वह क्या पढ़ सकता है{ $slot-2 } (बातचीत का टेक्स्ट, संदेश, नोट, दस्तावेज़, कैलेंडर, फ़ोटो, जगहें, लोग, स्क्रीन का टेक्स्ट, शरीर का रिकॉर्ड, सोशल मीडिया, जो दूसरे आपके साथ साझा करते हैं) और आपके जीवन के कौन से हिस्से।
+site.features.foreachagentchoosewhatitmay = हर एजेंट के लिए { $slot-1 }चुनें कि वह क्या पढ़ सकता है{ $slot-2 } (बातचीत का टेक्स्ट, संदेश, नोट, दस्तावेज़, कैलेंडर, लेन-देन, फ़ोटो, जगहें, लोग, स्क्रीन का टेक्स्ट, शरीर का रिकॉर्ड, सोशल मीडिया, जो दूसरे आपके साथ साझा करते हैं) और आपके जीवन के कौन से हिस्से।
 
 site.features.garminwhere = Garmin
 
@@ -4725,3 +4725,11 @@ site.featuresbrowser.showingmany = __COUNT__ क्षमताएँ दिख 
 site.featuresbrowser.showingzero = 0 क्षमताएँ दिख रही हैं। कोई छोटा शब्द या "कोई भी डिवाइस" आज़माएँ।
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 के लिए लगभग { $size } GB
+
+site.features.codingsessionsbody = Claude Code या Codex में आपने जो टाइप किया, वह उससे पहले वाले जवाब के साथ आपके जर्नल में आता है, और हर सत्र का आखिरी जवाब भी। अपना मौजूदा इतिहास एक बार इंपोर्ट करें, या नए सत्रों के लिए भी इस स्रोत को चालू रखें। टूल आउटपुट और बिना इंटरैक्शन वाले सत्र बाहर रहते हैं।
+
+site.features.codingsessionshead = आपके Claude Code और Codex सत्र
+
+site.features.lunchmoneybody = अपने API टोकन से Lunch Money कनेक्ट करें और चुनें कि कौन से खाते आएँ। आपका पूरा इतिहास सबसे नए से शुरू करके आता है, हर लेन-देन अपने दिन पर दर्ज होता है, और नए और संपादित लेन-देन उसके बाद आते रहते हैं। आपका जर्नल Lunch Money में कभी कुछ नहीं बदलता, और यह कोई कुल जोड़, बजट या रुझान नहीं दिखाता। सार में राशियाँ शामिल नहीं होतीं, और कोई एजेंट राशियाँ तभी देखता है जब आप इसकी अनुमति दें।
+
+site.features.lunchmoneyhead = आपके Lunch Money लेन-देन

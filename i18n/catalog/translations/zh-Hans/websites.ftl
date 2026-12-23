@@ -1694,7 +1694,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = 智能体可以在你�
 
 site.features.agentscansuggestandyoudecide = 智能体可以建议，由你决定{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = 同一台电脑上的 journal 会被找到，用一个按钮即可{ $slot-1 }连上{ $slot-2 }。
+site.features.ajournalonthesamecomputeris = 同一台电脑上的 journal 会自动被找到，点一下按钮即可{ $slot-1 }连接{ $slot-2 }，无需配对链接。配对前，核对应用显示的标记是否与你的 journal 网络视图中的标记一致。
 
 site.features.all = 全部
 
@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = 演示年里 { $slot-1 } 的笔记�
 
 site.features.confidentialprocessingthatchecksbeforeitsends = 发送之前会先检查的 confidential processing{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = 连接 { $slot-1 } 或其他 IMAP 邮箱后，你写过的电子邮件会连同每封回复所回答的那封邮件一起收进。你的 journal 以只读方式读取你的邮箱，sol pbc 不参与登录和同步，而且在你选定要收进哪些邮件之前什么都不会进来。你在邮箱里删除的邮件也会从你的 journal 中移除。
+site.features.connectgmailoranotherimapmailbox = 连接 { $slot-1 }、个人 Outlook.com、Hotmail、Live 或 MSN 账户，或其他 IMAP 邮箱后，你写过的电子邮件会连同每封回复所回答的那封邮件一起收进。你的 journal 以只读方式读取你的邮箱，sol pbc 不参与登录和同步，而且在你选定要收进哪些邮件之前，不会收进任何内容。你在邮箱里删除的邮件也会从你的 journal 中移除。
 
 site.features.connectgranolawithyourownpersonalapi = 用你自己的个人 API 密钥连接 { $slot-1 }，这把密钥随 { $slot-2 } Business 和 Enterprise 提供。你的会议会连同转写、摘要和私人笔记一起进来，新的和改过的会议会在一小时内跟上。你的 journal 只用这把密钥去读你在 { $slot-3 } 的会议。
 
@@ -1828,7 +1828,7 @@ site.features.folderpeek = 在 journal 里看看：在 Finder 中打开的演示
 
 site.features.foldersyouchoosecomein = 你选择的文件夹也会收进{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = 对每个智能体，{ $slot-1 }选择它可以读的内容{ $slot-2 }（转写、消息、笔记、文档、日历、照片、地点、人、屏幕文字、身体、社交媒体、其他人与你共享的内容），以及你生活的哪些部分。
+site.features.foreachagentchoosewhatitmay = 对每个智能体，{ $slot-1 }选择它可以读的内容{ $slot-2 }（转写、消息、笔记、文档、日历、交易、照片、地点、人、屏幕文字、身体、社交媒体、其他人与你共享的内容），以及你生活的哪些部分。
 
 site.features.garminwhere = Garmin
 
@@ -4725,3 +4725,11 @@ site.featuresbrowser.showingmany = 显示 __COUNT__ 项能力
 site.featuresbrowser.showingzero = 显示 0 项能力。试试更短的词，或“任何设备”。
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 版约 { $size } GB
+
+site.features.codingsessionsbody = 你在 Claude Code 或 Codex 中输入的内容会连同前一条回复一起进入你的 journal，每个会话的最后一条回复也是如此。你可以一次性导入现有历史，也可以保持来源开启以收下新会话。工具输出和非交互式会话不会纳入。
+
+site.features.codingsessionshead = 你的 Claude Code 和 Codex 会话
+
+site.features.lunchmoneybody = 用你自己的 API 令牌连接 Lunch Money，并选择要导入哪些账户。完整历史会按从新到旧的顺序到达，每笔交易落在各自那一天，新增和编辑过的交易也会随后跟上。你的 journal 从不更改 Lunch Money 中的任何内容，也不显示合计、预算或趋势。摘要会省略金额，只有你允许时，智能体才能看到金额。
+
+site.features.lunchmoneyhead = 你的 Lunch Money 交易

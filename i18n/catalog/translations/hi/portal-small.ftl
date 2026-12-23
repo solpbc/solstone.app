@@ -2450,3 +2450,5 @@ account.services.solpbcseesanencryptedconnection = { $slot-1 } को दिख�
 account.services.whatsolpbccansee = { $slot-1 } क्या देख सकता है
 account.transparency.backupkeptafterclose = अपना साइन-इन रिकॉर्ड बंद करने के अनुरोध से 30 दिन तक रखा गया एन्क्रिप्टेड बैकअप, और उसे आपको वापस देने के लिए { $slot-1 } को जो चाहिए, बशर्ते आपने उस बैकअप के शुरू होने से पहले जोड़ी गई पासकी से बंद करने की पुष्टि न की हो
 account.transparency.encryptedbackupdeletions = एन्क्रिप्टेड बैकअप मिटाने की कार्रवाइयाँ, जिनमें यह दर्ज होता है कि हर कार्रवाई आपने शुरू की थी या सेवा की अवधि समाप्त हो गई थी, और हर एक कब स्वीकार की गई और खाली सत्यापित हुई
+
+account.enable.solpbcdeletedthatcopyon = { $date } को { $slot-1 } ने वह कॉपी मिटा दी।

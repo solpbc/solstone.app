@@ -1694,7 +1694,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = gli agenti possono salv
 
 site.features.agentscansuggestandyoudecide = gli agenti possono suggerire, e decidi tu{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = un diario sullo stesso computer viene trovato e { $slot-1 }connesso{ $slot-2 } con un pulsante.
+site.features.ajournalonthesamecomputeris = un diario sullo stesso computer viene trovato ed è pronto per { $slot-1 }connettersi{ $slot-2 } con un solo pulsante, senza bisogno di un link di abbinamento. prima dell'abbinamento, controlli che la marca mostrata dall'app corrisponda a quella nella vista rete del tuo diario.
 
 site.features.all = tutti
 
@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = le note di { $slot-1 } dell'anno dem
 
 site.features.confidentialprocessingthatchecksbeforeitsends = elaborazione confidenziale che controlla prima di inviare{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = connetti { $slot-1 } o un'altra casella di posta IMAP, e l'email che hai scritto arriva accanto al messaggio a cui ogni risposta rispondeva. il tuo diario legge la tua casella di posta in sola lettura, senza che sol pbc entri nell'accesso né nella sincronizzazione, e non arriva nulla finché non scegli quale posta includere. le email che elimini dalla tua casella lasciano anche il tuo diario.
+site.features.connectgmailoranotherimapmailbox = connetti { $slot-1 }, un account personale Outlook.com, Hotmail, Live o MSN, o un'altra casella di posta IMAP, e l'email che hai scritto arriva accanto al messaggio a cui ogni risposta rispondeva. il tuo diario legge la tua casella di posta in sola lettura, senza che sol pbc entri nell'accesso né nella sincronizzazione, e non arriva nulla finché non scegli quale posta includere. le email che elimini dalla tua casella lasciano anche il tuo diario.
 
 site.features.connectgranolawithyourownpersonalapi = connetti { $slot-1 } con la tua chiave API personale, che è inclusa in { $slot-2 } Business ed Enterprise. le tue riunioni arrivano con le trascrizioni, i riepiloghi e le note private, e le riunioni nuove e modificate seguono entro un'ora. il tuo diario usa la chiave solo per leggere le tue riunioni da { $slot-3 }.
 
@@ -1828,7 +1828,7 @@ site.features.folderpeek = vedilo in un diario: la cartella del diario demo aper
 
 site.features.foldersyouchoosecomein = le cartelle che scegli arrivano nel diario{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = per ogni agente, { $slot-1 }scegli cosa può leggere{ $slot-2 } (trascrizioni, messaggi, note, documenti, calendario, foto, luoghi, persone, testo dello schermo, corpo, social media, ciò che altri condividono con te) e quali parti della tua vita.
+site.features.foreachagentchoosewhatitmay = per ogni agente, { $slot-1 }scegli cosa può leggere{ $slot-2 } (trascrizioni, messaggi, note, documenti, calendario, transazioni, foto, luoghi, persone, testo dello schermo, corpo, social media, ciò che altri condividono con te) e quali parti della tua vita.
 
 site.features.garminwhere = Garmin
 
@@ -4726,3 +4726,11 @@ site.featuresbrowser.showingmany = risultati: __COUNT__ funzionalità
 site.featuresbrowser.showingzero = risultati: 0 funzionalità. prova una parola più corta, o "qualsiasi dispositivo".
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = circa { $size } GB per x64
+
+site.features.codingsessionsbody = ciò che hai digitato in Claude Code o Codex arriva nel tuo diario con la risposta precedente, e lo stesso vale per l'ultima risposta di ogni sessione. importa una sola volta la cronologia esistente, oppure lascia la fonte attiva anche per le nuove sessioni. l'output degli strumenti e le sessioni non interattive restano fuori.
+
+site.features.codingsessionshead = le tue sessioni di Claude Code e Codex
+
+site.features.lunchmoneybody = connetti Lunch Money con il tuo token API e scegli quali conti includere. la tua cronologia completa arriva dalla più recente alla più vecchia, ogni transazione finisce nel proprio giorno e seguono quelle nuove e modificate. il tuo diario non modifica mai nulla in Lunch Money e non mostra totali, budget o andamenti. i riepiloghi lasciano fuori gli importi e un agente vede gli importi solo se lo consenti.
+
+site.features.lunchmoneyhead = le tue transazioni di Lunch Money

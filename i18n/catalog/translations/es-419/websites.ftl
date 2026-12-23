@@ -1518,7 +1518,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = los agentes pueden guar
 
 site.features.agentscansuggestandyoudecide = los agentes pueden sugerir, y tú decides{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = un diario en la misma computadora se encuentra y queda { $slot-1 }conectado{ $slot-2 } con un botón.
+site.features.ajournalonthesamecomputeris = un diario en la misma computadora se encuentra y está listo para { $slot-1 }conectarse{ $slot-2 } con un botón, sin necesidad de un enlace de vinculación. antes de vincularse, revisas que la marca que muestra la app coincida con la de la vista de red de tu diario.
 
 site.features.all = todo
 
@@ -1632,7 +1632,7 @@ site.features.exportasanordinaryzip = exportar, como un zip común.
 
 site.features.fixwhospokeorwhathappenedonce = corrige quién habló o qué pasó una sola vez, y el resto de tu diario lo sigue.
 
-site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }elige qué puede leer{ $slot-2 } (transcripciones, mensajes, notas, documentos, calendario, fotos, lugares, personas, texto en pantalla, cuerpo, redes sociales, lo que otras personas comparten contigo) y qué partes de tu vida puede leer.
+site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }elige qué puede leer{ $slot-2 } (transcripciones, mensajes, notas, documentos, calendario, transacciones, fotos, lugares, personas, texto en pantalla, cuerpo, redes sociales, lo que otras personas comparten contigo) y qué partes de tu vida.
 
 site.features.howanagentreachesyourjournal = cómo llega un agente a tu diario.
 
@@ -4035,7 +4035,7 @@ site.features.appsoutpeek = verlo en la app: configuración de apps excluidas en
 
 site.features.chooseafolderonyourcomputerphone = elige una carpeta en tu computadora, teléfono o tableta, y cada cambio en ella entra en tu diario. para los tipos de archivos que elijas, como notas, documentos, capturas de pantalla y fotos, su contenido también entra. en mac, windows, linux y android, una carpeta de fotos puede dejar que tu diario elija qué fotos incorporar en los días en que se tomaron. eliminar algo de tu diario nunca toca la carpeta.
 
-site.features.connectgmailoranotherimapmailbox = conecta { $slot-1 } u otro buzón IMAP, y el correo que escribiste entra junto al mensaje al que respondió cada respuesta. tu diario lee tu buzón en modo de solo lectura, con sol pbc fuera del inicio de sesión y de la sincronización, y nada entra hasta que eliges qué correo. el correo que eliminas de tu buzón también sale de tu diario.
+site.features.connectgmailoranotherimapmailbox = conecta { $slot-1 }, una cuenta personal de Outlook.com, Hotmail, Live o MSN, u otro buzón IMAP, y el correo que escribiste entra junto al mensaje al que respondió cada respuesta. tu diario lee tu buzón en modo de solo lectura, con sol pbc fuera del inicio de sesión y de la sincronización, y nada entra hasta que eliges qué correo. el correo que eliminas de tu buzón también sale de tu diario.
 
 site.features.folderalt = la carpeta del diario de demostración abierta en Finder: carpetas por fecha, directorios de flujos y archivos audio.flac, audio.jsonl y stream.json
 
@@ -4726,3 +4726,11 @@ site.featuresbrowser.showingmany = mostrando __COUNT__ capacidades
 site.featuresbrowser.showingzero = mostrando 0 capacidades. prueba con una palabra más corta o con "cualquier dispositivo".
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = aproximadamente { $size } GB para x64
+
+site.features.codingsessionsbody = lo que escribiste en Claude Code o Codex entra a tu diario junto con la respuesta anterior, y también la última respuesta de cada sesión. importa tu historial existente una vez o mantén activada la fuente para las sesiones nuevas también. la salida de herramientas y las sesiones no interactivas quedan fuera.
+
+site.features.codingsessionshead = tus sesiones de Claude Code y Codex
+
+site.features.lunchmoneybody = conecta Lunch Money con tu propio token de API y elige qué cuentas entran. tu historial completo llega de lo más reciente a lo más antiguo, cada transacción queda en su día, y le siguen las nuevas y las editadas. tu diario nunca cambia nada en Lunch Money y no muestra totales, presupuestos ni tendencias. los resúmenes dejan fuera los montos, y un agente solo ve los montos si lo permites.
+
+site.features.lunchmoneyhead = tus transacciones de Lunch Money
