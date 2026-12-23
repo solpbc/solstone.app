@@ -449,7 +449,8 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
 .plans label:has(input:checked) { border-color: var(--orange-ink); background: var(--orange-wash); }
 .plans input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--orange); }
 .plans input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.facts h2 { font-size: 1.02rem; margin: 18px 0 8px; }
+.facts h2 { font-size: 1.02rem; margin: 0 0 8px; }
+.plans ~ .facts h2 { margin-top: 18px; }
 .facts ul { list-style: none; margin: 0; padding: 0; }
 .facts li { padding: 9px 0; border-top: 1px solid var(--hairline); font-size: .93rem; color: var(--ink-soft); }
 .facts li strong { color: var(--ink); }
