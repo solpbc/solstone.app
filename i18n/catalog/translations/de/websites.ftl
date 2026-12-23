@@ -1770,7 +1770,7 @@ site.features.claudesnotesfromthedemoyear = die Notizen von { $slot-1 } aus dem 
 
 site.features.confidentialprocessingthatchecksbeforeitsends = vertrauliche Verarbeitung, die prüft, bevor sie sendet{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 }, ein persönliches Outlook.com-, Hotmail-, Live- oder MSN-Konto oder ein anderes IMAP-Postfach, und die E-Mail, die du geschrieben hast, kommt neben die Nachricht, die jede Antwort beantwortet hat. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc an der Anmeldung oder am Abgleich beteiligt ist, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verlassen auch dein Journal.
+site.features.connectgmailoranotherimapmailbox = verbinde { $slot-1 }, ein persönliches Outlook.com-, Hotmail-, Live- oder MSN-Konto oder ein anderes IMAP-Postfach, und die E-Mail, die du geschrieben hast, kommt neben die Nachricht, auf die jede Antwort geantwortet hat. dein Journal liest dein Postfach nur lesend, ohne dass sol pbc an der Anmeldung oder am Abgleich beteiligt ist, und es kommt nichts herein, bis du wählst, welche Mails. E-Mails, die du aus deinem Postfach löschst, verlassen auch dein Journal.
 
 site.features.connectgranolawithyourownpersonalapi = verbinde { $slot-1 } mit deinem eigenen persönlichen API-Schlüssel, den du mit { $slot-2 } Business und Enterprise bekommst. deine Besprechungen kommen mit ihren Transkripten, Zusammenfassungen und privaten Notizen herein, und neue und bearbeitete Besprechungen folgen innerhalb einer Stunde. dein Journal nutzt den Schlüssel nur, um deine Besprechungen von { $slot-3 } zu lesen.
 

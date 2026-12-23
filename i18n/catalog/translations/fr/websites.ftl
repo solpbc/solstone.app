@@ -1694,7 +1694,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = les agents peuvent cons
 
 site.features.agentscansuggestandyoudecide = les agents suggèrent, tu décides{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = un journal sur le même ordinateur est détecté et prêt à se { $slot-1 }connecter{ $slot-2 } en un bouton, sans lien d’association nécessaire. avant l’association, tu vérifies que la marque affichée par l’app correspond à celle de la vue réseau de ton journal.
+site.features.ajournalonthesamecomputeris = un journal sur le même ordinateur est détecté et prêt à se { $slot-1 }connecter{ $slot-2 } d’un seul bouton, sans lien d’association nécessaire. avant l’association, tu vérifies que la marque affichée par l’app correspond à celle de la vue réseau de ton journal.
 
 site.features.all = tout
 

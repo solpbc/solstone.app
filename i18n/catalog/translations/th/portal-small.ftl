@@ -2446,4 +2446,4 @@ account.services.whatsolpbccansee = สิ่งที่ { $slot-1 } เห็�
 account.transparency.backupkeptafterclose = ข้อมูลสำรองที่เข้ารหัสซึ่งเก็บไว้ 30 วันนับจากคำขอปิดการลงชื่อเข้าใช้ของคุณ พร้อมข้อมูลที่ { $slot-1 } ต้องใช้เพื่อส่งคืนให้คุณ เว้นแต่คุณจะยืนยันการปิดด้วยพาสคีย์ที่เพิ่มไว้ก่อนเริ่มข้อมูลสำรองชุดนั้น
 account.transparency.encryptedbackupdeletions = การลบข้อมูลสำรองที่เข้ารหัส พร้อมระบุว่าคุณเป็นผู้เริ่มแต่ละรายการหรือสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง และเวลาที่แต่ละรายการได้รับการยอมรับและยืนยันว่าว่างเปล่าแล้ว
 
-account.enable.solpbcdeletedthatcopyon = เมื่อวันที่ { $date } { $slot-1 } ได้ลบสำเนาชุดนั้นแล้ว
+account.enable.solpbcdeletedthatcopyon = เมื่อวันที่ { $date } { $slot-1 } ได้ลบสำเนานั้นแล้ว
