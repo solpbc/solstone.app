@@ -5592,8 +5592,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.ittakesinthewordsona": {
-    resourceKey: "m736974652e66656174757265732e697474616b6573696e746865776f7264736f6e61",
+  "site.features.ittakesinthewordsona.v2": {
+    resourceKey: "m736974652e66656174757265732e697474616b6573696e746865776f7264736f6e612e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7135,8 +7135,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresdevices.edgeandfirefoxprivatewindowsinenglish": {
-    resourceKey: "m736974652e6665617475726573646576696365732e65646765616e6466697265666f787072697661746577696e646f7773696e656e676c697368",
+  "site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2": {
+    resourceKey: "m736974652e6665617475726573646576696365732e65646765616e6466697265666f787072697661746577696e646f7773696e656e676c6973682e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7207,8 +7207,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari": {
-    resourceKey: "m736974652e6665617475726573646576696365732e66697265666f787072697661746577696e646f7773627974686569727469746c65736166617269",
+  "site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2": {
+    resourceKey: "m736974652e6665617475726573646576696365732e66697265666f787072697661746577696e646f7773627974686569727469746c657361666172692e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7339,8 +7339,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresdevices.linuxdoesnttellappswhichwindows": {
-    resourceKey: "m736974652e6665617475726573646576696365732e6c696e7578646f65736e7474656c6c61707073776869636877696e646f7773",
+  "site.featuresdevices.linuxdoesnttellappswhichwindows.v2": {
+    resourceKey: "m736974652e6665617475726573646576696365732e6c696e7578646f65736e7474656c6c61707073776869636877696e646f77732e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7477,8 +7477,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresdevices.privatewindows": {
-    resourceKey: "m736974652e6665617475726573646576696365732e7072697661746577696e646f7773",
+  "site.featuresdevices.privatewindows.v2": {
+    resourceKey: "m736974652e6665617475726573646576696365732e7072697661746577696e646f77732e7632",
     formatIntent: "text",
     arguments: [
     ],

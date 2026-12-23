@@ -1,0 +1,25 @@
+{
+  "description": "A sentence that ends in a link: its opening words, then the link. Use this language's own spacing before a link and its own full stop. Leave out the space or the full stop where the language doesn't use one.",
+  "context": "account.mjs: linkedSentence. $lead is the start of the sentence, such as \"didn't get it?\" or \"all 25 are in\". $link is the linked text, such as \"request a new code\".",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "lead",
+      "type": "string"
+    },
+    {
+      "name": "link",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "189d38d62a5b6c3eefca3f7be23c6929f3698a685ea1407dc778e085f2265746",
+  "risk": "account",
+  "auto_merge": true
+}

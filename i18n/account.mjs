@@ -260,6 +260,16 @@ export function scriptText(id, quote) {
     : `'${encoded.replaceAll(/\\(.)|'/g, (part, escaped) => escaped === '"' ? '"' : part === "'" ? "\\'" : part)}'`;
 }
 
+// A sentence that ends in a link. The message owns the space before the link
+// and the full stop after it. Both arguments are HTML.
+export function linkedSentence(lead, link) {
+  const html = { 1: lead, 2: link };
+  return t('account.portal.linkedsentence', { lead: '[1]', link: '[2]' })
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll(/\[([12])\]/g, (_, index) => html[index]);
+}
+
 // Terms paragraphs own their complete sentences. Only the tags supplied
 // by the template can replace the numbered markers in the escaped text.
 export function termsText(id, tags) {

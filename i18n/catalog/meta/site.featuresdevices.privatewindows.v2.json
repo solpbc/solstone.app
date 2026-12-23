@@ -1,0 +1,17 @@
+{
+  "description": "Website copy.",
+  "context": "features/devices.html. \"windows\" here means browser windows, not the operating system: translate it.",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "6442a7245119a24fc9e07106db2e98848382ee527d3820960e3f9ddacd4bd2b3",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": []
+}

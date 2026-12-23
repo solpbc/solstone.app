@@ -1812,7 +1812,7 @@ site.features.howlongoriginalmediaiskept = เก็บสื่อต้นฉ�
 
 site.features.importedtranscriptskeeptheirownwordsand = ข้อความถอดเสียงที่นำเข้าคงคำและเวลาตามต้นฉบับ{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = ส่วนขยายรับข้อความในหน้าและสิ่งที่เปลี่ยนไป แล้วส่งทั้งหมดไปยัง journal ของคุณ โดยตัดคำค้นและรายละเอียดการลงชื่อเข้าใช้ออกจากที่อยู่เว็บ และไม่ทำงานใน { $slot-1 } ส่วนตัว
+site.features.ittakesinthewordsona.v2 = ส่วนขยายรับข้อความในหน้าและสิ่งที่เปลี่ยนไป แล้วส่งทั้งหมดไปยัง journal ของคุณ โดยตัดคำค้นและรายละเอียดการลงชื่อเข้าใช้ออกจากที่อยู่เว็บ และไม่ทำงานในหน้าต่างส่วนตัว
 
 site.features.leaveoutothervoices = เว้นเสียงของคนอื่น
 
@@ -2280,7 +2280,7 @@ site.featuresdevices.devicebydevicesolstone = แยกตามอุปกร�
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge และ { $slot-1 } ในภาษาอังกฤษ
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = หน้าต่างส่วนตัว ({ $slot-2 }) ของ Edge และ { $slot-1 } ในภาษาอังกฤษ
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = หน้าต่างส่วนตัวของ Edge และ { $slot-1 } ในภาษาอังกฤษ
 
 site.featuresdevices.encryptedopenedonthephone = เข้ารหัส เปิดอ่านบนโทรศัพท์
 
@@ -2304,7 +2304,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }ความสามา�
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = ดูชื่อหน้าต่างของ { $slot-1 } ส่วน { $slot-2 }, { $slot-3 }, Edge และ Brave ใช้การช่วยการเข้าถึง
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = ดูชื่อ { $slot-2 } ส่วนตัวของ { $slot-1 } ส่วน { $slot-3 }, { $slot-4 }, Edge และ Brave ใช้ได้เมื่อคุณอนุญาตการช่วยการเข้าถึง
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = ดูชื่อหน้าต่างส่วนตัวของ { $slot-1 } ส่วน { $slot-2 }, { $slot-3 }, Edge และ Brave ใช้ได้เมื่อคุณอนุญาตการช่วยการเข้าถึง
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = จากศูนย์ควบคุม วิดเจ็ต กิจกรรมสด หรือ Siri
 
@@ -2348,7 +2348,7 @@ site.featuresdevices.linksamecomputercommandline = ลิงก์ เครื�
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } ไม่แจ้งให้แอปทราบ
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } ไม่บอกแอปว่า { $slot-2 } ใดเป็นหน้าต่างส่วนตัว และแอปจะแจ้งคุณตามนั้น
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } ไม่บอกแอปว่าหน้าต่างใดเป็นหน้าต่างส่วนตัว และแอปจะแจ้งคุณตามนั้น
 
 site.featuresdevices.localnotices = การแจ้งเตือนบนเครื่อง
 
@@ -2394,7 +2394,7 @@ site.featuresdevices.pausing = การหยุดชั่วคราว
 
 site.featuresdevices.portalorx11 = พอร์ทัลหรือ X11
 
-site.featuresdevices.privatewindows = { $slot-1 } ส่วนตัว
+site.featuresdevices.privatewindows.v2 = หน้าต่างส่วนตัว
 
 site.featuresdevices.protectedbywindowsforyouraccount = { $slot-1 } ปกป้องให้บัญชีของคุณ
 

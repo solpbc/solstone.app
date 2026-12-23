@@ -8,6 +8,7 @@ import {
   htmlLang,
   htmlText,
   isUnsafePathname,
+  linkedSentence,
   localeAutonym,
   localeDir,
   pickerLocales,
@@ -74,7 +75,7 @@ const transparencyLeadSignedOut = () => t('account.portal.onceyousigninthispagel
 // Only what Article 8 and bylaws Article III commit sits under their sentence. What Stripe holds and
 // the network address we keep are facts about this service, stated before it, never covenants.
 const transparencyIntro = (lead) => `<p class="intro" style="margin-bottom:12px">${lead} ${htmlText('account.portal.weneverholdareadablecopyofyourjournalandwedont')} <a href="https://solpbc.org/privacy#billing">${htmlText('account.portal.privacypolicy')}</a> ${htmlText('account.portal.sayswhoelsecanseethemthereandwhy')}</p>
-<p class="intro">${htmlText('account.portal.noanalyticsnobehavioraldatanothirdpartytrackin')} <a href="https://solpbc.org/articles#s8-3">${htmlText('account.portal.article8ofourarticlesofincorporation')}</a> ${htmlText('account.portal.restated20260501and')} <a href="https://solpbc.org/bylaws#art-3">${htmlText('account.portal.articleiiiofthebylaws')}</a>.</p>`;
+<p class="intro">${htmlText('account.portal.noanalyticsnobehavioraldatanothirdpartytrackin')} <a href="https://solpbc.org/articles#s8-3">${htmlText('account.portal.article8ofourarticlesofincorporation')}</a> ${linkedSentence(htmlText('account.portal.restated20260501and'), `<a href="https://solpbc.org/bylaws#art-3">${htmlText('account.portal.articleiiiofthebylaws')}</a>`)}</p>`;
 
 function brandbar() {
   return `<div class="brandbar">${MARK_SVG}<span class="wordmark">solstone</span></div>`;
@@ -271,7 +272,7 @@ ${errorHtml}
     <button class="btn primary block" type="submit">${htmlText('account.signin.verify')}</button>
   </form>
 </div>
-<p class="disclosure">${htmlText('account.signin.didntgetit')} <a href="${reclaim ? '/backup/reclaim' : '/'}">${htmlText('account.signin.requestanewcode')}</a>.</p>`,
+<p class="disclosure">${linkedSentence(htmlText('account.signin.didntgetit'), `<a href="${reclaim ? '/backup/reclaim' : '/'}">${htmlText('account.signin.requestanewcode')}</a>`)}</p>`,
   });
 }
 
@@ -374,7 +375,7 @@ function turnOnFooter({ paid, policyAnchor }) {
 }
 
 function restorePolicyFooter(policyAnchor) {
-  return `<p class="disclosure">${htmlText('account.portal.whatsolpbckeepsisinthe2')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
+  return `<p class="disclosure">${linkedSentence(htmlText('account.portal.whatsolpbckeepsisinthe2'), `<a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>`)}</p>`;
 }
 
 // The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
@@ -845,7 +846,7 @@ function smeCards(shared) {
     htmlText('account.services.solpbcseesanencryptedconnection'),
   ], {
     label: htmlText('account.services.whatsolpbccansee'),
-    body: [`${htmlText('account.enable.yourjournalgetsanaddressandwhatwesee')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.`],
+    body: [linkedSentence(htmlText('account.enable.yourjournalgetsanaddressandwhatwesee'), `<a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>`)],
   });
 }
 
@@ -1104,7 +1105,7 @@ export function renderConfidentialProcessingData() {
 <p>${htmlText('account.services.ifyourjournalcantverifyservice')}</p>
 <p>${htmlText('account.services.transcribeaudioonserviceswitchlivesin')}</p>
 <p>${htmlText('account.services.modelissameeitherwayparakeettdt')}</p>
-<p>${htmlText('account.portal.speechtotextisservedwithparakeettdt06bv3create')} <a href="https://creativecommons.org/licenses/by/4.0/">${htmlText('account.portal.ccby40')}</a>.</p>
+<p>${linkedSentence(htmlText('account.portal.speechtotextisservedwithparakeettdt06bv3create'), `<a href="https://creativecommons.org/licenses/by/4.0/">${htmlText('account.portal.ccby40')}</a>`)}</p>
 <h2>${htmlText('account.portal.whereitgoes')}</h2>
 <p>${htmlText('account.services.modelsolpbcrunsitselfnothird')}</p>
 <h2>${htmlText('account.services.hardware')}</h2>
@@ -2748,7 +2749,7 @@ function transparencyRecordList(className, records, fields, exportEnabled) {
   const newest = records.slice(-TRANSPARENCY_SHOW_NEWEST).reverse();
   const rows = `<div class="group">${newest.map((r) => transparencyRecordRow(className, r, fields)).join('')}</div>`;
   if (records.length <= TRANSPARENCY_SHOW_NEWEST) return rows;
-  const rest = exportEnabled ? ` ${htmlText('account.portal.all')} ${records.length} ${htmlText('account.portal.arein')} <a href="/account/export">${htmlText('account.portal.thedownload')}</a>.` : '';
+  const rest = exportEnabled ? ` ${htmlText('account.portal.all')} ${records.length} ${linkedSentence(htmlText('account.portal.arein'), `<a href="/account/export">${htmlText('account.portal.thedownload')}</a>`)}` : '';
   return `${rows}
 <p class="meta" style="margin:6px 2px 0">${htmlText('account.portal.newest')} ${TRANSPARENCY_SHOW_NEWEST} ${htmlText('account.portal.of')} ${records.length} ${htmlText('account.portal.shown')}${rest}</p>`;
 }
@@ -2800,7 +2801,7 @@ ${blocks.join('\n')}`;
 ${others.map(block).join('\n')}`);
   }
   sections.push(`<h2 style="margin-top:34px">${htmlText('account.transparency.supportrequests')}</h2>
-<p>${htmlText('account.transparency.yoursupportrequestsareheldbythesupportservicew')} <a href="/support" style="${TRANSPARENCY_LINK_STYLE}">${htmlText('account.transparency.yoursupportpage')}</a>.</p>`);
+<p>${linkedSentence(htmlText('account.transparency.yoursupportrequestsareheldbythesupportservicew'), `<a href="/support" style="${TRANSPARENCY_LINK_STYLE}">${htmlText('account.transparency.yoursupportpage')}</a>`)}</p>`);
   return sections.join('\n');
 }
 

@@ -1838,7 +1838,7 @@ site.features.howlongoriginalmediaiskept = per quanto tempo si tengono i contenu
 
 site.features.importedtranscriptskeeptheirownwordsand = le trascrizioni importate tengono le proprie parole e i propri tempi{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = prende le parole di una pagina e ciò che è cambiato, e tutto va nel tuo diario. toglie dagli indirizzi i termini di ricerca e i dati di accesso. non si attiva mai nelle finestre di navigazione privata ({ $slot-1 }).
+site.features.ittakesinthewordsona.v2 = prende le parole di una pagina e ciò che è cambiato, e tutto va nel tuo diario. toglie dagli indirizzi i termini di ricerca e i dati di accesso. non si attiva mai nelle finestre private.
 
 site.features.leaveoutothervoices = lascia fuori le altre voci
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = dispositivo per dispositivo · { $
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge e { $slot-1 }, in inglese
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge e { $slot-1 }, { $slot-2 } private, in inglese.
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = finestre private di Edge e { $slot-1 }, in inglese.
 
 site.featuresdevices.encryptedopenedonthephone = cifrate, aperte sul telefono
 
@@ -2346,7 +2346,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }funzionalità{ $slot-2 } /
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } dal titolo; { $slot-2 }, { $slot-3 }, Edge, Brave con Accessibilità
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 }, { $slot-2 } private dal loro titolo. quelle di { $slot-3 }, { $slot-4 }, Edge e Brave una volta che consenti Accessibilità.
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = finestre private di { $slot-1 } dal loro titolo. quelle di { $slot-2 }, { $slot-3 }, Edge e Brave una volta che consenti Accessibilità.
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = dal Centro di Controllo, da un widget, dall'Attività live o da Siri.
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = link, stesso computer, riga d
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } non lo dice alle app
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } non dice alle app quali { $slot-2 } sono private, e l'app lo dice.
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } non dice alle app quali finestre sono private, e l'app lo dice.
 
 site.featuresdevices.localnotices = avvisi locali
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = mettere in pausa
 
 site.featuresdevices.portalorx11 = portale o X11
 
-site.featuresdevices.privatewindows = { $slot-1 } private
+site.featuresdevices.privatewindows.v2 = finestre private
 
 site.featuresdevices.protectedbywindowsforyouraccount = protetta da { $slot-1 } per il tuo account.
 

@@ -746,7 +746,7 @@ site.features.howlongoriginalmediaiskept = por quanto tempo a mídia original fi
 
 site.features.importedtranscriptskeeptheirownwordsand = transcrições importadas mantêm as próprias palavras e os próprios tempos{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = ele recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ele tira termos de busca e dados de entrada dos endereços, e nunca roda numa janela privada de { $slot-1 }.
+site.features.ittakesinthewordsona.v2 = ele recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ele tira termos de busca e dados de login dos endereços, e nunca roda em janelas privadas.
 
 site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, telugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
 

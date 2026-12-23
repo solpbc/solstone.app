@@ -1,6 +1,6 @@
 {
   "description": "Website copy.",
-  "context": "features/devices.html",
+  "context": "features/devices.html. \"windows\" here means browser windows, not the operating system: translate it.",
   "surfaces": [
     "website"
   ],
@@ -9,15 +9,15 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 60,
-  "source_revision": "487731c1dcdf00d0c59996d679502806770eaef3bf0ee1bc174c0ae395ca9427",
+  "max_length": 180,
+  "source_revision": "4f512e7b279eb8934e0255c9e0860475fce12891b2870f51f57e0ad0a24a0954",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": [
     {
       "name": "slot-1",
       "kind": "mark-word",
-      "value": "windows"
+      "value": "Firefox"
     }
   ]
 }

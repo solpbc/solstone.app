@@ -1838,7 +1838,7 @@ site.features.howlongoriginalmediaiskept = అసలు మీడియా ఎ�
 
 site.features.importedtranscriptskeeptheirownwordsand = దిగుమతి చేసిన ట్రాన్స్క్రిప్ట్‌లు తమ పదాలను, సమయాలను ఉంచుకుంటాయి{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = పేజీలోని పదాలు, వాటిలో వచ్చిన మార్పులను ఎక్స్‌టెన్షన్ స్వీకరిస్తుంది. అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. చిరునామాల నుంచి వెతికిన పదాలను, సైన్-ఇన్ వివరాలను తొలగిస్తుంది. ప్రైవేట్ బ్రౌజర్ విండోల్లో ({ $slot-1 }) ఎప్పుడూ పనిచేయదు.
+site.features.ittakesinthewordsona.v2 = పేజీలోని పదాలను, అందులో వచ్చిన మార్పులను ఎక్స్‌టెన్షన్ స్వీకరిస్తుంది. అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. చిరునామాల నుంచి వెతికిన పదాలను, సైన్-ఇన్ వివరాలను తొలగిస్తుంది. ప్రైవేట్ విండోల్లో ఎప్పుడూ పనిచేయదు.
 
 site.features.leaveoutothervoices = ఇతర గొంతులను మినహాయించండి
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = పరికరం వారీగ
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge మరియు { $slot-1 }, ఇంగ్లీష్‌లో
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge మరియు { $slot-1 } ప్రైవేట్ { $slot-2 }, ఇంగ్లీష్‌లో.
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = Edge మరియు { $slot-1 } ప్రైవేట్ విండోలు, ఇంగ్లీష్‌లో.
 
 site.featuresdevices.encryptedopenedonthephone = ఎన్‌క్రిప్ట్ చేసి, ఫోన్‌లో తెరవబడుతుంది
 
@@ -2346,7 +2346,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }ఫీచర్లు{ $sl
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } టైటిల్ ద్వారా; { $slot-2 }, { $slot-3 }, Edge, Brave, Accessibility తో
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } ప్రైవేట్ { $slot-2 }, వాటి టైటిల్ ద్వారా. { $slot-3 }, { $slot-4 }, Edge మరియు Brave వాటిని, మీరు Accessibility అనుమతించాక.
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = { $slot-1 } ప్రైవేట్ విండోలను వాటి టైటిల్ ద్వారా గుర్తిస్తుంది. మీరు Accessibility అనుమతిని ఇచ్చాక { $slot-2 }, { $slot-3 }, Edge మరియు Brave ప్రైవేట్ విండోలను కూడా గుర్తిస్తుంది.
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = Control Center నుండి, ఒక విడ్జెట్, Live Activity లేదా Siri నుండి.
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = లింక్, అదే �
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } యాప్‌లకు చెప్పదు
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } ఏ { $slot-2 } ప్రైవేటో యాప్‌లకు చెప్పదు, యాప్ అలా చెబుతుంది.
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } ఏ విండోలు ప్రైవేటో యాప్‌లకు చెప్పదు, యాప్ అలా చెబుతుంది.
 
 site.featuresdevices.localnotices = లోకల్ నోటీసులు
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = పాజ్ చేయడం
 
 site.featuresdevices.portalorx11 = స్క్రీన్ షేరింగ్ పోర్టల్ లేదా X11
 
-site.featuresdevices.privatewindows = ప్రైవేట్ { $slot-1 }
+site.featuresdevices.privatewindows.v2 = ప్రైవేట్ విండోలు
 
 site.featuresdevices.protectedbywindowsforyouraccount = మీ ఖాతా కోసం { $slot-1 } రక్షిస్తుంది.
 
