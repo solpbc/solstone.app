@@ -556,6 +556,8 @@ account.enable.encryptedbackupisoff = la sauvegarde chiffrée est désactivée
 
 account.enable.gobackyourjournalcheckthatit = retourne dans ton journal pour vérifier que le service est actif. si ton journal est toujours en attente, il le prend en compte en quelques secondes.
 
+account.enable.howitshandled = comment c’est traité
+account.enable.ifthecheckfails = si la vérification échoue
 account.enable.ifyougotherefromyourjournal = si tu as ouvert cette page depuis ton journal, réessaie depuis le journal. sinon, tu peux fermer cet onglet.
 
 account.enable.ifyouhavemorethanoneway = si tu as plusieurs façons de te connecter, déconnecte-toi puis reconnecte-toi de la même façon que lorsque tu as configuré la sauvegarde chiffrée.
@@ -566,11 +568,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = si ton journal a cessé 
 
 account.enable.iunderstandwhatthissendsandthat = je comprends ce qui est envoyé et que mon journal vérifie le service avant l’envoi.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = pour transférer ton abonnement vers un autre journal, libère le journal actuel sur ta page du traitement confidentiel, puis réactive le service depuis le journal voulu. pour utiliser les deux, utilise une autre connexion et abonne-toi pour le second journal depuis celle-ci.
+account.enable.moveyoursubscriptionthisjournalreleaseother = pour transférer ton abonnement vers un autre journal, libère le journal qu’il couvre actuellement sur ta page de traitement confidentiel, puis réactive le service depuis le journal que tu veux. pour utiliser les deux, utilise une autre connexion et abonne-toi pour le second journal avec celle-ci.
 
+account.enable.nojournalcontentcomeswithit = aucun contenu du journal ne l’accompagne, seulement ce qui identifie la demande.
 account.enable.nothingisselectedyet = aucune sélection pour l’instant.
 
-account.enable.onesubscriptioncoversonejournalandyours = un abonnement couvre un journal. le tien en couvre déjà un autre, donc rien n’a été activé ici.
+account.enable.nothingissentincludingrecordingswaiting = rien n’est envoyé, y compris les enregistrements en attente de transcription, et l’app solstone t’indique pourquoi.
+account.enable.onesubscriptioncoversonejournalandyours = un abonnement couvre un journal, et le tien en couvre déjà un autre, donc rien n’a été activé pour le journal d’où tu viens.
 
 account.enable.onlyonejournalattimecanback = autoriser l’accès ici te permet de parcourir les points de restauration avec ta clé de récupération sans modifier la sauvegarde. tout autre journal peut continuer à sauvegarder vers cette copie jusqu’à ce que ton journal restauré ait terminé la restauration et prenne le relais de la sauvegarde.
 
@@ -594,18 +598,21 @@ account.enable.restoreupdateheading = ton journal a besoin d’une mise à jour 
 
 account.enable.restoreupdatelink = télécharger la dernière version de solstone
 
+account.enable.restoringtakestwothings = { $slot-1 } ne détient aucune copie de ta clé de récupération. la restauration nécessite deux choses : ta clé de récupération et une connexion au portail des services.
 account.enable.scoutapprovalrequired = approbation de l’accès scout requise
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout est le programme de test. les scouts approuvés peuvent activer le traitement confidentiel gratuitement depuis le journal et partager des retours qui aident à façonner solstone.
 
 account.enable.seeyoursubscription = voir ton abonnement
 
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } peut l’approuver parce qu’elle est liée à ta connexion. ton autorisation est enregistrée.
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } a supprimé une copie chiffrée
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } ne détient aucune copie chiffrée sous ta connexion
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } détient encore une copie chiffrée pour toi. la sauvegarde chiffrée doit être active pour la restauration. { $slot-2 } supprime cette copie 30 jours après la fin de l’abonnement, à moins que tu ne réactives la sauvegarde chiffrée. une fois réactivée, retourne dans ton journal et relance la restauration. tu saisiras de nouveau ta clé de récupération.
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } conserve une copie de ton journal, chiffrée sur ton appareil avant d’en partir, pour que tu sois la seule personne à pouvoir la lire. si tu perds ta clé de récupération, personne ne peut restaurer ta sauvegarde, pas même { $slot-2 }.
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } a reçu une demande de restauration pour ton journal. { $slot-2 } détient plusieurs copies chiffrées pour toi. choisis celle à restaurer.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } a reçu une demande de restauration pour ton journal. voici la copie chiffrée que { $slot-2 } détient pour toi :
@@ -616,6 +623,8 @@ account.enable.somethingdidntlookrightwiththat = ce lien semble incorrect.
 
 account.enable.subscriptionisneeded = un abonnement est nécessaire
 
+account.enable.thetextandimagesandyouraudiorecordings = le texte et les images envoyés à un modèle exploité par { $slot-1 }, ainsi que tes enregistrements audio à transcrire tant que l’interrupteur audio est activé (activé par défaut ; tu peux le désactiver). si tu réactives l’audio d’un appareil, ses enregistrements partent aussi à partir de ce jour. aucun contenu n’est conservé, aucun humain ne l’examine, rien n’est utilisé pour l’entraînement.
+account.enable.throughthisconnectionyouragentcan = par ce lien, ton agent peut faire des recherches dans ton journal et le lire, garder ses propres notes ou laisser des suggestions qui attendent que tu les acceptes. il ne peut rien modifier ni supprimer d’autre.
 account.enable.turnencryptedbackupbackon = réactiver la sauvegarde chiffrée
 
 account.enable.turnonconfidentialprocessing = activer le traitement confidentiel
@@ -626,12 +635,19 @@ account.enable.turnonprivatenetwork = activer le réseau privé
 
 account.enable.turnonsolstoneme = activer { $slot-1 }
 
+account.enable.turntheaudioswitchoffanytime = désactive l’interrupteur audio à tout moment dans la vue de réflexion du journal, sous traitement confidentiel, et la parole devient plutôt du texte sur ton appareil. ton journal lui-même ne quitte jamais l’appareil sur lequel il fonctionne. les empreintes vocales et les profils de locuteurs ne sont jamais créés sur le service. c’est traité sur un modèle que { $slot-1 } exploite directement, sans aucun fournisseur d’IA tiers sur le trajet.
 account.enable.whatanagentgets = ce qu’un agent obtient
 
+account.enable.whatitcanandcantdo = ce qu’il peut et ne peut pas faire
 account.enable.whatitdoesforyourjournal = ce que le service fait pour ton journal
 
 account.enable.whatleavesyourdevice = ce qui quitte ton appareil
 
+account.enable.whatrestoringtakes = ce qu’il faut pour restaurer
+account.enable.whatsrecorded = ce qui est enregistré
+account.enable.youchoosewhatitmaysee = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis.
+account.enable.yourjournalchecksthenonlysends = ton journal vérifie le service à l’autre bout avant tout envoi, et n’envoie que si cette vérification réussit.
+account.enable.yourjournalgetsanaddressandwhatwesee = ton journal obtient une adresse sur internet. les requêtes d’un agent voyagent chiffrées jusqu’à ton journal et ne sont ouvertes que là. { $slot-1 } exploite le relais entre les deux et ne peut pas lire ce qui le traverse. { $slot-2 } voit toutefois les adresses réseau depuis lesquelles ton journal et l’agent l’ont joint, le fait qu’ils se sont rencontrés, à quel moment et quelle quantité est passée. le reste figure dans la
 account.enable.yourjournalmustverifybeforeitsends = ton journal doit vérifier avant d’envoyer
 
 account.enable.yoursubscriptioncoversanotherjournal = ton abonnement couvre un autre journal
@@ -794,6 +810,49 @@ account.passkeys.toomanyattemptstryagainlater = trop de tentatives. réessaie pl
 
 account.passkeys.yoursignin = ta connexion
 
+account.pay.allowandgotopayment = autoriser et passer au paiement
+account.pay.alreadyhaveasignin = pour réessayer, recommence depuis ton journal et vérifie l’adresse e-mail que tu saisis. si tu as déjà une connexion, choisis "se connecter d’abord".
+account.pay.alreadyhavesolstoneme = tu as déjà solstone.me ?
+account.pay.anemailsayswhy = un e-mail envoyé à { $email } explique pourquoi.
+account.pay.ayear = { $price } par an, taxes comprises
+account.pay.ayearoramonth = { $year } par an ou { $month } par mois, taxes comprises
+account.pay.backtoyourjournal = retour à ton journal
+account.pay.chooseaplan = choisir une offre
+account.pay.confirming = { $slot-1 } attend la confirmation de { $slot-2 }. tu peux retourner dans ton journal dès maintenant. si ton journal affiche encore le service { $service } comme désactivé une fois le paiement confirmé, réactive-le depuis ton journal. on ne te demandera pas de payer à nouveau.
+account.pay.confirmingsolstoneme = { $slot-1 } attend la confirmation de { $slot-2 }. tu peux retourner dans ton journal dès maintenant. solstone.me finit de s’y activer une fois le paiement confirmé.
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } a annulé cet achat et procède au remboursement de la totalité du montant, par le même moyen de paiement.
+account.pay.emailchanged = adresse e-mail modifiée.
+account.pay.enteranemailaddresslike = saisis une adresse e-mail du type you@example.com.
+account.pay.finishes = retourne dans ton journal. le service { $service } finit de s’y activer tout seul, en général en moins d’une minute.
+account.pay.finishessolstoneme = retourne dans ton journal. solstone.me finit de s’y activer tout seul. cela peut prendre environ cinq minutes.
+account.pay.ifyoustartedinabrowser = si tu as commencé dans un navigateur, retourne sur cet onglet.
+account.pay.nochargemadeturnitonanytime = aucun débit effectué. tu peux l’activer depuis ton journal à tout moment.
+account.pay.nothingischargeduntil = rien n’est débité tant que tu ne paies pas sur la page suivante, exploitée par { $slot-1 }.
+account.pay.paymentreceived = paiement reçu
+account.pay.planmonth = { $price } par mois
+account.pay.planyear = { $price } par an
+account.pay.signinfirst = se connecter d’abord
+account.pay.signinwiththeemailyougave = pour voir ton abonnement, le résilier ou obtenir un remboursement, connecte-toi avec l’adresse e-mail de ton achat.
+account.pay.solstonemeisstilloff = solstone.me est encore désactivé
+account.pay.stilloff = si ton journal affiche encore le service { $service } comme désactivé après quelques minutes, réactive-le depuis ton journal. on ne te demandera pas de payer à nouveau.
+account.pay.stilloffsolstoneme = si ton journal indique encore que solstone.me n’est pas activé au bout de dix minutes, désactive-le puis réactive-le depuis ton journal. on ne te demandera pas de payer à nouveau.
+account.pay.stoppedwaiting = ton journal a cessé d’attendre, donc le service { $service } est encore désactivé. réactive-le depuis ton journal. on ne te demandera pas de payer à nouveau.
+account.pay.theresnothingtopay = il n’y a rien à payer pour solstone.me. aucun contenu du journal n’accompagne la demande, seulement ce qui l’identifie.
+account.pay.therightemail = la bonne adresse e-mail
+account.pay.useanemailyoucanopen = sur la page suivante, utilise une adresse e-mail que tu peux ouvrir et vérifie son orthographe avant de payer. tu te connectes avec cette adresse pour voir ton abonnement, le résilier ou obtenir un remboursement. toute autre personne qui peut l’ouvrir peut voir tes informations de facturation et résilier.
+account.pay.usethisemail = utiliser cette adresse e-mail
+account.pay.werereturningyourpayment = nous procédons au remboursement de ton paiement
+account.pay.wrongemailfixit = mauvaise adresse e-mail ? la corriger
+account.pay.youcanchangethisonce = tu peux la modifier une fois.
+account.pay.yougivestripeyouremail = { $slot-1 } transmet à { $slot-2 } l’adresse e-mail que tu saisis lors du paiement. ton achat est rattaché à la connexion correspondant à cette adresse e-mail, ou à une nouvelle connexion s’il n’y en a pas. aucun contenu du journal n’accompagne la demande, seulement ce qui l’identifie.
+account.pay.yourallowingitiskept = ton autorisation est enregistrée et conservée avec cette connexion une fois que tu as payé.
+account.pay.yourallowingitisrecorded = ton autorisation est enregistrée.
+account.pay.yourconfirmationgoesto = ta confirmation est envoyée à { $email }.
+account.pay.youremailwasntchanged = ton adresse e-mail n’a pas été modifiée. réessaie.
+account.pay.yourjournalisalreadycovered = ton journal est déjà couvert
+account.pay.yourpaymentisbeingconfirmed = ton paiement est en cours de confirmation
+account.pay.yourpurchasegoeswithyouremail = ton achat est rattaché à ton adresse e-mail
+account.pay.yousigninwiththatemail = tu te connectes avec cette adresse e-mail pour voir ton abonnement, le résilier ou obtenir un remboursement.
 account.portal.accountreplaced = compte Let’s Encrypt remplacé
 
 account.portal.active = active
@@ -916,6 +975,7 @@ account.portal.lastsignin = dernière connexion
 
 account.portal.letsencryptaccount = compte Let's Encrypt
 
+account.portal.linkedsentence = { $lead } { $link }.
 account.portal.linkyouusedmayhaveexpiredor = le lien que tu as utilisé a peut-être expiré ou a été modifié en cours de route par le système de sécurité de ta messagerie. tes services n’ont pas changé.
 
 account.portal.menu = menu
@@ -1584,7 +1644,7 @@ account.services.whereyoumanageit = où gérer le service
 
 account.services.year = par an
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal, le lire et y conserver ses propres notes. il ne peut rien ajouter, modifier ni supprimer d’autre.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = tu choisis ce que ton agent peut voir : tout ton journal ou seulement les facettes que tu choisis. par ce lien, ton agent peut faire des recherches dans ton journal et le lire, garder ses propres notes ou laisser des suggestions qui attendent que tu les acceptes. il ne peut rien modifier ni supprimer d’autre.
 
 account.services.yougetshortheadsuponyour = tu reçois une brève notification sur ton téléphone ou ton ordinateur portable. elle ne contient jamais le contenu lui-même.
 
@@ -2118,6 +2178,7 @@ account.transparency.proofauthenticationchallenge = défi d’authentification d
 
 account.transparency.proofauthenticationhash = empreinte d’authentification de la preuve
 
+account.transparency.purchaseswithoutsignin = un enregistrement temporaire de chaque achat effectué sans se connecter, conservé jusqu’à deux jours
 account.transparency.reason = raison
 
 account.transparency.reference = référence

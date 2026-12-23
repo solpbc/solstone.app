@@ -554,6 +554,8 @@ account.enable.encryptedbackupisoff = एन्क्रिप्टेड ब�
 
 account.enable.gobackyourjournalcheckthatit = अपने जर्नल में लौटकर जाँचें कि यह चालू है। आपका जर्नल अभी इंतज़ार कर रहा है तो कुछ ही सेकंड में उसे इसकी जानकारी मिल जाएगी।
 
+account.enable.howitshandled = यह कैसे संभाला जाता है
+account.enable.ifthecheckfails = अगर जाँच विफल हो जाए
 account.enable.ifyougotherefromyourjournal = अगर यह पेज आपके जर्नल से खुला है, तो वहीं से फिर कोशिश करें। वरना यह टैब बंद करने का विकल्प है।
 
 account.enable.ifyouhavemorethanoneway = अगर साइन इन करने के एक से ज़्यादा तरीके हैं, तो साइन आउट करें। फिर उसी तरीके से साइन इन करें जिससे आपने एन्क्रिप्टेड बैकअप सेट किया था।
@@ -564,11 +566,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = अगर आपके �
 
 account.enable.iunderstandwhatthissendsandthat = मुझे यह समझ में आया है कि इससे क्या भेजा जाता है और मेरा जर्नल भेजने से पहले सेवा सत्यापित करता है।
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = अपनी सदस्यता दूसरे जर्नल पर ले जाने के लिए अपने गोपनीय प्रोसेसिंग पेज से मौजूदा जर्नल को मुक्त करें, फिर जिस जर्नल पर इसे चाहिए वहाँ से इसे फिर चालू करें। दोनों पर इस्तेमाल करने के लिए कोई अलग साइन-इन रिकॉर्ड इस्तेमाल करें और वहाँ दूसरे जर्नल के लिए सदस्यता लें।
+account.enable.moveyoursubscriptionthisjournalreleaseother = अपनी सदस्यता दूसरे जर्नल पर ले जाने के लिए, जिस जर्नल पर यह अभी लागू है उसे अपने गोपनीय प्रोसेसिंग पेज पर सदस्यता से हटाएँ, फिर जिस जर्नल पर इसे चाहिए वहाँ से इसे फिर चालू करें। दोनों को इस्तेमाल करने के लिए अलग साइन-इन रिकॉर्ड इस्तेमाल करें और वहाँ दूसरे जर्नल के लिए सदस्यता लें।
 
+account.enable.nojournalcontentcomeswithit = इसके साथ जर्नल की कोई सामग्री नहीं आती, सिर्फ़ वह जानकारी आती है जिससे अनुरोध की पहचान होती है।
 account.enable.nothingisselectedyet = अभी कुछ भी नहीं चुना गया है।
 
-account.enable.onesubscriptioncoversonejournalandyours = एक सदस्यता एक जर्नल के लिए है। आपकी सदस्यता पहले से दूसरे जर्नल पर है, इसलिए यहाँ कुछ चालू नहीं हुआ।
+account.enable.nothingissentincludingrecordingswaiting = कुछ भी नहीं भेजा जाता, इसमें बोली को टेक्स्ट में बदलने की प्रतीक्षा कर रही रिकॉर्डिंग भी शामिल हैं, और solstone ऐप इसकी वजह बताता है।
+account.enable.onesubscriptioncoversonejournalandyours = एक सदस्यता एक जर्नल पर लागू होती है, और आपकी सदस्यता पहले से किसी दूसरे जर्नल पर लागू है, इसलिए जिस जर्नल से आप आए हैं उसके लिए कुछ चालू नहीं हुआ।
 
 account.enable.onlyonejournalattimecanback = यहाँ अनुमति देने पर रीस्टोर पॉइंट आपकी रिकवरी कुंजी से देखे जा सकते हैं। इससे बैकअप में बदलाव नहीं होता। कोई दूसरा जर्नल उस कॉपी का बैकअप लेना जारी रख सकता है। यह तब तक चलता है जब तक आपका रीस्टोर किया जा रहा जर्नल रीस्टोर पूरा करके बैकअप का काम नहीं सँभाल लेता।
 
@@ -592,18 +596,21 @@ account.enable.restoreupdateheading = रीस्टोर करने के 
 
 account.enable.restoreupdatelink = solstone का नया वर्शन पाएँ
 
+account.enable.restoringtakestwothings = { $slot-1 } के पास आपकी रिकवरी कुंजी की कोई कॉपी नहीं होती। रीस्टोर करने के लिए 2 चीज़ें चाहिए: आपकी रिकवरी कुंजी और सेवा पोर्टल में साइन इन करना।
 account.enable.scoutapprovalrequired = scout की मंज़ूरी चाहिए
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout टेस्ट करने वालों का कार्यक्रम है। जिन्हें scout की मंज़ूरी मिली है, वे जर्नल से मुफ़्त गोपनीय प्रोसेसिंग चालू कर सकते हैं और solstone को बेहतर बनाने वाली प्रतिक्रिया साझा कर सकते हैं।
 
 account.enable.seeyoursubscription = अपनी सदस्यता देखें
 
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } इसे मंज़ूरी दे सकता है क्योंकि यह आपके साइन-इन रिकॉर्ड से जुड़ा है। आपका अनुमति देना दर्ज किया जाता है।
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ने एक एन्क्रिप्टेड कॉपी मिटाई
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } के पास आपके साइन-इन रिकॉर्ड से जुड़ी कोई एन्क्रिप्टेड कॉपी नहीं है
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } के पास आपके लिए अभी एक एन्क्रिप्टेड कॉपी है। रीस्टोर के लिए एन्क्रिप्टेड बैकअप चालू होना चाहिए। अगर एन्क्रिप्टेड बैकअप फिर चालू नहीं किया जाता, तो सेवा की अवधि खत्म होने के 30 दिन बाद { $slot-2 } वह कॉपी मिटा देता है। बैकअप फिर चालू होने पर अपने जर्नल में लौटें और रीस्टोर फिर शुरू करें। आपको अपनी रिकवरी कुंजी एक बार फिर डालनी होगी।
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } आपके जर्नल की एक कॉपी रखता है, जो आपके डिवाइस से बाहर जाने से पहले वहीं एन्क्रिप्ट की जाती है, ताकि उसे सिर्फ़ आप पढ़ सकें। अगर आप अपनी रिकवरी कुंजी खो दें, तो कोई भी आपका बैकअप रीस्टोर नहीं कर सकता, { $slot-2 } भी नहीं।
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } को आपका जर्नल रीस्टोर करने का अनुरोध मिला। { $slot-2 } के पास आपके लिए एक से ज़्यादा एन्क्रिप्टेड कॉपी हैं। चुनें कि कौन-सी रीस्टोर करनी है।
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } को आपका जर्नल रीस्टोर करने का अनुरोध मिला। { $slot-2 } के पास आपके लिए यह एन्क्रिप्टेड कॉपी है:
@@ -614,6 +621,8 @@ account.enable.somethingdidntlookrightwiththat = उस लिंक में �
 
 account.enable.subscriptionisneeded = सदस्यता चाहिए
 
+account.enable.thetextandimagesandyouraudiorecordings = वे टेक्स्ट और तस्वीरें जो उस मॉडल को जाते हैं जिसे { $slot-1 } चलाता है, और ऑडियो का स्विच चालू होने पर बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग (यह डिफ़ॉल्ट रूप से चालू है; इसे बंद करने का विकल्प है)। अगर आप किसी डिवाइस का ऑडियो फिर चालू करें, तो उस दिन से उसकी रिकॉर्डिंग भी जाती हैं। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता, प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
+account.enable.throughthisconnectionyouragentcan = इस कनेक्शन से आपका एजेंट आपके जर्नल में खोज सकता है और उसे पढ़ सकता है, और अपने नोट रख सकता है या ऐसे सुझाव छोड़ सकता है जो आपके स्वीकार करने का इंतज़ार करते हैं। वह किसी और चीज़ को बदल या मिटा नहीं सकता।
 account.enable.turnencryptedbackupbackon = एन्क्रिप्टेड बैकअप फिर चालू करें
 
 account.enable.turnonconfidentialprocessing = गोपनीय प्रोसेसिंग चालू करें
@@ -624,12 +633,19 @@ account.enable.turnonprivatenetwork = निजी नेटवर्क चा�
 
 account.enable.turnonsolstoneme = { $slot-1 } चालू करें
 
+account.enable.turntheaudioswitchoffanytime = जर्नल के विश्लेषण व्यू में गोपनीय प्रोसेसिंग के अंतर्गत ऑडियो का स्विच कभी भी बंद करें, और इसके बजाय बोली आपके डिवाइस पर ही टेक्स्ट में बदल जाती है। आपका जर्नल खुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल कभी नहीं बनाई जातीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } खुद चलाता है, और इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 account.enable.whatanagentgets = एजेंट को क्या मिलता है
 
+account.enable.whatitcanandcantdo = यह क्या कर सकता है और क्या नहीं
 account.enable.whatitdoesforyourjournal = यह आपके जर्नल के लिए क्या करता है
 
 account.enable.whatleavesyourdevice = आपके डिवाइस से क्या बाहर जाता है
 
+account.enable.whatrestoringtakes = रीस्टोर करने के लिए क्या चाहिए
+account.enable.whatsrecorded = क्या दर्ज होता है
+account.enable.youchoosewhatitmaysee = यह आपका चुनाव है कि एजेंट क्या देख सकता है: आपका पूरा जर्नल, या सिर्फ़ आपके चुने हुए पहलू।
+account.enable.yourjournalchecksthenonlysends = कुछ भी भेजने से पहले आपका जर्नल दूसरी ओर की सेवा की जाँच करता है, और सिर्फ़ उस जाँच के सफल होने पर ही भेजता है।
+account.enable.yourjournalgetsanaddressandwhatwesee = आपके जर्नल को इंटरनेट पर एक पता मिलता है। एजेंट के अनुरोध एन्क्रिप्टेड रूप में आपके जर्नल तक जाते हैं और सिर्फ़ वहीं खुलते हैं। { $slot-1 } बीच में रिले चलाता है और उसके ज़रिए गुज़रने वाली सामग्री नहीं पढ़ सकता। { $slot-2 } वे नेटवर्क पते ज़रूर देखता है जिनसे आपके जर्नल और एजेंट ने उससे संपर्क किया, साथ ही यह भी कि दोनों का संपर्क हुआ, कब हुआ, और कितना डेटा गुज़रा। बाकी जानकारी यहाँ है:
 account.enable.yourjournalmustverifybeforeitsends = भेजने से पहले आपके जर्नल को सत्यापन करना होता है
 
 account.enable.yoursubscriptioncoversanotherjournal = आपकी सदस्यता दूसरे जर्नल के लिए है
@@ -792,6 +808,49 @@ account.passkeys.toomanyattemptstryagainlater = बहुत ज़्याद�
 
 account.passkeys.yoursignin = आपका साइन-इन रिकॉर्ड
 
+account.pay.allowandgotopayment = अनुमति दें और भुगतान पर जाएँ
+account.pay.alreadyhaveasignin = फिर कोशिश करने के लिए अपने जर्नल से शुरू करें और जो ईमेल पता लिखें उसे जाँचें। अगर आपका पहले से साइन-इन रिकॉर्ड है, तो "पहले साइन इन करें" चुनें।
+account.pay.alreadyhavesolstoneme = क्या आपके पास पहले से solstone.me है?
+account.pay.anemailsayswhy = { $email } पर भेजे गए ईमेल में इसकी वजह बताई गई है।
+account.pay.ayear = { $price } प्रति वर्ष, टैक्स शामिल
+account.pay.ayearoramonth = { $year } प्रति वर्ष या { $month } प्रति माह, टैक्स शामिल
+account.pay.backtoyourjournal = अपने जर्नल पर वापस जाएँ
+account.pay.chooseaplan = प्लान चुनें
+account.pay.confirming = { $slot-1 }, { $slot-2 } की पुष्टि का इंतज़ार कर रहा है। अब आप अपने जर्नल पर वापस जा सकते हैं। भुगतान की पुष्टि होने के बाद भी अगर वहाँ { $service } बंद दिखे, तो उसे वहीं से फिर चालू करें। आपसे फिर से भुगतान करने को नहीं कहा जाएगा।
+account.pay.confirmingsolstoneme = { $slot-1 }, { $slot-2 } की पुष्टि का इंतज़ार कर रहा है। अब आप अपने जर्नल पर वापस जा सकते हैं। भुगतान की पुष्टि होते ही वहाँ solstone.me के चालू होने की प्रक्रिया पूरी हो जाती है।
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } ने वह खरीदारी रद्द कर दी है और जिस तरीके से आपने भुगतान किया था, उसी तरीके से पूरी राशि का रिफ़ंड कर रहा है।
+account.pay.emailchanged = ईमेल पता बदल गया।
+account.pay.enteranemailaddresslike = you@example.com जैसा कोई ईमेल पता डालें।
+account.pay.finishes = अपने जर्नल पर वापस जाएँ। वहाँ { $service } के चालू होने की प्रक्रिया अपने आप पूरी हो जाती है, आम तौर पर एक मिनट के भीतर।
+account.pay.finishessolstoneme = अपने जर्नल पर वापस जाएँ। वहाँ solstone.me के चालू होने की प्रक्रिया अपने आप पूरी हो जाती है। इसमें लगभग 5 मिनट लग सकते हैं।
+account.pay.ifyoustartedinabrowser = अगर आपने ब्राउज़र में शुरू किया था, तो उसी टैब पर वापस जाएँ।
+account.pay.nochargemadeturnitonanytime = कोई शुल्क नहीं लगा। इसे अपने जर्नल से कभी भी चालू करने का विकल्प है।
+account.pay.nothingischargeduntil = अगले पेज पर आपके भुगतान करने तक कोई शुल्क नहीं लगता। वह पेज { $slot-1 } चलाता है।
+account.pay.paymentreceived = भुगतान मिल गया
+account.pay.planmonth = { $price } प्रति माह
+account.pay.planyear = { $price } प्रति वर्ष
+account.pay.signinfirst = पहले साइन इन करें
+account.pay.signinwiththeemailyougave = अपनी सदस्यता देखने, उसे रद्द करने या रिफ़ंड पाने के लिए अपनी खरीदारी वाले ईमेल पते से साइन इन करें।
+account.pay.solstonemeisstilloff = solstone.me अब भी बंद है
+account.pay.stilloff = अगर कुछ मिनट बाद भी आपके जर्नल में { $service } बंद दिखे, तो उसे वहीं से फिर चालू करें। आपसे फिर से भुगतान करने को नहीं कहा जाएगा।
+account.pay.stilloffsolstoneme = अगर 10 मिनट बाद भी आपका जर्नल बताए कि solstone.me चालू नहीं है, तो उसे वहीं बंद करके फिर चालू करें। आपसे फिर से भुगतान करने को नहीं कहा जाएगा।
+account.pay.stoppedwaiting = आपके जर्नल ने इंतज़ार करना बंद कर दिया है, इसलिए { $service } अब भी बंद है। इसे अपने जर्नल से फिर चालू करें। आपसे फिर से भुगतान करने को नहीं कहा जाएगा।
+account.pay.theresnothingtopay = solstone.me के लिए कुछ भी भुगतान नहीं करना है। अनुरोध के साथ जर्नल की कोई सामग्री नहीं आती, सिर्फ़ वह जानकारी आती है जिससे अनुरोध की पहचान होती है।
+account.pay.therightemail = सही ईमेल पता
+account.pay.useanemailyoucanopen = अगले पेज पर ऐसा ईमेल पता इस्तेमाल करें जिसे आप खोल सकें, और भुगतान से पहले उसकी स्पेलिंग जाँच लें। अपनी सदस्यता देखने, उसे रद्द करने या रिफ़ंड पाने के लिए उसी से साइन इन करना होता है। कोई भी दूसरा व्यक्ति जो उसे खोल सकता है, वह आपके बिलिंग विवरण देख सकता है और सदस्यता रद्द कर सकता है।
+account.pay.usethisemail = यह ईमेल पता इस्तेमाल करें
+account.pay.werereturningyourpayment = हम आपका भुगतान रिफ़ंड कर रहे हैं
+account.pay.wrongemailfixit = गलत ईमेल पता? इसे ठीक करें
+account.pay.youcanchangethisonce = इसे एक बार बदला जा सकता है।
+account.pay.yougivestripeyouremail = भुगतान करते समय आप जो ईमेल पता डालें, { $slot-1 } वह { $slot-2 } को देता है। आपकी खरीदारी उस ईमेल पते के साइन-इन रिकॉर्ड से जुड़ती है, या पहले से कोई न हो तो नए साइन-इन रिकॉर्ड से। अनुरोध के साथ जर्नल की कोई सामग्री नहीं आती, सिर्फ़ वह जानकारी आती है जिससे अनुरोध की पहचान होती है।
+account.pay.yourallowingitiskept = आपका अनुमति देना दर्ज किया जाता है, और भुगतान होने के बाद उसे उस साइन-इन रिकॉर्ड के साथ रखा जाता है।
+account.pay.yourallowingitisrecorded = आपका अनुमति देना दर्ज किया जाता है।
+account.pay.yourconfirmationgoesto = आपकी पुष्टि { $email } पर भेजी जाएगी।
+account.pay.youremailwasntchanged = आपका ईमेल पता नहीं बदला। फिर कोशिश करें।
+account.pay.yourjournalisalreadycovered = आपके जर्नल पर यह सेवा पहले से लागू है
+account.pay.yourpaymentisbeingconfirmed = आपके भुगतान की पुष्टि हो रही है
+account.pay.yourpurchasegoeswithyouremail = आपकी खरीदारी आपके ईमेल पते से जुड़ती है
+account.pay.yousigninwiththatemail = अपनी सदस्यता देखने, उसे रद्द करने या रिफ़ंड पाने के लिए उसी ईमेल पते से साइन इन करना होता है।
 account.portal.accountreplaced = Let's Encrypt खाता बदला गया
 
 account.portal.active = सक्रिय
@@ -912,6 +971,7 @@ account.portal.lastsignin = पिछली बार साइन इन
 
 account.portal.letsencryptaccount = Let's Encrypt खाता
 
+account.portal.linkedsentence = { $lead } { $link }।
 account.portal.linkyouusedmayhaveexpiredor = आपने जो लिंक इस्तेमाल किया, उसकी समय-सीमा खत्म हो गई हो सकती है या आपकी ईमेल सुरक्षा ने आपके पास पहुँचने से पहले उसे बदल दिया हो सकता है। आपकी सेवाओं पर कोई असर नहीं हुआ।
 
 account.portal.menu = मेनू
@@ -1579,7 +1639,7 @@ account.services.whereyoumanageit = इसे कहाँ प्रबंधि
 
 account.services.year = / वर्ष
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = यह आपकी पसंद है कि एजेंट क्या देख सकता है: पूरा जर्नल या सिर्फ़ आपके चुने हुए पहलू। इस कनेक्शन से आपका एजेंट जर्नल में खोज सकता है और उसे पढ़ सकता है। वह वहाँ अपने नोट भी रख सकता है। वह किसी और चीज़ को जोड़, बदल या मिटा नहीं सकता।
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = यह आपका चुनाव है कि एजेंट क्या देख सकता है: आपका पूरा जर्नल, या सिर्फ़ आपके चुने हुए पहलू। इस कनेक्शन से आपका एजेंट आपके जर्नल में खोज सकता है और उसे पढ़ सकता है, और अपने नोट रख सकता है या ऐसे सुझाव छोड़ सकता है जो आपके स्वीकार करने का इंतज़ार करते हैं। वह किसी और चीज़ को बदल या मिटा नहीं सकता।
 
 account.services.yougetshortheadsuponyour = आपके फ़ोन या लैपटॉप पर एक छोटी सूचना आती है। सामग्री खुद कभी नहीं आती।
 
@@ -2113,6 +2173,7 @@ account.transparency.proofauthenticationchallenge = प्रमाण के �
 
 account.transparency.proofauthenticationhash = प्रमाण के प्रमाणीकरण का हैश
 
+account.transparency.purchaseswithoutsignin = बिना साइन इन किए की गई हर खरीदारी का अस्थायी रिकॉर्ड, जो अधिकतम 2 दिन तक रखा जाता है
 account.transparency.reason = वजह
 
 account.transparency.reference = संदर्भ

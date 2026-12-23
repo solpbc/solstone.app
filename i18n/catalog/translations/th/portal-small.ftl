@@ -552,6 +552,8 @@ account.enable.encryptedbackupisoff = ปิดข้อมูลสำรอง
 
 account.enable.gobackyourjournalcheckthatit = กลับไปที่ journal ของคุณเพื่อตรวจว่าเปิดแล้ว หาก journal ยังรออยู่ ระบบจะรับสถานะนี้ภายในไม่กี่วินาที
 
+account.enable.howitshandled = จัดการข้อมูลอย่างไร
+account.enable.ifthecheckfails = หากตรวจสอบไม่ผ่าน
 account.enable.ifyougotherefromyourjournal = หากมาที่นี่จาก journal ให้ลองอีกครั้งจากที่นั่น หากไม่ได้มาจาก journal ให้ปิดแท็บนี้ได้
 
 account.enable.ifyouhavemorethanoneway = ถ้าคุณลงชื่อเข้าใช้ได้หลายวิธี ให้ลงชื่อออกแล้วลงชื่อเข้าใช้อีกครั้งด้วยวิธีที่ใช้ตอนตั้งค่าข้อมูลสำรองที่เข้ารหัส
@@ -562,11 +564,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = หาก journal หย
 
 account.enable.iunderstandwhatthissendsandthat = ฉันเข้าใจว่าระบบนี้ส่งอะไร และ journal ของฉันตรวจสอบบริการก่อนส่ง
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = หากต้องการย้ายการสมัครสมาชิกไปยัง journal อื่น ให้ยกเลิกการผูก journal ปัจจุบันในหน้า confidential processing แล้วเปิดบริการอีกครั้งจาก journal ที่ต้องการ หากต้องการใช้ทั้งสอง ให้ใช้ข้อมูลการลงชื่อเข้าใช้อื่นและสมัครสมาชิกสำหรับ journal ที่สองที่นั่น
+account.enable.moveyoursubscriptionthisjournalreleaseother = หากต้องการย้ายการสมัครสมาชิกไปยัง journal อื่น ให้ยกเลิกการผูก journal ที่การสมัครสมาชิกครอบคลุมอยู่ตอนนี้ในหน้า confidential processing แล้วเปิดอีกครั้งจาก journal ที่ต้องการ หากต้องการใช้ทั้งสอง journal ให้ใช้ข้อมูลการลงชื่อเข้าใช้อื่นและสมัครสมาชิกสำหรับ journal ที่สองที่นั่น
 
+account.enable.nojournalcontentcomeswithit = ไม่มีเนื้อหาจาก journal ติดมากับคำขอนี้ มีเพียงข้อมูลที่ใช้ระบุตัวคำขอเท่านั้น
 account.enable.nothingisselectedyet = ยังไม่ได้เลือกอะไร
 
-account.enable.onesubscriptioncoversonejournalandyours = การสมัครสมาชิก 1 รายการครอบคลุม journal 1 รายการ ของคุณครอบคลุม journal อื่นแล้ว จึงยังไม่ได้เปิดบริการที่นี่
+account.enable.nothingissentincludingrecordingswaiting = จะไม่มีการส่งข้อมูลใด ๆ รวมถึงไฟล์เสียงที่รอถอดเสียง และแอป solstone จะแจ้งเหตุผลให้คุณทราบ
+account.enable.onesubscriptioncoversonejournalandyours = การสมัครสมาชิก 1 รายการครอบคลุม journal ได้ 1 รายการ และการสมัครสมาชิกของคุณครอบคลุม journal อื่นอยู่แล้ว จึงไม่มีการเปิดบริการสำหรับ journal ที่คุณมาจาก
 
 account.enable.onlyonejournalattimecanback = การอนุญาตที่นี่ให้คุณใช้คีย์กู้คืนเพื่อดูจุดกู้คืนโดยไม่เปลี่ยนข้อมูลสำรอง journal อื่นยังสำรองข้อมูลไปยังสำเนานั้นได้จนกว่า journal ที่กู้คืนจะกู้คืนเสร็จและรับช่วงการสำรองข้อมูล
 
@@ -590,18 +594,21 @@ account.enable.restoreupdateheading = ต้องอัปเดต journal ข
 
 account.enable.restoreupdatelink = ดาวน์โหลด solstone รุ่นล่าสุด
 
+account.enable.restoringtakestwothings = { $slot-1 } ไม่เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้ 2 อย่าง คือ คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ
 account.enable.scoutapprovalrequired = ต้องได้รับอนุมัติเป็น scout
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout คือโครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติเปิด confidential processing ฟรีจาก journal ได้ และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
 
 account.enable.seeyoursubscription = ดูการสมัครสมาชิกของคุณ
 
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } อนุมัติคำขอนี้ได้เพราะคำขอผูกกับข้อมูลการลงชื่อเข้าใช้ของคุณ ระบบบันทึกการอนุญาตของคุณไว้
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ลบสำเนาที่เข้ารหัสแล้ว
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } ไม่ได้เก็บสำเนาที่เข้ารหัสไว้ภายใต้ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ยังเก็บสำเนาที่เข้ารหัสไว้ให้คุณ ต้องเปิดข้อมูลสำรองที่เข้ารหัสจึงจะกู้คืนได้ { $slot-2 } จะลบสำเนานั้นเมื่อครบ 30 วันหลังสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง หากคุณไม่เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง เมื่อเปิดแล้ว ให้กลับไปที่ journal และเริ่มกู้คืนอีกครั้ง คุณจะต้องป้อนคีย์กู้คืนอีกครั้ง
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } เก็บสำเนา journal ของคุณที่เข้ารหัสบนอุปกรณ์ก่อนออกจากอุปกรณ์ จึงมีเพียงคุณเท่านั้นที่อ่านได้ หากทำคีย์กู้คืนหาย จะไม่มีใครกู้คืนข้อมูลสำรองของคุณได้ แม้แต่ { $slot-2 }
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว { $slot-2 } เก็บสำเนาที่เข้ารหัสไว้ให้คุณมากกว่า 1 ชุด เลือกชุดที่จะกู้คืน
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } ได้รับคำขอกู้คืน journal ของคุณแล้ว นี่คือสำเนาที่เข้ารหัสที่ { $slot-2 } เก็บไว้ให้คุณ:
@@ -612,6 +619,8 @@ account.enable.somethingdidntlookrightwiththat = ดูเหมือนว่�
 
 account.enable.subscriptionisneeded = ต้องสมัครสมาชิก
 
+account.enable.thetextandimagesandyouraudiorecordings = ข้อความและรูปภาพที่ส่งไปยังโมเดลที่ { $slot-1 } รัน และไฟล์เสียงของคุณสำหรับถอดเสียงขณะที่สวิตช์เสียงเปิดอยู่ (เปิดเป็นค่าเริ่มต้น ปิดได้) หากคุณเปิดเสียงของอุปกรณ์อีกครั้ง ไฟล์เสียงของอุปกรณ์นั้นก็จะส่งไปด้วยตั้งแต่วันนั้น ไม่มีการเก็บเนื้อหา ไม่มีคนตรวจทาน และไม่มีการนำไปฝึกโมเดล
+account.enable.throughthisconnectionyouragentcan = ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณ เก็บโน้ตของตัวเอง หรือฝากข้อเสนอแนะที่รอให้คุณยอมรับได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
 account.enable.turnencryptedbackupbackon = เปิดข้อมูลสำรองที่เข้ารหัสอีกครั้ง
 
 account.enable.turnonconfidentialprocessing = เปิด confidential processing
@@ -622,12 +631,19 @@ account.enable.turnonprivatenetwork = เปิดเครือข่ายส
 
 account.enable.turnonsolstoneme = เปิด { $slot-1 }
 
+account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย จะไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้ โดยประมวลผลบนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
 account.enable.whatanagentgets = ข้อมูลที่เอเจนต์ได้รับ
 
+account.enable.whatitcanandcantdo = สิ่งที่เอเจนต์ทำได้และทำไม่ได้
 account.enable.whatitdoesforyourjournal = บริการนี้ช่วย journal ของคุณอย่างไร
 
 account.enable.whatleavesyourdevice = ข้อมูลที่ออกจากอุปกรณ์ของคุณ
 
+account.enable.whatrestoringtakes = การกู้คืนต้องใช้อะไรบ้าง
+account.enable.whatsrecorded = สิ่งที่บันทึกไว้
+account.enable.youchoosewhatitmaysee = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก
+account.enable.yourjournalchecksthenonlysends = journal ของคุณตรวจสอบบริการอีกฝั่งก่อนส่งข้อมูลใด ๆ และส่งเมื่อตรวจสอบผ่านแล้วเท่านั้น
+account.enable.yourjournalgetsanaddressandwhatwesee = journal ของคุณจะได้ที่อยู่บนอินเทอร์เน็ต คำขอของเอเจนต์จะส่งไปหา journal แบบเข้ารหัสและเปิดอ่านได้บน journal เท่านั้น { $slot-1 } ดำเนินการรีเลย์ตัวกลางและอ่านข้อมูลที่ส่งผ่านไม่ได้ { $slot-2 } เห็นที่อยู่เครือข่ายที่ journal และเอเจนต์ใช้เชื่อมต่อเข้ามา เห็นว่ามีการเชื่อมต่อกัน เวลาที่เชื่อมต่อ และปริมาณข้อมูลที่ส่งผ่าน ส่วนที่เหลืออยู่ใน
 account.enable.yourjournalmustverifybeforeitsends = journal ของคุณต้องตรวจสอบก่อนส่ง
 
 account.enable.yoursubscriptioncoversanotherjournal = การสมัครสมาชิกของคุณครอบคลุม journal อื่น
@@ -790,6 +806,49 @@ account.passkeys.toomanyattemptstryagainlater = ลองหลายครั�
 
 account.passkeys.yoursignin = ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
+account.pay.allowandgotopayment = อนุญาตและไปหน้าชำระเงิน
+account.pay.alreadyhaveasignin = หากต้องการลองอีกครั้ง ให้เริ่มจาก journal ของคุณและตรวจสอบอีเมลที่พิมพ์ หากมีข้อมูลการลงชื่อเข้าใช้อยู่แล้ว ให้เลือก "ลงชื่อเข้าใช้ก่อน"
+account.pay.alreadyhavesolstoneme = มี solstone.me อยู่แล้วใช่ไหม?
+account.pay.anemailsayswhy = อีเมลที่ส่งไปยัง { $email } จะแจ้งเหตุผลให้ทราบ
+account.pay.ayear = { $price } ต่อปี รวมภาษีแล้ว
+account.pay.ayearoramonth = { $year } ต่อปี หรือ { $month } ต่อเดือน รวมภาษีแล้ว
+account.pay.backtoyourjournal = กลับไปที่ journal ของคุณ
+account.pay.chooseaplan = เลือกแผน
+account.pay.confirming = { $slot-1 } กำลังรอการยืนยันจาก { $slot-2 } คุณกลับไปที่ journal ของคุณได้ตอนนี้ หาก journal ยังแสดงว่า { $service } ปิดอยู่หลังจากยืนยันการชำระเงินแล้ว ให้เปิดอีกครั้งจากที่นั่น ระบบจะไม่ขอให้คุณชำระเงินอีกครั้ง
+account.pay.confirmingsolstoneme = { $slot-1 } กำลังรอการยืนยันจาก { $slot-2 } คุณกลับไปที่ journal ของคุณได้ตอนนี้ solstone.me จะเปิดจนเสร็จที่นั่นหลังยืนยันการชำระเงินแล้ว
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } ยกเลิกการซื้อนั้นและกำลังคืนเงินเต็มจำนวนตามวิธีที่คุณชำระเงิน
+account.pay.emailchanged = เปลี่ยนอีเมลแล้ว
+account.pay.enteranemailaddresslike = ป้อนที่อยู่อีเมล เช่น you@example.com
+account.pay.finishes = กลับไปที่ journal ของคุณ { $service } จะเปิดจนเสร็จเองที่นั่น โดยปกติใช้เวลาไม่เกิน 1 นาที
+account.pay.finishessolstoneme = กลับไปที่ journal ของคุณ solstone.me จะเปิดจนเสร็จเองที่นั่น อาจใช้เวลาประมาณ 5 นาที
+account.pay.ifyoustartedinabrowser = หากคุณเริ่มจากเบราว์เซอร์ ให้กลับไปที่แท็บนั้น
+account.pay.nochargemadeturnitonanytime = ไม่มีการเรียกเก็บเงิน คุณเปิดบริการนี้จาก journal ของคุณได้ทุกเมื่อ
+account.pay.nothingischargeduntil = จะไม่มีการเรียกเก็บเงินจนกว่าคุณจะชำระเงินในหน้าถัดไป ซึ่งดำเนินการโดย { $slot-1 }
+account.pay.paymentreceived = ได้รับเงินแล้ว
+account.pay.planmonth = { $price } ต่อเดือน
+account.pay.planyear = { $price } ต่อปี
+account.pay.signinfirst = ลงชื่อเข้าใช้ก่อน
+account.pay.signinwiththeemailyougave = หากต้องการดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน ให้ลงชื่อเข้าใช้ด้วยอีเมลที่ใช้ในการซื้อของคุณ
+account.pay.solstonemeisstilloff = solstone.me ยังปิดอยู่
+account.pay.stilloff = หากผ่านไปไม่กี่นาทีแล้ว journal ของคุณยังแสดงว่า { $service } ปิดอยู่ ให้เปิดอีกครั้งจากที่นั่น ระบบจะไม่ขอให้คุณชำระเงินอีกครั้ง
+account.pay.stilloffsolstoneme = หากผ่านไป 10 นาทีแล้ว journal ของคุณยังแจ้งว่า solstone.me ยังไม่ได้เปิด ให้ปิดแล้วเปิดอีกครั้งที่นั่น ระบบจะไม่ขอให้คุณชำระเงินอีกครั้ง
+account.pay.stoppedwaiting = journal ของคุณหยุดรอแล้ว { $service } จึงยังปิดอยู่ ให้เปิดอีกครั้งจาก journal ระบบจะไม่ขอให้คุณชำระเงินอีกครั้ง
+account.pay.theresnothingtopay = ไม่ต้องชำระเงินสำหรับ solstone.me ไม่มีเนื้อหาจาก journal ติดมากับคำขอนี้ มีเพียงข้อมูลที่ใช้ระบุตัวคำขอเท่านั้น
+account.pay.therightemail = อีเมลที่ถูกต้อง
+account.pay.useanemailyoucanopen = ในหน้าถัดไป ให้ใช้อีเมลที่คุณเปิดอ่านได้ และตรวจสอบการสะกดก่อนชำระเงิน คุณใช้อีเมลนี้ลงชื่อเข้าใช้เพื่อดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน คนอื่นที่เปิดอีเมลนี้ได้จะเห็นรายละเอียดการเรียกเก็บเงินของคุณและยกเลิกได้
+account.pay.usethisemail = ใช้อีเมลนี้
+account.pay.werereturningyourpayment = เรากำลังคืนเงินให้คุณ
+account.pay.wrongemailfixit = อีเมลผิดไหม? แก้ไข
+account.pay.youcanchangethisonce = คุณเปลี่ยนอีเมลได้ 1 ครั้ง
+account.pay.yougivestripeyouremail = { $slot-1 } ส่งอีเมลที่คุณป้อนตอนชำระเงินให้ { $slot-2 } การซื้อของคุณจะผูกกับข้อมูลการลงชื่อเข้าใช้ของอีเมลนั้น หรือจะสร้างข้อมูลการลงชื่อเข้าใช้ใหม่หากยังไม่มี ไม่มีเนื้อหาจาก journal ติดมากับคำขอนี้ มีเพียงข้อมูลที่ใช้ระบุตัวคำขอเท่านั้น
+account.pay.yourallowingitiskept = ระบบบันทึกการอนุญาตของคุณไว้ และเก็บไว้กับข้อมูลการลงชื่อเข้าใช้นั้นเมื่อคุณชำระเงินแล้ว
+account.pay.yourallowingitisrecorded = ระบบบันทึกการอนุญาตของคุณไว้
+account.pay.yourconfirmationgoesto = อีเมลยืนยันจะส่งไปที่ { $email }
+account.pay.youremailwasntchanged = เปลี่ยนอีเมลไม่สำเร็จ ลองอีกครั้ง
+account.pay.yourjournalisalreadycovered = journal ของคุณมีบริการนี้อยู่แล้ว
+account.pay.yourpaymentisbeingconfirmed = กำลังยืนยันการชำระเงินของคุณ
+account.pay.yourpurchasegoeswithyouremail = การซื้อจะผูกกับอีเมลของคุณ
+account.pay.yousigninwiththatemail = คุณใช้อีเมลนั้นลงชื่อเข้าใช้เพื่อดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน
 account.portal.accountreplaced = เปลี่ยนบัญชี Let's Encrypt แล้ว
 
 account.portal.active = ใช้งานอยู่
@@ -908,6 +967,7 @@ account.portal.lastsignin = ลงชื่อเข้าใช้ล่าส�
 
 account.portal.letsencryptaccount = บัญชี Let's Encrypt
 
+account.portal.linkedsentence = { $lead } { $link }
 account.portal.linkyouusedmayhaveexpiredor = ลิงก์อาจหมดอายุ หรือระบบรักษาความปลอดภัยของอีเมลอาจเปลี่ยนลิงก์ระหว่างส่ง บริการของคุณยังไม่มีการเปลี่ยนแปลง
 
 account.portal.menu = เมนู
@@ -1574,7 +1634,7 @@ account.services.whereyoumanageit = จัดการได้ที่ไห�
 
 account.services.year = ต่อปี
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก เมื่อเชื่อมต่อแล้ว เอเจนต์ค้นหาและอ่าน journal ของคุณได้ และเก็บบันทึกของตัวเองไว้ที่นั่นได้ เอเจนต์เพิ่ม เปลี่ยน หรือลบสิ่งอื่นไม่ได้
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = คุณเลือกข้อมูลที่เอเจนต์เข้าถึงได้ ทั้ง journal หรือเฉพาะ facet ที่คุณเลือก ผ่านการเชื่อมต่อนี้ เอเจนต์ของคุณค้นหาและอ่าน journal ของคุณ เก็บโน้ตของตัวเอง หรือฝากข้อเสนอแนะที่รอให้คุณยอมรับได้ เอเจนต์เปลี่ยนหรือลบสิ่งอื่นไม่ได้
 
 account.services.yougetshortheadsuponyour = คุณได้รับการแจ้งเตือนสั้น ๆ บนโทรศัพท์หรือแล็ปท็อป โดยไม่ได้รับเนื้อหาจริง
 
@@ -2108,6 +2168,7 @@ account.transparency.proofauthenticationchallenge = คำขอยืนยั�
 
 account.transparency.proofauthenticationhash = ค่าแฮชยืนยันตัวตนสำหรับหลักฐาน
 
+account.transparency.purchaseswithoutsignin = รายการข้อมูลชั่วคราวของแต่ละการซื้อที่ทำโดยไม่ได้ลงชื่อเข้าใช้ เก็บไว้ไม่เกิน 2 วัน
 account.transparency.reason = เหตุผล
 
 account.transparency.reference = เลขอ้างอิง
