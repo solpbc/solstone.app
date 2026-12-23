@@ -400,10 +400,10 @@ function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '
       ${keyFactsBody(rows, service, { onServicePage: false })}
     </section>
     ${startNowField()}
+    ${signedOut ? `<p class="under-btn" data-email-note>${htmlText('account.pay.useanemailyoucanopen')}</p>` : ''}
     <button class="btn primary block" name="action" value="pay" type="submit">${htmlText('account.pay.allowandgotopayment')}</button>
     <button class="btn secondary block" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
-    <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>${signedOut ? `
-    <p class="disclosure">${htmlText('account.pay.useanemailyoucanopen')}</p>` : ''}
+    <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>
   </div>`;
 }
 

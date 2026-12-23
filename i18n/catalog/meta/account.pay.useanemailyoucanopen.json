@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: turnOnPayment for someone not signed in, under the button that goes to payment.",
+  "context": "html.js: turnOnPayment for someone not signed in, above the button that goes to payment. The email is typed on the next page.",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 291,
-  "source_revision": "c1330b746f0c546a5813e574574fd3c2460118c621d8665801059e6eb680d2af",
+  "max_length": 615,
+  "source_revision": "f333d228a612b6e584d88887678da048c94a09d8abd68a273f250e281788a5d8",
   "risk": "payment",
   "auto_merge": false
 }
