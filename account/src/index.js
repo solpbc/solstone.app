@@ -1358,11 +1358,6 @@ export default {
     return english(async () => {
       if (event.cron === DELETION_CRON) {
         try {
-          await sweepGuestPurchases(env);
-        } catch (error) {
-          console.error(JSON.stringify({ event: 'guest_purchase_sweep_failed', error_type: error?.name || 'Error' }));
-        }
-        try {
           await runAccountDeletionCoordinator(env);
           await runSpbEraseJobs(env, ctx);
           await runWithdrawalRecovery(env, ctx);
@@ -1370,7 +1365,13 @@ export default {
           await runSolstoneMeOrphanDnsSweep(env);
         } finally {
           // A retained repository has its own deadline, independent of the
-          // old account's billing, DNS or service-purge reconciliation.
+          // old account's billing, DNS or service-purge reconciliation. So do
+          // the records of purchases made without signing in.
+          try {
+            await sweepGuestPurchases(env);
+          } catch (error) {
+            console.error(JSON.stringify({ event: 'guest_purchase_sweep_failed', error_type: error?.name || 'Error' }));
+          }
           await sweepClosureBackups(env);
         }
       } else if (event.cron === SWEEP_CRON) {
