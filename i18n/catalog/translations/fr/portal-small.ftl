@@ -522,7 +522,7 @@ account.emails.email = adresse e-mail
 
 account.emails.emailaddresses = adresses e-mail
 
-account.emails.enteritbelow = { $slot-1 } saisis-le ci-dessous.
+account.emails.enteritbelow.v2 = . saisis-le ci-dessous.
 
 account.emails.n6digitcode = code à 6 chiffres
 
@@ -1142,7 +1142,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = nous ne détenon
 
 account.portal.whatleavesyourdevice = ce qui quitte ton appareil
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } ce que { $slot-2 } conserve est décrit dans la
+account.portal.whatsolpbckeepsisinthe.v2 = . ce que { $slot-1 } conserve est décrit dans la
 
 account.portal.whatsolpbckeepsisinthe2 = ce que { $slot-1 } conserve est décrit dans la
 
@@ -1472,8 +1472,6 @@ account.services.off = désactivé
 
 account.services.offuntilyouturnitonturn = le service reste désactivé jusqu’à ce que tu l’actives. désactive-le à tout moment depuis ton journal. rien ne reste sur place, puisque le service ne conserve rien.
 
-account.services.on = le
-
 account.services.on2 = activé
 
 account.services.onhardwaresolpbcruns = sur du matériel exploité par { $slot-1 }
@@ -1554,8 +1552,6 @@ account.services.setuppasskeyfornexttime = configurer une clé d’accès pour l
 
 account.services.signinenable = se connecter pour activer
 
-account.services.solpbcdeletedthatcopy = , { $slot-1 } a supprimé cette copie.
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserve une copie chiffrée de ton journal pour toi. elle est chiffrée sur ton appareil avant d’en partir. personne d’autre que toi ne peut donc la lire.
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } exploite un relais qui ne peut pas lire le trafic, pour que tes appareils restent accessibles quand ils sont en veille ou hors de chez toi.
@@ -1584,7 +1580,7 @@ account.services.textandimagesthatgomodelfor = le texte et les images envoyés �
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = le relais laisse passer des octets chiffrés qu’il ne peut pas lire. { $slot-1 } l’exploite, mais
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } il n’y a aucune clé à révéler, par conception et non par promesse.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . il n’y a aucune clé à révéler, par conception et non par promesse.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = voici les services facultatifs que { $slot-1 } exploite pour toi. actives-en un quand il t’aide et désactive-le quand tu veux. tu n’as besoin d’aucun d’eux pour utiliser solstone.
 
@@ -1750,7 +1746,7 @@ account.signin.howyougetintothispagemanage = le moyen d’accéder à cette page
 
 account.signin.howyousigninaddmorethan = les clés d’accès te permettent de te connecter. ajoute-en plusieurs pour en garder une en réserve ou en utiliser une sur un autre appareil.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } il expire 10 minutes après l’envoi.
+account.signin.itexpires10minutesafterwesentit.v2 = . il expire 10 minutes après l’envoi.
 
 account.signin.makeprimary = définir comme adresse principale
 
@@ -1866,7 +1862,7 @@ account.support.reply = répondre
 
 account.support.replycouldnotbeconfirmedfileswere = impossible de confirmer la réponse. les fichiers n’ont pas été envoyés.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } répondre ou choisir "j’ai encore besoin d’aide" annule ceci.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . répondre ou choisir "j’ai encore besoin d’aide" annule ceci.
 
 account.support.request2 = demande #
 
@@ -1958,7 +1954,7 @@ account.support.whatsgoingon = que se passe-t-il ?
 
 account.support.whichproduct = quel produit ?
 
-account.support.youcanfollowitrighthere = { $slot-1 } tu peux la suivre ici même.
+account.support.youcanfollowitrighthere.v2 = . tu peux la suivre ici même.
 
 account.support.yourservices2 = tes services
 

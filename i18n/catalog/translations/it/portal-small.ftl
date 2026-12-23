@@ -264,7 +264,7 @@ account.emails.email = email
 
 account.emails.emailaddresses = indirizzi email
 
-account.emails.enteritbelow = { $slot-1 } inseriscilo sotto.
+account.emails.enteritbelow.v2 = . inseriscilo sotto.
 
 account.emails.n6digitcode = codice a 6 cifre
 
@@ -878,7 +878,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = non conserviamo 
 
 account.portal.whatleavesyourdevice = che cosa esce dal tuo dispositivo
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } cosa conserva { $slot-2 } è indicato nella
+account.portal.whatsolpbckeepsisinthe.v2 = . cosa conserva { $slot-1 } è indicato nella
 
 account.portal.whatsolpbckeepsisinthe2 = cosa conserva { $slot-1 } è indicato nella
 
@@ -1128,8 +1128,6 @@ account.services.off = disattivo
 
 account.services.offuntilyouturnitonturn = resta disattivo finché non lo attivi. puoi disattivarlo dal diario quando vuoi. non rimane niente in sospeso perché non è stato conservato niente.
 
-account.services.on = attivo
-
 account.services.on2 = attivo
 
 account.services.onhardwaresolpbcruns = su hardware gestito da { $slot-1 }
@@ -1210,8 +1208,6 @@ account.services.setuppasskeyfornexttime = configura una passkey per la prossima
 
 account.services.signinenable = accedi per attivare
 
-account.services.solpbcdeletedthatcopy = , { $slot-1 } ha eliminato quella copia.
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva per te una copia cifrata del tuo diario. è cifrata sul tuo dispositivo prima che esca, così solo tu puoi leggerla.
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } gestisce un relay cieco, così puoi raggiungere i tuoi dispositivi anche quando sono in sospensione o fuori casa.
@@ -1240,7 +1236,7 @@ account.services.textandimagesthatgomodelfor = il testo e le immagini che vanno 
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = il relay fa passare byte cifrati che non può leggere. { $slot-1 } lo gestisce ma
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } la chiave da rivelare non c'è: è così che funziona il sistema, a prescindere da qualsiasi promessa.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . la chiave da rivelare non c'è: è così che funziona il sistema, a prescindere da qualsiasi promessa.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = questi sono i servizi opzionali che { $slot-1 } gestisce per te. attiva quello che ti serve e disattivalo quando vuoi. per usare solstone non ne serve nessuno.
 
@@ -1406,7 +1402,7 @@ account.signin.howyougetintothispagemanage = qui accedi per gestire i tuoi servi
 
 account.signin.howyousigninaddmorethan = come accedi. aggiungi più di una passkey per averne una di riserva o per usarla su un secondo dispositivo.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } scade 10 minuti dopo che l'abbiamo inviato.
+account.signin.itexpires10minutesafterwesentit.v2 = . scade 10 minuti dopo che l'abbiamo inviato.
 
 account.signin.makeprimary = rendi principale
 
@@ -1522,7 +1518,7 @@ account.support.reply = rispondi
 
 account.support.replycouldnotbeconfirmedfileswere = non è stato possibile confermare la risposta. i file non sono stati inviati.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } rispondere o scegliere "mi serve ancora aiuto" annulla questo.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . rispondere o scegliere "mi serve ancora aiuto" annulla questo.
 
 account.support.request2 = richiesta #
 
@@ -1614,7 +1610,7 @@ account.support.whatsgoingon = che cosa succede?
 
 account.support.whichproduct = quale prodotto?
 
-account.support.youcanfollowitrighthere = { $slot-1 } puoi seguirla proprio qui.
+account.support.youcanfollowitrighthere.v2 = . puoi seguirla proprio qui.
 
 account.support.yourservices2 = i tuoi servizi
 
@@ -2049,7 +2045,7 @@ account.backuperase.beattimingbody = i nuovi backup e ripristini per quel diario
 
 account.backuperase.beattimingtitle = come si conclude la rimozione
 
-account.backuperase.billingstillonpaidnoneleft = il tuo abbonamento al backup cifrato è ancora attivo. se non pensi di fare il backup di un diario, puoi disdirlo scegliendo "disdici i contratti qui" nella pagina del backup cifrato.
+account.backuperase.billingstillonpaidnoneleft = il tuo abbonamento al backup cifrato è ancora attivo. se non pensi di fare il backup di un diario, puoi disdirlo scegliendo "cancel contracts here" nella pagina del backup cifrato.
 
 account.backuperase.billingstillonpaidothersleft = gli altri backup cifrati e l'abbonamento al backup cifrato restano attivi.
 

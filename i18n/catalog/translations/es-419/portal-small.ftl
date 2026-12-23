@@ -264,7 +264,7 @@ account.emails.email = correo
 
 account.emails.emailaddresses = correos electrónicos
 
-account.emails.enteritbelow = { $slot-1 } ingrésalo abajo.
+account.emails.enteritbelow.v2 = . ingrésalo abajo.
 
 account.emails.n6digitcode = código de 6 dígitos
 
@@ -876,7 +876,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos 
 
 account.portal.whatleavesyourdevice = lo que sale de tu dispositivo
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } lo que { $slot-2 } guarda se indica en el documento
+account.portal.whatsolpbckeepsisinthe.v2 = . lo que { $slot-1 } guarda se indica en el documento
 
 account.portal.whatsolpbckeepsisinthe2 = lo que { $slot-1 } guarda se indica en el documento
 
@@ -1138,8 +1138,6 @@ account.services.off = desactivado
 
 account.services.offuntilyouturnitonturn = está desactivado hasta que lo actives. puedes desactivarlo desde el diario en cualquier momento. no queda nada pendiente porque no se conservó nada.
 
-account.services.on = activado
-
 account.services.on2 = activado
 
 account.services.onhardwaresolpbcruns = en hardware que { $slot-1 } opera
@@ -1220,8 +1218,6 @@ account.services.setuppasskeyfornexttime = configurar una llave de acceso para l
 
 account.services.signinenable = iniciar sesión para activar
 
-account.services.solpbcdeletedthatcopy = , { $slot-1 } eliminó esa copia.
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva una copia cifrada de tu diario para ti. se cifra en tu dispositivo antes de salir, así que solo tú puedes leerla.
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } opera un servidor de retransmisión ciego para que puedas conectarte con tus dispositivos aunque estén en reposo o fuera de casa.
@@ -1250,7 +1246,7 @@ account.services.textandimagesthatgomodelfor = el texto y las imágenes que van 
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = el servidor de retransmisión deja pasar bytes cifrados que no puede leer. { $slot-1 } lo opera, pero
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } no hay clave que revelar, por diseño, no por promesa.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . no hay clave que revelar, por diseño, no por promesa.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas son las partes opcionales que { $slot-1 } opera para ti. activa la que te sirva y desactívala cuando quieras. ninguna es necesaria para usar solstone.
 
@@ -1414,7 +1410,7 @@ account.signin.howyougetintothispagemanage = así entras a esta página para ges
 
 account.signin.howyousigninaddmorethan = así inicias sesión. agrega más de una llave de acceso para tener una de respaldo o usarla en otro dispositivo.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } vence 10 minutos después de que lo enviamos.
+account.signin.itexpires10minutesafterwesentit.v2 = . vence 10 minutos después de que lo enviamos.
 
 account.signin.makeprimary = hacer principal
 
@@ -1530,7 +1526,7 @@ account.support.reply = responder
 
 account.support.replycouldnotbeconfirmedfileswere = no se pudo confirmar la respuesta. los archivos no se enviaron.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder o elegir "todavía necesito ayuda" cancela esto.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . responder o elegir "todavía necesito ayuda" cancela esto.
 
 account.support.request2 = solicitud #
 
@@ -1622,7 +1618,7 @@ account.support.whatsgoingon = ¿qué está pasando?
 
 account.support.whichproduct = ¿qué producto?
 
-account.support.youcanfollowitrighthere = { $slot-1 } puedes seguirla justo aquí.
+account.support.youcanfollowitrighthere.v2 = . puedes seguirla justo aquí.
 
 account.support.yourservices2 = tus servicios
 

@@ -518,7 +518,7 @@ account.emails.email = အီးမေးလ်လိပ်စာ
 
 account.emails.emailaddresses = အီးမေးလ်လိပ်စာများ
 
-account.emails.enteritbelow = { $slot-1 } အောက်တွင် ထည့်ပါ။
+account.emails.enteritbelow.v2 = ။ အောက်တွင် ထည့်ပါ။
 
 account.emails.n6digitcode = ဂဏန်း 6 လုံးပါ ကုဒ်
 
@@ -1132,7 +1132,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = ဖတ်၍ရ�
 
 account.portal.whatleavesyourdevice = စက်မှ မည်သည့်အရာ ထွက်သွားသနည်း
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 
@@ -1462,8 +1462,6 @@ account.services.off = ပိတ်ထားသည်
 
 account.services.offuntilyouturnitonturn = ဖွင့်မှသာ အသက်ဝင်သည်။ ဂျာနယ်ထဲမှ အချိန်မရွေး ပိတ်နိုင်သည်။ မည်သည့်အရာမျှ ကျန်မနေပါ၊ မည်သည့်အရာကိုမျှ မသိမ်းထားသောကြောင့် ဖြစ်သည်။
 
-account.services.on = ဖွင့်ထားသည်
-
 account.services.on2 = ဖွင့်ထားသည်
 
 account.services.onhardwaresolpbcruns = { $slot-1 } လည်ပတ်ပေးသည့် ဟာ့ဒ်ဝဲပေါ်မှာ
@@ -1544,8 +1542,6 @@ account.services.setuppasskeyfornexttime = နောက်တစ်ကြိမ�
 
 account.services.signinenable = ဖွင့်သုံးရန် လက်မှတ်ထိုးဝင်
 
-account.services.solpbcdeletedthatcopy = , ထိုမိတ္တူကို { $slot-1 } က ဖျက်ပြီးပါပြီ။
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } က ဂျာနယ်၏ ကုဒ်ဝှက်မိတ္တူတစ်ခုကို သိမ်းပေးသည်။ စက်မှ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။
 
 account.services.solpbcrunsblindrelaysoyour = စက်များ အိပ်နေချိန် သို့မဟုတ် အိမ်အပြင် ရောက်နေချိန်တွင်ပါ ဆက်ချိတ်ဆက်နိုင်ရန် { $slot-1 } က ဖြတ်သန်းသည့် ဒေတာကို ဖတ်မရသော ရီလေးကို လည်ပတ်ပေးသည်။
@@ -1574,7 +1570,7 @@ account.services.textandimagesthatgomodelfor = မော်ဒယ်သို့
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = ရီလေးက ၎င်းမဖတ်နိုင်သည့် ကုဒ်ဝှက်ဘိုက်များကို ဖြတ်သန်းပို့သည်။ { $slot-1 } က ၎င်းကို လည်ပတ်ပေးသော်လည်း
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ကတိပေးထားရုံ မဟုတ်ပါ။ ဖွဲ့စည်းပုံအရ ဖော်ပြပေးနိုင်သည့် ကီး မရှိပါ။
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = ။ ကတိပေးထားရုံ မဟုတ်ပါ။ ဖွဲ့စည်းပုံအရ ဖော်ပြပေးနိုင်သည့် ကီး မရှိပါ။
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = { $slot-1 } လည်ပတ်ပေးသည့် ရွေးချယ်နိုင်သော အစိတ်အပိုင်းများ ဖြစ်သည်။ လိုအပ်လျှင် ဖွင့်ပါ၊ အချိန်မရွေး ပိတ်နိုင်သည်။ solstone သုံးရန် ဤထဲရှိ မည်သည့်အရာမျှ မလိုအပ်ပါ။
 
@@ -1740,7 +1736,7 @@ account.signin.howyougetintothispagemanage = ဝန်ဆောင်မှု�
 
 account.signin.howyousigninaddmorethan = လက်မှတ်ထိုးဝင်ပုံ။ အရန်အဖြစ် သို့မဟုတ် ဒုတိယစက်အတွက် တစ်ခုထက်ပိုပြီး ထည့်နိုင်သည်။
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } ပို့လိုက်သည့်အချိန်မှ 10 မိနစ်အကြာ သက်တမ်းကုန်မည်။
+account.signin.itexpires10minutesafterwesentit.v2 = ။ ပို့လိုက်သည့်အချိန်မှ 10 မိနစ်အကြာ သက်တမ်းကုန်မည်။
 
 account.signin.makeprimary = အဓိကအဖြစ် သတ်မှတ်
 
@@ -1856,7 +1852,7 @@ account.support.reply = အကြောင်းပြန်
 
 account.support.replycouldnotbeconfirmedfileswere = အကြောင်းပြန်စာကို အတည်မပြုနိုင်ပါ။ ဖိုင်များကို မပို့ခဲ့ပါ။
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤအရာကို ပယ်ဖျက်မည်။
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = ။ အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤအရာကို ပယ်ဖျက်မည်။
 
 account.support.request2 = တောင်းဆိုချက် #
 
@@ -1948,7 +1944,7 @@ account.support.whatsgoingon = မည်သည့်အရာ ဖြစ်နေ
 
 account.support.whichproduct = မည်သည့်ထုတ်ကုန်နည်း။
 
-account.support.youcanfollowitrighthere = { $slot-1 } ဤနေရာတွင်ပင် အခြေအနေကို ကြည့်နိုင်ပါသည်။
+account.support.youcanfollowitrighthere.v2 = ။ ဤနေရာတွင်ပင် အခြေအနေကို ကြည့်နိုင်ပါသည်။
 
 account.support.yourservices2 = သင့်ဝန်ဆောင်မှုများ
 

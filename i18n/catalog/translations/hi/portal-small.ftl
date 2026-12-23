@@ -520,7 +520,7 @@ account.emails.email = ईमेल पता
 
 account.emails.emailaddresses = ईमेल पते
 
-account.emails.enteritbelow = { $slot-1 } इसे नीचे डालें।
+account.emails.enteritbelow.v2 = । इसे नीचे डालें।
 
 account.emails.n6digitcode = 6 अंकों का कोड
 
@@ -1137,7 +1137,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = हम आपक
 
 account.portal.whatleavesyourdevice = आपके डिवाइस से क्या बाहर जाता है
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } क्या रखता है, इसकी जानकारी यहाँ है:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } क्या रखता है, इसकी जानकारी यहाँ है:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } क्या रखता है, इसकी जानकारी यहाँ है:
 
@@ -1467,8 +1467,6 @@ account.services.off = बंद
 
 account.services.offuntilyouturnitonturn = यह आपके चालू करने तक बंद रहता है। इसे जर्नल से कभी भी बंद करने का विकल्प है। कुछ छूटता नहीं, क्योंकि कुछ रखा ही नहीं जाता।
 
-account.services.on = चालू
-
 account.services.on2 = चालू
 
 account.services.onhardwaresolpbcruns = { $slot-1 } के संचालन वाले हार्डवेयर पर
@@ -1549,8 +1547,6 @@ account.services.setuppasskeyfornexttime = अगली बार के लि�
 
 account.services.signinenable = चालू करने के लिए साइन इन करें
 
-account.services.solpbcdeletedthatcopy = । { $slot-1 } ने वह कॉपी मिटा दी।
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } आपके लिए आपके जर्नल की एक एन्क्रिप्टेड कॉपी रखता है। डिवाइस से बाहर जाने से पहले वह उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } ऐसा रिले चलाता है जो गुज़रने वाली सामग्री नहीं पढ़ सकता। इससे आपके डिवाइस स्लीप मोड में या घर से दूर भी सुलभ रहते हैं।
@@ -1579,7 +1575,7 @@ account.services.textandimagesthatgomodelfor = प्रोसेसिंग �
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = रिले ऐसे एन्क्रिप्टेड बाइट आगे भेजता है जिन्हें वह पढ़ नहीं सकता। उसका संचालन { $slot-1 } करता है, पर वह
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ज़ाहिर करने के लिए कोई कुंजी ही नहीं है। यह सेवा की बनावट से तय है, सिर्फ़ वादे से नहीं।
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = । ज़ाहिर करने के लिए कोई कुंजी ही नहीं है। यह सेवा की बनावट से तय है, सिर्फ़ वादे से नहीं।
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ये वे वैकल्पिक हिस्से हैं जिन्हें { $slot-1 } आपके लिए चलाता है। काम आएँ तो चालू करें, जब चाहें बंद करें। solstone का इस्तेमाल करने के लिए इनमें से कुछ भी ज़रूरी नहीं है।
 
@@ -1745,7 +1741,7 @@ account.signin.howyougetintothispagemanage = अपनी सेवाएँ प
 
 account.signin.howyousigninaddmorethan = पासकी से साइन इन होता है। बैकअप या दूसरे डिवाइस के लिए एक से ज़्यादा पासकी जोड़ें।
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } भेजने के 10 मिनट बाद उसकी समय-सीमा खत्म हो जाती है।
+account.signin.itexpires10minutesafterwesentit.v2 = । भेजने के 10 मिनट बाद उसकी समय सीमा खत्म हो जाती है।
 
 account.signin.makeprimary = मुख्य बनाएँ
 
@@ -1861,7 +1857,7 @@ account.support.reply = जवाब दें
 
 account.support.replycouldnotbeconfirmedfileswere = जवाब की पुष्टि नहीं हो सकी। फ़ाइलें नहीं भेजी गईं।
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } जवाब देने या "मुझे अब भी मदद चाहिए" चुनने से यह रद्द हो जाता है।
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = । जवाब देने या "मुझे अब भी मदद चाहिए" चुनने से यह रद्द हो जाता है।
 
 account.support.request2 = अनुरोध #
 
@@ -1953,7 +1949,7 @@ account.support.whatsgoingon = क्या हुआ?
 
 account.support.whichproduct = कौन-सा उत्पाद?
 
-account.support.youcanfollowitrighthere = { $slot-1 } इसकी स्थिति यहीं देखी जा सकती है।
+account.support.youcanfollowitrighthere.v2 = । इसकी स्थिति यहीं देखी जा सकती है।
 
 account.support.yourservices2 = आपकी सेवाएँ
 

@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message. It continues the page's sentence right after the date the details will be removed, so its text starts with the mark that ends that sentence: a full stop in English, or the language's own mark. A language that only separates sentences with a space (Thai) starts with a no-break space (U+00A0), because an ordinary space at the start of a message is trimmed.",
+  "context": "support-html.js: renderSupportDetail",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 224,
+  "source_revision": "f8343b6ac3ab6fec6d13e0592193dea96e9ec0935bac43db694849c229cc8dc5",
+  "risk": "account",
+  "auto_merge": true
+}

@@ -4606,7 +4606,7 @@ site.features.sourcespeek = ดูในแอป: ตัวควบคุม�
 
 site.features.sourcesalt = แอป { $slot-1 } สำหรับ { $slot-2 } เชื่อมต่อแล้ว แสดงช่องแยกสำหรับเสียง หน้าจอ เบราว์เซอร์ Obsidian ภาพหน้าจอ และโฟลเดอร์ โดยเปิดสวิตช์เสียง หน้าจอ Obsidian และภาพหน้าจอ
 
-site.features.sourcescap = แต่ละแหล่งข้อมูลมีสวิตช์เปิดหรือปิดแยกของตัวเองในแอป { $slot-1 }
+site.features.sourcescap = แต่ละแหล่งข้อมูลมีสวิตช์ของตัวเองในแอป { $slot-1 }
 
 site.features.appsoutpeek = ดูในแอป: การตั้งค่าแอปที่เว้นไว้ในแอป { $slot-1 } สำหรับ { $slot-2 }
 

@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSmeConsent for someone not signed in: card 1. \"It\" at the end is the sign-in.",
+  "context": "html.js: renderEnableSmeConsent for someone not signed in: card 1. \"It\" at the end is the request.",
   "surfaces": [
     "account"
   ],

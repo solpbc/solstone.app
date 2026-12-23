@@ -398,7 +398,7 @@ site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = tudo com que o { $slot
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, tinta laranja, depois de um filete laranja curto. sem espaçamento extra entre as letras.
 
-site.brandsystem.fromtilecreamforadebossor = a partir do creme tile, para um baixo-relevo ou uma textura em tom. um tom conta como fundo.
+site.brandsystem.fromtilecreamforadebossor = a partir do creme do tile, para um baixo-relevo ou uma textura em tom. um tom conta como fundo.
 
 site.brandsystem.grounds = fundos
 
@@ -462,7 +462,7 @@ site.brandsystem.seehowagentsreadit = ver como os agentes leem isto
 
 site.brandsystem.sixdatepathsfromthelongestday = seis caminhos de data, do dia mais longo ao mais curto, cruzam as horas das 6:00 às 18:00. arcos marcam 20°, 40° e 60° acima do horizonte, e marcas de escala dão a volta nele a cada 10°. as linhas param logo depois das pontas do logotipo. ele segue o céu de verdade, não as cinco direções.
 
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }ouro sol #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }laranja sol #E8913A
+site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
 
 site.brandsystem.textactioninterbold16pxorange = { $slot-1 }ação de texto{ $slot-2 } · Inter Bold, 16 px, tinta laranja, um sublinhado de 1 px, 3 px abaixo
 
@@ -512,7 +512,7 @@ site.brandsystem.thesystemisbuiltfromsevenradii = o sistema é construído a par
 
 site.brandsystem.theword = a palavra
 
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }creme tile #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }creme de superfície #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }branco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }tinta #1A1A1A
+site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }creme do tile #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }creme de superfície #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }branco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }tinta #1A1A1A
 
 site.brandsystem.tones = tons
 
@@ -894,7 +894,7 @@ site.features.sitescap = deixe de fora qualquer site na extensão { $slot-1 } e 
 
 site.features.sitespeek = veja na extensão { $slot-1 } as configurações de sites de fora
 
-site.features.solpbcrunsityourjournalverifies = quem opera é { $slot-1 }. o seu diário verifica a compilação publicada antes de enviar e, se a verificação não puder terminar, nada é enviado. nenhum conteúdo é retido, nenhuma pessoa revisa, e nada é usado para treinar.
+site.features.solpbcrunsityourjournalverifies = quem opera é { $slot-1 }. o seu diário verifica o build publicado antes de enviar e, se a verificação não puder terminar, nada é enviado. nenhum conteúdo é retido, nenhuma pessoa revisa, e nada é usado para treinar.
 
 site.features.somanycapabilitiessearchorfilterby = tantas capacidades. busque, ou filtre por dispositivo
 
@@ -978,7 +978,7 @@ site.features.thesourcesyouaddtoyourjournal = as fontes que você adiciona ao se
 
 site.features.thethatsnotrightmenuon.v2 = o menu { $slot-1 }isto não está certo{ $slot-2 } numa reunião, com as três escolhas
 
-site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o local ativo. solicitações de modelo ficam no computador do seu diário.
+site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o modo local ativo. solicitações de modelo ficam no computador do seu diário.
 
 site.features.thewaysanagentreachesthejournal = as formas como um agente se conecta ao diário
 
@@ -1202,7 +1202,7 @@ site.featurescustody.thesameoniphoneandipad = o mesmo no { $slot-1 } e no { $slo
 
 site.featurescustody.thewatchshandofftothe = a transferência do relógio para o celular
 
-site.featurescustody.twolanesthedeviceandyourjournal = duas vias, o dispositivo e o seu diário. o dispositivo tira a impressão digital de cada arquivo, cada arquivo vai para o seu diário com a impressão digital, o seu diário confere cada um e grava se puder, e depois informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido e não gravado. o dispositivo confere a própria cópia de novo e depois remove só os arquivos respondidos como gravados ou já há uma cópias. qualquer outro arquivo fica e vai de novo mais tarde.
+site.featurescustody.twolanesthedeviceandyourjournal = duas vias, o dispositivo e o seu diário. o dispositivo tira a impressão digital de cada arquivo, cada arquivo vai para o seu diário com a impressão digital, o seu diário confere cada um e grava se puder, e depois informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido e não gravado. o dispositivo confere a própria cópia de novo e depois remove só os arquivos respondidos como gravados ou dos quais já há uma cópia. qualquer outro arquivo fica e vai de novo mais tarde.
 
 site.featurescustody.whatasolstoneapptakesinwaits = o que um app { $slot-1 } recebe espera nesse dispositivo até o seu diário confirmar que guarda cada arquivo.
 
@@ -1302,7 +1302,7 @@ site.index.solstoneisopensourceandfreeall = { $slot-1 } é open source e grátis
 
 site.index.solstoneonanandroidphone = { $slot-1 } num celular { $slot-2 }: áudio, ativado, recebendo, conectado
 
-site.index.solstoneonanapplewatch = { $slot-1 } num { $slot-2 }: 2m, em andamento, e um botão de parar
+site.index.solstoneonanapplewatch = { $slot-1 } num { $slot-2 }: 2 min, em andamento, e um botão de parar
 
 site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } num { $slot-2 }: boa tarde, áudio ativado, localização, tela, calendário, { $slot-3 }, capturas de tela e { $slot-4 } prontos para configurar, e a marca do diário embaixo
 
@@ -1312,7 +1312,7 @@ site.index.solstonethejournalyouve2 = { $slot-1 }: o diário que você sempre qu
 
 site.index.springthequestionyoudodged = Primavera: a pergunta da qual você se esquivou
 
-site.index.theactivitypagewithclaudecodesfourteen = a página de atividade do diário mostra as doze solicitações do Claude Code para esta resposta. nove foram atendidos, dois voltaram "nada correspondeu", e um não pôde terminar.
+site.index.theactivitypagewithclaudecodesfourteen = a página de atividade do diário mostra as doze solicitações do Claude Code para esta resposta. nove foram atendidas, duas voltaram "nada correspondeu", e uma não pôde terminar.
 
 site.index.thejournalyouvealways = o diário que você sempre quis, guardado para você.
 
@@ -1558,7 +1558,7 @@ site.pagedownloadandroid.sotheongoingnoticestayswhereyou = para o aviso contínu
 
 site.pagedownloadandroid.soyoucanseetheongoingnotice = para você ver o aviso contínuo enquanto o áudio, a câmera, a localização ou a tela está ativado, ficar sabendo quando um deles para, e ver os avisos do seu diário se você os ativar. se disser não, as fontes continuam funcionando; você perde os avisos, e pode ativá-los depois nas configurações. o { $slot-1 } 12 e os anteriores não perguntam, e permitem desde a instalação.
 
-site.pagedownloadandroid.thatlistisreadoutofthe = essa lista é lida do arquivo que você está para baixar, não do nosso código-fonte. { $slot-1 } junta permissões das bibliotecas sobre as quais um app é construído, e as duas últimas acima chegam assim. leia você mesmo, se tiver as ferramentas de compilação do { $slot-2 }:
+site.pagedownloadandroid.thatlistisreadoutofthe = essa lista é lida do arquivo que você está para baixar, não do nosso código-fonte. { $slot-1 } junta permissões das bibliotecas sobre as quais um app é construído, e as duas últimas acima chegam assim. leia por conta própria, se tiver as ferramentas de compilação do { $slot-2 }:
 
 site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = isso imprime vários digests por assinante. o que se compara é a linha que diz { $slot-1 }, não as linhas SHA-1 ou MD5 abaixo: são valores diferentes e não vão bater.
 
@@ -1572,7 +1572,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = os que { $slot-1
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = as palavras citadas abaixo são do { $slot-1 }, tiradas de um samsung galaxy com { $slot-2 } 16. os fabricantes de celular mudam este texto, então o seu pode dizer um pouco diferente. as duas coisas que você permite são as mesmas em todo { $slot-3 } desde o 8.0.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = não há código de estatísticas de uso nem de rastreamento neste app. o código-fonte está no link abaixo, e a compilação recusa as dependências de estatísticas de uso e de relatório de falha que ela nomeia. o que o app recebe vai para o diário com o qual você pareou, num computador que você guarda. conectar-se a esse diário de fora da sua própria rede passa pela rede privada, e, se for o retransmissor que { $slot-1 } opera, e não uma rede que você mesmo opera, ele passa bytes criptografados que não consegue ler. seu diário continua sempre privado, e só seu.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = não há código de estatísticas de uso nem de rastreamento neste app. o código-fonte está no link abaixo, e a compilação recusa as dependências de estatísticas de uso e de relatório de falha que ela indica. o que o app recebe vai para o diário com o qual você pareou, num computador que você guarda. conectar-se a esse diário de fora da sua própria rede passa pela rede privada, e, se for o retransmissor que { $slot-1 } opera, e não uma rede que você opera por conta própria, ele passa bytes criptografados que não consegue ler. seu diário continua sempre privado, e só seu.
 
 site.pagedownloadandroid.thescreensourceisntonthat = a fonte de tela não está nessa lista. { $slot-1 } pergunta sobre ela em separado quando você a ativa. depois que o celular reinicia, ela fica desativada até você ativar de novo.
 
@@ -1580,7 +1580,7 @@ site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = o app { $slot-
 
 site.pagedownloadandroid.thesigningcertificate = o certificado de assinatura
 
-site.pagedownloadandroid.thetwobuttonsarescanappand = os dois botões são { $slot-1 }Verificar app{ $slot-2 } e { $slot-3 }Não instalar o app{ $slot-4 }. escolher verificar envia o arquivo do app ao Google. é o mesmo arquivo que todo mundo nesta página baixa. quando a verificação não acha nada, aparece { $slot-5 }Este app parece seguro{ $slot-6 }, e { $slot-7 }Instalar{ $slot-8 } termina a instalação. esta tela é o Play Protect ainda não nos reconhecendo, e não um achado sobre o arquivo: a conferência que diz que o arquivo é nosso é a assinatura, mais abaixo nesta página, e é uma que você mesmo pode rodar.
+site.pagedownloadandroid.thetwobuttonsarescanappand = os dois botões são { $slot-1 }Verificar app{ $slot-2 } e { $slot-3 }Não instalar o app{ $slot-4 }. escolher verificar envia o arquivo do app ao Google. é o mesmo arquivo que todo mundo nesta página baixa. quando a verificação não acha nada, aparece { $slot-5 }Este app parece seguro{ $slot-6 }, e { $slot-7 }Instalar{ $slot-8 } termina a instalação. esta tela é o Play Protect ainda não nos reconhecendo, e não um achado sobre o arquivo: a conferência que diz que o arquivo é nosso é a assinatura, mais abaixo nesta página, e é uma que você pode rodar por conta própria.
 
 site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }isto pede um computador{ $slot-2 }. baixe o arquivo ali, confira, depois copie para o celular e instale pelo gerenciador de arquivos. { $slot-3 }e vale a pena fazer antes da primeira instalação, e não depois{ $slot-4 }: a partir daí, o { $slot-5 } só aceita atualizações assinadas pela mesma chave da cópia que você já tem. isso é uma proteção de verdade, e é o motivo para olhar de perto a primeira, porque é a cópia com a qual todas as próximas são comparadas.
 
@@ -1612,11 +1612,11 @@ site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = baixe o diário
 
 site.pagedownloadjournal.justthesolstoneapp = só o app { $slot-1 }
 
-site.pagedownloadjournal.openthejournalappandchooseupdates = abra o app do diário e escolha { $slot-1 }atualizações{ $slot-2 } na barra lateral para procurar uma atualização.
+site.pagedownloadjournal.openthejournalappandchooseupdates = abra o app do diário e escolha { $slot-1 }atualizações{ $slot-2 } na barra lateral para buscar uma atualização.
 
 site.pagedownloadjournal.thejournalisthememoryitsown = o diário é a memória, com app próprio no Dock, assinado e notarizado. baixe para um mac com Apple silicon.
 
-site.pagedownloadjournal.thejournalisunavailablewhiletheapp = o diário fica indisponível enquanto o app reinicia. quando abrir, escolha { $slot-1 }abrir o seu diário{ $slot-2 } e confira a versão nos detalhes de status.
+site.pagedownloadjournal.thejournalisunavailablewhiletheapp = o diário fica indisponível enquanto o app reinicia. quando abrir, escolha { $slot-1 }abrir o seu diário{ $slot-2 } e confira a versão nos detalhes de estado.
 
 site.pagedownloadjournal.thisisthejournalappwhereyour = este é { $slot-1 }o app do diário{ $slot-2 }, onde o seu diário mora. é um app separado do app { $slot-3 }: abra, e a primeira execução dá um lugar ao seu diário e marca como seu. precisa de um mac com Apple silicon (M1 ou mais recente) com { $slot-4 } 15 ou posterior; macs com Intel não têm suporte. configurando um mac novo? você vai querer os dois, e { $slot-5 }os dois apps para mac vêm num só download{ $slot-6 }.
 
@@ -1720,7 +1720,7 @@ site.pageinstall.addyourjournaltoyouragentwith = adicione o seu diário ao seu a
 
 site.pageinstall.afterconnectingchooseopenyourjournalin = depois de conectar, escolha { $slot-1 }abrir o seu diário{ $slot-2 } no app { $slot-3 }.
 
-site.pageinstall.afterupdatingreopenyourjournalandcheck = depois de atualizar, abra o seu diário de novo e confira a versão nos detalhes de status.
+site.pageinstall.afterupdatingreopenyourjournalandcheck = depois de atualizar, abra o seu diário de novo e confira a versão nos detalhes de estado.
 
 site.pageinstall.amodeldownloadsandrunsonyour = um modelo é baixado e roda no seu computador, que precisa de memória gráfica suficiente para ele. se o seu computador não puder rodar, a configuração diz isso e você escolhe outro caminho.
 
@@ -1736,7 +1736,7 @@ site.pageinstall.bringyourownproviderkeyclaudegemini = traga a sua própria chav
 
 site.pageinstall.checkitsoursbothmacapps = { $slot-1 }confira se é nosso.{ $slot-2 } os dois apps para mac são assinados por { $slot-3 } e notarizados pela Apple. os registros assinados das versões do diário estão em { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }confira se é nosso.{ $slot-2 } o { $slot-3 } lista { $slot-4 } como o desenvolvedor. prefere baixar direto com a gente? { $slot-5 }confira o download você mesmo{ $slot-6 }.
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }confira se é nosso.{ $slot-2 } o { $slot-3 } lista { $slot-4 } como o desenvolvedor. prefere baixar direto com a gente? { $slot-5 }confira o download por conta própria{ $slot-6 }.
 
 site.pageinstall.checkitsourstheappstore = { $slot-1 }confira se é nosso.{ $slot-2 } a { $slot-3 } lista { $slot-4 } como o desenvolvedor.
 
@@ -1758,7 +1758,7 @@ site.pageinstall.choosewhatyoushare = escolher o que você compartilha
 
 site.pageinstall.chooseyourplatform = escolher a sua plataforma
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill de agente de código:{ $slot2 } no mac, no { $slot3 }, e no { $slot4 }, a configuração instala a skill { $slot5 } no { $slot6 }, no { $slot7 }, no { $slot8 }, e em { $slot9 } onde já existe uma pasta de agente. a inicialização do diário atualiza a skill e acrescenta para agentes recém-configurados, e não a traz de volta se você a desinstalar ou remover. a skill orienta o seu agente a conectar por { $slot10 } com a sua aprovação na visão de agentes. no { $slot11 } e no { $slot12 } (ou no terminal de administrador do app do diário, num mac), rode { $slot13 } para conferir se o { $slot14 } local está pronto e imprimir os comandos locais de configuração, ou { $slot15 } para inspecionar as skills instaladas.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill de agente de programação:{ $slot2 } no mac, no { $slot3 }, e no { $slot4 }, a configuração instala a skill { $slot5 } no { $slot6 }, no { $slot7 }, no { $slot8 }, e em { $slot9 } onde já existe uma pasta de agente. a inicialização do diário atualiza a skill e acrescenta para agentes recém-configurados, e não a traz de volta se você a desinstalar ou remover. a skill orienta o seu agente a conectar por { $slot10 } com a sua aprovação na página de agentes. no { $slot11 } e no { $slot12 } (ou no terminal de administrador do app do diário, num mac), rode { $slot13 } para conferir se o { $slot14 } local está pronto e imprimir os comandos locais de configuração, ou { $slot15 } para inspecionar as skills instaladas.
 
 site.pageinstall.confidentialprocessing = processamento confidencial
 
@@ -1874,7 +1874,7 @@ site.pageinstall.pairaphoneifyoulike = parear um celular, se quiser
 
 site.pageinstall.pastethisintoclaudecodecodexcli = cole isto no { $slot-1 }, no { $slot-2 } CLI, no { $slot-3 }, ou em algo parecido.
 
-site.pageinstall.prefertoinstallwithacodingagent = prefere instalar com um agente de código?
+site.pageinstall.prefertoinstallwithacodingagent = prefere instalar com um agente de programação?
 
 site.pageinstall.runthiscommandinyourterminalit = rode este comando no seu terminal. ele instala o seu diário e o inicia.
 
@@ -2350,7 +2350,7 @@ site.skill.instructions = instruções
 
 site.skill.quickreference = referência rápida
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } é uma public benefit corporation (forma societária de benefício público no Colorado). os compromissos sobre os dados, nos articles of incorporation (documento constitutivo da sociedade no Colorado) dela, não podem ser alterados sem a assinatura pessoal do fundador e, depois do fundador, o texto só pode ficar mais forte, nunca mais fraco. qualquer aquisição é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e a assumir compromissos não menos protetores que o article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } é uma public benefit corporation (forma societária de benefício público no Colorado). os compromissos sobre dados firmados nos seus articles of incorporation (documento constitutivo da sociedade no Colorado) não podem ser alterados sem a assinatura pessoal do fundador e, depois do fundador, o texto só pode ficar mais forte, nunca mais fraco. qualquer aquisição é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e a assumir compromissos não menos protetores que o article 8.
 
 site.skill.solstoneinstallation = instalação do { $slot-1 }
 

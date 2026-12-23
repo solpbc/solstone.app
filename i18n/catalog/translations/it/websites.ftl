@@ -1976,7 +1976,7 @@ site.features.sourcesalt = l'app di { $slot-1 } per { $slot-2 }, connessa, con r
 
 site.features.sourcesbody = attiva il tuo schermo, il tuo audio, i tuoi browser, { $slot-1 }, gli screenshot o le cartelle uno alla volta nell'app di { $slot-2 }, e metti in pausa ciascuno quando vuoi.
 
-site.features.sourcescap = ogni fonte si attiva o si disattiva per conto suo nell'app di { $slot-1 }.
+site.features.sourcescap = ogni fonte ha il proprio interruttore nell'app di { $slot-1 }.
 
 site.features.sourceshead = ogni fonte ha il proprio interruttore
 

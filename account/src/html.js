@@ -254,7 +254,7 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
     ? `<input type="hidden" name="email" value="${escAttr(email)}">`
     : `<input type="email" name="email" value="${escAttr(emailInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const subhead = email
-    ? `${htmlText('account.signin.codesentto')} <strong>${escapedEmail}</strong>${htmlText('account.signin.itexpires10minutesafterwesentit')}`
+    ? `${htmlText('account.signin.codesentto')} <strong>${escapedEmail}</strong>${htmlText('account.signin.itexpires10minutesafterwesentit.v2')}`
     : t('account.signin.enteryouremailand6digitcode');
   return layout({
     title: t('account.signin.verifyyourcode'),
@@ -371,7 +371,7 @@ function turnOnLead(service, instance = '') {
 // alias), and the privacy-policy anchor for what sol pbc keeps.
 function turnOnFooter({ paid, policyAnchor }) {
   const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${htmlText('account.portal.whatsolpbckeepsisinthe')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
+  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${htmlText('account.portal.whatsolpbckeepsisinthe.v2')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
 }
 
 function restorePolicyFooter(policyAnchor) {
@@ -776,7 +776,7 @@ export function renderEnableSpbRestoreExpired({ date }) {
     body: `${brandbar()}
 <div class="card">
   <h2>${htmlText('account.enable.solpbcdeletedanencryptedcopy')}</h2>
-  <p>${htmlText('account.services.on')} ${esc(date)}${htmlText('account.services.solpbcdeletedthatcopy')}</p>
+  <p>${esc(t('account.enable.solpbcdeletedthatcopyon', { date }))}</p>
 </div>`,
   });
 }
@@ -999,8 +999,8 @@ ${brandlock()}
     : '';
   const networkPill = splRetired
     ? '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>'
-    : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on') : t('account.services.off'));
-  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on') : t('account.services.off'));
+    : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on2') : t('account.services.off'));
+  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on2') : t('account.services.off'));
   const notifPill = '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>';
   const sppPill = sppOnSale
     ? pill(sppActive ? 'on' : 'off', sppActive ? t('account.services.covered') : t('account.services.notcovered'))
@@ -1080,7 +1080,7 @@ ${brandlock()}
 <div class="card">
   ${beat(IC_NET, t('account.services.yourownnetworkalwaysfree'), t('account.services.onsamewifioroveryourown'))}
   ${beat(IC_GLOBE, t('account.services.yourprivatenetworkfromanywhere'), t('account.services.solpbcrunsblindrelaysoyour2'))}
-  ${beat(IC_VAULT, t('account.services.blindbyconstruction'), "" + htmlText('account.services.therelaypassesalongencryptedbytesitcantreadsol') + " <strong>" + htmlText('account.services.cannotseeyourtraffic') + "</strong>" + htmlText('account.services.theresnokeytorevealbydesignnotbypromise') + "")}
+  ${beat(IC_VAULT, t('account.services.blindbyconstruction'), "" + htmlText('account.services.therelaypassesalongencryptedbytesitcantreadsol') + " <strong>" + htmlText('account.services.cannotseeyourtraffic') + "</strong>" + htmlText('account.services.theresnokeytorevealbydesignnotbypromise.v2') + "")}
 </div>
 <div class="card">
   <div class="pricecard">
@@ -2437,7 +2437,7 @@ export function renderEmailVerify({
     ? `<input type="hidden" name="address" value="${escAttr(address)}">`
     : `<input type="email" name="address" value="${escAttr(addressInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const subhead = address
-    ? `${htmlText('account.emails.wesentacodeto')} <strong>${esc(address)}</strong>${htmlText('account.emails.enteritbelow')}`
+    ? `${htmlText('account.emails.wesentacodeto')} <strong>${esc(address)}</strong>${htmlText('account.emails.enteritbelow.v2')}`
     : t('account.email.enteremailaddressand6digitcode');
   return layout({
     title: t('account.email.verifyemail'),
@@ -2508,7 +2508,7 @@ ${transparencyIntro(transparencyLeadSignedOut())}
     const status = row.revokedAt == null ? t('account.transparency.active') : t('account.transparency.revoked2', { date: formatDate(row.revokedAt) });
     return `<div class="row" style="cursor:default"><div class="body">
   <div class="title">${esc(row.name)}</div>
-  <div class="desc">${htmlText('account.transparency.created')} ${esc(formatDate(row.createdAt))} ${htmlText('account.transparency.lastused')} ${esc(row.lastUsedAt == null ? t('account.passkey.neverused') : formatDate(row.lastUsedAt))} · ${esc(status)}</div>
+  <div class="desc">${htmlText('account.transparency.created')} ${esc(formatDate(row.createdAt))} ${row.lastUsedAt == null ? `· ${htmlText('account.passkey.neverused')}` : `${htmlText('account.transparency.lastused')} ${esc(formatDate(row.lastUsedAt))}`} · ${esc(status)}</div>
 </div></div>`;
   }).join('');
   const sessionHtml = sessions.map((row) => {
