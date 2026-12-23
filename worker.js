@@ -112,8 +112,18 @@ function megabytes(size, text) {
   return text('site.worker.aboutmb', { size: Math.round(size / 1e6) });
 }
 
-function gigabytes(size, text) {
-  return text('site.worker.aboutgb', { size: (size / 1e9).toFixed(1) });
+// A size with the reader's decimal mark. It is rounded before it is written, so
+// every language shows the same number, and its digits are Latin everywhere.
+function decimal(value, places, locale) {
+  return new Intl.NumberFormat(locale, {
+    numberingSystem: "latn",
+    minimumFractionDigits: places,
+    useGrouping: false,
+  }).format(value.toFixed(places));
+}
+
+function gigabytes(size, { locale, text }) {
+  return text('site.worker.aboutgb', { size: decimal(size / 1e9, 1, locale) });
 }
 
 // A download page's size slot is an HTML comment, so the flat asset path
@@ -274,8 +284,8 @@ async function latestAndroidFacts() {
 // Fill the download page's slots from the origin. Every slot has a second
 // reading that is still true when the origin cannot be read, so the page never
 // has to choose between going blank and stating something it did not verify.
-function renderAndroidPage(html, facts, text) {
-  const mb = facts?.size ? text('site.worker.mb', { size: (facts.size / 1e6).toFixed(2) }) : null;
+function renderAndroidPage(html, facts, { locale, text }) {
+  const mb = facts?.size ? text('site.worker.mb', { size: decimal(facts.size / 1e6, 2, locale) }) : null;
   const versionPath = facts ? facts.version : "&lt;version&gt;";
   const sumsUrl = `updates.solstone.app/solstone-android/release/${versionPath}/SHA256SUMS`;
   const digestBlock = facts?.sha256
@@ -323,7 +333,8 @@ async function windowsJournalSetupDigest(target, version) {
   }
 }
 
-async function downloadIndexSlots(text) {
+async function downloadIndexSlots(localeCtx) {
+  const { text } = localeCtx;
   const [macApp, macJournal, macBoth, winApp, winJournal, winJournalArm, linuxJournal, linuxApp, android] = await Promise.all([
     latestAppcastDmg(APPCAST_URL),
     latestAppcastDmg(JOURNAL_MACOS_APPCAST_URL),
@@ -344,11 +355,11 @@ async function downloadIndexSlots(text) {
   };
 
   fill("macos-version", macApp?.version);
-  fill("macos-size", sizeCell(macApp?.size, text));
+  fill("macos-size", sizeCell(macApp?.size, localeCtx));
   fill("macos-check", fingerprintCell("sha256", macDmgDigest(macApp, macBoth?.appSource)));
 
   fill("journal-macos-version", macJournal?.version);
-  fill("journal-macos-size", sizeCell(macJournal?.size, text));
+  fill("journal-macos-size", sizeCell(macJournal?.size, localeCtx));
   fill("journal-macos-check", fingerprintCell("sha256", macDmgDigest(macJournal, macBoth?.journalSource)));
 
   fill(
@@ -357,25 +368,25 @@ async function downloadIndexSlots(text) {
       ? `<span class="line">${text('site.worker.macbothapp', { version: macBoth.appVersion })}</span><span class="line">${text('site.worker.macbothjournal', { version: macBoth.journalVersion })}</span>`
       : null,
   );
-  fill("mac-both-size", sizeCell(macBoth?.size, text));
+  fill("mac-both-size", sizeCell(macBoth?.size, localeCtx));
   fill("mac-both-check", fingerprintCell("sha256", macBoth?.sha256));
 
   fill("windows-version", winApp?.version);
-  fill("windows-size", sizeCell(winApp?.size, text));
+  fill("windows-size", sizeCell(winApp?.size, localeCtx));
 
   fill("journal-windows-version", winJournal?.version);
-  fill("journal-windows-size", sizeCell(winJournal?.size, text));
+  fill("journal-windows-size", sizeCell(winJournal?.size, localeCtx));
   fill("journal-windows-check", fingerprintCell("sha256", await windowsJournalSetupDigest(JOURNAL_WIN_X64, winJournal?.version)));
 
   fill("journal-windows-arm64-version", winJournalArm?.version);
-  fill("journal-windows-arm64-size", sizeCell(winJournalArm?.size, text));
+  fill("journal-windows-arm64-size", sizeCell(winJournalArm?.size, localeCtx));
   fill("journal-windows-arm64-check", fingerprintCell("sha256", await windowsJournalSetupDigest(JOURNAL_WIN_ARM64, winJournalArm?.version)));
 
   fill("journal-linux-version", linuxJournal);
   fill("linux-version", linuxApp);
 
   fill("android-version", plainVersion(android?.version));
-  fill("android-size", sizeCell(android?.size, text));
+  fill("android-size", sizeCell(android?.size, localeCtx));
   fill("android-check", fingerprintCell("sha256", android?.sha256));
 
   return { slots, complete };
@@ -387,9 +398,9 @@ async function windowsSetupFacts(feedUrl, setupUrlFor) {
   return { version, size: await installerSize(setupUrlFor(version)) };
 }
 
-function sizeCell(size, text) {
+function sizeCell(size, localeCtx) {
   if (!size) return null;
-  return size >= 1e9 ? gigabytes(size, text) : megabytes(size, text);
+  return size >= 1e9 ? gigabytes(size, localeCtx) : megabytes(size, localeCtx.text);
 }
 
 function fingerprintCell(kind, value) {
@@ -674,7 +685,7 @@ async function route(request, env, { packaged, textFor }) {
 
   if (pathname === "/download/journal/windows") {
     const size = await installerSize(await latestJournalWindowsSetupUrl(JOURNAL_WIN_X64));
-    const sizeText = size ? localeCtx.text('site.worker.aboutgbx64', { size: (size / 1e9).toFixed(1) }) : null;
+    const sizeText = size ? localeCtx.text('site.worker.aboutgbx64', { size: decimal(size / 1e9, 1, localeCtx.locale) }) : null;
     return sizedPageResponse(request, env, "/download-journal-windows", sizeText, localeCtx);
   }
 
@@ -687,12 +698,12 @@ async function route(request, env, { packaged, textFor }) {
     const facts = await latestAndroidFacts();
     return filledTemplateResponse(request, env, "/download-android", localeCtx, {
       cacheControl: facts?.sha256 && facts?.size ? "public, max-age=300" : "no-store",
-      fill: (html) => renderAndroidPage(html, facts, localeCtx.text),
+      fill: (html) => renderAndroidPage(html, facts, localeCtx),
     });
   }
 
   if (pathname === "/download") {
-    const { slots, complete } = await downloadIndexSlots(localeCtx.text);
+    const { slots, complete } = await downloadIndexSlots(localeCtx);
     return filledTemplateResponse(request, env, "/download", localeCtx, {
       cacheControl: complete ? "public, max-age=300" : "no-store",
       fill: (html) => renderDownloadIndex(html, slots),

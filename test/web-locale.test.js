@@ -923,3 +923,53 @@ test("wrangler.toml run_worker_first matches negotiated/dynamic routes and exclu
     assert.equal(hitsWorker(p), false, `expected static asset bypass for ${p}`);
   }
 });
+
+test("download sizes use the reader's decimal mark and Latin digits", async (t) => {
+  const origin = "https://updates.solstone.app";
+  const journal = `${origin}/solstone-journal/release/windows`;
+  const android = `${origin}/solstone-android/release`;
+  const sized = (bytes) => () => new Response(null, { headers: { "content-length": String(bytes) } });
+  // Both sizes sit where rounding or grouping could change the number: 1.15 GB
+  // has always shown as 1.1, and 1234.57 MB has no thousands mark.
+  const routes = {
+    [`${journal}/releases.win.json`]: () => Response.json({ Assets: [{ Type: "Full", Version: "7.4.4" }] }),
+    [`${journal}/solstone-journal-7.4.4-windows-x86_64-setup.exe`]: sized(1_150_000_000),
+    [`${android}/latest`]: () => new Response("version=7.8.8\n"),
+    [`${android}/7.8.8/solstone-android-7.8.8.apk`]: sized(1_234_567_890),
+  };
+  const realFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = realFetch; });
+  globalThis.fetch = async (input) => routes[input]?.() ?? new Response("", { status: 404 });
+
+  const pages = {
+    "/download": "<!--slot journal-windows-size-->none<!--/slot-->",
+    "/download-journal-windows": "<!--SIZE_LEAD-->",
+    "/download-android": "{{SIZE_PAREN}}",
+  };
+  const env = {
+    ASSETS: {
+      async fetch(req) {
+        const page = new URL(req.url).pathname.replace(/^\/(?:en|de|my)(?=\/)/, "");
+        return new Response(pages[page], { headers: { "content-type": "text/html; charset=utf-8" } });
+      },
+    },
+  };
+  const mw = createWorker();
+
+  for (const [locale, gb, mb] of [[SOURCE_LOCALE, "1.1", "1234.57"], ["de", "1,1", "1234,57"], ["my", "1.1", "1234.57"]]) {
+    for (const [path, id, size] of [
+      ["/download", "site.worker.aboutgb", gb],
+      ["/download/journal/windows", "site.worker.aboutgbx64", gb],
+      ["/download/android", "site.worker.mb", mb],
+    ]) {
+      const expected = websiteTextFor(locale, id, { size });
+      const negotiated = await mw.fetch(
+        new Request(`https://solstone.app${path}`, { headers: { "accept-language": locale } }),
+        env,
+      );
+      assert.ok((await negotiated.text()).includes(expected), `${locale} ${path}`);
+      const explicit = await mw.fetch(new Request(`https://solstone.app/${websiteLocaleSlug(locale)}${path}`), env);
+      assert.ok((await explicit.text()).includes(expected), `/${websiteLocaleSlug(locale)}${path}`);
+    }
+  }
+});
