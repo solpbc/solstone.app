@@ -748,7 +748,7 @@ site.features.importedtranscriptskeeptheirownwordsand = transcrições importada
 
 site.features.ittakesinthewordsona.v2 = ela recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ela remove termos de busca e dados de acesso dos endereços, e nunca roda em janelas privadas.
 
-site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, télugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
+site.features.languagesbody = inglês, espanhol da América Latina, português do Brasil, alemão, italiano, francês, tailandês, hindi, télugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
 
 site.features.languageshead = o solstone no seu idioma
 

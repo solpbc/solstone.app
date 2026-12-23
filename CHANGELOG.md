@@ -4,7 +4,7 @@
 
 ### added
 
-- solstone.app and the services portal are now in Brazilian Portuguese. legal text, including the terms, renewal and cancellation wording, stays in English.
+- solstone.app and the services portal are now in Brazilian Portuguese, and solstone.app/features names it among solstone's languages. legal text, including the terms, renewal and cancellation wording, stays in English.
 - solstone.app/features lists two more things that come into your journal, your Claude Code and Codex sessions and your Lunch Money transactions, and says email works with personal Outlook.com, Hotmail, Live and MSN accounts.
 - solstone.app/integrate explains how to let an agent read transaction summaries or look up amounts.
 - solstone.app/features adds Bluesky and Atmosphere posts, in-place Google Takeout photo imports, and solstone in your language, and updates the Photos library, folder, import, agent access, and private network entries to cover what the newest releases added.
