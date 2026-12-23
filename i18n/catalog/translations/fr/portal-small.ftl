@@ -1658,7 +1658,7 @@ account.services.yourjournaldoeschecking = ton journal effectue la vérification
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = ton journal n’a pas besoin de { $slot-1 } pour être joignable. un tunnel qui ne fait que laisser passer les octets fonctionne aujourd’hui, sans rien de nous sur le trajet, que tu le loues ou que tu fasses tourner le tien sur une machine que tu contrôles.
 
-account.services.yourjournalisencryptedonyourdevice = ton journal est chiffré sur ton appareil avec une clé que personne d’autre que toi ne détient. qui stocke la copie ne voit jamais qu’un bloc illisible.
+account.services.yourjournalisencryptedonyourdevice = la copie est chiffrée sur ton appareil avec une clé que personne d’autre que toi ne détient. quiconque la stocke ne peut pas la lire.
 
 account.services.yourjournalmustverifyservicebeforeanything = ton journal doit vérifier le service avant tout envoi. s’il n’y parvient pas, il n’envoie rien.
 

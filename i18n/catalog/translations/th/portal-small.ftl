@@ -1648,7 +1648,7 @@ account.services.yourjournaldoeschecking = journal ของคุณเป็�
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้ ทันเนลที่เพียงส่งต่อไบต์ใช้งานได้แล้วโดยไม่มีระบบของเราอยู่ในเส้นทาง ไม่ว่าคุณจะเช่าหรือรันเองบนเครื่องที่คุณควบคุม
 
-account.services.yourjournalisencryptedonyourdevice = journal ของคุณเข้ารหัสบนอุปกรณ์ด้วยคีย์ที่คุณถือเพียงคนเดียว ผู้ที่เก็บสำเนาจะเห็นเพียงชุดข้อมูลที่อ่านไม่ได้
+account.services.yourjournalisencryptedonyourdevice = สำเนาถูกเข้ารหัสบนอุปกรณ์ของคุณด้วยคีย์ที่คุณถือไว้เพียงคนเดียว ผู้ที่จัดเก็บสำเนาไม่สามารถอ่านเนื้อหาในนั้นได้
 
 account.services.yourjournalmustverifyservicebeforeanything = journal ของคุณต้องยืนยันบริการก่อนส่งข้อมูลใด ๆ หากยืนยันไม่ได้ ก็จะไม่ส่ง
 

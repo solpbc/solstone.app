@@ -1653,7 +1653,7 @@ account.services.yourjournaldoeschecking = dein Journal prüft
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = dein Journal braucht { $slot-1 } nicht, um erreichbar zu sein. ein Tunnel, der die Bytes nur durchreicht, funktioniert heute ohne etwas von uns auf dem Weg, ob du einen mietest oder einen eigenen auf einer Maschine betreibst, die du kontrollierst.
 
-account.services.yourjournalisencryptedonyourdevice = dein Journal wird auf deinem Gerät mit einem Schlüssel verschlüsselt, den nur du hältst. wer die Kopie speichert, sieht immer nur einen unlesbaren Blob.
+account.services.yourjournalisencryptedonyourdevice = die Kopie wird auf deinem Gerät mit einem Schlüssel verschlüsselt, über den nur du verfügst. wer sie speichert, kann sie nicht lesen.
 
 account.services.yourjournalmustverifyservicebeforeanything = dein Journal muss den Dienst überprüfen, bevor etwas gesendet wird. wenn es ihn nicht überprüfen kann, sendet es nicht.
 

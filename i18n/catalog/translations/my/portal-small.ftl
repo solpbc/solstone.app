@@ -1648,7 +1648,7 @@ account.services.yourjournaldoeschecking = ဂျာနယ်က စစ်ဆေ
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = ဂျာနယ်ကို ချိတ်ဆက်နိုင်ရန် { $slot-1 } မလိုပါ။ ဘိုက်များကိုသာ ဖြတ်သန်းပို့ပေးသည့် တန်နယ်တစ်ခုကို ငှားရမ်းအသုံးပြုသည်ဖြစ်စေ၊ ထိန်းချုပ်နိုင်သည့် စက်တစ်လုံးပေါ်တွင် ကိုယ်တိုင် လည်ပတ်သည်ဖြစ်စေ ယနေ့ပင် ဝန်ဆောင်မှုဘက်မှ မည်သည့်အရာမျှ မပါဝင်ဘဲ အလုပ်လုပ်ပါသည်။
 
-account.services.yourjournalisencryptedonyourdevice = ဂျာနယ်ကို ပိုင်ရှင်တစ်ဦးတည်း ထားရှိသည့် ကီးဖြင့် စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသည်။ မိတ္တူကို သိမ်းထားသူက ဖတ်မရသည့် ဒေတာအစုကိုသာ မြင်နိုင်သည်။
+account.services.yourjournalisencryptedonyourdevice = မိတ္တူကို သင်တစ်ဦးတည်းသာ ထားရှိသည့် ကီးဖြင့် သင့်စက်တွင် ကုဒ်ဝှက်ထားသည်။ မိတ္တူကို သိမ်းထားသူက မဖတ်နိုင်ပါ။
 
 account.services.yourjournalmustverifyservicebeforeanything = မည်သည့်အရာမျှ မပို့မီ ဂျာနယ်က ဝန်ဆောင်မှုကို အတည်ပြုရမည်။ အတည်ပြု၍ မရလျှင် မပို့ပါ။
 

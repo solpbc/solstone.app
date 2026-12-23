@@ -1314,7 +1314,7 @@ account.services.yourjournaldoeschecking = è il tuo diario a fare la verifica
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = il tuo diario non ha bisogno di { $slot-1 } per essere raggiungibile. un tunnel che fa solo passare i byte funziona già oggi, senza niente di nostro nel percorso, che tu ne noleggi uno o ne esegua uno tuo su una macchina che controlli.
 
-account.services.yourjournalisencryptedonyourdevice = il tuo diario è cifrato sul tuo dispositivo con una chiave che tieni solo tu. chiunque conservi la copia vede sempre e solo un blob illeggibile.
+account.services.yourjournalisencryptedonyourdevice = la copia è cifrata sul tuo dispositivo con una chiave che tieni solo tu. chi la conserva non può leggerla.
 
 account.services.yourjournalmustverifyservicebeforeanything = il tuo diario deve verificare il servizio prima di inviare qualsiasi cosa. se non riesce a verificarlo, non invia nulla.
 

@@ -1309,7 +1309,7 @@ account.services.yourjournaldoeschecking = మీ జర్నల్ తని�
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = మీ జర్నల్ చేరుకోగలిగేందుకు { $slot-1 } అవసరం లేదు. బైట్లను మాత్రమే దాటించే టన్నెల్ ఈరోజే పని చేస్తుంది, మార్గంలో మాది ఏమీ లేకుండా, మీరు ఒకటి అద్దెకు తీసుకున్నా లేదా మీరు నియంత్రించే యంత్రంలో మీ సొంతది నడిపినా.
 
-account.services.yourjournalisencryptedonyourdevice = మీ జర్నల్ మీ పరికరంలో, మీరు మాత్రమే ఉంచే కీతో ఎన్‌క్రిప్ట్ అయి ఉంది. కాపీని నిల్వ చేసేవారు ఎప్పుడూ చదవలేని బ్లాబ్‌ను మాత్రమే చూస్తారు.
+account.services.yourjournalisencryptedonyourdevice = కాపీ మీ పరికరంలో, మీరు మాత్రమే ఉంచే కీతో ఎన్‌క్రిప్ట్ అవుతుంది. దాన్ని నిల్వ చేసేవారు చదవలేరు.
 
 account.services.yourjournalmustverifyservicebeforeanything = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 

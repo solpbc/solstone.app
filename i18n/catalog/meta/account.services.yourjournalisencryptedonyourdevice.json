@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderBackupLanding",
+  "context": "The account page about encrypted backup, under the heading \"encrypted before it leaves\". What is encrypted is the backup COPY that leaves the device. The journal on the owner's own device is ordinary files, so no language may say the journal itself is encrypted. \"whoever stores it\" is the person or service holding the copy: they can't read what is in it, though they can still see file sizes and dates, so don't say they see nothing.",
   "surfaces": [
     "account"
   ],
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 500,
-  "source_revision": "b11c4ec9ae42f7987efb91477d7c51ef14ed4ec4b86b69feb37c2408198b61c1",
+  "source_revision": "14bd04f88a01fcccc1d2278ccf1353253ab769570f415e2564dc5cea83a8afc3",
   "risk": "routine",
   "auto_merge": true
 }

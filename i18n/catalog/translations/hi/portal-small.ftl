@@ -1653,7 +1653,7 @@ account.services.yourjournaldoeschecking = आपका जर्नल जा�
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = आपके जर्नल तक पहुँचने के लिए { $slot-1 } की ज़रूरत नहीं है। सिर्फ़ बाइट आगे भेजने वाली टनल अभी काम करती है और बीच में हमारी कोई भूमिका नहीं होती। टनल को किराये पर लेने या अपने नियंत्रण वाले कंप्यूटर पर चलाने का विकल्प है।
 
-account.services.yourjournalisencryptedonyourdevice = आपका जर्नल आपके डिवाइस पर उस कुंजी से एन्क्रिप्ट होता है जो सिर्फ़ आपके पास है। कॉपी रखने वाले को सिर्फ़ डेटा का ऐसा ब्लॉब दिखता है जिसे वह पढ़ नहीं सकता।
+account.services.yourjournalisencryptedonyourdevice = कॉपी आपके डिवाइस पर उस कुंजी से एन्क्रिप्ट होती है जो सिर्फ़ आपके पास है। कॉपी रखने वाला उसे पढ़ नहीं सकता।
 
 account.services.yourjournalmustverifyservicebeforeanything = कुछ भी भेजने से पहले आपके जर्नल को सेवा का सत्यापन करना होगा। सत्यापन न हो तो वह कुछ नहीं भेजता।
 

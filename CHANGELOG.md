@@ -27,6 +27,7 @@
 
 - solstone.app now shows the solstone app icon as the logo on flat cream, and the transparent version has an open center. the downloads and the app icon sticker on solstone.app/brand, the icon on the mac download page, and the site's home screen icon all use it.
 - solstone.app and the services portal read more naturally in Spanish, French, German and Italian. some lines in Telugu are corrected too.
+- the encrypted backup page in the services portal now says it's the copy that is encrypted on your device. before, it said your journal was.
 
 ### fixed
 

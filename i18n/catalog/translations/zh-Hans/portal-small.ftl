@@ -1648,7 +1648,7 @@ account.services.yourjournaldoeschecking = 由你的 journal 来检查
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = 无需经过 { $slot-1 }，也能连上你的 journal。现在就可以使用只转发字节的隧道，连接全程无需经过我们。你可以租用这样的隧道，也可以在自己控制的电脑上运行。
 
-account.services.yourjournalisencryptedonyourdevice = 你的 journal 用一把只有你持有的密钥在你的设备上加密。存放这份副本的人看到的始终只是一份读不了的数据块。
+account.services.yourjournalisencryptedonyourdevice = 备份副本会在你的设备上加密，所用的密钥只有你持有。存储这份副本的个人或服务都无法读取其中的内容。
 
 account.services.yourjournalmustverifyservicebeforeanything = 你的 journal 必须先验证这项服务，然后才会发送任何内容。如果无法验证，它不会发送。
 
