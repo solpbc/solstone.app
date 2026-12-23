@@ -349,7 +349,7 @@ describe('one page to allow and pay', () => {
           ca_pubkey: s.home.publicKeyPem,
           cnf_jwk: cnfJwk,
         }),
-      }), { ...s.env, SOLSTONE_ME_ZONE_ID: 'test-zone', SOLSTONE_ME_DNS_API_TOKEN: 'test-token' }, createExecutionContext());
+      }), { ...s.env, SOLSTONE_ME_ZONE_ID: 'test-solstone-me-zone-id', SOLSTONE_ME_DNS_API_TOKEN: 'test-solstone-me-dns-token' }, createExecutionContext());
 
       const unpaid = await register();
       expect(unpaid.status).toBe(402);
