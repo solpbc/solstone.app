@@ -1,4 +1,5 @@
 import { createExecutionContext, env as workerEnv } from 'cloudflare:test';
+import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import contract from '../protocol/service-enable-proof.json';
 import { decryptEmail, hashServiceHandoffNonce } from '../src/crypto.js';
@@ -17,6 +18,7 @@ import {
   seedSpbBinding,
   signStripeWebhook,
 } from './helpers.js';
+import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 
 const ORIGIN = 'https://services.solstone.app';
@@ -324,6 +326,40 @@ describe('one page to allow and pay', () => {
       expect(await rowCount(s.table)).toBe(1);
       const request = await workerEnv.DB.prepare('SELECT * FROM subscription_start_requests').first();
       expect(request).toMatchObject({ checkout_session_ref: 'cs_1', service: s.hosted, subscription_ref: 'sub_cs_1' });
+    });
+
+    // solstone.me comes on when the journal's own registration is accepted, and an unpaid journal
+    // keeps asking for it. So the payment alone has to be what changes the answer.
+    it('solstone.me: the journal is told it needs a subscription until it is paid, then accepted', async () => {
+      const s = await scene({ tag: 'sme' });
+      const till = stripe();
+      const page = await open(s);
+      await pay(s, page);
+      const { publicKey } = await generateKeyPair('EdDSA', { crv: 'Ed25519', extractable: true });
+      const cnfJwk = await exportJWK(publicKey);
+      const register = async () => worker.fetch(new Request(`${ORIGIN}/reach/mcp/bridge-token`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          instance_id: s.home.instanceId,
+          assertion: await mintHomeReachAssertion({
+            instanceId: s.home.instanceId, privateKey: s.home.privateKey,
+            claims: { scope: 'mcp.bridge.register', acme_account_uri: 'https://acme-v02.api.letsencrypt.org/acme/acct/123456' },
+          }),
+          ca_pubkey: s.home.publicKeyPem,
+          cnf_jwk: cnfJwk,
+        }),
+      }), { ...s.env, SOLSTONE_ME_ZONE_ID: 'test-zone', SOLSTONE_ME_DNS_API_TOKEN: 'test-token' }, createExecutionContext());
+
+      const unpaid = await register();
+      expect(unpaid.status).toBe(402);
+      expect(await unpaid.json()).toEqual({ error: 'needs_subscription' });
+      till.pay('cs_1');
+      await till.tellUs(s, 'cs_1');
+      installFakeSolstoneMeZone();
+      const paid = await register();
+      expect(paid.status).toBe(200);
+      expect((await paid.json()).hostname).toMatch(/\.solstone\.me$/);
     });
 
     it.each(['sme', 'spp'])('%s: keeps when it was allowed and which page was agreed to', async (tag) => {
