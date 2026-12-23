@@ -1,4 +1,4 @@
-site.branddayground.abrowserdrawsthemidnightshoweras = um navegador desenha a chuva da meia-noite como rastros parados. este botão reproduz os rastros do jeito que os apps do { $slot-1 } fazem nos dispositivos da apple.
+site.branddayground.abrowserdrawsthemidnightshoweras = um navegador desenha a chuva de meteoros da meia-noite como rastros parados. este botão reproduz os rastros do jeito que os apps do { $slot-1 } fazem nos dispositivos da apple.
 
 site.branddayground.appearance = aparência
 
@@ -40,23 +40,23 @@ site.branddayground.tablet = tablet
 
 site.branddayground.thebrandsystem = o sistema da marca
 
-site.branddayground.thedaygroundissolstonesbackgroundthe = o fundo do dia é o plano de fundo do { $slot-1 }. o logotipo atravessa a tela ao longo do dia e as estrelas aparecem à noite. a especificação completa, uma demonstração interativa e arquivos que um agente pode usar. esta página não carrega nada de servidor de outra pessoa.
+site.branddayground.thedaygroundissolstonesbackgroundthe = o fundo do dia é o plano de fundo do { $slot-1 }. o logotipo atravessa a tela ao longo do dia e as estrelas aparecem à noite. a especificação completa, uma demonstração interativa e arquivos que um agente pode usar. esta página não carrega nada do servidor de mais ninguém.
 
-site.branddayground.theplaygroundrunsthesameengineas = a demonstração interativa usa o mesmo motor deste site. a velocidade é para olhar. num app de verdade, o fundo do dia se move uma vez por minuto.
+site.branddayground.theplaygroundrunsthesameengineas = a demonstração interativa usa o mesmo motor deste site. a velocidade é para você poder ver. num app de verdade, o fundo do dia se move uma vez por minuto.
 
 site.branddayground.thespec = a especificação
 
-site.branddayground.thewatchhasnolightmodeso = o relógio não tem modo claro, então mostra a fileira escura.
+site.branddayground.thewatchhasnolightmodeso = o relógio não tem modo claro, então mostra a linha escura.
 
 site.branddayground.timeofday = hora do dia
 
 site.branddayground.tryitdragthroughadayswitch = experimente. arraste ao longo de um dia, troque as telas, alterne claro e escuro, escolha um lugar e uma data.
 
-site.branddayground.usingthedayground = usando o fundo do dia
+site.branddayground.usingthedayground = como usar o fundo do dia
 
 site.branddayground.watch = relógio
 
-site.branddayground.watchtheshower = ver a chuva
+site.branddayground.watchtheshower = ver a chuva de meteoros
 
 site.branddayground.web = web
 
@@ -88,7 +88,7 @@ site.brandlogo.center = centro
 
 site.brandlogo.chosen = escolhido
 
-site.brandlogo.closedformsareconstructiontargetstheselected = formas fechadas são alvos da construção · a origem selecionada as armazena com precisão finita
+site.brandlogo.closedformsareconstructiontargetstheselected = formas fechadas são alvos da construção · o arquivo-fonte selecionado as armazena com precisão finita
 
 site.brandlogo.closeindex = fechar o índice
 
@@ -108,7 +108,7 @@ site.brandlogo.each36basesectoriselevenparts = cada setor de base de 36° é onz
 
 site.brandlogo.exactsrgbbytesexacthueanglesno = bytes sRGB exatos · ângulos de matiz exatos · nenhuma cor amostrada
 
-site.brandlogo.exactsvgdownload = o { $slot-1 } exato · download
+site.brandlogo.exactsvgdownload = { $slot-1 } exato · baixar
 
 site.brandlogo.ffcc33 = #FFCC33
 
@@ -134,7 +134,7 @@ site.brandlogo.inneredge27452 = borda interna{ $slot-1 }27/4 − √5/2{ $slot-2
 
 site.brandlogo.insideeitherpentagondiagonalsideisthe = dentro de qualquer um dos pentágonos, diagonal ÷ lado é a razão áurea.
 
-site.brandlogo.intendedcadencearoundthefullbasecircle = cadência prevista em torno do círculo de base inteiro · um raio de origem repetido
+site.brandlogo.intendedcadencearoundthefullbasecircle = cadência prevista em torno do círculo de base inteiro · um raio-fonte repetido
 
 site.brandlogo.intheclosedformconstructionbothboundaries = na construção de forma fechada, os dois limites carregam o mesmo { $slot-1 }√5/2{ $slot-2 } de deslocamento. o ar visível entre eles, não.
 
@@ -144,21 +144,21 @@ site.brandlogo.inwardraycurvecomparedwithastraight = curva do raio para dentro, 
 
 site.brandlogo.iscarriedbythetiplatticebefore = φ é carregado pela retícula das pontas antes de aparecer em qualquer fórmula
 
-site.brandlogo.logoat16pixels = logotipo a 16 pixels
+site.brandlogo.logoat16pixels = logotipo em 16 pixels
 
-site.brandlogo.logoat22pixels = logotipo a 22 pixels
+site.brandlogo.logoat22pixels = logotipo em 22 pixels
 
-site.brandlogo.logoat32pixels = logotipo a 32 pixels
+site.brandlogo.logoat32pixels = logotipo em 32 pixels
 
-site.brandlogo.logoat48pixels = logotipo a 48 pixels
+site.brandlogo.logoat48pixels = logotipo em 48 pixels
 
-site.brandlogo.logoat64pixels = logotipo a 64 pixels
+site.brandlogo.logoat64pixels = logotipo em 64 pixels
 
 site.brandlogo.n01logo = 01 · logotipo
 
 site.brandlogo.n02grammar = 02 · gramática
 
-site.brandlogo.n02sourcegrammar = 02 · gramática de origem
+site.brandlogo.n02sourcegrammar = 02 · gramática do arquivo-fonte
 
 site.brandlogo.n03constructionfieldclosedformtargets = 03 · campo de construção · alvos de forma fechada
 
@@ -166,11 +166,11 @@ site.brandlogo.n03field = 03 · campo
 
 site.brandlogo.n04curve = 04 · curva
 
-site.brandlogo.n04rayanatomysourceprecisiontarget = 04 · anatomia do raio · alvo na precisão da origem
+site.brandlogo.n04rayanatomysourceprecisiontarget = 04 · anatomia do raio · alvo na precisão do arquivo-fonte
 
 site.brandlogo.n05cadence = 05 · cadência
 
-site.brandlogo.n05tenraycadencesourceprecisiontarget = 05 · cadência de dez raios · alvo na precisão da origem
+site.brandlogo.n05tenraycadencesourceprecisiontarget = 05 · cadência de dez raios · alvo na precisão do arquivo-fonte
 
 site.brandlogo.n06ring = 06 · anel
 
@@ -204,7 +204,7 @@ site.brandlogo.n33ray = 33° de raio
 
 site.brandlogo.n36apart = 36° de intervalo
 
-site.brandlogo.n453015ofwarmseparation = 45° − 30° = 15° de separação quente.
+site.brandlogo.n453015ofwarmseparation = 45° − 30° = 15° de separação entre tons quentes.
 
 site.brandlogo.n74air = 7/4 de ar
 
@@ -212,7 +212,7 @@ site.brandlogo.n9rotations = + 9 rotações
 
 site.brandlogo.onecenter = um centro.
 
-site.brandlogo.onehalfofonepercentofthe = meio por cento do vão de 27 unidades, e um por cento do raio da ponta, por projeto.
+site.brandlogo.onehalfofonepercentofthe = meio por cento do vão de 27 unidades, e um por cento do raio da ponta, por desenho.
 
 site.brandlogo.oneirrationalunitmovesthroughtheradii = uma unidade irracional percorre os raios e depois desaparece.
 
@@ -230,7 +230,7 @@ site.brandlogo.onerayrepeatedtentimesonering = um raio, repetido dez vezes. um a
 
 site.brandlogo.onesector = um setor
 
-site.brandlogo.onesourceray = um raio de origem
+site.brandlogo.onesourceray = um raio-fonte
 
 site.brandlogo.onlythesidecontourchanges = só o contorno do lado muda
 
@@ -282,13 +282,13 @@ site.brandlogo.selectedcurve = curva selecionada
 
 site.brandlogo.selectedgeometryembeddedexactlythisdeckexplains = geometria selecionada embutida exatamente · esta apresentação explica a construção
 
-site.brandlogo.selectedgeometrystaticselfcontainedanddrawn = geometria selecionada · estática, autocontida e desenhada a partir de uma só origem
+site.brandlogo.selectedgeometrystaticselfcontainedanddrawn = geometria selecionada · estática, autocontida e desenhada a partir de uma só fonte
 
 site.brandlogo.selectedlogoatnativepixelsizes = logotipo selecionado nos tamanhos nativos em pixels
 
 site.brandlogo.slideindex = índice da apresentação
 
-site.brandlogo.sourceconstructionsummary = resumo da construção de origem
+site.brandlogo.sourceconstructionsummary = resumo da construção do arquivo-fonte
 
 site.brandlogo.straightreference = referência reta
 
@@ -306,11 +306,11 @@ site.brandlogo.theadjustmentissmallenoughtopreserve = o ajuste é pequeno o bast
 
 site.brandlogo.theairbetweenrayandring = o ar entre o raio e o anel
 
-site.brandlogo.thealigneddistinctring = alinhado{ $slot-1 }anel distinto.
+site.brandlogo.thealigneddistinctring = o anel distinto{ $slot-1 }alinhado.
 
 site.brandlogo.thealigneddistinctringsollogoconstruction = o anel distinto alinhado · construção do logotipo sol
 
-site.brandlogo.theanchorsstayfixedthesideslean = as âncoras ficam fixas. os lados inclinam para dentro.
+site.brandlogo.theanchorsstayfixedthesideslean = as âncoras ficam fixas. os lados se inclinam para dentro.
 
 site.brandlogo.thecompletelogo = o logotipo completo
 
@@ -322,7 +322,7 @@ site.brandlogo.theirrationaltermsshapethefieldtheir = os termos irracionais dão
 
 site.brandlogo.themathisthebalance = a matemática é o equilíbrio
 
-site.brandlogo.theonlyauthoredcontour = o único contorno de autoria
+site.brandlogo.theonlyauthoredcontour = o único contorno desenhado
 
 site.brandlogo.theonlystrokethatsatisfiesbothchoices = o único traço que satisfaz as duas escolhas
 
@@ -366,13 +366,13 @@ site.brandlogo.w512 = w = √5 − 1/2
 
 site.brandsystem.abuiltaccentispartofhow = { $slot-1 }um acabamento construído{ $slot-2 } faz parte de como a coisa é feita: um vivo, uma nervura, um canal de alça, um fole, uma borda de página. o logotipo nunca fica sobre ele.
 
-site.brandsystem.amemoryyouragentscanworkfrom = uma lembrança a partir da qual seus agentes podem trabalhar.
+site.brandsystem.amemoryyouragentscanworkfrom = uma memória a partir da qual seus agentes podem trabalhar.
 
 site.brandsystem.anobject = um objeto
 
 site.brandsystem.anobjectisagroundonelogo = um objeto é um fundo, um logotipo, no máximo um gráfico e no máximo um acabamento construído, em no máximo duas cores.
 
-site.brandsystem.anobjectusesoneortwocolors = um objeto usa uma ou duas cores, além do fundo. o ouro e o laranja do próprio logotipo são o logotipo, então não entram na conta das duas. um logotipo numa cor, tinta, tom ou foil ocupa uma das duas.
+site.brandsystem.anobjectusesoneortwocolors = um objeto usa uma ou duas cores, além do fundo. o ouro e o laranja do próprio logotipo são o logotipo, então não entram na conta das duas. um logotipo numa só cor, tinta, tom ou foil ocupa uma das duas.
 
 site.brandsystem.asyoulookattheobjectthe = ao olhar o objeto, o logotipo entra no alto à esquerda ao nascer do sol e desce embaixo à direita ao pôr do sol. ele é grande, cortado pela borda, e é o único logotipo do objeto e o único gráfico dele.
 
@@ -396,7 +396,7 @@ site.brandsystem.eveningthelogogoesdownatthe = entardecer: o logotipo desce emba
 
 site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = tudo com que o { $slot-1 } é desenhado, além do próprio logotipo: alguns números, uma paleta fechada, uma espessura de linha, um desenho, um padrão do desenho e uma regra para cada objeto. a maior parte vem da própria geometria do logotipo; o desenho vem do céu sobre denver.
 
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, tinta laranja, depois de um filete laranja curto. sem espaço entre as letras.
+site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, tinta laranja, depois de um filete laranja curto. sem espaçamento extra entre as letras.
 
 site.brandsystem.fromtilecreamforadebossor = a partir do creme tile, para um baixo-relevo ou uma textura em tom. um tom conta como fundo.
 
@@ -420,7 +420,7 @@ site.brandsystem.kind = tipo
 
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }lide{ $slot-2 } · Inter, 19 px, tinta suave
 
-site.brandsystem.liketherestofthebrandpages = como o resto das páginas da marca, esta página não carrega nada de servidor de outra pessoa e não grava cookies.
+site.brandsystem.liketherestofthebrandpages = como o resto das páginas da marca, esta página não carrega nada do servidor de mais ninguém e não grava cookies.
 
 site.brandsystem.material = material
 
@@ -442,21 +442,21 @@ site.brandsystem.onanobjectthewordcomesfrom = num objeto, a palavra vem de uma d
 
 site.brandsystem.onascreenkeeponeringradius = { $slot-1 }numa tela,{ $slot-2 } deixe livre um raio de anel depois das pontas do logotipo. só o fundo entra ali.
 
-site.brandsystem.onascreenthelogocrossesthe = numa tela, o logotipo atravessa a tela o dia todo. isso é { $slot-1 }o fundo do dia{ $slot-2 }. um objeto impresso ou feito escolhe um momento disso.
+site.brandsystem.onascreenthelogocrossesthe = numa tela, o logotipo atravessa a tela o dia todo. isso é { $slot-1 }o fundo do dia{ $slot-2 }. um objeto impresso ou fabricado escolhe um momento dele.
 
 site.brandsystem.onascreenthelogowitha = numa tela: o logotipo com um círculo tracejado a um raio de anel das pontas
 
-site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }um logotipo por objeto.{ $slot-2 } o tamanho e o lugar ficam a olho, na peça de verdade.
+site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }um logotipo por objeto.{ $slot-2 } o tamanho e o lugar são definidos a olho, na peça de verdade.
 
-site.brandsystem.onscreenthehairlineisinkat = na tela, o fio é tinta a 30% no creme, creme a 28% na tinta, ou ouro pleno, e nunca mais fino que 1 px. a impressão transforma isso numa cor sólida, nunca mais fina do que o processo permite.
+site.brandsystem.onscreenthehairlineisinkat = na tela, o fio é tinta a 30% no creme, creme a 28% na tinta, ou ouro pleno, e nunca mais fino que 1 px. a impressão transforma isso numa cor sólida, nunca mais fino do que o processo permite.
 
 site.brandsystem.ontheoutsideofanobjectthe = do lado de fora de um objeto, o padrão do desenho é só contorno, o que chamamos de dose de traço. por dentro, num forro, numa folha de guarda ou num corte pintado, ele pode levar cor em qualquer dose: ouro nos losangos finos e laranja nos largos.
 
 site.brandsystem.outsideconstructiondose = por fora: dose de traço
 
-site.brandsystem.physicalthingsstartonalightground = as coisas físicas começam num fundo claro, e há tinta quando o suporte combina. os valores hex para copiar estão na { $slot-1 }página da marca{ $slot-2 }.
+site.brandsystem.physicalthingsstartonalightground = as coisas físicas começam num fundo claro, e a tinta entra quando o suporte combina com ela. os valores hex para copiar estão na { $slot-1 }página da marca{ $slot-2 }.
 
-site.brandsystem.retiredandnotusedonanythingnew = aposentado, e sem uso em nada novo: a retícula, os tiles, a roseta, o leque, os anéis concêntricos e todo recorte.
+site.brandsystem.retiredandnotusedonanythingnew = aposentados, e sem uso em nada novo: a retícula, os tiles, a roseta, o leque, os anéis concêntricos e todo recorte.
 
 site.brandsystem.seehowagentsreadit = ver como os agentes leem isto
 
@@ -478,7 +478,7 @@ site.brandsystem.thefieldatconstructiondoseinkoutlines = o padrão do desenho na
 
 site.brandsystem.thefieldatfulldosethesame = o padrão do desenho na dose preenchida: os mesmos losangos, alguns preenchidos de ouro e outros de laranja
 
-site.brandsystem.thefieldistheothergraphicit = o padrão do desenho é o outro gráfico. ele é feito de dois losangos, um fino e um largo, a partir dos próprios ângulos do logotipo. eles se encostam aresta com aresta numa pavimentação que nunca se repete, e cada aresta corre nas cinco direções.
+site.brandsystem.thefieldistheothergraphicit = o padrão do desenho é o outro gráfico. ele é feito de dois losangos, um fino e um largo, a partir dos próprios ângulos do logotipo. eles se encostam aresta com aresta numa pavimentação que nunca se repete, e cada aresta segue uma das cinco direções.
 
 site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }o gráfico{ $slot-2 } é { $slot-3 }o instrumento solar{ $slot-4 } ou { $slot-5 }o padrão do desenho{ $slot-6 } na dose de traço. quando o objeto leva o logotipo em { $slot-7 }uma hora do dia{ $slot-8 }, o logotipo também é o gráfico dele.
 
@@ -490,11 +490,11 @@ site.brandsystem.thelogowiththesevenradiias = o logotipo com os sete raios em c�
 
 site.brandsystem.thenumbers = os números
 
-site.brandsystem.thepaletteisclosedfourgroundstwo = a paleta é fechada: quatro fundos, duas tintas, dois tons e um material. a única exceção é o verde e o violeta { $slot-1 }das luzes do norte do fundo do dia{ $slot-2 }, que ficam nas horas mais escuras.
+site.brandsystem.thepaletteisclosedfourgroundstwo = a paleta é fechada: quatro fundos, duas tintas, dois tons e um material. a única exceção é o verde e o violeta { $slot-1 }da aurora boreal do fundo do dia{ $slot-2 }, que ficam nas horas mais escuras.
 
 site.brandsystem.thereisonelineweightthehairline = há uma só espessura de linha, o fio: um décimo do traço do anel, medido no logotipo ao lado, para a linha ficar em proporção ao sol. a ênfase vem da cor, nunca de uma segunda espessura.
 
-site.brandsystem.thesametermsaseverythingonthe = os mesmos termos de tudo na { $slot-1 }página da marca{ $slot-2 }: livre para usar, sem conta, sem e-mail de permissão. em dúvida? pergunte em { $slot-3 }solpbc.org/contact{ $slot-4 }.
+site.brandsystem.thesametermsaseverythingonthe = os mesmos termos que valem para tudo na { $slot-1 }página da marca{ $slot-2 }: livre para usar, sem conta, sem e-mail de permissão. em dúvida? pergunte em { $slot-3 }solpbc.org/contact{ $slot-4 }.
 
 site.brandsystem.thesevenradiiascirclesthefive = os sete raios como círculos, as cinco direções como linhas.
 
@@ -506,7 +506,7 @@ site.brandsystem.thesolarinstrumentisachartof = o instrumento solar é um gráfi
 
 site.brandsystem.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha com ele, e tudo isso vai para o seu diário.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = o sistema da marca do { $slot-1 } reúne os números, as cores e os fundos, uma linha, o instrumento solar, o padrão do desenho, o logotipo numa hora do dia, a palavra e o tipo. esta página não carrega nada de servidor de outra pessoa.
+site.brandsystem.thesolstonebrandsystemthenumbersthe = o sistema da marca do { $slot-1 } reúne os números, as cores e os fundos, uma linha, o instrumento solar, o padrão do desenho, o logotipo numa hora do dia, a palavra e a tipografia. esta página não carrega nada do servidor de mais ninguém.
 
 site.brandsystem.thesystemisbuiltfromsevenradii = o sistema é construído a partir de sete raios e um ângulo. os cinco primeiros são os do próprio logotipo: 5,632, 6,5, 7,368, 9,118 e 13,5, em unidades em que os feixes chegam a 13,5. mais dois levam isso à escala da página e do produto: 13,5 × φ e 13,5 × φ².
 
@@ -516,17 +516,17 @@ site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot
 
 site.brandsystem.tones = tons
 
-site.brandsystem.twotypefacescomfortaafordisplayandinter = duas famílias tipográficas: Comfortaa para destaque e Inter para texto. tudo é minúsculo, então tamanho, peso e cor carregam a hierarquia, por meio de alguns estilos nomeados.
+site.brandsystem.twotypefacescomfortaafordisplayandinter = duas famílias tipográficas: Comfortaa para destaque e Inter para texto. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia, por meio de alguns estilos nomeados.
 
-site.brandsystem.type = tipo
+site.brandsystem.type = tipografia
 
 site.brandsystem.updatednovember15 = atualizado em 15 de novembro
 
 site.brandsystem.use = uso
 
-site.brandsystem.useitlightwithinklineson = use claro, com linhas em tinta sobre creme, ou escuro, com linhas em creme sobre tinta. o logotipo guarda o próprio ouro e o próprio laranja. ele é o único gráfico de um objeto, então nada mais entra junto.
+site.brandsystem.useitlightwithinklineson = use na versão clara, com linhas em tinta sobre creme, ou na escura, com linhas em creme sobre tinta. o logotipo mantém o próprio ouro e o próprio laranja. ele é o único gráfico de um objeto, então nada mais entra junto.
 
-site.brandsystem.usingthis = usando isto
+site.brandsystem.usingthis = como usar isto
 
 site.brandsystem.whatanobjectorapageis = do que um objeto ou uma página é feito. tinta é um fundo pleno, não um modo escuro.
 
@@ -538,9 +538,9 @@ site.download.applesiliconm1ornewermacos15 = apple silicon (M1 ou mais recente){
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.checkitsourstrustsolstoneapp = confira que é nosso: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } percorre os registros assinados que publicamos, inclusive os lançamentos do diário no mac, no { $slot-4 } e no { $slot-5 }. no { $slot-6 }, os { $slot-7 }repositórios apt, dnf e zypper{ $slot-8 } são assinados com a nossa chave OpenPGP ({ $slot-9 }); a chave armored em { $slot-10 } tem um { $slot-11 } acompanhante assinado pela nossa chave de lançamento da plataforma ({ $slot-12 }).
+site.download.checkitsourstrustsolstoneapp = confira se é nosso: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } percorre os registros assinados que publicamos, inclusive as versões do diário no mac, no { $slot-4 } e no { $slot-5 }. no { $slot-6 }, os { $slot-7 }repositórios apt, dnf e zypper{ $slot-8 } são assinados com a nossa chave OpenPGP ({ $slot-9 }); a chave armored em { $slot-10 } tem um { $slot-11 } acompanhante assinado pela nossa chave de lançamento da plataforma ({ $slot-12 }).
 
-site.download.linuxappguide = { $slot-1 } guia do app
+site.download.linuxappguide = guia do app para { $slot-1 }
 
 site.download.onyourphoneortabletsolstoneon = no celular ou no tablet? { $slot-1 }{ $slot-2 } no celular ou no tablet →{ $slot-3 }
 
@@ -556,7 +556,7 @@ site.downloadmac.applesiliconm1ornewer = Apple silicon (M1 ou mais recente)
 
 site.downloadmac.macos15orlater = { $slot-1 } 15 ou posterior
 
-site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }código aberto{ $slot-2 }leia o código no { $slot-3 }: { $slot-4 }o { $slot-5 } app{ $slot-6 } e { $slot-7 }o diário, com o app para mac{ $slot-8 }.
+site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }código aberto{ $slot-2 }leia o código no { $slot-3 }: { $slot-4 }o app { $slot-5 }{ $slot-6 } e { $slot-7 }o diário, com o app para mac{ $slot-8 }.
 
 site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }atualizações por conta própria{ $slot-2 }cada app faz a própria atualização pelo próprio canal assinado.
 
@@ -576,13 +576,13 @@ site.features.afolderofdateddirectoriesmostlyplain = uma pasta de diretórios da
 
 site.features.afolderofdateddirectoriesmostlyplainx0ef519c1 = uma pasta de diretórios datados, em grande parte texto simples, num computador que você escolhe, legível com ferramentas comuns. a busca é construída a partir disso.
 
-site.features.afteracorrectionthesummaryrewrittenand = depois de uma correção: o resumo reescrito, e marcado como você corrigiu.
+site.features.afteracorrectionthesummaryrewrittenand = depois de uma correção: o resumo reescrito, e marcado com "você corrigiu".
 
 site.features.afteryourandroidphonerestartsthesolstone = depois que o seu celular { $slot-1 } reinicia, o app { $slot-2 } espera você tocar no aviso. backups do celular e mudanças para um celular novo não levam o que ainda não chegou ao seu diário.
 
-site.features.agentrecordalt = a página de atividade dos agentes do diário, com contagens de pedidos armazenados e atendidos e uma lista de pedidos do { $slot-1 } recebidos
+site.features.agentrecordalt = a página de atividade dos agentes do diário, com contagens de pedidos armazenados e atendidos e uma lista de pedidos do { $slot-1 }
 
-site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada pedido terminou, sem copiar o conteúdo que foi desvinculado.
+site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada pedido terminou, sem copiar o conteúdo que foi entregue.
 
 site.features.agentrecordcap = cada pedido de um agente conectado fica registrado, com o modo como terminou.
 
@@ -602,15 +602,15 @@ site.features.ajournalonthesamecomputeris = um diário no mesmo computador é en
 
 site.features.all = tudo
 
-site.features.alocalmodelonyourowncomputer = um modelo local no seu próprio computador. ou importe a sua própria chave, entre com o { $slot-1 }, ou use o seu próprio endpoint. ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha para o diário inteiro.
+site.features.alocalmodelonyourowncomputer = um modelo local no seu próprio computador. ou traga a sua própria chave, entre com o { $slot-1 }, ou use o seu próprio endpoint. ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha para o diário inteiro.
 
-site.features.alocalmodelonyourowncomputerx75dfb35e = um modelo local no seu próprio computador, a sua própria chave ou endpoint, a entrada com o { $slot-1 } ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha cobre o diário inteiro, e uma falha nunca manda o seu material para outro lugar em silêncio.
+site.features.alocalmodelonyourowncomputerx75dfb35e = um modelo local no seu próprio computador, a sua própria chave ou endpoint, o seu acesso do { $slot-1 } ou { $slot-2 }processamento confidencial{ $slot-3 }, que { $slot-4 } opera. uma escolha cobre o diário inteiro, e uma falha nunca manda o seu material para outro lugar em silêncio.
 
 site.features.alwaysencryptedintransit = sempre criptografado em trânsito.
 
 site.features.alwaysencryptedintransitwhatadevice = sempre criptografado em trânsito. o que um dispositivo recebe fica nele até o seu diário confirmar que o tem.
 
-site.features.amapofyourdaysthatnever = um mapa dos seus dias que nunca pede um serviço de mapa{ $slot-1 }#{ $slot-2 }
+site.features.amapofyourdaysthatnever = um mapa dos seus dias que nunca consulta um serviço de mapas{ $slot-1 }#{ $slot-2 }
 
 site.features.ameetingssummaryrewrittenaftera = o resumo de uma reunião{ $slot-1 }, reescrito depois de uma correção e marcado { $slot-2 }você corrigiu{ $slot-3 }
 
@@ -624,7 +624,7 @@ site.features.androidwatchwhere = relógio android
 
 site.features.andtwomore = e mais dois
 
-site.features.aneveningsobsidiannotesasyour = as notas do { $slot-1 } de um entardecer, como o seu diário conta.
+site.features.aneveningsobsidiannotesasyour = as notas do { $slot-1 } de uma noite, como o seu diário conta.
 
 site.features.anexportisanordinaryzipanother = uma exportação é um zip comum, que outro diário pode mesclar. desinstalar deixa o seu diário onde estava, e diz onde.
 
@@ -640,9 +640,9 @@ site.features.apictureinthejournalwithits = uma foto no diário, com a legenda
 
 site.features.applehealthouraandstravashownas = app Saúde, Oura, { $slot-1 } e Garmin, mostrados como chegaram, sem médias nem comparações.
 
-site.features.appsoutalt = configurações de privacidade no app { $slot-1 } para { $slot-2 }, com a opção de janela privada do Edge e do Firefox em inglês, apps de gerenciador de senha excluídos por padrão, e palavras-chave de título
+site.features.appsoutalt = configurações de privacidade no app { $slot-1 } para { $slot-2 }, com a opção de janela privada para o Edge e o Firefox configurados em inglês, apps gerenciadores de senhas excluídos por padrão, e palavras-chave de título
 
-site.features.appsoutcap = apps conhecidos de gerenciador de senha começam excluídos; acrescente qualquer app em execução ou uma palavra-chave de título de janela.
+site.features.appsoutcap = gerenciadores de senhas conhecidos começam excluídos; acrescente qualquer app em execução ou uma palavra-chave de título de janela.
 
 site.features.appsoutpeek = veja no app: configurações de apps excluídos no app { $slot-1 } para { $slot-2 }
 
@@ -664,11 +664,11 @@ site.features.bringinwhatyoualreadyhave = importe o que você já tem{ $slot-1 }
 
 site.features.browserextension = extensão de navegador
 
-site.features.bydefaultaheadsetmicrophoneisused = por padrão, o microfone de um fone só é usado enquanto outro app o está usando, para o fone não cair na qualidade de ligação.
+site.features.bydefaultaheadsetmicrophoneisused = por padrão, o microfone do fone só é usado enquanto outro app o está usando, para o fone não cair para a qualidade de ligação.
 
-site.features.calendarsstartoff = calendários começam desligados{ $slot-1 }#{ $slot-2 }
+site.features.calendarsstartoff = calendários começam desativados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } e exportações do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Apple Notes pelo app solstone para mac, arquivos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportações do { $slot-1 }, do { $slot-2 } e do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Diário da Apple, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Notas da Apple pelo app solstone para mac, arquivos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
 
 site.features.checkingandleaving = conferir e sair
 
@@ -694,39 +694,39 @@ site.features.claudeconnectedonthesamecomputeras = { $slot-1 }, conectado no mes
 
 site.features.claudeconnectedwiththekindsofmaterial = { $slot-1 }, conectado, com os tipos de material que pode ver
 
-site.features.claudesnotesfromthedemoyear = { $slot-1 }, notas do ano de demonstração, cada uma sua para excluir.
+site.features.claudesnotesfromthedemoyear = as notas do { $slot-1 } no ano de demonstração, cada uma sua, que você pode excluir.
 
 site.features.confidentialprocessingthatchecksbeforeitsends = processamento confidencial que confere antes de enviar{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 } ou outra caixa IMAP, e o e-mail que você escreveu entra ao lado da mensagem que cada resposta atendeu. o seu diário lê a caixa só para leitura, com sol pbc fora da entrada e da sincronização, e nada entra até você escolher qual e-mail. e-mail que você exclui da caixa também sai do seu diário.
+site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 } ou outra caixa IMAP, e o e-mail que você escreveu entra ao lado da mensagem que ele respondeu. o seu diário acessa a caixa somente para leitura, com sol pbc fora do acesso e da sincronização, e nada entra até você escolher quais e-mails. e-mail que você exclui da caixa também sai do seu diário.
 
-site.features.connectgranolawithyourownpersonalapi = conecte o { $slot-1 } com a sua própria chave de API pessoal, que vem com o { $slot-2 } Business e o Enterprise. as suas reuniões entram com as transcrições, os resumos e as notas privadas, e reuniões novas e editadas seguem em até uma hora. o seu diário usa a chave só para ler as suas reuniões no { $slot-3 }.
+site.features.connectgranolawithyourownpersonalapi = conecte o { $slot-1 } com a sua própria chave de API pessoal, que vem com o { $slot-2 } Business e o Enterprise. as suas reuniões entram com as transcrições, os resumos e as notas privadas, e reuniões novas e editadas chegam em até uma hora. o seu diário usa a chave só para ler as suas reuniões no { $slot-3 }.
 
-site.features.deletearecordinganimportora = exclua uma gravação, { $slot-1 }uma importação{ $slot-2 } ou um período, e isso vai para a lixeira. um período leva tudo a partir dali. o seu diário escreve de novo as atividades e os relatos desses dias e dessas semanas a partir do que resta. no mac e no { $slot-3 }, quando você apaga da lixeira, também pode excluir { $slot-4 }dos seus backups{ $slot-5 }, para uma restauração não poder trazer de volta.
+site.features.deletearecordinganimportora = exclua uma gravação, { $slot-1 }uma importação{ $slot-2 } ou um período, e isso vai para a lixeira. um período leva tudo daquele intervalo. o seu diário escreve de novo as atividades e os textos gerados desses dias e dessas semanas a partir do que resta. no mac e no { $slot-3 }, quando você apaga da lixeira, também pode remover { $slot-4 }dos seus backups{ $slot-5 }, para uma restauração não poder trazer de volta.
 
 site.features.deletingreacheswhatwasmadefromit = excluir alcança o que foi feito a partir disso{ $slot-1 }#{ $slot-2 }
 
-site.features.doesitdothat = isso faz isso?
+site.features.doesitdothat = ele faz isso?
 
 site.features.eachagentkeepsitsmemoriesinyour = cada agente guarda as próprias lembranças no seu diário, onde você pode ler e excluir. um agente que você não usa há um tempo entra em pausa até você retomar.
 
-site.features.eachdaygetsasummaryofwhat = cada dia ganha um resumo do que aconteceu nele. cada semana mostra uma lembrança de cada dia, impressa como foi guardada. e o ano inteiro cabe numa página, cada dia colorido pelo quanto o seu diário guarda dele.
+site.features.eachdaygetsasummaryofwhat = cada dia ganha um resumo do que aconteceu nele. cada semana mostra uma lembrança de cada dia, impressa como foi guardada. e o ano inteiro cabe numa página, cada dia colorido conforme o quanto o seu diário guarda dele.
 
 site.features.eachdaygetsasummaryofwhatx9ce16718 = cada dia ganha um resumo do que aconteceu nele. cada semana mostra uma lembrança de cada dia, impressa como foi guardada. e o ano inteiro cabe numa página.
 
 site.features.eachmemorywithitsdeletebutton = cada lembrança, com o botão de excluir.
 
-site.features.eachoneisencryptedpaddedtothe = cada uma é { $slot-1 }criptografada, preenchida até o mesmo tamanho{ $slot-2 } para o comprimento não revelar nada, e aberta só no seu celular. desligada até você ligar.
+site.features.eachoneisencryptedpaddedtothe = cada uma é { $slot-1 }criptografada, preenchida até o mesmo tamanho{ $slot-2 } para o comprimento não revelar nada, e aberta só no seu celular. desativada até você ativar.
 
 site.features.eachscreenshotyoutakecomesintoyour = cada captura de tela que você faz entra no seu diário no minuto em que você a fez. quando o pensamento está configurado, o seu diário coloca capturas de tela e fotos ao lado das atividades que ajudam você a lembrar, e uma foto que você remove de uma atividade, ou move para outra, fica assim.
 
 site.features.encryptednotifications = notificações criptografadas{ $slot-1 }#{ $slot-2 }
 
-site.features.everycalendarstartsoffincludingonesyou = todo calendário começa desligado, inclusive os que você adiciona depois. você escolhe quais entram, e desde quando.
+site.features.everycalendarstartsoffincludingonesyou = todo calendário começa desativado, inclusive os que você adiciona depois. você escolhe quais entram, e desde quando.
 
 site.features.exportasanordinaryzip = exportar, como um zip comum.
 
-site.features.fixwhospokeorwhathappenedonce = corrija quem falou ou o que aconteceu uma vez, e o resto do seu diário acompanha.
+site.features.fixwhospokeorwhathappenedonce = corrija uma vez quem falou ou o que aconteceu, e o resto do seu diário acompanha.
 
 site.features.folderalt = a pasta do diário de demonstração aberta no Finder: pastas de dia datadas, diretórios stream, e arquivos audio.flac, audio.jsonl e stream.json
 
@@ -740,15 +740,15 @@ site.features.foreachagentchoosewhatitmay = para cada agente, { $slot-1 }escolha
 
 site.features.garminwhere = Garmin
 
-site.features.howanagentreachesyourjournal = como um agente chega ao seu diário.
+site.features.howanagentreachesyourjournal = como um agente se conecta ao seu diário.
 
 site.features.howlongoriginalmediaiskept = por quanto tempo a mídia original fica guardada.
 
-site.features.importedtranscriptskeeptheirownwordsand = transcrições importadas mantêm as próprias palavras e os próprios tempos{ $slot-1 }#{ $slot-2 }
+site.features.importedtranscriptskeeptheirownwordsand = transcrições importadas mantêm as próprias palavras e os próprios horários{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona.v2 = ele recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ele tira termos de busca e dados de login dos endereços, e nunca roda em janelas privadas.
+site.features.ittakesinthewordsona.v2 = ela recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ela remove termos de busca e dados de acesso dos endereços, e nunca roda em janelas privadas.
 
-site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, telugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
+site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, télugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
 
 site.features.languageshead = o solstone no seu idioma
 
@@ -758,7 +758,7 @@ site.features.leaveoutothervoicesx364e33d3 = deixar de fora as outras vozes{ $sl
 
 site.features.leavingisbuiltin = sair faz parte{ $slot-1 }#{ $slot-2 }
 
-site.features.letyouragentsreadfromyourjournal = deixe os seus agentes lerem a partir do seu diário, mas só o que você deixa que vejam
+site.features.letyouragentsreadfromyourjournal = deixe os seus agentes lerem o que há no seu diário, mas só o que você deixar que vejam
 
 site.features.linksthatopenyourjournalatthe = links que abrem o seu diário no lugar certo{ $slot-1 }#{ $slot-2 }
 
@@ -768,21 +768,21 @@ site.features.localconfidentialprocessingoryourownmodel = local, processamento c
 
 site.features.lockbody = defina um PIN para o seu painel, ou abra com a impressão digital, o rosto ou a senha no mac, no windows, no android, no iphone e no ipad. é para quem pega o seu celular ou senta ao seu computador. o que você compartilha continua indo para o seu diário, e os seus agentes continuam trabalhando.
 
-site.features.lockhead = tranque o seu painel
+site.features.lockhead = bloqueie o seu painel
 
 site.features.macbrowserextension = { $slot-1 }mac{ $slot-2 } · extensão de navegador
 
 site.features.n13mayreadingsandcountsasthey = 13 de maio: leituras e contagens, como chegaram.
 
-site.features.n22octoberthejournalssummaryof = 22 de outubro: o resumo do dia feito pelo diário, e as atividades do entardecer.
+site.features.n22octoberthejournalssummaryof = 22 de outubro: o resumo do dia feito pelo diário, e as atividades da noite.
 
 site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }apps nativos em cada plataforma{ $slot-2 }, extensões de navegador e { $slot-3 }o seu relógio{ $slot-4 }.
 
 site.features.nothingissentuntilyousayit = nada é enviado até você dizer que é o seu diário{ $slot-1 }#{ $slot-2 }
 
-site.features.obsidiannotescomeinontheirown = { $slot-1 } notas entram sozinhas{ $slot-2 }#{ $slot-3 }
+site.features.obsidiannotescomeinontheirown = notas do { $slot-1 } entram sozinhas{ $slot-2 }#{ $slot-3 }
 
-site.features.offuntilyouturniton = desligado até você ligar.
+site.features.offuntilyouturniton = desativado até você ativar.
 
 site.features.onameetingwhosaiditwhat = numa reunião: quem disse, o que de fato aconteceu, ou uma gravação tocando.
 
@@ -792,21 +792,21 @@ site.features.onedayofthedemojournalas = um dia do diário de demonstração, co
 
 site.features.onlinuxonlyyourowndesktop = no { $slot-1 }, só a sua própria área de trabalho{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = no mac e no { $slot-1 }, apps que você deixa de fora { $slot-2 }nunca aparecem nas suas imagens da tela{ $slot-3 }. apps conhecidos de gerenciador de senha começam de fora.
+site.features.onmacandwindowsappsyouleave = no mac e no { $slot-1 }, apps que você deixa de fora { $slot-2 }nunca aparecem nas suas imagens da tela{ $slot-3 }. gerenciadores de senhas conhecidos começam de fora.
 
 site.features.onthesamecomputeronyourown = no mesmo computador, na sua própria rede, em { $slot-1 }, ou num endereço seu. { $slot-2 }conecte um agente{ $slot-3 }.
 
 site.features.onyourownvpnorthroughprivate = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que não lê o que passa.
 
-site.features.onyourownvpnorthroughprivatexd61cceae = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que repassa tráfego criptografado que não lê. a rede privada é grátis, não pede entrada, e o código é aberto.
+site.features.onyourownvpnorthroughprivatexd61cceae = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que repassa tráfego criptografado que não lê. a rede privada é grátis, não exige que você entre, e o código é aberto.
 
 site.features.peoplewiththephotoyouchoose = pessoas, com a foto que você escolhe{ $slot-1 }#{ $slot-2 }
 
-site.features.photosbody = conecte a biblioteca do Photos no mac, no iphone ou no ipad. o app lê só os detalhes da foto primeiro, você escolhe até onde voltar, e o seu diário importa apenas as fotos que escolhe dos seus dias. fotos ocultas nunca são lidas, e nada na sua biblioteca muda.
+site.features.photosbody = conecte a biblioteca do app Fotos no mac, no iphone ou no ipad. o app lê só os detalhes da foto primeiro, você escolhe até onde voltar, e o seu diário importa apenas as fotos que escolhe dos seus dias. fotos ocultas nunca são lidas, e nada na sua biblioteca muda.
 
 site.features.photoshead = a sua biblioteca de fotos, sem copiar tudo
 
-site.features.placesarenamedfromdatathatcomes = os lugares ganham nome a partir de dados que vêm com o seu diário, e o texto diz o quanto há de certeza: perto, em ou junto.
+site.features.placesarenamedfromdatathatcomes = os lugares ganham nome a partir de dados que vêm com o seu diário, e o texto diz o quanto há de certeza: perto de, dentro de ou em.
 
 site.features.pointtheappatavaultand = aponte o app para um cofre e as suas notas entram no seu diário. ele recebe o cofre e nunca o altera.
 
@@ -814,23 +814,23 @@ site.features.privacybuiltin = privacidade já inclusa
 
 site.features.quotessaidbyyouinaweek = falas suas numa semana
 
-site.features.reachyourjournalfromanywhereonany = chegue ao seu diário de qualquer lugar, em qualquer dispositivo
+site.features.reachyourjournalfromanywhereonany = conecte-se ao seu diário de qualquer lugar, em qualquer dispositivo
 
-site.features.reachyourjournalfromanywhereonanyxfeca493e = chegue ao seu diário de qualquer lugar, em qualquer dispositivo{ $slot-1 }#{ $slot-2 }
+site.features.reachyourjournalfromanywhereonanyxfeca493e = conecte-se ao seu diário de qualquer lugar, em qualquer dispositivo{ $slot-1 }#{ $slot-2 }
 
 site.features.readthemdeletethemandtheystay = leia, exclua, e elas continuam excluídas.
 
-site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }lançamentos{ $slot-2 } são assinados, a maioria tem { $slot-3 }registro público{ $slot-4 }, e { $slot-5 }o { $slot-6 } instalador{ $slot-7 } não roda sem conferir a assinatura.
+site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }versões{ $slot-2 } são assinadas, a maioria tem { $slot-3 }registro público{ $slot-4 }, e { $slot-5 }o instalador para { $slot-6 }{ $slot-7 } não roda sem conferir a assinatura.
 
-site.features.releasesyoucancheck = lançamentos que você pode conferir{ $slot-1 }#{ $slot-2 }
+site.features.releasesyoucancheck = versões que você pode conferir{ $slot-1 }#{ $slot-2 }
 
 site.features.remembering = lembrar
 
-site.features.saidbyyoutheweekof30 = dito por você, a semana de 30 de novembro.
+site.features.saidbyyoutheweekof30 = dito por você, na semana de 30 de novembro.
 
 site.features.samecomputeronepress = mesmo computador, um toque{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = diga quem falou, o que de fato aconteceu, ou que era um vídeo tocando. o informe do dia, as pessoas e { $slot-1 }a semana{ $slot-2 } acompanham, e você pode remover a correção depois.
+site.features.saywhospokewhatactuallyhappenedor = diga quem falou, o que de fato aconteceu, ou que era um vídeo tocando. o resumo do dia, as pessoas e { $slot-1 }a semana{ $slot-2 } acompanham, e você pode remover a correção depois.
 
 site.features.searchresultsforromeointhedemo = resultados da busca por Romeo no diário de demonstração
 
@@ -876,13 +876,13 @@ site.features.seeitinajournalthejournalxd037b82f = veja num diário: as configur
 
 site.features.seeitinajournalthejournalxed61775e = veja num diário: a página de pensamento do diário{ $slot-1 }, com o local ativo
 
-site.features.seeitinajournaltheleave = veja num diário: a opção deixar de fora as outras vozes
+site.features.seeitinajournaltheleave = veja num diário: a opção de deixar de fora as outras vozes
 
-site.features.seeitinajournaltheways = veja num diário: os caminhos pelos quais um agente chega ao diário
+site.features.seeitinajournaltheways = veja num diário: as formas como um agente se conecta ao diário
 
-site.features.seeitinajournalyourjournal = veja num diário: o relato do seu diário{ $slot-1 } sobre notas de um { $slot-2 } cofre
+site.features.seeitinajournalyourjournal = veja num diário: o relato do seu diário{ $slot-1 } sobre notas de um cofre do { $slot-2 }
 
-site.features.sharingbody = compartilhe uma vivência do seu diário com uma pessoa ou um grupo pelo Atmosphere. escolha o que vai junto, deixe de fora pessoas, lugares ou momentos, e veja antes de ir. o que outras pessoas compartilham com você fica separado das suas próprias lembranças, e o que você compartilha vai entre o seu diário e os hosts do Atmosphere, nunca por sol pbc.
+site.features.sharingbody = compartilhe uma vivência do seu diário com uma pessoa ou um grupo pelo Atmosphere. escolha o que vai junto, deixe de fora pessoas, lugares ou momentos, e veja uma prévia antes de enviar. o que outras pessoas compartilham com você fica separado das suas próprias lembranças, e o que você compartilha vai entre o seu diário e os hosts do Atmosphere, nunca passando por sol pbc.
 
 site.features.sharinghead = compartilhe uma vivência com as pessoas que você escolhe
 
@@ -894,21 +894,21 @@ site.features.sitescap = deixe de fora qualquer site na extensão { $slot-1 } e 
 
 site.features.sitespeek = veja na extensão { $slot-1 } as configurações de sites de fora
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 } opera. o seu diário verifica a compilação publicada antes de enviar e, se a verificação não puder terminar, nada é enviado. nenhum conteúdo é retido, nenhuma pessoa revisa, e nada é usado para treinar.
+site.features.solpbcrunsityourjournalverifies = quem opera é { $slot-1 }. o seu diário verifica a compilação publicada antes de enviar e, se a verificação não puder terminar, nada é enviado. nenhum conteúdo é retido, nenhuma pessoa revisa, e nada é usado para treinar.
 
 site.features.somanycapabilitiessearchorfilterby = tantas capacidades. busque, ou filtre por dispositivo
 
-site.features.sourcesalt = o app { $slot-1 } para { $slot-2 }, conectado, com tiles de origem separados e interruptores: áudio desligado, e tela, Obsidian e capturas de tela ligados, ao lado de importar e adicionar mais
+site.features.sourcesalt = o app { $slot-1 } para { $slot-2 }, conectado, com tiles de fonte separados e interruptores: áudio desativado, e tela, Obsidian e capturas de tela ativados, ao lado de importar e adicionar mais
 
-site.features.sourcesbody = ligue a tela, o áudio, os navegadores, o { $slot-1 }, as capturas de tela ou as pastas, um de cada vez, no app { $slot-2 } e pause qualquer um quando quiser.
+site.features.sourcesbody = ative a tela, o áudio, os navegadores, o { $slot-1 }, as capturas de tela ou as pastas, um de cada vez, no app { $slot-2 }, e pause qualquer um quando quiser.
 
-site.features.sourcescap = cada origem liga ou desliga por conta própria no { $slot-1 } app.
+site.features.sourcescap = cada fonte é ativada ou desativada separadamente no app { $slot-1 }.
 
-site.features.sourceshead = cada origem tem o próprio interruptor
+site.features.sourceshead = cada fonte tem o próprio interruptor
 
-site.features.sourcesondevicesyoulivewith = origens nos dispositivos com que você vive
+site.features.sourcesondevicesyoulivewith = fontes nos dispositivos com que você convive
 
-site.features.sourcespeek = veja no app: controles de origem no app { $slot-1 } para { $slot-2 }
+site.features.sourcespeek = veja no app: controles das fontes no app { $slot-1 } para { $slot-2 }
 
 site.features.streamingvideostepsaside = vídeo em streaming fica de lado{ $slot-1 }#{ $slot-2 }
 
@@ -924,7 +924,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "isto não está certo" 
 
 site.features.theaudiowhatyourjournalrecognizedin = o áudio, o que o seu diário reconheceu nele, o resumo do diário e as suas correções ficam guardados como coisas diferentes.
 
-site.features.thedemojournals2025asa = o 2025 do diário de demonstração{ $slot-1 } como uma grade de dias, cada um colorido por quantas atividades guarda
+site.features.thedemojournals2025asa = o ano de 2025 do diário de demonstração{ $slot-1 } como uma grade de dias, cada um colorido por quantas atividades guarda
 
 site.features.thedemojournalsuniquemark = a marca única do diário de demonstração.
 
@@ -950,19 +950,19 @@ site.features.thejournalsnetworkpageyourown = a página de rede do diário{ $slo
 
 site.features.thejournalsretentionsettings = as configurações de retenção do diário{ $slot-1 }
 
-site.features.thejournalssummaryofwednesday22 = o resumo do diário{ $slot-1 } de quarta-feira, 22 de outubro, no diário de demonstração, com as atividades do entardecer{ $slot-2 } abaixo
+site.features.thejournalssummaryofwednesday22 = o resumo do diário{ $slot-1 } de quarta-feira, 22 de outubro, no diário de demonstração, com as atividades da noite{ $slot-2 } abaixo
 
-site.features.thejournalsthinkingpagelocalactive = a página de pensamento do diário{ $slot-1 }: local, ativo; processamento confidencial e o seu próprio modelo, desligados
+site.features.thejournalsthinkingpagelocalactive = a página de pensamento do diário{ $slot-1 }: local, ativo; processamento confidencial e o seu próprio modelo, desativados
 
 site.features.thejournalsthinkingpagewithlocal = a página de pensamento do diário{ $slot-1 }, com o local ativo
 
-site.features.theleaveoutothervoicessetting = a opção deixar de fora as outras vozes
+site.features.theleaveoutothervoicessetting = a opção de deixar de fora as outras vozes
 
-site.features.theleaveoutothervoicessettingswitched = a opção deixar de fora as outras vozes, desligada
+site.features.theleaveoutothervoicessettingswitched = a opção de deixar de fora as outras vozes, desativada
 
 site.features.thelist = a lista
 
-site.features.themicrophoneneverturnsitselfbackon = o microfone nunca volta a ligar sozinho{ $slot-1 }#{ $slot-2 }
+site.features.themicrophoneneverturnsitselfbackon = o microfone nunca se reativa sozinho{ $slot-1 }#{ $slot-2 }
 
 site.features.theoneswedshowyoufirst = os que mostraríamos primeiro, com telas
 
@@ -980,7 +980,7 @@ site.features.thethatsnotrightmenuon = o menu { $slot-1 }isto{ $slot-2 } não es
 
 site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o local ativo. pedidos de modelo ficam no computador do seu diário.
 
-site.features.thewaysanagentreachesthejournal = os caminhos pelos quais um agente chega ao diário
+site.features.thewaysanagentreachesthejournal = as formas como um agente se conecta ao diário
 
 site.features.thewaysin = os caminhos de entrada.
 
@@ -988,13 +988,13 @@ site.features.theweekof30novemberinthe = a semana de 30 de novembro no diário d
 
 site.features.theweekof30novemberonememory = a semana de 30 de novembro, uma lembrança de cada dia.
 
-site.features.thewordsandthetimescomefrom = as palavras e os tempos vêm do arquivo. o seu diário pode acrescentar tópicos e o cenário, e nada mais.
+site.features.thewordsandthetimescomefrom = as palavras e os horários vêm do arquivo. o seu diário pode acrescentar tópicos e o contexto, e nada mais.
 
-site.features.thewordsastranscribedwithapossible = as palavras como transcritas, com um nome possível ao lado.
+site.features.thewordsastranscribedwithapossible = as palavras como foram transcritas, com um nome possível ao lado.
 
-site.features.thewordsofameetingastranscribed = as palavras de uma reunião, como transcritas.
+site.features.thewordsofameetingastranscribed = as palavras de uma reunião, como foram transcritas.
 
-site.features.thewordsofameetingeachline = as palavras de uma reunião, cada fala com quem disse. o resumo do diário dos mesmos minutos fica no próprio lugar.
+site.features.thewordsofameetingeachline = as palavras de uma reunião, cada fala com quem disse. o resumo que o diário faz desses mesmos minutos fica em um lugar próprio.
 
 site.features.thinkinghappenswhereyouchoose = o pensamento acontece onde você escolhe
 
@@ -1006,13 +1006,13 @@ site.features.toyourownstorageorstoragesol = para o seu próprio armazenamento, 
 
 site.features.tryvoicescalendarwindowsdelete = experimente vozes, calendário, { $slot-1 }, excluir
 
-site.features.turnitonandeachnewrecording = ligue, e cada gravação nova é conferida com a sua voz salva. trechos em que só outras pessoas falam ficam de fora antes de qualquer outra coisa trabalhar neles.
+site.features.turnitonandeachnewrecording = ative, e cada gravação nova é conferida com a sua voz salva. trechos em que só outras pessoas falam ficam de fora antes de qualquer outra coisa trabalhar neles.
 
-site.features.turnitonandstretcheswhereonly = ligue, e trechos em que só outras pessoas falam ficam de fora antes de qualquer outra coisa trabalhar neles.
+site.features.turnitonandstretcheswhereonly = ative, e trechos em que só outras pessoas falam ficam de fora antes de qualquer outra coisa trabalhar neles.
 
-site.features.turnonterminalandyourtmuxsessions = ligue o terminal e as suas sessões de tmux entram no seu diário { $slot-1 }como texto{ $slot-2 }, não como capturas de tela, enquanto você digita nelas.
+site.features.turnonterminalandyourtmuxsessions = ative o terminal e as suas sessões de tmux entram no seu diário { $slot-1 }como texto{ $slot-2 }, não como capturas de tela, enquanto você digita nelas.
 
-site.features.twoiconstwocolorsandtwowords = dois ícones, duas cores e duas palavras, ligados criptograficamente, para uma verificação visual rápida.
+site.features.twoiconstwocolorsandtwowords = dois ícones, duas cores e duas palavras, vinculados criptograficamente, para uma verificação visual rápida.
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = dois ícones, duas cores e duas palavras, calculados no seu próprio dispositivo. se alguém trocasse o seu { $slot-1 }link de pareamento{ $slot-2 }, você veria uma marca que não é a sua.
 
@@ -1054,7 +1054,7 @@ site.features.youragentcangiveyoulinksto = o seu agente pode dar links para uma 
 
 site.features.youragents = os seus agentes
 
-site.features.youragentsreachyourjournaltheway = os seus agentes chegam ao seu diário do jeito que você escolhe{ $slot-1 }#{ $slot-2 }
+site.features.youragentsreachyourjournaltheway = os seus agentes se conectam ao seu diário do jeito que você escolhe{ $slot-1 }#{ $slot-2 }
 
 site.features.youragentsreadonlywhatyoulet = os seus agentes leem só o que você deixa que vejam{ $slot-1 }#{ $slot-2 }
 
@@ -1068,13 +1068,13 @@ site.features.youremailwhatyouwroteandwhat = o seu e-mail: o que você escreveu 
 
 site.features.yourgranolameetingscomein = as suas reuniões do { $slot-1 } entram{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = o seu diário acha rostos nas gravações das suas reuniões e oferece fotos na página de cada pessoa. escolha uma, diga que não é a pessoa, ou não escolha nenhuma. vem ligado por padrão, e você pode desligar e apagar os dados de rosto nas configurações.
+site.features.yourjournalfindsfacesinyourmeeting = o seu diário acha rostos nas gravações das suas reuniões e oferece fotos na página de cada pessoa. escolha uma, diga que não é a pessoa, ou não escolha nenhuma. vem ativado por padrão, e você pode desativar e apagar os dados de rosto nas configurações.
 
 site.features.yourjournalisjustafolderyou = o seu diário é só uma pasta que você guarda
 
 site.features.yourjournalisjustafolderyouxd4cfecad = o seu diário é só uma pasta que você guarda{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = o relato do seu diário{ $slot-1 } das notas de um { $slot-2 } cofre
+site.features.yourjournalsaccountofnotesfrom = o relato do seu diário{ $slot-1 } sobre as notas de um cofre do { $slot-2 }
 
 site.features.yourownnetworkbydefaultprivatenetwork = a sua própria rede por padrão. rede privada, quando você a quer de qualquer lugar.
 
@@ -1100,9 +1100,9 @@ site.featuresbrowser.showingzero = mostrando 0 capacidades. tente uma palavra ma
 
 site.featuresbrowser.tryashorterwordoranydevice = . tente uma palavra mais curta, ou "qualquer dispositivo".
 
-site.featurescustody.afileyourjournalturnedawayis = um arquivo que o seu diário recusou é tentado de novo mais tarde, e não sem parar na sua bateria.
+site.featurescustody.afileyourjournalturnedawayis = um arquivo que o seu diário recusou é reenviado mais tarde, em vez de várias vezes seguidas, gastando a sua bateria.
 
-site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 }: o remetente, e como o material que espera segue o seu pareamento
+site.featurescustody.androidssenderandhowwaitingmaterial = o envio no { $slot-1 }, e como o material em espera acompanha o seu pareamento
 
 site.featurescustody.anillustrationoffiveminutesona = uma ilustração de cinco minutos num celular, não uma tela do app
 
@@ -1114,7 +1114,7 @@ site.featurescustody.areportoneveryfile = um relatório de cada arquivo
 
 site.featurescustody.available = disponível
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de qualquer coisa ir, o app { $slot-1 } para { $slot-2 } confere que continua pareado com o mesmo diário, e um envio que já começou nunca é cancelado.
+site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de enviar qualquer coisa, o app { $slot-1 } para { $slot-2 } confere que continua pareado com o mesmo diário, e um envio que já começou nunca é cancelado.
 
 site.featurescustody.checkseachfileagainst = confere cada arquivo com
 
@@ -1122,13 +1122,13 @@ site.featurescustody.checksitsowncopyagain = confere a própria cópia de novo
 
 site.featurescustody.eachfilegoestoyourjournalwith = cada arquivo vai para o seu diário com a sua impressão digital.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = cada arquivo recebe uma impressão digital com { $slot-1 } no dispositivo. o seu diário confere cada arquivo com a impressão digital antes de escrevê-lo, se puder, e relata cada arquivo com um de três estados: { $slot-2 }, { $slot-3 } (já guardava este arquivo exato) ou { $slot-4 }. só os dois primeiros deixam o dispositivo remover a própria cópia, e antes disso o dispositivo confere que o próprio arquivo ainda bate com a impressão digital que enviou.
+site.featurescustody.eachfileisfingerprintedwithsha256 = cada arquivo recebe uma impressão digital com { $slot-1 } no dispositivo. o seu diário confere cada arquivo com a impressão digital antes de gravá-lo, se puder, e informa o resultado de cada arquivo com um de três estados: { $slot-2 }, { $slot-3 } (já guardava este arquivo exato) ou { $slot-4 }. só os dois primeiros deixam o dispositivo remover a própria cópia, e antes disso o dispositivo confere que o próprio arquivo ainda bate com a impressão digital que enviou.
 
 site.featurescustody.eachfiletheapptakesinwaits = cada arquivo que o app recebe espera no computador até o seu diário confirmar que o tem.
 
 site.featurescustody.everyapp = cada app
 
-site.featurescustody.everysolstoneapp = cada { $slot-1 } app
+site.featurescustody.everysolstoneapp = cada app { $slot-1 }
 
 site.featurescustody.everysolstoneappfollowsthesamerule = cada app { $slot-1 } segue a mesma regra. onde o dispositivo traz algo próprio, está aqui.
 
@@ -1152,11 +1152,11 @@ site.featurescustody.ifyouunpairormovetoanother = se você desparear ou mudar pa
 
 site.featurescustody.inyourjournal = no seu diário
 
-site.featurescustody.itremovesonlywhatwaswrittenor = remove só o que foi escrito ou já guardado. qualquer outra coisa fica, e vai de novo mais tarde.
+site.featurescustody.itremovesonlywhatwaswrittenor = remove só o que foi gravado ou já estava guardado. qualquer outra coisa fica, e vai de novo mais tarde.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = relata cada arquivo: escrito, já guardado, ou recebido, não escrito.
+site.featurescustody.itreportsoneveryfilewrittenalready = informa o resultado de cada arquivo: gravado, já guardado, ou recebido, mas não gravado.
 
-site.featurescustody.itsfingerprintthenwritesitifit = a impressão digital, e depois escreve se puder
+site.featurescustody.itsfingerprintthenwritesitifit = a impressão digital, e depois grava se puder
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -1174,7 +1174,7 @@ site.featurescustody.onyourphone = no seu celular
 
 site.featurescustody.oralreadyheld = ou já guardado
 
-site.featurescustody.removesonlywhatwaswritten = remove só o que foi escrito
+site.featurescustody.removesonlywhatwaswritten = remove só o que foi gravado
 
 site.featurescustody.safesecuresyncbetweenyourdevicesand = sincronização segura e protegida entre os seus dispositivos e o seu diário · { $slot-1 }
 
@@ -1188,13 +1188,13 @@ site.featurescustody.stepthroughit = percorrer o passo a passo
 
 site.featurescustody.thedevice = o dispositivo
 
-site.featurescustody.thedeviceandyourjournalcompareeach = o dispositivo e o seu diário comparam cada arquivo pela impressão digital. o seu diário relata cada arquivo, e o dispositivo confere a própria cópia de novo antes de remover qualquer coisa.
+site.featurescustody.thedeviceandyourjournalcompareeach = o dispositivo e o seu diário comparam cada arquivo pela impressão digital. o seu diário informa o resultado de cada arquivo, e o dispositivo confere a própria cópia de novo antes de remover qualquer coisa.
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }o dispositivo{ $slot-2 } confere a própria cópia de novo.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }o dispositivo{ $slot-2 } tira a impressão digital de cada arquivo.
 
-site.featurescustody.theexactaccount = a conta exata
+site.featurescustody.theexactaccount = a descrição exata
 
 site.featurescustody.thefileseachwithitsfingerprint = os arquivos, cada um com a sua impressão digital
 
