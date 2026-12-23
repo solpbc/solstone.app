@@ -207,7 +207,7 @@ ONE_PAGE_CHECKOUT = "sme spp spb"
 # Each needs to be in ONE_PAGE_CHECKOUT too. Taking one out stops new checkouts; ones already open
 # still settle. Once spp or spb has been in, don't go back to a version from before both were sold
 # this way: it would settle their purchases as solstone.me's.
-GUEST_CHECKOUT = "sme"
+GUEST_CHECKOUT = "sme spp spb"
 # /terms serves the combined services Terms of Service.
 # /legal, /services/backup/terms, and /services/processing/terms permanently redirect there.
 RELAY_GRANT_URL = "https://link.solstone.app"

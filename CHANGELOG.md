@@ -4,6 +4,7 @@
 
 ### added
 
+- you can buy confidential processing, encrypted backup or a solstone.me address from your journal without signing in first. to see your subscription or cancel, sign in at services.solstone.app with the email you paid with.
 - solstone.app and the services portal are now in Brazilian Portuguese, and solstone.app/features names it among solstone's languages. legal text, including the terms, renewal and cancellation wording, stays in English.
 - solstone.app/features lists two more things that come into your journal, your Claude Code and Codex sessions and your Lunch Money transactions, and says email works with personal Outlook.com, Hotmail, Live and MSN accounts.
 - solstone.app/integrate explains how to let an agent read transaction summaries or look up amounts.
