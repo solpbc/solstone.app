@@ -2350,7 +2350,7 @@ site.skill.instructions = instruções
 
 site.skill.quickreference = referência rápida
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } é uma public benefit corporation (forma societária de benefício público no Colorado). os compromissos sobre os dados, nos articles of incorporation (documento constitutivo da sociedade no Colorado) dela, não podem ser alterados sem a assinatura pessoal do fundador e, depois do fundador, o texto só pode ficar mais forte, nunca mais fraco. qualquer aquisição é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e a assumir compromissos não menos protetores que o article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } é uma public benefit corporation (forma societária de benefício público no Colorado). os compromissos sobre dados firmados nos seus articles of incorporation (documento constitutivo da sociedade no Colorado) não podem ser alterados sem a assinatura pessoal do fundador e, depois do fundador, o texto só pode ficar mais forte, nunca mais fraco. qualquer aquisição é condicional: o sucessor tem de estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e a assumir compromissos não menos protetores que o article 8.
 
 site.skill.solstoneinstallation = instalação do { $slot-1 }
 

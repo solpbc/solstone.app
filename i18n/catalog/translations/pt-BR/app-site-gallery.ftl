@@ -108,7 +108,7 @@ site.brand.notsurejustasktheresa = não tem certeza? é só perguntar. há um fo
 
 site.brand.onelogoacrosstheecosystemthesolstone = um logo em todo o ecossistema — o logo { $slot-1 } ocupando a área toda, o sol orange { $slot-2 }#E8913A{ $slot-3 } em tudo. comece pelo squircle já incorporado (o visual do ícone instalado); o quadrado de ponta a ponta é o arquivo de origem do iOS, e a variante transparente de centro aberto é para { $slot-4 } { $slot-5 } { $slot-6 }.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }um parágrafo{ $slot-2 }{ $slot-3 } é uma plataforma de diário pessoal. o app { $slot-4 } recebe o que você compartilha com ele, e tudo vai para o seu diário. daí surgem capacidades que ninguém tem por conta própria: um grafo de conhecimento de cada pessoa e cada projeto na sua vida, e busca em tudo. memória automática ambiente para você poder estar totalmente presente. seu diário continua sempre privado, e só seu. { $slot-5 } é a empresa por trás, uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos legais que impõem a privacidade dos dados e o controle do titular. open source, auto-hospedado, e serviços opcionais em que você pode confiar.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }um parágrafo{ $slot-2 }{ $slot-3 } é uma plataforma de diário pessoal. o app { $slot-4 } recebe o que você compartilha com ele, e tudo vai para o seu diário. daí surgem capacidades que ninguém tem por conta própria: um grafo de conhecimento de cada pessoa e cada projeto na sua vida, e busca em tudo. memória automática ambiente para você poder estar totalmente presente. seu diário continua sempre privado, e só seu. { $slot-5 } é a empresa por trás, uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos legais que impõem a privacidade dos dados e o controle nas mãos de quem é dono do diário. open source, auto-hospedado, e serviços opcionais em que você pode confiar.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }uma frase{ $slot-2 }memória automática ambiente para você poder estar totalmente presente.
 
@@ -1468,7 +1468,7 @@ site.home.r6check = você escolhe o agente e o que ele pode ver. o que ele lê v
 
 site.home.r6true = nada lê o seu diário, a menos que você o conecte. um agente que você conecta vê só o que você permite, e não pode alterar nem excluir o que está no seu diário.
 
-site.home.r7check = está nas nossas { $slot-1 }articles of incorporation{ $slot-2 }. não pode ser alterado sem a assinatura pessoal do nosso fundador, jeremie miller, e depois dele a linguagem só pode ficar mais forte, nunca mais fraca.
+site.home.r7check = está nos nossos { $slot-1 }articles of incorporation{ $slot-2 }. não pode ser alterado sem a assinatura pessoal do nosso fundador, jeremie miller, e depois dele o texto só pode ficar mais forte, nunca mais fraco.
 
 site.home.r7true = { $slot-1 } não pode vender nem licenciar os seus dados, mesmo anonimizados ou agregados.
 
@@ -1758,7 +1758,7 @@ site.llms.docs = documentação
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = o projeto é mantido por { $slot-1 } ({ $slot-2 } uma public benefit corporation do Colorado (forma societária de benefício público no Colorado). os data covenants nos articles of incorporation não podem ser alterados sem a assinatura pessoal do fundador, e depois do fundador a linguagem só pode ficar mais forte, nunca mais fraca. qualquer aquisição é condicional: o sucessor precisa estar legalmente vinculado a preservar um benefit purpose substancialmente equivalente e a assumir covenants não menos protetores que o article 8. o código é open source.
+site.llms.theprojectismaintainedbysolpbc = o projeto é mantido por { $slot-1 } ({ $slot-2 } uma public benefit corporation (forma societária de benefício público no Colorado). os compromissos sobre dados firmados nos articles of incorporation (documento constitutivo da sociedade no Colorado) não podem ser alterados sem a assinatura pessoal do fundador, e depois do fundador o texto só pode ficar mais forte, nunca mais fraco. qualquer aquisição é condicional: o sucessor precisa estar legalmente vinculado a preservar um propósito de benefício substancialmente equivalente e a assumir compromissos não menos protetores que o article 8. o código é open source.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = o seu diário guarda transcrições, pessoas e projetos, reuniões, um grafo de conhecimento e percepções do dia. ele é uma pasta de diretórios datados. o seu diário tem busca de texto completo, navegação pelas transcrições e visualizações de calendário.
 
@@ -2296,7 +2296,7 @@ site.pageindex.searchacrossallofit = buscar em tudo
 
 site.pageindex.seetheservices = ver os serviços →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } não pode vender nem licenciar os seus dados, mesmo anonimizados ou agregados, e não pode usar esses dados para publicidade direcionada ou perfilamento comportamental. isso está escrito nos nossos { $slot-2 }articles of incorporation{ $slot-3 }, e não pode ser alterado sem a assinatura pessoal do nosso fundador, jeremie miller. depois dele, a linguagem só pode ficar mais forte, nunca mais fraca.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } não pode vender nem licenciar os seus dados, mesmo anonimizados ou agregados, e não pode usar esses dados para publicidade direcionada ou perfilamento comportamental. isso está escrito nos nossos { $slot-2 }articles of incorporation{ $slot-3 }, e não pode ser alterado sem a assinatura pessoal do nosso fundador, jeremie miller. depois dele, o texto só pode ficar mais forte, nunca mais fraco.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } opera alguns serviços, se você quiser. cada um tem um jeito grátis de fazer por conta própria, com suporte completo da nossa parte, não há lock-in, e você nunca precisa pagar a gente.
 

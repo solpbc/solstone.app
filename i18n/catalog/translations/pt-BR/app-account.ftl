@@ -870,9 +870,9 @@ account.portal.all = todos os
 
 account.portal.arein = estão no
 
-account.portal.article8ofourarticlesofincorporation = Article 8 of our articles of incorporation
+account.portal.article8ofourarticlesofincorporation = Article 8 dos nossos articles of incorporation
 
-account.portal.articleiiiofthebylaws = Article III of the bylaws
+account.portal.articleiiiofthebylaws = Article III dos bylaws
 
 account.portal.asoffturn = no estado desativado, ative o serviço
 
@@ -1012,7 +1012,7 @@ account.portal.newest = mais recentes:
 
 account.portal.no = não
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = sem análise de uso, sem dados comportamentais, sem rastreamento de terceiros: isso não é uma promessa, é um compromisso estrutural sob
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = sem analytics, sem dados comportamentais, sem rastreamento por terceiros: isso não é uma promessa, é um compromisso estrutural sob o
 
 account.portal.noticeversion = versão do aviso
 
@@ -1078,7 +1078,7 @@ account.portal.renewsonat = renova em { $date } por { $price }, { $tax } ·{ $sl
 
 account.portal.requestistiedyoursignin = a solicitação está ligada ao seu acesso
 
-account.portal.restated20260501and = (reafirmado em 2026-05-01) e
+account.portal.restated20260501and = (consolidados em 2026-05-01) e o
 
 account.portal.sayswhoelsecanseethemthereandwhy = diz quem mais pode vê-los ali, e por quê.
 
