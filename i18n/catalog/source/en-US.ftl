@@ -401,6 +401,7 @@ account.portal.lastpaymentdidntgothroughyour = the last payment didn't go throug
 account.portal.lastseen = last seen
 account.portal.lastsignin = last sign-in
 account.portal.letsencryptaccount = Let's Encrypt account
+account.portal.linkedsentence = { $lead } { $link }.
 account.portal.linkyouusedmayhaveexpiredor = the link you used may have expired, or your email security may have changed it on the way to you. nothing happened to your services.
 account.portal.menu = menu
 account.portal.minuteago = { $count ->

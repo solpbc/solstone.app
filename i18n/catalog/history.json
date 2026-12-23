@@ -7997,6 +7997,33 @@
       "selector": null
     },
     {
+      "id": "account.portal.linkedsentence",
+      "resource": "m6163636f756e742e706f7274616c2e6c696e6b656473656e74656e6365",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "lead",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "link",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.portal.linkyouusedmayhaveexpiredor",
       "resource": "m6163636f756e742e706f7274616c2e6c696e6b796f75757365646d617968617665657870697265646f72",
       "namespace": "account.portal",

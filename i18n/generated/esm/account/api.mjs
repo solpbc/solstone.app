@@ -3403,6 +3403,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.portal.linkedsentence": {
+    resourceKey: "m6163636f756e742e706f7274616c2e6c696e6b656473656e74656e6365",
+    formatIntent: "text",
+    arguments: [
+      { name: "lead", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "link", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.portal.linkyouusedmayhaveexpiredor": {
     resourceKey: "m6163636f756e742e706f7274616c2e6c696e6b796f75757365646d617968617665657870697265646f72",
     formatIntent: "text",
