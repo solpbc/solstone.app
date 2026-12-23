@@ -375,8 +375,22 @@ describe('buying solstone.me without signing in', () => {
     await workerEnv.DB.prepare('UPDATE guest_purchases SET checkout_session_ref = NULL').run();
     const second = await pay(s, page);
     expect(second.headers.get('Location')).toBe(first.headers.get('Location'));
-    expect(second.headers.get('Set-Cookie')).toBeNull();
     expect(s.stripe.creates).toHaveLength(1);
+    expect(s.stripe.creates[0].get('consent_collection[terms_of_service]')).toBe('required');
+  });
+
+  it('a retry after Stripe failed still gets the cookie that can correct the address', async () => {
+    const s = await scene();
+    const page = await open(s);
+    s.stripe.failCreates = 1;
+    expect((await pay(s, page)).status).toBe(503);
+    const retry = await pay(s, page);
+    expect(retry.status).toBe(303);
+    const sessionId = sessionOf(retry);
+    s.stripe.pay(sessionId);
+    await webhook(s, sessionId, 'wrnog@example.com');
+    expect((await move(s, buyerCookie(retry), BUYER)).status).toBe(200);
+    expect(await accountFor(s, BUYER)).toBeTruthy();
   });
 
   it('refunds when another sign-in took the journal between the tap and the payment', async () => {
