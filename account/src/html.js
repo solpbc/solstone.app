@@ -444,9 +444,9 @@ export function renderPaidReturn({ tag, state }) {
 <div class="card" data-paid-return="${escAttr(state)}">
   <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${confirming ? '' : `${CHECK_SVG} `}${esc(title)}</h2>
   <p>${esc(lead)}</p>
+  <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
-  <p class="under-btn">${htmlText('account.pay.ifyoustartedinabrowser')}</p>
-  ${stillOff ? `<p>${esc(stillOff)}</p>` : ''}
+  ${stillOff ? `<p class="under-btn">${esc(stillOff)}</p>` : ''}
 </div>
 ${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
   });

@@ -316,6 +316,10 @@ describe('one page to allow and pay', () => {
       const { state, html } = await returned(s);
       expect(state).toBe('paid');
       expect(html).toContain('href="solstone://journal"');
+      // Without the app, an iPhone answers a tap on that button with an error, so the way back for
+      // a journal in a browser is read first.
+      expect(html.indexOf('if you started in a browser')).toBeGreaterThan(-1);
+      expect(html.indexOf('if you started in a browser')).toBeLessThan(html.indexOf('href="solstone://journal"'));
 
       expect(await rowCount(s.table)).toBe(1);
       const request = await workerEnv.DB.prepare('SELECT * FROM subscription_start_requests').first();
