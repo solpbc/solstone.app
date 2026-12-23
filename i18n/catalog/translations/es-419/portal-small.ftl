@@ -330,7 +330,7 @@ account.enable.relaycantreadwhatpassesthrough = el servidor de retransmisión no
 
 account.enable.requestscoutaccess = solicitar acceso de scout
 
-account.enable.requestscoutaccessorreviewyourscout = solicita acceso a scout o revisa tu estado de scout en tus servicios.
+account.enable.requestscoutaccessorreviewyourscout = solicita acceso de scout o revisa tu estado de scout en tus servicios.
 
 account.enable.restorefromencryptedbackup = restaurar desde la copia de seguridad cifrada
 
