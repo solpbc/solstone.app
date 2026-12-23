@@ -42748,6 +42748,13 @@
       "locales": []
     },
     {
+      "id": "account.renewal.boughtwithoutsigningin",
+      "source": "5d7f39bd15b748aa05d07046dfbf3848821fda02d97e080991d4d5b02aed3891",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "01a448596225c7f6ab8243bbffa85eb94290a6de8409d5d63f7aa5efd36d427d",
+      "locales": []
+    },
+    {
       "id": "account.renewal.boxtostopitrenewingcancelbycancelbydatebox",
       "source": "7437092c591945296a69b757a776fe9b005f1befffa294e4e33ac3309adfcc8d",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -42986,6 +42993,27 @@
       "source": "e0cff3d1a3c4feae90b6a485d3339efaa0129b163ed306fd55bab70744766239",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "f795847d9abaf8d8c58bb76c5ea488ec4065b0daf4cf55a391b185523dea5137",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.paymentreturnedcovered",
+      "source": "b61fc49c474890a45fcdf372e33917c879a82273465a8a3fbaeb118a632679ac",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "d09ec56dab652addb8bf968d990a3e968e6786149db390dc2967607306e14235",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.paymentreturnedother",
+      "source": "561787bebe0469353193f297b49f253da79b9203ee193b3795432c59b7a3f4d6",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "ec856bc59a27bae15cc49dafa8c68056e8aab59aff81eee43a8e373762ef4bf8",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.paymentreturnedsubject",
+      "source": "86b3133415bc4e7b4dd0e8bc4db700b74c6045f96df7cf7d8e5d046d359a2ae2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "9016d48093c0fb24e9be96a45b9b928ec6ad06f0ff2ddfd6474c44101490dca7",
       "locales": []
     },
     {
@@ -79394,6 +79422,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.transparency.purchaseswithoutsignin",
+      "source": "e6d40879320889f0c4341a370de14cf43ce79541f98a874b52e952a773968457",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.transparency.reason",

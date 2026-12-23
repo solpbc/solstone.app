@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "owner-data-inventory.js: TABLES. The temporary record of a purchase before it is on a sign-in.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 198,
+  "source_revision": "e6d40879320889f0c4341a370de14cf43ce79541f98a874b52e952a773968457",
+  "risk": "account",
+  "auto_merge": true
+}

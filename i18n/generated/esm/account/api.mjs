@@ -4706,6 +4706,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.renewal.boughtwithoutsigningin": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e626f75676874776974686f75747369676e696e67696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.renewal.boxtostopitrenewingcancelbycancelbydatebox": {
     resourceKey: "m6163636f756e742e72656e6577616c2e626f78746f73746f70697472656e6577696e6763616e63656c627963616e63656c627964617465626f78",
     formatIntent: "text",
@@ -4804,6 +4810,24 @@ const MESSAGES = {
   },
   "account.renewal.orderedonpurchasedate": {
     resourceKey: "m6163636f756e742e72656e6577616c2e6f7264657265646f6e707572636861736564617465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.paymentreturnedcovered": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e6564636f7665726564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.paymentreturnedother": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e65646f74686572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.paymentreturnedsubject": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e65647375626a656374",
     formatIntent: "text",
     arguments: [
     ],
@@ -9304,6 +9328,12 @@ const MESSAGES = {
   },
   "account.transparency.purchased": {
     resourceKey: "m6163636f756e742e7472616e73706172656e63792e707572636861736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.transparency.purchaseswithoutsignin": {
+    resourceKey: "m6163636f756e742e7472616e73706172656e63792e707572636861736573776974686f75747369676e696e",
     formatIntent: "text",
     arguments: [
     ],
