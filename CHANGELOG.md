@@ -35,6 +35,7 @@
 ### fixed
 
 - translated pages on solstone.app and the services portal now say their prices are in US dollars, written US$48 (US$ 48 in Brazilian Portuguese), because a bare $ can read as pesos or reais. English prices are unchanged. the Burmese and Telugu versions of solstone.app/integrate also no longer show "/yr" untranslated.
+- the services portal's Brazilian Portuguese pages now use a decimal comma in prices with cents, such as US$ 4,99. the Italian install page now writes US$9.99, matching the other Italian prices.
 - the same-computer capability on solstone.app/features now says you check your journal's mark before the app pairs, and agent access lists transactions.
 - solstone.app/integrate links to the verified solstone listing in Claude's connector directory alongside the custom-connector option. both solstone.app/integrate and solstone.app/install put entering the pairing code before choosing what an agent may see. solstone.app/install and llms.txt name the own-domain route instead of a tunnel, and llms.txt adds the Claude directory listing, the ChatGPT plugin and Thunderbolt.
 - solstone.app/features lists ChatGPT, Thunderbolt and Grok Build under agents, and Edge beside Chrome, Firefox and Safari for the solstone extension.

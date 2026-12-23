@@ -416,6 +416,28 @@ describe('subscription rules: reminders, notices and key information', () => {
       expect(annual).toContain('<strong>US$20 / Jahr</strong>');
       expect(annual).toContain("</strong> $20 every year, tax included. that's $1.67 a month.");
     });
+
+    it.each([
+      ['en', '$4.99'],
+      ['de', 'US$4.99'],
+      ['es-419', 'US$4.99'],
+      ['fr', 'US$4.99'],
+      ['hi', 'US$4.99'],
+      ['it', 'US$4.99'],
+      ['my', 'US$4.99'],
+      ['pt-BR', 'US$\u00a04,99'],
+      ['te', 'US$4.99'],
+      ['th', 'US$4.99'],
+      ['zh-Hans', 'US$4.99'],
+    ])('writes a code-built price the way the %s catalog does', async (lang, price) => {
+      const on = makeTestEnv({ ...RULES_ON, WITHDRAWAL_DOOR: 'on' });
+      const buyer = await seedAccount({ email: `price-${lang}@example.com`, testEnv: on });
+      const session = await seedSession(buyer.accountId, { testEnv: on });
+      // Signed out, the monthly price comes from the catalog. Signed in, the code builds it.
+      expect(await (await get(`/backup?lang=${lang}`, on)).text()).toContain(price);
+      const signedIn = await (await get(`/services/backup?lang=${lang}`, on, session.cookie)).text();
+      expect(planPart(keyFactsBlock(signedIn), 'monthly')).toContain(`<strong>${price} / `);
+    });
   });
 
   describe('the written confirmation under the rules', () => {

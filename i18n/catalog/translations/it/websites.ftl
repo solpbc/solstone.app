@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò
 
 site.pageinstall.thewindowsappisbuiltforx64 = l'app { $slot-1 } è compilata per i PC x64; { $slot-2 } 11 su arm64 esegue le app x64 tramite la sua emulazione integrata, ma l'app non è ancora stata testata su arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = sposta il ragionamento fuori dal tuo dispositivo, su hardware confidenziale gestito da { $slot-1 }, per US$96 all'anno o US$9,99 al mese. nessun contenuto viene conservato · nessuna persona lo rivede · niente viene usato per addestrare. { $slot-2 }come funziona{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = sposta il ragionamento fuori dal tuo dispositivo, su hardware confidenziale gestito da { $slot-1 }, per US$96 all'anno o US$9.99 al mese. nessun contenuto viene conservato · nessuna persona lo rivede · niente viene usato per addestrare. { $slot-2 }come funziona{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
