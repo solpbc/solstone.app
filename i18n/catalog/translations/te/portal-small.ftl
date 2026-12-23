@@ -262,7 +262,7 @@ account.emails.email = ఈమెయిల్
 
 account.emails.emailaddresses = ఈమెయిల్ చిరునామాలు
 
-account.emails.enteritbelow = { $slot-1 } దాన్ని కింద నమోదు చేయండి.
+account.emails.enteritbelow.v2 = . కోడ్‌ను కింద నమోదు చేయండి.
 
 account.emails.n6digitcode = 6 అంకెల కోడ్
 
@@ -296,6 +296,8 @@ account.enable.encryptedbackupisoff = ఎన్‌క్రిప్ట్ చ�
 
 account.enable.gobackyourjournalcheckthatit = మీ జర్నల్‌కు తిరిగి వెళ్లి అది ఆన్‌లో ఉందో సరిచూడండి. జర్నల్ ఇంకా వేచి ఉంటే, కొన్ని సెకన్లలో ఈ మార్పును గుర్తిస్తుంది.
 
+account.enable.howitshandled = దీన్ని ఎలా నిర్వహిస్తారు
+account.enable.ifthecheckfails = తనిఖీ విఫలమైతే
 account.enable.ifyougotherefromyourjournal = మీ జర్నల్ నుండి ఇక్కడికి వచ్చి ఉంటే, అక్కడి నుండి మళ్ళీ ప్రయత్నించండి. లేకపోతే, ఈ ట్యాబ్‌ను మూసివేయవచ్చు.
 
 account.enable.ifyouhavemorethanoneway = సైన్ ఇన్ చేయడానికి ఒకటి కంటే ఎక్కువ మార్గాలు ఉంటే, సైన్ అవుట్ చేసి, ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఏర్పాటు చేసినప్పుడు వాడిన మార్గంలోనే మళ్ళీ సైన్ ఇన్ చేయండి.
@@ -306,11 +308,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = మీ జర్నల�
 
 account.enable.iunderstandwhatthissendsandthat = ఏది పంపబడుతుందో నాకు అర్థమైంది. పంపే ముందు నా జర్నల్ సేవను ధృవీకరిస్తుందని కూడా నాకు తెలుసు.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = మీ సబ్‌స్క్రిప్షన్‌ను మరో జర్నల్‌కు మార్చాలంటే, మీ కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ పేజీలో ప్రస్తుత జర్నల్‌ను విడుదల చేయండి. తర్వాత మీకు కావాల్సిన జర్నల్ నుండి మళ్ళీ ఆన్ చేయండి. రెండూ వాడాలంటే, వేరే సైన్-ఇన్ వాడి అక్కడ రెండో జర్నల్ కోసం సబ్‌స్క్రైబ్ చేయండి.
+account.enable.moveyoursubscriptionthisjournalreleaseother = మీ సబ్‌స్క్రిప్షన్‌ను మరో జర్నల్‌కు తరలించాలంటే, మీ కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ పేజీలో ప్రస్తుతం అది వర్తిస్తున్న జర్నల్‌ను విడుదల చేయండి, తర్వాత మీకు కావాల్సిన జర్నల్ నుండి దాన్ని మళ్ళీ ఆన్ చేయండి. రెండూ వాడాలంటే, వేరే సైన్-ఇన్ వాడి అక్కడ రెండో జర్నల్ కోసం సబ్‌స్క్రైబ్ చేయండి.
 
+account.enable.nojournalcontentcomeswithit = దానితో జర్నల్ కంటెంట్ ఏదీ రాదు, అభ్యర్థనను గుర్తించే వివరాలు మాత్రమే వస్తాయి.
 account.enable.nothingisselectedyet = ఇంకా ఏదీ ఎంచుకోలేదు.
 
-account.enable.onesubscriptioncoversonejournalandyours = ఒక సబ్‌స్క్రిప్షన్ ఒక జర్నల్‌కే వర్తిస్తుంది, మీ సబ్‌స్క్రిప్షన్ ఇప్పటికే వేరే జర్నల్‌కు వర్తిస్తోంది, కాబట్టి ఇక్కడ ఏదీ ఆన్ కాలేదు.
+account.enable.nothingissentincludingrecordingswaiting = ట్రాన్స్‌క్రిప్షన్ కోసం వేచి ఉన్న రికార్డింగ్‌లతో సహా ఏదీ పంపబడదు, ఎందుకో solstone యాప్ మీకు చెబుతుంది.
+account.enable.onesubscriptioncoversonejournalandyours = ఒక సబ్‌స్క్రిప్షన్ ఒక జర్నల్‌కే వర్తిస్తుంది, మీ సబ్‌స్క్రిప్షన్ ఇప్పటికే వేరే జర్నల్‌కు వర్తిస్తోంది, కాబట్టి మీరు వచ్చిన జర్నల్ కోసం ఏదీ ఆన్ కాలేదు.
 
 account.enable.onlyonejournalattimecanback = ఇక్కడ యాక్సెస్‌ను అనుమతిస్తే, బ్యాకప్‌ను మార్చకుండానే మీ రికవరీ కీతో రీస్టోర్ పాయింట్లను చూడవచ్చు. మీ జర్నల్ రీస్టోర్ పూర్తయి బ్యాకప్ బాధ్యత తీసుకునే వరకు, మరే జర్నల్ అయినా ఆ కాపీకి బ్యాకప్ చేస్తూనే ఉండవచ్చు.
 
@@ -328,18 +332,21 @@ account.enable.requestscoutaccessorreviewyourscout = మీ సేవల్ల�
 
 account.enable.restorefromencryptedbackup = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ నుండి రీస్టోర్ చేయండి
 
+account.enable.restoringtakestwothings = { $slot-1 } మీ రికవరీ కీ కాపీని ఉంచదు. రీస్టోర్ చేయడానికి రెండు విషయాలు కావాలి: మీ రికవరీ కీ, సేవల పోర్టల్‌లో సైన్-ఇన్.
 account.enable.scoutapprovalrequired = scout ఆమోదం తప్పనిసరి
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout అనేది పరీక్షల్లో పాల్గొనే వారి కోసం ఏర్పాటు చేసిన కార్యక్రమం. ఆమోదం పొందిన scout సభ్యులు జర్నల్ నుండే కాన్ఫిడెన్షియల్ ప్రాసెసింగ్‌ను ఉచితంగా ఆన్ చేయవచ్చు. solstone మెరుగుపడటానికి తమ అభిప్రాయాన్ని కూడా పంచుకోవచ్చు.
 
 account.enable.seeyoursubscription = మీ సబ్‌స్క్రిప్షన్ చూడండి
 
+account.enable.solpbccanapproveitandallowingitisrecorded = ఆ అభ్యర్థన మీ సైన్-ఇన్‌కు ముడిపడి ఉంది కాబట్టి { $slot-1 } దాన్ని ఆమోదించగలదు. మీరు దాన్ని అనుమతించిన విషయం నమోదు అవుతుంది.
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } ఒక ఎన్‌క్రిప్ట్ చేసిన కాపీని తొలగించింది
 
 account.enable.solpbcisntholdinganencrypted = మీ సైన్-ఇన్‌కు సంబంధించిన ఎన్‌క్రిప్ట్ చేసిన కాపీ ఏదీ { $slot-1 } ఉంచడం లేదు
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } మీ కోసం ఎన్‌క్రిప్ట్ చేసిన కాపీని ఇంకా ఉంచుతోంది. రీస్టోర్ చేయాలంటే ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ ఆన్‌లో ఉండాలి. మీరు ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయకపోతే, సేవ ముగిసిన 30 రోజుల తర్వాత { $slot-2 } ఆ కాపీని తొలగిస్తుంది. అది మళ్ళీ ఆన్ అయిన తర్వాత, మీ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్ళీ ప్రారంభించండి. మీరు మీ రికవరీ కీని మరోసారి ఇవ్వాలి.
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } మీ జర్నల్ కాపీని ఉంచుతుంది, అది మీ పరికరం నుండి బయటకు వెళ్ళే ముందే మీ పరికరంలో ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి దాన్ని మీరు మాత్రమే చదవగలరు. మీరు మీ రికవరీ కీని పోగొట్టుకుంటే, మీ బ్యాకప్‌ను ఎవరూ రీస్టోర్ చేయలేరు, { $slot-2 } కూడా చేయడం సాధ్యం కాదు.
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } మీ జర్నల్ కోసం రీస్టోర్ అభ్యర్థనను అందుకుంది. { $slot-2 } మీ కోసం ఒకటి కంటే ఎక్కువ ఎన్‌క్రిప్ట్ చేసిన కాపీలను ఉంచుతోంది. ఏది రీస్టోర్ చేయాలో ఎంచుకోండి.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } మీ జర్నల్ కోసం రీస్టోర్ అభ్యర్థనను అందుకుంది. { $slot-2 } మీ కోసం ఉంచుతున్న ఎన్‌క్రిప్ట్ చేసిన కాపీ ఇది:
@@ -350,6 +357,8 @@ account.enable.somethingdidntlookrightwiththat = ఆ లింక్‌తో �
 
 account.enable.subscriptionisneeded = ఒక సబ్‌స్క్రిప్షన్ అవసరం
 
+account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 } నడిపే మోడల్‌కు వెళ్ళే వచనం, చిత్రాలు, ఆడియో స్విచ్ ఆన్‌లో ఉన్నంతసేపు ట్రాన్స్‌క్రిప్షన్ కోసం మీ ఆడియో రికార్డింగ్‌లు కూడా (డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది; మీరు దాన్ని ఆఫ్ చేయవచ్చు). మీరు ఏదైనా పరికరం ఆడియోను మళ్ళీ ఆన్ చేస్తే, ఆ రోజు నుండి ఆ పరికరం రికార్డింగ్‌లు కూడా వెళ్తాయి. కంటెంట్ ఏదీ నిల్వ ఉండదు, మనుషులెవరూ దాన్ని సమీక్షించరు, శిక్షణకు ఏదీ వాడరు.
+account.enable.throughthisconnectionyouragentcan = ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌లో వెతకగలదు, చదవగలదు, తన సొంత నోట్‌లు ఉంచుకోగలదు లేదా మీరు అంగీకరించే వరకు వేచి ఉండే సూచనలను వదిలిపెట్టగలదు. మరేదీ మార్చడం లేదా తొలగించడం దానికి సాధ్యం కాదు.
 account.enable.turnencryptedbackupbackon = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను మళ్ళీ ఆన్ చేయండి
 
 account.enable.turnonconfidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ ఆన్ చేయండి
@@ -360,12 +369,19 @@ account.enable.turnonprivatenetwork = ప్రైవేట్ నెట్‌�
 
 account.enable.turnonsolstoneme = { $slot-1 } ఆన్ చేయండి
 
+account.enable.turntheaudioswitchoffanytime = మీ జర్నల్ ఆలోచన వీక్షణలో, కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ కింద ఆడియో స్విచ్‌ను ఎప్పుడైనా ఆఫ్ చేయండి, అప్పుడు బదులుగా మీ పరికరంలోనే మాట వచనంగా మారుతుంది. మీ జర్నల్ మాత్రం అది నడిచే పరికరం నుండి ఎప్పుడూ బయటకు వెళ్ళదు. ఈ సేవలో వాయిస్‌ప్రింట్‌లు, స్పీకర్ ప్రొఫైల్‌లను ఎప్పుడూ సృష్టించరు. మార్గంలో మూడో పక్ష AI ప్రొవైడర్ లేకుండా, { $slot-1 } స్వయంగా నడిపే మోడల్‌లో ఇది ప్రాసెస్ అవుతుంది.
 account.enable.whatanagentgets = ఏజెంట్ ఏమి పొందుతుంది
 
+account.enable.whatitcanandcantdo = అది ఏమి చేయగలదు, ఏమి చేయడం సాధ్యం కాదు
 account.enable.whatitdoesforyourjournal = ఇది మీ జర్నల్‌కు ఏమి చేస్తుంది
 
 account.enable.whatleavesyourdevice = మీ పరికరం నుండి బయటకు వెళ్ళేది
 
+account.enable.whatrestoringtakes = రీస్టోర్ చేయడానికి ఏమి కావాలి
+account.enable.whatsrecorded = ఏమి నమోదు అవుతుంది
+account.enable.youchoosewhatitmaysee = ఏది చూడవచ్చో మీరు ఎంచుకుంటారు: మీ జర్నల్ మొత్తాన్నా, మీరు ఎంచుకున్న ఫాసెట్‌లను మాత్రమేనా.
+account.enable.yourjournalchecksthenonlysends = ఏదైనా పంపే ముందు మీ జర్నల్ అవతలి వైపు ఉన్న సేవను తనిఖీ చేస్తుంది, ఆ తనిఖీ విజయవంతమైతేనే పంపుతుంది.
+account.enable.yourjournalgetsanaddressandwhatwesee = మీ జర్నల్‌కు ఇంటర్నెట్‌లో చిరునామా లభిస్తుంది. ఏజెంట్ అభ్యర్థనలు ఎన్‌క్రిప్ట్ అయి మీ జర్నల్‌కు చేరుతాయి, వాటిని అక్కడ మాత్రమే తెరుస్తారు. మధ్యలో ఉన్న రిలేను నడిపే { $slot-1 }కు ఆ రిలే గుండా వెళ్ళే వాటిని చదవడం సాధ్యం కాదు. మీ జర్నల్, ఏజెంట్ ఏ నెట్‌వర్క్ చిరునామాల నుండి రిలేకు చేరాయో, అవి కలిశాయని, ఎప్పుడు, ఎంత వెళ్ళిందో { $slot-2 } మాత్రం చూస్తుంది. మిగిలిన వివరాలు ఇందులో ఉన్నాయి:
 account.enable.yourjournalmustverifybeforeitsends = పంపే ముందు మీ జర్నల్ తప్పక ధృవీకరించాలి
 
 account.enable.yoursubscriptioncoversanotherjournal = మీ సబ్‌స్క్రిప్షన్ మరో జర్నల్‌కు వర్తిస్తుంది
@@ -528,6 +544,49 @@ account.passkeys.toomanyattemptstryagainlater = చాలా ఎక్కువ 
 
 account.passkeys.yoursignin = మీ సైన్-ఇన్
 
+account.pay.allowandgotopayment = అనుమతించి చెల్లింపుకు వెళ్ళండి
+account.pay.alreadyhaveasignin = మళ్ళీ ప్రయత్నించాలంటే, మీ జర్నల్ నుండి ప్రారంభించి, మీరు టైప్ చేసే ఈమెయిల్‌ను సరిచూడండి. మీకు ఇప్పటికే సైన్-ఇన్ ఉంటే, "ముందు సైన్ ఇన్ చేయండి" ఎంచుకోండి.
+account.pay.alreadyhavesolstoneme = ఇప్పటికే solstone.me ఉందా?
+account.pay.anemailsayswhy = { $email } చిరునామాకు పంపిన ఈమెయిల్ ఎందుకో చెబుతుంది.
+account.pay.ayear = సంవత్సరానికి { $price }, పన్నుతో సహా
+account.pay.ayearoramonth = సంవత్సరానికి { $year }, లేదా నెలకు { $month }, పన్నుతో సహా
+account.pay.backtoyourjournal = మీ జర్నల్‌కు తిరిగి వెళ్ళండి
+account.pay.chooseaplan = ప్లాన్ ఎంచుకోండి
+account.pay.confirming = { $slot-2 } నిర్ధారణ కోసం { $slot-1 } వేచి ఉంది. మీరు ఇప్పుడు మీ జర్నల్‌కు తిరిగి వెళ్ళవచ్చు. చెల్లింపు నిర్ధారణ అయిన తర్వాత కూడా జర్నల్‌లో { $service } ఆఫ్‌లో ఉన్నట్లు కనిపిస్తే, అక్కడి నుండి దాన్ని మళ్ళీ ఆన్ చేయండి. మిమ్మల్ని మళ్ళీ చెల్లించమని అడగరు.
+account.pay.confirmingsolstoneme = { $slot-2 } నిర్ధారణ కోసం { $slot-1 } వేచి ఉంది. మీరు ఇప్పుడు మీ జర్నల్‌కు తిరిగి వెళ్ళవచ్చు. చెల్లింపు నిర్ధారణ అయిన తర్వాత solstone.me అక్కడ ఆన్ అవ్వడం పూర్తి చేస్తుంది.
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } ఆ కొనుగోలును రద్దు చేసింది, మీరు చెల్లించిన విధంగానే పూర్తి మొత్తాన్ని రీఫండ్ చేస్తోంది.
+account.pay.emailchanged = ఈమెయిల్ మారింది.
+account.pay.enteranemailaddresslike = you@example.com లాంటి ఈమెయిల్ చిరునామాను నమోదు చేయండి.
+account.pay.finishes = మీ జర్నల్‌కు తిరిగి వెళ్ళండి. { $service } అక్కడ తనంతట తానే ఆన్ అవ్వడం పూర్తి చేస్తుంది, సాధారణంగా ఒక నిమిషంలో.
+account.pay.finishessolstoneme = మీ జర్నల్‌కు తిరిగి వెళ్ళండి. solstone.me అక్కడ తనంతట తానే ఆన్ అవ్వడం పూర్తి చేస్తుంది. దానికి సుమారు ఐదు నిమిషాలు పట్టవచ్చు.
+account.pay.ifyoustartedinabrowser = మీరు బ్రౌజర్‌లో ప్రారంభించి ఉంటే, ఆ ట్యాబ్‌కు తిరిగి వెళ్ళండి.
+account.pay.nochargemadeturnitonanytime = ఛార్జీ చేయలేదు. మీరు దీన్ని ఎప్పుడైనా మీ జర్నల్ నుండి ఆన్ చేయవచ్చు.
+account.pay.nothingischargeduntil = { $slot-1 } నడిపే తదుపరి పేజీలో మీరు చెల్లించే వరకు ఏదీ ఛార్జీ చేయరు.
+account.pay.paymentreceived = చెల్లింపు అందింది
+account.pay.planmonth = నెలకు { $price }
+account.pay.planyear = సంవత్సరానికి { $price }
+account.pay.signinfirst = ముందు సైన్ ఇన్ చేయండి
+account.pay.signinwiththeemailyougave = మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీ కొనుగోలులోని ఈమెయిల్‌తో సైన్ ఇన్ చేయండి.
+account.pay.solstonemeisstilloff = solstone.me ఇంకా ఆఫ్‌లోనే ఉంది
+account.pay.stilloff = కొన్ని నిమిషాల తర్వాత కూడా మీ జర్నల్‌లో { $service } ఆఫ్‌లోనే కనిపిస్తే, అక్కడి నుండి దాన్ని మళ్ళీ ఆన్ చేయండి. మిమ్మల్ని మళ్ళీ చెల్లించమని అడగరు.
+account.pay.stilloffsolstoneme = పది నిమిషాల తర్వాత కూడా మీ జర్నల్‌లో solstone.me ఆన్‌లో లేదని చూపిస్తే, అక్కడే దాన్ని ఆఫ్ చేసి మళ్ళీ ఆన్ చేయండి. మిమ్మల్ని మళ్ళీ చెల్లించమని అడగరు.
+account.pay.stoppedwaiting = మీ జర్నల్ వేచి ఉండటం ఆపేసింది, కాబట్టి { $service } ఇంకా ఆఫ్‌లోనే ఉంది. మీ జర్నల్ నుండి దాన్ని మళ్ళీ ఆన్ చేయండి. మిమ్మల్ని మళ్ళీ చెల్లించమని అడగరు.
+account.pay.theresnothingtopay = solstone.me కోసం చెల్లించాల్సింది ఏమీ లేదు. ఆ అభ్యర్థనతో జర్నల్ కంటెంట్ ఏదీ రాదు, దాన్ని గుర్తించే వివరాలు మాత్రమే వస్తాయి.
+account.pay.therightemail = సరైన ఈమెయిల్
+account.pay.useanemailyoucanopen = తదుపరి పేజీలో మీరు తెరవగల ఈమెయిల్‌ను వాడండి, చెల్లించే ముందు అక్షరక్రమాన్ని సరిచూడండి. మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీరు దాంతో సైన్ ఇన్ చేస్తారు. ఆ ఈమెయిల్‌ను తెరవగల ఇంకెవరైనా మీ బిల్లింగ్ వివరాలను చూడగలరు, రద్దు చేయగలరు.
+account.pay.usethisemail = ఈ ఈమెయిల్ వాడండి
+account.pay.werereturningyourpayment = మీ చెల్లింపును రీఫండ్ చేస్తున్నాం
+account.pay.wrongemailfixit = తప్పు ఈమెయిలా? సరిచేయండి
+account.pay.youcanchangethisonce = మీరు దీన్ని ఒక్కసారే మార్చగలరు.
+account.pay.yougivestripeyouremail = మీరు చెల్లించేటప్పుడు నమోదు చేసే ఈమెయిల్‌ను { $slot-1 } { $slot-2 }కు ఇస్తుంది. మీ కొనుగోలు ఆ ఈమెయిల్‌కు ఉన్న సైన్-ఇన్‌లో చేరుతుంది, లేకపోతే కొత్త సైన్-ఇన్‌లో చేరుతుంది. ఆ అభ్యర్థనతో జర్నల్ కంటెంట్ ఏదీ రాదు, దాన్ని గుర్తించే వివరాలు మాత్రమే వస్తాయి.
+account.pay.yourallowingitiskept = మీరు దాన్ని అనుమతించిన విషయం నమోదు అవుతుంది, మీరు చెల్లించిన తర్వాత దాన్ని ఆ సైన్-ఇన్‌తో ఉంచుతారు.
+account.pay.yourallowingitisrecorded = మీరు దాన్ని అనుమతించిన విషయం నమోదు అవుతుంది.
+account.pay.yourconfirmationgoesto = మీ నిర్ధారణ { $email } చిరునామాకు వెళ్తుంది.
+account.pay.youremailwasntchanged = మీ ఈమెయిల్ మారలేదు. మళ్ళీ ప్రయత్నించండి.
+account.pay.yourjournalisalreadycovered = మీ జర్నల్‌కు ఇప్పటికే సేవ వర్తిస్తోంది
+account.pay.yourpaymentisbeingconfirmed = మీ చెల్లింపు నిర్ధారణ అవుతోంది
+account.pay.yourpurchasegoeswithyouremail = మీ కొనుగోలు మీ ఈమెయిల్‌తో ఉంటుంది
+account.pay.yousigninwiththatemail = మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీరు ఆ ఈమెయిల్‌తో సైన్ ఇన్ చేస్తారు.
 account.portal.accountreplaced = Let's Encrypt ఖాతా భర్తీ అయింది
 
 account.portal.active = యాక్టివ్
@@ -648,6 +707,7 @@ account.portal.lastsignin = చివరి సైన్-ఇన్
 
 account.portal.letsencryptaccount = Let's Encrypt ఖాతా
 
+account.portal.linkedsentence = { $lead } { $link }.
 account.portal.linkyouusedmayhaveexpiredor = మీరు వాడిన లింక్ గడువు ముగిసి ఉండవచ్చు. లేదా అది మీకు చేరేలోపు మీ ఈమెయిల్ భద్రతా వ్యవస్థ దాన్ని మార్చి ఉండవచ్చు. మీ సేవల్లో ఏ మార్పూ జరగలేదు.
 
 account.portal.menu = మెనూ
@@ -813,7 +873,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = మీ జర్
 
 account.portal.whatleavesyourdevice = మీ పరికరం నుండి బయటకు వెళ్ళేది
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } ఉంచే వివరాల కోసం చూడండి:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } ఉంచే వివరాల కోసం చూడండి:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } ఉంచే వివరాల కోసం చూడండి:
 
@@ -885,7 +945,7 @@ account.scout.terms = నిబంధనలు
 
 account.scout.testerprogram = · టెస్టర్ ప్రోగ్రామ్
 
-account.scout.yourjournaldoesthechecking = మీ జర్నల్ సరిచూస్తుంది
+account.scout.yourjournaldoesthechecking = మీ జర్నల్ తనిఖీ చేస్తుంది
 
 account.scout.yourjournalmustverifytheservicebeforeanythingi = ఏదైనా పంపే ముందు మీ జర్నల్ సేవను ధృవీకరించాలి. ధృవీకరించలేకపోతే ఏదీ పంపదు.
 
@@ -931,7 +991,7 @@ account.services.cancel = రద్దు చేయండి
 
 account.services.cannotseeyourtraffic = మీ ట్రాఫిక్‌ను చూడలేదు
 
-account.services.check = సరిచూడటం
+account.services.check = తనిఖీ
 
 account.services.complimentaryforapprovedscoutsturniton = ఆమోదం పొందిన scout సభ్యులకు ఉచితం. ఆమోదం తర్వాత మీ జర్నల్ నుండి దాన్ని ఆన్ చేయండి.
 
@@ -981,7 +1041,7 @@ account.services.encryptedbeforeitleaves = పరికరం నుంచి �
 
 account.services.firstturnedon = మొదటిసారి ఆన్ చేసిన తేదీ
 
-account.services.freefromusyourjournalwalksyou = దీనికి మేము డబ్బు తీసుకోము. మీ జర్నల్ సెటప్‌లో మీకు దారి చూపి ప్రతి దశనూ సరిచూస్తుంది. అలా మీ సొంత డొమైన్‌లోని చిరునామా ద్వారా మీ జర్నల్‌కు చేరుకుంటారు. ఆ కనెక్షన్‌లో { $slot-1 } పాత్ర ఉండదు. మీ డొమైన్‌కూ మీ సొంత చిన్న సర్వర్‌కూ మీరు చెల్లిస్తారు. రెండింటి ఖర్చు కలిపి { $slot-2 } కంటే ఎక్కువ. దీన్ని మీ జర్నల్‌లోని ఏజెంట్ల యాప్‌లో సెటప్ చేయండి.
+account.services.freefromusyourjournalwalksyou = దీనికి మేము డబ్బు తీసుకోము. మీ జర్నల్ సెటప్‌లో మీకు దారి చూపి ప్రతి దశనూ తనిఖీ చేస్తుంది. అలా మీ సొంత డొమైన్‌లోని చిరునామా ద్వారా మీ జర్నల్‌కు చేరుకుంటారు. ఆ కనెక్షన్‌లో { $slot-1 } పాత్ర ఉండదు. మీ డొమైన్‌కూ మీ సొంత చిన్న సర్వర్‌కూ మీరు చెల్లిస్తారు. రెండింటి ఖర్చు కలిపి { $slot-2 } కంటే ఎక్కువ. దీన్ని మీ జర్నల్‌లోని ఏజెంట్ల యాప్‌లో సెటప్ చేయండి.
 
 account.services.freewhileyoureanapprovedscout2 = మీ scout ఆమోదం అమల్లో ఉన్నంత కాలం ఉచితం.
 
@@ -995,7 +1055,7 @@ account.services.howitworks = ఎలా పని చేస్తుంది
 
 account.services.ifyourerestoringajournalreturntoitandstartther = మీరు జర్నల్‌ను రీస్టోర్ చేస్తుంటే, ఆ జర్నల్‌కు తిరిగి వెళ్లి రీస్టోర్‌ను మళ్లీ ప్రారంభించండి. మీ రికవరీ కీని మరోసారి నమోదు చేస్తారు.
 
-account.services.ifyourjournalcantverifyservice = మీ జర్నల్ సేవను సరిచూడలేకపోతే, ట్రాన్స్‌క్రిప్షన్ మీ పరికరంపై వేచి ఉంటుంది. అది మరెక్కడికీ వెళ్లదు, నిశ్శబ్దంగా ఫాల్‌బ్యాక్ అవదు.
+account.services.ifyourjournalcantverifyservice = మీ జర్నల్ సేవను ధృవీకరించలేకపోతే, ట్రాన్స్‌క్రిప్షన్ మీ పరికరంపై వేచి ఉంటుంది. అది మరెక్కడికీ వెళ్లదు, నిశ్శబ్దంగా ఫాల్‌బ్యాక్ అవదు.
 
 account.services.iunderstand = నాకు అర్థమైంది
 
@@ -1007,7 +1067,7 @@ account.services.keptfornothing = ఏదీ నిల్వ చేయరు
 
 account.services.keptfornothing2 = ఏదీ నిల్వ చేయరు
 
-account.services.modelissameeitherwayparakeettdt = మోడల్ రెండు విధాలా ఒకటే: parakeet-tdt-0.6b-v3, solstone యాప్ మీ పరికరంపై వాడే అదే parakeet తరం. మీ జర్నల్ అందించే మోడల్ గుర్తింపును సరిచూస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
+account.services.modelissameeitherwayparakeettdt = మోడల్ రెండు విధాలా ఒకటే: parakeet-tdt-0.6b-v3, solstone యాప్ మీ పరికరంపై వాడే అదే parakeet తరం. అక్కడ అందిస్తున్న మోడల్ గుర్తింపును మీ జర్నల్ తనిఖీ చేస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } స్వయంగా నడిపే మోడల్. మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేదు.
 
@@ -1062,8 +1122,6 @@ account.services.nottrackingsurface = నోటిఫికేషన్‌ల �
 account.services.off = ఆఫ్
 
 account.services.offuntilyouturnitonturn = మీరు ఆన్ చేసే వరకు ఆఫ్‌లో ఉంటుంది. జర్నల్ నుంచే ఎప్పుడైనా ఆఫ్ చేయవచ్చు. ఏదీ మిగిలిపోదు, ఎందుకంటే ఏదీ నిల్వ చేయలేదు.
-
-account.services.on = ఆన్
 
 account.services.on2 = ఆన్
 
@@ -1145,8 +1203,6 @@ account.services.setuppasskeyfornexttime = వచ్చే సారి కో�
 
 account.services.signinenable = ఎనేబుల్ చేయడానికి సైన్ ఇన్ చేయండి
 
-account.services.solpbcdeletedthatcopy = , { $slot-1 } ఆ కాపీని తొలగించింది.
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } మీ జర్నల్ యొక్క ఎన్‌క్రిప్ట్ చేసిన కాపీని మీ కోసం ఉంచుతుంది. అది బయటకు వెళ్లే ముందు మీ పరికరంలోనే ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి మీరు మాత్రమే దాన్ని చదవగలరు.
 
 account.services.solpbcrunsblindrelaysoyour = మీ పరికరాలు నిద్రలో ఉన్నా లేదా ఇంటికి దూరంగా ఉన్నా అందుబాటులో ఉండేలా { $slot-1 } బ్లైండ్ రిలే నడుపుతుంది.
@@ -1175,7 +1231,7 @@ account.services.textandimagesthatgomodelfor = ప్రాసెసింగ్
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను పంపిస్తుంది. వాటిని రిలే చదవడం సాధ్యం కాదు. { $slot-1 } దాన్ని నడుపుతుంది కానీ
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } బయటపెట్టడానికి కీ లేదు. వ్యవస్థను అలానే రూపొందించారు, ఇది కేవలం వాగ్దానం కాదు.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . బయటపెట్టడానికి కీ లేదు. అందుకు కారణం రూపకల్పనే, వాగ్దానం కాదు.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ఇవి { $slot-1 } మీ కోసం నడిపే ఐచ్ఛిక భాగాలు. పనికొస్తే ఒకదాన్ని ఆన్ చేయండి, కావాలనుకున్నప్పుడు ఆఫ్ చేయండి. solstone వాడటానికి ఇక్కడిది ఏదీ తప్పనిసరి కాదు.
 
@@ -1235,7 +1291,7 @@ account.services.whereyoumanageit = మీరు దీన్ని నిర్
 
 account.services.year = / సంవత్సరం
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = ఏది చూడవచ్చో మీరు ఎంచుకుంటారు: మీ జర్నల్ మొత్తాన్నా, మీరు ఎంచుకున్న ఫాసెట్‌లను మాత్రమేనా. ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌లో వెతకగలదు, చదవగలదు, తన సొంత నోట్లు అక్కడ ఉంచుకోగలదు. మరేదీ జోడించడం, మార్చడం లేదా తొలగించడం దానికి సాధ్యం కాదు.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = ఏది చూడవచ్చో మీరు ఎంచుకుంటారు: మీ జర్నల్ మొత్తాన్నా, మీరు ఎంచుకున్న ఫాసెట్‌లను మాత్రమేనా. ఈ కనెక్షన్ ద్వారా మీ ఏజెంట్ మీ జర్నల్‌లో వెతకగలదు, చదవగలదు, తన సొంత నోట్‌లు ఉంచుకోగలదు లేదా మీరు అంగీకరించే వరకు వేచి ఉండే సూచనలను వదిలిపెట్టగలదు. మరేదీ మార్చడం లేదా తొలగించడం దానికి సాధ్యం కాదు.
 
 account.services.yougetshortheadsuponyour = మీ ఫోన్‌లో లేదా ల్యాప్‌టాప్‌లో మీకు ఒక చిన్న ముందస్తు సూచన వస్తుంది, అసలు కంటెంట్ ఎప్పుడూ కాదు.
 
@@ -1251,7 +1307,7 @@ account.services.youneverhavetopayusonyourownnetworksamewifiory = మీరు �
 
 account.services.yourchoice = మీ ఎంపిక
 
-account.services.yourjournaldoeschecking = మీ జర్నల్ సరిచూస్తుంది
+account.services.yourjournaldoeschecking = మీ జర్నల్ తనిఖీ చేస్తుంది
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = మీ జర్నల్ చేరుకోగలిగేందుకు { $slot-1 } అవసరం లేదు. బైట్లను మాత్రమే దాటించే టన్నెల్ ఈరోజే పని చేస్తుంది, మార్గంలో మాది ఏమీ లేకుండా, మీరు ఒకటి అద్దెకు తీసుకున్నా లేదా మీరు నియంత్రించే యంత్రంలో మీ సొంతది నడిపినా.
 
@@ -1341,7 +1397,7 @@ account.signin.howyougetintothispagemanage = మీ సేవలు నిర్
 
 account.signin.howyousigninaddmorethan = మీరు సైన్ ఇన్ చేసే విధానం. అవసరానికి మరొకటి ఉండేలా లేదా రెండో పరికరంలో వాడటానికి ఒకటి కంటే ఎక్కువ పాస్‌కీలు జోడించండి.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } మేము దాన్ని పంపిన 10 నిమిషాల తర్వాత దాని గడువు అయిపోతుంది.
+account.signin.itexpires10minutesafterwesentit.v2 = . మేము దాన్ని పంపిన 10 నిమిషాల తర్వాత దాని గడువు అయిపోతుంది.
 
 account.signin.makeprimary = ప్రధాన చిరునామాగా చేయండి
 
@@ -1393,7 +1449,7 @@ account.support.attachmentsneedanothertry = ఫైల్‌లను జోడ�
 
 account.support.backyoursupport = మీ సపోర్ట్‌కు తిరిగి వెళ్ళండి
 
-account.support.checkagain = మళ్ళీ సరిచూడండి
+account.support.checkagain = మళ్ళీ తనిఖీ చేయండి
 
 account.support.closeandremovedetails = మూసివేసి వివరాలు తీసివేయండి
 
@@ -1457,7 +1513,7 @@ account.support.reply = సమాధానం ఇవ్వండి
 
 account.support.replycouldnotbeconfirmedfileswere = సమాధానాన్ని నిర్ధారించడం సాధ్యం కాలేదు. ఫైళ్ళు పంపబడలేదు.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } సమాధానం ఇవ్వడం లేదా "నాకు ఇంకా సహాయం కావాలి" ఎంచుకోవడం దీన్ని రద్దు చేస్తుంది.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . సమాధానం ఇవ్వడం లేదా "నాకు ఇంకా సహాయం కావాలి" ఎంచుకోవడం దీన్ని రద్దు చేస్తుంది.
 
 account.support.request2 = అభ్యర్థన #
 
@@ -1549,7 +1605,7 @@ account.support.whatsgoingon = ఏమి జరుగుతోంది?
 
 account.support.whichproduct = ఏ ఉత్పత్తి?
 
-account.support.youcanfollowitrighthere = { $slot-1 } మీరు దాన్ని ఇక్కడే అనుసరించవచ్చు.
+account.support.youcanfollowitrighthere.v2 = . మీరు దాన్ని ఇక్కడే అనుసరించవచ్చు.
 
 account.support.yourservices2 = మీ సేవలు
 
@@ -1765,6 +1821,7 @@ account.transparency.proofauthenticationchallenge = రుజువు అథె
 
 account.transparency.proofauthenticationhash = రుజువు అథెంటికేషన్ హాష్
 
+account.transparency.purchaseswithoutsignin = సైన్ ఇన్ చేయకుండా చేసిన ప్రతి కొనుగోలు తాత్కాలిక నమోదు, గరిష్ఠంగా రెండు రోజుల వరకు ఉంచుతారు
 account.transparency.reason = కారణం
 
 account.transparency.reference = రిఫరెన్స్
@@ -1961,7 +2018,7 @@ account.backuperase.acksolecopy = ఎంచుకున్న బ్యాకప
 
 account.backuperase.backtobackupcta = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌కు తిరిగి వెళ్ళండి
 
-account.backuperase.beaterasedbody = ఎంచుకున్న బ్యాకప్‌లోని ప్రతి రీస్టోర్ పాయింట్, అందులో మాత్రమే ఉన్న పాత అసలు ప్రతులు శాశ్వతంగా తొలగించబడతాయి. మరో కాపీ ఉందో లేదో చూడటానికి { $slot-1 } మీ కంప్యూటర్‌ను సరిచూడలేదు.
+account.backuperase.beaterasedbody = ఎంచుకున్న బ్యాకప్‌లోని ప్రతి రీస్టోర్ పాయింట్, అందులో మాత్రమే ఉన్న పాత అసలు ప్రతులు శాశ్వతంగా తొలగించబడతాయి. మరో కాపీ మిగిలి ఉందో లేదో తెలుసుకోవడానికి మీ కంప్యూటర్‌ను తనిఖీ చేయడం { $slot-1 }కు సాధ్యం కాదు.
 
 account.backuperase.beaterasedtitle = శాశ్వతంగా తొలగించబడతాయి
 
@@ -1989,7 +2046,7 @@ account.backuperase.billingstillonpaidothersleft = మీ ఇతర ఎన్‌
 
 account.backuperase.billingstillonscout = మీ scout యాక్సెస్, మీ పరికరాల్లోని జర్నల్ అలాగే ఉంటాయి.
 
-account.backuperase.checkstatuscta = స్థితిని సరిచూడండి
+account.backuperase.checkstatuscta = స్థితిని తనిఖీ చేయండి
 
 account.backuperase.confirmheading = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగించండి
 
@@ -1997,7 +2054,7 @@ account.backuperase.emptystate = ప్రస్తుతం { $slot-1 } వద�
 
 account.backuperase.erasingbody = ఆ జర్నల్‌కు కొత్త బ్యాకప్‌లు, రీస్టోర్‌లు ఆగాయి. { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను తీసివేస్తోంది. నిల్వ ఖాళీ అయిందని ధృవీకరించాక బ్యాకప్ తొలగించబడినట్లు గుర్తు పెడుతుంది.
 
-account.backuperase.erasingdetailsbody = ఆ జర్నల్ ఇటీవల ఆన్‌లైన్‌లో ఉంటే, దానికి ఇప్పటికే ఇచ్చిన నిల్వ యాక్సెస్ గరిష్ఠంగా 72 గంటలు చెల్లవచ్చు. { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను, పూర్తి కాని అప్‌లోడ్‌లను తీసివేస్తుంది. యాక్సెస్ ఇంకా చెల్లితే దాని గడువు ముగిసే వరకు వేచి ఉంటుంది. క్లీనప్ ధృవీకరించినట్లు గుర్తు పెట్టే ముందు నిల్వ ఖాళీగా ఉందని చివరిసారి సరిచూస్తుంది.
+account.backuperase.erasingdetailsbody = ఆ జర్నల్ ఇటీవల ఆన్‌లైన్‌లో ఉంటే, దానికి ఇప్పటికే ఇచ్చిన నిల్వ యాక్సెస్ గరిష్ఠంగా 72 గంటలు చెల్లవచ్చు. { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను, పూర్తి కాని అప్‌లోడ్‌లను తీసివేస్తుంది. యాక్సెస్ ఇంకా చెల్లితే దాని గడువు ముగిసే వరకు వేచి ఉంటుంది. క్లీనప్ ధృవీకరించినట్లు గుర్తు పెట్టే ముందు నిల్వ ఖాళీగా ఉందో లేదో చివరిసారి తనిఖీ చేస్తుంది.
 
 account.backuperase.erasingdetailssummary = ధృవీకరణకు 72 గంటల వరకు ఎందుకు పట్టవచ్చు
 
@@ -2011,15 +2068,15 @@ account.backuperase.errackrequired = కొనసాగించే ముంద
 
 account.backuperase.errerasureunavailable = బ్యాకప్ తొలగింపు ప్రస్తుతం అందుబాటులో లేదు. ఏదీ తొలగించబడలేదు. తర్వాత మళ్ళీ ప్రయత్నించండి.
 
-account.backuperase.errpasskeycancelled = పాస్‌కీ సరిచూపు రద్దయింది. ఏదీ తొలగించబడలేదు. మీరు సిద్ధంగా ఉన్నప్పుడు మళ్ళీ ప్రయత్నించండి.
+account.backuperase.errpasskeycancelled = పాస్‌కీ తనిఖీ రద్దయింది. ఏదీ తొలగించబడలేదు. మీరు సిద్ధంగా ఉన్నప్పుడు మళ్ళీ ప్రయత్నించండి.
 
 account.backuperase.errpasskeytoonewboth = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో ఇక లేదు. ఏదీ తొలగించబడలేదు. బదులుగా ఆ బ్యాకప్ రికవరీ కీని వాడండి.
 
 account.backuperase.errpasskeytoonewonly = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో ఇక లేదు. ఏదీ తొలగించబడలేదు. ఇతర ఆప్షన్‌లు చూడటానికి పేజీని మళ్ళీ లోడ్ చేయండి.
 
-account.backuperase.errpasskeyunavailableboth = మీ బ్రౌజర్ పాస్‌కీ సరిచూపును పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి లేదా రికవరీ కీని వాడండి.
+account.backuperase.errpasskeyunavailableboth = మీ బ్రౌజర్ పాస్‌కీ తనిఖీని పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి లేదా రికవరీ కీని వాడండి.
 
-account.backuperase.errpasskeyunavailableonly = మీ బ్రౌజర్ పాస్‌కీ సరిచూపును పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి.
+account.backuperase.errpasskeyunavailableonly = మీ బ్రౌజర్ పాస్‌కీ తనిఖీని పూర్తి చేయలేకపోయింది. ఏదీ తొలగించబడలేదు. ముందే రిజిస్టర్ చేసిన పాస్‌కీ ఉన్న మరో పరికరంతో ప్రయత్నించండి.
 
 account.backuperase.errratelimited = కొద్ది సమయంలో చాలా ప్రయత్నాలు జరిగాయి. ఏదీ తొలగించబడలేదు. కొంతసేపు వేచి ఉండి మళ్ళీ ప్రయత్నించండి.
 
@@ -2033,7 +2090,7 @@ account.backuperase.errstorageunavailable = ప్రస్తుతం ని�
 
 account.backuperase.ineligibleclosedistinction = మీ సైన్-ఇన్, సేవలు అన్నీ మూసివేయడానికి వేరే షెడ్యూల్ ఉంది. అది ప్రతి సేవను ముగిస్తుంది, మీ సైన్-ఇన్ కింద { $slot-1 } ఉంచిన ప్రతి ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్‌ను తొలగిస్తుంది. దీంతో ఒక్క జర్నల్ బ్యాకప్‌ను మాత్రమే తీసివేయలేరు.
 
-account.backuperase.ineligiblecomputerbody = సేవ వర్తిస్తుండగా, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి ఆ జర్నల్ బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు బ్యాకప్‌లో మాత్రమే ఉన్న పాత అసలు ప్రతుల కోసం అది సరిచూస్తుంది.
+account.backuperase.ineligiblecomputerbody = సేవ వర్తిస్తుండగా, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి ఆ జర్నల్ బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు బ్యాకప్‌లో మాత్రమే ఉన్న పాత అసలు ప్రతుల కోసం అది తనిఖీ చేస్తుంది.
 
 account.backuperase.ineligiblecomputertitle = ఆ జర్నల్ నడుస్తున్న కంప్యూటర్ ఇంకా మీ దగ్గర ఉంటే
 
@@ -2073,7 +2130,7 @@ account.backuperase.keyfieldlabel = 64 అక్షరాల రికవరీ 
 
 account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
 
-account.backuperase.keyintrobrowser = ఆ బ్యాకప్‌కు ప్రస్తుత 64 అక్షరాల రికవరీ కీని ఇవ్వండి. మీ బ్రౌజర్ మీ పరికరంలో ఒక్కసారి చేసే సరిచూపుపై సంతకం చేస్తుంది. కీని { $slot-1 }కు ఎప్పుడూ పంపదు.
+account.backuperase.keyintrobrowser = ఆ బ్యాకప్‌కు ప్రస్తుత 64 అక్షరాల రికవరీ కీని ఇవ్వండి. మీ బ్రౌజర్ మీ పరికరంలో ఒక్కసారి చేసే తనిఖీపై సంతకం చేస్తుంది. కీని { $slot-1 }కు ఎప్పుడూ పంపదు.
 
 account.backuperase.keyonlyemailonly = { $startedTime }కి బ్యాకప్‌లు మొదలయ్యే ముందు రిజిస్టర్ చేసిన పాస్‌కీ మీ సైన్-ఇన్‌లో లేదు. అందువల్ల వెంటనే తొలగించాలంటే రికవరీ కీ కావాలి.
 
@@ -2093,7 +2150,7 @@ account.backuperase.keytrustsummary = మీ రికవరీ కీ మీ �
 
 account.backuperase.lapsedrowmeta = { $erasesOn } తర్వాత ఆటోమేటిక్‌గా తొలగించడానికి షెడ్యూల్ అయింది
 
-account.backuperase.legacynokeybody = ఆ బ్యాకప్‌కు రికవరీ కీతో తొలగించే సెటప్ ఇంకా కాలేదు. ఆ జర్నల్ { $slot-1 } వద్ద రికవరీ కీ సరిచూపును రిజిస్టర్ చేయలేదు.
+account.backuperase.legacynokeybody = ఆ బ్యాకప్‌కు రికవరీ కీతో తొలగించే సెటప్ ఇంకా కాలేదు. ఆ జర్నల్ { $slot-1 } వద్ద రికవరీ కీ తనిఖీని రిజిస్టర్ చేయలేదు.
 
 account.backuperase.legacynokeysummary = రికవరీ కీ ఆప్షన్ ఇక్కడ ఎందుకు కనిపించదు
 
@@ -2167,7 +2224,7 @@ account.backuperase.rowviewreceiptcta = రసీదు
 
 account.backuperase.rowviewstatuscta = స్థితి
 
-account.backuperase.stillhavecomputer = సేవ వర్తిస్తుండగా, ఆ జర్నల్ నడుస్తున్న కంప్యూటర్ మీ దగ్గర ఇంకా ఉంటే, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి దాని బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు పాత అసలు ప్రతులు బ్యాకప్‌లో మాత్రమే ఉన్నాయేమో మీ జర్నల్ సరిచూడగలదు.
+account.backuperase.stillhavecomputer = సేవ వర్తిస్తుండగా, ఆ జర్నల్ నడుస్తున్న కంప్యూటర్ మీ దగ్గర ఇంకా ఉంటే, బ్యాకప్‌ను ఆఫ్ చేసి తొలగించడానికి దాని బ్యాకప్ పేజీని తెరవండి. ఏదైనా తొలగించే ముందు పాత అసలు ప్రతులు బ్యాకప్‌లో మాత్రమే ఉన్నాయేమో మీ జర్నల్ తనిఖీ చేయగలదు.
 
 account.backuperase.timingdisclosurebody = మీరు నిర్ధారించగానే కొత్త బ్యాకప్ యాక్సెస్ ఆగుతుంది. ఆ జర్నల్ ఇటీవల ఆన్‌లైన్‌లో ఉంటే దానికి ఇప్పటికే ఇచ్చిన నిల్వ యాక్సెస్ గరిష్ఠంగా 72 గంటలు చెల్లవచ్చు. అందువల్ల { $slot-1 } ఎన్‌క్రిప్ట్ చేసిన బ్లాక్‌లను, పూర్తి కాని అప్‌లోడ్‌లను తీసివేసి, ఆ గడువు ముగిసిన తర్వాత ఆ బ్యాకప్ నిల్వ ఖాళీగా ఉందని ధృవీకరిస్తుంది.
 

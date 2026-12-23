@@ -1976,7 +1976,7 @@ site.features.sourcesalt = 用于 { $slot-2 } 的 { $slot-1 } 应用，已连接
 
 site.features.sourcesbody = 在 { $slot-2 } 应用里一次开启一项：屏幕、音频、浏览器、{ $slot-1 }、截图或文件夹，也可以随时暂停其中任何一项。
 
-site.features.sourcescap = 每个来源都在 { $slot-1 } 应用里独立开启或关闭。
+site.features.sourcescap = 每个来源在 { $slot-1 } 应用里都有自己的开关。
 
 site.features.sourceshead = 每个来源都有自己的开关
 

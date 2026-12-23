@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderEnableSppConsent. Answers the heading \"what leaves your device\". \"It covers\" is the audio switch.",
+  "context": "html.js: renderEnableSppConsent. Answers the heading \"what leaves your device\".",
   "surfaces": [
     "account"
   ],

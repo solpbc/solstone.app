@@ -518,7 +518,7 @@ account.emails.email = 电子邮件
 
 account.emails.emailaddresses = 电子邮件地址
 
-account.emails.enteritbelow = { $slot-1 }在下方输入。
+account.emails.enteritbelow.v2 = 。在下方输入。
 
 account.emails.n6digitcode = 6 位验证码
 
@@ -552,6 +552,8 @@ account.enable.encryptedbackupisoff = 加密备份已关闭
 
 account.enable.gobackyourjournalcheckthatit = 返回你的 journal，确认它已打开。如果你的 journal 仍在等待，它会在几秒内收到这个结果。
 
+account.enable.howitshandled = 如何处理
+account.enable.ifthecheckfails = 如果检查失败
 account.enable.ifyougotherefromyourjournal = 如果你是从 journal 来到这里的，从那里重试。否则可以关闭这个标签页。
 
 account.enable.ifyouhavemorethanoneway = 如果你有多种登录方式，先退出登录，再用当初设置加密备份时的方式重新登录。
@@ -562,11 +564,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = 如果你的 journal 已
 
 account.enable.iunderstandwhatthissendsandthat = 我理解这会发送什么，也理解我的 journal 会在发送之前验证这项服务。
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = 要把订阅移到另一个 journal，先在 confidential processing 页面释放当前 journal，再从你要使用的 journal 重新打开服务。如果要同时使用两个 journal，用另一项登录为第二个 journal 订阅。
+account.enable.moveyoursubscriptionthisjournalreleaseother = 要把订阅移到另一个 journal，先在你的 confidential processing 页面解除它当前绑定的 journal，再从你想使用的 journal 重新打开这项服务。如果要同时使用两个 journal，用另一项登录并在那里为第二个 journal 订阅。
 
+account.enable.nojournalcontentcomeswithit = 不会附带任何 journal 内容，只包含用于标识请求的信息。
 account.enable.nothingisselectedyet = 还没有选择。
 
-account.enable.onesubscriptioncoversonejournalandyours = 一份订阅仅适用于一个 journal，而你的订阅已绑定到另一个 journal，因此这里没有打开任何服务。
+account.enable.nothingissentincludingrecordingswaiting = 不会发送任何内容，包括等待转写的录音文件，solstone 应用会告诉你原因。
+account.enable.onesubscriptioncoversonejournalandyours = 一份订阅仅适用于一个 journal，而你的订阅已绑定另一个 journal，因此没有为你跳转过来的那个 journal 打开任何服务。
 
 account.enable.onlyonejournalattimecanback = 在这里允许访问后，你可以用恢复密钥浏览恢复点，而不改变这份备份。在你恢复的 journal 完成恢复并接手备份之前，任何其他 journal 都可以继续向那份副本备份。
 
@@ -590,18 +594,21 @@ account.enable.restoreupdateheading = 你的 journal 需要更新才能恢复
 
 account.enable.restoreupdatelink = 获取最新的 solstone
 
+account.enable.restoringtakestwothings = { $slot-1 } 不保存你的恢复密钥副本。恢复需要两样东西：你的恢复密钥，以及服务门户登录。
 account.enable.scoutapprovalrequired = 需要通过 scout 审核
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout 是测试计划。获准的 scout 可以从 journal 启用无偿的 confidential processing，并分享有助于塑造 solstone 的反馈。
 
 account.enable.seeyoursubscription = 查看你的订阅
 
+account.enable.solpbccanapproveitandallowingitisrecorded = 因为这个请求绑定在你的这项登录上，{ $slot-1 } 可以批准它。你的允许会留下记录。
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } 删除了一份加密副本
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } 没有在你的这项登录下保存加密副本
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } 仍在为你保存一份加密副本。恢复需要打开加密备份。除非你重新打开加密备份，否则 { $slot-2 } 会在服务到期 30 天后删除那份副本。重新打开后，返回你的 journal，再次开始恢复。你会再输入一次恢复密钥。
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } 保存你的 journal 副本；副本在离开设备前已在你的设备上加密，因此只有你能读取。如果丢失恢复密钥，任何人都无法恢复你的备份，就连 { $slot-2 } 也不行。
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } 收到了恢复你的 journal 的请求。{ $slot-2 } 为你保存了不止一份加密副本。选择要恢复哪一份。
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } 收到了恢复你的 journal 的请求。这是 { $slot-2 } 为你保存的加密副本：
@@ -612,6 +619,8 @@ account.enable.somethingdidntlookrightwiththat = 那个链接看起来不对。
 
 account.enable.subscriptionisneeded = 需要订阅
 
+account.enable.thetextandimagesandyouraudiorecordings = 发送到 { $slot-1 } 所运行模型的文字和图像，以及音频开关开启期间你用于转写的录音文件（默认开启；你可以关闭）。如果你重新打开某台设备的音频，从那天起，这台设备的录音文件也会一并发送。不保留内容，没有人工审阅，也不用于训练。
+account.enable.throughthisconnectionyouragentcan = 通过这个连接，你的智能体可以搜索和阅读你的 journal，也可以保存它自己的笔记，或留下等待你接受的建议。除此之外，它不能更改或删除任何内容。
 account.enable.turnencryptedbackupbackon = 重新打开加密备份
 
 account.enable.turnonconfidentialprocessing = 打开 confidential processing
@@ -622,12 +631,19 @@ account.enable.turnonprivatenetwork = 打开专用网络
 
 account.enable.turnonsolstoneme = 打开 { $slot-1 }
 
+account.enable.turntheaudioswitchoffanytime = 随时可以在 journal 思考视图的 confidential processing 下关闭音频开关，语音就会改为在你的设备上转为文字。你的 journal 本身从不离开运行它的设备。服务上从不创建声纹和说话人档案。这些内容由 { $slot-1 } 自行运行的模型处理，全程不经过第三方 AI 提供商。
 account.enable.whatanagentgets = 智能体能得到什么
 
+account.enable.whatitcanandcantdo = 它能做什么、不能做什么
 account.enable.whatitdoesforyourjournal = 它为你的 journal 做什么
 
 account.enable.whatleavesyourdevice = 什么会离开你的设备
 
+account.enable.whatrestoringtakes = 恢复需要什么
+account.enable.whatsrecorded = 会记录什么
+account.enable.youchoosewhatitmaysee = 由你选择它能看到的内容：你的整个 journal，或仅限你选定的分面。
+account.enable.yourjournalchecksthenonlysends = 在发送任何内容之前，你的 journal 会先检查另一端的服务，只有检查通过才会发送。
+account.enable.yourjournalgetsanaddressandwhatwesee = 你的 journal 会获得一个互联网地址。智能体的请求会加密传到你的 journal，而且只在那里打开。{ $slot-1 } 运行中间的中继，无法读取经过中继的内容。{ $slot-2 } 确实能看到你的 journal 和智能体连接中继时所用的网络地址、两者曾有过连接、连接时间，以及传输的数据量。其余内容见
 account.enable.yourjournalmustverifybeforeitsends = 你的 journal 必须在发送之前先验证
 
 account.enable.yoursubscriptioncoversanotherjournal = 你的订阅已绑定另一个 journal
@@ -790,6 +806,49 @@ account.passkeys.toomanyattemptstryagainlater = 尝试次数过多。稍后再�
 
 account.passkeys.yoursignin = 你的这项登录
 
+account.pay.allowandgotopayment = 允许并前往付款
+account.pay.alreadyhaveasignin = 要重试，从你的 journal 重新开始，并核对输入的电子邮件地址。如果你已经有一项登录，选择“先登录”。
+account.pay.alreadyhavesolstoneme = 已有 solstone.me？
+account.pay.anemailsayswhy = 发往 { $email } 的邮件说明了原因。
+account.pay.ayear = 每年 { $price }，含税
+account.pay.ayearoramonth = 每年 { $year }，或每月 { $month }，含税
+account.pay.backtoyourjournal = 返回你的 journal
+account.pay.chooseaplan = 选择方案
+account.pay.confirming = { $slot-1 } 正在等待 { $slot-2 } 的确认。你现在可以返回你的 journal。付款确认后，如果 journal 仍显示 { $service } 已关闭，从那里重新打开它。你不会被要求再次付款。
+account.pay.confirmingsolstoneme = { $slot-1 } 正在等待 { $slot-2 } 的确认。你现在可以返回你的 journal。付款确认后，solstone.me 会在那里完成打开。
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } 已取消这笔购买，并正在按原付款方式全额退款。
+account.pay.emailchanged = 电子邮件地址已更改。
+account.pay.enteranemailaddresslike = 输入电子邮件地址，例如 you@example.com。
+account.pay.finishes = 返回你的 journal。{ $service } 会在那里自行完成打开，通常在一分钟内。
+account.pay.finishessolstoneme = 返回你的 journal。solstone.me 会在那里自行完成打开。这可能需要 5 分钟左右。
+account.pay.ifyoustartedinabrowser = 如果你是从浏览器开始的，返回那个标签页。
+account.pay.nochargemadeturnitonanytime = 未产生费用。你可以随时从 journal 里打开它。
+account.pay.nothingischargeduntil = 在你到下一页付款前，不会产生任何费用（下一页由 { $slot-1 } 运营）。
+account.pay.paymentreceived = 已收到付款
+account.pay.planmonth = 每月 { $price }
+account.pay.planyear = 每年 { $price }
+account.pay.signinfirst = 先登录
+account.pay.signinwiththeemailyougave = 要查看订阅、取消订阅或获得退款，用这笔购买关联的邮箱登录。
+account.pay.solstonemeisstilloff = solstone.me 仍处于关闭状态
+account.pay.stilloff = 几分钟后，如果你的 journal 仍显示 { $service } 已关闭，从那里重新打开它。你不会被要求再次付款。
+account.pay.stilloffsolstoneme = 10 分钟后，如果你的 journal 仍显示 solstone.me 未打开，在 journal 里将它关闭后再重新打开。你不会被要求再次付款。
+account.pay.stoppedwaiting = 你的 journal 已停止等待，所以 { $service } 仍处于关闭状态。从你的 journal 里重新打开它。你不会被要求再次付款。
+account.pay.theresnothingtopay = solstone.me 无需付费。请求不会附带任何 journal 内容，只包含用于标识请求的信息。
+account.pay.therightemail = 正确的电子邮件地址
+account.pay.useanemailyoucanopen = 在下一页，使用你能打开的邮箱，并在付款前核对拼写。你用这个邮箱登录，就能查看订阅、取消订阅或获得退款。任何其他能打开这个邮箱的人都可以查看你的账单详细信息并取消订阅。
+account.pay.usethisemail = 使用这个电子邮件地址
+account.pay.werereturningyourpayment = 我们正在退还你的付款
+account.pay.wrongemailfixit = 电子邮件地址填错了？修改
+account.pay.youcanchangethisonce = 这个地址只能更改一次。
+account.pay.yougivestripeyouremail = { $slot-1 } 会把你付款时输入的电子邮件地址交给 { $slot-2 }。你的购买会记在这个电子邮件地址对应的这项登录下；如果还没有，就新建一项登录。请求不会附带任何 journal 内容，只包含用于标识请求的信息。
+account.pay.yourallowingitiskept = 你的允许会留下记录，并在你付款后保存在这项登录下。
+account.pay.yourallowingitisrecorded = 你的允许会留下记录。
+account.pay.yourconfirmationgoesto = 你的确认邮件会发往 { $email }。
+account.pay.youremailwasntchanged = 你的电子邮件地址未更改。重试。
+account.pay.yourjournalisalreadycovered = 你的 journal 已有这项服务
+account.pay.yourpaymentisbeingconfirmed = 正在确认你的付款
+account.pay.yourpurchasegoeswithyouremail = 你的购买会关联你的电子邮件地址
+account.pay.yousigninwiththatemail = 你用这个邮箱登录，即可查看订阅、取消订阅或获得退款。
 account.portal.accountreplaced = Let's Encrypt 账户已更换
 
 account.portal.active = 有效
@@ -908,6 +967,7 @@ account.portal.lastsignin = 最近登录
 
 account.portal.letsencryptaccount = Let's Encrypt 账户
 
+account.portal.linkedsentence = { $lead }{ $link }。
 account.portal.linkyouusedmayhaveexpiredor = 你使用的链接可能已过期，或者你的电子邮件安全功能可能在送达途中改动了它。你的服务没有发生任何变化。
 
 account.portal.menu = 菜单
@@ -1072,7 +1132,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = 我们从不保�
 
 account.portal.whatleavesyourdevice = 什么会离开你的设备
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保存哪些内容，见
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } 保存哪些内容，见
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存哪些内容，见
 
@@ -1402,8 +1462,6 @@ account.services.off = 已关闭
 
 account.services.offuntilyouturnitonturn = 打开前默认关闭。你可以随时从 journal 关闭服务。关闭不会遗留任何内容，因为服务原本就不保留内容。
 
-account.services.on = 已开启
-
 account.services.on2 = 已开启
 
 account.services.onhardwaresolpbcruns = 在 { $slot-1 } 运行的硬件上
@@ -1484,8 +1542,6 @@ account.services.setuppasskeyfornexttime = 设置通行密钥供下次使用
 
 account.services.signinenable = 登录以启用
 
-account.services.solpbcdeletedthatcopy = ，{ $slot-1 } 删除了那份副本。
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } 为你保留一份你的 journal 的加密副本。它在离开你的设备之前就在设备上加密，所以只有你能读它。
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } 运行无法读取流量内容的中继，让你的设备即使休眠或不在家中，也依然可以连接。
@@ -1514,7 +1570,7 @@ account.services.textandimagesthatgomodelfor = 送到模型进行处理的文字
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = 中继传递它读不了的加密字节。{ $slot-1 } 运营它，但
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } 没有可以揭示的密钥，这是设计使然，不是承诺。
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = 。没有可以揭示的密钥，这是设计使然，不是承诺。
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = 这些是 { $slot-1 } 为你运行的可选部分。有帮助时就打开一个，想关时随时关闭。使用 solstone 不需要这里的任何一项。
 
@@ -1574,7 +1630,7 @@ account.services.whereyoumanageit = 你在哪里管理它
 
 account.services.year = / 年
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = 你可以决定智能体能看到哪些内容：你的整个 journal，或仅限你选定的分面。通过此连接，智能体可以搜索和阅读你的 journal，也能在其中保存自己的笔记。除此之外，它不能添加、更改或删除任何内容。
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = 由你选择智能体能看到的内容：你的整个 journal，或仅限你选定的分面。通过这个连接，你的智能体可以搜索和阅读你的 journal，也可以保存它自己的笔记，或留下等待你接受的建议。除此之外，它不能更改或删除任何内容。
 
 account.services.yougetshortheadsuponyour = 你会在手机或笔记本电脑上得到一条简短的提示，从不是内容本身。
 
@@ -1680,7 +1736,7 @@ account.signin.howyougetintothispagemanage = 用于进入此页面管理你的�
 
 account.signin.howyousigninaddmorethan = 用于登录。添加多个，用作备用或供第二台设备使用。
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 }它在我们发出之后 10 分钟过期。
+account.signin.itexpires10minutesafterwesentit.v2 = 。它在我们发送之后 10 分钟过期。
 
 account.signin.makeprimary = 设为主要地址
 
@@ -1748,7 +1804,7 @@ account.support.created2 = 已创建
 
 account.support.details = 详细信息
 
-account.support.detailsarescheduledtoberemovedon = 详细信息将于
+account.support.detailsarescheduledtoberemovedon = 已安排移除详细信息，日期为
 
 account.support.detailsremovedprotectyourprivacy = 为保护你的隐私，详细信息已移除。
 
@@ -1796,7 +1852,7 @@ account.support.reply = 回复
 
 account.support.replycouldnotbeconfirmedfileswere = 回复未能确认。文件没有发送。
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 }回复或选择“我仍需要帮助”会取消此操作。
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = 。回复或选择“我仍需要帮助”会取消此操作。
 
 account.support.request2 = 请求 #
 
@@ -1888,7 +1944,7 @@ account.support.whatsgoingon = 发生了什么？
 
 account.support.whichproduct = 哪个产品？
 
-account.support.youcanfollowitrighthere = { $slot-1 }你可以在这里跟进它。
+account.support.youcanfollowitrighthere.v2 = 。你可以在这里关注它。
 
 account.support.yourservices2 = 你的服务
 
@@ -2108,6 +2164,7 @@ account.transparency.proofauthenticationchallenge = 证明用的身份验证质�
 
 account.transparency.proofauthenticationhash = 证明用的身份验证哈希
 
+account.transparency.purchaseswithoutsignin = 每笔未登录购买的临时记录，最多保留 2 天
 account.transparency.reason = 原因
 
 account.transparency.reference = 参考号

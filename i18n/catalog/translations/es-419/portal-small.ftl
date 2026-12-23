@@ -264,7 +264,7 @@ account.emails.email = correo
 
 account.emails.emailaddresses = correos electrónicos
 
-account.emails.enteritbelow = { $slot-1 } ingrésalo abajo.
+account.emails.enteritbelow.v2 = . ingrésalo abajo.
 
 account.emails.n6digitcode = código de 6 dígitos
 
@@ -298,6 +298,8 @@ account.enable.encryptedbackupisoff = la copia de seguridad cifrada está desact
 
 account.enable.gobackyourjournalcheckthatit = vuelve a tu diario para revisar si ya está activado. si tu diario sigue esperando, detectará el cambio en unos segundos.
 
+account.enable.howitshandled = cómo se maneja
+account.enable.ifthecheckfails = si falla la revisión
 account.enable.ifyougotherefromyourjournal = si llegaste aquí desde tu diario, vuelve a intentarlo desde allí. de lo contrario, puedes cerrar esta pestaña.
 
 account.enable.ifyouhavemorethanoneway = si puedes iniciar sesión de varias formas, cierra sesión y vuelve a entrar como lo hiciste al configurar la copia de seguridad cifrada.
@@ -308,11 +310,13 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = si tu diario dejó de es
 
 account.enable.iunderstandwhatthissendsandthat = entiendo qué se envía y que mi diario verifica el servicio antes de enviarlo.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para mover tu suscripción a otro diario, libera el actual en tu página de procesamiento confidencial y vuelve a activarlo desde el diario que quieras. para usar ambos, usa otro acceso y suscríbete ahí para el segundo diario.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para mover tu suscripción a otro diario, libera en tu página de procesamiento confidencial el diario que tu suscripción cubre ahora y luego vuelve a activar el procesamiento confidencial desde el diario que quieras. para usar ambos, usa otro acceso y suscríbete ahí para el segundo diario.
 
+account.enable.nojournalcontentcomeswithit = no trae contenido del diario, solo lo que identifica la solicitud.
 account.enable.nothingisselectedyet = todavía no hay nada seleccionado.
 
-account.enable.onesubscriptioncoversonejournalandyours = una suscripción cubre un diario, y la tuya ya cubre uno distinto, así que aquí no se activó nada.
+account.enable.nothingissentincludingrecordingswaiting = no se envía nada, incluidas las grabaciones en espera de transcripción, y la app de solstone te dice por qué.
+account.enable.onesubscriptioncoversonejournalandyours = una suscripción cubre un diario, y la tuya ya cubre uno distinto, así que no se activó nada para el diario del que viniste.
 
 account.enable.onlyonejournalattimecanback = si permites el acceso aquí, podrás consultar los puntos de restauración con tu clave de recuperación sin modificar la copia de seguridad. cualquier otro diario puede seguir guardando datos en esa copia hasta que tu diario termine de restaurarse y se haga cargo de la copia de seguridad.
 
@@ -330,18 +334,21 @@ account.enable.requestscoutaccessorreviewyourscout = solicita acceso a scout o r
 
 account.enable.restorefromencryptedbackup = restaurar desde la copia de seguridad cifrada
 
+account.enable.restoringtakestwothings = { $slot-1 } no guarda ninguna copia de tu clave de recuperación. restaurar requiere dos cosas: tu clave de recuperación y un inicio de sesión en el portal de servicios.
 account.enable.scoutapprovalrequired = aprobación de scout requerida
 
 account.enable.scoutistesterprogramapprovedscoutscan = scout es el programa de prueba. los scouts con aprobación pueden activar el procesamiento confidencial sin costo desde el diario y compartir comentarios que ayudan a dar forma a solstone.
 
 account.enable.seeyoursubscription = ver tu suscripción
 
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } puede aprobar la solicitud porque está ligada a tu acceso. se registra que la permitiste.
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } eliminó una copia cifrada
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } no guarda ninguna copia cifrada asociada a tu acceso
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 } todavía guarda una copia cifrada para ti. la restauración necesita que la copia de seguridad cifrada esté activada. { $slot-2 } elimina esa copia 30 días después de que termine la cobertura, a menos que vuelvas a activar la copia de seguridad cifrada. una vez que esté activada de nuevo, regresa a tu diario y vuelve a iniciar la restauración. ingresarás tu clave de recuperación una vez más.
 
+account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } guarda una copia de tu diario, cifrada antes de que salga de tu dispositivo, así que solo tú puedes leerla. si pierdes tu clave de recuperación, nadie puede restaurar tu copia de seguridad, ni siquiera { $slot-2 }.
 account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } recibió una solicitud de restauración de tu diario. { $slot-2 } está guardando más de una copia cifrada para ti. elige cuál restaurar.
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recibió una solicitud de restauración de tu diario. esta es la copia cifrada que { $slot-2 } está guardando para ti:
@@ -352,6 +359,8 @@ account.enable.somethingdidntlookrightwiththat = hubo un problema con ese enlace
 
 account.enable.subscriptionisneeded = se necesita una suscripción
 
+account.enable.thetextandimagesandyouraudiorecordings = el texto y las imágenes que van a un modelo que { $slot-1 } opera, y tus grabaciones de audio para transcripción mientras el interruptor de audio esté activado (activado de forma predeterminada; puedes desactivarlo). si vuelves a activar el audio de un dispositivo, sus grabaciones también se envían desde ese día. no se retiene contenido, ninguna persona lo revisa, nada se usa para entrenar.
+account.enable.throughthisconnectionyouragentcan = a través de esta conexión, tu agente puede buscar en tu diario, leerlo y conservar sus propias notas o dejar sugerencias que esperan a que las aceptes. no puede cambiar ni eliminar nada más.
 account.enable.turnencryptedbackupbackon = volver a activar la copia de seguridad cifrada
 
 account.enable.turnonconfidentialprocessing = activar el procesamiento confidencial
@@ -362,12 +371,19 @@ account.enable.turnonprivatenetwork = activar la red privada
 
 account.enable.turnonsolstoneme = activar { $slot-1 }
 
+account.enable.turntheaudioswitchoffanytime = desactiva el interruptor de audio en cualquier momento en la vista de razonamiento del diario, en procesamiento confidencial, y en su lugar el habla se convierte en texto en tu dispositivo. tu diario en sí nunca sale del dispositivo donde se ejecuta. nunca se crean huellas de voz ni perfiles de hablante en el servicio. el procesamiento se realiza en un modelo que { $slot-1 } opera por su cuenta, sin ningún proveedor de IA de terceros de por medio.
 account.enable.whatanagentgets = lo que obtiene un agente
 
+account.enable.whatitcanandcantdo = lo que puede y no puede hacer
 account.enable.whatitdoesforyourjournal = lo que hace para tu diario
 
 account.enable.whatleavesyourdevice = lo que sale de tu dispositivo
 
+account.enable.whatrestoringtakes = lo que requiere restaurar
+account.enable.whatsrecorded = lo que se registra
+account.enable.youchoosewhatitmaysee = eliges qué puede ver: tu diario completo o solo las facetas que elijas.
+account.enable.yourjournalchecksthenonlysends = tu diario revisa el servicio en el otro extremo antes de que se envíe nada y solo envía si el servicio pasa esa revisión.
+account.enable.yourjournalgetsanaddressandwhatwesee = tu diario obtiene una dirección en internet. las solicitudes de un agente viajan cifradas hasta tu diario y solo se abren ahí. { $slot-1 } opera el servidor de retransmisión intermedio y no puede leer lo que pasa por él. { $slot-2 } sí ve las direcciones de red desde las que tu diario y el agente se conectaron a ese servidor, que se conectaron entre sí, cuándo y cuántos datos pasaron. el resto está en la
 account.enable.yourjournalmustverifybeforeitsends = tu diario debe verificar antes de enviar
 
 account.enable.yoursubscriptioncoversanotherjournal = tu suscripción cubre otro diario
@@ -528,6 +544,49 @@ account.passkeys.toomanyattemptstryagainlater = demasiados intentos; vuelve a in
 
 account.passkeys.yoursignin = tu acceso
 
+account.pay.allowandgotopayment = permitir e ir al pago
+account.pay.alreadyhaveasignin = para volver a intentarlo, empieza desde tu diario y revisa el correo electrónico que escribas. si ya tienes un acceso, elige "iniciar sesión primero".
+account.pay.alreadyhavesolstoneme = ¿ya tienes solstone.me?
+account.pay.anemailsayswhy = un correo electrónico a { $email } explica por qué.
+account.pay.ayear = { $price } al año, impuestos incluidos
+account.pay.ayearoramonth = { $year } al año o { $month } al mes, impuestos incluidos
+account.pay.backtoyourjournal = volver a tu diario
+account.pay.chooseaplan = elige un plan
+account.pay.confirming = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. si una vez confirmado el pago tu diario todavía muestra el servicio { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
+account.pay.confirmingsolstoneme = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. solstone.me termina de activarse ahí una vez confirmado el pago.
+account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } canceló esa compra y está reembolsando el monto total de la misma forma en que pagaste.
+account.pay.emailchanged = se cambió el correo electrónico.
+account.pay.enteranemailaddresslike = ingresa un correo electrónico como you@example.com.
+account.pay.finishes = vuelve a tu diario. el servicio { $service } termina de activarse ahí por sí solo, normalmente en menos de un minuto.
+account.pay.finishessolstoneme = vuelve a tu diario. solstone.me termina de activarse ahí por sí solo. puede tardar unos cinco minutos.
+account.pay.ifyoustartedinabrowser = si empezaste en un navegador, vuelve a esa pestaña.
+account.pay.nochargemadeturnitonanytime = no se hizo ningún cargo. puedes activarlo desde tu diario en cualquier momento.
+account.pay.nothingischargeduntil = no se cobra nada hasta que pagues en la página siguiente, operada por { $slot-1 }.
+account.pay.paymentreceived = pago recibido
+account.pay.planmonth = { $price } al mes
+account.pay.planyear = { $price } al año
+account.pay.signinfirst = iniciar sesión primero
+account.pay.signinwiththeemailyougave = para ver tu suscripción, cancelar u obtener un reembolso, inicia sesión con el correo electrónico de tu compra.
+account.pay.solstonemeisstilloff = solstone.me sigue desactivado
+account.pay.stilloff = si después de unos minutos tu diario sigue mostrando el servicio { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
+account.pay.stilloffsolstoneme = si después de diez minutos tu diario sigue diciendo que solstone.me no está activado, desactívalo y vuelve a activarlo ahí. no se te volverá a pedir que pagues.
+account.pay.stoppedwaiting = tu diario dejó de esperar, así que el servicio { $service } sigue desactivado. vuelve a activarlo desde tu diario. no se te volverá a pedir que pagues.
+account.pay.theresnothingtopay = no hay nada que pagar por solstone.me. la solicitud no trae contenido del diario, solo lo que la identifica.
+account.pay.therightemail = el correo electrónico correcto
+account.pay.useanemailyoucanopen = en la página siguiente, usa un correo electrónico que puedas abrir y revisa que esté bien escrito antes de pagar. inicias sesión con él para ver tu suscripción, cancelar u obtener un reembolso. cualquier otra persona que pueda abrir ese correo puede ver tus datos de facturación y cancelar.
+account.pay.usethisemail = usar este correo electrónico
+account.pay.werereturningyourpayment = estamos reembolsando tu pago
+account.pay.wrongemailfixit = ¿correo electrónico incorrecto? corrígelo
+account.pay.youcanchangethisonce = puedes cambiarlo una vez.
+account.pay.yougivestripeyouremail = { $slot-1 } le da a { $slot-2 } el correo electrónico que ingreses al pagar. tu compra queda en el acceso de ese correo electrónico, o en uno nuevo si no existe ninguno. la solicitud no trae contenido del diario, solo lo que la identifica.
+account.pay.yourallowingitiskept = se registra que la permitiste y se guarda con ese acceso una vez que hayas pagado.
+account.pay.yourallowingitisrecorded = se registra que la permitiste.
+account.pay.yourconfirmationgoesto = tu confirmación se envía a { $email }.
+account.pay.youremailwasntchanged = no se cambió tu correo electrónico. vuelve a intentarlo.
+account.pay.yourjournalisalreadycovered = tu diario ya está cubierto
+account.pay.yourpaymentisbeingconfirmed = se está confirmando tu pago
+account.pay.yourpurchasegoeswithyouremail = tu compra queda ligada a tu correo electrónico
+account.pay.yousigninwiththatemail = inicias sesión con ese correo electrónico para ver tu suscripción, cancelar u obtener un reembolso.
 account.portal.accountreplaced = cuenta de Let's Encrypt reemplazada
 
 account.portal.active = en activo
@@ -650,6 +709,7 @@ account.portal.lastsignin = último inicio de sesión
 
 account.portal.letsencryptaccount = cuenta de Let's Encrypt
 
+account.portal.linkedsentence = { $lead } { $link }.
 account.portal.linkyouusedmayhaveexpiredor = quizá el enlace ya venció o la protección de tu correo electrónico lo modificó antes de que te llegara. tus servicios no cambiaron.
 
 account.portal.menu = menú
@@ -816,7 +876,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos 
 
 account.portal.whatleavesyourdevice = lo que sale de tu dispositivo
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } lo que { $slot-2 } guarda se indica en el documento
+account.portal.whatsolpbckeepsisinthe.v2 = . lo que { $slot-1 } guarda se indica en el documento
 
 account.portal.whatsolpbckeepsisinthe2 = lo que { $slot-1 } guarda se indica en el documento
 
@@ -1078,8 +1138,6 @@ account.services.off = desactivado
 
 account.services.offuntilyouturnitonturn = está desactivado hasta que lo actives. puedes desactivarlo desde el diario en cualquier momento. no queda nada pendiente porque no se conservó nada.
 
-account.services.on = activado
-
 account.services.on2 = activado
 
 account.services.onhardwaresolpbcruns = en hardware que { $slot-1 } opera
@@ -1160,8 +1218,6 @@ account.services.setuppasskeyfornexttime = configurar una llave de acceso para l
 
 account.services.signinenable = iniciar sesión para activar
 
-account.services.solpbcdeletedthatcopy = , { $slot-1 } eliminó esa copia.
-
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva una copia cifrada de tu diario para ti. se cifra en tu dispositivo antes de salir, así que solo tú puedes leerla.
 
 account.services.solpbcrunsblindrelaysoyour = { $slot-1 } opera un servidor de retransmisión ciego para que puedas conectarte con tus dispositivos aunque estén en reposo o fuera de casa.
@@ -1190,7 +1246,7 @@ account.services.textandimagesthatgomodelfor = el texto y las imágenes que van 
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = el servidor de retransmisión deja pasar bytes cifrados que no puede leer. { $slot-1 } lo opera, pero
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } no hay clave que revelar, por diseño, no por promesa.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . no hay clave que revelar, por diseño, no por promesa.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas son las partes opcionales que { $slot-1 } opera para ti. activa la que te sirva y desactívala cuando quieras. ninguna es necesaria para usar solstone.
 
@@ -1250,7 +1306,7 @@ account.services.whereyoumanageit = dónde lo gestionas
 
 account.services.year = / año
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = eliges qué puede ver: tu diario completo, o solo las facetas que eliges. a través de esta conexión, tu agente puede buscar y leer tu diario y conservar allí sus propias notas. no puede agregar, cambiar ni eliminar ninguna otra cosa.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = eliges qué puede ver: tu diario completo o solo las facetas que elijas. a través de esta conexión, tu agente puede buscar en tu diario, leerlo y conservar sus propias notas o dejar sugerencias que esperan a que las aceptes. no puede cambiar ni eliminar nada más.
 
 account.services.yougetshortheadsuponyour = recibes un aviso breve en tu teléfono o tu computadora portátil, nunca el contenido mismo.
 
@@ -1354,7 +1410,7 @@ account.signin.howyougetintothispagemanage = así entras a esta página para ges
 
 account.signin.howyousigninaddmorethan = así inicias sesión. agrega más de una llave de acceso para tener una de respaldo o usarla en otro dispositivo.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } vence 10 minutos después de que lo enviamos.
+account.signin.itexpires10minutesafterwesentit.v2 = . vence 10 minutos después de que lo enviamos.
 
 account.signin.makeprimary = hacer principal
 
@@ -1470,7 +1526,7 @@ account.support.reply = responder
 
 account.support.replycouldnotbeconfirmedfileswere = no se pudo confirmar la respuesta. los archivos no se enviaron.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder o elegir "todavía necesito ayuda" cancela esto.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . responder o elegir "todavía necesito ayuda" cancela esto.
 
 account.support.request2 = solicitud #
 
@@ -1562,7 +1618,7 @@ account.support.whatsgoingon = ¿qué está pasando?
 
 account.support.whichproduct = ¿qué producto?
 
-account.support.youcanfollowitrighthere = { $slot-1 } puedes seguirla justo aquí.
+account.support.youcanfollowitrighthere.v2 = . puedes seguirla justo aquí.
 
 account.support.yourservices2 = tus servicios
 
@@ -1778,6 +1834,7 @@ account.transparency.proofauthenticationchallenge = desafío de autenticación d
 
 account.transparency.proofauthenticationhash = hash de autenticación de la prueba
 
+account.transparency.purchaseswithoutsignin = un registro temporal de cada compra hecha sin iniciar sesión, que se conserva hasta por dos días
 account.transparency.reason = motivo
 
 account.transparency.reference = referencia
