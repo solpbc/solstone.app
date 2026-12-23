@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/features lists two more things that come into your journal, your Claude Code and Codex sessions and your Lunch Money transactions, and says email works with personal Outlook.com, Hotmail, Live and MSN accounts.
 - solstone.app/integrate explains how to let an agent read transaction summaries or look up amounts.
 - solstone.app/features adds Bluesky and Atmosphere posts, in-place Google Takeout photo imports, and solstone in your language, and updates the Photos library, folder, import, agent access, and private network entries to cover what the newest releases added.
 - solstone.app/integrate adds ChatGPT setup steps to the agent connection table.
@@ -28,6 +29,7 @@
 
 ### fixed
 
+- the same-computer capability on solstone.app/features now says you check your journal's mark before the app pairs, and agent access lists transactions.
 - solstone.app/integrate links to the verified solstone listing in Claude's connector directory alongside the custom-connector option. both solstone.app/integrate and solstone.app/install put entering the pairing code before choosing what an agent may see. solstone.app/install and llms.txt name the own-domain route instead of a tunnel, and llms.txt adds the Claude directory listing, the ChatGPT plugin and Thunderbolt.
 - solstone.app/features lists ChatGPT, Thunderbolt and Grok Build under agents, and Edge beside Chrome, Firefox and Safari for the solstone extension.
 - eleven screens on solstone.app/features are retaken from the newest releases of the journal and the solstone extension: a person view, thinking, network, agent access, the journal's mark, the agent request record, the map, the year view, the import view, the day summary, and sites left out in the solstone extension.

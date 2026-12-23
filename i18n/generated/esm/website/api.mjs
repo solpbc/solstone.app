@@ -5442,6 +5442,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.codingsessionsbody": {
+    resourceKey: "m736974652e66656174757265732e636f64696e6773657373696f6e73626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.codingsessionshead": {
+    resourceKey: "m736974652e66656174757265732e636f64696e6773657373696f6e7368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.confidentialprocessingthatchecksbeforeitsends": {
     resourceKey: "m736974652e66656174757265732e636f6e666964656e7469616c70726f63657373696e6774686174636865636b736265666f7265697473656e6473",
     formatIntent: "text",
@@ -5660,6 +5672,18 @@ const MESSAGES = {
   },
   "site.features.lockhead": {
     resourceKey: "m736974652e66656174757265732e6c6f636b68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.lunchmoneybody": {
+    resourceKey: "m736974652e66656174757265732e6c756e63686d6f6e6579626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.lunchmoneyhead": {
+    resourceKey: "m736974652e66656174757265732e6c756e63686d6f6e657968656164",
     formatIntent: "text",
     arguments: [
     ],

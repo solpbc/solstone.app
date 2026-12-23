@@ -148277,7 +148277,7 @@
     },
     {
       "id": "site.features.ajournalonthesamecomputeris",
-      "source": "b970194e61ef5e18ee091902d188f7bc39b484292b61e7617cb3f18d992052cb",
+      "source": "004c8876a22a98f20f331220d69c5fa465ce7d7d4ce483ddadd6a3b300daca26",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6afb122001c94c34dd9ae95a8eecf6183a84f4811da0e0ab035f337f6919e333",
       "locales": [
@@ -151608,6 +151608,20 @@
       ]
     },
     {
+      "id": "site.features.codingsessionsbody",
+      "source": "8cc36c246b916beccf971a4b2bf0f21f4e2dee91bf19de5ac24916f88543a2df",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.codingsessionshead",
+      "source": "07601347fe17e4d9bcf95a6d0fb6a28599f6494bfdd2340f6dafe16110c52f77",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.features.confidentialprocessingthatchecksbeforeitsends",
       "source": "e1e70f006f27262e8402d39c3eecf3f3843bf5970bb9ff2be948d6cafc972d6e",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -151677,7 +151691,7 @@
     },
     {
       "id": "site.features.connectgmailoranotherimapmailbox",
-      "source": "d9edcbf66efd3b5409310418d5c6d81766e97857a599990687b79b25d5d9947a",
+      "source": "c44f15b3e783e6b15b77d5181acd9965d22fe61a8d9c1a1fa6ecb018b5a0fffc",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "e7c05e3a9d12a087dec066426ed6399aa43ae1e271b518c933b0303641c13638",
       "locales": [
@@ -152969,7 +152983,7 @@
     },
     {
       "id": "site.features.foreachagentchoosewhatitmay",
-      "source": "4bedcbdf66c43c27a85929f7734ff7b9ee92ffe3e2685b0d29c11a44f5ac30d7",
+      "source": "9fa867b0a09597d137c7ecbb0214c0dd56de338cb2bf3552538ae82aaa0e44e5",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "61cdcd8c49d450defda29dd3232ab56bdd6c8b581d7a0fed6ab407bb89ba4bd7",
       "locales": [
@@ -154122,6 +154136,20 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "site.features.lunchmoneybody",
+      "source": "e7ae61fad496954c589bb2546c09bac8c3c07c2c758ccde09ed1ceb0363282a0",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.features.lunchmoneyhead",
+      "source": "ef795d1e5a34bf4267032c8ccfd21cef429ce4e75a64517ddeba0c5284502db9",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "site.features.macbrowserextension",
