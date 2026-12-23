@@ -42,7 +42,7 @@ site.branddayground.thebrandsystem = sistem merek
 
 site.branddayground.thedaygroundissolstonesbackgroundthe = latar hari adalah latar belakang { $slot-1 }. logo melintasi layar sepanjang hari dan bintang-bintang muncul pada malam hari. spesifikasi lengkap, demo interaktif, dan file yang dapat digunakan agen. halaman ini tidak memuat apa pun dari server pihak lain.
 
-site.branddayground.theplaygroundrunsthesameengineas = demo interaktif ini menjalankan mesin yang sama dengan situs ini. kecepatannya hanya untuk dilihat. di aplikasi sungguhan, latar hari berpindah sekali setiap menit.
+site.branddayground.theplaygroundrunsthesameengineas = demo interaktif ini menjalankan mesin yang sama dengan situs ini. kecepatannya dibuat agar mudah dilihat. di aplikasi sungguhan, latar hari berpindah sekali setiap menit.
 
 site.branddayground.thespec = spesifikasi
 
@@ -50,7 +50,7 @@ site.branddayground.thewatchhasnolightmodeso = jam tangan tidak memiliki mode te
 
 site.branddayground.timeofday = waktu
 
-site.branddayground.tryitdragthroughadayswitch = coba sekarang. seret sepanjang hari, ganti layar, tukar terang dan gelap, pilih tempat dan tanggal.
+site.branddayground.tryitdragthroughadayswitch = coba sekarang. seret untuk menelusuri satu hari, ganti layar, tukar terang dan gelap, pilih tempat dan tanggal.
 
 site.branddayground.usingthedayground = menggunakan latar hari
 
@@ -74,7 +74,7 @@ site.brandlogo.allfiveboundariessharethesameorigin = kelima batas memiliki pusat
 
 site.brandlogo.alternatingtipsrevealtworegularpentagons = ujung yang berselang-seling membentuk dua segi lima beraturan.
 
-site.brandlogo.asinglerayrepeatedtentimesa = satu sinar diulang sepuluh kali. satu cincin ditentukan dari pusat dan celahnya. kisi emas yang ditahan oleh siluetnya. setiap hubungan tetap bertahan di berbagai skala karena berasal dari konstruksinya.
+site.brandlogo.asinglerayrepeatedtentimesa = satu sinar diulang sepuluh kali. satu cincin ditentukan dari pusat dan celahnya. kisi emas yang terkandung dalam siluetnya. setiap hubungan tetap bertahan di berbagai skala karena berasal dari konstruksinya.
 
 site.brandlogo.base852 = pangkal · 8 + √5/2
 
@@ -200,11 +200,11 @@ site.brandlogo.n1path = 1 × jalur
 
 site.brandlogo.n2sin181decagonside27 = 2 sin 18° = 1/φ{ $slot-1 }sisi segi sepuluh = 27/(2φ){ $slot-2 }diagonal segi lima / sisi = φ
 
-site.brandlogo.n33ray = 33° sinar
+site.brandlogo.n33ray = sinar 33°
 
 site.brandlogo.n36apart = berjarak 36°
 
-site.brandlogo.n453015ofwarmseparation = 45° − 30° = 15° jarak hangat.
+site.brandlogo.n453015ofwarmseparation = 45° − 30° = selisih warna hangat 15°.
 
 site.brandlogo.n74air = 7/4 celah
 
@@ -212,7 +212,7 @@ site.brandlogo.n9rotations = + 9 rotasi
 
 site.brandlogo.onecenter = satu pusat.
 
-site.brandlogo.onehalfofonepercentofthe = setengah dari satu persen rentang 27 unit, dan satu persen jari-jari ujung memang dirancang begitu.
+site.brandlogo.onehalfofonepercentofthe = setengah dari satu persen rentang 27 unit, dan, sesuai rancangan, satu persen jari-jari ujung.
 
 site.brandlogo.oneirrationalunitmovesthroughtheradii = satu unit irasional bergerak melewati jari-jari, lalu menghilang.
 
@@ -338,7 +338,7 @@ site.brandlogo.thestrokeiswhatremainsafterthe = tebal garis adalah sisa setelah 
 
 site.brandlogo.thetenraytipsmakearegular = sepuluh ujung sinar membentuk segi sepuluh beraturan. ujung yang berselang-seling membentuk dua segi lima beraturan.
 
-site.brandlogo.thetwohuesaremadefromsmall = dua hue dibuat dari vektor bilangan bulat kecil.
+site.brandlogo.thetwohuesaremadefromsmall = kedua hue dibuat dari vektor bilangan bulat kecil.
 
 site.brandlogo.thirtysixdegreesectordividedintothirty = sektor tiga puluh enam derajat dibagi menjadi tiga puluh tiga derajat sinar dan tiga derajat celah
 
@@ -372,13 +372,13 @@ site.brandsystem.anobject = benda
 
 site.brandsystem.anobjectisagroundonelogo = benda terdiri atas dasar, satu logo, paling banyak satu grafis, dan paling banyak satu aksen bawaan, dalam paling banyak dua warna.
 
-site.brandsystem.anobjectusesoneortwocolors = benda menggunakan satu atau dua warna, ditambah dasarnya. emas dan oranye milik logo sendiri adalah bagian dari logo, jadi tidak dihitung dalam dua warna tersebut. logo satu warna, tinta, nada sewarna, atau foil, mengambil salah satu dari dua warna itu.
+site.brandsystem.anobjectusesoneortwocolors = benda menggunakan satu atau dua warna, ditambah dasarnya. emas dan oranye milik logo sendiri adalah bagian dari logo, jadi tidak dihitung dalam dua warna tersebut. logo dalam satu warna, baik tinta, nada sewarna, maupun foil, memakai salah satu dari dua warna itu.
 
 site.brandsystem.asyoulookattheobjectthe = saat Anda melihat benda itu, logo muncul di kiri atas saat matahari terbit dan turun di kanan bawah saat matahari terbenam. ukurannya besar dan terpotong oleh tepi, dan merupakan satu-satunya logo sekaligus satu-satunya grafis pada benda itu.
 
 site.brandsystem.atimeofday = waktu dalam sehari
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }isi teks{ $slot-2 } · Inter, 17 px, tinta
+site.brandsystem.bodyinter17pxink = { $slot-1 }teks isi{ $slot-2 } · Inter, 17 px, tinta
 
 site.brandsystem.brass = kuningan
 
@@ -392,7 +392,7 @@ site.brandsystem.displaycomfortaabold = { $slot-1 }display{ $slot-2 } · Comfort
 
 site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
 
-site.brandsystem.eveningthelogogoesdownatthe = malam: logo turun di kanan bawah
+site.brandsystem.eveningthelogogoesdownatthe = sore: logo turun di kanan bawah
 
 site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = semua hal yang digunakan untuk menggambar { $slot-1 } selain logonya sendiri: beberapa angka, palet terbatas, satu ketebalan garis, satu gambar, satu bidang pola, dan satu aturan untuk setiap benda. sebagian besar berasal dari geometri logo itu sendiri; gambarnya berasal dari langit di atas Denver.
 
@@ -438,7 +438,7 @@ site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }pada benda,{ $slot-2 } g
 
 site.brandsystem.onanobjectthesolarinstrumentclose = pada benda: instrumen surya dari dekat, garis-garisnya berhenti tepat di luar ujung sinar logo
 
-site.brandsystem.onanobjectthewordcomesfrom = pada benda, kata diambil dari salah satu dari dua susunan logo, sebagai garis tepi, tidak pernah diketik dengan font. kata selalu huruf kecil, tidak pernah disertai tagline atau font kedua. susunan logo mana yang digunakan, dan file-file yang tersedia, ada di { $slot-1 }halaman merek{ $slot-2 }.
+site.brandsystem.onanobjectthewordcomesfrom = pada benda, kata diambil dari salah satu dari dua susunan logo, sebagai kontur vektor, tidak pernah diketik dengan font. kata selalu huruf kecil, tidak pernah disertai tagline atau font kedua. susunan logo mana yang digunakan, dan file-file yang tersedia, ada di { $slot-1 }halaman merek{ $slot-2 }.
 
 site.brandsystem.onascreenkeeponeringradius = { $slot-1 }pada layar,{ $slot-2 } sisakan ruang bebas selebar satu jari-jari cincin di luar ujung sinar logo. hanya dasar yang boleh ada di dalamnya.
 
@@ -446,9 +446,9 @@ site.brandsystem.onascreenthelogocrossesthe = pada layar, logo melintasi layar s
 
 site.brandsystem.onascreenthelogowitha = pada layar: logo dengan lingkaran putus-putus satu jari-jari cincin di luar ujung sinarnya
 
-site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }satu logo per benda.{ $slot-2 } ukuran dan posisinya diatur dengan mata pada benda aslinya.
+site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }satu logo per benda.{ $slot-2 } ukuran dan posisinya ditentukan secara visual pada benda aslinya.
 
-site.brandsystem.onscreenthehairlineisinkat = pada layar, garis rambut adalah tinta pada 30% di atas krem, krem pada 28% di atas tinta, atau emas penuh, dan tidak pernah lebih tipis dari 1 px. cetak mengubahnya menjadi satu warna solid, tidak pernah lebih tipis dari yang dimungkinkan prosesnya.
+site.brandsystem.onscreenthehairlineisinkat = pada layar, garis rambut adalah tinta pada 30% di atas krem, krem pada 28% di atas tinta, atau emas penuh, dan tidak pernah lebih tipis dari 1 px. pencetakan mengubahnya menjadi satu warna solid, tidak pernah lebih tipis dari yang dimungkinkan prosesnya.
 
 site.brandsystem.ontheoutsideofanobjectthe = pada bagian luar benda, bidang pola hanya berupa garis tepi, yang kami sebut goresan. di bagian dalam, pada pelapis, kertas sampul dalam, atau tepi semprot, bidang pola dapat diberi warna dalam porsi apa pun: emas pada belah ketupat tipis dan oranye pada belah ketupat lebar.
 
@@ -538,7 +538,7 @@ site.download.applesiliconm1ornewermacos15 = Apple silicon (M1 atau lebih baru){
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.checkitsourstrustsolstoneapp = pastikan ini dari kami: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } menjelaskan bukti bertanda tangan yang kami terbitkan, termasuk rilis jurnal di Mac, { $slot-4 }, dan { $slot-5 }. di { $slot-6 }, { $slot-7 }repositori apt, dnf, dan zypper{ $slot-8 } ditandatangani dengan kunci OpenPGP kami ({ $slot-9 }); kunci berformat armored di { $slot-10 } memiliki file pendamping { $slot-11 } yang ditandatangani oleh kunci rilis platform kami ({ $slot-12 }).
+site.download.checkitsourstrustsolstoneapp = pastikan ini dari kami: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } menjelaskan catatan bertanda tangan yang kami terbitkan, termasuk rilis jurnal di Mac, { $slot-4 }, dan { $slot-5 }. di { $slot-6 }, { $slot-7 }repositori apt, dnf, dan zypper{ $slot-8 } ditandatangani dengan kunci OpenPGP kami ({ $slot-9 }); kunci berformat armored di { $slot-10 } memiliki file pendamping { $slot-11 } yang ditandatangani oleh kunci rilis platform kami ({ $slot-12 }).
 
 site.download.linuxappguide = panduan aplikasi { $slot-1 }
 
@@ -558,7 +558,7 @@ site.downloadmac.macos15orlater = { $slot-1 } 15 atau yang lebih baru
 
 site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }sumber terbuka{ $slot-2 }baca kodenya di { $slot-3 }: { $slot-4 }aplikasi { $slot-5 }{ $slot-6 } dan { $slot-7 }jurnal, beserta aplikasi Mac-nya{ $slot-8 }.
 
-site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }memperbarui sendiri{ $slot-2 }setiap aplikasi memperbarui dirinya melalui kanal bertanda tangannya sendiri.
+site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }pembaruan berjalan sendiri{ $slot-2 }setiap aplikasi memperbarui dirinya melalui kanal bertanda tangannya sendiri.
 
 site.features.acalleachlinewithwhosaid = panggilan, setiap baris disertai siapa yang mengucapkannya.
 
@@ -566,7 +566,7 @@ site.features.acallwitheachlineattributed = panggilan dengan setiap baris berlab
 
 site.features.aconnectedagentcansuggestacorrection = agen yang terhubung dapat menyarankan { $slot-1 }koreksi{ $slot-2 } jika ada yang keliru: siapa yang mengucapkan suatu baris, apa yang sebenarnya terjadi, atau bahwa dua orang adalah orang yang sama. setiap saran menunggu di bagian saran dengan nama agen tersebut, dan tidak ada yang berubah sampai Anda menerimanya.
 
-site.features.adayontheroadplaceby = hari di perjalanan, tempat demi tempat.
+site.features.adayontheroadplaceby = sehari di perjalanan, tempat demi tempat.
 
 site.features.adaysplacesonthejournal.v2 = tempat-tempat dalam satu hari di peta jurnal
 
@@ -616,7 +616,7 @@ site.features.ameetingssummaryrewrittenaftera.v2 = ringkasan rapat, ditulis ulan
 
 site.features.ameetingtranscripteachlinewithwho = transkrip rapat, setiap baris disertai siapa yang mengucapkannya
 
-site.features.amisheardnamecanstillfindthe = nama yang salah dengar tetap dapat menemukan orangnya{ $slot-1 }#{ $slot-2 }
+site.features.amisheardnamecanstillfindthe = nama yang salah didengar tetap dapat menemukan orangnya{ $slot-1 }#{ $slot-2 }
 
 site.features.anagentsmemoriesinthejournal.v2 = kenangan agen di jurnal, masing-masing dengan tombol hapus
 
@@ -642,7 +642,7 @@ site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 },
 
 site.features.appsoutalt = pengaturan privasi di aplikasi { $slot-1 } untuk { $slot-2 }, menampilkan pengaturan jendela pribadi untuk Edge dan Firefox yang diatur ke bahasa Inggris, aplikasi pengelola kata sandi yang dikecualikan secara default, dan kata kunci judul
 
-site.features.appsoutcap = aplikasi pengelola kata sandi yang dikenal dikecualikan sejak awal; tambahkan aplikasi yang berjalan atau kata kunci judul jendela mana pun.
+site.features.appsoutcap = aplikasi pengelola kata sandi yang sudah dikenal luas dikecualikan sejak awal; tambahkan aplikasi yang berjalan atau kata kunci judul jendela mana pun.
 
 site.features.appsoutpeek = lihat di aplikasi: pengaturan aplikasi yang dikecualikan di aplikasi { $slot-1 } untuk { $slot-2 }
 
@@ -658,19 +658,19 @@ site.features.blueskybody = hubungkan satu atau lebih akun Bluesky atau Atmosphe
 
 site.features.blueskyhead = postingan Bluesky dan Atmosphere Anda
 
-site.features.bluetoothheadsetskeeptheirsound = headset Bluetooth tetap menjaga suaranya{ $slot-1 }#{ $slot-2 }
+site.features.bluetoothheadsetskeeptheirsound = kualitas suara headset Bluetooth tetap terjaga{ $slot-1 }#{ $slot-2 }
 
-site.features.bringinwhatyoualreadyhave = masukkan apa yang sudah Anda punya{ $slot-1 }#{ $slot-2 }
+site.features.bringinwhatyoualreadyhave = masukkan apa yang sudah Anda miliki{ $slot-1 }#{ $slot-2 }
 
 site.features.browserextension = ekstensi browser
 
 site.features.bydefaultaheadsetmicrophoneisused = secara default, mikrofon headset hanya digunakan saat aplikasi lain sedang memakainya, sehingga kualitas suara headset Anda tidak turun ke kualitas panggilan.
 
-site.features.calendarsstartoff = kalender dimulai dalam keadaan nonaktif{ $slot-1 }#{ $slot-2 }
+site.features.calendarsstartoff = kalender awalnya nonaktif{ $slot-1 }#{ $slot-2 }
 
 site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk Mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di Mac, Windows, dan Linux, impor di aplikasi solstone juga dapat memeriksa Downloads atau folder lokal lain untuk ekspor yang didukung jurnal Anda, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
 
-site.features.checkingandleaving = memeriksa dan meninggalkan
+site.features.checkingandleaving = memeriksa dan berhenti memakai
 
 site.features.chooseafolderonyourcomputerphone = pilih folder di komputer, ponsel, atau tablet Anda, dan setiap perubahan di dalamnya masuk ke jurnal Anda. untuk jenis file yang Anda pilih, seperti catatan, dokumen, tangkapan layar, dan foto, isinya juga ikut masuk. di Mac, Windows, Linux, dan Android, folder foto memungkinkan jurnal Anda memilih foto mana yang akan dimasukkan pada hari foto itu diambil. menghapus dari jurnal Anda tidak pernah menyentuh folder tersebut.
 
@@ -720,17 +720,17 @@ site.features.eachdaygetsasummaryofwhatx9ce16718 = setiap hari mendapat ringkasa
 
 site.features.eachmemorywithitsdeletebutton = setiap kenangan, dengan tombol hapusnya.
 
-site.features.eachoneisencryptedpaddedtothe = setiap notifikasi { $slot-1 }dienkripsi, diberi bantalan hingga berukuran sama{ $slot-2 } agar panjangnya tidak mengungkap apa pun, dan dibuka hanya di ponsel Anda. nonaktif sampai Anda mengaktifkannya.
+site.features.eachoneisencryptedpaddedtothe = setiap notifikasi { $slot-1 }dienkripsi, diberi pengisi hingga berukuran sama{ $slot-2 } agar panjangnya tidak mengungkap apa pun, dan dibuka hanya di ponsel Anda. nonaktif sampai Anda mengaktifkannya.
 
-site.features.eachscreenshotyoutakecomesintoyour = setiap tangkapan layar yang Anda ambil masuk ke jurnal Anda pada menit Anda mengambilnya. setelah pemikiran disiapkan, jurnal Anda menempatkan tangkapan layar dan foto di samping aktivitas yang dibantunya untuk Anda ingat, dan gambar yang Anda lepaskan dari satu aktivitas, atau pindahkan ke aktivitas lain, tetap demikian.
+site.features.eachscreenshotyoutakecomesintoyour = setiap tangkapan layar yang Anda ambil masuk ke jurnal Anda pada menit Anda mengambilnya. setelah pemikiran disiapkan, jurnal Anda menempatkan tangkapan layar dan foto di samping aktivitas yang dapat Anda ingat lewat gambar tersebut, dan gambar yang Anda lepaskan dari satu aktivitas, atau pindahkan ke aktivitas lain, tetap demikian.
 
 site.features.encryptednotifications = notifikasi terenkripsi{ $slot-1 }#{ $slot-2 }
 
-site.features.everycalendarstartsoffincludingonesyou = setiap kalender dimulai dalam keadaan nonaktif, termasuk yang Anda tambahkan nanti. Anda memilih mana yang masuk, dan dari seberapa jauh ke belakang.
+site.features.everycalendarstartsoffincludingonesyou = setiap kalender awalnya nonaktif, termasuk yang Anda tambahkan nanti. Anda memilih mana yang masuk, dan dari seberapa jauh ke belakang.
 
 site.features.exportasanordinaryzip = ekspor, sebagai file ZIP biasa.
 
-site.features.fixwhospokeorwhathappenedonce = perbaiki siapa yang berbicara atau apa yang terjadi sekali saja, dan bagian lain dari jurnal Anda ikut menyesuaikan.
+site.features.fixwhospokeorwhathappenedonce = cukup sekali perbaiki siapa yang berbicara atau apa yang terjadi, dan bagian lain dari jurnal Anda ikut menyesuaikan.
 
 site.features.folderalt = folder jurnal demo terbuka di Finder: direktori hari bertanggal, direktori aliran, dan file audio.flac, audio.jsonl, serta stream.json
 
@@ -752,7 +752,7 @@ site.features.importedtranscriptskeeptheirownwordsand = transkrip yang diimpor m
 
 site.features.ittakesinthewordsona.v2 = ekstensi ini menerima kata-kata di halaman dan perubahannya, dan semuanya masuk ke jurnal Anda. ekstensi ini membuang kata pencarian dan detail masuk dari alamat web, dan tidak pernah berjalan di jendela pribadi.
 
-site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Thai, Hindi, Telugu, Burma, dan Mandarin Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di Windows, Linux, iPhone, iPad, atau Android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
+site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Thai, Hindi, Telugu, Burma, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di Windows, Linux, iPhone, iPad, atau Android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
 
 site.features.languageshead = solstone dalam bahasa Anda
 
@@ -760,7 +760,7 @@ site.features.leaveoutothervoices = jangan sertakan suara lain
 
 site.features.leaveoutothervoicesx364e33d3 = jangan sertakan suara lain{ $slot-1 }#{ $slot-2 }
 
-site.features.leavingisbuiltin = cara meninggalkan sudah tersedia{ $slot-1 }#{ $slot-2 }
+site.features.leavingisbuiltin = cara berhenti memakai sudah tersedia{ $slot-1 }#{ $slot-2 }
 
 site.features.letyouragentsreadfromyourjournal = biarkan agen Anda membaca dari jurnal Anda, tetapi hanya apa yang Anda izinkan untuk dilihatnya
 
@@ -770,7 +770,7 @@ site.features.listinginside = di dalam
 
 site.features.localconfidentialprocessingoryourownmodel = lokal, pemrosesan rahasia, atau model Anda sendiri. lokal aktif.
 
-site.features.lockbody = atur PIN untuk dasbor Anda, atau buka dengan sidik jari, wajah, atau kata sandi di Mac, Windows, Android, iPhone, dan iPad. ini untuk seseorang yang mengambil ponsel Anda atau duduk di komputer Anda. apa yang Anda bagikan tetap masuk ke jurnal Anda, dan agen Anda tetap bekerja.
+site.features.lockbody = atur PIN untuk dasbor Anda, atau buka dengan sidik jari, wajah, atau kata sandi di Mac, Windows, Android, iPhone, dan iPad. ini untuk berjaga jika seseorang mengambil ponsel Anda atau duduk di depan komputer Anda. apa yang Anda bagikan tetap masuk ke jurnal Anda, dan agen Anda tetap bekerja.
 
 site.features.lockhead = kunci dasbor Anda
 
@@ -800,19 +800,19 @@ site.features.onedayofthedemojournalas = satu hari di jurnal demo, sebagai folde
 
 site.features.onlinuxonlyyourowndesktop = di { $slot-1 }, hanya desktop Anda sendiri{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = di Mac dan { $slot-1 }, aplikasi yang Anda kecualikan { $slot-2 }tidak pernah muncul di gambar layar Anda{ $slot-3 }. aplikasi pengelola kata sandi yang dikenal sejak awal sudah dikecualikan.
+site.features.onmacandwindowsappsyouleave = di Mac dan { $slot-1 }, aplikasi yang Anda kecualikan { $slot-2 }tidak pernah muncul di gambar layar Anda{ $slot-3 }. aplikasi pengelola kata sandi yang sudah dikenal luas dikecualikan sejak awal.
 
 site.features.onthesamecomputeronyourown = di komputer yang sama, di jaringan Anda sendiri, di { $slot-1 }, atau di alamat milik Anda sendiri. { $slot-2 }hubungkan agen{ $slot-3 }.
 
-site.features.onyourownvpnorthroughprivate = di VPN Anda sendiri, atau melalui jaringan pribadi, menggunakan relai yang dioperasikan { $slot-1 } yang tidak dapat membaca apa yang lewat.
+site.features.onyourownvpnorthroughprivate = di VPN Anda sendiri, atau melalui jaringan pribadi, menggunakan relai yang dioperasikan { $slot-1 } dan tidak dapat membaca apa yang lewat.
 
-site.features.onyourownvpnorthroughprivatexd61cceae = di VPN Anda sendiri, atau melalui jaringan pribadi, menggunakan relai yang dioperasikan { $slot-1 } yang meneruskan lalu lintas terenkripsi yang tidak dapat dibacanya. jaringan pribadi gratis, tidak perlu masuk, dan kodenya terbuka.
+site.features.onyourownvpnorthroughprivatexd61cceae = di VPN Anda sendiri, atau melalui jaringan pribadi, menggunakan relai yang dioperasikan { $slot-1 } dan meneruskan lalu lintas terenkripsi yang tidak dapat dibacanya. jaringan pribadi gratis, tidak perlu masuk, dan kodenya terbuka.
 
 site.features.peoplewiththephotoyouchoose = orang, dengan foto yang Anda pilih{ $slot-1 }#{ $slot-2 }
 
 site.features.photosbody = hubungkan perpustakaan Foto di Mac, iPhone, atau iPad Anda. aplikasi hanya membaca detail foto terlebih dahulu, Anda memilih seberapa jauh ke belakang, dan jurnal Anda hanya memasukkan foto yang dipilihnya dari hari-hari Anda. foto tersembunyi tidak pernah dibaca, dan tidak ada yang berubah di perpustakaan Anda.
 
-site.features.photoshead = perpustakaan Foto Anda, tanpa menyalin semuanya
+site.features.photoshead = perpustakaan foto Anda, tanpa menyalin semuanya
 
 site.features.placesarenamedfromdatathatcomes = tempat dinamai dari data yang disertakan bersama jurnal Anda, dan kata-katanya menunjukkan seberapa yakin jurnal itu: dekat, di dalam, atau di.
 
@@ -834,9 +834,9 @@ site.features.releasesyoucancheck = rilis yang dapat Anda periksa{ $slot-1 }#{ $
 
 site.features.remembering = mengingat
 
-site.features.saidbyyoutheweekof30 = diucapkan oleh Anda, minggu 30 November.
+site.features.saidbyyoutheweekof30 = diucapkan oleh Anda, minggu mulai 30 November.
 
-site.features.samecomputeronepress = komputer yang sama, satu ketukan{ $slot-1 }#{ $slot-2 }
+site.features.samecomputeronepress = komputer yang sama, sekali tekan{ $slot-1 }#{ $slot-2 }
 
 site.features.saywhospokewhatactuallyhappenedor = sebutkan siapa yang berbicara, apa yang sebenarnya terjadi, atau bahwa itu video yang sedang diputar. ringkasan hari itu, daftar orang, dan { $slot-1 }minggu itu{ $slot-2 } ikut menyesuaikan, dan Anda dapat menghapus koreksi tersebut nanti.
 
@@ -890,7 +890,7 @@ site.features.seeitinajournaltheways = lihat di jurnal: cara agen terhubung ke j
 
 site.features.seeitinajournalyourjournal.v2 = lihat di jurnal: cerita jurnal Anda tentang catatan dari vault { $slot-1 }
 
-site.features.sharingbody = bagikan pengalaman dari jurnal Anda kepada seseorang atau grup melalui Atmosphere. pilih apa yang ikut serta, jangan sertakan orang, tempat, atau momen, dan pratinjau sebelum dikirim. apa yang dibagikan orang lain kepada Anda tetap terpisah dari kenangan Anda sendiri, dan apa yang Anda bagikan berpindah langsung antara jurnal Anda dan host Atmosphere, tidak pernah melalui sol pbc.
+site.features.sharingbody = bagikan pengalaman dari jurnal Anda kepada seseorang atau grup melalui Atmosphere. pilih apa yang ikut serta, kecualikan orang, tempat, atau momen tertentu, dan pratinjau sebelum dikirim. apa yang dibagikan orang lain kepada Anda tetap terpisah dari kenangan Anda sendiri, dan apa yang Anda bagikan berpindah antara jurnal Anda dan host Atmosphere, tidak pernah melalui sol pbc.
 
 site.features.sharinghead = bagikan pengalaman dengan orang yang Anda pilih
 
@@ -918,11 +918,11 @@ site.features.sourcesondevicesyoulivewith = sumber di perangkat yang Anda gunaka
 
 site.features.sourcespeek = lihat di aplikasi: kontrol sumber di aplikasi { $slot-1 } untuk { $slot-2 }
 
-site.features.streamingvideostepsaside = video streaming menyingkir{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = video streaming dilewati{ $slot-1 }#{ $slot-2 }
 
 site.features.switchingjournalsneverloseswhatson = berganti jurnal tidak pernah menghilangkan apa yang ada di perangkat{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = impor foto dari arsip Google Takeout di aplikasi solstone untuk Mac, Windows, atau Linux tanpa menyalin seluruh ekspor. aplikasi memindai arsip ZIP atau TGZ atau folder yang sudah diekstrak di tempatnya, dan jurnal Anda hanya memasukkan foto berkesan yang dipilihnya. ekspor Anda tetap di tempatnya sebagai salinan utama.
+site.features.takeoutphotosbody = impor foto dari arsip Google Takeout di aplikasi solstone untuk Mac, Windows, atau Linux tanpa menyalin seluruh ekspor. aplikasi memindai bagian-bagian ZIP atau TGZ, atau folder yang sudah diekstrak, di tempatnya, dan jurnal Anda hanya memasukkan foto berkesan yang dipilihnya. ekspor Anda tetap di tempatnya sebagai salinan utama.
 
 site.features.takeoutphotoshead = foto Google Takeout, dipindai di tempatnya
 
@@ -958,7 +958,7 @@ site.features.thejournalsnetworkpageyourown.v2 = halaman jaringan jurnal: jaring
 
 site.features.thejournalsretentionsettings.v2 = pengaturan retensi jurnal
 
-site.features.thejournalssummaryofwednesday22.v2 = ringkasan jurnal pada Rabu 22 Oktober di jurnal demo, dengan aktivitas malam harinya di bawahnya
+site.features.thejournalssummaryofwednesday22.v2 = ringkasan jurnal untuk Rabu 22 Oktober di jurnal demo, dengan aktivitas malam harinya di bawahnya
 
 site.features.thejournalsthinkingpagelocalactive.v2 = halaman pemikiran jurnal: lokal, aktif; pemrosesan rahasia dan model Anda sendiri, nonaktif
 
@@ -978,7 +978,7 @@ site.features.thescreenshotsyoutake = tangkapan layar yang Anda ambil{ $slot-1 }
 
 site.features.thescreensyoullseearereal = layar yang akan Anda lihat adalah tangkapan layar asli dari jurnal demo yang kami tulis: setahun dalam kehidupan William Shakespeare, 1595, disimpan dengan tanggal 2025. bergaya dokudrama, berdasarkan hal-hal yang diketahui atau disimpulkan dari hidupnya, dengan banyak detail yang dilengkapi. { $slot-1 }seluruh jurnalnya bersifat publik{ $slot-2 }, sehingga Anda dapat membaca hari-hari di balik layar ini.
 
-site.features.thesolstoneappforlinuxtakesin = aplikasi { $slot-1 } untuk { $slot-2 } menerima sesi desktop Anda sendiri, tidak pernah layar login, akun lain, atau login jarak jauh, dan semuanya masuk ke jurnal Anda.
+site.features.thesolstoneappforlinuxtakesin = aplikasi { $slot-1 } untuk { $slot-2 } menerima sesi desktop Anda sendiri, tidak pernah menerima layar login, akun lain, atau login jarak jauh, dan semuanya masuk ke jurnal Anda.
 
 site.features.thesolstoneextensiontakesintextnot = ekstensi { $slot-1 } menerima teks, bukan gambar{ $slot-2 }#{ $slot-3 }
 
@@ -990,11 +990,11 @@ site.features.thethreeplacesthinkingcanrunwith = tiga tempat pemikiran dapat ber
 
 site.features.thewaysanagentreachesthejournal = cara agen terhubung ke jurnal
 
-site.features.thewaysin = cara masuk.
+site.features.thewaysin = jalan masuk.
 
-site.features.theweekof30novemberinthe = minggu 30 November di jurnal demo, satu kenangan dari setiap hari
+site.features.theweekof30novemberinthe = minggu mulai 30 November di jurnal demo, satu kenangan dari setiap hari
 
-site.features.theweekof30novemberonememory = minggu 30 November, satu kenangan dari setiap hari.
+site.features.theweekof30novemberonememory = minggu mulai 30 November, satu kenangan dari setiap hari.
 
 site.features.thewordsandthetimescomefrom = kata-kata dan waktunya berasal dari file tersebut. jurnal Anda hanya dapat menambahkan topik dan latar, tidak ada yang lain.
 
@@ -1014,17 +1014,17 @@ site.features.toyourownstorageorstoragesol = ke penyimpanan Anda sendiri atau pe
 
 site.features.tryvoicescalendarwindowsdelete = coba suara, kalender, { $slot-1 }, hapus
 
-site.features.turnitonandeachnewrecording = aktifkan, dan setiap rekaman baru diperiksa terhadap suara Anda yang tersimpan. bagian yang hanya berisi suara orang lain tidak disertakan sebelum diproses oleh bagian lainnya.
+site.features.turnitonandeachnewrecording = aktifkan, dan setiap rekaman baru diperiksa terhadap suara Anda yang tersimpan. bagian yang hanya berisi suara orang lain tidak disertakan sebelum ada proses lain yang mengolahnya.
 
-site.features.turnitonandstretcheswhereonly = aktifkan, dan bagian yang hanya berisi suara orang lain tidak disertakan sebelum diproses oleh bagian lainnya.
+site.features.turnitonandstretcheswhereonly = aktifkan, dan bagian yang hanya berisi suara orang lain tidak disertakan sebelum ada proses lain yang mengolahnya.
 
-site.features.turnonterminalandyourtmuxsessions = aktifkan terminal dan sesi tmux Anda masuk ke jurnal Anda { $slot-1 }sebagai teks{ $slot-2 }, bukan tangkapan layar, saat Anda mengetik di dalamnya.
+site.features.turnonterminalandyourtmuxsessions = setelah terminal diaktifkan, sesi tmux Anda masuk ke jurnal Anda { $slot-1 }sebagai teks{ $slot-2 }, bukan tangkapan layar, saat Anda mengetik di dalamnya.
 
 site.features.twoiconstwocolorsandtwowords = dua ikon, dua warna, dan dua kata, yang terikat secara kriptografis, untuk verifikasi visual cepat.
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = dua ikon, dua warna, dan dua kata, dihitung di perangkat Anda sendiri. jika seseorang menukar { $slot-1 }tautan pemasangan{ $slot-2 } Anda, Anda akan melihat tanda yang bukan milik Anda.
 
-site.features.whatadevicetookinthathasn = apa yang diterima perangkat dan belum masuk ke jurnal akan dikirim ke jurnal yang Anda pasangkan berikutnya, setelah Anda { $slot-1 }memastikan itu milik Anda{ $slot-2 }.
+site.features.whatadevicetookinthathasn = apa yang diterima perangkat dan belum masuk ke jurnal akan dikirim ke jurnal yang Anda pasangkan berikutnya, setelah Anda { $slot-1 }memastikan jurnal itu milik Anda{ $slot-2 }.
 
 site.features.whateachapptookinwaitson = apa yang diterima setiap aplikasi { $slot-1 }menunggu di perangkat{ $slot-2 } sampai Anda { $slot-3 }mengonfirmasi tandanya{ $slot-4 }. jika tidak cocok, tidak ada yang dikirim ke mana pun.
 
@@ -1038,7 +1038,7 @@ site.features.whatsolstonedoessolstone = apa yang dilakukan { $slot-1 } · { $sl
 
 site.features.whatyoucanbringin = apa yang dapat Anda masukkan.
 
-site.features.whenanameismisheardyourjournal = saat sebuah nama salah dengar, jurnal Anda dapat mencatat siapa kemungkinan orangnya, sehingga pencarian menemukannya sementara transkrip tetap menyimpan { $slot-1 }kata-kata sebagaimana ditranskripsikan{ $slot-2 }.
+site.features.whenanameismisheardyourjournal = saat sebuah nama salah didengar, jurnal Anda dapat mencatat siapa kemungkinan orangnya, sehingga pencarian menemukannya sementara transkrip tetap menyimpan { $slot-1 }kata-kata sebagaimana ditranskripsikan{ $slot-2 }.
 
 site.features.whenindoubtyourjournalkeepsit = jika ragu, jurnal Anda tetap menyimpannya{ $slot-1 }#{ $slot-2 }
 
@@ -1048,7 +1048,7 @@ site.features.whereabackupgoesanditsrecovery = lokasi tujuan cadangan, dan kunci
 
 site.features.whileasiteyouvelistedis = selama situs yang Anda cantumkan tampil di layar di { $slot-1 }, { $slot-2 }, Edge, atau Brave, aplikasi { $slot-3 } untuk Mac dapat mengecualikan browser itu dari apa yang diterimanya.
 
-site.features.whosaidwhatworkedoutstepby = siapa mengucapkan apa, dihitung langkah demi langkah{ $slot-1 }#{ $slot-2 }
+site.features.whosaidwhatworkedoutstepby = siapa mengucapkan apa, ditentukan langkah demi langkah{ $slot-1 }#{ $slot-2 }
 
 site.features.withnolimitsetoralimit = tanpa batas yang ditetapkan, atau batas nol, jurnal menyimpannya selamanya, dan jika dua pengaturan tumpang tindih, yang lebih lama yang berlaku.
 
@@ -1114,7 +1114,7 @@ site.featurescustody.androidssenderandhowwaitingmaterial = pengirim di { $slot-1
 
 site.featurescustody.anillustrationoffiveminutesona = ilustrasi lima menit di ponsel, bukan layar dari aplikasi
 
-site.featurescustody.anythingelsestaysandgoesagainlater = selain itu tetap tinggal, dan dikirim lagi nanti
+site.featurescustody.anythingelsestaysandgoesagainlater = selebihnya tetap tinggal, dan dikirim lagi nanti
 
 site.featurescustody.aquickcheckthatafilelooks = pemeriksaan cepat bahwa sebuah file tampak tidak berubah digunakan untuk memutuskan apa yang dikirim, dan tidak pernah dianggap sebagai bukti bahwa jurnal menyimpannya. koneksi yang berhasil, unggahan yang selesai, dan jawaban yang tidak pernah tiba semuanya membiarkan salinan tetap di tempatnya.
 
@@ -1130,7 +1130,7 @@ site.featurescustody.checksitsowncopyagain = memeriksa salinannya sendiri lagi
 
 site.featurescustody.eachfilegoestoyourjournalwith = setiap file dikirim ke jurnal Anda beserta sidik jarinya.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = setiap file diberi sidik jari dengan { $slot-1 } di perangkat. jurnal Anda memeriksa setiap file terhadap sidik jarinya sebelum menulisnya jika dapat, dan melaporkan setiap file dengan salah satu dari tiga status: { $slot-2 }, { $slot-3 } (sudah ada salinan file persis sama ini), atau { $slot-4 }. hanya dua status pertama yang mengizinkan perangkat mengeluarkan salinannya, dan sebelum melakukannya, perangkat memeriksa bahwa filenya sendiri masih cocok dengan sidik jari yang dikirimnya.
+site.featurescustody.eachfileisfingerprintedwithsha256 = setiap file diberi sidik jari dengan { $slot-1 } di perangkat. jurnal Anda memeriksa setiap file terhadap sidik jarinya sebelum menulisnya jika dapat, dan melaporkan setiap file dengan salah satu dari tiga status: { $slot-2 }, { $slot-3 } (sudah ada salinan file persis sama ini), atau { $slot-4 }. hanya dua status pertama yang mengizinkan perangkat menghapus salinannya, dan sebelum melakukannya, perangkat memeriksa bahwa filenya sendiri masih cocok dengan sidik jari yang dikirimnya.
 
 site.featurescustody.eachfiletheapptakesinwaits = setiap file yang diterima aplikasi menunggu di komputer sampai jurnal Anda mengonfirmasinya.
 
@@ -1148,9 +1148,9 @@ site.featurescustody.godeeper = pelajari lebih dalam
 
 site.featurescustody.howadevicehandsfilestoyour = cara perangkat menyerahkan file ke jurnal Anda
 
-site.featurescustody.howitschecked = cara memeriksanya
+site.featurescustody.howitschecked = cara pemeriksaannya
 
-site.featurescustody.howthesolstoneappformacreads = cara aplikasi { $slot-1 } untuk Mac membaca jawabannya sebelum mengeluarkan apa pun
+site.featurescustody.howthesolstoneappformacreads = cara aplikasi { $slot-1 } untuk Mac membaca jawabannya sebelum menghapus apa pun
 
 site.featurescustody.howyourjournalcheckseachfileand = cara jurnal Anda memeriksa setiap file dan memilih jawabannya
 
@@ -1160,7 +1160,7 @@ site.featurescustody.ifyouunpairormovetoanother = jika Anda melepaskan pemasanga
 
 site.featurescustody.inyourjournal = di jurnal Anda
 
-site.featurescustody.itremovesonlywhatwaswrittenor = aplikasi hanya mengeluarkan yang ditulis atau yang sudah ada salinannya. selain itu tetap tinggal, dan dikirim lagi nanti.
+site.featurescustody.itremovesonlywhatwaswrittenor = perangkat hanya menghapus yang ditulis atau yang sudah ada salinannya. selebihnya tetap tinggal, dan dikirim lagi nanti.
 
 site.featurescustody.itreportsoneveryfilewrittenalready = jurnal melaporkan setiap file: ditulis, sudah ada salinannya, atau diterima, tidak ditulis.
 
@@ -1182,7 +1182,7 @@ site.featurescustody.onyourphone = di ponsel Anda
 
 site.featurescustody.oralreadyheld = atau sudah ada salinannya
 
-site.featurescustody.removesonlywhatwaswritten = hanya mengeluarkan yang ditulis
+site.featurescustody.removesonlywhatwaswritten = hanya menghapus yang ditulis
 
 site.featurescustody.safesecuresyncbetweenyourdevicesand = sinkronisasi yang aman dan terlindungi antara perangkat dan jurnal Anda · { $slot-1 }
 
@@ -1196,7 +1196,7 @@ site.featurescustody.stepthroughit = telusuri langkah demi langkah
 
 site.featurescustody.thedevice = perangkat
 
-site.featurescustody.thedeviceandyourjournalcompareeach = perangkat dan jurnal Anda membandingkan setiap file melalui sidik jarinya. jurnal Anda melaporkan setiap file, dan perangkat memeriksa salinannya sendiri lagi sebelum mengeluarkan apa pun.
+site.featurescustody.thedeviceandyourjournalcompareeach = perangkat dan jurnal Anda membandingkan setiap file melalui sidik jarinya. jurnal Anda melaporkan setiap file, dan perangkat memeriksa salinannya sendiri lagi sebelum menghapus apa pun.
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }perangkat{ $slot-2 } memeriksa salinannya sendiri lagi.
 
@@ -1210,11 +1210,11 @@ site.featurescustody.thesameoniphoneandipad = sama di { $slot-1 } dan { $slot-2 
 
 site.featurescustody.thewatchshandofftothe = transfer dari jam tangan ke ponsel
 
-site.featurescustody.twolanesthedeviceandyourjournal = dua jalur, perangkat dan jurnal Anda. perangkat memberi sidik jari pada setiap file, setiap file dikirim ke jurnal Anda beserta sidik jarinya, jurnal Anda memeriksa setiap file dan menulisnya jika dapat, lalu melaporkan setiap file: ditulis, sudah ada salinannya, atau diterima dan tidak ditulis. perangkat memeriksa salinannya sendiri lagi, lalu hanya mengeluarkan file yang dijawab ditulis atau sudah ada salinannya. file lain tetap tinggal dan dikirim lagi nanti.
+site.featurescustody.twolanesthedeviceandyourjournal = dua jalur, perangkat dan jurnal Anda. perangkat memberi sidik jari pada setiap file, setiap file dikirim ke jurnal Anda beserta sidik jarinya, jurnal Anda memeriksa setiap file dan menulisnya jika dapat, lalu melaporkan setiap file: ditulis, sudah ada salinannya, atau diterima dan tidak ditulis. perangkat memeriksa salinannya sendiri lagi, lalu hanya menghapus file yang dijawab dengan status ditulis atau sudah ada salinannya. file lain tetap tinggal dan dikirim lagi nanti.
 
-site.featurescustody.whatasolstoneapptakesinwaits = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi menyimpan setiap file.
+site.featurescustody.whatasolstoneapptakesinwaits = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi telah menyimpan setiap file.
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi menyimpan setiap file. baru setelah itu salinan dikeluarkan. apa pun yang belum dikonfirmasi jurnal Anda tetap berada di tempatnya dan dikirim lagi nanti.
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi telah menyimpan setiap file. baru setelah itu salinan itu dihapus. apa pun yang belum dikonfirmasi jurnal Anda tetap berada di tempatnya dan dikirim lagi nanti.
 
 site.featurescustody.whatthewatchtakesinstayson = apa yang diterima jam tangan tetap berada di pergelangan tangan Anda sampai tersimpan aman di ponsel Anda dan ponsel Anda telah menyatakannya, lalu diteruskan ke jurnal Anda dengan aturan yang sama.
 
@@ -1240,9 +1240,9 @@ site.index.awatercolorportraitofjeremie = potret cat air jeremie miller, terseny
 
 site.index.checkitsours = pastikan ini dari kami
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }Natal:{ $slot-2 } Pekerjaan menahan Anda di London. Pada malam Natal Anda teringat mejanya yang berisi sembilan orang dan sapu tangan abu-abu yang pernah Anda kirimkan.
+site.index.christmasworkkeptyouinlondon = { $slot-1 }Natal:{ $slot-2 } Pekerjaan menahan Anda di London. Pada malam hari Natal Anda teringat mejanya yang berisi sembilan orang dan kain penutup kepala abu-abu yang pernah Anda kirimkan.
 
-site.index.howwerethingsbetweenanneandme = Bagaimana keadaan antara Anne dan saya tahun lalu?
+site.index.howwerethingsbetweenanneandme = Bagaimana hubungan antara Anne dan saya tahun lalu?
 
 site.index.howyourjournalworks = cara kerja jurnal Anda
 
@@ -1262,11 +1262,11 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }agen Anda
 
 site.index.nextpart = bagian berikutnya
 
-site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 Agustus, perjalanan ke Shottery:{ $slot-2 } Anda mulai mengubah kisah lengan patah sepupunya menjadi sebuah adegan, lalu menghentikan diri sendiri. Ia berkata, "Saya mendengarmu berhenti." Setelah itu Anda berdua berjalan hampir sejam tanpa berbicara. ({ $slot-3 }tautan{ $slot-4 })
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 Agustus, perjalanan ke Shottery:{ $slot-2 } Anda mulai mengubah kisah lengan patah sepupunya menjadi sebuah adegan, lalu menghentikan diri sendiri. Ia berkata, "Saya mendengar Anda berhenti." Setelah itu Anda berdua berjalan hampir sejam tanpa berbicara. ({ $slot-3 }tautan{ $slot-4 })
 
 site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 September:{ $slot-2 } Balasannya hangat. "Saya lebih suka Anda makan." Ia pernah berjalan melewati rumah itu, dan "Satu kaca jendela lagi pecah; saya tidak memperbaikinya."
 
-site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 Agustus, di luar rumah besar:{ $slot-2 } Anda akhirnya menjawabnya: "Saya bekerja di sana. Saya tidak tinggal di sana… Di sini." Ia menunjuk rumah itu. Anda meminta tiga tahun, dan ia berkata, "Saya akan memberimu waktu sampai saya percaya padamu." ({ $slot-3 }tautan{ $slot-4 })
+site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 Agustus, di luar rumah besar:{ $slot-2 } Anda akhirnya menjawabnya: "Saya bekerja di sana. Saya tidak tinggal di sana… Di sini." Ia menunjuk rumah itu. Anda meminta tiga tahun, dan ia berkata, "Saya beri waktu sampai saya percaya." ({ $slot-3 }tautan{ $slot-4 })
 
 site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 November:{ $slot-2 } Anda menyetujui cara ia mengelola uang cucian dan memberi tahunya bagian mana dari uang Natal yang boleh ia "belanjakan, tanpa menulis dulu."
 
@@ -1276,9 +1276,9 @@ site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 Desember:{ $slot-2 } "
 
 site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 Agustus:{ $slot-2 } Anda mencoret tiga kalimat pembuka dan mengirim yang sederhana, dengan angka sebenarnya dan "Tiga tahun… Katakan jika itu terlalu lama."
 
-site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 Juli:{ $slot-2 } Anda berjalan pulang karena harga kuda terlalu mahal dan tiba dengan lepuh yang pecah. Ia membalut kaki Anda dan hanya berkata, "Engkau ada di pekarangan. Hanya itu yang saya katakan."
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 Juli:{ $slot-2 } Anda berjalan pulang karena kuda terlalu mahal dan tiba dengan lepuh yang pecah. Ia membalut kaki Anda dan hanya berkata, "Anda ada di pekarangan. Hanya itu yang saya katakan."
 
-site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 Maret, di rumah:{ $slot-2 } Anda menyampaikan pandangan Mistress Ansell tentang pertunjukan itu. Anne berkata para wanita benar membuat para pria menunggu, "dan setahun itu singkat," lalu menambahkan: "Kita mungkin sepakat atas sumpah seorang pria terhormat dan tidak pernah sepakat soal gedung teater." ({ $slot-3 }tautan{ $slot-4 })
+site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 Maret, di rumah:{ $slot-2 } Anda menyampaikan pandangan Mistress Ansell tentang pertunjukan itu. Anne berkata para wanita itu sudah tepat membuat para pria menunggu, "dan setahun itu singkat," lalu menambahkan: "Kita mungkin sepakat atas sumpah seorang pria terhormat dan tidak pernah sepakat soal gedung teater." ({ $slot-3 }tautan{ $slot-4 })
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 April, di tepi sungai:{ $slot-2 } Ia bertanya, "Apakah London tempat Anda bekerja, Will, atau tempat Anda tinggal?" Anda menjawab "Keduanya," dan ia membalas, "Itu tiga jawaban. Saya meminta satu." ({ $slot-3 }tautan{ $slot-4 }) Anda masih memikirkannya dalam perjalanan pulang melewati Oxford.
 
@@ -1290,9 +1290,9 @@ site.index.oneachofyourown = di setiap perangkat Anda sendiri, Anda memilih apa 
 
 site.index.onlyyours = hanya milik Anda
 
-site.index.overallitwentwellthoughnotsmoothly = Secara keseluruhan berjalan baik, meski tidak mulus. Anda memulai tahun 2025 secara terpisah, dengan uang pas-pasan dan satu pertanyaan sulit dari Anne yang Anda hindari. Di akhir tahun Anda telah menjawabnya secara tertulis. Anne muncul dalam 118 aktivitas tahun itu. Saya membaca sekitar 20 aktivitas utamanya secara lengkap, jadi ini mengikuti benang merah utama alih-alih setiap percakapan.
+site.index.overallitwentwellthoughnotsmoothly = Secara keseluruhan, semuanya berjalan baik, meski tidak mulus. Anda memulai tahun 2025 berjauhan, dengan uang pas-pasan dan satu pertanyaan sulit dari Anne yang Anda hindari. Di akhir tahun Anda telah menjawabnya secara tertulis. Anne muncul dalam 118 aktivitas tahun itu. Saya membaca sekitar 20 aktivitas utamanya secara lengkap, jadi ini mengikuti benang merah utama alih-alih setiap percakapan.
 
-site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Secara keseluruhan:{ $slot-2 } Uang dan waktu Anda di London menjadi tekanan sepanjang tahun. Anne terus meminta jawaban lugas daripada pidato indah, dan Anda perlahan mulai memberikannya. Tahun berakhir dengan rumah yang masih berupa janji, tetapi dengan lebih banyak kepercayaan di antara Anda berdua daripada di bulan April.
+site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Secara keseluruhan:{ $slot-2 } Uang dan waktu Anda di London menjadi tekanan sepanjang tahun. Anne terus meminta jawaban lugas, bukan pidato indah, dan Anda perlahan mulai memberikannya. Tahun berakhir dengan rumah yang masih berupa janji, tetapi dengan lebih banyak kepercayaan di antara Anda berdua daripada di bulan April.
 
 site.index.previouspart = bagian sebelumnya
 
@@ -1302,7 +1302,7 @@ site.index.readthecode = baca kodenya
 
 site.index.solpbcacompanyofone = { $slot-1 }, perusahaan satu orang
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda, ingatan sumber terbuka yang mengutamakan lokal yang dapat digunakan agen Anda. { $slot-3 } terinstal di perangkat Anda sendiri. jurnal Anda selalu pribadi, hanya milik Anda.
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda, ingatan sumber terbuka yang mengutamakan lokal dan dapat digunakan agen Anda. { $slot-3 } terinstal di perangkat Anda sendiri. jurnal Anda selalu pribadi, hanya milik Anda.
 
 site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } adalah platform jurnal pribadi. apa yang Anda bagikan masuk ke jurnal Anda, di perangkat Anda, milik Anda. sumber terbuka, oleh { $slot-2 }.
 
