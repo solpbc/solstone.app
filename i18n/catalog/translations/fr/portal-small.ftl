@@ -1430,8 +1430,6 @@ account.services.off = désactivé
 
 account.services.offuntilyouturnitonturn = le service reste désactivé jusqu’à ce que tu l’actives. désactive-le à tout moment depuis ton journal. rien ne reste sur place, puisque le service ne conserve rien.
 
-account.services.on = le
-
 account.services.on2 = activé
 
 account.services.onhardwaresolpbcruns = sur du matériel exploité par { $slot-1 }
@@ -1511,8 +1509,6 @@ account.services.sessionspasskeysandemailaddresses = sessions, clés d’accès 
 account.services.setuppasskeyfornexttime = configurer une clé d’accès pour la prochaine fois
 
 account.services.signinenable = se connecter pour activer
-
-account.services.solpbcdeletedthatcopy = , { $slot-1 } a supprimé cette copie.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserve une copie chiffrée de ton journal pour toi. elle est chiffrée sur ton appareil avant d’en partir. personne d’autre que toi ne peut donc la lire.
 

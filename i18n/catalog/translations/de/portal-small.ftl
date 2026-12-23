@@ -1425,8 +1425,6 @@ account.services.off = aus
 
 account.services.offuntilyouturnitonturn = aus, bis du es einschaltest; schalte es jederzeit vom Journal aus aus; nichts bleibt liegen (es wurde nichts behalten, das liegen bleiben könnte).
 
-account.services.on = an
-
 account.services.on2 = an
 
 account.services.onhardwaresolpbcruns = auf Hardware, die { $slot-1 } betreibt
@@ -1506,8 +1504,6 @@ account.services.sessionspasskeysandemailaddresses = Sitzungen, Passkeys und E-M
 account.services.setuppasskeyfornexttime = einen Passkey für das nächste Mal einrichten
 
 account.services.signinenable = anmelden, um einzuschalten
-
-account.services.solpbcdeletedthatcopy = , { $slot-1 } hat diese Kopie gelöscht.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } behält eine verschlüsselte Kopie deines Journals für dich. sie wird auf deinem Gerät verschlüsselt, bevor sie es verlässt, sodass nur du sie lesen kannst.
 

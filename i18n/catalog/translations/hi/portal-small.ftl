@@ -1425,8 +1425,6 @@ account.services.off = बंद
 
 account.services.offuntilyouturnitonturn = यह आपके चालू करने तक बंद रहता है। इसे जर्नल से कभी भी बंद करने का विकल्प है। कुछ छूटता नहीं, क्योंकि कुछ रखा ही नहीं जाता।
 
-account.services.on = चालू
-
 account.services.on2 = चालू
 
 account.services.onhardwaresolpbcruns = { $slot-1 } के संचालन वाले हार्डवेयर पर
@@ -1506,8 +1504,6 @@ account.services.sessionspasskeysandemailaddresses = सत्र, पासक�
 account.services.setuppasskeyfornexttime = अगली बार के लिए पासकी सेट करें
 
 account.services.signinenable = चालू करने के लिए साइन इन करें
-
-account.services.solpbcdeletedthatcopy = । { $slot-1 } ने वह कॉपी मिटा दी।
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } आपके लिए आपके जर्नल की एक एन्क्रिप्टेड कॉपी रखता है। डिवाइस से बाहर जाने से पहले वह उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
 

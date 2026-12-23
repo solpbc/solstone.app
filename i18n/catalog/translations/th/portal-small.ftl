@@ -1420,8 +1420,6 @@ account.services.off = ปิด
 
 account.services.offuntilyouturnitonturn = ปิดไว้จนกว่าคุณจะเปิด ปิดจาก journal ได้ทุกเมื่อ ไม่มีข้อมูลตกค้างเพราะไม่ได้เก็บอะไรไว้
 
-account.services.on = เปิด
-
 account.services.on2 = เปิด
 
 account.services.onhardwaresolpbcruns = บนฮาร์ดแวร์ที่ { $slot-1 } ดำเนินการ
@@ -1501,8 +1499,6 @@ account.services.sessionspasskeysandemailaddresses = เซสชัน พา�
 account.services.setuppasskeyfornexttime = ตั้งค่าพาสคีย์สำหรับครั้งถัดไป
 
 account.services.signinenable = ลงชื่อเข้าใช้เพื่อเปิด
-
-account.services.solpbcdeletedthatcopy = { $slot-1 } ลบสำเนานั้นแล้ว
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } เก็บสำเนาที่เข้ารหัสของ journal ไว้ให้คุณ ข้อมูลจะเข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว
 

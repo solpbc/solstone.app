@@ -1,0 +1,28 @@
+{
+  "description": "Account portal message. The whole sentence under the heading that says sol pbc deleted an encrypted copy of the owner's journal. \"that copy\" is that encrypted copy. $date is a date written like 2026-12-22 in every language; it can go wherever the sentence needs it.",
+  "context": "html.js: renderEnableSpbRestoreExpired",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "date",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 160,
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ],
+  "source_revision": "fa24831dde18cc94b9147623542d6fa305433d83940e81dde6429f9fb78db6a0"
+}

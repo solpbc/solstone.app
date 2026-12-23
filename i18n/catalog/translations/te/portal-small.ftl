@@ -1081,8 +1081,6 @@ account.services.off = ఆఫ్
 
 account.services.offuntilyouturnitonturn = మీరు ఆన్ చేసే వరకు ఆఫ్‌లో ఉంటుంది. జర్నల్ నుంచే ఎప్పుడైనా ఆఫ్ చేయవచ్చు. ఏదీ మిగిలిపోదు, ఎందుకంటే ఏదీ నిల్వ చేయలేదు.
 
-account.services.on = ఆన్
-
 account.services.on2 = ఆన్
 
 account.services.onhardwaresolpbcruns = { $slot-1 } నడిపే హార్డ్‌వేర్‌పై
@@ -1162,8 +1160,6 @@ account.services.sessionspasskeysandemailaddresses = సెషన్‌లు, �
 account.services.setuppasskeyfornexttime = వచ్చే సారి కోసం పాస్‌కీని సెటప్ చేయండి
 
 account.services.signinenable = ఎనేబుల్ చేయడానికి సైన్ ఇన్ చేయండి
-
-account.services.solpbcdeletedthatcopy = , { $slot-1 } ఆ కాపీని తొలగించింది.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } మీ జర్నల్ యొక్క ఎన్‌క్రిప్ట్ చేసిన కాపీని మీ కోసం ఉంచుతుంది. అది బయటకు వెళ్లే ముందు మీ పరికరంలోనే ఎన్‌క్రిప్ట్ అవుతుంది, కాబట్టి మీరు మాత్రమే దాన్ని చదవగలరు.
 

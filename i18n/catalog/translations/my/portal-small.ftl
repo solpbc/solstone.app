@@ -1420,8 +1420,6 @@ account.services.off = ပိတ်ထားသည်
 
 account.services.offuntilyouturnitonturn = ဖွင့်မှသာ အသက်ဝင်သည်။ ဂျာနယ်ထဲမှ အချိန်မရွေး ပိတ်နိုင်သည်။ မည်သည့်အရာမျှ ကျန်မနေပါ၊ မည်သည့်အရာကိုမျှ မသိမ်းထားသောကြောင့် ဖြစ်သည်။
 
-account.services.on = ဖွင့်ထားသည်
-
 account.services.on2 = ဖွင့်ထားသည်
 
 account.services.onhardwaresolpbcruns = { $slot-1 } လည်ပတ်ပေးသည့် ဟာ့ဒ်ဝဲပေါ်မှာ
@@ -1501,8 +1499,6 @@ account.services.sessionspasskeysandemailaddresses = ဆက်ရှင်မျ
 account.services.setuppasskeyfornexttime = နောက်တစ်ကြိမ်အတွက် ပတ်စ်ကီး စီစဉ်သတ်မှတ်
 
 account.services.signinenable = ဖွင့်သုံးရန် လက်မှတ်ထိုးဝင်
-
-account.services.solpbcdeletedthatcopy = , ထိုမိတ္တူကို { $slot-1 } က ဖျက်ပြီးပါပြီ။
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } က ဂျာနယ်၏ ကုဒ်ဝှက်မိတ္တူတစ်ခုကို သိမ်းပေးသည်။ စက်မှ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။
 

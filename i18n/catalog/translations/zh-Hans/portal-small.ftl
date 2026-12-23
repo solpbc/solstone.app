@@ -1420,8 +1420,6 @@ account.services.off = 已关闭
 
 account.services.offuntilyouturnitonturn = 打开前默认关闭。你可以随时从 journal 关闭服务。关闭不会遗留任何内容，因为服务原本就不保留内容。
 
-account.services.on = 已开启
-
 account.services.on2 = 已开启
 
 account.services.onhardwaresolpbcruns = 在 { $slot-1 } 运行的硬件上
@@ -1501,8 +1499,6 @@ account.services.sessionspasskeysandemailaddresses = 会话、通行密钥和电
 account.services.setuppasskeyfornexttime = 设置通行密钥供下次使用
 
 account.services.signinenable = 登录以启用
-
-account.services.solpbcdeletedthatcopy = ，{ $slot-1 } 删除了那份副本。
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } 为你保留一份你的 journal 的加密副本。它在离开你的设备之前就在设备上加密，所以只有你能读它。
 

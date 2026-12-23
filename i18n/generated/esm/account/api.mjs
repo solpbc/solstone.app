@@ -2274,6 +2274,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.enable.solpbcdeletedthatcopyon": {
+    resourceKey: "m6163636f756e742e656e61626c652e736f6c70626364656c6574656474686174636f70796f6e",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.enable.solpbcisntholdinganencrypted": {
     resourceKey: "m6163636f756e742e656e61626c652e736f6c70626369736e74686f6c64696e67616e656e63727970746564",
     formatIntent: "text",
@@ -5457,12 +5464,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.on": {
-    resourceKey: "m6163636f756e742e73657276696365732e6f6e",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.services.on2": {
     resourceKey: "m6163636f756e742e73657276696365732e6f6e32",
     formatIntent: "text",
@@ -5759,12 +5760,6 @@ const MESSAGES = {
   },
   "account.services.signinenable": {
     resourceKey: "m6163636f756e742e73657276696365732e7369676e696e656e61626c65",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.services.solpbcdeletedthatcopy": {
-    resourceKey: "m6163636f756e742e73657276696365732e736f6c70626364656c6574656474686174636f7079",
     formatIntent: "text",
     arguments: [
     ],

@@ -5436,6 +5436,32 @@
       "selector": null
     },
     {
+      "id": "account.enable.solpbcdeletedthatcopyon",
+      "resource": "m6163636f756e742e656e61626c652e736f6c70626364656c6574656474686174636f70796f6e",
+      "namespace": "account.enable",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.enable.solpbcisntholdinganencrypted",
       "resource": "m6163636f756e742e656e61626c652e736f6c70626369736e74686f6c64696e67616e656e63727970746564",
       "namespace": "account.enable",
@@ -13743,8 +13769,8 @@
       "resource": "m6163636f756e742e73657276696365732e6f6e",
       "namespace": "account.services",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.services.on2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
@@ -14435,8 +14461,8 @@
       "resource": "m6163636f756e742e73657276696365732e736f6c70626364656c6574656474686174636f7079",
       "namespace": "account.services",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.enable.solpbcdeletedthatcopyon",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [

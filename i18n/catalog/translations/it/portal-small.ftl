@@ -1086,8 +1086,6 @@ account.services.off = disattivo
 
 account.services.offuntilyouturnitonturn = resta disattivo finché non lo attivi. puoi disattivarlo dal diario quando vuoi. non rimane niente in sospeso perché non è stato conservato niente.
 
-account.services.on = attivo
-
 account.services.on2 = attivo
 
 account.services.onhardwaresolpbcruns = su hardware gestito da { $slot-1 }
@@ -1167,8 +1165,6 @@ account.services.sessionspasskeysandemailaddresses = sessioni, passkey e indiriz
 account.services.setuppasskeyfornexttime = configura una passkey per la prossima volta
 
 account.services.signinenable = accedi per attivare
-
-account.services.solpbcdeletedthatcopy = , { $slot-1 } ha eliminato quella copia.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva per te una copia cifrata del tuo diario. è cifrata sul tuo dispositivo prima che esca, così solo tu puoi leggerla.
 

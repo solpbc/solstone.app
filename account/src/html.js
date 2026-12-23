@@ -602,7 +602,7 @@ export function renderEnableSpbRestoreExpired({ date }) {
     body: `${brandbar()}
 <div class="card">
   <h2>${htmlText('account.enable.solpbcdeletedanencryptedcopy')}</h2>
-  <p>${htmlText('account.services.on')} ${esc(date)}${htmlText('account.services.solpbcdeletedthatcopy')}</p>
+  <p>${esc(t('account.enable.solpbcdeletedthatcopyon', { date }))}</p>
 </div>`,
   });
 }
@@ -848,8 +848,8 @@ ${brandlock()}
     : '';
   const networkPill = splRetired
     ? '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>'
-    : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on') : t('account.services.off'));
-  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on') : t('account.services.off'));
+    : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on2') : t('account.services.off'));
+  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on2') : t('account.services.off'));
   const notifPill = '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>';
   const sppPill = sppOnSale
     ? pill(sppActive ? 'on' : 'off', sppActive ? t('account.services.covered') : t('account.services.notcovered'))
@@ -2366,7 +2366,7 @@ ${transparencyIntro(transparencyLeadSignedOut())}
     const status = row.revokedAt == null ? t('account.transparency.active') : t('account.transparency.revoked2', { date: formatDate(row.revokedAt) });
     return `<div class="row" style="cursor:default"><div class="body">
   <div class="title">${esc(row.name)}</div>
-  <div class="desc">${htmlText('account.transparency.created')} ${esc(formatDate(row.createdAt))} ${htmlText('account.transparency.lastused')} ${esc(row.lastUsedAt == null ? t('account.passkey.neverused') : formatDate(row.lastUsedAt))} · ${esc(status)}</div>
+  <div class="desc">${htmlText('account.transparency.created')} ${esc(formatDate(row.createdAt))} ${row.lastUsedAt == null ? `· ${htmlText('account.passkey.neverused')}` : `${htmlText('account.transparency.lastused')} ${esc(formatDate(row.lastUsedAt))}`} · ${esc(status)}</div>
 </div></div>`;
   }).join('');
   const sessionHtml = sessions.map((row) => {

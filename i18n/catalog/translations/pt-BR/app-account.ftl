@@ -1502,8 +1502,6 @@ account.services.off = desativado
 
 account.services.offuntilyouturnitonturn = desativado até você ativar; desative no diário a qualquer momento; nada fica preso (nada foi guardado que pudesse ficar preso).
 
-account.services.on = ativado
-
 account.services.on2 = ativado
 
 account.services.onhardwaresolpbcruns = em hardware que { $slot-1 } opera
@@ -1597,8 +1595,6 @@ account.services.sessionspasskeysandemailaddresses = sessões, chaves de acesso 
 account.services.setuppasskeyfornexttime = configurar uma chave de acesso para a próxima vez
 
 account.services.signinenable = entrar para ativar
-
-account.services.solpbcdeletedthatcopy = , { $slot-1 } excluiu essa cópia.
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } guarda uma cópia criptografada do seu diário para você. ela é criptografada no seu dispositivo antes de sair, então só você pode lê-la.
 
