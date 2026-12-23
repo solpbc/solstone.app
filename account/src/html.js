@@ -488,7 +488,8 @@ function purchaseEmailCard({ email = '', canFix = false, problem = '', moved = f
     <form method="post" action="/enable/solstone-me/email">
       <input type="hidden" name="csrf" value="${escAttr(csrf)}">
       <label for="purchase-email">${htmlText('account.pay.therightemail')}</label>
-      <input id="purchase-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"${message ? ' aria-invalid="true" aria-describedby="purchase-email-error"' : ''}>
+      <input id="purchase-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" aria-describedby="purchase-email-once${message ? ' purchase-email-error" aria-invalid="true' : ''}">
+      <p class="under-btn" id="purchase-email-once">${htmlText('account.pay.youcanchangethisonce')}</p>
       ${message ? `<p class="error" id="purchase-email-error" role="alert">${message}</p>` : ''}
       <button class="btn secondary block" type="submit">${htmlText('account.pay.usethisemail')}</button>
     </form>

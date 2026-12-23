@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, under the field for the right email. \"This\" is the email.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "beebcd5f6c381a865f2b2e1abbeca5becd1a3b9376e9aa168c9af1b2edcc5506",
+  "risk": "payment",
+  "auto_merge": false
+}
