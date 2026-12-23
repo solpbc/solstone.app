@@ -2813,11 +2813,40 @@ export async function consumeGuestHandoff(db, { id, nowMs }) {
   return result.meta.changes > 0;
 }
 
-export async function listUnfinishedGuestPurchases(db) {
+export async function listUnfinishedGuestPurchases(db, { movesClaimedBefore }) {
   const { results } = await db
-    .prepare(`SELECT * FROM guest_purchases WHERE outcome IN ('moving', 'refunding')`)
+    .prepare(
+      `SELECT * FROM guest_purchases
+       WHERE outcome = 'refunding' OR (outcome = 'moving' AND move_claimed_at <= ?)`
+    )
+    .bind(movesClaimedBefore)
     .all();
   return results || [];
+}
+
+// The one correction of a mistyped address: claimable once, from a purchase that has not moved.
+export async function claimGuestMove(db, { id, emailEncrypted, emailHash, nowMs }) {
+  const result = await db
+    .prepare(
+      `UPDATE guest_purchases SET outcome = 'moving', move_from_account_id = account_id,
+         move_email_encrypted = ?, move_email_hash = ?, move_claimed_at = ?
+       WHERE id = ? AND outcome = 'attached' AND moves = 0`
+    )
+    .bind(emailEncrypted, emailHash, nowMs, id)
+    .run();
+  return result.meta.changes > 0;
+}
+
+// Gives a claim up, only while nothing has moved.
+export async function releaseGuestMove(db, id) {
+  await db
+    .prepare(
+      `UPDATE guest_purchases SET outcome = 'attached', move_from_account_id = NULL,
+         move_email_encrypted = NULL, move_email_hash = NULL, move_claimed_at = NULL
+       WHERE id = ? AND outcome = 'moving' AND moves = 0`
+    )
+    .bind(id)
+    .run();
 }
 
 // A withdrawal or a cancel someone has declared for this subscription, whether or not Stripe has it yet.
@@ -2851,10 +2880,13 @@ export async function sweepGuestPurchaseRows(db, { unpaidBefore, anyBefore }) {
 // Moves what a purchase put on one sign-in to another, all at once.
 export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowMs }) {
   const from = purchase.move_from_account_id;
-  // Every write holds only while the claim this was computed for still stands.
+  // Every write holds only while the claim this was computed for still stands, and while neither
+  // sign-in has begun closing since that was checked.
   const claimed = `EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND outcome = 'moving'
-    AND move_email_hash = ? AND account_id = move_from_account_id)`;
-  const claim = [purchase.id, purchase.move_email_hash];
+    AND move_email_hash = ? AND moves = 0)
+    AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id IN (?, ?)
+      AND phase IN ('requested', 'frozen', 'purging'))`;
+  const claim = [purchase.id, purchase.move_email_hash, from, toAccountId];
   await db.batch([
     db.prepare(`UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ? AND ${claimed}`)
       .bind(toAccountId, purchase.stripe_customer_id, ...claim),
@@ -2872,8 +2904,8 @@ export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowM
     db.prepare(
       `UPDATE guest_purchases SET account_id = ?, email_encrypted = move_email_encrypted,
          email_hash = move_email_hash, moves = 1
-       WHERE id = ? AND outcome = 'moving' AND move_email_hash = ? AND account_id = move_from_account_id`
-    ).bind(toAccountId, ...claim),
+       WHERE id = ? AND ${claimed}`
+    ).bind(toAccountId, purchase.id, ...claim),
   ]);
 }
 

@@ -12,6 +12,7 @@ import { isTestAddress } from './admin.js';
 import { reconcileSubscription } from './billing.js';
 import {
   claimGuestRefundMail,
+  claimGuestMove,
   consumeGuestHandoff,
   createAccountWithEmail,
   deleteUnusedAccount,
@@ -30,8 +31,10 @@ import {
   moveGuestPurchaseRecords,
   recordSubscriptionStartRequest,
   removeGuestPurchaseRecords,
+  releaseGuestMove,
   sweepGuestPurchaseRows,
   updateGuestPurchase,
+  upsertEntitlement,
   upsertSmeBinding,
   upsertStripeCustomer,
 } from './db.js';
@@ -70,6 +73,8 @@ const ANY_KEEP_MS = 47 * HOUR_MS;
 const ALERT_ADDRESS = 'support@solstone.app';
 // A row this new with no checkout yet is one another submit is still opening.
 const OPENING_MS = 30 * 1000;
+// How long a correction belongs to the request that claimed it before the schedule takes it over.
+const MOVE_GRACE_MS = 5 * 60 * 1000;
 const IN_PROGRESS_RETRIES = 8;
 const IN_PROGRESS_WAIT_MS = 400;
 
@@ -361,6 +366,14 @@ async function dropStripeCustomer(env, stripeCustomerId) {
 async function lapseIfFrom(env, ctx, accountId, subscriptionRef, nowMs) {
   const entitlement = await getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE });
   if (entitlement?.source !== 'stripe' || entitlement.source_ref !== subscriptionRef) return;
+  // Reconciliation stands aside for a closing sign-in, and a closure can still be called off.
+  if (await closing(env, accountId)) {
+    await upsertEntitlement(env.DB, {
+      accountId, service: SME_HOSTED_SERVICE, status: 'lapsed', currentPeriodEnd: null,
+      source: 'stripe', sourceRef: null, cancelAtPeriodEnd: false, nowMs,
+    });
+    return;
+  }
   await reconcileSmeEntitlement(env, accountId, nowMs, ctx, { paid: null });
 }
 
@@ -390,7 +403,7 @@ async function refundPurchase(env, ctx, row, nowMs) {
         const address = await decryptEmail(row.email_encrypted, env);
         await sendRenewalNoticeEmail({ env, address, subject: rendered.subject, text: rendered.text, html: rendered.html });
       } catch (error) {
-        await updateGuestPurchase(env.DB, row.id, { refund_mailed_at: null });
+        await updateGuestPurchase(env.DB, row.id, { refund_mailed_at: null, outcome: 'refunding' });
         throw error;
       }
     }
@@ -466,7 +479,6 @@ function readCookie(req) {
 }
 
 function canMove(row, nowMs) {
-  if (row.outcome === 'moving') return true;
   // A sign-in that already held this journal before the purchase keeps it.
   return row.outcome === 'attached' && row.moves === 0 && Boolean(row.created_binding)
     && nowMs - row.created_at < FIX_WINDOW_MS;
@@ -479,11 +491,14 @@ async function paidPage(req, env, row, { problem = '', moved = false, closed = f
       : row.handoff_consumed_at == null && row.handoff_expires_at <= nowMs ? 'late' : 'paid';
   // The address is shown only to the browser that paid.
   const mine = await ownsPurchase(req, env, row);
+  // A claimed correction only goes forward from here, so it is shown as made.
+  const moving = row.outcome === 'moving';
+  const address = moving ? row.move_email_encrypted : row.email_encrypted;
   const buyer = {
-    email: mine && row.email_encrypted ? await decryptEmail(row.email_encrypted, env) : '',
+    email: mine && address ? await decryptEmail(address, env) : '',
     canFix: mine && !closed && canMove(row, nowMs),
     problem,
-    moved,
+    moved: moved || moving,
     csrf: await csrfToken(env),
   };
   return html(renderPaidReturn({ tag: 'sme', state, buyer }), {
@@ -531,54 +546,40 @@ export async function handleGuestEmailMove(req, env, ctx) {
   const email = (form.get('email')?.toString() || '').trim().toLowerCase();
   if (!TYPED_ADDRESS.test(email) || email.length > 254) return paidPage(req, env, row, { problem: 'invalid', status: 400 });
   const emailHash = await hashWithPepper(email, env);
-  if (row.outcome === 'attached' && emailHash === row.email_hash) return paidPage(req, env, row, { moved: true });
+  if (emailHash === row.email_hash) return paidPage(req, env, row, { moved: true });
 
   const reload = () => findGuestPurchase(env.DB, 'id', row.id);
-  let result;
   try {
-    result = await movePurchase(env, ctx, row, { email, emailHash, nowMs });
+    // The claim is the decision. One request gets it, once.
+    const claimed = await claimGuestMove(env.DB, {
+      id: row.id, emailEncrypted: await encryptEmail(email, env), emailHash, nowMs,
+    });
+    if (!claimed) return paidPage(req, env, await reload(), { status: 409 });
   } catch (error) {
     log('guest_purchase_move_failed', failure(error));
-    const left = await reload();
-    // Once the records have moved the change stands, and the schedule finishes the rest.
-    if (left.outcome === 'moving' && left.account_id !== left.move_from_account_id) {
-      return paidPage(req, env, left, { moved: true });
-    }
-    return paidPage(req, env, left, { problem: 'failed', status: 503 });
+    return paidPage(req, env, row, { problem: 'failed', status: 503 });
+  }
+  let result = '';
+  try {
+    result = await carryOutMove(env, ctx, row.id, nowMs);
+  } catch (error) {
+    // The claim stands, and the schedule finishes it.
+    log('guest_purchase_move_failed', failure(error));
   }
   const after = await reload();
   if (result === 'closed') return paidPage(req, env, after, { closed: true, status: 409 });
   if (result === 'invalid') return paidPage(req, env, after, { problem: 'invalid', status: 400 });
-  return paidPage(req, env, after, { moved: after.outcome === 'attached' && after.moves === 1 });
+  return paidPage(req, env, after, { moved: after.moves === 1 });
 }
 
-// Claims the move for the typed address. A claim already standing is carried out as it was made.
-async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
-  if (purchase.outcome === 'attached') {
-    const claimed = await updateGuestPurchase(env.DB, purchase.id, {
-      outcome: 'moving',
-      move_from_account_id: purchase.account_id,
-      move_email_encrypted: await encryptEmail(email, env),
-      move_email_hash: emailHash,
-    }, { from: 'attached' });
-    if (!claimed) throw new Error('guest move already claimed');
-  }
-  return carryOutMove(env, ctx, purchase.id, nowMs);
-}
-
-async function dropClaim(env, id) {
-  await updateGuestPurchase(env.DB, id, {
-    outcome: 'attached', move_from_account_id: null, move_email_encrypted: null, move_email_hash: null,
-  }, { from: 'moving' });
-}
-
-// Moves the records to the corrected address's sign-in, or refunds. Null once they have moved;
-// otherwise what to answer: '' refunded, 'closed' or 'invalid' with nothing moved.
+// Before anything has moved: refunds, or moves the records to the corrected address's sign-in. Null
+// once they have moved; otherwise what to answer: '' refunded, 'closed' or 'invalid' with nothing
+// moved and the claim given up.
 async function moveRecords(env, ctx, row, nowMs) {
   // Nothing moves once the subscription is ending or gone, or someone has asked for that.
   if (!stillRunning(await getSubscription(env, row.subscription_ref))
     || await hasRecordedEnd(env.DB, row.subscription_ref)) {
-    await dropClaim(env, row.id);
+    await releaseGuestMove(env.DB, row.id);
     return 'closed';
   }
   const owner = await signInFor(env, row.move_email_hash);
@@ -602,7 +603,7 @@ async function moveRecords(env, ctx, row, nowMs) {
     await updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(row.move_email_encrypted, env));
   } catch (error) {
     if (error?.status !== 400) throw error;
-    await dropClaim(env, row.id);
+    await releaseGuestMove(env.DB, row.id);
     return 'invalid';
   }
   const { accountId } = await signInForPurchase(env, row.move_email_hash, row.move_email_encrypted, nowMs);
@@ -610,27 +611,22 @@ async function moveRecords(env, ctx, row, nowMs) {
   return null;
 }
 
-// Carries out a claimed move. Every step can be run again, by the buyer or the schedule.
+// Carries out a claimed move. It only goes forward, and every step can be run again. `moves` says
+// whether the records have gone, because the corrected address can be on the same sign-in.
 async function carryOutMove(env, ctx, id, nowMs) {
   const reload = () => findGuestPurchase(env.DB, 'id', id);
   let row = await reload();
   if (row?.outcome !== 'moving') return '';
-  if (row.account_id === row.move_from_account_id) {
-    let answer;
-    try {
-      answer = await moveRecords(env, ctx, row, nowMs);
-    } catch (error) {
-      // Nothing has moved, so the claim is released and the page's "not changed" is true.
-      await dropClaim(env, id);
-      throw error;
-    }
+  if (row.moves === 0) {
+    const answer = await moveRecords(env, ctx, row, nowMs);
     if (answer !== null) return answer;
     row = await reload();
-    if (row?.outcome !== 'moving' || row.account_id === row.move_from_account_id) return '';
+    // The batch held off: a closure began after it was checked. The next run refunds.
+    if (row?.outcome !== 'moving' || row.moves === 0) return '';
   }
 
-  const moved = row.move_from_account_id !== row.account_id;
-  if (moved) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
+  const elsewhere = row.move_from_account_id !== row.account_id;
+  if (elsewhere) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
   const subscription = await getSubscription(env, row.subscription_ref);
   await reconcileSubscription(env, row.account_id, subscription, nowMs, ctx);
   await maybeSendSubscriptionAck(env, {
@@ -640,7 +636,7 @@ async function carryOutMove(env, ctx, id, nowMs) {
     sourceRef: row.subscription_ref,
     subscription,
   });
-  if (moved && row.created_account) await deleteUnusedAccount(env.DB, row.move_from_account_id);
+  if (elsewhere && row.created_account) await deleteUnusedAccount(env.DB, row.move_from_account_id);
   await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'moving' });
   return '';
 }
@@ -650,7 +646,7 @@ async function carryOutMove(env, ctx, id, nowMs) {
 // Finishes what a failed call left half done: a refund, or a move. A refund that follows a
 // correction has no Stripe event behind it, so nothing else would try it again.
 async function resumeGuestPurchases(env, ctx, nowMs) {
-  for (const row of await listUnfinishedGuestPurchases(env.DB)) {
+  for (const row of await listUnfinishedGuestPurchases(env.DB, { movesClaimedBefore: nowMs - MOVE_GRACE_MS })) {
     try {
       if (row.outcome === 'refunding') await refundPurchase(env, ctx, row, nowMs);
       else await carryOutMove(env, ctx, row.id, nowMs);

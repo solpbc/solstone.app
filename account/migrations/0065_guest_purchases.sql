@@ -34,6 +34,7 @@ CREATE TABLE IF NOT EXISTS guest_purchases (
   move_from_account_id TEXT,
   move_email_encrypted TEXT,
   move_email_hash TEXT,
+  move_claimed_at INTEGER,
   refunded_at INTEGER,
   refund_mailed_at INTEGER
 );

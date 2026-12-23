@@ -2,7 +2,8 @@ import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from
 import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import contract from '../protocol/service-enable-proof.json';
-import { decryptEmail, hashWithPepper } from '../src/crypto.js';
+import { decryptEmail, encryptEmail, hashWithPepper } from '../src/crypto.js';
+import { claimGuestMove, moveGuestPurchaseRecords } from '../src/db.js';
 import { sweepGuestPurchases } from '../src/guest-checkout.js';
 import worker from '../src/index.js';
 import { serviceStripeCustomer } from '../src/stripe-customers.js';
@@ -14,6 +15,7 @@ import {
   resetDb,
   rowCount,
   seedAccount,
+  seedAccountEmail,
   seedEntitlement,
   seedScoutApplication,
   seedSession,
@@ -25,6 +27,8 @@ const ORIGIN = 'https://services.solstone.app';
 const DAY = 86400;
 const HOUR_MS = 60 * 60 * 1000;
 const BUYER = 'buyer@example.com';
+// Past the time a correction belongs to the request that claimed it.
+const later = () => Date.now() + 6 * 60 * 1000;
 const ON = {
   STRIPE_TERMS_ASSENT: 'required',
   WITHDRAWAL_DOOR: 'on',
@@ -658,7 +662,7 @@ describe('buying solstone.me without signing in', () => {
       await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       s.stripe.failRefunds = 1;
-      expect((await move(s, cookie, RIGHT)).status).toBe(503);
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
       expect((await purchase(id)).outcome).toBe('refunding');
       expect(s.stripe.refunds).toEqual([]);
       await sweepGuestPurchases(s.env);
@@ -682,7 +686,7 @@ describe('buying solstone.me without signing in', () => {
       expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active' });
     });
 
-    it('returns the payment when the sign-in that holds it is being closed, and the closure still finishes', async () => {
+    it('returns the payment when the sign-in that holds it is being closed, and leaves that sign-in to its closure', async () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       await workerEnv.DB.prepare(
@@ -696,36 +700,98 @@ describe('buying solstone.me without signing in', () => {
       expect((await purchase(id)).outcome).toBe('refunded');
       expect(await accountFor(s, RIGHT)).toBeNull();
       expect(await rowCount('stripe_customers')).toBe(0);
-      // The sign-in being closed is left for its closure to remove.
-      expect(await accountFor(s, 'wrnog@example.com')).toBeTruthy();
+      // The sign-in being closed is left for its closure to remove, without the service: a closure can
+      // be called off, and reconciliation stands aside while one is on.
+      expect(await sme(await accountFor(s, 'wrnog@example.com'))).toMatchObject({ status: 'lapsed' });
       expect(mailTo(s, RIGHT)).toHaveLength(1);
     });
 
-    it('a failure before anything moves leaves the address as it was, and it can be tried again', async () => {
+    it('a correction that fails partway is still made: its own request has it first, then the schedule', async () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       s.stripe.subReads = [false];
-      expect((await move(s, cookie, RIGHT)).status).toBe(503);
-      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0, move_email_hash: null });
+      const answer = await move(s, cookie, RIGHT);
+      expect(answer.status).toBe(200);
+      const page = await answer.text();
+      expect(page).toContain(RIGHT);
+      expect(page).toContain('email changed');
+      expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0 });
+      // Neither a second tap nor the schedule runs it while the first request may still be.
+      expect((await move(s, cookie, 'other@example.com')).status).toBe(409);
       await sweepGuestPurchases(s.env);
-      expect(await accountFor(s, RIGHT)).toBeNull();
-      expect((await move(s, cookie, 'other@example.com')).status).toBe(200);
-      expect(await sme(await accountFor(s, 'other@example.com'))).toMatchObject({ status: 'active' });
+      expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0 });
+      await sweepGuestPurchases(s.env, { nowMs: later() });
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 1 });
+      expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active', source_ref: 'sub_1' });
+      expect(await accountFor(s, 'other@example.com')).toBeNull();
     });
 
-    it('a failure after the records move says it changed, and the schedule finishes it', async () => {
+    it('a failure after the records move is finished by the schedule', async () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       s.stripe.subReads = [true, false];
-      const answer = await move(s, cookie, RIGHT);
-      expect(answer.status).toBe(200);
-      expect((await purchase(id)).outcome).toBe('moving');
-      await sweepGuestPurchases(s.env);
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 1 });
+      await sweepGuestPurchases(s.env, { nowMs: later() });
       expect((await purchase(id)).outcome).toBe('attached');
       expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active', source_ref: 'sub_1' });
       expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
       expect(await bindings(s)).toHaveLength(1);
       expect(mailTo(s, RIGHT).filter((message) => message.text.includes('without signing in'))).toHaveLength(1);
+    });
+
+    it('finishes a correction to another confirmed address of the same sign-in', async () => {
+      const s = await scene();
+      const account = await seedAccount({ email: 'wrnog@example.com', testEnv: s.env });
+      await seedAccountEmail({ accountId: account.accountId, address: RIGHT, verifiedAt: 1_000, testEnv: s.env });
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      const answer = await move(s, cookie, RIGHT);
+      expect(answer.status).toBe(200);
+      expect(await answer.text()).toContain('email changed');
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 1, account_id: account.accountId });
+      expect(await rowCount('accounts')).toBe(1);
+      expect(await sme(account.accountId)).toMatchObject({ status: 'active', source_ref: 'sub_1' });
+      expect(await bindings(s)).toHaveLength(1);
+    });
+
+    it('moves no record once a sign-in has begun closing, even after that was checked', async () => {
+      const s = await scene();
+      const target = await seedAccount({ email: RIGHT, testEnv: s.env });
+      const { id } = await buy(s, { email: 'wrnog@example.com' });
+      expect(await claimGuestMove(workerEnv.DB, {
+        id, emailEncrypted: await encryptEmail(RIGHT, s.env), emailHash: await hashWithPepper(RIGHT, s.env), nowMs: Date.now(),
+      })).toBe(true);
+      await workerEnv.DB.prepare(
+        `INSERT INTO account_deletions (operation_id, account_id, phase, requested_at, frozen_at, cancellation_deadline_at,
+           next_attempt_at, snapshot_encrypted, snapshot_digest, status_token_hash)
+         VALUES ('op', ?, 'frozen', 1, 1, 9999999999999, 9999999999999, 'x', 'digest', 'status')`,
+      ).bind(target.accountId).run();
+      const before = await purchase(id);
+      await moveGuestPurchaseRecords(workerEnv.DB, before, { toAccountId: target.accountId, nowMs: Date.now() });
+      expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0, account_id: before.account_id });
+      expect(await rows('SELECT account_id FROM stripe_customers')).toEqual([{ account_id: before.account_id }]);
+      expect(await bindings(s)).toMatchObject([{ account_id: before.account_id }]);
+      // The next run sees the closure and returns the payment.
+      await sweepGuestPurchases(s.env, { nowMs: later() });
+      expect((await purchase(id)).outcome).toBe('refunded');
+      expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+    });
+
+    it('a returned-payment email that fails to send is sent by the schedule', async () => {
+      const s = await scene();
+      const account = await seedAccount({ email: RIGHT, testEnv: s.env });
+      await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      const deliver = s.env.EMAIL.send;
+      s.env.EMAIL.send = async () => { throw new Error('send failed'); };
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(await purchase(id)).toMatchObject({ outcome: 'refunding', refund_mailed_at: null });
+      s.env.EMAIL.send = deliver;
+      await sweepGuestPurchases(s.env);
+      await sweepGuestPurchases(s.env);
+      expect((await purchase(id)).outcome).toBe('refunded');
+      expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+      expect(mailTo(s, RIGHT)).toHaveLength(1);
     });
 
     it('refuses once a withdrawal or cancel is on record, even before Stripe has it', async () => {
@@ -748,7 +814,7 @@ describe('buying solstone.me without signing in', () => {
       expect(await accountFor(s, RIGHT)).toBeNull();
     });
 
-    it('a correction Stripe could not take leaves the address as it was, and sending it again works', async () => {
+    it('a correction Stripe cannot take yet is made by the schedule', async () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       const sub = s.stripe.subscriptions.get('sub_1');
@@ -758,10 +824,10 @@ describe('buying solstone.me without signing in', () => {
         if (fail && String(input).includes('/v1/customers/') && init?.method === 'POST') return reply({ error: {} }, 500);
         return fetchNow(input, init);
       });
-      expect((await move(s, cookie, RIGHT)).status).toBe(503);
-      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0 });
-      fail = false;
       expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(await purchase(id)).toMatchObject({ outcome: 'moving', moves: 0 });
+      fail = false;
+      await sweepGuestPurchases(s.env, { nowMs: later() });
       expect((await purchase(id)).outcome).toBe('attached');
       expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active', source_ref: sub.id });
       expect(await rowCount('accounts')).toBe(1);
