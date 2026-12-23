@@ -552,7 +552,7 @@ describe('one page to allow and pay', () => {
       const failed = await pay(s, page);
       expect(failed.headers.get('Location')).toBe(`${s.page}?checkout=error`);
       expect(await rowCount('service_handoffs')).toBe(1);
-      expect(logged.mock.calls.map(([line]) => JSON.parse(line))).toEqual(['create_retried', 'start']
+      expect(logged.mock.calls.map(([line]) => JSON.parse(line))).toEqual(['create_retried', 'create']
         .map((step) => ({ event: 'service_checkout_failed', step, error: 'Error', status: 500, code: null })));
       logged.mockRestore();
       down = false;

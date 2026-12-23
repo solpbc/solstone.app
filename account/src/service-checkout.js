@@ -138,10 +138,12 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
   if (!customerRow && !menu?.email) return back('email');
 
   let checkout;
+  let step = 'settle_earlier';
   try {
     const earlier = await settleEarlierCheckouts(env, { service, accountId, nowMs });
     // Paid already, and Stripe's notice of it is still on its way: the return page says so.
     if (earlier.bought) return success;
+    step = 'create';
     checkout = await createCheckoutOnce(env, {
       // Without the start-now records there is nothing to count, and each attempt stands alone.
       // The plan and the return address are part of the key: Stripe refuses one it has seen with
@@ -165,6 +167,7 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
     // The start-now request is kept with us, keyed by the checkout it rode, and tied to the
     // subscription when that checkout completes.
     if (startNow.requestedAt != null) {
+      step = 'record';
       await recordSubscriptionStartRequest(env.DB, {
         checkoutSessionRef: checkout.id,
         accountId,
@@ -173,14 +176,16 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
       });
     }
   } catch (error) {
-    logCheckoutFailure('start', error);
+    logCheckoutFailure(step, error);
     return back('error');
   }
   return checkout.url;
 }
 
 // Before another checkout opens, the ones this sign-in already opened for the service are closed,
-// so no more than one can ever be paid. One already paid, with a subscription that hasn't ended,
+// so an owner who comes back to pay finds one open. Two submits in the same moment can miss each
+// other here: they share a session unless they chose different plans or Stripe failed the first
+// try, and then each tab has its own until the next submit closes both. One already paid, with a subscription that hasn't ended,
 // means this is bought. Throws when Stripe can't say, and then nothing new opens.
 async function settleEarlierCheckouts(env, { service, accountId, nowMs }) {
   const earlier = await listSubscriptionStartRequests(env.DB, { accountId, service, sinceMs: nowMs - DAY_MS });
@@ -226,7 +231,7 @@ async function createCheckoutOnce(env, { keyParts, session }) {
 }
 
 // What went wrong and where, never whose: no ids, no payload.
-export function logCheckoutFailure(step, error) {
+function logCheckoutFailure(step, error) {
   console.error(JSON.stringify({
     event: 'service_checkout_failed',
     step,

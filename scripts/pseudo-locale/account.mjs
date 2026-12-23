@@ -61,7 +61,6 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
 
   // Scoped allowlist for intentionally English-only contract paths (Terms, cancel, withdrawal, shared v5).
   const contractExtras = [
-    ...Object.values(rulesWordsMod.KEY_FACTS_SHARED_LINES || {}),
     rulesWordsMod.KEY_FACTS_PAGE_HEADING || '',
     'withdraw from contract here',
     'cancel contracts here',

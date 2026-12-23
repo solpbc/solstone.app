@@ -377,10 +377,6 @@ function restorePolicyFooter(policyAnchor) {
   return `<p class="disclosure">${htmlText('account.portal.whatsolpbckeepsisinthe2')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
 }
 
-// The three follow-on templates every turn-on flow shares (rule 8); the service
-// name is the only variable. Restore's own three follow-on pages are its own
-// (rule 7) and stay with renderEnableSpbRestore* below.
-//
 // The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
@@ -452,6 +448,10 @@ ${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText
   });
 }
 
+// The three follow-on templates every turn-on flow shares (rule 8); the service
+// name is the only variable. Restore's own three follow-on pages are its own
+// (rule 7) and stay with renderEnableSpbRestore* below.
+//
 // The done page can't see the journal. Allowing parks the answer here for the
 // journal to collect, and a journal that stopped waiting (it waits about fifteen
 // minutes, and a restart ends the wait) never collects it. So the page never
