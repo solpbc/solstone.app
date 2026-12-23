@@ -15,7 +15,7 @@ or command, keep it with the sentence and preserve its markup in protected
 slots. The Dayground generator reads the catalog before expanding the worked
 examples in `scripts/dayground/dayground.src.md`.
 
-Both Workers serve `en-US`, `de`, `es-419`, `fr`, `hi`, `it`, `my`, `te`, `th` and `zh-Hans`. The site generates English files in `public/` and all packaged locales in `dist/public/`,
+Both Workers serve `en-US`, `de`, `es-419`, `fr`, `hi`, `it`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`. The site generates English files in `public/` and all packaged locales in `dist/public/`,
 and reads the `website` bundle for copy composed by the Worker. The account
 portal reads the `account` bundle for pages and transactional mail.
 
@@ -33,4 +33,4 @@ generated output together.
 
 ## Draft locales
 
-Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The nine translated locales (`de`, `es-419`, `fr`, `hi`, `it`, `my`, `te`, `th` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.
+Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The ten translated locales (`de`, `es-419`, `fr`, `hi`, `it`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.

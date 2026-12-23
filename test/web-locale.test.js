@@ -92,6 +92,10 @@ test("negotiateWebsiteLocale covers Accept-Language weights, script maximization
   // Unpackaged fallthrough: es-ES does not short-circuit if es-419 isn't packaged
   assert.equal(negotiateWebsiteLocale("es-ES,de;q=0.8", ["en-US", "de"]), "de");
   assert.equal(negotiateWebsiteLocale("pt-PT,pt;q=0.9", ALL_TEN), "en-US");
+  for (const header of ["pt", "pt-BR", "pt-PT", "pt-AO", "pt-PT,en;q=0.8"]) {
+    assert.equal(negotiateWebsiteLocale(header), "pt-BR", header);
+  }
+  assert.equal(negotiateWebsiteLocale("pt-Cyrl"), "en-US");
 
   // RFC 9110 q-value edge cases
   assert.equal(negotiateWebsiteLocale("de;q=0,fr;q=0.5", ALL_TEN), "fr");
@@ -158,6 +162,9 @@ test("locale metadata helpers emit spec-compliant hreflang, slugs, directions, a
   assert.equal(websiteHreflang("en-US"), "en");
   assert.equal(websiteHreflang("es-419"), "es");
   assert.equal(websiteHreflang("zh-Hans"), "zh-Hans");
+  assert.equal(websiteHreflang("pt-BR"), "pt");
+  assert.equal(websiteLocaleSlug("pt-BR"), "pt-br");
+  assert.equal(websiteAutonym("pt-BR"), "português (Brasil)");
   assert.equal(websiteLocaleDir("en-US"), "ltr");
   assert.equal(websiteLocaleDir("ar"), "rtl");
   assert.equal(websiteLocaleDir("he-IL"), "rtl");

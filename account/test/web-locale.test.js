@@ -221,7 +221,7 @@ describe('AC1: BCP 47 / Accept-Language negotiator parity', () => {
       explicitSlug: null,
     });
     expect(resolveRequestLocale('pt-PT', null, ['en-US', 'pt-BR'])).toEqual({
-      locale: 'en-US',
+      locale: 'pt-BR',
       explicitSlug: null,
     });
     expect(resolveRequestLocale('zh-Latn', null, ['en-US', 'zh-Hant'])).toEqual({

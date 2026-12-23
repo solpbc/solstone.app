@@ -188,7 +188,7 @@ test("the install-command switch is on and the renderer does not read the instal
 
 test("with the switch off, every packaged install page keeps today's pipes", () => {
   assert.deepEqual([...PACKAGED_LOCALES].sort(), [
-    "de", "en-US", "es-419", "fr", "hi", "it", "my", "te", "th", "zh-Hans",
+    "de", "en-US", "es-419", "fr", "hi", "it", "my", "pt-BR", "te", "th", "zh-Hans",
   ]);
   for (const locale of PACKAGED_LOCALES) {
     const html = page(locale, false);

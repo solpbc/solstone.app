@@ -17,6 +17,7 @@ const AUTONYMS = {
   hi: 'हिन्दी',
   it: 'italiano',
   my: 'မြန်မာ',
+  'pt-BR': 'português (Brasil)',
   te: 'తెలుగు',
   th: 'ไทย',
   'zh-Hans': '中文（简体）',
@@ -124,6 +125,8 @@ export function websiteHtmlLang() {
 export function websiteHreflang(targetLocale) {
   if (targetLocale === SOURCE_LOCALE) return 'en';
   if (targetLocale === 'es-419') return 'es';
+  // The one Portuguese edition serves Portuguese searches from any region.
+  if (targetLocale === 'pt-BR') return 'pt';
   return targetLocale;
 }
 
@@ -258,6 +261,7 @@ const PICKER_LOCALE_ORDER = [
   'es-419',
   'fr',
   'it',
+  'pt-BR',
   'hi',
   'te',
   'th',
