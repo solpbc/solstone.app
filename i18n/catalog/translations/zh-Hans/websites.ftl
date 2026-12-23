@@ -1760,7 +1760,7 @@ site.features.bydefaultaheadsetmicrophoneisused = 默认只有在别的应用正
 
 site.features.calendarsstartoff = 日历一开始是关闭的{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Apple Journal、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Apple“手记”、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
 
 site.features.checkingandleaving = 检查和离开
 
@@ -3039,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 建议更正一段录音、�
 
 site.integrate.suggestions = 更正建议
 
-site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选“包含音频”、消息、glow、交易、原始交易明细、家庭、屏幕文字、“包含截图”、身体、经期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得交易摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开“包含截图”之后才会获得截图；有转写的连接，只有在你打开“消息”之后才会获得写下的聊天和电子邮件，并且只有在你打开“包含音频”之后才会获得音频片段。
+site.integrate.theapprovalformpreselectsallfivekinds = 批准表单会预先选中转写、实体及其头像、摘要、笔记、文档和日历。它不勾选“包含音频”、消息、glow、交易、原始交易明细、家庭、屏幕文字、“包含截图”、身体、经期与怀孕、地点、照片、社交媒体和共享记忆。“全部”预设包含交易和原始交易明细。已有交易权限的现有连接仅会获得交易摘要，直到你添加原始交易明细。“全部”预设会让家庭、社交媒体和共享记忆保持关闭，直到你在自定义或智能体应用中开启它们。现有连接会保留已批准的种类，直到你更改：有实体的连接保留头像；有屏幕文字的连接，只有在你打开“包含截图”之后才会获得截图；有转写的连接，只有在你打开“消息”之后才会获得文字聊天和电子邮件，并且只有在你打开“包含音频”之后才会获得音频片段。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = 当 { $slot-1 } 包含 photos 时，单独一周或日期范围的第一页还会在 { $slot-2 } 中按时间顺序列出整个跨度内的照片（最多 200 张），每张带有日期、已知时间、标题、引用和链接，不带描述。{ $slot-3 } 给出总数，{ $slot-4 } 表示实际数量超出列表容量，{ $slot-5 } 表示该计数不完整。调用 { $slot-6 } 时将 { $slot-7 } 设为 photos 且 { $slot-8 } 设为 true，即可读取超出列表的其余照片。
 

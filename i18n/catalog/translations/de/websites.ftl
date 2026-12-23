@@ -22,15 +22,15 @@ site.brand.contentonlyonlightnormalsizetext = nur für Inhalte auf hellem Grund 
 
 site.brand.copy = kopieren
 
-site.brand.copyhexb06a1a = hex #B06A1A kopieren
+site.brand.copyhexb06a1a = Hex #B06A1A kopieren
 
-site.brand.copyhexe8913a = hex #E8913A kopieren
+site.brand.copyhexe8913a = Hex #E8913A kopieren
 
-site.brand.copyhexfcf3e4 = hex #FCF3E4 kopieren
+site.brand.copyhexfcf3e4 = Hex #FCF3E4 kopieren
 
-site.brand.copyhexfefcf8 = hex #FEFCF8 kopieren
+site.brand.copyhexfefcf8 = Hex #FEFCF8 kopieren
 
-site.brand.copyhexffcc33 = hex #FFCC33 kopieren
+site.brand.copyhexffcc33 = Hex #FFCC33 kopieren
 
 site.brand.copysvg = { $slot-1 } kopieren
 
@@ -54,15 +54,15 @@ site.brand.dontuseourlogosornames = verwende unsere Logos oder Namen nicht, um n
 
 site.brand.dontusethemasyourown = verwende sie nicht als dein eigenes Produkt, deine eigene App oder deine eigene soziale Identität, und auch nicht so, dass eine vernünftige Person es als "das ist { $slot-1 }" lesen würde
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }alles herunterladen { $slot-2 }{ $slot-3 } — jede Variante, die volle Größenstaffel, { $slot-4 } + { $slot-5 } + { $slot-6 }.
+site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }alle { $slot-2 } herunterladen{ $slot-3 } — jede Variante, die volle Größenstaffel, { $slot-4 } + { $slot-5 } + { $slot-6 }.
 
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7.08:1 — { $slot-6 }bestanden{ $slot-7 } — in Ordnung als Text oder Logo
+site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }bestanden{ $slot-7 } — in Ordnung als Text oder Logo
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FCF3E4{ $slot-4 } (tile-Creme) { $slot-5 } 2.23:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4.58:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (3.88:1); in Ordnung als das { $slot-12 }Logo{ $slot-13 }
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FCF3E4{ $slot-4 } (tile-Creme) { $slot-5 } 2,23:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (3,88:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung
 
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FEFCF8{ $slot-4 } (Flächen-Creme) { $slot-5 } 2.40:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4.92:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (4.16:1); in Ordnung als das { $slot-12 }Logo{ $slot-13 } (eine Grafik, kein Text)
+site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FEFCF8{ $slot-4 } (Flächen-Creme) { $slot-5 } 2,40:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4,92:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (4,16:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung (eine Grafik, kein Text)
 
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2.46:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (5.04:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (4.27:1); in Ordnung als das { $slot-12 }Logo{ $slot-13 }
+site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2,46:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (5,04:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (4,27:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung
 
 site.brand.fcf3e4 = #FCF3E4
 
@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = gedreht
 
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = scan-geprüft mit zwei Decodern, kodiert { $slot-1 }{ $slot-2 }{ $slot-3 }. mindestens ~2{ $slot-4 }cm / 0.8{ $slot-5 }in im Druck; halte die Ruhezone ein; färbe nicht um und schneide nicht zu. die kanonische Fassung in Creme ist für cremefarbene oder neutrale Flächen; eine weiße sekundäre Fassung gibt es für reinweiße Flächen.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = scan-geprüft mit zwei Decodern, kodiert { $slot-1 }{ $slot-2 }{ $slot-3 }. mindestens ~2{ $slot-4 }cm / 0,8{ $slot-5 }in im Druck; halte die Ruhezone ein; färbe nicht um und schneide nicht zu. die kanonische Fassung in Creme ist für cremefarbene oder neutrale Flächen; eine weiße sekundäre Fassung gibt es für reinweiße Flächen.
 
 site.brand.secondaryonlyforpurewhitesurfaces = sekundär — nur für reinweiße Flächen
 
@@ -204,7 +204,7 @@ site.brand.thelogosbeams.v2 = die Strahlen des Logos
 
 site.brand.theseassetsarefreetousefor = diese Materialien sind frei verwendbar: für die Presse, zum Schreiben über { $slot-1 }, für Integrationen und um zu zeigen, dass ein Projekt mit { $slot-2 } funktioniert. keine Anmeldung, kein Formular, keine Erlaubnis-E-Mail. nimm, was du brauchst.
 
-site.brand.thesolstonelogoisonerecipeon = das { $slot-1 }-Logo ist ein Rezept auf jeder Fläche: ein Ring in { $slot-2 }#E8913A{ $slot-3 } mit Strahlen in { $slot-4 }#FFCC33{ $slot-5 }. das Logo ist eine Grafik, kein Text, also erreicht die Textkontrast-Regel (WCAG SC 1.4.3) es nicht, und sol-Orange hält auf Creme und Weiß. orangefarbener { $slot-6 }Text{ $slot-7 } ist anders, und auf hell teilt er sich nach der Größe. orangefarbener Text in normaler Größe, Links eingeschlossen, nutzt { $slot-8 }#A15F17{ $slot-9 }, das 4.5:1 auf Weiß, auf Flächen-Creme und auf tile-Creme schafft. Fokusringe und großer Text dürfen Orange-Tinte { $slot-10 }#B06A1A{ $slot-11 } nutzen, die 3:1 schafft. auf dunkel kehrt sich die Regel um, und sol-Orange { $slot-12 }#E8913A{ $slot-13 } ist die Farbe, die 4.5:1 schafft, bei 7.08:1.
+site.brand.thesolstonelogoisonerecipeon = das { $slot-1 }-Logo ist ein Rezept auf jeder Fläche: ein Ring in { $slot-2 }#E8913A{ $slot-3 } mit Strahlen in { $slot-4 }#FFCC33{ $slot-5 }. das Logo ist eine Grafik, kein Text, also erreicht die Textkontrast-Regel (WCAG SC 1.4.3) es nicht, und sol-Orange hält auf Creme und Weiß. orangefarbener { $slot-6 }Text{ $slot-7 } ist anders, und auf hellem Grund teilt er sich nach der Größe. orangefarbener Text in normaler Größe, Links eingeschlossen, nutzt { $slot-8 }#A15F17{ $slot-9 }, das 4,5:1 auf Weiß, auf Flächen-Creme und auf tile-Creme schafft. Fokusringe und großer Text dürfen Orange-Tinte { $slot-10 }#B06A1A{ $slot-11 } nutzen, die 3:1 schafft. auf dunklem Grund kehrt sich die Regel um, und sol-Orange { $slot-12 }#E8913A{ $slot-13 } ist die Farbe, die 4,5:1 schafft, bei 7,08:1.
 
 site.brand.thesolstonelogoisthesunitself.v2 = das { $slot-1 }-Logo ist die Sonne selbst: zehn Strahlen um einen offenen Ring, und nichts ist hineingesetzt. die { $slot-2 }Unternehmens-Wortmarke{ $slot-3 } besteht aus denselben Strahlen und demselben Ring, breiter gezeichnet, damit "pbc" hineinpasst. der Ring von { $slot-4 } bleibt mit Absicht offen: er braucht keinen Kasten und keine Platte dahinter.
 
@@ -220,7 +220,7 @@ site.brand.thesolstonepalettethesolpbcwordmark = die Palette von { $slot-1 }. di
 
 site.brand.thesolsystem = das sol-System
 
-site.brand.thetwocreamsaredistinctfromthe = die zwei Cremes sind von den Logofarben verschieden und nicht untereinander austauschbar. tile-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel sich als Objekt liest; Flächen-Creme ist fast weiß, für Seitenhintergründe. alle vier Gründe, Weiß und Tinte darunter, stehen auf der Seite { $slot-1 }das Markensystem{ $slot-2 }.
+site.brand.thetwocreamsaredistinctfromthe = die zwei Cremetöne sind von den Logofarben verschieden und nicht untereinander austauschbar. tile-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel wie ein Objekt wirkt; Flächen-Creme ist fast weiß, für Seitenhintergründe. alle vier Hintergründe, Weiß und Tinte darunter, stehen auf der Seite { $slot-1 }das Markensystem{ $slot-2 }.
 
 site.brand.thetypefacescomfortaaandinterareopen = die Schriftarten, { $slot-1 }Comfortaa{ $slot-2 } und { $slot-3 }Inter{ $slot-4 }, sind quelloffen und selbst betrieben. diese Seite liefert sie von { $slot-5 }, nicht von einem Schrift-CDN. welche wofür da ist, mit den benannten Textstilen, steht auf der Seite { $slot-6 }das Markensystem{ $slot-7 }.
 
@@ -346,11 +346,11 @@ site.brandlogo.determined = bestimmt
 
 site.brandlogo.e8913a = #E8913A
 
-site.brandlogo.each36basesectoriselevenparts = jeder 36°-Basissektor ist elf Teile Strahl, ein Teil Luft.
+site.brandlogo.each36basesectoriselevenparts = jeder 36°-Basissektor besteht aus elf Teilen Strahl und einem Teil Luft.
 
 site.brandlogo.exactsrgbbytesexacthueanglesno = exakte sRGB-Bytes · exakte Farbtonwinkel · keine abgetastete Farbe
 
-site.brandlogo.exactsvgdownload = exakt { $slot-1 } · herunterladen
+site.brandlogo.exactsvgdownload = exaktes { $slot-1 } · herunterladen
 
 site.brandlogo.ffcc33 = #FFCC33
 
@@ -360,7 +360,7 @@ site.brandlogo.fiveconcentricradiidescribetheselectedsilhouette = fünf konzentr
 
 site.brandlogo.fiveradiusconstructionfield = Konstruktionsfeld aus fünf Radien
 
-site.brandlogo.geometryselected20260815downloadsha256 = Geometrie ausgewählt · 2026-08-15{ $slot-1 }herunterladen { $slot-2 } ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }Präsentation gebaut · 2026-08-17 · ausgewählte Geometrie genau eingebettet
+site.brandlogo.geometryselected20260815downloadsha256 = Geometrie ausgewählt · 2026-08-15{ $slot-1 }{ $slot-2 } des Downloads ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }Präsentation gebaut · 2026-08-17 · ausgewählte Geometrie genau eingebettet
 
 site.brandlogo.goldhue45 = Gold · Farbton 45°
 
@@ -418,9 +418,9 @@ site.brandlogo.n06ring = 06 · Ring
 
 site.brandlogo.n06theringdeterminedclosedformtarget = 06 · der Ring, bestimmt · Ziel in geschlossener Form
 
-site.brandlogo.n07cancellation = 07 · Kürzung
+site.brandlogo.n07cancellation = 07 · Aufhebung
 
-site.brandlogo.n07targetcancellation = 07 · Kürzung gleicher Terme in den Sollwerten
+site.brandlogo.n07targetcancellation = 07 · Aufhebung gleicher Terme in den Sollwerten
 
 site.brandlogo.n08thegoldenskeleton = 08 · das goldene Skelett
 
@@ -602,7 +602,7 @@ site.brandlogo.twochoicesdeterminethethirdquantity = zwei Wahlen bestimmen die d
 
 site.brandlogo.twoneighboringradii = zwei benachbarte Radien
 
-site.brandlogo.visiblebowtarget = sichtbares Bogenziel
+site.brandlogo.visiblebowtarget = Zielwert der sichtbaren Wölbung
 
 site.brandlogo.w512 = w = √5 − 1/2
 
@@ -612,11 +612,11 @@ site.brandmerch.acreamnotebookcoverthelogocomes = ein cremefarbener Notizbuchums
 
 site.brandmerch.acreamnotebookcoverthelogogoes = ein cremefarbener Notizbuchumschlag: das Logo reicht über die Ecke rechts unten hinaus
 
-site.brandmerch.acreamphonecasewiththelogo = eine cremefarbene Handyhülle mit großem Logo auf zehn Uhr, am Rand angeschnitten
+site.brandmerch.acreamphonecasewiththelogo = eine cremefarbene Handyhülle mit dem Logo um 10:00 Uhr, groß und am Rand angeschnitten
 
 site.brandmerch.acreamphonecasewiththesolar = eine Telefonhülle in Creme mit dem Sonneninstrument auf ihrer unteren Hälfte
 
-site.brandmerch.acreampocketcloththelogocomes = ein Einstecktuch in Creme: das Logo kommt oben links herein, das Wort { $slot-1 } unten rechts
+site.brandmerch.acreampocketcloththelogocomes = ein cremefarbenes Tuch im Taschenformat: das Logo kommt oben links herein, das Wort { $slot-1 } unten rechts
 
 site.brandmerch.acreamteethelogocomesin = ein T-Shirt in Creme: das Logo kommt groß über die rechte Schulter der tragenden Person herein
 
@@ -674,7 +674,7 @@ site.brandmerch.howthesolstonebrandsystemgoesonto = wie das { $slot-1 }-Markensy
 
 site.brandmerch.ink = Tinte
 
-site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }Mindeststrichstärken.{ $slot-2 } mindestens 0.5 pt für Sublimationsdruck und 2.4 pt für Siebdruck oder DTF. liegt die Untergrenze des Verfahrens höher, gilt diese.
+site.brandmerch.linefloorsnolinethinnerthan0 = { $slot-1 }Mindeststrichstärken.{ $slot-2 } mindestens 0,5 pt für Sublimationsdruck und 2,4 pt für Siebdruck oder DTF. liegt die Untergrenze des Verfahrens höher, gilt diese.
 
 site.brandmerch.merch = Merch
 
@@ -690,7 +690,7 @@ site.brandmerch.notebooks = Notizbücher
 
 site.brandmerch.oninkstockcreamlinesneedan = { $slot-1 }auf tintenfarbenem Material{ $slot-2 } brauchen cremefarbene Linien eine Grundierung. bitte um einen Probedruck.
 
-site.brandmerch.pocketcream = Tasche, Creme
+site.brandmerch.pocketcream = Taschenformat, Creme
 
 site.brandmerch.print = Druck
 
@@ -710,17 +710,17 @@ site.brandmerch.sunset = Sonnenuntergang
 
 site.brandmerch.thecovercarriesthelogoatsunrise = der Deckel trägt das Logo bei Sonnenaufgang oder Sonnenuntergang. innen können die Vorsatzpapiere oder ein Farbschnitt das Feld in jeder Dosis tragen.
 
-site.brandmerch.thedrawingacrossthefrontstartingaround = die Zeichnung über die Vorderseite, ab etwa 12 in Breite und 3 bis 4 in unter dem Kragen. Tintenlinien auf Creme, Cremelinien auf Tinte.
+site.brandmerch.thedrawingacrossthefrontstartingaround = die Zeichnung über die Vorderseite, als Ausgangsmaß etwa 12 in breit und 3 bis 4 in unter dem Kragen. Tintenlinien auf Creme, Cremelinien auf Tinte.
 
 site.brandmerch.theeveningmugthelogogoesdown = der Abend-Becher: das Logo geht unten rechts hinunter
 
 site.brandmerch.thehangtag = der Anhänger
 
-site.brandmerch.thelogoat1000 = das Logo auf 10:00
+site.brandmerch.thelogoat1000 = das Logo um 10:00 Uhr
 
-site.brandmerch.thelogoatonetimeofday = das Logo zu einer Tageszeit, auf seinem Weg über das Shirt, ab etwa 16 in Breite. am Morgen kommt es über die rechte Schulter der tragenden Person herein. am Abend geht es über den unteren rechten Saum hinunter, wenn du das Shirt ansiehst. es gibt kein Mittags-T-Shirt.
+site.brandmerch.thelogoatonetimeofday = das Logo zu einer Tageszeit, auf seinem Weg über das Shirt, als Ausgangsmaß etwa 16 in breit. am Morgen kommt es über die rechte Schulter der tragenden Person herein. am Abend geht es über den unteren rechten Saum hinunter, wenn du das Shirt ansiehst. es gibt kein Mittags-T-Shirt.
 
-site.brandmerch.thelogocomesinatthetop = das Logo kommt oben links herein oder geht unten rechts hinunter, vom Rand der Tasche beschnitten, ab etwa drei Vierteln der Breite der Tasche. es bleibt von den Gurten weg.
+site.brandmerch.thelogocomesinatthetop = das Logo kommt oben links herein oder geht unten rechts hinunter, vom Rand der Tasche beschnitten, als Ausgangsmaß etwa drei Viertel so breit wie die Tasche. es bleibt von den Gurten weg.
 
 site.brandmerch.themorningandeveningtees = die Morgen- und Abend-T-Shirts
 
@@ -732,11 +732,11 @@ site.brandmerch.thenoonmugthelogohighin = der Mittags-Becher: das Logo hoch in d
 
 site.brandmerch.thephonecase = die Telefonhülle
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = das runde Tuch trägt das Sonneninstrument in Creme auf Tinte. beim Einstecktuch kommt das Logo am Vormittag oben links herein, mit { $slot-1 } unten rechts. die quadratischen Tücher tragen das gestapelte Lockup weit unten rechts, etwa 0.4 in von den Rändern, auf Creme oder auf Tinte.
+site.brandmerch.theroundclothcarriesthesolarinstrument = das runde Tuch trägt das Sonneninstrument in Creme auf Tinte. beim Tuch im Taschenformat kommt das Logo am Vormittag oben links herein, mit { $slot-1 } unten rechts. die quadratischen Tücher tragen das gestapelte Lockup weit unten rechts, etwa 0,4 in von den Rändern, auf Creme oder auf Tinte.
 
 site.brandmerch.thesolarinstrument = das Sonneninstrument
 
-site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }das Sonneninstrument{ $slot-2 } geht von 1.1 mm starken Linien auf einer Platte von 12 × 16 in aus. braucht das Verfahren stärkere Linien, verwende als Ausgangspunkt die Druckstärke von 2 mm und skaliere die ganze Zeichnung passend zum Objekt.
+site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }das Sonneninstrument{ $slot-2 } geht von 1,1 mm starken Linien auf einer Platte von 12 × 16 in aus. braucht das Verfahren stärkere Linien, verwende als Ausgangspunkt die Druckstärke von 2 mm und skaliere die ganze Zeichnung passend zum Objekt.
 
 site.brandmerch.thesolarinstrumenttee = das T-Shirt mit dem Sonneninstrument
 
@@ -744,11 +744,11 @@ site.brandmerch.thestackedlockupontilecreambelow = das gestapelte Lockup auf til
 
 site.brandmerch.thetimesofdaymug = der Tageszeiten-Becher
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }Tonwerte werden voll.{ $slot-2 } eine Haarlinie, gezeichnet als Tinte bei 30 % auf Creme, wird als ein einziges warmes Volltongrau gedruckt: #4C4A46 auf tile-Creme, für Sublimation.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }Rastertöne werden zu Volltönen.{ $slot-2 } eine Haarlinie, angelegt in Tinte mit 30 % auf Creme, wird als ein einziges warmes Volltongrau gedruckt: #4C4A46 auf tile-Creme, für Sublimation.
 
 site.brandmerch.totes = Tragetaschen
 
-site.brandmerch.twooptionsbothrightthesolarinstrument = zwei Möglichkeiten, beide richtig: das Sonneninstrument auf der unteren Hälfte, frei von der Kamera, oder das Logo auf 10:00, groß und vom Rand beschnitten.
+site.brandmerch.twooptionsbothrightthesolarinstrument = zwei Möglichkeiten, beide richtig: das Sonneninstrument auf der unteren Hälfte, frei von der Kamera, oder das Logo um 10:00 Uhr, groß und vom Rand beschnitten.
 
 site.brandscript.copied = kopiert
 
@@ -770,7 +770,7 @@ site.brandstickers.bleed = die Dateien haben keine Beschnittzugabe.
 
 site.brandstickers.bleedbody = die Squircles enden an ihrem eigenen Rand, und die Ruhezone des QR-Codes liegt darin. schneidet der Probedruck in die Ruhezone oder die Spitzen der Strahlen, bitte die Druckerei, den Schnitt nach außen zu versetzen.
 
-site.brandstickers.border = keinen weißen Rand verlangen.
+site.brandstickers.border = ohne weißen Rand bestellen.
 
 site.brandstickers.borderbody = die meisten Druckereien fügen einen hinzu, wenn du nicht randabfallend bestellst. die Hinweise oben erledigen das für dich.
 
@@ -782,7 +782,7 @@ site.brandstickers.brandstory = Aufkleber: jede Aufkleber-Datei, mit einem Hinwe
 
 site.brandstickers.clear = klares Vinyl braucht weiße Tinte.
 
-site.brandstickers.clearbody = ohne eine weiße Schicht darunter drucken Gold und Orange durchsichtig.
+site.brandstickers.clearbody = ohne eine weiße Schicht darunter werden Gold und Orange durchscheinend gedruckt.
 
 site.brandstickers.colors = Farben.
 
@@ -890,7 +890,7 @@ site.brandstickers.qr = der QR-Code öffnet { $slot-1 }.
 
 site.brandstickers.qralt = der { $slot-1 }-QR-Code-Aufkleber, Creme. er öffnet { $slot-2 }
 
-site.brandstickers.qrbody = halte ihn mindestens 0.8 in (2 cm) groß und bewahre seine Ruhezone. seine Augen sind absichtlich in einem dunkleren Orange gehalten, damit Telefone sie lesen können: lass sie so, wie sie sind.
+site.brandstickers.qrbody = halte ihn mindestens 0,8 in (2 cm) groß und bewahre seine Ruhezone. seine Augen sind absichtlich in einem dunkleren Orange gehalten, damit Telefone sie lesen können: lass sie so, wie sie sind.
 
 site.brandstickers.qrline = öffnet { $slot-1 }. die Ruhezone rund um den Code gehört zur Grafik.
 
@@ -898,7 +898,7 @@ site.brandstickers.qrname = QR-Code
 
 site.brandstickers.qrnote = bitte bis zum Rand der Grafik schneiden, randabfallend, ohne zusätzlichen weißen Rand. der Code hat seine eigene Ruhezone innerhalb der Grafik; bitte nicht beschneiden.
 
-site.brandstickers.qrspec = 2 × 2 in · randlos geschnitten · mindestens 0.8 in (2 cm)
+site.brandstickers.qrspec = 2 × 2 in · randlos geschnitten · mindestens 0,8 in (2 cm)
 
 site.brandstickers.qrwhitealt = der { $slot-1 }-QR-Code-Aufkleber auf weißem Grund. er öffnet { $slot-2 }
 
@@ -908,27 +908,27 @@ site.brandstickers.qrwhitename = QR-Code, weiß
 
 site.brandstickers.size = Größe.
 
-site.brandstickers.sizebody = 2 in verteilen wir, und 1 in sowie 3 in funktionieren ebenso. die Dateien für Logo und Lockup sind Vektorgrafiken und skalieren auf jede Größe. App-Symbol und QR-Code haben 2048 px, was 300 dpi bis etwa 6.8 in hält.
+site.brandstickers.sizebody = 2 in verteilen wir, und 1 in sowie 3 in funktionieren ebenso. die Dateien für Logo und Lockup sind Vektorgrafiken und lassen sich auf jede Größe skalieren. App-Symbol und QR-Code haben 2048 px, das reicht für 300 dpi bis etwa 6,8 in.
 
 site.brandstickers.stickersheading = die Aufkleber
 
-site.brandstickers.stickersintro = jede Datei ist für den Druck bemessen, und alle skalieren — bestelle also die Größe, die du möchtest. ob matt oder glänzend, entscheidest du.
+site.brandstickers.stickersintro = jede Datei ist für den Druck bemessen, und alle lassen sich skalieren, bestelle also die Größe, die du möchtest. ob matt oder glänzend, entscheidest du.
 
 site.brandstickers.title = Aufkleber · { $slot-1 }
 
-site.brandstickers.usingheading = diese nutzen
+site.brandstickers.usingheading = zur Verwendung
 
-site.brandsystem.abuiltaccentispartofhow = { $slot-1 }ein gebauter Akzent{ $slot-2 } ist Teil davon, wie das Ding gemacht ist: eine Paspel, ein Rippbündchen, ein Gurtkanal, ein Zwickel, eine Seitenkante. das Logo sitzt nie darauf.
+site.brandsystem.abuiltaccentispartofhow = { $slot-1 }ein eingearbeiteter Akzent{ $slot-2 } ist Teil davon, wie das Ding gemacht ist: eine Paspel, ein Rippbündchen, ein Gurtkanal, ein Zwickel, ein Buchschnitt. das Logo sitzt nie darauf.
 
 site.brandsystem.amemoryyouragentscanworkfrom = ein Gedächtnis, mit dem deine Agenten arbeiten können.
 
 site.brandsystem.anobject = ein Objekt
 
-site.brandsystem.anobjectisagroundonelogo = ein Objekt ist ein Untergrund, ein Logo, höchstens eine Grafik und höchstens ein gebauter Akzent, in höchstens zwei Farben.
+site.brandsystem.anobjectisagroundonelogo = ein Objekt ist ein Untergrund, ein Logo, höchstens eine Grafik und höchstens ein eingearbeiteter Akzent, in höchstens zwei Farben.
 
 site.brandsystem.anobjectusesoneortwocolors = ein Objekt verwendet eine oder zwei Farben, plus seinen Untergrund. das eigene Gold und Orange des Logos sind das Logo, sie zählen also nicht zu den beiden. ein Logo in einer Farbe, Tinte, Ton oder Folie nimmt eine der beiden.
 
-site.brandsystem.asyoulookattheobjectthe = wenn du das Objekt ansiehst, kommt das Logo bei Sonnenaufgang oben links herein und geht bei Sonnenuntergang unten rechts hinunter. es ist groß und vom Rand beschnitten, und es ist das eine Logo des Objekts und seine eine Grafik.
+site.brandsystem.asyoulookattheobjectthe = wenn du das Objekt ansiehst, kommt das Logo bei Sonnenaufgang oben links herein und geht bei Sonnenuntergang unten rechts hinunter. es ist groß und vom Rand beschnitten, und es ist das einzige Logo des Objekts und seine einzige Grafik.
 
 site.brandsystem.atimeofday = eine Tageszeit
 
@@ -952,7 +952,7 @@ site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = alles, womit { $slot-1
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }Dachzeile{ $slot-2 } · Inter Bold, 13 px, orangefarbene Tinte, nach einer kurzen orangefarbenen Linie. kein Zeichenabstand.
 
-site.brandsystem.fromtilecreamforadebossor = aus tile-Creme, für eine Tiefprägung oder eine Textur in Ton. ein Ton zählt als Untergrund.
+site.brandsystem.fromtilecreamforadebossor = aus tile-Creme, für eine Tiefprägung oder eine Textur in der Tonfarbe. ein Ton zählt als Untergrund.
 
 site.brandsystem.grounds = Untergründe
 
@@ -968,7 +968,7 @@ site.brandsystem.inks = Tinten
 
 site.brandsystem.insidefulldose = innen: volle Dosis
 
-site.brandsystem.inthelogoandthefieldangles = im Logo und im Feld sind die Winkel 36° oder die Hälften davon, 18°, 9° und 4.5°, jede gerade Linie läuft auf einer von fünf Richtungen, 18°, 54°, 90°, 126° oder 162°, und nichts liegt bei 30°, 45° oder 60°.
+site.brandsystem.inthelogoandthefieldangles = im Logo und im Feld sind die Winkel 36° oder die Hälften davon, 18°, 9° und 4,5°, jede gerade Linie läuft in einer von fünf Richtungen, 18°, 54°, 90°, 126° oder 162°, und nichts liegt bei 30°, 45° oder 60°.
 
 site.brandsystem.kind = Art
 
@@ -988,13 +988,13 @@ site.brandsystem.morningthelogocomesinatthe = Morgen: das Logo kommt oben links 
 
 site.brandsystem.numbers = Zahlen
 
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }auf einem Objekt,{ $slot-2 } enden die Linien etwa 3 mm hinter den Spitzen, ein Startpunkt, den du am echten Ding anpasst. aus einem Muster wird nichts ausgestanzt, um Platz zu machen.
+site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }auf einem Objekt{ $slot-2 } enden die Linien etwa 3 mm hinter den Spitzen, ein Startpunkt, den du am echten Ding anpasst. aus einem Muster wird nichts ausgestanzt, um Platz zu machen.
 
 site.brandsystem.onanobjectthesolarinstrumentclose = auf einem Objekt: das Sonneninstrument aus der Nähe, mit Linien, die knapp hinter den Spitzen des Logos enden
 
 site.brandsystem.onanobjectthewordcomesfrom = auf einem Objekt kommt das Wort aus einem der beiden Lockups, als Konturen, nie in einer Schrift getippt. es ist immer kleingeschrieben, nie mit einem Slogan oder einer zweiten Schrift. welches Lockup wohin kommt, und die Dateien stehen auf { $slot-1 }der Markenseite{ $slot-2 }.
 
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }auf einem Bildschirm,{ $slot-2 } halte einen Ringradius hinter den Spitzen des Logos frei. innen liegt nur Untergrund.
+site.brandsystem.onascreenkeeponeringradius = { $slot-1 }auf einem Bildschirm{ $slot-2 } halte einen Ringradius hinter den Spitzen des Logos frei. innen liegt nur Untergrund.
 
 site.brandsystem.onascreenthelogocrossesthe = auf einem Bildschirm wandert das Logo den ganzen Tag über den Bildschirm. das ist { $slot-1 }der dayground{ $slot-2 }. ein gedrucktes oder gefertigtes Objekt wählt einen Moment davon.
 
@@ -1012,9 +1012,9 @@ site.brandsystem.physicalthingsstartonalightground = physische Dinge beginnen au
 
 site.brandsystem.retiredandnotusedonanythingnew = ausgemustert, und auf nichts Neuem verwendet: das Gitter, die Kacheln, die Rosette, der Fächer, konzentrische Ringe und jeder Ausschnitt.
 
-site.brandsystem.seehowagentsreadit = sieh, wie Agenten es lesen
+site.brandsystem.seehowagentsreadit = sehen, wie Agenten es lesen
 
-site.brandsystem.sixdatepathsfromthelongestday = sechs Datumsbahnen, vom längsten Tag zum kürzesten, kreuzen die Stunden von 6:00 bis 18:00. Bögen markieren 20°, 40° und 60° über dem Horizont, und Teilstriche laufen alle 10° darum. die Linien enden knapp hinter den Spitzen des Logos. es folgt dem wirklichen Himmel, nicht den fünf Richtungen.
+site.brandsystem.sixdatepathsfromthelongestday = sechs Datumsbahnen, vom längsten Tag zum kürzesten, kreuzen die Stunden von 6:00 bis 18:00. Bögen markieren 20°, 40° und 60° über dem Horizont, und Teilstriche laufen alle 10° darum. die Linien enden knapp hinter den Spitzen des Logos. die Zeichnung folgt dem wirklichen Himmel, nicht den fünf Richtungen.
 
 site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol-Gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol-Orange #E8913A
 
@@ -1062,7 +1062,7 @@ site.brandsystem.thesolstoneapptakesinwhatyou = die { $slot-1 }-App nimmt entgeg
 
 site.brandsystem.thesolstonebrandsystemthenumbersthe = das { $slot-1 }-Markensystem: die Zahlen, die Farben und Untergründe, eine Linie, das Sonneninstrument, das Feld, das Logo zu einer Tageszeit, das Wort und die Schrift. diese Seite lädt nichts von fremden Servern.
 
-site.brandsystem.thesystemisbuiltfromsevenradii = das System ist aus sieben Radien und einem Winkel gebaut. die ersten fünf sind die eigenen des Logos: 5.632, 6.5, 7.368, 9.118 und 13.5, in Einheiten, in denen die Strahlen 13.5 erreichen. zwei weitere tragen es auf den Maßstab von Seite und Produkt: 13.5 × φ und 13.5 × φ².
+site.brandsystem.thesystemisbuiltfromsevenradii = das System ist aus sieben Radien und einem Winkel gebaut. die ersten fünf sind die eigenen des Logos: 5,632; 6,5; 7,368; 9,118 und 13,5, in Einheiten, in denen die Strahlen 13,5 erreichen. zwei weitere tragen es auf den Maßstab von Seite und Produkt: 13,5 × φ und 13,5 × φ².
 
 site.brandsystem.theword = das Wort
 
@@ -1122,7 +1122,7 @@ site.chrome.services = Dienste
 
 site.chrome.setupsteps = Schritte der Ersteinrichtung
 
-site.chrome.signedbysolpbcnotarizedbyapple = signiert von { $slot-1 }, von Apple notarisiert.
+site.chrome.signedbysolpbcnotarizedbyapple = signiert von { $slot-1 }, von Apple beglaubigt.
 
 site.chrome.skiptocontent = zum Inhalt springen
 
@@ -1188,7 +1188,7 @@ site.daygroundplayground.night = Nacht
 
 site.daygroundplayground.rightnowbyyourclockclocktextm = jetzt gerade, nach deiner Uhr: { $slot-1 }, Nacht. das Logo ist außer Sicht bis zur Morgendämmerung um { $slot-2 }.
 
-site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = jetzt gerade, nach deiner Uhr: { $slot-1 }, { $slot-2 }. das Logo hat { $slot-3 }% seines Weges zurückgelegt.
+site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = jetzt gerade, nach deiner Uhr: { $slot-1 }, { $slot-2 }. das Logo hat { $slot-3 } % seines Weges zurückgelegt.
 
 site.daygroundspec.abandthatwouldsitonthe = **ein Band, das auf dem nackten Untergrund liegen würde,** bekommt ein deckendes Panel in der eigenen Farbe.
 
@@ -1198,17 +1198,17 @@ site.daygroundspec.abrowserunderprefersreducedmotionthe = | **ein Browser unter 
 
 site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = ein verborgenes Browser-Dokument führt keinen Timer, kein Animation-Frame und keine Canvas-Arbeit aus und zeigt bei der Rückkehr die aktuelle Minute.
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** die App fürs Telefon zeichnet den dayground derzeit nicht. die App für Uhren mit { $slot-2 } zeichnet ihn auf Schwarz. solange der Bildschirm bedienbar ist, zeichnet sie das Logo bei 0.20, beide Lichteffekte, die Sterne, die zehn Spitzen und das Polarlicht. der Meteorschauer erscheint als Langzeitbelichtung. im Ambient-Modus zeigt sie stattdessen die Uhrzeit und ein kleines graues Logo. in Compose zeichnet ein { $slot-3 } mit { $slot-4 } den { $slot-5 } des Logos. dazu kommen ein { $slot-6 } und ein { $slot-7 } im Minutentakt. das Erscheinungsbild kommt aus { $slot-8 } oder aus der Einstellung der App für hell, dunkel oder System. die Uhrzeit schaltet es nie abrupt um. für die Position gilt wie oben: der dayground ruft { $slot-9 } und { $slot-10 } unabhängig von der Berechtigung nicht auf. die Zeitzone kommt aus { $slot-11 }.
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** die App fürs Telefon zeichnet den dayground derzeit nicht. die App für Uhren mit { $slot-2 } zeichnet ihn auf Schwarz. solange der Bildschirm bedienbar ist, zeichnet sie das Logo bei 0,20, beide Lichteffekte, die Sterne, die zehn Spitzen und das Polarlicht. der Meteorschauer erscheint als Langzeitbelichtung. im Ambient-Modus zeigt sie stattdessen die Uhrzeit und ein kleines graues Logo. in Compose zeichnet ein { $slot-3 } mit { $slot-4 } den { $slot-5 } des Logos. dazu kommen ein { $slot-6 } und ein { $slot-7 } im Minutentakt. das Erscheinungsbild kommt aus { $slot-8 } oder aus der Einstellung der App für hell, dunkel oder System. die Uhrzeit schaltet es nie abrupt um. für die Position gilt wie oben: der dayground ruft { $slot-9 } und { $slot-10 } unabhängig von der Berechtigung nicht auf. die Zeitzone kommt aus { $slot-11 }.
 
 site.daygroundspec.aniossheetdoesnotpausethe = **ein iOS-Sheet hält den Himmel nicht an.** ein Sheet kann halbhoch sein. auch weitere Ansichten im Navigationsstapel teilen sich denselben Himmel. deshalb läuft die gemeinsame Uhr weiter, bis die Plattform meldet, dass ein Sheet den Himmel vollständig verdeckt. das ist eine bekannte Einschränkung: es gibt keine Garantie, dass die Arbeit auf verdeckten Flächen stoppt.
 
-site.daygroundspec.anyplatformloadmarksvgviewbox2 = **jede Plattform.** lade { $slot-1 } (viewBox { $slot-2 }, Spitzenradius 13.5 um den Mittelpunkt { $slot-3 }). skaliere die Grafik mit { $slot-4 }, verschiebe ihren Mittelpunkt nach P(t) und beschneide sie auf die Fläche. die Deckkraft beträgt α. der Untergrund kommt aus § 6, die Lichteffekte aus § 7 und die Zeiten aus §§ 4 und 5. alles in §§ 3 bis 7 ist eine reine Funktion von { $slot-5 }, nämlich { $slot-6 } in { $slot-7 }. schreibe diese Funktion einmal und prüfe sie mit { $slot-8 }. **lies das Erscheinungsbild aus dem System aus und stelle es nie selbst ein.** der Nachthimmel funktioniert genauso: { $slot-9 } verwendet diese Frame-Daten und braucht nur für die Schweife zusätzlich Sekundenbruchteile (§ 10).
+site.daygroundspec.anyplatformloadmarksvgviewbox2 = **jede Plattform.** lade { $slot-1 } (viewBox { $slot-2 }, Spitzenradius 13,5 um den Mittelpunkt { $slot-3 }). skaliere die Grafik mit { $slot-4 }, verschiebe ihren Mittelpunkt nach P(t) und beschneide sie auf die Fläche. die Deckkraft beträgt α. der Untergrund kommt aus § 6, die Lichteffekte aus § 7 und die Zeiten aus §§ 4 und 5. alles in §§ 3 bis 7 ist eine reine Funktion von { $slot-5 }, nämlich { $slot-6 } in { $slot-7 }. schreibe diese Funktion einmal und prüfe sie mit { $slot-8 }. **lies das Erscheinungsbild aus dem System aus und stelle es nie selbst ein.** der Nachthimmel funktioniert genauso: { $slot-9 } verwendet diese Frame-Daten und braucht nur für die Schweife zusätzlich Sekundenbruchteile (§ 10).
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **eine Position, die die Oberfläche schon zur Hand hat,** aus eigenen Gründen. die eigenen Sonnenzeiten einer Plattform zählen als diese Sprosse, wo sie sie hat und nichts verlangt. der dayground erwirbt nie eine Position: keine Berechtigungsfrage und kein Aufruf der Positions-API der Plattform in irgendeinem Autorisierungszustand. eine schon erteilte Berechtigung ändert nichts, weil der Aufruf immer noch eine Ortsabfrage ist, wenn der dayground ihn auslöst.
+site.daygroundspec.apositionthesurfacealreadyhasin = **eine Position, die die Oberfläche schon zur Hand hat,** aus eigenen Gründen. die eigenen Sonnenzeiten einer Plattform zählen als diese Sprosse, wo sie sie hat und nichts verlangt. der dayground beschafft sich nie eine Position: keine Berechtigungsabfrage und kein Aufruf der Positions-API der Plattform in irgendeinem Autorisierungszustand. eine schon erteilte Berechtigung ändert nichts, weil der Aufruf immer noch eine Ortsabfrage ist, wenn der dayground ihn auslöst.
 
 site.daygroundspec.appearancedaynightduskthewindowthe = | Erscheinungsbild | Tag | Nacht (Abenddämmerung → das Fenster, das Fenster → Morgendämmerung) | echtes Dunkel | Text darauf |
 
-site.daygroundspec.appearancetheownerssystemappearancenever = | **Erscheinungsbild** | **das Erscheinungsbild deines Systems**, nie die Uhrzeit, und keine eigene Einstellung | deine Einstellung ist die Einstellung |
+site.daygroundspec.appearancetheownerssystemappearancenever = | **Erscheinungsbild** | **das System-Erscheinungsbild der Person, der das Journal gehört**, nie die Uhrzeit, und keine eigene Einstellung | die Einstellung dieser Person ist die Einstellung |
 
 site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = bei einem Sonnenuntergang nach Mitternacht Ortszeit (Reykjavík, 21. Juni) bleibt die Darstellung bis dahin beim Tag und zeigt danach den Abend. das Leuchten springt nie zur Ecke der Morgendämmerung. bei einer Nacht unter fünf Stunden verlaufen Aus- und Einblenden fließend, ohne Sprung von einer Minute zur nächsten.
 
@@ -1216,9 +1216,9 @@ site.daygroundspec.asurfacewhoseowngroundisanother = **eine Oberfläche, deren e
 
 site.daygroundspec.at0800thetopleftquarter = um 08:00 zeigt sich das Viertel oben links des Logos; um 12:53 liegt sein Körper quer über der Oberseite, der Mittelpunkt gerade noch innerhalb der rechten Kante; um 17:30 ist es das Viertel unten rechts.
 
-site.daygroundspec.atnightthelogoisntdrawn = nachts wird das Logo nicht gezeichnet, also nimmt der Himmel seinen Platz als die eine Grafik ein. eine Oberfläche hat weiter einen Tag: der Himmel kommt heraus, während das Logo geht, und sie teilen den Bildschirm nur in der Dämmerung.
+site.daygroundspec.atnightthelogoisntdrawn = nachts wird das Logo nicht gezeichnet, also nimmt der Himmel seinen Platz als die einzige Grafik ein. eine Oberfläche hat weiterhin nur einen Tag: der Himmel kommt heraus, während das Logo geht, und sie teilen den Bildschirm nur in der Dämmerung.
 
-site.daygroundspec.atranslucentpanelovertheskyis = **ein durchscheinendes Panel über dem Himmel hat mindestens 95 % seiner hellen Farbe.** bei 90 % Creme misst orangener Text { $slot-1 } auf dem Panel über dem hellen echten Dunkel 4.42:1; bei 95 % 4.67:1.
+site.daygroundspec.atranslucentpanelovertheskyis = **ein durchscheinendes Panel über dem Himmel hat mindestens 95 % seiner hellen Farbe.** bei 90 % Creme misst orangener Text { $slot-1 } auf dem Panel über dem hellen echten Dunkel 4,42:1; bei 95 % 4,67:1.
 
 site.daygroundspec.att0andt1no = bei { $slot-1 } und { $slot-2 } ist kein Teil des Logos sichtbar (die Spitze berührt die Ecke genau).
 
@@ -1230,13 +1230,13 @@ site.daygroundspec.awebviewonwindowshasno = **eine Webansicht auf { $slot-1 }** 
 
 site.daygroundspec.bowdirectiontowardthetopofthe = | **Wölbungsrichtung** | zur **Oberkante** des Frames | damit das Logo am Mittag am höchsten ist |
 
-site.daygroundspec.bowsagittachord007919tan36 = | **Wölbung** (Stich ÷ Sehne) | **0.07919** | { $slot-1 } |
+site.daygroundspec.bowsagittachord007919tan36 = | **Wölbung** (Stich ÷ Sehne) | **0,07919** | { $slot-1 } |
 
 site.daygroundspec.brightnesscurveriseholdsetsineease = | **Helligkeitskurve** | **Anstieg · Halten · Abstieg**: Sinus-Ease-in über die ersten 22 % des Pfads, voll durch die Mitte, Sinus-Ease-out über die letzten 22 % | |
 
-site.daygroundspec.buildingsomethingforanownerfromtheir = du baust für jemanden etwas aus dem Journal? nimm den dayground mit. alles, was du brauchst, steht in diesen Dateien.
+site.daygroundspec.buildingsomethingforanownerfromtheir = du baust für jemanden etwas aus dessen Journal? nimm den dayground mit. alles, was du brauchst, steht in diesen Dateien.
 
-site.daygroundspec.cliptothesurfacenothingofthe = **beschneiden** auf die Oberfläche. nichts vom Logo zeichnet außerhalb des Frames.
+site.daygroundspec.cliptothesurfacenothingofthe = **beschneide** auf die Oberfläche. nichts vom Logo wird außerhalb des Frames gezeichnet.
 
 site.daygroundspec.colorbeamgoldffcc33everystarboth = | **Farbe** | Strahlen-Gold { $slot-1 }, jeder Stern, beide Erscheinungsbilder. kein Funkeln: ein Stern ändert nie die Helligkeit. |
 
@@ -1248,13 +1248,13 @@ site.daygroundspec.coloroutsidesolstonesbrandcolorsthe = | **Farbe außerhalb de
 
 site.daygroundspec.coloroutsidesolstonesbrandcolorsthex1cfe3ef6 = **Farbe außerhalb der Markenfarben von { $slot-1 }.** das Grün und das Violett der Aurora sind die einzigen Farben im dayground außerhalb der Markenfarben von { $slot-2 }. sie bleiben in der Aurora, im echten Dunkel: keine Palette, und nie eine UI-, Text- oder Markenfarbe.
 
-site.daygroundspec.contentfollowstheownersappearanceevery = | **Inhalt** | folgt deinem Erscheinungsbild; jeder Untergrund sitzt auf der Seite seines eigenen Erscheinungsbilds von OKLab L 0.5, also kippt Inhalt nie | |
+site.daygroundspec.contentfollowstheownersappearanceevery = | **Inhalt** | folgt dem Erscheinungsbild der Person, der das Journal gehört; jeder Untergrund sitzt auf der Seite seines eigenen Erscheinungsbilds von OKLab L 0,5, also kippt Inhalt nie | |
 
-site.daygroundspec.contentneverflipseverylightgroundsits = **Inhalt kippt nie:** jeder helle Untergrund liegt über OKLab L 0.5 und jeder dunkle Untergrund darunter. das warme Dunkel { $slot-1 } ist der Farbton der orangenen Tinte bei der Helligkeit der Tinte, sodass das Dunkel warm ist, kein Grau. die helle Nacht ist der eigene Ton der Marke.
+site.daygroundspec.contentneverflipseverylightgroundsits = **Inhalt kippt nie:** jeder helle Untergrund liegt über OKLab L 0,5 und jeder dunkle Untergrund darunter. das warme Dunkel { $slot-1 } ist der Farbton der orangenen Tinte bei der Helligkeit der Tinte, sodass das Dunkel warm ist, kein Grau. die helle Nacht ist der eigene Ton der Marke.
 
 site.daygroundspec.copythesefilesintowhatyoubuild = kopiere diese Dateien in das, was du baust. setz von dort keinen Link auf sie. ein Link würde die Anfragen der Person an unseren Server schicken, und der dayground braucht nie ein Netzwerk.
 
-site.daygroundspec.dark392e26creammixed080toward = | **dunkel** | **{ $slot-1 }**: Creme 0.80 zu Tinte hin gemischt, dann 0.45 zum warmen Dunkel { $slot-2 } · L 0.31 | **{ $slot-3 }**: Creme 0.90 zu Tinte hin gemischt, dann 0.45 zum warmen Dunkel · L 0.27 | **{ $slot-4 }**: 0.955, dann 0.45 · L 0.25 | tile-Creme ≥ 12.0:1 |
+site.daygroundspec.dark392e26creammixed080toward = | **dunkel** | **{ $slot-1 }**: Creme 0,80 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel { $slot-2 } · L 0,31 | **{ $slot-3 }**: Creme 0,90 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel · L 0,27 | **{ $slot-4 }**: 0,955, dann 0,45 · L 0,25 | tile-Creme ≥ 12,0:1 |
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **Morgendämmerung und Abenddämmerung** | Morgendämmerung = Sonnenaufgang − 30 min · Abenddämmerung = Sonnenuntergang + 30 min | |
 
@@ -1262,7 +1262,7 @@ site.daygroundspec.dawnduskw1envtfull = **Morgendämmerung → Abenddämmerung:*
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }, { $slot-2 }, { $slot-3 }.
 
-site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } tut das alles. { $slot-2 } zeichnet den dayground hinter eine Seite mit transparentem Hintergrund und hält ihn auf der Minute; { $slot-3 } gibt die Zahlen eines Frames für einen eigenen Renderer zurück; { $slot-4 } gibt Sonnenaufgang und Sonnenuntergang aus der Zeitzone des Geräts zurück; { $slot-5 } malt die Nacht auf ein Canvas.
+site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } tut das alles. { $slot-2 } zeichnet den dayground hinter eine Seite mit transparentem Hintergrund und hält ihn im Minutentakt; { $slot-3 } gibt die Zahlen eines Frames für einen eigenen Renderer zurück; { $slot-4 } gibt Sonnenaufgang und Sonnenuntergang aus der Zeitzone des Geräts zurück; { $slot-5 } malt die Nacht auf ein Canvas.
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } die Engine, ohne Abhängigkeiten
 
@@ -1274,13 +1274,13 @@ site.daygroundspec.denver20260919linedenver19 = Denver, 2026-09-19 ({ $slot-1 })
 
 site.daygroundspec.denver20260923linedenver23on = Denver, 2026-09-23 ({ $slot-1 }), auf dem Telefon (393 × 852):
 
-site.daygroundspec.duskthewindowxmduskfrom = **Abenddämmerung → das Fenster:** { $slot-1 }, { $slot-2 }. es hält durch den frühen Abend und gleitet an der Kante des Fensters auf 0.
+site.daygroundspec.duskthewindowxmduskfrom = **Abenddämmerung → das Fenster:** { $slot-1 }, { $slot-2 }. der Wert hält durch den frühen Abend und läuft zur Kante des Fensters hin sanft auf 0 aus.
 
 site.daygroundspec.elementtherule = | Element | die Regel |
 
 site.daygroundspec.endsdawnatthetopleftcorner = | **Enden** | Morgendämmerung an der Ecke **oben links**, Abenddämmerung an der Ecke **unten rechts** | |
 
-site.daygroundspec.everylabelonthelightnightclears = jede Beschriftung auf der hellen Nacht schafft 4.5:1 auf { $slot-1 }, erhöhter Kontrast und die größten Textgrößen eingeschlossen; ein durchscheinendes Panel über dem Himmel hat mindestens 95 % seiner hellen Farbe (§ 9b).
+site.daygroundspec.everylabelonthelightnightclears = jede Beschriftung auf der hellen Nacht schafft 4,5:1 auf { $slot-1 }, erhöhter Kontrast und die größten Textgrößen eingeschlossen; ein durchscheinendes Panel über dem Himmel hat mindestens 95 % seiner hellen Farbe (§ 9b).
 
 site.daygroundspec.everynumberandeveryformulainthe = jede Zahl und jede Formel, in der Reihenfolge, in der du sie zum Bauen brauchst. die durchgerechneten Zahlen hat { $slot-1 } berechnet, und dieselben Zahlen stehen in { $slot-2 }.
 
@@ -1288,21 +1288,21 @@ site.daygroundspec.everythingsolarstaysonthewholeminute = **alle Elemente des So
 
 site.daygroundspec.flooropacity0 = | **Mindest-Deckkraft** | **0** | |
 
-site.daygroundspec.fromdusktodawntheskycomes = von der Abenddämmerung bis zur Morgendämmerung kommt der Himmel heraus: goldene Sterne, die sich drehen, wie die Sonne es täte, zehn davon dort, wo die Strahlenspitzen des Logos am Mittag standen, ein kurzer Schauer zur solaren Mitternacht und Polarlicht in den dunkelsten Stunden. das Logo wird nachts nicht gezeichnet, also ist der Himmel dann die eine Grafik.
+site.daygroundspec.fromdusktodawntheskycomes = von der Abenddämmerung bis zur Morgendämmerung kommt der Himmel heraus: goldene Sterne, die sich drehen, wie die Sonne es täte, zehn davon dort, wo die Strahlenspitzen des Logos am Mittag standen, ein kurzer Meteorschauer zur solaren Mitternacht und Polarlicht in den dunkelsten Stunden. das Logo wird nachts nicht gezeichnet, also ist der Himmel dann die einzige Grafik.
 
-site.daygroundspec.glowgradientradialalphaaat0 = | **Leuchtverlauf** | radial: Alpha a bei 0 %, 0.45 a bei 38 %, 0 bei 100 % des Radius | |
+site.daygroundspec.glowgradientradialalphaaat0 = | **Leuchtverlauf** | radial: Alpha a bei 0 %, 0,45 a bei 38 %, 0 bei 100 % des Radius | |
 
 site.daygroundspec.groundcrossfadedaynightlinearover = | **Überblendung des Untergrunds** | Tag → Nacht linear über jede Dämmerung (1 → 0 von der Morgendämmerung zum Sonnenaufgang, 0 → 1 vom Sonnenuntergang zur Abenddämmerung); Nacht → echtes Dunkel mit { $slot-1 } (§ 4) | |
 
 site.daygroundspec.groundslightdayfefcf8nightaea393true = | **Untergründe** | **hell:** Tag { $slot-1 } · Nacht { $slot-2 } · echtes Dunkel { $slot-3 } · **dunkel:** Tag { $slot-4 } · Nacht { $slot-5 } · echtes Dunkel { $slot-6 } (§ 6) | |
 
-site.daygroundspec.halobydaypeakalpha022 = | **Halo am Tag** | höchstes Alpha **0.22** × die Helligkeitskurve | |
+site.daygroundspec.halobydaypeakalpha022 = | **Halo am Tag** | höchstes Alpha **0,22** × die Helligkeitskurve | |
 
 site.daygroundspec.halocolorgoldffcc33 = | **Halofarbe** | Gold { $slot-1 } | |
 
 site.daygroundspec.haloradiusrrthesuns = | **Haloradius** | **φ × R** (R = der Spitzenradius der Sonne) | eine Sprosse höher auf der φ-Leiter |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **verborgene Arbeit stoppt.** ein verborgenes Browser-Dokument oder ein aus der Ansicht gescrollter Himmel führt keinen Timer, kein Animation-Frame und keine Canvas-Arbeit aus, das Minutenintervall des Hosts eingeschlossen. bei der Rückkehr liest es die aktuelle Zeit ab. native Zeichner folgen der Sichtbarkeit der Szene und der eigenen Sichtbarkeit des Zeichners (auf dem Mac Fensterverdeckung und Minimieren, nicht der Tastaturfokus; auf dem Telefon und auf { $slot-1 } der Hintergrundzustand; das inaktive Always-On der Uhr zählt als sichtbar, ihr Hintergrund nicht) und den Signalen des Systems für reduzierte Bewegung und Energiesparmodus.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **verborgene Arbeit stoppt.** ein verborgenes Browser-Dokument oder ein aus der Ansicht gescrollter Himmel führt keinen Timer, kein Animation-Frame und keine Canvas-Arbeit aus, das Minutenintervall des Hosts eingeschlossen. bei der Rückkehr wird die aktuelle Zeit abgelesen. native Renderer folgen der Sichtbarkeit der Szene und der eigenen Sichtbarkeit des Renderers (auf dem Mac Fensterverdeckung und Minimieren, nicht der Tastaturfokus; auf dem Telefon und auf { $slot-1 } der Hintergrundzustand; das inaktive Always-On der Uhr zählt als sichtbar, ihr Hintergrund nicht) und den Signalen des Systems für reduzierte Bewegung und Energiesparmodus.
 
 site.daygroundspec.insidethetruedarkwindownoglow = im Fenster des echten Dunkels wird kein Leuchten gezeichnet, und der Untergrund ist der Untergrund des echten Dunkels.
 
@@ -1312,23 +1312,23 @@ site.daygroundspec.inthelongexposureatrailappears = in der Langzeitbelichtung er
 
 site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **iOS, iPadOS und watchOS (SwiftUI).** ein { $slot-1 }, das einen { $slot-2 } oder einen { $slot-3 } treibt, gebaut aus der Geometrie des Logos (liefere die Pfaddaten mit, nicht ein gerastertes { $slot-4 }). der Beschnitt ist der Container. mische Untergründe in OKLab im Code mit der Formel, nicht mit { $slot-5 }, das in sRGB mischt. lies { $slot-6 }, ohne { $slot-7 } für den dayground. Position: Sprosse 1 oder nichts, ohne Abfrage oder Lesen über { $slot-8 } für den dayground in irgendeinem Autorisierungszustand; die Zone kommt aus { $slot-9 } (§ 5, Sprosse 2). die Sonnenaufgangsgleichung ist etwa 40 Zeilen Swift.
 
-site.daygroundspec.itdoesthisinwhicheverappearancethe = das tut es in dem Erscheinungsbild, das du gewählt hast. die Nacht im hellen Erscheinungsbild ist Papier im Lampenlicht, das Licht noch in der Ecke. der Tag im dunklen Erscheinungsbild ist ein angehobenes warmes Dunkel mit dem Logo darüber. nur ein paar Stunden um die Mitte der Nacht sind wirklich dunkel.
+site.daygroundspec.itdoesthisinwhicheverappearancethe = das tut er in dem Erscheinungsbild, das die Person gewählt hat, der das Journal gehört. die Nacht im hellen Erscheinungsbild ist Papier im Lampenlicht, das Licht noch in der Ecke. der Tag im dunklen Erscheinungsbild ist ein angehobenes warmes Dunkel mit dem Logo darüber. nur ein paar Stunden um die Mitte der Nacht sind wirklich dunkel.
 
 site.daygroundspec.itgoesoutinsidethetruedark = **es erlischt** im Zeitfenster des echten Dunkels ({ $slot-1 }). die Nacht erreicht ihren dunkelsten Punkt und bleibt dort ein paar Stunden.
 
-site.daygroundspec.legibilityisfixedinthecontainerand = die Lesbarkeit sitzt fest im Container und in der Beschriftung, nie dadurch, dass die Nacht aufgehellt wird.
+site.daygroundspec.legibilityisfixedinthecontainerand = die Lesbarkeit wird im Container und in der Beschriftung gelöst, nie dadurch, dass die Nacht aufgehellt wird.
 
 site.daygroundspec.letmbelocalminutessincemidnight = sei **m** die örtlichen Minuten seit Mitternacht, **rise** und **set** Sonnenaufgang und Sonnenuntergang auf derselben Uhr, und **tw = 30**.
 
-site.daygroundspec.levelsradii1751381 = | **Stufen** | Radien 1.75 · 1.38 · 1.08 · 0.85 px (× φ^−½ je Schritt); dunkle Alphas 0.92 · 0.64 · 0.45 · 0.31 (× φ^−¾ je Schritt). Stufe *n* blendet ein, während { $slot-1 } 0.18 · 0.38 · 0.58 · 0.74 kreuzt (smoothstep über 0.2): die hellsten zur Abenddämmerung, alle im echten Dunkel. jeder Stern wird um { $slot-2 } gedimmt, sodass Sterne nahe der beleuchteten Ecke verblassen. |
+site.daygroundspec.levelsradii1751381 = | **Stufen** | Radien 1,75 · 1,38 · 1,08 · 0,85 px (× φ^−½ je Schritt); dunkle Alphas 0,92 · 0,64 · 0,45 · 0,31 (× φ^−¾ je Schritt). Stufe *n* blendet ein, während { $slot-1 } 0,18 · 0,38 · 0,58 · 0,74 kreuzt (smoothstep über 0,2): die hellsten zur Abenddämmerung, alle im echten Dunkel. jeder Stern wird um { $slot-2 } gedimmt, sodass Sterne nahe der beleuchteten Ecke verblassen. |
 
-site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **hell** | Oberflächen-Creme { $slot-1 } | **{ $slot-2 }**: Creme 0.70 zu Ton { $slot-3 } hin gemischt, dann 0.30 zu { $slot-4 } hin (OKLab) · L 0.72 | **{ $slot-5 }**: Ton { $slot-6 } 0.45 zu { $slot-7 } hin gemischt · L 0.61 | Tinte 7.0:1 in der Nacht, **4.4985:1** im echten Dunkel (§ 9) |
+site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **hell** | Flächen-Creme { $slot-1 } | **{ $slot-2 }**: Creme 0,70 zu Ton { $slot-3 } hin gemischt, dann 0,30 zu { $slot-4 } hin (OKLab) · L 0,72 | **{ $slot-5 }**: Ton { $slot-6 } 0,45 zu { $slot-7 } hin gemischt · L 0,61 | Tinte 7,0:1 in der Nacht, **4,4985:1** im echten Dunkel (§ 9) |
 
-site.daygroundspec.macthesameswiftrendererasthe = **Mac.** derselbe Swift-Renderer wie das Telefon, hinter den Bildschirmen der Ersteinrichtung. die Sichtbarkeit folgt der Fensterverdeckung und dem Minimieren, nicht dem Tastaturfokus.
+site.daygroundspec.macthesameswiftrendererasthe = **Mac.** derselbe Swift-Renderer wie auf dem Telefon, hinter den Bildschirmen der Ersteinrichtung. die Sichtbarkeit folgt der Fensterverdeckung und dem Minimieren, nicht dem Tastaturfokus.
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } das Logo
 
-site.daygroundspec.motionfollows10aoneverysurfaceno = **die Bewegung folgt § 10a auf jeder Oberfläche:** kein Schweif bewegt sich in einem Browser, bei reduzierter Bewegung oder Energiesparmodus oder bei der Uhr mit Handgelenk unten. volle Bewegung animiert nur, solange ein Schweif fällt, mit höchstens 60 fps. die Aurora schreitet höchstens einmal pro Minute und hält bei reduzierter Bewegung und Energiesparmodus eine Form, außer bei der Uhr mit Handgelenk unten, wo sie einmal pro Minute schreitet.
+site.daygroundspec.motionfollows10aoneverysurfaceno = **die Bewegung folgt § 10a auf jeder Oberfläche:** kein Schweif bewegt sich in einem Browser, bei reduzierter Bewegung oder Energiesparmodus oder bei der Uhr mit Handgelenk unten. bei voller Bewegung wird nur animiert, solange ein Schweif fällt, mit höchstens 60 fps. die Aurora rückt höchstens einmal pro Minute weiter und hält bei reduzierter Bewegung und Energiesparmodus eine Form, außer bei der Uhr mit Handgelenk unten, wo sie einmal pro Minute weiterrückt.
 
 site.daygroundspec.motiontheminutetickwithoneexception = | **Bewegung** | der Minutentakt, mit einer Ausnahme: die Schweife des Schauers, animiert nur in den Apps von { $slot-1 } auf Apple-Geräten bei voller Bewegung (§ 10) | |
 
@@ -1366,7 +1366,7 @@ site.daygroundspec.n9btextoverthelightnight = 9b · Text über der hellen Nacht
 
 site.daygroundspec.n9contentontop = 9 · Inhalt obenauf
 
-site.daygroundspec.night0day1night1before = **Nacht** (0 = Tag, 1 = Nacht): 1 vor der Morgendämmerung; { $slot-1 } von der Morgendämmerung zum Sonnenaufgang; 0 durch den Tag; { $slot-2 } vom Sonnenuntergang zur Abenddämmerung; 1 nach der Abenddämmerung.
+site.daygroundspec.night0day1night1before = **night** (0 = Tag, 1 = Nacht): 1 vor der Morgendämmerung; { $slot-1 } von der Morgendämmerung zum Sonnenaufgang; 0 durch den Tag; { $slot-2 } vom Sonnenuntergang zur Abenddämmerung; 1 nach der Abenddämmerung.
 
 site.daygroundspec.nighttruedarkthegroundatnight = **Nacht → echtes Dunkel**: der Untergrund in der Nacht ist { $slot-1 } (§ 6).
 
@@ -1378,7 +1378,7 @@ site.daygroundspec.notsurejustasktheresa = unsicher? frag einfach. ein Kontaktfo
 
 site.daygroundspec.oneextendedminuteaxisaboveabout64 = **eine gemeinsame erweiterte Minutenachse.** oberhalb von etwa 64° Breite kann im Sommer die Sonne erst nach Mitternacht Ortszeit untergehen. gibt die Gleichung Minuten modulo 1440 aus, ist der Wert für den Sonnenuntergang *kleiner* als der für den Sonnenaufgang. verschiebe ihn auf den Folgetag: { $slot-1 }. ordne eine Uhrminute vor der so verschobenen Abenddämmerung auf derselben Achse ein: { $slot-2 }. beim Sonnenaufgang vor 00:30 (Morgendämmerung vor Mitternacht) gilt die umgekehrte Korrektur: { $slot-3 }. alles Weitere (t, night, w und das Zeitfenster) wird auf dieser Achse berechnet.
 
-site.daygroundspec.onelayeronepathonegradientthe = eine Schicht, ein Pfad, ein Verlauf. das Logo ist ein einzelner gefüllter Pfad plus ein gezogener Kreis. auf komponierten Plattformen ist es ein statisches Bild, skaliert und verschoben.
+site.daygroundspec.onelayeronepathonegradientthe = eine Schicht, ein Pfad, ein Verlauf. das Logo ist ein einzelner gefüllter Pfad plus ein Kreis mit Kontur. auf Plattformen mit Compositing ist es ein statisches Bild, skaliert und verschoben.
 
 site.daygroundspec.onelogopersurfacetextincontainers = ein Logo je Oberfläche; Text in Containern auf dunklen Untergründen und auf der hellen Nacht (§ 9).
 
@@ -1390,9 +1390,9 @@ site.daygroundspec.onsurfacecreamat055the = auf Oberflächen-Creme bei 0.55 lieg
 
 site.daygroundspec.opacity055attheplateauon = Deckkraft 0.55 auf dem Plateau bei hellem Untergrund und **0.20 auf dunklem Untergrund**; 0 außerhalb des Tags.
 
-site.daygroundspec.orderthegroundthenthetwilightglow = **Reihenfolge:** der Untergrund, dann das Dämmerungsleuchten, dann der Tageshalo, dann der Nachthimmel (§ 8: der stille Himmel, dann die bewegten Schweife), dann das Logo. die beiden Leuchten überlappen nur nahe Sonnenaufgang und Sonnenuntergang, unter Alpha 0.06. der Himmel kommt heraus, während das Logo geht: sie teilen den Bildschirm nur in der Dämmerung, während das Logo ein verblassender Splitter an der Ecke ist und nur die hellsten Sterne draußen sind.
+site.daygroundspec.orderthegroundthenthetwilightglow = **Reihenfolge:** der Untergrund, dann das Dämmerungsleuchten, dann der Tageshalo, dann der Nachthimmel (§ 8: der stille Himmel, dann die bewegten Schweife), dann das Logo. die beiden Leuchten überlappen nur nahe Sonnenaufgang und Sonnenuntergang, unter Alpha 0.06. der Himmel kommt heraus, während das Logo geht: sie teilen den Bildschirm nur in der Dämmerung, während das Logo ein verblassender Splitter an der Ecke ist und nur die hellsten Sterne zu sehen sind.
 
-site.daygroundspec.overthecorner10rat = | **über die Ecke** | **1.0 R** | bei t = 0 und t = 1 sitzt der Mittelpunkt einen Spitzenradius entlang seiner Diagonalen über die Ecke hinaus, sodass das Logo an beiden Enden genau verborgen ist |
+site.daygroundspec.overthecorner10rat = | **über die Ecke hinaus** | **1.0 R** | bei t = 0 und t = 1 sitzt der Mittelpunkt einen Spitzenradius entlang seiner Diagonalen über die Ecke hinaus, sodass das Logo an beiden Enden genau verborgen ist |
 
 site.daygroundspec.parametervaluewhy = | Parameter | Wert | warum |
 
@@ -1400,13 +1400,13 @@ site.daygroundspec.peakopacity055onalight = | **Höchst-Deckkraft** | **0.55** a
 
 site.daygroundspec.positionattimet01a = **Position zur Zeit t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } ist der kürzeste Winkel von θA nach θB mit Vorzeichen (±36°). { $slot-4 }. der Mittelpunkt der Sonne liegt bei P(t). die Winkelgeschwindigkeit ist konstant. das Logo beschleunigt oder bremst auf dem Pfad nicht. nur seine Helligkeit ändert sich mit einem weichen Übergang.
 
-site.daygroundspec.reducemotionhassomethingtoreducethe = **reduzierte Bewegung hat etwas zu reduzieren:** die Schweife und die Minutenschritte der Aurora. **Energiesparmodus** kann auch alle fünf Minuten neu rechnen.
+site.daygroundspec.reducemotionhassomethingtoreducethe = **"Bewegung reduzieren" hat etwas zu reduzieren:** die Schweife und die Minutenschritte der Aurora. **Energiesparmodus** kann auch alle fünf Minuten neu rechnen.
 
-site.daygroundspec.samplepositionsonthephonelinepath = Beispielpositionen auf dem Telefon: { $slot-1 }. am Mittag liegt der Mittelpunkt etwa 93 px innerhalb der rechten Kante und 42 % unten: der Körper des Logos füllt die obere Hälfte des Bildschirms, und seine linken Spitzen erreichen die linke Kante. das ganze Logo ist nie sichtbar.
+site.daygroundspec.samplepositionsonthephonelinepath = Beispielpositionen auf dem Telefon: { $slot-1 }. am Mittag liegt der Mittelpunkt etwa 93 px innerhalb der rechten Kante und 42 % von oben: der Körper des Logos füllt die obere Hälfte des Bildschirms, und seine linken Spitzen erreichen die linke Kante. das ganze Logo ist nie sichtbar.
 
 site.daygroundspec.sizesider2risthe = **Größe.** { $slot-1 }, { $slot-2 }. R ist der Spitzenradius: die Strahlenspitzen des Logos liegen auf einem Kreis mit Radius R. { $slot-3 } hat eine viewBox von 27 Einheiten für einen Spitzenradius von 13.5, also skaliere es mit { $slot-4 } und setze seinen Mittelpunkt { $slot-5 } dorthin, wo der Mittelpunkt der Sonne hingeht.
 
-site.daygroundspec.solarmidnightisthemidpointofdusk = **solare Mitternacht** ist der Mittelpunkt von Abenddämmerung und der nächsten Morgendämmerung, und das ist auch der Mittelpunkt von Sonnenuntergang und dem nächsten Sonnenaufgang. **echtes Dunkel** ist das Fenster, das darauf zentriert ist, mit der Länge { $slot-1 } bei { $slot-2 }, und nie unter 0 ({ $slot-3 }, { $slot-4 }). das Leuchten behält immer mindestens eine Stunde zum Ausgleiten und eine Stunde zum Eingleiten: eine Nacht kürzer als fünf Stunden bekommt ein kürzeres echtes Dunkel, und eine weiße Nacht von zwei Stunden oder weniger bekommt keines. dann berührt das Leuchten null nur am Mittelpunkt.
+site.daygroundspec.solarmidnightisthemidpointofdusk = **solare Mitternacht** ist der Mittelpunkt von Abenddämmerung und der nächsten Morgendämmerung, und das ist auch der Mittelpunkt von Sonnenuntergang und dem nächsten Sonnenaufgang. **echtes Dunkel** ist das Fenster, das darauf zentriert ist, mit der Länge { $slot-1 } bei { $slot-2 }, und nie unter 0 ({ $slot-3 }, { $slot-4 }). das Leuchten behält immer mindestens eine Stunde zum Ausblenden und eine Stunde zum Einblenden: eine Nacht kürzer als fünf Stunden bekommt ein kürzeres echtes Dunkel, und eine weiße Nacht von zwei Stunden oder weniger bekommt keines. dann berührt das Leuchten null nur am Mittelpunkt.
 
 site.daygroundspec.solstonesappsonappledevicesat = | **die Apps von { $slot-1 } auf Apple-Geräten, bei voller Bewegung** (Mac, { $slot-2 }, { $slot-3 }, die Uhr mit Handgelenk oben) | jeder Schweif animiert mit **höchstens 60 fps**, Ruhe zwischen den Schweifen: kein Frame-Takt läuft, solange kein Schweif fällt | ändert sich einmal pro Minute |
 
@@ -1424,9 +1424,9 @@ site.daygroundspec.textneversitsdirectlyonthelogo = **Text sitzt auf dunklem Unt
 
 site.daygroundspec.theandroidwatchthelongexposurewhile = | **die { $slot-1 }-Uhr** | die Langzeitbelichtung, solange der Bildschirm interaktiv ist (§ 11) | ändert sich einmal pro Minute |
 
-site.daygroundspec.theappearanceequalsthesystemsat = **das Erscheinungsbild gleicht dem des Systems zu jeder Minute:** dreh die Einstellung des Geräts am Mittag und um Mitternacht, und der Untergrund folgt innerhalb einer Minute. nichts im dayground setzt es.
+site.daygroundspec.theappearanceequalsthesystemsat = **das Erscheinungsbild gleicht dem des Systems zu jeder Minute:** schalte die Einstellung des Geräts am Mittag und um Mitternacht um, und der Untergrund folgt innerhalb einer Minute. nichts im dayground legt es fest.
 
-site.daygroundspec.theappiconalockupinthe = **das App-Symbol, ein Lockup in der Navigation und ein kleines Status-Logo** bleiben, wie sie sind. der dayground ist die eine Grafik der Oberfläche, und ein kleines Logo im Inhalt zählt nicht dagegen. es gibt nie einen zweiten dayground: eine Oberfläche, ein Tag.
+site.daygroundspec.theappiconalockupinthe = **das App-Symbol, ein Lockup in der Navigation und ein kleines Status-Logo** bleiben, wie sie sind. der dayground ist die eine Grafik der Oberfläche, und ein kleines Logo im Inhalt zählt dabei nicht mit. es gibt nie einen zweiten dayground: eine Oberfläche, ein Tag.
 
 site.daygroundspec.theapplewatchalwaysdrawsthedayground = die Uhr { $slot-1 } zeichnet immer den dayground. bei gehobenem Handgelenk gilt die dunkle Zeile mit Deckkraft 0.20 für das Logo. bei gesenktem Handgelenk erscheint das Logo der dunklen Zeile mit 0.50 auf Schwarz. Text steht nur auf eigens hinterlegten Flächen.
 
@@ -1452,7 +1452,7 @@ site.daygroundspec.thecoordinatescomefromthefirstof = die Koordinaten kommen von
 
 site.daygroundspec.thecrossfadedaynightlinearacross = **die Überblendung:** Tag → Nacht linear über jede 30-Minuten-Dämmerung, und Nacht → echtes Dunkel mit { $slot-1 } (§ 4a), sodass der Untergrund genau dann tiefer wird, wenn das Licht der Ecke ausgeht, und zurückkommt, wenn es zurückkommt.
 
-site.daygroundspec.thedaygroundcropsandfadesthelogo = der dayground schneidet das Logo mit Absicht zu und blendet es aus, und ein Objekt, das [einen Moment des dayground]({ $slot-1 } trägt, schneidet das Logo ebenfalls zu. überall sonst lass das Logo, wie es ist.
+site.daygroundspec.thedaygroundcropsandfadesthelogo = der dayground beschneidet das Logo mit Absicht und lässt es verblassen, und ein Objekt, das [einen Moment des dayground]({ $slot-1 } trägt, beschneidet das Logo ebenfalls. überall sonst lass das Logo, wie es ist.
 
 site.daygroundspec.thedaygroundisabackgroundeverythingthat = der dayground ist ein Hintergrund. alles, was Bedeutung trägt, sitzt in seinem eigenen Container obenauf.
 
@@ -1464,35 +1464,35 @@ site.daygroundspec.thedayhalogoldradiusrcentred = **der Tageshalo:** Gold, Radiu
 
 site.daygroundspec.theendsthedawnendais = **die Enden.** das Morgendämmerungs-Ende **A** ist die Ecke oben links, um ein R entlang ihrer Diagonalen nach außen geschoben: { $slot-1 }. das Abenddämmerungs-Ende **B** ist die Ecke unten rechts, auf dieselbe Weise geschoben: { $slot-2 }.
 
-site.daygroundspec.thefieldthedaysroadone = | **das Feld: die Straße des Tages** | ein Stern je 9,000 px² der polaren Region um den Mittelpunkt des Kreisbogens { $slot-1 }, den die Nacht überstreicht, in vier Stufen (Mischung 7 · 16 · 30 · 47 %), plus 2.6 × so viele schwächere Sterne (Stufe 2 oder 3) in einem Strom entlang des eigenen Kreises des Kreisbogens (Radius { $slot-2 }, Gaußsches σ = side ÷ φ⁴). gesät aus der Größe der Oberfläche, sodass ein Layout jede Nacht denselben Himmel bekommt ({ $slot-3 } Sterne auf dem Telefon). portiere den Generator mit jeder Zufallsziehung, genutzt oder nicht: die Ziehungen, die nichts nutzt, legen dennoch fest, welche Sterne es gibt. |
+site.daygroundspec.thefieldthedaysroadone = | **das Feld: die Straße des Tages** | ein Stern je 9,000 px² der polaren Region um den Mittelpunkt des Kreisbogens { $slot-1 }, den die Nacht überstreicht, in vier Stufen (Mischung 7 · 16 · 30 · 47 %), plus 2.6 × so viele schwächere Sterne (Stufe 2 oder 3) in einem Strom entlang des eigenen Kreises des Kreisbogens (Radius { $slot-2 }, Gaußsches σ = side ÷ φ⁴). mit der Größe der Oberfläche als Startwert, sodass ein Layout jede Nacht denselben Himmel bekommt ({ $slot-3 } Sterne auf dem Telefon). portiere den Generator mit jeder Zufallsziehung, genutzt oder nicht: die Ziehungen, die nichts nutzt, legen dennoch fest, welche Sterne es gibt. |
 
 site.daygroundspec.theglowisagroundeffectit = das Leuchten ist ein Effekt des Untergrunds. es wird nie auf das Logo selbst gelegt, das bleibt, wie gezeichnet.
 
-site.daygroundspec.thegroundsmatch6stableat = die Untergründe treffen die Tabelle von § 6 um 13:00, 19:41 und 01:00 (die durchgerechneten Zahlen von § 4a, ± 1 pro Kanal). der helle Modus liest { $slot-1 } um 19:41 und { $slot-2 } um 01:00.
+site.daygroundspec.thegroundsmatch6stableat = die Untergründe entsprechen der Tabelle von § 6 um 13:00, 19:41 und 01:00 (die durchgerechneten Zahlen von § 4a, ± 1 pro Kanal). der helle Modus ergibt { $slot-1 } um 19:41 und { $slot-2 } um 01:00.
 
 site.daygroundspec.thehiddensunsparametertet = **der Parameter { $slot-1 } der verborgenen Sonne**: { $slot-2 } am Tag; { $slot-3 } nach der Abenddämmerung; { $slot-4 } vor der Morgendämmerung (und ±0.10 innerhalb des Fensters, wo nichts gezeichnet wird). { $slot-5 } ist der Kreis aus § 3, über jedes Ende hinaus weitergeführt, 3.6° mehr davon.
 
 site.daygroundspec.thelightnightgoesdownto8c806e = die helle Nacht geht hinunter bis { $slot-1 } (§ 6). auf diesem Untergrund kommt nur Tinte { $slot-2 } in die Nähe von AA, bei **4.4985:1**, auf der Linie statt darüber. weichere Tinten bleiben deutlich darunter ({ $slot-3 } 1.98:1, { $slot-4 } 1.50:1, die orange Textfarbe { $slot-5 } 1.30:1), also gilt die Container-Regel im hellen Modus nachts so fest wie im dunklen Modus.
 
-site.daygroundspec.thelighttruedarkisthedeepest = das helle echte Dunkel ist die tiefste helle Nacht, bei der Tinte { $slot-1 } direkt auf den Untergrund gezeichnet noch 4.5:1 gerundet liest (4.4985:1 ungerundet, also folgt Text dort § 9). Panels und Inhalt bleiben hell, während der Untergrund dahinter dämmrig wird.
+site.daygroundspec.thelighttruedarkisthedeepest = das helle echte Dunkel ist die tiefste helle Nacht, bei der Tinte { $slot-1 } direkt auf den Untergrund gezeichnet gerundet noch 4.5:1 erreicht (4.4985:1 ungerundet, also folgt Text dort § 9). Panels und Inhalt bleiben hell, während der Untergrund dahinter dämmrig wird.
 
 site.daygroundspec.thelogoasdrawngoldffcc33beams = | **das Logo** | wie gezeichnet: Strahlen in Gold { $slot-1 }, Ring in Orange { $slot-2 } | das Logo wird nie neu gezeichnet |
 
 site.daygroundspec.thelogoisdrawnwhile002 = das Logo wird gezeichnet, solange { $slot-1 } (ein kleiner Rand, damit der letzte Splitter sauber geht), und sonst nicht.
 
-site.daygroundspec.thelogomovesabout2pxa = das Logo bewegt sich auf einem Telefon etwa 2 px pro Minute (die Sehne des Telefons ist etwa 1550 px über etwa 13 Stunden). rechne seine Position **einmal pro Minute** neu und beim Aufwachen, beim Fortsetzen und bei einer Änderung der Uhrzeit oder der Zeitzone: keine fortlaufende Animation, kein Timer unter einer Minute. nimm einen geglätteten Übergang von 300 ms, wenn ein Neurechnen um mehr als ein paar Pixel springt (nach dem Schlaf).
+site.daygroundspec.thelogomovesabout2pxa = das Logo bewegt sich auf einem Telefon etwa 2 px pro Minute (die Sehne des Telefons ist etwa 1550 px über etwa 13 Stunden). berechne seine Position **einmal pro Minute** neu und beim Aufwachen, beim Fortsetzen und bei einer Änderung der Uhrzeit oder der Zeitzone: keine fortlaufende Animation, kein Timer unter einer Minute. nimm einen geglätteten Übergang von 300 ms, wenn eine Neuberechnung um mehr als ein paar Pixel springt (nach dem Ruhezustand).
 
-site.daygroundspec.thelongexposurewherestreaksdont = | **die Langzeitbelichtung** | wo Schweife sich nicht bewegen (§ 10), ist jede Spur eine stehende Haarlinie von 0.9 px bei 0.42 × Alpha. sie wird auf der Minute gemalt, also erscheint eine Spur zu Beginn der Minute, in die ihr Schweif fällt, bis zu 59 s bevor der Schweif gefallen wäre, und jede Spur verschwindet, wenn die 10 Minuten enden. |
+site.daygroundspec.thelongexposurewherestreaksdont = | **die Langzeitbelichtung** | wo Schweife sich nicht bewegen (§ 10), ist jede Spur eine stehende Haarlinie von 0.9 px bei 0.42 × Alpha. sie wird zur vollen Minute gemalt, also erscheint eine Spur zu Beginn der Minute, in die ihr Schweif fällt, bis zu 59 s bevor der Schweif gefallen wäre, und jede Spur verschwindet, wenn die 10 Minuten enden. |
 
-site.daygroundspec.thenightiscachednotredrawneach = **die Nacht wird zwischengespeichert, nicht neu gezeichnet.** jede gemountete Oberfläche baut ihren Sternkatalog einmal je Größe und hält ein stehendes Raster (Aurora, Sterne, Spitzen, Langzeitbelichtung), neu zusammengesetzt auf dem Minutentakt. die Aurora wird in Viertelauflösung gezeichnet und zwischengespeichert. es gibt keinen Atlas der ganzen Nacht und kein fortlaufendes Neuzeichnen, und tagsüber wird die Nacht ganz übersprungen. Bereiche, die sich einen Bildschirm teilen, teilen ein Raster und einen Schauer-Takt und beschneiden ihren Teil einer Szene.
+site.daygroundspec.thenightiscachednotredrawneach = **die Nacht wird zwischengespeichert, nicht neu gezeichnet.** jede gemountete Oberfläche baut ihren Sternkatalog einmal je Größe und hält ein stehendes Raster (Aurora, Sterne, Spitzen, Langzeitbelichtung), mit jedem Minutentakt neu zusammengesetzt. die Aurora wird in Viertelauflösung gezeichnet und zwischengespeichert. es gibt keinen Atlas der ganzen Nacht und kein fortlaufendes Neuzeichnen, und tagsüber wird die Nacht ganz übersprungen. Bereiche, die sich einen Bildschirm teilen, teilen ein Raster und einen Schauer-Takt und beschneiden ihren Teil einer Szene.
 
-site.daygroundspec.thenightskyatsolarmidnighton = **der Nachthimmel:** zur solaren Mitternacht auf den durchgerechneten Frames trifft der Himmel { $slot-1 } in { $slot-2 } (pixelgenau in { $slot-3 } für dieselben Frame-Eingaben; nativ innerhalb der Unterschiede seines Rasterisierers). am Tag wird nichts von der Nacht gezeichnet oder berechnet.
+site.daygroundspec.thenightskyatsolarmidnighton = **der Nachthimmel:** zur solaren Mitternacht auf den durchgerechneten Frames entspricht der Himmel { $slot-1 } in { $slot-2 } (pixelgenau in { $slot-3 } für dieselben Frame-Eingaben; nativ innerhalb der Unterschiede seines Rasterisierers). am Tag wird nichts von der Nacht gezeichnet oder berechnet.
 
 site.daygroundspec.thenightskythedaysroad = | **der Nachthimmel** | die Straße des Tages aus Sternen, die sich mit dem Himmel dreht, die zehn Spitzen, der Schauer zur solaren Mitternacht, die Aurora auf der Straße der Sonne im echten Dunkel (§ 8) | |
 
-site.daygroundspec.theownersappearancepickstherow = dein Erscheinungsbild wählt die Zeile; die Zeit wählt, welcher seiner drei Untergründe sich zeigt. der dayground setzt das Erscheinungsbild nie: kein erzwungenes Farbschema, kein Themen-Sprung, kein Wechsel durch die Uhrzeit.
+site.daygroundspec.theownersappearancepickstherow = das Erscheinungsbild, das die Person gewählt hat, der das Journal gehört, bestimmt die Zeile; die Zeit bestimmt, welcher ihrer drei Untergründe angezeigt wird. der dayground setzt das Erscheinungsbild nie: kein erzwungenes Farbschema, kein abrupter Theme-Wechsel, kein Wechsel durch die Uhrzeit.
 
-site.daygroundspec.theplaygroundonthispageplaysa = der Playground auf dieser Seite spielt einen Tag in 20 Sekunden und spielt den Schauer auf einen Klick. das ist zum Hinsehen: eine echte Oberfläche bewegt sich auf der Minute.
+site.daygroundspec.theplaygroundonthispageplaysa = der Playground auf dieser Seite spielt einen Tag in 20 Sekunden und spielt den Schauer auf einen Klick. das ist zum Hinsehen: eine echte Oberfläche bewegt sich im Minutentakt.
 
 site.daygroundspec.thepositionupdatesatmostoncea = die Position aktualisiert sich höchstens einmal pro Minute, ohne Timer unter einer Minute.
 
@@ -1504,17 +1504,17 @@ site.daygroundspec.thesameunderreducemotionorlow = | **dasselbe, bei reduzierter
 
 site.daygroundspec.theshower11meteorsinthe10 = | **der Schauer** | 11 Meteore in den 10 Minuten ab **solarer Mitternacht** (der Mitte des echten Dunkels), jede Nacht dieselben 11 (Startwert 1021), gezeichnet nur solange { $slot-1 }. jeder beginnt innerhalb der Spitzen und fällt nach außen entlang einer der zehn Strahlrichtungen, 0.75 bis 1.25 s lang und 0.16 bis 0.30 × Seite in der Länge: eine Haarlinie von 1.4 px, Creme { $slot-2 } auf Dunkel (höchstes Alpha 0.95) und Weiß auf Hell (0.98), mit einem Schwanz von 0.42 seiner Länge hinter dem Kopf. |
 
-site.daygroundspec.theskyturnsfieldstreamandtips = | **der Himmel dreht sich** | Feld, Strom und Spitzen drehen sich um { $slot-1 } um { $slot-2 }, { $slot-3 } die eigenen vorzeichenbehafteten 36° der Sonne (§ 3): etwa 2 px pro Minute auf einem Telefon, die Geschwindigkeit der Sonne, bewegt auf dem Minutentakt. |
+site.daygroundspec.theskyturnsfieldstreamandtips = | **der Himmel dreht sich** | Feld, Strom und Spitzen drehen sich um { $slot-1 } um { $slot-2 }, { $slot-3 } die eigenen vorzeichenbehafteten 36° der Sonne (§ 3): etwa 2 px pro Minute auf einem Telefon, die Geschwindigkeit der Sonne, bewegt im Minutentakt. |
 
-site.daygroundspec.thesolstonelogoisasunand = das Logo von { $slot-1 } ist eine Sonne, und der dayground ist die eigene Uhr des Tages. das Logo kommt zur Morgendämmerung an der Ecke oben links herein, wandert auf einem sanften Kreisbogen über den Bildschirm und geht zur Abenddämmerung durch die Ecke unten rechts hinaus. es ist immer größer als der Bildschirm, also zeigt sich nur ein Stück. der Kreisbogen ist ein Abschnitt des eigenen Rings des Logos (36°), seine Größe ist φ mal die kürzere Seite des Bildschirms, und seine Farben sind die des Logos. es verlangt nie Aufmerksamkeit. es sagt dir, ohne ein Wort, ungefähr, wo du im Tag bist.
+site.daygroundspec.thesolstonelogoisasunand = das Logo von { $slot-1 } ist eine Sonne, und der dayground ist die eigene Uhr des Tages. das Logo kommt zur Morgendämmerung an der Ecke oben links herein, wandert auf einem sanften Kreisbogen über den Bildschirm und geht zur Abenddämmerung durch die Ecke unten rechts hinaus. es ist immer größer als der Bildschirm, also zeigt sich nur ein Stück. der Kreisbogen ist ein Abschnitt des eigenen Rings des Logos (36°), seine Größe ist φ mal die kürzere Seite des Bildschirms, und seine Farben sind die des Logos. es verlangt nie Aufmerksamkeit. es sagt dir, ohne ein Wort, ungefähr, wo du im Tagesverlauf bist.
 
-site.daygroundspec.thesolstonelogoisasunbehind = das Logo von { $slot-1 } ist eine Sonne. hinter den Bildschirmen von { $slot-2 } hält es die Tageszeit. es kommt zur Morgendämmerung an der Ecke oben links herein, quert den Bildschirm auf einem sanften Kreisbogen und geht zur Abenddämmerung durch die Ecke unten rechts hinaus. nachts dimmt der Untergrund, ein Leuchten ruht in der Ecke, und die Sterne kommen heraus. diese Seite ist der ganze Entwurf: wie es funktioniert, wie es zu bauen ist und wann es zu nutzen ist.
+site.daygroundspec.thesolstonelogoisasunbehind = das Logo von { $slot-1 } ist eine Sonne. hinter den Bildschirmen von { $slot-2 } zeigt es die Tageszeit an. es kommt zur Morgendämmerung an der Ecke oben links herein, quert den Bildschirm auf einem sanften Kreisbogen und geht zur Abenddämmerung durch die Ecke unten rechts hinaus. nachts dimmt der Untergrund, ein Leuchten ruht in der Ecke, und die Sterne kommen heraus. diese Seite ist der ganze Entwurf: wie es funktioniert, wie es zu bauen ist und wann es zu nutzen ist.
 
 site.daygroundspec.thesunssizetheshorterside = | **die Größe der Sonne** | **φ × die kürzere Seite**, Spitze zu Spitze (Ø) | φ = 1.6180339887 |
 
-site.daygroundspec.thesystemtimezonesreferencepointtzdb = **der Bezugspunkt der System-Zeitzone.** { $slot-1 } von tzdb gibt Koordinaten für jede primäre Zonenkennung ({ $slot-2 } → 39.74° N, 104.98° W; 418 Kennungen in tzdata 2026c). { $slot-3 } bündelt diese Tabelle und rechnet dieselbe Sonnenaufgangsgleichung vom Punkt der Zone. nimm { $slot-4 }, nicht { $slot-5 }: die zweite lässt jede Zone fallen, die seit 1970 mit einer anderen übereingestimmt hat ({ $slot-6 } darunter), und Geräte melden diese Kennungen. innerhalb einer Zone liegt der Sonnenaufgang damit innerhalb von etwa einer Stunde an der Wahrheit, und die Dämmerungen von 30 Minuten fangen das auf. keine Berechtigung, keine Frage, kein Netzwerk.
+site.daygroundspec.thesystemtimezonesreferencepointtzdb = **der Bezugspunkt der System-Zeitzone.** { $slot-1 } von tzdb gibt Koordinaten für jede primäre Zonenkennung ({ $slot-2 } → 39.74° N, 104.98° W; 418 Kennungen in tzdata 2026c). { $slot-3 } bündelt diese Tabelle und rechnet dieselbe Sonnenaufgangsgleichung vom Punkt der Zone. nimm { $slot-4 }, nicht { $slot-5 }: die zweite lässt jede Zone fallen, die seit 1970 mit einer anderen übereingestimmt hat ({ $slot-6 } darunter), und Geräte melden diese Kennungen. innerhalb einer Zone liegt der Sonnenaufgang damit auf etwa eine Stunde genau, und die Dämmerungen von 30 Minuten fangen das auf. keine Berechtigung, keine Frage, kein Netzwerk.
 
-site.daygroundspec.thetentipstenstarsatthe = | **die zehn Spitzen** | zehn Sterne bei den Winkeln der Strahlenspitzen des Logos (Schritte von 36° von senkrecht oben) auf Radius { $slot-1 }, das Mittagslogo eine φ-Sprosse kleiner, zentriert dort, wo die Mittagssonne steht, { $slot-2 }, mit dem Himmel drehend. Stufen nach Spitze 0 1 0 0 1 0 0 1 0 1; Radius { $slot-3 }, Alpha { $slot-4 }, ein weicher Halo bei 4.2 × r und 0.14 × Alpha. sie blenden ein, während { $slot-5 } von 0.3 → 0.65 geht. keine Linien. |
+site.daygroundspec.thetentipstenstarsatthe = | **die zehn Spitzen** | zehn Sterne bei den Winkeln der Strahlenspitzen des Logos (Schritte von 36° von senkrecht oben) auf Radius { $slot-1 }, das Mittagslogo eine φ-Stufe kleiner, zentriert dort, wo die Mittagssonne steht, { $slot-2 }, mit dem Himmel drehend. Stufen nach Spitze 0 1 0 0 1 0 0 1 0 1; Radius { $slot-3 }, Alpha { $slot-4 }, ein weicher Halo bei 4.2 × r und 0.14 × Alpha. sie blenden ein, während { $slot-5 } von 0.3 → 0.65 geht. keine Linien. |
 
 site.daygroundspec.thetwilightglowradiusralpha0 = | **das Dämmerungsleuchten** | Radius **φ² × R**; Alpha **0.62 × w** auf dunklem Untergrund, **0.95 × w** auf hellem Untergrund; zentriert auf die Position der Sonne, entlang ihres eigenen Kreises weitergeführt bis **t ∈ [−0.10, 1.10]**; Gold → Orange auf Dunkel, { $slot-1 } → Gold auf Hell (§ 7) | |
 
@@ -1522,7 +1522,7 @@ site.daygroundspec.thetwilightglowradiusrcentredon = **das Dämmerungsleuchten:*
 
 site.daygroundspec.thetwilightglowsradiusisline = der Radius des Dämmerungsleuchtens ist durchgehend { $slot-1 } (φ² × R). "Alpha an der Ecke" ist das Alpha des Leuchtens an der Ecke, die die Sonne verlassen hat oder zu der sie zurückkehrt.
 
-site.daygroundspec.thetwilightglowsradiusisr = der Radius des Dämmerungsleuchtens ist φ² × R. bei Abenddämmerung + 15 min ist sein Alpha an der Abenddämmerungs-Ecke ≥ 0.25 auf Dunkel und ≥ 0.40 auf Hell; vor der Morgendämmerung sitzt es jenseits von oben links und steigt.
+site.daygroundspec.thetwilightglowsradiusisr = der Radius des Dämmerungsleuchtens ist φ² × R. bei Abenddämmerung + 15 min ist sein Alpha an der Abenddämmerungs-Ecke ≥ 0.25 auf Dunkel und ≥ 0.40 auf Hell; vor der Morgendämmerung sitzt es jenseits der Ecke oben links und steigt.
 
 site.daygroundspec.thetwilightweightw01says = **das Dämmerungsgewicht { $slot-1 }** ∈ [0, 1] sagt, wie viel Dämmerungsleuchten da ist:
 
@@ -1530,17 +1530,17 @@ site.daygroundspec.thewindowdawnxdawnmdawn = **das Fenster → Morgendämmerung:
 
 site.daygroundspec.truedark180mincentredonsolar = | **echtes Dunkel** | **180 min**, zentriert auf solare Mitternacht; das Dämmerungsleuchten ist darin 0 | |
 
-site.daygroundspec.twilight30mineithersideofsunrise = | **Dämmerung** | **30 min** auf jeder Seite von Sonnenaufgang und Sonnenuntergang | |
+site.daygroundspec.twilight30mineithersideofsunrise = | **Dämmerung** | jeweils **30 min** vor und nach Sonnenaufgang und Sonnenuntergang | |
 
 site.daygroundspec.tworadialgradientsbothwiththestops = zwei radiale Verläufe, beide mit den Stopps { $slot-1 } bei { $slot-2 } ihres Radius, gezeichnet unter dem Logo und über dem Untergrund.
 
 site.daygroundspec.warmthtowardthehorizonnonethelogo = | **Wärme zum Horizont hin** | **keine**: die Farben des Logos verschieben sich nie | keine neue Farbe |
 
-site.daygroundspec.webalayercoveringtheviewportfixed = **Web.** eine Schicht, die den Viewport bedeckt, an ihm fest, sodass Scrollen sie nicht bewegt, mit dem Logo in einer Box bei P(t) − R und der Größe Ø; der { $slot-1 } der Schicht ist der Beschnitt. der Untergrund füllt den Viewport hinter den Leuchten, und jedes Leuchten ist eine absolut positionierte Box mit einem { $slot-2 } an den Stopps von § 7. kein { $slot-3 }: ein Intervall von 60 Sekunden und ein Listener auf { $slot-4 }. das Erscheinungsbild ist { $slot-5 }, live gelesen, und die eigenen dunklen Farben der Seite folgen derselben Abfrage, nie der Uhrzeit. die Nacht fügt zwei { $slot-6 }-Schichten zwischen dem Halo und dem Logo ein: den stillen Himmel, auf der Minute neu gemalt, und eine Schicht für bewegte Schweife, die in einem Browser leer bleibt (§ 10a). wenn der Himmel verborgen oder außer Sicht ist ({ $slot-7 }, ein { $slot-8 }), stoppen beide, und das Minutenintervall auch. eine Seite ist eine Oberfläche: ein Logo je Viewport.
+site.daygroundspec.webalayercoveringtheviewportfixed = **Web.** eine Schicht, die den Viewport bedeckt, an ihm fest, sodass Scrollen sie nicht bewegt, mit dem Logo in einer Box bei P(t) − R und der Größe Ø; der { $slot-1 } der Schicht ist der Beschnitt. der Untergrund füllt den Viewport hinter den Leuchten, und jedes Leuchten ist eine absolut positionierte Box mit einem { $slot-2 } an den Stopps von § 7. kein { $slot-3 }: ein Intervall von 60 Sekunden und ein Listener auf { $slot-4 }. das Erscheinungsbild ist { $slot-5 }, live gelesen, und die eigenen dunklen Farben der Seite folgen derselben Abfrage, nie der Uhrzeit. die Nacht fügt zwei { $slot-6 }-Schichten zwischen dem Halo und dem Logo ein: den stillen Himmel, zur vollen Minute neu gemalt, und eine Schicht für bewegte Schweife, die in einem Browser leer bleibt (§ 10a). wenn der Himmel verborgen oder außer Sicht ist ({ $slot-7 }, ein { $slot-8 }), stoppen beide, und das Minutenintervall auch. eine Seite ist eine Oberfläche: ein Logo je Viewport.
 
-site.daygroundspec.whatitcostsandwhatisnt = **was es kostet, und was nicht gemessen ist.** die Nacht fügt ein kleines, begrenztes Maß an Rendering hinzu, nicht null. gemessen: 60 sichtbare Minuten in headless { $slot-1 } mit ausgeschalteter GPU gingen von etwa 0.02 s auf 0.24 bis 0.27 s Aufgabenzeit des Haupt-Threads, und verborgene 180 s führten null Intervalle, Animation-Frames oder Canvas-Löschungen aus. ein frischer voller Hintergrund auf dem Mac zur solaren Mitternacht brauchte etwa 20 ms CPU im Median bei Maßstab 1 und 36 ms bei Retina, außerhalb des Bildschirms auf einer Entwicklungsmaschine. **Akkuverbrauch, Aufweckungen des OS, GPU-Aktivität, die Energieauswirkung der App und der Always-On-Verbrauch der Uhr sind nicht gemessen.** also hat die Nacht keine Energiezahl, und nichts hier sagt, dass sie nichts kostet.
+site.daygroundspec.whatitcostsandwhatisnt = **was es kostet, und was nicht gemessen ist.** die Nacht fügt ein kleines, begrenztes Maß an Rendering hinzu, nicht null. gemessen: 60 sichtbare Minuten in headless { $slot-1 } mit ausgeschalteter GPU gingen von etwa 0.02 s auf 0.24 bis 0.27 s Aufgabenzeit des Haupt-Threads, und verborgene 180 s führten null Intervalle, Animation-Frames oder Canvas-Löschungen aus. ein frischer voller Hintergrund auf dem Mac zur solaren Mitternacht brauchte etwa 20 ms CPU im Median bei Maßstab 1 und 36 ms bei Retina, außerhalb des Bildschirms auf einer Entwicklungsmaschine. **Akkuverbrauch, Aufweckungen des OS, GPU-Aktivität, die Energieauswirkung der App und der Always-On-Verbrauch der Uhr sind nicht gemessen.** also hat die Nacht keinen Energiewert, und nichts hier sagt, dass sie nichts kostet.
 
-site.daygroundspec.whenstarvisibilityissnight1 = **wann.** die Sichtbarkeit der Sterne ist { $slot-1 } (§ 4, § 4a), also kommt der Himmel heraus, während das Licht der Ecke geht. der Nachtfortschritt { $slot-2 } läuft von 0 zur Abenddämmerung bis 1 zur nächsten Morgendämmerung (½ ist solare Mitternacht): { $slot-3 }, über Mitternacht gewickelt. am Tag wird nichts von der Nacht berechnet oder gezeichnet.
+site.daygroundspec.whenstarvisibilityissnight1 = **wann.** die Sichtbarkeit der Sterne ist { $slot-1 } (§ 4, § 4a), also erscheint der Himmel, während das Licht der Ecke schwindet. der Nachtfortschritt { $slot-2 } läuft von 0 zur Abenddämmerung bis 1 zur nächsten Morgendämmerung (½ ist solare Mitternacht): { $slot-3 }, über Mitternacht umlaufend. am Tag wird nichts von der Nacht berechnet oder gezeichnet.
 
 site.daygroundspec.whereaplatformputsalabelstraight = **wo eine Plattform eine Beschriftung trotzdem direkt auf den Himmel setzt** (eine Abschnittsüberschrift einer Liste, ein leerer Platz, eine Beschriftung, die eine große Textgröße aus ihrer Karte schiebt), nimmt sie die primäre Beschriftungsfarbe der Plattform in voller Stärke, nie eine sekundäre oder gedimmte, und wird auf dem tiefsten Untergrund beider Erscheinungsbilder gemessen, erhöhter Kontrast eingeschlossen. Schwarz im hellen Modus misst 5.43:1 auf { $slot-1 }.
 
@@ -1558,7 +1558,7 @@ site.daygroundspec.workinthesurfacesownpixels = arbeite in den eigenen Pixeln de
 
 site.daygroundtables.clockgroundlightdarklogoopacitylight = | Uhrzeit | Untergrund, hell · dunkel | Logo-Deckkraft, hell · dunkel | w · Phase | Dämmerungsleuchten auf Hell: Mittelpunkt · Alpha · Farbe | auf Dunkel | Alpha an der Ecke, hell · dunkel |
 
-site.daygroundtables.clocktnightenv = | Uhrzeit | t | Nacht | env |
+site.daygroundtables.clocktnightenv = | Uhrzeit | t | night | env |
 
 site.daygroundtables.dawnanddusk = Sonnenaufgang { $rise }, Sonnenuntergang { $set }, Morgendämmerung { $dawn }, Abenddämmerung { $dusk }
 
@@ -1570,7 +1570,7 @@ site.download.applesiliconm1ornewermacos15 = Apple Silicon (M1 oder neuer){ $slo
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.checkitsourstrustsolstoneapp = prüfe, dass es von uns ist: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } geht die signierten Datensätze durch, die wir veröffentlichen, einschließlich der Veröffentlichungen des Journals auf dem Mac, { $slot-4 } und { $slot-5 }. auf { $slot-6 } sind die { $slot-7 }apt-, dnf- und zypper-Repositories{ $slot-8 } mit unserem OpenPGP-Schlüssel signiert ({ $slot-9 }); sein ASCII-armierter Schlüssel unter { $slot-10 } hat eine begleitende { $slot-11 }, signiert von unserem Plattform-Veröffentlichungsschlüssel ({ $slot-12 }).
+site.download.checkitsourstrustsolstoneapp = prüfe, dass es von uns ist: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } geht die signierten Datensätze durch, die wir veröffentlichen, einschließlich der Veröffentlichungen des Journals auf dem Mac, { $slot-4 } und { $slot-5 }. auf { $slot-6 } sind die { $slot-7 }apt-, dnf- und zypper-Repositories{ $slot-8 } mit unserem OpenPGP-Schlüssel signiert ({ $slot-9 }); sein ASCII-armierter Schlüssel unter { $slot-10 } hat eine begleitende { $slot-11 }-Datei, signiert von unserem Plattform-Veröffentlichungsschlüssel ({ $slot-12 }).
 
 site.download.linuxappguide = { $slot-1 }-App-Anleitung
 
@@ -1586,7 +1586,7 @@ site.download.x64notyettestedonarm64 = x64{ $slot-1 }auf arm64 noch nicht getest
 
 site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } wird fragen, ob die App, aus der du die Datei geöffnet hast, Apps installieren darf.{ $slot-3 } öffne die heruntergeladene Datei, und du bekommst:{ $slot-4 }{ $slot-5 }{ $slot-6 }Berechtigung erforderlich{ $slot-7 }Zu deiner Sicherheit ist es deinem Telefon derzeit nicht erlaubt, unbekannte Apps aus dieser Quelle zu installieren. Das kannst du in den Einstellungen ändern.{ $slot-8 }{ $slot-9 }der Dialog nennt das, woraus du die Datei geöffnet hast, und deshalb lohnt es sich, diese Berechtigung zu verstehen: sie wird { $slot-10 }jeweils einer App{ $slot-11 } gewährt. auf dem Telefon heruntergeladen ist das dein Browser. von einem Computer herüberkopiert ist es stattdessen deine Dateiverwaltung, und der Bildschirm sagt das. tippe auf { $slot-12 }Einstellungen{ $slot-13 }, schalte dann { $slot-14 }Berechtigung erlauben{ $slot-15 } auf dem Bildschirm { $slot-16 }unbekannte Apps installieren{ $slot-17 } ein, komm dann zurück und öffne die Datei erneut. eine App zu erlauben erlaubt diese App und nichts anderes, und du kannst es danach wieder ausschalten.
 
-site.downloadandroid.apermissiononlythisappcanholdapp = eine Berechtigung, die nur diese App halten kann{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
+site.downloadandroid.apermissiononlythisappcanholdapp = eine Berechtigung, die nur diese App haben kann{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
 site.downloadandroid.approximatelocationaccesscoarselocation = ungefährer Standort{ $slot-1 }ACCESS_COARSE_LOCATION{ $slot-2 }
 
@@ -1606,7 +1606,7 @@ site.downloadandroid.downloadthesolstoneappforwearos = die { $slot-1 }-App für 
 
 site.downloadandroid.downloadthewatchapkonyourcomputer = lade die APK der Uhr auf deinen Computer herunter und installiere die Plattform-Tools von { $slot-1 }.
 
-site.downloadandroid.installingthisdirectcopyonyourwatch = diese direkte Kopie auf deiner Uhr zu installieren braucht einen Computer und { $slot-1 }die Plattform-Tools von { $slot-2 }{ $slot-3 }. wie die direkte Kopie des Telefons aktualisiert sie sich nicht selbst.
+site.downloadandroid.installingthisdirectcopyonyourwatch = um diese direkte Kopie auf deiner Uhr zu installieren, brauchst du einen Computer und { $slot-1 }die Plattform-Tools von { $slot-2 }{ $slot-3 }. wie die direkte Kopie für das Telefon aktualisiert sie sich nicht selbst.
 
 site.downloadandroid.installitonyourwatch = auf deiner Uhr installieren
 
@@ -1640,9 +1640,9 @@ site.downloadandroid.wearoswatch = { $slot-1 }-Uhr
 
 site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }dein Browser warnt dich vor der Datei.{ $slot-2 } { $slot-3 } zeigt Folgendes an:{ $slot-4 }{ $slot-5 }{ $slot-6 }Die Datei könnte schädlich sein{ $slot-7 }Möchtest du { $slot-8 }{ $slot-9 } trotzdem von updates.{ $slot-10 } herunterladen?{ $slot-11 }{ $slot-12 }der Browser zeigt diesen Hinweis bei jeder App-Datei an, die nicht aus einem Store stammt. prüfe, ob dort { $slot-13 } steht. wähle dann "Trotzdem herunterladen".
 
-site.downloadjournalwindows.downloadforarm64 = herunterladen für arm64
+site.downloadjournalwindows.downloadforarm64 = für arm64 herunterladen
 
-site.downloadjournalwindows.downloadforx64 = herunterladen für x64
+site.downloadjournalwindows.downloadforx64 = für x64 herunterladen
 
 site.downloadmac.applesiliconm1ornewer = Apple silicon (M1 oder neuer)
 
@@ -1650,13 +1650,13 @@ site.downloadmac.macos15orlater = { $slot-1 } 15 oder später
 
 site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }quelloffen{ $slot-2 } lies den Code auf { $slot-3 }: { $slot-4 }die { $slot-5 }-App{ $slot-6 } und { $slot-7 }das Journal mit seiner Mac-App{ $slot-8 }.
 
-site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }Aktualisierungen von selbst{ $slot-2 } jede App aktualisiert sich über ihren eigenen signierten Kanal.
+site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }automatische Aktualisierungen{ $slot-2 } jede App aktualisiert sich über ihren eigenen signierten Kanal.
 
 site.features.acalleachlinewithwhosaid = ein Anruf, jede Zeile mit Angabe, wer sie gesagt hat.
 
 site.features.acallwitheachlineattributed = ein Anruf, jede Zeile zugeordnet
 
-site.features.aconnectedagentcansuggestacorrection = ein verbundener Agent kann { $slot-1 }eine Korrektur{ $slot-2 } vorschlagen, wenn etwas nicht stimmt: wer eine Zeile gesagt hat, was wirklich geschehen ist, oder dass zwei Personen eine Person sind. jede wartet in den Vorschlägen mit dem genannten Agenten, und nichts ändert sich, bis du sie annimmst.
+site.features.aconnectedagentcansuggestacorrection = ein verbundener Agent kann { $slot-1 }eine Korrektur{ $slot-2 } vorschlagen, wenn etwas nicht stimmt: wer eine Zeile gesagt hat, was wirklich geschehen ist, oder dass zwei Personen eine Person sind. jede wartet in den Vorschlägen mit dem Namen des Agenten, und nichts ändert sich, bis du sie annimmst.
 
 site.features.adayontheroadplaceby = ein Tag unterwegs, Ort für Ort.
 
@@ -1678,7 +1678,7 @@ site.features.agentscanstorenewmemoriesinyour = Agenten können neue Erinnerunge
 
 site.features.agentscanstorenewmemoriesinyourx75123146 = Agenten können neue Erinnerungen in deinem Journal ablegen{ $slot-1 }#{ $slot-2 }
 
-site.features.agentscansuggestandyoudecide = Agenten können vorschlagen, und du entscheidest{ $slot-1 }#{ $slot-2 }
+site.features.agentscansuggestandyoudecide = Agenten können Vorschläge machen, und du entscheidest{ $slot-1 }#{ $slot-2 }
 
 site.features.ajournalonthesamecomputeris = ein Journal auf demselben Computer wird gefunden und lässt sich mit einer Schaltfläche { $slot-1 }verbinden{ $slot-2 }, ohne Kopplungslink. bevor es gekoppelt wird, prüfst du, ob die mark, die die App zeigt, mit der in der Ansicht Netzwerk deines Journals übereinstimmt.
 
@@ -1708,7 +1708,7 @@ site.features.andtwomore = und zwei weitere
 
 site.features.aneveningsobsidiannotesasyour = die { $slot-1 }-Notizen eines Abends, wie dein Journal sie erzählt.
 
-site.features.anexportisanordinaryzipanother = ein Export ist ein gewöhnliches Zip, das ein anderes Journal zusammenführen kann. das Deinstallieren lässt dein Journal dort, wo es war, und sagt dir, wo.
+site.features.anexportisanordinaryzipanother = ein Export ist ein gewöhnliches Zip, das sich mit einem anderen Journal zusammenführen lässt. das Deinstallieren lässt dein Journal dort, wo es war, und sagt dir, wo.
 
 site.features.annespageinthedemojournal = Annes Seite im Demo-Journal, mit ihrem Foto.
 
@@ -1722,7 +1722,7 @@ site.features.apictureinthejournalwithits = ein Bild im Journal mit seiner Bildu
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } und Garmin, gezeigt, wie sie angekommen sind, ohne Mittelwerte oder Vergleiche.
 
-site.features.arecordingstaysonyourwristuntil = starte eine Sitzung auf deiner Apple Watch, Android-Uhr oder Garmin-Uhr, und was gesagt wird, kommt über dein Telefon in dein Journal (Garmin funktioniert vorerst mit Android-Telefonen). jede Uhren-App ist leichtgewichtig gebaut und tut so wenig wie möglich. eine Aufnahme bleibt an deinem Handgelenk, bis { $slot-1 }dein Telefon bestätigt, dass es sie hat{ $slot-2 }.
+site.features.arecordingstaysonyourwristuntil = starte eine Sitzung auf deiner Apple Watch, Android-Uhr oder Garmin-Uhr, und was gesagt wird, kommt über dein Telefon in dein Journal. jede Uhren-App ist leichtgewichtig gebaut und tut so wenig wie möglich. eine Aufnahme bleibt an deinem Handgelenk, bis { $slot-1 }dein Telefon bestätigt, dass es sie hat{ $slot-2 }.
 
 site.features.asearchforromeo272matchesacross = eine Suche nach Romeo findet Treffer an verschiedenen Tagen im Demo-Journal.
 
@@ -1742,9 +1742,9 @@ site.features.calendarsstartoff = Kalender sind anfangs aus{ $slot-1 }#{ $slot-2
 
 site.features.chatgptclaudeandgeminiexportsevernoteaudio = Exporte aus { $slot-1 }, { $slot-2 } und Gemini, Chat-Exporte aus Telegram und Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, alte Blogs von WordPress, Blogger, Tumblr, LiveJournal und Dreamwidth, Apple Notizen über die solstone-App für den Mac, Audio-Archive, Transkripte von Fireflies und Whisper, Kalender, Fotos und PDFs. jeder Eintrag oder Beitrag landet auf seinem eigenen Datum. KI-Chat-Exporte werden an ihrem Inhalt erkannt, nicht an ihren Dateinamen. auf dem Mac, unter Windows und Linux kann der Import in der solstone-App auch Downloads oder einen anderen lokalen Ordner auf Exporte prüfen, die dein Journal unterstützt, einmalig oder bei wiederholten Prüfungen, und du wählst aus, was übernommen wird.
 
-site.features.checkingandleaving = prüfen und verlassen
+site.features.checkingandleaving = prüfen und gehen
 
-site.features.chooseafolderonyourcomputerphone = wähle einen Ordner auf deinem Computer, Telefon oder Tablet, und jede Änderung darin geht in dein Journal. bei Dateitypen, die du auswählst, wie Notizen, Dokumenten, Bildschirmfotos und Fotos, kommt auch ihr Inhalt mit hinein. auf dem Mac, unter Windows, Linux und Android kann ein Ordner mit Fotos dein Journal auswählen lassen, welche Fotos von den Tagen, an denen sie entstanden sind, übernommen werden. das Löschen aus deinem Journal rührt den Ordner nie an.
+site.features.chooseafolderonyourcomputerphone = wähle einen Ordner auf deinem Computer, Telefon oder Tablet, und jede Änderung darin geht in dein Journal. bei Dateitypen, die du auswählst, wie Notizen, Dokumenten, Bildschirmfotos und Fotos, kommt auch ihr Inhalt mit hinein. auf dem Mac, unter Windows, Linux und Android kann dein Journal aus einem Ordner mit Fotos selbst auswählen, welche Fotos es für die Tage übernimmt, an denen sie entstanden sind. das Löschen aus deinem Journal rührt den Ordner nie an.
 
 site.features.choosewhichappsarekeptout = wähle, welche Apps ausgelassen werden{ $slot-1 }#{ $slot-2 }
 
@@ -1818,7 +1818,7 @@ site.features.leaveoutothervoices = andere Stimmen auslassen
 
 site.features.leaveoutothervoicesx364e33d3 = andere Stimmen auslassen{ $slot-1 }#{ $slot-2 }
 
-site.features.leavingisbuiltin = Verlassen ist eingebaut{ $slot-1 }#{ $slot-2 }
+site.features.leavingisbuiltin = der Ausstieg ist eingebaut{ $slot-1 }#{ $slot-2 }
 
 site.features.letyouragentsreadfromyourjournal = lass deine Agenten aus deinem Journal lesen, aber nur, was du sie sehen lässt
 
@@ -1872,11 +1872,11 @@ site.features.reachyourjournalfromanywhereonanyxfeca493e = dein Journal von übe
 
 site.features.readthemdeletethemandtheystay = lies sie, lösche sie, und sie bleiben gelöscht.
 
-site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }Veröffentlichungen{ $slot-2 } sind signiert, die meisten sind { $slot-3 }öffentlich aufgezeichnet{ $slot-4 }, und { $slot-5 }das Installationsprogramm für { $slot-6 }{ $slot-7 } läuft nicht, ohne die Signatur zu prüfen.
+site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }Veröffentlichungen{ $slot-2 } sind signiert, die meisten sind { $slot-3 }öffentlich protokolliert{ $slot-4 }, und { $slot-5 }das Installationsprogramm für { $slot-6 }{ $slot-7 } läuft nicht, ohne die Signatur zu prüfen.
 
 site.features.releasesyoucancheck = Veröffentlichungen, die du prüfen kannst{ $slot-1 }#{ $slot-2 }
 
-site.features.remembering = erinnern
+site.features.remembering = sich erinnern
 
 site.features.saidbyyoutheweekof30 = von dir gesagt, die Woche vom 30. November.
 
@@ -2018,9 +2018,9 @@ site.features.theweekof30novemberonememory = die Woche vom 30. November, eine Er
 
 site.features.thewordsandthetimescomefrom = die Wörter und Zeitangaben stammen aus der Datei. dein Journal kann Themen und den Schauplatz ergänzen, mehr nicht.
 
-site.features.thewordsastranscribedwithapossible = die Wörter, wie transkribiert, mit einem möglichen Namen daneben.
+site.features.thewordsastranscribedwithapossible = die Wörter, wie sie transkribiert wurden, mit einem möglichen Namen daneben.
 
-site.features.thewordsofameetingastranscribed = die Wörter einer Besprechung, wie transkribiert.
+site.features.thewordsofameetingastranscribed = die Wörter einer Besprechung, wie sie transkribiert wurden.
 
 site.features.thewordsofameetingeachline = was bei der Besprechung gesagt wurde, mit Sprecherangabe zu jeder Zeile. das Journal bewahrt seine Zusammenfassung desselben Abschnitts getrennt auf.
 
@@ -2042,9 +2042,9 @@ site.features.turnonterminalandyourtmuxsessions = schalte Terminal ein, und dein
 
 site.features.twoiconstwocolorsandtwowords = zwei Symbole, zwei Farben und zwei Wörter, kryptografisch gebunden, zur schnellen visuellen Überprüfung.
 
-site.features.twoiconstwocolorsandtwowordsxb2d93e78 = zwei Symbole, zwei Farben und zwei Wörter, auf deinem eigenen Gerät errechnet. wenn jemand deinen { $slot-1 }Kopplungs-Link{ $slot-2 } austauscht, würdest du eine mark sehen, die nicht deine ist.
+site.features.twoiconstwocolorsandtwowordsxb2d93e78 = zwei Symbole, zwei Farben und zwei Wörter, auf deinem eigenen Gerät errechnet. wenn jemand deinen { $slot-1 }Kopplungs-Link{ $slot-2 } austauschen würde, würdest du eine mark sehen, die nicht deine ist.
 
-site.features.whatadevicetookinthathasn = was ein Gerät entgegengenommen hat und noch nicht in ein Journal gelangt ist, geht an das, mit dem du als Nächstes koppelst, sobald du { $slot-1 }bestätigst, dass es deins ist{ $slot-2 }.
+site.features.whatadevicetookinthathasn = was ein Gerät entgegengenommen hat und noch nicht in ein Journal gelangt ist, geht an das, mit dem du es als Nächstes koppelst, sobald du { $slot-1 }bestätigst, dass es deins ist{ $slot-2 }.
 
 site.features.whateachapptookinwaitson = was die jeweilige App entgegengenommen hat, { $slot-1 }bleibt auf dem Gerät{ $slot-2 }, bis du { $slot-3 }die mark bestätigst{ $slot-4 }. stimmt sie nicht überein, wird nichts gesendet.
 
@@ -2060,7 +2060,7 @@ site.features.whatyoucanbringin = was du mitbringen kannst.
 
 site.features.whenanameismisheardyourjournal = wenn ein Name falsch gehört wird, kann dein Journal notieren, wer es sein könnte, damit die Suche die Person findet, während das Transkript { $slot-1 }die Wörter, wie sie transkribiert wurden,{ $slot-2 } behält.
 
-site.features.whenindoubtyourjournalkeepsit = im Zweifel behält dein Journal es{ $slot-1 }#{ $slot-2 }
+site.features.whenindoubtyourjournalkeepsit = im Zweifel behält es dein Journal{ $slot-1 }#{ $slot-2 }
 
 site.features.whennetflixdisneyorprimevideois = wenn Netflix, Disney+ oder Prime Video auf dem Bildschirm ist, pausieren Bildschirm und Ton zusammen und starten von selbst wieder.
 
@@ -2070,11 +2070,11 @@ site.features.whileasiteyouvelistedis = solange eine Website aus deiner Liste in
 
 site.features.whosaidwhatworkedoutstepby = wer was gesagt hat, Schritt für Schritt ermittelt{ $slot-1 }#{ $slot-2 }
 
-site.features.withnolimitsetoralimit = ohne gesetztes Limit, oder mit einem Limit von null, behält es die Dinge für immer, und wo sich zwei Einstellungen überschneiden, gewinnt die längere.
+site.features.withnolimitsetoralimit = ohne gesetztes Limit oder mit einem Limit von null behält es die Dinge für immer, und wo sich zwei Einstellungen überschneiden, gewinnt die längere.
 
 site.features.withscreensfromthedemojournal = mit Ansichten aus dem Demo-Journal
 
-site.features.workson = läuft auf
+site.features.workson = funktioniert für
 
 site.features.workswiththeagentsyoualreadyuse = funktioniert mit den Agenten, die du schon nutzt{ $slot-1 }#{ $slot-2 }
 
@@ -2096,7 +2096,7 @@ site.features.youremailwhatyouwroteandwhat = deine E-Mails: was du geschrieben u
 
 site.features.yourgranolameetingscomein = deine { $slot-1 }-Treffen kommen an{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = dein Journal findet Gesichter in den Aufnahmen deiner Treffen und bietet Fotos auf der Seite jeder Person an. wähl eins, sag, dass es nicht diese Person ist, oder wähl keins. es ist standardmäßig an, und du kannst es ausschalten und die Gesichtsdaten in den Einstellungen endgültig löschen.
+site.features.yourjournalfindsfacesinyourmeeting = dein Journal findet Gesichter in den Aufnahmen deiner Treffen und bietet Fotos auf der Seite jeder Person an. wähle eins, sag, dass es nicht diese Person ist, oder wähle keins. es ist standardmäßig an, und du kannst es ausschalten und die Gesichtsdaten in den Einstellungen endgültig löschen.
 
 site.features.yourjournalisjustafolderyou = dein Journal ist einfach ein Ordner, den du selbst verwahrst
 
@@ -2106,7 +2106,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = was dein Journal über die Not
 
 site.features.yourownnetworkbydefaultprivatenetwork = standardmäßig dein eigenes Netzwerk. privates Netzwerk, wenn du von überall darauf zugreifen willst.
 
-site.features.yourownvoicefirstthenwhowas = deine eigene Stimme zuerst, dann wer im Treffen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest. wenn zwei Stimmen zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
+site.features.yourownvoicefirstthenwhowas = deine eigene Stimme zuerst, dann wer im Treffen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest. wenn eine Stimme nur möglicherweise passt, schlägt das Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn zwei Stimmen zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
 
 site.features.yoursleepstepsandworkoutsasthey = dein Schlaf, deine Schritte und deine Trainings, wie sie angekommen sind{ $slot-1 }#{ $slot-2 }
 
@@ -2144,7 +2144,7 @@ site.featurescustody.checksitsowncopyagain = prüft seine eigene Kopie noch einm
 
 site.featurescustody.eachfilegoestoyourjournalwith = jede Datei geht mit ihrem Fingerabdruck an dein Journal.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = jede Datei bekommt auf dem Gerät einen Fingerabdruck mit { $slot-1 }. dein Journal prüft jede Datei gegen ihren Fingerabdruck, bevor es sie schreibt, wenn es kann, und berichtet über jede Datei mit einem von drei Zuständen: { $slot-2 }, { $slot-3 } (es hatte genau diese Datei schon) oder { $slot-4 }. nur die ersten beiden lassen das Gerät seine Kopie entfernen, und bevor es das tut, prüft das Gerät, dass seine eigene Datei noch mit dem Fingerabdruck übereinstimmt, den es gesendet hat.
+site.featurescustody.eachfileisfingerprintedwithsha256 = jede Datei bekommt auf dem Gerät einen Fingerabdruck mit { $slot-1 }. dein Journal prüft jede Datei gegen ihren Fingerabdruck, bevor es sie schreibt, wenn es kann, und berichtet über jede Datei mit einem von drei Zuständen: { $slot-2 }, { $slot-3 } (es hatte genau diese Datei schon) oder { $slot-4 }. nur bei den ersten beiden darf das Gerät seine Kopie entfernen, und bevor es das tut, prüft das Gerät, dass seine eigene Datei noch mit dem Fingerabdruck übereinstimmt, den es gesendet hat.
 
 site.featurescustody.eachfiletheapptakesinwaits = jede Datei, die die App entgegennimmt, wartet auf dem Computer, bis dein Journal sie bestätigt hat.
 
@@ -2170,13 +2170,13 @@ site.featurescustody.howyourjournalcheckseachfileand = wie dein Journal jede Dat
 
 site.featurescustody.iftheconnectiondrops = wenn die Verbindung abbricht
 
-site.featurescustody.ifyouunpairormovetoanother = wenn du entkoppelst oder zu einem anderen Journal wechselst, geht das, was wartet, an das Journal, mit dem du als Nächstes koppelst, sobald du { $slot-1 }seine mark{ $slot-2 } bestätigst.
+site.featurescustody.ifyouunpairormovetoanother = wenn du das Gerät entkoppelst oder zu einem anderen Journal wechselst, geht das, was wartet, an das Journal, mit dem du es als Nächstes koppelst, sobald du { $slot-1 }seine mark{ $slot-2 } bestätigst.
 
 site.featurescustody.inyourjournal = in deinem Journal
 
 site.featurescustody.itremovesonlywhatwaswrittenor = das Gerät entfernt nur, was das Journal geschrieben hat oder bereits hatte. alles andere bleibt liegen und wird später erneut gesendet.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = es berichtet über jede Datei: geschrieben, bereits behalten oder empfangen, nicht geschrieben.
+site.featurescustody.itreportsoneveryfilewrittenalready = es berichtet über jede Datei: geschrieben, bereits vorhanden oder empfangen, nicht geschrieben.
 
 site.featurescustody.itsfingerprintthenwritesitifit = ihren Fingerabdruck, dann schreibt es sie, wenn es kann
 
@@ -2194,7 +2194,7 @@ site.featurescustody.oneachdevice = auf jedem Gerät
 
 site.featurescustody.onyourphone = auf deinem Telefon
 
-site.featurescustody.oralreadyheld = oder bereits behalten
+site.featurescustody.oralreadyheld = oder bereits vorhanden war
 
 site.featurescustody.removesonlywhatwaswritten = entfernt nur, was geschrieben wurde
 
@@ -2264,7 +2264,7 @@ site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = eingebaut in die {
 
 site.featuresdevices.checkeddailyandinstalledatthenext = täglich geprüft und beim nächsten Start installiert, nur mit der Signatur von { $slot-1 } auf dem ganzen Paket.
 
-site.featuresdevices.chooseatopic = wähl ein Thema
+site.featuresdevices.chooseatopic = wähle ein Thema
 
 site.featuresdevices.codepastelink = Code, einfügen, Link
 
@@ -2312,15 +2312,15 @@ site.featuresdevices.fromthemenubarorashortcut = über die Menüleiste oder eine
 
 site.featuresdevices.fromthenotificationorawidget = aus der Benachrichtigung oder einem Widget.
 
-site.featuresdevices.fromthetrayorahotkeyit = aus dem Infobereich oder über ein Tastaturkürzel. sie bleibt über einen Neustart hinweg.
+site.featuresdevices.fromthetrayorahotkeyit = aus dem Infobereich oder über ein Tastaturkürzel. die Pause bleibt auch nach einem Neustart bestehen.
 
-site.featuresdevices.fromthetraythecommandlineor = aus dem Infobereich, über die Befehlszeile oder über D-Bus. sie bleibt über einen Neustart hinweg.
+site.featuresdevices.fromthetraythecommandlineor = aus dem Infobereich, über die Befehlszeile oder über D-Bus. die Pause bleibt auch nach einem Neustart bestehen.
 
 site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 } oder eine signierte APK von { $slot-2 }.
 
 site.featuresdevices.googleplayorsignedapk = { $slot-1 } oder signierte APK
 
-site.featuresdevices.howeachsolstoneappdoeseachthing = wie jede { $slot-1 }-App jede Sache macht, mit den Werkzeugen, die ihr eigenes System ihr gibt. wähl ein Thema, um sie nebeneinander zu sehen.
+site.featuresdevices.howeachsolstoneappdoeseachthing = wie jede { $slot-1 }-App die einzelnen Aufgaben erledigt, mit den Werkzeugen, die ihr eigenes System ihr gibt. wähl ein Thema, um sie nebeneinander zu sehen.
 
 site.featuresdevices.howeachsolstoneapphandlesyourscreen = wie jede { $slot-1 }-App deinen Bildschirm, den Ton, die Kopplung, die Schlüssel und die Aktualisierungen handhabt, mit den Werkzeugen, die ihr eigenes System ihr gibt.
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.notonandroid = nicht auf { $slot-1 }.
 
 site.featuresdevices.notoniphoneoripad = weder auf { $slot-1 } noch auf { $slot-2 }.
 
-site.featuresdevices.notonlinuxanditsaysso = nicht auf { $slot-1 }, und sie sagt das
+site.featuresdevices.notonlinuxanditsaysso = nicht auf { $slot-1 }, und die App sagt das
 
 site.featuresdevices.notonwindows = nicht auf { $slot-1 }.
 
@@ -2386,7 +2386,7 @@ site.featuresdevices.offwhenlocked = aus, wenn gesperrt
 
 site.featuresdevices.onlythesourcesyouturnon = nur die Quellen, die du einschaltest.
 
-site.featuresdevices.onlywhileyouhaveiton = nur, solange du es an hast.
+site.featuresdevices.onlywhileyouhaveiton = nur, solange du ihn an hast.
 
 site.featuresdevices.pairing = Kopplung
 
@@ -2406,7 +2406,7 @@ site.featuresdevices.scanacodepastealinkor = einen Code scannen, einen Link einf
 
 site.featuresdevices.seeeverythingsolstonedoes = alles ansehen, was { $slot-1 } tut →
 
-site.featuresdevices.showthewholetable = zeig die ganze Tabelle
+site.featuresdevices.showthewholetable = ganze Tabelle anzeigen
 
 site.featuresdevices.signeddebrpmortarball = signiertes deb, rpm oder Tarball
 
@@ -2458,7 +2458,7 @@ site.featuresdevices.trayhotkeyholds = Infobereich, Tastaturkürzel; bleibt
 
 site.featuresdevices.updates = Aktualisierungen
 
-site.featuresdevices.whereasystemletsanapptell = wo ein System eine App ein privates Fenster unterscheiden lässt, nutzt { $slot-1 } das.
+site.featuresdevices.whereasystemletsanapptell = wo ein System einer App erlaubt, ein privates Fenster von anderen zu unterscheiden, nutzt { $slot-1 } das.
 
 site.featuresdevices.wherethesystemallowsitwhatyou = wo das System es zulässt, wird ausgelassen, was du auslässt, bevor etwas gespeichert wird.
 
@@ -2520,7 +2520,7 @@ site.featuresevidence.possiblenamesapossiblenameisstored = { $slot-1 }mögliche 
 
 site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }Zitate.{ $slot-2 } wenn dein Journal eine Stelle zitiert, kopiert der Code den genauen Text mit seinem Ort in der Quelle, und erzeugte Notizen dazu werden verworfen.
 
-site.featuresevidence.seeitinajournal = sieh es in einem Journal
+site.featuresevidence.seeitinajournal = sieh es dir in einem Journal an
 
 site.featuresevidence.thejournalssummaryofameeting.v2 = die Zusammenfassung eines Treffens durch das Journal
 
@@ -2574,7 +2574,7 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }deine Agenten
 
 site.index.nextpart = nächster Teil
 
-site.index.oneachofyourown = auf jedem deiner eigenen Geräte wählst du, was die { $slot-1 }-App für dein Journal entgegennimmt, und du kannst es jederzeit pausieren.
+site.index.oneachofyourown = auf jedem deiner eigenen Geräte wählst du, was die { $slot-1 }-App für dein Journal entgegennimmt, und du kannst sie jederzeit pausieren.
 
 site.index.onlyyours = nur deins
 
@@ -2614,7 +2614,7 @@ site.index.whatgoesin = was eingeht
 
 site.index.whatyourjournalrecorded = was dein Journal festgehalten hat
 
-site.index.youcansafelyletan = du kannst einem Agenten deiner Wahl sicher Lesezugriff auf dein Journal geben. dein Journal bewahrt einen Datensatz über alles auf, was der Agent abgefragt hat.
+site.index.youcansafelyletan = du kannst einem Agenten deiner Wahl sicher Lesezugriff auf dein Journal geben. dein Journal führt ein Protokoll über alles, was der Agent abgefragt hat.
 
 site.index.yourdays = deine Tage
 
@@ -2660,7 +2660,7 @@ site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16. November:{ $slot-2 
 
 site.index.christmasworkkeptyouinlondon = { $slot-1 }Weihnachten:{ $slot-2 } Die Arbeit hielt dich in London. In der Weihnachtsnacht dachtest du an ihre Tafel für neun und an das graue Tuch, das du geschickt hattest.
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }30. Dezember:{ $slot-2 } "Du hast mich am Bach von Shottery etwas gefragt, und ich habe es schlecht beantwortet. Ich arbeite in London. Ich lebe dort, wo du bist." Du sagtest ihr auch, du hättest noch kein Haus schätzen lassen: "Sag mir Bescheid, wenn wieder eine Scheibe fort ist." ({ $slot-3 }Link{ $slot-4 })
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }30. Dezember:{ $slot-2 } "Du hast mich am Bach von Shottery etwas gefragt, und ich habe es schlecht beantwortet. Ich arbeite in London. Ich lebe dort, wo du bist." Du sagtest ihr auch, du hättest noch bei keinem Haus nach dem Preis gefragt: "Sag mir Bescheid, wenn wieder eine Scheibe fort ist." ({ $slot-3 }Link{ $slot-4 })
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }Insgesamt:{ $slot-2 } Geld und deine Zeit in London waren das ganze Jahr über die Belastung. Anne bat immer wieder um klare Antworten statt schöner Reden, und langsam fingst du an, sie zu geben. Das Jahr endete, ohne dass das Haus mehr als ein Versprechen war, aber mit mehr Vertrauen zwischen euch als im April.
 
@@ -2698,7 +2698,7 @@ site.install.ondebianorubuntu = auf Debian oder Ubuntu:
 
 site.install.onfedoraorrhel = auf Fedora oder RHEL:
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }auf { $slot-2 }:{ $slot-3 } ab Journal 2.0.82 sucht eine Installation über { $slot-4 } einmal täglich nach einer neuen Version und installiert sie im Hintergrund. bei einer Neuinstallation ist das an, bei einer bestehenden Installation fragt dich dein Journal einmal. es startet dein Journal nie neu. die neue Version läuft erst beim nächsten Start deines Journals. führe für ein sofortiges Update { $slot-5 } aus. schalte die tägliche Prüfung mit { $slot-6 } aus. hast du über das Paket-Repository installiert, aktualisiere mit { $slot-7 }, { $slot-8 } oder { $slot-9 } und führe dann { $slot-10 } aus. { $slot-11 }Anleitung zur Aktualisierung des Journals{ $slot-12 }.
+site.install.onlinuxfromjournal2082 = { $slot-1 }auf { $slot-2 }:{ $slot-3 } ab Journal 2.0.82 sucht eine Installation über { $slot-4 } einmal täglich nach einer neuen Version und installiert sie im Hintergrund. bei einer Neuinstallation ist das an, bei einer bestehenden Installation fragt dich dein Journal einmal. dabei wird dein Journal nie neu gestartet. die neue Version läuft erst beim nächsten Start deines Journals. um sofort zu aktualisieren, führe { $slot-5 } aus. schalte die tägliche Prüfung mit { $slot-6 } aus. hast du über das Paket-Repository installiert, aktualisiere mit { $slot-7 }, { $slot-8 } oder { $slot-9 } und führe dann { $slot-10 } aus. { $slot-11 }Anleitung zur Aktualisierung des Journals{ $slot-12 }.
 
 site.install.onopensuse = auf openSUSE:
 
@@ -2778,9 +2778,9 @@ site.integrate.facetswithtranscriptsorbody = Zusammenfassungen, mit Transkripten
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } und { $slot-3 } nehmen auch { $slot-4 }: bis zu 12 Referenzen, in einem Aufruf gelesen. jedes Element trägt sein eigenes Ergebnis oder seinen eigenen Fehler, in der Reihenfolge, die du angegeben hast. lies ein Element für sich, wenn es die Größengrenze des Stapels erreicht, und nutze { $slot-5 } nur mit einer einzelnen { $slot-6 }. { $slot-7 } nimmt { $slot-8 } für eine Zusammenfassung in jedem Tag von { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } oder { $slot-13 }. { $slot-14 } gibt eine Anzahl der Personen, die als anwesend oder gehört geführt sind, mit bis zu 50 weiteren Personen am Tag. eine Zusammenfassung nutzt nur, was die Verbindung lesen darf, und für jede Datenart, die sie nicht lesen darf, erscheint stattdessen ein Hinweis.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } mit { $slot-2 } und { $slot-3 } liest eine Datenspanne von bis zu 366 Tagen, etwa einen Monat oder ein Jahr, als eine Zeile pro Tag: ihren Journal-Link, die Anzahl der Aktivitäten und die oberste Erinnerung, plus den Zustand des Tages und deine Zitate, jeweils mit der zugehörigen Aktivität, sofern es für diese Woche eine Wochenseite gibt. eine Spanne lässt Aktivitätszeilen weg und gibt bis zu 100 Tage auf einmal zurück, oder bei kompakter Ausgabe so viele Tage wie hineinpassen; übergib { $slot-4 } als { $slot-5 } mit denselben Argumenten, um weiterzumachen. Tage nach heute werden ausgelassen.
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } mit { $slot-2 } und { $slot-3 } liest einen Datumsbereich von bis zu 366 Tagen, etwa einen Monat oder ein Jahr, als eine Zeile pro Tag: ihren Journal-Link, die Anzahl der Aktivitäten und die oberste Erinnerung, plus den Zustand des Tages und die Zitate der Person mit dem Journal, jeweils mit der zugehörigen Aktivität, sofern es für diese Woche eine Wochenseite gibt. eine Spanne lässt Aktivitätszeilen weg und gibt bis zu 100 Tage auf einmal zurück, oder bei kompakter Ausgabe so viele Tage wie hineinpassen; übergib { $slot-4 } als { $slot-5 } mit denselben Argumenten, um weiterzumachen. Tage nach heute werden ausgelassen.
 
-site.integrate.experiencesareyourjournalsthirdpersonaccounts = Erlebnisse sind Schilderungen bemerkenswerter Episoden in der dritten Person. Dein Journal gruppiert dafür eine oder mehrere Aktivitäten und gibt ihnen einen Titel, eine Zusammenfassung und eine Folge von Momenten. Mit Zugriff auf Zusammenfassungen sucht { $slot-1 } in Titel, Zusammenfassung und Momenten in den Facetten, die die Verbindung lesen darf. { $slot-2 } liest ein Erlebnis vollständig, mit Details zu seinen Aktivitäten. { $slot-3 } listet Erlebnisse für eine einzelne Woche und auf der ersten Seite eines Datumsbereichs. Ausgeblendete Erlebnisse bleiben außen vor. Welche Personen, Orte, Fotos und Bildschirmfotos dabei sichtbar sind, hängt von den Berechtigungen der Verbindung ab.
+site.integrate.experiencesareyourjournalsthirdpersonaccounts = Erlebnisse sind Schilderungen bemerkenswerter Episoden in der dritten Person. dein Journal gruppiert dafür eine oder mehrere Aktivitäten und gibt ihnen einen Titel, eine Zusammenfassung und eine Folge von Momenten. mit Zugriff auf Zusammenfassungen sucht { $slot-1 } in Titel, Zusammenfassung und Momenten in den Facetten, die die Verbindung lesen darf. { $slot-2 } liest ein Erlebnis vollständig, mit Details zu seinen Aktivitäten. { $slot-3 } listet Erlebnisse für eine einzelne Woche und auf der ersten Seite eines Datumsbereichs. ausgeblendete Erlebnisse bleiben außen vor. welche Personen, Orte, Fotos und Bildschirmfotos dabei sichtbar sind, hängt von den Berechtigungen der Verbindung ab.
 
 site.integrate.forexampletheparamsofafew = zum Beispiel die { $slot-1 } aus einigen { $slot-2 }-Anfragen:
 
@@ -2800,7 +2800,7 @@ site.integrate.loopbacklocalhostor127001 = Loopback ({ $slot-1 } oder { $slot-2 
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }erstelle einen Kopplungscode{ $slot-2 } für diesen Weg. er hat 8 Zeichen, gilt einmal und läuft nach 10 Minuten ab. solange kein Code offen ist, beantwortet das Journal keine Anmeldung von irgendwem.
 
-site.integrate.mcpoverstreamablehttpprotocol = MCP über Streamable HTTP, Protokoll { $slot-1 }, { $slot-2 } oder { $slot-3 }. Sende { $slot-4 }-RPC per POST und erhalte { $slot-5 } zurück. { $slot-6 } gibt eine { $slot-7 } zurück und antwortet mit der vom Client angefragten Version oder mit { $slot-8 }, wenn das Journal die angefragte Version nicht unterstützt. Sende diese Version bei jeder weiteren Anfrage als { $slot-9 }. Eine nicht unterstützte Version ergibt 400. DELETE beendet die Sitzung.
+site.integrate.mcpoverstreamablehttpprotocol = MCP über Streamable HTTP, Protokoll { $slot-1 }, { $slot-2 } oder { $slot-3 }. sende { $slot-4 }-RPC per POST und erhalte { $slot-5 } zurück. { $slot-6 } gibt eine { $slot-7 } zurück und antwortet mit der vom Client angefragten Version oder mit { $slot-8 }, wenn das Journal die angefragte Version nicht unterstützt. sende diese Version bei jeder weiteren Anfrage als { $slot-9 }. eine nicht unterstützte Version ergibt 400. DELETE beendet die Sitzung.
 
 site.integrate.n5persigninattempt20from = 5 pro Anmeldeversuch. 20 aus einer Quelle sperren den Code, bis du einen neuen erstellst.
 
@@ -2816,37 +2816,37 @@ site.integrate.forplacesincludelistsupto50aday = für Orte listet { $slot-1 } pr
 
 site.integrate.forpeopleincludelistsupto50aday = für Personen listet { $slot-1 } pro Tag bis zu 50 weitere Personen auf, die anwesend waren oder deren Stimme zu hören war. { $slot-2 } zeigt an, dass an einem Tag weitere Personen hinzukommen. auf seiner ersten Seite gibt es auch { $slot-3 } zurück, jede weitere Person über die ganze Spanne, mit den Tagen und Aktivitäten, in denen sie anwesend oder gehört war, plus { $slot-4 } und { $slot-5 } für importierte Fotos, in denen sie vorkommt, und { $slot-6 }, an wie vielen Tagen und in wie vielen Aktivitäten jedes Paar von Personen zusammen anwesend war. Aktivitätszeilen listen Personen, die in importierten Fotos zu sehen sind, in { $slot-7 }, getrennt von { $slot-8 }, das Bildschirmaufnahmen und importierte Bildschirmfotos umfasst. { $slot-9 } listet eine Person in mehreren Facetten einmal, mit allen davon in { $slot-10 } und der Referenz jeder Facette in { $slot-11 }, außer du übergibst { $slot-12 }. { $slot-13 } nimmt { $slot-14 } für bis zu 12 Entitäten; in einem Stapel sagt { $slot-15 }, welcher { $slot-16 }-Block jedes Profilfoto hält.
 
-site.integrate.peopleyoucorrespondedwithinmessagesoremail = Personen, mit denen du Nachrichten oder E-Mails ausgetauscht hast, werden getrennt von Personen aufgeführt, die gesprochen haben oder anwesend waren. Auf der ersten Seite von { $slot-1 } mit Entitäten stehen bei ihnen { $slot-2 } und { $slot-3 }. Sie gehen weder in { $slot-4 } und { $slot-5 } ein noch zählen sie für { $slot-6 }. In den Aktivitätszeilen von { $slot-7 } und { $slot-8 } stehen sie in { $slot-9 }. Der Filter { $slot-10 } findet sie dort ebenfalls.
+site.integrate.peopleyoucorrespondedwithinmessagesoremail = Personen, mit denen du Nachrichten oder E-Mails ausgetauscht hast, werden getrennt von Personen aufgeführt, die gesprochen haben oder anwesend waren. auf der ersten Seite von { $slot-1 } mit Entitäten stehen bei ihnen { $slot-2 } und { $slot-3 }. sie gehen weder in { $slot-4 } und { $slot-5 } ein noch zählen sie für { $slot-6 }. in den Aktivitätszeilen von { $slot-7 } und { $slot-8 } stehen sie in { $slot-9 }. der Filter { $slot-10 } findet sie dort ebenfalls.
 
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = für Körper liefert { $slot-1 } zu jedem Tag, was dein Journal hält, aufgeschlüsselt nach Quelle und der App oder dem Gerät, das die Daten aufgezeichnet hat: { $slot-2 } mit Schritten, Strecke und aktiven Kalorien, { $slot-3 } mit Schlafenszeit, Aufwachen, Schlafdauer und { $slot-4 } für die Dauer jeder Schlafphase, wobei die Wachzeit getrennt bleibt, und { $slot-5 } mit Tiefstwert, Höchstwert und der Zahl der Messungen für Ruhepuls, Herzfrequenzvariabilität und Herzfrequenz, dazu die Uhrzeiten der niedrigsten und höchsten Herzfrequenz des Tages. Jede Nacht steht beim Morgen, an dem sie endete. Was am Vorabend geschah, steht beim Vortag. Eine unterbrochene Nacht kann mehrere Einträge haben. Nichts wird gemittelt, verglichen oder bewertet. Eine Bewegungssumme oder Messung, die dein Journal nicht lesen kann, kommt als Hinweis zurück. Das Körperdokument für einen Tag findest du über die Suche in Körper oder über { $slot-6 }. Es enthält dieselben Werte und Bereiche, die Tageswerte für Schritte, Strecke und gestiegene Stockwerke sowie Schlafphasen aus { $slot-7 } und { $slot-8 }. Die täglichen Einträge von { $slot-9 } zu Tagesform, Schlaf und Aktivität stehen dort ohne Bewertungen oder Werte.
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = für Körper liefert { $slot-1 } zu jedem Tag, was dein Journal hält, aufgeschlüsselt nach Quelle und der App oder dem Gerät, das die Daten aufgezeichnet hat: { $slot-2 } mit Schritten, Strecke und aktiven Kalorien, { $slot-3 } mit Schlafenszeit, Aufwachen, Schlafdauer und { $slot-4 } für die Dauer jeder Schlafphase, wobei die Wachzeit getrennt bleibt, und { $slot-5 } mit Tiefstwert, Höchstwert und der Zahl der Messungen für Ruhepuls, Herzfrequenzvariabilität und Herzfrequenz, dazu die Uhrzeiten der niedrigsten und höchsten Herzfrequenz des Tages. jede Nacht steht beim Morgen, an dem sie endete. was am Vorabend geschah, steht beim Vortag. eine unterbrochene Nacht kann mehrere Einträge haben. nichts wird gemittelt, verglichen oder bewertet. eine Bewegungssumme oder Messung, die dein Journal nicht lesen kann, kommt als Hinweis zurück. das Körperdokument für einen Tag findest du über die Suche in Körper oder über { $slot-6 }. es enthält dieselben Werte und Bereiche, die Tageswerte für Schritte, Strecke und gestiegene Stockwerke sowie Schlafphasen aus { $slot-7 } und { $slot-8 }. die täglichen Einträge von { $slot-9 } zu Tagesform, Schlaf und Aktivität stehen dort ohne Bewertungen oder Werte.
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: dynamische Client-Registrierung oder ein Metadaten-Dokument der Client-ID (deine eigene { $slot-2 }-URL als { $slot-3 })
 
 site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } und { $slot-3 }. Zugriffstoken gelten 1 Stunde. Refresh-Tokens werden bei jeder Verwendung ausgewechselt, und ein altes erneut zu verwenden widerruft die Zugriffsfreigabe.
 
-site.integrate.readaweekdrawnfrom = eine Woche lesen oder eine Datenspanne von bis zu 366 Tagen als eine Zeile pro Tag. die Woche beruht auf Aktivitäten, auch wenn keine Reflexion erstellt wurde. Erinnerungen werden aus Aktivitäten abgeleitet; Zitate, wenn vorhanden, sind die Wörter der Person mit dem Journal. eine Woche listet einige ihrer Aktivitäten; { $slot-1 } hat sie alle.
+site.integrate.readaweekdrawnfrom = eine Woche lesen oder einen Datumsbereich von bis zu 366 Tagen als eine Zeile pro Tag. die Woche beruht auf Aktivitäten, auch wenn keine Reflexion erstellt wurde. Erinnerungen werden aus Aktivitäten abgeleitet; Zitate, wenn vorhanden, sind die Wörter der Person mit dem Journal. eine Woche listet einige ihrer Aktivitäten; { $slot-1 } hat sie alle.
 
-site.integrate.readwhatthejournalhasnotedabout = lesen, was das Journal zu einer Entität notiert hat, oder zu bis zu 12 auf einmal: ihre Art, ihre Beschreibung, den letzten Tag, an dem sie vorkam, und bis zu 100 Notizen auf einmal, die neuesten zuerst. solange du Fotovorschläge nicht ausgeschaltet hast, sagt { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } oder { $slot-6 }. ein vorgeschlagenes oder bestätigtes Foto kommt auch als JPEG-Bild an, höchstens 256 Pixel auf jeder Seite, wenn seine Quelle zu dieser Facette gehört
+site.integrate.readwhatthejournalhasnotedabout = lesen, was das Journal zu einer Entität notiert hat, oder zu bis zu 12 auf einmal: ihre Art, ihre Beschreibung, den letzten Tag, an dem sie vorkam, und bis zu 100 Notizen auf einmal, die neuesten zuerst. solange die Person mit dem Journal die Fotovorschläge nicht ausgeschaltet hat, sagt { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } oder { $slot-6 }. ein vorgeschlagenes oder bestätigtes Foto kommt auch als JPEG-Bild an, höchstens 256 Pixel auf jeder Seite, wenn seine Quelle zu dieser Facette gehört
 
 site.integrate.readwhatwassaidinonesegment = lies wortgetreu, was in einem Segment gesagt wurde, oder in zeitlicher Reihenfolge, was über einen Tag oder Datumsbereich gesagt wurde. übergib { $slot-1 } als { $slot-2 }, um alle Treffer eines Tages in zeitlicher Reihenfolge seitenweise zu lesen: das Gesagte oder die Messwerte einer Körperquelle. mit Bildschirmfotos einschließen kann ein Bild aus einem Bildschirmsegment zu einem Zeitpunkt zurückkommen. mit Audio einschließen kann ein Audioclip von bis zu 60 Sekunden aus einem Segment zurückkommen.
 
 site.integrate.saveanoteoftheagents = speichere eine eigene Notiz des Agenten mit bis zu 32 KB. gib ihr einen wiederverwendbaren Schlüssel. beim Abruf ersetzt eine neuere Notiz mit demselben Schlüssel die frühere, ohne sie zu löschen. ein erneuter Versuch mit gleicher { $slot-1 }, gleichem Inhalt und gleichem Schlüssel speichert sie nur einmal.
 
-site.integrate.screenshotsneedscreentextandits = Bildschirmfotos brauchen Bildschirmtext und seine Option Bildschirmfotos einschließen, gewährt als { $slot-1 }. eine bestehende Bildschirmtext-Verbindung braucht das auch eingeschaltet. damit fügt { $slot-2 } eines importierten Bildschirmfotos sein Bild auf dieselbe Weise hinzu; ohne das sagt { $slot-3 } { $slot-4 }. um einen Moment in einer Bildschirmaufnahme zu sehen, übergib eine einzelne Segment-{ $slot-5 } an { $slot-6 } mit { $slot-7 }, den Millisekunden ab dem Start des Segments ({ $slot-8 } für ein Bildschirmfoto). wenn das Segment mehrere Bildschirme hat, sagt { $slot-9 } { $slot-10 } und listet sie in { $slot-11 }; ruf erneut auf mit einem als { $slot-12 } und demselben { $slot-13 }. { $slot-14 } trägt außerdem { $slot-15 }, die Beschreibung des Journals für diesen Bildschirm zum Moment oder davor, mit seiner Zeit in { $slot-16 }, oder { $slot-17 } für das ganze Segment. wenn dein Journal die Aufnahme nicht mehr behält, sagt { $slot-18 } { $slot-19 }, und die Beschreibung, die es behalten hat, kommt trotzdem zurück, wenn es eine hat.
+site.integrate.screenshotsneedscreentextandits = Bildschirmfotos brauchen Bildschirmtext und seine Option Bildschirmfotos einschließen, gewährt als { $slot-1 }. eine bestehende Bildschirmtext-Verbindung muss die Option ebenfalls eingeschaltet haben. damit fügt { $slot-2 } eines importierten Bildschirmfotos sein Bild auf dieselbe Weise hinzu; ohne das sagt { $slot-3 } { $slot-4 }. um einen Moment in einer Bildschirmaufnahme zu sehen, übergib eine einzelne Segment-{ $slot-5 } an { $slot-6 } mit { $slot-7 }, den Millisekunden ab dem Start des Segments ({ $slot-8 } für ein Bildschirmfoto). wenn das Segment mehrere Bildschirme hat, sagt { $slot-9 } { $slot-10 } und listet sie in { $slot-11 }; rufe das Tool erneut mit einem davon als { $slot-12 } und demselben { $slot-13 } auf. { $slot-14 } trägt außerdem { $slot-15 }, die Beschreibung des Journals für diesen Bildschirm zum Moment oder davor, mit seiner Zeit in { $slot-16 }, oder { $slot-17 } für das ganze Segment. wenn dein Journal die Aufnahme nicht mehr behält, sagt { $slot-18 } { $slot-19 }, und die Beschreibung, die es behalten hat, kommt trotzdem zurück, wenn es eine hat.
 
-site.integrate.audioclipsneedtranscriptsandits = Audioausschnitte brauchen Transkripte und deren Option "Audio einschließen", freigegeben als { $slot-1 }. Auch bei einer bestehenden Transkriptverbindung musst du sie einschalten. Damit markieren { $slot-2 } und { $slot-3 } ein Segment, dessen Aufnahme noch in deinem Journal liegt, mit { $slot-4 }. Um einen Teil zu hören, übergib einen einzelnen Segmentwert { $slot-5 } an { $slot-6 } mit { $slot-7 }. Bei Bedarf kannst du { $slot-8 } und { $slot-9 } angeben. Ein Ausschnitt beginnt am Anfang des Segments und dauert standardmäßig 30 Sekunden, höchstens aber 60. Die Aufnahme wird als neue Mono-WAV-Datei mit 16 kHz dekodiert. Sie enthält keine Metadaten der Originaldatei. Sie kommt als MCP-Block { $slot-10 } in { $slot-11 } bei { $slot-12 } oder als Base64 in { $slot-13 }, wenn du { $slot-14 } angibst. Ist { $slot-15 } vorhanden, geht die Aufnahme weiter. Übergib diesen Wert für den nächsten Teil als { $slot-16 }. Ein Segment mit mehreren Aufnahmen meldet { $slot-17 } und listet sie in { $slot-18 } auf. Rufe das Tool erneut mit einer davon als { $slot-19 } auf. Wenn dein Journal die Aufnahme nicht mehr hält, meldet { $slot-20 } den Wert { $slot-21 }. Das Journal erstellt keinen öffentlichen Link für einen Ausschnitt.
+site.integrate.audioclipsneedtranscriptsandits = Audioausschnitte brauchen Transkripte und deren Option "Audio einschließen", freigegeben als { $slot-1 }. auch bei einer bestehenden Transkriptverbindung musst du sie einschalten. damit markieren { $slot-2 } und { $slot-3 } ein Segment, dessen Aufnahme noch in deinem Journal liegt, mit { $slot-4 }. um einen Teil zu hören, übergib einen einzelnen Segmentwert { $slot-5 } an { $slot-6 } mit { $slot-7 }. bei Bedarf kannst du { $slot-8 } und { $slot-9 } angeben. ein Ausschnitt beginnt am Anfang des Segments und dauert standardmäßig 30 Sekunden, höchstens aber 60. die Aufnahme wird als neue Mono-WAV-Datei mit 16 kHz dekodiert. sie enthält keine Metadaten der Originaldatei. sie kommt als MCP-Block { $slot-10 } in { $slot-11 } bei { $slot-12 } oder als Base64 in { $slot-13 }, wenn du { $slot-14 } angibst. ist { $slot-15 } vorhanden, geht die Aufnahme weiter. übergib diesen Wert für den nächsten Teil als { $slot-16 }. ein Segment mit mehreren Aufnahmen meldet { $slot-17 } und listet sie in { $slot-18 } auf. rufe das Tool erneut mit einer davon als { $slot-19 } auf. wenn dein Journal die Aufnahme nicht mehr hält, meldet { $slot-20 } den Wert { $slot-21 }. das Journal erstellt keinen öffentlichen Link für einen Ausschnitt.
 
 site.integrate.signin = Anmeldung
 
 site.integrate.signinpairingoauthredirects = Anmeldung: Kopplung, OAuth, Weiterleitungen
 
-site.integrate.sometoolresultsincludealinkto = manche Werkzeugergebnisse enthalten einen { $slot-1 } zu dieser Stelle in deinem Journal. dein Agent kann dir diesen Link geben, wenn er auf eine Aktivität, eine Person, einen Tag, ein Kalenderereignis oder eine Aufnahme verweist. ihn zu öffnen braucht eine Version der { $slot-2 }-App, die Journal-Links unterstützt; eine ältere Version kann die App öffnen, ohne die Stelle zu öffnen. der Link gibt keine Berechtigung, dein Journal zu lesen. { $slot-3 } ist weiterhin das, was der Agent an ein Werkzeug übergibt.
+site.integrate.sometoolresultsincludealinkto = manche Werkzeugergebnisse enthalten einen { $slot-1 } zu dieser Stelle in deinem Journal. dein Agent kann dir diesen Link geben, wenn er auf eine Aktivität, eine Person, einen Tag, ein Kalenderereignis oder eine Aufnahme verweist. zum Öffnen ist eine Version der { $slot-2 }-App nötig, die Journal-Links unterstützt; eine ältere Version kann die App öffnen, ohne die Stelle zu öffnen. der Link gibt keine Berechtigung, dein Journal zu lesen. { $slot-3 } ist weiterhin das, was der Agent an ein Werkzeug übergibt.
 
 site.integrate.suggestacorrectiontoarecordingwhat = schlage eine Korrektur zu einer Aufnahme vor: was geschehen ist, wer etwas gesagt hat oder wie eine Person heißt. du kannst auch vorschlagen, dass zwei Personen im Journal dieselbe Person sind. der Vorschlag bleibt unter den Vorschlägen, bis du ihn annimmst.
 
 site.integrate.suggestions = vorgeschlagene Korrekturen
 
-site.integrate.theapprovalformpreselectsallfivekinds = im Freigabeformular sind Transkripte, Entitäten samt Profilbildern, Zusammenfassungen, Notizen, Dokumente und Kalender vorausgewählt. Audio einschließen, Nachrichten, Glows, Transaktionen, rohe Transaktionszeilen, Zuhause, Bildschirmtext, Bildschirmfotos einschließen, Körper, Zyklus und Schwangerschaft, Orte, Fotos, soziale Medien und geteilte Erinnerungen bleiben abgewählt. die Voreinstellung "alles" enthält Transaktionen und rohe Transaktionszeilen. eine bestehende Verbindung mit Transaktionen bekommt nur Zusammenfassungen, bis du rohe Transaktionszeilen hinzufügst. die Voreinstellung "alles" lässt Zuhause, soziale Medien und geteilte Erinnerungen aus, bis du sie unter "benutzerdefiniert" oder in der Agenten-App einschaltest. bestehende Verbindungen behalten ihre freigegebenen Arten, bis du sie änderst: eine mit Entitäten behält Profilbilder, eine mit Bildschirmtext bekommt Bildschirmfotos erst, sobald du Bildschirmfotos einschließen einschaltest, und eine mit Transkripten bekommt geschriebene Chats und E-Mails erst, sobald du Nachrichten einschaltest, und Audioclips erst, sobald du Audio einschließen einschaltest.
+site.integrate.theapprovalformpreselectsallfivekinds = im Freigabeformular sind Transkripte, Entitäten samt Profilbildern, Zusammenfassungen, Notizen, Dokumente und Kalender vorausgewählt. Audio einschließen, Nachrichten, Glows, Transaktionen, rohe Transaktionszeilen, Zuhause, Bildschirmtext, Bildschirmfotos einschließen, Körper, Zyklus und Schwangerschaft, Orte, Fotos, soziale Medien und geteilte Erinnerungen bleiben abgewählt. die Voreinstellung "alles" enthält Transaktionen und rohe Transaktionszeilen. eine bestehende Verbindung mit Transaktionen bekommt nur Zusammenfassungen, bis du rohe Transaktionszeilen hinzufügst. die Voreinstellung "alles" lässt Zuhause, soziale Medien und geteilte Erinnerungen aus, bis du sie unter "individuell" oder in der Agenten-App einschaltest. bestehende Verbindungen behalten ihre freigegebenen Arten, bis du sie änderst: eine mit Entitäten behält Profilbilder, eine mit Bildschirmtext bekommt Bildschirmfotos erst, sobald du Bildschirmfotos einschließen einschaltest, und eine mit Transkripten bekommt geschriebene Chats und E-Mails erst, sobald du Nachrichten einschaltest, und Audioclips erst, sobald du Audio einschließen einschaltest.
 
 site.integrate.placeshasthreedetaillevels = Orte brauchen dein ganzes Journal und haben drei Detailstufen. die Standardeinstellung beim Aktivieren von Orten ist die genaue Position mit Koordinaten. Bereiche von ~1 km geben statt genauer Koordinaten Rasterzellen von etwa 1 km. nur Namen gibt Ortsnamen, Gebietsnamen und Zeiten, ohne Koordinaten oder Rasterzellen. wähle eine, wenn du einen Agenten verbindest, in der Agenten-App oder mit { $slot-1 } und { $slot-2 }, { $slot-3 } oder { $slot-4 }. eine Verbindung, die Orte vor dieser Wahl hatte, bleibt bei nur Namen, bis du sie änderst, und Orte, die du verborgen hast, bleiben auf jeder Stufe draußen.
 
@@ -2862,19 +2862,19 @@ site.integrate.transcriptsorbodyeachsegmentstillneeds = Transkripte, Nachrichten
 
 site.integrate.transcriptsscreentextorbody = Transkripte, Nachrichten, Glows, Transaktionen, Zuhause, Zusammenfassungen, Bildschirmtext, Körper, Notizen, Dokumente, Kalender, Orte, Fotos, soziale Medien oder geteilte Erinnerungen
 
-site.integrate.weekanydayinityyyymmddor = { $slot-1 } (jeder Tag darin, { $slot-2 } oder { $slot-3 }; die aktuelle Woche, wenn weggelassen)
+site.integrate.weekanydayinityyyymmddor = { $slot-1 } (ein beliebiger Tag darin, { $slot-2 } oder { $slot-3 }; die aktuelle Woche, wenn weggelassen)
 
 site.integrate.wellknownoauthprotectedresourcethenwell = { $slot-1 }, dann { $slot-2 }
 
-site.integrate.whenasourcepassagesaysuntimedthe = wenn eine Quellstelle { $slot-1 } sagt, sind die Zeiten darin nicht echt. { $slot-2 } liest Aktivitätsdatensätze direkt, ohne auf die Suchindexierung zu warten. seine Zeiten enthalten die { $slot-3 } des Journals. { $slot-4 } liest eine ganze Aktivität aus einer Datei, die mehrere hält. Suchreferenzen auf geänderte Aktivitätsdateien bleiben erst einmal nicht verfügbar. sie funktionieren wieder, sobald der Suchindex aktuell ist. wenn die Verbindung dein ganzes Journal mit Transkripten liest, fügt { $slot-5 } einer Aktivität auch ein Feld { $slot-6 } hinzu, wenn dein Kalender etwas geplant hatte, während sie lief. wenn die Verbindung auch Entitäten lesen kann, nennt sie die Personen auf der Einladung, die schon in deinem Journal sind. sie sagt, was geplant war, nicht wer da war. es kommt aus der Suchindexierung, kann also nach der Aktivität ankommen.
+site.integrate.whenasourcepassagesaysuntimedthe = wenn eine Quellstelle { $slot-1 } sagt, sind die Zeiten darin nicht echt. { $slot-2 } liest Aktivitätsdatensätze direkt, ohne auf die Suchindexierung zu warten. seine Zeiten enthalten die { $slot-3 } des Journals. { $slot-4 } liest eine ganze Aktivität aus einer Datei, die mehrere enthält. Suchreferenzen auf geänderte Aktivitätsdateien bleiben erst einmal nicht verfügbar. sie funktionieren wieder, sobald der Suchindex aktuell ist. wenn die Verbindung dein ganzes Journal mit Transkripten liest, fügt { $slot-5 } einer Aktivität auch ein Feld { $slot-6 } hinzu, wenn dein Kalender etwas geplant hatte, während sie lief. wenn die Verbindung auch Entitäten lesen kann, nennt sie die Personen auf der Einladung, die schon in deinem Journal sind. sie sagt, was geplant war, nicht wer da war. es kommt aus der Suchindexierung, kann also nach der Aktivität ankommen.
 
 site.integrate.whensearchoralistreturnsnext = wenn search oder eine Liste { $slot-1 } zurückgibt, übergib es als { $slot-2 } mit denselben Filtern, um weiterzumachen. die { $slot-3 }, die eine Liste für ein Segment, eine Aktivität oder eine Entität gibt, ist ein kurzer Name, der über Aufrufe, Neustarts des Journals und Änderungen der Zugriffsfreigabe gleich bleibt, damit ein Agent ihn behalten kann. jedes Lesen prüft erneut, was die Verbindung sehen darf. Cursor, { $slot-4 } und Suchreferenzen gehören zu dieser Verbindung und funktionieren nach einem Neustart des Journals oder einer Änderung der Zugriffsfreigabe nicht mehr; ruf list oder search erneut auf, um eine neue zu bekommen. Beschreibungen von Entitäten tragen { $slot-5 }, wenn sie gekürzt sind.
 
-site.integrate.youragentcansuggestacorrectionwhen = dein Agent kann eine Korrektur vorschlagen, wenn du ihm sagst, dass etwas falsch ist, wenn er die Arbeit selbst getan hat oder wenn du ihn bittest hinzusehen. der Vorschlag nennt den Agenten und wartet in den Vorschlägen deines Journals. du kannst ihn annehmen, was geschehen ist oder einen Namen vor dem Annehmen bearbeiten oder ihn verwerfen. dadurch wird dieselbe Korrektur angewendet, die du auch selbst vornehmen kannst. du kannst sie rückgängig machen. wenn dein Agent vorschlägt, dass zwei Personen dieselbe Person sind, wählst du, welcher Name bleibt. den Vorschlag anzunehmen führt die beiden Personen zusammen. eine Zusammenführung lässt sich nicht rückgängig machen. du kannst Vorschläge für einen Agenten in der Agenten-App ausschalten; Vorschläge, die schon warten, bleiben dort, damit du sie prüfst.
+site.integrate.youragentcansuggestacorrectionwhen = dein Agent kann eine Korrektur vorschlagen, wenn du ihm sagst, dass etwas falsch ist, wenn er die Arbeit selbst getan hat oder wenn du ihn bittest hinzusehen. der Vorschlag nennt den Agenten und wartet in den Vorschlägen deines Journals. du kannst ihn annehmen, vor dem Annehmen das Geschehene oder einen Namen bearbeiten oder ihn verwerfen. beim Annehmen wird dieselbe Korrektur angewendet, die du auch selbst vornehmen kannst. du kannst sie rückgängig machen. wenn dein Agent vorschlägt, dass zwei Personen dieselbe Person sind, wählst du, welcher Name bleibt. den Vorschlag anzunehmen führt die beiden Personen zusammen. eine Zusammenführung lässt sich nicht rückgängig machen. du kannst Vorschläge für einen Agenten in der Agenten-App ausschalten; Vorschläge, die schon warten, bleiben dort, damit du sie prüfst.
 
 site.integrate.yourclientsignsinthewaythe = dein Client meldet sich so an wie die Agenten oben. jeder Weg stellt seine eigene Anmeldung bereit:
 
-site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }dein ganzes Journal{ $slot-2 }: alles, was jetzt da ist, und alles, was später hinzukommt, einschließlich Facetten, die du später erstellst.{ $slot-3 }{ $slot-4 }nur die Facetten, die du wählst{ $slot-5 }: nur diese Facetten, wie sie wachsen. Facetten, die du später erstellst, sind nicht dabei.
+site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }dein ganzes Journal{ $slot-2 }: alles, was jetzt da ist, und alles, was später hinzukommt, einschließlich Facetten, die du später erstellst.{ $slot-3 }{ $slot-4 }nur die Facetten, die du wählst{ $slot-5 }: nur diese Facetten, samt allem, was darin noch dazukommt. Facetten, die du später erstellst, sind nicht dabei.
 
 site.join.about = über solstone
 
@@ -2946,13 +2946,13 @@ site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Pr
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Fahrplan]({ $slot-1 } Was als Nächstes geplant ist
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } ist eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. dein Journal ist immer privat, nur deins. quelloffen, gemacht von { $slot-3 }. das Journal lebt auf x86_64 (Intel oder AMD) oder arm64-{ $slot-4 } und in der Journal-App auf arm64-Macs (Apple Silicon) mit { $slot-5 } 15 oder neuer. auf { $slot-6 } ist das Journal eine eigene Installation je Systemkonto. hier ist der Download für einen x86_64-PC (Intel oder AMD) mit { $slot-7 } 10 (22H2) oder 11: { $slot-8 } hier ist der Download für einen arm64-PC mit { $slot-9 } 11: { $slot-10 } führe die heruntergeladene Datei aus und öffne dann journal im Startmenü, um dein Journal einzurichten. auf { $slot-11 } kommt das Journal als ein in sich geschlossener Baum. verwalte es mit { $slot-12 }. das Installationsprogramm überprüft Veröffentlichungen mit { $slot-13 } und lädt eine angeheftete Kopie herunter, wenn sie fehlt. dein Journal braucht die { $slot-14 }-Laufzeitumgebung ({ $slot-15 }, { $slot-16 } oder { $slot-17 }). installiere sie mit { $slot-18 }; ein Coding-Agent oder jeder Lauf ohne Terminal nutzt { $slot-19 }. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. auf dem Mac ist die Journal-App die einzige unterstützte Laufzeitumgebung für das Journal; installiere sie mit { $slot-20 } oder nutze { $slot-21 } für beide Mac-Apps. das Installationsprogramm überprüft jede Veröffentlichung vor dem Installieren. die beiden Mac-Apps aktualisieren sich selbst.
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } ist eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. dein Journal ist immer privat, nur deins. quelloffen, gemacht von { $slot-3 }. das Journal lebt auf x86_64 (Intel oder AMD) oder arm64-{ $slot-4 } und in der Journal-App auf arm64-Macs (Apple Silicon) mit { $slot-5 } 15 oder neuer. auf { $slot-6 } ist das Journal eine eigene Installation je Systemkonto. hier ist der Download für einen x86_64-PC (Intel oder AMD) mit { $slot-7 } 10 (22H2) oder 11: { $slot-8 } hier ist der Download für einen arm64-PC mit { $slot-9 } 11: { $slot-10 } führe die heruntergeladene Datei aus und öffne dann journal im Startmenü, um dein Journal einzurichten. auf { $slot-11 } kommt das Journal als ein in sich geschlossener Baum. verwalte es mit { $slot-12 }. das Installationsprogramm überprüft Veröffentlichungen mit { $slot-13 } und lädt eine Kopie in fest vorgegebener Version herunter, wenn sie fehlt. dein Journal braucht die { $slot-14 }-Laufzeitumgebung ({ $slot-15 }, { $slot-16 } oder { $slot-17 }). installiere sie mit { $slot-18 }; ein Coding-Agent oder jeder Lauf ohne Terminal nutzt { $slot-19 }. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. auf dem Mac ist die Journal-App die einzige unterstützte Laufzeitumgebung für das Journal; installiere sie mit { $slot-20 } oder nutze { $slot-21 } für beide Mac-Apps. das Installationsprogramm überprüft jede Veröffentlichung vor dem Installieren. die beiden Mac-Apps aktualisieren sich selbst.
 
 site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [Fehlersuche]({ $slot-1 } Diagnose und häufige Probleme
 
 site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone = [Web-Oberfläche]({ $slot-1 } die Web-Oberfläche zum Durchsehen des Journals
 
-site.mobile.freeontheappstorewhereit = kostenlos im { $slot-1 }, wo es als { $slot-2 } gelistet ist. braucht iOS oder iPadOS 26 oder neuer. die { $slot-3 }-App für die { $slot-4 } kommt dazu und braucht watchOS 26 oder neuer.
+site.mobile.freeontheappstorewhereit = kostenlos im { $slot-1 }, wo sie als { $slot-2 } gelistet ist. braucht iOS oder iPadOS 26 oder neuer. die { $slot-3 }-App für die { $slot-4 } kommt dazu und braucht watchOS 26 oder neuer.
 
 site.mobile.getthesolstoneapponyourphone = hol dir die { $slot-1 }-App auf dein Telefon oder Tablet. auf { $slot-2 } und { $slot-3 } ist sie kostenlos im { $slot-4 }, wo sie als { $slot-5 } gelistet ist. auf { $slot-6 } ist sie kostenlos bei { $slot-7 }. was du teilst, geht in dein Journal, und dein Journal ist immer privat, nur deins.
 
@@ -2962,7 +2962,7 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } auf deinem Telefon oder Ta
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } auf deinem Telefon oder Tablet · { $slot-2 }, { $slot-3 } und { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = die { $slot-1 }-App auf deinem Telefon oder Tablet koppelt sich mit deinem Journal auf einem Mac-, { $slot-2 }- oder { $slot-3 }-Computer, der dir gehört. richte das ein, wenn du es noch nicht hast; dort leben deine Erinnerungen. { $slot-4 }loslegen{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = die { $slot-1 }-App auf deinem Telefon oder Tablet koppelt sich mit deinem Journal auf einem Mac-, { $slot-2 }- oder { $slot-3 }-Computer, der dir gehört. richte das ein, falls noch nicht geschehen; dort leben deine Erinnerungen. { $slot-4 }loslegen{ $slot-5 }
 
 site.n404.brand = Marke
 
@@ -2972,7 +2972,7 @@ site.n404.mobile = mobil
 
 site.page404.backtosolstoneapp = zurück zu { $slot-1 }
 
-site.page404.everydownload = jeder Download
+site.page404.everydownload = alle Downloads
 
 site.page404.helpfullinks = hilfreiche Links
 
@@ -3044,7 +3044,7 @@ site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } fragt dich
 
 site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 } gewährt diese, wenn die App installiert wird. du wirst danach nicht gefragt, weil keine dieser Berechtigungen für sich Zugriff auf etwas Privates gibt.
 
-site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } verlangt von einer App, anzugeben, welche Arbeit sie weiter tut, mit einem dauerhaften Hinweis, während du in einer anderen App bist. das ist diese Angabe, und sie gewähren nichts. Mikrofon, Kamera und Standort und die Frage von { $slot-2 }, wenn du die Bildschirmquelle einschaltest, sind weiterhin die Schwelle.
+site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 } verlangt von einer App, anzugeben, welche Arbeit sie weiter tut, mit einem dauerhaften Hinweis, während du in einer anderen App bist. sie sind diese Angabe, und sie gewähren nichts. Mikrofon, Kamera und Standort und die Frage von { $slot-2 }, wenn du die Bildschirmquelle einschaltest, sind weiterhin die Schwelle.
 
 site.pagedownloadandroid.checkthefileisours = prüfe, ob die Datei von uns ist
 
@@ -3074,15 +3074,15 @@ site.pagedownloadandroid.soaplacecansitalongsidewhat = damit in deinem Journal n
 
 site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } ist bei { $slot-2 }{ $slot-3 }{ $slot-4 }. hier kannst du sie auch direkt herunterladen: dieselbe App, von uns signiert, auf unserem eigenen Server, für ein Telefon ohne { $slot-5 } oder für alle, die es lieber nicht nutzen. sie kommt nicht aus einem Store, also behandelt { $slot-6 } sie als App aus einer Quelle, die es nicht erkennt, und bittet dich, sie zu erlauben, in den Schritten unten. wenn du die Datei lieber selbst prüfst, bevor du sie ausführst, brauchst du dafür einen Computer, und das steht weiter unten auf dieser Seite.
 
-site.pagedownloadandroid.sotheappcanremindyouafter = damit die App dich, nachdem du dein Telefon neu gestartet hast, daran erinnern kann, dass Audio, Kamera oder Ortung warten, weil du sie an gelassen hast. die App zu öffnen startet sie wieder.
+site.pagedownloadandroid.sotheappcanremindyouafter = damit die App dich, nachdem du dein Telefon neu gestartet hast, daran erinnern kann, dass Audio, Kamera oder Ortung warten, weil du sie angelassen hast. die App zu öffnen startet sie wieder.
 
 site.pagedownloadandroid.sotheappsowninternalmessages = damit die eigenen internen Nachrichten der App von anderen Apps auf deinem Telefon nicht gelesen werden können. die App definiert diese Berechtigung über eine AndroidX-Bibliothek für sich selbst. nichts anderes kann diese Berechtigung je erhalten.
 
-site.pagedownloadandroid.sotheongoingnoticestayswhereyou = damit der dauerhafte Hinweis sichtbar bleibt, und nicht eingeklappt wird.
+site.pagedownloadandroid.sotheongoingnoticestayswhereyou = damit der dauerhafte Hinweis sichtbar bleibt und nicht eingeklappt wird.
 
 site.pagedownloadandroid.soyoucanseetheongoingnotice = damit du den dauerhaften Hinweis siehst, während Audio, Kamera, Ortung oder der Bildschirm an ist, davon erfährst, wenn eines stoppt, und Benachrichtigungen aus deinem Journal siehst, wenn du sie einschaltest. sag nein, und die Quellen laufen weiter; du verlierst die Hinweise, und du kannst sie später in den Einstellungen einschalten. { $slot-1 } 12 und früher fragt nicht und erlaubt sie ab der Installation.
 
-site.pagedownloadandroid.thatlistisreadoutofthe = diese Liste wird aus der Datei gelesen, die du gleich herunterlädst, nicht aus unserem Quelltext. { $slot-1 } mischt Berechtigungen aus den Bibliotheken ein, auf denen eine App aufbaut, und die letzten beiden oben kommen so an. lies sie selbst, wenn du die Build-Tools von { $slot-2 } hast:
+site.pagedownloadandroid.thatlistisreadoutofthe = diese Liste wird aus der Datei gelesen, die du gleich herunterlädst, nicht aus unserem Quelltext. { $slot-1 } fügt Berechtigungen aus den Bibliotheken hinzu, auf denen eine App aufbaut, und so sind die letzten beiden oben dazugekommen. lies sie selbst, wenn du die Build-Tools von { $slot-2 } hast:
 
 site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = das gibt mehrere Digests je Signierer aus. zu vergleichen ist die Zeile, die { $slot-1 } lautet, nicht die SHA-1- oder MD5-Zeilen darunter: das sind andere Werte, und sie werden nicht passen.
 
@@ -3096,7 +3096,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = die, die { $slot
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = die zitierten Wörter unten sind die von { $slot-1 } selbst, abgelesen von einem Samsung Galaxy, auf dem { $slot-2 } 16 läuft. Telefonhersteller ändern diesen Wortlaut, also sagt dein Telefon es vielleicht etwas anders. die zwei Dinge, die du erlaubst, sind auf jedem { $slot-3 } seit 8.0 dieselben.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = in dieser App gibt es keinen Analytik-Code und keinen Tracking-Code. die Quelle ist unten verlinkt, und der Build verweigert die Abhängigkeiten für Analytik und Absturzberichte, die er nennt. was die App entgegennimmt, geht an das Journal, mit dem du sie gekoppelt hast, auf einem Computer, den du selbst betreibst. dieses Journal von außerhalb deines eigenen Netzwerks zu erreichen geht über das private Netzwerk, und wenn das das Relay ist, das { $slot-1 } betreibt, statt eines Netzwerks, das du selbst betreibst, lässt es verschlüsselte Bytes durch, die es nicht lesen kann. dein Journal ist immer privat, nur deins.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = in dieser App gibt es keinen Analytik-Code und keinen Tracking-Code. der Quellcode ist unten verlinkt, und der Build verweigert die Abhängigkeiten für Analytik und Absturzberichte, die er nennt. was die App entgegennimmt, geht an das Journal, mit dem du sie gekoppelt hast, auf einem Computer, den du selbst betreibst. dieses Journal von außerhalb deines eigenen Netzwerks zu erreichen geht über das private Netzwerk, und wenn das das Relay ist, das { $slot-1 } betreibt, statt eines Netzwerks, das du selbst betreibst, lässt es verschlüsselte Bytes durch, die es nicht lesen kann. dein Journal ist immer privat, nur deins.
 
 site.pagedownloadandroid.thescreensourceisntonthat = die Bildschirmquelle ist nicht auf dieser Liste. { $slot-1 } fragt getrennt danach, wenn du sie einschaltest. nach einem Neustart deines Telefons bleibt sie aus, bis du sie wieder einschaltest.
 
@@ -3110,15 +3110,15 @@ site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }das brau
 
 site.pagedownloadandroid.tofinishapieceofworkrather = um ein Stück Arbeit zu Ende zu bringen, statt es halb fertig liegen zu lassen, wenn der Bildschirm ausgeht. das hier kommt aus der Bibliothek background-work von AndroidX, nicht aus unserem Code.
 
-site.pagedownloadandroid.soalargefileyouimportcan = damit eine große Datei, die du importierst, weiter an dein Journal gesendet werden kann, während du eine andere App nutzt. Eine Benachrichtigung zeigt den Fortschritt und lässt dich den Import abbrechen. Android 14 und neuer nutzt diese Berechtigung.
+site.pagedownloadandroid.soalargefileyouimportcan = damit eine große Datei, die du importierst, weiter an dein Journal gesendet werden kann, während du eine andere App nutzt. eine Benachrichtigung zeigt den Fortschritt und lässt dich den Import abbrechen. Android 14 und neuer nutzt diese Berechtigung.
 
 site.pagedownloadandroid.toreachthejournalyoupairedwith = um das Journal zu erreichen, mit dem du die App gekoppelt hast, und um zu erkennen, ob die Netzwerkverbindung fehlt oder das Journal nicht erreichbar ist.
 
 site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = schalte das USB-Debugging wieder aus, wenn du fertig bist. die zwei Befehle geben denselben Wert in verschiedener Form aus, und beide sind der Fingerabdruck oben: { $slot-1 } gibt ihn in Kleinbuchstaben ohne Doppelpunkte aus, das Telefon in Großbuchstaben mit Doppelpunkten.
 
-site.pagedownloadandroid.twothingsuseitthecamerasource = zwei Dinge nutzen es: die Kameraquelle und der Scanner, der den Kopplungscode aus deinem Journal liest. gefragt, wenn du eines von beiden erreichst.
+site.pagedownloadandroid.twothingsuseitthecamerasource = zwei Dinge nutzen sie: die Kameraquelle und der Scanner, der den Kopplungscode aus deinem Journal liest. gefragt, wenn du eines von beiden erreichst.
 
-site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }Aktualisierungen.{ $slot-2 } diese Kopie aktualisiert sich nicht selbst: was du installierst, bleibt auf dieser Version, bis du hierher zurückkommst und eine neuere installierst. eine Kopie von hier und eine Kopie von { $slot-3 } sind mit verschiedenen Schlüsseln signiert, also kann keine die andere aktualisieren. um von der einen zur anderen zu wechseln, deinstalliere die, die du hast, installiere die andere und kopple sie erneut. alles auf dem Telefon, das dein Journal noch nicht erreicht hat, geht beim Deinstallieren verloren.
+site.pagedownloadandroid.updatesthiscopydoesnotupdateitself = { $slot-1 }Aktualisierungen.{ $slot-2 } diese Kopie aktualisiert sich nicht selbst: was du installierst, bleibt auf dieser Version, bis du hierher zurückkommst und eine neuere installierst. eine Kopie von hier und eine Kopie von { $slot-3 } sind mit verschiedenen Schlüsseln signiert, also kann keine die andere aktualisieren. um von der einen zur anderen zu wechseln, deinstalliere die, die du hast, installiere die andere und kopple sie erneut. alles auf dem Telefon, was noch nicht in deinem Journal angekommen ist, geht beim Deinstallieren verloren.
 
 site.pagedownloadandroid.whatitisfor = wofür es da ist
 
@@ -3126,7 +3126,7 @@ site.pagedownloadandroid.whattheappasksyoufor = wonach die App dich fragt
 
 site.pagedownloadandroid.whatyouwillbeasked = wonach du gefragt wirst
 
-site.pagedownloadandroid.youdonothavetotakeour = du musst uns nicht beim Wort nehmen für das, was du heruntergeladen hast. es gibt zwei Dinge zu prüfen, und sie prüfen unterschiedliche Dinge: der Digest sagt, dass du die Bytes bekommen hast, die wir veröffentlicht haben, und das Signaturzertifikat sagt, dass wir es sind, die sie gebaut haben.
+site.pagedownloadandroid.youdonothavetotakeour = bei dem, was du heruntergeladen hast, musst du dich nicht auf unser Wort verlassen. es gibt zwei Dinge zu prüfen, und sie prüfen unterschiedliche Dinge: der Digest sagt, dass du die Bytes bekommen hast, die wir veröffentlicht haben, und das Signaturzertifikat sagt, dass wir es sind, die sie gebaut haben.
 
 site.pagedownloadjournal.alreadyhavethejournalapp = hast du die Journal-App schon?
 
@@ -3256,7 +3256,7 @@ site.pagedownloadwindows.onanarm64pcwindows11runs = auf einem arm64-PC führt { 
 
 site.pagedownloadwindows.opentheinstallerthenfollowthesteps = öffne das Installationsprogramm und folge dann den Schritten in der { $slot-1 }-App. Mikrofon, Systemaudio und Bildschirm sind bei einer neuen Installation aus. schalte jedes ein, das du mit deinem Journal teilen willst, prüfe, dass es funktioniert, oder wähle { $slot-2 }nicht jetzt{ $slot-3 }. du kannst die Einrichtung auch abschließen, wenn alle drei Quellen ausgeschaltet bleiben.
 
-site.pagedownloadwindows.signedbysolpbcwhileoursigning = signiert von { $slot-1 }. während der Ruf unserer Signatur wächst, kann { $slot-2 } warnen, dass die Prüfung der App nicht gelungen ist, weil sie nicht häufig heruntergeladen wird. der Herausgeber, den es anzeigt, ist { $slot-3 }.
+site.pagedownloadwindows.signedbysolpbcwhileoursigning = signiert von { $slot-1 }. während der Ruf unserer Signatur wächst, kann { $slot-2 } warnen, dass die App nicht überprüft werden konnte, weil sie nicht häufig heruntergeladen wird. der Herausgeber, den es anzeigt, ist { $slot-3 }.
 
 site.pagedownloadwindows.thesolstoneapptakesinwhatyou = die { $slot-1 }-App nimmt entgegen, was du mit ihr auf deinem PC teilst, und alles davon geht in dein Journal. dein Journal kann auf diesem PC leben oder auf einem anderen Computer, der dir gehört. du hast noch kein Journal? { $slot-2 }richte eines ein{ $slot-3 }.
 
@@ -3309,19 +3309,19 @@ site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit c
 
 site.pageindex.reachyourjournalfromyourphonefrom = erreiche dein Journal von deinem Telefon aus, von überall.
 
-site.pageindex.rememberedacrossdayswiththemomentsthat = über Tage hinweg erinnert, mit den Momenten, die sie verknüpfen.
+site.pageindex.rememberedacrossdayswiththemomentsthat = über Tage hinweg im Gedächtnis behalten, mit den Momenten, die sie verknüpfen.
 
 site.pageindex.searchacrossallofit = alles durchsuchen
 
 site.pageindex.seetheservices = die Dienste ansehen →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder zusammengefasst, und kann sie nicht für gezielte Werbung oder Verhaltensprofilierung verwenden. das steht in unseren { $slot-2 }articles of incorporation{ $slot-3 }, und es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden. nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder aggregiert, und kann sie nicht für gezielte Werbung oder Verhaltensprofilierung verwenden. das steht in unseren { $slot-2 }articles of incorporation{ $slot-3 }, und es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden. nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } betreibt ein paar Dienste, wenn du sie willst. für jeden gibt es einen kostenlosen Weg, es selbst zu tun, den wir voll unterstützen, es gibt keine Anbieterbindung, und du musst uns nie bezahlen.
 
 site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
 
-site.pageindex.theagentsyoualreadyusecanwork = die Agenten, die du schon nutzt, können von deinem Journal aus arbeiten. du wählst, welche.
+site.pageindex.theagentsyoualreadyusecanwork = die Agenten, die du schon nutzt, können auf Grundlage deines Journals arbeiten. du wählst, welche.
 
 site.pageindex.thepeopleandprojectsinyourdays = die Personen und Projekte in deinen Tagen
 
@@ -3347,7 +3347,7 @@ site.pageindex.yoursbystructureandopensource = deins, durch die Struktur, und qu
 
 site.pageinstall.addthedesktopapp = die Desktop-App hinzufügen
 
-site.pageinstall.addyourjournaltoyouragentwith = füge dein Journal deinem Agenten mit der Zeile hinzu, die die Agenten-App dafür zeigt. auf jedem Computer weist diese Zeile deinen Agenten auf { $slot-1 }.
+site.pageinstall.addyourjournaltoyouragentwith = füge dein Journal deinem Agenten mit der Zeile hinzu, die die Agenten-App dafür zeigt. auf jedem Computer verweist diese Zeile deinen Agenten auf { $slot-1 }.
 
 site.pageinstall.afterconnectingchooseopenyourjournalin = nach dem Verbinden wähle { $slot-1 }dein Journal öffnen{ $slot-2 } in der { $slot-3 }-App.
 
@@ -3361,7 +3361,7 @@ site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 oder höher. kostenlos
 
 site.pageinstall.anyagentthatspeaksmcpcanconnect = jeder Agent, der MCP spricht, kann sich von demselben Computer aus mit deinem Journal verbinden. über diese Verbindung kann dein Agent dein Journal durchsuchen und lesen und dort eigene Notizen behalten. er kann sonst nichts hinzufügen, ändern oder löschen.
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = nimm deinen eigenen Anbieterschlüssel mit ({ $slot-1 }, Gemini oder GPT) oder nutze eine { $slot-2 }-kompatible Adresse, die du betreibst. dein Anbieter sieht, was dein Journal ihm zum Denken sendet, zu seinen eigenen Bedingungen, und du bezahlst ihn direkt. die Verbindung läuft nie über { $slot-3 }.
+site.pageinstall.bringyourownproviderkeyclaudegemini = bring deinen eigenen Anbieterschlüssel mit ({ $slot-1 }, Gemini oder GPT) oder nutze eine { $slot-2 }-kompatible Adresse, die du betreibst. dein Anbieter sieht, was dein Journal ihm zum Denken sendet, zu seinen eigenen Bedingungen, und du bezahlst ihn direkt. die Verbindung läuft nie über { $slot-3 }.
 
 site.pageinstall.checkitsoursbothmacapps = { $slot-1 }prüfe, dass es von uns ist.{ $slot-2 } beide Mac-Apps sind von { $slot-3 } signiert und von Apple notarisiert. die signierten Datensätze der Veröffentlichungen des Journals liegen auf { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
@@ -3433,7 +3433,7 @@ site.pageinstall.howsolstonemeworks = wie { $slot-1 } funktioniert
 
 site.pageinstall.install = installieren
 
-site.pageinstall.installandopenthesolstoneappin = installiere die { $slot-1 }-App und öffne sie. wähle in den Einstellungen { $slot-2 }Journal{ $slot-3 } zum Verbinden. bei einem Journal auf deinem Mac bestätige das, das sie findet. folge den Fragen, um zu wählen, was du teilst.
+site.pageinstall.installandopenthesolstoneappin = installiere die { $slot-1 }-App und öffne sie. wähle in den Einstellungen { $slot-2 }Journal{ $slot-3 } zum Verbinden. bei einem Journal auf deinem Mac bestätige das gefundene Journal. folge den Fragen, um zu wählen, was du teilst.
 
 site.pageinstall.installbothapps = beide Apps installieren
 
@@ -3457,7 +3457,7 @@ site.pageinstall.journalonanothercomputer = Journal auf einem anderen Computer?
 
 site.pageinstall.localthedefault = lokal, die Vorgabe
 
-site.pageinstall.makeyourjournalyours = mach dein Journal zu deinem
+site.pageinstall.makeyourjournalyours = mach dein Journal zu deinem eigenen
 
 site.pageinstall.microphonesystemaudioandscreenstartoff = Mikrofon, Systemaudio und Bildschirm sind bei einer neuen Installation aus. schalte jedes ein, das du mit deinem Journal teilen willst, prüfe, dass es funktioniert, oder wähle { $slot-1 }nicht jetzt{ $slot-2 }. du kannst die Einrichtung auch abschließen, wenn alle drei Quellen ausgeschaltet bleiben.
 
@@ -3511,7 +3511,7 @@ site.pageinstall.thefullreferenceforconnectinganagent = die vollständige Refere
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = das Installationsprogramm öffnet die Ersteinrichtung in deinem Browser. wenn es das nicht kann, nimm den Link, den es ausgibt. auf einem Computer ohne grafische Oberfläche gibt es außerdem aus, wie du die Ersteinrichtung von einem anderen Computer aus öffnest.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen; dein lokales Netzwerk, um dein Journal zu erreichen; und Benachrichtigungen, wenn du sie einschaltest. die App fragt nach deinem genauen Standort; du kannst ungefähr wählen, wenn sie fragt, oder später in den Einstellungen. dein Bildschirm geht nur in dein Journal, während du ihn überträgst: du startest die Übertragung aus der App, { $slot-1 } zeigt seinen eigenen Dialog für die Bildschirmübertragung, und du beendest sie dort oder über den roten Balken oben auf deinem Bildschirm.
+site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen; dein lokales Netzwerk, um dein Journal zu erreichen; und Benachrichtigungen, wenn du sie einschaltest. die App fragt nach deinem genauen Standort; du kannst den ungefähren Standort wählen, wenn sie fragt, oder später in den Einstellungen. dein Bildschirm geht nur in dein Journal, während du ihn überträgst: du startest die Übertragung aus der App, { $slot-1 } zeigt seinen eigenen Dialog für die Bildschirmübertragung, und du beendest sie dort oder über den roten Balken oben auf deinem Bildschirm.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen oder wenn du sie als Quelle einschaltest; und Benachrichtigungen beim ersten Mal, wenn du zu teilen anfängst.
 
@@ -3549,13 +3549,13 @@ site.pageinstall.whenyoucontinuefromthejournalwindow = wenn du aus dem Journal-F
 
 site.pageinstall.wheredoesthethinkinghappen = wo findet das Denken statt?
 
-site.pageinstall.whileoursigningreputationbuildswindowsmay = während der Ruf unserer Signatur wächst, kann { $slot-1 } warnen, dass die Prüfung der { $slot-2 }-App nicht gelungen ist, weil sie nicht häufig heruntergeladen wird. der Herausgeber, den es anzeigt, ist { $slot-3 }. danach wählst du in der { $slot-4 }-App, was du teilst.
+site.pageinstall.whileoursigningreputationbuildswindowsmay = während der Ruf unserer Signatur wächst, kann { $slot-1 } warnen, dass die { $slot-2 }-App nicht überprüft werden konnte, weil sie nicht häufig heruntergeladen wird. der Herausgeber, den es anzeigt, ist { $slot-3 }. danach wählst du in der { $slot-4 }-App, was du teilst.
 
 site.pageinstall.withaudioonthevoicesofpeople = mit Audio an können auch die Stimmen von Personen um dich herum in dein Journal gehen, also sag ihnen vorher Bescheid. { $slot-1 }{ $slot-2 } und Aufnahmegesetze{ $slot-3 }
 
 site.pageinstall.youcanpauseanysourceorturn = du kannst jede Quelle aus der { $slot-1 }-App heraus pausieren oder ausschalten.
 
-site.pageinstall.yourbrowseropensyourjournalspage = dein Browser öffnet die Seite deines Journals. gib den Code ein, wähle, was der Agent sehen darf, und verbinde.
+site.pageinstall.yourbrowseropensyourjournalspage = dein Browser öffnet die Seite deines Journals. gib den Code ein, wähle, was der Agent sehen darf, und verbinde ihn.
 
 site.pageinstall.yourdesktopaskswhichscreentoshare = deine Desktop-Umgebung fragt, welchen Bildschirm du teilen willst, wenn du deinen Bildschirm als Quelle einschaltest.
 
@@ -3589,7 +3589,7 @@ site.pageintegrate.anywhereatyourowndomain = überall, auf deiner eigenen Domain
 
 site.pageintegrate.anywherethroughsolstoneme = überall, über { $slot-1 }
 
-site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }genehmige es.{ $slot-2 } dein Browser öffnet eine Seite, die dein Journal ausliefert. gib den Code ein, wähle, was der Agent sehen darf (nächster Abschnitt), und verbinde.
+site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }genehmige es.{ $slot-2 } dein Browser öffnet eine Seite, die dein Journal ausliefert. gib den Code ein, wähle, was der Agent sehen darf (nächster Abschnitt), und verbinde ihn.
 
 site.pageintegrate.ascriptonthejournalscomputer = ein Skript auf dem Computer des Journals: einen Schlüssel verwenden
 
@@ -3649,7 +3649,7 @@ site.pageintegrate.forexamplewithtranscriptsonlylimitedto = zum Beispiel, nur mi
 
 site.pageintegrate.geminicli = { $slot-1 }
 
-site.pageintegrate.grantswholejournalfacetskinds = Zugriffsfreigabeen: ganzes Journal, Facetten, Arten
+site.pageintegrate.grantswholejournalfacetskinds = Zugriffsfreigaben: ganzes Journal, Facetten, Arten
 
 site.pageintegrate.howagrantshapeswhattheagent = wie eine Zugriffsfreigabe prägt, was der Agent sieht
 
@@ -3667,7 +3667,7 @@ site.pageintegrate.itsownnotes = eigene Notizen
 
 site.pageintegrate.journaltextinwhatthetoolsreturn = enthält der Journaltext in einer Werkzeugantwort Link-, Bild- oder { $slot-1 }-Markup, verwendet er dafür Markdown-Escapes. im { $slot-2 }-Text eines Ergebnisses erscheinen auch die Trennzeichen für Links, Bilder und { $slot-3 } als { $slot-4 }-Escapes. { $slot-5 } gibt die eigenen Notizen deines Agenten so zurück, wie er sie geschrieben hat.
 
-site.pageintegrate.keysworkatthejournalsown = Schlüssel funktionieren auf dem eigenen Computer des Journals und über { $slot-1 }. die Wege per WLAN oder VPN und über die eigene Domain nehmen nur angemeldete Agenten an. { $slot-2 } und { $slot-3 } verwalten sie, und { $slot-4 } / { $slot-5 } verwalten die Zugriffsfreigabeen.
+site.pageintegrate.keysworkatthejournalsown = Schlüssel funktionieren auf dem eigenen Computer des Journals und über { $slot-1 }. die Wege per WLAN oder VPN und über die eigene Domain nehmen nur angemeldete Agenten an. { $slot-2 } und { $slot-3 } verwalten sie, und { $slot-4 } / { $slot-5 } verwalten die Zugriffsfreigaben.
 
 site.pageintegrate.limit = Grenze
 
@@ -3681,11 +3681,11 @@ site.pageintegrate.n16peragentendafter30minutes = 16 pro Agent · enden nach 30 
 
 site.pageintegrate.n200kb = 200 KB
 
-site.pageintegrate.n20notes65536bytes = 20 Notizen · 65,536 Bytes
+site.pageintegrate.n20notes65536bytes = 20 Notizen · 65.536 Bytes
 
 site.pageintegrate.n256atonce64onthewifi = 256 auf einmal (64 auf den Wegen per WLAN oder VPN und über die eigene Domain)
 
-site.pageintegrate.n32768bytes = 32,768 Bytes
+site.pageintegrate.n32768bytes = 32.768 Bytes
 
 site.pageintegrate.n8charactersoneuse10minutesone = 8 Zeichen · einmal verwendbar · 10 Minuten · ein Weg · nur ein offener Code zugleich
 
@@ -3695,7 +3695,7 @@ site.pageintegrate.nothing = nichts
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1, vom Journal gehostet (PKCE S256), oder ein Schlüssel, den du für ein Skript erstellst
 
-site.pageintegrate.off5yrtherelaypassesencrypted = aus. $5/yr. das Relay leitet verschlüsselte Bytes durch, und das Journal hält das Zertifikat.
+site.pageintegrate.off5yrtherelaypassesencrypted = aus. $5/Jahr. das Relay leitet verschlüsselte Bytes durch, und das Journal hält das Zertifikat.
 
 site.pageintegrate.offers = bietet
 
@@ -3717,7 +3717,7 @@ site.pageintegrate.openconnections = offene Verbindungen
 
 site.pageintegrate.pairingcode = Kopplungscode
 
-site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }wähle, wo der Agent läuft.{ $slot-2 } öffne in deinem Journal { $slot-3 }Agenten{ $slot-4 } und wähle { $slot-5 }einen Agenten verbinden{ $slot-6 }. der Weg bestimmt die Adresse:
+site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }wähle, wo der Agent läuft.{ $slot-2 } öffne in deinem Journal { $slot-3 }Agenten{ $slot-4 } und wähle { $slot-5 }Agenten verbinden{ $slot-6 }. der Weg bestimmt die Adresse:
 
 site.pageintegrate.policy = Richtlinie
 
@@ -3929,7 +3929,7 @@ site.releases.thesearetheiphoneappsown = hier stehen die Änderungen an der { $s
 
 site.releases.thesearethejournalsownchanges = das sind die eigenen Änderungen des Journals auf dem Mac: dein Journal, sein Fenster und seine Aktualisierungen.
 
-site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Desktop-Integration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Schreibtisch.
+site.releases.thesearethelinuxappsown = hier stehen die Änderungen an der { $slot-1 }-App selbst: die Installation, der { $slot-2 }-Dienst, die Desktop-Integration und wie die App dein Journal erreicht. die { $slot-3 }-App läuft auf deinem { $slot-4 }-Desktop.
 
 site.releases.thesearethemacappsown = das sind die eigenen Änderungen der Mac-App: Installationsprogramm, Menüleiste, Einstellungen und automatische Aktualisierung. die { $slot-1 }-App läuft auf deinem Mac.
 
@@ -3959,7 +3959,7 @@ site.releasestreams.macapp = Mac-App
 
 site.releasestreams.releasenotesfor = Versionshinweise für:
 
-site.releasestreams.releasestreams = Veröffentlichungsströme
+site.releasestreams.releasestreams = Veröffentlichungsreihen
 
 site.releasestreams.wearosapp = { $slot-1 }-App
 
@@ -3981,7 +3981,7 @@ site.skill.solstoneinstallation = { $slot-1 }-Installation
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = die Anleitung umfasst Plattformen, Voraussetzungen, Installation, Ersteinrichtung, Überprüfung des Dienstes, die Installation der { $slot-1 }-App auf anderen Geräten und die Übergabe an einen Menschen.
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **Coding-Agent-skill:** die Einrichtung auf { $slot-1 } fügt die skill nur dort hinzu, wo { $slot-2 }, { $slot-3 } oder { $slot-4 } schon eingerichtet ist. nach dem Einrichten eines weiteren Agenten führe { $slot-5 } aus.
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **Coding-Agent-Skill:** die Einrichtung auf { $slot-1 } fügt den Skill nur dort hinzu, wo { $slot-2 }, { $slot-3 } oder { $slot-4 } schon eingerichtet ist. nach dem Einrichten eines weiteren Agenten führe { $slot-5 } aus.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **konfigurieren:** folge auf { $slot-1 } der Ersteinrichtungsseite, die das Installationsprogramm ausgibt. öffne auf { $slot-2 } journal aus dem Startmenü. öffne auf dem Mac die Journal-App. lass die Person mit dem Journal die Ersteinrichtung abschließen.
 
@@ -3989,7 +3989,7 @@ site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **Dokumente:** 
 
 site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = installiere und konfiguriere { $slot-1 }, eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. wenn du gebeten wirst, { $slot-3 } zu installieren oder { $slot-4 } einzurichten, oder wenn jemand { $slot-5 } erwähnt. { $slot-6 } (x86_64 und aarch64), { $slot-7 } auf Apple Silicon, und { $slot-8 } 10 (22H2) oder 11 auf x64, oder { $slot-9 } 11 auf arm64.
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **installieren auf { $slot-1 }:** füge zuerst die { $slot-2 }-Laufzeitumgebung hinzu, falls sie fehlt ({ $slot-3 }, { $slot-4 } oder { $slot-5 }). das Installationsprogramm verwendet { $slot-6 } und lädt bei Bedarf eine angeheftete Kopie herunter. führe dann { $slot-7 } aus. ohne { $slot-8 } fragt das Installationsprogramm, was installiert werden soll, und ohne ein Terminal, das antworten kann, hält es an. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. das Installationsprogramm überprüft die signierte Veröffentlichung und ihre Digests. um stattdessen die Paketverwaltung des Systems zu verwenden, füge { $slot-9 } hinzu (es installiert das signierte { $slot-10 } oder { $slot-11 } mit apt oder dnf), oder füge das signierte apt-, dnf- oder zypper-Repository aus { $slot-12 } hinzu ({ $slot-13 }, { $slot-14 } oder { $slot-15 }, dann { $slot-16 } unter dem Systemkonto der Person mit dem Journal). ein { $slot-17 } oder { $slot-18 }, das jemand von Hand installiert hat, wird beim ersten Lauf des Installationsprogramms darauf gegen die signierte Veröffentlichung geprüft und vermerkt, mit { $slot-19 } oder { $slot-20 }.
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **installieren auf { $slot-1 }:** füge zuerst die { $slot-2 }-Laufzeitumgebung hinzu, falls sie fehlt ({ $slot-3 }, { $slot-4 } oder { $slot-5 }). das Installationsprogramm verwendet { $slot-6 } und lädt bei Bedarf eine gepinnte Kopie herunter. führe dann { $slot-7 } aus. ohne { $slot-8 } fragt das Installationsprogramm, was installiert werden soll, und ohne ein Terminal, das antworten kann, hält es an. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. das Installationsprogramm überprüft die signierte Veröffentlichung und ihre Digests. um stattdessen die Paketverwaltung des Systems zu verwenden, füge { $slot-9 } hinzu (es installiert das signierte { $slot-10 } oder { $slot-11 } mit apt oder dnf), oder füge das signierte apt-, dnf- oder zypper-Repository aus { $slot-12 } hinzu ({ $slot-13 }, { $slot-14 } oder { $slot-15 }, dann { $slot-16 } unter dem Systemkonto der Person mit dem Journal). ein { $slot-17 } oder { $slot-18 }, das jemand von Hand installiert hat, wird beim ersten Lauf des Installationsprogramms darauf gegen die signierte Veröffentlichung geprüft und vermerkt, mit { $slot-19 } oder { $slot-20 }.
 
 site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **installieren auf dem Mac:** { $slot-1 }. verwende { $slot-2 }, um beide Mac-Apps zu installieren. das Installationsprogramm überprüft die signierten, notarisierten Bundles und legt sie in { $slot-3 } ab.
 
@@ -4015,9 +4015,9 @@ site.worker.aboutgb = etwa { $size } GB
 
 site.worker.aboutmb = etwa { $size } MB
 
-site.worker.androiddigest = wir veröffentlichen es neben der Datei, unter { $slot-1 }{ $url }{ $slot-2 }.
+site.worker.androiddigest = wir veröffentlichen ihn neben der Datei, unter { $slot-1 }{ $url }{ $slot-2 }.
 
-site.worker.androiddigestfallback = wir veröffentlichen es neben der Datei unter { $slot-1 }{ $url }{ $slot-2 }. verwende diese Kopie zum Prüfen.
+site.worker.androiddigestfallback = wir veröffentlichen ihn neben der Datei unter { $slot-1 }{ $url }{ $slot-2 }. verwende diese Kopie zum Prüfen.
 
 site.worker.androidversion = Version { $version } { $slot-1 } für { $slot-2 } 8.0 und neuer
 
@@ -4047,7 +4047,7 @@ site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, und
 
-site.integrate.cycleandpregnancyneedsbodyandits = Einträge zu Zyklus und Schwangerschaft (Menstruationszyklus, Fruchtbarkeit, Schwangerschaft und zugehörige Einträge aus { $slot-1 } oder { $slot-2 }) bleiben bei einer einfachen Zugriffsfreigabe für Körper verborgen. Sie brauchen Körper und dessen Option "Zyklus und Schwangerschaft", freigegeben als { $slot-3 }. In bestehenden Verbindungen mit Zugriff auf Körper bleiben sie verborgen, bis du diese Option einschaltest.
+site.integrate.cycleandpregnancyneedsbodyandits = Einträge zu Zyklus und Schwangerschaft (Menstruationszyklus, Fruchtbarkeit, Schwangerschaft und zugehörige Einträge aus { $slot-1 } oder { $slot-2 }) bleiben bei einer einfachen Zugriffsfreigabe für Körper verborgen. sie brauchen Körper und dessen Option "Zyklus und Schwangerschaft", freigegeben als { $slot-3 }. in bestehenden Verbindungen mit Zugriff auf Körper bleiben sie verborgen, bis du diese Option einschaltest.
 
 site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } filtert seine eigenen Zeilen und hat weder { $slot-2 } noch { $slot-3 }. { $slot-4 } und { $slot-5 } erwarten einen Namen oder eine Referenz. eine Entität kann eine Person, ein Projekt, ein Buch, ein Ort oder etwas anderes sein, was dein Journal festhält, abgeglichen über jede Facette, die diese Verbindung lesen darf. { $slot-6 } beschränkt die Ergebnisse auf die von dir genannten Arten der Beteiligung: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } oder { $slot-12 }. { $slot-13 } erwartet einen Aktivitätstyp wie reading oder meeting oder eine Liste mit bis zu 20 Typen. mit { $slot-14 } auf true gibt es kürzere Zeilen, die je Aktivität nur Titel, Facette, Tag, Beginn, Dauer, Art, Quelle, Referenz, Link, andere Facetten und { $slot-15 } enthalten. so lassen sich viele Zeilen auf einmal lesen. in einer Zeile mit { $slot-15 } gibt es keine Quelle, die diese Verbindung lesen darf, daher gibt { $slot-16 } dafür keine zurück.
 
@@ -4055,7 +4055,7 @@ site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 } und { $
 
 site.integrate.tocountamonthorayearinonecall = um einen Monat oder ein Jahr mit einem Aufruf zu zählen, statt es Seite für Seite zu lesen, nutze { $slot-1 } mit { $slot-2 } auf true. es zählt, was die Verbindung lesen darf, nach Datensorte und Quelle. es liefert Monatszahlen je Datensorte, die Tage mit Treffern, die Gesamtdauer von Transkripten und Bildschirmtext in Sekunden und die Wortanzahl in Transkripten, Nachrichten, Notizen und Dokumenten. importierte Gespräche, die gesprochen oder geschrieben sein könnten, brauchen sowohl Transkripte als auch Nachrichten und werden samt ihren Wörtern gesondert als unresolved gezählt. es akzeptiert optional einen Tag oder Datumsbereich und eine Facette. weitere Filter gibt es nicht. ohne Tag oder Bereich zählt es dein ganzes Journal. Zeitabschnitte mit Körperdaten und Strava-Trainings zählen als body. Kalenderereignisse zählen nur, wenn die Verbindung dein ganzes Journal lesen darf und keine Facette angegeben ist. { $slot-3 } gibt mit { $slot-4 }, einer geordneten Liste aus { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } und { $slot-9 }, bis zu 500 Gruppen aus. jede enthält die Anzahl der Aktivitäten, wie viele eine Startzeit haben, wie viele eine Dauer haben, und ihre Gesamtdauer in Sekunden. dazu kommen { $slot-10 } und { $slot-11 }, wobei jede passende Aktivität nur einmal zählt. { $slot-12 } und { $slot-13 } zeigen an, ob weitere Gruppen vorliegen. die Gruppierung nach Person zählt { $slot-14 } und { $slot-15 }, sofern du nicht { $slot-16 } übergibst. { $slot-17 } lässt sich nicht mit { $slot-18 }, { $slot-19 } oder { $slot-20 } kombinieren. { $slot-21 } mit body in { $slot-22 } ergänzt für einen Datumsbereich auf der ersten Seite { $slot-23 }. für jede Quelle und die App oder das Gerät, das die Daten aufgezeichnet hat, enthält es die Gesamtwerte für Bewegung, Schlaf und Herzmessungen für den ganzen Bereich und für jeden Monat, die Zahl der Tage mit Daten und die Daten der Tiefst- und Höchstwerte. unterbrochene Nächte, die am selben Morgen enden, werden zusammengefasst. es wird weder gemittelt noch ein Trend berechnet.
 
-site.integrate.agentsthatsupportmcpresourcescanalso = Agenten, die MCP-Ressourcen unterstützen, können diese Bilder und Ausschnitte auch als Ressourcen lesen. Jeder Bild- oder Audioausschnitt, den ein Tool zurückgibt, enthält eine { $slot-1 } in { $slot-2 }, { $slot-3 } oder { $slot-4 }. Eine Sitzung ab { $slot-5 } erhält nach dem eingebetteten Bild oder Ausschnitt außerdem einen MCP-Block { $slot-6 }. Bei { $slot-7 } oder mit { $slot-8 } entfällt dieser Block. { $slot-9 } listet die Adressen unter { $slot-10 }, die die Verbindung lesen darf: importierte Fotos und Bildschirmfotos, Profilbilder, einen Moment auf dem Bildschirm und Audioausschnitte. Für jede Adresse gelten die jeweils nötigen Datensorten und Optionen. { $slot-11 } gibt eine Ressource als Base64-{ $slot-12 } zurück. Dafür gelten dieselbe Zugriffsfreigabe, Pause und Prüfung wie bei den Tools. In der Aktivität des Agenten steht der Zugriff als { $slot-13 }. { $slot-14 } ist immer leer. Abonnements gibt es nicht. Die Adressen lassen sich nur über eine Verbindung mit der entsprechenden Zugriffsfreigabe lesen. Das Journal erstellt keinen öffentlichen Link.
+site.integrate.agentsthatsupportmcpresourcescanalso = Agenten, die MCP-Ressourcen unterstützen, können diese Bilder und Ausschnitte auch als Ressourcen lesen. jeder Bild- oder Audioausschnitt, den ein Tool zurückgibt, enthält eine { $slot-1 } in { $slot-2 }, { $slot-3 } oder { $slot-4 }. eine Sitzung ab { $slot-5 } erhält nach dem eingebetteten Bild oder Ausschnitt außerdem einen MCP-Block { $slot-6 }. bei { $slot-7 } oder mit { $slot-8 } entfällt dieser Block. { $slot-9 } listet die Adressen unter { $slot-10 }, die die Verbindung lesen darf: importierte Fotos und Bildschirmfotos, Profilbilder, einen Moment auf dem Bildschirm und Audioausschnitte. für jede Adresse gelten die jeweils nötigen Datensorten und Optionen. { $slot-11 } gibt eine Ressource als Base64-{ $slot-12 } zurück. dafür gelten dieselbe Zugriffsfreigabe, Pause und Prüfung wie bei den Tools. in der Aktivität des Agenten steht der Zugriff als { $slot-13 }. { $slot-14 } ist immer leer. Abonnements gibt es nicht. die Adressen lassen sich nur über eine Verbindung mit der entsprechenden Zugriffsfreigabe lesen. das Journal erstellt keinen öffentlichen Link.
 
 site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } und { $slot-3 } akzeptieren { $slot-4 }, um nur die gesprochenen Zeilen einer Person zu erhalten: { $slot-5 } steht für dich. alternativ geht die Entitätsreferenz einer Person, die zusätzlich Zugriff auf Entitäten braucht, oder ein Name oder eine Sprecherbezeichnung aus einem Transkript, etwa { $slot-6 }. Voraussetzung sind Transkripte. bei der Suche lässt sich dieser Filter nicht mit { $slot-7 }, { $slot-8 }, { $slot-9 } oder einer anderen Datensorte als transcripts kombinieren. bei { $slot-2 } lässt er sich mit keinem dieser Filter, keiner Datensorte und keiner Zusammenfassung kombinieren. { $slot-10 } mit { $slot-11 } oder mit { $slot-12 } und { $slot-13 } liest gesprochene Transkripte dieser Tage in zeitlicher Reihenfolge. du kannst die Auswahl über { $slot-14 }, { $slot-15 } oder { $slot-16 } einschränken und mit { $slot-17 } weiterblättern. mit Sprecherfilter fügt { $slot-18 } von 0 bis 5 die Zeilen um jeden Treffer im selben Segment hinzu. bei der Suche liefert { $slot-19 } mit { $slot-20 } jede passende Zeile einer Aufnahme statt nur des besten Treffers. ein Dokument ergibt weiterhin einen Treffer. ein Transkript kann auch vorschlagen, wer gesprochen hat. ein mit "maybe" markierter Vorschlag bleibt aus den Sprecherzahlen und Namensfiltern dieser Person draußen. behalte diese Unsicherheit bei, wenn du die Zeile zitierst.
 
@@ -4063,7 +4063,7 @@ site.integrate.mcpresourcesthepictureandaudioaddresses = MCP-Ressourcen: Adresse
 
 site.integrate.srcresourcesrs = src/resources.rs
 
-site.integrate.workoutcoordinatesfollowplacesdetaillevel = die aus { $slot-1 } importierten Start- und Zielkoordinaten eines Trainings folgen der Detailstufe für Orte dieser Verbindung. Genaue Orte teilen genaue Koordinaten, Gebiete von etwa 1 km teilen Rasterzellen von etwa 1 km. Nur Namen oder keine Orte lassen die Koordinaten weg. Trainingsnamen, Ortsnamen und Trainingsstatistiken bleiben erhalten.
+site.integrate.workoutcoordinatesfollowplacesdetaillevel = die aus { $slot-1 } importierten Start- und Zielkoordinaten eines Trainings folgen der Detailstufe für Orte dieser Verbindung. genaue Standorte teilen genaue Koordinaten, ~1-km-Bereiche teilen Rasterzellen von etwa 1 km. nur Namen oder keine Orte lassen die Koordinaten weg. Trainingsnamen, Ortsnamen und Trainingsstatistiken bleiben erhalten.
 
 site.integrate.searchwithsummarysettotruecounts = { $slot-1 } mit { $slot-2 } auf true zählt, statt aufzulisten: die Gesamtzahl der Treffer, die Tage mit einem Treffer, den ersten und letzten davon sowie Zählungen nach Monat und Datensorte, über bis zu 10.000 Einträge mit allen angewendeten Filtern. { $slot-3 } zeigt an, dass die Zählung vorzeitig endete. es lässt sich nicht mit { $slot-4 }, { $slot-5 } oder { $slot-6 } kombinieren. { $slot-6 } auf true liefert kürzere Zeilen ohne Vorschauen, Beschreibungen oder Listen von Personen und Orten. { $slot-7 } auf { $slot-8 } behält je Tag nur den besten Treffer, damit wenige geschäftige Tage nicht die ruhigeren verdrängen. ohne Zusammenfassung liefert jede Seite { $slot-9 } und { $slot-10 }, also wie viele Ergebnisse und Tage sie enthält; { $slot-11 } sagt, ob { $slot-12 } weiterliest, und { $slot-13 } sagt, ob weitere Treffer übrig sind oder die Suche nicht alles prüfen konnte. { $slot-14 } liefert dasselbe, wenn ein Suchfilter genutzt wird.
 
@@ -4080,7 +4080,7 @@ site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }geteilte Erinne
 
 site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } akzeptiert einen Anzeigenamen, eine Entitätsreferenz wie eine von { $slot-2 } gelieferte, oder die ID und Facette einer Entität in der Form { $slot-3 }. eine ID allein wird als einfacher Text gelesen. { $slot-4 } schränkt ein, welche Aktivitäten durchsucht werden. eine Aktivität, die jemanden nur über einen Anzeigenamen nennt, kann auf zwei Entitäten mit diesem Namen zutreffen.
 
-site.integrate.listactivitieswithfieldsreturnsonlythecolumns = { $slot-1 } mit { $slot-2 } gibt für jede Aktivität nur die von dir gewählten Spalten zurück: { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, { $slot-14 }, { $slot-15 }, { $slot-16 } und { $slot-17 }. { $slot-18 } ist die Uhrzeit im Format HH:MM:SS in der Zeitzone deines Journals. { $slot-19 } braucht Orte und { $slot-20 } braucht Entitäten; { $slot-21 } und { $slot-22 } stammen aus der Aktivität, und eine Spalte ohne Inhalt wird in dieser Zeile weggelassen. eine Seite fasst bis zu 1.000 Aktivitäten und bis zu 192 KiB an Aktivitätszeilen, je nachdem, was zuerst erreicht wird. übergib { $slot-23 } mit denselben Filtern und Feldern als { $slot-24 }, um die nächste Seite zu lesen. eine Aktivität, die allein zu groß für eine Seite ist, liefert einen Fehler: frage weniger Felder ab oder lies die vollständigen Zeilen dieses Tages. { $slot-25 } lässt sich nicht mit { $slot-26 } oder { $slot-27 } kombinieren. mit { $slot-28 } ist der Standardwert für { $slot-29 } 1.000; ohne diese Angabe liegt er bei 10 bis höchstens 100.
+site.integrate.listactivitieswithfieldsreturnsonlythecolumns = { $slot-1 } mit { $slot-2 } gibt für jede Aktivität nur die von dir gewählten Spalten zurück: { $slot-3 }, { $slot-4 }, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, { $slot-14 }, { $slot-15 }, { $slot-16 } und { $slot-17 }. { $slot-18 } ist die Uhrzeit im Format HH:MM:SS in der Zeitzone deines Journals. { $slot-19 } braucht Orte und { $slot-20 } braucht Entitäten; { $slot-21 } und { $slot-22 } stammen aus der Aktivität, und eine Spalte ohne Inhalt wird in dieser Zeile weggelassen. eine Seite fasst bis zu 1.000 Aktivitäten und bis zu 192 KiB an Aktivitätszeilen, je nachdem, was zuerst erreicht wird. übergib { $slot-23 } mit denselben Filtern und Feldern als { $slot-24 }, um die nächste Seite zu lesen. eine Aktivität, die allein zu groß für eine Seite ist, liefert einen Fehler: frage weniger Felder ab oder lies die vollständigen Zeilen dieses Tages. { $slot-25 } lässt sich nicht mit { $slot-26 } oder { $slot-27 } kombinieren. mit { $slot-28 } ist der Standardwert für { $slot-29 } 1.000; ohne diese Angabe ist er 10, möglich sind bis zu 100.
 
 site.integrate.eachgroupandthetotalalsogivestarttimecount = jede Gruppe und { $slot-1 } geben außerdem { $slot-2 } zurück, wie viele Aktivitäten eine bekannte lokale Startzeit haben, einschließlich Zeitpunkten ohne Dauer wie Fotos, sowie { $slot-3 }, wie viele eine Dauer größer als null haben. nutze { $slot-4 } dafür, wann etwas begann, und { $slot-5 } zusammen mit { $slot-6 } dafür, wie lange es dauerte. wenn { $slot-7 } auch { $slot-8 } umfasst, kann eine Gruppe einen { $slot-9 } tragen, der eine der Aktivitäten dieser Person am { $slot-10 } der Gruppe öffnet; dabei zählen { $slot-11 } und { $slot-12 }, sofern du nicht { $slot-13 } übergibst. eine Gruppe ohne Aktivität, auf die sich an diesem Tag verlinken ließe, hat keinen.
 
@@ -4110,7 +4110,7 @@ site.pagegallery.eyebrow = Galerie
 
 site.pagegallery.heading = aus einem Journal gemacht
 
-site.pagegallery.lede = wenn du ein Journal mit Claude oder ChatGPT verbindest, kannst du nach fast allem fragen: einem druckfertigen Buch über eine Woche, einer Karte deines Jahres, einem 3D-Objekt für deinen Schreibtisch oder einer genauen Tabelle mit Links zurück zu den Momenten dahinter.
+site.pagegallery.lede = wenn du ein Journal mit Claude oder ChatGPT verbindest, kannst du um fast alles bitten: um ein druckfertiges Buch über eine Woche, eine Karte deines Jahres, ein 3D-Objekt für deinen Schreibtisch oder eine genaue Tabelle mit Links zurück zu den Momenten dahinter.
 
 site.pagegallery.demoprefix = jedes Werk hier entstand aus
 
@@ -4198,7 +4198,7 @@ site.pagegallery.item07act1 = Atlas öffnen
 
 site.pagegallery.item07title = wo ich 2025 war
 
-site.pagegallery.item07hook = ein interaktiver Atlas aus 31 Orten, 6 Reisen und 183 Fotografien zwischen London, Stratford und der Straße dazwischen.
+site.pagegallery.item07hook = ein interaktiver Atlas aus 31 Orten, 6 Reisen und 183 Fotografien, die London, Stratford und die Straße dazwischen abdecken.
 
 site.pagegallery.item07builder = erstellt von Claude
 
@@ -4230,7 +4230,7 @@ site.pagegallery.item11act2 = ChatGPT öffnen
 
 site.pagegallery.item11title = 2025 im Rückblick
 
-site.pagegallery.item11hook = eine Kapitel-für-Kapitel-Geschichte des Jahres mit Fotografien, gesprochenen Zitaten und Links zurück ins Journal.
+site.pagegallery.item11hook = eine interaktive Kapitel-für-Kapitel-Geschichte des Jahres mit Fotografien, gesprochenen Zitaten und Links zurück ins Journal.
 
 site.pagegallery.item11builder = erstellt von Claude und ChatGPT
 
@@ -4282,7 +4282,7 @@ site.pagegallery.item24act1 = Ideenspuren öffnen
 
 site.pagegallery.item24title = Ideenspuren
 
-site.pagegallery.item24hook = vier kreative Fäden durch das Jahr verfolgt über Schreibtisch-Notizen, Entwürfe, Sprachnotizen, Gespräche und Fotografien.
+site.pagegallery.item24hook = vier kreative Fäden, durch das Jahr verfolgt anhand von Schreibtisch-Notizen, Entwürfen, Sprachnotizen, Gesprächen und Fotografien.
 
 site.pagegallery.item24builder = erstellt von Claude
 
@@ -4308,7 +4308,7 @@ site.pagegallery.item10act2 = MP3 herunterladen
 
 site.pagegallery.item10title = die Woche, die stillstand
 
-site.pagegallery.item10hook = eine kurze Audiofolge mit zwei Stimmen aus einer Woche im Journal, gepaart mit verlinkten Shownotes und dem vollständigen Skript.
+site.pagegallery.item10hook = eine kurze Audiofolge mit zwei Hosts, erstellt aus einer Woche im Journal, dazu verlinkte Shownotes und das vollständige Skript.
 
 site.pagegallery.item10builder = geschrieben von Claude, vertont mit ElevenLabs
 
@@ -4328,7 +4328,7 @@ site.pagegallery.item23builder = erstellt von Claude und ChatGPT
 
 site.pagegallery.item23format = interaktive Postkarten
 
-site.pagegallery.item23alt = aquarellierte radiale Postkartenzeichnung mit handgezogenen Tintenlinien aus einem Mittelkreis
+site.pagegallery.item23alt = aquarellierte radiale Postkartenzeichnung mit handgezeichneten Tintenlinien, die von einem Mittelkreis ausgehen
 
 site.pagegallery.item22act1 = Enzyklopädie öffnen
 
@@ -4366,7 +4366,7 @@ site.pagegallery.item26builder = erstellt von ChatGPT
 
 site.pagegallery.item26format = interaktive Seite
 
-site.pagegallery.item26alt = dunkel-indigoblaues Festivalplakat namens Der Hof nach Dienstschluss mit gestaffelter Besetzungsliste
+site.pagegallery.item26alt = dunkel-indigoblaues Festivalplakat namens Der Hof nach Dienstschluss mit gestaffeltem Line-up
 
 site.pagegallery.item04act1 = Belege öffnen
 
@@ -4386,7 +4386,7 @@ site.pagegallery.item14act2 = ChatGPT öffnen
 
 site.pagegallery.item14title = Briefing für morgen
 
-site.pagegallery.item14hook = ein Sonntagabend-Briefing für Montag: Kalendereinträge der Reihe nach, wen du triffst und welche offenen Fäden im Blick bleiben sollten.
+site.pagegallery.item14hook = ein Sonntagabend-Briefing für Montag: Kalendereinträge der Reihe nach, wen du triffst und welche offenen Punkte im Blick bleiben sollten.
 
 site.pagegallery.item14builder = erstellt von Claude und ChatGPT
 
@@ -4398,7 +4398,7 @@ site.pagegallery.item13act1 = Seite öffnen
 
 site.pagegallery.item13title = in Kontakt bleiben
 
-site.pagegallery.item13hook = zehn Menschen, mit denen William früher im Jahr viel Zeit verbracht hat und bei denen es seit dem Herbst still geworden ist, mit Kontext und Daten.
+site.pagegallery.item13hook = zehn Menschen, mit denen William früher im Jahr viel Zeit verbracht hat und bei denen es seit dem Herbst still geworden ist, mit Kontext und Datumsangaben.
 
 site.pagegallery.item13builder = erstellt von Claude
 
@@ -4454,7 +4454,7 @@ site.pagegallery.item05act2 = ChatGPT öffnen
 
 site.pagegallery.item05title = Schlaf und Energie
 
-site.pagegallery.item05hook = 365 Nächte mit Schlaf und Ruhepuls, gestellt neben Spieltage, Reisen, Jahreszeiten und das, was die Tage tatsächlich brachten.
+site.pagegallery.item05hook = 365 Nächte mit Schlaf und Ruhepuls, gestellt neben Aufführungstage, Reisen, Jahreszeiten und das, was die Tage tatsächlich brachten.
 
 site.pagegallery.item05builder = erstellt von Claude und ChatGPT
 
@@ -4536,13 +4536,13 @@ site.home.step2body = schalte deinen Bildschirm, dein Audio oder alles andere ei
 
 site.home.step2alt = die { $slot-1 }-App für { $slot-2 }, verbunden: Kacheln für Audio, Bildschirm, Browser, Obsidian, Bildschirmfotos und Ordner, mit eingeschalteten Schaltern bei Audio, Bildschirm, Obsidian und Bildschirmfotos
 
-site.home.step3head = deinem Tag nachgehen
+site.home.step3head = deinem Alltag nachgehen
 
-site.home.step3body = deine Geräte halten fest. lies jeden beliebigen Tag nach: was du getan hast, mit wem du zusammen warst und worüber gesprochen wurde.
+site.home.step3body = deine Geräte übernehmen das Behalten. lies jeden beliebigen Tag nach: was du getan hast, mit wem du zusammen warst und worüber gesprochen wurde.
 
 site.home.step3alt = eine Aktivität im Demo-Journal: die drei Boote begonnen, mit Uhrzeit, Kalendernotiz, Ortslink für Clopton Bridge und geschriebener Zusammenfassung
 
-site.home.checklede = du musst uns nicht einfach beim Wort nehmen. jedes davon lässt sich selbst nachprüfen.
+site.home.checklede = du musst uns das nicht einfach glauben. jedes davon lässt sich selbst nachprüfen.
 
 site.home.coltrue = was stimmt
 
@@ -4572,11 +4572,11 @@ site.home.r6true = nichts liest dein Journal, außer du verbindest es. ein verbu
 
 site.home.r6check = du wählst den Agenten und was er sehen darf. was er liest, geht an den Dienst, der diesen Agenten betreibt, und dein Journal führt { $slot-1 }ein Protokoll jeder Anfrage{ $slot-2 }.
 
-site.home.r7true = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder zusammengefasst.
+site.home.r7true = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder aggregiert.
 
 site.home.r7check = das steht in unseren { $slot-1 }articles of incorporation{ $slot-2 }. es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
 
-site.home.r8true = selbst wenn es { $slot-1 } nicht mehr gäbe, ginge dein Journal trotzdem auf.
+site.home.r8true = selbst wenn es { $slot-1 } nicht mehr gäbe, würde sich dein Journal trotzdem öffnen.
 
 site.home.r8check = es liegt auf deinem Computer, und der Code, der es liest, ist { $slot-1 }vollständig quelloffen und öffentlich{ $slot-2 }.
 
@@ -4586,7 +4586,7 @@ site.home.williambody = wir haben ein Demo-Journal geschrieben: ein Jahr im Lebe
 
 site.home.williamcta = Williams Journal öffnen
 
-site.home.williamalt = Williams Demo-Journal geöffnet am Mittwoch, 22. Oktober, mit dem Zeitstrahl seines Tages und der Zusammenfassung einer morgendlichen Probe im The Theatre
+site.home.williamalt = Williams Demo-Journal geöffnet am Mittwoch, 22. Oktober, mit dem Zeitstrahl seines Tages und der Zusammenfassung einer morgendlichen Probe in The Theatre
 
 site.home.closehead = dein Journal kann heute beginnen
 
@@ -4600,11 +4600,11 @@ site.features.foldercap = ein Tag des Demo-Journals im Finder: datierte Ordner u
 
 site.features.sourceshead = jede Quelle hat ihren eigenen Schalter
 
-site.features.sourcesbody = schalte Bildschirm, Audio, Browser, { $slot-1 }, Bildschirmfotos oder Ordner einzeln in der { $slot-2 }-App ein und pausiere jeden Teil davon, wann immer du möchtest.
+site.features.sourcesbody = schalte Bildschirm, Audio, Browser, { $slot-1 }, Bildschirmfotos oder Ordner einzeln in der { $slot-2 }-App ein. jede davon kannst du pausieren, wann immer du möchtest.
 
 site.features.sourcespeek = sieh es in der App: Quellenschalter in der { $slot-1 }-App für { $slot-2 }
 
-site.features.sourcesalt = die { $slot-1 }-App für { $slot-2 }, verbunden: getrennte Kacheln für Audio, Bildschirm, Browser, Obsidian, Bildschirmfotos und Ordner, mit eingeschalteten Schaltern bei Audio, Bildschirm, Obsidian und Bildschirmfotos
+site.features.sourcesalt = die { $slot-1 }-App für { $slot-2 }, verbunden, mit getrennten Kacheln je Quelle und Schaltern: Audio aus sowie Bildschirm, Obsidian und Bildschirmfotos an, daneben die Kacheln zum Importieren und zum Hinzufügen weiterer Quellen
 
 site.features.sourcescap = jede Quelle hat in der { $slot-1 }-App ihren eigenen Schalter.
 
@@ -4616,9 +4616,9 @@ site.features.appsoutcap = bekannte Passwort-Manager-Apps sind von vornherein au
 
 site.features.sitespeek = sieh es in der { $slot-1 }-Erweiterung: Einstellungen für ausgelassene Websites
 
-site.features.sitesalt = die Liste ausgelassener Websites der { $slot-1 }-Erweiterung mit bank.example.com und mail.google.com als ausgelassen
+site.features.sitesalt = die Liste ausgelassener Websites der { $slot-1 }-Erweiterung, die bank.example.com und mail.google.com als ausgelassen zeigt
 
-site.features.sitescap = lasse jede Website in der { $slot-1 }-Erweiterung aus und nimm sie jederzeit wieder auf.
+site.features.sitescap = lass eine beliebige Website in der { $slot-1 }-Erweiterung aus und nimm sie jederzeit wieder auf.
 
 site.features.agentrecordhead = ein Protokoll jeder Agentenanfrage
 
@@ -4642,15 +4642,15 @@ site.integrate.listactivitiespagination = ohne { $slot-1 } liefert jede Seite vo
 
 site.integrate.tiles = Kacheln
 
-site.integrate.tileview = eine Kachel ist eine kleine Ansicht deines Journals, die du in der { $slot-1 } App öffnest. dein Journal enthält eine einzelne Diagnosekachel. sie ist nicht angeheftet.
+site.integrate.tileview = eine Kachel ist eine kleine Ansicht deines Journals, die du in der { $slot-1 }-App öffnest. dein Journal enthält eine einzelne Diagnosekachel. sie ist nicht angeheftet.
 
 site.integrate.tileupload = zum Hochladen öffne { $slot-1 } in deinem Journal. wähle { $slot-2 }Kachel hinzufügen{ $slot-3 } und dann { $slot-4 }.tile-Datei wählen{ $slot-5 }. wähle die Datei aus und dann { $slot-6 }Kachel hinzufügen{ $slot-7 }.
 
 site.integrate.tileask = bitte einen verbundenen Agenten zum Beispiel darum: "nutze { $slot-1 } und { $slot-2 } und erstelle mir eine Kachel, die meinen Schlaf und meine Schritte der letzten zwei Wochen nebeneinander zeigt." beide Skills sind öffentlich ({ $slot-3 }, { $slot-4 }-Lizenz).
 
-site.integrate.tileaccess = Kacheln sind eine Standardberechtigung zum Lesen von Kacheldateien und Vorschlagen von Kacheln oder Updates. sie ist in den Voreinstellungen Alltag und alles enthalten, beim Verbinden unter benutzerdefiniert nicht angehakt und für neue Schlüssel aus, bis du sie einschaltest. um sie für eine Verbindung zu ändern, öffne { $slot-1 }Agenten{ $slot-2 } in deinem Journal und bearbeite die Berechtigungen dieser Verbindung.
+site.integrate.tileaccess = "Kacheln" ist eine Standardberechtigung zum Lesen von Kacheldateien und zum Vorschlagen von Kacheln oder Aktualisierungen. sie ist in den Voreinstellungen "Alltag" und "alles" enthalten, beim Verbinden unter "individuell" nicht angehakt und für neue Schlüssel aus, bis du sie einschaltest. um sie für eine Verbindung zu ändern, öffne { $slot-1 }Agenten{ $slot-2 } in deinem Journal und bearbeite die Berechtigungen dieser Verbindung.
 
-site.integrate.tilereview = unter { $slot-1 }Kacheln{ $slot-2 } kannst du Vorschläge prüfen und verwerfen. nur du kannst eine Kachel hinzufügen, aktualisieren oder in der { $slot-3 } App öffnen.
+site.integrate.tilereview = unter { $slot-1 }Kacheln{ $slot-2 } kannst du Vorschläge prüfen und verwerfen. nur du kannst eine Kachel hinzufügen, aktualisieren oder in der { $slot-3 }-App öffnen.
 
 site.integrate.readtiles = Kacheln auflisten, eine Kachel untersuchen oder einen Teil einer Datei aus ihrem Paket lesen. das Werkzeug liest keine von der Kachel gespeicherten Daten.
 
@@ -4667,7 +4667,7 @@ site.releases.seebrowserextensionreleasesongithub = Veröffentlichungen der Brow
 site.releasestreams.garminwatchapp = { $slot-1 }-Uhr-App
 site.releases.garminwatchappreleases = { $slot-1 }-Uhr-App-Veröffentlichungen
 site.releases.garminwatchappreleasessolstone = { $slot-1 }-Uhr-App-Veröffentlichungen · { $slot-2 }
-site.releases.releasenotesforthesolstonegarminwatchapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }-Uhren, in klarer Sprache. Sprachaufnahmen, Speicher auf der Uhr und Übertragung auf dein Telefon.
+site.releases.releasenotesforthesolstonegarminwatchapp = Versionshinweise für die { $slot-1 }-App für { $slot-2 }-Uhren, in klarer Sprache. Sprachaufnahmen, Speicher auf der Uhr und Übertragung von Audio auf dein Telefon.
 site.releases.introgarmin = hier stehen die Änderungen an der { $slot-1 }-Uhr-App selbst: Sprachaufnahmen, Speicher auf der Uhr und Übertragung von Audio an die { $slot-2 }-App auf deinem Telefon. verfügbar im { $slot-3 } für unterstützte { $slot-1 }-Uhren mit eingebautem Mikrofon.
 site.releases.getitonconnectiq = bei { $slot-1 } holen →
 site.releases.articlethesolstoneappforgarmin = die { $slot-1 }-App für { $slot-2 } { $version }
@@ -4679,16 +4679,16 @@ site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } akzeptiert auc
 site.integrate.onaconnectionthatreadsyourwholejournaland = bei einer Verbindung, die dein ganzes Journal liest und Entitäten freigegeben hat, kann ein Agent eine Person oder andere Entität auch über einen für sie gespeicherten Alias finden. in diesen Eingaben muss ein Alias vollständig übereinstimmen: { $slot-1 } bei { $slot-2 }, { $slot-7 } und { $slot-3 }, { $slot-4 } bei { $slot-3 } und { $slot-5 }, wo auch dein eigener Alias funktioniert. nur { $slot-10 } bei { $slot-9 } findet auch einen Teil eines Alias. eine Suche, deren einfache Wörter genau ein Alias sind, liefert die Entität zusammen mit den Ergebnissen in { $slot-6 }, außer sie hat ein Datum, setzt { $slot-8 } auf true oder ist auf Arten beschränkt, die Entitäten ausschließen. die Suche läuft weiterhin mit den Wörtern, die du angegeben hast. { $slot-1 } und { $slot-4 } treffen weder deinen eigenen Alias noch die Aliase von Entitäten, die du ausgeblendet hast. eine Verbindung, die nur bestimmte Facetten lesen darf, oder eine ohne Entitäten findet nichts über Aliase. die Ergebnisse zeigen die Aliase selbst nicht.
 site.features.blueskybody = verbinde ein oder mehrere Bluesky- oder Atmosphere-Konten, um öffentliche Beiträge, Antworten, Zitate, Reposts, Likes und Standard.site-Artikel hereinzuholen. die Anmeldung bestätigt das Konto, ohne Berechtigung zum Posten oder Ändern zu verlangen, und dein Journal liest direkt vom Host deines Kontos. bevor etwas gespeichert wird, wählst du, welche Arten und wie weit zurück es gehen soll, und beim Trennen bleibt alles, was bereits in deinem Journal ist.
 site.features.blueskyhead = deine Bluesky- und Atmosphere-Beiträge
-site.features.languagesbody = Englisch, lateinamerikanisches Spanisch, Deutsch, Italienisch, Französisch, Thai, Hindi, Telugu, Birmanisch und vereinfachtes Chinesisch. die Apps, Websites und die Browser-Erweiterung folgen der Sprache deines Geräts oder Browsers, und dein Journal folgt ihr, wenn es über die Journal-App, den solstone-Befehl oder die solstone-App unter Windows, Linux, iPhone, iPad oder Android geöffnet wird. in den Einstellungen kannst du jede dieser Sprachen außer Birmanisch für die Zusammenfassungen deines Journals wählen, und die Transkription deckt Englisch und viele europäische Sprachen ab.
+site.features.languagesbody = Englisch, lateinamerikanisches Spanisch, Deutsch, Italienisch, Französisch, Thai, Hindi, Telugu, Birmanisch und vereinfachtes Chinesisch. die Apps, Websites und die Browser-Erweiterung folgen der Sprache deines Geräts oder Browsers, und dein Journal folgt ihr, wenn es über die Journal-App, den solstone-Befehl oder die solstone-App unter Windows, Linux oder Android oder auf dem iPhone oder iPad geöffnet wird. in den Einstellungen kannst du jede dieser Sprachen außer Birmanisch für die Zusammenfassungen deines Journals wählen, und die Transkription deckt Englisch und viele europäische Sprachen ab.
 site.features.languageshead = solstone in deiner Sprache
-site.features.lockbody = richte eine PIN für dein Dashboard ein, oder öffne es mit Fingerabdruck, Gesicht oder Passwort auf dem Mac, unter Windows, Android, iPhone und iPad. das ist für jemanden gedacht, der dein Telefon in die Hand nimmt oder sich an deinen Computer setzt. was du teilst, geht weiter in dein Journal, und deine Agenten arbeiten weiter.
+site.features.lockbody = richte eine PIN für dein Dashboard ein, oder öffne es mit Fingerabdruck, Gesicht oder Passwort auf dem Mac, iPhone und iPad sowie unter Windows und Android. das ist für jemanden gedacht, der dein Telefon in die Hand nimmt oder sich an deinen Computer setzt. was du teilst, geht weiter in dein Journal, und deine Agenten arbeiten weiter.
 site.features.lockhead = dein Dashboard sperren
 site.features.photosbody = verbinde die Fotomediathek auf deinem Mac, iPhone oder iPad. die App liest zuerst nur Fotodetails, du wählst, wie weit es zurückgehen soll, und dein Journal holt nur die Fotos herein, die es aus deinen Tagen auswählt. ausgeblendete Fotos werden nie gelesen, und in deiner Mediathek ändert sich nichts.
 site.features.photoshead = deine Fotomediathek, ohne alles zu kopieren
 site.features.sharingbody = teile ein Erlebnis aus deinem Journal über Atmosphere mit einer Person oder einer Gruppe. wähle, was mitgeht, lass Personen, Orte oder Momente weg und sieh dir eine Vorschau an, bevor es rausgeht. was andere mit dir teilen, bleibt getrennt von deinen eigenen Erinnerungen, und was du teilst, läuft zwischen deinem Journal und den Atmosphere-Hosts, nie über sol pbc.
 site.features.sharinghead = ein Erlebnis mit den Menschen teilen, die du wählst
-site.features.takeoutphotosbody = importiere Fotos aus einem Google Takeout-Archiv in der solstone-App auf dem Mac, unter Windows oder Linux, ohne den gesamten Export zu kopieren. die App durchsucht ZIP- oder TGZ-Teile oder einen entpackten Ordner direkt an Ort und Stelle, und dein Journal holt nur die denkwürdigen Fotos herein, die es auswählt. dein Export bleibt als Hauptkopie dort liegen, wo er ist.
-site.features.takeoutphotoshead = Google Takeout-Fotos, direkt an Ort und Stelle durchsucht
+site.features.takeoutphotosbody = importiere Fotos aus einem Google-Takeout-Archiv in der solstone-App auf dem Mac, unter Windows oder Linux, ohne den gesamten Export zu kopieren. die App durchsucht ZIP- oder TGZ-Teile oder einen entpackten Ordner direkt an Ort und Stelle, und dein Journal holt nur die denkwürdigen Fotos herein, die es auswählt. dein Export bleibt als Hauptkopie dort liegen, wo er ist.
+site.features.takeoutphotoshead = Google-Takeout-Fotos, direkt an Ort und Stelle durchsucht
 site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = öffne auf { $slot-1 } Plugins, suche { $slot-2 } und wähle Set up { $slot-2 }. gib der Einrichtung einen Namen und eine Beschreibung und gib dann die 8 Zeichen deiner { $slot-3 }-Adresse ein
 site.integrate.chatgptauth = wähle Continue
@@ -4701,7 +4701,7 @@ site.llmstxt.agentsconnecttoajournalfromthe.v2 = Agenten verbinden sich von dems
 site.llmstxt.agentsconnecttoajournalfromthe.v3 = Agenten verbinden sich von demselben Computer über { $slot1 } (streamable { $slot2 }) bei { $slot3 } auf dem Mac, unter { $slot4 } und { $slot5 } mit einem Journal. die Person mit dem Journal koppelt jeden davon in der Agenten-App des Journals. unter { $slot6 } und { $slot7 } öffnet { $slot8 } sie auf dem Computer des Journals, und { $slot9 } (oder { $slot10 }) prüft die Bereitschaft von lokalem { $slot27 } und dem Kopplungsfenster. auf einem Mac oder unter { $slot11 } wählt die Person mit dem Journal in der Journal-App dein Journal öffnen und öffnet dann Agenten. dort: einen Agenten verbinden, den Agenten wählen, einen Kopplungscode kopieren oder erstellen und dann das Journal zum Agenten hinzufügen. für { $slot12 } ist das { $slot13 }, dann von { $slot14 } authentifizieren. über diese Verbindung kann ein Agent das Journal durchsuchen und lesen sowie eigene Notizen behalten oder Vorschläge hinterlassen, die darauf warten, von der Person mit dem Journal angenommen zu werden; etwas anderes ändern oder löschen kann er nicht. auf dem Mac, unter { $slot15 } und { $slot16 } installiert die Einrichtung überall dort, wo ein Agentenordner vorhanden ist, einen { $slot17 }-Skill in { $slot18 }, { $slot19 }, { $slot20 } und { $slot21 }; beim Start des Journals wird er aktualisiert und für neu eingerichtete Agenten hinzugefügt (und bleibt weg, wenn er deinstalliert oder entfernt wurde), damit lokale Agenten wissen, wie sie sich über { $slot22 } verbinden. ein Agent anderswo erreicht das Journal über das WLAN oder { $slot23 } der Person mit dem Journal, sobald sie das einschaltet, oder von überall über { $slot24 }, eine Adresse, die { $slot25 } betreibt ({ $slot26 }), oder über die eigene Domain der Person mit dem Journal. mit { $slot24 } verbindet sich { $slot28 } über den verifizierten { $slot17 }-Eintrag im Connector-Verzeichnis von { $slot28 } ({ $slot29 }) oder als eigener Connector mit der Adresse { $slot30 }, und { $slot31 } verbindet sich über das { $slot17 }-Plugin auf { $slot32 }; mit der eigenen Domain nutzt { $slot28 } einen eigenen Connector und { $slot31 } einen eigenen { $slot1 }-Server. { $slot33 } verbindet sich über { $slot1 } mit einer lokalen Adresse, einer { $slot24 }-Adresse oder einer Adresse der eigenen Domain auf dem Desktop oder mit { $slot24 } auf { $slot34 }.
 site.llmstxt.blog = [Blog]({ $slot-1 } Neuigkeiten, Anleitungen und Hinweise zu { $slot-2 }, dem Journal, den Apps und wie sie funktionieren
 site.pagegallery.item28act1 = Flussdiagramm öffnen
-site.pagegallery.item28alt = cremefarbenes Flussdiagramm mit dem Titel Der Rest ist Arithmetik, mit Bändern zu Ausgabenzeilen und einem goldenen Truhenband
+site.pagegallery.item28alt = cremefarbenes Flussdiagramm mit dem Titel Der Rest ist Arithmetik, mit Bändern zu Ausgabenzeilen und einem goldenen Band für die Truhe
 site.pagegallery.item28builder = erstellt von Claude
 site.pagegallery.item28format = interaktives Flussdiagramm
 site.pagegallery.item28hook = Williams Jahresabschluss auf den Cent genau gezeichnet: wohin das Geld ging und was nicht ausgegeben wurde, mit wörtlichen Zitaten und Links ins Journal.
@@ -4713,10 +4713,10 @@ site.pagegallery.item29format = interaktives Mosaik
 site.pagegallery.item29hook = Williams Jahr als rollendes Sieben-Tage-Fenster gespielt: Porträts, Fotos, Orte, Anrufe und Notizen driften hinein, solange sie aktiv sind, mit Zitaten und Links ins Journal.
 site.pagegallery.item29title = lebende Zellen
 site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = jeder Agent, der { $slot1 } spricht, kann sich von demselben Computer aus mit deinem Journal verbinden. über diese Verbindung kann dein Agent dein Journal durchsuchen und lesen sowie eigene Notizen behalten oder Vorschläge hinterlassen, die darauf warten, dass du sie annimmst. etwas anderes ändern oder löschen kann er nicht.
-site.pageinstall.chooseconnectanagentthenonthis.v2 = wähle { $slot1 }Agenten verbinden{ $slot2 }, dann deinen Agenten (und { $slot3 }auf dem Gerät, auf dem dein Journal läuft{ $slot4 }, falls nach einem Zugang gefragt wird), und kopiere oder erstelle einen Kopplungscode. der Code gilt einmal und läuft nach 10 Minuten ab.
-site.pageinstall.codingagentskill.v2 = { $slot1 }Coding-Agent-Skill:{ $slot2 } auf dem Mac, unter { $slot3 } und { $slot4 } installiert die Einrichtung überall dort, wo ein Agentenordner vorhanden ist, den { $slot5 }-Skill in { $slot6 }, { $slot7 }, { $slot8 } und { $slot9 }. beim Start des Journals wird er aktualisiert und für neu eingerichtete Agenten hinzugefügt; er bleibt weg, wenn du ihn deinstallierst oder entfernst. der Skill führt deinen Agenten dazu, sich mit deiner Freigabe in der Ansicht Agenten über { $slot10 } zu verbinden. führe unter { $slot11 } und { $slot12 } (oder im Admin-Terminal der Journal-App auf einem Mac) { $slot13 } aus, um zu prüfen, ob lokales { $slot14 } bereit ist, und lokale Einrichtungsbefehle auszugeben, oder { $slot15 }, um installierte Skills zu prüfen.
+site.pageinstall.chooseconnectanagentthenonthis.v2 = wähle { $slot1 }Agenten verbinden{ $slot2 }, dann deinen Agenten (und { $slot3 }auf dem Gerät, auf dem dein Journal läuft{ $slot4 }, falls nach dem Verbindungsweg gefragt wird), und kopiere oder erstelle einen Kopplungscode. der Code gilt einmal und läuft nach 10 Minuten ab.
+site.pageinstall.codingagentskill.v2 = { $slot1 }Coding-Agent-Skill:{ $slot2 } auf dem Mac, unter { $slot3 } und { $slot4 } installiert die Einrichtung überall dort, wo ein Agentenordner vorhanden ist, den { $slot5 }-Skill in { $slot6 }, { $slot7 }, { $slot8 } und { $slot9 }. beim Start des Journals wird er aktualisiert und für neu eingerichtete Agenten hinzugefügt; er bleibt weg, wenn du ihn deinstallierst oder entfernst. der Skill leitet deinen Agenten an, sich mit deiner Freigabe in der Ansicht Agenten über { $slot10 } zu verbinden. führe unter { $slot11 } und { $slot12 } (oder im Admin-Terminal der Journal-App auf einem Mac) { $slot13 } aus, um zu prüfen, ob lokales { $slot14 } bereit ist, und lokale Einrichtungsbefehle auszugeben, oder { $slot15 }, um installierte Skills zu prüfen.
 site.pageinstall.onamacoronwindowswith.v2 = mit { $slot1 }{ $slot2 }{ $slot3 } lautet die Zeile:
-site.pageintegrate.addacustomconnectorinclaudes.v2 = öffne mit { $slot-1 } den verifizierten { $slot-2 }-Eintrag im { $slot-3 }Connector-Verzeichnis von { $slot-4 }{ $slot-5 }, oder füge deine { $slot-1 }-Adresse oder die { $slot-6 }-Adresse deiner eigenen Domain als eigenen Connector in den Einstellungen von { $slot-4 } hinzu
+site.pageintegrate.addacustomconnectorinclaudes.v2 = öffne mit { $slot-1 } den verifizierten { $slot-2 }-Eintrag im { $slot-3 }Connector-Verzeichnis von { $slot-4 }{ $slot-5 }, oder füge deine { $slot-6 }-Adresse bei { $slot-1 } oder auf deiner eigenen Domain als eigenen Connector in den Einstellungen von { $slot-4 } hinzu
 site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **Coding-Agent-Skill:** auf dem Mac, unter { $slot1 } und { $slot2 } installiert die Einrichtung überall dort, wo ein Agentenordner vorhanden ist, den { $slot3 }-Skill in { $slot4 }, { $slot5 }, { $slot6 } und { $slot7 }; beim Start des Journals wird er aktualisiert und für neu eingerichtete Agenten hinzugefügt und bleibt weg, wenn du ihn deinstallierst oder entfernst. der Skill führt Agenten dazu, sich über lokales { $slot8 } ({ $slot9 }) zu verbinden. führe unter { $slot10 } und { $slot11 } { $slot12 } (oder { $slot13 }) aus, um Bereitschaft und lokale Einrichtungsbefehle zu prüfen; auf dem Mac rufe { $slot14 } auf.
 
 site.features.listinginside = darin

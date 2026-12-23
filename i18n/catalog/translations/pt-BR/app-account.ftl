@@ -542,8 +542,6 @@ account.emails.email = e-mail
 
 account.emails.emailaddresses = endereços de e-mail
 
-account.emails.enteritbelow = { $slot-1 } digite-o abaixo.
-
 account.emails.n6digitcode = código de 6 dígitos
 
 account.emails.primary = principal
@@ -1154,8 +1152,6 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos 
 
 account.portal.whatleavesyourdevice = o que sai do seu dispositivo
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } o que { $slot-2 } guarda está na
-
 account.portal.whatsolpbckeepsisinthe2 = o que { $slot-1 } guarda está na
 
 account.portal.whatwouldyoulikeuseitfor = para que você quer usar isto? (opcional)
@@ -1608,8 +1604,6 @@ account.services.textandimagesthatgomodelfor = o texto e as imagens que vão a u
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = o retransmissor repassa bytes criptografados que não consegue ler. { $slot-1 } o opera, mas
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } não há chave para revelar, por desenho, não por promessa.
-
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = estas são as partes opcionais que { $slot-1 } opera para você. ative uma quando ajudar, desative quando quiser. nada aqui é necessário para usar o solstone.
 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = estes serviços são opcionais. ative quando ajudarem, desative quando quiser. nada aqui é obrigatório.
@@ -1776,8 +1770,6 @@ account.signin.howyougetintothispagemanage = como você entra nesta página para
 
 account.signin.howyousigninaddmorethan = como você entra. adicione mais de uma como reserva, ou para um segundo dispositivo.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } ele expira 10 minutos depois que enviamos.
-
 account.signin.makeprimary = tornar principal
 
 account.signin.noanalyticsandnotrackingthisis = sem estatísticas de uso e sem rastreamento. esta é a única superfície do solstone que chega a saber que é você, e só depois que você entra.
@@ -1902,8 +1894,6 @@ account.support.reply = responder
 
 account.support.replycouldnotbeconfirmedfileswere = não foi possível confirmar a resposta. os arquivos não foram enviados.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder ou escolher "ainda preciso de ajuda" cancela isto.
-
 account.support.request2 = solicitação #
 
 account.support.requestactions = ações da solicitação
@@ -1995,8 +1985,6 @@ account.support.weneedverifiedemailbeforeyoucan = precisamos de um e-mail verifi
 account.support.whatsgoingon = o que está acontecendo?
 
 account.support.whichproduct = qual produto?
-
-account.support.youcanfollowitrighthere = { $slot-1 } você pode acompanhar aqui.
 
 account.support.yourservices2 = seus serviços
 

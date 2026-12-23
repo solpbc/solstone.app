@@ -128,7 +128,7 @@ account.backuperase.keyprogressready = 64 / 64 个字符 · 可以在你的设�
 
 account.backuperase.keytitle = 恢复密钥
 
-account.backuperase.keytrustbody = 你的浏览器只用恢复密钥为一次性请求签名，然后清空这个字段。密钥本身从不通过网络发送。网页运行的是 { $slot-1 } 从 { $slot-2 } 提供的代码，所以只有在你信任那段代码会在你的设备上签名时，才输入恢复密钥。
+account.backuperase.keytrustbody = 你的浏览器只把恢复密钥用来给一次性请求签名，然后清空这个字段。密钥本身从不通过网络发送。网页运行的是 { $slot-1 } 从 { $slot-2 } 提供的代码，所以只有在你信任那段代码会在你的设备上签名时，才输入恢复密钥。
 
 account.backuperase.keytrustsummary = 你的恢复密钥如何留在你的设备上
 

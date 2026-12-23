@@ -12,15 +12,15 @@ account.backuperase.beatsafelapsedone = dein Journal auf deinen Geräten und dei
 
 account.backuperase.beatsafepaidmany = deine anderen verschlüsselten Sicherungen, deine Journale auf deinen Geräten, dein Abo und deine Anmeldung bleiben unverändert.
 
-account.backuperase.beatsafepaidone = dein Journal auf deinen Geräten bleibt unverändert. Die Löschung der Sicherung kündigt weder dein Abo für verschlüsselte Sicherungen noch schließt sie deine Anmeldung.
+account.backuperase.beatsafepaidone = dein Journal auf deinen Geräten bleibt unverändert. die Löschung der Sicherung kündigt weder dein Abo für verschlüsselte Sicherungen noch schließt sie deine Anmeldung.
 
 account.backuperase.beatsafescoutmany = deine anderen verschlüsselten Sicherungen, deine Journale auf deinen Geräten, dein scout-Zugang und deine Anmeldung bleiben unverändert.
 
-account.backuperase.beatsafescoutone = dein Journal auf deinen Geräten bleibt unverändert. Die Löschung der Sicherung ändert weder deinen scout-Zugang noch deine Anmeldung.
+account.backuperase.beatsafescoutone = dein Journal auf deinen Geräten bleibt unverändert. die Löschung der Sicherung ändert weder deinen scout-Zugang noch deine Anmeldung.
 
 account.backuperase.beatsafetitle = was unverändert bleibt
 
-account.backuperase.beattimingbody = neue Sicherungen und Wiederherstellungen für dieses Journal werden sofort gestoppt. Danach wird der Speicher bereinigt. Die Bereinigung ist überprüft, sobald der Speicher dieser Sicherung leer ist.
+account.backuperase.beattimingbody = neue Sicherungen und Wiederherstellungen für dieses Journal werden sofort gestoppt. danach wird der Speicher bereinigt. die Bereinigung ist überprüft, sobald der Speicher dieser Sicherung leer ist.
 
 account.backuperase.beattimingtitle = wie die Löschung abgeschlossen wird
 
@@ -38,7 +38,7 @@ account.backuperase.emptystate = { $slot-1 } hält derzeit keine verschlüsselte
 
 account.backuperase.erasingbody = neue Sicherungen und Wiederherstellungen für dieses Journal wurden gestoppt. { $slot-1 } löscht die verschlüsselten Blöcke und markiert die Sicherung als gelöscht, sobald überprüft wurde, dass ihr Speicher leer ist.
 
-account.backuperase.erasingdetailsbody = wenn dieses Journal vor Kurzem online war, kann ein bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht die verschlüsselten Blöcke und unvollständigen Uploads und wartet, bis ein noch gültiger Zugriff abgelaufen ist. Vor der Bestätigung der Bereinigung wird ein letztes Mal geprüft, ob der Speicher leer ist.
+account.backuperase.erasingdetailsbody = wenn dieses Journal vor Kurzem online war, kann ein bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht die verschlüsselten Blöcke und unvollständigen Uploads und wartet, bis ein noch gültiger Zugriff abgelaufen ist. vor der Bestätigung der Bereinigung wird ein letztes Mal geprüft, ob der Speicher leer ist.
 
 account.backuperase.erasingdetailssummary = warum die Überprüfung bis zu 72 Stunden dauern kann
 
@@ -46,57 +46,57 @@ account.backuperase.erasingheading = verschlüsselte Sicherung wird gelöscht
 
 account.backuperase.erasingheadline = Löschung der verschlüsselten Sicherung für Journal { $instanceId } gestartet
 
-account.backuperase.erraccountdeletionactive = die Schließung deiner Anmeldung ist bereits eingeplant. Damit werden auch die verschlüsselten Sicherungen unter dieser Anmeldung gelöscht. Prüfe stattdessen den Status der Schließung.
+account.backuperase.erraccountdeletionactive = die Schließung deiner Anmeldung ist bereits eingeplant. damit werden auch die verschlüsselten Sicherungen unter dieser Anmeldung gelöscht. prüfe stattdessen den Status der Schließung.
 
 account.backuperase.errackrequired = bestätige vor dem Fortfahren, dass du verstehst, dass ältere Originale, die nur in der gewählten Sicherung liegen, endgültig gelöscht werden.
 
-account.backuperase.errerasureunavailable = die Löschung der Sicherung ist gerade nicht verfügbar. Es wurde nichts gelöscht. Versuchs später erneut.
+account.backuperase.errerasureunavailable = die Löschung der Sicherung ist gerade nicht verfügbar. es wurde nichts gelöscht. versuch es später erneut.
 
-account.backuperase.errpasskeycancelled = die Prüfung des Passkeys wurde abgebrochen. Es wurde nichts gelöscht. Versuch es erneut, wenn du bereit bist.
+account.backuperase.errpasskeycancelled = die Prüfung des Passkeys wurde abgebrochen. es wurde nichts gelöscht. versuch es erneut, wenn du bereit bist.
 
-account.backuperase.errpasskeytoonewboth = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. Es wurde nichts gelöscht. Verwende stattdessen den Wiederherstellungsschlüssel dieser Sicherung.
+account.backuperase.errpasskeytoonewboth = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. es wurde nichts gelöscht. verwende stattdessen den Wiederherstellungsschlüssel dieser Sicherung.
 
-account.backuperase.errpasskeytoonewonly = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. Es wurde nichts gelöscht. Lade die Seite neu, um deine anderen Möglichkeiten zu sehen.
+account.backuperase.errpasskeytoonewonly = deine Anmeldung hat keinen Passkey mehr, der vor dem Beginn der Sicherungen am { $startedTime } registriert wurde. es wurde nichts gelöscht. lade die Seite neu, um deine anderen Möglichkeiten zu sehen.
 
-account.backuperase.errpasskeyunavailableboth = dein Browser konnte die Prüfung des Passkeys nicht abschließen. Es wurde nichts gelöscht. Versuche es auf einem anderen Gerät mit einem früheren Passkey oder verwende den Wiederherstellungsschlüssel.
+account.backuperase.errpasskeyunavailableboth = dein Browser konnte die Prüfung des Passkeys nicht abschließen. es wurde nichts gelöscht. versuche es auf einem anderen Gerät mit einem früheren Passkey oder verwende den Wiederherstellungsschlüssel.
 
-account.backuperase.errpasskeyunavailableonly = dein Browser konnte die Prüfung des Passkeys nicht abschließen. Es wurde nichts gelöscht. Versuch es auf einem anderen Gerät mit einem früheren Passkey.
+account.backuperase.errpasskeyunavailableonly = dein Browser konnte die Prüfung des Passkeys nicht abschließen. es wurde nichts gelöscht. versuch es auf einem anderen Gerät mit einem früheren Passkey.
 
-account.backuperase.errratelimited = zu viele Versuche in kurzer Zeit. Es wurde nichts gelöscht. Warte eine Weile und versuch es erneut.
+account.backuperase.errratelimited = zu viele Versuche in kurzer Zeit. es wurde nichts gelöscht. warte eine Weile und versuch es erneut.
 
-account.backuperase.errrecoverykeymalformed = das sieht nicht nach einem Wiederherstellungsschlüssel mit 64 Zeichen aus. Prüfe den Schlüssel und versuch es erneut. Es wurde nichts gesendet.
+account.backuperase.errrecoverykeymalformed = das sieht nicht nach einem Wiederherstellungsschlüssel mit 64 Zeichen aus. prüfe den Schlüssel und versuch es erneut. es wurde nichts gesendet.
 
-account.backuperase.errrecoverykeymismatch = dieser Wiederherstellungsschlüssel passt nicht zu Journal { $instanceId }. Es wurde nichts gelöscht. Prüfe, ob du das richtige Journal gewählt und seinen aktuellen Wiederherstellungsschlüssel eingegeben hast. Versuchs dann erneut.
+account.backuperase.errrecoverykeymismatch = dieser Wiederherstellungsschlüssel passt nicht zu Journal { $instanceId }. es wurde nichts gelöscht. prüfe, ob du das richtige Journal gewählt und seinen aktuellen Wiederherstellungsschlüssel eingegeben hast. versuch es dann erneut.
 
-account.backuperase.errstateconflict = der Status dieser Sicherung hat sich während deiner Bestätigung geändert. Lade die Seite neu, um den aktuellen Status zu sehen.
+account.backuperase.errstateconflict = der Status dieser Sicherung hat sich während deiner Bestätigung geändert. lade die Seite neu, um den aktuellen Status zu sehen.
 
-account.backuperase.errstorageunavailable = { $slot-1 } konnte diese Sicherung im Speicher gerade nicht überprüfen. Es wurde nichts gelöscht. Versuch es gleich noch einmal.
+account.backuperase.errstorageunavailable = { $slot-1 } konnte diese Sicherung im Speicher gerade nicht überprüfen. es wurde nichts gelöscht. versuch es gleich noch einmal.
 
-account.backuperase.ineligibleclosedistinction = wenn du deine ganze Anmeldung mit allen Diensten schließt, gilt dafür ein eigener Zeitplan. Dabei enden alle Dienste, und alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, werden gelöscht. Auf diesem Weg kannst du nicht nur die Sicherung eines einzelnen Journals entfernen.
+account.backuperase.ineligibleclosedistinction = wenn du deine ganze Anmeldung mit allen Diensten schließt, gilt dafür ein eigener Zeitplan. dabei enden alle Dienste, und alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, werden gelöscht. auf diesem Weg kannst du nicht nur die Sicherung eines einzelnen Journals entfernen.
 
-account.backuperase.ineligiblecomputerbody = solange der Sicherungsdienst aktiv ist, öffne die Sicherungsseite dieses Journals, um die Sicherung auszuschalten und zu löschen. Bevor etwas gelöscht wird, prüft diese Seite, ob ältere Originale nur in der Sicherung liegen.
+account.backuperase.ineligiblecomputerbody = solange der Sicherungsdienst aktiv ist, öffne die Sicherungsseite dieses Journals, um die Sicherung auszuschalten und zu löschen. bevor etwas gelöscht wird, prüft diese Seite, ob ältere Originale nur in der Sicherung liegen.
 
 account.backuperase.ineligiblecomputertitle = wenn du den Computer mit diesem Journal noch hast
 
 account.backuperase.ineligibleheading = diese Sicherung kann hier nicht sofort gelöscht werden
 
-account.backuperase.ineligiblelapsealreadylapsed = dein Dienst für verschlüsselte Sicherungen endete am { $lapsedDate }. Wenn du kein neues Abo abschließt, werden alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, nach dem { $erasesOn } automatisch gelöscht.
+account.backuperase.ineligiblelapsealreadylapsed = dein Dienst für verschlüsselte Sicherungen endete am { $lapsedDate }. wenn du kein neues Abo abschließt, werden alle verschlüsselten Sicherungen, die { $slot-1 } unter deiner Anmeldung hält, nach dem { $erasesOn } automatisch gelöscht.
 
-account.backuperase.ineligiblelapsepaidmany = wenn du dein Abo kündigst, werden 30 Tage nach Ende der Leistung alle verschlüsselten Sicherungen gelöscht, die { $slot-1 } unter deiner Anmeldung hält. Auf diesem Weg kannst du keine einzelne Sicherung entfernen und die anderen aktiv lassen.
+account.backuperase.ineligiblelapsepaidmany = wenn du dein Abo kündigst, werden 30 Tage nach Ende der Leistung alle verschlüsselten Sicherungen gelöscht, die { $slot-1 } unter deiner Anmeldung hält. auf diesem Weg kannst du keine einzelne Sicherung entfernen und die anderen aktiv lassen.
 
 account.backuperase.ineligiblelapsepaidone = wenn du dein Abo kündigst, behält { $slot-1 } die Sicherung noch 30 Tage nach Ende der Leistung und löscht sie dann automatisch.
 
-account.backuperase.ineligiblelapsesecondaryscout = die verschlüsselte Sicherung bleibt aktiv, solange du als scout zugelassen bist. Die 30 Tage bis zur Löschung beginnen erst, wenn der scout-Zugang endet. Auch die Kündigung eines bezahlten Abos setzt sie nicht in Gang.
+account.backuperase.ineligiblelapsesecondaryscout = die verschlüsselte Sicherung bleibt aktiv, solange du als scout zugelassen bist. die 30 Tage bis zur Löschung beginnen erst, wenn der scout-Zugang endet. auch die Kündigung eines bezahlten Abos setzt sie nicht in Gang.
 
 account.backuperase.ineligiblelapsetitle = automatische Löschung 30 Tage nach Ende der Leistung
 
 account.backuperase.ineligibleoptionsheading = was du stattdessen tun kannst
 
-account.backuperase.ineligiblereason = um eine Sicherung sofort zu löschen, brauchst du entweder einen Passkey, der vor Beginn der Sicherungen registriert wurde, oder die Löschung per Wiederherstellungsschlüssel muss für diese Sicherung eingerichtet sein. Für Journal { $instanceId } kann { $slot-1 } beides nicht bestätigen.
+account.backuperase.ineligiblereason = um eine Sicherung sofort zu löschen, brauchst du entweder einen Passkey, der vor Beginn der Sicherungen registriert wurde, oder die Löschung per Wiederherstellungsschlüssel muss für diese Sicherung eingerichtet sein. für Journal { $instanceId } kann { $slot-1 } beides nicht bestätigen.
 
-account.backuperase.ineligiblereasonunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für Journal { $instanceId } begonnen haben. Für diese Sicherung ist auch keine Löschung per Wiederherstellungsschlüssel eingerichtet. Deshalb ist die sofortige Löschung hier nicht verfügbar.
+account.backuperase.ineligiblereasonunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für Journal { $instanceId } begonnen haben. für diese Sicherung ist auch keine Löschung per Wiederherstellungsschlüssel eingerichtet. deshalb ist die sofortige Löschung hier nicht verfügbar.
 
-account.backuperase.ineligiblerestorebody = solange der Sicherungsdienst aktiv ist, kannst du { $slot-1 } auf einem Ersatzcomputer installieren und dein Journal mit deinem Wiederherstellungsschlüssel wiederherstellen. Die Wiederherstellung deines Journals löscht die Sicherung bei { $slot-2 } nicht.
+account.backuperase.ineligiblerestorebody = solange der Sicherungsdienst aktiv ist, kannst du { $slot-1 } auf einem Ersatzcomputer installieren und dein Journal mit deinem Wiederherstellungsschlüssel wiederherstellen. die Wiederherstellung deines Journals löscht die Sicherung bei { $slot-2 } nicht.
 
 account.backuperase.ineligiblerestoretitle = wenn du den Wiederherstellungsschlüssel hast
 
@@ -114,13 +114,13 @@ account.backuperase.keyfieldlabel = Wiederherstellungsschlüssel mit 64 Zeichen
 
 account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
 
-account.backuperase.keyintrobrowser = gib den aktuellen Wiederherstellungsschlüssel mit 64 Zeichen für diese Sicherung ein. Dein Browser signiert auf deinem Gerät eine einmalige Prüfanfrage und sendet den Schlüssel nie an { $slot-1 }.
+account.backuperase.keyintrobrowser = gib den aktuellen Wiederherstellungsschlüssel mit 64 Zeichen für diese Sicherung ein. dein Browser signiert auf deinem Gerät eine einmalige Prüfanfrage und sendet den Schlüssel nie an { $slot-1 }.
 
-account.backuperase.keyonlyemailonly = für deine Anmeldung ist kein Passkey registriert, der vor dem Beginn der Sicherungen am { $startedTime } eingerichtet wurde. Für die sofortige Löschung brauchst du deshalb den Wiederherstellungsschlüssel.
+account.backuperase.keyonlyemailonly = für deine Anmeldung ist kein Passkey registriert, der vor dem Beginn der Sicherungen am { $startedTime } eingerichtet wurde. für die sofortige Löschung brauchst du deshalb den Wiederherstellungsschlüssel.
 
-account.backuperase.keyonlynewerpasskey = keiner deiner Passkeys wurde vor dem Beginn der Sicherungen am { $startedTime } registriert. Für die sofortige Löschung brauchst du den Wiederherstellungsschlüssel.
+account.backuperase.keyonlynewerpasskey = keiner deiner Passkeys wurde vor dem Beginn der Sicherungen am { $startedTime } registriert. für die sofortige Löschung brauchst du den Wiederherstellungsschlüssel.
 
-account.backuperase.keyonlyunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für dieses Journal begonnen haben. Deshalb ist die Löschung per Passkey nicht verfügbar. Verwende stattdessen den Wiederherstellungsschlüssel.
+account.backuperase.keyonlyunknownstart = { $slot-1 } konnte nicht bestätigen, wann die Sicherungen für dieses Journal begonnen haben. deshalb ist die Löschung per Passkey nicht verfügbar. verwende stattdessen den Wiederherstellungsschlüssel.
 
 account.backuperase.keyprogresscount = { $count } von 64 Zeichen
 
@@ -128,23 +128,23 @@ account.backuperase.keyprogressready = 64 von 64 Zeichen · bereit zum Signieren
 
 account.backuperase.keytitle = Wiederherstellungsschlüssel
 
-account.backuperase.keytrustbody = dein Browser verwendet den Wiederherstellungsschlüssel nur, um eine einmalige Anfrage zu signieren. Danach leert er das Feld. Der Schlüssel selbst wird nie über das Netzwerk gesendet. Webseiten führen Code aus, den { $slot-1 } über { $slot-2 } bereitstellt. Gib einen Wiederherstellungsschlüssel nur ein, wenn du diesem Code beim Signieren auf deinem Gerät vertraust.
+account.backuperase.keytrustbody = dein Browser verwendet den Wiederherstellungsschlüssel nur, um eine einmalige Anfrage zu signieren. danach leert er das Feld. der Schlüssel selbst wird nie über das Netzwerk gesendet. Webseiten führen Code aus, den { $slot-1 } über { $slot-2 } bereitstellt. gib einen Wiederherstellungsschlüssel nur ein, wenn du diesem Code beim Signieren auf deinem Gerät vertraust.
 
 account.backuperase.keytrustsummary = wie dein Wiederherstellungsschlüssel auf deinem Gerät bleibt
 
 account.backuperase.lapsedrowmeta = zur automatischen Löschung nach dem { $erasesOn } eingeplant
 
-account.backuperase.legacynokeybody = für diese Sicherung ist die Löschung mit dem Wiederherstellungsschlüssel noch nicht eingerichtet. Das Journal hat bei { $slot-1 } keine Prüfung per Wiederherstellungsschlüssel registriert.
+account.backuperase.legacynokeybody = für diese Sicherung ist die Löschung mit dem Wiederherstellungsschlüssel noch nicht eingerichtet. das Journal hat bei { $slot-1 } keine Prüfung per Wiederherstellungsschlüssel registriert.
 
 account.backuperase.legacynokeysummary = warum die Option mit Wiederherstellungsschlüssel hier fehlt
 
 account.backuperase.listheading = Sicherungen, die { $slot-1 } hält
 
-account.backuperase.listleadmany = wähle unten ein Journal, um nur seine verschlüsselte Kopie zu löschen. Deine anderen Sicherungen, ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und deine Journale auf deinen Geräten bleiben unverändert.
+account.backuperase.listleadmany = wähle unten ein Journal, um nur seine verschlüsselte Kopie zu löschen. deine anderen Sicherungen, ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und deine Journale auf deinen Geräten bleiben unverändert.
 
-account.backuperase.listleadone = beim Löschen einer Sicherung wird nur diese verschlüsselte Kopie entfernt. Ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und dein Journal auf deinen Geräten bleiben unverändert.
+account.backuperase.listleadone = beim Löschen einer Sicherung wird nur diese verschlüsselte Kopie entfernt. ein eventuell vorhandenes Abo für verschlüsselte Sicherungen und dein Journal auf deinen Geräten bleiben unverändert.
 
-account.backuperase.listunavailable = { $slot-1 } konnte deine verschlüsselten Sicherungen gerade nicht laden. Lade die Seite in einem Moment neu, um es erneut zu versuchen.
+account.backuperase.listunavailable = { $slot-1 } konnte deine verschlüsselten Sicherungen gerade nicht laden. lade die Seite in einem Moment neu, um es erneut zu versuchen.
 
 account.backuperase.metaaccepted = gestartet
 
@@ -162,7 +162,7 @@ account.backuperase.metaproofrecoverykey = Wiederherstellungsschlüssel
 
 account.backuperase.metaverifiedempty = geprüft und leer
 
-account.backuperase.newerpasskeybody = wenn die Anmeldung bei Beginn der Sicherungen nur per E-Mail möglich war, könnte jede Person mit Zugriff auf dieses Postfach nachträglich einen Passkey hinzufügen. Für die sofortige Löschung brauchst du entweder einen vor Beginn der Sicherungen registrierten Passkey oder den Wiederherstellungsschlüssel der Sicherung. So genügt der Zugriff auf dein Postfach allein nicht.
+account.backuperase.newerpasskeybody = wenn die Anmeldung bei Beginn der Sicherungen nur per E-Mail möglich war, könnte jede Person mit Zugriff auf dieses Postfach nachträglich einen Passkey hinzufügen. für die sofortige Löschung brauchst du entweder einen vor Beginn der Sicherungen registrierten Passkey oder den Wiederherstellungsschlüssel der Sicherung. so genügt der Zugriff auf dein Postfach allein nicht.
 
 account.backuperase.newerpasskeysummary = warum ein neuerer Passkey diese Sicherung nicht löschen kann
 
@@ -208,15 +208,15 @@ account.backuperase.rowviewreceiptcta = Beleg
 
 account.backuperase.rowviewstatuscta = Status
 
-account.backuperase.stillhavecomputer = wenn der Sicherungsdienst aktiv ist und du den Computer mit diesem Journal noch hast, öffne dort die Sicherungsseite, um die Sicherung auszuschalten und zu löschen. Dein Journal kann vor dem Löschen prüfen, ob ältere Originale nur in der Sicherung liegen.
+account.backuperase.stillhavecomputer = wenn der Sicherungsdienst aktiv ist und du den Computer mit diesem Journal noch hast, öffne dort die Sicherungsseite, um die Sicherung auszuschalten und zu löschen. dein Journal kann vor dem Löschen prüfen, ob ältere Originale nur in der Sicherung liegen.
 
-account.backuperase.timingdisclosurebody = sobald du bestätigst, wird kein neuer Zugriff auf die Sicherung mehr gewährt. War dieses Journal vor Kurzem online, kann bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht daher die verschlüsselten Blöcke und unvollständigen Uploads und prüft nach Ablauf dieser Frist, ob der Speicher der Sicherung leer ist.
+account.backuperase.timingdisclosurebody = sobald du bestätigst, wird kein neuer Zugriff auf die Sicherung mehr gewährt. war dieses Journal vor Kurzem online, kann bereits gewährter Speicherzugriff bis zu 72 Stunden gültig bleiben. { $slot-1 } löscht daher die verschlüsselten Blöcke und unvollständigen Uploads und prüft nach Ablauf dieser Frist, ob der Speicher der Sicherung leer ist.
 
 account.backuperase.timingdisclosuresummary = wann der Speicher leer ist
 
 account.backuperase.transparencynote = ein Nachweis der Löschung steht unter Datentransparenz.
 
-account.backuperase.verifiedbody = alle verschlüsselten Blöcke und unvollständigen Uploads dieser Sicherung wurden entfernt. Es wurde geprüft, dass ihr Speicher leer ist.
+account.backuperase.verifiedbody = alle verschlüsselten Blöcke und unvollständigen Uploads dieser Sicherung wurden entfernt. es wurde geprüft, dass ihr Speicher leer ist.
 
 account.backuperase.verifiedheading = verschlüsselte Sicherung gelöscht
 
@@ -320,23 +320,23 @@ account.cancel.name = Name
 
 account.closurebackup.keptafterclose = nachdem deine Anmeldung geschlossen wurde, kannst du eine aufbewahrte Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst.
 
-account.closurebackup.keptreclaim = nachdem deine Anmeldung geschlossen wurde, kannst du die Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst. Dadurch werden weder deine Anmeldung noch ein Abo wieder geöffnet.
+account.closurebackup.keptreclaim = nachdem deine Anmeldung geschlossen wurde, kannst du die Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst. dadurch werden weder deine Anmeldung noch ein Abo wieder geöffnet.
 
 account.closurebackup.keptsooner = wenn du eine aufbewahrte Sicherung früher löschen willst, kannst du vor dem Schließen ihren Wiederherstellungsschlüssel verwenden, sofern das für diese Sicherung eingerichtet ist:
 
 account.closurebackup.keptsoonerlink = eine verschlüsselte Sicherung löschen
 
-account.closurebackup.keptwhy = eine Sicherung wird aufbewahrt, wenn du nur per E-Mail bestätigst oder mit einem Passkey, den du nach Beginn dieser Sicherung hinzugefügt hast. Jede Person mit Zugriff auf dein Postfach könnte deine Anmeldung schließen. Deshalb behält { $slot-1 } diese verschlüsselte Sicherung 30 Tage lang.
+account.closurebackup.keptwhy = eine Sicherung wird aufbewahrt, wenn du nur per E-Mail bestätigst oder mit einem Passkey, den du nach Beginn dieser Sicherung hinzugefügt hast. jede Person mit Zugriff auf dein Postfach könnte deine Anmeldung schließen. deshalb behält { $slot-1 } diese verschlüsselte Sicherung 30 Tage lang.
 
 account.closurebackup.listheading = deine verschlüsselten Sicherungen
 
-account.closurebackup.medialine = wenn du Medien in eine Sicherung ausgelagert hast, ist diese Sicherung die einzige Kopie dieser Medien. Stelle sie vor der Bestätigung auf deinen Geräten wieder her.
+account.closurebackup.medialine = wenn du Medien in eine Sicherung ausgelagert hast, ist diese Sicherung die einzige Kopie dieser Medien. stelle sie vor der Bestätigung auf deinen Geräten wieder her.
 
 account.closurebackup.reclaimlink = verschlüsselte Sicherung zurückholen
 
 account.closurebackup.reviewheading = was geschlossen wird und wann
 
-account.closurebackup.reviewlead = deine Dienste enden, wenn du bestätigst. Deine Anmeldung wird 72 Stunden später geschlossen, und vorhandene Abos enden dann. Bis dahin kannst du deine Anmeldung behalten.
+account.closurebackup.reviewlead = deine Dienste enden, wenn du bestätigst. deine Anmeldung wird 72 Stunden später geschlossen, und vorhandene Abos enden dann. bis dahin kannst du deine Anmeldung behalten.
 
 account.closurebackup.rowclosesat = wird beim Schließen deiner Anmeldung gelöscht, am { $deadline }
 
@@ -348,7 +348,7 @@ account.closurebackup.rowkeptreview = wird nach deiner Bestätigung noch 30 Tage
 
 account.closurebackup.rowkeptuntil = wird bis { $until } aufbewahrt und dann gelöscht
 
-account.closurebackup.ruleline = beim Schließen deiner Anmeldung wird eine verschlüsselte Sicherung nur gelöscht, wenn du mit einem Passkey bestätigst, den du vor Beginn dieser Sicherung hinzugefügt hast. Andernfalls behält { $slot-1 } sie nach deiner Bestätigung noch 30 Tage. So kannst du sie über deine E-Mail zurückholen, falls jemand anderes deine Anmeldung geschlossen hat.
+account.closurebackup.ruleline = beim Schließen deiner Anmeldung wird eine verschlüsselte Sicherung nur gelöscht, wenn du mit einem Passkey bestätigst, den du vor Beginn dieser Sicherung hinzugefügt hast. andernfalls behält { $slot-1 } sie nach deiner Bestätigung noch 30 Tage. so kannst du sie über deine E-Mail zurückholen, falls jemand anderes deine Anmeldung geschlossen hat.
 
 account.credentialchange.emailverifiednowverifyyourpasskeytoo = E-Mail überprüft. überprüfe jetzt auch deinen Passkey.
 
@@ -476,15 +476,15 @@ account.deletion.yourrequestcantbeconfirmedright2 = deine Anfrage kann gerade ni
 
 account.deletion.yourrequestwentthroughbutthispage = deine Anfrage ist durchgegangen, aber diese Seite wurde nicht vollständig geladen. im Diensteportal siehst du den Status oder kannst deine Entscheidung ändern.
 
-account.deletion.yourservicesarestoppingandyoursigninclosesatun = deine Dienste werden beendet. deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }). bis dahin kannst du es dir anders überlegen.
+account.deletion.yourservicesarestoppingandyoursigninclosesatun = deine Dienste werden beendet. deine Anmeldung wird am { $deadline } geschlossen. bis dahin kannst du es dir anders überlegen.
 
 account.deletion.yoursignin = deine Anmeldung
 
 account.deletion.yoursignin2 = deine Anmeldung
 
-account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }). bis dahin kannst du es dir anders überlegen.
+account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = deine Anmeldung wird am { $deadline } geschlossen. bis dahin kannst du es dir anders überlegen.
 
-account.deletion.yoursigninisclosedandsol = deine Anmeldung ist geschlossen, und { $slot-1 } hat gelöscht, was es für sie gehalten hat, bis auf die wenigen Datensätze, die die privacy policy nennt. dein Journal ist noch auf deinen Geräten.
+account.deletion.yoursigninisclosedandsol = deine Anmeldung ist geschlossen, und { $slot-1 } hat gelöscht, was es für diese Anmeldung behalten hat, bis auf die wenigen Datensätze, die die privacy policy nennt. dein Journal ist noch auf deinen Geräten.
 
 account.deletion.youvealreadyaskedcloseyoursign = du hast schon darum gebeten, deine Anmeldung zu schließen.
 
@@ -540,7 +540,7 @@ account.emails.yoursignin = deine Anmeldung
 
 account.enable.confidentialprocessing = vertrauliche Verarbeitung
 
-account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. deine Anmeldung ist gerade nicht anerkannt, also gibt es hier nichts einzuschalten.
+account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. für deine Anmeldung liegt gerade keine scout-Anerkennung vor, also gibt es hier nichts einzuschalten.
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = vertrauliche Verarbeitung lässt sich nur mit einem aktiven Abo einschalten. deine Zustimmung ist gespeichert. wenn du das Abo abschließt, während dein Journal noch wartet, schließt es die Aktivierung selbst ab. es wartet bis zu einer Stunde.
 
@@ -556,7 +556,7 @@ account.enable.gobackyourjournalcheckthatit = geh zurück zu deinem Journal, um 
 
 account.enable.howitshandled = wie damit umgegangen wird
 account.enable.ifthecheckfails = wenn die Prüfung fehlschlägt
-account.enable.ifyougotherefromyourjournal = wenn du von deinem Journal hierher gekommen bist, versuch es von dort noch einmal. sonst kannst du diesen Tab schließen.
+account.enable.ifyougotherefromyourjournal = wenn du von deinem Journal hierhergekommen bist, versuch es von dort noch einmal. sonst kannst du diesen Tab schließen.
 
 account.enable.ifyouhavemorethanoneway = wenn du dich auf mehrere Arten anmelden kannst, melde dich ab und danach wieder so an wie beim Einrichten der verschlüsselten Sicherung.
 
@@ -564,7 +564,7 @@ account.enable.ifyourjournalstoppedwaitingturnconfidential = wenn dein Journal n
 
 account.enable.ifyourjournalstoppedwaitingturnprivate = wenn dein Journal nicht mehr wartet, schalte das private Netzwerk erneut in deinem Journal ein, sobald du ein Abo abgeschlossen hast.
 
-account.enable.iunderstandwhatthissendsandthat = ich verstehe, was das sendet, und dass mein Journal den Dienst überprüft, bevor es sendet.
+account.enable.iunderstandwhatthissendsandthat = ich verstehe, was dabei gesendet wird, und dass mein Journal den Dienst überprüft, bevor es sendet.
 
 account.enable.moveyoursubscriptionthisjournalreleaseother = um dein Abo auf ein anderes Journal zu verschieben, gib auf deiner Seite für vertrauliche Verarbeitung das Journal frei, das dein Abo derzeit abdeckt, und schalte sie dann erneut in dem Journal ein, das du möchtest. um beide zu nutzen, verwende eine andere Anmeldung und schließe dort ein Abo für das zweite Journal ab.
 
@@ -582,7 +582,7 @@ account.enable.privatenetworkneedsanactivesubscriptionbefore = das private Netzw
 
 account.enable.publicrecordispermanent = der öffentliche Eintrag ist dauerhaft
 
-account.enable.relaycantreadwhatpassesthrough = das Relay kann nicht lesen, was durch es hindurchgeht
+account.enable.relaycantreadwhatpassesthrough = das Relay kann nicht lesen, was hindurchgeht
 
 account.enable.requestscoutaccess = scout-Zugang beantragen
 
@@ -590,7 +590,7 @@ account.enable.requestscoutaccessorreviewyourscout = beantrage scout-Zugang oder
 
 account.enable.restorefromencryptedbackup = aus verschlüsselter Sicherung wiederherstellen
 
-account.enable.restoreupdatebody = diese Version des Journals kann keine verschlüsselte Sicherung wiederherstellen, die { $slot-1 } betreibt. Aktualisiere das Journal auf dem Zielcomputer und starte die Wiederherstellung dann erneut aus deinem Journal.
+account.enable.restoreupdatebody = diese Version des Journals kann keine verschlüsselte Sicherung wiederherstellen, die { $slot-1 } betreibt. aktualisiere das Journal auf dem Zielcomputer und starte die Wiederherstellung dann erneut aus deinem Journal.
 
 account.enable.restoreupdateheading = dein Journal braucht für die Wiederherstellung eine Aktualisierung
 
@@ -599,7 +599,7 @@ account.enable.restoreupdatelink = aktuelle Version von solstone laden
 account.enable.restoringtakestwothings = { $slot-1 } hält keine Kopie deines Wiederherstellungsschlüssels. für die Wiederherstellung brauchst du zwei Dinge: deinen Wiederherstellungsschlüssel und eine Anmeldung beim Diensteportal.
 account.enable.scoutapprovalrequired = scout-Anerkennung erforderlich
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können unentgeltliche vertrauliche Verarbeitung im Journal einschalten und Rückmeldung teilen, die solstone mitformt.
+account.enable.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können unentgeltliche vertrauliche Verarbeitung im Journal aktivieren und mit ihrer Rückmeldung helfen, solstone weiterzuentwickeln.
 
 account.enable.seeyoursubscription = dein Abo anzeigen
 
@@ -645,7 +645,7 @@ account.enable.whatrestoringtakes = was für die Wiederherstellung nötig ist
 account.enable.whatsrecorded = was festgehalten wird
 account.enable.youchoosewhatitmaysee = du wählst, was er sehen darf: dein ganzes Journal oder nur die Facetten, die du wählst.
 account.enable.yourjournalchecksthenonlysends = dein Journal prüft den Dienst auf der Gegenseite, bevor etwas gesendet wird, und sendet nur, wenn diese Prüfung erfolgreich ist.
-account.enable.yourjournalgetsanaddressandwhatwesee = dein Journal bekommt eine Adresse im Internet. die Anfragen eines Agenten gelangen verschlüsselt zu deinem Journal und werden nur dort geöffnet. { $slot-1 } betreibt das Relay dazwischen und kann nicht lesen, was durch es hindurchgeht. { $slot-2 } sieht allerdings die Netzwerkadressen, von denen dein Journal und der Agent es erreicht haben, dass sie aufeinandergetroffen sind, wann und wie viel übertragen wurde. der Rest steht in der
+account.enable.yourjournalgetsanaddressandwhatwesee = dein Journal bekommt eine Adresse im Internet. die Anfragen eines Agenten gelangen verschlüsselt zu deinem Journal und werden nur dort geöffnet. { $slot-1 } betreibt das Relay dazwischen und kann nicht lesen, was hindurchgeht. { $slot-2 } sieht allerdings die Netzwerkadressen, von denen dein Journal und der Agent es erreicht haben, dass sie aufeinandergetroffen sind, wann und wie viel übertragen wurde. der Rest steht in der
 account.enable.yourjournalmustverifybeforeitsends = dein Journal muss überprüfen, bevor es sendet
 
 account.enable.yoursubscriptioncoversanotherjournal = dein Abo deckt ein anderes Journal ab
@@ -722,7 +722,7 @@ account.mail.yourequestedachangetoyourpasskeysoremailaddres = du hast eine Ände
 
 account.mail.yourequestedacopyofthedataheldwithyoursolstone = du hast eine Kopie der Daten angefordert, die bei deiner Anmeldung für die solstone-Dienste verwahrt werden.
 
-account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }deine Anmeldung wird zu diesem Zeitpunkt geschlossen ({ $deadline }), sofern du nicht vorher bestätigst.
+account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }deine Anmeldung wird am { $deadline } geschlossen, sofern du nicht vorher bestätigst.
 
 account.mail.yoursolpbcsignincode = dein { $slot-1 }-Anmeldecode: { $code }
 
@@ -837,7 +837,7 @@ account.pay.stilloffsolstoneme = wenn dein Journal nach zehn Minuten noch meldet
 account.pay.stoppedwaiting = dein Journal wartet nicht mehr, daher ist { $service } noch aus. schalte sie in deinem Journal erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
 account.pay.theresnothingtopay = für solstone.me ist nichts zu bezahlen. mit der Anfrage werden keine Journalinhalte gesendet, nur das, was sie kennzeichnet.
 account.pay.therightemail = die richtige E-Mail
-account.pay.useanemailyoucanopen = verwende auf der nächsten Seite eine E-Mail, die du öffnen kannst, und prüfe die Schreibweise, bevor du bezahlst. du meldest dich damit an, um dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten. jede andere Person, die sie öffnen kann, kann deine Rechnungsdetails sehen und kündigen.
+account.pay.useanemailyoucanopen = verwende auf der nächsten Seite eine E-Mail-Adresse, auf deren Postfach du zugreifen kannst, und prüfe die Schreibweise, bevor du bezahlst. du meldest dich damit an, um dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten. jede andere Person, die auf dieses Postfach zugreifen kann, kann deine Rechnungsdetails sehen und kündigen.
 account.pay.usethisemail = diese E-Mail verwenden
 account.pay.werereturningyourpayment = wir erstatten deine Zahlung gerade
 account.pay.wrongemailfixit = falsche E-Mail? korrigieren
@@ -951,7 +951,7 @@ account.portal.journal = Journal
 
 account.portal.justnow = gerade eben
 
-account.portal.keepitsigninagainthenconfirm = um es zu behalten, melde dich erneut an und bestätige mit einem neuen Code. wenn du einen Passkey eingerichtet hast, nutze auch ihn.
+account.portal.keepitsigninagainthenconfirm = um sie zu behalten, melde dich erneut an und bestätige mit einem neuen Code. wenn du einen Passkey eingerichtet hast, nutze auch ihn.
 
 account.portal.lastactive = · zuletzt aktiv
 
@@ -1079,7 +1079,7 @@ account.portal.signedin = · angemeldet
 
 account.portal.signin = anmelden
 
-account.portal.signinkeepit = anmelden, um es zu behalten
+account.portal.signinkeepit = anmelden, um sie zu behalten
 
 account.portal.sizedforonejournalwithcomputerand = ausgelegt für ein Journal mit einem Computer und einem Telefon.
 
@@ -1185,17 +1185,17 @@ account.reclaim.downloadagain = erneut herunterladen
 
 account.reclaim.empty = für die bestätigte E-Mail-Adresse wird keine verschlüsselte Sicherung aufbewahrt. Eine Sicherung wird nur aufbewahrt, wenn die Anmeldung allein per E-Mail oder mit einem nach Beginn dieser Sicherung hinzugefügten Passkey geschlossen wurde, und dann nur 30 Tage lang.
 
-account.reclaim.emptyclosing = wenn das Schließen dieser Anmeldung vor weniger als 72 Stunden begonnen hat, ist sie noch offen. Ihre Sicherungen erscheinen hier erst nach dem Schließen. Komm danach wieder oder melde dich an, um die Anmeldung zu behalten:
+account.reclaim.emptyclosing = wenn das Schließen dieser Anmeldung vor weniger als 72 Stunden begonnen hat, ist sie noch offen. ihre Sicherungen erscheinen hier erst nach dem Schließen. komm danach wieder oder melde dich an, um die Anmeldung zu behalten:
 
 account.reclaim.errexpired = deine E-Mail-Bestätigung ist abgelaufen. Bestätige deine E-Mail-Adresse erneut, um fortzufahren.
 
 account.reclaim.errgone = diese Sicherung wird nicht mehr aufbewahrt. Die 30 Tage sind möglicherweise abgelaufen.
 
-account.reclaim.errunavailable = die Zugriffsdatei konnte gerade nicht erstellt werden. Versuchs in ein paar Minuten erneut.
+account.reclaim.errunavailable = die Zugriffsdatei konnte gerade nicht erstellt werden. versuch es in ein paar Minuten erneut.
 
-account.reclaim.filedownloaded = deine Zugriffsdatei wurde als { $file } heruntergeladen. Mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. Sie gilt bis { $expires }. Bis { $until } kannst du hier eine neue herunterladen.
+account.reclaim.filedownloaded = deine Zugriffsdatei wurde als { $file } heruntergeladen. mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. sie gilt bis { $expires }. bis { $until } kannst du hier eine neue herunterladen.
 
-account.reclaim.filedownloadedlast = deine Zugriffsdatei wurde als { $file } heruntergeladen. Mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. Sie gilt bis { $expires }, wenn die 30 Tage der Sicherung enden.
+account.reclaim.filedownloadedlast = deine Zugriffsdatei wurde als { $file } heruntergeladen. mit ihr lässt sich nur diese verschlüsselte Sicherung lesen. sie gilt bis { $expires }, wenn die 30 Tage der Sicherung enden.
 
 account.reclaim.getaccess = Zugriffsdatei herunterladen
 
@@ -1205,7 +1205,7 @@ account.reclaim.keepbody = melde dich nach der Wiederherstellung hier im Browser
 
 account.reclaim.keepsummary = diese verschlüsselte Sicherung weiterverwenden (optional)
 
-account.reclaim.keystays = die Kopie bleibt verschlüsselt. Nur ihr Wiederherstellungsschlüssel kann sie öffnen. Du gibst den Schlüssel auf deinem Computer ein, sodass er nie bei { $slot-1 } ankommt.
+account.reclaim.keystays = die Kopie bleibt verschlüsselt. nur ihr Wiederherstellungsschlüssel kann sie öffnen. du gibst den Schlüssel auf deinem Computer ein, sodass er nie bei { $slot-1 } ankommt.
 
 account.reclaim.landinglink = verschlüsselte Sicherung aus einer geschlossenen Anmeldung zurückholen
 
@@ -1249,7 +1249,7 @@ account.renewal.yourjournalisalwaysprivateonlyyours = dein Journal ist immer pri
 
 account.scout.apply = beantragen
 
-account.scout.approved = anerkannt
+account.scout.approved = genehmigt
 
 account.scout.confidentialprocessing = vertrauliche Verarbeitung
 
@@ -1259,7 +1259,7 @@ account.scout.free = kostenlos
 
 account.scout.keptfornothing = nichts wird aufbewahrt
 
-account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }scout-Zugang ist für diese Anmeldung anerkannt
+account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }scout-Zugang ist für diese Anmeldung genehmigt
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet
 
@@ -1271,7 +1271,7 @@ account.scout.scout = scout
 
 account.scout.services = Dienste
 
-account.scout.sharefeedback = Rückmeldung teilen
+account.scout.sharefeedback = Rückmeldung geben
 
 account.scout.sharefeedbackthroughsupportandfollowwhatschang = gib uns über den Support Rückmeldung und verfolge, was sich ändert.
 
@@ -1337,7 +1337,7 @@ account.services.cannotseeyourtraffic = kann deinen Verkehr nicht sehen
 
 account.services.check = die Prüfung
 
-account.services.complimentaryforapprovedscoutsturniton = unentgeltlich für anerkannte scouts. schalte es nach der Anerkennung in deinem Journal ein.
+account.services.complimentaryforapprovedscoutsturniton = unentgeltlich für anerkannte scouts. schalte sie nach der Anerkennung in deinem Journal ein.
 
 account.services.complimentarywhileyoureanapprovedscout2 = unentgeltlich, solange du ein anerkannter scout bist.
 
@@ -1351,7 +1351,7 @@ account.services.confidentialprocessingisavailableapprovedscoutsena = vertraulic
 
 account.services.confidentialprocessingisavailableapprovedscoutsena2 = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie im Journal ein.
 
-account.services.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. diese Anmeldung ist gerade nicht anerkannt. besuche
+account.services.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. für diese Anmeldung liegt gerade keine scout-Anerkennung vor. besuche
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = vertrauliche Verarbeitung ist unentgeltlich, solange du ein anerkannter scout bist. schalte sie in deinem Journal ein.
 
@@ -1431,7 +1431,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , nie dein Jou
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nie dein Journal, das auf dem Gerät bleibt, auf dem es läuft. sie läuft auf vertraulicher Hardware, die { $slot-1 } betreibt, mit einem Modell, das { $slot-2 } selbst betreibt, ohne Drittanbieter für KI auf dem Weg. kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet.
 
-account.services.noanalyticsandnotrackingsignin = keine Analytik und kein Tracking. melde dich nur an, um zu verwalten, was du eingeschaltet hast. solstone selbst verlangt nie, dass du dich anmeldest.
+account.services.noanalyticsandnotrackingsignin = keine Analytik und kein Tracking. anmelden musst du dich nur, um zu verwalten, was du eingeschaltet hast. solstone selbst verlangt nie, dass du dich anmeldest.
 
 account.services.noanalyticsnobehavioralprofilingandno = keine Analytik, keine Verhaltensprofilierung. beteiligt sind nur der Push-Dienst deines Telefons und beim iPhone { $slot-1 }, dessen Netzwerk wir für unsere Weiterleitung nutzen. wir nutzen Benachrichtigungen nie, um dich zu beobachten.
 
@@ -1445,9 +1445,9 @@ account.services.notavailable = nicht verfügbar
 
 account.services.notavailable2 = nicht verfügbar
 
-account.services.notcovered = nicht gedeckt
+account.services.notcovered = nicht abgedeckt
 
-account.services.notcovered2 = nicht gedeckt
+account.services.notcovered2 = nicht abgedeckt
 
 account.services.notifications = Benachrichtigungen
 
@@ -1465,7 +1465,7 @@ account.services.nottrackingsurface = kein Tracking über Benachrichtigungen
 
 account.services.off = aus
 
-account.services.offuntilyouturnitonturn = aus, bis du es einschaltest; schalte es jederzeit vom Journal aus aus; nichts bleibt liegen (es wurde nichts behalten, das liegen bleiben könnte).
+account.services.offuntilyouturnitonturn = aus, bis du sie einschaltest; du kannst sie jederzeit im Journal ausschalten; nichts bleibt liegen (es wurde nichts behalten, das liegen bleiben könnte).
 
 account.services.on2 = an
 
@@ -1501,11 +1501,11 @@ account.services.privatenetwork2 = privates Netzwerk
 
 account.services.program = Programm
 
-account.services.rathernotrunbucketletsolpbc = lieber kein Bucket betreiben? lass { $slot-1 } die verschlüsselte Kopie für dich behalten, in Speicher, den { $slot-2 } betreibt. sie wird zuerst auf deinem Gerät verschlüsselt, also hält { $slot-3 } immer nur einen unlesbaren Blob.
+account.services.rathernotrunbucketletsolpbc = lieber keinen Bucket betreiben? lass { $slot-1 } die verschlüsselte Kopie für dich behalten, in einem Speicher, den { $slot-2 } betreibt. sie wird zuerst auf deinem Gerät verschlüsselt, also hält { $slot-3 } immer nur einen unlesbaren Blob.
 
-account.services.reachyourjournalfromyourphonefrom = erreiche dein Journal von deinem Telefon aus, von überall, über ein privates Netzwerk, das nur deine Geräte betreten können.
+account.services.reachyourjournalfromyourphonefrom = erreiche dein Journal von deinem Telefon aus, von überall, über ein privates Netzwerk, dem nur deine Geräte beitreten können.
 
-account.services.reachyourjournalfromyourphoneyour = erreiche dein Journal von deinem Telefon, deinem Laptop aus, von überall: ein privates Netzwerk, das nur deine eigenen Geräte betreten können, wie ein VPN nur für solstone.
+account.services.reachyourjournalfromyourphoneyour = erreiche dein Journal von deinem Telefon, deinem Laptop aus, von überall: ein privates Netzwerk, dem nur deine eigenen Geräte beitreten können, wie ein VPN nur für solstone.
 
 account.services.release = freigeben
 
@@ -1517,9 +1517,9 @@ account.services.requestscout = scout anfordern
 
 account.services.requestscoutaccess = scout-Zugang anfordern
 
-account.services.requestscoutaccessforthissignin = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen teilen, die helfen, solstone zu formen.
+account.services.requestscoutaccessforthissignin = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
 
-account.services.requestscoutaccessforthissignin2 = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und teilen Rückmeldungen, die helfen, solstone zu formen.
+account.services.requestscoutaccessforthissignin2 = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
 
 account.services.restore = wiederherstellen
 
@@ -1531,15 +1531,15 @@ account.services.scout2 = scout
 
 account.services.scoutaccessforthissigninhas = der scout-Zugang für diese Anmeldung ist beendet.
 
-account.services.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen teilen, die helfen, solstone zu formen.
+account.services.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout ist das Testprogramm. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und teilen Rückmeldungen, die helfen, solstone zu formen.
+account.services.scoutistesterprogramapprovedscoutsget = scout ist das Testprogramm. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
 
 account.services.scouts = scouts
 
 account.services.services = Dienste
 
-account.services.serviceturnsspeechtextinmemoryon = der Dienst macht auf vertraulicher Hardware, die { $slot-1 } betreibt, im Speicher aus Sprache Text und gibt das Transkript an dein Journal zurück. nichts wird geschrieben, nichts wird behalten, keine menschliche Prüfung, nichts wird zum Trainieren verwendet.
+account.services.serviceturnsspeechtextinmemoryon = der Dienst wandelt auf vertraulicher Hardware, die { $slot-1 } betreibt, Sprache im Arbeitsspeicher in Text um und gibt das Transkript an dein Journal zurück. nichts wird geschrieben, nichts wird behalten, keine menschliche Prüfung, nichts wird zum Trainieren verwendet.
 
 account.services.sessionspasskeysandemailaddresses = Sitzungen, Passkeys und E-Mail-Adressen.
 
@@ -1571,13 +1571,13 @@ account.services.testerprogramapprovedscoutscanenableconfidential = das Testprog
 
 account.services.testerprogramconfidentialprocessingiscomplimentary = das Testprogramm. vertrauliche Verarbeitung ist für anerkannte scouts unentgeltlich.
 
-account.services.textandimagesthatgomodelfor = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen. wenn der Audio-Schalter an ist (seine Vorgabe), gehen deine Audioaufnahmen zur Transkription ebenfalls mit.
+account.services.textandimagesthatgomodelfor = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen. wenn der Audio-Schalter an ist (Standardeinstellung), gehen deine Audioaufnahmen zur Transkription ebenfalls mit.
 
-account.services.therelaypassesalongencryptedbytesitcantreadsol = das Relay reicht verschlüsselte Bytes weiter, die es nicht lesen kann. { $slot-1 } betreibt es, aber
+account.services.therelaypassesalongencryptedbytesitcantreadsol = das Relay reicht verschlüsselte Bytes weiter, die es nicht lesen kann. { $slot-1 } betreibt es, aber das Unternehmen
 
 account.services.theresnokeytorevealbydesignnotbypromise.v2 = . es gibt keinen Schlüssel zum Zeigen, von der Bauart her, nicht als Versprechen.
 
-account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = das sind die optionalen Teile, die { $slot-1 } für dich betreibt. schalte eines ein, wenn es hilft, und aus, wann du willst. nichts davon ist nötig, um solstone zu benutzen.
+account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = das sind die optionalen Teile, die { $slot-1 } für dich betreibt. schalte einen ein, wenn er hilft, und aus, wann du willst. nichts davon ist nötig, um solstone zu benutzen.
 
 account.services.theseservicesareoptionalturnthemonwhentheyhelp = diese Dienste sind optional. schalte sie ein, wenn sie helfen, und aus, wann du willst. nichts davon ist nötig.
 
@@ -1587,11 +1587,11 @@ account.services.thinkingleaves = Denken außerhalb deines Geräts
 
 account.services.thinkoffyourdeviceonconfidentialhardware = denke außerhalb deines Geräts, auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst behält keinen Prompt- und keinen Antwortinhalt.
 
-account.services.torequestaccess = um Zugang anzufordern.
+account.services.torequestaccess = und fordere Zugang an.
 
-account.services.transcribeaudioonserviceswitchlivesin = der Schalter "Audio auf dem Dienst transkribieren" liegt in der Denken-App des Journals, in der vertraulichen Bahn: an, solange vertrauliche Verarbeitung in Gebrauch ist, jederzeit aus, und er wirkt, sobald eine schon laufende Transkription zu Ende ist.
+account.services.transcribeaudioonserviceswitchlivesin = der Schalter "Audio über den Dienst transkribieren" ist auf der Seite Denken in deinem Journal, im Abschnitt zur vertraulichen Verarbeitung: an, solange vertrauliche Verarbeitung in Gebrauch ist. du kannst ihn jederzeit ausschalten; das wirkt, sobald eine schon laufende Transkription zu Ende ist.
 
-account.services.transcribeaudioonserviceswitchlivesin2 = der Schalter "Audio auf dem Dienst transkribieren" liegt in der Denken-App des Journals.
+account.services.transcribeaudioonserviceswitchlivesin2 = der Schalter "Audio über den Dienst transkribieren" liegt in der Denken-App des Journals.
 
 account.services.turnitonfromyourjournal = im Journal einschalten
 
@@ -1603,7 +1603,7 @@ account.services.turnonencryptedbackup = verschlüsselte Sicherung einschalten
 
 account.services.turnonencryptedbackup2 = verschlüsselte Sicherung einschalten
 
-account.services.turnonnotificationsoneachdeviceyouwanttohearfr = schalte Benachrichtigungen auf jedem Gerät ein, von dem du hören willst.
+account.services.turnonnotificationsoneachdeviceyouwanttohearfr = schalte Benachrichtigungen auf jedem Gerät ein, auf dem du sie erhalten willst.
 
 account.services.turnonprivatenetwork = privates Netzwerk einschalten
 
@@ -1615,7 +1615,7 @@ account.services.wecouldntdecryptyouremailaddress = deine E-Mail-Adresse konnte 
 
 account.services.whatanagentgets = was ein Agent bekommt
 
-account.services.whatdoesnt = was nicht
+account.services.whatdoesnt = was dein Gerät nicht verlässt
 
 account.services.whatleavesyourdevice = was dein Gerät verlässt
 
@@ -1627,9 +1627,9 @@ account.services.whatsolpbcholdsforyoursign = was { $slot-1 } für deine Anmeldu
 
 account.services.whatsolpbcholdsforyoursign2 = was { $slot-1 } für deine Anmeldung hält.
 
-account.services.whatyoupayforandwhenit = wofür du zahlst, und wann es sich verlängert.
+account.services.whatyoupayforandwhenit = wofür du zahlst und wann es sich verlängert.
 
-account.services.whenconfidentialprocessingisonandaudio = wenn vertrauliche Verarbeitung an ist und der Audio-Schalter an ist, sendet dein Journal Sprache zur Transkription: Abschnitte von jeweils bis zu fünf Minuten, von deinem Journal in ein einheitliches Audioformat gebracht. der Dienst nimmt genau dieses Format an und weist alles andere zurück. es geht nur über den Kanal, den dein Journal überprüft hat.
+account.services.whenconfidentialprocessingisonandaudio = wenn vertrauliche Verarbeitung an ist und der Audio-Schalter an ist, sendet dein Journal Sprache zur Transkription: Abschnitte von jeweils bis zu fünf Minuten, von deinem Journal in ein einheitliches Audioformat gebracht. der Dienst nimmt genau dieses Format an und weist alles andere zurück. das Audio wird nur über den Kanal übertragen, den dein Journal überprüft hat.
 
 account.services.whereyoumanageit = wo du es verwaltest
 
@@ -1701,7 +1701,7 @@ account.services.yourthinkingoffyourdevice2 = dein Denken zur Verarbeitung auße
 
 account.services.yr = /Jahr
 
-account.settings.added = hinzugefügt { $date }
+account.settings.added = hinzugefügt am { $date }
 
 account.settings.device = Gerät
 
@@ -1739,11 +1739,11 @@ account.signin.foronetimecodewhenyoudon = für einen einmaligen Code, wenn du ke
 
 account.signin.howyougetintothispagemanage = wie du auf diese Seite kommst, um deine Dienste zu verwalten. solstone selbst verlangt nie, dass du dich anmeldest. das ist der einzige Ort, an dem die Anmeldung liegt.
 
-account.signin.howyousigninaddmorethan = wie du dich anmeldest. füge mehr als eine hinzu, als Sicherung oder für ein zweites Gerät.
+account.signin.howyousigninaddmorethan = wie du dich anmeldest. füge mehr als einen hinzu, als Reserve oder für ein zweites Gerät.
 
 account.signin.itexpires10minutesafterwesentit.v2 = . er läuft 10 Minuten nach dem Senden ab.
 
-account.signin.makeprimary = primär machen
+account.signin.makeprimary = als Hauptadresse festlegen
 
 account.signin.noanalyticsandnotrackingthisis = keine Analytik und kein Tracking. das ist die einzige solstone-Oberfläche, die jemals weiß, dass du es bist, und nur nachdem du dich angemeldet hast.
 
@@ -1771,7 +1771,7 @@ account.signin.signout = abmelden
 
 account.signin.signouteveryotherdevice = alle anderen Geräte abmelden
 
-account.signin.startover = von vorn
+account.signin.startover = von vorn beginnen
 
 account.signin.verify = überprüfen
 
@@ -1811,9 +1811,9 @@ account.support.details = die Angaben
 
 account.support.detailsarescheduledtoberemovedon = geplante Entfernung der Angaben am
 
-account.support.detailsremovedprotectyourprivacy = Angaben entfernt, um deinen Datenschutz zu schützen.
+account.support.detailsremovedprotectyourprivacy = Angaben entfernt, um deine Privatsphäre zu schützen.
 
-account.support.detailsremovedtoprotectyourprivacy = · Angaben entfernt, um deinen Datenschutz zu schützen
+account.support.detailsremovedtoprotectyourprivacy = · Angaben entfernt, um deine Privatsphäre zu schützen
 
 account.support.fileswerenotconfirmedreselectsamefiles = die Dateien wurden nicht bestätigt. wähle dieselben Dateien in derselben Reihenfolge erneut, und versuch es noch einmal.
 
@@ -1963,7 +1963,7 @@ account.supportdraft.recenterrorstatelines2 = letzte Fehler- und Statuszeilen:
 
 account.supportdraft.reportfrom2 = Bericht von{ $slot-1 }
 
-account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = dieser Bericht konnte für die Anmeldung nicht gespeichert werden. kopiere ihn unten, und füge ihn nach dem Anmelden in den Support ein.
+account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = dein Browser konnte diesen Bericht nicht für die Anmeldung speichern. kopiere ihn unten, und füge ihn nach dem Anmelden in den Support ein.
 
 account.supportforms.working = in Bearbeitung…
 
@@ -1991,7 +1991,7 @@ account.transparency.authenticationcapabilitymetadata = Metadaten der Authentifi
 
 account.transparency.authenticationchallenge = Authentifizierungs-Challenge
 
-account.transparency.authenticationcredentialidentifier = Kennung des Authentifizierungs-Credentials
+account.transparency.authenticationcredentialidentifier = Kennung der Zugangsdaten zur Authentifizierung
 
 account.transparency.authenticationhash = Authentifizierungs-Hash
 
@@ -2067,9 +2067,9 @@ account.transparency.encryptedatrestshortenedfordisplay = bei der Speicherung ve
 
 account.transparency.encryptedbackup = verschlüsselte Sicherung
 
-account.transparency.encryptedhandoffcredential = verschlüsseltes Übergabe-Credential
+account.transparency.encryptedhandoffcredential = verschlüsselte Zugangsdaten zur Übergabe
 
-account.transparency.expires = · läuft ab
+account.transparency.expires = · läuft ab am
 
 account.transparency.from = von
 
@@ -2081,7 +2081,7 @@ account.transparency.id = ID
 
 account.transparency.identifierfreecompletionverifier = Wert ohne Kennung zur Prüfung des Abschlusses
 
-account.transparency.identifierfreedeletionreceiptkeptonlyuntil = identitätsfreier Löschungsbeleg, behalten nur bis zu seinem aufgezeichneten Ablauf
+account.transparency.identifierfreedeletionreceiptkeptonlyuntil = Löschungsbeleg ohne Kennung, der nur bis zu seinem aufgezeichneten Ablauf aufbewahrt wird
 
 account.transparency.internalownerrelation = interne Besitzer-Beziehung
 
@@ -2182,7 +2182,7 @@ account.transparency.renewalconfirmation = Verlängerungsbestätigung
 
 account.transparency.renewalnoticessentyou = Verlängerungshinweise, die dir gesendet wurden
 
-account.transparency.renews = verlängert sich
+account.transparency.renews = verlängert sich am
 
 account.transparency.reservationcreationtimeremainswithpermanentlabel = der Zeitpunkt der Reservierung bleibt bei der dauerhaften Bezeichnung
 
@@ -2194,7 +2194,7 @@ account.transparency.retainedbackupsafetyobservation = behaltene Sicherheitsbeob
 
 account.transparency.retainedbillingdeletionattempttime = behaltener Zeitpunkt des Abrechnungs-Löschversuchs
 
-account.transparency.retainedbillingdeletiondisposition = behaltene Verfügung über die Abrechnungslöschung
+account.transparency.retainedbillingdeletiondisposition = behaltenes Ergebnis der Abrechnungslöschung
 
 account.transparency.retainedcancellationboundary = gespeicherte Frist zum Abbrechen der Löschung
 
@@ -2214,7 +2214,7 @@ account.transparency.retainedlasterrortime = behaltener letzter Fehlerzeitpunkt
 
 account.transparency.retainedlastschedulingcoordinate = behaltene letzte Planungskoordinate
 
-account.transparency.retainedterminaldeletiondisposition = behaltene terminale Löschverfügung
+account.transparency.retainedterminaldeletiondisposition = behaltenes endgültiges Ergebnis der Löschung
 
 account.transparency.retiredauthenticationcoordinate = stillgelegte Authentifizierungskoordinate
 
@@ -2224,7 +2224,7 @@ account.transparency.retiredbrokerauthenticationhash = stillgelegter Broker-Auth
 
 account.transparency.retiredtransientscoutenablecodes = stillgelegte vorübergehende scout-Einschaltcodes
 
-account.transparency.revoked2 = entzogen { $date }
+account.transparency.revoked2 = entzogen am { $date }
 
 account.transparency.revoked3 = widerrufen
 
@@ -2274,7 +2274,7 @@ account.transparency.subscriptionsyouwithdrewfromwithin14days = Abos, die du inn
 
 account.transparency.supportrequests = Support-Anfragen
 
-account.transparency.terminalcompletionstate = terminaler Abschlusszustand
+account.transparency.terminalcompletionstate = endgültiger Abschlusszustand
 
 account.transparency.thankyounote = Dankesnachricht
 
@@ -2284,13 +2284,13 @@ account.transparency.to = nach
 
 account.transparency.transientauthenticationstate = vorübergehender Authentifizierungszustand
 
-account.transparency.transientbackupcredentialreservations = vorübergehende Reservierungen von Sicherungs-Credentials
+account.transparency.transientbackupcredentialreservations = vorübergehende Reservierungen von Zugangsdaten für die Sicherung
 
 account.transparency.transientbrokerstate = vorübergehender Broker-Zustand
 
-account.transparency.transientdeletionexportandcredentialchangeproofs = vorübergehende Nachweise für Löschung, Export und Credential-Änderung
+account.transparency.transientdeletionexportandcredentialchangeproofs = vorübergehende Nachweise für Löschung, Export und Änderung der Zugangsdaten
 
-account.transparency.transientdevicedispatchtokens = vorübergehende Token für den Geräteversand
+account.transparency.transientdevicedispatchtokens = vorübergehende Token für den Versand an Geräte
 
 account.transparency.transientdnsleasestate = vorübergehender DNS-Lease-Zustand
 
@@ -2306,7 +2306,7 @@ account.transparency.transientproofstate = vorübergehender Nachweiszustand
 
 account.transparency.transientratelimits = vorübergehende Ratenlimits
 
-account.transparency.transientratestate = vorübergehender Ratenstand
+account.transparency.transientratestate = vorübergehender Stand der Ratenbegrenzung
 
 account.transparency.transientservicehandoffs = vorübergehende Dienstübergaben
 
@@ -2322,7 +2322,7 @@ account.transparency.verified = überprüft
 
 account.transparency.verifiedempty = geprüft und leer
 
-account.transparency.wedonthaveanythingaboutyou = wir haben nichts über dich
+account.transparency.wedonthaveanythingaboutyou = wir haben nichts über dich gespeichert
 
 account.transparency.whenyouaskedforservicestartright = als du darum gebeten hast, dass ein Dienst sofort startet
 
@@ -2334,7 +2334,7 @@ account.transparency.whetheritwasacancelforaseriousreason = ob es eine Kündigun
 
 account.transparency.wholemonthsrefunded = ganze Monate erstattet
 
-account.transparency.you = du
+account.transparency.you = dich
 
 account.transparency.yourcustomerreferenceatstripeourpayment = deine Kundenreferenz bei { $slot-1 }, unserem Zahlungsdienstleister
 
@@ -2360,11 +2360,11 @@ account.billing.currentperiodends = Ende des Abrechnungszeitraums: { $date }
 account.billing.privatenetworksubscription = Abo für privates Netzwerk
 account.enable.shared.ack = ich verstehe, dass der öffentliche Eintrag der solstone.me-Adressen meines Journals endgültig öffentlich bleibt.
 account.enable.shared.privacy = dein Journal hält seinen eigenen TLS-Schlüssel. sol pbc sieht, dass eine verschlüsselte Verbindung bestanden hat, sowie Netzwerkadressen, Zeitpunkte und Datenvolumen. Details stehen in der Datenschutzerklärung.
-account.enable.shared.public = die solstone.me-Adressen deines Journals sind öffentlich, sobald sie vergeben sind, und ihre Existenz bleibt endgültig öffentlich, selbst nachdem du sie ausschaltest, kündigst oder deine Anmeldung schließt. wenn du eine Funktion in deinem Journal ausschaltest, bleibt ihre Adresse reserviert, sodass sie beim Wiedereinschalten dieselbe Adresse zurückgibt.
+account.enable.shared.public = die solstone.me-Adressen deines Journals sind öffentlich, sobald sie vergeben sind, und ihre Existenz bleibt endgültig öffentlich, selbst nachdem du sie ausgeschaltet, dein Abo gekündigt oder deine Anmeldung geschlossen hast. wenn du eine Funktion in deinem Journal ausschaltest, bleibt ihre Adresse reserviert, sodass du beim Wiedereinschalten dieselbe Adresse zurückbekommst.
 account.enable.shared.reach = gibt deinem Journal Adressen unter solstone.me, damit deine eigenen Agenten oder Atmosphere-Apps dein Journal von überall erreichen können, für die Funktionen, die du einschaltest. jede behält ihre eigenen Bedienelemente in deinem Journal.
-account.enable.shared.relay = das Relay kann nicht lesen, was durch es hindurchgeht
+account.enable.shared.relay = das Relay kann nicht lesen, was hindurchgeht
 account.enable.splretired.back = zurück zu den Diensten
-account.enable.splretired.body = dein Journal läuft mit einer älteren Version, die das private Netzwerk noch über das Diensteportal einschaltet. aktualisiere dein Journal und schalte das private Netzwerk dann in seiner Ansicht Netzwerk ein.
+account.enable.splretired.body = dein Journal läuft mit einer älteren Version, die das private Netzwerk noch über das Diensteportal einschaltet. aktualisiere dein Journal und schalte das private Netzwerk dann in seiner Netzwerkansicht ein.
 account.enable.splretired.heading = aktualisiere dein Journal, um das private Netzwerk einzuschalten
 account.enable.splretired.lead = das private Netzwerk ist jetzt kostenlos, und du schaltest es in deinem Journal ohne Anmeldung ein.
 account.enable.splretired.working = wenn das private Netzwerk bereits funktioniert hat, funktioniert es weiter, während du aktualisierst.
@@ -2411,7 +2411,7 @@ account.transparency.cause = aus wichtigem Grund
 account.transparency.checkoutsessionref = Sitzungsreferenz zum Bezahlvorgang
 account.transparency.completed = abgeschlossen
 account.transparency.did = DID
-account.transparency.endsat = endet
+account.transparency.endsat = endet am
 account.transparency.endstoday = endet heute
 account.transparency.expireslabel = läuft ab am
 account.transparency.failurealerted = Fehler gemeldet
