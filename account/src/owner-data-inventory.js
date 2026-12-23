@@ -162,6 +162,11 @@ function buildTables() {
     omitted('moves', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('refunded_at', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('refund_mailed_at', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
+    omitted('service', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
+    omitted('plan', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
+    omitted('binding_token_hash', t('account.transparency.authenticationhash')),
+    omitted('created_enrollment', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
+    omitted('move_declined', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
   ], { deletionOrder: 45, description: t('account.transparency.purchaseswithoutsignin') }),
   table('scout_applications', 'account_id', 'direct_owner_purge', 'exportable', [
     omitted('account_id', t('account.transparency.internalownerrelation')), exported('status'), exported('use_case'),

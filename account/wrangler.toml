@@ -203,8 +203,10 @@ SUBSCRIPTION_RULES = "on"
 # out keeps the separate allow and pay pages. A backup turn-on waits up to 30 minutes for its payment,
 # and the published privacy policy covers that wait.
 ONE_PAGE_CHECKOUT = "sme spp spb"
-# Services sold on the turn-on page to someone who isn't signed in: "sme" or "". Needs the service
-# in ONE_PAGE_CHECKOUT. Turning it off stops new checkouts; ones already open still settle.
+# Services sold on the turn-on page to someone who isn't signed in: "" or any of sme, spp and spb.
+# Each needs to be in ONE_PAGE_CHECKOUT too. Taking one out stops new checkouts; ones already open
+# still settle. Once spp or spb has been in, don't go back to a version from before both were sold
+# this way: it would settle their purchases as solstone.me's.
 GUEST_CHECKOUT = "sme"
 # /terms serves the combined services Terms of Service.
 # /legal, /services/backup/terms, and /services/processing/terms permanently redirect there.

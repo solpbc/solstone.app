@@ -732,7 +732,7 @@ CREATE TABLE IF NOT EXISTS pds_dns_notice (
   pending INTEGER PRIMARY KEY CHECK (pending=1)
 );
 
--- guest_purchases: a checkout with no session, from the tap until it is swept (0065).
+-- guest_purchases: a checkout with no session, from the tap until it is swept (0065, 0066).
 CREATE TABLE IF NOT EXISTS guest_purchases (
   id TEXT PRIMARY KEY,
   checkout_session_ref TEXT UNIQUE,
@@ -762,7 +762,14 @@ CREATE TABLE IF NOT EXISTS guest_purchases (
   move_email_hash TEXT,
   move_claimed_at INTEGER,
   refunded_at INTEGER,
-  refund_mailed_at INTEGER
+  refund_mailed_at INTEGER,
+  service TEXT NOT NULL DEFAULT 'sme' CHECK (service IN ('sme', 'spp', 'spb')),
+  plan TEXT NOT NULL DEFAULT '',
+  -- The credential the purchase issued: set once, with its binding.
+  binding_token_hash TEXT,
+  created_enrollment INTEGER NOT NULL DEFAULT 0,
+  -- The one correction was asked for and could not be made.
+  move_declined INTEGER NOT NULL DEFAULT 0
 );
 
 CREATE INDEX IF NOT EXISTS idx_guest_purchases_instance_id ON guest_purchases(instance_id);

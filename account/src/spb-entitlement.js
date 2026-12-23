@@ -11,6 +11,8 @@ import { reconcileSmeEntitlement } from './sme-entitlement.js';
 import { reconcileSppEntitlement } from './spp-entitlement.js';
 
 export const SPB_HOSTED_SERVICE = 'spb_hosted';
+// The text someone agrees to when they buy it without signing in. Raise it when that page's text changes.
+export const SPB_CONSENT_DISCLOSURE_VERSION = 'spb-consent-v1';
 
 export function isSpbEntitledToServe(row, nowSeconds, env) {
   const grace = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
@@ -24,6 +26,8 @@ export async function reconcileSpbEntitlement(env, accountId, nowMs, ctx, opts =
   // ctx is intentionally unused: SPB keeps caller symmetry but has no relay/background work.
   if (await getActiveDeletionForAccount(env.DB, accountId)) return;
   const row = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
+  // An older subscription's end says nothing about the one on record.
+  if (opts.deletedSubscriptionRef && row?.source_ref && row.source_ref !== opts.deletedSubscriptionRef) return;
   const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
 
   if (paid) {

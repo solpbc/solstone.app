@@ -1,17 +1,13 @@
-import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
+import { env as workerEnv } from 'cloudflare:test';
 import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import contract from '../protocol/service-enable-proof.json';
 import { decryptEmail, encryptEmail, hashWithPepper } from '../src/crypto.js';
 import { claimGuestMove, moveGuestPurchaseRecords } from '../src/db.js';
 import { sweepGuestPurchases } from '../src/guest-checkout.js';
-import worker from '../src/index.js';
 import { serviceStripeCustomer } from '../src/stripe-customers.js';
 import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
 import {
   TEST_CSRF,
-  installStripeFetchMock,
-  makeTestEnv,
   resetDb,
   rowCount,
   seedAccount,
@@ -21,218 +17,30 @@ import {
   seedSession,
   signStripeWebhook,
 } from './helpers.js';
-import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
+import {
+  accountFor,
+  askOnce,
+  buy,
+  BUYER,
+  buyerCookie,
+  HOUR_MS,
+  journal,
+  later,
+  move,
+  open,
+  ORIGIN,
+  paidPage,
+  pay,
+  post,
+  purchase,
+  rows,
+  scene,
+  send,
+  sessionOf,
+  webhook,
+} from './guest-scene.js';
+import { mintHomeReachAssertion } from './reach-helper.js';
 
-const ORIGIN = 'https://services.solstone.app';
-const DAY = 86400;
-const HOUR_MS = 60 * 60 * 1000;
-const BUYER = 'buyer@example.com';
-// Past the time a correction belongs to the request that claimed it.
-const later = () => Date.now() + 6 * 60 * 1000;
-const ON = {
-  STRIPE_TERMS_ASSENT: 'required',
-  WITHDRAWAL_DOOR: 'on',
-  SUBSCRIPTION_RULES: 'on',
-  SERVICE_ENABLE_PROOF_REQUIRED: 'true',
-  ONE_PAGE_CHECKOUT: 'sme',
-  GUEST_CHECKOUT: 'sme',
-  SOLSTONE_ME_ZONE_ID: 'test-solstone-me-zone-id',
-  SOLSTONE_ME_DNS_API_TOKEN: 'test-solstone-me-dns-token',
-};
-
-let nonceSeed = 0;
-const nextNonce = () => `${'ABCDEFGHJKMNPQRSTVWXYZ'[nonceSeed++ % 22]}`.repeat(52);
-
-async function journal() {
-  return generateReachKeyPair();
-}
-
-async function scene(overrides = {}) {
-  const env = makeTestEnv({ ...ON, ...overrides });
-  return { env, home: await journal(), stripe: stripe() };
-}
-
-const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
-
-// A Stripe that keeps sessions, subscriptions, invoices, customers and refunds.
-function stripe() {
-  const sessions = new Map();
-  const keys = new Map();
-  const state = {
-    sessions, subscriptions: new Map(), refunds: [], deleted: [], emails: new Map(), creates: [],
-    failRefunds: 0, refuseEmail: false, failCreates: 0,
-    // Consumed one per subscription read: false makes that read fail.
-    subReads: [],
-  };
-  // Stripe answers an idempotency key with whatever it answered first, a failure included.
-  const failedKeys = new Set();
-  const mock = installStripeFetchMock({
-    default: async ({ method, url, init, body }) => {
-      const path = url.pathname;
-      if (method === 'POST' && path === '/v1/checkout/sessions') {
-        const key = init.headers['Idempotency-Key'];
-        if (keys.has(key)) return reply(sessions.get(keys.get(key)));
-        if (failedKeys.has(key)) return reply({ error: {} }, 500);
-        if (state.failCreates > 0) {
-          state.failCreates--;
-          failedKeys.add(key);
-          return reply({ error: {} }, 500);
-        }
-        const id = `cs_${sessions.size + 1}`;
-        sessions.set(id, { id, url: `https://checkout.stripe.test/${id}`, status: 'open', subscription: null, customer: null });
-        keys.set(key, id);
-        state.creates.push(body);
-        return reply(sessions.get(id));
-      }
-      let at = path.match(/^\/v1\/checkout\/sessions\/(cs_\d+)(\/expire)?$/);
-      if (at) {
-        const session = sessions.get(at[1]);
-        if (at[2]) {
-          if (session.status !== 'open') return reply({ error: {} }, 400);
-          session.status = 'expired';
-        }
-        return reply(session);
-      }
-      at = path.match(/^\/v1\/subscriptions\/(sub_[^/]+)$/);
-      if (at) {
-        const sub = state.subscriptions.get(at[1]);
-        if (method === 'GET' && state.subReads.shift() === false) return reply({ error: {} }, 500);
-        if (method === 'DELETE') sub.status = 'canceled';
-        return reply(sub);
-      }
-      if (path === '/v1/subscriptions') {
-        return reply({ data: [...state.subscriptions.values()].filter((sub) => sub.customer === url.searchParams.get('customer')) });
-      }
-      if (path === '/v1/invoices') {
-        return reply({ data: [{ id: 'in_1', amount_paid: 500, charge: `ch_${url.searchParams.get('subscription')}` }] });
-      }
-      if (path === '/v1/refunds') {
-        if (state.failRefunds > 0) {
-          state.failRefunds--;
-          return reply({ error: {} }, 500);
-        }
-        state.refunds.push(body.get('charge'));
-        return reply({ id: `re_${state.refunds.length}` });
-      }
-      at = path.match(/^\/v1\/customers\/(cus_[^/]+)$/);
-      if (at) {
-        if (method === 'DELETE') {
-          state.deleted.push(at[1]);
-          return reply({ id: at[1], deleted: true });
-        }
-        if (body.get('email') && state.refuseEmail) return reply({ error: { code: 'email_invalid' } }, 400);
-        if (body.get('email')) state.emails.set(at[1], body.get('email'));
-        return reply({ id: at[1] });
-      }
-      throw new Error(`unexpected stripe call ${method} ${path}`);
-    },
-  });
-  state.calls = mock.calls;
-  let paid = 0;
-  state.pay = (id) => {
-    const session = sessions.get(id);
-    const n = ++paid;
-    session.status = 'complete';
-    session.subscription = `sub_${n}`;
-    session.customer = `cus_${n}`;
-    const now = Math.floor(Date.now() / 1000);
-    state.subscriptions.set(session.subscription, {
-      id: session.subscription, object: 'subscription', status: 'active', customer: session.customer, metadata: { service: 'sme' },
-      created: now, start_date: now, current_period_end: now + 365 * DAY, cancel_at_period_end: false, cancel_at: null,
-      items: { data: [{ quantity: 1, price: { unit_amount: 500, currency: 'usd', recurring: { interval: 'year' } } }] },
-    });
-    return session;
-  };
-  return state;
-}
-
-async function proofFor(s, nonce, home = s.home) {
-  const iat = Math.floor(Date.now() / 1000);
-  return {
-    assertion: await mintHomeReachAssertion({
-      instanceId: home.instanceId, privateKey: home.privateKey,
-      claims: { scope: contract.scope, service: 'sme', nonce, iat, exp: iat + contract.lifetime_seconds },
-    }),
-    ca_pubkey: home.publicKeyPem,
-  };
-}
-
-const unescape = (text) => text.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
-
-async function send(s, path, init = {}) {
-  const ctx = createExecutionContext();
-  const response = await worker.fetch(new Request(`${ORIGIN}${path}`, init), s.env, ctx);
-  await waitOnExecutionContext(ctx);
-  return response;
-}
-
-async function open(s, { nonce = nextNonce(), proof, home = s.home, cookie = '' } = {}) {
-  const query = new URLSearchParams({ nonce, instance: home.instanceId, ...(proof ?? await proofFor(s, nonce, home)) });
-  const response = await send(s, `/enable/solstone-me?${query}`, { headers: cookie ? { Cookie: cookie } : {} });
-  const html = await response.text();
-  const fields = {};
-  for (const [tag] of html.matchAll(/<input type="hidden"[^>]*>/g)) {
-    fields[tag.match(/name="([^"]*)"/)[1]] = unescape(tag.match(/value="([^"]*)"/)?.[1] ?? '');
-  }
-  return { response, html, nonce, fields, pays: html.includes('data-turn-on-payment') };
-}
-
-const post = (s, path, fields, cookie = '') => send(s, path, {
-  method: 'POST',
-  headers: { Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded', ...(cookie ? { Cookie: cookie } : {}) },
-  body: new URLSearchParams(fields),
-});
-
-const pay = (s, page, fields = {}, path = '/enable/solstone-me/confirm') => post(s, path, {
-  ...page.fields, plan: 'annual', start_now: 'yes', action: 'pay', ...fields,
-});
-
-const buyerCookie = (response) => (response.headers.get('Set-Cookie') || '').split(';')[0];
-const sessionOf = (response) => new URL(response.headers.get('Location')).pathname.slice(1);
-
-async function webhook(s, sessionId, email = BUYER, type = 'checkout.session.completed') {
-  const session = s.stripe.sessions.get(sessionId);
-  const reference = s.stripe.creates[Number(sessionId.slice(3)) - 1].get('client_reference_id');
-  const raw = JSON.stringify({
-    type,
-    data: { object: {
-      id: sessionId, client_reference_id: reference, customer: session.customer, subscription: session.subscription,
-      customer_details: { email },
-    } },
-  });
-  return send(s, '/stripe/webhook', {
-    method: 'POST', headers: { 'Stripe-Signature': await signStripeWebhook(raw, s.env.STRIPE_WEBHOOK_SECRET) }, body: raw,
-  });
-}
-
-// Tap pay, pay at Stripe, and let Stripe tell us.
-async function buy(s, { email = BUYER, home = s.home } = {}) {
-  const page = await open(s, { home });
-  const tapped = await pay(s, page);
-  expect(tapped.status).toBe(303);
-  const sessionId = sessionOf(tapped);
-  const cookie = buyerCookie(tapped);
-  s.stripe.pay(sessionId);
-  expect((await webhook(s, sessionId, email)).status).toBe(200);
-  const id = s.stripe.creates[Number(sessionId.slice(3)) - 1].get('client_reference_id').slice('guest:'.length);
-  return { page, sessionId, cookie, id };
-}
-
-const askOnce = (s, nonce) => send(s, `/handoff/solstone-me?nonce=${nonce}`);
-
-async function paidPage(s, id, cookie = '') {
-  const response = await send(s, `/enable/solstone-me/paid?p=${id}`, { headers: cookie ? { Cookie: cookie } : {} });
-  const html = await response.text();
-  return { response, html, state: html.match(/data-paid-return="([^"]+)"/)?.[1] ?? '' };
-}
-
-const move = (s, cookie, email) => post(s, '/enable/solstone-me/email', { csrf: TEST_CSRF, email }, cookie);
-
-const purchase = (id) => workerEnv.DB.prepare('SELECT * FROM guest_purchases WHERE id = ?').bind(id).first();
-const accountFor = async (s, email) => (await workerEnv.DB
-  .prepare('SELECT account_id FROM account_emails WHERE address_lower_hash = ?')
-  .bind(await hashWithPepper(email, s.env)).first())?.account_id ?? null;
-const rows = async (sql, ...values) => (await workerEnv.DB.prepare(sql).bind(...values).all()).results;
 const sme = (accountId) => workerEnv.DB
   .prepare("SELECT status, source, source_ref FROM entitlements WHERE account_id = ? AND service = 'sme_hosted'")
   .bind(accountId).first();
@@ -818,6 +626,31 @@ describe('buying solstone.me without signing in', () => {
       expect((await purchase(id)).outcome).toBe('refunded');
       expect(s.stripe.refunds).toEqual(['ch_sub_1']);
       expect(mailTo(s, RIGHT)).toHaveLength(1);
+    });
+
+    it('a slower delivery after the refund leaves nothing on, and keeps a binding made since', async () => {
+      const s = await scene();
+      const { accountId } = await seedAccount({ email: BUYER, testEnv: s.env });
+      const { id, sessionId } = await buy(s);
+      await workerEnv.DB.prepare("UPDATE guest_purchases SET outcome = 'refunded', refunded_at = 1, refund_mailed_at = 1 WHERE id = ?").bind(id).run();
+      const before = await bindings(s);
+      expect(before).toHaveLength(1);
+      expect((await webhook(s, sessionId)).status).toBe(200);
+      expect(await rows("SELECT status FROM entitlements WHERE account_id = ? AND service = 'sme_hosted'", accountId)).toEqual([{ status: 'lapsed' }]);
+      expect(await rows('SELECT * FROM stripe_customers')).toEqual([]);
+      expect(await bindings(s)).toEqual(before);
+    });
+
+    it('the end of an older subscription leaves the one on record', async () => {
+      const s = await scene();
+      const { accountId } = await seedAccount({ email: BUYER, testEnv: s.env });
+      await buy(s);
+      await workerEnv.DB.prepare("UPDATE entitlements SET source_ref = 'sub_newer' WHERE account_id = ?").bind(accountId).run();
+      const raw = JSON.stringify({ type: 'customer.subscription.deleted', data: { object: { ...s.stripe.subscriptions.get('sub_1'), status: 'canceled' } } });
+      expect((await send(s, '/stripe/webhook', {
+        method: 'POST', headers: { 'Stripe-Signature': await signStripeWebhook(raw, s.env.STRIPE_WEBHOOK_SECRET) }, body: raw,
+      })).status).toBe(200);
+      expect(await rows('SELECT status, source_ref FROM entitlements WHERE account_id = ?', accountId)).toEqual([{ status: 'active', source_ref: 'sub_newer' }]);
     });
 
     it('refuses once a withdrawal or cancel is on record, even before Stripe has it', async () => {

@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, heading, after someone not signed in canceled before paying, or went to pay after their journal stopped waiting. The service is confidential processing or encrypted backup.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "02f937bb480801d7c411fd1c2737bf36d9df76ef6f71abf2e735be236f3170fd",
+  "risk": "payment",
+  "auto_merge": false
+}

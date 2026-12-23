@@ -20,3 +20,16 @@ export function sppOnSale(env) {
   const set = (value) => typeof value === 'string' && value.trim() !== '';
   return set(env.STRIPE_PRICE_SPP_MONTHLY) && set(env.STRIPE_PRICE_SPP_ANNUAL) && sppPlanTerms(env) !== '';
 }
+
+// What the journal collects when it is turned on: where the engine is, and the credential for it.
+export function sppAnswer(env, { accountId, instance, token, nowMs }) {
+  return {
+    state: 'approved',
+    endpoint_url: env.SPP_ENGINE_ENDPOINT,
+    served_model_id: env.SPP_ENGINE_MODEL,
+    credential: token,
+    account_id: accountId,
+    instance_id: instance,
+    created_at: new Date(nowMs).toISOString(),
+  };
+}

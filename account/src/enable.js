@@ -29,6 +29,7 @@ import {
   getSppBindingConsent,
   insertServiceHandoff,
   insertSppMintAudit,
+  journalHeld,
   journalHeldElsewhere,
   hasOtherSppBinding,
   hasSppBinding,
@@ -86,7 +87,7 @@ import {
   reconcileSmeEntitlement,
 } from './sme-entitlement.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
-import { isSpbEntitledToServe, SPB_HOSTED_SERVICE, reconcileSpbEntitlement } from './spb-entitlement.js';
+import { isSpbEntitledToServe, SPB_CONSENT_DISCLOSURE_VERSION, SPB_HOSTED_SERVICE, reconcileSpbEntitlement } from './spb-entitlement.js';
 import { repositoryPrefix } from './spb-broker.js';
 import { mintScopedCredential } from './r2-credential.js';
 import { listObjectsV2 } from './s3.js';
@@ -100,19 +101,23 @@ import {
   SPB_WAITING,
   canPayOnTurnOn,
   paymentFormProblem,
+  pickedPlan,
   startServiceCheckout,
   waitsForPayment,
 } from './service-checkout.js';
 import {
   closeGuestCheckouts,
   guestCheckoutOn,
+  guestCredential,
   guestHandoff,
+  guestPaidPath,
+  guestStoppedPath,
   openGuestCheckout,
   rateLimited,
   resumeGuestCheckout,
 } from './guest-checkout.js';
 import { startNowRequest } from './withdrawal-rules.js';
-import { SPP_SUBSCRIBE_URL, sppOnSale, sppPlanTerms } from './spp-service.js';
+import { SPP_SUBSCRIBE_URL, sppAnswer, sppOnSale, sppPlanTerms } from './spp-service.js';
 
 const HANDOFF_POLL_MS = 1500;
 // How long one handoff poll stays open. It must end well inside the shortest journal client
@@ -126,6 +131,9 @@ const SUBSCRIBE_WAIT_MS = 60 * 60 * 1000;
 // How long the journal waits for a backup it asked to turn on: it stops this long after it signed
 // its request, so an answer stored for longer would never be collected.
 const SPB_WAIT_MS = 30 * 60 * 1000;
+// The journal gives up on a confidential processing turn-on this long after it signs its request,
+// unless it hears that a subscription is needed, which a purchase without a session never tells it.
+const SPP_WAIT_MS = 15 * 60 * 1000;
 const ENABLE_SPL_PATH = '/enable/spl';
 const ENABLE_SPB_PATH = '/enable/backup';
 const ENABLE_SPP_PATH = '/enable/spp';
@@ -148,7 +156,7 @@ export function consentDisclosureVersion(baseVersion, locale = accountLocale()) 
 
 const CONSENT_DISCLOSURE_DOMAIN = 'enable-consent-disclosure-v1';
 const CONSENT_DISCLOSURE_SIG_REGEX = /^[A-Za-z0-9_-]{43}$/;
-const CONSENT_DISCLOSURE_SERVICES = new Set(['spp', 'sme']);
+const CONSENT_DISCLOSURE_SERVICES = new Set(['spp', 'sme', 'spb']);
 const CONSENT_DISCLOSURE_MAX_LEN = 256;
 
 export async function signConsentDisclosure(
@@ -565,7 +573,11 @@ export async function handleEnableSpbGet(req, env) {
   const resumeQuery = spbResumeQuery(nonce, instance, false, proof);
 
   const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SPB_PATH, resumeQuery);
+  if (!session) {
+    return await guestAllows(env, 'spb', { nonce, instance, proof })
+      ? guestPage(env, 'spb', { nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SPB_PATH, resumeQuery);
+  }
 
   const csrf = await csrfToken(env);
   const payment = instance && await canPayOnTurnOn(env, { tag: 'spb', accountId: session.account_id, instance }) ? {} : null;
@@ -581,7 +593,8 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   if (!NONCE_REGEX.test(nonce)) return spbError(400);
 
   if ((form.get('action')?.toString() || '') === 'cancel') {
-    return redirect('/', 303, { 'Cache-Control': 'no-store' });
+    return isRestoreIntent(form.get('intent')) ? redirect('/', 303, { 'Cache-Control': 'no-store' })
+      : cancelled(env, 'spb', await getValidSession(req, env, Date.now()));
   }
 
   const proof = classifyProof(form);
@@ -597,7 +610,11 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   if (!instance) return spbError(400);
   const resumeQuery = spbResumeQuery(nonce, instance, false, proof);
   const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SPB_PATH, resumeQuery);
+  if (!session) {
+    return guestCheckoutOn(env, 'spb') && proof.kind === 'supplied'
+      ? guestConfirm(req, env, 'spb', { form, nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SPB_PATH, resumeQuery);
+  }
   const account = await getAccountTransparencyRow(env.DB, session.account_id);
   if (!account) {
     return redirect('/', 303, { 'Set-Cookie': clearSessionCookie(), 'Cache-Control': 'no-store' });
@@ -642,6 +659,8 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const payable = paying && await canPayOnTurnOn(env, { tag: 'spb', accountId, instance });
   const problem = payable ? paymentFormProblem(env, 'spb', form) : '';
   if (problem) return askAgain(problem);
+  const bought = await settleGuestPurchase(env, 'spb', instance, spbError);
+  if (bought) return bought;
   const brokerToken = generateSessionToken();
   const tokenHash = await hashWithPepper(brokerToken, env);
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
@@ -703,11 +722,13 @@ async function spbServes(env, { accountId, nowMs, entitlement = undefined }) {
 
 // When the journal gives up on a backup turn-on. Without its signed request there is nothing to
 // count from but now.
-async function spbWaitEnds({ proof, instance, nonce, nowMs }) {
+const spbWaitEnds = (turnOn) => waitEnds('spb', SPB_WAIT_MS, turnOn);
+
+async function waitEnds(service, waitMs, { proof, instance, nonce, nowMs }) {
   const claims = proof.kind === 'supplied' ? await readServiceEnableProof({
-    assertion: proof.assertions[0], caPubkey: proof.caPubkeys[0], instanceId: instance, nonce, service: 'spb',
+    assertion: proof.assertions[0], caPubkey: proof.caPubkeys[0], instanceId: instance, nonce, service,
   }) : null;
-  return Math.min(claims ? claims.iat * 1000 : nowMs, nowMs) + SPB_WAIT_MS;
+  return Math.min(claims ? claims.iat * 1000 : nowMs, nowMs) + waitMs;
 }
 
 async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
@@ -939,10 +960,12 @@ export async function handleHandoffSpb(req, env) {
     const started = Date.now();
     while (Date.now() - started <= HANDOFF_POLL_BUDGET_MS) {
       const nowMs = Date.now();
-      const answer = await takeSpbAnswer(env, { handoffHash, nowMs });
+      const guest = await guestCredential(env, 'spb', handoffHash, nowMs);
+      if (guest?.gone) return handoffJson({ error: 'gone' }, { status: 410 });
+      const answer = guest ? guest.answer : await takeSpbAnswer(env, { handoffHash, nowMs });
       if (answer) return handoffJson(answer, { headers: { Pragma: 'no-cache' } });
 
-      const status = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spb' });
+      const status = guest ? null : await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spb' });
       if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
         return handoffJson({ error: 'gone' }, { status: 410 });
       }
@@ -1033,7 +1056,11 @@ export async function handleEnableSppGet(req, env) {
   const resumeQuery = sppResumeQuery(nonce, instance, proof);
 
   const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SPP_PATH, resumeQuery);
+  if (!session) {
+    return await guestAllows(env, 'spp', { nonce, instance, proof })
+      ? guestPage(env, 'spp', { nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SPP_PATH, resumeQuery);
+  }
 
   const onSale = sppOnSale(env);
   const nowMs = Date.now();
@@ -1077,16 +1104,18 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   const nonce = (form.get('nonce')?.toString() || '').trim().toUpperCase();
   if (!NONCE_REGEX.test(nonce)) return sppError(400);
 
-  if ((form.get('action')?.toString() || '') === 'cancel') {
-    return redirect('/', 303, { 'Cache-Control': 'no-store' });
-  }
+  const session = await getValidSession(req, env, Date.now());
+  if ((form.get('action')?.toString() || '') === 'cancel') return cancelled(env, 'spp', session);
 
   const instance = parseOptionalInstance(form);
   if (!instance) return sppError(400);
   const proof = classifyProof(form);
   const resumeQuery = sppResumeQuery(nonce, instance, proof);
-  const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SPP_PATH, resumeQuery);
+  if (!session) {
+    return guestCheckoutOn(env, 'spp') && proof.kind === 'supplied'
+      ? guestConfirm(req, env, 'spp', { form, nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SPP_PATH, resumeQuery);
+  }
   const account = await getAccountTransparencyRow(env.DB, session.account_id);
   if (!account) {
     return redirect('/', 303, { 'Set-Cookie': clearSessionCookie(), 'Cache-Control': 'no-store' });
@@ -1159,6 +1188,10 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   if (!allowedBeforeSale) {
     return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
   }
+  // A purchase of this turn-on made with no session is settled first: an open checkout is closed so
+  // it can't also be paid, and one already paid is on its way to a sign-in, so nothing is bound here.
+  const bought = await settleGuestPurchase(env, 'spp', instance, sppError);
+  if (bought) return bought;
   const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
   const payable = paying && standing === 'not_entitled' && await canPayOnTurnOn(env, { tag: 'spp', accountId, instance });
   if (payable) {
@@ -1270,6 +1303,8 @@ async function paySppWait(env, { accountId, instance, nowMs, form, askAgain }) {
   const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
   if (standing === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
   if (standing !== 'not_entitled') return noStoreHtml(renderEnableSppDone());
+  const bought = await settleGuestPurchase(env, 'spp', instance, sppError);
+  if (bought) return bought;
   // What the first submit checked can have changed since: nobody pays for a journal this sign-in
   // could no longer turn on.
   if (await journalHeldElsewhere(env.DB, 'spp', { accountId, instanceId: instance })) return sppError(409);
@@ -1298,15 +1333,7 @@ async function bindAndMintSpp(env, {
   if (!validVersion) throw new Error('invalid consent disclosure version');
   const token = generateSessionToken();
   const tokenHash = await hashWithPepper(token, env);
-  const payload = {
-    state: 'approved',
-    endpoint_url: env.SPP_ENGINE_ENDPOINT,
-    served_model_id: env.SPP_ENGINE_MODEL,
-    credential: token,
-    account_id: accountId,
-    instance_id: instance,
-    created_at: new Date(nowMs).toISOString(),
-  };
+  const payload = sppAnswer(env, { accountId, instance, token, nowMs });
   const handoff = nonce ? {
     handoffHash: await hashServiceHandoffNonce(nonce, env),
     payloadEncrypted: await encryptEmail(JSON.stringify(payload), env),
@@ -1360,14 +1387,19 @@ async function resolveWaitingSpp(env, { handoffHash, accountId, waiting, nowMs }
     ? waiting.consent_disclosure_version
     : null;
   if (!disclosureVersion) return handoffJson({ error: 'gone' }, { status: 410 });
-  // An unsigned consent admitted before enforcement cannot later create a first
-  // binding. A verified consent can finish within this handoff's existing TTL.
-  if (env.SERVICE_ENABLE_PROOF_REQUIRED === 'true'
-    && waiting.possession_proved !== true
-    && !await accountHoldsServiceBinding(env.DB, 'spp', accountId, instance)) {
-    return handoffJson({ error: 'invalid_request' }, { status: 400 });
+  let standing;
+  try {
+    // An unsigned consent admitted before enforcement cannot later create a first
+    // binding. A verified consent can finish within this handoff's existing TTL.
+    if (env.SERVICE_ENABLE_PROOF_REQUIRED === 'true'
+      && waiting.possession_proved !== true
+      && !await accountHoldsServiceBinding(env.DB, 'spp', accountId, instance)) {
+      return handoffJson({ error: 'invalid_request' }, { status: 400 });
+    }
+    standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
+  } catch (error) {
+    return sppPollFailed(error);
   }
-  const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
   const noCache = { headers: { Pragma: 'no-cache' } };
   if (standing === 'not_entitled') {
     // The sale was switched off while this turn-on waited: the answer from before the sale.
@@ -1421,29 +1453,44 @@ export async function handleHandoffSpp(req, env) {
   const started = Date.now();
   while (Date.now() - started <= HANDOFF_POLL_BUDGET_MS) {
     const nowMs = Date.now();
-    const live = await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
-    if (live) {
-      const payload = JSON.parse(await decryptEmail(live.payload_encrypted, env));
-      if (payload?.state === 'awaiting_subscription') {
-        return resolveWaitingSpp(env, { handoffHash, accountId: live.account_id, waiting: payload, nowMs });
+    let waiting = null;
+    try {
+      const guest = await guestCredential(env, 'spp', handoffHash, nowMs);
+      if (guest?.answer) return handoffJson(guest.answer, { headers: { Pragma: 'no-cache' } });
+      if (guest?.gone) return handoffJson({ error: 'gone' }, { status: 410 });
+      const live = guest ? null : await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
+      if (live) {
+        // Opened before it is collected, so an answer that can't be read is never spent.
+        const payload = JSON.parse(await decryptEmail(live.payload_encrypted, env));
+        if (payload?.state === 'awaiting_subscription') waiting = { accountId: live.account_id, waiting: payload };
+        else if (await consumeServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' })) {
+          return handoffJson(payload, { headers: { Pragma: 'no-cache' } });
+        }
       }
-      const consumed = await consumeServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
-      if (consumed) {
-        const plaintext = await decryptEmail(consumed.payload_encrypted, env);
-        return handoffJson(JSON.parse(plaintext), { headers: { Pragma: 'no-cache' } });
+      if (!waiting) {
+        const status = guest ? null : await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spp' });
+        if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
+          return handoffJson({ error: 'gone' }, { status: 410 });
+        }
       }
+    } catch (error) {
+      return sppPollFailed(error);
     }
-
-    const status = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spp' });
-    if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
-      return handoffJson({ error: 'gone' }, { status: 410 });
-    }
+    if (waiting) return resolveWaitingSpp(env, { handoffHash, ...waiting, nowMs });
 
     const elapsed = Date.now() - started;
     if (elapsed >= HANDOFF_POLL_BUDGET_MS) break;
     await sleep(Math.min(HANDOFF_POLL_MS, HANDOFF_POLL_BUDGET_MS - elapsed));
   }
-  return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
+  return nothingYet();
+}
+
+const nothingYet = () => new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
+
+// The journal gives up on any answer but "nothing yet", so a read that failed says just that.
+function sppPollFailed(error) {
+  console.warn(JSON.stringify({ event: 'spp_handoff_poll_failed', error: error?.name || 'unknown', code: error?.code ?? null }));
+  return nothingYet();
 }
 
 // A consent token can only complete the disclosure the owner actually saw.
@@ -1463,8 +1510,8 @@ export async function handleEnableSmeGet(req, env) {
 
   const session = await getValidSession(req, env, Date.now());
   if (!session) {
-    return await guestSmeAllows(env, { nonce, instance, proof })
-      ? guestSmePage(env, { nonce, instance, proof, resumeQuery })
+    return await guestAllows(env, 'sme', { nonce, instance, proof })
+      ? guestPage(env, 'sme', { nonce, instance, proof, resumeQuery })
       : signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
   }
 
@@ -1483,10 +1530,28 @@ export async function handleEnableSmeGet(req, env) {
   );
 }
 
-// A visitor with no session is offered the turn-on only with the journal's own signed proof.
-async function guestSmeAllows(env, { nonce, instance, proof }) {
-  return guestCheckoutOn(env) && proof.kind === 'supplied'
-    && serviceEnableProofAllows(env, { service: 'sme', accountId: '', instanceId: instance, nonce, proof });
+// ---- the turn-on for a visitor with no session ----
+
+// What differs by service on the page that sells it to someone who isn't signed in. `waitMs` is set
+// where the journal's own signature says how long it waits: past that, nothing may be paid for.
+const GUEST_TURN_ON = {
+  sme: {
+    path: ENABLE_SME_PATH, disclosure: smeDisclosure, render: renderEnableSmeConsent, error: smeError,
+  },
+  spp: {
+    path: ENABLE_SPP_PATH, disclosure: () => SPP_CONSENT_DISCLOSURE_VERSION, render: renderEnableSppConsent, error: sppError,
+    waitMs: SPP_WAIT_MS, acknowledged: true,
+  },
+  spb: {
+    path: ENABLE_SPB_PATH, disclosure: () => SPB_CONSENT_DISCLOSURE_VERSION, render: renderEnableSpbConsent, error: spbError,
+    waitMs: SPB_WAIT_MS,
+  },
+};
+
+// Offered only with the journal's own signed proof.
+async function guestAllows(env, tag, { nonce, instance, proof }) {
+  return guestCheckoutOn(env, tag) && proof.kind === 'supplied'
+    && serviceEnableProofAllows(env, { service: tag, accountId: '', instanceId: instance, nonce, proof });
 }
 
 // The sign-in that holds this journal for solstone.me, and whether it has the service.
@@ -1497,95 +1562,138 @@ async function smeJournalHolder(env, instance, nowMs) {
   return { accountId: held.accountId, served: isSmeEntitledToServe(entitlement, Math.floor(nowMs / 1000), env) };
 }
 
+// Who already has this journal. Held and not covered, its sign-in is the way to it. Only solstone.me
+// has a page for one that is covered: the others would hand out a credential.
+async function guestHolder(env, tag, instance, nowMs) {
+  if (tag !== 'sme') return { held: await journalHeld(env.DB, tag, instance), covered: false };
+  const holder = await smeJournalHolder(env, instance, nowMs);
+  return { held: Boolean(holder.accountId), covered: holder.served, accountId: holder.accountId };
+}
+
 // The text someone with no session agrees to differs from the signed-in one, so it has its own versions.
-const guestDisclosureBase = (env, paying) => `${disclosureBase(smeDisclosure(env), paying)}-guest`;
+const guestDisclosureBase = (env, tag, paying) => `${disclosureBase(GUEST_TURN_ON[tag].disclosure(env), paying)}-guest`;
 const GUEST_ACCOUNT = 'guest';
 
-async function guestSmePage(env, { nonce, instance, proof, resumeQuery, problem = '', status = 200 }) {
-  const holder = await smeJournalHolder(env, instance, Date.now());
-  // Held by a sign-in that doesn't have it: that sign-in is the way to it.
-  if (holder.accountId && !holder.served) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
-  const covered = holder.served;
-  const resume = await signEnableResume(ENABLE_SME_PATH, resumeQuery, env);
+const guestStillOff = (env, tag) => redirect(guestStoppedPath(tag), 303, { 'Cache-Control': 'no-store' });
+
+async function guestPage(env, tag, { nonce, instance, proof, resumeQuery, problem = '', chosen = '', status = 200 }) {
+  const { path, render, waitMs } = GUEST_TURN_ON[tag];
+  const nowMs = Date.now();
+  const { held, covered } = await guestHolder(env, tag, instance, nowMs);
+  if (held && !covered) return signInRedirect(env, path, resumeQuery);
+  if (waitMs && await waitEnds(tag, waitMs, { proof, instance, nonce, nowMs }) <= nowMs) return guestStillOff(env, tag);
+  const resume = await signEnableResume(path, resumeQuery, env);
   const consentDisclosure = await signConsentDisclosure({
     accountId: GUEST_ACCOUNT,
-    baseVersion: guestDisclosureBase(env, !covered),
+    baseVersion: guestDisclosureBase(env, tag, !covered),
     instanceId: instance,
     nonce,
-    service: 'sme',
+    service: tag,
   }, env);
   return applyProofHeaders(
-    noStoreHtml(renderEnableSmeConsent({
-      csrf: await csrfToken(env), nonce, instance, proof, consentDisclosure,
-      payment: covered ? null : { problem },
+    noStoreHtml(render({
+      csrf: await csrfToken(env), nonce, instance, proof, consentDisclosure, onSale: true,
+      payment: covered ? null : { problem, chosen, planTerms: pickedPlan(env, tag, null).planTerms },
       buyer: { signInHref: `/?next=${encodeURIComponent(resume.next)}&next_sig=${encodeURIComponent(resume.nextSig)}`, covered },
     }), { status }),
     true,
   );
 }
 
-async function guestSmeConfirm(req, env, { form, nonce, instance, proof, resumeQuery }) {
-  if (!timingSafeEqual(form.get('csrf')?.toString() || '', await csrfToken(env))) return smeError(403);
+async function guestConfirm(req, env, tag, { form, nonce, instance, proof, resumeQuery }) {
+  const { path, error, waitMs, acknowledged } = GUEST_TURN_ON[tag];
+  if (!timingSafeEqual(form.get('csrf')?.toString() || '', await csrfToken(env))) return error(403);
+  if (acknowledged && form.get('data_ack')?.toString() !== 'yes') return error(400);
   const nowMs = Date.now();
   const paying = isPayAction(form);
+  const { plan, priceId, planTerms } = pickedPlan(env, tag, form);
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
   // Looked up before the proof, which can run out while someone is on Stripe's page.
   let earlier;
   try {
-    earlier = await resumeGuestCheckout(env, { handoffHash, instance });
+    earlier = await resumeGuestCheckout(env, { tag, handoffHash, instance, plan, nowMs });
   } catch {
-    return smeError(503);
+    return error(503);
   }
-  if (earlier.conflict) return smeError(409);
+  if (earlier.conflict) return error(409);
   if (earlier.location) return redirect(earlier.location, 303, { 'Cache-Control': 'no-store' });
-  if (!await guestSmeAllows(env, { nonce, instance, proof })) return smeError(400, proof);
+  if (earlier.over) return guestStillOff(env, tag);
+  if (!await guestAllows(env, tag, { nonce, instance, proof })) return error(400, proof);
+  const waitEndsAt = waitMs ? await waitEnds(tag, waitMs, { proof, instance, nonce, nowMs }) : undefined;
+  if (waitMs && waitEndsAt <= nowMs) return guestStillOff(env, tag);
 
-  const holder = await smeJournalHolder(env, instance, nowMs);
-  if (holder.accountId && !holder.served) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
-  const again = (problem = '') => guestSmePage(env, { nonce, instance, proof, resumeQuery, problem, status: 400 });
+  const holder = await guestHolder(env, tag, instance, nowMs);
+  if (holder.held && !holder.covered) return signInRedirect(env, path, resumeQuery);
+  const again = (problem = '') => guestPage(env, tag, {
+    nonce, instance, proof, resumeQuery, problem, chosen: form.get('plan')?.toString(), status: 400,
+  });
   const disclosureVersion = await verifyConsentDisclosure(
     singleConsentDisclosureField(form),
-    { accountId: GUEST_ACCOUNT, baseVersion: guestDisclosureBase(env, paying), instanceId: instance, nonce, service: 'sme' },
+    { accountId: GUEST_ACCOUNT, baseVersion: guestDisclosureBase(env, tag, paying), instanceId: instance, nonce, service: tag },
     env,
   );
   if (!disclosureVersion) return again();
-  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'sme' })) return smeError(409);
+  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: tag })) return error(409);
 
-  // Already covered: nothing to pay. The consent goes on the sign-in that holds the journal.
-  if (holder.served) {
-    const bound = await upsertSmeBinding(env.DB, {
-      accountId: holder.accountId, instanceId: instance, nowMs,
-      consentAckedAt: nowMs, consentDisclosureVersion: disclosureVersion,
-    });
-    if (!bound) return smeError(409);
-    const answer = { service: 'sme', state: 'approved', approved_at: new Date(nowMs).toISOString() };
-    const inserted = await insertServiceHandoff(env.DB, {
-      handoffHash,
-      accountId: holder.accountId,
-      service: 'sme',
-      payloadEncrypted: await encryptEmail(JSON.stringify(answer), env),
-      createdAt: nowMs,
-      expiresAt: nowMs + HANDOFF_TTL_MS,
-    });
-    return inserted.ok ? noStoreHtml(renderEnableSmeDone()) : smeError(409);
-  }
+  if (holder.covered) return allowCoveredJournal(env, { holder, handoffHash, instance, disclosureVersion, nowMs });
 
   // The page changed under them (the journal stopped being covered): show the one that takes payment.
   if (!paying) return again();
-  const problem = paymentFormProblem(env, 'sme', form);
+  const problem = paymentFormProblem(env, tag, form);
   if (problem) return again(problem);
-  if (await rateLimited(req, env)) return smeError(503);
+  if (await rateLimited(req, env)) return error(503);
   const opened = await openGuestCheckout(req, env, {
+    tag,
     row: earlier.row,
     handoffHash,
     instance,
     disclosureVersion,
     startNow: startNowRequest(env, form),
-    priceId: env.STRIPE_PRICE_SME_ANNUAL,
+    plan,
+    priceId,
+    planTerms,
     nowMs,
+    waitEndsAt,
   });
-  if (!opened) return smeError(503);
+  if (!opened) return error(503);
   return redirect(opened.location, 303, { 'Cache-Control': 'no-store', ...opened.headers });
+}
+
+// solstone.me is already covered for this journal, so there is nothing to pay. The consent goes on
+// the sign-in that holds it.
+async function allowCoveredJournal(env, { holder, handoffHash, instance, disclosureVersion, nowMs }) {
+  const bound = await upsertSmeBinding(env.DB, {
+    accountId: holder.accountId, instanceId: instance, nowMs,
+    consentAckedAt: nowMs, consentDisclosureVersion: disclosureVersion,
+  });
+  if (!bound) return smeError(409);
+  const answer = { service: 'sme', state: 'approved', approved_at: new Date(nowMs).toISOString() };
+  const inserted = await insertServiceHandoff(env.DB, {
+    handoffHash,
+    accountId: holder.accountId,
+    service: 'sme',
+    payloadEncrypted: await encryptEmail(JSON.stringify(answer), env),
+    createdAt: nowMs,
+    expiresAt: nowMs + HANDOFF_TTL_MS,
+  });
+  return inserted.ok ? noStoreHtml(renderEnableSmeDone()) : smeError(409);
+}
+
+// Someone who isn't signed in goes to the page that says it is still off; a sign-in goes home.
+function cancelled(env, tag, session) {
+  const to = !session && guestCheckoutOn(env, tag) ? guestStoppedPath(tag) : '/';
+  return redirect(to, 303, { 'Cache-Control': 'no-store' });
+}
+
+// Null when nothing bought without a session stands in the way of a signed-in turn-on.
+async function settleGuestPurchase(env, tag, instance, error) {
+  try {
+    const paid = await closeGuestCheckouts(env, instance, tag);
+    return paid ? redirect(guestPaidPath(tag, paid), 303, { 'Cache-Control': 'no-store' }) : null;
+  } catch {
+    console.warn(JSON.stringify({ event: 'guest_checkout_close_failed' }));
+    return error(503);
+  }
 }
 
 export async function handleEnableSmeConfirm(req, env, ctx) {
@@ -1597,18 +1705,15 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   if (!NONCE_REGEX.test(nonce)) return smeError(400);
 
   const session = await getValidSession(req, env, Date.now());
-  if ((form.get('action')?.toString() || '') === 'cancel') {
-    const to = !session && guestCheckoutOn(env) ? `${ENABLE_SME_PATH}/stopped` : '/';
-    return redirect(to, 303, { 'Cache-Control': 'no-store' });
-  }
+  if ((form.get('action')?.toString() || '') === 'cancel') return cancelled(env, 'sme', session);
 
   const instance = parseOptionalInstance(form);
   if (!instance) return smeError(400);
   const proof = classifyProof(form);
   const resumeQuery = smeResumeQuery(nonce, instance, proof);
   if (!session) {
-    return guestCheckoutOn(env) && proof.kind === 'supplied'
-      ? guestSmeConfirm(req, env, { form, nonce, instance, proof, resumeQuery })
+    return guestCheckoutOn(env, 'sme') && proof.kind === 'supplied'
+      ? guestConfirm(req, env, 'sme', { form, nonce, instance, proof, resumeQuery })
       : signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
   }
   const account = await getAccountTransparencyRow(env.DB, session.account_id);
@@ -1682,9 +1787,9 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   if (problem) return askAgain({ payable, problem });
   // A checkout this journal opened with no session is closed first, so it can't also be paid.
   try {
-    const paidAsGuest = await closeGuestCheckouts(env, instance);
+    const paidAsGuest = await closeGuestCheckouts(env, instance, 'sme');
     if (paidAsGuest && payable) {
-      return redirect(`${ENABLE_SME_PATH}/paid?p=${encodeURIComponent(paidAsGuest)}`, 303, { 'Cache-Control': 'no-store' });
+      return redirect(guestPaidPath('sme', paidAsGuest), 303, { 'Cache-Control': 'no-store' });
     }
   } catch {
     console.warn(JSON.stringify({ event: 'guest_checkout_close_failed' }));

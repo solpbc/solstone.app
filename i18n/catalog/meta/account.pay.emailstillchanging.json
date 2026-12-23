@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: purchaseEmailCard for encrypted backup, while a correction of the email is still being carried out.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "366f745bfe42ee572657bda59badf08d29c4ffe6e670655ed9aa6e491dbb74ba",
+  "risk": "payment",
+  "auto_merge": false
+}

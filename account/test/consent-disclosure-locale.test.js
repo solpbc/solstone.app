@@ -317,6 +317,35 @@ describe('portal consent records name the locale shown', () => {
     });
   });
 
+  it('a failed read while it waits says "nothing yet" and spends nothing; a retry turns it on', async () => {
+    for (const failing of ['FROM service_handoffs', 'FROM entitlements']) {
+      await resetDb();
+      const { testEnv, account, session } = await setupAccount();
+      expect((await confirmSpp(testEnv, session)).status).toBe(200);
+      await seedPaidSpp(account.accountId);
+      const real = testEnv.DB;
+      let failed = 0;
+      testEnv.DB = new Proxy(real, { get(target, key) {
+        const value = target[key];
+        if (key === 'prepare') {
+          return (sql) => {
+            if (!sql.includes(failing)) return target.prepare(sql);
+            failed++;
+            throw new Error('D1_ERROR: read failed');
+          };
+        }
+        return typeof value === 'function' ? value.bind(target) : value;
+      } });
+      expect((await pollSpp(testEnv)).status).toBe(204);
+      expect(failed).toBe(1);
+      testEnv.DB = real;
+      expect((await latestHandoffRow()).consumed_at).toBeNull();
+      const answered = await pollSpp(testEnv);
+      expect(answered.status).toBe(200);
+      expect((await answered.json()).state).toBe('approved');
+    }
+  });
+
   it('overwrites an existing SPP binding via awaiting_subscription using the waiting ack time and locale', async () => {
     const t1 = Date.now();
     const t2 = t1 + 60_000;

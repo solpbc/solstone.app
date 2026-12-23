@@ -35,6 +35,8 @@ export function isSmeEntitledToServe(row, nowSeconds, env) {
 export async function reconcileSmeEntitlement(env, accountId, nowMs, ctx, opts = {}) {
   if (await getActiveDeletionForAccount(env.DB, accountId)) return;
   const row = await getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE });
+  // An older subscription's end says nothing about the one on record.
+  if (opts.deletedSubscriptionRef && row?.source_ref && row.source_ref !== opts.deletedSubscriptionRef) return;
   const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
 
   if (paid) {

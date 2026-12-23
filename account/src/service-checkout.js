@@ -105,6 +105,13 @@ export function paymentFormProblem(env, tag, form) {
   return startNowRequest(env, form).refused ? 'start_now' : '';
 }
 
+export const serviceOnSale = (env, tag) => SERVICES[tag].onSale(env);
+
+// The plan a form picked, its price, and what that plan covers in the words checkout has to show.
+export function pickedPlan(env, tag, form) {
+  return { ...planPrice(env, tag, form), planTerms: SERVICES[tag].planTerms(env) };
+}
+
 function planPrice(env, tag, form) {
   const { prices, defaultPlan = '' } = SERVICES[tag];
   const plan = form?.get('plan')?.toString() || defaultPlan;

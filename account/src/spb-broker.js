@@ -10,6 +10,7 @@ import {
   reserveSpbMint,
 } from './db.js';
 import { emitSecurityEvent } from './hub.js';
+import { PORTAL_ORIGIN } from '../../i18n/account.mjs';
 import { json } from './index.js';
 import { mintScopedCredential, scopeConfigFor } from './r2-credential.js';
 import { isSpbEntitledToServe, SPB_HOSTED_SERVICE } from './spb-entitlement.js';
@@ -191,6 +192,19 @@ export async function repositoryPrefix(db, accountId, instanceId, generation=nul
   const root = await db.prepare(`SELECT prefix FROM spb_reconnected_roots
     WHERE account_id=? AND instance_id=? AND generation=?`).bind(accountId,instanceId,generation ?? '').first();
   return root?.prefix ?? prefixFor(accountId,instanceId,generation);
+}
+
+// What the journal of a paid backup is told when it collects its answer.
+export async function spbAnswer(env, { accountId, instance, token, repositoryGeneration }) {
+  return {
+    broker_endpoint: PORTAL_ORIGIN,
+    account_id: accountId,
+    instance_id: instance,
+    bucket: env.R2_BUCKET,
+    prefix: await repositoryPrefix(env.DB, accountId, instance, repositoryGeneration),
+    broker_token: token,
+    status: 'approved',
+  };
 }
 
 export function prefixFor(accountId, instanceId, repositoryGeneration = null) {

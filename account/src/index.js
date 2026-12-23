@@ -710,10 +710,11 @@ async function routeRequest(req, env, ctx) {
 
       // Buying without signing in: the page Stripe returns to, the one for a buyer who backed
       // out, and the one correction of a mistyped address.
-      if (parts.length === 4 && parts[1] === 'enable' && parts[2] === 'solstone-me') {
-        if (parts[3] === 'paid' && req.method === 'GET') return handleGuestPaid(req, env);
-        if (parts[3] === 'stopped' && req.method === 'GET') return handleGuestStopped();
-        if (parts[3] === 'email' && req.method === 'POST') return handleGuestEmailMove(req, env, ctx);
+      const guestTag = parts.length === 4 && parts[1] === 'enable' ? { 'solstone-me': 'sme', spp: 'spp', backup: 'spb' }[parts[2]] : null;
+      if (guestTag) {
+        if (parts[3] === 'paid' && req.method === 'GET') return handleGuestPaid(req, env, guestTag);
+        if (parts[3] === 'stopped' && req.method === 'GET') return handleGuestStopped(guestTag);
+        if (parts[3] === 'email' && req.method === 'POST') return handleGuestEmailMove(req, env, ctx, guestTag);
       }
 
       if (

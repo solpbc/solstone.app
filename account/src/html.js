@@ -383,7 +383,7 @@ function restorePolicyFooter(policyAnchor) {
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
 // A form that comes back keeps the plan that was picked.
-function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '', signedOut = false }) {
+function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '', emailNote = '' }) {
   const several = rows.length > 1;
   const picked = rows.find((r) => r.plan === chosen) ?? rows[0];
   const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
@@ -401,7 +401,7 @@ function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '
       ${keyFactsBody(rows, service, { onServicePage: false })}
     </section>
     ${startNowField()}
-    ${signedOut ? `<p class="under-btn" data-email-note>${htmlText('account.pay.useanemailyoucanopen')}</p>` : ''}
+    ${emailNote ? `<p class="under-btn" data-email-note>${emailNote}</p>` : ''}
     <button class="btn primary block" name="action" value="pay" type="submit">${htmlText('account.pay.allowandgotopayment')}</button>
     <button class="btn secondary block" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>
@@ -436,8 +436,9 @@ function buyerCard1({ covered = false }) {
     });
 }
 
-function signInFirst(href) {
-  return `<p class="sign-in-first">${htmlText('account.pay.alreadyhavesolstoneme')} <a href="${escAttr(href)}">${htmlText('account.pay.signinfirst')}</a></p>`;
+function signInFirst(href, service = '') {
+  const already = service ? esc(t('account.pay.alreadyhave', { service })) : htmlText('account.pay.alreadyhavesolstoneme');
+  return `<p class="sign-in-first">${already} <a href="${escAttr(href)}">${htmlText('account.pay.signinfirst')}</a></p>`;
 }
 
 // What the page after Stripe says once a payment for a turn-on went through, by what the journal
@@ -446,13 +447,13 @@ function signInFirst(href) {
 // paid; any other gets an empty one, and the page names no address.
 export function renderPaidReturn({ tag, state, buyer = null }) {
   if (state === 'refunded') return renderPurchaseReturned(buyer);
-  if (state === 'stopped') return renderPurchaseStopped();
   if (state === 'journal_limit') return renderEnableSppJournalLimit({ paid: true });
   const { service, path } = {
     sme: { service: 'solstone.me', path: SME_SERVICE_PATH },
     spp: { service: t('account.services.confidentialprocessing'), path: SPP_SERVICE_PATH },
     spb: { service: t('account.services.encryptedbackup'), path: '/services/backup' },
   }[tag];
+  if (state === 'stopped') return renderPurchaseStopped(tag === 'sme' ? '' : service);
   const confirming = state === 'confirming';
   const title = t(confirming ? 'account.pay.yourpaymentisbeingconfirmed' : 'account.pay.paymentreceived');
   const lead = confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t('account.pay.confirming', { service }))
@@ -469,7 +470,7 @@ export function renderPaidReturn({ tag, state, buyer = null }) {
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
   ${stillOff ? `<p class="under-btn">${esc(stillOff)}</p>` : ''}
 </div>
-${buyer && !confirming ? purchaseEmailCard(buyer) : ''}
+${buyer && !confirming ? purchaseEmailCard({ ...buyer, tag }) : ''}
 ${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
   });
 }
@@ -477,16 +478,18 @@ ${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText
 const shownEmail = (email) => `<strong class="email"><bdi>${esc(email)}</bdi></strong>`;
 
 // Where the purchase went, and the way to move it when the address was mistyped.
-function purchaseEmailCard({ email = '', canFix = false, problem = '', moved = false, csrf = '' }) {
-  if (!email) return `<p class="disclosure">${htmlText('account.pay.signinwiththeemailyougave')}</p>`;
+const PURCHASE_EMAIL_PATHS = { sme: '/enable/solstone-me/email', spp: '/enable/spp/email', spb: '/enable/backup/email' };
+
+function purchaseEmailCard({ tag, email = '', canFix = false, problem = '', moved = false, pending = false, declined = false, csrf = '' }) {
+  if (!email) return `<p class="disclosure">${tag === 'spb' ? htmlText('account.pay.signinwiththeemailbackup') : htmlText('account.pay.signinwiththeemailyougave')}</p>`;
   const message = problem === 'invalid' ? htmlText('account.pay.enteranemailaddresslike')
     : problem ? htmlText('account.pay.youremailwasntchanged') : '';
   return `<div class="card" data-purchase-email>
-  ${moved ? `<p class="notice" role="status">${htmlText('account.pay.emailchanged')}</p>` : ''}
-  <p>${t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) })} ${htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
+  ${moved ? `<p class="notice" role="status">${htmlText('account.pay.emailchanged')}</p>` : ''}${pending ? `<p class="notice" role="status">${htmlText('account.pay.emailstillchanging')}</p>` : ''}${declined ? `<p class="notice" role="status">${htmlText('account.pay.emailcantchangehere')}</p>` : ''}
+  <p>${t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) })} ${tag === 'spb' ? htmlText('account.pay.yousigninwiththatemailbackup') : htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
   <details class="fold"${message ? ' open' : ''}>
     <summary>${htmlText('account.pay.wrongemailfixit')}</summary>
-    <form method="post" action="/enable/solstone-me/email">
+    <form method="post" action="${escAttr(PURCHASE_EMAIL_PATHS[tag])}">
       <input type="hidden" name="csrf" value="${escAttr(csrf)}">
       <label for="purchase-email">${htmlText('account.pay.therightemail')}</label>
       <input id="purchase-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" aria-describedby="purchase-email-once${message ? ' purchase-email-error" aria-invalid="true' : ''}">
@@ -514,12 +517,13 @@ function renderPurchaseReturned(buyer) {
   });
 }
 
-function renderPurchaseStopped() {
+function renderPurchaseStopped(service) {
+  const title = service ? t('account.pay.isstilloff', { service }) : t('account.pay.solstonemeisstilloff');
   return layout({
-    title: t('account.pay.solstonemeisstilloff'),
+    title,
     body: `${brandbar()}
 <div class="card" data-paid-return="stopped">
-  <h2 style="font-size:1.15rem">${htmlText('account.pay.solstonemeisstilloff')}</h2>
+  <h2 style="font-size:1.15rem">${esc(title)}</h2>
   <p>${htmlText('account.pay.nochargemadeturnitonanytime')}</p>
   <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
@@ -675,7 +679,9 @@ function spbCards() {
   });
 }
 
-export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null, payment = null }) {
+// `buyer` is set for someone who isn't signed in: `signInHref` offers that first, and
+// `consentDisclosure` says which text they agreed to.
+export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null, consentDisclosure = '', payment = null, buyer = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
     : '';
@@ -684,20 +690,20 @@ export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = nul
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonencryptedbackup')}</h1>
 <p class="lead">${turnOnLead(t('account.services.encryptedbackup'), instance)}</p>
-${payment ? `${turnOnPrice(SPB_PLANS)}${portalEnglishNotice()}` : ''}
+${payment ? `${turnOnPrice(SPB_PLANS)}${buyer ? signInFirst(buyer.signInHref, t('account.services.encryptedbackup')) : ''}${portalEnglishNotice()}` : ''}
 <form method="post" action="/enable/backup/confirm">
 <div class="card">
-  ${turnOnCard1()}
+  ${buyer ? buyerCard1(buyer) : turnOnCard1()}
   ${spbCards()}
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
-    ${renderProofInputs(proof)}${instanceInput}
+    ${buyer ? `<input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">` : ''}${renderProofInputs(proof)}${instanceInput}
     ${payment ? '' : `<div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit">${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPB_PLANS, service: t('account.services.encryptedbackup3'), ...payment }) : ''}
+${payment ? turnOnPayment({ rows: SPB_PLANS, service: t('account.services.encryptedbackup3'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailbackup') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: true, policyAnchor: 'encrypted-backup' })}`,
   });
@@ -829,7 +835,8 @@ function sppCards() {
   });
 }
 
-export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '', payment = null }) {
+// `buyer` is set for someone who isn't signed in: `signInHref` offers that first.
+export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '', payment = null, buyer = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
     : '';
@@ -838,10 +845,10 @@ export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = fa
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonconfidentialprocessing')}</h1>
 <p class="lead">${turnOnLead(t('account.services.confidentialprocessing'), instance)}</p>
-${payment ? `${turnOnPrice(SPP_PLANS)}${portalEnglishNotice()}` : ''}
+${payment ? `${turnOnPrice(SPP_PLANS)}${buyer ? signInFirst(buyer.signInHref, t('account.services.confidentialprocessing')) : ''}${portalEnglishNotice()}` : ''}
 <form method="post" action="/enable/spp/confirm">
 <div class="card">
-  ${turnOnCard1()}
+  ${buyer ? buyerCard1(buyer) : turnOnCard1()}
   ${sppCards()}
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
@@ -853,7 +860,7 @@ ${payment ? `${turnOnPrice(SPP_PLANS)}${portalEnglishNotice()}` : ''}
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), ...payment }) : ''}
+${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: onSale, policyAnchor: 'confidential-processing' })}`,
   });
@@ -951,7 +958,7 @@ ${payment ? `${turnOnPrice([SME_PLAN])}${buyer ? signInFirst(buyer.signInHref) :
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: [SME_PLAN], service: 'solstone.me', ...payment, signedOut: Boolean(buyer) }) : ''}
+${payment ? turnOnPayment({ rows: [SME_PLAN], service: 'solstone.me', ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: true, policyAnchor: 'solstone-me' })}`,
   });

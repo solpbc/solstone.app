@@ -7182,6 +7182,26 @@
       "selector": null
     },
     {
+      "id": "account.pay.alreadyhave",
+      "resource": "m6163636f756e742e7061792e616c726561647968617665",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.pay.alreadyhaveasignin",
       "resource": "m6163636f756e742e7061792e616c726561647968617665617369676e696e",
       "namespace": "account.pay",
@@ -7369,8 +7389,32 @@
       "selector": null
     },
     {
+      "id": "account.pay.emailcantchangehere",
+      "resource": "m6163636f756e742e7061792e656d61696c63616e746368616e676568657265",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.pay.emailchanged",
       "resource": "m6163636f756e742e7061792e656d61696c6368616e676564",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.emailstillchanging",
+      "resource": "m6163636f756e742e7061792e656d61696c7374696c6c6368616e67696e67",
       "namespace": "account.pay",
       "owner": "account",
       "tombstone": false,
@@ -7433,6 +7477,26 @@
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.isstilloff",
+      "resource": "m6163636f756e742e7061792e69737374696c6c6f6666",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
       "protected_slots": [],
       "selector": null
     },
@@ -7521,6 +7585,18 @@
     {
       "id": "account.pay.signinfirst",
       "resource": "m6163636f756e742e7061792e7369676e696e6669727374",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.signinwiththeemailbackup",
+      "resource": "m6163636f756e742e7061792e7369676e696e77697468746865656d61696c6261636b7570",
       "namespace": "account.pay",
       "owner": "account",
       "tombstone": false,
@@ -7621,6 +7697,18 @@
     {
       "id": "account.pay.therightemail",
       "resource": "m6163636f756e742e7061792e7468657269676874656d61696c",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.useanemailbackup",
+      "resource": "m6163636f756e742e7061792e757365616e656d61696c6261636b7570",
       "namespace": "account.pay",
       "owner": "account",
       "tombstone": false,
@@ -7808,6 +7896,18 @@
     {
       "id": "account.pay.yousigninwiththatemail",
       "resource": "m6163636f756e742e7061792e796f757369676e696e7769746874686174656d61696c",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.yousigninwiththatemailbackup",
+      "resource": "m6163636f756e742e7061792e796f757369676e696e7769746874686174656d61696c6261636b7570",
       "namespace": "account.pay",
       "owner": "account",
       "tombstone": false,
@@ -11317,6 +11417,34 @@
       "selector": null
     },
     {
+      "id": "account.renewal.boughtbackupwithoutsigningin",
+      "resource": "m6163636f756e742e72656e6577616c2e626f756768746261636b7570776974686f75747369676e696e67696e",
+      "namespace": "account.renewal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "https://services.solstone.app"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "support@solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.renewal.boughtonpurchasedate",
       "resource": "m6163636f756e742e72656e6577616c2e626f756768746f6e707572636861736564617465",
       "namespace": "account.renewal",
@@ -11872,6 +12000,102 @@
     {
       "id": "account.renewal.paymentreturnedother",
       "resource": "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e65646f74686572",
+      "namespace": "account.renewal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{price}}"
+        },
+        {
+          "name": "slot-4",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-5",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-6",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-7",
+          "kind": "url",
+          "value": "support@solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.renewal.paymentreturnedspb",
+      "resource": "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e6564737062",
+      "namespace": "account.renewal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{price}}"
+        },
+        {
+          "name": "slot-4",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-5",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-6",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-7",
+          "kind": "url",
+          "value": "support@solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.renewal.paymentreturnedspp",
+      "resource": "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e6564737070",
       "namespace": "account.renewal",
       "owner": "account",
       "tombstone": false,

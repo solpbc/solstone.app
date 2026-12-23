@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: purchaseEmailCard for encrypted backup, shown when this browser is not the one that paid, so the email is not named.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 273,
+  "source_revision": "0553f1b60ca913193d71139a6661d75b367b19450af01f67dca8066087ec575f",
+  "risk": "payment",
+  "auto_merge": false
+}

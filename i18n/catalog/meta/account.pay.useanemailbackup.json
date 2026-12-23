@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnPayment for encrypted backup bought without signing in, above the pay button. \"it\" is the email.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 669,
+  "source_revision": "99956f92818b0c940fdb7b0560406f7d3492c790b08327050636e6388e173170",
+  "risk": "payment",
+  "auto_merge": false
+}

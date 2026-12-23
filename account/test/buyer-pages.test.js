@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { renderEnableSmeConsent, renderPaidReturn } from '../src/html.js';
+import { renderEnableSmeConsent, renderEnableSpbConsent, renderEnableSppConsent, renderPaidReturn } from '../src/html.js';
 
 const base = { csrf: 'csrf-1', nonce: 'N', instance: 'abcd1234-efgh-5678-90ab-cdef12345678', consentDisclosure: 'd' };
 const signInHref = '/?next=a&next_sig=b';
@@ -92,5 +92,72 @@ describe('the page after paying without a sign-in', () => {
 
   it('leaves a signed-in owner\'s page as it was', () => {
     for (const part of ['data-purchase-email', 'sign in with the email']) expect(last('paid', null)).not.toContain(part);
+  });
+});
+
+describe('confidential processing without a sign-in', () => {
+  const payment = { planTerms: 'one journal' };
+  const html = renderEnableSppConsent({ ...base, onSale: true, payment, buyer: { signInHref } });
+  const inView = html.replace(/<details[\s\S]*?<\/details>/g, '');
+
+  it('offers sign-in first, by the service\'s name', () => {
+    expect(html).toContain('already have confidential processing?');
+    expect(html.indexOf('href="/?next=a&amp;next_sig=b"')).toBeLessThan(html.indexOf('class="grant"'));
+    expect(html).not.toContain('solstone.me?');
+  });
+
+  it('keeps its acknowledgement and plans, and says in view who else can open the email', () => {
+    for (const part of ['name="data_ack"', 'name="plan"', 'value="pay"', 'name="start_now"']) expect(html).toContain(part);
+    expect(inView).toContain('Stripe gives sol pbc the email you enter when you pay.');
+    expect(inView).toContain('anyone else who can open it can see your billing details and cancel.');
+    expect(html).not.toContain('tied to your sign-in');
+  });
+
+  it('is unchanged for someone signed in', () => {
+    const signedIn = renderEnableSppConsent({ ...base, onSale: true, payment });
+    expect(signedIn).toContain('tied to your sign-in');
+    for (const part of ['sign in first', 'use an email you can open']) expect(signedIn).not.toContain(part);
+  });
+
+  it('names itself on the pages after, and corrects its own purchase', () => {
+    const page = (state, buyer) => renderPaidReturn({ tag: 'spp', state, buyer });
+    expect(page('stopped')).toContain('confidential processing is still off');
+    expect(page('stopped')).not.toContain('solstone.me is still off');
+    expect(page('paid', { email, canFix: true, csrf: 'csrf-1' })).toContain('action="/enable/spp/email"');
+  });
+});
+
+describe('encrypted backup without a sign-in', () => {
+  const html = renderEnableSpbConsent({ ...base, payment: {}, buyer: { signInHref } });
+  const inView = html.replace(/<details[\s\S]*?<\/details>/g, '');
+  const page = (state, buyer) => renderPaidReturn({ tag: 'spb', state, buyer });
+
+  it('offers sign-in first and says which text is agreed to', () => {
+    expect(html).toContain('already have encrypted backup?');
+    expect(html).toContain('name="consent_disclosure" value="d"');
+    expect(renderEnableSpbConsent({ ...base, payment: {} })).not.toContain('consent_disclosure');
+  });
+
+  it('says in view, before paying, what restoring takes and what someone else with the email can do', () => {
+    for (const part of ['restore your backup', 'see your billing details', 'download the encrypted copy', 'without your recovery key', 'end the backup']) {
+      expect(inView).toContain(part);
+    }
+    expect(html.indexOf('data-email-note')).toBeLessThan(html.indexOf('value="pay"'));
+  });
+
+  it('afterwards says the email is needed to restore, and corrects its own purchase', () => {
+    const mine = page('paid', { email, canFix: true, csrf: 'csrf-1' });
+    expect(mine).toContain('with that email to restore your backup');
+    expect(mine).toContain('action="/enable/backup/email"');
+    expect(page('paid', { email: '' })).toContain('to restore your backup');
+    expect(page('stopped')).toContain('encrypted backup is still off');
+  });
+
+  it('when the email could not be changed, shows the one it has and where to get help', () => {
+    const declined = page('paid', { email, declined: true });
+    expect(declined).toContain(email);
+    expect(declined).toContain('nothing changed');
+    expect(declined).toContain('support@solstone.app');
+    expect(declined).not.toContain('<form');
   });
 });

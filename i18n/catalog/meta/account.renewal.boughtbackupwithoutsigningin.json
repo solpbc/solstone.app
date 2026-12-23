@@ -1,0 +1,33 @@
+{
+  "description": "Account portal message.",
+  "context": "renewal-notices.js: opening paragraph of the confirmation email for encrypted backup bought without signing in. \"either one\" is canceling or refunding.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1095,
+  "source_revision": "37a7825a28dfa622fee1932af2bee875046ecaa59476faa260aea04aa34d09d4",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "url",
+      "value": "services.solstone.app"
+    },
+    {
+      "name": "slot-2",
+      "kind": "url",
+      "value": "https://services.solstone.app"
+    },
+    {
+      "name": "slot-3",
+      "kind": "url",
+      "value": "support@solstone.app"
+    }
+  ]
+}

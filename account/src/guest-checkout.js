@@ -1,4 +1,4 @@
-// Buying solstone.me without signing in.
+// Buying a service without signing in: solstone.me, confidential processing or encrypted backup.
 //
 // The journal's turn-on page takes the payment with no portal session. Until it is paid, the
 // purchase belongs to nobody: only a record of the journal's consent and of the checkout. Once
@@ -6,32 +6,50 @@
 // journal is told to turn on. Nothing proves the address is the buyer's, so: a sign-in that
 // already has the service is refunded, the card never becomes one a signed-in checkout offers,
 // and the browser that paid can correct the address once.
+//
+// For solstone.me the journal is only told yes. The other two hand it a credential, so there a
+// purchase only ever turns on a journal nobody holds, the credential is written with the binding and
+// once, and the journal collects it only from a purchase that is on a sign-in with the service.
+//
+// A backup's copy is stored under its sign-in, and can be the only one of files the journal no longer
+// keeps. So once a backup purchase is on a sign-in, nothing here moves it, refunds it or unbinds it.
 
-import { decryptEmail, encryptEmail, hashWithPepper, timingSafeEqual } from './crypto.js';
+import { decryptEmail, encryptEmail, generateSessionToken, hashWithPepper, timingSafeEqual } from './crypto.js';
 import { isTestAddress } from './admin.js';
 import { reconcileSubscription } from './billing.js';
 import {
+  bindGuestPurchase,
   claimGuestRefundMail,
   claimGuestMove,
+  collectGuestAnswer,
+  correctGuestEmail,
   consumeGuestHandoff,
   createAccountWithEmail,
   deleteUnusedAccount,
   findEmailEligibilityByHash,
   findGuestPurchase,
+  findServiceHandoffStatus,
   findUniqueSmeBindingAccount,
   getAccountByStripeCustomer,
   getActiveDeletionForAccount,
   getEntitlement,
   getScoutApplicationStatusByAccount,
+  guestSignInUntouched,
+  hasOtherSppBinding,
   hasRecordedEnd,
   insertGuestPurchase,
+  insertSppMintAudit,
+  isUniqueViolation,
+  journalHeld,
+  listOpenGuestPurchases,
   listStuckGuestPurchases,
   listUnfinishedGuestPurchases,
-  listUnpaidGuestPurchases,
+  markSpbBindingLapsed,
   moveGuestPurchaseRecords,
   recordSubscriptionStartRequest,
   removeGuestPurchaseRecords,
   releaseGuestMove,
+  setGuestCheckout,
   sweepGuestPurchaseRows,
   updateGuestPurchase,
   upsertEntitlement,
@@ -42,9 +60,12 @@ import { sendOperatorAlertEmail, sendRenewalNoticeEmail } from './email.js';
 import { renderForbidden, renderNotFound, renderPaidReturn } from './html.js';
 import { csrfToken, getClientIp, html, isValidEmail, originAllowed } from './index.js';
 import { maybeSendSubscriptionAck, renderReturnedNotice } from './renewal-notices.js';
-import { onePageCheckout } from './service-checkout.js';
+import { onePageCheckout, serviceOnSale } from './service-checkout.js';
 import { SME_HOSTED_SERVICE, reconcileSmeEntitlement } from './sme-entitlement.js';
-import { smeOnSale } from './sme-service.js';
+import { spbAnswer } from './spb-broker.js';
+import { SPB_HOSTED_SERVICE, isSpbEntitledToServe, reconcileSpbEntitlement } from './spb-entitlement.js';
+import { SPP_HOSTED_SERVICE, isSppEntitledToServe, reconcileSppEntitlement } from './spp-entitlement.js';
+import { sppAnswer } from './spp-service.js';
 import {
   cancelSubscriptionNow,
   createCheckoutSession,
@@ -60,7 +81,36 @@ import {
 } from './stripe.js';
 
 export const GUEST_REF_PREFIX = 'guest:';
-const COOKIE = '__Host-sme_buy';
+// What differs by service. `answer` makes the credential the journal collects, and its absence
+// means the journal is only told yes. Each has its own cookie, so buying one doesn't take away the
+// other's email correction.
+const GUEST = {
+  sme: {
+    service: SME_HOSTED_SERVICE,
+    name: 'solstone.me',
+    path: '/enable/solstone-me',
+    cookie: '__Host-sme_buy',
+    reconcile: reconcileSmeEntitlement,
+  },
+  spp: {
+    service: SPP_HOSTED_SERVICE,
+    name: 'confidential processing',
+    path: '/enable/spp',
+    cookie: '__Host-spp_buy',
+    reconcile: reconcileSppEntitlement,
+    serves: isSppEntitledToServe,
+    answer: sppAnswer,
+  },
+  spb: {
+    service: SPB_HOSTED_SERVICE,
+    name: 'encrypted backup',
+    path: '/enable/backup',
+    cookie: '__Host-spb_buy',
+    reconcile: reconcileSpbEntitlement,
+    serves: isSpbEntitledToServe,
+    answer: spbAnswer,
+  },
+};
 const HOUR_MS = 60 * 60 * 1000;
 const CHECKOUT_TTL_SECONDS = 60 * 60;
 // The journal stops asking 15 minutes after it opened the page, so an answer it hasn't collected
@@ -78,14 +128,15 @@ const MOVE_GRACE_MS = 5 * 60 * 1000;
 const IN_PROGRESS_RETRIES = 8;
 const IN_PROGRESS_WAIT_MS = 400;
 
-// Whether a visitor with no session may be offered the purchase.
-export function guestCheckoutOn(env) {
+// Whether a visitor with no session may be offered the purchase of a service.
+export function guestCheckoutOn(env, tag) {
   const listed = typeof env.GUEST_CHECKOUT === 'string' ? env.GUEST_CHECKOUT.split(/[\s,]+/) : [];
-  return listed.includes('sme') && onePageCheckout(env, 'sme') && smeOnSale(env)
-    && env.PDS_ENABLED !== 'true' && env.SIGNUP_DISABLED !== 'true';
+  return Object.hasOwn(GUEST, tag) && listed.includes(tag) && onePageCheckout(env, tag) && serviceOnSale(env, tag)
+    && !(tag === 'sme' && env.PDS_ENABLED === 'true') && env.SIGNUP_DISABLED !== 'true';
 }
 
-const paidPath = (id) => `/enable/solstone-me/paid?p=${encodeURIComponent(id)}`;
+export const guestPaidPath = (tag, id) => `${GUEST[tag].path}/paid?p=${encodeURIComponent(id)}`;
+export const guestStoppedPath = (tag) => `${GUEST[tag].path}/stopped`;
 
 function log(event, fields = {}) {
   // Events and Stripe's own refusal codes only: never an address, an id or a payload.
@@ -103,17 +154,25 @@ export async function rateLimited(req, env) {
 }
 
 // What this journal's same turn-on already started, so a second tap or Back from Stripe lands in
-// the same place. `row` alone means its checkout ran out and a new one may be opened on it.
-export async function resumeGuestCheckout(env, { handoffHash, instance }) {
+// the same place. `row` alone means its checkout ran out, sold another plan or had a card declined,
+// and a new one may be opened on it. `over` means the journal has stopped waiting, so nothing may be paid for it.
+export async function resumeGuestCheckout(env, { tag, handoffHash, instance, plan, nowMs }) {
   const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
   if (!row) return { row: null };
-  if (row.instance_id !== instance) return { conflict: true };
-  if (row.outcome !== '') return { location: paidPath(row.id) };
-  if (!row.checkout_session_ref) return { row };
+  if (row.instance_id !== instance || row.service !== tag) return { conflict: true };
+  const paid = { location: guestPaidPath(tag, row.id) };
+  if (row.outcome !== '') return paid;
+  const over = Boolean(GUEST[tag].answer) && row.handoff_expires_at <= nowMs;
+  if (!row.checkout_session_ref) return over ? { over } : { row };
   const session = await getCheckoutSession(env, row.checkout_session_ref);
-  if (session.status === 'open' && session.url) return { location: session.url };
-  if (session.status === 'complete') return { location: paidPath(row.id) };
-  return { row };
+  if (session.status === 'complete') return paid;
+  if (session.status !== 'open' || !session.url) return over ? { over } : { row };
+  // After a declined card, Stripe opens this checkout again with the address locked and partly
+  // blank, so it can't be paid. The buyer gets a new one.
+  const tried = Boolean(session.subscription);
+  if (!over && !tried && (!row.plan || row.plan === plan)) return { location: session.url };
+  if (await closeCheckout(env, row.checkout_session_ref) === 'complete') return paid;
+  return over ? { over } : { row };
 }
 
 // Closes a checkout nobody has paid and says what became of it.
@@ -130,23 +189,26 @@ async function closeCheckout(env, ref) {
   return session.status;
 }
 
-// One checkout stays open per journal. Answers with the purchase one of the others turned out to
-// have been paid on, or ''.
-export async function closeGuestCheckouts(env, instance, { except = '' } = {}) {
-  for (const other of await listUnpaidGuestPurchases(env.DB, instance)) {
+// One checkout stays open per journal and service. Answers with the purchase one of the others
+// turned out to have been paid on, or ''.
+export async function closeGuestCheckouts(env, instance, tag, { except = '' } = {}) {
+  for (const other of await listOpenGuestPurchases(env.DB, instance, tag)) {
     if (other.id === except) continue;
+    if (other.outcome === 'attaching') return other.id;
     if (await closeCheckout(env, other.checkout_session_ref) === 'complete') return other.id;
   }
   return '';
 }
 
 // Where to send the buyer after pay: Stripe's page. Null when it couldn't be opened.
+// `waitEndsAt` is when the journal stops asking; without one it is counted from this tap.
 export async function openGuestCheckout(req, env, {
-  row, handoffHash, instance, disclosureVersion, startNow, priceId, nowMs,
+  tag, row, handoffHash, instance, disclosureVersion, startNow, plan, priceId, planTerms = '', nowMs,
+  waitEndsAt = nowMs + HANDOFF_WINDOW_MS,
 }) {
   try {
-    const paid = await closeGuestCheckouts(env, instance, { except: row?.id || '' });
-    if (paid) return { location: paidPath(paid) };
+    const paid = await closeGuestCheckouts(env, instance, tag, { except: row?.id || '' });
+    if (paid) return { location: guestPaidPath(tag, paid) };
 
     const token = `${crypto.randomUUID()}${crypto.randomUUID()}`.replaceAll('-', '');
     const fields = {
@@ -155,10 +217,11 @@ export async function openGuestCheckout(req, env, {
       consent_disclosure_version: disclosureVersion,
       start_requested_at: startNow.requestedAt ?? null,
       created_at: nowMs,
-      handoff_expires_at: nowMs + HANDOFF_WINDOW_MS,
+      handoff_expires_at: waitEndsAt,
     };
     let id = row?.id;
     let createdAt = nowMs;
+    const seen = row?.checkout_session_ref ?? null;
     // The cookie that reads and corrects the address goes with the latest submit, which is the
     // one the browser follows.
     const holdCookie = () => updateGuestPurchase(env.DB, id, { browser_token_hash: fields.browser_token_hash }, { from: '' });
@@ -170,11 +233,13 @@ export async function openGuestCheckout(req, env, {
       await updateGuestPurchase(env.DB, id, fields, { from: '' });
     } else {
       id = crypto.randomUUID();
-      const inserted = await insertGuestPurchase(env.DB, { id, handoff_hash: handoffHash, instance_id: instance, ...fields });
+      const inserted = await insertGuestPurchase(env.DB, {
+        id, service: tag, handoff_hash: handoffHash, instance_id: instance, ...fields,
+      });
       if (!inserted) {
         // Another submit of the same turn-on got there first: share its checkout.
         const other = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
-        if (!other || other.instance_id !== instance || other.outcome !== '') return null;
+        if (!other || other.instance_id !== instance || other.service !== tag || other.outcome !== '') return null;
         id = other.id;
         createdAt = other.created_at;
         await holdCookie();
@@ -184,11 +249,12 @@ export async function openGuestCheckout(req, env, {
     const origin = new URL(req.url).origin;
     const request = {
       priceId,
-      successUrl: `${origin}${paidPath(id)}`,
-      cancelUrl: `${origin}/enable/solstone-me/stopped`,
-      service: 'sme',
+      successUrl: `${origin}${guestPaidPath(tag, id)}`,
+      cancelUrl: `${origin}${guestStoppedPath(tag)}`,
+      service: tag,
       termsAssent: termsAssentRequired(env),
       withdrawal: startNow.withdrawal,
+      planTerms,
       idempotencyKey: await hashWithPepper(['guest-checkout-v1', id, priceId, createdAt].join('\n'), env),
       guest: { id, expiresAt: Math.floor(createdAt / 1000) + CHECKOUT_TTL_SECONDS },
     };
@@ -203,15 +269,17 @@ export async function openGuestCheckout(req, env, {
       throw error;
     }
     if (!session?.url) return null;
-    // Paid on an earlier checkout while this one was opening: close it and show that.
-    if (!await updateGuestPurchase(env.DB, id, { checkout_session_ref: session.id }, { from: '' })) {
-      await closeCheckout(env, session.id);
-      return { location: paidPath(id) };
-    }
-    return {
-      location: session.url,
-      headers: { 'Set-Cookie': `${COOKIE}=${token}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` },
-    };
+    const headers = { 'Set-Cookie': `${GUEST[tag].cookie}=${token}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` };
+    if (await setGuestCheckout(env.DB, id, { ref: session.id, plan, seen })) return { location: session.url, headers };
+    // Another checkout took this turn-on while this one was opening: close this one. If the other
+    // is still open it is the one to pay; if not, it was paid.
+    await closeCheckout(env, session.id);
+    const now = await findGuestPurchase(env.DB, 'id', id);
+    const kept = now?.outcome === '' && now.checkout_session_ref
+      ? await getCheckoutSession(env, now.checkout_session_ref) : null;
+    return kept?.status === 'open' && kept.url
+      ? { location: kept.url, headers }
+      : { location: guestPaidPath(tag, id) };
   } catch (error) {
     log('guest_checkout_failed', failure(error));
     return null;
@@ -234,13 +302,45 @@ async function createWhenFree(env, session) {
 // Null when no purchase holds this nonce. The journal hears nothing until it is paid and bound.
 export async function guestHandoff(env, handoffHash, nowMs) {
   const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
-  if (!row) return null;
+  if (!row || row.service !== 'sme') return null;
   if (await consumeGuestHandoff(env.DB, { id: row.id, nowMs })) {
     return { answer: { service: 'sme', state: 'approved', approved_at: new Date(nowMs).toISOString() } };
   }
   if (row.outcome === 'refunding' || row.outcome === 'refunded'
     || row.handoff_consumed_at != null || row.handoff_expires_at <= nowMs) return { gone: true };
   return { waiting: true };
+}
+
+// The same for a service whose answer is a credential. It is opened before it is collected, so one
+// that can't be read is never spent, and collected only while the purchase is on a sign-in that has
+// the service. Null also when this turn-on's answer came from a sign-in and not from the purchase.
+export async function guestCredential(env, tag, handoffHash, nowMs) {
+  const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
+  if (!row || row.service !== tag) return null;
+  const stored = await findServiceHandoffStatus(env.DB, { handoffHash, service: tag });
+  if (stored && row.binding_token_hash == null) return null;
+  if (row.outcome === 'refunding' || row.outcome === 'refunded'
+    || row.handoff_consumed_at != null || row.handoff_expires_at <= nowMs) return { gone: true };
+  if (!stored || stored.consumed_at != null || (row.outcome !== 'attached' && row.outcome !== 'moving')) return { waiting: true };
+  const { service, serves } = GUEST[tag];
+  if (!serves(await getEntitlement(env.DB, { accountId: row.account_id, service }), Math.floor(nowMs / 1000), env)) {
+    return { waiting: true };
+  }
+  const answer = JSON.parse(await decryptEmail(stored.payload_encrypted, env));
+  const taken = await collectGuestAnswer(env.DB, row, { nowMs });
+  if (!taken) return { waiting: true };
+  // From here the answer is spent: nothing after it may keep it from the journal.
+  if (tag === 'spp') {
+    try {
+      await insertSppMintAudit(env.DB, {
+        accountId: taken.account_id, instanceId: row.instance_id, scope: 'inference', outcome: 'minted', nowMs,
+      });
+    } catch (error) {
+      log('guest_mint_audit_failed', failure(error));
+    }
+  }
+  // A corrected address can have moved it to another sign-in since it was written.
+  return { answer: { ...answer, account_id: taken.account_id } };
 }
 
 // ---- after Stripe ----
@@ -254,29 +354,86 @@ async function signInFor(env, emailHash) {
 
 const closing = async (env, accountId) => Boolean(await getActiveDeletionForAccount(env.DB, accountId));
 
-// Whether the sign-in already has solstone.me from anything but the subscription in hand.
-async function covered(env, accountId, subscriptionRef) {
+// Whether the sign-in already has the service from anything but the subscription in hand.
+async function covered(env, tag, accountId, subscriptionRef) {
   const [scout, entitlement] = await Promise.all([
     getScoutApplicationStatusByAccount(env.DB, { accountId }),
-    getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE }),
+    getEntitlement(env.DB, { accountId, service: GUEST[tag].service }),
   ]);
   if (scout?.status === 'approved') return true;
   return (entitlement?.status === 'active' || entitlement?.status === 'past_due')
     && entitlement.source_ref !== subscriptionRef;
 }
 
-async function signInForPurchase(env, emailHash, emailEncrypted, nowMs) {
-  const holder = await signInFor(env, emailHash);
-  if (holder) return { accountId: holder, created: false };
-  const { accountId } = await createAccountWithEmail(env.DB, {
-    addressEncrypted: emailEncrypted,
-    addressLowerHash: emailHash,
-    nowMs,
-  });
+// Whether something already bound keeps this purchase from turning its journal on.
+async function blocked(env, row, owner) {
+  if (row.service === 'sme') {
+    // Another sign-in holds this journal, so the purchase could not turn it on.
+    const held = await findUniqueSmeBindingAccount(env.DB, row.instance_id);
+    return Boolean(held) && held.accountId !== owner && !await closing(env, held.accountId);
+  }
+  // A credential is only ever made for a journal nobody holds, the buyer's own sign-in included.
+  if (await journalHeld(env.DB, row.service, row.instance_id)) return true;
+  return row.service === 'spp' && Boolean(owner)
+    && await hasOtherSppBinding(env.DB, { accountId: owner, instanceId: row.instance_id });
+}
+
+async function markTestSignIn(env, accountId, emailEncrypted) {
   if (isTestAddress(await decryptEmail(emailEncrypted, env))) {
     await env.DB.prepare('UPDATE accounts SET test_identity = 1 WHERE id = ?').bind(accountId).run();
   }
-  return { accountId, created: true };
+}
+
+// The sign-in for a corrected address, made if there is none.
+async function signInForMove(env, row, nowMs) {
+  const holder = await signInFor(env, row.move_email_hash);
+  if (holder) return holder;
+  const { accountId } = await createAccountWithEmail(env.DB, {
+    addressEncrypted: row.move_email_encrypted, addressLowerHash: row.move_email_hash, nowMs,
+  });
+  await markTestSignIn(env, accountId, row.move_email_encrypted);
+  return accountId;
+}
+
+// The sign-in a paid purchase goes on, noted on the purchase before anything is put there. One
+// about to be made is noted by its id first and then made with it, so however this is interrupted
+// the purchase calls a sign-in its own only when it is that one.
+async function chooseSignIn(env, row, nowMs) {
+  const reload = () => findGuestPurchase(env.DB, 'id', row.id);
+  const holder = await signInFor(env, row.email_hash);
+  if (row.account_id && (!row.created_account || holder === row.account_id)) return row;
+  const createdBinding = async (accountId) => {
+    if (row.service !== 'sme') return 0;
+    const held = await findUniqueSmeBindingAccount(env.DB, row.instance_id);
+    return held?.accountId === accountId ? 0 : 1;
+  };
+  const note = async (accountId, created, was) => updateGuestPurchase(env.DB, row.id, {
+    account_id: accountId, created_account: created ? 1 : 0, created_binding: await createdBinding(accountId),
+  }, { from: 'attaching', unbound: true, signIn: was, standing: created ? '' : accountId });
+  if (holder) {
+    await note(holder, false, row.account_id);
+    const chosen = await reload();
+    // It was deleted in the same moment. Stripe's retry chooses again.
+    if (chosen.outcome === 'attaching' && !chosen.account_id) throw new Error('guest sign-in went away');
+    return chosen;
+  }
+  let noted = row;
+  if (!row.account_id) {
+    await note(crypto.randomUUID(), true, null);
+    noted = await reload();
+    // Another delivery chose first, and chose a sign-in that was already there.
+    if (!noted.created_account || noted.outcome !== 'attaching') return noted;
+  }
+  const { accountId } = await createAccountWithEmail(env.DB, {
+    accountId: noted.account_id, addressEncrypted: noted.email_encrypted, addressLowerHash: noted.email_hash, nowMs,
+  });
+  if (accountId !== noted.account_id) {
+    // Someone made a sign-in for this address in the same moment: it is theirs.
+    await note(accountId, false, noted.account_id);
+    return reload();
+  }
+  await markTestSignIn(env, accountId, noted.email_encrypted);
+  return noted;
 }
 
 // Where a paid purchase goes. Written before anything is done about it, so a retry does the same.
@@ -291,12 +448,8 @@ async function decide(env, row, session, { customerId, subscriptionId }) {
     fields.email_hash = await hashWithPepper(email, env);
     const owner = await signInFor(env, fields.email_hash);
     if (owner && await closing(env, owner)) reason = 'other';
-    else if (owner && await covered(env, owner, subscriptionId)) reason = 'covered';
-    else {
-      // Another sign-in holds this journal, so the purchase could not turn it on.
-      const held = await findUniqueSmeBindingAccount(env.DB, row.instance_id);
-      if (held && held.accountId !== owner && !await closing(env, held.accountId)) reason = 'other';
-    }
+    else if (owner && await covered(env, row.service, owner, subscriptionId)) reason = 'covered';
+    else if (await blocked(env, row, owner)) reason = 'other';
   }
   await updateGuestPurchase(env.DB, row.id, {
     ...fields,
@@ -305,39 +458,59 @@ async function decide(env, row, session, { customerId, subscriptionId }) {
   }, { from: '' });
 }
 
-async function refuse(env, row) {
-  await updateGuestPurchase(env.DB, row.id, { outcome: 'refunding', refund_reason: 'other' }, { from: 'attaching' });
+async function refuse(env, row, { reason = 'other', unbound = false } = {}) {
+  await updateGuestPurchase(env.DB, row.id, { outcome: 'refunding', refund_reason: reason }, { from: 'attaching', unbound });
+}
+
+// Turns the journal on for the sign-in the purchase is going on. False when it can't be.
+async function bind(env, row, nowMs) {
+  if (row.service === 'sme') {
+    // The consent is the one given on the page, at the time it was given.
+    return upsertSmeBinding(env.DB, {
+      accountId: row.account_id,
+      instanceId: row.instance_id,
+      nowMs: row.consent_acked_at,
+      consentAckedAt: row.consent_acked_at,
+      consentDisclosureVersion: row.consent_disclosure_version,
+    });
+  }
+  if (row.binding_token_hash) return true;
+  const token = generateSessionToken();
+  // A backup whose earlier copy was deleted has a new place. The write holds only while it is current.
+  const repositoryGeneration = row.service === 'spb' ? (await env.DB
+    .prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
+    .bind(row.account_id, row.instance_id).first())?.repository_generation ?? null : null;
+  const answer = await GUEST[row.service].answer(env, {
+    accountId: row.account_id, instance: row.instance_id, token, nowMs, repositoryGeneration,
+  });
+  try {
+    if (await bindGuestPurchase(env.DB, row, {
+      tokenHash: await hashWithPepper(token, env),
+      nowMs,
+      payloadEncrypted: await encryptEmail(JSON.stringify(answer), env),
+      repositoryGeneration,
+    })) return true;
+  } catch (error) {
+    // This turn-on already has an answer: another delivery's, or one a sign-in was given.
+    if (!isUniqueViolation(error)) throw error;
+  }
+  return Boolean((await findGuestPurchase(env.DB, 'id', row.id))?.binding_token_hash);
 }
 
 // Puts a paid purchase on its sign-in. Every step can be run again.
-async function attach(env, row, nowMs) {
-  let accountId = row.account_id;
-  if (!accountId) {
-    const made = await signInForPurchase(env, row.email_hash, row.email_encrypted, nowMs);
-    accountId = made.accountId;
-    const held = await findUniqueSmeBindingAccount(env.DB, row.instance_id);
-    await updateGuestPurchase(env.DB, row.id, {
-      account_id: accountId,
-      created_account: made.created ? 1 : 0,
-      created_binding: held?.accountId === accountId ? 0 : 1,
-    }, { from: 'attaching' });
-  }
+async function attach(env, purchase, nowMs) {
+  const row = await chooseSignIn(env, purchase, nowMs);
+  if (row.outcome !== 'attaching') return;
+  const { account_id: accountId } = row;
   if (await closing(env, accountId)) return refuse(env, row);
-  // The consent is the one given on the page, at the time it was given.
-  const bound = await upsertSmeBinding(env.DB, {
-    accountId,
-    instanceId: row.instance_id,
-    nowMs: row.consent_acked_at,
-    consentAckedAt: row.consent_acked_at,
-    consentDisclosureVersion: row.consent_disclosure_version,
-  });
-  if (!bound) return refuse(env, row);
+  if (await covered(env, row.service, accountId, row.subscription_ref)) return refuse(env, row, { reason: 'covered' });
+  if (!await bind(env, row, nowMs)) return refuse(env, row, { unbound: true });
   await upsertStripeCustomer(env.DB, { accountId, stripeCustomerId: row.stripe_customer_id, nowMs, guest: true });
   if (row.start_requested_at != null) {
     await recordSubscriptionStartRequest(env.DB, {
       checkoutSessionRef: row.checkout_session_ref,
       accountId,
-      service: SME_HOSTED_SERVICE,
+      service: GUEST[row.service].service,
       requestedAt: row.start_requested_at,
     });
   }
@@ -362,37 +535,50 @@ async function dropStripeCustomer(env, stripeCustomerId) {
   if (state === 'retryable') throw new Error('stripe customer delete failed');
 }
 
-// Lapses a sign-in's solstone.me only while it is this subscription's.
-async function lapseIfFrom(env, ctx, accountId, subscriptionRef, nowMs) {
-  const entitlement = await getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE });
+// Lapses a sign-in's service only while it is this subscription's.
+async function lapseIfFrom(env, ctx, tag, accountId, subscriptionRef, nowMs) {
+  const { service, reconcile } = GUEST[tag];
+  const entitlement = await getEntitlement(env.DB, { accountId, service });
   if (entitlement?.source !== 'stripe' || entitlement.source_ref !== subscriptionRef) return;
   // Reconciliation stands aside for a closing sign-in, and a closure can still be called off.
   if (await closing(env, accountId)) {
     await upsertEntitlement(env.DB, {
-      accountId, service: SME_HOSTED_SERVICE, status: 'lapsed', currentPeriodEnd: null,
+      accountId, service, status: 'lapsed', currentPeriodEnd: null,
       source: 'stripe', sourceRef: null, cancelAtPeriodEnd: false, nowMs,
     });
+    if (tag === 'spb') await markSpbBindingLapsed(env.DB, { accountId, nowMs });
     return;
   }
-  await reconcileSmeEntitlement(env, accountId, nowMs, ctx, { paid: null });
+  await reconcile(env, accountId, nowMs, ctx, { paid: null });
 }
+
+// Takes off everything a purchase put on a sign-in.
+async function takeOff(env, ctx, row, nowMs) {
+  if (!row.account_id) return;
+  await removeGuestPurchaseRecords(env.DB, row);
+  await lapseIfFrom(env, ctx, row.service, row.account_id, row.subscription_ref, nowMs);
+  if (row.created_account) await deleteUnusedAccount(env.DB, row.account_id);
+}
+
+// The same once the money has gone back: a slower delivery can have put something on since. For
+// solstone.me that is the subscription only, because its binding doesn't say which purchase made it
+// and the buyer may have started again.
+const takeOffAgain = (env, ctx, row, nowMs) => takeOff(env, ctx, row.service === 'sme' ? { ...row, created_binding: 0 } : row, nowMs);
 
 // Gives the money back and takes off anything the purchase had already put on a sign-in.
 async function refundPurchase(env, ctx, row, nowMs) {
   const subscription = await getSubscription(env, row.subscription_ref);
   if (row.refunded_at == null) {
     await refundAndCancel(env, row.subscription_ref);
-    if (row.account_id) {
-      await removeGuestPurchaseRecords(env.DB, row);
-      await lapseIfFrom(env, ctx, row.account_id, row.subscription_ref, nowMs);
-      if (row.created_account) await deleteUnusedAccount(env.DB, row.account_id);
-    }
+    await takeOff(env, ctx, row, nowMs);
     await dropStripeCustomer(env, row.stripe_customer_id);
     await updateGuestPurchase(env.DB, row.id, { refunded_at: nowMs });
+  } else {
+    await takeOffAgain(env, ctx, row, nowMs);
   }
   if (row.refund_mailed_at == null && row.email_encrypted) {
     const rendered = renderReturnedNotice({
-      service: SME_HOSTED_SERVICE,
+      service: GUEST[row.service].service,
       reason: row.refund_reason || 'other',
       unitAmount: subscriptionPlan(subscription)?.unitAmount,
     });
@@ -412,10 +598,11 @@ async function refundPurchase(env, ctx, row, nowMs) {
 }
 
 // Stripe's references only, never an address: this mailbox outlasts a sign-in.
-async function alertSupport(env, subject, lines) {
+async function alertSupport(env, tag, subject, lines) {
+  const name = GUEST[tag]?.name ?? 'an unknown service';
   const text = [subject, '', ...lines].join('\n');
   try {
-    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject: `${subject}: solstone.me`, text, html: `<pre>${text}</pre>` });
+    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject: `${subject}: ${name}`, text, html: `<pre>${text}</pre>` });
   } catch {
     log('guest_purchase_alert_failed');
   }
@@ -438,7 +625,8 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
     if (subscription?.status === 'canceled') return;
     await refundAndCancel(env, subscriptionId);
     await dropStripeCustomer(env, customerId);
-    await alertSupport(env, 'refunded a purchase whose record was gone', [`${subscriptionId} ${customerId}`]);
+    const tag = subscription?.metadata?.service;
+    await alertSupport(env, tag, 'refunded a purchase whose record was gone', [`${GUEST[tag]?.name ?? ''} ${subscriptionId} ${customerId}`.trim()]);
     return;
   }
 
@@ -450,7 +638,7 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
   if (row.subscription_ref !== subscriptionId) {
     await refundAndCancel(env, subscriptionId);
     await dropStripeCustomer(env, customerId);
-    await alertSupport(env, 'refunded a second payment for one purchase', [`${subscriptionId} ${customerId}`]);
+    await alertSupport(env, row.service, 'refunded a second payment for one purchase', [`${GUEST[row.service].name} ${subscriptionId} ${customerId}`]);
     return;
   }
   if (row.outcome === 'attaching') {
@@ -458,29 +646,40 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
     row = await findGuestPurchase(env.DB, 'id', id);
   }
   if (row.outcome === 'refunding') return refundPurchase(env, ctx, row, nowMs);
-  if (row.outcome === 'refunded') return;
+  // An earlier run can have died after recording a subscription another had already returned.
+  if (row.outcome === 'refunded') return takeOffAgain(env, ctx, row, nowMs);
+  const answers = Boolean(GUEST[row.service].answer);
+  // Once its journal can collect a credential, a repeated event has nothing left to do.
+  if (answers && row.outcome !== 'attaching') return;
   await complete(row.account_id);
-  await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'attaching' });
+  const entitlement = await getEntitlement(env.DB, { accountId: row.account_id, service: GUEST[row.service].service });
+  if (answers && entitlement?.source_ref !== subscriptionId) {
+    await refuse(env, row, { reason: await covered(env, row.service, row.account_id, subscriptionId) ? 'covered' : 'other' });
+  } else if (await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'attaching' })) return;
+  const after = await findGuestPurchase(env.DB, 'id', id);
+  if (after.outcome === 'refunding') return refundPurchase(env, ctx, after, nowMs);
+  // Refunded while this was recording the subscription: take off what that put back.
+  if (after.outcome === 'refunded') await takeOffAgain(env, ctx, { ...row, created_account: after.created_account }, nowMs);
 }
 
 // ---- the page after Stripe, and the one correction ----
 
 async function ownsPurchase(req, env, row) {
-  const token = readCookie(req);
+  const token = readCookie(req, row.service);
   return Boolean(token) && timingSafeEqual(await hashWithPepper(token, env), row.browser_token_hash);
 }
 
-function readCookie(req) {
+function readCookie(req, tag) {
   for (const part of (req.headers.get('Cookie') || '').split(';')) {
     const [name, ...rest] = part.trim().split('=');
-    if (name === COOKIE) return rest.join('=');
+    if (name === GUEST[tag].cookie) return rest.join('=');
   }
   return '';
 }
 
 function canMove(row, nowMs) {
   // A sign-in that already held this journal before the purchase keeps it.
-  return row.outcome === 'attached' && row.moves === 0 && Boolean(row.created_binding)
+  return row.outcome === 'attached' && row.moves === 0 && !row.move_declined && Boolean(row.created_binding)
     && nowMs - row.created_at < FIX_WINDOW_MS;
 }
 
@@ -491,17 +690,21 @@ async function paidPage(req, env, row, { problem = '', moved = false, closed = f
       : row.handoff_consumed_at == null && row.handoff_expires_at <= nowMs ? 'late' : 'paid';
   // The address is shown only to the browser that paid.
   const mine = await ownsPurchase(req, env, row);
-  // A claimed correction only goes forward from here, so it is shown as made.
-  const moving = row.outcome === 'moving';
+  // A claimed correction only goes forward from here, so it is shown as made. A backup's can still be
+  // turned down, so until it is over the page shows the address it has.
+  const claimed = row.outcome === 'moving';
+  const moving = claimed && row.service !== 'spb';
   const address = moving ? row.move_email_encrypted : row.email_encrypted;
   const buyer = {
     email: mine && address ? await decryptEmail(address, env) : '',
     canFix: mine && !closed && canMove(row, nowMs),
     problem,
-    moved: moved || moving,
+    moved: moving || (moved && !claimed),
+    pending: claimed && !moving,
+    declined: Boolean(row.move_declined),
     csrf: await csrfToken(env),
   };
-  return html(renderPaidReturn({ tag: 'sme', state, buyer }), {
+  return html(renderPaidReturn({ tag: row.service, state, buyer }), {
     status,
     headers: {
       'Cache-Control': 'no-store',
@@ -511,14 +714,14 @@ async function paidPage(req, env, row, { problem = '', moved = false, closed = f
   });
 }
 
-export async function handleGuestPaid(req, env) {
+export async function handleGuestPaid(req, env, tag) {
   const row = await findGuestPurchase(env.DB, 'id', new URL(req.url).searchParams.get('p') || '');
-  if (!row) return html(renderNotFound(), { status: 404, headers: { 'Cache-Control': 'no-store' } });
+  if (row?.service !== tag) return html(renderNotFound(), { status: 404, headers: { 'Cache-Control': 'no-store' } });
   return paidPage(req, env, row);
 }
 
-export function handleGuestStopped() {
-  return html(renderPaidReturn({ tag: 'sme', state: 'stopped' }), { headers: { 'Cache-Control': 'no-store' } });
+export function handleGuestStopped(tag) {
+  return html(renderPaidReturn({ tag, state: 'stopped' }), { headers: { 'Cache-Control': 'no-store' } });
 }
 
 // Stricter than the sign-in form: Stripe has to accept it too.
@@ -527,7 +730,7 @@ const TYPED_ADDRESS = /^[^\s@<>,;:"()]+@[^\s@<>,;:"()]+\.[^\s@<>,;:"()]+$/;
 const stillRunning = (subscription) => (subscription?.status === 'active' || subscription?.status === 'trialing'
   || subscription?.status === 'past_due') && !subscription.cancel_at_period_end && subscription.cancel_at == null;
 
-export async function handleGuestEmailMove(req, env, ctx) {
+export async function handleGuestEmailMove(req, env, ctx, tag) {
   const forbid = () => html(renderForbidden(), { status: 403, headers: { 'Cache-Control': 'no-store' } });
   if (!originAllowed(req)) return forbid();
   let form;
@@ -537,9 +740,9 @@ export async function handleGuestEmailMove(req, env, ctx) {
     return forbid();
   }
   if (!timingSafeEqual(form.get('csrf')?.toString() || '', await csrfToken(env))) return forbid();
-  const token = readCookie(req);
+  const token = readCookie(req, tag);
   const row = token ? await findGuestPurchase(env.DB, 'browser_token_hash', await hashWithPepper(token, env)) : null;
-  if (!row) return forbid();
+  if (row?.service !== tag) return forbid();
 
   const nowMs = Date.now();
   if (!canMove(row, nowMs)) return paidPage(req, env, row, { status: 409 });
@@ -567,6 +770,10 @@ export async function handleGuestEmailMove(req, env, ctx) {
     log('guest_purchase_move_failed', failure(error));
   }
   const after = await reload();
+  // Unfinished, and it can still be turned down. The page to look at again is one that can be reopened.
+  if (tag === 'spb' && after.outcome === 'moving') {
+    return new Response(null, { status: 303, headers: { Location: `${GUEST[tag].path}/paid?p=${row.id}`, 'Cache-Control': 'no-store' } });
+  }
   if (result === 'closed') return paidPage(req, env, after, { closed: true, status: 409 });
   if (result === 'invalid') return paidPage(req, env, after, { problem: 'invalid', status: 400 });
   return paidPage(req, env, after, { moved: after.moves === 1 });
@@ -586,7 +793,9 @@ async function moveRecords(env, ctx, row, nowMs) {
   const elsewhere = owner && owner !== row.account_id;
   // A closure takes its sign-in's Stripe customer with it, so nothing moves off or onto one.
   const reason = await closing(env, row.account_id) || (elsewhere && await closing(env, owner)) ? 'other'
-    : elsewhere && await covered(env, owner, row.subscription_ref) ? 'covered' : '';
+    : elsewhere && await covered(env, row.service, owner, row.subscription_ref) ? 'covered'
+      : elsewhere && row.service === 'spp'
+        && await hasOtherSppBinding(env.DB, { accountId: owner, instanceId: row.instance_id }) ? 'other' : '';
   if (reason) {
     const taken = await updateGuestPurchase(env.DB, row.id, {
       outcome: 'refunding',
@@ -606,9 +815,46 @@ async function moveRecords(env, ctx, row, nowMs) {
     await releaseGuestMove(env.DB, row.id);
     return 'invalid';
   }
-  const { accountId } = await signInForPurchase(env, row.move_email_hash, row.move_email_encrypted, nowMs);
-  await moveGuestPurchaseRecords(env.DB, row, { toAccountId: accountId, nowMs });
+  await moveGuestPurchaseRecords(env.DB, row, { toAccountId: await signInForMove(env, row, nowMs), nowMs });
   return null;
+}
+
+// The same for a backup, which stays on the sign-in it is on. The address changes there when the
+// purchase made that sign-in and nothing else has used it, or when it is already one of that
+// sign-in's. Anything else is turned down, for support to sort out. Null once the address has
+// changed; otherwise 'closed', 'invalid' or 'declined', with Stripe's record as it was.
+async function correctBackupEmail(env, row, nowMs) {
+  const setStripeEmail = async (encrypted) => updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(encrypted, env));
+  // An interrupted run may have changed it already.
+  const putBack = async () => {
+    try {
+      await setStripeEmail(row.email_encrypted);
+    } catch (error) {
+      if (error?.status !== 404) throw error;
+    }
+  };
+  if (!stillRunning(await getSubscription(env, row.subscription_ref)) || await hasRecordedEnd(env.DB, row.subscription_ref)) {
+    await putBack();
+    await releaseGuestMove(env.DB, row.id);
+    return 'closed';
+  }
+  const inPlace = await signInFor(env, row.move_email_hash) !== row.account_id;
+  if (!await closing(env, row.account_id) && (!inPlace || await guestSignInUntouched(env.DB, row))) {
+    try {
+      await setStripeEmail(row.move_email_encrypted);
+    } catch (error) {
+      if (error?.status !== 400) throw error;
+      await releaseGuestMove(env.DB, row.id);
+      return 'invalid';
+    }
+    if (await correctGuestEmail(env.DB, row, { nowMs, inPlace })) {
+      if (inPlace) await markTestSignIn(env, row.account_id, row.move_email_encrypted);
+      return null;
+    }
+  }
+  await putBack();
+  await releaseGuestMove(env.DB, row.id, { declined: true });
+  return 'declined';
 }
 
 // Carries out a claimed move. It only goes forward, and every step can be run again. `moves` says
@@ -618,7 +864,7 @@ async function carryOutMove(env, ctx, id, nowMs) {
   let row = await reload();
   if (row?.outcome !== 'moving') return '';
   if (row.moves === 0) {
-    const answer = await moveRecords(env, ctx, row, nowMs);
+    const answer = row.service === 'spb' ? await correctBackupEmail(env, row, nowMs) : await moveRecords(env, ctx, row, nowMs);
     if (answer !== null) return answer;
     row = await reload();
     // The batch held off: a closure began after it was checked. The next run refunds.
@@ -630,18 +876,18 @@ async function carryOutMove(env, ctx, id, nowMs) {
   // The new sign-in is served before the old one stops, so the journal is never left with neither.
   if (subscription?.status === 'canceled') {
     // Only this subscription's service: the sign-in may have bought another since.
-    await lapseIfFrom(env, ctx, row.account_id, row.subscription_ref, nowMs);
+    await lapseIfFrom(env, ctx, row.service, row.account_id, row.subscription_ref, nowMs);
   } else {
     await reconcileSubscription(env, row.account_id, subscription, nowMs, ctx);
     await maybeSendSubscriptionAck(env, {
       accountId: row.account_id,
-      tag: 'sme',
+      tag: row.service,
       status: 'active',
       sourceRef: row.subscription_ref,
       subscription,
     });
   }
-  if (elsewhere) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
+  if (elsewhere) await lapseIfFrom(env, ctx, row.service, row.move_from_account_id, row.subscription_ref, nowMs);
   if (elsewhere && row.created_account) await deleteUnusedAccount(env.DB, row.move_from_account_id);
   await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'moving' });
   return '';
@@ -666,14 +912,15 @@ export async function sweepGuestPurchases(env, { ctx, nowMs = Date.now() } = {})
   await resumeGuestPurchases(env, ctx, nowMs);
   const anyBefore = nowMs - ANY_KEEP_MS;
   const stuck = await listStuckGuestPurchases(env.DB, anyBefore);
-  if (stuck.length > 0) {
-    await alertSupport(env, 'a purchase without signing in needs a person', [
+  for (const tag of new Set(stuck.map((row) => row.service))) {
+    await alertSupport(env, tag, 'a purchase without signing in needs a person', [
       'Each line is the state, the subscription and the customer. Their records are being deleted now.',
       'refunding: refund it in full and cancel it in Stripe, even if its customer is on a sign-in.',
       'attaching: look for the customer in account-portal D1 stripe_customers. If it is on no sign-in, refund and cancel it.',
       'moving: an email correction that never finished. The playbook for this alert says what to check.',
       '',
-      ...stuck.map((row) => `${row.outcome} ${row.subscription_ref} ${row.stripe_customer_id}`),
+      ...stuck.filter((row) => row.service === tag)
+        .map((row) => `${GUEST[tag].name} ${row.outcome} ${row.subscription_ref} ${row.stripe_customer_id}`),
     ]);
   }
   await sweepGuestPurchaseRows(env.DB, { unpaidBefore: nowMs - UNPAID_KEEP_MS, anyBefore });

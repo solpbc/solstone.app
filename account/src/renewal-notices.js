@@ -70,16 +70,23 @@ const CATCH_UP_BODY_TEMPLATE = t('account.renewal.youresubscribedtoserviceandthi
 // Purchases made without signing in: the paragraph their confirmation opens with, and the email
 // for one that was canceled and refunded because it couldn't go on the address's sign-in.
 const GUEST_ACK_PARAGRAPH = t('account.renewal.boughtwithoutsigningin');
+const GUEST_BACKUP_ACK_PARAGRAPH = t('account.renewal.boughtbackupwithoutsigningin');
 const RETURNED_SUBJECT = t('account.renewal.paymentreturnedsubject');
 const RETURNED_BODIES = {
   covered: t('account.renewal.paymentreturnedcovered'),
   other: t('account.renewal.paymentreturnedother'),
 };
+// Neither of these can turn on a journal any sign-in has, the buyer's own included, and confidential
+// processing can't go on a sign-in that lists another journal.
+const RETURNED_OTHER_BODIES = {
+  spp_hosted: t('account.renewal.paymentreturnedspp'),
+  spb_hosted: t('account.renewal.paymentreturnedspb'),
+};
 
 export function renderReturnedNotice({ service, reason, unitAmount }) {
   const serviceName = SERVICE_HUMAN_NAMES[service];
   const price = formatPrice(unitAmount);
-  const template = RETURNED_BODIES[reason];
+  const template = (reason === 'other' && RETURNED_OTHER_BODIES[service]) || RETURNED_BODIES[reason];
   if (!serviceName || !price || !template) return null;
   const fill = (value) => value.replaceAll('{{service}}', serviceName).replaceAll('{{price}}', price);
   const { text, html } = renderMarkdownEmail(fill(template), { quoteLabels: false });
@@ -434,7 +441,7 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
 
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
 
-  const opening = kind === 'ack' && guest ? `${GUEST_ACK_PARAGRAPH.replaceAll('{{service}}', serviceName)}\n\n` : '';
+  const opening = kind === 'ack' && guest ? `${(service === SPB_HOSTED_SERVICE ? GUEST_BACKUP_ACK_PARAGRAPH : GUEST_ACK_PARAGRAPH).replaceAll('{{service}}', serviceName)}\n\n` : '';
   const { text, html } = renderMarkdownEmail(`${opening}${rawBody}`, { quoteLabels: kind === 'ack' && rules });
   return { subject, text, html };
 }

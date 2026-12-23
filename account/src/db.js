@@ -188,8 +188,8 @@ export async function findAccountEmailById(db, { id, accountId }) {
     .first();
 }
 
-export async function createAccountWithEmail(db, { addressEncrypted, addressLowerHash, nowMs }) {
-  const accountId = crypto.randomUUID();
+// `accountId`, when given, was recorded before the sign-in is made, so making it can be run again.
+export async function createAccountWithEmail(db, { addressEncrypted, addressLowerHash, nowMs, accountId = crypto.randomUUID() }) {
   const accountEmailId = crypto.randomUUID();
   // An address another sign-in added but never confirmed proves nothing about it. It gives way to
   // the sign-in being made for that address now.
@@ -199,7 +199,8 @@ export async function createAccountWithEmail(db, { addressEncrypted, addressLowe
     .run();
   await db
     .prepare(
-      'INSERT INTO accounts (id, primary_email_id, passkey_user_handle, created_at, last_signin_at) VALUES (?, NULL, NULL, ?, ?)'
+      `INSERT INTO accounts (id, primary_email_id, passkey_user_handle, created_at, last_signin_at) VALUES (?, NULL, NULL, ?, ?)
+       ON CONFLICT(id) DO NOTHING`
     )
     .bind(accountId, nowMs, nowMs)
     .run();
@@ -214,6 +215,11 @@ export async function createAccountWithEmail(db, { addressEncrypted, addressLowe
   } catch (error) {
     if (!isUniqueViolation(error)) throw error;
     const existing = await findEmailEligibilityByHash(db, addressLowerHash);
+    // Another run of the same purchase made this very sign-in.
+    if (existing?.account_id === accountId && existing.verified_at != null) {
+      await setPrimaryEmailIfUnset(db, accountId, existing.id);
+      return { accountId, accountEmailId: existing.id };
+    }
     await db.prepare('DELETE FROM accounts WHERE id = ?').bind(accountId).run();
     if (existing?.verified_at == null) throw error;
     return { accountId: existing.account_id, accountEmailId: existing.id };
@@ -224,6 +230,13 @@ export async function createAccountWithEmail(db, { addressEncrypted, addressLowe
     .bind(accountEmailId, accountId)
     .run();
   return { accountId, accountEmailId };
+}
+
+async function setPrimaryEmailIfUnset(db, accountId, accountEmailId) {
+  await db
+    .prepare('UPDATE accounts SET primary_email_id = ? WHERE id = ? AND primary_email_id IS NULL')
+    .bind(accountEmailId, accountId)
+    .run();
 }
 
 export async function updateAccountLastSignin(db, accountId, nowMs) {
@@ -1937,6 +1950,18 @@ export async function journalHeldElsewhere(db, service, { accountId, instanceId 
   return Boolean(row);
 }
 
+// Whether any sign-in at all holds this journal for a service: served or not, closing or not.
+export async function journalHeld(db, service, instanceId, nowMs = Date.now()) {
+  // A closed sign-in's copy of the journal still belongs to whoever closed it.
+  const kept = service === 'spb'
+    ? ' OR EXISTS (SELECT 1 FROM spb_closure_backups WHERE instance_id = ?1 AND available_until > ?2)' : '';
+  const row = await db
+    .prepare(`SELECT EXISTS (SELECT 1 FROM ${SERVICE_BINDING_TABLES[service]} WHERE instance_id = ?1)${kept} AS held`)
+    .bind(instanceId, ...(kept ? [nowMs] : []))
+    .first();
+  return Boolean(row?.held);
+}
+
 // When the consent behind this journal's current binding was given; null when it is not bound.
 export async function getSppBindingConsent(db, { accountId, instanceId }) {
   const row = await db
@@ -2056,7 +2081,7 @@ export async function insertSpbSweepAudit(db, {
     .run();
 }
 
-function isUniqueViolation(error) {
+export function isUniqueViolation(error) {
   return typeof error?.message === 'string' && error.message.includes('UNIQUE constraint failed');
 }
 
@@ -2727,7 +2752,7 @@ export async function deleteSplReachAbuseFlag(db, { instanceIdHash }) {
   return (result?.meta?.changes || 0) > 0;
 }
 
-// --- Purchases started without a session (0065) ---
+// --- Purchases started without a session (0065, 0066) ---
 
 // The customer a purchase with no session made. Its confirmation says how to sign in.
 export async function isGuestCustomer(db, { accountId, stripeCustomerId }) {
@@ -2739,19 +2764,20 @@ export async function isGuestCustomer(db, { accountId, stripeCustomerId }) {
   return Boolean(row);
 }
 
-// Buying solstone.me without signing in: one row per turn-on, kept for two days at most.
+// Buying a service without signing in: one row per turn-on, kept for two days at most.
 export async function insertGuestPurchase(db, row) {
   const result = await db
     .prepare(
       `INSERT INTO guest_purchases (
          id, handoff_hash, handoff_expires_at, browser_token_hash, instance_id,
-         consent_acked_at, consent_disclosure_version, start_requested_at, created_at
-       ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+         consent_acked_at, consent_disclosure_version, start_requested_at, created_at, service
+       ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
        ON CONFLICT(handoff_hash) DO NOTHING`
     )
     .bind(
       row.id, row.handoff_hash, row.handoff_expires_at, row.browser_token_hash, row.instance_id,
       row.consent_acked_at, row.consent_disclosure_version, row.start_requested_at, row.created_at,
+      row.service,
     )
     .run();
   return result.meta.changes > 0;
@@ -2769,13 +2795,26 @@ export async function findGuestPurchase(db, column, value) {
   return row || null;
 }
 
-// Checkouts for this journal that nobody has been told are paid.
-export async function listUnpaidGuestPurchases(db, instanceId) {
+// This journal's purchases of a service that are open or still being put on a sign-in. One already
+// attached or refunded is over.
+export async function listOpenGuestPurchases(db, instanceId, service) {
   const { results } = await db
-    .prepare(`SELECT id, checkout_session_ref FROM guest_purchases WHERE instance_id = ? AND outcome = '' AND checkout_session_ref IS NOT NULL`)
-    .bind(instanceId)
+    .prepare(`SELECT id, checkout_session_ref, outcome FROM guest_purchases
+      WHERE instance_id = ? AND service = ? AND outcome IN ('', 'attaching') AND checkout_session_ref IS NOT NULL`)
+    .bind(instanceId, service)
     .all();
   return results || [];
+}
+
+// Puts a new checkout, and the plan it sells, on a purchase nobody has paid. Only while the row
+// still names the checkout the caller saw, so of two submits at once one checkout is kept.
+export async function setGuestCheckout(db, id, { ref, plan, seen }) {
+  const result = await db
+    .prepare(`UPDATE guest_purchases SET checkout_session_ref = ?, plan = ?
+      WHERE id = ? AND outcome = '' AND (checkout_session_ref IS ? OR checkout_session_ref = ?)`)
+    .bind(ref, plan, id, seen, ref)
+    .run();
+  return result.meta.changes > 0;
 }
 
 const GUEST_FIELDS = Object.freeze([
@@ -2783,19 +2822,21 @@ const GUEST_FIELDS = Object.freeze([
   'consent_disclosure_version', 'start_requested_at', 'created_at', 'outcome', 'refund_reason',
   'account_id', 'created_account', 'created_binding', 'subscription_ref', 'stripe_customer_id',
   'email_encrypted', 'email_hash', 'moves', 'move_from_account_id', 'move_email_encrypted',
-  'move_email_hash', 'refunded_at', 'refund_mailed_at',
+  'move_email_hash', 'refunded_at', 'refund_mailed_at', 'move_declined',
 ]);
 
 // `from`, when given, is the outcome the row must still have, so two deliveries can't both decide.
-export async function updateGuestPurchase(db, id, fields, { from = null } = {}) {
+// `unbound` holds only while the purchase has bound nothing, and `signIn` only while it still names
+// that sign-in (null: none yet).
+export async function updateGuestPurchase(db, id, fields, { from = null, unbound = false, signIn = undefined, standing = '' } = {}) {
   const names = Object.keys(fields);
   if (names.length === 0 || names.some((name) => !GUEST_FIELDS.includes(name))) {
     throw new Error('unknown guest purchase field');
   }
   const result = await db
     .prepare(`UPDATE guest_purchases SET ${names.map((name) => `${name} = ?`).join(', ')}
-      WHERE id = ?${from === null ? '' : ' AND outcome = ?'}`)
-    .bind(...names.map((name) => fields[name]), id, ...(from === null ? [] : [from]))
+      WHERE id = ?${from === null ? '' : ' AND outcome = ?'}${unbound ? ' AND binding_token_hash IS NULL' : ''}${signIn === undefined ? '' : ' AND account_id IS ?'}${standing ? ' AND EXISTS (SELECT 1 FROM accounts WHERE id = ?)' : ''}`)
+    .bind(...names.map((name) => fields[name]), id, ...(from === null ? [] : [from]), ...(signIn === undefined ? [] : [signIn]), ...(standing ? [standing] : []))
     .run();
   return result.meta.changes > 0;
 }
@@ -2811,6 +2852,97 @@ export async function consumeGuestHandoff(db, { id, nowMs }) {
     .bind(nowMs, id, nowMs)
     .run();
   return result.meta.changes > 0;
+}
+
+// Binds a journal nobody holds to the sign-in a purchase is going on, with the credential its
+// journal will collect. The binding, the answer that carries the credential and the purchase's note
+// of it are one write: all of them or none. Answers whether this call wrote them. Throws when the
+// turn-on already has another answer.
+export async function bindGuestPurchase(db, purchase, { tokenHash, nowMs, payloadEncrypted, repositoryGeneration = null }) {
+  const { id, account_id: accountId, instance_id: instanceId, handoff_hash: handoffHash } = purchase;
+  const carries = `EXISTS (SELECT 1 FROM ${SERVICE_BINDING_TABLES[purchase.service]}
+    WHERE account_id = ? AND instance_id = ? AND token_hash = ?)`;
+  // An answer made after the journal stopped waiting is already over when it is written.
+  const createdAt = Math.min(nowMs, purchase.consent_acked_at);
+  const results = await db.batch([
+    guestBindingStatement(db, purchase, { tokenHash, nowMs, repositoryGeneration }),
+    ...(purchase.service === 'spb' ? [
+      db.prepare(
+        `UPDATE guest_purchases SET created_enrollment = 1
+         WHERE id = ? AND binding_token_hash IS NULL AND ${carries}
+           AND NOT EXISTS (SELECT 1 FROM spb_enrollments WHERE account_id = ? AND instance_id = ?)`
+      ).bind(id, accountId, instanceId, tokenHash, accountId, instanceId),
+      // Nothing proves the sign-in is the buyer's, so this backup has no start date: no passkey
+      // counts as older than it. An older copy's storage place stays as it is.
+      db.prepare(
+        `INSERT INTO spb_enrollments (account_id, instance_id, first_enrolled_at)
+         SELECT ?, ?, NULL WHERE ${carries}
+         ON CONFLICT(account_id, instance_id) DO UPDATE SET first_enrolled_at = NULL`
+      ).bind(accountId, instanceId, accountId, instanceId, tokenHash),
+    ] : []),
+    db.prepare(
+      `INSERT INTO service_handoffs (handoff_hash, account_id, service, payload_encrypted, created_at, expires_at)
+       SELECT ?, ?, ?, ?, ?, ? WHERE ${carries}`
+    ).bind(handoffHash, accountId, purchase.service, payloadEncrypted, createdAt, purchase.handoff_expires_at,
+      accountId, instanceId, tokenHash),
+    db.prepare(
+      `UPDATE guest_purchases SET binding_token_hash = ?, created_binding = 1
+       WHERE id = ? AND outcome = 'attaching' AND binding_token_hash IS NULL AND ${carries}`
+    ).bind(tokenHash, id, accountId, instanceId, tokenHash),
+  ]);
+  return results.at(-1).meta.changes > 0;
+}
+
+function guestBindingStatement(db, purchase, { tokenHash, nowMs, repositoryGeneration }) {
+  const { id, account_id: accountId, instance_id: instanceId } = purchase;
+  if (purchase.service === 'spb') {
+    return db.prepare(
+      `INSERT INTO spb_bindings (account_id, instance_id, created_at, last_seen_at, token_hash, lapsed_at)
+       SELECT ?1, ?2, ?3, ?3, ?4, NULL
+       WHERE EXISTS (SELECT 1 FROM guest_purchases WHERE id = ?5 AND account_id = ?1
+           AND outcome = 'attaching' AND binding_token_hash IS NULL)
+         AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE instance_id = ?2)
+         AND NOT EXISTS (SELECT 1 FROM spb_closure_backups WHERE instance_id = ?2 AND available_until > ?3)
+         AND (SELECT repository_generation FROM spb_enrollments WHERE account_id = ?1 AND instance_id = ?2) IS ?6
+         AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ?1 AND instance_id = ?2 AND verified_at IS NULL)
+         AND NOT EXISTS (SELECT 1 FROM account_deletions
+           WHERE account_id = ?1 AND phase IN ('requested', 'frozen', 'purging'))`
+    ).bind(accountId, instanceId, nowMs, tokenHash, id, repositoryGeneration);
+  }
+  if (purchase.service !== 'spp') throw new Error('unknown guest binding');
+  // One subscription covers one journal, so the sign-in may list no other.
+  return db.prepare(
+    `INSERT INTO spp_bindings (
+       account_id, instance_id, token_hash, created_at, last_seen_at, consent_acked_at, consent_disclosure_version
+     ) SELECT ?1, ?2, ?3, ?4, ?4, ?5, ?6
+     WHERE EXISTS (SELECT 1 FROM guest_purchases WHERE id = ?7 AND account_id = ?1
+         AND outcome = 'attaching' AND binding_token_hash IS NULL)
+       AND NOT EXISTS (SELECT 1 FROM spp_bindings WHERE instance_id = ?2 OR account_id = ?1)
+       AND NOT EXISTS (SELECT 1 FROM account_deletions
+         WHERE account_id = ?1 AND phase IN ('requested', 'frozen', 'purging'))`
+  ).bind(accountId, instanceId, tokenHash, nowMs, purchase.consent_acked_at, purchase.consent_disclosure_version, id);
+}
+
+// The credential, collected once, with the purchase's note that it was. Null when there is none to
+// give: not attached yet, gone, or collected by another poll.
+export async function collectGuestAnswer(db, purchase, { nowMs }) {
+  const attached = `EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND account_id = service_handoffs.account_id
+    AND outcome IN ('attached', 'moving') AND binding_token_hash IS NOT NULL)`;
+  const [taken] = await db.batch([
+    db.prepare(
+      `UPDATE service_handoffs SET consumed_at = ?
+       WHERE handoff_hash = ? AND service = ? AND consumed_at IS NULL AND expires_at > ? AND ${attached}
+         AND NOT EXISTS (SELECT 1 FROM account_deletions d
+           WHERE d.account_id = service_handoffs.account_id AND d.phase IN ('requested', 'frozen', 'purging'))
+       RETURNING account_id`
+    ).bind(nowMs, purchase.handoff_hash, purchase.service, nowMs, purchase.id),
+    db.prepare(
+      `UPDATE guest_purchases SET handoff_consumed_at = ?
+       WHERE id = ? AND handoff_consumed_at IS NULL AND EXISTS (SELECT 1 FROM service_handoffs
+         WHERE handoff_hash = ? AND service = ? AND consumed_at IS NOT NULL AND account_id = guest_purchases.account_id)`
+    ).bind(nowMs, purchase.id, purchase.handoff_hash, purchase.service),
+  ]);
+  return taken.results?.[0] ?? null;
 }
 
 export async function listUnfinishedGuestPurchases(db, { movesClaimedBefore }) {
@@ -2830,7 +2962,7 @@ export async function claimGuestMove(db, { id, emailEncrypted, emailHash, nowMs 
     .prepare(
       `UPDATE guest_purchases SET outcome = 'moving', move_from_account_id = account_id,
          move_email_encrypted = ?, move_email_hash = ?, move_claimed_at = ?
-       WHERE id = ? AND outcome = 'attached' AND moves = 0`
+       WHERE id = ? AND outcome = 'attached' AND moves = 0 AND move_declined = 0`
     )
     .bind(emailEncrypted, emailHash, nowMs, id)
     .run();
@@ -2838,10 +2970,11 @@ export async function claimGuestMove(db, { id, emailEncrypted, emailHash, nowMs 
 }
 
 // Gives a claim up, only while nothing has moved.
-export async function releaseGuestMove(db, id) {
+// `declined` uses the correction up: it was asked for and could not be made.
+export async function releaseGuestMove(db, id, { declined = false } = {}) {
   await db
     .prepare(
-      `UPDATE guest_purchases SET outcome = 'attached', move_from_account_id = NULL,
+      `UPDATE guest_purchases SET outcome = 'attached',${declined ? ' move_declined = 1,' : ''} move_from_account_id = NULL,
          move_email_encrypted = NULL, move_email_hash = NULL, move_claimed_at = NULL
        WHERE id = ? AND outcome = 'moving' AND moves = 0`
     )
@@ -2864,7 +2997,7 @@ export async function hasRecordedEnd(db, subscriptionRef) {
 export async function listStuckGuestPurchases(db, createdBefore) {
   const { results } = await db
     .prepare(
-      `SELECT subscription_ref, stripe_customer_id, outcome FROM guest_purchases
+      `SELECT subscription_ref, stripe_customer_id, outcome, service FROM guest_purchases
        WHERE created_at < ? AND outcome IN ('attaching', 'moving', 'refunding')`
     )
     .bind(createdBefore)
@@ -2890,6 +3023,7 @@ export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowM
     AND NOT EXISTS (SELECT 1 FROM subscription_cancellations WHERE subscription_ref = ?)`;
   const claim = [purchase.id, purchase.move_email_hash, from, toAccountId,
     purchase.subscription_ref, purchase.subscription_ref];
+  if (purchase.service === 'spp') return moveSppPurchaseRecords(db, purchase, { toAccountId, claimed, claim });
   await db.batch([
     db.prepare(`UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ? AND ${claimed}`)
       .bind(toAccountId, purchase.stripe_customer_id, ...claim),
@@ -2922,6 +3056,93 @@ export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowM
   ]);
 }
 
+// The binding changes sign-ins with its credential, so the journal's keeps working. An answer it
+// hasn't collected goes along. Nothing moves onto a sign-in that lists another journal: one
+// subscription covers one.
+async function moveSppPurchaseRecords(db, purchase, { toAccountId, claimed, claim }) {
+  const from = purchase.move_from_account_id;
+  const { instance_id: instanceId } = purchase;
+  const alone = `${claimed} AND NOT EXISTS (SELECT 1 FROM spp_bindings WHERE account_id = ? AND instance_id != ?)`;
+  const held = [...claim, toAccountId, instanceId];
+  await db.batch([
+    db.prepare(`UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ? AND ${alone}`)
+      .bind(toAccountId, purchase.stripe_customer_id, ...held),
+    db.prepare(`UPDATE spp_bindings SET account_id = ? WHERE account_id = ? AND instance_id = ? AND ${alone}`)
+      .bind(toAccountId, from, instanceId, ...held),
+    db.prepare(`UPDATE service_handoffs SET account_id = ? WHERE handoff_hash = ? AND account_id = ? AND ${alone}`)
+      .bind(toAccountId, purchase.handoff_hash, from, ...held),
+    db.prepare(`UPDATE spp_mint_audit SET account_id = ? WHERE account_id = ? AND instance_id = ? AND ts >= ? AND ${alone}`)
+      .bind(toAccountId, from, instanceId, purchase.created_at, ...held),
+    db.prepare(`UPDATE subscription_start_requests SET account_id = ? WHERE subscription_ref = ? AND ${alone}`)
+      .bind(toAccountId, purchase.subscription_ref, ...held),
+    db.prepare(
+      `UPDATE guest_purchases SET account_id = ?, email_encrypted = move_email_encrypted,
+         email_hash = move_email_hash, moves = 1
+       WHERE id = ? AND ${alone}`
+    ).bind(toAccountId, purchase.id, ...held),
+  ]);
+}
+
+// True while the sign-in a backup purchase made still holds that backup and nothing else, nobody has
+// ever signed in to it, and nobody else has confirmed the corrected address. Then the address can be
+// changed where it is. Binds: the sign-in, the purchase, its journal, its customer, the address the
+// sign-in has and the one it would get.
+const GUEST_SIGN_IN_UNTOUCHED = `EXISTS (SELECT 1 FROM accounts a WHERE a.id = ?1 AND a.last_signin_at = a.created_at)
+  AND EXISTS (SELECT 1 FROM guest_purchases WHERE id = ?2 AND account_id = ?1 AND created_account = 1)
+  AND ${['sessions', 'passkey_credentials', 'sme_bindings', 'mcp_bridge_bindings', 'spl_bindings', 'spp_bindings',
+    'scout_applications', 'account_deletions', 'account_dispatch_tokens']
+    .map((table) => `NOT EXISTS (SELECT 1 FROM ${table} WHERE account_id = ?1)`).join('\n  AND ')}
+  AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE account_id = ?1 AND instance_id <> ?3)
+  AND NOT EXISTS (SELECT 1 FROM stripe_customers WHERE account_id = ?1 AND stripe_customer_id <> ?4)
+  AND NOT EXISTS (SELECT 1 FROM entitlements WHERE account_id = ?1 AND service <> 'spb_hosted'
+    AND status IN ('active', 'past_due'))
+  AND NOT EXISTS (SELECT 1 FROM guest_purchases WHERE account_id = ?1 AND id <> ?2 AND outcome <> 'refunded')
+  AND (SELECT COUNT(*) FROM account_emails WHERE account_id = ?1) = 1
+  AND EXISTS (SELECT 1 FROM account_emails WHERE account_id = ?1 AND address_lower_hash = ?5)
+  AND NOT EXISTS (SELECT 1 FROM account_emails WHERE address_lower_hash = ?6 AND verified_at IS NOT NULL)`;
+
+const untouchedBinds = (purchase) => [purchase.account_id, purchase.id, purchase.instance_id,
+  purchase.stripe_customer_id, purchase.email_hash, purchase.move_email_hash];
+
+export async function guestSignInUntouched(db, purchase) {
+  const row = await db.prepare(`SELECT (${GUEST_SIGN_IN_UNTOUCHED}) AS untouched`).bind(...untouchedBinds(purchase)).first();
+  return Boolean(row?.untouched);
+}
+
+// Puts the corrected address on a backup purchase without moving it. With `inPlace` the sign-in's own
+// address changes too, and everything that allows that is checked again here. False when it held off.
+export async function correctGuestEmail(db, purchase, { nowMs, inPlace }) {
+  const { id, account_id: accountId, move_email_hash: emailHash, subscription_ref: subscriptionRef } = purchase;
+  const allowed = inPlace ? GUEST_SIGN_IN_UNTOUCHED
+    : `EXISTS (SELECT 1 FROM account_emails WHERE account_id = ?1 AND address_lower_hash = ?6 AND verified_at IS NOT NULL)`;
+  const corrected = `EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND outcome = 'moving' AND moves = 1 AND email_hash = ?)`;
+  const results = await db.batch([
+    db.prepare(
+      `UPDATE guest_purchases SET email_encrypted = move_email_encrypted, email_hash = move_email_hash, moves = 1
+       WHERE id = ?2 AND outcome = 'moving' AND move_email_hash = ?6 AND moves = 0
+         AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1 AND phase IN ('requested', 'frozen', 'purging'))
+         AND NOT EXISTS (SELECT 1 FROM subscription_withdrawals WHERE subscription_ref = ?7)
+         AND NOT EXISTS (SELECT 1 FROM subscription_cancellations WHERE subscription_ref = ?7)
+         AND ${allowed}`
+    ).bind(...untouchedBinds(purchase), subscriptionRef),
+    ...(inPlace ? [
+      // An address someone added without confirming it gives way, as it does to a new sign-in.
+      db.prepare(`DELETE FROM account_emails WHERE address_lower_hash = ? AND verified_at IS NULL AND ${corrected}`)
+        .bind(emailHash, id, emailHash),
+      db.prepare(
+        `UPDATE account_emails SET address_encrypted = ?, address_lower_hash = ?, verified_at = ?
+         WHERE account_id = ? AND address_lower_hash = ? AND ${corrected}`
+      ).bind(purchase.move_email_encrypted, emailHash, nowMs, accountId, purchase.email_hash, id, emailHash),
+      // The confirmation went to the old address, so it goes again.
+      db.prepare(
+        `DELETE FROM renewal_notices WHERE account_id = ? AND kind = 'ack' AND service = 'spb_hosted'
+         AND content_key = ? AND ${corrected}`
+      ).bind(accountId, subscriptionRef, id, emailHash),
+    ] : []),
+  ]);
+  return results[0].meta.changes > 0;
+}
+
 // One sender for a returned payment's email. The caller clears the column if the send fails.
 export async function claimGuestRefundMail(db, { id, nowMs }) {
   const result = await db
@@ -2932,9 +3153,16 @@ export async function claimGuestRefundMail(db, { id, nowMs }) {
 }
 
 export async function removeGuestPurchaseRecords(db, purchase) {
-  await db.batch([
+  const paid = [
     db.prepare('DELETE FROM stripe_customers WHERE stripe_customer_id = ?').bind(purchase.stripe_customer_id),
     db.prepare('DELETE FROM subscription_start_requests WHERE subscription_ref = ?').bind(purchase.subscription_ref),
+  ];
+  if (purchase.service !== 'sme') {
+    await db.batch([...paid, ...unbindGuestPurchase(db, purchase)]);
+    return;
+  }
+  await db.batch([
+    ...paid,
     // A binding the sign-in already had before the purchase stays, and so does an older address.
     ...(purchase.created_binding
       ? [
@@ -2947,6 +3175,29 @@ export async function removeGuestPurchaseRecords(db, purchase) {
   ]);
 }
 
+// Takes off a binding only while it still carries the credential this purchase issued: a turn-on
+// made since has its own. A purchase that bound nothing takes nothing off.
+function unbindGuestPurchase(db, purchase) {
+  const { account_id: accountId, instance_id: instanceId } = purchase;
+  const table = SERVICE_BINDING_TABLES[purchase.service];
+  const mine = `EXISTS (SELECT 1 FROM guest_purchases p JOIN ${table} b ON b.token_hash = p.binding_token_hash
+    WHERE p.id = ? AND b.account_id = ? AND b.instance_id = ?)`;
+  const own = [purchase.id, accountId, instanceId];
+  return [
+    db.prepare(`DELETE FROM service_handoffs WHERE handoff_hash = ? AND account_id = ? AND service = ? AND ${mine}`)
+      .bind(purchase.handoff_hash, accountId, purchase.service, ...own),
+    purchase.service === 'spb'
+      ? db.prepare(`DELETE FROM spb_enrollments WHERE account_id = ? AND instance_id = ? AND ${mine}
+          AND EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND created_enrollment = 1)`)
+        .bind(accountId, instanceId, ...own, purchase.id)
+      : db.prepare(`DELETE FROM spp_mint_audit WHERE account_id = ? AND instance_id = ? AND ts >= ? AND ${mine}`)
+        .bind(accountId, instanceId, purchase.created_at, ...own),
+    db.prepare(`DELETE FROM ${table} WHERE account_id = ? AND instance_id = ? AND ${mine}`)
+      .bind(accountId, instanceId, ...own),
+    db.prepare('UPDATE guest_purchases SET binding_token_hash = NULL WHERE id = ?').bind(purchase.id),
+  ];
+}
+
 // A sign-in a purchase made, once the purchase has left it and nothing else ever reached it.
 export async function deleteUnusedAccount(db, accountId) {
   const used = [
@@ -2955,13 +3206,15 @@ export async function deleteUnusedAccount(db, accountId) {
   ].map((table) => `EXISTS (SELECT 1 FROM ${table} WHERE account_id = ?1)`);
   used.push(`EXISTS (SELECT 1 FROM entitlements WHERE account_id = ?1 AND status IN ('active', 'past_due'))`);
   used.push('EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1)');
+  // Another purchase can be on its way there.
+  used.push(`EXISTS (SELECT 1 FROM guest_purchases WHERE account_id = ?1 AND outcome IN ('attaching', 'attached', 'moving'))`);
   used.push('(SELECT COUNT(*) FROM account_emails WHERE account_id = ?1) > 1');
-  const row = await db.prepare(`SELECT ${used.join(' OR ')} AS used`).bind(accountId).first();
-  if (row?.used) return false;
-  await db.batch([
-    db.prepare('UPDATE accounts SET primary_email_id = NULL WHERE id = ?').bind(accountId),
-    db.prepare('DELETE FROM account_emails WHERE account_id = ?').bind(accountId),
-    db.prepare('DELETE FROM accounts WHERE id = ?').bind(accountId),
+  // Asked in the same step that deletes: a purchase can choose this sign-in at any moment.
+  const unused = `NOT (${used.join(' OR ')})`;
+  const results = await db.batch([
+    db.prepare(`UPDATE accounts SET primary_email_id = NULL WHERE id = ?1 AND ${unused}`).bind(accountId),
+    db.prepare(`DELETE FROM account_emails WHERE account_id = ?1 AND ${unused}`).bind(accountId),
+    db.prepare(`DELETE FROM accounts WHERE id = ?1 AND ${unused}`).bind(accountId),
   ]);
-  return true;
+  return results[2].meta.changes > 0;
 }

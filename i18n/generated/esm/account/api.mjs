@@ -2998,6 +2998,13 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.alreadyhave": {
+    resourceKey: "m6163636f756e742e7061792e616c726561647968617665",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.pay.alreadyhaveasignin": {
     resourceKey: "m6163636f756e742e7061792e616c726561647968617665617369676e696e",
     formatIntent: "text",
@@ -3063,8 +3070,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.emailcantchangehere": {
+    resourceKey: "m6163636f756e742e7061792e656d61696c63616e746368616e676568657265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.emailchanged": {
     resourceKey: "m6163636f756e742e7061792e656d61696c6368616e676564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.emailstillchanging": {
+    resourceKey: "m6163636f756e742e7061792e656d61696c7374696c6c6368616e67696e67",
     formatIntent: "text",
     arguments: [
     ],
@@ -3092,6 +3111,13 @@ const MESSAGES = {
     resourceKey: "m6163636f756e742e7061792e6966796f7573746172746564696e6162726f77736572",
     formatIntent: "text",
     arguments: [
+    ],
+  },
+  "account.pay.isstilloff": {
+    resourceKey: "m6163636f756e742e7061792e69737374696c6c6f6666",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
   "account.pay.nochargemadeturnitonanytime": {
@@ -3128,6 +3154,12 @@ const MESSAGES = {
   },
   "account.pay.signinfirst": {
     resourceKey: "m6163636f756e742e7061792e7369676e696e6669727374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.signinwiththeemailbackup": {
+    resourceKey: "m6163636f756e742e7061792e7369676e696e77697468746865656d61696c6261636b7570",
     formatIntent: "text",
     arguments: [
     ],
@@ -3172,6 +3204,12 @@ const MESSAGES = {
   },
   "account.pay.therightemail": {
     resourceKey: "m6163636f756e742e7061792e7468657269676874656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.useanemailbackup": {
+    resourceKey: "m6163636f756e742e7061792e757365616e656d61696c6261636b7570",
     formatIntent: "text",
     arguments: [
     ],
@@ -3257,6 +3295,12 @@ const MESSAGES = {
   },
   "account.pay.yousigninwiththatemail": {
     resourceKey: "m6163636f756e742e7061792e796f757369676e696e7769746874686174656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yousigninwiththatemailbackup": {
+    resourceKey: "m6163636f756e742e7061792e796f757369676e696e7769746874686174656d61696c6261636b7570",
     formatIntent: "text",
     arguments: [
     ],
@@ -4716,6 +4760,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.renewal.boughtbackupwithoutsigningin": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e626f756768746261636b7570776974686f75747369676e696e67696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.renewal.boughtonpurchasedate": {
     resourceKey: "m6163636f756e742e72656e6577616c2e626f756768746f6e707572636861736564617465",
     formatIntent: "text",
@@ -4844,6 +4894,18 @@ const MESSAGES = {
   },
   "account.renewal.paymentreturnedother": {
     resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e65646f74686572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.paymentreturnedspb": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e6564737062",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.paymentreturnedspp": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e7061796d656e7472657475726e6564737070",
     formatIntent: "text",
     arguments: [
     ],
