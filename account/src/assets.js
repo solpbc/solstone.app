@@ -494,12 +494,13 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
 /* an expander inside a card: native <details>, opens in place. Ink, a caret that turns and no
    underline, so it never reads as a link that leaves the page. */
 .fold > summary {
-  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
-  min-height: 44px; color: var(--ink); font-size: 0.9rem; font-weight: 600;
+  list-style: none; cursor: pointer; display: block; min-height: 44px; padding: 11px 18px 11px 0;
+  line-height: 1.5; color: var(--ink); font-size: 0.9rem; font-weight: 600;
 }
 .fold > summary::-webkit-details-marker { display: none; }
 .fold > summary::after {
-  content: ""; width: 7px; height: 7px; flex: none;
+  content: ""; display: inline-block; width: 7px; height: 7px;
+  margin: 0 -18px 0 10px; vertical-align: 2px; /* takes no width, so it never wraps alone */
   border-right: 1.75px solid var(--ink-soft); border-bottom: 1.75px solid var(--ink-soft);
   transform: translateY(-2px) rotate(45deg); transition: transform 120ms ease;
 }

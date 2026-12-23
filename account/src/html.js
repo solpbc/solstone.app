@@ -844,7 +844,7 @@ function smeCards(shared) {
   }) + turnOnCard(3, htmlText('account.enable.relaycantreadwhatpassesthrough'), [
     htmlText('account.services.solpbcseesanencryptedconnection'),
   ], {
-    label: htmlText('account.enable.howtherelayworksandwhatsolpbccansee'),
+    label: htmlText('account.services.whatsolpbccansee'),
     body: [`${htmlText('account.enable.yourjournalgetsanaddressandwhatwesee')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.`],
   });
 }

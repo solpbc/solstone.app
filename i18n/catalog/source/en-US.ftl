@@ -4090,4 +4090,3 @@ account.pay.stoppedwaiting = your journal has stopped waiting, so { $service } i
 account.pay.yourpaymentisbeingconfirmed = your payment is being confirmed
 account.pay.confirmingsolstoneme = { $slot-1 } is waiting for { $slot-2 }'s confirmation. you can go back to your journal now. solstone.me finishes turning on there once the payment is confirmed.
 account.pay.confirming = { $slot-1 } is waiting for { $slot-2 }'s confirmation. you can go back to your journal now. if it still shows { $service } as off once the payment is confirmed, turn it on again from there. you won't be asked to pay again.
-account.enable.howtherelayworksandwhatsolpbccansee = how the relay works, and what { $slot-1 } can see
