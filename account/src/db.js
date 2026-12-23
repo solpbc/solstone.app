@@ -2880,13 +2880,16 @@ export async function sweepGuestPurchaseRows(db, { unpaidBefore, anyBefore }) {
 // Moves what a purchase put on one sign-in to another, all at once.
 export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowMs }) {
   const from = purchase.move_from_account_id;
-  // Every write holds only while the claim this was computed for still stands, and while neither
-  // sign-in has begun closing since that was checked.
+  // Every write holds only while the claim this was computed for still stands, and while nothing
+  // checked before it has changed: no sign-in closing, no cancel or withdrawal on record.
   const claimed = `EXISTS (SELECT 1 FROM guest_purchases WHERE id = ? AND outcome = 'moving'
     AND move_email_hash = ? AND moves = 0)
     AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id IN (?, ?)
-      AND phase IN ('requested', 'frozen', 'purging'))`;
-  const claim = [purchase.id, purchase.move_email_hash, from, toAccountId];
+      AND phase IN ('requested', 'frozen', 'purging'))
+    AND NOT EXISTS (SELECT 1 FROM subscription_withdrawals WHERE subscription_ref = ?)
+    AND NOT EXISTS (SELECT 1 FROM subscription_cancellations WHERE subscription_ref = ?)`;
+  const claim = [purchase.id, purchase.move_email_hash, from, toAccountId,
+    purchase.subscription_ref, purchase.subscription_ref];
   await db.batch([
     db.prepare(`UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ? AND ${claimed}`)
       .bind(toAccountId, purchase.stripe_customer_id, ...claim),
@@ -2899,6 +2902,16 @@ export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowM
          consent_acked_at = excluded.consent_acked_at,
          consent_disclosure_version = excluded.consent_disclosure_version`
     ).bind(toAccountId, purchase.instance_id, nowMs, nowMs, purchase.consent_acked_at, purchase.consent_disclosure_version, ...claim),
+    // The journal's solstone.me address goes with it, so it keeps the one it has.
+    db.prepare(
+      `UPDATE mcp_bridge_bindings SET account_id = ? WHERE account_id = ? AND instance_id = ?
+       AND NOT EXISTS (SELECT 1 FROM mcp_bridge_bindings WHERE account_id = ? AND instance_id = ?) AND ${claimed}`
+    ).bind(toAccountId, from, purchase.instance_id, toAccountId, purchase.instance_id, ...claim),
+    // The target already had one for this journal: the one made since this purchase is not left behind.
+    db.prepare(
+      `DELETE FROM mcp_bridge_bindings WHERE account_id = ? AND instance_id = ? AND created_at >= ?
+       AND account_id <> ? AND ${claimed}`
+    ).bind(from, purchase.instance_id, purchase.created_at, toAccountId, ...claim),
     db.prepare(`UPDATE subscription_start_requests SET account_id = ? WHERE subscription_ref = ? AND ${claimed}`)
       .bind(toAccountId, purchase.subscription_ref, ...claim),
     db.prepare(
@@ -2922,10 +2935,14 @@ export async function removeGuestPurchaseRecords(db, purchase) {
   await db.batch([
     db.prepare('DELETE FROM stripe_customers WHERE stripe_customer_id = ?').bind(purchase.stripe_customer_id),
     db.prepare('DELETE FROM subscription_start_requests WHERE subscription_ref = ?').bind(purchase.subscription_ref),
-    // A binding the sign-in already had before the purchase stays.
+    // A binding the sign-in already had before the purchase stays, and so does an older address.
     ...(purchase.created_binding
-      ? [db.prepare('DELETE FROM sme_bindings WHERE account_id = ? AND instance_id = ?')
-        .bind(purchase.account_id, purchase.instance_id)]
+      ? [
+        db.prepare('DELETE FROM sme_bindings WHERE account_id = ? AND instance_id = ?')
+          .bind(purchase.account_id, purchase.instance_id),
+        db.prepare('DELETE FROM mcp_bridge_bindings WHERE account_id = ? AND instance_id = ? AND created_at >= ?')
+          .bind(purchase.account_id, purchase.instance_id, purchase.created_at),
+      ]
       : []),
   ]);
 }
@@ -2933,7 +2950,7 @@ export async function removeGuestPurchaseRecords(db, purchase) {
 // A sign-in a purchase made, once the purchase has left it and nothing else ever reached it.
 export async function deleteUnusedAccount(db, accountId) {
   const used = [
-    'sessions', 'passkey_credentials', 'stripe_customers', 'sme_bindings', 'spl_bindings', 'spb_bindings',
+    'sessions', 'passkey_credentials', 'stripe_customers', 'sme_bindings', 'mcp_bridge_bindings', 'spl_bindings', 'spb_bindings',
     'spp_bindings', 'scout_applications',
   ].map((table) => `EXISTS (SELECT 1 FROM ${table} WHERE account_id = ?1)`);
   used.push(`EXISTS (SELECT 1 FROM entitlements WHERE account_id = ?1 AND status IN ('active', 'past_due'))`);

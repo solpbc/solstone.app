@@ -626,16 +626,22 @@ async function carryOutMove(env, ctx, id, nowMs) {
   }
 
   const elsewhere = row.move_from_account_id !== row.account_id;
-  if (elsewhere) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
   const subscription = await getSubscription(env, row.subscription_ref);
-  await reconcileSubscription(env, row.account_id, subscription, nowMs, ctx);
-  await maybeSendSubscriptionAck(env, {
-    accountId: row.account_id,
-    tag: 'sme',
-    status: 'active',
-    sourceRef: row.subscription_ref,
-    subscription,
-  });
+  // The new sign-in is served before the old one stops, so the journal is never left with neither.
+  if (subscription?.status === 'canceled') {
+    // Only this subscription's service: the sign-in may have bought another since.
+    await lapseIfFrom(env, ctx, row.account_id, row.subscription_ref, nowMs);
+  } else {
+    await reconcileSubscription(env, row.account_id, subscription, nowMs, ctx);
+    await maybeSendSubscriptionAck(env, {
+      accountId: row.account_id,
+      tag: 'sme',
+      status: 'active',
+      sourceRef: row.subscription_ref,
+      subscription,
+    });
+  }
+  if (elsewhere) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
   if (elsewhere && row.created_account) await deleteUnusedAccount(env.DB, row.move_from_account_id);
   await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'moving' });
   return '';
@@ -664,7 +670,8 @@ export async function sweepGuestPurchases(env, { ctx, nowMs = Date.now() } = {})
     await alertSupport(env, 'a purchase without signing in needs a person', [
       'Each line is the state, the subscription and the customer. Their records are being deleted now.',
       'refunding: refund it in full and cancel it in Stripe, even if its customer is on a sign-in.',
-      'attaching or moving: look for the customer in account-portal D1 stripe_customers. If it is on no sign-in, refund and cancel it.',
+      'attaching: look for the customer in account-portal D1 stripe_customers. If it is on no sign-in, refund and cancel it.',
+      'moving: an email correction that never finished. The playbook for this alert says what to check.',
       '',
       ...stuck.map((row) => `${row.outcome} ${row.subscription_ref} ${row.stripe_customer_id}`),
     ]);

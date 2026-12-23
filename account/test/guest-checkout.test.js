@@ -740,6 +740,32 @@ describe('buying solstone.me without signing in', () => {
       expect(mailTo(s, RIGHT).filter((message) => message.text.includes('without signing in'))).toHaveLength(1);
     });
 
+    it('keeps the journal its solstone.me address', async () => {
+      const s = await scene();
+      installFakeSolstoneMeZone();
+      const { cookie } = await buy(s, { email: 'wrnog@example.com' });
+      const before = (await (await mint(s)).json()).hostname;
+      expect(before).toMatch(/\.solstone\.me$/);
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect((await (await mint(s)).json()).hostname).toBe(before);
+      expect(await rows('SELECT account_id FROM mcp_bridge_bindings'))
+        .toEqual([{ account_id: await accountFor(s, RIGHT) }]);
+      expect(await rowCount('accounts')).toBe(1);
+    });
+
+    it('takes the address off a sign-in it leaves by refunding', async () => {
+      const s = await scene();
+      installFakeSolstoneMeZone();
+      const account = await seedAccount({ email: RIGHT, testEnv: s.env });
+      await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      expect((await mint(s)).status).toBe(200);
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect((await purchase(id)).outcome).toBe('refunded');
+      expect(await rowCount('mcp_bridge_bindings')).toBe(0);
+      expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
+    });
+
     it('finishes a correction to another confirmed address of the same sign-in', async () => {
       const s = await scene();
       const account = await seedAccount({ email: 'wrnog@example.com', testEnv: s.env });
