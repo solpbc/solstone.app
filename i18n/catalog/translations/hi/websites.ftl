@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = घुमाया है
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = दो डिकोडर से स्कैन की पुष्टि हुई है। इसमें { $slot-1 }{ $slot-2 }{ $slot-3 } का पता है। प्रिंट में कम से कम करीब 2{ $slot-4 }cm / 0.8{ $slot-5 }in रखें। कोड के चारों ओर की खाली जगह बनाए रखें। ‘रंग बदलना या काटना मना है{ $slot-6 }। क्रीम रंग वाला मानक रूप क्रीम या तटस्थ पृष्ठभूमियों के लिए है। एक अतिरिक्त सफ़ेद रूप सिर्फ़ शुद्ध सफ़ेद पृष्ठभूमि के लिए है।
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = दो डिकोडर से स्कैन की पुष्टि हुई है। इसमें { $slot-1 }{ $slot-2 }{ $slot-3 } का पता है। प्रिंट में कम से कम करीब 2{ $slot-4 }cm / 0.8{ $slot-5 }in रखें। कोड के चारों ओर की खाली जगह बनाए रखें। रंग बदलना या काटना मना है। क्रीम रंग वाला मानक रूप क्रीम या तटस्थ पृष्ठभूमियों के लिए है। एक अतिरिक्त सफ़ेद रूप सिर्फ़ शुद्ध सफ़ेद पृष्ठभूमि के लिए है।
 
 site.brand.secondaryonlyforpurewhitesurfaces = अतिरिक्त रूप, सिर्फ़ शुद्ध सफ़ेद पृष्ठभूमि के लिए
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = लोगो { $slot-1 }{ $slot-2
 
 site.brand.thelogofullcoloronlight = लोगो, पूरे रंग में { $slot-1 } हल्की पृष्ठभूमि पर
 
-site.brand.thelogosbeams = ‘लोगो{ $slot-1 } की किरणें
+site.brand.thelogosbeams.v2 = लोगो की किरणें
 
 site.brand.theseassetsarefreetousefor = यह सामग्री मुफ़्त है। इसे प्रेस में, { $slot-1 } के बारे में लिखने के लिए, इंटीग्रेशन में या यह दिखाने के लिए इस्तेमाल करें कि कोई प्रोजेक्ट { $slot-2 } के साथ काम करता है। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है। जो चाहिए ले लें।
 
 site.brand.thesolstonelogoisonerecipeon = हर पृष्ठभूमि पर { $slot-1 } के लोगो की बनावट एक ही है। { $slot-2 }#E8913A{ $slot-3 } रंग की रिंग और { $slot-4 }#FFCC33{ $slot-5 } रंग की किरणें। लोगो एक ग्राफ़िक है, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम (WCAG SC 1.4.3) लागू नहीं होता और क्रीम व सफ़ेद पर sol का नारंगी रंग इस्तेमाल होता है। नारंगी { $slot-6 }टेक्स्ट{ $slot-7 } के नियम अलग हैं। हल्की पृष्ठभूमि पर रंग आकार के हिसाब से चुनें। लिंक समेत सामान्य आकार के नारंगी टेक्स्ट के लिए { $slot-8 }#A15F17{ $slot-9 } इस्तेमाल करें। यह सफ़ेद, पेज के क्रीम और टाइल के क्रीम रंग पर 4.5:1 का मानक पूरा करता है। फ़ोकस रिंग और बड़े टेक्स्ट के लिए { $slot-10 }#B06A1A{ $slot-11 } इस्तेमाल कर सकते हैं, जो 3:1 का मानक पूरा करता है। गहरी पृष्ठभूमि पर नियम उलट जाता है। वहाँ sol का नारंगी { $slot-12 }#E8913A{ $slot-13 } 7.08:1 के साथ 4.5:1 का मानक पूरा करता है।
 
-site.brand.thesolstonelogoisthesunitself = { $slot-1 } का लोगो सूरज ही है। खुली रिंग के चारों ओर दस किरणें हैं और रिंग के अंदर कुछ नहीं है। { $slot-2 }कंपनी के वर्डमार्क{ $slot-3 } में वही किरणें और रिंग हैं। उसमें "pbc" के लिए रिंग चौड़ी की गई है। ‘{ $slot-4 }{ $slot-5 } की रिंग जानबूझकर खुली है। उसके पीछे बॉक्स या प्लेट की ज़रूरत नहीं है।
+site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } का लोगो सूरज ही है। खुली रिंग के चारों ओर दस किरणें हैं और रिंग के अंदर कुछ नहीं है। { $slot-2 }कंपनी के वर्डमार्क{ $slot-3 } में वही किरणें और रिंग हैं। उसमें "pbc" के लिए रिंग चौड़ी की गई है। { $slot-4 } की रिंग जानबूझकर खुली है। उसके पीछे बॉक्स या प्लेट की ज़रूरत नहीं है।
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } का लोगो, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और शब्द। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं है। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } का लोगो, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और शब्द। प्रेस में, { $slot-2 } के बारे में लिखने के लिए या यह दिखाने के लिए कि आपका प्रोजेक्ट इसके साथ काम करता है, जो चाहिए ले लें। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है।
 
-site.brand.thesolstonelogosringagraphic = ‘{ $slot-1 } लोगो{ $slot-2 } की रिंग (एक ग्राफ़िक, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम लागू नहीं होता)। सिर्फ़ सजावट के लिए।
+site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } लोगो की रिंग (एक ग्राफ़िक, टेक्स्ट नहीं, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम लागू नहीं होता)। सिर्फ़ सजावट के लिए।
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } का लोगो Comfortaa Bold में लिखे { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर है। यह ब्रांड प्रणाली का पहला संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर पृष्ठभूमि पर पूरे रंग इस्तेमाल करें। यह लोगो एक लोगोटाइप है, इसलिए ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की पृष्ठभूमि पर चलता है। गहरे कपड़ों पर सफ़ेद रूप इस्तेमाल करें। किरणें और URL साथ रखें { $slot-6 } ‘काटें नहीं{ $slot-7 }।
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } का लोगो Comfortaa Bold में लिखे { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर है। यह ब्रांड प्रणाली का पहला संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर पृष्ठभूमि पर फ़ुल-कलर रूप इस्तेमाल करें। यह लोगो एक लोगोटाइप है, इसलिए ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की पृष्ठभूमि पर चलता है। गहरे कपड़ों पर सफ़ेद रूप इस्तेमाल करें। किरणें और URL साथ रखें { $slot-6 } काटें नहीं।
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } के रंग। { $slot-2 } के वर्डमार्क में वही सुनहरा और नारंगी इस्तेमाल होता है।
 
@@ -1184,7 +1184,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = जवाब न �
 
 site.custodybrowser.written = लिख दिया गया
 
-site.custodybrowser.yourjournalreportsoneveryfileit = आपका जर्नल हर फ़ाइल की स्थिति बताता है। जगह का डेटा पहले से था। स्क्रीन की फ़ाइल मिली, पर ‘लिखी नहीं गई{ $slot-1 }।
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = आपका जर्नल हर फ़ाइल की स्थिति बताता है। जगह का डेटा पहले से था। स्क्रीन की फ़ाइल मिली, पर लिखी नहीं गई।
 
 site.daygroundplayground.afternoon = दोपहर बाद
 
@@ -1664,7 +1664,7 @@ site.features.aconnectedagentcansuggestacorrection = कुछ गलत हो 
 
 site.features.adayontheroadplaceby = सफ़र का एक दिन, एक-एक जगह के हिसाब से।
 
-site.features.adaysplacesonthejournal = ‘एक दिन{ $slot-1 } की जगहें ‘जर्नल{ $slot-2 } के नक्शे पर
+site.features.adaysplacesonthejournal.v2 = एक दिन की जगहें जर्नल के नक्शे पर
 
 site.features.adirectorylistingofonedayin = डेमो जर्नल में एक दिन की डायरेक्टरी सूची
 
@@ -1708,13 +1708,13 @@ site.features.alwaysencryptedintransitwhatadevice = भेजते समय �
 
 site.features.amapofyourdaysthatnever = आपके दिनों का नक्शा, जो किसी नक्शा सेवा से कुछ नहीं माँगता{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = ‘मीटिंग{ $slot-1 } का सार, सुधार के बाद फिर लिखा गया और { $slot-2 }आपने सुधारा{ $slot-3 } का निशान लगा
+site.features.ameetingssummaryrewrittenaftera.v2 = मीटिंग का सार, सुधार के बाद फिर लिखा गया और { $slot-1 }आपने सुधारा{ $slot-2 } का निशान लगा
 
 site.features.ameetingtranscripteachlinewithwho = मीटिंग की बातचीत का टेक्स्ट, हर पंक्ति के साथ वक्ता का नाम
 
 site.features.amisheardnamecanstillfindthe = नाम सुनने में गलती हो तो भी व्यक्ति मिल सकता है{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = जर्नल में ‘एजेंट{ $slot-1 } की यादें, हर याद के साथ उसे मिटाने का बटन
+site.features.anagentsmemoriesinthejournal.v2 = जर्नल में एजेंट की यादें, हर याद के साथ उसे मिटाने का बटन
 
 site.features.androidwatchwhere = android घड़ी
 
@@ -1728,7 +1728,7 @@ site.features.annespageinthedemojournal = डेमो जर्नल में
 
 site.features.anydevice = कोई भी डिवाइस
 
-site.features.apersonspageinthejournal = जर्नल में ‘व्यक्ति{ $slot-1 } का पेज, उनके लिए चुनी गई फ़ोटो के साथ
+site.features.apersonspageinthejournal.v2 = जर्नल में व्यक्ति का पेज, उनके लिए चुनी गई फ़ोटो के साथ
 
 site.features.apictureattheminuteitwas = एक तस्वीर, ठीक उसी मिनट पर जब वह ली गई थी।
 
@@ -1918,15 +1918,15 @@ site.features.seehoweachsolstoneappdoesthese = देखें कि हर ड
 
 site.features.seeitinajournalacall = जर्नल में देखें: एक कॉल, जिसकी हर पंक्ति के साथ वक्ता का नाम है
 
-site.features.seeitinajournaladay = जर्नल में देखें: ‘एक दिन{ $slot-1 } की जगहें ‘जर्नल{ $slot-2 } के नक्शे पर
+site.features.seeitinajournaladay.v2 = जर्नल में देखें: एक दिन की जगहें जर्नल के नक्शे पर
 
 site.features.seeitinajournalameeting = जर्नल में देखें: मीटिंग की बातचीत का टेक्स्ट, हर पंक्ति के साथ वक्ता का नाम
 
-site.features.seeitinajournalameetingx4ba371bb = जर्नल में देखें: ‘मीटिंग{ $slot-1 } का सार, सुधार के बाद फिर लिखा गया और { $slot-2 }आपने सुधारा{ $slot-3 } का निशान लगा
+site.features.seeitinajournalameetingx4ba371bb.v2 = जर्नल में देखें: मीटिंग का सार, सुधार के बाद फिर लिखा गया और { $slot-1 }आपने सुधारा{ $slot-2 } का निशान लगा
 
-site.features.seeitinajournalanagent = जर्नल में देखें: ‘एजेंट{ $slot-1 } की यादें, हर याद के साथ उसे मिटाने का बटन
+site.features.seeitinajournalanagent.v2 = जर्नल में देखें: एजेंट की यादें, हर याद के साथ उसे मिटाने का बटन
 
-site.features.seeitinajournalaperson = जर्नल में देखें: ‘व्यक्ति{ $slot-1 } का पेज, उनके लिए चुनी गई फ़ोटो के साथ
+site.features.seeitinajournalaperson.v2 = जर्नल में देखें: व्यक्ति का पेज, उनके लिए चुनी गई फ़ोटो के साथ
 
 site.features.seeitinajournalapicture = जर्नल में देखें: एक तस्वीर, उसके कैप्शन के साथ
 
@@ -1940,25 +1940,25 @@ site.features.seeitinajournalquotessaid = जर्नल में देखे
 
 site.features.seeitinajournalsearchresults = जर्नल में देखें: डेमो जर्नल में Romeo की खोज के नतीजे
 
-site.features.seeitinajournalthejournal = जर्नल में देखें: ‘जर्नल{ $slot-1 } का इंपोर्ट पेज
+site.features.seeitinajournalthejournal.v2 = जर्नल में देखें: जर्नल का इंपोर्ट पेज
 
-site.features.seeitinajournalthejournalx1233b6ba = जर्नल में देखें: ‘जर्नल{ $slot-1 } का नेटवर्क पेज
+site.features.seeitinajournalthejournalx1233b6ba.v2 = जर्नल में देखें: जर्नल का नेटवर्क पेज
 
-site.features.seeitinajournalthejournalx7e394e7e = जर्नल में देखें: ‘जर्नल{ $slot-1 } का बैकअप पेज
+site.features.seeitinajournalthejournalx7e394e7e.v2 = जर्नल में देखें: जर्नल का बैकअप पेज
 
-site.features.seeitinajournalthejournalx897fd444 = जर्नल में देखें: ‘जर्नल{ $slot-1 } का एक्सपोर्ट कंट्रोल
+site.features.seeitinajournalthejournalx897fd444.v2 = जर्नल में देखें: जर्नल का एक्सपोर्ट कंट्रोल
 
-site.features.seeitinajournalthejournalxcef07bc4 = जर्नल में देखें: ‘जर्नल{ $slot-1 } का निशान, दो आइकन और crablike व cosmos शब्द
+site.features.seeitinajournalthejournalxcef07bc4.v2 = जर्नल में देखें: जर्नल का निशान, दो आइकन और crablike व cosmos शब्द
 
-site.features.seeitinajournalthejournalxd037b82f = जर्नल में देखें: ‘जर्नल{ $slot-1 } में सामग्री रखने की सेटिंग
+site.features.seeitinajournalthejournalxd037b82f.v2 = जर्नल में देखें: जर्नल में सामग्री रखने की सेटिंग
 
-site.features.seeitinajournalthejournalxed61775e = जर्नल में देखें: ‘जर्नल{ $slot-1 } का विश्लेषण पेज, जहाँ लोकल चालू है
+site.features.seeitinajournalthejournalxed61775e.v2 = जर्नल में देखें: जर्नल का विश्लेषण पेज, जहाँ लोकल चालू है
 
 site.features.seeitinajournaltheleave = जर्नल में देखें: "दूसरी आवाज़ें शामिल न करें" सेटिंग
 
 site.features.seeitinajournaltheways = जर्नल में देखें: एजेंट जर्नल तक किन रास्तों से पहुँचता है
 
-site.features.seeitinajournalyourjournal = जर्नल में देखें: { $slot-2 } वॉल्ट से आए नोटों का आपके ‘जर्नल{ $slot-1 } में ब्यौरा
+site.features.seeitinajournalyourjournal.v2 = जर्नल में देखें: { $slot-1 } वॉल्ट से आए नोटों का आपके जर्नल में ब्यौरा
 
 site.features.show = दिखाएँ
 
@@ -1994,7 +1994,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "यह सही नह
 
 site.features.theaudiowhatyourjournalrecognizedin = ऑडियो, उसमें आपके जर्नल ने जो पहचाना, जर्नल का सार और आपके सुधार, सब अलग रखे जाते हैं।
 
-site.features.thedemojournals2025asa = डेमो ‘जर्नल{ $slot-1 } का 2025, दिनों की ग्रिड में। हर दिन का रंग उसमें रखी गतिविधियों की संख्या बताता है।
+site.features.thedemojournals2025asa.v2 = डेमो जर्नल का 2025, दिनों की ग्रिड में। हर दिन का रंग उसमें रखी गतिविधियों की संख्या बताता है।
 
 site.features.thedemojournalsuniquemark = डेमो जर्नल का अपना अलग निशान।
 
@@ -2002,29 +2002,29 @@ site.features.thedemoyeareachdaycoloredby = डेमो का साल, ह�
 
 site.features.thefulllist = पूरी सूची
 
-site.features.thejournalsbackuppage = ‘जर्नल{ $slot-1 } का बैकअप पेज
+site.features.thejournalsbackuppage.v2 = जर्नल का बैकअप पेज
 
-site.features.thejournalsexportcontrol = ‘जर्नल{ $slot-1 } का एक्सपोर्ट कंट्रोल
+site.features.thejournalsexportcontrol.v2 = जर्नल का एक्सपोर्ट कंट्रोल
 
-site.features.thejournalsimportpage = ‘जर्नल{ $slot-1 } का इंपोर्ट पेज
+site.features.thejournalsimportpage.v2 = जर्नल का इंपोर्ट पेज
 
 site.features.thejournalsmarkalwaysconfirmit = जर्नल का निशान: हमेशा पुष्टि करें कि यह आपका जर्नल है
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = जर्नल का निशान: हमेशा पुष्टि करें कि यह आपका जर्नल है{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = ‘जर्नल{ $slot-1 } का निशान, दो आइकन और crablike व cosmos शब्द
+site.features.thejournalsmarktwoiconsand.v2 = जर्नल का निशान, दो आइकन और crablike व cosmos शब्द
 
-site.features.thejournalsnetworkpage = ‘जर्नल{ $slot-1 } का नेटवर्क पेज
+site.features.thejournalsnetworkpage.v2 = जर्नल का नेटवर्क पेज
 
-site.features.thejournalsnetworkpageyourown = ‘जर्नल{ $slot-1 } का नेटवर्क पेज: आपका अपना नेटवर्क या निजी नेटवर्क
+site.features.thejournalsnetworkpageyourown.v2 = जर्नल का नेटवर्क पेज: आपका अपना नेटवर्क या निजी नेटवर्क
 
-site.features.thejournalsretentionsettings = ‘जर्नल{ $slot-1 } में सामग्री रखने की सेटिंग
+site.features.thejournalsretentionsettings.v2 = जर्नल में सामग्री रखने की सेटिंग
 
-site.features.thejournalssummaryofwednesday22 = डेमो ‘जर्नल{ $slot-1 } में बुधवार 22 अक्टूबर का सार और उसके नीचे ‘शाम{ $slot-2 } की गतिविधियाँ
+site.features.thejournalssummaryofwednesday22.v2 = डेमो जर्नल में बुधवार 22 अक्टूबर का सार और उसके नीचे शाम की गतिविधियाँ
 
-site.features.thejournalsthinkingpagelocalactive = ‘जर्नल{ $slot-1 } का विश्लेषण पेज: लोकल चालू है। गोपनीय प्रोसेसिंग और आपका अपना मॉडल बंद हैं।
+site.features.thejournalsthinkingpagelocalactive.v2 = जर्नल का विश्लेषण पेज: लोकल चालू है। गोपनीय प्रोसेसिंग और आपका अपना मॉडल बंद हैं।
 
-site.features.thejournalsthinkingpagewithlocal = ‘जर्नल{ $slot-1 } का विश्लेषण पेज, जहाँ लोकल चालू है
+site.features.thejournalsthinkingpagewithlocal.v2 = जर्नल का विश्लेषण पेज, जहाँ लोकल चालू है
 
 site.features.theleaveoutothervoicessetting = "दूसरी आवाज़ें शामिल न करें" सेटिंग
 
@@ -2046,7 +2046,7 @@ site.features.thesolstoneextensiontakesintextnot = { $slot-1 } एक्सट�
 
 site.features.thesourcesyouaddtoyourjournal = आप अपने जर्नल में जो डेटा स्रोत जोड़ें, उनकी सामग्री ज्यों की त्यों रखी जाती है। बनाए गए सार हमेशा अलग रहते हैं।
 
-site.features.thethatsnotrightmenuon = मीटिंग पर { $slot-1 }‘यह सही नहीं है{ $slot-2 }{ $slot-3 } मेनू, उसके तीन विकल्पों के साथ
+site.features.thethatsnotrightmenuon.v2 = मीटिंग पर { $slot-1 }यह सही नहीं है{ $slot-2 } मेनू, उसके तीन विकल्पों के साथ
 
 site.features.thethreeplacesthinkingcanrunwith = विश्लेषण की तीन जगहें, जिनमें लोकल चालू है। मॉडल के अनुरोध आपके जर्नल वाले कंप्यूटर पर ही रहते हैं।
 
@@ -2144,7 +2144,7 @@ site.features.yourjournalisjustafolderyou = आपका जर्नल बस 
 
 site.features.yourjournalisjustafolderyouxd4cfecad = आपका जर्नल बस एक फ़ोल्डर है, जो आपके पास है{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = { $slot-2 } वॉल्ट से आए नोटों का आपके ‘जर्नल{ $slot-1 } में ब्यौरा
+site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 } वॉल्ट से आए नोटों का आपके जर्नल में ब्यौरा
 
 site.features.yourownnetworkbydefaultprivatenetwork = डिफ़ॉल्ट रूप से आपका अपना नेटवर्क। कहीं से भी पहुँच चाहिए तो निजी नेटवर्क।
 
@@ -2526,7 +2526,7 @@ site.featuresevidence.acallwitheachlineattributedto = एक कॉल, जि�
 
 site.featuresevidence.acallwithhisbrothertwovoices = उनके भाई के साथ कॉल। दो आवाज़ें, हर पंक्ति के साथ उसकी आवाज़ का नाम।
 
-site.featuresevidence.ameetingsaccountintheowner = ‘मीटिंग{ $slot-1 } का ब्यौरा ‘जर्नल के मालिक{ $slot-2 } के अपने शब्दों में, { $slot-3 }आपने सुधारा{ $slot-4 } के निशान के साथ
+site.featuresevidence.ameetingsaccountintheowner.v2 = मीटिंग का ब्यौरा जर्नल के मालिक के अपने शब्दों में, { $slot-1 }आपने सुधारा{ $slot-2 } के निशान के साथ
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = मीटिंग की बातचीत का टेक्स्ट, हर पंक्ति के साथ वक्ता का नाम
 
@@ -2564,7 +2564,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }उद्
 
 site.featuresevidence.seeitinajournal = जर्नल में देखें
 
-site.featuresevidence.thejournalssummaryofameeting = ‘जर्नल{ $slot-1 } में मीटिंग का सार
+site.featuresevidence.thejournalssummaryofameeting.v2 = जर्नल में मीटिंग का सार
 
 site.featuresevidence.thejournalssummaryoftheafternoon = दोपहर की मीटिंग का जर्नल का सार। वह मूल शब्दों के बगल में रहता है और कभी उनकी जगह नहीं लेता।
 
@@ -2788,7 +2788,7 @@ site.index.solstoneonanandroidphone = { $slot-2 } फ़ोन पर { $slot-1 
 
 site.index.solstoneonanapplewatch = { $slot-2 } पर { $slot-1 }: 2m, जारी है, और रोकने का बटन
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-2 } पर { $slot-1 }: दोपहर का अभिवादन, ऑडियो चालू, जगह, स्क्रीन, कैलेंडर, { $slot-3 }, स्क्रीनशॉट और { $slot-4 } शुरुआती सेटअप के लिए तैयार, और नीचे ‘जर्नल{ $slot-5 } का निशान
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 } पर { $slot-1 }: दोपहर का अभिवादन, ऑडियो चालू, जगह, स्क्रीन, कैलेंडर, { $slot-3 }, स्क्रीनशॉट और { $slot-4 } शुरुआती सेटअप के लिए तैयार, और नीचे जर्नल का निशान
 
 site.index.solstonethejournalyouve = { $slot-1 } · जिस जर्नल की हमेशा चाह थी, वह आपके लिए सँजोया जाता है
 
@@ -2806,7 +2806,7 @@ site.index.thesolstonemenuona = Mac पर { $slot-1 } का मेनू: क�
 
 site.index.thewholeansweraasitcameback = पूरा जवाब, जैसा मिला
 
-site.index.weaskedclaudecodethisonceand = हमने { $slot-1 } से यह एक बार पूछा और उसने डेमो जर्नल से काम किया। जवाब जैसे मिला वैसे ही दिखाया है। उसने जो पूछा, उसका ‘जर्नल{ $slot-2 } का अपना रिकॉर्ड भी दर्ज है।
+site.index.weaskedclaudecodethisonceand.v2 = हमने { $slot-1 } से यह एक बार पूछा और उसने डेमो जर्नल से काम किया। जवाब जैसे मिला वैसे ही दिखाया है। उसने जो पूछा था, उसका रिकॉर्ड जर्नल ने खुद भी रखा है।
 
 site.index.whatgoesin = क्या जाता है
 

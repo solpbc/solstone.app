@@ -9,6 +9,8 @@ import {
   resetDb,
   responseSnapshot,
   rowCount,
+  seedAccount,
+  seedAccountEmail,
   seedOtp,
   verifyRequest,
 } from './helpers.js';
@@ -49,6 +51,38 @@ describe('/signin/verify', () => {
       makeTestEnv()
     );
     expect(response.status).toBe(404);
+  });
+
+  it('does not sign an owner into a sign-in that only added their address', async () => {
+    const other = await seedAccount({ email: 'someone-else@example.com' });
+    await seedAccountEmail({ accountId: other.accountId, address: 'owner@example.com' });
+    const { code, emailLowerHash } = await seedOtp({ email: 'owner@example.com' });
+
+    const response = await worker.fetch(verifyRequest({ email: 'owner@example.com', code }), makeTestEnv());
+    expect(response.status).toBe(303);
+
+    const sessions = await workerEnv.DB.prepare('SELECT account_id FROM sessions').all();
+    expect(sessions.results).toHaveLength(1);
+    expect(sessions.results[0].account_id).not.toBe(other.accountId);
+    const rows = await workerEnv.DB.prepare('SELECT account_id, verified_at FROM account_emails WHERE address_lower_hash = ?')
+      .bind(emailLowerHash)
+      .all();
+    expect(rows.results).toHaveLength(1);
+    expect(rows.results[0].account_id).toBe(sessions.results[0].account_id);
+    expect(rows.results[0].verified_at).not.toBeNull();
+  });
+
+  it('signs an owner into their own sign-in by an address they confirmed', async () => {
+    const own = await seedAccount({ email: 'primary@example.com' });
+    await seedAccountEmail({ accountId: own.accountId, address: 'second@example.com', verifiedAt: Date.now() });
+    const { code } = await seedOtp({ email: 'second@example.com' });
+
+    const response = await worker.fetch(verifyRequest({ email: 'second@example.com', code }), makeTestEnv());
+    expect(response.status).toBe(303);
+
+    const sessions = await workerEnv.DB.prepare('SELECT account_id FROM sessions').all();
+    expect(sessions.results.map((row) => row.account_id)).toEqual([own.accountId]);
+    expect(await rowCount('accounts')).toBe(1);
   });
 
   it('rejects a missing csrf token before account or session writes', async () => {

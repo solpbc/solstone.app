@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = ruotato
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = verificato alla scansione con due decodificatori, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. minimo ~2{ $slot-4 }cm / 0.8{ $slot-5 }in in stampa; tieni la zona di quiete; non ricolorare o ritagliare. il canonico in crema è per superfici in crema o neutre; c{ $slot-6 }è un secondario bianco per le superfici di bianco puro.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = verificato alla scansione con due decodificatori, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. minimo ~2{ $slot-4 }cm / 0.8{ $slot-5 }in in stampa; tieni la zona di quiete; non ricolorare o ritagliare. il canonico in crema è per superfici in crema o neutre; c'è un secondario bianco per le superfici di bianco puro.
 
 site.brand.secondaryonlyforpurewhitesurfaces = secondario — solo per superfici di bianco puro
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = il logo accanto a { $slot-1 }{ $s
 
 site.brand.thelogofullcoloronlight = il logo, a colori { $slot-1 } su chiaro
 
-site.brand.thelogosbeams = i raggi del logo{ $slot-1 }
+site.brand.thelogosbeams.v2 = i raggi del logo
 
 site.brand.theseassetsarefreetousefor = queste risorse sono a uso libero: per la stampa, per scrivere di { $slot-1 }, per le integrazioni e per mostrare che un progetto funziona con { $slot-2 }. niente account, niente modulo, niente email di permesso. prendi ciò che ti serve.
 
 site.brand.thesolstonelogoisonerecipeon = il logo { $slot-1 } è una sola ricetta su ogni superficie: un anello { $slot-2 }#E8913A{ $slot-3 } con raggi { $slot-4 }#FFCC33{ $slot-5 }. il logo è una grafica, non testo, quindi la regola di contrasto del testo (WCAG SC 1.4.3) non lo raggiunge e sol orange regge su crema e bianco. il { $slot-6 }testo{ $slot-7 } arancione è diverso, e su chiaro si divide per dimensione. il testo arancione di dimensione normale, link inclusi, usa { $slot-8 }#A15F17{ $slot-9 }, che supera 4.5:1 su bianco, su crema di superficie e su tile crema. gli anelli di focus e il testo grande possono usare l'inchiostro arancione { $slot-10 }#B06A1A{ $slot-11 }, che supera 3:1. su scuro la regola si inverte e sol orange { $slot-12 }#E8913A{ $slot-13 } è quello che supera 4.5:1, a 7.08:1.
 
-site.brand.thesolstonelogoisthesunitself = il logo { $slot-1 } è il sole stesso: dieci raggi intorno a un anello aperto, senza niente collocato al suo interno. il { $slot-2 }logotipo dell'azienda{ $slot-3 } è composto dagli stessi raggi e dallo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello{ $slot-5 } di { $slot-4 } resta aperto di proposito: non gli serve una scatola o una piastra dietro.
+site.brand.thesolstonelogoisthesunitself.v2 = il logo { $slot-1 } è il sole stesso: dieci raggi intorno a un anello aperto, senza niente collocato al suo interno. il { $slot-2 }logotipo dell'azienda{ $slot-3 } è composto dagli stessi raggi e dallo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello di { $slot-4 } resta aperto di proposito: non gli serve una scatola o una piastra dietro.
 
 site.brand.thesolstonelogolockupsappiconcolors = il logo { $slot-1 }, i lockup, l'icona dell'app, i colori e le parole. a uso libero, niente account o email di permesso. questa pagina non carica niente dal server di qualcun altro.
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = il logo { $slot-1 }, i lockup, l'icona dell'app, i colori e le parole. prendi ciò che ti serve: per la stampa, per scrivere di { $slot-2 }, per mostrare che il tuo progetto funziona con esso. niente account, niente modulo, niente email di permesso.
 
-site.brand.thesolstonelogosringagraphic = l'anello del logo{ $slot-2 } di { $slot-1 } (una grafica, non testo, quindi fuori dalla regola di contrasto del testo); solo decorazione
+site.brand.thesolstonelogosringagraphic.v2 = l'anello del logo di { $slot-1 } (una grafica, non testo, quindi fuori dalla regola di contrasto del testo); solo decorazione
 
-site.brand.thesolstonelogostackedoversolstoneapp = il logo { $slot-1 } impilato sopra { $slot-2 }{ $slot-3 }{ $slot-4 }, composto in Comfortaa Bold — il primo lockup del sistema, per abbigliamento, adesivi e stampa. usa a colori su ogni superficie — il logo è un logotipo, quindi l'arancione del brand regge su crema { $slot-5 } chiaro — e bianco sui capi scuri. tieni insieme i raggi e l{ $slot-7 }URL { $slot-6 } non ritagliare.
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = il logo { $slot-1 } impilato sopra { $slot-2 }{ $slot-3 }{ $slot-4 }, composto in Comfortaa Bold — il primo lockup del sistema, per abbigliamento, adesivi e stampa. usa la versione a colori su ogni superficie — il logo è un logotipo, quindi l'arancione del brand regge su crema { $slot-5 } chiaro — e quella bianca sui capi scuri. tieni insieme i raggi e l'URL { $slot-6 } non ritagliare.
 
 site.brand.thesolstonepalettethesolpbcwordmark = la palette di { $slot-1 }. il logotipo di { $slot-2 } usa lo stesso oro e lo stesso arancione.
 
@@ -1184,7 +1184,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = senza risposta, non
 
 site.custodybrowser.written = scritto
 
-site.custodybrowser.yourjournalreportsoneveryfileit = il tuo diario risponde per ogni file. aveva già la posizione. per il file dello schermo la risposta è \'ricevuto, non scritto{ $slot-1 }.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = il tuo diario indica lo stato di ogni file. aveva già la posizione; il file dello schermo è arrivato, ma non è stato scritto.
 
 site.daygroundplayground.afternoon = pomeriggio
 
@@ -1664,7 +1664,7 @@ site.features.aconnectedagentcansuggestacorrection = un agente connesso può sug
 
 site.features.adayontheroadplaceby = un giorno in viaggio, luogo per luogo.
 
-site.features.adaysplacesonthejournal = i luoghi di un giorno{ $slot-1 } sulla mappa del diario{ $slot-2 }
+site.features.adaysplacesonthejournal.v2 = i luoghi di un giorno sulla mappa del diario
 
 site.features.adirectorylistingofonedayin = un elenco di directory di un giorno nel diario demo
 
@@ -1708,13 +1708,13 @@ site.features.alwaysencryptedintransitwhatadevice = sempre cifrato in transito. 
 
 site.features.amapofyourdaysthatnever = una mappa dei tuoi giorni che non chiede mai a un servizio di mappe{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = il riepilogo di una riunione{ $slot-1 }, riscritto dopo una correzione e contrassegnato { $slot-2 }corretto da te{ $slot-3 }
+site.features.ameetingssummaryrewrittenaftera.v2 = il riepilogo di una riunione, riscritto dopo una correzione e contrassegnato { $slot-1 }corretto da te{ $slot-2 }
 
 site.features.ameetingtranscripteachlinewithwho = una trascrizione di una riunione, ogni riga con chi l'ha detta
 
 site.features.amisheardnamecanstillfindthe = un nome sentito male può comunque trovare la persona{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = i ricordi di un agente{ $slot-1 } nel diario, ognuno con un pulsante elimina
+site.features.anagentsmemoriesinthejournal.v2 = i ricordi di un agente nel diario, ognuno con un pulsante elimina
 
 site.features.androidwatchwhere = orologio android
 
@@ -1728,7 +1728,7 @@ site.features.annespageinthedemojournal = La pagina di Anne nel diario demo, con
 
 site.features.anydevice = qualsiasi dispositivo
 
-site.features.apersonspageinthejournal = la pagina di una persona{ $slot-1 } nel diario, con la foto scelta per lei
+site.features.apersonspageinthejournal.v2 = la pagina di una persona nel diario, con la foto scelta per lei
 
 site.features.apictureattheminuteitwas = una foto, al minuto in cui è stata scattata.
 
@@ -1918,15 +1918,15 @@ site.features.seehoweachsolstoneappdoesthese = vedi come ogni app di { $slot-1 }
 
 site.features.seeitinajournalacall = vedilo in un diario: una chiamata con chi ha parlato indicato in ogni riga
 
-site.features.seeitinajournaladay = vedilo in un diario: i luoghi di un giorno{ $slot-1 } sulla mappa del diario{ $slot-2 }
+site.features.seeitinajournaladay.v2 = vedilo in un diario: i luoghi di un giorno sulla mappa del diario
 
 site.features.seeitinajournalameeting = vedilo in un diario: una trascrizione di una riunione, ogni riga con chi l'ha detta
 
-site.features.seeitinajournalameetingx4ba371bb = vedilo in un diario: il riepilogo di una riunione{ $slot-1 }, riscritto dopo una correzione e contrassegnato { $slot-2 }corretto da te{ $slot-3 }
+site.features.seeitinajournalameetingx4ba371bb.v2 = vedilo in un diario: il riepilogo di una riunione, riscritto dopo una correzione e contrassegnato { $slot-1 }corretto da te{ $slot-2 }
 
-site.features.seeitinajournalanagent = vedilo in un diario: i ricordi di un agente{ $slot-1 } nel diario, ciascuno con il suo pulsante per eliminarlo
+site.features.seeitinajournalanagent.v2 = vedilo in un diario: i ricordi di un agente nel diario, ciascuno con il suo pulsante per eliminarlo
 
-site.features.seeitinajournalaperson = vedilo in un diario: la pagina di una persona{ $slot-1 } nel diario, con la foto scelta per lei
+site.features.seeitinajournalaperson.v2 = vedilo in un diario: la pagina di una persona nel diario, con la foto scelta per lei
 
 site.features.seeitinajournalapicture = vedilo in un diario: un'immagine nel diario con la sua didascalia
 
@@ -1940,25 +1940,25 @@ site.features.seeitinajournalquotessaid = vedilo in un diario: citazioni di ciò
 
 site.features.seeitinajournalsearchresults = vedilo in un diario: risultati di ricerca per Romeo nel diario demo
 
-site.features.seeitinajournalthejournal = vedilo in un diario: la pagina di importazione del diario{ $slot-1 }
+site.features.seeitinajournalthejournal.v2 = vedilo in un diario: la pagina di importazione del diario
 
-site.features.seeitinajournalthejournalx1233b6ba = vedilo in un diario: la pagina di rete del diario{ $slot-1 }
+site.features.seeitinajournalthejournalx1233b6ba.v2 = vedilo in un diario: la pagina di rete del diario
 
-site.features.seeitinajournalthejournalx7e394e7e = vedilo in un diario: la pagina di backup del diario{ $slot-1 }
+site.features.seeitinajournalthejournalx7e394e7e.v2 = vedilo in un diario: la pagina di backup del diario
 
-site.features.seeitinajournalthejournalx897fd444 = vedilo in un diario: il comando per esportare il diario{ $slot-1 }
+site.features.seeitinajournalthejournalx897fd444.v2 = vedilo in un diario: il comando per esportare il diario
 
-site.features.seeitinajournalthejournalxcef07bc4 = vedilo in un diario: la marca del diario{ $slot-1 }: due icone e le parole crablike e cosmos
+site.features.seeitinajournalthejournalxcef07bc4.v2 = vedilo in un diario: la marca del diario: due icone e le parole crablike e cosmos
 
-site.features.seeitinajournalthejournalxd037b82f = vedilo in un diario: le impostazioni di conservazione del diario{ $slot-1 }
+site.features.seeitinajournalthejournalxd037b82f.v2 = vedilo in un diario: le impostazioni di conservazione del diario
 
-site.features.seeitinajournalthejournalxed61775e = vedilo in un diario: la pagina di ragionamento del diario{ $slot-1 }, con l'opzione locale attiva
+site.features.seeitinajournalthejournalxed61775e.v2 = vedilo in un diario: la pagina di ragionamento del diario, con l'opzione locale attiva
 
 site.features.seeitinajournaltheleave = vedilo in un diario: l'impostazione lascia fuori le altre voci
 
 site.features.seeitinajournaltheways = vedilo in un diario: i modi in cui un agente si connette al diario
 
-site.features.seeitinajournalyourjournal = vedilo in un diario: cosa racconta il tuo diario{ $slot-1 } delle note di un vault di { $slot-2 }
+site.features.seeitinajournalyourjournal.v2 = vedilo in un diario: cosa racconta il tuo diario delle note di un vault di { $slot-1 }
 
 site.features.show = mostra
 
@@ -1994,7 +1994,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "non è corretto" cambia
 
 site.features.theaudiowhatyourjournalrecognizedin = l'audio, ciò che il tuo diario vi ha riconosciuto, il riepilogo del diario e le tue correzioni sono conservati separatamente.
 
-site.features.thedemojournals2025asa = il 2025 del diario{ $slot-1 } demo come griglia di giorni, ognuno colorato in base a quante attività contiene
+site.features.thedemojournals2025asa.v2 = il 2025 del diario demo come griglia di giorni, ognuno colorato in base a quante attività contiene
 
 site.features.thedemojournalsuniquemark = la marca unica del diario demo.
 
@@ -2002,29 +2002,29 @@ site.features.thedemoyeareachdaycoloredby = l'anno demo, ogni giorno colorato in
 
 site.features.thefulllist = l'elenco completo
 
-site.features.thejournalsbackuppage = la pagina di backup del diario{ $slot-1 }
+site.features.thejournalsbackuppage.v2 = la pagina di backup del diario
 
-site.features.thejournalsexportcontrol = il comando per esportare il diario{ $slot-1 }
+site.features.thejournalsexportcontrol.v2 = il comando per esportare il diario
 
-site.features.thejournalsimportpage = la pagina di importazione del diario{ $slot-1 }
+site.features.thejournalsimportpage.v2 = la pagina di importazione del diario
 
 site.features.thejournalsmarkalwaysconfirmit = la marca del diario: conferma sempre che è il tuo diario
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = la marca del diario: conferma sempre che è il tuo diario{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = la marca del diario{ $slot-1 }: due icone e le parole crablike e cosmos
+site.features.thejournalsmarktwoiconsand.v2 = la marca del diario: due icone e le parole crablike e cosmos
 
-site.features.thejournalsnetworkpage = la pagina di rete del diario{ $slot-1 }
+site.features.thejournalsnetworkpage.v2 = la pagina di rete del diario
 
-site.features.thejournalsnetworkpageyourown = la pagina di rete del diario{ $slot-1 }: la tua rete, o la rete privata
+site.features.thejournalsnetworkpageyourown.v2 = la pagina di rete del diario: la tua rete, o la rete privata
 
-site.features.thejournalsretentionsettings = le impostazioni di conservazione del diario{ $slot-1 }
+site.features.thejournalsretentionsettings.v2 = le impostazioni di conservazione del diario
 
-site.features.thejournalssummaryofwednesday22 = il riepilogo del diario{ $slot-1 } di mercoledì 22 ottobre nel diario demo, con le attività della sera{ $slot-2 } sotto
+site.features.thejournalssummaryofwednesday22.v2 = il riepilogo di mercoledì 22 ottobre nel diario demo, con le attività della sera sotto
 
-site.features.thejournalsthinkingpagelocalactive = la pagina di ragionamento del diario{ $slot-1 }: opzione locale attiva; elaborazione confidenziale e il tuo modello, disattivi
+site.features.thejournalsthinkingpagelocalactive.v2 = la pagina di ragionamento del diario: opzione locale attiva; elaborazione confidenziale e il tuo modello, disattivi
 
-site.features.thejournalsthinkingpagewithlocal = la pagina di ragionamento del diario{ $slot-1 }, con l'opzione locale attiva
+site.features.thejournalsthinkingpagewithlocal.v2 = la pagina di ragionamento del diario, con l'opzione locale attiva
 
 site.features.theleaveoutothervoicessetting = l'impostazione lascia fuori le altre voci
 
@@ -2046,7 +2046,7 @@ site.features.thesolstoneextensiontakesintextnot = l'estensione di { $slot-1 } p
 
 site.features.thesourcesyouaddtoyourjournal = le fonti che aggiungi al tuo diario vengono conservate così come sono. i riepiloghi generati restano sempre separati.
 
-site.features.thethatsnotrightmenuon = il menu { $slot-1 }non è corretto{ $slot-2 }{ $slot-3 } di una riunione, con le sue tre opzioni
+site.features.thethatsnotrightmenuon.v2 = il menu { $slot-1 }non è corretto{ $slot-2 } di una riunione, con le sue tre opzioni
 
 site.features.thethreeplacesthinkingcanrunwith = i tre luoghi in cui può avvenire il ragionamento, con l'opzione locale attiva. le richieste al modello restano sul computer del tuo diario.
 
@@ -2144,7 +2144,7 @@ site.features.yourjournalisjustafolderyou = il tuo diario è semplicemente una c
 
 site.features.yourjournalisjustafolderyouxd4cfecad = il tuo diario è semplicemente una cartella che conservi tu{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = cosa racconta il tuo diario{ $slot-1 } delle note di un vault di { $slot-2 }
+site.features.yourjournalsaccountofnotesfrom.v2 = cosa racconta il tuo diario delle note di un vault di { $slot-1 }
 
 site.features.yourownnetworkbydefaultprivatenetwork = la tua rete, per impostazione predefinita. rete privata, quando vuoi accedere ovunque ti trovi.
 
@@ -2526,7 +2526,7 @@ site.featuresevidence.acallwitheachlineattributedto = una chiamata con chi ha pa
 
 site.featuresevidence.acallwithhisbrothertwovoices = una chiamata con suo fratello: due voci, ogni riga con la sua.
 
-site.featuresevidence.ameetingsaccountintheowner = il racconto di una riunione{ $slot-1 } nelle parole del titolare{ $slot-2 }, contrassegnato { $slot-3 }corretto da te{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner.v2 = il racconto di una riunione nelle parole del titolare, contrassegnato { $slot-1 }corretto da te{ $slot-2 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = una trascrizione di riunione: ogni riga con la persona che l'ha detta
 
@@ -2564,7 +2564,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }citazioni
 
 site.featuresevidence.seeitinajournal = vedilo in un diario
 
-site.featuresevidence.thejournalssummaryofameeting = il riepilogo del diario{ $slot-1 } di una riunione
+site.featuresevidence.thejournalssummaryofameeting.v2 = il riepilogo di una riunione redatto dal diario
 
 site.featuresevidence.thejournalssummaryoftheafternoon = il riepilogo del diario della riunione del pomeriggio. sta accanto alle parole e non le sostituisce mai.
 
@@ -2788,7 +2788,7 @@ site.index.solstoneonanandroidphone = { $slot-1 } su un telefono { $slot-2 }: au
 
 site.index.solstoneonanapplewatch = { $slot-1 } su un { $slot-2 }: 2m, in esecuzione, e un pulsante stop
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 } su { $slot-2 }: buon pomeriggio, audio attivo. posizione, schermo, calendario, { $slot-3 }, screenshot e { $slot-4 } pronti per la configurazione. in basso, la marca del diario{ $slot-5 }
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } su { $slot-2 }: buon pomeriggio, audio attivo. posizione, schermo, calendario, { $slot-3 }, screenshot e { $slot-4 } pronti per la configurazione. in basso, la marca del diario
 
 site.index.solstonethejournalyouve = { $slot-1 } · il diario che hai sempre voluto, tenuto per te
 
@@ -2806,7 +2806,7 @@ site.index.thesolstonemenuona = il menu di { $slot-1 } su un mac: connesso, tutt
 
 site.index.thewholeansweraasitcameback = la risposta intera, così come è arrivata
 
-site.index.weaskedclaudecodethisonceand = lo abbiamo chiesto una sola volta a { $slot-1 }, che ha lavorato a partire dal diario demo. la risposta è mostrata così com'è arrivata, insieme al registro del diario{ $slot-2 } con ciò che l'agente ha chiesto.
+site.index.weaskedclaudecodethisonceand.v2 = lo abbiamo chiesto una sola volta a { $slot-1 }, che ha lavorato a partire dal diario demo. la risposta è mostrata così com'è arrivata e il diario stesso ha registrato ciò che l'agente ha chiesto.
 
 site.index.whatgoesin = cosa entra
 

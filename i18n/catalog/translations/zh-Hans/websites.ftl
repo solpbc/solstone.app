@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = 旋转
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = 经两个解码器扫描验证，编码为 { $slot-1 }{ $slot-2 }{ $slot-3 }。印刷时最小约 2{ $slot-4 }cm / 0.8{ $slot-5 }in；保留静区；不要重新着色或裁切{ $slot-6 }。奶油色规范版用于奶油色或中性表面；另有白色次要版，用于纯白表面。
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = 经两个解码器扫描验证，编码为 { $slot-1 }{ $slot-2 }{ $slot-3 }。印刷时最小约 2{ $slot-4 }cm / 0.8{ $slot-5 }in；保留静区；不要重新着色或裁切。奶油色规范版用于奶油色或中性表面；另有白色次要版，用于纯白表面。
 
 site.brand.secondaryonlyforpurewhitesurfaces = 备用版本：仅用于纯白背景
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = 标志放在 { $slot-1 }{ $slot-2
 
 site.brand.thelogofullcoloronlight = 标志，全彩 { $slot-1 } 在浅色上
 
-site.brand.thelogosbeams = 标志的光束{ $slot-1 }
+site.brand.thelogosbeams.v2 = 标志的光束
 
 site.brand.theseassetsarefreetousefor = 这些品牌资产文件可以自由使用：用于媒体报道、撰写有关 { $slot-1 } 的内容、做集成，或展示项目如何与 { $slot-2 } 配合。无需账户、表单或邮件许可。按需取用。
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 } 标志在每个表面上是同一套配方：一个 { $slot-2 }#E8913A{ $slot-3 } 环，配 { $slot-4 }#FFCC33{ $slot-5 } 光束。标志是图形，不是文本，所以文本对比度规则（WCAG SC 1.4.3）并不适用于它，sol 橙在奶油色和白色上都保持不变。橙色{ $slot-6 }文本{ $slot-7 }则不同，在浅色上按字号分开。常规字号的橙色文本，包括链接，使用 { $slot-8 }#A15F17{ $slot-9 }，在白色、表面奶油色和卡片奶油色上都达到 4.5:1。焦点环和大号文本可以用橙墨 { $slot-10 }#B06A1A{ $slot-11 }，它达到 3:1。在深色上规则反过来，达到 4.5:1 的是 sol 橙 { $slot-12 }#E8913A{ $slot-13 }，数值为 7.08:1。
 
-site.brand.thesolstonelogoisthesunitself = { $slot-1 } 标志就是太阳本身：十条光束围绕一个敞开的环，环里什么也不放。{ $slot-2 }公司文字标志{ $slot-3 }就是同样的光束和环，画得更宽，以便把 "pbc" 放在里面。{ $slot-4 } 的环故意保持敞开{ $slot-5 }：它背后不需要方框，也不需要衬板。
+site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } 标志就是太阳本身：十条光束围绕一个敞开的环，环里什么也不放。{ $slot-2 }公司文字标志{ $slot-3 }就是同样的光束和环，画得更宽，以便把 "pbc" 放在里面。{ $slot-4 } 的环故意保持敞开：它背后不需要方框，也不需要衬板。
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。可以自由使用，不需要账户或许可邮件。本页不从任何别人的服务器加载内容。
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。按需取用：可以用于媒体报道、撰写有关 { $slot-2 } 的内容，或展示你的项目如何与它配合。无需账户、表单或邮件许可。
 
-site.brand.thesolstonelogosringagraphic = { $slot-1 } 标志的环{ $slot-2 }（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
+site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 标志的环（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } 标志叠在 { $slot-2 }{ $slot-3 }{ $slot-4 } 之上，以 Comfortaa Bold 排版——系统里的第一套标志与名称的锁定组合，用于服装、贴纸和印刷。每个表面都用全彩——标志是字标，因此品牌橙在奶油色 { $slot-5 } 浅色上保持不变，深色服装上则用白色。光束和 URL 留在一起 { $slot-6 } 不要裁切{ $slot-7 }。
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } 标志叠在 { $slot-2 }{ $slot-3 }{ $slot-4 } 之上，以 Comfortaa Bold 排版——系统里的第一套标志与名称的锁定组合，用于服装、贴纸和印刷。每个表面都用全彩——标志是字标，因此品牌橙在奶油色 { $slot-5 } 浅色上保持不变，深色服装上则用白色。光束和 URL 留在一起 { $slot-6 } 不要裁切。
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 的调色板。{ $slot-2 } 的文字标志使用同样的金色和橙色。
 
@@ -1184,7 +1184,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = 只要没收到 jou
 
 site.custodybrowser.written = 已写入
 
-site.custodybrowser.yourjournalreportsoneveryfileit = 你的 journal 对每个文件都作出报告。位置它已经有了，屏幕文件到了，但没有写入{ $slot-1 }。
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = 你的 journal 对每个文件都作出报告。位置它已经有了，屏幕文件到了，但没有写入。
 
 site.daygroundplayground.afternoon = 下午
 
@@ -1664,7 +1664,7 @@ site.features.aconnectedagentcansuggestacorrection = 已连接的智能体可以
 
 site.features.adayontheroadplaceby = 路上的一天，一个地点接着一个地点。
 
-site.features.adaysplacesonthejournal = 一天{ $slot-1 }的地点，在 journal{ $slot-2 }的地图上
+site.features.adaysplacesonthejournal.v2 = 一天的地点，在 journal 的地图上
 
 site.features.adirectorylistingofonedayin = 演示 journal 里某一天的目录列表
 
@@ -1708,13 +1708,13 @@ site.features.alwaysencryptedintransitwhatadevice = 传输途中始终加密。�
 
 site.features.amapofyourdaysthatnever = 你每天去过哪里的地图，从不向地图服务查询{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = 一次会议{ $slot-1 }的摘要，更正之后重写，并标为{ $slot-2 }由你更正{ $slot-3 }
+site.features.ameetingssummaryrewrittenaftera.v2 = 一次会议的摘要，更正之后重写，并标为{ $slot-1 }由你更正{ $slot-2 }
 
 site.features.ameetingtranscripteachlinewithwho = 一份会议转写，每一行都标明是谁说的
 
 site.features.amisheardnamecanstillfindthe = 听错的名字仍然能找到这个人{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = 一个智能体{ $slot-1 }在 journal 里的记忆，每一条都有删除按钮
+site.features.anagentsmemoriesinthejournal.v2 = 一个智能体在 journal 里的记忆，每一条都有删除按钮
 
 site.features.androidwatchwhere = android 手表
 
@@ -1728,7 +1728,7 @@ site.features.annespageinthedemojournal = 演示 journal 里 Anne 的页面，�
 
 site.features.anydevice = 任何设备
 
-site.features.apersonspageinthejournal = journal 里一个人{ $slot-1 }的页面，带有为她选定的照片
+site.features.apersonspageinthejournal.v2 = journal 里一个人的页面，带有为她选定的照片
 
 site.features.apictureattheminuteitwas = 一张图片，就在拍下的那一分钟。
 
@@ -1918,15 +1918,15 @@ site.features.seehoweachsolstoneappdoesthese = 看看每个 { $slot-1 } 应用�
 
 site.features.seeitinajournalacall = 在 journal 里看看：一次通话，每一行都标了说话人
 
-site.features.seeitinajournaladay = 在 journal 里看看：一天{ $slot-1 }的地点，在 journal{ $slot-2 }的地图上
+site.features.seeitinajournaladay.v2 = 在 journal 里看看：一天的地点，在 journal 的地图上
 
 site.features.seeitinajournalameeting = 在 journal 里看看：一份会议转写，每一行都标明是谁说的
 
-site.features.seeitinajournalameetingx4ba371bb = 在 journal 里看看：一次会议{ $slot-1 }的摘要，更正之后重写，并标为{ $slot-2 }由你更正{ $slot-3 }
+site.features.seeitinajournalameetingx4ba371bb.v2 = 在 journal 里看看：一次会议的摘要，更正之后重写，并标为{ $slot-1 }由你更正{ $slot-2 }
 
-site.features.seeitinajournalanagent = 在 journal 里看看：journal 里一个智能体{ $slot-1 }的记忆，每一条都有删除按钮
+site.features.seeitinajournalanagent.v2 = 在 journal 里看看：journal 里一个智能体的记忆，每一条都有删除按钮
 
-site.features.seeitinajournalaperson = 在 journal 里看看：journal 里一个人{ $slot-1 }的页面，带有为她选定的照片
+site.features.seeitinajournalaperson.v2 = 在 journal 里看看：journal 里一个人的页面，带有为她选定的照片
 
 site.features.seeitinajournalapicture = 在 journal 里看看：journal 里的一张图片，带着它的说明文字
 
@@ -1940,25 +1940,25 @@ site.features.seeitinajournalquotessaid = 在 journal 里看看：一周里你�
 
 site.features.seeitinajournalsearchresults = 在 journal 里看看：演示 journal 里 Romeo 的搜索结果
 
-site.features.seeitinajournalthejournal = 在 journal 里看看：journal{ $slot-1 }的导入页
+site.features.seeitinajournalthejournal.v2 = 在 journal 里看看：journal 的导入页
 
-site.features.seeitinajournalthejournalx1233b6ba = 在 journal 里看看：journal{ $slot-1 }的网络页
+site.features.seeitinajournalthejournalx1233b6ba.v2 = 在 journal 里看看：journal 的网络页
 
-site.features.seeitinajournalthejournalx7e394e7e = 在 journal 里看看：journal{ $slot-1 }的备份页
+site.features.seeitinajournalthejournalx7e394e7e.v2 = 在 journal 里看看：journal 的备份页
 
-site.features.seeitinajournalthejournalx897fd444 = 在 journal 里看看：journal{ $slot-1 }的导出控件
+site.features.seeitinajournalthejournalx897fd444.v2 = 在 journal 里看看：journal 的导出控件
 
-site.features.seeitinajournalthejournalxcef07bc4 = 在 journal 里看看：journal{ $slot-1 }的标记：两个图标，以及 crablike 和 cosmos 这两个词
+site.features.seeitinajournalthejournalxcef07bc4.v2 = 在 journal 里看看：journal 的标记：两个图标，以及 crablike 和 cosmos 这两个词
 
-site.features.seeitinajournalthejournalxd037b82f = 在 journal 里看看：journal{ $slot-1 }的保留设置
+site.features.seeitinajournalthejournalxd037b82f.v2 = 在 journal 里看看：journal 的保留设置
 
-site.features.seeitinajournalthejournalxed61775e = 在 journal 里看看：journal{ $slot-1 }的思考页，本机为当前所用
+site.features.seeitinajournalthejournalxed61775e.v2 = 在 journal 里看看：journal 的思考页，本机为当前所用
 
 site.features.seeitinajournaltheleave = 在 journal 里看看：排除其他声音这项设置
 
 site.features.seeitinajournaltheways = 在 journal 里看看：智能体连上 journal 的几种途径
 
-site.features.seeitinajournalyourjournal = 在 journal 里看看：你的 journal{ $slot-1 }对一个 { $slot-2 } 仓库中笔记的记述
+site.features.seeitinajournalyourjournal.v2 = 在 journal 里看看：你的 journal 对一个 { $slot-1 } 仓库中笔记的记述
 
 site.features.show = 显示
 
@@ -1994,7 +1994,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = “这不对”会改变
 
 site.features.theaudiowhatyourjournalrecognizedin = 音频、你的 journal 从中识别出的内容、journal 的摘要，以及你的更正，是作为不同的东西保留的。
 
-site.features.thedemojournals2025asa = 演示 journal{ $slot-1 }的 2025年，排成一天一格，每一格按它留着的活动多少着色
+site.features.thedemojournals2025asa.v2 = 演示 journal 的 2025年，排成一天一格，每一格按它留着的活动多少着色
 
 site.features.thedemojournalsuniquemark = 演示 journal 独有的标记。
 
@@ -2002,29 +2002,29 @@ site.features.thedemoyeareachdaycoloredby = 演示年，每一天按其中的活
 
 site.features.thefulllist = 完整列表
 
-site.features.thejournalsbackuppage = journal{ $slot-1 }的备份页
+site.features.thejournalsbackuppage.v2 = journal 的备份页
 
-site.features.thejournalsexportcontrol = journal{ $slot-1 }的导出控件
+site.features.thejournalsexportcontrol.v2 = journal 的导出控件
 
-site.features.thejournalsimportpage = journal{ $slot-1 }的导入页
+site.features.thejournalsimportpage.v2 = journal 的导入页
 
 site.features.thejournalsmarkalwaysconfirmit = journal 的标记：始终确认这是你的 journal
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = journal 的标记：始终确认这是你的 journal{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = journal{ $slot-1 }的标记：两个图标，以及 crablike 和 cosmos 这两个词
+site.features.thejournalsmarktwoiconsand.v2 = journal 的标记：两个图标，以及 crablike 和 cosmos 这两个词
 
-site.features.thejournalsnetworkpage = journal{ $slot-1 }的网络页
+site.features.thejournalsnetworkpage.v2 = journal 的网络页
 
-site.features.thejournalsnetworkpageyourown = journal{ $slot-1 }的网络页：你自己的网络，或专用网络
+site.features.thejournalsnetworkpageyourown.v2 = journal 的网络页：你自己的网络，或专用网络
 
-site.features.thejournalsretentionsettings = journal{ $slot-1 }的保留设置
+site.features.thejournalsretentionsettings.v2 = journal 的保留设置
 
-site.features.thejournalssummaryofwednesday22 = 演示 journal 里，journal{ $slot-1 }对 10月22日星期三的摘要，下面是晚上{ $slot-2 }的活动
+site.features.thejournalssummaryofwednesday22.v2 = 演示 journal 里，journal 对 10月22日星期三的摘要，下面是晚上的活动
 
-site.features.thejournalsthinkingpagelocalactive = journal{ $slot-1 }的思考页：本机，已开启；confidential processing 和你自己的模型，已关闭
+site.features.thejournalsthinkingpagelocalactive.v2 = journal 的思考页：本机，已开启；confidential processing 和你自己的模型，已关闭
 
-site.features.thejournalsthinkingpagewithlocal = journal{ $slot-1 }的思考页，本机为当前所用
+site.features.thejournalsthinkingpagewithlocal.v2 = journal 的思考页，本机为当前所用
 
 site.features.theleaveoutothervoicessetting = 排除其他声音这项设置
 
@@ -2046,7 +2046,7 @@ site.features.thesolstoneextensiontakesintextnot = { $slot-1 } 扩展收下的�
 
 site.features.thesourcesyouaddtoyourjournal = 你添加到 journal 的来源会逐字保留，生成的摘要始终是分开的。
 
-site.features.thethatsnotrightmenuon = 一次会议上的{ $slot-1 }这不对{ $slot-2 }{ $slot-3 }菜单，有三个选项
+site.features.thethatsnotrightmenuon.v2 = 一次会议上的{ $slot-1 }这不对{ $slot-2 }菜单，有三个选项
 
 site.features.thethreeplacesthinkingcanrunwith = 思考可以运行的三个地方，本机为当前所用。模型请求留在你的 journal 所在的电脑上。
 
@@ -2144,7 +2144,7 @@ site.features.yourjournalisjustafolderyou = 你的 journal 只是一个你持有
 
 site.features.yourjournalisjustafolderyouxd4cfecad = 你的 journal 只是一个你持有的文件夹{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = 你的 journal{ $slot-1 }对一个 { $slot-2 } 仓库中笔记的记述
+site.features.yourjournalsaccountofnotesfrom.v2 = 你的 journal 对一个 { $slot-1 } 仓库中笔记的记述
 
 site.features.yourownnetworkbydefaultprivatenetwork = 默认是你自己的网络。想从任何地方连上时，用专用网络。
 
@@ -2526,7 +2526,7 @@ site.featuresevidence.acallwitheachlineattributedto = 一通电话，每一行�
 
 site.featuresevidence.acallwithhisbrothertwovoices = 和他兄弟的一通电话：两个人的声音，每一行都对应自己的说话人。
 
-site.featuresevidence.ameetingsaccountintheowner = 一次会议{ $slot-1 }的记述，用拥有者{ $slot-2 }自己的话，标为{ $slot-3 }由你更正{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner.v2 = 一次会议的记述，用拥有者自己的话，标为{ $slot-1 }由你更正{ $slot-2 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = 一份会议转写：每一行都有说这句话的人
 
@@ -2564,7 +2564,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }引文。
 
 site.featuresevidence.seeitinajournal = 在 journal 里看
 
-site.featuresevidence.thejournalssummaryofameeting = journal{ $slot-1 }对一次会议的摘要
+site.featuresevidence.thejournalssummaryofameeting.v2 = journal 对一次会议的摘要
 
 site.featuresevidence.thejournalssummaryoftheafternoon = journal 对下午这场会议的摘要。它待在这些话旁边，绝不会取代它们。
 
@@ -2788,7 +2788,7 @@ site.index.solstoneonanandroidphone = { $slot-1 } 在一台 { $slot-2 } 手机�
 
 site.index.solstoneonanapplewatch = { $slot-1 } 在一块 { $slot-2 } 上：2 分钟，正在运行，以及一个停止按钮
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 } 在一台 { $slot-2 } 上：下午好，音频已开启，位置、屏幕、日历、{ $slot-3 }，截图和 { $slot-4 } 可以开始设置了，底部是 journal{ $slot-5 } 的标记
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } 在一台 { $slot-2 } 上：下午好，音频已开启，位置、屏幕、日历、{ $slot-3 }、截图和 { $slot-4 } 可以开始设置了，底部是 journal 的标记
 
 site.index.solstonethejournalyouve = { $slot-1 } · 你一直想要的 journal，为你留着
 
@@ -2806,7 +2806,7 @@ site.index.thesolstonemenuona = mac 上的 { $slot-1 } 菜单：已连接，已�
 
 site.index.thewholeansweraasitcameback = 完整的回答，按它返回时的样子
 
-site.index.weaskedclaudecodethisonceand = 我们这一次问了 { $slot-1 }，它依据演示 journal 来做。回答按返回时的样子展示，journal{ $slot-2 } 自己对它问过什么的记录也已保存。
+site.index.weaskedclaudecodethisonceand.v2 = 这个问题，我们只问了 { $slot-1 } 一次。它根据演示 journal 中的内容作答。回答按返回时的样子展示，journal 自己对它问过什么的记录也已保存。
 
 site.index.whatgoesin = 收进什么
 

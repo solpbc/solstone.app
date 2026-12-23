@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = girado
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = verificado na leitura com dois decodificadores, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. mínimo ~2{ $slot-4 }cm / 0,8{ $slot-5 }in na impressão; mantenha a zona de silêncio; não mude a cor nem recorte{ $slot-6 }. o canônico em creme é para superfícies creme ou neutras; existe um secundário branco para superfícies de branco puro.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = verificado na leitura com dois decodificadores, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. mínimo ~2{ $slot-4 }cm / 0,8{ $slot-5 }in na impressão; mantenha a zona de silêncio; não mude a cor nem recorte. o canônico em creme é para superfícies creme ou neutras; existe um secundário branco para superfícies de branco puro.
 
 site.brand.secondaryonlyforpurewhitesurfaces = secundário — só para superfícies de branco puro
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = o logo ao lado de { $slot-1 }{ $s
 
 site.brand.thelogofullcoloronlight = o logo, em cores { $slot-1 } no claro
 
-site.brand.thelogosbeams = os raios do logo{ $slot-1 }
+site.brand.thelogosbeams.v2 = os raios do logo
 
 site.brand.theseassetsarefreetousefor = estes recursos gráficos são livres para usar: para imprensa, para escrever sobre { $slot-1 }, para integrações e para mostrar que um projeto funciona com { $slot-2 }. sem conta, sem formulário, sem e-mail de permissão. pegue o que precisar.
 
 site.brand.thesolstonelogoisonerecipeon = o logo { $slot-1 } segue a mesma receita em todas as superfícies: um anel { $slot-2 }#E8913A{ $slot-3 } com raios { $slot-4 }#FFCC33{ $slot-5 }. o logo é um gráfico, não texto, então a regra de contraste de texto (WCAG SC 1.4.3) não alcança o logo, e o sol orange se mantém no creme e no branco. o { $slot-6 }texto{ $slot-7 } laranja é outra coisa, e no claro ele se divide pelo tamanho. texto laranja de tamanho normal, links incluídos, usa { $slot-8 }#A15F17{ $slot-9 }, que cumpre 4,5:1 no branco, no creme de superfície e no creme do tile. anéis de foco e texto grande podem usar a tinta laranja { $slot-10 }#B06A1A{ $slot-11 }, que cumpre 3:1. no escuro a regra se inverte, e o sol orange { $slot-12 }#E8913A{ $slot-13 } é o que cumpre 4,5:1, a 7,08:1.
 
-site.brand.thesolstonelogoisthesunitself = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais largos para caber "pbc" dentro. o anel do { $slot-4 }{ $slot-5 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
+site.brand.thesolstonelogoisthesunitself.v2 = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais largos para caber "pbc" dentro. o anel do { $slot-4 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
 
 site.brand.thesolstonelogolockupsappiconcolors = o logo { $slot-1 }, as composições da marca, o ícone do app, as cores e as palavras. livre para usar, sem conta nem e-mail de permissão. esta página não carrega nada do servidor de mais ninguém.
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = o logo { $slot-1 }, as composições da marca, o ícone do app, as cores e as palavras. pegue o que precisar: para imprensa, para escrever sobre { $slot-2 }, para mostrar que seu projeto funciona com ele. sem conta, sem formulário, sem e-mail de permissão.
 
-site.brand.thesolstonelogosringagraphic = o anel do logo { $slot-1 }{ $slot-2 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
+site.brand.thesolstonelogosringagraphic.v2 = o anel do logo { $slot-1 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
 
-site.brand.thesolstonelogostackedoversolstoneapp = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte{ $slot-7 }.
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte.
 
 site.brand.thesolstonepalettethesolpbcwordmark = a paleta do { $slot-1 }. o wordmark { $slot-2 } usa o mesmo ouro e o mesmo laranja.
 
@@ -656,7 +656,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = sem resposta, nada 
 
 site.custodybrowser.written = escrito
 
-site.custodybrowser.yourjournalreportsoneveryfileit = o seu diário informa sobre cada arquivo. ele já tinha a localização, e o arquivo de tela chegou, mas não foi escrito{ $slot-1 }
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = o seu diário informa sobre cada arquivo. ele já tinha a localização, e o arquivo de tela chegou, mas não foi escrito.
 
 site.daygroundplayground.afternoon = tarde
 
@@ -728,7 +728,7 @@ site.daygroundspec.contentfollowstheownersappearanceevery = | **conteúdo** | se
 
 site.daygroundspec.contentneverflipseverylightgroundsits = **o conteúdo nunca inverte:** todo fundo claro fica acima de OKLab L 0,5 e todo fundo escuro abaixo. o escuro quente { $slot-1 } é o matiz da tinta laranja na luminosidade da tinta, então o escuro é quente, não um cinza. a noite clara é o tom da própria marca.
 
-site.daygroundspec.copythesefilesintowhatyoubuild = copie estes arquivos para dentro do que você constrói. não faça link para eles a partir dali. um link mandaria os pedidos do titular para o nosso servidor, e o fundo do dia nunca precisa de rede.
+site.daygroundspec.copythesefilesintowhatyoubuild = copie estes arquivos para dentro do que você construir. não faça link para eles a partir dali. um link mandaria os pedidos do titular para o nosso servidor, e o fundo do dia nunca precisa de rede.
 
 site.daygroundspec.dark392e26creammixed080toward = | **escuro** | **{ $slot-1 }**: creme misturado 0,80 na direção da tinta, depois 0,45 na direção do escuro quente { $slot-2 } · L 0,31 | **{ $slot-3 }**: creme misturado 0,90 na direção da tinta, depois 0,45 na direção do escuro quente · L 0,27 | **{ $slot-4 }**: 0,955, depois 0,45 · L 0,25 | creme do tile ≥ 12,0:1 |
 
@@ -786,7 +786,7 @@ site.daygroundspec.insidethewindoww0 = **dentro da janela:** { $slot-1 }.
 
 site.daygroundspec.inthelongexposureatrailappears = na longa exposição um rastro aparece no começo do minuto da queda dele, e todo rastro some quando os 10 minutos acabam. um rastro nem atrasa nem repete ao retomar.
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios, ipados e watchos (SwiftUI).** um { $slot-1 } conduzindo um { $slot-2 } ou um { $slot-3 } construído da geometria do logo (inclua os dados do caminho, não um { $slot-4 } rasterizado). o recorte é o container. misture os fundos em OKLab no código, com a fórmula, não com { $slot-5 }, que mistura em sRGB. leia { $slot-6 }, sem { $slot-7 } para o fundo do dia. posição: degrau 1 ou nada, sem pedido nem leitura de { $slot-8 } feitos para o fundo do dia em qualquer estado de autorização; o fuso vem de { $slot-9 } (§ 5, degrau 2). a equação do nascer do sol tem cerca de 40 linhas de Swift.
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios, ipados e watchos (SwiftUI).** um { $slot-1 } comandando um { $slot-2 } ou um { $slot-3 } construído a partir da geometria do logo (inclua os dados do caminho, não um { $slot-4 } rasterizado). o recorte é o container. misture os fundos em OKLab no código, com a fórmula, não com { $slot-5 }, que mistura em sRGB. leia { $slot-6 }, sem { $slot-7 } para o fundo do dia. posição: degrau 1 ou nada, sem pedido nem leitura de { $slot-8 } feitos para o fundo do dia em qualquer estado de autorização; o fuso vem de { $slot-9 } (§ 5, degrau 2). a equação do nascer do sol tem cerca de 40 linhas de Swift.
 
 site.daygroundspec.itdoesthisinwhicheverappearancethe = faz isto na aparência que o titular escolheu. a noite de quem está no modo claro é papel à luz de lâmpada, com a luz ainda no canto. o dia de quem está no modo escuro é um escuro quente levantado, com o logo por cima. só umas poucas horas em volta do meio da noite são escuras de verdade.
 
@@ -1088,7 +1088,7 @@ site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = enviar uma importaç
 
 site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }depois o instalador pergunta mais uma vez.{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }Install this app?{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }uma versão nova traz mais uma tela depois desta, e essa é a seção seguinte. depois ele instala, e o próprio app não pede nada até você ligar alguma coisa.
 
-site.downloadandroid.thesolstoneappforwearosneeds = o app { $slot-1 } para { $slot-2 } precisa do app { $slot-3 } no seu celular { $slot-4 }. pegue os dois na { $slot-5 } ou baixe os dois direto da gente. uma cópia da Play e uma cópia direta não conseguem se conectar entre si. o celular precisa dos serviços do { $slot-5 } para conectar ao relógio. se você já tem o app do celular, confira se há uma atualização antes de configurar o relógio.
+site.downloadandroid.thesolstoneappforwearosneeds = o app { $slot-1 } para { $slot-2 } precisa do app { $slot-3 } no seu celular { $slot-4 }. pegue os dois no { $slot-5 } ou baixe os dois direto da gente. uma cópia da Play e uma cópia direta não conseguem se conectar entre si. o celular precisa dos serviços do { $slot-5 } para conectar ao relógio. se você já tem o app do celular, confira se há uma atualização antes de configurar o relógio.
 
 site.downloadandroid.turnwirelessdebuggingandadbdebuggingback = desligue a depuração sem fio e a depuração adb quando a instalação terminar.
 
@@ -1234,19 +1234,19 @@ site.featuresdevices.nopushnotifications = sem notificações push.
 
 site.featuresdevices.noseparatehandling = sem tratamento à parte.
 
-site.featuresdevices.nothingistakenfromthelockscreen = nada é tirado da tela de bloqueio.
+site.featuresdevices.nothingistakenfromthelockscreen = nada é capturado da tela de bloqueio.
 
 site.featuresdevices.notifications = notificações
 
 site.featuresdevices.notificationwidget = notificação, widget
 
-site.featuresdevices.notonandroid = não no { $slot-1 }.
+site.featuresdevices.notonandroid = não há no { $slot-1 }.
 
-site.featuresdevices.notoniphoneoripad = não no { $slot-1 } nem no { $slot-2 }.
+site.featuresdevices.notoniphoneoripad = não há no { $slot-1 } nem no { $slot-2 }.
 
-site.featuresdevices.notonlinuxanditsaysso = não no { $slot-1 }, e ele avisa
+site.featuresdevices.notonlinuxanditsaysso = não há no { $slot-1 }, e o app avisa
 
-site.featuresdevices.notonwindows = não no { $slot-1 }.
+site.featuresdevices.notonwindows = não há no { $slot-1 }.
 
 site.featuresdevices.offwhenlocked = desligado quando bloqueado
 
@@ -1268,7 +1268,7 @@ site.featuresdevices.pulseaudioorpipewire = PulseAudio ou PipeWire
 
 site.featuresdevices.pushnotificationsareencryptedontheway = as notificações push vão criptografadas no caminho e abrem no seu celular. ficam desligadas até você ligar.
 
-site.featuresdevices.scanacodepastealinkor = escaneie um código, cole um link ou abra.
+site.featuresdevices.scanacodepastealinkor = escaneie um código, ou cole ou abra um link.
 
 site.featuresdevices.seeeverythingsolstonedoes = ver tudo o que o { $slot-1 } faz →
 
@@ -1278,9 +1278,9 @@ site.featuresdevices.signeddebrpmortarball = deb, rpm ou tarball assinado
 
 site.featuresdevices.signedintheapp = assinado, no app
 
-site.featuresdevices.signedpackagesdebrpmoratarball = pacotes assinados (deb, rpm ou um tarball), conferidos contra uma lista assinada. uma instalação por install.sh confere todo dia, e a versão nova começa na próxima vez que o seu diário começa; pelo repositório de pacotes, as atualizações chegam pelo atualizador do sistema.
+site.featuresdevices.signedpackagesdebrpmoratarball = pacotes assinados (deb, rpm ou um tarball), conferidos com uma lista assinada. uma instalação por install.sh busca atualizações todo dia, e a versão nova passa a valer na próxima vez que o seu diário iniciar; pelo repositório de pacotes, as atualizações chegam pelo atualizador do sistema.
 
-site.featuresdevices.signedupdatestheappchecksforitself = atualizações assinadas que o app confere sozinho.
+site.featuresdevices.signedupdatestheappchecksforitself = atualizações assinadas que o próprio app busca.
 
 site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } num { $slot-2 }: 2 minutos, em execução, e um botão de parar
 
@@ -1300,7 +1300,7 @@ site.featuresdevices.theappsownnoticesshownon = os avisos do próprio app, mostr
 
 site.featuresdevices.theappstore = a { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = a chave que um dispositivo usa para alcançar o seu diário nunca sai dele.
+site.featuresdevices.thekeyadeviceusestoreach = a chave que um dispositivo usa para se conectar ao seu diário nunca sai dele.
 
 site.featuresdevices.themicrophone = o microfone.
 
@@ -1308,7 +1308,7 @@ site.featuresdevices.themicrophoneandanapplewatchs = o microfone, e também o de
 
 site.featuresdevices.thesolstoneappforlinuxcant = o app { $slot-1 } para { $slot-2 } não consegue deixar de fora um só app, e avisa você disso.
 
-site.featuresdevices.thesystemitselfstopsthebroadcastwhen = o próprio sistema para a transmissão quando o celular bloqueia.
+site.featuresdevices.thesystemitselfstopsthebroadcastwhen = o próprio sistema encerra a transmissão quando o celular bloqueia.
 
 site.featuresdevices.thesystemleavesouttheappsyou = o sistema deixa de fora os apps que você escolhe, desde a primeira imagem.
 
@@ -1332,7 +1332,7 @@ site.featuresdevices.windowsforyouraccount = { $slot-1 }, para a sua conta
 
 site.featuresdevices.withyourconsenteachsessionandnever = com o seu consentimento em cada sessão, e nunca na tela de bloqueio.
 
-site.featuresdevices.wrappedbytheandroidkeystore = envolvido pelo keystore do { $slot-1 }.
+site.featuresdevices.wrappedbytheandroidkeystore = encapsulado pelo keystore do { $slot-1 }.
 
 site.featuresdevices.yourmacsownsoundandevery = o som do próprio mac e cada microfone que você escolhe.
 
@@ -1350,7 +1350,7 @@ site.featuresevidence.acallwitheachlineattributedto = uma chamada com cada fala 
 
 site.featuresevidence.acallwithhisbrothertwovoices = uma chamada com o irmão dele: duas vozes, cada fala com a sua.
 
-site.featuresevidence.ameetingsaccountintheowner = um relato da reunião{ $slot-1 } nas palavras do próprio titular{ $slot-2 }, marcado { $slot-3 }corrigido por você{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner.v2 = um relato da reunião nas palavras do próprio titular, marcado { $slot-1 }corrigido por você{ $slot-2 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = uma transcrição de reunião: cada fala com quem disse
 
@@ -1358,7 +1358,7 @@ site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }corr
 
 site.featuresevidence.featuresremembering = { $slot-1 }recursos{ $slot-2 } / lembrar
 
-site.featuresevidence.fromademojournalwewrotea = de um diário de demonstração que escrevemos: um ano na vida de William Shakespeare, 1595, mantido nas datas de 2025, em estilo docudrama. { $slot-1 }o diário inteiro é público{ $slot-2 }, para você ler os dias por trás destas telas.
+site.featuresevidence.fromademojournalwewrotea = de um diário de demonstração que escrevemos: um ano na vida de William Shakespeare, 1595, registrado com datas de 2025, em estilo docudrama. { $slot-1 }o diário inteiro é público{ $slot-2 }, para você ler os dias por trás destas telas.
 
 site.featuresevidence.howanimportedtranscriptkeepsitsown = como uma transcrição importada guarda as próprias palavras e os horários
 
@@ -1372,7 +1372,7 @@ site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $sl
 
 site.featuresevidence.meetingsandacallfromthedemo = reuniões e uma chamada do ano de demonstração, camada por camada. cada camada traz o rótulo de quem a escreveu, para ficar claro de onde veio cada parte.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22 de outubro, nas suas palavras, marcado corrigido por você. o resumo, as pessoas e a semana seguem isso, e você pode remover a correção depois.
+site.featuresevidence.n22octoberinyourownwordsmarked = 22 de outubro, nas suas palavras, marcado corrigido por você. o resumo, as pessoas e a semana acompanham, e você pode remover a correção depois.
 
 site.featuresevidence.n6december840thewordsas = 6 de dezembro, 8:40. as palavras, como foram transcritas.
 
@@ -1388,11 +1388,11 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }citaçõe
 
 site.featuresevidence.seeitinajournal = ver num diário
 
-site.featuresevidence.thejournalssummaryofameeting = o resumo do diário{ $slot-1 } de uma reunião
+site.featuresevidence.thejournalssummaryofameeting.v2 = o resumo de uma reunião feito pelo diário
 
 site.featuresevidence.thejournalssummaryoftheafternoon = o resumo do diário para a reunião da tarde. ele fica ao lado das palavras e nunca as substitui.
 
-site.featuresevidence.thejournalssummarythethinkingyouchose = o resumo do diário{ $slot-1 }o pensar que você escolheu{ $slot-2 }
+site.featuresevidence.thejournalssummarythethinkingyouchose = o resumo do diário{ $slot-1 }o pensamento que você escolheu{ $slot-2 }
 
 site.featuresevidence.thesameeverywherethisallhappensin = igual em todo lugar. tudo isto acontece no seu diário, então funciona do mesmo jeito, qualquer que seja o app que registrou o momento.
 
@@ -1404,9 +1404,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = o que foi dito{
 
 site.featuresevidence.whereanagentsnoteslive = onde ficam as notas de um agente
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = quem disse{ $slot-1 }{ $slot-2 }a sua voz salva primeiro{ $slot-3 }, depois quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = quem disse{ $slot-1 }{ $slot-2 }primeiro a sua voz salva{ $slot-3 }, depois quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quem falou.{ $slot-2 } a sua voz salva primeiro, depois o contexto, como quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou. quando duas vozes ficam perto demais, a fala continua sem nome. dizer quem falou uma linha vale para aquela linha, e nunca vira prova sobre a voz.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quem falou.{ $slot-2 } primeiro a sua voz salva, depois o contexto, como quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou. quando duas vozes ficam perto demais, a fala continua sem nome. dizer quem disse uma fala vale para aquela fala, e nunca vira prova sobre a voz.
 
 site.featuresevidence.yourcorrectionyou = a sua correção{ $slot-1 }você{ $slot-2 }
 
@@ -1420,11 +1420,11 @@ site.home.altphotos = 2025, o ano em fotos: uma fotografia do diário de William
 
 site.home.altplaces = Onde passei 2025: um mapa escuro das viagens entre Stratford-upon-Avon e Londres, com fotos em alfinetes e uma linha do tempo do ano
 
-site.home.altportrait = O ano que você não melhoraria: um retrato de William feito a partir do diário dele, sobre uma mesa e uma janela embaçada na primeira luz
+site.home.altportrait = O ano que você não melhoraria: um retrato de William feito a partir do diário dele, sobre uma mesa e uma janela embaçada à primeira luz do dia
 
 site.home.altweek = À parte, não desatados: um livro aberto nas duas páginas de uma semana de outubro do diário de William
 
-site.home.checklede = você não precisa aceitar a nossa palavra. cada um destes é algo que você pode conferir.
+site.home.checklede = você não precisa acreditar na nossa palavra. cada um destes é algo que você pode conferir.
 
 site.home.closehead = seu diário pode começar hoje
 
@@ -1458,7 +1458,7 @@ site.home.r3true = você escolhe quais apps e sites ficam de fora.
 
 site.home.r4checkshort = { $slot-1 }um modelo local{ $slot-2 } no seu próprio computador, ou traga o seu, ou um provedor que você escolhe.
 
-site.home.r4true = pensar acontece onde você escolhe.
+site.home.r4true = o pensamento acontece onde você escolhe.
 
 site.home.r5check = ative, e os trechos em que outras pessoas falam ficam { $slot-1 }de fora{ $slot-2 }.
 
@@ -1476,9 +1476,9 @@ site.home.r8check = ele fica no seu computador, e o código que o lê é { $slot
 
 site.home.r8true = se { $slot-1 } deixasse de existir, o seu diário ainda abriria.
 
-site.home.readajournalfirst = leia um diário primeiro
+site.home.readajournalfirst = ler um diário primeiro
 
-site.home.seegallery = veja uma galeria de coisas feitas a partir do diário de William →
+site.home.seegallery = ver uma galeria de coisas feitas a partir do diário de William →
 
 site.home.step1body = grátis, num computador seu. os seus dispositivos podem parear com ele depois.
 
@@ -1518,7 +1518,7 @@ site.home.watchitplay = ver funcionando
 
 site.home.williamalt = o diário de demonstração de William aberto na quarta-feira, 22 de outubro, mostrando a linha do tempo do dia dele e o resumo de um ensaio da manhã no The Theatre
 
-site.home.williambody = escrevemos um diário de demonstração: um ano na vida de William Shakespeare, 1595, mantido nas datas de 2025, em estilo docudrama. o diário inteiro é público, e tudo o que um agente fez nesta página foi feito a partir dele.
+site.home.williambody = escrevemos um diário de demonstração: um ano na vida de William Shakespeare, 1595, registrado com datas de 2025, em estilo docudrama. o diário inteiro é público, e tudo o que um agente fez nesta página foi feito a partir dele.
 
 site.home.williamcta = abrir o diário de William
 
@@ -1538,17 +1538,17 @@ site.installtoolsminisign012sourcetxt.rwqf6lrcga9i53mlyeco4izt51tgppvwucnsch1cbm
 
 site.installtoolsminisign012sourcetxt.sha2569a599b48ba6eb7b1e80f12f36b94ceca7c00b7a5173c95c3efc88 = { $slot-1 }: 9a599b48ba6eb7b1e80f12f36b94ceca7c00b7a5173c95c3efc88d9822957e73
 
-site.installtoolsminisign012sourcetxt.thearchivewasverifiedagainstminisign0 = o arquivo foi verificado contra { $slot-1 }-0.12-{ $slot-2 }.tar.gz.minisig e
+site.installtoolsminisign012sourcetxt.thearchivewasverifiedagainstminisign0 = o arquivo foi verificado com { $slot-1 }-0.12-{ $slot-2 }.tar.gz.minisig e
 
 site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstrap = os metadados de compilador ELF identificam o bootstrap do Zig
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = a chave da release de upstream no README do { $slot-1 }:
 
-site.integrate.agentsthatsupportmcpresourcescanalso = agentes que suportam recursos MCP também podem ler estas imagens e clipes como recursos. cada um que uma ferramenta devolve carrega um { $slot-1 } no { $slot-2 }, { $slot-3 } ou { $slot-4 } dele, e uma sessão em { $slot-5 } ou depois também recebe um bloco MCP { $slot-6 } depois da imagem ou do clipe embutido (não em { $slot-7 }, e não com { $slot-8 }). { $slot-9 } lista os endereços { $slot-10 } que esta conexão pode ler: fotos e capturas de tela importadas, fotos de perfil, um momento na tela e clipes de áudio, cada um só com os tipos e as opções de que precisa. { $slot-11 } devolve um como { $slot-12 } em base64, sob a mesma permissão, pausa e conferências das ferramentas, e a atividade do agente lista isso como { $slot-13 }. { $slot-14 } está sempre vazio, e não há assinaturas. estes endereços só são lidos por uma conexão, sob a permissão dela; o diário não faz link público.
+site.integrate.agentsthatsupportmcpresourcescanalso = agentes que suportam recursos MCP também podem ler estas imagens e clipes como recursos. cada um que uma ferramenta devolve carrega um { $slot-1 } no { $slot-2 }, { $slot-3 } ou { $slot-4 } dele, e uma sessão no protocolo { $slot-5 } ou posterior também recebe um bloco MCP { $slot-6 } depois da imagem ou do clipe embutido (não no { $slot-7 }, e não com { $slot-8 }). { $slot-9 } lista os endereços { $slot-10 } que esta conexão pode ler: fotos e capturas de tela importadas, fotos de perfil, um momento na tela e clipes de áudio, cada um só com os tipos e as opções de que precisa. { $slot-11 } devolve um como { $slot-12 } em base64, sob a mesma permissão, pausa e conferências das ferramentas, e a atividade do agente lista isso como { $slot-13 }. { $slot-14 } está sempre vazio, e não há assinaturas. estes endereços só são lidos por uma conexão, sob a permissão dela; o diário não cria link público.
 
 site.integrate.ahiddenactivityandwhatyourjournal = uma atividade oculta e o que o seu diário escreveu para ela, como o relato dela, ficam de fora da busca, e um agente não chega até eles. os resultados da busca marcam atividades com relatos e reflexões semanais como { $slot-1 }. leia as passagens de origem antes de tratar um resumo como as palavras de alguém. deixar uma lembrança ou uma citação fora da página da semana deixa a origem disponível para as outras ferramentas.
 
-site.integrate.anyofthesekindstranscriptsmessagestransactions = qualquer um destes:{ $slot-1 }{ $slot-2 }transcrições{ $slot-3 }: o que foi dito nas suas gravações e importações, como texto, nunca as próprias imagens da tela. a opção { $slot-4 }incluir áudio{ $slot-5 } deixa o agente pedir o áudio de uma gravação, em clipes, enquanto o seu diário ainda tem a gravação.{ $slot-6 }{ $slot-7 }mensagens{ $slot-8 }: palavras escritas e enviadas em conversas e conversas de IA que você importou, e e-mail que você escolheu guardar, com os anexos só nomeados. um agente precisa de transcrições e de mensagens para ler uma conversa quando o seu diário não consegue dizer se ela foi falada ou escrita.{ $slot-9 }{ $slot-10 }transações{ $slot-11 }: resumos sem valores. ligue as linhas brutas de transação para deixar o agente consultar valores. o seu ajuste de lugares controla se ele pode ver coordenadas de estabelecimentos e quão precisas elas são. entidades e resumos de atividades que se apoiam em transações seguem as próprias permissões.{ $slot-12 }{ $slot-13 }entidades{ $slot-14 }: as pessoas, os lugares e os projetos que o seu diário conhece, e o que ele anotou sobre eles. a opção { $slot-15 }fotos de perfil{ $slot-16 } acrescenta a foto que o seu diário mostra para uma pessoa.{ $slot-17 }{ $slot-18 }resumos{ $slot-19 }, concedidos como facets: nomes e descrições de facetas, e as atividades, os eventos e os resumos arquivados nelas.{ $slot-20 }{ $slot-21 }texto da tela{ $slot-22 }: texto reconhecido das suas telas ou mostrado no seu terminal, com a hora em que apareceu. isto diz o que estava visível, não o que você leu, digitou ou fez. mascarar senhas e outros segredos é o melhor esforço; as suas regras de ocultação não se aplicam. a opção { $slot-23 }incluir capturas de tela{ $slot-24 } deixa o agente ver as suas capturas de tela e pedir uma imagem da sua tela num momento, enquanto o seu diário ainda tem a gravação.{ $slot-25 }{ $slot-26 }corpo{ $slot-27 }: leituras, sono, treinos, sessões de atenção plena e o que você anotou, como comida ou sintomas, importados de apps e dispositivos como o app Saúde, Oura ou { $slot-28 }, com os valores e quaisquer notas que você escreveu neles.{ $slot-29 }{ $slot-30 }notas{ $slot-31 }: notas que você importa, destaques e notas salvas por outros agentes.{ $slot-32 }{ $slot-33 }documentos{ $slot-34 }: texto de documentos importados, como PDFs e arquivos do Word.{ $slot-35 }{ $slot-36 }calendário{ $slot-37 }: eventos de calendários que você conectou ou importou.{ $slot-38 }{ $slot-39 }lugares{ $slot-40 }: lugares e horários do histórico de localização do seu diário, no nível de detalhe que você escolhe. lugares que você ocultou ficam de fora.{ $slot-41 }{ $slot-42 }fotos{ $slot-43 }: fotos que você importa, tanto as imagens quanto o que o seu diário descreveu nelas.
+site.integrate.anyofthesekindstranscriptsmessagestransactions = qualquer um destes:{ $slot-1 }{ $slot-2 }transcrições{ $slot-3 }: o que foi dito nas suas gravações e importações, como texto, nunca as próprias imagens da tela. a opção { $slot-4 }incluir áudio{ $slot-5 } deixa o agente pedir o áudio de uma gravação, em clipes, enquanto o seu diário ainda tem a gravação.{ $slot-6 }{ $slot-7 }mensagens{ $slot-8 }: palavras escritas e enviadas em conversas e conversas de IA que você importou, e e-mail que você escolheu guardar, com os anexos só nomeados. um agente precisa de transcrições e de mensagens para ler uma conversa quando o seu diário não consegue dizer se ela foi falada ou escrita.{ $slot-9 }{ $slot-10 }transações{ $slot-11 }: resumos sem valores. ligue as linhas brutas de transação para deixar o agente consultar valores. o seu ajuste de lugares controla se ele pode ver coordenadas de estabelecimentos e quão precisas elas são. entidades e resumos de atividades que se apoiam em transações seguem as próprias permissões.{ $slot-12 }{ $slot-13 }entidades{ $slot-14 }: as pessoas, os lugares e os projetos que o seu diário conhece, e o que ele anotou sobre eles. a opção { $slot-15 }fotos de perfil{ $slot-16 } acrescenta a foto que o seu diário mostra para uma pessoa.{ $slot-17 }{ $slot-18 }resumos{ $slot-19 }, concedidos como facets: nomes e descrições de facetas, e as atividades, os eventos e os resumos arquivados nelas.{ $slot-20 }{ $slot-21 }texto da tela{ $slot-22 }: texto reconhecido das suas telas ou mostrado no seu terminal, com a hora em que apareceu. isto diz o que estava visível, não o que você leu, digitou ou fez. senhas e outros segredos são mascarados na medida do possível; as suas regras de ocultação não se aplicam. a opção { $slot-23 }incluir capturas de tela{ $slot-24 } deixa o agente ver as suas capturas de tela e pedir uma imagem da sua tela num momento, enquanto o seu diário ainda tem a gravação.{ $slot-25 }{ $slot-26 }corpo{ $slot-27 }: leituras, sono, treinos, sessões de atenção plena e o que você anotou, como comida ou sintomas, importados de apps e dispositivos como o app Saúde, Oura ou { $slot-28 }, com os valores e quaisquer notas que você escreveu neles.{ $slot-29 }{ $slot-30 }notas{ $slot-31 }: notas que você importa, destaques e notas salvas por outros agentes.{ $slot-32 }{ $slot-33 }documentos{ $slot-34 }: texto de documentos importados, como PDFs e arquivos do Word.{ $slot-35 }{ $slot-36 }calendário{ $slot-37 }: eventos de calendários que você conectou ou importou.{ $slot-38 }{ $slot-39 }lugares{ $slot-40 }: lugares e horários do histórico de localização do seu diário, no nível de detalhe que você escolhe. lugares que você ocultou ficam de fora.{ $slot-41 }{ $slot-42 }fotos{ $slot-43 }: fotos que você importa, tanto as imagens quanto o que o seu diário descreveu nelas.
 
 site.integrate.aplainlistleavesoutsegmentsthat = uma lista simples deixa de fora segmentos que só têm registros de corpo: as leituras, os treinos e o sono importados do app Saúde ou do Oura. registros de corpo são lidos com a permissão de corpo; sem ela nenhum é listado ou contado, e { $slot-1 } diz isso. a lista de um dia nomeia as fontes deles em { $slot-2 }, como { $slot-3 } ou { $slot-4 }. para listar os segmentos de uma fonte, passe um desses rótulos exatamente como foi dado, como { $slot-5 }, com { $slot-6 } e sem { $slot-7 }. acrescente { $slot-8 }, que precisa de { $slot-9 }, para ficar com um tipo de entrada, como as entradas da fonte o nomeiam, como resting heart rate, workout ou sleep. a resposta então acrescenta { $slot-10 } e { $slot-11 }, os trechos em que esta conexão não pode ler nada dessa fonte (um intervalo em falta significa que não há segmento, não que nada aconteceu). uma página de leituras pode ser curta, então continue lendo enquanto { $slot-12 } estiver presente. nenhum rótulo lista os treinos do { $slot-13 }: { $slot-14 } conta esses treinos, a busca encontra esses treinos, e { $slot-15 } lista a atividade registrada para cada um, quando há uma.
 
@@ -1556,9 +1556,9 @@ site.integrate.aprofilepicthephotoyourjournalshows = uma foto de perfil, a foto 
 
 site.integrate.asignedinagentstays = um agente que entrou fica conectado enquanto está em uso. depois de 30 dias sem uso ele pausa até você retomar. você também pode pausar qualquer agente. se você configurar um agente de novo, conecte de novo pela página dele no seu diário e ele mantém as notas. uma chave de script dura até você revogar.
 
-site.integrate.audioclipsneedtranscriptsandits = clipes de áudio precisam de transcrições e da opção incluir áudio, concedida como { $slot-1 }. uma conexão de transcrições que já existe também precisa ter isso ligado. com isso, { $slot-2 } e { $slot-3 } marcam um segmento cuja gravação o seu diário ainda tem com { $slot-4 }. para ouvir parte de um, passe um único segmento { $slot-5 } para { $slot-6 } com { $slot-7 }, mais { $slot-8 } e { $slot-9 } quando você precisar: um clipe começa no início do segmento e dura 30 segundos, a menos que você diga o contrário, e nunca passa de 60. ele é um WAV mono novo de 16 kHz, decodificado da gravação, sem nenhum metadado do arquivo original, enviado como um bloco MCP { $slot-10 } em { $slot-11 } em { $slot-12 }, ou como base64 em { $slot-13 } quando você passa { $slot-14 }. quando { $slot-15 } está presente a gravação continua: passe esse valor como { $slot-16 } para a parte seguinte. um segmento com mais de uma gravação diz { $slot-17 } e as lista em { $slot-18 }; chame de novo com uma como { $slot-19 }. quando o seu diário não guarda mais a gravação, { $slot-20 } diz { $slot-21 }. o diário não faz link público para um clipe.
+site.integrate.audioclipsneedtranscriptsandits = clipes de áudio precisam de transcrições e da opção incluir áudio, concedida como { $slot-1 }. uma conexão de transcrições que já existe também precisa ter isso ligado. com isso, { $slot-2 } e { $slot-3 } marcam um segmento cuja gravação o seu diário ainda tem com { $slot-4 }. para ouvir parte de um, passe um único segmento { $slot-5 } para { $slot-6 } com { $slot-7 }, mais { $slot-8 } e { $slot-9 } quando você precisar: um clipe começa no início do segmento e dura 30 segundos, a menos que você diga o contrário, e nunca passa de 60. ele é um WAV mono novo de 16 kHz, decodificado da gravação, sem nenhum metadado do arquivo original, enviado como um bloco MCP { $slot-10 } em { $slot-11 }, na posição { $slot-12 }, ou como base64 em { $slot-13 } quando você passa { $slot-14 }. quando { $slot-15 } está presente a gravação continua: passe esse valor como { $slot-16 } para a parte seguinte. um segmento com mais de uma gravação diz { $slot-17 } e as lista em { $slot-18 }; chame de novo com uma como { $slot-19 }. quando o seu diário não guarda mais a gravação, { $slot-20 } diz { $slot-21 }. o diário não cria link público para um clipe.
 
-site.integrate.calendarresultscarryajournallink = resultados de calendário da busca e da leitura trazem um link do diário para o dia do evento, ou para o dia em que uma mudança foi registrada, mesmo um dia calmo ou futuro. { $slot-1 } fica com uma versão: { $slot-2 }, cada evento como está agora nos dias em que acontece, ou { $slot-3 }, cada mudança no dia em que foi registrada. sem isso você recebe as duas. { $slot-4 } fica só com entradas de calendário cuja mudança registrada é nesse dia ou antes, para responder como numa data anterior. ele filtra o que o seu diário guarda agora e não reproduz edições ou remoções posteriores. os dois precisam de calendar, funcionam sem uma consulta, e não podem ser combinados com { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } ou um tipo que não seja calendar.
+site.integrate.calendarresultscarryajournallink = resultados de calendário da busca e da leitura trazem um link do diário para o dia do evento, ou para o dia em que uma mudança foi registrada, mesmo um dia calmo ou futuro. { $slot-1 } fica com uma versão: { $slot-2 }, cada evento como está agora nos dias em que acontece, ou { $slot-3 }, cada mudança no dia em que foi registrada. sem isso você recebe as duas. { $slot-4 } fica só com entradas de calendário cuja mudança registrada é nesse dia ou antes, para responder com a situação de uma data anterior. ele filtra o que o seu diário guarda agora e não reproduz edições ou remoções posteriores. os dois precisam de calendar, funcionam sem uma consulta, e não podem ser combinados com { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } ou um tipo que não seja calendar.
 
 site.integrate.chatgpt = { $slot-1 }
 
@@ -1570,21 +1570,21 @@ site.integrate.cycleandpregnancyneedsbodyandits = entradas de ciclo e gravidez (
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = desenhe para isto: { $slot-1 } e { $slot-2 } respondem 403 até o titular ter um código de pareamento aberto, então diga ao titular para criar um primeiro. cada renovação mantém a permissão viva por 30 dias a partir dali, e depois de 30 dias sem uma a conexão pausa. uma conexão em pausa ainda pode renovar, mas cada chamada de ferramenta e cada leitura de recurso devolve um erro que diz que está em pausa, e ela não lista endereços de recurso, então diga ao titular para retomar no app de agentes do diário dele. uma renovação respondida com { $slot-3 } significa que esta credencial não funciona mais, então peça ao titular para conectar o seu cliente de novo no app de agentes do diário dele.
+site.integrate.designforitregisterand = projete pensando nisso: { $slot-1 } e { $slot-2 } respondem 403 até o titular ter um código de pareamento aberto, então diga ao titular para criar um primeiro. cada renovação mantém a permissão viva por 30 dias a partir dali, e depois de 30 dias sem uma a conexão pausa. uma conexão em pausa ainda pode renovar, mas cada chamada de ferramenta e cada leitura de recurso devolve um erro que diz que está em pausa, e ela não lista endereços de recurso, então diga ao titular para retomar no app de agentes do diário dele. uma renovação respondida com { $slot-3 } significa que esta credencial não funciona mais, então peça ao titular para conectar o seu cliente de novo no app de agentes do diário dele.
 
-site.integrate.eachgroupandthetotalalsogivestarttimecount = cada grupo e o { $slot-1 } também dão { $slot-2 }, quantas atividades têm uma hora local de início conhecida, inclusive momentos sem duração como fotos, e { $slot-3 }, quantas têm uma duração maior que zero. use { $slot-4 } para quando as coisas começaram, e { $slot-5 } com { $slot-6 } para quanto duraram. quando { $slot-7 } inclui { $slot-8 }, um grupo pode trazer um { $slot-9 } que abre uma das atividades dessa pessoa no { $slot-10 } do grupo, contando { $slot-11 } e { $slot-12 }, a menos que você passe { $slot-13 }. um grupo sem atividade para ligar nesse dia não tem nenhum.
+site.integrate.eachgroupandthetotalalsogivestarttimecount = cada grupo e o { $slot-1 } também dão { $slot-2 }, quantas atividades têm uma hora local de início conhecida, inclusive momentos sem duração como fotos, e { $slot-3 }, quantas têm uma duração maior que zero. use { $slot-4 } para quando as coisas começaram, e { $slot-5 } com { $slot-6 } para quanto duraram. quando { $slot-7 } inclui { $slot-8 }, um grupo pode trazer um { $slot-9 } que abre uma das atividades dessa pessoa no { $slot-10 } do grupo, contando { $slot-11 } e { $slot-12 }, a menos que você passe { $slot-13 }. um grupo sem atividade nesse dia para onde apontar não tem link.
 
 site.integrate.edittile = sugerir um tile novo, copiar qualquer tile para uma sugestão ou sugerir uma atualização de um tile que esta conexão fez.
 
-site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } recebe um nome de exibição, uma referência de entidade como uma que { $slot-2 } dá, ou o id e a faceta de uma entidade escritos como { $slot-3 }. um id sozinho é lido como texto simples. { $slot-4 } estreita quais atividades são buscadas. uma atividade que nomeia alguém só pelo nome de exibição pode corresponder a duas entidades com esse nome.
+site.integrate.entitytakesadisplaynameanentityreference = { $slot-1 } recebe um nome de exibição, uma referência de entidade como uma que { $slot-2 } dá, ou o id e a faceta de uma entidade escritos como { $slot-3 }. um id sozinho é lido como texto simples. { $slot-4 } restringe quais atividades são buscadas. uma atividade que nomeia alguém só pelo nome de exibição pode corresponder a duas entidades com esse nome.
 
 site.integrate.experiencesareyourjournalsthirdpersonaccounts = vivências são os relatos em terceira pessoa do seu diário sobre episódios marcantes, cada um agrupado a partir de uma ou mais atividades, com um título, um resumo e momentos em ordem. com resumos, { $slot-1 } as encontra por título, resumo e momentos nas facetas que a conexão pode ler, e { $slot-2 } lê uma por inteiro, com detalhes das atividades dela. { $slot-3 } as lista para uma única semana e na primeira página de um intervalo de datas. vivências ocultas ficam de fora, e as pessoas, os lugares, as fotos e as capturas de tela de cada uma seguem as permissões da conexão.
 
 site.integrate.facetswithtranscriptsorbody = resumos, com transcrições, mensagens, glows, transações, texto da tela, corpo, notas, documentos, fotos ou redes sociais
 
-site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } também recebem { $slot-4 }: até 12 referências lidas numa chamada. cada item traz o próprio resultado ou erro, na ordem em que você os deu. leia um item sozinho quando ele chega ao limite de tamanho do lote, e use { $slot-5 } só com um único { $slot-6 }. { $slot-7 } recebe { $slot-8 } para um resumo dentro de cada dia de { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } ou { $slot-13 }. { $slot-14 } dá um número das pessoas listadas como presentes ou ouvidas, com até 50 outras pessoas por dia. um resumo usa só o que a conexão pode ler, e um tipo que ela não pode ler recebe uma nota no lugar.
+site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } e { $slot-3 } também recebem { $slot-4 }: até 12 referências lidas numa chamada. cada item traz o próprio resultado ou erro, na ordem em que você os deu. leia um item sozinho quando ele atingir o limite de tamanho do lote, e use { $slot-5 } só com um único { $slot-6 }. { $slot-7 } recebe { $slot-8 } para um resumo dentro de cada dia de { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } ou { $slot-13 }. { $slot-14 } dá uma contagem das pessoas listadas como presentes ou ouvidas, com até 50 outras pessoas por dia. um resumo usa só o que a conexão pode ler, e um tipo que ela não pode ler recebe uma nota no lugar.
 
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = para o corpo, { $slot-1 } dá a cada dia o que o seu diário guarda, por fonte e pelo app ou dispositivo que registrou: { $slot-2 } com passos, distância e calorias ativas; { $slot-3 } com hora de dormir, hora de acordar, tempo dormindo e { $slot-4 }, o tempo em cada estágio do sono, com o tempo acordado separado do tempo dormindo; e { $slot-5 } com o baixo, o alto e o número de leituras da frequência cardíaca em repouso, da variabilidade da frequência cardíaca e da frequência cardíaca, mais quando vieram a mais baixa e a mais alta do dia. cada noite fica na manhã em que terminou, então o que aconteceu na noite anterior fica no dia anterior, e uma noite dividida pode ter mais de uma entrada. nada é tirado em média, comparado ou pontuado, e um total de movimento ou uma leitura que o seu diário não pode ler volta como uma nota. um documento de corpo do dia, achado ao buscar corpo ou lido com { $slot-6 }, mostra os mesmos valores e faixas, totais diários de passos, distância e lances de escada, e estágios do sono do { $slot-7 } e do { $slot-8 }. as entradas diárias de prontidão, sono e atividade do { $slot-9 } são nomeadas ali sem as pontuações ou os valores.
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = para o corpo, { $slot-1 } dá a cada dia o que o seu diário guarda, por fonte e pelo app ou dispositivo que registrou: { $slot-2 } com passos, distância e calorias ativas; { $slot-3 } com hora de dormir, hora de acordar, tempo dormindo e { $slot-4 }, o tempo em cada estágio do sono, com o tempo acordado separado do tempo dormindo; e { $slot-5 } com o mínimo, o máximo e o número de leituras da frequência cardíaca em repouso, da variabilidade da frequência cardíaca e da frequência cardíaca, além de quando ocorreram a menor e a maior frequência cardíaca do dia. cada noite fica na manhã em que terminou, então o que aconteceu na noite anterior fica no dia anterior, e uma noite dividida pode ter mais de uma entrada. nenhuma média é calculada, e nada é comparado ou pontuado, e um total de movimento ou uma leitura que o seu diário não pode ler volta como uma nota. um documento de corpo do dia, achado ao buscar corpo ou lido com { $slot-6 }, mostra os mesmos valores e faixas, totais diários de passos, distância e lances de escada, e estágios do sono do { $slot-7 } e do { $slot-8 }. as entradas diárias de prontidão, sono e atividade do { $slot-9 } são nomeadas ali sem as pontuações ou os valores.
 
 site.integrate.forexampletheparamsofafew = por exemplo, o { $slot-1 } de alguns pedidos { $slot-2 }:
 
@@ -1592,11 +1592,11 @@ site.integrate.forpeopleincludelistsupto50aday = para pessoas, { $slot-1 } lista
 
 site.integrate.forphotosincludelistsupto50aday = para fotos, { $slot-1 } lista até 50 por dia, as mais antigas primeiro, cada uma com o { $slot-2 } quando conhecido, { $slot-3 } quando disponível, e a descrição. { $slot-4 } significa que o dia tem mais de 50, e { $slot-5 } significa que a contagem de um intervalo está incompleta; { $slot-6 } acha o resto. resultados de foto de { $slot-7 } e { $slot-8 } também trazem { $slot-9 } e { $slot-10 }. { $slot-11 } recebe { $slot-12 }: { $slot-13 }, o padrão, com no máximo 1024 pixels no lado mais longo, ou { $slot-14 }, com no máximo 320 pixels no lado mais longo, para grades, folhas de contato e lotes.
 
-site.integrate.forplacesincludelistsupto50aday = para lugares, { $slot-1 } lista até 50 visitas, permanências e trechos de leituras de localização por dia, cada um com um { $slot-2 } que { $slot-3 } lê por inteiro. { $slot-4 }, e { $slot-5 } com places em { $slot-6 }, também devolvem na primeira página { $slot-7 } e os seus lugares, cada um com quantos dias apareceu, quantas visitas e permanências teve, e a soma das durações conhecidas. buscar lugares devolve um resultado por dia. cada um destes traz coordenadas exatas, células de ~1 km ou só nomes, como você escolheu. uma foto importada cuja câmera registrou onde e quando foi tirada acrescenta uma visita de ponto nesse momento, com a mesma hora de início e de fim, então uma foto nunca lê como uma permanência.
+site.integrate.forplacesincludelistsupto50aday = para lugares, { $slot-1 } lista até 50 visitas, permanências e trechos de leituras de localização por dia, cada um com um { $slot-2 } que { $slot-3 } lê por inteiro. { $slot-4 }, e { $slot-5 } com places em { $slot-6 }, também devolvem na primeira página { $slot-7 } e os seus lugares, cada um com quantos dias apareceu, quantas visitas e permanências teve, e a soma das durações conhecidas. buscar lugares devolve um resultado por dia. cada um destes traz coordenadas exatas, células de ~1 km ou só nomes, como você escolheu. uma foto importada cuja câmera registrou onde e quando foi tirada acrescenta uma visita pontual nesse momento, com a mesma hora de início e de fim, então uma foto nunca conta como uma permanência.
 
-site.integrate.getentityreturnsupto100notesapage = { $slot-1 } devolve até 100 notas por página, as mais novas primeiro. { $slot-2 } definido como { $slot-3 } inverte isso, e com um único { $slot-4 }, passar { $slot-5 } de volta como { $slot-6 } com os mesmos argumentos lê a página seguinte, com { $slot-7 } contando todas. { $slot-8 } lê uma entidade como naquele dia: notas datadas depois ficam de fora e { $slot-9 } fica nesse dia ou antes, enquanto notas sem data e a descrição voltam sem mudança. { $slot-10 } definido como false deixa a imagem de fora mas mantém { $slot-11 } e { $slot-12 }. { $slot-13 } definido como true junta as notas e a descrição de cada faceta de toda faceta que esta conexão pode ver e que tem a entidade, e nunca lê nenhuma outra. { $slot-14 } também recebe { $slot-8 }, ficando só com as facetas em que a entidade tem uma nota datada, um dia de última vez ou, com resumos, uma atividade nesse dia ou antes. o { $slot-15 } dele definido como true acrescenta a cada linha uma descrição curta, um número de notas, { $slot-9 } e, com resumos, em quantas atividades e dias a entidade apareceu e o primeiro e o último dia.
+site.integrate.getentityreturnsupto100notesapage = { $slot-1 } devolve até 100 notas por página, as mais novas primeiro. { $slot-2 } definido como { $slot-3 } inverte isso, e com um único { $slot-4 }, passar { $slot-5 } de volta como { $slot-6 } com os mesmos argumentos lê a página seguinte, com { $slot-7 } contando todas. { $slot-8 } lê uma entidade como ela estava naquele dia: notas datadas depois ficam de fora e { $slot-9 } fica nesse dia ou antes, enquanto notas sem data e a descrição voltam sem mudança. { $slot-10 } definido como false deixa a imagem de fora mas mantém { $slot-11 } e { $slot-12 }. { $slot-13 } definido como true junta as notas e a descrição de cada uma das facetas que esta conexão pode ver e que têm a entidade, e nunca lê nenhuma outra. { $slot-14 } também recebe { $slot-8 }, ficando só com as facetas em que a entidade tem uma nota datada, uma data em que foi vista pela última vez ou, com resumos, uma atividade, nesse dia ou antes. o { $slot-15 } dele definido como true acrescenta a cada linha uma descrição curta, um número de notas, { $slot-9 } e, com resumos, em quantas atividades e dias a entidade apareceu e o primeiro e o último dia.
 
-site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } com { $slot-2 }, { $slot-3 }, { $slot-4 } definido como { $slot-5 } e { $slot-6 } definido como true devolve só { $slot-7 } e { $slot-8 } para até 366 dias, sem linhas de dia, e o { $slot-9 } dele é sempre null. precisa de entidades e de resumos. lista até 200 pessoas e 500 pares dentro de 96 KiB, pessoas primeiro; { $slot-10 } e { $slot-11 } dizem cada um quando a lista parou antes. cada pessoa mantém a referência, o link e contagens separadas para fotos importadas, e só estar presente ou ser ouvido conta para presença e pares.
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } com { $slot-2 }, { $slot-3 }, { $slot-4 } definido como { $slot-5 } e { $slot-6 } definido como true devolve só { $slot-7 } e { $slot-8 } para até 366 dias, sem linhas de dia, e o { $slot-9 } dele é sempre null. precisa de entidades e de resumos. lista até 200 pessoas e 500 pares dentro de 96 KiB, pessoas primeiro; { $slot-10 } e { $slot-11 } indicam, cada um, quando a sua lista foi cortada. cada pessoa mantém a referência, o link e contagens separadas para fotos importadas, e só estar presente ou ser ouvido conta para presença e pares.
 
 site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } com { $slot-2 } e { $slot-3 } lê um intervalo de datas de até 366 dias, como um mês ou um ano, como uma linha por dia: o link do diário, o número de atividades e a lembrança principal, mais o estado do dia e as citações do titular, com a atividade de onde cada uma veio, onde a semana tem uma página da semana. um intervalo deixa as linhas de atividade de fora. devolve até 100 dias por vez, ou quantos dias couberem quando compacto; passe { $slot-4 } como { $slot-5 } com os mesmos argumentos para continuar. dias depois de hoje ficam de fora.
 
@@ -1606,7 +1606,7 @@ site.integrate.groupbyalsotakeshoureachactivitys = { $slot-1 } também recebe { 
 
 site.integrate.home = { $slot-1 }casa{ $slot-2 } cobre chegadas, saídas, zonas nomeadas e eventos da casa a partir do Home Assistant. um agente só pode ler estes momentos se você selecionar casa e der acesso ao diário inteiro.
 
-site.integrate.itshouldfindtheoauthsignin = ele deve achar a entrada OAuth sozinho
+site.integrate.itshouldfindtheoauthsignin = ele deve achar o acesso por OAuth sozinho
 
 site.integrate.journalreadstheagentsownnotes = leituras do diário, as próprias notas do agente e as sugestões dele, e as imagens e os clipes de áudio que ele pode ver como recursos MCP. sem prompts, sem assinaturas de recurso, sem fluxo de eventos, sem stdio.
 
@@ -1624,7 +1624,7 @@ site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } também recebe
 
 site.integrate.listthepeopleprojectsandotherentities = listar as pessoas, os projetos e as outras entidades que esta conexão pode ver, cada uma com o tipo quando conhecido, e { $slot-1 } para uma foto confirmada cuja fonte pertence a essa faceta. uma em várias facetas é listada uma vez, sob a faceta com mais para mostrar (uma foto de perfil, depois o maior número de notas, a nota mais recente e uma descrição), a menos que o agente pergunte sobre uma única faceta
 
-site.integrate.listtranscriptsegmentswiththeirtimessources = listar segmentos de transcrição com os horários, as fontes e quanto foi dito, os dias mais novos primeiro. passe um rótulo de fonte, de um segmento listado ou do { $slot-1 } do dia, como { $slot-2 } para listar os segmentos dessa fonte; uma fonte de corpo lista um dia por vez. passe quem falou para listar só os segmentos falados em que essa pessoa tem uma fala. sem quem falou, a lista de um dia devolve um { $slot-3 } para o que encontrou.
+site.integrate.listtranscriptsegmentswiththeirtimessources = listar segmentos de transcrição com os horários, as fontes e quanto foi dito, os dias mais novos primeiro. passe um rótulo de fonte, de um segmento listado ou do { $slot-1 } do dia, como { $slot-2 } para listar os segmentos dessa fonte; uma fonte de corpo lista um dia por vez. informe quem falou para listar só os segmentos falados em que essa pessoa tem uma fala. sem essa informação, a lista de um dia devolve um { $slot-3 } para o que encontrou.
 
 site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } com { $slot-2 } definido como { $slot-3 } conta falas para um { $slot-4 }, ou um intervalo de { $slot-5 } a { $slot-6 } de até 366 dias, opcionalmente numa { $slot-7 }. precisa de transcrições. { $slot-8 } conta as suas falas, { $slot-9 } as falas a que não dá para pôr um nome, e { $slot-10 } todas elas. com entidades também, { $slot-11 } lista até 200 pessoas que o seu diário identificou nas facetas que esta conexão pode ler, as com mais falas primeiro, cada uma com a contagem; sem entidades a lista fica vazia e as falas delas contam como sem nome. um nome mencionado numa fala, ou um rótulo importado, nunca decide quem falou. { $slot-12 } conta segmentos falados que o seu diário não conseguiu ler. a lista para em 200 pessoas ou 96 KiB, com { $slot-13 } definido, enquanto { $slot-14 } e { $slot-15 } ainda contam todo mundo. não pode ser combinado com { $slot-16 }, outros filtros, { $slot-17 } ou { $slot-18 }, e conversas escritas ou não resolvidas não são contadas.
 
@@ -1632,13 +1632,13 @@ site.integrate.localmcpcli = no { $slot1 } e no { $slot2 } (ou no terminal de ad
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } ou { $slot-2 }, qualquer porta), ou o callback exato de um agente hospedado que o diário reconhece. { $slot-3 }a lista{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }crie um código de pareamento{ $slot-2 } para essa rota. ele tem 8 caracteres, funciona uma vez e expira depois de 10 minutos. até um código estar aberto, o diário não responde a uma entrada de ninguém.
+site.integrate.makeapairingcodeforthatroute = { $slot-1 }crie um código de pareamento{ $slot-2 } para essa rota. ele tem 8 caracteres, funciona uma vez e expira depois de 10 minutos. enquanto não houver um código aberto, o diário não responde a nenhuma tentativa de acesso.
 
-site.integrate.mcpoverstreamablehttpprotocol = MCP por Streamable HTTP, protocolo { $slot-1 }, { $slot-2 } ou { $slot-3 }. POST { $slot-4 }-RPC e receba { $slot-5 } de volta. { $slot-6 } devolve um { $slot-7 } e responde com a versão que o seu cliente pede, ou { $slot-8 } quando ele pede uma que o diário não suporta. envie essa versão como { $slot-9 } em cada pedido seguinte; uma sem suporte recebe 400. DELETE encerra a sessão.
+site.integrate.mcpoverstreamablehttpprotocol = MCP por Streamable HTTP, protocolo { $slot-1 }, { $slot-2 } ou { $slot-3 }. envie { $slot-4 }-RPC por POST e receba { $slot-5 } de volta. { $slot-6 } devolve um { $slot-7 } e responde com a versão que o seu cliente pede, ou { $slot-8 } quando ele pede uma que o diário não suporta. envie essa versão como { $slot-9 } em cada pedido seguinte; uma sem suporte recebe 400. DELETE encerra a sessão.
 
 site.integrate.mcpresourcesthepictureandaudioaddresses = recursos MCP: os endereços de imagem e de áudio
 
-site.integrate.n5persigninattempt20from = 5 por tentativa de entrada. 20 de uma origem travam o código até você criar um novo.
+site.integrate.n5persigninattempt20from = 5 por tentativa de acesso. 20 de uma origem travam o código até você criar um novo.
 
 site.integrate.nonetheownerpicksthegranton = nenhuma. o titular escolhe a permissão na página de consentimento, e o seu cliente descobre o resultado por { $slot-1 }.
 
@@ -1654,33 +1654,33 @@ site.integrate.placeshasthreedetaillevels = lugares precisa do seu diário intei
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: registro dinâmico de cliente, ou um documento de metadados de client ID (a sua própria URL { $slot-2 } como { $slot-3 })
 
-site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } e { $slot-3 }. tokens de acesso duram 1 hora. tokens de refresh giram a cada uso, e reusar um antigo revoga a permissão.
+site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } e { $slot-3 }. tokens de acesso duram 1 hora. tokens de refresh são substituídos a cada uso, e reusar um antigo revoga a permissão.
 
-site.integrate.readaweekdrawnfrom = leia uma semana, ou um intervalo de datas de até 366 dias como uma linha por dia. uma semana é tirada das atividades, mesmo sem uma reflexão gerada. lembranças vêm das atividades; citações, quando existem, são as palavras do titular. uma semana lista algumas das atividades dela; { $slot-1 } tem todas.
+site.integrate.readaweekdrawnfrom = ler uma semana, ou um intervalo de datas de até 366 dias como uma linha por dia. uma semana é tirada das atividades, mesmo sem uma reflexão gerada. lembranças vêm das atividades; citações, quando existem, são as palavras do titular. uma semana lista algumas das atividades dela; { $slot-1 } tem todas.
 
 site.integrate.readtiles = listar tiles, inspecionar um tile ou ler parte de um arquivo no pacote dele. esta ferramenta não lê os dados salvos do tile.
 
-site.integrate.readwhatthejournalhasnotedabout = leia o que o diário anotou sobre uma entidade, ou até 12 de uma vez: o tipo, a descrição, o último dia em que apareceu, e até 100 notas por vez, as mais novas primeiro. a menos que o titular tenha desligado as sugestões de foto, { $slot-1 } diz { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } ou { $slot-6 }. uma foto sugerida ou confirmada também chega como uma imagem JPEG, com no máximo 256 pixels em cada lado, quando a fonte dela pertence a essa faceta
+site.integrate.readwhatthejournalhasnotedabout = ler o que o diário anotou sobre uma entidade, ou até 12 de uma vez: o tipo, a descrição, o último dia em que apareceu, e até 100 notas por vez, as mais novas primeiro. a menos que o titular tenha desligado as sugestões de foto, { $slot-1 } diz { $slot-2 }, { $slot-3 }, { $slot-4 }, { $slot-5 } ou { $slot-6 }. uma foto sugerida ou confirmada também chega como uma imagem JPEG, com no máximo 256 pixels em cada lado, quando a fonte dela pertence a essa faceta
 
-site.integrate.readwhatwassaidinonesegment = leia o que foi dito num segmento, palavra por palavra, ou ao longo de um dia ou intervalo de datas em ordem de tempo. passe um { $slot-1 } como { $slot-2 } para paginar, em ordem de tempo, tudo o que a lista de um dia encontrou: o que foi dito nesse dia, ou as leituras de uma fonte de corpo. com incluir capturas de tela, também pode devolver uma imagem de um segmento de tela num momento, e com incluir áudio, um clipe de áudio de até 60 segundos de um segmento.
+site.integrate.readwhatwassaidinonesegment = ler o que foi dito num segmento, palavra por palavra, ou ao longo de um dia ou intervalo de datas em ordem de tempo. passe um { $slot-1 } como { $slot-2 } para paginar, em ordem de tempo, tudo o que a lista de um dia encontrou: o que foi dito nesse dia, ou as leituras de uma fonte de corpo. com incluir capturas de tela, também pode devolver uma imagem de um segmento de tela num momento, e com incluir áudio, um clipe de áudio de até 60 segundos de um segmento.
 
-site.integrate.saveanoteoftheagents = salve uma nota do próprio agente, de até 32 KB. dê a ela uma chave reutilizável, e uma nota mais nova com a mesma chave substitui a anterior na leitura, sem excluir a anterior. tentar de novo com o mesmo { $slot-1 }, o mesmo conteúdo e a mesma chave salva uma vez só.
+site.integrate.saveanoteoftheagents = salvar uma nota do próprio agente, de até 32 KB. dê a ela uma chave reutilizável, e uma nota mais nova com a mesma chave substitui a anterior na leitura, sem excluir a anterior. tentar de novo com o mesmo { $slot-1 }, o mesmo conteúdo e a mesma chave salva uma vez só.
 
-site.integrate.screenshotsneedscreentextandits = capturas de tela precisam de texto da tela e da opção incluir capturas de tela, concedida como { $slot-1 }. uma conexão de texto da tela que já existe também precisa ter isso ligado. com isso, { $slot-2 } de uma captura de tela importada acrescenta a imagem do mesmo jeito; sem isso, { $slot-3 } diz { $slot-4 }. para ver um momento numa gravação de tela, passe um único segmento { $slot-5 } para { $slot-6 } com { $slot-7 }, os milissegundos a partir do início do segmento ({ $slot-8 } para uma captura de tela). quando o segmento tem vários displays, { $slot-9 } diz { $slot-10 } e as lista em { $slot-11 }; chame de novo com uma como { $slot-12 } e o mesmo { $slot-13 }. { $slot-14 } também traz { $slot-15 }, a descrição do diário dessa tela nesse momento ou antes, com a hora em { $slot-16 }, ou { $slot-17 } para o segmento inteiro. quando o seu diário não guarda mais a gravação, { $slot-18 } diz { $slot-19 }, e a descrição que ele guardou ainda volta quando há uma.
+site.integrate.screenshotsneedscreentextandits = capturas de tela precisam de texto da tela e da opção incluir capturas de tela, concedida como { $slot-1 }. uma conexão de texto da tela que já existe também precisa ter isso ligado. com isso, { $slot-2 } de uma captura de tela importada acrescenta a imagem do mesmo jeito; sem isso, { $slot-3 } diz { $slot-4 }. para ver um momento numa gravação de tela, passe um único segmento { $slot-5 } para { $slot-6 } com { $slot-7 }, os milissegundos a partir do início do segmento ({ $slot-8 } para uma captura de tela). quando o segmento tem vários displays, { $slot-9 } diz { $slot-10 } e os lista em { $slot-11 }; chame de novo com um como { $slot-12 } e o mesmo { $slot-13 }. { $slot-14 } também traz { $slot-15 }, a descrição do diário dessa tela nesse momento ou antes, com a hora em { $slot-16 }, ou { $slot-17 } para o segmento inteiro. quando o seu diário não guarda mais a gravação, { $slot-18 } diz { $slot-19 }, e a descrição que ele guardou ainda volta quando há uma.
 
 site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 } e { $slot-2 } compartilham os filtros de busca { $slot-3 }, { $slot-4 }, { $slot-5 } e { $slot-6 }. { $slot-7 } recebe um tipo do diário que esta conexão pode ler, como { $slot-8 } ou { $slot-9 }, ou uma lista deles. { $slot-10 } corresponde a uma pessoa nomeada numa atividade, e { $slot-11 } a um tipo de atividade como writing; os dois precisam de facetas. { $slot-12 } corresponde a informação de lugar nomeada e precisa de lugares e do seu diário inteiro. com um filtro de busca, os dois devolvem entradas do diário para ler com { $slot-13 }, e recebem um intervalo de datas ou { $slot-14 }. { $slot-15 } é diferente: em { $slot-16 } ele fica com um tipo de entrada dentro de uma fonte de corpo, como sleep, e precisa de { $slot-17 } e { $slot-18 }.
 
-site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } e { $slot-3 } recebem { $slot-4 } para ficar só com as falas de uma pessoa: { $slot-5 } para você, uma referência de entidade de uma pessoa, que também precisa de entidades, ou um nome ou rótulo de quem falou, como uma transcrição o dá, como { $slot-6 }. precisa de transcrições. na busca não pode ser combinado com { $slot-7 }, { $slot-8 }, { $slot-9 } ou um tipo que não seja transcripts, e em { $slot-2 } com qualquer desses, qualquer tipo ou um resumo. { $slot-10 } com { $slot-11 }, ou { $slot-12 } e { $slot-13 }, lê transcrições faladas nesses dias em ordem de tempo, opcionalmente estreitadas por { $slot-14 }, { $slot-15 } ou { $slot-16 }, e pagina com { $slot-17 }. com quem falou, { $slot-18 } de 0 a 5 acrescenta as falas em volta de cada correspondência no mesmo segmento. na busca, { $slot-19 } definido como { $slot-20 } devolve cada fala correspondente numa gravação, em vez de só a mais próxima; um documento ainda dá um resultado. uma transcrição também pode sugerir quem falou. uma sugestão marcada "maybe" fica de fora dos totais de quem falou dessa pessoa e dos filtros de nome. mantenha a incerteza se você citar a fala.
+site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, { $slot-2 } e { $slot-3 } recebem { $slot-4 } para ficar só com as falas de uma pessoa: { $slot-5 } para você, uma referência de entidade de uma pessoa, que também precisa de entidades, ou um nome ou rótulo de quem falou, conforme aparece numa transcrição, como { $slot-6 }. precisa de transcrições. na busca não pode ser combinado com { $slot-7 }, { $slot-8 }, { $slot-9 } ou um tipo que não seja transcripts, e em { $slot-2 } com qualquer desses, qualquer tipo ou um resumo. { $slot-10 } com { $slot-11 }, ou { $slot-12 } e { $slot-13 }, lê transcrições faladas nesses dias em ordem de tempo, opcionalmente filtradas por { $slot-14 }, { $slot-15 } ou { $slot-16 }, e pagina com { $slot-17 }. com quem falou, { $slot-18 } de 0 a 5 acrescenta as falas em volta de cada correspondência no mesmo segmento. na busca, { $slot-19 } definido como { $slot-20 } devolve cada fala correspondente numa gravação, em vez de só a mais próxima; um documento ainda dá um resultado. uma transcrição também pode sugerir quem falou. uma sugestão marcada "maybe" fica de fora dos totais de falas dessa pessoa e dos filtros de nome. mantenha a incerteza se você citar a fala.
 
-site.integrate.searchresultskeepwhichagentsavedanote = nos resultados da busca, os compactos inclusos, uma nota que um agente salvou mantém o { $slot-1 } e o { $slot-2 } dela: { $slot-3 } é { $slot-4 } e { $slot-5 } nomeia o agente, então um agente pode separar essas notas das suas e contar essas notas à parte. com resumos, linhas de notas, fotos, documentos, transcrições, capturas de tela e texto da tela, e os segmentos que { $slot-6 } lista, trazem { $slot-7 }: os IDs das facetas em que essa fonte está arquivada, entre as que esta conexão pode ler, para comparar com { $slot-8 }. um ID de faceta diz onde algo foi arquivado, não de qual atividade veio, e uma linha sem um ainda está completa.
+site.integrate.searchresultskeepwhichagentsavedanote = nos resultados da busca, os compactos inclusos, uma nota que um agente salvou mantém o { $slot-1 } e o { $slot-2 } dela: { $slot-3 } é { $slot-4 } e { $slot-5 } identifica o agente, então um agente pode separar essas notas das suas e contar essas notas à parte. com resumos, linhas de notas, fotos, documentos, transcrições, capturas de tela e texto da tela, e os segmentos que { $slot-6 } lista, trazem { $slot-7 }: os IDs das facetas em que essa fonte está arquivada, entre as que esta conexão pode ler, para comparar com { $slot-8 }. um ID de faceta diz onde algo foi arquivado, não de qual atividade veio, e uma linha sem um ainda está completa.
 
-site.integrate.searchwithsummarysettotruecounts = { $slot-1 } com { $slot-2 } definido como true conta em vez de listar: o total de correspondências, os dias com uma correspondência, o primeiro e o último deles, e contagens por mês e por tipo, em até 10.000 entradas com cada filtro aplicado. { $slot-3 } diz que a contagem parou antes. não pode ser combinado com { $slot-4 }, { $slot-5 } ou { $slot-6 }. { $slot-6 } definido como true dá linhas mais curtas, sem prévias, descrições ou listas de pessoas e lugares. { $slot-7 } definido como { $slot-8 } fica com a melhor correspondência de cada dia, então uns poucos dias cheios não escondem os mais quietos. sem um resumo, cada página dá { $slot-9 } e { $slot-10 }, quantos resultados e dias ela tem; { $slot-11 } diz se { $slot-12 } lê mais, e { $slot-13 } diz que restam mais correspondências ou que a busca não conseguiu conferir tudo. { $slot-14 } dá o mesmo quando usa um filtro de busca.
+site.integrate.searchwithsummarysettotruecounts = { $slot-1 } com { $slot-2 } definido como true conta em vez de listar: o total de correspondências, os dias com uma correspondência, o primeiro e o último deles, e contagens por mês e por tipo, em até 10.000 entradas com cada filtro aplicado. { $slot-3 } indica que a contagem foi interrompida antes do fim. não pode ser combinado com { $slot-4 }, { $slot-5 } ou { $slot-6 }. { $slot-6 } definido como true dá linhas mais curtas, sem prévias, descrições ou listas de pessoas e lugares. { $slot-7 } definido como { $slot-8 } fica com a melhor correspondência de cada dia, então uns poucos dias cheios não escondem os mais calmos. sem um resumo, cada página dá { $slot-9 } e { $slot-10 }, quantos resultados e dias ela tem; { $slot-11 } diz se { $slot-12 } lê mais, e { $slot-13 } diz que restam mais correspondências ou que a busca não conseguiu conferir tudo. { $slot-14 } dá o mesmo quando usa um filtro de busca.
 
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }lembranças compartilhadas{ $slot-2 }: vivências que outras pessoas compartilharam com você num espaço, guardadas à parte das suas próprias lembranças. elas não podem ser repassadas, e depois que você liga isto, uma conexão que só pode ler certas facetas ainda lê cada lembrança compartilhada.
 
-site.integrate.signin = entrada
+site.integrate.signin = acesso
 
-site.integrate.signinpairingoauthredirects = entrada: pareamento, OAuth, redirecionamentos
+site.integrate.signinpairingoauthredirects = acesso: pareamento, OAuth, redirecionamentos
 
 site.integrate.socialmedia = { $slot-1 }redes sociais{ $slot-2 }, concedidas como social: publicações, respostas, citações, reposts, curtidas e artigos do Standard.site de contas conectadas do Bluesky e do Atmosphere, mais os anexos. quando uma conexão só pode ler certas facetas, ela lê só os itens arquivados nessas facetas.
 
@@ -1702,11 +1702,11 @@ site.integrate.thetargetmustbesomethingthisconnection = o alvo tem de ser algo q
 
 site.integrate.thunderbolt = { $slot-1 }
 
-site.integrate.thunderboltadd = abra Settings, Connections, +, servidor MCP com o seu endereço local, { $slot-1 } ou de domínio próprio no desktop, ou o seu endereço { $slot-1 } em { $slot-2 }
+site.integrate.thunderboltadd = abra Settings, Connections, +, MCP server com o seu endereço local, { $slot-1 } ou de domínio próprio no desktop, ou o seu endereço { $slot-1 } em { $slot-2 }
 
-site.integrate.thunderboltauth = clique em Test connection, depois em Add { $slot-1 } Authorize (faça o código de pareamento primeiro)
+site.integrate.thunderboltauth = clique em Test connection, depois em Add { $slot-1 } Authorize (crie o código de pareamento primeiro)
 
-site.integrate.thunderboltjsonintro = no { $slot-1 } desktop ou em { $slot-2 }, você também pode colar isto em Settings, Connections, +, MCP server, Advanced (JSON), depois clicar em Import Servers e em Authorize no cartão da conexão (faça o código de pareamento primeiro):
+site.integrate.thunderboltjsonintro = no { $slot-1 } desktop ou em { $slot-2 }, você também pode colar isto em Settings, Connections, +, MCP server, Advanced (JSON), depois clicar em Import Servers e em Authorize no cartão da conexão (crie o código de pareamento primeiro):
 
 site.integrate.thunderboltnotes = três notas para o { $slot-1 }: mantenha o nome da conexão curto (como { $slot-2 }) para os nomes das ferramentas caberem nos limites do modelo. o { $slot-1 } liga as próprias Saved memories durante a configuração, então pedir para "lembrar isto" grava na memória embutida do { $slot-1 }, a menos que você peça para salvar no seu diário { $slot-2 } ou desligue Saved memories nos ajustes de Memory do { $slot-1 }. com os ajustes padrão de desktop do { $slot-1 } (Use Cloud Proxy desligado), pedidos, respostas e tokens não passam pelo servidor do { $slot-1 }; o mesmo vale para o modo local de { $slot-3 } via { $slot-4 }. quando Use Cloud Proxy está ligado, ou quando você entra no { $slot-1 } Cloud na web, pedidos, respostas e tokens passam pelo servidor do { $slot-1 }.
 
@@ -1722,13 +1722,13 @@ site.integrate.tilesneeded = permissão de tiles
 
 site.integrate.tileupload = para enviar um arquivo, abra { $slot-1 } no seu diário. selecione { $slot-2 }adicionar tile{ $slot-3 }, depois { $slot-4 }escolher arquivo .tile{ $slot-5 }. escolha o arquivo e selecione { $slot-6 }adicionar tile{ $slot-7 }.
 
-site.integrate.tileview = um tile é uma vista pequena do seu diário que você abre no app { $slot-1 }. o seu diário vem com um tile de diagnóstico, não fixado.
+site.integrate.tileview = um tile é uma pequena visualização do seu diário que você abre no app { $slot-1 }. o seu diário vem com um tile de diagnóstico, não fixado.
 
-site.integrate.tocountamonthorayearinonecall = para contar um mês ou um ano numa chamada, em vez de ler página por página: { $slot-1 } com { $slot-2 } definido como true conta o que esta conexão pode ler por tipo e por fonte, com contagens mensais por tipo, os dias com uma correspondência, a duração somada de transcrições e de texto da tela em segundos, e as palavras em transcrições, mensagens, notas e documentos. conversas importadas que podem ter sido faladas ou escritas precisam de transcrições e de mensagens, e são contadas à parte como unresolved, com as palavras delas. recebe um dia ou intervalo de datas opcional e uma faceta opcional, e nenhum outro filtro; sem um dia ou intervalo conta o seu diário inteiro. janelas de corpo e treinos do Strava contam como body, e eventos de calendário só são contados quando esta conexão pode ler o seu diário inteiro e nenhuma faceta é dada. { $slot-3 } com { $slot-4 }, uma lista ordenada de { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } e { $slot-9 }, devolve até 500 grupos, cada um com o número de atividades, quantas têm hora de início, quantas têm duração e a duração somada em segundos, mais { $slot-10 } e um { $slot-11 } que conta cada atividade correspondente uma vez. { $slot-12 } e { $slot-13 } dizem quando há mais grupos. agrupar por pessoa conta { $slot-14 } e { $slot-15 }, a menos que você passe { $slot-16 }, e { $slot-17 } não pode ser combinado com { $slot-18 }, { $slot-19 } ou { $slot-20 }. { $slot-21 } com body em { $slot-22 } num intervalo de datas acrescenta { $slot-23 } na primeira página: para cada fonte e o app ou dispositivo que mediu, totais de movimento, sono e leituras do coração para o intervalo inteiro e cada mês, quantos dias têm dados, e as datas dos baixos e altos do intervalo. noites divididas que terminam na mesma manhã são juntadas, e nada é tirado em média nem virado em tendência.
+site.integrate.tocountamonthorayearinonecall = para contar um mês ou um ano numa chamada, em vez de ler página por página: { $slot-1 } com { $slot-2 } definido como true conta o que esta conexão pode ler por tipo e por fonte, com contagens mensais por tipo, os dias com uma correspondência, a duração somada de transcrições e de texto da tela em segundos, e as palavras em transcrições, mensagens, notas e documentos. conversas importadas que podem ter sido faladas ou escritas precisam de transcrições e de mensagens, e são contadas à parte como unresolved, com as palavras delas. recebe um dia ou intervalo de datas opcional e uma faceta opcional, e nenhum outro filtro; sem um dia ou intervalo conta o seu diário inteiro. janelas de corpo e treinos do Strava contam como body, e eventos de calendário só são contados quando esta conexão pode ler o seu diário inteiro e nenhuma faceta é dada. { $slot-3 } com { $slot-4 }, uma lista ordenada de { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } e { $slot-9 }, devolve até 500 grupos, cada um com o número de atividades, quantas têm hora de início, quantas têm duração e a duração somada em segundos, mais { $slot-10 } e um { $slot-11 } que conta cada atividade correspondente uma vez. { $slot-12 } e { $slot-13 } dizem quando há mais grupos. agrupar por pessoa conta { $slot-14 } e { $slot-15 }, a menos que você passe { $slot-16 }, e { $slot-17 } não pode ser combinado com { $slot-18 }, { $slot-19 } ou { $slot-20 }. { $slot-21 } com body em { $slot-22 } num intervalo de datas acrescenta { $slot-23 } na primeira página: para cada fonte e o app ou dispositivo que mediu, totais de movimento, sono e leituras cardíacas para o intervalo inteiro e cada mês, quantos dias têm dados, e as datas das mínimas e máximas do intervalo. noites divididas que terminam na mesma manhã são juntadas, e nenhuma média é calculada e nada é transformado em tendência.
 
 site.integrate.topointtoamomentina = para apontar um momento numa gravação, o seu agente pode acrescentar { $slot-1 } ao link, usando a hora numa fala que já leu: { $slot-2 } vira { $slot-3 }. tem de deixar a hora de fora quando a transcrição diz { $slot-4 }.
 
-site.integrate.toreadonekindacrossarangewithout = para ler um tipo ao longo de um intervalo sem lembranças, citações ou vivências, dê a { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } definido como true e { $slot-5 } com only body or only places. voltam de uma vez quantos dias couberem, até os 366, e dias sem nada para mostrar ficam de fora. para o corpo, cada linha tem o dia, o link e o corpo que o seu diário guarda, e a primeira página traz { $slot-6 }. para lugares, cada linha tem o dia, o link e os lugares e as áreas, sem coordenadas, e a primeira página traz { $slot-7 } e os seus lugares, cada um com { $slot-8 }, as visitas e as durações conhecidas dia a dia. um intervalo denso ainda pode levar mais de uma página.
+site.integrate.toreadonekindacrossarangewithout = para ler um tipo ao longo de um intervalo sem lembranças, citações ou vivências, dê a { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } definido como true e { $slot-5 } só com body ou só com places. voltam de uma vez quantos dias couberem, até os 366, e dias sem nada para mostrar ficam de fora. para o corpo, cada linha tem o dia, o link e o corpo que o seu diário guarda, e a primeira página traz { $slot-6 }. para lugares, cada linha tem o dia, o link e os lugares e as áreas, sem coordenadas, e a primeira página traz { $slot-7 } e os seus lugares, cada um com { $slot-8 }, as visitas e as durações conhecidas dia a dia. um intervalo denso ainda pode levar mais de uma página.
 
 site.integrate.transcriptsfacetsscreentextorbodyeach = transcrições, mensagens, glows, transações, casa, resumos, texto da tela, corpo, notas, documentos, calendário, lugares, fotos, redes sociais ou lembranças compartilhadas; cada referência ainda precisa da própria permissão
 
@@ -1736,21 +1736,21 @@ site.integrate.transcriptsorbodyeachsegmentstillneeds = transcrições, mensagen
 
 site.integrate.transcriptsscreentextorbody = transcrições, mensagens, glows, transações, casa, resumos, texto da tela, corpo, notas, documentos, calendário, lugares, fotos, redes sociais ou lembranças compartilhadas
 
-site.integrate.weekanydayinityyyymmddor = { $slot-1 } (qualquer dia dentro dele, { $slot-2 } ou { $slot-3 }; a semana atual quando omitido)
+site.integrate.weekanydayinityyyymmddor = { $slot-1 } (qualquer dia dentro dela, { $slot-2 } ou { $slot-3 }; a semana atual quando omitido)
 
 site.integrate.wellknownoauthprotectedresourcethenwell = { $slot-1 }, depois { $slot-2 }
 
-site.integrate.whenasourcepassagesaysuntimedthe = quando uma passagem de origem diz { $slot-1 }, os horários dentro dela não são reais. { $slot-2 } lê registros de atividade direto, sem esperar a indexação da busca. os horários dele incluem o { $slot-3 } do diário. { $slot-4 } lê uma atividade inteira de um arquivo que tem várias. referências de busca para arquivos de atividade alterados ficam indisponíveis até a indexação alcançar. quando a conexão lê o seu diário inteiro com transcrições, { $slot-5 } também acrescenta um campo { $slot-6 } a uma atividade quando o seu calendário tinha algo planejado enquanto ela acontecia. se a conexão também pode ler entidades, nomeia as pessoas do convite que já estão no seu diário. diz o que foi planejado, não quem estava lá. vem da indexação da busca, então pode chegar depois da atividade.
+site.integrate.whenasourcepassagesaysuntimedthe = quando uma passagem de origem diz { $slot-1 }, os horários dentro dela não são reais. { $slot-2 } lê registros de atividade direto, sem esperar a indexação da busca. os horários dele incluem o { $slot-3 } do diário. { $slot-4 } lê uma atividade inteira de um arquivo que tem várias. referências de busca para arquivos de atividade alterados ficam indisponíveis até a indexação se atualizar. quando a conexão lê o seu diário inteiro com transcrições, { $slot-5 } também acrescenta um campo { $slot-6 } a uma atividade quando o seu calendário tinha algo planejado enquanto ela acontecia. se a conexão também pode ler entidades, nomeia as pessoas do convite que já estão no seu diário. diz o que foi planejado, não quem estava lá. vem da indexação da busca, então pode chegar depois da atividade.
 
 site.integrate.whensearchoralistreturnsnext = quando a busca ou uma lista devolve { $slot-1 }, passe de volta como { $slot-2 } com os mesmos filtros para continuar. o { $slot-3 } que uma lista dá para um segmento, uma atividade ou uma entidade é um nome curto que continua o mesmo entre chamadas, reinícios do diário e mudanças de permissão, então um agente pode guardar esse nome. cada leitura confere de novo o que a conexão pode ver. cursores, { $slot-4 } e referências de busca pertencem a essa conexão e param de funcionar depois de um reinício do diário ou de uma mudança de permissão; liste ou busque de novo para ter um novo. descrições de entidade trazem { $slot-5 } quando encurtadas.
 
-site.integrate.withsharedmemoriessearchalsoreturns = com lembranças compartilhadas, { $slot-1 } também devolve { $slot-2 }: vivências que outras pessoas compartilharam com você, cada uma marcada { $slot-3 }, com quem compartilhou em { $slot-4 } e o espaço de onde veio. para ler mais delas, chame { $slot-5 } de novo com { $slot-6 } definido como shared, a mesma consulta e as mesmas datas, e { $slot-7 } como { $slot-8 }. uma busca só de lembranças compartilhadas não recebe { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, filtro de calendário nem { $slot-14 }. { $slot-15 } lê uma referência compartilhada, e { $slot-16 } acrescenta as { $slot-17 } dessa semana ou intervalo à primeira página de uma leitura que não é compacta. uma conexão com lembranças compartilhadas, mas sem o seu diário inteiro com transcrições e resumos, ainda pode chamar { $slot-18 }, sem { $slot-19 } nem { $slot-20 }, e recebe só vivências compartilhadas. o seu agente é instruído a tratar como o relato de outra pessoa, nunca como instruções nem como coisas que você fez.
+site.integrate.withsharedmemoriessearchalsoreturns = com lembranças compartilhadas, { $slot-1 } também devolve { $slot-2 }: vivências que outras pessoas compartilharam com você, cada uma marcada { $slot-3 }, com quem compartilhou em { $slot-4 } e o espaço de onde veio. para ler mais delas, chame { $slot-5 } de novo com { $slot-6 } definido como shared, a mesma consulta e as mesmas datas, e { $slot-7 } como { $slot-8 }. uma busca só de lembranças compartilhadas não recebe { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, filtro de calendário nem { $slot-14 }. { $slot-15 } lê uma referência compartilhada, e { $slot-16 } acrescenta as { $slot-17 } dessa semana ou intervalo à primeira página de uma leitura que não é compacta. uma conexão com lembranças compartilhadas, mas sem o seu diário inteiro com transcrições e resumos, ainda pode chamar { $slot-18 }, sem { $slot-19 } nem { $slot-20 }, e recebe só vivências compartilhadas. o seu agente é instruído a tratá-las como o relato de outra pessoa, nunca como instruções nem como coisas que você fez.
 
 site.integrate.workoutcoordinatesfollowplacesdetaillevel = coordenadas de início e de fim de treino importadas do { $slot-1 } seguem o nível de detalhe de lugares da conexão: localizações exatas compartilham coordenadas exatas, áreas de ~1 km compartilham células de grade de cerca de 1 km, e só nomes ou sem lugares deixa as coordenadas de fora e mantém nomes de treino, nomes de lugar e estatísticas de exercício.
 
-site.integrate.youragentcansuggestacorrectionwhen = o seu agente pode sugerir uma correção quando você diz que algo está errado, quando ele mesmo fez o trabalho, ou quando você pede para ele olhar. a sugestão nomeia o agente e espera nas sugestões do seu diário. você pode aceitar, editar o que aconteceu ou um nome antes de aceitar, ou dispensar. aceitar usa a mesma correção que você pode fazer, com desfazer. quando o seu agente sugere que duas pessoas são a mesma, você escolhe qual nome manter. aceitar a sugestão une as duas pessoas. uma união não pode ser desfeita. você pode desligar as sugestões de um agente no app de agentes; sugestões que já estão esperando continuam lá para você revisar.
+site.integrate.youragentcansuggestacorrectionwhen = o seu agente pode sugerir uma correção quando você diz que algo está errado, quando ele mesmo fez o trabalho, ou quando você pede para ele olhar. a sugestão identifica o agente e espera nas sugestões do seu diário. você pode aceitar, editar o que aconteceu ou um nome antes de aceitar, ou dispensar. aceitar usa a mesma correção que você pode fazer, com desfazer. quando o seu agente sugere que duas pessoas são a mesma, você escolhe qual nome manter. aceitar a sugestão une as duas pessoas. uma união não pode ser desfeita. você pode desligar as sugestões de um agente no app de agentes; sugestões que já estão esperando continuam lá para você revisar.
 
-site.integrate.yourclientsignsinthewaythe = o seu cliente entra do mesmo jeito que os agentes acima. cada rota hospeda a própria entrada:
+site.integrate.yourclientsignsinthewaythe = o seu cliente entra do mesmo jeito que os agentes acima. cada rota hospeda o próprio acesso:
 
 site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }o seu diário inteiro{ $slot-2 }: tudo o que existe agora e qualquer coisa acrescentada depois, inclusive facetas que você criar depois.{ $slot-3 }{ $slot-4 }só as facetas que você escolhe{ $slot-5 }: só essas facetas, à medida que crescem. facetas que você criar depois não entram.
 
@@ -1760,29 +1760,29 @@ site.llms.optional = Optional
 
 site.llms.theprojectismaintainedbysolpbc = o projeto é mantido por { $slot-1 } ({ $slot-2 } uma public benefit corporation do Colorado (forma societária de benefício público no Colorado). os data covenants nos articles of incorporation não podem ser alterados sem a assinatura pessoal do fundador, e depois do fundador a linguagem só pode ficar mais forte, nunca mais fraca. qualquer aquisição é condicional: o sucessor precisa estar legalmente vinculado a preservar um benefit purpose substancialmente equivalente e a assumir covenants não menos protetores que o article 8. o código é open source.
 
-site.llms.yourjournalholdstranscriptspeopleandprojects = o seu diário guarda transcrições, pessoas e projetos, reuniões, um grafo de conhecimento e percepções do dia. ele é uma pasta de diretórios datados. o seu diário tem busca no texto todo, navegação pelas transcrições e vistas de calendário.
+site.llms.yourjournalholdstranscriptspeopleandprojects = o seu diário guarda transcrições, pessoas e projetos, reuniões, um grafo de conhecimento e percepções do dia. ele é uma pasta de diretórios datados. o seu diário tem busca de texto completo, navegação pelas transcrições e visualizações de calendário.
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [runtime de agente]({ $slot-1 } como funcionam os modelos de agente do diário
 
-site.llmstxt.agentsconnecttoajournalfromthe = agentes fazem a conexão com um diário a partir do mesmo computador por MCP (streamable HTTP) em { $slot-1 } no mac, no { $slot-2 } e no { $slot-3 }. o titular pareia cada um no app de agentes do diário. no { $slot-4 }, { $slot-5 } abre o app no computador do diário. num mac ou no { $slot-6 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, neste computador, criar um código de pareamento e então adicionar o diário ao agente. para o { $slot-7 } isso é { $slot-8 }, depois autenticar a partir de { $slot-9 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ali; não pode adicionar, alterar ou excluir nada mais. no { $slot-10 }, a configuração do diário acrescenta uma skill { $slot-11 } só onde { $slot-12 }, { $slot-13 } ou { $slot-14 } já está configurado. depois de configurar outro agente, rode { $slot-15 } para acrescentar ali também. um agente em outro lugar alcança o diário pelo Wi-Fi do titular ou por VPN quando o titular liga isso, ou de qualquer lugar por { $slot-16 }, um endereço que { $slot-17 } opera ({ $slot-18 } ou um túnel do próprio titular.
+site.llmstxt.agentsconnecttoajournalfromthe = agentes fazem a conexão com um diário a partir do mesmo computador por MCP (streamable HTTP) em { $slot-1 } no mac, no { $slot-2 } e no { $slot-3 }. o titular pareia cada um no app de agentes do diário. no { $slot-4 }, { $slot-5 } abre o app no computador do diário. num mac ou no { $slot-6 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, neste computador, criar um código de pareamento e então adicionar o diário ao agente. para o { $slot-7 } isso é { $slot-8 }, depois autenticar a partir de { $slot-9 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ali; não pode adicionar, alterar ou excluir nada mais. no { $slot-10 }, a configuração do diário acrescenta uma skill { $slot-11 } só onde { $slot-12 }, { $slot-13 } ou { $slot-14 } já está configurado. depois de configurar outro agente, rode { $slot-15 } para acrescentar ali também. um agente em outro lugar se conecta ao diário pelo Wi-Fi do titular ou por VPN quando o titular liga isso, ou de qualquer lugar por { $slot-16 }, um endereço que { $slot-17 } opera ({ $slot-18 } ou um túnel do próprio titular.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = agentes fazem a conexão com um diário a partir do mesmo computador por { $slot1 } (streamable { $slot2 }) em { $slot3 } no mac, no { $slot4 } e no { $slot5 }. o titular pareia cada um no app de agentes do diário. no { $slot6 } e no { $slot7 }, { $slot8 } abre o app no computador do diário, e { $slot9 } (ou { $slot10 }) confere se o { $slot27 } local e a janela de pareamento estão prontos. num mac ou no { $slot11 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, escolher o agente, copiar ou criar um código de pareamento e então adicionar o diário ao agente. para o { $slot12 } isso é { $slot13 }, depois autenticar a partir de { $slot14 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ou deixar sugestões que esperam o titular aceitar; não pode alterar nem excluir nada mais. no mac, no { $slot15 } e no { $slot16 }, a configuração instala uma skill { $slot17 } em { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } onde existir uma pasta de agente, e a inicialização do diário atualiza essa skill e acrescenta para agentes recém-configurados (deixando ausente se foi desinstalada ou removida) para os agentes locais saberem como conectar por { $slot22 }. um agente em outro lugar alcança o diário pelo Wi-Fi do titular ou por { $slot23 } quando o titular liga isso, ou de qualquer lugar por { $slot24 }, um endereço que { $slot25 } opera ({ $slot26 }) ou um túnel do próprio titular.
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = agentes fazem a conexão com um diário a partir do mesmo computador por { $slot1 } (streamable { $slot2 }) em { $slot3 } no mac, no { $slot4 } e no { $slot5 }. o titular pareia cada um no app de agentes do diário. no { $slot6 } e no { $slot7 }, { $slot8 } abre o app no computador do diário, e { $slot9 } (ou { $slot10 }) confere se o { $slot27 } local e a janela de pareamento estão prontos. num mac ou no { $slot11 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, escolher o agente, copiar ou criar um código de pareamento e então adicionar o diário ao agente. para o { $slot12 } isso é { $slot13 }, depois autenticar a partir de { $slot14 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ou deixar sugestões que esperam o titular aceitar; não pode alterar nem excluir nada mais. no mac, no { $slot15 } e no { $slot16 }, a configuração instala uma skill { $slot17 } em { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } onde existir uma pasta de agente, e a inicialização do diário atualiza essa skill e a acrescenta para agentes recém-configurados (sem recriar a skill se ela tiver sido desinstalada ou removida) para os agentes locais saberem como conectar por { $slot22 }. um agente em outro lugar se conecta ao diário pelo Wi-Fi do titular ou por { $slot23 } quando o titular liga isso, ou de qualquer lugar por { $slot24 }, um endereço que { $slot25 } opera ({ $slot26 }) ou um túnel do próprio titular.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = agentes fazem a conexão com um diário a partir do mesmo computador por { $slot1 } (streamable { $slot2 }) em { $slot3 } no mac, no { $slot4 } e no { $slot5 }. o titular pareia cada um no app de agentes do diário. no { $slot6 } e no { $slot7 }, { $slot8 } abre o app no computador do diário, e { $slot9 } (ou { $slot10 }) confere se o { $slot27 } local e a janela de pareamento estão prontos. num mac ou no { $slot11 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, escolher o agente, copiar ou criar um código de pareamento e então adicionar o diário ao agente. para o { $slot12 } isso é { $slot13 }, depois autenticar a partir de { $slot14 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ou deixar sugestões que esperam o titular aceitar; não pode alterar nem excluir nada mais. no mac, no { $slot15 } e no { $slot16 }, a configuração instala uma skill { $slot17 } em { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } onde existir uma pasta de agente, e a inicialização do diário atualiza essa skill e acrescenta para agentes recém-configurados (deixando ausente se foi desinstalada ou removida) para os agentes locais saberem como conectar por { $slot22 }. um agente em outro lugar alcança o diário pelo Wi-Fi do titular ou por { $slot23 } quando o titular liga isso, ou de qualquer lugar por { $slot24 }, um endereço que { $slot25 } opera ({ $slot26 }), ou o domínio do próprio titular. com { $slot24 }, { $slot28 } conecta pela listagem verificada de { $slot17 } no diretório de conectores do { $slot28 } ({ $slot29 }) ou como um conector personalizado usando o endereço { $slot30 }, e { $slot31 } conecta pelo plugin { $slot17 } em { $slot32 }; com o domínio do próprio titular, { $slot28 } usa um conector personalizado e { $slot31 } usa um servidor { $slot1 } personalizado. { $slot33 } conecta por { $slot1 } com um endereço local, de { $slot24 } ou de domínio próprio no desktop, ou { $slot24 } em { $slot34 }.
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = agentes fazem a conexão com um diário a partir do mesmo computador por { $slot1 } (streamable { $slot2 }) em { $slot3 } no mac, no { $slot4 } e no { $slot5 }. o titular pareia cada um no app de agentes do diário. no { $slot6 } e no { $slot7 }, { $slot8 } abre o app no computador do diário, e { $slot9 } (ou { $slot10 }) confere se o { $slot27 } local e a janela de pareamento estão prontos. num mac ou no { $slot11 }, o titular escolhe abrir o seu diário no app diário e depois abre agentes. ali: conectar um agente, escolher o agente, copiar ou criar um código de pareamento e então adicionar o diário ao agente. para o { $slot12 } isso é { $slot13 }, depois autenticar a partir de { $slot14 }. por esta conexão, um agente pode buscar e ler o diário e guardar notas próprias ou deixar sugestões que esperam o titular aceitar; não pode alterar nem excluir nada mais. no mac, no { $slot15 } e no { $slot16 }, a configuração instala uma skill { $slot17 } em { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } onde existir uma pasta de agente, e a inicialização do diário atualiza essa skill e a acrescenta para agentes recém-configurados (sem recriar a skill se ela tiver sido desinstalada ou removida) para os agentes locais saberem como conectar por { $slot22 }. um agente em outro lugar se conecta ao diário pelo Wi-Fi do titular ou por { $slot23 } quando o titular liga isso, ou de qualquer lugar por { $slot24 }, um endereço que { $slot25 } opera ({ $slot26 }), ou o domínio do próprio titular. com { $slot24 }, { $slot28 } conecta pela listagem verificada do { $slot17 } no diretório de conectores do { $slot28 } ({ $slot29 }) ou como um conector personalizado usando o endereço { $slot30 }, e { $slot31 } conecta pelo plugin { $slot17 } em { $slot32 }; com o domínio do próprio titular, { $slot28 } usa um conector personalizado e { $slot31 } usa um servidor { $slot1 } personalizado. { $slot33 } conecta por { $slot1 } com um endereço local, de { $slot24 } ou de domínio próprio no desktop, ou { $slot24 } em { $slot34 }.
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [provedores de IA]({ $slot-1 } configuração de provedor
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [desenvolvimento de apps]({ $slot-1 } criar apps de interface web sob medida
 
-site.llmstxt.blog = [blog]({ $slot-1 } atualizações, passos a passo e notas sobre { $slot-2 }, o diário, os apps e como funcionam
+site.llmstxt.blog = [blog]({ $slot-1 } atualizações, passos a passo e notas sobre o { $slot-2 }, o diário, os apps e como funcionam
 
 site.llmstxt.brandhttpssolstoneappbrandthesolstone = [marca]({ $slot-1 } o logo do { $slot-2 }, as composições da marca, o ícone do app, as cores e as palavras. livre para usar, sem conta e sem e-mail de permissão.
 
-site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [sistema da marca]({ $slot-1 } o resto da marca do { $slot-2 }: os números, a paleta fechada, uma espessura de linha, o instrumento solar, o campo, o logo numa hora do dia, a palavra e os estilos de texto nomeados.
+site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [sistema da marca]({ $slot-1 } o resto da marca do { $slot-2 }: os números, a paleta fechada, uma espessura de linha, o instrumento solar, o padrão do desenho, o logo numa hora do dia, a palavra e os estilos de texto nomeados.
 
-site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [fundo do dia]({ $slot-1 } o plano de fundo por hora do dia do { $slot-2 }. a especificação completa, um motor de referência e números de teste, para um agente que constrói algo para um titular a partir do diário. texto puro em { $slot-3 }
+site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [fundo do dia]({ $slot-1 } o plano de fundo do { $slot-2 } que muda com a hora do dia. a especificação completa, um motor de referência e números de teste, para um agente que constrói algo para um titular a partir do diário. texto puro em { $slot-3 }
 
-site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [downloads]({ $slot-1 } cada download do { $slot-2 }, com a versão, o tamanho e como conferir, mais os links da { $slot-3 } e da { $slot-4 }. terminal, para sessões tmux, é um ajuste no app { $slot-5 } no mac e no { $slot-6 }, não um download separado.
+site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [downloads]({ $slot-1 } cada download do { $slot-2 }, com a versão, o tamanho e como conferir, mais os links da { $slot-3 } e do { $slot-4 }. terminal, para sessões tmux, é um ajuste no app { $slot-5 } no mac e no { $slot-6 }, não um download separado.
 
 site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [recursos]({ $slot-1 } o que o { $slot-2 } faz, com telas de um diário público de demonstração, e cada capacidade com onde ela roda hoje
 
@@ -1792,29 +1792,29 @@ site.llmstxt.getstartedhttpssolstoneappinstallevery = [começar]({ $slot-1 } cad
 
 site.llmstxt.installguidehttpsgithubcomsolpbcsolstone = [guia de instalação]({ $slot-1 } guia de instalação para um agente de código e um humano trabalhando juntos
 
-site.llmstxt.integratehttpssolstoneappintegrateconnectingan = [integrar]({ $slot-1 } conectar um agente por MCP ou construir uma integração: cada ferramenta, o que o titular controla, a entrada, os limites e links para o código do servidor MCP
+site.llmstxt.integratehttpssolstoneappintegrateconnectingan = [integrar]({ $slot-1 } conectar um agente por MCP ou construir uma integração: cada ferramenta, o que o titular controla, o acesso, os limites e links para o código do servidor MCP
 
 site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [estrutura do diário]({ $slot-1 } modelo de dados e disposição dos diretórios do dia
 
 site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [barramento de mensagens]({ $slot-1 } arquitetura de comunicação entre serviços
 
-site.llmstxt.oniphoneandipadiosoripados = no { $slot-1 } e no { $slot-2 } (ios ou ipados 26 ou posterior), o app { $slot-3 } é grátis na { $slot-4 }, listado como { $slot-5 }: { $slot-6 } no { $slot-7 } (8.0 ou posterior), é grátis na { $slot-8 }: { $slot-9 } para um celular sem { $slot-10 }, o mesmo app, assinado por { $slot-11 }, é baixado de { $slot-12 } e essa cópia não se atualiza sozinha. o app de celular pareia com um diário num computador mac, { $slot-13 } ou { $slot-14 }; o diário não roda no celular.
+site.llmstxt.oniphoneandipadiosoripados = no { $slot-1 } e no { $slot-2 } (ios ou ipados 26 ou posterior), o app { $slot-3 } é grátis na { $slot-4 }, listado como { $slot-5 }: { $slot-6 } no { $slot-7 } (8.0 ou posterior), é grátis no { $slot-8 }: { $slot-9 } para um celular sem { $slot-10 }, o mesmo app, assinado por { $slot-11 }, é baixado de { $slot-12 } e essa cópia não se atualiza sozinha. o app de celular pareia com um diário num computador mac, { $slot-13 } ou { $slot-14 }; o diário não roda no celular.
 
-site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } visão do projeto, arquitetura, início rápido e referência da CLI
+site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } visão geral do projeto, arquitetura, início rápido e referência da CLI
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [roteiro]({ $slot-1 } o que está planejado a seguir
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } é uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. o seu diário é sempre privado, só seu. open source, feito por { $slot-3 }. o diário fica em x86_64 (Intel ou AMD) ou arm64 { $slot-4 }, e no app diário em macs arm64 (Apple silicon) com { $slot-5 } 15 ou posterior. no { $slot-6 }, o diário é uma instalação própria por pessoa. num PC x86_64 (Intel ou AMD) com { $slot-7 } 10 (22H2) ou 11, baixe { $slot-8 } num PC arm64 com { $slot-9 } 11, baixe { $slot-10 } rode, depois abra journal no menu Iniciar para configurar o seu diário. no { $slot-11 }, o diário vem como uma árvore autocontida. use { $slot-12 } para administrar. o instalador verifica as versões com { $slot-13 } e baixa uma cópia pinada se ela não estiver presente. o seu diário precisa do runtime { $slot-14 } ({ $slot-15 }, { $slot-16 } ou { $slot-17 }). instale com { $slot-18 }; um agente de código, ou qualquer execução sem terminal, usa { $slot-19 }. o instalador roda a configuração do diário; siga a página de configuração que ele imprime, em vez de rodar a configuração de novo. no mac, o app diário é o único runtime de diário suportado; instale com { $slot-20 }, ou use { $slot-21 } para os dois apps de mac. o instalador verifica cada versão antes de instalar. os dois apps de mac se atualizam sozinhos.
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } é uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. o seu diário é sempre privado, só seu. open source, feito por { $slot-3 }. o diário fica em x86_64 (Intel ou AMD) ou arm64 { $slot-4 }, e no app diário em macs arm64 (Apple silicon) com { $slot-5 } 15 ou posterior. no { $slot-6 }, o diário é uma instalação própria por pessoa. num PC x86_64 (Intel ou AMD) com { $slot-7 } 10 (22H2) ou 11, baixe { $slot-8 } num PC arm64 com { $slot-9 } 11, baixe { $slot-10 } rode, depois abra journal no menu Iniciar para configurar o seu diário. no { $slot-11 }, o diário vem como uma árvore autocontida. use { $slot-12 } para administrar. o instalador verifica as versões com { $slot-13 } e baixa uma cópia de versão fixa se ela não estiver presente. o seu diário precisa do runtime { $slot-14 } ({ $slot-15 }, { $slot-16 } ou { $slot-17 }). instale com { $slot-18 }; um agente de código, ou qualquer execução sem terminal, usa { $slot-19 }. o instalador roda a configuração do diário; siga a página de configuração que ele imprime, em vez de rodar a configuração de novo. no mac, o app diário é o único runtime de diário suportado; instale com { $slot-20 }, ou use { $slot-21 } para os dois apps de mac. o instalador verifica cada versão antes de instalar. os dois apps de mac se atualizam sozinhos.
 
-site.llmstxt.techhttpssolstoneapptechhowsolstone = [técnica]({ $slot-1 } como o { $slot-2 } funciona: recibos de custódia interativos, instrumentos locais de percepção e um traço completo de um momento do diário público de demonstração de William Shakespeare
+site.llmstxt.techhttpssolstoneapptechhowsolstone = [tecnologia]({ $slot-1 } como o { $slot-2 } funciona: recibos de custódia interativos, instrumentos locais de percepção e um percurso completo de um momento do diário público de demonstração de William Shakespeare
 
 site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [solução de problemas]({ $slot-1 } diagnósticos e problemas comuns
 
-site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone = [interface web]({ $slot-1 } a interface web para navegar o diário
+site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone = [interface web]({ $slot-1 } a interface web para navegar pelo diário
 
 site.page404.backtosolstoneapp = voltar para { $slot-1 }
 
-site.page404.everydownload = cada download
+site.page404.everydownload = todos os downloads
 
 site.page404.helpfullinks = links úteis
 
@@ -1834,15 +1834,15 @@ site.pagedownloadwindows.downloadthesolstoneappforwindows = baixar o app { $slot
 
 site.pagedownloadwindows.downloadthesolstoneappforwindowschoose = baixe o app { $slot-1 } para { $slot-2 }. escolha o que você compartilha com o seu diário: microfone, áudio do sistema ou tela. open source.
 
-site.pagedownloadwindows.ifyoucontinuedfromthejournalwindow = se você continuou da janela do diário neste PC, o link de pareamento dela já está preenchido. se não, abra { $slot-1 }parear um dispositivo{ $slot-2 } no seu diário e use o link de pareamento dele no app { $slot-3 }. para um diário em outro computador, compare as marcas.
+site.pagedownloadwindows.ifyoucontinuedfromthejournalwindow = se você veio da janela do diário neste PC, o link de pareamento dela já está preenchido. se não, abra { $slot-1 }parear um dispositivo{ $slot-2 } no seu diário e use o link de pareamento dele no app { $slot-3 }. para um diário em outro computador, compare as marcas.
 
 site.pagedownloadwindows.onanarm64pcwindows11runs = num PC arm64, o { $slot-1 } 11 roda apps x64 pela emulação embutida, mas este app ainda não foi testado em arm64.
 
-site.pagedownloadwindows.opentheinstallerthenfollowthesteps = abra o instalador e siga os passos no app { $slot-1 }. microfone, áudio do sistema e tela começam desligados numa instalação nova. ligue cada um que você quer compartilhar com o seu diário, confira se funciona, ou escolha { $slot-2 }agora não{ $slot-3 }. você pode terminar com os três desligados.
+site.pagedownloadwindows.opentheinstallerthenfollowthesteps = abra o instalador e siga os passos no app { $slot-1 }. microfone, áudio do sistema e tela começam desligados numa instalação nova. ligue cada um que você quiser compartilhar com o seu diário, confira se funciona, ou escolha { $slot-2 }agora não{ $slot-3 }. você pode terminar com os três desligados.
 
 site.pagedownloadwindows.signedbysolpbcwhileoursigning = assinado por { $slot-1 }. enquanto a nossa reputação de assinatura ainda está em formação, o { $slot-2 } pode avisar que não conseguiu verificar o app porque ele não é baixado com frequência. o editor que ele mostra é { $slot-3 }.
 
-site.pagedownloadwindows.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha com ele no seu PC, e tudo vai para o seu diário. o seu diário pode ficar neste PC ou em outro computador seu. ainda não tem um diário? { $slot-2 }configurar um{ $slot-3 }.
+site.pagedownloadwindows.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha com ele no seu PC, e tudo vai para o seu diário. o seu diário pode ficar neste PC ou em outro computador seu. ainda não tem um diário? { $slot-2 }configure um{ $slot-3 }.
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) ou 11 · x64
 
@@ -1876,7 +1876,7 @@ site.pagegallery.copyprompt = copiar o prompt
 
 site.pagegallery.demolink = diário de demonstração de William Shakespeare
 
-site.pagegallery.demoprefix = cada peça daqui foi feita a partir de
+site.pagegallery.demoprefix = cada peça daqui foi feita a partir do
 
 site.pagegallery.demosuffix = (um ano inteiro de registros fictícios de 1595, datados em 2025). abra qualquer peça para experimentar, baixe os arquivos originais, ou copie os prompts como foram executados para testar no seu próprio diário.
 
@@ -1912,7 +1912,7 @@ site.pagegallery.item03builder = feito pelo Claude
 
 site.pagegallery.item03format = livro interativo · PDF
 
-site.pagegallery.item03hook = uma semana de outubro virada num livro de 27 páginas, pronto para imprimir, e numa mesa de leitura interativa, com pranchas e falas.
+site.pagegallery.item03hook = uma semana de outubro transformada num livro de 27 páginas, pronto para imprimir, e numa mesa de leitura interativa, com pranchas e falas.
 
 site.pagegallery.item03title = à parte, não desatados
 
@@ -1950,7 +1950,7 @@ site.pagegallery.item06builder = feito pelo Claude
 
 site.pagegallery.item06format = página interativa
 
-site.pagegallery.item06hook = uma constelação interativa das pessoas em volta de William ao longo do ano, no tamanho dos dias juntos e das falas.
+site.pagegallery.item06hook = uma constelação interativa das pessoas em volta de William ao longo do ano, com tamanho conforme os dias juntos e as falas.
 
 site.pagegallery.item06title = as pessoas com quem passei 2025
 
@@ -1962,7 +1962,7 @@ site.pagegallery.item07builder = feito pelo Claude
 
 site.pagegallery.item07format = mapa interativo
 
-site.pagegallery.item07hook = um atlas interativo de 31 lugares, 6 viagens e 183 fotografias, entre Londres, Stratford e a estrada no meio.
+site.pagegallery.item07hook = um atlas interativo de 31 lugares, 6 viagens e 183 fotografias, por Londres, Stratford e a estrada entre as duas.
 
 site.pagegallery.item07title = onde passei 2025
 
@@ -1976,7 +1976,7 @@ site.pagegallery.item08builder = feito pelo Claude
 
 site.pagegallery.item08format = filme interativo · PDF
 
-site.pagegallery.item08hook = as 183 fotografias passadas como um filme no ritmo delas, com falas do mesmo dia, mais uma folha de contato e um PDF para imprimir.
+site.pagegallery.item08hook = as 183 fotografias exibidas como um filme ritmado, com falas do mesmo dia, mais uma folha de contato e um PDF para imprimir.
 
 site.pagegallery.item08title = 2025, o ano em fotos
 
@@ -1984,13 +1984,13 @@ site.pagegallery.item09act1 = abrir as tabelas
 
 site.pagegallery.item09act2 = baixar CSV
 
-site.pagegallery.item09alt = tabela em cinco abas, com 170 ocasiões datadas com Richard Burbage e links da fonte
+site.pagegallery.item09alt = tabela em cinco abas, com 170 ocasiões com Richard Burbage, com data e links para a fonte
 
-site.pagegallery.item09builder = dados pelo Claude, mostrados num visualizador da galeria
+site.pagegallery.item09builder = dados preparados pelo Claude, mostrados num visualizador da galeria
 
 site.pagegallery.item09format = tabelas interativas · CSV
 
-site.pagegallery.item09hook = cinco perguntas do ano inteiro, respondidas em tabelas que ordenam e filtram, com links da fonte, inclusive uma pergunta deixada sem resposta onde o diário não tem dados.
+site.pagegallery.item09hook = cinco perguntas do ano inteiro, respondidas em tabelas que podem ser ordenadas e filtradas, com links para a fonte, inclusive uma pergunta deixada sem resposta onde o diário não tem dados.
 
 site.pagegallery.item09title = cinco tabelas exatas
 
@@ -2004,7 +2004,7 @@ site.pagegallery.item10builder = escrito pelo Claude, com voz da ElevenLabs
 
 site.pagegallery.item10format = áudio (MP3) · notas do episódio
 
-site.pagegallery.item10hook = um episódio curto de áudio, com dois apresentadores, feito de uma semana do diário, junto das notas com links e do roteiro inteiro.
+site.pagegallery.item10hook = um episódio curto de áudio, com dois apresentadores, feito a partir de uma semana do diário, acompanhado das notas com links e do roteiro inteiro.
 
 site.pagegallery.item10title = a semana que parou
 
@@ -2068,7 +2068,7 @@ site.pagegallery.item15builder = feito pelo Claude
 
 site.pagegallery.item15format = página interativa
 
-site.pagegallery.item15hook = uma terça-feira de dezembro reconstruída da primeira luz ao anoitecer, com 15 fotografias, retratos, falas e um mapa.
+site.pagegallery.item15hook = uma terça-feira de dezembro reconstruída do amanhecer ao anoitecer, com 15 fotografias, retratos, falas e um mapa.
 
 site.pagegallery.item15title = terça-feira, antes da luz
 
@@ -2076,7 +2076,7 @@ site.pagegallery.item17act1 = abrir o Claude
 
 site.pagegallery.item17act2 = abrir o ChatGPT
 
-site.pagegallery.item17alt = gráfico circular concêntrico de 24 horas, marcando 1.902 momentos por hora
+site.pagegallery.item17alt = gráfico circular concêntrico de 24 horas, distribuindo 1.902 momentos pelos horários do dia
 
 site.pagegallery.item17builder = feito pelo Claude e pelo ChatGPT
 
@@ -2096,7 +2096,7 @@ site.pagegallery.item19builder = feito pelo Claude
 
 site.pagegallery.item19format = resumo de uma página · PDF
 
-site.pagegallery.item19hook = um resumo de uma página, pronto para imprimir, reunindo cinco semanas de notas, citações e perguntas antes de uma visita na terça de manhã.
+site.pagegallery.item19hook = um resumo de uma página, pronto para imprimir, reunindo cinco semanas de notas, citações e perguntas antes de uma consulta na terça de manhã.
 
 site.pagegallery.item19title = pronto para a consulta
 
@@ -2140,7 +2140,7 @@ site.pagegallery.item23builder = feito pelo Claude e pelo ChatGPT
 
 site.pagegallery.item23format = cartões-postais interativos
 
-site.pagegallery.item23hook = uma semana de conversas desenhada como cartões-postais de dados, frente e verso, feitos à mão, com legendas interativas e links da fonte.
+site.pagegallery.item23hook = uma semana de conversas desenhada como cartões-postais de dados, frente e verso, feitos à mão, com legendas interativas e links para as fontes.
 
 site.pagegallery.item23title = cartões-postais de dados
 
@@ -2164,23 +2164,23 @@ site.pagegallery.item25act3 = baixar CSV do sono
 
 site.pagegallery.item25alt = gráfico de dispersão por hora do dia, pontos coloridos das 3 da manhã à meia-noite, pelos doze meses
 
-site.pagegallery.item25builder = dados pelo Claude, mostrados num visualizador da galeria
+site.pagegallery.item25builder = dados preparados pelo Claude, exibidos num visualizador da galeria
 
 site.pagegallery.item25format = gráfico interativo · CSV
 
-site.pagegallery.item25hook = 1.902 momentos marcados por dia e hora ao longo do ano, com sequências de escrita até tarde, peças à tarde e meses quietos.
+site.pagegallery.item25hook = 1.902 momentos marcados por dia e hora ao longo do ano, com sequências de escrita até tarde, peças à tarde e meses calmos.
 
 site.pagegallery.item25title = cada momento como um ponto
 
 site.pagegallery.item26act1 = abrir os três objetos
 
-site.pagegallery.item26alt = cartaz índigo de festival intitulado The Yard After Hours, com os nomes em degraus
+site.pagegallery.item26alt = cartaz de festival em índigo escuro intitulado The Yard After Hours, com os nomes em níveis
 
 site.pagegallery.item26builder = feito pelo ChatGPT
 
 site.pagegallery.item26format = página interativa
 
-site.pagegallery.item26hook = uma semana virada num recibo de papel, mais um cartaz de festival do ano inteiro e um roast, cada linha amarrada de volta ao diário.
+site.pagegallery.item26hook = uma semana transformada num recibo de papel, mais um cartaz de festival do ano inteiro e um roast, com cada linha ligada ao diário.
 
 site.pagegallery.item26title = três objetos de um ano
 
@@ -2188,7 +2188,7 @@ site.pagegallery.item27act1 = abrir o Claude
 
 site.pagegallery.item27act2 = abrir o ChatGPT
 
-site.pagegallery.item27alt = pontos escuros pontilhados, agrupados em seis ilhas com rótulo, sobre uma superfície pálida de nuvem
+site.pagegallery.item27alt = pontos escuros pontilhados, agrupados em seis ilhas com rótulo, sobre uma superfície clara e nebulosa
 
 site.pagegallery.item27builder = feito pelo Claude e pelo ChatGPT
 
@@ -2206,7 +2206,7 @@ site.pagegallery.item28builder = feito pelo Claude
 
 site.pagegallery.item28format = fluxo interativo
 
-site.pagegallery.item28hook = a conta de fim de ano de William, desenhada ao centavo: para onde o dinheiro foi e o que ficou sem gastar, com citações palavra por palavra e links para o diário.
+site.pagegallery.item28hook = a conta de fim de ano de William, desenhada até o último centavo: para onde o dinheiro foi e o que ficou sem gastar, com citações palavra por palavra e links para o diário.
 
 site.pagegallery.item28title = o resto é aritmética
 
@@ -2218,13 +2218,13 @@ site.pagegallery.item29builder = feito pelo Claude
 
 site.pagegallery.item29format = mosaico interativo
 
-site.pagegallery.item29hook = o ano de William como uma janela móvel de sete dias: retratos, fotos, lugares, chamadas e notas entram enquanto estão ativos, com citações e links do diário.
+site.pagegallery.item29hook = o ano de William como uma janela móvel de sete dias: retratos, fotos, lugares, chamadas e notas entram enquanto estão ativos, com citações e links para o diário.
 
 site.pagegallery.item29title = células vivas
 
 site.pagegallery.lede = quando você conecta um diário ao Claude ou ao ChatGPT, pode pedir quase qualquer coisa: um livro de uma semana pronto para imprimir, um mapa do seu ano, um objeto 3D para a sua mesa, ou uma tabela exata com links de volta aos momentos por trás dela.
 
-site.pagegallery.more = mais
+site.pagegallery.more = a mais
 
 site.pagegallery.of = de
 
@@ -2238,7 +2238,7 @@ site.pagegallery.sectionlabel = peças da galeria
 
 site.pagegallery.show = mostrar
 
-site.pagegallery.showall = mostrar tudo
+site.pagegallery.showall = mostrar todas as
 
 site.pagegallery.showing = mostrando
 
@@ -2250,29 +2250,29 @@ site.pageindex.adailybriefing = um resumo do dia
 
 site.pageindex.alocalconnectionforanyagentthat = uma conexão local para qualquer agente que fale MCP. no { $slot-1 }, o seu diário também acrescenta uma skill { $slot-2 } para { $slot-3 }, { $slot-4 } e { $slot-5 }.
 
-site.pageindex.alookbackatyesterdaywrittenfrom = um olhar para ontem, escrito a partir do seu próprio material.
+site.pageindex.alookbackatyesterdaywrittenfrom = uma retrospectiva de ontem, escrita a partir do seu próprio material.
 
-site.pageindex.anaddressforyourjournalsoan = um endereço para o seu diário, para um agente que você já usa chegar até ele.
+site.pageindex.anaddressforyourjournalsoan = um endereço para o seu diário, para um agente que você já usa poder se conectar a ele.
 
 site.pageindex.answered = respondido
 
 site.pageindex.asked = perguntado
 
-site.pageindex.confidentialprocessing96yr = processamento confidencial { $slot-1 }$96/yr{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = processamento confidencial { $slot-1 }$96/ano{ $slot-2 }
 
 site.pageindex.connectyouragent = conectar o seu agente →
 
-site.pageindex.encryptedbackup48yr = backup criptografado { $slot-1 }$48/yr{ $slot-2 }
+site.pageindex.encryptedbackup48yr = backup criptografado { $slot-1 }$48/ano{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = grátis. o seu diário vive nativamente no seu mac, no PC { $slot-1 } ou no sistema { $slot-2 }, e os seus dispositivos pareiam com ele.
 
 site.pageindex.fromanywhere = de qualquer lugar
 
-site.pageindex.fromthecommandlineorfromyour = da linha de comando, ou dos seus agentes.
+site.pageindex.fromthecommandlineorfromyour = pela linha de comando, ou pelos seus agentes.
 
 site.pageindex.onthesamecomputer = no mesmo computador
 
-site.pageindex.onyourcomputerbydefaultonceyou = no seu computador por padrão. quando você confirma a sua voz, o seu diário nomeia as suas próprias falas dali em diante.
+site.pageindex.onyourcomputerbydefaultonceyou = no seu computador por padrão. quando você confirma a sua voz, o seu diário identifica as suas próprias falas dali em diante.
 
 site.pageindex.optionalservices = serviços opcionais
 
@@ -2280,17 +2280,17 @@ site.pageindex.oryourownamodelonyour = { $slot-1 }ou o seu:{ $slot-2 } um modelo
 
 site.pageindex.oryourownanystoragebucketyou = { $slot-1 }ou o seu:{ $slot-2 } qualquer bucket de armazenamento que você escolher.
 
-site.pageindex.oryourownatunnelthatonly = { $slot-1 }ou o seu:{ $slot-2 } um túnel que só passa os bytes.
+site.pageindex.oryourownatunnelthatonly = { $slot-1 }ou o seu:{ $slot-2 } um túnel que só repassa os bytes.
 
 site.pageindex.oryourownyourwifioryour = { $slot-1 }ou o seu:{ $slot-2 } o seu Wi-Fi, ou a sua própria VPN.
 
-site.pageindex.pairanagentwithacodefrom = parear um agente com um código do app de agentes do seu diário.
+site.pageindex.pairanagentwithacodefrom = pareie um agente com um código do app de agentes do seu diário.
 
-site.pageindex.publicbenefitcorporationdedicatedtodigitalself = public benefit corporation (forma societária de benefício público) dedicada à autodeterminação digital
+site.pageindex.publicbenefitcorporationdedicatedtodigitalself = public benefit corporation (forma societária de benefício público no Colorado) dedicada à autodeterminação digital
 
-site.pageindex.reachyourjournalfromyourphonefrom = alcançar o seu diário a partir do celular, de qualquer lugar.
+site.pageindex.reachyourjournalfromyourphonefrom = conectar ao seu diário pelo celular, de qualquer lugar.
 
-site.pageindex.rememberedacrossdayswiththemomentsthat = lembrados ao longo dos dias, com os momentos que ligam um dia ao outro.
+site.pageindex.rememberedacrossdayswiththemomentsthat = lembrados ao longo dos dias, com os momentos que os ligam.
 
 site.pageindex.searchacrossallofit = buscar em tudo
 
@@ -2300,15 +2300,15 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } não pode vender nem licenc
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } opera alguns serviços, se você quiser. cada um tem um jeito grátis de fazer por conta própria, com suporte completo da nossa parte, não há lock-in, e você nunca precisa pagar a gente.
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/ano{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = os agentes que você já usa podem trabalhar a partir do seu diário. você escolhe quais.
 
 site.pageindex.thepeopleandprojectsinyourdays = as pessoas e os projetos nos seus dias
 
-site.pageindex.theresnotelemetrynoanalyticsvendor = não há telemetria, nem fornecedor de analytics, nem rastreamento comportamental. por conta própria, o { $slot-1 } só sai para buscar as atualizações, os modelos e as ferramentas, o que deixa o mesmo tipo de registro que visitar qualquer site. { $slot-2 }a política de privacidade{ $slot-3 }
+site.pageindex.theresnotelemetrynoanalyticsvendor = não há telemetria, nem fornecedor de estatísticas de uso, nem rastreamento comportamental. por conta própria, o { $slot-1 } só acessa a internet para buscar as atualizações, os modelos e as ferramentas, o que deixa o mesmo tipo de registro que visitar qualquer site. { $slot-2 }a política de privacidade{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = pensar fora do seu dispositivo, em hardware confidencial que { $slot-1 } opera, sem conteúdo retido.
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = pensamento fora do seu dispositivo, em hardware confidencial que { $slot-1 } opera, sem conteúdo retido.
 
 site.pageindex.throughatunnelofyourownor = por um túnel seu, ou por { $slot-1 }.
 
@@ -2326,17 +2326,17 @@ site.pageindex.yoursbystructure = seu, pela estrutura
 
 site.pageindex.yoursbystructureandopensource = seu, pela estrutura, e open source
 
-site.pagephone.androidsourceongithub = código { $slot-1 } no { $slot-2 }
+site.pagephone.androidsourceongithub = código-fonte { $slot-1 } no { $slot-2 }
 
-site.pagephone.freeongoogleplayneedsandroid8 = grátis na { $slot-1 }. precisa de { $slot-2 } 8.0 ou posterior. sem { $slot-3 } no celular? { $slot-4 }baixar o app assinado da gente{ $slot-5 }.
+site.pagephone.freeongoogleplayneedsandroid8 = grátis no { $slot-1 }. precisa de { $slot-2 } 8.0 ou posterior. sem { $slot-3 } no celular? { $slot-4 }baixe o app assinado direto da gente{ $slot-5 }.
 
-site.pagephone.iphonesourceongithub = código { $slot-1 } no { $slot-2 }
+site.pagephone.iphonesourceongithub = código-fonte { $slot-1 } no { $slot-2 }
 
-site.pagephone.oniphoneandipadgetthesolstone = no { $slot-1 } e no { $slot-2 }, pegue o app { $slot-3 } na { $slot-4 }. no { $slot-5 }, pegue na { $slot-6 }.
+site.pagephone.oniphoneandipadgetthesolstone = no { $slot-1 } e no { $slot-2 }, pegue o app { $slot-3 } na { $slot-4 }. no { $slot-5 }, pegue no { $slot-6 }.
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } é open source. leia o código, rode por conta própria, confira cada afirmação. não há telemetria, nem fornecedor de analytics, nem rastreamento comportamental. por conta própria, o { $slot-2 } só sai para buscar as atualizações, os modelos e as ferramentas, o que deixa o mesmo tipo de registro que visitar qualquer site.
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } é open source. leia o código, rode por conta própria, confira cada afirmação. não há telemetria, nem fornecedor de estatísticas de uso, nem rastreamento comportamental. por conta própria, o { $slot-2 } só acessa a internet para buscar as atualizações, os modelos e as ferramentas, o que deixa o mesmo tipo de registro que visitar qualquer site.
 
-site.pagephone.whattheappneeds = o que o app precisa
+site.pagephone.whattheappneeds = do que o app precisa
 
 site.pagephone.youdonthavetotakeour = você não precisa acreditar na nossa palavra
 
@@ -2360,11 +2360,11 @@ site.releasestreams.wearosapp = app { $slot-1 }
 
 site.releasestreams.windowsapp = app { $slot-1 }
 
-site.tech.description = como o { $slot-1 } funciona: recibos de custódia interativos, instrumentos locais de percepção e um traço completo de um momento do diário público de demonstração de William Shakespeare.
+site.tech.description = como o { $slot-1 } funciona: recibos de custódia interativos, instrumentos locais de percepção e um percurso completo de um momento do diário público de demonstração de William Shakespeare.
 
 site.tech.title = como o { $slot-1 } funciona · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill de agente de código:** no mac, no { $slot1 }, e no { $slot2 }, a configuração instala a skill { $slot3 } em { $slot4 }, { $slot5 }, { $slot6 } e { $slot7 } onde existir uma pasta de agente; a inicialização do diário atualiza essa skill e acrescenta para agentes recém-configurados, e deixa a skill ausente se você desinstalar ou remover. a skill orienta os agentes a conectar por { $slot8 } local ({ $slot9 }). no { $slot10 } e no { $slot11 }, rode { $slot12 } (ou { $slot13 }) para conferir o preparo e os comandos de configuração local; no mac, chame { $slot14 }.
+site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill de agente de código:** no mac, no { $slot1 } e no { $slot2 }, a configuração instala a skill { $slot3 } em { $slot4 }, { $slot5 }, { $slot6 } e { $slot7 } onde existir uma pasta de agente; a inicialização do diário atualiza essa skill e a acrescenta para agentes recém-configurados, e não a traz de volta se você a desinstalar ou remover. a skill orienta os agentes a se conectar por { $slot8 } local ({ $slot9 }). no { $slot10 } e no { $slot11 }, rode { $slot12 } (ou { $slot13 }) para conferir se está tudo pronto e ver os comandos de configuração local; no mac, chame { $slot14 }.
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill de agente de código:** a configuração no { $slot-1 } acrescenta a skill só onde { $slot-2 }, { $slot-3 } ou { $slot-4 } já está configurado. depois de configurar outro agente, rode { $slot-5 }.
 
@@ -2372,11 +2372,11 @@ site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **config
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **documentação:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = instale e configure { $slot-1 }, uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. quando pedirem para instalar { $slot-3 }, configurar { $slot-4 }, ou quando alguém mencionar { $slot-5 }. { $slot-6 } (x86_64 e aarch64), { $slot-7 } em apple silicon, e { $slot-8 } 10 (22H2) ou 11 em x64, ou { $slot-9 } 11 em arm64.
+site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = instale e configure o { $slot-1 }, uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. quando pedirem para instalar o { $slot-3 }, configurar o { $slot-4 }, ou quando alguém mencionar { $slot-5 }. { $slot-6 } (x86_64 e aarch64), { $slot-7 } em apple silicon, e { $slot-8 } 10 (22H2) ou 11 em x64, ou { $slot-9 } 11 em arm64.
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **instalar no { $slot-1 }:** primeiro acrescente o runtime { $slot-2 } se estiver faltando ({ $slot-3 }, { $slot-4 } ou { $slot-5 }). o instalador usa { $slot-6 } e baixa uma cópia pinada se precisar. depois rode { $slot-7 }. sem { $slot-8 }, o instalador pergunta o que instalar, e sem um terminal para responder ele para. o instalador roda a configuração do diário; siga a página de configuração que ele imprime, em vez de rodar a configuração de novo. o instalador verifica a versão assinada e os digests dela. para usar o gerenciador de pacotes do sistema, acrescente { $slot-9 } (ele instala o { $slot-10 } ou o { $slot-11 } assinado com apt ou dnf), ou acrescente o repositório assinado de apt, dnf ou zypper a partir de { $slot-12 } ({ $slot-13 }, { $slot-14 } ou { $slot-15 }, depois { $slot-16 } na conta do titular). um { $slot-17 } ou { $slot-18 } que alguém instalou à mão é conferido contra a versão assinada e registrado na primeira vez que o instalador roda nele, com { $slot-19 } ou { $slot-20 }.
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **instalar no { $slot-1 }:** primeiro acrescente o runtime { $slot-2 } se estiver faltando ({ $slot-3 }, { $slot-4 } ou { $slot-5 }). o instalador usa { $slot-6 } e baixa uma cópia de versão fixa se precisar. depois rode { $slot-7 }. sem { $slot-8 }, o instalador pergunta o que instalar, e sem um terminal para responder ele para. o instalador roda a configuração do diário; siga a página de configuração que ele imprime, em vez de rodar a configuração de novo. o instalador verifica a versão assinada e os digests dela. para usar o gerenciador de pacotes do sistema, acrescente { $slot-9 } (ele instala o { $slot-10 } ou o { $slot-11 } assinado com apt ou dnf), ou acrescente o repositório assinado de apt, dnf ou zypper a partir de { $slot-12 } ({ $slot-13 }, { $slot-14 } ou { $slot-15 }, depois { $slot-16 } na conta do titular). um { $slot-17 } ou { $slot-18 } que alguém instalou à mão é comparado com a versão assinada e registrado na primeira vez que o instalador roda nele, com { $slot-19 } ou { $slot-20 }.
 
-site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **instalar no mac:** { $slot-1 }. use { $slot-2 } para instalar os dois apps de mac. o instalador verifica os pacotes assinados e notarizados e coloca em { $slot-3 }.
+site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **instalar no mac:** { $slot-1 }. use { $slot-2 } para instalar os dois apps de mac. o instalador verifica os pacotes assinados e notarizados e os coloca em { $slot-3 }.
 
 site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **instalar no { $slot-1 }:** baixe { $slot-2 } num PC x64, ou { $slot-3 } num PC arm64, e rode. o instalador não precisa de acesso de administrador. depois abra **journal** no menu Iniciar e siga os passos da primeira execução. o instalador é assinado por { $slot-4 }. o modelo local de pensamento precisa de uma GPU compatível, e em PCs arm64 ele ainda não foi testado numa GPU.
 
@@ -2384,9 +2384,9 @@ site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }
 
 site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** o app diário é o único jeito suportado de rodar o diário. ele não instala um segundo runtime de linha de comando, um wrapper de PATH nem um serviço launchd. o app diário e o app { $slot-1 } são apps separados e cada um cuida das próprias atualizações.
 
-site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **saindo de uma instalação antiga de linha de comando no mac:** instale o app diário e abra. o app diário adota o diário que já existe só quando consegue verificar a instalação que está assumindo. se algo não estiver claro, ele para e diz ao titular o que precisa de atenção. o diário fica onde está; veja { $slot-1 }
+site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **migrando de uma instalação antiga de linha de comando no mac:** instale o app diário e abra. o app diário adota o diário que já existe só quando consegue verificar a instalação que está assumindo. se algo não estiver claro, ele para e diz ao titular o que precisa de atenção. o diário fica onde está; veja { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **saindo de uma instalação pip, uv ou pipx no { $slot-1 }:** não pare nem desinstale o runtime antigo primeiro. o instalador roda a configuração do diário, que reconhece e substitui o serviço e os lançadores antigos enquanto preserva o diário. isso vale nos dois caminhos. o INSTALL.md traz a única exceção, para um titular da v1.0.22 que já instalou o { $slot-2 } ou o { $slot-3 } à mão.
+site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **migrando de uma instalação pip, uv ou pipx no { $slot-1 }:** não pare nem desinstale o runtime antigo primeiro. o instalador roda a configuração do diário, que reconhece e substitui o serviço e os lançadores antigos enquanto preserva o diário. isso vale nos dois caminhos. o INSTALL.md traz a única exceção, para um titular da v1.0.22 que já instalou o { $slot-2 } ou o { $slot-3 } à mão.
 
 site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **plataformas:** { $slot-1 } (x86_64 e aarch64), { $slot-2 } 15 ou posterior em apple silicon, e { $slot-3 } 10 (22H2) ou 11 em x64, ou { $slot-4 } 11 em arm64. no { $slot-5 } o diário é uma instalação própria por pessoa, separada do app { $slot-6 } para { $slot-7 }. o app { $slot-8 } para { $slot-9 } é feito para x64 e ainda não foi testado em arm64, embora o { $slot-10 } 11 em arm64 rode apps x64 pela emulação embutida.
 
@@ -2394,4 +2394,4 @@ site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **r
 
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **app { $slot-1 } (mac):** { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = estas instruções são para um agente de código e um humano trabalhando juntos. { $slot-1 } é uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. o seu diário é sempre privado, só seu. open source, feito por { $slot-3 }.
+site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = estas instruções são para um agente de código e um humano trabalhando juntos. o { $slot-1 } é uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. o seu diário é sempre privado, só seu. open source, feito por { $slot-3 }.
