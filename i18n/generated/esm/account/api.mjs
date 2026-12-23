@@ -2618,6 +2618,24 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.handles.blocked": {
+    resourceKey: "m6163636f756e742e68616e646c65732e626c6f636b6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.handles.brand": {
+    resourceKey: "m6163636f756e742e68616e646c65732e6272616e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.handles.roles": {
+    resourceKey: "m6163636f756e742e68616e646c65732e726f6c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.head.updaterefused": {
     resourceKey: "m6163636f756e742e686561642e75706461746572656675736564",
     formatIntent: "text",

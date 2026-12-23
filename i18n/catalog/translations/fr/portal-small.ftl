@@ -2455,3 +2455,9 @@ account.transparency.backupkeptafterclose = une sauvegarde chiffrée conservée 
 account.transparency.encryptedbackupdeletions = suppressions de sauvegardes chiffrées, précisant si tu as lancé chacune d’elles ou si l’abonnement avait expiré, et quand chacune a été acceptée et vérifiée vide
 
 account.enable.solpbcdeletedthatcopyon = le { $date }, { $slot-1 } a supprimé cette copie.
+
+account.handles.roles = assistanceofficielle
+
+account.handles.brand = officiel
+
+account.handles.blocked = mortauxjuifs

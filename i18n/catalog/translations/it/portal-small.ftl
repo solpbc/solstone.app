@@ -2455,3 +2455,9 @@ account.transparency.backupkeptafterclose = un backup cifrato conservato per 30 
 account.transparency.encryptedbackupdeletions = eliminazioni di backup cifrati, con indicazione se ciascuna sia stata avviata da te o se la copertura fosse scaduta e di quando sia stata accettata e verificata come vuota
 
 account.enable.solpbcdeletedthatcopyon = in data { $date }, { $slot-1 } ha eliminato quella copia.
+
+account.handles.roles = assistenzaufficiale
+
+account.handles.brand = ufficiale
+
+account.handles.blocked = morteagliebrei

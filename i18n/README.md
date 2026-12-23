@@ -34,3 +34,26 @@ generated output together.
 ## Draft locales
 
 Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The ten translated locales (`de`, `es-419`, `fr`, `hi`, `it`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.
+
+## Handle policy
+
+Translate `account.handles.*` in the account catalog. Each entry holds one or
+more complete labels. Follow the translator notes in `catalog/meta/`. The
+production build combines all released languages and requires a current
+translation for each one. Have a fluent reader check the labels and ordinary
+names that should still pass before opening registration.
+
+When `node i18n/update.mjs --write` changes `account/policy/src/pds_labels.inc`,
+rebuild the Worker module and copy the generated rules and test cases to a
+writable journal checkout. Set `JOURNAL` to its root and run from this repository.
+
+```sh
+cargo build --locked --release --manifest-path account/policy/Cargo.toml --target wasm32-unknown-unknown
+cp account/policy/target/wasm32-unknown-unknown/release/solstone_handle_policy.wasm account/policy/policy.wasm
+cp account/policy/src/pds_labels.inc "$JOURNAL/core/crates/solstone-core-journal-cli/src/"
+cp account/policy/cases.json "$JOURNAL/core/contracts/pds-handle-cases.json"
+node i18n/update.mjs --check --journal "$JOURNAL"
+```
+
+Run the portal tests and the journal’s `classify_registration_names` test with
+the `journal-pds` feature enabled. Commit both updates together.

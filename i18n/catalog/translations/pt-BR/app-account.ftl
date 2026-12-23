@@ -2607,3 +2607,9 @@ account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . responder ou 
 account.support.youcanfollowitrighthere.v2 = . você pode acompanhar aqui.
 
 account.transparency.purchaseswithoutsignin = um registro temporário de cada compra feita sem entrar, guardado por até dois dias
+
+account.handles.roles = suporteoficial
+
+account.handles.brand = oficial
+
+account.handles.blocked = morteaosjudeus, matemtodososjudeus

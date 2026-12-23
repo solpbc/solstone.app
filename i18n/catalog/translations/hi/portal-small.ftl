@@ -2450,3 +2450,9 @@ account.transparency.backupkeptafterclose = अपना साइन-इन र
 account.transparency.encryptedbackupdeletions = एन्क्रिप्टेड बैकअप मिटाने की कार्रवाइयाँ, जिनमें यह दर्ज होता है कि हर कार्रवाई आपने शुरू की थी या सेवा की अवधि समाप्त हो गई थी, और हर एक कब स्वीकार की गई और खाली सत्यापित हुई
 
 account.enable.solpbcdeletedthatcopyon = { $date } को { $slot-1 } ने वह कॉपी मिटा दी।
+
+account.handles.roles = आधिकारिकसहायता
+
+account.handles.brand = आधिकारिकसहायता
+
+account.handles.blocked = सभीयहूदियोंकोमारडालो, सभीयहूदियोंकोमारो

@@ -8,8 +8,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { checkPolicy, handleRules } from './handles.mjs';
+
 const root = fileURLToPath(new URL('.', import.meta.url));
 const generated = join(root, 'generated');
+const labels = join(root, '../account/policy/src/pds_labels.inc');
 const manifest = join(root, 'generated.sha256.json');
 
 function files(directory, prefix = '') {
@@ -20,7 +23,7 @@ function files(directory, prefix = '') {
 }
 
 function snapshot() {
-  const names = ['compiler.json', ...files(join(root, 'catalog'), 'catalog/'), ...files(generated, 'generated/')];
+  const names = ['compiler.json', '../account/policy/src/pds_labels.inc', ...files(join(root, 'catalog'), 'catalog/'), ...files(generated, 'generated/')];
   const hashes = names.sort().map((name) => [
     name,
     createHash('sha256').update(readFileSync(join(root, name))).digest('hex'),
@@ -67,6 +70,12 @@ function regenerate(channel = null) {
       recursive: true,
       filter: (file) => !file.endsWith('.ftl'),
     });
+    if (targetChannel === 'production') {
+      const ir = join(scratch, 'catalog.json');
+      execFileSync(compiler, ['emit', join(root, 'catalog'), '--channel', targetChannel, '--out', ir],
+        { stdio: 'inherit' });
+      writeFileSync(labels, handleRules(JSON.parse(readFileSync(ir, 'utf8')), pin.bundles.account));
+    }
     const previous = join(staging, 'previous');
     if (existsSync(generated)) renameSync(generated, previous);
     try {
@@ -94,11 +103,15 @@ switch (process.argv[2]) {
   case '--write-dev':
     regenerate('development');
     break;
-  case '--check':
+  case '--check': {
     if (snapshot() !== readFileSync(manifest, 'utf8')) {
       throw new Error('The generated catalog is stale. See i18n/README.md.');
     }
+    const journal = process.argv.indexOf('--journal');
+    if (journal >= 0 && !process.argv[journal + 1]) throw new Error('Missing journal checkout');
+    checkPolicy(readFileSync(labels, 'utf8'), journal >= 0 && process.argv[journal + 1]);
     break;
+  }
   default:
     throw new Error('Usage: node i18n/update.mjs --check | --write [--channel production|development] | --write-dev');
 }

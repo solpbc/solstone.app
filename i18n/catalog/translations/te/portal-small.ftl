@@ -2450,3 +2450,9 @@ account.transparency.backupkeptafterclose = మీ సైన్-ఇన్ మూ
 account.transparency.encryptedbackupdeletions = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ తొలగింపులు; ప్రతిదాన్ని మీరు ప్రారంభించారా లేక సేవ గడువు ముగిసిందా, అలాగే ప్రతిదీ ఎప్పుడు అంగీకరించబడి, ఖాళీగా ఉందని ధృవీకరించబడిందో అన్న వివరాలతో
 
 account.enable.solpbcdeletedthatcopyon = { $date } న { $slot-1 } ఆ కాపీని తొలగించింది.
+
+account.handles.roles = అధికారికసహాయం
+
+account.handles.brand = అధికారికసహాయం
+
+account.handles.blocked = యూదులందరినీచంపు, యూదులందరినీచంపండి

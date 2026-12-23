@@ -2445,3 +2445,9 @@ account.transparency.backupkeptafterclose = ข้อมูลสำรองท
 account.transparency.encryptedbackupdeletions = การลบข้อมูลสำรองที่เข้ารหัส พร้อมระบุว่าคุณเป็นผู้เริ่มแต่ละรายการหรือสิทธิ์ใช้ข้อมูลสำรองสิ้นสุดลง และเวลาที่แต่ละรายการได้รับการยอมรับและยืนยันว่าว่างเปล่าแล้ว
 
 account.enable.solpbcdeletedthatcopyon = เมื่อวันที่ { $date } { $slot-1 } ได้ลบสำเนานั้นแล้ว
+
+account.handles.roles = ฝ่ายบริการลูกค้า
+
+account.handles.brand = ฝ่ายบริการลูกค้า
+
+account.handles.blocked = ฆ่าชาวยิวทุกคน, ฆ่าชาวยิวทั้งหมด

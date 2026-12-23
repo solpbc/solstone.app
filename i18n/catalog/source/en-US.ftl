@@ -4127,3 +4127,9 @@ account.renewal.paymentreturnedcovered = { $slot-1 } was bought with this email,
 account.renewal.paymentreturnedother = { $slot-1 } was bought with this email, without signing in. it couldn't go with this email: its sign-in is closing, or the journal it was for is already on a different sign-in. so { $slot-2 } canceled the purchase and is refunding all of it, **{ $slot-3 }**, the same way it was paid.{ $slot-4 }**if you bought it:** start again from your journal. choose *sign in first* if you have another sign-in, or use a different email.{ $slot-5 }**if you didn't:** someone typed your address. you weren't charged unless they used your card, and if they did, you're getting it back. nothing was added, and there's nothing you need to do about this purchase.{ $slot-6 }questions: { $slot-7 }
 account.transparency.purchaseswithoutsignin = a temporary record of each purchase made without signing in, kept for up to two days
 account.pay.youcanchangethisonce = you can change this once.
+
+account.handles.roles = support, login, security, billing, recovery, abuse, admin, administrator, staff, verification, verify, verified, help, official, moderator
+
+account.handles.brand = official
+
+account.handles.blocked = heilhitler, killalljews, killallmuslims, killallblacks, killallgays, childpornforsale, buychildporn, sellchildporn, nigger, niggers

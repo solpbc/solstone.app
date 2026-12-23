@@ -2445,3 +2445,9 @@ account.transparency.backupkeptafterclose = ထိုအရန်မိတ္တ
 account.transparency.encryptedbackupdeletions = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဖျက်မှုများ — တစ်ခုစီကို သင် စတင်ခဲ့ခြင်း သို့မဟုတ် ဝန်ဆောင်မှု သက်တမ်းကုန်သွားခြင်းကြောင့် ဖြစ်သည်ကိုလည်းကောင်း၊ တစ်ခုစီကို လက်ခံခဲ့ချိန်နှင့် မည်သည့်အရာမျှ မကျန်ကြောင်း အတည်ပြုခဲ့ချိန်ကိုလည်းကောင်း ပါဝင်သည်
 
 account.enable.solpbcdeletedthatcopyon = { $date } တွင် { $slot-1 } သည် ထိုမိတ္တူကို ဖျက်ခဲ့သည်။
+
+account.handles.roles = တရားဝင်အကူအညီ
+
+account.handles.brand = တရားဝင်အကူအညီ
+
+account.handles.blocked = ဂျူးအားလုံးကိုသတ်, ဂျူးအားလုံးကိုသတ်ပါ

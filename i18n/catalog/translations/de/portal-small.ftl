@@ -2450,3 +2450,9 @@ account.transparency.backupkeptafterclose = eine verschlüsselte Sicherung, die 
 account.transparency.encryptedbackupdeletions = Löschungen verschlüsselter Sicherungen, mit der Angabe, ob du sie jeweils selbst gestartet hast oder die Leistung abgelaufen war, sowie wann jede angenommen und als leer überprüft wurde
 
 account.enable.solpbcdeletedthatcopyon = am { $date } hat { $slot-1 } diese Kopie gelöscht.
+
+account.handles.roles = kundendienst
+
+account.handles.brand = offiziell
+
+account.handles.blocked = toddenjuden, todallenjuden

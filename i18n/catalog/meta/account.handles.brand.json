@@ -1,0 +1,16 @@
+{
+  "description": "Official adjective reserved only beside a service brand. If no separate adjective is used, repeat the official support label.",
+  "context": "Handle policy only. Supply lowercase whole labels without spaces or hyphens. Separate curated variants with a comma and space. Each language has its own set. Requires fluent review before public use.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 300,
+  "source_revision": "4622944d47a2a26f88d403c52054601c38ace38812a5c0442e458504e2bafb74",
+  "risk": "account",
+  "auto_merge": false
+}

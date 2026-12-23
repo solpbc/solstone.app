@@ -1,0 +1,16 @@
+{
+  "description": "Exact severe threats or unmistakable abuse. Use only unambiguous whole expressions, never identity words alone.",
+  "context": "Handle policy only. Supply lowercase whole labels without spaces or hyphens. Separate curated variants with a comma and space. Each language has its own set. Requires fluent review before public use.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 300,
+  "source_revision": "f6ce8bd3a8a20185ddd79eff463da3b2ed740f868da5b83192203c4cc22126b0",
+  "risk": "account",
+  "auto_merge": false
+}

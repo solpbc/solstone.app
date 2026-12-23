@@ -2445,3 +2445,9 @@ account.transparency.backupkeptafterclose = 自请求关闭你的这项登录起
 account.transparency.encryptedbackupdeletions = 加密备份删除记录，包括每次是由你发起还是因服务到期所致，以及每次何时获接受并验证为空
 
 account.enable.solpbcdeletedthatcopyon = { $slot-1 } 已于 { $date } 删除了该副本。
+
+account.handles.roles = 官方客服
+
+account.handles.brand = 官方客服
+
+account.handles.blocked = 杀光犹太人, 杀光所有犹太人
