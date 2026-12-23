@@ -748,7 +748,7 @@ describe('buying solstone.me without signing in', () => {
       expect(await accountFor(s, RIGHT)).toBeNull();
     });
 
-    it('a move that fails partway is finished by sending it again', async () => {
+    it('a correction Stripe could not take leaves the address as it was, and sending it again works', async () => {
       const s = await scene();
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
       const sub = s.stripe.subscriptions.get('sub_1');
@@ -759,7 +759,7 @@ describe('buying solstone.me without signing in', () => {
         return fetchNow(input, init);
       });
       expect((await move(s, cookie, RIGHT)).status).toBe(503);
-      expect((await purchase(id)).outcome).toBe('moving');
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0 });
       fail = false;
       expect((await move(s, cookie, RIGHT)).status).toBe(200);
       expect((await purchase(id)).outcome).toBe('attached');
