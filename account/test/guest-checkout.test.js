@@ -119,7 +119,7 @@ function stripe() {
     session.customer = `cus_${n}`;
     const now = Math.floor(Date.now() / 1000);
     state.subscriptions.set(session.subscription, {
-      id: session.subscription, status: 'active', customer: session.customer, metadata: { service: 'sme' },
+      id: session.subscription, object: 'subscription', status: 'active', customer: session.customer, metadata: { service: 'sme' },
       created: now, start_date: now, current_period_end: now + 365 * DAY, cancel_at_period_end: false, cancel_at: null,
       items: { data: [{ quantity: 1, price: { unit_amount: 500, currency: 'usd', recurring: { interval: 'year' } } }] },
     });
@@ -358,7 +358,7 @@ describe('buying solstone.me without signing in', () => {
     expect(s.stripe.deleted).toEqual(['cus_1']);
     expect(await rowCount('stripe_customers')).toBe(0);
     expect(await rowCount('sme_bindings')).toBe(0);
-    expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_old' });
+    expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_seeded' });
     expect(mailTo(s, BUYER)).toHaveLength(1);
     expect((await paidPage(s, id, cookie)).state).toBe('refunded');
     expect((await askOnce(s, page.nonce)).status).toBe(410);
@@ -395,7 +395,7 @@ describe('buying solstone.me without signing in', () => {
     const sessionId = sessionOf(tapped);
     s.stripe.pay(sessionId);
     s.stripe.failRefunds = 1;
-    await expect(webhook(s, sessionId).then((response) => response.status)).resolves.toBe(500);
+    await expect(webhook(s, sessionId)).rejects.toThrow('stripe request failed');
     expect(s.stripe.refunds).toEqual([]);
     expect((await webhook(s, sessionId)).status).toBe(200);
     await webhook(s, sessionId);
@@ -536,7 +536,7 @@ describe('buying solstone.me without signing in', () => {
       expect(await rowCount('sme_bindings')).toBe(0);
       expect(await rowCount('stripe_customers')).toBe(0);
       expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
-      expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_old' });
+      expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_seeded' });
     });
 
     it('refuses once the subscription is ending', async () => {
