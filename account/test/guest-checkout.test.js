@@ -56,7 +56,7 @@ function stripe() {
   const keys = new Map();
   const state = {
     sessions, subscriptions: new Map(), refunds: [], deleted: [], emails: new Map(), creates: [],
-    failRefunds: 0, refuseEmail: false,
+    failRefunds: 0, refuseEmail: false, failCreates: 0,
   };
   const mock = installStripeFetchMock({
     default: async ({ method, url, init, body }) => {
@@ -64,6 +64,10 @@ function stripe() {
       if (method === 'POST' && path === '/v1/checkout/sessions') {
         const key = init.headers['Idempotency-Key'];
         if (keys.has(key)) return reply(sessions.get(keys.get(key)));
+        if (state.failCreates > 0) {
+          state.failCreates--;
+          return reply({ error: {} }, 500);
+        }
         const id = `cs_${sessions.size + 1}`;
         sessions.set(id, { id, url: `https://checkout.stripe.test/${id}`, status: 'open', subscription: null, customer: null });
         keys.set(key, id);

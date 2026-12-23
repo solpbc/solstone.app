@@ -153,12 +153,13 @@ export async function openGuestCheckout(req, env, {
     };
     let id = row?.id;
     let createdAt = nowMs;
-    // Only the request that wrote the row gets the cookie that can read and correct the address.
-    let cookie = token;
+    // The cookie that reads and corrects the address goes with the latest submit, which is the
+    // one the browser follows.
+    const holdCookie = () => updateGuestPurchase(env.DB, id, { browser_token_hash: fields.browser_token_hash }, { from: '' });
     if (row && !row.checkout_session_ref && nowMs - row.created_at < OPENING_MS) {
-      // Ask Stripe for the same checkout the first submit is asking for.
+      // Another submit may still be opening this one: ask Stripe for the same checkout.
       createdAt = row.created_at;
-      cookie = '';
+      await holdCookie();
     } else if (row) {
       await updateGuestPurchase(env.DB, id, fields, { from: '' });
     } else {
@@ -170,7 +171,7 @@ export async function openGuestCheckout(req, env, {
         if (!other || other.instance_id !== instance || other.outcome !== '') return null;
         id = other.id;
         createdAt = other.created_at;
-        cookie = '';
+        await holdCookie();
       }
     }
 
@@ -193,7 +194,7 @@ export async function openGuestCheckout(req, env, {
     }
     return {
       location: session.url,
-      headers: cookie ? { 'Set-Cookie': `${COOKIE}=${cookie}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` } : {},
+      headers: { 'Set-Cookie': `${COOKIE}=${token}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` },
     };
   } catch (error) {
     log('guest_checkout_failed', failure(error));
