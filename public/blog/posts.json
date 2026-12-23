@@ -1,5 +1,31 @@
 [
   {
+    "title": "bring in your old blogs and journals",
+    "slug": "bring-in-your-old-blogs-and-journals",
+    "date": "2026-12-21",
+    "author": "jer & extro",
+    "description": "day 8 of 24 days of solstone: rescue old WordPress, Blogger, Tumblr, LiveJournal, Dreamwidth, Day One, Apple Journal, and Daylio writing onto its original dates in your journal, with a roadmap built for any import, including scanned physical journals.",
+    "tags": [
+      "solstone",
+      "import",
+      "blogs",
+      "journals",
+      "day-one",
+      "apple-journal",
+      "holiday-series"
+    ],
+    "word_count": 1032,
+    "reading_time": 6,
+    "unlisted": false,
+    "inline_images": [
+      "4e9e475e130cdadfa3b468189b802ec4f4841f1449fefbd2e8286b9c7ee0d11e.webp",
+      "6ee23f8d5777be9b3737e4b60ebb64c609b08a344e12566020cb936f4adf309e.webp",
+      "f20a09dece6e2cc7244a7d5576bba7f6d451ee3d8ab8fe9261ae9f834377d5ec.webp"
+    ],
+    "atproto_rkey": "3n5covtx2ao7u",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5covtx2ao7u"
+  },
+  {
     "title": "solstone in ten languages",
     "slug": "ten-languages",
     "date": "2026-12-20",
