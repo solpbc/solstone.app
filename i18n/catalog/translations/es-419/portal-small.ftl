@@ -940,7 +940,7 @@ account.scout.free = gratis
 
 account.scout.keptfornothing = nada se conserva
 
-account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }el acceso de scout está aprobado para este acceso
+account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }el acceso de scout está aprobado para este inicio de sesión
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = no se retiene contenido · ninguna persona lo revisa · nada se usa para entrenar
 
@@ -1188,9 +1188,9 @@ account.services.requestscout = pedir scout
 
 account.services.requestscoutaccess = solicitar acceso de scout
 
-account.services.requestscoutaccessforthissignin = pide acceso de scout para este acceso. los scouts con aprobación pueden activar el procesamiento confidencial desde el diario y compartir comentarios que ayudan a dar forma a solstone.
+account.services.requestscoutaccessforthissignin = pide acceso de scout para este inicio de sesión. los scouts con aprobación pueden activar el procesamiento confidencial desde el diario y compartir comentarios que ayudan a dar forma a solstone.
 
-account.services.requestscoutaccessforthissignin2 = pide acceso de scout para este acceso. los scouts con aprobación reciben el procesamiento confidencial sin costo y comparten comentarios que ayudan a dar forma a solstone.
+account.services.requestscoutaccessforthissignin2 = pide acceso de scout para este inicio de sesión. los scouts con aprobación reciben el procesamiento confidencial sin costo y comparten comentarios que ayudan a dar forma a solstone.
 
 account.services.restore = restaurar
 
@@ -1200,7 +1200,7 @@ account.services.scout = scout
 
 account.services.scout2 = scout
 
-account.services.scoutaccessforthissigninhas = el acceso de scout para este acceso terminó.
+account.services.scoutaccessforthissigninhas = el acceso de scout para este inicio de sesión terminó.
 
 account.services.scoutistesterprogramapprovedscoutscan = scout es el programa de pruebas. los scouts con aprobación pueden activar el procesamiento confidencial desde el diario y compartir comentarios que ayudan a dar forma a solstone.
 
@@ -2031,9 +2031,9 @@ account.backuperase.beatsafepaidmany = tus otras copias de seguridad cifradas, t
 
 account.backuperase.beatsafepaidone = tu diario en tus dispositivos queda intacto. eliminar la copia de seguridad no cancela tu suscripción a copia de seguridad cifrada ni cierra tu acceso.
 
-account.backuperase.beatsafescoutmany = tus otras copias de seguridad cifradas, tus diarios en tus dispositivos, tu acceso de scout y tu acceso quedan intactos.
+account.backuperase.beatsafescoutmany = tus otras copias de seguridad cifradas, tus diarios en tus dispositivos, tu acceso de scout y tu inicio de sesión quedan intactos.
 
-account.backuperase.beatsafescoutone = tu diario en tus dispositivos queda intacto. eliminar la copia de seguridad deja intactos tu acceso de scout y tu acceso.
+account.backuperase.beatsafescoutone = tu diario en tus dispositivos queda intacto. eliminar la copia de seguridad deja intactos tu acceso de scout y tu inicio de sesión.
 
 account.backuperase.beatsafetitle = qué queda intacto
 

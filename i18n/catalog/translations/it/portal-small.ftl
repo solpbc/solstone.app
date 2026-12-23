@@ -226,7 +226,7 @@ account.deletion.yoursignin2 = il tuo accesso
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = il tuo accesso si chiude il { $deadline }. fino ad allora puoi cambiare idea.
 
-account.deletion.yoursigninisclosedandsol = il tuo accesso è chiuso. { $slot-1 } ha eliminato ciò che conservava per il tuo accesso, salvo i pochi registri indicati nella privacy policy. il tuo diario è ancora sui tuoi dispositivi.
+account.deletion.yoursigninisclosedandsol = il tuo accesso è chiuso. { $slot-1 } ha eliminato ciò che conservava per il tuo accesso, salvo i pochi registri indicati nell'informativa sulla privacy. il tuo diario è ancora sui tuoi dispositivi.
 
 account.deletion.youvealreadyaskedcloseyoursign = hai già chiesto di chiudere il tuo accesso.
 
@@ -2364,7 +2364,7 @@ account.portal.language.browser = lingua del browser
 account.billing.currentperiodends = data di fine del periodo di fatturazione: { $date }
 account.billing.privatenetworksubscription = abbonamento alla rete privata
 account.enable.shared.ack = ho capito che il registro pubblico degli indirizzi solstone.me del mio diario rimane pubblico per sempre.
-account.enable.shared.privacy = il tuo diario conserva la propria chiave TLS. sol pbc vede che c'è stata una connessione cifrata, insieme agli indirizzi di rete, agli orari e al volume. i dettagli sono nella privacy policy.
+account.enable.shared.privacy = il tuo diario conserva la propria chiave TLS. sol pbc vede che c'è stata una connessione cifrata, insieme agli indirizzi di rete, agli orari e al volume. i dettagli sono nell'informativa sulla privacy.
 account.enable.shared.public = gli indirizzi solstone.me del tuo diario diventano pubblici una volta emessi e la loro esistenza rimane pubblica per sempre, anche dopo che li disattivi, disdici l'abbonamento o chiudi il tuo accesso. disattivare una funzione nel tuo diario conserva il suo indirizzo, così riattivarla restituisce lo stesso indirizzo.
 account.enable.shared.reach = assegna al tuo diario indirizzi sotto solstone.me così i tuoi agenti o le app Atmosphere possono connettersi al tuo diario da qualsiasi luogo, per le funzioni che attivi. ciascuna mantiene i propri controlli all'interno del tuo diario.
 account.enable.shared.relay = il relay non può leggere ciò che lo attraversa

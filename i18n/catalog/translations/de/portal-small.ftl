@@ -394,7 +394,7 @@ account.deletion.datatransparency = Datentransparenz
 
 account.deletion.datatransparency2 = Datentransparenz
 
-account.deletion.downloadwhatsolpbcholds = herunterladen, was { $slot-1 } für dich hält
+account.deletion.downloadwhatsolpbcholds = herunterladen, was { $slot-1 } für dich gespeichert hat
 
 account.deletion.entercodewejustemailedyou = gib den Code ein, den wir dir gerade per E-Mail gesendet haben.
 
@@ -484,7 +484,7 @@ account.deletion.yoursignin2 = deine Anmeldung
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = deine Anmeldung wird am { $deadline } geschlossen. bis dahin kannst du es dir anders überlegen.
 
-account.deletion.yoursigninisclosedandsol = deine Anmeldung ist geschlossen, und { $slot-1 } hat gelöscht, was es für diese Anmeldung behalten hat, bis auf die wenigen Datensätze, die die privacy policy nennt. dein Journal ist noch auf deinen Geräten.
+account.deletion.yoursigninisclosedandsol = deine Anmeldung ist geschlossen, und { $slot-1 } hat gelöscht, was es für diese Anmeldung behalten hat, bis auf die wenigen Datensätze, die die Datenschutzerklärung nennt. dein Journal ist noch auf deinen Geräten.
 
 account.deletion.youvealreadyaskedcloseyoursign = du hast schon darum gebeten, deine Anmeldung zu schließen.
 
@@ -910,7 +910,7 @@ account.portal.downloadbelowcarrieseachthemsupportrequests = der Download unten 
 
 account.portal.downloadfile = Datei herunterladen
 
-account.portal.downloadwhatsolpbcholdsbeforeyour = herunterladen, was { $slot-1 } für dich hält, bevor deine Anmeldung schließt
+account.portal.downloadwhatsolpbcholdsbeforeyour = herunterladen, was { $slot-1 } für dich gespeichert hat, bevor deine Anmeldung geschlossen wird
 
 account.portal.entercodesentyourverifiedemailaddress = gib den Code ein, der an deine überprüfte E-Mail-Adresse gesendet wurde.
 
@@ -1623,9 +1623,9 @@ account.services.whatskept = was behalten wird
 
 account.services.whatsnewinsolstone = was neu ist in solstone
 
-account.services.whatsolpbcholdsforyoursign = was { $slot-1 } für deine Anmeldung hält, mit einem Download.
+account.services.whatsolpbcholdsforyoursign = was { $slot-1 } zu deiner Anmeldung gespeichert hat, mit Downloadmöglichkeit.
 
-account.services.whatsolpbcholdsforyoursign2 = was { $slot-1 } für deine Anmeldung hält.
+account.services.whatsolpbcholdsforyoursign2 = was { $slot-1 } zu deiner Anmeldung gespeichert hat.
 
 account.services.whatyoupayforandwhenit = wofür du zahlst und wann es sich verlängert.
 
