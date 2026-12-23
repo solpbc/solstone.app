@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSmeConsent for someone not signed in: inside card 1's \"what's recorded\".",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 426,
+  "source_revision": "3dc79017952bebf94f5db8145b5c9c60a75763eaf515b23b2c761e3cec38ab07",
+  "risk": "consent",
+  "auto_merge": false
+}

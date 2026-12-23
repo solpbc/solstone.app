@@ -382,7 +382,7 @@ function restorePolicyFooter(policyAnchor) {
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
 // A form that comes back keeps the plan that was picked.
-function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '' }) {
+function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '', signedOut = false }) {
   const several = rows.length > 1;
   const picked = rows.find((r) => r.plan === chosen) ?? rows[0];
   const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
@@ -402,7 +402,8 @@ function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '
     ${startNowField()}
     <button class="btn primary block" name="action" value="pay" type="submit">${htmlText('account.pay.allowandgotopayment')}</button>
     <button class="btn secondary block" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
-    <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>
+    <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>${signedOut ? `
+    <p class="disclosure">${htmlText('account.pay.useanemailyoucanopen')}</p>` : ''}
   </div>`;
 }
 
@@ -420,9 +421,31 @@ function turnOnPrice(rows) {
   return `<p class="pay-price">${line}</p>`;
 }
 
+// Card 1 for someone who isn't signed in. Where the email goes, and that it can make a sign-in,
+// stays in view: a fold may not hold who receives what.
+function buyerCard1({ covered = false }) {
+  return covered
+    ? turnOnCard(1, htmlText('account.pay.yourjournalisalreadycovered'), [htmlText('account.pay.theresnothingtopay')], {
+      label: htmlText('account.enable.whatsrecorded'),
+      body: [htmlText('account.pay.yourallowingitisrecorded')],
+    })
+    : turnOnCard(1, htmlText('account.pay.yourpurchasegoeswithyouremail'), [htmlText('account.pay.yougivestripeyouremail')], {
+      label: htmlText('account.enable.whatsrecorded'),
+      body: [htmlText('account.pay.yourallowingitiskept')],
+    });
+}
+
+function signInFirst(href) {
+  return `<p class="sign-in-first">${htmlText('account.pay.alreadyhavesolstoneme')} <a href="${escAttr(href)}">${htmlText('account.pay.signinfirst')}</a></p>`;
+}
+
 // What the page after Stripe says once a payment for a turn-on went through, by what the journal
 // will do with it. It never says the service is on: only the journal knows that.
-export function renderPaidReturn({ tag, state }) {
+// `buyer` is set for someone who paid without signing in. Its `email` is only for the browser that
+// paid; any other gets an empty one, and the page names no address.
+export function renderPaidReturn({ tag, state, buyer = null }) {
+  if (state === 'refunded') return renderPurchaseReturned(buyer);
+  if (state === 'stopped') return renderPurchaseStopped();
   if (state === 'journal_limit') return renderEnableSppJournalLimit({ paid: true });
   const { service, path } = {
     sme: { service: 'solstone.me', path: SME_SERVICE_PATH },
@@ -445,7 +468,60 @@ export function renderPaidReturn({ tag, state }) {
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
   ${stillOff ? `<p class="under-btn">${esc(stillOff)}</p>` : ''}
 </div>
+${buyer && !confirming ? purchaseEmailCard(buyer) : ''}
 ${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
+  });
+}
+
+const shownEmail = (email) => `<strong class="email"><bdi>${esc(email)}</bdi></strong>`;
+
+// Where the purchase went, and the way to move it when the address was mistyped.
+function purchaseEmailCard({ email = '', canFix = false, problem = '', moved = false, csrf = '' }) {
+  if (!email) return `<p class="disclosure">${htmlText('account.pay.signinwiththeemailyougave')}</p>`;
+  const message = problem === 'invalid' ? htmlText('account.pay.enteranemailaddresslike')
+    : problem ? htmlText('account.pay.youremailwasntchanged') : '';
+  return `<div class="card" data-purchase-email>
+  ${moved ? `<p class="notice" role="status">${htmlText('account.pay.emailchanged')}</p>` : ''}
+  <p>${t('account.pay.yourreceiptgoesto', { email: shownEmail(email) })} ${htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
+  <details class="fold"${message ? ' open' : ''}>
+    <summary>${htmlText('account.pay.wrongemailfixit')}</summary>
+    <form method="post" action="/enable/solstone-me/email">
+      <input type="hidden" name="csrf" value="${escAttr(csrf)}">
+      <label for="purchase-email">${htmlText('account.pay.therightemail')}</label>
+      <input id="purchase-email" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"${message ? ' aria-invalid="true" aria-describedby="purchase-email-error"' : ''}>
+      ${message ? `<p class="error" id="purchase-email-error" role="alert">${message}</p>` : ''}
+      <button class="btn secondary block" type="submit">${htmlText('account.pay.usethisemail')}</button>
+    </form>
+  </details>` : ''}
+</div>`;
+}
+
+// The address already has the service, so the purchase was canceled. The page doesn't say that:
+// anyone could type an address and read the answer here. The email to it does.
+function renderPurchaseReturned(buyer) {
+  return layout({
+    title: t('account.pay.werereturningyourpayment'),
+    body: `${brandbar()}
+<div class="card" data-paid-return="refunded">
+  <h2 style="font-size:1.15rem">${htmlText('account.pay.werereturningyourpayment')}</h2>
+  <p>${htmlText('account.pay.couldntbeturnedonwiththatpurchase')}</p>
+  ${buyer?.email ? `<p>${t('account.pay.anemailsayswhy', { email: shownEmail(buyer.email) })}</p>` : ''}
+  <p>${htmlText('account.pay.alreadyhaveasignin')}</p>
+  <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
+</div>`,
+  });
+}
+
+function renderPurchaseStopped() {
+  return layout({
+    title: t('account.pay.solstonemeisstilloff'),
+    body: `${brandbar()}
+<div class="card" data-paid-return="stopped">
+  <h2 style="font-size:1.15rem">${htmlText('account.pay.solstonemeisstilloff')}</h2>
+  <p>${htmlText('account.pay.nochargemadeturnitonanytime')}</p>
+  <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
+  <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
+</div>`,
   });
 }
 
@@ -850,16 +926,18 @@ function smeCards(shared) {
   });
 }
 
-export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '', payment = null }) {
+// `buyer` is set for someone who isn't signed in: `signInHref` offers that first, and `covered`
+// means the journal already has the service, so the page takes no payment.
+export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '', payment = null, buyer = null }) {
   return layout({
     title: t('account.enable.turnonsolstoneme'),
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonsolstoneme')}</h1>
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
-${payment ? `${turnOnPrice([SME_PLAN])}${portalEnglishNotice()}` : ''}
+${payment ? `${turnOnPrice([SME_PLAN])}${buyer ? signInFirst(buyer.signInHref) : ''}${portalEnglishNotice()}` : ''}
 <form method="post" action="/enable/solstone-me/confirm">
 <div class="card">
-  ${turnOnCard1()}
+  ${buyer ? buyerCard1(buyer) : turnOnCard1()}
   ${smeCards(shared)}
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
@@ -871,7 +949,7 @@ ${payment ? `${turnOnPrice([SME_PLAN])}${portalEnglishNotice()}` : ''}
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: [SME_PLAN], service: 'solstone.me', ...payment }) : ''}
+${payment ? turnOnPayment({ rows: [SME_PLAN], service: 'solstone.me', ...payment, signedOut: Boolean(buyer) }) : ''}
 </form>
 ${turnOnFooter({ paid: true, policyAnchor: 'solstone-me' })}`,
   });

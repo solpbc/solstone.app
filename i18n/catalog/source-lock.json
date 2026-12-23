@@ -28846,6 +28846,27 @@
       "locales": []
     },
     {
+      "id": "account.pay.alreadyhaveasignin",
+      "source": "46caa902bc899bc47c8a89f3edd522924c72a2d309dd8d1f30eab69de8e46531",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.alreadyhavesolstoneme",
+      "source": "c06371ac6f7cabcad51210f183e8bccd12a9e81f3b9423b52ea53af1e66a07af",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.anemailsayswhy",
+      "source": "f6f0f69e6c1133a43cbbac91283bf1a8c6ceb0bf45a604b14dafc9cf4df54fe3",
+      "contract": "64ce776eeb95e3a6c4392b339a6316a61418b9fe272818d7bc814c27d8b526fb",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.ayear",
       "source": "c1805855321f67a2ee0a1fcf6b957f5f9fa025b3342852f1d2893529af0f111e",
       "contract": "3a4f24427afbea094992a2cc39f06d8fed4873076ec7171da36736c43d93a3f1",
@@ -28888,6 +28909,27 @@
       "locales": []
     },
     {
+      "id": "account.pay.couldntbeturnedonwiththatpurchase",
+      "source": "0db302b59d5a1afa6f662e9ef30d95917b5e4b9b5f817841f5b2054a35bc70ee",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
+      "id": "account.pay.emailchanged",
+      "source": "a9c7b5a23ecb3de02a6067a79455ac4bbd4977bb8302580a77575657178ac302",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.enteranemailaddresslike",
+      "source": "753be182e9a60219e9871a5aaf277b88ecadd81e0f87f885bb23103dc4c50ce5",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.finishes",
       "source": "fd931c884458b1bab20806fc23a056f50443a7e9834ef23851336b6a19952540",
       "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
@@ -28904,6 +28946,13 @@
     {
       "id": "account.pay.ifyoustartedinabrowser",
       "source": "2ba58c5254a68b6b26389b5660609394288fc197c6f319d880261935e967ae3d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.nochargemadeturnitonanytime",
+      "source": "2a1c7503cda23f40f7c938bcec100b883778f832deba2e8d45376a5543124158",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
@@ -28937,6 +28986,27 @@
       "locales": []
     },
     {
+      "id": "account.pay.signinfirst",
+      "source": "45fd7a28e731cd7a21f0cc7653296353e0658601d7ffb7f6e9b515979ced6b22",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.signinwiththeemailyougave",
+      "source": "f1c0fc0788a3cfb42e7d9d23edfd5e2cecd202abfc3f3e4deb668e67023784c3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.solstonemeisstilloff",
+      "source": "7d9770aac62e1ea27b96e5bec24a6e36d70c56ac79fb52a34f642798c8ea0ceb",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.stilloff",
       "source": "d611c0018740790464a4182b495a484f9acf87f9844666ed9541f48349d00d4b",
       "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
@@ -28958,8 +29028,106 @@
       "locales": []
     },
     {
+      "id": "account.pay.theresnothingtopay",
+      "source": "562276a01a0c95a0c12455c4e06b9e7b1147848f1c455d7ed5c6309a7f5b4e7f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.therightemail",
+      "source": "839f5d6313ac475fe4f7975206077710884d01d5d5b2e144373d6e5d2877548b",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.useanemailyoucanopen",
+      "source": "c1330b746f0c546a5813e574574fd3c2460118c621d8665801059e6eb680d2af",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.usethisemail",
+      "source": "aa8e5f45f1f66a5d0e574dd9533d07433a2e019ae1f93158adc9687c8187acf6",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.werereturningyourpayment",
+      "source": "fc234303322ffeec42a60aa68116a6531999d029b6fcc879246eea1e7318928e",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.wrongemailfixit",
+      "source": "68893b904a1568c6168f6aa334b81a74fb73fc65c5f0c2aafa4b65b36ee65d6c",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yougivestripeyouremail",
+      "source": "b6d0d6cfbddc84659911f8abbc082a60f22bfa341b2238437a92e35f499ea77c",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "53cfa4f037ed4f313dc8d2cea9f8c0cc8e53644ee2077c152fb3ab42f3a057bb",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yourallowingitiskept",
+      "source": "3dc79017952bebf94f5db8145b5c9c60a75763eaf515b23b2c761e3cec38ab07",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yourallowingitisrecorded",
+      "source": "057051859d41835c78f200306e04f67a4da757eac9a37639667293427fa0f08c",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.youremailwasntchanged",
+      "source": "5e837f4dc67d867477ba169568f8d6ce2d77fa1d9cb14ce20926ee7268b996f8",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yourjournalisalreadycovered",
+      "source": "08273d9385b960a8a16f0b80005110c923a07320191c65b9034a76f2c5b4badf",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.yourpaymentisbeingconfirmed",
       "source": "2071c38acd607fceca6b57d5aaae810fa85398870c894a66254f82119c3f04cf",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yourpurchasegoeswithyouremail",
+      "source": "9ddc19eca20904cc15aa1545728a47d8652a11b8042b9121821b55bd374b2bc6",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yourreceiptgoesto",
+      "source": "743d78be1bfa961fe68dffe41dc7db7a081be0a0ab08ff15b29cb74b4e4fed2a",
+      "contract": "64ce776eeb95e3a6c4392b339a6316a61418b9fe272818d7bc814c27d8b526fb",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.pay.yousigninwiththatemail",
+      "source": "3994593a8a934baa2ac0382e5d5c4737b56e2909ddbe1e11bc07edafd9031981",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []

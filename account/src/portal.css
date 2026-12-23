@@ -459,6 +459,10 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
   .plans ~ .facts hr, .plans ~ .facts [data-key-info-plan] > p { display: none; }
   .card.pay:has(#plan-annual:checked) [data-key-info-plan=monthly], .card.pay:has(#plan-monthly:checked) [data-key-info-plan=annual] { display: none; }
 }
+.sign-in-first { margin: -6px 0 16px; font-size: .93rem; color: var(--ink-soft); }
+.sign-in-first a { display: inline-block; padding: 11px 0; }
+[data-purchase-email] .email, [data-paid-return] .email { overflow-wrap: anywhere; }
+[data-purchase-email] .btn { margin-top: 14px; }
 .under-btn { margin: 10px 0 16px; font-size: .93rem; color: var(--ink-soft); }
 .disclosure { color: var(--ink-faint); font-size: 0.86rem; margin-top: 22px; }
 

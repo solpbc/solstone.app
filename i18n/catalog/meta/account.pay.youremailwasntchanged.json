@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn: the message beside the email field when the change did not go through.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "5e837f4dc67d867477ba169568f8d6ce2d77fa1d9cb14ce20926ee7268b996f8",
+  "risk": "payment",
+  "auto_merge": false
+}

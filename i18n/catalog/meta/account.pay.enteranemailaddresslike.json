@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn: the message beside the email field when what was typed is not an address.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 132,
+  "source_revision": "753be182e9a60219e9871a5aaf277b88ecadd81e0f87f885bb23103dc4c50ce5",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,89 @@
+import { describe, expect, it } from 'vitest';
+import { renderEnableSmeConsent, renderPaidReturn } from '../src/html.js';
+
+const base = { csrf: 'csrf-1', nonce: 'N', instance: 'abcd1234-efgh-5678-90ab-cdef12345678', consentDisclosure: 'd' };
+const signInHref = '/?next=a&next_sig=b';
+const email = 'kestrel@example.com';
+const last = (state, buyer) => renderPaidReturn({ tag: 'sme', state, buyer });
+
+describe('allow and pay without a sign-in', () => {
+  const html = renderEnableSmeConsent({ ...base, payment: {}, buyer: { signInHref } });
+
+  it('offers sign-in before anything else to read or pay', () => {
+    const link = html.indexOf('href="/?next=a&amp;next_sig=b"');
+    expect(link).toBeGreaterThan(-1);
+    expect(link).toBeLessThan(html.indexOf('class="grant"'));
+  });
+
+  it('says in view, not in a fold, that the email reaches us and can make a sign-in', () => {
+    const inView = html.replace(/<details[\s\S]*?<\/details>/g, '');
+    expect(inView).toContain('Stripe gives it to sol pbc');
+    expect(inView).toContain("if there isn't one, sol pbc makes it.");
+    expect(html).not.toContain('tied to your sign-in');
+  });
+
+  it('keeps the payment part a signed-in owner sees', () => {
+    for (const part of ['data-key-info', 'name="start_now"', 'value="pay"', 'use an email you can open.']) expect(html).toContain(part);
+    const signedIn = renderEnableSmeConsent({ ...base, payment: {} });
+    expect(signedIn).toContain('tied to your sign-in');
+    for (const part of ['sign in first', 'use an email you can open.']) expect(signedIn).not.toContain(part);
+  });
+
+  it('asks a journal that is already covered for nothing but its allow', () => {
+    const covered = renderEnableSmeConsent({ ...base, buyer: { signInHref, covered: true } });
+    expect(covered).toContain('value="allow"');
+    for (const part of ['value="pay"', '$5', 'name="start_now"', 'sign in first']) expect(covered).not.toContain(part);
+  });
+});
+
+describe('the page after paying without a sign-in', () => {
+  it('shows the address and the way to change it to the browser that paid', () => {
+    const html = last('paid', { email, canFix: true, csrf: 'csrf-1' });
+    expect(html).toContain(email);
+    expect(html).toContain('action="/enable/solstone-me/email"');
+    expect(html).toContain('value="csrf-1"');
+    expect(html).toMatch(/<details class="fold">/);
+  });
+
+  it('shows no address and no form to any other browser', () => {
+    const html = last('paid', { email: '', canFix: true, csrf: 'csrf-1' });
+    expect(html).not.toContain('data-purchase-email');
+    expect(html).not.toContain('<form');
+    expect(html).toContain('sign in with the email you gave at checkout');
+  });
+
+  it('shows no address while the payment is unconfirmed, and no form once it cannot move', () => {
+    expect(last('confirming', { email, canFix: true })).not.toContain(email);
+    const fixed = last('paid', { email, canFix: false });
+    expect(fixed).toContain(email);
+    expect(fixed).not.toContain('<form');
+  });
+
+  it.each([['invalid', 'enter an email address like'], ['failed', 'wasn\'t changed. try again.']])('%s: comes back open with the message tied to the field', (problem, words) => {
+    const html = last('paid', { email, canFix: true, problem });
+    expect(html).toMatch(/<details class="fold" open>/);
+    expect(html).toContain('aria-describedby="purchase-email-error"');
+    expect(html).toContain(words);
+  });
+
+  it('escapes what was typed at checkout', () => {
+    for (const state of ['paid', 'refunded']) expect(last(state, { email: '<img src=x>@example.com', canFix: true })).not.toContain('<img src=x>');
+  });
+
+  it('a returned purchase never says the address already has the service', () => {
+    const html = last('refunded', { email });
+    expect(html).toContain('returning the full amount');
+    expect(html).not.toMatch(/already has|already covered|already subscribed/);
+    expect(html).not.toContain('payment received');
+  });
+
+  it('canceling before paying says nothing was charged', () => {
+    const html = last('stopped');
+    expect(html).toContain('no charge made.');
+    expect(html).not.toContain('payment received');
+  });
+
+  it('leaves a signed-in owner\'s page as it was', () => {
+    for (const part of ['data-purchase-email', 'sign in with the email']) expect(last('paid', null)).not.toContain(part);
+  });
+});

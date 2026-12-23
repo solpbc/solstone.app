@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn for someone who paid without signing in. The email address they gave.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "email",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "743d78be1bfa961fe68dffe41dc7db7a081be0a0ab08ff15b29cb74b4e4fed2a",
+  "risk": "payment",
+  "auto_merge": false
+}

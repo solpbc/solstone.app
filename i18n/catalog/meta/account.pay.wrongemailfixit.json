@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn: the label of the expander that holds the form to change the address.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "68893b904a1568c6168f6aa334b81a74fb73fc65c5f0c2aafa4b65b36ee65d6c",
+  "risk": "payment",
+  "auto_merge": false
+}

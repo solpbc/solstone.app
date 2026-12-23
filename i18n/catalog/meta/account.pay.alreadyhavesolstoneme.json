@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSmeConsent for someone not signed in, under the price. The link \"sign in first\" follows.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "c06371ac6f7cabcad51210f183e8bccd12a9e81f3b9423b52ea53af1e66a07af",
+  "risk": "payment",
+  "auto_merge": false
+}

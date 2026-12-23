@@ -2972,6 +2972,25 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.alreadyhaveasignin": {
+    resourceKey: "m6163636f756e742e7061792e616c726561647968617665617369676e696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.alreadyhavesolstoneme": {
+    resourceKey: "m6163636f756e742e7061792e616c726561647968617665736f6c73746f6e656d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.anemailsayswhy": {
+    resourceKey: "m6163636f756e742e7061792e616e656d61696c73617973776879",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.pay.ayear": {
     resourceKey: "m6163636f756e742e7061792e6179656172",
     formatIntent: "text",
@@ -3012,6 +3031,24 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.couldntbeturnedonwiththatpurchase": {
+    resourceKey: "m6163636f756e742e7061792e636f756c646e7462657475726e65646f6e77697468746861747075726368617365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.emailchanged": {
+    resourceKey: "m6163636f756e742e7061792e656d61696c6368616e676564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.enteranemailaddresslike": {
+    resourceKey: "m6163636f756e742e7061792e656e746572616e656d61696c616464726573736c696b65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.finishes": {
     resourceKey: "m6163636f756e742e7061792e66696e6973686573",
     formatIntent: "text",
@@ -3027,6 +3064,12 @@ const MESSAGES = {
   },
   "account.pay.ifyoustartedinabrowser": {
     resourceKey: "m6163636f756e742e7061792e6966796f7573746172746564696e6162726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.nochargemadeturnitonanytime": {
+    resourceKey: "m6163636f756e742e7061792e6e6f6368617267656d6164657475726e69746f6e616e7974696d65",
     formatIntent: "text",
     arguments: [
     ],
@@ -3057,6 +3100,24 @@ const MESSAGES = {
       { name: "price", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.pay.signinfirst": {
+    resourceKey: "m6163636f756e742e7061792e7369676e696e6669727374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.signinwiththeemailyougave": {
+    resourceKey: "m6163636f756e742e7061792e7369676e696e77697468746865656d61696c796f7567617665",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.solstonemeisstilloff": {
+    resourceKey: "m6163636f756e742e7061792e736f6c73746f6e656d6569737374696c6c6f6666",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.stilloff": {
     resourceKey: "m6163636f756e742e7061792e7374696c6c6f6666",
     formatIntent: "text",
@@ -3077,8 +3138,93 @@ const MESSAGES = {
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.pay.theresnothingtopay": {
+    resourceKey: "m6163636f756e742e7061792e7468657265736e6f7468696e67746f706179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.therightemail": {
+    resourceKey: "m6163636f756e742e7061792e7468657269676874656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.useanemailyoucanopen": {
+    resourceKey: "m6163636f756e742e7061792e757365616e656d61696c796f7563616e6f70656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.usethisemail": {
+    resourceKey: "m6163636f756e742e7061792e75736574686973656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.werereturningyourpayment": {
+    resourceKey: "m6163636f756e742e7061792e7765726572657475726e696e67796f75727061796d656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.wrongemailfixit": {
+    resourceKey: "m6163636f756e742e7061792e77726f6e67656d61696c6669786974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yougivestripeyouremail": {
+    resourceKey: "m6163636f756e742e7061792e796f7567697665737472697065796f7572656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yourallowingitiskept": {
+    resourceKey: "m6163636f756e742e7061792e796f7572616c6c6f77696e67697469736b657074",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yourallowingitisrecorded": {
+    resourceKey: "m6163636f756e742e7061792e796f7572616c6c6f77696e67697469737265636f72646564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.youremailwasntchanged": {
+    resourceKey: "m6163636f756e742e7061792e796f7572656d61696c7761736e746368616e676564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yourjournalisalreadycovered": {
+    resourceKey: "m6163636f756e742e7061792e796f75726a6f75726e616c6973616c7265616479636f7665726564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.yourpaymentisbeingconfirmed": {
     resourceKey: "m6163636f756e742e7061792e796f75727061796d656e7469736265696e67636f6e6669726d6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yourpurchasegoeswithyouremail": {
+    resourceKey: "m6163636f756e742e7061792e796f75727075726368617365676f657377697468796f7572656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.yourreceiptgoesto": {
+    resourceKey: "m6163636f756e742e7061792e796f757272656365697074676f6573746f",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.yousigninwiththatemail": {
+    resourceKey: "m6163636f756e742e7061792e796f757369676e696e7769746874686174656d61696c",
     formatIntent: "text",
     arguments: [
     ],

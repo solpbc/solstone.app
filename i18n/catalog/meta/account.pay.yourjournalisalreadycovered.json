@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderEnableSmeConsent for someone not signed in whose journal already has the service: the title of card 1.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "08273d9385b960a8a16f0b80005110c923a07320191c65b9034a76f2c5b4badf",
+  "risk": "consent",
+  "auto_merge": false
+}
