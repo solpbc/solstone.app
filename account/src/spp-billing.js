@@ -2,12 +2,10 @@ import { hashKey, timingSafeEqual } from './crypto.js';
 import {
   deleteSppBinding,
   getEntitlement,
-  getScoutApplicationStatusByAccount,
   listSppBindingsWithDates,
   getStripeCustomerByAccount,
-  recordSubscriptionStartRequest,
 } from './db.js';
-import { renderServicesSpp } from './html.js';
+import { renderPaidReturn, renderServicesSpp } from './html.js';
 import { forbidden, originAllowed } from './index.js';
 import {
   loadMenuContext,
@@ -19,19 +17,14 @@ import {
 import { SPP_HOSTED_SERVICE as SERVICE, isSppEntitledToServe } from './spp-entitlement.js';
 import { INSTANCE_ID_REGEX } from './enable-constants.js';
 import { SPP_SERVICE_PATH, sppOnSale, sppPlanTerms } from './spp-service.js';
-import {
-  createCheckoutSession,
-  createPortalSession,
-  termsAssentRequired,
-} from './stripe.js';
+import { createPortalSession } from './stripe.js';
+import { startServiceCheckout, turnOnReturn } from './service-checkout.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
-import { startNowRequest, withdrawalOn } from './withdrawal-rules.js';
+import { withdrawalOn } from './withdrawal-rules.js';
 import { cancelContractHref, cancelContractRedirect } from './cancel-contract.js';
 import { billingView, cancelOffered } from './withdrawal.js';
 
 const PUBLIC_ORIGIN = 'https://services.solstone.app';
-const CHECKOUT_SUCCESS_URL = `${PUBLIC_ORIGIN}${SPP_SERVICE_PATH}?checkout=success`;
-const CHECKOUT_CANCEL_URL = `${PUBLIC_ORIGIN}${SPP_SERVICE_PATH}?checkout=cancel`;
 const PORTAL_RETURN_URL = `${PUBLIC_ORIGIN}${SPP_SERVICE_PATH}`;
 
 // The signed-in confidential processing page. Before the service is on sale it reads exactly as
@@ -49,6 +42,10 @@ export async function handleServicesSpp(req, env) {
     listSppBindingsWithDates(env.DB, session.account_id),
   ]);
   if (!onSale) return signedInHtml(renderServicesSpp({ entitlement, menu }));
+  if (url.searchParams.get('checkout') === 'success') {
+    const state = await turnOnReturn(env, { tag: 'spp', accountId: session.account_id, entitlement, nowMs });
+    if (state) return signedInHtml(renderPaidReturn({ tag: 'spp', state }));
+  }
   return signedInHtml(renderServicesSpp({
     entitlement,
     serving: isSppEntitledToServe(entitlement, Math.floor(nowMs / 1000), env),
@@ -78,68 +75,12 @@ export async function handleSppCheckout(req, env) {
   if (guard instanceof Response) return guard;
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
-  if (!sppOnSale(env)) return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=invalid`);
-
-  const plan = form.get('plan')?.toString() || '';
-  const priceId = plan === 'annual'
-    ? env.STRIPE_PRICE_SPP_ANNUAL
-    : plan === 'monthly'
-      ? env.STRIPE_PRICE_SPP_MONTHLY
-      : '';
-  if (!priceId) return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=invalid`);
-
-  const accountId = guard.session.account_id;
-  const [scoutApp, entitlement] = await Promise.all([
-    getScoutApplicationStatusByAccount(env.DB, { accountId }),
-    getEntitlement(env.DB, { accountId, service: SERVICE }),
-  ]);
-  if (scoutApp?.status === 'approved') return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=comped`);
-  // A sign-in holds one confidential processing subscription; a second would pay twice for it.
-  if (entitlement?.source === 'stripe' && (entitlement.status === 'active' || entitlement.status === 'past_due')) {
-    return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=covered`);
-  }
-
-  const startNow = startNowRequest(env, form);
-  if (startNow.refused) return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=start_now`);
-
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId });
-  const menu = customerRow ? null : await loadMenuContext(env, accountId, guard.nowMs);
-  if (!customerRow && !menu?.email) return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=email`);
-
-  let checkout;
-  try {
-    checkout = await createCheckoutSession(env, {
-      accountId,
-      priceId,
-      customer: customerRow?.stripe_customer_id || '',
-      customerEmail: customerRow ? '' : menu.email,
-      successUrl: CHECKOUT_SUCCESS_URL,
-      cancelUrl: CHECKOUT_CANCEL_URL,
-      idempotencyKey: crypto.randomUUID(),
-      service: 'spp',
-      termsAssent: termsAssentRequired(env),
-      withdrawal: startNow.withdrawal,
-      planTerms: sppPlanTerms(env),
-    });
-  } catch {
-    return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=error`);
-  }
-  if (!checkout?.url) return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=error`);
-  if (startNow.requestedAt != null) {
-    // The start-now request is kept with us, keyed by the checkout it rode, and tied to the
-    // subscription when that checkout completes.
-    try {
-      await recordSubscriptionStartRequest(env.DB, {
-        checkoutSessionRef: checkout.id,
-        accountId,
-        service: SERVICE,
-        requestedAt: startNow.requestedAt,
-      });
-    } catch {
-      return signedInRedirect(`${SPP_SERVICE_PATH}?checkout=error`);
-    }
-  }
-  return signedInRedirect(checkout.url);
+  return signedInRedirect(await startServiceCheckout(env, {
+    tag: 'spp',
+    accountId: guard.session.account_id,
+    form,
+    nowMs: guard.nowMs,
+  }));
 }
 
 export async function handleSppPortal(req, env) {

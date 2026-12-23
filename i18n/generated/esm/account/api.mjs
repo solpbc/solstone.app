@@ -2972,6 +2972,123 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.allowandgotopayment": {
+    resourceKey: "m6163636f756e742e7061792e616c6c6f77616e64676f746f7061796d656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.ayear": {
+    resourceKey: "m6163636f756e742e7061792e6179656172",
+    formatIntent: "text",
+    arguments: [
+      { name: "price", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.ayearoramonth": {
+    resourceKey: "m6163636f756e742e7061792e61796561726f72616d6f6e7468",
+    formatIntent: "text",
+    arguments: [
+      { name: "year", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "month", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.backtoyourjournal": {
+    resourceKey: "m6163636f756e742e7061792e6261636b746f796f75726a6f75726e616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.chooseaplan": {
+    resourceKey: "m6163636f756e742e7061792e63686f6f736561706c616e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.confirming": {
+    resourceKey: "m6163636f756e742e7061792e636f6e6669726d696e67",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.confirmingsolstoneme": {
+    resourceKey: "m6163636f756e742e7061792e636f6e6669726d696e67736f6c73746f6e656d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.finishes": {
+    resourceKey: "m6163636f756e742e7061792e66696e6973686573",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.finishessolstoneme": {
+    resourceKey: "m6163636f756e742e7061792e66696e6973686573736f6c73746f6e656d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.ifyoustartedinabrowser": {
+    resourceKey: "m6163636f756e742e7061792e6966796f7573746172746564696e6162726f77736572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.nothingischargeduntil": {
+    resourceKey: "m6163636f756e742e7061792e6e6f7468696e67697363686172676564756e74696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.paymentreceived": {
+    resourceKey: "m6163636f756e742e7061792e7061796d656e747265636569766564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.planmonth": {
+    resourceKey: "m6163636f756e742e7061792e706c616e6d6f6e7468",
+    formatIntent: "text",
+    arguments: [
+      { name: "price", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.planyear": {
+    resourceKey: "m6163636f756e742e7061792e706c616e79656172",
+    formatIntent: "text",
+    arguments: [
+      { name: "price", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.stilloff": {
+    resourceKey: "m6163636f756e742e7061792e7374696c6c6f6666",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.stilloffsolstoneme": {
+    resourceKey: "m6163636f756e742e7061792e7374696c6c6f6666736f6c73746f6e656d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.pay.stoppedwaiting": {
+    resourceKey: "m6163636f756e742e7061792e73746f7070656477616974696e67",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.yourpaymentisbeingconfirmed": {
+    resourceKey: "m6163636f756e742e7061792e796f75727061796d656e7469736265696e67636f6e6669726d6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.portal.accountreplaced": {
     resourceKey: "m6163636f756e742e706f7274616c2e6163636f756e747265706c61636564",
     formatIntent: "text",

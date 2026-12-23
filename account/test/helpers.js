@@ -84,6 +84,7 @@ export function makeTestEnv(overrides = {}) {
     SPL_REACH_ALLOW_BYTES: overrides.SPL_REACH_ALLOW_BYTES,
     SPL_NEW_HOMES_PAUSED: overrides.SPL_NEW_HOMES_PAUSED,
     SPL_SALES_RETIRED: overrides.SPL_SALES_RETIRED,
+    ONE_PAGE_CHECKOUT: overrides.ONE_PAGE_CHECKOUT,
     APNS_TEAM_ID: overrides.APNS_TEAM_ID,
     APNS_KEY_ID: overrides.APNS_KEY_ID,
     APNS_KEY_P8: overrides.APNS_KEY_P8 ?? overrides.APNS_P8_PEM,

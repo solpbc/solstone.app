@@ -152,9 +152,9 @@ describe('consentDisclosureVersion helper', () => {
   });
 
   it('formats <base>@<locale> for English and non-English BCP 47 tags', () => {
-    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'en-US')).toBe('spp-consent-v4-audio-return@en-US');
-    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'de')).toBe('spp-consent-v4-audio-return@de');
-    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'es-419')).toBe('spp-consent-v4-audio-return@es-419');
+    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'en-US')).toBe('spp-consent-v5-short-cards@en-US');
+    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'de')).toBe('spp-consent-v5-short-cards@de');
+    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, 'es-419')).toBe('spp-consent-v5-short-cards@es-419');
     expect(consentDisclosureVersion(SME_CONSENT_DISCLOSURE_VERSION, 'zh-Hans')).toBe(`${SME_CONSENT_DISCLOSURE_VERSION}@zh-Hans`);
   });
 
@@ -172,8 +172,8 @@ describe('consentDisclosureVersion helper', () => {
 
   it('resolves omitted or undefined locale via accountLocale() and throws when accountLocale() returns invalid', () => {
     mockAccountLocale.mockReturnValue('de');
-    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION)).toBe('spp-consent-v4-audio-return@de');
-    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, undefined)).toBe('spp-consent-v4-audio-return@de');
+    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION)).toBe('spp-consent-v5-short-cards@de');
+    expect(consentDisclosureVersion(SPP_CONSENT_DISCLOSURE_VERSION, undefined)).toBe('spp-consent-v5-short-cards@de');
 
     for (const bad of [undefined, null, '', '  ', 'de fr', 'de@x', 'de\x07']) {
       mockAccountLocale.mockReturnValue(bad);

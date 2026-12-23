@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnPayment. One of two choices under \"choose a plan\".",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "price",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 111,
+  "source_revision": "446fd9538828bca766e7edafd9a40ddd5699052321e695e7cad710f7bdbeb643",
+  "risk": "payment",
+  "auto_merge": false
+}

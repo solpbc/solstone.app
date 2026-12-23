@@ -1,0 +1,23 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnPayment, under the button that opens Stripe's payment page.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 255,
+  "source_revision": "9a8992ad8953507c1b4f423d7e20cd5baaee2b59c710fc6cd57bed28718b8a7b",
+  "risk": "payment",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "Stripe"
+    }
+  ]
+}

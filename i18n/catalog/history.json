@@ -7108,6 +7108,311 @@
       "selector": null
     },
     {
+      "id": "account.pay.allowandgotopayment",
+      "resource": "m6163636f756e742e7061792e616c6c6f77616e64676f746f7061796d656e74",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.ayear",
+      "resource": "m6163636f756e742e7061792e6179656172",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "price",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.ayearoramonth",
+      "resource": "m6163636f756e742e7061792e61796561726f72616d6f6e7468",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "year",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "month",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.backtoyourjournal",
+      "resource": "m6163636f756e742e7061792e6261636b746f796f75726a6f75726e616c",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.chooseaplan",
+      "resource": "m6163636f756e742e7061792e63686f6f736561706c616e",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.confirming",
+      "resource": "m6163636f756e742e7061792e636f6e6669726d696e67",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Stripe"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.pay.confirmingsolstoneme",
+      "resource": "m6163636f756e742e7061792e636f6e6669726d696e67736f6c73746f6e656d65",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Stripe"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.pay.finishes",
+      "resource": "m6163636f756e742e7061792e66696e6973686573",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.finishessolstoneme",
+      "resource": "m6163636f756e742e7061792e66696e6973686573736f6c73746f6e656d65",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.ifyoustartedinabrowser",
+      "resource": "m6163636f756e742e7061792e6966796f7573746172746564696e6162726f77736572",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.nothingischargeduntil",
+      "resource": "m6163636f756e742e7061792e6e6f7468696e67697363686172676564756e74696c",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Stripe"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.pay.paymentreceived",
+      "resource": "m6163636f756e742e7061792e7061796d656e747265636569766564",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.planmonth",
+      "resource": "m6163636f756e742e7061792e706c616e6d6f6e7468",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "price",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.planyear",
+      "resource": "m6163636f756e742e7061792e706c616e79656172",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "price",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.stilloff",
+      "resource": "m6163636f756e742e7061792e7374696c6c6f6666",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.stilloffsolstoneme",
+      "resource": "m6163636f756e742e7061792e7374696c6c6f6666736f6c73746f6e656d65",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.stoppedwaiting",
+      "resource": "m6163636f756e742e7061792e73746f7070656477616974696e67",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.pay.yourpaymentisbeingconfirmed",
+      "resource": "m6163636f756e742e7061792e796f75727061796d656e7469736265696e67636f6e6669726d6564",
+      "namespace": "account.pay",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.portal.accountreplaced",
       "resource": "m6163636f756e742e706f7274616c2e6163636f756e747265706c61636564",
       "namespace": "account.portal",

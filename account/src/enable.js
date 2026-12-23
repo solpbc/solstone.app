@@ -27,6 +27,7 @@ import {
   getSppBindingConsent,
   insertServiceHandoff,
   insertSppMintAudit,
+  journalHeldElsewhere,
   hasOtherSppBinding,
   hasSppBinding,
   listSpbBindings,
@@ -37,7 +38,7 @@ import {
   upsertSplBinding,
   upsertSppBinding,
 } from './db.js';
-import { verifyServiceEnableProof } from './enable-proof.js';
+import { readServiceEnableProof, verifyServiceEnableProof } from './enable-proof.js';
 import {
   HANDOFF_TTL_MS,
   INSTANCE_ID_REGEX,
@@ -93,7 +94,14 @@ import {
   isSppEntitledToServe,
   reconcileSppEntitlement,
 } from './spp-entitlement.js';
-import { SPP_SUBSCRIBE_URL, sppOnSale } from './spp-service.js';
+import {
+  SPB_WAITING,
+  canPayOnTurnOn,
+  paymentFormProblem,
+  startServiceCheckout,
+  waitsForPayment,
+} from './service-checkout.js';
+import { SPP_SUBSCRIBE_URL, sppOnSale, sppPlanTerms } from './spp-service.js';
 
 const HANDOFF_POLL_MS = 1500;
 // How long one handoff poll stays open. It must end well inside the shortest journal client
@@ -104,6 +112,9 @@ const HANDOFF_POLL_BUDGET_MS = 10_000;
 // How long a turn-on that is waiting for a subscription stays open. The journal keeps asking
 // for this long once it hears needs_subscription.
 const SUBSCRIBE_WAIT_MS = 60 * 60 * 1000;
+// How long the journal waits for a backup it asked to turn on: it stops this long after it signed
+// its request, so an answer stored for longer would never be collected.
+const SPB_WAIT_MS = 30 * 60 * 1000;
 const ENABLE_SPL_PATH = '/enable/spl';
 const ENABLE_SPB_PATH = '/enable/backup';
 const ENABLE_SPP_PATH = '/enable/spp';
@@ -180,6 +191,11 @@ export async function verifyConsentDisclosure(
   const expected = await framedHmacSha256Base64Url(secret, CONSENT_DISCLOSURE_DOMAIN, payload);
   return timingSafeEqual(sig, expected) ? version : null;
 }
+
+// The page that also takes the payment shows more than the page that only asks, so each has its own
+// text version, and a form from one can't stand for the other.
+const disclosureBase = (base, paying) => (paying ? `${base}-pay` : base);
+const isPayAction = (form) => form.get('action')?.toString() === 'pay';
 
 function singleConsentDisclosureField(form) {
   const values = form.getAll('consent_disclosure');
@@ -281,6 +297,39 @@ export function applyProofHeaders(response, carries) {
   return response;
 }
 
+
+// The turn-on this nonce already belongs to and what it was answered, when it is this sign-in's own
+// and for the same journal. Anything else is left to the ordinary checks, which refuse it.
+async function ownTurnOn(env, { handoffHash, accountId, instance, service }) {
+  const existing = await findServiceHandoffStatus(env.DB, { handoffHash, service });
+  if (existing?.account_id !== accountId) return null;
+  const answer = JSON.parse(await decryptEmail(existing.payload_encrypted, env));
+  // solstone.me's answer names no journal, so its binding does.
+  const sameJournal = service === 'sme'
+    ? await accountHoldsServiceBinding(env.DB, service, accountId, instance)
+    : !answer.instance_id || answer.instance_id === instance;
+  return sameJournal ? { ...existing, answer } : null;
+}
+
+// To Stripe, for a turn-on whose consent is already kept. When the checkout can't start, the owner
+// lands on the service page with the reason, and can finish there.
+async function goToPayment(env, { tag, accountId, form, nowMs }) {
+  return redirect(await startServiceCheckout(env, { tag, accountId, form, nowMs }), 303, { 'Cache-Control': 'no-store' });
+}
+
+// The same solstone.me or backup turn-on submitted again: a double click, or Back from Stripe.
+// Nothing is bound or made again; the first submit's answer stands. It is checked before the
+// journal's proof, which can run out while someone is on Stripe's page.
+async function repeatedTurnOn(env, { tag, existing, accountId, form, nowMs, serving, done, needsPayment, error }) {
+  const { answer } = existing;
+  if (await serving()) return noStoreHtml(done());
+  // The journal stopped waiting without an answer: no payment is taken for a turn-on that is over.
+  const over = existing.consumed_at == null && existing.expires_at <= nowMs;
+  const unpaid = waitsForPayment(tag, answer) || answer.status === 'needs_subscription';
+  if (!isPayAction(form) || over || !unpaid) return error(409);
+  const problem = paymentFormProblem(env, tag, form);
+  return problem ? needsPayment(problem) : goToPayment(env, { tag, accountId, form, nowMs });
+}
 
 export function handleEnableScoutGet() {
   return noStoreHtml(renderEnableScout());
@@ -508,7 +557,8 @@ export async function handleEnableSpbGet(req, env) {
   if (!session) return signInRedirect(env, ENABLE_SPB_PATH, resumeQuery);
 
   const csrf = await csrfToken(env);
-  return applyProofHeaders(noStoreHtml(renderEnableSpbConsent({ csrf, nonce, instance, proof })), carries);
+  const payment = instance && await canPayOnTurnOn(env, { tag: 'spb', accountId: session.account_id, instance }) ? {} : null;
+  return applyProofHeaders(noStoreHtml(renderEnableSpbConsent({ csrf, nonce, instance, proof, payment })), carries);
 }
 
 export async function handleEnableSpbConfirm(req, env, ctx) {
@@ -547,30 +597,47 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
     return spbError(403);
   }
 
+  const nowMs = Date.now();
+  const accountId = session.account_id;
+  const paying = isPayAction(form);
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  const askAgain = (problem) => applyProofHeaders(
+    noStoreHtml(renderEnableSpbConsent({ csrf, nonce, instance, proof, payment: { problem } }), { status: 400 }),
+    proof.kind === 'supplied',
+  );
+  const repeated = async () => {
+    const existing = await ownTurnOn(env, { handoffHash, accountId, instance, service: 'spb' });
+    return existing && repeatedTurnOn(env, {
+      tag: 'spb', existing, accountId, form, nowMs,
+      serving: () => spbServes(env, { accountId, nowMs }),
+      done: renderEnableSpbDone, needsPayment: askAgain, error: spbError,
+    });
+  };
+  const again = await repeated();
+  if (again) return again;
+
   const allowed = await serviceEnableProofAllows(env, {
     service: 'spb',
-    accountId: session.account_id,
+    accountId,
     instanceId: instance,
     nonce,
     proof,
   });
   if (!allowed) return spbError(400, proof);
 
-  const nowMs = Date.now();
-  const accountId = session.account_id;
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
   // Consumed and expired handoffs still reserve their nonce. Re-consent uses a
   // fresh nonce; repeating this one must never replace its delivered credential.
   if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spb' })) return spbError(409);
+  const payable = paying && await canPayOnTurnOn(env, { tag: 'spb', accountId, instance });
+  const problem = payable ? paymentFormProblem(env, 'spb', form) : '';
+  if (problem) return askAgain(problem);
   const brokerToken = generateSessionToken();
   const tokenHash = await hashWithPepper(brokerToken, env);
   const entitlement = await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE });
   // Read the same standing reconciliation will write, without changing anything
-  // for a losing submit or a refused cross-account binding. Reconciliation keeps a paid row over
-  // scout status, so a paid row alone decides, and only while the broker would serve it.
-  const entitled = paidSignalFromRow(entitlement)
-    ? isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env)
-    : (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
+  // for a losing submit or a refused cross-account binding.
+  const entitled = await spbServes(env, { accountId, nowMs, entitlement });
+  const waiting = payable && !entitled;
   const origin = new URL(req.url).origin;
   const enrollment = await env.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id = ? AND instance_id = ?')
     .bind(accountId, instance).first();
@@ -588,11 +655,14 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
     status: entitled ? 'approved' : 'needs_subscription',
   };
   if (!entitled) payload.subscribe_url = `${origin}/services/backup`;
+  // The journal treats "needs a subscription" as final, so while the owner pays it is told nothing
+  // yet, and this answer waits for the payment.
+  if (waiting) payload[SPB_WAITING] = true;
   try {
     const payloadEncrypted = await encryptEmail(JSON.stringify(payload), env);
     const bound = await upsertSpbBinding(env.DB, {
       accountId, instanceId: instance, tokenHash, nowMs, repositoryGeneration, reclaim, allowReplacement: proof.kind === 'supplied', serving: entitled,
-      handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: nowMs + HANDOFF_TTL_MS },
+      handoff: { handoffHash, payloadEncrypted, createdAt: nowMs, expiresAt: waiting ? await spbWaitEnds({ proof, instance, nonce, nowMs }) : nowMs + HANDOFF_TTL_MS },
     });
     if (!bound) {
       const needsJournalProof = proof.kind === 'absent'
@@ -600,11 +670,33 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
       return spbError(409, needsJournalProof ? proof : null);
     }
   } catch {
-    return spbError(503);
+    // Two submits together: the other one's turn-on is in place, so this one follows it.
+    return await repeated() || spbError(503);
   }
   await reconcileSpbEntitlement(env, accountId, nowMs, ctx);
+  if (waiting) return goToPayment(env, { tag: 'spb', accountId, form, nowMs });
   if (!entitled) return noStoreHtml(renderEnableSpbNeedsSubscription());
   return noStoreHtml(renderEnableSpbDone());
+}
+
+// Whether the broker would serve this sign-in now. Reconciliation keeps a paid row over scout
+// status, so a paid row alone decides, and only while the broker would serve it.
+async function spbServes(env, { accountId, nowMs, entitlement = undefined }) {
+  const row = entitlement === undefined
+    ? await getEntitlement(env.DB, { accountId, service: SPB_HOSTED_SERVICE })
+    : entitlement;
+  return paidSignalFromRow(row)
+    ? isSpbEntitledToServe(row, Math.floor(nowMs / 1000), env)
+    : (await getScoutApplicationStatusByAccount(env.DB, { accountId }))?.status === 'approved';
+}
+
+// When the journal gives up on a backup turn-on. Without its signed request there is nothing to
+// count from but now.
+async function spbWaitEnds({ proof, instance, nonce, nowMs }) {
+  const claims = proof.kind === 'supplied' ? await readServiceEnableProof({
+    assertion: proof.assertions[0], caPubkey: proof.caPubkeys[0], instanceId: instance, nonce, service: 'spb',
+  }) : null;
+  return Math.min(claims ? claims.iat * 1000 : nowMs, nowMs) + SPB_WAIT_MS;
 }
 
 async function handleEnableSpbRestoreConfirm({ req, env, nonce, form }) {
@@ -831,28 +923,44 @@ export async function handleHandoffSpb(req, env) {
   const nonce = (url.searchParams.get('nonce') || '').trim().toUpperCase();
   if (!NONCE_REGEX.test(nonce)) return handoffJson({ error: 'invalid_request' }, { status: 400 });
 
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
-  const started = Date.now();
-  while (Date.now() - started <= HANDOFF_POLL_BUDGET_MS) {
-    const nowMs = Date.now();
-    const consumed = await consumeServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spb' });
-    if (consumed) {
-      const plaintext = await decryptEmail(consumed.payload_encrypted, env);
-      return handoffJson(JSON.parse(plaintext), { headers: { Pragma: 'no-cache' } });
-    }
+  try {
+    const handoffHash = await hashServiceHandoffNonce(nonce, env);
+    const started = Date.now();
+    while (Date.now() - started <= HANDOFF_POLL_BUDGET_MS) {
+      const nowMs = Date.now();
+      const answer = await takeSpbAnswer(env, { handoffHash, nowMs });
+      if (answer) return handoffJson(answer, { headers: { Pragma: 'no-cache' } });
 
-    const status = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spb' });
-    if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
-      return handoffJson({ error: 'gone' }, { status: 410 });
-    }
+      const status = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spb' });
+      if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
+        return handoffJson({ error: 'gone' }, { status: 410 });
+      }
 
-    const elapsed = Date.now() - started;
-    if (elapsed >= HANDOFF_POLL_BUDGET_MS) break;
-    await sleep(Math.min(HANDOFF_POLL_MS, HANDOFF_POLL_BUDGET_MS - elapsed));
+      const elapsed = Date.now() - started;
+      if (elapsed >= HANDOFF_POLL_BUDGET_MS) break;
+      await sleep(Math.min(HANDOFF_POLL_MS, HANDOFF_POLL_BUDGET_MS - elapsed));
+    }
+  } catch {
+    // The journal gives up on any answer but "nothing yet", so a read that failed says just that.
+    console.warn('spb_handoff_poll_failed');
   }
   return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
 }
 
+// The stored answer, collected once, or null while there is none to give. One that waits for a
+// payment stays uncollected until the sign-in is served, then reads approved. It is opened before
+// it is collected, so an answer that can't be read is never spent.
+async function takeSpbAnswer(env, { handoffHash, nowMs }) {
+  const live = await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spb' });
+  if (!live) return null;
+  const { [SPB_WAITING]: waiting, ...answer } = JSON.parse(await decryptEmail(live.payload_encrypted, env));
+  if (waiting) {
+    if (!await spbServes(env, { accountId: live.account_id, nowMs })) return null;
+    answer.status = 'approved';
+    delete answer.subscribe_url;
+  }
+  return await consumeServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spb' }) ? answer : null;
+}
 
 async function refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs }) {
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
@@ -935,15 +1043,17 @@ export async function handleEnableSppGet(req, env) {
   }
 
   const csrf = await csrfToken(env);
+  const payment = instance && await canPayOnTurnOn(env, { tag: 'spp', accountId: session.account_id, instance })
+    ? { planTerms: sppPlanTerms(env) } : null;
   const consentDisclosure = await signConsentDisclosure({
     accountId: session.account_id,
-    baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
+    baseVersion: disclosureBase(SPP_CONSENT_DISCLOSURE_VERSION, payment),
     instanceId: instance ?? '',
     nonce,
     service: 'spp',
   }, env);
   return applyProofHeaders(
-    noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof, consentDisclosure })),
+    noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof, consentDisclosure, payment })),
     carries,
   );
 }
@@ -981,6 +1091,33 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   const nowMs = Date.now();
   const accountId = session.account_id;
 
+  const paying = isPayAction(form);
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  const askAgain = async ({ payable, problem = '' }) => applyProofHeaders(
+    noStoreHtml(renderEnableSppConsent({
+      csrf, nonce, instance, onSale: sppOnSale(env), proof,
+      consentDisclosure: await signConsentDisclosure({
+        accountId,
+        baseVersion: disclosureBase(SPP_CONSENT_DISCLOSURE_VERSION, payable),
+        instanceId: instance,
+        nonce,
+        service: 'spp',
+      }, env),
+      payment: payable ? { planTerms: sppPlanTerms(env), problem } : null,
+    }), { status: 400 }),
+    proof.kind === 'supplied',
+  );
+  // A second submit of the same turn-on (a double click, a resubmitted form, Back from Stripe)
+  // changes nothing: the first one's answer is already waiting for the journal, and binding again
+  // would replace the credential it carries. It is checked before the journal's proof, which can
+  // run out while someone is on Stripe's page.
+  const repeated = async () => {
+    const existing = await ownTurnOn(env, { handoffHash, accountId, instance, service: 'spp' });
+    return existing && repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs, form, askAgain });
+  };
+  const again = await repeated();
+  if (again) return again;
+
   const allowed = await serviceEnableProofAllows(env, {
     service: 'spp',
     accountId,
@@ -990,12 +1127,8 @@ export async function handleEnableSppConfirm(req, env, ctx) {
   });
   if (!allowed) return sppError(400, proof);
 
-  // A second submit of the same turn-on (a double click, a resubmitted form) changes nothing: the
-  // first one's answer is already waiting for the journal, and binding again would replace the
-  // credential it carries.
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
-  const existing = await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spp' });
-  if (existing) return repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs });
+  // Another sign-in's nonce, or another journal's.
+  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'spp' })) return sppError(409);
 
   // Entitlement gate (read-only) paired with consent-locale HMAC verification so
   // an invalid or stale token never writes handoffs, audit rows, or bindings.
@@ -1004,28 +1137,26 @@ export async function handleEnableSppConfirm(req, env, ctx) {
 
   const disclosureVersion = await verifyConsentDisclosure(
     singleConsentDisclosureField(form),
-    { accountId, baseVersion: SPP_CONSENT_DISCLOSURE_VERSION, instanceId: instance, nonce, service: 'spp' },
+    { accountId, baseVersion: disclosureBase(SPP_CONSENT_DISCLOSURE_VERSION, paying), instanceId: instance, nonce, service: 'spp' },
     env,
   );
   if (!disclosureVersion) {
     if (!allowedBeforeSale) return applyProofHeaders(sppError(400), proof.kind === 'supplied');
-    const freshToken = await signConsentDisclosure({
-      accountId,
-      baseVersion: SPP_CONSENT_DISCLOSURE_VERSION,
-      instanceId: instance,
-      nonce,
-      service: 'spp',
-    }, env);
-    return applyProofHeaders(
-      noStoreHtml(renderEnableSppConsent({ csrf, nonce, instance, onSale, proof, consentDisclosure: freshToken }), { status: 400 }),
-      proof.kind === 'supplied',
-    );
+    return askAgain({ payable: await canPayOnTurnOn(env, { tag: 'spp', accountId, instance }) });
   }
 
   if (!allowedBeforeSale) {
     return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
   }
   const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
+  const payable = paying && standing === 'not_entitled' && await canPayOnTurnOn(env, { tag: 'spp', accountId, instance });
+  if (payable) {
+    const problem = paymentFormProblem(env, 'spp', form);
+    if (problem) return askAgain({ payable, problem });
+    // This journal is bound only once it is paid for. If another sign-in holds it that would be
+    // refused, so it is refused now, before anyone pays.
+    if (await journalHeldElsewhere(env.DB, 'spp', { accountId, instanceId: instance })) return sppError(409);
+  }
 
   if (standing === 'not_entitled') {
     if (!onSale) return refuseSppToEarlyAccess({ env, nonce, accountId, instance, nowMs });
@@ -1048,8 +1179,9 @@ export async function handleEnableSppConfirm(req, env, ctx) {
       nowMs,
       ttlMs: SUBSCRIBE_WAIT_MS,
     });
-    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
+    if (!inserted.ok) return inserted.reason === 'duplicate' ? await repeated() || sppError(409) : sppError(503);
     await insertSppMintAudit(env.DB, { accountId, instanceId: instance, scope: 'inference', outcome: 'refused_entitlement', nowMs });
+    if (payable) return goToPayment(env, { tag: 'spp', accountId, form, nowMs });
     return noStoreHtml(renderEnableSppNeedsSubscription());
   }
 
@@ -1062,7 +1194,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
       nowMs,
       ttlMs: HANDOFF_TTL_MS,
     });
-    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
+    if (!inserted.ok) return inserted.reason === 'duplicate' ? await repeated() || sppError(409) : sppError(503);
     await insertSppMintAudit(env.DB, { accountId, instanceId: instance, scope: 'inference', outcome: 'refused_entitlement', nowMs });
     return noStoreHtml(renderEnableSppJournalLimit());
   }
@@ -1087,7 +1219,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
     const inserted = await insertSppHandoff({
       env, nonce, accountId, payload: { state: 'journal_limit', subscribe_url: SPP_SUBSCRIBE_URL }, nowMs, ttlMs: HANDOFF_TTL_MS,
     });
-    if (!inserted.ok) return sppError(inserted.reason === 'duplicate' ? 409 : 503);
+    if (!inserted.ok) return inserted.reason === 'duplicate' ? await repeated() || sppError(409) : sppError(503);
     return noStoreHtml(renderEnableSppJournalLimit());
   }
   if (!payload) return sppError(409);
@@ -1099,17 +1231,17 @@ export async function handleEnableSppConfirm(req, env, ctx) {
 
 // The page for a turn-on that was already submitted: what the first submit's answer says now,
 // never "on" for a journal that is still waiting, was refused, or never collected its answer.
-async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs }) {
-  if (existing.account_id !== accountId) return sppError(409);
+async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instance, nowMs, form, askAgain }) {
   // A collected answer stays readable until it is swept; an uncollected one only while it is live.
   const stored = existing.consumed_at != null
     ? existing
     : await peekServiceHandoff(env.DB, { handoffHash, nowMs, service: 'spp' });
   if (!stored) return sppError(409);
-  const answer = JSON.parse(await decryptEmail(stored.payload_encrypted, env));
+  const { answer } = existing;
   if (answer.state === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
   if (answer.state === 'early_access') return noStoreHtml(renderEnableSppApprovalRequired());
   if (answer.state === 'awaiting_subscription' && existing.consumed_at == null) {
+    if (isPayAction(form)) return paySppWait(env, { accountId, instance, nowMs, form, askAgain });
     return noStoreHtml(renderEnableSppNeedsSubscription());
   }
   const binding = await getSppBindingConsent(env.DB, { accountId, instanceId: instance });
@@ -1125,6 +1257,15 @@ async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instan
 // Binds the journal to the sign-in and makes its credential. 'journal_limit' when a paid
 // subscription already covers another journal (capped), null when another active sign-in already
 // holds this journal: either way nothing is bound or issued.
+// Paying for a turn-on that is still waiting: on to Stripe, unless it has been paid for since.
+async function paySppWait(env, { accountId, instance, nowMs, form, askAgain }) {
+  const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
+  if (standing === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
+  if (standing !== 'not_entitled') return noStoreHtml(renderEnableSppDone());
+  const problem = paymentFormProblem(env, 'spp', form);
+  return problem ? askAgain({ payable: true, problem }) : goToPayment(env, { tag: 'spp', accountId, form, nowMs });
+}
+
 async function bindAndMintSpp(env, {
   accountId,
   instance,
@@ -1309,15 +1450,16 @@ export async function handleEnableSmeGet(req, env) {
   if (!session) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
 
   const csrf = await csrfToken(env);
+  const payment = await canPayOnTurnOn(env, { tag: 'sme', accountId: session.account_id, instance }) ? {} : null;
   const consentDisclosure = await signConsentDisclosure({
     accountId: session.account_id,
-    baseVersion: smeDisclosure(env),
+    baseVersion: disclosureBase(smeDisclosure(env), payment),
     instanceId: instance,
     nonce,
     service: 'sme',
   }, env);
   return applyProofHeaders(
-    noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true', consentDisclosure })),
+    noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true', consentDisclosure, payment })),
     carries,
   );
 }
@@ -1353,41 +1495,62 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   // The shared variant's acknowledgement is enforced here, not by the form: without it, no binding.
   if (env.PDS_ENABLED === 'true' && form.get('data_ack')?.toString() !== 'yes') return smeError(400);
 
+  const nowMs = Date.now();
+  const accountId = session.account_id;
+  const paying = isPayAction(form);
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  const askAgain = async ({ payable, problem = '' }) => applyProofHeaders(
+    noStoreHtml(renderEnableSmeConsent({
+      csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true',
+      consentDisclosure: await signConsentDisclosure({
+        accountId,
+        baseVersion: disclosureBase(smeDisclosure(env), payable),
+        instanceId: instance,
+        nonce,
+        service: 'sme',
+      }, env),
+      payment: payable ? { problem } : null,
+    }), { status: 400 }),
+    proof.kind === 'supplied',
+  );
+  const repeated = async () => {
+    const existing = await ownTurnOn(env, { handoffHash, accountId, instance, service: 'sme' });
+    return existing && repeatedTurnOn(env, {
+      tag: 'sme', existing, accountId, form, nowMs,
+      serving: async () => isSmeEntitledToServe(
+        await getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE }), Math.floor(nowMs / 1000), env,
+      ),
+      done: renderEnableSmeDone, needsPayment: (problem) => askAgain({ payable: true, problem }), error: smeError,
+    });
+  };
+  const again = await repeated();
+  if (again) return again;
+
   const allowed = await serviceEnableProofAllows(env, {
     service: 'sme',
-    accountId: session.account_id,
+    accountId,
     instanceId: instance,
     nonce,
     proof,
   });
   if (!allowed) return smeError(400, proof);
 
-  const nowMs = Date.now();
-  const accountId = session.account_id;
   // The binding records the owner's consent for this journal; it does not depend on
   // payment. Whether this journal can actually connect is the mint's entitlement gate,
   // so an owner who consents before subscribing is not asked again afterward.
   const disclosureVersion = await verifyConsentDisclosure(
     singleConsentDisclosureField(form),
-    { accountId, baseVersion: smeDisclosure(env), instanceId: instance, nonce, service: 'sme' },
+    { accountId, baseVersion: disclosureBase(smeDisclosure(env), paying), instanceId: instance, nonce, service: 'sme' },
     env,
   );
   if (!disclosureVersion) {
-    const freshToken = await signConsentDisclosure({
-      accountId,
-      baseVersion: smeDisclosure(env),
-      instanceId: instance,
-      nonce,
-      service: 'sme',
-    }, env);
-    return applyProofHeaders(
-      noStoreHtml(renderEnableSmeConsent({ csrf, nonce, instance, proof, shared: env.PDS_ENABLED === 'true', consentDisclosure: freshToken }), { status: 400 }),
-      proof.kind === 'supplied',
-    );
+    return askAgain({ payable: await canPayOnTurnOn(env, { tag: 'sme', accountId, instance }) });
   }
   // A used nonce already has its answer: refuse it before the binding or entitlement changes.
-  const handoffHash = await hashServiceHandoffNonce(nonce, env);
   if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'sme' })) return smeError(409);
+  const payable = paying && await canPayOnTurnOn(env, { tag: 'sme', accountId, instance });
+  const problem = payable ? paymentFormProblem(env, 'sme', form) : '';
+  if (problem) return askAgain({ payable, problem });
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,
@@ -1423,8 +1586,9 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   } catch {
     return smeError(503);
   }
-  // A duplicate nonce means the outcome was not landed in a handoff; fail closed.
-  if (!inserted.ok) return smeError(409);
+  // Two submits together: the other one's answer is in place, so this one follows it.
+  if (!inserted.ok) return await repeated() || smeError(409);
+  if (!entitled && payable) return goToPayment(env, { tag: 'sme', accountId, form, nowMs });
   if (!entitled) return noStoreHtml(renderEnableSmeNeedsSubscription());
   return noStoreHtml(renderEnableSmeDone());
 }

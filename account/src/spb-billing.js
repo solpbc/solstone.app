@@ -1,11 +1,6 @@
 import { hashKey, timingSafeEqual } from './crypto.js';
-import {
-  getEntitlement,
-  getScoutApplicationStatusByAccount,
-  getStripeCustomerByAccount,
-  recordSubscriptionStartRequest,
-} from './db.js';
-import { renderServicesSpb } from './html.js';
+import { getEntitlement, getStripeCustomerByAccount } from './db.js';
+import { renderPaidReturn, renderServicesSpb } from './html.js';
 import { forbidden, originAllowed } from './index.js';
 import {
   loadMenuContext,
@@ -14,13 +9,10 @@ import {
   signedInHtml,
   signedInRedirect,
 } from './settings.js';
-import {
-  createCheckoutSession,
-  createPortalSession,
-  termsAssentRequired,
-} from './stripe.js';
+import { createPortalSession } from './stripe.js';
+import { startServiceCheckout, turnOnReturn } from './service-checkout.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
-import { startNowRequest, withdrawalOn } from './withdrawal-rules.js';
+import { withdrawalOn } from './withdrawal-rules.js';
 import { cancelContractHref, cancelContractRedirect } from './cancel-contract.js';
 import { billingView, cancelOffered } from './withdrawal.js';
 import { isSpbEntitledToServe, SPB_HOSTED_SERVICE as SERVICE } from './spb-entitlement.js';
@@ -28,8 +20,6 @@ import { loadServicesSpbBackupData } from './spb-erase-page.js';
 
 const PUBLIC_ORIGIN = 'https://services.solstone.app';
 const SPB_SERVICE_PATH = '/services/backup';
-const CHECKOUT_SUCCESS_URL = `${PUBLIC_ORIGIN}${SPB_SERVICE_PATH}?checkout=success`;
-const CHECKOUT_CANCEL_URL = `${PUBLIC_ORIGIN}${SPB_SERVICE_PATH}?checkout=cancel`;
 const PORTAL_RETURN_URL = `${PUBLIC_ORIGIN}${SPB_SERVICE_PATH}`;
 
 export async function handleServicesSpb(req, env) {
@@ -45,6 +35,10 @@ export async function handleServicesSpb(req, env) {
     csrfToken(env),
     loadServicesSpbBackupData(env.DB, session.account_id, nowMs),
   ]);
+  if (url.searchParams.get('checkout') === 'success' && !restoreIntent) {
+    const state = await turnOnReturn(env, { tag: 'spb', accountId: session.account_id, entitlement, nowMs });
+    if (state) return signedInHtml(renderPaidReturn({ tag: 'spb', state }));
+  }
   return signedInHtml(renderServicesSpb({
     entitlement,
     serving: isSpbEntitledToServe(entitlement, Math.floor(nowMs / 1000), env),
@@ -73,60 +67,13 @@ export async function handleSpbCheckout(req, env) {
   if (guard instanceof Response) return guard;
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
-
-  const plan = form.get('plan')?.toString() || '';
-  const restoreIntent = form.get('intent')?.toString() === 'restore';
-  const priceId = plan === 'annual'
-    ? env.STRIPE_PRICE_SPB_ANNUAL
-    : plan === 'monthly'
-      ? env.STRIPE_PRICE_SPB_MONTHLY
-      : '';
-  if (!priceId) return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=invalid`);
-
-  const accountId = guard.session.account_id;
-  const scoutApp = await getScoutApplicationStatusByAccount(env.DB, { accountId });
-  if (scoutApp?.status === 'approved') return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=comped`);
-
-  const startNow = startNowRequest(env, form);
-  if (startNow.refused) return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=start_now`);
-
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId });
-  const menu = customerRow ? null : await loadMenuContext(env, accountId, guard.nowMs);
-  if (!customerRow && !menu?.email) return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=email`);
-
-  let checkout;
-  try {
-    checkout = await createCheckoutSession(env, {
-      accountId,
-      priceId,
-      customer: customerRow?.stripe_customer_id || '',
-      customerEmail: customerRow ? '' : menu.email,
-      successUrl: restoreIntent ? `${CHECKOUT_SUCCESS_URL}&intent=restore` : CHECKOUT_SUCCESS_URL,
-      cancelUrl: CHECKOUT_CANCEL_URL,
-      idempotencyKey: crypto.randomUUID(),
-      service: 'spb',
-      termsAssent: termsAssentRequired(env),
-      withdrawal: startNow.withdrawal,
-    });
-  } catch {
-    return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=error`);
-  }
-  if (!checkout?.url) return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=error`);
-  if (startNow.requestedAt != null) {
-    // The start-now request is kept with us, keyed by the checkout it rode, and tied to the
-    // subscription when that checkout completes.
-    try {
-      await recordSubscriptionStartRequest(env.DB, {
-        checkoutSessionRef: checkout.id,
-        accountId,
-        service: SERVICE,
-        requestedAt: startNow.requestedAt,
-      });
-    } catch {
-      return signedInRedirect(`${SPB_SERVICE_PATH}?checkout=error`);
-    }
-  }
-  return signedInRedirect(checkout.url);
+  return signedInRedirect(await startServiceCheckout(env, {
+    tag: 'spb',
+    accountId: guard.session.account_id,
+    form,
+    nowMs: guard.nowMs,
+    restoreIntent: form.get('intent')?.toString() === 'restore',
+  }));
 }
 
 export async function handleSpbPortal(req, env) {

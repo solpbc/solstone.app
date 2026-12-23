@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, after paying for solstone.me.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 453,
+  "source_revision": "74831a20de0c726afe53621d51eccf3f9e0a86620a0c3b965e8c13b66be041f3",
+  "risk": "payment",
+  "auto_merge": false
+}

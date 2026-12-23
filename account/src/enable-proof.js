@@ -5,7 +5,12 @@ import { parseHomeReachCaPubkey, readHomeReachAssertion } from './reach.js';
 
 const decoder = new TextDecoder();
 
-export async function verifyServiceEnableProof({ assertion, caPubkey, instanceId, nonce, service }) {
+export async function verifyServiceEnableProof(proof) {
+  return await readServiceEnableProof(proof) != null;
+}
+
+// The claims of a proof that holds, or null.
+export async function readServiceEnableProof({ assertion, caPubkey, instanceId, nonce, service }) {
   try {
     if (
       typeof assertion !== 'string' ||
@@ -14,17 +19,17 @@ export async function verifyServiceEnableProof({ assertion, caPubkey, instanceId
       typeof nonce !== 'string' ||
       typeof service !== 'string'
     ) {
-      return false;
+      return null;
     }
 
     const ca = await parseHomeReachCaPubkey(caPubkey);
-    if (!ca) return false;
+    if (!ca) return null;
 
     const parts = assertion.split('.');
-    if (parts.length !== 3) return false;
+    if (parts.length !== 3) return null;
 
     const header = JSON.parse(decoder.decode(base64UrlDecode(parts[0])));
-    if (header?.alg !== contract.alg || header?.typ !== contract.typ) return false;
+    if (header?.alg !== contract.alg || header?.typ !== contract.typ) return null;
 
     const claims = await readHomeReachAssertion(
       assertion,
@@ -33,13 +38,13 @@ export async function verifyServiceEnableProof({ assertion, caPubkey, instanceId
       instanceId,
       contract.scope
     );
-    if (!claims) return false;
-    if (claims.aud !== contract.aud) return false;
+    if (!claims) return null;
+    if (claims.aud !== contract.aud) return null;
 
-    if (claims.service !== service || !contract.services.includes(service)) return false;
-    if (claims.nonce !== nonce) return false;
+    if (claims.service !== service || !contract.services.includes(service)) return null;
+    if (claims.nonce !== nonce) return null;
 
-    if (!Number.isSafeInteger(claims.iat) || !Number.isSafeInteger(claims.exp)) return false;
+    if (!Number.isSafeInteger(claims.iat) || !Number.isSafeInteger(claims.exp)) return null;
 
     const now = Math.floor(Date.now() / 1000);
     if (
@@ -48,11 +53,11 @@ export async function verifyServiceEnableProof({ assertion, caPubkey, instanceId
       claims.exp <= claims.iat ||
       claims.exp - claims.iat > contract.lifetime_seconds
     ) {
-      return false;
+      return null;
     }
 
-    return true;
+    return claims;
   } catch {
-    return false;
+    return null;
   }
 }

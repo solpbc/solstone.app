@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnPayment. Button. It allows the request and opens Stripe's payment page.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 129,
+  "source_revision": "82c29f32d894eba832f5d8ed41d8c7d65faa41c6d453ce34782d122177f994f7",
+  "risk": "consent",
+  "auto_merge": false
+}

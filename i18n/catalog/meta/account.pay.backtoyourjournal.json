@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn. Button that opens the solstone app.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "4d5fdd3d241bf1b7b9d6dae1a6c92e6587dbb16eb8d041258f1d9a10c9759b5c",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: turnOnPayment. Heading of the choice between paying yearly and monthly.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "c59018c9485298c8aa014edbca881a1ddb1b6f1fbf19a00ac6bf5350b2ef9758",
+  "risk": "payment",
+  "auto_merge": false
+}

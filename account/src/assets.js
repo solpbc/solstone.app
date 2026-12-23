@@ -440,6 +440,28 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
   border-radius: var(--radius-sm); padding: 12px 14px; margin: 0 0 16px;
   color: var(--error-ink); font-size: 0.92rem;
 }
+.pay-price { font-size: 1.02rem; color: var(--ink); margin: 0 0 16px; }
+.pay-price strong { font-size: 1.25rem; }
+.card.pay { margin-top: 16px; }
+.card.pay .ack { margin: 18px 0; }
+.card.pay .btn.block + .btn.block { margin-top: 10px; }
+.card.pay > .disclosure { margin: 14px 0 0; }
+.plans { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.plans legend { font-weight: 600; color: var(--ink); padding: 0; margin-bottom: 8px; }
+.plans label { display: flex; align-items: center; gap: 10px; min-height: 48px; margin: 0; padding: 0 14px; border: 1px solid var(--hairline-2); border-radius: var(--radius-sm); font-size: 1rem; color: var(--ink); cursor: pointer; }
+.plans label:has(input:checked) { border-color: var(--orange-ink); background: var(--orange-wash); }
+.plans input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--orange); }
+.plans input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.facts h2 { font-size: 1.02rem; margin: 18px 0 8px; }
+.facts ul { list-style: none; margin: 0; padding: 0; }
+.facts li { padding: 9px 0; border-top: 1px solid var(--hairline); font-size: .93rem; color: var(--ink-soft); }
+.facts li strong { color: var(--ink); }
+/* Only the chosen plan's facts show. A browser that can't do this shows both plans, each under its name. */
+@supports selector(:has(*)) {
+  .plans ~ .facts hr, .plans ~ .facts [data-key-info-plan] > p { display: none; }
+  .card.pay:has(#plan-annual:checked) [data-key-info-plan=monthly], .card.pay:has(#plan-monthly:checked) [data-key-info-plan=annual] { display: none; }
+}
+.under-btn { margin: 10px 0 16px; font-size: .93rem; color: var(--ink-soft); }
 .disclosure { color: var(--ink-faint); font-size: 0.86rem; margin-top: 22px; }
 
 /* empty state: icon + heading + desc + action */

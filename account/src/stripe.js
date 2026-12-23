@@ -100,6 +100,15 @@ export async function createCheckoutSession(env, {
   });
 }
 
+export async function getCheckoutSession(env, sessionId) {
+  return stripeRequest(env, `/checkout/sessions/${encodeURIComponent(sessionId)}`, { method: 'GET' });
+}
+
+// Closes a checkout nobody has paid. Stripe refuses once it is paid or already closed.
+export async function expireCheckoutSession(env, sessionId) {
+  return stripeRequest(env, `/checkout/sessions/${encodeURIComponent(sessionId)}/expire`, { method: 'POST' });
+}
+
 export async function createPortalSession(env, { customer, returnUrl, subscriptionId = '' }) {
   const slug = explicitLocaleSlug();
   const origin = requestUrl()?.origin ?? PORTAL_ORIGIN;

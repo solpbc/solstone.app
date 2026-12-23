@@ -60,6 +60,9 @@ const IC_VAULT = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="curren
 const IC_CHIP = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10.5" y="10.5" width="3" height="3"/><path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/></svg>';
 const IC_GLOBE = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
 const PICKER_GLOBE_SVG = '<svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg>';
+// Opens the solstone app at the journal. Every solstone app answers exactly this address, with no
+// slash after it. Without the app installed nothing happens, so the page never relies on it.
+const JOURNAL_APP_LINK = 'solstone://journal';
 const CHECK_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--orange-ink)"><circle cx="12" cy="12" r="9.5" stroke="currentColor"/><path d="M8 12.2l2.6 2.6L16 9" stroke="currentColor"/></svg>';
 const scoutProgramCovenant = () => t('account.portal.confidentialprocessingnocontentisretainedno');
 // The signed-in page lists every class the download carries (see handleTransparency), newest
@@ -383,6 +386,75 @@ function restorePolicyFooter(policyAnchor) {
 // minutes, and a restart ends the wait) never collects it. So the page never
 // claims the service is on: it sends the owner back to the journal to check,
 // and says what to do when it isn't.
+// The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
+// start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
+// terms and every box are always in view, never behind an expander.
+function turnOnPayment({ rows, service, planTerms = '', oneJournal = '', problem = '' }) {
+  const several = rows.length > 1;
+  const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
+    : problem === 'plan' ? t('account.billing.chooseyearlyormonthlybilling') : '';
+  const chooser = several ? `<fieldset class="plans">
+    <legend>${htmlText('account.pay.chooseaplan')}</legend>
+    ${rows.map((r, i) => `<label><input type="radio" name="plan" id="plan-${escAttr(r.plan)}" value="${escAttr(r.plan)}" required${i ? '' : ' checked'}><span>${planPrice(r)}</span></label>`).join('\n    ')}
+  </fieldset>` : `<input type="hidden" name="plan" value="${escAttr(rows[0].plan)}">`;
+  return `<div class="card pay" data-turn-on-payment>
+    ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
+    ${chooser}
+    ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}${oneJournal ? `<p class="disclosure">${esc(oneJournal)}</p>` : ''}
+    <section class="facts" data-key-info>
+      <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
+      ${keyFactsBody(rows, service)}
+    </section>
+    ${startNowField()}
+    <button class="btn primary block" name="action" value="pay" type="submit">${htmlText('account.pay.allowandgotopayment')}</button>
+    <button class="btn secondary block" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
+    <p class="disclosure">${htmlText('account.pay.nothingischargeduntil')}</p>
+  </div>`;
+}
+
+const strongPrice = (row) => `<strong>${formatPlanPrice(row)}</strong>`;
+
+function planPrice(row) {
+  return t(row.plan === 'annual' ? 'account.pay.planyear' : 'account.pay.planmonth', { price: strongPrice(row) });
+}
+
+// The price, under the heading of a turn-on page that takes the payment.
+function turnOnPrice(rows) {
+  const line = rows.length === 1
+    ? t('account.pay.ayear', { price: strongPrice(rows[0]) })
+    : t('account.pay.ayearoramonth', { year: strongPrice(rows[0]), month: strongPrice(rows[1]) });
+  return `<p class="pay-price">${line}</p>`;
+}
+
+// What the page after Stripe says once a payment for a turn-on went through, by what the journal
+// will do with it. It never says the service is on: only the journal knows that.
+export function renderPaidReturn({ tag, state }) {
+  if (state === 'journal_limit') return renderEnableSppJournalLimit();
+  const { service, path } = {
+    sme: { service: 'solstone.me', path: SME_SERVICE_PATH },
+    spp: { service: t('account.services.confidentialprocessing'), path: SPP_SERVICE_PATH },
+    spb: { service: t('account.services.encryptedbackup'), path: '/services/backup' },
+  }[tag];
+  const confirming = state === 'confirming';
+  const title = t(confirming ? 'account.pay.yourpaymentisbeingconfirmed' : 'account.pay.paymentreceived');
+  const lead = confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t('account.pay.confirming', { service }))
+    : state === 'late' ? t('account.pay.stoppedwaiting', { service })
+      : tag === 'sme' ? t('account.pay.finishessolstoneme') : t('account.pay.finishes', { service });
+  const stillOff = state !== 'paid' ? '' : tag === 'sme' ? t('account.pay.stilloffsolstoneme') : t('account.pay.stilloff', { service });
+  return layout({
+    title,
+    body: `${brandbar()}
+<div class="card" data-paid-return="${escAttr(state)}">
+  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${confirming ? '' : `${CHECK_SVG} `}${esc(title)}</h2>
+  <p>${esc(lead)}</p>
+  <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
+  <p class="under-btn">${htmlText('account.pay.ifyoustartedinabrowser')}</p>
+  ${stillOff ? `<p>${esc(stillOff)}</p>` : ''}
+</div>
+<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`,
+  });
+}
+
 function enableDoneTemplate(service) {
   return layout({
     title: t('account.portal.youallowed', { service }),
@@ -522,7 +594,7 @@ function spbCards() {
   });
 }
 
-export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null }) {
+export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = null, payment = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
     : '';
@@ -531,19 +603,21 @@ export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = nul
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonencryptedbackup')}</h1>
 <p class="lead">${turnOnLead(t('account.services.encryptedbackup'), instance)}</p>
+${payment ? `${turnOnPrice(SPB_PLANS)}${portalEnglishNotice()}` : ''}
+<form method="post" action="/enable/backup/confirm">
 <div class="card">
   ${turnOnCard1()}
   ${spbCards()}
-  <form method="post" action="/enable/backup/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     ${renderProofInputs(proof)}${instanceInput}
-    <div class="btn-row" style="margin-top:20px">
+    ${payment ? '' : `<div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit">${htmlText('account.services.cancel')}</button>
-    </div>
-  </form>
+    </div>`}
 </div>
+${payment ? turnOnPayment({ rows: SPB_PLANS, service: t('account.services.encryptedbackup3'), ...payment }) : ''}
+</form>
 ${turnOnFooter({ paid: true, policyAnchor: 'encrypted-backup' })}`,
   });
 }
@@ -674,7 +748,7 @@ function sppCards() {
   });
 }
 
-export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '' }) {
+export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = false, proof = null, consentDisclosure = '', payment = null }) {
   const instanceInput = instance
     ? `<input type="hidden" name="instance" value="${escAttr(instance)}">`
     : '';
@@ -683,21 +757,23 @@ export function renderEnableSppConsent({ csrf, nonce, instance = '', onSale = fa
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonconfidentialprocessing')}</h1>
 <p class="lead">${turnOnLead(t('account.services.confidentialprocessing'), instance)}</p>
+${payment ? `${turnOnPrice(SPP_PLANS)}${portalEnglishNotice()}` : ''}
+<form method="post" action="/enable/spp/confirm">
 <div class="card">
   ${turnOnCard1()}
   ${sppCards()}
-  <form method="post" action="/enable/spp/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
     ${renderProofInputs(proof)}${instanceInput}
     ${ackField(t('account.enable.iunderstandwhatthissendsandthat'))}
-    <div class="btn-row" style="margin-top:20px">
+    ${payment ? '' : `<div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
-    </div>
-  </form>
+    </div>`}
 </div>
+${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), oneJournal: sppOneJournal(), ...payment }) : ''}
+</form>
 ${turnOnFooter({ paid: onSale, policyAnchor: 'confidential-processing' })}`,
   });
 }
@@ -770,27 +846,29 @@ function smeCards(shared) {
   });
 }
 
-export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '' }) {
+export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, proof = null, consentDisclosure = '', payment = null }) {
   return layout({
     title: t('account.enable.turnonsolstoneme'),
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonsolstoneme')}</h1>
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
+${payment ? `${turnOnPrice([SME_PLAN])}${portalEnglishNotice()}` : ''}
+<form method="post" action="/enable/solstone-me/confirm">
 <div class="card">
   ${turnOnCard1()}
   ${smeCards(shared)}
-  <form method="post" action="/enable/solstone-me/confirm">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="nonce" value="${escAttr(nonce)}">
     <input type="hidden" name="instance" value="${escAttr(instance)}">
     <input type="hidden" name="consent_disclosure" value="${escAttr(consentDisclosure)}">
     ${renderProofInputs(proof)}${shared ? ackField(t('account.enable.shared.ack')) : ''}
-    <div class="btn-row" style="margin-top:20px">
+    ${payment ? '' : `<div class="btn-row" style="margin-top:20px">
       <button class="btn primary" name="action" value="allow" type="submit">${htmlText('account.services.allow')}</button>
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
-    </div>
-  </form>
+    </div>`}
 </div>
+${payment ? turnOnPayment({ rows: [SME_PLAN], service: 'solstone.me', ...payment }) : ''}
+</form>
 ${turnOnFooter({ paid: true, policyAnchor: 'solstone-me' })}`,
   });
 }
@@ -1429,10 +1507,7 @@ ${lapsedBackupsSection}
 <p class="lead"${lapsedBackupsSection ? ' style="margin-top:22px"' : ''}>${htmlText('account.services.solpbckeepsanencryptedcopyyour')}</p>
 <div class="card">
   <p>${htmlText('account.services.turnonencryptedbackup2')}</p>
-  ${checkoutGroup({ csrf, service: t('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: [
-    { plan: 'annual', unitAmount: 4800, buttonText: t('account.services.payyearly'), primary: true },
-    { plan: 'monthly', unitAmount: 499, buttonText: t('account.services.paymonthly'), primary: false },
-  ] })}
+  ${checkoutGroup({ csrf, service: t('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
   <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripebypaying')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
 ${restoreCheckout || lapsedNotice ? '' : `<p class="disclosure" style="margin-top:24px" data-backup-retention="paid">${htmlText('account.services.backupretentionpaid')} ${howAndTerms}</p>`}`,
@@ -1759,6 +1834,12 @@ export function smeJournalUpdateNotice() {
 
 // solstone.me is sold yearly only, from its own form.
 const SME_PLAN = { plan: 'annual', unitAmount: 500 };
+const SPP_PLANS = [{ plan: 'annual', unitAmount: 9600 }, { plan: 'monthly', unitAmount: 999 }];
+const SPB_PLANS = [{ plan: 'annual', unitAmount: 4800 }, { plan: 'monthly', unitAmount: 499 }];
+// The service page's two rows, yearly first.
+const planRows = (plans) => plans.map((plan) => (plan.plan === 'annual'
+  ? { ...plan, buttonText: t('account.services.payyearly'), primary: true }
+  : { ...plan, buttonText: t('account.services.paymonthly'), primary: false }));
 
 export function renderServicesSme({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, journalUpdateNotice = false }) {
   const flashes = smeBillingFlashMessages(flash) + withdrawalFlashMessages(flash, 'solstone.me');
@@ -1995,10 +2076,7 @@ ${withdrawalDoor(withdrawal)}
 <div class="card">
   <p>${htmlText('account.services.turnonconfidentialprocessing2')}</p>
   ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
-  ${checkoutGroup({ csrf, service: t('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: [
-    { plan: 'annual', unitAmount: 9600, buttonText: t('account.services.payyearly'), primary: true },
-    { plan: 'monthly', unitAmount: 999, buttonText: t('account.services.paymonthly'), primary: false },
-  ] })}
+  ${checkoutGroup({ csrf, service: t('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
   <p class="disclosure">${esc(sppOneJournal())} ${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
 <p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
@@ -3786,14 +3864,15 @@ function keyFactsList(lines) {
       </ul>`;
 }
 
-function keyInformation(rows, service) {
+// Every plan's facts, then the lines no plan changes.
+function keyFactsBody(rows, service) {
   const planValues = (r) => ({
     service,
     price: formatPlanPrice(r),
     monthly_equivalent: formatPlanPrice({ unitAmount: Math.round(r.unitAmount / 12) }),
   });
   const interval = (r) => (r.plan === 'annual' ? 'year' : 'month');
-  const body = rows.length === 1
+  return rows.length === 1
     ? `<div data-key-info-plan="${escAttr(rows[0].plan)}">
       ${keyFactsList(keyFactsLines({ interval: interval(rows[0]), values: planValues(rows[0]) }))}
     </div>`
@@ -3805,9 +3884,12 @@ function keyInformation(rows, service) {
     <div data-key-info-shared>
       ${keyFactsList(KEY_FACTS_SHARED_LINES)}
     </div>`;
+}
+
+function keyInformation(rows, service) {
   return `<section class="card" data-key-info style="margin:0 0 16px">
     <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
-    ${body}
+    ${keyFactsBody(rows, service)}
   </section>
     `;
 }
@@ -4195,6 +4277,7 @@ function smeBillingFlashMessages(flash) {
   if (flash.checkout === 'cancel') messages.push(t('account.billing.nochargemade'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingneedsanemailaddressonyour'));
   if (['invalid', 'error'].includes(flash.checkout)) messages.push(t('account.billing.billingcouldntstarttryagain'));
+  if (flash.checkout === 'covered') messages.push(t('account.billing.thissigninalreadyhassubscription'));
   if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableoncepaymenthas'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));
@@ -4208,6 +4291,7 @@ function spbBillingFlashMessages(flash) {
   if (flash.checkout === 'invalid') messages.push(t('account.billing.chooseyearlyormonthlybilling'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingcouldntstarttryagain'));
   if (flash.checkout === 'error') messages.push(t('account.billing.billingcouldntstarttryagain'));
+  if (flash.checkout === 'covered') messages.push(t('account.billing.thissigninalreadyhassubscription'));
   if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableafterencryptedbackup'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));

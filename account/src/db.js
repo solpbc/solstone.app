@@ -882,6 +882,20 @@ export async function findServiceHandoffStatus(db, { handoffHash, service }) {
   return row || null;
 }
 
+// The last turn-on this sign-in allowed for a service since a moment, collected or not.
+export async function newestServiceHandoff(db, { accountId, service, sinceMs }) {
+  const row = await db
+    .prepare(
+      `SELECT payload_encrypted, created_at, expires_at, consumed_at
+       FROM service_handoffs
+       WHERE account_id = ? AND service = ? AND created_at > ?
+       ORDER BY created_at DESC, rowid DESC LIMIT 1`
+    )
+    .bind(accountId, service, sinceMs)
+    .first();
+  return row || null;
+}
+
 // --- Scout applications ---
 
 export async function getScoutApplicationByAccount(db, { accountId }) {
@@ -1876,6 +1890,15 @@ export async function hasSppBinding(db, { accountId, instanceId }) {
   return Boolean(row);
 }
 
+// Whether another active sign-in holds this journal, by the rule every binding write applies.
+export async function journalHeldElsewhere(db, service, { accountId, instanceId }) {
+  const row = await db
+    .prepare(`SELECT 1 AS held WHERE ${otherActiveBindingSql(SERVICE_BINDING_TABLES[service])}`)
+    .bind(instanceId, accountId)
+    .first();
+  return Boolean(row);
+}
+
 // When the consent behind this journal's current binding was given; null when it is not bound.
 export async function getSppBindingConsent(db, { accountId, instanceId }) {
   const row = await db
@@ -2446,6 +2469,19 @@ export async function recordSubscriptionStartRequest(db, { checkoutSessionRef, a
     )
     .bind(checkoutSessionRef, accountId, service, requestedAt)
     .run();
+}
+
+// The checkouts this sign-in opened for a service since a moment, newest first, paid or not.
+export async function listSubscriptionStartRequests(db, { accountId, service, sinceMs }) {
+  const { results } = await db
+    .prepare(
+      `SELECT checkout_session_ref, requested_at FROM subscription_start_requests
+       WHERE account_id = ? AND service = ? AND requested_at > ?
+       ORDER BY requested_at DESC, rowid DESC`
+    )
+    .bind(accountId, service, sinceMs)
+    .all();
+  return results || [];
 }
 
 export async function attachSubscriptionStartRequest(db, { checkoutSessionRef, accountId, subscriptionRef }) {
