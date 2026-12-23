@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderPaidReturn in a browser that did not make the payment, so the address is not shown.",
+  "context": "html.js: renderPaidReturn in a browser that did not make the payment, so the address is not shown. The email on the purchase may have been changed since checkout.",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 285,
-  "source_revision": "f1c0fc0788a3cfb42e7d9d23edfd5e2cecd202abfc3f3e4deb668e67023784c3",
+  "max_length": 273,
+  "source_revision": "b7e3164109c5b7a4d85b81858d0ad2ad17e4bcfecd75a7bbd2cf22a4d87bdd0a",
   "risk": "payment",
   "auto_merge": false
 }

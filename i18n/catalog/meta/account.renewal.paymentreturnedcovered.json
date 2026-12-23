@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 1524,
-  "source_revision": "b61fc49c474890a45fcdf372e33917c879a82273465a8a3fbaeb118a632679ac",
+  "max_length": 1494,
+  "source_revision": "bb59140e5cb2fb4792a6418cfccb14f2ee64abf938bef4518442642b681ab676",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [
@@ -26,13 +26,13 @@
     },
     {
       "name": "slot-3",
-      "kind": "command",
-      "value": "{{price}}"
+      "kind": "mark-word",
+      "value": "sol pbc"
     },
     {
       "name": "slot-4",
-      "kind": "whitespace",
-      "value": "\n\n"
+      "kind": "command",
+      "value": "{{price}}"
     },
     {
       "name": "slot-5",
@@ -46,6 +46,11 @@
     },
     {
       "name": "slot-7",
+      "kind": "whitespace",
+      "value": "\n\n"
+    },
+    {
+      "name": "slot-8",
       "kind": "url",
       "value": "support@solstone.app"
     }

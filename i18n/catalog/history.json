@@ -7622,16 +7622,6 @@
         {
           "name": "slot-2",
           "kind": "mark-word",
-          "value": "Stripe"
-        },
-        {
-          "name": "slot-3",
-          "kind": "mark-word",
-          "value": "sol pbc"
-        },
-        {
-          "name": "slot-4",
-          "kind": "mark-word",
           "value": "sol pbc"
         }
       ],
@@ -11719,13 +11709,13 @@
         },
         {
           "name": "slot-3",
-          "kind": "command",
-          "value": "{{price}}"
+          "kind": "mark-word",
+          "value": "sol pbc"
         },
         {
           "name": "slot-4",
-          "kind": "whitespace",
-          "value": "\n\n"
+          "kind": "command",
+          "value": "{{price}}"
         },
         {
           "name": "slot-5",
@@ -11739,6 +11729,11 @@
         },
         {
           "name": "slot-7",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-8",
           "kind": "url",
           "value": "support@solstone.app"
         }
@@ -11762,13 +11757,13 @@
         },
         {
           "name": "slot-2",
-          "kind": "command",
-          "value": "{{price}}"
+          "kind": "mark-word",
+          "value": "sol pbc"
         },
         {
           "name": "slot-3",
-          "kind": "whitespace",
-          "value": "\n\n"
+          "kind": "command",
+          "value": "{{price}}"
         },
         {
           "name": "slot-4",
@@ -11782,6 +11777,11 @@
         },
         {
           "name": "slot-6",
+          "kind": "whitespace",
+          "value": "\n\n"
+        },
+        {
+          "name": "slot-7",
           "kind": "url",
           "value": "support@solstone.app"
         }

@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 492,
-  "source_revision": "b6d0d6cfbddc84659911f8abbc082a60f22bfa341b2238437a92e35f499ea77c",
+  "max_length": 591,
+  "source_revision": "585b72bd6d4c3b00f46d160f3054e731d949493571abbe8b43403a76aea57493",
   "risk": "consent",
   "auto_merge": false,
   "protected_slots": [
@@ -21,16 +21,6 @@
     },
     {
       "name": "slot-2",
-      "kind": "mark-word",
-      "value": "Stripe"
-    },
-    {
-      "name": "slot-3",
-      "kind": "mark-word",
-      "value": "sol pbc"
-    },
-    {
-      "name": "slot-4",
       "kind": "mark-word",
       "value": "sol pbc"
     }

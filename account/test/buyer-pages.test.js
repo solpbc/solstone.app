@@ -17,8 +17,9 @@ describe('allow and pay without a sign-in', () => {
 
   it('says in view, not in a fold, that the email reaches us and can make a sign-in', () => {
     const inView = html.replace(/<details[\s\S]*?<\/details>/g, '');
-    expect(inView).toContain('Stripe gives it to sol pbc');
-    expect(inView).toContain("if there isn't one, sol pbc makes it.");
+    expect(inView).toContain('Stripe gives sol pbc the email you enter next.');
+    expect(inView).toContain("or a new one if there isn't one.");
+    expect(inView).toContain('no journal content comes with the request');
     expect(html).not.toContain('tied to your sign-in');
   });
 
@@ -49,7 +50,7 @@ describe('the page after paying without a sign-in', () => {
     const html = last('paid', { email: '', canFix: true, csrf: 'csrf-1' });
     expect(html).not.toContain('data-purchase-email');
     expect(html).not.toContain('<form');
-    expect(html).toContain('sign in with the email you gave at checkout');
+    expect(html).toContain('sign in with the email on your purchase');
   });
 
   it('shows no address while the payment is unconfirmed, and no form once it cannot move', () => {
@@ -72,7 +73,7 @@ describe('the page after paying without a sign-in', () => {
 
   it('a returned purchase never says the address already has the service', () => {
     const html = last('refunded', { email });
-    expect(html).toContain('returning the full amount');
+    expect(html).toContain('refunding the full amount');
     expect(html).not.toMatch(/already has|already covered|already subscribed/);
     expect(html).not.toContain('payment received');
   });
