@@ -38,31 +38,31 @@ site.brand.daygroundthelogoasatimeof = fundo do dia: o logo como fundo conforme 
 
 site.brand.dodont = faça { $slot-1 } não faça
 
-site.brand.dontboxed = não: em caixa
+site.brand.dontboxed = não faça: em caixa
 
 site.brand.dontmodifythelogosnorecoloring = não modifique os logos — sem recolorir (exceto a regra de acessibilidade acima), esticar, girar ou acrescentar efeitos
 
-site.brand.dontrecolored = não: recolorido
+site.brand.dontrecolored = não faça: recolorido
 
-site.brand.dontrotated = não: girado
+site.brand.dontrotated = não faça: girado
 
-site.brand.dontshadowed = não: com sombra
+site.brand.dontshadowed = não faça: com sombra
 
-site.brand.dontstretched = não: esticado
+site.brand.dontstretched = não faça: esticado
 
 site.brand.dontuseourlogosornames = não use nossos logos nem nossos nomes para sugerir que { $slot-1 } criou, endossou ou tem vínculo com algo que não criamos ou de que não fazemos parte
 
 site.brand.dontusethemasyourown = não os use como seu próprio produto, app ou identidade em redes, nem de um jeito que uma pessoa razoável leria como "isto é { $slot-1 }"
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }baixar tudo de { $slot-2 }{ $slot-3 } — cada variante, a escala completa de tamanhos, { $slot-4 } + { $slot-5 } + { $slot-6 }.
+site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }baixar tudo do { $slot-2 }{ $slot-3 } — cada variante, a escala completa de tamanhos, { $slot-4 } + { $slot-5 } + { $slot-6 }.
 
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7.08:1 — { $slot-6 }passa{ $slot-7 } — serve como texto ou logo
+site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }passa{ $slot-7 } — serve como texto ou logo
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FCF3E4{ $slot-4 } (creme do tile) { $slot-5 } 2.23:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (4.58:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (3.88:1); serve como { $slot-12 }logo{ $slot-13 }
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FCF3E4{ $slot-4 } (creme do tile) { $slot-5 } 2,23:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (4,58:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (3,88:1); serve como { $slot-12 }logo{ $slot-13 }
 
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FEFCF8{ $slot-4 } (creme de superfície) { $slot-5 } 2.40:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (4.92:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (4.16:1); serve como { $slot-12 }logo{ $slot-13 } (um gráfico, não texto)
+site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FEFCF8{ $slot-4 } (creme de superfície) { $slot-5 } 2,40:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (4,92:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (4,16:1); serve como { $slot-12 }logo{ $slot-13 } (um gráfico, não texto)
 
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2.46:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (5.04:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (4.27:1); serve como { $slot-12 }logo{ $slot-13 }
+site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2,46:1 — falha como { $slot-6 }texto{ $slot-7 } → o texto laranja usa { $slot-8 }#A15F17{ $slot-9 } (5,04:1), ou { $slot-10 }#B06A1A{ $slot-11 } para anéis de foco e texto grande (4,27:1); serve como { $slot-12 }logo{ $slot-13 }
 
 site.brand.fcf3e4 = #FCF3E4
 
@@ -72,9 +72,9 @@ site.brand.fordarkbackgrounds = para fundos escuros
 
 site.brand.foundations = fundamentos
 
-site.brand.fullcolorforlightbackgrounds = cor cheia, para fundos claros
+site.brand.fullcolorforlightbackgrounds = em cores, para fundos claros
 
-site.brand.fullcolorondarkhighcontrastsurfaces = cor cheia { $slot-1 } em superfícies escuras ou de alto contraste
+site.brand.fullcolorondarkhighcontrastsurfaces = em cores { $slot-1 } em superfícies escuras ou de alto contraste
 
 site.brand.hex = hex
 
@@ -82,7 +82,7 @@ site.brand.horizontallockup = composição da marca horizontal
 
 site.brand.howthelogoisbuilt = como o logo é construído
 
-site.brand.iossourcefullbleedcreamsquareios = origem do iOS { $slot-1 } quadrado creme de ponta a ponta; o iOS recorta no squircle. { $slot-2 } { $slot-3 } { $slot-4 } derivam deste original.
+site.brand.iossourcefullbleedcreamsquareios = arquivo de origem do iOS { $slot-1 } quadrado creme de ponta a ponta; o iOS recorta no squircle. { $slot-2 } { $slot-3 } { $slot-4 } derivam deste original.
 
 site.brand.lockup = composição da marca
 
@@ -104,9 +104,9 @@ site.brand.markwhite = marca gráfica, branca
 
 site.brand.name = nome
 
-site.brand.notsurejustasktheresa = sem certeza? é só perguntar. há um formulário de contato em { $slot-1 }solpbc.org/contact{ $slot-2 }.
+site.brand.notsurejustasktheresa = não tem certeza? é só perguntar. há um formulário de contato em { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = um logo em todo o ecossistema — o logo { $slot-1 } na extensão completa, o sol orange { $slot-2 }#E8913A{ $slot-3 } em tudo. comece pelo squircle já incorporado (o visual do ícone instalado); o quadrado de ponta a ponta é a origem do iOS, e a variante transparente de centro aberto é para { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = um logo em todo o ecossistema — o logo { $slot-1 } ocupando a área toda, o sol orange { $slot-2 }#E8913A{ $slot-3 } em tudo. comece pelo squircle já incorporado (o visual do ícone instalado); o quadrado de ponta a ponta é o arquivo de origem do iOS, e a variante transparente de centro aberto é para { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }um parágrafo{ $slot-2 }{ $slot-3 } é uma plataforma de diário pessoal. o app { $slot-4 } recebe o que você compartilha com ele, e tudo vai para o seu diário. daí surgem capacidades que ninguém tem por conta própria: um grafo de conhecimento de cada pessoa e cada projeto na sua vida, e busca em tudo. memória automática ambiente para você poder estar totalmente presente. seu diário continua sempre privado, e só seu. { $slot-5 } é a empresa por trás, uma public benefit corporation (forma societária de benefício público no Colorado) com compromissos legais que impõem a privacidade dos dados e o controle do titular. open source, auto-hospedado, e serviços opcionais em que você pode confiar.
 
@@ -114,9 +114,9 @@ site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }uma frase{ $sl
 
 site.brand.orangeink = tinta laranja
 
-site.brand.orangelogovstext = laranja — logo e texto
+site.brand.orangelogovstext = laranja — logo x texto
 
-site.brand.ourpaletteisdefinedinhexfor = nossa paleta é definida em hex. para impressão, converta a partir do hex no seu fluxo com gestão de cor. o hex continua a referência: quando uma gráfica precisa de uma cor especial, escolha-a numa prova contra o hex, porque nenhum Pantone fixo reproduz exatamente a cor da tela.
+site.brand.ourpaletteisdefinedinhexfor = nossa paleta é definida em hex. para impressão, converta a partir do hex no seu fluxo com gestão de cor. o hex continua a referência: quando uma gráfica precisa de uma cor especial, escolha-a numa prova, comparando com o hex, porque nenhum Pantone fixo reproduz exatamente a cor da tela.
 
 site.brand.pagewebsurfacebackgroundneveranicon = fundo de página ou superfície web; nunca um fundo de ícone
 
@@ -150,7 +150,7 @@ site.brand.shadowed = com sombra
 
 site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }curto{ $slot-2 }uma memória com a qual seus agentes podem trabalhar. no seu dispositivo, sua.
 
-site.brand.singlecolorblackprintlimitedcolor = preto de uma cor { $slot-1 } impressão ou cor limitada
+site.brand.singlecolorblackprintlimitedcolor = preto em uma só cor { $slot-1 } impressão ou uso com poucas cores
 
 site.brand.slogans = slogans
 
@@ -190,23 +190,23 @@ site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = essa é a postura inteira, e é a mesma postura do produto: uma página de marca em que você pode abrir as ferramentas do desenvolvedor e não encontrar nada. sem conta, sem rastreamento, sem cookies, sem estatísticas de visita, sem nada de terceiros. preferimos merecer isso a medir.
 
-site.brand.thebrandsystemthenumbersthecolors = o sistema da marca: os números, as cores, o instrumento solar, o padrão do desenho e o tipo
+site.brand.thebrandsystemthenumbersthecolors = o sistema da marca: os números, as cores, o instrumento solar, o padrão do desenho e a tipografia
 
 site.brand.thecreams = os cremes
 
 site.brand.theinstallediconlookcreamsquirclebaked = o visual do ícone instalado { $slot-1 } squircle creme já incorporado (cantos transparentes); para slides, documentos { $slot-2 } uso geral
 
-site.brand.thelogobesidesolstonewithnodomain = o logo ao lado de { $slot-1 }{ $slot-2 }{ $slot-3 }, sem sufixo de domínio e com o logo ampliado para acompanhar o wordmark. serve para paredes de patrocinadores, grades de parceiros e qualquer fileira de logos em que a composição empilhada acima ficaria leve demais ao lado da composição de ícone e wordmark de outra marca. a composição empilhada mantém o { $slot-4 }.app{ $slot-5 }; esta fica ao lado dos nomes de outras marcas, não dos domínios delas.
+site.brand.thelogobesidesolstonewithnodomain = o logo ao lado de { $slot-1 }{ $slot-2 }{ $slot-3 }, sem sufixo de domínio e com o logo ampliado para acompanhar o wordmark. serve para murais de patrocinadores, grades de parceiros e qualquer fileira de logos em que a composição empilhada acima ficaria leve demais ao lado da composição de ícone e wordmark de outra marca. a composição empilhada mantém o { $slot-4 }.app{ $slot-5 }; esta fica ao lado dos nomes de outras marcas, não dos domínios delas.
 
-site.brand.thelogofullcoloronlight = o logo, cor cheia { $slot-1 } no claro
+site.brand.thelogofullcoloronlight = o logo, em cores { $slot-1 } no claro
 
 site.brand.thelogosbeams = os raios do logo{ $slot-1 }
 
 site.brand.theseassetsarefreetousefor = estes recursos gráficos são livres para usar: para imprensa, para escrever sobre { $slot-1 }, para integrações e para mostrar que um projeto funciona com { $slot-2 }. sem conta, sem formulário, sem e-mail de permissão. pegue o que precisar.
 
-site.brand.thesolstonelogoisonerecipeon = o logo { $slot-1 } é uma mesma receita em cada superfície: um anel { $slot-2 }#E8913A{ $slot-3 } com raios { $slot-4 }#FFCC33{ $slot-5 }. o logo é um gráfico, não texto, então a regra de contraste de texto (WCAG SC 1.4.3) não alcança o logo, e o sol orange se mantém no creme e no branco. o { $slot-6 }texto{ $slot-7 } laranja é outra coisa, e no claro ele se divide pelo tamanho. texto laranja de tamanho normal, links incluídos, usa { $slot-8 }#A15F17{ $slot-9 }, que cumpre 4.5:1 no branco, no creme de superfície e no creme do tile. anéis de foco e texto grande podem usar a tinta laranja { $slot-10 }#B06A1A{ $slot-11 }, que cumpre 3:1. no escuro a regra se inverte, e o sol orange { $slot-12 }#E8913A{ $slot-13 } é o que cumpre 4.5:1, a 7.08:1.
+site.brand.thesolstonelogoisonerecipeon = o logo { $slot-1 } segue a mesma receita em todas as superfícies: um anel { $slot-2 }#E8913A{ $slot-3 } com raios { $slot-4 }#FFCC33{ $slot-5 }. o logo é um gráfico, não texto, então a regra de contraste de texto (WCAG SC 1.4.3) não alcança o logo, e o sol orange se mantém no creme e no branco. o { $slot-6 }texto{ $slot-7 } laranja é outra coisa, e no claro ele se divide pelo tamanho. texto laranja de tamanho normal, links incluídos, usa { $slot-8 }#A15F17{ $slot-9 }, que cumpre 4,5:1 no branco, no creme de superfície e no creme do tile. anéis de foco e texto grande podem usar a tinta laranja { $slot-10 }#B06A1A{ $slot-11 }, que cumpre 3:1. no escuro a regra se inverte, e o sol orange { $slot-12 }#E8913A{ $slot-13 } é o que cumpre 4,5:1, a 7,08:1.
 
-site.brand.thesolstonelogoisthesunitself = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais abertos para caber "pbc" dentro. o anel de { $slot-4 }{ $slot-5 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
+site.brand.thesolstonelogoisthesunitself = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais largos para caber "pbc" dentro. o anel do { $slot-4 }{ $slot-5 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
 
 site.brand.thesolstonelogolockupsappiconcolors = o logo { $slot-1 }, as composições da marca, o ícone do app, as cores e as palavras. livre para usar, sem conta nem e-mail de permissão. esta página não carrega nada do servidor de mais ninguém.
 
@@ -214,7 +214,7 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = o logo { $slot-1 }, as
 
 site.brand.thesolstonelogosringagraphic = o anel do logo { $slot-1 }{ $slot-2 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
 
-site.brand.thesolstonelogostackedoversolstoneapp = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use cor cheia em cada superfície — o logo é um logotipo, então o laranja da marca se mantém no creme { $slot-5 } claro — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte{ $slot-7 }.
+site.brand.thesolstonelogostackedoversolstoneapp = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte{ $slot-7 }.
 
 site.brand.thesolstonepalettethesolpbcwordmark = a paleta do { $slot-1 }. o wordmark { $slot-2 } usa o mesmo ouro e o mesmo laranja.
 
@@ -240,51 +240,51 @@ site.brand.whitefordarkbackgroundsgarments = branco { $slot-1 } para fundos escu
 
 site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparente, centro aberto
 
-site.brandmerch.acreamhangtagaplainstring = uma etiqueta em creme: um furo simples para o cordão no alto, a composição da marca empilhada abaixo
+site.brandmerch.acreamhangtagaplainstring = uma etiqueta creme: um furo simples para o cordão no alto, a composição da marca empilhada abaixo
 
-site.brandmerch.acreamnotebookcoverthelogocomes = uma capa de caderno em creme: o logo entra no alto à esquerda
+site.brandmerch.acreamnotebookcoverthelogocomes = uma capa de caderno creme: o logo entra no alto à esquerda
 
-site.brandmerch.acreamnotebookcoverthelogogoes = uma capa de caderno em creme: o logo desce embaixo à direita
+site.brandmerch.acreamnotebookcoverthelogogoes = uma capa de caderno creme: o logo desce embaixo à direita
 
-site.brandmerch.acreamphonecasewiththelogo = uma capa de celular em creme com o logo às 10:00, grande e cortado pela borda
+site.brandmerch.acreamphonecasewiththelogo = uma capa de celular creme com o logo às 10:00, grande e cortado pela borda
 
-site.brandmerch.acreamphonecasewiththesolar = uma capa de celular em creme com o instrumento solar na metade de baixo
+site.brandmerch.acreamphonecasewiththesolar = uma capa de celular creme com o instrumento solar na metade de baixo
 
-site.brandmerch.acreampocketcloththelogocomes = um pano de bolso em creme: o logo entra no alto à esquerda, a palavra { $slot-1 } embaixo à direita
+site.brandmerch.acreampocketcloththelogocomes = um pano de bolso creme: o logo entra no alto à esquerda, a palavra { $slot-1 } embaixo à direita
 
-site.brandmerch.acreamteethelogocomesin = uma camiseta em creme: o logo entra grande sobre o ombro direito de quem veste
+site.brandmerch.acreamteethelogocomesin = uma camiseta creme: o logo entra grande sobre o ombro direito de quem veste
 
-site.brandmerch.acreamteethelogogoesdown = uma camiseta em creme: o logo desce grande sobre a barra inferior direita
+site.brandmerch.acreamteethelogogoesdown = uma camiseta creme: o logo desce grande sobre a barra inferior direita
 
-site.brandmerch.acreamteewiththesolarinstrument = uma camiseta em creme com o instrumento solar grande na frente, linhas em tinta
+site.brandmerch.acreamteewiththesolarinstrument = uma camiseta creme com o instrumento solar grande na frente, linhas na cor tinta
 
-site.brandmerch.acreamtotethelogocomesin = uma bolsa em creme: o logo entra no alto à esquerda
+site.brandmerch.acreamtotethelogocomesin = uma bolsa creme: o logo entra no alto à esquerda
 
-site.brandmerch.acreamtotethelogogoesdown = uma bolsa em creme: o logo desce embaixo à direita
+site.brandmerch.acreamtotethelogogoesdown = uma bolsa creme: o logo desce embaixo à direita
 
-site.brandmerch.aninkteethelogocomesin = uma camiseta em tinta: o logo entra grande sobre o ombro direito de quem veste
+site.brandmerch.aninkteethelogocomesin = uma camiseta na cor tinta: o logo entra grande sobre o ombro direito de quem veste
 
-site.brandmerch.aninkteethelogogoesdown = uma camiseta em tinta: o logo desce grande sobre a barra inferior direita
+site.brandmerch.aninkteethelogogoesdown = uma camiseta na cor tinta: o logo desce grande sobre a barra inferior direita
 
-site.brandmerch.aninkteewiththesolarinstrument = uma camiseta em tinta com o instrumento solar grande na frente, linhas em creme
+site.brandmerch.aninkteewiththesolarinstrument = uma camiseta na cor tinta com o instrumento solar grande na frente, linhas creme
 
 site.brandmerch.anotebooksendpapersthefieldat = as guardas de um caderno: o padrão do desenho preenchido na página dupla
 
-site.brandmerch.aroundclothoninkwiththe = um pano redondo em tinta com o instrumento solar em creme
+site.brandmerch.aroundclothoninkwiththe = um pano redondo na cor tinta com o instrumento solar na cor creme
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }arte.{ $slot-2 } mande arte vetorial com cada forma contornada e sem texto editável. onde o fundo vai até a borda, acrescente sangria; 1/8 in é um bom começo.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }arte.{ $slot-2 } mande arte vetorial com todas as formas convertidas em curvas e sem texto editável. onde o fundo vai até a borda, acrescente sangria; 1/8 in é um bom começo.
 
 site.brandmerch.asetofthreemorningnoonand = um conjunto de três: manhã, meio-dia e entardecer. cada caneca leva o logo no seu momento, grande e cortado pela borda da caneca.
 
-site.brandmerch.ashirtcarriesthelogoasa = uma camiseta leva o logo como uma camada grande que acompanha o tecido, e só a borda da peça o corta. nunca no peito, nunca no bolso. cada desenho sai em creme e em tinta.
+site.brandmerch.ashirtcarriesthelogoasa = uma camiseta leva o logo como uma estampa grande que acompanha o tecido, e só a borda da peça o corta. nunca no peito, nunca no bolso. cada desenho sai nas cores creme e tinta.
 
-site.brandmerch.asquarecreamclothwiththestacked = um pano quadrado em creme com a composição da marca empilhada baixa à direita
+site.brandmerch.asquarecreamclothwiththestacked = um pano quadrado creme com a composição da marca empilhada embaixo à direita
 
-site.brandmerch.asquareinkclothwiththestacked = um pano quadrado em tinta com a composição da marca empilhada baixa à direita
+site.brandmerch.asquareinkclothwiththestacked = um pano quadrado na cor tinta com a composição da marca empilhada embaixo à direita
 
 site.brandmerch.cloths = panos
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }cores.{ $slot-2 } quantas um objeto pode usar está em { $slot-3 }cores e fundos{ $slot-4 }. para impressão, converta a partir do hex, como diz { $slot-5 }a página da marca{ $slot-6 }. quando um fornecedor precisa de cores especiais, nas nossas provas o sol orange correspondeu ao PMS 144 C e o sol gold ao PMS 123 C. confira numa prova, contra o hex.
+site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }cores.{ $slot-2 } quantas um objeto pode usar está em { $slot-3 }cores e fundos{ $slot-4 }. para impressão, converta a partir do hex, como diz { $slot-5 }a página da marca{ $slot-6 }. quando um fornecedor precisa de cores especiais, nas nossas provas o sol orange correspondeu ao PMS 144 C e o sol gold ao PMS 123 C. confira numa prova, comparando com o hex.
 
 site.brandmerch.coversunrise = capa, nascer do sol
 
@@ -302,9 +302,9 @@ site.brandmerch.eveningink = entardecer, tinta
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }cada tamanho, distância e lugar nesta página é um ponto de partida.{ $slot-2 } a decisão final é no olho, no objeto real, na hora do desenho e da prova.
 
-site.brandmerch.howthebrandsystemgoesontophysical = como { $slot-1 }o sistema da marca{ $slot-2 } vai para coisas físicas: camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. é uma referência de trabalho, e vai continuar mudando.
+site.brandmerch.howthebrandsystemgoesontophysical = como { $slot-1 }o sistema da marca{ $slot-2 } se aplica a coisas físicas: camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. é uma referência de trabalho, e vai continuar mudando.
 
-site.brandmerch.howthesolstonebrandsystemgoesonto = como o sistema da marca { $slot-1 } vai para camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. uma referência de trabalho.
+site.brandmerch.howthesolstonebrandsystemgoesonto = como o sistema da marca { $slot-1 } se aplica a camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. uma referência de trabalho.
 
 site.brandmerch.ink = tinta
 
@@ -322,13 +322,13 @@ site.brandmerch.morningink = manhã, tinta
 
 site.brandmerch.notebooks = cadernos
 
-site.brandmerch.oninkstockcreamlinesneedan = { $slot-1 }no suporte tinta,{ $slot-2 } linhas em creme precisam de uma base. peça uma prova.
+site.brandmerch.oninkstockcreamlinesneedan = { $slot-1 }em material na cor tinta,{ $slot-2 } linhas creme precisam de uma base. peça uma prova.
 
 site.brandmerch.pocketcream = bolso, creme
 
 site.brandmerch.print = impressão
 
-site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }provas.{ $slot-2 } peça uma prova digital antes de fazer qualquer peça, e confira no objeto real: tamanho, lugar, as cores contra os valores hex, e a borda.
+site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }provas.{ $slot-2 } peça uma prova digital antes de fazer qualquer peça, e confira no objeto real: tamanho, lugar, as cores comparadas aos valores hex e a borda.
 
 site.brandmerch.roundink = redondo, tinta
 
@@ -344,7 +344,7 @@ site.brandmerch.sunset = pôr do sol
 
 site.brandmerch.thecovercarriesthelogoatsunrise = a capa leva o logo no nascer ou no pôr do sol. por dentro, as guardas ou um corte pintado podem levar o padrão do desenho em qualquer dose.
 
-site.brandmerch.thedrawingacrossthefrontstartingaround = o desenho na frente, começando com cerca de 12 in de largura e 3 a 4 in abaixo da gola. linhas em tinta no creme, linhas em creme na tinta.
+site.brandmerch.thedrawingacrossthefrontstartingaround = o desenho na frente, começando com cerca de 12 in de largura e 3 a 4 in abaixo da gola. linhas na cor tinta sobre creme, linhas creme sobre tinta.
 
 site.brandmerch.theeveningmugthelogogoesdown = a caneca do entardecer: o logo desce embaixo à direita
 
@@ -352,7 +352,7 @@ site.brandmerch.thehangtag = a etiqueta
 
 site.brandmerch.thelogoat1000 = o logo às 10:00
 
-site.brandmerch.thelogoatonetimeofday = o logo numa hora do dia, no caminho dele pela camiseta, começando com cerca de 16 in de largura. de manhã ele entra sobre o ombro direito de quem veste. no entardecer ele desce sobre a barra inferior direita, como você olha a camiseta. não há camiseta do meio-dia.
+site.brandmerch.thelogoatonetimeofday = o logo numa hora do dia, no caminho dele pela camiseta, começando com cerca de 16 in de largura. de manhã ele entra sobre o ombro direito de quem veste. no entardecer ele desce sobre a barra inferior direita, do ponto de vista de quem olha a camiseta. não há camiseta do meio-dia.
 
 site.brandmerch.thelogocomesinatthetop = o logo entra no alto à esquerda ou desce embaixo à direita, cortado pela borda da bolsa, começando com cerca de três quartos da largura da bolsa. fica fora das alças.
 
@@ -362,11 +362,11 @@ site.brandmerch.themorningmugthelogocomesin = a caneca da manhã: o logo entra n
 
 site.brandmerch.themug = a caneca
 
-site.brandmerch.thenoonmugthelogohighin = a caneca do meio-dia: o logo alto no meio
+site.brandmerch.thenoonmugthelogohighin = a caneca do meio-dia: o logo no alto, ao centro
 
 site.brandmerch.thephonecase = a capa de celular
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = o pano redondo leva o instrumento solar em creme sobre tinta. o pano de bolso tem o logo entrando no alto à esquerda, no meio da manhã, com { $slot-1 } embaixo à direita. os panos quadrados levam a composição da marca empilhada baixa à direita, a cerca de 0,4 in das bordas, em creme ou em tinta.
+site.brandmerch.theroundclothcarriesthesolarinstrument = o pano redondo leva o instrumento solar creme sobre tinta. o pano de bolso tem o logo entrando no alto à esquerda, no meio da manhã, com { $slot-1 } embaixo à direita. os panos quadrados levam a composição da marca empilhada embaixo à direita, a cerca de 0,4 in das bordas, sobre creme ou sobre tinta.
 
 site.brandmerch.thesolarinstrument = o instrumento solar
 
@@ -374,11 +374,11 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }o instrumento solar{
 
 site.brandmerch.thesolarinstrumenttee = a camiseta do instrumento solar
 
-site.brandmerch.thestackedlockupontilecreambelow = a composição da marca empilhada no creme do tile, abaixo de um furo simples para o cordão. sem faca.
+site.brandmerch.thestackedlockupontilecreambelow = a composição da marca empilhada no creme do tile, abaixo de um furo simples para o cordão. sem faca especial.
 
 site.brandmerch.thetimesofdaymug = a caneca das horas do dia
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }os tons viram chapado.{ $slot-2 } um fio desenhado como tinta a 30% no creme imprime como um cinza quente chapado: #4C4A46 no creme do tile, para sublimação.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }os tons viram chapados.{ $slot-2 } um fio desenhado na cor tinta a 30% sobre o creme sai impresso como um cinza quente chapado: #4C4A46 no creme do tile, para sublimação.
 
 site.brandmerch.totes = bolsas
 
@@ -388,7 +388,7 @@ site.brandscript.copied = copiado
 
 site.brandscript.copyfailed = não foi possível copiar.
 
-site.brandscript.selectandcopy = selecionar e copiar
+site.brandscript.selectandcopy = selecione e copie
 
 site.brandstickers.appiconalt = o adesivo do ícone do app { $slot-1 }: o logo num squircle creme
 
@@ -416,7 +416,7 @@ site.brandstickers.brandstory = adesivos: cada arquivo de adesivo, com uma nota 
 
 site.brandstickers.clear = vinil transparente precisa de tinta branca.
 
-site.brandstickers.clearbody = sem uma camada branca por baixo, o ouro e o laranja imprimem transparentes.
+site.brandstickers.clearbody = sem uma camada branca por baixo, o ouro e o laranja saem transparentes na impressão.
 
 site.brandstickers.colors = cores.
 
@@ -508,7 +508,7 @@ site.brandstickers.otherintro = para superfícies escuras, impressão em uma cor
 
 site.brandstickers.png = { $slot-1 }
 
-site.brandstickers.proofcolors = as cores parecem os valores hex da página da marca.
+site.brandstickers.proofcolors = as cores batem com os valores hex da página da marca.
 
 site.brandstickers.proofcut = o corte segue a borda, sem uma borda branca que você não pediu.
 
@@ -516,7 +516,7 @@ site.brandstickers.proofheading = ao conferir a prova
 
 site.brandstickers.proofintro = antes de aprovar:
 
-site.brandstickers.proofscan = o código qr lê: aponte o celular para a prova na tela.
+site.brandstickers.proofscan = o código qr é lido: aponte o celular para a prova na tela.
 
 site.brandstickers.proofwhite = no vinil transparente, a prova mostra uma camada de tinta branca, ou a gráfica disse por que não.
 
@@ -524,7 +524,7 @@ site.brandstickers.qr = o código qr abre { $slot-1 }.
 
 site.brandstickers.qralt = o adesivo do código qr { $slot-1 }, creme. abre { $slot-2 }
 
-site.brandstickers.qrbody = mantenha com 0,8 in (2 cm) ou mais, e mantenha a zona de silêncio. os olhos dele são um laranja mais escuro de propósito, para os celulares conseguirem lê-los: deixe-os como estão.
+site.brandstickers.qrbody = mantenha com 0,8 in (2 cm) ou mais, e mantenha a zona de silêncio. os olhos dele são de um laranja mais escuro de propósito, para os celulares conseguirem lê-los: deixe-os como estão.
 
 site.brandstickers.qrline = abre { $slot-1 }. a zona de silêncio em volta do código faz parte da arte.
 
@@ -556,7 +556,7 @@ site.chrome.blog = blog
 
 site.chrome.download = baixar
 
-site.chrome.earlydaysonamaconwindows = { $slot-1 }primeiros dias.{ $slot-2 } num mac, no { $slot-3 } e no celular, o { $slot-4 } instala como qualquer app. no { $slot-5 }, a configuração leva um passo no terminal. espere algumas arestas, e { $slot-6 }avise a gente{ $slot-7 } quando encontrar uma.
+site.chrome.earlydaysonamaconwindows = { $slot-1 }ainda é o começo.{ $slot-2 } num mac, no { $slot-3 } e no celular, o { $slot-4 } se instala como qualquer app. no { $slot-5 }, a configuração pede um passo no terminal. conte com algumas arestas por aparar e { $slot-6 }avise a gente{ $slot-7 } quando encontrar uma.
 
 site.chrome.english.notice = a política de privacidade, e os termos e as etapas do contrato no portal de serviços, estão em inglês. se você tiver perguntas, pergunte em support.solstone.app.
 
@@ -582,7 +582,7 @@ site.chrome.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · seu diário 
 
 site.chrome.n2026solpbcyourjournalisalways2 = © 2026 { $slot-1 } · seu diário continua sempre privado, e só seu. { $slot-2 } é uma marca de { $slot-3 }. a Apple e o logo da Apple são marcas da Apple Inc., registradas nos EUA e em outros países. { $slot-4 } é uma marca de serviço da Apple Inc. { $slot-5 } e o logo do { $slot-6 } são marcas da Google LLC.
 
-site.chrome.onyourwifiorvpn = no seu wifi ou VPN
+site.chrome.onyourwifiorvpn = na sua rede wifi ou VPN
 
 site.chrome.opensource = open source
 
@@ -614,9 +614,9 @@ site.chrome.trust = confiança
 
 site.chrome.whatsnewinthisversion = o que há de novo nesta versão
 
-site.custodybrowser.alreadyheld = já retido
+site.custodybrowser.alreadyheld = já há uma cópia
 
-site.custodybrowser.answeredalreadyheld = respondido: já retido
+site.custodybrowser.answeredalreadyheld = respondido: já há uma cópia
 
 site.custodybrowser.answeredreceivednotwritten = respondido: recebido, não escrito
 
@@ -624,13 +624,13 @@ site.custodybrowser.answeredwritten = respondido: escrito
 
 site.custodybrowser.audio1405to1410 = áudio, 14:05 a 14:10
 
-site.custodybrowser.checking = conferindo
+site.custodybrowser.checking = verificando
 
 site.custodybrowser.eachfilegoestoyourjournalwith = cada arquivo vai para o seu diário com a impressão digital dele. um envio terminado não é uma resposta, então os três ficam no celular.
 
 site.custodybrowser.fiveminutesaretakeninandwait = cinco minutos são recebidos e esperam no celular pelo seu diário. nada foi para lugar nenhum ainda.
 
-site.custodybrowser.held = retido
+site.custodybrowser.held = guardado
 
 site.custodybrowser.keptgoesagainlater = guardado, vai de novo depois
 
@@ -652,7 +652,7 @@ site.custodybrowser.thephonechecksitsowncopiesagain = o celular confere as próp
 
 site.custodybrowser.whereyouwere1405to14 = onde você estava, 14:05 a 14:10
 
-site.custodybrowser.withnoanswernothingisremovedeverything = sem resposta, nada é removido. tudo espera no celular e vai quando o seu diário puder ser alcançado.
+site.custodybrowser.withnoanswernothingisremovedeverything = sem resposta, nada é removido. tudo espera no celular e vai quando for possível conectar ao seu diário.
 
 site.custodybrowser.written = escrito
 
@@ -674,9 +674,9 @@ site.daygroundspec.abrowserunderprefersreducedmotionthe = | **um navegador sob {
 
 site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = um documento de navegador oculto não roda timer, quadro de animação nem trabalho de canvas, e mostra o minuto atual ao voltar.
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** o app de celular não desenha o fundo do dia hoje. o app de relógio { $slot-2 } desenha, sobre preto: enquanto a tela é interativa, desenha o logo a 0,20, os dois glows, as estrelas, as dez pontas e a aurora, com a chuva de meteoros como a longa exposição. no modo ambiente mostra a hora e, no lugar, um logo pequeno e cinza. um build em Compose é um { $slot-3 } com { $slot-4 } desenhando o { $slot-5 } do logo, um { $slot-6 }, e um { $slot-7 } que marca cada minuto. aparência: { $slot-8 }, ou a escolha do próprio app entre claro, escuro e sistema, já resolvida, nunca uma virada pelo relógio. posição como acima: nenhuma chamada a { $slot-9 } ou a { $slot-10 } por causa do fundo do dia, em qualquer estado de permissão; o fuso vem de { $slot-11 }.
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** o app de celular não desenha o fundo do dia hoje. o app de relógio { $slot-2 } desenha, sobre preto: enquanto a tela está interativa, desenha o logo a 0,20, os dois glows, as estrelas, as dez pontas e a aurora, com a chuva de meteoros como a longa exposição. no modo ambiente mostra a hora e, no lugar, um logo pequeno e cinza. um build em Compose é um { $slot-3 } com { $slot-4 } desenhando o { $slot-5 } do logo, um { $slot-6 }, e um { $slot-7 } que marca cada minuto. aparência: { $slot-8 }, ou a escolha do próprio app entre claro, escuro e sistema, já resolvida, nunca uma virada pelo relógio. posição como acima: nenhuma chamada a { $slot-9 } ou a { $slot-10 } por causa do fundo do dia, em qualquer estado de permissão; o fuso vem de { $slot-11 }.
 
-site.daygroundspec.aniossheetdoesnotpausethe = **uma sheet do ios não pausa o céu.** uma sheet pode ficar na meia altura, e as telas empurradas compartilham o céu, então o relógio compartilhado continua até uma plataforma mostrar que uma sheet cobre tudo. este é um limite conhecido, não uma garantia de trabalho oculto.
+site.daygroundspec.aniossheetdoesnotpausethe = **uma folha do ios não pausa o céu.** uma folha pode ficar na meia altura, e as telas empurradas compartilham o céu, então o relógio compartilhado continua até uma plataforma mostrar que uma folha cobre tudo. este é um limite conhecido, não uma garantia de trabalho oculto.
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **qualquer plataforma.** carregue { $slot-1 } (viewBox { $slot-2 }, raio da ponta 13,5 em torno de { $slot-3 }). escale por { $slot-4 }, translade o centro para P(t), recorte na superfície, opacidade α. o fundo vem do § 6, os glows do § 7, os horários dos §§ 4 e 5. tudo nos §§ 3 a 7 é uma função pura de { $slot-5 }, que é { $slot-6 } em { $slot-7 }: escreva uma vez como essa função e teste contra { $slot-8 }. **leia a aparência do sistema; nunca a defina.** o céu da noite é o mesmo tipo de função, { $slot-9 } naquele quadro, mais os segundos fracionários só para os rastros (§ 10).
 
@@ -686,13 +686,13 @@ site.daygroundspec.appearancedaynightduskthewindowthe = | aparência | dia | noi
 
 site.daygroundspec.appearancetheownerssystemappearancenever = | **aparência** | **a aparência do sistema do titular**, nunca o relógio, e sem ajuste próprio | o ajuste do titular é o ajuste |
 
-site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = um pôr do sol depois da meia-noite local (reykjavik, 21 de junho) lê como dia até ele e como entardecer depois, e nunca pula o glow para o canto do amanhecer. uma noite de menos de cinco horas entra e sai sem um salto de um minuto.
+site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = um pôr do sol depois da meia-noite local (reykjavik, 21 de junho) conta como dia até ele e como entardecer depois, e nunca pula o glow para o canto do amanhecer. uma noite de menos de cinco horas entra e sai sem um salto de um minuto.
 
 site.daygroundspec.asurfacewhoseowngroundisanother = **uma superfície cujo fundo é outro fundo da marca** (creme do tile { $slot-1 }, branco) usa esse como o fundo claro do dia e mantém a noite e o escuro pleno da tabela. **o relógio** não tem modo claro, então é a linha escura (§ 11).
 
 site.daygroundspec.at0800thetopleftquarter = às 08:00 aparece o quarto superior esquerdo do logo; às 12:53 o corpo está no alto, com o centro logo dentro da borda direita; às 17:30 é o quarto inferior direito.
 
-site.daygroundspec.atnightthelogoisntdrawn = de noite o logo não é desenhado, então o céu ocupa o lugar como o único gráfico. uma superfície continua com um dia só: o céu entra quando o logo sai, e os dois dividem a tela só no crepúsculo.
+site.daygroundspec.atnightthelogoisntdrawn = de noite o logo não é desenhado, então o céu ocupa o lugar como o único gráfico. uma superfície continua com um dia só: o céu aparece quando o logo sai, e os dois dividem a tela só no crepúsculo.
 
 site.daygroundspec.atranslucentpanelovertheskyis = **um painel translúcido sobre o céu tem pelo menos 95% da cor clara dele.** a 90% de creme, o texto laranja { $slot-1 } no painel sobre o escuro pleno claro mede 4,42:1; a 95%, 4,67:1.
 
@@ -708,7 +708,7 @@ site.daygroundspec.bowdirectiontowardthetopofthe = | **sentido do arco** | para 
 
 site.daygroundspec.bowsagittachord007919tan36 = | **arco** (sagitta ÷ corda) | **0,07919** | { $slot-1 } |
 
-site.daygroundspec.brightnesscurveriseholdsetsineease = | **curva de brilho** | **sobe · segura · desce**: ease-in seno nos primeiros 22% do caminho, cheio no meio, ease-out seno nos últimos 22% | |
+site.daygroundspec.brightnesscurveriseholdsetsineease = | **curva de brilho** | **sobe · se mantém · desce**: ease-in seno nos primeiros 22% do caminho, cheio no meio, ease-out seno nos últimos 22% | |
 
 site.daygroundspec.buildingsomethingforanownerfromtheir = construindo algo para um titular a partir do diário dessa pessoa? leve o fundo do dia com você. tudo o que você precisa está nestes arquivos.
 
@@ -738,11 +738,11 @@ site.daygroundspec.dawnduskw1envtfull = **amanhecer → anoitecer:** { $slot-1 }
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }, { $slot-2 }, { $slot-3 }.
 
-site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } faz tudo isto. { $slot-2 } desenha o fundo do dia atrás de uma página com fundo transparente e o mantém no minuto; { $slot-3 } devolve os números de um quadro para um renderizador seu; { $slot-4 } devolve o nascer e o pôr do sol a partir do fuso do dispositivo; { $slot-5 } pinta a noite num canvas.
+site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } faz tudo isto. { $slot-2 } desenha o fundo do dia atrás de uma página com fundo transparente e o atualiza a cada minuto; { $slot-3 } devolve os números de um quadro para um renderizador seu; { $slot-4 } devolve o nascer e o pôr do sol a partir do fuso do dispositivo; { $slot-5 } pinta a noite num canvas.
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } o motor, sem dependências
 
-site.daygroundspec.daygroundjsonhttpssolstoneappbranddayground = [dayground.{ $slot-1 }]({ $slot-2 } números calculados para conferir a sua build
+site.daygroundspec.daygroundjsonhttpssolstoneappbranddayground = [dayground.{ $slot-1 }]({ $slot-2 } números calculados para conferir o seu build
 
 site.daygroundspec.daygroundmdhttpssolstoneappbranddayground = [dayground.md]({ $slot-1 } esta página num arquivo de texto só
 
@@ -750,7 +750,7 @@ site.daygroundspec.denver20260919linedenver19 = denver, 2026-09-19 ({ $slot-1 })
 
 site.daygroundspec.denver20260923linedenver23on = denver, 2026-09-23 ({ $slot-1 }), no celular (393 × 852):
 
-site.daygroundspec.duskthewindowxmduskfrom = **anoitecer → a janela:** { $slot-1 }, { $slot-2 }. segura no começo da noite e vai a 0 na borda da janela.
+site.daygroundspec.duskthewindowxmduskfrom = **anoitecer → a janela:** { $slot-1 }, { $slot-2 }. se mantém no começo da noite e vai a 0 na borda da janela.
 
 site.daygroundspec.elementtherule = | elemento | a regra |
 
@@ -760,11 +760,11 @@ site.daygroundspec.everylabelonthelightnightclears = todo rótulo na noite clara
 
 site.daygroundspec.everynumberandeveryformulainthe = cada número e cada fórmula, na ordem em que você precisa para construir. os números calculados foram computados por { $slot-1 }, e os mesmos números estão em { $slot-2 }.
 
-site.daygroundspec.everythingsolarstaysonthewholeminute = **tudo o que é solar fica no minuto inteiro:** o logo, os fundos, os glows, as estrelas, as pontas, a aurora e a longa exposição. só os rastros em movimento da chuva de meteoros leem um tempo fracionário separado, então um rastro nem atrasa nem repete ao retomar, e uma chuva cujo primeiro rastro termina antes do próximo minuto ainda é desenhada.
+site.daygroundspec.everythingsolarstaysonthewholeminute = **tudo o que é solar muda só na virada do minuto:** o logo, os fundos, os glows, as estrelas, as pontas, a aurora e a longa exposição. só os rastros em movimento da chuva de meteoros leem um tempo fracionário separado, então um rastro nem atrasa nem repete ao retomar, e uma chuva cujo primeiro rastro termina antes do próximo minuto ainda é desenhada.
 
 site.daygroundspec.flooropacity0 = | **opacidade mínima** | **0** | |
 
-site.daygroundspec.fromdusktodawntheskycomes = do anoitecer ao amanhecer o céu entra: estrelas douradas que giram como o sol giraria, dez delas onde as pontas dos raios do logo estavam ao meio-dia, uma chuva curta na meia-noite solar, e luzes do norte nas horas mais escuras. o logo não é desenhado de noite, então o céu é o único gráfico ali.
+site.daygroundspec.fromdusktodawntheskycomes = do anoitecer ao amanhecer o céu aparece: estrelas douradas que giram como o sol giraria, dez delas onde as pontas dos raios do logo estavam ao meio-dia, uma chuva curta na meia-noite solar, e luzes do norte nas horas mais escuras. o logo não é desenhado de noite, então o céu é o único gráfico ali.
 
 site.daygroundspec.glowgradientradialalphaaat0 = | **gradiente do glow** | radial: alfa a em 0%, 0,45 a em 38%, 0 em 100% do raio | |
 
@@ -778,7 +778,7 @@ site.daygroundspec.halocolorgoldffcc33 = | **cor do halo** | dourado { $slot-1 }
 
 site.daygroundspec.haloradiusrrthesuns = | **raio do halo** | **φ × R** (R = o raio da ponta do sol) | um degrau acima na escada do φ |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **o trabalho oculto para.** um documento de navegador oculto, ou um céu rolado para fora da vista, não roda timer, quadro de animação nem trabalho de canvas, inclusive o intervalo de minuto do host. ao voltar, amostra a hora atual. os desenhos nativos seguem a visibilidade da cena e a do próprio desenhador (no mac, oclusão e minimização da janela, não o foco do teclado; no celular e no { $slot-1 }, o estado de segundo plano; o always on inativo do relógio conta como visível, o segundo plano dele não) e os sinais do sistema de reduzir movimento e de pouca energia.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **o trabalho oculto para.** um documento de navegador oculto, ou um céu rolado para fora da vista, não roda timer, quadro de animação nem trabalho de canvas, inclusive o intervalo de minuto do host. ao voltar, amostra a hora atual. os renderizadores nativos seguem a visibilidade da cena e a do próprio renderizador (no mac, oclusão e minimização da janela, não o foco do teclado; no celular e no { $slot-1 }, o estado de segundo plano; o always on inativo do relógio conta como visível, o segundo plano dele não) e os sinais do sistema de reduzir movimento e de pouca energia.
 
 site.daygroundspec.insidethetruedarkwindownoglow = dentro da janela de escuro pleno nenhum glow é desenhado e o fundo é o fundo de escuro pleno.
 
@@ -804,11 +804,11 @@ site.daygroundspec.macthesameswiftrendererasthe = **mac.** o mesmo renderizador 
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } o logo
 
-site.daygroundspec.motionfollows10aoneverysurfaceno = **o movimento segue o § 10a em toda superfície:** nenhum rastro se move num navegador, sob reduzir movimento ou pouca energia, ou no relógio com o pulso para baixo. o movimento pleno anima só enquanto um rastro está caindo, a no máximo 60 fps. a aurora dá no máximo um passo por minuto e segura uma forma sob reduzir movimento e pouca energia, exceto no relógio com o pulso para baixo, onde ela dá um passo por minuto.
+site.daygroundspec.motionfollows10aoneverysurfaceno = **o movimento segue o § 10a em toda superfície:** nenhum rastro se move num navegador, sob reduzir movimento ou pouca energia, ou no relógio com o pulso para baixo. o movimento pleno anima só enquanto um rastro está caindo, a no máximo 60 fps. a aurora dá no máximo um passo por minuto e mantém uma forma sob reduzir movimento e pouca energia, exceto no relógio com o pulso para baixo, onde ela dá um passo por minuto.
 
 site.daygroundspec.motiontheminutetickwithoneexception = | **movimento** | o tique do minuto, com uma exceção: os rastros da chuva de meteoros, animados só nos apps do { $slot-1 } em dispositivos apple, em movimento pleno (§ 10) | |
 
-site.daygroundspec.n0630and1930onlyif = **06:30 e 19:30**, só se o identificador de zona não está na tabela (um alias antigo sem linha).
+site.daygroundspec.n0630and1930onlyif = **06:30 e 19:30**, só se o identificador de zona não estiver na tabela (um alias antigo sem linha).
 
 site.daygroundspec.n10abysurface = 10a · por superfície
 
@@ -816,7 +816,7 @@ site.daygroundspec.n10motionpowerandvisibility = 10 · movimento, energia e visi
 
 site.daygroundspec.n11platformnotes = 11 · notas de plataforma
 
-site.daygroundspec.n12acceptancewhattocheckona = 12 · aceitação: o que conferir numa build
+site.daygroundspec.n12acceptancewhattocheckona = 12 · aceitação: o que conferir num build
 
 site.daygroundspec.n1theidea = 1 · a ideia
 
@@ -858,7 +858,7 @@ site.daygroundspec.onelayeronepathonegradientthe = uma camada, um caminho, um gr
 
 site.daygroundspec.onelogopersurfacetextincontainers = um logo por superfície; texto em containers nos fundos escuros e na noite clara (§ 9).
 
-site.daygroundspec.oneslotof36keepsthemidday = um setor de 36° mantém o centro do meio-dia apenas dentro da borda direita, então o anel e o meio do logo aparecem ao longo do dia, e não uma cunha de raios. retrato e paisagem usam a mesma regra: de canto a canto, arco para cima. a diagonal muda e a construção não. numa superfície quadrada a corda é a diagonal e o arco é para o alto.
+site.daygroundspec.oneslotof36keepsthemidday = um setor de 36° mantém o centro do meio-dia logo dentro da borda direita, então o anel e o meio do logo aparecem ao longo do dia, e não uma cunha de raios. retrato e paisagem usam a mesma regra: de canto a canto, arco para cima. a diagonal muda e a construção não. numa superfície quadrada a corda é a diagonal e o arco é para o alto.
 
 site.daygroundspec.onlightgroundspinholesthesamegold = | **em fundos claros: pontos** | o mesmo dourado, como pontos brilhantes sobre o papel, e não tinta: alfa { $slot-1 }, e cada estrela (campo e pontas) desenhada **1,1 ×** maior. |
 
@@ -866,7 +866,7 @@ site.daygroundspec.onsurfacecreamat055the = no creme de superfície a 0,55 o log
 
 site.daygroundspec.opacity055attheplateauon = opacidade 0,55 no platô num fundo claro e **0,20 num fundo escuro**; 0 fora do dia.
 
-site.daygroundspec.orderthegroundthenthetwilightglow = **ordem:** o fundo, depois o glow do crepúsculo, depois o halo de dia, depois o céu da noite (§ 8: o céu parado, depois os rastros em movimento), depois o logo. os dois glows se sobrepõem só perto do nascer e do pôr do sol, abaixo de alfa 0,06. o céu entra quando o logo sai: eles dividem a tela só no crepúsculo, enquanto o logo é uma lasca que some no canto e só as estrelas mais brilhantes aparecem.
+site.daygroundspec.orderthegroundthenthetwilightglow = **ordem:** o fundo, depois o glow do crepúsculo, depois o halo de dia, depois o céu da noite (§ 8: o céu parado, depois os rastros em movimento), depois o logo. os dois glows se sobrepõem só perto do nascer e do pôr do sol, abaixo de alfa 0,06. o céu aparece quando o logo sai: eles dividem a tela só no crepúsculo, enquanto o logo é uma lasca que some no canto e só as estrelas mais brilhantes aparecem.
 
 site.daygroundspec.overthecorner10rat = | **além do canto** | **1,0 R** | em t = 0 e em t = 1 o centro fica um raio de ponta além do canto, ao longo da diagonal, então o logo fica exatamente oculto nas duas pontas |
 
@@ -898,7 +898,7 @@ site.daygroundspec.terminalsthesamefunctionbutaterminal = **terminais.** a mesma
 
 site.daygroundspec.textneversitsdirectlyonthelogo = **o texto nunca fica direto sobre o logo** num fundo escuro: texto creme sobre dourado a 0,55 no fundo da noite mede 3,4:1, abaixo do AA. em fundos claros a tinta sobre o logo passa com folga, mas a regra é a mesma, por consistência: dê um container ao texto.
 
-site.daygroundspec.theandroidwatchthelongexposurewhile = | **o relógio { $slot-1 }** | a longa exposição, enquanto a tela é interativa (§ 11) | muda uma vez por minuto |
+site.daygroundspec.theandroidwatchthelongexposurewhile = | **o relógio { $slot-1 }** | a longa exposição, enquanto a tela está interativa (§ 11) | muda uma vez por minuto |
 
 site.daygroundspec.theappearanceequalsthesystemsat = **a aparência é a do sistema a cada minuto:** vire o ajuste do dispositivo ao meio-dia e à meia-noite e o fundo acompanha dentro de um minuto. nada no fundo do dia a define.
 
@@ -914,11 +914,11 @@ site.daygroundspec.thearcacirculararcsubtending36 = | **o arco** | um arco de c�
 
 site.daygroundspec.thearcsubtends36001 = o arco subtende 36,0° ± 0,1° (calcule { $slot-1 }).
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **a aurora** | só dentro do escuro pleno, com ease de entrada e de saída ao longo de 45 min (ou metade de uma janela mais curta). raios verticais cuja borda de baixo segue o círculo do arco (± 0,04 do lado, de dobra), subindo 0,42 × lado; verde { $slot-1 } na borda de baixo até violeta { $slot-2 } acima. alfa de pico 0,34 no escuro e 0,42 × 1,3 no claro, vezes o ease; somada como luz no escuro e em screen no claro, então ela levanta o fundo. desenhada a um quarto da resolução, sob um desfoque de cerca de 3,6 px. **ela muda de forma uma vez por minuto** (um passo de fase no tique) e nunca entre os tiques. sob movimento reduzido ou pouca energia ela segura uma forma pela noite. |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **a aurora** | só dentro do escuro pleno, com ease de entrada e de saída ao longo de 45 min (ou metade de uma janela mais curta). raios verticais cuja borda de baixo segue o círculo do arco (± 0,04 do lado, de dobra), subindo 0,42 × lado; verde { $slot-1 } na borda de baixo até violeta { $slot-2 } acima. alfa de pico 0,34 no escuro e 0,42 × 1,3 no claro, vezes o ease; somada como luz no escuro e em screen no claro, então ela levanta o fundo. desenhada a um quarto da resolução, sob um desfoque de cerca de 3,6 px. **ela muda de forma uma vez por minuto** (um passo de fase no tique) e nunca entre os tiques. sob movimento reduzido ou pouca energia ela mantém uma forma pela noite. |
 
 site.daygroundspec.thebows007919cthe = **o arco.** { $slot-1 } (a sagitta), do lado da corda voltado para o **alto** do quadro: tome a normal { $slot-2 } a { $slot-3 } cuja componente y é negativa.
 
-site.daygroundspec.thebrightnesscurveenvtrisehold = **a curva de brilho** { $slot-1 }, sobe · segura · desce com e = 0,22: { $slot-2 } para { $slot-3 }; { $slot-4 } para { $slot-5 }; { $slot-6 } para { $slot-7 }. a opacidade do logo é { $slot-8 }, pico 0,55 num fundo claro e 0,20 num escuro.
+site.daygroundspec.thebrightnesscurveenvtrisehold = **a curva de brilho** { $slot-1 }, sobe · se mantém · desce com e = 0,22: { $slot-2 } para { $slot-3 }; { $slot-4 } para { $slot-5 }; { $slot-6 } para { $slot-7 }. a opacidade do logo é { $slot-8 }, pico 0,55 num fundo claro e 0,20 num escuro.
 
 site.daygroundspec.thechordcabunitdirectionu = **a corda.** { $slot-1 }, direção unitária { $slot-2 }, ponto médio { $slot-3 }.
 
@@ -958,9 +958,9 @@ site.daygroundspec.thelogoisdrawnwhile002 = o logo é desenhado enquanto { $slot
 
 site.daygroundspec.thelogomovesabout2pxa = o logo anda cerca de 2 px por minuto num celular (a corda do celular tem cerca de 1.550 px ao longo de cerca de 13 horas). recalcule a posição dele **uma vez por minuto** e ao acordar, ao retomar e numa mudança de relógio ou de fuso: sem animação contínua, sem timer abaixo de um minuto. use uma transição com ease de 300 ms quando um recálculo salta mais que uns poucos pixels (depois do sono).
 
-site.daygroundspec.thelongexposurewherestreaksdont = | **a longa exposição** | onde os rastros não se movem (§ 10), cada rastro é um fio parado de 0,9 px a 0,42 × alfa. ele é pintado no minuto, então um rastro aparece no começo do minuto em que cairia, até 59 s antes desse momento, e todo rastro some quando os 10 minutos acabam. |
+site.daygroundspec.thelongexposurewherestreaksdont = | **a longa exposição** | onde os rastros não se movem (§ 10), cada rastro é um fio parado de 0,9 px a 0,42 × alfa. ele é pintado na virada do minuto, então um rastro aparece no começo do minuto em que cairia, até 59 s antes desse momento, e todo rastro some quando os 10 minutos acabam. |
 
-site.daygroundspec.thenightiscachednotredrawneach = **a noite fica em cache, não é redesenhada.** cada superfície montada constrói o catálogo de estrelas uma vez por tamanho e guarda um raster parado (aurora, estrelas, pontas, longa exposição), recomposto no tique do minuto. a aurora é desenhada a um quarto da resolução e fica em cache. não há um atlas da noite inteira nem redesenho contínuo, e o dia pula a noite por completo. painéis que compartilham uma tela compartilham um raster e um relógio da chuva e recortam a parte deles de uma cena.
+site.daygroundspec.thenightiscachednotredrawneach = **a noite fica em cache, não é redesenhada.** cada superfície montada constrói o catálogo de estrelas uma vez por tamanho e guarda um raster parado (aurora, estrelas, pontas, longa exposição), recomposto no tique do minuto. a aurora é desenhada a um quarto da resolução e fica em cache. não há um atlas da noite inteira nem redesenho contínuo, e o dia pula a noite por completo. painéis que compartilham uma tela compartilham um raster e um relógio da chuva de meteoros e recortam a parte deles de uma cena.
 
 site.daygroundspec.thenightskyatsolarmidnighton = **o céu da noite:** na meia-noite solar, nos quadros calculados, o céu bate com { $slot-1 } em { $slot-2 } (exato no pixel em { $slot-3 } para as mesmas entradas de quadro; nativo, dentro das diferenças do próprio rasterizador). de dia nada da noite é desenhado ou calculado.
 
@@ -968,7 +968,7 @@ site.daygroundspec.thenightskythedaysroad = | **o céu da noite** | a estrada de
 
 site.daygroundspec.theownersappearancepickstherow = a aparência do titular escolhe a linha; a hora escolhe qual dos três fundos dela aparece. o fundo do dia nunca define a aparência: sem esquema de cor forçado, sem troca brusca de tema, sem inversão pelo relógio.
 
-site.daygroundspec.theplaygroundonthispageplaysa = a demonstração interativa nesta página percorre um dia em 20 segundos e mostra a chuva de meteoros num clique. isso é para olhar: uma superfície de verdade anda no minuto.
+site.daygroundspec.theplaygroundonthispageplaysa = a demonstração interativa nesta página percorre um dia em 20 segundos e mostra a chuva de meteoros num clique. isso é para olhar: uma superfície de verdade se move de minuto em minuto.
 
 site.daygroundspec.thepositionupdatesatmostoncea = a posição atualiza no máximo uma vez por minuto, sem timer abaixo de um minuto.
 
@@ -984,7 +984,7 @@ site.daygroundspec.theskyturnsfieldstreamandtips = | **o céu gira** | campo, fa
 
 site.daygroundspec.thesolstonelogoisasunand = o logo do { $slot-1 } é um sol, e o fundo do dia é o relógio do próprio dia. o logo entra no canto superior esquerdo no amanhecer, percorre um arco suave pela tela e sai pelo canto inferior direito no anoitecer. ele é sempre maior que a tela, então só um pedaço dele aparece. o arco é um setor do próprio anel do logo (36°), o tamanho é φ vezes o lado mais curto da tela, e as cores são as do logo. ele nunca pede atenção. ele diz a você, sem uma palavra, mais ou menos onde você está no dia.
 
-site.daygroundspec.thesolstonelogoisasunbehind = o logo do { $slot-1 } é um sol. atrás das telas do { $slot-2 } ele marca a hora do dia. ele entra no canto superior esquerdo no amanhecer, cruza a tela num arco suave e sai pelo canto inferior direito no anoitecer. de noite o fundo escurece, um glow fica no canto e as estrelas entram. esta página é o desenho inteiro: como funciona, como construir e quando usar.
+site.daygroundspec.thesolstonelogoisasunbehind = o logo do { $slot-1 } é um sol. atrás das telas do { $slot-2 } ele marca a hora do dia. ele entra no canto superior esquerdo no amanhecer, cruza a tela num arco suave e sai pelo canto inferior direito no anoitecer. de noite o fundo escurece, um glow fica no canto e as estrelas aparecem. esta página é o desenho inteiro: como funciona, como construir e quando usar.
 
 site.daygroundspec.thesunssizetheshorterside = | **o tamanho do sol** | **φ × o lado mais curto**, de ponta a ponta (Ø) | φ = 1,6180339887 |
 
@@ -1012,19 +1012,19 @@ site.daygroundspec.tworadialgradientsbothwiththestops = dois gradientes radiais,
 
 site.daygroundspec.warmthtowardthehorizonnonethelogo = | **calor na direção do horizonte** | **nenhum**: as cores do logo nunca mudam | nenhuma cor nova |
 
-site.daygroundspec.webalayercoveringtheviewportfixed = **web.** uma camada cobrindo o viewport, fixa nele para a rolagem não a mover, com o logo numa caixa colocada em P(t) − R e de tamanho Ø; o { $slot-1 } da camada é o recorte. o fundo preenche o viewport atrás dos glows, e cada glow é uma caixa com posição absoluta com um { $slot-2 } nas paradas do § 7. sem { $slot-3 }: um intervalo de 60 segundos e um listener de { $slot-4 }. a aparência é { $slot-5 }, lida ao vivo, e as cores escuras da própria página seguem a mesma consulta, nunca o relógio. a noite acrescenta duas camadas { $slot-6 } entre o halo e o logo: o céu parado, repintado no minuto, e uma camada para os rastros em movimento, que fica vazia num navegador (§ 10a). quando o céu está oculto ou fora de vista ({ $slot-7 }, um { $slot-8 }), os dois param, e o intervalo de minuto também. uma página é uma superfície: um logo por viewport.
+site.daygroundspec.webalayercoveringtheviewportfixed = **web.** uma camada cobrindo o viewport, fixa nele para a rolagem não a mover, com o logo numa caixa colocada em P(t) − R e de tamanho Ø; o { $slot-1 } da camada é o recorte. o fundo preenche o viewport atrás dos glows, e cada glow é uma caixa com posição absoluta com um { $slot-2 } nas paradas do § 7. sem { $slot-3 }: um intervalo de 60 segundos e um listener de { $slot-4 }. a aparência é { $slot-5 }, lida ao vivo, e as cores escuras da própria página seguem a mesma consulta, nunca o relógio. a noite acrescenta duas camadas { $slot-6 } entre o halo e o logo: o céu parado, repintado a cada minuto, e uma camada para os rastros em movimento, que fica vazia num navegador (§ 10a). quando o céu está oculto ou fora de vista ({ $slot-7 }, um { $slot-8 }), os dois param, e o intervalo de minuto também. uma página é uma superfície: um logo por viewport.
 
-site.daygroundspec.whatitcostsandwhatisnt = **o que custa, e o que não está medido.** a noite acrescenta uma quantidade pequena e limitada de renderização, não zero. medido: 60 minutos visíveis no { $slot-1 } sem interface, com a gpu desligada, foram de cerca de 0,02 s a 0,24 e a 0,27 s de tempo de tarefa na thread principal, e 180 s ocultos rodaram zero intervalos, quadros de animação ou limpezas de canvas. um fundo de mac inteiro e novo, na meia-noite solar, levou cerca de 20 ms de cpu mediana na escala 1 e 36 ms na retina, fora da tela, numa máquina de desenvolvimento. **uso de bateria, despertares do sistema, atividade de gpu, impacto de energia do app e a energia do always on do relógio não estão medidos.** então a noite não tem um número de energia, e nada aqui diz que ela não custa nada.
+site.daygroundspec.whatitcostsandwhatisnt = **o que custa, e o que não está medido.** a noite acrescenta uma quantidade pequena e limitada de renderização, não zero. medido: 60 minutos visíveis no { $slot-1 } sem interface, com a gpu desligada, passaram de cerca de 0,02 s para 0,24 a 0,27 s de tempo de tarefa na thread principal, e 180 s ocultos rodaram zero intervalos, quadros de animação ou limpezas de canvas. desenhar do zero um fundo completo de mac, na meia-noite solar, levou cerca de 20 ms de cpu mediana na escala 1 e 36 ms na retina, fora da tela, numa máquina de desenvolvimento. **uso de bateria, despertares do sistema, atividade de gpu, impacto de energia do app e a energia do always on do relógio não estão medidos.** então a noite não tem um número de energia, e nada aqui diz que ela não custa nada.
 
-site.daygroundspec.whenstarvisibilityissnight1 = **quando.** a visibilidade das estrelas é { $slot-1 } (§ 4, § 4a), então o céu entra quando a luz do canto apaga. o avanço da noite { $slot-2 } vai de 0 no anoitecer a 1 no amanhecer seguinte (½ é a meia-noite solar): { $slot-3 }, dando a volta depois da meia-noite. de dia nada da noite é calculado ou desenhado.
+site.daygroundspec.whenstarvisibilityissnight1 = **quando.** a visibilidade das estrelas é { $slot-1 } (§ 4, § 4a), então o céu aparece quando a luz do canto apaga. o avanço da noite { $slot-2 } vai de 0 no anoitecer a 1 no amanhecer seguinte (½ é a meia-noite solar): { $slot-3 }, dando a volta depois da meia-noite. de dia nada da noite é calculado ou desenhado.
 
-site.daygroundspec.whereaplatformputsalabelstraight = **onde uma plataforma põe um rótulo direto no céu mesmo assim** (um cabeçalho de seção de lista, um vão vazio, um rótulo que um tamanho grande de texto empurra para fora do cartão), ele toma a cor primária de rótulo da plataforma na força cheia, nunca uma secundária ou esmaecida, e é medido no fundo mais fundo das duas aparências, contraste aumentado incluso. preto no modo claro mede 5,43:1 em { $slot-1 }.
+site.daygroundspec.whereaplatformputsalabelstraight = **onde uma plataforma põe um rótulo direto no céu mesmo assim** (um cabeçalho de seção de lista, um vão vazio, um rótulo que um tamanho grande de texto empurra para fora do cartão), ele usa a cor primária de rótulo da plataforma na força cheia, nunca uma secundária ou esmaecida, e é medido no fundo mais fundo das duas aparências, contraste aumentado incluso. preto no modo claro mede 5,43:1 em { $slot-1 }.
 
 site.daygroundspec.whereasurfacedrawsthedarkrow = onde uma superfície desenha a linha escura, o conteúdo dela tem um tratamento escuro.
 
 site.daygroundspec.whyatduskanddawnthecentre = **por que φ²:** no anoitecer e no amanhecer o centro fica exatamente um R além do canto, então com raio φ²R o canto cai em { $slot-1 } do raio, na própria parada de 38% do gradiente, e carrega 0,45 a.
 
-site.daygroundspec.widgetscardssheetsandbarskeeptheir = **widgets, cartões, sheets e barras** mantêm o próprio preenchimento, o material da plataforma ou o papel da superfície.
+site.daygroundspec.widgetscardssheetsandbarskeeptheir = **widgets, cartões, folhas e barras** mantêm o próprio preenchimento, o material da plataforma ou o papel da superfície.
 
 site.daygroundspec.withnopositioninhandthetimes = sem uma posição em mãos, os horários vêm do ponto { $slot-1 } do fuso do sistema, não de um padrão fixo.
 
@@ -1042,7 +1042,7 @@ site.daygroundtables.framewhsidelogora = | quadro | W × H | lado | logo Ø | R 
 
 site.daygroundtables.solarmidnight = nascer do sol { $rise }, pôr do sol { $set }, meia-noite solar { $midnight }
 
-site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }o { $slot-2 } vai perguntar se o app de onde você abriu o arquivo pode instalar apps.{ $slot-3 } abra o arquivo baixado e aparece isto:{ $slot-4 }{ $slot-5 }{ $slot-6 }Permission required{ $slot-7 }For your security, your phone currently isn't allowed to install unknown apps from this source. You can change this in Settings.{ $slot-8 }{ $slot-9 }o diálogo nomeia de onde você abriu o arquivo, e por isso vale entender esta permissão: ela é concedida a { $slot-10 }um app de cada vez{ $slot-11 }. baixado no celular, esse app é o seu navegador. copiado de um computador, é o gerenciador de arquivos, e a tela diz isso. toque em { $slot-12 }settings{ $slot-13 }, depois ligue { $slot-14 }allow permission{ $slot-15 } na tela { $slot-16 }install unknown apps{ $slot-17 }, volte e abra o arquivo de novo. permitir um app permite esse app e nada mais, e você pode desligar de novo depois.
+site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }o { $slot-2 } vai perguntar se o app de onde você abriu o arquivo pode instalar apps.{ $slot-3 } abra o arquivo baixado e aparece isto:{ $slot-4 }{ $slot-5 }{ $slot-6 }Permission required{ $slot-7 }For your security, your phone currently isn't allowed to install unknown apps from this source. You can change this in Settings.{ $slot-8 }{ $slot-9 }o diálogo indica de onde você abriu o arquivo, e por isso vale entender esta permissão: ela é concedida a { $slot-10 }um app de cada vez{ $slot-11 }. baixado no celular, esse app é o seu navegador. copiado de um computador, é o gerenciador de arquivos, e a tela diz isso. toque em { $slot-12 }settings{ $slot-13 }, depois ligue { $slot-14 }allow permission{ $slot-15 } na tela { $slot-16 }install unknown apps{ $slot-17 }, volte e abra o arquivo de novo. permitir um app permite esse app e nada mais, e você pode desligar de novo depois.
 
 site.downloadandroid.apermissiononlythisappcanholdapp = uma permissão que só este app pode ter{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
@@ -1078,7 +1078,7 @@ site.downloadandroid.microphonerecordaudio = microfone{ $slot-1 }RECORD_AUDIO{ $
 
 site.downloadandroid.notificationspostnotifications = notificações{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = num mac, { $slot-1 }. qualquer um dos dois imprime { $slot-2 } e sai com zero, ou diz com clareza que não bateu e sai com um valor diferente de zero. no { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } no { $slot-8 } imprime o digest em hex maiúsculo e deixa a comparação com você, contra o valor abaixo.
+site.downloadandroid.onamacshasuma256c = num mac, { $slot-1 }. qualquer um dos dois imprime { $slot-2 } e sai com zero, ou diz com clareza que não bateu e sai com um valor diferente de zero. no { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } no { $slot-8 } imprime o digest em hex maiúsculo e deixa com você a comparação com o valor abaixo.
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = trabalho em andamento{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -1088,7 +1088,7 @@ site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = enviar uma importaç
 
 site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }depois o instalador pergunta mais uma vez.{ $slot-2 }{ $slot-3 }{ $slot-4 }{ $slot-5 }Install this app?{ $slot-6 }{ $slot-7 }{ $slot-8 }{ $slot-9 }uma versão nova traz mais uma tela depois desta, e essa é a seção seguinte. depois ele instala, e o próprio app não pede nada até você ligar alguma coisa.
 
-site.downloadandroid.thesolstoneappforwearosneeds = o app { $slot-1 } para { $slot-2 } precisa do app { $slot-3 } no seu celular { $slot-4 }. pegue os dois na { $slot-5 } ou baixe os dois direto da gente. uma cópia da Play e uma cópia direta não têm conexão uma com a outra. o celular precisa dos serviços do { $slot-5 } para conectar ao relógio. se você já tem o app do celular, confira se há uma atualização antes de configurar o relógio.
+site.downloadandroid.thesolstoneappforwearosneeds = o app { $slot-1 } para { $slot-2 } precisa do app { $slot-3 } no seu celular { $slot-4 }. pegue os dois na { $slot-5 } ou baixe os dois direto da gente. uma cópia da Play e uma cópia direta não conseguem se conectar entre si. o celular precisa dos serviços do { $slot-5 } para conectar ao relógio. se você já tem o app do celular, confira se há uma atualização antes de configurar o relógio.
 
 site.downloadandroid.turnwirelessdebuggingandadbdebuggingback = desligue a depuração sem fio e a depuração adb quando a instalação terminar.
 
@@ -1096,7 +1096,7 @@ site.downloadandroid.watchreleasenotes = notas de versão do relógio →
 
 site.downloadandroid.wearoswatch = relógio { $slot-1 }
 
-site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }o navegador vai avisar sobre o arquivo.{ $slot-2 } o { $slot-3 } diz:{ $slot-4 }{ $slot-5 }{ $slot-6 }File might be harmful{ $slot-7 }Do you want to download "{ $slot-8 }"{ $slot-9 } from updates.{ $slot-10 } anyway?{ $slot-11 }{ $slot-12 }é o que um navegador diz sobre qualquer arquivo de app que não veio de uma loja. confira se o endereço que ele nomeia é { $slot-13 }, e então escolha baixar mesmo assim.
+site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }o navegador vai avisar sobre o arquivo.{ $slot-2 } o { $slot-3 } diz:{ $slot-4 }{ $slot-5 }{ $slot-6 }File might be harmful{ $slot-7 }Do you want to download "{ $slot-8 }"{ $slot-9 } from updates.{ $slot-10 } anyway?{ $slot-11 }{ $slot-12 }é o que um navegador diz sobre qualquer arquivo de app que não veio de uma loja. confira se o endereço que ele indica é { $slot-13 }, e então escolha baixar mesmo assim.
 
 site.downloadjournalwindows.downloadforarm64 = baixar para arm64
 
@@ -1108,13 +1108,13 @@ site.featuresdevices.afolderonlyyouraccountcanopen = uma pasta que só a sua con
 
 site.featuresdevices.androidkeystore = keystore do { $slot-1 }
 
-site.featuresdevices.apairinglinkonepressonthe = um link de pareamento, um toque no mesmo computador, ou a linha de comando.
+site.featuresdevices.apairinglinkonepressonthe = um link de pareamento, um clique no mesmo computador, ou a linha de comando.
 
-site.featuresdevices.apairinglinkoronepressfor = um link de pareamento, ou um toque para um diário no mesmo mac.
+site.featuresdevices.apairinglinkoronepressfor = um link de pareamento, ou um clique para um diário no mesmo mac.
 
-site.featuresdevices.apairinglinkoronepresson = um link de pareamento, ou um toque no mesmo PC.
+site.featuresdevices.apairinglinkoronepresson = um link de pareamento, ou um clique no mesmo PC.
 
-site.featuresdevices.apauseisonegestureawaywherever = uma pausa está a um gesto, onde o sistema põe os seus controles.
+site.featuresdevices.apauseisonegestureawaywherever = uma pausa está a um gesto de distância, onde quer que o sistema coloque os seus controles.
 
 site.featuresdevices.appstore = { $slot-1 }
 
@@ -1128,7 +1128,7 @@ site.featuresdevices.builtintothesolstoneappturnon = incluso no app { $slot-1 }.
 
 site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = incluso no app { $slot-1 }. ative o terminal, ou execute { $slot-2 }.
 
-site.featuresdevices.checkeddailyandinstalledatthenext = conferido todo dia e instalado na próxima abertura, só com a assinatura de { $slot-1 } no pacote inteiro.
+site.featuresdevices.checkeddailyandinstalledatthenext = busca diária de atualizações e instalação na próxima abertura, só com a assinatura de { $slot-1 } no pacote inteiro.
 
 site.featuresdevices.chooseatopic = escolher um tópico
 
@@ -1156,7 +1156,7 @@ site.featuresdevices.encryptedpaddedtoonesizeandopened = criptografado, preenchi
 
 site.featuresdevices.encryptedthroughyourphonespushservice = criptografado, pelo serviço de push do seu celular
 
-site.featuresdevices.everyappshowsyourjournalsmark = cada app mostra a marca do diário, e nada vai para o seu diário até você dizer que é seu.
+site.featuresdevices.everyappshowsyourjournalsmark = cada app mostra a marca do seu diário, e nada vai para o seu diário até você dizer que é seu.
 
 site.featuresdevices.everydisplay = todas as telas
 
@@ -1170,17 +1170,17 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }recursos{ $slot-2 } / os s
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } pelo título; { $slot-2 }, { $slot-3 }, Edge e Brave com Acessibilidade
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = janelas privadas do { $slot-1 } pelo título. as do { $slot-2 }, do { $slot-3 }, do Edge e do Brave, depois que você permite a Acessibilidade.
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = janelas privadas do { $slot-1 } pelo título. as do { $slot-2 }, do { $slot-3 }, do Edge e do Brave, depois que você permitir a Acessibilidade.
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = pela Central de Controle, um widget, a Atividade ao Vivo ou a Siri.
 
-site.featuresdevices.fromthemenubarorashortcut = da barra de menus ou de um atalho, por um tempo marcado ou até você retomar. permanece depois de reiniciar.
+site.featuresdevices.fromthemenubarorashortcut = pela barra de menus ou por um atalho, por um tempo definido ou até você retomar. permanece depois de reiniciar.
 
 site.featuresdevices.fromthenotificationorawidget = pela notificação ou por um widget.
 
-site.featuresdevices.fromthetrayorahotkeyit = da área de notificação ou de um atalho de teclado. permanece depois de reiniciar.
+site.featuresdevices.fromthetrayorahotkeyit = pela área de notificação ou por um atalho de teclado. permanece depois de reiniciar.
 
-site.featuresdevices.fromthetraythecommandlineor = da bandeja, da linha de comando ou do D-Bus. permanece depois de reiniciar.
+site.featuresdevices.fromthetraythecommandlineor = pela bandeja, pela linha de comando ou pelo D-Bus. permanece depois de reiniciar.
 
 site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 }, ou um APK assinado de { $slot-2 }.
 
