@@ -144,7 +144,10 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
     if (earlier.bought) return success;
     checkout = await createCheckoutOnce(env, {
       // Without the start-now records there is nothing to count, and each attempt stands alone.
-      keyParts: startNow.requestedAt == null ? null : [accountId, service, earlier.count, Math.floor(nowMs / IDEMPOTENCY_BUCKET_MS)],
+      // The plan and the return address are part of the key: Stripe refuses one it has seen with
+      // anything else in the request changed.
+      keyParts: startNow.requestedAt == null ? null
+        : [accountId, service, priceId, success, earlier.count, Math.floor(nowMs / IDEMPOTENCY_BUCKET_MS)],
       session: {
         accountId,
         priceId,
@@ -169,7 +172,8 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
         requestedAt: startNow.requestedAt,
       });
     }
-  } catch {
+  } catch (error) {
+    logCheckoutFailure('start', error);
     return back('error');
   }
   return checkout.url;
@@ -206,19 +210,30 @@ async function subscriptionLives(env, session) {
 
 // Two submits at once share one idempotency key, so Stripe opens one session and gives it to both.
 // While the first is still running Stripe answers the second with 409: ask again with the same
-// key. Stripe replays a server error for the same key, so that one moves to a new key, once;
-// opening a session charges nothing.
+// key. Stripe also keeps a server error and replays it for the same key, so after one the second
+// try takes a key nothing has used. Opening a session charges nothing.
 async function createCheckoutOnce(env, { keyParts, session }) {
-  for (let attempt = 0; ; attempt++) {
-    const idempotencyKey = keyParts
-      ? await hashWithPepper(['checkout-session-v1', ...keyParts, attempt].join('\n'), env)
-      : crypto.randomUUID();
-    try {
-      return await createWhenFree(env, { ...session, idempotencyKey });
-    } catch (error) {
-      if (!(error?.status >= 500) || attempt > 0) throw error;
-    }
+  const sharedKey = keyParts
+    ? await hashWithPepper(['checkout-session-v1', ...keyParts].join('\n'), env)
+    : crypto.randomUUID();
+  try {
+    return await createWhenFree(env, { ...session, idempotencyKey: sharedKey });
+  } catch (error) {
+    if (!(error?.status >= 500)) throw error;
+    logCheckoutFailure('create_retried', error);
+    return createWhenFree(env, { ...session, idempotencyKey: crypto.randomUUID() });
   }
+}
+
+// What went wrong and where, never whose: no ids, no payload.
+export function logCheckoutFailure(step, error) {
+  console.error(JSON.stringify({
+    event: 'service_checkout_failed',
+    step,
+    error: error?.name || 'unknown',
+    status: error?.status ?? null,
+    code: error?.code ?? null,
+  }));
 }
 
 async function createWhenFree(env, session) {
@@ -273,7 +288,8 @@ async function paidAtStripe(env, { tag, accountId, nowMs }) {
   try {
     const session = await getCheckoutSession(env, newest.checkout_session_ref);
     return session.status === 'complete' && await subscriptionLives(env, session);
-  } catch {
+  } catch (error) {
+    logCheckoutFailure('read_after_payment', error);
     return false;
   }
 }

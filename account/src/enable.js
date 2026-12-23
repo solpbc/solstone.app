@@ -940,9 +940,9 @@ export async function handleHandoffSpb(req, env) {
       if (elapsed >= HANDOFF_POLL_BUDGET_MS) break;
       await sleep(Math.min(HANDOFF_POLL_MS, HANDOFF_POLL_BUDGET_MS - elapsed));
     }
-  } catch {
+  } catch (error) {
     // The journal gives up on any answer but "nothing yet", so a read that failed says just that.
-    console.warn('spb_handoff_poll_failed');
+    console.warn(JSON.stringify({ event: 'spb_handoff_poll_failed', error: error?.name || 'unknown', code: error?.code ?? null }));
   }
   return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
 }
@@ -1254,18 +1254,22 @@ async function repeatedSppTurnOn(env, { existing, handoffHash, accountId, instan
   return sppError(409);
 }
 
-// Binds the journal to the sign-in and makes its credential. 'journal_limit' when a paid
-// subscription already covers another journal (capped), null when another active sign-in already
-// holds this journal: either way nothing is bound or issued.
 // Paying for a turn-on that is still waiting: on to Stripe, unless it has been paid for since.
 async function paySppWait(env, { accountId, instance, nowMs, form, askAgain }) {
   const standing = await sppTurnOnStanding(env, { accountId, instance, nowMs });
   if (standing === 'journal_limit') return noStoreHtml(renderEnableSppJournalLimit());
   if (standing !== 'not_entitled') return noStoreHtml(renderEnableSppDone());
+  // What the first submit checked can have changed since: nobody pays for a journal this sign-in
+  // could no longer turn on.
+  if (await journalHeldElsewhere(env.DB, 'spp', { accountId, instanceId: instance })) return sppError(409);
+  if (!await canPayOnTurnOn(env, { tag: 'spp', accountId, instance })) return noStoreHtml(renderEnableSppNeedsSubscription());
   const problem = paymentFormProblem(env, 'spp', form);
   return problem ? askAgain({ payable: true, problem }) : goToPayment(env, { tag: 'spp', accountId, form, nowMs });
 }
 
+// Binds the journal to the sign-in and makes its credential. 'journal_limit' when a paid
+// subscription already covers another journal (capped), null when another active sign-in already
+// holds this journal: either way nothing is bound or issued.
 async function bindAndMintSpp(env, {
   accountId,
   instance,

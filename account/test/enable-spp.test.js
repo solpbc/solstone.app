@@ -92,7 +92,7 @@ describe('/enable/spp', () => {
     // Everything the box confirms is in view; the folds only explain it.
     const inView = body.replace(/<details class="fold">[\s\S]*?<\/details>/g, '');
     expect(inView).toContain('the text and images that go to a model sol pbc runs, and your audio recordings for transcription while the audio switch is on (on by default; you can turn it off).');
-    expect(inView).toContain("it covers a device whose audio you've turned off, from the day you turn that back on.");
+    expect(inView).toContain("if you've turned a device's audio off, its recordings go too from the day you turn it back on.");
     expect(inView).toContain('your journal checks the service on the other end before anything is sent, and only sends if that check passes.');
     expect(inView).toContain('name="data_ack" value="yes" required');
     expect(body.match(/<details class="fold">/g)).toHaveLength(3);

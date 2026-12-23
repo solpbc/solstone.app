@@ -19826,13 +19826,6 @@
       "locales": []
     },
     {
-      "id": "account.enable.howtherelayworks",
-      "source": "6cb817689c6529e8be4be5d79a076240a80fb2420814c79d55e70ae670809654",
-      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
-    },
-    {
       "id": "account.enable.ifthecheckfails",
       "source": "2302b1ec9d4785aa9d0ac4e72d5c3854f8a3e85b5ba78bac8c1392988c8d3484",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -22732,14 +22725,14 @@
     },
     {
       "id": "account.enable.thetextandimagesandyouraudiorecordings",
-      "source": "c77f7acbfe9269a91ee858bb62771950803a16e85597076dd6f5c86b17283dd5",
+      "source": "7a92579fdfb4e3380d2691937e894829a122c2a6d1e5e2a4f6711c5368d0f56f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
       "locales": []
     },
     {
       "id": "account.enable.throughthisconnectionyouragentcan",
-      "source": "ad3d7eaef92ab79429fba0ca578478a7543f0af89881c57dd5e09c4bbc7242f9",
+      "source": "95ef52ea229adc066d3d082cb5f8b5f0d506d091128f5ab9f6ce00190dc3510b",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
@@ -28882,16 +28875,16 @@
     },
     {
       "id": "account.pay.confirming",
-      "source": "3706a80a2a337af432d68f12797a7042531a84c1cc5178d13f0d6b02b2405f64",
+      "source": "af25e7b38f6c5547589a4660095f986c3db55db81f7e45d2353d2549b91eaaf0",
       "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
-      "protected": "acf82b750647f612c59411ef74cf1ecd40daea2a6ca7dedbbf938b37f7103b12",
+      "protected": "3b53c69191e645dd16c714d39bb3f20f0223d509bbd2573649cb83ed334a568f",
       "locales": []
     },
     {
       "id": "account.pay.confirmingsolstoneme",
-      "source": "5bb334363e450f69d64da0807a0d18cba9934bd259fa5bfbcbd52584c7824f5b",
+      "source": "c9d9757a329d5655f97eeea2628130e17233d6dd8befc4df3e0fc69704f5a194",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "acf82b750647f612c59411ef74cf1ecd40daea2a6ca7dedbbf938b37f7103b12",
+      "protected": "3b53c69191e645dd16c714d39bb3f20f0223d509bbd2573649cb83ed334a568f",
       "locales": []
     },
     {
@@ -57520,7 +57513,7 @@
     },
     {
       "id": "account.services.youchoosewhatitmayseeyourwholejournaloronlythe",
-      "source": "3bad48ab4971f255aefd1582cdfa5e1cb95eed708a4e68a514331a2d16123ea2",
+      "source": "f6dfc2f5f8bd42e52088fdef85579fd96c5bd46d426416193bf7e5453c538883",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

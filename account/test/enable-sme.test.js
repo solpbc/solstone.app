@@ -105,7 +105,7 @@ describe('/enable/solstone-me', () => {
     expect(inView).toContain('you choose what it may see: your whole journal, or only the facets you choose.');
     expect(inView).toContain('sol pbc sees that there was an encrypted connection.');
     expect(body.match(/<details class="fold">/g)).toHaveLength(3);
-    expect(body).toContain("through this connection, your agent can search and read your journal and keep notes of its own there. it can't add, change, or delete anything else.");
+    expect(body).toContain("through this connection, your agent can search and read your journal and keep notes of its own or leave suggestions that wait for you to accept them. it can't change or delete anything else.");
     expect(body).toContain("an agent's requests travel encrypted to your journal and are opened only there.");
     expect(body).toContain("sol pbc runs the relay in between and can't read what passes through it. sol pbc does see the network addresses your journal and the agent reached it from, that they met, when, and how much passed.");
     expect(body).toContain('the rest is in the <a href="https://solpbc.org/privacy#solstone-me">privacy policy</a>.');

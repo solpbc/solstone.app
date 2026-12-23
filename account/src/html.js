@@ -31,7 +31,7 @@ import { landingJs } from './inline/passkey-landing.js';
 import { supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
 import { SPP_SERVICE_PATH } from './spp-service.js';
-import { KEY_FACTS_PAGE_HEADING, KEY_FACTS_SHARED_LINES, keyFactsLines, keyFactsPlanLines } from './rules-words.js';
+import { KEY_FACTS_PAGE_HEADING, keyFactsLines, keyFactsPlanLines, keyFactsSharedLines } from './rules-words.js';
 import { formatLongDate, formatMomentUtc } from './withdrawal-rules.js';
 
 // The cancel function's path, as cancel-contract.js serves it.
@@ -381,15 +381,10 @@ function restorePolicyFooter(policyAnchor) {
 // name is the only variable. Restore's own three follow-on pages are its own
 // (rule 7) and stay with renderEnableSpbRestore* below.
 //
-// The done page can't see the journal. Allowing parks the answer here for the
-// journal to collect, and a journal that stopped waiting (it waits about fifteen
-// minutes, and a restart ends the wait) never collects it. So the page never
-// claims the service is on: it sends the owner back to the journal to check,
-// and says what to do when it isn't.
 // The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
-function turnOnPayment({ rows, service, planTerms = '', oneJournal = '', problem = '' }) {
+function turnOnPayment({ rows, service, planTerms = '', problem = '' }) {
   const several = rows.length > 1;
   const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
     : problem === 'plan' ? t('account.billing.chooseyearlyormonthlybilling') : '';
@@ -400,10 +395,10 @@ function turnOnPayment({ rows, service, planTerms = '', oneJournal = '', problem
   return `<div class="card pay" data-turn-on-payment>
     ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
     ${chooser}
-    ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}${oneJournal ? `<p class="disclosure">${esc(oneJournal)}</p>` : ''}
+    ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
     <section class="facts" data-key-info>
       <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
-      ${keyFactsBody(rows, service)}
+      ${keyFactsBody(rows, service, { onServicePage: false })}
     </section>
     ${startNowField()}
     <button class="btn primary block" name="action" value="pay" type="submit">${htmlText('account.pay.allowandgotopayment')}</button>
@@ -451,10 +446,15 @@ export function renderPaidReturn({ tag, state }) {
   <p class="under-btn">${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   ${stillOff ? `<p>${esc(stillOff)}</p>` : ''}
 </div>
-<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`,
+${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
   });
 }
 
+// The done page can't see the journal. Allowing parks the answer here for the
+// journal to collect, and a journal that stopped waiting (it waits about fifteen
+// minutes, and a restart ends the wait) never collects it. So the page never
+// claims the service is on: it sends the owner back to the journal to check,
+// and says what to do when it isn't.
 function enableDoneTemplate(service) {
   return layout({
     title: t('account.portal.youallowed', { service }),
@@ -772,7 +772,7 @@ ${payment ? `${turnOnPrice(SPP_PLANS)}${portalEnglishNotice()}` : ''}
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), oneJournal: sppOneJournal(), ...payment }) : ''}
+${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), ...payment }) : ''}
 </form>
 ${turnOnFooter({ paid: onSale, policyAnchor: 'confidential-processing' })}`,
   });
@@ -841,7 +841,7 @@ function smeCards(shared) {
   }) + turnOnCard(3, htmlText('account.enable.relaycantreadwhatpassesthrough'), [
     htmlText('account.services.solpbcseesanencryptedconnection'),
   ], {
-    label: htmlText('account.enable.howtherelayworks'),
+    label: htmlText('account.services.whatsolpbccansee'),
     body: [`${htmlText('account.enable.yourjournalgetsanaddressandwhatwesee')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.`],
   });
 }
@@ -3865,7 +3865,8 @@ function keyFactsList(lines) {
 }
 
 // Every plan's facts, then the lines no plan changes.
-function keyFactsBody(rows, service) {
+// "how to end it" names a button on the service page, so any other page says where that is.
+function keyFactsBody(rows, service, { onServicePage = true } = {}) {
   const planValues = (r) => ({
     service,
     price: formatPlanPrice(r),
@@ -3874,7 +3875,7 @@ function keyFactsBody(rows, service) {
   const interval = (r) => (r.plan === 'annual' ? 'year' : 'month');
   return rows.length === 1
     ? `<div data-key-info-plan="${escAttr(rows[0].plan)}">
-      ${keyFactsList(keyFactsLines({ interval: interval(rows[0]), values: planValues(rows[0]) }))}
+      ${keyFactsList(keyFactsLines({ interval: interval(rows[0]), values: planValues(rows[0]), onServicePage }))}
     </div>`
     : `${rows.map((r) => `<div data-key-info-plan="${escAttr(r.plan)}">
       <p><strong>${esc(planTitle(r))}</strong></p>
@@ -3882,7 +3883,7 @@ function keyFactsBody(rows, service) {
     </div>`).join('\n    ')}
     <hr>
     <div data-key-info-shared>
-      ${keyFactsList(KEY_FACTS_SHARED_LINES)}
+      ${keyFactsList(keyFactsSharedLines({ values: { service }, onServicePage }))}
     </div>`;
 }
 

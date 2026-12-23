@@ -58,10 +58,15 @@ function stripe({ onCreate = null, down = () => false } = {}) {
   const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
   const mock = installStripeFetchMock({
     default: async ({ method, url, init, body }) => {
-      if (down({ method, url })) return reply({ error: {} }, 500);
       const path = url.pathname;
+      const key = path === '/v1/checkout/sessions' ? init.headers['Idempotency-Key'] : null;
+      // A server error is kept with the key it answered, and replayed for it ever after.
+      if (down({ method, url })) {
+        if (key) keys.set(key, { failed: true });
+        return reply({ error: {} }, 500);
+      }
+      if (keys.get(key)?.failed) return reply({ error: {} }, 500);
       if (method === 'POST' && path === '/v1/checkout/sessions') {
-        const key = init.headers['Idempotency-Key'];
         const early = onCreate?.({ key, keys, body });
         if (early) return reply({ error: { code: 'x' } }, early);
         const known = keys.get(key);
@@ -158,6 +163,10 @@ async function returned(s, query = '?checkout=success') {
   return { state: html.match(/data-paid-return="([^"]+)"/)?.[1] ?? (html.includes('data-enable-state="journal-limit"') ? 'journal_limit' : ''), html };
 }
 
+const brokerAnswer = (s, token) => worker.fetch(new Request(`${ORIGIN}/backup/credentials`, {
+  method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` }, body: JSON.stringify({ scope: 'backup' }),
+}), s.env, createExecutionContext());
+
 const stripeId = (response) => new URL(response.headers.get('Location'), ORIGIN).pathname.slice(1);
 const handoff = (nonce, s) => hashServiceHandoffNonce(nonce, s.env).then((hash) => workerEnv.DB
   .prepare('SELECT * FROM service_handoffs WHERE handoff_hash = ?').bind(hash).first());
@@ -207,6 +216,10 @@ describe('one page to allow and pay', () => {
       expect((html.match(/type="checkbox"/g) || []).length).toBe(tag === 'spp' ? 2 : 1);
       expect(html).not.toMatch(/type="checkbox"[^>]*checked/);
       expect((html.match(/type="radio"/g) || []).length).toBe(tag === 'sme' ? 0 : 2);
+      // Cancelling is on the service page, not on this one.
+      const name = { sme: 'solstone.me', spp: 'confidential processing', spb: 'encrypted backup' }[tag];
+      expect(html).toContain(`<em>cancel contracts here</em>, on your ${name} page there or at services.solstone.app/billing`);
+      expect(html).not.toContain('on this page or at');
     });
 
     it.each(EACH)('%s: someone already covered sees no price, and pay never reaches Stripe', async (tag) => {
@@ -281,14 +294,20 @@ describe('one page to allow and pay', () => {
         expect((await (await askOnce(s, page.nonce)).json()).state).toBe('needs_subscription');
       }
       till.pay('cs_1');
-      expect((await returned(s)).state).toBe('confirming');
+      // The service page would still offer to sell it, so nothing on this page leads there yet.
+      const confirming = await returned(s);
+      expect(confirming.state).toBe('confirming');
+      expect(confirming.html).not.toContain(`href="${s.page}"`);
       await till.tellUs(s, 'cs_1');
-      expect((await returned(s)).state).toBe('paid');
+      const paid = await returned(s);
+      expect(paid.state).toBe('paid');
+      expect(paid.html).toContain(`href="${s.page}"`);
 
       if (tag !== 'sme') {
         const answer = await (await askOnce(s, page.nonce)).json();
         expect(answer.state ?? answer.status).toBe('approved');
         expect(answer.credential ?? answer.broker_token).toBeTruthy();
+        if (tag === 'spb') expect((await brokerAnswer(s, answer.broker_token)).status).toBe(200);
         expect(answer.waiting_for_payment).toBeUndefined();
         expect(answer.subscribe_url).toBeUndefined();
       }
@@ -396,9 +415,46 @@ describe('one page to allow and pay', () => {
       expect(await rowCount(s.table)).toBe(1);
       expect(await rowCount('service_handoffs')).toBe(0);
     });
+
+    it.each([
+      ['is being erased', (s) => workerEnv.DB.prepare(
+        "INSERT INTO spb_erasures (id, account_id, instance_id, binding_created_at, method, accepted_at, safe_after) VALUES ('e', ?, ?, 1, 'passkey', 1, 1)",
+      ).bind(s.accountId, s.home.instanceId)],
+      ['is held for a closed sign-in', (s) => workerEnv.DB.prepare(
+        "INSERT INTO spb_closure_backups (id, operation_id, instance_id, prefix, mailbox_hashes, available_until) VALUES ('h', 'closed', ?, 'users/closed/', '[]', ?)",
+      ).bind(s.home.instanceId, Date.now() + DAY * 1000)],
+    ])('backup: a journal whose copy %s is refused, and Stripe never opens', async (_, seed) => {
+      const s = await scene({ tag: 'spb' });
+      const { calls } = stripe();
+      const page = await open(s);
+      await seed(s).run();
+      expect((await pay(s, page)).status).toBe(409);
+      expect(calls).toHaveLength(0);
+      expect(await rowCount(s.table)).toBe(0);
+      expect(await rowCount('service_handoffs')).toBe(0);
+    });
   });
 
   describe('the same turn-on again', () => {
+    it.each([
+      ['another sign-in took the journal', 'other', 409],
+      ['this sign-in has another journal on', 'own', 200],
+    ])('confidential processing: since the first try %s, so paying is refused', async (_, holder, status) => {
+      const s = await scene({ tag: 'spp' });
+      const till = stripe();
+      const page = await open(s);
+      await pay(s, page);
+      const other = await seedAccount({ email: 'other@example.com', testEnv: s.env });
+      const [account, journal] = holder === 'other' ? [other.accountId, s.home.instanceId] : [s.accountId, OTHER_JOURNAL];
+      await workerEnv.DB.prepare("INSERT INTO spp_bindings (account_id, instance_id, created_at, last_seen_at, token_hash, consent_acked_at, consent_disclosure_version) VALUES (?, ?, 1, 1, 'h', 1, 'v@en-US')")
+        .bind(account, journal).run();
+      const asked = till.calls.length;
+      const again = await pay(s, page);
+      expect(again.status).toBe(status);
+      expect(await again.text()).not.toContain('data-turn-on-payment');
+      expect(till.calls).toHaveLength(asked);
+    });
+
     it.each(EACH)('%s: Back and pay again keeps one consent and one open payment, even with the proof run out', async (tag) => {
       const s = await scene({ tag });
       const till = stripe();
@@ -486,9 +542,13 @@ describe('one page to allow and pay', () => {
       let down = true;
       const till = stripe({ down: () => down });
       const page = await open(s);
+      const logged = vi.spyOn(console, 'error').mockImplementation(() => {});
       const failed = await pay(s, page);
       expect(failed.headers.get('Location')).toBe(`${s.page}?checkout=error`);
       expect(await rowCount('service_handoffs')).toBe(1);
+      expect(logged.mock.calls.map(([line]) => JSON.parse(line))).toEqual(['create_retried', 'start']
+        .map((step) => ({ event: 'service_checkout_failed', step, error: 'Error', status: 500, code: null })));
+      logged.mockRestore();
       down = false;
       expect(stripeId(await pay(s, page))).toBe('cs_1');
       // It can't say what became of the last one, so it opens nothing new.
@@ -499,8 +559,8 @@ describe('one page to allow and pay', () => {
 
     it('one failed create moves to a new key and goes through', async () => {
       const s = await scene({ tag: 'sme' });
-      const failed = new Set();
-      stripe({ onCreate: ({ key }) => (failed.size === 0 || failed.has(key) ? (failed.add(key), 500) : 0) });
+      let failures = 1;
+      stripe({ down: () => failures-- > 0 });
       expect(stripeId(await pay(s, await open(s)))).toBe('cs_1');
     });
 
@@ -637,7 +697,10 @@ describe('one page to allow and pay', () => {
       till.pay(open_);
       await till.tellUs(s, open_);
       expect(await lapsed()).toBeNull();
-      expect((await (await askOnce(s, last.nonce)).json()).status).toBe('approved');
+      // The same copy, where it always was.
+      expect(await (await askOnce(s, last.nonce)).json()).toMatchObject({
+        status: 'approved', prefix: `users/${s.accountId}/${s.home.instanceId}/`,
+      });
     });
   });
 });

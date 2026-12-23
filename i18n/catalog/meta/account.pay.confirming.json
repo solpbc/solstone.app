@@ -14,13 +14,18 @@
     }
   ],
   "format_intent": "text",
-  "max_length": 657,
-  "source_revision": "3706a80a2a337af432d68f12797a7042531a84c1cc5178d13f0d6b02b2405f64",
+  "max_length": 669,
+  "source_revision": "af25e7b38f6c5547589a4660095f986c3db55db81f7e45d2353d2549b91eaaf0",
   "risk": "payment",
   "auto_merge": false,
   "protected_slots": [
     {
       "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    },
+    {
+      "name": "slot-2",
       "kind": "mark-word",
       "value": "Stripe"
     }

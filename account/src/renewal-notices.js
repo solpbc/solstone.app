@@ -198,7 +198,7 @@ function rulesAckTemplate({ service, interval, unitAmount, withdrawal }) {
   const serviceName = SERVICE_HUMAN_NAMES[service];
   const facts = keyFactsLines({
     interval,
-    email: true,
+    onServicePage: false,
     values: { service: serviceName, price: formatPrice(unitAmount), monthly_equivalent: formatPrice(Math.round(unitAmount / 12)) },
   });
   if (!facts) return null;

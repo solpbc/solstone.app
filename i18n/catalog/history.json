@@ -5052,18 +5052,6 @@
       "selector": null
     },
     {
-      "id": "account.enable.howtherelayworks",
-      "resource": "m6163636f756e742e656e61626c652e686f7774686572656c6179776f726b73",
-      "namespace": "account.enable",
-      "owner": "account",
-      "tombstone": false,
-      "replacement": null,
-      "format_intent": "text",
-      "arguments": [],
-      "protected_slots": [],
-      "selector": null
-    },
-    {
       "id": "account.enable.ifthecheckfails",
       "resource": "m6163636f756e742e656e61626c652e6966746865636865636b6661696c73",
       "namespace": "account.enable",
@@ -7211,6 +7199,11 @@
         {
           "name": "slot-1",
           "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
           "value": "Stripe"
         }
       ],
@@ -7228,6 +7221,11 @@
       "protected_slots": [
         {
           "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-2",
           "kind": "mark-word",
           "value": "Stripe"
         }

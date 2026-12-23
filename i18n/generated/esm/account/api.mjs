@@ -2082,12 +2082,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.enable.howtherelayworks": {
-    resourceKey: "m6163636f756e742e656e61626c652e686f7774686572656c6179776f726b73",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.enable.ifthecheckfails": {
     resourceKey: "m6163636f756e742e656e61626c652e6966746865636865636b6661696c73",
     formatIntent: "text",

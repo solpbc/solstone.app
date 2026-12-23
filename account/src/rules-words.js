@@ -51,17 +51,18 @@ function resolvePlan(line, interval, values) {
   return resolved == null ? null : fill(resolved, { ...values, interval });
 }
 
-// The six key facts of one plan, in order, as markdown. `email` reads them from the written
-// confirmation, where the service page is "your {{service}} page there". null if a value is
-// missing.
-export function keyFactsLines({ interval, values, email = false }) {
+// "cancel contracts here" is on the service page. Everywhere else, the turn-on page and the written
+// confirmation, the line says "on your {{service}} page there".
+const howToEnd = (onServicePage) => (onServicePage ? KEY_FACTS_END : KEY_FACTS_END.replace(ON_THIS_PAGE, ON_YOUR_SERVICE_PAGE));
+
+// The six key facts of one plan, in order, as markdown. null if a value is missing.
+export function keyFactsLines({ interval, values, onServicePage = true }) {
   if (interval !== 'year' && interval !== 'month') return null;
-  const end = email ? KEY_FACTS_END.replace(ON_THIS_PAGE, ON_YOUR_SERVICE_PAGE) : KEY_FACTS_END;
   const lines = [
     KEY_FACTS_CONTINUES,
     KEY_FACTS_PAY,
     KEY_FACTS_LEAST,
-    end,
+    howToEnd(onServicePage),
     KEY_FACTS_REMINDERS,
     `${KEY_FACTS_CHANGE_MIND} ${KEY_FACTS_TERMS}`,
   ].map((line) => resolvePlan(line, interval, values));
@@ -77,4 +78,6 @@ export function keyFactsPlanLines({ interval, values }) {
   return lines.includes(null) ? null : lines;
 }
 
-export const KEY_FACTS_SHARED_LINES = Object.freeze([KEY_FACTS_END, KEY_FACTS_TERMS]);
+export function keyFactsSharedLines({ values, onServicePage = true }) {
+  return [howToEnd(onServicePage), KEY_FACTS_TERMS].map((line) => fill(line, values));
+}
