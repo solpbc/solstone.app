@@ -698,7 +698,7 @@ site.features.claudesnotesfromthedemoyear = as notas do { $slot-1 } no ano de de
 
 site.features.confidentialprocessingthatchecksbeforeitsends = processamento confidencial que confere antes de enviar{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 }, uma conta pessoal Outlook.com, Hotmail, Live ou MSN, ou outra caixa IMAP, e o e-mail que você escreveu entra ao lado da mensagem que cada resposta respondeu. seu diário lê a sua caixa somente para leitura, com sol pbc fora do acesso e da sincronização, e nada entra até você escolher quais e-mails. e-mail que você exclui da sua caixa também sai do seu diário.
+site.features.connectgmailoranotherimapmailbox = conecte o { $slot-1 }, uma conta pessoal Outlook.com, Hotmail, Live ou MSN, ou outra caixa IMAP, e os e-mails que você escreveu entram, cada resposta ao lado da mensagem que você respondeu. seu diário lê a sua caixa em modo somente leitura, com sol pbc fora do acesso e da sincronização, e nada entra até você escolher quais e-mails. e-mails que você exclui da sua caixa também saem do seu diário.
 
 site.features.connectgranolawithyourownpersonalapi = conecte o { $slot-1 } com a sua própria chave de API pessoal, que vem com o { $slot-2 } Business e o Enterprise. as suas reuniões entram com as transcrições, os resumos e as notas privadas, e reuniões novas e editadas chegam em até uma hora. o seu diário usa a chave só para ler as suas reuniões no { $slot-3 }.
 
@@ -2398,6 +2398,6 @@ site.features.codingsessionsbody = o que você digitou no Claude Code ou no Code
 
 site.features.codingsessionshead = suas sessões do Claude Code e do Codex
 
-site.features.lunchmoneybody = conecte o Lunch Money com o seu próprio token de API e escolha quais contas entram. todo o seu histórico chega do mais recente para o mais antigo, cada lançamento cai no próprio dia, e os novos e os editados vêm em seguida. seu diário nunca altera nada no Lunch Money e não mostra totais, orçamentos nem tendências. os resumos deixam os valores de fora, e um agente só vê valores se você permitir isso.
+site.features.lunchmoneybody = conecte o Lunch Money com o seu próprio token de API e escolha quais contas entram. todo o seu histórico chega do mais recente para o mais antigo, cada lançamento fica na própria data, e os novos e os editados vêm em seguida. seu diário nunca altera nada no Lunch Money e não mostra totais, orçamentos nem tendências. os resumos deixam os valores de fora, e um agente só vê valores se você permitir isso.
 
 site.features.lunchmoneyhead = seus lançamentos do Lunch Money

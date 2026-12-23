@@ -588,7 +588,7 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = se o seu diário parou d
 
 account.enable.iunderstandwhatthissendsandthat = entendo o que isto envia, e que o meu diário verifica o serviço antes de enviar.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, desvincule o diário que ela cobre agora na sua página de processamento confidencial e depois ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e assine o segundo diário por lá.
+account.enable.moveyoursubscriptionthisjournalreleaseother = para passar a sua assinatura para outro diário, desvincule o diário que ela cobre agora na sua página de processamento confidencial e depois ative de novo a partir do diário que você quer. para usar os dois, use outro acesso e faça por lá a assinatura para o segundo diário.
 
 account.enable.nothingisselectedyet = nada foi selecionado ainda.
 
@@ -2580,7 +2580,7 @@ account.pay.youcanchangethisonce = você pode alterar isso uma vez.
 
 account.pay.yougivestripeyouremail = { $slot-1 } passa para { $slot-2 } o e-mail que você digitar ao pagar. a sua compra vai para o acesso desse e-mail, ou para um acesso novo se ainda não existir um. nenhum conteúdo do diário vem com a solicitação, só o que a identifica.
 
-account.pay.yourallowingitiskept = a sua permissão fica registrada e guardada junto com esse acesso depois que você pagar.
+account.pay.yourallowingitiskept = a sua permissão fica registrada e, depois que você pagar, é guardada junto com esse acesso.
 
 account.pay.yourallowingitisrecorded = a sua permissão fica registrada.
 

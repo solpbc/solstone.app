@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = 演示年里 { $slot-1 } 的笔记�
 
 site.features.confidentialprocessingthatchecksbeforeitsends = 发送之前会先检查的 confidential processing{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = 连接 { $slot-1 }、个人 Outlook.com、Hotmail、Live 或 MSN 账户，或其他 IMAP 邮箱后，你写过的电子邮件会连同每封回复所回答的那封邮件一起收进。你的 journal 以只读方式读取你的邮箱，sol pbc 不参与登录和同步，而且在你选定要收进哪些邮件之前，不会收进任何内容。你在邮箱里删除的邮件也会从你的 journal 中移除。
+site.features.connectgmailoranotherimapmailbox = 连接 { $slot-1 }、个人 Outlook.com、Hotmail、Live 或 MSN 账户，或其他 IMAP 邮箱后，你写过的电子邮件会连同每封回复所回答的那封邮件一起收进来。你的 journal 以只读方式读取你的邮箱，sol pbc 不参与登录和同步，而且在你选定要收进哪些邮件之前，不会收进任何内容。你在邮箱里删除的邮件也会从你的 journal 中移除。
 
 site.features.connectgranolawithyourownpersonalapi = 用你自己的个人 API 密钥连接 { $slot-1 }，这把密钥随 { $slot-2 } Business 和 Enterprise 提供。你的会议会连同转写、摘要和私人笔记一起进来，新的和改过的会议会在一小时内跟上。你的 journal 只用这把密钥去读你在 { $slot-3 } 的会议。
 

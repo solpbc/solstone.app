@@ -1680,7 +1680,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = เอเจนต์�
 
 site.features.agentscansuggestandyoudecide = เอเจนต์เสนอได้ คุณเป็นคนตัดสินใจ{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = ระบบหา journal บนคอมพิวเตอร์เครื่องเดียวกันและพร้อมให้{ $slot-1 }เชื่อมต่อ{ $slot-2 }ได้ด้วยปุ่มเดียว โดยไม่ต้องใช้ลิงก์จับคู่ ก่อนจับคู่ คุณตรวจสอบได้ว่าเครื่องหมายที่แอปแสดงตรงกับเครื่องหมายในหน้าเครือข่ายของ journal
+site.features.ajournalonthesamecomputeris = ระบบจะพบ journal บนคอมพิวเตอร์เครื่องเดียวกันและพร้อมให้{ $slot-1 }เชื่อมต่อ{ $slot-2 }ได้ด้วยปุ่มเดียว โดยไม่ต้องใช้ลิงก์จับคู่ ก่อนจับคู่ คุณจะตรวจสอบว่าเครื่องหมายที่แอปแสดงตรงกับเครื่องหมายในหน้าเครือข่ายของ journal
 
 site.features.all = ทั้งหมด
 

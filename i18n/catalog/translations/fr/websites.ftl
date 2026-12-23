@@ -1790,7 +1790,7 @@ site.features.claudesnotesfromthedemoyear = les notes de { $slot-1 } sur l’ann
 
 site.features.confidentialprocessingthatchecksbeforeitsends = traitement confidentiel, avec vérification avant l’envoi{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 }, un compte personnel Outlook.com, Hotmail, Live ou MSN, ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel chaque réponse correspond. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
+site.features.connectgmailoranotherimapmailbox = connecte { $slot-1 }, un compte personnel Outlook.com, Hotmail, Live ou MSN, ou une autre boîte aux lettres IMAP, et l’e-mail que tu as écrit arrive à côté du message auquel tu répondais. ton journal lit ta boîte en lecture seule, avec sol pbc en dehors de la connexion et de la synchronisation, et rien n’arrive tant que tu n’as pas choisi quels e-mails faire entrer. les e-mails que tu supprimes de ta boîte quittent aussi ton journal.
 
 site.features.connectgranolawithyourownpersonalapi = connecte { $slot-1 } avec ta propre clé d’API personnelle, incluse dans { $slot-2 } Business et Enterprise. tes réunions arrivent avec leurs transcriptions, résumés et notes privées. les réunions nouvelles ou modifiées suivent dans l’heure. ton journal utilise la clé uniquement pour lire tes réunions sur { $slot-3 }.
 
