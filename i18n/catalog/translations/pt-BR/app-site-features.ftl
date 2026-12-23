@@ -580,15 +580,15 @@ site.features.afteracorrectionthesummaryrewrittenand = depois de uma correção:
 
 site.features.afteryourandroidphonerestartsthesolstone = depois que o seu celular { $slot-1 } reinicia, o app { $slot-2 } espera você tocar no aviso. backups do celular e mudanças para um celular novo não levam o que ainda não chegou ao seu diário.
 
-site.features.agentrecordalt = a página de atividade dos agentes do diário, com contagens de pedidos armazenados e atendidos e uma lista de pedidos do { $slot-1 }
+site.features.agentrecordalt = a página de atividade dos agentes do diário, com contagens de solicitações armazenadas e atendidas e uma lista de solicitações do { $slot-1 }
 
-site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada pedido terminou, sem copiar o conteúdo que foi entregue.
+site.features.agentrecordbody = o seu diário registra o que cada agente conectado pediu e como cada solicitação terminou, sem copiar o conteúdo que foi entregue.
 
-site.features.agentrecordcap = cada pedido de um agente conectado fica registrado, com o modo como terminou.
+site.features.agentrecordcap = cada solicitação de um agente conectado fica registrada, com o modo como terminou.
 
-site.features.agentrecordhead = um registro de cada pedido de agente
+site.features.agentrecordhead = um registro de cada solicitação de agente
 
-site.features.agentrecordpeek = veja num diário: o registro de atividade dos agentes, com os pedidos e como cada um terminou
+site.features.agentrecordpeek = veja num diário: o registro de atividade dos agentes, com as solicitações e como cada uma terminou
 
 site.features.agents = agentes
 
@@ -640,11 +640,11 @@ site.features.apictureinthejournalwithits = uma foto no diário, com a legenda
 
 site.features.applehealthouraandstravashownas = app Saúde, Oura, { $slot-1 } e Garmin, mostrados como chegaram, sem médias nem comparações.
 
-site.features.appsoutalt = configurações de privacidade no app { $slot-1 } para { $slot-2 }, com a opção de janela privada para o Edge e o Firefox configurados em inglês, apps gerenciadores de senhas excluídos por padrão, e palavras-chave de título
+site.features.appsoutalt = configurações de privacidade no app { $slot-1 } para { $slot-2 }, com a opção de janela privada para o Edge e o Firefox configurados em inglês, apps gerenciadores de senhas deixados de fora por padrão, e palavras-chave de título
 
-site.features.appsoutcap = gerenciadores de senhas conhecidos começam excluídos; acrescente qualquer app em execução ou uma palavra-chave de título de janela.
+site.features.appsoutcap = gerenciadores de senhas conhecidos começam de fora; acrescente qualquer app em execução ou uma palavra-chave de título de janela.
 
-site.features.appsoutpeek = veja no app: configurações de apps excluídos no app { $slot-1 } para { $slot-2 }
+site.features.appsoutpeek = veja no app: configurações dos apps que ficam de fora no app { $slot-1 } para { $slot-2 }
 
 site.features.arecordingstaysonyourwristuntil = comece uma sessão no apple watch, no relógio android ou no relógio Garmin, e o que é dito entra no seu diário pelo celular. cada app de relógio é feito para ser leve, fazendo o mínimo que pode. uma gravação fica no pulso até { $slot-1 }o seu celular confirmar que a tem{ $slot-2 }.
 
@@ -668,7 +668,7 @@ site.features.bydefaultaheadsetmicrophoneisused = por padrão, o microfone do fo
 
 site.features.calendarsstartoff = calendários começam desativados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportações do { $slot-1 }, do { $slot-2 } e do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Diário da Apple, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Notas da Apple pelo app solstone para mac, arquivos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportações do { $slot-1 }, do { $slot-2 } e do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Diário da Apple, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Notas da Apple pelo app solstone para mac, acervos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
 
 site.features.checkingandleaving = conferir e sair
 
@@ -748,7 +748,7 @@ site.features.importedtranscriptskeeptheirownwordsand = transcrições importada
 
 site.features.ittakesinthewordsona.v2 = ela recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ela remove termos de busca e dados de acesso dos endereços, e nunca roda em janelas privadas.
 
-site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, télugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
+site.features.languagesbody = inglês, espanhol da América Latina, alemão, italiano, francês, tailandês, hindi, télugo, birmanês e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
 
 site.features.languageshead = o solstone no seu idioma
 
@@ -796,9 +796,9 @@ site.features.onmacandwindowsappsyouleave = no mac e no { $slot-1 }, apps que vo
 
 site.features.onthesamecomputeronyourown = no mesmo computador, na sua própria rede, em { $slot-1 }, ou num endereço seu. { $slot-2 }conecte um agente{ $slot-3 }.
 
-site.features.onyourownvpnorthroughprivate = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que não lê o que passa.
+site.features.onyourownvpnorthroughprivate = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que não consegue ler o que passa.
 
-site.features.onyourownvpnorthroughprivatexd61cceae = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que repassa tráfego criptografado que não lê. a rede privada é grátis, não exige que você entre, e o código é aberto.
+site.features.onyourownvpnorthroughprivatexd61cceae = na sua própria VPN, ou pela rede privada, usando um retransmissor que { $slot-1 } opera e que repassa tráfego criptografado que não consegue ler. a rede privada é grátis, não exige que você entre, e o código é aberto.
 
 site.features.peoplewiththephotoyouchoose = pessoas, com a foto que você escolhe{ $slot-1 }#{ $slot-2 }
 
@@ -914,7 +914,7 @@ site.features.streamingvideostepsaside = vídeo em streaming fica de lado{ $slot
 
 site.features.switchingjournalsneverloseswhatson = trocar de diário nunca perde o que está num dispositivo{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = importe fotos de um arquivo do Google Takeout no app solstone no mac, no windows ou no linux sem copiar a exportação inteira. o app analisa as partes ZIP ou TGZ, ou uma pasta descompactada, no lugar, e o seu diário importa só as fotos memoráveis que escolhe. a sua exportação fica onde está, como a sua cópia principal.
+site.features.takeoutphotosbody = importe fotos de um arquivo compactado do Google Takeout no app solstone no mac, no windows ou no linux sem copiar a exportação inteira. o app analisa as partes ZIP ou TGZ, ou uma pasta descompactada, no lugar, e o seu diário importa só as fotos memoráveis que escolhe. a sua exportação fica onde está, como a sua cópia principal.
 
 site.features.takeoutphotoshead = fotos do Google Takeout, analisadas no lugar
 
@@ -978,7 +978,7 @@ site.features.thesourcesyouaddtoyourjournal = as fontes que você adiciona ao se
 
 site.features.thethatsnotrightmenuon.v2 = o menu { $slot-1 }isto não está certo{ $slot-2 } numa reunião, com as três escolhas
 
-site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o local ativo. pedidos de modelo ficam no computador do seu diário.
+site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o local ativo. solicitações de modelo ficam no computador do seu diário.
 
 site.features.thewaysanagentreachesthejournal = as formas como um agente se conecta ao diário
 
@@ -1052,7 +1052,7 @@ site.features.workswiththeagentsyoualreadyuse = funciona com os agentes que voc�
 
 site.features.youragentcangiveyoulinksto = o seu agente pode dar links para uma atividade, uma pessoa, um dia ou uma gravação no seu diário, e abrir um leva você até lá.
 
-site.features.youragents = os seus agentes
+site.features.youragents = seus agentes
 
 site.features.youragentsreachyourjournaltheway = os seus agentes se conectam ao seu diário do jeito que você escolhe{ $slot-1 }#{ $slot-2 }
 
@@ -1152,9 +1152,9 @@ site.featurescustody.ifyouunpairormovetoanother = se você desparear ou mudar pa
 
 site.featurescustody.inyourjournal = no seu diário
 
-site.featurescustody.itremovesonlywhatwaswrittenor = remove só o que foi gravado ou já estava guardado. qualquer outra coisa fica, e vai de novo mais tarde.
+site.featurescustody.itremovesonlywhatwaswrittenor = remove só o que foi gravado ou do qual já há uma cópia. qualquer outra coisa fica, e vai de novo mais tarde.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = informa o resultado de cada arquivo: gravado, já guardado, ou recebido, mas não gravado.
+site.featurescustody.itreportsoneveryfilewrittenalready = informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido, mas não gravado.
 
 site.featurescustody.itsfingerprintthenwritesitifit = a impressão digital, e depois grava se puder
 
@@ -1172,7 +1172,7 @@ site.featurescustody.oneachdevice = em cada dispositivo
 
 site.featurescustody.onyourphone = no seu celular
 
-site.featurescustody.oralreadyheld = ou já guardado
+site.featurescustody.oralreadyheld = ou já há uma cópia
 
 site.featurescustody.removesonlywhatwaswritten = remove só o que foi gravado
 
@@ -1202,7 +1202,7 @@ site.featurescustody.thesameoniphoneandipad = o mesmo no { $slot-1 } e no { $slo
 
 site.featurescustody.thewatchshandofftothe = a transferência do relógio para o celular
 
-site.featurescustody.twolanesthedeviceandyourjournal = duas vias, o dispositivo e o seu diário. o dispositivo tira a impressão digital de cada arquivo, cada arquivo vai para o seu diário com a impressão digital, o seu diário confere cada um e grava se puder, e depois informa o resultado de cada arquivo: gravado, já guardado, ou recebido e não gravado. o dispositivo confere a própria cópia de novo e depois remove só os arquivos respondidos como gravados ou já guardados. qualquer outro arquivo fica e vai de novo mais tarde.
+site.featurescustody.twolanesthedeviceandyourjournal = duas vias, o dispositivo e o seu diário. o dispositivo tira a impressão digital de cada arquivo, cada arquivo vai para o seu diário com a impressão digital, o seu diário confere cada um e grava se puder, e depois informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido e não gravado. o dispositivo confere a própria cópia de novo e depois remove só os arquivos respondidos como gravados ou já há uma cópias. qualquer outro arquivo fica e vai de novo mais tarde.
 
 site.featurescustody.whatasolstoneapptakesinwaits = o que um app { $slot-1 } recebe espera nesse dispositivo até o seu diário confirmar que guarda cada arquivo.
 
@@ -1210,9 +1210,9 @@ site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = o que um app { $slo
 
 site.featurescustody.whatthewatchtakesinstayson = o que o relógio recebe fica no pulso até estar no celular em segurança e o celular ter confirmado isso, e segue para o seu diário pela mesma regra.
 
-site.featurescustody.writtenalreadyheldreceivednotwritten = gravado · já guardado · recebido, não gravado
+site.featurescustody.writtenalreadyheldreceivednotwritten = gravado · já há uma cópia · recebido, não gravado
 
-site.featurescustody.yourjournal = o seu diário
+site.featurescustody.yourjournal = seu diário
 
 site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }o seu diário{ $slot-2 } confere cada arquivo com a impressão digital e depois grava, se puder.
 
@@ -1312,13 +1312,13 @@ site.index.solstonethejournalyouve2 = { $slot-1 }: o diário que você sempre qu
 
 site.index.springthequestionyoudodged = Primavera: a pergunta da qual você se esquivou
 
-site.index.theactivitypagewithclaudecodesfourteen = a página de atividade do diário mostra os doze pedidos do Claude Code para esta resposta. nove foram atendidos, dois voltaram "nada correspondeu", e um não pôde terminar.
+site.index.theactivitypagewithclaudecodesfourteen = a página de atividade do diário mostra as doze solicitações do Claude Code para esta resposta. nove foram atendidos, dois voltaram "nada correspondeu", e um não pôde terminar.
 
 site.index.thejournalyouvealways = o diário que você sempre quis, guardado para você.
 
 site.index.thesolstoneapponeachdevicefrom = o app { $slot-1 } em cada dispositivo, a partir de versões lançadas. o { $slot-2 } e o { $slot-3 } aparecem com dados de teste.
 
-site.index.thesolstonemenuona = o menu { $slot-1 } num mac: conectado, tudo em dia, pausar, abrir configurações, abrir o diário, sobre o { $slot-2 }, buscar atualizações, sair do { $slot-3 }
+site.index.thesolstonemenuona = o menu { $slot-1 } num mac: conectado, tudo em dia, pausar, abrir configurações, abrir o diário, sobre o { $slot-2 }, buscar atualizações, encerrar o { $slot-3 }
 
 site.index.thewholeansweraasitcameback = a resposta inteira, como voltou
 
@@ -1340,7 +1340,7 @@ site.install.addthesignedrepositoryforyourdistribution = adicione o repositório
 
 site.install.alreadyhaveoneaddthesolstoneapp = já tem um? adicione o app { $slot-1 } em outro computador ou no seu celular.
 
-site.install.alreadyhavesolstonefortmux = já tem o { $slot-1 } para tmux? num mac, ou se você configurou à mão pelo guia dele, adicione o app { $slot-2 } e ative o terminal; ele pergunta antes de trazer isso para o app. senão, no { $slot-3 }, rode { $slot-4 } e ele pergunta antes de mover isso para o app { $slot-5 }. sem o comando { $slot-6 } nesse computador? rode { $slot-7 } no lugar.
+site.install.alreadyhavesolstonefortmux = já tem o { $slot-1 } for tmux? num mac, ou se você configurou à mão pelo guia dele, adicione o app { $slot-2 } e ative o terminal; ele pergunta antes de trazer isso para o app. senão, no { $slot-3 }, rode { $slot-4 } e ele pergunta antes de mover isso para o app { $slot-5 }. sem o comando { $slot-6 } nesse computador? rode { $slot-7 } no lugar.
 
 site.install.anapplesiliconmacm1ornewer = um mac com apple silicon (M1 ou mais recente) com { $slot-1 } 15 ou posterior. macs com intel não têm suporte.
 
@@ -1362,7 +1362,7 @@ site.install.journal = diário
 
 site.install.journalanddesktopappx8664intel = diário e app de área de trabalho: x86_64 (intel ou amd) ou arm64. não sabe qual você tem? { $slot-1 } imprime x86_64, ou aarch64 em arm64. qualquer outra coisa não tem suporte.
 
-site.install.journalapp = app diário
+site.install.journalapp = app do diário
 
 site.install.ondebianorubuntu = no debian ou no ubuntu:
 
@@ -1372,7 +1372,7 @@ site.install.onlinuxfromjournal2082 = { $slot-1 }no { $slot-2 }:{ $slot-3 } a pa
 
 site.install.onopensuse = no openSUSE:
 
-site.install.openyourjournalthenopen = abra o seu diário e depois abra { $slot-1 }agentes{ $slot-2 }. num mac ou no { $slot-3 }, escolha { $slot-4 }abrir o seu diário{ $slot-5 } no app diário. no { $slot-6 }, { $slot-7 } vai direto para lá.
+site.install.openyourjournalthenopen = abra o seu diário e depois abra { $slot-1 }agentes{ $slot-2 }. num mac ou no { $slot-3 }, escolha { $slot-4 }abrir o seu diário{ $slot-5 } no app do diário. no { $slot-6 }, { $slot-7 } vai direto para lá.
 
 site.install.partofthesolstoneapp = parte do app { $slot-1 } no mac e no { $slot-2 }, para um computador com tmux e um diário já configurado.
 
@@ -1418,13 +1418,13 @@ site.join.copy = copiar endereço do espaço
 
 site.join.getstarted = começar →
 
-site.join.heading = convite de memória compartilhada
+site.join.heading = convite de lembranças compartilhadas
 
 site.join.invalid = este convite não tem um endereço de espaço válido. peça o link completo a quem enviou o convite.
 
 site.join.javascript = ative o JavaScript para abrir este convite.
 
-site.join.lead = alguém convidou você para um espaço de memória compartilhada. abra no app solstone, ou copie o endereço do espaço para outro app do Atmosphere que lê memórias compartilhadas.
+site.join.lead = alguém convidou você para um espaço de lembranças compartilhadas. abra no app solstone, ou copie o endereço do espaço para outro app do Atmosphere que lê lembranças compartilhadas.
 
 site.join.manual = selecione o endereço do espaço abaixo e depois copie.
 
@@ -1436,7 +1436,7 @@ site.join.open = abrir no solstone
 
 site.join.privacy = a parte deste link que nomeia o espaço fica no seu navegador, então sol pbc nunca vê de qual espaço é o seu convite.
 
-site.join.title = convite de memória compartilhada · solstone
+site.join.title = convite de lembranças compartilhadas · solstone
 
 site.mobile.freeontheappstorewhereit = grátis na { $slot-1 }, onde aparece como { $slot-2 }. precisa de ios ou ipados 26 ou posterior. o app { $slot-3 } para { $slot-4 } vem junto e precisa de watchos 26 ou posterior.
 
@@ -1602,25 +1602,25 @@ site.pagedownloadandroid.whatyouwillbeasked = o que vão pedir a você
 
 site.pagedownloadandroid.youdonothavetotakeour = você não precisa acreditar na nossa palavra sobre o que baixou. há duas coisas para conferir, e elas conferem coisas diferentes: o digest diz que você recebeu os bytes que publicamos, e o certificado de assinatura diz que fomos nós que os construímos.
 
-site.pagedownloadjournal.alreadyhavethejournalapp = já tem o app diário?
+site.pagedownloadjournal.alreadyhavethejournalapp = já tem o app do diário?
 
 site.pagedownloadjournal.applesiliconm1ornewermacos15 = Apple silicon (M1 ou mais recente), { $slot-1 } 15 ou posterior
 
-site.pagedownloadjournal.downloadthejournalappformac = baixar o app diário para mac
+site.pagedownloadjournal.downloadthejournalappformac = baixar o app do diário para mac
 
 site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = baixe o diário para macs com Apple silicon, um app próprio no Dock: a memória, para onde vai tudo o que o app { $slot-1 } recebe. guarde o seu diário no seu mac, faça backup como de qualquer outra pasta. open source.
 
 site.pagedownloadjournal.justthesolstoneapp = só o app { $slot-1 }
 
-site.pagedownloadjournal.openthejournalappandchooseupdates = abra o app diário e escolha { $slot-1 }atualizações{ $slot-2 } na barra lateral para procurar uma atualização.
+site.pagedownloadjournal.openthejournalappandchooseupdates = abra o app do diário e escolha { $slot-1 }atualizações{ $slot-2 } na barra lateral para procurar uma atualização.
 
 site.pagedownloadjournal.thejournalisthememoryitsown = o diário é a memória, com app próprio no Dock, assinado e notarizado. baixe para um mac com Apple silicon.
 
 site.pagedownloadjournal.thejournalisunavailablewhiletheapp = o diário fica indisponível enquanto o app reinicia. quando abrir, escolha { $slot-1 }abrir o seu diário{ $slot-2 } e confira a versão nos detalhes de status.
 
-site.pagedownloadjournal.thisisthejournalappwhereyour = este é { $slot-1 }o app diário{ $slot-2 }, onde o seu diário mora. é um app separado do app { $slot-3 }: abra, e a primeira execução dá um lugar ao seu diário e marca como seu. precisa de um mac com Apple silicon (M1 ou mais recente) com { $slot-4 } 15 ou posterior; macs com Intel não têm suporte. configurando um mac novo? você vai querer os dois, e { $slot-5 }os dois apps para mac vêm num só download{ $slot-6 }.
+site.pagedownloadjournal.thisisthejournalappwhereyour = este é { $slot-1 }o app do diário{ $slot-2 }, onde o seu diário mora. é um app separado do app { $slot-3 }: abra, e a primeira execução dá um lugar ao seu diário e marca como seu. precisa de um mac com Apple silicon (M1 ou mais recente) com { $slot-4 } 15 ou posterior; macs com Intel não têm suporte. configurando um mac novo? você vai querer os dois, e { $slot-5 }os dois apps para mac vêm num só download{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = para instalar este download manualmente, encerre o app diário, abra a imagem de disco baixada, substitua o app diário em { $slot-1 }Aplicativos{ $slot-2 }, e abra de novo. substituir o app mantém o seu diário e o lugar escolhido. o seu diário mora fora do app.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = para instalar este download manualmente, encerre o app do diário, abra a imagem de disco baixada, substitua o app do diário em { $slot-1 }Aplicativos{ $slot-2 }, e abra de novo. substituir o app mantém o seu diário e o lugar escolhido. o seu diário mora fora do app.
 
 site.pagedownloadjournalwindows.afteritinstalls = depois de instalado
 
@@ -1664,7 +1664,7 @@ site.pagedownloadmac.comingbackforoneapponits = voltando para buscar só um dos 
 
 site.pagedownloadmac.downloadbothformac = baixar os dois para mac
 
-site.pagedownloadmac.downloadthestandalonejournalapp = baixar só o app diário
+site.pagedownloadmac.downloadthestandalonejournalapp = baixar só o app do diário
 
 site.pagedownloadmac.downloadthestandalonesolstoneapp = baixar só o app { $slot-1 }
 
@@ -1680,7 +1680,7 @@ site.pagedownloadmac.onecommandeitherapporboth = um comando, um app ou os dois
 
 site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = um download, dois apps. o app { $slot-1 } recebe o que você compartilha, e o seu diário se lembra disso, num mac que é seu.
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = um download, dois apps: o app { $slot-1 } e o app diário, assinados e notarizados, para um mac com Apple silicon.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = um download, dois apps: o app { $slot-1 } e o app do diário, assinados e notarizados, para um mac com Apple silicon.
 
 site.pagedownloadmac.remembers = lembra
 
@@ -1688,9 +1688,9 @@ site.pagedownloadmac.runsinyourmenubarwhatyou = roda na barra de menus. o que vo
 
 site.pagedownloadmac.settingupajournalonamac = configurar um diário num mac que fica em casa
 
-site.pagedownloadmac.thejournalapp = o app diário
+site.pagedownloadmac.thejournalapp = o app do diário
 
-site.pagedownloadmac.thejournalapponly = somente o app diário
+site.pagedownloadmac.thejournalapponly = somente o app do diário
 
 site.pagedownloadmac.thesimplesetupisbothonone = a configuração simples é ter os dois num só mac. eles também funcionam separados: o seu diário pode ficar num mac sempre ligado em casa, enquanto o app { $slot-1 } roda no seu laptop.
 
@@ -1698,7 +1698,7 @@ site.pagedownloadmac.thesolstoneapp = o app { $slot-1 }
 
 site.pagedownloadmac.thesolstoneapponly = somente o app { $slot-1 }
 
-site.pagedownloadmac.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha, e o app diário guarda o seu diário, num mac que é seu.
+site.pagedownloadmac.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha, e o app do diário guarda o seu diário, num mac que é seu.
 
 site.pagedownloadmac.useinstallsh = usar o install.sh
 
@@ -1758,7 +1758,7 @@ site.pageinstall.choosewhatyoushare = escolher o que você compartilha
 
 site.pageinstall.chooseyourplatform = escolher a sua plataforma
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill de agente de código:{ $slot2 } no mac, no { $slot3 }, e no { $slot4 }, a configuração instala a skill { $slot5 } no { $slot6 }, no { $slot7 }, no { $slot8 }, e em { $slot9 } onde já existe uma pasta de agente. a inicialização do diário atualiza a skill e acrescenta para agentes recém-configurados, e não a traz de volta se você a desinstalar ou remover. a skill orienta o seu agente a conectar por { $slot10 } com a sua aprovação na visão de agentes. no { $slot11 } e no { $slot12 } (ou no terminal de administração do app diário, num mac), rode { $slot13 } para conferir se o { $slot14 } local está pronto e imprimir os comandos locais de configuração, ou { $slot15 } para inspecionar as skills instaladas.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill de agente de código:{ $slot2 } no mac, no { $slot3 }, e no { $slot4 }, a configuração instala a skill { $slot5 } no { $slot6 }, no { $slot7 }, no { $slot8 }, e em { $slot9 } onde já existe uma pasta de agente. a inicialização do diário atualiza a skill e acrescenta para agentes recém-configurados, e não a traz de volta se você a desinstalar ou remover. a skill orienta o seu agente a conectar por { $slot10 } com a sua aprovação na visão de agentes. no { $slot11 } e no { $slot12 } (ou no terminal de administrador do app do diário, num mac), rode { $slot13 } para conferir se o { $slot14 } local está pronto e imprimir os comandos locais de configuração, ou { $slot15 } para inspecionar as skills instaladas.
 
 site.pageinstall.confidentialprocessing = processamento confidencial
 
@@ -1816,7 +1816,7 @@ site.pageinstall.installbothmacappswithonecommand = instale os dois apps para ma
 
 site.pageinstall.installedthejournalfromtheterminalbefore = já instalou o diário pelo terminal antes?
 
-site.pageinstall.installthejournalappthenopenit = instale o app diário e depois abra. o app diário adota um diário mais antigo só quando consegue verificar a instalação que está assumindo. se algo não estiver claro, ele para e diz o que precisa de atenção. o seu diário fica onde está. { $slot-1 }fale com o suporte{ $slot-2 } se precisar de uma mão.
+site.pageinstall.installthejournalappthenopenit = instale o app do diário e depois abra. o app do diário adota um diário mais antigo só quando consegue verificar a instalação que está assumindo. se algo não estiver claro, ele para e diz o que precisa de atenção. o seu diário fica onde está. { $slot-1 }fale com o suporte{ $slot-2 } se precisar de uma mão.
 
 site.pageinstall.inthejournalwindowchoosecontinuein = na janela do diário, escolha { $slot-1 }continuar no app { $slot-2 }{ $slot-3 }. se você precisar do app, a janela mostra onde obter. instale, depois volte à janela do diário e continue.
 
@@ -1850,7 +1850,7 @@ site.pageinstall.onesetupsequencetakesyouthroughboth = uma sequência de configu
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }no { $slot-2 }{ $slot-3 }, configurar o seu diário acrescenta uma skill { $slot-4 } só onde { $slot-5 }, { $slot-6 } ou { $slot-7 } já está configurado. depois de configurar outro agente, rode { $slot-8 } para acrescentar ali também. { $slot-9 } mostra a skill. com a skill, um agente em qualquer projeto pode buscar no seu diário, procurar uma pessoa ou ler uma transcrição.
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }no mac:{ $slot-2 } abra o app diário e escolha { $slot-3 }atualizações{ $slot-4 } na barra lateral. o app { $slot-5 } tem o próprio painel de atualizações nas configurações. { $slot-6 }instruções de atualização manual do diário{ $slot-7 }.
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }no mac:{ $slot-2 } abra o app do diário e escolha { $slot-3 }atualizações{ $slot-4 } na barra lateral. o app { $slot-5 } tem o próprio painel de atualizações nas configurações. { $slot-6 }instruções de atualização manual do diário{ $slot-7 }.
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }no { $slot-2 }:{ $slot-3 } abra { $slot-4 }journal{ $slot-5 } pelo menu Iniciar e administre as atualizações ali.
 
@@ -1866,7 +1866,7 @@ site.pageinstall.onyourwindowscomputer = no seu computador { $slot-1 }
 
 site.pageinstall.openeitherapp = abrir qualquer um dos dois
 
-site.pageinstall.openthedownloadanddragthesolstone = abra o download e arraste o app { $slot-1 } e o app diário para Aplicativos.
+site.pageinstall.openthedownloadanddragthesolstone = abra o download e arraste o app { $slot-1 } e o app do diário para Aplicativos.
 
 site.pageinstall.openyourjournal = abra o seu diário
 
@@ -2140,7 +2140,7 @@ site.pageintegrate.theagentruns = o agente roda
 
 site.pageintegrate.theagentstooldescriptionsandinput = as descrições das ferramentas do agente e os esquemas de entrada vêm do { $slot-1 }registro de ferramentas{ $slot-2 }. o seu agente vê as disponíveis quando chama { $slot-3 }.
 
-site.pageintegrate.thefacetandcategoryargumentsonlylist = os argumentos { $slot-1 } e { $slot-2 } listam só o que você permitiu, então o agente não fica sabendo de uma faceta que não pode ler
+site.pageintegrate.thefacetandcategoryargumentsonlylist = os argumentos { $slot-1 } e { $slot-2 } listam só o que você permitiu, então o agente não fica sabendo de uma faceta que não consegue ler
 
 site.pageintegrate.themcpserver = o servidor MCP
 
@@ -2162,7 +2162,7 @@ site.pageintegrate.transcripttimesusetherecordingdevices = os horários da trans
 
 site.pageintegrate.typemcpchoosejournal = digite { $slot-1 }, escolha journal
 
-site.pageintegrate.what = o que
+site.pageintegrate.what = o quê
 
 site.pageintegrate.whatitis = o que é
 
@@ -2184,15 +2184,15 @@ site.pageintegrate.yourchoices = as suas escolhas
 
 site.pageintegrate.yourjournalrunsanmcpserverthis = o seu diário roda um servidor MCP. esta página cobre como conectar um agente a ele, ou criar algo a partir dele: o que ele oferece, o que você controla como titular, e onde o código fica.
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = o diário inteiro, com transcrições e resumos, ou memórias compartilhadas, para o que outras pessoas compartilharam com você
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = o diário inteiro, com transcrições e resumos, ou lembranças compartilhadas, para o que outras pessoas compartilharam com você
 
-site.releases.androidappreleases = versões do app { $slot-1 }
+site.releases.androidappreleases = versões do app para { $slot-1 }
 
-site.releases.androidappreleasessolstone = versões do app { $slot-1 } · { $slot-2 }
+site.releases.androidappreleasessolstone = versões do app para { $slot-1 } · { $slot-2 }
 
 site.releases.articlejournal = diário { $version }
 
-site.releases.articlethejournalappformac = o app diário para mac { $version }
+site.releases.articlethejournalappformac = o app do diário para mac { $version }
 
 site.releases.articlethesolstoneappforandroid = o app { $slot-1 } para { $slot-2 } { $version }
 
@@ -2236,9 +2236,9 @@ site.releases.iphoneappreleases = versões do app para { $slot-1 }
 
 site.releases.iphoneappreleasessolstone = versões do app para { $slot-1 } · { $slot-2 }
 
-site.releases.journalappreleases = versões do app diário
+site.releases.journalappreleases = versões do app do diário
 
-site.releases.journalappreleasessolstone = versões do app diário · { $slot-1 }
+site.releases.journalappreleasessolstone = versões do app do diário · { $slot-1 }
 
 site.releases.journalreleases = versões do diário
 
@@ -2294,7 +2294,7 @@ site.releases.releasenotesforthesolstonelinuxapp = notas de versão do app { $sl
 
 site.releases.releasenotesforthesolstonewindowsapp = notas de versão do app { $slot-1 } para { $slot-2 }, em linguagem direta. mudanças no instalador, na bandeja, nas configurações e na atualização automática.
 
-site.releases.seeandroidappreleasesongithub = ver as versões do app { $slot-1 } no { $slot-2 } →
+site.releases.seeandroidappreleasesongithub = ver as versões do app para { $slot-1 } no { $slot-2 } →
 
 site.releases.seebrowserextensionreleasesongithub = ver as versões da extensão de navegador no { $slot-1 } →
 
@@ -2302,7 +2302,7 @@ site.releases.seegarminwatchappreleasenotesongithub = ver as notas de versão do
 
 site.releases.seeiphoneappreleasesongithub = ver as versões do app para { $slot-1 } no { $slot-2 } →
 
-site.releases.seejournalappreleasesongithub = ver as versões do app diário no { $slot-1 } →
+site.releases.seejournalappreleasesongithub = ver as versões do app do diário no { $slot-1 } →
 
 site.releases.seejournalreleasesongithub = ver as versões do diário no { $slot-1 } →
 
@@ -2388,7 +2388,7 @@ site.worker.forandroid80andlater = para { $slot-1 } 8.0 ou posterior
 
 site.worker.macbothapp = app { $slot-1 } { $version }
 
-site.worker.macbothjournal = app diário { $version }
+site.worker.macbothjournal = app do diário { $version }
 
 site.worker.mb = { $size } MB
 

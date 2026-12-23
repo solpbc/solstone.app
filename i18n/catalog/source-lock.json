@@ -33533,7 +33533,14 @@
       "source": "189d38d62a5b6c3eefca3f7be23c6929f3698a685ea1407dc778e085f2265746",
       "contract": "54734b54cb4f39208e9dc03b7e95a00c39946041199d422cda280b928c299178",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
+      "locales": [
+        {
+          "locale": "pt-BR",
+          "source": "189d38d62a5b6c3eefca3f7be23c6929f3698a685ea1407dc778e085f2265746",
+          "contract": "54734b54cb4f39208e9dc03b7e95a00c39946041199d422cda280b928c299178",
+          "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        }
+      ]
     },
     {
       "id": "account.portal.linkyouusedmayhaveexpiredor",
