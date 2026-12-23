@@ -602,7 +602,7 @@ export async function handleEnableSpbConfirm(req, env, ctx) {
   const paying = isPayAction(form);
   const handoffHash = await hashServiceHandoffNonce(nonce, env);
   const askAgain = (problem) => applyProofHeaders(
-    noStoreHtml(renderEnableSpbConsent({ csrf, nonce, instance, proof, payment: { problem } }), { status: 400 }),
+    noStoreHtml(renderEnableSpbConsent({ csrf, nonce, instance, proof, payment: { problem, chosen: form.get('plan')?.toString() } }), { status: 400 }),
     proof.kind === 'supplied',
   );
   const repeated = async () => {
@@ -1103,7 +1103,7 @@ export async function handleEnableSppConfirm(req, env, ctx) {
         nonce,
         service: 'spp',
       }, env),
-      payment: payable ? { planTerms: sppPlanTerms(env), problem } : null,
+      payment: payable ? { planTerms: sppPlanTerms(env), problem, chosen: form.get('plan')?.toString() } : null,
     }), { status: 400 }),
     proof.kind === 'supplied',
   );

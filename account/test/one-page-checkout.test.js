@@ -376,6 +376,8 @@ describe('one page to allow and pay', () => {
         expect(response.status).toBe(400);
         expect(html).toContain('data-turn-on-payment');
         expect(html).toContain('class="notice"');
+        // The plan someone picked stays picked: monthly never turns into yearly behind them.
+        if (tag !== 'sme') expect(html.match(/value="([a-z]+)" required checked/)[1]).toBe(fields.start_now === '' ? s.plan : 'annual');
       }
       if (tag === 'spp') expect((await pay(s, page, { data_ack: '' })).status).toBe(400);
       await nothing(s, calls);
@@ -615,7 +617,9 @@ describe('one page to allow and pay', () => {
       await workerEnv.DB.prepare('INSERT INTO spp_bindings (account_id, instance_id, token_hash, consent_acked_at, consent_disclosure_version, created_at, last_seen_at) VALUES (?, ?, ?, 1, ?, 1, 1)')
         .bind(s.accountId, OTHER_JOURNAL, 'h', 'v@en-US').run();
       expect((await (await askOnce(s, page.nonce)).json()).state).toBe('journal_limit');
-      expect((await returned(s)).state).toBe('journal_limit');
+      const limit = await returned(s);
+      expect(limit.state).toBe('journal_limit');
+      expect(limit.html).toContain('payment received');
       expect(await (await pay(s, page)).text()).not.toContain('data-enable-state="done"');
     });
 

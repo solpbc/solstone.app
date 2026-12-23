@@ -19826,6 +19826,13 @@
       "locales": []
     },
     {
+      "id": "account.enable.howtherelayworksandwhatsolpbccansee",
+      "source": "68b95a3a85329579ce9eab28f51741cc96fb32dd31572a6d3aa854c9a12cf8df",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
+      "locales": []
+    },
+    {
       "id": "account.enable.ifthecheckfails",
       "source": "2302b1ec9d4785aa9d0ac4e72d5c3854f8a3e85b5ba78bac8c1392988c8d3484",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -20174,7 +20181,7 @@
     },
     {
       "id": "account.enable.moveyoursubscriptionthisjournalreleaseother",
-      "source": "cc24601f1338dc384d05bc27975d528c2a4fd695b4bc1b107516964e425ba492",
+      "source": "4671d1d33d40fa2998df72fdf225527e95a66ccd59ea82adca64f4bd8aee72f2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -20324,7 +20331,7 @@
     },
     {
       "id": "account.enable.onesubscriptioncoversonejournalandyours",
-      "source": "5cc51175a334bb0b31d28a35b854a66a6694845ba894dde5495a36882f1ca5d3",
+      "source": "8baec4f9cb203a2374ac18f1e9c5467923c52db56a9a6e63057058a80fd0dd4f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -22725,7 +22732,7 @@
     },
     {
       "id": "account.enable.thetextandimagesandyouraudiorecordings",
-      "source": "7a92579fdfb4e3380d2691937e894829a122c2a6d1e5e2a4f6711c5368d0f56f",
+      "source": "db47757ec29bd825dbe43094c869503ee72106d072fdf7fcabfac2de1cd602a9",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
       "locales": []
@@ -28875,14 +28882,14 @@
     },
     {
       "id": "account.pay.confirming",
-      "source": "af25e7b38f6c5547589a4660095f986c3db55db81f7e45d2353d2549b91eaaf0",
+      "source": "80c3f29f5dc6fb1cc625f3e720a72e907eebef6253814898425160b6c31c9bcb",
       "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
       "protected": "3b53c69191e645dd16c714d39bb3f20f0223d509bbd2573649cb83ed334a568f",
       "locales": []
     },
     {
       "id": "account.pay.confirmingsolstoneme",
-      "source": "c9d9757a329d5655f97eeea2628130e17233d6dd8befc4df3e0fc69704f5a194",
+      "source": "b19131b99d9be4657a85ddeac62f6d8517d5c74d82f7f8aac75fcf7d6aed0381",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "3b53c69191e645dd16c714d39bb3f20f0223d509bbd2573649cb83ed334a568f",
       "locales": []

@@ -384,13 +384,15 @@ function restorePolicyFooter(policyAnchor) {
 // The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
-function turnOnPayment({ rows, service, planTerms = '', problem = '' }) {
+// A form that comes back keeps the plan that was picked.
+function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '' }) {
   const several = rows.length > 1;
+  const picked = rows.find((r) => r.plan === chosen) ?? rows[0];
   const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
     : problem === 'plan' ? t('account.billing.chooseyearlyormonthlybilling') : '';
   const chooser = several ? `<fieldset class="plans">
     <legend>${htmlText('account.pay.chooseaplan')}</legend>
-    ${rows.map((r, i) => `<label><input type="radio" name="plan" id="plan-${escAttr(r.plan)}" value="${escAttr(r.plan)}" required${i ? '' : ' checked'}><span>${planPrice(r)}</span></label>`).join('\n    ')}
+    ${rows.map((r) => `<label><input type="radio" name="plan" id="plan-${escAttr(r.plan)}" value="${escAttr(r.plan)}" required${r === picked ? ' checked' : ''}><span>${planPrice(r)}</span></label>`).join('\n    ')}
   </fieldset>` : `<input type="hidden" name="plan" value="${escAttr(rows[0].plan)}">`;
   return `<div class="card pay" data-turn-on-payment>
     ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
@@ -424,7 +426,7 @@ function turnOnPrice(rows) {
 // What the page after Stripe says once a payment for a turn-on went through, by what the journal
 // will do with it. It never says the service is on: only the journal knows that.
 export function renderPaidReturn({ tag, state }) {
-  if (state === 'journal_limit') return renderEnableSppJournalLimit();
+  if (state === 'journal_limit') return renderEnableSppJournalLimit({ paid: true });
   const { service, path } = {
     sme: { service: 'solstone.me', path: SME_SERVICE_PATH },
     spp: { service: t('account.services.confidentialprocessing'), path: SPP_SERVICE_PATH },
@@ -806,12 +808,13 @@ export function renderEnableSppNeedsSubscription() {
   });
 }
 
-export function renderEnableSppJournalLimit() {
+export function renderEnableSppJournalLimit({ paid = false } = {}) {
+  const title = t(paid ? 'account.pay.paymentreceived' : 'account.enable.yoursubscriptioncoversanotherjournal');
   return layout({
-    title: t('account.enable.yoursubscriptioncoversanotherjournal'),
+    title,
     body: `${brandbar()}
 <div class="card" data-enable-state="journal-limit">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.enable.yoursubscriptioncoversanotherjournal')}</h2>
+  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${esc(title)}</h2>
   <p>${htmlText('account.enable.onesubscriptioncoversonejournalandyours')}</p>
   <p>${htmlText('account.enable.moveyoursubscriptionthisjournalreleaseother')}</p>
   <a class="btn secondary" href="${escAttr(SPP_SERVICE_PATH)}">${htmlText('account.enable.seeyoursubscription')}</a>
@@ -841,7 +844,7 @@ function smeCards(shared) {
   }) + turnOnCard(3, htmlText('account.enable.relaycantreadwhatpassesthrough'), [
     htmlText('account.services.solpbcseesanencryptedconnection'),
   ], {
-    label: htmlText('account.services.whatsolpbccansee'),
+    label: htmlText('account.enable.howtherelayworksandwhatsolpbccansee'),
     body: [`${htmlText('account.enable.yourjournalgetsanaddressandwhatwesee')} <a href="https://solpbc.org/privacy#solstone-me">${htmlText('account.services.privacypolicy')}</a>.`],
   });
 }
