@@ -1050,7 +1050,7 @@ site.daygroundspec.appearancetheownerssystemappearancenever = | **apariencia** |
 
 site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = una puesta del sol después de la medianoche local (reykjavik, 21 de junio) se lee como día hasta ella y como atardecer después de ella, y nunca salta el resplandor a la esquina del amanecer. una noche de menos de cinco horas sale y entra con suavidad, sin un salto de un minuto.
 
-site.daygroundspec.asurfacewhoseowngroundisanother = **una superficie cuyo fondo propio es otro fondo de marca** (tile cream { $slot-1 }, blanco) lo usa como su fondo claro de día y conserva la noche y la oscuridad real de la tabla. **el reloj** no tiene modo claro, así que es la fila oscura (§ 11).
+site.daygroundspec.asurfacewhoseowngroundisanother = **una superficie cuyo fondo propio es otro fondo de marca** (crema de mosaico { $slot-1 }, blanco) lo usa como su fondo claro de día y conserva la noche y la oscuridad real de la tabla. **el reloj** no tiene modo claro, así que es la fila oscura (§ 11).
 
 site.daygroundspec.at0800thetopleftquarter = a las 08:00 se ve el cuarto superior izquierdo del logo; a las 12:53 su cuerpo cruza por arriba con el centro justo dentro del borde derecho; a las 17:30 es el cuarto inferior derecho.
 
@@ -1092,7 +1092,7 @@ site.daygroundspec.contentneverflipseverylightgroundsits = **el contenido nunca 
 
 site.daygroundspec.copythesefilesintowhatyoubuild = copia estos archivos en lo que armes. no enlaces a ellos desde ahí. un enlace enviaría las solicitudes de quien lo usa a nuestro servidor, y el dayground nunca necesita una red.
 
-site.daygroundspec.dark392e26creammixed080toward = | **oscuro** | **{ $slot-1 }**: crema mezclada 0.80 hacia la tinta, luego 0.45 hacia el oscuro cálido { $slot-2 } · L 0.31 | **{ $slot-3 }**: crema mezclada 0.90 hacia la tinta, luego 0.45 hacia el oscuro cálido · L 0.27 | **{ $slot-4 }**: 0.955, luego 0.45 · L 0.25 | tile cream ≥ 12.0:1 |
+site.daygroundspec.dark392e26creammixed080toward = | **oscuro** | **{ $slot-1 }**: crema mezclada 0.80 hacia la tinta, luego 0.45 hacia el oscuro cálido { $slot-2 } · L 0.31 | **{ $slot-3 }**: crema mezclada 0.90 hacia la tinta, luego 0.45 hacia el oscuro cálido · L 0.27 | **{ $slot-4 }**: 0.955, luego 0.45 · L 0.25 | crema de mosaico ≥ 12.0:1 |
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **amanecer y anochecer** | amanecer = salida del sol − 30 min · anochecer = puesta del sol + 30 min | |
 
@@ -1964,13 +1964,13 @@ site.featurescustody.available = disponible
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de enviar nada, la app de { $slot-1 } para { $slot-2 } revisa que siga vinculada con el mismo diario. una vez iniciado, el envío nunca se cancela.
 
-site.featurescustody.checkseachfileagainst = revisa cada archivo contra
+site.featurescustody.checkseachfileagainst = compara cada archivo con
 
 site.featurescustody.checksitsowncopyagain = revisa su propia copia de nuevo
 
 site.featurescustody.eachfilegoestoyourjournalwith = cada archivo va a tu diario con su huella.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = a cada archivo se le calcula la huella con { $slot-1 } en el dispositivo. tu diario revisa cada archivo contra su huella antes de escribirlo si puede, e informa de cada archivo con uno de tres estados: { $slot-2 }, { $slot-3 } (ya tenía este archivo exacto) o { $slot-4 }. solo los dos primeros dejan que el dispositivo quite su copia, y antes de hacerlo, el dispositivo revisa que su propio archivo siga coincidiendo con la huella que envió.
+site.featurescustody.eachfileisfingerprintedwithsha256 = a cada archivo se le calcula la huella con { $slot-1 } en el dispositivo. tu diario compara cada archivo con su huella antes de escribirlo si puede, e informa de cada archivo con uno de tres estados: { $slot-2 }, { $slot-3 } (ya tenía este archivo exacto) o { $slot-4 }. solo los dos primeros dejan que el dispositivo quite su copia, y antes de hacerlo, el dispositivo revisa que su propio archivo siga coincidiendo con la huella que envió.
 
 site.featurescustody.eachfiletheapptakesinwaits = cada archivo que la app recibe espera en la computadora hasta que tu diario lo haya confirmado.
 
@@ -2062,7 +2062,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = escrito · ya guarda
 
 site.featurescustody.yourjournal = tu diario
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }tu diario{ $slot-2 } revisa cada archivo contra su huella, luego lo escribe si puede.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }tu diario{ $slot-2 } compara cada archivo con su huella, luego lo escribe si puede.
 
 site.featuresdevices.abroadcastyoustart = una transmisión que inicias
 
@@ -3971,7 +3971,7 @@ site.brandstickers.png = { $slot-1 }
 
 site.brandstickers.proofcolors = los colores se ven como los valores hex en la página de marca.
 
-site.brandstickers.proofcut = el corte sigue el borde, sin ningún margen blanco que no pediste.
+site.brandstickers.proofcut = el corte sigue el borde, sin ningún margen blanco que no hayas pedido.
 
 site.brandstickers.proofheading = revisión de la prueba
 
@@ -4322,7 +4322,7 @@ site.pagegallery.item03builder = creado por Claude
 
 site.pagegallery.item03format = libro interactivo · PDF
 
-site.pagegallery.item03hook = una semana de octubre convertida en un libro de 27 páginas listo para imprimir y una mesa de lectura interactiva, con láminas y líneas habladas.
+site.pagegallery.item03hook = una semana de octubre convertida en un libro de 27 páginas listo para imprimir y una mesa de lectura interactiva, con láminas y frases pronunciadas.
 
 site.pagegallery.item03title = separados, no desatados
 
@@ -4360,7 +4360,7 @@ site.pagegallery.item06builder = creado por Claude
 
 site.pagegallery.item06format = página interactiva
 
-site.pagegallery.item06hook = una constelación interactiva de las personas que rodearon a William durante el año, con tamaño según días juntos y líneas habladas.
+site.pagegallery.item06hook = una constelación interactiva de las personas que rodearon a William durante el año, con tamaño según días juntos y frases pronunciadas.
 
 site.pagegallery.item06title = las personas con las que pasé 2025
 
@@ -4386,7 +4386,7 @@ site.pagegallery.item08builder = creado por Claude
 
 site.pagegallery.item08format = película interactiva · PDF
 
-site.pagegallery.item08hook = las 183 fotografías reproducidas como una película acompasada con líneas habladas del mismo día, más una hoja de contactos y PDF imprimible.
+site.pagegallery.item08hook = las 183 fotografías reproducidas como una película acompasada con frases pronunciadas ese mismo día, más una hoja de contactos y PDF imprimible.
 
 site.pagegallery.item08title = 2025 en fotos
 
@@ -4478,7 +4478,7 @@ site.pagegallery.item15builder = creado por Claude
 
 site.pagegallery.item15format = página interactiva
 
-site.pagegallery.item15hook = un martes de diciembre reconstruido desde la primera luz hasta el anochecer con 15 fotografías, retratos, líneas habladas y un mapa.
+site.pagegallery.item15hook = un martes de diciembre reconstruido desde la primera luz hasta el anochecer con 15 fotografías, retratos, frases pronunciadas y un mapa.
 
 site.pagegallery.item15title = martes, antes del alba
 
@@ -4698,8 +4698,8 @@ site.integrate.home = { $slot-1 }hogar{ $slot-2 } abarca llegadas, salidas, zona
 site.integrate.localmcpcli = en { $slot1 } y { $slot2 } (o en la terminal de administración de la app del diario en una mac), ejecuta { $slot3 } (o { $slot4 }) para revisar si la ruta local y la ventana de vinculación están listas e imprimir los comandos de configuración local.
 site.integrate.thunderbolt = { $slot-1 }
 site.integrate.thunderboltauth = haz clic en Test connection y luego en Add { $slot-1 } Authorize (crea primero el código de vinculación)
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = los agentes se conectan a un diario desde la misma computadora por { $slot1 } (Streamable { $slot2 }) en { $slot3 } en mac, { $slot4 } y { $slot5 }. la persona propietaria del diario vincula cada uno en la app de agentes del diario. en { $slot6 } y { $slot7 }, { $slot8 } la abre en la computadora del diario, y { $slot9 } (o { $slot10 }) revisa si { $slot27 } local y la ventana de vinculación están listos. en una mac o en { $slot11 }, la persona propietaria del diario elige "abrir tu diario" en la app del diario y luego abre agentes. ahí: conectar un agente, elegir el agente, copiar o crear un código de vinculación y luego agregar el diario al agente. para { $slot12 } eso es { $slot13 }, y luego autenticar desde { $slot14 }. por esta conexión, un agente puede buscar y leer el diario y guardar notas propias o dejar sugerencias que esperan a que la persona propietaria del diario las acepte; no puede cambiar ni eliminar nada más. en mac, { $slot15 } y { $slot16 }, la configuración inicial instala un skill de { $slot17 } en { $slot18 }, { $slot19 }, { $slot20 } y { $slot21 } donde exista una carpeta de agente, y el inicio del diario lo actualiza y lo agrega para agentes recién configurados (y no lo vuelve a agregar si se desinstala o se quita) para que los agentes locales sepan cómo conectarse por { $slot22 }. un agente en otro lugar se conecta con el diario por el wifi o la { $slot23 } de la persona propietaria del diario una vez que esta lo activa, o desde cualquier lugar a través de { $slot24 }, una dirección que opera { $slot25 } ({ $slot26 }), o un túnel propio de la persona propietaria del diario.
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = los agentes se conectan a un diario desde la misma computadora por { $slot1 } (Streamable { $slot2 }) en { $slot3 } en mac, { $slot4 } y { $slot5 }. la persona propietaria del diario vincula cada uno en la app de agentes del diario. en { $slot6 } y { $slot7 }, { $slot8 } la abre en la computadora del diario, y { $slot9 } (o { $slot10 }) revisa si { $slot27 } local y la ventana de vinculación están listos. en una mac o en { $slot11 }, la persona propietaria del diario elige "abrir tu diario" en la app del diario y luego abre agentes. ahí: conectar un agente, elegir el agente, copiar o crear un código de vinculación y luego agregar el diario al agente. para { $slot12 } eso es { $slot13 }, y luego autenticar desde { $slot14 }. por esta conexión, un agente puede buscar y leer el diario y guardar notas propias o dejar sugerencias que esperan a que la persona propietaria del diario las acepte; no puede cambiar ni eliminar nada más. en mac, { $slot15 } y { $slot16 }, la configuración inicial instala un skill de { $slot17 } en { $slot18 }, { $slot19 }, { $slot20 } y { $slot21 } donde exista una carpeta de agente, y el inicio del diario lo actualiza y lo agrega para agentes recién configurados (y no lo vuelve a agregar si se desinstala o se quita) para que los agentes locales sepan cómo conectarse por { $slot22 }. un agente en otro lugar se conecta con el diario por el wifi o la { $slot23 } de la persona propietaria del diario una vez que esta lo activa, o desde cualquier lugar a través de { $slot24 }, una dirección que opera { $slot25 } ({ $slot26 }), o el propio dominio de la persona propietaria del diario. con { $slot24 }, { $slot28 } se conecta mediante la ficha verificada de { $slot17 } en el directorio de conectores de { $slot28 } ({ $slot29 }) o como conector personalizado con la dirección { $slot30 }, y { $slot31 } se conecta mediante el complemento de { $slot17 } en { $slot32 }; con el propio dominio de la persona propietaria del diario, { $slot28 } usa un conector personalizado y { $slot31 } usa un servidor { $slot1 } personalizado. { $slot33 } se conecta por { $slot1 } con una dirección local, de { $slot24 } o de dominio propio en escritorio, o de { $slot24 } en { $slot34 }.
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = los agentes se conectan a un diario desde la misma computadora por { $slot1 } (Streamable { $slot2 }) en { $slot3 } en mac, { $slot4 } y { $slot5 }. la persona propietaria del diario vincula cada uno en la app de agentes del diario. en { $slot6 } y { $slot7 }, { $slot8 } la abre en la computadora del diario, y { $slot9 } (o { $slot10 }) revisa si el { $slot27 } local y la ventana de vinculación están listos. en una mac o en { $slot11 }, la persona propietaria del diario elige "abrir tu diario" en la app del diario y luego abre agentes. ahí: conectar un agente, elegir el agente, copiar o crear un código de vinculación y luego agregar el diario al agente. para { $slot12 } eso es { $slot13 }, y luego autenticar desde { $slot14 }. por esta conexión, un agente puede buscar y leer el diario y guardar notas propias o dejar sugerencias que esperan a que la persona propietaria del diario las acepte; no puede cambiar ni eliminar nada más. en mac, { $slot15 } y { $slot16 }, la configuración inicial instala un skill de { $slot17 } en { $slot18 }, { $slot19 }, { $slot20 } y { $slot21 } donde exista una carpeta de agente, y el inicio del diario lo actualiza y lo agrega para agentes recién configurados (y no lo vuelve a agregar si se desinstala o se quita) para que los agentes locales sepan cómo conectarse por { $slot22 }. un agente en otro lugar se conecta con el diario por el wifi o la { $slot23 } de la persona propietaria del diario una vez que esta lo activa, o desde cualquier lugar a través de { $slot24 }, una dirección que opera { $slot25 } ({ $slot26 }), o un túnel propio de la persona propietaria del diario.
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = los agentes se conectan a un diario desde la misma computadora por { $slot1 } (Streamable { $slot2 }) en { $slot3 } en mac, { $slot4 } y { $slot5 }. la persona propietaria del diario vincula cada uno en la app de agentes del diario. en { $slot6 } y { $slot7 }, { $slot8 } la abre en la computadora del diario, y { $slot9 } (o { $slot10 }) revisa si el { $slot27 } local y la ventana de vinculación están listos. en una mac o en { $slot11 }, la persona propietaria del diario elige "abrir tu diario" en la app del diario y luego abre agentes. ahí: conectar un agente, elegir el agente, copiar o crear un código de vinculación y luego agregar el diario al agente. para { $slot12 } eso es { $slot13 }, y luego autenticar desde { $slot14 }. por esta conexión, un agente puede buscar y leer el diario y guardar notas propias o dejar sugerencias que esperan a que la persona propietaria del diario las acepte; no puede cambiar ni eliminar nada más. en mac, { $slot15 } y { $slot16 }, la configuración inicial instala un skill de { $slot17 } en { $slot18 }, { $slot19 }, { $slot20 } y { $slot21 } donde exista una carpeta de agente, y el inicio del diario lo actualiza y lo agrega para agentes recién configurados (y no lo vuelve a agregar si se desinstala o se quita) para que los agentes locales sepan cómo conectarse por { $slot22 }. un agente en otro lugar se conecta con el diario por el wifi o la { $slot23 } de la persona propietaria del diario una vez que esta lo activa, o desde cualquier lugar a través de { $slot24 }, una dirección que opera { $slot25 } ({ $slot26 }), o el propio dominio de la persona propietaria del diario. con { $slot24 }, { $slot28 } se conecta mediante la ficha verificada de { $slot17 } en el directorio de conectores de { $slot28 } ({ $slot29 }) o como conector personalizado con la dirección { $slot30 }, y { $slot31 } se conecta mediante el complemento de { $slot17 } en { $slot32 }; con el propio dominio de la persona propietaria del diario, { $slot28 } usa un conector personalizado y { $slot31 } usa un servidor { $slot1 } personalizado. { $slot33 } se conecta por { $slot1 } con una dirección local, de { $slot24 } o de dominio propio en escritorio, o de { $slot24 } en { $slot34 }.
 site.llmstxt.blog = [blog]({ $slot-1 } novedades, guías paso a paso y notas sobre { $slot-2 }, el diario, las apps y cómo funcionan
 site.pagegallery.item28act1 = abrir flujo
 site.pagegallery.item28alt = diagrama de flujo color crema titulado El resto es aritmética con cintas hacia líneas de gasto y una franja dorada de cofre

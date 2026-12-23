@@ -58,7 +58,7 @@ site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }alle { $slot-2 }
 
 site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }bestanden{ $slot-7 } — in Ordnung als Text oder Logo
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FCF3E4{ $slot-4 } (tile-Creme) { $slot-5 } 2,23:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (3,88:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FCF3E4{ $slot-4 } (Kachel-Creme) { $slot-5 } 2,23:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (3,88:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung
 
 site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-3 }#FEFCF8{ $slot-4 } (Flächen-Creme) { $slot-5 } 2,40:1 — fällt durch als { $slot-6 }Text{ $slot-7 } → orangefarbener Text nutzt { $slot-8 }#A15F17{ $slot-9 } (4,92:1), oder { $slot-10 }#B06A1A{ $slot-11 } für Fokusringe und großen Text (4,16:1); als { $slot-12 }Logo{ $slot-13 } in Ordnung (eine Grafik, kein Text)
 
@@ -204,7 +204,7 @@ site.brand.thelogosbeams.v2 = die Strahlen des Logos
 
 site.brand.theseassetsarefreetousefor = diese Materialien sind frei verwendbar: für die Presse, zum Schreiben über { $slot-1 }, für Integrationen und um zu zeigen, dass ein Projekt mit { $slot-2 } funktioniert. keine Anmeldung, kein Formular, keine Erlaubnis-E-Mail. nimm, was du brauchst.
 
-site.brand.thesolstonelogoisonerecipeon = das { $slot-1 }-Logo ist ein Rezept auf jeder Fläche: ein Ring in { $slot-2 }#E8913A{ $slot-3 } mit Strahlen in { $slot-4 }#FFCC33{ $slot-5 }. das Logo ist eine Grafik, kein Text, also erreicht die Textkontrast-Regel (WCAG SC 1.4.3) es nicht, und sol-Orange hält auf Creme und Weiß. orangefarbener { $slot-6 }Text{ $slot-7 } ist anders, und auf hellem Grund teilt er sich nach der Größe. orangefarbener Text in normaler Größe, Links eingeschlossen, nutzt { $slot-8 }#A15F17{ $slot-9 }, das 4,5:1 auf Weiß, auf Flächen-Creme und auf tile-Creme schafft. Fokusringe und großer Text dürfen Orange-Tinte { $slot-10 }#B06A1A{ $slot-11 } nutzen, die 3:1 schafft. auf dunklem Grund kehrt sich die Regel um, und sol-Orange { $slot-12 }#E8913A{ $slot-13 } ist die Farbe, die 4,5:1 schafft, bei 7,08:1.
+site.brand.thesolstonelogoisonerecipeon = das { $slot-1 }-Logo ist ein Rezept auf jeder Fläche: ein Ring in { $slot-2 }#E8913A{ $slot-3 } mit Strahlen in { $slot-4 }#FFCC33{ $slot-5 }. das Logo ist eine Grafik, kein Text, also erreicht die Textkontrast-Regel (WCAG SC 1.4.3) es nicht, und sol-Orange hält auf Creme und Weiß. orangefarbener { $slot-6 }Text{ $slot-7 } ist anders, und auf hellem Grund teilt er sich nach der Größe. orangefarbener Text in normaler Größe, Links eingeschlossen, nutzt { $slot-8 }#A15F17{ $slot-9 }, das 4,5:1 auf Weiß, auf Flächen-Creme und auf Kachel-Creme schafft. Fokusringe und großer Text dürfen Orange-Tinte { $slot-10 }#B06A1A{ $slot-11 } nutzen, die 3:1 schafft. auf dunklem Grund kehrt sich die Regel um, und sol-Orange { $slot-12 }#E8913A{ $slot-13 } ist die Farbe, die 4,5:1 schafft, bei 7,08:1.
 
 site.brand.thesolstonelogoisthesunitself.v2 = das { $slot-1 }-Logo ist die Sonne selbst: zehn Strahlen um einen offenen Ring, und nichts ist hineingesetzt. die { $slot-2 }Unternehmens-Wortmarke{ $slot-3 } besteht aus denselben Strahlen und demselben Ring, breiter gezeichnet, damit "pbc" hineinpasst. der Ring von { $slot-4 } bleibt mit Absicht offen: er braucht keinen Kasten und keine Platte dahinter.
 
@@ -220,7 +220,7 @@ site.brand.thesolstonepalettethesolpbcwordmark = die Palette von { $slot-1 }. di
 
 site.brand.thesolsystem = das sol-System
 
-site.brand.thetwocreamsaredistinctfromthe = die zwei Cremetöne sind von den Logofarben verschieden und nicht untereinander austauschbar. tile-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel wie ein Objekt wirkt; Flächen-Creme ist fast weiß, für Seitenhintergründe. alle vier Hintergründe, Weiß und Tinte darunter, stehen auf der Seite { $slot-1 }das Markensystem{ $slot-2 }.
+site.brand.thetwocreamsaredistinctfromthe = die zwei Cremetöne sind von den Logofarben verschieden und nicht untereinander austauschbar. Kachel-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel wie ein Objekt wirkt; Flächen-Creme ist fast weiß, für Seitenhintergründe. alle vier Hintergründe, Weiß und Tinte darunter, stehen auf der Seite { $slot-1 }das Markensystem{ $slot-2 }.
 
 site.brand.thetypefacescomfortaaandinterareopen = die Schriftarten, { $slot-1 }Comfortaa{ $slot-2 } und { $slot-3 }Inter{ $slot-4 }, sind quelloffen und selbst betrieben. diese Seite liefert sie von { $slot-5 }, nicht von einem Schrift-CDN. welche wofür da ist, mit den benannten Textstilen, steht auf der Seite { $slot-6 }das Markensystem{ $slot-7 }.
 
@@ -228,7 +228,7 @@ site.brand.thewhy = das Warum
 
 site.brand.thispageloadsnothingfromanyoneelse = diese Seite lädt nichts von fremden Servern: keine Schriften von Dritten, keine Analytik, kein Tracking, keine Cookies. öffne die Entwicklerwerkzeuge und prüfe es. genau darum geht es.
 
-site.brand.tilecream = tile-Creme
+site.brand.tilecream = Kachel-Creme
 
 site.brand.using = Nutzung
 
@@ -650,7 +650,7 @@ site.brandmerch.asquareinkclothwiththestacked = ein quadratisches Tuch in Tinte 
 
 site.brandmerch.cloths = Tücher
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }Farben.{ $slot-2 } wie viele ein Objekt verwenden darf, steht unter { $slot-3 }Farben und Untergründen{ $slot-4 }. für den Druck rechne aus hex um, wie { $slot-5 }die Markenseite{ $slot-6 } sagt. wo ein Anbieter Sonderfarben braucht, haben unsere Proofs sol-Orange an PMS 144 C und sol-Gold an PMS 123 C angeglichen. prüfe sie auf einem Proof gegen den Hex-Wert.
+site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }Farben.{ $slot-2 } wie viele ein Objekt verwenden darf, steht unter { $slot-3 }Farben und Untergründen{ $slot-4 }. für den Druck rechne aus hex um, wie { $slot-5 }die Markenseite{ $slot-6 } sagt. wo ein Anbieter Sonderfarben braucht, haben unsere Proofs sol-Orange an PMS 144 C und sol-Gold an PMS 123 C angeglichen. prüfe sie auf einem Proof anhand des Hex-Werts.
 
 site.brandmerch.coversunrise = Deckel, Sonnenaufgang
 
@@ -694,7 +694,7 @@ site.brandmerch.pocketcream = Taschenformat, Creme
 
 site.brandmerch.print = Druck
 
-site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }Proofs.{ $slot-2 } frag nach einem digitalen Proof, bevor irgendetwas gemacht wird, und prüfe ihn am echten Objekt: Größe, Ort, die Farben gegen ihre Hex-Werte und den Rand.
+site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }Proofs.{ $slot-2 } frag nach einem digitalen Proof, bevor irgendetwas gemacht wird, und prüfe ihn am echten Objekt: Größe, Ort, die Farben anhand ihrer Hex-Werte und den Rand.
 
 site.brandmerch.roundink = rund, Tinte
 
@@ -740,11 +740,11 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }das Sonneninstrument
 
 site.brandmerch.thesolarinstrumenttee = das T-Shirt mit dem Sonneninstrument
 
-site.brandmerch.thestackedlockupontilecreambelow = das gestapelte Lockup auf tile-Creme, unter einem schlichten Schnurloch. keine Stanzung.
+site.brandmerch.thestackedlockupontilecreambelow = das gestapelte Lockup auf Kachel-Creme, unter einem schlichten Schnurloch. keine Stanzung.
 
 site.brandmerch.thetimesofdaymug = der Tageszeiten-Becher
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }Rastertöne werden zu Volltönen.{ $slot-2 } eine Haarlinie, angelegt in Tinte mit 30 % auf Creme, wird als ein einziges warmes Volltongrau gedruckt: #4C4A46 auf tile-Creme, für Sublimation.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }Rastertöne werden zu Volltönen.{ $slot-2 } eine Haarlinie, angelegt in Tinte mit 30 % auf Creme, wird als ein einziges warmes Volltongrau gedruckt: #4C4A46 auf Kachel-Creme, für Sublimation.
 
 site.brandmerch.totes = Tragetaschen
 
@@ -952,7 +952,7 @@ site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = alles, womit { $slot-1
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }Dachzeile{ $slot-2 } · Inter Bold, 13 px, orangefarbene Tinte, nach einer kurzen orangefarbenen Linie. kein Zeichenabstand.
 
-site.brandsystem.fromtilecreamforadebossor = aus tile-Creme, für eine Tiefprägung oder eine Textur in der Tonfarbe. ein Ton zählt als Untergrund.
+site.brandsystem.fromtilecreamforadebossor = aus Kachel-Creme, für eine Tiefprägung oder eine Textur in der Tonfarbe. ein Ton zählt als Untergrund.
 
 site.brandsystem.grounds = Untergründe
 
@@ -1066,7 +1066,7 @@ site.brandsystem.thesystemisbuiltfromsevenradii = das System ist aus sieben Radi
 
 site.brandsystem.theword = das Wort
 
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile-Creme #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }Flächen-Creme #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }Weiß #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }Tinte #1A1A1A
+site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }Kachel-Creme #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }Flächen-Creme #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }Weiß #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }Tinte #1A1A1A
 
 site.brandsystem.tones = Töne
 
@@ -1212,7 +1212,7 @@ site.daygroundspec.appearancetheownerssystemappearancenever = | **Erscheinungsbi
 
 site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = bei einem Sonnenuntergang nach Mitternacht Ortszeit (Reykjavík, 21. Juni) bleibt die Darstellung bis dahin beim Tag und zeigt danach den Abend. das Leuchten springt nie zur Ecke der Morgendämmerung. bei einer Nacht unter fünf Stunden verlaufen Aus- und Einblenden fließend, ohne Sprung von einer Minute zur nächsten.
 
-site.daygroundspec.asurfacewhoseowngroundisanother = **eine Oberfläche, deren eigener Untergrund ein anderer Markenuntergrund ist** (tile-Creme { $slot-1 }, Weiß), nutzt ihn als ihren hellen Tagesuntergrund und behält Nacht und echtes Dunkel der Tabelle. **die Uhr** hat keinen hellen Modus, also ist sie die dunkle Zeile (§ 11).
+site.daygroundspec.asurfacewhoseowngroundisanother = **eine Oberfläche, deren eigener Untergrund ein anderer Markenuntergrund ist** (Kachel-Creme { $slot-1 }, Weiß), nutzt ihn als ihren hellen Tagesuntergrund und behält Nacht und echtes Dunkel der Tabelle. **die Uhr** hat keinen hellen Modus, also ist sie die dunkle Zeile (§ 11).
 
 site.daygroundspec.at0800thetopleftquarter = um 08:00 zeigt sich das Viertel oben links des Logos; um 12:53 liegt sein Körper quer über der Oberseite, der Mittelpunkt gerade noch innerhalb der rechten Kante; um 17:30 ist es das Viertel unten rechts.
 
@@ -1254,7 +1254,7 @@ site.daygroundspec.contentneverflipseverylightgroundsits = **Inhalt kippt nie:**
 
 site.daygroundspec.copythesefilesintowhatyoubuild = kopiere diese Dateien in das, was du baust. setz von dort keinen Link auf sie. ein Link würde die Anfragen der Person an unseren Server schicken, und der dayground braucht nie ein Netzwerk.
 
-site.daygroundspec.dark392e26creammixed080toward = | **dunkel** | **{ $slot-1 }**: Creme 0,80 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel { $slot-2 } · L 0,31 | **{ $slot-3 }**: Creme 0,90 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel · L 0,27 | **{ $slot-4 }**: 0,955, dann 0,45 · L 0,25 | tile-Creme ≥ 12,0:1 |
+site.daygroundspec.dark392e26creammixed080toward = | **dunkel** | **{ $slot-1 }**: Creme 0,80 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel { $slot-2 } · L 0,31 | **{ $slot-3 }**: Creme 0,90 zu Tinte hin gemischt, dann 0,45 zum warmen Dunkel · L 0,27 | **{ $slot-4 }**: 0,955, dann 0,45 · L 0,25 | Kachel-Creme ≥ 12,0:1 |
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **Morgendämmerung und Abenddämmerung** | Morgendämmerung = Sonnenaufgang − 30 min · Abenddämmerung = Sonnenuntergang + 30 min | |
 
@@ -1266,7 +1266,7 @@ site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } tut das alles. { 
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } die Engine, ohne Abhängigkeiten
 
-site.daygroundspec.daygroundjsonhttpssolstoneappbranddayground = [dayground.{ $slot-1 }]({ $slot-2 } durchgerechnete Zahlen, gegen die du deinen Build prüfst
+site.daygroundspec.daygroundjsonhttpssolstoneappbranddayground = [dayground.{ $slot-1 }]({ $slot-2 } durchgerechnete Zahlen, anhand derer du deinen Build prüfst
 
 site.daygroundspec.daygroundmdhttpssolstoneappbranddayground = [dayground.md]({ $slot-1 } diese Seite als eine Textdatei
 
@@ -2144,7 +2144,7 @@ site.featurescustody.checksitsowncopyagain = prüft seine eigene Kopie noch einm
 
 site.featurescustody.eachfilegoestoyourjournalwith = jede Datei geht mit ihrem Fingerabdruck an dein Journal.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = jede Datei bekommt auf dem Gerät einen Fingerabdruck mit { $slot-1 }. dein Journal prüft jede Datei gegen ihren Fingerabdruck, bevor es sie schreibt, wenn es kann, und berichtet über jede Datei mit einem von drei Zuständen: { $slot-2 }, { $slot-3 } (es hatte genau diese Datei schon) oder { $slot-4 }. nur bei den ersten beiden darf das Gerät seine Kopie entfernen, und bevor es das tut, prüft das Gerät, dass seine eigene Datei noch mit dem Fingerabdruck übereinstimmt, den es gesendet hat.
+site.featurescustody.eachfileisfingerprintedwithsha256 = jede Datei bekommt auf dem Gerät einen Fingerabdruck mit { $slot-1 }. dein Journal prüft jede Datei anhand ihres Fingerabdrucks, bevor es sie schreibt, wenn es kann, und berichtet über jede Datei mit einem von drei Zuständen: { $slot-2 }, { $slot-3 } (es hatte genau diese Datei schon) oder { $slot-4 }. nur bei den ersten beiden darf das Gerät seine Kopie entfernen, und bevor es das tut, prüft das Gerät, dass seine eigene Datei noch mit dem Fingerabdruck übereinstimmt, den es gesendet hat.
 
 site.featurescustody.eachfiletheapptakesinwaits = jede Datei, die die App entgegennimmt, wartet auf dem Computer, bis dein Journal sie bestätigt hat.
 
@@ -2236,7 +2236,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = geschrieben · berei
 
 site.featurescustody.yourjournal = dein Journal
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }dein Journal{ $slot-2 } prüft jede Datei gegen ihren Fingerabdruck und schreibt sie dann, wenn es kann.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }dein Journal{ $slot-2 } prüft jede Datei anhand ihres Fingerabdrucks und schreibt sie dann, wenn es kann.
 
 site.featuresdevices.abroadcastyoustart = eine Übertragung, die du startest
 
@@ -2308,7 +2308,7 @@ site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = private Fenste
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = aus dem Kontrollzentrum, einem Widget, der Live-Aktivität oder Siri.
 
-site.featuresdevices.fromthemenubarorashortcut = über die Menüleiste oder einen Kurzbefehl, für eine festgelegte Zeit oder bis du fortsetzt. die Pause bleibt auch nach einem Neustart bestehen.
+site.featuresdevices.fromthemenubarorashortcut = über die Menüleiste oder einen Kurzbefehl, für eine festgelegte Zeit oder bis zum Fortsetzen. die Pause bleibt auch nach einem Neustart bestehen.
 
 site.featuresdevices.fromthenotificationorawidget = aus der Benachrichtigung oder einem Widget.
 
@@ -2674,7 +2674,7 @@ site.install.alreadyhavesolstonefortmux = schon { $slot-1 } für tmux? auf einem
 
 site.install.anapplesiliconmacm1ornewer = ein Mac mit Apple Silicon (M1 oder neuer) mit { $slot-1 } 15 oder neuer. Intel-Macs werden nicht unterstützt.
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }prüfe, dass es von uns ist.{ $slot-2 } das Installationsprogramm prüft Release-Signaturen mit { $slot-3 } und prüft Pakete und Archive gegen ihre signierten Prüfsummen. die Paket-Repositories sind mit unserem OpenPGP-Schlüssel signiert ({ $slot-4 }), und seine armierte Schlüsseldatei trägt eine { $slot-5 }-Signatur von unserem Release-Schlüssel. die signierten Release-Datensätze des Journals liegen auf { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
+site.install.checkitsourstheinstallerchecks = { $slot-1 }prüfe, dass es von uns ist.{ $slot-2 } das Installationsprogramm prüft Release-Signaturen mit { $slot-3 } und prüft Pakete und Archive anhand ihrer signierten Prüfsummen. die Paket-Repositories sind mit unserem OpenPGP-Schlüssel signiert ({ $slot-4 }), und seine armierte Schlüsseldatei trägt eine { $slot-5 }-Signatur von unserem Release-Schlüssel. die signierten Release-Datensätze des Journals liegen auf { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
 site.install.connecttoyourjournal = mit deinem Journal verbinden
 
@@ -2894,7 +2894,7 @@ site.join.lead = jemand hat dich in einen Space für geteilte Erinnerungen einge
 
 site.join.manual = markiere die Space-Adresse unten und kopiere sie.
 
-site.join.newbody = solstone ist eine persönliche Journal-Plattform. dein Journal lebt auf einem Computer, der dir gehört, und du wählst, was du daraus teilst. sobald dein Journal eingerichtet ist, öffne den Einladungslink noch einmal.
+site.join.newbody = solstone ist eine persönliche Journal-Plattform. dein Journal liegt auf einem Computer, der dir gehört, und du wählst, was du daraus teilst. sobald dein Journal eingerichtet ist, öffne den Einladungslink noch einmal.
 
 site.join.newheading = hast du noch kein Journal?
 
@@ -2946,7 +2946,7 @@ site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Pr
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Fahrplan]({ $slot-1 } Was als Nächstes geplant ist
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } ist eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. dein Journal ist immer privat, nur deins. quelloffen, gemacht von { $slot-3 }. das Journal lebt auf x86_64 (Intel oder AMD) oder arm64-{ $slot-4 } und in der Journal-App auf arm64-Macs (Apple Silicon) mit { $slot-5 } 15 oder neuer. auf { $slot-6 } ist das Journal eine eigene Installation je Systemkonto. hier ist der Download für einen x86_64-PC (Intel oder AMD) mit { $slot-7 } 10 (22H2) oder 11: { $slot-8 } hier ist der Download für einen arm64-PC mit { $slot-9 } 11: { $slot-10 } führe die heruntergeladene Datei aus und öffne dann journal im Startmenü, um dein Journal einzurichten. auf { $slot-11 } kommt das Journal als ein in sich geschlossener Baum. verwalte es mit { $slot-12 }. das Installationsprogramm überprüft Veröffentlichungen mit { $slot-13 } und lädt eine Kopie in fest vorgegebener Version herunter, wenn sie fehlt. dein Journal braucht die { $slot-14 }-Laufzeitumgebung ({ $slot-15 }, { $slot-16 } oder { $slot-17 }). installiere sie mit { $slot-18 }; ein Coding-Agent oder jeder Lauf ohne Terminal nutzt { $slot-19 }. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. auf dem Mac ist die Journal-App die einzige unterstützte Laufzeitumgebung für das Journal; installiere sie mit { $slot-20 } oder nutze { $slot-21 } für beide Mac-Apps. das Installationsprogramm überprüft jede Veröffentlichung vor dem Installieren. die beiden Mac-Apps aktualisieren sich selbst.
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } ist eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. dein Journal ist immer privat, nur deins. quelloffen, gemacht von { $slot-3 }. das Journal läuft auf x86_64 (Intel oder AMD) oder arm64-{ $slot-4 } und in der Journal-App auf arm64-Macs (Apple Silicon) mit { $slot-5 } 15 oder neuer. auf { $slot-6 } ist das Journal eine eigene Installation je Systemkonto. hier ist der Download für einen x86_64-PC (Intel oder AMD) mit { $slot-7 } 10 (22H2) oder 11: { $slot-8 } hier ist der Download für einen arm64-PC mit { $slot-9 } 11: { $slot-10 } führe die heruntergeladene Datei aus und öffne dann journal im Startmenü, um dein Journal einzurichten. auf { $slot-11 } kommt das Journal als ein in sich geschlossener Verzeichnisbaum. verwalte es mit { $slot-12 }. das Installationsprogramm überprüft Veröffentlichungen mit { $slot-13 } und lädt eine Kopie in fest vorgegebener Version herunter, wenn sie fehlt. dein Journal braucht die { $slot-14 }-Laufzeitumgebung ({ $slot-15 }, { $slot-16 } oder { $slot-17 }). installiere sie mit { $slot-18 }; ein Coding-Agent oder jeder Lauf ohne Terminal nutzt { $slot-19 }. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. auf dem Mac ist die Journal-App die einzige unterstützte Laufzeitumgebung für das Journal; installiere sie mit { $slot-20 } oder nutze { $slot-21 } für beide Mac-Apps. das Installationsprogramm überprüft jede Veröffentlichung vor dem Installieren. die beiden Mac-Apps aktualisieren sich selbst.
 
 site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [Fehlersuche]({ $slot-1 } Diagnose und häufige Probleme
 
@@ -3146,7 +3146,7 @@ site.pagedownloadjournal.thejournalisunavailablewhiletheapp = das Journal ist ni
 
 site.pagedownloadjournal.thisisthejournalappwhereyour = das ist { $slot-1 }die Journal-App{ $slot-2 }, wo dein Journal lebt. sie ist eine eigene App, getrennt von der { $slot-3 }-App: öffne sie, und ihr erster Start gibt deinem Journal einen Ort und kennzeichnet es als deins. sie braucht einen Mac mit Apple silicon (M1 oder neuer) mit { $slot-4 } 15 oder höher; Intel-Macs werden nicht unterstützt. richtest du einen neuen Mac ein? du willst beides, und { $slot-5 }beide Mac-Apps kommen in einem Download{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = um diesen Download manuell zu installieren, beende die Journal-App, öffne das heruntergeladene Disk-Image, ersetze die Journal-App in { $slot-1 }Programme{ $slot-2 } und öffne sie wieder. beim Ersetzen der App bleiben dein Journal und sein gewählter Speicherort erhalten. dein Journal lebt außerhalb der App.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = um diesen Download manuell zu installieren, beende die Journal-App, öffne das heruntergeladene Disk-Image, ersetze die Journal-App in { $slot-1 }Programme{ $slot-2 } und öffne sie wieder. beim Ersetzen der App bleiben dein Journal und sein gewählter Speicherort erhalten. dein Journal liegt außerhalb der App.
 
 site.pagedownloadjournalwindows.afteritinstalls = nach der Installation
 
@@ -3230,7 +3230,7 @@ site.pagedownloadmac.useinstallsh = install.sh verwenden
 
 site.pagedownloadmac.youliveintheterminaloryour = du lebst im Terminal, oder dein Agent installiert für dich
 
-site.pagedownloadmac.yourjournalalreadylivesonanothermachine = dein Journal lebt schon auf einem anderen Rechner
+site.pagedownloadmac.yourjournalalreadylivesonanothermachine = dein Journal liegt schon auf einem anderen Rechner
 
 site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = lade die { $slot-1 }-App für Macs mit Apple silicon herunter. sie nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. quelloffen.
 
@@ -3282,7 +3282,7 @@ site.pageindex.connectyouragent = deinen Agenten verbinden →
 
 site.pageindex.encryptedbackup48yr = verschlüsselte Sicherung { $slot-1 }$48/yr{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = kostenlos. dein Journal lebt nativ auf deinem Mac, { $slot-1 }-PC oder { $slot-2 }-System, und deine Geräte koppeln sich damit.
+site.pageindex.freeandopensourceyourjournallives = kostenlos. dein Journal läuft nativ auf deinem Mac, { $slot-1 }-PC oder { $slot-2 }-System, und deine Geräte koppeln sich damit.
 
 site.pageindex.fromanywhere = von überall
 
@@ -3989,7 +3989,7 @@ site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **Dokumente:** 
 
 site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = installiere und konfiguriere { $slot-1 }, eine persönliche Journal-Plattform. die { $slot-2 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal. wenn du gebeten wirst, { $slot-3 } zu installieren oder { $slot-4 } einzurichten, oder wenn jemand { $slot-5 } erwähnt. { $slot-6 } (x86_64 und aarch64), { $slot-7 } auf Apple Silicon, und { $slot-8 } 10 (22H2) oder 11 auf x64, oder { $slot-9 } 11 auf arm64.
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **installieren auf { $slot-1 }:** füge zuerst die { $slot-2 }-Laufzeitumgebung hinzu, falls sie fehlt ({ $slot-3 }, { $slot-4 } oder { $slot-5 }). das Installationsprogramm verwendet { $slot-6 } und lädt bei Bedarf eine gepinnte Kopie herunter. führe dann { $slot-7 } aus. ohne { $slot-8 } fragt das Installationsprogramm, was installiert werden soll, und ohne ein Terminal, das antworten kann, hält es an. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. das Installationsprogramm überprüft die signierte Veröffentlichung und ihre Digests. um stattdessen die Paketverwaltung des Systems zu verwenden, füge { $slot-9 } hinzu (es installiert das signierte { $slot-10 } oder { $slot-11 } mit apt oder dnf), oder füge das signierte apt-, dnf- oder zypper-Repository aus { $slot-12 } hinzu ({ $slot-13 }, { $slot-14 } oder { $slot-15 }, dann { $slot-16 } unter dem Systemkonto der Person mit dem Journal). ein { $slot-17 } oder { $slot-18 }, das jemand von Hand installiert hat, wird beim ersten Lauf des Installationsprogramms darauf gegen die signierte Veröffentlichung geprüft und vermerkt, mit { $slot-19 } oder { $slot-20 }.
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **installieren auf { $slot-1 }:** füge zuerst die { $slot-2 }-Laufzeitumgebung hinzu, falls sie fehlt ({ $slot-3 }, { $slot-4 } oder { $slot-5 }). das Installationsprogramm verwendet { $slot-6 } und lädt bei Bedarf eine gepinnte Kopie herunter. führe dann { $slot-7 } aus. ohne { $slot-8 } fragt das Installationsprogramm, was installiert werden soll, und ohne ein Terminal, das antworten kann, hält es an. das Installationsprogramm führt journal setup aus; folge der Ersteinrichtungsseite, die es ausgibt, statt die Ersteinrichtung noch einmal auszuführen. das Installationsprogramm überprüft die signierte Veröffentlichung und ihre Digests. um stattdessen die Paketverwaltung des Systems zu verwenden, füge { $slot-9 } hinzu (es installiert das signierte { $slot-10 } oder { $slot-11 } mit apt oder dnf), oder füge das signierte apt-, dnf- oder zypper-Repository aus { $slot-12 } hinzu ({ $slot-13 }, { $slot-14 } oder { $slot-15 }, dann { $slot-16 } unter dem Systemkonto der Person mit dem Journal). ein { $slot-17 } oder { $slot-18 }, das jemand von Hand installiert hat, wird beim ersten Lauf des Installationsprogramms darauf anhand der signierten Veröffentlichung geprüft und vermerkt, mit { $slot-19 } oder { $slot-20 }.
 
 site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **installieren auf dem Mac:** { $slot-1 }. verwende { $slot-2 }, um beide Mac-Apps zu installieren. das Installationsprogramm überprüft die signierten, notarisierten Bundles und legt sie in { $slot-3 } ab.
 

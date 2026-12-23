@@ -1182,7 +1182,7 @@ account.services.releasenoteswhatsshippedandwhat = notas de la versión: qué se
 
 account.services.requestaccess = pedir acceso
 
-account.services.requestscout = pedir scout
+account.services.requestscout = pedir acceso de scout
 
 account.services.requestscoutaccess = solicitar acceso de scout
 

@@ -58,7 +58,7 @@ site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }scarica tutto { 
 
 site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }passa{ $slot-7 } — va bene come testo o logo
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FCF3E4{ $slot-4 } (tile crema) { $slot-5 } 2,23:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (3,88:1); va bene come { $slot-12 }logo{ $slot-13 }
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FCF3E4{ $slot-4 } (crema dei riquadri) { $slot-5 } 2,23:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (3,88:1); va bene come { $slot-12 }logo{ $slot-13 }
 
 site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FEFCF8{ $slot-4 } (crema di superficie) { $slot-5 } 2,40:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (4,92:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (4,16:1); va bene come { $slot-12 }logo{ $slot-13 } (una grafica, non testo)
 
@@ -204,7 +204,7 @@ site.brand.thelogosbeams.v2 = i raggi del logo
 
 site.brand.theseassetsarefreetousefor = queste risorse sono a uso libero: per la stampa, per scrivere di { $slot-1 }, per le integrazioni e per mostrare che un progetto funziona con { $slot-2 }. niente account, niente modulo, niente email di permesso. prendi ciò che ti serve.
 
-site.brand.thesolstonelogoisonerecipeon = il logo { $slot-1 } è una sola ricetta su ogni superficie: un anello { $slot-2 }#E8913A{ $slot-3 } con raggi { $slot-4 }#FFCC33{ $slot-5 }. il logo è una grafica, non testo, quindi la regola di contrasto del testo (WCAG SC 1.4.3) non si applica al logo e sol orange regge su crema e bianco. il { $slot-6 }testo{ $slot-7 } arancione è diverso, e su sfondo chiaro cambia in base alla dimensione. il testo arancione di dimensione normale, link inclusi, usa { $slot-8 }#A15F17{ $slot-9 }, che supera 4,5:1 su bianco, su crema di superficie e su tile crema. gli anelli di focus e il testo grande possono usare l'inchiostro arancione { $slot-10 }#B06A1A{ $slot-11 }, che supera 3:1. su sfondo scuro la regola si inverte e sol orange { $slot-12 }#E8913A{ $slot-13 } è quello che supera 4,5:1, a 7,08:1.
+site.brand.thesolstonelogoisonerecipeon = il logo { $slot-1 } è una sola ricetta su ogni superficie: un anello { $slot-2 }#E8913A{ $slot-3 } con raggi { $slot-4 }#FFCC33{ $slot-5 }. il logo è una grafica, non testo, quindi la regola di contrasto del testo (WCAG SC 1.4.3) non si applica al logo e sol orange regge su crema e bianco. il { $slot-6 }testo{ $slot-7 } arancione è diverso, e su sfondo chiaro cambia in base alla dimensione. il testo arancione di dimensione normale, link inclusi, usa { $slot-8 }#A15F17{ $slot-9 }, che supera 4,5:1 su bianco, su crema di superficie e su crema dei riquadri. gli anelli di focus e il testo grande possono usare l'inchiostro arancione { $slot-10 }#B06A1A{ $slot-11 }, che supera 3:1. su sfondo scuro la regola si inverte e sol orange { $slot-12 }#E8913A{ $slot-13 } è quello che supera 4,5:1, a 7,08:1.
 
 site.brand.thesolstonelogoisthesunitself.v2 = il logo { $slot-1 } è il sole stesso: dieci raggi intorno a un anello aperto, senza niente collocato al suo interno. il { $slot-2 }logotipo dell'azienda{ $slot-3 } è composto dagli stessi raggi e dallo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello di { $slot-4 } resta aperto di proposito: non gli serve una scatola o una piastra dietro.
 
@@ -220,7 +220,7 @@ site.brand.thesolstonepalettethesolpbcwordmark = la palette di { $slot-1 }. il l
 
 site.brand.thesolsystem = il sistema sol
 
-site.brand.thetwocreamsaredistinctfromthe = i due toni crema sono distinti dai colori del logo e non sono intercambiabili tra loro. tile crema è più calda, così un'icona o un riquadro QR appare come un oggetto; la crema di superficie è quasi bianca, per gli sfondi di pagina. tutti e quattro i fondi, bianco e inchiostro compresi, sono sulla pagina { $slot-1 }il sistema di brand{ $slot-2 }.
+site.brand.thetwocreamsaredistinctfromthe = i due toni crema sono distinti dai colori del logo e non sono intercambiabili tra loro. la crema dei riquadri è più calda, così un'icona o un riquadro QR appare come un oggetto; la crema di superficie è quasi bianca, per gli sfondi di pagina. tutti e quattro i fondi, bianco e inchiostro compresi, sono sulla pagina { $slot-1 }il sistema di brand{ $slot-2 }.
 
 site.brand.thetypefacescomfortaaandinterareopen = i caratteri tipografici, { $slot-1 }Comfortaa{ $slot-2 } e { $slot-3 }Inter{ $slot-4 }, sono open source e self-hosted. questa pagina li eroga da { $slot-5 }, non da una CDN di font. quale fa cosa, con gli stili di testo nominati, è sulla pagina { $slot-6 }il sistema di brand{ $slot-7 }.
 
@@ -228,7 +228,7 @@ site.brand.thewhy = il perché
 
 site.brand.thispageloadsnothingfromanyoneelse = questa pagina non carica nulla dal server di nessun altro: niente font di terze parti, niente analytics, niente tracciamento, niente cookie. apri gli strumenti per sviluppatori e controlla. è proprio questo il punto.
 
-site.brand.tilecream = tile crema
+site.brand.tilecream = crema dei riquadri
 
 site.brand.using = uso
 
@@ -740,11 +740,11 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }lo strumento solare{
 
 site.brandmerch.thesolarinstrumenttee = la maglietta dello strumento solare
 
-site.brandmerch.thestackedlockupontilecreambelow = il lockup impilato su tile crema, sotto un foro semplice per lo spago. niente fustella.
+site.brandmerch.thestackedlockupontilecreambelow = il lockup impilato sulla crema dei riquadri, sotto un foro semplice per lo spago. niente fustella.
 
 site.brandmerch.thetimesofdaymug = la tazza dei momenti della giornata
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }le tinte vanno in pieno.{ $slot-2 } un filetto disegnato come inchiostro al 30 % su crema si stampa come un unico grigio caldo pieno: #4C4A46 su tile crema, per la sublimazione.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }le tinte vanno in pieno.{ $slot-2 } un filetto disegnato come inchiostro al 30 % su crema si stampa come un unico grigio caldo pieno: #4C4A46 sulla crema dei riquadri, per la sublimazione.
 
 site.brandmerch.totes = shopper
 
@@ -952,7 +952,7 @@ site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = tutto ciò con cui si 
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }occhiello{ $slot-2 } · Inter Bold, 13 px, inchiostro arancione, dopo una breve linea arancione. niente spaziatura tra le lettere.
 
-site.brandsystem.fromtilecreamforadebossor = da tile crema, per un deboss o una texture tono su tono. un tono conta come fondo.
+site.brandsystem.fromtilecreamforadebossor = dalla crema dei riquadri, per un deboss o una texture tono su tono. un tono conta come fondo.
 
 site.brandsystem.grounds = fondi
 
@@ -1066,7 +1066,7 @@ site.brandsystem.thesystemisbuiltfromsevenradii = il sistema si basa su sette ra
 
 site.brandsystem.theword = la parola
 
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile crema #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }crema di superficie #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }bianco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }inchiostro #1A1A1A
+site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }crema dei riquadri #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }crema di superficie #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }bianco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }inchiostro #1A1A1A
 
 site.brandsystem.tones = toni
 
@@ -1216,7 +1216,7 @@ site.daygroundspec.appearancetheownerssystemappearancenever = | **aspetto** | **
 
 site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = un tramonto dopo la mezzanotte locale (reykjavik, 21 giugno) si legge come giorno fino a quel tramonto e come sera dopo, e non sposta mai di scatto il bagliore all'angolo dell'alba. una notte sotto le cinque ore sfuma in uscita e in entrata senza uno scatto di un minuto.
 
-site.daygroundspec.asurfacewhoseowngroundisanother = **una superficie il cui fondo proprio è un altro fondo di brand** (tile cream { $slot-1 }, bianco) lo usa come suo fondo chiaro del giorno e tiene la notte e il vero buio della tabella. **l'orologio** non ha una modalità chiara, così è la riga scura (§ 11).
+site.daygroundspec.asurfacewhoseowngroundisanother = **una superficie il cui fondo proprio è un altro fondo di brand** (crema dei riquadri { $slot-1 }, bianco) lo usa come suo fondo chiaro del giorno e tiene la notte e il vero buio della tabella. **l'orologio** non ha una modalità chiara, così è la riga scura (§ 11).
 
 site.daygroundspec.at0800thetopleftquarter = alle 08:00 si vede il quarto in alto a sinistra del logo; alle 12:53 il suo corpo attraversa la parte alta con il centro appena dentro il bordo destro; alle 17:30 è il quarto in basso a destra.
 
@@ -1258,7 +1258,7 @@ site.daygroundspec.contentneverflipseverylightgroundsits = **il contenuto non si
 
 site.daygroundspec.copythesefilesintowhatyoubuild = copia questi file in ciò che stai creando. non inserirvi link ai file originali. un link manderebbe le richieste della persona che lo usa al nostro server. il dayground non ha mai bisogno di una rete.
 
-site.daygroundspec.dark392e26creammixed080toward = | **scuro** | **{ $slot-1 }**: crema mescolata 0,80 verso l'inchiostro, poi 0,45 verso lo scuro caldo { $slot-2 } · L 0,31 | **{ $slot-3 }**: crema mescolata 0,90 verso l'inchiostro, poi 0,45 verso lo scuro caldo · L 0,27 | **{ $slot-4 }**: 0,955, poi 0,45 · L 0,25 | tile cream ≥ 12,0:1 |
+site.daygroundspec.dark392e26creammixed080toward = | **scuro** | **{ $slot-1 }**: crema mescolata 0,80 verso l'inchiostro, poi 0,45 verso lo scuro caldo { $slot-2 } · L 0,31 | **{ $slot-3 }**: crema mescolata 0,90 verso l'inchiostro, poi 0,45 verso lo scuro caldo · L 0,27 | **{ $slot-4 }**: 0,955, poi 0,45 · L 0,25 | crema dei riquadri ≥ 12,0:1 |
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **alba e imbrunire** | alba = sorgere − 30 min · imbrunire = tramonto + 30 min | |
 
@@ -1624,7 +1624,7 @@ site.downloadandroid.microphonerecordaudio = microfono{ $slot-1 }RECORD_AUDIO{ $
 
 site.downloadandroid.notificationspostnotifications = notifiche{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = su un mac, { $slot-1 }. ognuno dei due stampa { $slot-2 } ed esce con codice zero, oppure dice chiaramente che non corrisponde ed esce con un codice diverso da zero. su { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } in { $slot-8 } stampa l'hash in hex maiuscolo e lascia a te il confronto, rispetto al valore qui sotto.
+site.downloadandroid.onamacshasuma256c = su un mac, { $slot-1 }. ognuno dei due stampa { $slot-2 } e termina con codice zero, oppure dice chiaramente che non corrisponde e termina con un codice diverso da zero. su { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } in { $slot-8 } stampa l'hash in hex maiuscolo e lascia a te il confronto, rispetto al valore qui sotto.
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = lavoro in corso{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -2180,7 +2180,7 @@ site.featurescustody.available = disponibile
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = prima che parta qualsiasi cosa, l'app di { $slot-1 } per { $slot-2 } controlla di essere ancora abbinata allo stesso diario, e un invio già iniziato non viene mai annullato.
 
-site.featurescustody.checkseachfileagainst = controlla ogni file rispetto a
+site.featurescustody.checkseachfileagainst = confronta ogni file con
 
 site.featurescustody.checksitsowncopyagain = controlla di nuovo la propria copia
 
@@ -2278,7 +2278,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = scritto · già pres
 
 site.featurescustody.yourjournal = il tuo diario
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }il tuo diario{ $slot-2 } controlla ogni file rispetto alla sua impronta, poi lo scrive se può.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }il tuo diario{ $slot-2 } confronta ogni file con la sua impronta, poi lo scrive se può.
 
 site.featuresdevices.abroadcastyoustart = una trasmissione che avvii
 
@@ -2758,7 +2758,7 @@ site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 marzo, a casa:{ $s
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 aprile, al ruscello:{ $slot-2 } Lei ha chiesto: "Londra è dove lavori, Will, o dove vivi?". Hai detto "Entrambe le cose", e lei ha ribattuto: "Erano tre risposte. Io ne avevo chiesta una". ({ $slot-3 }link{ $slot-4 }) Ci stavi ancora rimuginando lungo il ritorno a cavallo da Oxford.
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 aprile, i soldi:{ $slot-2 } Avevi pensato di portare 60 scellini, ma 42 erano andati in silenzio a saldare i debiti di tuo padre, così ne hai portati 18. Lei non ti ha dato merito per averci provato: "Piuttosto non comprerà il malto". ({ $slot-3 }link{ $slot-4 })
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 aprile, i soldi:{ $slot-2 } Avevi pensato di portare 60 scellini, ma 42 erano andati in silenzio a saldare i debiti di tuo padre, così ne hai portati 18. Lei non ti ha dato merito per averci provato: "Con i 'vorrei' non si compra il malto". ({ $slot-3 }link{ $slot-4 })
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 agosto:{ $slot-2 } "Non promettermi una casa, Will. Comprane una e ci crederò". Hai ammesso di non averne vista nessuna. ({ $slot-3 }link{ $slot-4 })
 
@@ -3651,7 +3651,7 @@ site.pagegallery.item12builder = creato da Claude
 
 site.pagegallery.item12format = pagina interattiva
 
-site.pagegallery.item12hook = sessantacinque promesse dette nell'anno, controllate rispetto a ciò che è seguito, con quelle mantenute barrate.
+site.pagegallery.item12hook = sessantacinque promesse fatte a voce nell'anno, confrontate con ciò che è seguito, con quelle mantenute barrate.
 
 site.pagegallery.item12title = promesse mantenute
 
@@ -3920,9 +3920,9 @@ site.pageindex.yourjournalkeepstheoriginalsinopen = il tuo diario usa formati ap
 
 site.pageindex.yourmeetingstranscribed = le tue riunioni, trascritte
 
-site.pageindex.yoursbystructure = tuo, per struttura
+site.pageindex.yoursbystructure = tuo, per costruzione
 
-site.pageindex.yoursbystructureandopensource = tuo, per struttura, e open source
+site.pageindex.yoursbystructureandopensource = tuo, per costruzione, e open source
 
 site.pageinstall.addthedesktopapp = aggiungi l'app desktop
 

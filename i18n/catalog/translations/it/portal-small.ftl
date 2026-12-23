@@ -337,7 +337,7 @@ account.enable.restorefromencryptedbackup = ripristina dal backup cifrato
 account.enable.restoringtakestwothings = { $slot-1 } non conserva alcuna copia della tua chiave di ripristino. per il ripristino servono due cose: la tua chiave di ripristino e un accesso al portale dei servizi.
 account.enable.scoutapprovalrequired = approvazione come scout richiesta
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale gratuita dal diario e condividere riscontri che aiutano a dare forma a solstone.
+account.enable.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale gratuita dal diario e condividere feedback che aiutano a dare forma a solstone.
 
 account.enable.seeyoursubscription = vedi il tuo abbonamento
 
@@ -528,7 +528,7 @@ account.passkeylanding.passkeysigninfaileduseyouremailinstead = accesso con pass
 
 account.passkeys.addapasskey = aggiungi una passkey
 
-account.passkeys.confirmremoval = rimuovi questa passkey?
+account.passkeys.confirmremoval = rimuovere questa passkey?
 
 account.passkeys.devicename = nome del dispositivo
 
@@ -940,9 +940,9 @@ account.scout.scout = scout
 
 account.scout.services = servizi
 
-account.scout.sharefeedback = invia un riscontro
+account.scout.sharefeedback = invia feedback
 
-account.scout.sharefeedbackthroughsupportandfollowwhatschang = invia un riscontro tramite il supporto e segui le novità.
+account.scout.sharefeedbackthroughsupportandfollowwhatschang = invia feedback tramite il supporto e segui le novità.
 
 account.scout.terms = termini
 
@@ -1176,9 +1176,9 @@ account.services.requestscout = richiedi scout
 
 account.services.requestscoutaccess = richiedi l'accesso scout
 
-account.services.requestscoutaccessforthissignin = richiedi l'accesso scout per questo accesso. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere riscontri che aiutano a dare forma a solstone.
+account.services.requestscoutaccessforthissignin = richiedi di diventare scout con questo accesso. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
 
-account.services.requestscoutaccessforthissignin2 = richiedi l'accesso scout per questo accesso. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono riscontri che aiutano a dare forma a solstone.
+account.services.requestscoutaccessforthissignin2 = richiedi di diventare scout con questo accesso. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
 
 account.services.restore = ripristina
 
@@ -1190,9 +1190,9 @@ account.services.scout2 = scout
 
 account.services.scoutaccessforthissigninhas = l'accesso scout per questo accesso è terminato.
 
-account.services.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere riscontri che aiutano a dare forma a solstone.
+account.services.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout è il programma di prova. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono riscontri che aiutano a dare forma a solstone.
+account.services.scoutistesterprogramapprovedscoutsget = scout è il programma di prova. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
 
 account.services.scouts = scout
 
@@ -1380,7 +1380,7 @@ account.signin.backhome = torna alla pagina iniziale
 
 account.signin.codesentto = codice inviato a
 
-account.signin.confirmotherdevicessignout = esci da ogni altro dispositivo?
+account.signin.confirmotherdevicessignout = uscire da ogni altro dispositivo?
 
 account.signin.currentdevice = dispositivo attuale
 

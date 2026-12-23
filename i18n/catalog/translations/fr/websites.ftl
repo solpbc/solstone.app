@@ -764,7 +764,7 @@ site.brandstickers.appiconname = icône de l’app
 
 site.brandstickers.appiconnote = merci de découper au ras du visuel, à fond perdu, sans bordure blanche ajoutée.
 
-site.brandstickers.appiconspec = 2 × 2 po · coupé au ras · vinyle mat ou brillant
+site.brandstickers.appiconspec = 2 × 2 in · coupé au ras · vinyle mat ou brillant
 
 site.brandstickers.bleed = les fichiers n’ont pas de zone de fond perdu.
 
@@ -812,7 +812,7 @@ site.brandstickers.lockupname = bloc-signature, transparent
 
 site.brandstickers.lockupnote = autocollant transparent, à découper d’un seul tenant autour du logo et des mots, et non autour de chaque lettre. merci d’imprimer une sous-couche d’encre blanche sous tout le motif afin que le doré et l’orange restent opaques sur toute surface. si l’encre blanche n’est pas disponible sur transparent, imprimer sans et le signaler sur l’épreuve.
 
-site.brandstickers.lockupspec = 3 po de haut · vinyle transparent · découpé d’un seul tenant
+site.brandstickers.lockupspec = 3 in de haut · vinyle transparent · découpé d’un seul tenant
 
 site.brandstickers.lockupwhitealt = l’autocollant bloc-signature { $slot-1 } blanc
 
@@ -832,7 +832,7 @@ site.brandstickers.logoblackname = logo, une couleur
 
 site.brandstickers.logoblacknote = merci de découper selon la forme. le visuel est monochrome, { $slot-1 }.
 
-site.brandstickers.logoblackspec = 2 po de haut · découpé selon la forme
+site.brandstickers.logoblackspec = 2 in de haut · découpé selon la forme
 
 site.brandstickers.logoline = les rayons et l’anneau ouvert sur vinyle transparent. le support sur lequel il est collé transparaît au centre.
 
@@ -840,7 +840,7 @@ site.brandstickers.logoname = logo, transparent
 
 site.brandstickers.logonote = autocollant transparent, à découper selon la forme. merci d’imprimer une sous-couche d’encre blanche sous tout le logo afin que le doré et l’orange restent opaques sur toute surface. si l’encre blanche n’est pas disponible sur transparent, imprimer sans et le signaler sur l’épreuve.
 
-site.brandstickers.logospec = 2 po de haut · vinyle transparent · découpé selon la forme
+site.brandstickers.logospec = 2 in de haut · vinyle transparent · découpé selon la forme
 
 site.brandstickers.logowhitealt = l’autocollant logo { $slot-1 } blanc
 
@@ -890,7 +890,7 @@ site.brandstickers.qr = le code QR ouvre { $slot-1 }.
 
 site.brandstickers.qralt = l’autocollant code QR { $slot-1 }, crème. il ouvre { $slot-2 }
 
-site.brandstickers.qrbody = garde-le à 0,8 po (2 cm) ou plus et préserve sa zone de calme. ses repères d’angle sont d’un orange plus foncé à dessein, pour que les téléphones puissent les lire : laisse-les tels quels.
+site.brandstickers.qrbody = garde-le à 0,8 pouce (2 cm) ou plus et préserve sa zone de calme. ses repères d’angle sont d’un orange plus foncé à dessein, pour que les téléphones puissent les lire : laisse-les tels quels.
 
 site.brandstickers.qrline = ouvre { $slot-1 }. la zone de calme autour du code fait partie du visuel.
 
@@ -898,7 +898,7 @@ site.brandstickers.qrname = code QR
 
 site.brandstickers.qrnote = merci de découper au ras du visuel, à fond perdu, sans bordure blanche ajoutée. le code inclut sa propre zone de calme dans le visuel ; merci de ne pas la rogner.
 
-site.brandstickers.qrspec = 2 × 2 po · coupé au ras · pas moins de 0,8 po (2 cm)
+site.brandstickers.qrspec = 2 × 2 in · coupé au ras · pas moins de 0,8 in (2 cm)
 
 site.brandstickers.qrwhitealt = l’autocollant code QR { $slot-1 } sur fond blanc. il ouvre { $slot-2 }
 
@@ -908,7 +908,7 @@ site.brandstickers.qrwhitename = code QR, blanc
 
 site.brandstickers.size = format.
 
-site.brandstickers.sizebody = nous distribuons du 2 po, et 1 po et 3 po fonctionnent aussi. les fichiers du logo et du bloc-signature sont vectoriels et s’adaptent à n’importe quelle taille. l’icône de l’app et le code QR font 2048 px, ce qui tient 300 dpi jusqu’à environ 6,8 po.
+site.brandstickers.sizebody = nous distribuons du 2 pouces, et 1 pouce et 3 pouces fonctionnent aussi. les fichiers du logo et du bloc-signature sont vectoriels et s’adaptent à n’importe quelle taille. l’icône de l’app et le code QR font 2048 px, ce qui tient 300 dpi jusqu’à environ 6,8 in.
 
 site.brandstickers.stickersheading = les autocollants
 
@@ -2680,7 +2680,7 @@ site.home.step3head = poursuis ta journée
 
 site.home.tabday = une journée
 
-site.home.tabpeople = une année de personnes
+site.home.tabpeople = une année de rencontres
 
 site.home.tabphotos = une année en photos
 

@@ -724,9 +724,9 @@ account.mail.yourequestedacopyofthedataheldwithyoursolstone = du hast eine Kopie
 
 account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }deine Anmeldung wird am { $deadline } geschlossen, sofern du nicht vorher bestätigst.
 
-account.mail.yoursolpbcsignincode = dein { $slot-1 }-Anmeldecode: { $code }
+account.mail.yoursolpbcsignincode = dein Anmeldecode für { $slot-1 }: { $code }
 
-account.mail.yoursolpbcsignincodeis = dein { $slot-1 }-Anmeldecode ist
+account.mail.yoursolpbcsignincodeis = dein Anmeldecode für { $slot-1 } ist
 
 account.ownerexport.averifiedemailisrequiredtocontinue = eine überprüfte E-Mail ist nötig, um fortzufahren
 
@@ -1099,7 +1099,7 @@ account.portal.thatlinkdidntwork = dieser Link hat nicht funktioniert
 
 account.portal.thecodeexpiresin10minutes = der Code läuft in 10 Minuten ab.
 
-account.portal.thecovenants = die Bindungen:
+account.portal.thecovenants = die Verpflichtungen:
 
 account.portal.thedownload = dem Download
 
@@ -1361,9 +1361,9 @@ account.services.confidentialprocessingsends2 = vertrauliche Verarbeitung sendet
 
 account.services.confidentialprocessingsendsyourthinkingoffyour = bei vertraulicher Verarbeitung wird dein Denken von deinem Gerät aus gesendet. dein Journal wird nie gesendet und bleibt auf dem Gerät, auf dem es läuft. die Verarbeitung findet auf vertraulicher Hardware statt, die { $slot-1 } betreibt. das Modell betreibt { $slot-2 } selbst, ohne einen externen KI-Anbieter.
 
-account.services.confirmscoutcovenant = bestätige die scout-Bindung
+account.services.confirmscoutcovenant = bestätige die scout-Verpflichtung
 
-account.services.covenants = die Bindungen
+account.services.covenants = die Verpflichtungen
 
 account.services.covered = abgedeckt
 
