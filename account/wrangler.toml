@@ -200,9 +200,9 @@ WITHDRAWAL_DOOR = "on"
 SUBSCRIPTION_RULES = "on"
 # The services whose turn-on page also takes the payment (src/service-checkout.js), by tag: sme is
 # solstone.me, spp confidential processing, spb encrypted backup. Needs both switches above. One left
-# out keeps the separate allow and pay pages. spb joins once the published privacy policy covers how
-# long a backup turn-on waits for its payment.
-ONE_PAGE_CHECKOUT = "sme spp"
+# out keeps the separate allow and pay pages. A backup turn-on waits up to 30 minutes for its payment,
+# and the published privacy policy covers that wait.
+ONE_PAGE_CHECKOUT = "sme spp spb"
 # Services sold on the turn-on page to someone who isn't signed in: "sme" or "". Needs the service
 # in ONE_PAGE_CHECKOUT. Turning it off stops new checkouts; ones already open still settle.
 GUEST_CHECKOUT = ""
