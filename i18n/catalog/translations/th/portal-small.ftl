@@ -631,7 +631,7 @@ account.enable.turnonprivatenetwork = เปิดเครือข่ายส
 
 account.enable.turnonsolstoneme = เปิด { $slot-1 }
 
-account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน และ journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย ไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้เลย การประมวลผลอยู่บนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
+account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน ส่วน journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย ไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้เลย การประมวลผลอยู่บนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
 account.enable.whatanagentgets = ข้อมูลที่เอเจนต์ได้รับ
 
 account.enable.whatitcanandcantdo = สิ่งที่เอเจนต์ทำได้และทำไม่ได้
