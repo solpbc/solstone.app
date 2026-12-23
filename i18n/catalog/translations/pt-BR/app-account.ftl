@@ -72,7 +72,7 @@ account.backuperase.errstateconflict = o estado desse backup mudou enquanto voc�
 
 account.backuperase.errstorageunavailable = { $slot-1 } não conseguiu verificar esse backup no armazenamento agora. nada foi excluído. tente novamente em instantes.
 
-account.backuperase.finishcheckstatus = não foi possível confirmar se a solicitação foi adiante. recarregue esta página ou veja a página do backup criptografado antes de tentar novamente.
+account.backuperase.finishcheckstatus = não foi possível confirmar se a solicitação foi adiante. recarregue esta página ou verifique a página do backup criptografado antes de tentar novamente.
 
 account.backuperase.ineligibleclosedistinction = fechar todo o seu acesso e os serviços segue o próprio prazo, encerra cada serviço e exclui cada backup criptografado que { $slot-1 } guarda sob o seu acesso. não é um jeito de remover só o backup de um diário.
 
@@ -290,9 +290,9 @@ account.billing.releasedthatjournalnolongerusesyour = desvinculado. esse diário
 
 account.billing.renewsautomatically = renova automaticamente
 
-account.billing.renewsautomaticallyat2 = renova automaticamente a { $price }, { $tax }
+account.billing.renewsautomaticallyat2 = renova automaticamente por { $price }, { $tax }
 
-account.billing.renewsonat2 = renova em { $date } a { $price }, { $tax }
+account.billing.renewsonat2 = renova em { $date } por { $price }, { $tax }
 
 account.billing.renewsonthepricedidntloadmanagebillingtoseeit = renova em { $date }. o preço não carregou; gerencie o faturamento para vê-lo.
 
@@ -1074,7 +1074,7 @@ account.portal.renewalreminder = lembrete de renovação
 
 account.portal.renewson = renova em { $date } ·{ $slot-1 }
 
-account.portal.renewsonat = renova em { $date } a { $price }, { $tax } ·{ $slot-1 }
+account.portal.renewsonat = renova em { $date } por { $price }, { $tax } ·{ $slot-1 }
 
 account.portal.requestistiedyoursignin = a solicitação está ligada ao seu acesso
 
@@ -1912,7 +1912,7 @@ account.support.noclosedrequests = nenhuma solicitação fechada.
 
 account.support.nomessages = nenhuma mensagem.
 
-account.support.noopenrequestsneedhelpopenone = nenhuma solicitação aberta. precisa de ajuda? abra um abaixo.
+account.support.noopenrequestsneedhelpopenone = nenhuma solicitação aberta. precisa de ajuda? abra uma abaixo.
 
 account.support.olderclosedrequests = solicitações fechadas mais antigas
 
@@ -2096,15 +2096,15 @@ account.transparency.backupsdeletedafterencryptedbackupended = exclusões conclu
 
 account.transparency.boolean = booleano
 
-account.transparency.brokerauthenticationhash = hash de autenticação do broker
+account.transparency.brokerauthenticationhash = hash de autenticação do intermediário
 
-account.transparency.brokerauthorizationscope = escopo de autorização do broker
+account.transparency.brokerauthorizationscope = escopo de autorização do intermediário
 
-account.transparency.brokerreservationcoordinate = coordenada de reserva do broker
+account.transparency.brokerreservationcoordinate = coordenada de reserva do intermediário
 
-account.transparency.brokerreservationidentifier = identificador de reserva do broker
+account.transparency.brokerreservationidentifier = identificador de reserva do intermediário
 
-account.transparency.brokerstoragecoordinate = coordenada de armazenamento do broker
+account.transparency.brokerstoragecoordinate = coordenada de armazenamento do intermediário
 
 account.transparency.by = por
 
@@ -2136,7 +2136,7 @@ account.transparency.created2 = · criado em
 
 account.transparency.datatransparency = transparência dos dados
 
-account.transparency.deletionintegritydigest = resumo de integridade da exclusão
+account.transparency.deletionintegritydigest = digest de integridade da exclusão
 
 account.transparency.deletionmachinery = mecanismo de exclusão
 
@@ -2280,7 +2280,7 @@ account.transparency.pastdue = em atraso
 
 account.transparency.pending = pendente
 
-account.transparency.peppereddigestthatsuppressesduplicatesend = resumo com pepper que suprime um envio duplicado
+account.transparency.peppereddigestthatsuppressesduplicatesend = digest com pepper que suprime um envio duplicado
 
 account.transparency.permanenthostnamereservationwithnoaccountjoin = reserva permanente de nome de host sem vínculo de conta depois da exclusão
 
@@ -2364,7 +2364,7 @@ account.transparency.retiredauthenticationcoordinate = coordenada de autenticaç
 
 account.transparency.retiredbackupauthenticationtokens = tokens de autenticação de backup retirados
 
-account.transparency.retiredbrokerauthenticationhash = hash de autenticação do broker retirado
+account.transparency.retiredbrokerauthenticationhash = hash de autenticação do intermediário retirado
 
 account.transparency.retiredtransientscoutenablecodes = códigos transitórios de ativação de scout retirados
 
@@ -2400,7 +2400,7 @@ account.transparency.signinsessionsincludingrevokedsessions = sessões de acesso
 
 account.transparency.signintomanageyourservices = entrar para gerenciar os seus serviços
 
-account.transparency.singlecapacityslotwithnoaccountid = única vaga de capacidade sem id de conta, id de instância ou rótulo
+account.transparency.singlecapacityslotwithnoaccountid = uma única vaga de capacidade sem id de conta, id de instância ou rótulo
 
 account.transparency.skeleton = handle normalizado
 
@@ -2428,7 +2428,7 @@ account.transparency.structureiscommitmentwhatweholdfor = a estrutura é o compr
 
 account.transparency.stuckalerted = alerta de travamento
 
-account.transparency.subject = sujeito
+account.transparency.subject = assunto
 
 account.transparency.submitted = enviado
 
@@ -2452,7 +2452,7 @@ account.transparency.transientauthenticationstate = estado transitório de auten
 
 account.transparency.transientbackupcredentialreservations = reservas transitórias de credencial de backup
 
-account.transparency.transientbrokerstate = estado transitório do broker
+account.transparency.transientbrokerstate = estado transitório do intermediário
 
 account.transparency.transientdeletionexportandcredentialchangeproofs = provas transitórias de exclusão, de exportação e de mudança de credencial
 
