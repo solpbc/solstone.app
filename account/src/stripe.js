@@ -58,6 +58,9 @@ export async function createCheckoutSession(env, {
   termsAssent = false,
   withdrawal = false,
   planTerms = '',
+  // A checkout with no session: it names our record of the purchase, not a sign-in, and Stripe
+  // asks for the email. { id, expiresAt (epoch seconds) }
+  guest = null,
 }) {
   if (!idempotencyKey) throw new Error('stripe checkout requires idempotency key');
   if (!BILLED_SERVICES.includes(service)) throw new Error('stripe checkout requires a billed service');
@@ -67,9 +70,10 @@ export async function createCheckoutSession(env, {
   // browser asks for: Checkout itself, and the customer it creates, whose preferred_locales
   // decides the language of receipts and invoices.
   body.set('locale', CONTRACT_LOCALE);
-  body.set('client_reference_id', accountId);
+  body.set('client_reference_id', guest ? `guest:${guest.id}` : accountId);
   body.set('subscription_data[metadata][service]', service);
-  body.set('subscription_data[metadata][account_id]', accountId);
+  if (guest) body.set('expires_at', String(guest.expiresAt));
+  else body.set('subscription_data[metadata][account_id]', accountId);
   // The approved wording under the subscription rules carries no discounted first period, so
   // with them on a paid plan takes no promotion code.
   const rules = subscriptionRulesOn(env);
@@ -90,7 +94,7 @@ export async function createCheckoutSession(env, {
     body.set('customer', customer);
   } else if (customerEmail) {
     body.set('customer_email', customerEmail);
-  } else {
+  } else if (!guest) {
     throw new Error('stripe checkout requires customer or customer_email');
   }
   return stripeRequest(env, '/checkout/sessions', {
@@ -131,6 +135,13 @@ export async function createPortalSession(env, { customer, returnUrl, subscripti
 export async function pinCustomerLocale(env, stripeCustomerId) {
   const body = new URLSearchParams();
   body.set('preferred_locales[0]', CONTRACT_LOCALE);
+  return stripeRequest(env, `/customers/${encodeURIComponent(stripeCustomerId)}`, { method: 'POST', body });
+}
+
+// The address a buyer corrected: later receipts go there.
+export async function updateCustomerEmail(env, stripeCustomerId, email) {
+  const body = new URLSearchParams();
+  body.set('email', email);
   return stripeRequest(env, `/customers/${encodeURIComponent(stripeCustomerId)}`, { method: 'POST', body });
 }
 

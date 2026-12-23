@@ -203,6 +203,9 @@ SUBSCRIPTION_RULES = "on"
 # out keeps the separate allow and pay pages. spb joins once the published privacy policy covers how
 # long a backup turn-on waits for its payment.
 ONE_PAGE_CHECKOUT = "sme spp"
+# Services sold on the turn-on page to someone who isn't signed in: "sme" or "". Needs the service
+# in ONE_PAGE_CHECKOUT. Turning it off stops new checkouts; ones already open still settle.
+GUEST_CHECKOUT = ""
 # /terms serves the combined services Terms of Service.
 # /legal, /services/backup/terms, and /services/processing/terms permanently redirect there.
 RELAY_GRANT_URL = "https://link.solstone.app"
@@ -259,6 +262,12 @@ simple = { limit = 120, period = 10 }
 name = "SPL_REACH_ISSUE_LIMIT"
 namespace_id = "26121001"
 simple = { limit = 4, period = 60 }
+
+# A tap on pay with no session, per caller IP. Counters are Cloudflare-local.
+[[ratelimits]]
+name = "GUEST_CHECKOUT_LIMIT"
+namespace_id = "26122201"
+simple = { limit = 5, period = 60 }
 
 [triggers]
 # 0 4 * * * is daily on purpose so the 15-day window cannot be missed; empty event.cron still falls through to retention.

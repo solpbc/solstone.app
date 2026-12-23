@@ -11,7 +11,6 @@ CREATE TABLE IF NOT EXISTS guest_purchases (
   id TEXT PRIMARY KEY,
   checkout_session_ref TEXT UNIQUE,
   handoff_hash TEXT NOT NULL UNIQUE,
-  handoff_payload_encrypted TEXT NOT NULL,
   handoff_expires_at INTEGER NOT NULL,
   handoff_consumed_at INTEGER,
   browser_token_hash TEXT NOT NULL,
@@ -20,15 +19,21 @@ CREATE TABLE IF NOT EXISTS guest_purchases (
   consent_disclosure_version TEXT NOT NULL,
   start_requested_at INTEGER,
   created_at INTEGER NOT NULL,
-  outcome TEXT NOT NULL DEFAULT '' CHECK (outcome IN ('', 'attaching', 'attached', 'refunding', 'refunded')),
+  outcome TEXT NOT NULL DEFAULT '' CHECK (outcome IN ('', 'attaching', 'attached', 'moving', 'refunding', 'refunded')),
   refund_reason TEXT CHECK (refund_reason IN ('covered', 'other')),
   account_id TEXT,
+  -- What the purchase itself added to that sign-in, so moving or refunding it removes only that.
   created_account INTEGER NOT NULL DEFAULT 0,
+  created_binding INTEGER NOT NULL DEFAULT 0,
   subscription_ref TEXT,
   stripe_customer_id TEXT,
   email_encrypted TEXT,
   email_hash TEXT,
   moves INTEGER NOT NULL DEFAULT 0,
+  -- The one correction of a mistyped address, while it is being carried out.
+  move_from_account_id TEXT,
+  move_email_encrypted TEXT,
+  move_email_hash TEXT,
   refunded_at INTEGER,
   refund_mailed_at INTEGER
 );

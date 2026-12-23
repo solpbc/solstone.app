@@ -1,4 +1,5 @@
 import { hashKey, timingSafeEqual } from './crypto.js';
+import { GUEST_REF_PREFIX, settleGuestCheckout } from './guest-checkout.js';
 import {
   attachSubscriptionStartRequest,
   getAccountByStripeCustomer,
@@ -282,7 +283,18 @@ export async function reconcileForService(service, env, accountId, nowMs, ctx, o
 }
 
 async function handleCheckoutCompleted(env, obj, nowMs, ctx) {
-  const accountId = obj?.client_reference_id || '';
+  const reference = obj?.client_reference_id || '';
+  // A purchase made without signing in names our record of it; the sign-in is decided first.
+  if (reference.startsWith(GUEST_REF_PREFIX)) {
+    await settleGuestCheckout(env, obj, {
+      nowMs, ctx, complete: (accountId) => completeCheckout(env, accountId, obj, nowMs, ctx),
+    });
+    return;
+  }
+  await completeCheckout(env, reference, obj, nowMs, ctx);
+}
+
+async function completeCheckout(env, accountId, obj, nowMs, ctx) {
   const stripeCustomerId = typeof obj?.customer === 'string' ? obj.customer : '';
   const subscriptionId = typeof obj?.subscription === 'string' ? obj.subscription : '';
   if (!accountId || !stripeCustomerId || !subscriptionId) return;

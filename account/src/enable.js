@@ -20,6 +20,8 @@ import {
   consumeServiceHandoff,
   findSpbSweepAudit,
   findServiceHandoffStatus,
+  findUniqueSmeBindingAccount,
+  getActiveDeletionForAccount,
   getAccountTransparencyRow,
   getEntitlement,
   getScoutApplicationByAccount,
@@ -101,6 +103,15 @@ import {
   startServiceCheckout,
   waitsForPayment,
 } from './service-checkout.js';
+import {
+  closeGuestCheckouts,
+  guestCheckoutOn,
+  guestHandoff,
+  openGuestCheckout,
+  rateLimited,
+  resumeGuestCheckout,
+} from './guest-checkout.js';
+import { startNowRequest } from './withdrawal-rules.js';
 import { SPP_SUBSCRIBE_URL, sppOnSale, sppPlanTerms } from './spp-service.js';
 
 const HANDOFF_POLL_MS = 1500;
@@ -1451,7 +1462,11 @@ export async function handleEnableSmeGet(req, env) {
   const resumeQuery = smeResumeQuery(nonce, instance, proof);
 
   const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  if (!session) {
+    return await guestSmeAllows(env, { nonce, instance, proof })
+      ? guestSmePage(env, { nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  }
 
   const csrf = await csrfToken(env);
   const payment = await canPayOnTurnOn(env, { tag: 'sme', accountId: session.account_id, instance }) ? {} : null;
@@ -1468,6 +1483,111 @@ export async function handleEnableSmeGet(req, env) {
   );
 }
 
+// A visitor with no session is offered the turn-on only with the journal's own signed proof.
+async function guestSmeAllows(env, { nonce, instance, proof }) {
+  return guestCheckoutOn(env) && proof.kind === 'supplied'
+    && serviceEnableProofAllows(env, { service: 'sme', accountId: '', instanceId: instance, nonce, proof });
+}
+
+// The sign-in that holds this journal for solstone.me, and whether it has the service.
+async function smeJournalHolder(env, instance, nowMs) {
+  const held = await findUniqueSmeBindingAccount(env.DB, instance);
+  if (!held || await getActiveDeletionForAccount(env.DB, held.accountId)) return { accountId: '', served: false };
+  const entitlement = await getEntitlement(env.DB, { accountId: held.accountId, service: SME_HOSTED_SERVICE });
+  return { accountId: held.accountId, served: isSmeEntitledToServe(entitlement, Math.floor(nowMs / 1000), env) };
+}
+
+// The text someone with no session agrees to differs from the signed-in one, so it has its own versions.
+const guestDisclosureBase = (env, paying) => `${disclosureBase(smeDisclosure(env), paying)}-guest`;
+const GUEST_ACCOUNT = 'guest';
+
+async function guestSmePage(env, { nonce, instance, proof, resumeQuery, problem = '', status = 200 }) {
+  const holder = await smeJournalHolder(env, instance, Date.now());
+  // Held by a sign-in that doesn't have it: that sign-in is the way to it.
+  if (holder.accountId && !holder.served) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  const covered = holder.served;
+  const resume = await signEnableResume(ENABLE_SME_PATH, resumeQuery, env);
+  const consentDisclosure = await signConsentDisclosure({
+    accountId: GUEST_ACCOUNT,
+    baseVersion: guestDisclosureBase(env, !covered),
+    instanceId: instance,
+    nonce,
+    service: 'sme',
+  }, env);
+  return applyProofHeaders(
+    noStoreHtml(renderEnableSmeConsent({
+      csrf: await csrfToken(env), nonce, instance, proof, consentDisclosure,
+      payment: covered ? null : { problem },
+      buyer: { signInHref: `/?next=${encodeURIComponent(resume.next)}&next_sig=${encodeURIComponent(resume.nextSig)}`, covered },
+    }), { status }),
+    true,
+  );
+}
+
+async function guestSmeConfirm(req, env, { form, nonce, instance, proof, resumeQuery }) {
+  if (!timingSafeEqual(form.get('csrf')?.toString() || '', await csrfToken(env))) return smeError(403);
+  const nowMs = Date.now();
+  const paying = isPayAction(form);
+  const handoffHash = await hashServiceHandoffNonce(nonce, env);
+  // Looked up before the proof, which can run out while someone is on Stripe's page.
+  let earlier;
+  try {
+    earlier = await resumeGuestCheckout(env, { handoffHash, instance });
+  } catch {
+    return smeError(503);
+  }
+  if (earlier.conflict) return smeError(409);
+  if (earlier.location) return redirect(earlier.location, 303, { 'Cache-Control': 'no-store' });
+  if (!await guestSmeAllows(env, { nonce, instance, proof })) return smeError(400, proof);
+
+  const holder = await smeJournalHolder(env, instance, nowMs);
+  if (holder.accountId && !holder.served) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  const again = (problem = '') => guestSmePage(env, { nonce, instance, proof, resumeQuery, problem, status: 400 });
+  const disclosureVersion = await verifyConsentDisclosure(
+    singleConsentDisclosureField(form),
+    { accountId: GUEST_ACCOUNT, baseVersion: guestDisclosureBase(env, paying), instanceId: instance, nonce, service: 'sme' },
+    env,
+  );
+  if (!disclosureVersion) return again();
+  if (await findServiceHandoffStatus(env.DB, { handoffHash, service: 'sme' })) return smeError(409);
+
+  // Already covered: nothing to pay. The consent goes on the sign-in that holds the journal.
+  if (holder.served) {
+    const bound = await upsertSmeBinding(env.DB, {
+      accountId: holder.accountId, instanceId: instance, nowMs,
+      consentAckedAt: nowMs, consentDisclosureVersion: disclosureVersion,
+    });
+    if (!bound) return smeError(409);
+    const answer = { service: 'sme', state: 'approved', approved_at: new Date(nowMs).toISOString() };
+    const inserted = await insertServiceHandoff(env.DB, {
+      handoffHash,
+      accountId: holder.accountId,
+      service: 'sme',
+      payloadEncrypted: await encryptEmail(JSON.stringify(answer), env),
+      createdAt: nowMs,
+      expiresAt: nowMs + HANDOFF_TTL_MS,
+    });
+    return inserted.ok ? noStoreHtml(renderEnableSmeDone()) : smeError(409);
+  }
+
+  // The page changed under them (the journal stopped being covered): show the one that takes payment.
+  if (!paying) return again();
+  const problem = paymentFormProblem(env, 'sme', form);
+  if (problem) return again(problem);
+  if (await rateLimited(req, env)) return smeError(503);
+  const opened = await openGuestCheckout(req, env, {
+    row: earlier.row,
+    handoffHash,
+    instance,
+    disclosureVersion,
+    startNow: startNowRequest(env, form),
+    priceId: env.STRIPE_PRICE_SME_ANNUAL,
+    nowMs,
+  });
+  if (!opened) return smeError(503);
+  return redirect(opened.location, 303, { 'Cache-Control': 'no-store', ...opened.headers });
+}
+
 export async function handleEnableSmeConfirm(req, env, ctx) {
   if (!originAllowed(req)) return noStoreResponse(forbidden());
   const form = await readForm(req);
@@ -1476,16 +1596,21 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   const nonce = (form.get('nonce')?.toString() || '').trim().toUpperCase();
   if (!NONCE_REGEX.test(nonce)) return smeError(400);
 
+  const session = await getValidSession(req, env, Date.now());
   if ((form.get('action')?.toString() || '') === 'cancel') {
-    return redirect('/', 303, { 'Cache-Control': 'no-store' });
+    const to = !session && guestCheckoutOn(env) ? `${ENABLE_SME_PATH}/stopped` : '/';
+    return redirect(to, 303, { 'Cache-Control': 'no-store' });
   }
 
   const instance = parseOptionalInstance(form);
   if (!instance) return smeError(400);
   const proof = classifyProof(form);
   const resumeQuery = smeResumeQuery(nonce, instance, proof);
-  const session = await getValidSession(req, env, Date.now());
-  if (!session) return signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  if (!session) {
+    return guestCheckoutOn(env) && proof.kind === 'supplied'
+      ? guestSmeConfirm(req, env, { form, nonce, instance, proof, resumeQuery })
+      : signInRedirect(env, ENABLE_SME_PATH, resumeQuery);
+  }
   const account = await getAccountTransparencyRow(env.DB, session.account_id);
   if (!account) {
     return redirect('/', 303, { 'Set-Cookie': clearSessionCookie(), 'Cache-Control': 'no-store' });
@@ -1555,6 +1680,15 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   const payable = paying && await canPayOnTurnOn(env, { tag: 'sme', accountId, instance });
   const problem = payable ? paymentFormProblem(env, 'sme', form) : '';
   if (problem) return askAgain({ payable, problem });
+  // A checkout this journal opened with no session is closed first, so it can't also be paid.
+  try {
+    const paidAsGuest = await closeGuestCheckouts(env, instance);
+    if (paidAsGuest && payable) {
+      return redirect(`${ENABLE_SME_PATH}/paid?p=${encodeURIComponent(paidAsGuest)}`, 303, { 'Cache-Control': 'no-store' });
+    }
+  } catch {
+    console.warn(JSON.stringify({ event: 'guest_checkout_close_failed' }));
+  }
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,
@@ -1617,6 +1751,10 @@ export async function handleHandoffSpa(req, env) {
     if (status && (status.consumed_at != null || status.expires_at <= nowMs)) {
       return handoffJson({ error: 'gone' }, { status: 410 });
     }
+    // Paid without signing in: the journal hears nothing until the purchase is on a sign-in.
+    const guest = status ? null : await guestHandoff(env, handoffHash, nowMs);
+    if (guest?.answer) return handoffJson(guest.answer, { headers: { Pragma: 'no-cache' } });
+    if (guest?.gone) return handoffJson({ error: 'gone' }, { status: 410 });
 
     const elapsed = Date.now() - started;
     if (elapsed >= HANDOFF_POLL_BUDGET_MS) break;

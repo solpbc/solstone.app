@@ -2729,11 +2729,157 @@ export async function deleteSplReachAbuseFlag(db, { instanceIdHash }) {
 
 // --- Purchases started without a session (0065) ---
 
-export async function isGuestSubscription(db, { accountId, subscriptionRef }) {
-  if (!subscriptionRef) return false;
+// The customer a purchase with no session made. Its confirmation says how to sign in.
+export async function isGuestCustomer(db, { accountId, stripeCustomerId }) {
+  if (!stripeCustomerId) return false;
   const row = await db
-    .prepare('SELECT 1 FROM guest_purchases WHERE subscription_ref = ? AND account_id = ?')
-    .bind(subscriptionRef, accountId)
+    .prepare('SELECT 1 FROM stripe_customers WHERE account_id = ? AND stripe_customer_id = ? AND guest = 1')
+    .bind(accountId, stripeCustomerId)
     .first();
   return Boolean(row);
+}
+
+// Buying solstone.me without signing in: one row per turn-on, kept for two days at most.
+export async function insertGuestPurchase(db, row) {
+  const result = await db
+    .prepare(
+      `INSERT INTO guest_purchases (
+         id, handoff_hash, handoff_expires_at, browser_token_hash, instance_id,
+         consent_acked_at, consent_disclosure_version, start_requested_at, created_at
+       ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(handoff_hash) DO NOTHING`
+    )
+    .bind(
+      row.id, row.handoff_hash, row.handoff_expires_at, row.browser_token_hash, row.instance_id,
+      row.consent_acked_at, row.consent_disclosure_version, row.start_requested_at, row.created_at,
+    )
+    .run();
+  return result.meta.changes > 0;
+}
+
+const GUEST_LOOKUPS = Object.freeze(['id', 'handoff_hash', 'browser_token_hash', 'subscription_ref']);
+
+export async function findGuestPurchase(db, column, value) {
+  if (!GUEST_LOOKUPS.includes(column)) throw new Error('unknown guest purchase lookup');
+  if (!value) return null;
+  const row = await db
+    .prepare(`SELECT * FROM guest_purchases WHERE ${column} = ? ORDER BY created_at DESC`)
+    .bind(value)
+    .first();
+  return row || null;
+}
+
+// Checkouts for this journal that nobody has been told are paid.
+export async function listUnpaidGuestPurchases(db, instanceId) {
+  const { results } = await db
+    .prepare(`SELECT id, checkout_session_ref FROM guest_purchases WHERE instance_id = ? AND outcome = '' AND checkout_session_ref IS NOT NULL`)
+    .bind(instanceId)
+    .all();
+  return results || [];
+}
+
+const GUEST_FIELDS = Object.freeze([
+  'checkout_session_ref', 'handoff_expires_at', 'browser_token_hash', 'consent_acked_at',
+  'consent_disclosure_version', 'start_requested_at', 'created_at', 'outcome', 'refund_reason',
+  'account_id', 'created_account', 'created_binding', 'subscription_ref', 'stripe_customer_id',
+  'email_encrypted', 'email_hash', 'moves', 'move_from_account_id', 'move_email_encrypted',
+  'move_email_hash', 'refunded_at', 'refund_mailed_at',
+]);
+
+// `from`, when given, is the outcome the row must still have, so two deliveries can't both decide.
+export async function updateGuestPurchase(db, id, fields, { from = null } = {}) {
+  const names = Object.keys(fields);
+  if (names.length === 0 || names.some((name) => !GUEST_FIELDS.includes(name))) {
+    throw new Error('unknown guest purchase field');
+  }
+  const result = await db
+    .prepare(`UPDATE guest_purchases SET ${names.map((name) => `${name} = ?`).join(', ')}
+      WHERE id = ?${from === null ? '' : ' AND outcome = ?'}`)
+    .bind(...names.map((name) => fields[name]), id, ...(from === null ? [] : [from]))
+    .run();
+  return result.meta.changes > 0;
+}
+
+// The journal collects its answer once.
+export async function consumeGuestHandoff(db, { id, nowMs }) {
+  const result = await db
+    .prepare(
+      `UPDATE guest_purchases SET handoff_consumed_at = ?
+       WHERE id = ? AND handoff_consumed_at IS NULL AND handoff_expires_at > ?
+         AND outcome IN ('attached', 'moving')`
+    )
+    .bind(nowMs, id, nowMs)
+    .run();
+  return result.meta.changes > 0;
+}
+
+export async function listStuckGuestPurchases(db, createdBefore) {
+  const { results } = await db
+    .prepare(
+      `SELECT subscription_ref, stripe_customer_id, outcome FROM guest_purchases
+       WHERE created_at < ? AND outcome IN ('attaching', 'moving', 'refunding')`
+    )
+    .bind(createdBefore)
+    .all();
+  return results || [];
+}
+
+export async function sweepGuestPurchaseRows(db, { unpaidBefore, anyBefore }) {
+  await db.prepare(`DELETE FROM guest_purchases WHERE outcome = '' AND created_at < ?`).bind(unpaidBefore).run();
+  await db.prepare('DELETE FROM guest_purchases WHERE created_at < ?').bind(anyBefore).run();
+}
+
+// Moves what a purchase put on one sign-in to another, all at once.
+export async function moveGuestPurchaseRecords(db, purchase, { toAccountId, nowMs }) {
+  const from = purchase.move_from_account_id;
+  await db.batch([
+    db.prepare('UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ?')
+      .bind(toAccountId, purchase.stripe_customer_id),
+    db.prepare('DELETE FROM sme_bindings WHERE account_id = ? AND instance_id = ?')
+      .bind(from, purchase.instance_id),
+    db.prepare(
+      `INSERT INTO sme_bindings (account_id, instance_id, created_at, last_seen_at, consent_acked_at, consent_disclosure_version)
+       VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT(account_id, instance_id) DO UPDATE SET
+         consent_acked_at = excluded.consent_acked_at,
+         consent_disclosure_version = excluded.consent_disclosure_version`
+    ).bind(toAccountId, purchase.instance_id, nowMs, nowMs, purchase.consent_acked_at, purchase.consent_disclosure_version),
+    db.prepare('UPDATE subscription_start_requests SET account_id = ? WHERE subscription_ref = ?')
+      .bind(toAccountId, purchase.subscription_ref),
+    db.prepare(
+      `UPDATE guest_purchases SET account_id = ?, email_encrypted = move_email_encrypted,
+         email_hash = move_email_hash, moves = 1 WHERE id = ?`
+    ).bind(toAccountId, purchase.id),
+  ]);
+}
+
+export async function removeGuestPurchaseRecords(db, purchase) {
+  await db.batch([
+    db.prepare('DELETE FROM stripe_customers WHERE stripe_customer_id = ?').bind(purchase.stripe_customer_id),
+    db.prepare('DELETE FROM subscription_start_requests WHERE subscription_ref = ?').bind(purchase.subscription_ref),
+    // A binding the sign-in already had before the purchase stays.
+    ...(purchase.created_binding
+      ? [db.prepare('DELETE FROM sme_bindings WHERE account_id = ? AND instance_id = ?')
+        .bind(purchase.account_id, purchase.instance_id)]
+      : []),
+  ]);
+}
+
+// A sign-in a purchase made, once the purchase has left it and nothing else ever reached it.
+export async function deleteUnusedAccount(db, accountId) {
+  const used = [
+    'sessions', 'passkey_credentials', 'stripe_customers', 'sme_bindings', 'spl_bindings', 'spb_bindings',
+    'spp_bindings', 'scout_applications',
+  ].map((table) => `EXISTS (SELECT 1 FROM ${table} WHERE account_id = ?1)`);
+  used.push(`EXISTS (SELECT 1 FROM entitlements WHERE account_id = ?1 AND status IN ('active', 'past_due'))`);
+  used.push('EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1)');
+  used.push('(SELECT COUNT(*) FROM account_emails WHERE account_id = ?1) > 1');
+  const row = await db.prepare(`SELECT ${used.join(' OR ')} AS used`).bind(accountId).first();
+  if (row?.used) return false;
+  await db.batch([
+    db.prepare('UPDATE accounts SET primary_email_id = NULL WHERE id = ?').bind(accountId),
+    db.prepare('DELETE FROM account_emails WHERE account_id = ?').bind(accountId),
+    db.prepare('DELETE FROM accounts WHERE id = ?').bind(accountId),
+  ]);
+  return true;
 }

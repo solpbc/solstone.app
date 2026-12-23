@@ -14,7 +14,8 @@ import {
   selectRenewalCatchUpCandidatePage,
   selectRenewalOneOffCandidatePage,
   thanksNoteRuledOut,
-  isGuestSubscription,
+  findGuestPurchase,
+  isGuestCustomer,
 } from './db.js';
 import { sendRenewalNoticeEmail } from './email.js';
 import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
@@ -569,6 +570,11 @@ export async function resolvePrimaryAddress(env, accountId) {
   }
 }
 
+async function typedAddress(env, subscriptionRef) {
+  const purchase = await findGuestPurchase(env.DB, 'subscription_ref', subscriptionRef);
+  return purchase?.email_encrypted ? decryptEmail(purchase.email_encrypted, env) : null;
+}
+
 export async function maybeSendSubscriptionAck(env, { accountId, tag, status, sourceRef, subscription = null }) {
   if (status !== 'active') return;
   const nowMs = Date.now();
@@ -626,7 +632,11 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
       return;
     }
 
-    const address = await resolvePrimaryAddress(env, accountId);
+    // A purchase made without signing in is confirmed to the address typed at checkout, which the
+    // purchase's page names, while we still hold the record of it.
+    const guest = await isGuestCustomer(env.DB, { accountId, stripeCustomerId: sub.customer });
+    const address = (guest ? await typedAddress(env, sourceRef) : null)
+      || await resolvePrimaryAddress(env, accountId);
     if (!address) {
       await logSkip(env, { kind: 'ack', accountId, service: hostedService, reason: 'no_email' });
       return;
@@ -641,7 +651,7 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
         ? { purchasedAt: parsed.startDate }
         : null,
       rules: subscriptionRulesOn(env),
-      guest: await isGuestSubscription(env.DB, { accountId, subscriptionRef: sourceRef }),
+      guest,
     });
     if (!rendered) {
       await logSkip(env, { kind: 'ack', accountId, service: hostedService, reason: 'stripe_unusable' });

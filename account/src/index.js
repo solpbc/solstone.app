@@ -63,6 +63,7 @@ import {
   resumeCarriesProof,
   verifyEnableResume,
 } from './enable.js';
+import { handleGuestEmailMove, handleGuestPaid, handleGuestStopped, sweepGuestPurchases } from './guest-checkout.js';
 import {
   handleMintDispatchToken,
 } from './devices.js';
@@ -707,6 +708,14 @@ async function routeRequest(req, env, ctx) {
         return env.PDS_ENABLED === 'true' ? english(confirm) : confirm();
       }
 
+      // Buying without signing in: the page Stripe returns to, the one for a buyer who backed
+      // out, and the one correction of a mistyped address.
+      if (parts.length === 4 && parts[1] === 'enable' && parts[2] === 'solstone-me') {
+        if (parts[3] === 'paid' && req.method === 'GET') return handleGuestPaid(req, env);
+        if (parts[3] === 'stopped' && req.method === 'GET') return handleGuestStopped();
+        if (parts[3] === 'email' && req.method === 'POST') return handleGuestEmailMove(req, env, ctx);
+      }
+
       if (
         parts.length === 3 &&
         parts[1] === 'handoff' &&
@@ -1348,6 +1357,11 @@ export default {
   async scheduled(event, env, ctx) {
     return english(async () => {
       if (event.cron === DELETION_CRON) {
+        try {
+          await sweepGuestPurchases(env);
+        } catch (error) {
+          console.error(JSON.stringify({ event: 'guest_purchase_sweep_failed', error_type: error?.name || 'Error' }));
+        }
         try {
           await runAccountDeletionCoordinator(env);
           await runSpbEraseJobs(env, ctx);
