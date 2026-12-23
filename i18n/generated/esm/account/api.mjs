@@ -1968,8 +1968,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.emails.enteritbelow": {
-    resourceKey: "m6163636f756e742e656d61696c732e656e746572697462656c6f77",
+  "account.emails.enteritbelow.v2": {
+    resourceKey: "m6163636f756e742e656d61696c732e656e746572697462656c6f772e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -4054,8 +4054,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.portal.whatsolpbckeepsisinthe": {
-    resourceKey: "m6163636f756e742e706f7274616c2e77686174736f6c7062636b656570736973696e746865",
+  "account.portal.whatsolpbckeepsisinthe.v2": {
+    resourceKey: "m6163636f756e742e706f7274616c2e77686174736f6c7062636b656570736973696e7468652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5895,8 +5895,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.theresnokeytorevealbydesignnotbypromise": {
-    resourceKey: "m6163636f756e742e73657276696365732e7468657265736e6f6b6579746f72657665616c627964657369676e6e6f74627970726f6d697365",
+  "account.services.theresnokeytorevealbydesignnotbypromise.v2": {
+    resourceKey: "m6163636f756e742e73657276696365732e7468657265736e6f6b6579746f72657665616c627964657369676e6e6f74627970726f6d6973652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6458,8 +6458,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.signin.itexpires10minutesafterwesentit": {
-    resourceKey: "m6163636f756e742e7369676e696e2e69746578706972657331306d696e757465736166746572776573656e746974",
+  "account.signin.itexpires10minutesafterwesentit.v2": {
+    resourceKey: "m6163636f756e742e7369676e696e2e69746578706972657331306d696e757465736166746572776573656e7469742e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6842,8 +6842,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.support.replyingorchoosingistillneedhelpcancelsthis": {
-    resourceKey: "m6163636f756e742e737570706f72742e7265706c79696e676f7263686f6f73696e67697374696c6c6e65656468656c7063616e63656c7374686973",
+  "account.support.replyingorchoosingistillneedhelpcancelsthis.v2": {
+    resourceKey: "m6163636f756e742e737570706f72742e7265706c79696e676f7263686f6f73696e67697374696c6c6e65656468656c7063616e63656c73746869732e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7125,8 +7125,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.support.youcanfollowitrighthere": {
-    resourceKey: "m6163636f756e742e737570706f72742e796f7563616e666f6c6c6f776974726967687468657265",
+  "account.support.youcanfollowitrighthere.v2": {
+    resourceKey: "m6163636f756e742e737570706f72742e796f7563616e666f6c6c6f7769747269676874686572652e7632",
     formatIntent: "text",
     arguments: [
     ],

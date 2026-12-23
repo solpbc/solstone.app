@@ -520,7 +520,7 @@ account.emails.email = อีเมล
 
 account.emails.emailaddresses = ที่อยู่อีเมล
 
-account.emails.enteritbelow = { $slot-1 } ป้อนรหัสด้านล่าง
+account.emails.enteritbelow.v2 =  ป้อนรหัสด้านล่าง
 
 account.emails.n6digitcode = รหัส 6 หลัก
 
@@ -1088,7 +1088,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = เราไม�
 
 account.portal.whatleavesyourdevice = ข้อมูลที่ออกจากอุปกรณ์ของคุณ
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } ข้อมูลที่ { $slot-2 } เก็บไว้ระบุใน
+account.portal.whatsolpbckeepsisinthe.v2 = . ข้อมูลที่ { $slot-1 } เก็บไว้ระบุใน
 
 account.portal.whatsolpbckeepsisinthe2 = ข้อมูลที่ { $slot-1 } เก็บไว้ระบุใน
 
@@ -1536,7 +1536,7 @@ account.services.thepublicrecordispermanent2 = รายการข้อมู
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = รีเลย์ส่งต่อไบต์ที่เข้ารหัสโดยอ่านไม่ได้ { $slot-1 } เป็นผู้ดำเนินการ แต่
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ระบบออกแบบให้ไม่มีคีย์ที่เปิดเผยได้ เรื่องนี้จึงไม่ขึ้นอยู่กับคำสัญญา
+account.services.theresnokeytorevealbydesignnotbypromise.v2 =  ระบบออกแบบให้ไม่มีคีย์ที่เปิดเผยได้ เรื่องนี้จึงไม่ขึ้นอยู่กับคำสัญญา
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = บริการเสริมเหล่านี้ { $slot-1 } ดำเนินการให้คุณ เปิดเมื่อมีประโยชน์และปิดได้ทุกเมื่อ คุณใช้ solstone ได้โดยไม่ต้องเปิดบริการเหล่านี้
 
@@ -1708,7 +1708,7 @@ account.signin.howyougetintothispagemanage = วิธีเข้าใช้�
 
 account.signin.howyousigninaddmorethan = วิธีที่คุณใช้ลงชื่อเข้าใช้ เพิ่มได้มากกว่า 1 วิธีเผื่อสำรองหรือใช้บนอุปกรณ์อีกเครื่อง
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } รหัสจะหมดอายุ 10 นาทีหลังเราส่ง
+account.signin.itexpires10minutesafterwesentit.v2 =  รหัสจะหมดอายุ 10 นาทีหลังเราส่ง
 
 account.signin.makeprimary = ตั้งเป็นอีเมลหลัก
 
@@ -1824,7 +1824,7 @@ account.support.reply = ตอบกลับ
 
 account.support.replycouldnotbeconfirmedfileswere = ยืนยันการตอบกลับไม่ได้ ระบบยังไม่ได้ส่งไฟล์
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } การตอบกลับหรือเลือก "ยังต้องการความช่วยเหลือ" จะยกเลิกการลบนี้
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 =  การตอบกลับหรือเลือก "ยังต้องการความช่วยเหลือ" จะยกเลิกกำหนดการนี้
 
 account.support.request2 = คำขอ #
 
@@ -1916,7 +1916,7 @@ account.support.whatsgoingon = เกิดอะไรขึ้น?
 
 account.support.whichproduct = ผลิตภัณฑ์ไหน?
 
-account.support.youcanfollowitrighthere = { $slot-1 } คุณติดตามคำขอได้ที่นี่
+account.support.youcanfollowitrighthere.v2 =  คุณติดตามคำขอได้ที่นี่
 
 account.support.yourservices2 = บริการของคุณ
 

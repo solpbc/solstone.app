@@ -4792,8 +4792,8 @@
       "resource": "m6163636f756e742e656d61696c732e656e746572697462656c6f77",
       "namespace": "account.emails",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.emails.enteritbelow.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -4803,6 +4803,18 @@
           "value": "."
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "account.emails.enteritbelow.v2",
+      "resource": "m6163636f756e742e656d61696c732e656e746572697462656c6f772e7632",
+      "namespace": "account.emails.enteritbelow",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -9526,8 +9538,8 @@
       "resource": "m6163636f756e742e706f7274616c2e77686174736f6c7062636b656570736973696e746865",
       "namespace": "account.portal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.portal.whatsolpbckeepsisinthe.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -9538,6 +9550,24 @@
         },
         {
           "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.portal.whatsolpbckeepsisinthe.v2",
+      "resource": "m6163636f756e742e706f7274616c2e77686174736f6c7062636b656570736973696e7468652e7632",
+      "namespace": "account.portal.whatsolpbckeepsisinthe",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
           "kind": "mark-word",
           "value": "sol pbc"
         }
@@ -14745,8 +14775,8 @@
       "resource": "m6163636f756e742e73657276696365732e7468657265736e6f6b6579746f72657665616c627964657369676e6e6f74627970726f6d697365",
       "namespace": "account.services",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.services.theresnokeytorevealbydesignnotbypromise.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -14756,6 +14786,18 @@
           "value": "."
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "account.services.theresnokeytorevealbydesignnotbypromise.v2",
+      "resource": "m6163636f756e742e73657276696365732e7468657265736e6f6b6579746f72657665616c627964657369676e6e6f74627970726f6d6973652e7632",
+      "namespace": "account.services.theresnokeytorevealbydesignnotbypromise",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -16006,8 +16048,8 @@
       "resource": "m6163636f756e742e7369676e696e2e69746578706972657331306d696e757465736166746572776573656e746974",
       "namespace": "account.signin",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.signin.itexpires10minutesafterwesentit.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -16017,6 +16059,18 @@
           "value": "."
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "account.signin.itexpires10minutesafterwesentit.v2",
+      "resource": "m6163636f756e742e7369676e696e2e69746578706972657331306d696e757465736166746572776573656e7469742e7632",
+      "namespace": "account.signin.itexpires10minutesafterwesentit",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -16786,8 +16840,8 @@
       "resource": "m6163636f756e742e737570706f72742e7265706c79696e676f7263686f6f73696e67697374696c6c6e65656468656c7063616e63656c7374686973",
       "namespace": "account.support",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.support.replyingorchoosingistillneedhelpcancelsthis.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -16797,6 +16851,18 @@
           "value": "."
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "account.support.replyingorchoosingistillneedhelpcancelsthis.v2",
+      "resource": "m6163636f756e742e737570706f72742e7265706c79696e676f7263686f6f73696e67697374696c6c6e65656468656c7063616e63656c73746869732e7632",
+      "namespace": "account.support.replyingorchoosingistillneedhelpcancelsthis",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -17370,8 +17436,8 @@
       "resource": "m6163636f756e742e737570706f72742e796f7563616e666f6c6c6f776974726967687468657265",
       "namespace": "account.support",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.support.youcanfollowitrighthere.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -17381,6 +17447,18 @@
           "value": "."
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "account.support.youcanfollowitrighthere.v2",
+      "resource": "m6163636f756e742e737570706f72742e796f7563616e666f6c6c6f7769747269676874686572652e7632",
+      "namespace": "account.support.youcanfollowitrighthere",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {

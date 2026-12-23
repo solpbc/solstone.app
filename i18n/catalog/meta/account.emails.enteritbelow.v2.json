@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message. It continues the page's sentence right after the email address the code was sent to, so its text starts with the mark that ends that sentence: a full stop in English, or the language's own mark. A language that only separates sentences with a space (Thai) starts with a no-break space (U+00A0), because an ordinary space at the start of a message is trimmed.",
+  "context": "html.js: renderEmailVerify",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "5a8150df307f7342b6dd85bc9a62422da8c542e0691dbae2fff731c2b479ecc3",
+  "risk": "account",
+  "auto_merge": true
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Account portal message. It continues the page's sentence right after the link to the terms, so its text starts with the full stop that ends the sentence before it. That sentence (\"by turning this on, you agree to the terms\") is a legal message that stays English in every language, so every language starts here with a full stop. When that sentence is translated, change the mark to the language's own.",
+  "context": "html.js: turnOnFooter",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "0c358fc72ec85de5b0838df572e3741ff839a5057233cae2c436c7995b6b4bf5",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    }
+  ]
+}

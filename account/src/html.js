@@ -251,7 +251,7 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
     ? `<input type="hidden" name="email" value="${escAttr(email)}">`
     : `<input type="email" name="email" value="${escAttr(emailInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const subhead = email
-    ? `${htmlText('account.signin.codesentto')} <strong>${escapedEmail}</strong>${htmlText('account.signin.itexpires10minutesafterwesentit')}`
+    ? `${htmlText('account.signin.codesentto')} <strong>${escapedEmail}</strong>${htmlText('account.signin.itexpires10minutesafterwesentit.v2')}`
     : t('account.signin.enteryouremailand6digitcode');
   return layout({
     title: t('account.signin.verifyyourcode'),
@@ -350,7 +350,7 @@ function turnOnLead(service, instance = '') {
 // alias), and the privacy-policy anchor for what sol pbc keeps.
 function turnOnFooter({ paid, policyAnchor }) {
   const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${htmlText('account.portal.whatsolpbckeepsisinthe')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
+  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${htmlText('account.portal.whatsolpbckeepsisinthe.v2')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
 }
 
 function restorePolicyFooter(policyAnchor) {
@@ -929,7 +929,7 @@ ${brandlock()}
 <div class="card">
   ${beat(IC_NET, t('account.services.yourownnetworkalwaysfree'), t('account.services.onsamewifioroveryourown'))}
   ${beat(IC_GLOBE, t('account.services.yourprivatenetworkfromanywhere'), t('account.services.solpbcrunsblindrelaysoyour2'))}
-  ${beat(IC_VAULT, t('account.services.blindbyconstruction'), "" + htmlText('account.services.therelaypassesalongencryptedbytesitcantreadsol') + " <strong>" + htmlText('account.services.cannotseeyourtraffic') + "</strong>" + htmlText('account.services.theresnokeytorevealbydesignnotbypromise') + "")}
+  ${beat(IC_VAULT, t('account.services.blindbyconstruction'), "" + htmlText('account.services.therelaypassesalongencryptedbytesitcantreadsol') + " <strong>" + htmlText('account.services.cannotseeyourtraffic') + "</strong>" + htmlText('account.services.theresnokeytorevealbydesignnotbypromise.v2') + "")}
 </div>
 <div class="card">
   <div class="pricecard">
@@ -2295,7 +2295,7 @@ export function renderEmailVerify({
     ? `<input type="hidden" name="address" value="${escAttr(address)}">`
     : `<input type="email" name="address" value="${escAttr(addressInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const subhead = address
-    ? `${htmlText('account.emails.wesentacodeto')} <strong>${esc(address)}</strong>${htmlText('account.emails.enteritbelow')}`
+    ? `${htmlText('account.emails.wesentacodeto')} <strong>${esc(address)}</strong>${htmlText('account.emails.enteritbelow.v2')}`
     : t('account.email.enteremailaddressand6digitcode');
   return layout({
     title: t('account.email.verifyemail'),

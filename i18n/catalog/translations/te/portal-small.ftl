@@ -264,7 +264,7 @@ account.emails.email = ఈమెయిల్
 
 account.emails.emailaddresses = ఈమెయిల్ చిరునామాలు
 
-account.emails.enteritbelow = { $slot-1 } దాన్ని కింద నమోదు చేయండి.
+account.emails.enteritbelow.v2 = . కోడ్‌ను కింద నమోదు చేయండి.
 
 account.emails.n6digitcode = 6 అంకెల కోడ్
 
@@ -829,7 +829,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = మీ జర్
 
 account.portal.whatleavesyourdevice = మీ పరికరం నుండి బయటకు వెళ్ళేది
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } ఉంచే వివరాల కోసం చూడండి:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } ఉంచే వివరాల కోసం చూడండి:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } ఉంచే వివరాల కోసం చూడండి:
 
@@ -1197,7 +1197,7 @@ account.services.thepublicrecordispermanent2 = పబ్లిక్ రిక�
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను పంపిస్తుంది. వాటిని రిలే చదవడం సాధ్యం కాదు. { $slot-1 } దాన్ని నడుపుతుంది కానీ
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } బయటపెట్టడానికి కీ లేదు. వ్యవస్థను అలానే రూపొందించారు, ఇది కేవలం వాగ్దానం కాదు.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . బయటపెట్టడానికి కీ లేదు. అందుకు కారణం రూపకల్పనే, వాగ్దానం కాదు.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ఇవి { $slot-1 } మీ కోసం నడిపే ఐచ్ఛిక భాగాలు. పనికొస్తే ఒకదాన్ని ఆన్ చేయండి, కావాలనుకున్నప్పుడు ఆఫ్ చేయండి. solstone వాడటానికి ఇక్కడిది ఏదీ తప్పనిసరి కాదు.
 
@@ -1369,7 +1369,7 @@ account.signin.howyougetintothispagemanage = మీ సేవలు నిర్
 
 account.signin.howyousigninaddmorethan = మీరు సైన్ ఇన్ చేసే విధానం. అవసరానికి మరొకటి ఉండేలా లేదా రెండో పరికరంలో వాడటానికి ఒకటి కంటే ఎక్కువ పాస్‌కీలు జోడించండి.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } మేము దాన్ని పంపిన 10 నిమిషాల తర్వాత దాని గడువు అయిపోతుంది.
+account.signin.itexpires10minutesafterwesentit.v2 = . మేము దాన్ని పంపిన 10 నిమిషాల తర్వాత దాని గడువు అయిపోతుంది.
 
 account.signin.makeprimary = ప్రధాన చిరునామాగా చేయండి
 
@@ -1485,7 +1485,7 @@ account.support.reply = సమాధానం ఇవ్వండి
 
 account.support.replycouldnotbeconfirmedfileswere = సమాధానాన్ని నిర్ధారించడం సాధ్యం కాలేదు. ఫైళ్ళు పంపబడలేదు.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } సమాధానం ఇవ్వడం లేదా "నాకు ఇంకా సహాయం కావాలి" ఎంచుకోవడం దీన్ని రద్దు చేస్తుంది.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . సమాధానం ఇవ్వడం లేదా "నాకు ఇంకా సహాయం కావాలి" ఎంచుకోవడం దీన్ని రద్దు చేస్తుంది.
 
 account.support.request2 = అభ్యర్థన #
 
@@ -1577,7 +1577,7 @@ account.support.whatsgoingon = ఏమి జరుగుతోంది?
 
 account.support.whichproduct = ఏ ఉత్పత్తి?
 
-account.support.youcanfollowitrighthere = { $slot-1 } మీరు దాన్ని ఇక్కడే అనుసరించవచ్చు.
+account.support.youcanfollowitrighthere.v2 = . మీరు దాన్ని ఇక్కడే అనుసరించవచ్చు.
 
 account.support.yourservices2 = మీ సేవలు
 

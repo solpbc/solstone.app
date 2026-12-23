@@ -520,7 +520,7 @@ account.emails.email = အီးမေးလ်လိပ်စာ
 
 account.emails.emailaddresses = အီးမေးလ်လိပ်စာများ
 
-account.emails.enteritbelow = { $slot-1 } အောက်တွင် ထည့်ပါ။
+account.emails.enteritbelow.v2 = ။ အောက်တွင် ထည့်ပါ။
 
 account.emails.n6digitcode = ဂဏန်း 6 လုံးပါ ကုဒ်
 
@@ -1088,7 +1088,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = ဖတ်၍ရ�
 
 account.portal.whatleavesyourdevice = စက်မှ မည်သည့်အရာ ထွက်သွားသနည်း
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 
@@ -1536,7 +1536,7 @@ account.services.thepublicrecordispermanent2 = အများသုံးမှ
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = ရီလေးက ၎င်းမဖတ်နိုင်သည့် ကုဒ်ဝှက်ဘိုက်များကို ဖြတ်သန်းပို့သည်။ { $slot-1 } က ၎င်းကို လည်ပတ်ပေးသော်လည်း
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } ကတိပေးထားရုံ မဟုတ်ပါ။ ဖွဲ့စည်းပုံအရ ဖော်ပြပေးနိုင်သည့် ကီး မရှိပါ။
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = ။ ကတိပေးထားရုံ မဟုတ်ပါ။ ဖွဲ့စည်းပုံအရ ဖော်ပြပေးနိုင်သည့် ကီး မရှိပါ။
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = { $slot-1 } လည်ပတ်ပေးသည့် ရွေးချယ်နိုင်သော အစိတ်အပိုင်းများ ဖြစ်သည်။ လိုအပ်လျှင် ဖွင့်ပါ၊ အချိန်မရွေး ပိတ်နိုင်သည်။ solstone သုံးရန် ဤထဲရှိ မည်သည့်အရာမျှ မလိုအပ်ပါ။
 
@@ -1708,7 +1708,7 @@ account.signin.howyougetintothispagemanage = ဝန်ဆောင်မှု�
 
 account.signin.howyousigninaddmorethan = လက်မှတ်ထိုးဝင်ပုံ။ အရန်အဖြစ် သို့မဟုတ် ဒုတိယစက်အတွက် တစ်ခုထက်ပိုပြီး ထည့်နိုင်သည်။
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } ပို့လိုက်သည့်အချိန်မှ 10 မိနစ်အကြာ သက်တမ်းကုန်မည်။
+account.signin.itexpires10minutesafterwesentit.v2 = ။ ပို့လိုက်သည့်အချိန်မှ 10 မိနစ်အကြာ သက်တမ်းကုန်မည်။
 
 account.signin.makeprimary = အဓိကအဖြစ် သတ်မှတ်
 
@@ -1824,7 +1824,7 @@ account.support.reply = အကြောင်းပြန်
 
 account.support.replycouldnotbeconfirmedfileswere = အကြောင်းပြန်စာကို အတည်မပြုနိုင်ပါ။ ဖိုင်များကို မပို့ခဲ့ပါ။
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤအရာကို ပယ်ဖျက်မည်။
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = ။ အကြောင်းပြန်ခြင်း သို့မဟုတ် "အကူအညီ လိုနေသေးသည်" ကို ရွေးခြင်းသည် ဤအရာကို ပယ်ဖျက်မည်။
 
 account.support.request2 = တောင်းဆိုချက် #
 
@@ -1916,7 +1916,7 @@ account.support.whatsgoingon = မည်သည့်အရာ ဖြစ်နေ
 
 account.support.whichproduct = မည်သည့်ထုတ်ကုန်နည်း။
 
-account.support.youcanfollowitrighthere = { $slot-1 } ဤနေရာတွင်ပင် အခြေအနေကို ကြည့်နိုင်ပါသည်။
+account.support.youcanfollowitrighthere.v2 = ။ ဤနေရာတွင်ပင် အခြေအနေကို ကြည့်နိုင်ပါသည်။
 
 account.support.yourservices2 = သင့်ဝန်ဆောင်မှုများ
 

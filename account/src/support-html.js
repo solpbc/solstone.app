@@ -57,7 +57,7 @@ export function renderSupportDetail({ request, messages = [], attachments = [], 
 ${supportNotices(notices)}
 ${renderOutcome(outcome)}
 <p class="meta">${esc(supportStatusLabel(request.status))}</p>
-${request.closeScheduledAtMs != null ? `<p class="notice">${htmlText('account.support.detailsarescheduledtoberemovedon')} ${esc(formatDate(request.closeScheduledAtMs))}${htmlText('account.support.replyingorchoosingistillneedhelpcancelsthis')}</p>` : ''}
+${request.closeScheduledAtMs != null ? `<p class="notice">${htmlText('account.support.detailsarescheduledtoberemovedon')} ${esc(formatDate(request.closeScheduledAtMs))}${htmlText('account.support.replyingorchoosingistillneedhelpcancelsthis.v2')}</p>` : ''}
 <h2>${htmlText('account.support.messages')}</h2>${messageRows ? `<div class="group">${messageRows}</div>` : '<p>' + htmlText('account.support.nomessages') + '</p>'}
 <h2>${htmlText('account.support.attachments')}</h2>${attachments.length ? `<div class="group">${attachmentRows}</div>` : attachmentRows}
 ${actions}`);
@@ -181,7 +181,7 @@ function renderCreateSection(section, csrf) {
   const values = section.values || {};
   if (section.outcome?.requiresReview && !section.restartKeys) return `${renderOutcome(section.outcome)}<p><a class="btn secondary" href="/support">${htmlText('account.support.reviewrequestagain')}</a></p>`;
   return `${section.message ? `<p class="notice">${esc(section.message)}</p>` : ''}${renderOutcome(section.outcome)}
-${section.createConfirmation ? `<p class="notice">${htmlText('account.support.gotitthisisrequest')}${esc(section.createConfirmation.id)}${htmlText('account.support.youcanfollowitrighthere')}</p><p><a href="/support/${escAttr(section.createConfirmation.id)}">${htmlText('account.support.viewrequest')}</a></p>` : ''}
+${section.createConfirmation ? `<p class="notice">${htmlText('account.support.gotitthisisrequest')}${esc(section.createConfirmation.id)}${htmlText('account.support.youcanfollowitrighthere.v2')}</p><p><a href="/support/${escAttr(section.createConfirmation.id)}">${htmlText('account.support.viewrequest')}</a></p>` : ''}
 <div class="card"><h2>${htmlText('account.support.openrequest')}</h2><p>${htmlText('account.support.telluswhatsgoingonyou')}</p>
 <p class="notice">${htmlText('account.support.screenshotsandlogsareusedonlytriage')}</p>
 ${supportForm({ action: '/support', csrf, operationKey: section.operationKey, attachmentOperationKey: section.attachmentOperationKey, returned: section.returned, enctype: true, body: `${textInput('support-subject', 'subject', t('account.support.whatsgoingon'), values.subject || '')}

@@ -520,7 +520,7 @@ account.emails.email = 电子邮件
 
 account.emails.emailaddresses = 电子邮件地址
 
-account.emails.enteritbelow = { $slot-1 }在下方输入。
+account.emails.enteritbelow.v2 = 。在下方输入。
 
 account.emails.n6digitcode = 6 位验证码
 
@@ -1088,7 +1088,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = 我们从不保�
 
 account.portal.whatleavesyourdevice = 什么会离开你的设备
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } { $slot-2 } 保存哪些内容，见
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } 保存哪些内容，见
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存哪些内容，见
 
@@ -1536,7 +1536,7 @@ account.services.thepublicrecordispermanent2 = 公开记录是永久的
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = 中继传递它读不了的加密字节。{ $slot-1 } 运营它，但
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } 没有可以揭示的密钥，这是设计使然，不是承诺。
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = 。没有可以揭示的密钥，这是设计使然，不是承诺。
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = 这些是 { $slot-1 } 为你运行的可选部分。有帮助时就打开一个，想关时随时关闭。使用 solstone 不需要这里的任何一项。
 
@@ -1708,7 +1708,7 @@ account.signin.howyougetintothispagemanage = 用于进入此页面管理你的�
 
 account.signin.howyousigninaddmorethan = 用于登录。添加多个，用作备用或供第二台设备使用。
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 }它在我们发出之后 10 分钟过期。
+account.signin.itexpires10minutesafterwesentit.v2 = 。它在我们发送之后 10 分钟过期。
 
 account.signin.makeprimary = 设为主要地址
 
@@ -1776,7 +1776,7 @@ account.support.created2 = 已创建
 
 account.support.details = 详细信息
 
-account.support.detailsarescheduledtoberemovedon = 详细信息将于
+account.support.detailsarescheduledtoberemovedon = 已安排移除详细信息，日期为
 
 account.support.detailsremovedprotectyourprivacy = 为保护你的隐私，详细信息已移除。
 
@@ -1824,7 +1824,7 @@ account.support.reply = 回复
 
 account.support.replycouldnotbeconfirmedfileswere = 回复未能确认。文件没有发送。
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 }回复或选择“我仍需要帮助”会取消此操作。
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = 。回复或选择“我仍需要帮助”会取消此操作。
 
 account.support.request2 = 请求 #
 
@@ -1916,7 +1916,7 @@ account.support.whatsgoingon = 发生了什么？
 
 account.support.whichproduct = 哪个产品？
 
-account.support.youcanfollowitrighthere = { $slot-1 }你可以在这里跟进它。
+account.support.youcanfollowitrighthere.v2 = 。你可以在这里关注它。
 
 account.support.yourservices2 = 你的服务
 

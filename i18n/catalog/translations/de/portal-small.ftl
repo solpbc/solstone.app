@@ -24,7 +24,7 @@ account.backuperase.beattimingbody = neue Sicherungen und Wiederherstellungen f�
 
 account.backuperase.beattimingtitle = wie die Löschung abgeschlossen wird
 
-account.backuperase.billingstillonpaidnoneleft = dein Abo für verschlüsselte Sicherungen ist noch aktiv. Wenn du kein Journal sichern möchtest, kannst du dein Abo auf der Seite für verschlüsselte Sicherungen über "hier Verträge kündigen" kündigen.
+account.backuperase.billingstillonpaidnoneleft = dein Abo für verschlüsselte Sicherungen ist noch aktiv. wenn du kein Journal sichern möchtest, kannst du dein Abo auf der Seite für verschlüsselte Sicherungen über "cancel contracts here" kündigen.
 
 account.backuperase.billingstillonpaidothersleft = deine anderen verschlüsselten Sicherungen und dein Abo für verschlüsselte Sicherungen bleiben aktiv.
 
@@ -522,7 +522,7 @@ account.emails.email = E-Mail
 
 account.emails.emailaddresses = E-Mail-Adressen
 
-account.emails.enteritbelow = { $slot-1 } gib ihn unten ein.
+account.emails.enteritbelow.v2 = . gib ihn unten ein.
 
 account.emails.n6digitcode = 6-stelliger Code
 
@@ -1093,7 +1093,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = wir halten nie e
 
 account.portal.whatleavesyourdevice = was dein Gerät verlässt
 
-account.portal.whatsolpbckeepsisinthe = { $slot-1 } was { $slot-2 } speichert, steht in der
+account.portal.whatsolpbckeepsisinthe.v2 = . was { $slot-1 } speichert, steht in der
 
 account.portal.whatsolpbckeepsisinthe2 = was { $slot-1 } speichert, steht in der
 
@@ -1541,7 +1541,7 @@ account.services.thepublicrecordispermanent2 = der öffentliche Eintrag ist daue
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = das Relay reicht verschlüsselte Bytes weiter, die es nicht lesen kann. { $slot-1 } betreibt es, aber
 
-account.services.theresnokeytorevealbydesignnotbypromise = { $slot-1 } es gibt keinen Schlüssel zum Zeigen, von der Bauart her, nicht als Versprechen.
+account.services.theresnokeytorevealbydesignnotbypromise.v2 = . es gibt keinen Schlüssel zum Zeigen, von der Bauart her, nicht als Versprechen.
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = das sind die optionalen Teile, die { $slot-1 } für dich betreibt. schalte eines ein, wenn es hilft, und aus, wann du willst. nichts davon ist nötig, um solstone zu benutzen.
 
@@ -1713,7 +1713,7 @@ account.signin.howyougetintothispagemanage = wie du auf diese Seite kommst, um d
 
 account.signin.howyousigninaddmorethan = wie du dich anmeldest. füge mehr als eine hinzu, als Sicherung oder für ein zweites Gerät.
 
-account.signin.itexpires10minutesafterwesentit = { $slot-1 } er läuft 10 Minuten nach dem Senden ab.
+account.signin.itexpires10minutesafterwesentit.v2 = . er läuft 10 Minuten nach dem Senden ab.
 
 account.signin.makeprimary = primär machen
 
@@ -1829,7 +1829,7 @@ account.support.reply = antworten
 
 account.support.replycouldnotbeconfirmedfileswere = die Antwort konnte nicht bestätigt werden. die Dateien wurden nicht gesendet.
 
-account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } wenn du antwortest oder "ich brauche weiter Hilfe" wählst, wird das abgebrochen.
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = . wenn du antwortest oder "ich brauche weiter Hilfe" wählst, wird das abgebrochen.
 
 account.support.request2 = Anfrage #
 
@@ -1921,7 +1921,7 @@ account.support.whatsgoingon = was ist los?
 
 account.support.whichproduct = welches Produkt?
 
-account.support.youcanfollowitrighthere = { $slot-1 } du kannst sie hier weiterverfolgen.
+account.support.youcanfollowitrighthere.v2 = . du kannst sie hier weiterverfolgen.
 
 account.support.yourservices2 = deine Dienste
 
