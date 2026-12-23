@@ -41370,8 +41370,8 @@
       "resource": "m736974652e66656174757265732e697474616b6573696e746865776f7264736f6e61",
       "namespace": "site.features",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.features.ittakesinthewordsona.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -41381,6 +41381,18 @@
           "value": "windows"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.features.ittakesinthewordsona.v2",
+      "resource": "m736974652e66656174757265732e697474616b6573696e746865776f7264736f6e612e7632",
+      "namespace": "site.features.ittakesinthewordsona",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {
@@ -45548,8 +45560,8 @@
       "resource": "m736974652e6665617475726573646576696365732e65646765616e6466697265666f787072697661746577696e646f7773696e656e676c697368",
       "namespace": "site.featuresdevices",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -45562,6 +45574,24 @@
           "name": "slot-2",
           "kind": "mark-word",
           "value": "windows"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2",
+      "resource": "m736974652e6665617475726573646576696365732e65646765616e6466697265666f787072697661746577696e646f7773696e656e676c6973682e7632",
+      "namespace": "site.featuresdevices.edgeandfirefoxprivatewindowsinenglish",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Firefox"
         }
       ],
       "selector": null
@@ -45736,8 +45766,8 @@
       "resource": "m736974652e6665617475726573646576696365732e66697265666f787072697661746577696e646f7773627974686569727469746c65736166617269",
       "namespace": "site.featuresdevices",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -45758,6 +45788,34 @@
         },
         {
           "name": "slot-4",
+          "kind": "mark-word",
+          "value": "Chrome"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2",
+      "resource": "m736974652e6665617475726573646576696365732e66697265666f787072697661746577696e646f7773627974686569727469746c657361666172692e7632",
+      "namespace": "site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Firefox"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "Safari"
+        },
+        {
+          "name": "slot-3",
           "kind": "mark-word",
           "value": "Chrome"
         }
@@ -46062,8 +46120,8 @@
       "resource": "m736974652e6665617475726573646576696365732e6c696e7578646f65736e7474656c6c61707073776869636877696e646f7773",
       "namespace": "site.featuresdevices",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.featuresdevices.linuxdoesnttellappswhichwindows.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -46076,6 +46134,24 @@
           "name": "slot-2",
           "kind": "mark-word",
           "value": "windows"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.featuresdevices.linuxdoesnttellappswhichwindows.v2",
+      "resource": "m736974652e6665617475726573646576696365732e6c696e7578646f65736e7474656c6c61707073776869636877696e646f77732e7632",
+      "namespace": "site.featuresdevices.linuxdoesnttellappswhichwindows",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "linux"
         }
       ],
       "selector": null
@@ -46378,8 +46454,8 @@
       "resource": "m736974652e6665617475726573646576696365732e7072697661746577696e646f7773",
       "namespace": "site.featuresdevices",
       "owner": "website",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "site.featuresdevices.privatewindows.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -46389,6 +46465,18 @@
           "value": "windows"
         }
       ],
+      "selector": null
+    },
+    {
+      "id": "site.featuresdevices.privatewindows.v2",
+      "resource": "m736974652e6665617475726573646576696365732e7072697661746577696e646f77732e7632",
+      "namespace": "site.featuresdevices.privatewindows",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
       "selector": null
     },
     {

@@ -1146,7 +1146,7 @@ site.featuresdevices.devicebydevicesolstone = dispositivo por dispositivo · { $
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge e { $slot-1 }, em inglês
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge e { $slot-1 }, { $slot-2 } privadas, em inglês.
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = janelas privadas do Edge e do { $slot-1 }, em inglês.
 
 site.featuresdevices.encryptedopenedonthephone = criptografado, aberto no celular
 
@@ -1170,7 +1170,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }recursos{ $slot-2 } / os s
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } pelo título; { $slot-2 }, { $slot-3 }, Edge e Brave com Acessibilidade
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 }, { $slot-2 } privadas pelo título. as do { $slot-3 }, do { $slot-4 }, do Edge e do Brave, depois que você permite a Acessibilidade.
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = janelas privadas do { $slot-1 } pelo título. as do { $slot-2 }, do { $slot-3 }, do Edge e do Brave, depois que você permite a Acessibilidade.
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = pela Central de Controle, um widget, a Atividade ao Vivo ou a Siri.
 
@@ -1214,7 +1214,7 @@ site.featuresdevices.linksamecomputercommandline = link, o mesmo computador, lin
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } não informa os apps
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } não informa aos apps quais { $slot-2 } são privadas, e o app avisa.
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } não informa aos apps quais janelas são privadas, e o app avisa.
 
 site.featuresdevices.localnotices = avisos locais
 
@@ -1260,7 +1260,7 @@ site.featuresdevices.pausing = pausar
 
 site.featuresdevices.portalorx11 = portal ou X11
 
-site.featuresdevices.privatewindows = { $slot-1 } privadas
+site.featuresdevices.privatewindows.v2 = janelas privadas
 
 site.featuresdevices.protectedbywindowsforyouraccount = protegido pelo { $slot-1 }, para a sua conta.
 

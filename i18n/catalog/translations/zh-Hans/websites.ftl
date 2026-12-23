@@ -1838,7 +1838,7 @@ site.features.howlongoriginalmediaiskept = 原始媒体保留多久。
 
 site.features.importedtranscriptskeeptheirownwordsand = 导入的转写保留自己的词和时间{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = 扩展收下页面上的文字和变化，全部进入你的 journal。它会去掉地址里的搜索词和登录详情，也绝不会在隐私 { $slot-1 } 中运行。
+site.features.ittakesinthewordsona.v2 = 扩展收下页面上的文字和变化，全部进入你的 journal。它会去掉地址里的搜索词和登录详情，也绝不会在隐私窗口中运行。
 
 site.features.leaveoutothervoices = 排除其他声音
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = 逐台设备 · { $slot-1 }
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge 和 { $slot-1 }（界面为英文时）
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge 和 { $slot-1 } 的隐私 { $slot-2 }（界面为英文时）。
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = Edge 和 { $slot-1 } 的隐私窗口（界面为英文时）。
 
 site.featuresdevices.encryptedopenedonthephone = 已加密，在手机上打开
 
@@ -2346,7 +2346,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }功能{ $slot-2 } / 你的
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } 按标题；{ $slot-2 }、{ $slot-3 }、Edge、Brave 借助辅助功能
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } 的隐私 { $slot-2 } 按窗口标题识别。{ $slot-3 }、{ $slot-4 }、Edge 和 Brave 的，在你允许辅助功能之后。
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = { $slot-1 } 的隐私窗口按窗口标题识别。{ $slot-2 }、{ $slot-3 }、Edge 和 Brave 的隐私窗口在你授予辅助功能权限后即可识别。
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = 从控制中心、小组件、实时活动或 Siri。
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = 链接、同一台电脑、�
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } 不告诉应用
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } 不告诉应用哪些 { $slot-2 } 是隐私窗口，而且应用会这样说明。
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } 不告诉应用哪些窗口是隐私窗口，而且应用会这样说明。
 
 site.featuresdevices.localnotices = 本机通知
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = 暂停
 
 site.featuresdevices.portalorx11 = 门户或 X11
 
-site.featuresdevices.privatewindows = 隐私 { $slot-1 }
+site.featuresdevices.privatewindows.v2 = 隐私窗口
 
 site.featuresdevices.protectedbywindowsforyouraccount = 由 { $slot-1 } 提供保护，仅限你的账户访问。
 

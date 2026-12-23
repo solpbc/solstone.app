@@ -1838,7 +1838,7 @@ site.features.howlongoriginalmediaiskept = मूल मीडिया कि�
 
 site.features.importedtranscriptskeeptheirownwordsand = इंपोर्ट की गई बातचीत के टेक्स्ट में मूल शब्द और समय बने रहते हैं{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = एक्सटेंशन पेज के शब्द और उसमें हुए बदलाव लेता है, और वह सब आपके जर्नल में जाता है। यह पतों से खोज के शब्द और साइन-इन की जानकारी हटाता है और निजी { $slot-1 } में कभी नहीं चलता।
+site.features.ittakesinthewordsona.v2 = एक्सटेंशन पेज के शब्द और उसमें हुए बदलाव लेता है, और वह सब आपके जर्नल में जाता है। यह पतों से खोज के शब्द और साइन-इन की जानकारी हटाता है और निजी विंडो में कभी नहीं चलता।
 
 site.features.leaveoutothervoices = दूसरी आवाज़ें शामिल न करें
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = हर डिवाइस पर �
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge और { $slot-1 }, अंग्रेज़ी में
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge और { $slot-1 } की निजी { $slot-2 }, अंग्रेज़ी में।
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = Edge और { $slot-1 } की निजी विंडो, अंग्रेज़ी में।
 
 site.featuresdevices.encryptedopenedonthephone = एन्क्रिप्ट की जाती हैं, फ़ोन पर खोली जाती हैं
 
@@ -2346,7 +2346,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }सुविधाएँ{ 
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } में शीर्षक से। { $slot-2 }, { $slot-3 }, Edge, Brave में Accessibility के साथ
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } की निजी { $slot-2 } उनके शीर्षक से। { $slot-3 }, { $slot-4 }, Edge और Brave में Accessibility की अनुमति देने पर।
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = { $slot-1 } की निजी विंडो उनके शीर्षक से। { $slot-2 }, { $slot-3 }, Edge और Brave की निजी विंडो, Accessibility की अनुमति देने पर।
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = Control Center, विजेट, Live Activity या Siri से।
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = लिंक, वही क�
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } ऐप को नहीं बताता
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } ऐप को नहीं बताता कि कौन सी { $slot-2 } निजी हैं। ऐप यह बात बताता है।
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } ऐप को नहीं बताता कि कौन सी विंडो निजी हैं। ऐप यह बात बताता है।
 
 site.featuresdevices.localnotices = लोकल सूचनाएँ
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = रोकना
 
 site.featuresdevices.portalorx11 = पोर्टल या X11
 
-site.featuresdevices.privatewindows = निजी { $slot-1 }
+site.featuresdevices.privatewindows.v2 = निजी विंडो
 
 site.featuresdevices.protectedbywindowsforyouraccount = आपके खाते के लिए { $slot-1 } से सुरक्षित।
 

@@ -1838,7 +1838,7 @@ site.features.howlongoriginalmediaiskept = မူရင်းမီဒီယာ�
 
 site.features.importedtranscriptskeeptheirownwordsand = ထည့်သွင်းထားသော အသံမှ ကူးထားသည့်စာများက မူရင်း စကားလုံးနှင့် အချိန်ကို ဆက်ထိန်းသည်{ $slot-1 }#{ $slot-2 }
 
-site.features.ittakesinthewordsona = စာမျက်နှာပေါ်ရှိ စာသားနှင့် ပြောင်းလဲသွားသည့် အရာများကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ လိပ်စာမှ ရှာဖွေစကားလုံးနှင့် ဝင်ရောက်ရန် အသေးစိတ်အချက်များကို ဖယ်သည်။ သီးသန့် { $slot-1 } တွင် မည်သည့်အခါမျှ မလည်ပါ။
+site.features.ittakesinthewordsona.v2 = စာမျက်နှာပေါ်ရှိ စာသားနှင့် ပြောင်းလဲသွားသည့် အရာများကို လက်ခံပြီး အားလုံး သင့်ဂျာနယ်ထဲ ဝင်သည်။ လိပ်စာမှ ရှာဖွေစကားလုံးနှင့် ဝင်ရောက်ရန် အသေးစိတ်အချက်များကို ဖယ်သည်။ သီးသန့်ဝင်းဒိုးများတွင် မည်သည့်အခါမျှ မလည်ပတ်ပါ။
 
 site.features.leaveoutothervoices = အခြားအသံများ ချန်ထားပါ
 
@@ -2322,7 +2322,7 @@ site.featuresdevices.devicebydevicesolstone = စက်အလိုက် · { $
 
 site.featuresdevices.edgeandfirefoxinenglish = Edge နှင့် { $slot-1 }၊ အင်္ဂလိပ်ဘာသာဖြင့်
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish = Edge နှင့် { $slot-1 } ၏ သီးသန့် { $slot-2 }၊ အင်္ဂလိပ်ဘာသာဖြင့်။
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = Edge နှင့် { $slot-1 } ၏ သီးသန့်ဝင်းဒိုးများ၊ အင်္ဂလိပ်ဘာသာဖြင့်။
 
 site.featuresdevices.encryptedopenedonthephone = ကုဒ်ဝှက်ထားပြီး ဖုန်းတွင် ဖွင့်သည်
 
@@ -2346,7 +2346,7 @@ site.featuresdevices.featuresyourdevices = { $slot-1 }လုပ်ဆောင�
 
 site.featuresdevices.firefoxbytitlesafarichromeedgebrave = { $slot-1 } ကို ခေါင်းစဉ်အရ ခွဲသည်။ { $slot-2 }၊ { $slot-3 }၊ Edge နှင့် Brave အတွက် Accessibility လိုသည်
 
-site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari = { $slot-1 } ၏ သီးသန့် { $slot-2 } ကို ခေါင်းစဉ်အရ သိသည်။ { $slot-3 }၊ { $slot-4 }၊ Edge နှင့် Brave တို့အတွက် Accessibility ကို ခွင့်ပြုပြီးမှ သိသည်။
+site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = { $slot-1 } ၏ သီးသန့်ဝင်းဒိုးများကို ခေါင်းစဉ်အရ သိသည်။ { $slot-2 }၊ { $slot-3 }၊ Edge နှင့် Brave တို့အတွက် Accessibility ကို ခွင့်ပြုပြီးမှ သိသည်။
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = Control Center၊ ဝစ်ဂျက်၊ Live Activity သို့မဟုတ် Siri မှတစ်ဆင့်။
 
@@ -2390,7 +2390,7 @@ site.featuresdevices.linksamecomputercommandline = လင့်ခ်၊ စက�
 
 site.featuresdevices.linuxdoesnttellapps = { $slot-1 } က အက်ပ်များကို မပြောပါ
 
-site.featuresdevices.linuxdoesnttellappswhichwindows = { $slot-1 } က မည်သည့် { $slot-2 } များ သီးသန့်ဖြစ်ကြောင်း အက်ပ်များကို မပြောပါ။ အက်ပ်က ထိုအချက်ကို ဖော်ပြသည်။
+site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } က မည်သည့် ဝင်းဒိုးများ သီးသန့်ဖြစ်ကြောင်း အက်ပ်များကို မပြောပါ။ အက်ပ်က ထိုအချက်ကို ဖော်ပြသည်။
 
 site.featuresdevices.localnotices = စက်တွင်း အသိပေးချက်များ
 
@@ -2436,7 +2436,7 @@ site.featuresdevices.pausing = ခဏရပ်ခြင်း
 
 site.featuresdevices.portalorx11 = မျက်နှာပြင် မျှဝေရာ သို့မဟုတ် X11
 
-site.featuresdevices.privatewindows = သီးသန့် { $slot-1 }
+site.featuresdevices.privatewindows.v2 = သီးသန့်ဝင်းဒိုးများ
 
 site.featuresdevices.protectedbywindowsforyouraccount = ကိုယ့်အကောင့်အတွက် { $slot-1 } က ကာကွယ်သည်။
 
