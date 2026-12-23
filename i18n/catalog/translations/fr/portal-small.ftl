@@ -855,8 +855,6 @@ account.pay.yourpurchasegoeswithyouremail = ton achat est rattaché à ton adres
 account.pay.yousigninwiththatemail = tu te connectes avec cette adresse e-mail pour voir ton abonnement, le résilier ou obtenir un remboursement.
 account.portal.accountreplaced = compte Let’s Encrypt remplacé
 
-account.portal.active = active
-
 account.portal.all = les
 
 account.portal.arein = figurent dans

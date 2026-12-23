@@ -1,0 +1,28 @@
+{
+  "description": "The number of signed-in sessions, at the end of the sessions row on the sign-in page. $count is a whole number, for example 1 or 2. active describes the sessions: they are signed in right now.",
+  "context": "html.js: renderSignInShell. The row is headed sessions, and its line below says devices and phones signed in right now. English uses the same word for one session and for several. Use the form that agrees with the number.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "count",
+      "type": "cardinal",
+      "numeric_style": "ungrouped",
+      "min": 0,
+      "max": 2147483647
+    }
+  ],
+  "format_intent": "cardinal",
+  "max_length": 100,
+  "source_revision": "39c6676acb2bbcd5347aaf753735f570c664cf92657d21706db34456d715f564",
+  "risk": "routine",
+  "auto_merge": true,
+  "selector": {
+    "name": "count",
+    "type": "cardinal"
+  }
+}

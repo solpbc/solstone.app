@@ -853,8 +853,6 @@ account.pay.yourpurchasegoeswithyouremail = dein Kauf wird deiner E-Mail zugeord
 account.pay.yousigninwiththatemail = du meldest dich mit dieser E-Mail an, um dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten.
 account.portal.accountreplaced = Let's Encrypt-Konto ersetzt
 
-account.portal.active = aktiv
-
 account.portal.all = alle
 
 account.portal.arein = sind in

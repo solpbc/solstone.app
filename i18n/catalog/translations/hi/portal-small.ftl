@@ -853,8 +853,6 @@ account.pay.yourpurchasegoeswithyouremail = आपकी खरीदारी �
 account.pay.yousigninwiththatemail = अपनी सदस्यता देखने, उसे रद्द करने या रिफ़ंड पाने के लिए उसी ईमेल पते से साइन इन करना होता है।
 account.portal.accountreplaced = Let's Encrypt खाता बदला गया
 
-account.portal.active = सक्रिय
-
 account.portal.all = सभी
 
 account.portal.arein = देखें:

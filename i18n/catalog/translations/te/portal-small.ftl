@@ -589,8 +589,6 @@ account.pay.yourpurchasegoeswithyouremail = మీ కొనుగోలు మ�
 account.pay.yousigninwiththatemail = మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీరు ఆ ఈమెయిల్‌తో సైన్ ఇన్ చేస్తారు.
 account.portal.accountreplaced = Let's Encrypt ఖాతా భర్తీ అయింది
 
-account.portal.active = యాక్టివ్
-
 account.portal.all = మొత్తం
 
 account.portal.arein = నమోదులూ ఇక్కడ ఉన్నాయి:

@@ -3268,12 +3268,6 @@ const MESSAGES = {
       { name: "seconds", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
-  "account.portal.active": {
-    resourceKey: "m6163636f756e742e706f7274616c2e616374697665",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.portal.all": {
     resourceKey: "m6163636f756e742e706f7274616c2e616c6c",
     formatIntent: "text",
@@ -4064,6 +4058,14 @@ const MESSAGES = {
     resourceKey: "m6163636f756e742e706f7274616c2e73657373696f6e73",
     formatIntent: "text",
     arguments: [
+    ],
+  },
+  "account.portal.sessionsactive": {
+    resourceKey: "m6163636f756e742e706f7274616c2e73657373696f6e73616374697665",
+    formatIntent: "cardinal",
+    selectorVar: "count",
+    arguments: [
+      { name: "count", type: "cardinal", min: 0, max: 2147483647, numericStyle: "ungrouped" },
     ],
   },
   "account.portal.setup": {

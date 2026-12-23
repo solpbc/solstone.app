@@ -591,8 +591,6 @@ account.pay.yourpurchasegoeswithyouremail = il tuo acquisto è associato alla tu
 account.pay.yousigninwiththatemail = accedi con quell'email per vedere il tuo abbonamento, disdirlo o ottenere un rimborso.
 account.portal.accountreplaced = account Let's Encrypt sostituito
 
-account.portal.active = attive
-
 account.portal.all = tutti i
 
 account.portal.arein = sono nel

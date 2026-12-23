@@ -851,8 +851,6 @@ account.pay.yourpurchasegoeswithyouremail = การซื้อจะผูก
 account.pay.yousigninwiththatemail = คุณใช้อีเมลนั้นลงชื่อเข้าใช้เพื่อดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน
 account.portal.accountreplaced = เปลี่ยนบัญชี Let's Encrypt แล้ว
 
-account.portal.active = ใช้งานอยู่
-
 account.portal.all = ทั้ง
 
 account.portal.arein = รายการอยู่ใน

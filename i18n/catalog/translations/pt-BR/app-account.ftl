@@ -848,8 +848,6 @@ account.portal.actioninprogresswait = esta ação ainda está em andamento. tent
 
 account.portal.actioninprogresswait1second = esta ação ainda está em andamento. tente novamente em { $seconds } segundo.
 
-account.portal.active = ativo
-
 account.portal.all = todos os
 
 account.portal.arein = estão no

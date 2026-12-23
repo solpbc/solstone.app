@@ -589,8 +589,6 @@ account.pay.yourpurchasegoeswithyouremail = tu compra queda ligada a tu correo e
 account.pay.yousigninwiththatemail = inicias sesión con ese correo electrónico para ver tu suscripción, cancelar u obtener un reembolso.
 account.portal.accountreplaced = cuenta de Let's Encrypt reemplazada
 
-account.portal.active = en activo
-
 account.portal.all = todos los
 
 account.portal.arein = están en

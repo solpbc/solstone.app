@@ -851,8 +851,6 @@ account.pay.yourpurchasegoeswithyouremail = သင့်ဝယ်ယူမှု
 account.pay.yousigninwiththatemail = သင့်စာရင်းသွင်းမှုကို ကြည့်ရန်၊ ပယ်ဖျက်ရန် သို့မဟုတ် ငွေပြန်အမ်းမှု ရယူရန် ထိုအီးမေးလ်လိပ်စာဖြင့် လက်မှတ်ထိုးဝင်သည်။
 account.portal.accountreplaced = Let's Encrypt အကောင့်ကို အစားထိုးပြီး
 
-account.portal.active = အသက်ဝင်နေသည်
-
 account.portal.all = စုစုပေါင်း
 
 account.portal.arein = ခုစလုံး ပါရှိရာ:

@@ -318,7 +318,6 @@ account.passkeys.rename = rename
 account.passkeys.toomanyattemptstryagainlater = too many attempts; try again later
 account.passkeys.yoursignin = your sign-in
 account.portal.accountreplaced = Let's Encrypt account replaced
-account.portal.active = active
 account.portal.all = all
 account.portal.arein = are in
 account.portal.article8ofourarticlesofincorporation = Article 8 of our articles of incorporation
@@ -451,6 +450,10 @@ account.portal.scoutrequestreceived = scout request received.
 account.portal.servicesandbilling = services and billing
 account.portal.servicestatus = service status
 account.portal.sessions = sessions
+account.portal.sessionsactive = { $count ->
+    [one] { $count } active
+    *[other] { $count } active
+}
 account.portal.setup = set up
 account.portal.shown = shown.
 account.portal.signedin = · signed in

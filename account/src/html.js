@@ -2334,7 +2334,7 @@ export function renderSignInShell({ sessionCount, passkeyCount, emailCount = 0, 
       <div class="title">${htmlText('account.portal.sessions')}</div>
       <div class="desc">${htmlText('account.signin.devicesandphonessignedinrightnow')}</div>
     </div>
-    <div class="trail"><span class="meta" style="margin:0">${esc(sessionCount)} ${htmlText('account.portal.active')}</span>${CHEVRON_SVG}</div>
+    <div class="trail"><span class="meta" style="margin:0">${esc(countText('account.portal.sessionsactive', { count: sessionCount }))}</span>${CHEVRON_SVG}</div>
   </a>
   <a class="row" href="/sign-in/passkeys">
     ${IC_PASSKEY_SVG}

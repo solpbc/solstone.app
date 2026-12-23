@@ -7850,8 +7850,8 @@
       "resource": "m6163636f756e742e706f7274616c2e616374697665",
       "namespace": "account.portal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.portal.sessionsactive",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
@@ -9681,6 +9681,31 @@
       "arguments": [],
       "protected_slots": [],
       "selector": null
+    },
+    {
+      "id": "account.portal.sessionsactive",
+      "resource": "m6163636f756e742e706f7274616c2e73657373696f6e73616374697665",
+      "namespace": "account.portal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "cardinal",
+      "arguments": [
+        {
+          "name": "count",
+          "type": "cardinal",
+          "numeric_style": "ungrouped",
+          "min": 0.0,
+          "max": 2147483647.0
+        }
+      ],
+      "protected_slots": [],
+      "selector": {
+        "name": "count",
+        "type": "cardinal",
+        "enum_values": [],
+        "enum_default": null
+      }
     },
     {
       "id": "account.portal.setup",

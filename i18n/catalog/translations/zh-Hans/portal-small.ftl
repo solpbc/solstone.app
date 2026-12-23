@@ -851,8 +851,6 @@ account.pay.yourpurchasegoeswithyouremail = 你的购买会关联你的电子邮
 account.pay.yousigninwiththatemail = 你用这个邮箱登录，即可查看订阅、取消订阅或获得退款。
 account.portal.accountreplaced = Let's Encrypt 账户已更换
 
-account.portal.active = 有效
-
 account.portal.all = 全部
 
 account.portal.arein = 条都在
