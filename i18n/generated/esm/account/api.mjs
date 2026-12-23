@@ -3174,6 +3174,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.pay.youcanchangethisonce": {
+    resourceKey: "m6163636f756e742e7061792e796f7563616e6368616e6765746869736f6e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.yougivestripeyouremail": {
     resourceKey: "m6163636f756e742e7061792e796f7567697665737472697065796f7572656d61696c",
     formatIntent: "text",

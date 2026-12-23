@@ -28910,7 +28910,7 @@
     },
     {
       "id": "account.pay.couldntbeturnedonwiththatpurchase",
-      "source": "cb4d116afe0a30b4d772ba5099a4709b3228f3c371b27cf9d74a4441d50867e9",
+      "source": "87b97be554160e7c84a7bc86f737482783c1fadd8b54a3f8e131db5463ee244f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "6ad99b2ea347fee1e1ea69d542357811c5ad0150418ad4aa45455ed090ea2bfd",
       "locales": []
@@ -29070,8 +29070,15 @@
       "locales": []
     },
     {
+      "id": "account.pay.youcanchangethisonce",
+      "source": "beebcd5f6c381a865f2b2e1abbeca5becd1a3b9376e9aa168c9af1b2edcc5506",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.yougivestripeyouremail",
-      "source": "585b72bd6d4c3b00f46d160f3054e731d949493571abbe8b43403a76aea57493",
+      "source": "2ef1439215bf52ac2505c8c87fb19734a04d0773fb1d831f51e61b61dd024349",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "fda7f3ec16d27975faaa559705c719c6063b7717800b8ee65340636df65b8fdb",
       "locales": []
@@ -42749,7 +42756,7 @@
     },
     {
       "id": "account.renewal.boughtwithoutsigningin",
-      "source": "382551ac7cd7bb0eefbb8f1dbfbfaada650a2a9a04ff257083578ec1b2b7fd2d",
+      "source": "b1a43bd7366ab37b18c53ce6c93e3b7ecf48f7d8f09c5271349a0754ea4365a9",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "01a448596225c7f6ab8243bbffa85eb94290a6de8409d5d63f7aa5efd36d427d",
       "locales": []
@@ -42997,14 +43004,14 @@
     },
     {
       "id": "account.renewal.paymentreturnedcovered",
-      "source": "bb59140e5cb2fb4792a6418cfccb14f2ee64abf938bef4518442642b681ab676",
+      "source": "3aeb8161bf7d9403f8136fc3eed977d6acd419e21ab175b82f50b156b2b69411",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "dfa848ffca8f1d71d667ee8a41cdd9fee744076fce6ff05b6a17796ca20aab66",
       "locales": []
     },
     {
       "id": "account.renewal.paymentreturnedother",
-      "source": "17b7e503d2fd094bc40a875c4024354ef1b1b41708372a1a65c400a3711f3abe",
+      "source": "c514c2ce6b1cfd12991cd31cb316677e6f92ca1ab3788cbed2813787c36c0b93",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "525308c8c4a2d00251df249959878c558e6691dcc2996a6db256d910b9b5f00f",
       "locales": []
@@ -79425,7 +79432,7 @@
     },
     {
       "id": "account.transparency.purchaseswithoutsignin",
-      "source": "e6d40879320889f0c4341a370de14cf43ce79541f98a874b52e952a773968457",
+      "source": "b297c2b2ad1e7ebd4f72f45a2ad849f7a14f6ede0d91756d2368433670f885e0",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []

@@ -17,7 +17,7 @@ describe('allow and pay without a sign-in', () => {
 
   it('says in view, not in a fold, that the email reaches us and can make a sign-in', () => {
     const inView = html.replace(/<details[\s\S]*?<\/details>/g, '');
-    expect(inView).toContain('Stripe gives sol pbc the email you enter next.');
+    expect(inView).toContain('Stripe gives sol pbc the email you enter when you pay.');
     expect(inView).toContain("or a new one if there isn't one.");
     expect(inView).toContain('no journal content comes with the request');
     expect(html).not.toContain('tied to your sign-in');
@@ -43,6 +43,7 @@ describe('the page after paying without a sign-in', () => {
     expect(html).toContain(email);
     expect(html).toContain('action="/enable/solstone-me/email"');
     expect(html).toContain('value="csrf-1"');
+    expect(html).toContain('you can change this once.');
     expect(html).toMatch(/<details class="fold">/);
   });
 
@@ -63,7 +64,7 @@ describe('the page after paying without a sign-in', () => {
   it.each([['invalid', 'enter an email address like'], ['failed', 'wasn\'t changed. try again.']])('%s: comes back open with the message tied to the field', (problem, words) => {
     const html = last('paid', { email, canFix: true, problem });
     expect(html).toMatch(/<details class="fold" open>/);
-    expect(html).toContain('aria-describedby="purchase-email-error"');
+    expect(html).toContain('aria-describedby="purchase-email-once purchase-email-error"');
     expect(html).toContain(words);
   });
 
