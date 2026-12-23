@@ -902,22 +902,40 @@ describe('going back to the page after paying', () => {
     vi.unstubAllGlobals();
   });
 
-  it('never says no charge was made once a refunded buyer has paid', async () => {
+  // Taps pay, and comes back once the journal has stopped waiting.
+  const tapped = async (s) => {
+    const nonce = nextNonce();
+    const proof = await proofFor(s, nonce);
+    const sessionId = sessionOf(await pay(s, await open(s, { nonce, proof })));
+    vi.useFakeTimers({ toFake: ['Date'], now: Date.now() + 16 * MINUTE });
+    return { sessionId, back: () => open(s, { nonce, proof }) };
+  };
+
+  it('says no charge was made only when none was, before we have heard and after a refund', async () => {
     const s = await scene({}, 'spp');
     const { accountId } = await seedAccount({ email: BUYER, testEnv: s.env });
     await seedEntitlement({ accountId, service: 'spp_hosted', status: 'active', source: 'stripe', sourceRef: 'sub_theirs' });
-    const nonce = nextNonce();
-    const proof = await proofFor(s, nonce);
-    const page = await open(s, { nonce, proof });
-    const sessionId = sessionOf(await pay(s, page));
-    vi.useFakeTimers({ toFake: ['Date'], now: Date.now() + 16 * MINUTE });
-    // The journal has stopped waiting. Unpaid, the page says so.
-    expect((await open(s, { nonce, proof })).response.headers.get('Location')).toContain('/stopped');
-    s.stripe.pay(sessionId);
-    expect((await webhook(s, sessionId)).status).toBe(200);
+    const { sessionId, back } = await tapped(s);
     const id = boughtId(s, sessionId);
+    s.stripe.pay(sessionId);
+    expect((await purchase(id)).outcome).toBe('');
+    expect((await back()).response.headers.get('Location')).toBe(`/enable/spp/paid?p=${id}`);
+    expect((await webhook(s, sessionId)).status).toBe(200);
     expect((await purchase(id)).outcome).toBe('refunded');
-    expect((await open(s, { nonce, proof })).response.headers.get('Location')).toBe(`/enable/spp/paid?p=${id}`);
+    expect((await back()).response.headers.get('Location')).toBe(`/enable/spp/paid?p=${id}`);
+  });
+
+  it('closes a checkout nobody paid, and claims nothing while Stripe can\'t be asked', async () => {
+    const s = await scene({}, 'spp');
+    const { sessionId, back } = await tapped(s);
+    const fetchNow = globalThis.fetch;
+    vi.stubGlobal('fetch', async () => new Response('{}', { status: 500 }));
+    const unknown = await back();
+    expect(unknown.response.status).toBe(503);
+    expect(unknown.html).not.toContain('no charge made');
+    vi.stubGlobal('fetch', fetchNow);
+    expect((await back()).response.headers.get('Location')).toContain('/stopped');
+    expect(s.stripe.sessions.get(sessionId).status).toBe('expired');
   });
 });
 

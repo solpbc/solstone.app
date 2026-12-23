@@ -175,12 +175,6 @@ export async function resumeGuestCheckout(env, { tag, handoffHash, instance, pla
   return over ? { over } : { row };
 }
 
-// The page of the purchase this turn-on was paid with, or ''.
-export async function guestPaidLocation(env, tag, { handoffHash, instance }) {
-  const row = await findGuestPurchase(env.DB, 'handoff_hash', handoffHash);
-  return row && row.service === tag && row.instance_id === instance && row.outcome !== '' ? guestPaidPath(tag, row.id) : '';
-}
-
 // Closes a checkout nobody has paid and says what became of it.
 async function closeCheckout(env, ref) {
   let session = await getCheckoutSession(env, ref);
@@ -421,7 +415,7 @@ async function chooseSignIn(env, row, nowMs) {
   if (holder) {
     await note(holder, false, row.account_id);
     const chosen = await reload();
-    // It was deleted in the same moment. Stripe's retry chooses again.
+    // It was deleted, or its address changed, in the same moment. Stripe's retry chooses again.
     if (chosen.outcome === 'attaching' && !chosen.account_id) throw new Error('guest sign-in went away');
     return chosen;
   }
@@ -873,7 +867,7 @@ async function carryOutMove(env, ctx, id, nowMs) {
     const answer = row.service === 'spb' ? await correctBackupEmail(env, row, nowMs) : await moveRecords(env, ctx, row, nowMs);
     if (answer !== null) return answer;
     row = await reload();
-    // The batch held off: a closure began after it was checked. The next run refunds.
+    // The batch held off: something changed after it was checked. The next run looks again.
     if (row?.outcome !== 'moving' || row.moves === 0) return '';
   }
 

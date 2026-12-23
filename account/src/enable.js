@@ -110,7 +110,6 @@ import {
   guestCheckoutOn,
   guestCredential,
   guestHandoff,
-  guestPaidLocation,
   guestPaidPath,
   guestStoppedPath,
   openGuestCheckout,
@@ -1578,14 +1577,20 @@ const GUEST_ACCOUNT = 'guest';
 const guestStillOff = (env, tag) => redirect(guestStoppedPath(tag), 303, { 'Cache-Control': 'no-store' });
 
 async function guestPage(env, tag, { nonce, instance, proof, resumeQuery, problem = '', chosen = '', status = 200 }) {
-  const { path, render, waitMs } = GUEST_TURN_ON[tag];
+  const { path, render, waitMs, error } = GUEST_TURN_ON[tag];
   const nowMs = Date.now();
   const { held, covered } = await guestHolder(env, tag, instance, nowMs);
   if (held && !covered) return signInRedirect(env, path, resumeQuery);
   if (waitMs && await waitEnds(tag, waitMs, { proof, instance, nonce, nowMs }) <= nowMs) {
-    // Someone who paid and came back is told what became of it, not that nothing was charged.
-    const paid = await guestPaidLocation(env, tag, { handoffHash: await hashServiceHandoffNonce(nonce, env), instance });
-    return paid ? redirect(paid, 303, { 'Cache-Control': 'no-store' }) : guestStillOff(env, tag);
+    // Someone who paid and came back is told what became of it, not that nothing was charged. Stripe
+    // can know before we do.
+    let earlier;
+    try {
+      earlier = await resumeGuestCheckout(env, { tag, handoffHash: await hashServiceHandoffNonce(nonce, env), instance, nowMs });
+    } catch {
+      return error(503);
+    }
+    return earlier.location ? redirect(earlier.location, 303, { 'Cache-Control': 'no-store' }) : guestStillOff(env, tag);
   }
   const resume = await signEnableResume(path, resumeQuery, env);
   const consentDisclosure = await signConsentDisclosure({
