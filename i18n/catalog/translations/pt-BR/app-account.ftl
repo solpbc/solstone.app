@@ -24,13 +24,13 @@ account.backuperase.beattimingbody = novos backups e restaurações desse diári
 
 account.backuperase.beattimingtitle = como a remoção termina
 
-account.backuperase.billingstillonpaidnoneleft = sua assinatura de backup criptografado continua ativa. se você não pretende fazer backup de um diário, pode cancelar a assinatura com "cancelar contratos aqui" na página do backup criptografado.
+account.backuperase.billingstillonpaidnoneleft = sua assinatura de backup criptografado continua ativa. se você não pretende fazer backup de um diário, pode cancelar a assinatura com "cancel contracts here" na página do backup criptografado.
 
 account.backuperase.billingstillonpaidothersleft = seus outros backups criptografados e a sua assinatura de backup criptografado continuam ativos.
 
 account.backuperase.billingstillonscout = seu acesso de scout e o diário nos seus dispositivos permanecem intactos.
 
-account.backuperase.checkstatuscta = ver estado
+account.backuperase.checkstatuscta = verificar o estado
 
 account.backuperase.confirmheading = excluir o backup criptografado
 
@@ -46,9 +46,9 @@ account.backuperase.erasingheading = excluindo o backup criptografado
 
 account.backuperase.erasingheadline = a exclusão do backup criptografado do diário { $instanceId } começou
 
-account.backuperase.erraccountdeletionactive = seu acesso já está programado para fechar, o que exclui os backups criptografados guardados sob ele. veja o estado do fechamento do seu acesso.
+account.backuperase.erraccountdeletionactive = seu acesso já está programado para fechar, o que exclui os backups criptografados guardados sob ele. em vez disso, verifique o estado do fechamento do seu acesso.
 
-account.backuperase.errackrequired = confirme que você entende que originais mais antigos guardados só no backup selecionado serão excluídos de vez antes de continuar.
+account.backuperase.errackrequired = antes de continuar, confirme que você entende que originais mais antigos guardados só no backup selecionado serão excluídos de vez.
 
 account.backuperase.errerasureunavailable = a exclusão do backup não está disponível agora. nada foi excluído. tente novamente mais tarde.
 
@@ -76,21 +76,21 @@ account.backuperase.finishcheckstatus = não foi possível confirmar se o pedido
 
 account.backuperase.ineligibleclosedistinction = fechar todo o seu acesso e os serviços segue o próprio prazo, encerra cada serviço e exclui cada backup criptografado que { $slot-1 } guarda sob o seu acesso. não é um jeito de remover só o backup de um diário.
 
-account.backuperase.ineligiblecomputerbody = enquanto a cobertura estiver ativa, abra a página de backup desse diário para desativar e excluir o backup. antes de excluir qualquer coisa, há uma verificação de originais mais antigos guardados só no backup.
+account.backuperase.ineligiblecomputerbody = enquanto o serviço estiver vigente, abra a página de backup desse diário para desativar e excluir o backup. antes de excluir qualquer coisa, há uma verificação de originais mais antigos guardados só no backup.
 
 account.backuperase.ineligiblecomputertitle = se você ainda tem o computador em que esse diário está em execução
 
 account.backuperase.ineligibleheading = a exclusão imediata não está disponível aqui para esse backup
 
-account.backuperase.ineligiblelapsealreadylapsed = a cobertura do seu backup criptografado terminou em { $lapsedDate }. se você não assinar de novo, cada backup criptografado que { $slot-1 } guarda sob o seu acesso fica programado para exclusão automática depois de { $erasesOn }.
+account.backuperase.ineligiblelapsealreadylapsed = a vigência do seu backup criptografado terminou em { $lapsedDate }. se você não assinar de novo, cada backup criptografado que { $slot-1 } guarda sob o seu acesso fica programado para exclusão automática depois de { $erasesOn }.
 
-account.backuperase.ineligiblelapsepaidmany = cancelar a sua assinatura exclui cada backup criptografado que { $slot-1 } guarda sob o seu acesso 30 dias depois que a cobertura termina. não dá para remover só um backup e manter os outros ativos.
+account.backuperase.ineligiblelapsepaidmany = cancelar a sua assinatura exclui cada backup criptografado que { $slot-1 } guarda sob o seu acesso 30 dias depois do fim da vigência. não dá para remover só um backup e manter os outros ativos.
 
-account.backuperase.ineligiblelapsepaidone = se você cancelar a sua assinatura, { $slot-1 } mantém o backup por 30 dias depois que a cobertura termina e depois o exclui automaticamente.
+account.backuperase.ineligiblelapsepaidone = se você cancelar a sua assinatura, { $slot-1 } mantém o backup por 30 dias depois do fim da vigência e depois o exclui automaticamente.
 
-account.backuperase.ineligiblelapsesecondaryscout = o backup criptografado continua ativo enquanto o scout estiver aprovado, então a janela de exclusão de 30 dias só começa quando o acesso de scout termina (cancelar uma assinatura paga também não a inicia).
+account.backuperase.ineligiblelapsesecondaryscout = o backup criptografado continua ativo enquanto você tiver aprovação como scout, então a janela de exclusão de 30 dias só começa quando o acesso de scout termina (cancelar uma assinatura paga também não a inicia).
 
-account.backuperase.ineligiblelapsetitle = exclusão automática 30 dias depois que a cobertura termina
+account.backuperase.ineligiblelapsetitle = exclusão automática 30 dias depois do fim da vigência
 
 account.backuperase.ineligibleoptionsheading = o que você pode fazer no lugar
 
@@ -98,7 +98,7 @@ account.backuperase.ineligiblereason = excluir um backup na hora exige ou uma ch
 
 account.backuperase.ineligiblereasonunknownstart = { $slot-1 } não conseguiu confirmar quando os backups começaram para o diário { $instanceId }, e a exclusão com a chave de recuperação não está configurada nesse backup, então a exclusão imediata não está disponível aqui.
 
-account.backuperase.ineligiblerestorebody = enquanto a cobertura estiver ativa, você pode instalar o { $slot-1 } em um computador substituto para restaurar o seu diário com a sua chave de recuperação. restaurar o seu diário não exclui o backup que { $slot-2 } guarda.
+account.backuperase.ineligiblerestorebody = enquanto o serviço estiver vigente, você pode instalar o { $slot-1 } em um computador substituto para restaurar o seu diário com a sua chave de recuperação. restaurar o seu diário não exclui o backup que { $slot-2 } guarda.
 
 account.backuperase.ineligiblerestoretitle = se você tem a chave de recuperação
 
@@ -182,7 +182,7 @@ account.backuperase.pillerasing = excluindo
 
 account.backuperase.proofbothheading = confirmar com uma chave de acesso anterior ou com a chave de recuperação
 
-account.backuperase.proofbothintro = excluir um backup na hora exige uma prova que não veio só do acesso por e-mail.
+account.backuperase.proofbothintro = excluir um backup na hora exige uma prova que não venha só do seu acesso por e-mail.
 
 account.backuperase.proofkeyonlyheading = confirmar com a chave de recuperação desse backup
 
@@ -206,11 +206,11 @@ account.backuperase.roweraseddetail = vazio verificado { $verifiedTime }
 
 account.backuperase.rowerasingdetail = iniciado em { $acceptedTime } · limpeza do armazenamento em andamento
 
-account.backuperase.rowviewreceiptcta = recibo
+account.backuperase.rowviewreceiptcta = comprovante
 
 account.backuperase.rowviewstatuscta = estado
 
-account.backuperase.stillhavecomputer = enquanto a cobertura estiver ativa, se você ainda tem o computador em que esse diário está em execução, abra a página de backup dele para desativar e excluir o backup. o seu diário pode verificar se algum original mais antigo existe só no backup antes de qualquer exclusão.
+account.backuperase.stillhavecomputer = enquanto o serviço estiver vigente, se você ainda tem o computador em que esse diário está em execução, em vez disso abra a página de backup dele para desativar e excluir o backup. o seu diário pode verificar se algum original mais antigo existe só no backup antes de qualquer exclusão.
 
 account.backuperase.timingdisclosurebody = depois que você confirma, o novo acesso ao backup para imediatamente. se esse diário esteve online há pouco, o acesso ao armazenamento já emitido para ele pode continuar válido por até 72 horas, então { $slot-1 } remove os blocos criptografados e os envios não concluídos e verifica que o armazenamento desse backup está vazio depois que essa janela fecha.
 
@@ -222,7 +222,7 @@ account.backuperase.verifiedbody = cada bloco criptografado e cada envio não co
 
 account.backuperase.verifiedheading = backup criptografado excluído
 
-account.backuperase.verifiedheadline = o backup criptografado do diário { $instanceId } está excluído do armazenamento de { $slot-1 }
+account.backuperase.verifiedheadline = o backup criptografado do diário { $instanceId } foi excluído do armazenamento de { $slot-1 }
 
 account.backuperase.whathappensheading = o que acontece se você continuar
 
@@ -250,19 +250,19 @@ account.billing.billingneedsanemailaddressonyour = o faturamento precisa de um e
 
 account.billing.chooseyearlyormonthlybilling = escolha o faturamento anual ou mensal.
 
-account.billing.complimentarywhileyoureanapprovedscout = cortesia enquanto o scout estiver aprovado
+account.billing.complimentarywhileyoureanapprovedscout = cortesia enquanto você tiver aprovação como scout
 
-account.billing.confidentialprocessingisalreadycomplimentaryforyou = o processamento confidencial já é cortesia para você como scout aprovado.
+account.billing.confidentialprocessingisalreadycomplimentaryforyou = o processamento confidencial já é cortesia para você, que tem aprovação como scout.
 
 account.billing.confirmyouunderstandbeforecontinuing = confirme que você entende antes de continuar.
 
 account.billing.currentperiodends = data de fim do período de faturamento: { $date }
 
-account.billing.freewhileyoureanapprovedscout = grátis enquanto o scout estiver aprovado
+account.billing.freewhileyoureanapprovedscout = grátis enquanto você tiver aprovação como scout
 
 account.billing.managebilling = gerenciar o faturamento
 
-account.billing.managebillingtokeepit = { $slot-1 }gerenciar o faturamento para manter isso.
+account.billing.managebillingtokeepit = { $slot-1 }gerencie o faturamento para manter isso.
 
 account.billing.month = mês
 
@@ -272,7 +272,7 @@ account.billing.nochargemadeyoucanturnon = nenhuma cobrança feita. você pode a
 
 account.billing.nochargemadeyoucanturnon2 = nenhuma cobrança feita. você pode ativar o retransmissor a qualquer momento. na sua própria rede, conectar ao seu diário é sempre grátis.
 
-account.billing.nopaidserviceisonyoursign = nenhum serviço pago está no seu acesso, então nada se renova. cada serviço é opcional, e cada um pago mostra o preço antes de você pagar.
+account.billing.nopaidserviceisonyoursign = nenhum serviço pago está no seu acesso, então nada se renova. cada serviço é opcional, e cada serviço pago mostra o preço antes de você pagar.
 
 account.billing.paymentreceiveditcantakemomentshow = pagamento recebido. pode levar um instante para aparecer aqui.
 
@@ -320,7 +320,7 @@ account.billing.year = ano
 
 account.billing.youdontpayforanything = você não paga por nada
 
-account.billing.yourealreadycoveredfreeasscout = você já tem cobertura grátis como scout.
+account.billing.yourealreadycoveredfreeasscout = você já tem o serviço grátis como scout.
 
 account.billing.yourprivatenetwork = sua rede privada
 
@@ -340,7 +340,7 @@ account.closurebackup.keptafterclose = depois que seu acesso fechar, você pode 
 
 account.closurebackup.keptreclaim = depois que seu acesso fechar, você pode recuperá-lo confirmando um e-mail no seu acesso. isso não reabre seu acesso nem qualquer assinatura.
 
-account.closurebackup.keptsooner = para excluir um backup mantido antes, você pode usar a chave de recuperação dele antes de fechar, se esse backup a tiver configurada:
+account.closurebackup.keptsooner = para excluir um backup mantido antes do prazo, você pode usar a chave de recuperação dele antes de fechar, se esse backup a tiver configurada:
 
 account.closurebackup.keptsoonerlink = excluir um backup criptografado
 
@@ -428,7 +428,7 @@ account.deletion.ifyousetuppasskeyconfirmwith = se você configurou uma chave de
 
 account.deletion.itexpiresin10minutesafteryou = ele expira em 10 minutos. depois que você confirmar, terá 72 horas para mudar de ideia.
 
-account.deletion.journalonyourdevicesisnttouched = o diário nos seus dispositivos não é alterado, e também não um backup no seu próprio bucket.
+account.deletion.journalonyourdevicesisnttouched = o diário nos seus dispositivos não é alterado, nem um backup no seu próprio bucket.
 
 account.deletion.keepmysignin = manter meu acesso
 
@@ -506,7 +506,7 @@ account.deletion.yoursignin2 = seu acesso
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = o seu acesso fecha em { $deadline }. até lá, você pode mudar de ideia.
 
-account.deletion.yoursigninisclosedandsol = o seu acesso está fechado, e { $slot-1 } excluiu o que guardava para ele, fora os poucos registros que a política de privacidade nomeia. o seu diário continua nos seus dispositivos.
+account.deletion.yoursigninisclosedandsol = o seu acesso está fechado, e { $slot-1 } excluiu o que guardava para ele, fora os poucos registros que a política de privacidade cita. o seu diário continua nos seus dispositivos.
 
 account.deletion.youvealreadyaskedcloseyoursign = você já pediu para fechar o seu acesso.
 
@@ -570,7 +570,7 @@ account.enable.confidentialprocessing = processamento confidencial
 
 account.enable.confidentialprocessingisavailableapprovedscoutsyou = o processamento confidencial está disponível para scouts aprovados. o seu acesso não está aprovado agora, então não há nada para ativar aqui.
 
-account.enable.confidentialprocessingneedsanactivesubscriptionbef = o processamento confidencial precisa de uma assinatura ativa antes de poder ser ativado. o seu consentimento foi salvo. assine, e o seu diário termina de ativar sozinho enquanto ainda estiver esperando, por até uma hora.
+account.enable.confidentialprocessingneedsanactivesubscriptionbef = o processamento confidencial precisa de uma assinatura ativa antes de poder ser ativado. o seu consentimento foi salvo. assine, e o seu diário termina de ativá-lo sozinho enquanto ainda estiver esperando, por até uma hora.
 
 account.enable.confidentialprocessingsendsyourthinkingoffyour = o processamento confidencial envia o seu pensamento para fora do seu dispositivo, nunca o seu diário, que fica no dispositivo em que ele roda. ele roda num modelo que { $slot-1 } opera por conta própria e que não guarda nada: nenhum conteúdo é retido, nenhuma pessoa revisa, nada é usado para treinar. o seu diário precisa verificar o serviço antes de qualquer envio. se não conseguir verificar, nada é enviado. nenhum provedor de IA de terceiros está no caminho.
 
@@ -582,7 +582,7 @@ account.enable.encryptedbackupisoff = o backup criptografado está desativado
 
 account.enable.encryptedbackuprestoreready = a restauração do backup criptografado está pronta
 
-account.enable.gobackyourjournalcheckthatit = volte ao seu diário para ver se está ativado. se o seu diário ainda estiver esperando, ele pega isto em alguns segundos.
+account.enable.gobackyourjournalcheckthatit = volte ao seu diário para ver se está ativado. se o seu diário ainda estiver esperando, ele percebe isso em alguns segundos.
 
 account.enable.ifyougotherefromyourjournal = se você chegou aqui a partir do seu diário, tente de novo por lá. se não, pode fechar esta aba.
 
@@ -606,11 +606,11 @@ account.enable.onlyonejournalattimecanback = permitir o acesso aqui deixa você 
 
 account.enable.openscout = abrir o scout
 
-account.enable.privatenetworkneedsanactivesubscriptionbefore = a rede privada precisa de uma assinatura ativa antes de poder ser ativada. o seu consentimento foi salvo. assine, e o seu diário termina de ativar sozinho enquanto ainda estiver esperando, por até uma hora.
+account.enable.privatenetworkneedsanactivesubscriptionbefore = a rede privada precisa de uma assinatura ativa antes de poder ser ativada. o seu consentimento foi salvo. assine, e o seu diário termina de ativá-la sozinho enquanto ainda estiver esperando, por até uma hora.
 
 account.enable.publicrecordispermanent = o registro público é permanente
 
-account.enable.relaycantreadwhatpassesthrough = o retransmissor não lê o que passa por ele
+account.enable.relaycantreadwhatpassesthrough = o retransmissor não consegue ler o que passa por ele
 
 account.enable.requestscoutaccess = pedir acesso de scout
 
@@ -628,7 +628,7 @@ account.enable.restoreupdatelink = baixar o solstone mais recente
 
 account.enable.scoutapprovalrequired = aprovação de scout necessária
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout é o programa de teste. scouts aprovados podem ativar o processamento confidencial como cortesia a partir do diário e enviar comentários que ajudam a formar o solstone.
+account.enable.scoutistesterprogramapprovedscoutscan = scout é o programa de teste. scouts aprovados podem ativar o processamento confidencial como cortesia a partir do diário e enviar comentários que ajudam a moldar o solstone.
 
 account.enable.seeyoursubscription = ver a sua assinatura
 
@@ -642,13 +642,13 @@ account.enable.shared.public = os endereços solstone.me do seu diário são pú
 
 account.enable.shared.reach = dá ao seu diário endereços sob solstone.me para que os seus próprios agentes ou apps Atmosphere possam conectar ao seu diário de qualquer lugar, para as capacidades que você ativar. cada uma mantém os próprios controles dentro do seu diário.
 
-account.enable.shared.relay = o retransmissor não lê o que passa
+account.enable.shared.relay = o retransmissor não consegue ler o que passa
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } excluiu uma cópia criptografada
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } não está guardando uma cópia criptografada sob o seu acesso
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ainda está guardando uma cópia criptografada para você. a restauração precisa do backup criptografado ativado. { $slot-2 } exclui essa cópia 30 dias depois que a cobertura termina, a menos que você ative o backup criptografado de novo. quando ele estiver ativo de novo, volte ao seu diário e comece a restauração outra vez. você vai digitar a sua chave de recuperação mais uma vez.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ainda está guardando uma cópia criptografada para você. a restauração precisa do backup criptografado ativado. { $slot-2 } exclui essa cópia 30 dias depois do fim da vigência, a menos que você ative o backup criptografado de novo. quando ele estiver ativo de novo, volte ao seu diário e comece a restauração outra vez. você vai digitar a sua chave de recuperação mais uma vez.
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } guarda uma cópia do seu diário, criptografada no seu dispositivo antes de sair, para só você poder lê-la. { $slot-2 } não guarda cópia da sua chave de recuperação. restaurar exige duas coisas: a sua chave de recuperação e entrar no portal de serviços. se você perder a chave, ninguém consegue restaurar o seu backup, nem { $slot-3 }.
 
@@ -656,7 +656,7 @@ account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } recebeu um pedi
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recebeu um pedido de restauração do seu diário. esta é a cópia criptografada que { $slot-2 } está guardando para você:
 
-account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } opera um retransmissor para o seu diário continuar acessível quando está fora da sua própria rede. o retransmissor só deixa passar bytes criptografados: { $slot-2 } não lê o que passa por ele. na sua própria rede, conectar ao seu diário é sempre grátis e não usa o retransmissor.
+account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } opera um retransmissor para o seu diário continuar acessível quando está fora da sua própria rede. o retransmissor só deixa passar bytes criptografados: { $slot-2 } não consegue ler o que passa por ele. na sua própria rede, conectar ao seu diário é sempre grátis e não usa o retransmissor.
 
 account.enable.somethingdidntlookrightwiththat = algo não parecia certo nesse link.
 
@@ -712,7 +712,7 @@ account.export.returnedrecorddidnotmatchrequestedrecord = o registro devolvido n
 
 account.export.serviceunavailable = serviço indisponível
 
-account.export.someprivatenetworkorconfidentialprocessingdetails = não foi possível incluir alguns detalhes da rede privada ou do processamento confidencial; veja a contabilidade da instância
+account.export.someprivatenetworkorconfidentialprocessingdetails = não foi possível incluir alguns detalhes da rede privada ou do processamento confidencial; veja o detalhamento por instância
 
 account.export.supportrequestchangedwhilethisdownloadwas = um pedido de suporte mudou enquanto este download era preparado
 
@@ -744,7 +744,7 @@ account.mail.closing = fechar
 
 account.mail.confirmyourdownloadfromsolstoneservices = confirme o seu download dos serviços do solstone: { $code }
 
-account.mail.confirmyoursignin = confirme { $action } seu acesso: { $code }
+account.mail.confirmyoursignin = confirme para { $action } seu acesso: { $code }
 
 account.mail.enterthiscodetocontinue = digite este código para continuar:
 
@@ -792,7 +792,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = pedidos d
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = o conteúdo do seu diário fica no seu diário e não fica guardado com este acesso dos serviços
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = seus recibos e cobranças anteriores ficam com { $slot-1 } e não estão incluídos; veja e baixe tudo no portal de faturamento de { $slot-2 }: abra com o botão gerenciar o faturamento em { $slot-3 }. este arquivo inclui a referência de cliente de { $slot-4 } guardada com o seu acesso.
+account.ownerexportretained.yourreceiptsandpastchargesareheld = seus recibos e cobranças anteriores ficam com { $slot-1 } e não estão incluídos; veja e baixe tudo no portal de faturamento de { $slot-2 }: abra com o botão gerenciar o faturamento em { $slot-3 }. este arquivo inclui a referência de cliente de { $slot-4 } guardada com o seu acesso
 
 account.passkey.addpasskey = adicionar uma chave de acesso
 
@@ -828,7 +828,7 @@ account.passkey.signinrequired = é preciso entrar
 
 account.passkey.toomanyattemptstryagainlater = muitas tentativas; tente novamente mais tarde
 
-account.passkey.verifyitsyoubeforethischange = verifique que é você antes desta mudança
+account.passkey.verifyitsyoubeforethischange = confirme que é você antes desta mudança
 
 account.passkeyenroll.couldntaddpasskeytryagain2 = não foi possível adicionar a chave de acesso. tente novamente.
 
@@ -874,7 +874,7 @@ account.portal.article8ofourarticlesofincorporation = Article 8 of our articles 
 
 account.portal.articleiiiofthebylaws = Article III of the bylaws
 
-account.portal.asoffturn = no estado desativado, ative
+account.portal.asoffturn = no estado desativado, ative o serviço
 
 account.portal.audio = áudio
 
@@ -882,7 +882,7 @@ account.portal.back = voltar
 
 account.portal.bytes2 = { $value1 } bytes
 
-account.portal.catchupnotice = aviso de atualização
+account.portal.catchupnotice = aviso complementar
 
 account.portal.ccby40 = CC BY 4.0
 
@@ -956,7 +956,7 @@ account.portal.ifyouhaveanactivepasskeyyou = se você tem uma chave de acesso at
 
 account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = se você tem uma chave de acesso ativa, também precisa verificá-la antes de continuar.
 
-account.portal.ifyourjournalstillshows = se o seu diário ainda mostra
+account.portal.ifyourjournalstillshows = se o seu diário ainda mostra o serviço
 
 account.portal.itsonefilewhatsheld = é um arquivo do que fica guardado para o seu acesso. vamos enviar um código por e-mail para confirmar que é você, e pedir que você confirme com a sua chave de acesso também, se tiver uma.
 
@@ -976,13 +976,13 @@ account.portal.lastactive = · última atividade
 
 account.portal.lastbackupsizeenabled2 = último backup { $relativeTime } · tamanho { $size } · ativado em { $date }
 
-account.portal.lastpaymentdidntgothroughmanage = o último pagamento não foi adiante. gerencie o faturamento para corrigir.
+account.portal.lastpaymentdidntgothroughmanage = o último pagamento não passou. gerencie o faturamento para corrigir.
 
-account.portal.lastpaymentdidntgothroughmanage2 = o último pagamento não foi adiante. gerencie o faturamento para corrigir. se a assinatura terminar, { $slot-1 } guarda a sua cópia criptografada por 30 dias.
+account.portal.lastpaymentdidntgothroughmanage2 = o último pagamento não passou. gerencie o faturamento para corrigir. se a assinatura terminar, { $slot-1 } guarda a sua cópia criptografada por 30 dias.
 
-account.portal.lastpaymentdidntgothroughreaching = o último pagamento não foi adiante. conectar ao seu diário na sua própria rede continua grátis de qualquer jeito. gerencie o faturamento para corrigir.
+account.portal.lastpaymentdidntgothroughreaching = o último pagamento não passou. conectar ao seu diário na sua própria rede continua grátis de qualquer jeito. gerencie o faturamento para corrigir.
 
-account.portal.lastpaymentdidntgothroughyour = o último pagamento não foi adiante. o seu endereço continua reservado para você de qualquer jeito. gerencie o faturamento para corrigir.
+account.portal.lastpaymentdidntgothroughyour = o último pagamento não passou. o seu endereço continua reservado para você de qualquer jeito. gerencie o faturamento para corrigir.
 
 account.portal.lastseen = visto pela última vez
 
@@ -1004,9 +1004,9 @@ account.portal.n6digitcode = código de 6 dígitos
 
 account.portal.n72hoursareupsothiscan = as 72 horas acabaram, então isto não pode mais ser interrompido. { $slot-1 } está excluindo o que guardava para o seu acesso.
 
-account.portal.needsanactivesubscriptionbeforeitcanturnonyour = precisa de uma assinatura ativa antes de ativar. o seu consentimento foi salvo; assine e depois ative
+account.portal.needsanactivesubscriptionbeforeitcanturnonyour = precisa de uma assinatura ativa antes da ativação. o seu consentimento foi salvo; assine e depois ative o serviço
 
-account.portal.newest = mais recentes
+account.portal.newest = mais recentes:
 
 account.portal.no = não
 
@@ -1104,9 +1104,9 @@ account.portal.signinkeepit = entrar para mantê-lo
 
 account.portal.sizedforonejournalwithcomputerand = feito para um diário, com um computador e um celular.
 
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } pode aprovar porque está ligado ao seu acesso. nenhum conteúdo do diário vem junto, só o que identifica o pedido, e o seu aceite fica registrado.
+account.portal.solpbccanapproveitbecauseit = { $slot-1 } pode aprovar o pedido porque ele está ligado ao seu acesso. nenhum conteúdo do diário vem junto, só o que identifica o pedido, e a sua permissão fica registrada.
 
-account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recebeu um pedido para ativar { $service } para o seu diário. fica desativado até você permitir.
+account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recebeu um pedido para ativar o serviço { $service } para o seu diário. o serviço fica desativado até você permitir.
 
 account.portal.solstoneapp = { $slot-1 } →
 
@@ -1132,7 +1132,7 @@ account.portal.thedownload = download
 
 account.portal.therelaysrecordforeachofyourjournals = o registro do retransmissor para cada um dos seus diários
 
-account.portal.thesecouldntbeloadedjustnow = não foi possível carregar estes agora há pouco. recarregue para tentar novamente.
+account.portal.thesecouldntbeloadedjustnow = não foi possível carregar estes registros agora há pouco. recarregue para tentar novamente.
 
 account.portal.thischangeneedsfreshcodeentercode = esta mudança precisa de um código novo. digite o código enviado ao seu endereço de e-mail verificado.
 
@@ -1150,11 +1150,11 @@ account.portal.turnedon = ativado
 
 account.portal.turningitoffdoesntcancelasubscription = { $slot-1 }desativar isto não cancela uma assinatura.
 
-account.portal.turnsoffatperiodend = desativa no fim do período
+account.portal.turnsoffatperiodend = desativação no fim do período
 
 account.portal.unfinisheduploadscleared = envios não concluídos removidos
 
-account.portal.updateyourjournalonthecomputeritrunsonthenturn = atualize o seu diário no computador em que ele roda e depois ative
+account.portal.updateyourjournalonthecomputeritrunsonthenturn = atualize o seu diário no computador em que ele roda e depois ative o serviço
 
 account.portal.validfor = válido por
 
@@ -1164,7 +1164,7 @@ account.portal.verifywithpasskey = verificar com chave de acesso
 
 account.portal.verifywithpasskey2 = verificar com chave de acesso
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de celular. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; o
+account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de celular. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; a
 
 account.portal.whatleavesyourdevice = o que sai do seu dispositivo
 
@@ -1188,11 +1188,11 @@ account.portal.youallowed2 = você permitiu
 
 account.portal.youcanturnitofffromthejournalanytime = você pode desativar isto no diário a qualquer momento.
 
-account.portal.youneverhavepayusyourjournal = você nunca precisa pagar a gente. o seu diário pode pensar no seu próprio computador com o modelo local, ou com o seu próprio modelo, e { $slot-1 } não está no caminho nos dois casos. uma assinatura é só para o hardware confidencial que { $slot-2 } opera para você.
+account.portal.youneverhavepayusyourjournal = você nunca precisa nos pagar. o seu diário pode pensar no seu próprio computador com o modelo local, ou com o seu próprio modelo, e { $slot-1 } não está no caminho em nenhum dos dois casos. uma assinatura é só para o hardware confidencial que { $slot-2 } opera para você.
 
 account.portal.yourjournalisalwaysprivateonlyyours = seu diário continua sempre privado, e só seu.
 
-account.portal.yourjournalneedsanupdatebeforeit = o seu diário precisa de uma atualização antes de poder usar o seu endereço { $slot-1 }. atualize o seu diário no computador em que ele roda, e o seu endereço vai ativar sozinho.
+account.portal.yourjournalneedsanupdatebeforeit = o seu diário precisa de uma atualização antes de poder usar o seu endereço { $slot-1 }. atualize o seu diário no computador em que ele roda, e o seu endereço vai se ativar sozinho.
 
 account.portal.yourjournalneedsanupdatebeforeitcanturnthison = o seu diário precisa de uma atualização antes de poder ativar isto.
 
@@ -1214,7 +1214,7 @@ account.reclaim.costs = recuperar um backup é grátis, e isso não reabre o ace
 
 account.reclaim.downloadagain = baixar de novo
 
-account.reclaim.empty = nenhum backup criptografado está mantido para o e-mail que você confirmou. um fica mantido só quando um acesso foi fechado só com e-mail, ou com uma chave de acesso adicionada depois que esse backup começou, e só por 30 dias.
+account.reclaim.empty = nenhum backup criptografado está sendo mantido para o e-mail que você confirmou. um é mantido apenas quando um acesso foi fechado só com e-mail, ou com uma chave de acesso adicionada depois que esse backup começou, e só por 30 dias.
 
 account.reclaim.emptyclosing = se o fechamento desse acesso começou há menos de 72 horas, ele ainda não fechou, então os backups dele não aparecem aqui até que feche. volte depois que fechar, ou entre para mantê-lo:
 
