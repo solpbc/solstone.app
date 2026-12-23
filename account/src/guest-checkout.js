@@ -11,6 +11,7 @@ import { decryptEmail, encryptEmail, hashWithPepper, timingSafeEqual } from './c
 import { isTestAddress } from './admin.js';
 import { reconcileSubscription } from './billing.js';
 import {
+  claimGuestRefundMail,
   consumeGuestHandoff,
   createAccountWithEmail,
   deleteUnusedAccount,
@@ -176,7 +177,7 @@ export async function openGuestCheckout(req, env, {
     }
 
     const origin = new URL(req.url).origin;
-    const session = await createWhenFree(env, {
+    const request = {
       priceId,
       successUrl: `${origin}${paidPath(id)}`,
       cancelUrl: `${origin}/enable/solstone-me/stopped`,
@@ -185,7 +186,17 @@ export async function openGuestCheckout(req, env, {
       withdrawal: startNow.withdrawal,
       idempotencyKey: await hashWithPepper(['guest-checkout-v1', id, priceId, createdAt].join('\n'), env),
       guest: { id, expiresAt: Math.floor(createdAt / 1000) + CHECKOUT_TTL_SECONDS },
-    });
+    };
+    let session;
+    try {
+      session = await createWhenFree(env, request);
+    } catch (error) {
+      // Stripe answers one key with one result, a failure included, so the next tap takes a new one.
+      if (error?.status !== 409) {
+        await updateGuestPurchase(env.DB, id, { created_at: nowMs - OPENING_MS }, { from: '' });
+      }
+      throw error;
+    }
     if (!session?.url) return null;
     // Paid on an earlier checkout while this one was opening: close it and show that.
     if (!await updateGuestPurchase(env.DB, id, { checkout_session_ref: session.id }, { from: '' })) {
@@ -373,9 +384,15 @@ async function refundPurchase(env, ctx, row, nowMs) {
       unitAmount: subscriptionPlan(subscription)?.unitAmount,
     });
     if (rendered) {
-      const address = await decryptEmail(row.email_encrypted, env);
-      await sendRenewalNoticeEmail({ env, address, subject: rendered.subject, text: rendered.text, html: rendered.html });
-      await updateGuestPurchase(env.DB, row.id, { refund_mailed_at: nowMs });
+      // Whoever takes the send finishes the row.
+      if (!await claimGuestRefundMail(env.DB, { id: row.id, nowMs })) return;
+      try {
+        const address = await decryptEmail(row.email_encrypted, env);
+        await sendRenewalNoticeEmail({ env, address, subject: rendered.subject, text: rendered.text, html: rendered.html });
+      } catch (error) {
+        await updateGuestPurchase(env.DB, row.id, { refund_mailed_at: null });
+        throw error;
+      }
     }
   }
   await updateGuestPurchase(env.DB, row.id, { outcome: 'refunded' }, { from: 'refunding' });
@@ -522,24 +539,29 @@ export async function handleGuestEmailMove(req, env, ctx) {
     result = await movePurchase(env, ctx, row, { email, emailHash, nowMs });
   } catch (error) {
     log('guest_purchase_move_failed', failure(error));
-    return paidPage(req, env, await reload(), { problem: 'failed', status: 503 });
+    const left = await reload();
+    // Once the records have moved the change stands, and the schedule finishes the rest.
+    if (left.outcome === 'moving' && left.account_id !== left.move_from_account_id) {
+      return paidPage(req, env, left, { moved: true });
+    }
+    return paidPage(req, env, left, { problem: 'failed', status: 503 });
   }
   const after = await reload();
   if (result === 'closed') return paidPage(req, env, after, { closed: true, status: 409 });
   if (result === 'invalid') return paidPage(req, env, after, { problem: 'invalid', status: 400 });
-  return paidPage(req, env, after, { moved: after.outcome === 'attached' });
+  return paidPage(req, env, after, { moved: after.outcome === 'attached' && after.moves === 1 });
 }
 
-// Claims the move for the typed address, or changes the address while nothing has moved yet.
+// Claims the move for the typed address. A claim already standing is carried out as it was made.
 async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
-  const target = { move_email_encrypted: await encryptEmail(email, env), move_email_hash: emailHash };
   if (purchase.outcome === 'attached') {
     const claimed = await updateGuestPurchase(env.DB, purchase.id, {
-      ...target, outcome: 'moving', move_from_account_id: purchase.account_id,
+      outcome: 'moving',
+      move_from_account_id: purchase.account_id,
+      move_email_encrypted: await encryptEmail(email, env),
+      move_email_hash: emailHash,
     }, { from: 'attached' });
     if (!claimed) throw new Error('guest move already claimed');
-  } else if (purchase.account_id === purchase.move_from_account_id) {
-    await updateGuestPurchase(env.DB, purchase.id, target, { from: 'moving' });
   }
   return carryOutMove(env, ctx, purchase.id, nowMs);
 }
@@ -550,45 +572,61 @@ async function dropClaim(env, id) {
   }, { from: 'moving' });
 }
 
+// Moves the records to the corrected address's sign-in, or refunds. Null once they have moved;
+// otherwise what to answer: '' refunded, 'closed' or 'invalid' with nothing moved.
+async function moveRecords(env, ctx, row, nowMs) {
+  // Nothing moves once the subscription is ending or gone, or someone has asked for that.
+  if (!stillRunning(await getSubscription(env, row.subscription_ref))
+    || await hasRecordedEnd(env.DB, row.subscription_ref)) {
+    await dropClaim(env, row.id);
+    return 'closed';
+  }
+  const owner = await signInFor(env, row.move_email_hash);
+  const elsewhere = owner && owner !== row.account_id;
+  // A closure takes its sign-in's Stripe customer with it, so nothing moves off or onto one.
+  const reason = await closing(env, row.account_id) || (elsewhere && await closing(env, owner)) ? 'other'
+    : elsewhere && await covered(env, owner, row.subscription_ref) ? 'covered' : '';
+  if (reason) {
+    const taken = await updateGuestPurchase(env.DB, row.id, {
+      outcome: 'refunding',
+      refund_reason: reason,
+      email_encrypted: row.move_email_encrypted,
+      email_hash: row.move_email_hash,
+      moves: 1,
+    }, { from: 'moving' });
+    if (taken) await refundPurchase(env, ctx, await findGuestPurchase(env.DB, 'id', row.id), nowMs);
+    return '';
+  }
+  // Stripe first: an address it refuses moves nothing.
+  try {
+    await updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(row.move_email_encrypted, env));
+  } catch (error) {
+    if (error?.status !== 400) throw error;
+    await dropClaim(env, row.id);
+    return 'invalid';
+  }
+  const { accountId } = await signInForPurchase(env, row.move_email_hash, row.move_email_encrypted, nowMs);
+  await moveGuestPurchaseRecords(env.DB, row, { toAccountId: accountId, nowMs });
+  return null;
+}
+
 // Carries out a claimed move. Every step can be run again, by the buyer or the schedule.
-// '' when done, 'closed' or 'invalid' when nothing was moved.
 async function carryOutMove(env, ctx, id, nowMs) {
   const reload = () => findGuestPurchase(env.DB, 'id', id);
   let row = await reload();
+  if (row?.outcome !== 'moving') return '';
   if (row.account_id === row.move_from_account_id) {
-    // Nothing moves once the subscription is ending or gone, or someone has asked for that.
-    if (!stillRunning(await getSubscription(env, row.subscription_ref))
-      || await hasRecordedEnd(env.DB, row.subscription_ref)) {
-      await dropClaim(env, id);
-      return 'closed';
-    }
-    const owner = await signInFor(env, row.move_email_hash);
-    const elsewhere = owner && owner !== row.account_id;
-    const reason = !elsewhere ? ''
-      : await closing(env, owner) ? 'other'
-        : await covered(env, owner, row.subscription_ref) ? 'covered' : '';
-    if (reason) {
-      await updateGuestPurchase(env.DB, id, {
-        outcome: 'refunding',
-        refund_reason: reason,
-        email_encrypted: row.move_email_encrypted,
-        email_hash: row.move_email_hash,
-        moves: 1,
-      }, { from: 'moving' });
-      await refundPurchase(env, ctx, await reload(), nowMs);
-      return '';
-    }
-    // Stripe first: an address it refuses moves nothing.
+    let answer;
     try {
-      await updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(row.move_email_encrypted, env));
+      answer = await moveRecords(env, ctx, row, nowMs);
     } catch (error) {
-      if (error?.status !== 400) throw error;
+      // Nothing has moved, so the claim is released and the page's "not changed" is true.
       await dropClaim(env, id);
-      return 'invalid';
+      throw error;
     }
-    const { accountId } = await signInForPurchase(env, row.move_email_hash, row.move_email_encrypted, nowMs);
-    await moveGuestPurchaseRecords(env.DB, row, { toAccountId: accountId, nowMs });
+    if (answer !== null) return answer;
     row = await reload();
+    if (row?.outcome !== 'moving' || row.account_id === row.move_from_account_id) return '';
   }
 
   const moved = row.move_from_account_id !== row.account_id;

@@ -57,15 +57,21 @@ function stripe() {
   const state = {
     sessions, subscriptions: new Map(), refunds: [], deleted: [], emails: new Map(), creates: [],
     failRefunds: 0, refuseEmail: false, failCreates: 0,
+    // Consumed one per subscription read: false makes that read fail.
+    subReads: [],
   };
+  // Stripe answers an idempotency key with whatever it answered first, a failure included.
+  const failedKeys = new Set();
   const mock = installStripeFetchMock({
     default: async ({ method, url, init, body }) => {
       const path = url.pathname;
       if (method === 'POST' && path === '/v1/checkout/sessions') {
         const key = init.headers['Idempotency-Key'];
         if (keys.has(key)) return reply(sessions.get(keys.get(key)));
+        if (failedKeys.has(key)) return reply({ error: {} }, 500);
         if (state.failCreates > 0) {
           state.failCreates--;
+          failedKeys.add(key);
           return reply({ error: {} }, 500);
         }
         const id = `cs_${sessions.size + 1}`;
@@ -86,6 +92,7 @@ function stripe() {
       at = path.match(/^\/v1\/subscriptions\/(sub_[^/]+)$/);
       if (at) {
         const sub = state.subscriptions.get(at[1]);
+        if (method === 'GET' && state.subReads.shift() === false) return reply({ error: {} }, 500);
         if (method === 'DELETE') sub.status = 'canceled';
         return reply(sub);
       }
@@ -673,6 +680,52 @@ describe('buying solstone.me without signing in', () => {
       s.stripe.refuseEmail = false;
       expect((await move(s, cookie, RIGHT)).status).toBe(200);
       expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active' });
+    });
+
+    it('returns the payment when the sign-in that holds it is being closed, and the closure still finishes', async () => {
+      const s = await scene();
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      await workerEnv.DB.prepare(
+        `INSERT INTO account_deletions (operation_id, account_id, phase, requested_at, frozen_at, cancellation_deadline_at,
+           next_attempt_at, snapshot_encrypted, snapshot_digest, status_token_hash)
+         VALUES ('op', ?, 'frozen', 1, 1, 9999999999999, 9999999999999, 'x', 'digest', 'status')`,
+      ).bind(await accountFor(s, 'wrnog@example.com')).run();
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+      expect(s.stripe.subscriptions.get('sub_1').status).toBe('canceled');
+      expect((await purchase(id)).outcome).toBe('refunded');
+      expect(await accountFor(s, RIGHT)).toBeNull();
+      expect(await rowCount('stripe_customers')).toBe(0);
+      // The sign-in being closed is left for its closure to remove.
+      expect(await accountFor(s, 'wrnog@example.com')).toBeTruthy();
+      expect(mailTo(s, RIGHT)).toHaveLength(1);
+    });
+
+    it('a failure before anything moves leaves the address as it was, and it can be tried again', async () => {
+      const s = await scene();
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      s.stripe.subReads = [false];
+      expect((await move(s, cookie, RIGHT)).status).toBe(503);
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0, move_email_hash: null });
+      await sweepGuestPurchases(s.env);
+      expect(await accountFor(s, RIGHT)).toBeNull();
+      expect((await move(s, cookie, 'other@example.com')).status).toBe(200);
+      expect(await sme(await accountFor(s, 'other@example.com'))).toMatchObject({ status: 'active' });
+    });
+
+    it('a failure after the records move says it changed, and the schedule finishes it', async () => {
+      const s = await scene();
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      s.stripe.subReads = [true, false];
+      const answer = await move(s, cookie, RIGHT);
+      expect(answer.status).toBe(200);
+      expect((await purchase(id)).outcome).toBe('moving');
+      await sweepGuestPurchases(s.env);
+      expect((await purchase(id)).outcome).toBe('attached');
+      expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active', source_ref: 'sub_1' });
+      expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
+      expect(await bindings(s)).toHaveLength(1);
+      expect(mailTo(s, RIGHT).filter((message) => message.text.includes('without signing in'))).toHaveLength(1);
     });
 
     it('refuses once a withdrawal or cancel is on record, even before Stripe has it', async () => {
