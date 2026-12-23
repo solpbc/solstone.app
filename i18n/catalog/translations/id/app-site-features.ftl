@@ -654,7 +654,7 @@ site.features.atranscriptlinewithapossiblename = baris transkrip dengan kemungki
 
 site.features.backupsencryptedbeforetheyleave = cadangan dienkripsi sebelum keluar{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = hubungkan satu atau lebih akun Bluesky atau Atmosphere untuk memasukkan postingan publik, balasan, kutipan, posting ulang, suka, dan artikel Standard.site. proses masuk memverifikasi akun tanpa meminta izin untuk memposting atau mengubah apa pun di dalamnya, dan jurnal Anda membaca langsung dari host akun Anda. sebelum apa pun disimpan, Anda memilih jenis mana dan seberapa jauh ke belakang, dan memutuskan koneksi tetap menyimpan apa yang sudah ada di jurnal Anda.
+site.features.blueskybody = hubungkan satu atau lebih akun Bluesky atau Atmosphere untuk memasukkan postingan publik, balasan, kutipan, posting ulang, suka, dan artikel Standard.site. proses masuk memverifikasi akun tanpa meminta izin untuk memposting atau mengubah apa pun di dalamnya, dan jurnal Anda membaca langsung dari host akun Anda. sebelum apa pun disimpan, Anda memilih jenis mana dan seberapa jauh ke belakang, dan memutuskan koneksi tetap mempertahankan apa yang sudah ada di jurnal Anda.
 
 site.features.blueskyhead = postingan Bluesky dan Atmosphere Anda
 
@@ -740,7 +740,7 @@ site.features.folderpeek = lihat di jurnal: folder jurnal demo terbuka di Finder
 
 site.features.foldersyouchoosecomein = folder yang Anda pilih ikut masuk{ $slot-1 }#{ $slot-2 }
 
-site.features.foreachagentchoosewhatitmay = untuk setiap agen, { $slot-1 }pilih apa yang boleh dibacanya{ $slot-2 } (transkrip, pesan, catatan, dokumen, kalender, transaksi, foto, tempat, orang, teks layar, tubuh, media sosial, apa yang dibagikan orang lain kepada Anda) dan bagian mana dari hidup Anda.
+site.features.foreachagentchoosewhatitmay = untuk setiap agen, { $slot-1 }pilih apa yang boleh dibacanya{ $slot-2 } (transkrip, pesan, catatan, dokumen, kalender, transaksi, foto, tempat, orang, teks layar, data tubuh, media sosial, apa yang dibagikan orang lain kepada Anda) dan bagian mana dari hidup Anda.
 
 site.features.garminwhere = Garmin
 
@@ -1628,7 +1628,7 @@ site.pagedownloadjournal.thejournalisunavailablewhiletheapp = jurnal tidak terse
 
 site.pagedownloadjournal.thisisthejournalappwhereyour = ini adalah { $slot-1 }aplikasi jurnal{ $slot-2 }, tempat jurnal Anda berada. ini aplikasi terpisah dari aplikasi { $slot-3 }: buka aplikasi ini, dan saat dijalankan pertama kali ia memberi tempat bagi jurnal Anda dan menandainya sebagai milik Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-4 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? Anda memerlukan keduanya, dan { $slot-5 }kedua aplikasi Mac tersedia dalam satu unduhan{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di { $slot-1 }Applications{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap menyimpan jurnal Anda beserta lokasi yang sudah dipilih untuknya. jurnal Anda berada di luar aplikasi.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di { $slot-1 }Applications{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap mempertahankan jurnal Anda beserta lokasi yang sudah dipilih untuknya. jurnal Anda berada di luar aplikasi.
 
 site.pagedownloadjournalwindows.afteritinstalls = setelah terinstal
 
