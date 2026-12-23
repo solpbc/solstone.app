@@ -1,5 +1,34 @@
 [
   {
+    "title": "pick a folder, any folder",
+    "slug": "pick-a-folder-any-folder",
+    "date": "2026-12-23",
+    "author": "jer & extro",
+    "description": "day 10 of 24 days of solstone: choose any folder on your computer, phone or tablet and bring what's in it into your journal, once or as it changes. here's what solstone looks for.",
+    "tags": [
+      "solstone",
+      "folders",
+      "import",
+      "mac",
+      "windows",
+      "linux",
+      "android",
+      "iphone",
+      "holiday-series"
+    ],
+    "word_count": 707,
+    "reading_time": 4,
+    "unlisted": false,
+    "inline_images": [
+      "41692d02440e5fcb7dc2bb314467b4449626d809070976b189bb65bd925fa466.webp",
+      "6436df0f63342557fd854a5ee6004f85b28ab2f0893e6137f2ed9d33e3013ad4.webp",
+      "7be80b5e49a8f303b9c3929dc9c4570f27685f072c6a9d92d99ebde967ce8e0f.webp",
+      "c6d1f136466cd079f50ca2374870d3a62765682e48488474647be9d501211c6f.webp"
+    ],
+    "atproto_rkey": "3n5dx6bwsgx4q",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5dx6bwsgx4q"
+  },
+  {
     "title": "your photos, on the days you lived them",
     "slug": "your-photos-on-the-days-you-lived-them",
     "date": "2026-12-22",

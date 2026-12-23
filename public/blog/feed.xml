@@ -5,7 +5,45 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-22T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <entry>
+        <title>pick a folder, any folder</title>
+        <link href="https://solstone.app/blog/pick-a-folder-any-folder/" rel="alternate"/>
+        <id>https://solstone.app/blog/pick-a-folder-any-folder/</id>
+        <updated>2026-12-23T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 10 of 24 days of solstone: choose any folder on your computer, phone or tablet and bring what's in it into your journal, once or as it changes. here's what solstone looks for.</summary>
+        <content type="html">&lt;p&gt;somewhere you have a folder called misc. in it: the lease, a flight receipt, three versions of the same spreadsheet, and a screenshot of where you parked. it&amp;rsquo;s a pretty good account of last march, if you could ever find anything in it.&lt;/p&gt;
+&lt;p&gt;day 10 of 24 days of solstone is for that folder, and any other one you choose. point the solstone app at it and what&amp;rsquo;s inside goes into your journal, sorted by day. do it once, or leave it on so changes keep coming in. it works on mac, windows, linux, android, iphone and ipad.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;search in a sample solstone journal: the word landlord finds a scanned lease called scan_0041.pdf, from a folder called House&quot; src=&quot;https://solstone.app/blog/pick-a-folder-any-folder/images/7be80b5e49a8f303b9c3929dc9c4570f27685f072c6a9d92d99ebde967ce8e0f.webp&quot;&gt;
+&lt;em&gt;one search for landlord, and the lease turns up from a folder called House.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;what solstone looks for&lt;/h2&gt;
+&lt;p&gt;you choose the folder, then which kinds of files come in from it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;notes:&lt;/strong&gt; markdown and text files. edit one later and just the edit comes in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;documents:&lt;/strong&gt; PDFs (scanned ones too), Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, CSV, saved web pages and saved emails. when you revise one, the new version comes in once you&amp;rsquo;ve left it alone for a while.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;transcripts:&lt;/strong&gt; subtitle files, and saved transcripts from calls and chats.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;screenshots:&lt;/strong&gt; the ones saved in that folder.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;photos:&lt;/strong&gt; in a folder of your own photos, your journal can pick which ones to bring in and put each on the day you took it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;everything else:&lt;/strong&gt; installers, audio and video come in as a name and a few details, never the contents.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;once your documents are in, you can search the words inside them, so it stops mattering that you never renamed scan_0041.pdf.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;setting up a folder called Family Trips in the solstone app for windows, with checkboxes for notes, documents, transcripts, screenshots, photos, and other files as names and details only&quot; src=&quot;https://solstone.app/blog/pick-a-folder-any-folder/images/6436df0f63342557fd854a5ee6004f85b28ab2f0893e6137f2ed9d33e3013ad4.webp&quot;&gt;
+&lt;em&gt;choosing what comes in from a folder called Family Trips.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;once, or as it changes&lt;/h2&gt;
+&lt;p&gt;the solstone app counts what&amp;rsquo;s there first: how many files, and the dates they cover. you decide how far back to go, from the last 30 days to all of it, or skip the past and start from today. older photos are a separate choice.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the next part of the same setup, with a choice of the last 30 days, the last 6 months, the last year, all of it, or nothing from before today, a note that older photos stay as they are, and a preview of 14 items from november 10 to december 7&quot; src=&quot;https://solstone.app/blog/pick-a-folder-any-folder/images/c6d1f136466cd079f50ca2374870d3a62765682e48488474647be9d501211c6f.webp&quot;&gt;
+&lt;em&gt;how far back to go, with a count before you say yes.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;leave the folder on and new files and edits keep coming in. phones and tablets check when you open the app, and sometimes in the background.&lt;/p&gt;
+&lt;p&gt;only want it the one time? once it&amp;rsquo;s all in, turn the folder off. what&amp;rsquo;s already in your journal stays, and deleting something from your journal never touches the folder.&lt;/p&gt;
+&lt;h2&gt;exports get a button of their own&lt;/h2&gt;
+&lt;p&gt;some files are a whole app in a ZIP, like years of ChatGPT conversations or everything you kept in Google Keep. on mac, windows and linux, open import and press &lt;strong&gt;check Downloads&lt;/strong&gt;, or choose another folder on your computer. it looks for exports from ChatGPT, Claude, Google Takeout (Photos, Keep, Blogger or Gemini), Apple Health, Apple Journal and Evernote.&lt;/p&gt;
+&lt;p&gt;the check goes by file names and the lists inside ZIP files, and the files themselves stay closed. you pick which exports to import. if you&amp;rsquo;re still waiting on one, it can keep checking.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the import panel in the solstone app on a mac before a check, explaining that checking reads file names and the file lists inside local ZIP files, that entry contents stay closed, and that nothing goes to your journal until you choose an item&quot; src=&quot;https://solstone.app/blog/pick-a-folder-any-folder/images/41692d02440e5fcb7dc2bb314467b4449626d809070976b189bb65bd925fa466.webp&quot;&gt;
+&lt;em&gt;the solstone app on mac says what it will look at before you press the button.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;your first folder&lt;/h2&gt;
+&lt;p&gt;trips, school, the house paperwork: pick a folder you&amp;rsquo;d rather search than dig through. in the solstone app, open &lt;strong&gt;folders&lt;/strong&gt; and choose &lt;strong&gt;add a folder&lt;/strong&gt;. if you don&amp;rsquo;t have solstone yet, it&amp;rsquo;s at &lt;a href=&quot;https://solstone.app/download&quot;&gt;solstone.app/download&lt;/a&gt;.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>your photos, on the days you lived them</title>
         <link href="https://solstone.app/blog/your-photos-on-the-days-you-lived-them/" rel="alternate"/>
