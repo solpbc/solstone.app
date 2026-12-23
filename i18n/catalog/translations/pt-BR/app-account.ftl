@@ -72,7 +72,7 @@ account.backuperase.errstateconflict = o estado desse backup mudou enquanto voc�
 
 account.backuperase.errstorageunavailable = { $slot-1 } não conseguiu verificar esse backup no armazenamento agora. nada foi excluído. tente novamente em instantes.
 
-account.backuperase.finishcheckstatus = não foi possível confirmar se o pedido foi adiante. recarregue esta página ou veja a página do backup criptografado antes de tentar novamente.
+account.backuperase.finishcheckstatus = não foi possível confirmar se a solicitação foi adiante. recarregue esta página ou veja a página do backup criptografado antes de tentar novamente.
 
 account.backuperase.ineligibleclosedistinction = fechar todo o seu acesso e os serviços segue o próprio prazo, encerra cada serviço e exclui cada backup criptografado que { $slot-1 } guarda sob o seu acesso. não é um jeito de remover só o backup de um diário.
 
@@ -130,7 +130,7 @@ account.backuperase.keyprogressready = 64 de 64 caracteres · pronto para assina
 
 account.backuperase.keytitle = chave de recuperação
 
-account.backuperase.keytrustbody = seu navegador usa a chave de recuperação só para assinar um pedido único e depois limpa o campo. a própria chave nunca é enviada pela rede. as páginas web executam código que { $slot-1 } serve a partir de { $slot-2 }, então digite uma chave de recuperação só se você confia nesse código para assinar no seu dispositivo.
+account.backuperase.keytrustbody = seu navegador usa a chave de recuperação só para assinar uma solicitação única e depois limpa o campo. a própria chave nunca é enviada pela rede. as páginas web executam código que { $slot-1 } serve a partir de { $slot-2 }, então digite uma chave de recuperação só se você confia nesse código para assinar no seu dispositivo.
 
 account.backuperase.keytrustsummary = como a sua chave de recuperação permanece no seu dispositivo
 
@@ -162,7 +162,7 @@ account.backuperase.metaproofpasskey = chave de acesso anterior
 
 account.backuperase.metaproofrecoverykey = chave de recuperação
 
-account.backuperase.metaverifiedempty = vazio verificado
+account.backuperase.metaverifiedempty = verificado como vazio
 
 account.backuperase.newerpasskeybody = se um acesso tinha só e-mail quando os backups começaram, qualquer pessoa que alcance esse e-mail poderia adicionar uma chave de acesso depois. exigir ou uma chave de acesso registrada antes do início dos backups, ou a chave de recuperação do backup, impede que alguém com só o seu e-mail exclua um backup na hora.
 
@@ -464,7 +464,7 @@ account.deletion.thatcodeisinvalidorexpired2 = esse código é inválido ou expi
 
 account.deletion.thatdidntgothroughgoback = isso não foi adiante. volte ao portal de serviços para ver em que pé está o seu acesso.
 
-account.deletion.thatrequestdidntgothroughgo = esse pedido não foi adiante. volte e tente novamente.
+account.deletion.thatrequestdidntgothroughgo = essa solicitação não foi adiante. volte e tente novamente.
 
 account.deletion.thereisproblem = há um problema
 
@@ -492,11 +492,11 @@ account.deletion.youaskedkeepyoursigninat = você pediu para manter seu acesso e
 
 account.deletion.youkeptyoursigninandsol = você manteve seu acesso, e { $slot-1 } não excluiu nada.
 
-account.deletion.yourrequestcantbeconfirmedright = não é possível confirmar o seu pedido agora
+account.deletion.yourrequestcantbeconfirmedright = não é possível confirmar a sua solicitação agora
 
-account.deletion.yourrequestcantbeconfirmedright2 = não é possível confirmar o seu pedido agora. por favor, tente novamente.
+account.deletion.yourrequestcantbeconfirmedright2 = não é possível confirmar a sua solicitação agora. por favor, tente novamente.
 
-account.deletion.yourrequestwentthroughbutthispage = o seu pedido foi adiante, mas esta página não terminou. volte ao portal de serviços para ver em que pé está, ou para mudar de ideia.
+account.deletion.yourrequestwentthroughbutthispage = a sua solicitação foi adiante, mas esta página não terminou. volte ao portal de serviços para ver em que pé está, ou para mudar de ideia.
 
 account.deletion.yourservicesarestoppingandyoursigninclosesatun = seus serviços estão parando, e o seu acesso fecha em { $deadline }. até lá, você pode mudar de ideia.
 
@@ -562,7 +562,7 @@ account.emails.wesentacodeto = enviamos um código para
 
 account.emails.yoursignin = seu acesso
 
-account.enable.alreadyusedorconflict = esse pedido já foi usado ou entra em conflito com uma conexão que já existe.
+account.enable.alreadyusedorconflict = essa solicitação já foi usada ou entra em conflito com uma conexão que já existe.
 
 account.enable.beforeanythingissentyourjournalchecks = antes de qualquer coisa ser enviada, o seu diário verifica o serviço do outro lado e só envia se essa verificação passar. se não conseguir verificar, nada é enviado, inclusive gravações que esperam transcrição, e o app solstone diz o motivo.
 
@@ -632,7 +632,7 @@ account.enable.scoutistesterprogramapprovedscoutscan = scout é o programa de te
 
 account.enable.seeyoursubscription = ver a sua assinatura
 
-account.enable.serviceunavailabletryagain = não conseguimos concluir esse pedido agora há pouco. tente novamente daqui a pouco.
+account.enable.serviceunavailabletryagain = não conseguimos concluir essa solicitação agora há pouco. tente novamente daqui a pouco.
 
 account.enable.shared.ack = entendo que o registro público dos endereços solstone.me do meu diário permanece público de vez.
 
@@ -652,9 +652,9 @@ account.enable.solpbcisstillholdinganencrypted = { $slot-1 } ainda está guardan
 
 account.enable.solpbckeepscopyyourjournalencrypted = { $slot-1 } guarda uma cópia do seu diário, criptografada no seu dispositivo antes de sair, para só você poder lê-la. { $slot-2 } não guarda cópia da sua chave de recuperação. restaurar exige duas coisas: a sua chave de recuperação e entrar no portal de serviços. se você perder a chave, ninguém consegue restaurar o seu backup, nem { $slot-3 }.
 
-account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } recebeu um pedido de restauração do seu diário. { $slot-2 } está guardando mais de uma cópia criptografada para você. escolha qual restaurar.
+account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } recebeu uma solicitação de restauração do seu diário. { $slot-2 } está guardando mais de uma cópia criptografada para você. escolha qual restaurar.
 
-account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recebeu um pedido de restauração do seu diário. esta é a cópia criptografada que { $slot-2 } está guardando para você:
+account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } recebeu uma solicitação de restauração do seu diário. esta é a cópia criptografada que { $slot-2 } está guardando para você:
 
 account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } opera um retransmissor para o seu diário continuar acessível quando está fora da sua própria rede. o retransmissor só deixa passar bytes criptografados: { $slot-2 } não consegue ler o que passa por ele. na sua própria rede, conectar ao seu diário é sempre grátis e não usa o retransmissor.
 
@@ -696,9 +696,9 @@ account.enable.yourjournalmustverifybeforeitsends = o seu diário precisa verifi
 
 account.enable.yoursubscriptioncoversanotherjournal = a sua assinatura cobre outro diário
 
-account.export.afterrequestclosesonlyitsidentifierdates = depois que um pedido fecha, só ficam o identificador, as datas, o estado e a marca de conteúdo removido
+account.export.afterrequestclosesonlyitsidentifierdates = depois que uma solicitação fecha, só ficam o identificador, as datas, o estado e a marca de conteúdo removido
 
-account.export.closedsupportrequestscouldnotberead = não foi possível ler por completo os pedidos de suporte fechados
+account.export.closedsupportrequestscouldnotberead = não foi possível ler por completo as solicitações de suporte fechadas
 
 account.export.emailverificationcouldntstart = não foi possível iniciar a verificação do e-mail
 
@@ -714,9 +714,9 @@ account.export.serviceunavailable = serviço indisponível
 
 account.export.someprivatenetworkorconfidentialprocessingdetails = não foi possível incluir alguns detalhes da rede privada ou do processamento confidencial; veja o detalhamento por instância
 
-account.export.supportrequestchangedwhilethisdownloadwas = um pedido de suporte mudou enquanto este download era preparado
+account.export.supportrequestchangedwhilethisdownloadwas = uma solicitação de suporte mudou enquanto este download era preparado
 
-account.export.thisdownloadrequestisntvalid = este pedido de download não é válido
+account.export.thisdownloadrequestisntvalid = esta solicitação de download não é válida
 
 account.export.thissectioncouldnotbeincluded = não foi possível incluir esta seção
 
@@ -788,7 +788,7 @@ account.ownerexportpath.notfound = não encontrado
 
 account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = o conteúdo do backup criptografado não pode ser lido aqui; este arquivo inclui os vínculos do backup guardados com o seu acesso
 
-account.ownerexportretained.supportrequestssentwithoutanemailaddress = pedidos de suporte enviados sem um endereço de e-mail não podem ser ligados a este acesso
+account.ownerexportretained.supportrequestssentwithoutanemailaddress = solicitações de suporte enviadas sem um endereço de e-mail não podem ser ligadas a este acesso
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = o conteúdo do seu diário fica no seu diário e não fica guardado com este acesso dos serviços
 
@@ -808,7 +808,7 @@ account.passkey.invalidbody = corpo inválido
 
 account.passkey.invalidclientdata = dados do cliente inválidos
 
-account.passkey.invalidrequest = pedido inválido
+account.passkey.invalidrequest = solicitação inválida
 
 account.passkey.methodnotallowed = método não permitido
 
@@ -842,7 +842,7 @@ account.passkeys.devicename = nome do dispositivo
 
 account.passkeys.devicenameoptional = nome do dispositivo (opcional)
 
-account.passkeys.passkeyrequestfailed = falha no pedido da chave de acesso
+account.passkeys.passkeyrequestfailed = falha na solicitação da chave de acesso
 
 account.passkeys.passkeys = chaves de acesso
 
@@ -918,7 +918,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = direto numa nova aba do navegador e peça um código novo.
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = o download abaixo leva cada um deles, pedidos de suporte incluídos, e deixa de fora o seu endereço IP completo, os detalhes completos do navegador e as chaves, códigos e verificações de curta duração que protegem o seu acesso.
+account.portal.downloadbelowcarrieseachthemsupportrequests = o download abaixo leva cada um deles, solicitações de suporte incluídas, e deixa de fora o seu endereço IP completo, os detalhes completos do navegador e as chaves, códigos e verificações de curta duração que protegem o seu acesso.
 
 account.portal.downloadfile = baixar o arquivo
 
@@ -1074,7 +1074,7 @@ account.portal.renewson = renova em { $date } ·{ $slot-1 }
 
 account.portal.renewsonat = renova em { $date } a { $price }, { $tax } ·{ $slot-1 }
 
-account.portal.requestistiedyoursignin = o pedido está ligado ao seu acesso
+account.portal.requestistiedyoursignin = a solicitação está ligada ao seu acesso
 
 account.portal.restated20260501and = (reafirmado em 2026-05-01) e
 
@@ -1082,9 +1082,9 @@ account.portal.sayswhoelsecanseethemthereandwhy = diz quem mais pode vê-los ali
 
 account.portal.scoutacknowledgementsaved = confirmação de scout salva.
 
-account.portal.scoutrequestreceived = pedido de scout recebido.
+account.portal.scoutrequestreceived = solicitação de scout recebida.
 
-account.portal.servererrorlead = não conseguimos concluir esse pedido agora há pouco. tente novamente daqui a pouco.
+account.portal.servererrorlead = não conseguimos concluir essa solicitação agora há pouco. tente novamente daqui a pouco.
 
 account.portal.servicesandbilling = serviços e faturamento
 
@@ -1104,9 +1104,9 @@ account.portal.signinkeepit = entrar para mantê-lo
 
 account.portal.sizedforonejournalwithcomputerand = feito para um diário, com um computador e um celular.
 
-account.portal.solpbccanapproveitbecauseit = { $slot-1 } pode aprovar o pedido porque ele está ligado ao seu acesso. nenhum conteúdo do diário vem junto, só o que identifica o pedido, e a sua permissão fica registrada.
+account.portal.solpbccanapproveitbecauseit = { $slot-1 } pode aprovar a solicitação porque ela está ligada ao seu acesso. nenhum conteúdo do diário vem junto, só o que identifica a solicitação, e a sua permissão fica registrada.
 
-account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recebeu um pedido para ativar o serviço { $service } para o seu diário. o serviço fica desativado até você permitir.
+account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } recebeu uma solicitação para ativar o serviço { $service } para o seu diário. o serviço fica desativado até você permitir.
 
 account.portal.solstoneapp = { $slot-1 } →
 
@@ -1164,7 +1164,7 @@ account.portal.verifywithpasskey = verificar com chave de acesso
 
 account.portal.verifywithpasskey2 = verificar com chave de acesso
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de celular. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; a
+account.portal.weneverholdareadablecopyofyourjournalandwedont = nunca guardamos uma cópia legível do seu diário, e não coletamos um número de telefone. guardamos o endereço de rede de onde veio cada uma das suas sessões, criptografado, e esta página o mostra encurtado. se você paga por um serviço, { $slot-1 } guarda o seu cartão, o nome nele e o seu endereço de faturamento. para responder uma pergunta de faturamento, um operador pode ver detalhes como a bandeira do cartão, os quatro últimos dígitos, o nome e o endereço de faturamento no próprio painel de { $slot-2 }. o portal de serviços e os serviços hospedados nunca pedem a { $slot-3 } os dados do seu cartão nem os guardam; a
 
 account.portal.whatleavesyourdevice = o que sai do seu dispositivo
 
@@ -1256,7 +1256,7 @@ account.reclaim.step2 = num terminal, na pasta com o arquivo de acesso, salve um
 
 account.reclaim.step3 = depois restaure a pasta do seu diário a partir dessa cópia. quando o restic pedir uma senha, digite a chave de recuperação do backup em maiúsculas, sem os espaços.
 
-account.reclaim.step4 = depois, com o diário instalado, faça dele o seu diário. dentro dessa pasta, o seu diário fica sob o caminho que tinha no computador antigo, então acrescente o resto desse caminho depois da última / antes de rodar isto. num mac, rode a partir de "abrir o terminal de administrador" no menu journal do app journal, e vá até a pasta com o arquivo de acesso antes de rodar.
+account.reclaim.step4 = depois, com o diário instalado, faça dele o seu diário. dentro dessa pasta, o seu diário fica sob o caminho que tinha no computador antigo, então acrescente o resto desse caminho depois da última / antes de rodar isto. num mac, rode a partir de "abrir o terminal de administrador" no menu journal do app do diário, e vá até a pasta com o arquivo de acesso antes de rodar.
 
 account.reclaim.stepsheading = salvar num computador
 
@@ -1288,11 +1288,11 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = o processamento c
 
 account.scout.free = grátis
 
-account.scout.keptfornothing = mantido sem custo
+account.scout.keptfornothing = nada é guardado
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }acesso de scout aprovado para este acesso
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = nenhum conteúdo é retido · nenhuma pessoa revisa · nada é usado para treinar
+account.scout.nocontentisretainednohumanreviewsitnothingisus = nenhum conteúdo é retido · nenhuma pessoa o revisa · nada é usado para treinar
 
 account.scout.pending = pendente
 
@@ -1398,11 +1398,11 @@ account.services.confirmscoutcovenant = confirmar o compromisso do scout
 
 account.services.covenants = os compromissos
 
-account.services.covered = coberto
+account.services.covered = vigente
 
-account.services.covered2 = coberto
+account.services.covered2 = vigente
 
-account.services.coveredsince2 = coberto desde { $date }
+account.services.coveredsince2 = vigente desde { $date }
 
 account.services.datatransparency = transparência dos dados
 
@@ -1438,9 +1438,9 @@ account.services.keepanencryptedcopyyourjournalsomewhere = guarde uma cópia cri
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = guarde uma cópia criptografada do seu diário num lugar seguro: criptografada no seu dispositivo antes de sair, para só você poder lê-la.
 
-account.services.keptfornothing = mantido sem custo
+account.services.keptfornothing = nada é guardado
 
-account.services.keptfornothing2 = mantido sem custo
+account.services.keptfornothing2 = nada é guardado
 
 account.services.leaveyourdevicewhentheaudioswitchisonitsdefaul = saem do seu dispositivo. quando o interruptor de áudio está ativado (é o padrão), as suas gravações de áudio para transcrição também saem. isso vale até para um dispositivo cujo áudio você desativou: as gravações dele começam a sair no dia em que você ativar o áudio de novo. desative o interruptor a qualquer momento no app de pensamento do diário, na faixa confidencial, e a fala vira texto no seu dispositivo. o seu diário em si nunca sai do dispositivo em que ele roda. impressões de voz e perfis de falante nunca são criados no serviço. o processamento é feito num modelo que { $slot-1 } opera por conta própria, sem provedor de IA de terceiros no caminho: nenhum conteúdo é retido, nenhuma pessoa revisa, nada é usado para treinar.
 
@@ -1468,7 +1468,7 @@ account.services.noanalyticsandnotrackingsignin = sem estatísticas de uso e sem
 
 account.services.noanalyticsnobehavioralprofilingandno = sem estatísticas de uso, sem perfil comportamental e sem terceiro no caminho além do serviço de push do seu celular e, no iphone, { $slot-1 }, em cuja rede o nosso salto roda. notificações nunca viram um jeito de vigiar você.
 
-account.services.nocontentisretainednohumanreviews = nenhum conteúdo é retido · nenhuma pessoa revisa · nada é usado para treinar
+account.services.nocontentisretainednohumanreviews = nenhum conteúdo é retido · nenhuma pessoa o revisa · nada é usado para treinar
 
 account.services.nocontentisretainednohumanreviews2 = nenhum conteúdo é retido · nenhuma pessoa revisa · nada é usado para treinar.
 
@@ -1478,9 +1478,9 @@ account.services.notavailable = indisponível
 
 account.services.notavailable2 = indisponível
 
-account.services.notcovered = não coberto
+account.services.notcovered = sem vigência
 
-account.services.notcovered2 = não coberto
+account.services.notcovered2 = sem vigência
 
 account.services.notifications = notificações
 
@@ -1510,9 +1510,9 @@ account.services.onsamewifioroveryourown = no mesmo wifi, ou pela sua própria v
 
 account.services.onyourdevices = nos seus dispositivos
 
-account.services.opensource = código aberto.
+account.services.opensource = open source.
 
-account.services.opensourceselfhostable = código aberto, para hospedar por conta própria.
+account.services.opensourceselfhostable = open source, para hospedar por conta própria.
 
 account.services.operatedbysolpbc = operado por { $slot-1 }
 
@@ -1718,7 +1718,7 @@ account.services.yourjournaldoeschecking = o seu diário faz a verificação
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = o seu diário não precisa de { $slot-1 } para ser alcançado. um túnel que só deixa os bytes passarem já funciona hoje, sem nada nosso no caminho, seja alugado ou operado por você numa máquina que você controla.
 
-account.services.yourjournalgetsanaddressontheinternetanagentsr = o seu diário ganha um endereço na internet. os pedidos de um agente viajam criptografados até o seu diário e só são abertos lá. { $slot-1 } opera o retransmissor no meio e não consegue ler o que passa por ele. o que { $slot-2 } pode ver está na
+account.services.yourjournalgetsanaddressontheinternetanagentsr = o seu diário ganha um endereço na internet. as solicitações de um agente viajam criptografadas até o seu diário e só são abertas lá. { $slot-1 } opera o retransmissor no meio e não consegue ler o que passa por ele. o que { $slot-2 } pode ver está na
 
 account.services.yourjournalisencryptedonyourdevice = o seu diário é criptografado no seu dispositivo com uma chave que só você tem. quem guarda a cópia só vê um bloco ilegível.
 
@@ -1754,7 +1754,7 @@ account.services.yourprivatenetworkfromanywhere = sua rede privada, de qualquer 
 
 account.services.yourprivatenetworkreachyourjournalfrom = sua rede privada: conecte ao seu diário de qualquer lugar.
 
-account.services.yourscoutrequestisunderreview = o seu pedido de scout está em análise.
+account.services.yourscoutrequestisunderreview = a sua solicitação de scout está em análise.
 
 account.services.yourservices = seus serviços
 
@@ -1846,7 +1846,7 @@ account.signin.wecouldntverifythissignin = não conseguimos verificar este acess
 
 account.signin.youremailsecuritymayhavemodifiedlink = a segurança do seu e-mail pode ter alterado o link que você usou para chegar aqui.
 
-account.support.activerequests = pedidos ativos
+account.support.activerequests = solicitações ativas
 
 account.support.addreplyorattachscreenshotorlog = adicione uma resposta, ou anexe uma captura de tela ou um registro.
 
@@ -1874,9 +1874,9 @@ account.support.closeandremovedetails = fechar e remover os detalhes
 
 account.support.closed2 = fechado em
 
-account.support.closedrequest = pedido fechado
+account.support.closedrequest = solicitação fechada
 
-account.support.closedrequests = pedidos fechados
+account.support.closedrequests = solicitações fechadas
 
 account.support.confirmremovalbeforecontinuing = confirme a remoção antes de continuar.
 
@@ -1892,7 +1892,7 @@ account.support.detailsremovedtoprotectyourprivacy = · detalhes removidos para 
 
 account.support.fileswerenotconfirmedreselectsamefiles = os arquivos não foram confirmados. selecione de novo os mesmos arquivos, na mesma ordem, para tentar novamente.
 
-account.support.gotitthisisrequest = certo, este é o pedido #
+account.support.gotitthisisrequest = certo, esta é a solicitação #
 
 account.support.ifaserviceisntworkingthe = se um serviço não estiver funcionando, a
 
@@ -1900,25 +1900,25 @@ account.support.inprogress = em andamento
 
 account.support.istillneedhelp = ainda preciso de ajuda
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = entendo que o serviço de suporte remove permanentemente os detalhes do pedido enviado, inclusive o assunto, as mensagens, os arquivos e a classificação de trabalho. permanece um marcador mínimo de fechamento, os registros restritos de titularidade e de fechamento necessários para mostrar isto para mim, e registros limitados de entrega e de nova tentativa.
+account.support.iunderstandthatsupportservicepermanentlyremoves = entendo que o serviço de suporte remove permanentemente os detalhes da solicitação enviada, inclusive o assunto, as mensagens, os arquivos e a classificação de trabalho. permanece um marcador mínimo de fechamento, os registros restritos de titularidade e de fechamento necessários para mostrar isto para mim, e registros limitados de entrega e de nova tentativa.
 
 account.support.messages = mensagens
 
 account.support.noattachments = nenhum anexo.
 
-account.support.noclosedrequests = nenhum pedido fechado.
+account.support.noclosedrequests = nenhuma solicitação fechada.
 
 account.support.nomessages = nenhuma mensagem.
 
-account.support.noopenrequestsneedhelpopenone = nenhum pedido aberto. precisa de ajuda? abra um abaixo.
+account.support.noopenrequestsneedhelpopenone = nenhuma solicitação aberta. precisa de ajuda? abra um abaixo.
 
-account.support.olderclosedrequests = pedidos fechados mais antigos
+account.support.olderclosedrequests = solicitações fechadas mais antigas
 
 account.support.open = aberto
 
-account.support.openrequest = abrir um pedido
+account.support.openrequest = abrir uma solicitação
 
-account.support.optionalopenaboutchoosecopyandpaste = opcional. abra sobre, escolha copiar e cole aqui.
+account.support.optionalopenaboutchoosecopyandpaste = opcional. abra sobre o solstone, escolha copiar e cole aqui.
 
 account.support.optionalscreenshotslogs = capturas de tela e registros opcionais
 
@@ -1934,23 +1934,23 @@ account.support.replycouldnotbeconfirmedfileswere = não foi possível confirmar
 
 account.support.replyingorchoosingistillneedhelpcancelsthis = { $slot-1 } responder ou escolher "ainda preciso de ajuda" cancela isto.
 
-account.support.request2 = pedido #
+account.support.request2 = solicitação #
 
-account.support.requestactions = ações do pedido
+account.support.requestactions = ações da solicitação
 
-account.support.requestcouldnotbeconfirmedfileswere = não foi possível confirmar o pedido. os arquivos não foram enviados.
+account.support.requestcouldnotbeconfirmedfileswere = não foi possível confirmar a solicitação. os arquivos não foram enviados.
 
-account.support.requestnotfound = pedido não encontrado
+account.support.requestnotfound = solicitação não encontrada
 
 account.support.resolved = resolvido
 
 account.support.reviewremoval = revisar a remoção
 
-account.support.reviewrequestagain = revisar o pedido de novo
+account.support.reviewrequestagain = revisar a solicitação de novo
 
-account.support.reviewrequestbeforesendingit = revise o pedido antes de enviar.
+account.support.reviewrequestbeforesendingit = revise a solicitação antes de enviar.
 
-account.support.screenshotsandlogsareusedonlytriage = capturas de tela e registros servem só para triar o seu pedido. depois que analisamos, os arquivos são excluídos e não podem ser recuperados. depois que você envia, eles não podem ser vistos nem baixados aqui. até o pedido fechar, guardamos só um resumo curto da triagem, nunca os arquivos; fechar remove esse resumo junto com o resto dos detalhes do pedido.
+account.support.screenshotsandlogsareusedonlytriage = capturas de tela e registros servem só para triar a sua solicitação. depois que analisamos, os arquivos são excluídos e não podem ser recuperados. depois que você envia, eles não podem ser vistos nem baixados aqui. até a solicitação fechar, guardamos só um resumo curto da triagem, nunca os arquivos; fechar remove esse resumo junto com o resto dos detalhes da solicitação.
 
 account.support.sendattachmentsagain = enviar os anexos de novo
 
@@ -1958,7 +1958,7 @@ account.support.servicestatuspage = página de estado do serviço
 
 account.support.showsitslatestcheckandanyincidentsolpbchaspost = mostra a verificação mais recente e qualquer incidente que { $slot-1 } publicou.
 
-account.support.signinwithyouremailseerequest = entre com o seu e-mail para ver o pedido #{ $id }. vamos enviar um código por e-mail.
+account.support.signinwithyouremailseerequest = entre com o seu e-mail para ver a solicitação #{ $id }. vamos enviar um código por e-mail.
 
 account.support.signinwithyouremailseeyour = entre com o seu e-mail para ver o seu suporte. vamos enviar um código por e-mail.
 
@@ -1968,7 +1968,7 @@ account.support.somesupporthistorycouldnotbeloaded = não foi possível carregar
 
 account.support.somethingelse = outra coisa
 
-account.support.startnewrequest = abrir um pedido novo
+account.support.startnewrequest = abrir uma nova solicitação
 
 account.support.statusclosed = estado: fechado
 
@@ -1984,7 +1984,7 @@ account.support.thisearlieractioncannolongerbe = esta ação anterior não pode 
 
 account.support.thisearlieractionispermanentlysuppressedreview = esta ação anterior está suprimida permanentemente. revise uma ação nova para continuar.
 
-account.support.thisrequestchangedbeforethisactioncould = este pedido mudou antes que esta ação pudesse ser concluída.
+account.support.thisrequestchangedbeforethisactioncould = esta solicitação mudou antes que esta ação pudesse ser concluída.
 
 account.support.thissolvedit = isto resolveu
 
@@ -2002,25 +2002,25 @@ account.support.unreadablestatus = estado ilegível
 
 account.support.updated2 = · atualizado
 
-account.support.viewrequest = ver o pedido
+account.support.viewrequest = ver a solicitação
 
 account.support.waitingonyou = aguardando você
 
 account.support.weareremovingsubmitteddetailsthispage = estamos removendo os detalhes enviados. esta página fica sem conteúdo até esse trabalho terminar.
 
-account.support.wecouldnotfindthatrequest = não conseguimos encontrar esse pedido.
+account.support.wecouldnotfindthatrequest = não conseguimos encontrar essa solicitação.
 
 account.support.wecouldnotreadthatformreview = não conseguimos ler esse formulário. revise e tente novamente.
 
-account.support.wecouldntfindthatrequest = não conseguimos encontrar esse pedido.
+account.support.wecouldntfindthatrequest = não conseguimos encontrar essa solicitação.
 
-account.support.wecouldntloadactiverequeststry = não conseguimos carregar os pedidos ativos. tente novamente.
+account.support.wecouldntloadactiverequeststry = não conseguimos carregar as solicitações ativas. tente novamente.
 
-account.support.wecouldntloadclosedrequeststry = não conseguimos carregar os pedidos fechados. tente novamente.
+account.support.wecouldntloadclosedrequeststry = não conseguimos carregar as solicitações fechadas. tente novamente.
 
 account.support.wecouldntloadyoursupportright = não conseguimos carregar o seu suporte agora. tente novamente em breve.
 
-account.support.weneedverifiedemailbeforeyoucan = precisamos de um e-mail verificado antes de você abrir um pedido.
+account.support.weneedverifiedemailbeforeyoucan = precisamos de um e-mail verificado antes de você abrir uma solicitação.
 
 account.support.whatsgoingon = o que está acontecendo?
 
@@ -2034,7 +2034,7 @@ account.support.yoursupport = seu suporte
 
 account.support.yourversions = suas versões
 
-account.supportabout.yourversionsmustbetextpasteblock = as suas versões precisam ser texto. cole o bloco de sobre.
+account.supportabout.yourversionsmustbetextpasteblock = as suas versões precisam ser texto. cole o bloco da tela sobre o solstone.
 
 account.supportdraft.recenterrorstatelines2 = linhas recentes de erro e de estado:
 
@@ -2042,7 +2042,7 @@ account.supportdraft.reportfrom2 = relato de{ $slot-1 }
 
 account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = o seu navegador não conseguiu salvar este relato para o acesso. copie abaixo e cole no suporte depois de entrar.
 
-account.supportforms.working = trabalhando…
+account.supportforms.working = em andamento…
 
 account.supportforms.yourversionsaretoolongkeepthem = as suas versões são longas demais. mantenha-as com menos de 8.192 bytes.
 
@@ -2088,7 +2088,7 @@ account.transparency.authenticatorfingerprint = impressão digital do autenticad
 
 account.transparency.backup = backup
 
-account.transparency.backupkeptafterclose = um backup criptografado mantido por 30 dias a partir do pedido de fechar o seu acesso, com o que { $slot-1 } precisa para devolvê-lo a você, a menos que você confirme o fechamento com uma chave de acesso adicionada antes desse backup começar
+account.transparency.backupkeptafterclose = um backup criptografado mantido por 30 dias a partir da solicitação de fechar o seu acesso, com o que { $slot-1 } precisa para devolvê-lo a você, a menos que você confirme o fechamento com uma chave de acesso adicionada antes desse backup começar
 
 account.transparency.backupsdeletedafterencryptedbackupended = exclusões concluídas de backup criptografado
 
@@ -2346,7 +2346,7 @@ account.transparency.retainedcompletiontime = hora retida da conclusão
 
 account.transparency.retaineddeletionoperationidentifier = identificador retido da operação de exclusão
 
-account.transparency.retaineddeletionrequesttime = hora retida do pedido de exclusão
+account.transparency.retaineddeletionrequesttime = hora retida da solicitação de exclusão
 
 account.transparency.retainedfreezetime = hora retida do congelamento
 
@@ -2426,7 +2426,7 @@ account.transparency.structureiscommitmentwhatweholdfor = a estrutura é o compr
 
 account.transparency.stuckalerted = alerta de travamento
 
-account.transparency.subject = assunto
+account.transparency.subject = sujeito
 
 account.transparency.submitted = enviado
 
@@ -2434,7 +2434,7 @@ account.transparency.subscriptionref = referência da assinatura
 
 account.transparency.subscriptionsyouwithdrewfromwithin14days = assinaturas de que você desistiu em até 14 dias
 
-account.transparency.supportrequests = pedidos de suporte
+account.transparency.supportrequests = solicitações de suporte
 
 account.transparency.terminalcompletionstate = estado terminal da conclusão
 
@@ -2514,6 +2514,6 @@ account.transparency.yoursolstoneservicessignin = o seu acesso dos serviços do 
 
 account.transparency.yoursupportpage = sua página de suporte
 
-account.transparency.yoursupportrequestsareheldbythesupportservicew = os seus pedidos de suporte são guardados pelo serviço de suporte, que { $slot-1 } opera à parte, e aparecem na
+account.transparency.yoursupportrequestsareheldbythesupportservicew = as suas solicitações de suporte são guardadas pelo serviço de suporte, que { $slot-1 } opera à parte, e aparecem na
 
 account.withdrawal.back = voltar
