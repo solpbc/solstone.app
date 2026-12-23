@@ -1758,7 +1758,7 @@ site.features.browserextension = estensione del browser
 
 site.features.bydefaultaheadsetmicrophoneisused = per impostazione predefinita, il microfono di un auricolare si usa solo mentre un'altra app lo sta usando, così l'auricolare non scende alla qualità da chiamata.
 
-site.features.calendarsstartoff = i calendari partono disattivi{ $slot-1 }#{ $slot-2 }
+site.features.calendarsstartoff = i calendari partono disattivati{ $slot-1 }#{ $slot-2 }
 
 site.features.chatgptclaudeandgeminiexportsevernoteaudio = esportazioni di { $slot-1 }, { $slot-2 } e Gemini, esportazioni di chat di Telegram e Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, vecchi blog da WordPress, Blogger, Tumblr, LiveJournal e Dreamwidth, Note di Apple tramite l'app di solstone per mac, archivi audio, trascrizioni di Fireflies e Whisper, calendari, foto e PDF. ogni elemento o post arriva alla propria data. le esportazioni di chat con l'IA vengono riconosciute dal contenuto, non dal nome del file. su mac, windows e linux, l'importazione nell'app di solstone può anche controllare Download o un'altra cartella locale per trovare esportazioni supportate dal tuo diario, una volta o con controlli ripetuti, e scegli tu cosa importare.
 
@@ -1808,13 +1808,13 @@ site.features.eachdaygetsasummaryofwhatx9ce16718 = ogni giorno ha un riepilogo d
 
 site.features.eachmemorywithitsdeletebutton = ogni ricordo, con il suo pulsante elimina.
 
-site.features.eachoneisencryptedpaddedtothe = ognuna è { $slot-1 }cifrata, riempita alla stessa dimensione{ $slot-2 } così la sua lunghezza non rivela niente, e si apre solo sul tuo telefono. disattiva finché non la attivi.
+site.features.eachoneisencryptedpaddedtothe = ognuna è { $slot-1 }cifrata, riempita alla stessa dimensione{ $slot-2 } così la sua lunghezza non rivela niente, e si apre solo sul tuo telefono. disattivata finché non la attivi.
 
 site.features.eachscreenshotyoutakecomesintoyour = ogni screenshot che fai arriva nel tuo diario al minuto in cui l'hai fatto.
 
 site.features.encryptednotifications = notifiche cifrate{ $slot-1 }#{ $slot-2 }
 
-site.features.everycalendarstartsoffincludingonesyou = ogni calendario parte disattivo, anche quelli che aggiungi dopo. scegli quali arrivano, e da quanto indietro.
+site.features.everycalendarstartsoffincludingonesyou = ogni calendario parte disattivato, anche quelli che aggiungi dopo. scegli quali arrivano, e da quanto indietro.
 
 site.features.exportasanordinaryzip = esportazione, come uno zip ordinario.
 
@@ -1864,7 +1864,7 @@ site.features.nothingissentuntilyousayit = non si invia niente finché non dici 
 
 site.features.obsidiannotescomeinontheirown = le note di { $slot-1 } arrivano da sole{ $slot-2 }#{ $slot-3 }
 
-site.features.offuntilyouturniton = disattivo finché non lo attivi.
+site.features.offuntilyouturniton = disattivato finché non lo attivi.
 
 site.features.onameetingwhosaiditwhat = su una riunione: chi l'ha detto, cos'è successo davvero, o una registrazione in riproduzione.
 
@@ -2022,7 +2022,7 @@ site.features.thejournalsretentionsettings.v2 = le impostazioni di conservazione
 
 site.features.thejournalssummaryofwednesday22.v2 = il riepilogo di mercoledì 22 ottobre nel diario demo, con le attività della sera sotto
 
-site.features.thejournalsthinkingpagelocalactive.v2 = la pagina di ragionamento del diario: opzione locale attiva; elaborazione confidenziale e il tuo modello, disattivi
+site.features.thejournalsthinkingpagelocalactive.v2 = la pagina di ragionamento del diario: opzione locale attiva; elaborazione confidenziale e il tuo modello, disattivati
 
 site.features.thejournalsthinkingpagewithlocal.v2 = la pagina di ragionamento del diario, con l'opzione locale attiva
 
@@ -2424,7 +2424,7 @@ site.featuresdevices.notonlinuxanditsaysso = non su { $slot-1 }, e lo dice
 
 site.featuresdevices.notonwindows = non su { $slot-1 }.
 
-site.featuresdevices.offwhenlocked = disattivo quando è bloccato
+site.featuresdevices.offwhenlocked = disattivato quando è bloccato
 
 site.featuresdevices.onlythesourcesyouturnon = solo le fonti che attivi.
 
@@ -2442,7 +2442,7 @@ site.featuresdevices.protectedbywindowsforyouraccount = protetta da { $slot-1 } 
 
 site.featuresdevices.pulseaudioorpipewire = PulseAudio o PipeWire
 
-site.featuresdevices.pushnotificationsareencryptedontheway = le notifiche push sono cifrate lungo il percorso e aperte sul tuo telefono. restano disattive finché non le attivi.
+site.featuresdevices.pushnotificationsareencryptedontheway = le notifiche push sono cifrate lungo il percorso e aperte sul tuo telefono. restano disattivate finché non le attivi.
 
 site.featuresdevices.scanacodepastealinkor = scansiona un codice, incolla un link, o aprilo.
 
@@ -2462,7 +2462,7 @@ site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } su un { $slot-
 
 site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } su { $slot-2 }: buon pomeriggio, audio attivo. posizione, schermo, calendario, { $slot-3 }, screenshot e { $slot-4 } pronti per la configurazione. in basso, la marca del diario
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = l'app di { $slot-1 } per { $slot-2 } è connessa, con schermo attivo, audio e { $slot-3 } disattivi e cartelle pronte per la configurazione
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = l'app di { $slot-1 } per { $slot-2 } è connessa, con schermo attivo, audio e { $slot-3 } disattivati e cartelle pronte per la configurazione
 
 site.featuresdevices.sound = suono
 
@@ -2934,7 +2934,7 @@ site.integrate.cycleandpregnancyneedsbodyandits = le voci su ciclo e gravidanza 
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non apre un codice di abbinamento. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
+site.integrate.designforitregisterand = tienine conto quando progetti il client: { $slot-1 } e { $slot-2 } rispondono con 403 finché chi ha il diario non ha un codice di abbinamento attivo. chiedi quindi di crearne uno prima. ogni refresh mantiene valido il permesso per 30 giorni da quel momento. dopo 30 giorni senza refresh la connessione va in pausa. anche in pausa può fare refresh, ma ogni chiamata a uno strumento e ogni lettura di una risorsa restituiscono un errore che segnala la pausa, e non viene elencato alcun indirizzo di risorsa. chiedi di riattivare la connessione dall'app degli agenti del diario. se il refresh restituisce { $slot-3 }, la credenziale non funziona più. chiedi a chi ha il diario di ricollegare il tuo client nell'app degli agenti del suo diario.
 
 site.integrate.eachgroupandthetotalalsogivestarttimecount = ogni gruppo e il { $slot-1 } danno anche { $slot-2 }, quante attività hanno un'ora di inizio locale nota, compresi i momenti senza durata come le foto, e { $slot-3 }, quante hanno una durata superiore a zero. usa { $slot-4 } per sapere quando sono iniziate le cose, e { $slot-5 } con { $slot-6 } per sapere quanto sono durate. quando { $slot-7 } include { $slot-8 }, un gruppo può portare un { $slot-9 } che apre una delle attività di quella persona nel { $slot-10 } del gruppo, contando { $slot-11 } e { $slot-12 } a meno che tu non passi { $slot-13 }. un gruppo senza alcuna attività collegabile a quel giorno non ne ha.
 
@@ -2984,7 +2984,7 @@ site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } con { $slot-2 } imp
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } o { $slot-2 }, qualsiasi porta), o il callback esatto di un agente ospitato che il diario riconosce. { $slot-3 }l'elenco{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di abbinamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice aperto, il diario non risponde a nessun tentativo di accesso.
+site.integrate.makeapairingcodeforthatroute = { $slot-1 }crea un codice di abbinamento{ $slot-2 } per quel percorso. è di 8 caratteri, funziona una volta e scade dopo 10 minuti. finché non c'è un codice attivo, il diario non risponde a nessun tentativo di accesso.
 
 site.integrate.mcpoverstreamablehttpprotocol = MCP su Streamable HTTP, protocollo { $slot-1 }, { $slot-2 } o { $slot-3 }. invia { $slot-4 }-RPC con POST e ricevi { $slot-5 }. { $slot-6 } restituisce un { $slot-7 } e risponde con la versione richiesta dal client, o con { $slot-8 } se il client ne chiede una che il diario non supporta. invia quella versione come { $slot-9 } in ogni richiesta successiva. se non è supportata, ricevi un 400. DELETE termina la sessione.
 
@@ -3039,7 +3039,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = suggerisci una correzione a 
 
 site.integrate.suggestions = correzioni suggerite
 
-site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione preseleziona trascrizioni, entità con foto del profilo, riepiloghi, note, documenti e calendario. lascia deselezionati includi audio, messaggi, glow, transazioni, righe grezze delle transazioni, casa, testo dello schermo, includi gli screenshot, corpo, ciclo e gravidanza, luoghi, foto, social media e ricordi condivisi. la preimpostazione tutto include transazioni e righe grezze delle transazioni. una connessione esistente con le transazioni riceve solo riepiloghi finché non aggiungi righe grezze delle transazioni. la preimpostazione tutto lascia casa, social media e ricordi condivisi disattivi finché non li attivi in personalizzato o nell'app agenti. le connessioni esistenti conservano i tipi approvati finché non li cambi: una con le entità mantiene le foto del profilo, una con il testo dello schermo riceve gli screenshot solo quando attivi includi gli screenshot, e una con le trascrizioni riceve chat scritte ed email solo quando attivi messaggi, e clip audio solo quando attivi includi audio.
+site.integrate.theapprovalformpreselectsallfivekinds = il modulo di approvazione preseleziona trascrizioni, entità con foto del profilo, riepiloghi, note, documenti e calendario. lascia deselezionati includi audio, messaggi, glow, transazioni, righe grezze delle transazioni, casa, testo dello schermo, includi gli screenshot, corpo, ciclo e gravidanza, luoghi, foto, social media e ricordi condivisi. la preimpostazione tutto include transazioni e righe grezze delle transazioni. una connessione esistente con le transazioni riceve solo riepiloghi finché non aggiungi righe grezze delle transazioni. la preimpostazione tutto lascia casa, social media e ricordi condivisi disattivati finché non li attivi in personalizzato o nell'app agenti. le connessioni esistenti conservano i tipi approvati finché non li cambi: una con le entità mantiene le foto del profilo, una con il testo dello schermo riceve gli screenshot solo quando attivi includi gli screenshot, e una con le trascrizioni riceve chat scritte ed email solo quando attivi messaggi, e clip audio solo quando attivi includi audio.
 
 site.integrate.thefirstpageofaweekorrangewithphotos = la prima pagina di una settimana o di un intervallo con photos in { $slot-1 } elenca anche le foto lungo tutto il periodo in { $slot-2 }, in ordine cronologico, fino a 200: ciascuna con giorno, ora quando è nota, titolo, riferimento e link, senza la descrizione. { $slot-3 } le conta tutte, { $slot-4 } significa che ce ne sono più di quante l'elenco ne contenga, e { $slot-5 } significa che il conteggio è incompleto. { $slot-6 } con { $slot-7 } impostato su photos e { $slot-8 } impostato su true legge oltre l'elenco.
 
@@ -3115,7 +3115,7 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = il tuo diario tiene tra
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [Ambiente di esecuzione dell'agente]({ $slot-1 } come funzionano i template di agente del diario
 
-site.llmstxt.agentsconnecttoajournalfromthe = gli agenti si connettono a un diario dallo stesso computer via MCP (streamable HTTP) a { $slot-1 } su mac, { $slot-2 } e { $slot-3 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot-4 }, { $slot-5 } la apre sul computer del diario. su un mac o su { $slot-6 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, su questo computer, crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot-7 } è { $slot-8 }, poi autenticati da { $slot-9 }. tramite questa connessione, un agente può cercare e leggere il diario e tenervi note proprie; non può aggiungere, modificare o eliminare nient'altro. su { $slot-10 }, la configurazione iniziale del diario aggiunge uno skill { $slot-11 } solo dove { $slot-12 }, { $slot-13 } o { $slot-14 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-15 } per aggiungerlo anche lì. un agente altrove si connette al diario tramite il Wi-Fi o la VPN di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot-16 }, un indirizzo che { $slot-17 } gestisce ({ $slot-18 }) o un tunnel di chi possiede il diario.
+site.llmstxt.agentsconnecttoajournalfromthe = gli agenti si connettono a un diario dallo stesso computer via MCP (streamable HTTP) a { $slot-1 } su mac, { $slot-2 } e { $slot-3 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot-4 }, { $slot-5 } la apre sul computer del diario. su un mac o su { $slot-6 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, su questo computer, crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot-7 } è { $slot-8 }, poi autenticati da { $slot-9 }. tramite questa connessione, un agente può cercare e leggere il diario e tenervi note proprie; non può aggiungere, modificare o eliminare nient'altro. su { $slot-10 }, la configurazione iniziale del diario aggiunge una skill { $slot-11 } solo dove { $slot-12 }, { $slot-13 } o { $slot-14 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-15 } per aggiungerla anche lì. un agente altrove si connette al diario tramite il Wi-Fi o la VPN di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot-16 }, un indirizzo che { $slot-17 } gestisce ({ $slot-18 }) o un tunnel di chi possiede il diario.
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [Fornitori di IA]({ $slot-1 } configurazione del fornitore
 
@@ -3265,7 +3265,7 @@ site.pagedownloadandroid.ifyouhavetheandroidbuildtools = se hai gli strumenti di
 
 site.pagedownloadandroid.ifyourphonehasgoogleplayservices = se il telefono ha i servizi { $slot-1 }, Play Protect guarda il file mentre si installa, e { $slot-2 }per una versione che Play Protect non ha mai visto prima si ferma e chiede{ $slot-3 }. ogni nostra versione è un file che non ha mai visto prima, quindi aspettati questo ogni volta che installi una versione più nuova:
 
-site.pagedownloadandroid.nothingwhenyouopenittheapp = niente, quando la apri. l'app parte con ogni fonte disattiva, e ogni fonte chiede il proprio permesso nel momento in cui attivi quella fonte. la schermata audio chiede del microfono, non della fotocamera o della posizione.
+site.pagedownloadandroid.nothingwhenyouopenittheapp = niente, quando la apri. l'app parte con ogni fonte disattivata, e ogni fonte chiede il proprio permesso nel momento in cui attivi quella fonte. la schermata audio chiede del microfono, non della fotocamera o della posizione.
 
 site.pagedownloadandroid.onadegoogledphonethereis = su un telefono senza Google non c'è il passaggio di Play Protect, perché non c'è nulla lì che lo esegua. il permesso { $slot-1 }installa app sconosciute{ $slot-2 } del passo 2 è proprio di { $slot-3 } e vale ancora: fa parte di { $slot-4 }, non di { $slot-5 }. non lo abbiamo provato su grapheneos, quindi non descriveremo schermate che non abbiamo visto. se ne usi uno e qualcosa in questa pagina non va per quel telefono, { $slot-6 }dicci{ $slot-7 } e correggiamo la pagina.
 
@@ -3305,7 +3305,7 @@ site.pagedownloadandroid.thequotedwordsbelowareandroids = le parole citate sotto
 
 site.pagedownloadandroid.thereisnoanalyticsortrackingcode = non c'è codice di analytics né di tracciamento in questa app. il codice sorgente è collegato sotto, e la build rifiuta le dipendenze di analytics e di segnalazione dei crash che nomina. ciò che l'app prende va al diario con cui l'hai abbinata, su un computer che tieni tu. connettersi a quel diario da fuori della tua rete passa sulla rete privata e, se quello è il relay che { $slot-1 } gestisce invece di una rete che gestisci tu, fa passare byte cifrati che non può leggere. il tuo diario è sempre privato, solo tuo.
 
-site.pagedownloadandroid.thescreensourceisntonthat = la fonte dello schermo non è in quell'elenco. { $slot-1 } chiede il permesso separatamente quando la attivi. dopo il riavvio del telefono resta disattiva finché non la riattivi.
+site.pagedownloadandroid.thescreensourceisntonthat = la fonte dello schermo non è in quell'elenco. { $slot-1 } chiede il permesso separatamente quando la attivi. dopo il riavvio del telefono resta disattivata finché non la riattivi.
 
 site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = l'app firmata di { $slot-1 } per { $slot-2 }, direttamente da noi, per un telefono senza { $slot-3 }. cosa ti chiede { $slot-4 } prima di installarla, come controllare che il file sia nostro, e ogni permesso che l'app dichiara.
 
@@ -3401,7 +3401,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = scarica l'app autonoma d
 
 site.pagedownloadmac.experiences = vive
 
-site.pagedownloadmac.installbothappsthenopeneitherone = installa entrambe le app, poi apri una delle due. la configurazione iniziale ti aiuta a scegliere la cartella del tuo diario, la marca permanente e come usare il ragionamento, poi chiede cosa vuoi condividere. il microfono e lo schermo restano disattivi finché non li attivi. alla fine il tuo diario si apre.
+site.pagedownloadmac.installbothappsthenopeneitherone = installa entrambe le app, poi apri una delle due. la configurazione iniziale ti aiuta a scegliere la cartella del tuo diario, la marca permanente e come usare il ragionamento, poi chiede cosa vuoi condividere. il microfono e lo schermo restano disattivati finché non li attivi. alla fine il tuo diario si apre.
 
 site.pagedownloadmac.justoneofthem = solo una delle due
 
@@ -3459,7 +3459,7 @@ site.pagedownloadwindows.ifyoucontinuedfromthejournalwindow = se hai continuato 
 
 site.pagedownloadwindows.onanarm64pcwindows11runs = su un PC arm64, { $slot-1 } 11 esegue le app x64 tramite la sua emulazione integrata, ma questa app non è ancora stata testata su arm64.
 
-site.pagedownloadwindows.opentheinstallerthenfollowthesteps = apri il programma di installazione, poi segui i passi nell'app di { $slot-1 }. microfono, audio di sistema e schermo partono disattivi su una nuova installazione. attiva quelli che vuoi condividere con il tuo diario, controlla che funzionino, o scegli { $slot-2 }non ora{ $slot-3 }. puoi finire con tutti e tre disattivi.
+site.pagedownloadwindows.opentheinstallerthenfollowthesteps = apri il programma di installazione, poi segui i passi nell'app di { $slot-1 }. microfono, audio di sistema e schermo partono disattivati su una nuova installazione. attiva quelli che vuoi condividere con il tuo diario, controlla che funzionino, o scegli { $slot-2 }non ora{ $slot-3 }. puoi finire con tutti e tre disattivati.
 
 site.pagedownloadwindows.signedbysolpbcwhileoursigning = firmato da { $slot-1 }. mentre la nostra firma acquisisce reputazione, { $slot-2 } può avvisare che non è stato possibile verificare l'app perché non è comunemente scaricata. l'editore che mostra è { $slot-3 }.
 
@@ -3845,7 +3845,7 @@ site.pageindex.acopyofyourjournalencryptedbefore = una copia del tuo diario, cif
 
 site.pageindex.adailybriefing = un riepilogo quotidiano
 
-site.pageindex.alocalconnectionforanyagentthat = una connessione in locale per qualsiasi agente che parla MCP. su { $slot-1 }, il tuo diario aggiunge anche uno skill { $slot-2 } per { $slot-3 }, { $slot-4 } e { $slot-5 }.
+site.pageindex.alocalconnectionforanyagentthat = una connessione in locale per qualsiasi agente che parla MCP. su { $slot-1 }, il tuo diario aggiunge anche una skill { $slot-2 } per { $slot-3 }, { $slot-4 } e { $slot-5 }.
 
 site.pageindex.alookbackatyesterdaywrittenfrom = uno sguardo a ieri, scritto a partire dal tuo materiale.
 
@@ -4038,7 +4038,7 @@ site.pageinstall.localthedefault = in locale, il predefinito
 
 site.pageinstall.makeyourjournalyours = rendi tuo il tuo diario
 
-site.pageinstall.microphonesystemaudioandscreenstartoff = microfono, audio di sistema e schermo partono disattivi su una nuova installazione. attiva quelli che vuoi condividere con il tuo diario, controlla che funzionino, o scegli { $slot-1 }non ora{ $slot-2 }. puoi finire con tutti e tre disattivi.
+site.pageinstall.microphonesystemaudioandscreenstartoff = microfono, audio di sistema e schermo partono disattivati su una nuova installazione. attiva quelli che vuoi condividere con il tuo diario, controlla che funzionino, o scegli { $slot-1 }non ora{ $slot-2 }. puoi finire con tutti e tre disattivati.
 
 site.pageinstall.moreaboutsolstoneme = altro su { $slot-1 }
 
@@ -4050,7 +4050,7 @@ site.pageinstall.oncethesolstoneappconnectsopenyour = una volta che l'app di { $
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = puoi configurare entrambe le app in un'unica procedura.
 
-site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }su { $slot-2 }{ $slot-3 }, configurare il tuo diario aggiunge uno skill { $slot-4 } solo dove { $slot-5 }, { $slot-6 } o { $slot-7 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-8 } per aggiungerlo anche lì. { $slot-9 } lo mostra. con lo skill, un agente in qualsiasi progetto può cercare nel tuo diario, cercare una persona o leggere una trascrizione.
+site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }su { $slot-2 }{ $slot-3 }, configurare il tuo diario aggiunge una skill { $slot-4 } solo dove { $slot-5 }, { $slot-6 } o { $slot-7 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-8 } per aggiungerla anche lì. { $slot-9 } la mostra. con la skill, un agente in qualsiasi progetto può cercare nel tuo diario, cercare una persona o leggere una trascrizione.
 
 site.pageinstall.onmacopenthejournalappand = { $slot-1 }su mac:{ $slot-2 } apri l'app del diario e scegli { $slot-3 }aggiornamenti{ $slot-4 } nella sua barra laterale. l'app di { $slot-5 } ha il suo pannello aggiornamenti nelle impostazioni. { $slot-6 }istruzioni per l'aggiornamento manuale del diario{ $slot-7 }.
 
@@ -4274,13 +4274,13 @@ site.pageintegrate.nothing = niente
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1 ospitato dal diario (PKCE S256), o una chiave che crei per uno script
 
-site.pageintegrate.off5yrtherelaypassesencrypted = disattivo. $5/anno. il relay fa passare byte cifrati, e il diario tiene il certificato.
+site.pageintegrate.off5yrtherelaypassesencrypted = disattivato. $5/anno. il relay fa passare byte cifrati, e il diario tiene il certificato.
 
 site.pageintegrate.offers = offre
 
-site.pageintegrate.offneedsalinuxserveryourun = disattivo. richiede un server { $slot-1 } che gestisci tu, con un indirizzo IPv4 pubblico, accesso SSH come amministratore e la porta 443 aperta, oltre a un record A e un record CAA. il diario mantiene la connessione al tuo server e conserva il proprio certificato.
+site.pageintegrate.offneedsalinuxserveryourun = disattivato. richiede un server { $slot-1 } che gestisci tu, con un indirizzo IPv4 pubblico, accesso SSH come amministratore e la porta 443 aperta, oltre a un record A e un record CAA. il diario mantiene la connessione al tuo server e conserva il proprio certificato.
 
-site.pageintegrate.offusesacertificatefromyourjournal = disattivo. usa un certificato emesso dall'autorità di certificazione del tuo diario. puoi scaricarlo dalla pagina degli agenti.
+site.pageintegrate.offusesacertificatefromyourjournal = disattivato. usa un certificato emesso dall'autorità di certificazione del tuo diario. puoi scaricarlo dalla pagina degli agenti.
 
 site.pageintegrate.on = attivo
 
@@ -4564,7 +4564,7 @@ site.tech.description = come funziona { $slot-1 }: ricevute di custodia interatt
 
 site.tech.title = come funziona { $slot-1 } · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge lo skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill per l'agente di programmazione:** la configurazione iniziale su { $slot-1 } aggiunge la skill solo se { $slot-2 }, { $slot-3 } o { $slot-4 } è già configurato. dopo aver configurato un altro agente, esegui { $slot-5 }.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **configura:** su { $slot-1 }, segui la pagina di configurazione iniziale che stampa il programma di installazione. su { $slot-2 }, apri journal dal menu Start. su mac, apri l'app del diario. lascia che chi tiene il diario completi la configurazione iniziale.
 
@@ -4693,13 +4693,13 @@ site.features.takeoutphotoshead = foto di Google Takeout, scansionate sul posto
 site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = su { $slot-1 }, apri Plugins, trova { $slot-2 } e scegli Set up { $slot-2 }. assegna un nome e una descrizione alla configurazione, poi inserisci gli 8 caratteri del tuo indirizzo { $slot-3 }
 site.integrate.chatgptauth = scegli Continue
-site.integrate.glows = { $slot-1 }glow{ $slot-2 }: parole dette, pensieri scritti e descrizioni dei fotogrammi della fotocamera dai tuoi glow. l'audio originale e i fotogrammi della fotocamera non sono inclusi. i riepiloghi e le entità che attingono ai tuoi glow seguono i propri permessi, anche quando glow è disattivo.
+site.integrate.glows = { $slot-1 }glow{ $slot-2 }: parole dette, pensieri scritti e descrizioni dei fotogrammi della fotocamera dai tuoi glow. l'audio originale e i fotogrammi della fotocamera non sono inclusi. i riepiloghi e le entità che attingono ai tuoi glow seguono i propri permessi, anche quando glow è disattivato.
 site.integrate.home = { $slot-1 }casa{ $slot-2 } comprende arrivi, partenze, zone con nome ed eventi domestici da Home Assistant. un agente può leggere questi momenti solo se selezioni casa e gli concedi l'accesso su tutto il diario.
 site.integrate.localmcpcli = su { $slot1 } e { $slot2 } (o nel terminale di amministrazione dell'app del diario su un mac), esegui { $slot3 } (o { $slot4 }) per controllare se il percorso locale e la finestra di abbinamento sono pronti e stampare i comandi di configurazione locale.
 site.integrate.thunderbolt = { $slot-1 }
 site.integrate.thunderboltauth = fai clic su Test connection poi su Add { $slot-1 } Authorize (crea prima il codice di abbinamento)
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = gli agenti si connettono a un diario dallo stesso computer via { $slot1 } (streamable { $slot2 }) a { $slot3 } su mac, { $slot4 } e { $slot5 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot6 } e { $slot7 }, { $slot8 } la apre sul computer del diario, e { $slot9 } (o { $slot10 }) controlla la disponibilità locale di { $slot27 } e della finestra di abbinamento. su un mac o su { $slot11 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, scegli l'agente, copia o crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot12 } il comando è { $slot13 }, poi autenticati da { $slot14 }. tramite questa connessione, un agente può cercare e leggere il diario, tenere note proprie o lasciare suggerimenti in attesa dell'approvazione di chi possiede il diario; non può modificare o eliminare nient'altro. su mac, { $slot15 } e { $slot16 }, la configurazione iniziale installa uno skill { $slot17 } in { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } ovunque esista una cartella di agente, e l'avvio del diario lo aggiorna e lo aggiunge per i nuovi agenti configurati (lasciandolo rimosso se disinstallato o eliminato) così gli agenti locali sanno come connettersi via { $slot22 }. un agente altrove si connette al diario tramite il wi-fi o la { $slot23 } di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot24 }, un indirizzo gestito da { $slot25 } ({ $slot26 }), o un tunnel di chi possiede il diario.
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = gli agenti si connettono a un diario dallo stesso computer via { $slot1 } (streamable { $slot2 }) a { $slot3 } su mac, { $slot4 } e { $slot5 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot6 } e { $slot7 }, { $slot8 } la apre sul computer del diario, e { $slot9 } (o { $slot10 }) controlla la disponibilità locale di { $slot27 } e della finestra di abbinamento. su un mac o su { $slot11 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, scegli l'agente, copia o crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot12 } il comando è { $slot13 }, poi autenticati da { $slot14 }. tramite questa connessione, un agente può cercare e leggere il diario, tenere note proprie o lasciare suggerimenti in attesa dell'approvazione di chi possiede il diario; non può modificare o eliminare nient'altro. su mac, { $slot15 } e { $slot16 }, la configurazione iniziale installa uno skill { $slot17 } in { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } ovunque esista una cartella di agente, e l'avvio del diario lo aggiorna e lo aggiunge per i nuovi agenti configurati (lasciandolo rimosso se disinstallato o eliminato) così gli agenti locali sanno come connettersi via { $slot22 }. un agente altrove si connette al diario tramite il wi-fi o la { $slot23 } di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot24 }, un indirizzo gestito da { $slot25 } ({ $slot26 }), o il dominio personale di chi possiede il diario. con { $slot24 }, { $slot28 } si connette tramite la scheda { $slot17 } verificata nella directory dei connettori di { $slot28 } ({ $slot29 }) o come connettore personalizzato usando l'indirizzo { $slot30 }, e { $slot31 } si connette tramite il plugin { $slot17 } su { $slot32 }; con il dominio personale di chi possiede il diario, { $slot28 } usa un connettore personalizzato e { $slot31 } usa un server { $slot1 } personalizzato. { $slot33 } si connette via { $slot1 } con un indirizzo locale, { $slot24 } o del dominio di chi possiede il diario su desktop, oppure { $slot24 } su { $slot34 }.
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = gli agenti si connettono a un diario dallo stesso computer via { $slot1 } (streamable { $slot2 }) a { $slot3 } su mac, { $slot4 } e { $slot5 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot6 } e { $slot7 }, { $slot8 } la apre sul computer del diario, e { $slot9 } (o { $slot10 }) controlla la disponibilità locale di { $slot27 } e della finestra di abbinamento. su un mac o su { $slot11 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, scegli l'agente, copia o crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot12 } il comando è { $slot13 }, poi autenticati da { $slot14 }. tramite questa connessione, un agente può cercare e leggere il diario, tenere note proprie o lasciare suggerimenti in attesa dell'approvazione di chi possiede il diario; non può modificare o eliminare nient'altro. su mac, { $slot15 } e { $slot16 }, la configurazione iniziale installa una skill { $slot17 } in { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } ovunque esista una cartella di agente, e l'avvio del diario l'aggiorna e l'aggiunge per i nuovi agenti configurati (senza reinstallarla se è stata disinstallata o eliminata) così gli agenti locali sanno come connettersi via { $slot22 }. un agente altrove si connette al diario tramite il wi-fi o la { $slot23 } di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot24 }, un indirizzo gestito da { $slot25 } ({ $slot26 }), o un tunnel di chi possiede il diario.
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = gli agenti si connettono a un diario dallo stesso computer via { $slot1 } (streamable { $slot2 }) a { $slot3 } su mac, { $slot4 } e { $slot5 }. chi possiede il diario abbina ciascun agente nell'app agenti del diario. su { $slot6 } e { $slot7 }, { $slot8 } la apre sul computer del diario, e { $slot9 } (o { $slot10 }) controlla la disponibilità locale di { $slot27 } e della finestra di abbinamento. su un mac o su { $slot11 }, chi possiede il diario sceglie apri il tuo diario nell'app del diario, poi apre agenti. lì: connetti un agente, scegli l'agente, copia o crea un codice di abbinamento, poi aggiungi il diario all'agente. per { $slot12 } il comando è { $slot13 }, poi autenticati da { $slot14 }. tramite questa connessione, un agente può cercare e leggere il diario, tenere note proprie o lasciare suggerimenti in attesa dell'approvazione di chi possiede il diario; non può modificare o eliminare nient'altro. su mac, { $slot15 } e { $slot16 }, la configurazione iniziale installa una skill { $slot17 } in { $slot18 }, { $slot19 }, { $slot20 } e { $slot21 } ovunque esista una cartella di agente, e l'avvio del diario l'aggiorna e l'aggiunge per i nuovi agenti configurati (senza reinstallarla se è stata disinstallata o eliminata) così gli agenti locali sanno come connettersi via { $slot22 }. un agente altrove si connette al diario tramite il wi-fi o la { $slot23 } di chi possiede il diario una volta che questa persona ha abilitato l'accesso, o da qualsiasi luogo tramite { $slot24 }, un indirizzo gestito da { $slot25 } ({ $slot26 }), o il dominio personale di chi possiede il diario. con { $slot24 }, { $slot28 } si connette tramite la scheda { $slot17 } verificata nella directory dei connettori di { $slot28 } ({ $slot29 }) o come connettore personalizzato usando l'indirizzo { $slot30 }, e { $slot31 } si connette tramite il plugin { $slot17 } su { $slot32 }; con il dominio personale di chi possiede il diario, { $slot28 } usa un connettore personalizzato e { $slot31 } usa un server { $slot1 } personalizzato. { $slot33 } si connette via { $slot1 } con un indirizzo locale, { $slot24 } o del dominio di chi possiede il diario su desktop, oppure { $slot24 } su { $slot34 }.
 site.llmstxt.blog = [blog]({ $slot-1 } aggiornamenti, guide e note su { $slot-2 }, il diario, le app e come funzionano
 site.pagegallery.item28act1 = apri flusso
 site.pagegallery.item28alt = diagramma di flusso color crema intitolato Il resto è aritmetica con nastri verso righe di spesa e una fascia dorata a forziere
@@ -4715,10 +4715,10 @@ site.pagegallery.item29hook = l'anno di William mostrato come finestra mobile di
 site.pagegallery.item29title = cellule viventi
 site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = qualsiasi agente che parla { $slot1 } può connettersi al tuo diario dallo stesso computer. tramite questa connessione, il tuo agente può cercare e leggere il tuo diario, tenere note proprie o lasciare suggerimenti che aspettano che tu li accetti. non può modificare o eliminare nient'altro.
 site.pageinstall.chooseconnectanagentthenonthis.v2 = scegli { $slot1 }connetti un agente{ $slot2 }, scegli il tuo agente (e { $slot3 }sul dispositivo su cui gira il tuo diario{ $slot4 } se ti viene chiesto un percorso), poi copia o crea un codice di abbinamento. il codice funziona una volta e scade dopo 10 minuti.
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill per agente di programmazione:{ $slot2 } su mac, { $slot3 } e { $slot4 }, la configurazione iniziale installa lo skill { $slot5 } in { $slot6 }, { $slot7 }, { $slot8 } e { $slot9 } ovunque esista una cartella di agente. l'avvio del diario lo aggiorna e lo aggiunge per i nuovi agenti configurati, lasciandolo rimosso se lo disinstalli o lo rimuovi. lo skill guida il tuo agente a connettersi via { $slot10 } con la tua approvazione nella vista agenti. su { $slot11 } e { $slot12 } (o nel terminale di amministrazione dell'app del diario su un mac), esegui { $slot13 } per controllare se { $slot14 } locale è pronto e stampare i comandi di configurazione locale, oppure { $slot15 } per ispezionare gli skill installati.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill per agente di programmazione:{ $slot2 } su mac, { $slot3 } e { $slot4 }, la configurazione iniziale installa la skill { $slot5 } in { $slot6 }, { $slot7 }, { $slot8 } e { $slot9 } ovunque esista una cartella di agente. l'avvio del diario l'aggiorna e l'aggiunge per i nuovi agenti configurati, senza reinstallarla se la disinstalli o la rimuovi. la skill guida il tuo agente a connettersi via { $slot10 } con la tua approvazione nella vista agenti. su { $slot11 } e { $slot12 } (o nel terminale di amministrazione dell'app del diario su un mac), esegui { $slot13 } per controllare se { $slot14 } locale è pronto e stampare i comandi di configurazione locale, oppure { $slot15 } per ispezionare le skill installate.
 site.pageinstall.onamacoronwindowswith.v2 = con { $slot1 }{ $slot2 }{ $slot3 }, la riga è:
 site.pageintegrate.addacustomconnectorinclaudes.v2 = con { $slot-1 }, apri la scheda { $slot-2 } verificata nella { $slot-3 }directory dei connettori di { $slot-4 }{ $slot-5 }, oppure aggiungi il tuo indirizzo { $slot-6 } di { $slot-1 } o del tuo dominio come connettore personalizzato nelle impostazioni di { $slot-4 }
-site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill per agente di programmazione:** su mac, { $slot1 } e { $slot2 }, la configurazione iniziale installa lo skill { $slot3 } in { $slot4 }, { $slot5 }, { $slot6 } e { $slot7 } ovunque esista una cartella di agente; l'avvio del diario lo aggiorna e lo aggiunge per i nuovi agenti configurati, lasciandolo rimosso se lo disinstalli o lo rimuovi. lo skill guida gli agenti a connettersi via { $slot8 } locale ({ $slot9 }). su { $slot10 } e { $slot11 }, esegui { $slot12 } (o { $slot13 }) per controllare la disponibilità e i comandi di configurazione locale; su mac, richiama { $slot14 }.
+site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill per agente di programmazione:** su mac, { $slot1 } e { $slot2 }, la configurazione iniziale installa la skill { $slot3 } in { $slot4 }, { $slot5 }, { $slot6 } e { $slot7 } ovunque esista una cartella di agente; l'avvio del diario l'aggiorna e l'aggiunge per i nuovi agenti configurati, senza reinstallarla se la disinstalli o la rimuovi. la skill guida gli agenti a connettersi via { $slot8 } locale ({ $slot9 }). su { $slot10 } e { $slot11 }, esegui { $slot12 } (o { $slot13 }) per controllare la disponibilità e i comandi di configurazione locale; su mac, richiama { $slot14 }.
 
 site.features.listinginside = dentro
 site.featuresbrowser.showingcount = risultati: { $count } funzionalità

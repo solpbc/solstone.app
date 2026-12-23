@@ -294,7 +294,7 @@ account.enable.continuewithscout = continua con lo scout
 
 account.enable.encryptedbackup = backup cifrato
 
-account.enable.encryptedbackupisoff = il backup cifrato è disattivo
+account.enable.encryptedbackupisoff = il backup cifrato è disattivato
 
 account.enable.gobackyourjournalcheckthatit = torna al tuo diario per controllare se è attivo. se il diario è ancora in attesa, riceverà l'aggiornamento entro pochi secondi.
 
@@ -554,7 +554,7 @@ account.pay.ayear = { $price } all'anno, imposte incluse
 account.pay.ayearoramonth = { $year } all'anno o { $month } al mese, imposte incluse
 account.pay.backtoyourjournal = torna al tuo diario
 account.pay.chooseaplan = scegli un piano
-account.pay.confirming = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. se, una volta confermato il pagamento, mostra ancora il servizio { $service } come disattivo, riattivalo da lì. non ti verrà chiesto di pagare di nuovo.
+account.pay.confirming = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. se, una volta confermato il pagamento, mostra ancora il servizio { $service } come disattivato, riattivalo da lì. non ti verrà chiesto di pagare di nuovo.
 account.pay.confirmingsolstoneme = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. lì solstone.me finisce di attivarsi una volta confermato il pagamento.
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } ha annullato quell'acquisto e sta rimborsando l'intero importo, nello stesso modo in cui hai pagato.
 account.pay.emailchanged = email cambiata.
@@ -569,10 +569,10 @@ account.pay.planmonth = { $price } al mese
 account.pay.planyear = { $price } all'anno
 account.pay.signinfirst = accedi prima
 account.pay.signinwiththeemailyougave = per vedere il tuo abbonamento, disdirlo o ottenere un rimborso, accedi con l'email associata al tuo acquisto.
-account.pay.solstonemeisstilloff = solstone.me è ancora disattivo
-account.pay.stilloff = se dopo qualche minuto il tuo diario mostra ancora il servizio { $service } come disattivo, riattivalo da lì. non ti verrà chiesto di pagare di nuovo.
+account.pay.solstonemeisstilloff = solstone.me è ancora disattivato
+account.pay.stilloff = se dopo qualche minuto il tuo diario mostra ancora il servizio { $service } come disattivato, riattivalo da lì. non ti verrà chiesto di pagare di nuovo.
 account.pay.stilloffsolstoneme = se dopo dieci minuti il tuo diario indica ancora che solstone.me non è attivo, disattivalo e riattivalo lì. non ti verrà chiesto di pagare di nuovo.
-account.pay.stoppedwaiting = il tuo diario ha smesso di aspettare, quindi il servizio { $service } è ancora disattivo. riattivalo dal tuo diario. non ti verrà chiesto di pagare di nuovo.
+account.pay.stoppedwaiting = il tuo diario ha smesso di aspettare, quindi il servizio { $service } è ancora disattivato. riattivalo dal tuo diario. non ti verrà chiesto di pagare di nuovo.
 account.pay.theresnothingtopay = non c'è nulla da pagare per solstone.me. nessun contenuto del diario accompagna la richiesta, solo ciò che la identifica.
 account.pay.therightemail = l'email corretta
 account.pay.useanemailyoucanopen = nella pagina successiva, usa un'email che puoi aprire e controlla che sia scritta correttamente prima di pagare. accedi con questa email per vedere il tuo abbonamento, disdirlo o ottenere un rimborso. chiunque altro possa aprirla può vedere i tuoi dettagli di fatturazione e disdire.
@@ -599,7 +599,7 @@ account.portal.article8ofourarticlesofincorporation = Article 8 dei nostri artic
 
 account.portal.articleiiiofthebylaws = Article III dei bylaws
 
-account.portal.asoffturn = con stato disattivo, attiva
+account.portal.asoffturn = con stato disattivato, attiva
 
 account.portal.audio = audio
 
@@ -736,7 +736,7 @@ account.portal.noticeversion = versione dell'avviso
 
 account.portal.of = di
 
-account.portal.off = disattivo
+account.portal.off = disattivato
 
 account.portal.on = attivo
 
@@ -1122,9 +1122,9 @@ account.services.notnow = non ora
 
 account.services.nottrackingsurface = nessun tracciamento tramite le notifiche
 
-account.services.off = disattivo
+account.services.off = disattivato
 
-account.services.offuntilyouturnitonturn = resta disattivo finché non lo attivi. puoi disattivarlo dal diario quando vuoi. non rimane niente in sospeso perché non è stato conservato niente.
+account.services.offuntilyouturnitonturn = resta disattivato finché non lo attivi. puoi disattivarlo dal diario quando vuoi. non rimane niente in sospeso perché non è stato conservato niente.
 
 account.services.on2 = attivo
 
@@ -1212,7 +1212,7 @@ account.services.solpbcrunsblindrelaysoyour = { $slot-1 } gestisce un relay ciec
 
 account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } gestisce un relay cieco, così i tuoi dispositivi restano raggiungibili quando sei lontano da casa o dormi, e la tua rete privata si estende ovunque siano i tuoi dispositivi. gestito da { $slot-2 }.
 
-account.services.solpbcrunssolstonemerelayin = { $slot-1 } gestisce il relay di { $slot-2 }, così il tuo agente può trovare il tuo diario senza che tu debba gestire nulla in proprio. resta disattivo finché non lo attivi e puoi disattivarlo dal diario in qualsiasi momento.
+account.services.solpbcrunssolstonemerelayin = { $slot-1 } gestisce il relay di { $slot-2 }, così il tuo agente può trovare il tuo diario senza che tu debba gestire nulla in proprio. resta disattivato finché non lo attivi e puoi disattivarlo dal diario in qualsiasi momento.
 
 account.services.solpbcsownmodel = il modello proprio di { $slot-1 }
 
@@ -1376,7 +1376,7 @@ account.settings.unknowndevice = dispositivo sconosciuto
 
 account.signin.addanemail = aggiungi un'email
 
-account.signin.backhome = torna all'inizio
+account.signin.backhome = torna alla pagina iniziale
 
 account.signin.codesentto = codice inviato a
 

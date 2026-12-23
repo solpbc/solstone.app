@@ -168,7 +168,7 @@ site.brand.solstoneapplockup = composición de { $slot-1 }
 
 site.brand.solstoneapplockupwhite = composición de { $slot-1 }, blanca
 
-site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella y todo va a tu diario, una memoria de código abierto que funciona primero en local y que los agentes que usas pueden tomar como base. tu diario es siempre privado, solo tuyo.
+site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella y todo va a tu diario, una memoria de código abierto que funciona principalmente en tu dispositivo y que los agentes que usas pueden tomar como base. tu diario es siempre privado, solo tuyo.
 
 site.brand.solstonelogo = logo de { $slot-1 }
 
@@ -1576,7 +1576,7 @@ site.features.bydefaultaheadsetmicrophoneisused = de forma predeterminada, el mi
 
 site.features.calendarsstartoff = los calendarios empiezan desactivados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, exportaciones de chats de Telegram y Slack, Evernote, Google Keep, Diario de Apple, Day One, Daylio, blogs antiguos de WordPress, Blogger, Tumblr, LiveJournal y Dreamwidth, Notas de Apple mediante la app de solstone para mac, archivos de audio, transcripciones de Fireflies y Whisper, calendarios, fotos y PDF. cada entrada o publicación queda en su propia fecha. las exportaciones de chats de IA se reconocen por su contenido, no por el nombre del archivo. en mac, windows y linux, la importación en la app de solstone también puede revisar Descargas u otra carpeta local en busca de exportaciones compatibles con tu diario, una sola vez o en revisiones periódicas, y tú eliges qué incorporar.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, exportaciones de chats de Telegram y Slack, Evernote, Google Keep, Diario de Apple, Day One, Daylio, blogs antiguos de WordPress, Blogger, Tumblr, LiveJournal y Dreamwidth, Notas de Apple mediante la app de solstone para mac, colecciones de audio, transcripciones de Fireflies y Whisper, calendarios, fotos y PDF. cada entrada o publicación queda en su propia fecha. las exportaciones de chats de IA se reconocen por su contenido, no por el nombre del archivo. en mac, windows y linux, la importación en la app de solstone también puede revisar Descargas u otra carpeta local en busca de exportaciones compatibles con tu diario, una sola vez o en revisiones periódicas, y tú eliges qué incorporar.
 
 site.features.checkingandleaving = revisar y salir
 
@@ -2412,7 +2412,7 @@ site.index.readthecode = leer el código
 
 site.index.solpbcacompanyofone = { $slot-1 }, una empresa de una sola persona
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella, y todo entra en tu diario, una memoria de código abierto, local primero, a partir de la cual pueden trabajar los agentes que usas. { $slot-3 } se instala en tus propios dispositivos. tu diario es siempre privado, solo tuyo.
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } es una plataforma de diario personal. la app de { $slot-2 } recibe lo que compartes con ella, y todo entra en tu diario, una memoria de código abierto que funciona principalmente en tu dispositivo, a partir de la cual pueden trabajar los agentes que usas. { $slot-3 } se instala en tus propios dispositivos. tu diario es siempre privado, solo tuyo.
 
 site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } es una plataforma de diario personal. lo que compartes entra en tu diario, en tu dispositivo, y te pertenece. código abierto, de { $slot-2 }.
 

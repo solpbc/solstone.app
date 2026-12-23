@@ -2772,7 +2772,7 @@ site.integrate.asignedinagentstays = ein angemeldeter Agent bleibt verbunden, so
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = berücksichtige das beim Entwurf: { $slot-1 } und { $slot-2 } antworten mit 403, solange die Person mit dem Journal keinen Kopplungscode geöffnet hat. sag ihr, dass sie zuerst einen erstellen soll. jede Erneuerung hält die Berechtigung ab dann 30 Tage gültig. nach 30 Tagen ohne Erneuerung pausiert die Verbindung. sie kann sich auch in der Pause erneuern, aber jeder Werkzeugaufruf und jeder Lesezugriff auf eine Ressource meldet die Pause als Fehler, und sie listet keine Ressourcenadressen. sag der Person mit dem Journal, dass sie die Verbindung in der Agenten-App ihres Journals fortsetzen soll. kommt bei der Erneuerung { $slot-3 } zurück, gelten die Zugangsdaten nicht mehr. bitte die Person, deinen Client erneut in der Agenten-App ihres Journals zu verbinden.
+site.integrate.designforitregisterand = berücksichtige das beim Entwurf: { $slot-1 } und { $slot-2 } antworten mit 403, solange die Person mit dem Journal keinen aktiven Kopplungscode hat. sag ihr, dass sie zuerst einen erstellen soll. jede Erneuerung hält die Berechtigung ab dann 30 Tage gültig. nach 30 Tagen ohne Erneuerung pausiert die Verbindung. sie kann sich auch in der Pause erneuern, aber jeder Werkzeugaufruf und jeder Lesezugriff auf eine Ressource meldet die Pause als Fehler, und sie listet keine Ressourcenadressen. sag der Person mit dem Journal, dass sie die Verbindung in der Agenten-App ihres Journals fortsetzen soll. kommt bei der Erneuerung { $slot-3 } zurück, gelten die Zugangsdaten nicht mehr. bitte die Person, deinen Client erneut in der Agenten-App ihres Journals zu verbinden.
 
 site.integrate.facetswithtranscriptsorbody = Zusammenfassungen, mit Transkripten, Nachrichten, Glows, Transaktionen, Bildschirmtext, Körper, Notizen, Dokumenten, Fotos oder sozialen Medien
 
@@ -2798,7 +2798,7 @@ site.integrate.listtranscriptsegmentswiththeirtimessources = liste Transkriptseg
 
 site.integrate.loopbacklocalhostor127001 = Loopback ({ $slot-1 } oder { $slot-2 }, jeder Port) oder der genaue Callback eines gehosteten Agenten, den das Journal erkennt. { $slot-3 }die Liste{ $slot-4 }
 
-site.integrate.makeapairingcodeforthatroute = { $slot-1 }erstelle einen Kopplungscode{ $slot-2 } für diesen Weg. er hat 8 Zeichen, gilt einmal und läuft nach 10 Minuten ab. solange kein Code offen ist, beantwortet das Journal keine Anmeldung von irgendwem.
+site.integrate.makeapairingcodeforthatroute = { $slot-1 }erstelle einen Kopplungscode{ $slot-2 } für diesen Weg. er hat 8 Zeichen, gilt einmal und läuft nach 10 Minuten ab. solange kein Code aktiv ist, beantwortet das Journal keine Anmeldung von irgendwem.
 
 site.integrate.mcpoverstreamablehttpprotocol = MCP über Streamable HTTP, Protokoll { $slot-1 }, { $slot-2 } oder { $slot-3 }. sende { $slot-4 }-RPC per POST und erhalte { $slot-5 } zurück. { $slot-6 } gibt eine { $slot-7 } zurück und antwortet mit der vom Client angefragten Version oder mit { $slot-8 }, wenn das Journal die angefragte Version nicht unterstützt. sende diese Version bei jeder weiteren Anfrage als { $slot-9 }. eine nicht unterstützte Version ergibt 400. DELETE beendet die Sitzung.
 
@@ -3687,7 +3687,7 @@ site.pageintegrate.n256atonce64onthewifi = 256 auf einmal (64 auf den Wegen per 
 
 site.pageintegrate.n32768bytes = 32.768 Bytes
 
-site.pageintegrate.n8charactersoneuse10minutesone = 8 Zeichen · einmal verwendbar · 10 Minuten · ein Weg · nur ein offener Code zugleich
+site.pageintegrate.n8charactersoneuse10minutesone = 8 Zeichen · einmal verwendbar · 10 Minuten · ein Weg · nur ein aktiver Code zugleich
 
 site.pageintegrate.needs = braucht
 

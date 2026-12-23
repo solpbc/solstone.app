@@ -246,11 +246,11 @@ account.billing.billingneedsanemailaddressonyour = für die Abrechnung brauchst 
 
 account.billing.chooseyearlyormonthlybilling = wähle Abrechnung pro Jahr oder pro Monat.
 
-account.billing.complimentarywhileyoureanapprovedscout = unentgeltlich, solange du ein anerkannter scout bist
+account.billing.complimentarywhileyoureanapprovedscout = unentgeltlich, solange du als scout zugelassen bist
 
-account.billing.confidentialprocessingisalreadycomplimentaryforyou = vertrauliche Verarbeitung ist für dich als anerkannter scout schon unentgeltlich.
+account.billing.confidentialprocessingisalreadycomplimentaryforyou = vertrauliche Verarbeitung ist für dich als zugelassenen scout schon unentgeltlich.
 
-account.billing.freewhileyoureanapprovedscout = kostenlos, solange du ein anerkannter scout bist
+account.billing.freewhileyoureanapprovedscout = kostenlos, solange du als scout zugelassen bist
 
 account.billing.managebilling = Abrechnung verwalten
 
@@ -540,7 +540,7 @@ account.emails.yoursignin = deine Anmeldung
 
 account.enable.confidentialprocessing = vertrauliche Verarbeitung
 
-account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. für deine Anmeldung liegt gerade keine scout-Anerkennung vor, also gibt es hier nichts einzuschalten.
+account.enable.confidentialprocessingisavailableapprovedscoutsyou = vertrauliche Verarbeitung ist für zugelassene scouts verfügbar. für deine Anmeldung liegt gerade keine scout-Zulassung vor, also gibt es hier nichts einzuschalten.
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = vertrauliche Verarbeitung lässt sich nur mit einem aktiven Abo einschalten. deine Zustimmung ist gespeichert. wenn du das Abo abschließt, während dein Journal noch wartet, schließt es die Aktivierung selbst ab. es wartet bis zu einer Stunde.
 
@@ -597,9 +597,9 @@ account.enable.restoreupdateheading = dein Journal braucht für die Wiederherste
 account.enable.restoreupdatelink = aktuelle Version von solstone laden
 
 account.enable.restoringtakestwothings = { $slot-1 } hält keine Kopie deines Wiederherstellungsschlüssels. für die Wiederherstellung brauchst du zwei Dinge: deinen Wiederherstellungsschlüssel und eine Anmeldung beim Diensteportal.
-account.enable.scoutapprovalrequired = scout-Anerkennung erforderlich
+account.enable.scoutapprovalrequired = scout-Zulassung erforderlich
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können unentgeltliche vertrauliche Verarbeitung im Journal aktivieren und mit ihrer Rückmeldung helfen, solstone weiterzuentwickeln.
+account.enable.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. zugelassene scouts können unentgeltliche vertrauliche Verarbeitung im Journal aktivieren und mit ihrer Rückmeldung helfen, solstone weiterzuentwickeln.
 
 account.enable.seeyoursubscription = dein Abo anzeigen
 
@@ -1251,7 +1251,7 @@ account.scout.approved = genehmigt
 
 account.scout.confidentialprocessing = vertrauliche Verarbeitung
 
-account.scout.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie nach der Anerkennung im Journal ein.
+account.scout.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für zugelassene scouts verfügbar. schalte sie nach der Zulassung im Journal ein.
 
 account.scout.free = kostenlos
 
@@ -1305,11 +1305,11 @@ account.services.available = verfügbar
 
 account.services.available2 = verfügbar
 
-account.services.availableapprovedscoutsthinkoffyourdevice = für anerkannte scouts verfügbar. dein Journal denkt außerhalb deines Geräts auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst speichert weder Inhalte der Prompts noch der Antworten.
+account.services.availableapprovedscoutsthinkoffyourdevice = für zugelassene scouts verfügbar. dein Journal denkt außerhalb deines Geräts auf vertraulicher Hardware, die { $slot-1 } betreibt. der Dienst speichert weder Inhalte der Prompts noch der Antworten.
 
 account.services.availableenablefromyourjournal = im Journal einschaltbar
 
-account.services.availabletoapprovedscouts = verfügbar für anerkannte scouts
+account.services.availabletoapprovedscouts = verfügbar für zugelassene scouts
 
 account.services.backupretentionlapsed = dein Dienst für verschlüsselte Sicherungen endete am { $date }. { $slot-1 } behält deine verschlüsselten Sicherungen bis { $erasesOn } und löscht sie dann automatisch. Schließe vorher erneut ein Abo ab, um sie zu behalten, oder sieh dir unten die Möglichkeiten zum Löschen an.
 
@@ -1335,9 +1335,9 @@ account.services.cannotseeyourtraffic = kann deinen Verkehr nicht sehen
 
 account.services.check = die Prüfung
 
-account.services.complimentaryforapprovedscoutsturniton = unentgeltlich für anerkannte scouts. schalte sie nach der Anerkennung in deinem Journal ein.
+account.services.complimentaryforapprovedscoutsturniton = unentgeltlich für zugelassene scouts. schalte sie nach der Zulassung in deinem Journal ein.
 
-account.services.complimentarywhileyoureanapprovedscout2 = unentgeltlich, solange du ein anerkannter scout bist.
+account.services.complimentarywhileyoureanapprovedscout2 = unentgeltlich, solange du als scout zugelassen bist.
 
 account.services.confidentialgpusinmicrosoftazurethatsol = vertrauliche GPUs in { $slot-1 }, betrieben von { $slot-2 }. die Hardware-Abgrenzung verhindert, dass der Cloud-Host auf das zugreift, was verarbeitet wird. das darauf laufende Modell gehört { $slot-3 }. kein externer KI-Anbieter ist daran beteiligt.
 
@@ -1345,13 +1345,13 @@ account.services.confidentialprocessing = vertrauliche Verarbeitung
 
 account.services.confidentialprocessing2 = vertrauliche Verarbeitung
 
-account.services.confidentialprocessingisavailableapprovedscoutsena = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie nach der Anerkennung im Journal ein.
+account.services.confidentialprocessingisavailableapprovedscoutsena = vertrauliche Verarbeitung ist für zugelassene scouts verfügbar. schalte sie nach der Zulassung im Journal ein.
 
-account.services.confidentialprocessingisavailableapprovedscoutsena2 = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. schalte sie im Journal ein.
+account.services.confidentialprocessingisavailableapprovedscoutsena2 = vertrauliche Verarbeitung ist für zugelassene scouts verfügbar. schalte sie im Journal ein.
 
-account.services.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für anerkannte scouts verfügbar. für diese Anmeldung liegt gerade keine scout-Anerkennung vor. besuche
+account.services.confidentialprocessingisavailabletoapprovedsco = vertrauliche Verarbeitung ist für zugelassene scouts verfügbar. für diese Anmeldung liegt gerade keine scout-Zulassung vor. besuche
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = vertrauliche Verarbeitung ist unentgeltlich, solange du ein anerkannter scout bist. schalte sie in deinem Journal ein.
+account.services.confidentialprocessingiscomplimentarywhileyoure = vertrauliche Verarbeitung ist unentgeltlich, solange du als scout zugelassen bist. schalte sie in deinem Journal ein.
 
 account.services.confidentialprocessingoffyourdeviceonconfidential = vertrauliche Verarbeitung, außerhalb deines Geräts auf vertraulicher Hardware.
 
@@ -1385,7 +1385,7 @@ account.services.firstturnedon = erstmals eingeschaltet am
 
 account.services.freefromusyourjournalwalksyou = wir berechnen dir dafür nichts. dein Journal führt dich durch die Einrichtung und prüft jeden Schritt. so erreichst du dein Journal unter einer Adresse auf deiner eigenen Domain, ganz ohne { $slot-1 } in der Verbindung. du zahlst für deine Domain und einen kleinen eigenen Server. zusammen kosten sie mehr als { $slot-2 }. richte es in der Agenten-App deines Journals ein.
 
-account.services.freewhileyoureanapprovedscout2 = kostenlos, solange du ein anerkannter scout bist.
+account.services.freewhileyoureanapprovedscout2 = kostenlos, solange du als scout zugelassen bist.
 
 account.services.freewhileyoureanapprovedscoutonyourownnetworks = kostenlos, solange du ein zugelassener scout bist · über dein eigenes Netzwerk (dasselbe WLAN oder dein eigenes VPN) kannst du dein Journal immer kostenlos erreichen.
 
@@ -1515,9 +1515,9 @@ account.services.requestscout = scout anfordern
 
 account.services.requestscoutaccess = scout-Zugang anfordern
 
-account.services.requestscoutaccessforthissignin = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
+account.services.requestscoutaccessforthissignin = fordere scout-Zugang für diese Anmeldung an. zugelassene scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
 
-account.services.requestscoutaccessforthissignin2 = fordere scout-Zugang für diese Anmeldung an. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
+account.services.requestscoutaccessforthissignin2 = fordere scout-Zugang für diese Anmeldung an. zugelassene scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
 
 account.services.restore = wiederherstellen
 
@@ -1529,9 +1529,9 @@ account.services.scout2 = scout
 
 account.services.scoutaccessforthissigninhas = der scout-Zugang für diese Anmeldung ist beendet.
 
-account.services.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. anerkannte scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
+account.services.scoutistesterprogramapprovedscoutscan = scout ist das Testprogramm. zugelassene scouts können vertrauliche Verarbeitung im Journal einschalten und Rückmeldungen geben, die helfen, solstone zu formen.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout ist das Testprogramm. anerkannte scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
+account.services.scoutistesterprogramapprovedscoutsget = scout ist das Testprogramm. zugelassene scouts bekommen vertrauliche Verarbeitung unentgeltlich und geben Rückmeldungen, die helfen, solstone zu formen.
 
 account.services.scouts = scouts
 
@@ -1565,9 +1565,9 @@ account.services.telluswhatyoureseeingor = sag uns, was du siehst, oder melde ei
 
 account.services.terms2 = AGB
 
-account.services.testerprogramapprovedscoutscanenableconfidential = das Testprogramm. anerkannte scouts können vertrauliche Verarbeitung einschalten.
+account.services.testerprogramapprovedscoutscanenableconfidential = das Testprogramm. zugelassene scouts können vertrauliche Verarbeitung einschalten.
 
-account.services.testerprogramconfidentialprocessingiscomplimentary = das Testprogramm. vertrauliche Verarbeitung ist für anerkannte scouts unentgeltlich.
+account.services.testerprogramconfidentialprocessingiscomplimentary = das Testprogramm. vertrauliche Verarbeitung ist für zugelassene scouts unentgeltlich.
 
 account.services.textandimagesthatgomodelfor = die Texte und Bilder, die zur Verarbeitung an ein Modell gehen. wenn der Audio-Schalter an ist (Standardeinstellung), gehen deine Audioaufnahmen zur Transkription ebenfalls mit.
 
