@@ -869,7 +869,6 @@ account.portal.bytes2 = { $value1 } 字节
 
 account.portal.catchupnotice = 补发通知
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = confidential processing
 
@@ -1080,7 +1079,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } 收�
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = 语音转文字由 parakeet-tdt-0.6b-v3 提供，创建者是 NVIDIA，依据
 
 account.portal.stripecustomer = { $slot-1 } 客户
 
@@ -1404,7 +1402,7 @@ account.services.keptfornothing = 不保留任何内容
 
 account.services.keptfornothing2 = 不保留任何内容
 
-account.services.modelissameeitherwayparakeettdt = 两种方式使用同一个模型：parakeet-tdt-0.6b-v3，与设备上的 solstone 应用使用同一代 parakeet。你的 journal 会核验服务所用模型的身份。没有更高级的版本，也没有任何功能留给这项服务独享。
+account.services.modelissameeitherwayparakeettdt = 你的 journal 可以在你的设备上运行同一个开放的语音识别模型。你的 journal 会在发送你的音频前验证该服务已发布的构建版本。没有更高级的版本，也没有任何功能留给这项服务独享。
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商。
 
@@ -1622,7 +1620,7 @@ account.services.whatsolpbcholdsforyoursign2 = { $slot-1 } 为你的这项登录
 
 account.services.whatyoupayforandwhenit = 你的付费项目及其续订时间。
 
-account.services.whenconfidentialprocessingisonandaudio = confidential processing 和音频开关都已开启时，你的 journal 会发送语音以供转写。journal 会将音频整理成统一的标准格式，每段最长 5 分钟。服务只接受这种格式，其他格式一律拒绝。音频只通过你的 journal 已验证的通道发送。
+account.services.whenconfidentialprocessingisonandaudio = confidential processing 和音频开关都已开启时，你的 journal 会把语音分成简短的片段发送以供转写。journal 会将音频整理成标准格式，并且只通过它已验证的通道发送。服务会拒绝格式不受支持的音频。
 
 account.services.whereyoumanageit = 你在哪里管理它
 

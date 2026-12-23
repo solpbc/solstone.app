@@ -871,7 +871,6 @@ account.portal.bytes2 = { $value1 } बाइट
 
 account.portal.catchupnotice = पिछली जानकारी का नोटिस
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = गोपनीय प्रोसेसिंग
 
@@ -1085,7 +1084,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } क�
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = बोली को टेक्स्ट में बदलने के लिए NVIDIA का बनाया parakeet-tdt-0.6b-v3 इस्तेमाल होता है। इसका लाइसेंस है
 
 account.portal.stripecustomer = { $slot-1 } ग्राहक
 
@@ -1409,7 +1407,7 @@ account.services.keptfornothing = कुछ भी रखा नहीं जा
 
 account.services.keptfornothing2 = कुछ भी रखा नहीं जाता
 
-account.services.modelissameeitherwayparakeettdt = दोनों तरीकों में मॉडल वही है: parakeet-tdt-0.6b-v3। यह Parakeet की वही पीढ़ी है जो आपके डिवाइस पर solstone ऐप इस्तेमाल करता है। आपका जर्नल सेवा से मिले मॉडल की पहचान जाँचता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
+account.services.modelissameeitherwayparakeettdt = आपका जर्नल बोली पहचानने वाला वही ओपन मॉडल आपके डिवाइस पर भी चला सकता है। आपका ऑडियो भेजने से पहले आपका जर्नल सेवा के प्रकाशित बिल्ड की पुष्टि करता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
 
 account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
 
@@ -1627,7 +1625,7 @@ account.services.whatsolpbcholdsforyoursign2 = आपके साइन-इन 
 
 account.services.whatyoupayforandwhenit = आपका भुगतान किसके लिए है और उसका नवीनीकरण कब होता है।
 
-account.services.whenconfidentialprocessingisonandaudio = जब गोपनीय प्रोसेसिंग और ऑडियो का स्विच, दोनों चालू हों, तो आपका जर्नल बोली को टेक्स्ट में बदलने के लिए भेजता है। वह अधिकतम 5 मिनट के खंड एक मानक ऑडियो फ़ॉर्मैट में तैयार करता है। सेवा सिर्फ़ उसी फ़ॉर्मैट को स्वीकार करती है और बाकी सभी को अस्वीकार करती है। ऑडियो सिर्फ़ उस चैनल से जाता है जिसे आपके जर्नल ने सत्यापित किया है।
+account.services.whenconfidentialprocessingisonandaudio = जब गोपनीय प्रोसेसिंग और ऑडियो का स्विच, दोनों चालू हों, तो आपका जर्नल बोली को टेक्स्ट में बदलने के लिए छोटे खंडों में भेजता है। आपका जर्नल ऑडियो को एक मानक फ़ॉर्मैट में तैयार करता है और उसे सिर्फ़ उस चैनल से भेजता है जिसे उसने सत्यापित किया है। सेवा असमर्थित फ़ॉर्मैट वाले ऑडियो को अस्वीकार करती है।
 
 account.services.whereyoumanageit = इसे कहाँ प्रबंधित करें
 

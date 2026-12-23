@@ -607,7 +607,6 @@ account.portal.bytes2 = { $value1 } బైట్లు
 
 account.portal.catchupnotice = ఆలస్యంగా పంపిన నిర్ధారణ నోటీసు
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్
 
@@ -821,7 +820,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } మ�
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = మాటను వచనంగా మార్చడానికి NVIDIA రూపొందించిన parakeet-tdt-0.6b-v3 ఉపయోగిస్తారు. లైసెన్స్
 
 account.portal.stripecustomer = { $slot-1 } కస్టమర్
 
@@ -1065,7 +1063,7 @@ account.services.keptfornothing = ఏదీ నిల్వ చేయరు
 
 account.services.keptfornothing2 = ఏదీ నిల్వ చేయరు
 
-account.services.modelissameeitherwayparakeettdt = మోడల్ రెండు విధాలా ఒకటే: parakeet-tdt-0.6b-v3, solstone యాప్ మీ పరికరంపై వాడే అదే parakeet తరం. అక్కడ అందిస్తున్న మోడల్ గుర్తింపును మీ జర్నల్ తనిఖీ చేస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
+account.services.modelissameeitherwayparakeettdt = అదే ఓపెన్ మాట గుర్తింపు మోడల్‌ను మీ జర్నల్ మీ పరికరంపై కూడా నడపగలదు. మీ ఆడియోను పంపే ముందు మీ జర్నల్ ఆ సేవకు చెందిన ప్రచురిత బిల్డ్‌ను ధృవీకరిస్తుంది. ప్రీమియం శ్రేణి లేదు: సేవ కోసం ఏదీ వెనక్కి ఉంచబడదు.
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } స్వయంగా నడిపే మోడల్. మార్గంలో మూడో పక్షం AI ప్రొవైడర్ లేదు.
 
@@ -1283,7 +1281,7 @@ account.services.whatsolpbcholdsforyoursign2 = మీ సైన్-ఇన్ క
 
 account.services.whatyoupayforandwhenit = మీరు దేనికి చెల్లిస్తున్నారో, అది ఎప్పుడు రెన్యూ అవుతుందో.
 
-account.services.whenconfidentialprocessingisonandaudio = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్, ఆడియో స్విచ్ రెండూ ఆన్‌లో ఉంటే, మీ జర్నల్ ట్రాన్స్‌క్రిప్షన్ కోసం మాటలను పంపుతుంది. ఒక్కో సెగ్మెంట్ ఐదు నిమిషాల వరకు ఉంటుంది. మీ జర్నల్ వాటిని ఒకే ప్రామాణిక ఆడియో ఫార్మాట్‌లో సిద్ధం చేస్తుంది. సేవ ఆ ఫార్మాట్‌ను మాత్రమే అంగీకరిస్తుంది, మిగతావన్నీ తిరస్కరిస్తుంది. మీ జర్నల్ ధృవీకరించిన ఛానెల్ ద్వారానే ఆ ఆడియో వెళ్తుంది.
+account.services.whenconfidentialprocessingisonandaudio = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్, ఆడియో స్విచ్ రెండూ ఆన్‌లో ఉంటే, మీ జర్నల్ ట్రాన్స్‌క్రిప్షన్ కోసం మాటలను చిన్న సెగ్మెంట్‌లుగా పంపుతుంది. మీ జర్నల్ ఆడియోను ప్రామాణిక ఫార్మాట్‌లో సిద్ధం చేసి, తాను ధృవీకరించిన ఛానెల్ ద్వారానే పంపుతుంది. మద్దతు లేని ఫార్మాట్‌లలో ఉన్న ఆడియోను సేవ తిరస్కరిస్తుంది.
 
 account.services.whereyoumanageit = మీరు దీన్ని నిర్వహించే చోటు
 

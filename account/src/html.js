@@ -1185,7 +1185,6 @@ export function renderConfidentialProcessingData() {
 <p>${htmlText('account.services.ifyourjournalcantverifyservice')}</p>
 <p>${htmlText('account.services.transcribeaudioonserviceswitchlivesin')}</p>
 <p>${htmlText('account.services.modelissameeitherwayparakeettdt')}</p>
-<p>${linkedSentence(htmlText('account.portal.speechtotextisservedwithparakeettdt06bv3create'), `<a href="https://creativecommons.org/licenses/by/4.0/">${htmlText('account.portal.ccby40')}</a>`)}</p>
 <h2>${htmlText('account.portal.whereitgoes')}</h2>
 <p>${htmlText('account.services.modelsolpbcrunsitselfnothird')}</p>
 <h2>${htmlText('account.services.hardware')}</h2>
@@ -3770,7 +3769,7 @@ export function renderServicesTerms() {
 <p>${termsText('account.terms.n1itsprotecteddifferentlyfromourotherthreeservi', ["<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1yourjournalchecksbeforeitsends2beforeanything', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1thehardwareismicrosoftazuresandazurecantseein', ["<strong>", "</strong>"])}</p>
-<p><strong>${esc(t('account.terms.speech'))}</strong>${esc(t('account.terms.whentheaudioswitchisonyourjournalsendsspeechfo'))}<code>${esc(`parakeet-tdt-0.6b-v3`)}</code>${esc(t('account.terms.createdbynvidiaandusedunder'))}<a href="https://creativecommons.org/licenses/by/4.0/">${esc(t('account.terms.ccby40'))}</a>${esc(t('account.terms.thesamemodelgenerationyourowndevicerunstheswit'))}<strong>${esc(t('account.terms.onbydefault'))}</strong>${esc(t('account.terms.wheneverconfidentialprocessingisinuseandthepag'))}</p>
+<p>${termsText('account.terms.n1speech2whentheaudioswitchisonyourjournal', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1youruseismeteredinsidethecontainer2theservice', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1accessandwhatyourplanincludes2accessisbysubsc', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1turningitoff2turnitofffromthejournalanytimean', ["<strong>", "</strong>", "<em>", "</em>"])}</p>

@@ -869,7 +869,6 @@ account.portal.bytes2 = { $value1 } ဘိုက်
 
 account.portal.catchupnotice = နောက်ကျ ဖြည့်စွက် အသိပေးချက်
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု
 
@@ -1080,7 +1079,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = ဂျာနယ�
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = အသံကို စာသားပြောင်းရန် NVIDIA ဖန်တီးသည့် parakeet-tdt-0.6b-v3 ကို သုံးသည်။ အသုံးပြုထားသည့် လိုင်စင်:
 
 account.portal.stripecustomer = { $slot-1 } ဖောက်သည်
 
@@ -1404,7 +1402,7 @@ account.services.keptfornothing = မည်သည့်အရာမျှ မသ
 
 account.services.keptfornothing2 = မည်သည့်အရာမျှ မသိမ်းထားပါ
 
-account.services.modelissameeitherwayparakeettdt = နည်းနှစ်မျိုးစလုံးတွင် မော်ဒယ်တူသည်။ parakeet-tdt-0.6b-v3 သည် စက်ပေါ်တွင် solstone အက်ပ်သုံးသည့် parakeet မျိုးဆက်အတူတူ ဖြစ်သည်။ အသုံးပြုခွင့်ပေးထားသည့် မော်ဒယ်သည် မည်သည့်မော်ဒယ် ဖြစ်ကြောင်း ဂျာနယ်က စစ်ဆေးသည်။ အဆင့်မြင့် သီးသန့်အစီအစဉ် မရှိပါ။ ဝန်ဆောင်မှုအတွက် မည်သည့်အရာကိုမျှ သီးသန့် ချန်မထားပါ။
+account.services.modelissameeitherwayparakeettdt = သင့်ဂျာနယ်သည် စကားသံကို မှတ်မိသိရှိရန် အများပြည်သူ ရယူနိုင်သည့် မော်ဒယ်အတူတူကို သင့်စက်ပေါ်တွင်လည်း လည်ပတ်စေနိုင်သည်။ သင့်ဂျာနယ်က သင့်အသံကို မပို့မီ ဝန်ဆောင်မှု၏ ထုတ်ပြန်ထားသည့် ဘီလ်ဒ်ကို စစ်ဆေးအတည်ပြုသည်။ အဆင့်မြင့် သီးသန့်အစီအစဉ် မရှိပါ။ ဝန်ဆောင်မှုအတွက် မည်သည့်အရာကိုမျှ သီးသန့် ချန်မထားပါ။
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
@@ -1622,7 +1620,7 @@ account.services.whatsolpbcholdsforyoursign2 = ဝင်ရောက်ရန်
 
 account.services.whatyoupayforandwhenit = ငွေပေးထားသည့်အရာနှင့် သက်တမ်းတိုးမည့်အချိန်။
 
-account.services.whenconfidentialprocessingisonandaudio = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် အသံခလုတ် ဖွင့်ထားလျှင် ဂျာနယ်က စကားသံကို စာသားပြောင်းရန် ပို့သည်။ ဂျာနယ်က အသံကို တစ်ပိုင်းလျှင် ငါးမိနစ်အထိ အပိုင်းခွဲပြီး သတ်မှတ်ထားသည့် အသံဖော်မတ်တစ်မျိုးနှင့် ပြင်ဆင်သည်။ ဝန်ဆောင်မှုက ထိုဖော်မတ် အတိအကျကိုသာ လက်ခံပြီး အခြားဖော်မတ်များကို လက်မခံပါ။ ဂျာနယ်က စစ်ဆေးအတည်ပြုပြီးသား လမ်းကြောင်းမှသာ ပို့သည်။
+account.services.whenconfidentialprocessingisonandaudio = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် အသံအဖွင့်အပိတ်ခလုတ် နှစ်ခုစလုံးကို ဖွင့်ထားလျှင် သင့်ဂျာနယ်က စကားသံကို စာသားပြောင်းရန် အပိုင်းတိုများဖြင့် ပို့သည်။ ဂျာနယ်က အသံကို စံအသံဖော်မတ်ဖြင့် ပြင်ဆင်ပြီး ၎င်းကိုယ်တိုင် စစ်ဆေးအတည်ပြုထားသည့် လမ်းကြောင်းမှသာ ပို့သည်။ ဝန်ဆောင်မှုက မပံ့ပိုးသည့် ဖော်မတ်ရှိ အသံကို လက်မခံပါ။
 
 account.services.whereyoumanageit = မည်သည့်နေရာတွင် စီမံရသနည်း
 

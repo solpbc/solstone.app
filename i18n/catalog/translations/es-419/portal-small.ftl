@@ -607,7 +607,6 @@ account.portal.bytes2 = { $value1 } bytes
 
 account.portal.catchupnotice = aviso de puesta al día
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = procesamiento confidencial
 
@@ -824,7 +823,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } reci
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = la conversión de voz a texto usa parakeet-tdt-0.6b-v3, creado por NVIDIA y utilizado bajo la licencia
 
 account.portal.stripecustomer = cliente de { $slot-1 }
 
@@ -1080,7 +1078,7 @@ account.services.keptfornothing = nada se conserva
 
 account.services.keptfornothing2 = nada se conserva
 
-account.services.modelissameeitherwayparakeettdt = el modelo es el mismo en ambos casos: parakeet-tdt-0.6b-v3, la misma generación de parakeet que usa la app de solstone en tu dispositivo. tu diario revisa la identidad del modelo que se sirve. no hay un nivel premium: nada se reserva para el servicio.
+account.services.modelissameeitherwayparakeettdt = tu diario puede ejecutar en tu dispositivo el mismo modelo abierto de reconocimiento de voz. antes de enviar tu audio, tu diario verifica la compilación publicada del servicio. no hay un nivel premium: nada se reserva para el servicio.
 
 account.services.modelsolpbcrunsitselfnothird = un modelo que { $slot-1 } ejecuta por su cuenta. ningún proveedor de IA de terceros está en la ruta.
 
@@ -1298,7 +1296,7 @@ account.services.whatsolpbcholdsforyoursign2 = lo que { $slot-1 } guarda para tu
 
 account.services.whatyoupayforandwhenit = qué pagas, y cuándo se renueva.
 
-account.services.whenconfidentialprocessingisonandaudio = cuando el procesamiento confidencial está activado y el interruptor de audio está activado, tu diario envía habla para transcripción: segmentos de hasta cinco minutos cada uno, preparados por tu diario en un solo formato de audio estándar. el servicio acepta exactamente ese formato y rechaza cualquier otra cosa. viaja únicamente por el canal que tu diario ha verificado.
+account.services.whenconfidentialprocessingisonandaudio = cuando el procesamiento confidencial está activado y el interruptor de audio está activado, tu diario envía el habla en segmentos cortos para su transcripción. tu diario prepara el audio en un formato estándar y lo envía solo por un canal que ha verificado. el servicio rechaza el audio en formatos no compatibles.
 
 account.services.whereyoumanageit = dónde lo gestionas
 

@@ -873,7 +873,6 @@ account.portal.bytes2 = { $value1 } octets
 
 account.portal.catchupnotice = notification de rattrapage
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = traitement confidentiel
 
@@ -1090,7 +1089,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } a re
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = la transcription utilise parakeet-tdt-0.6b-v3, créé par NVIDIA, sous licence
 
 account.portal.stripecustomer = client { $slot-1 }
 
@@ -1414,7 +1412,7 @@ account.services.keptfornothing = rien de conservé
 
 account.services.keptfornothing2 = rien de conservé
 
-account.services.modelissameeitherwayparakeettdt = dans les deux cas, le modèle est le même : parakeet-tdt-0.6b-v3, la même génération de parakeet que celle que l’app solstone utilise sur ton appareil. ton journal vérifie l’identité du modèle servi. il n’y a pas de formule premium : rien n’est retenu pour le service.
+account.services.modelissameeitherwayparakeettdt = ton journal peut faire tourner le même modèle ouvert de reconnaissance vocale sur ton appareil. ton journal vérifie le build publié du service avant d’envoyer ton audio. il n’y a pas de formule premium : rien n’est retenu pour le service.
 
 account.services.modelsolpbcrunsitselfnothird = un modèle que { $slot-1 } exploite directement. aucun fournisseur d’IA tiers n’est sur le trajet.
 
@@ -1632,7 +1630,7 @@ account.services.whatsolpbcholdsforyoursign2 = ce que { $slot-1 } détient pour 
 
 account.services.whatyoupayforandwhenit = ce que tu paies, et quand cela se renouvelle.
 
-account.services.whenconfidentialprocessingisonandaudio = quand le traitement confidentiel et le réglage audio sont activés, ton journal envoie la parole à transcrire. il prépare chaque segment, d’une durée maximale de cinq minutes, dans un seul format audio standard. le service accepte exactement ce format et refuse tous les autres. l’audio ne transite que par le canal que ton journal a vérifié.
+account.services.whenconfidentialprocessingisonandaudio = quand le traitement confidentiel et l’interrupteur audio sont activés, ton journal envoie la parole à transcrire en courts segments. il prépare l’audio dans un format audio standard et ne l’envoie que par un canal qu’il a vérifié. le service refuse l’audio dans un format non pris en charge.
 
 account.services.whereyoumanageit = où gérer le service
 

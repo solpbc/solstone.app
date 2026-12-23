@@ -869,7 +869,6 @@ account.portal.bytes2 = { $value1 } ไบต์
 
 account.portal.catchupnotice = ประกาศย้อนหลัง
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = confidential processing
 
@@ -1080,7 +1079,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } ไ�
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = การถอดเสียงใช้ parakeet-tdt-0.6b-v3 ที่ NVIDIA สร้างขึ้น ภายใต้สัญญาอนุญาต
 
 account.portal.stripecustomer = ลูกค้า { $slot-1 }
 
@@ -1404,7 +1402,7 @@ account.services.keptfornothing = ไม่เก็บข้อมูลไว�
 
 account.services.keptfornothing2 = ไม่เก็บข้อมูลไว้
 
-account.services.modelissameeitherwayparakeettdt = ทั้งสองทางใช้โมเดลเดียวกันคือ parakeet-tdt-0.6b-v3 รุ่นเดียวกับ parakeet ที่แอป solstone ใช้บนอุปกรณ์ของคุณ journal ของคุณตรวจสอบตัวตนของโมเดลที่ให้บริการ ไม่มีระดับพรีเมียมและไม่มีส่วนใดสงวนไว้เฉพาะบริการนี้
+account.services.modelissameeitherwayparakeettdt = journal ของคุณรันโมเดลรู้จำเสียงพูดแบบเปิดตัวเดียวกันบนอุปกรณ์ของคุณได้ journal ของคุณตรวจสอบบิลด์ที่เผยแพร่แล้วของบริการก่อนส่งเสียงของคุณ ไม่มีระดับพรีเมียมและไม่มีส่วนใดสงวนไว้เฉพาะบริการนี้
 
 account.services.modelsolpbcrunsitselfnothird = โมเดลที่ { $slot-1 } รันเอง ไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง
 
@@ -1622,7 +1620,7 @@ account.services.whatsolpbcholdsforyoursign2 = ข้อมูลที่ { $sl
 
 account.services.whatyoupayforandwhenit = บริการที่คุณจ่ายเงินและเวลาที่ต่ออายุ
 
-account.services.whenconfidentialprocessingisonandaudio = เมื่อเปิด confidential processing และสวิตช์เสียง journal ของคุณจะส่งเสียงพูดเพื่อถอดเสียงเป็นช่วงละไม่เกิน 5 นาที โดย journal จัดให้อยู่ในรูปแบบเสียงมาตรฐานเดียว บริการรับเฉพาะรูปแบบนั้นและปฏิเสธรูปแบบอื่น ข้อมูลจะผ่านช่องทางที่ journal ตรวจสอบแล้วเท่านั้น
+account.services.whenconfidentialprocessingisonandaudio = เมื่อเปิด confidential processing และสวิตช์เสียง journal ของคุณจะส่งเสียงพูดเป็นช่วงสั้น ๆ เพื่อถอดเสียง journal จัดเสียงให้อยู่ในรูปแบบเสียงมาตรฐาน และส่งผ่านช่องทางที่ journal ตรวจสอบแล้วเท่านั้น บริการปฏิเสธเสียงในรูปแบบที่ไม่รองรับ
 
 account.services.whereyoumanageit = จัดการได้ที่ไหน
 

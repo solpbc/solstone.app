@@ -871,7 +871,6 @@ account.portal.bytes2 = { $value1 } Bytes
 
 account.portal.catchupnotice = Nachholhinweis
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = vertrauliche Verarbeitung
 
@@ -1085,7 +1084,6 @@ account.portal.solpbcreceivedarequesttoturnonforyourjournalit = { $slot-1 } hat 
 
 account.portal.solstoneapp = { $slot-1 } →
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = für die Umwandlung von Sprache in Text wird das von NVIDIA entwickelte parakeet-tdt-0.6b-v3 eingesetzt, unter der Lizenz
 
 account.portal.stripecustomer = { $slot-1 }-Kunde
 
@@ -1409,7 +1407,7 @@ account.services.keptfornothing = nichts wird aufbewahrt
 
 account.services.keptfornothing2 = nichts wird aufbewahrt
 
-account.services.modelissameeitherwayparakeettdt = das Modell ist so oder so dasselbe: parakeet-tdt-0.6b-v3, dieselbe parakeet-Generation, die die solstone-App auf deinem Gerät benutzt. dein Journal prüft die Identität des bereitgestellten Modells. es gibt keine Premium-Stufe: für den Dienst wird nichts zurückgehalten.
+account.services.modelissameeitherwayparakeettdt = dein Journal kann dasselbe offene Spracherkennungsmodell auf deinem Gerät ausführen. bevor dein Journal dein Audio sendet, überprüft es den veröffentlichten Build des Dienstes. es gibt keine Premium-Stufe: für den Dienst wird nichts zurückgehalten.
 
 account.services.modelsolpbcrunsitselfnothird = ein Modell, das { $slot-1 } selbst betreibt. daran ist kein externer KI-Anbieter beteiligt.
 
@@ -1627,7 +1625,7 @@ account.services.whatsolpbcholdsforyoursign2 = was { $slot-1 } zu deiner Anmeldu
 
 account.services.whatyoupayforandwhenit = wofür du zahlst und wann es sich verlängert.
 
-account.services.whenconfidentialprocessingisonandaudio = wenn vertrauliche Verarbeitung an ist und der Audio-Schalter an ist, sendet dein Journal Sprache zur Transkription: Abschnitte von jeweils bis zu fünf Minuten, von deinem Journal in ein einheitliches Audioformat gebracht. der Dienst nimmt genau dieses Format an und weist alles andere zurück. das Audio wird nur über den Kanal übertragen, den dein Journal überprüft hat.
+account.services.whenconfidentialprocessingisonandaudio = wenn vertrauliche Verarbeitung an ist und der Audio-Schalter an ist, sendet dein Journal Gesprochenes in kurzen Segmenten zur Transkription. dein Journal bringt das Audio in ein Standard-Audioformat und sendet es nur über einen Kanal, den es überprüft hat. der Dienst weist Audio in nicht unterstützten Formaten zurück.
 
 account.services.whereyoumanageit = wo du es verwaltest
 

@@ -866,7 +866,6 @@ account.portal.bytes2 = { $value1 } bytes
 
 account.portal.catchupnotice = aviso complementar
 
-account.portal.ccby40 = CC BY 4.0
 
 account.portal.confidentialprocessing = processamento confidencial
 
@@ -1094,7 +1093,6 @@ account.portal.solstoneapp = { $slot-1 } →
 
 account.portal.somethingwentwrong = algo deu errado
 
-account.portal.speechtotextisservedwithparakeettdt06bv3create = a transcrição de fala usa parakeet-tdt-0.6b-v3, criado pela NVIDIA, usado sob
 
 account.portal.stripecustomer = cliente { $slot-1 }
 
@@ -1422,7 +1420,7 @@ account.services.keptfornothing = nada é guardado
 
 account.services.keptfornothing2 = nada é guardado
 
-account.services.modelissameeitherwayparakeettdt = o modelo é o mesmo nos dois casos: parakeet-tdt-0.6b-v3, a mesma geração parakeet que o app solstone usa no seu dispositivo. o seu diário verifica a identidade do modelo servido. não há um plano premium: nada fica reservado para o serviço.
+account.services.modelissameeitherwayparakeettdt = o seu diário pode rodar o mesmo modelo aberto de reconhecimento de fala no seu dispositivo. o seu diário verifica o build publicado do serviço antes de enviar o seu áudio. não há um plano premium: nada fica reservado para o serviço.
 
 account.services.modelsolpbcrunsitselfnothird = um modelo que { $slot-1 } opera por conta própria. nenhum provedor de IA de terceiros está no caminho.
 
@@ -1656,7 +1654,7 @@ account.services.whatsolpbcholdsforyoursign2 = o que { $slot-1 } guarda para o s
 
 account.services.whatyoupayforandwhenit = pelo que você paga, e quando renova.
 
-account.services.whenconfidentialprocessingisonandaudio = quando o processamento confidencial está ativado e o interruptor de áudio está ativado, o seu diário envia fala para transcrição: trechos de até cinco minutos cada, preparados pelo seu diário num formato de áudio padrão. o serviço aceita exatamente esse formato e recusa qualquer outro. a fala segue só pelo canal que o seu diário verificou.
+account.services.whenconfidentialprocessingisonandaudio = quando o processamento confidencial está ativado e o interruptor de áudio está ativado, o seu diário envia fala para transcrição em segmentos curtos. o seu diário prepara o áudio num formato de áudio padrão e só o envia por um canal que ele verificou. o serviço recusa áudio em formatos não compatíveis.
 
 account.services.whereyoumanageit = onde você gerencia
 

@@ -199,7 +199,11 @@ describe('spp copy boundary', () => {
     expect(combined).toContain('your audio recordings for transcription');
     expect(combined).toContain('on while confidential processing is in use');
     expect(combined).toContain('transcription waits on your device');
-    expect(combined).toContain('parakeet-tdt-0.6b-v3');
+    expect(combined).toContain('your journal can run the same open speech model on your device');
+    expect(combined).toContain("your journal verifies the service's published build before it sends your audio");
+    expect(combined).toContain('the service rejects audio in unsupported formats');
+    expect(combined).not.toContain('parakeet');
+    expect(combined).not.toContain('five minutes');
     expect(combined).toContain("there's no premium tier: nothing is held back for the service");
     expect(combined).toContain('confidential processing: no content is retained · no human reviews it · nothing is used to train. your journal must verify the service before anything is sent.');
     expect(combined).toContain('confidential processing is available to approved scouts.');

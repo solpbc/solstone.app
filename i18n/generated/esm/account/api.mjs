@@ -3380,12 +3380,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.portal.ccby40": {
-    resourceKey: "m6163636f756e742e706f7274616c2e636362793430",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.portal.confidentialprocessing": {
     resourceKey: "m6163636f756e742e706f7274616c2e636f6e666964656e7469616c70726f63657373696e67",
     formatIntent: "text",
@@ -4151,12 +4145,6 @@ const MESSAGES = {
   },
   "account.portal.somethingwentwrong": {
     resourceKey: "m6163636f756e742e706f7274616c2e736f6d657468696e6777656e7477726f6e67",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.portal.speechtotextisservedwithparakeettdt06bv3create": {
-    resourceKey: "m6163636f756e742e706f7274616c2e737065656368746f74657874697373657276656477697468706172616b6565747464743036627633637265617465",
     formatIntent: "text",
     arguments: [
     ],
@@ -7566,18 +7554,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.terms.ccby40": {
-    resourceKey: "m6163636f756e742e7465726d732e636362793430",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.terms.createdbynvidiaandusedunder": {
-    resourceKey: "m6163636f756e742e7465726d732e6372656174656462796e7669646961616e6475736564756e646572",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.terms.date": {
     resourceKey: "m6163636f756e742e7465726d732e64617465",
     formatIntent: "text",
@@ -7928,6 +7904,12 @@ const MESSAGES = {
   },
   "account.terms.n1somethingsoutlastitandtheprivacypolicynamesth": {
     resourceKey: "m6163636f756e742e7465726d732e6e31736f6d657468696e67736f75746c6173746974616e6474686570726976616379706f6c6963796e616d65737468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.terms.n1speech2whentheaudioswitchisonyourjournal": {
+    resourceKey: "m6163636f756e742e7465726d732e6e31737065656368327768656e746865617564696f73776974636869736f6e796f75726a6f75726e616c",
     formatIntent: "text",
     arguments: [
     ],
@@ -8328,12 +8310,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.terms.onbydefault": {
-    resourceKey: "m6163636f756e742e7465726d732e6f6e627964656661756c74",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.terms.orderedon": {
     resourceKey: "m6163636f756e742e7465726d732e6f7264657265646f6e",
     formatIntent: "text",
@@ -8424,12 +8400,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.terms.speech": {
-    resourceKey: "m6163636f756e742e7465726d732e737065656368",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.terms.striperunsthefraudandantimoneylaunderingchecks": {
     resourceKey: "m6163636f756e742e7465726d732e73747269706572756e737468656672617564616e64616e74696d6f6e65796c61756e646572696e67636865636b73",
     formatIntent: "text",
@@ -8444,12 +8414,6 @@ const MESSAGES = {
   },
   "account.terms.theprivacypolicysetsouteachoftheseinfullitscit": {
     resourceKey: "m6163636f756e742e7465726d732e74686570726976616379706f6c696379736574736f7574656163686f667468657365696e66756c6c697473636974",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.terms.thesamemodelgenerationyourowndevicerunstheswit": {
-    resourceKey: "m6163636f756e742e7465726d732e74686573616d656d6f64656c67656e65726174696f6e796f75726f776e64657669636572756e7374686573776974",
     formatIntent: "text",
     arguments: [
     ],
@@ -8538,20 +8502,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.terms.wheneverconfidentialprocessingisinuseandthepag": {
-    resourceKey: "m6163636f756e742e7465726d732e7768656e65766572636f6e666964656e7469616c70726f63657373696e676973696e757365616e64746865706167",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.terms.whensectionsaysweemailyouwe": {
     resourceKey: "m6163636f756e742e7465726d732e7768656e73656374696f6e736179737765656d61696c796f757765",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.terms.whentheaudioswitchisonyourjournalsendsspeechfo": {
-    resourceKey: "m6163636f756e742e7465726d732e7768656e746865617564696f73776974636869736f6e796f75726a6f75726e616c73656e6473737065656368666f",
     formatIntent: "text",
     arguments: [
     ],
