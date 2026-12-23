@@ -420,7 +420,7 @@ async function alertPerson(env, record, column, detail, nowMs) {
     withdrawalLookupCommand(record.service),
     [
       'each row is an unfinished withdrawal from this service. submitted_at is in milliseconds, and the refund is owed within 14 days of it. for each row:',
-      "1. open the row's subscription_ref in the Stripe Dashboard, and check that the subscription's customer is the row's stripe_customer_id. if it isn't, or the last error is withdrawal_mismatch, refund nothing until you know why.",
+      "1. open the row's subscription_ref in the Stripe Dashboard, and check that the subscription's customer is the row's stripe_customer_id (a sign-in can have more than one, each on its own row). if it isn't, or the last error is withdrawal_mismatch, refund nothing until you know why.",
       '2. otherwise, if the schedule keeps failing, refund every paid invoice of that subscription in full in the Stripe Dashboard, and cancel the subscription now.',
       "3. the schedule then usually finds the refunds and the cancel already done, and marks the row finished on its next pass. if the row is still unfinished an hour later, or is more than 30 days old, finish it by hand with the same wrangler command, running: UPDATE subscription_withdrawals SET completed_at = <now, in milliseconds> WHERE subscription_ref = '<the row's subscription_ref>'",
     ].join('\n'),

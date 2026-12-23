@@ -5,6 +5,8 @@ import contract from '../protocol/service-enable-proof.json';
 import { decryptEmail, hashWithPepper } from '../src/crypto.js';
 import { sweepGuestPurchases } from '../src/guest-checkout.js';
 import worker from '../src/index.js';
+import { serviceStripeCustomer } from '../src/stripe-customers.js';
+import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
 import {
   TEST_CSRF,
   installStripeFetchMock,
@@ -54,7 +56,7 @@ function stripe() {
   const keys = new Map();
   const state = {
     sessions, subscriptions: new Map(), refunds: [], deleted: [], emails: new Map(), creates: [],
-    failRefunds: 0,
+    failRefunds: 0, refuseEmail: false,
   };
   const mock = installStripeFetchMock({
     default: async ({ method, url, init, body }) => {
@@ -103,6 +105,7 @@ function stripe() {
           state.deleted.push(at[1]);
           return reply({ id: at[1], deleted: true });
         }
+        if (body.get('email') && state.refuseEmail) return reply({ error: { code: 'email_invalid' } }, 400);
         if (body.get('email')) state.emails.set(at[1], body.get('email'));
         return reply({ id: at[1] });
       }
@@ -321,6 +324,80 @@ describe('buying solstone.me without signing in', () => {
     const theirs = await paidPage(s, id);
     expect(theirs.state).toBe('paid');
     expect(theirs.html).not.toContain(BUYER);
+
+    // The address is one the emailed-code sign-in accepts: confirmed, and the sign-in's own.
+    expect(await rows('SELECT is_primary, verified_at IS NOT NULL AS confirmed FROM account_emails WHERE account_id = ?', accountId))
+      .toEqual([{ is_primary: 1, confirmed: 1 }]);
+    installFakeSolstoneMeZone();
+    expect((await mint(s)).status).toBe(200);
+  });
+
+  it('confirms once, with how to sign in, even when the invoice is heard of first', async () => {
+    const s = await scene();
+    const sessionId = sessionOf(await pay(s, await open(s)));
+    const session = s.stripe.pay(sessionId);
+    const raw = JSON.stringify({ type: 'invoice.paid', data: { object: { customer: session.customer, subscription: session.subscription } } });
+    await send(s, '/stripe/webhook', {
+      method: 'POST', headers: { 'Stripe-Signature': await signStripeWebhook(raw, s.env.STRIPE_WEBHOOK_SECRET) }, body: raw,
+    });
+    expect(s.env.EMAIL.sent).toHaveLength(0);
+    await webhook(s, sessionId);
+    expect(mailTo(s, BUYER).filter((message) => message.text.includes('without signing in'))).toHaveLength(1);
+  });
+
+  it('returns a second payment for the same turn-on', async () => {
+    const s = await scene();
+    const { sessionId, id } = await buy(s);
+    s.stripe.sessions.set('cs_9', { id: 'cs_9' });
+    const extra = s.stripe.pay('cs_9');
+    const raw = JSON.stringify({
+      type: 'checkout.session.completed',
+      data: { object: { id: 'cs_9', client_reference_id: `guest:${id}`, customer: extra.customer, subscription: extra.subscription, customer_details: { email: BUYER } } },
+    });
+    await send(s, '/stripe/webhook', {
+      method: 'POST', headers: { 'Stripe-Signature': await signStripeWebhook(raw, s.env.STRIPE_WEBHOOK_SECRET) }, body: raw,
+    });
+    expect(s.stripe.refunds).toEqual(['ch_sub_2']);
+    expect(s.stripe.deleted).toEqual(['cus_2']);
+    expect(s.stripe.subscriptions.get('sub_1').status).toBe('active');
+    expect(await rows('SELECT stripe_customer_id FROM stripe_customers')).toEqual([{ stripe_customer_id: 'cus_1' }]);
+    expect((await purchase(id)).checkout_session_ref).toBe(sessionId);
+  });
+
+  it('a second submit while the first is still opening asks Stripe for the same checkout', async () => {
+    const s = await scene();
+    const page = await open(s);
+    const first = await pay(s, page);
+    await workerEnv.DB.prepare('UPDATE guest_purchases SET checkout_session_ref = NULL').run();
+    const second = await pay(s, page);
+    expect(second.headers.get('Location')).toBe(first.headers.get('Location'));
+    expect(second.headers.get('Set-Cookie')).toBeNull();
+    expect(s.stripe.creates).toHaveLength(1);
+  });
+
+  it('refunds when another sign-in took the journal between the tap and the payment', async () => {
+    const s = await scene();
+    const sessionId = sessionOf(await pay(s, await open(s)));
+    const other = await seedAccount({ email: 'holder@example.com', testEnv: s.env });
+    await workerEnv.DB.prepare(
+      `INSERT INTO sme_bindings (account_id, instance_id, created_at, last_seen_at, consent_acked_at, consent_disclosure_version)
+       VALUES (?, ?, 1, 1, 1, 'v@en-US')`,
+    ).bind(other.accountId, s.home.instanceId).run();
+    s.stripe.pay(sessionId);
+    await webhook(s, sessionId);
+    expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+    expect(await bindings(s)).toMatchObject([{ account_id: other.accountId }]);
+    expect(await accountFor(s, BUYER)).toBeNull();
+  });
+
+  it('opens each subscription with the customer that holds it', async () => {
+    const s = await scene();
+    const account = await seedAccount({ email: BUYER, testEnv: s.env });
+    await workerEnv.DB.prepare("INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at) VALUES (?, 'cus_own', 1)")
+      .bind(account.accountId).run();
+    await buy(s);
+    const found = await serviceStripeCustomer(s.env, { accountId: account.accountId, service: 'sme_hosted' });
+    expect(found.customer.stripe_customer_id).toBe('cus_1');
   });
 
   it('a redelivery, or a second event about it, changes nothing and mails nothing more', async () => {
@@ -351,14 +428,14 @@ describe('buying solstone.me without signing in', () => {
   it('refunds a sign-in that already has it, and puts nothing on that sign-in', async () => {
     const s = await scene();
     const account = await seedAccount({ email: BUYER, testEnv: s.env });
-    await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted', status: 'active', source_ref: 'sub_old' });
+    await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted', status: 'active', sourceRef: 'sub_old' });
     const { id, cookie, page } = await buy(s);
     expect(s.stripe.refunds).toEqual(['ch_sub_1']);
     expect(s.stripe.subscriptions.get('sub_1').status).toBe('canceled');
     expect(s.stripe.deleted).toEqual(['cus_1']);
     expect(await rowCount('stripe_customers')).toBe(0);
     expect(await rowCount('sme_bindings')).toBe(0);
-    expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_seeded' });
+    expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_old' });
     expect(mailTo(s, BUYER)).toHaveLength(1);
     expect((await paidPage(s, id, cookie)).state).toBe('refunded');
     expect((await askOnce(s, page.nonce)).status).toBe(410);
@@ -528,7 +605,7 @@ describe('buying solstone.me without signing in', () => {
     it('refunds when the corrected address already has it, and takes everything off the first', async () => {
       const s = await scene();
       const account = await seedAccount({ email: RIGHT, testEnv: s.env });
-      await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted', status: 'active', source_ref: 'sub_old' });
+      await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted', status: 'active', sourceRef: 'sub_old' });
       const { cookie } = await buy(s, { email: 'wrnog@example.com' });
       const moved = await move(s, cookie, RIGHT);
       expect(moved.status).toBe(200);
@@ -536,7 +613,60 @@ describe('buying solstone.me without signing in', () => {
       expect(await rowCount('sme_bindings')).toBe(0);
       expect(await rowCount('stripe_customers')).toBe(0);
       expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
-      expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_seeded' });
+      expect(await sme(account.accountId)).toMatchObject({ source_ref: 'sub_old' });
+    });
+
+    it('moves to a sign-in that already confirmed the corrected address', async () => {
+      const s = await scene();
+      const account = await seedAccount({ email: RIGHT, testEnv: s.env });
+      const { cookie } = await buy(s, { email: 'wrnog@example.com' });
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(await rowCount('accounts')).toBe(1);
+      expect(await sme(account.accountId)).toMatchObject({ status: 'active', source_ref: 'sub_1' });
+      expect(await bindings(s)).toMatchObject([{ account_id: account.accountId }]);
+      expect(await rows('SELECT account_id, guest FROM stripe_customers')).toEqual([{ account_id: account.accountId, guest: 1 }]);
+    });
+
+    it('a refund that fails after a correction is finished by the schedule, once', async () => {
+      const s = await scene();
+      const account = await seedAccount({ email: RIGHT, testEnv: s.env });
+      await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      s.stripe.failRefunds = 1;
+      expect((await move(s, cookie, RIGHT)).status).toBe(503);
+      expect((await purchase(id)).outcome).toBe('refunding');
+      expect(s.stripe.refunds).toEqual([]);
+      await sweepGuestPurchases(s.env);
+      await sweepGuestPurchases(s.env);
+      expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+      expect((await purchase(id)).outcome).toBe('refunded');
+      expect(await rowCount('stripe_customers')).toBe(0);
+      expect(mailTo(s, RIGHT)).toHaveLength(1);
+    });
+
+    it('moves nothing when Stripe refuses the address, and another can be tried', async () => {
+      const s = await scene();
+      const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      s.stripe.refuseEmail = true;
+      expect((await move(s, cookie, RIGHT)).status).toBe(400);
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0 });
+      expect(await accountFor(s, RIGHT)).toBeNull();
+      expect(await sme(await accountFor(s, 'wrnog@example.com'))).toMatchObject({ status: 'active' });
+      s.stripe.refuseEmail = false;
+      expect((await move(s, cookie, RIGHT)).status).toBe(200);
+      expect(await sme(await accountFor(s, RIGHT))).toMatchObject({ status: 'active' });
+    });
+
+    it('refuses once a withdrawal or cancel is on record, even before Stripe has it', async () => {
+      const s = await scene();
+      const { cookie, id } = await buy(s);
+      await workerEnv.DB.prepare(
+        `INSERT INTO subscription_withdrawals (subscription_ref, account_id, service, purchased_at, submitted_at)
+         VALUES ('sub_1', ?, 'sme_hosted', 1, 2)`,
+      ).bind(await accountFor(s, BUYER)).run();
+      expect((await move(s, cookie, RIGHT)).status).toBe(409);
+      expect(await purchase(id)).toMatchObject({ outcome: 'attached', moves: 0 });
+      expect(await accountFor(s, RIGHT)).toBeNull();
     });
 
     it('refuses once the subscription is ending', async () => {

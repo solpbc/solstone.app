@@ -2813,6 +2813,25 @@ export async function consumeGuestHandoff(db, { id, nowMs }) {
   return result.meta.changes > 0;
 }
 
+export async function listUnfinishedGuestPurchases(db) {
+  const { results } = await db
+    .prepare(`SELECT * FROM guest_purchases WHERE outcome IN ('moving', 'refunding')`)
+    .all();
+  return results || [];
+}
+
+// A withdrawal or a cancel someone has declared for this subscription, whether or not Stripe has it yet.
+export async function hasRecordedEnd(db, subscriptionRef) {
+  const row = await db
+    .prepare(
+      `SELECT EXISTS (SELECT 1 FROM subscription_withdrawals WHERE subscription_ref = ?1)
+        OR EXISTS (SELECT 1 FROM subscription_cancellations WHERE subscription_ref = ?1) AS ended`
+    )
+    .bind(subscriptionRef)
+    .first();
+  return Boolean(row?.ended);
+}
+
 export async function listStuckGuestPurchases(db, createdBefore) {
   const { results } = await db
     .prepare(

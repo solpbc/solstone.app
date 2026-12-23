@@ -88,14 +88,35 @@ describe('deletion Stripe purge', () => {
     expect(calls).toHaveLength(2);
     await expect(stripeState()).resolves.toMatchObject({ stripe_purge_state: 'deleted' });
   });
+
+  it('is not done until every one of the sign-in\'s customers is deleted', async () => {
+    const env = makeTestEnv();
+    const account = await seedAccount({ email: 'stripe-two@example.com', testEnv: env });
+    await purgingDeletion(env, account.accountId, 'cus_one', { stripe_customer_ids: ['cus_one', 'cus_two'] });
+    let attempts = 0;
+    const { calls } = installStripeFetchMock({
+      'DELETE api.stripe.com/v1/customers/cus_one': async () => stripeJson({ id: 'cus_one', deleted: true }),
+      'DELETE api.stripe.com/v1/customers/cus_two': async () => {
+        attempts += 1;
+        if (attempts === 1) throw new Error('timeout');
+        return stripeJson({ id: 'cus_two', deleted: true });
+      },
+    });
+
+    await expect(runAccountDeletionCoordinator(env, NOW)).resolves.toMatchObject({ stripe: 'retryable' });
+    const first = await stripeState();
+    await expect(runAccountDeletionCoordinator(env, first.next_attempt_at)).resolves.toMatchObject({ stripe: 'complete' });
+    expect(calls.filter((call) => call.url.pathname.endsWith('cus_two'))).toHaveLength(2);
+  });
 });
 
-async function purgingDeletion(env, accountId, stripeCustomerId) {
+async function purgingDeletion(env, accountId, stripeCustomerId, extra = {}) {
   const snapshot = await encryptEmail(JSON.stringify({
     relay: { spl_instance_ids: [], spp_instance_ids: [] },
     backup: { spb_instance_ids: [] },
     support_owner_id: accountId,
     stripe_customer_id: stripeCustomerId,
+    ...extra,
   }), env);
   await workerEnv.DB.prepare(
     `INSERT INTO account_deletions (

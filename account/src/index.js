@@ -1368,7 +1368,7 @@ export default {
           // old account's billing, DNS or service-purge reconciliation. So do
           // the records of purchases made without signing in.
           try {
-            await sweepGuestPurchases(env);
+            await sweepGuestPurchases(env, { ctx });
           } catch (error) {
             console.error(JSON.stringify({ event: 'guest_purchase_sweep_failed', error_type: error?.name || 'Error' }));
           }

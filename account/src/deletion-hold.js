@@ -200,7 +200,7 @@ async function alertPerson(env, deletion, failed, nowMs) {
       + 'LEFT JOIN stripe_customers c ON c.account_id = d.account_id '
       + `WHERE d.phase = 'purging' AND d.stripe_purge_state = '${REFUND_ALERTED}' ORDER BY d.requested_at"`,
     [
-      'each row is a closing sign-in. requested_at, when its owner confirmed, is in milliseconds. for each row:',
+      'each row is a closing sign-in and one of its Stripe customers. requested_at, when its owner confirmed, is in milliseconds. for each row:',
       "1. open the row's stripe_customer_id in the Stripe Dashboard. for each annual subscription past its first year that is not canceled, open the invoice of its latest renewal and the payment that paid it.",
       '2. if any of that payment is already refunded, refund nothing more. if a cancellation of that subscription is still waiting to make its refund (a cancellation alert, with refund_amount set and refunded_at empty), refund that refund_amount. otherwise refund one twelfth of what that renewal paid, rounded to the cent, for each whole plan month after the one requested_at falls in. plan months start on the renewal date\'s day of each month, or on a shorter month\'s last day.',
       '3. the schedule then finds the refund made, deletes the customer, and finishes the purge.',

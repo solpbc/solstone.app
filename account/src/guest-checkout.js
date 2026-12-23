@@ -21,8 +21,10 @@ import {
   getActiveDeletionForAccount,
   getEntitlement,
   getScoutApplicationStatusByAccount,
+  hasRecordedEnd,
   insertGuestPurchase,
   listStuckGuestPurchases,
+  listUnfinishedGuestPurchases,
   listUnpaidGuestPurchases,
   moveGuestPurchaseRecords,
   recordSubscriptionStartRequest,
@@ -65,6 +67,8 @@ const FIX_WINDOW_MS = 24 * HOUR_MS;
 const UNPAID_KEEP_MS = 23 * HOUR_MS;
 const ANY_KEEP_MS = 47 * HOUR_MS;
 const ALERT_ADDRESS = 'support@solstone.app';
+// A row this new with no checkout yet is one another submit is still opening.
+const OPENING_MS = 30 * 1000;
 const IN_PROGRESS_RETRIES = 8;
 const IN_PROGRESS_WAIT_MS = 400;
 
@@ -151,7 +155,11 @@ export async function openGuestCheckout(req, env, {
     let createdAt = nowMs;
     // Only the request that wrote the row gets the cookie that can read and correct the address.
     let cookie = token;
-    if (row) {
+    if (row && !row.checkout_session_ref && nowMs - row.created_at < OPENING_MS) {
+      // Ask Stripe for the same checkout the first submit is asking for.
+      createdAt = row.created_at;
+      cookie = '';
+    } else if (row) {
       await updateGuestPurchase(env.DB, id, fields, { from: '' });
     } else {
       id = crypto.randomUUID();
@@ -178,7 +186,11 @@ export async function openGuestCheckout(req, env, {
       guest: { id, expiresAt: Math.floor(createdAt / 1000) + CHECKOUT_TTL_SECONDS },
     });
     if (!session?.url) return null;
-    await updateGuestPurchase(env.DB, id, { checkout_session_ref: session.id }, { from: '' });
+    // Paid on an earlier checkout while this one was opening: close it and show that.
+    if (!await updateGuestPurchase(env.DB, id, { checkout_session_ref: session.id }, { from: '' })) {
+      await closeCheckout(env, session.id);
+      return { location: paidPath(id) };
+    }
     return {
       location: session.url,
       headers: cookie ? { 'Set-Cookie': `${COOKIE}=${cookie}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` } : {},
@@ -236,7 +248,7 @@ async function covered(env, accountId, subscriptionRef) {
     && entitlement.source_ref !== subscriptionRef;
 }
 
-async function signInForPurchase(env, row, emailHash, emailEncrypted, nowMs) {
+async function signInForPurchase(env, emailHash, emailEncrypted, nowMs) {
   const holder = await signInFor(env, emailHash);
   if (holder) return { accountId: holder, created: false };
   const { accountId } = await createAccountWithEmail(env.DB, {
@@ -284,7 +296,7 @@ async function refuse(env, row) {
 async function attach(env, row, nowMs) {
   let accountId = row.account_id;
   if (!accountId) {
-    const made = await signInForPurchase(env, row, row.email_hash, row.email_encrypted, nowMs);
+    const made = await signInForPurchase(env, row.email_hash, row.email_encrypted, nowMs);
     accountId = made.accountId;
     const held = await findUniqueSmeBindingAccount(env.DB, row.instance_id);
     await updateGuestPurchase(env.DB, row.id, {
@@ -368,16 +380,11 @@ async function refundPurchase(env, ctx, row, nowMs) {
   await updateGuestPurchase(env.DB, row.id, { outcome: 'refunded' }, { from: 'refunding' });
 }
 
+// Stripe's references only, never an address: this mailbox outlasts a sign-in.
 async function alertSupport(env, subject, lines) {
-  const text = [
-    subject,
-    '',
-    ...lines,
-    '',
-    'Find each one in Stripe. Refund and cancel whatever has no sign-in in account-portal D1 stripe_customers.',
-  ].join('\n');
+  const text = [subject, '', ...lines].join('\n');
   try {
-    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject: `solstone.me: ${subject}`, text, html: `<pre>${text}</pre>` });
+    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject: `${subject}: solstone.me`, text, html: `<pre>${text}</pre>` });
   } catch {
     log('guest_purchase_alert_failed');
   }
@@ -407,6 +414,13 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
   if (row.outcome === '') {
     await decide(env, row, session, { customerId, subscriptionId });
     row = await findGuestPurchase(env.DB, 'id', id);
+  }
+  // One turn-on buys once. Another checkout paid for it is returned in full.
+  if (row.subscription_ref !== subscriptionId) {
+    await refundAndCancel(env, subscriptionId);
+    await dropStripeCustomer(env, customerId);
+    await alertSupport(env, 'refunded a second payment for one purchase', [`${subscriptionId} ${customerId}`]);
+    return;
   }
   if (row.outcome === 'attaching') {
     await attach(env, row, nowMs);
@@ -474,6 +488,9 @@ export function handleGuestStopped() {
   return html(renderPaidReturn({ tag: 'sme', state: 'stopped' }), { headers: { 'Cache-Control': 'no-store' } });
 }
 
+// Stricter than the sign-in form: Stripe has to accept it too.
+const TYPED_ADDRESS = /^[^\s@<>,;:"()]+@[^\s@<>,;:"()]+\.[^\s@<>,;:"()]+$/;
+
 const stillRunning = (subscription) => (subscription?.status === 'active' || subscription?.status === 'trialing'
   || subscription?.status === 'past_due') && !subscription.cancel_at_period_end && subscription.cancel_at == null;
 
@@ -494,28 +511,26 @@ export async function handleGuestEmailMove(req, env, ctx) {
   const nowMs = Date.now();
   if (!canMove(row, nowMs)) return paidPage(req, env, row, { status: 409 });
   const email = (form.get('email')?.toString() || '').trim().toLowerCase();
-  if (!isValidEmail(email) || email.length > 254) return paidPage(req, env, row, { problem: 'invalid', status: 400 });
+  if (!TYPED_ADDRESS.test(email) || email.length > 254) return paidPage(req, env, row, { problem: 'invalid', status: 400 });
   const emailHash = await hashWithPepper(email, env);
   if (row.outcome === 'attached' && emailHash === row.email_hash) return paidPage(req, env, row, { moved: true });
 
   const reload = () => findGuestPurchase(env.DB, 'id', row.id);
+  let result;
   try {
-    // Nothing moves once the subscription is ending or gone.
-    if (row.outcome === 'attached' && !stillRunning(await getSubscription(env, row.subscription_ref))) {
-      return paidPage(req, env, row, { closed: true, status: 409 });
-    }
-    await movePurchase(env, ctx, row, { email, emailHash, nowMs });
+    result = await movePurchase(env, ctx, row, { email, emailHash, nowMs });
   } catch (error) {
     log('guest_purchase_move_failed', failure(error));
     return paidPage(req, env, await reload(), { problem: 'failed', status: 503 });
   }
-  const moved = await reload();
-  return paidPage(req, env, moved, { moved: moved.outcome === 'attached' });
+  const after = await reload();
+  if (result === 'closed') return paidPage(req, env, after, { closed: true, status: 409 });
+  if (result === 'invalid') return paidPage(req, env, after, { problem: 'invalid', status: 400 });
+  return paidPage(req, env, after, { moved: after.outcome === 'attached' });
 }
 
-// Every step after the claim can be run again, so a failed move is finished by submitting it again.
+// Claims the move for the typed address, or changes the address while nothing has moved yet.
 async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
-  const reload = () => findGuestPurchase(env.DB, 'id', purchase.id);
   const target = { move_email_encrypted: await encryptEmail(email, env), move_email_hash: emailHash };
   if (purchase.outcome === 'attached') {
     const claimed = await updateGuestPurchase(env.DB, purchase.id, {
@@ -525,16 +540,34 @@ async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
   } else if (purchase.account_id === purchase.move_from_account_id) {
     await updateGuestPurchase(env.DB, purchase.id, target, { from: 'moving' });
   }
+  return carryOutMove(env, ctx, purchase.id, nowMs);
+}
 
+async function dropClaim(env, id) {
+  await updateGuestPurchase(env.DB, id, {
+    outcome: 'attached', move_from_account_id: null, move_email_encrypted: null, move_email_hash: null,
+  }, { from: 'moving' });
+}
+
+// Carries out a claimed move. Every step can be run again, by the buyer or the schedule.
+// '' when done, 'closed' or 'invalid' when nothing was moved.
+async function carryOutMove(env, ctx, id, nowMs) {
+  const reload = () => findGuestPurchase(env.DB, 'id', id);
   let row = await reload();
   if (row.account_id === row.move_from_account_id) {
+    // Nothing moves once the subscription is ending or gone, or someone has asked for that.
+    if (!stillRunning(await getSubscription(env, row.subscription_ref))
+      || await hasRecordedEnd(env.DB, row.subscription_ref)) {
+      await dropClaim(env, id);
+      return 'closed';
+    }
     const owner = await signInFor(env, row.move_email_hash);
     const elsewhere = owner && owner !== row.account_id;
     const reason = !elsewhere ? ''
       : await closing(env, owner) ? 'other'
         : await covered(env, owner, row.subscription_ref) ? 'covered' : '';
     if (reason) {
-      await updateGuestPurchase(env.DB, row.id, {
+      await updateGuestPurchase(env.DB, id, {
         outcome: 'refunding',
         refund_reason: reason,
         email_encrypted: row.move_email_encrypted,
@@ -542,14 +575,21 @@ async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
         moves: 1,
       }, { from: 'moving' });
       await refundPurchase(env, ctx, await reload(), nowMs);
-      return;
+      return '';
     }
-    const { accountId } = await signInForPurchase(env, row, row.move_email_hash, row.move_email_encrypted, nowMs);
+    // Stripe first: an address it refuses moves nothing.
+    try {
+      await updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(row.move_email_encrypted, env));
+    } catch (error) {
+      if (error?.status !== 400) throw error;
+      await dropClaim(env, id);
+      return 'invalid';
+    }
+    const { accountId } = await signInForPurchase(env, row.move_email_hash, row.move_email_encrypted, nowMs);
     await moveGuestPurchaseRecords(env.DB, row, { toAccountId: accountId, nowMs });
     row = await reload();
   }
 
-  await updateCustomerEmail(env, row.stripe_customer_id, await decryptEmail(row.email_encrypted, env));
   const moved = row.move_from_account_id !== row.account_id;
   if (moved) await lapseIfFrom(env, ctx, row.move_from_account_id, row.subscription_ref, nowMs);
   const subscription = await getSubscription(env, row.subscription_ref);
@@ -562,16 +602,37 @@ async function movePurchase(env, ctx, purchase, { email, emailHash, nowMs }) {
     subscription,
   });
   if (moved && row.created_account) await deleteUnusedAccount(env.DB, row.move_from_account_id);
-  await updateGuestPurchase(env.DB, row.id, { outcome: 'attached' }, { from: 'moving' });
+  await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'moving' });
+  return '';
 }
 
-// ---- retention ----
+// ---- the schedule ----
 
-export async function sweepGuestPurchases(env, nowMs = Date.now()) {
+// Finishes what a failed call left half done: a refund, or a move. A refund that follows a
+// correction has no Stripe event behind it, so nothing else would try it again.
+async function resumeGuestPurchases(env, ctx, nowMs) {
+  for (const row of await listUnfinishedGuestPurchases(env.DB)) {
+    try {
+      if (row.outcome === 'refunding') await refundPurchase(env, ctx, row, nowMs);
+      else await carryOutMove(env, ctx, row.id, nowMs);
+    } catch (error) {
+      log('guest_purchase_resume_failed', failure(error));
+    }
+  }
+}
+
+export async function sweepGuestPurchases(env, { ctx, nowMs = Date.now() } = {}) {
+  await resumeGuestPurchases(env, ctx, nowMs);
   const anyBefore = nowMs - ANY_KEEP_MS;
   const stuck = await listStuckGuestPurchases(env.DB, anyBefore);
   if (stuck.length > 0) {
-    await alertSupport(env, 'purchases left unfinished', stuck.map((row) => `${row.outcome} ${row.subscription_ref} ${row.stripe_customer_id}`));
+    await alertSupport(env, 'a purchase without signing in needs a person', [
+      'Each line is the state, the subscription and the customer. Their records are being deleted now.',
+      'refunding: refund it in full and cancel it in Stripe, even if its customer is on a sign-in.',
+      'attaching or moving: look for the customer in account-portal D1 stripe_customers. If it is on no sign-in, refund and cancel it.',
+      '',
+      ...stuck.map((row) => `${row.outcome} ${row.subscription_ref} ${row.stripe_customer_id}`),
+    ]);
   }
   await sweepGuestPurchaseRows(env.DB, { unpaidBefore: nowMs - UNPAID_KEEP_MS, anyBefore });
 }
