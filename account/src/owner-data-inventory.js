@@ -149,6 +149,7 @@ function buildTables() {
     omitted('move_from_account_id', t('account.transparency.internalrelationkey')),
     omitted('move_email_encrypted', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('move_email_hash', t('account.transparency.authenticationhash')),
+    omitted('move_claimed_at', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('created_at', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('outcome', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
     omitted('refund_reason', t('account.transparency.transienthandoffstate'), 'transient_deletion'),
