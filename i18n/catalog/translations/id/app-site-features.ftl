@@ -668,7 +668,7 @@ site.features.bydefaultaheadsetmicrophoneisused = secara default, mikrofon heads
 
 site.features.calendarsstartoff = kalender awalnya nonaktif{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk Mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di Mac, Windows, dan Linux, impor di aplikasi solstone juga dapat memeriksa Downloads atau folder lokal lain untuk ekspor yang didukung jurnal Anda, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk Mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di Mac, Windows, dan Linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
 
 site.features.checkingandleaving = memeriksa dan berhenti memakai
 
@@ -1330,7 +1330,7 @@ site.index.thesolstonemenuona = menu { $slot-1 } di Mac: terhubung, semua sudah 
 
 site.index.thewholeansweraasitcameback = seluruh jawaban, sebagaimana dikembalikan
 
-site.index.weaskedclaudecodethisonceand.v2 = kami menanyakan hal ini kepada { $slot-1 } sekali, dan ia bekerja dari jurnal demo. jawabannya ditampilkan sebagaimana dikembalikan, dan catatan jurnal sendiri tentang apa yang dimintanya ikut tercatat.
+site.index.weaskedclaudecodethisonceand.v2 = kami menanyakan hal ini kepada { $slot-1 } sekali, dan ia bekerja berdasarkan jurnal demo. jawabannya ditampilkan sebagaimana dikembalikan, dan jurnal sendiri mencatat apa yang dimintanya.
 
 site.index.whatgoesin = apa yang masuk
 
@@ -1348,27 +1348,27 @@ site.install.addthesignedrepositoryforyourdistribution = tambahkan repositori be
 
 site.install.alreadyhaveoneaddthesolstoneapp = sudah punya? tambahkan aplikasi { $slot-1 } di komputer lain atau ponsel Anda.
 
-site.install.alreadyhavesolstonefortmux = sudah punya { $slot-1 } untuk tmux? di Mac, atau jika Anda menyiapkannya secara manual dari panduannya, tambahkan aplikasi { $slot-2 } dan aktifkan terminal; aplikasi akan bertanya sebelum memindahkannya masuk. selain itu, di { $slot-3 }, jalankan { $slot-4 } dan perintah itu akan bertanya sebelum memindahkannya ke aplikasi { $slot-5 }. tidak ada perintah { $slot-6 } di komputer itu? jalankan { $slot-7 } saja.
+site.install.alreadyhavesolstonefortmux = sudah punya { $slot-1 } untuk tmux? di Mac, atau jika Anda menyiapkannya secara manual dari panduannya, tambahkan aplikasi { $slot-2 } dan aktifkan terminal; aplikasi akan bertanya sebelum memindahkannya ke dalamnya. jika tidak begitu, di { $slot-3 }, jalankan { $slot-4 } dan perintah itu akan bertanya sebelum memindahkannya ke aplikasi { $slot-5 }. tidak ada perintah { $slot-6 } di komputer itu? jalankan { $slot-7 } saja.
 
 site.install.anapplesiliconmacm1ornewer = Mac Apple silicon (M1 atau lebih baru) dengan { $slot-1 } 15 atau yang lebih baru. Mac Intel tidak didukung.
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis bertanda tangan jurnal tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
+site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
 site.install.connecttoyourjournal = hubungkan ke jurnal Anda
 
 site.install.copycommands = salin perintah
 
-site.install.copyisunavailablehereselectthetext = salin tidak tersedia di sini. pilih teks di atas dan salin dari menu perangkat Anda, atau tekan Ctrl+C (⌘C di Mac).
+site.install.copyisunavailablehereselectthetext = penyalinan tidak tersedia di sini. pilih teks di atas dan salin dari menu perangkat Anda, atau tekan Ctrl+C (⌘C di Mac).
 
 site.install.getthejournalforwindows = dapatkan jurnal untuk { $slot-1 }
 
-site.install.ifyouinstalledonlyonepackagerun = jika Anda hanya menginstal satu paket, jalankan hanya separuh dari perintah itu. pengelola paket Anda memperbarui apa yang Anda instal setiap kali Anda meningkatkan versi sistem Anda.
+site.install.ifyouinstalledonlyonepackagerun = jika Anda hanya menginstal satu paket, jalankan hanya bagian perintah untuk paket itu. pengelola paket Anda memperbarui apa yang Anda instal setiap kali Anda meningkatkan versi sistem Anda.
 
 site.install.iosoripados26orlaterfree = iOS atau iPadOS 26 atau yang lebih baru. gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }.
 
 site.install.journal = jurnal
 
-site.install.journalanddesktopappx8664intel = journal dan aplikasi desktop: x86_64 (Intel atau AMD) atau arm64. tidak yakin mana yang Anda miliki? { $slot-1 } mencetak x86_64, atau aarch64 di arm64. selain itu tidak didukung.
+site.install.journalanddesktopappx8664intel = jurnal dan aplikasi desktop: x86_64 (Intel atau AMD) atau arm64. tidak yakin mana yang Anda miliki? { $slot-1 } mencetak x86_64, atau aarch64 di arm64. selebihnya tidak didukung.
 
 site.install.journalapp = aplikasi jurnal
 
@@ -1376,17 +1376,17 @@ site.install.ondebianorubuntu = di Debian atau Ubuntu:
 
 site.install.onfedoraorrhel = di Fedora atau RHEL:
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }di { $slot-2 }:{ $slot-3 } mulai dari journal 2.0.82, instalasi dari { $slot-4 } memeriksa sekali sehari untuk versi baru dan menginstalnya di latar belakang (instalasi baru mengaktifkannya, instalasi yang sudah ada menanyakannya sekali di jurnal Anda), dan tidak pernah memulai ulang jurnal Anda: versi baru dimulai saat jurnal Anda dimulai lagi. untuk memperbarui sekarang juga, jalankan { $slot-5 }; untuk menonaktifkan pemeriksaan harian, jalankan { $slot-6 }. jika Anda menginstal dari repositori paket, tingkatkan versi dengan { $slot-7 }, { $slot-8 }, atau { $slot-9 }, lalu jalankan { $slot-10 }. { $slot-11 }panduan upgrade jurnal{ $slot-12 }.
+site.install.onlinuxfromjournal2082 = { $slot-1 }di { $slot-2 }:{ $slot-3 } mulai dari journal 2.0.82, instalasi dari { $slot-4 } memeriksa versi baru sekali sehari dan menginstalnya di latar belakang (instalasi baru mengaktifkannya, instalasi yang sudah ada menanyakannya sekali di jurnal Anda), dan tidak pernah memulai ulang jurnal Anda: versi baru dimulai saat jurnal Anda dimulai lagi. untuk memperbarui sekarang juga, jalankan { $slot-5 }; untuk menonaktifkan pemeriksaan harian, jalankan { $slot-6 }. jika Anda menginstal dari repositori paket, tingkatkan versi dengan { $slot-7 }, { $slot-8 }, atau { $slot-9 }, lalu jalankan { $slot-10 }. { $slot-11 }panduan upgrade jurnal{ $slot-12 }.
 
 site.install.onopensuse = di openSUSE:
 
-site.install.openyourjournalthenopen = buka jurnal Anda, lalu buka { $slot-1 }agen{ $slot-2 }. di Mac atau di { $slot-3 }, pilih { $slot-4 }buka jurnal Anda{ $slot-5 } di aplikasi jurnal. di { $slot-6 }, { $slot-7 } langsung membuka jurnal Anda.
+site.install.openyourjournalthenopen = buka jurnal Anda, lalu buka { $slot-1 }agen{ $slot-2 }. di Mac atau di { $slot-3 }, pilih { $slot-4 }buka jurnal Anda{ $slot-5 } di aplikasi jurnal. di { $slot-6 }, { $slot-7 } langsung membuka halaman itu.
 
 site.install.partofthesolstoneapp = bagian dari aplikasi { $slot-1 } di Mac dan { $slot-2 }, untuk komputer dengan tmux di dalamnya dan jurnal yang sudah disiapkan.
 
 site.install.preferaptdnforzypper = lebih suka apt, dnf, atau zypper?
 
-site.install.setupyourjournalonamac = siapkan jurnal Anda di Mac, { $slot-1 }, atau komputer { $slot-2 } milik Anda, lalu tambahkan aplikasi { $slot-3 }.
+site.install.setupyourjournalonamac = siapkan jurnal Anda di komputer Mac, { $slot-1 }, atau { $slot-2 } milik Anda, lalu tambahkan aplikasi { $slot-3 }.
 
 site.install.solstoneonyourphoneortablet = { $slot-1 } di ponsel atau tablet Anda →
 
@@ -1404,13 +1404,13 @@ site.install.step5 = langkah 5
 
 site.install.step6 = langkah 6
 
-site.install.systempackagesputtheprogramsinusr = paket sistem menempatkan program di { $slot-1 } dan menyerahkan layanan akun Anda kepada Anda. setelah menginstal, siapkan jurnal Anda dan mulai aplikasi desktop dari akun Anda sendiri:
+site.install.systempackagesputtheprogramsinusr = paket sistem menempatkan program di { $slot-1 } dan membiarkan Anda mengatur sendiri layanan di akun Anda. setelah menginstal, siapkan jurnal Anda dan mulai aplikasi desktop dari akun Anda sendiri:
 
-site.install.theinstallerverifiesreleaseswith = penginstal memeriksa rilis dengan { $slot-1 } dan mengunduh salinan bertanda tangan yang dipatok ke versi tertentu jika Anda belum memilikinya. jurnal Anda juga membutuhkan runtime { $slot-2 } sistem Anda: { $slot-3 }, { $slot-4 }, atau { $slot-5 }. jika belum ada, penginstal memberi tahu cara menambahkannya.
+site.install.theinstallerverifiesreleaseswith = penginstal memeriksa rilis dengan { $slot-1 } dan mengunduh salinan yang dipatok ke versi tertentu jika Anda belum memilikinya. jurnal Anda juga membutuhkan runtime { $slot-2 } sistem Anda: { $slot-3 }, { $slot-4 }, atau { $slot-5 }. jika belum ada, penginstal memberi tahu cara menambahkannya.
 
 site.install.thejournalrunsonwindows1022h2 = jurnal berjalan di { $slot-1 } 10 (22H2) atau 11 di x86_64 (Intel atau AMD, ditunjukkan sebagai x64 di pengaturan { $slot-2 }), atau di { $slot-3 } 11 di arm64 (ditunjukkan sebagai berbasis ARM di pengaturan { $slot-4 }). tidak perlu akses administrator untuk menginstal.
 
-site.install.thenopensolstonefromyour = lalu buka { $slot-1 } dari menu aplikasi Anda. dengan jurnal Anda di komputer ini, tab { $slot-2 }jurnal{ $slot-3 } akan menemukannya dan satu ketukan akan menghubungkan. dengan jurnal di komputer lain, buka { $slot-4 }jaringan{ $slot-5 } di jurnal itu, pilih { $slot-6 }pasangkan perangkat{ $slot-7 } untuk membuat tautan pemasangan, dan tempelkan di tab itu, atau buka tautan dan pilih { $slot-8 }buka di aplikasi { $slot-9 }{ $slot-10 }. jika { $slot-11 } tidak terbuka dari menu aplikasi Anda, { $slot-12 }panduan aplikasi { $slot-13 }{ $slot-14 } mencantumkan paket yang dibutuhkan, dan juga membahas pemasangan dari terminal.
+site.install.thenopensolstonefromyour = lalu buka { $slot-1 } dari menu aplikasi Anda. dengan jurnal Anda di komputer ini, tab { $slot-2 }jurnal{ $slot-3 } akan menemukannya dan sekali tekan akan menghubungkan. dengan jurnal di komputer lain, buka { $slot-4 }jaringan{ $slot-5 } di jurnal itu, pilih { $slot-6 }pasangkan perangkat{ $slot-7 } untuk membuat tautan pemasangan, dan tempelkan di tab itu, atau buka tautan dan pilih { $slot-8 }buka di aplikasi { $slot-9 }{ $slot-10 }. jika { $slot-11 } tidak terbuka dari menu aplikasi Anda, { $slot-12 }panduan aplikasi { $slot-13 }{ $slot-14 } mencantumkan paket yang dibutuhkan, dan juga membahas pemasangan dari terminal.
 
 site.install.thesolstoneappforlinux = aplikasi { $slot-1 } untuk { $slot-2 }
 
@@ -1442,7 +1442,7 @@ site.join.newheading = belum punya jurnal?
 
 site.join.open = buka di solstone
 
-site.join.privacy = bagian dari tautan ini yang menyebut ruang tersebut tetap berada di browser Anda, sehingga sol pbc tidak pernah melihat ruang mana yang mengundang Anda.
+site.join.privacy = bagian dari tautan ini yang menyebut ruang tersebut tetap berada di browser Anda, sehingga sol pbc tidak pernah melihat ke ruang mana Anda diundang.
 
 site.join.title = undangan kenangan bersama · solstone
 
@@ -1518,9 +1518,9 @@ site.pagedownload.windows = { $slot-1 }
 
 site.pagedownload.x8664orarm64 = x86_64 atau arm64
 
-site.pagedownloadandroid.andonceitisinstalledoffthe = dan setelah terinstal, langsung dari ponsel itu sendiri. langkah ini memerlukan debugging USB diaktifkan di Opsi pengembang, dan shell Unix:
+site.pagedownloadandroid.andonceitisinstalledoffthe = dan setelah terinstal, langsung dari ponsel itu sendiri. langkah ini mengharuskan debugging USB diaktifkan di Opsi pengembang, dan shell Unix:
 
-site.pagedownloadandroid.androidasks = { $slot-1 } menanyakan
+site.pagedownloadandroid.androidasks = yang ditanyakan { $slot-1 }
 
 site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } menanyakan masing-masing hal ini secara terpisah:
 
@@ -1540,7 +1540,7 @@ site.pagedownloadandroid.fetchthechecksumwepublishbesidethe = ambil checksum yan
 
 site.pagedownloadandroid.ifyouhavetheandroidbuildtools = jika Anda memiliki alat build { $slot-1 }, baca langsung dari filenya sebelum menginstalnya:
 
-site.pagedownloadandroid.ifyourphonehasgoogleplayservices = jika ponsel Anda memiliki layanan { $slot-1 }, Play Protect memeriksa file saat instalasi, dan { $slot-2 }untuk versi yang belum pernah dilihat Play Protect, sistem berhenti dan bertanya{ $slot-3 }. setiap rilis kami adalah file yang belum pernah dilihatnya, jadi perkirakan layar ini setiap kali Anda menginstal versi yang lebih baru:
+site.pagedownloadandroid.ifyourphonehasgoogleplayservices = jika ponsel Anda memiliki layanan { $slot-1 }, Play Protect memeriksa file saat instalasi, dan { $slot-2 }untuk versi yang belum pernah dilihat Play Protect, sistem berhenti dan bertanya{ $slot-3 }. setiap rilis kami adalah file yang belum pernah dilihatnya, jadi bersiaplah melihat layar ini setiap kali Anda menginstal versi yang lebih baru:
 
 site.pagedownloadandroid.nothingwhenyouopenittheapp = tidak ada, saat Anda membukanya. aplikasi dimulai dengan semua sumber nonaktif, dan setiap sumber meminta izinnya sendiri saat Anda mengaktifkannya. layar audio menanyakan mikrofon, bukan kamera atau lokasi.
 
@@ -1554,9 +1554,9 @@ site.pagedownloadandroid.playprotect = Play Protect
 
 site.pagedownloadandroid.soalargefileyouimportcan = agar file besar yang Anda impor dapat terus dikirim ke jurnal Anda saat Anda berada di aplikasi lain, dengan notifikasi yang menampilkan progresnya dan memungkinkan Anda membatalkannya. Android 14 dan yang lebih baru menggunakannya.
 
-site.pagedownloadandroid.soaplacecansitalongsidewhat = agar tempat dapat disertakan di samping apa yang diterima aplikasi, di jurnal Anda. aplikasi hanya meminta lokasi perkiraan, tidak pernah lokasi akurat.
+site.pagedownloadandroid.soaplacecansitalongsidewhat = agar tempat dapat disertakan di samping apa yang diterima aplikasi, di jurnal Anda. aplikasi hanya meminta lokasi perkiraan, tidak pernah meminta lokasi akurat.
 
-site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } tersedia di { $slot-2 }{ $slot-3 }{ $slot-4 }. ini adalah jalur lainnya: aplikasi yang sama, ditandatangani oleh kami, di server kami sendiri, untuk ponsel tanpa { $slot-5 } atau siapa pun yang lebih memilih tidak menggunakannya. aplikasi ini tidak berasal dari toko aplikasi, sehingga { $slot-6 } memperlakukannya sebagai aplikasi dari sumber yang tidak dikenal, dan meminta Anda mengizinkannya pada langkah-langkah di bawah. jika Anda lebih suka memeriksa filenya sendiri sebelum menjalankannya, itu memerlukan komputer dan penjelasannya ada lebih jauh di bawah halaman ini.
+site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } tersedia di { $slot-2 }{ $slot-3 }{ $slot-4 }. ini adalah jalur lainnya: aplikasi yang sama, ditandatangani oleh kami, di server kami sendiri, untuk ponsel tanpa { $slot-5 } atau siapa pun yang lebih memilih tidak menggunakannya. aplikasi ini tidak berasal dari toko aplikasi, sehingga { $slot-6 } memperlakukannya sebagai aplikasi dari sumber yang tidak dikenal, dan meminta Anda mengizinkannya pada langkah-langkah di bawah. jika Anda lebih suka memeriksa filenya sendiri sebelum menjalankannya, itu memerlukan komputer dan penjelasannya ada lebih jauh di bagian bawah halaman ini.
 
 site.pagedownloadandroid.sotheappcanremindyouafter = agar aplikasi dapat mengingatkan Anda, setelah Anda memulai ulang ponsel, bahwa audio, kamera, atau lokasi sedang menunggu karena Anda membiarkannya aktif. membuka aplikasi akan memulainya lagi.
 
@@ -1566,7 +1566,7 @@ site.pagedownloadandroid.sotheongoingnoticestayswhereyou = agar pemberitahuan be
 
 site.pagedownloadandroid.soyoucanseetheongoingnotice = agar Anda dapat melihat pemberitahuan berkelanjutan saat audio, kamera, lokasi, atau layar aktif, mengetahui saat salah satunya berhenti, dan melihat notifikasi dari jurnal Anda jika Anda mengaktifkannya. jika Anda menolaknya, sumber tetap berjalan; Anda kehilangan pemberitahuannya, dan Anda dapat mengaktifkannya nanti di Setelan. { $slot-1 } 12 dan yang lebih lama tidak menanyakan hal ini, dan mengizinkannya sejak instalasi.
 
-site.pagedownloadandroid.thatlistisreadoutofthe = daftar tersebut dibaca langsung dari file yang akan Anda unduh, bukan dari kode sumber kami. { $slot-1 } menggabungkan izin dari pustaka tempat aplikasi dibangun, dan dua izin terakhir di atas masuk dengan cara itu. baca sendiri, jika Anda memiliki alat build { $slot-2 }:
+site.pagedownloadandroid.thatlistisreadoutofthe = daftar tersebut dibaca langsung dari file yang akan Anda unduh, bukan dari kode sumber kami. { $slot-1 } menggabungkan izin dari pustaka yang menjadi landasan aplikasi, dan dua izin terakhir di atas masuk dengan cara itu. baca sendiri, jika Anda memiliki alat build { $slot-2 }:
 
 site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = perintah itu mencetak beberapa hash per penanda tangan. yang dibandingkan adalah baris yang berbunyi { $slot-1 }, bukan baris SHA-1 atau MD5 di bawahnya: itu nilai yang berbeda dan tidak akan cocok.
 
@@ -1580,7 +1580,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = yang diberikan {
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = kata-kata yang dikutip di bawah ini adalah milik { $slot-1 } sendiri, diambil dari Samsung Galaxy yang menjalankan { $slot-2 } 16. produsen ponsel mengubah kata-kata ini, sehingga di perangkat Anda mungkin tertulis sedikit berbeda. dua hal yang Anda izinkan sama di setiap { $slot-3 } sejak 8.0.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = tidak ada kode analitik atau pelacakan di aplikasi ini. kode sumbernya ditautkan di bawah, dan build menolak dependensi analitik serta pelaporan berhenti mendadak yang disebutkannya. apa yang diterima aplikasi dikirim ke jurnal yang Anda pasangkan dengannya, di komputer yang Anda simpan. mengakses jurnal itu dari luar jaringan Anda sendiri melalui jaringan pribadi, dan jika itu adalah relai yang dioperasikan { $slot-1 } alih-alih jaringan yang Anda operasikan sendiri, relai itu meneruskan byte terenkripsi yang tidak dapat dibacanya. jurnal Anda selalu pribadi, hanya milik Anda.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = tidak ada kode analitik atau pelacakan di aplikasi ini. kode sumbernya ditautkan di bawah, dan build menolak dependensi analitik serta pelaporan berhenti mendadak yang disebutkannya. apa yang diterima aplikasi dikirim ke jurnal yang Anda pasangkan dengannya, di komputer milik Anda. akses ke jurnal itu dari luar jaringan Anda sendiri berlangsung melalui jaringan pribadi, dan jika itu adalah relai yang dioperasikan { $slot-1 } alih-alih jaringan yang Anda operasikan sendiri, relai itu meneruskan byte terenkripsi yang tidak dapat dibacanya. jurnal Anda selalu pribadi, hanya milik Anda.
 
 site.pagedownloadandroid.thescreensourceisntonthat = sumber layar tidak ada dalam daftar itu. { $slot-1 } menanyakannya secara terpisah saat Anda mengaktifkannya. setelah ponsel Anda dimulai ulang, sumber ini tetap nonaktif sampai Anda mengaktifkannya lagi.
 
@@ -1588,7 +1588,7 @@ site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = aplikasi { $sl
 
 site.pagedownloadandroid.thesigningcertificate = sertifikat penandatanganan
 
-site.pagedownloadandroid.thetwobuttonsarescanappand = kedua tombolnya adalah { $slot-1 }Pindai aplikasi{ $slot-2 } dan { $slot-3 }Jangan instal aplikasi{ $slot-4 }. memilih memindai akan mengirim file aplikasi ke Google. itu adalah file yang sama yang diunduh semua orang di halaman ini. jika pemindaian tidak menemukan apa pun, tulisannya berbunyi { $slot-5 }Aplikasi ini tampak aman{ $slot-6 }, dan { $slot-7 }Instal{ $slot-8 } menyelesaikan instalasi. layar ini berarti Play Protect belum mengenali kami, bukan temuan tentang filenya: pemeriksaan yang memastikan file ini dari kami adalah tanda tangannya, lebih jauh di bawah halaman ini, dan Anda dapat menjalankannya sendiri.
+site.pagedownloadandroid.thetwobuttonsarescanappand = kedua tombolnya adalah { $slot-1 }Pindai aplikasi{ $slot-2 } dan { $slot-3 }Jangan instal aplikasi{ $slot-4 }. memilih memindai akan mengirim file aplikasi ke Google. itu adalah file yang sama yang diunduh semua orang di halaman ini. jika pemindaian tidak menemukan apa pun, tulisannya berbunyi { $slot-5 }Aplikasi ini tampak aman{ $slot-6 }, dan { $slot-7 }Instal{ $slot-8 } menyelesaikan instalasi. layar ini berarti Play Protect belum mengenali kami, bukan temuan tentang filenya: pemeriksaan yang memastikan file ini dari kami adalah tanda tangannya, lebih jauh di bagian bawah halaman ini, dan Anda dapat menjalankannya sendiri.
 
 site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }ini memerlukan komputer{ $slot-2 }. unduh file di sana, periksa, lalu salin ke ponsel dan instal dari pengelola file Anda. { $slot-3 }dan ini layak dilakukan sebelum instalasi pertama, bukan sesudahnya{ $slot-4 }: sejak saat itu, { $slot-5 } hanya akan menerima pembaruan yang ditandatangani oleh kunci yang sama dengan salinan yang sudah Anda miliki. itu adalah perlindungan nyata dan itulah alasan untuk memeriksa yang pertama dengan cermat, karena salinan itulah yang menjadi tolok ukur setiap salinan berikutnya.
 
@@ -1628,7 +1628,7 @@ site.pagedownloadjournal.thejournalisunavailablewhiletheapp = jurnal tidak terse
 
 site.pagedownloadjournal.thisisthejournalappwhereyour = ini adalah { $slot-1 }aplikasi jurnal{ $slot-2 }, tempat jurnal Anda berada. ini aplikasi terpisah dari aplikasi { $slot-3 }: buka aplikasi ini, dan saat dijalankan pertama kali ia memberi tempat bagi jurnal Anda dan menandainya sebagai milik Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-4 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? Anda memerlukan keduanya, dan { $slot-5 }kedua aplikasi Mac tersedia dalam satu unduhan{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di { $slot-1 }Applications{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap menyimpan jurnal Anda beserta lokasi yang dipilihnya. jurnal Anda berada di luar aplikasi.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di { $slot-1 }Applications{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap menyimpan jurnal Anda beserta lokasi yang sudah dipilih untuknya. jurnal Anda berada di luar aplikasi.
 
 site.pagedownloadjournalwindows.afteritinstalls = setelah terinstal
 
@@ -1658,7 +1658,7 @@ site.pagedownloadjournalwindows.thejournalforwindowssolstone = jurnal untuk { $s
 
 site.pagedownloadjournalwindows.whatsnew = yang baru
 
-site.pagedownloadjournalwindows.windows1022h2or11onan = { $slot-1 } 10 (22H2) atau 11 di PC x64 (Intel atau AMD), atau { $slot-2 } 11 di PC arm64. Pengaturan › Sistem › Tentang menampilkan yang Anda miliki, di bawah jenis sistem (berbasis x64 atau berbasis ARM).
+site.pagedownloadjournalwindows.windows1022h2or11onan = { $slot-1 } 10 (22H2) atau 11 di PC x64 (Intel atau AMD), atau { $slot-2 } 11 di PC arm64. Pengaturan › Sistem › Tentang menampilkan mana yang Anda miliki, di bawah jenis sistem (berbasis x64 atau berbasis ARM).
 
 site.pagedownloadjournalwindows.yourjournalonawindowspcyou = jurnal Anda, di PC { $slot-1 } milik Anda. aplikasi { $slot-2 } menerima apa yang Anda bagikan, dan semuanya masuk ke jurnal Anda.
 
@@ -1720,7 +1720,7 @@ site.pagedownloadmacos.downloadthesolstoneappformac = unduh aplikasi { $slot-1 }
 
 site.pagedownloadmacos.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di Mac Apple silicon Anda, dan semuanya masuk ke jurnal Anda. unduh aplikasi { $slot-2 } untuk Mac.
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di Mac Anda, dan semuanya masuk ke jurnal Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-2 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? { $slot-3 }dapatkan kedua aplikasi Mac dalam satu unduhan{ $slot-4 }, sehingga apa yang diterima aplikasi { $slot-5 } punya tempat tujuan.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di Mac Anda, dan semuanya masuk ke jurnal Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-2 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? { $slot-3 }dapatkan kedua aplikasi Mac dalam satu unduhan{ $slot-4 }, sehingga apa yang diterima aplikasi { $slot-5 } memiliki tempat tujuan.
 
 site.pageinstall.addthedesktopapp = tambahkan aplikasi desktop
 
@@ -1728,7 +1728,7 @@ site.pageinstall.addyourjournaltoyouragentwith = tambahkan jurnal Anda ke agen A
 
 site.pageinstall.afterconnectingchooseopenyourjournalin = setelah terhubung, pilih { $slot-1 }buka jurnal Anda{ $slot-2 } di aplikasi { $slot-3 }.
 
-site.pageinstall.afterupdatingreopenyourjournalandcheck = setelah memperbarui, buka lagi jurnal Anda dan periksa versinya di detail statusnya.
+site.pageinstall.afterupdatingreopenyourjournalandcheck = setelah pembaruan, buka lagi jurnal Anda dan periksa versinya di detail statusnya.
 
 site.pageinstall.amodeldownloadsandrunsonyour = model diunduh dan berjalan di komputer Anda, yang memerlukan memori grafis yang cukup untuknya. jika komputer Anda tidak dapat menjalankannya, penyiapan akan memberi tahu dan Anda memilih cara lain.
 
@@ -1738,23 +1738,23 @@ site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 atau yang lebih baru. 
 
 site.pageinstall.anyagentthatspeaksmcpcanconnect = agen mana pun yang mendukung MCP dapat terhubung ke jurnal Anda dari komputer yang sama. melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri di sana. agen tidak dapat menambahkan, mengubah, atau menghapus apa pun lainnya.
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = agen mana pun yang mendukung { $slot1 } dapat terhubung ke jurnal Anda dari komputer yang sama. melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu Anda terima. agen tidak dapat mengubah atau menghapus apa pun lainnya.
+site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = agen mana pun yang mendukung { $slot1 } dapat terhubung ke jurnal Anda dari komputer yang sama. melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu persetujuan Anda. agen tidak dapat mengubah atau menghapus apa pun lainnya.
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = bawa kunci penyedia Anda sendiri ({ $slot-1 }, Gemini, atau GPT), atau gunakan endpoint yang kompatibel dengan { $slot-2 } yang Anda jalankan. penyedia Anda melihat apa yang dikirim jurnal Anda untuk pemikiran, berdasarkan ketentuannya sendiri, dan Anda membayarnya langsung. { $slot-3 } tidak pernah berada di jalurnya.
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }pastikan ini dari kami.{ $slot-2 } kedua aplikasi Mac ditandatangani oleh { $slot-3 } dan dinotarisasi oleh Apple. catatan rilis bertanda tangan jurnal tersedia di { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }pastikan ini dari kami.{ $slot-2 } kedua aplikasi Mac ditandatangani oleh { $slot-3 } dan dinotarisasi oleh Apple. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
-site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }pastikan ini dari kami.{ $slot-2 } { $slot-3 } mencantumkan { $slot-4 } sebagai pengembang. mendapatkannya dari kami? { $slot-5 }periksa sendiri unduhannya{ $slot-6 }.
+site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }pastikan ini dari kami.{ $slot-2 } { $slot-3 } mencantumkan { $slot-4 } sebagai pengembang. mendapatkannya langsung dari kami? { $slot-5 }periksa sendiri unduhannya{ $slot-6 }.
 
 site.pageinstall.checkitsourstheappstore = { $slot-1 }pastikan ini dari kami.{ $slot-2 } { $slot-3 } mencantumkan { $slot-4 } sebagai pengembang.
 
-site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal jurnal dan aplikasi { $slot-3 } untuk { $slot-4 } keduanya ditandatangani oleh { $slot-5 }, dan { $slot-6 } menampilkan { $slot-7 } sebagai penerbit. catatan rilis bertanda tangan jurnal tersedia di { $slot-8 }trust.{ $slot-9 }{ $slot-10 }.
+site.pageinstall.checkitsoursthejournalinstaller = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal jurnal dan aplikasi { $slot-3 } untuk { $slot-4 } keduanya ditandatangani oleh { $slot-5 }, dan { $slot-6 } menampilkan { $slot-7 } sebagai penerbit. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-8 }trust.{ $slot-9 }{ $slot-10 }.
 
 site.pageinstall.chooseconnectanagentthenonthis = pilih { $slot-1 }hubungkan agen{ $slot-2 }, lalu { $slot-3 }di komputer ini{ $slot-4 }, lalu { $slot-5 }buat kode pemasangan{ $slot-6 }. kode tersebut berlaku sekali dan kedaluwarsa setelah 10 menit.
 
 site.pageinstall.chooseconnectanagentthenonthis.v2 = pilih { $slot1 }hubungkan agen{ $slot2 }, pilih agen Anda (dan { $slot3 }di perangkat yang menjalankan jurnal Anda{ $slot4 } jika diminta memilih rute), lalu salin atau buat kode pemasangan. kode tersebut berlaku sekali dan kedaluwarsa setelah 10 menit.
 
-site.pageinstall.chooseitsfolderchooseitspermanentmark = pilih foldernya, pilih tanda permanennya, dan tinjau tempat pemikiran berlangsung. Anda dapat mengubah pilihan pemikiran atau meninggalkannya untuk nanti.
+site.pageinstall.chooseitsfolderchooseitspermanentmark = pilih foldernya, pilih tanda permanennya, dan tinjau tempat pemikiran berlangsung. Anda dapat mengubah pilihan pemikiran atau menundanya sampai nanti.
 
 site.pageinstall.choosethecomputeryourjournalwilllive = pilih komputer tempat jurnal Anda akan berada.
 
@@ -1766,7 +1766,7 @@ site.pageinstall.choosewhatyoushare = pilih apa yang Anda bagikan
 
 site.pageinstall.chooseyourplatform = pilih platform Anda
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill agen pemrograman:{ $slot2 } di Mac, { $slot3 }, dan { $slot4 }, penyiapan menginstal skill { $slot5 } di { $slot6 }, { $slot7 }, { $slot8 }, dan { $slot9 } di mana pun folder agen ada. saat dimulai, jurnal menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, sambil membiarkannya tetap hilang jika Anda mencopot atau mengeluarkannya. skill ini memandu agen Anda untuk terhubung melalui { $slot10 } dengan persetujuan Anda di tampilan agen. di { $slot11 } dan { $slot12 } (atau di terminal admin aplikasi jurnal di Mac), jalankan { $slot13 } untuk memeriksa apakah { $slot14 } lokal siap dan mencetak perintah penyiapan lokal, atau { $slot15 } untuk memeriksa skill yang terinstal.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill agen pemrograman:{ $slot2 } di Mac, { $slot3 }, dan { $slot4 }, penyiapan menginstal skill { $slot5 } di { $slot6 }, { $slot7 }, { $slot8 }, dan { $slot9 } di mana pun folder agen ada. saat dimulai, jurnal menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, dan tidak menginstalnya lagi jika Anda sudah mencopot atau menghapusnya. skill ini memandu agen Anda untuk terhubung melalui { $slot10 } dengan persetujuan Anda di tampilan agen. di { $slot11 } dan { $slot12 } (atau di terminal admin aplikasi jurnal di Mac), jalankan { $slot13 } untuk memeriksa apakah { $slot14 } lokal siap dan mencetak perintah penyiapan lokal, atau { $slot15 } untuk memeriksa skill yang terinstal.
 
 site.pageinstall.confidentialprocessing = pemrosesan rahasia
 
@@ -1786,13 +1786,13 @@ site.pageinstall.day1 = hari ke-1
 
 site.pageinstall.day1andtomorrowmorning = hari ke-1, dan besok pagi
 
-site.pageinstall.dontseeyourplatformtellus = tidak melihat platform Anda? { $slot-1 }beri tahu kami apa yang ingin didukung.{ $slot-2 }
+site.pageinstall.dontseeyourplatformtellus = tidak melihat platform Anda? { $slot-1 }beri tahu kami apa yang Anda ingin kami dukung.{ $slot-2 }
 
 site.pageinstall.downloadandrunthejournalinstallerthen = unduh dan jalankan penginstal jurnal. lalu buka { $slot-1 }journal{ $slot-2 } dari menu Start. ikuti langkah-langkah di jendelanya untuk memilih tanda jurnal Anda dan tempat pemikiran berlangsung. Anda dapat menyiapkan pemikiran nanti.
 
 site.pageinstall.downloadontheappstore = Unduh di { $slot-1 }
 
-site.pageinstall.forjustonereplaceallwithjournal = untuk salah satu saja, ganti { $slot-1 } dengan { $slot-2 } atau { $slot-3 }. penginstal memverifikasi unduhan dan menempatkan aplikasi di { $slot-4 }. pembaruan tetap berada di dalam setiap aplikasi.
+site.pageinstall.forjustonereplaceallwithjournal = untuk salah satu saja, ganti { $slot-1 } dengan { $slot-2 } atau { $slot-3 }. penginstal memverifikasi unduhan dan menempatkan aplikasi di { $slot-4 }. pembaruan dilakukan dari dalam masing-masing aplikasi.
 
 site.pageinstall.fromyourterminal = dari terminal Anda
 
@@ -1810,13 +1810,13 @@ site.pageinstall.getthewindowsapp = dapatkan aplikasi { $slot-1 }
 
 site.pageinstall.getthewindowsappbelowopenits = dapatkan aplikasi { $slot-1 } di bawah, buka penginstalnya, lalu ikuti langkah-langkah di aplikasi { $slot-2 }.
 
-site.pageinstall.howareyoustarting = bagaimana Anda memulai?
+site.pageinstall.howareyoustarting = bagaimana Anda mulai?
 
 site.pageinstall.howsolstonemeworks = cara kerja { $slot-1 }
 
 site.pageinstall.install = instal
 
-site.pageinstall.installandopenthesolstoneappin = instal dan buka aplikasi { $slot-1 }. di Pengaturan, pilih { $slot-2 }jurnal{ $slot-3 } untuk menghubungkan. untuk jurnal di Mac Anda, konfirmasi jurnal yang ditemukannya. ikuti pertanyaan yang muncul untuk memilih apa yang Anda bagikan.
+site.pageinstall.installandopenthesolstoneappin = instal dan buka aplikasi { $slot-1 }. di Pengaturan, pilih { $slot-2 }jurnal{ $slot-3 } untuk menghubungkan. untuk jurnal di Mac Anda, konfirmasi jurnal yang ditemukannya. ikuti petunjuk yang muncul untuk memilih apa yang Anda bagikan.
 
 site.pageinstall.installbothapps = instal kedua aplikasi
 
@@ -1840,9 +1840,9 @@ site.pageinstall.journalonanothercomputer = jurnal di komputer lain?
 
 site.pageinstall.localthedefault = lokal, default
 
-site.pageinstall.makeyourjournalyours = jadikan jurnal Anda milik Anda
+site.pageinstall.makeyourjournalyours = jadikan jurnal ini milik Anda
 
-site.pageinstall.microphonesystemaudioandscreenstartoff = mikrofon, audio sistem, dan layar dimulai nonaktif pada instalasi baru. aktifkan masing-masing yang ingin Anda bagikan dengan jurnal Anda, periksa apakah berfungsi, atau pilih { $slot-1 }tidak sekarang{ $slot-2 }. Anda dapat menyelesaikan dengan ketiganya nonaktif.
+site.pageinstall.microphonesystemaudioandscreenstartoff = mikrofon, audio sistem, dan layar awalnya nonaktif pada instalasi baru. aktifkan masing-masing yang ingin Anda bagikan dengan jurnal Anda, periksa apakah berfungsi, atau pilih { $slot-1 }jangan sekarang{ $slot-2 }. Anda dapat menyelesaikan penyiapan dengan ketiganya nonaktif.
 
 site.pageinstall.moreaboutsolstoneme = selengkapnya tentang { $slot-1 }
 
@@ -1856,9 +1856,9 @@ site.pageinstall.oncethesolstoneappconnectsopenyour = setelah aplikasi { $slot-1
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = satu urutan penyiapan memandu Anda melewati keduanya.
 
-site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }di { $slot-2 }{ $slot-3 }, menyiapkan jurnal Anda menambahkan skill { $slot-4 } hanya di tempat { $slot-5 }, { $slot-6 }, atau { $slot-7 } sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-8 } untuk menambahkannya di sana juga. { $slot-9 } menampilkannya. dengan skill ini, agen di proyek mana pun dapat mencari jurnal Anda, mencari orang, atau membaca transkrip.
+site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }di { $slot-2 }{ $slot-3 }, menyiapkan jurnal Anda menambahkan skill { $slot-4 } hanya ke { $slot-5 }, { $slot-6 }, atau { $slot-7 } yang sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-8 } untuk menambahkannya di sana juga. { $slot-9 } menampilkannya. dengan skill ini, agen di proyek mana pun dapat mencari jurnal Anda, mencari orang, atau membaca transkrip.
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }di Mac:{ $slot-2 } buka aplikasi jurnal dan pilih { $slot-3 }pembaruan{ $slot-4 } di bilah sampingnya. aplikasi { $slot-5 } memiliki panel pembaruannya sendiri di Pengaturan. { $slot-6 }petunjuk pembaruan jurnal manual{ $slot-7 }.
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }di Mac:{ $slot-2 } buka aplikasi jurnal dan pilih { $slot-3 }pembaruan{ $slot-4 } di bilah sampingnya. aplikasi { $slot-5 } memiliki panel pembaruannya sendiri di Pengaturan. { $slot-6 }petunjuk memperbarui jurnal secara manual{ $slot-7 }.
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }di { $slot-2 }:{ $slot-3 } buka { $slot-4 }journal{ $slot-5 } dari menu Start dan kelola pembaruan di sana.
 
@@ -1886,7 +1886,7 @@ site.pageinstall.prefertoinstallwithacodingagent = lebih suka menginstal dengan 
 
 site.pageinstall.runthiscommandinyourterminalit = jalankan perintah ini di terminal Anda. perintah ini menginstal jurnal Anda dan memulainya.
 
-site.pageinstall.setupofferslocalthinkingfirstwhenyour = penyiapan menawarkan pemikiran lokal terlebih dahulu saat komputer Anda dapat menjalankannya, beserta ukuran unduhannya. simpan, ubah, atau putuskan nanti. jurnal Anda tetap berada di komputer Anda apa pun pilihan Anda; apa yang dikirim oleh setiap pilihan, dan kepada siapa, ada di bawah.
+site.pageinstall.setupofferslocalthinkingfirstwhenyour = penyiapan menawarkan pemikiran lokal terlebih dahulu saat komputer Anda dapat menjalankannya, beserta ukuran unduhannya. pertahankan, ubah, atau putuskan nanti. jurnal Anda tetap berada di komputer Anda apa pun pilihan Anda; apa yang dikirim oleh setiap pilihan, dan kepada siapa, ada di bawah.
 
 site.pageinstall.setupyourjournal = siapkan jurnal Anda
 
@@ -1896,7 +1896,7 @@ site.pageinstall.thefullreferenceforconnectinganagent = referensi lengkap untuk 
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = penginstal membuka penyiapan di browser Anda. jika tidak dapat, gunakan tautan yang dicetak. di komputer tanpa desktop, penginstal juga mencetak cara membuka penyiapan dari komputer lain.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = mikrofon dan lokasi Anda, masing-masing saat Anda mengaktifkan sumber yang membutuhkannya; kamera, untuk memindai kode pemasangan jurnal Anda; jaringan lokal Anda, untuk terhubung ke jurnal Anda; dan notifikasi, jika Anda mengaktifkannya. aplikasi meminta lokasi akurat Anda; Anda dapat memilih lokasi perkiraan saat diminta, atau nanti di Pengaturan. layar Anda masuk ke jurnal Anda hanya saat Anda menyiarkannya: Anda memulainya dari aplikasi, { $slot-1 } menampilkan lembar sistem siaran layarnya sendiri, dan Anda menghentikannya di sana atau dari bilah merah di bagian atas layar Anda.
+site.pageinstall.themicrophoneandyourlocationeachwhen = mikrofon dan lokasi Anda, masing-masing saat Anda mengaktifkan sumber yang membutuhkannya; kamera, untuk memindai kode pemasangan jurnal Anda; jaringan lokal Anda, untuk terhubung ke jurnal Anda; dan notifikasi, jika Anda mengaktifkannya. aplikasi meminta lokasi akurat Anda; Anda dapat memilih lokasi perkiraan saat diminta, atau nanti di Pengaturan. layar Anda masuk ke jurnal Anda hanya saat Anda menyiarkannya: Anda memulainya dari aplikasi, { $slot-1 } menampilkan lembar siaran layar miliknya sendiri, dan Anda menghentikannya di sana atau dari bilah merah di bagian atas layar Anda.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = mikrofon dan lokasi Anda, masing-masing saat Anda mengaktifkan sumber yang membutuhkannya; kamera, untuk memindai kode pemasangan jurnal Anda atau saat Anda mengaktifkannya sebagai sumber; dan notifikasi saat pertama kali Anda mulai berbagi.
 
@@ -1908,7 +1908,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima ap
 
 site.pageinstall.thewindowsappisbuiltforx64 = aplikasi { $slot-1 } dibuat untuk PC x64; { $slot-2 } 11 di arm64 menjalankan aplikasi x64 melalui emulasi bawaannya, tetapi aplikasi ini belum diuji di arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = berpikir di luar perangkat Anda pada perangkat keras rahasia yang dioperasikan { $slot-1 }, seharga US$96 per tahun atau US$9,99 per bulan. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan. { $slot-2 }cara kerjanya{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = jalankan pemikiran di luar perangkat Anda, pada perangkat keras rahasia yang dioperasikan { $slot-1 }, seharga US$96 per tahun atau US$9,99 per bulan. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan. { $slot-2 }cara kerjanya{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -1918,7 +1918,7 @@ site.pageinstall.turnitoninyourjournals = aktifkan di aplikasi agen jurnal Anda.
 
 site.pageinstall.turnonsolstonemeanaddressfor = aktifkan { $slot-1 }, alamat untuk jurnal Anda yang dioperasikan { $slot-2 }, seharga US$5 per tahun. atau gunakan domain Anda sendiri: Anda tidak pernah harus membayar kami.
 
-site.pageinstall.turnonyourmicrophoneandscreenone = aktifkan mikrofon dan layar Anda satu per satu, atau pilih "tidak sekarang". apa yang Anda bagikan masuk ke jurnal Anda.
+site.pageinstall.turnonyourmicrophoneandscreenone = aktifkan mikrofon dan layar Anda satu per satu, atau pilih "jangan sekarang". apa yang Anda bagikan masuk ke jurnal Anda.
 
 site.pageinstall.updatethejournalonthecomputerthat = perbarui jurnal di komputer yang menjalankannya. aplikasi { $slot-1 } dan jurnal Anda diperbarui secara terpisah, sehingga nomor versinya dapat berbeda.
 
@@ -1926,15 +1926,15 @@ site.pageinstall.updatingyourjournal = memperbarui jurnal Anda
 
 site.pageinstall.whatyourdevicewillask = apa yang akan diminta perangkat Anda
 
-site.pageinstall.whatyousharegoesintoyourjournal = apa yang Anda bagikan masuk ke jurnal Anda sambil berjalan. buka untuk membaca hari Anda. saat jurnal Anda memproses apa yang masuk, transkrip terisi, dan dengan model yang ditetapkan di langkah 3, begitu juga orang-orang di dalamnya dan rapat Anda.
+site.pageinstall.whatyousharegoesintoyourjournal = apa yang Anda bagikan masuk ke jurnal Anda seiring Anda beraktivitas. buka untuk membaca hari Anda. saat jurnal Anda memproses apa yang masuk, transkrip terisi, dan dengan model yang ditetapkan di langkah 3, begitu juga orang-orang di dalamnya dan rapat Anda.
 
 site.pageinstall.whatyousharewiththesolstoneapp = apa yang Anda bagikan dengan aplikasi { $slot-1 } masuk ke jurnal Anda, di komputer milik Anda. Anda dapat memulai dari salah satunya: siapkan jurnal Anda, atau tambahkan aplikasi { $slot-2 } lalu hubungkan keduanya nanti.
 
-site.pageinstall.whenyoucontinuefromthejournalwindow = saat Anda melanjutkan dari jendela jurnal, tautan pemasangannya sudah terisi. jika Anda menginstal aplikasinya nanti, aplikasi akan menemukan jurnal Anda di komputer ini dan satu ketukan akan menghubungkan. dengan jurnal di komputer lain, buka { $slot-1 }pasangkan perangkat{ $slot-2 } di sana dan gunakan tautan pemasangannya di aplikasi { $slot-3 }, lalu bandingkan tandanya.
+site.pageinstall.whenyoucontinuefromthejournalwindow = saat Anda melanjutkan dari jendela jurnal, tautan pemasangannya sudah terisi. jika Anda menginstal aplikasinya nanti, aplikasi akan menemukan jurnal Anda di komputer ini dan sekali tekan akan menghubungkan. dengan jurnal di komputer lain, buka { $slot-1 }pasangkan perangkat{ $slot-2 } di sana dan gunakan tautan pemasangannya di aplikasi { $slot-3 }, lalu bandingkan tandanya.
 
 site.pageinstall.wheredoesthethinkinghappen = di mana pemikiran berlangsung?
 
-site.pageinstall.whileoursigningreputationbuildswindowsmay = saat reputasi tanda tangan kami dibangun, { $slot-1 } mungkin memperingatkan bahwa sistem tidak dapat memverifikasi aplikasi { $slot-2 } karena tidak umum diunduh. penerbit yang ditampilkannya adalah { $slot-3 }. setelah itu, Anda memilih apa yang Anda bagikan di dalam aplikasi { $slot-4 }.
+site.pageinstall.whileoursigningreputationbuildswindowsmay = selama reputasi tanda tangan kami masih terbentuk, { $slot-1 } mungkin memperingatkan bahwa sistem tidak dapat memverifikasi aplikasi { $slot-2 } karena tidak umum diunduh. penerbit yang ditampilkannya adalah { $slot-3 }. setelah itu, Anda memilih apa yang Anda bagikan di dalam aplikasi { $slot-4 }.
 
 site.pageinstall.withaudioonthevoicesofpeople = dengan audio aktif, suara orang-orang di sekitar Anda juga dapat masuk ke jurnal Anda, jadi beri tahu mereka terlebih dahulu. { $slot-1 }{ $slot-2 } dan undang-undang perekaman{ $slot-3 }
 
@@ -1952,7 +1952,7 @@ site.pageinstall.yourownmodel = model Anda sendiri
 
 site.pageintegrate.addacustomconnectorinclaudes = tambahkan konektor kustom di pengaturan { $slot-1 }, dengan alamat { $slot-2 } atau domain Anda sendiri
 
-site.pageintegrate.addacustomconnectorinclaudes.v2 = dengan { $slot-1 }, buka daftar { $slot-2 } terverifikasi di { $slot-3 }direktori konektor { $slot-4 }{ $slot-5 }, atau tambahkan alamat { $slot-6 } dari { $slot-1 } atau domain Anda sendiri sebagai konektor kustom di pengaturan { $slot-4 }
+site.pageintegrate.addacustomconnectorinclaudes.v2 = dengan { $slot-1 }, buka entri { $slot-2 } terverifikasi di { $slot-3 }direktori konektor { $slot-4 }{ $slot-5 }, atau tambahkan alamat { $slot-6 } dari { $slot-1 } atau domain Anda sendiri sebagai konektor kustom di pengaturan { $slot-4 }
 
 site.pageintegrate.addanhttpserverattheaddress = tambahkan server HTTP di alamat
 
@@ -2004,7 +2004,7 @@ site.pageintegrate.codex = { $slot-1 }
 
 site.pageintegrate.connectanagent = hubungkan agen
 
-site.pageintegrate.connectanagenttoyoursolstonejournal = hubungkan agen ke jurnal { $slot-1 } Anda melalui MCP, atau buat integrasi di atasnya: alat yang ditawarkannya, apa yang Anda sebagai pemilik kendalikan, dan di mana kodenya berada.
+site.pageintegrate.connectanagenttoyoursolstonejournal = hubungkan agen ke jurnal { $slot-1 } Anda melalui MCP, atau buat integrasi di atasnya: alat yang ditawarkannya, apa yang Anda kendalikan sebagai pemilik, dan di mana kodenya berada.
 
 site.pageintegrate.connectitfromthere = hubungkan dari sana
 
@@ -2012,7 +2012,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 } (ke
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = buat kunci, lalu pilih apa yang dapat diaksesnya. kunci baru dimulai dengan hanya catatannya sendiri sampai Anda mengatur izinnya.
+site.pageintegrate.createakeythengrantitwhat = buat kunci, lalu pilih apa yang dapat diaksesnya. kunci baru awalnya hanya mencakup catatannya sendiri sampai Anda mengatur izinnya.
 
 site.pageintegrate.default = default
 
@@ -2020,19 +2020,19 @@ site.pageintegrate.discovery = penemuan
 
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
-site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = setiap segmen transkrip juga membawa { $slot-1 }: asal-usulnya, dalam kata-kata yang digunakan jurnal Anda, seperti "your mac · audio". dua segmen pada waktu yang sama dengan sumber berbeda adalah rekaman terpisah. jika dua sumber seharusnya tertulis serupa, jurnal menambahkan nama perangkat atau angka. tautan sumber juga membawanya.
+site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = setiap segmen transkrip juga membawa { $slot-1 }: asal-usulnya, dalam kata-kata yang digunakan jurnal Anda, seperti "your mac · audio". dua segmen pada waktu yang sama dengan sumber berbeda adalah rekaman terpisah. jika dua sumber akan terbaca sama, jurnal menambahkan nama perangkat atau angka. tautan sumber juga membawanya.
 
-site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }masa awal.{ $slot-2 } menemukan sesuatu yang tidak cocok dengan perilaku jurnal Anda? { $slot-3 }beri tahu kami{ $slot-4 }.
+site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }masih tahap awal.{ $slot-2 } menemukan sesuatu yang tidak cocok dengan perilaku jurnal Anda? { $slot-3 }beri tahu kami{ $slot-4 }.
 
 site.pageintegrate.entities = entitas
 
-site.pageintegrate.everycallischeckedagainwhenit = setiap panggilan diperiksa lagi saat tiba, sehingga mempersempit izin akses langsung berlaku
+site.pageintegrate.everycallischeckedagainwhenit = setiap panggilan diperiksa lagi saat tiba, sehingga penyempitan izin akses langsung berlaku
 
 site.pageintegrate.everyconnectiongetsitsowngrantyou = setiap koneksi mendapatkan izin aksesnya sendiri. Anda memilihnya saat menyetujui agen, dan Anda dapat mengubahnya nanti di { $slot-1 }agen{ $slot-2 } atau dengan perintah { $slot-3 }.
 
 site.pageintegrate.facets = ringkasan
 
-site.pageintegrate.forexamplewithtranscriptsonlylimitedto = misalnya, dengan transkrip saja, dibatasi pada dua faset, agen ditawarkan { $slot-1 } seperti ini. nilai faset adalah ID jurnal untuk faset tersebut, bukan namanya:
+site.pageintegrate.forexamplewithtranscriptsonlylimitedto = misalnya, dengan transkrip saja, dibatasi pada dua faset, agen ditawari { $slot-1 } seperti ini. nilai faset adalah ID jurnal untuk faset tersebut, bukan namanya:
 
 site.pageintegrate.geminicli = { $slot-1 }
 
@@ -2042,7 +2042,7 @@ site.pageintegrate.howagrantshapeswhattheagent = cara izin akses membentuk apa y
 
 site.pageintegrate.howlongitlasts = berapa lama berlakunya
 
-site.pageintegrate.howmuchofyourjournal = seberapa banyak dari jurnal Anda
+site.pageintegrate.howmuchofyourjournal = seberapa banyak isi jurnal Anda
 
 site.pageintegrate.inputs = input
 
@@ -2052,7 +2052,7 @@ site.pageintegrate.integratewithsolstoneconnectanagentover = integrasi dengan { 
 
 site.pageintegrate.itsownnotes = catatannya sendiri
 
-site.pageintegrate.journaltextinwhatthetoolsreturn = teks jurnal dalam hasil alat menggunakan escape Markdown di mana pun teks itu memuat markup tautan, gambar, atau { $slot-1 }. teks { $slot-2 } dari hasil juga menulis pembatas tautan, gambar, dan { $slot-3 } sebagai escape { $slot-4 }. { $slot-5 } mengembalikan catatan agen Anda sendiri seperti saat ditulisnya.
+site.pageintegrate.journaltextinwhatthetoolsreturn = teks jurnal dalam hasil alat menggunakan escape Markdown di mana pun teks itu memuat markup tautan, gambar, atau { $slot-1 }. teks { $slot-2 } dari hasil juga menulis pembatas tautan, gambar, dan { $slot-3 } sebagai escape { $slot-4 }. { $slot-5 } mengembalikan catatan agen Anda sendiri seperti yang ditulisnya.
 
 site.pageintegrate.keysworkatthejournalsown = kunci berfungsi di komputer jurnal sendiri dan melalui { $slot-1 }. rute Wi-Fi atau VPN dan domain Anda sendiri hanya menerima agen yang sudah masuk. { $slot-2 } dan { $slot-3 } mengelolanya, dan { $slot-4 } / { $slot-5 } mengelola izin akses.
 
@@ -2060,7 +2060,7 @@ site.pageintegrate.limit = batas
 
 site.pageintegrate.limits = batas
 
-site.pageintegrate.listthefacetsthisconnectionmaysee = daftarkan faset yang boleh dilihat koneksi ini
+site.pageintegrate.listthefacetsthisconnectionmaysee = tampilkan daftar faset yang boleh dilihat koneksi ini
 
 site.pageintegrate.mcponwhicheverrouteyouturnon = { $slot-1 } di rute mana pun yang Anda aktifkan. di komputer jurnal sendiri: { $slot-2 }
 
@@ -2084,9 +2084,9 @@ site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1 yang di-host oleh jurna
 
 site.pageintegrate.off5yrtherelaypassesencrypted = nonaktif. US$5/tahun. relai meneruskan byte terenkripsi, dan jurnal menyimpan sertifikatnya.
 
-site.pageintegrate.offers = menawarkan
+site.pageintegrate.offers = yang ditawarkan
 
-site.pageintegrate.offneedsalinuxserveryourun = nonaktif. memerlukan server { $slot-1 } yang Anda jalankan dengan alamat IPv4 publik, login admin SSH dan port 443 terbuka, serta record A dan record CAA. jurnal menjaga koneksi ke server Anda dan sertifikatnya sendiri.
+site.pageintegrate.offneedsalinuxserveryourun = nonaktif. memerlukan server { $slot-1 } yang Anda jalankan dengan alamat IPv4 publik, login admin SSH dan port 443 terbuka, serta record A dan record CAA. jurnal menjaga koneksi ke server Anda dan menyimpan sertifikatnya sendiri.
 
 site.pageintegrate.offusesacertificatefromyourjournal = nonaktif. menggunakan sertifikat dari otoritas jurnal Anda sendiri, yang disediakan untuk diunduh di halaman agen.
 
@@ -2112,7 +2112,7 @@ site.pageintegrate.protocol = protokol
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = baca kembali catatan koneksi ini sendiri: versi terbaru dari setiap kunci, kecuali jika meminta versi sebelumnya juga. kosongkan kueri untuk menelusuri.
+site.pageintegrate.readbackthisconnectionsownnotes = baca kembali catatan koneksi ini sendiri: versi terbaru dari setiap kunci, kecuali jika versi sebelumnya juga diminta. kosongkan kueri untuk menelusuri.
 
 site.pageintegrate.readthedocumentoractivityrecordbehind = baca dokumen atau item aktivitas di balik referensi, atau hingga 12 sekaligus. item teks layar yang panjang mengembalikan referensi untuk bagian berikutnya. foto atau tangkapan layar yang diimpor dapat disertai salinan gambarnya yang lebih kecil.
 
@@ -2134,7 +2134,7 @@ site.pageintegrate.search = cari
 
 site.pageintegrate.searchfindscalendareventsandanythingelse = pencarian menemukan acara kalender, dan apa pun lainnya di jurnal Anda yang tidak termasuk faset mana pun, hanya untuk koneksi yang membaca seluruh jurnal Anda. saat koneksi hanya melihat sebagian faset, hasil pencariannya menyatakannya di { $slot-1 }.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = cari apa yang boleh dilihat koneksi ini: kalimat yang diucapkan dari rekaman Anda, beserta waktu dan pembicaranya jika diketahui, teks layar, ringkasan percakapan dan sesi kerja, aktivitas, pengalaman, dokumen yang diimpor, acara kalender, serta catatan tentang orang dan proyek. dengan kata kunci, kecocokan yang lebih dekat tampil lebih dulu, dan setiap rekaman, catatan, foto, dokumen, atau bagian teks layar hanya memberikan kecocokan terdekatnya. kosongkan kueri untuk melihat daftar isi satu hari.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = cari apa yang boleh dilihat koneksi ini: kalimat yang diucapkan dari rekaman Anda, beserta waktu dan pembicaranya jika diketahui, teks layar, ringkasan percakapan dan sesi kerja, aktivitas, pengalaman, dokumen yang diimpor, acara kalender, serta catatan tentang orang dan proyek. dengan kata kunci, kecocokan yang lebih dekat tampil lebih dulu, dan setiap rekaman, catatan, foto, dokumen, atau bagian teks layar hanya memberikan kecocokan terdekatnya. kosongkan kueri untuk melihat apa saja yang ada dalam satu hari.
 
 site.pageintegrate.sessions = sesi
 
@@ -2144,7 +2144,7 @@ site.pageintegrate.srcpermissionsrs = src/permissions.rs
 
 site.pageintegrate.srcregistryrstoolcodeinsrc = { $slot-1 }src/registry.rs{ $slot-2 } · kode alat di { $slot-3 }src/tools/{ $slot-4 }
 
-site.pageintegrate.theagentruns = agen berjalan
+site.pageintegrate.theagentruns = agen berjalan di
 
 site.pageintegrate.theagentstooldescriptionsandinput = deskripsi alat dan skema input agen berasal dari { $slot-1 }registri alat{ $slot-2 }. agen Anda melihat alat yang tersedia saat memanggil { $slot-3 }.
 
@@ -2166,7 +2166,7 @@ site.pageintegrate.tool = alat
 
 site.pageintegrate.tools = alat
 
-site.pageintegrate.transcripttimesusetherecordingdevices = waktu transkrip menggunakan jam perangkat perekam. saat offset UTC yang dilaporkannya berbeda dari jurnal Anda, { $slot-1 } memberikan offset dan, jika tersedia, nama zonanya. kolom yang kosong berarti offset cocok atau rekaman tidak memiliki informasi zona yang dapat digunakan. tautan sumber membawa informasi yang sama.
+site.pageintegrate.transcripttimesusetherecordingdevices = waktu transkrip menggunakan jam perangkat perekam. saat offset UTC yang dilaporkannya berbeda dari jurnal Anda, { $slot-1 } memberikan offset dan, jika tersedia, nama zonanya. kolom yang tidak disertakan berarti offset cocok atau rekaman tidak memiliki informasi zona yang dapat digunakan. tautan sumber membawa informasi yang sama.
 
 site.pageintegrate.typemcpchoosejournal = ketik { $slot-1 }, pilih journal
 
@@ -2186,11 +2186,11 @@ site.pageintegrate.writes = penulisan
 
 site.pageintegrate.wrongcodes = kode salah
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = agen Anda menemukan alat yang tersedia melalui { $slot-1 }; alat itu bergantung pada versi jurnal dan izin akses Anda. "needs" adalah jenis yang harus Anda izinkan sebelum suatu alat ditawarkan. hari ditulis { $slot-2 } atau { $slot-3 }. pencarian dan alat { $slot-4 } menggunakan { $slot-5 } sebesar 1–100; pencarian catatan agen menggunakan 1–20.
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = agen Anda menemukan alat yang tersedia melalui { $slot-1 }; alat itu bergantung pada versi jurnal dan izin akses Anda. "memerlukan" adalah jenis yang harus Anda izinkan sebelum suatu alat ditawarkan. hari ditulis { $slot-2 } atau { $slot-3 }. pencarian dan alat { $slot-4 } menggunakan { $slot-5 } sebesar 1–100; pencarian catatan agen menggunakan 1–20.
 
 site.pageintegrate.yourchoices = pilihan Anda
 
-site.pageintegrate.yourjournalrunsanmcpserverthis = jurnal Anda menjalankan server MCP. halaman ini membahas cara menghubungkan agen ke sana atau membangun sesuatu di atasnya: apa yang ditawarkannya, apa yang Anda sebagai pemilik kendalikan, dan di mana kodenya berada.
+site.pageintegrate.yourjournalrunsanmcpserverthis = jurnal Anda menjalankan server MCP. halaman ini membahas cara menghubungkan agen ke sana atau membangun sesuatu di atasnya: apa yang ditawarkannya, apa yang Anda kendalikan sebagai pemilik, dan di mana kodenya berada.
 
 site.pageintegrate.yourwholejournalwithtranscriptsandfacets = seluruh jurnal Anda, beserta transkrip dan ringkasan, atau kenangan bersama untuk apa yang dibagikan orang lain kepada Anda
 
@@ -2236,9 +2236,9 @@ site.releases.introandroid = ini adalah perubahan aplikasi { $slot-1 } sendiri: 
 
 site.releases.introbrowser = ini adalah perubahan ekstensi { $slot-1 } sendiri: kontrol situs, dukungan browser, dan cara halaman yang Anda izinkan masuk ke jurnal Anda. tersedia di { $slot-2 }{ $slot-3 }{ $slot-4 } dan { $slot-5 }{ $slot-6 }{ $slot-4 }, serta disertakan untuk { $slot-7 } di aplikasi { $slot-1 } pada Mac, { $slot-8 }, dan { $slot-9 }.
 
-site.releases.introgarmin = ini adalah perubahan aplikasi jam tangan { $slot-1 } sendiri: sesi suara, penyimpanan di jam tangan, dan memindahkan audio ke aplikasi { $slot-2 } di ponsel Anda. tersedia di { $slot-3 } untuk jam tangan { $slot-1 } yang didukung dengan mikrofon bawaan.
+site.releases.introgarmin = ini adalah perubahan aplikasi jam tangan { $slot-1 } sendiri: sesi suara, penyimpanan di jam tangan, dan pemindahan audio ke aplikasi { $slot-2 } di ponsel Anda. tersedia di { $slot-3 } untuk jam tangan { $slot-1 } yang didukung dan memiliki mikrofon bawaan.
 
-site.releases.introwear = perubahan aplikasi jam tangan. memerlukan aplikasi { $slot-2 } di ponsel { $slot-3 } Anda. dapatkan keduanya dari { $slot-5 } atau unduh keduanya { $slot-6 }langsung dari kami{ $slot-7 }. salinan Play dan salinan langsung tidak dapat terhubung. ponsel Anda memerlukan layanan { $slot-5 } untuk terhubung ke jam tangan. salinan langsung tidak memperbarui dirinya sendiri.
+site.releases.introwear = perubahan aplikasi jam tangan. memerlukan aplikasi { $slot-2 } di ponsel { $slot-3 } Anda. dapatkan keduanya dari { $slot-5 } atau unduh keduanya { $slot-6 }langsung dari kami{ $slot-7 }. salinan Play dan salinan langsung tidak dapat saling terhubung. ponsel Anda memerlukan layanan { $slot-5 } untuk terhubung ke jam tangan. salinan langsung tidak memperbarui dirinya sendiri.
 
 site.releases.iphoneappreleases = rilis aplikasi { $slot-1 }
 
@@ -2296,7 +2296,7 @@ site.releases.releasenotesforthesolstoneappon = catatan rilis untuk aplikasi { $
 
 site.releases.releasenotesforthesolstonebrowserextension = catatan rilis untuk ekstensi { $slot-1 }, dalam bahasa sederhana. kontrol situs, dukungan browser, dan cara halaman mencapai jurnal Anda.
 
-site.releases.releasenotesforthesolstonegarminwatchapp = catatan rilis untuk aplikasi { $slot-1 } untuk jam tangan { $slot-2 }, dalam bahasa sederhana. sesi suara, penyimpanan di jam tangan, dan memindahkan audio ke ponsel Anda.
+site.releases.releasenotesforthesolstonegarminwatchapp = catatan rilis untuk aplikasi { $slot-1 } untuk jam tangan { $slot-2 }, dalam bahasa sederhana. sesi suara, penyimpanan di jam tangan, dan pemindahan audio ke ponsel Anda.
 
 site.releases.releasenotesforthesolstonelinuxapp = catatan rilis untuk aplikasi { $slot-1 } { $slot-2 }, dalam bahasa sederhana. perubahan instalasi, layanan { $slot-3 }, integrasi desktop, dan sinkronisasi.
 
@@ -2324,7 +2324,7 @@ site.releases.seewindowsappreleasesongithub = lihat rilis aplikasi { $slot-1 } d
 
 site.releases.storemarks = Apple dan logo Apple adalah merek dagang Apple Inc., yang terdaftar di AS dan negara lain. { $slot-1 } adalah merek layanan Apple Inc. { $slot-2 } dan logo { $slot-3 } adalah merek dagang Google LLC.
 
-site.releases.thesearetheiphoneappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: pemasangan, tampilan jurnal, apa yang masih menunggu di ponsel Anda, dan { $slot-2 }. aplikasi tersedia di { $slot-3 }, tempat aplikasi ini tercantum sebagai { $slot-4 }. versi baru menjangkau penguji melalui { $slot-5 } terlebih dahulu, sehingga catatan terbaru di sini dapat lebih maju daripada yang ada di { $slot-6 }.
+site.releases.thesearetheiphoneappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: pemasangan, tampilan jurnal, apa yang masih menunggu di ponsel Anda, dan { $slot-2 }. aplikasi tersedia di { $slot-3 }, tempat aplikasi ini tercantum sebagai { $slot-4 }. versi baru menjangkau penguji melalui { $slot-5 } terlebih dahulu, sehingga catatan terbaru di sini dapat mendahului apa yang ada di { $slot-6 }.
 
 site.releases.thesearethejournalsownchanges = ini adalah perubahan jurnal sendiri di Mac: jurnal Anda, jendelanya, dan pembaruannya.
 
@@ -2362,7 +2362,7 @@ site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } adalah public benefit
 
 site.skill.solstoneinstallation = instalasi { $slot-1 }
 
-site.skill.theguidecoversplatformsprerequisitesinstallationse = panduan ini membahas platform, prasyarat, instalasi, penyiapan, verifikasi layanan, menginstal aplikasi { $slot-1 } di perangkat lain, dan serah terima ke manusia.
+site.skill.theguidecoversplatformsprerequisitesinstallationse = panduan ini membahas platform, prasyarat, instalasi, penyiapan, verifikasi layanan, instalasi aplikasi { $slot-1 } di perangkat lain, dan serah terima ke manusia.
 
 site.worker.aboutgb = sekitar { $size } GB
 
@@ -2372,7 +2372,7 @@ site.worker.aboutmb = sekitar { $size } MB
 
 site.worker.androiddigest = kami menerbitkannya di samping file, di { $slot-1 }{ $url }{ $slot-2 }.
 
-site.worker.androiddigestfallback = kami menerbitkannya di samping file, di { $slot-1 }{ $url }{ $slot-2 }. itu adalah salinan yang digunakan untuk pemeriksaan.
+site.worker.androiddigestfallback = kami menerbitkannya di samping file, di { $slot-1 }{ $url }{ $slot-2 }. itulah salinan yang menjadi acuan pemeriksaan.
 
 site.worker.androidversion = versi { $version } { $slot-1 } untuk { $slot-2 } 8.0 dan yang lebih baru
 
@@ -2382,7 +2382,7 @@ site.worker.downloadunavailableandroid = unduhan { $slot-1 } terbaru untuk semen
 
 site.worker.downloadunavailablejournalmacos = unduhan jurnal terbaru untuk sementara tidak tersedia. coba lagi sebentar lagi.
 
-site.worker.downloadunavailablejournalwindows = unduhan jurnal terbaru untuk { $slot-1 } untuk sementara tidak tersedia. coba lagi sebentar lagi.
+site.worker.downloadunavailablejournalwindows = unduhan jurnal terbaru untuk { $slot-1 } sementara ini tidak tersedia. coba lagi sebentar lagi.
 
 site.worker.downloadunavailablemacboth = unduhan Mac terbaru untuk sementara tidak tersedia. coba lagi sebentar lagi.
 
