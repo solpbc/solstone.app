@@ -1135,13 +1135,13 @@ account.services.opensourceselfhostable = ఓపెన్ సోర్స్, �
 
 account.services.operatedbysolpbc = { $slot-1 } నడుపుతుంది
 
-account.services.operatedbysolpbc48year = { $slot-1 } నడుపుతుంది, సంవత్సరానికి $48
+account.services.operatedbysolpbc48year = { $slot-1 } నడుపుతుంది, సంవత్సరానికి US$48
 
-account.services.or249monthtaxincludedper = లేదా నెలకు $2.49 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
+account.services.or249monthtaxincludedper = లేదా నెలకు US$2.49 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
 
-account.services.or499monthtaxincludedoperated = లేదా నెలకు $4.99 · పన్నుతో సహా · { $slot-1 } నడుపుతుంది
+account.services.or499monthtaxincludedoperated = లేదా నెలకు US$4.99 · పన్నుతో సహా · { $slot-1 } నడుపుతుంది
 
-account.services.or999monthtaxincludedper = లేదా నెలకు $9.99 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
+account.services.or999monthtaxincludedper = లేదా నెలకు US$9.99 · పన్నుతో సహా · ప్రతి జర్నల్‌కు, ప్రతి పరికరానికి కాదు
 
 account.services.oruseyourowndomain = లేదా మీ స్వంత డొమైన్‌ను వాడండి
 

@@ -3855,11 +3855,11 @@ site.pageindex.answered = အကြောင်းပြန်ပြီး
 
 site.pageindex.asked = မေးခဲ့သည်
 
-site.pageindex.confidentialprocessing96yr = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု { $slot-1 }$96/yr{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု { $slot-1 }US$96/နှစ်{ $slot-2 }
 
 site.pageindex.connectyouragent = သင့်အေးဂျင့်ကို ချိတ်ပါ →
 
-site.pageindex.encryptedbackup48yr = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ { $slot-1 }$48/yr{ $slot-2 }
+site.pageindex.encryptedbackup48yr = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ { $slot-1 }US$48/နှစ်{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = အခမဲ့ဖြစ်သည်။ သင့်ဂျာနယ်သည် သင့် mac၊ { $slot-1 } PC သို့မဟုတ် { $slot-2 } စနစ်ပေါ်တွင် မူလအတိုင်း တည်ရှိသည်။ သင့်စက်များက ထိုဂျာနယ်နှင့် တွဲချိတ်သည်။
 
@@ -3898,7 +3898,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } က သင့်အချ�
 
 site.pageindex.solpbcrunsafewservicesif = အသုံးပြုလိုလျှင် { $slot-1 } လည်ပတ်ပေးသည့် ဝန်ဆောင်မှု အနည်းငယ် ရှိသည်။ တစ်ခုစီကို ကိုယ်တိုင် လုပ်နိုင်မည့် အခမဲ့နည်း ရှိပြီး ထိုနည်းကို အပြည့်အဝ ပံ့ပိုးသည်။ မည်သည့် ဝန်ဆောင်မှုနှင့်မျှ ချည်နှောင်မထားဘဲ ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/နှစ်{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = သုံးနေပြီးသား အေးဂျင့်များသည် သင့်ဂျာနယ်ကို အခြေခံ၍ အလုပ်လုပ်နိုင်သည်။ မည်သည့်အေးဂျင့်များကို သုံးမည်ကို သင်ကိုယ်တိုင် ရွေးချယ်သည်။
 
@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က �
 
 site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } အက်ပ်ကို x64 PC များအတွက် ဖန်တီးထားသည်။ arm64 ပေါ်ရှိ { $slot-2 } 11 သည် မူလပါ အတုယူစနစ်ဖြင့် x64 အက်ပ်များကို လည်ပတ်နိုင်သော်လည်း ဤအက်ပ်ကို arm64 တွင် မစမ်းသပ်ရသေးပါ။
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်တွင် စက်ပြင်ပ စဉ်းစားမှု ပြုလုပ်ပါ။ တစ်နှစ် $96 သို့မဟုတ် တစ်လ $9.99 ဖြစ်သည်။ အကြောင်းအရာ မသိမ်းထားပါ · လူက မဖတ်စစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။ { $slot-2 }အလုပ်လုပ်ပုံ{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက် တွက်ချက်မှု ဟာ့ဒ်ဝဲပေါ်တွင် စက်ပြင်ပ စဉ်းစားမှု ပြုလုပ်ပါ။ တစ်နှစ် US$96 သို့မဟုတ် တစ်လ US$9.99 ဖြစ်သည်။ အကြောင်းအရာ မသိမ်းထားပါ · လူက မဖတ်စစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။ { $slot-2 }အလုပ်လုပ်ပုံ{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -4110,7 +4110,7 @@ site.pageinstall.tomorrowmorning = မနက်ဖြန် မနက်
 
 site.pageinstall.turnitoninyourjournals = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်တွင် ဖွင့်ပါ။ အေးဂျင့်သည် သင့်ဂျာနယ်ထဲမှ ကုဒ်ဖြင့် တွဲချိတ်ပြီး တွဲချိတ်ခဲ့သည့် လမ်းကြောင်းတွင်သာ အလုပ်လုပ်သည်။
 
-site.pageinstall.turnonsolstonemeanaddressfor = { $slot-2 } လည်ပတ်ပေးသော သင့်ဂျာနယ်အတွက် လိပ်စာဖြစ်သည့် { $slot-1 } ကို တစ်နှစ် $5 ဖြင့် ဖွင့်ပါ။ သို့မဟုတ် ကိုယ်ပိုင် ဒိုမိန်းကို သုံးနိုင်သည်။ ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
+site.pageinstall.turnonsolstonemeanaddressfor = { $slot-2 } လည်ပတ်ပေးသော သင့်ဂျာနယ်အတွက် လိပ်စာဖြစ်သည့် { $slot-1 } ကို တစ်နှစ် US$5 ဖြင့် ဖွင့်ပါ။ သို့မဟုတ် ကိုယ်ပိုင် ဒိုမိန်းကို သုံးနိုင်သည်။ ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
 
 site.pageinstall.turnonyourmicrophoneandscreenone = သင့်မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်တို့ကို တစ်ခုစီ ဖွင့်ပါ၊ သို့မဟုတ် "ယခု မလုပ်သေးပါ" ကို ရွေးပါ။ သင် မျှဝေသမျှသည် သင့်ဂျာနယ်ထဲသို့ ရောက်ရှိသည်။
 
@@ -4274,7 +4274,7 @@ site.pageintegrate.nothing = မည်သည့်အရာမျှ မလိ�
 
 site.pageintegrate.oauth21hostedbythejournal = ဂျာနယ်က လည်ပတ်ပေးသော OAuth 2.1 (PKCE S256) သို့မဟုတ် script အတွက် သင် ဖန်တီးထားသည့် ကီး
 
-site.pageintegrate.off5yrtherelaypassesencrypted = ပိတ်ထားသည်။ $5/yr။ ရီလေးက ကုဒ်ဝှက်ထားသည့် ဘိုက်များကို ဖြတ်သန်းပေးပြီး လက်မှတ်အထောက်အထားကို ဂျာနယ်က သိမ်းထားသည်။
+site.pageintegrate.off5yrtherelaypassesencrypted = ပိတ်ထားသည်။ US$5/နှစ်။ ရီလေးက ကုဒ်ဝှက်ထားသည့် ဘိုက်များကို ဖြတ်သန်းပေးပြီး လက်မှတ်အထောက်အထားကို ဂျာနယ်က သိမ်းထားသည်။
 
 site.pageintegrate.offers = ရနိုင်သည့်အရာများ
 

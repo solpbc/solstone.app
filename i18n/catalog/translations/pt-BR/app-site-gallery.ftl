@@ -2258,11 +2258,11 @@ site.pageindex.answered = respondido
 
 site.pageindex.asked = perguntado
 
-site.pageindex.confidentialprocessing96yr = processamento confidencial { $slot-1 }$96/ano{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = processamento confidencial { $slot-1 }US$ 96/ano{ $slot-2 }
 
 site.pageindex.connectyouragent = conectar o seu agente →
 
-site.pageindex.encryptedbackup48yr = backup criptografado { $slot-1 }$48/ano{ $slot-2 }
+site.pageindex.encryptedbackup48yr = backup criptografado { $slot-1 }US$ 48/ano{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = grátis. o seu diário vive nativamente no seu mac, no PC { $slot-1 } ou no sistema { $slot-2 }, e os seus dispositivos pareiam com ele.
 
@@ -2300,7 +2300,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } não pode vender nem licenc
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } opera alguns serviços, se você quiser. cada um tem um jeito grátis de fazer por conta própria, com suporte completo da nossa parte, não há lock-in, e você nunca precisa pagar a gente.
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/ano{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$ 5/ano{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = os agentes que você já usa podem trabalhar a partir do seu diário. você escolhe quais.
 

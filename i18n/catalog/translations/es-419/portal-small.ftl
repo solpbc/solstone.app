@@ -1150,13 +1150,13 @@ account.services.opensourceselfhostable = código abierto, que puedes alojar por
 
 account.services.operatedbysolpbc = operado por { $slot-1 }
 
-account.services.operatedbysolpbc48year = operado por { $slot-1 }, $48 al año
+account.services.operatedbysolpbc48year = operado por { $slot-1 }, US$48 al año
 
-account.services.or249monthtaxincludedper = o $2.49 al mes · impuestos incluidos · por diario, no por dispositivo
+account.services.or249monthtaxincludedper = o US$2.49 al mes · impuestos incluidos · por diario, no por dispositivo
 
-account.services.or499monthtaxincludedoperated = o $4.99 al mes · impuestos incluidos · operado por { $slot-1 }
+account.services.or499monthtaxincludedoperated = o US$4.99 al mes · impuestos incluidos · operado por { $slot-1 }
 
-account.services.or999monthtaxincludedper = o $9.99 al mes · impuestos incluidos · por diario, no por dispositivo
+account.services.or999monthtaxincludedper = o US$9.99 al mes · impuestos incluidos · por diario, no por dispositivo
 
 account.services.oruseyourowndomain = o usar tu propio dominio
 

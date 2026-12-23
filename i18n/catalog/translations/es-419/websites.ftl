@@ -3054,11 +3054,11 @@ site.pageindex.answered = respuesta
 
 site.pageindex.asked = pregunta
 
-site.pageindex.confidentialprocessing96yr = procesamiento confidencial { $slot-1 }$96/yr{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = procesamiento confidencial { $slot-1 }US$96/año{ $slot-2 }
 
 site.pageindex.connectyouragent = conectar tu agente →
 
-site.pageindex.encryptedbackup48yr = copia de seguridad cifrada { $slot-1 }$48/yr{ $slot-2 }
+site.pageindex.encryptedbackup48yr = copia de seguridad cifrada { $slot-1 }US$48/año{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = gratis. tu diario vive de forma nativa en tu mac, PC { $slot-1 } o sistema { $slot-2 }, y tus dispositivos se vinculan con él.
 
@@ -3097,7 +3097,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } no puede vender ni licencia
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } opera algunos servicios que puedes usar si quieres. cada uno tiene una forma gratuita de hacerlo por tu cuenta, que apoyamos por completo, no hay atadura, y nunca tienes que pagarnos.
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/año{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = los agentes que ya usas pueden trabajar a partir de tu diario. tú eliges cuáles.
 
@@ -3301,7 +3301,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = la app de { $slot-1 } recibe lo 
 
 site.pageinstall.thewindowsappisbuiltforx64 = la app de { $slot-1 } está hecha para PC x64; { $slot-2 } 11 en arm64 ejecuta apps x64 con su emulación integrada, pero la app todavía no se ha probado en arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = razona fuera de tu dispositivo, en hardware confidencial que opera { $slot-1 }, por $96 al año o $9.99 al mes. no se retiene ningún contenido · ninguna persona lo revisa · nada se usa para entrenar. { $slot-2 }cómo funciona{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = razona fuera de tu dispositivo, en hardware confidencial que opera { $slot-1 }, por US$96 al año o US$9.99 al mes. no se retiene ningún contenido · ninguna persona lo revisa · nada se usa para entrenar. { $slot-2 }cómo funciona{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -3309,7 +3309,7 @@ site.pageinstall.tomorrowmorning = mañana por la mañana
 
 site.pageinstall.turnitoninyourjournals = actívalo en la app de agentes de tu diario. un agente se vincula con un código de tu diario, y solo funciona en la ruta por la que se vinculó.
 
-site.pageinstall.turnonsolstonemeanaddressfor = activa { $slot-1 }, una dirección para tu diario que opera { $slot-2 }, por $5 al año. o usa tu propio dominio: nunca tienes que pagarnos.
+site.pageinstall.turnonsolstonemeanaddressfor = activa { $slot-1 }, una dirección para tu diario que opera { $slot-2 }, por US$5 al año. o usa tu propio dominio: nunca tienes que pagarnos.
 
 site.pageinstall.turnonyourmicrophoneandscreenone = activa tu micrófono y tu pantalla de uno en uno, o elige "ahora no". lo que compartes entra en tu diario.
 
@@ -3473,7 +3473,7 @@ site.pageintegrate.nothing = nada
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1 alojado por el diario (PKCE S256), o una clave que creas para un script
 
-site.pageintegrate.off5yrtherelaypassesencrypted = desactivado. $5/año. el servidor de retransmisión reenvía los bytes cifrados y el diario guarda el certificado.
+site.pageintegrate.off5yrtherelaypassesencrypted = desactivado. US$5/año. el servidor de retransmisión reenvía los bytes cifrados y el diario guarda el certificado.
 
 site.pageintegrate.offers = ofrece
 

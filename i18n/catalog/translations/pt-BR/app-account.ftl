@@ -1444,7 +1444,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nunca o seu
 
 account.services.noanalyticsandnotrackingsignin = sem estatísticas de uso e sem rastreamento. entre só para gerenciar o que você ativou. o solstone em si nunca pede para você entrar.
 
-account.services.noanalyticsnobehavioralprofilingandno = sem estatísticas de uso, sem perfil comportamental e sem terceiro no caminho além do serviço de push do seu celular e, no iphone, { $slot-1 }, em cuja rede o nosso salto roda. notificações nunca viram um jeito de vigiar você.
+account.services.noanalyticsnobehavioralprofilingandno = sem estatísticas de uso, sem perfilamento comportamental e sem terceiro no caminho além do serviço de push do seu celular e, no iphone, { $slot-1 }, em cuja rede o nosso salto roda. notificações nunca viram um jeito de vigiar você.
 
 account.services.nocontentisretainednohumanreviews = nenhum conteúdo é retido · nenhuma pessoa o revisa · nada é usado para treinar
 
@@ -1492,13 +1492,13 @@ account.services.opensourceselfhostable = open source, para hospedar por conta p
 
 account.services.operatedbysolpbc = operado por { $slot-1 }
 
-account.services.operatedbysolpbc48year = operado por { $slot-1 }, $48/ano
+account.services.operatedbysolpbc48year = operado por { $slot-1 }, US$ 48/ano
 
-account.services.or249monthtaxincludedper = ou $2,49 / mês · com impostos inclusos · por diário, não por dispositivo
+account.services.or249monthtaxincludedper = ou US$ 2,49 / mês · com impostos inclusos · por diário, não por dispositivo
 
-account.services.or499monthtaxincludedoperated = ou $4,99 / mês · com impostos inclusos · operado por { $slot-1 }
+account.services.or499monthtaxincludedoperated = ou US$ 4,99 / mês · com impostos inclusos · operado por { $slot-1 }
 
-account.services.or999monthtaxincludedper = ou $9,99 / mês · com impostos inclusos · por diário, não por dispositivo
+account.services.or999monthtaxincludedper = ou US$ 9,99 / mês · com impostos inclusos · por diário, não por dispositivo
 
 account.services.oruseyourowndomain = ou use o seu próprio domínio
 

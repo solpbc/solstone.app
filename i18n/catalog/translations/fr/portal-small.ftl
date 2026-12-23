@@ -1484,13 +1484,13 @@ account.services.opensourceselfhostable = open source et auto-hébergeable.
 
 account.services.operatedbysolpbc = exploité par { $slot-1 }
 
-account.services.operatedbysolpbc48year = exploité par { $slot-1 }, $48/an
+account.services.operatedbysolpbc48year = exploité par { $slot-1 }, US$48/an
 
-account.services.or249monthtaxincludedper = ou $2.49 par mois · taxes comprises · par journal, quel que soit le nombre d’appareils
+account.services.or249monthtaxincludedper = ou US$2.49 par mois · taxes comprises · par journal, quel que soit le nombre d’appareils
 
-account.services.or499monthtaxincludedoperated = ou $4.99 par mois · taxes comprises · exploité par { $slot-1 }
+account.services.or499monthtaxincludedoperated = ou US$4.99 par mois · taxes comprises · exploité par { $slot-1 }
 
-account.services.or999monthtaxincludedper = ou $9.99 par mois · taxes comprises · par journal, quel que soit le nombre d’appareils
+account.services.or999monthtaxincludedper = ou US$9.99 par mois · taxes comprises · par journal, quel que soit le nombre d’appareils
 
 account.services.oruseyourowndomain = ou utiliser ton propre domaine
 

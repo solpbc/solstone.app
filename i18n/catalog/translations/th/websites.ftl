@@ -3276,11 +3276,11 @@ site.pageindex.answered = ตอบแล้ว
 
 site.pageindex.asked = ถามแล้ว
 
-site.pageindex.confidentialprocessing96yr = confidential processing { $slot-1 }$96 ต่อปี{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = confidential processing { $slot-1 }US$96 ต่อปี{ $slot-2 }
 
 site.pageindex.connectyouragent = เชื่อมต่อเอเจนต์ของคุณ →
 
-site.pageindex.encryptedbackup48yr = ข้อมูลสำรองที่เข้ารหัส { $slot-1 }$48 ต่อปี{ $slot-2 }
+site.pageindex.encryptedbackup48yr = ข้อมูลสำรองที่เข้ารหัส { $slot-1 }US$48 ต่อปี{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = ใช้ฟรี journal ทำงานโดยตรงบน mac, PC { $slot-1 } หรือระบบ { $slot-2 } ของคุณ และจับคู่กับอุปกรณ์ของคุณได้
 
@@ -3319,7 +3319,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } ขายหรืออน
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } ให้บริการบางอย่างหากคุณต้องการ แต่ละบริการมีวิธีทำเองฟรีที่เรารองรับเต็มที่ คุณย้ายออกได้และไม่จำเป็นต้องจ่ายเงินให้เรา
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5 ต่อปี{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5 ต่อปี{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = เอเจนต์ที่คุณใช้ทำงานจาก journal ของคุณได้ คุณเป็นคนเลือกว่าให้เอเจนต์ไหนเข้าถึง
 
@@ -3523,7 +3523,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับ�
 
 site.pageinstall.thewindowsappisbuiltforx64 = แอป { $slot-1 } สร้างมาสำหรับ PC แบบ x64 แม้ { $slot-2 } 11 บน arm64 จะเรียกใช้แอป x64 ผ่านระบบจำลองในตัวได้ แต่ยังไม่ได้ทดสอบแอปนี้บน arm64
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = ให้การคิดทำงานนอกอุปกรณ์ บนฮาร์ดแวร์ที่ { $slot-1 } ให้บริการเพื่อประมวลผลแบบเป็นความลับ ราคา $96 ต่อปี หรือ $9.99 ต่อเดือน ไม่เก็บเนื้อหาไว้ · ไม่มีคนตรวจดู · ไม่ใช้ข้อมูลใดฝึกโมเดล ดู{ $slot-2 }วิธีทำงาน{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = ให้การคิดทำงานนอกอุปกรณ์ บนฮาร์ดแวร์ที่ { $slot-1 } ให้บริการเพื่อประมวลผลแบบเป็นความลับ ราคา US$96 ต่อปี หรือ US$9.99 ต่อเดือน ไม่เก็บเนื้อหาไว้ · ไม่มีคนตรวจดู · ไม่ใช้ข้อมูลใดฝึกโมเดล ดู{ $slot-2 }วิธีทำงาน{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -3531,7 +3531,7 @@ site.pageinstall.tomorrowmorning = พรุ่งนี้เช้า
 
 site.pageinstall.turnitoninyourjournals = เปิดใช้ในแอปเอเจนต์ของ journal เอเจนต์จับคู่ด้วยรหัสจาก journal ของคุณ และใช้ได้เฉพาะเส้นทางที่จับคู่
 
-site.pageinstall.turnonsolstonemeanaddressfor = เปิดใช้ { $slot-1 } ที่อยู่สำหรับ journal ที่ { $slot-2 } ให้บริการ ราคา $5 ต่อปี หรือใช้โดเมนของคุณเองได้ คุณไม่จำเป็นต้องจ่ายเงินให้เรา
+site.pageinstall.turnonsolstonemeanaddressfor = เปิดใช้ { $slot-1 } ที่อยู่สำหรับ journal ที่ { $slot-2 } ให้บริการ ราคา US$5 ต่อปี หรือใช้โดเมนของคุณเองได้ คุณไม่จำเป็นต้องจ่ายเงินให้เรา
 
 site.pageinstall.turnonyourmicrophoneandscreenone = เปิดไมโครโฟนและหน้าจอทีละอย่าง หรือเลือก "ไว้ทีหลัง" สิ่งที่คุณแชร์จะเข้าไปใน journal ของคุณ
 
@@ -3695,7 +3695,7 @@ site.pageintegrate.nothing = ไม่มี
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1 ที่ journal โฮสต์ (PKCE S256) หรือคีย์ที่คุณสร้างให้สคริปต์
 
-site.pageintegrate.off5yrtherelaypassesencrypted = ปิดไว้ ราคา $5 ต่อปี รีเลย์ส่งต่อไบต์ที่เข้ารหัส และ journal เก็บใบรับรอง
+site.pageintegrate.off5yrtherelaypassesencrypted = ปิดไว้ ราคา US$5 ต่อปี รีเลย์ส่งต่อไบต์ที่เข้ารหัส และ journal เก็บใบรับรอง
 
 site.pageintegrate.offers = มีให้
 

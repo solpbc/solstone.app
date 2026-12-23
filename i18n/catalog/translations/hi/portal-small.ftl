@@ -1479,13 +1479,13 @@ account.services.opensourceselfhostable = ओपन सोर्स, अपन�
 
 account.services.operatedbysolpbc = { $slot-1 } के संचालन में
 
-account.services.operatedbysolpbc48year = { $slot-1 } के संचालन में, $48 प्रति वर्ष
+account.services.operatedbysolpbc48year = { $slot-1 } के संचालन में, US$48 प्रति वर्ष
 
-account.services.or249monthtaxincludedper = या $2.49 प्रति माह · टैक्स शामिल · हर जर्नल के लिए, हर डिवाइस के लिए नहीं
+account.services.or249monthtaxincludedper = या US$2.49 प्रति माह · टैक्स शामिल · हर जर्नल के लिए, हर डिवाइस के लिए नहीं
 
-account.services.or499monthtaxincludedoperated = या $4.99 प्रति माह · टैक्स शामिल · { $slot-1 } के संचालन में
+account.services.or499monthtaxincludedoperated = या US$4.99 प्रति माह · टैक्स शामिल · { $slot-1 } के संचालन में
 
-account.services.or999monthtaxincludedper = या $9.99 प्रति माह · टैक्स शामिल · हर जर्नल के लिए, हर डिवाइस के लिए नहीं
+account.services.or999monthtaxincludedper = या US$9.99 प्रति माह · टैक्स शामिल · हर जर्नल के लिए, हर डिवाइस के लिए नहीं
 
 account.services.oruseyourowndomain = या अपना डोमेन इस्तेमाल करें
 

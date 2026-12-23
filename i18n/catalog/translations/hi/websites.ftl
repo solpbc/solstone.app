@@ -3855,11 +3855,11 @@ site.pageindex.answered = जवाब मिला
 
 site.pageindex.asked = पूछा गया
 
-site.pageindex.confidentialprocessing96yr = गोपनीय प्रोसेसिंग { $slot-1 }$96 प्रति वर्ष{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = गोपनीय प्रोसेसिंग { $slot-1 }US$96 प्रति वर्ष{ $slot-2 }
 
 site.pageindex.connectyouragent = अपना एजेंट कनेक्ट करें →
 
-site.pageindex.encryptedbackup48yr = एन्क्रिप्टेड बैकअप { $slot-1 }$48 प्रति वर्ष{ $slot-2 }
+site.pageindex.encryptedbackup48yr = एन्क्रिप्टेड बैकअप { $slot-1 }US$48 प्रति वर्ष{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = मुफ़्त। आपका जर्नल आपके Mac, { $slot-1 } PC या { $slot-2 } सिस्टम पर सीधे चलता है और आपके डिवाइस उससे जोड़ी बनाते हैं।
 
@@ -3898,7 +3898,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } आपका डेटा �
 
 site.pageindex.solpbcrunsafewservicesif = अगर आप चाहें तो { $slot-1 } कुछ सेवाएँ चलाता है। हर सेवा को खुद चलाने का मुफ़्त तरीका है जिसे हम पूरी तरह सपोर्ट करते हैं। आप किसी सेवा से बँधे नहीं हैं और हमें भुगतान करना कभी ज़रूरी नहीं।
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5 प्रति वर्ष{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5 प्रति वर्ष{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = आप जिन एजेंटों का इस्तेमाल पहले से करते हैं, वे आपके जर्नल से काम कर सकते हैं। आप चुनें कि कौन से।
 
@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = आप डेस्कटॉप 
 
 site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } ऐप x64 PC के लिए बना है। arm64 पर { $slot-2 } 11 अपने बिल्ट-इन एमुलेशन से x64 ऐप चलाता है, लेकिन arm64 पर इस ऐप की अभी जाँच नहीं हुई है।
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = अपने डिवाइस के बाहर { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर विश्लेषण, $96 प्रति वर्ष या $9.99 प्रति माह। कोई सामग्री रखी नहीं जाती · कोई इंसान उसकी समीक्षा नहीं करता · ट्रेनिंग में उसका इस्तेमाल नहीं होता। { $slot-2 }यह कैसे काम करता है{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = अपने डिवाइस के बाहर { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर विश्लेषण, US$96 प्रति वर्ष या US$9.99 प्रति माह। कोई सामग्री रखी नहीं जाती · कोई इंसान उसकी समीक्षा नहीं करता · ट्रेनिंग में उसका इस्तेमाल नहीं होता। { $slot-2 }यह कैसे काम करता है{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -4110,7 +4110,7 @@ site.pageinstall.tomorrowmorning = आने वाली सुबह
 
 site.pageinstall.turnitoninyourjournals = अपने जर्नल के एजेंट ऐप में इसे चालू करें। एजेंट जर्नल के कोड से जोड़ी बनाता है और सिर्फ़ उसी रास्ते पर काम करता है जिस पर जोड़ी बनी थी।
 
-site.pageinstall.turnonsolstonemeanaddressfor = { $slot-1 } चालू करें। { $slot-2 } के संचालन वाला आपके जर्नल का पता, $5 प्रति वर्ष। या अपना डोमेन इस्तेमाल करें: आपको हमें भुगतान करना कभी ज़रूरी नहीं।
+site.pageinstall.turnonsolstonemeanaddressfor = { $slot-1 } चालू करें। { $slot-2 } के संचालन वाला आपके जर्नल का पता, US$5 प्रति वर्ष। या अपना डोमेन इस्तेमाल करें: आपको हमें भुगतान करना कभी ज़रूरी नहीं।
 
 site.pageinstall.turnonyourmicrophoneandscreenone = माइक्रोफ़ोन और स्क्रीन एक-एक करके चालू करें, या "अभी नहीं" चुनें। आप जो साझा करें वह आपके जर्नल में जाता है।
 
@@ -4274,7 +4274,7 @@ site.pageintegrate.nothing = कुछ नहीं
 
 site.pageintegrate.oauth21hostedbythejournal = जर्नल पर होस्ट किया OAuth 2.1 (PKCE S256), या अपनी स्क्रिप्ट के लिए बनाई कुंजी
 
-site.pageintegrate.off5yrtherelaypassesencrypted = बंद। $5 प्रति वर्ष। रिले एन्क्रिप्ट किए बाइट आगे भेजती है और जर्नल सर्टिफ़िकेट रखता है।
+site.pageintegrate.off5yrtherelaypassesencrypted = बंद। US$5 प्रति वर्ष। रिले एन्क्रिप्ट किए बाइट आगे भेजती है और जर्नल सर्टिफ़िकेट रखता है।
 
 site.pageintegrate.offers = मिलता है
 

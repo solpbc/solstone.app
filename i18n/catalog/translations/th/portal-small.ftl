@@ -1474,13 +1474,13 @@ account.services.opensourceselfhostable = โอเพนซอร์ส โฮ�
 
 account.services.operatedbysolpbc = ดำเนินการโดย { $slot-1 }
 
-account.services.operatedbysolpbc48year = ดำเนินการโดย { $slot-1 } $48 ต่อปี
+account.services.operatedbysolpbc48year = ดำเนินการโดย { $slot-1 } US$48 ต่อปี
 
-account.services.or249monthtaxincludedper = หรือ $2.49 ต่อเดือน · รวมภาษีแล้ว · คิดต่อ journal ไม่ใช่ต่ออุปกรณ์
+account.services.or249monthtaxincludedper = หรือ US$2.49 ต่อเดือน · รวมภาษีแล้ว · คิดต่อ journal ไม่ใช่ต่ออุปกรณ์
 
-account.services.or499monthtaxincludedoperated = หรือ $4.99 ต่อเดือน · รวมภาษีแล้ว · ดำเนินการโดย { $slot-1 }
+account.services.or499monthtaxincludedoperated = หรือ US$4.99 ต่อเดือน · รวมภาษีแล้ว · ดำเนินการโดย { $slot-1 }
 
-account.services.or999monthtaxincludedper = หรือ $9.99 ต่อเดือน · รวมภาษีแล้ว · คิดต่อ journal ไม่ใช่ต่ออุปกรณ์
+account.services.or999monthtaxincludedper = หรือ US$9.99 ต่อเดือน · รวมภาษีแล้ว · คิดต่อ journal ไม่ใช่ต่ออุปกรณ์
 
 account.services.oruseyourowndomain = หรือใช้โดเมนของคุณเอง
 

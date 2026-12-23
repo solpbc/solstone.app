@@ -406,6 +406,16 @@ describe('subscription rules: reminders, notices and key information', () => {
       }
       expect(renderServicesSpp({ entitlement: null, menu: {}, onSale: true, csrf: 'c', startNowBox: true })).not.toContain('data-key-info');
     });
+
+    it('keeps the English key facts in bare dollars under a translated plan price', async () => {
+      const on = makeTestEnv({ ...RULES_ON, WITHDRAWAL_DOOR: 'on' });
+      const buyer = await seedAccount({ email: 'key-info-de@example.com', testEnv: on });
+      const session = await seedSession(buyer.accountId, { testEnv: on });
+      const page = await (await get('/private-network?lang=de', on, session.cookie)).text();
+      const annual = planPart(keyFactsBlock(page), 'annual');
+      expect(annual).toContain('<strong>US$20 / Jahr</strong>');
+      expect(annual).toContain("</strong> $20 every year, tax included. that's $1.67 a month.");
+    });
   });
 
   describe('the written confirmation under the rules', () => {

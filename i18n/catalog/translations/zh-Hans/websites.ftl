@@ -3855,11 +3855,11 @@ site.pageindex.answered = 已回答
 
 site.pageindex.asked = 已问
 
-site.pageindex.confidentialprocessing96yr = confidential processing { $slot-1 }$96/年{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = confidential processing { $slot-1 }US$96/年{ $slot-2 }
 
 site.pageindex.connectyouragent = 连接你的智能体 →
 
-site.pageindex.encryptedbackup48yr = 加密备份 { $slot-1 }$48/年{ $slot-2 }
+site.pageindex.encryptedbackup48yr = 加密备份 { $slot-1 }US$48/年{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = 免费。你的 journal 原生运行在你的 mac、{ $slot-1 } PC 或 { $slot-2 } 系统上，你的设备与它配对。
 
@@ -3898,7 +3898,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } 不能出售或许可你的
 
 site.pageindex.solpbcrunsafewservicesif = 你可以选用 { $slot-1 } 运营的服务。每项服务都有免费的自行运行方式，我们也全面支持。没有供应商锁定，你可以一直不付费给我们。
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/年{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/年{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = 你已经在用的智能体可以根据你的 journal 开展工作。由你决定哪些能连上。
 
@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } 应用收下你从�
 
 site.pageinstall.thewindowsappisbuiltforx64 = 这个 { $slot-1 } 应用是为 x64 PC 构建的；arm64 上的 { $slot-2 } 11 会通过内置模拟运行 x64 应用，但这个应用尚未在 arm64 上测试。
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 在你的设备之外、在 { $slot-1 } 运营的机密硬件上思考，每年 $96，或每月 $9.99。不保留内容 · 没有人审阅 · 不用于训练。{ $slot-2 }工作方式{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 在你的设备之外、在 { $slot-1 } 运营的机密硬件上思考，每年 US$96，或每月 US$9.99。不保留内容 · 没有人审阅 · 不用于训练。{ $slot-2 }工作方式{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -4110,7 +4110,7 @@ site.pageinstall.tomorrowmorning = 明天早上
 
 site.pageinstall.turnitoninyourjournals = 在你的 journal 的智能体应用中打开这项功能。智能体使用 journal 提供的配对码，只能通过配对时选用的连接途径访问。
 
-site.pageinstall.turnonsolstonemeanaddressfor = 打开 { $slot-1 }，一个给你的 journal 用的地址，由 { $slot-2 } 运营，每年 $5。或者用你自己的域名：你从不必付钱给我们。
+site.pageinstall.turnonsolstonemeanaddressfor = 打开 { $slot-1 }，一个给你的 journal 用的地址，由 { $slot-2 } 运营，每年 US$5。或者用你自己的域名：你从不必付钱给我们。
 
 site.pageinstall.turnonyourmicrophoneandscreenone = 把麦克风和屏幕逐一打开，或选择“现在不要”。你分享的内容会进入你的 journal。
 
@@ -4274,7 +4274,7 @@ site.pageintegrate.nothing = 无
 
 site.pageintegrate.oauth21hostedbythejournal = 由 journal 托管的 OAuth 2.1（PKCE S256），或你为脚本创建的密钥
 
-site.pageintegrate.off5yrtherelaypassesencrypted = 关。每年 $5。中继把加密的字节传过去，证书由 journal 持有。
+site.pageintegrate.off5yrtherelaypassesencrypted = 关。每年 US$5。中继把加密的字节传过去，证书由 journal 持有。
 
 site.pageintegrate.offers = 提供
 

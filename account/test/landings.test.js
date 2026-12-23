@@ -27,6 +27,13 @@ describe('service landing pages', () => {
     expect(body).toContain('keep an encrypted copy of your journal somewhere safe');
     expect(body).toContain('sign in to enable');
     expect(body).toContain('$48');
+    expect(body).not.toContain('US$');
+  });
+
+  it('says US dollars in a translated price', async () => {
+    const env = makeTestEnv();
+    expect(await (await get('/backup?lang=pt-BR', env)).text()).toContain('<div class="big">US$\u00a048 ');
+    expect(await (await get('/backup?lang=de', env)).text()).toContain('<div class="big">US$48 ');
   });
 
   it('renders the solstone.me landing page', async () => {

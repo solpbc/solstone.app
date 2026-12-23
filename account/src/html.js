@@ -16,6 +16,7 @@ import {
   requestMethod,
   requestUrl,
   scriptText,
+  SOURCE_LOCALE,
   t,
   termsText,
 } from '../../i18n/account.mjs';
@@ -981,12 +982,12 @@ ${brandlock()}
 <div class="group">
   ${splRetired
     ? row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.privatenetworkfreebuiltinrow'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')
-    : row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">$20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.keepanencryptedcopyyourjournalsomewhere'), '<span class="price">$48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), '<span class="price">$5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
+    : row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">' + usdSign() + '20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
+  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.keepanencryptedcopyyourjournalsomewhere'), '<span class="price">' + usdSign() + '48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
+  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), '<span class="price">' + usdSign() + '5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsreachyouwhentheressomething'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')}
   ${sppOnSale
-    ? row(SPP_SERVICE_PATH, IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.thinkoffyourdeviceonconfidentialhardware'), '<span class="price">$96<span class="per">' + htmlText('account.services.yr') + '</span></span>')
+    ? row(SPP_SERVICE_PATH, IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.thinkoffyourdeviceonconfidentialhardware'), '<span class="price">' + usdSign() + '96<span class="per">' + htmlText('account.services.yr') + '</span></span>')
     : row('/confidential-processing', IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.availableapprovedscoutsthinkoffyourdevice'), '<span class="tag free">' + htmlText('account.services.scouts') + '</span>')}
   ${row('/scout', IC_SCOUT_SVG, t('account.services.scout'), sppOnSale ? t('account.services.testerprogramconfidentialprocessingiscomplimentary') : t('account.services.testerprogramapprovedscoutscanenableconfidential'), '<span class="tag free">' + htmlText('account.services.program') + '</span>')}
 </div>
@@ -1084,7 +1085,7 @@ ${brandlock()}
 </div>
 <div class="card">
   <div class="pricecard">
-    <div><div class="big">$20 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or249monthtaxincludedper')}</div></div>
+    <div><div class="big">${usdSign()}20 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or249monthtaxincludedper')}</div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusonyour')}</p>
@@ -1108,7 +1109,7 @@ ${brandlock()}
 </div>
 <div class="card">
   <div class="pricecard">
-    <div><div class="big">$48 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or499monthtaxincludedoperated')}</div></div>
+    <div><div class="big">${usdSign()}48 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or499monthtaxincludedoperated')}</div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusbringyour')}</p>
@@ -1142,7 +1143,7 @@ export function renderConfidentialProcessingLanding({ onSale = false } = {}) {
   const offer = onSale
     ? `<div class="card">
   <div class="pricecard">
-    <div><div class="big">$96 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or999monthtaxincludedper')}</div><div class="alt">${esc(sppSize())}</div></div>
+    <div><div class="big">${usdSign()}96 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or999monthtaxincludedper')}</div><div class="alt">${esc(sppSize())}</div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${esc(sppNeverPay())}</p>
@@ -1247,7 +1248,7 @@ ${brandlock()}
 </div>
 <div class="card">
   <div class="pricecard">
-    <div><div class="big">$5 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.annualonlytaxincludedperjournalnot')}</div></div>
+    <div><div class="big">${usdSign()}5 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.annualonlytaxincludedperjournalnot')}</div></div>
     <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusyourjournal')}</p>
@@ -3920,10 +3921,18 @@ function billingCheckoutRow({ csrf, plan, title, buttonText, primary, action = '
 </div>`;
 }
 
-// "$20" or "$2.49": Stripe's unit amount in cents, as the renewal notices print it.
+// A translated page says its prices are US dollars, because a bare "$" reads as the local
+// currency in several languages. English keeps "$".
+function usdSign() {
+  const locale = accountLocale();
+  if (locale === SOURCE_LOCALE) return '$';
+  return locale === 'pt-BR' ? 'US$\u00a0' : 'US$';
+}
+
+// "$20" or "$2.49" (translated: "US$20"): Stripe's unit amount in cents.
 function formatPlanPrice(plan) {
   const cents = plan.unitAmount;
-  return cents % 100 === 0 ? `$${cents / 100}` : `$${(cents / 100).toFixed(2)}`;
+  return `${usdSign()}${cents % 100 === 0 ? cents / 100 : (cents / 100).toFixed(2)}`;
 }
 
 // A checkout plan's price line, "$20 / year" or "$2.49 / month", from its unit amount in cents.
@@ -3950,11 +3959,12 @@ function keyFactsList(lines) {
 // Every plan's facts, then the lines no plan changes.
 // "how to end it" names a button on the service page, so any other page says where that is.
 function keyFactsBody(rows, service, { onServicePage = true } = {}) {
-  const planValues = (r) => ({
+  // The key facts are English in every language, so their prices are too.
+  const planValues = (r) => english(() => ({
     service,
     price: formatPlanPrice(r),
     monthly_equivalent: formatPlanPrice({ unitAmount: Math.round(r.unitAmount / 12) }),
-  });
+  }));
   const interval = (r) => (r.plan === 'annual' ? 'year' : 'month');
   return rows.length === 1
     ? `<div data-key-info-plan="${escAttr(rows[0].plan)}">

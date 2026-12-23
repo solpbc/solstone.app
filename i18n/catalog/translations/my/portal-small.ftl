@@ -1474,13 +1474,13 @@ account.services.opensourceselfhostable = အရင်းကုဒ်ဖွင�
 
 account.services.operatedbysolpbc = { $slot-1 } လည်ပတ်ပေးသည်
 
-account.services.operatedbysolpbc48year = { $slot-1 } လည်ပတ်ပေးသည်၊ တစ်နှစ်လျှင် $48
+account.services.operatedbysolpbc48year = { $slot-1 } လည်ပတ်ပေးသည်၊ တစ်နှစ်လျှင် US$48
 
-account.services.or249monthtaxincludedper = သို့မဟုတ် တစ်လလျှင် $2.49 · အခွန်ပါပြီး · စက်အလိုက် မဟုတ်ဘဲ ဂျာနယ်အလိုက်
+account.services.or249monthtaxincludedper = သို့မဟုတ် တစ်လလျှင် US$2.49 · အခွန်ပါပြီး · စက်အလိုက် မဟုတ်ဘဲ ဂျာနယ်အလိုက်
 
-account.services.or499monthtaxincludedoperated = သို့မဟုတ် တစ်လလျှင် $4.99 · အခွန်ပါပြီး · { $slot-1 } လည်ပတ်ပေးသည်
+account.services.or499monthtaxincludedoperated = သို့မဟုတ် တစ်လလျှင် US$4.99 · အခွန်ပါပြီး · { $slot-1 } လည်ပတ်ပေးသည်
 
-account.services.or999monthtaxincludedper = သို့မဟုတ် တစ်လလျှင် $9.99 · အခွန်ပါပြီး · စက်အလိုက် မဟုတ်ဘဲ ဂျာနယ်အလိုက်
+account.services.or999monthtaxincludedper = သို့မဟုတ် တစ်လလျှင် US$9.99 · အခွန်ပါပြီး · စက်အလိုက် မဟုတ်ဘဲ ဂျာနယ်အလိုက်
 
 account.services.oruseyourowndomain = သို့မဟုတ် ကိုယ်ပိုင် ဒိုမိန်းကို သုံးပါ
 

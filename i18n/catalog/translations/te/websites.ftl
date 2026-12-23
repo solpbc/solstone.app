@@ -3855,11 +3855,11 @@ site.pageindex.answered = సమాధానం
 
 site.pageindex.asked = ప్రశ్న
 
-site.pageindex.confidentialprocessing96yr = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ { $slot-1 }$96/yr{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = కాన్ఫిడెన్షియల్ ప్రాసెసింగ్ { $slot-1 }US$96/సం{ $slot-2 }
 
 site.pageindex.connectyouragent = మీ ఏజెంట్‌ను కనెక్ట్ చేయండి →
 
-site.pageindex.encryptedbackup48yr = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ { $slot-1 }$48/yr{ $slot-2 }
+site.pageindex.encryptedbackup48yr = ఎన్‌క్రిప్ట్ చేసిన బ్యాకప్ { $slot-1 }US$48/సం{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = ఉచితం. మీ జర్నల్ మీ mac లో, { $slot-1 } PC లో, లేదా { $slot-2 } సిస్టమ్‌పై స్థానికంగా ఉంటుంది, మీ పరికరాలు దానితో పెయిరింగ్ అవుతాయి.
 
@@ -3898,7 +3898,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } మీ డేటాను �
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } కొన్ని సేవలను నడుపుతుంది, మీకు కావాలంటే. ప్రతిదానికి మీరే చేసుకునే ఉచిత మార్గం ఉంది, దానికి మేము పూర్తిగా సపోర్ట్ ఇస్తాం, లాక్-ఇన్ లేదు, మరియు మాకు ఎప్పుడూ చెల్లించనవసరం లేదు.
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/సం{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = మీరు ఇప్పటికే వాడే ఏజెంట్‌లు మీ జర్నల్ నుండి పని చేయగలవు. ఏ ఏజెంట్‌లను వాడాలో మీరే ఎంచుకుంటారు.
 
@@ -4102,7 +4102,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } యాప్ మీ 
 
 site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } యాప్ x64 PCల కోసం నిర్మించబడింది; arm64లో { $slot-2 } 11 x64 యాప్‌లను తన లోపలి ఎమ్యులేషన్ ద్వారా నడుపుతుంది, కానీ యాప్ arm64లో ఇంకా పరీక్షించబడలేదు.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = మీ పరికరం వెలుపల, { $slot-1 } నిర్వహించే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ఆలోచన జరుగుతుంది. ధర సంవత్సరానికి $96 లేదా నెలకు $9.99. ఏ కంటెంటూ ఉంచబడదు · ఏ మనిషీ సమీక్షించదు · శిక్షణకు ఏదీ వాడబడదు. { $slot-2 }అది ఎలా పనిచేస్తుంది{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = మీ పరికరం వెలుపల, { $slot-1 } నిర్వహించే కాన్ఫిడెన్షియల్ హార్డ్‌వేర్‌పై ఆలోచన జరుగుతుంది. ధర సంవత్సరానికి US$96 లేదా నెలకు US$9.99. ఏ కంటెంటూ ఉంచబడదు · ఏ మనిషీ సమీక్షించదు · శిక్షణకు ఏదీ వాడబడదు. { $slot-2 }అది ఎలా పనిచేస్తుంది{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -4110,7 +4110,7 @@ site.pageinstall.tomorrowmorning = రేపు ఉదయం
 
 site.pageinstall.turnitoninyourjournals = మీ జర్నల్ ఏజెంట్‌ల యాప్‌లో దాన్ని ఆన్ చేయండి. ఒక ఏజెంట్ మీ జర్నల్ నుండి వచ్చిన కోడ్‌తో పెయిరింగ్ అవుతుంది, మరియు అది పెయిరింగ్ అయిన రూట్‌పై మాత్రమే పని చేస్తుంది.
 
-site.pageinstall.turnonsolstonemeanaddressfor = { $slot-1 } ను ఆన్ చేయండి, { $slot-2 } నడిపే మీ జర్నల్ చిరునామా, సంవత్సరానికి $5. లేదా మీ సొంత డొమైన్ వాడండి: మాకు ఎప్పుడూ చెల్లించనవసరం లేదు.
+site.pageinstall.turnonsolstonemeanaddressfor = { $slot-1 } ను ఆన్ చేయండి, { $slot-2 } నడిపే మీ జర్నల్ చిరునామా, సంవత్సరానికి US$5. లేదా మీ సొంత డొమైన్ వాడండి: మాకు ఎప్పుడూ చెల్లించనవసరం లేదు.
 
 site.pageinstall.turnonyourmicrophoneandscreenone = మీ మైక్రోఫోన్‌ను మరియు స్క్రీన్‌ను ఒక్కొక్కటిగా ఆన్ చేయండి, లేదా "ఇప్పుడు కాదు" ఎంచుకోండి. మీరు పంచుకున్నది మీ జర్నల్‌లోకి వెళ్తుంది.
 
@@ -4274,7 +4274,7 @@ site.pageintegrate.nothing = ఏదీ లేదు
 
 site.pageintegrate.oauth21hostedbythejournal = జర్నల్ హోస్ట్ చేసే OAuth 2.1 (PKCE S256), లేదా స్క్రిప్ట్ కోసం మీరు సృష్టించే కీ
 
-site.pageintegrate.off5yrtherelaypassesencrypted = ఆఫ్. $5/yr. రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను అలాగే పంపుతుంది, సర్టిఫికేట్ జర్నల్‌లో ఉంటుంది.
+site.pageintegrate.off5yrtherelaypassesencrypted = ఆఫ్. US$5/సం. రిలే ఎన్‌క్రిప్ట్ చేసిన బైట్‌లను అలాగే పంపుతుంది, సర్టిఫికేట్ జర్నల్‌లో ఉంటుంది.
 
 site.pageintegrate.offers = అందిస్తుంది
 

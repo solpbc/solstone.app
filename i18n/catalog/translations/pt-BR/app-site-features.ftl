@@ -1900,7 +1900,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que v
 
 site.pageinstall.thewindowsappisbuiltforx64 = o app { $slot-1 } é feito para PCs x64; o { $slot-2 } 11 em arm64 roda apps x64 pela emulação que já vem nele, mas o app ainda não foi testado em arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = pensamento fora do dispositivo, em hardware confidencial que { $slot-1 } opera, por $96 por ano ou $9,99 por mês. nenhum conteúdo fica retido · nenhuma pessoa revisa · nada é usado para treinar. { $slot-2 }como funciona{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = pensamento fora do dispositivo, em hardware confidencial que { $slot-1 } opera, por US$ 96 por ano ou US$ 9,99 por mês. nenhum conteúdo fica retido · nenhuma pessoa revisa · nada é usado para treinar. { $slot-2 }como funciona{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -1908,7 +1908,7 @@ site.pageinstall.tomorrowmorning = amanhã de manhã
 
 site.pageinstall.turnitoninyourjournals = ative no app de agentes do seu diário. um agente pareia com um código do seu diário, e só funciona na rota pela qual pareou.
 
-site.pageinstall.turnonsolstonemeanaddressfor = ative { $slot-1 }, um endereço para o seu diário que { $slot-2 } opera, por $5 por ano. ou use o seu próprio domínio: você nunca precisa pagar a nós.
+site.pageinstall.turnonsolstonemeanaddressfor = ative { $slot-1 }, um endereço para o seu diário que { $slot-2 } opera, por US$ 5 por ano. ou use o seu próprio domínio: você nunca precisa pagar a nós.
 
 site.pageinstall.turnonyourmicrophoneandscreenone = ative o microfone e a tela, um de cada vez, ou escolha "agora não". o que você compartilha vai para o seu diário.
 
@@ -2074,7 +2074,7 @@ site.pageintegrate.nothing = nada
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1 hospedado pelo diário (PKCE S256), ou uma chave que você cria para um script
 
-site.pageintegrate.off5yrtherelaypassesencrypted = desativado. $5/ano. o retransmissor passa bytes criptografados, e o diário guarda o certificado.
+site.pageintegrate.off5yrtherelaypassesencrypted = desativado. US$ 5/ano. o retransmissor passa bytes criptografados, e o diário guarda o certificado.
 
 site.pageintegrate.offers = oferece
 

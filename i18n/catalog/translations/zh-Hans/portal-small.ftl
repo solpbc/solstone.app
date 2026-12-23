@@ -1474,13 +1474,13 @@ account.services.opensourceselfhostable = 开源，可自托管。
 
 account.services.operatedbysolpbc = 由 { $slot-1 } 运营
 
-account.services.operatedbysolpbc48year = 由 { $slot-1 } 运营，$48/年
+account.services.operatedbysolpbc48year = 由 { $slot-1 } 运营，US$48/年
 
-account.services.or249monthtaxincludedper = 或 $2.49 / 月 · 含税 · 按 journal，而非按设备
+account.services.or249monthtaxincludedper = 或 US$2.49 / 月 · 含税 · 按 journal，而非按设备
 
-account.services.or499monthtaxincludedoperated = 或 $4.99 / 月 · 含税 · 由 { $slot-1 } 运营
+account.services.or499monthtaxincludedoperated = 或 US$4.99 / 月 · 含税 · 由 { $slot-1 } 运营
 
-account.services.or999monthtaxincludedper = 或 $9.99 / 月 · 含税 · 按 journal，而非按设备
+account.services.or999monthtaxincludedper = 或 US$9.99 / 月 · 含税 · 按 journal，而非按设备
 
 account.services.oruseyourowndomain = 或使用你自己的域名
 

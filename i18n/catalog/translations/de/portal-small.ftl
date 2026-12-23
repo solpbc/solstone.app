@@ -1479,13 +1479,13 @@ account.services.opensourceselfhostable = quelloffen, selbst betreibbar.
 
 account.services.operatedbysolpbc = von { $slot-1 } betrieben
 
-account.services.operatedbysolpbc48year = von { $slot-1 } betrieben, $48/Jahr
+account.services.operatedbysolpbc48year = von { $slot-1 } betrieben, US$48/Jahr
 
-account.services.or249monthtaxincludedper = oder $2.49 / Monat · inklusive Steuern · pro Journal, nicht pro Gerät
+account.services.or249monthtaxincludedper = oder US$2.49 / Monat · inklusive Steuern · pro Journal, nicht pro Gerät
 
-account.services.or499monthtaxincludedoperated = oder $4.99 / Monat · inklusive Steuern · von { $slot-1 } betrieben
+account.services.or499monthtaxincludedoperated = oder US$4.99 / Monat · inklusive Steuern · von { $slot-1 } betrieben
 
-account.services.or999monthtaxincludedper = oder $9.99 / Monat · inklusive Steuern · pro Journal, nicht pro Gerät
+account.services.or999monthtaxincludedper = oder US$9.99 / Monat · inklusive Steuern · pro Journal, nicht pro Gerät
 
 account.services.oruseyourowndomain = oder nutze deine eigene Domain
 

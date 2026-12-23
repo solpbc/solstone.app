@@ -3276,11 +3276,11 @@ site.pageindex.answered = Antwort
 
 site.pageindex.asked = Frage
 
-site.pageindex.confidentialprocessing96yr = vertrauliche Verarbeitung { $slot-1 }$96/yr{ $slot-2 }
+site.pageindex.confidentialprocessing96yr = vertrauliche Verarbeitung { $slot-1 }US$96/Jahr{ $slot-2 }
 
 site.pageindex.connectyouragent = deinen Agenten verbinden →
 
-site.pageindex.encryptedbackup48yr = verschlüsselte Sicherung { $slot-1 }$48/yr{ $slot-2 }
+site.pageindex.encryptedbackup48yr = verschlüsselte Sicherung { $slot-1 }US$48/Jahr{ $slot-2 }
 
 site.pageindex.freeandopensourceyourjournallives = kostenlos. dein Journal läuft nativ auf deinem Mac, { $slot-1 }-PC oder { $slot-2 }-System, und deine Geräte koppeln sich damit.
 
@@ -3319,7 +3319,7 @@ site.pageindex.solpbccantsellorlicense = { $slot-1 } kann deine Daten nicht verk
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } betreibt ein paar Dienste, wenn du sie willst. für jeden gibt es einen kostenlosen Weg, es selbst zu tun, den wir voll unterstützen, es gibt keine Anbieterbindung, und du musst uns nie bezahlen.
 
-site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }$5/yr{ $slot-3 }
+site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/Jahr{ $slot-3 }
 
 site.pageindex.theagentsyoualreadyusecanwork = die Agenten, die du schon nutzt, können auf Grundlage deines Journals arbeiten. du wählst, welche.
 
@@ -3523,7 +3523,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = die { $slot-1 }-App nimmt entgeg
 
 site.pageinstall.thewindowsappisbuiltforx64 = die { $slot-1 }-App ist für x64-PCs gebaut; { $slot-2 } 11 auf arm64 führt x64-Apps über die eingebaute Emulation aus, aber die App ist auf arm64 noch nicht getestet.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = Denken außerhalb deines Geräts auf vertraulicher Hardware, die { $slot-1 } betreibt, für $96 pro Jahr oder $9.99 pro Monat. kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet. { $slot-2 }wie es funktioniert{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = Denken außerhalb deines Geräts auf vertraulicher Hardware, die { $slot-1 } betreibt, für US$96 pro Jahr oder US$9.99 pro Monat. kein Inhalt wird aufbewahrt · kein Mensch prüft ihn · nichts wird zum Trainieren verwendet. { $slot-2 }wie es funktioniert{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
@@ -3531,7 +3531,7 @@ site.pageinstall.tomorrowmorning = morgen früh
 
 site.pageinstall.turnitoninyourjournals = schalte es in der Agenten-App deines Journals ein. ein Agent koppelt sich mit einem Code aus deinem Journal, und die Verbindung funktioniert nur über die Route, über die du ihn gekoppelt hast.
 
-site.pageinstall.turnonsolstonemeanaddressfor = schalte { $slot-1 } ein, eine Adresse für dein Journal, die { $slot-2 } betreibt, für $5 pro Jahr. oder nutze deine eigene Domain: du musst uns nie bezahlen.
+site.pageinstall.turnonsolstonemeanaddressfor = schalte { $slot-1 } ein, eine Adresse für dein Journal, die { $slot-2 } betreibt, für US$5 pro Jahr. oder nutze deine eigene Domain: du musst uns nie bezahlen.
 
 site.pageinstall.turnonyourmicrophoneandscreenone = schalte Mikrofon und Bildschirm nacheinander ein oder wähle "nicht jetzt". was du teilst, geht in dein Journal.
 
@@ -3695,7 +3695,7 @@ site.pageintegrate.nothing = nichts
 
 site.pageintegrate.oauth21hostedbythejournal = OAuth 2.1, vom Journal gehostet (PKCE S256), oder ein Schlüssel, den du für ein Skript erstellst
 
-site.pageintegrate.off5yrtherelaypassesencrypted = aus. $5/Jahr. das Relay leitet verschlüsselte Bytes durch, und das Journal hält das Zertifikat.
+site.pageintegrate.off5yrtherelaypassesencrypted = aus. US$5/Jahr. das Relay leitet verschlüsselte Bytes durch, und das Journal hält das Zertifikat.
 
 site.pageintegrate.offers = bietet
 
