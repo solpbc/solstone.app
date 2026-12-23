@@ -33,7 +33,7 @@ import {
   createSession,
   deleteOtp,
   deleteSession,
-  findEmailByHash,
+  findEmailEligibilityByHash,
   getEntitlement,
   getActiveDeletionForAccount,
   deletionIsCancellable,
@@ -1523,7 +1523,9 @@ async function handleSigninVerifyPost(req, env, reclaim = false) {
       'Set-Cookie': await reclaimProofCookie(env, emailLowerHash, nowMs) });
   }
 
-  const existing = await findEmailByHash(env.DB, emailLowerHash);
+  // Only a confirmed address names a sign-in. One that was added and never confirmed does not.
+  const row = await findEmailEligibilityByHash(env.DB, emailLowerHash);
+  const existing = row?.verified_at != null ? row : null;
   const isNew = !existing;
   if (isNew && env.SIGNUP_DISABLED === 'true') {
     console.warn(JSON.stringify({

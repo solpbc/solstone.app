@@ -191,6 +191,12 @@ export async function findAccountEmailById(db, { id, accountId }) {
 export async function createAccountWithEmail(db, { addressEncrypted, addressLowerHash, nowMs }) {
   const accountId = crypto.randomUUID();
   const accountEmailId = crypto.randomUUID();
+  // An address another sign-in added but never confirmed proves nothing about it. It gives way to
+  // the sign-in being made for that address now.
+  await db
+    .prepare('DELETE FROM account_emails WHERE address_lower_hash = ? AND verified_at IS NULL')
+    .bind(addressLowerHash)
+    .run();
   await db
     .prepare(
       'INSERT INTO accounts (id, primary_email_id, passkey_user_handle, created_at, last_signin_at) VALUES (?, NULL, NULL, ?, ?)'
@@ -207,9 +213,9 @@ export async function createAccountWithEmail(db, { addressEncrypted, addressLowe
       .run();
   } catch (error) {
     if (!isUniqueViolation(error)) throw error;
-    const existing = await findEmailByHash(db, addressLowerHash);
+    const existing = await findEmailEligibilityByHash(db, addressLowerHash);
     await db.prepare('DELETE FROM accounts WHERE id = ?').bind(accountId).run();
-    if (!existing) throw error;
+    if (existing?.verified_at == null) throw error;
     return { accountId: existing.account_id, accountEmailId: existing.id };
   }
 
