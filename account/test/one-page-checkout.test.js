@@ -425,9 +425,7 @@ describe('one page to allow and pay', () => {
 
     it.each(EACH)('%s: two submits at once end on the same Stripe page', async (tag) => {
       const s = await scene({ tag });
-      let busy = 0;
-      // The first request is still running when the second arrives with its key.
-      const till = stripe({ onCreate: ({ key, keys }) => (keys.has(key) && busy++ < 2 ? 409 : 0) });
+      const till = stripe();
       const page = await open(s);
       const [first, second] = await Promise.all([pay(s, page), pay(s, page)]);
       expect([first.status, second.status]).toEqual([303, 303]);
@@ -439,9 +437,12 @@ describe('one page to allow and pay', () => {
 
     it('two submits that see no earlier payment share one session', async () => {
       const s = await scene({ tag: 'sme' });
-      const till = stripe();
+      // The first request is still running when the second arrives with its key.
+      let busy = 0;
+      const till = stripe({ onCreate: ({ key, keys }) => (keys.has(key) && busy++ < 2 ? 409 : 0) });
       const body = { csrf: TEST_CSRF, plan: 'annual', start_now: 'yes' };
       const [first, second] = await Promise.all([post(s, `${s.page}/checkout`, body), post(s, `${s.page}/checkout`, body)]);
+      expect(busy).toBeGreaterThan(2);
       expect(till.creates).toBe(1);
       expect(stripeId(first)).toBe('cs_1');
       expect(stripeId(second)).toBe('cs_1');
