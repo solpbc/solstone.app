@@ -235,11 +235,16 @@ CREATE TABLE IF NOT EXISTS entitlements (
 );
 
 CREATE TABLE IF NOT EXISTS stripe_customers (
-  account_id TEXT PRIMARY KEY,
-  stripe_customer_id TEXT NOT NULL UNIQUE,
+  stripe_customer_id TEXT PRIMARY KEY,
+  account_id TEXT NOT NULL,
   created_at INTEGER NOT NULL,
+  -- Made by a checkout with no session, so its card was never tied to a proven owner of the
+  -- sign-in. A signed-in checkout never reuses it.
+  guest INTEGER NOT NULL DEFAULT 0 CHECK (guest IN (0, 1)),
   FOREIGN KEY (account_id) REFERENCES accounts(id) ON DELETE CASCADE
 );
+
+CREATE INDEX IF NOT EXISTS idx_stripe_customers_account_id ON stripe_customers(account_id);
 
 -- spl_bindings: owner-to-journal bindings used for relay entitlement grants and
 -- account-deletion relay fan-out. instance_id = relay instance.
@@ -726,3 +731,34 @@ END;
 CREATE TABLE IF NOT EXISTS pds_dns_notice (
   pending INTEGER PRIMARY KEY CHECK (pending=1)
 );
+
+-- guest_purchases: a checkout with no session, from the tap until it is swept (0065).
+CREATE TABLE IF NOT EXISTS guest_purchases (
+  id TEXT PRIMARY KEY,
+  checkout_session_ref TEXT UNIQUE,
+  handoff_hash TEXT NOT NULL UNIQUE,
+  handoff_payload_encrypted TEXT NOT NULL,
+  handoff_expires_at INTEGER NOT NULL,
+  handoff_consumed_at INTEGER,
+  browser_token_hash TEXT NOT NULL,
+  instance_id TEXT NOT NULL,
+  consent_acked_at INTEGER NOT NULL,
+  consent_disclosure_version TEXT NOT NULL,
+  start_requested_at INTEGER,
+  created_at INTEGER NOT NULL,
+  outcome TEXT NOT NULL DEFAULT '' CHECK (outcome IN ('', 'attaching', 'attached', 'refunding', 'refunded')),
+  refund_reason TEXT CHECK (refund_reason IN ('covered', 'other')),
+  account_id TEXT,
+  created_account INTEGER NOT NULL DEFAULT 0,
+  subscription_ref TEXT,
+  stripe_customer_id TEXT,
+  email_encrypted TEXT,
+  email_hash TEXT,
+  moves INTEGER NOT NULL DEFAULT 0,
+  refunded_at INTEGER,
+  refund_mailed_at INTEGER
+);
+
+CREATE INDEX IF NOT EXISTS idx_guest_purchases_instance_id ON guest_purchases(instance_id);
+CREATE INDEX IF NOT EXISTS idx_guest_purchases_account_id ON guest_purchases(account_id);
+CREATE INDEX IF NOT EXISTS idx_guest_purchases_subscription_ref ON guest_purchases(subscription_ref);

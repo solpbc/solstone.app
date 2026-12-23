@@ -26,7 +26,7 @@ import {
   getPasskeyCredential,
   getRateBucketCount,
   getScoutApplicationByAccount,
-  getStripeCustomerByAccount,
+  listStripeCustomersByAccount,
   hasAnyActivePasskey,
   listAccountEmails,
   listPasskeyCredentialsForAccount,
@@ -216,7 +216,7 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
     listSpbBindings(env.DB, accountId),
     listSppBindings(env.DB, accountId),
     getScoutApplicationByAccount(env.DB, { accountId }),
-    getStripeCustomerByAccount(env.DB, { accountId }),
+    listStripeCustomersByAccount(env.DB, { accountId }),
     listAccountEmails(env.DB, accountId),
   ]);
   const relayInstanceIds = [...new Set([
@@ -245,7 +245,7 @@ export async function captureDeletionSnapshotForAccount(env, accountId, operatio
       } : {}),
     },
     scout_application: { present: Boolean(scout) },
-    stripe_customer_id: stripe?.stripe_customer_id || null,
+    stripe_customer_ids: stripe.map((row) => row.stripe_customer_id).sort(),
     support: { portal_principal: accountId, verified_emails: verifiedEmails },
   });
   const frozenAt = Date.now();

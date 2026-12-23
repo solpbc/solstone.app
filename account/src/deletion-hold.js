@@ -25,7 +25,7 @@
 // It retries with the purge, and a person is alerted at its first failure;
 // after RENEWAL_REFUND_RETRY_MS the purge goes on without it.
 import { hashWithPepper } from './crypto.js';
-import { getStripeCustomerByAccount, getSubscriptionWithdrawal, markSubscriptionCancellation } from './db.js';
+import { getSubscriptionWithdrawal, listStripeCustomersByAccount, markSubscriptionCancellation } from './db.js';
 import { reconcileSubscription } from './billing.js';
 import { sendOperatorAlertEmail } from './email.js';
 import { syncAccountEntitlementToRelay } from './relay-grant.js';
@@ -67,12 +67,12 @@ export async function applyDeletionHold(env, deletion) {
 
 export async function holdBillingForDeletion(env, deletion) {
   try {
-    const customer = await getStripeCustomerByAccount(env.DB, { accountId: deletion.account_id });
-    if (!customer?.stripe_customer_id) return true;
-    const subscriptions = await listCustomerSubscriptions(env, customer.stripe_customer_id);
-    for (const subscription of subscriptions) {
-      if (!COLLECTING_STATUSES.has(subscription.status) || subscription.pause_collection) continue;
-      await pauseSubscriptionCollection(env, subscription.id);
+    for (const customer of await listStripeCustomersByAccount(env.DB, { accountId: deletion.account_id })) {
+      const subscriptions = await listCustomerSubscriptions(env, customer.stripe_customer_id);
+      for (const subscription of subscriptions) {
+        if (!COLLECTING_STATUSES.has(subscription.status) || subscription.pause_collection) continue;
+        await pauseSubscriptionCollection(env, subscription.id);
+      }
     }
     return true;
   } catch {
@@ -93,8 +93,7 @@ export async function restoreAfterKeep(env, deletion, nowMs = Date.now(), ctx = 
   const accountId = deletion.account_id;
   let restored = true;
   try {
-    const customer = await getStripeCustomerByAccount(env.DB, { accountId });
-    if (customer?.stripe_customer_id) {
+    for (const customer of await listStripeCustomersByAccount(env.DB, { accountId })) {
       const subscriptions = await listCustomerSubscriptions(env, customer.stripe_customer_id);
       for (const subscription of subscriptions) {
         if (!subscription.pause_collection) continue;

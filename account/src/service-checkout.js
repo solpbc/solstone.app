@@ -1,9 +1,9 @@
 import { decryptEmail, hashWithPepper } from './crypto.js';
 import {
+  getCheckoutStripeCustomer,
   getEntitlement,
   getScoutApplicationStatusByAccount,
   getSppBindingConsent,
-  getStripeCustomerByAccount,
   hasOtherSppBinding,
   listSubscriptionStartRequests,
   newestServiceHandoff,
@@ -133,7 +133,7 @@ export async function startServiceCheckout(env, { tag, accountId, form, nowMs, r
   const startNow = startNowRequest(env, form);
   if (startNow.refused) return back('start_now');
 
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId });
+  const customerRow = await getCheckoutStripeCustomer(env.DB, { accountId });
   const menu = customerRow ? null : await loadMenuContext(env, accountId, nowMs);
   if (!customerRow && !menu?.email) return back('email');
 

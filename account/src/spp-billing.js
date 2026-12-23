@@ -3,7 +3,6 @@ import {
   deleteSppBinding,
   getEntitlement,
   listSppBindingsWithDates,
-  getStripeCustomerByAccount,
 } from './db.js';
 import { renderPaidReturn, renderServicesSpp } from './html.js';
 import { forbidden, originAllowed } from './index.js';
@@ -18,6 +17,7 @@ import { SPP_HOSTED_SERVICE as SERVICE, isSppEntitledToServe } from './spp-entit
 import { INSTANCE_ID_REGEX } from './enable-constants.js';
 import { SPP_SERVICE_PATH, sppOnSale, sppPlanTerms } from './spp-service.js';
 import { createPortalSession } from './stripe.js';
+import { serviceStripeCustomer } from './stripe-customers.js';
 import { startServiceCheckout, turnOnReturn } from './service-checkout.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 import { withdrawalOn } from './withdrawal-rules.js';
@@ -90,12 +90,12 @@ export async function handleSppPortal(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id });
-  if (!customerRow) return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
   let portal;
   try {
+    const { customer } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
+    if (!customer) return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
     });
   } catch {
@@ -116,17 +116,14 @@ export async function handleSppCancel(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const [customerRow, entitlement] = await Promise.all([
-    getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id }),
-    getEntitlement(env.DB, { accountId: guard.session.account_id, service: SERVICE }),
-  ]);
-  if (!customerRow || entitlement?.source !== 'stripe' || !entitlement.source_ref) {
-    return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
-  }
   let portal;
   try {
+    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
+    if (!customer || entitlement?.source !== 'stripe' || !entitlement.source_ref) {
+      return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
+    }
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
       subscriptionId: entitlement.source_ref,
     });

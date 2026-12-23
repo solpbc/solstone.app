@@ -21,7 +21,7 @@ import {
   claimSubscriptionWithdrawalAck,
   claimSubscriptionWithdrawalAlert,
   getEntitlement,
-  getStripeCustomerByAccount,
+  listStripeCustomersByAccount,
   getSubscriptionWithdrawal,
   getUnfinishedWithdrawalFor,
   markSubscriptionWithdrawalCompleted,
@@ -310,11 +310,11 @@ export async function completeWithdrawal(env, ctx, record, { nowMs = Date.now(),
   if (record.completed_at == null) {
     try {
       sub = sub || await getSubscription(env, subscriptionRef);
-      const customer = await getStripeCustomerByAccount(env.DB, { accountId: record.account_id });
+      const customers = await listStripeCustomersByAccount(env.DB, { accountId: record.account_id });
       // Ownership, the service, and the window's start the page showed (the purchase, or the
       // renewal of a renewed year), all as Stripe records them.
       const invoices = await listPaidSubscriptionInvoices(env, subscriptionRef);
-      if (sub?.id !== subscriptionRef || !customer || sub.customer !== customer.stripe_customer_id || sub.metadata?.service !== def.tag
+      if (sub?.id !== subscriptionRef || !customers.some((row) => row.stripe_customer_id === sub.customer) || sub.metadata?.service !== def.tag
         || withdrawalWindowStart(env, sub, invoices) !== record.purchased_at) {
         const error = new Error('withdrawal subscription does not match the sign-in');
         error.code = 'withdrawal_mismatch';

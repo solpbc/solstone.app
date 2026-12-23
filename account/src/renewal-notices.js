@@ -14,6 +14,7 @@ import {
   selectRenewalCatchUpCandidatePage,
   selectRenewalOneOffCandidatePage,
   thanksNoteRuledOut,
+  isGuestSubscription,
 } from './db.js';
 import { sendRenewalNoticeEmail } from './email.js';
 import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
@@ -64,6 +65,25 @@ const L1_WITHDRAWAL_BLOCK = [
 const L1_CLOSING = t('account.renewal.questionssupportsolstoneapp2');
 
 const CATCH_UP_BODY_TEMPLATE = t('account.renewal.youresubscribedtoserviceandthisisthewrittencon');
+
+// Purchases made without signing in: the paragraph their confirmation opens with, and the email
+// for one that was canceled and refunded because it couldn't go on the address's sign-in.
+const GUEST_ACK_PARAGRAPH = t('account.renewal.boughtwithoutsigningin');
+const RETURNED_SUBJECT = t('account.renewal.paymentreturnedsubject');
+const RETURNED_BODIES = {
+  covered: t('account.renewal.paymentreturnedcovered'),
+  other: t('account.renewal.paymentreturnedother'),
+};
+
+export function renderReturnedNotice({ service, reason, unitAmount }) {
+  const serviceName = SERVICE_HUMAN_NAMES[service];
+  const price = formatPrice(unitAmount);
+  const template = RETURNED_BODIES[reason];
+  if (!serviceName || !price || !template) return null;
+  const fill = (value) => value.replaceAll('{{service}}', serviceName).replaceAll('{{price}}', price);
+  const { text, html } = renderMarkdownEmail(fill(template), { quoteLabels: false });
+  return { subject: fill(RETURNED_SUBJECT), text, html };
+}
 
 const L2_BODY_TEMPLATE = t('account.renewal.solpbcrunsyourservicesubscriptionanditssettore');
 
@@ -359,7 +379,7 @@ function inlineHtml(source) {
   return p;
 }
 
-export function renderLegalNotice({ kind, service, interval, unitAmount, renewalSeconds, withdrawal = null, rules = false }) {
+export function renderLegalNotice({ kind, service, interval, unitAmount, renewalSeconds, withdrawal = null, rules = false, guest = false }) {
   const serviceName = SERVICE_HUMAN_NAMES[service];
   if (!serviceName) return null;
   const price = formatPrice(unitAmount);
@@ -413,7 +433,8 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
 
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
 
-  const { text, html } = renderMarkdownEmail(rawBody, { quoteLabels: kind === 'ack' && rules });
+  const opening = kind === 'ack' && guest ? `${GUEST_ACK_PARAGRAPH.replaceAll('{{service}}', serviceName)}\n\n` : '';
+  const { text, html } = renderMarkdownEmail(`${opening}${rawBody}`, { quoteLabels: kind === 'ack' && rules });
   return { subject, text, html };
 }
 
@@ -620,6 +641,7 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
         ? { purchasedAt: parsed.startDate }
         : null,
       rules: subscriptionRulesOn(env),
+      guest: await isGuestSubscription(env.DB, { accountId, subscriptionRef: sourceRef }),
     });
     if (!rendered) {
       await logSkip(env, { kind: 'ack', accountId, service: hostedService, reason: 'stripe_unusable' });

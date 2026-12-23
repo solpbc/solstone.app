@@ -2,7 +2,6 @@ import { hashKey, timingSafeEqual } from './crypto.js';
 import {
   getEntitlement,
   getSmeJournalUpdateRefusedByAccount,
-  getStripeCustomerByAccount,
 } from './db.js';
 import { renderNotFound, renderPaidReturn, renderServicesSme } from './html.js';
 import { forbidden, html, originAllowed } from './index.js';
@@ -16,6 +15,7 @@ import {
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
 import { SME_SERVICE_PATH, smeOnSale } from './sme-service.js';
 import { createPortalSession } from './stripe.js';
+import { serviceStripeCustomer } from './stripe-customers.js';
 import { startServiceCheckout, turnOnReturn } from './service-checkout.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 import { withdrawalOn } from './withdrawal-rules.js';
@@ -85,12 +85,12 @@ export async function handleSmePortal(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id });
-  if (!customerRow) return signedInRedirect(`${SME_SERVICE_PATH}?billing=missing`);
   let portal;
   try {
+    const { customer } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SME_HOSTED_SERVICE });
+    if (!customer) return signedInRedirect(`${SME_SERVICE_PATH}?billing=missing`);
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
     });
   } catch {
@@ -109,17 +109,14 @@ export async function handleSmeCancel(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const [customerRow, entitlement] = await Promise.all([
-    getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id }),
-    getEntitlement(env.DB, { accountId: guard.session.account_id, service: SME_HOSTED_SERVICE }),
-  ]);
-  if (!customerRow || entitlement?.source !== 'stripe' || !entitlement.source_ref) {
-    return signedInRedirect(`${SME_SERVICE_PATH}?billing=missing`);
-  }
   let portal;
   try {
+    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SME_HOSTED_SERVICE });
+    if (!customer || entitlement?.source !== 'stripe' || !entitlement.source_ref) {
+      return signedInRedirect(`${SME_SERVICE_PATH}?billing=missing`);
+    }
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
       subscriptionId: entitlement.source_ref,
     });

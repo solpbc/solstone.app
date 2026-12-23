@@ -1296,16 +1296,48 @@ export async function upsertEntitlement(db, {
     .run();
 }
 
+// A sign-in can hold several Stripe customers: each checkout with no session makes its own. This
+// one stands for the sign-in where any will do, and prefers one its owner made signed in. Anything
+// acting on one subscription asks stripeCustomerForSubscription instead.
 export async function getStripeCustomerByAccount(db, { accountId }) {
   const row = await db
     .prepare(
       `SELECT account_id, stripe_customer_id, created_at
        FROM stripe_customers
-       WHERE account_id = ?`
+       WHERE account_id = ?
+       ORDER BY guest, created_at DESC, stripe_customer_id`
     )
     .bind(accountId)
     .first();
   return row || null;
+}
+
+// The customer a signed-in checkout may reuse. One made with no session holds a card nobody proved
+// was this sign-in's owner's, so it is never offered back.
+export async function getCheckoutStripeCustomer(db, { accountId }) {
+  const row = await db
+    .prepare(
+      `SELECT account_id, stripe_customer_id, created_at
+       FROM stripe_customers
+       WHERE account_id = ? AND guest = 0
+       ORDER BY created_at DESC, stripe_customer_id`
+    )
+    .bind(accountId)
+    .first();
+  return row || null;
+}
+
+export async function listStripeCustomersByAccount(db, { accountId }) {
+  const { results } = await db
+    .prepare(
+      `SELECT account_id, stripe_customer_id, created_at, guest
+       FROM stripe_customers
+       WHERE account_id = ?
+       ORDER BY guest, created_at DESC, stripe_customer_id`
+    )
+    .bind(accountId)
+    .all();
+  return results || [];
 }
 
 export async function getAccountByStripeCustomer(db, { stripeCustomerId }) {
@@ -1320,15 +1352,15 @@ export async function getAccountByStripeCustomer(db, { stripeCustomerId }) {
   return row || null;
 }
 
-export async function upsertStripeCustomer(db, { accountId, stripeCustomerId, nowMs }) {
+// A customer stays with the sign-in that first recorded it.
+export async function upsertStripeCustomer(db, { accountId, stripeCustomerId, nowMs, guest = false }) {
   await db
     .prepare(
-      `INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at)
-       SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM accounts WHERE id = ?)
-       ON CONFLICT(account_id) DO UPDATE SET
-         stripe_customer_id = excluded.stripe_customer_id`
+      `INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at, guest)
+       SELECT ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM accounts WHERE id = ?)
+       ON CONFLICT(stripe_customer_id) DO NOTHING`
     )
-    .bind(accountId, stripeCustomerId, nowMs, accountId)
+    .bind(accountId, stripeCustomerId, nowMs, guest ? 1 : 0, accountId)
     .run();
 }
 
@@ -2687,4 +2719,15 @@ export async function deleteSplReachAbuseFlag(db, { instanceIdHash }) {
     .bind(instanceIdHash)
     .run();
   return (result?.meta?.changes || 0) > 0;
+}
+
+// --- Purchases started without a session (0065) ---
+
+export async function isGuestSubscription(db, { accountId, subscriptionRef }) {
+  if (!subscriptionRef) return false;
+  const row = await db
+    .prepare('SELECT 1 FROM guest_purchases WHERE subscription_ref = ? AND account_id = ?')
+    .bind(subscriptionRef, accountId)
+    .first();
+  return Boolean(row);
 }

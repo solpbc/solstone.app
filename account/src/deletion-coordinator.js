@@ -236,21 +236,28 @@ async function ensureBackupSafeAfter(db, deletion) {
 
 async function advanceDeletionStripePurge(env, deletion, nowMs) {
   if (deletion.stripe_purge_state === 'deleted' || deletion.stripe_purge_state === 'absent') return 'complete';
-  let stripeCustomerId;
+  let stripeCustomerIds;
   try {
     const snapshot = deletion.snapshot_encrypted
       ? JSON.parse(await decryptEmail(deletion.snapshot_encrypted, env))
       : null;
     if (!snapshot) return 'retryable';
-    stripeCustomerId = typeof snapshot.stripe_customer_id === 'string' ? snapshot.stripe_customer_id : '';
+    // A snapshot taken before a sign-in could hold several customers names at most one.
+    stripeCustomerIds = (snapshot.stripe_customer_ids ?? [snapshot.stripe_customer_id])
+      .filter((id) => typeof id === 'string' && id);
   } catch {
     return 'retryable';
   }
-  if (!stripeCustomerId) return 'complete';
+  if (!stripeCustomerIds.length) return 'complete';
 
-  // A renewed annual year's whole months left are refunded first, while the customer still exists.
-  if (await refundRenewedYearsAtPurge(env, deletion, stripeCustomerId, nowMs) !== 'complete') return 'retryable';
-  const disposition = await deleteStripeCustomer(env, stripeCustomerId);
+  let disposition = { state: 'absent' };
+  for (const stripeCustomerId of stripeCustomerIds) {
+    // A renewed annual year's whole months left are refunded first, while the customer still exists.
+    if (await refundRenewedYearsAtPurge(env, deletion, stripeCustomerId, nowMs) !== 'complete') return 'retryable';
+    const one = await deleteStripeCustomer(env, stripeCustomerId);
+    if (one.state !== 'absent') disposition = one;
+    if (one.state === 'retryable') break;
+  }
   const result = await env.DB.prepare(
     `UPDATE account_deletions
      SET stripe_purge_state = ?, stripe_purge_attempted_at = ?

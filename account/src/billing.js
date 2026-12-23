@@ -5,7 +5,7 @@ import {
   getActiveDeletionForAccount,
   getEntitlement,
   getScoutApplicationStatusByAccount,
-  getStripeCustomerByAccount,
+  getCheckoutStripeCustomer,
   isSubscriptionEndedToday,
   isSubscriptionWithdrawn,
   recordSubscriptionStartRequest,
@@ -29,6 +29,7 @@ import {
   termsAssentRequired,
   verifyWebhookSignature,
 } from './stripe.js';
+import { serviceStripeCustomer } from './stripe-customers.js';
 import { SPL_HOSTED_SERVICE as SERVICE, reconcileSplEntitlement, splSalesRetired } from './relay-grant.js';
 import { TAG_TO_HOSTED_SERVICE, maybeSendRenewalPaidNotice, maybeSendSubscriptionAck } from './renewal-notices.js';
 import { reconcileSmeEntitlement } from './sme-entitlement.js';
@@ -108,7 +109,7 @@ export async function handleBillingCheckout(req, env) {
   const startNow = startNowRequest(env, form);
   if (startNow.refused) return signedInRedirect('/private-network?checkout=start_now');
 
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId });
+  const customerRow = await getCheckoutStripeCustomer(env.DB, { accountId });
   const menu = customerRow ? null : await loadMenuContext(env, accountId, guard.nowMs);
   if (!customerRow && !menu?.email) return signedInRedirect('/private-network?checkout=email');
 
@@ -154,12 +155,12 @@ export async function handleBillingPortal(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const customerRow = await getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id });
-  if (!customerRow) return signedInRedirect('/private-network?billing=missing');
   let portal;
   try {
+    const { customer } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
+    if (!customer) return signedInRedirect('/private-network?billing=missing');
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
     });
   } catch {
@@ -178,17 +179,14 @@ export async function handleBillingCancel(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const [customerRow, entitlement] = await Promise.all([
-    getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id }),
-    getEntitlement(env.DB, { accountId: guard.session.account_id, service: SERVICE }),
-  ]);
-  if (!customerRow || entitlement?.source !== SOURCE || !entitlement.source_ref) {
-    return signedInRedirect('/private-network?billing=missing');
-  }
   let portal;
   try {
+    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
+    if (!customer || entitlement?.source !== SOURCE || !entitlement.source_ref) {
+      return signedInRedirect('/private-network?billing=missing');
+    }
     portal = await createPortalSession(env, {
-      customer: customerRow.stripe_customer_id,
+      customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,
       subscriptionId: entitlement.source_ref,
     });

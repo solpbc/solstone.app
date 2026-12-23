@@ -20,7 +20,7 @@ import {
   claimSubscriptionCancellation,
   claimSubscriptionCancellationSend,
   getEntitlement,
-  getStripeCustomerByAccount,
+  listStripeCustomersByAccount,
   getSubscriptionCancellation,
   isCancellationRefundClaimed,
   listUnfinishedCancellationsFor,
@@ -405,8 +405,8 @@ export async function completeCancellation(env, ctx, record, { nowMs = Date.now(
     try {
       if (endsToday) await lapseEntitlement(env, ctx, record, def, nowMs);
       const sub = await getSubscription(env, subscriptionRef);
-      const customer = await getStripeCustomerByAccount(env.DB, { accountId: record.account_id });
-      if (sub?.id !== subscriptionRef || !customer || sub.customer !== customer.stripe_customer_id || sub.metadata?.service !== def.tag) {
+      const customers = await listStripeCustomersByAccount(env.DB, { accountId: record.account_id });
+      if (sub?.id !== subscriptionRef || !customers.some((row) => row.stripe_customer_id === sub.customer) || sub.metadata?.service !== def.tag) {
         const error = new Error('cancellation subscription does not match the sign-in');
         error.code = 'cancellation_mismatch';
         throw error;
