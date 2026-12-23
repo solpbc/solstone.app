@@ -568,7 +568,7 @@ site.features.aconnectedagentcansuggestacorrection = um agente conectado pode su
 
 site.features.adayontheroadplaceby = um dia na estrada, lugar por lugar.
 
-site.features.adaysplacesonthejournal = os lugares de um dia{ $slot-1 } no mapa do diário{ $slot-2 }
+site.features.adaysplacesonthejournal.v2 = os lugares de um dia no mapa do diário
 
 site.features.adirectorylistingofonedayin = uma listagem de diretório de um dia no diário de demonstração
 
@@ -612,13 +612,13 @@ site.features.alwaysencryptedintransitwhatadevice = sempre criptografado em trâ
 
 site.features.amapofyourdaysthatnever = um mapa dos seus dias que nunca consulta um serviço de mapas{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = o resumo de uma reunião{ $slot-1 }, reescrito depois de uma correção e marcado { $slot-2 }você corrigiu{ $slot-3 }
+site.features.ameetingssummaryrewrittenaftera.v2 = o resumo de uma reunião, reescrito depois de uma correção e marcado { $slot-1 }você corrigiu{ $slot-2 }
 
 site.features.ameetingtranscripteachlinewithwho = uma transcrição de reunião, cada fala com quem disse
 
 site.features.amisheardnamecanstillfindthe = um nome ouvido errado ainda pode achar a pessoa{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = as lembranças de um agente{ $slot-1 } no diário, cada uma com um botão de excluir
+site.features.anagentsmemoriesinthejournal.v2 = as lembranças de um agente no diário, cada uma com um botão de excluir
 
 site.features.androidwatchwhere = relógio android
 
@@ -632,7 +632,7 @@ site.features.annespageinthedemojournal = a página da Anne no diário de demons
 
 site.features.anydevice = qualquer dispositivo
 
-site.features.apersonspageinthejournal = a página de uma pessoa{ $slot-1 } no diário, com a foto escolhida para ela
+site.features.apersonspageinthejournal.v2 = a página de uma pessoa no diário, com a foto escolhida para ela
 
 site.features.apictureattheminuteitwas = uma foto, no minuto em que foi tirada.
 
@@ -840,15 +840,15 @@ site.features.seehoweachsolstoneappdoesthese = ver como cada app { $slot-1 } faz
 
 site.features.seeitinajournalacall = veja num diário: uma ligação com cada fala atribuída
 
-site.features.seeitinajournaladay = veja num diário: os lugares de um dia{ $slot-1 } no mapa do diário{ $slot-2 }
+site.features.seeitinajournaladay.v2 = veja num diário: os lugares de um dia no mapa do diário
 
 site.features.seeitinajournalameeting = veja num diário: uma transcrição de reunião, cada fala com quem disse
 
-site.features.seeitinajournalameetingx4ba371bb = veja num diário: o resumo de uma reunião{ $slot-1 }, reescrito depois de uma correção e marcado { $slot-2 }você corrigiu{ $slot-3 }
+site.features.seeitinajournalameetingx4ba371bb.v2 = veja num diário: o resumo de uma reunião, reescrito depois de uma correção e marcado { $slot-1 }você corrigiu{ $slot-2 }
 
-site.features.seeitinajournalanagent = veja num diário: as lembranças de um agente{ $slot-1 } no diário, cada uma com um botão de excluir
+site.features.seeitinajournalanagent.v2 = veja num diário: as lembranças de um agente no diário, cada uma com um botão de excluir
 
-site.features.seeitinajournalaperson = veja num diário: a página de uma pessoa{ $slot-1 } no diário, com a foto escolhida para ela
+site.features.seeitinajournalaperson.v2 = veja num diário: a página de uma pessoa no diário, com a foto escolhida para ela
 
 site.features.seeitinajournalapicture = veja num diário: uma foto no diário, com a legenda
 
@@ -862,25 +862,25 @@ site.features.seeitinajournalquotessaid = veja num diário: falas suas numa sema
 
 site.features.seeitinajournalsearchresults = veja num diário: resultados da busca por Romeo no diário de demonstração
 
-site.features.seeitinajournalthejournal = veja num diário: a página de importação do diário{ $slot-1 }
+site.features.seeitinajournalthejournal.v2 = veja num diário: a página de importação do diário
 
-site.features.seeitinajournalthejournalx1233b6ba = veja num diário: a página de rede do diário{ $slot-1 }
+site.features.seeitinajournalthejournalx1233b6ba.v2 = veja num diário: a página de rede do diário
 
-site.features.seeitinajournalthejournalx7e394e7e = veja num diário: a página de backup do diário{ $slot-1 }
+site.features.seeitinajournalthejournalx7e394e7e.v2 = veja num diário: a página de backup do diário
 
-site.features.seeitinajournalthejournalx897fd444 = veja num diário: o controle de exportação do diário{ $slot-1 }
+site.features.seeitinajournalthejournalx897fd444.v2 = veja num diário: o controle de exportação do diário
 
-site.features.seeitinajournalthejournalxcef07bc4 = veja num diário: a marca do diário{ $slot-1 }: dois ícones e as palavras crablike e cosmos
+site.features.seeitinajournalthejournalxcef07bc4.v2 = veja num diário: a marca do diário: dois ícones e as palavras crablike e cosmos
 
-site.features.seeitinajournalthejournalxd037b82f = veja num diário: as configurações de retenção do diário{ $slot-1 }
+site.features.seeitinajournalthejournalxd037b82f.v2 = veja num diário: as configurações de retenção do diário
 
-site.features.seeitinajournalthejournalxed61775e = veja num diário: a página de pensamento do diário{ $slot-1 }, com o local ativo
+site.features.seeitinajournalthejournalxed61775e.v2 = veja num diário: a página de pensamento do diário, com o modo local ativo
 
 site.features.seeitinajournaltheleave = veja num diário: a opção de deixar de fora as outras vozes
 
 site.features.seeitinajournaltheways = veja num diário: as formas como um agente se conecta ao diário
 
-site.features.seeitinajournalyourjournal = veja num diário: o relato do seu diário{ $slot-1 } sobre notas de um cofre do { $slot-2 }
+site.features.seeitinajournalyourjournal.v2 = veja num diário: o relato do seu diário sobre notas de um cofre do { $slot-1 }
 
 site.features.sharingbody = compartilhe uma vivência do seu diário com uma pessoa ou um grupo pelo Atmosphere. escolha o que vai junto, deixe de fora pessoas, lugares ou momentos, e veja uma prévia antes de enviar. o que outras pessoas compartilham com você fica separado das suas próprias lembranças, e o que você compartilha vai entre o seu diário e os hosts do Atmosphere, nunca passando por sol pbc.
 
@@ -924,7 +924,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "isto não está certo" 
 
 site.features.theaudiowhatyourjournalrecognizedin = o áudio, o que o seu diário reconheceu nele, o resumo do diário e as suas correções ficam guardados como coisas diferentes.
 
-site.features.thedemojournals2025asa = o ano de 2025 do diário de demonstração{ $slot-1 } como uma grade de dias, cada um colorido por quantas atividades guarda
+site.features.thedemojournals2025asa.v2 = o ano de 2025 do diário de demonstração como uma grade de dias, cada um colorido conforme o número de atividades que guarda
 
 site.features.thedemojournalsuniquemark = a marca única do diário de demonstração.
 
@@ -932,29 +932,29 @@ site.features.thedemoyeareachdaycoloredby = o ano de demonstração, cada dia co
 
 site.features.thefulllist = a lista completa
 
-site.features.thejournalsbackuppage = a página de backup do diário{ $slot-1 }
+site.features.thejournalsbackuppage.v2 = a página de backup do diário
 
-site.features.thejournalsexportcontrol = o controle de exportação do diário{ $slot-1 }
+site.features.thejournalsexportcontrol.v2 = o controle de exportação do diário
 
-site.features.thejournalsimportpage = a página de importação do diário{ $slot-1 }
+site.features.thejournalsimportpage.v2 = a página de importação do diário
 
 site.features.thejournalsmarkalwaysconfirmit = a marca do diário: confirme sempre que é o seu diário
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = a marca do diário: confirme sempre que é o seu diário{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = a marca do diário{ $slot-1 }: dois ícones e as palavras crablike e cosmos
+site.features.thejournalsmarktwoiconsand.v2 = a marca do diário: dois ícones e as palavras crablike e cosmos
 
-site.features.thejournalsnetworkpage = a página de rede do diário{ $slot-1 }
+site.features.thejournalsnetworkpage.v2 = a página de rede do diário
 
-site.features.thejournalsnetworkpageyourown = a página de rede do diário{ $slot-1 }: a sua própria rede, ou a rede privada
+site.features.thejournalsnetworkpageyourown.v2 = a página de rede do diário: a sua própria rede, ou a rede privada
 
-site.features.thejournalsretentionsettings = as configurações de retenção do diário{ $slot-1 }
+site.features.thejournalsretentionsettings.v2 = as configurações de retenção do diário
 
-site.features.thejournalssummaryofwednesday22 = o resumo do diário{ $slot-1 } de quarta-feira, 22 de outubro, no diário de demonstração, com as atividades da noite{ $slot-2 } abaixo
+site.features.thejournalssummaryofwednesday22.v2 = o resumo de quarta-feira, 22 de outubro, no diário de demonstração, com as atividades da noite abaixo
 
-site.features.thejournalsthinkingpagelocalactive = a página de pensamento do diário{ $slot-1 }: local, ativo; processamento confidencial e o seu próprio modelo, desativados
+site.features.thejournalsthinkingpagelocalactive.v2 = a página de pensamento do diário: local, ativo; processamento confidencial e o seu próprio modelo, desativados
 
-site.features.thejournalsthinkingpagewithlocal = a página de pensamento do diário{ $slot-1 }, com o local ativo
+site.features.thejournalsthinkingpagewithlocal.v2 = a página de pensamento do diário, com o modo local ativo
 
 site.features.theleaveoutothervoicessetting = a opção de deixar de fora as outras vozes
 
@@ -976,7 +976,7 @@ site.features.thesolstoneextensiontakesintextnot = a extensão { $slot-1 } receb
 
 site.features.thesourcesyouaddtoyourjournal = as fontes que você adiciona ao seu diário são mantidas na íntegra, e os resumos gerados ficam sempre separados.
 
-site.features.thethatsnotrightmenuon = o menu { $slot-1 }isto{ $slot-2 } não está certo{ $slot-3 } numa reunião, com as três escolhas
+site.features.thethatsnotrightmenuon.v2 = o menu { $slot-1 }isto não está certo{ $slot-2 } numa reunião, com as três escolhas
 
 site.features.thethreeplacesthinkingcanrunwith = os três lugares em que o pensamento pode rodar, com o local ativo. pedidos de modelo ficam no computador do seu diário.
 
@@ -1074,7 +1074,7 @@ site.features.yourjournalisjustafolderyou = o seu diário é só uma pasta que v
 
 site.features.yourjournalisjustafolderyouxd4cfecad = o seu diário é só uma pasta que você guarda{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = o relato do seu diário{ $slot-1 } sobre as notas de um cofre do { $slot-2 }
+site.features.yourjournalsaccountofnotesfrom.v2 = o relato do seu diário sobre as notas de um cofre do { $slot-1 }
 
 site.features.yourownnetworkbydefaultprivatenetwork = a sua própria rede por padrão. rede privada, quando você a quer de qualquer lugar.
 
@@ -1304,7 +1304,7 @@ site.index.solstoneonanandroidphone = { $slot-1 } num celular { $slot-2 }: áudi
 
 site.index.solstoneonanapplewatch = { $slot-1 } num { $slot-2 }: 2m, em andamento, e um botão de parar
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 } num { $slot-2 }: boa tarde, áudio ativado, localização, tela, calendário, { $slot-3 }, capturas de tela e { $slot-4 } prontos para configurar, e a marca do diário{ $slot-5 } embaixo
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } num { $slot-2 }: boa tarde, áudio ativado, localização, tela, calendário, { $slot-3 }, capturas de tela e { $slot-4 } prontos para configurar, e a marca do diário embaixo
 
 site.index.solstonethejournalyouve = { $slot-1 } · o diário que você sempre quis, guardado para você
 
@@ -1322,7 +1322,7 @@ site.index.thesolstonemenuona = o menu { $slot-1 } num mac: conectado, tudo em d
 
 site.index.thewholeansweraasitcameback = a resposta inteira, como voltou
 
-site.index.weaskedclaudecodethisonceand = pedimos isto ao { $slot-1 } uma vez, e ele trabalhou a partir do diário de demonstração. a resposta aparece como voltou, e o registro próprio do diário{ $slot-2 } do que ele pediu fica registrado.
+site.index.weaskedclaudecodethisonceand.v2 = pedimos isto ao { $slot-1 } uma vez, e ele trabalhou a partir do diário de demonstração. a resposta aparece como chegou, e o próprio diário guarda o registro do que o agente pediu.
 
 site.index.whatgoesin = o que entra
 

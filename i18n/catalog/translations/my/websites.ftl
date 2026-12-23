@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = လှည့်ထား
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = ကုဒ်ဖော်စနစ် နှစ်မျိုးဖြင့် စကင်ဖတ် စစ်ဆေးထားသည်။ { $slot-1 }{ $slot-2 }{ $slot-3 } ကို ကုဒ်သွင်းထားသည်။ ပုံနှိပ်လျှင် အနည်းဆုံး ~2{ $slot-4 }cm / 0.8{ $slot-5 }in ရှိရမည်။ ဘေးပတ်လည် အလွတ်ဘောင်ကို ချန်ထားပါ။ ‘အရောင်မပြောင်းပါနှင့်၊ ပုံမဖြတ်ပါနှင့်{ $slot-6 }။ မူလ နို့နှစ်ရောင်ပုံစံက နို့နှစ်ရောင် သို့မဟုတ် အရောင်ငြိမ်သည့် မျက်နှာပြင်အတွက် ဖြစ်သည်။ ဖြူစင်သည့် မျက်နှာပြင်အတွက် ဒုတိယ အဖြူပုံစံ ရှိသည်။
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = ကုဒ်ဖော်စနစ် နှစ်မျိုးဖြင့် စကင်ဖတ် စစ်ဆေးထားသည်။ { $slot-1 }{ $slot-2 }{ $slot-3 } ကို ကုဒ်သွင်းထားသည်။ ပုံနှိပ်လျှင် အနည်းဆုံး ~2{ $slot-4 }cm / 0.8{ $slot-5 }in ရှိရမည်။ ဘေးပတ်လည် အလွတ်ဘောင်ကို ချန်ထားပါ။ အရောင်မပြောင်းပါနှင့်၊ ပုံမဖြတ်ပါနှင့်။ မူလ နို့နှစ်ရောင်ပုံစံက နို့နှစ်ရောင် သို့မဟုတ် အရောင်ငြိမ်သည့် မျက်နှာပြင်အတွက် ဖြစ်သည်။ ဖြူစင်သည့် မျက်နှာပြင်အတွက် ဒုတိယ အဖြူပုံစံ ရှိသည်။
 
 site.brand.secondaryonlyforpurewhitesurfaces = ဒုတိယပုံစံ၊ ဖြူစင်သော မျက်နှာပြင်များအတွက်သာ
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = လိုဂိုကို { $sl
 
 site.brand.thelogofullcoloronlight = လိုဂို အရောင်စုံ { $slot-1 } နောက်ခံအလင်းပေါ်တွင်
 
-site.brand.thelogosbeams = လိုဂိုရှိ ‘ရောင်ခြည်များ{ $slot-1 }
+site.brand.thelogosbeams.v2 = လိုဂိုရှိ ရောင်ခြည်များ
 
 site.brand.theseassetsarefreetousefor = ဤဖိုင်များကို သတင်းအတွက်၊ { $slot-1 } အကြောင်း ရေးရန်၊ အခြားစနစ်နှင့် ချိတ်ဆက်ရန်၊ ပရောဂျက်တစ်ခုက { $slot-2 } နှင့် အလုပ်လုပ်ကြောင်း ပြရန် အခမဲ့သုံးနိုင်သည်။ အကောင့်၊ ဖောင်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းခြင်း မလိုပါ။ လိုသလောက် ယူသုံးပါ။
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 } လိုဂိုကို မျက်နှာပြင်တိုင်းတွင် တစ်ပုံစံတည်း သုံးသည်။ { $slot-2 }#E8913A{ $slot-3 } အဝိုင်းနှင့် { $slot-4 }#FFCC33{ $slot-5 } ရောင်ခြည်များ ပါသည်။ လိုဂိုက ရုပ်ပုံဖြစ်သဖြင့် စာသားအရောင်ကွာခြားမှု စည်းမျဉ်း (WCAG SC 1.4.3) မသက်ရောက်ပါ။ နို့နှစ်ရောင်နှင့် အဖြူပေါ်တွင် sol လိမ္မော်ရောင်ကို သုံးနိုင်သည်။ လိမ္မော်ရောင် { $slot-6 }စာသား{ $slot-7 } မူ ကွာခြားသည်။ နောက်ခံအလင်းပေါ်တွင် စာလုံးအရွယ်အလိုက် ရွေးရသည်။ လင့်ခ်များအပါအဝင် သာမန်အရွယ် လိမ္မော်ရောင် စာသားအတွက် { $slot-8 }#A15F17{ $slot-9 } ကို သုံးသည်။ အဖြူ၊ မျက်နှာပြင်သုံး နို့နှစ်ရောင်နှင့် ပြားသုံး နို့နှစ်ရောင်ပေါ်တွင် 4.5:1 ကျော်သည်။ ရွေးထားကြောင်းပြသော ဘောင်နှင့် စာလုံးကြီးများအတွက် 3:1 ကျော်သည့် လိမ္မော်ရောင်မင် { $slot-10 }#B06A1A{ $slot-11 } ကို သုံးနိုင်သည်။ နောက်ခံအမှောင်ပေါ်တွင် စည်းမျဉ်း ပြောင်းသွားသည်။ sol လိမ္မော်ရောင် { $slot-12 }#E8913A{ $slot-13 } က 7.08:1 ရှိပြီး 4.5:1 ကို ကျော်သည်။
 
-site.brand.thesolstonelogoisthesunitself = { $slot-1 } လိုဂိုသည် နေကိုယ်တိုင်ကို ပုံဖော်ထားခြင်း ဖြစ်သည်။ အတွင်း၌ မည်သည့်အရာမျှ မထည့်ထားသည့် အဖွင့်အဝိုင်းပတ်လည်တွင် ရောင်ခြည် ဆယ်ချောင်း ရှိသည်။ { $slot-2 }ကုမ္ပဏီ စာလုံးအမှတ်အသား{ $slot-3 } တွင် ရောင်ခြည်နှင့် အဝိုင်း အတူတူပါပြီး "pbc" ထည့်ရန် ပိုကျယ်သည်။ { $slot-4 } ရှိ ‘အဝိုင်း{ $slot-5 } ကို ရည်ရွယ်ချက်ရှိရှိ ဖွင့်ထားခြင်း ဖြစ်သည်။ နောက်တွင် ဘောင် သို့မဟုတ် ခံပြား မလိုပါ။
+site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } လိုဂိုသည် နေကိုယ်တိုင်ကို ပုံဖော်ထားခြင်း ဖြစ်သည်။ အတွင်း၌ မည်သည့်အရာမျှ မထည့်ထားသည့် အဖွင့်အဝိုင်းပတ်လည်တွင် ရောင်ခြည် ဆယ်ချောင်း ရှိသည်။ { $slot-2 }ကုမ္ပဏီ စာလုံးအမှတ်အသား{ $slot-3 } တွင် ရောင်ခြည်နှင့် အဝိုင်း အတူတူပါပြီး "pbc" ထည့်ရန် ပိုကျယ်သည်။ { $slot-4 } ရှိ အဝိုင်းကို ရည်ရွယ်ချက်ရှိရှိ ဖွင့်ထားခြင်း ဖြစ်သည်။ နောက်တွင် ဘောင် သို့မဟုတ် ခံပြား မလိုပါ။
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } ၏ လိုဂို၊ အမှတ်အသားတွဲ၊ အက်ပ်အိုင်ကွန်၊ အရောင်နှင့် စာသားများ။ အခမဲ့သုံးနိုင်သည်။ အကောင့်ဖွင့်ရန်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းရန် မလိုပါ။ ဤစာမျက်နှာသည် အခြားသူ၏ ဆာဗာမှ မည်သည့်အရာမျှ မရယူပါ။
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } ၏ လိုဂို၊ အမှတ်အသားတွဲ၊ အက်ပ်အိုင်ကွန်၊ အရောင်နှင့် စာသားများ။ သတင်းအတွက်၊ { $slot-2 } အကြောင်း ရေးရန်၊ သင့်ပရောဂျက်က ၎င်းနှင့် အလုပ်လုပ်ကြောင်း ပြရန် လိုသလောက် ယူသုံးပါ။ အကောင့်၊ ဖောင်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းခြင်း မလိုပါ။
 
-site.brand.thesolstonelogosringagraphic = { $slot-1 } လိုဂိုရှိ ‘အဝိုင်း{ $slot-2 } (စာသားမဟုတ်ဘဲ ရုပ်ပုံဖြစ်သောကြောင့် စာသားအရောင်ကွာခြားမှု စည်းမျဉ်း မသက်ရောက်ပါ)။ အလှဆင်ရန်သာ
+site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } လိုဂိုရှိ အဝိုင်း (စာသားမဟုတ်ဘဲ ရုပ်ပုံဖြစ်သောကြောင့် စာသားအရောင်ကွာခြားမှု စည်းမျဉ်း မသက်ရောက်ပါ)။ အလှဆင်ရန်သာ
 
-site.brand.thesolstonelogostackedoversolstoneapp = { $slot-1 } လိုဂိုကို Comfortaa Bold ဖြင့် ရေးထားသည့် { $slot-2 }{ $slot-3 }{ $slot-4 } ၏ အပေါ်တွင် ထားသည်။ အဝတ်အစား၊ စတစ်ကာနှင့် ပုံနှိပ်မှုအတွက် စနစ်ထဲရှိ ပထမဆုံး အမှတ်အသားတွဲ ဖြစ်သည်။ မျက်နှာပြင်တိုင်းတွင် အရောင်စုံ သုံးပါ။ လိုဂိုသည် စာလုံးအမှတ်အသား ဖြစ်သောကြောင့် နို့နှစ်ရောင် { $slot-5 } နောက်ခံအလင်းပေါ်တွင် အမှတ်တံဆိပ် လိမ္မော်ရောင်ကို သုံးနိုင်သည်။ မှောင်သော အဝတ်ပေါ်တွင် အဖြူသုံးပါ။ ရောင်ခြည်နှင့် URL ကို အတူထားပါ { $slot-6 } ‘ပုံမဖြတ်ပါနှင့်{ $slot-7 }။
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } လိုဂိုကို Comfortaa Bold ဖြင့် ရေးထားသည့် { $slot-2 }{ $slot-3 }{ $slot-4 } ၏ အပေါ်တွင် ထားသည်။ အဝတ်အစား၊ စတစ်ကာနှင့် ပုံနှိပ်မှုအတွက် စနစ်ထဲရှိ ပထမဆုံး အမှတ်အသားတွဲ ဖြစ်သည်။ မျက်နှာပြင်တိုင်းတွင် အရောင်စုံ သုံးပါ။ လိုဂိုသည် စာလုံးအမှတ်အသား ဖြစ်သောကြောင့် နို့နှစ်ရောင် { $slot-5 } အရောင်ဖျော့သည့် နောက်ခံပေါ်တွင် အမှတ်တံဆိပ် လိမ္မော်ရောင်ကို သုံးနိုင်သည်။ မှောင်သော အဝတ်ပေါ်တွင် အဖြူသုံးပါ။ ရောင်ခြည်နှင့် URL ကို အတူထားပါ { $slot-6 } ပုံမဖြတ်ပါနှင့်။
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } အရောင်စု။ { $slot-2 } စာလုံးအမှတ်အသားတွင်လည်း တူညီသည့် ရွှေရောင်နှင့် လိမ္မော်ရောင် သုံးသည်။
 
@@ -1184,7 +1184,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = အကြောင�
 
 site.custodybrowser.written = ရေးသိမ်းပြီး
 
-site.custodybrowser.yourjournalreportsoneveryfileit = သင့်ဂျာနယ်သည် ဖိုင်တစ်ခုစီအတွက် အကြောင်းပြန်သည်။ နေရာအချက်အလက်သည် ရှိပြီးသား ဖြစ်သည်။ မျက်နှာပြင်ဖိုင်မှာမူ ‘ရောက်ပြီး၊ မရေးရသေး{ $slot-1 } ဖြစ်သည်။
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = သင့်ဂျာနယ်သည် ဖိုင်တစ်ခုစီ၏ အခြေအနေကို ဖော်ပြသည်။ နေရာအချက်အလက်သည် ရှိပြီးသား ဖြစ်သည်။ မျက်နှာပြင်ဖိုင်ကိုမူ လက်ခံရရှိခဲ့သော်လည်း ရေးသွင်းခြင်း မရှိခဲ့ပါ။
 
 site.daygroundplayground.afternoon = နေ့လယ်ပိုင်း
 
@@ -1664,7 +1664,7 @@ site.features.aconnectedagentcansuggestacorrection = တစ်စုံတစ်
 
 site.features.adayontheroadplaceby = လမ်းခရီးတွင် ကုန်ဆုံးခဲ့သည့် တစ်နေ့တာ၊ တစ်နေရာချင်း။
 
-site.features.adaysplacesonthejournal = 'တစ်နေ့တာ{ $slot-1 } ၏ နေရာများကို 'ဂျာနယ်{ $slot-2 } မြေပုံပေါ်တွင် ပြထားသည်
+site.features.adaysplacesonthejournal.v2 = တစ်နေ့တာ၏ နေရာများကို ဂျာနယ်၏ မြေပုံပေါ်တွင် ပြထားသည်
 
 site.features.adirectorylistingofonedayin = နမူနာ ဂျာနယ်ထဲရှိ တစ်နေ့တာ ဖိုင်လမ်းညွှန် စာရင်း
 
@@ -1708,13 +1708,13 @@ site.features.alwaysencryptedintransitwhatadevice = ပို့ဆောင်�
 
 site.features.amapofyourdaysthatnever = မြေပုံ ဝန်ဆောင်မှုကို မည်သည့်အခါမျှ မတောင်းသည့် တစ်နေ့ချင်း မြေပုံ{ $slot-1 }#{ $slot-2 }
 
-site.features.ameetingssummaryrewrittenaftera = 'အစည်းအဝေး{ $slot-1 } အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-2 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-3 } ဟု မှတ်သားထားသည်။
+site.features.ameetingssummaryrewrittenaftera.v2 = အစည်းအဝေး အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-1 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-2 } ဟု မှတ်သားထားသည်။
 
 site.features.ameetingtranscripteachlinewithwho = အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီတွင် ပြောသူ ပါသည်
 
 site.features.amisheardnamecanstillfindthe = နာမည် ကြားမှားသော်လည်း လူကို ရှာနိုင်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal = ဂျာနယ်ထဲရှိ 'အေးဂျင့်{ $slot-1 } ၏ အမှတ်တရများ၊ တစ်ခုစီတွင် ဖျက်ခလုတ် ပါရှိသည်။
+site.features.anagentsmemoriesinthejournal.v2 = ဂျာနယ်ထဲရှိ အေးဂျင့်၏ အမှတ်တရများ၊ တစ်ခုစီတွင် ဖျက်ခလုတ် ပါရှိသည်။
 
 site.features.androidwatchwhere = android လက်ပတ်နာရီ
 
@@ -1728,7 +1728,7 @@ site.features.annespageinthedemojournal = နမူနာ ဂျာနယ်ထ�
 
 site.features.anydevice = မည်သည့်စက်မဆို
 
-site.features.apersonspageinthejournal = 'လူတစ်ဦး{ $slot-1 } ၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ
+site.features.apersonspageinthejournal.v2 = လူတစ်ဦး၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ
 
 site.features.apictureattheminuteitwas = ဓာတ်ပုံတစ်ပုံ၊ ရိုက်ခဲ့သည့် မိနစ်အတိုင်း။
 
@@ -1918,15 +1918,15 @@ site.features.seehoweachsolstoneappdoesthese = { $slot-1 } အက်ပ်တစ
 
 site.features.seeitinajournalacall = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ စာတစ်ကြောင်းစီတွင် ပြောသူ ဖော်ပြထားသည့် ဖုန်းပြောဆိုချက်။
 
-site.features.seeitinajournaladay = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'တစ်နေ့တာ{ $slot-1 } ၏ နေရာများကို 'ဂျာနယ်{ $slot-2 } မြေပုံပေါ်တွင် ပြထားသည်။
+site.features.seeitinajournaladay.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ တစ်နေ့တာ၏ နေရာများကို ဂျာနယ်၏ မြေပုံပေါ်တွင် ပြထားသည်။
 
 site.features.seeitinajournalameeting = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီတွင် ပြောသူ ပါသည်။
 
-site.features.seeitinajournalameetingx4ba371bb = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'အစည်းအဝေး{ $slot-1 } အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-2 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-3 } ဟု မှတ်သားထားသည်။
+site.features.seeitinajournalameetingx4ba371bb.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အစည်းအဝေး အနှစ်ချုပ်ကို ပြင်ဆင်ပြီးမှ ပြန်ရေးထားသည်။ { $slot-1 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-2 } ဟု မှတ်သားထားသည်။
 
-site.features.seeitinajournalanagent = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'အေးဂျင့်{ $slot-1 } ၏ အမှတ်တရများကို ဂျာနယ်တွင် ပြထားသည်။ တစ်ခုစီတွင် ဖျက်ခလုတ် ပါသည်။
+site.features.seeitinajournalanagent.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အေးဂျင့်၏ အမှတ်တရများကို ဂျာနယ်တွင် ပြထားသည်။ တစ်ခုစီတွင် ဖျက်ခလုတ် ပါသည်။
 
-site.features.seeitinajournalaperson = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'လူတစ်ဦး{ $slot-1 } ၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ။
+site.features.seeitinajournalaperson.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ လူတစ်ဦး၏ ဂျာနယ်စာမျက်နှာနှင့် သူမအတွက် ရွေးထားသော ဓာတ်ပုံ။
 
 site.features.seeitinajournalapicture = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်ထဲရှိ ဓာတ်ပုံတစ်ပုံနှင့် ပုံစာ။
 
@@ -1940,25 +1940,25 @@ site.features.seeitinajournalquotessaid = ဂျာနယ်ထဲတွင် �
 
 site.features.seeitinajournalsearchresults = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ နမူနာ ဂျာနယ်ထဲရှိ Romeo ရှာဖွေမှု ရလဒ်များ။
 
-site.features.seeitinajournalthejournal = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ထည့်သွင်းရန် စာမျက်နှာ။
+site.features.seeitinajournalthejournal.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ ထည့်သွင်းရန် စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx1233b6ba = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ။
+site.features.seeitinajournalthejournalx1233b6ba.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ ကွန်ရက်စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx7e394e7e = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ အရန်သိမ်း စာမျက်နှာ။
+site.features.seeitinajournalthejournalx7e394e7e.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ အရန်သိမ်း စာမျက်နှာ။
 
-site.features.seeitinajournalthejournalx897fd444 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ ထုတ်ယူရန် ခလုတ်။
+site.features.seeitinajournalthejournalx897fd444.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ ထုတ်ယူရန် ခလုတ်။
 
-site.features.seeitinajournalthejournalxcef07bc4 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ။
+site.features.seeitinajournalthejournalxcef07bc4.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ။
 
-site.features.seeitinajournalthejournalxd037b82f = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ 'ဂျာနယ်{ $slot-1 } ၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ။
+site.features.seeitinajournalthejournalxd037b82f.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ ဂျာနယ်၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ။
 
-site.features.seeitinajournalthejournalxed61775e = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ။
+site.features.seeitinajournalthejournalxed61775e.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ စက်တွင်းကို သုံးနေသည့် ဂျာနယ်၏ စဉ်းစားမှုစာမျက်နှာ။
 
 site.features.seeitinajournaltheleave = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အခြားအသံများ ချန်ထားရန် ဆက်တင်။
 
 site.features.seeitinajournaltheways = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ အေးဂျင့်တစ်ခုက ဂျာနယ်ကို ဆက်သွယ်နိုင်သည့် နည်းများ။
 
-site.features.seeitinajournalyourjournal = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုများကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ။
+site.features.seeitinajournalyourjournal.v2 = ဂျာနယ်ထဲတွင် ကြည့်ပါ။ { $slot-1 } vault တစ်ခုထဲမှ မှတ်စုများကို သင့်ဂျာနယ်က ပြန်ပြောပြထားပုံ။
 
 site.features.show = ပြ
 
@@ -1994,7 +1994,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ဤအချက် မ�
 
 site.features.theaudiowhatyourjournalrecognizedin = အသံ၊ ထိုအထဲမှ သင့်ဂျာနယ် မှတ်မိသိရှိသည့်အရာ၊ ဂျာနယ် အနှစ်ချုပ်နှင့် ကိုယ်တိုင် ပြင်ဆင်ချက်များကို သီးခြား သိမ်းသည်။
 
-site.features.thedemojournals2025asa = 'နမူနာ ဂျာနယ်{ $slot-1 } ၏ နှစ် 2025 ကို နေ့အကွက်များဖြင့် ပြသည်။ တစ်နေ့စီတွင် သိမ်းထားသည့် လုပ်ဆောင်ချက် အရေအတွက်အလိုက် အရောင်ခြယ်ထားသည်။
+site.features.thedemojournals2025asa.v2 = နမူနာ ဂျာနယ်၏ နှစ် 2025 ကို နေ့အကွက်များဖြင့် ပြသည်။ တစ်နေ့စီတွင် သိမ်းထားသည့် လုပ်ဆောင်ချက် အရေအတွက်အလိုက် အရောင်ခြယ်ထားသည်။
 
 site.features.thedemojournalsuniquemark = နမူနာ ဂျာနယ်၏ သီးသန့် အမှတ်အသား။
 
@@ -2002,29 +2002,29 @@ site.features.thedemoyeareachdaycoloredby = နမူနာ နှစ်၊ န�
 
 site.features.thefulllist = စာရင်း အပြည့်အစုံ
 
-site.features.thejournalsbackuppage = 'ဂျာနယ်{ $slot-1 } ၏ အရန်သိမ်း စာမျက်နှာ
+site.features.thejournalsbackuppage.v2 = ဂျာနယ်၏ အရန်သိမ်း စာမျက်နှာ
 
-site.features.thejournalsexportcontrol = 'ဂျာနယ်{ $slot-1 } ၏ ထုတ်ယူရန် ခလုတ်
+site.features.thejournalsexportcontrol.v2 = ဂျာနယ်၏ ထုတ်ယူရန် ခလုတ်
 
-site.features.thejournalsimportpage = 'ဂျာနယ်{ $slot-1 } ၏ ထည့်သွင်းရန် စာမျက်နှာ
+site.features.thejournalsimportpage.v2 = ဂျာနယ်၏ ထည့်သွင်းရန် စာမျက်နှာ
 
 site.features.thejournalsmarkalwaysconfirmit = ဂျာနယ်၏ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ။
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = ဂျာနယ်၏ အမှတ်အသား။ ကိုယ့်ဂျာနယ် ဟုတ်ကြောင်း အမြဲ အတည်ပြုပါ{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand = 'ဂျာနယ်{ $slot-1 } ၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ
+site.features.thejournalsmarktwoiconsand.v2 = ဂျာနယ်၏ အမှတ်အသား၊ အိုင်ကွန်နှစ်ခုနှင့် crablike၊ cosmos စကားလုံးများ
 
-site.features.thejournalsnetworkpage = 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ
+site.features.thejournalsnetworkpage.v2 = ဂျာနယ်၏ ကွန်ရက်စာမျက်နှာ
 
-site.features.thejournalsnetworkpageyourown = 'ဂျာနယ်{ $slot-1 } ၏ ကွန်ရက်စာမျက်နှာ။ ကိုယ်ပိုင်ကွန်ရက် သို့မဟုတ် သီးသန့်ကွန်ရက်။
+site.features.thejournalsnetworkpageyourown.v2 = ဂျာနယ်၏ ကွန်ရက်စာမျက်နှာ။ ကိုယ်ပိုင်ကွန်ရက် သို့မဟုတ် သီးသန့်ကွန်ရက်။
 
-site.features.thejournalsretentionsettings = 'ဂျာနယ်{ $slot-1 } ၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ
+site.features.thejournalsretentionsettings.v2 = ဂျာနယ်၏ သိမ်းထားမည့်ကာလ ဆက်တင်များ
 
-site.features.thejournalssummaryofwednesday22 = နမူနာ ဂျာနယ်ထဲရှိ 'ဂျာနယ်{ $slot-1 } ၏ အောက်တိုဘာ 22 ရက် ဗုဒ္ဓဟူးနေ့ အနှစ်ချုပ်။ အောက်တွင် 'ညနေခင်း{ $slot-2 } လုပ်ဆောင်ချက်များ ပါသည်။
+site.features.thejournalssummaryofwednesday22.v2 = နမူနာ ဂျာနယ်ထဲရှိ ဂျာနယ်၏ အောက်တိုဘာ 22 ရက် ဗုဒ္ဓဟူးနေ့ အနှစ်ချုပ်။ အောက်တွင် ညနေခင်း လုပ်ဆောင်ချက်များ ပါသည်။
 
-site.features.thejournalsthinkingpagelocalactive = 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ။ စက်တွင်းကို သုံးနေသည်။ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် ကိုယ်ပိုင် မော်ဒယ်ကို ပိတ်ထားသည်။
+site.features.thejournalsthinkingpagelocalactive.v2 = ဂျာနယ်၏ စဉ်းစားမှုစာမျက်နှာ။ စက်တွင်းကို သုံးနေသည်။ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုနှင့် ကိုယ်ပိုင် မော်ဒယ်ကို ပိတ်ထားသည်။
 
-site.features.thejournalsthinkingpagewithlocal = စက်တွင်းကို သုံးနေသည့် 'ဂျာနယ်{ $slot-1 } ၏ စဉ်းစားမှုစာမျက်နှာ
+site.features.thejournalsthinkingpagewithlocal.v2 = စက်တွင်းကို သုံးနေသည့် ဂျာနယ်၏ စဉ်းစားမှုစာမျက်နှာ
 
 site.features.theleaveoutothervoicessetting = အခြားအသံများ ချန်ထားရန် ဆက်တင်
 
@@ -2046,7 +2046,7 @@ site.features.thesolstoneextensiontakesintextnot = { $slot-1 } အက်ပ်�
 
 site.features.thesourcesyouaddtoyourjournal = သင့်ဂျာနယ်ထဲ ထည့်ထားသော ရင်းမြစ်များကို စာသားအတိုင်း သိမ်းပြီး ဖန်တီးထားသည့် အနှစ်ချုပ်များကို အမြဲ သီးခြား ထားသည်။
 
-site.features.thethatsnotrightmenuon = အစည်းအဝေးပေါ်ရှိ { $slot-1 }'ဤအချက်{ $slot-2 } မမှန်ပါ{ $slot-3 } မီနူးနှင့် ရွေးချယ်စရာ သုံးခု
+site.features.thethatsnotrightmenuon.v2 = အစည်းအဝေးပေါ်ရှိ { $slot-1 }ဤအချက် မမှန်ပါ{ $slot-2 } မီနူးနှင့် ရွေးချယ်စရာ သုံးခု
 
 site.features.thethreeplacesthinkingcanrunwith = စဉ်းစားမှု လည်ပတ်နိုင်သည့် နေရာ သုံးခု။ စက်တွင်းကို သုံးနေသည်။ မော်ဒယ်ဆီ တောင်းဆိုချက်များက သင့်ဂျာနယ် ရှိသည့် ကွန်ပျူတာပေါ်တွင်သာ ရှိသည်။
 
@@ -2144,7 +2144,7 @@ site.features.yourjournalisjustafolderyou = သင့်ဂျာနယ်သည
 
 site.features.yourjournalisjustafolderyouxd4cfecad = သင့်ဂျာနယ်သည် ကိုယ်တိုင် သိမ်းထားသည့် ဖိုင်တွဲတစ်ခုသာ ဖြစ်သည်{ $slot-1 }#{ $slot-2 }
 
-site.features.yourjournalsaccountofnotesfrom = { $slot-2 } vault တစ်ခုထဲမှ မှတ်စုများကို 'သင့်ဂျာနယ်{ $slot-1 } က ပြန်ပြောပြထားပုံ
+site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 } vault တစ်ခုထဲမှ မှတ်စုများကို သင့်ဂျာနယ်က ပြန်ပြောပြထားပုံ
 
 site.features.yourownnetworkbydefaultprivatenetwork = မူလအတိုင်းဆိုလျှင် ကိုယ်ပိုင်ကွန်ရက်ကို သုံးသည်။ မည်သည့်နေရာမှမဆို ဆက်သွယ်လိုလျှင် သီးသန့်ကွန်ရက်ကို သုံးပါ။
 
@@ -2526,7 +2526,7 @@ site.featuresevidence.acallwitheachlineattributedto = စာတစ်ကြေ�
 
 site.featuresevidence.acallwithhisbrothertwovoices = အစ်ကို သို့မဟုတ် ညီနှင့် ဖုန်းပြောဆိုချက်။ အသံနှစ်ခု၊ တစ်ကြောင်းစီတွင် သက်ဆိုင်ရာ ပြောသူ ပါသည်။
 
-site.featuresevidence.ameetingsaccountintheowner = 'အစည်းအဝေး{ $slot-1 } အကြောင်းကို 'ပိုင်ရှင်{ $slot-2 } ကိုယ်တိုင် ပြောထားသည့် စကားနှင့် ဖော်ပြပြီး { $slot-3 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-4 } ဟု မှတ်သားထားသည်။
+site.featuresevidence.ameetingsaccountintheowner.v2 = အစည်းအဝေးအကြောင်းကို ပိုင်ရှင်ကိုယ်တိုင် ပြောထားသည့် စကားနှင့် ဖော်ပြပြီး { $slot-1 }ကိုယ်တိုင် ပြင်ဆင်ထားသည်{ $slot-2 } ဟု မှတ်သားထားသည်။
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = အစည်းအဝေး အသံမှ ကူးထားသည့်စာ၊ တစ်ကြောင်းချင်းစီတွင် ပြောသူ ပါသည်
 
@@ -2564,7 +2564,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }ကို
 
 site.featuresevidence.seeitinajournal = ဂျာနယ်ထဲတွင် ကြည့်ပါ
 
-site.featuresevidence.thejournalssummaryofameeting = အစည်းအဝေးတစ်ခုအတွက် 'ဂျာနယ်{ $slot-1 } ၏ အနှစ်ချုပ်
+site.featuresevidence.thejournalssummaryofameeting.v2 = အစည်းအဝေးတစ်ခုအတွက် ဂျာနယ်၏ အနှစ်ချုပ်
 
 site.featuresevidence.thejournalssummaryoftheafternoon = နေ့လယ်ပိုင်း အစည်းအဝေးအတွက် ဂျာနယ် အနှစ်ချုပ်။ စကားလုံးများ၏ ဘေးတွင် ရှိပြီး မည်သည့်အခါမျှ အစားမထိုးပါ။
 
@@ -2788,7 +2788,7 @@ site.index.solstoneonanandroidphone = { $slot-2 } ဖုန်းပေါ်ရ
 
 site.index.solstoneonanapplewatch = { $slot-2 } ပေါ်ရှိ { $slot-1 }။ 2m ကြာ လုပ်ဆောင်နေပြီး ရပ်ရန် ခလုတ် ပါသည်။
 
-site.index.solstoneonaniphonegoodafternoonaudio = { $slot-1 } ကို { $slot-2 } ပေါ်တွင် ပြထားသည်။ နေ့လယ်ခင်း နှုတ်ဆက်စာ၊ အသံ ဖွင့်ထားသည်။ တည်နေရာ၊ မျက်နှာပြင်၊ ပြက္ခဒိန်၊ { $slot-3 }၊ မျက်နှာပြင်ပုံနှင့် { $slot-4 } ကို စီစဉ်နိုင်သည်။ အောက်တွင် 'ဂျာနယ်{ $slot-5 } အမှတ်အသား ပါသည်။
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-1 } ကို { $slot-2 } ပေါ်တွင် ပြထားသည်။ နေ့လယ်ခင်း နှုတ်ဆက်စာ၊ အသံ ဖွင့်ထားသည်။ တည်နေရာ၊ မျက်နှာပြင်၊ ပြက္ခဒိန်၊ { $slot-3 }၊ မျက်နှာပြင်ပုံနှင့် { $slot-4 } တို့ကို ပြင်ဆင်သတ်မှတ်ရန် အဆင်သင့်ဖြစ်နေသည်။ အောက်တွင် ဂျာနယ်၏ အမှတ်အသား ပါသည်။
 
 site.index.solstonethejournalyouve = { $slot-1 } · အမြဲ လိုချင်ခဲ့သည့် ဂျာနယ်၊ သင့်အတွက် သိမ်းထားပေးသည်
 
@@ -2806,7 +2806,7 @@ site.index.thesolstonemenuona = mac ပေါ်ရှိ { $slot-1 } မီန�
 
 site.index.thewholeansweraasitcameback = ပြန်ရသည့်အတိုင်း အဖြေ အပြည့်အစုံ
 
-site.index.weaskedclaudecodethisonceand = { $slot-1 } ကို ဤမေးခွန်း တစ်ခါမေးခဲ့ရာ နမူနာဂျာနယ်ကို သုံးပြီး ဖြေခဲ့သည်။ ပြန်ရသည့် အဖြေကို အတိုင်းသား ပြထားသည်။ မေးခဲ့သည်များကို 'ဂျာနယ်{ $slot-2 } ကိုယ်ပိုင် မှတ်တမ်းတွင် သိမ်းထားသည်။
+site.index.weaskedclaudecodethisonceand.v2 = { $slot-1 } ကို ဤမေးခွန်း တစ်ခါမေးခဲ့ရာ နမူနာဂျာနယ်ကို သုံးပြီး ဖြေခဲ့သည်။ ပြန်ရသည့် အဖြေကို အတိုင်းသား ပြထားသည်။ အေးဂျင့်က မေးခဲ့သည်များကို ဂျာနယ်၏ ကိုယ်ပိုင် မှတ်တမ်းတွင် သိမ်းထားသည်။
 
 site.index.whatgoesin = ဝင်လာသည့်အရာများ
 

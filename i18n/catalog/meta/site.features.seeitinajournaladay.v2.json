@@ -1,0 +1,17 @@
+{
+  "description": "Website copy.",
+  "context": "features.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 264,
+  "source_revision": "1d0d16bd1f643461c14c861f23d11832be18c9e26a65732b891e1befa89232dd",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": []
+}

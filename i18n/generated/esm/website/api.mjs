@@ -455,8 +455,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.scanverifiedwithtwodecodersencodessolstone": {
-    resourceKey: "m736974652e6272616e642e7363616e76657269666965647769746874776f6465636f64657273656e636f646573736f6c73746f6e65",
+  "site.brand.scanverifiedwithtwodecodersencodessolstone.v2": {
+    resourceKey: "m736974652e6272616e642e7363616e76657269666965647769746874776f6465636f64657273656e636f646573736f6c73746f6e652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -635,8 +635,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.thelogosbeams": {
-    resourceKey: "m736974652e6272616e642e7468656c6f676f736265616d73",
+  "site.brand.thelogosbeams.v2": {
+    resourceKey: "m736974652e6272616e642e7468656c6f676f736265616d732e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -653,8 +653,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.thesolstonelogoisthesunitself": {
-    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f697374686573756e697473656c66",
+  "site.brand.thesolstonelogoisthesunitself.v2": {
+    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f697374686573756e697473656c662e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -671,14 +671,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.thesolstonelogosringagraphic": {
-    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f7372696e676167726170686963",
+  "site.brand.thesolstonelogosringagraphic.v2": {
+    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f7372696e6761677261706869632e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.brand.thesolstonelogostackedoversolstoneapp": {
-    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f737461636b65646f766572736f6c73746f6e65617070",
+  "site.brand.thesolstonelogostackedoversolstoneapp.v2": {
+    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f737461636b65646f766572736f6c73746f6e656170702e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -3611,8 +3611,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.custodybrowser.yourjournalreportsoneveryfileit": {
-    resourceKey: "m736974652e637573746f647962726f777365722e796f75726a6f75726e616c7265706f7274736f6e657665727966696c656974",
+  "site.custodybrowser.yourjournalreportsoneveryfileit.v2": {
+    resourceKey: "m736974652e637573746f647962726f777365722e796f75726a6f75726e616c7265706f7274736f6e657665727966696c6569742e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5058,8 +5058,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.adaysplacesonthejournal": {
-    resourceKey: "m736974652e66656174757265732e6164617973706c616365736f6e7468656a6f75726e616c",
+  "site.features.adaysplacesonthejournal.v2": {
+    resourceKey: "m736974652e66656174757265732e6164617973706c616365736f6e7468656a6f75726e616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5190,8 +5190,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.ameetingssummaryrewrittenaftera": {
-    resourceKey: "m736974652e66656174757265732e616d656574696e677373756d6d61727972657772697474656e616674657261",
+  "site.features.ameetingssummaryrewrittenaftera.v2": {
+    resourceKey: "m736974652e66656174757265732e616d656574696e677373756d6d61727972657772697474656e6166746572612e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5208,8 +5208,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.anagentsmemoriesinthejournal": {
-    resourceKey: "m736974652e66656174757265732e616e6167656e74736d656d6f72696573696e7468656a6f75726e616c",
+  "site.features.anagentsmemoriesinthejournal.v2": {
+    resourceKey: "m736974652e66656174757265732e616e6167656e74736d656d6f72696573696e7468656a6f75726e616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5250,8 +5250,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.apersonspageinthejournal": {
-    resourceKey: "m736974652e66656174757265732e61706572736f6e7370616765696e7468656a6f75726e616c",
+  "site.features.apersonspageinthejournal.v2": {
+    resourceKey: "m736974652e66656174757265732e61706572736f6e7370616765696e7468656a6f75726e616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5874,8 +5874,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.seeitinajournaladay": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c61646179",
+  "site.features.seeitinajournaladay.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c616461792e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5886,20 +5886,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.seeitinajournalameetingx4ba371bb": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c616d656574696e67783462613337316262",
+  "site.features.seeitinajournalameetingx4ba371bb.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c616d656574696e677834626133373162622e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalanagent": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c616e6167656e74",
+  "site.features.seeitinajournalanagent.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c616e6167656e742e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalaperson": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c61706572736f6e",
+  "site.features.seeitinajournalaperson.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c61706572736f6e2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5940,44 +5940,44 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournal": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c",
+  "site.features.seeitinajournalthejournal.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalx1233b6ba": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c783132333362366261",
+  "site.features.seeitinajournalthejournalx1233b6ba.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7831323333623662612e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalx7e394e7e": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c783765333934653765",
+  "site.features.seeitinajournalthejournalx7e394e7e.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7837653339346537652e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalx897fd444": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c783839376664343434",
+  "site.features.seeitinajournalthejournalx897fd444.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7838393766643434342e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalxcef07bc4": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c786365663037626334",
+  "site.features.seeitinajournalthejournalxcef07bc4.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7863656630376263342e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalxd037b82f": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c786430333762383266",
+  "site.features.seeitinajournalthejournalxd037b82f.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7864303337623832662e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.seeitinajournalthejournalxed61775e": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c786564363137373565",
+  "site.features.seeitinajournalthejournalxed61775e.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c7468656a6f75726e616c7865643631373735652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -5994,8 +5994,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.seeitinajournalyourjournal": {
-    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c796f75726a6f75726e616c",
+  "site.features.seeitinajournalyourjournal.v2": {
+    resourceKey: "m736974652e66656174757265732e7365656974696e616a6f75726e616c796f75726a6f75726e616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6126,8 +6126,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.thedemojournals2025asa": {
-    resourceKey: "m736974652e66656174757265732e74686564656d6f6a6f75726e616c7332303235617361",
+  "site.features.thedemojournals2025asa.v2": {
+    resourceKey: "m736974652e66656174757265732e74686564656d6f6a6f75726e616c73323032356173612e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6150,20 +6150,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.thejournalsbackuppage": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736261636b757070616765",
+  "site.features.thejournalsbackuppage.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736261636b7570706167652e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsexportcontrol": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736578706f7274636f6e74726f6c",
+  "site.features.thejournalsexportcontrol.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736578706f7274636f6e74726f6c2e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsimportpage": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c73696d706f727470616765",
+  "site.features.thejournalsimportpage.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c73696d706f7274706167652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6180,44 +6180,44 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.thejournalsmarktwoiconsand": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736d61726b74776f69636f6e73616e64",
+  "site.features.thejournalsmarktwoiconsand.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736d61726b74776f69636f6e73616e642e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsnetworkpage": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736e6574776f726b70616765",
+  "site.features.thejournalsnetworkpage.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736e6574776f726b706167652e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsnetworkpageyourown": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736e6574776f726b70616765796f75726f776e",
+  "site.features.thejournalsnetworkpageyourown.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c736e6574776f726b70616765796f75726f776e2e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsretentionsettings": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c73726574656e74696f6e73657474696e6773",
+  "site.features.thejournalsretentionsettings.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c73726574656e74696f6e73657474696e67732e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalssummaryofwednesday22": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c7373756d6d6172796f667765646e65736461793232",
+  "site.features.thejournalssummaryofwednesday22.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c7373756d6d6172796f667765646e657364617932322e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsthinkingpagelocalactive": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c737468696e6b696e67706167656c6f63616c616374697665",
+  "site.features.thejournalsthinkingpagelocalactive.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c737468696e6b696e67706167656c6f63616c6163746976652e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "site.features.thejournalsthinkingpagewithlocal": {
-    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c737468696e6b696e6770616765776974686c6f63616c",
+  "site.features.thejournalsthinkingpagewithlocal.v2": {
+    resourceKey: "m736974652e66656174757265732e7468656a6f75726e616c737468696e6b696e6770616765776974686c6f63616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6282,8 +6282,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.thethatsnotrightmenuon": {
-    resourceKey: "m736974652e66656174757265732e74686574686174736e6f7472696768746d656e756f6e",
+  "site.features.thethatsnotrightmenuon.v2": {
+    resourceKey: "m736974652e66656174757265732e74686574686174736e6f7472696768746d656e756f6e2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6576,8 +6576,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.features.yourjournalsaccountofnotesfrom": {
-    resourceKey: "m736974652e66656174757265732e796f75726a6f75726e616c736163636f756e746f666e6f74657366726f6d",
+  "site.features.yourjournalsaccountofnotesfrom.v2": {
+    resourceKey: "m736974652e66656174757265732e796f75726a6f75726e616c736163636f756e746f666e6f74657366726f6d2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7747,8 +7747,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresevidence.ameetingsaccountintheowner": {
-    resourceKey: "m736974652e666561747572657365766964656e63652e616d656574696e67736163636f756e74696e7468656f776e6572",
+  "site.featuresevidence.ameetingsaccountintheowner.v2": {
+    resourceKey: "m736974652e666561747572657365766964656e63652e616d656574696e67736163636f756e74696e7468656f776e65722e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -7861,8 +7861,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.featuresevidence.thejournalssummaryofameeting": {
-    resourceKey: "m736974652e666561747572657365766964656e63652e7468656a6f75726e616c7373756d6d6172796f66616d656574696e67",
+  "site.featuresevidence.thejournalssummaryofameeting.v2": {
+    resourceKey: "m736974652e666561747572657365766964656e63652e7468656a6f75726e616c7373756d6d6172796f66616d656574696e672e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -8533,8 +8533,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.solstoneonaniphonegoodafternoonaudio": {
-    resourceKey: "m736974652e696e6465782e736f6c73746f6e656f6e616e6970686f6e65676f6f6461667465726e6f6f6e617564696f",
+  "site.index.solstoneonaniphonegoodafternoonaudio.v2": {
+    resourceKey: "m736974652e696e6465782e736f6c73746f6e656f6e616e6970686f6e65676f6f6461667465726e6f6f6e617564696f2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -8587,8 +8587,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.index.weaskedclaudecodethisonceand": {
-    resourceKey: "m736974652e696e6465782e776561736b6564636c61756465636f6465746869736f6e6365616e64",
+  "site.index.weaskedclaudecodethisonceand.v2": {
+    resourceKey: "m736974652e696e6465782e776561736b6564636c61756465636f6465746869736f6e6365616e642e7632",
     formatIntent: "text",
     arguments: [
     ],

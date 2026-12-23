@@ -215,18 +215,18 @@
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
     <script>
 (function () {
-  var F = ['[[i18n:site.custodybrowser.audio1405to1410]]', '[[i18n:site.custodybrowser.whereyouwere1405to14]]', '[[i18n:site.custodybrowser.screen1405to1410]]'];
+  var F = ['[[i18n-js:site.custodybrowser.audio1405to1410]]', '[[i18n-js:site.custodybrowser.whereyouwere1405to14]]', '[[i18n-js:site.custodybrowser.screen1405to1410]]'];
   var S = [
-    { phone: [['', '[[i18n:site.custodybrowser.onthisphone]]'], ['', '[[i18n:site.custodybrowser.onthisphone]]'], ['', '[[i18n:site.custodybrowser.onthisphone]]']], journal: [],
-      cap: '[[i18n:site.custodybrowser.fiveminutesaretakeninandwait]]' },
-    { phone: [['', '[[i18n:site.custodybrowser.onitswaystillhere]]'], ['', '[[i18n:site.custodybrowser.onitswaystillhere]]'], ['', '[[i18n:site.custodybrowser.onitswaystillhere]]']], journal: [['', '[[i18n:site.custodybrowser.checking]]'], ['', '[[i18n:site.custodybrowser.checking]]'], ['', '[[i18n:site.custodybrowser.checking]]']],
-      cap: '[[i18n:site.custodybrowser.eachfilegoestoyourjournalwith]]' },
-    { phone: [['', '[[i18n:site.custodybrowser.answeredwritten]]'], ['', '[[i18n:site.custodybrowser.answeredalreadyheld]]'], ['', '[[i18n:site.custodybrowser.answeredreceivednotwritten]]']], journal: [['', '[[i18n:site.custodybrowser.written]]'], ['', '[[i18n:site.custodybrowser.alreadyheld]]'], ['', '[[i18n:site.custodybrowser.receivednotwritten]]']],
-      cap: '[[i18n:site.custodybrowser.yourjournalreportsoneveryfileit]]' },
-    { phone: [['gone', '[[i18n:site.custodybrowser.removedfromthephone]]'], ['gone', '[[i18n:site.custodybrowser.removedfromthephone]]'], ['', '[[i18n:site.custodybrowser.keptgoesagainlater]]']], journal: [['', '[[i18n:site.custodybrowser.held]]'], ['', '[[i18n:site.custodybrowser.held]]']],
-      cap: '[[i18n:site.custodybrowser.thephonechecksitsowncopiesagain]]' },
-    { phone: [['', '[[i18n:site.custodybrowser.noanswerkept]]'], ['', '[[i18n:site.custodybrowser.noanswerkept]]'], ['', '[[i18n:site.custodybrowser.noanswerkept]]']], journal: [],
-      cap: '[[i18n:site.custodybrowser.withnoanswernothingisremovedeverything]]' }
+    { phone: [['', '[[i18n-js:site.custodybrowser.onthisphone]]'], ['', '[[i18n-js:site.custodybrowser.onthisphone]]'], ['', '[[i18n-js:site.custodybrowser.onthisphone]]']], journal: [],
+      cap: '[[i18n-js:site.custodybrowser.fiveminutesaretakeninandwait]]' },
+    { phone: [['', '[[i18n-js:site.custodybrowser.onitswaystillhere]]'], ['', '[[i18n-js:site.custodybrowser.onitswaystillhere]]'], ['', '[[i18n-js:site.custodybrowser.onitswaystillhere]]']], journal: [['', '[[i18n-js:site.custodybrowser.checking]]'], ['', '[[i18n-js:site.custodybrowser.checking]]'], ['', '[[i18n-js:site.custodybrowser.checking]]']],
+      cap: '[[i18n-js:site.custodybrowser.eachfilegoestoyourjournalwith]]' },
+    { phone: [['', '[[i18n-js:site.custodybrowser.answeredwritten]]'], ['', '[[i18n-js:site.custodybrowser.answeredalreadyheld]]'], ['', '[[i18n-js:site.custodybrowser.answeredreceivednotwritten]]']], journal: [['', '[[i18n-js:site.custodybrowser.written]]'], ['', '[[i18n-js:site.custodybrowser.alreadyheld]]'], ['', '[[i18n-js:site.custodybrowser.receivednotwritten]]']],
+      cap: '[[i18n-js:site.custodybrowser.yourjournalreportsoneveryfileit.v2]]' },
+    { phone: [['gone', '[[i18n-js:site.custodybrowser.removedfromthephone]]'], ['gone', '[[i18n-js:site.custodybrowser.removedfromthephone]]'], ['', '[[i18n-js:site.custodybrowser.keptgoesagainlater]]']], journal: [['', '[[i18n-js:site.custodybrowser.held]]'], ['', '[[i18n-js:site.custodybrowser.held]]']],
+      cap: '[[i18n-js:site.custodybrowser.thephonechecksitsowncopiesagain]]' },
+    { phone: [['', '[[i18n-js:site.custodybrowser.noanswerkept]]'], ['', '[[i18n-js:site.custodybrowser.noanswerkept]]'], ['', '[[i18n-js:site.custodybrowser.noanswerkept]]']], journal: [],
+      cap: '[[i18n-js:site.custodybrowser.withnoanswernothingisremovedeverything]]' }
   ];
   var phone = document.getElementById('phone');
   var journal = document.getElementById('journal');
@@ -239,7 +239,7 @@
   function show(i) {
     var s = S[i];
     phone.innerHTML = s.phone.map(function (st, k) { return li(F[k], st); }).join('');
-    journal.innerHTML = s.journal.length ? s.journal.map(function (st, k) { return li(F[k], st); }).join('') : '<li><span class="st gone">[[i18n:site.custodybrowser.nothingyet]]</span></li>';
+    journal.innerHTML = s.journal.length ? s.journal.map(function (st, k) { return li(F[k], st); }).join('') : '<li><span class="st gone">[[i18n-js:site.custodybrowser.nothingyet]]</span></li>';
     cap.textContent = s.caption || s.cap;
     buttons.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
   }

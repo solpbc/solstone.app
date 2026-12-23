@@ -140,7 +140,7 @@ site.brand.rgb = rgb
 
 site.brand.rotated = girado
 
-site.brand.scanverifiedwithtwodecodersencodessolstone = verificado na leitura com dois decodificadores, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. mínimo ~2{ $slot-4 }cm / 0,8{ $slot-5 }in na impressão; mantenha a zona de silêncio; não mude a cor nem recorte{ $slot-6 }. o canônico em creme é para superfícies creme ou neutras; existe um secundário branco para superfícies de branco puro.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = verificado na leitura com dois decodificadores, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. mínimo ~2{ $slot-4 }cm / 0,8{ $slot-5 }in na impressão; mantenha a zona de silêncio; não mude a cor nem recorte. o canônico em creme é para superfícies creme ou neutras; existe um secundário branco para superfícies de branco puro.
 
 site.brand.secondaryonlyforpurewhitesurfaces = secundário — só para superfícies de branco puro
 
@@ -200,21 +200,21 @@ site.brand.thelogobesidesolstonewithnodomain = o logo ao lado de { $slot-1 }{ $s
 
 site.brand.thelogofullcoloronlight = o logo, em cores { $slot-1 } no claro
 
-site.brand.thelogosbeams = os raios do logo{ $slot-1 }
+site.brand.thelogosbeams.v2 = os raios do logo
 
 site.brand.theseassetsarefreetousefor = estes recursos gráficos são livres para usar: para imprensa, para escrever sobre { $slot-1 }, para integrações e para mostrar que um projeto funciona com { $slot-2 }. sem conta, sem formulário, sem e-mail de permissão. pegue o que precisar.
 
 site.brand.thesolstonelogoisonerecipeon = o logo { $slot-1 } segue a mesma receita em todas as superfícies: um anel { $slot-2 }#E8913A{ $slot-3 } com raios { $slot-4 }#FFCC33{ $slot-5 }. o logo é um gráfico, não texto, então a regra de contraste de texto (WCAG SC 1.4.3) não alcança o logo, e o sol orange se mantém no creme e no branco. o { $slot-6 }texto{ $slot-7 } laranja é outra coisa, e no claro ele se divide pelo tamanho. texto laranja de tamanho normal, links incluídos, usa { $slot-8 }#A15F17{ $slot-9 }, que cumpre 4,5:1 no branco, no creme de superfície e no creme do tile. anéis de foco e texto grande podem usar a tinta laranja { $slot-10 }#B06A1A{ $slot-11 }, que cumpre 3:1. no escuro a regra se inverte, e o sol orange { $slot-12 }#E8913A{ $slot-13 } é o que cumpre 4,5:1, a 7,08:1.
 
-site.brand.thesolstonelogoisthesunitself = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais largos para caber "pbc" dentro. o anel do { $slot-4 }{ $slot-5 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
+site.brand.thesolstonelogoisthesunitself.v2 = o logo { $slot-1 } é o próprio sol: dez raios em volta de um anel aberto, sem nada colocado dentro. o { $slot-2 }wordmark da empresa{ $slot-3 } são os mesmos raios e o mesmo anel, desenhados mais largos para caber "pbc" dentro. o anel do { $slot-4 } fica aberto de propósito: não precisa de caixa nem de base atrás dele.
 
 site.brand.thesolstonelogolockupsappiconcolors = o logo { $slot-1 }, as composições da marca, o ícone do app, as cores e as palavras. livre para usar, sem conta nem e-mail de permissão. esta página não carrega nada do servidor de mais ninguém.
 
 site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = o logo { $slot-1 }, as composições da marca, o ícone do app, as cores e as palavras. pegue o que precisar: para imprensa, para escrever sobre { $slot-2 }, para mostrar que seu projeto funciona com ele. sem conta, sem formulário, sem e-mail de permissão.
 
-site.brand.thesolstonelogosringagraphic = o anel do logo { $slot-1 }{ $slot-2 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
+site.brand.thesolstonelogosringagraphic.v2 = o anel do logo { $slot-1 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
 
-site.brand.thesolstonelogostackedoversolstoneapp = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte{ $slot-7 }.
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte.
 
 site.brand.thesolstonepalettethesolpbcwordmark = a paleta do { $slot-1 }. o wordmark { $slot-2 } usa o mesmo ouro e o mesmo laranja.
 
@@ -656,7 +656,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = sem resposta, nada 
 
 site.custodybrowser.written = escrito
 
-site.custodybrowser.yourjournalreportsoneveryfileit = o seu diário informa sobre cada arquivo. ele já tinha a localização, e o arquivo de tela chegou, mas não foi escrito{ $slot-1 }
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = o seu diário informa sobre cada arquivo. ele já tinha a localização, e o arquivo de tela chegou, mas não foi escrito.
 
 site.daygroundplayground.afternoon = tarde
 
@@ -1350,7 +1350,7 @@ site.featuresevidence.acallwitheachlineattributedto = uma chamada com cada fala 
 
 site.featuresevidence.acallwithhisbrothertwovoices = uma chamada com o irmão dele: duas vozes, cada fala com a sua.
 
-site.featuresevidence.ameetingsaccountintheowner = um relato da reunião{ $slot-1 } nas palavras do próprio titular{ $slot-2 }, marcado { $slot-3 }corrigido por você{ $slot-4 }
+site.featuresevidence.ameetingsaccountintheowner.v2 = um relato da reunião nas palavras do próprio titular, marcado { $slot-1 }corrigido por você{ $slot-2 }
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = uma transcrição de reunião: cada fala com quem disse
 
@@ -1388,7 +1388,7 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }citaçõe
 
 site.featuresevidence.seeitinajournal = ver num diário
 
-site.featuresevidence.thejournalssummaryofameeting = o resumo do diário{ $slot-1 } de uma reunião
+site.featuresevidence.thejournalssummaryofameeting.v2 = o resumo de uma reunião feito pelo diário
 
 site.featuresevidence.thejournalssummaryoftheafternoon = o resumo do diário para a reunião da tarde. ele fica ao lado das palavras e nunca as substitui.
 
