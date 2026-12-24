@@ -2459,7 +2459,7 @@ account.pay.alreadyhave = hast du schon { $service }?
 
 account.pay.emailcantchangehere = deine E-Mail ließ sich hier nicht ändern. nichts wurde geändert. schreib an support@solstone.app, wir helfen dir.
 
-account.pay.emailstillchanging = deine E-Mail-Änderung läuft noch. sieh in etwa 20 Minuten noch einmal nach.
+account.pay.emailstillchanging = deine E-Mail-Änderung läuft noch. sieh in etwa 20 Minuten noch einmal auf dieser Seite nach.
 
 account.pay.isstilloff = { $service } ist noch aus
 

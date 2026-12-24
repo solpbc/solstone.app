@@ -2460,7 +2460,7 @@ account.handles.brand = ufficiale
 
 account.handles.blocked = morteagliebrei
 
-account.pay.alreadyhave = hai già { $service }?
+account.pay.alreadyhave = hai già il servizio { $service }?
 
 account.pay.emailcantchangehere = non abbiamo potuto cambiare la tua email qui: non è cambiato nulla. scrivi a support@solstone.app e ti aiuteremo.
 

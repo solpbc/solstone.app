@@ -552,12 +552,12 @@ account.pay.ayear = { $price } al año, impuestos incluidos
 account.pay.ayearoramonth = { $year } al año o { $month } al mes, impuestos incluidos
 account.pay.backtoyourjournal = volver a tu diario
 account.pay.chooseaplan = elige un plan
-account.pay.confirming = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. si una vez confirmado el pago tu diario todavía muestra el servicio { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
+account.pay.confirming = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. si una vez confirmado el pago tu diario todavía muestra el servicio de { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
 account.pay.confirmingsolstoneme = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. solstone.me termina de activarse ahí una vez confirmado el pago.
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } canceló esa compra y está reembolsando el monto total de la misma forma en que pagaste.
 account.pay.emailchanged = se cambió el correo electrónico.
 account.pay.enteranemailaddresslike = ingresa un correo electrónico como you@example.com.
-account.pay.finishes = vuelve a tu diario. el servicio { $service } termina de activarse ahí por sí solo, normalmente en menos de un minuto.
+account.pay.finishes = vuelve a tu diario. el servicio de { $service } termina de activarse ahí por sí solo, normalmente en menos de un minuto.
 account.pay.finishessolstoneme = vuelve a tu diario. solstone.me termina de activarse ahí por sí solo. puede tardar unos cinco minutos.
 account.pay.ifyoustartedinabrowser = si empezaste en un navegador, vuelve a esa pestaña.
 account.pay.nochargemadeturnitonanytime = no se hizo ningún cargo. puedes activarlo desde tu diario en cualquier momento.
@@ -568,9 +568,9 @@ account.pay.planyear = { $price } al año
 account.pay.signinfirst = iniciar sesión primero
 account.pay.signinwiththeemailyougave = para ver tu suscripción, cancelar u obtener un reembolso, inicia sesión con el correo electrónico de tu compra.
 account.pay.solstonemeisstilloff = solstone.me sigue desactivado
-account.pay.stilloff = si después de unos minutos tu diario sigue mostrando el servicio { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
+account.pay.stilloff = si después de unos minutos tu diario sigue mostrando el servicio de { $service } desactivado, vuelve a activarlo desde ahí. no se te volverá a pedir que pagues.
 account.pay.stilloffsolstoneme = si después de diez minutos tu diario sigue diciendo que solstone.me no está activado, desactívalo y vuelve a activarlo ahí. no se te volverá a pedir que pagues.
-account.pay.stoppedwaiting = tu diario dejó de esperar, así que el servicio { $service } sigue desactivado. vuelve a activarlo desde tu diario. no se te volverá a pedir que pagues.
+account.pay.stoppedwaiting = tu diario dejó de esperar, así que el servicio de { $service } sigue desactivado. vuelve a activarlo desde tu diario. no se te volverá a pedir que pagues.
 account.pay.theresnothingtopay = no hay nada que pagar por solstone.me. la solicitud no trae contenido del diario, solo lo que la identifica.
 account.pay.therightemail = el correo electrónico correcto
 account.pay.useanemailyoucanopen = en la página siguiente, usa un correo electrónico que puedas abrir y revisa que esté bien escrito antes de pagar. inicias sesión con él para ver tu suscripción, cancelar u obtener un reembolso. cualquier otra persona que pueda abrir ese correo puede ver tus datos de facturación y cancelar.
@@ -2466,11 +2466,11 @@ account.pay.emailcantchangehere = no pudimos cambiar tu correo electrónico aqu�
 
 account.pay.emailstillchanging = el cambio de tu correo electrónico todavía no termina. revisa esta página de nuevo en unos 20 minutos.
 
-account.pay.isstilloff = el servicio { $service } sigue desactivado
+account.pay.isstilloff = el servicio de { $service } sigue desactivado
 
 account.pay.signinwiththeemailbackup = para restaurar tu copia de seguridad, ver tu suscripción, cancelar u obtener un reembolso, inicia sesión con el correo electrónico de tu compra.
 
-account.pay.useanemailbackup = en la página siguiente, usa un correo electrónico que puedas abrir y revisa que esté bien escrito antes de pagar. inicias sesión con él para restaurar tu copia de seguridad, ver tu suscripción, cancelar u obtener un reembolso. cualquier otra persona que pueda abrir ese correo puede ver tus datos de facturación, descargar la copia cifrada (ilegible sin tu clave de recuperación) y terminar la copia de seguridad, lo que elimina la copia 30 días después.
+account.pay.useanemailbackup = en la página siguiente, usa un correo electrónico que puedas abrir y revisa que esté bien escrito antes de pagar. inicias sesión con él para restaurar tu copia de seguridad, ver tu suscripción, cancelar u obtener un reembolso. cualquier otra persona que pueda abrir ese correo puede ver tus datos de facturación, descargar la copia cifrada (ilegible sin tu clave de recuperación) y poner fin a la copia de seguridad, lo que elimina la copia 30 días después.
 
 account.pay.yousigninwiththatemailbackup = inicias sesión con ese correo electrónico para restaurar tu copia de seguridad, ver tu suscripción, cancelar u obtener un reembolso.
 

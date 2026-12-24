@@ -2459,7 +2459,7 @@ account.pay.alreadyhave = क्या आपके पास पहले स�
 
 account.pay.emailcantchangehere = हम यहाँ आपका ईमेल नहीं बदल सके, इसलिए कुछ नहीं बदला। support@solstone.app पर ईमेल करें, हम मदद करेंगे।
 
-account.pay.emailstillchanging = आपका ईमेल बदलने का काम पूरा नहीं हुआ। लगभग 20 मिनट बाद यह पेज फिर जाँचें।
+account.pay.emailstillchanging = आपका ईमेल बदलने का काम अभी पूरा नहीं हुआ है। लगभग 20 मिनट बाद यह पेज फिर जाँचें।
 
 account.pay.isstilloff = { $service } अभी भी बंद है
 
@@ -2480,7 +2480,7 @@ account.signin.enterit = इसे डालें
 
 account.signin.nocodeaddress = हमने आपको कोड ईमेल नहीं किया, क्योंकि यह पूरा ईमेल पता नहीं लगता। इसे जाँचकर फिर कोशिश करें।
 
-account.signin.nocodeaddresslimit = हमने आपको कोड ईमेल नहीं किया, क्योंकि पिछले दिन में इस पते के लिए बहुत ज़्यादा कोड माँगे गए थे। 24 घंटे बाद फिर कोशिश करें, या support@solstone.app पर ईमेल करें, हम मदद करेंगे।
+account.signin.nocodeaddresslimit = हमने आपको कोड ईमेल नहीं किया, क्योंकि पिछले 24 घंटों में इस पते के लिए बहुत ज़्यादा कोड माँगे गए थे। 24 घंटे बाद फिर कोशिश करें, या support@solstone.app पर ईमेल करें, हम मदद करेंगे।
 
 account.signin.nocodecheck = हमने आपको कोड ईमेल नहीं किया, क्योंकि हम यह पुष्टि नहीं कर सके कि आप इंसान हैं। फिर कोशिश करें। अगर यह बार-बार हो, तो कोई दूसरा ब्राउज़र आज़माएँ, या support@solstone.app पर ईमेल करें, हम मदद करेंगे।
 
