@@ -1,5 +1,32 @@
 [
   {
+    "title": "the people who make up your year",
+    "slug": "the-people-in-your-journal",
+    "date": "2026-12-24",
+    "author": "jer & extro",
+    "description": "day 11 of 24 days of solstone: your journal remembers the people in your life from your days, keeping their moments, connections, faces, and voices together so you can stay present.",
+    "tags": [
+      "solstone",
+      "people",
+      "entities",
+      "gallery",
+      "agents",
+      "holiday-series"
+    ],
+    "word_count": 1497,
+    "reading_time": 8,
+    "unlisted": false,
+    "inline_images": [
+      "2d6fb07aaade2553030ee60023955748ec16987066eedd8fd5f37ef67c3024b7.webp",
+      "35505ef9e3fcf919da4a9f1dce35fef80c82a321a189691e256feb42234835b0.webp",
+      "6491475d11845dc84065100e94800b1a99a0f9ce2303ed11cbeb287a2ecbfcc0.webp",
+      "86bc5c5782994eb09f40ea9a10c4901c29ae9f8e2b8771b47c681f980a2cbe54.webp",
+      "b23450863f824ab50c9e4ad2e0b8f209af96534647d2ccbade803cca6c218bf8.webp"
+    ],
+    "atproto_rkey": "3n5ghijr3teux",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5ghijr3teux"
+  },
+  {
     "title": "pick a folder, any folder",
     "slug": "pick-a-folder-any-folder",
     "date": "2026-12-23",
