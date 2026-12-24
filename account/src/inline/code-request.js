@@ -14,7 +14,7 @@ export function codeRequestJs() {
   var form = widget.closest('form');
   var email = form.querySelector('input[name="email"]');
   var note = document.getElementById('check-note');
-  var failed = false, asking = false, held = null, sent = false;
+  var failed = false, asking = false, held = null, sent = false, rearm;
 
   function release() {
     clearTimeout(held);
@@ -28,8 +28,8 @@ export function codeRequestJs() {
     sent = true;
     form.submit();
   }
-  function rearm() {
-    if (!sent) return;
+  function freshCheck() {
+    clearTimeout(rearm);
     sent = false;
     if (!window.turnstile) return;
     failed = asking = false;
@@ -51,7 +51,7 @@ export function codeRequestJs() {
     if (!sent && (failed || (token && token.value))) {
       release();
       sent = true;
-      setTimeout(rearm, 12000);
+      rearm = setTimeout(freshCheck, 12000);
       return;
     }
     event.preventDefault();
@@ -62,12 +62,18 @@ export function codeRequestJs() {
   ['input', 'pointerdown'].forEach(function (type) {
     email.addEventListener(type, release);
   });
+  // Going back can restore this page with a spent token, or reload it. Safari then brings back
+  // Turnstile's old frame, which stays blank until it is reset.
   window.addEventListener('pageshow', function (event) {
-    if (!event.persisted) return;
-    var old = document.getElementById('no-code');
-    if (old) old.hidden = true;
-    release();
-    rearm();
+    if (event.persisted) {
+      var old = document.getElementById('no-code');
+      if (old) old.hidden = true;
+      release();
+    } else {
+      var visit = performance.getEntriesByType('navigation')[0];
+      if (sent || !visit || visit.type !== 'back_forward') return;
+    }
+    freshCheck();
   });
 })();`;
 }

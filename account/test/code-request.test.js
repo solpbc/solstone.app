@@ -3,7 +3,7 @@ import { codeRequestJs } from '../src/inline/code-request.js';
 import { t } from '../../i18n/account.mjs';
 
 // Runs the script both code-request forms share against stand-ins for the page and the widget.
-function openForm({ requestSubmit = true } = {}) {
+function openForm({ requestSubmit = true, visit = 'navigate' } = {}) {
   const on = (target) => (name, listener) => { (target[name] ||= []).push(listener); };
   const events = { form: {}, email: {}, window: {} };
   const token = { value: '' };
@@ -34,8 +34,11 @@ function openForm({ requestSubmit = true } = {}) {
   page.fail = () => window.codeCheckFailed();
   page.ask = () => window.codeCheckAsking();
   page.touchEmail = () => events.email.pointerdown.forEach((listener) => listener({}));
-  page.restore = () => events.window.pageshow.forEach((listener) => listener({ persisted: true }));
-  new Function('window', 'document', codeRequestJs())(window, document);
+  const show = (persisted) => events.window.pageshow.forEach((listener) => listener({ persisted }));
+  page.restore = () => show(true);
+  page.loaded = () => show(false);
+  const performance = { getEntriesByType: () => [{ type: visit }] };
+  new Function('window', 'document', 'performance', codeRequestJs())(window, document, performance);
   return page;
 }
 const WAITING = t('account.signin.waitingforcheck');
@@ -138,6 +141,26 @@ describe('continue waits for the bot check', () => {
     page.pass();
     page.press();
     expect(page.submitted).toBe(1);
+  });
+
+  it('asks for a fresh check when going back reloads the page, and keeps an early press', () => {
+    const page = openForm({ visit: 'back_forward' });
+    page.press();
+    page.loaded();
+    expect(page.resets).toBe(1);
+    expect(page.submitted).toBe(0);
+    page.pass();
+    expect(page.submitted).toBe(1);
+  });
+
+  it('leaves the check alone on an ordinary load, or once the form has gone', () => {
+    const first = openForm();
+    first.loaded();
+    const back = openForm({ visit: 'back_forward' });
+    back.pass();
+    back.press();
+    back.loaded();
+    expect([first.resets, back.resets]).toEqual([0, 0]);
   });
 
   it('drops the last no-code message when the page is restored', () => {
