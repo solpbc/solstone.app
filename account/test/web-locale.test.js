@@ -8,14 +8,17 @@ import {
   appendExplicitLangOrigin,
   english,
   htmlLang,
+  htmlText,
   isPackagedLocale,
   localeAutonym,
   localeSlug,
   pickerLocales,
   resolveAccountLocale,
   resolveRequestLocale,
+  termsTranslated,
   withRequestLocale,
 } from '../../i18n/account.mjs';
+import { TERMS_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import worker, { html, redirect } from '../src/index.js';
 import { canonicalJson, decryptEmail, framedHmacSha256Base64Url } from '../src/crypto.js';
 import { signConsentDisclosure, verifyConsentDisclosure } from '../src/enable.js';
@@ -833,11 +836,6 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       cancelDoneCard: renderCancelContractDone({
         menu: {}, declaration: cancelInput, emailed: true, backHref: '/private-network',
       }).match(/<div class="card">[\s\S]*?<\/div>/)?.[0] ?? '',
-      termsMain: renderServicesTerms()
-        .replace(/\n?<p class="disclosure english-notice"[\s\S]*?<\/p>/, '')
-        .replace(/<footer class="footer">[\s\S]*?<\/footer>/, '')
-        .match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? '',
-      termsFull: renderServicesTerms(),
       pushAlert: FIXED_ALERT_BODY,
     }));
 
@@ -854,9 +852,6 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     expect(de.cancelFormCard).toBe(en.cancelFormCard);
     expect(de.cancelReviewCard).toBe(en.cancelReviewCard);
     expect(de.cancelDoneCard).toBe(en.cancelDoneCard);
-    expect(de.termsMain).toBe(en.termsMain);
-    expect(de.termsFull).toContain('english-notice');
-    expect(en.termsFull).not.toContain('english-notice');
     expect(de.pushAlert).toBe(english(() => FIXED_ALERT_BODY));
 
     for (const blob of [
@@ -887,6 +882,50 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       expect(deSent[i].subject).not.toMatch(ISOLATE_RE);
       expect(deSent[i].subject).not.toBe(enSent[i].subject);
       expect(deSent[i].text).not.toBe(enSent[i].text);
+    }
+  });
+});
+
+describe('the services Terms in the reader\'s language', () => {
+  const HEADING_NOTICE = /\n<p class="disclosure english-notice"[^>]*>[\s\S]*?<\/p>/;
+  const read = (locale) => withRequestLocale({ locale }, () => {
+    const page = renderServicesTerms();
+    const [, main, footer] = page.match(/<main[^>]*>([\s\S]*)(<footer[\s\S]*<\/footer>)/);
+    return {
+      translated: termsTranslated(),
+      title: page.match(/<title>(.*?)<\/title>/)[1],
+      heading: main.match(/<h1>(.*?)<\/h1>/)[1],
+      underHeading: HEADING_NOTICE.test(main),
+      text: main.replace(HEADING_NOTICE, ''),
+      footer,
+      full: htmlText('account.portal.english.notice'),
+      withTerms: htmlText('account.portal.english.notice.withterms'),
+    };
+  });
+  const en = read(SOURCE_LOCALE);
+
+  it('shows English readers the Terms and no notice', () => {
+    expect(en.translated).toBe(false);
+    expect(en.underHeading).toBe(false);
+    expect(en.footer).not.toContain('english-notice');
+  });
+
+  it.each(PACKAGED_LOCALES.filter((locale) => locale !== SOURCE_LOCALE))('%s: the whole document or English, and a notice that agrees', (locale) => {
+    const page = read(locale);
+    expect(page.translated).toBe(TERMS_LOCALES.includes(locale));
+    if (TERMS_LOCALES.includes(locale)) {
+      expect(page.title).not.toBe(en.title);
+      expect(page.heading).toBe(page.title);
+      expect(page.text).not.toBe(en.text);
+      expect(page.text).not.toMatch(ISOLATE_RE);
+      expect(page.underHeading).toBe(false);
+      expect(page.footer).toContain(page.withTerms);
+      expect(page.footer).not.toContain(page.full);
+    } else {
+      expect(page.title).toBe(en.title);
+      expect(page.text).toBe(en.text);
+      expect(page.underHeading).toBe(true);
+      expect(page.footer).toContain(page.full);
     }
   });
 });

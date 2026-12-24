@@ -8,6 +8,32 @@ their source text until their translations are approved. Translate `consent`
 and `payment` messages through the normal catalog workflow; their sidecars keep
 `auto_merge: false`.
 
+## The services Terms
+
+`/terms` is shown in a language only when every `account.terms.*` message and the
+line `account.portal.english.notice.withterms` are translated. Until then the page
+is English there, and the portal's notice says so. `update.mjs --write` works this
+out and writes the languages to `generated/terms-locales.mjs`. To add one, import
+its approved rows and its notice line, then regenerate:
+
+```sh
+export I18N_COMPILER=/path/to/i18n-catalog
+node i18n/import-terms.mjs <locale> <rows.jsonl> "<notice line>"
+node i18n/update.mjs --write
+```
+
+`rows.jsonl` holds one JSON object per message: `id`, the source text as `en`
+and the translation as `tr`. A row that stays as it is in the source has the
+same text in both. The import refuses rows that don't cover the document or
+don't match today's English. Don't edit `app-terms.ftl` by hand.
+
+To change the English, edit the source, run `i18n-catalog lock i18n/catalog`,
+copy each new `source` hash into its sidecar, import the full set of rows again,
+with the notice line, for every language that has the Terms, and regenerate once
+at the end. The build fails while any language is still on the old English.
+
+## The public site
+
 For changes to the public site, edit layouts in [pages](pages/). A
 `[[i18n:message.id]]` marker reads the corresponding message. Keep IDs, URLs
 and code used by browsers as fixed values. When a sentence has an inline link

@@ -9,6 +9,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { checkPolicy, handleRules } from './handles.mjs';
+import { termsLocales } from './terms.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const generated = join(root, 'generated');
@@ -70,12 +71,18 @@ function regenerate(channel = null) {
       recursive: true,
       filter: (file) => !file.endsWith('.ftl'),
     });
-    if (targetChannel === 'production') {
-      const ir = join(scratch, 'catalog.json');
-      execFileSync(compiler, ['emit', join(root, 'catalog'), '--channel', targetChannel, '--out', ir],
-        { stdio: 'inherit' });
-      writeFileSync(labels, handleRules(JSON.parse(readFileSync(ir, 'utf8')), pin.bundles.account));
+    const irFile = join(scratch, 'catalog.json');
+    const irArgs = ['emit', join(root, 'catalog'), '--channel', targetChannel, '--out', irFile];
+    if (targetChannel === 'development') irArgs.push('--fallback-stale');
+    execFileSync(compiler, irArgs, { stdio: 'inherit' });
+    const ir = JSON.parse(readFileSync(irFile, 'utf8'));
+    const terms = termsLocales(ir);
+    for (const { locale, have, need } of terms.partial) {
+      console.warn(`${locale} has ${have} of ${need} Terms messages: its Terms page will be English.`);
     }
+    writeFileSync(join(next, 'terms-locales.mjs'),
+      `export const TERMS_LOCALES = Object.freeze(${JSON.stringify(terms.complete)});\n`);
+    if (targetChannel === 'production') writeFileSync(labels, handleRules(ir, pin.bundles.account));
     const previous = join(staging, 'previous');
     if (existsSync(generated)) renameSync(generated, previous);
     try {

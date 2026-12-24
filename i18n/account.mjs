@@ -1,6 +1,7 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { cardinal, negotiateAcceptLanguage, render } from './generated/esm/account/api.mjs';
 import { CATALOGS } from './generated/esm/account/catalogs.mjs';
+import { TERMS_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.freeze(Object.keys(CATALOGS));
@@ -155,6 +156,11 @@ export function accountLocale() {
   return requestContext.getStore()?.locale ?? resolveFallbackLocale();
 }
 
+// Whether the reader's language has the whole services Terms. If not, they are shown in English.
+export function termsTranslated() {
+  return TERMS_LOCALES.includes(accountLocale());
+}
+
 export function explicitLocaleSlug() {
   return requestContext.getStore()?.explicitSlug ?? null;
 }
@@ -275,7 +281,7 @@ export function linkedSentence(lead, link) {
 // Terms paragraphs own their complete sentences. Only the tags supplied
 // by the template can replace the numbered markers in the escaped text.
 export function termsText(id, tags) {
-  return t(id)
+  return tPlain(id)
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;')

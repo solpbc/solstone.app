@@ -19,6 +19,8 @@ import {
   SOURCE_LOCALE,
   t,
   termsText,
+  termsTranslated,
+  tPlain,
 } from '../../i18n/account.mjs';
 
 const enT = (id, values) => english(() => t(id, values));
@@ -83,13 +85,18 @@ function brandbar() {
   return `<div class="brandbar">${MARK_SVG}<span class="wordmark">solstone</span></div>`;
 }
 
+// What is still in English. Where the Terms are translated, the line stops naming them.
+const englishNoticeText = () => htmlText(termsTranslated()
+  ? 'account.portal.english.notice.withterms'
+  : 'account.portal.english.notice');
+
 // During an active deletion, a session only reaches /account/delete* and, while
 // the hold is open, the export carve-out (getValidSession). Portal links that
 // need an ordinary session would sign the owner out on arrival, so deletion
 // pages leave out the footer links to /transparency and /support.
 function portalEnglishNotice(style = 'margin:0 0 16px') {
   if (accountLocale() === 'en-US') return '';
-  return `\n<p class="disclosure english-notice" style="${style}">${htmlText('account.portal.english.notice')}</p>`;
+  return `\n<p class="disclosure english-notice" style="${style}">${englishNoticeText()}</p>`;
 }
 
 function languagePicker({ pickerHref = null } = {}) {
@@ -127,7 +134,7 @@ function footer({ deletionActive = false, showPicker = true, pickerHref = null }
   const picker = showPicker ? languagePicker({ pickerHref }) : '';
   const notice = accountLocale() === 'en-US'
     ? ''
-    : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${htmlText('account.portal.english.notice')}</p>`;
+    : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${englishNoticeText()}</p>`;
   return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${picker}${notice}</footer>`;
 }
 
@@ -3656,8 +3663,12 @@ export function renderGoodbye() {
 // Keep top-level divisions (Short version, How to read, Part one, Part two, statutory annex) at <h2>
 // and numbered clauses (1–16) at <h3>; never alter the published legal wording here.
 export function renderServicesTerms() {
-  const notice = portalEnglishNotice('margin:10px 0 18px');
-  const { title, body } = english(() => {
+  const translated = termsTranslated();
+  // On a translated page the notice is in the footer only.
+  const notice = translated ? '' : portalEnglishNotice('margin:10px 0 18px');
+  // Exactly the approved text: no isolation characters around names and links.
+  const t = tPlain;
+  const terms = () => {
     const enTitle = t('account.terms.solstoneservicesterms');
     return {
       title: enTitle,
@@ -3847,6 +3858,7 @@ export function renderServicesTerms() {
 <p class="meta"><em>${esc(t('account.terms.thesetermsdescribeservicessolpbcruns'))}</em></p>
 <hr>
 <h2>${esc(t('account.terms.forconsumersinfrancearticlesl2151tol2153andl24'))}</h2>
+<div lang="fr">
 <p><strong>${esc(t('account.terms.articlel2151'))}</strong></p>
 <p>${esc(t('account.terms.pourlescontratsdeprestationsdeservicesconclusp'))}</p>
 <p>${esc(t('account.terms.lorsquecetteinformationneluiapaseteadresseecon'))}</p>
@@ -3862,9 +3874,11 @@ export function renderServicesTerms() {
 <p><strong>${esc(t('account.terms.articlel2153'))}</strong></p>
 <p>${esc(t('account.terms.lesdispositionsdupresentchapitresontegalementa'))}</p>
 <p><strong>${esc(t('account.terms.articlel2413'))}</strong></p>
-<p>${esc(t('account.terms.lorsqueleprofessionnelnapasprocedeauremboursem'))}</p>`,
+<p>${esc(t('account.terms.lorsqueleprofessionnelnapasprocedeauremboursem'))}</p>
+</div>`,
     };
-  });
+  };
+  const { title, body } = translated ? terms() : english(terms);
   return layout({ title, mainClass: 'terms', body });
 }
 

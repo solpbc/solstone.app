@@ -1,0 +1,16 @@
+{
+  "description": "One-line notice of what is still in English, for a language that has the services Terms. Takes the place of account.portal.english.notice there.",
+  "context": "Services portal footer, sign-in assent, billing, withdrawal, cancel-contract, and service pages, rendered only when every account.terms message is translated. Arrives with that language's Terms (i18n/import-terms.mjs), so don't translate it on its own. Do not summarize any term; keep support.solstone.app verbatim.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 210,
+  "source_revision": "565c155c55368cc35dd00eaa9b23beff3381a1146da75320884b875d59cf8624",
+  "risk": "legal",
+  "auto_merge": false
+}
