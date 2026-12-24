@@ -618,7 +618,7 @@ account.enable.restorecompletelead = kembali ke jurnal Anda untuk menyelesaikan 
 
 account.enable.restorefromencryptedbackup = pulihkan dari cadangan terenkripsi
 
-account.enable.restoreupdatebody = versi jurnal ini tidak dapat memulihkan dari cadangan terenkripsi yang dijalankan { $slot-1 }. perbarui jurnal di komputer tempat Anda memulihkan, lalu mulai pemulihan lagi dari jurnal Anda.
+account.enable.restoreupdatebody = versi jurnal ini tidak dapat memulihkan dari cadangan terenkripsi yang dijalankan { $slot-1 }. perbarui jurnal di komputer tujuan pemulihan, lalu mulai pemulihan lagi dari jurnal Anda.
 
 account.enable.restoreupdateheading = jurnal Anda memerlukan pembaruan untuk melakukan pemulihan
 
@@ -1278,7 +1278,7 @@ account.portal.verifywithpasskey = verifikasi dengan kunci sandi
 
 account.portal.verifywithpasskey2 = verifikasi dengan kunci sandi
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = kami tidak pernah menyimpan salinan jurnal Anda yang dapat dibaca, dan kami tidak mengumpulkan nomor telepon. kami menyimpan alamat jaringan asal setiap sesi Anda dalam bentuk terenkripsi, dan halaman ini menampilkannya dalam bentuk dipersingkat. jika Anda membayar suatu layanan, { $slot-1 } menyimpan kartu Anda, nama pada kartu tersebut, dan alamat penagihan Anda. untuk menjawab pertanyaan penagihan, operator dapat melihat detail seperti merek kartu, empat digit terakhirnya, nama, dan alamat penagihan di dasbor { $slot-2 } sendiri. portal layanan dan layanan yang di-host tidak pernah meminta detail kartu Anda kepada { $slot-3 } atau menyimpannya;
+account.portal.weneverholdareadablecopyofyourjournalandwedont = kami tidak pernah menyimpan salinan jurnal Anda yang dapat dibaca, dan kami tidak mengumpulkan nomor telepon. kami menyimpan alamat jaringan asal setiap sesi Anda dalam bentuk terenkripsi, dan halaman ini menampilkannya dalam bentuk yang dipersingkat. jika Anda membayar suatu layanan, { $slot-1 } menyimpan kartu Anda, nama pada kartu tersebut, dan alamat penagihan Anda. untuk menjawab pertanyaan penagihan, operator dapat melihat detail seperti merek kartu, empat digit terakhirnya, nama, dan alamat penagihan di dasbor { $slot-2 } sendiri. portal layanan dan layanan yang di-host tidak pernah meminta detail kartu Anda kepada { $slot-3 } atau menyimpannya;
 
 account.portal.whatleavesyourdevice = apa yang keluar dari perangkat Anda
 
@@ -1302,7 +1302,7 @@ account.portal.youallowed2 = Anda mengizinkan
 
 account.portal.youcanturnitofffromthejournalanytime = Anda dapat menonaktifkannya dari jurnal kapan saja.
 
-account.portal.youneverhavepayusyourjournal = Anda tidak pernah harus membayar kami. jurnal Anda dapat berpikir di komputer Anda sendiri dengan model lokal, atau dengan model Anda sendiri, dan { $slot-1 } tidak berada dalam alur tersebut. langganan hanya untuk perangkat keras rahasia yang dijalankan { $slot-2 } untuk Anda.
+account.portal.youneverhavepayusyourjournal = Anda tidak pernah perlu membayar kami. jurnal Anda dapat berpikir di komputer Anda sendiri dengan model lokal, atau dengan model Anda sendiri, dan { $slot-1 } tidak berada dalam alur tersebut. langganan hanya untuk perangkat keras rahasia yang dijalankan { $slot-2 } untuk Anda.
 
 account.portal.yourjournalisalwaysprivateonlyyours = jurnal Anda selalu pribadi, hanya milik Anda.
 
@@ -1346,11 +1346,11 @@ account.reclaim.getaccess = unduh file akses
 
 account.reclaim.getaccessaria = unduh file akses untuk cadangan terenkripsi jurnal { $instanceId }
 
-account.reclaim.keepbody = setelah Anda memulihkan, masuk di sini melalui browser di komputer tempat Anda memulihkan, dengan email yang sama, dan siapkan langganan cadangan terenkripsi pada akses masuk tersebut. lalu konfirmasi email Anda lagi di halaman ini dan, dalam 10 menit, aktifkan cadangan terenkripsi dari jurnal yang dipulihkan. cadangan yang disimpan lalu berlanjut dari jurnal yang dipulihkan, bersama riwayatnya. akses masuk lama dan penagihannya tetap ditutup.
+account.reclaim.keepbody = setelah pemulihan selesai, masuk di sini melalui browser di komputer tujuan pemulihan, dengan email yang sama, dan siapkan langganan cadangan terenkripsi pada akses masuk tersebut. lalu konfirmasi email Anda lagi di halaman ini dan, dalam 10 menit, aktifkan cadangan terenkripsi dari jurnal yang dipulihkan. cadangan yang disimpan lalu berlanjut dari jurnal yang dipulihkan, bersama riwayatnya. akses masuk lama dan penagihannya tetap ditutup.
 
 account.reclaim.keepsummary = terus gunakan cadangan terenkripsi ini (opsional)
 
-account.reclaim.keystays = salinan tetap terenkripsi, dan hanya kunci pemulihannya yang dapat membukanya. Anda mengetik kunci di komputer Anda, sehingga tidak pernah sampai ke { $slot-1 }.
+account.reclaim.keystays = salinan tetap terenkripsi, dan hanya kunci pemulihannya yang dapat membukanya. Anda mengetik kunci di komputer Anda, sehingga kunci itu tidak pernah sampai ke { $slot-1 }.
 
 account.reclaim.landinglink = ambil kembali cadangan terenkripsi dari akses masuk yang ditutup
 
@@ -1370,7 +1370,7 @@ account.reclaim.step2 = di terminal, di folder yang berisi file akses, simpan sa
 
 account.reclaim.step3 = lalu pulihkan folder jurnal Anda dari salinan tersebut. saat restic meminta kata sandi, masukkan kunci pemulihan cadangan dalam huruf kapital, tanpa spasi.
 
-account.reclaim.step4 = lalu, setelah jurnal terinstal, jadikan sebagai jurnal Anda. di dalam folder tersebut, jurnal Anda berada di bawah jalur yang sama seperti di komputer lama, jadi tambahkan sisa jalur tersebut setelah / terakhir sebelum Anda menjalankan perintah ini. di Mac, jalankan dari "buka terminal admin" di menu journal pada aplikasi jurnal, lalu buka folder yang berisi file akses sebelum Anda menjalankannya.
+account.reclaim.step4 = lalu, setelah jurnal terinstal, jadikan folder itu sebagai jurnal Anda. di dalam folder tersebut, jurnal Anda berada di bawah jalur yang sama seperti di komputer lama, jadi tambahkan sisa jalur tersebut setelah / terakhir sebelum Anda menjalankan perintah ini. di Mac, jalankan dari "buka terminal admin" di menu journal pada aplikasi jurnal, lalu buka folder yang berisi file akses sebelum Anda menjalankannya.
 
 account.reclaim.stepsheading = simpan ke komputer
 
@@ -1426,7 +1426,7 @@ account.scout.testerprogram = · program penguji
 
 account.scout.yourjournaldoesthechecking = jurnal Anda yang melakukan pemeriksaan
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak akan mengirim.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak mengirimnya.
 
 account.scout.yourservices = layanan Anda
 
@@ -1438,7 +1438,7 @@ account.services.anaddressforyourjournal = alamat untuk jurnal Anda
 
 account.services.anaddressforyourjournalsoan = alamat untuk jurnal Anda, agar agen yang sudah Anda gunakan dapat membacanya.
 
-account.services.anaddressoninternetforyourjournal = alamat di internet untuk jurnal Anda, agar agen yang sudah Anda gunakan dapat membacanya. { $slot-1 } mengoperasikan relai { $slot-2 } di antaranya, sehingga agen Anda dapat menemukan jurnal Anda tanpa Anda harus menjalankan apa pun sendiri. layanan ini nonaktif sampai Anda mengaktifkannya, dan Anda dapat menonaktifkannya dari jurnal kapan saja.
+account.services.anaddressoninternetforyourjournal = alamat di internet untuk jurnal Anda, agar agen yang sudah Anda gunakan dapat membacanya. { $slot-1 } mengoperasikan relai { $slot-2 } di antara keduanya, sehingga agen Anda dapat menemukan jurnal Anda tanpa Anda harus menjalankan apa pun sendiri. layanan ini nonaktif sampai Anda mengaktifkannya, dan Anda dapat menonaktifkannya dari jurnal kapan saja.
 
 account.services.anaddressoninternetforyourjournal2 = alamat di internet untuk jurnal Anda, agar agen yang sudah Anda gunakan dapat membacanya: Claude, Codex, goose, atau apa pun yang menggunakan Model Context Protocol. Anda mengaktifkannya, Anda menghubungkan agen, dan Anda memilih apa yang boleh dilihat agen itu.
 
@@ -1486,7 +1486,7 @@ account.services.complimentaryforapprovedscoutsturniton = gratis bagi scout yang
 
 account.services.complimentarywhileyoureanapprovedscout2 = gratis selama Anda menjadi scout yang disetujui.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = GPU rahasia di { $slot-1 } yang dioperasikan { $slot-2 }. batasan perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses, dan model yang berjalan di sana adalah milik { $slot-3 } sendiri. tidak ada penyedia AI pihak ketiga dalam alur ini.
+account.services.confidentialgpusinmicrosoftazurethatsol = GPU rahasia di { $slot-1 } yang dioperasikan { $slot-2 }. batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses, dan model yang berjalan di sana adalah milik { $slot-3 } sendiri. tidak ada penyedia AI pihak ketiga dalam alur ini.
 
 account.services.confidentialprocessing = pemrosesan rahasia
 
@@ -1496,7 +1496,7 @@ account.services.confidentialprocessingisavailableapprovedscoutsena = pemrosesan
 
 account.services.confidentialprocessingisavailableapprovedscoutsena2 = pemrosesan rahasia tersedia bagi scout yang disetujui. aktifkan dari jurnal.
 
-account.services.confidentialprocessingisavailabletoapprovedsco = pemrosesan rahasia tersedia bagi scout yang disetujui. akses masuk ini saat ini tidak disetujui. kunjungi
+account.services.confidentialprocessingisavailabletoapprovedsco = pemrosesan rahasia tersedia bagi scout yang disetujui. akses masuk ini saat ini belum disetujui. kunjungi
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = pemrosesan rahasia gratis selama Anda menjadi scout yang disetujui. aktifkan dari jurnal Anda.
 
@@ -1506,7 +1506,7 @@ account.services.confidentialprocessingsends = pemrosesan rahasia mengirim
 
 account.services.confidentialprocessingsends2 = pemrosesan rahasia mengirim
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, bukan jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
+account.services.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
 
 account.services.confirmscoutcovenant = konfirmasi komitmen scout
 
@@ -1544,7 +1544,7 @@ account.services.howitworks = cara kerjanya
 
 account.services.ifyourerestoringajournalreturntoitandstartther = jika Anda sedang memulihkan jurnal, kembali ke jurnal tersebut dan mulai pemulihan lagi. Anda akan memasukkan kunci pemulihan sekali lagi.
 
-account.services.ifyourjournalcantverifyservice = jika jurnal Anda tidak dapat memverifikasi layanan, transkripsi menunggu di perangkat Anda. tidak pernah dikirim ke tempat lain dan tidak pernah beralih diam-diam.
+account.services.ifyourjournalcantverifyservice = jika jurnal Anda tidak dapat memverifikasi layanan, transkripsi menunggu di perangkat Anda. tidak pernah dikirim ke tempat lain dan tidak pernah diam-diam beralih ke cara lain.
 
 account.services.iunderstand = saya mengerti
 
@@ -1560,7 +1560,7 @@ account.services.modelissameeitherwayparakeettdt = jurnal Anda dapat menjalankan
 
 account.services.modelsolpbcrunsitselfnothird = model yang dijalankan sendiri oleh { $slot-1 }. tidak ada penyedia AI pihak ketiga dalam alur ini.
 
-account.services.modelsolpbcrunsitselfwithno = model yang dijalankan sendiri oleh { $slot-1 }, tanpa penyedia AI pihak ketiga dalam alur ini. model ini berjalan pada GPU rahasia di { $slot-2 } yang dioperasikan { $slot-3 }, tempat batasan perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses.
+account.services.modelsolpbcrunsitselfwithno = model yang dijalankan sendiri oleh { $slot-1 }, tanpa penyedia AI pihak ketiga dalam alur ini. model ini berjalan pada GPU rahasia di { $slot-2 } yang dioperasikan { $slot-3 }, tempat batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }pemrosesan rahasia tersedia bagi akses masuk ini
 
@@ -1572,9 +1572,9 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }pembaya
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }jaringan pribadi Anda aktif
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , bukan jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , bukan jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
 
 account.services.noanalyticsandnotrackingsignin = tanpa analitik dan tanpa pelacakan. masuk hanya untuk mengelola layanan yang Anda aktifkan. solstone sendiri tidak pernah meminta Anda masuk.
 
@@ -1584,7 +1584,7 @@ account.services.nocontentisretainednohumanreviews = tidak ada konten yang disim
 
 account.services.nocontentisretainednohumanreviews2 = tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
 
-account.services.notapproved = tidak disetujui
+account.services.notapproved = belum disetujui
 
 account.services.notavailable = tidak tersedia
 
@@ -1610,7 +1610,7 @@ account.services.nottrackingsurface = bukan sarana pelacakan
 
 account.services.off = nonaktif
 
-account.services.offuntilyouturnitonturn = nonaktif sampai Anda mengaktifkannya; nonaktifkan dari jurnal kapan saja; tidak ada yang terlantar (tidak ada yang disimpan untuk ditinggalkan).
+account.services.offuntilyouturnitonturn = nonaktif sampai Anda mengaktifkannya; nonaktifkan dari jurnal kapan saja; tidak ada yang telantar (tidak ada yang disimpan, jadi tidak ada yang dapat telantar).
 
 account.services.on2 = aktif
 
@@ -1644,15 +1644,15 @@ account.services.privatenetwork = jaringan pribadi
 
 account.services.privatenetwork2 = jaringan pribadi
 
-account.services.privatenetworkfreeanywherebody = { $slot-1 } mengoperasikan relai yang tidak dapat membaca apa yang lewat agar perangkat Anda dapat terhubung ke jurnal Anda kapan pun Anda bepergian, selama komputer yang menjalankan jurnal Anda menyala. aktifkan di dalam jurnal Anda tanpa masuk.
+account.services.privatenetworkfreeanywherebody = { $slot-1 } mengoperasikan relai, yang tidak dapat membaca apa yang lewat, agar perangkat Anda dapat terhubung ke jurnal Anda kapan pun Anda bepergian, selama komputer yang menjalankan jurnal Anda menyala. aktifkan di dalam jurnal Anda tanpa perlu masuk.
 
 account.services.privatenetworkfreeanywherehead = dari mana saja, juga gratis
 
 account.services.privatenetworkfreeblindbody = relai meneruskan byte terenkripsi yang tidak dapat dibacanya. { $slot-1 } mengoperasikannya dan bertanggung jawab atas layanan ini. { $slot-2 } dan { $slot-3 } dapat melihat alamat jaringan, waktu, dan seberapa banyak data terenkripsi yang berpindah, tetapi tidak isinya. tidak ada kunci untuk diungkapkan, karena memang dirancang begitu, bukan sekadar janji.
 
-account.services.privatenetworkfreebuiltinrow = terhubung ke jurnal Anda dari mana saja. aktifkan di dalam jurnal Anda, gratis, tanpa masuk.
+account.services.privatenetworkfreebuiltinrow = terhubung ke jurnal Anda dari mana saja. aktifkan di dalam jurnal Anda, gratis, tanpa perlu masuk.
 
-account.services.privatenetworkfreebuiltinrowsignedin = gratis, tanpa masuk. aktifkan atau nonaktifkan di tampilan jaringan jurnal Anda, bukan di sini.
+account.services.privatenetworkfreebuiltinrowsignedin = gratis, tanpa perlu masuk. aktifkan atau nonaktifkan di tampilan jaringan jurnal Anda, bukan di sini.
 
 account.services.privatenetworkfreelead = terhubung ke jurnal Anda dari ponsel atau laptop, dari mana saja: jaringan pribadi yang hanya dapat dimasuki perangkat Anda sendiri.
 
@@ -1660,7 +1660,7 @@ account.services.privatenetworkfreeturnonline = aktifkan atau nonaktifkan jaring
 
 account.services.program = program
 
-account.services.rathernotrunbucketletsolpbc = tidak ingin mengelola bucket? biarkan { $slot-1 } menyimpan salinan terenkripsi untuk Anda, di penyimpanan yang dioperasikan { $slot-2 }. salinan dienkripsi di perangkat Anda terlebih dahulu, sehingga { $slot-3 } hanya pernah menyimpan data tak terbaca.
+account.services.rathernotrunbucketletsolpbc = tidak ingin mengelola bucket? biarkan { $slot-1 } menyimpan salinan terenkripsi untuk Anda, di penyimpanan yang dioperasikan { $slot-2 }. salinan dienkripsi di perangkat Anda terlebih dahulu, sehingga { $slot-3 } tidak pernah menyimpan apa pun selain data yang tidak terbaca.
 
 account.services.reachyourjournalfromyourphonefrom = terhubung ke jurnal Anda dari ponsel Anda, dari mana saja, melalui jaringan pribadi yang hanya dapat dimasuki perangkat Anda.
 
@@ -1708,11 +1708,11 @@ account.services.signinenable = masuk untuk mengaktifkan
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } menyimpan salinan terenkripsi jurnal Anda untuk Anda. salinan dienkripsi di perangkat Anda sebelum keluar, sehingga hanya Anda yang dapat membacanya.
 
-account.services.solpbcrunsblindrelaysoyour = { $slot-1 } mengoperasikan relai yang tidak dapat membaca apa yang lewat agar perangkat Anda tetap dapat dijangkau saat sedang tidur atau jauh dari rumah.
+account.services.solpbcrunsblindrelaysoyour = { $slot-1 } mengoperasikan relai, yang tidak dapat membaca apa yang lewat, agar perangkat Anda tetap dapat dijangkau saat sedang tidur atau jauh dari rumah.
 
-account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } mengoperasikan relai yang tidak dapat membaca apa yang lewat agar perangkat Anda tetap dapat dijangkau saat Anda jauh dari rumah atau sedang tidur, jaringan pribadi Anda mencakup ke mana pun perangkat Anda berada. dioperasikan oleh { $slot-2 }.
+account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } mengoperasikan relai, yang tidak dapat membaca apa yang lewat, agar perangkat Anda tetap dapat dijangkau saat Anda jauh dari rumah atau sedang tidur, jaringan pribadi Anda menjangkau di mana pun perangkat Anda berada. dioperasikan oleh { $slot-2 }.
 
-account.services.solpbcrunssolstonemerelayin = { $slot-1 } mengoperasikan relai { $slot-2 } di antaranya, sehingga agen Anda dapat menemukan jurnal Anda tanpa Anda harus menjalankan apa pun sendiri. layanan ini nonaktif sampai Anda mengaktifkannya, dan Anda dapat menonaktifkannya dari jurnal kapan saja.
+account.services.solpbcrunssolstonemerelayin = { $slot-1 } mengoperasikan relai { $slot-2 } di antara keduanya, sehingga agen Anda dapat menemukan jurnal Anda tanpa Anda harus menjalankan apa pun sendiri. layanan ini nonaktif sampai Anda mengaktifkannya, dan Anda dapat menonaktifkannya dari jurnal kapan saja.
 
 account.services.solpbcseesanencryptedconnection = { $slot-1 } melihat bahwa ada koneksi terenkripsi.
 
@@ -1732,15 +1732,15 @@ account.services.testerprogramapprovedscoutscanenableconfidential = program peng
 
 account.services.testerprogramconfidentialprocessingiscomplimentary = program penguji. pemrosesan rahasia gratis bagi scout yang disetujui.
 
-account.services.textandimagesthatgomodelfor = teks dan gambar yang dikirim ke model untuk diproses. saat sakelar audio aktif (defaultnya), rekaman audio Anda untuk transkripsi juga ikut dikirim.
+account.services.textandimagesthatgomodelfor = teks dan gambar yang dikirim ke model untuk diproses. saat sakelar audio aktif (default-nya), rekaman audio Anda untuk transkripsi juga ikut dikirim.
 
 account.services.therelaypassesalongencryptedbytesitcantreadsol = relai meneruskan byte terenkripsi yang tidak dapat dibacanya. { $slot-1 } mengoperasikannya tetapi
 
 account.services.theresnokeytorevealbydesignnotbypromise.v2 = . tidak ada kunci untuk diungkapkan, karena memang dirancang begitu, bukan sekadar janji.
 
-account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ini adalah bagian opsional yang dijalankan { $slot-1 } untuk Anda. aktifkan saat membantu, nonaktifkan kapan pun Anda mau. tidak ada yang wajib di sini untuk menggunakan solstone.
+account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = ini adalah bagian opsional yang dijalankan { $slot-1 } untuk Anda. aktifkan bila bermanfaat, nonaktifkan kapan pun Anda mau. tidak ada yang wajib di sini untuk menggunakan solstone.
 
-account.services.theseservicesareoptionalturnthemonwhentheyhelp = layanan ini bersifat opsional. aktifkan saat membantu, nonaktifkan kapan pun Anda mau. tidak ada yang wajib di sini.
+account.services.theseservicesareoptionalturnthemonwhentheyhelp = layanan ini bersifat opsional. aktifkan bila bermanfaat, nonaktifkan kapan pun Anda mau. tidak ada yang wajib di sini.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = aplikasi solstone berjalan di perangkat Anda, dan jurnal Anda berada di salah satunya.
 
@@ -1764,7 +1764,7 @@ account.services.turnonencryptedbackup = aktifkan cadangan terenkripsi
 
 account.services.turnonencryptedbackup2 = aktifkan cadangan terenkripsi
 
-account.services.turnonnotificationsoneachdeviceyouwanttohearfr = aktifkan notifikasi di setiap perangkat yang ingin Anda terima pemberitahuannya.
+account.services.turnonnotificationsoneachdeviceyouwanttohearfr = aktifkan notifikasi di setiap perangkat yang notifikasinya ingin Anda terima.
 
 account.services.turnonprivatenetwork = aktifkan jaringan pribadi
 
@@ -1792,39 +1792,39 @@ account.services.whatsolpbcholdsforyoursign2 = apa yang disimpan { $slot-1 } unt
 
 account.services.whatyoupayforandwhenit = apa yang Anda bayar, dan kapan diperpanjang.
 
-account.services.whenconfidentialprocessingisonandaudio = saat pemrosesan rahasia aktif dan sakelar audio aktif, jurnal Anda mengirim ucapan untuk ditranskripsi dalam segmen singkat. jurnal Anda menyiapkan audio dalam format standar dan mengirimkannya hanya melalui saluran yang sudah diverifikasi. layanan menolak audio dalam format yang tidak didukung.
+account.services.whenconfidentialprocessingisonandaudio = saat pemrosesan rahasia aktif dan sakelar audio aktif, jurnal Anda mengirim ucapan dalam segmen pendek untuk ditranskripsi. jurnal Anda menyiapkan audio dalam format standar dan mengirimkannya hanya melalui saluran yang sudah diverifikasi. layanan menolak audio dalam format yang tidak didukung.
 
 account.services.whereyoumanageit = tempat Anda mengelolanya
 
 account.services.year = / tahun
 
-account.services.youchoosewhatitmayseeyourwholejournaloronlythe = Anda memilih apa yang boleh dilihat agen: seluruh jurnal Anda, atau hanya faset yang Anda pilih. melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu Anda terima. agen tidak dapat mengubah atau menghapus hal lainnya.
+account.services.youchoosewhatitmayseeyourwholejournaloronlythe = Anda memilih apa yang boleh dilihat agen: seluruh jurnal Anda, atau hanya faset yang Anda pilih. melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu untuk Anda terima. agen tidak dapat mengubah atau menghapus hal lainnya.
 
-account.services.yougetshortheadsuponyour = Anda mendapatkan pemberitahuan singkat di ponsel atau laptop Anda, tidak pernah isi kontennya sendiri.
+account.services.yougetshortheadsuponyour = Anda mendapatkan pemberitahuan singkat di ponsel atau laptop Anda, tidak pernah kontennya sendiri.
 
-account.services.youneverhavepayusbringyour = Anda tidak pernah harus membayar kami. gunakan bucket Anda sendiri (backblaze b2, s3, bucket apa pun) gratis, siapkan dari jurnal Anda. biaya ini hanya mencakup penyimpanan yang dijalankan { $slot-1 } untuk Anda.
+account.services.youneverhavepayusbringyour = Anda tidak pernah perlu membayar kami. gunakan bucket Anda sendiri (backblaze b2, s3, bucket apa pun) gratis, siapkan dari jurnal Anda. biaya ini hanya mencakup penyimpanan yang dijalankan { $slot-1 } untuk Anda.
 
-account.services.youneverhavepayusonyour = Anda tidak pernah harus membayar kami. di jaringan Anda sendiri (Wi-Fi yang sama, atau VPN Anda sendiri), terhubung ke jurnal Anda selalu gratis. biaya ini hanya mencakup relai yang dijalankan { $slot-1 } untuk Anda.
+account.services.youneverhavepayusonyour = Anda tidak pernah perlu membayar kami. di jaringan Anda sendiri (Wi-Fi yang sama, atau VPN Anda sendiri), terhubung ke jurnal Anda selalu gratis. biaya ini hanya mencakup relai yang dijalankan { $slot-1 } untuk Anda.
 
-account.services.youneverhavepayusyourjournal = Anda tidak pernah harus membayar kami. jurnal Anda tidak memerlukan { $slot-1 } agar dapat dijangkau.
+account.services.youneverhavepayusyourjournal = Anda tidak pernah perlu membayar kami. jurnal Anda tidak memerlukan { $slot-1 } agar dapat dijangkau.
 
-account.services.youneverhavetopayus = Anda tidak pernah harus membayar kami.
+account.services.youneverhavetopayus = Anda tidak pernah perlu membayar kami.
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = Anda tidak pernah harus membayar kami. di jaringan Anda sendiri (Wi-Fi yang sama, atau VPN Anda sendiri), terhubung ke jurnal Anda selalu gratis. biaya ini hanya mencakup relai yang dijalankan { $slot-1 } untuk Anda.
+account.services.youneverhavetopayusonyourownnetworksamewifiory = Anda tidak pernah perlu membayar kami. di jaringan Anda sendiri (Wi-Fi yang sama, atau VPN Anda sendiri), terhubung ke jurnal Anda selalu gratis. biaya ini hanya mencakup relai yang dijalankan { $slot-1 } untuk Anda.
 
 account.services.yourchoice = pilihan Anda
 
 account.services.yourjournaldoeschecking = jurnal Anda yang melakukan pemeriksaan
 
-account.services.yourjournaldoesntneedsolpbctobereachableatunne = jurnal Anda tidak memerlukan { $slot-1 } agar dapat dijangkau. tunnel yang hanya meneruskan byte tetap berfungsi sekarang tanpa ada layanan kami di dalam alur, baik yang Anda sewa maupun yang Anda jalankan sendiri di komputer yang Anda kendalikan.
+account.services.yourjournaldoesntneedsolpbctobereachableatunne = jurnal Anda tidak memerlukan { $slot-1 } agar dapat dijangkau. tunnel yang hanya meneruskan byte sudah berfungsi sekarang tanpa ada layanan kami di dalam alur, baik yang Anda sewa maupun yang Anda jalankan sendiri di komputer yang Anda kendalikan.
 
 account.services.yourjournalisencryptedonyourdevice = salinan tersebut dienkripsi di perangkat Anda dengan kunci yang hanya Anda pegang. siapa pun yang menyimpannya tidak dapat membacanya.
 
-account.services.yourjournalmustverifyservicebeforeanything = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak akan mengirim.
+account.services.yourjournalmustverifyservicebeforeanything = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak mengirimnya.
 
-account.services.yourjournalmustverifyservicebeforeanything3 = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim; jika tidak dapat memverifikasi, jurnal tidak akan mengirim.
+account.services.yourjournalmustverifyservicebeforeanything3 = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim; jika tidak dapat memverifikasi, jurnal tidak mengirimnya.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak akan mengirim.
+account.services.yourjournalmustverifytheservicebeforeanythingi = jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, jurnal tidak mengirimnya.
 
 account.services.yourjournalsagentsappworkswith = aplikasi agen jurnal Anda berfungsi dengan rute Anda sendiri atau dengan { $slot-1 }; { $slot-2 } adalah alamatnya, dan aplikasi agen adalah tempat Anda mengelola apa yang terhubung.
 
@@ -1842,7 +1842,7 @@ account.services.yourlastpaymentneedsattention = pembayaran terakhir Anda perlu 
 
 account.services.yourownbucketalwaysfree = bucket Anda sendiri, selalu gratis
 
-account.services.yourownmachineholdsprivatekeyand = komputer Anda sendiri memegang kunci pribadi dan mengakhiri enkripsi, sehingga relai tidak dapat membaca satu byte pun dari apa yang lewat melaluinya. { $slot-1 } memang melihat alamat jaringan asal jurnal dan agen yang menghubunginya, fakta bahwa keduanya terhubung, waktunya, dan seberapa banyak data yang lewat.
+account.services.yourownmachineholdsprivatekeyand = komputer Anda sendiri memegang kunci pribadi dan menjadi titik akhir enkripsi, sehingga relai tidak dapat membaca satu byte pun dari apa yang melewatinya. { $slot-1 } memang melihat alamat jaringan tempat jurnal Anda dan agen menghubungi relai, fakta bahwa keduanya terhubung, waktunya, dan seberapa banyak data yang lewat.
 
 account.services.yourownnetworkalwaysfree = jaringan Anda sendiri, selalu gratis
 
@@ -1858,9 +1858,9 @@ account.services.yourservices = layanan Anda
 
 account.services.yourservices2 = layanan Anda
 
-account.services.yourthinkingoffyourdevice = pemikiran Anda di luar perangkat Anda
+account.services.yourthinkingoffyourdevice = pemikiran Anda ke luar perangkat Anda
 
-account.services.yourthinkingoffyourdevice2 = pemikiran Anda di luar perangkat Anda
+account.services.yourthinkingoffyourdevice2 = pemikiran Anda ke luar perangkat Anda
 
 account.services.yr = /thn
 
@@ -1924,7 +1924,7 @@ account.signin.seeyounexttime = sampai jumpa lagi.
 
 account.signin.signedinas = masuk sebagai
 
-account.signin.signedout = keluar
+account.signin.signedout = sudah keluar
 
 account.signin.signedout2 = Anda telah keluar.
 
@@ -1990,7 +1990,7 @@ account.support.detailsremovedtoprotectyourprivacy = · detail dihapus untuk mel
 
 account.support.fileswerenotconfirmedreselectsamefiles = file tidak dapat dikonfirmasi. pilih ulang file yang sama dalam urutan yang sama untuk mencoba lagi.
 
-account.support.gotitthisisrequest = mengerti, ini permintaan #
+account.support.gotitthisisrequest = sudah diterima, ini permintaan #
 
 account.support.ifaserviceisntworkingthe = jika suatu layanan tidak berfungsi,
 
@@ -2008,7 +2008,7 @@ account.support.noclosedrequests = tidak ada permintaan yang sudah ditutup.
 
 account.support.nomessages = tidak ada pesan.
 
-account.support.noopenrequestsneedhelpopenone = tidak ada permintaan terbuka. perlu bantuan? buka satu di bawah.
+account.support.noopenrequestsneedhelpopenone = tidak ada permintaan terbuka. perlu bantuan? buka permintaan di bawah.
 
 account.support.olderclosedrequests = permintaan tertutup yang lebih lama
 
@@ -2024,7 +2024,7 @@ account.support.pending = menunggu
 
 account.support.proposalready = usulan siap
 
-account.support.removingdetails = menghapus detail
+account.support.removingdetails = sedang menghapus detail
 
 account.support.reply = balas
 
@@ -2048,7 +2048,7 @@ account.support.reviewrequestagain = tinjau permintaan lagi
 
 account.support.reviewrequestbeforesendingit = tinjau permintaan sebelum mengirimkannya.
 
-account.support.screenshotsandlogsareusedonlytriage = tangkapan layar dan log digunakan hanya untuk melakukan triase permintaan Anda. setelah kami meninjaunya, file tersebut dihapus dan tidak dapat dipulihkan. setelah Anda mengirimkannya, file tersebut tidak dapat dilihat atau diunduh di sini. sampai permintaan ditutup, kami hanya menyimpan ringkasan triase singkat, tidak pernah filenya; penutupan menghapus ringkasan tersebut bersama detail permintaan lainnya.
+account.support.screenshotsandlogsareusedonlytriage = tangkapan layar dan log digunakan hanya untuk melakukan triase permintaan Anda. setelah kami meninjaunya, file tersebut dihapus dan tidak dapat dipulihkan. setelah Anda mengirimkannya, file tersebut tidak dapat dilihat atau diunduh di sini. sampai permintaan ditutup, kami hanya menyimpan ringkasan triase singkat, tidak pernah file-nya; penutupan menghapus ringkasan tersebut bersama detail permintaan lainnya.
 
 account.support.sendattachmentsagain = kirim lampiran lagi
 
@@ -2074,7 +2074,7 @@ account.support.telluswhatsgoingonyou = beri tahu kami apa yang terjadi. Anda da
 
 account.support.thisactioncouldnotbeconfirmedtry = tindakan ini tidak dapat dikonfirmasi. coba lagi dengan tindakan yang sama.
 
-account.support.thisactiondoesnotmatchearlieraction = tindakan ini tidak cocok dengan tindakan sebelumnya. tinjau sebelum memulai yang baru.
+account.support.thisactiondoesnotmatchearlieraction = tindakan ini tidak cocok dengan tindakan sebelumnya. tinjau tindakan itu sebelum memulai yang baru.
 
 account.support.thisactionkeyisnotvalidreview = kunci tindakan ini tidak valid. tinjau tindakan tersebut sebelum memulai yang baru.
 
@@ -2108,7 +2108,7 @@ account.support.weareremovingsubmitteddetailsthispage = kami sedang menghapus de
 
 account.support.wecouldnotfindthatrequest = kami tidak dapat menemukan permintaan tersebut.
 
-account.support.wecouldnotreadthatformreview = kami tidak dapat membaca formulir tersebut. tinjau dan coba lagi.
+account.support.wecouldnotreadthatformreview = kami tidak dapat membaca formulir tersebut. tinjau formulirnya lalu coba lagi.
 
 account.support.wecouldntfindthatrequest = kami tidak dapat menemukan permintaan tersebut.
 
@@ -2138,7 +2138,7 @@ account.supportdraft.recenterrorstatelines2 = baris kesalahan/status terbaru:
 
 account.supportdraft.reportfrom2 = laporan dari{ $slot-1 }
 
-account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = browser Anda tidak dapat menyimpan laporan ini untuk proses masuk. salin di bawah, lalu tempel ke dukungan setelah masuk.
+account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = browser Anda tidak dapat menyimpan laporan ini untuk proses masuk. salin laporan di bawah ini, lalu tempel ke dukungan setelah masuk.
 
 account.supportforms.working = memproses…
 
@@ -2158,13 +2158,13 @@ account.transparency.added = · ditambahkan
 
 account.transparency.address = alamat
 
-account.transparency.applied = diterapkan
+account.transparency.applied = diajukan
 
 account.transparency.approved = disetujui
 
-account.transparency.atmostoncealertsforsolstoneme = peringatan paling banyak sekali untuk batas kapasitas DNS { $slot-1 }
+account.transparency.atmostoncealertsforsolstoneme = peringatan yang dikirim maksimal satu kali untuk batas kapasitas DNS { $slot-1 }
 
-account.transparency.atmostonceclaimsforidentityfree = klaim paling banyak sekali untuk sinyal subscription.created tanpa identitas
+account.transparency.atmostonceclaimsforidentityfree = klaim maksimal satu kali untuk sinyal subscription.created tanpa identitas
 
 account.transparency.atperiodend = berakhir di akhir masa layanan
 
@@ -2274,7 +2274,7 @@ account.transparency.expires = · kedaluwarsa
 
 account.transparency.expireslabel = kedaluwarsa
 
-account.transparency.failurealerted = kegagalan diperingatkan
+account.transparency.failurealerted = peringatan kegagalan dikirim
 
 account.transparency.firstenrolled = pertama kali didaftarkan
 
@@ -2398,7 +2398,7 @@ account.transparency.publishing = sedang dipublikasikan
 
 account.transparency.purchased = dibeli
 
-account.transparency.purchaseswithoutsignin = catatan sementara untuk setiap pembelian yang dilakukan tanpa masuk, disimpan hingga dua hari
+account.transparency.purchaseswithoutsignin = catatan sementara untuk setiap pembelian yang dilakukan tanpa masuk terlebih dahulu, disimpan hingga dua hari
 
 account.transparency.reason = alasan
 
@@ -2410,7 +2410,7 @@ account.transparency.refunded = dana dikembalikan
 
 account.transparency.refundinvoice = faktur pengembalian dana
 
-account.transparency.refundmonths = bulan pengembalian dana
+account.transparency.refundmonths = bulan yang dananya dikembalikan
 
 account.transparency.refused = ditolak
 
@@ -2524,7 +2524,7 @@ account.transparency.stripesubscriptionreference = referensi langganan { $slot-1
 
 account.transparency.structureiscommitmentwhatweholdfor = strukturnya adalah komitmennya: apa yang kami simpan untuk akses masuk muncul di sini, dan saat kami tidak mengenal Anda, tidak ada yang dicantumkan.
 
-account.transparency.stuckalerted = macet diperingatkan
+account.transparency.stuckalerted = peringatan macet dikirim
 
 account.transparency.subject = subjek
 
@@ -2590,7 +2590,7 @@ account.transparency.wedonthaveanythingaboutyou = kami tidak menyimpan apa pun t
 
 account.transparency.whenyouaskedforservicestartright = kapan Anda meminta layanan segera dimulai
 
-account.transparency.whetheritendedthesubscriptionthedayitwasmade = apakah mengakhiri langganan pada hari dibuatnya
+account.transparency.whetheritendedthesubscriptionthedayitwasmade = apakah pembatalan itu mengakhiri langganan pada hari pembatalan dibuat
 
 account.transparency.whetheritendsattheendofthepaidperiod = apakah berakhir di akhir masa layanan berbayar
 
