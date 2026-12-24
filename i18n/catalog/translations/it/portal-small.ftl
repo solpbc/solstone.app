@@ -2470,7 +2470,7 @@ account.pay.isstilloff = { $service }: servizio ancora disattivato
 
 account.pay.signinwiththeemailbackup = per ripristinare il tuo backup, vedere il tuo abbonamento, disdirlo o ottenere un rimborso, accedi con l'email del tuo acquisto.
 
-account.pay.useanemailbackup = nella pagina successiva, usa un'email che puoi aprire e controlla che sia scritta correttamente prima di pagare. accedi con questa email per ripristinare il tuo backup, vedere il tuo abbonamento, disdirlo o ottenere un rimborso. chiunque altro possa aprirla può vedere i tuoi dettagli di fatturazione, scaricare la copia cifrata (illeggibile senza la tua chiave di ripristino) e interrompere il backup, che elimina la copia 30 giorni dopo.
+account.pay.useanemailbackup = nella pagina successiva, usa un'email che puoi aprire e controlla che sia scritta correttamente prima di pagare. accedi con questa email per ripristinare il tuo backup, vedere il tuo abbonamento, disdirlo o ottenere un rimborso. chiunque altro possa aprirla può vedere i tuoi dettagli di fatturazione, scaricare la copia cifrata (illeggibile senza la tua chiave di ripristino) e terminare il backup, il che elimina la copia 30 giorni dopo.
 
 account.pay.yousigninwiththatemailbackup = accedi con quell'email per ripristinare il tuo backup, vedere il tuo abbonamento, disdirlo o ottenere un rimborso.
 
@@ -2488,7 +2488,7 @@ account.signin.nocodeaddress = non ti abbiamo inviato un codice via email perch�
 
 account.signin.nocodeaddresslimit = non ti abbiamo inviato un codice via email perché nell'ultimo giorno ne sono stati richiesti troppi per questo indirizzo. riprova tra 24 ore oppure scrivi a support@solstone.app e ti aiuteremo.
 
-account.signin.nocodecheck = non ti abbiamo inviato un codice via email perché non abbiamo potuto confermare che sei una persona. riprova. se continua a succedere, prova un altro browser oppure scrivi a support@solstone.app e ti aiuteremo.
+account.signin.nocodecheck = non ti abbiamo inviato un codice via email perché non abbiamo potuto confermare che tu sia una persona. riprova. se continua a succedere, prova un altro browser oppure scrivi a support@solstone.app e ti aiuteremo.
 
 account.signin.nocodenetworklimit = non ti abbiamo inviato un codice via email perché nell'ultima ora ne sono stati richiesti troppi dalla tua rete. riprova tra un'ora. se continua a succedere, scrivi a support@solstone.app e ti aiuteremo.
 

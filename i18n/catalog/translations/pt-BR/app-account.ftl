@@ -2628,7 +2628,7 @@ account.pay.yousigninwiththatemailbackup = você entra com esse e-mail para rest
 
 account.portal.sessionsactive = { $count ->
     [one] { $count } ativa
-    [many] { $count } ativas
+    [many] { $count } de ativas
    *[other] { $count } ativas
     }
 
