@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -10,6 +10,7 @@ import {
   finalizeWebsitePage,
   negotiateWebsiteLocale,
   orderedLocales,
+  PACKAGED_LOCALES,
   parseLocalePrefix,
   prefixLocalizedLinks,
   renderHreflangTags,
@@ -25,7 +26,7 @@ import {
 } from "../i18n/website.mjs";
 import { showInvite } from "../public/static/join.js";
 import { formatReleaseDate, releasePageConfig, renderReleasesPage } from "../releases.js";
-import { buildSitemap, PAGES } from "../scripts/gen-sitemap.mjs";
+import { buildSitemap, PAGES, siteTranslationFiles } from "../scripts/gen-sitemap.mjs";
 import { buildDist } from "../scripts/render-website.mjs";
 import { createWorker, suffixEtag } from "../worker.js";
 
@@ -836,9 +837,45 @@ test("buildSitemap scales with packaged locales, excludes /en/* and /tech prefix
   );
 });
 
+test("buildSitemap covers every locale the site packages, however its catalog files are named", () => {
+  const seen = new Set();
+  const { xml } = buildSitemap({
+    lastmodFor: (file) => {
+      seen.add(file);
+      return "2026-12-24";
+    },
+    blogIndexExists: false,
+    blogPosts: [],
+  });
+  for (const locale of PACKAGED_LOCALES) {
+    if (locale === SOURCE_LOCALE) continue;
+    assert.ok(xml.includes(`<loc>https://solstone.app/${websiteLocaleSlug(locale)}/</loc>`), locale);
+    const files = siteTranslationFiles(locale);
+    assert.ok(files.length > 0, `${locale} has no website catalog file`);
+    for (const file of files) assert.ok(seen.has(file), `${file} does not date the ${locale} pages`);
+  }
+});
+
+test("siteTranslationFiles finds website text by message id, not by file name", () => {
+  const root = mkdtempSync(join(tmpdir(), "sitemap-catalog-"));
+  try {
+    const dir = join(root, "i18n/catalog/translations/xx");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "one.ftl"), "site.home.title = a\n");
+    writeFileSync(join(dir, "two.ftl"), "# note\n\nsite.brand.title = b\n");
+    writeFileSync(join(dir, "portal.ftl"), "account.title = see site.home.title\n");
+    assert.deepEqual(siteTranslationFiles("xx", root), [
+      "i18n/catalog/translations/xx/one.ftl",
+      "i18n/catalog/translations/xx/two.ftl",
+    ]);
+    assert.deepEqual(siteTranslationFiles("yy", root), []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test("buildSitemap includes English-only /blog/ and listed posts, excludes unlisted posts, and throws on missing post HTML", () => {
   const present = new Set([
-    "i18n/catalog/translations/de/websites.ftl",
     "public/blog/index.html",
     "public/blog/post-one/index.html",
     "public/blog/post-two/index.html",

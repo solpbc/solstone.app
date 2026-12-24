@@ -14,7 +14,7 @@
 // signal available without a network fetch).
 
 import { execSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { orderedLocales, PACKAGED_LOCALES, SOURCE_LOCALE, websiteLocaleSlug } from "../i18n/website.mjs";
@@ -88,6 +88,19 @@ function lastmod(file) {
   return value;
 }
 
+// The catalog compiler merges every .ftl in a locale's folder, whatever each
+// file is called, so find the ones that hold website text by their message ids.
+// A locale's portal text (account.*) does not change a website page's date.
+export function siteTranslationFiles(locale, rootDir = repoRoot) {
+  const dir = `i18n/catalog/translations/${locale}`;
+  if (!existsSync(resolve(rootDir, dir))) return [];
+  return readdirSync(resolve(rootDir, dir))
+    .filter((name) => name.endsWith(".ftl"))
+    .sort()
+    .map((name) => `${dir}/${name}`)
+    .filter((file) => /^site\./m.test(readFileSync(resolve(rootDir, file), "utf8")));
+}
+
 export function readBlogPosts(rootDir = repoRoot) {
   const manifest = resolve(rootDir, "public/blog/posts.json");
   if (!existsSync(manifest)) return [];
@@ -143,9 +156,11 @@ export function buildSitemap({
   // Emit non-English prefixed URLs (excluding /en/* and unlocalized /tech and /blog/*).
   for (const locale of orderedLocales(packaged)) {
     if (locale === SOURCE_LOCALE) continue;
-    const translationFile = `i18n/catalog/translations/${locale}/websites.ftl`;
-    if (!checkExists(translationFile)) {
-      throw new Error(`Missing translation catalog for sitemap locale ${locale}: ${translationFile}`);
+    const translationFiles = siteTranslationFiles(locale);
+    if (translationFiles.length === 0) {
+      throw new Error(
+        `Missing translation catalog for sitemap locale ${locale}: no site.* messages under i18n/catalog/translations/${locale}/`,
+      );
     }
     const slug = websiteLocaleSlug(locale);
     for (const [path, file] of PAGES) {
@@ -155,7 +170,7 @@ export function buildSitemap({
         path: prefixedPath,
         file,
         loc: `${BASE}${prefixedPath}`,
-        lastmod: newest([file, translationFile, ...GLOBAL_LASTMOD_FILES]),
+        lastmod: newest([file, ...translationFiles, ...GLOBAL_LASTMOD_FILES]),
       });
     }
   }
