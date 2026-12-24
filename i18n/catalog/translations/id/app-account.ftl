@@ -1354,7 +1354,7 @@ account.reclaim.keystays = salinan tetap terenkripsi, dan hanya kunci pemulihann
 
 account.reclaim.landinglink = ambil kembali cadangan terenkripsi dari akses masuk yang ditutup
 
-account.reclaim.lead = saat akses masuk ditutup dengan email saja, atau dengan kunci sandi yang ditambahkan setelah cadangan dimulai, { $slot-1 } menyimpan cadangan terenkripsi tersebut selama 30 hari. untuk mengambilnya kembali, konfirmasi email yang ada pada akses masuk tersebut.
+account.reclaim.lead = saat akses masuk ditutup dengan email saja, atau dengan kunci sandi yang ditambahkan setelah pencadangan dimulai, { $slot-1 } menyimpan cadangan terenkripsi tersebut selama 30 hari. untuk mengambilnya kembali, konfirmasi email yang ada pada akses masuk tersebut.
 
 account.reclaim.listlead = cadangan terenkripsi ini disimpan untuk email yang Anda konfirmasi. menyimpannya memerlukan komputer tempat Anda dapat membuka terminal.
 
@@ -1370,7 +1370,7 @@ account.reclaim.step2 = di terminal, di folder yang berisi file akses, simpan sa
 
 account.reclaim.step3 = lalu pulihkan folder jurnal Anda dari salinan tersebut. saat restic meminta kata sandi, masukkan kunci pemulihan cadangan dalam huruf kapital, tanpa spasi.
 
-account.reclaim.step4 = lalu, setelah jurnal terinstal, jadikan folder itu sebagai jurnal Anda. di dalam folder tersebut, jurnal Anda berada di bawah jalur yang sama seperti di komputer lama, jadi tambahkan sisa jalur tersebut setelah / terakhir sebelum Anda menjalankan perintah ini. di Mac, jalankan dari "buka terminal admin" di menu journal pada aplikasi jurnal, lalu buka folder yang berisi file akses sebelum Anda menjalankannya.
+account.reclaim.step4 = lalu, setelah jurnal terinstal, jadikan folder itu sebagai jurnal Anda. di dalam folder tersebut, jurnal Anda berada di bawah jalur yang sama seperti di komputer lama, jadi tambahkan sisa jalur tersebut setelah / terakhir sebelum Anda menjalankan perintah ini. di mac, jalankan dari "buka terminal admin" di menu journal pada aplikasi jurnal, lalu buka folder yang berisi file akses sebelum Anda menjalankannya.
 
 account.reclaim.stepsheading = simpan ke komputer
 
@@ -1568,7 +1568,7 @@ account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }pem
 
 account.services.nbspyourencryptedbackupison = { $slot-1 }cadangan terenkripsi Anda aktif
 
-account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }pembayaran Anda sudah terkini
+account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }pembayaran Anda lancar
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }jaringan pribadi Anda aktif
 
@@ -1578,7 +1578,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tida
 
 account.services.noanalyticsandnotrackingsignin = tanpa analitik dan tanpa pelacakan. masuk hanya untuk mengelola layanan yang Anda aktifkan. solstone sendiri tidak pernah meminta Anda masuk.
 
-account.services.noanalyticsnobehavioralprofilingandno = tanpa analitik, tanpa pembuatan profil perilaku, dan tidak ada pihak ketiga dalam alur ini selain layanan notifikasi push ponsel Anda dan, untuk iPhone, { $slot-1 }, yang jaringannya menjalankan hop kami. notifikasi tidak pernah menjadi cara untuk mengawasi Anda.
+account.services.noanalyticsnobehavioralprofilingandno = tanpa analitik, tanpa pembuatan profil perilaku, dan tidak ada pihak ketiga dalam alur ini selain layanan notifikasi push ponsel Anda dan, untuk iphone, { $slot-1 }, yang jaringannya menjalankan hop kami. notifikasi tidak pernah menjadi cara untuk mengawasi Anda.
 
 account.services.nocontentisretainednohumanreviews = tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan
 
@@ -1638,7 +1638,7 @@ account.services.oruseyourowndomain = atau gunakan domain Anda sendiri
 
 account.services.pointsolstoneatyourownstoragebackblaze = arahkan solstone ke penyimpanan Anda sendiri: backblaze b2, s3, bucket apa pun. { $slot-1 } tidak pernah berada dalam alur ini.
 
-account.services.privacypolicy = Kebijakan Privasi
+account.services.privacypolicy = kebijakan privasi
 
 account.services.privatenetwork = jaringan pribadi
 
