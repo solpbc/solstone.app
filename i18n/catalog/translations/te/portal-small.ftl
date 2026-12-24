@@ -226,7 +226,7 @@ account.deletion.yoursignin2 = మీ సైన్-ఇన్
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = మీ సైన్-ఇన్ { $deadline } సమయంలో మూసివేయబడుతుంది. అప్పటివరకు మీ నిర్ణయాన్ని మార్చుకోవచ్చు.
 
-account.deletion.yoursigninisclosedandsol = మీ సైన్-ఇన్ మూసివేయబడింది. privacy policy పేర్కొన్న కొద్దిపాటి నమోదులు తప్ప, { $slot-1 } మీ సైన్-ఇన్ కోసం ఉంచినదాన్ని తొలగించింది. మీ జర్నల్ ఇంకా మీ పరికరాల్లోనే ఉంది.
+account.deletion.yoursigninisclosedandsol = మీ సైన్-ఇన్ మూసివేయబడింది. గోప్యతా విధానం పేర్కొన్న కొద్దిపాటి నమోదులు తప్ప, { $slot-1 } మీ సైన్-ఇన్ కోసం ఉంచినదాన్ని తొలగించింది. మీ జర్నల్ ఇంకా మీ పరికరాల్లోనే ఉంది.
 
 account.deletion.youvealreadyaskedcloseyoursign = మీరు ఇప్పటికే మీ సైన్-ఇన్ మూసివేయమని అడిగారు.
 
@@ -1145,7 +1145,7 @@ account.services.oruseyourowndomain = లేదా మీ స్వంత డొ
 
 account.services.pointsolstoneatyourownstoragebackblaze = solstone‌ను మీ స్వంత స్టోరేజ్ వైపు మళ్లించండి: backblaze b2, s3, ఏ బకెట్ అయినా. { $slot-1 } మార్గంలో ఎప్పుడూ లేదు.
 
-account.services.privacypolicy = privacy policy
+account.services.privacypolicy = గోప్యతా విధానం
 
 account.services.privatenetwork = ప్రైవేట్ నెట్‌వర్క్
 
@@ -2454,3 +2454,38 @@ account.handles.roles = అధికారికసహాయం
 account.handles.brand = అధికారికసహాయం
 
 account.handles.blocked = యూదులందరినీచంపు, యూదులందరినీచంపండి
+
+account.pay.alreadyhave = ఇప్పటికే { $service } ఉందా?
+
+account.pay.emailcantchangehere = ఈమెయిల్ ఇక్కడ మార్చలేకపోయాం, ఏదీ మారలేదు. support@solstone.app కు ఈమెయిల్ చేయండి, మేము సహాయం చేస్తాం.
+
+account.pay.emailstillchanging = మీ ఈమెయిల్ మార్పు పూర్తి కాలేదు. 20 నిమిషాల్లో ఈ పేజీని మళ్ళీ సరిచూడండి.
+
+account.pay.isstilloff = { $service } ఇంకా ఆఫ్‌లోనే ఉంది
+
+account.pay.signinwiththeemailbackup = మీ బ్యాకప్‌ను రీస్టోర్ చేయడానికి, మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీ కొనుగోలులోని ఈమెయిల్‌తో సైన్ ఇన్ చేయండి.
+
+account.pay.useanemailbackup = తదుపరి పేజీలో మీరు తెరవగల ఈమెయిల్‌ను వాడండి, చెల్లించే ముందు అక్షరక్రమాన్ని సరిచూడండి. మీ బ్యాకప్‌ను రీస్టోర్ చేయడానికి, సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీరు దాంతో సైన్ ఇన్ చేస్తారు. ఆ ఈమెయిల్‌ను తెరవగల ఇంకెవరైనా మీ బిల్లింగ్ వివరాలు చూడగలరు, ఎన్‌క్రిప్ట్ చేసిన కాపీని డౌన్‌లోడ్ చేయగలరు (మీ రికవరీ కీ లేకుండా చదవలేరు), బ్యాకప్‌ను ముగించగలరు; అప్పుడు 30 రోజుల తర్వాత ఆ కాపీ తొలగిపోతుంది.
+
+account.pay.yousigninwiththatemailbackup = మీ బ్యాకప్‌ను రీస్టోర్ చేయడానికి, మీ సబ్‌స్క్రిప్షన్ చూడటానికి, రద్దు చేయడానికి, లేదా రీఫండ్ పొందడానికి మీరు ఆ ఈమెయిల్‌తో సైన్ ఇన్ చేస్తారు.
+
+account.portal.sessionsactive = { $count ->
+    [one] { $count } యాక్టివ్
+   *[other] { $count } యాక్టివ్
+    }
+
+account.signin.alreadyhaveacode = ఇప్పటికే కోడ్ ఉందా?
+
+account.signin.enterit = నమోదు చేయండి
+
+account.signin.nocodeaddress = అది పూర్తి ఈమెయిల్ చిరునామా లాగా కనిపించలేదు, కాబట్టి మేము మీకు కోడ్ పంపలేదు. దాన్ని సరిచూసి మళ్ళీ ప్రయత్నించండి.
+
+account.signin.nocodeaddresslimit = గత రోజులో ఈ చిరునామా కోసం చాలా ఎక్కువ కోడ్‌లు అడిగారు, కాబట్టి మేము మీకు కోడ్ పంపలేదు. 24 గంటల తర్వాత మళ్ళీ ప్రయత్నించండి, లేదా support@solstone.app కు ఈమెయిల్ చేయండి, మేము సహాయం చేస్తాం.
+
+account.signin.nocodecheck = మీరు మనిషేనని నిర్ధారించలేకపోయాం, కాబట్టి మేము మీకు కోడ్ పంపలేదు. మళ్ళీ ప్రయత్నించండి. ఇదే కొనసాగితే మరో బ్రౌజర్‌లో ప్రయత్నించండి, లేదా support@solstone.app కు ఈమెయిల్ చేయండి, మేము సహాయం చేస్తాం.
+
+account.signin.nocodenetworklimit = గత గంటలో మీ నెట్‌వర్క్ నుండి చాలా ఎక్కువ కోడ్‌లు అడిగారు, కాబట్టి మేము మీకు కోడ్ పంపలేదు. ఒక గంట తర్వాత మళ్ళీ ప్రయత్నించండి. ఇదే కొనసాగితే support@solstone.app కు ఈమెయిల్ చేయండి, మేము సహాయం చేస్తాం.
+
+account.signin.nocodenotsent = ఇప్పుడు మేము మీ కోడ్‌ను ఈమెయిల్ చేయలేకపోయాం. కొద్ది నిమిషాల్లో మళ్ళీ ప్రయత్నించండి. ఇదే కొనసాగితే support@solstone.app కు ఈమెయిల్ చేయండి, మేము సహాయం చేస్తాం.
+
+account.signin.waitingforcheck = ఒక్క క్షణం. తనిఖీ పూర్తయిన వెంటనే మేము మీ కోడ్‌ను ఈమెయిల్ చేస్తాం. బాక్స్‌ను టిక్ చేయమని అడిగితే, టిక్ చేయండి.

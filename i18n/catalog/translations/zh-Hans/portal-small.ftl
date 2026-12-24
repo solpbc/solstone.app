@@ -2449,3 +2449,37 @@ account.handles.roles = 官方客服
 account.handles.brand = 官方客服
 
 account.handles.blocked = 杀光犹太人, 杀光所有犹太人
+
+account.pay.alreadyhave = 已有 { $service }？
+
+account.pay.emailcantchangehere = 无法在这里更改你的电子邮件地址，因此没有任何更改。发邮件至 support@solstone.app，我们来帮你处理。
+
+account.pay.emailstillchanging = 你的电子邮件地址尚未更改完成。约 20 分钟后再查看此页面。
+
+account.pay.isstilloff = { $service } 仍处于关闭状态
+
+account.pay.signinwiththeemailbackup = 要恢复你的备份、查看订阅、取消订阅或获得退款，用这笔购买关联的邮箱登录。
+
+account.pay.useanemailbackup = 在下一页，使用你能打开的邮箱，并在付款前核对拼写。你用这个邮箱登录，就能恢复备份、查看订阅、取消订阅或获得退款。任何其他能打开这个邮箱的人都可以查看你的账单详细信息、下载加密副本（没有你的恢复密钥无法读取），并结束备份（副本会在 30 天后删除）。
+
+account.pay.yousigninwiththatemailbackup = 你用这个邮箱登录，即可恢复备份、查看订阅、取消订阅或获得退款。
+
+account.portal.sessionsactive = { $count ->
+   *[other] { $count } 个活跃会话
+    }
+
+account.signin.alreadyhaveacode = 已有验证码？
+
+account.signin.enterit = 输入验证码
+
+account.signin.nocodeaddress = 没有向你发送验证码，因为这看起来不像完整的电子邮件地址。核对后重试。
+
+account.signin.nocodeaddresslimit = 没有向你发送验证码，因为过去 24 小时内对这个地址的请求过多。24 小时后重试，或发邮件至 support@solstone.app，我们来帮你处理。
+
+account.signin.nocodecheck = 没有向你发送验证码，因为我们无法确认你是真人。再试一次。如果仍这样，换个浏览器试试，或发邮件至 support@solstone.app，我们来帮你处理。
+
+account.signin.nocodenetworklimit = 没有向你发送验证码，因为过去 1 小时内来自你所在网络的请求过多。1 小时后重试。如果仍这样，发邮件至 support@solstone.app，我们来帮你处理。
+
+account.signin.nocodenotsent = 刚才未能向你发送验证码。几分钟后再试。如果仍这样，发邮件至 support@solstone.app，我们来帮你处理。
+
+account.signin.waitingforcheck = 稍等片刻。检查完成后，我们会立即把验证码发给你。如果要求你勾选复选框，勾选它。

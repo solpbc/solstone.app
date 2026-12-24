@@ -633,7 +633,7 @@ account.enable.turnonprivatenetwork = privates Netzwerk einschalten
 
 account.enable.turnonsolstoneme = { $slot-1 } einschalten
 
-account.enable.turntheaudioswitchoffanytime = schalte den Audio-Schalter jederzeit auf der Seite Denken des Journals unter vertraulicher Verarbeitung aus, dann wird Gesprochenes stattdessen auf deinem Gerät zu Text. dein Journal selbst verlässt nie das Gerät, auf dem es läuft. Stimmabdrücke und Sprecherprofile werden auf dem Dienst nie erstellt. die Verarbeitung läuft auf einem Modell, das { $slot-1 } selbst betreibt, ohne einen KI-Drittanbieter dazwischen.
+account.enable.turntheaudioswitchoffanytime = schalte den Audio-Schalter jederzeit in der Ansicht Denken des Journals unter vertraulicher Verarbeitung aus, dann wird Gesprochenes stattdessen auf deinem Gerät zu Text. dein Journal selbst verlässt nie das Gerät, auf dem es läuft. Stimmabdrücke und Sprecherprofile werden auf dem Dienst nie erstellt. die Verarbeitung läuft auf einem Modell, das { $slot-1 } selbst betreibt, ohne einen KI-Drittanbieter dazwischen.
 account.enable.whatanagentgets = was ein Agent bekommt
 
 account.enable.whatitcanandcantdo = was er kann und was nicht
@@ -2454,3 +2454,38 @@ account.handles.roles = kundendienst
 account.handles.brand = offiziell
 
 account.handles.blocked = toddenjuden, todallenjuden
+
+account.pay.alreadyhave = hast du schon { $service }?
+
+account.pay.emailcantchangehere = deine E-Mail ließ sich hier nicht ändern. nichts wurde geändert. schreib an support@solstone.app, wir helfen dir.
+
+account.pay.emailstillchanging = deine E-Mail-Änderung läuft noch. sieh in etwa 20 Minuten noch einmal nach.
+
+account.pay.isstilloff = { $service } ist noch aus
+
+account.pay.signinwiththeemailbackup = um deine Sicherung wiederherzustellen, dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten, melde dich mit der E-Mail zu deinem Kauf an.
+
+account.pay.useanemailbackup = verwende auf der nächsten Seite eine E-Mail-Adresse, auf deren Postfach du zugreifen kannst, und prüfe die Schreibweise, bevor du bezahlst. du meldest dich damit an, um deine Sicherung wiederherzustellen, dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten. jede andere Person, die auf dieses Postfach zugreifen kann, kann deine Rechnungsdetails sehen, die verschlüsselte Kopie herunterladen (ohne deinen Wiederherstellungsschlüssel nicht lesbar) und die Sicherung beenden, wodurch die Kopie 30 Tage später gelöscht wird.
+
+account.pay.yousigninwiththatemailbackup = du meldest dich mit dieser E-Mail an, um deine Sicherung wiederherzustellen, dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten.
+
+account.portal.sessionsactive = { $count ->
+    [one] { $count } aktiv
+   *[other] { $count } aktiv
+    }
+
+account.signin.alreadyhaveacode = hast du schon einen Code?
+
+account.signin.enterit = gib ihn ein
+
+account.signin.nocodeaddress = wir haben dir keinen Code gesendet, weil das nicht wie eine vollständige E-Mail-Adresse aussieht. prüfe sie und versuch es noch einmal.
+
+account.signin.nocodeaddresslimit = wir haben dir keinen Code gesendet, weil in den letzten 24 Stunden zu viele für diese Adresse angefordert wurden. versuch es in 24 Stunden noch einmal oder schreib an support@solstone.app, wir helfen dir.
+
+account.signin.nocodecheck = wir haben dir keinen Code gesendet, weil wir nicht bestätigen konnten, dass du ein Mensch bist. versuch es noch einmal. falls es weiter passiert, versuch einen anderen Browser oder schreib an support@solstone.app, wir helfen dir.
+
+account.signin.nocodenetworklimit = wir haben dir keinen Code gesendet, weil in der letzten Stunde zu viele aus deinem Netzwerk angefordert wurden. versuch es in einer Stunde noch einmal. falls es weiter passiert, schreib an support@solstone.app, wir helfen dir.
+
+account.signin.nocodenotsent = wir konnten deinen Code gerade nicht per E-Mail senden. versuch es in ein paar Minuten noch einmal. falls es weiter passiert, schreib an support@solstone.app, wir helfen dir.
+
+account.signin.waitingforcheck = einen Moment. wir senden dir deinen Code per E-Mail, sobald die Prüfung abgeschlossen ist. falls du ein Kästchen ankreuzen sollst, kreuze es an.

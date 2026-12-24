@@ -2459,3 +2459,39 @@ account.handles.roles = assistanceofficielle
 account.handles.brand = officiel
 
 account.handles.blocked = mortauxjuifs
+
+account.pay.alreadyhave = tu as déjà le service { $service } ?
+
+account.pay.emailcantchangehere = impossible de modifier ton adresse e-mail ici ; rien n’a changé. écris à support@solstone.app et nous t’aiderons.
+
+account.pay.emailstillchanging = le changement de ton adresse e-mail n’est pas terminé. reviens voir cette page dans environ 20 minutes.
+
+account.pay.isstilloff = le service { $service } est encore désactivé
+
+account.pay.signinwiththeemailbackup = pour restaurer ta sauvegarde, voir ton abonnement, le résilier ou obtenir un remboursement, connecte-toi avec l’adresse e-mail de ton achat.
+
+account.pay.useanemailbackup = sur la page suivante, utilise une adresse e-mail à laquelle tu as accès et vérifie son orthographe avant de payer. tu te connectes avec cette adresse pour restaurer ta sauvegarde, voir ton abonnement, le résilier ou obtenir un remboursement. toute autre personne qui y a accès peut voir tes informations de facturation, télécharger la copie chiffrée (illisible sans ta clé de récupération) et mettre fin à la sauvegarde, ce qui supprime la copie 30 jours plus tard.
+
+account.pay.yousigninwiththatemailbackup = tu te connectes avec cette adresse e-mail pour restaurer ta sauvegarde, voir ton abonnement, le résilier ou obtenir un remboursement.
+
+account.portal.sessionsactive = { $count ->
+    [one] { $count } active
+    [many] { $count } actives
+   *[other] { $count } actives
+    }
+
+account.signin.alreadyhaveacode = tu as déjà un code ?
+
+account.signin.enterit = le saisir
+
+account.signin.nocodeaddress = nous ne t’avons pas envoyé de code par e-mail, car cela ne ressemble pas à une adresse e-mail complète. vérifie-la et réessaie.
+
+account.signin.nocodeaddresslimit = nous ne t’avons pas envoyé de code par e-mail, car trop de codes ont été demandés pour cette adresse au cours des dernières 24 heures. réessaie dans 24 heures, ou écris à support@solstone.app et nous t’aiderons.
+
+account.signin.nocodecheck = nous ne t’avons pas envoyé de code par e-mail, car nous n’avons pas pu confirmer que tu es une personne. réessaie. si le problème persiste, essaie un autre navigateur, ou écris à support@solstone.app et nous t’aiderons.
+
+account.signin.nocodenetworklimit = nous ne t’avons pas envoyé de code par e-mail, car trop de codes ont été demandés depuis ton réseau au cours de la dernière heure. réessaie dans une heure. si le problème persiste, écris à support@solstone.app et nous t’aiderons.
+
+account.signin.nocodenotsent = nous n’avons pas pu t’envoyer de code par e-mail pour l’instant. réessaie dans quelques minutes. si le problème persiste, écris à support@solstone.app et nous t’aiderons.
+
+account.signin.waitingforcheck = un instant. nous t’enverrons ton code par e-mail dès que la vérification sera terminée. si l’on te demande de cocher une case, coche-la.

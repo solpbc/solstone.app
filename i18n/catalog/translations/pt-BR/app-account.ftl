@@ -1680,7 +1680,7 @@ account.services.yourjournaldoeschecking = o seu diário faz a verificação
 
 account.services.yourjournaldoesntneedsolpbctobereachableatunne = o seu diário não precisa de { $slot-1 } para ser alcançado. um túnel que só deixa os bytes passarem já funciona hoje, sem nada nosso no caminho, seja alugado ou operado por você numa máquina que você controla.
 
-account.services.yourjournalisencryptedonyourdevice = o seu diário é criptografado no seu dispositivo com uma chave que só você tem. quem guarda a cópia só vê um bloco ilegível.
+account.services.yourjournalisencryptedonyourdevice = a cópia é criptografada no seu dispositivo com uma chave que só você tem. quem a guarda não consegue ler o que está dentro.
 
 account.services.yourjournalmustverifyservicebeforeanything = o seu diário precisa verificar o serviço antes de qualquer envio. se não conseguir verificar, não envia.
 
@@ -2611,3 +2611,39 @@ account.handles.roles = suporteoficial
 account.handles.brand = oficial
 
 account.handles.blocked = morteaosjudeus, matemtodososjudeus
+
+account.pay.alreadyhave = já tem { $service }?
+
+account.pay.emailcantchangehere = não foi possível alterar seu e-mail aqui, então nada mudou. envie um e-mail para support@solstone.app e vamos ajudar.
+
+account.pay.emailstillchanging = a alteração do seu e-mail ainda não terminou. confira esta página de novo em cerca de 20 minutos.
+
+account.pay.isstilloff = { $service } ainda está desativado
+
+account.pay.signinwiththeemailbackup = para restaurar seu backup, ver sua assinatura, cancelar ou pedir reembolso, entre com o e-mail da sua compra.
+
+account.pay.useanemailbackup = na próxima página, use um e-mail que você consiga abrir e confira a ortografia antes de pagar. você entra com ele para restaurar seu backup, ver sua assinatura, cancelar ou pedir reembolso. qualquer outra pessoa que consiga abri-lo pode ver os seus detalhes de faturamento, baixar a cópia criptografada (ilegível sem sua chave de recuperação) e encerrar o backup, o que exclui a cópia 30 dias depois.
+
+account.pay.yousigninwiththatemailbackup = você entra com esse e-mail para restaurar seu backup, ver sua assinatura, cancelar ou pedir reembolso.
+
+account.portal.sessionsactive = { $count ->
+    [one] { $count } ativa
+    [many] { $count } ativas
+   *[other] { $count } ativas
+    }
+
+account.signin.alreadyhaveacode = já tem um código?
+
+account.signin.enterit = digite-o
+
+account.signin.nocodeaddress = não enviamos um código por e-mail porque isso não parece um endereço de e-mail completo. confira e tente novamente.
+
+account.signin.nocodeaddresslimit = não enviamos um código por e-mail porque houve solicitações demais para este endereço nas últimas 24 horas. tente novamente em 24 horas ou envie um e-mail para support@solstone.app e vamos ajudar.
+
+account.signin.nocodecheck = não enviamos um código por e-mail porque não foi possível confirmar que você é uma pessoa. tente novamente. se continuar acontecendo, tente outro navegador ou envie um e-mail para support@solstone.app e vamos ajudar.
+
+account.signin.nocodenetworklimit = não enviamos um código por e-mail porque houve solicitações demais da sua rede na última hora. tente novamente em uma hora. se continuar acontecendo, envie um e-mail para support@solstone.app e vamos ajudar.
+
+account.signin.nocodenotsent = não foi possível enviar seu código por e-mail agora. tente novamente em alguns minutos. se continuar acontecendo, envie um e-mail para support@solstone.app e vamos ajudar.
+
+account.signin.waitingforcheck = um momento. vamos enviar seu código por e-mail assim que a verificação terminar. se pedir para marcar uma caixa, marque-a.

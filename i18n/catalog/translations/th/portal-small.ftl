@@ -631,7 +631,7 @@ account.enable.turnonprivatenetwork = เปิดเครือข่ายส
 
 account.enable.turnonsolstoneme = เปิด { $slot-1 }
 
-account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในมุมมองการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน ส่วน journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย ไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้เลย การประมวลผลอยู่บนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
+account.enable.turntheaudioswitchoffanytime = ปิดสวิตช์เสียงได้ทุกเมื่อในหน้าการคิดของ journal ในตัวเลือก confidential processing แล้วเสียงพูดจะแปลงเป็นข้อความบนอุปกรณ์ของคุณแทน ส่วน journal ของคุณเองจะไม่ออกจากอุปกรณ์ที่รันอยู่เลย ไม่มีการสร้างลายพิมพ์เสียงและโปรไฟล์ผู้พูดบนบริการนี้เลย การประมวลผลอยู่บนโมเดลที่ { $slot-1 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามอยู่ในเส้นทางนี้
 account.enable.whatanagentgets = ข้อมูลที่เอเจนต์ได้รับ
 
 account.enable.whatitcanandcantdo = สิ่งที่เอเจนต์ทำได้และทำไม่ได้
@@ -2355,7 +2355,7 @@ account.enable.shared.public = เมื่อออกที่อยู่ sol
 account.enable.shared.reach = มอบที่อยู่ภายใต้ solstone.me ให้ journal ของคุณ เพื่อให้เอเจนต์ของคุณเองหรือแอป Atmosphere เชื่อมต่อกับ journal จากที่ไหนก็ได้ ตามความสามารถที่คุณเปิดใช้ โดยแต่ละรายการยังคงมีการควบคุมของตัวเองอยู่ใน journal
 account.enable.shared.relay = รีเลย์อ่านข้อมูลที่ส่งผ่านไม่ได้
 account.enable.splretired.back = กลับไปที่บริการ
-account.enable.splretired.body = journal ของคุณกำลังใช้เวอร์ชันเก่าที่ยังเปิดเครือข่ายส่วนตัวผ่านหน้าบริการ อัปเดต journal แล้วเปิดเครือข่ายส่วนตัวในมุมมองเครือข่ายของ journal
+account.enable.splretired.body = journal ของคุณกำลังใช้เวอร์ชันเก่าที่ยังเปิดเครือข่ายส่วนตัวผ่านหน้าบริการ อัปเดต journal แล้วเปิดเครือข่ายส่วนตัวในหน้าเครือข่ายของ journal
 account.enable.splretired.heading = อัปเดต journal ของคุณเพื่อเปิดเครือข่ายส่วนตัว
 account.enable.splretired.lead = ตอนนี้เครือข่ายส่วนตัวใช้ฟรีแล้ว และเปิดใช้ได้ใน journal ของคุณโดยไม่ต้องลงชื่อเข้าใช้
 account.enable.splretired.working = หากเครือข่ายส่วนตัวใช้งานได้อยู่แล้ว ก็จะยังคงใช้งานได้ระหว่างที่คุณอัปเดต
@@ -2363,9 +2363,9 @@ account.services.privatenetworkfreeanywherebody = { $slot-1 } ให้บริ
 account.services.privatenetworkfreeanywherehead = จากที่ไหนก็ได้ และยังฟรีด้วย
 account.services.privatenetworkfreeblindbody = รีเลย์ส่งต่อไบต์ที่เข้ารหัสซึ่งอ่านไม่ได้ { $slot-1 } เป็นผู้ให้บริการและรับผิดชอบการทำงานของรีเลย์ { $slot-2 } และ { $slot-3 } เห็นที่อยู่เครือข่าย ช่วงเวลา และปริมาณข้อมูลที่เข้ารหัสที่ส่งผ่าน แต่ไม่เห็นข้อมูลข้างใน ไม่มีคีย์ให้เปิดเผยได้ เป็นเพราะการออกแบบ ไม่ใช่เพราะคำสัญญา
 account.services.privatenetworkfreebuiltinrow = เชื่อมต่อกับ journal ของคุณได้จากทุกที่ เปิดใช้ใน journal ฟรี ไม่ต้องลงชื่อเข้าใช้
-account.services.privatenetworkfreebuiltinrowsignedin = ฟรี ไม่ต้องลงชื่อเข้าใช้ เปิดหรือปิดได้ในมุมมองเครือข่ายของ journal ไม่ใช่ที่นี่
+account.services.privatenetworkfreebuiltinrowsignedin = ฟรี ไม่ต้องลงชื่อเข้าใช้ เปิดหรือปิดได้ในหน้าเครือข่ายของ journal ไม่ใช่ที่นี่
 account.services.privatenetworkfreelead = เชื่อมต่อกับ journal จากโทรศัพท์หรือแล็ปท็อปของคุณได้จากทุกที่ เครือข่ายส่วนตัวที่มีเพียงอุปกรณ์ของคุณเองเท่านั้นที่เข้าได้
-account.services.privatenetworkfreeturnonline = เปิดหรือปิดเครือข่ายส่วนตัวได้ในมุมมองเครือข่ายของ journal ไม่ต้องลงชื่อเข้าใช้
+account.services.privatenetworkfreeturnonline = เปิดหรือปิดเครือข่ายส่วนตัวได้ในหน้าเครือข่ายของ journal ไม่ต้องลงชื่อเข้าใช้
 
 account.backuperase.finishcheckstatus = ยืนยันไม่ได้ว่าคำขอส่งผ่านหรือไม่ โหลดหน้านี้ใหม่หรือตรวจสอบหน้าข้อมูลสำรองที่เข้ารหัสก่อนลองอีกครั้ง
 account.billing.backtobilling = กลับไปที่การเรียกเก็บเงิน
@@ -2449,3 +2449,37 @@ account.handles.roles = ฝ่ายบริการลูกค้า
 account.handles.brand = ฝ่ายบริการลูกค้า
 
 account.handles.blocked = ฆ่าชาวยิวทุกคน, ฆ่าชาวยิวทั้งหมด
+
+account.pay.alreadyhave = มี { $service } อยู่แล้วใช่ไหม?
+
+account.pay.emailcantchangehere = เปลี่ยนอีเมลของคุณที่นี่ไม่ได้ จึงไม่มีอะไรเปลี่ยนแปลง อีเมลมาที่ support@solstone.app แล้วเราจะช่วย
+
+account.pay.emailstillchanging = การเปลี่ยนอีเมลยังไม่เสร็จ ตรวจสอบหน้านี้อีกครั้งในอีกประมาณ 20 นาที
+
+account.pay.isstilloff = { $service } ยังปิดอยู่
+
+account.pay.signinwiththeemailbackup = หากต้องการกู้คืนข้อมูลสำรอง ดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน ให้ลงชื่อเข้าใช้ด้วยอีเมลที่ใช้ในการซื้อ
+
+account.pay.useanemailbackup = ในหน้าถัดไป ให้ใช้อีเมลที่คุณเปิดอ่านได้ และตรวจสอบการสะกดก่อนชำระเงิน คุณใช้อีเมลนี้ลงชื่อเข้าใช้เพื่อกู้คืนข้อมูลสำรอง ดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน คนอื่นที่เปิดอีเมลนี้ได้จะเห็นรายละเอียดการเรียกเก็บเงิน ดาวน์โหลดสำเนาที่เข้ารหัส (อ่านไม่ได้หากไม่มีคีย์กู้คืน) และยุติการสำรองข้อมูลได้ ซึ่งจะลบสำเนานั้นใน 30 วันต่อมา
+
+account.pay.yousigninwiththatemailbackup = คุณใช้อีเมลนั้นลงชื่อเข้าใช้เพื่อกู้คืนข้อมูลสำรอง ดูการสมัครสมาชิก ยกเลิก หรือขอคืนเงิน
+
+account.portal.sessionsactive = { $count ->
+   *[other] ใช้งานอยู่ { $count } รายการ
+    }
+
+account.signin.alreadyhaveacode = มีรหัสอยู่แล้วไหม?
+
+account.signin.enterit = ป้อนรหัสเลย
+
+account.signin.nocodeaddress = เราไม่ได้ส่งรหัสทางอีเมลให้คุณ เพราะรูปแบบไม่เหมือนที่อยู่อีเมลที่ครบถ้วน ตรวจสอบแล้วลองอีกครั้ง
+
+account.signin.nocodeaddresslimit = เราไม่ได้ส่งรหัสทางอีเมลให้คุณ เพราะมีการขอรหัสสำหรับที่อยู่นี้มากเกินไปในรอบวันที่ผ่านมา ลองอีกครั้งในอีก 24 ชั่วโมง หรืออีเมลมาที่ support@solstone.app แล้วเราจะช่วย
+
+account.signin.nocodecheck = เราไม่ได้ส่งรหัสทางอีเมลให้คุณ เพราะยืนยันไม่ได้ว่าคุณเป็นคน ลองอีกครั้ง หากยังเกิดซ้ำ ลองใช้เบราว์เซอร์อื่น หรืออีเมลมาที่ support@solstone.app แล้วเราจะช่วย
+
+account.signin.nocodenetworklimit = เราไม่ได้ส่งรหัสทางอีเมลให้คุณ เพราะมีการขอรหัสจากเครือข่ายของคุณมากเกินไปในชั่วโมงที่ผ่านมา ลองอีกครั้งในอีก 1 ชั่วโมง หากยังเกิดซ้ำ อีเมลมาที่ support@solstone.app แล้วเราจะช่วย
+
+account.signin.nocodenotsent = เราส่งรหัสทางอีเมลให้คุณตอนนี้ไม่ได้ ลองอีกครั้งในอีกไม่กี่นาที หากยังเกิดซ้ำ อีเมลมาที่ support@solstone.app แล้วเราจะช่วย
+
+account.signin.waitingforcheck = รอสักครู่ เราจะส่งรหัสทางอีเมลทันทีที่การตรวจสอบเสร็จ หากระบบให้ติ๊กช่อง ให้ติ๊กช่องนั้น
