@@ -249,13 +249,10 @@
   background: transparent;
   color: var(--ink-soft);
   font: 500 12px/1 var(--font-body);
-  min-height: 36px;
+  min-height: 44px;
   padding: 0 10px;
   border-radius: 6px;
   cursor: pointer;
-}
-@media (max-width: 760px), (pointer: coarse) {
-  .gal-prompt-sw-btn { min-height: 44px; }
 }
 .gal-prompt-sw-btn[aria-selected="true"] {
   background: var(--orange-wash);

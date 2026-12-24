@@ -148,7 +148,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 36px;
+  min-height: 44px;
 }
 .concept-jump summary::-webkit-details-marker { display: none; }
 .concept-jump summary::before {
@@ -308,7 +308,7 @@
   border: 0;
   background: transparent;
   padding: 4px 6px;
-  min-height: 32px;
+  min-height: 44px;
   font-family: var(--font-mono);
   font-size: 12.5px;
   font-weight: 600;
@@ -338,7 +338,7 @@
 }
 .copy-fallback input {
   flex: 1;
-  min-height: 36px;
+  min-height: 44px;
   padding: 4px 8px;
   border: 1px solid var(--hairline-2);
   border-radius: 6px;
@@ -398,12 +398,8 @@
   border-color: var(--danger);
   color: var(--ink-on-danger);
 }
-.ctrl-btn.sm { min-height: 36px; padding: 6px 11px; font-size: 13.5px; }
-@media (pointer: coarse) {
-  .ctrl-btn.sm { min-height: 44px; padding: 8px 12px; }
-  .sec-anchor { min-width: 44px; min-height: 44px; }
-  .copy-link-btn { min-height: 44px; }
-}
+.ctrl-btn.sm { min-height: 44px; padding: 8px 12px; font-size: 13.5px; }
+.sec-anchor { min-width: 44px; min-height: 44px; }
 
 /* ---- containers (flattened: max 1 box inside a band) ---- */
 .panel-card {
@@ -639,7 +635,7 @@ input[type="range"] {
   width: 100%;
   accent-color: var(--orange);
   cursor: pointer;
-  min-height: 32px;
+  min-height: 44px;
 }
 
 /* ---- View 1: 6-stop orchestration rail ---- */
@@ -1557,7 +1553,7 @@ input[type="range"] {
   margin-bottom: 14px;
 }
 .glass-node {
-  min-height: 40px;
+  min-height: 44px;
   padding: 6px;
   border-radius: 7px;
   border: 1px solid var(--hairline-2);
