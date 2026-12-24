@@ -1,4 +1,4 @@
-site.brand.afewthingstoprotectthepeople = beberapa hal untuk melindungi orang-orang yang mempercayai nama-nama ini:
+site.brand.afewthingstoprotectthepeople = beberapa hal, untuk melindungi orang-orang yang memercayai nama-nama ini:
 
 site.brand.appicon = ikon aplikasi
 
@@ -12,7 +12,7 @@ site.brand.appicontransparent = app-icon-transparent
 
 site.brand.b06a1a = #B06A1A
 
-site.brand.boxed = diberi kotak
+site.brand.boxed = dalam kotak
 
 site.brand.brandsolstone = merek · { $slot-1 }
 
@@ -34,11 +34,11 @@ site.brand.copyhexffcc33 = salin hex #FFCC33
 
 site.brand.copysvg = salin { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = dayground: logo sebagai latar waktu dalam sehari, lengkap dengan spesifikasi dan demo interaktif
+site.brand.daygroundthelogoasatimeof = latar hari: logo sebagai latar yang mengikuti waktu, lengkap dengan spesifikasi dan demo interaktif
 
 site.brand.dodont = lakukan { $slot-1 } jangan
 
-site.brand.dontboxed = jangan: diberi kotak
+site.brand.dontboxed = jangan: dalam kotak
 
 site.brand.dontmodifythelogosnorecoloring = jangan ubah logo — tanpa perubahan warna (kecuali aturan aksesibilitas di atas), peregangan, pemutaran, atau penambahan efek
 
@@ -50,11 +50,11 @@ site.brand.dontshadowed = jangan: diberi bayangan
 
 site.brand.dontstretched = jangan: diregangkan
 
-site.brand.dontuseourlogosornames = jangan gunakan logo atau nama kami untuk menyiratkan bahwa { $slot-1 } membuat, mendukung, atau berafiliasi dengan sesuatu yang tidak kami buat atau bukan bagian dari kami
+site.brand.dontuseourlogosornames = jangan gunakan logo atau nama kami untuk menyiratkan bahwa { $slot-1 } membuat, mendukung, atau berafiliasi dengan sesuatu yang tidak kami buat atau tidak melibatkan kami
 
-site.brand.dontusethemasyourown = jangan gunakan aset tersebut sebagai identitas produk, aplikasi, atau media sosial Anda sendiri, atau dengan cara apa pun yang dapat membuat orang wajar menganggapnya sebagai "ini adalah { $slot-1 }"
+site.brand.dontusethemasyourown = jangan gunakan aset tersebut sebagai identitas produk, aplikasi, atau media sosial Anda sendiri, atau dengan cara apa pun yang, bagi orang berpikiran wajar, terbaca sebagai "ini adalah { $slot-1 }"
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }unduh semua { $slot-2 }{ $slot-3 } — setiap varian, ukuran lengkap, { $slot-4 } + { $slot-5 } + { $slot-6 }.
+site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }unduh semua { $slot-2 }{ $slot-3 } — setiap varian, semua tingkatan ukuran, { $slot-4 } + { $slot-5 } + { $slot-6 }.
 
 site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } pada { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }lolos{ $slot-7 } — sesuai untuk teks atau logo
 
@@ -106,7 +106,7 @@ site.brand.name = nama
 
 site.brand.notsurejustasktheresa = belum yakin? tanyakan saja. ada formulir kontak di { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = satu logo di seluruh ekosistem — logo { $slot-1 } dalam ukuran penuh, dengan sol orange { $slot-2 }#E8913A{ $slot-3 } di seluruh bagiannya. utamakan squircle jadi (tampilan ikon terinstal); persegi penuh sampai tepi adalah sumber iOS, dan varian transparan dengan bagian tengah terbuka adalah untuk { $slot-4 } { $slot-5 } { $slot-6 }.
+site.brand.onelogoacrosstheecosystemthesolstone = satu logo di seluruh ekosistem — logo { $slot-1 } dalam ukuran penuh, dengan sol orange { $slot-2 }#E8913A{ $slot-3 } di seluruh bagiannya. utamakan squircle siap pakai (tampilan ikon terinstal); persegi penuh sampai tepi adalah sumber iOS, dan varian transparan dengan bagian tengah terbuka adalah untuk { $slot-4 } { $slot-5 } { $slot-6 }.
 
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }satu paragraf{ $slot-2 }{ $slot-3 } adalah platform jurnal pribadi. aplikasi { $slot-4 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. dari situ muncul kemampuan yang tidak dimiliki sendiri: graf pengetahuan dari setiap orang dan proyek dalam hidup Anda, serta pencarian atas segalanya. ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya. jurnal Anda selalu pribadi, hanya milik Anda. { $slot-5 } adalah perusahaan di baliknya, sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen hukum yang menegakkan privasi data dan kendali pemilik. sumber terbuka, di-host sendiri, dan layanan opsional yang dapat Anda percayai.
 
@@ -116,7 +116,7 @@ site.brand.orangeink = tinta oranye
 
 site.brand.orangelogovstext = oranye — logo vs teks
 
-site.brand.ourpaletteisdefinedinhexfor = palet kami ditetapkan dalam hex. untuk cetak, konversi dari hex dalam alur kerja manajemen warna Anda. hex tetap menjadi acuan: saat percetakan membutuhkan warna spot, pilih pada bukti cetak terhadap nilai hex, karena tidak ada warna Pantone tetap yang tampil persis sama dengan warna layar.
+site.brand.ourpaletteisdefinedinhexfor = palet kami ditetapkan dalam hex. untuk cetak, konversi dari hex dalam alur kerja manajemen warna Anda. hex tetap menjadi acuan: saat percetakan membutuhkan warna spot, pilih warnanya dengan membandingkan bukti cetak dengan nilai hex, karena tidak ada warna Pantone tetap yang tampil persis sama dengan warna layar.
 
 site.brand.pagewebsurfacebackgroundneveranicon = latar belakang halaman / permukaan web; jangan pernah digunakan sebagai latar ikon
 
@@ -140,7 +140,7 @@ site.brand.rgb = RGB
 
 site.brand.rotated = diputar
 
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = terverifikasi dengan dua pemindai, menyandikan { $slot-1 }{ $slot-2 }{ $slot-3 }. minimum ~2{ $slot-4 }cm / 0,8{ $slot-5 }inci untuk cetak; pertahankan area kosong di sekelilingnya; jangan ubah warna atau potong. versi krem kanonis digunakan untuk permukaan krem/netral; versi putih sekunder tersedia untuk permukaan putih murni.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = terverifikasi dengan dua dekoder, menyandikan { $slot-1 }{ $slot-2 }{ $slot-3 }. minimum ~2{ $slot-4 }cm / 0,8{ $slot-5 }inci untuk cetak; pertahankan area kosong di sekelilingnya; jangan ubah warna atau potong. versi krem kanonis digunakan untuk permukaan krem/netral; versi putih sekunder tersedia untuk permukaan putih murni.
 
 site.brand.secondaryonlyforpurewhitesurfaces = sekunder — hanya untuk permukaan putih murni
 
@@ -196,7 +196,7 @@ site.brand.thecreams = warna krem
 
 site.brand.theinstallediconlookcreamsquirclebaked = tampilan ikon terinstal { $slot-1 } squircle krem menyatu di dalam (sudut transparan); untuk slide, dokumen { $slot-2 } penggunaan umum
 
-site.brand.thelogobesidesolstonewithnodomain = logo di samping { $slot-1 }{ $slot-2 }{ $slot-3 }, tanpa akhiran domain dan dengan logo diperbesar agar sebanding dengan wordmark. ini untuk dinding sponsor, kisi mitra, dan deretan logo mana pun tempat susunan logo bertumpuk di atas akan terlihat terlalu kecil di samping susunan ikon+wordmark merek lain. susunan logo bertumpuk tetap menyimpan { $slot-4 }.app{ $slot-5 }; yang ini duduk berdampingan dengan nama merek lain, bukan domain mereka.
+site.brand.thelogobesidesolstonewithnodomain = logo di samping { $slot-1 }{ $slot-2 }{ $slot-3 }, tanpa akhiran domain dan dengan logo diperbesar agar sebanding dengan wordmark. ini untuk dinding sponsor, kisi mitra, dan deretan logo mana pun tempat susunan logo bertumpuk di atas akan terlihat terlalu kecil di samping susunan ikon+wordmark merek lain. susunan logo bertumpuk tetap memakai { $slot-4 }.app{ $slot-5 }; yang ini berdampingan dengan nama merek lain, bukan domain mereka.
 
 site.brand.thelogofullcoloronlight = logo, warna penuh { $slot-1 } pada latar terang
 
@@ -272,7 +272,7 @@ site.brandmerch.anotebooksendpapersthefieldat = halaman dalam sampul buku catata
 
 site.brandmerch.aroundclothoninkwiththe = kain bundar berwarna tinta dengan instrumen surya berwarna krem
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }file seni.{ $slot-2 } kirim file vektor dengan semua bentuk sudah diubah menjadi garis luar (outlined) dan tanpa teks aktif. jika warna dasar menyentuh tepi, tambahkan area bleed; 1/8 inci adalah ukuran awal yang baik.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }file desain.{ $slot-2 } kirim file vektor dengan semua bentuk sudah diubah menjadi garis luar (outlined) dan tanpa teks yang masih dapat diedit. jika warna dasar menyentuh tepi, tambahkan area bleed; 1/8 inci adalah ukuran awal yang baik.
 
 site.brandmerch.asetofthreemorningnoonand = satu set berisi tiga cangkir: pagi, siang, dan sore. setiap cangkir menampilkan logo sesuai waktunya, besar dan terpotong oleh tepi cangkir.
 
@@ -284,7 +284,7 @@ site.brandmerch.asquareinkclothwiththestacked = kain persegi warna tinta dengan 
 
 site.brandmerch.cloths = kain
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }warna.{ $slot-2 } berapa banyak warna yang boleh digunakan suatu objek tercantum di { $slot-3 }warna dan latar{ $slot-4 }. untuk cetak, konversi dari hex seperti yang dijelaskan { $slot-5 }halaman merek{ $slot-6 }. jika vendor memerlukan warna spot, bukti cetak kami mencocokkan sol orange ke PMS 144 C dan sol gold ke PMS 123 C. periksa pada bukti cetak terhadap nilai hex.
+site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }warna.{ $slot-2 } berapa banyak warna yang boleh digunakan suatu objek tercantum di { $slot-3 }warna dan latar{ $slot-4 }. untuk cetak, konversi dari hex seperti yang dijelaskan { $slot-5 }halaman merek{ $slot-6 }. jika vendor memerlukan warna spot, bukti cetak kami mencocokkan sol orange dengan PMS 144 C dan sol gold dengan PMS 123 C. cocokkan dengan nilai hex pada bukti cetak.
 
 site.brandmerch.coversunrise = sampul, matahari terbit
 
@@ -300,7 +300,7 @@ site.brandmerch.eveningcream = sore, krem
 
 site.brandmerch.eveningink = sore, tinta
 
-site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }setiap ukuran, jarak, dan posisi pada halaman ini adalah panduan awal.{ $slot-2 } keputusan akhir dibuat dengan mata, pada objek aslinya, saat desain dan pemeriksaan bukti cetak.
+site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }setiap ukuran, jarak, dan posisi pada halaman ini adalah panduan awal.{ $slot-2 } keputusan akhir ditentukan dengan penilaian mata, pada objek aslinya, saat desain dan pemeriksaan bukti cetak.
 
 site.brandmerch.howthebrandsystemgoesontophysical = cara { $slot-1 }sistem merek{ $slot-2 } diterapkan pada benda fisik: kaus, tas, buku catatan, casing ponsel, cangkir, kain, dan label. ini referensi kerja, dan akan terus berubah.
 
@@ -328,7 +328,7 @@ site.brandmerch.pocketcream = kain saku, krem
 
 site.brandmerch.print = cetak
 
-site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }bukti cetak.{ $slot-2 } mintalah bukti cetak digital sebelum apa pun diproduksi, dan periksa pada objek aslinya: ukuran, posisi, warna terhadap nilai hex, dan tepinya.
+site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }bukti cetak.{ $slot-2 } mintalah bukti cetak digital sebelum apa pun diproduksi, dan periksa pada objek aslinya: ukuran, posisi, kecocokan warna dengan nilai hex, dan tepinya.
 
 site.brandmerch.roundink = bundar, tinta
 
@@ -342,9 +342,9 @@ site.brandmerch.sunrise = matahari terbit
 
 site.brandmerch.sunset = matahari terbenam
 
-site.brandmerch.thecovercarriesthelogoatsunrise = sampul menampilkan logo saat matahari terbit atau terbenam. di dalam, halaman dalam sampul atau tepi halaman yang diwarnai dapat menampilkan bidang pola dalam versi mana pun.
+site.brandmerch.thecovercarriesthelogoatsunrise = sampul menampilkan logo pada posisi matahari terbit atau terbenam. di dalam, halaman dalam sampul atau tepi halaman yang diwarnai dapat menampilkan bidang pola dalam versi mana pun.
 
-site.brandmerch.thedrawingacrossthefrontstartingaround = gambar di bagian depan, mulai sekitar 12 inci lebar dan 3 hingga 4 inci di bawah kerah. garis tinta pada krem, garis krem pada tinta.
+site.brandmerch.thedrawingacrossthefrontstartingaround = gambar di bagian depan, mulai dengan lebar sekitar 12 inci dan 3 hingga 4 inci di bawah kerah. garis tinta pada krem, garis krem pada tinta.
 
 site.brandmerch.theeveningmugthelogogoesdown = cangkir sore: logo turun di kanan bawah
 
@@ -352,7 +352,7 @@ site.brandmerch.thehangtag = label gantung
 
 site.brandmerch.thelogoat1000 = logo pada posisi pukul 10.00
 
-site.brandmerch.thelogoatonetimeofday = logo pada satu waktu dalam sehari, di sepanjang lintasannya melintasi kaus, mulai sekitar 16 inci lebar. pada pagi hari logo masuk di atas bahu kanan pemakai. pada sore hari logo turun di atas tepi bawah kanan, dilihat dari depan kaus. tidak ada kaus tengah hari.
+site.brandmerch.thelogoatonetimeofday = logo pada satu waktu dalam sehari, di sepanjang lintasannya pada kaus, mulai dengan lebar sekitar 16 inci. pada pagi hari logo masuk di atas bahu kanan pemakai. pada sore hari logo turun di atas tepi bawah kanan, dilihat dari depan kaus. tidak ada kaus tengah hari.
 
 site.brandmerch.thelogocomesinatthetop = logo masuk di kiri atas atau turun di kanan bawah, terpotong oleh tepi tas, mulai sekitar tiga perempat lebar tas. logo tidak mengenai tali tas.
 
@@ -362,11 +362,11 @@ site.brandmerch.themorningmugthelogocomesin = cangkir pagi: logo masuk di kiri a
 
 site.brandmerch.themug = cangkir
 
-site.brandmerch.thenoonmugthelogohighin = cangkir siang: logo tinggi di tengah
+site.brandmerch.thenoonmugthelogohighin = cangkir siang: logo di tengah bagian atas
 
 site.brandmerch.thephonecase = casing ponsel
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = kain bundar menampilkan instrumen surya berwarna krem di atas tinta. kain saku menampilkan logo masuk di kiri atas, pada pertengahan pagi, dengan { $slot-1 } di kanan bawah. kain persegi menampilkan susunan logo bertumpuk di kanan bawah, sekitar 0,4 inci dari tepi, pada krem atau tinta.
+site.brandmerch.theroundclothcarriesthesolarinstrument = kain bundar menampilkan instrumen surya berwarna krem di atas tinta. kain saku menampilkan logo masuk di kiri atas, pada posisi pertengahan pagi, dengan { $slot-1 } di kanan bawah. kain persegi menampilkan susunan logo bertumpuk di kanan bawah, sekitar 0,4 inci dari tepi, pada krem atau tinta.
 
 site.brandmerch.thesolarinstrument = instrumen surya
 
@@ -374,11 +374,11 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }instrumen surya{ $sl
 
 site.brandmerch.thesolarinstrumenttee = kaus instrumen surya
 
-site.brandmerch.thestackedlockupontilecreambelow = susunan logo bertumpuk di atas krem petak, di bawah lubang tali polos. tanpa potong sesuai bentuk (die-cut).
+site.brandmerch.thestackedlockupontilecreambelow = susunan logo bertumpuk di atas krem petak, di bawah lubang tali polos. tanpa pemotongan bentuk (die-cut).
 
-site.brandmerch.thetimesofdaymug = cangkir waktu dalam sehari
+site.brandmerch.thetimesofdaymug = cangkir bertema waktu dalam sehari
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }tinta tipis tercetak solid.{ $slot-2 } garis tipis yang digambar sebagai tinta 30% di atas krem akan tercetak sebagai satu warna abu-abu hangat solid: #4C4A46 di atas krem petak, untuk sublimasi.
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }warna tint tercetak solid.{ $slot-2 } garis tipis yang digambar sebagai tinta 30% di atas krem akan tercetak sebagai satu warna abu-abu hangat solid: #4C4A46 di atas krem petak, untuk sublimasi.
 
 site.brandmerch.totes = tas tote
 
@@ -420,7 +420,7 @@ site.brandstickers.clearbody = tanpa lapisan putih di bawahnya, warna emas dan o
 
 site.brandstickers.colors = warna.
 
-site.brandstickers.colorsbody = nilai hex di { $slot-1 }halaman merek{ $slot-2 } menjadi acuan, dan file berformat { $slot-3 }. jika percetakan mengonversinya ke { $slot-4 }, minta bukti cetak yang cocok dengan warna tersebut.
+site.brandstickers.colorsbody = nilai hex di { $slot-1 }halaman merek{ $slot-2 } menjadi acuan, dan file menggunakan { $slot-3 }. jika percetakan mengonversinya ke { $slot-4 }, minta bukti cetak yang cocok dengan warna tersebut.
 
 site.brandstickers.copynote = salin catatan
 
@@ -524,7 +524,7 @@ site.brandstickers.qr = kode QR membuka { $slot-1 }.
 
 site.brandstickers.qralt = stiker kode QR { $slot-1 }, krem. kode ini membuka { $slot-2 }
 
-site.brandstickers.qrbody = pertahankan ukuran 0,8 inci (2 cm) atau lebih besar dan pertahankan area kosong di sekelilingnya. ketiga kotak matanya sengaja berwarna oranye lebih gelap agar ponsel dapat membacanya: biarkan apa adanya.
+site.brandstickers.qrbody = pertahankan ukuran 0,8 inci (2 cm) atau lebih besar dan pertahankan area kosong di sekelilingnya. kotak matanya sengaja berwarna oranye lebih gelap agar ponsel dapat membacanya: biarkan apa adanya.
 
 site.brandstickers.qrline = membuka { $slot-1 }. area kosong di sekeliling kode merupakan bagian dari gambar.
 
@@ -666,7 +666,7 @@ site.daygroundplayground.rightnowbyyourclockclocktextm = saat ini, menurut jam A
 
 site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = saat ini, menurut jam Anda: { $slot-1 }, { $slot-2 }. logo sudah melewati { $slot-3 }% lintasannya.
 
-site.daygroundspec.abandthatwouldsitonthe = **bagian yang duduk di atas latar kosong** menggunakan panel buram dengan warnanya sendiri.
+site.daygroundspec.abandthatwouldsitonthe = **bagian yang akan berada langsung di atas latar** menggunakan panel tidak tembus pandang dengan warnanya sendiri.
 
 site.daygroundspec.abrowserorwebviewthelong = | **browser atau web view** | selalu eksposur panjang: halaman tidak memiliki sinyal daya yang dapat dipercaya | berubah satu kali setiap menit; status daya yang tidak diketahui tidak membekukannya |
 
@@ -674,13 +674,13 @@ site.daygroundspec.abrowserunderprefersreducedmotionthe = | **browser dengan { $
 
 site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = dokumen browser yang tersembunyi tidak menjalankan timer, frame animasi, atau pekerjaan canvas apa pun, dan menampilkan menit saat ini ketika kembali terlihat.
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** aplikasi ponsel belum menggambar dayground saat ini. aplikasi jam tangan { $slot-2 } menggambarnya di atas hitam: selama layar interaktif, aplikasi menggambar logo pada 0,20, kedua cahaya, bintang-bintang, sepuluh ujung sinar, dan aurora, dengan hujan meteor sebagai eksposur panjang. dalam mode ambien, aplikasi menampilkan waktu dan logo abu-abu kecil sebagai gantinya. implementasi Compose berupa { $slot-3 } dengan { $slot-4 } yang menggambar { $slot-5 } logo, { $slot-6 }, dan { $slot-7 } yang berdetak setiap menit. tampilan: { $slot-8 }, atau pilihan terang, gelap, dan sistem aplikasi sendiri, sudah ditentukan tanpa perubahan mendadak berdasarkan jam. posisi seperti di atas: tanpa panggilan { $slot-9 } atau { $slot-10 } untuk dayground dalam status izin apa pun; zona waktu berasal dari { $slot-11 }.
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** saat ini aplikasi ponsel tidak menggambar latar hari. aplikasi jam tangan { $slot-2 } menggambarnya di atas hitam: selama layar interaktif, aplikasi menggambar logo pada 0,20, kedua cahaya, bintang-bintang, sepuluh ujung sinar, dan aurora, dengan hujan meteor sebagai eksposur panjang. dalam mode ambien, aplikasi menampilkan waktu dan logo abu-abu kecil sebagai gantinya. implementasi Compose berupa { $slot-3 } dengan { $slot-4 } yang menggambar { $slot-5 } logo, { $slot-6 }, dan { $slot-7 } yang berdetak setiap menit. tampilan: { $slot-8 }, atau pilihan terang, gelap, dan sistem aplikasi sendiri, sudah ditentukan tanpa perubahan mendadak berdasarkan jam. posisi seperti di atas: tanpa panggilan { $slot-9 } atau { $slot-10 } untuk latar hari dalam status izin apa pun; zona waktu berasal dari { $slot-11 }.
 
-site.daygroundspec.aniossheetdoesnotpausethe = **lembar iOS tidak menjeda langit.** lembar dapat tampil setengah tinggi, dan layar yang dibuka berbagi langit yang sama, sehingga jam bersama terus berjalan sampai platform membuktikan bahwa lembar menutupinya sepenuhnya. ini adalah batasan yang diketahui, bukan jaminan pekerjaan tersembunyi.
+site.daygroundspec.aniossheetdoesnotpausethe = **lembar iOS tidak menjeda langit.** lembar dapat tampil setengah tinggi, dan layar yang dibuka berbagi langit yang sama, sehingga jam bersama terus berjalan sampai platform membuktikan bahwa lembar menutupinya sepenuhnya. ini adalah batasan yang diketahui, bukan jaminan bahwa pekerjaan tersembunyi berhenti.
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **platform apa pun.** muat { $slot-1 } (viewBox { $slot-2 }, radius ujung sinar 13,5 terhadap { $slot-3 }). skalakan sebesar { $slot-4 }, translasikan pusatnya ke P(t), potong (clip) ke permukaan, opasitas α. latar berasal dari § 6, cahaya dari § 7, waktu dari §§ 4 dan 5. semua dalam §§ 3 hingga 7 adalah fungsi murni dari { $slot-5 }, yaitu { $slot-6 } di { $slot-7 }: tulis satu kali sebagai fungsi tersebut dan uji terhadap { $slot-8 }. **baca tampilan dari sistem; jangan pernah mengaturnya.** langit malam adalah jenis fungsi yang sama, { $slot-9 } pada frame tersebut, ditambah pecahan detik khusus untuk lintasan meteor (§ 10).
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **posisi yang sudah dimiliki permukaan,** untuk keperluannya sendiri. waktu matahari bawaan platform, jika tersedia dan tidak meminta apa pun, termasuk dalam tingkat ini. dayground tidak pernah mengambil posisi: tanpa pertanyaan izin, dan tanpa panggilan ke API posisi platform dalam status otorisasi apa pun. izin yang sudah diberikan tidak mengubah apa pun, karena panggilan tersebut tetap merupakan permintaan lokasi jika dayground yang membuatnya.
+site.daygroundspec.apositionthesurfacealreadyhasin = **posisi yang sudah dimiliki permukaan,** untuk keperluannya sendiri. waktu matahari bawaan platform, jika tersedia dan tidak meminta apa pun, termasuk dalam tingkat ini. latar hari tidak pernah mengambil posisi: tanpa pertanyaan izin, dan tanpa panggilan ke API posisi platform dalam status otorisasi apa pun. izin yang sudah diberikan tidak mengubah apa pun, karena panggilan tersebut tetap merupakan permintaan lokasi jika latar hari yang membuatnya.
 
 site.daygroundspec.appearancedaynightduskthewindowthe = | tampilan | siang | malam (senja → jendela, jendela → fajar) | gelap murni | teks di atasnya |
 
@@ -710,7 +710,7 @@ site.daygroundspec.bowsagittachord007919tan36 = | **lengkungan** (sagitta ÷ tal
 
 site.daygroundspec.brightnesscurveriseholdsetsineease = | **kurva kecerahan** | **naik · tahan · turun**: sine ease-in pada 22% pertama lintasan, penuh di bagian tengah, sine ease-out pada 22% terakhir | |
 
-site.daygroundspec.buildingsomethingforanownerfromtheir = membuat sesuatu untuk seorang pemilik dari jurnal mereka? bawa serta dayground. semua yang Anda perlukan ada di file-file ini.
+site.daygroundspec.buildingsomethingforanownerfromtheir = membuat sesuatu untuk seorang pemilik dari jurnal mereka? bawa serta latar hari. semua yang Anda perlukan ada di file-file ini.
 
 site.daygroundspec.cliptothesurfacenothingofthe = **potong (clip)** ke permukaan. tidak ada bagian logo yang digambar di luar frame.
 
@@ -722,13 +722,13 @@ site.daygroundspec.coloronlightmixfff3cfgold0 = **warna pada terang:** { $slot-1
 
 site.daygroundspec.coloroutsidesolstonesbrandcolorsthe = | **warna di luar warna merek { $slot-1 }** | hijau { $slot-2 } → ungu { $slot-3 } pada aurora, dan tidak ada yang lain | |
 
-site.daygroundspec.coloroutsidesolstonesbrandcolorsthex1cfe3ef6 = **warna di luar warna merek { $slot-1 }.** hijau dan ungu pada aurora adalah satu-satunya warna di dayground di luar warna merek { $slot-2 }. keduanya hanya berada di aurora, dalam gelap murni: bukan palet, dan tidak pernah menjadi warna UI, teks, atau merek.
+site.daygroundspec.coloroutsidesolstonesbrandcolorsthex1cfe3ef6 = **warna di luar warna merek { $slot-1 }.** hijau dan ungu pada aurora adalah satu-satunya warna di latar hari di luar warna merek { $slot-2 }. keduanya hanya berada di aurora, dalam gelap murni: bukan palet, dan tidak pernah menjadi warna UI, teks, atau merek.
 
-site.daygroundspec.contentfollowstheownersappearanceevery = | **konten** | mengikuti tampilan pemilik; setiap latar berada di sisi tampilan masing-masing dari OKLab L 0,5, sehingga konten tidak pernah berbalik | |
+site.daygroundspec.contentfollowstheownersappearanceevery = | **konten** | mengikuti tampilan pemilik; setiap latar berada di sisi tampilan masing-masing dari OKLab L 0,5, sehingga warna konten tidak pernah dibalik | |
 
-site.daygroundspec.contentneverflipseverylightgroundsits = **konten tidak pernah berbalik:** setiap latar terang berada di atas OKLab L 0,5 dan setiap latar gelap di bawahnya. gelap hangat { $slot-1 } adalah rona tinta oranye pada tingkat kecerahan tinta, sehingga gelapnya terasa hangat, bukan abu-abu. malam terang adalah nada merek itu sendiri.
+site.daygroundspec.contentneverflipseverylightgroundsits = **warna konten tidak pernah dibalik:** setiap latar terang berada di atas OKLab L 0,5 dan setiap latar gelap di bawahnya. gelap hangat { $slot-1 } adalah rona tinta oranye pada tingkat kecerahan tinta, sehingga gelapnya terasa hangat, bukan abu-abu. malam terang adalah nada merek itu sendiri.
 
-site.daygroundspec.copythesefilesintowhatyoubuild = salin file-file ini ke dalam apa yang Anda buat. jangan tautkan langsung dari sana. tautan akan mengirim permintaan pemilik ke server kami, dan dayground tidak pernah memerlukan jaringan.
+site.daygroundspec.copythesefilesintowhatyoubuild = salin file-file ini ke dalam apa yang Anda buat. jangan tautkan langsung dari sana. tautan akan mengirim permintaan pemilik ke server kami, dan latar hari tidak pernah memerlukan jaringan.
 
 site.daygroundspec.dark392e26creammixed080toward = | **gelap** | **{ $slot-1 }**: krem dicampur 0,80 ke arah tinta, lalu 0,45 ke arah gelap hangat { $slot-2 } · L 0,31 | **{ $slot-3 }**: krem dicampur 0,90 ke arah tinta, lalu 0,45 ke arah gelap hangat · L 0,27 | **{ $slot-4 }**: 0,955, lalu 0,45 · L 0,25 | krem petak ≥ 12,0:1 |
 
@@ -738,7 +738,7 @@ site.daygroundspec.dawnduskw1envtfull = **fajar → senja:** { $slot-1 }, penuh 
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }, { $slot-2 }, { $slot-3 }.
 
-site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } melakukan semuanya. { $slot-2 } menggambar dayground di belakang halaman berlatar transparan dan menjaganya tepat pada pergantian menit; { $slot-3 } mengembalikan angka satu frame untuk perender Anda sendiri; { $slot-4 } mengembalikan waktu matahari terbit dan terbenam dari zona waktu perangkat; { $slot-5 } melukis langit malam di atas canvas.
+site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 } melakukan semuanya. { $slot-2 } menggambar latar hari di belakang halaman berlatar transparan dan menjaganya tepat pada pergantian menit; { $slot-3 } mengembalikan angka satu frame untuk perender Anda sendiri; { $slot-4 } mengembalikan waktu matahari terbit dan terbenam dari zona waktu perangkat; { $slot-5 } melukis langit malam di atas canvas.
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } mesinnya, tanpa dependensi
 
@@ -762,7 +762,7 @@ site.daygroundspec.everynumberandeveryformulainthe = setiap angka dan setiap rum
 
 site.daygroundspec.everythingsolarstaysonthewholeminute = **semua yang terkait matahari tetap pada menit bulat:** logo, latar, cahaya, bintang, ujung sinar, aurora, dan eksposur panjang. hanya lintasan meteor bergerak dari hujan meteor yang membaca waktu pecahan terpisah, sehingga lintasan tidak tertunda maupun diputar ulang saat dilanjutkan, dan hujan meteor yang lintasan pertamanya selesai sebelum detak menit berikutnya tetap digambar.
 
-site.daygroundspec.flooropacity0 = | **opasitas dasar** | **0** | |
+site.daygroundspec.flooropacity0 = | **opasitas minimum** | **0** | |
 
 site.daygroundspec.fromdusktodawntheskycomes = dari senja hingga fajar langit muncul: bintang-bintang emas yang berputar seperti matahari, sepuluh di antaranya tepat di posisi ujung sinar logo saat tengah hari, hujan meteor singkat pada tengah malam matahari, dan cahaya utara pada jam-jam tergelap. logo tidak digambar pada malam hari, jadi langit adalah satu-satunya elemen grafis saat itu.
 
@@ -778,7 +778,7 @@ site.daygroundspec.halocolorgoldffcc33 = | **warna halo** | emas { $slot-1 } | |
 
 site.daygroundspec.haloradiusrrthesuns = | **radius halo** | **φ × R** (R = radius ujung sinar matahari) | satu tingkat naik pada tangga φ |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **pekerjaan tersembunyi berhenti.** dokumen browser yang tersembunyi, atau langit yang digulir keluar tampilan, tidak menjalankan timer, frame animasi, atau pekerjaan canvas apa pun, termasuk interval menit dari host. saat kembali, ia mengambil sampel waktu saat ini. perender native mengikuti visibilitas adegan dan perender itu sendiri (di Mac, oklusi dan pengecilan jendela, bukan fokus papan ketik; di ponsel dan { $slot-1 }, status latar belakang; status tidak aktif yang selalu menyala pada jam tangan dianggap terlihat, sedangkan status latar belakangnya tidak) serta sinyal pengurangan gerakan dan daya rendah dari sistem.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **saat tersembunyi, pekerjaan berhenti.** dokumen browser yang tersembunyi, atau langit yang digulir ke luar tampilan, tidak menjalankan timer, frame animasi, atau pekerjaan canvas apa pun, termasuk interval menit dari host. saat kembali, ia mengambil sampel waktu saat ini. perender native mengikuti visibilitas adegan dan perender itu sendiri (di Mac, oklusi dan pengecilan jendela, bukan fokus papan ketik; di ponsel dan { $slot-1 }, status latar belakang; status tidak aktif yang selalu menyala pada jam tangan dianggap terlihat, sedangkan status latar belakangnya tidak) serta sinyal pengurangan gerakan dan daya rendah dari sistem.
 
 site.daygroundspec.insidethetruedarkwindownoglow = di dalam jendela gelap murni tidak ada cahaya yang digambar dan latar menggunakan latar gelap murni.
 
@@ -786,13 +786,13 @@ site.daygroundspec.insidethewindoww0 = **di dalam jendela:** { $slot-1 }.
 
 site.daygroundspec.inthelongexposureatrailappears = dalam eksposur panjang, jejak muncul di awal menit lintasannya dan setiap jejak menghilang saat 10 menit berakhir. lintasan tidak tertunda maupun diputar ulang saat dilanjutkan.
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **iOS, iPadOS, dan watchOS (SwiftUI).** sebuah { $slot-1 } yang menggerakkan { $slot-2 } atau { $slot-3 } yang dibuat dari geometri logo (sertakan data jalurnya langsung, bukan { $slot-4 } hasil rasterisasi). pemotongan (clip) dilakukan oleh kontainer. campur latar dalam OKLab di kode menggunakan rumus, bukan dengan { $slot-5 }, yang mencampur dalam sRGB. baca { $slot-6 }, tanpa { $slot-7 } untuk dayground. posisi: tingkat 1 atau tidak ada sama sekali, tanpa permintaan atau pembacaan { $slot-8 } untuk dayground dalam status otorisasi apa pun; zona waktu berasal dari { $slot-9 } (§ 5, tingkat 2). persamaan matahari terbit sekitar 40 baris Swift.
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **iOS, iPadOS, dan watchOS (SwiftUI).** sebuah { $slot-1 } yang menggerakkan { $slot-2 } atau { $slot-3 } yang dibuat dari geometri logo (sertakan data jalurnya langsung, bukan { $slot-4 } hasil rasterisasi). pemotongan (clip) dilakukan oleh kontainer. campur latar dalam OKLab di kode menggunakan rumus, bukan dengan { $slot-5 }, yang mencampur dalam sRGB. baca { $slot-6 }, tanpa { $slot-7 } untuk latar hari. posisi: tingkat 1 atau tidak ada sama sekali, tanpa permintaan atau pembacaan { $slot-8 } untuk latar hari dalam status otorisasi apa pun; zona waktu berasal dari { $slot-9 } (§ 5, tingkat 2). persamaan matahari terbit sekitar 40 baris Swift.
 
-site.daygroundspec.itdoesthisinwhicheverappearancethe = dayground melakukan ini dalam tampilan mana pun yang dipilih pemilik. malam pemilik mode terang adalah kertas diterangi lampu dengan cahaya tetap di sudut. hari pemilik mode gelap adalah gelap hangat yang sedikit terangkat dengan logo melintasinya. hanya beberapa jam di sekitar tengah malam yang benar-benar gelap.
+site.daygroundspec.itdoesthisinwhicheverappearancethe = latar hari melakukan ini dalam tampilan mana pun yang dipilih pemilik. malam pemilik mode terang adalah kertas diterangi lampu dengan cahaya tetap di sudut. hari pemilik mode gelap adalah gelap hangat yang sedikit terangkat dengan logo melintasinya. hanya beberapa jam di sekitar tengah malam yang benar-benar gelap.
 
 site.daygroundspec.itgoesoutinsidethetruedark = **cahaya padam** di dalam jendela gelap murni ({ $slot-1 }). malam memiliki dasar nyata selama beberapa jam.
 
-site.daygroundspec.legibilityisfixedinthecontainerand = keterbacaan diperbaiki di kontainer dan label, tidak pernah dengan menerangkan malam.
+site.daygroundspec.legibilityisfixedinthecontainerand = keterbacaan diperbaiki di kontainer dan label, tidak pernah dengan membuat malam lebih terang.
 
 site.daygroundspec.letmbelocalminutessincemidnight = misalkan **m** adalah menit lokal sejak tengah malam, **rise** dan **set** adalah matahari terbit dan terbenam pada jam yang sama, dan **tw = 30**.
 
@@ -804,7 +804,7 @@ site.daygroundspec.macthesameswiftrendererasthe = **Mac.** perender Swift yang s
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } logo
 
-site.daygroundspec.motionfollows10aoneverysurfaceno = **gerakan mengikuti § 10a di setiap permukaan:** tidak ada lintasan yang bergerak di browser, saat kurangi gerakan atau daya rendah aktif, atau saat jam tangan menghadap ke bawah. gerakan penuh hanya menganimasikan saat lintasan sedang jatuh, maksimal 60 fps. aurora berubah paling sering satu kali per menit dan mempertahankan satu bentuk saat kurangi gerakan dan daya rendah aktif, kecuali saat jam tangan menghadap ke bawah yang membuatnya berubah satu kali per menit.
+site.daygroundspec.motionfollows10aoneverysurfaceno = **gerakan mengikuti § 10a di setiap permukaan:** tidak ada lintasan yang bergerak di browser, saat kurangi gerakan atau daya rendah aktif, atau pada jam tangan saat pergelangan diturunkan. gerakan penuh hanya menganimasikan saat lintasan sedang jatuh, maksimal 60 fps. aurora berubah paling sering satu kali per menit dan mempertahankan satu bentuk saat kurangi gerakan dan daya rendah aktif, kecuali pada jam tangan saat pergelangan diturunkan, ketika aurora berubah satu kali per menit.
 
 site.daygroundspec.motiontheminutetickwithoneexception = | **gerakan** | detak menit, dengan satu pengecualian: lintasan hujan meteor yang dianimasikan hanya di aplikasi { $slot-1 } pada perangkat Apple dengan gerakan penuh (§ 10) | |
 
@@ -846,9 +846,9 @@ site.daygroundspec.night0day1night1before = **malam** (0 = siang, 1 = malam): 1 
 
 site.daygroundspec.nighttruedarkthegroundatnight = **malam → gelap murni**: latar saat malam adalah { $slot-1 } (§ 6).
 
-site.daygroundspec.nonetworkcallandnolocationrequest = tidak ada panggilan jaringan maupun permintaan lokasi dari dayground. panggilan ke API posisi platform dianggap sebagai permintaan pada status izin apa pun, termasuk yang sudah diizinkan. tidak ada waktu yang diatur manual, dan tidak ada pengaturannya.
+site.daygroundspec.nonetworkcallandnolocationrequest = tidak ada panggilan jaringan maupun permintaan lokasi dari latar hari. panggilan ke API posisi platform dianggap sebagai permintaan pada status izin apa pun, termasuk yang sudah diizinkan. tidak ada waktu yang diatur manual, dan tidak ada pengaturannya.
 
-site.daygroundspec.nothingreactstothedaygroundnoshadows = **tidak ada yang bereaksi** terhadap dayground: tanpa bayangan dari matahari, tanpa paralaks, tanpa warna yang diambil darinya. hal yang sama berlaku untuk langit malam: tidak ada yang bereaksi terhadap bintang, lintasan meteor, atau aurora.
+site.daygroundspec.nothingreactstothedaygroundnoshadows = **tidak ada yang bereaksi** terhadap latar hari: tanpa bayangan dari matahari, tanpa paralaks, tanpa warna yang diambil darinya. hal yang sama berlaku untuk langit malam: tidak ada yang bereaksi terhadap bintang, lintasan meteor, atau aurora.
 
 site.daygroundspec.notsurejustasktheresa = belum yakin? tanyakan saja. ada formulir kontak di [solpbc.org/contact]({ $slot-1 }
 
@@ -876,17 +876,17 @@ site.daygroundspec.peakopacity055onalight = | **opasitas puncak** | **0,55** pad
 
 site.daygroundspec.positionattimet01a = **posisi pada waktu t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } adalah jarak sudut pendek bertanda dari θA ke θB (nilainya ±36°); { $slot-4 }. pusat matahari adalah P(t). kecepatan sudutnya konstan: logo tidak mengalami easing di sepanjang lintasan, hanya kecerahannya yang mengalami easing.
 
-site.daygroundspec.reducemotionhassomethingtoreducethe = **kurangi gerakan memiliki sesuatu untuk dikurangi:** lintasan meteor dan langkah menit aurora. **daya rendah** juga dapat menghitung ulang setiap lima menit.
+site.daygroundspec.reducemotionhassomethingtoreducethe = **kurangi gerakan memiliki sesuatu untuk dikurangi:** lintasan meteor dan langkah menit aurora. saat **daya rendah**, penghitungan ulang juga dapat dilakukan setiap lima menit.
 
 site.daygroundspec.samplepositionsonthephonelinepath = contoh posisi di ponsel: { $slot-1 }. pada tengah hari, pusatnya sekitar 93 px di dalam tepi kanan dan 42% ke bawah: badan logo memenuhi separuh atas layar dan ujung kirinya mencapai tepi kiri. seluruh logo tidak pernah terlihat.
 
 site.daygroundspec.sizesider2risthe = **ukuran.** { $slot-1 }, { $slot-2 }. R adalah radius ujung sinar: ujung sinar logo berada pada lingkaran beradius R. { $slot-3 } memiliki viewBox selebar 27 satuan untuk radius ujung 13,5, jadi skalakan sebesar { $slot-4 } dan letakkan pusatnya { $slot-5 } di posisi pusat matahari.
 
-site.daygroundspec.solarmidnightisthemidpointofdusk = **tengah malam matahari** adalah titik tengah antara senja dan fajar berikutnya, yang juga merupakan titik tengah antara matahari terbenam dan matahari terbit berikutnya. **gelap murni** adalah jendela yang berpusat padanya, dengan panjang { $slot-1 } dengan { $slot-2 }, dan tidak pernah di bawah 0 ({ $slot-3 }, { $slot-4 }). cahaya selalu menyisakan sedikitnya satu jam untuk memudar keluar dan satu jam untuk memudar masuk: malam yang lebih pendek dari lima jam mendapat gelap murni yang lebih singkat, dan malam putih dua jam atau kurang tidak mendapatkannya sama sekali. saat itu cahaya hanya menyentuh nol di titik tengah.
+site.daygroundspec.solarmidnightisthemidpointofdusk = **tengah malam matahari** adalah titik tengah antara senja dan fajar berikutnya, yang juga merupakan titik tengah antara matahari terbenam dan matahari terbit berikutnya. **gelap murni** adalah jendela yang berpusat padanya, yang panjangnya { $slot-1 } dengan { $slot-2 }, dan tidak pernah di bawah 0 ({ $slot-3 }, { $slot-4 }). cahaya selalu menyisakan sedikitnya satu jam untuk memudar keluar dan satu jam untuk memudar masuk: malam yang lebih pendek dari lima jam mendapat gelap murni yang lebih singkat, dan malam putih dua jam atau kurang tidak mendapatkannya sama sekali. saat itu cahaya hanya menyentuh nol di titik tengah.
 
-site.daygroundspec.solstonesappsonappledevicesat = | **aplikasi { $slot-1 } di perangkat Apple, gerakan penuh** (Mac, { $slot-2 }, { $slot-3 }, jam tangan menghadap ke atas) | setiap lintasan dianimasikan pada **maksimal 60 fps**, tidur di antara lintasan: tidak ada jam frame yang berjalan saat tidak ada lintasan yang jatuh | berubah satu kali setiap menit |
+site.daygroundspec.solstonesappsonappledevicesat = | **aplikasi { $slot-1 } di perangkat Apple, gerakan penuh** (Mac, { $slot-2 }, { $slot-3 }, jam tangan saat pergelangan diangkat) | setiap lintasan dianimasikan pada **maksimal 60 fps**, tidur di antara lintasan: tidak ada jam frame yang berjalan saat tidak ada lintasan yang jatuh | berubah satu kali setiap menit |
 
-site.daygroundspec.sunriseandsunsetcomefromalatitude = matahari terbit dan terbenam berasal dari lintang, bujur, dan tanggal hari ini, dihitung di perangkat menggunakan persamaan matahari terbit standar (NOAA, *almanac for computers*, zenit 90,833°). { $slot-1 } di { $slot-2 } adalah implementasi acuan yang mengembalikan menit lokal. dayground tidak mengirim apa pun ke mana pun: tanpa panggilan server, tanpa log, tanpa lokasi kasar.
+site.daygroundspec.sunriseandsunsetcomefromalatitude = matahari terbit dan terbenam berasal dari lintang, bujur, dan tanggal hari ini, dihitung di perangkat menggunakan persamaan matahari terbit standar (NOAA, *almanac for computers*, zenit 90,833°). { $slot-1 } di { $slot-2 } adalah implementasi acuan yang mengembalikan menit lokal. latar hari tidak mengirim apa pun ke mana pun: tanpa panggilan server, tanpa log, tanpa lokasi kasar.
 
 site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **matahari terbit dan terbenam** | dari titik acuan zona waktu sistem (atau posisi yang sudah dimiliki) dan tanggal, di perangkat (§ 5) | |
 
@@ -894,21 +894,21 @@ site.daygroundspec.surfacetheshowersstreakstheaurora = | permukaan | lintasan hu
 
 site.daygroundspec.terminalsnoskyglowonly11none = | **terminal** | tanpa langit: hanya cahaya (§ 11) | tidak ada |
 
-site.daygroundspec.terminalsthesamefunctionbutaterminal = **terminal.** fungsi yang sama, tetapi terminal tidak memiliki logo untuk dipotong, sehingga dayground di sana **hanya berupa cahaya**: rona hangat di sudut yang ditentukan waktu hari, dan tanpa langit malam. jelaskan hal tersebut daripada menggambar logo berkualitas rendah.
+site.daygroundspec.terminalsthesamefunctionbutaterminal = **terminal.** fungsi yang sama, tetapi terminal tidak memiliki logo untuk dipotong, sehingga latar hari di sana **hanya berupa cahaya**: rona hangat di sudut yang ditentukan waktu hari, dan tanpa langit malam. jelaskan hal tersebut daripada menggambar logo berkualitas rendah.
 
 site.daygroundspec.textneversitsdirectlyonthelogo = **teks tidak pernah diletakkan tepat di atas logo** pada latar gelap: teks krem di atas emas dengan 0,55 pada latar malam terukur 3,4:1, di bawah AA. pada latar terang, tinta di atas logo lolos dengan nyaman, tetapi aturannya tetap sama demi konsistensi: berikan kontainer untuk teks.
 
 site.daygroundspec.theandroidwatchthelongexposurewhile = | **jam tangan { $slot-1 }** | eksposur panjang, selama layar interaktif (§ 11) | berubah satu kali setiap menit |
 
-site.daygroundspec.theappearanceequalsthesystemsat = **tampilan sama dengan sistem setiap menit:** ubah pengaturan perangkat pada tengah hari dan tengah malam, lalu latar akan mengikuti dalam waktu satu menit. tidak ada bagian dayground yang mengaturnya.
+site.daygroundspec.theappearanceequalsthesystemsat = **tampilan sama dengan sistem setiap menit:** ubah pengaturan perangkat pada tengah hari dan tengah malam, lalu latar akan mengikuti dalam waktu satu menit. tidak ada bagian latar hari yang mengaturnya.
 
-site.daygroundspec.theappiconalockupinthe = **ikon aplikasi, susunan logo di navigasi, dan logo status kecil** tetap seperti semula. dayground adalah satu-satunya elemen grafis permukaan, dan satu logo kecil dalam konten tidak dihitung sebagai tambahan. tidak pernah ada dayground kedua: satu permukaan, satu hari.
+site.daygroundspec.theappiconalockupinthe = **ikon aplikasi, susunan logo di navigasi, dan logo status kecil** tetap seperti semula. latar hari adalah satu-satunya elemen grafis permukaan, dan satu logo kecil dalam konten tidak dihitung sebagai tambahan. tidak pernah ada latar hari kedua: satu permukaan, satu hari.
 
-site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } selalu menggambar dayground: baris gelap dengan logo pada 0,20 saat pergelangan tangan diangkat, dan logo baris gelap pada 0,50 di atas hitam saat diturunkan. teksnya hanya diletakkan di atas lapisan dasar.
+site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } selalu menggambar latar hari: baris gelap dengan logo pada 0,20 saat pergelangan tangan diangkat, dan logo baris gelap pada 0,50 di atas hitam saat diturunkan. teksnya hanya diletakkan di atas lapisan dasar.
 
-site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** dayground selalu menjadi latar belakang jam tangan. saat pergelangan tangan diangkat, digunakan baris gelap dengan logo pada 0,20 (§ 9a). saat pergelangan tangan diturunkan, digunakan logo baris gelap pada 0,50 di atas hitam, tanpa konten di atasnya. host tetap terpasang selama masa aktif layar, jadi menurunkan pergelangan hanya mengubah cara menggambarnya. malam juga menjangkau jam tangan: saat diangkat tampil seperti di ponsel (§ 10a), dan saat diturunkan ditambahkan aurora, berubah satu kali setiap menit, di samping eksposur panjang. watchOS tidak memiliki Core Image, sehingga blur aurora di jam tangan menggunakan sembilan gambar aditif dengan offset. teks jam tangan hanya diletakkan di atas lapisan dasar: kaca sistem pada kontrol, material standar di belakang panel detail.
+site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** latar hari selalu menjadi latar belakang jam tangan. saat pergelangan tangan diangkat, digunakan baris gelap dengan logo pada 0,20 (§ 9a). saat pergelangan tangan diturunkan, digunakan logo baris gelap pada 0,50 di atas hitam, tanpa konten di atasnya. host tetap terpasang selama masa aktif layar, jadi menurunkan pergelangan hanya mengubah cara menggambarnya. malam juga menjangkau jam tangan: saat diangkat tampil seperti di ponsel (§ 10a), dan saat diturunkan ditambahkan aurora, berubah satu kali setiap menit, di samping eksposur panjang. watchOS tidak memiliki Core Image, sehingga blur aurora di jam tangan menggunakan sembilan gambar aditif dengan offset. teks jam tangan hanya diletakkan di atas lapisan dasar: kaca sistem pada kontrol, material standar di belakang panel detail.
 
-site.daygroundspec.theapplewatchwristdownthelong = | **jam tangan { $slot-1 }, pergelangan diturunkan** | eksposur panjang, di atas hitam | berubah satu kali setiap menit, laju penggambaran ulang selalu aktif (§ 11) |
+site.daygroundspec.theapplewatchwristdownthelong = | **jam tangan { $slot-1 }, pergelangan diturunkan** | eksposur panjang, di atas hitam | berubah satu kali setiap menit, sesuai laju penggambaran ulang layar selalu aktif (§ 11) |
 
 site.daygroundspec.thearcacirculararcsubtending36 = | **busur** | busur lingkaran yang membentuk sudut **36°**, satu slot cincin | sudutnya 36° atau hasil pembagian duanya |
 
@@ -928,13 +928,13 @@ site.daygroundspec.thecoordinatescomefromthefirstof = koordinat berasal dari tin
 
 site.daygroundspec.thecrossfadedaynightlinearacross = **perpindahan:** siang → malam linear sepanjang setiap senja dan fajar 30 menit, dan malam → gelap murni mengikuti { $slot-1 } (§ 4a), sehingga latar menggelap tepat saat cahaya sudut padam dan kembali terang saat cahaya kembali.
 
-site.daygroundspec.thedaygroundcropsandfadesthelogo = dayground memotong dan memudarkan logo secara sengaja, dan objek yang membawa [satu momen dayground]({ $slot-1 } juga memotong logo. di tempat lain, biarkan logo apa adanya.
+site.daygroundspec.thedaygroundcropsandfadesthelogo = latar hari memotong dan memudarkan logo secara sengaja, dan objek yang membawa [satu momen latar hari]({ $slot-1 } juga memotong logo. di tempat lain, biarkan logo apa adanya.
 
-site.daygroundspec.thedaygroundisabackgroundeverythingthat = dayground adalah latar belakang. semua yang membawa makna diletakkan di atasnya dalam kontainernya sendiri.
+site.daygroundspec.thedaygroundisabackgroundeverythingthat = latar hari adalah latar belakang. semua yang membawa makna diletakkan di atasnya dalam kontainernya sendiri.
 
-site.daygroundspec.thedaygroundisforappsthatshow = dayground ditujukan bagi aplikasi yang menampilkan data dari jurnal { $slot-1 }. itulah tujuan kami membuatnya, dan itulah yang kami minta. ini panduan, bukan aturan, dan kodenya tetap sumber terbuka. menggunakannya tidak berarti { $slot-2 } membuat atau mendukung aplikasi Anda.
+site.daygroundspec.thedaygroundisforappsthatshow = latar hari ditujukan bagi aplikasi yang menampilkan data dari jurnal { $slot-1 }. itulah tujuan kami membuatnya, dan itulah yang kami minta. ini panduan, bukan aturan, dan kodenya tetap sumber terbuka. menggunakannya tidak berarti { $slot-2 } membuat atau mendukung aplikasi Anda.
 
-site.daygroundspec.thedaygroundneverasksforalocation = dayground tidak pernah meminta lokasi. matahari terbit dan terbenam berasal dari zona waktu perangkat, yang dihitung di perangkat.
+site.daygroundspec.thedaygroundneverasksforalocation = latar hari tidak pernah meminta lokasi. waktu matahari terbit dan terbenam berasal dari zona waktu perangkat dan dihitung di perangkat.
 
 site.daygroundspec.thedayhalogoldradiusrcentred = **halo siang:** emas, radius { $slot-1 }, berpusat pada matahari, { $slot-2 }.
 
@@ -950,7 +950,7 @@ site.daygroundspec.thehiddensunsparametertet = **parameter matahari tersembunyi 
 
 site.daygroundspec.thelightnightgoesdownto8c806e = malam terang turun hingga { $slot-1 } (§ 6). pada latar itu hanya tinta { $slot-2 } yang mendekati AA, pada **4,4985:1**, tepat di garis batas alih-alih melewatinya. tinta lebih lembut jatuh jauh di bawah batas ({ $slot-3 } 1,98:1, { $slot-4 } 1,50:1, warna teks oranye { $slot-5 } 1,30:1), jadi aturan kontainer berlaku di mode terang pada malam hari sama tegasnya seperti di mode gelap.
 
-site.daygroundspec.thelighttruedarkisthedeepest = gelap murni terang adalah malam terang terdalam tempat tinta { $slot-1 } yang digambar di atas latar masih terbaca 4,5:1 jika dibulatkan (4,4985:1 tanpa pembulatan, sehingga teks di sana mengikuti § 9). panel dan konten tetap terang sementara latar di belakangnya meredup.
+site.daygroundspec.thelighttruedarkisthedeepest = gelap murni mode terang adalah malam terang terdalam saat tinta { $slot-1 } yang digambar langsung di atas latar masih terbaca 4,5:1 jika dibulatkan (4,4985:1 tanpa pembulatan, sehingga teks di sana mengikuti § 9). panel dan konten tetap terang sementara latar di belakangnya meredup.
 
 site.daygroundspec.thelogoasdrawngoldffcc33beams = | **logo** | seperti digambar: sinar emas { $slot-1 }, cincin oranye { $slot-2 } | logo tidak pernah digambar ulang |
 
@@ -964,27 +964,27 @@ site.daygroundspec.thenightiscachednotredrawneach = **malam di-cache, tidak diga
 
 site.daygroundspec.thenightskyatsolarmidnighton = **langit malam:** pada tengah malam matahari di frame contoh, langit cocok dengan { $slot-1 } di { $slot-2 } (tepat per piksel di { $slot-3 } untuk input frame yang sama; native sesuai perbedaan rasterizer-nya). saat siang tidak ada bagian malam yang digambar atau dihitung.
 
-site.daygroundspec.thenightskythedaysroad = | **langit malam** | jalan bintang siang hari yang berputar bersama langit, sepuluh ujung sinar, hujan meteor pada tengah malam matahari, aurora di jalan matahari dalam gelap murni (§ 8) | |
+site.daygroundspec.thenightskythedaysroad = | **langit malam** | jalan hari yang bertabur bintang dan berputar bersama langit, sepuluh ujung sinar, hujan meteor pada tengah malam matahari, aurora di jalan matahari dalam gelap murni (§ 8) | |
 
-site.daygroundspec.theownersappearancepickstherow = tampilan pemilik menentukan barisnya; waktu menentukan latar mana dari ketiganya yang tampil. dayground tidak pernah mengatur tampilan: tanpa skema warna paksa, tanpa pergantian tema mendadak, tanpa perubahan berdasarkan jam.
+site.daygroundspec.theownersappearancepickstherow = tampilan pemilik menentukan barisnya; waktu menentukan latar mana dari ketiganya yang tampil. latar hari tidak pernah mengatur tampilan: tanpa skema warna paksa, tanpa pergantian tema mendadak, tanpa perubahan berdasarkan jam.
 
 site.daygroundspec.theplaygroundonthispageplaysa = demo interaktif di halaman ini memutar satu hari dalam 20 detik dan memutar hujan meteor saat diklik. itu hanya untuk melihat: permukaan nyata bergerak setiap menit.
 
 site.daygroundspec.thepositionupdatesatmostoncea = posisi diperbarui paling sering satu kali setiap menit, tanpa timer di bawah satu menit.
 
-site.daygroundspec.thereferenceisnightskyandnightskymathin = acuannya adalah { $slot-1 } dan { $slot-2 } di { $slot-3 }. jika bagian ini dan kode berbeda pendapat, kode yang benar.
+site.daygroundspec.thereferenceisnightskyandnightskymathin = acuannya adalah { $slot-1 } dan { $slot-2 } di { $slot-3 }. jika bagian ini bertentangan dengan kode, kodenya yang benar.
 
-site.daygroundspec.thereisnohandsetsunriseor = tidak ada matahari terbit atau terbenam yang diatur manual dan tidak ada pengaturan untuk dayground sama sekali. pada siang atau malam kutub (tanpa matahari terbit), pertahankan pasangan valid terakhir. hitung ulang satu kali sehari dan saat zona waktu sistem, atau posisi yang dimiliki, berubah.
+site.daygroundspec.thereisnohandsetsunriseor = tidak ada matahari terbit atau terbenam yang diatur manual dan tidak ada pengaturan untuk latar hari sama sekali. pada siang atau malam kutub (tanpa matahari terbit), pertahankan pasangan valid terakhir. hitung ulang satu kali sehari dan saat zona waktu sistem, atau posisi yang dimiliki, berubah.
 
 site.daygroundspec.thesameunderreducemotionorlow = | **sama, saat kurangi gerakan atau daya rendah aktif** | eksposur panjang | satu bentuk tetap sepanjang malam |
 
-site.daygroundspec.theshower11meteorsinthe10 = | **hujan meteor** | 11 meteor dalam 10 menit dari **tengah malam matahari** (pertengahan gelap murni), 11 meteor yang sama setiap malam (seed 1021), digambar hanya selama { $slot-1 }. masing-masing dimulai di dalam ujung sinar dan jatuh keluar sepanjang salah satu dari sepuluh arah sinar, berdurasi 0,75 hingga 1,25 dtk dan panjang 0,16 hingga 0,30 × sisi: garis tipis 1,4 px, krem { $slot-2 } pada gelap (puncak alpha 0,95) dan putih pada terang (0,98), dengan ekor 0,42 dari panjangnya di belakang kepala. |
+site.daygroundspec.theshower11meteorsinthe10 = | **hujan meteor** | 11 meteor dalam 10 menit sejak **tengah malam matahari** (pertengahan gelap murni), 11 meteor yang sama setiap malam (seed 1021), digambar hanya selama { $slot-1 }. masing-masing dimulai di dalam ujung sinar dan jatuh keluar sepanjang salah satu dari sepuluh arah sinar, berdurasi 0,75 hingga 1,25 dtk dan panjang 0,16 hingga 0,30 × sisi: garis tipis 1,4 px, krem { $slot-2 } pada gelap (puncak alpha 0,95) dan putih pada terang (0,98), dengan ekor 0,42 dari panjangnya di belakang kepala. |
 
-site.daygroundspec.theskyturnsfieldstreamandtips = | **langit berputar** | medan, aliran, dan ujung sinar berputar mengelilingi { $slot-1 } sebesar { $slot-2 }, dengan { $slot-3 } adalah 36° bertanda milik matahari itu sendiri (§ 3): sekitar 2 px per menit di ponsel, sama dengan kecepatan matahari, digerakkan pada detak menit. |
+site.daygroundspec.theskyturnsfieldstreamandtips = | **langit berputar** | medan, aliran, dan ujung sinar berputar mengelilingi { $slot-1 } sebesar { $slot-2 }, dengan { $slot-3 } yaitu 36° bertanda milik matahari itu sendiri (§ 3): sekitar 2 px per menit di ponsel, sama dengan kecepatan matahari, digerakkan pada detak menit. |
 
-site.daygroundspec.thesolstonelogoisasunand = logo { $slot-1 } adalah matahari, dan dayground adalah jam alami hari itu. logo masuk di sudut kiri atas saat fajar, menempuh satu busur landai melintasi layar, dan keluar melalui sudut kanan bawah saat senja. logo selalu lebih besar dari layar, jadi hanya sebagian yang terlihat. busurnya adalah satu slot cincin logo itu sendiri (36°), ukurannya φ kali sisi pendek layar, dan warnanya adalah warna logo. logo tidak pernah meminta perhatian. logo memberi tahu Anda, tanpa sepatah kata pun, kira-kira di bagian mana hari Anda sedang berada.
+site.daygroundspec.thesolstonelogoisasunand = logo { $slot-1 } adalah matahari, dan latar hari adalah jam alami hari itu. logo masuk di sudut kiri atas saat fajar, menempuh satu busur landai melintasi layar, dan keluar melalui sudut kanan bawah saat senja. logo selalu lebih besar dari layar, jadi hanya sebagian yang terlihat. busurnya adalah satu slot cincin logo itu sendiri (36°), ukurannya φ kali sisi pendek layar, dan warnanya adalah warna logo. logo tidak pernah meminta perhatian. logo memberi tahu Anda, tanpa sepatah kata pun, kira-kira di bagian mana hari Anda sedang berada.
 
-site.daygroundspec.thesolstonelogoisasunbehind = logo { $slot-1 } adalah matahari. di belakang layar { $slot-2 }, logo menjaga waktu hari. logo masuk di sudut kiri atas saat fajar, melintasi layar dalam satu busur landai, dan keluar melalui sudut kanan bawah saat senja. pada malam hari latar meredup, cahaya beristirahat di sudut, dan bintang-bintang muncul. halaman ini berisi seluruh desainnya: cara kerjanya, cara membuatnya, dan kapan menggunakannya.
+site.daygroundspec.thesolstonelogoisasunbehind = logo { $slot-1 } adalah matahari. di belakang layar { $slot-2 }, logo menunjukkan waktu dalam sehari. logo masuk di sudut kiri atas saat fajar, melintasi layar dalam satu busur landai, dan keluar melalui sudut kanan bawah saat senja. pada malam hari latar meredup, cahaya menetap di sudut, dan bintang-bintang muncul. halaman ini berisi seluruh desainnya: cara kerjanya, cara membuatnya, dan kapan menggunakannya.
 
 site.daygroundspec.thesunssizetheshorterside = | **ukuran matahari** | **φ × sisi pendek**, dari ujung ke ujung (Ø) | φ = 1,6180339887 |
 
@@ -1018,7 +1018,7 @@ site.daygroundspec.whatitcostsandwhatisnt = **biayanya, dan yang tidak diukur.**
 
 site.daygroundspec.whenstarvisibilityissnight1 = **kapan.** visibilitas bintang adalah { $slot-1 } (§ 4, § 4a), sehingga langit muncul saat cahaya di sudut memudar. progres malam { $slot-2 } berjalan dari 0 saat senja hingga 1 saat fajar berikutnya (½ adalah tengah malam matahari): { $slot-3 }, berputar melewati tengah malam. pada siang hari tidak ada bagian malam yang dihitung atau digambar.
 
-site.daygroundspec.whereaplatformputsalabelstraight = **jika platform tetap menempatkan label langsung di atas langit** (header bagian daftar, slot kosong, label yang terdorong keluar kartu karena ukuran teks besar), label menggunakan warna label utama platform dengan kekuatan penuh, tidak pernah warna sekunder atau redup, dan diukur pada latar terdalam di kedua tampilan, termasuk kontras yang ditingkatkan. hitam pada mode terang terukur 5,43:1 di atas { $slot-1 }.
+site.daygroundspec.whereaplatformputsalabelstraight = **jika platform tetap menempatkan label langsung di atas langit** (header bagian daftar, slot kosong, label yang terdorong ke luar kartu karena ukuran teks besar), label menggunakan warna label utama platform dengan intensitas penuh, tidak pernah warna sekunder atau redup, dan diukur pada latar terdalam di kedua tampilan, termasuk kontras yang ditingkatkan. hitam pada mode terang terukur 5,43:1 di atas { $slot-1 }.
 
 site.daygroundspec.whereasurfacedrawsthedarkrow = jika permukaan menggambar baris gelap, kontennya menggunakan tampilan gelap.
 
@@ -1042,7 +1042,7 @@ site.daygroundtables.framewhsidelogora = | frame | W × H | sisi | logo Ø | R |
 
 site.daygroundtables.solarmidnight = matahari terbit { $rise }, matahari terbenam { $set }, tengah malam matahari { $midnight }
 
-site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } akan menanyakan apakah aplikasi tempat Anda membuka file boleh menginstal aplikasi.{ $slot-3 } buka file yang diunduh dan Anda akan melihat:{ $slot-4 }{ $slot-5 }{ $slot-6 }Izin diperlukan{ $slot-7 }Demi keamanan Anda, ponsel Anda saat ini tidak diizinkan menginstal aplikasi yang tidak dikenal dari sumber ini. Anda dapat mengubahnya di Setelan.{ $slot-8 }{ $slot-9 }dialog menyebutkan aplikasi tempat Anda membuka file, sehingga izin ini penting dipahami: izin hanya diberikan kepada { $slot-10 }satu aplikasi dalam satu waktu{ $slot-11 }. jika diunduh di ponsel, aplikasi itu adalah browser Anda. jika disalin dari komputer, aplikasi itu adalah pengelola file Anda, dan layar akan menunjukkannya. ketuk { $slot-12 }Setelan{ $slot-13 }, lalu aktifkan { $slot-14 }Izinkan dari sumber ini{ $slot-15 } pada layar { $slot-16 }Instal aplikasi yang tidak dikenal{ $slot-17 }, kemudian kembali dan buka file lagi. mengizinkan satu aplikasi hanya mengizinkan aplikasi itu saja, dan Anda dapat menonaktifkannya kembali setelahnya.
+site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } akan menanyakan apakah aplikasi tempat Anda membuka file boleh menginstal aplikasi.{ $slot-3 } buka file yang diunduh dan Anda akan melihat:{ $slot-4 }{ $slot-5 }{ $slot-6 }Izin diperlukan{ $slot-7 }Demi keamanan, ponsel Anda saat ini tidak diizinkan menginstal aplikasi yang tidak dikenal dari sumber ini. Anda dapat mengubahnya di Setelan.{ $slot-8 }{ $slot-9 }dialog menyebutkan aplikasi tempat Anda membuka file, sehingga izin ini penting dipahami: izin hanya diberikan kepada { $slot-10 }satu aplikasi dalam satu waktu{ $slot-11 }. jika diunduh di ponsel, aplikasi itu adalah browser Anda. jika disalin dari komputer, aplikasi itu adalah pengelola file Anda, dan layar akan menunjukkannya. ketuk { $slot-12 }Setelan{ $slot-13 }, lalu aktifkan { $slot-14 }Izinkan dari sumber ini{ $slot-15 } pada layar { $slot-16 }Instal aplikasi tidak dikenal{ $slot-17 }, kemudian kembali dan buka file lagi. mengizinkan satu aplikasi hanya mengizinkan aplikasi itu saja, dan Anda dapat menonaktifkannya kembali setelahnya.
 
 site.downloadandroid.apermissiononlythisappcanholdapp = izin yang hanya dapat dimiliki aplikasi ini{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
@@ -1082,7 +1082,7 @@ site.downloadandroid.onamacshasuma256c = di Mac, { $slot-1 }. keduanya mencetak 
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = pekerjaan sedang berlangsung{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
-site.downloadandroid.runadbswatchaddressportinstall = jalankan { $slot-1 }, dengan mengganti { $slot-2 } memakai alamat jam tangan yang terhubung dan { $slot-3 } memakai jalur file yang diunduh.
+site.downloadandroid.runadbswatchaddressportinstall = jalankan { $slot-1 }, dengan { $slot-2 } diganti alamat jam tangan yang terhubung dan { $slot-3 } diganti jalur file yang diunduh.
 
 site.downloadandroid.sendlargeimportsrunuserinitiatedjobs = kirim impor besar{ $slot-1 }RUN_USER_INITIATED_JOBS{ $slot-2 }
 
@@ -1108,11 +1108,11 @@ site.featuresdevices.afolderonlyyouraccountcanopen = folder yang hanya dapat dib
 
 site.featuresdevices.androidkeystore = keystore { $slot-1 }
 
-site.featuresdevices.apairinglinkonepressonthe = tautan pemasangan, satu ketukan di komputer yang sama, atau baris perintah.
+site.featuresdevices.apairinglinkonepressonthe = tautan pemasangan, satu klik di komputer yang sama, atau baris perintah.
 
-site.featuresdevices.apairinglinkoronepressfor = tautan pemasangan, atau satu ketukan untuk jurnal di Mac yang sama.
+site.featuresdevices.apairinglinkoronepressfor = tautan pemasangan, atau satu klik untuk jurnal di Mac yang sama.
 
-site.featuresdevices.apairinglinkoronepresson = tautan pemasangan, atau satu ketukan di PC yang sama.
+site.featuresdevices.apairinglinkoronepresson = tautan pemasangan, atau satu klik di PC yang sama.
 
 site.featuresdevices.apauseisonegestureawaywherever = jeda cukup satu gerakan, di mana pun sistem menempatkan kontrol Anda.
 
@@ -1354,7 +1354,7 @@ site.featuresevidence.ameetingsaccountintheowner.v2 = catatan rapat dengan kata-
 
 site.featuresevidence.ameetingtranscripteachlinewiththe = transkrip rapat: setiap baris beserta orang yang mengucapkannya
 
-site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }koreksi.{ $slot-2 } koreksi ditampilkan pada aktivitas yang diubahnya, dan Anda dapat menghapusnya dari sana.
+site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }koreksi.{ $slot-2 } koreksi ditampilkan pada aktivitas yang diubahnya, dan Anda dapat mencabutnya dari sana.
 
 site.featuresevidence.featuresremembering = { $slot-1 }fitur{ $slot-2 } / mengingat
 
@@ -1366,19 +1366,19 @@ site.featuresevidence.howaquoteiscopiedexactly = cara kutipan disalin persis sam
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = cara jurnal Anda memisahkan hal yang Anda tambahkan, ringkasannya, dan koreksi Anda.
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }transkrip yang diimpor.{ $slot-2 } kata-kata dan waktunya berasal dari file. beberapa tata letak umum dikenali, dan sisanya masuk secara utuh dengan tanda tanpa waktu, alih-alih diberi waktu rekaan. jurnal Anda dapat menambahkan topik dan latar, tidak yang lain.
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }transkrip yang diimpor.{ $slot-2 } kata-kata dan waktunya berasal dari file. beberapa tata letak umum dikenali, dan sisanya masuk secara utuh dengan tanda tanpa waktu, alih-alih diberi waktu rekaan. jurnal Anda dapat menambahkan topik dan latar, tidak lebih.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } dan { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }siapa mengatakan apa, dan alasan jawaban Anda tetap melekat pada barisnya{ $slot-8 }
 
 site.featuresevidence.meetingsandacallfromthedemo = rapat dan panggilan dari tahun demo, lapis demi lapis. setiap lapisan diberi label berdasarkan apa yang menulisnya, sehingga asal setiap bagian tetap jelas.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 22 Oktober, dengan kata-kata Anda sendiri, ditandai dikoreksi oleh Anda. ringkasan, orang, dan minggu mengikutinya, dan Anda dapat menghapus koreksi nanti.
+site.featuresevidence.n22octoberinyourownwordsmarked = 22 Oktober, dengan kata-kata Anda sendiri, ditandai dikoreksi oleh Anda. ringkasan, orang, dan minggu mengikutinya, dan Anda dapat mencabut koreksi itu nanti.
 
 site.featuresevidence.n6december840thewordsas = 6 Desember, 8.40. kata-kata sebagaimana ditranskripsi.
 
-site.featuresevidence.n840thenamesiniteach = 8.40: nama-nama di dalamnya, masing-masing pada satu baris, ditulis oleh jurnal dan dipisahkan dari kata-katanya.
+site.featuresevidence.n840thenamesiniteach = 8.40: nama-nama di dalamnya, masing-masing disertai satu baris keterangan, ditulis oleh jurnal dan dipisahkan dari kata-katanya.
 
-site.featuresevidence.namesfromameetingeachwitha = nama dari rapat, masing-masing pada satu baris
+site.featuresevidence.namesfromameetingeachwitha = nama dari rapat, masing-masing disertai satu baris keterangan
 
 site.featuresevidence.nameskeptbesidethewords = nama disimpan di samping kata-katanya
 
@@ -1406,23 +1406,23 @@ site.featuresevidence.whereanagentsnoteslive = tempat catatan agen berada
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = siapa yang berbicara{ $slot-1 }{ $slot-2 }suara Anda yang tersimpan terlebih dahulu{ $slot-3 }, lalu siapa yang diundang, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }siapa yang berbicara.{ $slot-2 } suara Anda yang tersimpan terlebih dahulu, lalu konteks seperti siapa yang diundang, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya. jika dua suara terlalu mirip, baris tersebut tetap tanpa nama. menentukan siapa yang mengucapkan suatu baris hanya berlaku untuk baris itu, dan tidak pernah menjadi bukti tentang suara tersebut.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }siapa yang berbicara.{ $slot-2 } suara Anda yang tersimpan terlebih dahulu, lalu konteks seperti siapa yang diundang, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya. jika dua suara terlalu mirip, baris tersebut tetap tanpa nama. menyebutkan siapa yang mengucapkan suatu baris berlaku untuk baris itu, dan tidak pernah menjadi bukti tentang suara tersebut.
 
 site.featuresevidence.yourcorrectionyou = koreksi Anda{ $slot-1 }Anda{ $slot-2 }
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = jurnal Anda menyimpan audio, hasil pengenalannya, ringkasannya, dan koreksi Anda secara terpisah. pembacaan atas hari Anda ditambahkan ke kenangan dan tidak pernah menulis ulang apa yang diucapkan. { $slot-1 }koreksi{ $slot-2 } adalah milik Anda, dan Anda dapat membatalkannya.
 
-site.home.altday = Selasa, sebelum fajar: halaman buku harian berilustrasi untuk satu hari dari jurnal William, di atas ruangan berlilin
+site.home.altday = Selasa, sebelum fajar: halaman buku harian berilustrasi untuk satu hari dari jurnal William, di atas ruangan yang diterangi cahaya lilin
 
-site.home.altpeople = Orang-orang yang saya temui sepanjang 2025: konstelasi potret dan nama yang tersusun di sekitar pemilik jurnal
+site.home.altpeople = Orang-orang yang bersama saya sepanjang 2025: konstelasi potret dan nama yang tersusun di sekitar pemilik jurnal
 
 site.home.altphotos = 2025 dalam Foto: foto dari jurnal William dengan kutipan lisan dari hari itu dan linimasa tahunan
 
 site.home.altplaces = Tempat saya menghabiskan 2025: peta gelap perjalanan antara Stratford-upon-Avon dan London dengan pin foto dan linimasa tahunan
 
-site.home.altportrait = Tahun yang tidak akan Anda ubah: potret William yang digambar dari jurnalnya, di atas meja dan jendela berembun saat fajar menyingsing
+site.home.altportrait = Tahun yang tidak akan Anda ubah: potret William yang digambar dari jurnalnya, di atas meja dan jendela berembun beku saat fajar menyingsing
 
-site.home.altweek = Terpisah, Tidak Terurai: bentangan buku dua halaman terbuka untuk satu minggu di bulan Oktober dari jurnal William
+site.home.altweek = Terpisah, Tidak Terurai: bentangan dua halaman buku yang terbuka untuk satu minggu di bulan Oktober dari jurnal William
 
 site.home.checklede = Anda tidak perlu percaya begitu saja pada kata-kata kami. setiap hal di bawah dapat Anda periksa sendiri.
 
@@ -1460,9 +1460,9 @@ site.home.r4checkshort = { $slot-1 }model lokal{ $slot-2 } di komputer Anda send
 
 site.home.r4true = pemikiran berlangsung di tempat yang Anda pilih.
 
-site.home.r5check = aktifkan, dan bagian saat orang lain berbicara akan { $slot-1 }tidak disertakan{ $slot-2 }.
+site.home.r5check = aktifkan, dan bagian saat orang lain berbicara { $slot-1 }tidak disertakan{ $slot-2 }.
 
-site.home.r5true = Anda dapat tidak menyertakan suara lain.
+site.home.r5true = Anda dapat memilih untuk tidak menyertakan suara lain.
 
 site.home.r6check = Anda memilih agen dan apa yang boleh dilihatnya. apa yang dibacanya dikirim ke layanan yang menjalankan agen itu, dan jurnal Anda menyimpan { $slot-1 }catatan setiap permintaan{ $slot-2 }.
 
