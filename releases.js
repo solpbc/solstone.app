@@ -56,7 +56,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
-    <link rel="stylesheet" href="/static/site.css?v=7e08f84c21">
+    <link rel="stylesheet" href="/static/site.css?v=f7be74d61a">
     <style>
         .page-intro .btn, .page-intro .store-badge { margin-top: 18px; }
         .stream-switch {

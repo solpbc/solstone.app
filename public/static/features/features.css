@@ -31,7 +31,7 @@
 .finder input[type=search], .finder select { width: 100%; min-height: 48px; padding: 0 14px; border-radius: 9px; border: 1.5px solid var(--hairline-2); background: var(--cream-bright); color: var(--ink); font: 17px var(--font-body); }
 .finder select { min-width: 200px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-.chip { min-height: 40px; padding: 0 14px; border-radius: 9px; border: 1.5px solid var(--hairline-2); background: transparent; color: var(--ink); font: 600 15px var(--font-body); cursor: pointer; }
+.chip { min-height: 44px; padding: 0 14px; border-radius: 9px; border: 1.5px solid var(--hairline-2); background: transparent; color: var(--ink); font: 600 15px var(--font-body); cursor: pointer; }
 .chip:hover { border-color: var(--ink-faint); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .count { margin-top: 14px; font-size: 13.5px; color: var(--ink-faint); }
@@ -66,7 +66,7 @@
 
 /* see it happen: a stepped illustration */
 .stepper { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.stepper button { min-height: 40px; padding: 0 14px; border-radius: 9px; border: 1.5px solid var(--hairline-2); background: transparent; color: var(--ink); font: 600 15px var(--font-body); cursor: pointer; }
+.stepper button { min-height: 44px; padding: 0 14px; border-radius: 9px; border: 1.5px solid var(--hairline-2); background: transparent; color: var(--ink); font: 600 15px var(--font-body); cursor: pointer; }
 .stepper button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .scene { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .place { border: 1px solid var(--hairline-2); border-radius: 12px; padding: 16px 18px; background: var(--cream-bright); }
@@ -106,7 +106,7 @@
 .layer q { quotes: "\201C" "\201D"; }
 .beside { display: inline-block; margin-left: 6px; font-size: 13px; color: var(--ink-soft); border: 1px dashed var(--hairline-2); border-radius: 6px; padding: 1px 6px; }
 .toggles { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
-.toggles label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.toggles label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; cursor: pointer; }
 .toggles input { width: 18px; height: 18px; accent-color: var(--ink); }
 @media (max-width: 640px) { .layer { grid-template-columns: minmax(0, 1fr); } }
 
