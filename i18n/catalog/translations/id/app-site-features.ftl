@@ -2358,7 +2358,7 @@ site.skill.instructions = instruksi
 
 site.skill.quickreference = referensi cepat
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } adalah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado). komitmen data dalam articles of incorporation (dokumen pendirian perusahaan di Colorado) tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah pendiri, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah. setiap akuisisi bersifat bersyarat: penerus harus terikat secara hukum untuk mempertahankan tujuan manfaat yang secara substansial setara dan mengambil alih komitmen yang perlindungannya tidak lebih lemah daripada Article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } adalah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado). komitmen data dalam articles of incorporation (dokumen pendirian perusahaan di Colorado) tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah pendiri, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah. setiap akuisisi bersifat bersyarat: penerus harus terikat secara hukum untuk mempertahankan tujuan manfaat yang secara substansial setara dan mengambil alih komitmen yang memberikan perlindungan setidaknya setara dengan Article 8.
 
 site.skill.solstoneinstallation = instalasi { $slot-1 }
 

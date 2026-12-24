@@ -108,7 +108,7 @@ site.brand.notsurejustasktheresa = belum yakin? tanyakan saja. ada formulir kont
 
 site.brand.onelogoacrosstheecosystemthesolstone = satu logo di seluruh ekosistem — logo { $slot-1 } dalam ukuran penuh, dengan sol orange { $slot-2 }#E8913A{ $slot-3 } di seluruh bagiannya. utamakan squircle siap pakai (tampilan ikon terinstal); persegi penuh sampai tepi adalah sumber iOS, dan varian transparan dengan bagian tengah terbuka adalah untuk { $slot-4 } { $slot-5 } { $slot-6 }.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }satu paragraf{ $slot-2 }{ $slot-3 } adalah platform jurnal pribadi. aplikasi { $slot-4 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. dari situ muncul kemampuan yang tidak dimiliki sendiri: graf pengetahuan dari setiap orang dan proyek dalam hidup Anda, serta pencarian atas segalanya. ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya. jurnal Anda selalu pribadi, hanya milik Anda. { $slot-5 } adalah perusahaan di baliknya, sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen hukum yang menegakkan privasi data dan kendali pemilik. sumber terbuka, di-host sendiri, dan layanan opsional yang dapat Anda percayai.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }satu paragraf{ $slot-2 }{ $slot-3 } adalah platform jurnal pribadi. aplikasi { $slot-4 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. dari situ muncul kemampuan yang tidak dimiliki siapa pun seorang diri: graf pengetahuan tentang setiap orang dan proyek dalam hidup Anda, serta pencarian atas segalanya. ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya. jurnal Anda selalu pribadi, hanya milik Anda. { $slot-5 } adalah perusahaan di baliknya, sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen hukum yang menegakkan privasi data dan kendali pemilik. sumber terbuka, di-host sendiri, dan layanan opsional yang dapat Anda percayai.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }satu kalimat{ $slot-2 }ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya.
 
@@ -1468,7 +1468,7 @@ site.home.r6check = Anda memilih agen dan apa yang boleh dilihatnya. apa yang di
 
 site.home.r6true = tidak ada yang membaca jurnal Anda kecuali Anda menghubungkannya. agen yang Anda hubungkan hanya melihat apa yang Anda izinkan, dan tidak dapat mengubah atau menghapus isi jurnal Anda.
 
-site.home.r7check = tercantum dalam { $slot-1 }articles of incorporation{ $slot-2 } (dokumen pendirian perusahaan di Colorado) kami. ketentuan itu tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller, dan setelah beliau ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
+site.home.r7check = tercantum dalam { $slot-1 }articles of incorporation{ $slot-2 } kami (dokumen pendirian perusahaan di Colorado). ketentuan itu tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller, dan setelah beliau ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
 
 site.home.r7true = { $slot-1 } tidak dapat menjual atau melisensikan data Anda, bahkan yang sudah dianonimkan atau diagregasi.
 
@@ -1758,7 +1758,7 @@ site.llms.docs = Dokumentasi
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = proyek ini dikelola oleh { $slot-1 } ({ $slot-2 } sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado). komitmen data dalam articles of incorporation (dokumen pendirian perusahaan di Colorado) miliknya tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah pendiri ketentuannya hanya dapat diperkuat, tidak pernah diperlemah. setiap akuisisi bersifat bersyarat: penerusnya wajib secara hukum mempertahankan tujuan manfaat yang secara substansial setara dan menanggung komitmen yang tidak kurang protektif daripada Article 8. kodenya sumber terbuka.
+site.llms.theprojectismaintainedbysolpbc = proyek ini dipelihara oleh { $slot-1 } ({ $slot-2 } sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado). komitmen data dalam articles of incorporation miliknya (dokumen pendirian perusahaan di Colorado) tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah pendiri ketentuannya hanya dapat diperkuat, tidak pernah diperlemah. setiap akuisisi bersifat bersyarat: penerusnya wajib secara hukum mempertahankan tujuan manfaat yang secara substansial setara dan mengambil alih komitmen yang memberikan perlindungan setidaknya setara dengan Article 8. kodenya sumber terbuka.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = jurnal Anda menyimpan transkrip, orang dan proyek, rapat, graf pengetahuan, dan wawasan harian. jurnal berupa folder berisi direktori bertanggal. jurnal Anda memiliki pencarian teks lengkap, penelusuran transkrip, dan tampilan kalender.
 
@@ -2296,7 +2296,7 @@ site.pageindex.searchacrossallofit = cari di semuanya
 
 site.pageindex.seetheservices = lihat layanan →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } tidak dapat menjual atau melisensikan data Anda, bahkan yang sudah dianonimkan atau diagregasi, serta tidak dapat menggunakannya untuk iklan bertarget atau pembuatan profil perilaku. hal itu tertulis dalam { $slot-2 }articles of incorporation{ $slot-3 } (dokumen pendirian perusahaan di Colorado) kami, dan tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller. setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } tidak dapat menjual atau melisensikan data Anda, bahkan yang sudah dianonimkan atau diagregasi, serta tidak dapat menggunakannya untuk iklan bertarget atau pembuatan profil perilaku. hal itu tertulis dalam { $slot-2 }articles of incorporation{ $slot-3 } kami (dokumen pendirian perusahaan di Colorado), dan tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller. setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } mengoperasikan beberapa layanan, jika Anda menginginkannya. masing-masing memiliki cara gratis untuk melakukannya sendiri yang kami dukung sepenuhnya, tidak ada keterikatan, dan Anda tidak pernah harus membayar kami.
 
