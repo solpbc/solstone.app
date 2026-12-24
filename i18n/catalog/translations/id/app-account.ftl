@@ -102,7 +102,7 @@ account.backuperase.ineligiblerestorebody = selama masa layanan aktif, Anda dapa
 
 account.backuperase.ineligiblerestoretitle = jika Anda memiliki kunci pemulihan
 
-account.backuperase.ineligiblewhybody = akses masuk yang hanya menggunakan email, atau kunci sandi yang ditambahkan setelah pencadangan dimulai, tidak membuktikan kontrol terpisah dari kotak masuk Anda. { $slot-1 } memerlukan bukti yang lebih kuat sebelum segera menghapus cadangan.
+account.backuperase.ineligiblewhybody = akses masuk yang hanya menggunakan email, atau kunci sandi yang ditambahkan setelah pencadangan dimulai, tidak membuktikan kontrol terpisah dari kotak surat Anda. { $slot-1 } memerlukan bukti yang lebih kuat sebelum segera menghapus cadangan.
 
 account.backuperase.ineligiblewhysummary = mengapa konfirmasi email saja tidak cukup
 
