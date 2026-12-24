@@ -42,7 +42,7 @@ site.brand.dontboxed = jangan: dalam kotak
 
 site.brand.dontmodifythelogosnorecoloring = jangan ubah logo — tanpa perubahan warna (kecuali aturan aksesibilitas di atas), peregangan, pemutaran, atau penambahan efek
 
-site.brand.dontrecolored = jangan: diubah warnanya
+site.brand.dontrecolored = jangan: diwarnai ulang
 
 site.brand.dontrotated = jangan: diputar
 
@@ -134,7 +134,7 @@ site.brand.qrcream = QR — krem
 
 site.brand.qrwhite = QR — putih
 
-site.brand.recolored = diubah warnanya
+site.brand.recolored = diwarnai ulang
 
 site.brand.rgb = RGB
 
@@ -168,7 +168,7 @@ site.brand.solstoneapplockup = susunan logo { $slot-1 }
 
 site.brand.solstoneapplockupwhite = susunan logo { $slot-1 }, putih
 
-site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda, sebuah ingatan sumber terbuka yang mengutamakan lokal dan dapat digunakan agen yang Anda pakai. jurnal Anda selalu pribadi, hanya milik Anda.
+site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda, sebuah ingatan sumber terbuka yang mengutamakan lokal dan dapat digunakan agen yang Anda pakai. jurnal Anda selalu pribadi, hanya milik Anda.
 
 site.brand.solstonelogo = logo { $slot-1 }
 
@@ -188,7 +188,7 @@ site.brand.surfacecream = krem permukaan
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = itulah seluruh prinsip kami, dan prinsip itu sama dengan produknya: halaman merek yang dapat Anda buka dengan alat pengembang tanpa menemukan apa pun. tanpa akun, tanpa pelacakan, tanpa cookie, tanpa analitik, tanpa pihak ketiga apa pun. kami lebih memilih mendapatkan kepercayaan daripada mengukurnya.
+site.brand.thatsthewholestanceandit = itulah keseluruhan sikap kami, dan sama seperti sikap produk kami: halaman merek yang dapat Anda buka dengan alat pengembang tanpa menemukan apa pun. tanpa akun, tanpa pelacakan, tanpa cookie, tanpa analitik, tanpa pihak ketiga apa pun. kami lebih memilih mendapatkannya daripada mengukurnya.
 
 site.brand.thebrandsystemthenumbersthecolors = sistem merek: angka, warna, instrumen surya, bidang pola, dan font
 
@@ -556,7 +556,7 @@ site.chrome.blog = blog
 
 site.chrome.download = unduh
 
-site.chrome.earlydaysonamaconwindows = { $slot-1 }masih tahap awal.{ $slot-2 } di Mac, di { $slot-3 }, dan di ponsel, { $slot-4 } diinstal seperti aplikasi lainnya. di { $slot-5 }, penyiapan memerlukan satu langkah di terminal. wajar jika masih ada beberapa kekurangan kecil, dan { $slot-6 }beri tahu kami{ $slot-7 } jika Anda menemukannya.
+site.chrome.earlydaysonamaconwindows = { $slot-1 }masih tahap awal.{ $slot-2 } di mac, di { $slot-3 }, dan di ponsel, { $slot-4 } diinstal seperti aplikasi lainnya. di { $slot-5 }, penyiapan memerlukan satu langkah di terminal. wajar jika masih ada beberapa kekurangan kecil, dan { $slot-6 }beri tahu kami{ $slot-7 } jika Anda menemukannya.
 
 site.chrome.english.notice = Kebijakan Privasi, serta ketentuan dan langkah kontrak di portal layanan, tersedia dalam bahasa Inggris. jika ada pertanyaan, tanyakan di support.solstone.app.
 
@@ -676,7 +676,7 @@ site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = dokumen browser yang ters
 
 site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** saat ini aplikasi ponsel tidak menggambar latar hari. aplikasi jam tangan { $slot-2 } menggambarnya di atas hitam: selama layar interaktif, aplikasi menggambar logo pada 0,20, kedua cahaya, bintang-bintang, sepuluh ujung sinar, dan aurora, dengan hujan meteor sebagai eksposur panjang. dalam mode ambien, aplikasi menampilkan waktu dan logo abu-abu kecil sebagai gantinya. implementasi Compose berupa { $slot-3 } dengan { $slot-4 } yang menggambar { $slot-5 } logo, { $slot-6 }, dan { $slot-7 } yang berdetak setiap menit. tampilan: { $slot-8 }, atau pilihan terang, gelap, dan sistem aplikasi sendiri, sudah ditentukan tanpa perubahan mendadak berdasarkan jam. posisi seperti di atas: tanpa panggilan { $slot-9 } atau { $slot-10 } untuk latar hari dalam status izin apa pun; zona waktu berasal dari { $slot-11 }.
 
-site.daygroundspec.aniossheetdoesnotpausethe = **lembar iOS tidak menjeda langit.** lembar dapat tampil setengah tinggi, dan layar yang dibuka berbagi langit yang sama, sehingga jam bersama terus berjalan sampai platform membuktikan bahwa lembar menutupinya sepenuhnya. ini adalah batasan yang diketahui, bukan jaminan bahwa pekerjaan tersembunyi berhenti.
+site.daygroundspec.aniossheetdoesnotpausethe = **lembar ios tidak menjeda langit.** lembar dapat tampil setengah tinggi, dan layar yang dibuka berbagi langit yang sama, sehingga jam bersama terus berjalan sampai platform membuktikan bahwa lembar menutupinya sepenuhnya. ini adalah batasan yang diketahui, bukan jaminan bahwa pekerjaan tersembunyi berhenti.
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **platform apa pun.** muat { $slot-1 } (viewBox { $slot-2 }, radius ujung sinar 13,5 terhadap { $slot-3 }). skalakan sebesar { $slot-4 }, translasikan pusatnya ke P(t), potong (clip) ke permukaan, opasitas α. latar berasal dari § 6, cahaya dari § 7, waktu dari §§ 4 dan 5. semua dalam §§ 3 hingga 7 adalah fungsi murni dari { $slot-5 }, yaitu { $slot-6 } di { $slot-7 }: tulis satu kali sebagai fungsi tersebut dan uji terhadap { $slot-8 }. **baca tampilan dari sistem; jangan pernah mengaturnya.** langit malam adalah jenis fungsi yang sama, { $slot-9 } pada frame tersebut, ditambah pecahan detik khusus untuk lintasan meteor (§ 10).
 
@@ -778,7 +778,7 @@ site.daygroundspec.halocolorgoldffcc33 = | **warna halo** | emas { $slot-1 } | |
 
 site.daygroundspec.haloradiusrrthesuns = | **radius halo** | **φ × R** (R = radius ujung sinar matahari) | satu tingkat naik pada tangga φ |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **saat tersembunyi, pekerjaan berhenti.** dokumen browser yang tersembunyi, atau langit yang digulir ke luar tampilan, tidak menjalankan timer, frame animasi, atau pekerjaan canvas apa pun, termasuk interval menit dari host. saat kembali, ia mengambil sampel waktu saat ini. perender native mengikuti visibilitas adegan dan perender itu sendiri (di Mac, oklusi dan pengecilan jendela, bukan fokus papan ketik; di ponsel dan { $slot-1 }, status latar belakang; status tidak aktif yang selalu menyala pada jam tangan dianggap terlihat, sedangkan status latar belakangnya tidak) serta sinyal pengurangan gerakan dan daya rendah dari sistem.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **saat tersembunyi, pekerjaan berhenti.** dokumen browser yang tersembunyi, atau langit yang digulir ke luar tampilan, tidak menjalankan timer, frame animasi, atau pekerjaan canvas apa pun, termasuk interval menit dari host. saat kembali, ia mengambil sampel waktu saat ini. perender native mengikuti visibilitas adegan dan perender itu sendiri (di mac, oklusi dan pengecilan jendela, bukan fokus papan ketik; di ponsel dan { $slot-1 }, status latar belakang; status tidak aktif yang selalu menyala pada jam tangan dianggap terlihat, sedangkan status latar belakangnya tidak) serta sinyal pengurangan gerakan dan daya rendah dari sistem.
 
 site.daygroundspec.insidethetruedarkwindownoglow = di dalam jendela gelap murni tidak ada cahaya yang digambar dan latar menggunakan latar gelap murni.
 
@@ -786,7 +786,7 @@ site.daygroundspec.insidethewindoww0 = **di dalam jendela:** { $slot-1 }.
 
 site.daygroundspec.inthelongexposureatrailappears = dalam eksposur panjang, jejak muncul di awal menit lintasannya dan setiap jejak menghilang saat 10 menit berakhir. lintasan tidak tertunda maupun diputar ulang saat dilanjutkan.
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **iOS, iPadOS, dan watchOS (SwiftUI).** sebuah { $slot-1 } yang menggerakkan { $slot-2 } atau { $slot-3 } yang dibuat dari geometri logo (sertakan data jalurnya langsung, bukan { $slot-4 } hasil rasterisasi). pemotongan (clip) dilakukan oleh kontainer. campur latar dalam OKLab di kode menggunakan rumus, bukan dengan { $slot-5 }, yang mencampur dalam sRGB. baca { $slot-6 }, tanpa { $slot-7 } untuk latar hari. posisi: tingkat 1 atau tidak ada sama sekali, tanpa permintaan atau pembacaan { $slot-8 } untuk latar hari dalam status otorisasi apa pun; zona waktu berasal dari { $slot-9 } (§ 5, tingkat 2). persamaan matahari terbit sekitar 40 baris Swift.
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios, ipados, dan watchos (SwiftUI).** sebuah { $slot-1 } yang menggerakkan { $slot-2 } atau { $slot-3 } yang dibuat dari geometri logo (sertakan data jalurnya langsung, bukan { $slot-4 } hasil rasterisasi). pemotongan (clip) dilakukan oleh kontainer. campur latar dalam OKLab di kode menggunakan rumus, bukan dengan { $slot-5 }, yang mencampur dalam sRGB. baca { $slot-6 }, tanpa { $slot-7 } untuk latar hari. posisi: tingkat 1 atau tidak ada sama sekali, tanpa permintaan atau pembacaan { $slot-8 } untuk latar hari dalam status otorisasi apa pun; zona waktu berasal dari { $slot-9 } (§ 5, tingkat 2). persamaan matahari terbit sekitar 40 baris Swift.
 
 site.daygroundspec.itdoesthisinwhicheverappearancethe = latar hari melakukan ini dalam tampilan mana pun yang dipilih pemilik. malam pemilik mode terang adalah kertas diterangi lampu dengan cahaya tetap di sudut. hari pemilik mode gelap adalah gelap hangat yang sedikit terangkat dengan logo melintasinya. hanya beberapa jam di sekitar tengah malam yang benar-benar gelap.
 
@@ -800,13 +800,13 @@ site.daygroundspec.levelsradii1751381 = | **tingkat** | radius 1,75 · 1,38 · 1
 
 site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **terang** | krem permukaan { $slot-1 } | **{ $slot-2 }**: krem dicampur 0,70 ke arah nada { $slot-3 }, lalu 0,30 ke arah { $slot-4 } (OKLab) · L 0,72 | **{ $slot-5 }**: nada { $slot-6 } dicampur 0,45 ke arah { $slot-7 } · L 0,61 | tinta 7,0:1 saat malam, **4,4985:1** saat gelap murni (§ 9) |
 
-site.daygroundspec.macthesameswiftrendererasthe = **Mac.** perender Swift yang sama seperti ponsel, di belakang layar penyiapan. visibilitas mengikuti oklusi dan pengecilan jendela, bukan fokus papan ketik.
+site.daygroundspec.macthesameswiftrendererasthe = **mac.** perender Swift yang sama seperti ponsel, di belakang layar penyiapan. visibilitas mengikuti oklusi dan pengecilan jendela, bukan fokus papan ketik.
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } logo
 
 site.daygroundspec.motionfollows10aoneverysurfaceno = **gerakan mengikuti § 10a di setiap permukaan:** tidak ada lintasan yang bergerak di browser, saat kurangi gerakan atau daya rendah aktif, atau pada jam tangan saat pergelangan diturunkan. gerakan penuh hanya menganimasikan saat lintasan sedang jatuh, maksimal 60 fps. aurora berubah paling sering satu kali per menit dan mempertahankan satu bentuk saat kurangi gerakan dan daya rendah aktif, kecuali pada jam tangan saat pergelangan diturunkan, ketika aurora berubah satu kali per menit.
 
-site.daygroundspec.motiontheminutetickwithoneexception = | **gerakan** | detak menit, dengan satu pengecualian: lintasan hujan meteor yang dianimasikan hanya di aplikasi { $slot-1 } pada perangkat Apple dengan gerakan penuh (§ 10) | |
+site.daygroundspec.motiontheminutetickwithoneexception = | **gerakan** | detak menit, dengan satu pengecualian: lintasan hujan meteor yang dianimasikan hanya di aplikasi { $slot-1 } pada perangkat apple dengan gerakan penuh (§ 10) | |
 
 site.daygroundspec.n0630and1930onlyif = **06.30 dan 19.30**, hanya jika pengenal zona tidak ada di tabel (alias lama tanpa baris).
 
@@ -884,7 +884,7 @@ site.daygroundspec.sizesider2risthe = **ukuran.** { $slot-1 }, { $slot-2 }. R ad
 
 site.daygroundspec.solarmidnightisthemidpointofdusk = **tengah malam matahari** adalah titik tengah antara senja dan fajar berikutnya, yang juga merupakan titik tengah antara matahari terbenam dan matahari terbit berikutnya. **gelap murni** adalah jendela yang berpusat padanya, yang panjangnya { $slot-1 } dengan { $slot-2 }, dan tidak pernah di bawah 0 ({ $slot-3 }, { $slot-4 }). cahaya selalu menyisakan sedikitnya satu jam untuk memudar keluar dan satu jam untuk memudar masuk: malam yang lebih pendek dari lima jam mendapat gelap murni yang lebih singkat, dan malam putih dua jam atau kurang tidak mendapatkannya sama sekali. saat itu cahaya hanya menyentuh nol di titik tengah.
 
-site.daygroundspec.solstonesappsonappledevicesat = | **aplikasi { $slot-1 } di perangkat Apple, gerakan penuh** (Mac, { $slot-2 }, { $slot-3 }, jam tangan saat pergelangan diangkat) | setiap lintasan dianimasikan pada **maksimal 60 fps**, tidur di antara lintasan: tidak ada jam frame yang berjalan saat tidak ada lintasan yang jatuh | berubah satu kali setiap menit |
+site.daygroundspec.solstonesappsonappledevicesat = | **aplikasi { $slot-1 } di perangkat apple, gerakan penuh** (mac, { $slot-2 }, { $slot-3 }, jam tangan saat pergelangan diangkat) | setiap lintasan dianimasikan pada **maksimal 60 fps**, tidur di antara lintasan: tidak ada jam frame yang berjalan saat tidak ada lintasan yang jatuh | berubah satu kali setiap menit |
 
 site.daygroundspec.sunriseandsunsetcomefromalatitude = matahari terbit dan terbenam berasal dari lintang, bujur, dan tanggal hari ini, dihitung di perangkat menggunakan persamaan matahari terbit standar (NOAA, *almanac for computers*, zenit 90,833°). { $slot-1 } di { $slot-2 } adalah implementasi acuan yang mengembalikan menit lokal. latar hari tidak mengirim apa pun ke mana pun: tanpa panggilan server, tanpa log, tanpa lokasi kasar.
 
@@ -906,7 +906,7 @@ site.daygroundspec.theappiconalockupinthe = **ikon aplikasi, susunan logo di nav
 
 site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } selalu menggambar latar hari: baris gelap dengan logo pada 0,20 saat pergelangan tangan diangkat, dan logo baris gelap pada 0,50 di atas hitam saat diturunkan. teksnya hanya diletakkan di atas lapisan dasar.
 
-site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** latar hari selalu menjadi latar belakang jam tangan. saat pergelangan tangan diangkat, digunakan baris gelap dengan logo pada 0,20 (§ 9a). saat pergelangan tangan diturunkan, digunakan logo baris gelap pada 0,50 di atas hitam, tanpa konten di atasnya. host tetap terpasang selama masa aktif layar, jadi menurunkan pergelangan hanya mengubah cara menggambarnya. malam juga menjangkau jam tangan: saat diangkat tampil seperti di ponsel (§ 10a), dan saat diturunkan ditambahkan aurora, berubah satu kali setiap menit, di samping eksposur panjang. watchOS tidak memiliki Core Image, sehingga blur aurora di jam tangan menggunakan sembilan gambar aditif dengan offset. teks jam tangan hanya diletakkan di atas lapisan dasar: kaca sistem pada kontrol, material standar di belakang panel detail.
+site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** latar hari selalu menjadi latar belakang jam tangan. saat pergelangan tangan diangkat, digunakan baris gelap dengan logo pada 0,20 (§ 9a). saat pergelangan tangan diturunkan, digunakan logo baris gelap pada 0,50 di atas hitam, tanpa konten di atasnya. host tetap terpasang selama masa aktif layar, jadi menurunkan pergelangan hanya mengubah cara menggambarnya. malam juga menjangkau jam tangan: saat diangkat tampil seperti di ponsel (§ 10a), dan saat diturunkan ditambahkan aurora, berubah satu kali setiap menit, di samping eksposur panjang. watchos tidak memiliki Core Image, sehingga blur aurora di jam tangan menggunakan sembilan gambar aditif dengan offset. teks jam tangan hanya diletakkan di atas lapisan dasar: kaca sistem pada kontrol, material standar di belakang panel detail.
 
 site.daygroundspec.theapplewatchwristdownthelong = | **jam tangan { $slot-1 }, pergelangan diturunkan** | eksposur panjang, di atas hitam | berubah satu kali setiap menit, sesuai laju penggambaran ulang layar selalu aktif (§ 11) |
 
@@ -1014,7 +1014,7 @@ site.daygroundspec.warmthtowardthehorizonnonethelogo = | **kehangatan menuju cak
 
 site.daygroundspec.webalayercoveringtheviewportfixed = **web.** lapisan yang menutupi viewport, terpaku padanya sehingga menggulir tidak menggerakkannya, dengan logo di dalam kotak pada posisi P(t) − R dan berukuran Ø; { $slot-1 } lapisan menjadi area potong. latar memenuhi viewport di belakang cahaya, dan setiap cahaya adalah kotak berposisi absolut dengan { $slot-2 } pada titik henti § 7. tanpa { $slot-3 }: interval 60 detik dan listener { $slot-4 }. tampilan mengikuti { $slot-5 }, dibaca langsung, dan warna gelap halaman mengikuti kueri yang sama, tidak pernah mengikuti jam. malam menambahkan dua lapisan { $slot-6 } di antara halo dan logo: langit diam yang digambar ulang setiap menit, dan lapisan untuk lintasan meteor bergerak yang tetap kosong di browser (§ 10a). saat langit tersembunyi atau di luar tampilan ({ $slot-7 }, { $slot-8 }), keduanya berhenti, termasuk interval menitnya. satu halaman adalah satu permukaan: satu logo per viewport.
 
-site.daygroundspec.whatitcostsandwhatisnt = **biayanya, dan yang tidak diukur.** malam menambah sedikit pekerjaan rendering yang terbatas, bukan nol. hasil pengukuran: 60 menit terlihat di { $slot-1 } headless dengan GPU nonaktif naik dari sekitar 0,02 dtk menjadi 0,24 hingga 0,27 dtk waktu tugas thread utama, dan kondisi tersembunyi selama 180 dtk menjalankan nol interval, frame animasi, atau pembersihan canvas. satu latar belakang Mac penuh baru pada tengah malam matahari memakan waktu CPU median sekitar 20 md pada skala 1 dan 36 md pada Retina, offscreen di komputer pengembangan. **penggunaan baterai, wake-up OS, aktivitas GPU, dampak energi aplikasi, dan daya layar selalu aktif jam tangan tidak diukur.** jadi malam tidak memiliki angka energi, dan tidak ada bagian di sini yang menyatakan biayanya nol.
+site.daygroundspec.whatitcostsandwhatisnt = **biayanya, dan yang tidak diukur.** malam menambah sedikit pekerjaan rendering yang terbatas, bukan nol. hasil pengukuran: 60 menit terlihat di { $slot-1 } headless dengan GPU nonaktif naik dari sekitar 0,02 dtk menjadi 0,24 hingga 0,27 dtk waktu tugas thread utama, dan kondisi tersembunyi selama 180 dtk menjalankan nol interval, frame animasi, atau pembersihan canvas. satu latar belakang mac penuh baru pada tengah malam matahari memakan waktu CPU median sekitar 20 md pada skala 1 dan 36 md pada Retina, offscreen di komputer pengembangan. **penggunaan baterai, wake-up OS, aktivitas GPU, dampak energi aplikasi, dan daya layar selalu aktif jam tangan tidak diukur.** jadi malam tidak memiliki angka energi, dan tidak ada bagian di sini yang menyatakan biayanya nol.
 
 site.daygroundspec.whenstarvisibilityissnight1 = **kapan.** visibilitas bintang adalah { $slot-1 } (§ 4, § 4a), sehingga langit muncul saat cahaya di sudut memudar. progres malam { $slot-2 } berjalan dari 0 saat senja hingga 1 saat fajar berikutnya (½ adalah tengah malam matahari): { $slot-3 }, berputar melewati tengah malam. pada siang hari tidak ada bagian malam yang dihitung atau digambar.
 
@@ -1078,7 +1078,7 @@ site.downloadandroid.microphonerecordaudio = mikrofon{ $slot-1 }RECORD_AUDIO{ $s
 
 site.downloadandroid.notificationspostnotifications = notifikasi{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = di Mac, { $slot-1 }. keduanya mencetak { $slot-2 } dan keluar dengan kode nol, atau menyatakan secara jelas bahwa nilainya tidak cocok dan keluar dengan kode non-nol. di { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } di { $slot-8 } mencetak hash sebagai hex huruf besar dan membiarkan Anda membandingkannya sendiri dengan nilai di bawah.
+site.downloadandroid.onamacshasuma256c = di mac, { $slot-1 }. keduanya mencetak { $slot-2 } dan keluar dengan kode nol, atau menyatakan secara jelas bahwa nilainya tidak cocok dan keluar dengan kode non-nol. di { $slot-3 }, { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } di { $slot-8 } mencetak hash sebagai hex huruf besar dan membiarkan Anda membandingkannya sendiri dengan nilai di bawah.
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = pekerjaan sedang berlangsung{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -1110,7 +1110,7 @@ site.featuresdevices.androidkeystore = keystore { $slot-1 }
 
 site.featuresdevices.apairinglinkonepressonthe = tautan pemasangan, satu klik di komputer yang sama, atau baris perintah.
 
-site.featuresdevices.apairinglinkoronepressfor = tautan pemasangan, atau satu klik untuk jurnal di Mac yang sama.
+site.featuresdevices.apairinglinkoronepressfor = tautan pemasangan, atau satu klik untuk jurnal di mac yang sama.
 
 site.featuresdevices.apairinglinkoronepresson = tautan pemasangan, atau satu klik di PC yang sama.
 
@@ -1160,7 +1160,7 @@ site.featuresdevices.everyappshowsyourjournalsmark = setiap aplikasi menampilkan
 
 site.featuresdevices.everydisplay = setiap layar
 
-site.featuresdevices.everydisplaythroughthemacsown = setiap layar, melalui alat layar bawaan Mac.
+site.featuresdevices.everydisplaythroughthemacsown = setiap layar, melalui alat layar bawaan mac.
 
 site.featuresdevices.everytopicatonce = semua topik sekaligus
 
@@ -1194,7 +1194,7 @@ site.featuresdevices.inafolderonlyyouraccountcan = di dalam folder yang hanya da
 
 site.featuresdevices.inthekeychainonthisdeviceonly = di Rantai Kunci, hanya di perangkat ini.
 
-site.featuresdevices.inthemacsdataprotectionkeychain = di Rantai Kunci perlindungan data Mac.
+site.featuresdevices.inthemacsdataprotectionkeychain = di Rantai Kunci perlindungan data mac.
 
 site.featuresdevices.iphone = { $slot-1 }
 
@@ -1206,7 +1206,7 @@ site.featuresdevices.keychainthisdeviceonly = Rantai Kunci, hanya perangkat ini
 
 site.featuresdevices.leftoutfromthefirstframe = dikecualikan sejak gambar pertama
 
-site.featuresdevices.linkorsamemac = tautan, atau Mac yang sama
+site.featuresdevices.linkorsamemac = tautan, atau mac yang sama
 
 site.featuresdevices.linkorsamepc = tautan, atau PC yang sama
 
@@ -1278,7 +1278,7 @@ site.featuresdevices.signeddebrpmortarball = deb, rpm, atau tarball bertanda tan
 
 site.featuresdevices.signedintheapp = bertanda tangan, di aplikasi
 
-site.featuresdevices.signedpackagesdebrpmoratarball = paket bertanda tangan (deb, rpm, atau tarball), diperiksa terhadap daftar bertanda tangan. instalasi install.sh memeriksa setiap hari, dan versi baru berjalan saat jurnal Anda dimulai lagi; dari repositori paket, pembaruan tiba melalui pembaru sistem Anda.
+site.featuresdevices.signedpackagesdebrpmoratarball = paket bertanda tangan (deb, rpm, atau tarball), dicocokkan dengan daftar bertanda tangan. instalasi install.sh memeriksa setiap hari, dan versi baru berjalan saat jurnal Anda dimulai lagi; dari repositori paket, pembaruan tiba melalui pembaru sistem Anda.
 
 site.featuresdevices.signedupdatestheappchecksforitself = pembaruan bertanda tangan yang diperiksa sendiri oleh aplikasi.
 
@@ -1334,7 +1334,7 @@ site.featuresdevices.withyourconsenteachsessionandnever = dengan persetujuan And
 
 site.featuresdevices.wrappedbytheandroidkeystore = dibungkus oleh keystore { $slot-1 }.
 
-site.featuresdevices.yourmacsownsoundandevery = suara Mac Anda sendiri dan setiap mikrofon yang Anda pilih.
+site.featuresdevices.yourmacsownsoundandevery = suara mac Anda sendiri dan setiap mikrofon yang Anda pilih.
 
 site.featuresdevices.yourmaindisplaythroughwindowsownscreen = layar utama Anda, melalui alat layar bawaan { $slot-1 }.
 
@@ -1452,7 +1452,7 @@ site.home.r2check = setiap sumber memiliki { $slot-1 }sakelarnya sendiri{ $slot-
 
 site.home.r2true = Anda yang memilih apa yang masuk.
 
-site.home.r3check = di Mac dan { $slot-1 }, { $slot-2 }aplikasi yang Anda kecualikan{ $slot-3 } tidak pernah muncul di gambar layar Anda, dan aplikasi pengelola kata sandi populer sudah dikecualikan sejak awal. Anda juga dapat { $slot-4 }mengecualikan situs web{ $slot-5 }.
+site.home.r3check = di mac dan { $slot-1 }, { $slot-2 }aplikasi yang Anda kecualikan{ $slot-3 } tidak pernah muncul di gambar layar Anda, dan aplikasi pengelola kata sandi populer sudah dikecualikan sejak awal. Anda juga dapat { $slot-4 }mengecualikan situs web{ $slot-5 }.
 
 site.home.r3true = Anda yang memilih aplikasi dan situs mana yang dikecualikan.
 
@@ -1486,7 +1486,7 @@ site.home.step1head = instal
 
 site.home.step1linux = satu perintah di terminal Anda
 
-site.home.step1mac = seret dua aplikasi ke Applications
+site.home.step1mac = seret dua aplikasi ke folder Aplikasi
 
 site.home.step1win = jalankan penginstal, tanpa perlu akses administrator
 
@@ -1628,7 +1628,7 @@ site.integrate.listtranscriptsegmentswiththeirtimessources = cantumkan segmen tr
 
 site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } dengan { $slot-2 } diatur ke { $slot-3 } menghitung baris lisan untuk satu { $slot-4 }, atau rentang { $slot-5 } sampai { $slot-6 } selama maksimal 366 hari, secara opsional dalam satu { $slot-7 }. ini memerlukan transkrip. { $slot-8 } menghitung baris Anda, { $slot-9 } menghitung baris yang tidak dapat diberi nama, dan { $slot-10 } menghitung semuanya. dengan entitas juga, { $slot-11 } mencantumkan hingga 200 orang yang diidentifikasi jurnal Anda pada faset yang boleh dibaca koneksi ini, baris terbanyak terlebih dahulu, masing-masing dengan hitungannya; tanpa entitas, daftarnya kosong dan baris mereka dihitung sebagai tidak teratribusi. nama yang disebutkan dalam baris, atau label impor, tidak pernah menentukan siapa yang berbicara. { $slot-12 } menghitung segmen lisan yang tidak dapat dibaca jurnal Anda. daftar berhenti pada 200 orang atau 96 KiB, dengan { $slot-13 } disetel, sementara { $slot-14 } dan { $slot-15 } tetap menghitung semuanya. ini tidak dapat digabungkan dengan { $slot-16 }, filter lain, { $slot-17 }, atau { $slot-18 }, serta percakapan tertulis atau yang belum jelas tidak ikut dihitung.
 
-site.integrate.localmcpcli = di { $slot1 } dan { $slot2 } (atau di terminal admin aplikasi jurnal di Mac), jalankan { $slot3 } (atau { $slot4 }) untuk memeriksa apakah rute lokal dan waktu pemasangan sudah siap serta mencetak perintah penyiapan lokal.
+site.integrate.localmcpcli = di { $slot1 } dan { $slot2 } (atau di terminal admin aplikasi jurnal di mac), jalankan { $slot3 } (atau { $slot4 }) untuk memeriksa apakah rute lokal dan waktu pemasangan sudah siap serta mencetak perintah penyiapan lokal.
 
 site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } atau { $slot-2 }, port berapa pun), atau callback persis dari agen yang di-host yang dikenali jurnal. { $slot-3 }daftarnya{ $slot-4 }
 
@@ -1764,11 +1764,11 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = jurnal Anda menyimpan t
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [Runtime agen]({ $slot-1 } cara kerja templat agen jurnal
 
-site.llmstxt.agentsconnecttoajournalfromthe = agen terhubung ke jurnal dari komputer yang sama melalui MCP (streamable HTTP) di { $slot-1 } pada Mac, { $slot-2 }, dan { $slot-3 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot-4 }, { $slot-5 } membukanya di komputer jurnal. di Mac atau di { $slot-6 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, di komputer ini, buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot-7 }, caranya adalah { $slot-8 }, lalu lakukan autentikasi dari { $slot-9 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri di sana; agen tidak dapat menambahkan, mengubah, atau menghapus hal lain. di { $slot-10 }, journal setup menambahkan skill { $slot-11 } hanya jika { $slot-12 }, { $slot-13 }, atau { $slot-14 } sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-15 } untuk menambahkannya di sana juga. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau VPN pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot-16 }, alamat yang dioperasikan { $slot-17 } ({ $slot-18 } atau tunnel milik pemilik sendiri.
+site.llmstxt.agentsconnecttoajournalfromthe = agen terhubung ke jurnal dari komputer yang sama melalui MCP (streamable HTTP) di { $slot-1 } pada mac, { $slot-2 }, dan { $slot-3 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot-4 }, { $slot-5 } membukanya di komputer jurnal. di mac atau di { $slot-6 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, di komputer ini, buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot-7 }, caranya adalah { $slot-8 }, lalu lakukan autentikasi dari { $slot-9 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri di sana; agen tidak dapat menambahkan, mengubah, atau menghapus hal lain. di { $slot-10 }, journal setup menambahkan skill { $slot-11 } hanya jika { $slot-12 }, { $slot-13 }, atau { $slot-14 } sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-15 } untuk menambahkannya di sana juga. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau VPN pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot-16 }, alamat yang dioperasikan { $slot-17 } ({ $slot-18 } atau tunnel milik pemilik sendiri.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = agen terhubung ke jurnal dari komputer yang sama melalui { $slot1 } (streamable { $slot2 }) di { $slot3 } pada Mac, { $slot4 }, dan { $slot5 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot6 } dan { $slot7 }, { $slot8 } membukanya di komputer jurnal, dan { $slot9 } (atau { $slot10 }) memeriksa kesiapan { $slot27 } lokal dan waktu pemasangan. di Mac atau di { $slot11 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, pilih agen, salin atau buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot12 }, caranya adalah { $slot13 }, lalu lakukan autentikasi dari { $slot14 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu persetujuan pemilik; agen tidak dapat mengubah atau menghapus hal lain. di Mac, { $slot15 }, dan { $slot16 }, penyiapan menginstal skill { $slot17 } di { $slot18 }, { $slot19 }, { $slot20 }, dan { $slot21 } di mana pun folder agen tersedia, dan saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi (tetap tidak ada jika dicopot atau dihapus) sehingga agen lokal tahu cara terhubung melalui { $slot22 }. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau { $slot23 } pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot24 }, alamat yang dioperasikan { $slot25 } ({ $slot26 }) atau tunnel milik pemilik sendiri.
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = agen terhubung ke jurnal dari komputer yang sama melalui { $slot1 } (streamable { $slot2 }) di { $slot3 } pada mac, { $slot4 }, dan { $slot5 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot6 } dan { $slot7 }, { $slot8 } membukanya di komputer jurnal, dan { $slot9 } (atau { $slot10 }) memeriksa kesiapan { $slot27 } lokal dan waktu pemasangan. di mac atau di { $slot11 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, pilih agen, salin atau buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot12 }, caranya adalah { $slot13 }, lalu lakukan autentikasi dari { $slot14 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu persetujuan pemilik; agen tidak dapat mengubah atau menghapus hal lain. di mac, { $slot15 }, dan { $slot16 }, penyiapan menginstal skill { $slot17 } di { $slot18 }, { $slot19 }, { $slot20 }, dan { $slot21 } di mana pun folder agen tersedia, dan saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi (tetap tidak ada jika dicopot atau dihapus) sehingga agen lokal tahu cara terhubung melalui { $slot22 }. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau { $slot23 } pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot24 }, alamat yang dioperasikan { $slot25 } ({ $slot26 }) atau tunnel milik pemilik sendiri.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = agen terhubung ke jurnal dari komputer yang sama melalui { $slot1 } (streamable { $slot2 }) di { $slot3 } pada Mac, { $slot4 }, dan { $slot5 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot6 } dan { $slot7 }, { $slot8 } membukanya di komputer jurnal, dan { $slot9 } (atau { $slot10 }) memeriksa kesiapan { $slot27 } lokal dan waktu pemasangan. di Mac atau di { $slot11 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, pilih agen, salin atau buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot12 }, caranya adalah { $slot13 }, lalu lakukan autentikasi dari { $slot14 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu persetujuan pemilik; agen tidak dapat mengubah atau menghapus hal lain. di Mac, { $slot15 }, dan { $slot16 }, penyiapan menginstal skill { $slot17 } di { $slot18 }, { $slot19 }, { $slot20 }, dan { $slot21 } di mana pun folder agen tersedia, dan saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi (tetap tidak ada jika dicopot atau dihapus) sehingga agen lokal tahu cara terhubung melalui { $slot22 }. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau { $slot23 } pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot24 }, alamat yang dioperasikan { $slot25 } ({ $slot26 }), atau domain milik pemilik sendiri. dengan { $slot24 }, { $slot28 } terhubung melalui entri { $slot17 } terverifikasi di direktori konektor { $slot28 } ({ $slot29 }) atau sebagai konektor kustom menggunakan alamat { $slot30 }, dan { $slot31 } terhubung melalui plugin { $slot17 } di { $slot32 }; dengan domain milik pemilik sendiri, { $slot28 } menggunakan konektor kustom dan { $slot31 } menggunakan server { $slot1 } kustom. { $slot33 } terhubung melalui { $slot1 } dengan alamat lokal, { $slot24 }, atau domain sendiri di desktop, atau { $slot24 } di { $slot34 }.
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = agen terhubung ke jurnal dari komputer yang sama melalui { $slot1 } (streamable { $slot2 }) di { $slot3 } pada mac, { $slot4 }, dan { $slot5 }. pemilik memasangkan masing-masing di aplikasi agen jurnal. di { $slot6 } dan { $slot7 }, { $slot8 } membukanya di komputer jurnal, dan { $slot9 } (atau { $slot10 }) memeriksa kesiapan { $slot27 } lokal dan waktu pemasangan. di mac atau di { $slot11 }, pemilik memilih buka jurnal Anda di aplikasi jurnal, lalu membuka agen. di sana: hubungkan agen, pilih agen, salin atau buat kode pemasangan, lalu tambahkan jurnal ke agen. untuk { $slot12 }, caranya adalah { $slot13 }, lalu lakukan autentikasi dari { $slot14 }. melalui koneksi ini, agen dapat mencari dan membaca jurnal serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu persetujuan pemilik; agen tidak dapat mengubah atau menghapus hal lain. di mac, { $slot15 }, dan { $slot16 }, penyiapan menginstal skill { $slot17 } di { $slot18 }, { $slot19 }, { $slot20 }, dan { $slot21 } di mana pun folder agen tersedia, dan saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi (tetap tidak ada jika dicopot atau dihapus) sehingga agen lokal tahu cara terhubung melalui { $slot22 }. agen di tempat lain terhubung ke jurnal melalui Wi-Fi atau { $slot23 } pemilik setelah pemilik mengaktifkannya, atau dari mana saja melalui { $slot24 }, alamat yang dioperasikan { $slot25 } ({ $slot26 }), atau domain milik pemilik sendiri. dengan { $slot24 }, { $slot28 } terhubung melalui entri { $slot17 } terverifikasi di direktori konektor { $slot28 } ({ $slot29 }) atau sebagai konektor kustom menggunakan alamat { $slot30 }, dan { $slot31 } terhubung melalui plugin { $slot17 } di { $slot32 }; dengan domain milik pemilik sendiri, { $slot28 } menggunakan konektor kustom dan { $slot31 } menggunakan server { $slot1 } kustom. { $slot33 } terhubung melalui { $slot1 } dengan alamat lokal, { $slot24 }, atau domain sendiri di desktop, atau { $slot24 } di { $slot34 }.
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [Penyedia AI]({ $slot-1 } penyiapan penyedia
 
@@ -1782,7 +1782,7 @@ site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Sistem merek]({ $slot-1 }
 
 site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [Latar hari]({ $slot-1 } latar belakang yang mengikuti waktu milik { $slot-2 }. spesifikasi lengkap, mesin acuan, dan angka pengujian, untuk agen yang membuat sesuatu bagi pemilik dari jurnalnya. teks biasa di { $slot-3 }
 
-site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Unduhan]({ $slot-1 } setiap unduhan { $slot-2 }, lengkap dengan versi, ukuran, dan cara memeriksanya, ditambah tautan { $slot-3 } dan { $slot-4 }. terminal, untuk sesi tmux, adalah pengaturan di aplikasi { $slot-5 } pada Mac dan { $slot-6 }, bukan unduhan terpisah.
+site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Unduhan]({ $slot-1 } setiap unduhan { $slot-2 }, lengkap dengan versi, ukuran, dan cara memeriksanya, ditambah tautan { $slot-3 } dan { $slot-4 }. terminal, untuk sesi tmux, adalah pengaturan di aplikasi { $slot-5 } pada mac dan { $slot-6 }, bukan unduhan terpisah.
 
 site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [Fitur]({ $slot-1 } hal yang dilakukan { $slot-2 }, disertai layar dari jurnal demo publik, dan setiap kemampuan beserta tempat berjalannya saat ini
 
@@ -1798,13 +1798,13 @@ site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [Struktur jurnal]({ 
 
 site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [Bus pesan]({ $slot-1 } Arsitektur komunikasi antarlayanan
 
-site.llmstxt.oniphoneandipadiosoripados = di { $slot-1 } dan { $slot-2 } (iOS atau iPadOS 26 atau lebih baru), aplikasi { $slot-3 } gratis di { $slot-4 }, tercantum sebagai { $slot-5 }: { $slot-6 } di { $slot-7 } (8.0 atau lebih baru), gratis di { $slot-8 }: { $slot-9 } untuk ponsel tanpa { $slot-10 }, aplikasi yang sama yang ditandatangani oleh { $slot-11 } diunduh dari { $slot-12 } dan salinan itu tidak memperbarui dirinya sendiri. aplikasi ponsel berpasangan dengan jurnal di komputer Mac, { $slot-13 }, atau { $slot-14 }; jurnal tidak berjalan di ponsel.
+site.llmstxt.oniphoneandipadiosoripados = di { $slot-1 } dan { $slot-2 } (ios atau ipados 26 atau lebih baru), aplikasi { $slot-3 } gratis di { $slot-4 }, tercantum sebagai { $slot-5 }: { $slot-6 } di { $slot-7 } (8.0 atau lebih baru), gratis di { $slot-8 }: { $slot-9 } untuk ponsel tanpa { $slot-10 }, aplikasi yang sama yang ditandatangani oleh { $slot-11 } diunduh dari { $slot-12 } dan salinan itu tidak memperbarui dirinya sendiri. aplikasi ponsel berpasangan dengan jurnal di komputer mac, { $slot-13 }, atau { $slot-14 }; jurnal tidak berjalan di ponsel.
 
 site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Ringkasan proyek, arsitektur, mulai cepat, dan referensi CLI
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Peta jalan]({ $slot-1 } Hal yang direncanakan berikutnya
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }. jurnal berjalan di { $slot-4 } x86_64 (Intel atau AMD) atau arm64, dan di aplikasi jurnal pada Mac arm64 (Apple silicon) yang menjalankan { $slot-5 } 15 atau lebih baru. di { $slot-6 }, jurnal adalah instalasi terpisah per akun pengguna. pada PC x86_64 (Intel atau AMD) yang menjalankan { $slot-7 } 10 (22H2) atau 11, unduh { $slot-8 } pada PC arm64 yang menjalankan { $slot-9 } 11, unduh { $slot-10 } jalankan, lalu buka jurnal dari menu Start untuk menyiapkan jurnal Anda. di { $slot-11 }, jurnal hadir sebagai satu pohon direktori mandiri. gunakan { $slot-12 } untuk mengelolanya. penginstal memverifikasi rilis dengan { $slot-13 } dan mengunduh salinan yang disematkan jika belum ada. jurnal Anda memerlukan runtime { $slot-14 } ({ $slot-15 }, { $slot-16 }, atau { $slot-17 }). instal dengan { $slot-18 }; agen pemrograman, atau proses apa pun tanpa terminal, menggunakan { $slot-19 }. penginstal menjalankan journal setup; ikuti halaman penyiapan yang dicetaknya alih-alih menjalankan penyiapan lagi. di Mac, aplikasi jurnal adalah satu-satunya runtime jurnal yang didukung; instal dengan { $slot-20 }, atau gunakan { $slot-21 } untuk kedua aplikasi Mac. penginstal memverifikasi setiap rilis sebelum menginstal. kedua aplikasi Mac memperbarui dirinya sendiri.
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }. jurnal berjalan di { $slot-4 } x86_64 (Intel atau AMD) atau arm64, dan di aplikasi jurnal pada mac arm64 (Apple silicon) yang menjalankan { $slot-5 } 15 atau lebih baru. di { $slot-6 }, jurnal adalah instalasi terpisah per akun pengguna. pada PC x86_64 (Intel atau AMD) yang menjalankan { $slot-7 } 10 (22H2) atau 11, unduh { $slot-8 } pada PC arm64 yang menjalankan { $slot-9 } 11, unduh { $slot-10 } jalankan, lalu buka jurnal dari menu Start untuk menyiapkan jurnal Anda. di { $slot-11 }, jurnal hadir sebagai satu pohon direktori mandiri. gunakan { $slot-12 } untuk mengelolanya. penginstal memverifikasi rilis dengan { $slot-13 } dan mengunduh salinan yang disematkan jika belum ada. jurnal Anda memerlukan runtime { $slot-14 } ({ $slot-15 }, { $slot-16 }, atau { $slot-17 }). instal dengan { $slot-18 }; agen pemrograman, atau proses apa pun tanpa terminal, menggunakan { $slot-19 }. penginstal menjalankan journal setup; ikuti halaman penyiapan yang dicetaknya alih-alih menjalankan penyiapan lagi. di mac, aplikasi jurnal adalah satu-satunya runtime jurnal yang didukung; instal dengan { $slot-20 }, atau gunakan { $slot-21 } untuk kedua aplikasi mac. penginstal memverifikasi setiap rilis sebelum menginstal. kedua aplikasi mac memperbarui dirinya sendiri.
 
 site.llmstxt.techhttpssolstoneapptechhowsolstone = [Teknologi]({ $slot-1 } cara kerja { $slot-2 }: bukti penitipan interaktif, instrumen persepsi lokal, dan jejak lengkap satu momen dari jurnal demo publik William Shakespeare
 
@@ -1842,7 +1842,7 @@ site.pagedownloadwindows.opentheinstallerthenfollowthesteps = buka penginstal, l
 
 site.pagedownloadwindows.signedbysolpbcwhileoursigning = ditandatangani oleh { $slot-1 }. selama reputasi tanda tangan kami sedang dibangun, { $slot-2 } mungkin memperingatkan bahwa aplikasi tidak dapat diverifikasi karena jarang diunduh. penerbit yang ditampilkannya adalah { $slot-3 }.
 
-site.pagedownloadwindows.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengan aplikasi di PC Anda, dan semuanya masuk ke jurnal Anda. jurnal Anda dapat berada di PC ini atau komputer lain milik Anda. belum punya jurnal? { $slot-2 }siapkan satu{ $slot-3 }.
+site.pagedownloadwindows.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di PC Anda, dan semuanya masuk ke jurnal Anda. jurnal Anda dapat berada di PC ini atau komputer lain milik Anda. belum punya jurnal? { $slot-2 }siapkan satu{ $slot-3 }.
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) atau 11 · x64
 
@@ -2264,7 +2264,7 @@ site.pageindex.connectyouragent = hubungkan agen Anda →
 
 site.pageindex.encryptedbackup48yr = cadangan terenkripsi { $slot-1 }US$48/tahun{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = gratis. jurnal Anda berjalan secara native di Mac, PC { $slot-1 }, atau sistem { $slot-2 } Anda, dan perangkat Anda berpasangan dengannya.
+site.pageindex.freeandopensourceyourjournallives = gratis. jurnal Anda berjalan secara native di mac, PC { $slot-1 }, atau sistem { $slot-2 } Anda, dan perangkat Anda berpasangan dengannya.
 
 site.pageindex.fromanywhere = dari mana saja
 
@@ -2316,7 +2316,7 @@ site.pageindex.whatyouget = yang Anda dapatkan
 
 site.pageindex.whatyouragentsget = yang didapatkan agen Anda
 
-site.pageindex.youdonthavetotakeour = Anda tidak perlu percaya begitu saja pada kata-kata kami. baca kodenya dan bangun sendiri. trust.{ $slot-1 } memandu Anda menelusuri catatan bertanda tangan yang kami publikasikan, termasuk rilis jurnal di Mac, { $slot-2 }, dan { $slot-3 }, beserta tautan kembali ke sumber aslinya.
+site.pageindex.youdonthavetotakeour = Anda tidak perlu percaya begitu saja pada kata-kata kami. baca kodenya dan bangun sendiri. trust.{ $slot-1 } memandu Anda menelusuri catatan bertanda tangan yang kami publikasikan, termasuk rilis jurnal di mac, { $slot-2 }, dan { $slot-3 }, beserta tautan kembali ke sumber aslinya.
 
 site.pageindex.yourjournalkeepstheoriginalsinopen = jurnal Anda berada dalam format terbuka, di folder pada disk Anda sendiri. Anda dapat mencadangkan, mewariskan, dan membawanya ke mana pun.
 
@@ -2350,7 +2350,7 @@ site.releasestreams.iphoneapp = aplikasi { $slot-1 }
 
 site.releasestreams.linuxapp = aplikasi { $slot-1 }
 
-site.releasestreams.macapp = aplikasi Mac
+site.releasestreams.macapp = aplikasi mac
 
 site.releasestreams.releasenotesfor = catatan rilis untuk:
 
@@ -2364,34 +2364,34 @@ site.tech.description = cara kerja { $slot-1 }: bukti penitipan interaktif, inst
 
 site.tech.title = cara kerja { $slot-1 } · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill agen pemrograman:** di Mac, { $slot1 }, dan { $slot2 }, penyiapan menginstal skill { $slot3 } di { $slot4 }, { $slot5 }, { $slot6 }, dan { $slot7 } di mana pun folder agen tersedia; saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, dan membiarkannya tidak ada jika Anda mencopot atau menghapusnya. skill ini memandu agen untuk terhubung melalui { $slot8 } lokal ({ $slot9 }). di { $slot10 } dan { $slot11 }, jalankan { $slot12 } (atau { $slot13 }) untuk memeriksa kesiapan dan perintah penyiapan lokal; di Mac, panggil { $slot14 }.
+site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill agen pemrograman:** di mac, { $slot1 }, dan { $slot2 }, penyiapan menginstal skill { $slot3 } di { $slot4 }, { $slot5 }, { $slot6 }, dan { $slot7 } di mana pun folder agen tersedia; saat jurnal dimulai ia menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, dan membiarkannya tidak ada jika Anda mencopot atau menghapusnya. skill ini memandu agen untuk terhubung melalui { $slot8 } lokal ({ $slot9 }). di { $slot10 } dan { $slot11 }, jalankan { $slot12 } (atau { $slot13 }) untuk memeriksa kesiapan dan perintah penyiapan lokal; di mac, panggil { $slot14 }.
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill agen pemrograman:** penyiapan { $slot-1 } hanya menambahkannya jika { $slot-2 }, { $slot-3 }, atau { $slot-4 } sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-5 }.
 
-site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **konfigurasi:** di { $slot-1 }, ikuti halaman penyiapan yang dicetak penginstal. di { $slot-2 }, buka journal dari menu Start. di Mac, buka aplikasi jurnal. biarkan pemilik menyelesaikan penggunaan pertama.
+site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **konfigurasi:** di { $slot-1 }, ikuti halaman penyiapan yang dicetak penginstal. di { $slot-2 }, buka journal dari menu Start. di mac, buka aplikasi jurnal. biarkan pemilik menyelesaikan penggunaan pertama.
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **dokumentasi:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = instal dan konfigurasikan { $slot-1 }, sebuah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. saat diminta menginstal { $slot-3 }, menyiapkan { $slot-4 }, atau saat seseorang menyebutkan { $slot-5 }. { $slot-6 } (x86_64 dan aarch64), { $slot-7 } di Apple silicon, dan { $slot-8 } 10 (22H2) atau 11 di x64, atau { $slot-9 } 11 di arm64.
+site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = instal dan konfigurasikan { $slot-1 }, sebuah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. saat diminta menginstal { $slot-3 }, menyiapkan { $slot-4 }, atau saat seseorang menyebutkan { $slot-5 }. { $slot-6 } (x86_64 dan aarch64), { $slot-7 } di apple silicon, dan { $slot-8 } 10 (22H2) atau 11 di x64, atau { $slot-9 } 11 di arm64.
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **instal di { $slot-1 }:** terlebih dahulu tambahkan runtime { $slot-2 } jika belum ada ({ $slot-3 }, { $slot-4 }, atau { $slot-5 }). penginstal menggunakan { $slot-6 } dan mengunduh salinan yang disematkan jika diperlukan. lalu jalankan { $slot-7 }. tanpa { $slot-8 }, penginstal menanyakan apa yang harus diinstal, dan tanpa terminal untuk menjawabnya, proses akan berhenti. penginstal menjalankan journal setup; ikuti halaman penyiapan yang dicetaknya alih-alih menjalankan penyiapan lagi. penginstal memverifikasi rilis bertanda tangan dan nilai hash-nya. untuk menggunakan pengelola paket sistem sebagai gantinya, tambahkan { $slot-9 } (itu menginstal { $slot-10 } atau { $slot-11 } bertanda tangan dengan apt atau dnf), atau tambahkan repositori apt, dnf, atau zypper bertanda tangan dari { $slot-12 } ({ $slot-13 }, { $slot-14 }, atau { $slot-15 }, lalu { $slot-16 } di akun pemilik). { $slot-17 } atau { $slot-18 } yang diinstal secara manual diperiksa terhadap rilis bertanda tangan dan dicatat saat pertama kali penginstal dijalankan di atasnya, dengan { $slot-19 } atau { $slot-20 }.
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **instal di { $slot-1 }:** terlebih dahulu tambahkan runtime { $slot-2 } jika belum ada ({ $slot-3 }, { $slot-4 }, atau { $slot-5 }). penginstal menggunakan { $slot-6 } dan mengunduh salinan yang disematkan jika diperlukan. lalu jalankan { $slot-7 }. tanpa { $slot-8 }, penginstal menanyakan apa yang harus diinstal, dan tanpa terminal untuk menjawabnya, proses akan berhenti. penginstal menjalankan journal setup; ikuti halaman penyiapan yang dicetaknya alih-alih menjalankan penyiapan lagi. penginstal memverifikasi rilis bertanda tangan dan nilai hash-nya. untuk menggunakan pengelola paket sistem sebagai gantinya, tambahkan { $slot-9 } (itu menginstal { $slot-10 } atau { $slot-11 } bertanda tangan dengan apt atau dnf), atau tambahkan repositori apt, dnf, atau zypper bertanda tangan dari { $slot-12 } ({ $slot-13 }, { $slot-14 }, atau { $slot-15 }, lalu { $slot-16 } di akun pemilik). { $slot-17 } atau { $slot-18 } yang diinstal secara manual dicocokkan dengan rilis bertanda tangan dan dicatat saat pertama kali penginstal dijalankan di atasnya, dengan { $slot-19 } atau { $slot-20 }.
 
-site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **instal di Mac:** { $slot-1 }. gunakan { $slot-2 } untuk menginstal kedua aplikasi Mac. penginstal memverifikasi bundel bertanda tangan dan dinotarisasi, lalu memasukkannya ke { $slot-3 }.
+site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **instal di mac:** { $slot-1 }. gunakan { $slot-2 } untuk menginstal kedua aplikasi mac. penginstal memverifikasi bundel bertanda tangan dan dinotarisasi, lalu memasukkannya ke { $slot-3 }.
 
 site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **instal di { $slot-1 }:** unduh { $slot-2 } di PC x64, atau { $slot-3 } di PC arm64, dan jalankan. penginstal tidak memerlukan akses administrator. lalu buka **journal** dari menu Start dan ikuti langkah penggunaan pertamanya. penginstal ditandatangani oleh { $slot-4 }. model pemikiran lokal memerlukan GPU yang kompatibel, dan di PC arm64 belum diuji pada GPU.
 
 site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** jurnal hadir sebagai satu pohon direktori mandiri tanpa interpreter atau pengelola paket sendiri. pohon direktori tersebut menempatkan { $slot-2 } di PATH dan memerlukan runtime { $slot-3 } sistem ({ $slot-4 }) untuk helper transkripsi lokal default.
 
-site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **Mac:** aplikasi jurnal adalah satu-satunya cara yang didukung untuk menjalankan jurnal. aplikasi ini tidak menginstal runtime baris perintah kedua, wrapper PATH, atau layanan launchd. aplikasi jurnal dan aplikasi { $slot-1 } adalah aplikasi terpisah dan masing-masing menangani pembaruannya sendiri.
+site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** aplikasi jurnal adalah satu-satunya cara yang didukung untuk menjalankan jurnal. aplikasi ini tidak menginstal runtime baris perintah kedua, wrapper PATH, atau layanan launchd. aplikasi jurnal dan aplikasi { $slot-1 } adalah aplikasi terpisah dan masing-masing menangani pembaruannya sendiri.
 
-site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **memindahkan dari instalasi baris perintah lama di Mac:** instal aplikasi jurnal dan buka. aplikasi jurnal mengadopsi jurnal yang sudah ada hanya jika dapat memverifikasi instalasi yang diambil alih. jika ada yang tidak jelas, aplikasi akan berhenti dan memberi tahu pemilik apa yang perlu perhatian. jurnal tetap di tempatnya; lihat { $slot-1 }
+site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **memindahkan dari instalasi baris perintah lama di mac:** instal aplikasi jurnal dan buka. aplikasi jurnal mengadopsi jurnal yang sudah ada hanya jika dapat memverifikasi instalasi yang diambil alih. jika ada yang tidak jelas, aplikasi akan berhenti dan memberi tahu pemilik apa yang perlu perhatian. jurnal tetap di tempatnya; lihat { $slot-1 }
 
 site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **memindahkan dari instalasi pip, uv, atau pipx di { $slot-1 }:** jangan hentikan atau copot runtime lama terlebih dahulu. penginstal menjalankan journal setup, yang mengenali dan menggantikan layanan dan peluncur lama sambil mempertahankan jurnal. ini berlaku di kedua rute. INSTALL.md memuat satu pengecualian, untuk pemilik v1.0.22 yang sudah menginstal { $slot-2 } atau { $slot-3 } secara manual.
 
-site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **platform:** { $slot-1 } (x86_64 dan aarch64), { $slot-2 } 15 atau lebih baru di Apple silicon, dan { $slot-3 } 10 (22H2) atau 11 di x64, atau { $slot-4 } 11 di arm64. di { $slot-5 }, jurnal adalah instalasi terpisah per akun pengguna, terpisah dari aplikasi { $slot-6 } untuk { $slot-7 }. aplikasi { $slot-8 } untuk { $slot-9 } dibuat untuk x64 dan belum diuji di arm64, walaupun { $slot-10 } 11 di arm64 menjalankan aplikasi x64 melalui emulasi bawaannya.
+site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **platform:** { $slot-1 } (x86_64 dan aarch64), { $slot-2 } 15 atau lebih baru di apple silicon, dan { $slot-3 } 10 (22H2) atau 11 di x64, atau { $slot-4 } 11 di arm64. di { $slot-5 }, jurnal adalah instalasi terpisah per akun pengguna, terpisah dari aplikasi { $slot-6 } untuk { $slot-7 }. aplikasi { $slot-8 } untuk { $slot-9 } dibuat untuk x64 dan belum diuji di arm64, walaupun { $slot-10 } 11 di arm64 menjalankan aplikasi x64 melalui emulasi bawaannya.
 
 site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **repositori:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **aplikasi { $slot-1 } (Mac):** { $slot-2 }
+site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **aplikasi { $slot-1 } (mac):** { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = instruksi ini ditujukan bagi agen pemrograman dan manusia yang bekerja bersama. { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }.
+site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = instruksi ini ditujukan bagi agen pemrograman dan manusia yang bekerja bersama. { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }.
