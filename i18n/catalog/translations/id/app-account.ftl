@@ -20,9 +20,9 @@ account.backuperase.beatsafescoutone = jurnal di perangkat Anda tetap tidak ters
 
 account.backuperase.beatsafetitle = yang tetap tidak tersentuh
 
-account.backuperase.beattimingbody = pencadangan dan pemulihan baru untuk jurnal tersebut langsung berhenti. pembersihan penyimpanan berjalan berikutnya dan diverifikasi setelah penyimpanan cadangan tersebut kosong.
+account.backuperase.beattimingbody = pencadangan dan pemulihan baru untuk jurnal tersebut langsung berhenti. selanjutnya pembersihan penyimpanan dijalankan dan diverifikasi begitu penyimpanan cadangan tersebut kosong.
 
-account.backuperase.beattimingtitle = cara penghapusan selesai
+account.backuperase.beattimingtitle = bagaimana penghapusan diselesaikan
 
 account.backuperase.billingstillonpaidnoneleft = langganan cadangan terenkripsi Anda masih aktif. jika Anda tidak berencana mencadangkan jurnal, Anda dapat membatalkan langganan dengan "cancel contracts here" di halaman cadangan terenkripsi.
 
@@ -38,7 +38,7 @@ account.backuperase.emptystate = { $slot-1 } tidak menyimpan cadangan terenkrips
 
 account.backuperase.erasingbody = pencadangan dan pemulihan baru untuk jurnal tersebut sudah berhenti. { $slot-1 } sedang membersihkan blok terenkripsi dan akan menandai cadangan sebagai terhapus setelah penyimpanannya terverifikasi kosong.
 
-account.backuperase.erasingdetailsbody = jika jurnal tersebut baru-baru ini online, akses penyimpanan yang sudah diberikan kepadanya dapat tetap berlaku hingga 72 jam. { $slot-1 } membersihkan blok terenkripsi dan unggahan yang belum selesai, menunggu sampai masa akses aktif berakhir, lalu menjalankan pemeriksaan kosong terakhir sebelum menandai pembersihan terverifikasi.
+account.backuperase.erasingdetailsbody = jika jurnal tersebut baru-baru ini online, akses penyimpanan yang sudah diberikan kepadanya dapat tetap berlaku hingga 72 jam. { $slot-1 } membersihkan blok terenkripsi dan unggahan yang belum selesai, menunggu sampai masa akses aktif berakhir, lalu menjalankan pemeriksaan terakhir bahwa penyimpanan kosong sebelum menandai pembersihan sebagai terverifikasi.
 
 account.backuperase.erasingdetailssummary = mengapa verifikasi dapat memakan waktu hingga 72 jam
 
@@ -46,7 +46,7 @@ account.backuperase.erasingheading = menghapus cadangan terenkripsi
 
 account.backuperase.erasingheadline = penghapusan cadangan terenkripsi dimulai untuk jurnal { $instanceId }
 
-account.backuperase.erraccountdeletionactive = akses masuk Anda sudah dijadwalkan untuk ditutup, yang menghapus cadangan terenkripsi yang disimpan di bawahnya. periksa status penutupan akses masuk Anda saja.
+account.backuperase.erraccountdeletionactive = akses masuk Anda sudah dijadwalkan untuk ditutup, dan penutupan itu menghapus cadangan terenkripsi yang disimpan di bawahnya. periksa status penutupan akses masuk Anda saja.
 
 account.backuperase.errackrequired = konfirmasi bahwa Anda memahami file asli lama yang hanya disimpan di cadangan yang dipilih akan dihapus untuk selamanya sebelum melanjutkan.
 
@@ -58,15 +58,15 @@ account.backuperase.errpasskeytoonewboth = akses masuk Anda tidak lagi memiliki 
 
 account.backuperase.errpasskeytoonewonly = akses masuk Anda tidak lagi memiliki kunci sandi yang terdaftar sebelum pencadangan dimulai pada { $startedTime }. tidak ada yang dihapus. muat ulang halaman untuk melihat opsi lainnya.
 
-account.backuperase.errpasskeyunavailableboth = browser Anda tidak dapat menyelesaikan pemeriksaan kunci sandi. tidak ada yang dihapus. coba perangkat lain dengan kunci sandi yang lebih lama, atau gunakan kunci pemulihan saja.
+account.backuperase.errpasskeyunavailableboth = browser Anda tidak dapat menyelesaikan pemeriksaan kunci sandi. tidak ada yang dihapus. coba perangkat lain dengan kunci sandi sebelumnya, atau gunakan kunci pemulihan saja.
 
-account.backuperase.errpasskeyunavailableonly = browser Anda tidak dapat menyelesaikan pemeriksaan kunci sandi. tidak ada yang dihapus. coba perangkat lain dengan kunci sandi yang lebih lama.
+account.backuperase.errpasskeyunavailableonly = browser Anda tidak dapat menyelesaikan pemeriksaan kunci sandi. tidak ada yang dihapus. coba perangkat lain dengan kunci sandi sebelumnya.
 
 account.backuperase.errratelimited = terlalu banyak percobaan dalam waktu singkat. tidak ada yang dihapus. tunggu sebentar dan coba lagi.
 
 account.backuperase.errrecoverykeymalformed = itu tidak terlihat seperti kunci pemulihan 64 karakter. periksa kunci dan coba lagi. tidak ada yang dikirim.
 
-account.backuperase.errrecoverykeymismatch = kunci pemulihan tersebut tidak cocok dengan jurnal { $instanceId }. tidak ada yang dihapus. periksa apakah Anda memilih jurnal yang tepat dan memasukkan kunci pemulihan saat ini, lalu coba lagi.
+account.backuperase.errrecoverykeymismatch = kunci pemulihan tersebut tidak cocok dengan jurnal { $instanceId }. tidak ada yang dihapus. periksa apakah Anda memilih jurnal yang tepat dan memasukkan kunci pemulihan jurnal tersebut yang berlaku saat ini, lalu coba lagi.
 
 account.backuperase.errstateconflict = status cadangan tersebut berubah saat Anda mengonfirmasi. muat ulang halaman untuk melihat statusnya saat ini.
 
@@ -74,9 +74,9 @@ account.backuperase.errstorageunavailable = { $slot-1 } tidak dapat memverifikas
 
 account.backuperase.finishcheckstatus = tidak dapat mengonfirmasi apakah permintaan berhasil diproses. muat ulang halaman ini atau periksa halaman cadangan terenkripsi Anda sebelum mencoba lagi.
 
-account.backuperase.ineligibleclosedistinction = menutup seluruh akses masuk dan layanan Anda berjalan sesuai jadwalnya sendiri serta mengakhiri setiap layanan dan menghapus setiap cadangan terenkripsi yang disimpan { $slot-1 } di bawah akses masuk Anda. ini bukan cara untuk menghapus hanya satu cadangan jurnal.
+account.backuperase.ineligibleclosedistinction = penutupan seluruh akses masuk dan layanan Anda berjalan sesuai jadwalnya sendiri serta mengakhiri setiap layanan dan menghapus setiap cadangan terenkripsi yang disimpan { $slot-1 } di bawah akses masuk Anda. ini bukan cara untuk menghapus hanya satu cadangan jurnal.
 
-account.backuperase.ineligiblecomputerbody = selama masa layanan aktif, buka halaman cadangan jurnal tersebut untuk menonaktifkan dan menghapus cadangan. aplikasi memeriksa file asli lama yang hanya disimpan di cadangan sebelum apa pun dihapus.
+account.backuperase.ineligiblecomputerbody = selama masa layanan aktif, buka halaman cadangan jurnal tersebut untuk menonaktifkan dan menghapus cadangan. halaman tersebut memeriksa apakah ada file asli lama yang hanya disimpan di cadangan sebelum apa pun dihapus.
 
 account.backuperase.ineligiblecomputertitle = jika Anda masih memiliki komputer yang menjalankan jurnal tersebut
 
@@ -84,7 +84,7 @@ account.backuperase.ineligibleheading = penghapusan segera tidak tersedia di sin
 
 account.backuperase.ineligiblelapsealreadylapsed = masa layanan cadangan terenkripsi Anda berakhir pada { $lapsedDate }. kecuali Anda berlangganan lagi, setiap cadangan terenkripsi yang disimpan { $slot-1 } di bawah akses masuk Anda dijadwalkan untuk dihapus otomatis setelah { $erasesOn }.
 
-account.backuperase.ineligiblelapsepaidmany = membatalkan langganan Anda menghapus setiap cadangan terenkripsi yang disimpan { $slot-1 } di bawah akses masuk Anda 30 hari setelah masa layanan berakhir. cara ini tidak dapat menghapus hanya satu cadangan sambil tetap mengaktifkan cadangan lainnya.
+account.backuperase.ineligiblelapsepaidmany = membatalkan langganan Anda menghapus setiap cadangan terenkripsi yang disimpan { $slot-1 } di bawah akses masuk Anda 30 hari setelah masa layanan berakhir. cara ini tidak dapat menghapus hanya satu cadangan sambil membiarkan cadangan lainnya tetap aktif.
 
 account.backuperase.ineligiblelapsepaidone = jika Anda membatalkan langganan Anda, { $slot-1 } menyimpan cadangan selama 30 hari setelah masa layanan berakhir, lalu menghapusnya secara otomatis.
 
@@ -94,7 +94,7 @@ account.backuperase.ineligiblelapsetitle = penghapusan otomatis 30 hari setelah 
 
 account.backuperase.ineligibleoptionsheading = yang dapat Anda lakukan sebagai gantinya
 
-account.backuperase.ineligiblereason = menghapus satu cadangan segera memerlukan kunci sandi yang terdaftar sebelum pencadangan dimulai atau penghapusan dengan kunci pemulihan yang disiapkan pada cadangan tersebut. { $slot-1 } tidak dapat mengonfirmasi keduanya untuk jurnal { $instanceId }.
+account.backuperase.ineligiblereason = menghapus satu cadangan dengan segera memerlukan kunci sandi yang terdaftar sebelum pencadangan dimulai atau penghapusan dengan kunci pemulihan yang disiapkan pada cadangan tersebut. { $slot-1 } tidak dapat mengonfirmasi keduanya untuk jurnal { $instanceId }.
 
 account.backuperase.ineligiblereasonunknownstart = { $slot-1 } tidak dapat mengonfirmasi kapan pencadangan pertama kali dimulai untuk jurnal { $instanceId }, dan penghapusan dengan kunci pemulihan belum disiapkan pada cadangan tersebut, jadi penghapusan segera tidak tersedia di sini.
 
@@ -156,7 +156,7 @@ account.backuperase.metacleanupinprogress = sedang berlangsung
 
 account.backuperase.metaconfirmedwith = metode
 
-account.backuperase.metaprooflapse = berakhir 30 hari
+account.backuperase.metaprooflapse = 30 hari tanpa layanan aktif
 
 account.backuperase.metaproofpasskey = kunci sandi sebelumnya
 
@@ -338,7 +338,7 @@ account.closurebackup.keptafterclose = setelah akses masuk Anda ditutup, Anda da
 
 account.closurebackup.keptreclaim = setelah akses masuk Anda ditutup, Anda dapat mengambilnya kembali dengan mengonfirmasi email pada akses masuk Anda. tindakan itu tidak membuka kembali akses masuk Anda atau langganan apa pun.
 
-account.closurebackup.keptsooner = untuk menghapus cadangan yang disimpan lebih cepat, Anda dapat menggunakan kunci pemulihannya sebelum menutup, jika cadangan tersebut sudah menyiapkannya:
+account.closurebackup.keptsooner = untuk lebih cepat menghapus cadangan yang disimpan, Anda dapat menggunakan kunci pemulihannya sebelum menutup akses masuk Anda, jika kunci tersebut sudah disiapkan untuk cadangan itu:
 
 account.closurebackup.keptsoonerlink = hapus satu cadangan terenkripsi
 
@@ -346,7 +346,7 @@ account.closurebackup.keptwhy = cadangan disimpan jika Anda mengonfirmasi dengan
 
 account.closurebackup.listheading = cadangan terenkripsi Anda
 
-account.closurebackup.medialine = jika Anda telah memindahkan media ke cadangan, cadangan tersebut adalah satu-satunya salinan media tersebut, jadi pulihkan ke perangkat Anda sebelum Anda mengonfirmasi.
+account.closurebackup.medialine = jika Anda telah memindahkan media ke cadangan, cadangan tersebut adalah satu-satunya salinan media tersebut, jadi pulihkan media itu ke perangkat Anda sebelum Anda mengonfirmasi.
 
 account.closurebackup.reclaimlink = ambil kembali cadangan terenkripsi
 
@@ -358,7 +358,7 @@ account.closurebackup.rowclosesat = dihapus saat akses masuk Anda ditutup, pada 
 
 account.closurebackup.rowclosesreview = dihapus saat akses masuk Anda ditutup
 
-account.closurebackup.rowerasing = sudah sedang dihapus, sejak { $date }
+account.closurebackup.rowerasing = sudah dalam proses penghapusan sejak { $date }
 
 account.closurebackup.rowkeptreview = disimpan selama 30 hari setelah Anda mengonfirmasi, lalu dihapus
 
@@ -418,7 +418,7 @@ account.deletion.entercodewejustemailedyou = masukkan kode yang baru saja kami k
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = sejak saat Anda mengonfirmasi, Anda memiliki 72 jam untuk berubah pikiran.
 
-account.deletion.ifsolpbcrunsyourencryptedbackup = jika { $slot-1 } menjalankan cadangan terenkripsi Anda, penutupan juga menghapus salinan terenkripsi di penyimpanannya, bukan menyimpannya selama 30 hari setelah langganan berakhir. jika Anda telah memindahkan media ke salinan tersebut, itu satu-satunya salinan media tersebut, dan akan hilang untuk selamanya, jadi pulihkan ke perangkat Anda sebelum Anda mengonfirmasi.
+account.deletion.ifsolpbcrunsyourencryptedbackup = jika { $slot-1 } menjalankan cadangan terenkripsi Anda, penutupan juga menghapus salinan terenkripsi di penyimpanannya, bukan menyimpannya selama 30 hari setelah langganan berakhir. jika Anda telah memindahkan media ke salinan tersebut, itu satu-satunya salinan media tersebut, dan akan hilang untuk selamanya, jadi pulihkan media itu ke perangkat Anda sebelum Anda mengonfirmasi.
 
 account.deletion.ifyoudidntaskforthis = jika Anda tidak meminta ini, Anda dapat mengabaikan email ini.
 
@@ -494,7 +494,7 @@ account.deletion.yourrequestcantbeconfirmedright = permintaan Anda tidak dapat d
 
 account.deletion.yourrequestcantbeconfirmedright2 = permintaan Anda tidak dapat dikonfirmasi sekarang. silakan coba lagi.
 
-account.deletion.yourrequestwentthroughbutthispage = permintaan Anda berhasil diproses, tetapi halaman ini belum selesai dimuat. kembali ke portal layanan untuk melihat statusnya, atau untuk berubah pikiran.
+account.deletion.yourrequestwentthroughbutthispage = permintaan Anda berhasil diproses, tetapi halaman ini tidak selesai dimuat. kembali ke portal layanan untuk melihat statusnya, atau untuk berubah pikiran.
 
 account.deletion.yourservicesarestoppingandyoursigninclosesatun = layanan Anda sedang dihentikan, dan akses masuk Anda ditutup pada { $deadline }. sampai saat itu, Anda dapat berubah pikiran.
 
@@ -538,7 +538,7 @@ account.emails.email = email
 
 account.emails.emailaddresses = alamat email
 
-account.emails.enteritbelow.v2 = . masukkan di bawah.
+account.emails.enteritbelow.v2 = . masukkan kode tersebut di bawah.
 
 account.emails.n6digitcode = kode 6 digit
 
@@ -564,7 +564,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = pemrosesan r
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = pemrosesan rahasia memerlukan langganan aktif sebelum dapat diaktifkan. persetujuan Anda sudah disimpan. berlanggananlah, dan jurnal Anda akan menyelesaikan pengaktifannya sendiri selama masih menunggu, hingga satu jam.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, bukan jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada model yang dijalankan sendiri oleh { $slot-1 }, yang tidak menyimpan apa pun: tidak ada konten yang disimpan, tidak ada manusia yang meninjaunya, tidak ada yang digunakan untuk pelatihan. jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, tidak ada yang dikirim. tidak ada penyedia AI pihak ketiga dalam alur ini.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada model yang dijalankan sendiri oleh { $slot-1 }, yang tidak menyimpan apa pun: tidak ada konten yang disimpan, tidak ada manusia yang meninjaunya, tidak ada yang digunakan untuk pelatihan. jurnal Anda harus memverifikasi layanan sebelum apa pun dikirim. jika tidak dapat memverifikasi, tidak ada yang dikirim. tidak ada penyedia AI pihak ketiga dalam alur ini.
 
 account.enable.continuewithscout = lanjutkan dengan scout
 
@@ -590,7 +590,7 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = jika jurnal Anda berhent
 
 account.enable.iunderstandwhatthissendsandthat = saya memahami apa yang dikirimkan, dan bahwa jurnal saya memverifikasi layanan sebelum mengirim.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = untuk memindahkan langganan Anda ke jurnal lain, lepaskan jurnal yang saat ini dilayani di halaman pemrosesan rahasia Anda, lalu aktifkan kembali dari jurnal yang Anda inginkan. untuk menggunakan keduanya, gunakan akses masuk yang berbeda dan berlangganan untuk jurnal kedua di sana.
+account.enable.moveyoursubscriptionthisjournalreleaseother = untuk memindahkan langganan Anda ke jurnal lain, di halaman pemrosesan rahasia Anda, lepaskan jurnal yang saat ini dilayani, lalu aktifkan kembali pemrosesan rahasia dari jurnal yang Anda inginkan. untuk menggunakan keduanya, gunakan akses masuk yang berbeda dan berlangganan untuk jurnal kedua di sana.
 
 account.enable.nojournalcontentcomeswithit = tidak ada konten jurnal yang ikut bersamanya, hanya apa yang mengidentifikasi permintaan.
 
@@ -598,9 +598,9 @@ account.enable.nothingisselectedyet = belum ada yang dipilih.
 
 account.enable.nothingissentincludingrecordingswaiting = tidak ada yang dikirim, termasuk rekaman yang menunggu transkripsi, dan aplikasi solstone memberi tahu Anda alasannya.
 
-account.enable.onesubscriptioncoversonejournalandyours = satu langganan mencakup satu jurnal, dan langganan Anda sudah mencakup jurnal lain, jadi tidak ada yang diaktifkan untuk jurnal asal Anda.
+account.enable.onesubscriptioncoversonejournalandyours = satu langganan mencakup satu jurnal, dan langganan Anda sudah mencakup jurnal lain, jadi tidak ada yang diaktifkan untuk jurnal yang mengarahkan Anda ke sini.
 
-account.enable.onlyonejournalattimecanback = memberi izin akses di sini memungkinkan Anda menelusuri titik pemulihan dengan kunci pemulihan tanpa mengubah cadangan. jurnal lain dapat tetap mencadangkan ke salinan tersebut sampai jurnal yang dipulihkan selesai dipulihkan dan mengambil alih pencadangan.
+account.enable.onlyonejournalattimecanback = memberi izin akses di sini memungkinkan Anda menelusuri titik pemulihan dengan kunci pemulihan tanpa mengubah cadangan. jurnal lain dapat tetap mencadangkan ke salinan tersebut sampai jurnal Anda selesai dipulihkan dan mengambil alih pencadangan.
 
 account.enable.openscout = buka scout
 
@@ -608,7 +608,7 @@ account.enable.privatenetworkneedsanactivesubscriptionbefore = jaringan pribadi 
 
 account.enable.publicrecordispermanent = catatan publik bersifat permanen
 
-account.enable.relaycantreadwhatpassesthrough = relai tidak dapat membaca apa yang lewat melaluinya
+account.enable.relaycantreadwhatpassesthrough = relai tidak dapat membaca apa yang melewatinya
 
 account.enable.requestscoutaccess = minta akses scout
 
@@ -620,7 +620,7 @@ account.enable.restorefromencryptedbackup = pulihkan dari cadangan terenkripsi
 
 account.enable.restoreupdatebody = versi jurnal ini tidak dapat memulihkan dari cadangan terenkripsi yang dijalankan { $slot-1 }. perbarui jurnal di komputer tempat Anda memulihkan, lalu mulai pemulihan lagi dari jurnal Anda.
 
-account.enable.restoreupdateheading = jurnal Anda memerlukan pembaruan untuk memulihkan
+account.enable.restoreupdateheading = jurnal Anda memerlukan pembaruan untuk melakukan pemulihan
 
 account.enable.restoreupdatelink = dapatkan solstone terbaru
 
@@ -644,7 +644,7 @@ account.enable.shared.reach = memberi jurnal Anda alamat di bawah solstone.me ag
 
 account.enable.shared.relay = relai tidak dapat membaca apa yang lewat
 
-account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } dapat menyetujuinya karena terkait dengan akses masuk Anda. tindakan Anda mengizinkannya akan dicatat.
+account.enable.solpbccanapproveitandallowingitisrecorded = { $slot-1 } dapat menyetujuinya karena terkait dengan akses masuk Anda. izin yang Anda berikan akan dicatat.
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 } menghapus salinan terenkripsi
 
@@ -652,7 +652,7 @@ account.enable.solpbcdeletedthatcopyon = pada { $date }, { $slot-1 } menghapus s
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } tidak menyimpan salinan terenkripsi pada akses masuk Anda
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } masih menyimpan salinan terenkripsi untuk Anda. pemulihan memerlukan cadangan terenkripsi aktif. { $slot-2 } menghapus salinan tersebut 30 hari setelah masa layanan berakhir, kecuali Anda mengaktifkan kembali cadangan terenkripsi. setelah aktif kembali, kembali ke jurnal Anda dan mulai pemulihan lagi. Anda akan memasukkan kunci pemulihan sekali lagi.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } masih menyimpan salinan terenkripsi untuk Anda. pemulihan memerlukan cadangan terenkripsi aktif. { $slot-2 } menghapus salinan tersebut 30 hari setelah masa layanan berakhir, kecuali Anda mengaktifkan kembali cadangan terenkripsi. setelah cadangan aktif lagi, kembali ke jurnal Anda dan mulai pemulihan lagi. Anda akan memasukkan kunci pemulihan sekali lagi.
 
 account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } menyimpan salinan jurnal Anda, dienkripsi di perangkat Anda sebelum keluar, sehingga hanya Anda yang dapat membacanya. jika Anda kehilangan kunci pemulihan, tidak ada seorang pun yang dapat memulihkan cadangan Anda, termasuk { $slot-2 }.
 
@@ -660,7 +660,7 @@ account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } menerima permin
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } menerima permintaan pemulihan untuk jurnal Anda. ini adalah salinan terenkripsi yang disimpan { $slot-2 } untuk Anda:
 
-account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } mengoperasikan relai agar jurnal Anda tetap dapat dijangkau saat berada di luar jaringan Anda sendiri. relai hanya meneruskan byte terenkripsi: { $slot-2 } tidak dapat membaca apa yang lewat melaluinya. di jaringan Anda sendiri, terhubung ke jurnal Anda selalu gratis dan tidak menggunakan relai.
+account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } mengoperasikan relai agar jurnal Anda tetap dapat dijangkau saat berada di luar jaringan Anda sendiri. relai hanya meneruskan byte terenkripsi: { $slot-2 } tidak dapat membaca apa yang melewatinya. di jaringan Anda sendiri, terhubung ke jurnal Anda selalu gratis dan tidak menggunakan relai.
 
 account.enable.somethingdidntlookrightwiththat = ada yang tidak beres dengan tautan tersebut.
 
@@ -672,13 +672,13 @@ account.enable.splretired.heading = perbarui jurnal Anda untuk mengaktifkan jari
 
 account.enable.splretired.lead = jaringan pribadi sekarang gratis, dan Anda mengaktifkannya di dalam jurnal Anda tanpa perlu masuk.
 
-account.enable.splretired.working = jika jaringan pribadi sudah berfungsi, layanan itu tetap berfungsi selama Anda memperbarui.
+account.enable.splretired.working = jika jaringan pribadi sudah berfungsi, layanan itu tetap berfungsi selama Anda memperbarui jurnal.
 
 account.enable.subscriptionisneeded = langganan diperlukan
 
-account.enable.thetextandimagesandyouraudiorecordings = teks dan gambar yang dikirim ke model yang dijalankan { $slot-1 }, dan rekaman audio Anda untuk transkripsi selama sakelar audio aktif (aktif secara default; Anda dapat menonaktifkannya). jika Anda mengaktifkan kembali audio perangkat, rekamannya ikut dikirim mulai hari itu. tidak ada konten yang disimpan, tidak ada manusia yang meninjaunya, tidak ada yang digunakan untuk pelatihan.
+account.enable.thetextandimagesandyouraudiorecordings = teks dan gambar yang dikirim ke model yang dijalankan { $slot-1 }, dan rekaman audio Anda untuk transkripsi selama sakelar audio aktif (aktif secara default; Anda dapat menonaktifkannya). jika Anda mengaktifkan kembali audio suatu perangkat, rekaman perangkat itu ikut dikirim mulai hari itu. tidak ada konten yang disimpan, tidak ada manusia yang meninjaunya, tidak ada yang digunakan untuk pelatihan.
 
-account.enable.throughthisconnectionyouragentcan = melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu Anda terima. agen tidak dapat mengubah atau menghapus hal lainnya.
+account.enable.throughthisconnectionyouragentcan = melalui koneksi ini, agen Anda dapat mencari dan membaca jurnal Anda serta menyimpan catatannya sendiri atau meninggalkan saran yang menunggu untuk Anda terima. agen tidak dapat mengubah atau menghapus hal lainnya.
 
 account.enable.turnencryptedbackupbackon = aktifkan kembali cadangan terenkripsi
 
@@ -708,13 +708,13 @@ account.enable.youchoosewhatitmaysee = Anda memilih apa yang boleh dilihat agen:
 
 account.enable.yourjournalchecksthenonlysends = jurnal Anda memeriksa layanan di sisi lain sebelum apa pun dikirim, dan hanya mengirim jika pemeriksaan tersebut lolos.
 
-account.enable.yourjournalgetsanaddressandwhatwesee = jurnal Anda mendapatkan alamat di internet. permintaan agen dikirim secara terenkripsi ke jurnal Anda dan hanya dibuka di sana. { $slot-1 } mengoperasikan relai di antaranya dan tidak dapat membaca apa yang lewat melaluinya. { $slot-2 } memang melihat alamat jaringan asal jurnal dan agen yang menghubunginya, fakta bahwa keduanya terhubung, waktunya, dan seberapa banyak data yang lewat. selebihnya ada di
+account.enable.yourjournalgetsanaddressandwhatwesee = jurnal Anda mendapatkan alamat di internet. permintaan agen dikirim secara terenkripsi ke jurnal Anda dan hanya dibuka di sana. { $slot-1 } mengoperasikan relai di antara keduanya dan tidak dapat membaca apa yang melewatinya. { $slot-2 } memang melihat alamat jaringan tempat jurnal Anda dan agen menghubungi relai, fakta bahwa keduanya terhubung, waktunya, dan seberapa banyak data yang lewat. selebihnya ada di
 
 account.enable.yourjournalmustverifybeforeitsends = jurnal Anda harus memverifikasi sebelum mengirim
 
 account.enable.yoursubscriptioncoversanotherjournal = langganan Anda mencakup jurnal lain
 
-account.export.afterrequestclosesonlyitsidentifierdates = setelah permintaan ditutup, hanya pengenal, tanggal, status, dan penanda konten yang sudah dihapus yang tersisa
+account.export.afterrequestclosesonlyitsidentifierdates = setelah permintaan ditutup, hanya pengenal, tanggal, status, dan penanda bahwa konten sudah dihapus yang tersisa
 
 account.export.closedsupportrequestscouldnotberead = permintaan dukungan yang sudah ditutup tidak dapat dibaca sepenuhnya
 
@@ -768,7 +768,7 @@ account.mail.closing = menutup
 
 account.mail.confirmyourdownloadfromsolstoneservices = konfirmasi unduhan Anda dari layanan solstone: { $code }
 
-account.mail.confirmyoursignin = konfirmasi { $action } akses masuk Anda: { $code }
+account.mail.confirmyoursignin = konfirmasi untuk { $action } akses masuk Anda: { $code }
 
 account.mail.enterthiscodetocontinue = masukkan kode ini untuk melanjutkan:
 
@@ -816,7 +816,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = permintaa
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = isi jurnal Anda tetap berada di jurnal Anda dan tidak disimpan bersama akses masuk layanan ini
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = tanda terima dan tagihan sebelumnya disimpan oleh { $slot-1 } dan tidak disertakan; lihat dan unduh di portal penagihan { $slot-2 }: buka melalui tombol kelola penagihan di { $slot-3 }. file ini menyertakan referensi pelanggan { $slot-4 } yang disimpan bersama akses masuk Anda
+account.ownerexportretained.yourreceiptsandpastchargesareheld = tanda terima dan tagihan sebelumnya disimpan oleh { $slot-1 } dan tidak disertakan; lihat dan unduh semuanya di portal penagihan { $slot-2 }: buka melalui tombol kelola penagihan di { $slot-3 }. file ini menyertakan referensi pelanggan { $slot-4 } yang disimpan bersama akses masuk Anda
 
 account.passkey.addpasskey = tambahkan kunci sandi
 
@@ -856,7 +856,7 @@ account.passkey.verifyitsyoubeforethischange = verifikasi bahwa ini Anda sebelum
 
 account.passkeyenroll.couldntaddpasskeytryagain2 = tidak dapat menambahkan kunci sandi. coba lagi.
 
-account.passkeylanding.passkeysigninfaileduseyouremailinstead = masuk dengan kunci sandi gagal. gunakan email Anda saja.
+account.passkeylanding.passkeysigninfaileduseyouremailinstead = proses masuk dengan kunci sandi gagal. gunakan email Anda saja.
 
 account.passkeys.addapasskey = tambahkan kunci sandi
 
@@ -898,7 +898,7 @@ account.pay.chooseaplan = pilih paket
 
 account.pay.confirming = { $slot-1 } sedang menunggu konfirmasi dari { $slot-2 }. Anda dapat kembali ke jurnal Anda sekarang. jika jurnal masih menampilkan { $service } sebagai nonaktif setelah pembayaran dikonfirmasi, aktifkan kembali dari sana. Anda tidak akan diminta membayar lagi.
 
-account.pay.confirmingsolstoneme = { $slot-1 } sedang menunggu konfirmasi dari { $slot-2 }. Anda dapat kembali ke jurnal Anda sekarang. solstone.me selesai aktif di sana setelah pembayaran dikonfirmasi.
+account.pay.confirmingsolstoneme = { $slot-1 } sedang menunggu konfirmasi dari { $slot-2 }. Anda dapat kembali ke jurnal Anda sekarang. pengaktifan solstone.me akan selesai di sana setelah pembayaran dikonfirmasi.
 
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } membatalkan pembelian tersebut dan sedang mengembalikan dana secara penuh, dengan cara yang sama seperti Anda membayar.
 
@@ -910,9 +910,9 @@ account.pay.emailstillchanging = perubahan email Anda belum selesai. periksa hal
 
 account.pay.enteranemailaddresslike = masukkan alamat email seperti you@example.com.
 
-account.pay.finishes = kembali ke jurnal Anda. { $service } selesai aktif di sana dengan sendirinya, biasanya dalam satu menit.
+account.pay.finishes = kembali ke jurnal Anda. pengaktifan { $service } akan selesai di sana dengan sendirinya, biasanya dalam satu menit.
 
-account.pay.finishessolstoneme = kembali ke jurnal Anda. solstone.me selesai aktif di sana dengan sendirinya. prosesnya dapat memakan waktu sekitar lima menit.
+account.pay.finishessolstoneme = kembali ke jurnal Anda. pengaktifan solstone.me akan selesai di sana dengan sendirinya. prosesnya dapat memakan waktu sekitar lima menit.
 
 account.pay.ifyoustartedinabrowser = jika Anda memulai di browser, kembali ke tab tersebut.
 
@@ -938,7 +938,7 @@ account.pay.solstonemeisstilloff = solstone.me masih nonaktif
 
 account.pay.stilloff = jika jurnal Anda masih menampilkan { $service } sebagai nonaktif setelah beberapa menit, aktifkan kembali dari sana. Anda tidak akan diminta membayar lagi.
 
-account.pay.stilloffsolstoneme = jika jurnal Anda masih mengatakan solstone.me nonaktif setelah sepuluh menit, nonaktifkan lalu aktifkan kembali di sana. Anda tidak akan diminta membayar lagi.
+account.pay.stilloffsolstoneme = jika jurnal Anda masih menampilkan solstone.me sebagai nonaktif setelah sepuluh menit, nonaktifkan lalu aktifkan kembali di sana. Anda tidak akan diminta membayar lagi.
 
 account.pay.stoppedwaiting = jurnal Anda sudah berhenti menunggu, sehingga { $service } masih nonaktif. aktifkan kembali dari jurnal Anda. Anda tidak akan diminta membayar lagi.
 
@@ -958,11 +958,11 @@ account.pay.wrongemailfixit = salah email? perbaiki
 
 account.pay.youcanchangethisonce = Anda dapat mengubah ini satu kali.
 
-account.pay.yougivestripeyouremail = { $slot-1 } memberikan email yang Anda masukkan saat membayar kepada { $slot-2 }. pembelian Anda masuk ke akses masuk untuk email tersebut, atau akses masuk baru jika belum ada. tidak ada konten jurnal yang ikut bersama permintaan, hanya apa yang mengidentifikasinya.
+account.pay.yougivestripeyouremail = { $slot-1 } memberikan kepada { $slot-2 } email yang Anda masukkan saat membayar. pembelian Anda ditambahkan ke akses masuk untuk email tersebut, atau ke akses masuk baru jika belum ada. tidak ada konten jurnal yang ikut bersama permintaan, hanya apa yang mengidentifikasinya.
 
-account.pay.yourallowingitiskept = tindakan Anda mengizinkannya dicatat, dan disimpan bersama akses masuk tersebut setelah Anda membayar.
+account.pay.yourallowingitiskept = izin yang Anda berikan dicatat, dan disimpan bersama akses masuk tersebut setelah Anda membayar.
 
-account.pay.yourallowingitisrecorded = tindakan Anda mengizinkannya dicatat.
+account.pay.yourallowingitisrecorded = izin yang Anda berikan dicatat.
 
 account.pay.yourconfirmationgoesto = konfirmasi Anda dikirim ke { $email }.
 
@@ -1002,7 +1002,7 @@ account.portal.back = kembali
 
 account.portal.bytes2 = { $value1 } byte
 
-account.portal.catchupnotice = pemberitahuan pengejaran ketertinggalan
+account.portal.catchupnotice = pemberitahuan susulan
 
 account.portal.confidentialprocessing = pemrosesan rahasia
 
@@ -1100,7 +1100,7 @@ account.portal.lastpaymentdidntgothroughyour = pembayaran terakhir tidak berhasi
 
 account.portal.lastseen = terakhir terlihat
 
-account.portal.lastsignin = masuk terakhir
+account.portal.lastsignin = terakhir masuk
 
 account.portal.letsencryptaccount = akun Let's Encrypt
 
@@ -1116,11 +1116,11 @@ account.portal.minuteago = { $count ->
 
 account.portal.n6digitcode = kode 6 digit
 
-account.portal.n72hoursareupsothiscan = 72 jam sudah berakhir, jadi ini tidak dapat dihentikan sekarang. { $slot-1 } sedang menghapus apa yang disimpannya untuk akses masuk Anda.
+account.portal.n72hoursareupsothiscan = waktu 72 jam sudah habis, jadi ini tidak dapat dihentikan sekarang. { $slot-1 } sedang menghapus apa yang disimpannya untuk akses masuk Anda.
 
 account.portal.needsanactivesubscriptionbeforeitcanturnonyour = memerlukan langganan aktif sebelum dapat diaktifkan. persetujuan Anda sudah disimpan; siapkan langganan, lalu aktifkan
 
-account.portal.newest = terbaru
+account.portal.newest = terbaru:
 
 account.portal.no = tidak
 
@@ -1168,7 +1168,7 @@ account.portal.passkeyverified = kunci sandi terverifikasi
 
 account.portal.passkeyverifiedcheckyouremailforacodetoo = kunci sandi terverifikasi. periksa email Anda untuk mendapatkan kode juga.
 
-account.portal.pickupwhereyouleftoff = untuk melanjutkan dari bagian terakhir:
+account.portal.pickupwhereyouleftoff = untuk melanjutkan dari tempat Anda berhenti:
 
 account.portal.privacy = privasi
 
@@ -2314,7 +2314,7 @@ account.transparency.lapsed = berakhir
 
 account.transparency.lastactive = · terakhir aktif
 
-account.transparency.lastsignin = · masuk terakhir
+account.transparency.lastsignin = · terakhir masuk
 
 account.transparency.lastused = · terakhir digunakan
 
