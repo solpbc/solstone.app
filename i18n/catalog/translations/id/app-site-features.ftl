@@ -1,4 +1,4 @@
-site.branddayground.abrowserdrawsthemidnightshoweras = browser menggambar hujan meteor tengah malam sebagai jejak diam. tombol ini memutar kilatan sinarnya seperti yang dilakukan aplikasi { $slot-1 } di perangkat Apple.
+site.branddayground.abrowserdrawsthemidnightshoweras = browser menggambar hujan meteor tengah malam sebagai jejak diam. tombol ini memutar kilatan sinarnya seperti yang dilakukan aplikasi { $slot-1 } di perangkat apple.
 
 site.branddayground.appearance = tampilan
 
@@ -370,7 +370,7 @@ site.brandsystem.amemoryyouragentscanworkfrom = ingatan yang dapat digunakan age
 
 site.brandsystem.anobject = benda
 
-site.brandsystem.anobjectisagroundonelogo = benda terdiri atas dasar, satu logo, paling banyak satu grafis, dan paling banyak satu aksen bawaan, dalam paling banyak dua warna.
+site.brandsystem.anobjectisagroundonelogo = benda terdiri atas dasar, satu logo, maksimal satu grafis, dan maksimal satu aksen bawaan, dalam maksimal dua warna.
 
 site.brandsystem.anobjectusesoneortwocolors = benda menggunakan satu atau dua warna, ditambah dasarnya. emas dan oranye milik logo sendiri adalah bagian dari logo, jadi tidak dihitung dalam dua warna tersebut. logo dalam satu warna, baik tinta, nada sewarna, maupun foil, memakai salah satu dari dua warna itu.
 
@@ -534,11 +534,11 @@ site.brandsystem.whatgoesintoyourjournal = apa yang masuk ke jurnal Anda
 
 site.brandsystem.yourjournalisalwaysprivateonlyyours = jurnal Anda selalu pribadi, hanya milik Anda.
 
-site.download.applesiliconm1ornewermacos15 = Apple silicon (M1 atau lebih baru){ $slot-1 }{ $slot-2 } 15 atau yang lebih baru. Mac Intel tidak didukung.{ $slot-3 }
+site.download.applesiliconm1ornewermacos15 = apple silicon (M1 atau lebih baru){ $slot-1 }{ $slot-2 } 15 atau yang lebih baru. Mac Intel tidak didukung.{ $slot-3 }
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.checkitsourstrustsolstoneapp = pastikan ini dari kami: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } menjelaskan catatan bertanda tangan yang kami terbitkan, termasuk rilis jurnal di Mac, { $slot-4 }, dan { $slot-5 }. di { $slot-6 }, { $slot-7 }repositori apt, dnf, dan zypper{ $slot-8 } ditandatangani dengan kunci OpenPGP kami ({ $slot-9 }); kunci berformat armored di { $slot-10 } memiliki file pendamping { $slot-11 } yang ditandatangani oleh kunci rilis platform kami ({ $slot-12 }).
+site.download.checkitsourstrustsolstoneapp = pastikan ini dari kami: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } menjelaskan catatan bertanda tangan yang kami terbitkan, termasuk rilis jurnal di mac, { $slot-4 }, dan { $slot-5 }. di { $slot-6 }, { $slot-7 }repositori apt, dnf, dan zypper{ $slot-8 } ditandatangani dengan kunci OpenPGP kami ({ $slot-9 }); kunci berformat armored di { $slot-10 } memiliki file pendamping { $slot-11 } yang ditandatangani oleh kunci rilis platform kami ({ $slot-12 }).
 
 site.download.linuxappguide = panduan aplikasi { $slot-1 }
 
@@ -556,7 +556,7 @@ site.downloadmac.applesiliconm1ornewer = Apple silicon (M1 atau lebih baru)
 
 site.downloadmac.macos15orlater = { $slot-1 } 15 atau yang lebih baru
 
-site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }sumber terbuka{ $slot-2 }baca kodenya di { $slot-3 }: { $slot-4 }aplikasi { $slot-5 }{ $slot-6 } dan { $slot-7 }jurnal, beserta aplikasi Mac-nya{ $slot-8 }.
+site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }sumber terbuka{ $slot-2 }baca kodenya di { $slot-3 }: { $slot-4 }aplikasi { $slot-5 }{ $slot-6 } dan { $slot-7 }jurnal, beserta aplikasi mac-nya{ $slot-8 }.
 
 site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }pembaruan berjalan sendiri{ $slot-2 }setiap aplikasi memperbarui dirinya melalui kanal bertanda tangannya sendiri.
 
@@ -620,7 +620,7 @@ site.features.amisheardnamecanstillfindthe = nama yang salah didengar tetap dapa
 
 site.features.anagentsmemoriesinthejournal.v2 = kenangan agen di jurnal, masing-masing dengan tombol hapus
 
-site.features.androidwatchwhere = jam tangan Android
+site.features.androidwatchwhere = jam tangan android
 
 site.features.andtwomore = dan dua lagi
 
@@ -646,7 +646,7 @@ site.features.appsoutcap = aplikasi pengelola kata sandi yang sudah dikenal luas
 
 site.features.appsoutpeek = lihat di aplikasi: pengaturan aplikasi yang dikecualikan di aplikasi { $slot-1 } untuk { $slot-2 }
 
-site.features.arecordingstaysonyourwristuntil = mulai sesi di Apple Watch, jam tangan Android, atau jam tangan Garmin Anda, dan apa yang diucapkan masuk ke jurnal Anda melalui ponsel. setiap aplikasi jam tangan dibuat ringan, melakukan sesedikit mungkin. rekaman tetap di pergelangan tangan Anda sampai { $slot-1 }ponsel Anda mengonfirmasi telah menerimanya{ $slot-2 }.
+site.features.arecordingstaysonyourwristuntil = mulai sesi di apple watch, jam tangan android, atau jam tangan Garmin Anda, dan apa yang diucapkan masuk ke jurnal Anda melalui ponsel. setiap aplikasi jam tangan dibuat ringan, melakukan sesedikit mungkin. rekaman tetap di pergelangan tangan Anda sampai { $slot-1 }ponsel Anda mengonfirmasi telah menerimanya{ $slot-2 }.
 
 site.features.asearchforromeo272matchesacross = pencarian untuk Romeo menemukan kecocokan di berbagai hari dalam jurnal demo.
 
@@ -668,11 +668,11 @@ site.features.bydefaultaheadsetmicrophoneisused = secara default, mikrofon heads
 
 site.features.calendarsstartoff = kalender awalnya nonaktif{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk Mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di Mac, Windows, dan Linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di mac, windows, dan linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
 
 site.features.checkingandleaving = memeriksa dan berhenti memakai
 
-site.features.chooseafolderonyourcomputerphone = pilih folder di komputer, ponsel, atau tablet Anda, dan setiap perubahan di dalamnya masuk ke jurnal Anda. untuk jenis file yang Anda pilih, seperti catatan, dokumen, tangkapan layar, dan foto, isinya juga ikut masuk. di Mac, Windows, Linux, dan Android, folder foto memungkinkan jurnal Anda memilih foto mana yang akan dimasukkan pada hari foto itu diambil. menghapus dari jurnal Anda tidak pernah menyentuh folder tersebut.
+site.features.chooseafolderonyourcomputerphone = pilih folder di komputer, ponsel, atau tablet Anda, dan setiap perubahan di dalamnya masuk ke jurnal Anda. untuk jenis file yang Anda pilih, seperti catatan, dokumen, tangkapan layar, dan foto, isinya juga ikut masuk. di mac, windows, linux, dan android, folder foto memungkinkan jurnal Anda memilih foto mana yang akan dimasukkan pada hari foto itu diambil. menghapus dari jurnal Anda tidak pernah menyentuh folder tersebut.
 
 site.features.choosewhichappsarekeptout = pilih aplikasi mana yang tidak disertakan{ $slot-1 }#{ $slot-2 }
 
@@ -706,7 +706,7 @@ site.features.connectgmailoranotherimapmailbox = hubungkan { $slot-1 }, akun Out
 
 site.features.connectgranolawithyourownpersonalapi = hubungkan { $slot-1 } dengan kunci API pribadi Anda sendiri, yang disertakan dalam { $slot-2 } Business dan Enterprise. rapat Anda masuk bersama transkrip, ringkasan, dan catatan pribadinya, dan rapat baru maupun yang diedit menyusul dalam satu jam. jurnal Anda menggunakan kunci tersebut hanya untuk membaca rapat Anda dari { $slot-3 }.
 
-site.features.deletearecordinganimportora = hapus rekaman, { $slot-1 }impor{ $slot-2 }, atau rentang waktu, dan semuanya masuk ke Tong Sampah. satu rentang waktu menghapus semua yang ada pada rentang itu. jurnal Anda menulis ulang aktivitasnya serta tulisan tentang hari dan minggu itu dari apa yang tersisa. di Mac dan { $slot-3 }, saat Anda menghapus permanen dari Tong Sampah, Anda juga dapat menghapusnya dari { $slot-4 }cadangan Anda{ $slot-5 }, sehingga pemulihan tidak dapat mengembalikannya.
+site.features.deletearecordinganimportora = hapus rekaman, { $slot-1 }impor{ $slot-2 }, atau rentang waktu, dan semuanya masuk ke Tong Sampah. satu rentang waktu menghapus semua yang ada pada rentang itu. jurnal Anda menulis ulang aktivitasnya serta tulisan tentang hari dan minggu itu dari apa yang tersisa. di mac dan { $slot-3 }, saat Anda menghapus permanen dari Tong Sampah, Anda juga dapat menghapusnya dari { $slot-4 }cadangan Anda{ $slot-5 }, sehingga pemulihan tidak dapat mengembalikannya.
 
 site.features.deletingreacheswhatwasmadefromit = penghapusan menjangkau apa yang dibuat darinya{ $slot-1 }#{ $slot-2 }
 
@@ -752,7 +752,7 @@ site.features.importedtranscriptskeeptheirownwordsand = transkrip yang diimpor m
 
 site.features.ittakesinthewordsona.v2 = ekstensi ini menerima kata-kata di halaman dan perubahannya, dan semuanya masuk ke jurnal Anda. ekstensi ini membuang kata pencarian dan detail masuk dari alamat web, dan tidak pernah berjalan di jendela pribadi.
 
-site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Thai, Hindi, Telugu, Burma, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di Windows, Linux, iPhone, iPad, atau Android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
+site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Thai, Hindi, Telugu, Burma, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di windows, linux, iphone, ipad, atau android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
 
 site.features.languageshead = solstone dalam bahasa Anda
 
@@ -770,7 +770,7 @@ site.features.listinginside = di dalam
 
 site.features.localconfidentialprocessingoryourownmodel = lokal, pemrosesan rahasia, atau model Anda sendiri. lokal aktif.
 
-site.features.lockbody = atur PIN untuk dasbor Anda, atau buka dengan sidik jari, wajah, atau kata sandi di Mac, Windows, Android, iPhone, dan iPad. ini untuk berjaga jika seseorang mengambil ponsel Anda atau duduk di depan komputer Anda. apa yang Anda bagikan tetap masuk ke jurnal Anda, dan agen Anda tetap bekerja.
+site.features.lockbody = atur PIN untuk dasbor Anda, atau buka dengan sidik jari, wajah, atau kata sandi di mac, windows, android, iphone, dan ipad. ini untuk berjaga jika seseorang mengambil ponsel Anda atau duduk di depan komputer Anda. apa yang Anda bagikan tetap masuk ke jurnal Anda, dan agen Anda tetap bekerja.
 
 site.features.lockhead = kunci dasbor Anda
 
@@ -778,7 +778,7 @@ site.features.lunchmoneybody = hubungkan Lunch Money dengan token API Anda sendi
 
 site.features.lunchmoneyhead = transaksi Lunch Money Anda
 
-site.features.macbrowserextension = { $slot-1 }Mac{ $slot-2 } · ekstensi browser
+site.features.macbrowserextension = { $slot-1 }mac{ $slot-2 } · ekstensi browser
 
 site.features.n13mayreadingsandcountsasthey = 13 Mei: pengukuran dan jumlah, apa adanya saat masuk.
 
@@ -800,7 +800,7 @@ site.features.onedayofthedemojournalas = satu hari di jurnal demo, sebagai folde
 
 site.features.onlinuxonlyyourowndesktop = di { $slot-1 }, hanya desktop Anda sendiri{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = di Mac dan { $slot-1 }, aplikasi yang Anda kecualikan { $slot-2 }tidak pernah muncul di gambar layar Anda{ $slot-3 }. aplikasi pengelola kata sandi yang sudah dikenal luas dikecualikan sejak awal.
+site.features.onmacandwindowsappsyouleave = di mac dan { $slot-1 }, aplikasi yang Anda kecualikan { $slot-2 }tidak pernah muncul di gambar layar Anda{ $slot-3 }. aplikasi pengelola kata sandi yang sudah dikenal luas dikecualikan sejak awal.
 
 site.features.onthesamecomputeronyourown = di komputer yang sama, di jaringan Anda sendiri, di { $slot-1 }, atau di alamat milik Anda sendiri. { $slot-2 }hubungkan agen{ $slot-3 }.
 
@@ -810,7 +810,7 @@ site.features.onyourownvpnorthroughprivatexd61cceae = di VPN Anda sendiri, atau 
 
 site.features.peoplewiththephotoyouchoose = orang, dengan foto yang Anda pilih{ $slot-1 }#{ $slot-2 }
 
-site.features.photosbody = hubungkan perpustakaan Foto di Mac, iPhone, atau iPad Anda. aplikasi hanya membaca detail foto terlebih dahulu, Anda memilih seberapa jauh ke belakang, dan jurnal Anda hanya memasukkan foto yang dipilihnya dari hari-hari Anda. foto tersembunyi tidak pernah dibaca, dan tidak ada yang berubah di perpustakaan Anda.
+site.features.photosbody = hubungkan perpustakaan Foto di mac, iphone, atau ipad Anda. aplikasi hanya membaca detail foto terlebih dahulu, Anda memilih seberapa jauh ke belakang, dan jurnal Anda hanya memasukkan foto yang dipilihnya dari hari-hari Anda. foto tersembunyi tidak pernah dibaca, dan tidak ada yang berubah di perpustakaan Anda.
 
 site.features.photoshead = perpustakaan foto Anda, tanpa menyalin semuanya
 
@@ -922,7 +922,7 @@ site.features.streamingvideostepsaside = video streaming dilewati{ $slot-1 }#{ $
 
 site.features.switchingjournalsneverloseswhatson = berganti jurnal tidak pernah menghilangkan apa yang ada di perangkat{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = impor foto dari arsip Google Takeout di aplikasi solstone untuk Mac, Windows, atau Linux tanpa menyalin seluruh ekspor. aplikasi memindai bagian-bagian ZIP atau TGZ, atau folder yang sudah diekstrak, di tempatnya, dan jurnal Anda hanya memasukkan foto berkesan yang dipilihnya. ekspor Anda tetap di tempatnya sebagai salinan utama.
+site.features.takeoutphotosbody = impor foto dari arsip Google Takeout di aplikasi solstone untuk mac, windows, atau linux tanpa menyalin seluruh ekspor. aplikasi memindai bagian-bagian ZIP atau TGZ, atau folder yang sudah diekstrak, di tempatnya, dan jurnal Anda hanya memasukkan foto berkesan yang dipilihnya. ekspor Anda tetap di tempatnya sebagai salinan utama.
 
 site.features.takeoutphotoshead = foto Google Takeout, dipindai di tempatnya
 
@@ -1014,7 +1014,7 @@ site.features.toyourownstorageorstoragesol = ke penyimpanan Anda sendiri atau pe
 
 site.features.tryvoicescalendarwindowsdelete = coba suara, kalender, { $slot-1 }, hapus
 
-site.features.turnitonandeachnewrecording = aktifkan, dan setiap rekaman baru diperiksa terhadap suara Anda yang tersimpan. bagian yang hanya berisi suara orang lain tidak disertakan sebelum ada proses lain yang mengolahnya.
+site.features.turnitonandeachnewrecording = aktifkan, dan setiap rekaman baru dicocokkan dengan suara Anda yang tersimpan. bagian yang hanya berisi suara orang lain tidak disertakan sebelum ada proses lain yang mengolahnya.
 
 site.features.turnitonandstretcheswhereonly = aktifkan, dan bagian yang hanya berisi suara orang lain tidak disertakan sebelum ada proses lain yang mengolahnya.
 
@@ -1046,7 +1046,7 @@ site.features.whennetflixdisneyorprimevideois = saat Netflix, Disney+, atau Prim
 
 site.features.whereabackupgoesanditsrecovery = lokasi tujuan cadangan, dan kunci pemulihannya.
 
-site.features.whileasiteyouvelistedis = selama situs yang Anda cantumkan tampil di layar di { $slot-1 }, { $slot-2 }, Edge, atau Brave, aplikasi { $slot-3 } untuk Mac dapat mengecualikan browser itu dari apa yang diterimanya.
+site.features.whileasiteyouvelistedis = selama situs yang Anda cantumkan tampil di layar di { $slot-1 }, { $slot-2 }, Edge, atau Brave, aplikasi { $slot-3 } untuk mac dapat mengecualikan browser itu dari apa yang diterimanya.
 
 site.features.whosaidwhatworkedoutstepby = siapa mengucapkan apa, ditentukan langkah demi langkah{ $slot-1 }#{ $slot-2 }
 
@@ -1124,13 +1124,13 @@ site.featurescustody.available = tersedia
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = sebelum apa pun dikirim, aplikasi { $slot-1 } untuk { $slot-2 } memeriksa apakah masih dipasangkan dengan jurnal yang sama, dan pengiriman yang sudah dimulai tidak pernah dibatalkan.
 
-site.featurescustody.checkseachfileagainst = memeriksa setiap file terhadap
+site.featurescustody.checkseachfileagainst = mencocokkan setiap file dengan
 
 site.featurescustody.checksitsowncopyagain = memeriksa salinannya sendiri lagi
 
 site.featurescustody.eachfilegoestoyourjournalwith = setiap file dikirim ke jurnal Anda beserta sidik jarinya.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = setiap file diberi sidik jari dengan { $slot-1 } di perangkat. jurnal Anda memeriksa setiap file terhadap sidik jarinya sebelum menulisnya jika dapat, dan melaporkan setiap file dengan salah satu dari tiga status: { $slot-2 }, { $slot-3 } (sudah ada salinan file persis sama ini), atau { $slot-4 }. hanya dua status pertama yang mengizinkan perangkat menghapus salinannya, dan sebelum melakukannya, perangkat memeriksa bahwa filenya sendiri masih cocok dengan sidik jari yang dikirimnya.
+site.featurescustody.eachfileisfingerprintedwithsha256 = setiap file diberi sidik jari dengan { $slot-1 } di perangkat. jurnal Anda mencocokkan setiap file dengan sidik jarinya sebelum menulisnya jika dapat, dan melaporkan setiap file dengan salah satu dari tiga status: { $slot-2 }, { $slot-3 } (sudah ada salinan file persis sama ini), atau { $slot-4 }. hanya dua status pertama yang mengizinkan perangkat menghapus salinannya, dan sebelum melakukannya, perangkat memeriksa bahwa filenya sendiri masih cocok dengan sidik jari yang dikirimnya.
 
 site.featurescustody.eachfiletheapptakesinwaits = setiap file yang diterima aplikasi menunggu di komputer sampai jurnal Anda mengonfirmasinya.
 
@@ -1150,7 +1150,7 @@ site.featurescustody.howadevicehandsfilestoyour = cara perangkat menyerahkan fil
 
 site.featurescustody.howitschecked = cara pemeriksaannya
 
-site.featurescustody.howthesolstoneappformacreads = cara aplikasi { $slot-1 } untuk Mac membaca jawabannya sebelum menghapus apa pun
+site.featurescustody.howthesolstoneappformacreads = cara aplikasi { $slot-1 } untuk mac membaca jawabannya sebelum menghapus apa pun
 
 site.featurescustody.howyourjournalcheckseachfileand = cara jurnal Anda memeriksa setiap file dan memilih jawabannya
 
@@ -1166,7 +1166,7 @@ site.featurescustody.itreportsoneveryfilewrittenalready = jurnal melaporkan seti
 
 site.featurescustody.itsfingerprintthenwritesitifit = sidik jarinya, lalu menulisnya jika dapat
 
-site.featurescustody.macwindowslinux = Mac, { $slot-1 }, { $slot-2 }
+site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
 site.featurescustody.n1takenin = 1. diterima
 
@@ -1222,7 +1222,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = ditulis · sudah ada
 
 site.featurescustody.yourjournal = jurnal Anda
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }jurnal Anda{ $slot-2 } memeriksa setiap file terhadap sidik jarinya, lalu menulisnya jika dapat.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }jurnal Anda{ $slot-2 } mencocokkan setiap file dengan sidik jarinya, lalu menulisnya jika dapat.
 
 site.index.adaysactivitieswiththeafternoonofthe = aktivitas satu hari di jurnal demo, dengan ringkasan tentang mengukir tiga perahu kulit kayu, koreksi William, dan tautan tempat untuk Clopton Bridge
 
@@ -1326,7 +1326,7 @@ site.index.thejournalyouvealways = jurnal yang selalu Anda inginkan, tersimpan u
 
 site.index.thesolstoneapponeachdevicefrom = aplikasi { $slot-1 } di setiap perangkat, dari versi yang sudah dirilis. { $slot-2 } dan { $slot-3 } ditampilkan dengan data uji.
 
-site.index.thesolstonemenuona = menu { $slot-1 } di Mac: terhubung, semua sudah terkini, jeda, buka Pengaturan, buka jurnal, tentang { $slot-2 }, periksa pembaruan, tutup { $slot-3 }
+site.index.thesolstonemenuona = menu { $slot-1 } di mac: terhubung, semua sudah terkini, jeda, buka Pengaturan, buka jurnal, tentang { $slot-2 }, periksa pembaruan, tutup { $slot-3 }
 
 site.index.thewholeansweraasitcameback = seluruh jawaban, sebagaimana dikembalikan
 
@@ -1348,9 +1348,9 @@ site.install.addthesignedrepositoryforyourdistribution = tambahkan repositori be
 
 site.install.alreadyhaveoneaddthesolstoneapp = sudah punya? tambahkan aplikasi { $slot-1 } di komputer lain atau ponsel Anda.
 
-site.install.alreadyhavesolstonefortmux = sudah punya { $slot-1 } untuk tmux? di Mac, atau jika Anda menyiapkannya secara manual dari panduannya, tambahkan aplikasi { $slot-2 } dan aktifkan terminal; aplikasi akan bertanya sebelum memindahkannya ke dalamnya. jika tidak begitu, di { $slot-3 }, jalankan { $slot-4 } dan perintah itu akan bertanya sebelum memindahkannya ke aplikasi { $slot-5 }. tidak ada perintah { $slot-6 } di komputer itu? jalankan { $slot-7 } saja.
+site.install.alreadyhavesolstonefortmux = sudah punya { $slot-1 } untuk tmux? di mac, atau jika Anda menyiapkannya secara manual dari panduannya, tambahkan aplikasi { $slot-2 } dan aktifkan terminal; aplikasi akan bertanya sebelum memindahkannya ke dalamnya. jika tidak begitu, di { $slot-3 }, jalankan { $slot-4 } dan perintah itu akan bertanya sebelum memindahkannya ke aplikasi { $slot-5 }. tidak ada perintah { $slot-6 } di komputer itu? jalankan { $slot-7 } saja.
 
-site.install.anapplesiliconmacm1ornewer = Mac Apple silicon (M1 atau lebih baru) dengan { $slot-1 } 15 atau yang lebih baru. Mac Intel tidak didukung.
+site.install.anapplesiliconmacm1ornewer = mac apple silicon (M1 atau lebih baru) dengan { $slot-1 } 15 atau yang lebih baru. mac Intel tidak didukung.
 
 site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
@@ -1358,13 +1358,13 @@ site.install.connecttoyourjournal = hubungkan ke jurnal Anda
 
 site.install.copycommands = salin perintah
 
-site.install.copyisunavailablehereselectthetext = penyalinan tidak tersedia di sini. pilih teks di atas dan salin dari menu perangkat Anda, atau tekan Ctrl+C (⌘C di Mac).
+site.install.copyisunavailablehereselectthetext = penyalinan tidak tersedia di sini. pilih teks di atas dan salin dari menu perangkat Anda, atau tekan Ctrl+C (⌘C di mac).
 
 site.install.getthejournalforwindows = dapatkan jurnal untuk { $slot-1 }
 
 site.install.ifyouinstalledonlyonepackagerun = jika Anda hanya menginstal satu paket, jalankan hanya bagian perintah untuk paket itu. pengelola paket Anda memperbarui apa yang Anda instal setiap kali Anda meningkatkan versi sistem Anda.
 
-site.install.iosoripados26orlaterfree = iOS atau iPadOS 26 atau yang lebih baru. gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }.
+site.install.iosoripados26orlaterfree = ios atau ipados 26 atau yang lebih baru. gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }.
 
 site.install.journal = jurnal
 
@@ -1380,13 +1380,13 @@ site.install.onlinuxfromjournal2082 = { $slot-1 }di { $slot-2 }:{ $slot-3 } mula
 
 site.install.onopensuse = di openSUSE:
 
-site.install.openyourjournalthenopen = buka jurnal Anda, lalu buka { $slot-1 }agen{ $slot-2 }. di Mac atau di { $slot-3 }, pilih { $slot-4 }buka jurnal Anda{ $slot-5 } di aplikasi jurnal. di { $slot-6 }, { $slot-7 } langsung membuka halaman itu.
+site.install.openyourjournalthenopen = buka jurnal Anda, lalu buka { $slot-1 }agen{ $slot-2 }. di mac atau di { $slot-3 }, pilih { $slot-4 }buka jurnal Anda{ $slot-5 } di aplikasi jurnal. di { $slot-6 }, { $slot-7 } langsung membuka halaman itu.
 
-site.install.partofthesolstoneapp = bagian dari aplikasi { $slot-1 } di Mac dan { $slot-2 }, untuk komputer dengan tmux di dalamnya dan jurnal yang sudah disiapkan.
+site.install.partofthesolstoneapp = bagian dari aplikasi { $slot-1 } di mac dan { $slot-2 }, untuk komputer dengan tmux di dalamnya dan jurnal yang sudah disiapkan.
 
 site.install.preferaptdnforzypper = lebih suka apt, dnf, atau zypper?
 
-site.install.setupyourjournalonamac = siapkan jurnal Anda di komputer Mac, { $slot-1 }, atau { $slot-2 } milik Anda, lalu tambahkan aplikasi { $slot-3 }.
+site.install.setupyourjournalonamac = siapkan jurnal Anda di komputer mac, { $slot-1 }, atau { $slot-2 } milik Anda, lalu tambahkan aplikasi { $slot-3 }.
 
 site.install.solstoneonyourphoneortablet = { $slot-1 } di ponsel atau tablet Anda →
 
@@ -1414,7 +1414,7 @@ site.install.thenopensolstonefromyour = lalu buka { $slot-1 } dari menu aplikasi
 
 site.install.thesolstoneappforlinux = aplikasi { $slot-1 } untuk { $slot-2 }
 
-site.install.thesolstoneappformac = aplikasi { $slot-1 } untuk Mac
+site.install.thesolstoneappformac = aplikasi { $slot-1 } untuk mac
 
 site.install.turnonterminalinthe = aktifkan terminal di pengaturan aplikasi { $slot-1 } dan aplikasi akan menerima sesi tmux Anda, dan semuanya masuk ke jurnal Anda. di komputer { $slot-2 } tanpa desktop, aplikasi berjalan dengan terminal saja. di sana, pasangkan dengan jurnal Anda, lalu jalankan { $slot-3 }.
 
@@ -1446,7 +1446,7 @@ site.join.privacy = bagian dari tautan ini yang menyebut ruang tersebut tetap be
 
 site.join.title = undangan kenangan bersama · solstone
 
-site.mobile.freeontheappstorewhereit = gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }. memerlukan iOS atau iPadOS 26 atau yang lebih baru. aplikasi { $slot-3 } untuk { $slot-4 } sudah disertakan dan memerlukan watchOS 26 atau yang lebih baru.
+site.mobile.freeontheappstorewhereit = gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }. memerlukan ios atau ipados 26 atau yang lebih baru. aplikasi { $slot-3 } untuk { $slot-4 } sudah disertakan dan memerlukan watchos 26 atau yang lebih baru.
 
 site.mobile.getthesolstoneapponyourphone = dapatkan aplikasi { $slot-1 } di ponsel atau tablet Anda. di { $slot-2 } dan { $slot-3 }, gratis di { $slot-4 }, tempat aplikasi ini tercantum sebagai { $slot-5 }. di { $slot-6 }, gratis di { $slot-7 }. apa yang Anda bagikan masuk ke jurnal Anda, dan jurnal Anda selalu pribadi, hanya milik Anda.
 
@@ -1456,7 +1456,7 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } di ponsel atau tablet Anda
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } di ponsel atau tablet Anda · { $slot-2 }, { $slot-3 }, dan { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = aplikasi { $slot-1 } di ponsel atau tablet Anda dipasangkan dengan jurnal Anda di komputer Mac, { $slot-2 }, atau { $slot-3 } milik Anda. siapkan jika belum; di situlah kenangan Anda tersimpan. { $slot-4 }mulai{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = aplikasi { $slot-1 } di ponsel atau tablet Anda dipasangkan dengan jurnal Anda di komputer mac, { $slot-2 }, atau { $slot-3 } milik Anda. siapkan jika belum; di situlah kenangan Anda tersimpan. { $slot-4 }mulai{ $slot-5 }
 
 site.n404.brand = merek
 
@@ -1468,7 +1468,7 @@ site.pagedownload.androidfromus = { $slot-1 } (dari kami)
 
 site.pagedownload.architecture = arsitektur
 
-site.pagedownload.bothmacapps = kedua aplikasi Mac
+site.pagedownload.bothmacapps = kedua aplikasi mac
 
 site.pagedownload.checkit = periksa
 
@@ -1488,7 +1488,7 @@ site.pagedownload.keepsyourjournal = menyimpan jurnal Anda
 
 site.pagedownload.linux = { $slot-1 }
 
-site.pagedownload.mac = Mac
+site.pagedownload.mac = mac
 
 site.pagedownload.notshown = tidak ditampilkan
 
@@ -1552,7 +1552,7 @@ site.pagedownloadandroid.phoneswithoutgoogleplayservices = ponsel tanpa layanan 
 
 site.pagedownloadandroid.playprotect = Play Protect
 
-site.pagedownloadandroid.soalargefileyouimportcan = agar file besar yang Anda impor dapat terus dikirim ke jurnal Anda saat Anda berada di aplikasi lain, dengan notifikasi yang menampilkan progresnya dan memungkinkan Anda membatalkannya. Android 14 dan yang lebih baru menggunakannya.
+site.pagedownloadandroid.soalargefileyouimportcan = agar file besar yang Anda impor dapat terus dikirim ke jurnal Anda saat Anda berada di aplikasi lain, dengan notifikasi yang menampilkan progresnya dan memungkinkan Anda membatalkannya. android 14 dan yang lebih baru menggunakannya.
 
 site.pagedownloadandroid.soaplacecansitalongsidewhat = agar tempat dapat disertakan di samping apa yang diterima aplikasi, di jurnal Anda. aplikasi hanya meminta lokasi perkiraan, tidak pernah meminta lokasi akurat.
 
@@ -1614,21 +1614,21 @@ site.pagedownloadjournal.alreadyhavethejournalapp = sudah punya aplikasi jurnal?
 
 site.pagedownloadjournal.applesiliconm1ornewermacos15 = Apple silicon (M1 atau lebih baru), { $slot-1 } 15 atau yang lebih baru
 
-site.pagedownloadjournal.downloadthejournalappformac = unduh aplikasi jurnal untuk Mac
+site.pagedownloadjournal.downloadthejournalappformac = unduh aplikasi jurnal untuk mac
 
-site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = unduh jurnal untuk Mac Apple silicon, aplikasi dock tersendiri: ingatan, tempat semua yang diterima aplikasi { $slot-1 } masuk. simpan jurnal Anda di Mac Anda, cadangkan seperti folder lainnya. sumber terbuka.
+site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = unduh jurnal untuk mac Apple silicon, aplikasi dock tersendiri: ingatan, tempat semua yang diterima aplikasi { $slot-1 } masuk. simpan jurnal Anda di mac Anda, cadangkan seperti folder lainnya. sumber terbuka.
 
 site.pagedownloadjournal.justthesolstoneapp = hanya aplikasi { $slot-1 }
 
 site.pagedownloadjournal.openthejournalappandchooseupdates = buka aplikasi jurnal dan pilih { $slot-1 }pembaruan{ $slot-2 } di bilah sampingnya untuk memeriksa pembaruan.
 
-site.pagedownloadjournal.thejournalisthememoryitsown = jurnal adalah ingatannya, aplikasi dock tersendiri, ditandatangani dan dinotarisasi. unduh untuk Mac Apple silicon.
+site.pagedownloadjournal.thejournalisthememoryitsown = jurnal adalah ingatannya, aplikasi dock tersendiri, ditandatangani dan dinotarisasi. unduh untuk mac Apple silicon.
 
 site.pagedownloadjournal.thejournalisunavailablewhiletheapp = jurnal tidak tersedia saat aplikasi dimulai ulang. setelah terbuka, pilih { $slot-1 }buka jurnal Anda{ $slot-2 } dan periksa versinya di detail statusnya.
 
-site.pagedownloadjournal.thisisthejournalappwhereyour = ini adalah { $slot-1 }aplikasi jurnal{ $slot-2 }, tempat jurnal Anda berada. ini aplikasi terpisah dari aplikasi { $slot-3 }: buka aplikasi ini, dan saat dijalankan pertama kali ia memberi tempat bagi jurnal Anda dan menandainya sebagai milik Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-4 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? Anda memerlukan keduanya, dan { $slot-5 }kedua aplikasi Mac tersedia dalam satu unduhan{ $slot-6 }.
+site.pagedownloadjournal.thisisthejournalappwhereyour = ini adalah { $slot-1 }aplikasi jurnal{ $slot-2 }, tempat jurnal Anda berada. ini aplikasi terpisah dari aplikasi { $slot-3 }: buka aplikasi ini, dan saat dijalankan pertama kali ia memberi tempat bagi jurnal Anda dan menandainya sebagai milik Anda. memerlukan mac Apple silicon (M1 atau lebih baru) dengan { $slot-4 } 15 atau yang lebih baru; mac Intel tidak didukung. menyiapkan mac baru? Anda memerlukan keduanya, dan { $slot-5 }kedua aplikasi mac tersedia dalam satu unduhan{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di { $slot-1 }Applications{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap mempertahankan jurnal Anda beserta lokasi yang sudah dipilih untuknya. jurnal Anda berada di luar aplikasi.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal unduhan ini secara manual, tutup aplikasi jurnal, buka disk image yang diunduh, ganti aplikasi jurnal di folder { $slot-1 }Aplikasi{ $slot-2 }, lalu buka lagi. mengganti aplikasi tetap mempertahankan jurnal Anda beserta lokasi yang sudah dipilih untuknya. jurnal Anda berada di luar aplikasi.
 
 site.pagedownloadjournalwindows.afteritinstalls = setelah terinstal
 
@@ -1664,13 +1664,13 @@ site.pagedownloadjournalwindows.yourjournalonawindowspcyou = jurnal Anda, di PC 
 
 site.pagedownloadmac.afteryouopenthedownload = setelah Anda membuka unduhan
 
-site.pagedownloadmac.bothmacappsonedownload = kedua aplikasi Mac, satu unduhan
+site.pagedownloadmac.bothmacappsonedownload = kedua aplikasi mac, satu unduhan
 
-site.pagedownloadmac.bothmacappsonedownloadsolstone = kedua aplikasi Mac, satu unduhan · { $slot-1 }
+site.pagedownloadmac.bothmacappsonedownloadsolstone = kedua aplikasi mac, satu unduhan · { $slot-1 }
 
-site.pagedownloadmac.comingbackforoneapponits = kembali hanya untuk satu aplikasi, atau menyiapkan Mac kedua.
+site.pagedownloadmac.comingbackforoneapponits = kembali hanya untuk satu aplikasi, atau menyiapkan mac kedua.
 
-site.pagedownloadmac.downloadbothformac = unduh keduanya untuk Mac
+site.pagedownloadmac.downloadbothformac = unduh keduanya untuk mac
 
 site.pagedownloadmac.downloadthestandalonejournalapp = unduh aplikasi jurnal mandiri
 
@@ -1682,31 +1682,31 @@ site.pagedownloadmac.installbothappsthenopeneitherone = instal kedua aplikasi, l
 
 site.pagedownloadmac.justoneofthem = hanya salah satunya
 
-site.pagedownloadmac.keepsyourjournalonyourmac = menyimpan jurnal Anda di Mac Anda.
+site.pagedownloadmac.keepsyourjournalonyourmac = menyimpan jurnal Anda di mac Anda.
 
 site.pagedownloadmac.onecommandeitherapporboth = satu perintah, salah satu aplikasi atau keduanya
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = satu unduhan, dua aplikasi. aplikasi { $slot-1 } menerima apa yang Anda bagikan, dan jurnal Anda mengingatnya, di Mac milik Anda.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = satu unduhan, dua aplikasi. aplikasi { $slot-1 } menerima apa yang Anda bagikan, dan jurnal Anda mengingatnya, di mac milik Anda.
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = satu unduhan, dua aplikasi: aplikasi { $slot-1 } dan aplikasi jurnal, ditandatangani dan dinotarisasi, untuk Mac Apple silicon.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = satu unduhan, dua aplikasi: aplikasi { $slot-1 } dan aplikasi jurnal, ditandatangani dan dinotarisasi, untuk mac Apple silicon.
 
 site.pagedownloadmac.remembers = remembers
 
 site.pagedownloadmac.runsinyourmenubarwhatyou = berjalan di bilah menu Anda. apa yang Anda bagikan dengannya masuk ke jurnal Anda.
 
-site.pagedownloadmac.settingupajournalonamac = menyiapkan jurnal di Mac yang selalu berada di rumah
+site.pagedownloadmac.settingupajournalonamac = menyiapkan jurnal di mac yang selalu berada di rumah
 
 site.pagedownloadmac.thejournalapp = aplikasi jurnal
 
 site.pagedownloadmac.thejournalapponly = hanya aplikasi jurnal
 
-site.pagedownloadmac.thesimplesetupisbothonone = penyiapan sederhananya adalah keduanya di satu Mac. keduanya juga berfungsi terpisah: jurnal Anda dapat berada di Mac yang selalu aktif di rumah sementara aplikasi { $slot-1 } berjalan di laptop Anda.
+site.pagedownloadmac.thesimplesetupisbothonone = penyiapan sederhananya adalah keduanya di satu mac. keduanya juga berfungsi terpisah: jurnal Anda dapat berada di mac yang selalu aktif di rumah sementara aplikasi { $slot-1 } berjalan di laptop Anda.
 
 site.pagedownloadmac.thesolstoneapp = aplikasi { $slot-1 }
 
 site.pagedownloadmac.thesolstoneapponly = hanya aplikasi { $slot-1 }
 
-site.pagedownloadmac.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan, dan aplikasi jurnal menyimpan jurnal Anda, di Mac milik Anda.
+site.pagedownloadmac.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan, dan aplikasi jurnal menyimpan jurnal Anda, di mac milik Anda.
 
 site.pagedownloadmac.useinstallsh = gunakan install.sh
 
@@ -1716,11 +1716,11 @@ site.pagedownloadmac.yourjournalalreadylivesonanothermachine = jurnal Anda sudah
 
 site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = unduh aplikasi { $slot-1 } untuk Mac Apple silicon. aplikasi ini menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. sumber terbuka.
 
-site.pagedownloadmacos.downloadthesolstoneappformac = unduh aplikasi { $slot-1 } untuk Mac
+site.pagedownloadmacos.downloadthesolstoneappformac = unduh aplikasi { $slot-1 } untuk mac
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di Mac Apple silicon Anda, dan semuanya masuk ke jurnal Anda. unduh aplikasi { $slot-2 } untuk Mac.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di mac Apple silicon Anda, dan semuanya masuk ke jurnal Anda. unduh aplikasi { $slot-2 } untuk mac.
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di Mac Anda, dan semuanya masuk ke jurnal Anda. memerlukan Mac Apple silicon (M1 atau lebih baru) dengan { $slot-2 } 15 atau yang lebih baru; Mac Intel tidak didukung. menyiapkan Mac baru? { $slot-3 }dapatkan kedua aplikasi Mac dalam satu unduhan{ $slot-4 }, sehingga apa yang diterima aplikasi { $slot-5 } memiliki tempat tujuan.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya di mac Anda, dan semuanya masuk ke jurnal Anda. memerlukan mac Apple silicon (M1 atau lebih baru) dengan { $slot-2 } 15 atau yang lebih baru; mac Intel tidak didukung. menyiapkan mac baru? { $slot-3 }dapatkan kedua aplikasi mac dalam satu unduhan{ $slot-4 }, sehingga apa yang diterima aplikasi { $slot-5 } memiliki tempat tujuan.
 
 site.pageinstall.addthedesktopapp = tambahkan aplikasi desktop
 
@@ -1742,7 +1742,7 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = agen mana pun yang menduku
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = bawa kunci penyedia Anda sendiri ({ $slot-1 }, Gemini, atau GPT), atau gunakan endpoint yang kompatibel dengan { $slot-2 } yang Anda jalankan. penyedia Anda melihat apa yang dikirim jurnal Anda untuk pemikiran, berdasarkan ketentuannya sendiri, dan Anda membayarnya langsung. { $slot-3 } tidak pernah berada di jalurnya.
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }pastikan ini dari kami.{ $slot-2 } kedua aplikasi Mac ditandatangani oleh { $slot-3 } dan dinotarisasi oleh Apple. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }pastikan ini dari kami.{ $slot-2 } kedua aplikasi mac ditandatangani oleh { $slot-3 } dan dinotarisasi oleh Apple. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
 site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }pastikan ini dari kami.{ $slot-2 } { $slot-3 } mencantumkan { $slot-4 } sebagai pengembang. mendapatkannya langsung dari kami? { $slot-5 }periksa sendiri unduhannya{ $slot-6 }.
 
@@ -1766,11 +1766,11 @@ site.pageinstall.choosewhatyoushare = pilih apa yang Anda bagikan
 
 site.pageinstall.chooseyourplatform = pilih platform Anda
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill agen pemrograman:{ $slot2 } di Mac, { $slot3 }, dan { $slot4 }, penyiapan menginstal skill { $slot5 } di { $slot6 }, { $slot7 }, { $slot8 }, dan { $slot9 } di mana pun folder agen ada. saat dimulai, jurnal menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, dan tidak menginstalnya lagi jika Anda sudah mencopot atau menghapusnya. skill ini memandu agen Anda untuk terhubung melalui { $slot10 } dengan persetujuan Anda di tampilan agen. di { $slot11 } dan { $slot12 } (atau di terminal admin aplikasi jurnal di Mac), jalankan { $slot13 } untuk memeriksa apakah { $slot14 } lokal siap dan mencetak perintah penyiapan lokal, atau { $slot15 } untuk memeriksa skill yang terinstal.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill agen pemrograman:{ $slot2 } di mac, { $slot3 }, dan { $slot4 }, penyiapan menginstal skill { $slot5 } di { $slot6 }, { $slot7 }, { $slot8 }, dan { $slot9 } di mana pun folder agen ada. saat dimulai, jurnal menyegarkannya dan menambahkannya untuk agen yang baru dikonfigurasi, dan tidak menginstalnya lagi jika Anda sudah mencopot atau menghapusnya. skill ini memandu agen Anda untuk terhubung melalui { $slot10 } dengan persetujuan Anda di tampilan agen. di { $slot11 } dan { $slot12 } (atau di terminal admin aplikasi jurnal di mac), jalankan { $slot13 } untuk memeriksa apakah { $slot14 } lokal siap dan mencetak perintah penyiapan lokal, atau { $slot15 } untuk memeriksa skill yang terinstal.
 
 site.pageinstall.confidentialprocessing = pemrosesan rahasia
 
-site.pageinstall.connecttheapptoajournalon = hubungkan aplikasi ke jurnal di komputer Mac, { $slot-1 }, atau { $slot-2 } Anda. jurnal Anda tetap berada di komputer itu.
+site.pageinstall.connecttheapptoajournalon = hubungkan aplikasi ke jurnal di komputer mac, { $slot-1 }, atau { $slot-2 } Anda. jurnal Anda tetap berada di komputer itu.
 
 site.pageinstall.connectthesolstoneapp = hubungkan aplikasi { $slot-1 }
 
@@ -1796,7 +1796,7 @@ site.pageinstall.forjustonereplaceallwithjournal = untuk salah satu saja, ganti 
 
 site.pageinstall.fromyourterminal = dari terminal Anda
 
-site.pageinstall.getbothmacapps = dapatkan kedua aplikasi Mac
+site.pageinstall.getbothmacapps = dapatkan kedua aplikasi mac
 
 site.pageinstall.getitongoogleplay = Dapatkan di { $slot-1 }
 
@@ -1816,11 +1816,11 @@ site.pageinstall.howsolstonemeworks = cara kerja { $slot-1 }
 
 site.pageinstall.install = instal
 
-site.pageinstall.installandopenthesolstoneappin = instal dan buka aplikasi { $slot-1 }. di Pengaturan, pilih { $slot-2 }jurnal{ $slot-3 } untuk menghubungkan. untuk jurnal di Mac Anda, konfirmasi jurnal yang ditemukannya. ikuti petunjuk yang muncul untuk memilih apa yang Anda bagikan.
+site.pageinstall.installandopenthesolstoneappin = instal dan buka aplikasi { $slot-1 }. di Pengaturan, pilih { $slot-2 }jurnal{ $slot-3 } untuk menghubungkan. untuk jurnal di mac Anda, konfirmasi jurnal yang ditemukannya. ikuti petunjuk yang muncul untuk memilih apa yang Anda bagikan.
 
 site.pageinstall.installbothapps = instal kedua aplikasi
 
-site.pageinstall.installbothmacappswithonecommand = instal kedua aplikasi Mac dengan satu perintah:
+site.pageinstall.installbothmacappswithonecommand = instal kedua aplikasi mac dengan satu perintah:
 
 site.pageinstall.installedthejournalfromtheterminalbefore = sudah menginstal jurnal dari terminal sebelumnya?
 
@@ -1848,7 +1848,7 @@ site.pageinstall.moreaboutsolstoneme = selengkapnya tentang { $slot-1 }
 
 site.pageinstall.nogoogleplaygetitfromus = tidak ada { $slot-1 }? dapatkan dari kami →
 
-site.pageinstall.onamacoronwindowswith = { $slot-1 }di Mac atau di { $slot-2 }, dengan { $slot-3 }{ $slot-4 }, barisnya adalah:
+site.pageinstall.onamacoronwindowswith = { $slot-1 }di mac atau di { $slot-2 }, dengan { $slot-3 }{ $slot-4 }, barisnya adalah:
 
 site.pageinstall.onamacoronwindowswith.v2 = dengan { $slot1 }{ $slot2 }{ $slot3 }, barisnya adalah:
 
@@ -1858,7 +1858,7 @@ site.pageinstall.onesetupsequencetakesyouthroughboth = satu urutan penyiapan mem
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }di { $slot-2 }{ $slot-3 }, menyiapkan jurnal Anda menambahkan skill { $slot-4 } hanya ke { $slot-5 }, { $slot-6 }, atau { $slot-7 } yang sudah disiapkan. setelah menyiapkan agen lain, jalankan { $slot-8 } untuk menambahkannya di sana juga. { $slot-9 } menampilkannya. dengan skill ini, agen di proyek mana pun dapat mencari jurnal Anda, mencari orang, atau membaca transkrip.
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }di Mac:{ $slot-2 } buka aplikasi jurnal dan pilih { $slot-3 }pembaruan{ $slot-4 } di bilah sampingnya. aplikasi { $slot-5 } memiliki panel pembaruannya sendiri di Pengaturan. { $slot-6 }petunjuk memperbarui jurnal secara manual{ $slot-7 }.
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }di mac:{ $slot-2 } buka aplikasi jurnal dan pilih { $slot-3 }pembaruan{ $slot-4 } di bilah sampingnya. aplikasi { $slot-5 } memiliki panel pembaruannya sendiri di Pengaturan. { $slot-6 }petunjuk memperbarui jurnal secara manual{ $slot-7 }.
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }di { $slot-2 }:{ $slot-3 } buka { $slot-4 }journal{ $slot-5 } dari menu Start dan kelola pembaruan di sana.
 
@@ -1868,13 +1868,13 @@ site.pageinstall.onyouriphoneoripad = di { $slot-1 } atau { $slot-2 } Anda
 
 site.pageinstall.onyourlinuxcomputer = di komputer { $slot-1 } Anda
 
-site.pageinstall.onyourmac = di Mac Anda
+site.pageinstall.onyourmac = di mac Anda
 
 site.pageinstall.onyourwindowscomputer = di komputer { $slot-1 } Anda
 
 site.pageinstall.openeitherapp = buka salah satu aplikasi
 
-site.pageinstall.openthedownloadanddragthesolstone = buka unduhan dan seret aplikasi { $slot-1 } serta aplikasi jurnal ke Applications.
+site.pageinstall.openthedownloadanddragthesolstone = buka unduhan dan seret aplikasi { $slot-1 } serta aplikasi jurnal ke folder Aplikasi.
 
 site.pageinstall.openyourjournal = buka jurnal Anda
 
@@ -1900,7 +1900,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = mikrofon dan lokasi Anda
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = mikrofon dan lokasi Anda, masing-masing saat Anda mengaktifkan sumber yang membutuhkannya; kamera, untuk memindai kode pemasangan jurnal Anda atau saat Anda mengaktifkannya sebagai sumber; dan notifikasi saat pertama kali Anda mulai berbagi.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = mikrofon untuk audio, dan { $slot-1 }Rekaman Layar { $slot-2 } Audio Sistem{ $slot-3 } untuk layar dan suara yang diputar Mac Anda. aplikasi juga meminta izin untuk mencari perangkat di jaringan lokal Anda, sehingga aplikasi { $slot-4 } dapat menemukan jurnal Anda.
+site.pageinstall.themicrophoneforaudioandscreensystem = mikrofon untuk audio, dan { $slot-1 }Rekaman Layar { $slot-2 } Audio Sistem{ $slot-3 } untuk layar dan suara yang diputar mac Anda. aplikasi juga meminta izin untuk mencari perangkat di jaringan lokal Anda, sehingga aplikasi { $slot-4 } dapat menemukan jurnal Anda.
 
 site.pageinstall.thentypemcpinclaudecodechoose = lalu ketik { $slot-1 } di { $slot-2 }, pilih { $slot-3 }journal{ $slot-4 }, dan lakukan autentikasi.
 
@@ -1946,7 +1946,7 @@ site.pageinstall.yourdesktopaskswhichscreentoshare = desktop Anda menanyakan lay
 
 site.pageinstall.yourjournalsagentsappworkswith = aplikasi agen jurnal Anda berfungsi dengan rute Anda sendiri atau dengan { $slot-1 }; { $slot-2 } adalah alamatnya, dan aplikasi agen adalah tempat Anda mengelola apa yang terhubung.
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = jurnal Anda dapat berjalan dari komputer Anda saja, jadi Anda dapat melewati ini. untuk menambahkan ponsel { $slot-1 }, { $slot-2 }, atau { $slot-3 } Anda, dapatkan aplikasi { $slot-4 } dari tokonya, lalu pasangkan dengan jurnal Anda di komputer Mac, { $slot-5 }, atau { $slot-6 } Anda: di jurnal Anda, buka { $slot-7 }jaringan{ $slot-8 } dan pilih { $slot-9 }pasangkan perangkat{ $slot-10 }.
+site.pageinstall.yourjournalworksfromyourcomputeralone = jurnal Anda dapat berjalan dari komputer Anda saja, jadi Anda dapat melewati ini. untuk menambahkan ponsel { $slot-1 }, { $slot-2 }, atau { $slot-3 } Anda, dapatkan aplikasi { $slot-4 } dari tokonya, lalu pasangkan dengan jurnal Anda di komputer mac, { $slot-5 }, atau { $slot-6 } Anda: di jurnal Anda, buka { $slot-7 }jaringan{ $slot-8 } dan pilih { $slot-9 }pasangkan perangkat{ $slot-10 }.
 
 site.pageinstall.yourownmodel = model Anda sendiri
 
@@ -2200,7 +2200,7 @@ site.releases.androidappreleasessolstone = rilis aplikasi { $slot-1 } · { $slot
 
 site.releases.articlejournal = journal { $version }
 
-site.releases.articlethejournalappformac = aplikasi jurnal untuk Mac { $version }
+site.releases.articlethejournalappformac = aplikasi jurnal untuk mac { $version }
 
 site.releases.articlethesolstoneappforandroid = aplikasi { $slot-1 } untuk { $slot-2 } { $version }
 
@@ -2210,7 +2210,7 @@ site.releases.articlethesolstoneappforiphone = aplikasi { $slot-1 } untuk { $slo
 
 site.releases.articlethesolstoneappforlinux = aplikasi { $slot-1 } untuk { $slot-2 } { $version }
 
-site.releases.articlethesolstoneappformac = aplikasi { $slot-1 } untuk Mac { $version }
+site.releases.articlethesolstoneappformac = aplikasi { $slot-1 } untuk mac { $version }
 
 site.releases.articlethesolstoneappforwearos = aplikasi { $slot-1 } untuk { $slot-2 } { $version }
 
@@ -2234,7 +2234,7 @@ site.releases.installthesolstoneappforlinux = instal aplikasi { $slot-1 } untuk 
 
 site.releases.introandroid = ini adalah perubahan aplikasi { $slot-1 } sendiri: sumbernya, pemasangan, dan cara aplikasi terhubung ke jurnal Anda. aplikasi tersedia di { $slot-3 }. salinan bertanda tangan dari kami tidak memperbarui dirinya sendiri, sehingga { $slot-5 }halaman unduhannya{ $slot-6 } selalu menyediakan versi terbaru.
 
-site.releases.introbrowser = ini adalah perubahan ekstensi { $slot-1 } sendiri: kontrol situs, dukungan browser, dan cara halaman yang Anda izinkan masuk ke jurnal Anda. tersedia di { $slot-2 }{ $slot-3 }{ $slot-4 } dan { $slot-5 }{ $slot-6 }{ $slot-4 }, serta disertakan untuk { $slot-7 } di aplikasi { $slot-1 } pada Mac, { $slot-8 }, dan { $slot-9 }.
+site.releases.introbrowser = ini adalah perubahan ekstensi { $slot-1 } sendiri: kontrol situs, dukungan browser, dan cara halaman yang Anda izinkan masuk ke jurnal Anda. tersedia di { $slot-2 }{ $slot-3 }{ $slot-4 } dan { $slot-5 }{ $slot-6 }{ $slot-4 }, serta disertakan untuk { $slot-7 } di aplikasi { $slot-1 } pada mac, { $slot-8 }, dan { $slot-9 }.
 
 site.releases.introgarmin = ini adalah perubahan aplikasi jam tangan { $slot-1 } sendiri: sesi suara, penyimpanan di jam tangan, dan pemindahan audio ke aplikasi { $slot-2 } di ponsel Anda. tersedia di { $slot-3 } untuk jam tangan { $slot-1 } yang didukung dan memiliki mikrofon bawaan.
 
@@ -2256,9 +2256,9 @@ site.releases.linuxappreleases = rilis aplikasi { $slot-1 }
 
 site.releases.linuxappreleasessolstone = rilis aplikasi { $slot-1 } · { $slot-2 }
 
-site.releases.macappreleases = rilis aplikasi Mac
+site.releases.macappreleases = rilis aplikasi mac
 
-site.releases.macappreleasessolstone = rilis aplikasi Mac · { $slot-1 }
+site.releases.macappreleasessolstone = rilis aplikasi mac · { $slot-1 }
 
 site.releases.monthapril = April
 
@@ -2284,11 +2284,11 @@ site.releases.monthoctober = Oktober
 
 site.releases.monthseptember = September
 
-site.releases.releasenotesforthejournalonmac = catatan rilis untuk jurnal di Mac, dalam bahasa sederhana. jurnal sebagai aplikasi tersendiri: ingatan, tempat semua yang diterima aplikasi { $slot-1 } masuk.
+site.releases.releasenotesforthejournalonmac = catatan rilis untuk jurnal di mac, dalam bahasa sederhana. jurnal sebagai aplikasi tersendiri: ingatan, tempat semua yang diterima aplikasi { $slot-1 } masuk.
 
 site.releases.releasenotesforthesolstoneandroidapp = catatan rilis untuk aplikasi { $slot-1 } { $slot-2 }, dalam bahasa sederhana. perubahan pemasangan dan sinkronisasi.
 
-site.releases.releasenotesforthesolstoneappfor = catatan rilis untuk aplikasi { $slot-1 } untuk Mac, dalam bahasa sederhana. perubahan penginstal, bilah menu, Pengaturan, dan pembaruan otomatis.
+site.releases.releasenotesforthesolstoneappfor = catatan rilis untuk aplikasi { $slot-1 } untuk mac, dalam bahasa sederhana. perubahan penginstal, bilah menu, Pengaturan, dan pembaruan otomatis.
 
 site.releases.releasenotesforthesolstoneappforx0be66cb8 = catatan rilis untuk aplikasi { $slot-1 } untuk { $slot-2 }.
 
@@ -2316,7 +2316,7 @@ site.releases.seejournalreleasesongithub = lihat rilis jurnal di { $slot-1 } →
 
 site.releases.seelinuxappreleasesongithub = lihat rilis aplikasi { $slot-1 } di { $slot-2 } →
 
-site.releases.seemacappreleasesongithub = lihat rilis aplikasi Mac di { $slot-1 } →
+site.releases.seemacappreleasesongithub = lihat rilis aplikasi mac di { $slot-1 } →
 
 site.releases.seewearosappreleasesongithub = lihat rilis aplikasi { $slot-1 } di { $slot-2 } →
 
@@ -2326,11 +2326,11 @@ site.releases.storemarks = Apple dan logo Apple adalah merek dagang Apple Inc., 
 
 site.releases.thesearetheiphoneappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: pemasangan, tampilan jurnal, apa yang masih menunggu di ponsel Anda, dan { $slot-2 }. aplikasi tersedia di { $slot-3 }, tempat aplikasi ini tercantum sebagai { $slot-4 }. versi baru menjangkau penguji melalui { $slot-5 } terlebih dahulu, sehingga catatan terbaru di sini dapat mendahului apa yang ada di { $slot-6 }.
 
-site.releases.thesearethejournalsownchanges = ini adalah perubahan jurnal sendiri di Mac: jurnal Anda, jendelanya, dan pembaruannya.
+site.releases.thesearethejournalsownchanges = ini adalah perubahan jurnal sendiri di mac: jurnal Anda, jendelanya, dan pembaruannya.
 
 site.releases.thesearethelinuxappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: instalasi, layanan { $slot-2 }, integrasi desktop, dan cara aplikasi terhubung ke jurnal Anda. aplikasi { $slot-3 } berjalan di desktop { $slot-4 } Anda.
 
-site.releases.thesearethemacappsown = ini adalah perubahan aplikasi Mac sendiri: penginstal, bilah menu, Pengaturan, dan pembaruan otomatis. aplikasi { $slot-1 } berjalan di Mac Anda.
+site.releases.thesearethemacappsown = ini adalah perubahan aplikasi mac sendiri: penginstal, bilah menu, Pengaturan, dan pembaruan otomatis. aplikasi { $slot-1 } berjalan di mac Anda.
 
 site.releases.thesearethewindowsappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: penginstal, area notifikasi, Pengaturan, dan pembaruan otomatis. aplikasi { $slot-2 } berjalan di PC { $slot-3 } Anda.
 
@@ -2354,7 +2354,7 @@ site.releasetemplate.releasehistory = riwayat rilis
 
 site.skill.fetchtheinstallguideandfollowit = ambil panduan instalasi dan ikuti langkah demi langkah:
 
-site.skill.instructions = petunjuk
+site.skill.instructions = instruksi
 
 site.skill.quickreference = referensi cepat
 
@@ -2384,7 +2384,7 @@ site.worker.downloadunavailablejournalmacos = unduhan jurnal terbaru untuk semen
 
 site.worker.downloadunavailablejournalwindows = unduhan jurnal terbaru untuk { $slot-1 } sementara ini tidak tersedia. coba lagi sebentar lagi.
 
-site.worker.downloadunavailablemacboth = unduhan Mac terbaru untuk sementara tidak tersedia. coba lagi sebentar lagi.
+site.worker.downloadunavailablemacboth = unduhan mac terbaru untuk sementara tidak tersedia. coba lagi sebentar lagi.
 
 site.worker.downloadunavailablemacos = unduhan { $slot-1 } terbaru untuk sementara tidak tersedia. coba lagi sebentar lagi.
 
