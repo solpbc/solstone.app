@@ -29,12 +29,14 @@ export async function handleBackupReclaimPage(req, env, nowMs = Date.now()) {
       state = 'unavailable';
     }
   }
-  const csrf = state === 'signin' ? await csrfToken(env) : '';
+  if (state === 'signin') return backupReclaimForm(env, await csrfToken(env));
+  return html(renderBackupReclaimPage({ state, backups }), { headers: NO_STORE });
+}
+
+export function backupReclaimForm(env, csrf, noCode = {}) {
   return html(renderBackupReclaimPage({
-    state,
-    backups,
     csrf,
     turnstileSiteKey: env.TURNSTILE_SITE_KEY || '',
-    nowMs,
+    ...noCode,
   }), { headers: NO_STORE });
 }

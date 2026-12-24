@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: above the sign-in form when the mail did not go out, whatever the cause. Must not say whether the address has a sign-in.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 310,
+  "source_revision": "61def8e7d977c5ffe34fae7faa78184b79eee3e8729c9313b8abcdedb27d32e6",
+  "risk": "account",
+  "auto_merge": true
+}

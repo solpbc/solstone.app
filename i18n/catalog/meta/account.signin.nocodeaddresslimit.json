@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: above the sign-in form when this address has had too many requests in 24 hours, by anyone. Must not say whether the address has a sign-in, or that the reader made the requests.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 360,
+  "source_revision": "22abbd957dd4dcaf5bb5dd7c45c3a424bd70c25ee249fdbc46d098f3fb508669",
+  "risk": "account",
+  "auto_merge": true
+}

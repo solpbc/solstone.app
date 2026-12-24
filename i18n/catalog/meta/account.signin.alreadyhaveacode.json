@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: shown under the sign-in form after a request that sent no code, before the link account.signin.enterit.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 60,
+  "source_revision": "0fb54207e3d7296d6023529fff83ea5e328f2f09b4d36b64f460bc33e57d50f5",
+  "risk": "account",
+  "auto_merge": true
+}

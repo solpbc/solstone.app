@@ -17232,6 +17232,18 @@
       "selector": null
     },
     {
+      "id": "account.signin.alreadyhaveacode",
+      "resource": "m6163636f756e742e7369676e696e2e616c72656164796861766561636f6465",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.signin.backhome",
       "resource": "m6163636f756e742e7369676e696e2e6261636b686f6d65",
       "namespace": "account.signin",
@@ -17340,6 +17352,18 @@
       "selector": null
     },
     {
+      "id": "account.signin.enterit",
+      "resource": "m6163636f756e742e7369676e696e2e656e7465726974",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.signin.enteryouremailand6digitcode",
       "resource": "m6163636f756e742e7369676e696e2e656e746572796f7572656d61696c616e64366469676974636f6465",
       "namespace": "account.signin",
@@ -17432,6 +17456,66 @@
     {
       "id": "account.signin.noanalyticsandnotrackingthisis",
       "resource": "m6163636f756e742e7369676e696e2e6e6f616e616c7974696373616e646e6f747261636b696e67746869736973",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.nocodeaddress",
+      "resource": "m6163636f756e742e7369676e696e2e6e6f636f646561646472657373",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.nocodeaddresslimit",
+      "resource": "m6163636f756e742e7369676e696e2e6e6f636f6465616464726573736c696d6974",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.nocodecheck",
+      "resource": "m6163636f756e742e7369676e696e2e6e6f636f6465636865636b",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.nocodenetworklimit",
+      "resource": "m6163636f756e742e7369676e696e2e6e6f636f64656e6574776f726b6c696d6974",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.nocodenotsent",
+      "resource": "m6163636f756e742e7369676e696e2e6e6f636f64656e6f7473656e74",
       "namespace": "account.signin",
       "owner": "account",
       "tombstone": false,
@@ -17630,6 +17714,18 @@
     {
       "id": "account.signin.verifyyourcode",
       "resource": "m6163636f756e742e7369676e696e2e766572696679796f7572636f6465",
+      "namespace": "account.signin",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.waitingforcheck",
+      "resource": "m6163636f756e742e7369676e696e2e77616974696e67666f72636865636b",
       "namespace": "account.signin",
       "owner": "account",
       "tombstone": false,

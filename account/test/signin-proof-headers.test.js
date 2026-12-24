@@ -16,7 +16,7 @@ describe('proof-bearing sign-in start responses', () => {
     { name: 'Turnstile refusal', turnstile: false, email: 'proof@example.com', disabled: 'false', otpRows: 0 },
     { name: 'invalid email', turnstile: true, email: 'invalid', disabled: 'false', otpRows: 0 },
     { name: 'disabled email path', turnstile: true, email: 'proof@example.com', disabled: 'true', otpRows: 0 },
-  ])('protects the $name redirect without changing sign-in behavior', async (branch) => {
+  ])('protects the $name answer without changing sign-in behavior', async (branch) => {
     stubTurnstile(branch.turnstile);
     const testEnv = makeTestEnv({ EMAIL_PATH_DISABLED: branch.disabled });
     const key = await generateReachKeyPair();
@@ -29,12 +29,21 @@ describe('proof-bearing sign-in start responses', () => {
     const queryString = `?${new URLSearchParams({ nonce, instance: key.instanceId, assertion, ca_pubkey: key.publicKeyPem })}`;
     const { next, nextSig } = await signEnableResume('/enable/spl', queryString, testEnv);
     const response = await worker.fetch(startRequest(branch.email, {}, { next, nextSig }), testEnv);
-    expect(response.status).toBe(303);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
     expect(response.headers.get('Referrer-Policy')).toBe('no-referrer');
-    const location = new URL(response.headers.get('Location'), 'https://services.solstone.app');
-    expect(location.pathname).toBe('/signin/verify');
-    const resume = await verifyEnableResume(location.searchParams.get('next'), location.searchParams.get('next_sig'), testEnv);
+    // A sent code redirects to the code page; anything else answers with the form.
+    let kept;
+    if (branch.otpRows) {
+      expect(response.status).toBe(303);
+      const location = new URL(response.headers.get('Location'), 'https://services.solstone.app');
+      expect(location.pathname).toBe('/signin/verify');
+      kept = (name) => location.searchParams.get(name);
+    } else {
+      expect(response.status).toBe(200);
+      const body = await response.text();
+      kept = (name) => body.match(new RegExp(`name="${name}" value="([^"]+)"`))[1];
+    }
+    const resume = await verifyEnableResume(kept('next'), kept('next_sig'), testEnv);
     expect(resume).toEqual({ path: '/enable/spl', queryString });
     expect(await rowCount('otp_tokens')).toBe(branch.otpRows);
     expect(testEnv.EMAIL.sent).toHaveLength(branch.otpRows);

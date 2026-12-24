@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: above the sign-in form when the bot check failed, did not finish, or the browser blocked it.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 380,
+  "source_revision": "d4d7ff310d7b23b601cc0c60c32bd99418187c6801cac143a840ac62ce69afbd",
+  "risk": "account",
+  "auto_merge": true
+}

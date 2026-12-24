@@ -47,6 +47,7 @@ describe('static source checks', () => {
       'index.js',
       'inline/backup-erase.js',
       'inline/backup-reclaim.js',
+      'inline/code-request.js',
       'inline/passkey-enroll.js',
       'inline/passkey-landing.js',
       'inline/support-draft.js',

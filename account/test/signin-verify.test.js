@@ -34,6 +34,25 @@ describe('/signin/verify', () => {
     expect(body).not.toContain('type="email"');
   });
 
+  it('sends "request a new code" back to the form it came from, with any journal hand-off', async () => {
+    const testEnv = makeTestEnv();
+    const page = async (path) => (await worker.fetch(new Request(`https://services.solstone.app${path}`), testEnv)).text();
+    const { next, nextSig } = await signEnableResume('/enable/spl', `?nonce=${'2'.repeat(52)}`, testEnv);
+    const resume = `next=${encodeURIComponent(next)}&next_sig=${encodeURIComponent(nextSig)}`;
+    expect(await page('/signin/verify?email=a%40example.com')).toContain('href="/?signin"');
+    expect(await page(`/signin/verify?email=a%40example.com&${resume}`)).toContain(`href="/?signin&amp;${resume.replace('&', '&amp;')}"`);
+    expect(await page('/backup/reclaim/verify?email=a%40example.com')).toContain('href="/backup/reclaim?confirm"');
+    // Choosing a language rewrites the link and must keep the hand-off.
+    const french = await page(`/signin/verify?email=a%40example.com&${resume}&lang=fr`);
+    const link = new URL(french.match(/href="(\/\?signin[^"]*)"/)[1].replaceAll('&amp;', '&'), 'https://services.solstone.app');
+    expect(Object.fromEntries(link.searchParams)).toEqual({ signin: '', next, next_sig: nextSig, lang: 'fr' });
+  });
+
+  it.each(['/signin/verify', '/backup/reclaim/verify'])('sends no referrer from %s, whose URL carries the email', async (path) => {
+    const response = await worker.fetch(new Request(`https://services.solstone.app${path}?email=a%40example.com`), makeTestEnv());
+    expect(response.headers.get('Referrer-Policy')).toBe('no-referrer');
+  });
+
   it('treats an invalid email query as the bare verify form', async () => {
     const response = await worker.fetch(
       new Request('https://services.solstone.app/signin/verify?email=not-an-email'),

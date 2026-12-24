@@ -2,18 +2,56 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { env as workerEnv } from 'cloudflare:test';
 import worker from '../src/index.js';
 import { signEnableResume } from '../src/enable.js';
+import { reclaimProofCookie } from '../src/spb-closure.js';
+import { htmlText } from '../../i18n/account.mjs';
 import {
   makeTestEnv,
   recordingDb,
   resetDb,
   responseSnapshot,
   rowCount,
+  seedAccount,
   startRequest,
   stubTurnstile,
   verifyRequest,
 } from './helpers.js';
 
 const VALID_ENABLE_NONCE = '2'.repeat(52);
+const ORIGIN = 'https://services.solstone.app';
+const FORMS = [
+  { form: 'sign-in', path: '/signin/start', codePath: '/signin/verify' },
+  { form: 'reclaim', path: '/backup/reclaim/signin', codePath: '/backup/reclaim/verify' },
+];
+// Every way a request can send no code, how to get there, and the sentence that says so.
+const NO_CODE = [
+  { outcome: 'failed bot check', message: 'account.signin.nocodecheck', earlierCode: true, turnstile: false },
+  { outcome: 'malformed address', message: 'account.signin.nocodeaddress', address: '"><b>someone@example' },
+  { outcome: 'email path off', message: 'account.signin.nocodenotsent', env: { EMAIL_PATH_DISABLED: 'true' } },
+  { outcome: 'network limit', message: 'account.signin.nocodenetworklimit', earlierCode: true, before: { count: 10, sameNetwork: true } },
+  { outcome: 'address limit', message: 'account.signin.nocodeaddresslimit', earlierCode: true, before: { count: 5 } },
+  { outcome: 'failed send', message: 'account.signin.nocodenotsent', env: { emailSendError: true } },
+];
+const CASES = FORMS.flatMap((form) => NO_CODE.map((outcome) => ({ ...form, ...outcome })));
+
+function post(path, email, { ip = '203.0.113.10', cookie = '', ...fields } = {}) {
+  const request = startRequest(email, { 'CF-Connecting-IP': ip, ...(cookie && { Cookie: cookie }) }, fields);
+  return new Request(`${ORIGIN}${path}`, request);
+}
+
+// Brings about one no-code outcome for `email` and returns the response and what was mailed.
+async function reach({ path, turnstile = true, env = {}, before, address }, email, options = {}) {
+  stubTurnstile(true);
+  const testEnv = makeTestEnv({ DB: options.DB, ...env });
+  for (let i = 0; i < (before?.count || 0); i++) {
+    await worker.fetch(before.sameNetwork
+      ? post(path, `other-${i}@example.net`)
+      : post(path, email, { ip: `203.0.113.${100 + i}` }), testEnv);
+  }
+  const sentBefore = testEnv.EMAIL.sent.length;
+  stubTurnstile(turnstile);
+  const response = await worker.fetch(post(path, address || email, options), testEnv);
+  return { response, sent: testEnv.EMAIL.sent.length - sentBefore, testEnv };
+}
 
 describe('/signin/start', () => {
   beforeEach(async () => {
@@ -58,50 +96,70 @@ describe('/signin/start', () => {
     expect(body).not.toContain('https://');
   });
 
-  it('returns byte-identical redirects across valid-email branches', async () => {
-    const snapshots = [];
+  it.each(CASES)('says no code was sent on the $form form: $outcome', async (branch) => {
+    const email = 'person@example.com';
+    const { response, sent } = await reach(branch, email);
+    const body = await response.text();
 
-    await resetDb();
-    stubTurnstile(true);
-    snapshots.push(await responseSnapshot(await worker.fetch(startRequest('same@example.com'), makeTestEnv())));
-
-    await resetDb();
-    stubTurnstile(true);
-    const ipEnv = makeTestEnv();
-    for (let i = 0; i < 10; i++) {
-      await worker.fetch(startRequest(`ip-${i}@example.com`, { 'CF-Connecting-IP': '203.0.113.20' }), ipEnv);
-    }
-    snapshots.push(await responseSnapshot(
-      await worker.fetch(startRequest('same@example.com', { 'CF-Connecting-IP': '203.0.113.20' }), ipEnv)
-    ));
-
-    await resetDb();
-    stubTurnstile(true);
-    const emailEnv = makeTestEnv();
-    for (let i = 0; i < 5; i++) {
-      await worker.fetch(startRequest('same@example.com', { 'CF-Connecting-IP': `203.0.113.${30 + i}` }), emailEnv);
-    }
-    snapshots.push(await responseSnapshot(
-      await worker.fetch(startRequest('same@example.com', { 'CF-Connecting-IP': '203.0.113.40' }), emailEnv)
-    ));
-
-    await resetDb();
-    stubTurnstile(false);
-    snapshots.push(await responseSnapshot(await worker.fetch(startRequest('same@example.com'), makeTestEnv())));
-
-    await resetDb();
-    stubTurnstile(true);
-    snapshots.push(await responseSnapshot(
-      await worker.fetch(startRequest('same@example.com'), makeTestEnv({ emailSendError: true }))
-    ));
-
-    expect(snapshots.slice(1)).toEqual(snapshots.slice(1).map(() => snapshots[0]));
+    expect(response.status).toBe(200);
+    expect(response.headers.has('Set-Cookie')).toBe(false);
+    expect(sent).toBe(0);
+    expect(body).toContain(`action="${branch.path}"`);
+    expect(body).toContain(`<p id="no-code" class="error">${htmlText(branch.message)}</p>`);
+    expect(body).toContain(branch.address ? 'value="&quot;&gt;&lt;b&gt;someone@example"' : `value="${email}"`);
+    // An earlier code survives a limit or a failed check, so the page to type it into stays in reach.
+    const codeLink = `href="${branch.codePath}?email=person%40example.com"`;
+    if (branch.earlierCode) expect(body).toContain(codeLink);
+    else expect(body).not.toContain(branch.codePath);
   });
 
-  it('redirects invalid email to the bare verify page', async () => {
-    const response = await worker.fetch(startRequest('not-an-email'), makeTestEnv());
-    expect(response.status).toBe(303);
-    expect(response.headers.get('Location')).toBe('/signin/verify');
+  it.each([{ outcome: 'admitted' }, ...NO_CODE])('answers alike with and without a sign-in: $outcome', async (branch) => {
+    const known = 'known@example.com';
+    const unknown = 'other@example.com';
+    const seen = [];
+    for (const email of [known, unknown]) {
+      await resetDb();
+      await seedAccount({ email: known });
+      const statements = [];
+      const { response } = await reach({ path: '/signin/start', ...branch }, email, { DB: recordingDb(workerEnv.DB, statements) });
+      expect(statements.some((sql) => /\baccounts?\b|account_emails/i.test(sql))).toBe(false);
+      const { status, headers, bytes } = await responseSnapshot(response);
+      const plain = (text) => text.replaceAll(encodeURIComponent(email), 'ADDRESS').replaceAll(email, 'ADDRESS');
+      seen.push({ status, headers: headers.map(([k, v]) => [k, plain(v)]), body: plain(new TextDecoder().decode(new Uint8Array(bytes))) });
+    }
+    expect(seen[0]).toEqual(seen[1]);
+
+    // The two addresses really do differ: only one opens an existing sign-in.
+    const landed = [];
+    for (const email of [known, unknown]) {
+      stubTurnstile(true);
+      const testEnv = makeTestEnv();
+      await testEnv.DB.prepare('DELETE FROM rate_buckets').run();
+      await worker.fetch(post('/signin/start', email), testEnv);
+      const code = codeFromSubject(testEnv.EMAIL.sent[0].subject);
+      landed.push((await worker.fetch(verifyRequest({ email, code }), testEnv)).headers.get('Location'));
+    }
+    expect(landed).toEqual(['/', '/?welcome=1']);
+  });
+
+  it('keeps the reclaim form up when the browser still holds a confirmed-email cookie', async () => {
+    const cookie = (await reclaimProofCookie(makeTestEnv(), 'test-mailbox', Date.now())).split(';')[0];
+    const { response } = await reach({ path: '/backup/reclaim/signin', turnstile: false }, 'person@example.com', { cookie });
+    expect(await response.text()).toContain('action="/backup/reclaim/signin"');
+  });
+
+  it('keeps a journal hand-off through a request that sent no code', async () => {
+    const { next, nextSig } = await signEnableResume('/enable/spl', `?nonce=${VALID_ENABLE_NONCE}`, makeTestEnv());
+    const { response } = await reach({ path: '/signin/start', turnstile: false }, 'person@example.com', { next, nextSig });
+    const body = await response.text();
+    expect(body).toContain(`name="next" value="${next}"`);
+    expect(body).toContain(`name="next_sig" value="${nextSig}"`);
+
+    // The link to the code page keeps it too, with a language chosen.
+    stubTurnstile(false);
+    const french = await worker.fetch(post('/signin/start?lang=fr', 'person@example.com', { next, nextSig }), makeTestEnv());
+    const href = (await french.text()).match(/href="(\/signin\/verify[^"]*)"/)[1].replaceAll('&amp;', '&');
+    expect(Object.fromEntries(new URL(href, ORIGIN).searchParams)).toEqual({ email: 'person@example.com', next, next_sig: nextSig, lang: 'fr' });
   });
 
   it('does not set a session cookie', async () => {
@@ -241,8 +299,7 @@ describe('/signin/start', () => {
   it('rolls back the OTP row when email send fails', async () => {
     const testEnv = makeTestEnv({ emailSendError: true });
     const response = await worker.fetch(startRequest('send-fail@example.com'), testEnv);
-    expect(response.status).toBe(303);
-    expect(response.headers.get('Location')).toBe('/signin/verify?email=send-fail%40example.com');
+    expect(response.status).toBe(200);
     expect(await rowCount('otp_tokens')).toBe(0);
     expect(testEnv.EMAIL.sent).toHaveLength(0);
   });
@@ -258,7 +315,7 @@ describe('/signin/start', () => {
       startRequest('cap@example.com', { 'CF-Connecting-IP': '203.0.113.80' }),
       testEnv
     );
-    expect(capped.status).toBe(303);
+    expect(capped.status).toBe(200);
     expect(testEnv.EMAIL.sent).toHaveLength(5);
     expect(await rowCount('otp_tokens')).toBe(1);
 

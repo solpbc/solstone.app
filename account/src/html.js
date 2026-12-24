@@ -29,6 +29,7 @@ import { PORTAL_CSS_HREF, SUNARC_JS_SRC } from './assets.js';
 import { backupEraseJs } from './inline/backup-erase.js';
 import { backupReclaimJs } from './inline/backup-reclaim.js';
 import { enrollJs } from './inline/passkey-enroll.js';
+import { codeRequestJs } from './inline/code-request.js';
 import { landingJs } from './inline/passkey-landing.js';
 import { supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
@@ -215,7 +216,46 @@ export function layout({ title, body, afterMain = '', showFooter = true, showPic
 </html>`;
 }
 
-export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('account.signin.signinmanageoptionalservicesyouve')) {
+// Why no sign-in code was sent, by outcome. handleSigninStart decides every one of these without
+// looking the address up, so none can say whether it has a sign-in.
+const NO_CODE_MESSAGES = {
+  check: 'account.signin.nocodecheck',
+  address: 'account.signin.nocodeaddress',
+  networkLimit: 'account.signin.nocodenetworklimit',
+  addressLimit: 'account.signin.nocodeaddresslimit',
+  notSent: 'account.signin.nocodenotsent',
+};
+
+// The email step both sign-in forms share. `noCode` names why the last request sent no code, and
+// `codeHref` is the code page, offered when a code sent before it can still be good.
+function codeRequestForm({ action, csrf, turnstileSiteKey, resumeHtml = '', autocomplete = 'email', noCode = '', email = '', codeHref = '' }) {
+  const noCodeHtml = noCode
+    ? `<p id="no-code" class="error">${htmlText(NO_CODE_MESSAGES[noCode])}</p>`
+    : '';
+  const codeLink = codeHref
+    ? `\n<p class="disclosure">${linkedSentence(htmlText('account.signin.alreadyhaveacode'), `<a href="${escAttr(codeHref)}">${htmlText('account.signin.enterit')}</a>`)}</p>`
+    : '';
+  return `${noCodeHtml}
+<div class="card">
+  <form method="post" action="${action}">
+    <input type="hidden" name="csrf" value="${escAttr(csrf)}">
+    ${resumeHtml}
+    <label for="email">${htmlText('account.cancel.email')}</label>
+    <input id="email" type="email" name="email" value="${escAttr(email)}" autocomplete="${autocomplete}" required placeholder="you@example.com" maxlength="254"${noCode ? ' aria-describedby="no-code" autofocus' : ''}>
+    <div class="cf-turnstile" data-sitekey="${escAttr(turnstileSiteKey)}" data-theme="auto" data-callback="codeCheckDone" data-error-callback="codeCheckFailed" data-unsupported-callback="codeCheckFailed" data-before-interactive-callback="codeCheckAsking"></div>
+    <div id="check-note" class="notice" role="alert"></div>
+    <button class="btn primary block" type="submit">${htmlText('account.cancel.continue')}</button>
+  </form>
+</div>${codeLink}`;
+}
+
+// The first script defines what the widget calls, so it comes before Turnstile's.
+function codeRequestScripts() {
+  return `<script>${codeRequestJs()}</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer onerror="codeCheckFailed()"></script>`;
+}
+
+export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('account.signin.signinmanageoptionalservicesyouve'), { noCode, email, codeHref } = {}) {
   const resumeHtml = resume.next && resume.nextSig
     ? `<input type="hidden" name="next" value="${escAttr(resume.next)}">
   <input type="hidden" name="next_sig" value="${escAttr(resume.nextSig)}">`
@@ -226,20 +266,11 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
 <h1>${htmlText('account.billing.yourservices')}</h1>
 <p class="lead">${esc(subhead)}</p>
 <div id="passkey-error" class="error" hidden></div>
-<div class="card">
-  <form method="post" action="/signin/start">
-    <input type="hidden" name="csrf" value="${escAttr(csrf)}">
-    ${resumeHtml}
-    <label for="email">${htmlText('account.cancel.email')}</label>
-    <input id="email" type="email" name="email" autocomplete="email webauthn" required placeholder="you@example.com" maxlength="254">
-    <div class="cf-turnstile" data-sitekey="${escAttr(turnstileSiteKey)}" data-theme="auto"></div>
-    <button class="btn primary block" type="submit">${htmlText('account.cancel.continue')}</button>
-  </form>
-</div>
+${codeRequestForm({ action: '/signin/start', csrf, turnstileSiteKey, resumeHtml, autocomplete: 'email webauthn', noCode, email, codeHref })}
 <p class="disclosure">${htmlText('account.signin.noanalyticsandnotrackingthisis')}</p>
 <p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${portalEnglishNotice('margin-top:10px')}
 <p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
-    afterMain: `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    afterMain: `${codeRequestScripts()}
 <script>${supportDraftJs()}</script><script>${landingJs()}</script>`,
   });
 }
@@ -254,6 +285,9 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
   const emailFieldHtml = email
     ? `<input type="hidden" name="email" value="${escAttr(email)}">`
     : `<input type="email" name="email" value="${escAttr(emailInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
+  const newCodeHref = reclaim
+    ? '/backup/reclaim?confirm'
+    : `/?signin${next && nextSig ? `&next=${encodeURIComponent(next)}&next_sig=${encodeURIComponent(nextSig)}` : ''}`;
   const subhead = email
     ? `${htmlText('account.signin.codesentto')} <strong>${escapedEmail}</strong>${htmlText('account.signin.itexpires10minutesafterwesentit.v2')}`
     : t('account.signin.enteryouremailand6digitcode');
@@ -273,7 +307,7 @@ ${errorHtml}
     <button class="btn primary block" type="submit">${htmlText('account.signin.verify')}</button>
   </form>
 </div>
-<p class="disclosure">${linkedSentence(htmlText('account.signin.didntgetit'), `<a href="${reclaim ? '/backup/reclaim' : '/'}">${htmlText('account.signin.requestanewcode')}</a>`)}</p>`,
+<p class="disclosure">${linkedSentence(htmlText('account.signin.didntgetit'), `<a href="${escAttr(newCodeHref)}">${htmlText('account.signin.requestanewcode')}</a>`)}</p>`,
   });
 }
 
@@ -3223,19 +3257,11 @@ const RECLAIM_TOOL_LINKS = '<a href="https://rclone.org/install/">rclone</a> · 
 // email alone. `signin` confirms the email through the ordinary sign-in fields, `list` shows
 // what is kept for that email, and the access step runs in the browser (BACKUP_RECLAIM_JS),
 // which turns the read-only access into an rclone file the owner downloads.
-export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf = '', turnstileSiteKey = '' } = {}) {
+export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf = '', turnstileSiteKey = '', noCode, email, codeHref } = {}) {
   let main;
   if (state === 'signin') {
     main = `<p class="lead">${htmlText('account.reclaim.lead')}</p>
-<div class="card">
-  <form method="post" action="/backup/reclaim/signin">
-    <input type="hidden" name="csrf" value="${escAttr(csrf)}">
-    <label for="email">${htmlText('account.cancel.email')}</label>
-    <input id="email" type="email" name="email" autocomplete="email" required placeholder="you@example.com" maxlength="254">
-    <div class="cf-turnstile" data-sitekey="${escAttr(turnstileSiteKey)}" data-theme="auto"></div>
-    <button class="btn primary block" type="submit">${htmlText('account.cancel.continue')}</button>
-  </form>
-</div>`;
+${codeRequestForm({ action: '/backup/reclaim/signin', csrf, turnstileSiteKey, noCode, email, codeHref })}`;
   } else if (state === 'list' && backups.length) {
     const rows = backups.map((b) => {
       const until = formatDeadline(b.available_until);
@@ -3286,7 +3312,7 @@ export function renderBackupReclaimPage({ state = 'signin', backups = [], csrf =
 ${main}
 <p class="disclosure">${htmlText('account.reclaim.costs')}</p>`,
     afterMain: state === 'signin'
-      ? '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
+      ? codeRequestScripts()
       : state === 'list' && backups.length
         ? `<script>${backupReclaimJs()}</script>`
         : '',

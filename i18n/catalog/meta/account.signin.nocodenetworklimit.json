@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: above the sign-in form when this network has made too many requests in an hour, possibly by other people on it.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 400,
+  "source_revision": "876a3df3dbaa11740a9f54c6677bb2a2b50f6acb33b325c5b82a8d5788c19dbc",
+  "risk": "account",
+  "auto_merge": true
+}

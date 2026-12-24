@@ -30,7 +30,7 @@ describe('kill switches', () => {
     vi.restoreAllMocks();
   });
 
-  it('EMAIL_PATH_DISABLED skips signin OTP work with the happy-path redirect shape', async () => {
+  it('EMAIL_PATH_DISABLED skips signin OTP work and does not go to the code page', async () => {
     stubTurnstile(true);
     const hashInputs = [];
     const originalDigest = crypto.subtle.digest.bind(crypto.subtle);
@@ -41,19 +41,13 @@ describe('kill switches', () => {
 
     const disabledEnv = makeTestEnv({ EMAIL_PATH_DISABLED: 'true' });
     const disabled = await worker.fetch(startRequest('disabled@example.com'), disabledEnv);
-    const disabledSnapshot = await responseSnapshot(disabled);
 
+    expect(disabled.status).toBe(200);
     expect(hashInputs).toHaveLength(5);
     expect(hashInputs[0]).toBe('csrf:accounttest-hmac-pepper');
     expect(await rowCount('otp_tokens')).toBe(0);
     expect(await rowCount('rate_buckets')).toBe(0);
     expect(disabledEnv.EMAIL.sent).toHaveLength(0);
-
-    vi.restoreAllMocks();
-    await resetDb();
-    stubTurnstile(true);
-    const enabled = await worker.fetch(startRequest('disabled@example.com'), makeTestEnv());
-    expect(disabledSnapshot).toEqual(await responseSnapshot(enabled));
   });
 
   it('EMAIL_PATH_DISABLED makes add-email mirror a third-party collision', async () => {

@@ -123,7 +123,7 @@ import {
   handleDeletionReview,
   handleDeletionStatus,
 } from './deletion.js';
-import { handleBackupReclaimPage } from './spb-reclaim-page.js';
+import { backupReclaimForm, handleBackupReclaimPage } from './spb-reclaim-page.js';
 import { handleCredentialChangeRoute, seedCredentialChangeProofFromSignIn } from './credential-change.js';
 import { handleOwnerExportRoute } from './owner-export.js';
 import { isOwnerExportPath, ownerExportNotFound } from './owner-export-path.js';
@@ -352,14 +352,17 @@ function isRewritableLangTarget(target, origin) {
 
 function rewriteExplicitLangHtml(response, slug, origin) {
   const safeSlug = slug.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  // HTMLRewriter reads and writes attributes as they stand in the page, entities included.
+  const withLang = (el, name) => {
+    const target = el.getAttribute(name).replaceAll('&amp;', '&');
+    const rewritten = appendExplicitLangOrigin(target, slug, origin);
+    if (rewritten !== target) el.setAttribute(name, rewritten.replaceAll('&', '&amp;'));
+  };
   return new HTMLRewriter()
     .on('a[href]', {
       element(el) {
         if (el.hasAttribute('data-lang-choice')) return;
-        const href = el.getAttribute('href');
-        if (!href) return;
-        const rewritten = appendExplicitLangOrigin(href, slug, origin);
-        if (rewritten !== href) el.setAttribute('href', rewritten);
+        if (el.getAttribute('href')) withLang(el, 'href');
       },
     })
     .on('form[action]', {
@@ -371,8 +374,7 @@ function rewriteExplicitLangHtml(response, slug, origin) {
         if (isGet) {
           el.append(`<input type="hidden" name="lang" value="${safeSlug}">`, { html: true });
         } else {
-          const rewritten = appendExplicitLangOrigin(action, slug, origin);
-          if (rewritten !== action) el.setAttribute('action', rewritten);
+          withLang(el, 'action');
         }
       },
     })
@@ -546,11 +548,7 @@ async function routeRequest(req, env, ctx) {
         }
         if (resume || url.searchParams.has('signin')) {
           const csrf = await csrfToken(env);
-          const subhead = supportSignInPrompt(resume?.path);
-          const landing = html(renderLanding(env.TURNSTILE_SITE_KEY, csrf, resume || {}, subhead || undefined), {
-            headers: NOINDEX,
-          });
-          return applyProofHeaders(landing, resumeCarriesProof(resume?.queryString));
+          return applyProofHeaders(signinForm(env, csrf, resume), resumeCarriesProof(resume?.queryString));
         }
         return html(renderServicesCatalog({ signedIn: false, smeOnSale: smeOnSale(env), sppOnSale: sppOnSale(env), splRetired: splSalesRetired(env) }));
       }
@@ -1410,6 +1408,13 @@ async function handleServicesCatalog(req, env, session) {
   }), { headers: { 'Cache-Control': 'no-store' } });
 }
 
+function signinForm(env, csrf, resume, noCode) {
+  const subhead = supportSignInPrompt(resume?.path);
+  return html(renderLanding(env.TURNSTILE_SITE_KEY, csrf, resume || {}, subhead || undefined, noCode), {
+    headers: NOINDEX,
+  });
+}
+
 async function handleSigninStart(req, env, reclaim = false) {
   // Sign-in contract invariants for /signin/start:
   //   1. CSRF synchronizer token verified before any other work.
@@ -1418,13 +1423,16 @@ async function handleSigninStart(req, env, reclaim = false) {
   //   4. Rate buckets bumped BEFORE OTP write.
   //   5. OTP row written on every admit, regardless of whether an account exists for the email.
   //   6. NO Set-Cookie under any branch.
+  //   7. Only a request that sent a code goes to the code page. The rest say why, and the reason
+  //      never depends on whether the address has a sign-in (it follows from 2).
   const form = await readForm(req);
   const csrf = await csrfToken(env);
   if (!timingSafeEqual(form.get('csrf')?.toString() || '', csrf)) {
     return html(renderForbidden(), { status: 403 });
   }
 
-  const emailLower = (form.get('email')?.toString() || '').trim().toLowerCase();
+  const emailTyped = (form.get('email')?.toString() || '').trim();
+  const emailLower = emailTyped.toLowerCase();
   const turnstileToken = form.get('cf-turnstile-response')?.toString() || '';
   const nowMs = Date.now();
   const ip = getClientIp(req);
@@ -1436,24 +1444,31 @@ async function handleSigninStart(req, env, reclaim = false) {
   const emailBucketKey = await hashKey(rateBucketFamily('signin_email').scope, emailLower, env);
   const emailOk = isValidEmail(emailLower);
   const resume = await validResumeFromForm(form, env);
+  const carries = resumeCarriesProof(resume?.queryString);
   const verifyPath = reclaim ? '/backup/reclaim/verify' : '/signin/verify';
-  const verifyLocation = withResume(
-    emailOk ? `${verifyPath}?email=${encodeURIComponent(emailLower)}` : verifyPath,
-    resume
-  );
-  const verifyRedirect = () => applyProofHeaders(
-    redirect(verifyLocation), resumeCarriesProof(resume?.queryString)
-  );
+  const verifyLocation = withResume(`${verifyPath}?email=${encodeURIComponent(emailLower)}`, resume);
+  // Shown in this response, not by a redirect: the form loads Turnstile's script, which reads the
+  // page's URL, so the email stays out of it.
+  const noCode = (reason, { earlierCodeWorks = false } = {}) => {
+    const message = {
+      noCode: reason,
+      email: emailTyped.slice(0, 254),
+      codeHref: earlierCodeWorks && emailOk ? verifyLocation : '',
+    };
+    return applyProofHeaders(
+      reclaim ? backupReclaimForm(env, csrf, message) : signinForm(env, csrf, resume, message), carries
+    );
+  };
 
-  if (!turnstileOk) return verifyRedirect();
-  if (!emailOk) return verifyRedirect();
-  if (env.EMAIL_PATH_DISABLED === 'true') return verifyRedirect();
+  if (!turnstileOk) return noCode('check', { earlierCodeWorks: true });
+  if (!emailOk) return noCode('address');
+  if (env.EMAIL_PATH_DISABLED === 'true') return noCode('notSent');
 
   const ipCount = await bumpRateBucket(env.DB, ipBucketKey, HOUR_MS, nowMs);
-  if (ipCount > IP_HOUR_LIMIT) return verifyRedirect();
+  if (ipCount > IP_HOUR_LIMIT) return noCode('networkLimit', { earlierCodeWorks: true });
 
   const emailCount = await bumpRateBucket(env.DB, emailBucketKey, DAY_MS, nowMs);
-  if (emailCount > EMAIL_DAY_LIMIT) return verifyRedirect();
+  if (emailCount > EMAIL_DAY_LIMIT) return noCode('addressLimit', { earlierCodeWorks: true });
 
   await upsertOtp(env.DB, { emailLowerHash, codeHash, nowMs, ttlMs: OTP_TTL_MS });
   try {
@@ -1461,9 +1476,10 @@ async function handleSigninStart(req, env, reclaim = false) {
   } catch {
     console.error('otp_send_failed');
     await deleteOtp(env.DB, { emailLowerHash, codeHash });
+    return noCode('notSent');
   }
 
-  return verifyRedirect();
+  return applyProofHeaders(redirect(verifyLocation), carries);
 }
 
 async function handleSigninVerifyGet(req, env, reclaim = false) {
@@ -1478,7 +1494,11 @@ async function handleSigninVerifyGet(req, env, reclaim = false) {
     csrf,
     next: resume?.next || '',
     nextSig: resume?.nextSig || '',
-  }));
+  }), {
+    // This page's URL carries the email, and its links lead to the form that loads Turnstile's
+    // script, which reads the referrer.
+    headers: { 'Referrer-Policy': 'no-referrer' },
+  });
   return applyProofHeaders(response, resumeCarriesProof(resume?.queryString));
 }
 

@@ -34,6 +34,7 @@
 
 ### fixed
 
+- signing in to the services portal now tells you when it couldn't email you a code, and why. before, it said "code sent" even when it hadn't sent one. "continue" also waits for the check that you're a person, and "request a new code" takes you back to the sign-in form.
 - translated pages on solstone.app and the services portal now say their prices are in US dollars, written US$48 (US$ 48 in Brazilian Portuguese), because a bare $ can read as pesos or reais. English prices are unchanged. the Burmese and Telugu versions of solstone.app/integrate also no longer show "/yr" untranslated.
 - the services portal's Brazilian Portuguese pages now use a decimal comma in prices with cents, such as US$ 4,99. the Italian install page now writes US$9.99, matching the other Italian prices.
 - the same-computer capability on solstone.app/features now says you check your journal's mark before the app pairs, and agent access lists transactions.

@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "inline/code-request.js: on the sign-in form, between the bot check and the continue button, when continue is pressed before the check finishes. The form submits itself once it does.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 250,
+  "source_revision": "203354ea3852f089070c4657581a1afdea89252603c9759b051560ad3fe0fb7c",
+  "risk": "account",
+  "auto_merge": true
+}

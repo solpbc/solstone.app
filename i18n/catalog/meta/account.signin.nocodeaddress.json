@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "codeRequestForm in html.js: above the sign-in form when the email typed is malformed. Must not say whether the address has a sign-in.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 240,
+  "source_revision": "abb0649894a349d31eff3d70c6c7fb0bd38c6de6963bda6348af4c6b7fc7a8f3",
+  "risk": "account",
+  "auto_merge": true
+}
