@@ -138,7 +138,8 @@ export async function pinCustomerLocale(env, stripeCustomerId) {
   return stripeRequest(env, `/customers/${encodeURIComponent(stripeCustomerId)}`, { method: 'POST', body });
 }
 
-// The address a buyer corrected: later receipts go there.
+// The address a buyer corrected. This moves the customer's email only. Stripe's receipt and
+// any refund receipt for a payment already made still go to the address typed at Checkout.
 export async function updateCustomerEmail(env, stripeCustomerId, email) {
   const body = new URLSearchParams();
   body.set('email', email);
