@@ -1046,3 +1046,26 @@ test("download sizes use the reader's decimal mark and Latin digits", async (t) 
     }
   }
 });
+
+test("the language picker keeps known release and setup fragments and discards unknown hashes", () => {
+  for (const [path, hash, expected] of [
+    ["/releases/ios", "#v2.0.42-198", "v2.0.42-198"],
+    ["/install", "#connect-linux", "connect-linux"],
+    ["/install", "#unknown", ""],
+    ["/join", "#private", "unchanged"],
+  ]) {
+    const link = { hash: "unchanged" };
+    const context = {
+      location: { pathname: path, hash },
+      document: {
+        querySelectorAll: selector => selector.includes("lang-picker") ? [link] : [],
+        getElementById: id => ["v2.0.42-198", "linux"].includes(id),
+        querySelector: () => null,
+        addEventListener() {},
+      },
+      window: { addEventListener() {} },
+    };
+    vm.runInNewContext(read("public/static/site.js"), context);
+    assert.equal(link.hash, expected);
+  }
+});

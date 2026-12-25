@@ -26,7 +26,7 @@
     if (location.pathname.endsWith('/join')) return;
     function syncLanguageLinks() {
         const id = location.hash.slice(1);
-        const known = /^[a-z0-9_-]+$/i.test(id) && (document.getElementById(id) ||
+        const known = /^[a-z0-9_.-]+$/i.test(id) && (document.getElementById(id) ||
             document.getElementById(id.replace(/^connect-/, '')) ||
             document.querySelector('.promise-row[data-row="' + id + '"]'));
         document.querySelectorAll('.lang-picker a[hreflang]').forEach(link => {
