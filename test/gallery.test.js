@@ -1,4 +1,4 @@
-// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all 32 hosted items and downloads stay noindex with zero external loads.
+// /gallery: indexable showcase with canonical, sitemap/llms/nav inclusion, while all hosted items and downloads stay noindex with zero external loads.
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
@@ -38,19 +38,19 @@ test("/gallery is indexable, canonical, and linked from sitemap, llms.txt, heade
   }
 });
 
-test("all 25 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
+test("all 27 gallery entries, thumbnails, downloads, and interactive links resolve to real files", () => {
   const cards = [...page.matchAll(/class="gal-card"\s+data-id="(\d+)"/g)].map((m) => m[1]);
-  assert.equal(cards.length, 25, `expected 25 gallery cards, got ${cards.length}`);
+  assert.equal(cards.length, 27, `expected 27 gallery cards, got ${cards.length}`);
 
   const imgs = [...page.matchAll(/<img[^>]+src="(\/gallery\/thumbs\/[^"]+)"/g)].map((m) => m[1]);
-  assert.equal(imgs.length, 25);
+  assert.equal(imgs.length, 27);
   for (const src of imgs) {
     const f = new URL(`public${src}`, root);
     assert.ok(existsSync(f) && statSync(f).size > 0, `missing thumb ${src}`);
   }
 
   const itemLinks = [...page.matchAll(/href="(\/gallery\/items\/[^"]+)"/g)].map((m) => m[1]);
-  assert.ok(itemLinks.length >= 25);
+  assert.ok(itemLinks.length >= 27);
   for (const href of itemLinks) {
     const target = href.endsWith("/") ? `public${href}index.html` : `public${href}`;
     const f = new URL(target, root);
@@ -71,7 +71,7 @@ test("all 25 gallery entries, thumbnails, downloads, and interactive links resol
 
 test("/gallery and every hosted gallery HTML item load nothing from another origin, and every item carries noindex with zero sealed j# links", () => {
   const itemHtmlFiles = walkFiles(new URL("public/gallery/items/", root)).filter((u) => u.pathname.endsWith(".html"));
-  assert.ok(itemHtmlFiles.length >= 31, `expected >=31 item HTML files, got ${itemHtmlFiles.length}`);
+  assert.ok(itemHtmlFiles.length >= 33, `expected >=33 item HTML files, got ${itemHtmlFiles.length}`);
 
   for (const fileUrl of [new URL("public/gallery.html", root), ...itemHtmlFiles]) {
     const html = readFileSync(fileUrl, "utf8");
@@ -137,4 +137,22 @@ test("living-cells rewrites all window.JOURNAL link fields to /app/... with zero
     }
   };
   scan(journal, "");
+});
+
+test("no file of any gallery item holds a private journal link, whatever its type", () => {
+  const files = walkFiles(new URL("public/gallery/items/", root));
+  assert.ok(files.some((u) => u.pathname.endsWith("/my-2025-stitched/days.json")));
+  for (const fileUrl of files) {
+    assert.ok(!readFileSync(fileUrl).includes("go.solstone.app"), `${fileUrl.pathname.split("/public/")[1]} has a go.solstone.app link`);
+  }
+});
+
+test("my-2025-stitched has every day of 2025 once, in order, each linked to its own day", () => {
+  const days = JSON.parse(read("public/gallery/items/my-2025-stitched/days.json"));
+  assert.equal(days.length, 365);
+  for (const [i, day] of days.entries()) {
+    const date = new Date(Date.UTC(2025, 0, 1 + i)).toISOString().slice(0, 10);
+    assert.equal(day.d, date);
+    assert.equal(day.u, `https://read.williams-journal.org/app/activities/${date.replaceAll("-", "")}`);
+  }
 });

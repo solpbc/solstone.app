@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/gallery adds two interactive pieces built by Claude from William Shakespeare's 2025 demo journal: "my 2025, stitched," a round cloth with a small picture for each day, and "good things from your 2025," a jar of folded notes you take out and open. the gallery shows the raw prompts for both, as run.
 - you can buy confidential processing, encrypted backup or a solstone.me address from your journal without signing in first. to see your subscription or cancel, sign in at services.solstone.app with the email you paid with.
 - solstone.app and the services portal are now in Brazilian Portuguese, and solstone.app/features names it among solstone's languages. legal text, including the terms, renewal and cancellation wording, stays in English.
 - solstone.app/features lists two more things that come into your journal, your Claude Code and Codex sessions and your Lunch Money transactions, and says email works with personal Outlook.com, Hotmail, Live and MSN accounts.

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>My stitched year</title>
+<meta name="claude:search" content="A round piece of cream cloth divided like a wheel into twelve months, with 2025 at the centre and one small embroidered picture for every day of the year. Zoom in, guess, then touch a picture to read the day, why it was chosen and the words spoken. People and days can be taken off the cloth. An illustrated year in review, sampler or picture diary.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+@font-face { font-family: 'Alegreya'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/27550192eeb6.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Alegreya'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/9be8976a1146.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Alegreya'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/4b9cc49f6967.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Alegreya'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/d1fbc10e05ff.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Alegreya'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/4b9cc49f6967.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Alegreya'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/d1fbc10e05ff.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'IM Fell English'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/248300df1647.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<style>
+/* one palette in both themes: a cream cloth on a mulberry table */
+:root{color-scheme:light;--table:#43172b;--deep:#2c0d1c;--cream:#f0e6d2;--paper:#f7f0e1;--ink:#2e1a20;--soft:#6d5057;--madder:#a3243b;--line:#d9c8ab}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--table);color:var(--ink);font:400 17px/1.5 Alegreya,Georgia,serif;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #f0b93f;outline-offset:2px}
+h1,h2,h3{font-family:"IM Fell English",Alegreya,Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block;outline-offset:-4px}
+#stage.over{cursor:pointer}#stage.drag{cursor:grabbing}
+header{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));left:max(20px,env(safe-area-inset-left,0px));max-width:250px;color:var(--cream);pointer-events:none;transition:opacity .3s}
+header h1{font-size:clamp(30px,3.4vw,46px);line-height:1.02}
+header p{margin:8px 0 0;font-size:17px;line-height:1.35;color:#e8d5cf}
+.in header{opacity:0}
+nav,.zoom{position:fixed;display:flex;gap:8px;z-index:2}
+nav{right:max(14px,env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px))}
+.zoom{left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+nav button,.zoom button{background:var(--paper);min-height:44px;border-radius:22px;padding:0 17px;box-shadow:0 2px 0 var(--deep);font-weight:600;white-space:nowrap}
+nav button:hover,.zoom button:hover{background:#fff}
+#plus,#minus{width:44px;padding:0;font-size:24px;line-height:1}
+#wait{position:fixed;left:0;right:0;bottom:84px;margin:0;color:var(--cream);pointer-events:none;text-align:center}
+@media(max-width:640px){nav{top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px))}header{max-width:none;right:20px}#plus,#minus{display:none}}
+</style>
+<canvas id="stage" tabindex="0" role="img" aria-label="A round cream cloth in twelve month wedges, with one embroidered picture for each day of 2025. Use Find a day to open any day from the keyboard."></canvas>
+<header><h1>My 2025, stitched</h1><p>One picture for every day. Move in close, guess, then touch one to find out.</p></header>
+<p id="wait" role="status">Laying out the thread…</p>
+<div class="zoom"><button id="minus" aria-label="Move back">−</button><button id="plus" aria-label="Move closer">+</button><button id="whole" hidden>Whole cloth</button></div>
+<nav aria-label="The cloth"><button id="bfind">Find a day</button><button id="boff">Take off</button></nav>
+
+<style>
+aside{position:fixed;opacity:.999;background:var(--paper);color:var(--ink);box-shadow:0 10px 40px #1a0610aa;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;z-index:5}
+@media(min-width:641px){aside{right:16px;top:16px;bottom:16px;width:min(388px,46vw);border-radius:14px}}
+@media(max-width:640px){aside{left:0;right:0;bottom:0;max-height:min(64%,540px);border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}aside.tall{max-height:86%}}
+@media(prefers-reduced-motion:no-preference){aside{animation:up .22s ease-out}@keyframes up{from{transform:translateY(14px);opacity:0}}}
+.bar{position:sticky;top:0;display:flex;align-items:center;gap:2px;background:var(--paper);padding:6px 8px 6px 20px;z-index:1}
+.bar b{font-weight:600;flex:1}
+.bar button{width:44px;height:44px;border-radius:22px;font-size:24px;line-height:1}.bar button:hover{background:#eadfc8}
+#pic{display:block;width:100%;background:var(--cream)}
+#ct{font-size:29px;line-height:1.08}
+.body{padding:12px 20px 22px}
+.body p{margin:0}
+blockquote{margin:16px 0 0;font:italic 400 20px/1.35 Alegreya,Georgia,serif;color:var(--madder)}
+blockquote footer{font:400 16px/1.4 Alegreya,Georgia,serif;color:var(--soft);margin-top:4px}
+.go{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:18px;border-radius:24px;background:var(--madder);color:#fff;text-decoration:none;font-weight:600;padding:0 18px;text-align:center}
+.go:hover{background:#8a1a30}
+.rm{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+.rm h3,.sec h3{font-size:21px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:4px 15px;border-radius:22px;border:1px solid #bfa98a;text-align:start;line-height:1.2}
+.chips button:hover{background:#eadfc8}
+@media(min-width:641px){#pic{aspect-ratio:16/10;border-block:1px solid var(--line)}#ct{padding:16px 20px 0}}
+@media(max-width:640px){.top{display:grid;grid-template-columns:124px minmax(0,1fr);gap:14px;padding:2px 18px 0;align-items:center}#pic{aspect-ratio:1;border:1px solid var(--line);border-radius:10px}#ct{font-size:25px}}
+</style>
+<aside id="card" hidden aria-labelledby="cd">
+<div class="bar"><b id="cd" aria-live="polite"></b><button id="prev" aria-label="The day before">‹</button><button id="next" aria-label="The day after">›</button><button id="shut" aria-label="Close">×</button></div>
+<div class="top"><canvas id="pic" aria-hidden="true"></canvas><h2 id="ct"></h2></div>
+<div class="body"><p id="cw"></p><blockquote id="cq"><span id="cqt"></span><footer id="cqb"></footer></blockquote>
+<a class="go" id="cu" target="_blank" rel="noopener">Open this day in my journal</a>
+<div class="rm"><h3>Rather not see it?</h3><div class="chips" id="crm"></div></div></div>
+</aside>
+
+<style>
+.months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.months button,.days button{min-height:44px;border-radius:8px;background:#ece0c8}
+.months button[aria-pressed=true]{background:var(--madder);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:14px}
+.days span{text-align:center;color:var(--soft);font-size:15px}
+.days button:hover,.months button:hover{box-shadow:inset 0 0 0 2px var(--madder)}
+.days button.gone{background:none;border:1px dashed #bfa98a;color:var(--soft)}
+.sec{margin-top:20px}
+input[type=search]{width:100%;font:400 17px Alegreya,Georgia,serif;min-height:46px;padding:0 16px;border:1px solid #bfa98a;border-radius:23px;background:#fff;color:var(--ink);margin-top:12px}
+ul{list-style:none;margin:8px 0 0;padding:0}
+li button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:48px;text-align:start;border-bottom:1px solid var(--line);padding:4px 2px}
+li button:hover{background:#efe4cd}
+li small{font-size:15px;color:var(--soft);white-space:nowrap}
+li.off button{color:var(--soft)}li.off span{text-decoration:line-through}
+.quiet{background:#eadfc8;min-height:44px;border-radius:22px;padding:0 18px;margin-top:14px;font-weight:600}
+</style>
+<aside id="find" class="tall" hidden aria-labelledby="fh"><div class="bar"><b id="fh">Find a day</b><button data-x aria-label="Close">×</button></div><div class="body"><div class="months" id="fm"></div><div class="days" id="fd"></div></div></aside>
+<aside id="offp" class="tall" hidden aria-labelledby="oh"><div class="bar"><b id="oh">Take something off the cloth</b><button data-x aria-label="Close">×</button></div>
+<div class="body"><p id="osum"></p><button class="quiet" id="oall" hidden>Put everything back</button>
+<div class="sec" id="odays" hidden><h3>Days taken off</h3><div class="chips" id="odl"></div></div>
+<div class="sec"><h3>People</h3><p>Taking a person off lifts every picture that shows them, quotes them or belongs to a moment they were in.</p><input type="search" id="osearch" placeholder="Find a person" aria-label="Find a person"><ul id="opl"></ul></div></div></aside>
+
+<script>
+{
+const $ = i => document.getElementById(i), cv = $('stage'), g = cv.getContext('2d'), TAU = Math.PI * 2;
+const MON = 'January February March April May June July August September October November December'.split(' ');
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, two = n => String(n).padStart(2, '0');
+let days = [], trim = null, lo = null, trimImg = null, use = 0, W = 0, H = 0, dpr = 1, fit = .3, sel = -1, born = 0, moved = 0, raf = 0, fly = null, ready = false;
+let v = {x: 0, y: 0, k: .3};                       // where the cloth sits: centre on screen, and scale
+const hi = {}, home = {x: 0, y: 0};
+const phone = () => W <= 640;
+
+// what has been taken off, remembered in this browser
+let off = {p: [], d: []};
+try { const s = JSON.parse(localStorage.getItem('stitched-2025-off')); if (s && s.p && s.d) off = s; } catch (e) {}
+const save = () => { try { localStorage.setItem('stitched-2025-off', JSON.stringify(off)); } catch (e) {} };
+const gone = z => off.d.includes(z.d) || z.p.some(p => off.p.includes(p));
+const nice = (d, week = 1) => { const [y, m, n] = d.split('-').map(Number); return (week ? new Date(y, m - 1, n).toLocaleDateString('en-GB', {weekday: 'long'}) + ' ' : '') + n + ' ' + MON[m - 1]; };
+
+// the weave: one small tile of threads going over and under
+const weave = (() => {
+  const N = 12, t = 8, c = document.createElement('canvas'); c.width = c.height = N * t;
+  const x = c.getContext('2d'); let s = 7; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  x.fillStyle = '#d5c6a3'; x.fillRect(0, 0, N * t, N * t);
+  const tone = Array.from({length: N * 2}, () => (r() - .5) * 9);
+  for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+    const warp = (i + j) % 2, q = (warp ? tone[i] : tone[N + j]) + (r() - .5) * 5 + (warp ? 236 : 241);
+    const col = k => `rgb(${q - k},${q - 9 - k},${q - 32 - k})`, X = i * t, Y = j * t;
+    const l = warp ? x.createLinearGradient(X, 0, X + t, 0) : x.createLinearGradient(0, Y, 0, Y + t);
+    l.addColorStop(0, col(20)); l.addColorStop(.35, col(-5)); l.addColorStop(1, col(30)); x.fillStyle = l;
+    warp ? x.fillRect(X + .6, Y - .5, t - 1.2, t + 1) : x.fillRect(X - .5, Y + .6, t + 1, t - 1.2);
+  }
+  return c;
+})();
+const cloth = (c, s) => { const p = c.createPattern(weave, 'repeat'); p.setTransform(new DOMMatrix([s, 0, 0, s, 0, 0])); return p; };
+
+const ask = () => { if (!raf) raf = requestAnimationFrame(draw); };
+function size() {
+  dpr = Math.min(devicePixelRatio || 1, 3); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr;
+  const zoomed = v.k / fit, top = phone() ? 118 : 14, bottom = phone() ? 72 : 14;
+  fit = Math.min((W - (phone() ? 12 : 32)) / 2020, (H - top - bottom) / 2020);
+  home.x = W / 2; home.y = top + (H - top - bottom) / 2;
+  if (phone()) home.y -= (H - top - bottom - 2020 * fit) * .06;
+  return zoomed;
+}
+const goHome = () => { fly = null; v = {x: home.x, y: home.y, k: fit}; ask(); };
+
+// close-up thread is fetched a month at a time, only when it is needed
+function closeUp(m) {
+  let h = hi[m];
+  if (!h) {
+    h = hi[m] = {img: new Image(), ok: false, t: 0};
+    h.img.onload = () => { h.ok = true; ask(); if (sel >= 0) drawPic(); };
+    h.img.onerror = () => { delete hi[m]; };
+    h.img.src = 'm' + two(m) + '.webp';
+    const old = Object.keys(hi).filter(k => hi[k].ok && +k !== m).sort((a, b) => hi[a].t - hi[b].t);
+    while (old.length > (phone() ? 3 : 6)) delete hi[old.shift()];
+  }
+  h.t = ++use; return h.ok ? h.img : null;
+}
+
+function draw(now) {
+  raf = 0; now = now || performance.now();
+  if (fly) {
+    const t = Math.min(1, Math.max(0, now - fly.t) / fly.ms), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const k = fly.a.k * Math.pow(fly.b.k / fly.a.k, e), f = Math.abs(fly.b.k - fly.a.k) < 1e-6 ? e : (k - fly.a.k) / (fly.b.k - fly.a.k);
+    v = {k, x: fly.a.x + (fly.b.x - fly.a.x) * f, y: fly.a.y + (fly.b.y - fly.a.y) * f};
+    if (t < 1) ask(); else fly = null;
+  }
+  const cw = cv.width, ch = cv.height, k = v.k * dpr;
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const bg = g.createRadialGradient(cw / 2, ch * .42, 0, cw / 2, ch / 2, Math.hypot(cw, ch) * .56); bg.addColorStop(0, '#6b2845'); bg.addColorStop(1, '#34101f');
+  g.fillStyle = bg; g.fillRect(0, 0, cw, ch);
+  g.setTransform(k, 0, 0, k, v.x * dpr, v.y * dpr); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+  const disc = () => { g.beginPath(); g.arc(0, 0, 1006, 0, TAU); };
+  g.save(); g.shadowColor = '#1a0510cc'; g.shadowBlur = Math.min(120, 46 * k); g.shadowOffsetY = Math.min(40, 16 * k); g.fillStyle = '#e9dfc6'; disc(); g.fill(); g.restore();
+  disc(); g.fillStyle = cloth(g, Math.max(.42, .3 / k)); g.fill();
+  const l = g.createRadialGradient(-300, -380, 100, 0, 0, 1010); l.addColorStop(0, '#fff8e633'); l.addColorStop(.75, '#fff8e600'); l.addColorStop(1, '#7a552b38'); g.fillStyle = l; g.fill();
+  if (trimImg) {
+    const T = (n, a, flip = 1) => { const {r, b} = trim[n]; g.save(); g.rotate(a); g.scale(flip, 1); g.drawImage(trimImg, r[0], r[1], r[2], r[3], b[0], b[1], b[2] - b[0], b[3] - b[1]); g.restore(); };
+    for (let i = 0; i < 12; i++) {
+      const mid = (i * 30 + 15) * Math.PI / 180, r = trim.d.r;
+      T('r', mid); T('m' + two(i + 1), mid); T('v' + two(i + 1), mid); T('v' + two(i + 1), mid, -1);
+      g.save(); g.rotate((i * 30 - 90) * Math.PI / 180); g.drawImage(trimImg, r[0], r[1], r[2], r[3], 162, -8, 742, 16); g.restore();
+    }
+    T('c', 0);
+  }
+  const x0 = -v.x / v.k - 90, y0 = -v.y / v.k - 90, x1 = x0 + W / v.k + 180, y1 = y0 + H / v.k + 180, age = calm ? 1e9 : now - born;
+  if (lo) days.forEach((z, i) => {
+    if (z.off || i === sel || z.x < x0 || z.x > x1 || z.y < y0 || z.y > y1) return;
+    const a = age < 2600 ? Math.max(0, Math.min(1, (age - i * 5.6) / 420)) : 1; if (a) put(z, k, a);
+  });
+  if (lo && age < 2600) ask();
+  if (lo && sel >= 0 && !days[sel].off) { disc(); g.fillStyle = '#efe5cfb0'; g.fill(); ring(days[sel]); put(days[sel], k, 1, 1.12); }
+  $('whole').hidden = v.k < fit * 1.15; document.body.classList.toggle('in', v.k > fit * 1.25);
+}
+function put(z, k, a = 1, big = 1) {
+  let im = null, r = z.hi;
+  if (z.s * k * big * z.hi[2] > z.lo[2] * 1.25) im = closeUp(+z.d.slice(5, 7));
+  if (!im) { im = lo; r = z.lo; }
+  const s = z.s * big * (a < 1 ? .7 + .3 * a : 1), w = z.hi[2] * s, h = z.hi[3] * s;
+  g.save(); g.translate(z.x, z.y); g.rotate(z.r); if (a < 1) g.globalAlpha = a; g.drawImage(im, r[0], r[1], r[2], r[3], -w / 2, -h / 2, w, h); g.restore();
+}
+const UNIT = 4.6;                                   // sprite pixels in one unit of a drawing
+function ring(z) {
+  const u = z.s * UNIT * 1.12; g.save(); g.translate(z.x, z.y); g.rotate(z.r); g.scale(u, u); g.beginPath();
+  z.o.forEach((p, i) => { const q = 1 + 5 / (Math.hypot(p[0], p[1]) || 1); i ? g.lineTo(p[0] * q, p[1] * q) : g.moveTo(p[0] * q, p[1] * q); });
+  g.closePath(); g.fillStyle = '#efe5cf'; g.fill(); g.lineJoin = g.lineCap = 'round'; g.lineWidth = 1.7; g.setLineDash([4.4, 3.6]); g.strokeStyle = '#a3243b'; g.stroke(); g.restore();
+}
+
+// which picture is under a finger
+function hit(px, py) {
+  const x = (px - v.x) / v.k, y = (py - v.y) / v.k; let best = -1, bd = 1e9;
+  days.forEach((z, i) => {
+    const dx = x - z.x, dy = y - z.y; if (z.off || Math.hypot(dx, dy) > 110) return;
+    const c = Math.cos(z.r), s = Math.sin(z.r), u = z.s * UNIT, X = (dx * c + dy * s) / u, Y = (dy * c - dx * s) / u, o = z.o;
+    let inside = false, near = 1e9;
+    for (let a = 0, b = o.length - 1; a < o.length; b = a++) {
+      const [ax, ay] = o[a], [bx, by] = o[b], lx = bx - ax, ly = by - ay;
+      if ((ay > Y) !== (by > Y) && X < lx * (Y - ay) / ly + ax) inside = !inside;
+      const t = Math.max(0, Math.min(1, ((X - ax) * lx + (Y - ay) * ly) / (lx * lx + ly * ly || 1)));
+      near = Math.min(near, Math.hypot(X - ax - t * lx, Y - ay - t * ly));
+    }
+    const q = inside ? -near : near * u * v.k; if ((inside || q < 12) && q < bd) { bd = q; best = i; }
+  });
+  return best;
+}
+
+// moving about
+const lim = k => Math.max(fit * .9, Math.min(fit * 26, k));
+function clamp() { const r = 1000 * v.k, mx = Math.min(W * .42, r), my = Math.min(H * .42, r); v.x = Math.max(mx - r, Math.min(W - mx + r, v.x)); v.y = Math.max(my - r, Math.min(H - my + r, v.y)); }
+function zoomAt(x, y, f) { fly = null; const k = v.k; v.k = lim(k * f); const q = v.k / k; v.x = x - (x - v.x) * q; v.y = y - (y - v.y) * q; clamp(); ask(); }
+function flyTo(b, ms = 650) { if (calm) { v = b; fly = null; } else fly = {a: {...v}, b, t: performance.now(), ms}; ask(); }
+function room() {                                   // the part of the screen a panel leaves free
+  const c = [...document.querySelectorAll('aside')].find(a => !a.hidden); if (!c) return {x: W / 2, y: H / 2, w: W, h: H};
+  const r = {l: c.offsetLeft, t: c.offsetTop};
+  return phone() ? {x: W / 2, y: r.t / 2, w: W, h: r.t} : {x: r.l / 2, y: H / 2, w: r.l, h: H};
+}
+function lookAt(z) { const r = room(), full = Math.min(r.w, r.h) / (z.s * UNIT * 100), k = Math.min(full * .62, Math.max(v.k, fit * 5)); flyTo({k, x: r.x - z.x * k, y: r.y - z.y * k}); }
+const touch = new Map(); let last = null, tap = 0;
+cv.addEventListener('pointerdown', e => { if (e.button) return; cv.setPointerCapture(e.pointerId); touch.set(e.pointerId, [e.clientX, e.clientY]); fly = null; moved = touch.size > 1 ? 99 : 0; last = null; });
+cv.addEventListener('pointermove', e => {
+  if (!touch.has(e.pointerId)) { if (e.pointerType === 'mouse') cv.classList.toggle('over', ready && hit(e.clientX, e.clientY) >= 0); return; }
+  const p = touch.get(e.pointerId), dx = e.clientX - p[0], dy = e.clientY - p[1];
+  if (touch.size === 1) {
+    if (moved < 6) { moved = Math.hypot(dx, dy); if (moved < 6) return; }
+    v.x += dx; v.y += dy; touch.set(e.pointerId, [e.clientX, e.clientY]); cv.classList.add('drag'); clamp(); ask();
+  } else {
+    touch.set(e.pointerId, [e.clientX, e.clientY]); const [a, b] = [...touch.values()], c = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(a[0] - b[0], a[1] - b[1])];
+    if (last) { v.x += c[0] - last[0]; v.y += c[1] - last[1]; zoomAt(c[0], c[1], c[2] / (last[2] || 1)); } last = c;
+  }
+});
+function lift(e) {
+  const was = touch.delete(e.pointerId); last = null; cv.classList.remove('drag');
+  if (!was || e.type === 'pointercancel' || moved >= 6 || touch.size) return;
+  const x = e.clientX, y = e.clientY, i = ready ? hit(x, y) : -1, now = performance.now();
+  if (i >= 0 && (v.k > fit * 2.1 || e.pointerType === 'mouse')) return show(i);
+  if (sel >= 0) return shut();
+  const a = (x - v.x) / v.k, b = (y - v.y) / v.k;
+  if (v.k <= fit * 2.1 && Math.hypot(a, b) < 1000) { const r = room(), k = fit * (phone() ? 4.4 : 3); flyTo({k, x: r.x - a * k, y: r.y - b * k}); }
+  else if (now - tap < 320) zoomAt(x, y, 1.8);
+  tap = now;
+}
+cv.addEventListener('pointerup', lift); cv.addEventListener('pointercancel', lift);
+cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? .012 : e.deltaMode ? .05 : .0017))); }, {passive: false});
+addEventListener('gesturestart', e => e.preventDefault());
+$('plus').onclick = () => { const r = room(); zoomAt(r.x, r.y, 1.6); };
+$('minus').onclick = () => { const r = room(); zoomAt(r.x, r.y, 1 / 1.6); };
+$('whole').onclick = () => { closeAll(); flyTo({k: fit, x: home.x, y: home.y}); };
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') return closeAll(); if (e.target.matches('input') || e.ctrlKey || e.metaKey || e.altKey) return;
+  const arrow = {ArrowLeft: [60, 0], ArrowRight: [-60, 0], ArrowUp: [0, 60], ArrowDown: [0, -60]}[e.key];
+  if (arrow && arrow[0] && sel >= 0) step(arrow[0] > 0 ? -1 : 1);
+  else if (arrow && e.target === cv) { v.x += arrow[0]; v.y += arrow[1]; clamp(); ask(); }
+  else if (e.key === '+' || e.key === '=') $('plus').click(); else if (e.key === '-') $('minus').click();
+});
+
+// the card
+const only = id => { for (const a of document.querySelectorAll('aside')) a.hidden = a.id !== id; };
+const slug = z => MON[+z.d.slice(5, 7) - 1].slice(0, 3).toLowerCase() + '-' + +z.d.slice(8);
+const button = (text, f) => { const n = document.createElement('button'); n.textContent = text; n.onclick = f; return n; };
+const cap = s => s && s[0].toUpperCase() + s.slice(1);
+function show(i) {
+  const z = days[i]; if (!z || z.off) return; sel = i; only('card');
+  $('cd').textContent = nice(z.d) + ' 2025'; $('ct').textContent = z.t; $('cw').textContent = z.w; $('cq').hidden = !z.q;
+  if (z.q) { $('cqt').textContent = '“' + (/^[a-z]/.test(z.q) ? '…' : '') + z.q + (/[.!?…]$/.test(z.q) ? '' : '…') + '”'; $('cqb').textContent = cap(z.by.replace(/^\((.*)\)$/, '$1')); }
+  $('cu').href = z.u;
+  $('crm').replaceChildren(button('Take this day off', () => { off.d.push(z.d); changed(); }), ...z.p.map(p => button('Take off ' + p, () => { off.p.push(p); changed(); })));
+  $('card').scrollTop = 0; drawPic(); lookAt(z);
+  try { history.replaceState(null, '', '#' + slug(z)); } catch (e) {}
+}
+function drawPic() {
+  const z = days[sel], c = $('pic'); if (!z) return; c.width = phone() ? 384 : 776; c.height = phone() ? 384 : 485;
+  const x = c.getContext('2d'), im = closeUp(+z.d.slice(5, 7)) || lo, r = im === lo ? z.lo : z.hi, s = Math.min((c.width - 40) / z.hi[2], (c.height - 34) / z.hi[3], 1.1), w = z.hi[2] * s, h = z.hi[3] * s;
+  x.fillStyle = cloth(x, 1.05); x.fillRect(0, 0, c.width, c.height); x.imageSmoothingQuality = 'high'; x.drawImage(im, r[0], r[1], r[2], r[3], (c.width - w) / 2, (c.height - h) / 2, w, h);
+}
+function step(d) { let i = sel; for (let n = 0; n < 365; n++) { i = (i + d + 365) % 365; if (!days[i].off) return show(i); } }
+function shut() { sel = -1; $('card').hidden = true; ask(); }
+function closeAll() { only(''); sel = -1; ask(); }
+$('prev').onclick = () => step(-1); $('next').onclick = () => step(1); $('shut').onclick = shut;
+for (const b of document.querySelectorAll('[data-x]')) b.onclick = closeAll;
+
+// taking off, and putting back
+function apply() { off.p = [...new Set(off.p)]; off.d = [...new Set(off.d)]; let n = 0; for (const z of days) n += (z.off = gone(z)) ? 1 : 0; $('boff').textContent = n ? `Taken off: ${n}` : 'Take off'; ask(); return n; }
+function changed() { save(); apply(); closeAll(); $('boff').focus(); }
+function showOff() {
+  const n = apply(), count = {}, s = $('osearch').value.trim().toLowerCase(); only('offp'); sel = -1;
+  $('osum').textContent = n ? `${365 - n} of 365 pictures are showing. Nothing is lost: touch a name or a day to put it back.` : 'All 365 pictures are showing. What you take off is remembered in this browser only.';
+  $('oall').hidden = !n; $('odays').hidden = !off.d.length;
+  $('odl').replaceChildren(...off.d.slice().sort().map(d => button('Put back ' + nice(d, 0), () => { off.d = off.d.filter(x => x !== d); save(); showOff(); })));
+  for (const z of days) for (const p of z.p) count[p] = (count[p] || 0) + 1;
+  $('opl').replaceChildren(...Object.keys(count).filter(p => p.toLowerCase().includes(s)).sort((a, b) => off.p.includes(b) - off.p.includes(a) || count[b] - count[a] || a.localeCompare(b)).map(p => {
+    const o = off.p.includes(p), li = document.createElement('li'), b = button('', () => { off.p = o ? off.p.filter(x => x !== p) : [...off.p, p]; save(); showOff(); }), t = document.createElement('span'), m = document.createElement('small');
+    li.className = o ? 'off' : ''; t.textContent = p; m.textContent = o ? 'Put back' : count[p] + (count[p] === 1 ? ' picture' : ' pictures'); b.setAttribute('aria-label', o ? `Put ${p} back` : `Take ${p} off, ${m.textContent}`); b.append(t, m); li.append(b); return li;
+  }));
+}
+$('boff').onclick = () => { if (!ready) return; const o = $('offp').hidden; closeAll(); if (o) showOff(); };
+$('osearch').oninput = showOff; $('oall').onclick = () => { off = {p: [], d: []}; save(); showOff(); };
+
+// finding a day by its date
+let fm = 0;
+function drawFind() {
+  $('fm').replaceChildren(...MON.map((m, i) => { const b = button(m.length > 5 ? m.slice(0, 3) : m, () => { fm = i; drawFind(); $('fm').children[i].focus(); toMonth(i); }); b.setAttribute('aria-pressed', i === fm); b.setAttribute('aria-label', m); return b; }));
+  const cells = 'Mon Tue Wed Thu Fri Sat Sun'.split(' ').map(t => { const s = document.createElement('span'); s.textContent = t; return s; });
+  for (let i = (new Date(2025, fm, 1).getDay() + 6) % 7; i--;) cells.push(document.createElement('span'));
+  days.forEach((z, i) => { if (+z.d.slice(5, 7) - 1 !== fm) return; const b = button(+z.d.slice(8), () => z.off ? showOff() : show(i)); b.setAttribute('aria-label', nice(z.d) + (z.off ? ', taken off' : '')); if (z.off) b.className = 'gone'; cells.push(b); });
+  $('fd').replaceChildren(...cells);
+}
+function toMonth(i) { const a = (i * 30 - 75) * Math.PI / 180, r = room(), k = Math.max(fit * 1.3, Math.min(r.w, r.h) / 900); flyTo({k, x: r.x - Math.cos(a) * 560 * k, y: r.y - Math.sin(a) * 560 * k}); }
+$('bfind').onclick = () => { if (!ready) return; const o = $('find').hidden; closeAll(); if (o) { only('find'); drawFind(); $('fm').children[fm].focus(); } };
+
+// begin
+addEventListener('resize', () => { const z = size(); if (z > 1.05) { clamp(); ask(); } else goHome(); if (sel >= 0) drawPic(); });
+size(); goHome();
+async function picture(url, say) {
+  const r = await fetch(url); if (!r.ok) throw Error(url); let b;
+  if (say && r.body) { const rd = r.body.getReader(), q = []; let n = 0; for (;;) { const {done, value} = await rd.read(); if (done) break; q.push(value); n += value.length; say(n); } b = new Blob(q, {type: 'image/webp'}); } else b = await r.blob();
+  const i = new Image(); i.src = URL.createObjectURL(b); await i.decode(); return i;
+}
+const fromHash = () => { const i = days.findIndex(z => slug(z) === location.hash.slice(1)); if (i >= 0 && i !== sel) show(i); };
+(async () => {
+  try {
+    [days, trim] = await Promise.all(['days.json', 'trim.json'].map(u => fetch(u).then(r => r.json()))); apply();
+    trimImg = await picture('trim.webp'); ask();
+    lo = await picture('all.webp', n => { $('wait').textContent = `Laying out the thread… ${(n / 1048576).toFixed(1)} MB`; });
+    $('wait').hidden = true; born = performance.now(); ready = true; ask(); fromHash(); addEventListener('hashchange', fromHash);
+  } catch (e) { $('wait').textContent = 'The thread did not arrive. Reload the page to try again.'; }
+})();
+}
+</script>
+</body>
+</html>
