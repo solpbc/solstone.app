@@ -2368,7 +2368,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = 每个 { $slot-1 } �
 
 site.featuresdevices.inafolderonlyyouraccountcan = 在一个只有你的账户能打开的文件夹里。
 
-site.featuresdevices.inthekeychainonthisdeviceonly = 在钥匙串里，只在这台设备上。
+site.featuresdevices.inthekeychainonthisdeviceonly = 在钥匙串里。
 
 site.featuresdevices.inthemacsdataprotectionkeychain = 在 mac 的数据保护钥匙串里。
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.keepingkeys = 保管密钥
 
 site.featuresdevices.keepingthingsout = 排除在外
 
-site.featuresdevices.keychainthisdeviceonly = 钥匙串，只在这台设备
+site.featuresdevices.keychainthisdeviceonly = 钥匙串
 
 site.featuresdevices.leftoutfromthefirstframe = 从第一帧起排除
 
@@ -2476,7 +2476,7 @@ site.featuresdevices.theappsownnoticesshownon = 应用自己的通知，显示�
 
 site.featuresdevices.theappstore = { $slot-1 }。
 
-site.featuresdevices.thekeyadeviceusestoreach = 设备用来连上你的 journal 的密钥从不离开那台设备。
+site.featuresdevices.thekeyadeviceusestoreach = 你配对的每台设备都有自己的密钥，用来连上你的 journal。
 
 site.featuresdevices.themicrophone = 麦克风。
 

@@ -2368,7 +2368,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = తన సిస్�
 
 site.featuresdevices.inafolderonlyyouraccountcan = మీ ఖాతా మాత్రమే తెరవగల ఫోల్డర్‌లో.
 
-site.featuresdevices.inthekeychainonthisdeviceonly = కీచెయిన్‌లో, ఈ పరికరంలో మాత్రమే.
+site.featuresdevices.inthekeychainonthisdeviceonly = కీచెయిన్‌లో.
 
 site.featuresdevices.inthemacsdataprotectionkeychain = mac డేటా ప్రొటెక్షన్ కీచెయిన్‌లో.
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.keepingkeys = కీలను ఉంచడం
 
 site.featuresdevices.keepingthingsout = మినహాయించడం
 
-site.featuresdevices.keychainthisdeviceonly = కీచెయిన్, ఈ పరికరం మాత్రమే
+site.featuresdevices.keychainthisdeviceonly = కీచెయిన్
 
 site.featuresdevices.leftoutfromthefirstframe = మొదటి ఫ్రేమ్ నుండి మినహాయించబడింది
 
@@ -2476,7 +2476,7 @@ site.featuresdevices.theappsownnoticesshownon = యాప్ సొంత నో
 
 site.featuresdevices.theappstore = { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = మీ జర్నల్‌తో కనెక్ట్ అవ్వడానికి పరికరం వాడే కీ ఎప్పుడూ ఆ పరికరంలోనే ఉంటుంది.
+site.featuresdevices.thekeyadeviceusestoreach = మీరు పెయిరింగ్ చేసే ప్రతి పరికరానికి మీ జర్నల్ కోసం దాని సొంత కీ లభిస్తుంది.
 
 site.featuresdevices.themicrophone = మైక్రోఫోన్.
 

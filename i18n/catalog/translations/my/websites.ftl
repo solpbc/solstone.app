@@ -2368,7 +2368,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = { $slot-1 } အက်
 
 site.featuresdevices.inafolderonlyyouraccountcan = ကိုယ့်အကောင့်သာ ဖွင့်နိုင်သော ဖိုင်တွဲတွင်။
 
-site.featuresdevices.inthekeychainonthisdeviceonly = Keychain ထဲတွင်၊ ဤစက်ပေါ်တွင်သာ။
+site.featuresdevices.inthekeychainonthisdeviceonly = Keychain ထဲတွင်။
 
 site.featuresdevices.inthemacsdataprotectionkeychain = mac ၏ အချက်အလက် ကာကွယ်ရေး Keychain ထဲတွင်။
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.keepingkeys = ကီးများ သိမ်းထာ�
 
 site.featuresdevices.keepingthingsout = မပါစေရန် ချန်ထားခြင်း
 
-site.featuresdevices.keychainthisdeviceonly = Keychain၊ ဤစက်ပေါ်တွင်သာ
+site.featuresdevices.keychainthisdeviceonly = Keychain
 
 site.featuresdevices.leftoutfromthefirstframe = ပထမဆုံး ပုံကွက်ကတည်းက ချန်ထားသည်
 
@@ -2476,7 +2476,7 @@ site.featuresdevices.theappsownnoticesshownon = အက်ပ်၏ ကိုယ�
 
 site.featuresdevices.theappstore = { $slot-1 }။
 
-site.featuresdevices.thekeyadeviceusestoreach = သင့်ဂျာနယ်ကို ဆက်သွယ်ရန် စက်သုံးသော ကီးက ထိုစက်မှ မည်သည့်အခါမျှ မထွက်ပါ။
+site.featuresdevices.thekeyadeviceusestoreach = သင် တွဲချိတ်သည့် စက်တိုင်းသည် သင့်ဂျာနယ်အတွက် ကိုယ်ပိုင် ကီး ရရှိသည်။
 
 site.featuresdevices.themicrophone = မိုက်ခရိုဖုန်း။
 

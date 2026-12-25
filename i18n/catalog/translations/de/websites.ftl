@@ -2326,7 +2326,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = wie jede { $slot-1 }-
 
 site.featuresdevices.inafolderonlyyouraccountcan = in einem Ordner, den nur dein Konto öffnen kann.
 
-site.featuresdevices.inthekeychainonthisdeviceonly = im Schlüsselbund, nur auf diesem Gerät.
+site.featuresdevices.inthekeychainonthisdeviceonly = im Schlüsselbund.
 
 site.featuresdevices.inthemacsdataprotectionkeychain = im Datenschutz-Schlüsselbund des Mac.
 
@@ -2336,7 +2336,7 @@ site.featuresdevices.keepingkeys = Schlüssel aufbewahren
 
 site.featuresdevices.keepingthingsout = Dinge auslassen
 
-site.featuresdevices.keychainthisdeviceonly = Schlüsselbund, nur dieses Gerät
+site.featuresdevices.keychainthisdeviceonly = Schlüsselbund
 
 site.featuresdevices.leftoutfromthefirstframe = ausgelassen ab dem ersten Bildschirmbild
 
@@ -2434,7 +2434,7 @@ site.featuresdevices.theappsownnoticesshownon = die eigenen Hinweise der App, au
 
 site.featuresdevices.theappstore = der { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = der Schlüssel, mit dem ein Gerät dein Journal erreicht, verlässt dieses Gerät nie.
+site.featuresdevices.thekeyadeviceusestoreach = jedes Gerät, das du koppelst, bekommt seinen eigenen Schlüssel für dein Journal.
 
 site.featuresdevices.themicrophone = das Mikrofon.
 

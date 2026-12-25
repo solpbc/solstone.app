@@ -2152,7 +2152,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = cómo cada app de { $
 
 site.featuresdevices.inafolderonlyyouraccountcan = en una carpeta que solo tu cuenta puede abrir.
 
-site.featuresdevices.inthekeychainonthisdeviceonly = en el llavero, solo en este dispositivo.
+site.featuresdevices.inthekeychainonthisdeviceonly = en el llavero.
 
 site.featuresdevices.inthemacsdataprotectionkeychain = en el llavero de protección de datos de la mac.
 
@@ -2162,7 +2162,7 @@ site.featuresdevices.keepingkeys = guardar claves
 
 site.featuresdevices.keepingthingsout = dejar cosas fuera
 
-site.featuresdevices.keychainthisdeviceonly = llavero, solo este dispositivo
+site.featuresdevices.keychainthisdeviceonly = llavero
 
 site.featuresdevices.leftoutfromthefirstframe = fuera desde el primer fotograma
 
@@ -2260,7 +2260,7 @@ site.featuresdevices.theappsownnoticesshownon = los avisos propios de la app, mo
 
 site.featuresdevices.theappstore = el { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = la clave que un dispositivo usa para conectarse a tu diario nunca sale de ese dispositivo.
+site.featuresdevices.thekeyadeviceusestoreach = cada dispositivo que vinculas recibe su propia clave para tu diario.
 
 site.featuresdevices.themicrophone = el micrófono.
 

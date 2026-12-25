@@ -2368,7 +2368,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = हर { $slot-1 } �
 
 site.featuresdevices.inafolderonlyyouraccountcan = ऐसे फ़ोल्डर में जिसे सिर्फ़ आपका खाता खोल सकता है।
 
-site.featuresdevices.inthekeychainonthisdeviceonly = कीचेन में, सिर्फ़ इसी डिवाइस पर।
+site.featuresdevices.inthekeychainonthisdeviceonly = कीचेन में।
 
 site.featuresdevices.inthemacsdataprotectionkeychain = Mac की डेटा सुरक्षा कीचेन में।
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.keepingkeys = कुंजियाँ रखना
 
 site.featuresdevices.keepingthingsout = सामग्री को शामिल न करना
 
-site.featuresdevices.keychainthisdeviceonly = कीचेन, सिर्फ़ यह डिवाइस
+site.featuresdevices.keychainthisdeviceonly = कीचेन
 
 site.featuresdevices.leftoutfromthefirstframe = पहले फ़्रेम से ही शामिल नहीं
 
@@ -2476,7 +2476,7 @@ site.featuresdevices.theappsownnoticesshownon = ऐप की अपनी स�
 
 site.featuresdevices.theappstore = { $slot-1 }।
 
-site.featuresdevices.thekeyadeviceusestoreach = डिवाइस जिस कुंजी से आपके जर्नल तक पहुँचता है, वह कभी उस डिवाइस से बाहर नहीं जाती।
+site.featuresdevices.thekeyadeviceusestoreach = आप जिस भी डिवाइस की जोड़ी बनाते हैं, उसे आपके जर्नल के लिए अपनी अलग कुंजी मिलती है।
 
 site.featuresdevices.themicrophone = माइक्रोफ़ोन।
 

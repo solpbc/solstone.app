@@ -2368,7 +2368,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = comment chaque app { 
 
 site.featuresdevices.inafolderonlyyouraccountcan = dans un dossier que seul ton compte peut ouvrir.
 
-site.featuresdevices.inthekeychainonthisdeviceonly = dans le trousseau, sur cet appareil uniquement.
+site.featuresdevices.inthekeychainonthisdeviceonly = dans le trousseau.
 
 site.featuresdevices.inthemacsdataprotectionkeychain = dans le trousseau de protection des données du mac.
 
@@ -2378,7 +2378,7 @@ site.featuresdevices.keepingkeys = conservation des clés
 
 site.featuresdevices.keepingthingsout = exclusions
 
-site.featuresdevices.keychainthisdeviceonly = trousseau, cet appareil uniquement
+site.featuresdevices.keychainthisdeviceonly = trousseau
 
 site.featuresdevices.leftoutfromthefirstframe = exclu dès la première image
 
@@ -2476,7 +2476,7 @@ site.featuresdevices.theappsownnoticesshownon = les propres notifications de l�
 
 site.featuresdevices.theappstore = l’{ $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = la clé qu’un appareil utilise pour accéder à ton journal ne quitte jamais cet appareil.
+site.featuresdevices.thekeyadeviceusestoreach = chaque appareil que tu associes reçoit sa propre clé pour ton journal.
 
 site.featuresdevices.themicrophone = le microphone.
 

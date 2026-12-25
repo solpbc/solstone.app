@@ -2326,7 +2326,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = ดูว่าแอ
 
 site.featuresdevices.inafolderonlyyouraccountcan = ในโฟลเดอร์ที่เปิดได้เฉพาะบัญชีของคุณ
 
-site.featuresdevices.inthekeychainonthisdeviceonly = ในพวงกุญแจบนอุปกรณ์เครื่องนี้เท่านั้น
+site.featuresdevices.inthekeychainonthisdeviceonly = ในพวงกุญแจ
 
 site.featuresdevices.inthemacsdataprotectionkeychain = ในพวงกุญแจที่ปกป้องข้อมูลของ mac
 
@@ -2336,7 +2336,7 @@ site.featuresdevices.keepingkeys = การเก็บคีย์
 
 site.featuresdevices.keepingthingsout = การเว้นข้อมูล
 
-site.featuresdevices.keychainthisdeviceonly = พวงกุญแจ เฉพาะอุปกรณ์นี้
+site.featuresdevices.keychainthisdeviceonly = พวงกุญแจ
 
 site.featuresdevices.leftoutfromthefirstframe = เว้นตั้งแต่เฟรมแรก
 
@@ -2434,7 +2434,7 @@ site.featuresdevices.theappsownnoticesshownon = แอปแสดงการ�
 
 site.featuresdevices.theappstore = { $slot-1 }
 
-site.featuresdevices.thekeyadeviceusestoreach = คีย์ที่อุปกรณ์ใช้เชื่อมถึง journal ของคุณจะไม่ออกจากอุปกรณ์นั้น
+site.featuresdevices.thekeyadeviceusestoreach = อุปกรณ์ทุกเครื่องที่คุณจับคู่จะได้รับคีย์ของตัวเองสำหรับ journal ของคุณ
 
 site.featuresdevices.themicrophone = ไมโครโฟน
 

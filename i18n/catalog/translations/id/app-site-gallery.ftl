@@ -1192,7 +1192,7 @@ site.featuresdevices.howeachsolstoneapphandlesyourscreen = cara setiap aplikasi 
 
 site.featuresdevices.inafolderonlyyouraccountcan = di dalam folder yang hanya dapat dibuka akun Anda.
 
-site.featuresdevices.inthekeychainonthisdeviceonly = di Rantai Kunci, hanya di perangkat ini.
+site.featuresdevices.inthekeychainonthisdeviceonly = di Rantai Kunci.
 
 site.featuresdevices.inthemacsdataprotectionkeychain = di Rantai Kunci perlindungan data mac.
 
@@ -1202,7 +1202,7 @@ site.featuresdevices.keepingkeys = penyimpanan kunci
 
 site.featuresdevices.keepingthingsout = pengecualian
 
-site.featuresdevices.keychainthisdeviceonly = Rantai Kunci, hanya perangkat ini
+site.featuresdevices.keychainthisdeviceonly = Rantai Kunci
 
 site.featuresdevices.leftoutfromthefirstframe = dikecualikan sejak gambar pertama
 
@@ -1300,7 +1300,7 @@ site.featuresdevices.theappsownnoticesshownon = pemberitahuan aplikasi sendiri, 
 
 site.featuresdevices.theappstore = { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = kunci yang digunakan perangkat untuk terhubung ke jurnal Anda tidak pernah meninggalkan perangkat tersebut.
+site.featuresdevices.thekeyadeviceusestoreach = setiap perangkat yang Anda pasangkan mendapat kuncinya sendiri untuk jurnal Anda.
 
 site.featuresdevices.themicrophone = mikrofon.
 
