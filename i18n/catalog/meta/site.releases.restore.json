@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "releases · restore",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 204,
+  "source_revision": "0e5c0fbc8dfb35fb3628161a80c69e5900ac0512471ea3c2aa5544bf3a4c3a57",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "releases · english",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "d5c0b5ffe123c17780c742c32b57599ddd010e52330a08a04e75108fcfe85d3e",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features · glowbody",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 174,
+  "source_revision": "740ba4139c423cbc7ecfa3172be12ba4374e400df01855ef9250ca7f31ca34f4",
+  "risk": "routine",
+  "auto_merge": true
+}

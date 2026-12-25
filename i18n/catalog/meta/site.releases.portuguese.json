@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "releases · portuguese",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "ece22638aa2e7c137e786326333c6f467c5d81532cf536541edb5ee3cfa4bc66",
+  "risk": "routine",
+  "auto_merge": true
+}

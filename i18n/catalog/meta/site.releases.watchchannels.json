@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "releases · watchchannels",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 324,
+  "source_revision": "43d112a7ea8b544714bd03bed88102dc8f4899efd5275ef1910d58e5ddbde64f",
+  "risk": "routine",
+  "auto_merge": true
+}

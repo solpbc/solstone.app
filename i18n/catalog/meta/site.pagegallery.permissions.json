@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "gallery · permissions",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "229efe9fbc1cae881ac3efc6a5794165f5d81e93bd32ff5cc781a64502364051",
+  "risk": "routine",
+  "auto_merge": true
+}

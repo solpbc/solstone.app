@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "install · androidpermissions",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "3bafcb80f66cbe49a67b2fd07a9939e490801956e1a153442ce269ab8b5edc66",
+  "risk": "routine",
+  "auto_merge": true
+}

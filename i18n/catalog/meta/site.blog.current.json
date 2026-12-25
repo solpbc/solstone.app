@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "blog · current",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "519a60341e894f3c245c1e5272f6967358f13e285feeb4d13c5b30fcf3d9a6cb",
+  "risk": "routine",
+  "auto_merge": true
+}

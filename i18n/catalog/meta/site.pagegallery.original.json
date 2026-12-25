@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "gallery · original",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "f786f379defe61cd435bb1e3b0b0fec5cc114e431c999932614e0a30f7be98cf",
+  "risk": "routine",
+  "auto_merge": true
+}

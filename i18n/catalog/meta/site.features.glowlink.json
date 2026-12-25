@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features · glowlink",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "57d44c53ce26f3020154f084b2741038a270c6baf19afc2499833bd7ba1d5721",
+  "risk": "routine",
+  "auto_merge": true
+}

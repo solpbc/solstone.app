@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "tech · demojournal",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "7a285ab07d42aa43de7ad57f9638fb75e68b15db75ebee60cc4eb6ab762addf3",
+  "risk": "routine",
+  "auto_merge": true
+}

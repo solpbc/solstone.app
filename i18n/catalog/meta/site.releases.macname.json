@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "releases · macname",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 180,
+  "source_revision": "c61fe4b2f8e3a9ad8d8d154c29a128f204940c72cd6788586468d591eca9b848",
+  "risk": "routine",
+  "auto_merge": true
+}

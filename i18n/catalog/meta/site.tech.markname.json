@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "tech · markname",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "c72e8a9dfddaa970b213cdb1c1e5792b432045184b246b5220fedfee2d70d61b",
+  "risk": "routine",
+  "auto_merge": true
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features · sharingguide",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "63f027d4a2ce7c0846b58a0ac15830f1f0fd40c6f1f8528baf0082e256c7341c",
+  "risk": "routine",
+  "auto_merge": true
+}

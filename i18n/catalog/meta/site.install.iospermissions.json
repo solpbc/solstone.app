@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "install · iospermissions",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 225,
+  "source_revision": "a3ed95db68a7cb5661efa688d8aee73413e8758d5d07def0410e83cd953bdd3c",
+  "risk": "routine",
+  "auto_merge": true
+}

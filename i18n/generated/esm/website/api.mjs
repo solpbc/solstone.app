@@ -30,6 +30,12 @@ const CATEGORIES = {
 };
 
 const MESSAGES = {
+  "site.blog.current": {
+    resourceKey: "m736974652e626c6f672e63757272656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.brand.afewthingstoprotectthepeople": {
     resourceKey: "m736974652e6272616e642e616665777468696e6773746f70726f7465637474686570656f706c65",
     formatIntent: "text",
@@ -4789,8 +4795,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.download.bundled": {
+    resourceKey: "m736974652e646f776e6c6f61642e62756e646c6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.download.checkitsourstrustsolstoneapp": {
     resourceKey: "m736974652e646f776e6c6f61642e636865636b6974736f7572737472757374736f6c73746f6e65617070",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.download.companions": {
+    resourceKey: "m736974652e646f776e6c6f61642e636f6d70616e696f6e73",
     formatIntent: "text",
     arguments: [
     ],
@@ -4803,6 +4821,12 @@ const MESSAGES = {
   },
   "site.download.onyourphoneortabletsolstoneon": {
     resourceKey: "m736974652e646f776e6c6f61642e6f6e796f757270686f6e656f727461626c6574736f6c73746f6e656f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.download.pair": {
+    resourceKey: "m736974652e646f776e6c6f61642e70616972",
     formatIntent: "text",
     arguments: [
     ],
@@ -5587,6 +5611,24 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.glowbody": {
+    resourceKey: "m736974652e66656174757265732e676c6f77626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.glowlink": {
+    resourceKey: "m736974652e66656174757265732e676c6f776c696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.glowtitle": {
+    resourceKey: "m736974652e66656174757265732e676c6f777469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.howanagentreachesyourjournal": {
     resourceKey: "m736974652e66656174757265732e686f77616e6167656e7472656163686573796f75726a6f75726e616c",
     formatIntent: "text",
@@ -5599,8 +5641,20 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.importbody": {
+    resourceKey: "m736974652e66656174757265732e696d706f7274626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.importedtranscriptskeeptheirownwordsand": {
     resourceKey: "m736974652e66656174757265732e696d706f727465647472616e736372697074736b65657074686569726f776e776f726473616e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.importtitle": {
+    resourceKey: "m736974652e66656174757265732e696d706f72747469746c65",
     formatIntent: "text",
     arguments: [
     ],
@@ -5661,6 +5715,18 @@ const MESSAGES = {
   },
   "site.features.localconfidentialprocessingoryourownmodel": {
     resourceKey: "m736974652e66656174757265732e6c6f63616c636f6e666964656e7469616c70726f63657373696e676f72796f75726f776e6d6f64656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.locationbody": {
+    resourceKey: "m736974652e66656174757265732e6c6f636174696f6e626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.locationtitle": {
+    resourceKey: "m736974652e66656174757265732e6c6f636174696f6e7469746c65",
     formatIntent: "text",
     arguments: [
     ],
@@ -5839,6 +5905,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.related": {
+    resourceKey: "m736974652e66656174757265732e72656c61746564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.releasesaresignedmostarepubliclyrecorded": {
     resourceKey: "m736974652e66656174757265732e72656c65617365736172657369676e65646d6f73746172657075626c69636c797265636f72646564",
     formatIntent: "text",
@@ -5853,6 +5925,12 @@ const MESSAGES = {
   },
   "site.features.remembering": {
     resourceKey: "m736974652e66656174757265732e72656d656d626572696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.reset": {
+    resourceKey: "m736974652e66656174757265732e7265736574",
     formatIntent: "text",
     arguments: [
     ],
@@ -6031,6 +6109,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.sharingguide": {
+    resourceKey: "m736974652e66656174757265732e73686172696e676775696465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.sharinghead": {
     resourceKey: "m736974652e66656174757265732e73686172696e6768656164",
     formatIntent: "text",
@@ -6105,6 +6189,12 @@ const MESSAGES = {
   },
   "site.features.sourcespeek": {
     resourceKey: "m736974652e66656174757265732e736f75726365737065656b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.storebuilds": {
+    resourceKey: "m736974652e66656174757265732e73746f72656275696c6473",
     formatIntent: "text",
     arguments: [
     ],
@@ -6379,6 +6469,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.tilebody": {
+    resourceKey: "m736974652e66656174757265732e74696c65626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.tiletitle": {
+    resourceKey: "m736974652e66656174757265732e74696c657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.toptenfeatures": {
     resourceKey: "m736974652e66656174757265732e746f7074656e6665617475726573",
     formatIntent: "text",
@@ -6423,6 +6525,12 @@ const MESSAGES = {
   },
   "site.features.twoiconstwocolorsandtwowordsxb2d93e78": {
     resourceKey: "m736974652e66656174757265732e74776f69636f6e7374776f636f6c6f7273616e6474776f776f726473786232643933653738",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.watchbuilds": {
+    resourceKey: "m736974652e66656174757265732e77617463686275696c6473",
     formatIntent: "text",
     arguments: [
     ],
@@ -8678,6 +8786,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.install.androidpermissions": {
+    resourceKey: "m736974652e696e7374616c6c2e616e64726f69647065726d697373696f6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.install.chatgpt": {
+    resourceKey: "m736974652e696e7374616c6c2e63686174677074",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.install.checkitsourstheinstallerchecks": {
     resourceKey: "m736974652e696e7374616c6c2e636865636b6974736f757273746865696e7374616c6c6572636865636b73",
     formatIntent: "text",
@@ -8702,6 +8822,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.install.examples": {
+    resourceKey: "m736974652e696e7374616c6c2e6578616d706c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.install.getthejournalforwindows": {
     resourceKey: "m736974652e696e7374616c6c2e6765747468656a6f75726e616c666f7277696e646f7773",
     formatIntent: "text",
@@ -8716,6 +8842,12 @@ const MESSAGES = {
   },
   "site.install.iosoripados26orlaterfree": {
     resourceKey: "m736974652e696e7374616c6c2e696f736f72697061646f7332366f726c6174657266726565",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.install.iospermissions": {
+    resourceKey: "m736974652e696e7374616c6c2e696f737065726d697373696f6e73",
     formatIntent: "text",
     arguments: [
     ],
@@ -8936,6 +9068,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.integrate.activity": {
+    resourceKey: "m736974652e696e746567726174652e6163746976697479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.integrate.agentsthatsupportmcpresourcescanalso": {
     resourceKey: "m736974652e696e746567726174652e6167656e747374686174737570706f72746d63707265736f757263657363616e616c736f",
     formatIntent: "text",
@@ -8998,6 +9136,12 @@ const MESSAGES = {
   },
   "site.integrate.chatgptauth": {
     resourceKey: "m736974652e696e746567726174652e6368617467707461757468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.choices": {
+    resourceKey: "m736974652e696e746567726174652e63686f69636573",
     formatIntent: "text",
     arguments: [
     ],
@@ -9238,6 +9382,12 @@ const MESSAGES = {
   },
   "site.integrate.onlytheagentsownnotesand": {
     resourceKey: "m736974652e696e746567726174652e6f6e6c797468656167656e74736f776e6e6f746573616e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.integrate.ownchat": {
+    resourceKey: "m736974652e696e746567726174652e6f776e63686174",
     formatIntent: "text",
     arguments: [
     ],
@@ -10754,6 +10904,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pagegallery.audience": {
+    resourceKey: "m736974652e7061676567616c6c6572792e61756469656e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.care": {
+    resourceKey: "m736974652e7061676567616c6c6572792e63617265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pagegallery.catall": {
     resourceKey: "m736974652e7061676567616c6c6572792e636174616c6c",
     formatIntent: "text",
@@ -10838,6 +11000,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pagegallery.credit": {
+    resourceKey: "m736974652e7061676567616c6c6572792e637265646974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.day": {
+    resourceKey: "m736974652e7061676567616c6c6572792e646179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pagegallery.demolink": {
     resourceKey: "m736974652e7061676567616c6c6572792e64656d6f6c696e6b",
     formatIntent: "text",
@@ -10876,6 +11050,12 @@ const MESSAGES = {
   },
   "site.pagegallery.filterlabel": {
     resourceKey: "m736974652e7061676567616c6c6572792e66696c7465726c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.filterrows": {
+    resourceKey: "m736974652e7061676567616c6c6572792e66696c746572726f7773",
     formatIntent: "text",
     arguments: [
     ],
@@ -11996,6 +12176,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.pagegallery.manual": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6d616e75616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.month": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6d6f6e7468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.pagegallery.more": {
     resourceKey: "m736974652e7061676567616c6c6572792e6d6f7265",
     formatIntent: "text",
@@ -12004,6 +12196,18 @@ const MESSAGES = {
   },
   "site.pagegallery.of": {
     resourceKey: "m736974652e7061676567616c6c6572792e6f66",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.original": {
+    resourceKey: "m736974652e7061676567616c6c6572792e6f726967696e616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.permissions": {
+    resourceKey: "m736974652e7061676567616c6c6572792e7065726d697373696f6e73",
     formatIntent: "text",
     arguments: [
     ],
@@ -12046,6 +12250,12 @@ const MESSAGES = {
   },
   "site.pagegallery.showing": {
     resourceKey: "m736974652e7061676567616c6c6572792e73686f77696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.pagegallery.sleepchart": {
+    resourceKey: "m736974652e7061676567616c6c6572792e736c6565706368617274",
     formatIntent: "text",
     arguments: [
     ],
@@ -13842,6 +14052,12 @@ const MESSAGES = {
       { name: "version", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "site.releases.back": {
+    resourceKey: "m736974652e72656c65617365732e6261636b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.browserextensionreleases": {
     resourceKey: "m736974652e72656c65617365732e62726f77736572657874656e73696f6e72656c6561736573",
     formatIntent: "text",
@@ -13850,6 +14066,18 @@ const MESSAGES = {
   },
   "site.releases.browserextensionreleasessolstone": {
     resourceKey: "m736974652e72656c65617365732e62726f77736572657874656e73696f6e72656c6561736573736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.bundled": {
+    resourceKey: "m736974652e72656c65617365732e62756e646c6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.english": {
+    resourceKey: "m736974652e72656c65617365732e656e676c697368",
     formatIntent: "text",
     arguments: [
     ],
@@ -13944,6 +14172,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.releases.jump": {
+    resourceKey: "m736974652e72656c65617365732e6a756d70",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.linuxappreleases": {
     resourceKey: "m736974652e72656c65617365732e6c696e757861707072656c6561736573",
     formatIntent: "text",
@@ -13964,6 +14198,18 @@ const MESSAGES = {
   },
   "site.releases.macappreleasessolstone": {
     resourceKey: "m736974652e72656c65617365732e6d616361707072656c6561736573736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.macname": {
+    resourceKey: "m736974652e72656c65617365732e6d61636e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.memories": {
+    resourceKey: "m736974652e72656c65617365732e6d656d6f72696573",
     formatIntent: "text",
     arguments: [
     ],
@@ -14040,6 +14286,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.releases.portuguese": {
+    resourceKey: "m736974652e72656c65617365732e706f7274756775657365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.releasenotesforthejournalonmac": {
     resourceKey: "m736974652e72656c65617365732e72656c656173656e6f746573666f727468656a6f75726e616c6f6e6d6163",
     formatIntent: "text",
@@ -14090,6 +14342,18 @@ const MESSAGES = {
   },
   "site.releases.releasenotesforthesolstonewindowsapp": {
     resourceKey: "m736974652e72656c65617365732e72656c656173656e6f746573666f72746865736f6c73746f6e6577696e646f7773617070",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.restore": {
+    resourceKey: "m736974652e72656c65617365732e726573746f7265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.releases.retry": {
+    resourceKey: "m736974652e72656c65617365732e7265747279",
     formatIntent: "text",
     arguments: [
     ],
@@ -14154,6 +14418,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.releases.short": {
+    resourceKey: "m736974652e72656c65617365732e73686f7274",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.releases.storemarks": {
     resourceKey: "m736974652e72656c65617365732e73746f72656d61726b73",
     formatIntent: "text",
@@ -14195,6 +14465,12 @@ const MESSAGES = {
     formatIntent: "text",
     arguments: [
       { name: "link", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "site.releases.watchchannels": {
+    resourceKey: "m736974652e72656c65617365732e77617463686368616e6e656c73",
+    formatIntent: "text",
+    arguments: [
     ],
   },
   "site.releases.wearosappreleases": {
@@ -14341,8 +14617,26 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.tech.demojournal": {
+    resourceKey: "m736974652e746563682e64656d6f6a6f75726e616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.tech.description": {
     resourceKey: "m736974652e746563682e6465736372697074696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.tech.markname": {
+    resourceKey: "m736974652e746563682e6d61726b6e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.tech.purpose": {
+    resourceKey: "m736974652e746563682e707572706f7365",
     formatIntent: "text",
     arguments: [
     ],

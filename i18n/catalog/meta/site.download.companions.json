@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "download · companions",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "4be3d6239ccb7801ac5d104c8c743b54825cd98ff05b8f84086a3f5eebcb1713",
+  "risk": "routine",
+  "auto_merge": true
+}

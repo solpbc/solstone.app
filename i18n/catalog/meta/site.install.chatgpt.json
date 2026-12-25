@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "install · chatgpt",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 618,
+  "source_revision": "3ae08518d287cad019059b40dcc6e4b7526975354f6cd35870c724530061c197",
+  "risk": "routine",
+  "auto_merge": true
+}

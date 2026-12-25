@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "install · examples",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 222,
+  "source_revision": "6910b9f2eb5f59b13ddfefc531dff9bcd648ee1cc9ff226db503055fcdb78ee8",
+  "risk": "routine",
+  "auto_merge": true
+}

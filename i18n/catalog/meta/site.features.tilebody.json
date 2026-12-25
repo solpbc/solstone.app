@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features · tilebody",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 225,
+  "source_revision": "c8e0afe65ebb403c23008b830d36bb69fee3b4adf1fb86663a2b96696cda5816",
+  "risk": "routine",
+  "auto_merge": true
+}
