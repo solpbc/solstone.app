@@ -403,3 +403,17 @@
 @media (max-width: 760px) {
   .get-band .list { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media (max-width: 540px) {
+  .hero .band-inner { padding-block: 20px; }
+  .hero .subs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 12px; text-align: center; font-size: 14px; line-height: 1.3; }
+  .hero .subs span::before { content: none; }
+  .hero .subs span { margin: 0; padding: 0; white-space: normal; overflow-wrap: anywhere; hyphens: auto; }
+  .hero .actions { margin-top: 14px; gap: 8px; align-items: stretch; }
+  .hero .actions .btn { flex: 1 1 110px; padding-inline: 6px; white-space: normal; overflow-wrap: anywhere; }
+  .hero .spec { margin-top: 10px; }
+  .hero .lede { margin-top: 10px; }
+  .makes { margin-top: 14px; padding-top: 14px; gap: 10px; }
+  .makes-tabs { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .makes-tab { white-space: normal; overflow-wrap: anywhere; padding: 6px 3px; height: auto; min-height: 40px; }
+}

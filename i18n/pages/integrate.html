@@ -120,10 +120,11 @@
                         <a class="btn btn-secondary btn-sm" href="#source">[[i18n:site.pageintegrate.readthesource]]</a>
                     </div>
                 </div>
-            </section>
+            <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
             <div class="wrap doc band">
-                <nav class="toc" aria-label="[[i18n:site.pageintegrate.onthispage]]">
+                <nav id="contents" class="toc" aria-label="[[i18n:site.pageintegrate.onthispage]]">
                     <strong>[[i18n:site.pageintegrate.onthispage]]</strong>
                     <a href="#glance">[[i18n:site.pageintegrate.ataglance]]</a>
                     <a href="#connect">[[i18n:site.pageintegrate.connectanagent]]</a>
@@ -144,12 +145,15 @@
                             <dt>[[i18n:site.pageintegrate.protocol]]</dt><dd>[[i18n:site.integrate.mcpoverstreamablehttpprotocol]]</dd>
                             <dt>[[i18n:site.integrate.signin]]</dt><dd>[[i18n:site.pageintegrate.oauth21hostedbythejournal]]</dd>
                             <dt>[[i18n:site.pageintegrate.offers]]</dt><dd>[[i18n:site.integrate.journalreadstheagentsownnotes]]</dd>
-                            <dt>[[i18n:site.pageintegrate.writes]]</dt><dd>[[i18n:site.integrate.onlytheagentsownnotesand]]</dd>
+                            <dt>[[i18n:site.pageintegrate.writes]]</dt><dd>[[i18n:site.integrate.onlytheagentsownnotesand]] <a href="#control">[[i18n:site.pageintegrate.whatyoucontrol]]</a></dd>
                         </dl>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="connect" aria-labelledby="h-connect">
                         <h2 id="h-connect">[[i18n:site.pageintegrate.connectanagent]]</h2>
+                    <p>[[i18n:site.integrate.choices]]</p>
+                    <p><a href="#chatgpt">ChatGPT</a> · <a href="#claude">[[i18n:site.pageintegrate.claudeontheweb]]</a> · <a href="#contents">[[i18n:site.pageintegrate.onthispage]]</a></p>
                         <ol class="seq">
                             <li>[[i18n:site.pageintegrate.pickwheretheagentrunsinyour]]
                                 <table class="tbl">
@@ -170,8 +174,8 @@
                                     <tr><td>[[i18n:site.pageintegrate.claudecode]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>claude mcp add --transport http journal &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.pageintegrate.typemcpchoosejournal]]</td></tr>
                                     <tr><td>[[i18n:site.pageintegrate.codex]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>codex mcp add journal --url &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]"><code>codex mcp login journal</code></td></tr>
                                     <tr><td>[[i18n:site.pageintegrate.geminicli]]</td><td data-label="[[i18n:site.pageintegrate.addit]]"><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td data-label="[[i18n:site.integrate.thensignin]]"><code>/mcp auth journal</code></td></tr>
-                                    <tr><td>[[i18n:site.pageintegrate.claudeontheweb]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.pageintegrate.addacustomconnectorinclaudes.v2]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.pageintegrate.connectitfromthere]]</td></tr>
-                                    <tr><td>[[i18n:site.integrate.chatgpt]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.integrate.chatgptadd]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.chatgptauth]]</td></tr>
+                                    <tr id="claude"><td>[[i18n:site.pageintegrate.claudeontheweb]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.pageintegrate.addacustomconnectorinclaudes.v2]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.pageintegrate.connectitfromthere]]</td></tr>
+                                    <tr id="chatgpt"><td>[[i18n:site.integrate.chatgpt]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.integrate.chatgptadd]]<p>[[i18n:site.integrate.ownchat]]</p></td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.chatgptauth]]</td></tr>
                                     <tr><td>[[i18n:site.integrate.thunderbolt]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.integrate.thunderboltadd]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.thunderboltauth]]</td></tr>
                                     <tr><td>[[i18n:site.pageintegrate.anyothermcpclient]]</td><td data-label="[[i18n:site.pageintegrate.addit]]">[[i18n:site.pageintegrate.addanhttpserverattheaddress]]</td><td data-label="[[i18n:site.integrate.thensignin]]">[[i18n:site.integrate.itshouldfindtheoauthsignin]]</td></tr>
                                     </tbody>
@@ -189,7 +193,8 @@
   }
 }</pre>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.thunderboltnotes]]</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="control" aria-labelledby="h-control">
                         <h2 id="h-control">[[i18n:site.pageintegrate.whatyoucontrol]]</h2>
@@ -243,7 +248,8 @@
     }
   }
 }</pre>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="tools" aria-labelledby="h-tools">
                         <h2 id="h-tools">[[i18n:site.pageintegrate.tools]]</h2>
@@ -396,7 +402,8 @@
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.searchfindscalendareventsandanythingelse]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.calendarresultscarryajournallink]]</p>
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.theagentstooldescriptionsandinput]]</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="build" aria-labelledby="h-build">
                         <h2 id="h-build">[[i18n:site.pageintegrate.buildanintegration]]</h2>
@@ -448,12 +455,13 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             <dt>[[i18n:site.pageintegrate.redirects]]</dt><dd>[[i18n:site.integrate.loopbacklocalhostor127001]]</dd>
                         </dl>
                         <p class="small" style="margin-top:12px">[[i18n:site.integrate.designforitregisterand]]</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="limits" aria-labelledby="h-limits">
                         <h2 id="h-limits">[[i18n:site.pageintegrate.limits]]</h2>
                         <table class="tbl">
-                            <thead><tr><th></th><th>[[i18n:site.pageintegrate.limit]]</th></tr></thead>
+                            <thead><tr><th scope="col">[[i18n:site.integrate.activity]]</th><th>[[i18n:site.pageintegrate.limit]]</th></tr></thead>
                             <tbody>
                             <tr><td>[[i18n:site.pageintegrate.pairingcode]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n8charactersoneuse10minutesone]]</td></tr>
                             <tr><td>[[i18n:site.pageintegrate.wrongcodes]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.integrate.n5persigninattempt20from]]</td></tr>
@@ -464,7 +472,8 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             <tr><td>[[i18n:site.pageintegrate.onerecallpage]]</td><td data-label="[[i18n:site.pageintegrate.limit]]">[[i18n:site.pageintegrate.n20notes65536bytes]]</td></tr>
                             </tbody>
                         </table>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
 
                     <section id="source" aria-labelledby="h-source">
                         <h2 id="h-source">[[i18n:site.pageintegrate.readthesource]]</h2>
@@ -481,7 +490,8 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             </tbody>
                         </table>
                         <p class="small" style="margin-top:12px">[[i18n:site.pageintegrate.tohaveyouragentreaditgive]]</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ [[i18n:site.pageintegrate.onthispage]]</a></p>
+                </section>
                 </div>
             </div>
 
@@ -511,7 +521,7 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

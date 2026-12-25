@@ -132,10 +132,11 @@
                         <a class="btn btn-secondary btn-sm" href="#source">read the source</a>
                     </div>
                 </div>
-            </section>
+            <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
             <div class="wrap doc band">
-                <nav class="toc" aria-label="on this page">
+                <nav id="contents" class="toc" aria-label="on this page">
                     <strong>on this page</strong>
                     <a href="#glance">at a glance</a>
                     <a href="#connect">connect an agent</a>
@@ -156,12 +157,15 @@
                             <dt>protocol</dt><dd>MCP over Streamable HTTP, protocol 2025-11-25, 2025-06-18 or 2025-03-26. POST JSON-RPC and get JSON back. <code>initialize</code> returns an <code>Mcp-Session-Id</code> and answers with the version your client asks for, or 2025-11-25 when it asks for one the journal doesn't support. send that version as <code>MCP-Protocol-Version</code> on each later request; an unsupported one gets 400. DELETE ends the session.</dd>
                             <dt>sign-in</dt><dd>OAuth 2.1 hosted by the journal (PKCE S256), or a key you create for a script</dd>
                             <dt>offers</dt><dd>journal reads, the agent's own notes and its suggestions, and the pictures and audio clips it may see as MCP resources. no prompts, no resource subscriptions, no event stream, no stdio.</dd>
-                            <dt>writes</dt><dd>only the agent's own notes and its suggestions, which wait for you to accept them. an agent can't change or delete anything else in your journal.</dd>
+                            <dt>writes</dt><dd>an agent can save its own notes and suggestions right away. you decide which suggestions to apply. the agent can't change or delete your original material. <a href="#control">what you control</a></dd>
                         </dl>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="connect" aria-labelledby="h-connect">
                         <h2 id="h-connect">connect an agent</h2>
+                    <p>for the solstone plugin in ChatGPT, you'll need a solstone.me address. you can also connect ChatGPT or Claude on the web through your own domain. if your agent runs on the same computer as your journal, you can connect directly.</p>
+                    <p><a href="#chatgpt">ChatGPT</a> · <a href="#claude">Claude on the web</a> · <a href="#contents">on this page</a></p>
                         <ol class="seq">
                             <li><strong>pick where the agent runs.</strong> in your journal, open <strong>agents</strong> and choose <strong>connect an agent</strong>. the route decides the address:
                                 <table class="tbl">
@@ -182,8 +186,8 @@
                                     <tr><td>Claude Code</td><td data-label="add it"><code>claude mcp add --transport http journal &lt;address&gt;</code></td><td data-label="then sign in">type <code>/mcp</code>, choose journal</td></tr>
                                     <tr><td>Codex</td><td data-label="add it"><code>codex mcp add journal --url &lt;address&gt;</code></td><td data-label="then sign in"><code>codex mcp login journal</code></td></tr>
                                     <tr><td>Gemini CLI</td><td data-label="add it"><code>gemini mcp add --transport http journal &lt;address&gt;</code></td><td data-label="then sign in"><code>/mcp auth journal</code></td></tr>
-                                    <tr><td>Claude on the web</td><td data-label="add it">with solstone.me, open the verified solstone listing in <a href="https://claude.ai/directory/connectors/solstone">Claude's connector directory</a>, or add your solstone.me or own-domain /mcp address as a custom connector in Claude's settings</td><td data-label="then sign in">connect it from there</td></tr>
-                                    <tr><td>ChatGPT</td><td data-label="add it">on chatgpt.com, open Plugins, find solstone and choose Set up solstone. give the setup a name and a description, then enter the 8 characters of your solstone.me address</td><td data-label="then sign in">choose Continue</td></tr>
+                                    <tr id="claude"><td>Claude on the web</td><td data-label="add it">with solstone.me, open the verified solstone listing in <a href="https://claude.ai/directory/connectors/solstone">Claude's connector directory</a>, or add your solstone.me or own-domain /mcp address as a custom connector in Claude's settings</td><td data-label="then sign in">connect it from there</td></tr>
+                                    <tr id="chatgpt"><td>ChatGPT</td><td data-label="add it">on chatgpt.com, open Plugins, find solstone and choose Set up solstone. give the setup a name and a description, then enter the 8 characters of your solstone.me address<p>with your own domain, add your journal's address as a custom MCP server in ChatGPT.</p></td><td data-label="then sign in">choose Continue</td></tr>
                                     <tr><td>Thunderbolt</td><td data-label="add it">open Settings, Connections, +, MCP server with your local, solstone.me or own-domain address on desktop, or your solstone.me address on app.thunderbolt.io</td><td data-label="then sign in">click Test connection then Add &amp; Authorize (make the pairing code first)</td></tr>
                                     <tr><td>any other MCP client</td><td data-label="add it">add an HTTP server at the address</td><td data-label="then sign in">it should find the OAuth sign-in on its own</td></tr>
                                     </tbody>
@@ -201,7 +205,8 @@
   }
 }</pre>
                         <p class="small" style="margin-top:12px">three notes for Thunderbolt: keep the connection name short (such as solstone) so tool names stay within model limits. Thunderbolt turns its own Saved memories on during setup, so asking it to "remember that" writes to Thunderbolt's built-in memory unless you ask to save it in your solstone journal or turn Saved memories off in Thunderbolt's Memory settings. with Thunderbolt's default desktop settings (Use Cloud Proxy off), requests, responses and tokens do not pass through Thunderbolt's server; the same applies to app.thunderbolt.io local mode over solstone.me. when Use Cloud Proxy is on, or when signed into Thunderbolt Cloud on the web, requests, responses and tokens pass through Thunderbolt's server.</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="control" aria-labelledby="h-control">
                         <h2 id="h-control">what you control</h2>
@@ -255,7 +260,8 @@
     }
   }
 }</pre>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="tools" aria-labelledby="h-tools">
                         <h2 id="h-tools">tools</h2>
@@ -408,7 +414,8 @@
                         <p class="small" style="margin-top:12px">search finds calendar events, and anything else in your journal that belongs to no facet, only for a connection that reads your whole journal. when a connection sees only some facets, its search results say so in <code>coverage.outside_facets</code>.</p>
                         <p class="small" style="margin-top:12px">calendar results from search and fetch carry a journal link to the event's day, or to the day a change was recorded, even a quiet or future day. <code>calendar_version</code> keeps one version: <code>"latest"</code>, each event as it stands now on the days it happens, or <code>"recorded"</code>, each change on the day it was recorded. without it you get both. <code>calendar_changed_to</code> keeps only calendar entries whose recorded change is on or before that day, for answering as of an earlier date. it filters what your journal holds now and doesn't replay later edits or removals. both need calendar, work without a query, and can't be combined with <code>person</code>, <code>place</code>, <code>activity</code>, <code>speaker</code> or a kind other than calendar.</p>
                         <p class="small" style="margin-top:12px">the agent's tool descriptions and input schemas come from the <a href="https://github.com/solpbc/solstone-journal/blob/main/core/crates/solstone-core-mcp-endpoint/src/registry.rs">tool registry</a>. your agent sees the available ones when it calls <code>tools/list</code>.</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="build" aria-labelledby="h-build">
                         <h2 id="h-build">build an integration</h2>
@@ -460,12 +467,13 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             <dt>redirects</dt><dd>loopback (<code>localhost</code> or <code>127.0.0.1</code>, any port), or the exact callback of a hosted agent the journal recognises. <a href="https://github.com/solpbc/solstone-journal/blob/main/docs/MCP_OAUTH.md#redirects">the list</a></dd>
                         </dl>
                         <p class="small" style="margin-top:12px">design for it: <code>/register</code> and <code>/authorize</code> answer 403 until the owner has a pairing code open, so tell the owner to make one first. each refresh keeps the grant live for 30 days from then, and after 30 days without one the connection pauses. a paused connection can still refresh, but every tool call and resource read returns an error that says it's paused, and it lists no resource addresses, so tell the owner to resume it in their journal's agents app. a refresh answered <code>invalid_grant</code> means this credential no longer works, so ask the owner to connect your client again in their journal's agents app.</p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="limits" aria-labelledby="h-limits">
                         <h2 id="h-limits">limits</h2>
                         <table class="tbl">
-                            <thead><tr><th></th><th>limit</th></tr></thead>
+                            <thead><tr><th scope="col">action</th><th>limit</th></tr></thead>
                             <tbody>
                             <tr><td>pairing code</td><td data-label="limit">8 characters · one use · 10 minutes · one route · one open at a time</td></tr>
                             <tr><td>wrong codes</td><td data-label="limit">5 per sign-in attempt. 20 from one source lock the code until you make a new one.</td></tr>
@@ -476,7 +484,8 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             <tr><td>one recall page</td><td data-label="limit">20 notes · 65,536 bytes</td></tr>
                             </tbody>
                         </table>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
 
                     <section id="source" aria-labelledby="h-source">
                         <h2 id="h-source">read the source</h2>
@@ -493,7 +502,8 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
                             </tbody>
                         </table>
                         <p class="small" style="margin-top:12px">to have your agent read it, give it this: <code>read https://github.com/solpbc/solstone-journal/tree/main/core/crates/solstone-core-mcp-endpoint and docs/MCP_OAUTH.md, then help me connect to my journal.</code></p>
-                    </section>
+                    <p class="small"><a href="#contents">↑ on this page</a></p>
+                </section>
                 </div>
             </div>
 
@@ -524,7 +534,7 @@ curl -s -X DELETE http://127.0.0.1:7659/mcp -H "Authorization: Bearer $JOURNAL_K
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

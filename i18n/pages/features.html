@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8f1a36d7b0">
-    <link rel="stylesheet" href="/static/features/features.css?v=2cfe6c7551">
+    <link rel="stylesheet" href="/static/features/features.css?v=c5d7788e02">
 </head>
 <body class="sun both">
     <div class="ground-sunrise" aria-hidden="true"></div>
@@ -176,6 +176,8 @@
                                 <option value="mac">[[i18n:site.pagedownload.mac]]</option>
                                 <option value="iphone">[[i18n:site.pageinstall.iphoneandipad]]</option>
                                 <option value="watch">[[i18n:site.index.applewatch]]</option>
+                                <option value="wear">Wear OS</option>
+                                <option value="garmin">Garmin</option>
                                 <option value="android">[[i18n:site.pageinstall.android]]</option>
                                 <option value="windows">[[i18n:site.pagedownload.windows]]</option>
                                 <option value="linux">[[i18n:site.pagedownload.linux]]</option>
@@ -193,9 +195,13 @@
                     </div>
                     <p class="count" id="count" aria-live="polite" data-showing-zero="[[i18n-attr:site.featuresbrowser.showingzero]]" data-showing-one="[[i18n-attr:site.featuresbrowser.showing1capability]]" data-showing-many="[[i18n-attr:site.featuresbrowser.showingcount|count=__COUNT__]]"></p>
 
+                    <button class="btn btn-secondary btn-sm" type="button" id="reset-finder" hidden>[[i18n:site.features.reset]]</button>
                     <div class="group" data-group="remember">
                         <h2>[[i18n:site.features.remembering]]</h2>
                         <ul class="rows">
+                            <li id="social-import" data-where="journal" data-alias="LinkedIn Messenger Facebook"><div><h3>[[i18n:site.features.importtitle]]<a class="anchor" href="#social-import" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.importbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/releases#v2.0.120">[[i18n:site.chrome.releases]]</a></span></div></li>
+                            <li id="glow" data-where="mac windows linux iphone android watch wear" data-alias="glow"><div><h3>[[i18n:site.features.glowtitle]]<a class="anchor" href="#glow" aria-hidden="true" tabindex="-1">#</a></h3><p id="glow-description">[[i18n:site.features.glowbody]]</p><p id="glow-guides">[[i18n:site.features.glowlink]] · <a data-device="mac" href="/releases/macos#v2.0.97">[[i18n:site.pagedownload.mac]]</a><a data-device="windows" href="/releases/windows#v2.0.76">[[i18n:site.pagedownload.windows]]</a><a data-device="linux" href="/releases/linux#v2.0.70">[[i18n:site.pagedownload.linux]]</a><a data-device="iphone" href="/releases/ios#v2.0.32-188">[[i18n:site.releasestreams.iphoneapp]]</a><a data-device="android" href="/releases/android#v2.1.75">[[i18n:site.pageinstall.android]]</a><a data-device="watch" href="/releases/ios#v2.0.42-198">[[i18n:site.index.applewatch]]</a><a data-device="wear" href="/releases/wear#v1.0.4">Wear OS</a></p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span></div></li>
+                            <li id="location" data-where="iphone android" data-alias="location GPS"><div><h3>[[i18n:site.features.locationtitle]]<a class="anchor" href="#location" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.locationbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install#asks">[[i18n:site.pageinstall.whatyourdevicewillask]]</a></span></div></li>
                             <li class="has-shot" id="folder" data-where="journal" data-rm="rm-solstone-journal-format-contract"><div><h3>[[i18n:site.features.yourjournalisjustafolderyouxd4cfecad]]</h3><p>[[i18n:site.features.afolderofdateddirectoriesmostlyplainx0ef519c1]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.folderpeek]]"><img src="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C26-phone.webp?v=31959d7e9b 2x"><img src="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2" srcset="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2 1x" alt="[[i18n:site.features.folderalt]]" width="970" height="292" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.foldercap]]</figcaption></figure></li>
                             <li id="apart" class="has-shot" data-where="journal"><div><h3><a href="/features/evidence">[[i18n:site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011]]</a><a class="anchor" href="#apart" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.theaudiowhatyourjournalrecognizedin]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.seeitinajournalameeting]]"><img src="/static/features/clips/C1-a-desktop.webp?v=4147b76061" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C1-a-phone.webp?v=823388a3e1 2x"><img src="/static/features/clips/C1-a-desktop.webp?v=4147b76061" srcset="/static/features/clips/C1-a-desktop.webp?v=4147b76061 2x" alt="[[i18n:site.features.ameetingtranscripteachlinewithwho]]" width="455" height="769" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.thewordsofameetingastranscribed]]</figcaption></figure></li>
                             <li id="transcripts" data-where="journal" data-rm="rm-solstone-transcript-import-times-and-words-from-the-file"><div><h3>[[i18n:site.features.importedtranscriptskeeptheirownwordsand]]</h3><p>[[i18n:site.features.thewordsandthetimescomefrom]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div></li>
@@ -230,7 +236,7 @@
                             <li class="has-shot" id="sites" data-where="mac browser" data-rm="rm-solstone-macos-leave-out-websites"><div><h3>[[i18n:site.features.choosewhichwebsitesarekeptout]]</h3><p>[[i18n:site.features.whileasiteyouvelistedis]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where">[[i18n:site.features.macbrowserextension]]</span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.sitespeek]]"><img src="/static/features/clips/C29-desktop.webp?v=9c2e8705f5" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C29-phone.webp?v=931ca940db 2x"><img src="/static/features/clips/C29-desktop.webp?v=9c2e8705f5" srcset="/static/features/clips/C29-desktop.webp?v=9c2e8705f5 2x" alt="[[i18n:site.features.sitesalt]]" width="610" height="272" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.sitescap]]</figcaption></figure></li>
                             <li id="streaming" data-where="mac" data-rm="rm-solstone-macos-protected-video-pause"><div><h3>[[i18n:site.features.streamingvideostepsaside]]</h3><p>[[i18n:site.features.whennetflixdisneyorprimevideois]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/download/mac">[[i18n:site.pagedownload.mac]]</a></span></div></li>
                             <li id="lock" data-where="journal mac windows android iphone" data-rm="rm-solstone-dashboard-lock"><div><h3>[[i18n:site.features.lockhead]]<a class="anchor" href="#lock" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.lockbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a> · <a href="/download/mac">[[i18n:site.pagedownload.mac]]</a> · <a href="/download/windows">[[i18n:site.pagedownload.windows]]</a> · <a href="/mobile">[[i18n:site.pageinstall.android]]</a> · <a href="/mobile">[[i18n:site.pageinstall.iphoneandipad]]</a></span></div></li>
-                            <li id="sharing" data-where="journal"><div><h3>[[i18n:site.features.sharinghead]]<a class="anchor" href="#sharing" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.sharingbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div></li>
+                            <li id="sharing" data-where="journal"><div><h3>[[i18n:site.features.sharinghead]]<a class="anchor" href="#sharing" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.sharingbody]] <a href="/blog/share-an-experience/">[[i18n:site.features.sharingguide]]</a></p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div></li>
                             <li class="has-shot" id="thinking" data-where="journal" data-rm="rm-solstone-provider-system-retirement rm-solstone-local-default-brain rm-solstone-local-provider-byo-endpoint rm-solstone-chatgpt-plan-thinking rm-solstone-hosted-processing-service"><div><h3>[[i18n:site.features.thinkinghappenswhereyouchoosexba0a0c37]]</h3><p>[[i18n:site.features.alocalmodelonyourowncomputerx75dfb35e]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.seeitinajournalthejournalxed61775e.v2]]"><img src="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C14-tri-phone.webp?v=3e714fbb56 2x"><img src="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b" srcset="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b 2x" alt="[[i18n:site.features.thejournalsthinkingpagewithlocal.v2]]" width="1063" height="636" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.localconfidentialprocessingoryourownmodel]]</figcaption></figure></li>
                             <li id="calendars" data-where="iphone android" data-rm="rm-solstone-android-calendar-source"><div><h3>[[i18n:site.features.calendarsstartoff]]</h3><p>[[i18n:site.features.everycalendarstartsoffincludingonesyou]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/mobile">[[i18n:site.pageinstall.iphoneandipad]]</a> · <a href="/mobile">[[i18n:site.pageinstall.android]]</a></span></div></li>
                             <li id="microphone" data-where="android"><div><h3>[[i18n:site.features.themicrophoneneverturnsitselfbackon]]</h3><p>[[i18n:site.features.afteryourandroidphonerestartsthesolstone]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/mobile">[[i18n:site.pageinstall.android]]</a></span></div></li>
@@ -242,6 +248,7 @@
                     <div class="group" data-group="agents">
                         <h2>[[i18n:site.features.youragents]]</h2>
                         <ul class="rows">
+                            <li id="tile" data-where="journal" data-alias="tiles"><div><h3>[[i18n:site.features.tiletitle]]<a class="anchor" href="#tile" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.tilebody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/integrate#tiles">[[i18n:site.integrate.tiles]]</a></span></div></li>
                             <li class="has-shot" id="grants" data-where="journal" data-rm="rm-solstone-agent-grant-body-kind rm-solstone-journal-mcp-public-endpoint"><div><h3>[[i18n:site.features.youragentsreadonlywhatyoulet]]</h3><p>[[i18n:site.features.foreachagentchoosewhatitmay]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.seeitinajournalclaudeconnected]]"><img src="/static/features/clips/C15-desktop.webp?v=104168dbdc" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C15-phone.webp?v=e41e053b01 2x"><img src="/static/features/clips/C15-desktop.webp?v=104168dbdc" srcset="/static/features/clips/C15-desktop.webp?v=104168dbdc 2x" alt="[[i18n:site.features.claudeconnectedwiththekindsofmaterial]]" width="850" height="138" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.claudeconnectedandwhatitmaysee]]</figcaption></figure></li>
                             <li class="has-shot" id="agent-record" data-where="journal"><div><h3>[[i18n:site.features.agentrecordhead]]<a class="anchor" href="#agent-record" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.agentrecordbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.agentrecordpeek]]"><img src="/static/features/clips/C30-desktop.webp?v=b680b6714f" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C30-phone.webp?v=cafefc725e 2x"><img src="/static/features/clips/C30-desktop.webp?v=b680b6714f" srcset="/static/features/clips/C30-desktop.webp?v=b680b6714f 2x" alt="[[i18n:site.features.agentrecordalt]]" width="856" height="873" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.agentrecordcap]]</figcaption></figure></li>
                             <li class="has-shot" id="agent-notes" data-where="journal" data-rm="rm-solstone-agent-pause-and-connect-again"><div><h3>[[i18n:site.features.agentscanstorenewmemoriesinyourx75123146]]</h3><p>[[i18n:site.features.eachagentkeepsitsmemoriesinyour]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.seeitinajournalanagent.v2]]"><img src="/static/features/clips/C16-desktop.webp?v=dd35d6c34a" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C16-phone.webp?v=98335dc6e1 2x"><img src="/static/features/clips/C16-desktop.webp?v=dd35d6c34a" srcset="/static/features/clips/C16-desktop.webp?v=dd35d6c34a 2x" alt="[[i18n:site.features.anagentsmemoriesinthejournal.v2]]" width="850" height="287" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.eachmemorywithitsdeletebutton]]</figcaption></figure></li>
@@ -258,10 +265,10 @@
                             <li class="has-shot" id="sources" data-where="mac iphone android windows linux"><div><h3>[[i18n:site.features.sourceshead]]<a class="anchor" href="#sources" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.sourcesbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/download">[[i18n:site.featurescustody.everysolstoneapp]]</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="[[i18n:site.features.sourcespeek]]"><img src="/static/features/clips/C27-desktop.webp?v=413229f387" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C27-phone.webp?v=413229f387 1x"><img src="/static/features/clips/C27-desktop.webp?v=413229f387" srcset="/static/features/clips/C27-desktop.webp?v=413229f387 1x" alt="[[i18n:site.features.sourcesalt]]" width="704" height="454" loading="lazy" decoding="async"></picture><figcaption>[[i18n:site.features.sourcescap]]</figcaption></figure></li>
                             <li id="switching" data-where="mac iphone android windows linux"><div><h3>[[i18n:site.features.switchingjournalsneverloseswhatson]]</h3><p>[[i18n:site.features.whatadevicetookinthathasn]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/download">[[i18n:site.featurescustody.everysolstoneapp]]</a></span></div></li>
                             <li id="same-computer" data-where="mac windows linux" data-rm="rm-solstone-same-computer-connect"><div><h3>[[i18n:site.features.samecomputeronepress]]</h3><p>[[i18n:site.features.ajournalonthesamecomputeris]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/download/mac">[[i18n:site.pagedownload.mac]]</a> · <a href="/download/windows">[[i18n:site.pagedownload.windows]]</a> · <a href="/install#linux">[[i18n:site.pagedownload.linux]]</a></span></div></li>
-                            <li id="watch" data-where="watch" data-rm="rm-solstone-watch-companion-observer rm-solstone-android-watch-app rm-solstone-garmin-watch-app rm-solstone-garmin-watch-ios"><div><h3>[[i18n:site.features.yourwatchhandsoffwithcare]]</h3><p>[[i18n:site.features.arecordingstaysonyourwristuntil]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/mobile">[[i18n:site.index.applewatch]]</a> · <a href="/download/android">[[i18n:site.features.androidwatchwhere]]</a> · <a href="https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57">[[i18n:site.features.garminwhere]]</a></span></div></li>
+                            <li id="watch" data-where="watch wear garmin" data-alias="Wear OS Apple Watch Garmin" data-rm="rm-solstone-watch-companion-observer rm-solstone-android-watch-app rm-solstone-garmin-watch-app rm-solstone-garmin-watch-ios"><div><h3>[[i18n:site.features.yourwatchhandsoffwithcare]]</h3><p>[[i18n:site.features.arecordingstaysonyourwristuntil]]</p><p>[[i18n:site.features.watchbuilds]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/mobile">[[i18n:site.index.applewatch]]</a> · <a href="/releases/wear">Wear OS</a> · <a href="https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57">[[i18n:site.features.garminwhere]]</a></span></div></li>
                             <li id="linux-desktop" data-where="linux" data-rm="rm-solstone-desktop-capture-active-session rm-solstone-shared-mac-multiple-people"><div><h3>[[i18n:site.features.onlinuxonlyyourowndesktop]]</h3><p>[[i18n:site.features.thesolstoneappforlinuxtakesin]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install#linux">[[i18n:site.pagedownload.linux]]</a></span></div></li>
                             <li id="headsets" data-where="mac"><div><h3>[[i18n:site.features.bluetoothheadsetskeeptheirsound]]</h3><p>[[i18n:site.features.bydefaultaheadsetmicrophoneisused]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/download/mac">[[i18n:site.pagedownload.mac]]</a></span></div></li>
-                            <li id="languages" data-where="journal mac iphone watch android windows linux browser" data-rm="rm-solstone-qualified-languages-turn-on"><div><h3>[[i18n:site.features.languageshead]]<a class="anchor" href="#languages" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.languagesbody]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a> · <a href="/download/mac">[[i18n:site.pagedownload.mac]]</a> · <a href="/download/windows">[[i18n:site.pagedownload.windows]]</a> · <a href="/install#linux">[[i18n:site.pagedownload.linux]]</a> · <a href="/mobile">[[i18n:site.pageinstall.iphoneandipad]]</a> · <a href="/mobile">[[i18n:site.pageinstall.android]]</a> · [[i18n:site.features.browserextension]]</span></div></li>
+                            <li id="languages" data-where="journal mac iphone watch wear android windows linux browser" data-rm="rm-solstone-qualified-languages-turn-on"><div><h3>[[i18n:site.features.languageshead]]<a class="anchor" href="#languages" aria-hidden="true" tabindex="-1">#</a></h3><p>[[i18n:site.features.languagesbody]]</p><p>[[i18n:site.features.storebuilds]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a> · <a href="/download/mac">[[i18n:site.pagedownload.mac]]</a> · <a href="/download/windows">[[i18n:site.pagedownload.windows]]</a> · <a href="/install#linux">[[i18n:site.pagedownload.linux]]</a> · <a href="/mobile">[[i18n:site.pageinstall.iphoneandipad]]</a> · <a href="/mobile">[[i18n:site.pageinstall.android]]</a> · [[i18n:site.features.browserextension]]</span></div></li>
                         </ul>
                     </div>
 
@@ -279,6 +286,10 @@
                             <li id="deleting" data-where="journal" data-rm="rm-solstone-segment-delete-reaches-every-segment rm-solstone-segment-expunge-reruns-generations rm-solstone-owner-delete-backup-purge"><div><h3>[[i18n:site.features.deletingreacheswhatwasmadefromit]]</h3><p>[[i18n:site.features.deletearecordinganimportora]]</p></div><div class="facts"><span class="status">[[i18n:site.featurescustody.available]]</span><span class="where"><a href="/install">[[i18n:site.featurescustody.yourjournal]]</a></span></div></li>
                         </ul>
                     </div>
+                    <details id="related" hidden>
+                        <summary>[[i18n:site.features.related]] (<span id="related-count"></span>)</summary>
+                        <ul class="rows"></ul>
+                    </details>
                 </div>
             </section>
         </main>
@@ -300,11 +311,11 @@
                     <a href="/brand">[[i18n:site.n404.brand]]</a>
                     <a href="https://solpbc.org">sol pbc</a>
                 </nav>
-                <p class="fine">[[i18n:site.chrome.n2026solpbcyourjournalisalways2]]</p>
+                <p class="fine">[[i18n:site.chrome.n2026solpbcyourjournalisalways]]</p>
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
     <script>
 (function () {
@@ -314,30 +325,41 @@
   var groups = Array.prototype.slice.call(document.querySelectorAll('.group'));
   var count = document.getElementById('count');
   var chip = '';
+  const related = document.getElementById('related');
+  const list = related.querySelector('.rows');
+  const reset = document.getElementById('reset-finder');
+  // Move the actual rows so examples and deep links keep a single identity.
+  const rows = groups.flatMap(group => [...group.querySelectorAll('.rows > li')].map(li => ({
+    li, group, home: li.parentElement, devices: li.dataset.where.split(' '),
+    words: (li.textContent + ' ' + (li.dataset.alias || '')).toLowerCase()
+  })));
   function apply() {
-    var text = q.value.trim().toLowerCase();
-    var where = on.value;
-    var shown = 0;
-    groups.forEach(function (g) {
-      var inGroup = !chip || g.getAttribute('data-group') === chip;
-      var any = 0;
-      g.querySelectorAll('.rows > li').forEach(function (li) {
-        var w = ' ' + li.getAttribute('data-where') + ' ';
-        var okWhere = !where || w.indexOf(' ' + where + ' ') >= 0 || w.indexOf(' journal ') >= 0;
-        var okText = !text || li.textContent.toLowerCase().indexOf(text) >= 0;
-        var ok = inGroup && okWhere && okText;
-        li.hidden = !ok;
-        if (ok) { any++; }
-      });
-      g.hidden = any === 0;
-      shown += any;
+    const text = q.value.trim().toLowerCase();
+    const where = on.value;
+    document.getElementById('glow-description').hidden = where === 'watch' || where === 'wear';
+    document.querySelectorAll('#glow-guides a').forEach(a => { a.hidden = !!where && a.dataset.device !== where; });
+    let shown = 0, extra = 0;
+    reset.hidden = !(chip || text || where);
+    rows.forEach(({li, group, home, devices, words}) => {
+      const matches = (!chip || group.dataset.group === chip) && words.includes(text);
+      const direct = matches && (!where || devices.includes(where));
+      const other = matches && !direct && devices.includes('journal');
+      (other ? list : home).append(li);
+      li.hidden = !(direct || other);
+      if (direct) shown++;
+      if (other) extra++;
     });
-    count.textContent = shown === 0
-      ? (count.dataset.showingZero || '')
-      : shown === 1
-        ? (count.dataset.showingOne || '')
-        : (count.dataset.showingMany || '').replace('__COUNT__', String(shown));
+    groups.forEach(g => { g.hidden = !g.querySelector('.rows > li:not([hidden])'); });
+    related.hidden = !extra;
+    document.getElementById('related-count').textContent = extra;
+    count.textContent = shown === 0 && !extra ? count.dataset.showingZero
+      : shown === 1 ? count.dataset.showingOne : count.dataset.showingMany.replace('__COUNT__', String(shown));
   }
+  reset.addEventListener('click', function () {
+    q.value = ''; on.value = '';
+    chips.find(c => !c.dataset.chip).click();
+    q.focus();
+  });
   chips.forEach(function (b) {
     b.addEventListener('click', function () {
       chip = b.getAttribute('data-chip');
@@ -350,10 +372,10 @@
   apply();
   // a link to one capability shows it, even when the list is filtered
   function reveal() {
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id = location.hash.slice(1);
     var li = id && document.getElementById(id);
     if (!li || !li.closest('.rows')) { return; }
-    if (li.hidden || li.closest('.group').hidden) {
+    if (li.hidden || related.contains(li) || li.closest('.group').hidden) {
       q.value = ''; on.value = ''; chip = '';
       chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-chip') === '' ? 'true' : 'false'); });
       apply();
@@ -385,7 +407,7 @@
 })();
 (function () {
   // the page map's count is the list's own
-  var n = document.querySelectorAll('.group .rows > li').length;
+  var n = document.querySelectorAll('.rows > li').length;
   document.querySelectorAll('[data-count]').forEach(function (el) { el.textContent = n; });
 })();
 

@@ -38,7 +38,7 @@
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8f1a36d7b0">
-    <link rel="stylesheet" href="/static/features/features.css?v=2cfe6c7551">
+    <link rel="stylesheet" href="/static/features/features.css?v=c5d7788e02">
 </head>
 <body class="sun both">
     <div class="ground-sunrise" aria-hidden="true"></div>
@@ -188,6 +188,8 @@
                                 <option value="mac">mac</option>
                                 <option value="iphone">iphone and ipad</option>
                                 <option value="watch">apple watch</option>
+                                <option value="wear">Wear OS</option>
+                                <option value="garmin">Garmin</option>
                                 <option value="android">android</option>
                                 <option value="windows">windows</option>
                                 <option value="linux">linux</option>
@@ -203,11 +205,15 @@
                         <button class="chip" type="button" data-chip="devices" aria-pressed="false">your devices</button>
                         <button class="chip" type="button" data-chip="check" aria-pressed="false">checking and leaving</button>
                     </div>
-                    <p class="count" id="count" aria-live="polite" data-showing-zero="showing 0 capabilities. try a shorter word, or &quot;any device&quot;." data-showing-one="showing 1 capability" data-showing-many="showing __COUNT__ capabilities"></p>
+                    <p class="count" id="count" aria-live="polite" data-showing-zero="no matches. try a shorter word or clear the filters." data-showing-one="showing 1 capability" data-showing-many="showing __COUNT__ capabilities"></p>
 
+                    <button class="btn btn-secondary btn-sm" type="button" id="reset-finder" hidden>clear filters</button>
                     <div class="group" data-group="remember">
                         <h2>remembering</h2>
                         <ul class="rows">
+                            <li id="social-import" data-where="journal" data-alias="LinkedIn Messenger Facebook"><div><h3>LinkedIn and Messenger<a class="anchor" href="#social-import" aria-hidden="true" tabindex="-1">#</a></h3><p>open imports in your journal. choose LinkedIn for your LinkedIn export or Facebook for the Messenger chats in your Facebook export, then upload the ZIP.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/releases#v2.0.120">releases</a></span></div></li>
+                            <li id="glow" data-where="mac windows linux iphone android watch wear" data-alias="glow"><div><h3>glow<a class="anchor" href="#glow" aria-hidden="true" tabindex="-1">#</a></h3><p id="glow-description">open glow to speak a thought or type it into your journal.</p><p id="glow-guides">how to open glow · <a data-device="mac" href="/releases/macos#v2.0.97">mac</a><a data-device="windows" href="/releases/windows#v2.0.76">windows</a><a data-device="linux" href="/releases/linux#v2.0.70">linux</a><a data-device="iphone" href="/releases/ios#v2.0.32-188">iphone app</a><a data-device="android" href="/releases/android#v2.1.75">android</a><a data-device="watch" href="/releases/ios#v2.0.42-198">apple watch</a><a data-device="wear" href="/releases/wear#v1.0.4">Wear OS</a></p></div><div class="facts"><span class="status">available</span></div></li>
+                            <li id="location" data-where="iphone android" data-alias="location GPS"><div><h3>location<a class="anchor" href="#location" aria-hidden="true" tabindex="-1">#</a></h3><p>turn on location on your phone to remember where you were.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install#asks">what your device will ask</a></span></div></li>
                             <li class="has-shot" id="folder" data-where="journal" data-rm="rm-solstone-journal-format-contract"><div><h3>your journal is just a folder you hold<a class="anchor" href="#folder" aria-hidden="true" tabindex="-1">#</a></h3><p>a folder of dated directories, mostly plain text, on a computer you choose, readable with ordinary tools. search is built from it.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: the demo journal's folder open in Finder, showing dated directories and open-format files"><img src="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C26-phone.webp?v=31959d7e9b 2x"><img src="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2" srcset="/static/features/clips/C26-desktop.webp?v=6cfe5e5db2 1x" alt="the demo journal's folder open in Finder: dated day folders, stream directories, and audio.flac, audio.jsonl, and stream.json files" width="970" height="292" loading="lazy" decoding="async"></picture><figcaption>one day of the demo journal in Finder: dated folders and open-format files on disk.</figcaption></figure></li>
                             <li id="apart" class="has-shot" data-where="journal"><div><h3><a href="/features/evidence">what happened is distinct from what was inferred</a><a class="anchor" href="#apart" aria-hidden="true" tabindex="-1">#</a></h3><p>the audio, what your journal recognized in it, the journal's summary and your corrections are kept as different things.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: a meeting transcript, each line with who said it"><img src="/static/features/clips/C1-a-desktop.webp?v=4147b76061" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C1-a-phone.webp?v=823388a3e1 2x"><img src="/static/features/clips/C1-a-desktop.webp?v=4147b76061" srcset="/static/features/clips/C1-a-desktop.webp?v=4147b76061 2x" alt="a meeting transcript, each line with who said it" width="455" height="769" loading="lazy" decoding="async"></picture><figcaption>the words of a meeting, as transcribed.</figcaption></figure></li>
                             <li id="transcripts" data-where="journal" data-rm="rm-solstone-transcript-import-times-and-words-from-the-file"><div><h3>imported transcripts keep their own words and times<a class="anchor" href="#transcripts" aria-hidden="true" tabindex="-1">#</a></h3><p>the words and the times come from the file. your journal may add topics and the setting, and nothing else.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div></li>
@@ -242,7 +248,7 @@
                             <li class="has-shot" id="sites" data-where="mac browser" data-rm="rm-solstone-macos-leave-out-websites"><div><h3>choose which websites are kept out<a class="anchor" href="#sites" aria-hidden="true" tabindex="-1">#</a></h3><p>while a site you've listed is on screen in Safari, Chrome, Edge or Brave, the solstone app for mac can keep that browser out of what it takes in.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download/mac">mac</a> · browser extension</span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in the solstone extension: sites left out settings"><img src="/static/features/clips/C29-desktop.webp?v=9c2e8705f5" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C29-phone.webp?v=931ca940db 2x"><img src="/static/features/clips/C29-desktop.webp?v=9c2e8705f5" srcset="/static/features/clips/C29-desktop.webp?v=9c2e8705f5 2x" alt="the solstone extension's sites left out list, showing bank.example.com and mail.google.com left out" width="610" height="272" loading="lazy" decoding="async"></picture><figcaption>leave out any site in the solstone extension, and stop leaving it out whenever you want.</figcaption></figure></li>
                             <li id="streaming" data-where="mac" data-rm="rm-solstone-macos-protected-video-pause"><div><h3>streaming video steps aside<a class="anchor" href="#streaming" aria-hidden="true" tabindex="-1">#</a></h3><p>when Netflix, Disney+ or Prime Video is on screen, screen and sound pause together and start again on their own.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download/mac">mac</a></span></div></li>
                             <li id="lock" data-where="journal mac windows android iphone" data-rm="rm-solstone-dashboard-lock"><div><h3>lock your dashboard<a class="anchor" href="#lock" aria-hidden="true" tabindex="-1">#</a></h3><p>set a PIN for your dashboard, or open it with your fingerprint, face or password on mac, windows, android, iphone and ipad. it's for someone who picks up your phone or sits down at your computer. what you share still goes into your journal, and your agents keep working.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a> · <a href="/download/mac">mac</a> · <a href="/download/windows">windows</a> · <a href="/mobile">android</a> · <a href="/mobile">iphone and ipad</a></span></div></li>
-                            <li id="sharing" data-where="journal"><div><h3>share an experience with the people you choose<a class="anchor" href="#sharing" aria-hidden="true" tabindex="-1">#</a></h3><p>share an experience from your journal with a person or a group over Atmosphere. choose what goes with it, leave out people, places or moments, and preview it before it goes. what others share with you stays apart from your own memories, and what you share goes between your journal and the Atmosphere hosts, never through sol pbc.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div></li>
+                            <li id="sharing" data-where="journal"><div><h3>share an experience with the people you choose<a class="anchor" href="#sharing" aria-hidden="true" tabindex="-1">#</a></h3><p>share a copy of an experience with a person or group on Atmosphere. choose what goes with it and preview it before you send. the people who run the participating accounts' servers can also read the shared copy. <a href="/blog/share-an-experience/">how sharing works</a></p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div></li>
                             <li class="has-shot" id="thinking" data-where="journal" data-rm="rm-solstone-provider-system-retirement rm-solstone-local-default-brain rm-solstone-local-provider-byo-endpoint rm-solstone-chatgpt-plan-thinking rm-solstone-hosted-processing-service"><div><h3>thinking happens where you choose<a class="anchor" href="#thinking" aria-hidden="true" tabindex="-1">#</a></h3><p>a local model on your own computer, your own key or endpoint, your ChatGPT sign-in, or <a href="#confidential">confidential processing</a>, which sol pbc runs. one choice covers the whole journal, and a failure never quietly sends your material somewhere else.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: the journal's thinking page, with local active"><img src="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C14-tri-phone.webp?v=3e714fbb56 2x"><img src="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b" srcset="/static/features/clips/C14-tri-desktop.webp?v=7311dd091b 2x" alt="the journal's thinking page, with local active" width="1063" height="636" loading="lazy" decoding="async"></picture><figcaption>local, confidential processing, or your own model. local is active.</figcaption></figure></li>
                             <li id="calendars" data-where="iphone android" data-rm="rm-solstone-android-calendar-source"><div><h3>calendars start off<a class="anchor" href="#calendars" aria-hidden="true" tabindex="-1">#</a></h3><p>every calendar starts off, including ones you add later. you choose which ones come in, and from how far back.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/mobile">iphone and ipad</a> · <a href="/mobile">android</a></span></div></li>
                             <li id="microphone" data-where="android"><div><h3>the microphone never turns itself back on<a class="anchor" href="#microphone" aria-hidden="true" tabindex="-1">#</a></h3><p>after your android phone restarts, the solstone app waits for you to tap its notice. phone backups and moves to a new phone don't carry what hasn't reached your journal yet.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/mobile">android</a></span></div></li>
@@ -254,6 +260,7 @@
                     <div class="group" data-group="agents">
                         <h2>your agents</h2>
                         <ul class="rows">
+                            <li id="tile" data-where="journal" data-alias="tiles"><div><h3>tiles<a class="anchor" href="#tile" aria-hidden="true" tabindex="-1">#</a></h3><p>an agent can suggest a tile for your journal. you decide whether to add it.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/integrate#tiles">tiles</a></span></div></li>
                             <li class="has-shot" id="grants" data-where="journal" data-rm="rm-solstone-agent-grant-body-kind rm-solstone-journal-mcp-public-endpoint"><div><h3>your agents read only what you let them see<a class="anchor" href="#grants" aria-hidden="true" tabindex="-1">#</a></h3><p>for each agent, <a href="/integrate#h-control">choose what it may read</a> (transcripts, messages, notes, documents, calendar, transactions, photos, places, people, screen text, body, social media, what others share with you) and which parts of your life.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: Claude, connected, with the kinds of material it may see"><img src="/static/features/clips/C15-desktop.webp?v=104168dbdc" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C15-phone.webp?v=e41e053b01 2x"><img src="/static/features/clips/C15-desktop.webp?v=104168dbdc" srcset="/static/features/clips/C15-desktop.webp?v=104168dbdc 2x" alt="Claude, connected, with the kinds of material it may see" width="850" height="138" loading="lazy" decoding="async"></picture><figcaption>Claude, connected, and what it may see.</figcaption></figure></li>
                             <li class="has-shot" id="agent-record" data-where="journal"><div><h3>a record of every agent request<a class="anchor" href="#agent-record" aria-hidden="true" tabindex="-1">#</a></h3><p>your journal records what each connected agent asked for and how each request ended, without copying the content that was released.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: the agent activity record showing requests and how each ended"><img src="/static/features/clips/C30-desktop.webp?v=b680b6714f" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C30-phone.webp?v=cafefc725e 2x"><img src="/static/features/clips/C30-desktop.webp?v=b680b6714f" srcset="/static/features/clips/C30-desktop.webp?v=b680b6714f 2x" alt="the journal's agent activity page showing counts of stored and served requests and a list of Claude Code requests" width="856" height="873" loading="lazy" decoding="async"></picture><figcaption>every request from a connected agent is logged with how it ended.</figcaption></figure></li>
                             <li class="has-shot" id="agent-notes" data-where="journal" data-rm="rm-solstone-agent-pause-and-connect-again"><div><h3>agents can store new memories in your journal<a class="anchor" href="#agent-notes" aria-hidden="true" tabindex="-1">#</a></h3><p>each agent keeps its memories in your journal, where you can read and delete them. an agent you haven't used in a while pauses until you resume it.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in a journal: an agent's memories in the journal, each with a delete button"><img src="/static/features/clips/C16-desktop.webp?v=dd35d6c34a" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C16-phone.webp?v=98335dc6e1 2x"><img src="/static/features/clips/C16-desktop.webp?v=dd35d6c34a" srcset="/static/features/clips/C16-desktop.webp?v=dd35d6c34a 2x" alt="an agent's memories in the journal, each with a delete button" width="850" height="287" loading="lazy" decoding="async"></picture><figcaption>each memory, with its delete button.</figcaption></figure></li>
@@ -270,10 +277,10 @@
                             <li class="has-shot" id="sources" data-where="mac iphone android windows linux"><div><h3>each source has its own switch<a class="anchor" href="#sources" aria-hidden="true" tabindex="-1">#</a></h3><p>turn on your screen, your audio, your browsers, Obsidian, screenshots or folders one at a time in the solstone app, and pause any of them whenever you like.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download">every solstone app</a></span></div><button type="button" class="peek" aria-expanded="false" aria-label="see it in the app: source controls in the solstone app for windows"><img src="/static/features/clips/C27-desktop.webp?v=413229f387" alt="" loading="lazy"></button><figure class="shot opened" hidden><picture><source media="(max-width: 600px)" srcset="/static/features/clips/C27-phone.webp?v=413229f387 1x"><img src="/static/features/clips/C27-desktop.webp?v=413229f387" srcset="/static/features/clips/C27-desktop.webp?v=413229f387 1x" alt="the solstone app for windows, connected, showing separate source tiles with switches: audio off, and screen, Obsidian and screenshots on, beside import and add more" width="704" height="454" loading="lazy" decoding="async"></picture><figcaption>each source has its own switch in the solstone app.</figcaption></figure></li>
                             <li id="switching" data-where="mac iphone android windows linux"><div><h3>switching journals never loses what's on a device<a class="anchor" href="#switching" aria-hidden="true" tabindex="-1">#</a></h3><p>what a device took in that hasn't gone into a journal yet goes to the one you pair with next, once you <a href="#mark">confirm it's yours</a>.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download">every solstone app</a></span></div></li>
                             <li id="same-computer" data-where="mac windows linux" data-rm="rm-solstone-same-computer-connect"><div><h3>same computer, one press<a class="anchor" href="#same-computer" aria-hidden="true" tabindex="-1">#</a></h3><p>a journal on the same computer is found and ready to <a href="/features/devices#pairing">connect</a> with one button, no pairing link needed. before it pairs, you check that the mark the app shows matches the one in your journal's network view.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download/mac">mac</a> · <a href="/download/windows">windows</a> · <a href="/install#linux">linux</a></span></div></li>
-                            <li id="watch" data-where="watch" data-rm="rm-solstone-watch-companion-observer rm-solstone-android-watch-app rm-solstone-garmin-watch-app rm-solstone-garmin-watch-ios"><div><h3>a lightweight watch app for what's said<a class="anchor" href="#watch" aria-hidden="true" tabindex="-1">#</a></h3><p>start a session on your apple watch, android watch or Garmin watch, and what's said comes into your journal through your phone. each watch app is built to be lightweight, doing as little as it can. a recording stays on your wrist until <a href="/features/custody">your phone confirms it has it</a>.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/mobile">apple watch</a> · <a href="/download/android">android watch</a> · <a href="https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57">Garmin</a></span></div></li>
+                            <li id="watch" data-where="watch wear garmin" data-alias="Wear OS Apple Watch Garmin" data-rm="rm-solstone-watch-companion-observer rm-solstone-android-watch-app rm-solstone-garmin-watch-app rm-solstone-garmin-watch-ios"><div><h3>a lightweight watch app for what's said<a class="anchor" href="#watch" aria-hidden="true" tabindex="-1">#</a></h3><p>start a session on your apple watch, android watch or Garmin watch, and what's said comes into your journal through your phone. each watch app is built to be lightweight, doing as little as it can. a recording stays on your wrist until <a href="/features/custody">your phone confirms it has it</a>.</p><p>the direct download for wear os may be ahead of Google Play.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/mobile">apple watch</a> · <a href="/releases/wear">Wear OS</a> · <a href="https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57">Garmin</a></span></div></li>
                             <li id="linux-desktop" data-where="linux" data-rm="rm-solstone-desktop-capture-active-session rm-solstone-shared-mac-multiple-people"><div><h3>on linux, only your own desktop<a class="anchor" href="#linux-desktop" aria-hidden="true" tabindex="-1">#</a></h3><p>the solstone app for linux takes in your own desktop session, never the login screen, another account or a remote login, and all of it goes into your journal.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install#linux">linux</a></span></div></li>
                             <li id="headsets" data-where="mac"><div><h3>bluetooth headsets keep their sound<a class="anchor" href="#headsets" aria-hidden="true" tabindex="-1">#</a></h3><p>by default, a headset microphone is used only while another app is using it, so your headset doesn't drop to call quality.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/download/mac">mac</a></span></div></li>
-                            <li id="languages" data-where="journal mac iphone watch android windows linux browser" data-rm="rm-solstone-qualified-languages-turn-on"><div><h3>solstone in your language<a class="anchor" href="#languages" aria-hidden="true" tabindex="-1">#</a></h3><p>English, Latin American Spanish, Brazilian Portuguese, German, Italian, French, Thai, Hindi, Telugu, Burmese and Simplified Chinese. the apps, websites and browser extension follow your device's or browser's language, and your journal follows it when opened from the journal app, the solstone command, or the solstone app on windows, linux, iphone, ipad or android. in settings, you can choose any of these except Burmese for your journal's summaries, and transcription covers English and many European languages.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a> · <a href="/download/mac">mac</a> · <a href="/download/windows">windows</a> · <a href="/install#linux">linux</a> · <a href="/mobile">iphone and ipad</a> · <a href="/mobile">android</a> · browser extension</span></div></li>
+                            <li id="languages" data-where="journal mac iphone watch wear android windows linux browser" data-rm="rm-solstone-qualified-languages-turn-on"><div><h3>solstone in your language<a class="anchor" href="#languages" aria-hidden="true" tabindex="-1">#</a></h3><p>English, Latin American Spanish, Brazilian Portuguese, German, Italian, French, Thai, Hindi, Telugu, Burmese and Simplified Chinese. the apps, websites and browser extension follow your device's or browser's language, and your journal follows it when opened from the journal app, the solstone command, or the solstone app on windows, linux, iphone, ipad or android. in settings, you can choose any of these except Burmese for your journal's summaries, and transcription covers English and many European languages.</p><p>on iphone and ipad, Brazilian Portuguese is in TestFlight. the App Store version doesn't have it yet.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a> · <a href="/download/mac">mac</a> · <a href="/download/windows">windows</a> · <a href="/install#linux">linux</a> · <a href="/mobile">iphone and ipad</a> · <a href="/mobile">android</a> · browser extension</span></div></li>
                         </ul>
                     </div>
 
@@ -291,6 +298,10 @@
                             <li id="deleting" data-where="journal" data-rm="rm-solstone-segment-delete-reaches-every-segment rm-solstone-segment-expunge-reruns-generations rm-solstone-owner-delete-backup-purge"><div><h3>deleting reaches what was made from it<a class="anchor" href="#deleting" aria-hidden="true" tabindex="-1">#</a></h3><p>delete a recording, <a href="#import">an import</a> or a stretch of time, and it goes to the trash. a stretch of time takes everything from then. your journal writes its activities and the write-ups of those days and weeks again from what's left. on mac and linux, when you erase it from the trash, you can also remove it from <a href="#backups">your backups</a>, so a restore can't bring it back.</p></div><div class="facts"><span class="status">available</span><span class="where"><a href="/install">your journal</a></span></div></li>
                         </ul>
                     </div>
+                    <details id="related" hidden>
+                        <summary>also in your journal (<span id="related-count"></span>)</summary>
+                        <ul class="rows"></ul>
+                    </details>
                 </div>
             </section>
         </main>
@@ -312,12 +323,12 @@
                     <a href="/brand">brand</a>
                     <a href="https://solpbc.org">sol pbc</a>
                 </nav>
-                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
                 <details class="lang-picker"><summary><svg class="lang-picker-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.7 5.4 3.7 8.5S14.4 18.2 12 20.5C9.6 18.2 8.3 15.1 8.3 12S9.6 5.8 12 3.5Z"/></svg><span class="visually-hidden">language</span> <span lang="en">English</span></summary><nav aria-label="language"><ul><li><a href="/en/features" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/de/features" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es-419/features" lang="es-419" hreflang="es">español (Latinoamérica)</a></li><li><a href="/fr/features" lang="fr" hreflang="fr">français</a></li><li><a href="/it/features" lang="it" hreflang="it">italiano</a></li><li><a href="/pt-br/features" lang="pt-BR" hreflang="pt">português (Brasil)</a></li><li><a href="/hi/features" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/te/features" lang="te" hreflang="te">తెలుగు</a></li><li><a href="/th/features" lang="th" hreflang="th">ไทย</a></li><li><a href="/my/features" lang="my" hreflang="my">မြန်မာ</a></li><li><a href="/zh-hans/features" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li></ul></nav></details>
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
     <script>
 (function () {
@@ -327,30 +338,41 @@
   var groups = Array.prototype.slice.call(document.querySelectorAll('.group'));
   var count = document.getElementById('count');
   var chip = '';
+  const related = document.getElementById('related');
+  const list = related.querySelector('.rows');
+  const reset = document.getElementById('reset-finder');
+  // Move the actual rows so examples and deep links keep a single identity.
+  const rows = groups.flatMap(group => [...group.querySelectorAll('.rows > li')].map(li => ({
+    li, group, home: li.parentElement, devices: li.dataset.where.split(' '),
+    words: (li.textContent + ' ' + (li.dataset.alias || '')).toLowerCase()
+  })));
   function apply() {
-    var text = q.value.trim().toLowerCase();
-    var where = on.value;
-    var shown = 0;
-    groups.forEach(function (g) {
-      var inGroup = !chip || g.getAttribute('data-group') === chip;
-      var any = 0;
-      g.querySelectorAll('.rows > li').forEach(function (li) {
-        var w = ' ' + li.getAttribute('data-where') + ' ';
-        var okWhere = !where || w.indexOf(' ' + where + ' ') >= 0 || w.indexOf(' journal ') >= 0;
-        var okText = !text || li.textContent.toLowerCase().indexOf(text) >= 0;
-        var ok = inGroup && okWhere && okText;
-        li.hidden = !ok;
-        if (ok) { any++; }
-      });
-      g.hidden = any === 0;
-      shown += any;
+    const text = q.value.trim().toLowerCase();
+    const where = on.value;
+    document.getElementById('glow-description').hidden = where === 'watch' || where === 'wear';
+    document.querySelectorAll('#glow-guides a').forEach(a => { a.hidden = !!where && a.dataset.device !== where; });
+    let shown = 0, extra = 0;
+    reset.hidden = !(chip || text || where);
+    rows.forEach(({li, group, home, devices, words}) => {
+      const matches = (!chip || group.dataset.group === chip) && words.includes(text);
+      const direct = matches && (!where || devices.includes(where));
+      const other = matches && !direct && devices.includes('journal');
+      (other ? list : home).append(li);
+      li.hidden = !(direct || other);
+      if (direct) shown++;
+      if (other) extra++;
     });
-    count.textContent = shown === 0
-      ? (count.dataset.showingZero || '')
-      : shown === 1
-        ? (count.dataset.showingOne || '')
-        : (count.dataset.showingMany || '').replace('__COUNT__', String(shown));
+    groups.forEach(g => { g.hidden = !g.querySelector('.rows > li:not([hidden])'); });
+    related.hidden = !extra;
+    document.getElementById('related-count').textContent = extra;
+    count.textContent = shown === 0 && !extra ? count.dataset.showingZero
+      : shown === 1 ? count.dataset.showingOne : count.dataset.showingMany.replace('__COUNT__', String(shown));
   }
+  reset.addEventListener('click', function () {
+    q.value = ''; on.value = '';
+    chips.find(c => !c.dataset.chip).click();
+    q.focus();
+  });
   chips.forEach(function (b) {
     b.addEventListener('click', function () {
       chip = b.getAttribute('data-chip');
@@ -363,10 +385,10 @@
   apply();
   // a link to one capability shows it, even when the list is filtered
   function reveal() {
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id = location.hash.slice(1);
     var li = id && document.getElementById(id);
     if (!li || !li.closest('.rows')) { return; }
-    if (li.hidden || li.closest('.group').hidden) {
+    if (li.hidden || related.contains(li) || li.closest('.group').hidden) {
       q.value = ''; on.value = ''; chip = '';
       chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-chip') === '' ? 'true' : 'false'); });
       apply();
@@ -398,7 +420,7 @@
 })();
 (function () {
   // the page map's count is the list's own
-  var n = document.querySelectorAll('.group .rows > li').length;
+  var n = document.querySelectorAll('.rows > li').length;
   document.querySelectorAll('[data-count]').forEach(function (el) { el.textContent = n; });
 })();
 

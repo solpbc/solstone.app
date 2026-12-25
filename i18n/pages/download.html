@@ -54,7 +54,12 @@
         .fingerprint summary code { color: var(--ink); }
         .fingerprint-full { display: block; margin-top: 6px; padding: 8px 10px; border-radius: var(--radius-sm, 9px); background: var(--cream-bright); border: 1px solid var(--hairline); color: var(--ink); overflow-wrap: anywhere; word-break: break-all; }
 
+        .platform-jumps { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0; }
+        .artifacts .card-platform { display: none; }
+        .artifacts tr { scroll-margin-top: 1em; }
         @media (max-width: 999px) {
+            .artifacts .card-platform { display: block; color: var(--ink-soft); font-size: 14px; }
+            .artifacts tbody tr:not(#stores) td:nth-child(3), .artifacts tbody td:has(.none) { display: none; }
             .artifacts-scroll { overflow-x: visible; }
             .artifacts, .artifacts tbody, .artifacts tr, .artifacts th, .artifacts td { display: block; width: 100%; }
             .artifacts thead { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
@@ -114,104 +119,112 @@
                 <div class="band-inner">
                     <h1 id="page-title">[[i18n:site.chrome.download]]</h1>
                     <p class="lede">[[i18n:site.pagedownload.everysolstonedownloadwithitsversionsize2]]</p>
+                    <div class="platform-jumps">
+                        <a href="#mac">[[i18n:site.pagedownload.mac]]</a>
+                        <a href="#windows">[[i18n:site.pagedownload.windows]]</a>
+                        <a href="#linux">[[i18n:site.pagedownload.linux]]</a>
+                        <a href="#android">[[i18n:site.pageinstall.android]]</a>
+                        <a href="#stores">[[i18n:site.pageinstall.iphoneandipad]]</a>
+                        <a href="#companions">[[i18n:site.download.companions]]</a>
+                    </div>
                     <div class="artifacts-scroll">
                         <table class="artifacts" role="table" aria-labelledby="page-title">
                             <thead role="rowgroup">
                                 <tr role="row"><th scope="col" role="columnheader">[[i18n:site.pagedownload.product]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.whatitdoes]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.platform]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.version]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.architecture]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.size]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.checkit]]</th><th scope="col" role="columnheader">[[i18n:site.pagedownload.setup]]</th></tr>
                             </thead>
                             <tbody role="rowgroup">
-                                <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/macos">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
+                                <tr role="row" id="mac">
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.mac]]</span><a aria-label="[[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.mac]]" href="/download/macos">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.download.takesinwhatyoushare]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.mac]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot macos-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.download.applesiliconm1ornewermacos15]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot macos-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbcnotarizedbyapple]]</span><!--slot macos-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#macos">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#connect-macos" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.mac]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
                                 <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/journal">[[i18n:site.pagedownloadmac.thejournalapp]]</a></th>
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.mac]]</span><a aria-label="[[i18n:site.pagedownloadmac.thejournalapp]] · [[i18n:site.pagedownload.mac]]" href="/download/journal">[[i18n:site.pagedownloadmac.thejournalapp]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.keepsyourjournal]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.mac]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot journal-macos-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.download.applesiliconm1ornewermacos15]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot journal-macos-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbcnotarizedbyapple]]</span><!--slot journal-macos-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#macos">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#macos" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownloadmac.thejournalapp]] · [[i18n:site.pagedownload.mac]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
                                 <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/mac">[[i18n:site.pagedownload.bothmacapps]]</a></th>
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.mac]]</span><a aria-label="[[i18n:site.pagedownload.bothmacapps]] · [[i18n:site.pagedownload.mac]]" href="/download/mac">[[i18n:site.pagedownload.bothmacapps]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.onediskimagewithboth]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.mac]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot mac-both-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.download.applesiliconm1ornewermacos15]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot mac-both-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbcnotarizedbyapple]]</span><!--slot mac-both-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#macos">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#macos" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownload.bothmacapps]] · [[i18n:site.pagedownload.mac]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
-                                <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/windows">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
+                                <tr role="row" id="windows">
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.windows]]</span><a aria-label="[[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.windows]]" href="/download/windows">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.takesinwhatyoushare]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.windows]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot windows-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.download.x64notyettestedonarm64]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot windows-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div>[[i18n:site.pagedownload.signedbysolpbc]]</div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#windows">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#connect-windows" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.windows]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
                                 <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/journal/windows">[[i18n:site.pagedownload.thejournal]]</a></th>
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.windows]]</span><a aria-label="[[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.windows]] · x64" href="/download/journal/windows">[[i18n:site.pagedownload.thejournal]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.holdseverythingthesolstoneapptakesin]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.windows]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot journal-windows-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>x64</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot journal-windows-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbc]]</span><!--slot journal-windows-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#windows">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#windows" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.windows]] · x64">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
                                 <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/journal/windows">[[i18n:site.pagedownload.thejournal]]</a></th>
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.windows]]</span><a aria-label="[[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.windows]] · ARM64" href="/download/journal/windows">[[i18n:site.pagedownload.thejournal]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.holdseverythingthesolstoneapptakesin]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.windows]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot journal-windows-arm64-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.download.arm64windows11]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot journal-windows-arm64-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbc]]</span><!--slot journal-windows-arm64-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#windows">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#windows" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.windows]] · ARM64">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
-                                <tr role="row">
-                                    <th scope="row" role="rowheader">[[i18n:site.pagedownload.thejournal]]</th>
+                                <tr role="row" id="linux">
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.linux]]</span><a aria-label="[[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.linux]]" href="/install#linux">[[i18n:site.pagedownload.thejournal]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.holdseverythingthesolstoneapptakesin]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.linux]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot journal-linux-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.pagedownload.x8664orarm64]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div>[[i18n:site.download.signedbysolpbcminisignandopenpgp]]</div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#linux">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#linux" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownload.thejournal]] · [[i18n:site.pagedownload.linux]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
                                 <tr role="row">
-                                    <th scope="row" role="rowheader">[[i18n:site.pagedownloadmac.thesolstoneapp]]</th>
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.linux]]</span><a aria-label="[[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.linux]]" href="/install#connect-linux">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.download.takesinwhatyoushare]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.linux]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot linux-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div>[[i18n:site.pagedownload.x8664orarm64]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div>[[i18n:site.download.signedbysolpbcminisignandopenpgpx26b6f31f]]</div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#linux">[[i18n:site.chrome.setupsteps]]</a><a href="https://github.com/solpbc/solstone-linux/blob/main/INSTALL.md">[[i18n:site.download.linuxappguide]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#connect-linux" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.linux]]">[[i18n:site.chrome.setupsteps]]</a><a href="https://github.com/solpbc/solstone-linux/blob/main/INSTALL.md">[[i18n:site.download.linuxappguide]]</a></div></td>
                                 </tr>
-                                <tr role="row">
-                                    <th scope="row" role="rowheader"><a href="/download/android">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
+                                <tr role="row" id="android">
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pagedownload.androidfromus]]</span><a aria-label="[[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.androidfromus]]" href="/download/android">[[i18n:site.pagedownloadmac.thesolstoneapp]]</a></th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.takesinwhatyoushare]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.androidfromus]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><!--slot android-version--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.architecture]]"><div><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.size]]"><div><!--slot android-size--><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span><!--/slot--></div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.checkit]]"><div><span class="line">[[i18n:site.pagedownload.signedbysolpbc]]</span><!--slot android-check--><!--/slot--></div></td>
-                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#android">[[i18n:site.chrome.setupsteps]]</a></div></td>
+                                    <td role="cell" data-label="[[i18n:site.pagedownload.setup]]" class="setup"><div><a href="/install#android" aria-label="[[i18n:site.chrome.setupsteps]] · [[i18n:site.pagedownloadmac.thesolstoneapp]] · [[i18n:site.pagedownload.androidfromus]]">[[i18n:site.chrome.setupsteps]]</a></div></td>
                                 </tr>
-                                <tr role="row">
-                                    <th scope="row" role="rowheader">[[i18n:site.pagedownloadmac.thesolstoneapp]]</th>
+                                <tr role="row" id="stores">
+                                    <th scope="row" role="rowheader"><span class="card-platform" aria-hidden="true">[[i18n:site.pageinstall.iphoneandipad]] · [[i18n:site.pageinstall.android]]</span>[[i18n:site.pagedownloadmac.thesolstoneapp]]</th>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.whatitdoes]]"><div>[[i18n:site.pagedownload.takesinwhatyoushare]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.platform]]"><div>[[i18n:site.pagedownload.iphoneandipadappstoreandroidgoogle]]</div></td>
                                     <td role="cell" data-label="[[i18n:site.pagedownload.version]]"><div><span class="none" aria-hidden="true">–</span><span class="visually-hidden">[[i18n:site.pagedownload.notshown]]</span></div></td>
@@ -230,6 +243,15 @@
                 </div>
             </section>
 
+            <section class="band wrap" aria-labelledby="companions">
+                <div class="band-inner prose">
+                    <h2 id="companions">[[i18n:site.download.companions]]</h2>
+                    <p><a href="/install#ios">[[i18n:site.index.applewatch]]</a> · [[i18n:site.download.bundled]]</p>
+                    <p><a href="/download/android#wear">Wear OS</a> · [[i18n:site.download.pair]]</p>
+                    <p><a href="https://apps.garmin.com/apps/460c00fe-ce74-44bc-b305-3ade8e474d57">Garmin Connect IQ</a> · <a href="/releases/garmin">[[i18n:site.releasestreams.garminwatchapp]]</a></p>
+                    <p><a href="/releases/browser">[[i18n:site.releasestreams.browserextension]]</a> · <a href="https://chromewebstore.google.com/detail/solstone/eibbeeoifjoabddfmgeggnageolkcnim">Chrome Web Store</a> · <a href="https://addons.mozilla.org/en-US/firefox/addon/solstone/">Firefox</a></p>
+                </div>
+            </section>
             <div class="notice-wrap">
                 <p class="early-days">[[i18n:site.chrome.earlydaysonamaconwindows]]</p>
             </div>
@@ -257,7 +279,7 @@
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -587,8 +587,8 @@ test("releases.js localizes dates, configs, bundled journal links, and picker pe
   const rfcDateDe = formatReleaseDate("Mon, 07 Dec 2026 12:00:00 +0000", "de", fakeTextFor);
   const isoDateDe = formatReleaseDate("2026-12-07", "de", fakeTextFor);
   const rfcDateEn = formatReleaseDate("Mon, 07 Dec 2026 12:00:00 +0000", "en-US", fakeTextFor);
-  assert.ok(rfcDateDe.includes("[de] "));
-  assert.ok(isoDateDe.includes("[de] "));
+  assert.equal(rfcDateDe, "7. Dezember 2026");
+  assert.equal(isoDateDe, "7. Dezember 2026");
   assert.equal(rfcDateEn, "december 7, 2026");
 
   const items = [{
@@ -795,6 +795,35 @@ test("buildDist wipes stale files, builds /en/ and translated trees incl. daygro
   assert.match(deDayground, /<html lang="de" dir="ltr">/);
   assert.match(deDayground, /<link rel="canonical" href="https:\/\/solstone\.app\/de\/brand\/dayground">/);
   assert.ok(deDayground.includes("[de] "));
+  for (const lang of ["de", "zh-hans"]) {
+    const page = readFileSync(join(dir, lang, "brand/dayground.html"), "utf8");
+    const ids = [...page.matchAll(/\sid="([^"]*)"/g)].map(m => m[1]);
+    for (const target of ["the-spec", "for-agents", "using-the-dayground", "8-the-night-sky"]) {
+      assert.equal(ids.filter(id => id === target).length, 1, lang + " " + target);
+    }
+    assert.ok(!ids.includes(""));
+    const download = readFileSync(join(dir, lang, "download.html"), "utf8");
+    assert.doesNotMatch(download, /aria-label="[^"]*</);
+    const features = readFileSync(join(dir, lang, "features.html"), "utf8");
+    const rows = [...features.matchAll(/<li id="([^"]+)"/g)].map(m => m[1]);
+    assert.ok(rows.includes("import") && rows.includes("social-import"));
+    assert.equal(rows.length, new Set(rows).size);
+  }
+
+  const items = "gallery/items";
+  const files = readdirSync(join(dir, items), { recursive: true }).filter(f => f.endsWith(".html"));
+  assert.ok(files.length > 0);
+  for (const file of files) {
+    const rendered = readFileSync(join(dir, items, file), "utf8");
+    assert.match(rendered, /id="exhibit-nav"/, file);
+    assert.match(rendered, /href="\/gallery"/, file);
+    assert.equal(readFileSync(join(dir, items, file + ".txt"), "utf8"), read(join("public", items, file)));
+  }
+  const post = "blog/v2-is-out/index.html";
+  const posted = readFileSync(join(dir, post), "utf8");
+  assert.match(posted, /<aside class="blog-back"/);
+  const article = html => html.match(/<article class="blog-article">[\s\S]*?<\/article>/)[0];
+  assert.equal(article(posted), article(read("public/" + post)));
 
   const enHome = readFileSync(join(dir, "en/index.html"), "utf8");
   assert.match(enHome, /<link rel="canonical" href="https:\/\/solstone\.app\/">/);

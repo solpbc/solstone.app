@@ -298,9 +298,9 @@
   /* ---- declarative Route Registry & Concept Aliases ---- */
   var VIEWS = ["break", "instruments", "trace"];
   var VIEW_TITLES = {
-    break: "try to break solstone · solstone.app/tech",
-    instruments: "live engines · solstone.app/tech",
-    trace: "follow one moment · solstone.app/tech"
+    break: "try to break solstone · solstone",
+    instruments: "live engines · solstone",
+    trace: "follow one moment · solstone"
   };
   var SECTION_VIEW = {
     "break-overview": "break",

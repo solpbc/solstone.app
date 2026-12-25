@@ -68,6 +68,8 @@
 
         /* the two branches: without JavaScript both show, labelled; with it, the chosen one */
         .branch-start [data-branch="connect"], .branch-connect [data-branch="start"] { display: none; }
+        .branch-connect .steps > li[data-branch="start"] + li:not([data-branch="start"]),
+        .branch-connect #mac-app > li[data-branch="connect"] { margin-top: 0; }
         .agent-steps { margin: 12px 0 14px 1.3rem; }
         .agent-steps li + li { margin-top: 8px; }
 
@@ -152,6 +154,7 @@
                     </nav>
 
                     <section class="platform-panel" id="macos" aria-labelledby="macos-heading">
+                            <span id="connect-macos" aria-hidden="true"></span>
                         <h3 id="macos-heading">[[i18n:site.pageinstall.onyourmac]]</h3>
                         <p class="requirements">[[i18n:site.install.anapplesiliconmacm1ornewer]]</p>
                         <ol class="steps" id="mac-app">
@@ -183,7 +186,7 @@
                             </li>
                         </ol>
                         <p class="ours">[[i18n:site.pageinstall.checkitsoursbothmacapps]]</p>
-                        <details>
+                        <details data-branch="start">
                             <summary>[[i18n:site.pagedownloadjournalwindows.prefertheterminal]]</summary>
                             <div class="detail-body">
                                 <p>[[i18n:site.pageinstall.installbothmacappswithonecommand]]</p>
@@ -204,6 +207,7 @@
                     </section>
 
                     <section class="platform-panel" id="linux" aria-labelledby="linux-heading">
+                            <span id="connect-linux" aria-hidden="true"></span>
                         <h3 id="linux-heading">[[i18n:site.pageinstall.onyourlinuxcomputer]]</h3>
                         <p class="requirements">[[i18n:site.install.journalanddesktopappx8664intel]]</p>
                         <ol class="steps">
@@ -226,7 +230,7 @@
                             </li>
                         </ol>
                         <p class="ours">[[i18n:site.install.checkitsourstheinstallerchecks]]</p>
-                        <details id="linux-packages">
+                        <details id="linux-packages" data-branch="start">
                             <summary>[[i18n:site.install.preferaptdnforzypper]]</summary>
                             <div class="detail-body">
                                 <p>[[i18n:site.install.addthesignedrepositoryforyourdistribution]]</p>
@@ -260,13 +264,15 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="windows" aria-labelledby="windows-heading">
+                            <span id="connect-windows" aria-hidden="true"></span>
                         <h3 id="windows-heading">[[i18n:site.pageinstall.onyourwindowscomputer]]</h3>
-                        <p class="requirements">[[i18n:site.install.thejournalrunsonwindows1022h2]]</p>
+                        <p class="requirements" data-branch="start">[[i18n:site.install.thejournalrunsonwindows1022h2]]</p>
+                        <p class="requirements" data-branch="connect">[[i18n:site.pageinstall.thewindowsappisbuiltforx64]]</p>
                         <ol class="steps">
                             <li data-branch="start">
                                 <h4>[[i18n:site.pageinstall.setupyourjournal]]</h4>
                                 <p>[[i18n:site.pageinstall.downloadandrunthejournalinstallerthen]]</p>
-                                <div class="actions"><a class="btn btn-primary" href="/download/journal/windows">[[i18n:site.install.getthejournalforwindows]]</a><a class="btn btn-secondary" href="/download/journal/windows/arm64/latest">[[i18n:site.downloadjournalwindows.downloadforarm64]]</a></div>
+                                <div class="actions"><a class="btn btn-primary" href="/download/journal/windows">[[i18n:site.install.getthejournalforwindows]]</a></div>
                             </li>
                             <li id="windows-app">
                                 <h4>[[i18n:site.pageinstall.choosewhatyoushare]]</h4>
@@ -274,7 +280,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                                 <p data-branch="connect">[[i18n:site.pageinstall.getthewindowsappbelowopenits]]</p>
                                 <p>[[i18n:site.pageinstall.microphonesystemaudioandscreenstartoff]]</p>
                                 <p>[[i18n:site.pageinstall.whenyoucontinuefromthejournalwindow]]</p>
-                                <p>[[i18n:site.pageinstall.thewindowsappisbuiltforx64]]</p>
+                                <p data-branch="start">[[i18n:site.pageinstall.thewindowsappisbuiltforx64]]</p>
                                 <div class="actions"><a class="btn btn-primary" href="/download/windows">[[i18n:site.pageinstall.getthewindowsapp]]</a></div>
                             </li>
                             <li>
@@ -287,6 +293,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="ios" aria-labelledby="ios-heading" data-branch="connect">
+                            <span id="connect-ios" aria-hidden="true"></span>
                         <h3 id="ios-heading">[[i18n:site.pageinstall.onyouriphoneoripad]]</h3>
                         <p class="requirements">[[i18n:site.install.iosoripados26orlaterfree]]</p>
                         <p>[[i18n:site.pageinstall.connecttheapptoajournalon]]</p>
@@ -295,6 +302,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="android" aria-labelledby="android-heading" data-branch="connect">
+                            <span id="connect-android" aria-hidden="true"></span>
                         <h3 id="android-heading">[[i18n:site.pageinstall.onyourandroidphone]]</h3>
                         <p class="requirements">[[i18n:site.pageinstall.android80orlaterfreeon]]</p>
                         <p>[[i18n:site.pageinstall.connecttheapptoajournalon]]</p>
@@ -303,6 +311,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="tmux" aria-labelledby="tmux-heading" data-branch="connect">
+                            <span id="connect-tmux" aria-hidden="true"></span>
                         <h3 id="tmux-heading">[[i18n:site.pageinstall.fromyourterminal]]</h3>
                         <p class="requirements">[[i18n:site.install.partofthesolstoneapp]]</p>
                         <p>[[i18n:site.install.turnonterminalinthe]]</p>
@@ -327,6 +336,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                 <div class="band-inner">
                     <p class="step-no ts-eyebrow" aria-hidden="true">[[i18n:site.install.step2]]</p>
                     <h2 id="asks-heading">[[i18n:site.pageinstall.whatyourdevicewillask]]</h2>
+                    <p>[[i18n:site.install.examples]]</p>
                     <dl class="asks">
                         <dt>[[i18n:site.pagedownload.mac]]</dt>
                         <dd>[[i18n:site.pageinstall.themicrophoneforaudioandscreensystem]]</dd>
@@ -335,9 +345,9 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                         <dt>[[i18n:site.pagedownload.windows]]</dt>
                         <dd>[[i18n:site.pageinstall.whileoursigningreputationbuildswindowsmay]]</dd>
                         <dt>[[i18n:site.pageinstall.iphoneandipad]]</dt>
-                        <dd>[[i18n:site.pageinstall.themicrophoneandyourlocationeachwhen]]</dd>
+                        <dd>[[i18n:site.pageinstall.themicrophoneandyourlocationeachwhen]] [[i18n:site.install.iospermissions]]</dd>
                         <dt>[[i18n:site.pageinstall.android]]</dt>
-                        <dd>[[i18n:site.pageinstall.themicrophoneandyourlocationeachwhen2]]</dd>
+                        <dd>[[i18n:site.pageinstall.themicrophoneandyourlocationeachwhen2]] <a href="/download/android#permissions">[[i18n:site.install.androidpermissions]]</a></dd>
                     </dl>
                     <p>[[i18n:site.pageinstall.withaudioonthevoicesofpeople]]</p>
                     <p>[[i18n:site.pageinstall.youcanpauseanysourceorturn]]</p>
@@ -353,6 +363,8 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     <p>[[i18n:site.pageinstall.amodeldownloadsandrunsonyour]]</p>
                     <h3>[[i18n:site.pageinstall.yourownmodel]]</h3>
                     <p>[[i18n:site.pageinstall.bringyourownproviderkeyclaudegemini]]</p>
+                    <h3>ChatGPT</h3>
+                    <p>[[i18n:site.install.chatgpt]]</p>
                     <h3>[[i18n:site.pageinstall.confidentialprocessing]]</h3>
                     <p>[[i18n:site.pageinstall.thinkoffyourdeviceonconfidentialhardware]]</p>
                 </div>
@@ -452,7 +464,16 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         const tabs = [...nav.querySelectorAll('.platform-link')];
         const panels = [...document.querySelectorAll('.platform-panel')];
         const branchLinks = [...document.querySelectorAll('.branch')];
+        const asks = document.querySelector('.asks');
+        const examples = [...asks.querySelectorAll('dt')].map((term, index) => ({
+            platform: tabs[index].hash.slice(1), nodes: [term, term.nextElementSibling]
+        }));
         let branch = 'start';
+        function saveSelection(id, replace = false) {
+            const hash = '#' + (branch === 'connect' ? 'connect-' : '') + id;
+            if (location.hash !== hash) history[replace ? 'replaceState' : 'pushState'](null, '', hash);
+            window.dispatchEvent(new Event('site-section'));
+        }
         function visibleTabs() { return tabs.filter(t => !(branch === 'start' && t.dataset.branch === 'connect')); }
         function setBranch(next) {
             branch = next;
@@ -470,6 +491,8 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                 if (active && focus) tab.focus();
             });
             panels.forEach(panel => { panel.hidden = panel.id !== id; });
+            const first = examples.find(item => item.platform === id);
+            asks.replaceChildren(...[first, ...examples.filter(item => item !== first)].flatMap(item => item?.nodes || []));
         }
         function platformFor(id) {
             const target = document.getElementById(id);
@@ -484,24 +507,24 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         });
         setup.classList.add('enhanced');
         function fromHash() {
-            const id = location.hash.slice(1);
-            if (id === 'start' || id === 'connect') { setBranch(id); return; }
+            const raw = location.hash.slice(1);
+            const id = raw.replace(/^connect-/, '');
             const panel = platformFor(id);
+            const guess = detectedPlatform() || { branch: 'start', platform: 'macos' };
             if (panel) {
-                setBranch(panel.dataset.branch === 'connect' ? 'connect' : branch);
+                const adding = raw !== id || panel.dataset.branch === 'connect' ||
+                    ['linux-app', 'mac-app', 'windows-app'].includes(id);
+                setBranch(adding ? 'connect' : 'start');
                 selectPlatform(panel.id);
                 const target = document.getElementById(id);
-                const details = target && target.closest('details');
+                const details = target.closest('details');
                 if (details) details.open = true;
-                return;
+                if (raw !== id) target.scrollIntoView({ block: 'start' });
+            } else {
+                setBranch(id === 'start' || id === 'connect' ? id : guess.branch);
+                const initial = visibleTabs().find(t => t.hash === '#' + guess.platform) || visibleTabs()[0];
+                selectPlatform(initial.hash.slice(1));
             }
-            if (!tabs.some(t => t.getAttribute('aria-selected') === 'true')) {
-                const guess = detectedPlatform();
-                setBranch(guess ? guess.branch : branch);
-                selectPlatform(guess ? guess.platform : 'macos');
-                return;
-            }
-            setBranch(branch);
         }
         // A first guess at the visitor's platform, from the browser's own user agent. It only
         // picks which tab opens first: every tab stays one tap away, and nothing is sent or
@@ -521,7 +544,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         branchLinks.forEach(link => link.addEventListener('click', event => {
             event.preventDefault();
             setBranch(link.hash.slice(1));
-            history.pushState(null, '', link.hash);
+            saveSelection(tabs.find(t => t.getAttribute('aria-selected') === 'true').hash.slice(1));
             document.getElementById('install').scrollIntoView({ block: 'start' });
         }));
         document.addEventListener('click', event => {
@@ -535,7 +558,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             selectPlatform(panel.id);
             const details = target.closest('details');
             if (details) details.open = true;
-            history.pushState(null, '', link.hash);
+            saveSelection(target.id);
             if (!link.classList.contains('platform-link')) {
                 target.scrollIntoView({ block: 'start' });
                 if (target !== panel) target.tabIndex = -1;
@@ -555,7 +578,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             if (next === undefined) return;
             event.preventDefault();
             selectPlatform(shown[next].hash.slice(1), true);
-            history.replaceState(null, '', shown[next].hash);
+            saveSelection(shown[next].hash.slice(1), true);
         });
         window.addEventListener('hashchange', fromHash);
         const installMain = document.getElementById('main');
@@ -579,7 +602,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             });
         });
     </script>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

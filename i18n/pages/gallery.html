@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8f1a36d7b0">
-    <link rel="stylesheet" href="/static/gallery.css?v=4ac481eb50">
+    <link rel="stylesheet" href="/static/gallery.css?v=81466655fb">
 </head>
 <body class="sun both">
     <div class="ground-sunrise" aria-hidden="true"></div>
@@ -87,19 +87,20 @@
                 data-l-show-all="[[i18n:site.pagegallery.showall]]"
                 data-l-prompt-single="[[i18n:site.pagegallery.promptsingle]]"
                 data-l-prompt-multi="[[i18n:site.pagegallery.promptmulti]]"
+                data-l-manual="[[i18n:site.pagegallery.manual]]"
                 data-l-copy="[[i18n:site.pagegallery.copyprompt]]"
                 data-l-copied="[[i18n:site.pagegallery.copiedprompt]]"
                 data-l-expand="[[i18n:site.pagegallery.expandprompt]]"
                 data-l-collapse="[[i18n:site.pagegallery.collapseprompt]]">
                 <div class="band-inner">
                     <div class="gal-toolbar">
-                        <div class="gal-tabs" role="tablist" aria-label="[[i18n:site.pagegallery.filterlabel]]">
-            <button type="button" class="gal-tab" role="tab" aria-selected="true" data-cat="all"><span>[[i18n:site.pagegallery.catall]]</span><span class="gal-tab-n">28</span></button>
-            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="stories"><span>[[i18n:site.pagegallery.catstories]]</span><span class="gal-tab-n">6</span></button>
-            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="people"><span>[[i18n:site.pagegallery.catpeople]]</span><span class="gal-tab-n">7</span></button>
-            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="media"><span>[[i18n:site.pagegallery.catmedia]]</span><span class="gal-tab-n">5</span></button>
-            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="patterns"><span>[[i18n:site.pagegallery.catpatterns]]</span><span class="gal-tab-n">6</span></button>
-            <button type="button" class="gal-tab" role="tab" aria-selected="false" data-cat="prep"><span>[[i18n:site.pagegallery.catprep]]</span><span class="gal-tab-n">4</span></button>
+                        <div class="gal-tabs" role="group" aria-label="[[i18n:site.pagegallery.filterlabel]]">
+            <button type="button" class="gal-tab" aria-pressed="true" data-cat="all"><span>[[i18n:site.pagegallery.catall]]</span><span class="gal-tab-n">28</span></button>
+            <button type="button" class="gal-tab" aria-pressed="false" data-cat="stories"><span>[[i18n:site.pagegallery.catstories]]</span><span class="gal-tab-n">6</span></button>
+            <button type="button" class="gal-tab" aria-pressed="false" data-cat="people"><span>[[i18n:site.pagegallery.catpeople]]</span><span class="gal-tab-n">7</span></button>
+            <button type="button" class="gal-tab" aria-pressed="false" data-cat="media"><span>[[i18n:site.pagegallery.catmedia]]</span><span class="gal-tab-n">5</span></button>
+            <button type="button" class="gal-tab" aria-pressed="false" data-cat="patterns"><span>[[i18n:site.pagegallery.catpatterns]]</span><span class="gal-tab-n">6</span></button>
+            <button type="button" class="gal-tab" aria-pressed="false" data-cat="prep"><span>[[i18n:site.pagegallery.catprep]]</span><span class="gal-tab-n">4</span></button>
                         </div>
                         <div class="gal-status-count" id="gal-count"></div>
                     </div>
@@ -639,6 +640,7 @@
                 <div class="band-inner">
                     <h2 id="gal-close-h2">[[i18n:site.pagegallery.closeheading]]</h2>
                     <p>[[i18n:site.pagegallery.closebody]]</p>
+                    <p>[[i18n:site.pagegallery.audience]] <a href="/integrate#control">[[i18n:site.pagegallery.permissions]]</a></p>
                     <div class="gal-close-actions">
                         <a class="gal-btn gal-btn-primary" href="https://williams-journal.org" target="_blank" rel="noopener">[[i18n:site.pagegallery.closeprimary]]</a>
                         <a class="gal-btn gal-btn-secondary" href="/features">[[i18n:site.pagegallery.closesecondary]]</a>
@@ -671,8 +673,8 @@
         </footer>
     </div>
     <div id="gal-live" class="visually-hidden" aria-live="polite"></div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
-    <script src="/static/gallery.js?v=16c393943d" defer></script>
+    <script src="/static/gallery.js?v=fb54a7e210" defer></script>
 </body>
 </html>

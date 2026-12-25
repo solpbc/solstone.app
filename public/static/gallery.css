@@ -69,14 +69,14 @@
   transition: background-color 0.14s, border-color 0.14s, color 0.14s;
 }
 .gal-tab:hover { color: var(--ink); border-color: var(--ink-faint); }
-.gal-tab[aria-selected="true"] {
+.gal-tab[aria-pressed="true"] {
   background: var(--orange);
   border-color: var(--orange);
   color: var(--ink-on-brand);
   font-weight: 600;
 }
 .gal-tab-n { font-size: 12px; opacity: 0.78; font-variant-numeric: tabular-nums; }
-.gal-tab[aria-selected="true"] .gal-tab-n { opacity: 0.88; }
+.gal-tab[aria-pressed="true"] .gal-tab-n { opacity: 0.88; }
 .gal-status-count {
   font-size: 14px;
   color: var(--ink-faint);
@@ -85,17 +85,8 @@
 }
 @media (max-width: 720px) {
   .gal-toolbar { display: block; min-width: 0; max-width: 100%; }
-  .gal-tabs {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    min-width: 0;
-    margin-inline: calc(-1 * clamp(22px, 4vw, 44px));
-    padding: 0 clamp(22px, 4vw, 44px) 6px;
-    -webkit-overflow-scrolling: touch;
-    margin-bottom: 8px;
-    scrollbar-width: none;
-  }
-  .gal-tabs::-webkit-scrollbar { display: none; }
+  .gal-tabs { flex-wrap: wrap; margin-bottom: 8px; }
+  .gal-tab { white-space: normal; overflow-wrap: anywhere; }
 }
 
 .gal-grid {
@@ -254,7 +245,7 @@
   border-radius: 6px;
   cursor: pointer;
 }
-.gal-prompt-sw-btn[aria-selected="true"] {
+.gal-prompt-sw-btn[aria-pressed="true"] {
   background: var(--orange-wash);
   border-color: var(--orange-text-aa);
   color: var(--ink);
@@ -274,6 +265,7 @@
   -webkit-box-orient: vertical;
 }
 .gal-prompt-preview.is-open {
+  user-select: text;
   display: block;
   -webkit-line-clamp: unset;
   max-height: 360px;

@@ -276,3 +276,10 @@ code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono'
   .dv[data-w="window"] { flex-basis: 290px; }
   .dv[data-w="menu"] { flex-basis: 180px; }
 }
+
+#related { margin-block: 24px; }
+#related summary { cursor: pointer; padding-block: 14px; font-weight: 600; }
+#reset-finder[hidden], #related[hidden] { display: none; }
+
+#glow-guides a { display: inline-block; margin-inline-end: .7em; }
+#glow-guides a[hidden] { display: none; }

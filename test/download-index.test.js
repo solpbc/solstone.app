@@ -429,8 +429,8 @@ test("each product links its own download page, and the old index URLs still arr
     "/download/windows",
     "/download/journal/windows",
     "/download/journal/windows",
-    null,
-    null,
+    "/install#linux",
+    "/install#connect-linux",
     "/download/android",
     null,
   ]);

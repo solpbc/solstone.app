@@ -80,6 +80,8 @@
 
         /* the two branches: without JavaScript both show, labelled; with it, the chosen one */
         .branch-start [data-branch="connect"], .branch-connect [data-branch="start"] { display: none; }
+        .branch-connect .steps > li[data-branch="start"] + li:not([data-branch="start"]),
+        .branch-connect #mac-app > li[data-branch="connect"] { margin-top: 0; }
         .agent-steps { margin: 12px 0 14px 1.3rem; }
         .agent-steps li + li { margin-top: 8px; }
 
@@ -164,6 +166,7 @@
                     </nav>
 
                     <section class="platform-panel" id="macos" aria-labelledby="macos-heading">
+                            <span id="connect-macos" aria-hidden="true"></span>
                         <h3 id="macos-heading">on your mac</h3>
                         <p class="requirements">an apple silicon mac (M1 or newer) with macos 15 or later. intel macs aren't supported.</p>
                         <ol class="steps" id="mac-app">
@@ -195,7 +198,7 @@
                             </li>
                         </ol>
                         <p class="ours"><strong>check it's ours.</strong> both mac apps are signed by sol pbc and notarized by Apple. the journal's signed release records are on <a href="https://trust.solstone.app">trust.solstone.app</a>.</p>
-                        <details>
+                        <details data-branch="start">
                             <summary>prefer the terminal?</summary>
                             <div class="detail-body">
                                 <p>install both mac apps with one command:</p>
@@ -216,6 +219,7 @@
                     </section>
 
                     <section class="platform-panel" id="linux" aria-labelledby="linux-heading">
+                            <span id="connect-linux" aria-hidden="true"></span>
                         <h3 id="linux-heading">on your linux computer</h3>
                         <p class="requirements">journal and desktop app: x86_64 (intel or amd) or arm64. not sure which you have? <code>uname -m</code> prints x86_64, or aarch64 on arm64. anything else isn't supported.</p>
                         <ol class="steps">
@@ -238,7 +242,7 @@
                             </li>
                         </ol>
                         <p class="ours"><strong>check it's ours.</strong> the installer checks release signatures with minisign and matches packages and archives to their signed checksums. the package repositories are signed with our OpenPGP key (<code>BD77BD200A710D13EDF1D2555BF7582BF7EBA751</code>), and its armored key file carries a minisign signature from our release key. the journal's signed release records are on <a href="https://trust.solstone.app">trust.solstone.app</a>.</p>
-                        <details id="linux-packages">
+                        <details id="linux-packages" data-branch="start">
                             <summary>prefer apt, dnf or zypper?</summary>
                             <div class="detail-body">
                                 <p>add the signed repository for your distribution. the <code>solstone</code> package installs both your journal (<code>solstone-journal</code>) and the desktop app (<code>solstone-linux</code>). for just one, install <code>solstone-journal</code> or <code>solstone-linux</code> instead.</p>
@@ -272,13 +276,15 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="windows" aria-labelledby="windows-heading">
+                            <span id="connect-windows" aria-hidden="true"></span>
                         <h3 id="windows-heading">on your windows computer</h3>
-                        <p class="requirements">the journal runs on windows 10 (22H2) or 11 on x86_64 (intel or amd, shown as x64 in windows settings), or on windows 11 on arm64 (shown as ARM-based in windows settings). no administrator access needed to install.</p>
+                        <p class="requirements" data-branch="start">the journal runs on windows 10 (22H2) or 11 on x86_64 (intel or amd, shown as x64 in windows settings), or on windows 11 on arm64 (shown as ARM-based in windows settings). no administrator access needed to install.</p>
+                        <p class="requirements" data-branch="connect">the windows app is built for x64 PCs; windows 11 on arm64 runs x64 apps through its built-in emulation, but the app hasn't been tested on arm64 yet.</p>
                         <ol class="steps">
                             <li data-branch="start">
                                 <h4>set up your journal</h4>
                                 <p>download and run the journal installer. then open <strong>journal</strong> from the Start menu. follow the steps in its window to choose your journal's mark and where thinking happens. you can set up thinking later.</p>
-                                <div class="actions"><a class="btn btn-primary" href="/download/journal/windows">get the journal for windows</a><a class="btn btn-secondary" href="/download/journal/windows/arm64/latest">download for arm64</a></div>
+                                <div class="actions"><a class="btn btn-primary" href="/download/journal/windows">get the journal for windows</a></div>
                             </li>
                             <li id="windows-app">
                                 <h4>choose what you share</h4>
@@ -286,7 +292,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                                 <p data-branch="connect">get the windows app below, open its installer, then follow the steps in the solstone app.</p>
                                 <p>microphone, system audio and screen start off on a new install. turn on each one you want to share with your journal, check that it works, or choose <strong>not now</strong>. you can finish with all three off.</p>
                                 <p>when you continue from the journal window, its pairing link is already filled in. if you install the app later, it finds your journal on this computer and one press connects. with a journal on another computer, open <strong>pair a device</strong> there and use its pairing link in the solstone app, then compare the marks.</p>
-                                <p>the windows app is built for x64 PCs; windows 11 on arm64 runs x64 apps through its built-in emulation, but the app hasn't been tested on arm64 yet.</p>
+                                <p data-branch="start">the windows app is built for x64 PCs; windows 11 on arm64 runs x64 apps through its built-in emulation, but the app hasn't been tested on arm64 yet.</p>
                                 <div class="actions"><a class="btn btn-primary" href="/download/windows">get the windows app</a></div>
                             </li>
                             <li>
@@ -299,6 +305,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="ios" aria-labelledby="ios-heading" data-branch="connect">
+                            <span id="connect-ios" aria-hidden="true"></span>
                         <h3 id="ios-heading">on your iphone or ipad</h3>
                         <p class="requirements">ios or ipados 26 or later. free on the App Store, where it's listed as solstone.app.</p>
                         <p>connect the app to a journal on your mac, windows or linux computer. your journal stays on that computer.</p>
@@ -307,6 +314,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="android" aria-labelledby="android-heading" data-branch="connect">
+                            <span id="connect-android" aria-hidden="true"></span>
                         <h3 id="android-heading">on your android phone</h3>
                         <p class="requirements">android 8.0 or later. free on Google Play.</p>
                         <p>connect the app to a journal on your mac, windows or linux computer. your journal stays on that computer.</p>
@@ -315,6 +323,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     </section>
 
                     <section class="platform-panel" id="tmux" aria-labelledby="tmux-heading" data-branch="connect">
+                            <span id="connect-tmux" aria-hidden="true"></span>
                         <h3 id="tmux-heading">from your terminal</h3>
                         <p class="requirements">part of the solstone app on mac and linux, for a computer with tmux on it and a journal already set up.</p>
                         <p>turn on terminal in the solstone app's settings and it takes in your tmux sessions, and all of it goes into your journal. on a linux computer with no desktop, the app runs with terminal alone. there, pair it with your journal, then run <code>solstone-linux terminal on</code>.</p>
@@ -339,6 +348,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                 <div class="band-inner">
                     <p class="step-no ts-eyebrow" aria-hidden="true">step 2</p>
                     <h2 id="asks-heading">what your device will ask</h2>
+                    <p>here are some examples. what you see depends on which sources you turn on.</p>
                     <dl class="asks">
                         <dt>mac</dt>
                         <dd>the microphone for audio, and <strong>screen &amp; system audio recording</strong> for your screen and the sound your mac plays. it also asks to find devices on your local network, so the solstone app can find your journal.</dd>
@@ -347,9 +357,9 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                         <dt>windows</dt>
                         <dd>while our signing reputation builds, windows may warn that it couldn't verify the solstone app because it isn't commonly downloaded. the publisher it shows is sol pbc. after that, you choose what you share inside the solstone app.</dd>
                         <dt>iphone and ipad</dt>
-                        <dd>the microphone and your location, each when you turn on the source that needs it; the camera, to scan your journal's pairing code; your local network, to reach your journal; and notifications, if you turn them on. the app asks for your precise location; you can choose approximate when it asks, or later in settings. your screen goes into your journal only while you broadcast it: you start it from the app, iphone shows its own screen-broadcast sheet, and you stop it there or from the red bar at the top of your screen.</dd>
+                        <dd>the microphone and your location, each when you turn on the source that needs it; the camera, to scan your journal's pairing code; your local network, to reach your journal; and notifications, if you turn them on. the app asks for your precise location; you can choose approximate when it asks, or later in settings. your screen goes into your journal only while you broadcast it: you start it from the app, iphone shows its own screen-broadcast sheet, and you stop it there or from the red bar at the top of your screen. if you turn on photos or calendars, you choose what goes into your journal.</dd>
                         <dt>android</dt>
-                        <dd>the microphone and your location, each when you turn on the source that needs it; the camera, to scan your journal's pairing code or when you turn it on as a source; and notifications the first time you start sharing.</dd>
+                        <dd>the microphone and your location, each when you turn on the source that needs it; the camera, to scan your journal's pairing code or when you turn it on as a source; and notifications the first time you start sharing. <a href="/download/android#permissions">calendar, screen sharing and other permissions</a></dd>
                     </dl>
                     <p>with audio on, the voices of people around you can go into your journal too, so let them know first. <a href="https://solpbc.org/privacy#recording-laws">solstone and recording laws</a></p>
                     <p>you can pause any source, or turn it off, from the solstone app.</p>
@@ -365,6 +375,8 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                     <p>a model downloads and runs on your computer, which needs enough graphics memory for it. if your computer can't run it, setup says so and you choose another way.</p>
                     <h3>your own model</h3>
                     <p>bring your own provider key (Claude, Gemini, or GPT), or use an OpenAI-compatible endpoint you run. your provider sees what your journal sends it for thinking, under its own terms, and you pay it directly. sol pbc is never in the path.</p>
+                    <h3>ChatGPT</h3>
+                    <p>after setup, open thinking in your journal and sign in to use your ChatGPT plan. your computer sends the material it needs to process directly to OpenAI. connecting ChatGPT as an agent is a separate choice.</p>
                     <h3>confidential processing</h3>
                     <p>think off your device on confidential hardware sol pbc runs, for $96 a year or $9.99 a month. no content is retained · no human reviews it · nothing is used to train. <a href="https://services.solstone.app/confidential-processing">how it works</a></p>
                 </div>
@@ -465,7 +477,16 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         const tabs = [...nav.querySelectorAll('.platform-link')];
         const panels = [...document.querySelectorAll('.platform-panel')];
         const branchLinks = [...document.querySelectorAll('.branch')];
+        const asks = document.querySelector('.asks');
+        const examples = [...asks.querySelectorAll('dt')].map((term, index) => ({
+            platform: tabs[index].hash.slice(1), nodes: [term, term.nextElementSibling]
+        }));
         let branch = 'start';
+        function saveSelection(id, replace = false) {
+            const hash = '#' + (branch === 'connect' ? 'connect-' : '') + id;
+            if (location.hash !== hash) history[replace ? 'replaceState' : 'pushState'](null, '', hash);
+            window.dispatchEvent(new Event('site-section'));
+        }
         function visibleTabs() { return tabs.filter(t => !(branch === 'start' && t.dataset.branch === 'connect')); }
         function setBranch(next) {
             branch = next;
@@ -483,6 +504,8 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
                 if (active && focus) tab.focus();
             });
             panels.forEach(panel => { panel.hidden = panel.id !== id; });
+            const first = examples.find(item => item.platform === id);
+            asks.replaceChildren(...[first, ...examples.filter(item => item !== first)].flatMap(item => item?.nodes || []));
         }
         function platformFor(id) {
             const target = document.getElementById(id);
@@ -497,24 +520,24 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         });
         setup.classList.add('enhanced');
         function fromHash() {
-            const id = location.hash.slice(1);
-            if (id === 'start' || id === 'connect') { setBranch(id); return; }
+            const raw = location.hash.slice(1);
+            const id = raw.replace(/^connect-/, '');
             const panel = platformFor(id);
+            const guess = detectedPlatform() || { branch: 'start', platform: 'macos' };
             if (panel) {
-                setBranch(panel.dataset.branch === 'connect' ? 'connect' : branch);
+                const adding = raw !== id || panel.dataset.branch === 'connect' ||
+                    ['linux-app', 'mac-app', 'windows-app'].includes(id);
+                setBranch(adding ? 'connect' : 'start');
                 selectPlatform(panel.id);
                 const target = document.getElementById(id);
-                const details = target && target.closest('details');
+                const details = target.closest('details');
                 if (details) details.open = true;
-                return;
+                if (raw !== id) target.scrollIntoView({ block: 'start' });
+            } else {
+                setBranch(id === 'start' || id === 'connect' ? id : guess.branch);
+                const initial = visibleTabs().find(t => t.hash === '#' + guess.platform) || visibleTabs()[0];
+                selectPlatform(initial.hash.slice(1));
             }
-            if (!tabs.some(t => t.getAttribute('aria-selected') === 'true')) {
-                const guess = detectedPlatform();
-                setBranch(guess ? guess.branch : branch);
-                selectPlatform(guess ? guess.platform : 'macos');
-                return;
-            }
-            setBranch(branch);
         }
         // A first guess at the visitor's platform, from the browser's own user agent. It only
         // picks which tab opens first: every tab stays one tap away, and nothing is sent or
@@ -534,7 +557,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
         branchLinks.forEach(link => link.addEventListener('click', event => {
             event.preventDefault();
             setBranch(link.hash.slice(1));
-            history.pushState(null, '', link.hash);
+            saveSelection(tabs.find(t => t.getAttribute('aria-selected') === 'true').hash.slice(1));
             document.getElementById('install').scrollIntoView({ block: 'start' });
         }));
         document.addEventListener('click', event => {
@@ -548,7 +571,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             selectPlatform(panel.id);
             const details = target.closest('details');
             if (details) details.open = true;
-            history.pushState(null, '', link.hash);
+            saveSelection(target.id);
             if (!link.classList.contains('platform-link')) {
                 target.scrollIntoView({ block: 'start' });
                 if (target !== panel) target.tabIndex = -1;
@@ -568,7 +591,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             if (next === undefined) return;
             event.preventDefault();
             selectPlatform(shown[next].hash.slice(1), true);
-            history.replaceState(null, '', shown[next].hash);
+            saveSelection(shown[next].hash.slice(1), true);
         });
         window.addEventListener('hashchange', fromHash);
         const installMain = document.getElementById('main');
@@ -592,7 +615,7 @@ sudo zypper refresh solstone &amp;&amp; sudo zypper install solstone</pre>
             });
         });
     </script>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

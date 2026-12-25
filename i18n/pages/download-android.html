@@ -54,6 +54,13 @@
         .links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 22px; }
         .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
         @media (max-width: 560px) { td:first-child { width: 42%; } }
+        @media (max-width: 520px) {
+            table { overflow-wrap: anywhere; }
+            table:has(th[scope="col"]) tbody tr { display: grid; margin-block: 1em; }
+            table:has(th[scope="col"]) thead { position: absolute; clip-path: inset(50%); }
+            table:has(th[scope="col"]) tbody td { width: auto; white-space: normal; }
+            table:has(th[scope="col"]) tbody td:first-child { border: 0; font-weight: 600; }
+        }
     </style>
 </head>
 <body class="sun both">
@@ -204,7 +211,7 @@ sha256sum -c SHA256SUMS</code></pre>
                         <summary>[[i18n:site.pagedownloadandroid.theonesandroidgrantsatinstallwithout]]</summary>
                         <div class="detail-body"><p>[[i18n:site.pagedownloadandroid.androidgrantsthesewhentheappinstalls]]</p>
 
-            <table>
+            <table id="permissions">
                 <thead>
                     <tr><th scope="col">[[i18n:site.pagedownloadandroid.permission]]</th><th scope="col">[[i18n:site.pagedownloadandroid.whatitisfor]]</th></tr>
                 </thead>
@@ -298,7 +305,7 @@ sha256sum -c SHA256SUMS</code></pre>
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

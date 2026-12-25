@@ -139,6 +139,13 @@
 
         .live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
         @media (max-width: 560px) {
+            .colors-scroll table.colors, table.colors tbody { display: block; }
+            table.colors thead { position: absolute; clip-path: inset(50%); }
+            table.colors tr { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; border-bottom: 1px solid var(--hairline); padding: 12px 0; }
+            table.colors td { padding: 0; border: 0; overflow-wrap: anywhere; }
+            table.colors td:first-child, table.colors td:last-child { grid-column: 1 / -1; }
+            table.colors td:first-child { font-weight: 600; }
+            table.colors td.mono { font-size: 14px; white-space: normal; }
             .spec .stage { padding: 28px 16px; min-height: 128px; }
         }
         @media (max-width: 760px), (pointer: coarse) {
@@ -495,7 +502,7 @@
         <div class="lbl"><b>orange ink</b><br><span class="hex">#B06A1A</span></div>
       </div>
     </div>
-    <div class="colors-scroll"><table class="colors">
+    <div class="colors-scroll" role="region" tabindex="0" aria-labelledby="h-colors"><table class="colors">
       <thead><tr><th>name</th><th>hex</th><th>rgb</th><th>use</th></tr></thead>
       <tbody>
         <tr><td>sol gold</td><td class="mono">#FFCC33</td><td class="mono">255, 204, 51</td><td>the logo’s beams</td></tr>
@@ -516,7 +523,7 @@
         <div class="lbl"><b>surface cream</b><br><span class="hex">#FEFCF8</span></div>
       </div>
     </div>
-    <div class="colors-scroll"><table class="colors">
+    <div class="colors-scroll" role="region" tabindex="0" aria-labelledby="h-colors"><table class="colors">
       <thead><tr><th>name</th><th>hex</th><th>rgb</th><th>use</th></tr></thead>
       <tbody>
         <tr><td>tile cream</td><td class="mono">#FCF3E4</td><td class="mono">252, 243, 228</td><td>app-icon / QR-tile ground — the only icon cream</td></tr>
@@ -899,7 +906,7 @@
   </g>
 </svg></script>
     <script src="/static/brand.js?v=ad3847a373" defer></script>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>

@@ -1,3 +1,4 @@
+import { addReadingGuides } from './reading-guides.mjs';
 import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -85,6 +86,7 @@ export async function buildDist({
   rmSync(targetDir, { recursive: true, force: true });
   cpSync(join(root, 'public'), targetDir, { recursive: true });
 
+  addReadingGuides(targetDir);
   const mod = await importModule(buildModule());
   const vec = buildVectors(mod);
 

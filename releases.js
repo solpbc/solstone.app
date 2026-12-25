@@ -58,6 +58,14 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
     <link rel="stylesheet" href="/static/site.css?v=8f1a36d7b0">
     <style>
+        @media (max-width: 520px) { html:lang(de) #page-title { font-size: clamp(21px, 7vw, 30px); } }
+    .page-intro, .stream-switch, .releases { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+        .ss-pill { max-width: 100%; }
+        #versions { margin-block: 0 22px; scroll-margin-top: 12rem; }
+        #versions summary { cursor: pointer; padding-block: 12px; font-weight: 600; }
+        #versions ul { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; max-height: 42vh; overflow-y: auto; }
+        #versions a { display: inline-block; padding: 9px; }
+        .release .return { display: inline-block; margin-top: 10px; padding-block: 8px; font-size: 14px; }
         .page-intro .btn, .page-intro .store-badge { margin-top: 18px; }
         .stream-switch {
             display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
@@ -179,7 +187,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
             </div>
         </footer>
     </div>
-    <script src="/static/site.js?v=21a0ea4d62" defer></script>
+    <script src="/static/site.js?v=7b64f25668" defer></script>
     <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
 </body>
 </html>`;
@@ -264,7 +272,7 @@ export function releasePageConfigsFor(locale = SOURCE_LOCALE, textFor = websiteT
       stream: "linux",
       heading: text('site.releases.linuxappreleases'),
       intro: text('site.releases.thesearethelinuxappsown'),
-      primaryLink: { href: "/install#linux", text: text('site.releases.installthesolstoneappforlinux') },
+      primaryLink: { href: "/install#connect-linux", text: text('site.releases.installthesolstoneappforlinux') },
       sourceUrl: "https://github.com/solpbc/solstone-linux",
       unavailableUrl: "https://github.com/solpbc/solstone-linux/releases",
       unavailableLabel: text('site.releases.seelinuxappreleasesongithub'),
@@ -425,8 +433,20 @@ export function parseAppcastItems(xml) {
   return items;
 }
 
+const formatters = new Map();
+function dateFormatter(locale) {
+  if (!formatters.has(locale)) {
+    formatters.set(locale, new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }));
+  }
+  return formatters.get(locale);
+}
+
 export function formatReleaseDate(pubDate, locale = SOURCE_LOCALE, textFor = websiteTextFor) {
   if (!pubDate) return null;
+  if (locale !== SOURCE_LOCALE) {
+    const date = new Date(pubDate);
+    return Number.isNaN(date.getTime()) ? null : dateFormatter(locale).format(date);
+  }
   const months = monthsFor((id, values) => textFor(locale, id, values));
 
   const match = String(pubDate).match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
@@ -564,8 +584,17 @@ export function renderReleasesPage(items, config = "journal", options = {}) {
   const route = pageConfig.route ?? (pageConfig.stream === "journal" ? "/releases" : `/releases/${pageConfig.stream}`);
   const releasesHref = explicit ? localizedHref("/releases", websiteLocaleSlug(locale)) : "/releases";
   const seenIds = new Set();
+  const jumps = [];
+  const articles = items.map(item => {
+    const anchorId = uniqueArticleId(item, seenIds);
+    const suffix = anchorId.slice(('v' + item.version).length);
+    jumps.push(`<li><a href="#${escapeHtml(anchorId)}">${escapeHtml(item.version + suffix)}</a></li>`);
+    return renderArticle(item, pageConfig, { locale, textFor, releasesHref, anchorId, message });
+  });
+  const navigation = `<details id="versions"><summary>${message('site.releases.jump')}</summary><ul>${jumps.join('')}</ul></details>`;
+  const channel = pageConfig.stream === 'wear' ? `<p>${message('site.releases.watchchannels')}</p>` : '';
   const sectionInner = items.length
-    ? items.map((item) => renderArticle(item, pageConfig, { locale, textFor, releasesHref, seenIds })).join("\n")
+    ? [channel, navigation, ...articles].join("\n")
     : renderUnavailableBody(pageConfig, message);
   const indentedSection = sectionInner
     .split("\n")
@@ -693,9 +722,23 @@ function uniqueArticleId(item, seenIds) {
   return candidate;
 }
 
-function renderArticle(item, config, { locale, textFor, releasesHref, seenIds }) {
+// Only show an editorial summary alongside its own upstream note. Versions
+// can recur, even on a single day, and not every stream has a build number.
+const summaries = {
+  journal: ["2.0.121", "on the memories view, you can now delete entries", "memories"],
+  macos: ["2.0.108", "agent instructions you can copy now call", "macname"],
+  "journal-macos": ["2.0.121", "updated the bundled journal to 2.0.121", "bundled"],
+  windows: ["2.0.84", "now shows in Brazilian Portuguese", "portuguese"],
+  linux: ["2.0.81", "if a tile failed to open", "retry"],
+  android: ["2.1.81", "now comes in Brazilian Portuguese", "portuguese"],
+  wear: ["1.0.7", "now comes in Brazilian Portuguese", "portuguese"],
+  ios: ["2.0.46-202", "reopening your journal can now bring back", "restore"],
+  browser: ["0.5.12", "now comes in Brazilian Portuguese", "portuguese"],
+  garmin: ["1.2.2", "short clips are now labeled", "short"],
+};
+
+function renderArticle(item, config, { locale, textFor, releasesHref, anchorId, message }) {
   const date = formatReleaseDate(item.pubDate, locale, textFor);
-  const anchorId = uniqueArticleId(item, seenIds);
   const lines = [
     '<article class="release">',
     `    <h2 id="${escapeHtml(anchorId)}">${escapeHtml(config.articleTitle(item.version))}</h2>`,
@@ -708,14 +751,23 @@ function renderArticle(item, config, { locale, textFor, releasesHref, seenIds })
     releasesHref,
   });
   if (notes) {
+    if (locale !== SOURCE_LOCALE) {
+      const summary = summaries[config.stream];
+      if (summary && item.version === summary[0] && notes.replace(/<[^>]+>/g, "").includes(summary[1])) {
+        lines.push(`    <p class="rel-summary">${message('site.releases.' + summary[2])}</p>`);
+      }
+      lines.push(`    <p class="rel-language">${message('site.releases.english')}</p>`);
+    }
+    lines.push('    <div lang="en">');
     lines.push(
       notes
         .split("\n")
         .map((line) => `    ${line}`)
         .join("\n"),
     );
+    lines.push('    </div>');
   }
-
+  lines.push(`    <a class="return" href="#versions">↑ ${message('site.releases.back')}</a>`);
   lines.push("</article>");
   return lines.join("\n");
 }

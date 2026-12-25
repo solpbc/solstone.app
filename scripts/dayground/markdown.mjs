@@ -18,16 +18,17 @@ export function inline(text) {
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${esc(codes[Number(i)])}</code>`);
 }
 
-function table(lines) {
+function table(lines, heading) {
   const cells = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
   const head = cells(lines[0]);
   const body = lines.slice(2).map(cells);
-  return '<div class="table-scroll"><table>\n<thead><tr>' + head.map((c) => `<th>${inline(c)}</th>`).join('') +
+  return '<div class="table-scroll" tabindex="0" role="region" aria-labelledby="' + heading + '"><table>\n<thead><tr>' + head.map((c) => `<th>${inline(c)}</th>`).join('') +
     '</tr></thead>\n<tbody>\n' + body.map((r) => '<tr>' + r.map((c) => `<td>${inline(c)}</td>`).join('') + '</tr>').join('\n') +
     '\n</tbody></table></div>';
 }
 
-export function renderMarkdown(md) {
+export function renderMarkdown(md, { anchors, used = new Set() } = {}) {
+  let heading, index = 0;
   const lines = md.replace(/\r/g, '').split('\n');
   const out = [];
   let i = 0;
@@ -37,7 +38,14 @@ export function renderMarkdown(md) {
     const h = line.match(/^(#{1,4}) (.*)$/);
     if (h) {
       const level = h[1].length;
-      out.push(`<h${level} id="${slug(h[2])}">${inline(h[2])}</h${level}>`);
+      const local = slug(h[2]);
+      heading = anchors ? anchors[index++] : local;
+      if (!heading) throw new Error('Missing heading anchor for ' + h[2]);
+      if (local && !used.has(local) && local !== heading) {
+        out.push(`<span id="${local}" aria-hidden="true"></span>`);
+        used.add(local);
+      }
+      out.push(`<h${level} id="${heading}">${inline(h[2])}</h${level}>`);
       i += 1;
       continue;
     }
@@ -52,7 +60,7 @@ export function renderMarkdown(md) {
     if (line.startsWith('|')) {
       const rows = [];
       while (i < lines.length && lines[i].startsWith('|')) { rows.push(lines[i]); i += 1; }
-      out.push(table(rows));
+      out.push(table(rows, heading));
       continue;
     }
     const list = line.match(/^(-|\d+\.) /);

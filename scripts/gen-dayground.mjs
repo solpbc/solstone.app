@@ -31,7 +31,7 @@ import {
   websiteText,
   websiteTextFor,
 } from '../i18n/website.mjs';
-import { renderMarkdown } from './dayground/markdown.mjs';
+import { renderMarkdown, slug } from './dayground/markdown.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
@@ -363,14 +363,19 @@ export function buildMarkdown(filled) {
   return filled.replace(/^<!-- section:[a-z]+ -->\n/gm, '').replace(/\n{3,}/g, '\n\n').trim() + '\n';
 }
 
-export function buildPage(page, secs) {
+export function buildPage(page, secs, source = secs) {
+  // Links and aria-labelledby always refer to the source heading, in every language.
+  const anchors = Object.fromEntries(Object.keys(secs).map(name => [
+    name, Array.from(source[name].matchAll(/^#{1,4} (.+)$/gm), m => slug(m[1])),
+  ]));
+  const used = new Set([...page.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]).concat(Object.values(anchors).flat()));
   let out = page;
   for (const [name, md] of Object.entries(secs)) {
     const begin = `<!-- gen:dayground:${name}:begin -->`;
     const end = `<!-- gen:dayground:${name}:end -->`;
     const a = out.indexOf(begin), b = out.indexOf(end);
     if (a < 0 || b < a) throw new Error(`the page has no ${name} markers`);
-    out = out.slice(0, a + begin.length) + '\n' + renderMarkdown(md, { shiftHeadings: 0 }) + out.slice(b);
+    out = out.slice(0, a + begin.length) + '\n' + renderMarkdown(md, { anchors: anchors[name], used }) + out.slice(b);
   }
   return out;
 }
@@ -393,6 +398,7 @@ export function buildDaygroundPage({
   const html = buildPage(
     websiteTemplate(read('i18n/pages/brand/dayground.html'), message, locale),
     secs,
+    sections(websiteTemplate(read('scripts/dayground/dayground.src.md'), websiteText, SOURCE_LOCALE)),
   );
   return finalizeWebsitePage(html, {
     route: '/brand/dayground',

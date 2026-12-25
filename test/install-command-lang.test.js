@@ -140,6 +140,7 @@ async function copiedCommands(html) {
     document: {
       body: element(),
       querySelector(sel) {
+        if (sel === ".asks") return { ...element(), replaceChildren() {} };
         if (sel === ".setup") return element();
         if (sel === ".platform-nav") return nav;
         return null;

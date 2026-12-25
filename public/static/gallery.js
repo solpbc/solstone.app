@@ -35,9 +35,25 @@
     prompts: {},
     activeTab: {},
     expanded: {},
-    copiedKey: null,
   };
-  var copyTimer = null;
+  function saveView() {
+    var url = new URL(location.href);
+    if (state.category === 'all') url.searchParams.delete('collection');
+    else url.searchParams.set('collection', state.category);
+    if (state.shown === PAGE_SIZE) url.searchParams.delete('shown');
+    else url.searchParams.set('shown', state.shown);
+    if (url.href !== location.href) history.pushState(null, '', url);
+    applyFilterAndPaging();
+  }
+
+  function restoreView() {
+    var params = new URLSearchParams(location.search);
+    var tab = tabs.find(t => t.dataset.cat === params.get('collection'));
+    state.category = tab ? tab.dataset.cat : 'all';
+    state.shown = Math.min(cards.length, Math.max(PAGE_SIZE, parseInt(params.get('shown'), 10) || PAGE_SIZE));
+    applyFilterAndPaging();
+  }
+
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -65,7 +81,7 @@
     });
 
     tabs.forEach(function (t) {
-      t.setAttribute('aria-selected', String(t.dataset.cat === state.category));
+      t.setAttribute('aria-pressed', String(t.dataset.cat === state.category));
     });
 
     if (countEl) {
@@ -106,25 +122,44 @@
     var cur = list[idx];
     var isOpen = Boolean(state.expanded[id]);
     var copyKey = id + ':' + idx;
-    var isCopied = state.copiedKey === copyKey;
+
     var heading = list.length > 1 ? L.promptMulti : L.promptSingle;
 
     var switcher = list.length > 1
-      ? '<div class="gal-prompt-switcher" role="tablist">' +
+      ? '<div class="gal-prompt-switcher" role="group">' +
           list.map(function (p, i) {
-            return '<button type="button" class="gal-prompt-sw-btn" role="tab" aria-selected="' +
+            return '<button type="button" class="gal-prompt-sw-btn" aria-pressed="' +
               (i === idx) + '" data-prompt-tab="' + id + ':' + i + '">' + esc(p.label) + '</button>';
           }).join('') +
         '</div>'
       : '';
 
+    var tray = mount.querySelector('.gal-prompt-tray');
+    if (tray) {
+      var toggle = tray.querySelector('[data-toggle-prompt]');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.textContent = isOpen ? L.collapse : L.expand;
+      var copy = tray.querySelector('[data-copy-prompt]');
+      var preview = tray.querySelector('.gal-prompt-preview');
+      if (copy.dataset.copyPrompt !== copyKey) {
+        preview.textContent = cur.text;
+        copy.dataset.copyPrompt = copyKey;
+        copy.textContent = L.copy;
+        copy.classList.remove('is-copied');
+        tray.querySelector('.gal-manual').textContent = '';
+      }
+      preview.classList.toggle('is-open', isOpen);
+      preview.tabIndex = isOpen ? 0 : -1;
+      tray.querySelectorAll('[data-prompt-tab]').forEach((b, i) => b.setAttribute('aria-pressed', String(i === idx)));
+      return;
+    }
     mount.innerHTML =
       '<div class="gal-prompt-tray">' +
         '<div class="gal-prompt-head">' +
           '<span class="gal-prompt-label">' + esc(heading) + '</span>' +
           '<div class="gal-prompt-controls">' +
-            '<button type="button" class="gal-mini-btn' + (isCopied ? ' is-copied' : '') + '" data-copy-prompt="' + copyKey + '">' +
-              esc(isCopied ? L.copied : L.copy) +
+            '<button type="button" class="gal-mini-btn" data-copy-prompt="' + copyKey + '">' +
+              esc(L.copy) +
             '</button>' +
             '<button type="button" class="gal-mini-btn" aria-expanded="' + isOpen + '" data-toggle-prompt="' + id + '">' +
               esc(isOpen ? L.collapse : L.expand) +
@@ -132,49 +167,63 @@
           '</div>' +
         '</div>' +
         switcher +
+        '<div class="gal-manual" role="status"></div>' +
         '<div class="gal-prompt-box"><div class="gal-prompt-preview' + (isOpen ? ' is-open' : '') + '">' +
           esc(cur.text) +
         '</div></div>' +
       '</div>';
   }
 
-  function copyPrompt(id, idx) {
-    var list = state.prompts[id];
-    if (!list || !list[idx]) return;
-    var text = list[idx].text;
-    var key = id + ':' + idx;
-    var done = function () {
-      state.copiedKey = key;
-      announce(L.copied);
-      var card = root.querySelector('.gal-card[data-id="' + id + '"]');
-      if (card) renderPromptTray(card);
-      clearTimeout(copyTimer);
-      copyTimer = setTimeout(function () {
-        if (state.copiedKey === key) {
-          state.copiedKey = null;
-          if (card) renderPromptTray(card);
-        }
-      }, 2000);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
-    } else {
-      fallbackCopy(text, done);
-    }
-  }
-
-  function fallbackCopy(text, cb) {
+  async function copyPrompt(btn) {
+    var key = btn.dataset.copyPrompt;
+    var [id, idx] = key.split(':');
+    var text = state.prompts[id][idx].text;
+    var card = btn.closest('.gal-card');
+    var status = card.querySelector('.gal-manual');
+    status.textContent = '';
+    btn.classList.remove('is-copied');
+    btn.textContent = L.copy;
+    clearTimeout(btn.copyTimer);
+    var copied = false;
     try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch {
+      if (btn.dataset.copyPrompt !== key) return;
       var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      ta.remove();
-      cb();
-    } catch (_) {}
+      var focus = document.activeElement;
+      try {
+        ta.value = text;
+        ta.style.cssText = 'position:fixed;opacity:0';
+        document.body.appendChild(ta);
+        ta.select();
+        copied = document.execCommand('copy');
+      } catch {
+        copied = false;
+      } finally {
+        ta.remove();
+        focus.focus({ preventScroll: true });
+      }
+    }
+    if (btn.dataset.copyPrompt !== key) return;
+    if (!copied) {
+      state.expanded[id] = true;
+      renderPromptTray(card);
+      status.textContent = root.dataset.lManual;
+      var preview = card.querySelector('.gal-prompt-preview');
+      if (document.activeElement === btn) {
+        preview.focus();
+        window.getSelection().selectAllChildren(preview);
+      }
+      return;
+    }
+    announce(L.copied);
+    btn.textContent = L.copied;
+    btn.classList.add('is-copied');
+    btn.copyTimer = setTimeout(function () {
+      btn.textContent = L.copy;
+      btn.classList.remove('is-copied');
+    }, 2000);
   }
 
   root.addEventListener('click', function (e) {
@@ -182,17 +231,14 @@
     if (!btn) return;
     if (btn.dataset.cat) {
       state.category = btn.dataset.cat;
-      applyFilterAndPaging();
+      saveView();
       return;
     }
-    if (btn.id === 'gal-load-more') {
-      state.shown = Math.min(cards.length, state.shown + PAGE_SIZE);
-      applyFilterAndPaging();
-      return;
-    }
-    if (btn.id === 'gal-show-all') {
-      state.shown = cards.length;
-      applyFilterAndPaging();
+    if (btn === loadMoreBtn || btn === showAllBtn) {
+      var first = cards[state.shown];
+      state.shown = btn === showAllBtn ? cards.length : Math.min(cards.length, state.shown + PAGE_SIZE);
+      saveView();
+      if (first) first.querySelector('a[href]').focus();
       return;
     }
     if (btn.dataset.togglePrompt) {
@@ -210,12 +256,12 @@
       return;
     }
     if (btn.dataset.copyPrompt) {
-      var cp = btn.dataset.copyPrompt.split(':');
-      copyPrompt(cp[0], Number(cp[1]) || 0);
+      copyPrompt(btn);
     }
   });
 
-  applyFilterAndPaging();
+  window.addEventListener('popstate', restoreView);
+  restoreView();
 
   fetch('/gallery/prompts.json')
     .then(function (r) { return r.json(); })

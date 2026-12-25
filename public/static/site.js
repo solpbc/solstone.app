@@ -19,3 +19,21 @@
         });
     });
 })();
+
+/* Only transfer public section names to the same page in another language.
+   Invitations carry private fragments and have their own picker. */
+(function () {
+    if (location.pathname.endsWith('/join')) return;
+    function syncLanguageLinks() {
+        const id = location.hash.slice(1);
+        const known = /^[a-z0-9_-]+$/i.test(id) && (document.getElementById(id) ||
+            document.getElementById(id.replace(/^connect-/, '')) ||
+            document.querySelector('.promise-row[data-row="' + id + '"]'));
+        document.querySelectorAll('.lang-picker a[hreflang]').forEach(link => {
+            link.hash = known ? id : '';
+        });
+    }
+    window.addEventListener('hashchange', syncLanguageLinks);
+    window.addEventListener('site-section', syncLanguageLinks);
+    syncLanguageLinks();
+})();
