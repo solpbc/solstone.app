@@ -3024,7 +3024,7 @@ site.integrate.searchresultskeepwhichagentsavedanote = 在搜索结果（包括�
 
 site.integrate.searchwithsummarysettotruecounts = { $slot-1 } 把 { $slot-2 } 设为 true 时改为统计而不列出结果：应用全部过滤条件后，统计最多 10,000 条记录的总匹配数、有匹配的天数、首末出现日期，以及按月与按种类的计数；{ $slot-3 } 表示计数提前停止。它不能与 { $slot-4 }、{ $slot-5 } 或 { $slot-6 } 并用。将 { $slot-6 } 设为 true 会返回更短的行，不带预览、描述以及人员和地点列表。将 { $slot-7 } 设为 { $slot-8 } 会每天保留最佳匹配，避免几天密集活动挤占其余较平静日子的结果。不做汇总统计时，每页返回 { $slot-9 } 和 { $slot-10 }（即当前页包含多少结果和天数）；{ $slot-11 } 说明是否可通过 { $slot-12 } 读取更多，{ $slot-13 } 说明还有更多匹配或搜索未能查完所有内容。使用查找过滤器时，{ $slot-14 } 也给出同样的字段。
 
-site.integrate.socialmedia = { $slot-1 }社交媒体{ $slot-2 }（授予为 social）：来自已连接的 Bluesky 和 Atmosphere 账户的公开帖子、回复、引用、转发、点赞和 Standard.site 文章及其附件。如果连接仅获准读取特定分面，它就只读取归档在那些分面里的内容。
+site.integrate.socialmedia = { $slot-1 }社交媒体{ $slot-2 }（授予为 social）：来自你已添加的社交媒体（如 Bluesky、Facebook 或 LinkedIn）的帖子、文章、图像、附件、评论、回应（如点赞）、你的好友、个人资料信息和其他活动。其中包括当时未设为公开的内容，以及你以后添加的任何社交媒体。聊天属于消息权限，日程属于日历权限。如果连接仅获准读取特定分面，它就只读取归档在那些分面里的内容。
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }共享记忆{ $slot-2 }：其他人在一个空间里与你共享的经历，与你自己的记忆分开存放。它们不能再被转分享；一旦开启这一项，只获准读取特定分面的连接仍会读到全部共享记忆。
 
 site.integrate.signin = 登录

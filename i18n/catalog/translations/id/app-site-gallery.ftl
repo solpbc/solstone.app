@@ -1682,7 +1682,7 @@ site.integrate.signin = masuk
 
 site.integrate.signinpairingoauthredirects = masuk: pemasangan, OAuth, pengalihan
 
-site.integrate.socialmedia = { $slot-1 }media sosial{ $slot-2 }, diberikan sebagai social: postingan publik, balasan, kutipan, posting ulang, suka, dan artikel Standard.site dari akun Bluesky dan Atmosphere yang terhubung, beserta lampirannya. saat koneksi hanya boleh membaca faset tertentu, koneksi hanya membaca item yang dikelompokkan di faset tersebut.
+site.integrate.socialmedia = { $slot-1 }media sosial{ $slot-2 }, diberikan sebagai social: postingan, artikel, gambar, lampiran, komentar, reaksi, orang-orang yang menjadi koneksi Anda, detail profil, dan aktivitas lain dari media sosial yang Anda tambahkan, seperti Bluesky, Facebook, atau LinkedIn. ini mencakup hal-hal yang saat itu tidak terbuka untuk umum serta media sosial apa pun yang Anda tambahkan nanti. obrolan tercakup dalam izin pesan, sedangkan acara tercakup dalam izin kalender. saat koneksi hanya boleh membaca faset tertentu, koneksi hanya membaca item yang dikelompokkan di faset tersebut.
 
 site.integrate.sometoolresultsincludealinkto = beberapa hasil alat menyertakan { $slot-1 } ke tempat itu di jurnal Anda. agen Anda dapat memberi Anda tautan tersebut saat merujuk ke aktivitas, orang, hari, acara kalender, atau rekaman. membukanya memerlukan versi aplikasi { $slot-2 } yang mendukung tautan jurnal; versi lebih lama dapat membuka aplikasi tanpa membuka tempat tersebut. tautan tidak memberikan izin untuk membaca jurnal Anda. { $slot-3 } tetap merupakan hal yang diteruskan agen ke alat.
 

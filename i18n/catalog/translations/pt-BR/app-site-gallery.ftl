@@ -1682,7 +1682,7 @@ site.integrate.signin = acesso
 
 site.integrate.signinpairingoauthredirects = acesso: pareamento, OAuth, redirecionamentos
 
-site.integrate.socialmedia = { $slot-1 }redes sociais{ $slot-2 }, concedidas como social: publicações, respostas, citações, reposts, curtidas e artigos do Standard.site de contas conectadas do Bluesky e do Atmosphere, mais os anexos. quando uma conexão só pode ler certas facetas, ela lê só os itens arquivados nessas facetas.
+site.integrate.socialmedia = { $slot-1 }redes sociais{ $slot-2 }, concedidas como social: posts, artigos, imagens, anexos, comentários, reações, suas conexões, dados de perfil e outras atividades das redes sociais que você adicionou, como Bluesky, Facebook ou LinkedIn. isso inclui o que não era público e qualquer rede social que você adicionar depois. a permissão de mensagens cobre as conversas e a de calendário, os eventos. quando uma conexão só pode ler certas facetas, ela lê só os itens arquivados nessas facetas.
 
 site.integrate.sometoolresultsincludealinkto = alguns resultados de ferramenta incluem um { $slot-1 } para esse lugar no seu diário. o seu agente pode dar esse link a você quando se refere a uma atividade, pessoa, dia, evento de calendário ou gravação. abrir precisa de uma versão do app { $slot-2 } que suporte links do diário; uma versão mais antiga pode abrir o app sem abrir o lugar. o link não dá permissão para ler o seu diário. { $slot-3 } ainda é o que o agente passa a uma ferramenta.
 
