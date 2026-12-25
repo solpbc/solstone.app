@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = అదే అకరణీయ ఆఫ్‌�
 
 site.brandlogo.sametipsamebasesame33arc = అదే కొన · అదే బేస్ · అదే 33° చాప
 
-site.brandlogo.selectedaligneddistinctringsollogo = ఎంచుకున్న అలైన్ చేసిన విభిన్న-రింగ్ sol లోగో
+site.brandlogo.selectedaligneddistinctringsollogo = ఎంచుకున్న అలైన్ చేసిన విభిన్న-రింగ్ solstone లోగో
 
 site.brandlogo.selectedcurve = ఎంచుకున్న వక్రం
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = కిరణానికి, రిం�
 
 site.brandlogo.thealigneddistinctring = అలైన్ చేసిన{ $slot-1 }విభిన్న రింగ్.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = అలైన్ చేసిన విభిన్న రింగ్ · sol లోగో నిర్మాణం
+site.brandlogo.thealigneddistinctringsollogoconstruction = అలైన్ చేసిన విభిన్న రింగ్ · solstone లోగో నిర్మాణం
 
 site.brandlogo.theanchorsstayfixedthesideslean = యాంకర్‌లు స్థిరంగా ఉంటాయి. పక్కలు లోపలికి వాలుతాయి.
 
@@ -2642,7 +2642,7 @@ site.home.r5true = ఇతర స్వరాలను మీరు బయట ఉ
 
 site.home.r6check = ఏ ఏజెంట్ కావాలో, అది ఏం చూడగలదో మీరే ఎంచుకుంటారు. అది చదివేది ఆ ఏజెంట్‌ను నడిపే సేవకు వెళుతుంది, మీ జర్నల్ { $slot-1 }ప్రతి అభ్యర్థన నమోదు{ $slot-2 }ను ఉంచుతుంది.
 
-site.home.r6true = మీరు కనెక్ట్ చేయనంత వరకు ఏదీ మీ జర్నల్‌ను చదవదు. మీరు కనెక్ట్ చేసిన ఏజెంట్ మీరు అనుమతించినది మాత్రమే చూస్తుంది, మీ జర్నల్‌లో ఉన్నదాన్ని మార్చదు లేదా తొలగించదు.
+site.home.r6true = మీరు కనెక్ట్ చేసే ఏజెంట్ మీరు అనుమతించినదాన్ని మాత్రమే చదవగలదు. అది తన సొంత నోట్‌లను సేవ్ చేయగలదు, కానీ మీ అసలు సమాచారాన్ని మార్చడం లేదా తొలగించడం దానికి సాధ్యం కాదు.
 
 site.home.r7check = ఇది మా { $slot-1 }articles of incorporation{ $slot-2 } (sol pbc యొక్క Colorado స్థాపన పత్రాలు)లో ఉంది. మా వ్యవస్థాపకుడు jeremie miller వ్యక్తిగత సంతకం లేకుండా దీన్ని సవరించడం సాధ్యం కాదు, మరియు ఆయన తర్వాత ఈ భాష మరింత బలపడగలదు మాత్రమే, ఎప్పటికీ బలహీనపడజాలదు.
 
@@ -2994,7 +2994,7 @@ site.integrate.n5persigninattempt20from = ఒక్కో సైన్ ఇన్
 
 site.integrate.nonetheownerpicksthegranton = ఏమీ లేదు. జర్నల్ యజమాని సమ్మతి పేజీలో అనుమతిని ఎంచుకుంటారు. మీ క్లయింట్ ఫలితాన్ని { $slot-1 } ద్వారా తెలుసుకుంటుంది.
 
-site.integrate.onlytheagentsownnotesand = ఏజెంట్ సొంత నోట్స్, దాని సూచనలు మాత్రమే. మీరు అంగీకరించే వరకు సూచనలు వేచి ఉంటాయి. మీ జర్నల్‌లో మరేదీ మార్చడం లేదా తొలగించడం ఏజెంట్‌కు సాధ్యం కాదు.
+site.integrate.onlytheagentsownnotesand = ఏజెంట్ తన సొంత నోట్‌లను, సూచనలను వెంటనే సేవ్ చేయగలదు. ఏ సూచనలను అమలు చేయాలో మీరే నిర్ణయిస్తారు. మీ అసలు సమాచారాన్ని మార్చడం లేదా తొలగించడం ఆ ఏజెంట్‌కు సాధ్యం కాదు.
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = సందేశాలు లేదా ఈమెయిల్‌లలో మీరు సంప్రదించిన వ్యక్తులు, మాట్లాడిన లేదా అక్కడ ఉన్న వ్యక్తుల నుండి వేరుగా జాబితా చేయబడతారు. ఎంటిటీలతో { $slot-1 } మొదటి పేజీలో వారు { $slot-4 }, { $slot-5 }కు జోడించబడకుండా { $slot-2 }, { $slot-3 } కలిగి ఉంటారు. వారిని { $slot-6 }లో లెక్కించరు. { $slot-7 }, { $slot-8 } ఇచ్చే కార్యకలాప వరుసలు వారిని { $slot-9 }లో జాబితా చేస్తాయి. { $slot-10 } ఫిల్టర్ కూడా వారిని అక్కడ కనుగొంటుంది.
 
@@ -3839,7 +3839,7 @@ site.pagegallery.showall = అన్నీ చూపండి:
 
 site.pagegallery.showing = చూపిస్తోంది:
 
-site.pagegallery.title = జర్నల్ నుంచి తయారైనవి | solstone
+site.pagegallery.title = జర్నల్ నుంచి తయారైనవి · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = మీ జర్నల్ కాపీ, బయటకు వెళ్లే ముందు ఎన్‌క్రిప్ట్ అయింది, దాన్ని మీరు మాత్రమే చదవగలరు.
 
@@ -4686,7 +4686,7 @@ site.features.lockbody = మీ డాష్‌బోర్డ్‌కు PIN �
 site.features.lockhead = మీ డాష్‌బోర్డ్ లాక్ చేయండి
 site.features.photosbody = మీ mac, iphone లేదా ipad లోని Photos లైబ్రరీని కనెక్ట్ చేయండి. యాప్ ముందుగా ఫోటో వివరాలను మాత్రమే చదువుతుంది, ఎంత వెనుకకు వెళ్ళాలో మీరే ఎంచుకుంటారు, మీ రోజుల నుండి తను ఎంచుకునే ఫోటోలను మాత్రమే మీ జర్నల్ తీసుకువస్తుంది. దాచిన ఫోటోలు ఎప్పుడూ చదవబడవు, మీ లైబ్రరీలో ఏదీ మారదు.
 site.features.photoshead = అన్నీ కాపీ చేయకుండానే మీ ఫోటో లైబ్రరీ
-site.features.sharingbody = Atmosphere ద్వారా మీ జర్నల్‌లోని ఒక అనుభవాన్ని ఒక వ్యక్తితో లేదా సమూహంతో పంచుకోండి. దానితో ఏమి వెళ్ళాలో ఎంచుకోండి, వ్యక్తులు, ప్రదేశాలు లేదా క్షణాలను మినహాయించండి, వెళ్ళే ముందు ప్రివ్యూ చూడండి. ఇతరులు మీతో పంచుకునేవి మీ సొంత జ్ఞాపకాల నుండి వేరుగా ఉంటాయి; మీరు పంచుకునేది మీ జర్నల్, Atmosphere హోస్ట్‌ల మధ్యనే వెళ్తుంది, sol pbc ద్వారా ఎప్పుడూ వెళ్ళదు.
+site.features.sharingbody = Atmosphere లో ఒక వ్యక్తితో లేదా సమూహంతో అనుభవం కాపీని పంచుకోండి. దానితో ఏమి వెళ్ళాలో ఎంచుకుని, పంపే ముందు ప్రివ్యూ చూడండి. పాల్గొంటున్న ఖాతాల సర్వర్‌లను నడిపే వ్యక్తులు కూడా ఆ పంచుకున్న కాపీని చదవగలరు.
 site.features.sharinghead = మీరు ఎంచుకున్న వ్యక్తులతో అనుభవాన్ని పంచుకోండి
 site.features.takeoutphotosbody = మొత్తం ఎగుమతిని కాపీ చేయకుండానే mac, windows లేదా linux లోని solstone యాప్‌లో Google Takeout ఆర్కైవ్ నుండి ఫోటోలను దిగుమతి చేయండి. యాప్ ZIP లేదా TGZ భాగాలను లేదా విప్పిన ఫోల్డర్‌ను ఉన్న చోటనే స్కాన్ చేస్తుంది, తను ఎంచుకున్న గుర్తుంచుకోదగ్గ ఫోటోలను మాత్రమే మీ జర్నల్ తీసుకువస్తుంది. మీ ప్రధాన కాపీగా మీ ఎగుమతి ఉన్న చోటనే ఉంటుంది.
 site.features.takeoutphotoshead = ఉన్న చోటనే స్కాన్ చేసే Google Takeout ఫోటోలు
@@ -4723,7 +4723,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **coding-agent skill:**
 site.features.listinginside = లోపల
 site.featuresbrowser.showingcount = { $count } సామర్థ్యాలను చూపిస్తోంది
 site.featuresbrowser.showingmany = __COUNT__ సామర్థ్యాలను చూపిస్తోంది
-site.featuresbrowser.showingzero = 0 సామర్థ్యాలను చూపిస్తోంది. చిన్న పదాన్ని, లేదా "ఏదైనా పరికరం" ప్రయత్నించండి.
+site.featuresbrowser.showingzero = ఏవీ సరిపోలలేదు. చిన్న పదాన్ని ప్రయత్నించండి లేదా ఫిల్టర్‌లను క్లియర్ చేయండి.
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 కోసం సుమారు { $size } GB
 
@@ -4753,3 +4753,52 @@ site.pagegallery.item32builder = Claude నిర్మించింది
 site.pagegallery.item32format = ఇంటరాక్టివ్ 3D నడక
 site.pagegallery.item32hook = William పనిచేసే నాటకశాలలో తెరవెనుక నుండి పై గ్యాలరీల వరకు నడవండి. ఏది ఆయన జర్నల్‌లోనిదో, ఏది బహిరంగ చరిత్రలోనిదో, ఏది ఊహించినదో ఒక లెన్స్ చూపిస్తుంది.
 site.pagegallery.item32title = థియేటర్, ఒక నడక
+site.install.examples = ఇక్కడ కొన్ని ఉదాహరణలు ఉన్నాయి. మీకు కనిపించేవి మీరు ఏ మూలాలను ఆన్ చేస్తారో దానిపై ఆధారపడి ఉంటాయి.
+site.install.androidpermissions = క్యాలెండర్, స్క్రీన్ షేరింగ్, ఇతర అనుమతులు
+site.install.iospermissions = మీరు ఫోటోలను లేదా క్యాలెండర్‌లను ఆన్ చేస్తే, మీ జర్నల్‌లోకి ఏమి వెళ్ళాలో మీరే ఎంచుకుంటారు.
+site.install.chatgpt = సెటప్ తర్వాత, మీ జర్నల్‌లో ఆలోచన తెరిచి, మీ ChatGPT ప్లాన్‌ను వాడటానికి సైన్ ఇన్ చేయండి. ప్రాసెస్ చేయాల్సిన సమాచారాన్ని మీ కంప్యూటర్ నేరుగా OpenAI కి పంపుతుంది. ChatGPT ను ఏజెంట్‌గా కనెక్ట్ చేయడం వేరే ఎంపిక.
+site.download.companions = వాచ్‌లు, బ్రౌజర్ ఎక్స్‌టెన్షన్‌లు
+site.download.bundled = apple watch యాప్, iphone యాప్‌తో పాటు వస్తుంది.
+site.download.pair = ఫోన్ యాప్, wear os యాప్ రెండింటినీ Google Play నుండి పొందండి లేదా రెండింటినీ నేరుగా మా నుండి పొందండి.
+site.features.related = మీ జర్నల్‌లో ఇవి కూడా
+site.features.reset = ఫిల్టర్‌లను క్లియర్ చేయండి
+site.features.locationtitle = లొకేషన్
+site.features.locationbody = మీరు ఎక్కడ ఉన్నారో గుర్తుంచుకోవడానికి మీ ఫోన్‌లో లొకేషన్‌ను ఆన్ చేయండి.
+site.features.glowtitle = గ్లో
+site.features.glowbody = మీ జర్నల్‌లో ఒక ఆలోచనను మాట్లాడి చెప్పడానికి లేదా టైప్ చేయడానికి గ్లో తెరవండి.
+site.features.tiletitle = టైల్‌లు
+site.features.tilebody = మీ జర్నల్ కోసం ఏజెంట్ టైల్‌ను సూచించగలదు. దాన్ని చేర్చాలో లేదో మీరే నిర్ణయిస్తారు.
+site.features.importtitle = LinkedIn, Messenger
+site.features.importbody = మీ జర్నల్‌లో దిగుమతులు తెరవండి. మీ LinkedIn ఎగుమతి కోసం LinkedIn ను లేదా మీ Facebook ఎగుమతిలోని Messenger చాట్‌ల కోసం Facebook ను ఎంచుకుని, ఆపై ZIP ను అప్‌లోడ్ చేయండి.
+site.features.sharingguide = పంచుకోవడం ఎలా పనిచేస్తుంది
+site.features.storebuilds = iphone, ipad లలో బ్రెజిలియన్ పోర్చుగీస్ భాష TestFlight లో ఉంది. App Store వెర్షన్‌లో అది ఇంకా లేదు.
+site.features.watchbuilds = wear os కోసం నేరుగా డౌన్‌లోడ్ చేసే వెర్షన్, Google Play లో ఉన్న దానికంటే ముందుండవచ్చు.
+site.integrate.choices = ChatGPT లోని solstone ప్లగిన్ కోసం మీకు solstone.me చిరునామా అవసరం. మీ సొంత డొమైన్ ద్వారా వెబ్‌లో ChatGPT లేదా Claude ను కూడా కనెక్ట్ చేయవచ్చు. మీ ఏజెంట్, మీ జర్నల్ ఉన్న కంప్యూటర్‌లోనే నడుస్తుంటే నేరుగా కనెక్ట్ చేయవచ్చు.
+site.integrate.activity = చర్య
+site.pagegallery.manual = ప్రాంప్ట్‌ను కాపీ చేయలేకపోయింది. కింద ఉన్న వచనాన్ని ఎంచుకుని కాపీ చేయండి.
+site.pagegallery.audience = మీ సొంత జర్నల్‌తో ప్రాంప్ట్‌ను ప్రయత్నించినప్పుడు, మీ ఏజెంట్ చదివేది ఆ ఏజెంట్‌ను నడిపే సేవకు వెళుతుంది.
+site.pagegallery.permissions = మీ ఏజెంట్ ఏమి చదవగలదో ఎంచుకోండి
+site.pagegallery.credit = William కల్పిత జర్నల్
+site.pagegallery.original = అసలు ప్రతిని డౌన్‌లోడ్ చేయండి
+site.blog.current = ప్రస్తుత సూచనల కోసం చూస్తున్నారా?
+site.tech.markname = జర్నల్ మార్క్
+site.tech.demojournal = William డెమో జర్నల్
+site.tech.purpose = ఏది ప్రైవేట్‌గా ఉంటుందో పరీక్షించండి, మీ బ్రౌజర్‌లో టూల్స్ ప్రయత్నించండి లేదా William జర్నల్‌లో ఒక క్షణాన్ని అనుసరించండి.
+site.releases.jump = వెర్షన్‌కు వెళ్ళండి
+site.releases.back = అన్ని వెర్షన్‌లకు తిరిగి వెళ్ళండి
+site.releases.english = పూర్తి రిలీజ్ నోట్స్ ఇంగ్లీష్‌లో ఉన్నాయి.
+site.releases.memories = మీరు ఒక జ్ఞాపకాన్ని లేదా ఒకేసారి కొన్ని జ్ఞాపకాలను తొలగించవచ్చు.
+site.releases.macname = మీ ఏజెంట్ కోసం ఉన్న సూచనలు ఇప్పుడు యాప్ పూర్తి పేరును వాడతాయి.
+site.releases.bundled = జర్నల్ యాప్‌లో అప్‌డేట్ చేసిన జర్నల్ ఉంది.
+site.releases.portuguese = బ్రెజిలియన్ పోర్చుగీస్ ఇప్పుడు అందుబాటులో ఉంది.
+site.releases.retry = టైల్ తెరుచుకోకపోతే, మీరు వెంటనే మళ్ళీ ప్రయత్నించవచ్చు.
+site.releases.restore = జర్నల్ 2.0.120 లేదా ఆ తర్వాత వెర్షన్‌తో, మీరు వదిలి వెళ్ళిన పేజీని యాప్ మళ్ళీ తెరవగలదు.
+site.releases.short = చిన్న ఆడియో క్లిప్‌లు ఇప్పుడు వాటి నిజమైన నిడివిని చూపుతాయి.
+site.integrate.ownchat = మీ సొంత డొమైన్ ఉంటే, ChatGPT లో మీ జర్నల్ చిరునామాను కస్టమ్ MCP సర్వర్‌గా చేర్చండి.
+site.releases.watchchannels = డిసెంబర్ 25న, wear os కోసం వెర్షన్ 1.0.3 ను Google Play అందించింది. వెర్షన్ 1.0.7 నేరుగా మా నుండి అందుబాటులో ఉండేది.
+site.features.glowlink = గ్లో తెరవడం ఎలా
+site.pagegallery.care = ఈ కృతి గురించి
+site.pagegallery.filterrows = వరుసలను ఫిల్టర్ చేయండి
+site.pagegallery.sleepchart = నిద్ర, శక్తి
+site.pagegallery.day = రోజు
+site.pagegallery.month = నెల

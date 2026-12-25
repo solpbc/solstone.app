@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = 相同的无理数偏移
 
 site.brandlogo.sametipsamebasesame33arc = 相同的尖端 · 相同的底 · 相同的 33° 弧
 
-site.brandlogo.selectedaligneddistinctringsollogo = 选定的、对齐的独立环 sol 标志
+site.brandlogo.selectedaligneddistinctringsollogo = 选定的、对齐的独立环 solstone 标志
 
 site.brandlogo.selectedcurve = 选定的曲线
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = 射线与环之间的空隙
 
 site.brandlogo.thealigneddistinctring = 对齐的{ $slot-1 }独立环。
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = 对齐的独立环 · sol 标志构造
+site.brandlogo.thealigneddistinctringsollogoconstruction = 对齐的独立环 · solstone 标志构造
 
 site.brandlogo.theanchorsstayfixedthesideslean = 锚点保持固定。两侧向内倾。
 
@@ -2642,7 +2642,7 @@ site.home.r5true = 你可以排除其他人的声音。
 
 site.home.r6check = 由你挑选智能体并决定它能看什么。它读到的内容会发往运行该智能体的服务，而你的 journal 会保留{ $slot-1 }每一次请求的记录{ $slot-2 }。
 
-site.home.r6true = 除非你连接，否则没有任何东西能读你的 journal。你连接的智能体只能看到你允许的内容，不能更改或删除你 journal 里的内容。
+site.home.r6true = 你连接的智能体只能读取你允许的内容。它可以保存自己的笔记，但不能更改或删除你的原始内容。
 
 site.home.r7check = 这一点写在我们的 { $slot-1 }articles of incorporation{ $slot-2 } 里。没有我们创始人 jeremie miller 本人的签名就不能修改，在他之后，这些文字只能变得更强，绝不能变得更弱。
 
@@ -2994,7 +2994,7 @@ site.integrate.n5persigninattempt20from = 每次登录尝试 5 次。同一来�
 
 site.integrate.nonetheownerpicksthegranton = 无。拥有者在同意页上选择访问权限，你的客户端通过 { $slot-1 } 得知结果。
 
-site.integrate.onlytheagentsownnotesand = 只有智能体自己的笔记和建议，它们会等你接受。智能体不能更改或删除你的 journal 里的其他任何内容。
+site.integrate.onlytheagentsownnotesand = 智能体可以立即保存自己的笔记和建议。由你决定应用哪些建议。智能体不能更改或删除你的原始内容。
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = 你在消息或电子邮件里通信过的人，与说过话或在场的人分开列出。在带有实体的 { $slot-1 } 的第一页上，他们带有 { $slot-2 } 和 { $slot-3 }，而不是加入 { $slot-4 } 和 { $slot-5 }，也不计入 { $slot-6 }。来自 { $slot-7 } 和 { $slot-8 } 的活动行把他们列在 { $slot-9 }，{ $slot-10 } 过滤器也能在那里找到他们。
 
@@ -3839,7 +3839,7 @@ site.pagegallery.showall = 显示全部
 
 site.pagegallery.showing = 当前显示
 
-site.pagegallery.title = 从一份 journal 诞生 | solstone
+site.pagegallery.title = 从一份 journal 诞生 · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = journal 的副本会在发出前加密，只有你能读取。
 
@@ -4685,7 +4685,7 @@ site.features.lockbody = 为你的仪表盘设置 PIN 码，或在 mac、windows
 site.features.lockhead = 锁定你的仪表盘
 site.features.photosbody = 连接 mac、iphone 或 ipad 上的“照片”图库。应用会先仅读取照片信息，由你选择回溯多久，你的 journal 只会收进它从你的每一天里挑选出的照片。隐藏的照片绝不会被读取，你图库里的任何内容都不会改变。
 site.features.photoshead = 你的照片图库，无需全部复制
-site.features.sharingbody = 通过 Atmosphere 与某个人或群组分享你的 journal 中的一段经历。你可以选择附带哪些内容，排除人物、地点或时刻，并在发送前预览。其他人与你共享的内容会与你自己的记忆分开存放；你分享的内容只在你的 journal 和 Atmosphere 主机之间传输，绝不经过 sol pbc。
+site.features.sharingbody = 在 Atmosphere 上将一段经历的副本分享给某个人或群组。选择要附带的内容，并在发送前预览。运营各参与账户服务器的人也可以读取这份已分享的副本。
 site.features.sharinghead = 与你选择的人分享一段经历
 site.features.takeoutphotosbody = 在 mac、windows 或 linux 的 solstone 应用中从 Google Takeout 存档导入照片，无需复制整个导出文件。应用会原地扫描 ZIP 或 TGZ 分卷或已解压的文件夹，你的 journal 只会收进它挑选出的值得纪念的照片。你的导出文件会留在原处作为主副本。
 site.features.takeoutphotoshead = Google Takeout 照片，原地扫描
@@ -4722,7 +4722,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **编程智能体 skill
 site.features.listinginside = 项
 site.featuresbrowser.showingcount = 显示 { $count } 项能力
 site.featuresbrowser.showingmany = 显示 __COUNT__ 项能力
-site.featuresbrowser.showingzero = 显示 0 项能力。试试更短的词，或“任何设备”。
+site.featuresbrowser.showingzero = 没有匹配项。试试更短的词，或清除过滤条件。
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 版约 { $size } GB
 
@@ -4752,3 +4752,52 @@ site.pagegallery.item32builder = 由 Claude 制作
 site.pagegallery.item32format = 交互式 3D 漫步
 site.pagegallery.item32hook = 漫步威廉工作的剧场，从后台一路走到上层楼座。通过滤镜即可查看哪些来自他的 journal、哪些来自公开历史、哪些出于想象。
 site.pagegallery.item32title = 剧院漫步
+site.install.examples = 以下是一些示例。具体会看到什么，取决于你打开了哪些来源。
+site.install.androidpermissions = 日历、屏幕共享和其他权限
+site.install.iospermissions = 如果你打开照片或日历，由你选择哪些内容进入你的 journal。
+site.install.chatgpt = 完成首次设置后，在你的 journal 中打开思考，登录后即可使用你的 ChatGPT 方案。你的电脑会将需要处理的内容直接发送给 OpenAI。将 ChatGPT 作为智能体连接是另一个单独的选项。
+site.download.companions = 手表和浏览器扩展
+site.download.bundled = apple watch 应用随 iphone 应用一同提供。
+site.download.pair = 手机应用和 wear os 应用都从 Google Play 获取，或都直接从我们这里获取。
+site.features.related = 你的 journal 里还有
+site.features.reset = 清除过滤条件
+site.features.locationtitle = 位置
+site.features.locationbody = 在手机上打开位置，即可记住你去过的地方。
+site.features.glowtitle = glow
+site.features.glowbody = 打开 glow，说出想法或输入到你的 journal。
+site.features.tiletitle = 卡片
+site.features.tilebody = 智能体可以为你的 journal 建议一张卡片。由你决定是否添加。
+site.features.importtitle = LinkedIn 和 Messenger
+site.features.importbody = 在你的 journal 中打开导入。要导入 LinkedIn 导出文件，选择 LinkedIn；要导入 Facebook 导出文件中的 Messenger 聊天记录，选择 Facebook，然后上传 ZIP 文件。
+site.features.sharingguide = 分享如何运作
+site.features.storebuilds = 在 iphone 和 ipad 上，巴西葡萄牙语已在 TestFlight 中提供。App Store 版本目前还没有。
+site.features.watchbuilds = wear os 的直接下载版可能超前于 Google Play 上的版本。
+site.integrate.choices = 要在 ChatGPT 中使用 solstone 插件，你需要 solstone.me 地址。你也可以通过自己的域名连接网页版的 ChatGPT 或 Claude。如果你的智能体与 journal 运行在同一台电脑上，可以直接连接。
+site.integrate.activity = 操作
+site.pagegallery.manual = 无法复制提示词。选中下方文字并复制。
+site.pagegallery.audience = 用你自己的 journal 尝试提示词时，智能体读取的内容会发往运行该智能体的服务。
+site.pagegallery.permissions = 选择智能体可以读取的内容
+site.pagegallery.credit = 威廉的虚构 journal
+site.pagegallery.original = 下载原始文件
+site.blog.current = 在找当前的说明吗？
+site.tech.markname = journal 标记
+site.tech.demojournal = 威廉的演示 journal
+site.tech.purpose = 测试哪些内容保持私密，在浏览器中试用工具，或在威廉的 journal 中顺着一个时刻一路看下去。
+site.releases.jump = 跳转到某个版本
+site.releases.back = 返回所有版本
+site.releases.english = 完整发布说明为英文。
+site.releases.memories = 你可以一次删除一条或多条记忆。
+site.releases.macname = 给智能体的说明现在使用应用的完整名称。
+site.releases.bundled = journal 应用包含更新后的 journal。
+site.releases.portuguese = 现已提供巴西葡萄牙语。
+site.releases.retry = 如果卡片打开失败，你可以立即重试。
+site.releases.restore = 使用 journal 2.0.120 或更高版本时，应用可以重新打开你离开时的页面。
+site.releases.short = 短音频片段现在会显示实际时长。
+site.integrate.ownchat = 使用自己的域名时，在 ChatGPT 中将你的 journal 地址添加为自定义 MCP 服务器。
+site.releases.watchchannels = 12月25日，Google Play 为 wear os 提供了 1.0.3 版本。当时可直接从我们这里获取 1.0.7 版本。
+site.features.glowlink = 如何打开 glow
+site.pagegallery.care = 关于这件作品
+site.pagegallery.filterrows = 过滤行
+site.pagegallery.sleepchart = 睡眠与精力
+site.pagegallery.day = 日
+site.pagegallery.month = 月

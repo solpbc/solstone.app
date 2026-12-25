@@ -156,7 +156,7 @@
                             <dt>protocol</dt><dd>MCP over Streamable HTTP, protocol 2025-11-25, 2025-06-18 or 2025-03-26. POST JSON-RPC and get JSON back. <code>initialize</code> returns an <code>Mcp-Session-Id</code> and answers with the version your client asks for, or 2025-11-25 when it asks for one the journal doesn't support. send that version as <code>MCP-Protocol-Version</code> on each later request; an unsupported one gets 400. DELETE ends the session.</dd>
                             <dt>sign-in</dt><dd>OAuth 2.1 hosted by the journal (PKCE S256), or a key you create for a script</dd>
                             <dt>offers</dt><dd>journal reads, the agent's own notes and its suggestions, and the pictures and audio clips it may see as MCP resources. no prompts, no resource subscriptions, no event stream, no stdio.</dd>
-                            <dt>writes</dt><dd>only the agent's own notes and its suggestions, which wait for you to accept them. an agent can't change or delete anything else in your journal.</dd>
+                            <dt>writes</dt><dd>an agent can save its own notes and suggestions right away. you decide which suggestions to apply. the agent can't change or delete your original material.</dd>
                         </dl>
                     </section>
 

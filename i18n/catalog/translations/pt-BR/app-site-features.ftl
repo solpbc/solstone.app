@@ -276,7 +276,7 @@ site.brandlogo.sameirrationaloffset = mesmo deslocamento irracional
 
 site.brandlogo.sametipsamebasesame33arc = mesma ponta · mesma base · mesmo arco de 33°
 
-site.brandlogo.selectedaligneddistinctringsollogo = logotipo sol selecionado, alinhado, de anel distinto
+site.brandlogo.selectedaligneddistinctringsollogo = logotipo solstone selecionado, alinhado, de anel distinto
 
 site.brandlogo.selectedcurve = curva selecionada
 
@@ -308,7 +308,7 @@ site.brandlogo.theairbetweenrayandring = o ar entre o raio e o anel
 
 site.brandlogo.thealigneddistinctring = o anel distinto{ $slot-1 }alinhado.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = o anel distinto alinhado · construção do logotipo sol
+site.brandlogo.thealigneddistinctringsollogoconstruction = o anel distinto alinhado · construção do logotipo solstone
 
 site.brandlogo.theanchorsstayfixedthesideslean = as âncoras ficam fixas. os lados se inclinam para dentro.
 
@@ -882,7 +882,7 @@ site.features.seeitinajournaltheways = veja num diário: as formas como um agent
 
 site.features.seeitinajournalyourjournal.v2 = veja num diário: o relato do seu diário sobre notas de um cofre do { $slot-1 }
 
-site.features.sharingbody = compartilhe uma vivência do seu diário com uma pessoa ou um grupo pelo Atmosphere. escolha o que vai junto, deixe de fora pessoas, lugares ou momentos, e veja uma prévia antes de enviar. o que outras pessoas compartilham com você fica separado das suas próprias lembranças, e o que você compartilha vai entre o seu diário e os hosts do Atmosphere, nunca passando por sol pbc.
+site.features.sharingbody = compartilhe uma cópia de uma vivência com uma pessoa ou um grupo no Atmosphere. escolha o que vai junto e veja uma prévia antes de enviar. as pessoas que operam os servidores das contas participantes também podem ler a cópia compartilhada.
 
 site.features.sharinghead = compartilhe uma vivência com as pessoas que você escolhe
 
@@ -1096,7 +1096,7 @@ site.featuresbrowser.showingcount = mostrando { $count } capacidades
 
 site.featuresbrowser.showingmany = mostrando __COUNT__ capacidades
 
-site.featuresbrowser.showingzero = mostrando 0 capacidades. tente uma palavra mais curta, ou "qualquer dispositivo".
+site.featuresbrowser.showingzero = nenhuma correspondência. tente uma palavra mais curta ou limpe os filtros.
 
 site.featuresbrowser.tryashorterwordoranydevice = . tente uma palavra mais curta, ou "qualquer dispositivo".
 
@@ -2401,3 +2401,36 @@ site.features.codingsessionshead = suas sessões do Claude Code e do Codex
 site.features.lunchmoneybody = conecte o Lunch Money com o seu próprio token de API e escolha quais contas entram. todo o seu histórico chega do mais recente para o mais antigo, cada lançamento fica na própria data, e os novos e os editados vêm em seguida. seu diário nunca altera nada no Lunch Money e não mostra totais, orçamentos nem tendências. os resumos deixam os valores de fora, e um agente só vê valores se você permitir isso.
 
 site.features.lunchmoneyhead = seus lançamentos do Lunch Money
+site.install.examples = aqui estão alguns exemplos. o que você vê depende das fontes que você ativar.
+site.install.androidpermissions = calendário, compartilhamento de tela e outras permissões
+site.install.iospermissions = se ativar fotos ou calendários, você escolhe o que vai para o seu diário.
+site.install.chatgpt = depois da configuração inicial, abra pensamento no seu diário e entre para usar o seu plano do ChatGPT. o seu computador envia o material que precisa processar diretamente para a OpenAI. conectar o ChatGPT como agente é uma escolha separada.
+site.download.companions = relógios e extensões de navegador
+site.download.bundled = o app para apple watch vem junto com o app para iphone.
+site.download.pair = obtenha tanto o app do celular quanto o app para wear os no Google Play, ou os dois diretamente da gente.
+site.features.related = também no seu diário
+site.features.reset = limpar filtros
+site.features.locationtitle = localização
+site.features.locationbody = ative a localização no seu celular para lembrar onde você esteve.
+site.features.glowtitle = glow
+site.features.glowbody = abra o glow para falar ou digitar um pensamento no seu diário.
+site.features.tiletitle = tiles
+site.features.tilebody = um agente pode sugerir um tile para o seu diário. você decide se quer adicionar ou não.
+site.features.importtitle = LinkedIn e Messenger
+site.features.importbody = abra importações no seu diário. escolha LinkedIn para a sua exportação do LinkedIn ou Facebook para as conversas do Messenger na sua exportação do Facebook e depois envie o ZIP.
+site.features.sharingguide = como funciona o compartilhamento
+site.features.storebuilds = no iphone e no ipad, o português do Brasil está no TestFlight. a versão da App Store ainda não tem.
+site.features.watchbuilds = o download direto para wear os pode estar à frente do Google Play.
+site.blog.current = procurando as instruções atuais?
+site.releases.jump = ir para uma versão
+site.releases.back = voltar para todas as versões
+site.releases.english = as notas de versão completas estão em inglês.
+site.releases.memories = você pode excluir uma lembrança ou várias de uma vez.
+site.releases.macname = as instruções para o seu agente agora usam o nome completo do app.
+site.releases.bundled = o app do diário inclui o diário atualizado.
+site.releases.portuguese = o português do Brasil já está disponível.
+site.releases.retry = se um tile não abrir, você pode tentar novamente na hora.
+site.releases.restore = com o journal 2.0.120 ou posterior, o app pode reabrir a página em que você estava.
+site.releases.short = clipes de áudio curtos agora mostram a duração real.
+site.releases.watchchannels = em 25 de dezembro, o Google Play oferecia a versão 1.0.3 para wear os. a versão 1.0.7 estava disponível diretamente da gente.
+site.features.glowlink = como abrir o glow
