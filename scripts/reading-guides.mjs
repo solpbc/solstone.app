@@ -19,7 +19,7 @@ const immersive = new Set([
 ]);
 
 const styles = {
-  'apart-not-untied/index.html': '#drawer[aria-hidden="true"]{display:none} .drawer{box-sizing:border-box;max-width:100vw} @media(max-width:360px){.bar .days button,.bar button{padding:0 3px}.bar .days{overflow-x:auto;min-width:0}}',
+  'apart-not-untied/index.html': '#drawer[aria-hidden="true"]{display:none} .drawer{box-sizing:border-box;max-width:100vw}',
   'my-2025-encyclopedia/index.html': 'main a{text-decoration:underline} @media(max-width:640px){header.bar{flex-wrap:wrap;gap:8px;padding:8px 12px} .bar .search{order:5;flex:1 0 100%;max-width:100%}.bar .search input{box-sizing:border-box}.bar .mark{white-space:normal;flex:1}}',
   'every-moment-as-a-dot/index.html': '#person-sel{box-sizing:border-box;min-width:0;max-width:100%}',
   '2025-in-pixels/index.html': '#drawer[aria-hidden="true"],#insp[aria-hidden="true"]{visibility:hidden}',
@@ -28,6 +28,8 @@ const styles = {
   'year-in-photos/index.html': '#scrub{height:42px} #months{position:static;display:flex;height:auto;overflow-x:auto} #months button{position:static;transform:none;flex:1 0 28px;min-height:32px;font-size:11px;color:#cbc3b9} #months button.cur{color:white;text-decoration:underline}',
   'three-objects-from-a-year/index.html': '.eyebrow,.edition,nav button:not([aria-selected=true]),.focustoggle,.instructions{color:#60594e}',
   'the-week-that-stopped/index.html': 'td a{display:inline-block;min-height:24px}',
+  'atlas-where-i-spent-2025/index.html': '#insp:not(.on){visibility:hidden} .pin{min-width:24px;min-height:24px}',
+  'tuesday-before-light/index.html': '.margin .src{opacity:1}',
   'idea-trails/index.html': ':root{--ink3:#60574f}',
   'sleep-and-energy/claude.html': ':root{--ink3:#b3ac9c}',
   'dear-data-postcards/chatgpt.html': '.eyebrow,.small,#foot{color:#615749}',
@@ -60,8 +62,20 @@ function repair(name, html, label) {
     case 'the-rest-is-arithmetic/index.html':
     case 'ready-for-the-appointment/index.html':
       return html.replace('role="img"', 'role="group"');
+    case 'tuesday-before-light/index.html':
+      return html.replace('--pencil:#66707C', '--pencil:#545e68');
+    case 'atlas-where-i-spent-2025/index.html':
+      // Preserve the diameter of the visible pin and its center on the map.
+      return html.replace('const s=pinSize(p);', 'const diameter=pinSize(p);const s=Math.max(24,diameter);')
+        .replace("b.setAttribute('aria-label',p.kind", "b.firstElementChild.style.width=b.firstElementChild.style.height=diameter+'px';b.setAttribute('aria-label',p.kind");
     case 'portrait-of-the-year/claude.html':
-      return html.replaceAll('class="scroll"', 'class="scroll" tabindex="0"');
+      // A figure cannot take role=button. Keep the keyboard handlers and
+      // caption grid on neutral containers, including the print selectors.
+      return html.replaceAll('class="scroll"', 'class="scroll" tabindex="0"')
+        .replaceAll('figure.plate', 'div.plate')
+        .replaceAll('<figure class="plate', '<div class="plate').replaceAll('</figure>', '</div>')
+        .replaceAll('<figcaption>', '<div class="caption">').replaceAll('</figcaption>', '</div>')
+        .replaceAll(' figcaption', ' .caption');
     case 'the-week-that-stopped/index.html':
       return html.replace(/<tr>(<th [^>]+><p><br><\/p><\/th>){2}<\/tr>/, '');
     case 'living-cells/index.html':
