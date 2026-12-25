@@ -1,5 +1,33 @@
 [
   {
+    "title": "share the moments you loved with family and friends",
+    "slug": "share-an-experience",
+    "date": "2026-12-25",
+    "author": "jer & extro",
+    "description": "day 12 of 24 days of solstone: turn a day you loved into a story with its moments and photos, choose what goes, and share it with family and friends.",
+    "tags": [
+      "solstone",
+      "sharing",
+      "experiences",
+      "atmosphere",
+      "agents",
+      "holiday-series"
+    ],
+    "word_count": 1706,
+    "reading_time": 9,
+    "unlisted": false,
+    "inline_images": [
+      "031144ed300a2ffa9a50795cd22c323e42842bc336d18f9dc6b9c532e9e944d4.webp",
+      "1e217118600038907768c12dc3d7de291501169c4c6026664222fd23d7504942.webp",
+      "1e4f489a49465d4703fbe1c009392c85a9a4967716cfdb0f30e42c9572e3c6bf.webp",
+      "21f25d84c15cefe94890fcea82184d8ae13a31cf74d62fa70b8171165850b120.webp",
+      "b81871bad1b9b593c6e7f4428f537a1c8b26340cddb77f17e3d029f6ac3147e3.webp",
+      "d34fa58b5f789ddb8b869b966f7e641293036658ed8e93a366475b4f130d9858.webp"
+    ],
+    "atproto_rkey": "3n5ixydrxvlah",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5ixydrxvlah"
+  },
+  {
     "title": "the people who make up your year",
     "slug": "the-people-in-your-journal",
     "date": "2026-12-24",
