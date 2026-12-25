@@ -842,10 +842,10 @@
     } else if (mode === "solstone-me") {
       lt.textContent = "solstone.me SNI passthrough (optional $5/yr remote address)";
       rt.textContent = "distinct from paired-device mTLS";
-      vis.textContent = "TLS ClientHello SNI: k7m4p6q2.solstone.me (8 random characters)\nedge sees: client IP, hostname, connection times, byte counts\nTLS terminates on William's computer (private key stays on desk)";
+      vis.textContent = "TLS ClientHello SNI: k7m4p6q2.solstone.me (8 random characters)\nedge sees: client IP, hostname, connection times, byte counts\nTLS terminates on William's computer (the edge never gets the private key)";
       hid.textContent = "sol pbc's edge (spl-bridge) forwards opaque TLS bytes without decrypting.\nOAuth 2.1 tokens and MCP JSON-RPC responses stay encrypted to William's desk.\nnote: Let's Encrypt certs appear in public Certificate Transparency logs.";
       st.className = "status-banner ok";
-      st.innerHTML = '<span class="ev-label illus">illustrated protocol boundary:</span> <code>solstone.me</code> mints eight random characters (nothing of your name in it) and uses ordinary HTTPS/SNI passthrough for external MCP agents like Claude. TLS terminates on William\'s desk; the certificate private key never leaves his machine.';
+      st.innerHTML = '<span class="ev-label illus">illustrated protocol boundary:</span> <code>solstone.me</code> mints eight random characters (nothing of your name in it) and uses ordinary HTTPS/SNI passthrough for external MCP agents like Claude. TLS terminates on William\'s desk, where his journal makes the certificate\'s private key. sol pbc\'s edge never gets it.';
     } else if (mode === "push") {
       lt.textContent = "what push infrastructure receives";
       rt.textContent = "what stays unreadable to push hops";
