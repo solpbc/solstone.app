@@ -855,9 +855,9 @@ account.portal.all = စုစုပေါင်း
 
 account.portal.arein = ခုစလုံး ပါရှိရာ:
 
-account.portal.article8ofourarticlesofincorporation = articles of incorporation ထဲက Article 8
+account.portal.article8ofourarticlesofincorporation = articles of incorporation ပါ Article 8
 
-account.portal.articleiiiofthebylaws = bylaws ထဲက Article III
+account.portal.articleiiiofthebylaws = bylaws ပါ Article III
 
 account.portal.asoffturn = ကို ပိတ်ထားသည်ဟု ပြနေသေးလျှင်
 
@@ -1460,7 +1460,7 @@ account.services.offuntilyouturnitonturn = ဖွင့်မှသာ အသက
 
 account.services.on2 = ဖွင့်ထားသည်
 
-account.services.onhardwaresolpbcruns = { $slot-1 } လည်ပတ်ပေးသည့် ဟာ့ဒ်ဝဲပေါ်မှာ
+account.services.onhardwaresolpbcruns = { $slot-1 } လည်ပတ်ပေးသည့် ဟာ့ဒ်ဝဲပေါ်တွင်
 
 account.services.onsamewifioroveryourown = wifi တစ်ခုတည်းပေါ်တွင်ဖြစ်စေ၊ ကိုယ်ပိုင် vpn မှတစ်ဆင့်ဖြစ်စေ စက်များက ဂျာနယ်ကို တိုက်ရိုက် ချိတ်ဆက်သည်။ { $slot-1 } လုံးဝ မပါဝင်ပါ။
 

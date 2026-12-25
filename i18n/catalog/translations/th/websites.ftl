@@ -168,7 +168,7 @@ site.brand.solstoneapplockup = ชุดจัดวางตราและช�
 
 site.brand.solstoneapplockupwhite = ชุดจัดวางตราและชื่อ { $slot-1 } สีขาว
 
-site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
+site.brand.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
 site.brand.solstonelogo = โลโก้ { $slot-1 }
 
@@ -1058,7 +1058,7 @@ site.brandsystem.thesolarinstrumentinklinesoncream = เครื่องบอ
 
 site.brandsystem.thesolarinstrumentisachartof = เครื่องบอกเวลาจากดวงอาทิตย์เป็นแผนภาพเส้นทางจริงของดวงอาทิตย์เหนือ denver ตลอดปี โลโก้อยู่ที่จุดเหนือศีรษะบนสุดของท้องฟ้า
 
-site.brandsystem.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ
+site.brandsystem.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ
 
 site.brandsystem.thesolstonebrandsystemthenumbersthe = ระบบแบรนด์ { $slot-1 } ครอบคลุมตัวเลข สีและพื้นหลัง เส้นแบบเดียว เครื่องบอกเวลาจากดวงอาทิตย์ ลายพื้น โลโก้ตามช่วงเวลา ตัวอักษรของแบรนด์ และแบบอักษร หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
 
@@ -2586,7 +2586,7 @@ site.index.readthecode = อ่านโค้ด
 
 site.index.solpbcacompanyofone = { $slot-1 } บริษัทคนเดียว
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ ติดตั้ง { $slot-3 } บนอุปกรณ์ของคุณเอง journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ เป็นความจำแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก ให้เอเจนต์ที่คุณใช้ทำงานจากข้อมูลในนั้นได้ ติดตั้ง { $slot-3 } บนอุปกรณ์ของคุณเอง journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
 site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว สิ่งที่คุณแชร์จะเข้าไปใน journal บนอุปกรณ์ของคุณ และเป็นของคุณเอง โอเพนซอร์สโดย { $slot-2 }
 
@@ -2946,7 +2946,7 @@ site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } �
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [แผนงาน]({ $slot-1 } สิ่งที่วางแผนไว้ถัดไป
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว เป็นโอเพนซอร์ส สร้างโดย { $slot-3 } journal อยู่บน { $slot-4 } แบบ x86_64 (Intel หรือ AMD) หรือ arm64 และอยู่ในแอป journal บน mac แบบ arm64 (Apple silicon) ที่ใช้ { $slot-5 } 15 ขึ้นไป บน { $slot-6 } journal ติดตั้งแยกสำหรับแต่ละบัญชี บน PC แบบ x86_64 (Intel หรือ AMD) ที่ใช้ { $slot-7 } 10 (22H2) หรือ 11 ให้ดาวน์โหลด { $slot-8 } หากเป็น PC แบบ arm64 ที่ใช้ { $slot-9 } 11 ให้ดาวน์โหลด { $slot-10 } เรียกตัวติดตั้ง แล้วเปิด journal จากเมนูเริ่มเพื่อตั้งค่า บน { $slot-11 } journal มาเป็นชุดไฟล์ที่ครบในตัว ใช้ { $slot-12 } จัดการ ตัวติดตั้งตรวจลายเซ็นรุ่นด้วย { $slot-13 } และดาวน์โหลดรุ่นที่กำหนดไว้หากยังไม่มี journal ต้องใช้รันไทม์ { $slot-14 } ({ $slot-15 }, { $slot-16 } หรือ { $slot-17 }) ติดตั้งด้วย { $slot-18 } ส่วนเอเจนต์เขียนโค้ดหรือการเรียกที่ไม่มีเทอร์มินัลให้ใช้ { $slot-19 } ตัวติดตั้งเรียกการตั้งค่า journal ให้แล้ว ให้ทำตามหน้าตั้งค่าที่แสดงโดยไม่เรียกการตั้งค่าซ้ำ บน mac รองรับการรัน journal ผ่านแอป journal เท่านั้น ติดตั้งด้วย { $slot-20 } หรือใช้ { $slot-21 } สำหรับแอป mac ทั้งสอง ตัวติดตั้งตรวจสอบแต่ละรุ่นก่อนติดตั้ง แอป mac ทั้งสองอัปเดตเอง
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว เป็นโอเพนซอร์ส สร้างโดย { $slot-3 } journal อยู่บน { $slot-4 } แบบ x86_64 (Intel หรือ AMD) หรือ arm64 และอยู่ในแอป journal บน mac แบบ arm64 (Apple silicon) ที่ใช้ { $slot-5 } 15 ขึ้นไป บน { $slot-6 } journal ติดตั้งแยกสำหรับแต่ละบัญชี บน PC แบบ x86_64 (Intel หรือ AMD) ที่ใช้ { $slot-7 } 10 (22H2) หรือ 11 ให้ดาวน์โหลด { $slot-8 } หากเป็น PC แบบ arm64 ที่ใช้ { $slot-9 } 11 ให้ดาวน์โหลด { $slot-10 } เรียกตัวติดตั้ง แล้วเปิด journal จากเมนูเริ่มเพื่อตั้งค่า บน { $slot-11 } journal มาเป็นชุดไฟล์ที่ครบในตัว ใช้ { $slot-12 } จัดการ ตัวติดตั้งตรวจลายเซ็นรุ่นด้วย { $slot-13 } และดาวน์โหลดรุ่นที่กำหนดไว้หากยังไม่มี journal ต้องใช้รันไทม์ { $slot-14 } ({ $slot-15 }, { $slot-16 } หรือ { $slot-17 }) ติดตั้งด้วย { $slot-18 } ส่วนเอเจนต์เขียนโค้ดหรือการเรียกที่ไม่มีเทอร์มินัลให้ใช้ { $slot-19 } ตัวติดตั้งเรียกการตั้งค่า journal ให้แล้ว ให้ทำตามหน้าตั้งค่าที่แสดงโดยไม่เรียกการตั้งค่าซ้ำ บน mac รองรับการรัน journal ผ่านแอป journal เท่านั้น ติดตั้งด้วย { $slot-20 } หรือใช้ { $slot-21 } สำหรับแอป mac ทั้งสอง ตัวติดตั้งตรวจสอบแต่ละรุ่นก่อนติดตั้ง แอป mac ทั้งสองอัปเดตเอง
 
 site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [การแก้ปัญหา]({ $slot-1 } การวินิจฉัยและปัญหาที่พบบ่อย
 
@@ -2956,7 +2956,7 @@ site.mobile.freeontheappstorewhereit = ดาวน์โหลดฟรีท�
 
 site.mobile.getthesolstoneapponyourphone = ดาวน์โหลดแอป { $slot-1 } สำหรับโทรศัพท์หรือแท็บเล็ตของคุณ บน { $slot-2 } และ { $slot-3 } ดาวน์โหลดฟรีที่ { $slot-4 } ในชื่อ { $slot-5 } บน { $slot-6 } ดาวน์โหลดฟรีที่ { $slot-7 } สิ่งที่คุณแชร์เข้าไปใน journal ของคุณ ซึ่งเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
-site.mobile.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
+site.mobile.solstoneisapersonaljournalplatformthe = { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
 site.mobile.solstoneonyourphoneortablet = { $slot-1 } บนโทรศัพท์หรือแท็บเล็ตของคุณ
 
@@ -2994,9 +2994,9 @@ site.pagedownload.developershownassolpbc = ชื่อผู้พัฒนา�
 
 site.pagedownload.downloadsolstone = ดาวน์โหลด · { $slot-1 }
 
-site.pagedownload.everysolstonedownloadwithitsversionsize = ไฟล์ดาวน์โหลด { $slot-1 } ทั้งหมด พร้อมรุ่น ขนาด และวิธีตรวจสอบ แอป { $slot-2 } รับสิ่งที่คุณแชร์ และทั้งหมดจะเข้าไปใน journal ของคุณ
+site.pagedownload.everysolstonedownloadwithitsversionsize = ไฟล์ดาวน์โหลด { $slot-1 } ทั้งหมด พร้อมรุ่น ขนาด และวิธีตรวจสอบ แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้าไปใน journal ของคุณ
 
-site.pagedownload.everysolstonedownloadwithitsversionsize2 = ไฟล์ดาวน์โหลด { $slot-1 } ทั้งหมด พร้อมรุ่น ขนาด และวิธีตรวจสอบ แอป { $slot-2 } รับสิ่งที่คุณแชร์ และทั้งหมดจะเข้าไปใน journal ของคุณ เพิ่งมาที่นี่? หน้า{ $slot-3 }เริ่มต้นใช้งาน{ $slot-4 }จะแนะนำทีละขั้น
+site.pagedownload.everysolstonedownloadwithitsversionsize2 = ไฟล์ดาวน์โหลด { $slot-1 } ทั้งหมด พร้อมรุ่น ขนาด และวิธีตรวจสอบ แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้าไปใน journal ของคุณ เพิ่งมาที่นี่? หน้า{ $slot-3 }เริ่มต้นใช้งาน{ $slot-4 }จะแนะนำทีละขั้น
 
 site.pagedownload.holdseverythingthesolstoneapptakesin = เก็บทุกอย่างที่แอป { $slot-1 } รับ
 
@@ -3086,7 +3086,7 @@ site.pagedownloadandroid.thatlistisreadoutofthe = รายการนี้อ
 
 site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = จะแสดงค่าแฮชหลายค่าต่อผู้ลงนาม ให้เทียบเฉพาะบรรทัด { $slot-1 } ค่า SHA-1 และ MD5 ที่อยู่ถัดลงไปเป็นคนละค่าและจะไม่ตรงกัน
 
-site.pagedownloadandroid.theaudiosourcetakesinwhatyou = แหล่งข้อมูลเสียงรับสิ่งที่คุณแชร์ และทุกอย่างจะเข้าไปใน journal ของคุณ ระบบจะถามครั้งแรกที่เปิดเสียง
+site.pagedownloadandroid.theaudiosourcetakesinwhatyou = แหล่งข้อมูลเสียงรับสิ่งที่คุณแชร์กับแหล่งข้อมูลนี้ และทุกอย่างจะเข้าไปใน journal ของคุณ ระบบจะถามครั้งแรกที่เปิดเสียง
 
 site.pagedownloadandroid.thecalendarsourcereadstheeventsthis = แหล่งข้อมูลปฏิทินอ่านเหตุการณ์ที่เก็บไว้ในโทรศัพท์เครื่องนี้ คุณเลือกปฏิทินและช่วงย้อนหลังได้ จะไม่มีอะไรเข้า journal จนกว่าคุณจะยืนยัน จากนั้นแอปจะตรวจซ้ำเบื้องหลังโดยไม่มีการแจ้งเตือนต่อเนื่อง เหตุการณ์ใหม่หรือที่แก้ไขจะเข้า journal แอปอ่านอย่างเดียว โดยไม่เพิ่มหรือแก้ไขเหตุการณ์ ระบบจะถามครั้งแรกเมื่อเปิดปฏิทิน
 
@@ -3210,7 +3210,7 @@ site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = ดาวน์โห�
 
 site.pagedownloadmac.remembers = จดจำ
 
-site.pagedownloadmac.runsinyourmenubarwhatyou = ทำงานในแถบเมนู สิ่งที่คุณแชร์จะเข้าไปใน journal ของคุณ
+site.pagedownloadmac.runsinyourmenubarwhatyou = ทำงานในแถบเมนู สิ่งที่คุณแชร์กับแอปจะเข้าไปใน journal ของคุณ
 
 site.pagedownloadmac.settingupajournalonamac = ตั้งค่า journal บน mac ที่อยู่ประจำที่บ้าน
 
@@ -3232,13 +3232,13 @@ site.pagedownloadmac.youliveintheterminaloryour = สำหรับคนที
 
 site.pagedownloadmac.yourjournalalreadylivesonanothermachine = journal ของคุณอยู่บนเครื่องอื่นแล้ว
 
-site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = ดาวน์โหลดแอป { $slot-1 } สำหรับ mac ที่ใช้ Apple silicon แอปรับสิ่งที่คุณแชร์ และทั้งหมดจะเข้าไปใน journal ของคุณ เป็นโอเพนซอร์ส
+site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = ดาวน์โหลดแอป { $slot-1 } สำหรับ mac ที่ใช้ Apple silicon แอปรับสิ่งที่คุณแชร์กับแอปนี้ และทั้งหมดจะเข้าไปใน journal ของคุณ เป็นโอเพนซอร์ส
 
 site.pagedownloadmacos.downloadthesolstoneappformac = ดาวน์โหลดแอป { $slot-1 } สำหรับ mac
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์บน mac ที่ใช้ Apple silicon และทั้งหมดจะเข้าไปใน journal ของคุณ ดาวน์โหลดแอป { $slot-2 } สำหรับ mac
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอปนี้บน mac ที่ใช้ Apple silicon และทั้งหมดจะเข้าไปใน journal ของคุณ ดาวน์โหลดแอป { $slot-2 } สำหรับ mac
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = แอป { $slot-1 } รับสิ่งที่คุณแชร์บน mac และทั้งหมดจะเข้าไปใน journal ของคุณ ต้องใช้ mac ที่มี Apple silicon (M1 หรือใหม่กว่า) กับ { $slot-2 } 15 ขึ้นไป ไม่รองรับ mac ที่ใช้ Intel กำลังตั้งค่า mac เครื่องใหม่? { $slot-3 }ดาวน์โหลดแอป mac ทั้งสองพร้อมกัน{ $slot-4 } เพื่อให้สิ่งที่แอป { $slot-5 } รับมีที่เก็บ
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอปนี้บน mac และทั้งหมดจะเข้าไปใน journal ของคุณ ต้องใช้ mac ที่มี Apple silicon (M1 หรือใหม่กว่า) กับ { $slot-2 } 15 ขึ้นไป ไม่รองรับ mac ที่ใช้ Intel กำลังตั้งค่า mac เครื่องใหม่? { $slot-3 }ดาวน์โหลดแอป mac ทั้งสองพร้อมกัน{ $slot-4 } เพื่อให้สิ่งที่แอป { $slot-5 } รับมีที่เก็บ
 
 site.pagedownloadwindows.alreadyusingthesolstoneappupdatingkeeps = ใช้แอป { $slot-1 } อยู่แล้ว? การอัปเดตจะคงการเชื่อมต่อ journal ไว้ จากนั้นตรวจแหล่งข้อมูลในการตั้งค่า
 
@@ -3258,7 +3258,7 @@ site.pagedownloadwindows.opentheinstallerthenfollowthesteps = เปิดตั
 
 site.pagedownloadwindows.signedbysolpbcwhileoursigning = ลงนามโดย { $slot-1 } ระหว่างที่ชื่อเสียงของลายเซ็นกำลังสะสม { $slot-2 } อาจเตือนว่าตรวจสอบแอปไม่ได้เพราะยังมีคนดาวน์โหลดไม่มาก ผู้เผยแพร่ที่แสดงคือ { $slot-3 }
 
-site.pagedownloadwindows.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์บน PC และทั้งหมดจะเข้าไปใน journal ของคุณ journal อยู่บน PC เครื่องนี้หรือคอมพิวเตอร์อีกเครื่องที่คุณเป็นเจ้าของก็ได้ ยังไม่มี journal? { $slot-2 }ตั้งค่าเลย{ $slot-3 }
+site.pagedownloadwindows.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอปนี้บน PC และทั้งหมดจะเข้าไปใน journal ของคุณ journal อยู่บน PC เครื่องนี้หรือคอมพิวเตอร์อีกเครื่องที่คุณเป็นเจ้าของก็ได้ ยังไม่มี journal? { $slot-2 }ตั้งค่าเลย{ $slot-3 }
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) หรือ 11 · x64
 
@@ -3419,7 +3419,7 @@ site.pageinstall.getitongoogleplay = ดาวน์โหลดบน { $slot-1
 
 site.pageinstall.getstartedwithsolstone = เริ่มใช้งาน { $slot-1 }
 
-site.pageinstall.getstartedwithsolstonethesolstoneapp = เริ่มใช้งาน { $slot-1 } แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ซึ่งเป็นความจำของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
+site.pageinstall.getstartedwithsolstonethesolstoneapp = เริ่มใช้งาน { $slot-1 } แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ซึ่งเป็นความจำของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
 site.pageinstall.getthesolstoneapp = ดาวน์โหลดแอป { $slot-1 }
 
@@ -3987,7 +3987,7 @@ site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **ตั
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **เอกสาร** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = ติดตั้งและตั้งค่า { $slot-1 } แพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ และทั้งหมดจะเข้าไปใน journal ของคุณ ใช้เมื่อได้รับคำขอให้ติดตั้ง { $slot-3 } ตั้งค่า { $slot-4 } หรือเมื่อมีคนพูดถึง { $slot-5 } รองรับ { $slot-6 } (x86_64 และ aarch64), { $slot-7 } บน apple silicon และ { $slot-8 } 10 (22H2) หรือ 11 บน x64 หรือ { $slot-9 } 11 บน arm64
+site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = ติดตั้งและตั้งค่า { $slot-1 } แพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้าไปใน journal ของคุณ ใช้เมื่อได้รับคำขอให้ติดตั้ง { $slot-3 } ตั้งค่า { $slot-4 } หรือเมื่อมีคนพูดถึง { $slot-5 } รองรับ { $slot-6 } (x86_64 และ aarch64), { $slot-7 } บน apple silicon และ { $slot-8 } 10 (22H2) หรือ 11 บน x64 หรือ { $slot-9 } 11 บน arm64
 
 site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **ติดตั้งบน { $slot-1 }** เพิ่มรันไทม์ { $slot-2 } ก่อนหากยังไม่มี ({ $slot-3 }, { $slot-4 } หรือ { $slot-5 }) ตัวติดตั้งใช้ { $slot-6 } และดาวน์โหลดรุ่นที่กำหนดไว้เมื่อจำเป็น จากนั้นเรียก { $slot-7 } หากไม่ส่ง { $slot-8 } ตัวติดตั้งจะถามว่าจะติดตั้งอะไร และจะหยุดหากไม่มีเทอร์มินัลให้ตอบ ตัวติดตั้งเรียกการตั้งค่า journal แล้ว ให้ทำตามหน้าตั้งค่าที่แสดงโดยไม่ตั้งค่าซ้ำ ตัวติดตั้งตรวจรุ่นที่ลงนามและค่าแฮช หากต้องการใช้ตัวจัดการแพ็กเกจระบบ ให้เพิ่ม { $slot-9 } (ติดตั้ง { $slot-10 } หรือ { $slot-11 } ที่ลงนามด้วย apt หรือ dnf) หรือเพิ่มคลัง apt, dnf หรือ zypper ที่ลงนามจาก { $slot-12 } (ใช้ { $slot-13 }, { $slot-14 } หรือ { $slot-15 } แล้วใช้ { $slot-16 } ภายใต้บัญชีเจ้าของ) หากมีคนติดตั้ง { $slot-17 } หรือ { $slot-18 } เอง ระบบจะตรวจเทียบกับรุ่นที่ลงนามและบันทึกเมื่อเรียกตัวติดตั้งครั้งแรกด้วย { $slot-19 } หรือ { $slot-20 }
 
@@ -4009,7 +4009,7 @@ site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **�
 
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **แอป { $slot-1 } (mac)** { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = คำแนะนำนี้สำหรับเอเจนต์เขียนโค้ดกับคนที่ทำงานร่วมกัน { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์ แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว เป็นโอเพนซอร์ส สร้างโดย { $slot-3 }
+site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = คำแนะนำนี้สำหรับเอเจนต์เขียนโค้ดกับคนที่ทำงานร่วมกัน { $slot-1 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-2 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว เป็นโอเพนซอร์ส สร้างโดย { $slot-3 }
 
 site.worker.aboutgb = ประมาณ { $size } GB
 
