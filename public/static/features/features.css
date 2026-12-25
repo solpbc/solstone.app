@@ -283,3 +283,5 @@ code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono'
 
 #glow-guides a { display: inline-block; margin-inline-end: .7em; }
 #glow-guides a[hidden] { display: none; }
+
+main h1, main p { overflow-wrap: anywhere; }
