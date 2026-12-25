@@ -2222,6 +2222,42 @@ site.pagegallery.item29hook = tahun William diputar sebagai rentang tujuh hari b
 
 site.pagegallery.item29title = sel hidup
 
+site.pagegallery.item30act1 = buka kain
+
+site.pagegallery.item30alt = kain bundar berwarna krem yang terbagi menjadi dua belas irisan bulan, dipenuhi gambar kecil bergaya bordir, dengan angka 2025 di tengahnya
+
+site.pagegallery.item30builder = dibuat oleh Claude
+
+site.pagegallery.item30format = gambar interaktif
+
+site.pagegallery.item30hook = tahun William sebagai satu kain bundar, dengan gambar kecil bergaya bordir untuk setiap hari. perbesar, tebak, lalu sentuh salah satunya untuk melihat apa yang terjadi.
+
+site.pagegallery.item30title = 2025 saya, disulam
+
+site.pagegallery.item31act1 = buka stoples
+
+site.pagegallery.item31alt = stoples kaca penuh lipatan catatan kertas di atas meja kayu diterangi cahaya lilin, dengan tutup gabus di sampingnya
+
+site.pagegallery.item31builder = dibuat oleh Claude
+
+site.pagegallery.item31format = kenang-kenangan interaktif
+
+site.pagegallery.item31hook = stoples kaca berisi 37 momen baik kecil dari tahun William, sebagian besar dalam kata-kata persis dari orang lain. ambil satu catatan lalu buka lipatannya.
+
+site.pagegallery.item31title = hal-hal baik dari 2025 Anda
+
+site.pagegallery.item32act1 = buka teater
+
+site.pagegallery.item32alt = panggung kayu bermandikan cahaya matahari yang dilihat dari balkon, dengan langit-langit bercat biru, dua pilar bergaris merah, dan kursi kayu
+
+site.pagegallery.item32builder = dibuat oleh Claude
+
+site.pagegallery.item32format = penelusuran 3D interaktif
+
+site.pagegallery.item32hook = telusuri gedung teater tempat William bekerja, dari belakang panggung hingga balkon atas. tombol lensa menampilkan mana yang berasal dari jurnalnya, dari sejarah publik, atau imajinasi.
+
+site.pagegallery.item32title = teater, penelusuran
+
 site.pagegallery.lede = saat menghubungkan jurnal ke Claude atau ChatGPT, Anda dapat meminta hampir apa saja: buku siap cetak dari satu minggu, peta satu tahun Anda, objek 3D untuk meja Anda, atau tabel yang tepat dengan tautan kembali ke momen di baliknya.
 
 site.pagegallery.more = lainnya
