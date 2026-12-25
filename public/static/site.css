@@ -306,6 +306,10 @@ a.ts-action:hover, .ts-action a:hover, .btn-text:hover { color: var(--orange-tex
   .btn-block-sm { width: 100%; white-space: normal; text-align: center; line-height: 1.25; padding-block: 12px; }
 }
 
+/* Burmese stacks marks above and below the letters: at the usual heading height,
+   a wrapped heading's lines run into each other. */
+html:lang(my) body :is(h1, h2, h3, .ts-display, .ts-heading) { line-height: 1.65; }
+
 /* ---- accessibility helpers ---- */
 .skip-link { position: fixed; top: 0; transform: translateY(-120%); left: 0.5rem; z-index: 1000; background: var(--ink); color: var(--paper); font-family: var(--font-body); padding: 0.6rem 1rem; border-radius: 0 0 6px 6px; text-decoration: none; }
 .skip-link:focus { transform: none; }
