@@ -3896,7 +3896,7 @@ site.pageindex.seetheservices = vedi i servizi →
 
 site.pageindex.solpbccantsellorlicense = { $slot-1 } non può vendere o dare in licenza i tuoi dati, nemmeno anonimizzati o aggregati, e non può usarli per pubblicità mirata o profilazione comportamentale. è scritto nei nostri { $slot-2 }articles of incorporation{ $slot-3 } (documento di costituzione di sol pbc in Colorado), e non può essere modificato senza la firma personale del nostro fondatore, jeremie miller. dopo di lui, il linguaggio può solo diventare più forte, mai più debole.
 
-site.pageindex.solpbcrunsafewservicesif = { $slot-1 } gestisce alcuni servizi, se li vuoi. ognuno ha un modo gratuito per farlo da te, che sosteniamo per intero, non c'è vincolo, e non devi mai pagarci.
+site.pageindex.solpbcrunsafewservicesif = { $slot-1 } gestisce alcuni servizi, se li vuoi. ognuno ha un modo gratuito per farlo da te, che sosteniamo per intero, non c'è vincolo, e pagarci non è mai obbligatorio.
 
 site.pageindex.solstoneme5yr = { $slot-1 } { $slot-2 }US$5/anno{ $slot-3 }
 
@@ -4110,7 +4110,7 @@ site.pageinstall.tomorrowmorning = domani mattina
 
 site.pageinstall.turnitoninyourjournals = attivalo nell'app agenti del tuo diario. un agente si abbina con un codice del tuo diario, e funziona solo sul percorso attraverso cui si è abbinato.
 
-site.pageinstall.turnonsolstonemeanaddressfor = attiva { $slot-1 }, un indirizzo per il tuo diario gestito da { $slot-2 }, per US$5 all'anno. oppure usa il tuo dominio: non devi mai pagarci.
+site.pageinstall.turnonsolstonemeanaddressfor = attiva { $slot-1 }, un indirizzo per il tuo diario gestito da { $slot-2 }, per US$5 all'anno. oppure usa il tuo dominio: pagarci non è mai obbligatorio.
 
 site.pageinstall.turnonyourmicrophoneandscreenone = attiva il microfono e lo schermo uno alla volta, o scegli "non ora". ciò che condividi va nel tuo diario.
 

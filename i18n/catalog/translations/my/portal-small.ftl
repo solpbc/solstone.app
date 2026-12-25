@@ -983,7 +983,7 @@ account.portal.newest = နောက်ဆုံး
 
 account.portal.no = မဟုတ်ပါ
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = အသုံးပြုမှု ခွဲခြမ်းသုံးသပ်ခြင်း မရှိ၊ အပြုအမူဆိုင်ရာ ဒေတာ မရှိ၊ တတိယပါတီ ခြေရာခံမှု မရှိပါ။ ကတိတစ်ခုမျှ မဟုတ်ဘဲ ကုမ္ပဏီဖွဲ့စည်းပုံမှာ သတ်မှတ်ထားတဲ့ ကတိကဝတ် ဖြစ်သည်။ သတ်မှတ်ထားသည့် နေရာများမှာ
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိ၊ အပြုအမူဆိုင်ရာ ဒေတာ မရှိ၊ တတိယပါတီ ခြေရာခံမှု မရှိပါ။ ဤသည်မှာ ကတိသက်သက် မဟုတ်ဘဲ ကုမ္ပဏီကို စည်းနှောင်ထားသည့် ဖွဲ့စည်းပုံဆိုင်ရာ ကတိကဝတ် ဖြစ်သည်။ ယင်းကို အောက်ပါ ပြဋ္ဌာန်းချက်များတွင် သတ်မှတ်ထားသည်:
 
 account.portal.noticeversion = အသိပေးချက် ဗားရှင်း
 
@@ -1092,7 +1092,7 @@ account.portal.thatlinkdidntwork = ထိုလင့်ခ် သုံး၍ �
 
 account.portal.thecodeexpiresin10minutes = ကုဒ်က 10 မိနစ်အကြာ သက်တမ်းကုန်မည်။
 
-account.portal.thecovenants = ကတိကဝတ်များ:
+account.portal.thecovenants = စည်းနှောင်ချက်များ:
 
 account.portal.thedownload = ဒေါင်းလုဒ်ဖိုင်
 
@@ -1148,7 +1148,7 @@ account.portal.youallowed2 = ခွင့်ပြုပြီး
 
 account.portal.youcanturnitofffromthejournalanytime = ဂျာနယ်ထဲမှ အချိန်မရွေး ပိတ်နိုင်သည်။
 
-account.portal.youneverhavepayusyourjournal = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။ ဂျာနယ်က ကိုယ်ပိုင်ကွန်ပျူတာတွင် စက်တွင်း မော်ဒယ်နှင့်ဖြစ်စေ၊ ကိုယ်ပိုင်မော်ဒယ်နှင့်ဖြစ်စေ စဉ်းစားနိုင်သည်။ နည်းနှစ်မျိုးစလုံးတွင် { $slot-1 } မပါဝင်ပါ။ စာရင်းသွင်းမှုသည် { $slot-2 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲအတွက်သာ ဖြစ်သည်။
+account.portal.youneverhavepayusyourjournal = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။ ဂျာနယ်က ကိုယ်ပိုင်ကွန်ပျူတာတွင် စက်တွင်း မော်ဒယ်နှင့်ဖြစ်စေ၊ ကိုယ်ပိုင်မော်ဒယ်နှင့်ဖြစ်စေ စဉ်းစားနိုင်သည်။ နည်းနှစ်မျိုးစလုံးတွင် { $slot-1 } မပါဝင်ပါ။ စာရင်းသွင်းမှုသည် ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲအတွက်သာ ဖြစ်ပြီး ထိုဟာ့ဒ်ဝဲကို { $slot-2 } က သင့်အတွက် လည်ပတ်ပေးသည်။
 
 account.portal.yourjournalisalwaysprivateonlyyours = သင့်ဂျာနယ်သည် အမြဲ သီးသန့်ဖြစ်ပြီး သင်တစ်ဦးတည်းသာ ပိုင်ဆိုင်ပါသည်။
 
@@ -1298,7 +1298,7 @@ account.services.available = ရနိုင်သည်
 
 account.services.available2 = ရနိုင်သည်
 
-account.services.availableapprovedscoutsthinkoffyourdevice = အတည်ပြုထားသော scout များ သုံးနိုင်သည်။ စက်အပြင်ဘက်တွင် { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲပေါ် စဉ်းစားနိုင်သည်။ ဝန်ဆောင်မှုက မော်ဒယ်အတွက် ညွှန်ကြားချက် သို့မဟုတ် တုံ့ပြန်ချက် အကြောင်းအရာကို မသိမ်းထားပါ။
+account.services.availableapprovedscoutsthinkoffyourdevice = အတည်ပြုထားသော scout များ သုံးနိုင်သည်။ သင့်စက်ပေါ်တွင် မဟုတ်ဘဲ၊ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲပေါ်တွင် စဉ်းစားနိုင်သည်။ ထိုဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဝန်ဆောင်မှုက မော်ဒယ်အတွက် ညွှန်ကြားချက် သို့မဟုတ် တုံ့ပြန်ချက် အကြောင်းအရာကို မသိမ်းထားပါ။
 
 account.services.availableenablefromyourjournal = ဂျာနယ်ထဲမှ ဖွင့်သုံးနိုင်သည်
 
@@ -1332,7 +1332,7 @@ account.services.complimentaryforapprovedscoutsturniton = အတည်ပြု�
 
 account.services.complimentarywhileyoureanapprovedscout2 = အတည်ပြုထားသော scout ဖြစ်နေသရွေ့ အခမဲ့ ဖြစ်သည်။
 
-account.services.confidentialgpusinmicrosoftazurethatsol = { $slot-2 } လည်ပတ်ပေးသည့် { $slot-1 } ထဲရှိ လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် GPU များ။ ဟာ့ဒ်ဝဲ ကန့်သတ်ချက်ကြောင့် ကလောက်ဒ် လက်ခံစက်က စီမံလုပ်ဆောင်နေသည့်အရာကို မရောက်နိုင်ပါ။ ထိုနေရာတွင် လည်ပတ်သည့် မော်ဒယ်မှာ { $slot-3 } ၏ ကိုယ်ပိုင်မော်ဒယ် ဖြစ်သည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
+account.services.confidentialgpusinmicrosoftazurethatsol = ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် GPU များ။ ထို GPU များသည် { $slot-1 } ထဲတွင် ရှိပြီး { $slot-2 } က လည်ပတ်ပေးသည်။ ၎င်းတို့ကို လက်ခံထားသည့် ကလောက်ဒ် ကုမ္ပဏီသည် ဟာ့ဒ်ဝဲ၏ ကာရံမှုကြောင့်၊ စီမံလုပ်ဆောင်နေသည့်အရာကို ဝင်ရောက်ကြည့်ရှု၍ မရပါ။ ထိုနေရာတွင် လည်ပတ်သည့် မော်ဒယ်မှာ { $slot-3 } ၏ ကိုယ်ပိုင်မော်ဒယ် ဖြစ်သည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
 account.services.confidentialprocessing = လျှို့ဝှက် စီမံလုပ်ဆောင်မှု
 
@@ -1346,17 +1346,17 @@ account.services.confidentialprocessingisavailabletoapprovedsco = လျှိ�
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = အတည်ပြုထားသော scout ဖြစ်နေသရွေ့ လျှို့ဝှက် စီမံလုပ်ဆောင်မှု အခမဲ့ ဖြစ်သည်။ ဂျာနယ်ထဲမှ ဖွင့်ပါ။
 
-account.services.confidentialprocessingoffyourdeviceonconfidential = စက်အပြင်ဘက် လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲပေါ်ရှိ လျှို့ဝှက် စီမံလုပ်ဆောင်မှု။
+account.services.confidentialprocessingoffyourdeviceonconfidential = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုသည် သင့်စက်ပေါ်တွင် မဟုတ်ဘဲ၊ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်သည်။
 
 account.services.confidentialprocessingsends = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုသည်
 
 account.services.confidentialprocessingsends2 = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုသည်
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုက စဉ်းစားမှုကို စက်အပြင်ဘက်သို့ ပို့သည်။ ဂျာနယ်ကို လုံးဝ မပို့ပါ။ ဂျာနယ်က လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲပေါ်တွင် { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
+account.services.confidentialprocessingsendsyourthinkingoffyour = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုက စဉ်းစားမှုကို စက်အပြင်ဘက်သို့ ပို့သည်။ ဂျာနယ်ကို လုံးဝ မပို့ပါ။ ဂျာနယ်က လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဤဝန်ဆောင်မှုသည် ထိုဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်ပြီး { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
-account.services.confirmscoutcovenant = scout ကတိကဝတ်ကို အတည်ပြု
+account.services.confirmscoutcovenant = scout စည်းနှောင်ချက်ကို အတည်ပြု
 
-account.services.covenants = ကတိကဝတ်များ
+account.services.covenants = စည်းနှောင်ချက်များ
 
 account.services.covered = အကျုံးဝင်သည်
 
@@ -1406,7 +1406,7 @@ account.services.modelissameeitherwayparakeettdt = သင့်ဂျာနယ�
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
-account.services.modelsolpbcrunsitselfwithno = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ { $slot-3 } လည်ပတ်ပေးသည့် { $slot-2 } ထဲရှိ လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် GPU များပေါ်တွင် လည်ပတ်သည်။ ဟာ့ဒ်ဝဲ ကန့်သတ်ချက်ကြောင့် ကလောက်ဒ် လက်ခံစက်က စီမံလုပ်ဆောင်နေသည့်အရာကို မရောက်နိုင်ပါ။
+account.services.modelsolpbcrunsitselfwithno = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ ထိုမော်ဒယ်သည် ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် GPU များပေါ်တွင် လည်ပတ်သည်။ ထို GPU များသည် { $slot-2 } ထဲတွင် ရှိပြီး { $slot-3 } က လည်ပတ်ပေးသည်။ ၎င်းတို့ကို လက်ခံထားသည့် ကလောက်ဒ် ကုမ္ပဏီသည် ဟာ့ဒ်ဝဲ၏ ကာရံမှုကြောင့်၊ စီမံလုပ်ဆောင်နေသည့်အရာကို ဝင်ရောက်ကြည့်ရှု၍ မရပါ။
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုတွင် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု ရနိုင်သည်
 
@@ -1418,13 +1418,13 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }ပေ�
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }သီးသန့်ကွန်ရက် ဖွင့်ထားသည်
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni =  ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သော ဟာ့ဒ်ဝဲပေါ်တွင် { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဤဝန်ဆောင်မှုသည် ထိုဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်ပြီး { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 =  ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သော ဟာ့ဒ်ဝဲပေါ်တွင် { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဤဝန်ဆောင်မှုသည် ထိုဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်ပြီး { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
 
-account.services.noanalyticsandnotrackingsignin = အသုံးပြုမှု ခွဲခြမ်းသုံးသပ်ခြင်း မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဖွင့်ထားသည့်အရာများကို စီမံရန်သာ လက်မှတ်ထိုးဝင်ပါ။ solstone ကိုယ်တိုင်က လက်မှတ်ထိုးဝင်ရန် လုံးဝ မတောင်းပါ။
+account.services.noanalyticsandnotrackingsignin = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဖွင့်ထားသည့်အရာများကို စီမံရန်သာ လက်မှတ်ထိုးဝင်ပါ။ solstone ကိုယ်တိုင်က လက်မှတ်ထိုးဝင်ရန် လုံးဝ မတောင်းပါ။
 
-account.services.noanalyticsnobehavioralprofilingandno = အသုံးပြုမှု ခွဲခြမ်းသုံးသပ်ခြင်း မရှိပါ၊ အပြုအမူဆိုင်ရာ ပရိုဖိုင် မဖန်တီးပါ။ ကြားတွင် ဖုန်း၏ push ဝန်ဆောင်မှုနှင့် iphone အတွက် ကြားခံလည်ပတ်ရာ ကွန်ရက်ကို ပေးသည့် { $slot-1 } မှလွဲ၍ တတိယပါတီ မပါဝင်ပါ။ အသိပေးချက်များကို သင့်အား အကဲခတ်စောင့်စစ်သည့် နည်းလမ်းအဖြစ် လုံးဝ မသုံးပါ။
+account.services.noanalyticsnobehavioralprofilingandno = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ အပြုအမူဆိုင်ရာ ပရိုဖိုင် မဖန်တီးပါ။ ကြားတွင် ဖုန်း၏ push ဝန်ဆောင်မှုနှင့် iphone အတွက် ကြားခံလည်ပတ်ရာ ကွန်ရက်ကို ပေးသည့် { $slot-1 } မှလွဲ၍ တတိယပါတီ မပါဝင်ပါ။ အသိပေးချက်များကို သင့်အား အကဲခတ်စောင့်စစ်သည့် နည်းလမ်းအဖြစ် လုံးဝ မသုံးပါ။
 
 account.services.nocontentisretainednohumanreviews = အကြောင်းအရာကို သိမ်းမထားပါ · လူတစ်ဦးမျှ မစစ်ဆေးပါ · လေ့ကျင့်ရန် မည်သည့်အရာမျှ မသုံးပါ
 
@@ -1530,7 +1530,7 @@ account.services.scouts = scout များ
 
 account.services.services = ဝန်ဆောင်မှုများ
 
-account.services.serviceturnsspeechtextinmemoryon = ဝန်ဆောင်မှုက { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သော ဟာ့ဒ်ဝဲ၏ မမ်မိုရီထဲတွင် စကားသံကို စာသားပြောင်းပြီး အသံမှ ကူးထားသည့်စာကို ဂျာနယ်သို့ ပြန်ပို့သည်။ မည်သည့်အရာကိုမျှ ရေးမသိမ်းပါ၊ မည်သည့်အရာမျှ မကျန်ပါ၊ လူက ပြန်မစစ်ပါ၊ လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
+account.services.serviceturnsspeechtextinmemoryon = ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးပြီး ဝန်ဆောင်မှုက ထိုဟာ့ဒ်ဝဲ၏ မမ်မိုရီထဲတွင် စကားသံကို စာသားပြောင်းပြီး အသံမှ ကူးထားသည့်စာကို ဂျာနယ်သို့ ပြန်ပို့သည်။ မည်သည့်အရာကိုမျှ ရေးမသိမ်းပါ၊ မည်သည့်အရာမျှ မကျန်ပါ၊ လူက ပြန်မစစ်ပါ၊ လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
 
 account.services.sessionspasskeysandemailaddresses = ဆက်ရှင်များ၊ ပတ်စ်ကီးများနှင့် အီးမေးလ်လိပ်စာများ။
 
@@ -1576,7 +1576,7 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone အ�
 
 account.services.thinkingleaves = စဉ်းစားမှုက စက်အပြင်ဘက်သို့ ထွက်သည်
 
-account.services.thinkoffyourdeviceonconfidentialhardware = စက်အပြင်ဘက်တွင် { $slot-1 } လည်ပတ်ပေးသည့် လျှို့ဝှက်လုပ်ဆောင်နိုင်သည့် ဟာ့ဒ်ဝဲပေါ် စဉ်းစားနိုင်သည်။ ဝန်ဆောင်မှုက မော်ဒယ်အတွက် ညွှန်ကြားချက် သို့မဟုတ် တုံ့ပြန်ချက် အကြောင်းအရာကို မသိမ်းထားပါ။
+account.services.thinkoffyourdeviceonconfidentialhardware = သင့်စက်ပေါ်တွင် မဟုတ်ဘဲ၊ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲပေါ်တွင် စဉ်းစားနိုင်သည်။ ထိုဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဝန်ဆောင်မှုက မော်ဒယ်အတွက် ညွှန်ကြားချက် သို့မဟုတ် တုံ့ပြန်ချက် အကြောင်းအရာကို မသိမ်းထားပါ။
 
 account.services.torequestaccess = တွင် အသုံးပြုခွင့် တောင်းခံပါ။
 
@@ -1630,15 +1630,15 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = ယင်း �
 
 account.services.yougetshortheadsuponyour = ဖုန်း သို့မဟုတ် လက်ပ်တော့တွင် အတိုချုံး ကြိုတင်အသိပေးချက် ရသည်။ အကြောင်းအရာကိုယ်တိုင် လုံးဝ မပါပါ။
 
-account.services.youneverhavepayusbringyour = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင် ဘတ်ကတ် (backblaze b2၊ s3 သို့မဟုတ် မည်သည့် ဘတ်ကတ်မဆို) ကို ဂျာနယ်ထဲမှ အခမဲ့ စီစဉ်သတ်မှတ်၍ သုံးနိုင်သည်။ ဤဝန်ဆောင်မှုသည် { $slot-1 } လည်ပတ်ပေးသည့် သိုလှောင်ရာအတွက်သာ ဖြစ်သည်။
+account.services.youneverhavepayusbringyour = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင် ဘတ်ကတ် (backblaze b2၊ s3 သို့မဟုတ် မည်သည့် ဘတ်ကတ်မဆို) ကို ဂျာနယ်ထဲမှ အခမဲ့ စီစဉ်သတ်မှတ်၍ သုံးနိုင်သည်။ ဤဝန်ဆောင်မှုသည် { $slot-1 } လည်ပတ်ပေးသည့် သိုလှောင်ရာအတွက်သာ ဖြစ်သည်။
 
-account.services.youneverhavepayusonyour = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင်ကွန်ရက် (wifi တစ်ခုတည်း သို့မဟုတ် ကိုယ်ပိုင် vpn) ပေါ်တွင် ဂျာနယ်ကို ချိတ်ဆက်ခြင်း အမြဲ အခမဲ့ ဖြစ်သည်။ ဤဝန်ဆောင်မှုက { $slot-1 } လည်ပတ်ပေးသည့် ရီလေးအတွက်သာ ဖြစ်သည်။
+account.services.youneverhavepayusonyour = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင်ကွန်ရက် (wifi တစ်ခုတည်း သို့မဟုတ် ကိုယ်ပိုင် vpn) ပေါ်တွင် ဂျာနယ်ကို ချိတ်ဆက်ခြင်း အမြဲ အခမဲ့ ဖြစ်သည်။ ဤဝန်ဆောင်မှုက { $slot-1 } လည်ပတ်ပေးသည့် ရီလေးအတွက်သာ ဖြစ်သည်။
 
-account.services.youneverhavepayusyourjournal = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။ ဂျာနယ်ကို ချိတ်ဆက်နိုင်ရန် { $slot-1 } မလိုပါ။
+account.services.youneverhavepayusyourjournal = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။ ဂျာနယ်ကို ချိတ်ဆက်နိုင်ရန် { $slot-1 } မလိုပါ။
 
-account.services.youneverhavetopayus = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။
+account.services.youneverhavetopayus = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = ငွေပေးရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင်ကွန်ရက် (wifi တစ်ခုတည်း သို့မဟုတ် ကိုယ်ပိုင် vpn) ပေါ်တွင် ဂျာနယ်ကို ချိတ်ဆက်ခြင်း အမြဲ အခမဲ့ ဖြစ်သည်။ ဤဝန်ဆောင်မှုက { $slot-1 } လည်ပတ်ပေးသည့် ရီလေးအတွက်သာ ဖြစ်သည်။
+account.services.youneverhavetopayusonyourownnetworksamewifiory = ကျွန်ုပ်တို့ထံ ငွေပေးချေရန် မည်သည့်အခါမျှ မလိုပါ။ ကိုယ်ပိုင်ကွန်ရက် (wifi တစ်ခုတည်း သို့မဟုတ် ကိုယ်ပိုင် vpn) ပေါ်တွင် ဂျာနယ်ကို ချိတ်ဆက်ခြင်း အမြဲ အခမဲ့ ဖြစ်သည်။ ဤဝန်ဆောင်မှုက { $slot-1 } လည်ပတ်ပေးသည့် ရီလေးအတွက်သာ ဖြစ်သည်။
 
 account.services.yourchoice = စိတ်ကြိုက် ရွေးချယ်မှု
 
@@ -1736,7 +1736,7 @@ account.signin.itexpires10minutesafterwesentit.v2 = ။ ပို့လိုက
 
 account.signin.makeprimary = အဓိကအဖြစ် သတ်မှတ်
 
-account.signin.noanalyticsandnotrackingthisis = အသုံးပြုမှု ခွဲခြမ်းသုံးသပ်ခြင်း မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဤ solstone မျက်နှာပြင်တွင်သာ မည်သူဖြစ်ကြောင်း သိနိုင်ပြီး လက်မှတ်ထိုးဝင်ပြီးမှသာ သိသည်။
+account.signin.noanalyticsandnotrackingthisis = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဤ solstone မျက်နှာပြင်တွင်သာ မည်သူဖြစ်ကြောင်း သိနိုင်ပြီး လက်မှတ်ထိုးဝင်ပြီးမှသာ သိသည်။
 
 account.signin.noemailaddressesforyoursignin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် အီးမေးလ်လိပ်စာ မရှိပါ။
 
@@ -2323,7 +2323,7 @@ account.transparency.whetheritendsattheendofthepaidperiod = ငွေပေး�
 
 account.transparency.whetheritwasacancelforaseriousreason = အရေးကြီးသည့် အကြောင်းရင်းဖြင့် ပယ်ဖျက်ခဲ့ခြင်း ဟုတ်မဟုတ်
 
-account.transparency.wholemonthsrefunded = ငွေပြန်အမ်းသည့် လပြည့် အရေအတွက်
+account.transparency.wholemonthsrefunded = ငွေပြန်အမ်းသည့် လအပြည့် အရေအတွက်
 
 account.transparency.you = သင်
 

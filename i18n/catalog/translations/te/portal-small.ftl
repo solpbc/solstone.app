@@ -794,7 +794,7 @@ account.portal.restated20260501and = (2026-05-01 పునఃకథితం) �
 
 account.portal.sayswhoelsecanseethemthereandwhy = ఆ వివరాలు అక్కడ ఇంకెవరు చూడగలరో, ఎందుకో చెబుతుంది.
 
-account.portal.scoutacknowledgementsaved = scout అంగీకారం సేవ్ అయింది.
+account.portal.scoutacknowledgementsaved = scoutకు సంబంధించిన నిర్ధారణ సేవ్ అయింది.
 
 account.portal.scoutrequestreceived = scout అభ్యర్థన అందింది.
 
@@ -1085,7 +1085,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , మీ జ�
 
 account.services.noanalyticsandnotrackingsignin = అనలిటిక్స్ లేదు మరియు ట్రాకింగ్ లేదు. మీరు ఆన్ చేసినవాటిని నిర్వహించడానికి మాత్రమే సైన్ ఇన్ చేయండి. solstone మిమ్మల్ని సైన్ ఇన్ చేయమని ఎప్పుడూ అడగదు.
 
-account.services.noanalyticsnobehavioralprofilingandno = అనలిటిక్స్ లేదు, ప్రవర్తనా ప్రొఫైలింగ్ లేదు, మరియు మార్గంలో మూడో పక్షం లేదు, మీ ఫోన్ పుష్ సేవ తప్ప, మరియు iphone కోసం { $slot-1 } తప్ప. దాని నెట్‌వర్క్‌పై మా మధ్యంతర వ్యవస్థ నడుస్తుంది. నోటిఫికేషన్‌లు మిమ్మల్ని గమనించే మార్గం ఎప్పుడూ కావు.
+account.services.noanalyticsnobehavioralprofilingandno = అనలిటిక్స్ లేదు, ప్రవర్తనా ప్రొఫైలింగ్ లేదు, మరియు మార్గంలో మూడో పక్షం లేదు, మీ ఫోన్ పుష్ సేవ తప్ప, మరియు iphone కోసం { $slot-1 } తప్ప. నోటిఫికేషన్‌లను ఫార్వర్డ్ చేసే మా వ్యవస్థ దాని నెట్‌వర్క్‌పై నడుస్తుంది. నోటిఫికేషన్‌లు మిమ్మల్ని గమనించే మార్గం ఎప్పుడూ కావు.
 
 account.services.nocontentisretainednohumanreviews = కంటెంట్ నిల్వ ఉండదు · మనుషులెవరూ సమీక్షించరు · శిక్షణకు ఏదీ వాడరు
 

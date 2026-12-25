@@ -983,7 +983,7 @@ account.portal.newest = แสดงรายการล่าสุด
 
 account.portal.no = ไม่
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = ไม่มีการวิเคราะห์การใช้งาน ไม่มีข้อมูลพฤติกรรม ไม่มีการติดตามโดยบุคคลที่สาม ข้อนี้ไม่ใช่คำสัญญา แต่เป็นข้อผูกพันในโครงสร้างบริษัทตาม
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = ไม่มีการวิเคราะห์ข้อมูล (analytics) ไม่มีข้อมูลพฤติกรรม ไม่มีการติดตามโดยบุคคลที่สาม ข้อนี้ไม่ใช่คำสัญญา แต่เป็นข้อผูกพันในโครงสร้างบริษัทตาม
 
 account.portal.noticeversion = เวอร์ชันประกาศ
 
@@ -1148,7 +1148,7 @@ account.portal.youallowed2 = คุณอนุญาตแล้ว
 
 account.portal.youcanturnitofffromthejournalanytime = คุณปิดบริการนี้จาก journal ได้ทุกเมื่อ
 
-account.portal.youneverhavepayusyourjournal = คุณไม่จำเป็นต้องจ่ายเงินให้เรา journal ของคุณใช้โมเดลบนคอมพิวเตอร์ของคุณเองหรือโมเดลที่คุณจัดหามาคิดได้ ทั้งสองทางไม่ผ่าน { $slot-1 } การสมัครสมาชิกมีไว้สำหรับฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับที่ { $slot-2 } ดำเนินการให้คุณเท่านั้น
+account.portal.youneverhavepayusyourjournal = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา journal ของคุณใช้โมเดลบนคอมพิวเตอร์ของคุณเองหรือโมเดลที่คุณจัดหามาคิดได้ ทั้งสองทางไม่ผ่าน { $slot-1 } การสมัครสมาชิกมีไว้สำหรับฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับที่ { $slot-2 } ดำเนินการให้คุณเท่านั้น
 
 account.portal.yourjournalisalwaysprivateonlyyours = journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว
 
@@ -1422,9 +1422,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = โดยไ�
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = โดยไม่ส่ง journal ซึ่งยังอยู่บนอุปกรณ์ที่รันอยู่ งานนี้รันบนฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับที่ { $slot-1 } ดำเนินการ ใช้โมเดลที่ { $slot-2 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง ไม่มีการเก็บเนื้อหา · ไม่มีคนตรวจทาน · ไม่มีการนำไปฝึกโมเดล
 
-account.services.noanalyticsandnotrackingsignin = ไม่มีการวิเคราะห์การใช้งานและไม่มีการติดตาม ลงชื่อเข้าใช้เพื่อจัดการสิ่งที่คุณเปิดไว้เท่านั้น solstone เองจะไม่ขอให้ลงชื่อเข้าใช้
+account.services.noanalyticsandnotrackingsignin = ไม่มีการวิเคราะห์ข้อมูล (analytics) และไม่มีการติดตาม ลงชื่อเข้าใช้เพื่อจัดการสิ่งที่คุณเปิดไว้เท่านั้น solstone เองจะไม่ขอให้ลงชื่อเข้าใช้
 
-account.services.noanalyticsnobehavioralprofilingandno = ไม่มีการวิเคราะห์การใช้งาน ไม่มีการสร้างโปรไฟล์พฤติกรรม และไม่มีบุคคลที่สามในเส้นทางนอกจากบริการพุชของโทรศัพท์คุณ และสำหรับ iphone มี { $slot-1 } ซึ่งเป็นเครือข่ายที่ตัวส่งต่อของเราทำงานอยู่ การแจ้งเตือนจะไม่ถูกใช้เพื่อติดตามคุณ
+account.services.noanalyticsnobehavioralprofilingandno = ไม่มีการวิเคราะห์ข้อมูล (analytics) ไม่มีการสร้างโปรไฟล์พฤติกรรม และไม่มีบุคคลที่สามในเส้นทางนอกจากบริการพุชของโทรศัพท์คุณ และสำหรับ iphone มี { $slot-1 } ซึ่งเป็นเจ้าของเครือข่ายที่ตัวส่งต่อของเราทำงานอยู่ การแจ้งเตือนจะไม่ถูกใช้เพื่อติดตามคุณ
 
 account.services.nocontentisretainednohumanreviews = ไม่มีการเก็บเนื้อหา · ไม่มีคนตรวจทาน · ไม่มีการนำไปฝึกโมเดล
 
@@ -1630,15 +1630,15 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = คุณเ�
 
 account.services.yougetshortheadsuponyour = คุณได้รับการแจ้งเตือนสั้น ๆ บนโทรศัพท์หรือแล็ปท็อป โดยไม่ได้รับเนื้อหาจริง
 
-account.services.youneverhavepayusbringyour = คุณไม่จำเป็นต้องจ่ายเงินให้เรา ใช้บักเก็ตของคุณเองฟรี (backblaze b2, s3 หรือบักเก็ตใดก็ได้) โดยตั้งค่าจาก journal ราคานี้ครอบคลุมเฉพาะพื้นที่จัดเก็บที่ { $slot-1 } ดำเนินการให้คุณ
+account.services.youneverhavepayusbringyour = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา ใช้บักเก็ตของคุณเองฟรี (backblaze b2, s3 หรือบักเก็ตใดก็ได้) โดยตั้งค่าจาก journal ราคานี้ครอบคลุมเฉพาะพื้นที่จัดเก็บที่ { $slot-1 } ดำเนินการให้คุณ
 
-account.services.youneverhavepayusonyour = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
+account.services.youneverhavepayusonyour = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
 
-account.services.youneverhavepayusyourjournal = คุณไม่จำเป็นต้องจ่ายเงินให้เรา journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้
+account.services.youneverhavepayusyourjournal = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา journal ของคุณไม่ต้องใช้ { $slot-1 } เพื่อให้เชื่อมต่อได้
 
-account.services.youneverhavetopayus = คุณไม่จำเป็นต้องจ่ายเงินให้เรา
+account.services.youneverhavetopayus = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = คุณไม่จำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
+account.services.youneverhavetopayusonyourownnetworksamewifiory = คุณไม่มีวันจำเป็นต้องจ่ายเงินให้เรา การเชื่อมต่อกับ journal บนเครือข่ายของคุณเอง (Wi-Fi เดียวกันหรือ vpn ของคุณเอง) ไม่มีค่าใช้จ่ายเสมอ ราคานี้ครอบคลุมเฉพาะรีเลย์ที่ { $slot-1 } ดำเนินการให้คุณ
 
 account.services.yourchoice = คุณเลือกได้
 
@@ -1736,7 +1736,7 @@ account.signin.itexpires10minutesafterwesentit.v2 =  รหัสจะหม�
 
 account.signin.makeprimary = ตั้งเป็นอีเมลหลัก
 
-account.signin.noanalyticsandnotrackingthisis = ไม่มีการวิเคราะห์การใช้งานและไม่มีการติดตาม ที่นี่เป็นที่เดียวใน solstone ที่รู้ว่าเป็นคุณ และรู้หลังจากที่คุณลงชื่อเข้าใช้เท่านั้น
+account.signin.noanalyticsandnotrackingthisis = ไม่มีการวิเคราะห์ข้อมูล (analytics) และไม่มีการติดตาม ที่นี่เป็นที่เดียวใน solstone ที่รู้ว่าเป็นคุณ และรู้หลังจากที่คุณลงชื่อเข้าใช้เท่านั้น
 
 account.signin.noemailaddressesforyoursignin = ไม่มีที่อยู่อีเมลในข้อมูลการลงชื่อเข้าใช้ของคุณ
 

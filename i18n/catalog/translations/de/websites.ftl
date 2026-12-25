@@ -3315,7 +3315,7 @@ site.pageindex.searchacrossallofit = alles durchsuchen
 
 site.pageindex.seetheservices = die Dienste ansehen →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder aggregiert, und kann sie nicht für gezielte Werbung oder Verhaltensprofilierung verwenden. das steht in unseren { $slot-2 }articles of incorporation{ $slot-3 }, und es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden. nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder aggregiert, und kann sie nicht für gezielte Werbung oder Verhaltensprofilierung verwenden. das steht in unseren { $slot-2 }articles of incorporation{ $slot-3 }, und es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden. nach seiner Zeit kann der Wortlaut nur stärker werden, nie schwächer.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } betreibt ein paar Dienste, wenn du sie willst. für jeden gibt es einen kostenlosen Weg, es selbst zu tun, den wir voll unterstützen, es gibt keine Anbieterbindung, und du musst uns nie bezahlen.
 
@@ -4574,7 +4574,7 @@ site.home.r6check = du wählst den Agenten und was er sehen darf. was er liest, 
 
 site.home.r7true = { $slot-1 } kann deine Daten nicht verkaufen oder lizenzieren, auch nicht anonymisiert oder aggregiert.
 
-site.home.r7check = das steht in unseren { $slot-1 }articles of incorporation{ $slot-2 }. es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden, und nach ihm kann der Wortlaut nur stärker werden, nie schwächer.
+site.home.r7check = das steht in unseren { $slot-1 }articles of incorporation{ $slot-2 }. es kann nicht ohne die persönliche Unterschrift unseres Gründers, jeremie miller, geändert werden, und nach seiner Zeit kann der Wortlaut nur stärker werden, nie schwächer.
 
 site.home.r8true = selbst wenn es { $slot-1 } nicht mehr gäbe, würde sich dein Journal trotzdem öffnen.
 

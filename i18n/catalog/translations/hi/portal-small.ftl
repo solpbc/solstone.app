@@ -544,7 +544,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = गोपन
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = गोपनीय प्रोसेसिंग चालू करने के लिए चालू सदस्यता चाहिए। आपकी सहमति सहेज ली गई है। सदस्यता लें। अगर आपका जर्नल अब भी इंतज़ार कर रहा है, तो एक घंटे तक वह इसे अपने आप चालू कर सकता है।
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। विश्लेषण उस मॉडल पर होता है जिसे { $slot-1 } खुद चलाता है। मॉडल कुछ भी नहीं रखता। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता। कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो कुछ भी नहीं भेजा जाता। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। विश्लेषण उस मॉडल पर होता है जिसे { $slot-1 } खुद चलाता है। मॉडल कुछ भी नहीं रखता। कोई सामग्री रखी नहीं जाती, कोई व्यक्ति उसकी समीक्षा नहीं करता और प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता। कुछ भी भेजने से पहले आपके जर्नल को सेवा सत्यापित करनी होती है। सत्यापन न हो सके तो कुछ भी नहीं भेजा जाता। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
 account.enable.continuewithscout = scout के साथ जारी रखें
 
@@ -633,7 +633,7 @@ account.enable.turnonprivatenetwork = निजी नेटवर्क चा�
 
 account.enable.turnonsolstoneme = { $slot-1 } चालू करें
 
-account.enable.turntheaudioswitchoffanytime = जर्नल के विश्लेषण व्यू में गोपनीय प्रोसेसिंग के अंतर्गत ऑडियो का स्विच कभी भी बंद करें, और इसके बजाय बोली आपके डिवाइस पर ही टेक्स्ट में बदल जाती है। आपका जर्नल खुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल कभी नहीं बनाई जातीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } खुद चलाता है, और इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.enable.turntheaudioswitchoffanytime = जर्नल के विश्लेषण व्यू में गोपनीय प्रोसेसिंग के अंतर्गत ऑडियो का स्विच कभी भी बंद करें, और इसके बजाय बोली आपके डिवाइस पर ही टेक्स्ट में बदल जाती है। आपका जर्नल खुद कभी उस डिवाइस से बाहर नहीं जाता जिस पर वह चलता है। सेवा पर आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल कभी नहीं बनाई जातीं। प्रोसेसिंग उस मॉडल पर होती है जिसे { $slot-1 } खुद चलाता है, और इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 account.enable.whatanagentgets = एजेंट को क्या मिलता है
 
 account.enable.whatitcanandcantdo = यह क्या कर सकता है और क्या नहीं
@@ -1097,7 +1097,7 @@ account.portal.thatlinkdidntwork = वह लिंक काम नहीं �
 
 account.portal.thecodeexpiresin10minutes = कोड की समय-सीमा 10 मिनट में खत्म हो जाएगी।
 
-account.portal.thecovenants = बाध्यकारी प्रतिबद्धताएँ:
+account.portal.thecovenants = बाध्यकारी वचन:
 
 account.portal.thedownload = डाउनलोड फ़ाइल
 
@@ -1337,7 +1337,7 @@ account.services.complimentaryforapprovedscoutsturniton = scout की मंज
 
 account.services.complimentarywhileyoureanapprovedscout2 = आपको scout की मंज़ूरी रहने तक मुफ़्त।
 
-account.services.confidentialgpusinmicrosoftazurethatsol = { $slot-1 } में गोपनीय GPU, जिनका संचालन { $slot-2 } करता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है। उस पर { $slot-3 } का अपना मॉडल चलता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.confidentialgpusinmicrosoftazurethatsol = { $slot-1 } में गोपनीय GPU, जिनका संचालन { $slot-2 } करता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है। उस पर { $slot-3 } का अपना मॉडल चलता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
 account.services.confidentialprocessing = गोपनीय प्रोसेसिंग
 
@@ -1357,11 +1357,11 @@ account.services.confidentialprocessingsends = गोपनीय प्रो�
 
 account.services.confidentialprocessingsends2 = गोपनीय प्रोसेसिंग में
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग उस गोपनीय हार्डवेयर पर होती है जिसे { $slot-1 } चलाता है। इस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग आपके विश्लेषण का काम डिवाइस से बाहर भेजती है। आपका जर्नल कभी नहीं भेजा जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग उस गोपनीय हार्डवेयर पर होती है जिसे { $slot-1 } चलाता है। इस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
-account.services.confirmscoutcovenant = scout की बाध्यकारी प्रतिबद्धताओं की पुष्टि करें
+account.services.confirmscoutcovenant = scout के बाध्यकारी वचन की पुष्टि करें
 
-account.services.covenants = बाध्यकारी प्रतिबद्धताएँ
+account.services.covenants = बाध्यकारी वचन
 
 account.services.covered = सेवा कवरेज है
 
@@ -1409,9 +1409,9 @@ account.services.keptfornothing2 = कुछ भी रखा नहीं ज�
 
 account.services.modelissameeitherwayparakeettdt = आपका जर्नल बोली पहचानने वाला वही ओपन मॉडल आपके डिवाइस पर भी चला सकता है। आपका ऑडियो भेजने से पहले आपका जर्नल सेवा के प्रकाशित बिल्ड की पुष्टि करता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
 
-account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
-account.services.modelsolpbcrunsitselfwithno = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। यह { $slot-2 } में { $slot-3 } के संचालन वाले गोपनीय GPU पर चलता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है।
+account.services.modelsolpbcrunsitselfwithno = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है। यह { $slot-2 } में { $slot-3 } के संचालन वाले गोपनीय GPU पर चलता है। हार्डवेयर की सीमा क्लाउड होस्ट को प्रोसेस की जाने वाली सामग्री से दूर रखती है।
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }इस साइन-इन रिकॉर्ड के लिए गोपनीय प्रोसेसिंग उपलब्ध है
 
@@ -1423,13 +1423,13 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }आप�
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }आपका निजी नेटवर्क चालू है
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है।
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में कोई तीसरा AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
 
 account.services.noanalyticsandnotrackingsignin = कोई एनालिटिक्स या ट्रैकिंग नहीं। साइन इन सिर्फ़ अपनी चालू सेवाएँ प्रबंधित करने के लिए करें। solstone खुद आपको कभी साइन इन करने को नहीं कहता।
 
-account.services.noanalyticsnobehavioralprofilingandno = कोई एनालिटिक्स या व्यवहार की प्रोफ़ाइल नहीं। बीच में सिर्फ़ आपके फ़ोन की पुश सेवा है और iPhone के लिए { $slot-1 } है। सूचना पहुँचाने का एक बीच का चरण हमारे लिए उसके नेटवर्क पर चलता है। सूचनाएँ कभी आपकी निगरानी का ज़रिया नहीं बनतीं।
+account.services.noanalyticsnobehavioralprofilingandno = कोई एनालिटिक्स नहीं, व्यवहार की कोई प्रोफ़ाइलिंग नहीं। बीच में सिर्फ़ आपके फ़ोन की पुश सेवा है और iPhone के लिए { $slot-1 } है। सूचना पहुँचाने का एक बीच का चरण हमारे लिए उसके नेटवर्क पर चलता है। सूचनाएँ कभी आपकी निगरानी का ज़रिया नहीं बनतीं।
 
 account.services.nocontentisretainednohumanreviews = कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता
 
@@ -1661,7 +1661,7 @@ account.services.yourjournalmustverifytheservicebeforeanythingi = कुछ भ�
 
 account.services.yourjournalsagentsappworkswith = आपके जर्नल का एजेंट ऐप आपके अपने कनेक्शन या { $slot-1 } के साथ काम करता है। इसका पता { $slot-2 } है। क्या जुड़ सकता है, उसे एजेंट ऐप में प्रबंधित करें।
 
-account.services.yourjournalstaysondeviceitruns = आपका जर्नल उसी डिवाइस पर रहता है जिस पर वह चलता है। आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल आपके डिवाइस पर बनती हैं और कभी उससे बाहर नहीं जातीं। कोई सामग्री किसी तीसरे AI प्रदाता के पास नहीं जाती।
+account.services.yourjournalstaysondeviceitruns = आपका जर्नल उसी डिवाइस पर रहता है जिस पर वह चलता है। आवाज़ की पहचान के नमूने और वक्ताओं की प्रोफ़ाइल आपके डिवाइस पर बनती हैं और कभी उससे बाहर नहीं जातीं। तीसरे पक्ष के किसी भी AI प्रदाता के पास कुछ भी नहीं जाता।
 
 account.services.yourlastpaymentdidntgothrough = आपका पिछला भुगतान पूरा नहीं हुआ, इसलिए गोपनीय प्रोसेसिंग रुक गई है। इसे ठीक करने के लिए बिलिंग प्रबंधित करें।
 

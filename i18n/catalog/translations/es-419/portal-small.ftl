@@ -337,7 +337,7 @@ account.enable.restorefromencryptedbackup = restaurar desde la copia de segurida
 account.enable.restoringtakestwothings = { $slot-1 } no guarda ninguna copia de tu clave de recuperación. restaurar requiere dos cosas: tu clave de recuperación y un inicio de sesión en el portal de servicios.
 account.enable.scoutapprovalrequired = aprobación de scout requerida
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout es el programa de prueba. los scouts con aprobación pueden activar el procesamiento confidencial sin costo desde el diario y compartir comentarios que ayudan a dar forma a solstone.
+account.enable.scoutistesterprogramapprovedscoutscan = scout es el programa de pruebas. los scouts con aprobación pueden activar el procesamiento confidencial sin costo desde el diario y compartir comentarios que ayudan a dar forma a solstone.
 
 account.enable.seeyoursubscription = ver tu suscripción
 
@@ -954,7 +954,7 @@ account.scout.sharefeedbackthroughsupportandfollowwhatschang = comparte comentar
 
 account.scout.terms = términos
 
-account.scout.testerprogram = · programa de prueba
+account.scout.testerprogram = · programa de pruebas
 
 account.scout.yourjournaldoesthechecking = tu diario se encarga de la revisión
 
@@ -1098,9 +1098,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , nunca tu dia
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nunca tu diario, que permanece en el dispositivo donde se ejecuta. el procesamiento se realiza en hardware confidencial operado por { $slot-1 }, con un modelo que { $slot-2 } ejecuta por su cuenta y sin que intervengan proveedores de IA de terceros. no se retiene ningún contenido · ninguna persona lo revisa · no se usa nada para entrenar.
 
-account.services.noanalyticsandnotrackingsignin = no usamos herramientas de análisis ni de rastreo. inicia sesión solo para gestionar lo que has activado. solstone nunca te pide que inicies sesión.
+account.services.noanalyticsandnotrackingsignin = sin analítica ni rastreo. inicia sesión solo para gestionar lo que has activado. solstone nunca te pide que inicies sesión.
 
-account.services.noanalyticsnobehavioralprofilingandno = no usamos herramientas de análisis ni creamos perfiles de comportamiento. los únicos terceros que intervienen son el servicio push de tu teléfono y, para iphone, { $slot-1 }, cuya red usamos para nuestro sistema de reenvío. las notificaciones nunca se usan para vigilarte.
+account.services.noanalyticsnobehavioralprofilingandno = no usamos analítica ni creamos perfiles de comportamiento. los únicos terceros que intervienen son el servicio push de tu teléfono y, para iphone, { $slot-1 }, cuya red usamos para nuestro sistema de reenvío. las notificaciones nunca se usan para vigilarte.
 
 account.services.nocontentisretainednohumanreviews = no se retiene contenido · ninguna persona lo revisa · nada se usa para entrenar
 
@@ -1410,7 +1410,7 @@ account.signin.itexpires10minutesafterwesentit.v2 = . vence 10 minutos después 
 
 account.signin.makeprimary = hacer principal
 
-account.signin.noanalyticsandnotrackingthisis = sin herramientas de análisis ni rastreo. esta es la única parte de solstone que sabe que eres tú, y solo después de que inicias sesión.
+account.signin.noanalyticsandnotrackingthisis = sin analítica ni rastreo. esta es la única parte de solstone que sabe que eres tú, y solo después de que inicias sesión.
 
 account.signin.noemailaddressesforyoursignin = no hay correos electrónicos para tu acceso.
 

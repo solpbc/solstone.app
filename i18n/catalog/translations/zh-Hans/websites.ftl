@@ -2644,7 +2644,7 @@ site.home.r6check = 由你挑选智能体并决定它能看什么。它读到的
 
 site.home.r6true = 除非你连接，否则没有任何东西能读你的 journal。你连接的智能体只能看到你允许的内容，不能更改或删除你 journal 里的内容。
 
-site.home.r7check = 这一点写在我们的 { $slot-1 }articles of incorporation{ $slot-2 } 里。没有我们创始人 jeremie miller 的亲笔签名就不能修改，在他之后，这些文字只能变得更强，绝不会更弱。
+site.home.r7check = 这一点写在我们的 { $slot-1 }articles of incorporation{ $slot-2 } 里。没有我们创始人 jeremie miller 本人的签名就不能修改，在他之后，这些文字只能变得更强，绝不能变得更弱。
 
 site.home.r7true = { $slot-1 } 不能出售或许可你的数据，即使是匿名化或聚合后的数据。
 
@@ -3109,7 +3109,7 @@ site.llms.docs = 文档
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = 这个项目由 { $slot-1 } 维护（{ $slot-2 } 一家 colorado public benefit corporation。其 articles of incorporation 中的数据约定，没有创始人的亲笔签名就不能修改，在创始人之后，这些文字只能变得更强，绝不会更弱。任何收购都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并承担保护不低于 Article 8 的约定。代码是开源的。
+site.llms.theprojectismaintainedbysolpbc = 这个项目由 { $slot-1 } 维护（{ $slot-2 } 一家 colorado public benefit corporation。其 articles of incorporation 中的数据约定，没有创始人本人的签名就不能修改，在创始人之后，这些文字只能变得更强，绝不能变得更弱。任何收购都是有条件的：承继方必须在法律上有义务保留实质相当的公益目的（benefit purpose），并承担保护不低于 Article 8 的约定。代码是开源的。
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = 你的 journal 留着转写、人和项目、会议、知识图谱，以及每日洞察。它是一个文件夹，里面是按日期分的目录。你的 journal 有全文搜索、转写浏览和日历视图。
 
@@ -3894,7 +3894,7 @@ site.pageindex.searchacrossallofit = 在全部内容里搜索
 
 site.pageindex.seetheservices = 查看服务 →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } 不能出售或许可你的数据，即使是匿名化或聚合后的数据，也不能把它用于定向广告或行为画像。这一点写在我们的 { $slot-2 }articles of incorporation{ $slot-3 } 里，没有我们的创始人 jeremie miller 的亲笔签名就不能修改。在他之后，这些文字只能变得更强，绝不会更弱。
+site.pageindex.solpbccantsellorlicense = { $slot-1 } 不能出售或许可你的数据（匿名化或聚合后的数据也不例外），也不能把你的数据用于定向广告或行为画像。这些限制写在我们的 { $slot-2 }articles of incorporation{ $slot-3 } 里，没有我们的创始人 jeremie miller 本人的签名就不能修改。在他之后，这些文字只能变得更强，绝不能变得更弱。
 
 site.pageindex.solpbcrunsafewservicesif = 你可以选用 { $slot-1 } 运营的服务。每项服务都有免费的自行运行方式，我们也全面支持。没有供应商锁定，你可以一直不付费给我们。
 
@@ -4554,7 +4554,7 @@ site.skill.instructions = 说明
 
 site.skill.quickreference = 快速参考
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } 是一家 public benefit corporation。其 articles of incorporation 中的数据约定，没有创始人的亲笔签名就不能修改，在创始人之后，这些文字只能变得更强，绝不会更弱。任何收购都是有条件的：继任者必须在法律上有义务保留实质相当的 benefit purpose，并承担保护不低于 Article 8 的约定。
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } 是一家 public benefit corporation。其 articles of incorporation 中的数据约定，没有创始人本人的签名就不能修改，在创始人之后，这些文字只能变得更强，绝不能变得更弱。任何收购都是有条件的：承继方必须在法律上有义务保留实质相当的公益目的（benefit purpose），并承担保护不低于 Article 8 的约定。
 
 site.skill.solstoneinstallation = { $slot-1 } 安装
 

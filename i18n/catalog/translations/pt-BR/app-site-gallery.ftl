@@ -1152,7 +1152,7 @@ site.featuresdevices.encryptedopenedonthephone = criptografado, aberto no celula
 
 site.featuresdevices.encryptedpaddedtoonesizeanddelivered = criptografado, preenchido até um tamanho só e entregue pelo serviço de push do seu celular.
 
-site.featuresdevices.encryptedpaddedtoonesizeandopened = criptografado, preenchido até um tamanho só e aberto no celular, por um salto que { $slot-1 } opera.
+site.featuresdevices.encryptedpaddedtoonesizeandopened = criptografado, preenchido até um tamanho só e aberto no celular depois de passar por um ponto de encaminhamento que { $slot-1 } opera.
 
 site.featuresdevices.encryptedthroughyourphonespushservice = criptografado, pelo serviço de push do seu celular
 

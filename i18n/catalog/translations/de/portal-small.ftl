@@ -1089,7 +1089,7 @@ account.portal.stripecustomer = { $slot-1 }-Kunde
 
 account.portal.support = Support
 
-account.portal.terms = AGB
+account.portal.terms = Nutzungsbedingungen
 
 account.portal.thatcodedidntworktryagain = dieser Code hat nicht funktioniert. versuch es noch einmal, oder fordere einen neuen an.
 
@@ -1271,7 +1271,7 @@ account.scout.sharefeedback = Rückmeldung geben
 
 account.scout.sharefeedbackthroughsupportandfollowwhatschang = gib uns über den Support Rückmeldung und verfolge, was sich ändert.
 
-account.scout.terms = AGB
+account.scout.terms = Nutzungsbedingungen
 
 account.scout.testerprogram = · Testprogramm
 
@@ -1561,7 +1561,7 @@ account.services.subscribe = abonnieren
 
 account.services.telluswhatyoureseeingor = sag uns, was du siehst, oder melde ein Problem.
 
-account.services.terms2 = AGB
+account.services.terms2 = Nutzungsbedingungen
 
 account.services.testerprogramapprovedscoutscanenableconfidential = das Testprogramm. zugelassene scouts können vertrauliche Verarbeitung einschalten.
 

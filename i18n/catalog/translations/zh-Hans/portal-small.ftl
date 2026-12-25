@@ -983,7 +983,7 @@ account.portal.newest = 最新的
 
 account.portal.no = 否
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 不做访问统计，没有行为数据，没有第三方追踪：这不是许诺，而是结构性约束，依据
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 不做数据统计分析（analytics），没有行为数据，没有第三方追踪：这不是许诺，而是结构性约束，依据
 
 account.portal.noticeversion = 通知版本
 
@@ -1422,9 +1422,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = ，发送的�
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = ，发送的内容不包括你的 journal。journal 始终留在运行它的设备上。处理使用 { $slot-1 } 运营的机密硬件和 { $slot-2 } 自行运行的模型，全程不经过第三方 AI 提供商。不保留内容 · 没有人工审阅 · 不用于训练。
 
-account.services.noanalyticsandnotrackingsignin = 没有访问统计，也不追踪。登录只为管理你已经打开的内容。solstone 本身从不会要求你登录。
+account.services.noanalyticsandnotrackingsignin = 不做数据统计分析（analytics），也不追踪。登录只为管理你已经打开的内容。solstone 本身从不会要求你登录。
 
-account.services.noanalyticsnobehavioralprofilingandno = 不做访问统计，不做行为画像。通知传送过程中，第三方只有你手机的推送服务，以及 iphone 上 { $slot-1 } 的网络，我们的中转环节运行在这个网络上。通知绝不会被用于监视你。
+account.services.noanalyticsnobehavioralprofilingandno = 不做数据统计分析（analytics），不做行为画像。通知传送过程中，第三方只有你手机的推送服务，以及 iphone 上 { $slot-1 } 的网络，我们的中转环节运行在这个网络上。通知绝不会被用于监视你。
 
 account.services.nocontentisretainednohumanreviews = 不保留内容 · 没有人审阅 · 不用于训练
 
@@ -1736,7 +1736,7 @@ account.signin.itexpires10minutesafterwesentit.v2 = 。它在我们发送之后 
 
 account.signin.makeprimary = 设为主要地址
 
-account.signin.noanalyticsandnotrackingthisis = 不做访问统计，也不追踪。solstone 只有在这个页面上才会知道你是谁，而且只有在你登录后才会知道。
+account.signin.noanalyticsandnotrackingthisis = 不做数据统计分析（analytics），也不追踪。solstone 只有在这个页面上才会知道你是谁，而且只有在你登录后才会知道。
 
 account.signin.noemailaddressesforyoursignin = 你的这项登录没有电子邮件地址。
 

@@ -993,7 +993,7 @@ account.portal.newest = affichage de
 
 account.portal.no = non
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = aucune analyse d’usage, aucune donnée comportementale, aucun suivi par des tiers : ce n’est pas une promesse, c’est un engagement structurel prévu par
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = pas d’analytics, aucune donnée comportementale, aucun suivi par des tiers : ce n’est pas une promesse, c’est un engagement structurel prévu par
 
 account.portal.noticeversion = version de la notification
 
@@ -1432,9 +1432,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , jamais ton j
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , jamais ton journal, qui reste sur l’appareil où il fonctionne. le traitement a lieu sur du matériel de traitement confidentiel exploité par { $slot-1 }, avec un modèle que { $slot-2 } exploite directement, sans fournisseur d’IA tiers. aucun contenu n’est conservé · personne ne l’examine · rien ne sert à l’entraînement.
 
-account.services.noanalyticsandnotrackingsignin = aucune analyse d’usage ni aucun suivi. connecte-toi uniquement pour gérer ce que tu as activé. solstone lui-même ne te demande jamais de te connecter.
+account.services.noanalyticsandnotrackingsignin = pas d’analytics ni de suivi. connecte-toi uniquement pour gérer ce que tu as activé. solstone lui-même ne te demande jamais de te connecter.
 
-account.services.noanalyticsnobehavioralprofilingandno = aucune analyse d’usage ni aucun profilage comportemental. seuls le service de notifications push de ton téléphone et, sur iphone, { $slot-1 }, qui fournit le réseau où tourne notre relais, interviennent comme tiers. les notifications ne servent jamais à te surveiller.
+account.services.noanalyticsnobehavioralprofilingandno = pas d’analytics ni de profilage comportemental. seuls le service de notifications push de ton téléphone et, sur iphone, { $slot-1 }, qui fournit le réseau où tourne notre relais, interviennent comme tiers. les notifications ne servent jamais à te surveiller.
 
 account.services.nocontentisretainednohumanreviews = aucun contenu n’est conservé · personne ne l’examine · rien ne sert à l’entraînement
 
@@ -1462,7 +1462,7 @@ account.services.notificationsreachyouwhentheressomething = tu reçois une notif
 
 account.services.notnow = pas maintenant
 
-account.services.nottrackingsurface = pas une surface de suivi
+account.services.nottrackingsurface = pas un outil de suivi
 
 account.services.off = désactivé
 
@@ -1746,7 +1746,7 @@ account.signin.itexpires10minutesafterwesentit.v2 = . il expire 10 minutes aprè
 
 account.signin.makeprimary = définir comme adresse principale
 
-account.signin.noanalyticsandnotrackingthisis = aucune analyse d’usage ni aucun suivi. c’est le seul endroit dans solstone qui sache que c’est toi, et seulement après ta connexion.
+account.signin.noanalyticsandnotrackingthisis = pas d’analytics ni de suivi. c’est le seul endroit dans solstone qui sache que c’est toi, et seulement après ta connexion.
 
 account.signin.noemailaddressesforyoursignin = aucune adresse e-mail pour ta connexion.
 
@@ -2331,7 +2331,7 @@ account.transparency.whetheritendedthesubscriptionthedayitwasmade = si la résil
 
 account.transparency.whetheritendsattheendofthepaidperiod = si l’abonnement prend fin à la fin de la période payée
 
-account.transparency.whetheritwasacancelforaseriousreason = si la résiliation invoquait un motif grave
+account.transparency.whetheritwasacancelforaseriousreason = si la résiliation invoquait un motif sérieux
 
 account.transparency.wholemonthsrefunded = mois entiers remboursés
 

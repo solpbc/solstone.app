@@ -1440,9 +1440,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , nunca o seu 
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , nunca o seu diário, que fica no dispositivo em que ele roda. ele roda em hardware confidencial que { $slot-1 } opera, usando um modelo que { $slot-2 } opera por conta própria, sem provedor de IA de terceiros no caminho. nenhum conteúdo é retido · nenhuma pessoa revisa · nada é usado para treinar.
 
-account.services.noanalyticsandnotrackingsignin = sem estatísticas de uso e sem rastreamento. entre só para gerenciar o que você ativou. o solstone em si nunca pede para você entrar.
+account.services.noanalyticsandnotrackingsignin = sem analytics e sem rastreamento. entre só para gerenciar o que você ativou. o solstone em si nunca pede para você entrar.
 
-account.services.noanalyticsnobehavioralprofilingandno = sem estatísticas de uso, sem perfilamento comportamental e sem terceiro no caminho além do serviço de push do seu celular e, no iphone, { $slot-1 }, em cuja rede o nosso salto roda. notificações nunca viram um jeito de vigiar você.
+account.services.noanalyticsnobehavioralprofilingandno = sem analytics, sem perfilamento comportamental e sem terceiro no caminho além do serviço de push do seu celular e, no iphone, { $slot-1 }, em cuja rede funciona o nosso ponto de encaminhamento. notificações nunca viram um jeito de vigiar você.
 
 account.services.nocontentisretainednohumanreviews = nenhum conteúdo é retido · nenhuma pessoa o revisa · nada é usado para treinar
 
@@ -1768,7 +1768,7 @@ account.signin.howyousigninaddmorethan = como você entra. adicione mais de uma 
 
 account.signin.makeprimary = tornar principal
 
-account.signin.noanalyticsandnotrackingthisis = sem estatísticas de uso e sem rastreamento. esta é a única superfície do solstone que chega a saber que é você, e só depois que você entra.
+account.signin.noanalyticsandnotrackingthisis = sem analytics e sem rastreamento. esta é a única superfície do solstone que chega a saber que é você, e só depois que você entra.
 
 account.signin.noemailaddressesforyoursignin = nenhum endereço de e-mail para o seu acesso.
 
@@ -2448,7 +2448,7 @@ account.transparency.whetheritendedthesubscriptionthedayitwasmade = se o cancela
 
 account.transparency.whetheritendsattheendofthepaidperiod = se termina no fim do período pago
 
-account.transparency.whetheritwasacancelforaseriousreason = se foi um cancelamento por um motivo grave
+account.transparency.whetheritwasacancelforaseriousreason = se foi um cancelamento por um motivo sério
 
 account.transparency.wholemonthsrefunded = meses inteiros reembolsados
 

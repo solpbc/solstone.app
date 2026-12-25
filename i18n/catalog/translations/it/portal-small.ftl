@@ -337,7 +337,7 @@ account.enable.restorefromencryptedbackup = ripristina dal backup cifrato
 account.enable.restoringtakestwothings = { $slot-1 } non conserva alcuna copia della tua chiave di ripristino. per il ripristino servono due cose: la tua chiave di ripristino e un accesso al portale dei servizi.
 account.enable.scoutapprovalrequired = approvazione come scout richiesta
 
-account.enable.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale gratuita dal diario e condividere feedback che aiutano a dare forma a solstone.
+account.enable.scoutistesterprogramapprovedscoutscan = scout è il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale gratuita dal diario e condividere feedback che aiutano a dare forma a solstone.
 
 account.enable.seeyoursubscription = vedi il tuo abbonamento
 
@@ -729,7 +729,7 @@ account.portal.newest = sono visibili
 
 account.portal.no = no
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = niente analitiche, niente dati comportamentali, niente tracciamento di terze parti: non è una promessa, è un impegno strutturale ai sensi di
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = niente analytics, niente dati comportamentali, niente tracciamento di terze parti: non è una promessa, è un impegno strutturale ai sensi di
 
 account.portal.noticeversion = versione dell'avviso
 
@@ -894,7 +894,7 @@ account.portal.youallowed2 = hai consentito
 
 account.portal.youcanturnitofffromthejournalanytime = puoi disattivarlo dal diario quando vuoi.
 
-account.portal.youneverhavepayusyourjournal = non devi mai pagarci. il tuo diario può ragionare sul tuo computer con il modello locale o usare un modello tuo. { $slot-1 } non è coinvolta in nessuno dei due casi. l'abbonamento serve solo per l'hardware confidenziale che { $slot-2 } gestisce per te.
+account.portal.youneverhavepayusyourjournal = pagarci non è mai obbligatorio. il tuo diario può ragionare sul tuo computer con il modello locale o usare un modello tuo. { $slot-1 } non è coinvolta in nessuno dei due casi. l'abbonamento serve solo per l'hardware confidenziale che { $slot-2 } gestisce per te.
 
 account.portal.yourjournalisalwaysprivateonlyyours = il tuo diario è sempre privato, solo tuo.
 
@@ -944,7 +944,7 @@ account.scout.sharefeedbackthroughsupportandfollowwhatschang = invia feedback tr
 
 account.scout.terms = termini
 
-account.scout.testerprogram = · programma di prova
+account.scout.testerprogram = · programma per tester
 
 account.scout.yourjournaldoesthechecking = il controllo spetta al tuo diario
 
@@ -1088,9 +1088,9 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , mai il tuo d
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , mai il tuo diario, che resta sul dispositivo su cui gira. l'elaborazione avviene su hardware confidenziale gestito da { $slot-1 }, con un modello gestito direttamente da { $slot-2 }, senza il coinvolgimento di fornitori di IA di terze parti. nessun contenuto viene conservato · nessuna persona lo esamina · niente viene usato per l'addestramento.
 
-account.services.noanalyticsandnotrackingsignin = niente strumenti di analisi e niente tracciamento. accedi solo per gestire ciò che hai attivato. solstone non ti chiede mai di accedere.
+account.services.noanalyticsandnotrackingsignin = niente analytics e niente tracciamento. accedi solo per gestire ciò che hai attivato. solstone non ti chiede mai di accedere.
 
-account.services.noanalyticsnobehavioralprofilingandno = niente strumenti di analisi né profilazione comportamentale. gli unici terzi coinvolti sono il servizio push del tuo telefono e, per iphone, { $slot-1 }, sulla cui rete passa il nostro inoltro. le notifiche non vengono mai usate per osservarti.
+account.services.noanalyticsnobehavioralprofilingandno = niente analytics né profilazione comportamentale. gli unici terzi coinvolti sono il servizio push del tuo telefono e, per iphone, { $slot-1 }, sulla cui rete passa il nostro inoltro. le notifiche non vengono mai usate per osservarti.
 
 account.services.nocontentisretainednohumanreviews = nessun contenuto conservato · nessuna persona lo esamina · nulla usato per l'addestramento
 
@@ -1188,9 +1188,9 @@ account.services.scout2 = scout
 
 account.services.scoutaccessforthissigninhas = l'accesso scout per questo accesso è terminato.
 
-account.services.scoutistesterprogramapprovedscoutscan = scout è il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
+account.services.scoutistesterprogramapprovedscoutscan = scout è il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout è il programma di prova. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
+account.services.scoutistesterprogramapprovedscoutsget = scout è il programma per tester. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
 
 account.services.scouts = scout
 
@@ -1224,9 +1224,9 @@ account.services.telluswhatyoureseeingor = dicci che cosa stai vedendo, oppure s
 
 account.services.terms2 = termini
 
-account.services.testerprogramapprovedscoutscanenableconfidential = il programma di prova. gli scout approvati possono attivare l'elaborazione confidenziale.
+account.services.testerprogramapprovedscoutscanenableconfidential = il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale.
 
-account.services.testerprogramconfidentialprocessingiscomplimentary = il programma di prova. l'elaborazione confidenziale è gratuita per gli scout approvati.
+account.services.testerprogramconfidentialprocessingiscomplimentary = il programma per tester. l'elaborazione confidenziale è gratuita per gli scout approvati.
 
 account.services.textandimagesthatgomodelfor = il testo e le immagini che vanno a un modello per l'elaborazione. quando l'interruttore dell'audio è attivo (è l'impostazione predefinita), escono anche le tue registrazioni audio per la trascrizione.
 
@@ -1296,15 +1296,15 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = scegli che cos
 
 account.services.yougetshortheadsuponyour = ricevi un breve avviso sul telefono o sul portatile, mai il contenuto stesso.
 
-account.services.youneverhavepayusbringyour = non devi mai pagarci. puoi usare un bucket tuo (backblaze b2, s3 o qualsiasi altro) senza pagarci e configurarlo dal diario. questo riguarda solo lo spazio di archiviazione gestito per te da { $slot-1 }.
+account.services.youneverhavepayusbringyour = pagarci non è mai obbligatorio. puoi usare un bucket tuo (backblaze b2, s3 o qualsiasi altro) senza pagarci e configurarlo dal diario. questo riguarda solo lo spazio di archiviazione gestito per te da { $slot-1 }.
 
-account.services.youneverhavepayusonyour = non devi mai pagarci. sulla tua rete (stesso wifi, o una tua vpn), connettersi al tuo diario è sempre gratuito. questo copre solo il relay che { $slot-1 } gestisce per te.
+account.services.youneverhavepayusonyour = pagarci non è mai obbligatorio. sulla tua rete (stesso wifi, o una tua vpn), connettersi al tuo diario è sempre gratuito. questo copre solo il relay che { $slot-1 } gestisce per te.
 
-account.services.youneverhavepayusyourjournal = non devi mai pagarci. il tuo diario non ha bisogno di { $slot-1 } per essere raggiungibile.
+account.services.youneverhavepayusyourjournal = pagarci non è mai obbligatorio. il tuo diario non ha bisogno di { $slot-1 } per essere raggiungibile.
 
-account.services.youneverhavetopayus = non devi mai pagarci.
+account.services.youneverhavetopayus = pagarci non è mai obbligatorio.
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = non devi mai pagarci. sulla tua rete (stesso wifi, o una tua vpn), connettersi al tuo diario è sempre gratuito. questo copre solo il relay che { $slot-1 } gestisce per te.
+account.services.youneverhavetopayusonyourownnetworksamewifiory = pagarci non è mai obbligatorio. sulla tua rete (stesso wifi, o una tua vpn), connettersi al tuo diario è sempre gratuito. questo copre solo il relay che { $slot-1 } gestisce per te.
 
 account.services.yourchoice = la tua scelta
 
@@ -1402,7 +1402,7 @@ account.signin.itexpires10minutesafterwesentit.v2 = . scade 10 minuti dopo che l
 
 account.signin.makeprimary = rendi principale
 
-account.signin.noanalyticsandnotrackingthisis = niente strumenti di analisi né tracciamento. questa è l'unica parte di solstone che sa che sei tu, e solo dopo che accedi.
+account.signin.noanalyticsandnotrackingthisis = niente analytics né tracciamento. questa è l'unica parte di solstone che sa che sei tu, e solo dopo che accedi.
 
 account.signin.noemailaddressesforyoursignin = nessun indirizzo email per il tuo accesso.
 
@@ -1977,7 +1977,7 @@ account.transparency.whetheritendedthesubscriptionthedayitwasmade = se la disdet
 
 account.transparency.whetheritendsattheendofthepaidperiod = se termina alla fine del periodo pagato
 
-account.transparency.whetheritwasacancelforaseriousreason = se si trattava di una disdetta per un motivo grave
+account.transparency.whetheritwasacancelforaseriousreason = se si trattava di una disdetta per un motivo serio
 
 account.transparency.wholemonthsrefunded = mesi interi rimborsati
 
