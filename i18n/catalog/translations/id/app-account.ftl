@@ -756,11 +756,11 @@ account.export.thissectionwastoolargeincludesafely = bagian ini terlalu besar un
 
 account.export.toomanyverificationattemptstryagainlater = terlalu banyak percobaan verifikasi; coba lagi nanti
 
-account.handles.blocked = heilhitler, bunuhsemuayahudi, bunuhsemuamuslim, bunuhsemuakulithitam, bunuhsemuagay, pornografianakdijual, belipornografianak, jualpornografianak
+account.handles.blocked = heilhitler, bunuhsemuayahudi, bunuhsemuamuslim, bunuhsemuagay, bunuhlgbt, bunuhkafir, bunuhahmadiyah, ganyangcina, usircina, cinababi, usirrohingya, monyetpapua, syiahlaknatullah, yahudilaknatullah, videopornoanak, jualvideopornoanak, bokepanak, bokepbocil, videogaykids
 
 account.handles.brand = resmi
 
-account.handles.roles = dukungan, masuk, keamanan, penagihan, pemulihan, penyalahgunaan, admin, administrator, staf, verifikasi, terverifikasi, bantuan, resmi, moderator
+account.handles.roles = dukungan, masuk, keamanan, penagihan, tagihan, pemulihan, penyalahgunaan, pengaduan, admin, administrator, staf, petugas, verifikasi, terverifikasi, bantuan, pusatbantuan, layananpelanggan, layanankonsumen, cs, customerservice, customercare, callcenter, resmi, akunresmi, moderator
 
 account.head.updaterefused = pembaruan ditolak
 
@@ -1302,7 +1302,7 @@ account.portal.youallowed2 = Anda mengizinkan
 
 account.portal.youcanturnitofffromthejournalanytime = Anda dapat menonaktifkannya dari jurnal kapan saja.
 
-account.portal.youneverhavepayusyourjournal = Anda tidak pernah perlu membayar kami. jurnal Anda dapat berpikir di komputer Anda sendiri dengan model lokal, atau dengan model Anda sendiri, dan { $slot-1 } tidak berada dalam alur tersebut. langganan hanya untuk perangkat keras rahasia yang dijalankan { $slot-2 } untuk Anda.
+account.portal.youneverhavepayusyourjournal = Anda tidak pernah perlu membayar kami. jurnal Anda dapat berpikir di komputer Anda sendiri dengan model lokal, atau dengan model Anda sendiri, dan { $slot-1 } tidak berada dalam alur tersebut. langganan hanya mencakup perangkat keras untuk komputasi rahasia yang dijalankan { $slot-2 } untuk Anda.
 
 account.portal.yourjournalisalwaysprivateonlyyours = jurnal Anda selalu pribadi, hanya milik Anda.
 
@@ -1452,7 +1452,7 @@ account.services.available = tersedia
 
 account.services.available2 = tersedia
 
-account.services.availableapprovedscoutsthinkoffyourdevice = tersedia bagi scout yang disetujui. berpikir di luar perangkat Anda pada perangkat keras rahasia yang dioperasikan { $slot-1 }. layanan tidak menyimpan konten prompt atau respons.
+account.services.availableapprovedscoutsthinkoffyourdevice = tersedia bagi scout yang disetujui. berpikir di luar perangkat Anda pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }. layanan tidak menyimpan konten prompt atau respons.
 
 account.services.availableenablefromyourjournal = tersedia untuk diaktifkan dari jurnal Anda
 
@@ -1486,7 +1486,7 @@ account.services.complimentaryforapprovedscoutsturniton = gratis bagi scout yang
 
 account.services.complimentarywhileyoureanapprovedscout2 = gratis selama Anda menjadi scout yang disetujui.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = GPU rahasia di { $slot-1 } yang dioperasikan { $slot-2 }. batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses, dan model yang berjalan di sana adalah milik { $slot-3 } sendiri. tidak ada penyedia AI pihak ketiga dalam alur ini.
+account.services.confidentialgpusinmicrosoftazurethatsol = GPU untuk komputasi rahasia di { $slot-1 } yang dioperasikan { $slot-2 }. batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses, dan model yang berjalan di sana adalah milik { $slot-3 } sendiri. tidak ada penyedia AI pihak ketiga dalam alur ini.
 
 account.services.confidentialprocessing = pemrosesan rahasia
 
@@ -1500,13 +1500,13 @@ account.services.confidentialprocessingisavailabletoapprovedsco = pemrosesan rah
 
 account.services.confidentialprocessingiscomplimentarywhileyoure = pemrosesan rahasia gratis selama Anda menjadi scout yang disetujui. aktifkan dari jurnal Anda.
 
-account.services.confidentialprocessingoffyourdeviceonconfidential = pemrosesan rahasia, di luar perangkat Anda pada perangkat keras rahasia.
+account.services.confidentialprocessingoffyourdeviceonconfidential = pemrosesan rahasia, di luar perangkat Anda pada perangkat keras untuk komputasi rahasia.
 
 account.services.confidentialprocessingsends = pemrosesan rahasia mengirim
 
 account.services.confidentialprocessingsends2 = pemrosesan rahasia mengirim
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
+account.services.confidentialprocessingsendsyourthinkingoffyour = pemrosesan rahasia mengirim pemikiran Anda ke luar perangkat Anda, tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
 
 account.services.confirmscoutcovenant = konfirmasi komitmen scout
 
@@ -1560,7 +1560,7 @@ account.services.modelissameeitherwayparakeettdt = jurnal Anda dapat menjalankan
 
 account.services.modelsolpbcrunsitselfnothird = model yang dijalankan sendiri oleh { $slot-1 }. tidak ada penyedia AI pihak ketiga dalam alur ini.
 
-account.services.modelsolpbcrunsitselfwithno = model yang dijalankan sendiri oleh { $slot-1 }, tanpa penyedia AI pihak ketiga dalam alur ini. model ini berjalan pada GPU rahasia di { $slot-2 } yang dioperasikan { $slot-3 }, tempat batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses.
+account.services.modelsolpbcrunsitselfwithno = model yang dijalankan sendiri oleh { $slot-1 }, tanpa penyedia AI pihak ketiga dalam alur ini. model ini berjalan pada GPU untuk komputasi rahasia di { $slot-2 } yang dioperasikan { $slot-3 }, tempat batas perangkat keras menjaga agar host cloud dikecualikan dari apa yang diproses.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }pemrosesan rahasia tersedia bagi akses masuk ini
 
@@ -1572,9 +1572,9 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }pembaya
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }jaringan pribadi Anda aktif
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
 
 account.services.noanalyticsandnotrackingsignin = tanpa analitik dan tanpa pelacakan. masuk hanya untuk mengelola layanan yang Anda aktifkan. solstone sendiri tidak pernah meminta Anda masuk.
 
@@ -1698,7 +1698,7 @@ account.services.scouts = scout
 
 account.services.services = layanan
 
-account.services.serviceturnsspeechtextinmemoryon = layanan mengubah ucapan menjadi teks di dalam memori pada perangkat keras rahasia yang dioperasikan { $slot-1 } dan mengembalikan transkrip ke jurnal Anda. tidak ada yang ditulis, tidak ada yang disimpan, tidak ada tinjauan manusia, tidak ada yang digunakan untuk pelatihan.
+account.services.serviceturnsspeechtextinmemoryon = layanan mengubah ucapan menjadi teks di dalam memori pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 } dan mengembalikan transkrip ke jurnal Anda. tidak ada yang ditulis, tidak ada yang disimpan, tidak ada tinjauan manusia, tidak ada yang digunakan untuk pelatihan.
 
 account.services.sessionspasskeysandemailaddresses = sesi, kunci sandi, dan alamat email.
 
@@ -1746,7 +1746,7 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = aplikasi solst
 
 account.services.thinkingleaves = pemikiran keluar
 
-account.services.thinkoffyourdeviceonconfidentialhardware = berpikir di luar perangkat Anda pada perangkat keras rahasia yang dioperasikan { $slot-1 }. layanan tidak menyimpan konten prompt atau respons.
+account.services.thinkoffyourdeviceonconfidentialhardware = berpikir di luar perangkat Anda pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }. layanan tidak menyimpan konten prompt atau respons.
 
 account.services.torequestaccess = untuk meminta akses.
 
@@ -1922,7 +1922,7 @@ account.signin.nocodecheck = kami tidak mengirim kode ke email Anda karena kami 
 
 account.signin.nocodenetworklimit = kami tidak mengirim kode ke email Anda karena terlalu banyak permintaan kode dari jaringan Anda dalam satu jam terakhir. coba lagi setelah satu jam. jika terus terjadi, kirim email ke support@solstone.app dan kami akan membantu.
 
-account.signin.nocodenotsent = kami baru saja tidak dapat mengirim kode ke email Anda. coba lagi beberapa menit lagi. jika terus terjadi, kirim email ke support@solstone.app dan kami akan membantu.
+account.signin.nocodenotsent = kami tidak dapat mengirim kode ke email Anda saat ini. coba lagi beberapa menit lagi. jika terus terjadi, kirim email ke support@solstone.app dan kami akan membantu.
 
 account.signin.noemailaddressesforyoursignin = tidak ada alamat email untuk akses masuk Anda.
 

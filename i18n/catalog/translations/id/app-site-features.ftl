@@ -1908,7 +1908,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima ap
 
 site.pageinstall.thewindowsappisbuiltforx64 = aplikasi { $slot-1 } dibuat untuk PC x64; { $slot-2 } 11 di arm64 menjalankan aplikasi x64 melalui emulasi bawaannya, tetapi aplikasi ini belum diuji di arm64.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = jalankan pemikiran di luar perangkat Anda, pada perangkat keras rahasia yang dioperasikan { $slot-1 }, seharga US$96 per tahun atau US$9,99 per bulan. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan. { $slot-2 }cara kerjanya{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = jalankan pemikiran di luar perangkat Anda, pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, seharga US$96 per tahun atau US$9,99 per bulan. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan. { $slot-2 }cara kerjanya{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 

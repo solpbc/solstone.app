@@ -2242,7 +2242,7 @@ site.pagegallery.item31builder = dibuat oleh Claude
 
 site.pagegallery.item31format = kenang-kenangan interaktif
 
-site.pagegallery.item31hook = stoples kaca berisi 37 momen baik kecil dari tahun William, sebagian besar dalam kata-kata persis dari orang lain. ambil satu catatan lalu buka lipatannya.
+site.pagegallery.item31hook = stoples kaca berisi 37 momen kecil yang baik dari tahun William, sebagian besar dalam kata-kata asli orang lain. ambil satu catatan lalu buka lipatannya.
 
 site.pagegallery.item31title = hal-hal baik dari 2025 Anda
 
@@ -2256,7 +2256,7 @@ site.pagegallery.item32format = penelusuran 3D interaktif
 
 site.pagegallery.item32hook = telusuri gedung teater tempat William bekerja, dari belakang panggung hingga balkon atas. tombol lensa menampilkan mana yang berasal dari jurnalnya, dari sejarah publik, atau imajinasi.
 
-site.pagegallery.item32title = teater, penelusuran
+site.pagegallery.item32title = teater, sebuah penelusuran
 
 site.pagegallery.lede = saat menghubungkan jurnal ke Claude atau ChatGPT, Anda dapat meminta hampir apa saja: buku siap cetak dari satu minggu, peta satu tahun Anda, objek 3D untuk meja Anda, atau tabel yang tepat dengan tautan kembali ke momen di baliknya.
 
@@ -2344,7 +2344,7 @@ site.pageindex.thepeopleandprojectsinyourdays = orang dan proyek dalam hari-hari
 
 site.pageindex.theresnotelemetrynoanalyticsvendor = tidak ada telemetri, tidak ada vendor analitik, dan tidak ada pelacakan perilaku. dengan sendirinya, { $slot-1 } hanya membuat koneksi keluar untuk mengambil pembaruan, model, dan alatnya, yang meninggalkan jenis log yang sama seperti saat mengunjungi situs web mana pun. { $slot-2 }Kebijakan Privasi{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = pemikiran di luar perangkat Anda, pada perangkat keras rahasia yang dioperasikan { $slot-1 }, tanpa konten yang disimpan.
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = pemikiran di luar perangkat Anda, pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, tanpa konten yang disimpan.
 
 site.pageindex.throughatunnelofyourownor = melalui tunnel Anda sendiri, atau melalui { $slot-1 }.
 
