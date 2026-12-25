@@ -4736,13 +4736,13 @@ site.features.lunchmoneybody = మీ సొంత API టోకెన్‌త�
 site.features.lunchmoneyhead = మీ Lunch Money లావాదేవీలు
 
 site.pagegallery.item30act1 = వస్త్రాన్ని తెరవండి
-site.pagegallery.item30alt = మధ్యలో 2025తో, చిన్న ఎంబ్రాయిడరీ శైలి చిత్రాలతో నిండిన, పన్నెండు నెలల భాగాల గుండ్రని క్రీమ్ వస్త్రం
+site.pagegallery.item30alt = మధ్యలో 2025తో, పన్నెండు నెలల భాగాలుగా విభజించిన, చిన్న ఎంబ్రాయిడరీ శైలి చిత్రాలతో నిండిన గుండ్రని క్రీమ్ వస్త్రం
 site.pagegallery.item30builder = Claude నిర్మించింది
 site.pagegallery.item30format = ఇంటరాక్టివ్ చిత్రం
 site.pagegallery.item30hook = ప్రతి రోజుకు చిన్న ఎంబ్రాయిడరీ శైలి చిత్రంతో, ఒక గుండ్రని వస్త్రంగా William ఏడాది. జూమ్ చేసి, ఊహించి, ఏం జరిగిందో చూడటానికి ఒకదాన్ని తాకండి.
 site.pagegallery.item30title = నా 2025, కుట్టినది
 site.pagegallery.item31act1 = జాడీని తెరవండి
-site.pagegallery.item31alt = కొవ్వొత్తి వెలుగులో చెక్క బల్లపై మడిచిన కాగితం గమనికలతో నిండిన గాజు జాడీ, పక్కనే దాని కార్క్ మూత
+site.pagegallery.item31alt = కొవ్వొత్తి వెలుగులో చెక్క బల్లపై ఉన్న, మడిచిన కాగితం గమనికలతో నిండిన గాజు జాడీ, పక్కనే దాని కార్క్ మూత
 site.pagegallery.item31builder = Claude నిర్మించింది
 site.pagegallery.item31format = ఇంటరాక్టివ్ జ్ఞాపిక
 site.pagegallery.item31hook = William ఏడాదిలోని 37 చిన్న మంచి క్షణాలున్న గాజు జాడీ, చాలా వరకు ఉన్నది ఉన్నట్లు ఇతరుల మాటల్లోనే. ఒక గమనికను తీసి విప్పండి.

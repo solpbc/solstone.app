@@ -4750,5 +4750,5 @@ site.pagegallery.item32act1 = Theater öffnen
 site.pagegallery.item32alt = sonnige Holzbühne, von einer Galerie aus gesehen, mit blau bemalter Decke, zwei rot durchzogenen Säulen und einem Holzstuhl
 site.pagegallery.item32builder = erstellt von Claude
 site.pagegallery.item32format = interaktiver 3D-Rundgang
-site.pagegallery.item32hook = gehe durch das Theater, in dem William arbeitet, von der Hinterbühne zu den oberen Galerien. eine Linse zeigt, was aus seinem Journal, aus öffentlicher Geschichte oder erdacht ist.
+site.pagegallery.item32hook = gehe durch das Theater, in dem William arbeitet, von der Hinterbühne zu den oberen Galerien. eine Linse zeigt, was aus seinem Journal stammt, historisch belegt oder erdacht ist.
 site.pagegallery.item32title = das Theater, ein Rundgang

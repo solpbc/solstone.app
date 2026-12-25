@@ -4736,7 +4736,7 @@ site.features.lunchmoneybody = connetti Lunch Money con il tuo token API e scegl
 site.features.lunchmoneyhead = le tue transazioni di Lunch Money
 
 site.pagegallery.item30act1 = apri la tela
-site.pagegallery.item30alt = tela rotonda color crema divisa in dodici spicchi mensili, piena di piccole immagini in stile ricamo, con 2025 al centro
+site.pagegallery.item30alt = tela rotonda color crema divisa in dodici spicchi mensili, piena di piccole immagini in stile ricamo, con il 2025 al centro
 site.pagegallery.item30builder = creato da Claude
 site.pagegallery.item30format = immagine interattiva
 site.pagegallery.item30hook = l'anno di William come una tela rotonda, con una piccola immagine in stile ricamo per ogni giorno. ingrandisci, indovina, poi toccane una per vedere cosa è successo.
@@ -4748,7 +4748,7 @@ site.pagegallery.item31format = ricordo interattivo
 site.pagegallery.item31hook = un barattolo di vetro con 37 piccoli bei momenti dell'anno di William, per lo più con le parole esatte degli altri. tira fuori un biglietto e aprilo.
 site.pagegallery.item31title = cose belle del tuo 2025
 site.pagegallery.item32act1 = apri il teatro
-site.pagegallery.item32alt = palcoscenico di legno al sole visto da una galleria, con soffitto dipinto di blu, due colonne striate di rosso e una sedia di legno
+site.pagegallery.item32alt = palcoscenico di legno al sole, visto da una galleria, con soffitto dipinto di blu, due colonne striate di rosso e una sedia di legno
 site.pagegallery.item32builder = creato da Claude
 site.pagegallery.item32format = passeggiata 3D interattiva
 site.pagegallery.item32hook = esplora il teatro in cui lavora William, dal dietro le quinte alle gallerie superiori. una lente mostra ciò che viene dal suo diario, dalla storia pubblica o dall'immaginazione.

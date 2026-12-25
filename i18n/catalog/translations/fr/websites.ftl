@@ -4735,7 +4735,7 @@ site.features.lunchmoneybody = connecte Lunch Money avec ton propre jeton d’AP
 site.features.lunchmoneyhead = tes transactions Lunch Money
 
 site.pagegallery.item30act1 = ouvrir la toile
-site.pagegallery.item30alt = toile ronde crème divisée en douze parts de mois, couverte de petites images façon broderie, avec 2025 au centre
+site.pagegallery.item30alt = toile ronde crème divisée en douze parts, une par mois, couverte de petites images façon broderie, avec 2025 au centre
 site.pagegallery.item30builder = créé par Claude
 site.pagegallery.item30format = image interactive
 site.pagegallery.item30hook = l’année de William en une toile ronde, avec une petite image façon broderie pour chaque jour. zoome, devine, puis touche une image pour voir ce qui s’est passé.
