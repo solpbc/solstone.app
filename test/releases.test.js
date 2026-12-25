@@ -745,22 +745,22 @@ test("an empty stream falls back to the shared unavailable message once a stream
 });
 
 test("same-day releases keep separate jumps and summaries belong to the actual change", () => {
-  const items = ["a different build", "on the memories view, you can now delete entries", "another build"]
-    .map(description => ({ version: "2.0.121", pubDate: "2026-12-25", description }));
-  const html = renderReleasesPage(items, "journal", { locale: "de" });
+  const items = ["a different build", "### Fixed\n- if a tile failed to open and you tried again right away, the app could ignore the second click. now the app tries again and tells you if your journal is busy.", "### Fixed\n- if a tile failed to open, restart the app before trying again."]
+    .map(description => ({ version: "2.0.81", pubDate: "2026-12-25", description }));
+  const html = renderReleasesPage(items, "linux", { locale: "de" });
   const articles = html.split('<article class="release">').slice(1);
   assert.equal(articles.length, 3);
   assert.match(html, /25\. Dezember 2026/);
   const ids = articles.map(block => block.match(/<h2 id="([^"]+)"/)[1]);
   assert.equal(new Set(ids).size, 3);
-  assert.equal(ids[0], "v2.0.121");
+  assert.equal(ids[0], "v2.0.81");
   for (const id of ids) assert.ok(html.includes('href="#' + id + '"'));
   assert.deepEqual(articles.map(block => block.includes('class="rel-summary"')), [false, true, false]);
   assert.ok(articles.every(block => block.includes('lang="en"') && block.includes('href="#versions"')));
 });
 
 test("a link around the bundled version preserves the summary", () => {
-  const description = "updated the bundled journal to [2.0.121](https://solstone.app/releases#v2.0.121)";
+  const description = "### Changed\n- updated the bundled journal to [2.0.121](https://solstone.app/releases#v2.0.121) →";
   const html = renderReleasesPage([{ version: "2.0.121", description }], "journalMacos", { locale: "de" });
   assert.match(html, /class="rel-summary"/);
 });

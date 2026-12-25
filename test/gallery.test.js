@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import test from "node:test";
+import vm from "node:vm";
 
 const root = new URL("../", import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), "utf8");
@@ -154,5 +155,65 @@ test("my-2025-stitched has every day of 2025 once, in order, each linked to its 
     const date = new Date(Date.UTC(2025, 0, 1 + i)).toISOString().slice(0, 10);
     assert.equal(day.d, date);
     assert.equal(day.u, `https://read.williams-journal.org/app/activities/${date.replaceAll("-", "")}`);
+  }
+});
+
+test("a failed clipboard and fallback leave the prompt selectable with accurate feedback", async () => {
+  for (const outcome of ["reject", "throw", "success"]) {
+    const status = {}, live = {}, toggle = { setAttribute() {} };
+    const preview = { classList: { toggle(_, open) { preview.open = open; } }, focus() {} };
+    const button = {
+      dataset: { copyPrompt: "one:0" }, focus() {},
+      closest: selector => selector === "button" ? button : card,
+      classList: { add() {}, remove() {} },
+    };
+    const tray = {
+      querySelector: selector => ({
+        "[data-copy-prompt]": button, "[data-toggle-prompt]": toggle,
+        ".gal-manual": status, ".gal-prompt-preview": preview,
+      })[selector],
+      querySelectorAll: () => [],
+    };
+    const card = {
+      dataset: { id: "one" },
+      querySelector: selector => selector === ".gal-prompt-mount" ? { querySelector: () => tray } : tray.querySelector(selector),
+    };
+    let click, selected, copied;
+    const gallery = {
+      dataset: { lManual: "manual" },
+      querySelectorAll: selector => selector === ".gal-card" ? [card] : [],
+      addEventListener: (_, handler) => { click = handler; },
+    };
+    const document = {
+      getElementById: id => ({ "gal-root": gallery, "gal-live": live })[id],
+      activeElement: button, body: { appendChild() {} },
+      createElement: () => ({ style: {}, select() {}, remove() {} }),
+      execCommand() { if (outcome === "throw") throw Error(); return false; },
+    };
+    const clipboard = {
+      writeText(text) {
+        if (outcome === "reject") return Promise.reject(Error());
+        if (outcome === "throw") throw Error();
+        copied = text;
+      },
+    };
+    vm.runInNewContext(read("public/static/gallery.js"), {
+      document, navigator: { clipboard }, location: { search: "" }, URLSearchParams,
+      window: { addEventListener() {}, getSelection: () => ({ selectAllChildren(node) { selected = node; } }) },
+      fetch: async () => ({ json: async () => ({ one: [{ text: "example" }] }) }),
+      clearTimeout, setTimeout() {},
+    });
+    await new Promise(resolve => setImmediate(resolve));
+    click({ target: button });
+    await new Promise(resolve => setImmediate(resolve));
+    if (outcome === "success") {
+      assert.equal(copied, "example");
+      assert.equal(live.textContent, "copied");
+    } else {
+      assert.equal(status.textContent, "manual");
+      assert.equal(preview.open, true);
+      assert.equal(selected, preview);
+      assert.notEqual(live.textContent, "copied");
+    }
   }
 });

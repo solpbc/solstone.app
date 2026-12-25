@@ -724,17 +724,30 @@ function uniqueArticleId(item, seenIds) {
 
 // Only show an editorial summary alongside its own upstream note. Versions
 // can recur, even on a single day, and not every stream has a build number.
+// Refresh the version, noteKey(renderNotesMarkdown(description)) and
+// catalog id together after reviewing and translating a new summary.
+// Check the complete visible note so a revised build cannot inherit copy
+// based on a shared opening sentence. Ignore link destinations and layout.
+function noteKey(notes) {
+  const text = notes.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  let checksum = 2166136261;
+  for (let i = 0; i < text.length; i++) {
+    checksum = Math.imul(checksum ^ text.charCodeAt(i), 16777619);
+  }
+  return text.length + "-" + (checksum >>> 0).toString(16);
+}
+
 const summaries = {
-  journal: ["2.0.121", "on the memories view, you can now delete entries", "memories"],
-  macos: ["2.0.108", "agent instructions you can copy now call", "macname"],
-  "journal-macos": ["2.0.121", "updated the bundled journal to 2.0.121", "bundled"],
-  windows: ["2.0.84", "now shows in Brazilian Portuguese", "portuguese"],
-  linux: ["2.0.81", "if a tile failed to open", "retry"],
-  android: ["2.1.81", "now comes in Brazilian Portuguese", "portuguese"],
-  wear: ["1.0.7", "now comes in Brazilian Portuguese", "portuguese"],
-  ios: ["2.0.46-202", "reopening your journal can now bring back", "restore"],
-  browser: ["0.5.12", "now comes in Brazilian Portuguese", "portuguese"],
-  garmin: ["1.2.2", "short clips are now labeled", "short"],
+  journal: ["2.0.121", "29209-95547eba", "memories"],
+  macos: ["2.0.108", "99-c9df1fb3", "macname"],
+  "journal-macos": ["2.0.121", "48-36b47beb", "bundled"],
+  windows: ["2.0.84", "709-fb272177", "portuguese"],
+  linux: ["2.0.81", "164-4f753d24", "retry"],
+  android: ["2.1.81", "592-a142670a", "portuguese"],
+  wear: ["1.0.7", "446-ac563192", "portuguese"],
+  ios: ["2.0.46-202", "2248-4a13d30d", "restore"],
+  browser: ["0.5.12", "2630-25ba1a31", "portuguese"],
+  garmin: ["1.2.2", "174-b3a30b96", "short"],
 };
 
 function renderArticle(item, config, { locale, textFor, releasesHref, anchorId, message }) {
@@ -753,7 +766,7 @@ function renderArticle(item, config, { locale, textFor, releasesHref, anchorId, 
   if (notes) {
     if (locale !== SOURCE_LOCALE) {
       const summary = summaries[config.stream];
-      if (summary && item.version === summary[0] && notes.replace(/<[^>]+>/g, "").includes(summary[1])) {
+      if (summary && item.version === summary[0] && noteKey(notes) === summary[1]) {
         lines.push(`    <p class="rel-summary">${message('site.releases.' + summary[2])}</p>`);
       }
       lines.push(`    <p class="rel-language">${message('site.releases.english')}</p>`);
