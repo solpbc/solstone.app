@@ -1578,7 +1578,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tida
 
 account.services.noanalyticsandnotrackingsignin = tanpa analitik dan tanpa pelacakan. masuk hanya untuk mengelola layanan yang Anda aktifkan. solstone sendiri tidak pernah meminta Anda masuk.
 
-account.services.noanalyticsnobehavioralprofilingandno = tanpa analitik, tanpa pembuatan profil perilaku, dan tidak ada pihak ketiga dalam alur ini selain layanan notifikasi push ponsel Anda dan, untuk iphone, { $slot-1 }, yang jaringannya menjalankan hop kami. notifikasi tidak pernah menjadi cara untuk mengawasi Anda.
+account.services.noanalyticsnobehavioralprofilingandno = tanpa analitik, tanpa pemrofilan perilaku, dan tidak ada pihak ketiga dalam alur ini selain layanan notifikasi push ponsel Anda dan, untuk iphone, { $slot-1 }, yang jaringannya dipakai hop kami. notifikasi tidak akan pernah menjadi cara untuk mengawasi Anda.
 
 account.services.nocontentisretainednohumanreviews = tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan
 
