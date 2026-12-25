@@ -2332,7 +2332,7 @@ site.pageindex.searchacrossallofit = cari di semuanya
 
 site.pageindex.seetheservices = lihat layanan →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } tidak dapat menjual atau melisensikan data Anda, bahkan yang sudah dianonimkan atau diagregasi, serta tidak dapat menggunakannya untuk iklan bertarget atau pembuatan profil perilaku. hal itu tertulis dalam { $slot-2 }articles of incorporation{ $slot-3 } kami (dokumen pendirian perusahaan di Colorado), dan tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller. setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } tidak dapat menjual atau melisensikan data Anda, bahkan yang sudah dianonimkan atau diagregasi, serta tidak dapat menggunakannya untuk iklan bertarget atau pemrofilan perilaku. hal itu tertulis dalam { $slot-2 }articles of incorporation{ $slot-3 } kami (dokumen pendirian perusahaan di Colorado), dan tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller. setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } mengoperasikan beberapa layanan, jika Anda menginginkannya. masing-masing memiliki cara gratis untuk melakukannya sendiri yang kami dukung sepenuhnya, tidak ada keterikatan, dan Anda tidak pernah harus membayar kami.
 
