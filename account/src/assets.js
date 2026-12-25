@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=20';
+export const PORTAL_CSS_HREF = '/portal.css?v=21';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -430,6 +430,10 @@ main.terms h3 {
   color: var(--ink);
 }
 main.terms h2 + h3 { margin-top: 14px; }
+
+/* Burmese stacks marks above and below the letters: at the usual heading height,
+   a wrapped heading's lines touch. */
+html:lang(my) :is(h1, h2, h3) { line-height: 1.65; }
 main.terms ul { margin: 0 0 16px; padding-left: 1.35rem; color: var(--ink-soft); }
 main.terms li { margin: 0 0 10px; color: var(--ink-soft); }
 main.terms li:last-child { margin-bottom: 0; }
