@@ -1880,6 +1880,8 @@ account.settings.unknowndevice = perangkat tidak dikenal
 
 account.signin.addanemail = tambahkan email
 
+account.signin.alreadyhaveacode = sudah punya kode?
+
 account.signin.backhome = kembali ke beranda
 
 account.signin.codesentto = kode dikirim ke
@@ -1896,6 +1898,8 @@ account.signin.didntgetit = tidak menerimanya?
 
 account.signin.emailaddresses = alamat email
 
+account.signin.enterit = masukkan kode
+
 account.signin.enteryouremailand6digitcode = masukkan email Anda dan kode 6 digit yang kami kirimkan kepada Anda.
 
 account.signin.foronetimecodewhenyoudon = untuk kode sekali pakai saat Anda tidak memiliki kunci sandi di dekat Anda.
@@ -1909,6 +1913,16 @@ account.signin.itexpires10minutesafterwesentit.v2 = . kode ini kedaluwarsa 10 me
 account.signin.makeprimary = jadikan utama
 
 account.signin.noanalyticsandnotrackingthisis = tanpa analitik dan tanpa pelacakan. ini adalah satu-satunya bagian solstone yang mengetahui bahwa itu Anda, dan hanya setelah Anda masuk.
+
+account.signin.nocodeaddress = kami tidak mengirim kode ke email Anda karena alamat itu tidak tampak seperti alamat email lengkap. periksa lalu coba lagi.
+
+account.signin.nocodeaddresslimit = kami tidak mengirim kode ke email Anda karena terlalu banyak permintaan kode untuk alamat ini dalam satu hari terakhir. coba lagi setelah 24 jam, atau kirim email ke support@solstone.app dan kami akan membantu.
+
+account.signin.nocodecheck = kami tidak mengirim kode ke email Anda karena kami tidak dapat memastikan bahwa Anda manusia. coba lagi. jika terus terjadi, coba browser lain, atau kirim email ke support@solstone.app dan kami akan membantu.
+
+account.signin.nocodenetworklimit = kami tidak mengirim kode ke email Anda karena terlalu banyak permintaan kode dari jaringan Anda dalam satu jam terakhir. coba lagi setelah satu jam. jika terus terjadi, kirim email ke support@solstone.app dan kami akan membantu.
+
+account.signin.nocodenotsent = kami baru saja tidak dapat mengirim kode ke email Anda. coba lagi beberapa menit lagi. jika terus terjadi, kirim email ke support@solstone.app dan kami akan membantu.
 
 account.signin.noemailaddressesforyoursignin = tidak ada alamat email untuk akses masuk Anda.
 
@@ -1939,6 +1953,8 @@ account.signin.startover = mulai dari awal
 account.signin.verify = verifikasi
 
 account.signin.verifyyourcode = verifikasi kode Anda
+
+account.signin.waitingforcheck = tunggu sebentar. kami akan mengirim kode ke email Anda segera setelah pemeriksaan selesai. jika pemeriksaan itu meminta Anda mencentang kotak, centang kotak tersebut.
 
 account.signin.wecouldntverifythissignin = kami tidak dapat memverifikasi proses masuk ini
 
