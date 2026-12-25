@@ -4733,3 +4733,22 @@ site.features.codingsessionshead = เซสชัน Claude Code และ Code
 site.features.lunchmoneybody = เชื่อมต่อ Lunch Money ด้วยโทเค็น API ของคุณเอง แล้วเลือกบัญชีที่จะนำเข้า ประวัติทั้งหมดจะเข้ามาโดยเรียงจากใหม่ไปเก่า ธุรกรรมแต่ละรายการจะลงในวันของรายการนั้น และรายการใหม่หรือที่แก้ไขแล้วจะตามเข้ามา journal ของคุณไม่เปลี่ยนแปลงสิ่งใดใน Lunch Money เลย และไม่แสดงยอดรวม งบประมาณ หรือแนวโน้ม สรุปจะเว้นจำนวนเงินไว้ และเอเจนต์จะเห็นจำนวนเงินได้เฉพาะเมื่อคุณอนุญาตเท่านั้น
 
 site.features.lunchmoneyhead = ธุรกรรม Lunch Money ของคุณ
+
+site.pagegallery.item30act1 = เปิดผืนผ้า
+site.pagegallery.item30alt = ผืนผ้าทรงกลมสีครีมแบ่งเป็น 12 ช่องเดือน อัดแน่นด้วยภาพเล็ก ๆ สไตล์งานปัก โดยมี 2025 อยู่ตรงกลาง
+site.pagegallery.item30builder = สร้างโดย Claude
+site.pagegallery.item30format = ภาพโต้ตอบ
+site.pagegallery.item30hook = หนึ่งปีของ William ในรูปแบบผืนผ้าทรงกลมหนึ่งผืน พร้อมภาพเล็ก ๆ สไตล์งานปักสำหรับแต่ละวัน ซูมเข้า ลองทาย แล้วแตะสักภาพเพื่อดูว่าเกิดอะไรขึ้น
+site.pagegallery.item30title = ปี 2025 ของฉันในรอยปัก
+site.pagegallery.item31act1 = เปิดโหลแก้ว
+site.pagegallery.item31alt = โหลแก้วที่เต็มไปด้วยโน้ตกระดาษพับบนโต๊ะไม้ข้างแสงเทียน โดยมีฝาไม้ก๊อกวางอยู่ข้าง ๆ
+site.pagegallery.item31builder = สร้างโดย Claude
+site.pagegallery.item31format = ของที่ระลึกโต้ตอบ
+site.pagegallery.item31hook = โหลแก้วที่บรรจุช่วงเวลาดี ๆ เล็ก ๆ 37 ช่วงจากปีของ William ส่วนใหญ่เป็นคำพูดต้นฉบับของคนอื่น หยิบโน้ตออกมาแล้วคลี่ออก
+site.pagegallery.item31title = เรื่องดี ๆ จากปี 2025 ของคุณ
+site.pagegallery.item32act1 = เปิดโรงละคร
+site.pagegallery.item32alt = เวทีไม้ที่แสงแดดส่องถึงเมื่อมองจากระเบียง มีเพดานทาสีฟ้า เสาลายริ้วสีแดง 2 ต้น และเก้าอี้ไม้ 1 ตัว
+site.pagegallery.item32builder = สร้างโดย Claude
+site.pagegallery.item32format = เดินชม 3D โต้ตอบ
+site.pagegallery.item32hook = เดินชมโรงละครที่ William ทำงาน ตั้งแต่หลังเวทีขึ้นไปยังระเบียงชั้นบน พร้อมเลนส์ที่บอกว่าส่วนใดมาจาก journal ประวัติศาสตร์สาธารณะ หรือจินตนาการ
+site.pagegallery.item32title = เดินชมโรงละคร

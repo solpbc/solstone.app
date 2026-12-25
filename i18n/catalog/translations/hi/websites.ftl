@@ -4733,3 +4733,22 @@ site.features.codingsessionshead = आपके Claude Code और Codex सत�
 site.features.lunchmoneybody = अपने API टोकन से Lunch Money कनेक्ट करें और चुनें कि कौन से खाते आएँ। आपका पूरा इतिहास सबसे नए से शुरू करके आता है, हर लेन-देन अपने दिन पर दर्ज होता है, और नए और संपादित लेन-देन उसके बाद आते रहते हैं। आपका जर्नल Lunch Money में कभी कुछ नहीं बदलता, और यह कोई कुल जोड़, बजट या रुझान नहीं दिखाता। सार में राशियाँ शामिल नहीं होतीं, और कोई एजेंट राशियाँ तभी देखता है जब आप इसकी अनुमति दें।
 
 site.features.lunchmoneyhead = आपके Lunch Money लेन-देन
+
+site.pagegallery.item30act1 = कपड़ा खोलें
+site.pagegallery.item30alt = क्रीम रंग का गोल कपड़ा, बारह महीनों के हिस्सों में बँटा, छोटी कढ़ाई जैसी तस्वीरों से भरा, बीच में 2025
+site.pagegallery.item30builder = Claude से बना
+site.pagegallery.item30format = इंटरैक्टिव तस्वीर
+site.pagegallery.item30hook = William का साल एक गोल कपड़े के रूप में, हर दिन की छोटी कढ़ाई जैसी तस्वीर के साथ। ज़ूम करें, अंदाज़ा लगाएँ, फिर किसी एक को छूकर देखें कि क्या हुआ।
+site.pagegallery.item30title = मेरा 2025, कढ़ाई में
+site.pagegallery.item31act1 = जार खोलें
+site.pagegallery.item31alt = मोमबत्ती की रोशनी में लकड़ी की मेज़ पर कागज़ की मुड़ी पर्चियों से भरा काँच का जार, पास में कॉर्क का ढक्कन
+site.pagegallery.item31builder = Claude से बना
+site.pagegallery.item31format = इंटरैक्टिव यादगार
+site.pagegallery.item31hook = William के साल के 37 छोटे अच्छे पलों से भरा काँच का जार, ज़्यादातर दूसरे लोगों के हूबहू शब्दों में। एक पर्ची निकालें और उसे खोलें।
+site.pagegallery.item31title = आपके 2025 की अच्छी बातें
+site.pagegallery.item32act1 = थिएटर खोलें
+site.pagegallery.item32alt = गैलरी से दिखता धूप से रोशन लकड़ी का मंच, नीली रंगी छत, लाल धारियों वाले दो स्तंभ और लकड़ी की कुर्सी
+site.pagegallery.item32builder = Claude से बना
+site.pagegallery.item32format = इंटरैक्टिव 3D सैर
+site.pagegallery.item32hook = जिस थिएटर में William काम करते हैं, मंच के पीछे से ऊपरी गैलरियों तक घूमकर देखें। एक लेंस दिखाता है कि क्या उनके जर्नल से है, क्या सार्वजनिक इतिहास से या काल्पनिक है।
+site.pagegallery.item32title = थिएटर, एक सैर

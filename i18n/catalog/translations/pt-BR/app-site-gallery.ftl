@@ -2395,3 +2395,22 @@ site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **r
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **app { $slot-1 } (mac):** { $slot-2 }
 
 site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = estas instruções são para um agente de programação e um humano trabalhando juntos. o { $slot-1 } é uma plataforma de diário pessoal. o app { $slot-2 } recebe o que você compartilha com ele, e tudo vai para o seu diário. seu diário continua sempre privado, e só seu. open source, feito por { $slot-3 }.
+
+site.pagegallery.item30act1 = abrir o tecido
+site.pagegallery.item30alt = tecido redondo em creme dividido em doze fatias de mês, cheio de pequenas imagens em estilo de bordado, com 2025 no centro
+site.pagegallery.item30builder = feito pelo Claude
+site.pagegallery.item30format = imagem interativa
+site.pagegallery.item30hook = o ano de William como um tecido redondo, com uma pequena imagem em estilo de bordado para cada dia. dê zoom, adivinhe e toque em uma para ver o que aconteceu.
+site.pagegallery.item30title = meu 2025, bordado
+site.pagegallery.item31act1 = abrir o pote
+site.pagegallery.item31alt = pote de vidro cheio de bilhetes dobrados sobre uma mesa de madeira à luz de vela, com a tampa de cortiça ao lado
+site.pagegallery.item31builder = feito pelo Claude
+site.pagegallery.item31format = recordação interativa
+site.pagegallery.item31hook = um pote de vidro com 37 pequenos bons momentos do ano de William, a maioria nas palavras exatas de outras pessoas. tire um bilhete e desdobre-o.
+site.pagegallery.item31title = coisas boas do seu 2025
+site.pagegallery.item32act1 = abrir o teatro
+site.pagegallery.item32alt = palco de madeira iluminado pelo sol visto de uma galeria, com teto pintado de azul, dois pilares rajados de vermelho e uma cadeira de madeira
+site.pagegallery.item32builder = feito pelo Claude
+site.pagegallery.item32format = passeio 3D interativo
+site.pagegallery.item32hook = percorra o teatro onde William trabalha, dos bastidores às galerias superiores. uma lente mostra o que é do diário dele, da história pública ou imaginado.
+site.pagegallery.item32title = o teatro, um passeio

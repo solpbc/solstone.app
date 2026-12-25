@@ -4733,3 +4733,22 @@ site.features.codingsessionshead = tes sessions Claude Code et Codex
 site.features.lunchmoneybody = connecte Lunch Money avec ton propre jeton d’API et choisis quels comptes importer. ton historique complet arrive en commençant par les entrées les plus récentes, chaque transaction apparaît à sa date, et les nouvelles ou modifiées suivent. ton journal ne modifie jamais rien dans Lunch Money et n’affiche ni totaux, ni budgets, ni tendances. les résumés excluent les montants, et un agent ne voit les montants que si tu l’autorises.
 
 site.features.lunchmoneyhead = tes transactions Lunch Money
+
+site.pagegallery.item30act1 = ouvrir la toile
+site.pagegallery.item30alt = toile ronde crème divisée en douze parts de mois, couverte de petites images façon broderie, avec 2025 au centre
+site.pagegallery.item30builder = créé par Claude
+site.pagegallery.item30format = image interactive
+site.pagegallery.item30hook = l’année de William en une toile ronde, avec une petite image façon broderie pour chaque jour. zoome, devine, puis touche une image pour voir ce qui s’est passé.
+site.pagegallery.item30title = mon année 2025, brodée
+site.pagegallery.item31act1 = ouvrir le bocal
+site.pagegallery.item31alt = bocal en verre rempli de notes en papier pliées sur une table en bois à la bougie, son bouchon en liège à côté
+site.pagegallery.item31builder = créé par Claude
+site.pagegallery.item31format = souvenir interactif
+site.pagegallery.item31hook = un bocal en verre contenant 37 petits moments heureux de l’année de William, la plupart avec les mots exacts d’autres personnes. sors une note et déplie-la.
+site.pagegallery.item31title = les bons moments de ton année 2025
+site.pagegallery.item32act1 = ouvrir le théâtre
+site.pagegallery.item32alt = scène en bois ensoleillée vue d’une galerie, plafond peint en bleu, deux piliers striés de rouge et une chaise en bois
+site.pagegallery.item32builder = créé par Claude
+site.pagegallery.item32format = visite 3D interactive
+site.pagegallery.item32hook = parcours le théâtre où travaille William, des coulisses aux galeries supérieures. un filtre montre ce qui vient de son journal, de l’histoire publique ou de l’imaginaire.
+site.pagegallery.item32title = le théâtre, une promenade

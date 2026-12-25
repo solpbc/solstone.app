@@ -4734,3 +4734,22 @@ site.features.codingsessionshead = మీ Claude Code, Codex సెషన్‌�
 site.features.lunchmoneybody = మీ సొంత API టోకెన్‌తో Lunch Money కనెక్ట్ చేసి ఏ ఖాతాలు రావాలో ఎంచుకోండి. మీ పూర్తి చరిత్ర కొత్తవి ముందుగా వస్తుంది, ప్రతి లావాదేవీ దాని రోజున చేరుతుంది, కొత్తవి, సవరించినవి కూడా వస్తాయి. మీ జర్నల్ Lunch Money లో ఎప్పుడూ ఏమీ మార్చదు, మొత్తాలు, బడ్జెట్‌లు లేదా ట్రెండ్‌లను చూపించదు. సారాంశాలలో మొత్తాలు ఉండవు, మీరు అనుమతిస్తేనే ఏజెంట్ మొత్తాలను చూడగలదు.
 
 site.features.lunchmoneyhead = మీ Lunch Money లావాదేవీలు
+
+site.pagegallery.item30act1 = వస్త్రాన్ని తెరవండి
+site.pagegallery.item30alt = మధ్యలో 2025తో, చిన్న ఎంబ్రాయిడరీ శైలి చిత్రాలతో నిండిన, పన్నెండు నెలల భాగాల గుండ్రని క్రీమ్ వస్త్రం
+site.pagegallery.item30builder = Claude నిర్మించింది
+site.pagegallery.item30format = ఇంటరాక్టివ్ చిత్రం
+site.pagegallery.item30hook = ప్రతి రోజుకు చిన్న ఎంబ్రాయిడరీ శైలి చిత్రంతో, ఒక గుండ్రని వస్త్రంగా William ఏడాది. జూమ్ చేసి, ఊహించి, ఏం జరిగిందో చూడటానికి ఒకదాన్ని తాకండి.
+site.pagegallery.item30title = నా 2025, కుట్టినది
+site.pagegallery.item31act1 = జాడీని తెరవండి
+site.pagegallery.item31alt = కొవ్వొత్తి వెలుగులో చెక్క బల్లపై మడిచిన కాగితం నోట్‌లతో నిండిన గాజు జాడీ, పక్కనే దాని కార్క్ మూత
+site.pagegallery.item31builder = Claude నిర్మించింది
+site.pagegallery.item31format = ఇంటరాక్టివ్ జ్ఞాపిక
+site.pagegallery.item31hook = William ఏడాదిలోని 37 చిన్న మంచి క్షణాలున్న గాజు జాడీ, చాలా వరకు ఉన్నది ఉన్నట్లు ఇతరుల మాటల్లోనే. ఒక నోట్‌ను తీసి విప్పండి.
+site.pagegallery.item31title = మీ 2025లోని మంచి విషయాలు
+site.pagegallery.item32act1 = థియేటర్‌ను తెరవండి
+site.pagegallery.item32alt = గ్యాలరీ నుండి కనిపించే ఎండ పడిన చెక్క వేదిక; నీలం రంగు పైకప్పు, ఎర్ర గీతలున్న రెండు స్తంభాలు, ఒక చెక్క కుర్చీ
+site.pagegallery.item32builder = Claude నిర్మించింది
+site.pagegallery.item32format = ఇంటరాక్టివ్ 3D నడక
+site.pagegallery.item32hook = William పనిచేసే నాటకశాలలో తెరవెనుక నుండి పై గ్యాలరీల వరకు నడవండి. ఏది ఆయన జర్నల్‌లోనిదో, ఏది బహిరంగ చరిత్రలోనిదో, ఏది ఊహించినదో ఒక లెన్స్ చూపిస్తుంది.
+site.pagegallery.item32title = థియేటర్, ఒక నడక

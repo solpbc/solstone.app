@@ -4733,3 +4733,22 @@ site.features.codingsessionshead = 你的 Claude Code 和 Codex 会话
 site.features.lunchmoneybody = 用你自己的 API 令牌连接 Lunch Money，并选择要导入哪些账户。完整历史会按从新到旧的顺序到达，每笔交易落在各自那一天，新增和编辑过的交易也会随后跟上。你的 journal 从不更改 Lunch Money 中的任何内容，也不显示合计、预算或趋势。摘要会省略金额，只有你允许时，智能体才能看到金额。
 
 site.features.lunchmoneyhead = 你的 Lunch Money 交易
+
+site.pagegallery.item30act1 = 打开绣布
+site.pagegallery.item30alt = 米黄色圆形绣布分为十二个月份扇区，密密排满刺绣风格的小图，中央写着 2025
+site.pagegallery.item30builder = 由 Claude 制作
+site.pagegallery.item30format = 交互式图片
+site.pagegallery.item30hook = 威廉的一年化作一块圆形绣布，每一天都是一幅刺绣风格的小图。放大看看、猜一猜，再轻点其中一幅，看看那天发生了什么。
+site.pagegallery.item30title = 我绣下的 2025
+site.pagegallery.item31act1 = 打开玻璃罐
+site.pagegallery.item31alt = 烛光下木桌上放着装满折叠纸条的玻璃罐，软木塞盖在旁边
+site.pagegallery.item31builder = 由 Claude 制作
+site.pagegallery.item31format = 交互式纪念物
+site.pagegallery.item31hook = 一只玻璃罐，装着威廉这一年里的 37 个美好的小时刻，大多保留着别人的原话。取出一张纸条，展开看看。
+site.pagegallery.item31title = 你 2025 年的美好点滴
+site.pagegallery.item32act1 = 打开剧院
+site.pagegallery.item32alt = 从楼座望向阳光洒满的木质舞台，配蓝色彩绘天花板、两根带红纹的柱子和一把木椅
+site.pagegallery.item32builder = 由 Claude 制作
+site.pagegallery.item32format = 交互式 3D 漫步
+site.pagegallery.item32hook = 漫步威廉工作的剧场，从后台一路走到上层楼座。通过视角即可查看哪些来自他的 journal、哪些来自公开历史、哪些出于想象。
+site.pagegallery.item32title = 剧院漫步

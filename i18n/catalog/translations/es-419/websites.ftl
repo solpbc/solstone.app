@@ -4734,3 +4734,22 @@ site.features.codingsessionshead = tus sesiones de Claude Code y Codex
 site.features.lunchmoneybody = conecta Lunch Money con tu propio token de API y elige qué cuentas entran. tu historial completo llega de lo más reciente a lo más antiguo, cada transacción queda en su día, y le siguen las nuevas y las editadas. tu diario nunca cambia nada en Lunch Money y no muestra totales, presupuestos ni tendencias. los resúmenes dejan fuera los montos, y un agente solo ve los montos si lo permites.
 
 site.features.lunchmoneyhead = tus transacciones de Lunch Money
+
+site.pagegallery.item30act1 = abrir la tela
+site.pagegallery.item30alt = tela redonda color crema dividida en doce gajos de meses, llena de pequeñas imágenes tipo bordado, con 2025 en el centro
+site.pagegallery.item30builder = creado por Claude
+site.pagegallery.item30format = imagen interactiva
+site.pagegallery.item30hook = el año de William en una tela redonda, con una pequeña imagen tipo bordado para cada día. acerca, adivina y toca una para ver qué pasó.
+site.pagegallery.item30title = mi 2025, bordado
+site.pagegallery.item31act1 = abrir el frasco
+site.pagegallery.item31alt = frasco de vidrio lleno de notas de papel dobladas sobre una mesa de madera a la luz de las velas, con la tapa de corcho al lado
+site.pagegallery.item31builder = creado por Claude
+site.pagegallery.item31format = recuerdo interactivo
+site.pagegallery.item31hook = un frasco de vidrio con 37 pequeños buenos momentos del año de William, la mayoría en las palabras exactas de otras personas. saca una nota y desdóblala.
+site.pagegallery.item31title = cosas buenas de tu 2025
+site.pagegallery.item32act1 = abrir el teatro
+site.pagegallery.item32alt = escenario de madera al sol visto desde una galería, con techo pintado de azul, dos pilares con vetas rojas y una silla de madera
+site.pagegallery.item32builder = creado por Claude
+site.pagegallery.item32format = recorrido 3D interactivo
+site.pagegallery.item32hook = recorre el teatro donde trabaja William, de bastidores a las galerías superiores. una lente muestra qué viene de su diario, de la historia pública o qué es imaginado.
+site.pagegallery.item32title = el teatro, un recorrido

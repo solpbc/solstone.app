@@ -4733,3 +4733,22 @@ site.features.codingsessionshead = deine Claude Code- und Codex-Sitzungen
 site.features.lunchmoneybody = verbinde Lunch Money mit deinem eigenen API-Token und wähle, welche Konten hereinkommen. dein gesamter Verlauf trifft neueste zuerst ein, jede Transaktion landet an ihrem Tag, und neue sowie bearbeitete folgen. dein Journal ändert niemals etwas in Lunch Money und zeigt keine Summen, Budgets oder Trends. Zusammenfassungen lassen Beträge aus, und ein Agent sieht Beträge nur, wenn du das erlaubst.
 
 site.features.lunchmoneyhead = deine Lunch Money-Transaktionen
+
+site.pagegallery.item30act1 = Tuch öffnen
+site.pagegallery.item30alt = rundes cremefarbenes Tuch, in zwölf Monatsausschnitte geteilt, voller kleiner Bilder im Stickstil, mit 2025 in der Mitte
+site.pagegallery.item30builder = erstellt von Claude
+site.pagegallery.item30format = interaktives Bild
+site.pagegallery.item30hook = Williams Jahr als rundes Tuch, mit einem kleinen Bild im Stickstil für jeden Tag. zoome hinein, rate und tippe dann eines an, um zu sehen, was passiert ist.
+site.pagegallery.item30title = mein 2025, gestickt
+site.pagegallery.item31act1 = Glas öffnen
+site.pagegallery.item31alt = Glas voller gefalteter Papierzettel auf einem Holztisch bei Kerzenlicht, mit dem Korkdeckel daneben
+site.pagegallery.item31builder = erstellt von Claude
+site.pagegallery.item31format = interaktives Erinnerungsstück
+site.pagegallery.item31hook = ein Glas mit 37 kleinen schönen Momenten aus Williams Jahr, die meisten im genauen Wortlaut anderer. nimm einen Zettel heraus und falte ihn auf.
+site.pagegallery.item31title = gute Dinge aus deinem 2025
+site.pagegallery.item32act1 = Theater öffnen
+site.pagegallery.item32alt = sonnige Holzbühne, von einer Galerie aus gesehen, mit blau bemalter Decke, zwei rot durchzogenen Säulen und einem Holzstuhl
+site.pagegallery.item32builder = erstellt von Claude
+site.pagegallery.item32format = interaktiver 3D-Rundgang
+site.pagegallery.item32hook = gehe durch das Theater, in dem William arbeitet, von der Hinterbühne zu den oberen Galerien. eine Linse zeigt, was aus seinem Journal, aus öffentlichen Quellen oder erdacht ist.
+site.pagegallery.item32title = das Theater, ein Rundgang
