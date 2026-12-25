@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = အပိုင်းကိန်းဖြ
 
 site.brandlogo.sametipsamebasesame33arc = ထိပ်ဖျားတူ · အခြေတူ · 33° စက်ဝန်းပိုင်းတူ
 
-site.brandlogo.selectedaligneddistinctringsollogo = တန်းညှိပြီး အဝိုင်းသီးခြားပါသော ရွေးထားသည့် solstone လိုဂို
+site.brandlogo.selectedaligneddistinctringsollogo = တန်းညှိထားပြီး သီးခြားအဝိုင်းပါသော ရွေးထားသည့် solstone လိုဂို
 
 site.brandlogo.selectedcurve = ရွေးထားသော မျဉ်းကွေး
 
@@ -4770,7 +4770,7 @@ site.features.tilebody = အေးဂျင့်သည် သင့်ဂျာ
 site.features.importtitle = LinkedIn နှင့် Messenger
 site.features.importbody = သင့်ဂျာနယ်ရှိ ထည့်သွင်းမှုများကို ဖွင့်ပါ။ သင့် LinkedIn ထုတ်ယူဖိုင်အတွက် LinkedIn ကို ရွေးပါ သို့မဟုတ် သင့် Facebook ထုတ်ယူဖိုင်ထဲရှိ Messenger ချတ်များအတွက် Facebook ကို ရွေးပါ၊ ထို့နောက် ZIP ဖိုင်ကို အပ်လုဒ်လုပ်ပါ။
 site.features.sharingguide = မျှဝေမှု အလုပ်လုပ်ပုံ
-site.features.storebuilds = iphone နှင့် ipad ပေါ်တွင် ဘရာဇီး ပေါ်တူဂီကို TestFlight တွင် ရရှိနိုင်ပြီ ဖြစ်သည်။ App Store ဗားရှင်းတွင် မပါဝင်သေးပါ။
+site.features.storebuilds = iphone နှင့် ipad ပေါ်တွင် ဘရာဇီး ပေါ်တူဂီဘာသာကို TestFlight တွင် ရရှိနိုင်ပြီ ဖြစ်သည်။ App Store ဗားရှင်းတွင် မပါဝင်သေးပါ။
 site.features.watchbuilds = wear os အတွက် တိုက်ရိုက် ဒေါင်းလုဒ်သည် Google Play ထက် ရှေ့ရောက်နေနိုင်သည်။
 site.integrate.choices = ChatGPT ရှိ solstone ပလပ်အင်အတွက် solstone.me လိပ်စာ လိုအပ်မည်။ ChatGPT သို့မဟုတ် Claude ကို ဝဘ်ပေါ်တွင် ကိုယ်ပိုင်ဒိုမိန်းမှတစ်ဆင့်လည်း ချိတ်ဆက်နိုင်သည်။ သင့်အေးဂျင့်သည် သင့်ဂျာနယ်နှင့် ကွန်ပျူတာတစ်လုံးတည်းပေါ်တွင် လည်ပတ်နေပါက တိုက်ရိုက် ချိတ်ဆက်နိုင်သည်။
 site.integrate.activity = လုပ်ဆောင်ချက်
@@ -4789,7 +4789,7 @@ site.releases.english = ထုတ်ဝေမှု မှတ်စု အပြ
 site.releases.memories = အမှတ်တရ တစ်ခု သို့မဟုတ် အများအပြားကို တစ်ပြိုင်နက် ဖျက်နိုင်သည်။
 site.releases.macname = သင့်အေးဂျင့်အတွက် ညွှန်ကြားချက်များတွင် ယခု အက်ပ်၏ အမည်အပြည့်အစုံကို သုံးထားသည်။
 site.releases.bundled = ဂျာနယ်အက်ပ်တွင် အပ်ဒိတ်လုပ်ထားသည့် ဂျာနယ် ပါဝင်သည်။
-site.releases.portuguese = ဘရာဇီး ပေါ်တူဂီကို ယခု ရရှိနိုင်ပြီ ဖြစ်သည်။
+site.releases.portuguese = ဘရာဇီး ပေါ်တူဂီဘာသာကို ယခု ရရှိနိုင်ပြီ ဖြစ်သည်။
 site.releases.retry = tile တစ်ခု ဖွင့်မရပါက ချက်ချင်း ထပ်စမ်းနိုင်သည်။
 site.releases.restore = ဂျာနယ် 2.0.120 သို့မဟုတ် နောက်ပိုင်း ဗားရှင်းဖြင့် အက်ပ်သည် သင် ထားခဲ့သည့် စာမျက်နှာကို ပြန်ဖွင့်နိုင်သည်။
 site.releases.short = အသံအပိုင်းတိုများသည် ယခု ၎င်းတို့၏ အမှန်တကယ် ကြာချိန်ကို ပြသသည်။
