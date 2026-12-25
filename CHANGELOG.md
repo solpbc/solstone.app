@@ -36,6 +36,7 @@
 
 ### fixed
 
+- in German, headings on solstone.app keep their capital letters. before, some were all lowercase.
 - the devices page under solstone.app/features said the key a device uses to reach your journal never leaves that device. on iphone, ipad and linux, the key can come along when you move to a new device. the page now says each device you pair gets its own key.
 - signing in to the services portal now tells you when it couldn't email you a code, and why. before, it said "code sent" even when it hadn't sent one. "continue" also waits for the check that you're a person, and "request a new code" takes you back to the sign-in form.
 - translated pages on solstone.app and the services portal now say their prices are in US dollars, written US$48 (US$ 48 in Brazilian Portuguese), because a bare $ can read as pesos or reais. English prices are unchanged. the Burmese and Telugu versions of solstone.app/integrate also no longer show "/yr" untranslated.

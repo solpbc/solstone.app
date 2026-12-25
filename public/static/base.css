@@ -30,7 +30,6 @@ h1 {
     font-size: 1.8rem;
     font-weight: 700;
     letter-spacing: 0.05em;
-    text-transform: lowercase;
     color: var(--ink);
 }
 footer {

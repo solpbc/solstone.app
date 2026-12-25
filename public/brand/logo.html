@@ -419,6 +419,7 @@
       h1 { font-size: 47px; }
       h2 { font-size: 29px; }
       .cover-layout, .closing-layout { display: flex; flex-direction: column; height: auto; align-items: start; gap: 22px; }
+      .cover-layout > *, .closing-layout > * { max-width: 100%; }
       .cover-copy { padding-left: 0; }
       .cover-mark, .closing-mark { width: min(88vw, 360px); height: auto; }
       .grid-2, .grid-3, .field-layout, .beam-layout, .cadence-layout, .cancel-layout, .golden-layout, .palette-grid { grid-template-columns: 1fr; }
@@ -476,7 +477,7 @@
       .build-step { height: 96px; }
       .build-step svg { width: 72px; height: 72px; }
       .scale-row { width: 100%; overflow-x: auto; }
-      .closing h2 { font-size: 39px; }
+      .closing h2 { font-size: clamp(30px, 10vw, 39px); overflow-wrap: anywhere; }
       .footer { position: static; margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line); }
       .cover .footer, .closing .footer { border-color: rgba(255,255,255,.18); }
     }

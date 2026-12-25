@@ -176,7 +176,6 @@
   font-weight: 700;
   color: var(--ink-soft);
   margin: 0 0 6px;
-  text-transform: lowercase;
 }
 .concept-col ul {
   list-style: none;

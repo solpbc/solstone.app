@@ -2978,8 +2978,8 @@ ${intro ? `<p class="lead">${esc(intro)}</p>` : ''}
 <div class="card"><form method="${escAttr(method)}" action="${escAttr(action)}">
 ${hiddenHtml}
 ${fieldHtml}
-${extra}
-<button class="btn danger" type="submit">${esc(submitLabel)}</button>
+<div class="btn-row">${extra}
+<button class="btn danger" type="submit">${esc(submitLabel)}</button></div>
 </form></div>`;
 }
 
@@ -3976,11 +3976,11 @@ function usdSign() {
 }
 
 // "$20" or "$2.49" (translated: "US$20"): Stripe's unit amount in cents. The decimal
-// separator is the one that language's catalog prices use: a comma in pt-BR, a point elsewhere.
+// separator is the one that language's catalog prices use: a comma in pt-BR and id, a point elsewhere.
 function formatPlanPrice(plan) {
   const cents = plan.unitAmount;
   const amount = cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2);
-  return `${usdSign()}${accountLocale() === 'pt-BR' ? amount.replace('.', ',') : amount}`;
+  return `${usdSign()}${['pt-BR', 'id'].includes(accountLocale()) ? amount.replace('.', ',') : amount}`;
 }
 
 // A checkout plan's price line, "$20 / year" or "$2.49 / month", from its unit amount in cents.
