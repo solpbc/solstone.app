@@ -47,7 +47,7 @@
         .artifacts .setup a { display: block; }
         .artifacts .setup a + a { margin-top: 4px; }
         @media (min-width: 1000px) {
-            .artifacts tbody th, .artifacts td[data-label="size"], .artifacts .setup a { white-space: nowrap; }
+            .artifacts tbody th, .artifacts td:nth-child(6), .artifacts .setup a { white-space: nowrap; }
         }
         .fingerprint { margin-top: 4px; }
         .fingerprint summary { cursor: pointer; color: var(--ink-soft); overflow-wrap: anywhere; }
@@ -72,6 +72,7 @@
         @media (max-width: 420px) {
             .artifacts td { grid-template-columns: minmax(0, 1fr); gap: 0; }
         }
+        main h1, main p { overflow-wrap: anywhere; }
     </style>
 </head>
 <body class="sun both">
