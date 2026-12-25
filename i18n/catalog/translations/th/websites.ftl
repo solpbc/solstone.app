@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = ส่วนต่างอตรรกย
 
 site.brandlogo.sametipsamebasesame33arc = ปลายเดิม · ฐานเดิม · ส่วนโค้ง 33° เดิม
 
-site.brandlogo.selectedaligneddistinctringsollogo = โลโก้ sol แบบที่เลือก วงแหวนแยกและจัดแนวร่วมกัน
+site.brandlogo.selectedaligneddistinctringsollogo = โลโก้ solstone แบบที่เลือก วงแหวนแยกและจัดแนวร่วมกัน
 
 site.brandlogo.selectedcurve = เส้นโค้งที่เลือก
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = ช่องว่างระหว่
 
 site.brandlogo.thealigneddistinctring = วงแหวนแยก{ $slot-1 }ที่จัดแนวร่วมกัน
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = วงแหวนแยกที่จัดแนวร่วมกัน · โครงสร้างโลโก้ sol
+site.brandlogo.thealigneddistinctringsollogoconstruction = วงแหวนแยกที่จัดแนวร่วมกัน · โครงสร้างโลโก้ solstone
 
 site.brandlogo.theanchorsstayfixedthesideslean = จุดยึดอยู่ที่เดิม ด้านข้างโค้งเข้าด้านใน
 
@@ -2806,7 +2806,7 @@ site.integrate.n5persigninattempt20from = แต่ละครั้งที�
 
 site.integrate.nonetheownerpicksthegranton = ไม่มี เจ้าของเลือกสิทธิ์ในหน้าขอความยินยอม และไคลเอนต์ของคุณอ่านผลผ่าน { $slot-1 }
 
-site.integrate.onlytheagentsownnotesand = ทำได้เฉพาะโน้ตของเอเจนต์เองและข้อเสนอแนะที่รอให้คุณยอมรับ เอเจนต์แก้ไขหรือลบอย่างอื่นใน journal ของคุณไม่ได้
+site.integrate.onlytheagentsownnotesand = เอเจนต์บันทึกโน้ตและข้อเสนอแนะของตัวเองได้ทันที คุณตัดสินใจเองว่าจะนำข้อเสนอแนะใดไปใช้ เอเจนต์แก้ไขหรือลบข้อมูลต้นฉบับของคุณไม่ได้
 
 site.integrate.picturesfromfetchandgettranscript = รูปจาก { $slot-1 } และ { $slot-2 } มาเป็นบล็อก MCP { $slot-3 } ใน { $slot-4 } รูปเป็น JPEG ที่สร้างใหม่จากพิกเซลเท่านั้น ด้านยาวไม่เกิน 1024 พิกเซล จึงไม่มีรายละเอียดกล้องหรือตำแหน่งติดไป เมื่อการเชื่อมต่ออ่านรูปได้ { $slot-5 } ของรูปนำเข้าจะเพิ่มตัวรูป และ { $slot-6 } ระบุ { $slot-7 } พร้อมความกว้างและสูง หรือ { $slot-8 } เมื่อ journal ไม่เก็บต้นฉบับแล้ว ในชุด { $slot-9 } บอกว่าบล็อก { $slot-10 } ไหนมีรูปของรายการนั้น
 
@@ -4102,7 +4102,7 @@ site.tech.description = { $slot-1 } ทำงานอย่างไร ดู�
 
 site.llmstxt.techhttpssolstoneapptechhowsolstone = [เทคนิค]({ $slot-1 } { $slot-2 } ทำงานอย่างไร ดูหลักฐานรับส่งข้อมูลแบบโต้ตอบ เครื่องมือรับรู้ข้อมูลบนเครื่อง และเส้นทางครบทุกขั้นของเหตุการณ์หนึ่งจาก journal ตัวอย่างสาธารณะของ William Shakespeare
 
-site.pagegallery.title = สร้างจาก journal | solstone
+site.pagegallery.title = สร้างจาก journal · solstone
 
 site.pagegallery.description = หนังสือโต้ตอบ แผนที่ ภาพยนตร์ ตาราง ไฟล์เสียง และชิ้นงาน 3 มิติที่ Claude, ChatGPT และ ElevenLabs สร้างจาก journal ใน solstone พร้อมพรอมต์ดิบให้คุณลองทำเอง
 
@@ -4568,7 +4568,7 @@ site.home.r5true = คุณเว้นเสียงของคนอื่�
 
 site.home.r5check = เปิดใช้แล้ว ช่วงที่คนอื่นพูดก็จะ{ $slot-1 }เว้นไว้{ $slot-2 }
 
-site.home.r6true = ไม่มีอะไรอ่าน journal ของคุณได้หากคุณไม่ได้เชื่อมต่อ เอเจนต์ที่คุณเชื่อมต่อเห็นเฉพาะสิ่งที่คุณอนุญาต และแก้ไขหรือลบข้อมูลใน journal ของคุณไม่ได้
+site.home.r6true = เอเจนต์ที่คุณเชื่อมต่ออ่านได้เฉพาะสิ่งที่คุณอนุญาต เอเจนต์บันทึกโน้ตของตัวเองได้ แต่แก้ไขหรือลบข้อมูลต้นฉบับของคุณไม่ได้
 
 site.home.r6check = คุณเลือกเอเจนต์และสิ่งที่เอเจนต์มีสิทธิ์เห็น สิ่งที่เอเจนต์อ่านจะส่งไปยังบริการที่รันเอเจนต์นั้น และ journal ของคุณเก็บ{ $slot-1 }บันทึกทุกคำขอไว้{ $slot-2 }
 
@@ -4685,7 +4685,7 @@ site.features.lockbody = ตั้ง PIN ให้แดชบอร์ด ห�
 site.features.lockhead = ล็อกแดชบอร์ดของคุณ
 site.features.photosbody = เชื่อมต่อคลังรูปภาพ Photos บน mac, iphone หรือ ipad แอปจะอ่านเฉพาะรายละเอียดของรูปภาพก่อน คุณเลือกได้ว่าจะย้อนหลังไปไกลเท่าไร แล้ว journal จะนำเข้าเฉพาะรูปที่เลือกจากวันต่าง ๆ ของคุณ รูปที่ซ่อนไว้จะไม่มีการอ่าน และไม่มีอะไรในคลังรูปภาพของคุณเปลี่ยนแปลง
 site.features.photoshead = คลังรูปภาพของคุณ โดยไม่ต้องคัดลอกทั้งหมด
-site.features.sharingbody = แชร์ประสบการณ์จาก journal กับคนหนึ่งคนหรือกลุ่มคนผ่าน Atmosphere เลือกได้ว่าจะใส่อะไรไปด้วย เว้นผู้คน สถานที่ หรือช่วงเวลาบางอย่างไว้ และดูตัวอย่างก่อนส่ง สิ่งที่คนอื่นแชร์กับคุณจะแยกเก็บจากความทรงจำของคุณเอง และสิ่งที่คุณแชร์จะส่งระหว่าง journal กับโฮสต์ Atmosphere โดยไม่ผ่าน sol pbc เลย
+site.features.sharingbody = แชร์สำเนาของประสบการณ์กับบุคคลหรือกลุ่มบน Atmosphere เลือกได้ว่าจะรวมอะไรไปด้วย และดูตัวอย่างก่อนส่ง ผู้ที่ดูแลเซิร์ฟเวอร์ของบัญชีที่เข้าร่วมก็อ่านสำเนาที่แชร์นี้ได้เช่นกัน
 site.features.sharinghead = แชร์ประสบการณ์กับคนที่คุณเลือก
 site.features.takeoutphotosbody = นำเข้ารูปภาพจากไฟล์เก็บถาวร Google Takeout ในแอป solstone บน mac, windows หรือ linux โดยไม่ต้องคัดลอกไฟล์ส่งออกทั้งหมด แอปจะสแกนไฟล์ ZIP หรือ TGZ หรือโฟลเดอร์ที่แตกไฟล์แล้ว ณ ตำแหน่งเดิม แล้ว journal จะนำเข้าเฉพาะรูปภาพน่าจดจำที่เลือก ไฟล์ส่งออกของคุณยังอยู่ที่เดิมเป็นสำเนาหลัก
 site.features.takeoutphotoshead = รูปภาพจาก Google Takeout สแกน ณ ตำแหน่งเดิม
@@ -4722,7 +4722,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill สำหรั
 site.features.listinginside = ด้านใน
 site.featuresbrowser.showingcount = แสดงความสามารถ { $count } รายการ
 site.featuresbrowser.showingmany = แสดงความสามารถ __COUNT__ รายการ
-site.featuresbrowser.showingzero = แสดงความสามารถ 0 รายการ ลองใช้คำที่สั้นลง หรือเลือก "อุปกรณ์ใดก็ได้"
+site.featuresbrowser.showingzero = ไม่พบรายการที่ตรงกัน ลองใช้คำที่สั้นลงหรือล้างตัวกรอง
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = ประมาณ { $size } GB สำหรับ x64
 
@@ -4752,3 +4752,52 @@ site.pagegallery.item32builder = สร้างโดย Claude
 site.pagegallery.item32format = เดินชม 3D โต้ตอบ
 site.pagegallery.item32hook = เดินชมโรงละครที่ William ทำงาน ตั้งแต่หลังเวทีขึ้นไปยังระเบียงชั้นบน พร้อมเลนส์ที่บอกว่าส่วนใดมาจาก journal ของ William หรือจากประวัติศาสตร์สาธารณะ หรือเป็นจินตนาการ
 site.pagegallery.item32title = เดินชมโรงละคร
+site.install.examples = นี่คือตัวอย่างบางส่วน สิ่งที่คุณเห็นขึ้นอยู่กับแหล่งข้อมูลที่คุณเปิด
+site.install.androidpermissions = สิทธิ์ปฏิทิน การแชร์หน้าจอ และสิทธิ์อื่น ๆ
+site.install.iospermissions = หากเปิดรูปภาพหรือปฏิทิน คุณเลือกได้ว่าจะให้ข้อมูลใดเข้า journal ของคุณ
+site.install.chatgpt = หลังตั้งค่าครั้งแรกเสร็จ เปิดหน้าการคิดใน journal ของคุณ แล้วลงชื่อเข้าใช้เพื่อใช้แพ็กเกจ ChatGPT คอมพิวเตอร์ของคุณจะส่งข้อมูลที่ต้องประมวลผลไปยัง OpenAI โดยตรง ส่วนการเชื่อมต่อ ChatGPT ในฐานะเอเจนต์เป็นคนละตัวเลือกกัน
+site.download.companions = นาฬิกาและส่วนขยายเบราว์เซอร์
+site.download.bundled = แอป apple watch มาพร้อมแอป iphone
+site.download.pair = ดาวน์โหลดทั้งแอปโทรศัพท์และแอป wear os จาก Google Play หรือดาวน์โหลดทั้งคู่จากเราโดยตรง
+site.features.related = มีใน journal ของคุณด้วย
+site.features.reset = ล้างตัวกรอง
+site.features.locationtitle = ตำแหน่ง
+site.features.locationbody = เปิดตำแหน่งบนโทรศัพท์ของคุณเพื่อจดจำว่าคุณเคยอยู่ที่ไหน
+site.features.glowtitle = glow
+site.features.glowbody = เปิด glow เพื่อพูดสิ่งที่คิดหรือพิมพ์ลงใน journal ของคุณ
+site.features.tiletitle = ไทล์
+site.features.tilebody = เอเจนต์แนะนำไทล์ให้ journal ของคุณได้ คุณตัดสินใจเองว่าจะเพิ่มหรือไม่
+site.features.importtitle = LinkedIn และ Messenger
+site.features.importbody = เปิดหน้านำเข้าใน journal ของคุณ เลือก LinkedIn สำหรับไฟล์ส่งออกจาก LinkedIn หรือเลือก Facebook สำหรับแชต Messenger ในไฟล์ส่งออกจาก Facebook แล้วอัปโหลดไฟล์ ZIP
+site.features.sharingguide = การแชร์ทำงานอย่างไร
+site.features.storebuilds = บน iphone และ ipad มีภาษาโปรตุเกสบราซิลใน TestFlight แล้ว ส่วนเวอร์ชันบน App Store ยังไม่มี
+site.features.watchbuilds = ไฟล์ดาวน์โหลดโดยตรงสำหรับ wear os อาจใหม่กว่าเวอร์ชันบน Google Play
+site.integrate.choices = หากใช้ปลั๊กอิน solstone ใน ChatGPT คุณต้องมีที่อยู่ solstone.me คุณเชื่อมต่อ ChatGPT หรือ Claude บนเว็บผ่านโดเมนของตัวเองได้เช่นกัน หากเอเจนต์ทำงานบนคอมพิวเตอร์เครื่องเดียวกับ journal ก็เชื่อมต่อโดยตรงได้
+site.integrate.activity = การดำเนินการ
+site.pagegallery.manual = คัดลอกพรอมต์ไม่ได้ เลือกข้อความด้านล่างแล้วคัดลอก
+site.pagegallery.audience = เมื่อคุณลองใช้พรอมต์กับ journal ของตัวเอง สิ่งที่เอเจนต์อ่านจะส่งไปยังบริการที่รันเอเจนต์นั้น
+site.pagegallery.permissions = เลือกสิ่งที่เอเจนต์อ่านได้
+site.pagegallery.credit = journal เรื่องแต่งของ William
+site.pagegallery.original = ดาวน์โหลดไฟล์ต้นฉบับ
+site.blog.current = กำลังมองหาคำแนะนำปัจจุบันอยู่ไหม?
+site.tech.markname = เครื่องหมายของ journal
+site.tech.demojournal = journal ตัวอย่างของ William
+site.tech.purpose = ทดสอบว่าอะไรบ้างที่ยังคงเป็นส่วนตัว ลองใช้เครื่องมือในเบราว์เซอร์ หรือไล่ดูช่วงเวลาหนึ่งใน journal ของ William
+site.releases.jump = ไปที่เวอร์ชันที่ต้องการ
+site.releases.back = กลับไปที่เวอร์ชันทั้งหมด
+site.releases.english = บันทึกประจำรุ่นฉบับเต็มเป็นภาษาอังกฤษ
+site.releases.memories = คุณลบความทรงจำได้หนึ่งรายการหรือหลายรายการพร้อมกัน
+site.releases.macname = ตอนนี้คำแนะนำสำหรับเอเจนต์ของคุณใช้ชื่อเต็มของแอปแล้ว
+site.releases.bundled = แอป journal มาพร้อม journal รุ่นที่อัปเดตแล้ว
+site.releases.portuguese = ภาษาโปรตุเกสบราซิลพร้อมใช้งานแล้ว
+site.releases.retry = หากเปิดไทล์ไม่สำเร็จ ลองอีกครั้งได้ทันที
+site.releases.restore = เมื่อใช้ journal 2.0.120 ขึ้นไป แอปเปิดหน้าที่คุณดูค้างไว้กลับมาได้
+site.releases.short = ตอนนี้คลิปเสียงสั้น ๆ แสดงความยาวจริงแล้ว
+site.integrate.ownchat = หากใช้โดเมนของตัวเอง เพิ่มที่อยู่ของ journal ของคุณเป็นเซิร์ฟเวอร์ MCP แบบกำหนดเองใน ChatGPT
+site.releases.watchchannels = เมื่อวันที่ 25 ธันวาคม Google Play เปิดให้ดาวน์โหลดเวอร์ชัน 1.0.3 สำหรับ wear os ส่วนเวอร์ชัน 1.0.7 มีให้ดาวน์โหลดจากเราโดยตรง
+site.features.glowlink = วิธีเปิด glow
+site.pagegallery.care = เกี่ยวกับชิ้นงานนี้
+site.pagegallery.filterrows = กรองแถว
+site.pagegallery.sleepchart = การนอนและพลังงาน
+site.pagegallery.day = วัน
+site.pagegallery.month = เดือน

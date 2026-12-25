@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = derselbe irrationale Versatz
 
 site.brandlogo.sametipsamebasesame33arc = dieselbe Spitze · dieselbe Basis · derselbe 33°-Bogen
 
-site.brandlogo.selectedaligneddistinctringsollogo = ausgewähltes ausgerichtetes sol-Logo mit eigenständigem Ring
+site.brandlogo.selectedaligneddistinctringsollogo = ausgewähltes ausgerichtetes solstone-Logo mit eigenständigem Ring
 
 site.brandlogo.selectedcurve = ausgewählte Kurve
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = die Luft zwischen Strahl und Ring
 
 site.brandlogo.thealigneddistinctring = der ausgerichtete{ $slot-1 }eigenständige Ring.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = der ausgerichtete eigenständige Ring · Konstruktion des sol-Logos
+site.brandlogo.thealigneddistinctringsollogoconstruction = der ausgerichtete eigenständige Ring · Konstruktion des solstone-Logos
 
 site.brandlogo.theanchorsstayfixedthesideslean = die Anker bleiben fest. die Seiten neigen sich nach innen.
 
@@ -2806,7 +2806,7 @@ site.integrate.n5persigninattempt20from = 5 pro Anmeldeversuch. 20 aus einer Que
 
 site.integrate.nonetheownerpicksthegranton = keine. die Person mit dem Journal wählt die Zugriffsfreigabe auf der Einwilligungsseite, und dein Client erfährt das Ergebnis über { $slot-1 }.
 
-site.integrate.onlytheagentsownnotesand = nur die eigenen Notizen des Agenten und seine Vorschläge, die warten, bis du sie annimmst. ein Agent kann nichts anderes in deinem Journal ändern oder löschen.
+site.integrate.onlytheagentsownnotesand = ein Agent kann seine eigenen Notizen und Vorschläge sofort speichern. du entscheidest, welche Vorschläge du übernimmst. der Agent kann dein Originalmaterial weder ändern noch löschen.
 
 site.integrate.picturesfromfetchandgettranscript = Bilder von { $slot-1 } und { $slot-2 } kommen als MCP-{ $slot-3 }-Block in { $slot-4 } an: ein JPEG, das allein aus den Pixeln neu erzeugt wird, mit höchstens 1024 Pixeln an der längeren Seite. Daten zur Kamera und zum Ort werden dabei nicht mitgegeben. wenn eine Verbindung Fotos lesen darf, fügt { $slot-5 } eines importierten Fotos sein Bild hinzu, und { $slot-6 } sagt { $slot-7 }, mit Breite und Höhe, oder { $slot-8 }, wenn dein Journal das Original nicht mehr hat. in einem Stapel sagt { $slot-9 }, welcher { $slot-10 }-Block das Bild eines Elements hält.
 
@@ -4102,7 +4102,7 @@ site.tech.description = wie { $slot-1 } funktioniert: interaktive Nachweise zur 
 
 site.llmstxt.techhttpssolstoneapptechhowsolstone = [Technik]({ $slot-1 } wie { $slot-2 } funktioniert: interaktive Nachweise zur Datenverwahrung, Instrumente für die lokale Wahrnehmung und die vollständige Spur eines Moments aus William Shakespeares öffentlichem Demo-Journal
 
-site.pagegallery.title = aus einem Journal gemacht | solstone
+site.pagegallery.title = aus einem Journal gemacht · solstone
 
 site.pagegallery.description = interaktive Bücher, Karten, Filme, Tabellen, Audio und 3D-Objekte, erstellt von Claude, ChatGPT und ElevenLabs aus einem solstone-Journal, samt den unveränderten Prompts zum Selbstausprobieren.
 
@@ -4568,7 +4568,7 @@ site.home.r5true = du kannst andere Stimmen auslassen.
 
 site.home.r5check = schalte es ein, und Abschnitte, in denen andere sprechen, werden { $slot-1 }ausgelassen{ $slot-2 }.
 
-site.home.r6true = nichts liest dein Journal, außer du verbindest es. ein verbundener Agent sieht nur, was du erlaubst, und kann nichts in deinem Journal ändern oder löschen.
+site.home.r6true = ein Agent, den du verbindest, kann nur lesen, was du erlaubst. er kann eigene Notizen speichern, aber er kann dein Originalmaterial weder ändern noch löschen.
 
 site.home.r6check = du wählst den Agenten und was er sehen darf. was er liest, geht an den Dienst, der diesen Agenten betreibt, und dein Journal führt { $slot-1 }ein Protokoll jeder Anfrage{ $slot-2 }.
 
@@ -4685,7 +4685,7 @@ site.features.lockbody = richte eine PIN für dein Dashboard ein, oder öffne es
 site.features.lockhead = dein Dashboard sperren
 site.features.photosbody = verbinde die Fotomediathek auf deinem Mac, iPhone oder iPad. die App liest zuerst nur Fotodetails, du wählst, wie weit es zurückgehen soll, und dein Journal holt nur die Fotos herein, die es aus deinen Tagen auswählt. ausgeblendete Fotos werden nie gelesen, und in deiner Mediathek ändert sich nichts.
 site.features.photoshead = deine Fotomediathek, ohne alles zu kopieren
-site.features.sharingbody = teile ein Erlebnis aus deinem Journal über Atmosphere mit einer Person oder einer Gruppe. wähle, was mitgeht, lass Personen, Orte oder Momente weg und sieh dir eine Vorschau an, bevor es rausgeht. was andere mit dir teilen, bleibt getrennt von deinen eigenen Erinnerungen, und was du teilst, läuft zwischen deinem Journal und den Atmosphere-Hosts, nie über sol pbc.
+site.features.sharingbody = teile eine Kopie eines Erlebnisses mit einer Person oder Gruppe auf Atmosphere. wähle aus, was mitgesendet wird, und sieh dir vor dem Senden eine Vorschau an. die Personen, die die Server der beteiligten Konten betreiben, können die geteilte Kopie ebenfalls lesen.
 site.features.sharinghead = ein Erlebnis mit den Menschen teilen, die du wählst
 site.features.takeoutphotosbody = importiere Fotos aus einem Google-Takeout-Archiv in der solstone-App auf dem Mac, unter Windows oder Linux, ohne den gesamten Export zu kopieren. die App durchsucht ZIP- oder TGZ-Teile oder einen entpackten Ordner direkt an Ort und Stelle, und dein Journal holt nur die denkwürdigen Fotos herein, die es auswählt. dein Export bleibt als Hauptkopie dort liegen, wo er ist.
 site.features.takeoutphotoshead = Google-Takeout-Fotos, direkt an Ort und Stelle durchsucht
@@ -4722,7 +4722,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **Coding-Agent-Skill:**
 site.features.listinginside = darin
 site.featuresbrowser.showingcount = angezeigt: { $count } Funktionen
 site.featuresbrowser.showingmany = angezeigt: __COUNT__ Funktionen
-site.featuresbrowser.showingzero = angezeigt: 0 Funktionen. versuch es mit einem kürzeren Wort oder mit "jedes Gerät".
+site.featuresbrowser.showingzero = keine Treffer. versuch es mit einem kürzeren Wort oder setze die Filter zurück.
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = etwa { $size } GB für x64
 
@@ -4752,3 +4752,52 @@ site.pagegallery.item32builder = erstellt von Claude
 site.pagegallery.item32format = interaktiver 3D-Rundgang
 site.pagegallery.item32hook = gehe durch das Theater, in dem William arbeitet, von der Hinterbühne zu den oberen Galerien. eine Linse zeigt, was aus seinem Journal stammt, historisch belegt oder erdacht ist.
 site.pagegallery.item32title = das Theater, ein Rundgang
+site.install.examples = hier sind einige Beispiele. was du siehst, hängt davon ab, welche Quellen du einschaltest.
+site.install.androidpermissions = Kalender, Bildschirmübertragung und andere Berechtigungen
+site.install.iospermissions = wenn du Fotos oder Kalender einschaltest, wählst du aus, was in dein Journal kommt.
+site.install.chatgpt = öffne nach der Ersteinrichtung Denken in deinem Journal und melde dich an, um deinen ChatGPT-Plan zu nutzen. dein Computer sendet das Material, das er verarbeiten muss, direkt an OpenAI. ChatGPT als Agenten zu verbinden, ist eine eigene Entscheidung.
+site.download.companions = Uhren und Browser-Erweiterungen
+site.download.bundled = die Apple Watch-App ist in der iPhone-App enthalten.
+site.download.pair = hole sowohl die Telefon-App als auch die Wear OS-App bei Google Play oder direkt bei uns.
+site.features.related = auch in deinem Journal
+site.features.reset = Filter zurücksetzen
+site.features.locationtitle = Standort
+site.features.locationbody = schalte den Standort auf deinem Telefon ein, um dir zu merken, wo du warst.
+site.features.glowtitle = Glow
+site.features.glowbody = öffne Glow, um einen Gedanken in dein Journal zu sprechen oder zu tippen.
+site.features.tiletitle = Kacheln
+site.features.tilebody = ein Agent kann eine Kachel für dein Journal vorschlagen. du entscheidest, ob du sie hinzufügst.
+site.features.importtitle = LinkedIn und Messenger
+site.features.importbody = öffne Importe in deinem Journal. wähle LinkedIn für deinen LinkedIn-Export oder Facebook für die Messenger-Chats in deinem Facebook-Export und lade dann das ZIP hoch.
+site.features.sharingguide = so funktioniert das Teilen
+site.features.storebuilds = auf iPhone und iPad ist brasilianisches Portugiesisch in TestFlight verfügbar. die Version im App Store hat es noch nicht.
+site.features.watchbuilds = der direkte Download für Wear OS ist Google Play möglicherweise voraus.
+site.integrate.choices = für das solstone-Plugin in ChatGPT brauchst du eine solstone.me-Adresse. du kannst ChatGPT oder Claude im Web auch über deine eigene Domain verbinden. wenn dein Agent auf demselben Computer wie dein Journal läuft, kannst du ihn direkt verbinden.
+site.integrate.activity = Aktion
+site.pagegallery.manual = der Prompt konnte nicht kopiert werden. wähle den Text unten aus und kopiere ihn.
+site.pagegallery.audience = wenn du einen Prompt mit deinem eigenen Journal ausprobierst, geht das, was dein Agent liest, an den Dienst, der diesen Agenten betreibt.
+site.pagegallery.permissions = wähle, was dein Agent lesen darf
+site.pagegallery.credit = Williams fiktives Journal
+site.pagegallery.original = Original herunterladen
+site.blog.current = suchst du die aktuellen Anleitungen?
+site.tech.markname = mark des Journals
+site.tech.demojournal = Williams Demo-Journal
+site.tech.purpose = teste, was privat bleibt, probiere die Werkzeuge in deinem Browser aus oder verfolge einen Moment durch Williams Journal.
+site.releases.jump = zu einer Version springen
+site.releases.back = zurück zu allen Versionen
+site.releases.english = die vollständigen Versionshinweise sind auf Englisch.
+site.releases.memories = du kannst eine Erinnerung oder mehrere auf einmal löschen.
+site.releases.macname = die Anleitungen für deinen Agenten verwenden jetzt den vollständigen Namen der App.
+site.releases.bundled = die Journal-App enthält das aktualisierte Journal.
+site.releases.portuguese = Brasilianisches Portugiesisch ist jetzt verfügbar.
+site.releases.retry = wenn sich eine Kachel nicht öffnen lässt, kannst du es sofort erneut versuchen.
+site.releases.restore = ab Journal 2.0.120 kann die App die Seite wieder öffnen, die du verlassen hast.
+site.releases.short = kurze Audioclips zeigen jetzt ihre tatsächliche Länge an.
+site.integrate.ownchat = füge mit deiner eigenen Domain die Adresse deines Journals als benutzerdefinierten MCP-Server in ChatGPT hinzu.
+site.releases.watchchannels = am 25. Dezember bot Google Play Version 1.0.3 für Wear OS an. Version 1.0.7 war direkt bei uns verfügbar.
+site.features.glowlink = so öffnest du Glow
+site.pagegallery.care = über dieses Werk
+site.pagegallery.filterrows = Zeilen filtern
+site.pagegallery.sleepchart = Schlaf und Energie
+site.pagegallery.day = Tag
+site.pagegallery.month = Monat

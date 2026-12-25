@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = el mismo desplazamiento irracional
 
 site.brandlogo.sametipsamebasesame33arc = la misma punta · la misma base · el mismo arco de 33°
 
-site.brandlogo.selectedaligneddistinctringsollogo = logo sol de anillo distinto alineado, elegido
+site.brandlogo.selectedaligneddistinctringsollogo = logo solstone de anillo distinto alineado, elegido
 
 site.brandlogo.selectedcurve = curva elegida
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = el aire entre el rayo y el anillo
 
 site.brandlogo.thealigneddistinctring = el anillo distinto{ $slot-1 }alineado.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = el anillo distinto alineado · construcción del logo sol
+site.brandlogo.thealigneddistinctringsollogoconstruction = el anillo distinto alineado · construcción del logo solstone
 
 site.brandlogo.theanchorsstayfixedthesideslean = las anclas se quedan fijas. los lados se inclinan hacia adentro.
 
@@ -2596,7 +2596,7 @@ site.integrate.n5persigninattempt20from = 5 por intento de inicio de sesión. 20
 
 site.integrate.nonetheownerpicksthegranton = ninguno. la persona propietaria del diario elige la concesión en la página de consentimiento, y tu cliente descubre el resultado por { $slot-1 }.
 
-site.integrate.onlytheagentsownnotesand = solo las notas propias del agente y sus sugerencias, que esperan a que las aceptes. un agente no puede cambiar ni eliminar nada más en tu diario.
+site.integrate.onlytheagentsownnotesand = un agente puede guardar sus propias notas y sugerencias de inmediato. tú decides qué sugerencias aplicar. el agente no puede cambiar ni eliminar tu material original.
 
 site.integrate.picturesfromfetchandgettranscript = las imágenes de { $slot-1 } y { $slot-2 } llegan como un bloque MCP { $slot-3 } en { $slot-4 }: un JPEG rehecho solo a partir de los píxeles, con un máximo de 1024 píxeles en su lado más largo, así que no lo acompañan datos de la cámara ni la ubicación. cuando una conexión puede leer fotos, { $slot-5 } de una foto importada agrega su imagen, y { $slot-6 } dice { $slot-7 }, con su ancho y su alto, o { $slot-8 } cuando tu diario ya no tiene el original. en un lote, { $slot-9 } dice qué bloque { $slot-10 } tiene la imagen de un elemento.
 
@@ -4119,7 +4119,7 @@ site.home.r5true = puedes dejar fuera otras voces.
 
 site.home.r6check = tú eliges el agente y lo que puede ver. lo que lee va al servicio que ejecuta ese agente, y tu diario guarda { $slot-1 }un registro de cada solicitud{ $slot-2 }.
 
-site.home.r6true = nada lee tu diario a menos que lo conectes. un agente que conectas ve solo lo que permites y no puede cambiar ni eliminar lo que hay en tu diario.
+site.home.r6true = un agente que conectas solo puede leer lo que le permites. puede guardar notas propias, pero no puede cambiar ni eliminar tu material original.
 
 site.home.r7check = está en nuestros { $slot-1 }articles of incorporation{ $slot-2 } (documento constitutivo de sol pbc en Colorado). no se puede enmendar sin la firma personal de nuestro fundador, jeremie miller, y después de él el lenguaje solo puede volverse más fuerte, nunca más débil.
 
@@ -4628,7 +4628,7 @@ site.pagegallery.showall = mostrar las
 
 site.pagegallery.showing = mostrando
 
-site.pagegallery.title = creado a partir de un diario | solstone
+site.pagegallery.title = creado a partir de un diario · solstone
 
 site.chrome.english.notice = la política de privacidad, así como los pasos del contrato en el portal de servicios, están en inglés. si tienes preguntas, consulta en support.solstone.app.
 
@@ -4686,7 +4686,7 @@ site.features.lockbody = configura un PIN para tu panel o ábrelo con tu huella 
 site.features.lockhead = bloquea tu panel
 site.features.photosbody = conecta la fototeca de Fotos en tu mac, iphone o ipad. la app lee primero solo los detalles de las fotos, tú eliges hasta dónde retroceder y tu diario trae solo las fotos que selecciona de tus días. las fotos ocultas nunca se leen y nada cambia en tu fototeca.
 site.features.photoshead = tu fototeca, sin copiarla toda
-site.features.sharingbody = comparte una experiencia de tu diario con una persona o un grupo por Atmosphere. elige qué incluir, deja fuera personas, lugares o momentos y revísala en vista previa antes de enviarla. lo que otras personas comparten contigo se mantiene separado de tus propios recuerdos, y lo que compartes viaja entre tu diario y los hosts de Atmosphere, nunca a través de sol pbc.
+site.features.sharingbody = comparte una copia de una experiencia con una persona o un grupo en Atmosphere. elige qué incluir y previsualízala antes de enviarla. las personas que administran los servidores de las cuentas participantes también pueden leer la copia compartida.
 site.features.sharinghead = comparte una experiencia con las personas que elijas
 site.features.takeoutphotosbody = importa fotos de un archivo comprimido de Google Takeout en la app de solstone en mac, windows o linux sin copiar toda la exportación. la app analiza partes ZIP o TGZ o una carpeta descomprimida en su ubicación original, y tu diario incorpora solo las fotos memorables que elige. tu exportación queda donde está como tu copia principal.
 site.features.takeoutphotoshead = fotos de Google Takeout, analizadas donde están
@@ -4723,7 +4723,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill de agente de pr
 site.features.listinginside = dentro
 site.featuresbrowser.showingcount = mostrando { $count } capacidades
 site.featuresbrowser.showingmany = mostrando __COUNT__ capacidades
-site.featuresbrowser.showingzero = mostrando 0 capacidades. prueba con una palabra más corta o con "cualquier dispositivo".
+site.featuresbrowser.showingzero = no hay coincidencias. prueba con una palabra más corta o borra los filtros.
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = aproximadamente { $size } GB para x64
 
@@ -4753,3 +4753,52 @@ site.pagegallery.item32builder = creado por Claude
 site.pagegallery.item32format = recorrido 3D interactivo
 site.pagegallery.item32hook = recorre el teatro donde trabaja William, de bastidores a las galerías superiores. una lente muestra qué viene de su diario, de la historia pública o qué es imaginado.
 site.pagegallery.item32title = el teatro, un recorrido
+site.install.examples = estos son algunos ejemplos. lo que ves depende de las fuentes que actives.
+site.install.androidpermissions = calendario, uso compartido de pantalla y otros permisos
+site.install.iospermissions = si activas fotos o calendarios, tú eliges qué entra en tu diario.
+site.install.chatgpt = después de la configuración inicial, abre razonamiento en tu diario e inicia sesión para usar tu plan de ChatGPT. tu computadora envía directamente a OpenAI el material que necesita procesar. conectar ChatGPT como agente es una opción aparte.
+site.download.companions = relojes y extensiones del navegador
+site.download.bundled = la app para apple watch viene con la app para iphone.
+site.download.pair = obtén la app para teléfono y la app para wear os en Google Play, o descarga ambas directamente de nosotros.
+site.features.related = también en tu diario
+site.features.reset = borrar filtros
+site.features.locationtitle = ubicación
+site.features.locationbody = activa la ubicación en tu teléfono para recordar dónde estuviste.
+site.features.glowtitle = glow
+site.features.glowbody = abre glow para decir en voz alta un pensamiento o escribirlo en tu diario.
+site.features.tiletitle = mosaicos
+site.features.tilebody = un agente puede sugerir un mosaico para tu diario. tú decides si agregarlo.
+site.features.importtitle = LinkedIn y Messenger
+site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn o Facebook para los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
+site.features.sharingguide = cómo funciona el uso compartido
+site.features.storebuilds = en iphone y ipad, el portugués de Brasil está en TestFlight. la versión del App Store todavía no lo incluye.
+site.features.watchbuilds = la descarga directa para wear os puede ir por delante de la de Google Play.
+site.integrate.choices = para el plugin de solstone en ChatGPT, necesitarás una dirección de solstone.me. también puedes conectar ChatGPT o Claude en la web a través de tu propio dominio. si tu agente se ejecuta en la misma computadora que tu diario, puedes conectarlo directamente.
+site.integrate.activity = acción
+site.pagegallery.manual = no se pudo copiar el prompt. selecciona el texto de abajo y cópialo.
+site.pagegallery.audience = cuando pruebas un prompt con tu propio diario, lo que lee tu agente va al servicio que ejecuta ese agente.
+site.pagegallery.permissions = elige qué puede leer tu agente
+site.pagegallery.credit = diario ficticio de William
+site.pagegallery.original = descargar original
+site.blog.current = ¿buscas las instrucciones actuales?
+site.tech.markname = marca del diario
+site.tech.demojournal = diario de demostración de William
+site.tech.purpose = verifica qué se mantiene privado, prueba las herramientas en tu navegador o sigue un momento en el diario de William.
+site.releases.jump = ir a una versión
+site.releases.back = volver a todas las versiones
+site.releases.english = las notas completas de la versión están en inglés.
+site.releases.memories = puedes eliminar un recuerdo o varios a la vez.
+site.releases.macname = las instrucciones para tu agente ahora usan el nombre completo de la app.
+site.releases.bundled = la app del diario incluye el diario actualizado.
+site.releases.portuguese = el portugués de Brasil ya está disponible.
+site.releases.retry = si no se puede abrir un mosaico, puedes volver a intentarlo de inmediato.
+site.releases.restore = con el diario 2.0.120 o posterior, la app puede volver a abrir la página donde estabas.
+site.releases.short = los clips de audio cortos ahora muestran su duración real.
+site.integrate.ownchat = con tu propio dominio, agrega la dirección de tu diario como servidor MCP personalizado en ChatGPT.
+site.releases.watchchannels = el 25 de diciembre, Google Play ofrecía la versión 1.0.3 para wear os. la versión 1.0.7 estaba disponible directamente de nosotros.
+site.features.glowlink = cómo abrir glow
+site.pagegallery.care = sobre esta pieza
+site.pagegallery.filterrows = filtrar filas
+site.pagegallery.sleepchart = sueño y energía
+site.pagegallery.day = día
+site.pagegallery.month = mes

@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = वही अपरिमेय समा�
 
 site.brandlogo.sametipsamebasesame33arc = वही सिरा · वही आधार · वही 33° का चाप
 
-site.brandlogo.selectedaligneddistinctringsollogo = चुना गया sol लोगो, अलग और संरेखित रिंग के साथ
+site.brandlogo.selectedaligneddistinctringsollogo = चुना गया solstone लोगो, अलग और संरेखित रिंग के साथ
 
 site.brandlogo.selectedcurve = चुना गया वक्र
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = किरण और रिंग के
 
 site.brandlogo.thealigneddistinctring = संरेखित और{ $slot-1 }अलग रिंग।
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = संरेखित और अलग रिंग · sol लोगो की बनावट
+site.brandlogo.thealigneddistinctringsollogoconstruction = संरेखित और अलग रिंग · solstone लोगो की बनावट
 
 site.brandlogo.theanchorsstayfixedthesideslean = ऐंकर बिंदु अपनी जगह रहते हैं। किनारे भीतर की ओर झुकते हैं।
 
@@ -2642,7 +2642,7 @@ site.home.r5true = दूसरी आवाज़ें शामिल न क
 
 site.home.r6check = एजेंट और वह क्या देख सकता है, यह आप चुनते हैं। वह जो पढ़ता है वह उस सेवा के पास जाता है जो उस एजेंट को चलाती है, और आपका जर्नल { $slot-1 }हर अनुरोध का रिकॉर्ड{ $slot-2 } रखता है।
 
-site.home.r6true = जब तक आप इसे न जोड़ें, कुछ भी आपका जर्नल नहीं पढ़ता। जो एजेंट आप जोड़ें वह सिर्फ़ वही देखता है जिसकी अनुमति आप दें, और आपके जर्नल की सामग्री को बदल या मिटा नहीं सकता।
+site.home.r6true = आप जो एजेंट कनेक्ट करें, वह सिर्फ़ वही पढ़ सकता है जिसकी अनुमति आप दें। वह अपने नोट सहेज सकता है, लेकिन आपकी मूल सामग्री को बदल या मिटा नहीं सकता।
 
 site.home.r7check = यह हमारे { $slot-1 }articles of incorporation{ $slot-2 } में है। हमारे संस्थापक jeremie miller के व्यक्तिगत हस्ताक्षर के बिना इसे बदला नहीं जा सकता, और उनके बाद इसकी भाषा और मज़बूत ही हो सकती है, कमज़ोर कभी नहीं।
 
@@ -2994,7 +2994,7 @@ site.integrate.n5persigninattempt20from = हर साइन-इन कोश�
 
 site.integrate.nonetheownerpicksthegranton = कोई नहीं। जर्नल के मालिक सहमति पेज पर पहुँच की अनुमति चुनते हैं। आपका क्लाइंट नतीजा { $slot-1 } से पता करता है।
 
-site.integrate.onlytheagentsownnotesand = सिर्फ़ एजेंट के अपने नोट और उसके सुझाव, जो आपकी स्वीकृति का इंतज़ार करते हैं। एजेंट आपके जर्नल में कोई और चीज़ बदल या मिटा नहीं सकता।
+site.integrate.onlytheagentsownnotesand = एजेंट अपने नोट और सुझाव तुरंत सहेज सकता है। कौन से सुझाव लागू करने हैं, इसका फ़ैसला आपका है। एजेंट आपकी मूल सामग्री को बदल या मिटा नहीं सकता।
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = संदेश या ईमेल से जिन लोगों से आपकी बातचीत हुई वे बोले या मौजूद लोगों से अलग सूची में आते हैं। पहचानी गई इकाइयों के साथ { $slot-1 } के पहले पेज पर उनके लिए { $slot-2 } और { $slot-3 } हैं। वे { $slot-4 } और { $slot-5 } में नहीं जुड़ते और { $slot-6 } में नहीं गिने जाते। { $slot-7 } और { $slot-8 } की गतिविधि पंक्तियों में वे { $slot-9 } में हैं, और { $slot-10 } फ़िल्टर उन्हें वहाँ भी ढूँढता है।
 
@@ -3839,7 +3839,7 @@ site.pagegallery.showall = सभी दिखाएँ:
 
 site.pagegallery.showing = दिख रहे हैं:
 
-site.pagegallery.title = जर्नल से बनी रचनाएँ | solstone
+site.pagegallery.title = जर्नल से बनी रचनाएँ · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = आपके जर्नल की एक प्रति, भेजने से पहले एन्क्रिप्ट की गई, जिसे सिर्फ़ आप पढ़ सकते हैं।
 
@@ -4685,7 +4685,7 @@ site.features.lockbody = अपने डैशबोर्ड के लिए 
 site.features.lockhead = अपना डैशबोर्ड लॉक करें
 site.features.photosbody = अपने Mac, iPhone या iPad पर Photos लाइब्रेरी कनेक्ट करें। ऐप पहले सिर्फ़ फ़ोटो का विवरण पढ़ता है, आप चुनते हैं कि कितना पीछे तक जाना है, और आपका जर्नल आपके दिनों से सिर्फ़ वही फ़ोटो लाता है जिन्हें वह चुनता है। छिपी हुई फ़ोटो कभी नहीं पढ़ी जातीं, और आपकी लाइब्रेरी में कुछ भी नहीं बदलता।
 site.features.photoshead = आपकी फ़ोटो लाइब्रेरी, पूरी कॉपी किए बिना
-site.features.sharingbody = Atmosphere पर अपने जर्नल का कोई अनुभव किसी व्यक्ति या समूह के साथ साझा करें। चुनें कि उसके साथ क्या जाए, लोग, जगहें या पल छोड़ दें, और भेजने से पहले उसका प्रीव्यू देखें। जो दूसरे आपके साथ साझा करते हैं, वह आपकी अपनी यादों से अलग रहता है, और आप जो साझा करें, वह आपके जर्नल और Atmosphere होस्ट के बीच ही जाता है, sol pbc के ज़रिए कभी नहीं।
+site.features.sharingbody = Atmosphere पर किसी व्यक्ति या समूह के साथ अनुभव की कॉपी साझा करें। चुनें कि उसके साथ क्या जाए और भेजने से पहले उसका प्रीव्यू देखें। इसमें शामिल खातों के सर्वर चलाने वाले लोग भी साझा की गई कॉपी पढ़ सकते हैं।
 site.features.sharinghead = अपने चुने हुए लोगों के साथ कोई अनुभव साझा करें
 site.features.takeoutphotosbody = Mac, Windows या Linux के solstone ऐप में पूरा एक्सपोर्ट कॉपी किए बिना Google Takeout आर्काइव से फ़ोटो इंपोर्ट करें। ऐप ZIP या TGZ हिस्सों या अनपैक किए गए फ़ोल्डर को उसी जगह स्कैन करता है, और आपका जर्नल सिर्फ़ वे यादगार फ़ोटो लाता है जिन्हें वह चुनता है। आपका एक्सपोर्ट अपनी मुख्य कॉपी के रूप में वहीं रहता है।
 site.features.takeoutphotoshead = Google Takeout फ़ोटो, उसी जगह स्कैन
@@ -4722,7 +4722,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **कोडिंग-�
 site.features.listinginside = अंदर
 site.featuresbrowser.showingcount = { $count } क्षमताएँ दिख रही हैं
 site.featuresbrowser.showingmany = __COUNT__ क्षमताएँ दिख रही हैं
-site.featuresbrowser.showingzero = 0 क्षमताएँ दिख रही हैं। कोई छोटा शब्द या "कोई भी डिवाइस" आज़माएँ।
+site.featuresbrowser.showingzero = कोई मेल नहीं मिला। कोई छोटा शब्द आज़माएँ या फ़िल्टर हटाएँ।
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = x64 के लिए लगभग { $size } GB
 
@@ -4752,3 +4752,52 @@ site.pagegallery.item32builder = Claude से बना
 site.pagegallery.item32format = इंटरैक्टिव 3D सैर
 site.pagegallery.item32hook = जिस थिएटर में William काम करते हैं, मंच के पीछे से ऊपरी गैलरियों तक घूमकर देखें। एक लेंस दिखाता है कि क्या उनके जर्नल से है, क्या सार्वजनिक इतिहास से या काल्पनिक है।
 site.pagegallery.item32title = थिएटर, एक सैर
+site.install.examples = यहाँ कुछ उदाहरण दिए गए हैं। आपको क्या दिखेगा, यह आपके चालू किए गए डेटा स्रोतों पर निर्भर करता है।
+site.install.androidpermissions = कैलेंडर, स्क्रीन साझा करना और अन्य अनुमतियाँ
+site.install.iospermissions = फ़ोटो या कैलेंडर चालू करने पर आप चुनते हैं कि आपके जर्नल में क्या जाए।
+site.install.chatgpt = शुरुआती सेटअप के बाद, अपने जर्नल में विश्लेषण खोलें और अपने ChatGPT प्लान का इस्तेमाल करने के लिए साइन इन करें। आपका कंप्यूटर प्रोसेस करने के लिए ज़रूरी सामग्री सीधे OpenAI को भेजता है। ChatGPT को एजेंट के रूप में कनेक्ट करना एक अलग विकल्प है।
+site.download.companions = घड़ियाँ और ब्राउज़र एक्सटेंशन
+site.download.bundled = apple watch ऐप, iphone ऐप के साथ आता है।
+site.download.pair = फ़ोन ऐप और wear os ऐप, दोनों Google Play से लें या दोनों सीधे हमसे लें।
+site.features.related = आपके जर्नल में और भी
+site.features.reset = फ़िल्टर हटाएँ
+site.features.locationtitle = स्थान
+site.features.locationbody = आप कहाँ थे, यह याद रखने के लिए अपने फ़ोन पर स्थान चालू करें।
+site.features.glowtitle = ग्लो
+site.features.glowbody = कोई विचार बोलकर या टाइप करके अपने जर्नल में जोड़ने के लिए ग्लो खोलें।
+site.features.tiletitle = टाइलें
+site.features.tilebody = एजेंट आपके जर्नल के लिए कोई टाइल सुझा सकता है। इसे जोड़ना है या नहीं, इसका फ़ैसला आपका है।
+site.features.importtitle = LinkedIn और Messenger
+site.features.importbody = अपने जर्नल में इंपोर्ट खोलें। अपने LinkedIn एक्सपोर्ट के लिए LinkedIn या अपने Facebook एक्सपोर्ट की Messenger चैट के लिए Facebook चुनें, फिर ZIP अपलोड करें।
+site.features.sharingguide = साझा करना कैसे काम करता है
+site.features.storebuilds = iphone और ipad पर ब्राज़ीलियाई पुर्तगाली TestFlight में है। App Store वर्शन में यह अभी तक नहीं है।
+site.features.watchbuilds = wear os के लिए सीधा डाउनलोड Google Play से आगे हो सकता है।
+site.integrate.choices = ChatGPT में solstone प्लगइन के लिए आपको solstone.me पता चाहिए। आप अपने खुद के डोमेन के ज़रिए वेब पर ChatGPT या Claude को भी कनेक्ट कर सकते हैं। अगर आपका एजेंट उसी कंप्यूटर पर चलता है जिस पर आपका जर्नल है, तो आप सीधे कनेक्ट कर सकते हैं।
+site.integrate.activity = कार्रवाई
+site.pagegallery.manual = प्रॉम्प्ट कॉपी नहीं हो सका। नीचे का टेक्स्ट चुनें और कॉपी करें।
+site.pagegallery.audience = जब आप अपने जर्नल के साथ कोई प्रॉम्प्ट आज़माएँ, तो आपका एजेंट जो पढ़ता है, वह उस सेवा के पास जाता है जो उस एजेंट को चलाती है।
+site.pagegallery.permissions = चुनें कि आपका एजेंट क्या पढ़ सकता है
+site.pagegallery.credit = William का काल्पनिक जर्नल
+site.pagegallery.original = मूल प्रति डाउनलोड करें
+site.blog.current = क्या मौजूदा निर्देशों की तलाश है?
+site.tech.markname = जर्नल का निशान
+site.tech.demojournal = William का डेमो जर्नल
+site.tech.purpose = जाँचें कि निजी क्या रहता है, अपने ब्राउज़र में टूल आज़माएँ या William के जर्नल में किसी एक पल को शुरू से अंत तक देखें।
+site.releases.jump = किसी वर्शन पर जाएँ
+site.releases.back = सभी वर्शन पर वापस
+site.releases.english = पूरे रिलीज़ नोट अंग्रेज़ी में हैं।
+site.releases.memories = एक याद या एक साथ कई यादें मिटाई जा सकती हैं।
+site.releases.macname = आपके एजेंट के निर्देशों में अब ऐप का पूरा नाम इस्तेमाल होता है।
+site.releases.bundled = जर्नल ऐप में अपडेट किया गया जर्नल शामिल है।
+site.releases.portuguese = ब्राज़ीलियाई पुर्तगाली अब उपलब्ध है।
+site.releases.retry = अगर कोई टाइल खुल न पाए, तो तुरंत फिर कोशिश की जा सकती है।
+site.releases.restore = जर्नल 2.0.120 या बाद के वर्शन के साथ, ऐप आपके छोड़े हुए पेज को फिर खोल सकता है।
+site.releases.short = छोटी ऑडियो क्लिप अब अपनी असली लंबाई दिखाती हैं।
+site.integrate.ownchat = अपने खुद के डोमेन के साथ, ChatGPT में अपने जर्नल का पता कस्टम MCP सर्वर के रूप में जोड़ें।
+site.releases.watchchannels = 25 दिसंबर को Google Play पर wear os के लिए वर्शन 1.0.3 दिया जा रहा था। वर्शन 1.0.7 सीधे हमसे उपलब्ध था।
+site.features.glowlink = ग्लो कैसे खोलें
+site.pagegallery.care = इस रचना के बारे में
+site.pagegallery.filterrows = पंक्तियाँ फ़िल्टर करें
+site.pagegallery.sleepchart = नींद और ऊर्जा
+site.pagegallery.day = दिन
+site.pagegallery.month = महीना

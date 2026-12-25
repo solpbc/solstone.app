@@ -518,7 +518,7 @@ site.brandlogo.sameirrationaloffset = même décalage irrationnel
 
 site.brandlogo.sametipsamebasesame33arc = même pointe · même base · même arc de 33°
 
-site.brandlogo.selectedaligneddistinctringsollogo = logo sol retenu, à anneau séparé et aligné
+site.brandlogo.selectedaligneddistinctringsollogo = logo solstone retenu, à anneau séparé et aligné
 
 site.brandlogo.selectedcurve = courbe retenue
 
@@ -550,7 +550,7 @@ site.brandlogo.theairbetweenrayandring = l’espace entre le rayon et l’anneau
 
 site.brandlogo.thealigneddistinctring = l’anneau séparé{ $slot-1 }et aligné.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = l’anneau séparé et aligné · construction du logo sol
+site.brandlogo.thealigneddistinctringsollogoconstruction = l’anneau séparé et aligné · construction du logo solstone
 
 site.brandlogo.theanchorsstayfixedthesideslean = les points d’ancrage restent fixes. les flancs rentrent vers l’intérieur.
 
@@ -2642,7 +2642,7 @@ site.home.r5true = tu peux exclure les autres voix.
 
 site.home.r6check = tu choisis l’agent et ce qu’il peut voir. ce qu’il lit part vers le service qui fait tourner cet agent, et ton journal garde { $slot-1 }un enregistrement de chaque requête{ $slot-2 }.
 
-site.home.r6true = rien ne lit ton journal tant que tu ne le connectes pas. un agent que tu connectes ne voit que ce que tu autorises, et ne peut ni modifier ni supprimer ce qui s’y trouve.
+site.home.r6true = un agent que tu connectes ne peut lire que ce que tu autorises. il peut enregistrer ses propres notes, mais il ne peut ni modifier ni supprimer tes éléments d’origine.
 
 site.home.r7check = c’est inscrit dans nos { $slot-1 }articles of incorporation{ $slot-2 }. cela ne peut pas être modifié sans la signature personnelle de notre fondateur, jeremie miller, et après lui, le texte ne peut qu’être renforcé et jamais affaibli.
 
@@ -2994,7 +2994,7 @@ site.integrate.n5persigninattempt20from = 5 par tentative de connexion. 20 depui
 
 site.integrate.nonetheownerpicksthegranton = aucune. le propriétaire choisit l’autorisation sur la page de consentement, puis ton client découvre le résultat par { $slot-1 }.
 
-site.integrate.onlytheagentsownnotesand = seulement les notes propres à l’agent et ses suggestions, qui attendent ton acceptation. un agent ne peut rien modifier ni supprimer d’autre dans ton journal.
+site.integrate.onlytheagentsownnotesand = un agent peut enregistrer tout de suite ses propres notes et suggestions. tu décides quelles suggestions appliquer. l’agent ne peut ni modifier ni supprimer tes éléments d’origine.
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = les personnes avec lesquelles tu as échangé par message ou e-mail sont listées séparément de celles qui ont parlé ou étaient présentes. sur la première page de { $slot-1 } avec les entités, elles portent { $slot-2 } et { $slot-3 } sans s’ajouter à { $slot-4 } et { $slot-5 } et sans compter pour { $slot-6 }. les lignes d’activité de { $slot-7 } et { $slot-8 } les listent dans { $slot-9 }. le filtre { $slot-10 } les y trouve aussi.
 
@@ -3839,7 +3839,7 @@ site.pagegallery.showall = afficher les
 
 site.pagegallery.showing = affichage de
 
-site.pagegallery.title = créé à partir d’un journal | solstone
+site.pagegallery.title = créé à partir d’un journal · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = une copie de ton journal, chiffrée avant de partir, que toi seul peux lire.
 
@@ -4685,7 +4685,7 @@ site.features.lockbody = définis un code PIN pour ton tableau de bord, ou ouvre
 site.features.lockhead = verrouille ton tableau de bord
 site.features.photosbody = connecte la photothèque Photos sur ton mac, iphone ou ipad. l’app lit d’abord uniquement les détails des photos, tu choisis jusqu’où remonter, et ton journal importe seulement les photos qu’il retient de tes journées. les photos masquées ne sont jamais lues, et rien ne change dans ta photothèque.
 site.features.photoshead = ta photothèque, sans tout copier
-site.features.sharingbody = partage une expérience de ton journal avec une personne ou un groupe via Atmosphere. choisis ce qui l’accompagne, exclus des personnes, des lieux ou des moments, et prévisualise-la avant l’envoi. ce que les autres partagent avec toi reste séparé de tes propres souvenirs, et ce que tu partages passe entre ton journal et les hébergeurs Atmosphere, jamais par sol pbc.
+site.features.sharingbody = partage une copie d’une expérience avec une personne ou un groupe sur Atmosphere. choisis ce qui accompagne la copie et prévisualise-la avant de l’envoyer. les personnes qui exploitent les serveurs des comptes participants peuvent aussi lire la copie partagée.
 site.features.sharinghead = partage une expérience avec les personnes que tu choisis
 site.features.takeoutphotosbody = importe des photos d’une archive Google Takeout dans l’app solstone sur mac, windows ou linux sans copier tout l’export. l’app analyse sur place les parties ZIP ou TGZ ou un dossier décompressé, et ton journal importe uniquement les photos marquantes qu’il choisit. ton export reste là où il est comme copie principale.
 site.features.takeoutphotoshead = photos Google Takeout, analysées sur place
@@ -4722,7 +4722,7 @@ site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill pour agent de p
 site.features.listinginside = à l’intérieur
 site.featuresbrowser.showingcount = affichage de { $count } fonctionnalités
 site.featuresbrowser.showingmany = affichage de __COUNT__ fonctionnalités
-site.featuresbrowser.showingzero = affichage de 0 fonctionnalité. essaie un mot plus court ou "n’importe quel appareil".
+site.featuresbrowser.showingzero = aucun résultat. essaie un mot plus court ou efface les filtres.
 site.featuresdevices.appstore = { $slot-1 }
 site.worker.aboutgbx64 = environ { $size } Go pour x64
 
@@ -4752,3 +4752,52 @@ site.pagegallery.item32builder = créé par Claude
 site.pagegallery.item32format = visite 3D interactive
 site.pagegallery.item32hook = parcours le théâtre où travaille William, des coulisses aux galeries supérieures. un filtre montre ce qui vient de son journal, de l’histoire publique ou de l’imaginaire.
 site.pagegallery.item32title = le théâtre, une promenade
+site.install.examples = voici quelques exemples. ce que tu vois dépend des sources que tu actives.
+site.install.androidpermissions = calendrier, partage d’écran et autres autorisations
+site.install.iospermissions = si tu actives les photos ou les calendriers, tu choisis ce qui entre dans ton journal.
+site.install.chatgpt = après la configuration, ouvre la réflexion dans ton journal et connecte-toi pour utiliser ton abonnement ChatGPT. ton ordinateur envoie directement à OpenAI les éléments qu’il doit traiter. connecter ChatGPT comme agent est un choix distinct.
+site.download.companions = montres et extensions de navigateur
+site.download.bundled = l’app apple watch est incluse avec l’app iphone.
+site.download.pair = télécharge à la fois l’app pour téléphone et l’app wear os depuis Google Play, ou télécharge-les toutes deux directement chez nous.
+site.features.related = aussi dans ton journal
+site.features.reset = effacer les filtres
+site.features.locationtitle = localisation
+site.features.locationbody = active la localisation sur ton téléphone pour te rappeler où tu étais.
+site.features.glowtitle = lueur
+site.features.glowbody = ouvre la lueur pour dire une pensée à voix haute ou la saisir dans ton journal.
+site.features.tiletitle = tuiles
+site.features.tilebody = un agent peut suggérer une tuile pour ton journal. tu décides de l’ajouter ou non.
+site.features.importtitle = LinkedIn et Messenger
+site.features.importbody = ouvre importations dans ton journal. choisis LinkedIn pour ton export LinkedIn ou Facebook pour les discussions Messenger de ton export Facebook, puis téléverse le ZIP.
+site.features.sharingguide = comment fonctionne le partage
+site.features.storebuilds = sur iphone et ipad, le portugais du Brésil est disponible dans TestFlight. la version de l’App Store ne l’inclut pas encore.
+site.features.watchbuilds = le téléchargement direct pour wear os peut être en avance sur Google Play.
+site.integrate.choices = pour le plugin solstone dans ChatGPT, il te faudra une adresse solstone.me. tu peux aussi connecter ChatGPT ou Claude sur le web via ton propre domaine. si ton agent tourne sur le même ordinateur que ton journal, tu peux te connecter directement.
+site.integrate.activity = action
+site.pagegallery.manual = impossible de copier le prompt. sélectionne le texte ci-dessous et copie-le.
+site.pagegallery.audience = quand tu essaies un prompt avec ton propre journal, ce que ton agent lit part vers le service qui fait tourner cet agent.
+site.pagegallery.permissions = choisir ce que ton agent peut lire
+site.pagegallery.credit = journal fictif de William
+site.pagegallery.original = télécharger l’original
+site.blog.current = tu cherches les instructions actuelles ?
+site.tech.markname = marque du journal
+site.tech.demojournal = journal de démonstration de William
+site.tech.purpose = teste ce qui reste privé, essaie les outils dans ton navigateur ou suis un moment dans le journal de William.
+site.releases.jump = aller à une version
+site.releases.back = retour à toutes les versions
+site.releases.english = les notes de version complètes sont en anglais.
+site.releases.memories = tu peux supprimer un souvenir ou plusieurs à la fois.
+site.releases.macname = les instructions pour ton agent utilisent désormais le nom complet de l’app.
+site.releases.bundled = l’app journal inclut le journal mis à jour.
+site.releases.portuguese = le portugais du Brésil est désormais disponible.
+site.releases.retry = si une tuile ne s’ouvre pas, tu peux réessayer tout de suite.
+site.releases.restore = avec journal 2.0.120 ou une version ultérieure, l’app peut rouvrir la page que tu avais quittée.
+site.releases.short = les extraits audio courts affichent désormais leur durée réelle.
+site.integrate.ownchat = avec ton propre domaine, ajoute l’adresse de ton journal comme serveur MCP personnalisé dans ChatGPT.
+site.releases.watchchannels = le 25 décembre, Google Play proposait la version 1.0.3 pour wear os. la version 1.0.7 était disponible directement chez nous.
+site.features.glowlink = comment ouvrir la lueur
+site.pagegallery.care = à propos de cette création
+site.pagegallery.filterrows = filtrer les lignes
+site.pagegallery.sleepchart = sommeil et énergie
+site.pagegallery.day = jour
+site.pagegallery.month = mois

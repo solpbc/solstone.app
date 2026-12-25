@@ -1466,7 +1466,7 @@ site.home.r5true = você pode deixar outras vozes de fora.
 
 site.home.r6check = você escolhe o agente e o que ele pode ver. o que ele lê vai para o serviço que executa esse agente, e o seu diário guarda { $slot-1 }um registro de cada solicitação{ $slot-2 }.
 
-site.home.r6true = nada lê o seu diário, a menos que você o conecte. um agente que você conecta vê só o que você permite, e não pode alterar nem excluir o que está no seu diário.
+site.home.r6true = um agente que você conecta pode ler só o que você permite. ele pode salvar notas próprias, mas não pode alterar nem excluir o seu material original.
 
 site.home.r7check = está nos nossos { $slot-1 }articles of incorporation{ $slot-2 }. não pode ser alterado sem a assinatura pessoal do nosso fundador, jeremie miller, e depois dele o texto só pode ficar mais forte, nunca mais fraco.
 
@@ -1644,7 +1644,7 @@ site.integrate.nonetheownerpicksthegranton = nenhuma. o titular escolhe a permis
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = numa conexão que lê o seu diário inteiro e tem entidades, um agente também pode achar uma pessoa ou outra entidade por um alias salvo para ela. nestas entradas um alias tem de corresponder por inteiro: { $slot-1 } em { $slot-2 }, { $slot-7 } e { $slot-3 }, { $slot-4 } em { $slot-3 }, e { $slot-5 }, onde o seu próprio alias também funciona. só { $slot-10 } em { $slot-9 } corresponde a parte de um alias. uma busca cujas palavras simples são exatamente um alias devolve a entidade em { $slot-6 } junto dos resultados, a menos que tenha uma data, defina { $slot-8 } como true ou se limite a tipos que deixam entidades de fora. a busca ainda roda nas palavras que você deu. { $slot-1 } e { $slot-4 } não correspondem ao seu próprio alias nem aos aliases de entidades que você ocultou. uma conexão que só pode ler certas facetas, ou uma sem entidades, não corresponde a aliases. os resultados não mostram os próprios aliases.
 
-site.integrate.onlytheagentsownnotesand = só as próprias notas do agente e as sugestões dele, que esperam você aceitar. um agente não pode alterar nem excluir mais nada no seu diário.
+site.integrate.onlytheagentsownnotesand = um agente pode salvar as próprias notas e sugestões na hora. você decide quais sugestões aplicar. o agente não pode alterar nem excluir o seu material original.
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = pessoas com quem você trocou mensagens ou e-mail são listadas à parte das pessoas que falaram ou estavam presentes. na primeira página de { $slot-1 } com entidades, elas trazem { $slot-2 } e { $slot-3 } em vez de somar a { $slot-4 } e { $slot-5 }, e não contam para { $slot-6 }. linhas de atividade de { $slot-7 } e { $slot-8 } as listam em { $slot-9 }, e o filtro { $slot-10 } também as encontra ali.
 
@@ -2242,7 +2242,7 @@ site.pagegallery.showall = mostrar todas as
 
 site.pagegallery.showing = mostrando
 
-site.pagegallery.title = feito a partir de um diário | solstone
+site.pagegallery.title = feito a partir de um diário · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = uma cópia do seu diário, criptografada antes de sair, que só você pode ler.
 
@@ -2414,3 +2414,19 @@ site.pagegallery.item32builder = feito pelo Claude
 site.pagegallery.item32format = passeio 3D interativo
 site.pagegallery.item32hook = percorra o teatro onde William trabalha, dos bastidores às galerias superiores. uma lente mostra o que é do diário dele, da história pública ou imaginado.
 site.pagegallery.item32title = o teatro, um passeio
+site.integrate.choices = para o plugin solstone no ChatGPT, você vai precisar de um endereço solstone.me. você também pode conectar o ChatGPT ou o Claude na web pelo seu próprio domínio. se o seu agente roda no mesmo computador que o seu diário, você pode conectar diretamente.
+site.integrate.activity = ação
+site.pagegallery.manual = não foi possível copiar o prompt. selecione o texto abaixo e copie.
+site.pagegallery.audience = quando você testa um prompt com o seu próprio diário, o que o seu agente lê vai para o serviço que executa esse agente.
+site.pagegallery.permissions = escolha o que o seu agente pode ler
+site.pagegallery.credit = diário fictício de William
+site.pagegallery.original = baixar original
+site.tech.markname = marca do diário
+site.tech.demojournal = diário de demonstração de William
+site.tech.purpose = teste o que continua privado, experimente as ferramentas no seu navegador ou acompanhe um momento no diário de William.
+site.integrate.ownchat = com o seu próprio domínio, adicione o endereço do seu diário como servidor MCP personalizado no ChatGPT.
+site.pagegallery.care = sobre esta peça
+site.pagegallery.filterrows = filtrar linhas
+site.pagegallery.sleepchart = sono e energia
+site.pagegallery.day = dia
+site.pagegallery.month = mês
