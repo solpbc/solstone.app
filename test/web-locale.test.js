@@ -819,6 +819,13 @@ test("buildDist wipes stale files, builds /en/ and translated trees incl. daygro
     assert.match(rendered, /href="\/gallery"/, file);
     assert.equal(readFileSync(join(dir, items, file + ".txt"), "utf8"), read(join("public", items, file)));
   }
+  const atlas = readFileSync(join(dir, items, "atlas-where-i-spent-2025/index.html"), "utf8");
+  assert.ok(atlas.includes("const diameter=pinSize(p)"));
+  assert.ok(atlas.includes("offsets.find"));
+  const portrait = readFileSync(join(dir, items, "portrait-of-the-year/claude.html"), "utf8");
+  assert.ok(portrait.includes("dialog.showModal()"));
+  assert.equal(portrait.match(/<div class="plate[ "]/g).length, 26);
+  assert.doesNotMatch(portrait, /Looking it up…/);
   const post = "blog/v2-is-out/index.html";
   const posted = readFileSync(join(dir, post), "utf8");
   assert.match(posted, /<aside class="blog-back"/);

@@ -29,11 +29,11 @@ const styles = {
   'three-objects-from-a-year/index.html': '.eyebrow,.edition,nav button:not([aria-selected=true]),.focustoggle,.instructions{color:#60594e}',
   'the-week-that-stopped/index.html': 'td a{display:inline-block;min-height:24px}',
   'atlas-where-i-spent-2025/index.html': '#insp:not(.on){visibility:hidden} .pin{min-width:24px;min-height:24px}',
-  'tuesday-before-light/index.html': '.margin .src{opacity:1}',
+  'tuesday-before-light/index.html': '.margin .src,.ch-head .span,.ch-head .linger{opacity:1}',
   'idea-trails/index.html': ':root{--ink3:#60574f}',
   'sleep-and-energy/claude.html': ':root{--ink3:#b3ac9c}',
   'dear-data-postcards/chatgpt.html': '.eyebrow,.small,#foot{color:#615749}',
-  'portrait-of-the-year/claude.html': 'details.receipt>summary .rs-hint{color:#63594b}',
+  'portrait-of-the-year/claude.html': '.wall a.matching{background:#ffdf84;color:#35271a} details.receipt>summary .rs-hint{color:#63594b}',
   'brief-me-for-tomorrow/claude.html': '.leaf,.who-head .mono{color:#805915}',
 };
 
@@ -55,7 +55,8 @@ function repair(name, html, label) {
     case 'sleep-and-energy/chatgpt.html':
       return html.replace('<svg role="img"', '<svg role="group" aria-label="' + label('sleepchart') + '"');
     case 'sleep-and-energy/claude.html':
-      return html.replace('<aside class="drawer" id="care"', '<div class="drawer" id="care"')
+      return html.replace('<header class="hero wrap">', '<div class="hero wrap">').replace('</header>', '</div>')
+        .replace('<aside class="drawer" id="care"', '<div class="drawer" id="care"')
         .replace(/(id="care"[^]*?)<\/aside>/, '$1</div>').replace('id="tip" role="tooltip"', 'id="tip" aria-hidden="true"');
     case 'year-as-an-object/chatgpt-legend.html':
       return html.replace('role="img"', 'role="group"').replaceAll('<th></th>', '<td></td>');
@@ -66,12 +67,28 @@ function repair(name, html, label) {
       return html.replace('--pencil:#66707C', '--pencil:#545e68');
     case 'atlas-where-i-spent-2025/index.html':
       // Preserve the diameter of the visible pin and its center on the map.
-      return html.replace('const s=pinSize(p);', 'const diameter=pinSize(p);const s=Math.max(24,diameter);')
+      return html.replace(/b\.style\.transform=`translate\(\$\{sx-24\}[^;]+;placed\.push\(\[sx-26,[^;]+?\]\)/, `
+        // Keep photo controls clear of the map's pins and previously laid out photos.
+        const offsets = [[0,-46],[-44,-42],[44,-42],[-50,0],[50,0],[0,46],[-44,42],[44,42]];
+        const [dx,dy] = offsets.find(([x,y]) => {
+          const box = [sx+x-25,sy+y-25,sx+x+25,sy+y+25];
+          return box[0]>=0 && box[2]<=W && !placed.some(other => ov(box,other));
+        }) || offsets[0];
+        b.style.transform='translate('+(sx+dx-24)+'px,'+(sy+dy-24)+'px)';
+        placed.push([sx+dx-26,sy+dy-26,sx+dx+26,sy+dy+26])`)
+        .replace('const s=pinSize(p);', 'const diameter=pinSize(p);const s=Math.max(24,diameter);')
         .replace("b.setAttribute('aria-label',p.kind", "b.firstElementChild.style.width=b.firstElementChild.style.height=diameter+'px';b.setAttribute('aria-label',p.kind");
+    case 'brief-me-for-tomorrow/chatgpt.html':
+      return html.replace('id="day"><h2>', 'id="day"><h2 id="day-heading">')
+        .replace('id="people"><h2>', 'id="people"><h2 id="people-heading">')
+        .replace('<nav><a href="#day"', '<nav aria-labelledby="day-heading"><a href="#day"')
+        .replace('<nav><a href="#richard_burbage"', '<nav aria-labelledby="people-heading"><a href="#richard_burbage"');
     case 'portrait-of-the-year/claude.html':
       // A figure cannot take role=button. Keep the keyboard handlers and
       // caption grid on neutral containers, including the print selectors.
-      return html.replaceAll('class="scroll"', 'class="scroll" tabindex="0"')
+      return html.replace(/(<div class="meta" id="lb-when"><\/div>)[^]*?(<button class="close")/, '$1$2')
+        .replace('</body>', () => '<script>' + readFileSync(new URL('./portrait-viewer.js', import.meta.url), 'utf8') + '</script></body>')
+        .replaceAll('class="scroll"', 'class="scroll" tabindex="0"')
         .replaceAll('figure.plate', 'div.plate')
         .replaceAll('<figure class="plate', '<div class="plate').replaceAll('</figure>', '</div>')
         .replaceAll('<figcaption>', '<div class="caption">').replaceAll('</figcaption>', '</div>')
