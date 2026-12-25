@@ -4629,7 +4629,7 @@ site.worker.macbothjournal = जर्नल ऐप { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, और
-site.chrome.english.notice = निजता नीति, और सेवा पोर्टल में शर्तें व अनुबंध के चरण अंग्रेज़ी में हैं। अगर आपका कोई सवाल हो, तो support.solstone.app पर पूछें।
+site.chrome.english.notice = निजता नीति, और सेवा पोर्टल में अनुबंध के चरण अंग्रेज़ी में हैं। अगर आपका कोई सवाल हो, तो support.solstone.app पर पूछें।
 
 site.chrome.language = भाषा
 

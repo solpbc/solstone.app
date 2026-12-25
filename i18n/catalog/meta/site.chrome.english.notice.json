@@ -1,6 +1,6 @@
 {
   "description": "One-line notice shown only in non-English locales in the solstone.app marketing site footer.",
-  "context": "Marketing site footer before </footer>, rendered only when locale is not en-US. Covers the English privacy policy and services portal terms/contract steps without billing words. Do not summarize any term; keep support.solstone.app verbatim.",
+  "context": "Marketing site footer before </footer>, rendered only when locale is not en-US. Covers the English privacy policy and services portal contract steps without billing words. Do not summarize any term; keep support.solstone.app verbatim.",
   "surfaces": [
     "website"
   ],
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 220,
-  "source_revision": "633ece09e95320f311ff6b6c75adfef146134c7eedb321a1470f755a33811fc9",
+  "source_revision": "c24e0c82512f1026ab8a2fe7745b25f1d37d22c7aed3b3a14b98473f6531c853",
   "risk": "consent",
   "auto_merge": false
 }

@@ -558,7 +558,7 @@ site.chrome.download = baixar
 
 site.chrome.earlydaysonamaconwindows = { $slot-1 }ainda é o começo.{ $slot-2 } num mac, no { $slot-3 } e no celular, o { $slot-4 } se instala como qualquer app. no { $slot-5 }, a configuração pede um passo no terminal. conte com algumas arestas por aparar e { $slot-6 }avise a gente{ $slot-7 } quando encontrar uma.
 
-site.chrome.english.notice = a política de privacidade, e os termos e as etapas do contrato no portal de serviços, estão em inglês. se você tiver perguntas, pergunte em support.solstone.app.
+site.chrome.english.notice = a política de privacidade e as etapas do contrato no portal de serviços estão em inglês. se você tiver perguntas, pergunte em support.solstone.app.
 
 site.chrome.footer = rodapé
 
