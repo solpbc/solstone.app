@@ -1,6 +1,6 @@
 {
   "description": "Description for gallery item #32.",
-  "context": "gallery.html",
+  "context": "gallery.html. The \"lens\" is a button in the 3D walk that colors the scene by where each thing comes from: William's journal, public history or imagination. It is not a camera lens or an object in the scene.",
   "surfaces": [
     "website"
   ],
