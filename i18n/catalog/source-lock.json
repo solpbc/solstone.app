@@ -254479,6 +254479,48 @@
       "locales": []
     },
     {
+      "id": "site.pagegallery.item32act1",
+      "source": "962ff5d766b38132a1fbe76507e912f6066e7d1c6a45aaec62aa0522eb8bb045",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.pagegallery.item32alt",
+      "source": "eae94ea1136d743102a77d2f1d2cda7e851794fb52d53d6182c0bedf21fa5c87",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.pagegallery.item32builder",
+      "source": "7c15d8694fddaa74643ca14e9e0a2b2e1b4ceb831d78b088e0f610a59b51cce2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.pagegallery.item32format",
+      "source": "7bba35f47683c89023868875e3b8ae2a7a345d51e9979b36477c40694ad14409",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.pagegallery.item32hook",
+      "source": "bc309f5b66ab7e4e07c6914b02ce7b55c94ae509b564772fea42046a4ca9c25f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "site.pagegallery.item32title",
+      "source": "e771bb91abaaf53bb66d3b1c0ae41772bc7b53ba7f9229c35ee84f5cfebdac4d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "site.pagegallery.lede",
       "source": "d615e66c892ebe9431b11eff71590b6dc107b70874b6e5fb86b20ce9ac1328a2",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
