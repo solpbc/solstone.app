@@ -88,6 +88,7 @@ function repair(name, html, label) {
       // caption grid on neutral containers, including the print selectors.
       return html.replace(/(<div class="meta" id="lb-when"><\/div>)[^]*?(<button class="close")/, '$1$2')
         .replace('</body>', () => '<script>' + readFileSync(new URL('./portrait-viewer.js', import.meta.url), 'utf8') + '</script></body>')
+        .replace('aria-label="11 September. undefined: 11 September:', 'aria-label="11 September:')
         .replaceAll('class="scroll"', 'class="scroll" tabindex="0"')
         .replaceAll('figure.plate', 'div.plate')
         .replaceAll('<figure class="plate', '<div class="plate').replaceAll('</figure>', '</div>')

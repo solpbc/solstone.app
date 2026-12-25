@@ -825,7 +825,7 @@ test("buildDist wipes stale files, builds /en/ and translated trees incl. daygro
   const portrait = readFileSync(join(dir, items, "portrait-of-the-year/claude.html"), "utf8");
   assert.ok(portrait.includes("dialog.showModal()"));
   assert.equal(portrait.match(/<div class="plate[ "]/g).length, 26);
-  assert.doesNotMatch(portrait, /Looking it up…/);
+  assert.doesNotMatch(portrait, /Looking it up…|undefined: 11 September/);
   const post = "blog/v2-is-out/index.html";
   const posted = readFileSync(join(dir, post), "utf8");
   assert.match(posted, /<aside class="blog-back"/);
