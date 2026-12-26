@@ -3150,7 +3150,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = หากต้�
 
 site.pagedownloadjournalwindows.afteritinstalls = หลังติดตั้ง
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = หลังติดตั้ง ใช้ { $slot-1 } ในหน้าต่างเทอร์มินัลใหม่เพื่อตั้งค่าแบบเดียวกัน
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = หลังติดตั้ง เปิดหน้าต่างเทอร์มินัลใหม่แล้วรัน { $slot-1 } คำสั่งนี้จะเริ่ม journal ของคุณ จากนั้นตั้งค่าให้เสร็จในเบราว์เซอร์
 
 site.pagedownloadjournalwindows.beforeyoudownload = ก่อนดาวน์โหลด
 

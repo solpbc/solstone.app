@@ -2505,3 +2505,21 @@ account.signin.nocodenetworklimit = wir haben dir keinen Code gesendet, weil in 
 account.signin.nocodenotsent = wir konnten deinen Code gerade nicht per E-Mail senden. versuch es in ein paar Minuten noch einmal. falls es weiter passiert, schreib an support@solstone.app, wir helfen dir.
 
 account.signin.waitingforcheck = einen Moment. wir senden dir deinen Code per E-Mail, sobald die Prüfung abgeschlossen ist. falls du ein Kästchen ankreuzen sollst, kreuze es an.
+
+account.guidance.backup = ein Abo für verschlüsselte Sicherung deckt alle Journale ab, die du mit dieser Anmeldung verbindest. endet die Leistung, endet sie für alle.
+
+account.guidance.cancel = für diese Anmeldung gibt es kein bezahltes Abo zum Kündigen. wenn du mit einer anderen E-Mail bezahlt hast, melde dich mit dieser Adresse an oder frag uns um Hilfe.
+
+account.guidance.connected = prüfe in deinem Journal, wann die letzte Sicherung abgeschlossen wurde. diese Liste zeigt, welche Journale du verbunden hast.
+
+account.guidance.loss = jedes Journal verliert die vertrauliche Verarbeitung, sobald du es freigibst.
+
+account.guidance.pending = wenn du gerade bezahlt hast und dein Abo noch nicht erscheint, prüfe es in ein paar Minuten erneut. fehlt es dann noch, frag uns um Hilfe, bevor du noch einmal bezahlst.
+
+account.guidance.permission = geteilte Erinnerungen haben eine eigene Berechtigung. dein Agent kann sie nur lesen, wenn du geteilte Erinnerungen einschaltest, selbst wenn du dein ganzes Journal gewählt hast.
+
+account.guidance.release = diese { $count } Journale sind noch mit deinem Abo verbunden. um zu einem neuen Journal zu wechseln, gib sie alle zuerst frei.
+
+account.guidance.scout = zugelassene scouts können verschlüsselte Sicherung, solstone.me und vertrauliche Verarbeitung kostenlos nutzen. wenn du bereits für einen Dienst bezahlst, kündigt die Zulassung dieses Abo nicht. prüfe unter Abrechnung, was verlängert wird.
+
+account.guidance.sme = ein solstone.me-Abo deckt alle Journale ab, die du mit dieser Anmeldung verbindest.

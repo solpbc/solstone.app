@@ -3150,7 +3150,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = um diesen Downlo
 
 site.pagedownloadjournalwindows.afteritinstalls = nach der Installation
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = nach der Installation macht { $slot-1 } in einem neuen Terminalfenster dieselbe Ersteinrichtung.
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = öffne nach der Installation ein neues Terminalfenster und führe { $slot-1 } aus. das startet dein Journal. schließe die Ersteinrichtung in deinem Browser ab.
 
 site.pagedownloadjournalwindows.beforeyoudownload = bevor du herunterlädst
 

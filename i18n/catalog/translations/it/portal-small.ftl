@@ -2511,3 +2511,21 @@ account.signin.nocodenetworklimit = non ti abbiamo inviato un codice via email p
 account.signin.nocodenotsent = in questo momento non siamo riusciti a inviarti il codice via email. riprova tra qualche minuto. se continua a succedere, scrivi a support@solstone.app e ti aiuteremo.
 
 account.signin.waitingforcheck = un momento. ti invieremo il codice via email appena il controllo finisce. se ti chiede di spuntare una casella, spuntala.
+
+account.guidance.backup = un solo abbonamento al backup cifrato copre tutti i diari che connetti con questo accesso. quando la copertura termina, termina per tutti.
+
+account.guidance.cancel = su questo accesso non c'è alcun abbonamento a pagamento da disdire. se hai pagato con un'altra email, accedi con quell'indirizzo o chiedici aiuto.
+
+account.guidance.connected = controlla il tuo diario per vedere quando è terminato l'ultimo backup. questo elenco mostra quali diari hai connesso.
+
+account.guidance.loss = ogni diario perde l'elaborazione confidenziale non appena lo rilasci.
+
+account.guidance.pending = se hai appena pagato e il tuo abbonamento non è ancora comparso, controlla di nuovo tra qualche minuto. se manca ancora, chiedici aiuto prima di pagare di nuovo.
+
+account.guidance.permission = i ricordi condivisi hanno un permesso separato. il tuo agente può leggerli solo se attivi i ricordi condivisi, anche se hai scelto tutto il tuo diario.
+
+account.guidance.release = questi { $count } diari sono ancora connessi al tuo abbonamento. per passare a un nuovo diario, rilasciali prima tutti.
+
+account.guidance.scout = gli scout approvati possono usare gratis backup cifrato, solstone.me ed elaborazione confidenziale. se paghi già per un servizio, l'approvazione non disdice quell'abbonamento. controlla la fatturazione per vedere che cosa si rinnova.
+
+account.guidance.sme = un solo abbonamento a solstone.me copre tutti i diari che connetti con questo accesso.

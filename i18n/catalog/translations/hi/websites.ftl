@@ -3355,7 +3355,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = यह डाउ
 
 site.pagedownloadjournalwindows.afteritinstalls = इंस्टॉल होने के बाद
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = इंस्टॉल होने के बाद नई टर्मिनल विंडो में { $slot-1 } वही सेटअप करता है।
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = इंस्टॉल होने के बाद, नई टर्मिनल विंडो खोलें और { $slot-1 } चलाएँ। इससे आपका जर्नल शुरू होता है। शुरुआती सेटअप अपने ब्राउज़र में पूरा करें।
 
 site.pagedownloadjournalwindows.beforeyoudownload = डाउनलोड करने से पहले
 

@@ -2928,7 +2928,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = para instalar es
 
 site.pagedownloadjournalwindows.afteritinstalls = después de instalarse
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = después de instalarse, { $slot-1 } en una ventana nueva de la terminal hace la misma configuración inicial.
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = después de la instalación, abre una ventana nueva de la terminal y ejecuta { $slot-1 }. el comando inicia tu diario. termina la configuración inicial en tu navegador.
 
 site.pagedownloadjournalwindows.beforeyoudownload = antes de descargar
 

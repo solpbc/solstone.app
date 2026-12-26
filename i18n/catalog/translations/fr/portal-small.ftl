@@ -2511,3 +2511,21 @@ account.signin.nocodenetworklimit = nous ne t’avons pas envoyé de code par e-
 account.signin.nocodenotsent = nous n’avons pas pu t’envoyer de code par e-mail pour l’instant. réessaie dans quelques minutes. si le problème persiste, écris à support@solstone.app et nous t’aiderons.
 
 account.signin.waitingforcheck = un instant. nous t’enverrons ton code par e-mail dès que la vérification sera terminée. si l’on te demande de cocher une case, coche-la.
+
+account.guidance.backup = un seul abonnement à la sauvegarde chiffrée couvre tous les journaux que tu connectes avec cette connexion. quand l’abonnement prend fin, il prend fin pour tous.
+
+account.guidance.cancel = il n’y a aucun abonnement payant à résilier sur cette connexion. si tu as payé avec une autre adresse e-mail, connecte-toi avec cette adresse ou demande-nous de l’aide.
+
+account.guidance.connected = vérifie dans ton journal quand sa dernière sauvegarde s’est terminée. cette liste montre les journaux que tu as connectés.
+
+account.guidance.loss = chaque journal perd le traitement confidentiel dès que tu le libères.
+
+account.guidance.pending = si tu viens de payer et que ton abonnement n’apparaît pas encore, vérifie de nouveau dans quelques minutes. s’il manque toujours, demande-nous de l’aide avant de payer de nouveau.
+
+account.guidance.permission = les souvenirs partagés disposent d’une autorisation distincte. ton agent ne peut les lire que si tu actives les souvenirs partagés, même si tu as choisi le journal entier.
+
+account.guidance.release = ces { $count } journaux sont encore connectés à ton abonnement. pour passer à un nouveau journal, libère-les tous d’abord.
+
+account.guidance.scout = les scouts approuvés peuvent utiliser la sauvegarde chiffrée, solstone.me et le traitement confidentiel gratuitement. si tu paies déjà un service, l’approbation ne résilie pas cet abonnement. vérifie la facturation pour voir ce qui se renouvelle.
+
+account.guidance.sme = un seul abonnement solstone.me couvre tous les journaux que tu connectes avec cette connexion.

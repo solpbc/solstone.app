@@ -2499,3 +2499,21 @@ account.signin.nocodenetworklimit = 没有向你发送验证码，因为过去 1
 account.signin.nocodenotsent = 刚才未能向你发送验证码。几分钟后再试。如果仍这样，发邮件至 support@solstone.app，我们来帮你处理。
 
 account.signin.waitingforcheck = 稍等片刻。检查完成后，我们会立即把验证码发给你。如果要求你勾选复选框，勾选它。
+
+account.guidance.backup = 一份加密备份订阅涵盖你用这项登录连接的全部 journal。订阅结束时，这些 journal 的加密备份都会一并停止。
+
+account.guidance.cancel = 这项登录下没有可取消的付费订阅。如果你是用其他电子邮件地址付款的，用那个地址登录，或联系我们寻求帮助。
+
+account.guidance.connected = 在你的 journal 中查看上次备份的完成时间。此列表显示你已连接的 journal。
+
+account.guidance.loss = 每个 journal 一旦解除绑定，就会立即失去 confidential processing。
+
+account.guidance.pending = 如果你刚完成付款但订阅尚未显示，过几分钟再检查。如果仍然没有显示，在再次付款之前先联系我们寻求帮助。
+
+account.guidance.permission = 共享记忆有单独的权限。即使你选择了整个 journal，也只有在开启共享记忆后，你的智能体才能读取共享记忆。
+
+account.guidance.release = 这 { $count } 个 journal 仍连接着你的订阅。要切换到新 journal，先将它们全部解除。
+
+account.guidance.scout = 获准的 scout 可以免费使用加密备份、solstone.me 和 confidential processing。如果你已在为某项服务付费，获准不会自动取消该订阅。查看账单即可了解哪些项目会续订。
+
+account.guidance.sme = 一份 solstone.me 订阅涵盖你用这项登录连接的全部 journal。

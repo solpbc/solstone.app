@@ -2511,3 +2511,21 @@ account.signin.nocodenetworklimit = no te enviamos un código por correo electr�
 account.signin.nocodenotsent = no pudimos enviarte el código por correo electrónico justo ahora. vuelve a intentarlo en unos minutos. si sigue pasando, escribe a support@solstone.app y te ayudaremos.
 
 account.signin.waitingforcheck = un momento. te enviaremos el código por correo electrónico en cuanto termine la verificación. si te pide marcar una casilla, márcala.
+
+account.guidance.backup = una suscripción de copia de seguridad cifrada cubre todos los diarios que conectas con este acceso. cuando termina la cobertura, termina para todos.
+
+account.guidance.cancel = no hay ninguna suscripción de pago para cancelar en este acceso. si pagaste con otro correo electrónico, inicia sesión con esa dirección o pídenos ayuda.
+
+account.guidance.connected = revisa tu diario para ver cuándo terminó su última copia de seguridad. esta lista muestra qué diarios conectaste.
+
+account.guidance.loss = cada diario pierde el procesamiento confidencial en cuanto lo liberas.
+
+account.guidance.pending = si acabas de pagar y tu suscripción todavía no aparece, revisa de nuevo en unos minutos. si sigue sin aparecer, pídenos ayuda antes de volver a pagar.
+
+account.guidance.permission = los recuerdos compartidos tienen un permiso aparte. tu agente puede leerlos solo si activas los recuerdos compartidos, incluso si elegiste todo el diario.
+
+account.guidance.release = estos { $count } diarios siguen conectados a tu suscripción. para cambiar a un diario nuevo, libéralos todos primero.
+
+account.guidance.scout = los scouts con aprobación pueden usar la copia de seguridad cifrada, solstone.me y el procesamiento confidencial gratis. si ya pagas por un servicio, la aprobación no cancela esa suscripción. revisa la facturación para ver qué se renueva.
+
+account.guidance.sme = una suscripción de solstone.me cubre todos los diarios que conectas con este acceso.

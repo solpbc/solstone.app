@@ -3355,7 +3355,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = ఈ డౌన్
 
 site.pagedownloadjournalwindows.afteritinstalls = ఇన్‌స్టాల్ అయిన తర్వాత
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = ఇన్‌స్టాల్ అయిన తర్వాత, కొత్త టర్మినల్ విండోలో { $slot-1 } అదే సెటప్ చేస్తుంది.
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = ఇన్‌స్టాల్ అయిన తర్వాత, కొత్త టర్మినల్ విండో తెరిచి { $slot-1 } రన్ చేయండి. అది మీ జర్నల్‌ను స్టార్ట్ చేస్తుంది. మీ బ్రౌజర్‌లో సెటప్ పూర్తి చేయండి.
 
 site.pagedownloadjournalwindows.beforeyoudownload = డౌన్‌లోడ్ చేయడానికి ముందు
 

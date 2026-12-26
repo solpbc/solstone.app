@@ -3355,7 +3355,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = ဤဒေါင�
 
 site.pagedownloadjournalwindows.afteritinstalls = ထည့်သွင်းပြီးနောက်
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = ထည့်သွင်းပြီးနောက် တာမီနယ် ဝင်းဒိုးအသစ်တွင် { $slot-1 } သည် တူညီသည့် စီစဉ်သတ်မှတ်မှုကို လုပ်ဆောင်သည်။
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = ထည့်သွင်းပြီးနောက် တာမီနယ် ဝင်းဒိုးအသစ်ကို ဖွင့်ပြီး { $slot-1 } ကို လုပ်ဆောင်ပါ။ ယင်းက သင့်ဂျာနယ်ကို စတင်ပေးမည်။ ဘရောက်ဇာတွင် စီစဉ်သတ်မှတ်မှုကို အပြီးသတ်ပါ။
 
 site.pagedownloadjournalwindows.beforeyoudownload = ဒေါင်းလုဒ် မလုပ်မီ
 

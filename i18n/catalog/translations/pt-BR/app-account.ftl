@@ -2663,3 +2663,21 @@ account.signin.nocodenetworklimit = não enviamos um código por e-mail porque h
 account.signin.nocodenotsent = não foi possível enviar seu código por e-mail agora. tente novamente em alguns minutos. se continuar acontecendo, envie um e-mail para support@solstone.app e vamos ajudar.
 
 account.signin.waitingforcheck = um momento. vamos enviar seu código por e-mail assim que a verificação terminar. se pedir para marcar uma caixa, marque-a.
+
+account.guidance.backup = uma assinatura do backup criptografado cobre todos os diários que você conecta com este acesso. quando a vigência termina, termina para todos eles.
+
+account.guidance.cancel = não há nenhuma assinatura paga para cancelar neste acesso. se você pagou com outro e-mail, entre com esse endereço ou peça nossa ajuda.
+
+account.guidance.connected = verifique no seu diário quando o último backup terminou. esta lista mostra quais diários você conectou.
+
+account.guidance.loss = cada diário perde o processamento confidencial assim que você o desvincula.
+
+account.guidance.pending = se você acabou de pagar e a sua assinatura ainda não apareceu, verifique de novo em alguns minutos. se ainda não aparecer, peça nossa ajuda antes de pagar de novo.
+
+account.guidance.permission = as lembranças compartilhadas têm uma permissão separada. seu agente só pode lê-las se você ativar as lembranças compartilhadas, mesmo se você escolheu o diário inteiro.
+
+account.guidance.release = estes { $count } diários ainda estão conectados à sua assinatura. para trocar para um novo diário, desvincule todos eles primeiro.
+
+account.guidance.scout = scouts aprovados podem usar o backup criptografado, o solstone.me e o processamento confidencial grátis. se você já paga por um serviço, a aprovação não cancela essa assinatura. verifique o faturamento para ver o que renova.
+
+account.guidance.sme = uma assinatura do solstone.me cobre todos os diários que você conecta com este acesso.

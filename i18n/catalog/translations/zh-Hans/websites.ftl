@@ -3355,7 +3355,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = 要手动安装�
 
 site.pagedownloadjournalwindows.afteritinstalls = 安装之后
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = 安装之后，在新的终端窗口里，{ $slot-1 } 会做同样的设置。
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = 安装之后，打开新的终端窗口并运行 { $slot-1 }。它会启动你的 journal。在浏览器中完成首次设置。
 
 site.pagedownloadjournalwindows.beforeyoudownload = 下载之前
 
