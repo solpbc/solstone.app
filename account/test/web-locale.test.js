@@ -10,6 +10,7 @@ import {
   htmlLang,
   htmlText,
   isPackagedLocale,
+  joinKorean,
   localeAutonym,
   localeSlug,
   pickerLocales,
@@ -216,6 +217,14 @@ describe('AC1: BCP 47 / Accept-Language negotiator parity', () => {
       explicitSlug: null,
     });
     expect(resolveAccountLocale(header, TEN_LOCALES)).toBe(expected);
+  });
+
+  it('keeps a value and its Korean ending in one word, and a right-to-left name in order', () => {
+    const marked = '\u2068Chrome\u2069에서 \u20685\u2069개월';
+    const hebrew = '\u2068מחשב\u2069에서';
+    expect(joinKorean(marked, 'ko')).toBe('Chrome에서 5개월');
+    expect(joinKorean(hebrew, 'ko')).toBe(hebrew);
+    expect(joinKorean(marked, 'de')).toBe(marked);
   });
 
   it('handles narrow packaged inventories and sibling precedence', () => {

@@ -229,11 +229,18 @@ export function appendExplicitLangOrigin(target, slug = explicitLocaleSlug(), or
   return parsed.toString();
 }
 
+// Korean joins its endings and units to the word before them ("5개월"), and Chrome
+// starts a new line at an isolation mark, which splits that word. Text with
+// right-to-left letters keeps the marks, to keep its order.
+export function joinKorean(text, locale) {
+  return locale !== 'ko' || /[\u0590-\u08ff\ufb1d-\ufdcf\ufdf0-\ufdff\ufe70-\ufefc]/.test(text) ? text : text.replace(/[\u2068\u2069]/g, '');
+}
+
 export function t(id, values = {}) {
   const locale = accountLocale();
-  return render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
+  return joinKorean(render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
     useIsolating: locale !== SOURCE_LOCALE,
-  });
+  }), locale);
 }
 
 export function tPlain(id, values = {}) {
@@ -245,9 +252,9 @@ export function tPlain(id, values = {}) {
 
 export function countText(id, { count }) {
   const locale = accountLocale();
-  return render(locale, id, [['count', cardinal(count)]], {
+  return joinKorean(render(locale, id, [['count', cardinal(count)]], {
     useIsolating: locale !== SOURCE_LOCALE,
-  });
+  }), locale);
 }
 
 // These call sites replaced literal HTML text. Preserve its existing entity
