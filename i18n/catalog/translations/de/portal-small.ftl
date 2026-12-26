@@ -2510,13 +2510,13 @@ account.signin.waitingforcheck = einen Moment. wir senden dir deinen Code per E-
 
 account.guidance.backup = ein Abo für verschlüsselte Sicherung deckt alle Journale ab, die du mit dieser Anmeldung verbindest. endet die Leistung, endet sie für alle.
 
-account.guidance.cancel = für diese Anmeldung gibt es kein bezahltes Abo zum Kündigen. wenn du mit einer anderen E-Mail bezahlt hast, melde dich mit dieser Adresse an oder frag uns um Hilfe.
+account.guidance.cancel = für diese Anmeldung gibt es kein bezahltes Abo zum Kündigen. wenn du mit einer anderen E-Mail bezahlt hast, melde dich mit dieser Adresse an oder bitte uns um Hilfe.
 
 account.guidance.connected = prüfe in deinem Journal, wann die letzte Sicherung abgeschlossen wurde. diese Liste zeigt, welche Journale du verbunden hast.
 
 account.guidance.loss = jedes Journal verliert die vertrauliche Verarbeitung, sobald du es freigibst.
 
-account.guidance.pending = wenn du gerade bezahlt hast und dein Abo noch nicht erscheint, prüfe es in ein paar Minuten erneut. fehlt es dann noch, frag uns um Hilfe, bevor du noch einmal bezahlst.
+account.guidance.pending = wenn du gerade bezahlt hast und dein Abo noch nicht erscheint, prüfe es in ein paar Minuten erneut. fehlt es dann noch, bitte uns um Hilfe, bevor du noch einmal bezahlst.
 
 account.guidance.permission = geteilte Erinnerungen haben eine eigene Berechtigung. dein Agent kann sie nur lesen, wenn du geteilte Erinnerungen einschaltest, selbst wenn du dein ganzes Journal gewählt hast.
 
