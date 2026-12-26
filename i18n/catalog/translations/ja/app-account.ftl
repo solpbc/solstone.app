@@ -110,7 +110,7 @@ account.backuperase.keepbackupcta = バックアップを残す
 
 account.backuperase.keycta = 復旧キーでバックアップを削除
 
-account.backuperase.keyfieldhint = 4文字ごとに区切られた半角英数字です。スペースや、大文字と小文字の違いは問いません。
+account.backuperase.keyfieldhint = 4文字ごとに区切られた英数字です。スペースや、大文字と小文字の違いは問いません。
 
 account.backuperase.keyfieldlabel = 64文字の復旧キー
 
