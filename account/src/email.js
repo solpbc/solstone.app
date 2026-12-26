@@ -1,4 +1,4 @@
-import { english, htmlText, t, tPlain } from '../../i18n/account.mjs';
+import { accountLocale, english, htmlLang, htmlText, t, tPlain } from '../../i18n/account.mjs';
 
 // OTP transactional email via Cloudflare Email Workers send_email binding.
 // FROM: support@solstone.app (display: "solstone services"), the one address an owner
@@ -15,6 +15,13 @@ const ALERT_FROM_ADDRESS = 'services@solstone.app';
 const FROM_NAME = english(() => t('account.services.solstoneservices'));
 const REPLY_TO = 'support@solstone.app';
 
+// The email names its language, so a screen reader reads it in the right voice. Korean also keeps
+// its words whole at line ends, inline because mail apps drop stylesheets.
+function mailOpen() {
+  const korean = accountLocale() === 'ko' ? ' word-break: keep-all; overflow-wrap: break-word;' : '';
+  return `<html lang="${htmlLang()}"><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;${korean}">`;
+}
+
 export async function sendOtpEmail({ env, address, code }) {
   const formatted = `${code.slice(0, 3)} ${code.slice(3)}`;
   const subject = tPlain('account.mail.yoursolpbcsignincode', { code: formatted });
@@ -26,7 +33,7 @@ ${t('account.mail.itexpiresin10minutes')}
 
 ${t('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}`;
   const html = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+${mailOpen()}
   <p>${htmlText('account.mail.yoursolpbcsignincodeis')}</p>
   <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>
@@ -57,7 +64,7 @@ ${t('account.mail.itexpiresin10minutes')}
 
 ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
     const html = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+${mailOpen()}
   <p>${htmlText('account.mail.yourequestedacopyofthedataheldwithyoursolstone')}</p>
   <p>${htmlText('account.mail.enterthiscodetocontinue')}</p>
   <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
@@ -86,7 +93,7 @@ ${t('account.mail.itexpiresin10minutes')}
 
 ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
     const html = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+${mailOpen()}
   <p>${htmlText('account.mail.yourequestedachangetoyourpasskeysoremailaddres')}</p>
   <p>${htmlText('account.mail.enterthiscodetocontinue')}</p>
   <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
@@ -125,7 +132,7 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
       ];
   const text = lines.join('\n\n');
   const html = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+${mailOpen()}
 ${lines.map((line) => (line === formatted
     ? `  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>`
     : `  <p>${line}</p>`)).join('\n')}
@@ -152,7 +159,7 @@ ${t('account.mail.itexpiresin10minutes')}
 
 ${t('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}`;
   const html = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+${mailOpen()}
   <p>${htmlText('account.mail.toverifythisemailaddressforyoursolpbcsigninent')}</p>
   <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>

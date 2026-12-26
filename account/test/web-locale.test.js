@@ -891,6 +891,10 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       expect(deSent[i].subject).not.toMatch(ISOLATE_RE);
       expect(deSent[i].subject).not.toBe(enSent[i].subject);
       expect(deSent[i].text).not.toBe(enSent[i].text);
+      // Each email names its language. The Korean line rule stays out of the others.
+      expect(enSent[i].html).toContain('<html lang="en"><body ');
+      expect(deSent[i].html).toContain('<html lang="de"><body ');
+      expect(deSent[i].html).not.toContain('keep-all');
     }
   });
 });
