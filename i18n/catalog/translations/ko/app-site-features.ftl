@@ -1164,7 +1164,7 @@ site.featurescustody.checksitsowncopyagain = 자신의 사본을 다시 확인
 
 site.featurescustody.eachfilegoestoyourjournalwith = 각 파일은 지문과 함께 내 저널로 가요.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = 기기에서 파일마다 { $slot-1 }으로 지문을 만들어요. 내 저널은 가능하면 저장하기 전에 모든 파일을 지문과 대조하고, 파일마다 세 가지 상태 중 하나로 알려 줘요. { $slot-2 }, { $slot-3 }(바로 이 파일이 이미 있음), { $slot-4 }예요. 앞의 두 상태일 때만 기기가 사본을 제거할 수 있고, 제거하기 전에 기기는 자신의 파일이 보낸 지문과 여전히 일치하는지 확인해요.
+site.featurescustody.eachfileisfingerprintedwithsha256 = 기기에서 파일마다 { $slot-1 }으로 지문을 만들어요. 내 저널은 모든 파일을 지문과 대조한 다음 가능하면 저장하고, 파일마다 세 가지 상태 중 하나로 알려 줘요. { $slot-2 }, { $slot-3 }(바로 이 파일이 이미 있음), { $slot-4 }이에요. 앞의 두 상태일 때만 기기가 사본을 제거할 수 있고, 제거하기 전에 기기는 자신의 파일이 보낸 지문과 여전히 일치하는지 확인해요.
 
 site.featurescustody.eachfiletheapptakesinwaits = 앱이 받은 각 파일은 내 저널이 확인해 줄 때까지 컴퓨터에서 기다려요.
 
@@ -1218,9 +1218,9 @@ site.featurescustody.oralreadyheld = 이미 있는 것만 제거
 
 site.featurescustody.removesonlywhatwaswritten = 저장되었거나
 
-site.featurescustody.safesecuresyncbetweenyourdevicesand = 내 기기와 내 저널 사이의 안전한 비공개 동기화 · { $slot-1 }
+site.featurescustody.safesecuresyncbetweenyourdevicesand = 내 기기와 내 저널 사이의 안전하고 보안이 적용된 동기화 · { $slot-1 }
 
-site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = 내 기기와 내 저널 사이의 안전한 비공개 동기화
+site.featurescustody.safesecuresyncbetweenyourdevicesandxff077e92 = 내 기기와 내 저널 사이의 안전하고 보안이 적용된 동기화
 
 site.featurescustody.seeeachtopicdevicebydevice = 주제별로 각 기기 보기 →
 
@@ -1282,7 +1282,7 @@ site.index.howyourjournalworks = 내 저널이 작동하는 방식
 
 site.index.howyourjournalworksin = 내 저널이 작동하는 방식, 세 부분으로
 
-site.index.itsearlysowhen = 아직 초기 단계예요. 거친 부분을 만나면 { $slot-1 }알려 주세요{ $slot-2 }.
+site.index.itsearlysowhen = 아직 초기 단계예요. 덜 다듬어진 부분을 만나면 { $slot-1 }알려 주세요{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
 
@@ -1382,13 +1382,13 @@ site.install.addthesignedrepositoryforyourdistribution = 내 배포판에 맞는
 
 site.install.alreadyhaveoneaddthesolstoneapp = 이미 저널이 있나요? 다른 컴퓨터나 휴대전화에 { $slot-1 } 앱을 추가하세요.
 
-site.install.alreadyhavesolstonefortmux = 이미 tmux용 { $slot-1 }이 있나요? mac이거나 가이드를 보고 직접 설정했다면 { $slot-2 } 앱을 추가하고 터미널을 켜세요. 옮기기 전에 먼저 물어봐요. 그 밖의 경우 { $slot-3 }에서는 { $slot-4 } 명령을 실행하세요. { $slot-5 } 앱으로 옮기기 전에 먼저 물어봐요. 그 컴퓨터에 { $slot-6 } 명령이 없나요? 대신 { $slot-7 } 명령을 실행하세요.
+site.install.alreadyhavesolstonefortmux = 이미 { $slot-1 } for tmux가 있나요? mac이거나 가이드를 보고 직접 설정했다면 { $slot-2 } 앱을 추가하고 터미널을 켜세요. 옮기기 전에 먼저 물어봐요. 그 밖의 경우 { $slot-3 }에서는 { $slot-4 } 명령을 실행하세요. { $slot-5 } 앱으로 옮기기 전에 먼저 물어봐요. 그 컴퓨터에 { $slot-6 } 명령이 없나요? 대신 { $slot-7 } 명령을 실행하세요.
 
 site.install.anapplesiliconmacm1ornewer = { $slot-1 } 15 이상을 쓰는 apple silicon mac(M1 이상)이 필요해요. intel mac은 지원되지 않아요.
 
 site.install.androidpermissions = 캘린더, 화면 공유 및 기타 권한
 
-site.install.chatgpt = 설정을 마친 뒤 내 저널에서 생각을 열고 로그인하면 내 ChatGPT 요금제를 쓸 수 있어요. 내 컴퓨터는 처리에 필요한 자료를 OpenAI로 직접 보내요. ChatGPT를 에이전트로 연결하는 것은 별개의 선택이에요.
+site.install.chatgpt = 설정을 마친 뒤 내 저널에서 생각 페이지를 열고 로그인하면 내 ChatGPT 요금제를 쓸 수 있어요. 내 컴퓨터는 처리에 필요한 자료를 OpenAI로 직접 보내요. ChatGPT를 에이전트로 연결하는 것은 별개의 선택이에요.
 
 site.install.checkitsourstheinstallerchecks = { $slot-1 }저희 것인지 확인하세요.{ $slot-2 } 설치 프로그램은 { $slot-3 }으로 릴리스 서명을 확인하고, 패키지와 압축 파일을 서명된 체크섬과 대조해요. 패키지 저장소는 저희 OpenPGP 키({ $slot-4 })로 서명되어 있고, 이 키의 아머드 키 파일에는 저희 릴리스 키로 만든 { $slot-5 } 서명이 있어요. 저널의 서명된 릴리스 기록은 { $slot-6 }trust.{ $slot-7 }{ $slot-8 }에 있어요.
 
@@ -1498,7 +1498,7 @@ site.mobile.solstoneonyourphoneortablet = 휴대전화나 태블릿에서 쓰는
 
 site.mobile.solstoneonyourphoneortabletiphone = 휴대전화나 태블릿에서 쓰는 { $slot-1 } · { $slot-2 }, { $slot-3 }, { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = 휴대전화나 태블릿의 { $slot-1 } 앱은 내가 소유한 mac, { $slot-2 }, { $slot-3 } 컴퓨터에 있는 내 저널과 페어링돼요. 아직 저널이 없다면 먼저 설정하세요. 내 기억이 사는 곳이 바로 거기예요. { $slot-4 }시작하기{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = 휴대전화나 태블릿의 { $slot-1 } 앱은 내가 소유한 mac, { $slot-2 }, { $slot-3 } 컴퓨터에 있는 내 저널과 페어링돼요. 아직 저널이 없다면 먼저 설정하세요. 내 기억이 보관되는 곳이 바로 거기예요. { $slot-4 }시작하기{ $slot-5 }
 
 site.n404.brand = 브랜드
 
@@ -1560,7 +1560,7 @@ site.pagedownload.windows = { $slot-1 }
 
 site.pagedownload.x8664orarm64 = x86_64 또는 arm64
 
-site.pagedownloadandroid.andonceitisinstalledoffthe = 그리고 설치한 뒤에는 휴대전화 자체에서 읽어요. 이 방법은 개발자 옵션에서 usb 디버깅을 켜야 하고 유닉스 셸이 필요해요:
+site.pagedownloadandroid.andonceitisinstalledoffthe = 그리고 설치한 뒤에는 휴대전화 자체에서 읽어요. 이 방법은 개발자 옵션에서 USB 디버깅을 켜야 하고 유닉스 셸이 필요해요:
 
 site.pagedownloadandroid.androidasks = { $slot-1 }가 물어보는 것
 
@@ -1582,7 +1582,7 @@ site.pagedownloadandroid.fetchthechecksumwepublishbesidethe = 저희가 파일 �
 
 site.pagedownloadandroid.ifyouhavetheandroidbuildtools = { $slot-1 } 빌드 도구가 있다면 설치하기 전에 파일에서 직접 읽어 보세요:
 
-site.pagedownloadandroid.ifyourphonehasgoogleplayservices = 휴대전화에 { $slot-1 } 서비스가 있으면 설치하는 동안 Play 프로텍트가 파일을 살펴보고, { $slot-2 }본 적 없는 버전이면 멈추고 물어봐요{ $slot-3 }. 저희가 내는 릴리스는 모두 Play 프로텍트가 본 적 없는 파일이므로, 새 버전을 설치할 때마다 이 화면이 나온다고 생각하세요:
+site.pagedownloadandroid.ifyourphonehasgoogleplayservices = 휴대전화에 { $slot-1 } 서비스가 있으면 설치하는 동안 Play 프로텍트가 파일을 살펴보고, { $slot-2 }본 적 없는 버전이면 멈추고 물어봐요{ $slot-3 }. 저희가 내는 릴리스는 모두 Play 프로텍트가 본 적 없는 파일이므로, 더 새로운 버전을 설치할 때마다 이 화면이 나온다고 생각하세요:
 
 site.pagedownloadandroid.nothingwhenyouopenittheapp = 앱을 열 때는 아무것도 묻지 않아요. 모든 소스가 꺼진 상태로 시작하고, 각 소스는 그 소스를 켜는 순간에 필요한 권한만 요청해요. 오디오 화면은 마이크에 대해서만 묻고, 카메라나 위치는 묻지 않아요.
 
@@ -1622,7 +1622,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = { $slot-1 }가 �
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = 아래에 따옴표로 옮긴 문구는 { $slot-1 } 자체의 것으로, { $slot-2 } 16을 실행하는 samsung galaxy에서 가져왔어요. 휴대전화 제조사마다 문구를 바꾸기 때문에 내 휴대전화에서는 조금 다를 수 있어요. 허용할 두 가지는 8.0 이후의 모든 { $slot-3 }에서 같아요.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 이 앱에는 이용 행태 분석이나 추적 코드가 없어요. 소스는 아래에 링크되어 있고, 빌드는 명시된 분석 및 비정상 종료 보고 종속성을 거부해요. 앱이 받은 것은 페어링한 저널로 가고, 그 저널은 내가 가진 컴퓨터에 있어요. 내 네트워크 밖에서 그 저널에 연결할 때는 비공개 네트워크를 거쳐요. 그것이 직접 운영하는 네트워크가 아니라 { $slot-1 }가 운영하는 릴레이라면, 릴레이는 읽을 수 없는 암호화된 바이트를 전달해요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 이 앱에는 이용 행태 분석이나 추적 코드가 없어요. 소스는 아래에 링크되어 있고, 빌드는 명시된 이용 행태 분석 및 비정상 종료 보고 종속성을 거부해요. 앱이 받은 것은 페어링한 저널로 가고, 그 저널은 내가 가진 컴퓨터에 있어요. 내 네트워크 밖에서 그 저널에 연결할 때는 비공개 네트워크를 거쳐요. 그것이 직접 운영하는 네트워크가 아니라 { $slot-1 }가 운영하는 릴레이라면, 릴레이는 읽을 수 없는 암호화된 바이트를 전달해요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요.
 
 site.pagedownloadandroid.thescreensourceisntonthat = 화면 소스는 그 목록에 없어요. 화면 소스를 켤 때 { $slot-1 }가 따로 물어봐요. 휴대전화를 다시 시작하면 다시 켤 때까지 꺼져 있어요.
 
@@ -1638,7 +1638,7 @@ site.pagedownloadandroid.tofinishapieceofworkrather = 화면이 꺼질 때 작�
 
 site.pagedownloadandroid.toreachthejournalyoupairedwith = 페어링한 저널에 연결하고, 네트워크가 끊긴 것인지 저널에 연결할 수 없는 것인지 구별하기 위한 권한이에요.
 
-site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = 마치면 usb 디버깅을 다시 끄세요. 두 명령은 같은 값을 다른 모양으로 출력하고, 둘 다 위의 지문이에요. { $slot-1 } 명령은 콜론 없이 소문자로, 휴대전화는 콜론을 넣어 대문자로 보여 줘요.
+site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = 마치면 USB 디버깅을 다시 끄세요. 두 명령은 같은 값을 다른 모양으로 출력하고, 둘 다 위의 지문이에요. { $slot-1 } 명령은 콜론 없이 소문자로, 휴대전화는 콜론을 넣어 대문자로 보여 줘요.
 
 site.pagedownloadandroid.twothingsuseitthecamerasource = 두 가지가 사용해요. 카메라 소스와, 내 저널의 페어링 코드를 읽는 스캐너예요. 둘 중 하나를 처음 쓸 때 물어봐요.
 
@@ -1718,7 +1718,7 @@ site.pagedownloadmac.downloadthestandalonejournalapp = 저널 앱만 따로 다�
 
 site.pagedownloadmac.downloadthestandalonesolstoneapp = { $slot-1 } 앱만 따로 다운로드
 
-site.pagedownloadmac.experiences = 경험해요
+site.pagedownloadmac.experiences = experiences
 
 site.pagedownloadmac.installbothappsthenopeneitherone = 두 앱을 모두 설치한 다음 어느 쪽이든 여세요. 설정이 내 저널의 폴더, 영구 표식, 생각 선택을 안내한 다음 무엇을 공유할지 물어봐요. 마이크와 화면은 직접 켤 때까지 꺼져 있어요. 마지막에 내 저널이 열려요.
 
@@ -1732,7 +1732,7 @@ site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = 한 번의 다운로드�
 
 site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = 한 번의 다운로드에 앱 두 개. Apple silicon mac용 { $slot-1 } 앱과 저널 앱이고, 서명되고 공증되었어요.
 
-site.pagedownloadmac.remembers = 기억해요
+site.pagedownloadmac.remembers = remembers
 
 site.pagedownloadmac.runsinyourmenubarwhatyou = 메뉴 막대에서 실행돼요. 앱에 공유한 것은 내 저널에 들어가요.
 
@@ -1808,7 +1808,7 @@ site.pageinstall.choosewhatyoushare = 무엇을 공유할지 고르기
 
 site.pageinstall.chooseyourplatform = 플랫폼 선택
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }코딩 에이전트 스킬:{ $slot2 } mac, { $slot3 }, { $slot4 }에서 설정은 { $slot6 }, { $slot7 }, { $slot8 }, 그리고 에이전트 폴더가 있으면 { $slot9 } 경로에 { $slot5 } 스킬을 설치해요. 저널이 시작될 때 스킬을 새로 고치고 새로 구성된 에이전트에도 추가하지만, 직접 제거하거나 지웠다면 다시 넣지 않아요. 이 스킬은 에이전트가 { $slot10 }로 연결하도록 안내하고, 연결은 에이전트 화면에서 직접 승인해요. { $slot11 }와 { $slot12 }에서(mac에서는 저널 앱의 관리자 터미널에서) { $slot13 } 명령을 실행하면 로컬 { $slot14 }가 준비되었는지 확인하고 로컬 설정 명령을 출력해요. { $slot15 } 명령은 설치된 스킬을 보여 줘요.
+site.pageinstall.codingagentskill.v2 = { $slot1 }코딩 에이전트 스킬:{ $slot2 } mac, { $slot3 }, { $slot4 }에서는 설정 과정에서 { $slot6 }, { $slot7 }, { $slot8 }, { $slot9 } 중 에이전트 폴더가 있는 곳마다 { $slot5 } 스킬을 설치해요. 저널이 시작될 때 스킬을 새로 고치고 새로 구성된 에이전트에도 추가하지만, 직접 제거하거나 지웠다면 다시 넣지 않아요. 이 스킬은 에이전트가 { $slot10 }로 연결하도록 안내하고, 연결은 에이전트 화면에서 직접 승인해요. { $slot11 }와 { $slot12 }에서(mac에서는 저널 앱의 관리자 터미널에서) { $slot13 } 명령을 실행하면 로컬 { $slot14 }가 준비되었는지 확인하고 로컬 설정 명령을 출력해요. { $slot15 } 명령은 설치된 스킬을 보여 줘요.
 
 site.pageinstall.confidentialprocessing = 기밀 컴퓨팅
 
@@ -1916,7 +1916,7 @@ site.pageinstall.onyourwindowscomputer = 내 { $slot-1 } 컴퓨터에서
 
 site.pageinstall.openeitherapp = 둘 중 아무 앱이나 열기
 
-site.pageinstall.openthedownloadanddragthesolstone = 다운로드한 파일을 열고 { $slot-1 } 앱과 저널 앱을 응용 프로그램 폴더로 드래그하세요.
+site.pageinstall.openthedownloadanddragthesolstone = 다운로드한 파일을 열고 { $slot-1 } 앱과 저널 앱을 응용 프로그램 폴더로 끌어다 놓으세요.
 
 site.pageinstall.openyourjournal = 내 저널 열기
 
@@ -1938,7 +1938,7 @@ site.pageinstall.thefullreferenceforconnectinganagent = 에이전트를 연결�
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = 설치 프로그램이 브라우저에서 설정을 열어요. 열 수 없으면 출력된 링크를 사용하세요. 데스크톱이 없는 컴퓨터에서는 다른 컴퓨터에서 설정을 여는 방법도 출력해요.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔할 때, 로컬 네트워크는 내 저널에 연결할 때, 알림은 직접 켤 때 물어봐요. 앱은 정확한 위치를 요청해요. 물어볼 때 대략적인 위치를 선택하거나 나중에 설정에서 바꿀 수 있어요. 화면은 직접 방송하는 동안에만 내 저널에 들어가요. 앱에서 방송을 시작하면 { $slot-1 }이 자체 화면 방송 창을 보여 주고, 멈출 때는 그 창이나 화면 맨 위의 빨간색 막대를 사용해요.
+site.pageinstall.themicrophoneandyourlocationeachwhen = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔할 때, 로컬 네트워크는 내 저널에 연결할 때, 알림은 직접 켤 때 물어봐요. 앱은 정확한 위치를 요청해요. 물어볼 때 대략적인 위치를 선택하거나 나중에 설정에서 바꿀 수 있어요. 화면은 직접 방송하는 동안에만 내 저널에 들어가요. 앱에서 방송을 시작하면 { $slot-1 }이 자체 화면 방송 시트를 보여 주고, 멈출 때는 그 시트나 화면 맨 위의 빨간색 막대를 사용해요.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔하거나 카메라를 소스로 켤 때, 알림은 처음 공유를 시작할 때 물어봐요.
 
@@ -2030,11 +2030,11 @@ site.pageintegrate.atoolthatneedsakindyou = 부여하지 않은 종류가 필요
 
 site.pageintegrate.authorization = 승인
 
-site.pageintegrate.authorizewithpkces256andtheresource = PKCE S256과, 보호된 리소스 메타데이터의 { $slot-2 } 값을 사용하는 { $slot-1 } 요청. 공개 클라이언트만 지원하고, 클라이언트 비밀은 쓰지 않아요.
+site.pageintegrate.authorizewithpkces256andtheresource = PKCE S256과, 보호된 리소스 메타데이터의 { $slot-2 } 값을 사용하는 { $slot-1 } 요청. 공개 클라이언트만 지원하고, 클라이언트 보안 비밀번호는 쓰지 않아요.
 
 site.pageintegrate.buildanintegration = 연동 만들기
 
-site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }볼 수 있는 것을 변경{ $slot-2 }하거나, { $slot-3 }일시 중지{ $slot-4 }하거나, 키 이름을 바꾸거나, { $slot-5 }연결 해제{ $slot-6 }하세요. 활동 기록(호출한 도구나 읽은 리소스와 사용한 인수, 시각, 어떻게 끝났는지, 돌려받은 항목)은 내 저널에 남아요. 항목은 링크로만 남고, 결코 복사되지 않아요.
+site.pageintegrate.changewhatitmayseerenamea = { $slot-1 }볼 수 있는 것을 변경{ $slot-2 }하거나, { $slot-3 }일시 중지{ $slot-4 }하거나, 키 이름을 바꾸거나, { $slot-5 }연결 끊기{ $slot-6 }를 선택하세요. 활동 기록(호출한 도구나 읽은 리소스와 사용한 인수, 시각, 어떻게 끝났는지, 돌려받은 항목)은 내 저널에 남아요. 항목은 링크로만 남고, 결코 복사되지 않아요.
 
 site.pageintegrate.changingyourmind = 마음이 바뀌면
 
@@ -2058,7 +2058,7 @@ site.pageintegrate.createakeythengrantitwhat = 키를 만든 다음 접근할 �
 
 site.pageintegrate.default = 기본값
 
-site.pageintegrate.discovery = 엔드포인트 찾기
+site.pageintegrate.discovery = 디스커버리
 
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
@@ -2208,7 +2208,7 @@ site.pageintegrate.tool = 도구
 
 site.pageintegrate.tools = 도구
 
-site.pageintegrate.transcripttimesusetherecordingdevices = 전사문의 시각은 녹음한 기기의 시계를 따라요. 기기가 알려 준 UTC 오프셋이 내 저널과 다르면 { $slot-1 } 필드가 그 오프셋과, 알 수 있으면 시간대 이름을 담아요. 필드가 없으면 오프셋이 같거나 녹음 파일에 쓸 수 있는 시간대 정보가 없었다는 뜻이에요. 소스 링크에도 같은 정보가 담겨요.
+site.pageintegrate.transcripttimesusetherecordingdevices = 전사문의 시각은 녹음 기기의 시계를 따라요. 기기가 알려 준 UTC 오프셋이 내 저널과 다르면 { $slot-1 } 필드가 그 오프셋과, 알 수 있으면 시간대 이름을 담아요. 필드가 없으면 오프셋이 같거나 녹음 파일에 쓸 수 있는 시간대 정보가 없었다는 뜻이에요. 소스 링크에도 같은 정보가 담겨요.
 
 site.pageintegrate.typemcpchoosejournal = { $slot-1 } 명령을 입력하고 journal을 선택하세요
 
@@ -2234,7 +2234,7 @@ site.pageintegrate.yourchoices = 고를 수 있는 것
 
 site.pageintegrate.yourjournalrunsanmcpserverthis = 내 저널은 MCP 서버를 실행해요. 이 페이지에서는 에이전트를 서버에 연결하거나 그 위에 무언가를 만드는 방법을 다뤄요. 서버가 제공하는 것, 소유자가 정하는 것, 코드가 있는 곳이에요.
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = 내 저널 전체와 함께 전사문 및 요약, 또는 다른 사람이 나와 공유한 것을 위한 공유된 기억
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = 전사문 및 요약을 포함한 내 저널 전체, 또는 다른 사람이 나와 공유한 내용을 보려면 공유된 기억
 
 site.releases.androidappreleases = { $slot-1 } 앱 릴리스
 
@@ -2356,7 +2356,7 @@ site.releases.releasenotesforthesolstonegarminwatchapp = { $slot-2 } 워치용 {
 
 site.releases.releasenotesforthesolstonelinuxapp = { $slot-1 } { $slot-2 } 앱의 릴리스 노트를 쉬운 말로 적었어요. 설치, { $slot-3 } 서비스, 데스크톱 통합, 동기화의 변경 사항을 다뤄요.
 
-site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } 앱의 릴리스 노트를 쉬운 말로 적었어요. 설치 프로그램, 트레이, 설정, 자동 업데이트의 변경 사항을 다뤄요.
+site.releases.releasenotesforthesolstonewindowsapp = { $slot-1 } { $slot-2 } 앱의 릴리스 노트를 쉬운 말로 적었어요. 설치 프로그램, 알림 영역, 설정, 자동 업데이트의 변경 사항을 다뤄요.
 
 site.releases.restore = 저널 2.0.120 이상에서는 마지막으로 보던 페이지를 앱이 다시 열 수 있어요.
 
@@ -2394,7 +2394,7 @@ site.releases.thesearethelinuxappsown = { $slot-1 } 앱 자체의 변경 사항�
 
 site.releases.thesearethemacappsown = mac 앱 자체의 변경 사항이에요. 설치 프로그램, 메뉴 막대, 설정, 자동 업데이트를 다뤄요. { $slot-1 } 앱은 내 mac에서 실행돼요.
 
-site.releases.thesearethewindowsappsown = { $slot-1 } 앱 자체의 변경 사항이에요. 설치 프로그램, 트레이, 설정, 자동 업데이트를 다뤄요. { $slot-2 } 앱은 내 { $slot-3 } PC에서 실행돼요.
+site.releases.thesearethewindowsappsown = { $slot-1 } 앱 자체의 변경 사항이에요. 설치 프로그램, 알림 영역, 설정, 자동 업데이트를 다뤄요. { $slot-2 } 앱은 내 { $slot-3 } PC에서 실행돼요.
 
 site.releases.unavailable = 릴리스 노트를 일시적으로 볼 수 없어요. { $link }
 
@@ -2418,7 +2418,7 @@ site.releasetemplate.releasehistory = 릴리스 기록
 
 site.skill.fetchtheinstallguideandfollowit = 설치 가이드를 가져와 단계별로 따르세요:
 
-site.skill.instructions = 안내
+site.skill.instructions = 지침
 
 site.skill.quickreference = 빠른 참고 자료
 
