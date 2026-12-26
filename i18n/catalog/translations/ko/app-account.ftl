@@ -312,6 +312,8 @@ account.cancel.email = 이메일
 
 account.cancel.name = 이름
 
+account.checkout.onthispage = 이 페이지의 내용
+
 account.closurebackup.keptafterclose = 로그인 등록이 해지된 뒤에는 그 로그인 정보에 있던 이메일을 확인해 보관된 백업을 되찾을 수 있습니다.
 
 account.closurebackup.keptreclaim = 로그인 등록이 해지된 뒤에는 그 로그인 정보에 있던 이메일을 확인해 백업을 되찾을 수 있습니다. 그렇게 해도 로그인 등록이나 구독이 다시 열리지는 않습니다.

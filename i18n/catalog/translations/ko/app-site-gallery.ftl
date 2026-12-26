@@ -1406,9 +1406,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = 말한 내용{ 
 
 site.featuresevidence.whereanagentsnoteslive = 에이전트의 메모가 있는 곳
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = 누가 말했는지{ $slot-1 }{ $slot-2 }저장된 내 목소리 먼저{ $slot-3 }, 그다음 초대된 사람, 그다음 이름을 붙인 목소리, 남은 것에만 저널의 가장 그럴듯한 추정{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = 누가 말했는지{ $slot-1 }{ $slot-2 }저장된 내 목소리 먼저{ $slot-3 }, 그다음 이름을 붙인 다른 목소리, 캘린더 초대 같은 맥락에 확인할 이름이 있으면 그 사람들로 좁힘, 일치하는 목소리가 없으면 이름 없음{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }누가 말했는지.{ $slot-2 } 저장된 내 목소리를 먼저 확인하고, 그다음 초대된 사람 같은 맥락, 그다음 이름을 붙인 목소리를 확인해요. 저널의 가장 그럴듯한 추정은 남은 것에만 써요. 두 목소리가 너무 비슷하면 그 줄은 이름 없이 남아요. 누가 한 말인지 알려 주면 그 줄에만 적용되고, 절대 목소리에 대한 근거가 되지 않아요.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }누가 말했는지.{ $slot-2 } 저장된 내 목소리를 먼저 확인하고, 그다음 이름을 붙인 다른 목소리를 확인해요. 캘린더 초대 같은 맥락에 확인할 이름이 있으면 그 사람들의 저장된 목소리만 비교하고, 그때도 일치하려면 저장된 다른 어떤 목소리보다 그 사람들의 목소리와 더 비슷하게 들려야 해요. 목소리가 일치할 가능성만 있을 때는 내 저널이 이름을 제안하고, 확인하거나 변경할 수 있어요. 저장된 목소리 중 일치하는 것이 없거나 두 목소리가 너무 비슷하면 그 줄은 이름 없이 남아요. 누가 한 말인지 알려 주면 그 줄에만 적용되고, 절대 목소리에 대한 근거가 되지 않아요.
 
 site.featuresevidence.yourcorrectionyou = 내 수정{ $slot-1 }나{ $slot-2 }
 

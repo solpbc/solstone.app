@@ -944,7 +944,7 @@ site.features.sourcesondevicesyoulivewith = 늘 함께하는 기기의 소스
 
 site.features.sourcespeek = 앱에서 보기: { $slot-2 }용 { $slot-1 } 앱의 소스 조절 항목
 
-site.features.storebuilds = iphone과 ipad에서 브라질 포르투갈어는 TestFlight에 있어요. App Store 버전에는 아직 없어요.
+site.features.storebuilds = iphone과 ipad에서는 새로 추가된 언어가 TestFlight에 먼저 나와서, App Store 버전에는 아직 없을 수 있어요.
 
 site.features.streamingvideostepsaside = 스트리밍 동영상이 나오면 잠시 비켜나요{ $slot-1 }#{ $slot-2 }
 
@@ -1120,7 +1120,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 } 보관함의 메�
 
 site.features.yourownnetworkbydefaultprivatenetwork = 기본은 내 네트워크. 어디서나 연결하고 싶을 때는 비공개 네트워크.
 
-site.features.yourownvoicefirstthenwhowas = 내 목소리를 먼저, 다음으로 회의에 있던 사람을, 그다음으로 이름을 붙인 목소리를 찾고, 남은 것에만 저널의 가장 그럴듯한 추정을 써요. 목소리가 일치할 가능성만 있을 때는 저널이 이름을 제안하고, 확인하거나 변경할 수 있어요. 두 목소리가 너무 비슷해 구별할 수 없으면 그 줄에는 이름을 붙이지 않아요.
+site.features.yourownvoicefirstthenwhowas = 저장된 내 목소리를 먼저, 그다음으로 이름을 붙인 다른 목소리를 찾아요. 캘린더 초대 같은 맥락에 확인할 이름이 있으면 그 사람들로 범위를 좁혀요. 목소리가 일치할 가능성만 있을 때는 내 저널이 이름을 제안하고, 확인하거나 변경할 수 있어요. 저장된 목소리 중 일치하는 것이 없거나 두 목소리가 너무 비슷해 구별할 수 없으면 그 줄에는 이름을 붙이지 않아요.
 
 site.features.yoursleepstepsandworkoutsasthey = 들어온 그대로의 내 수면, 걸음, 운동{ $slot-1 }#{ $slot-2 }
 
@@ -1941,6 +1941,8 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = 설치 프로그램이 �
 site.pageinstall.themicrophoneandyourlocationeachwhen = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔할 때, 로컬 네트워크는 내 저널에 연결할 때, 알림은 직접 켤 때 물어봐요. 앱은 정확한 위치를 요청해요. 물어볼 때 대략적인 위치를 선택하거나 나중에 설정에서 바꿀 수 있어요. 화면은 직접 방송하는 동안에만 내 저널에 들어가요. 앱에서 방송을 시작하면 { $slot-1 }이 자체 화면 방송 시트를 보여 주고, 멈출 때는 그 시트나 화면 맨 위의 빨간색 막대를 사용해요.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔하거나 카메라를 소스로 켤 때, 알림은 처음 공유를 시작할 때 물어봐요.
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = 오디오에는 마이크 권한을, 화면과 mac에서 재생되는 소리에는 { $slot-1 }화면 및 시스템 오디오 녹음{ $slot-2 } 권한을 요청해요. { $slot-3 } 앱이 내 저널을 찾을 수 있도록, 로컬 네트워크의 기기를 찾는 권한도 요청해요.
 
 site.pageinstall.thentypemcpinclaudecodechoose = 그런 다음 { $slot-2 }에서 { $slot-1 } 명령을 입력하고, { $slot-3 }journal{ $slot-4 }을 선택한 다음 인증하세요.
 
