@@ -24,7 +24,7 @@ account.backuperase.beattimingbody = そのジャーナルの新しいバック�
 
 account.backuperase.beattimingtitle = 削除が完了するまでの流れ
 
-account.backuperase.billingstillonpaidnoneleft = 暗号化バックアップのサブスクリプションは引き続き有効です。ジャーナルをバックアップする予定がない場合は、暗号化バックアップのページの"cancel contracts here"からサブスクリプションを解約できます。
+account.backuperase.billingstillonpaidnoneleft = 暗号化バックアップのサブスクリプションは引き続き有効です。ジャーナルをバックアップする予定がない場合は、暗号化バックアップのページの「cancel contracts here」からサブスクリプションを解約できます。
 
 account.backuperase.billingstillonpaidothersleft = ほかの暗号化バックアップと、暗号化バックアップのサブスクリプションは有効なままです。
 
@@ -834,7 +834,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = メール
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = ジャーナルの内容はジャーナルにとどまり、このサービスのサインイン登録とともに保持されることはありません
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = 領収書と過去の請求は{ $slot-1 }が保管しており、このファイルには含まれません。{ $slot-2 }の請求ポータルで見たり、ダウンロードしたりできます。請求ポータルは、{ $slot-3 }の"請求と支払いを管理"ボタンで開きます。このファイルには、サインイン登録とともに保持している{ $slot-4 }の顧客参照番号が含まれます
+account.ownerexportretained.yourreceiptsandpastchargesareheld = 領収書と過去の請求は{ $slot-1 }が保管しており、このファイルには含まれません。{ $slot-2 }の請求ポータルで見たり、ダウンロードしたりできます。請求ポータルは、{ $slot-3 }の「請求と支払いを管理」ボタンで開きます。このファイルには、サインイン登録とともに保持している{ $slot-4 }の顧客参照番号が含まれます
 
 account.passkey.addpasskey = パスキーを追加
 
@@ -900,7 +900,7 @@ account.pay.allowandgotopayment = 許可して支払いに進む
 
 account.pay.alreadyhave = すでに{ $service }を利用中ですか？
 
-account.pay.alreadyhaveasignin = もう一度試すには、ジャーナルから始めて、入力するメールアドレスを確認してください。すでにサインイン登録がある場合は、"先にサインイン"を選んでください。
+account.pay.alreadyhaveasignin = もう一度試すには、ジャーナルから始めて、入力するメールアドレスを確認してください。すでにサインイン登録がある場合は、「先にサインイン」を選んでください。
 
 account.pay.alreadyhavesolstoneme = すでにsolstone.meを利用中ですか？
 
@@ -1388,7 +1388,7 @@ account.reclaim.step2 = ターミナルで、アクセスファイルのある�
 
 account.reclaim.step3 = 次に、そのコピーからジャーナルのフォルダを復元します。resticにパスワードを求められたら、バックアップの復旧キーを、半角の大文字で、スペースを入れずに入力します。
 
-account.reclaim.step4 = 次に、ジャーナルをインストールした状態で、復元したものを自分のジャーナルにします。そのフォルダの中で、ジャーナルは以前のコンピューターでのパスの下にあります。実行する前に、最後の/のあとに残りのパスを追加します。macでは、journalアプリのjournalメニューにある"管理者のターミナルを開く"でターミナルを開き、実行する前にアクセスファイルのあるフォルダへ移動して実行します。
+account.reclaim.step4 = 次に、ジャーナルをインストールした状態で、復元したものを自分のジャーナルにします。そのフォルダの中で、ジャーナルは以前のコンピューターでのパスの下にあります。実行する前に、最後の/のあとに残りのパスを追加します。macでは、journalアプリのjournalメニューにある「管理者のターミナルを開く」でターミナルを開き、実行する前にアクセスファイルのあるフォルダへ移動して実行します。
 
 account.reclaim.stepsheading = コンピューターへの保存
 
@@ -1768,9 +1768,9 @@ account.services.thinkoffyourdeviceonconfidentialhardware = デバイスの外�
 
 account.services.torequestaccess = のページを開いてください。
 
-account.services.transcribeaudioonserviceswitchlivesin = "サービス上で音声を文字起こし"のスイッチは、ジャーナルの思考画面の、コンフィデンシャル処理のオプションにあります。コンフィデンシャル処理を使っている間はオンで、いつでもオフにできます。すでに進行中の文字起こしが終わると、変更が反映されます。
+account.services.transcribeaudioonserviceswitchlivesin = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考画面の、コンフィデンシャル処理のオプションにあります。コンフィデンシャル処理を使っている間はオンで、いつでもオフにできます。すでに進行中の文字起こしが終わると、変更が反映されます。
 
-account.services.transcribeaudioonserviceswitchlivesin2 = "サービス上で音声を文字起こし"のスイッチは、ジャーナルの思考画面にあります。
+account.services.transcribeaudioonserviceswitchlivesin2 = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考画面にあります。
 
 account.services.turnitonfromyourjournal = ジャーナルからオンにする
 
@@ -2050,7 +2050,7 @@ account.support.open = 受付中
 
 account.support.openrequest = 依頼を作成
 
-account.support.optionalopenaboutchoosecopyandpaste = 任意です。"このアプリについて"を開き、"コピー"を選んで、ここに貼り付けてください。
+account.support.optionalopenaboutchoosecopyandpaste = 任意です。「このアプリについて」を開き、「コピー」を選んで、ここに貼り付けてください。
 
 account.support.optionalscreenshotslogs = スクリーンショットやログ（任意）
 
@@ -2064,7 +2064,7 @@ account.support.reply = 返信
 
 account.support.replycouldnotbeconfirmedfileswere = 返信を確認できませんでした。ファイルは送信されていません。
 
-account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = 。返信するか、"まだサポートが必要"を選ぶと、この予定は取り消されます。
+account.support.replyingorchoosingistillneedhelpcancelsthis.v2 = 。返信するか、「まだサポートが必要」を選ぶと、この予定は取り消されます。
 
 account.support.request2 = 依頼 #
 
@@ -2166,7 +2166,7 @@ account.support.yoursupport = サポート
 
 account.support.yourversions = 使っているバージョン
 
-account.supportabout.yourversionsmustbetextpasteblock = バージョンはテキストで入力してください。"このアプリについて"の内容を貼り付けてください。
+account.supportabout.yourversionsmustbetextpasteblock = バージョンはテキストで入力してください。「このアプリについて」の内容を貼り付けてください。
 
 account.supportdraft.fieldapp = アプリ
 
@@ -2390,7 +2390,7 @@ account.transparency.millisecondssinceunixepoch = UNIXエポックからのミ�
 
 account.transparency.minimumconfirmedrelaysupportenvelopeexpiry = 確認済みのリレーとサポートのエンベロープのうち、最も早い有効期限
 
-account.transparency.nameyougavethispasskeyorits = このパスキーに付けた名前。名前がない場合は認証器のモデル名、それもなければ"パスキー"
+account.transparency.nameyougavethispasskeyorits = このパスキーに付けた名前。名前がない場合は認証器のモデル名、それもなければ「パスキー」
 
 account.transparency.networkaddresshash = ネットワークアドレスのハッシュ
 

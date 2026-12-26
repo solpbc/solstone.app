@@ -450,7 +450,7 @@ site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }1つの物にロゴは1
 
 site.brandsystem.onscreenthehairlineisinkat = 画面の上では、細い線は、クリーム色の上に30%のインク色、インク色の上に28%のクリーム色、またはそのままのgoldで描き、1 pxより細くすることは決してありません。印刷では1つのべた色にし、その方式で許される太さより細くすることは決してありません。
 
-site.brandsystem.ontheoutsideofanobjectthe = 物の外側では、パターンの面は輪郭線だけです。これを"輪郭"と呼びます。内側の裏地、見返し、色を付けた小口では、どの濃さでも色を付けられます。細いひし形はgold、太いひし形はorangeです。
+site.brandsystem.ontheoutsideofanobjectthe = 物の外側では、パターンの面は輪郭線だけです。これを「輪郭」と呼びます。内側の裏地、見返し、色を付けた小口では、どの濃さでも色を付けられます。細いひし形はgold、太いひし形はorangeです。
 
 site.brandsystem.outsideconstructiondose = 外側: 輪郭
 
@@ -570,7 +570,7 @@ site.features.acalleachlinewithwhosaid = 通話。各行に、話した人が付
 
 site.features.acallwitheachlineattributed = 通話。各行に話者が付いています
 
-site.features.aconnectedagentcansuggestacorrection = 間違いがあるとき、接続中のエージェントは{ $slot-1 }修正{ $slot-2 }を提案できます。誰がその行を話したか、実際に何が起きたか、または2人が同じ人物であることについてです。それぞれの提案は、エージェントの名前とともに"提案"で待ち、承認するまで何も変わりません。
+site.features.aconnectedagentcansuggestacorrection = 間違いがあるとき、接続中のエージェントは{ $slot-1 }修正{ $slot-2 }を提案できます。誰がその行を話したか、実際に何が起きたか、または2人が同じ人物であることについてです。それぞれの提案は、エージェントの名前とともに「提案」で待ち、承認するまで何も変わりません。
 
 site.features.adayontheroadplaceby = 旅をした1日を、場所ごとに。
 
@@ -582,7 +582,7 @@ site.features.afolderofdateddirectoriesmostlyplain = 日付ごとのディレク
 
 site.features.afolderofdateddirectoriesmostlyplainx0ef519c1 = 日付ごとのディレクトリに分かれたフォルダで、ほとんどがプレーンテキストです。自分で選んだコンピューターにあり、普通のツールで読めます。検索は、このフォルダから作られます。
 
-site.features.afteracorrectionthesummaryrewrittenand = 修正したあと: 要約が書き直され、"自分で修正"の印が付いています。
+site.features.afteracorrectionthesummaryrewrittenand = 修正したあと: 要約が書き直され、「自分で修正」の印が付いています。
 
 site.features.afteryourandroidphonerestartsthesolstone = { $slot-1 }スマートフォンが再起動したあと、{ $slot-2 }アプリは、通知がタップされるのを待ちます。スマートフォンのバックアップにも、新しいスマートフォンへの移行にも、まだジャーナルに届いていないものは含まれません。
 
@@ -654,7 +654,7 @@ site.features.appsoutpeek = アプリで見てみる: { $slot-2 }用の{ $slot-1
 
 site.features.arecordingstaysonyourwristuntil = apple watch、androidスマートウォッチ、またはGarminのスマートウォッチでセッションを始めると、話されたことがスマートフォンを通じてジャーナルに入ります。どのスマートウォッチ用アプリも、行うことをできるだけ少なくした、軽量な作りです。録音は、{ $slot-1 }スマートフォンが受け取りを確認する{ $slot-2 }まで、手首のスマートウォッチに残ります。
 
-site.features.asearchforromeo272matchesacross = デモジャーナルで"Romeo"を検索すると、いくつもの日から見つかります。
+site.features.asearchforromeo272matchesacross = デモジャーナルで「Romeo」を検索すると、いくつもの日から見つかります。
 
 site.features.atranscriptlinewithapossiblename = 文字起こしの1行。言葉の横に名前の候補が付いています
 
@@ -674,7 +674,7 @@ site.features.bydefaultaheadsetmicrophoneisused = デフォルトでは、ヘッ
 
 site.features.calendarsstartoff = カレンダーは最初はオフです{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のコレクション、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、"ダウンロード"または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のコレクション、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、「ダウンロード」または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
 
 site.features.checkingandleaving = 確認と、やめるとき
 
@@ -834,7 +834,7 @@ site.features.photosbody = mac、iphone、またはipadの写真ライブラリ�
 
 site.features.photoshead = 写真ライブラリを、全部はコピーせずに
 
-site.features.placesarenamedfromdatathatcomes = 場所の名前は、ジャーナルに付属するデータから付けます。どのくらい確かかは、"付近"、"内"、"場所:"という表記で分かります。
+site.features.placesarenamedfromdatathatcomes = 場所の名前は、ジャーナルに付属するデータから付けます。どのくらい確かかは、「付近」、「内」、「場所:」という表記で分かります。
 
 site.features.pointtheappatavaultand = アプリで保管庫（Vault）を指定すると、ノートがジャーナルに入ります。アプリは保管庫（Vault）の内容を受け取り、保管庫（Vault）を決して変更しません。
 
@@ -864,7 +864,7 @@ site.features.samecomputeronepress = 同じコンピューターなら、1回押
 
 site.features.saywhospokewhatactuallyhappenedor = 誰が話したか、実際に何が起きたか、または流れていた動画だったことを伝えてください。1日のまとめ、人、{ $slot-1 }週の内容{ $slot-2 }もそれに従い、修正はあとから取り消せます。
 
-site.features.searchresultsforromeointhedemo = デモジャーナルでの"Romeo"の検索結果
+site.features.searchresultsforromeointhedemo = デモジャーナルでの「Romeo」の検索結果
 
 site.features.seeeachlayer = 層ごとに見る →
 
@@ -892,7 +892,7 @@ site.features.seeitinajournaloneday = ジャーナルで見てみる: ある1日
 
 site.features.seeitinajournalquotessaid = ジャーナルで見てみる: ある1週間に自分が話した言葉の引用
 
-site.features.seeitinajournalsearchresults = ジャーナルで見てみる: デモジャーナルでの"Romeo"の検索結果
+site.features.seeitinajournalsearchresults = ジャーナルで見てみる: デモジャーナルでの「Romeo」の検索結果
 
 site.features.seeitinajournalthejournal.v2 = ジャーナルで見てみる: ジャーナルのインポートページ
 
@@ -908,7 +908,7 @@ site.features.seeitinajournalthejournalxd037b82f.v2 = ジャーナルで見て�
 
 site.features.seeitinajournalthejournalxed61775e.v2 = ジャーナルで見てみる: ジャーナルの思考ページ。ローカルが使用中
 
-site.features.seeitinajournaltheleave = ジャーナルで見てみる: "ほかの人の声を含めない"の設定
+site.features.seeitinajournaltheleave = ジャーナルで見てみる: 「ほかの人の声を含めない」の設定
 
 site.features.seeitinajournaltheways = ジャーナルで見てみる: エージェントがジャーナルに接続する方法の一覧
 
@@ -932,7 +932,7 @@ site.features.solpbcrunsityourjournalverifies = { $slot-1 }が運営します。
 
 site.features.somanycapabilitiessearchorfilterby = 数多くの機能があります。検索するか、デバイスで絞り込んでください
 
-site.features.sourcesalt = 接続済みの{ $slot-2 }用{ $slot-1 }アプリ。スイッチ付きのソースのタイルが分かれて並び、音声はオフ、画面、Obsidian、スクリーンショットはオン。横にインポートと"さらに追加"
+site.features.sourcesalt = 接続済みの{ $slot-2 }用{ $slot-1 }アプリ。スイッチ付きのソースのタイルが分かれて並び、音声はオフ、画面、Obsidian、スクリーンショットはオン。横にインポートと「さらに追加」
 
 site.features.sourcesbody = 画面、音声、ブラウザ、{ $slot-1 }、スクリーンショット、フォルダを、{ $slot-2 }アプリで1つずつオンにできます。どれも、いつでも一時停止できます。
 
@@ -954,9 +954,9 @@ site.features.takeoutphotosbody = mac、windows、またはlinuxのsolstoneア�
 
 site.features.takeoutphotoshead = Google Takeoutの写真を、元の場所のままスキャン
 
-site.features.thatsnotrightchangesthejournal = "これは違います"でジャーナルが変わります
+site.features.thatsnotrightchangesthejournal = 「これは違います」でジャーナルが変わります
 
-site.features.thatsnotrightchangesthejournalx4afc1fa5 = "これは違います"でジャーナルが変わります{ $slot-1 }#{ $slot-2 }
+site.features.thatsnotrightchangesthejournalx4afc1fa5 = 「これは違います」でジャーナルが変わります{ $slot-1 }#{ $slot-2 }
 
 site.features.theaudiowhatyourjournalrecognizedin = 音声、ジャーナルがその中で認識した内容、ジャーナルの要約、自分で加えた修正は、別々のものとして残ります。
 
@@ -992,9 +992,9 @@ site.features.thejournalsthinkingpagelocalactive.v2 = ジャーナルの思考�
 
 site.features.thejournalsthinkingpagewithlocal.v2 = ジャーナルの思考ページ。ローカルが使用中
 
-site.features.theleaveoutothervoicessetting = "ほかの人の声を含めない"の設定
+site.features.theleaveoutothervoicessetting = 「ほかの人の声を含めない」の設定
 
-site.features.theleaveoutothervoicessettingswitched = "ほかの人の声を含めない"の設定。オフになっています
+site.features.theleaveoutothervoicessettingswitched = 「ほかの人の声を含めない」の設定。オフになっています
 
 site.features.thelist = 一覧
 
@@ -1140,7 +1140,7 @@ site.featuresbrowser.showingmany = __COUNT__件の機能を表示中
 
 site.featuresbrowser.showingzero = 一致するものはありません。もっと短い語で試すか、絞り込みを解除してください。
 
-site.featuresbrowser.tryashorterwordoranydevice = 。もっと短い語か、"すべてのデバイス"で試してください。
+site.featuresbrowser.tryashorterwordoranydevice = 。もっと短い語か、「すべてのデバイス」で試してください。
 
 site.featurescustody.afileyourjournalturnedawayis = ジャーナルが受け付けなかったファイルは、あとでもう一度送ります。バッテリーを使って何度も送り続けることはありません。
 
@@ -1296,29 +1296,29 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }エージェント
 
 site.index.nextpart = 次へ
 
-site.index.on10augustthewalktoshotteryyou = { $slot-1 }8月10日、Shotteryへの散歩:{ $slot-2 } Anneのいとこが腕を折った話を芝居の場面にし始めて、途中で気づいてやめました。Anneは"やめたのが聞こえた"と言いました。そのあとは、1時間近く黙って歩きました。（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }8月10日、Shotteryへの散歩:{ $slot-2 } Anneのいとこが腕を折った話を芝居の場面にし始めて、途中で気づいてやめました。Anneは「やめたのが聞こえた」と言いました。そのあとは、1時間近く黙って歩きました。（{ $slot-3 }リンク{ $slot-4 }）
 
-site.index.on11septemberherreplywaswarmihad = { $slot-1 }9月11日:{ $slot-2 } Anneの返事は温かいものでした。"それより、ちゃんと食べてほしい。"あの家の前を通ったそうで、"窓ガラスがまた1枚なくなっていた。私は直していない"と書いてありました。
+site.index.on11septemberherreplywaswarmihad = { $slot-1 }9月11日:{ $slot-2 } Anneの返事は温かいものでした。「それより、ちゃんと食べてほしい。」あの家の前を通ったそうで、「窓ガラスがまた1枚なくなっていた。私は直していない」と書いてありました。
 
-site.index.on16augustoutsidethebighouseyou = { $slot-1 }8月16日、あの大きな家の前:{ $slot-2 } ついに答えました。"仕事はあそこでしている。住んではいない… ここだ。"Anneはその家を指さしました。3年待ってほしいと頼むと、Anneは"信じられるまで待ってあげる"と言いました。（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on16augustoutsidethebighouseyou = { $slot-1 }8月16日、あの大きな家の前:{ $slot-2 } ついに答えました。「仕事はあそこでしている。住んではいない… ここだ。」Anneはその家を指さしました。3年待ってほしいと頼むと、Anneは「信じられるまで待ってあげる」と言いました。（{ $slot-3 }リンク{ $slot-4 }）
 
-site.index.on16novemberyouagreedtohowshehad = { $slot-1 }11月16日:{ $slot-2 } 洗濯のお金をAnneがどう扱ったかに同意し、クリスマスのお金のうち、どの分を"先に手紙で聞かずに使っていい"かを伝えました。
+site.index.on16novemberyouagreedtohowshehad = { $slot-1 }11月16日:{ $slot-2 } 洗濯のお金をAnneがどう扱ったかに同意し、クリスマスのお金のうち、どの分を「先に手紙で聞かずに使っていい」かを伝えました。
 
-site.index.on18augustatthedoorasyouleftmend = { $slot-1 }8月18日、家を出るときの戸口で:{ $slot-2 } "裏を直して。それから、手紙を書くときは、何か言って。"
+site.index.on18augustatthedoorasyouleftmend = { $slot-1 }8月18日、家を出るときの戸口で:{ $slot-2 } 「裏を直して。それから、手紙を書くときは、何か言って。」
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }12月30日:{ $slot-2 } "Shotteryの小川で聞かれたことに、うまく答えられなかった。仕事はロンドンでしている。住んでいるのは、君のいるところだ。"そして、まだどの家の値段も調べていないことも伝えました。"窓ガラスがまた1枚なくなったら教えてほしい。"（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }12月30日:{ $slot-2 } 「Shotteryの小川で聞かれたことに、うまく答えられなかった。仕事はロンドンでしている。住んでいるのは、君のいるところだ。」そして、まだどの家の値段も調べていないことも伝えました。「窓ガラスがまた1枚なくなったら教えてほしい。」（{ $slot-3 }リンク{ $slot-4 }）
 
-site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }8月31日:{ $slot-2 } 手紙の書き出しを3つ消し、実際の金額と"3年… 長すぎるなら、そう言ってほしい"を書いた、飾りのない手紙を送りました。
+site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }8月31日:{ $slot-2 } 手紙の書き出しを3つ消し、実際の金額と「3年… 長すぎるなら、そう言ってほしい」を書いた、飾りのない手紙を送りました。
 
-site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }7月31日:{ $slot-2 } 馬は高すぎたので歩いて帰り、着いたときには足のまめがつぶれていました。Anneは足の手当てをして、こう言っただけでした。"もう庭にいる。私が言うのは、それだけ。"
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }7月31日:{ $slot-2 } 馬は高すぎたので歩いて帰り、着いたときには足のまめがつぶれていました。Anneは足の手当てをして、こう言っただけでした。「もう庭にいる。私が言うのは、それだけ。」
 
-site.index.on31marchathomeyoupassedonmistress = { $slot-1 }3月31日、家で:{ $slot-2 } その芝居についてのMistress Ansellの意見を伝えました。Anneは、貴婦人たちが男たちを待たせたのは正しい、"それに、12か月では短い"と言い、こう続けました。"紳士の誓いのことでは意見が合っても、芝居小屋のことでは決して合わないかもしれない。"（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on31marchathomeyoupassedonmistress = { $slot-1 }3月31日、家で:{ $slot-2 } その芝居についてのMistress Ansellの意見を伝えました。Anneは、貴婦人たちが男たちを待たせたのは正しい、「それに、12か月では短い」と言い、こう続けました。「紳士の誓いのことでは意見が合っても、芝居小屋のことでは決して合わないかもしれない。」（{ $slot-3 }リンク{ $slot-4 }）
 
-site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }4月5日、小川で:{ $slot-2 } Anneは"Will、ロンドンは仕事をする場所、それとも住む場所？"と聞きました。"両方だ"と答えると、"それは答えが3つ。私が聞いたのは1つ"と返しました。（{ $slot-3 }リンク{ $slot-4 }）オックスフォードを通って馬で戻る間も、まだそのことを考えていました。
+site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }4月5日、小川で:{ $slot-2 } Anneは「Will、ロンドンは仕事をする場所、それとも住む場所？」と聞きました。「両方だ」と答えると、「それは答えが3つ。私が聞いたのは1つ」と返しました。（{ $slot-3 }リンク{ $slot-4 }）オックスフォードを通って馬で戻る間も、まだそのことを考えていました。
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }4月5日、お金:{ $slot-2 } 60シリング持って帰るつもりでしたが、42シリングは父親の借金の返済に黙って消えていたので、持ち帰ったのは18シリングでした。Anneは、そのつもりだったことを評価してはくれませんでした。"つもりでは麦芽は買えない。"（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }4月5日、お金:{ $slot-2 } 60シリング持って帰るつもりでしたが、42シリングは父親の借金の返済に黙って消えていたので、持ち帰ったのは18シリングでした。Anneは、そのつもりだったことを評価してはくれませんでした。「つもりでは麦芽は買えない。」（{ $slot-3 }リンク{ $slot-4 }）
 
-site.index.on8augustdontpromisemeahousewill = { $slot-1 }8月8日:{ $slot-2 } "家の約束はしないで、Will。買ったら信じる。"まだ1軒も見ていないと認めました。（{ $slot-3 }リンク{ $slot-4 }）
+site.index.on8augustdontpromisemeahousewill = { $slot-1 }8月8日:{ $slot-2 } 「家の約束はしないで、Will。買ったら信じる。」まだ1軒も見ていないと認めました。（{ $slot-3 }リンク{ $slot-4 }）
 
 site.index.oneachofyourown = 自分のデバイスごとに、{ $slot-1 }アプリがジャーナルのために受け取るものを選べ、いつでも一時停止できます。
 
@@ -1346,7 +1346,7 @@ site.index.solstoneonanandroidphone = { $slot-2 }スマートフォンの{ $slot
 
 site.index.solstoneonanapplewatch = { $slot-2 }の{ $slot-1 }。2分経過、実行中、停止ボタン
 
-site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 }の{ $slot-1 }。「こんにちは」の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
 
 site.index.solstonethejournalyouve = { $slot-1 } · ずっとほしかったジャーナルを、代わりにつけます
 
@@ -1354,7 +1354,7 @@ site.index.solstonethejournalyouve2 = { $slot-1 }: ずっとほしかったジ�
 
 site.index.springthequestionyoudodged = 春: はぐらかした問い
 
-site.index.theactivitypagewithclaudecodesfourteen = ジャーナルのアクティビティページ。この回答のためにClaude Codeが送った12件のリクエストのうち、9件は提供済み、2件は"一致するものはありませんでした"、1件は完了できませんでした。
+site.index.theactivitypagewithclaudecodesfourteen = ジャーナルのアクティビティページ。この回答のためにClaude Codeが送った12件のリクエストのうち、9件は提供済み、2件は「一致するものはありませんでした」、1件は完了できませんでした。
 
 site.index.thejournalyouvealways = ずっとほしかったジャーナルを、代わりにつけます。
 
@@ -1700,7 +1700,7 @@ site.pagedownloadjournalwindows.thejournalforwindowssolstone = { $slot-1 }用の
 
 site.pagedownloadjournalwindows.whatsnew = 新機能
 
-site.pagedownloadjournalwindows.windows1022h2or11onan = x64のPC（IntelまたはAMD）の{ $slot-1 } 10（22H2）または11、もしくはarm64のPCの{ $slot-2 } 11。どちらかは、設定 › システム › バージョン情報の"システムの種類"で確認できます（x64ベースまたはARMベース）。
+site.pagedownloadjournalwindows.windows1022h2or11onan = x64のPC（IntelまたはAMD）の{ $slot-1 } 10（22H2）または11、もしくはarm64のPCの{ $slot-2 } 11。どちらかは、設定 › システム › バージョン情報の「システムの種類」で確認できます（x64ベースまたはARMベース）。
 
 site.pagedownloadjournalwindows.yourjournalonawindowspcyou = 自分が持っている{ $slot-1 } PCに置くジャーナルです。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。
 
@@ -1894,7 +1894,7 @@ site.pageinstall.onamacoronwindowswith = { $slot-1 }macまたは{ $slot-2 }で{ 
 
 site.pageinstall.onamacoronwindowswith.v2 = { $slot1 }{ $slot2 }を使う場合{ $slot3 }のコマンド:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 }アプリが接続したら、"ジャーナルを開く"を選んでください。
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 }アプリが接続したら、「ジャーナルを開く」を選んでください。
 
 site.pageinstall.onesetupsequencetakesyouthroughboth = 一続きのセットアップで、両方を案内します。
 
@@ -1916,7 +1916,7 @@ site.pageinstall.onyourwindowscomputer = { $slot-1 }のコンピューターで
 
 site.pageinstall.openeitherapp = どちらかのアプリを開く
 
-site.pageinstall.openthedownloadanddragthesolstone = ダウンロードしたものを開き、{ $slot-1 }アプリとjournalアプリを"アプリケーション"フォルダにドラッグしてください。
+site.pageinstall.openthedownloadanddragthesolstone = ダウンロードしたものを開き、{ $slot-1 }アプリとjournalアプリを「アプリケーション」フォルダにドラッグしてください。
 
 site.pageinstall.openyourjournal = ジャーナルを開く
 
@@ -1960,7 +1960,7 @@ site.pageinstall.turnitoninyourjournals = ジャーナルのエージェント�
 
 site.pageinstall.turnonsolstonemeanaddressfor = { $slot-1 }をオンにすると、{ $slot-2 }が運営するジャーナルのアドレスを年額US$5で使えます。自分のドメインを使うこともできます。私たちに支払う必要は決してありません。
 
-site.pageinstall.turnonyourmicrophoneandscreenone = マイクと画面を1つずつオンにするか、"今はしない"を選んでください。共有したものはジャーナルに入ります。
+site.pageinstall.turnonyourmicrophoneandscreenone = マイクと画面を1つずつオンにするか、「今はしない」を選んでください。共有したものはジャーナルに入ります。
 
 site.pageinstall.updatethejournalonthecomputerthat = ジャーナルは、それが動いているコンピューターでアップデートしてください。{ $slot-1 }アプリとジャーナルは別々にアップデートされるため、バージョン番号が違うことがあります。
 
@@ -2062,7 +2062,7 @@ site.pageintegrate.discovery = 検出
 
 site.pageintegrate.docssolclimd = docs/SOLCLI.md
 
-site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = 文字起こしの各区間には{ $slot-1 }も付きます。どこから来たものかを、"your mac · audio"のように、ジャーナルが使う言葉で示します。同じ時刻でソースが違う2つの区間は、別々の録音です。そのままでは2つのソースが同じ表記になる場合、ジャーナルはデバイス名か番号を加えます。ソースのリンクにもこの情報が付きます。
+site.pageintegrate.eachtranscriptsegmentalsocarriessourcewhere = 文字起こしの各区間には{ $slot-1 }も付きます。どこから来たものかを、「your mac · audio」のように、ジャーナルが使う言葉で示します。同じ時刻でソースが違う2つの区間は、別々の録音です。そのままでは2つのソースが同じ表記になる場合、ジャーナルはデバイス名か番号を加えます。ソースのリンクにもこの情報が付きます。
 
 site.pageintegrate.earlydaysfoundsomethingthatdoesnt = { $slot-1 }まだ初期の段階です。{ $slot-2 }ジャーナルの動作と合わないところを見つけたら、{ $slot-3 }教えてください{ $slot-4 }。
 
@@ -2228,7 +2228,7 @@ site.pageintegrate.writes = 書き込み
 
 site.pageintegrate.wrongcodes = 間違ったコード
 
-site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = エージェントは、{ $slot-1 }で使えるツールを確認します。使えるツールは、ジャーナルのバージョンとアクセス許可によって変わります。"必要な権限"は、ツールが提供される前に許可が必要な種類です。日付は{ $slot-2 }または{ $slot-3 }です。検索と{ $slot-4 }のツールの{ $slot-5 }は1～100、メモの読み返しでは1～20です。
+site.pageintegrate.youragentdiscoverstheavailabletoolsthrough = エージェントは、{ $slot-1 }で使えるツールを確認します。使えるツールは、ジャーナルのバージョンとアクセス許可によって変わります。「必要な権限」は、ツールが提供される前に許可が必要な種類です。日付は{ $slot-2 }または{ $slot-3 }です。検索と{ $slot-4 }のツールの{ $slot-5 }は1～100、メモの読み返しでは1～20です。
 
 site.pageintegrate.yourchoices = 選べる内容
 

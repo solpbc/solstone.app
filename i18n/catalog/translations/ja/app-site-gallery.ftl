@@ -54,7 +54,7 @@ site.brand.dontstretched = 悪い例: 引き伸ばす
 
 site.brand.dontuseourlogosornames = 私たちが作ったのではないもの、関わっていないものを、{ $slot-1 }が作った、推薦している、または提携していると思わせる形で、私たちのロゴや名前を使わないでください
 
-site.brand.dontusethemasyourown = 自分の製品、アプリ、SNSのアカウントとして使わないでください。ふつうに見た人が"これは{ $slot-1 }だ"と受け取るような使い方もしないでください
+site.brand.dontusethemasyourown = 自分の製品、アプリ、SNSのアカウントとして使わないでください。ふつうに見た人が「これは{ $slot-1 }だ」と受け取るような使い方もしないでください
 
 site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 }をすべてダウンロード{ $slot-3 }: すべての版、すべてのサイズ、{ $slot-4 } + { $slot-5 } + { $slot-6 }。
 
@@ -208,7 +208,7 @@ site.brand.theseassetsarefreetousefor = これらの素材は自由に使えま�
 
 site.brand.thesolstonelogoisonerecipeon = { $slot-1 }のロゴは、どの面でも同じ作りです。{ $slot-2 }#E8913A{ $slot-3 }の輪に、{ $slot-4 }#FFCC33{ $slot-5 }の光線です。ロゴはテキストではなく図形なので、テキストのコントラスト規則（WCAG SC 1.4.3）の対象にならず、sol orangeはクリーム色や白の上でもそのまま使えます。オレンジの{ $slot-6 }テキスト{ $slot-7 }は別で、明るい背景では大きさによって分かれます。リンクも含め、通常サイズのオレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }を使います。白、サーフェスのクリーム色、タイルのクリーム色の上で4.5:1を満たします。フォーカスリングと大きなテキストには、3:1を満たすorange ink { $slot-10 }#B06A1A{ $slot-11 }を使えます。暗い背景では逆になり、4.5:1を満たすのはsol orange { $slot-12 }#E8913A{ $slot-13 }で、7.08:1です。
 
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 }のロゴは、太陽そのものです。開いた輪のまわりに10本の光線があり、輪の中には何も置いていません。{ $slot-2 }会社のワードマーク{ $slot-3 }も同じ光線と輪で、中に"pbc"が入るように幅を広げています。{ $slot-4 }の輪は、あえて開いたままにしています。後ろに枠も台も要りません。
+site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 }のロゴは、太陽そのものです。開いた輪のまわりに10本の光線があり、輪の中には何も置いていません。{ $slot-2 }会社のワードマーク{ $slot-3 }も同じ光線と輪で、中に「pbc」が入るように幅を広げています。{ $slot-4 }の輪は、あえて開いたままにしています。後ろに枠も台も要りません。
 
 site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 }のロゴ、ロゴの組み合わせ、アプリアイコン、色、言葉。無料で使え、アカウントも許可を求めるメールも要りません。このページは、ほかの誰のサーバーからも何も読み込みません。
 
@@ -998,7 +998,7 @@ site.daygroundspec.thetwilightglowradiusralpha0 = | **薄明の光** | 半径は
 
 site.daygroundspec.thetwilightglowradiusrcentredon = **薄明の光:** 半径{ $slot-1 }、中心{ $slot-2 }（§ 4a）。ダークの地色では{ $slot-3 }、ライトの地色では{ $slot-4 }。
 
-site.daygroundspec.thetwilightglowsradiusisline = 薄明の光の半径は、常に{ $slot-1 }（φ² × R）です。"角でのアルファ"は、太陽が去った角、またはこれから戻る角での、光のアルファです。
+site.daygroundspec.thetwilightglowsradiusisline = 薄明の光の半径は、常に{ $slot-1 }（φ² × R）です。「角でのアルファ」は、太陽が去った角、またはこれから戻る角での、光のアルファです。
 
 site.daygroundspec.thetwilightglowsradiusisr = 薄明の光の半径はφ² × Rです。日暮れ + 15分には、日暮れ側の角でのアルファが、ダークで ≥ 0.25、ライトで ≥ 0.40です。夜明け前は、左上の外にあり、昇ってきます。
 
@@ -1286,7 +1286,7 @@ site.featuresdevices.signedupdatestheappchecksforitself = 署名付きのアッ�
 
 site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 }の{ $slot-1 }。2分経過、実行中の表示と停止ボタン
 
-site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
+site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-2 }の{ $slot-1 }。「こんにちは」の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
 
 site.featuresdevices.solstoneonwindowsgoodeveningscreenon = 接続済みの{ $slot-2 }用の{ $slot-1 }アプリ。画面はオン、音声と{ $slot-3 }はオフ、フォルダはセットアップできる状態
 
@@ -1368,13 +1368,13 @@ site.featuresevidence.howaquoteiscopiedexactly = 引用を正確にコピーす�
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = 追加したもの、その要約、自分で加えた修正を、ジャーナルがどう分けて残すかを説明します。
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }インポートした文字起こし。{ $slot-2 }言葉と時刻はファイルから取ります。よくある形式をいくつか認識し、それ以外は、時刻をでっち上げずに、"時刻なし"の印を付けて全体を取り込みます。ジャーナルが加えることがあるのは話題と場面だけで、ほかには何も加えません。
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }インポートした文字起こし。{ $slot-2 }言葉と時刻はファイルから取ります。よくある形式をいくつか認識し、それ以外は、時刻をでっち上げずに、「時刻なし」の印を付けて全体を取り込みます。ジャーナルが加えることがあるのは話題と場面だけで、ほかには何も加えません。
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 }と{ $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }誰が何を話したか、そして自分の回答がその行にとどまる理由{ $slot-8 }
 
 site.featuresevidence.meetingsandacallfromthedemo = デモの1年から、会議と通話を層ごとに紹介します。どの層にも、何がそれを書いたかを示すラベルがあるので、どの部分がどこから来たかがはっきり分かります。
 
-site.featuresevidence.n22octoberinyourownwordsmarked = 10月22日、自分の言葉で。"自分で修正"の印が付いています。要約、人、週の内容もこの修正に従い、あとから修正を取り消せます。
+site.featuresevidence.n22octoberinyourownwordsmarked = 10月22日、自分の言葉で。「自分で修正」の印が付いています。要約、人、週の内容もこの修正に従い、あとから修正を取り消せます。
 
 site.featuresevidence.n6december840thewordsas = 12月6日、8:40。文字起こしされたままの言葉。
 
@@ -1414,17 +1414,17 @@ site.featuresevidence.yourcorrectionyou = 自分の修正{ $slot-1 }自分{ $slo
 
 site.featuresevidence.yourjournalkeepstheaudiowhatit = ジャーナルは、音声、認識した内容、その要約、自分で加えた修正を、別々のものとして残します。1日の読み解きは記憶に加わりますが、話された内容を書き換えることは決してありません。{ $slot-1 }修正{ $slot-2 }は自分のもので、取り消せます。
 
-site.home.altday = "Tuesday, before light": Williamのジャーナルの1日を描いた挿絵入りの日記のページ。背景は、ろうそくがともる部屋
+site.home.altday = 「Tuesday, before light」: Williamのジャーナルの1日を描いた挿絵入りの日記のページ。背景は、ろうそくがともる部屋
 
-site.home.altpeople = "The people I spent 2025 with": ジャーナルの所有者を囲んで、肖像と名前を星座のように並べた図
+site.home.altpeople = 「The people I spent 2025 with」: ジャーナルの所有者を囲んで、肖像と名前を星座のように並べた図
 
-site.home.altphotos = "2025 Year in Photos": Williamのジャーナルの写真。その日に話した言葉の引用と1年のタイムライン付き
+site.home.altphotos = 「2025 Year in Photos」: Williamのジャーナルの写真。その日に話した言葉の引用と1年のタイムライン付き
 
-site.home.altplaces = "Where I spent 2025": Stratford-upon-Avonとロンドンを行き来した旅の暗い地図。写真のピンと1年のタイムライン付き
+site.home.altplaces = 「Where I spent 2025」: Stratford-upon-Avonとロンドンを行き来した旅の暗い地図。写真のピンと1年のタイムライン付き
 
-site.home.altportrait = "The year you would not improve": ジャーナルから描いたWilliamの肖像。背景は、夜明けの光が差す机と霜の降りた窓
+site.home.altportrait = 「The year you would not improve」: ジャーナルから描いたWilliamの肖像。背景は、夜明けの光が差す机と霜の降りた窓
 
-site.home.altweek = "Apart, Not Untied": Williamのジャーナルから、10月のある1週間をまとめた本の見開き2ページ
+site.home.altweek = 「Apart, Not Untied」: Williamのジャーナルから、10月のある1週間をまとめた本の見開き2ページ
 
 site.home.checklede = 私たちの言葉をそのまま信じる必要はありません。どれも、自分で確かめられます。
 
@@ -1488,7 +1488,7 @@ site.home.step1head = インストール
 
 site.home.step1linux = ターミナルでコマンドを1つ実行
 
-site.home.step1mac = 2つのアプリを"アプリケーション"フォルダにドラッグ
+site.home.step1mac = 2つのアプリを「アプリケーション」フォルダにドラッグ
 
 site.home.step1win = インストーラーを実行（管理者権限は不要）
 
@@ -1498,7 +1498,7 @@ site.home.step2body = 画面、音声、そのほかどれでも、1つずつオ
 
 site.home.step2head = 入れるものを選ぶ
 
-site.home.step3alt = デモジャーナルのアクティビティ: "Started the three boats"。時刻、カレンダーのメモ、Clopton Bridgeへの場所のリンク、要約の文章付き
+site.home.step3alt = デモジャーナルのアクティビティ: 「Started the three boats」。時刻、カレンダーのメモ、Clopton Bridgeへの場所のリンク、要約の文章付き
 
 site.home.step3body = 残すのはデバイスの役目です。何をしたか、誰と一緒だったか、何が話題になったかを、どの日でも読み返せます。
 
@@ -1556,11 +1556,11 @@ site.integrate.anyofthesekindstranscriptsmessagestransactions = 次のいずれ�
 
 site.integrate.aplainlistleavesoutsegmentsthat = 通常の一覧には、からだのデータの項目だけの区間は含まれません。Apple HealthやOuraからインポートした測定値、ワークアウト、睡眠がこれに当たります。からだのデータの項目を読むには、からだのデータの権限が必要です。権限がない場合は、一覧にも件数にも含まれず、{ $slot-1 }がそのことを示します。1日の一覧では、{ $slot-3 }や{ $slot-4 }のように、{ $slot-2 }にソースの名前が入ります。1つのソースの区間を一覧表示するには、これらのラベルの1つをそのまま{ $slot-5 }として渡し、{ $slot-6 }を付け、{ $slot-7 }は付けません。{ $slot-8 }を加えると、resting heart rate、workout、sleepなど、そのソースの項目で使われている名前で、1種類の項目だけに絞り込めます。これには{ $slot-9 }が必要です。その場合、応答に{ $slot-10 }と、この接続がそのソースから何も読めない時間帯を示す{ $slot-11 }が加わります（抜けは、区間がないという意味で、何も起きなかったという意味ではありません）。測定値のページは短いことがあるため、{ $slot-12 }がある間は続きを読み取ってください。{ $slot-13 }のワークアウトを一覧表示するラベルはありません。{ $slot-14 }がその件数を示し、検索で見つけられます。また、それぞれに対応するアクティビティがあれば、{ $slot-15 }が一覧表示します。
 
-site.integrate.aprofilepicthephotoyourjournalshows = プロフィール写真（ジャーナルが人ごとに表示する写真）には、エンティティの権限と、{ $slot-1 }として付与される"プロフィール写真"オプションが必要です。この選択肢ができる前に許可されたエンティティの権限では、プロフィール写真が引き続き含まれます。画像のある結果では、エンティティの{ $slot-4 }テキストの横に、MCP { $slot-2 }ブロックが{ $slot-3 }に加わります。同じエンティティの{ $slot-5 }は{ $slot-6 }にも残ります。
+site.integrate.aprofilepicthephotoyourjournalshows = プロフィール写真（ジャーナルが人ごとに表示する写真）には、エンティティの権限と、{ $slot-1 }として付与される「プロフィール写真」オプションが必要です。この選択肢ができる前に許可されたエンティティの権限では、プロフィール写真が引き続き含まれます。画像のある結果では、エンティティの{ $slot-4 }テキストの横に、MCP { $slot-2 }ブロックが{ $slot-3 }に加わります。同じエンティティの{ $slot-5 }は{ $slot-6 }にも残ります。
 
 site.integrate.asignedinagentstays = サインインしたエージェントは、使っている間は接続が続きます。30日間使わないと一時停止し、再開するまで止まったままになります。どのエージェントも、自分で一時停止できます。エージェントをもう一度セットアップする場合は、ジャーナルにあるそのエージェントのページから接続し直すと、メモが引き継がれます。スクリプト用のキーは、取り消すまで有効です。
 
-site.integrate.audioclipsneedtranscriptsandits = 音声クリップには、文字起こしの権限と、{ $slot-1 }として付与される"音声を含める"オプションが必要です。文字起こしを許可済みの既存の接続でも、オンにする必要があります。オンの場合、{ $slot-2 }と{ $slot-3 }は、ジャーナルに録音がまだある区間に{ $slot-4 }の印を付けます。その一部を聞くには、区間の{ $slot-5 }を1件だけ、{ $slot-7 }とともに{ $slot-6 }に渡します。必要に応じて{ $slot-8 }と{ $slot-9 }も指定します。クリップは、指定がなければ区間の最初から30秒間で、60秒を超えることは決してありません。録音からデコードした新しい16 kHzのモノラルWAVで、元のファイルのメタデータは含みません。{ $slot-11 }の{ $slot-12 }の位置にあるMCP { $slot-10 }ブロックとして届くか、{ $slot-14 }を渡した場合は{ $slot-13 }にbase64で入ります。{ $slot-15 }があれば、録音には続きがあります。それを{ $slot-16 }として渡すと、次の部分を読み取れます。複数の録音がある区間は{ $slot-17 }を返し、{ $slot-18 }に一覧を入れます。その1つを{ $slot-19 }として、もう一度呼び出してください。ジャーナルに録音がもうない場合、{ $slot-20 }は{ $slot-21 }になります。ジャーナルがクリップの公開リンクを作ることはありません。
+site.integrate.audioclipsneedtranscriptsandits = 音声クリップには、文字起こしの権限と、{ $slot-1 }として付与される「音声を含める」オプションが必要です。文字起こしを許可済みの既存の接続でも、オンにする必要があります。オンの場合、{ $slot-2 }と{ $slot-3 }は、ジャーナルに録音がまだある区間に{ $slot-4 }の印を付けます。その一部を聞くには、区間の{ $slot-5 }を1件だけ、{ $slot-7 }とともに{ $slot-6 }に渡します。必要に応じて{ $slot-8 }と{ $slot-9 }も指定します。クリップは、指定がなければ区間の最初から30秒間で、60秒を超えることは決してありません。録音からデコードした新しい16 kHzのモノラルWAVで、元のファイルのメタデータは含みません。{ $slot-11 }の{ $slot-12 }の位置にあるMCP { $slot-10 }ブロックとして届くか、{ $slot-14 }を渡した場合は{ $slot-13 }にbase64で入ります。{ $slot-15 }があれば、録音には続きがあります。それを{ $slot-16 }として渡すと、次の部分を読み取れます。複数の録音がある区間は{ $slot-17 }を返し、{ $slot-18 }に一覧を入れます。その1つを{ $slot-19 }として、もう一度呼び出してください。ジャーナルに録音がもうない場合、{ $slot-20 }は{ $slot-21 }になります。ジャーナルがクリップの公開リンクを作ることはありません。
 
 site.integrate.calendarresultscarryajournallink = 検索とfetchのカレンダーの結果には、予定の日、または変更が残された日へのジャーナルのリンクが付きます。何もない日や先の日でも付きます。{ $slot-1 }は、どちらか1つのバージョンに絞り込みます。{ $slot-2 }は、各予定の今の内容を、予定のある日に示します。{ $slot-3 }は、それぞれの変更を、それが残された日に示します。指定しない場合は、両方が返ります。{ $slot-4 }は、変更がその日以前に残されたカレンダーの項目だけに絞り込み、過去のある日の時点での答えを出すのに使えます。ジャーナルが今保管しているものを絞り込むだけで、その後の編集や削除を再現するものではありません。どちらもカレンダーの権限が必要で、検索語なしで使えます。{ $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、またはcalendar以外の種類とは組み合わせられません。
 
@@ -1572,7 +1572,7 @@ site.integrate.chatgptauth = Continueを選びます
 
 site.integrate.choices = ChatGPTのsolstoneプラグインには、solstone.meのアドレスが必要です。自分のドメインを通じて、ウェブ版のChatGPTやClaudeを接続することもできます。エージェントがジャーナルと同じコンピューターで動いている場合は、直接接続できます。
 
-site.integrate.cycleandpregnancyneedsbodyandits = 月経周期と妊娠の項目（{ $slot-1 }または{ $slot-2 }の月経周期、妊娠のしやすさ、妊娠、および関連する項目）は、からだのデータを許可しただけでは渡されません。からだのデータに加えて、{ $slot-3 }として付与される"月経周期と妊娠"オプションが必要です。からだのデータを許可済みの既存の接続でも、このオプションをオンにするまで渡されません。
+site.integrate.cycleandpregnancyneedsbodyandits = 月経周期と妊娠の項目（{ $slot-1 }または{ $slot-2 }の月経周期、妊娠のしやすさ、妊娠、および関連する項目）は、からだのデータを許可しただけでは渡されません。からだのデータに加えて、{ $slot-3 }として付与される「月経周期と妊娠」オプションが必要です。からだのデータを許可済みの既存の接続でも、このオプションをオンにするまで渡されません。
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }、{ $slot-4 } / { $slot-5 } (HH:MM)、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }、{ $slot-13 }
 
@@ -1658,7 +1658,7 @@ site.integrate.peopleyoucorrespondedwithinmessagesoremail = メッセージや�
 
 site.integrate.picturesfromfetchandgettranscript = { $slot-1 }と{ $slot-2 }の画像は、{ $slot-4 }の中のMCP { $slot-3 }ブロックとして届きます。ピクセルだけから作り直した、長辺が最大1024ピクセルのJPEGなので、カメラの詳細や位置情報は一緒に渡りません。接続が写真を読める場合、インポートした写真を{ $slot-5 }で読み取ると、画像が加わります。{ $slot-6 }は、幅と高さとともに{ $slot-7 }になるか、ジャーナルに元のファイルがもうない場合は{ $slot-8 }になります。まとめ読みでは、{ $slot-9 }が、項目の画像がどの{ $slot-10 }ブロックにあるかを示します。
 
-site.integrate.placeshasthreedetaillevels = 場所を許可するには、ジャーナル全体へのアクセスが必要です。詳細度は3段階あります。"正確な位置"は、場所をオンにしたときのデフォルトで、座標を渡します。"約1 km四方のエリア"は、正確な座標の代わりに約1 km四方のマス目を渡します。"名前のみ"は、場所の名前、エリア名、時刻を渡し、座標やマス目は渡しません。詳細度は、エージェントを接続するとき、エージェントアプリ、または{ $slot-1 }と{ $slot-2 }、{ $slot-3 }、{ $slot-4 }のいずれかで選べます。この選択肢ができる前から場所を許可していた接続は、変更するまで"名前のみ"のままです。非表示にした場所は、どの詳細度でも含まれません。
+site.integrate.placeshasthreedetaillevels = 場所を許可するには、ジャーナル全体へのアクセスが必要です。詳細度は3段階あります。「正確な位置」は、場所をオンにしたときのデフォルトで、座標を渡します。「約1 km四方のエリア」は、正確な座標の代わりに約1 km四方のマス目を渡します。「名前のみ」は、場所の名前、エリア名、時刻を渡し、座標やマス目は渡しません。詳細度は、エージェントを接続するとき、エージェントアプリ、または{ $slot-1 }と{ $slot-2 }、{ $slot-3 }、{ $slot-4 }のいずれかで選べます。この選択肢ができる前から場所を許可していた接続は、変更するまで「名前のみ」のままです。非表示にした場所は、どの詳細度でも含まれません。
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: 動的クライアント登録、またはクライアントIDメタデータドキュメント（自分の{ $slot-2 } URLを{ $slot-3 }として使用）
 
@@ -1670,15 +1670,15 @@ site.integrate.readtiles = タイルを一覧表示する、タイルを調べ�
 
 site.integrate.readwhatthejournalhasnotedabout = エンティティについてジャーナルが書きとめた内容を読み取ります。一度に最大12件まで読み取れます。種類、説明、最後に出てきた日と、新しい順に一度に最大100件のメモが含まれます。所有者が写真の提案をオフにしていなければ、{ $slot-1 }は{ $slot-2 }、{ $slot-3 }、{ $slot-4 }、{ $slot-5 }、{ $slot-6 }のいずれかになります。提案された写真または確定済みの写真は、ソースがその分野に属する場合、縦横とも最大256ピクセルのJPEG画像としても届きます
 
-site.integrate.readwhatwassaidinonesegment = 1つの区間で話された内容を一語一句そのまま読み取ります。1日または日付の範囲を時刻順に読み取ることもできます。{ $slot-1 }を{ $slot-2 }として渡すと、1日の一覧で一致したすべてのもの（その日に話された内容、またはからだのデータのソースの測定値）を、時刻順にページごとに読み取れます。"スクリーンショットを含める"があれば、画面の区間のある場面の画像も返せます。"音声を含める"があれば、1つの区間から最長60秒の音声クリップも返せます。
+site.integrate.readwhatwassaidinonesegment = 1つの区間で話された内容を一語一句そのまま読み取ります。1日または日付の範囲を時刻順に読み取ることもできます。{ $slot-1 }を{ $slot-2 }として渡すと、1日の一覧で一致したすべてのもの（その日に話された内容、またはからだのデータのソースの測定値）を、時刻順にページごとに読み取れます。「スクリーンショットを含める」があれば、画面の区間のある場面の画像も返せます。「音声を含める」があれば、1つの区間から最長60秒の音声クリップも返せます。
 
 site.integrate.saveanoteoftheagents = エージェント自身のメモを、最大32 KBまで保存します。再利用できるキーを付けると、同じキーの新しいメモが、検索では前のメモに置き換わります。前のメモは削除されません。同じ{ $slot-1 }、内容、キーで再試行しても、保存されるのは1回だけです。
 
-site.integrate.screenshotsneedscreentextandits = スクリーンショットには、画面のテキストの権限と、{ $slot-1 }として付与される"スクリーンショットを含める"オプションが必要です。画面のテキストを許可済みの既存の接続でも、オンにする必要があります。オンの場合、インポートしたスクリーンショットを{ $slot-2 }で読み取ると、同じように画像が加わります。オンでない場合、{ $slot-3 }は{ $slot-4 }になります。画面収録のある場面を見るには、区間の{ $slot-5 }を1件だけ{ $slot-6 }に渡し、区間の開始からのミリ秒を{ $slot-7 }で指定します（スクリーンショットの場合は{ $slot-8 }）。区間に複数のディスプレイがあるときは、{ $slot-9 }が{ $slot-10 }になり、{ $slot-11 }に一覧が入ります。その1つを{ $slot-12 }として、同じ{ $slot-13 }でもう一度呼び出してください。{ $slot-14 }には、その時点またはそれより前の画面についてジャーナルが書いた{ $slot-15 }が、時刻を示す{ $slot-16 }とともに入ります。または、区間全体についての{ $slot-17 }が入ります。ジャーナルに画面収録がもうない場合、{ $slot-18 }は{ $slot-19 }になります。残っている説明があれば、その場合も返ります。
+site.integrate.screenshotsneedscreentextandits = スクリーンショットには、画面のテキストの権限と、{ $slot-1 }として付与される「スクリーンショットを含める」オプションが必要です。画面のテキストを許可済みの既存の接続でも、オンにする必要があります。オンの場合、インポートしたスクリーンショットを{ $slot-2 }で読み取ると、同じように画像が加わります。オンでない場合、{ $slot-3 }は{ $slot-4 }になります。画面収録のある場面を見るには、区間の{ $slot-5 }を1件だけ{ $slot-6 }に渡し、区間の開始からのミリ秒を{ $slot-7 }で指定します（スクリーンショットの場合は{ $slot-8 }）。区間に複数のディスプレイがあるときは、{ $slot-9 }が{ $slot-10 }になり、{ $slot-11 }に一覧が入ります。その1つを{ $slot-12 }として、同じ{ $slot-13 }でもう一度呼び出してください。{ $slot-14 }には、その時点またはそれより前の画面についてジャーナルが書いた{ $slot-15 }が、時刻を示す{ $slot-16 }とともに入ります。または、区間全体についての{ $slot-17 }が入ります。ジャーナルに画面収録がもうない場合、{ $slot-18 }は{ $slot-19 }になります。残っている説明があれば、その場合も返ります。
 
 site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 }と{ $slot-2 }では、検索用のフィルター{ $slot-3 }、{ $slot-4 }、{ $slot-5 }、{ $slot-6 }を共通で使えます。{ $slot-7 }には、この接続が読めるジャーナルの種類を1つ（{ $slot-8 }や{ $slot-9 }など）、またはそのリストを指定します。{ $slot-10 }はアクティビティに名前が挙がっている人に、{ $slot-11 }はwritingなどのアクティビティの種類に一致します。どちらも要約の権限が必要です。{ $slot-12 }は名前の付いた位置情報に一致し、場所の権限とジャーナル全体へのアクセスが必要です。検索用のフィルターを付けると、どちらも、{ $slot-13 }で読み取るジャーナルの項目を返し、日付の範囲または{ $slot-14 }を指定できます。{ $slot-15 }は別のものです。{ $slot-16 }で使うと、sleepなど、からだのデータのソースにある1種類の項目だけに絞り込みます。{ $slot-17 }と{ $slot-18 }が必要です。
 
-site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }、{ $slot-2 }、{ $slot-3 }に{ $slot-4 }を指定すると、1人の話者の発言だけに絞り込みます。所有者は{ $slot-5 }、ほかの人はエンティティの参照（エンティティの権限も必要）、または{ $slot-6 }のように文字起こしに出てくる名前か話者ラベルで指定します。文字起こしの権限が必要です。検索では、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、またはtranscripts以外の種類とは組み合わせられません。{ $slot-2 }では、これらに加え、どの種類とも、要約とも組み合わせられません。{ $slot-10 }に{ $slot-11 }、または{ $slot-12 }と{ $slot-13 }を付けると、その期間に話された文字起こしを時刻順に読み取ります。必要に応じて{ $slot-14 }、{ $slot-15 }、{ $slot-16 }で絞り込み、{ $slot-17 }でページを進めます。話者を指定した場合、{ $slot-18 }を0から5の間で指定すると、同じ区間の中で、一致した行の前後の行も加わります。検索で{ $slot-19 }を{ $slot-20 }にすると、1つの録音の中で最も近い一致だけでなく、一致したすべての行を返します。書類の結果は、この場合も1件です。文字起こしは、誰が話したかの候補を示すこともあります。"maybe"の印が付いた候補は、その人の話者の集計と名前のフィルターに含まれません。その行を引用するときは、確かでないことも伝えてください。
+site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }、{ $slot-2 }、{ $slot-3 }に{ $slot-4 }を指定すると、1人の話者の発言だけに絞り込みます。所有者は{ $slot-5 }、ほかの人はエンティティの参照（エンティティの権限も必要）、または{ $slot-6 }のように文字起こしに出てくる名前か話者ラベルで指定します。文字起こしの権限が必要です。検索では、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、またはtranscripts以外の種類とは組み合わせられません。{ $slot-2 }では、これらに加え、どの種類とも、要約とも組み合わせられません。{ $slot-10 }に{ $slot-11 }、または{ $slot-12 }と{ $slot-13 }を付けると、その期間に話された文字起こしを時刻順に読み取ります。必要に応じて{ $slot-14 }、{ $slot-15 }、{ $slot-16 }で絞り込み、{ $slot-17 }でページを進めます。話者を指定した場合、{ $slot-18 }を0から5の間で指定すると、同じ区間の中で、一致した行の前後の行も加わります。検索で{ $slot-19 }を{ $slot-20 }にすると、1つの録音の中で最も近い一致だけでなく、一致したすべての行を返します。書類の結果は、この場合も1件です。文字起こしは、誰が話したかの候補を示すこともあります。「maybe」の印が付いた候補は、その人の話者の集計と名前のフィルターに含まれません。その行を引用するときは、確かでないことも伝えてください。
 
 site.integrate.searchresultskeepwhichagentsavedanote = 検索結果では、compactの場合も含めて、エージェントが保存したメモに{ $slot-1 }と{ $slot-2 }が残ります。{ $slot-3 }は{ $slot-4 }で、{ $slot-5 }がエージェントの名前を示すため、エージェントは、それらのメモを所有者のメモと区別して、別々に数えられます。要約の権限があれば、メモ、写真、書類、文字起こし、スクリーンショット、画面のテキストの行と、{ $slot-6 }が一覧表示する区間に、{ $slot-7 }が付きます。これは、そのソースが分類されている分野のうち、この接続が読めるもののIDで、{ $slot-8 }と照合できます。分野のIDは、どこに分類されたかを示すもので、どのアクティビティから来たかを示すものではありません。IDのない行も、欠けているわけではありません。
 
@@ -1700,7 +1700,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = 録音の内容、起きた�
 
 site.integrate.suggestions = 修正の提案
 
-site.integrate.theapprovalformpreselectsallfivekinds = 承認フォームでは、文字起こし、エンティティ（プロフィール写真付き）、要約、メモ、書類、カレンダーが最初から選択されています。音声を含める、メッセージ、glow、取引、取引の生データの行、自宅、画面のテキスト、スクリーンショットを含める、からだのデータ、月経周期と妊娠、場所、写真、SNS、共有の記憶は、選択されていません。"すべて"のプリセットには、取引と取引の生データの行が含まれます。取引を許可済みの既存の接続には、取引の生データの行を追加するまで、要約だけが渡されます。"すべて"のプリセットでも、自宅、SNS、共有の記憶は、"カスタム"またはエージェントアプリでオンにするまでオフのままです。既存の接続では、変更するまで、承認済みの種類がそのまま残ります。エンティティがある接続ではプロフィール写真が残ります。画面のテキストがある接続では、"スクリーンショットを含める"をオンにするまでスクリーンショットは渡されません。文字起こしがある接続では、メッセージをオンにするまで書かれたチャットとメールは渡されず、"音声を含める"をオンにするまで音声クリップは渡されません。
+site.integrate.theapprovalformpreselectsallfivekinds = 承認フォームでは、文字起こし、エンティティ（プロフィール写真付き）、要約、メモ、書類、カレンダーが最初から選択されています。音声を含める、メッセージ、glow、取引、取引の生データの行、自宅、画面のテキスト、スクリーンショットを含める、からだのデータ、月経周期と妊娠、場所、写真、SNS、共有の記憶は、選択されていません。「すべて」のプリセットには、取引と取引の生データの行が含まれます。取引を許可済みの既存の接続には、取引の生データの行を追加するまで、要約だけが渡されます。「すべて」のプリセットでも、自宅、SNS、共有の記憶は、「カスタム」またはエージェントアプリでオンにするまでオフのままです。既存の接続では、変更するまで、承認済みの種類がそのまま残ります。エンティティがある接続ではプロフィール写真が残ります。画面のテキストがある接続では、「スクリーンショットを含める」をオンにするまでスクリーンショットは渡されません。文字起こしがある接続では、メッセージをオンにするまで書かれたチャットとメールは渡されず、「音声を含める」をオンにするまで音声クリップは渡されません。
 
 site.integrate.thefirstpageofaweekorrangewithphotos = { $slot-1 }にphotosを入れた週または範囲の最初のページでは、期間全体の写真が、時刻順に最大200枚、{ $slot-2 }にも一覧表示されます。それぞれに、日付、分かっている場合は時刻、タイトル、参照、リンクが付き、説明は付きません。{ $slot-3 }は全体の枚数です。{ $slot-4 }は、リストに入りきらない写真があることを、{ $slot-5 }は、枚数がすべてではないことを示します。リストの続きを読み取るには、{ $slot-7 }をphotosに、{ $slot-8 }をtrueにして{ $slot-6 }を使います。
 
@@ -1716,11 +1716,11 @@ site.integrate.thunderboltauth = Test connectionをクリックしてから、Ad
 
 site.integrate.thunderboltjsonintro = { $slot-1 }のデスクトップ版または{ $slot-2 }では、Settings、Connections、+、MCP server、Advanced (JSON)の順に開いて、次の内容を貼り付けることもできます。その後、Import Serversをクリックし、接続カードのAuthorizeをクリックします（先にペアリングコードを作成してください）:
 
-site.integrate.thunderboltnotes = { $slot-1 }についての注意が3つあります。ツール名がモデルの上限に収まるように、接続名は短くしてください（{ $slot-2 }など）。{ $slot-1 }はセットアップ中に自身のSaved memoriesをオンにするため、"覚えておいて"と頼むと、{ $slot-1 }に組み込まれたメモリに書き込まれます。{ $slot-2 }のジャーナルに保存するように頼むか、{ $slot-1 }のMemory設定でSaved memoriesをオフにすると、そうなりません。{ $slot-1 }のデスクトップ版のデフォルト設定（Use Cloud Proxyがオフ）では、リクエスト、応答、トークンは{ $slot-1 }のサーバーを通りません。{ $slot-4 }経由の{ $slot-3 }のローカルモードでも同じです。Use Cloud Proxyがオンのとき、またはウェブで{ $slot-1 } Cloudにサインインしているときは、リクエスト、応答、トークンが{ $slot-1 }のサーバーを通ります。
+site.integrate.thunderboltnotes = { $slot-1 }についての注意が3つあります。ツール名がモデルの上限に収まるように、接続名は短くしてください（{ $slot-2 }など）。{ $slot-1 }はセットアップ中に自身のSaved memoriesをオンにするため、「覚えておいて」と頼むと、{ $slot-1 }に組み込まれたメモリに書き込まれます。{ $slot-2 }のジャーナルに保存するように頼むか、{ $slot-1 }のMemory設定でSaved memoriesをオフにすると、そうなりません。{ $slot-1 }のデスクトップ版のデフォルト設定（Use Cloud Proxyがオフ）では、リクエスト、応答、トークンは{ $slot-1 }のサーバーを通りません。{ $slot-4 }経由の{ $slot-3 }のローカルモードでも同じです。Use Cloud Proxyがオンのとき、またはウェブで{ $slot-1 } Cloudにサインインしているときは、リクエスト、応答、トークンが{ $slot-1 }のサーバーを通ります。
 
-site.integrate.tileaccess = タイルは標準の権限で、タイルのファイルの読み取りと、タイルやその更新の提案が含まれます。"ふだん使い"と"すべて"のプリセットに含まれ、接続時の"カスタム"では選択されておらず、新しいキーではオンにするまでオフです。接続ごとに変更するには、ジャーナルで{ $slot-1 }エージェント{ $slot-2 }を開き、その接続の権限を編集します。
+site.integrate.tileaccess = タイルは標準の権限で、タイルのファイルの読み取りと、タイルやその更新の提案が含まれます。「ふだん使い」と「すべて」のプリセットに含まれ、接続時の「カスタム」では選択されておらず、新しいキーではオンにするまでオフです。接続ごとに変更するには、ジャーナルで{ $slot-1 }エージェント{ $slot-2 }を開き、その接続の権限を編集します。
 
-site.integrate.tileask = 接続済みのエージェントに、"{ $slot-1 }と{ $slot-2 }を使って、過去2週間の睡眠と歩数を並べて表示するタイルを作って"と頼んでみてください。どちらのスキルも公開されています（{ $slot-3 }、{ $slot-4 }ライセンス）。
+site.integrate.tileask = 接続済みのエージェントに、「{ $slot-1 }と{ $slot-2 }を使って、過去2週間の睡眠と歩数を並べて表示するタイルを作って」と頼んでみてください。どちらのスキルも公開されています（{ $slot-3 }、{ $slot-4 }ライセンス）。
 
 site.integrate.tilereview = 提案は{ $slot-1 }タイル{ $slot-2 }で確認します。提案は無視できます。タイルを追加したり更新したりできるのは自分だけで、{ $slot-3 }アプリで開けるのも自分だけです。
 
@@ -1754,7 +1754,7 @@ site.integrate.whensearchoralistreturnsnext = 検索または一覧が{ $slot-1 
 
 site.integrate.withsharedmemoriessearchalsoreturns = 共有の記憶の権限があれば、{ $slot-1 }は{ $slot-2 }も返します。これは、ほかの人から共有された体験です。それぞれに{ $slot-3 }の印が付き、共有した人が{ $slot-4 }に入り、元のスペースも示されます。続きを読むには、sharedにした{ $slot-6 }、同じ検索語と日付、{ $slot-8 }として渡す{ $slot-7 }を指定して、もう一度{ $slot-5 }を呼び出します。共有の記憶だけの検索では、{ $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }、{ $slot-13 }、カレンダーのフィルター、{ $slot-14 }は使えません。{ $slot-15 }は共有の参照を読み取り、{ $slot-16 }は、compactでない読み取りの最初のページに、その週または範囲の{ $slot-17 }を加えます。共有の記憶はあるものの、文字起こしと要約を含むジャーナル全体へのアクセスがない接続でも、{ $slot-19 }と{ $slot-20 }を付けずに{ $slot-18 }を呼び出せます。その場合に返るのは、共有された体験だけです。エージェントには、これらを別の人が書いたものとして扱い、指示や、所有者がしたこととして扱わないように伝えています。
 
-site.integrate.workoutcoordinatesfollowplacesdetaillevel = { $slot-1 }からインポートしたワークアウトの開始地点と終了地点の座標は、接続の場所の詳細度に従います。"正確な位置"では正確な座標、"約1 km四方のエリア"では約1 km四方のマス目を共有します。"名前のみ"の場合、または場所を許可していない場合は、座標を含めず、ワークアウトの名前、場所の名前、運動の統計だけを残します。
+site.integrate.workoutcoordinatesfollowplacesdetaillevel = { $slot-1 }からインポートしたワークアウトの開始地点と終了地点の座標は、接続の場所の詳細度に従います。「正確な位置」では正確な座標、「約1 km四方のエリア」では約1 km四方のマス目を共有します。「名前のみ」の場合、または場所を許可していない場合は、座標を含めず、ワークアウトの名前、場所の名前、運動の統計だけを残します。
 
 site.integrate.youragentcansuggestacorrectionwhen = 間違いがあると伝えたとき、エージェント自身がその作業をしたとき、または調べるように頼んだときに、エージェントは修正を提案できます。提案にはエージェントの名前が付き、ジャーナルの提案の一覧で待機します。そのまま承認することも、出来事の内容や名前を編集してから承認することも、閉じることもできます。承認すると、自分でできる修正と同じ処理が行われ、元に戻せます。2人が同一人物だとエージェントが提案したときは、どちらの名前を残すかを選びます。提案を承認すると、2人は統合されます。統合は元に戻せません。エージェントごとに、エージェントアプリで提案をオフにできます。すでに待機している提案は、確認できるようにそのまま残ります。
 
@@ -1924,7 +1924,7 @@ site.pagegallery.item03act1 = 本を開く
 
 site.pagegallery.item03act2 = PDFをダウンロード
 
-site.pagegallery.item03alt = 暗い読書机に置かれたデジタルの本"Apart, Not Untied"の見開き2ページ
+site.pagegallery.item03alt = 暗い読書机に置かれたデジタルの本「Apart, Not Untied」の見開き2ページ
 
 site.pagegallery.item03builder = Claudeが作成
 
@@ -1936,7 +1936,7 @@ site.pagegallery.item03title = 離れても、ほどけない
 
 site.pagegallery.item04act1 = 証拠を開く
 
-site.pagegallery.item04alt = 12の質問をジャーナルと照合した要約の表。状態の欄に"Found"と"Not found"があります
+site.pagegallery.item04alt = 12の質問をジャーナルと照合した要約の表。状態の欄に「Found」と「Not found」があります
 
 site.pagegallery.item04builder = Claudeが作成
 
@@ -1950,7 +1950,7 @@ site.pagegallery.item05act1 = Claude版を開く
 
 site.pagegallery.item05act2 = ChatGPT版を開く
 
-site.pagegallery.item05alt = "What moved my sleep and energy in 2025"という題の、雑誌風の暗い見出し。横に365夜の概日リズムの帯があります
+site.pagegallery.item05alt = 「What moved my sleep and energy in 2025」という題の、雑誌風の暗い見出し。横に365夜の概日リズムの帯があります
 
 site.pagegallery.item05builder = ClaudeとChatGPTが作成
 
@@ -1962,7 +1962,7 @@ site.pagegallery.item05title = 睡眠と活力
 
 site.pagegallery.item06act1 = 星座を開く
 
-site.pagegallery.item06alt = "You"と書かれた明るい中心のまわりに、名前付きの肖像が円形に並ぶ星座
+site.pagegallery.item06alt = 「You」と書かれた明るい中心のまわりに、名前付きの肖像が円形に並ぶ星座
 
 site.pagegallery.item06builder = Claudeが作成
 
@@ -2016,7 +2016,7 @@ site.pagegallery.item10act1 = 聴きながらノートを読む
 
 site.pagegallery.item10act2 = MP3をダウンロード
 
-site.pagegallery.item10alt = "The Week That Stopped"という題の番組ノートのページ。エピソードの概要の表があります
+site.pagegallery.item10alt = 「The Week That Stopped」という題の番組ノートのページ。エピソードの概要の表があります
 
 site.pagegallery.item10builder = 文章はClaude、音声はElevenLabs
 
@@ -2030,7 +2030,7 @@ site.pagegallery.item11act1 = Claude版を開く
 
 site.pagegallery.item11act2 = ChatGPT版を開く
 
-site.pagegallery.item11alt = 霜の降りた窓の下にある木の書き物机。火のついていないろうそくと、"2025, Wrapped"という題の開いたジャーナルが置かれています
+site.pagegallery.item11alt = 霜の降りた窓の下にある木の書き物机。火のついていないろうそくと、「2025, Wrapped」という題の開いたジャーナルが置かれています
 
 site.pagegallery.item11builder = ClaudeとChatGPTが作成
 
@@ -2042,7 +2042,7 @@ site.pagegallery.item11title = 2025年の総まとめ
 
 site.pagegallery.item12act1 = 約束を開く
 
-site.pagegallery.item12alt = "Promises kept"という題の、絞り込みできるリスト。取り消し線の付いた約束と、日付入りの引用があります
+site.pagegallery.item12alt = 「Promises kept」という題の、絞り込みできるリスト。取り消し線の付いた約束と、日付入りの引用があります
 
 site.pagegallery.item12builder = Claudeが作成
 
@@ -2054,7 +2054,7 @@ site.pagegallery.item12title = 守った約束
 
 site.pagegallery.item13act1 = ページを開く
 
-site.pagegallery.item13alt = "Keep in touch"という題のページ。Jacqueline FieldとGilbert Shakespeareの肖像のカードがあります
+site.pagegallery.item13alt = 「Keep in touch」という題のページ。Jacqueline FieldとGilbert Shakespeareの肖像のカードがあります
 
 site.pagegallery.item13builder = Claudeが作成
 
@@ -2068,7 +2068,7 @@ site.pagegallery.item14act1 = Claude版を開く
 
 site.pagegallery.item14act2 = ChatGPT版を開く
 
-site.pagegallery.item14alt = "Monday, 7 July"という題の、雑誌風のまとめのページ。人の名前のチップと、順に並んだ予定があります
+site.pagegallery.item14alt = 「Monday, 7 July」という題の、雑誌風のまとめのページ。人の名前のチップと、順に並んだ予定があります
 
 site.pagegallery.item14builder = ClaudeとChatGPTが作成
 
@@ -2108,7 +2108,7 @@ site.pagegallery.item19act1 = 資料を開く
 
 site.pagegallery.item19act2 = PDFをダウンロード
 
-site.pagegallery.item19alt = "The tooth, since the ninth of September"という題の、印刷用の1ページの資料。50日間のグラフがあります
+site.pagegallery.item19alt = 「The tooth, since the ninth of September」という題の、印刷用の1ページの資料。50日間のグラフがあります
 
 site.pagegallery.item19builder = Claudeが作成
 
@@ -2138,7 +2138,7 @@ site.pagegallery.item21title = 手に取れる1年
 
 site.pagegallery.item22act1 = 百科事典を開く
 
-site.pagegallery.item22alt = 百科事典"My 2025"の表紙ページ。1年のマス目と、サイドバーの索引があります
+site.pagegallery.item22alt = 百科事典「My 2025」の表紙ページ。1年のマス目と、サイドバーの索引があります
 
 site.pagegallery.item22builder = Claudeが作成
 
@@ -2164,7 +2164,7 @@ site.pagegallery.item23title = データの絵はがき
 
 site.pagegallery.item24act1 = アイデアの道筋を開く
 
-site.pagegallery.item24alt = 扇状に広げた写真が付いた2枚のカード。題は"Two Houses, Alike"と"The King and the Glass"
+site.pagegallery.item24alt = 扇状に広げた写真が付いた2枚のカード。題は「Two Houses, Alike」と「The King and the Glass」
 
 site.pagegallery.item24builder = Claudeが作成
 
@@ -2192,7 +2192,7 @@ site.pagegallery.item25title = すべての場面を点に
 
 site.pagegallery.item26act1 = 3つのものを開く
 
-site.pagegallery.item26alt = "The Yard After Hours"という題の、濃い藍色のフェスのポスター。出演者の名前が段ごとに大きさを変えて並んでいます
+site.pagegallery.item26alt = 「The Yard After Hours」という題の、濃い藍色のフェスのポスター。出演者の名前が段ごとに大きさを変えて並んでいます
 
 site.pagegallery.item26builder = ChatGPTが作成
 
@@ -2218,7 +2218,7 @@ site.pagegallery.item27title = 1年の地図
 
 site.pagegallery.item28act1 = フロー図を開く
 
-site.pagegallery.item28alt = "The rest is arithmetic"という題のクリーム色のフロー図。リボンが支出の各行と、金色の金箱の帯へ伸びています
+site.pagegallery.item28alt = 「The rest is arithmetic」という題のクリーム色のフロー図。リボンが支出の各行と、金色の金箱の帯へ伸びています
 
 site.pagegallery.item28builder = Claudeが作成
 
