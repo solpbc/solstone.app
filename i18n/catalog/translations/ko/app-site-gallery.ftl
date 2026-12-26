@@ -1350,7 +1350,7 @@ site.featuresdevices.yourtmuxsessionscomeintoyourjournal = 내 tmux 세션이 �
 
 site.featuresevidence.acallwitheachlineattributedto = 줄마다 화자가 지정된 통화
 
-site.featuresevidence.acallwithhisbrothertwovoices = 동생과 한 통화: 두 목소리, 각각 자신의 줄이 있음.
+site.featuresevidence.acallwithhisbrothertwovoices = 동생과 한 통화: 두 목소리, 각 줄에 해당 목소리가 표시됨.
 
 site.featuresevidence.ameetingsaccountintheowner.v2 = 소유자 본인의 말로 된 회의 내용, { $slot-1 }내가 수정함{ $slot-2 } 표시가 있음
 
@@ -1362,13 +1362,13 @@ site.featuresevidence.featuresremembering = { $slot-1 }기능{ $slot-2 } / 기�
 
 site.featuresevidence.fromademojournalwewrotea = 저희가 쓴 데모 저널에서 가져왔어요. 1595년, 윌리엄 셰익스피어의 1년을 2025년 날짜로 옮겨 다큐드라마 형식으로 쓴 저널이에요. { $slot-1 }저널 전체가 공개되어 있어서{ $slot-2 }, 이 화면들 뒤에 있는 날들을 읽어 볼 수 있어요.
 
-site.featuresevidence.howanimportedtranscriptkeepsitsown = 가져온 전사문이 자신의 말과 시각을 유지하는 방법
+site.featuresevidence.howanimportedtranscriptkeepsitsown = 가져온 전사문이 원래의 말과 시각을 유지하는 방법
 
 site.featuresevidence.howaquoteiscopiedexactly = 인용이 정확히 복사되는 방법
 
 site.featuresevidence.howyourjournalkeepswhatyouadd = 직접 추가한 것, 내 저널이 쓴 요약, 직접 수정한 것을 내 저널이 따로 보관하는 방법이에요.
 
-site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }가져온 전사문.{ $slot-2 } 말과 시각은 파일에서 와요. 흔한 형식 몇 가지는 알아보고, 그 밖의 것은 시각을 지어내지 않고 untimed로 표시해 통째로 가져와요. 내 저널은 주제와 배경을 추가할 수 있고, 그 밖에는 아무것도 추가하지 않아요.
+site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }가져온 전사문.{ $slot-2 } 말과 시각은 파일에서 와요. 흔한 형식 몇 가지는 알아보고, 그 밖의 것은 시각을 지어내지 않고 시각 정보 없음으로 표시해 통째로 가져와요. 내 저널은 주제와 배경을 추가할 수 있고, 그 밖에는 아무것도 추가하지 않아요.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } 및 { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }누가 무엇을 말했는지, 그리고 내 답이 그 줄에만 남는 이유{ $slot-8 }
 
@@ -1562,13 +1562,13 @@ site.integrate.asignedinagentstays = 로그인한 에이전트는 사용하는 �
 
 site.integrate.audioclipsneedtranscriptsandits = 오디오 클립에는 전사문 권한과 그 오디오 포함 옵션이 필요하고, { $slot-1 } 권한으로 부여돼요. 기존 전사문 연결에서도 이 옵션을 켜야 해요. 옵션이 있으면 { $slot-2 }, { $slot-3 } 도구가 내 저널에 녹음 파일이 아직 있는 구간에 { $slot-4 } 표시를 붙여요. 일부를 들으려면 단일 구간의 { $slot-5 } 값을 { $slot-7 } 매개변수와 함께 { $slot-6 } 도구에 전달하고, 필요하면 { $slot-8 }, { $slot-9 } 매개변수도 넣으세요. 클립은 따로 지정하지 않으면 구간의 시작부터 30초 동안이고, 60초를 넘는 일은 없어요. 녹음 파일을 디코딩해 새로 만든 16 kHz 모노 WAV이며, 원본 파일의 메타데이터는 전혀 들어 있지 않아요. { $slot-11 } 배열의 { $slot-12 } 위치에 MCP { $slot-10 } 블록으로 전송되거나, { $slot-14 } 매개변수를 전달하면 { $slot-13 } 필드에 base64로 전송돼요. { $slot-15 } 필드가 있으면 녹음 파일이 계속된다는 뜻이에요. 다음 부분을 들으려면 그 값을 { $slot-16 } 매개변수로 전달하세요. 녹음 파일이 둘 이상인 구간은 { $slot-17 } 값을 반환하고 { $slot-18 } 필드에 녹음 파일을 나열해요. 그중 하나를 { $slot-19 } 매개변수로 넣어 다시 호출하세요. 내 저널이 녹음 파일을 더 이상 보관하지 않으면 { $slot-20 } 필드에 { $slot-21 } 값이 나와요. 저널은 클립의 공개 링크를 만들지 않아요.
 
-site.integrate.calendarresultscarryajournallink = 검색과 가져오기의 캘린더 결과에는 일정이 있는 날, 또는 변경이 기록된 날로 가는 저널 링크가 있어요. 조용한 날이나 미래의 날이라도 마찬가지예요. { $slot-1 } 매개변수는 한 가지 버전만 남겨요. { $slot-2 } 값은 각 일정을 지금 상태로, 일정이 있는 날에 보여 주고, { $slot-3 } 값은 각 변경을 기록된 날에 보여 줘요. 이 매개변수가 없으면 둘 다 받아요. { $slot-4 } 매개변수는 이전 날짜를 기준으로 답할 수 있도록, 변경이 그날이나 그 이전에 기록된 캘린더 항목만 남겨요. 내 저널이 지금 담고 있는 것을 필터링할 뿐, 이후의 편집이나 삭제를 되짚어 재현하지는 않아요. 둘 다 캘린더 권한이 필요하고, 검색어 없이도 작동하며, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } 매개변수나 calendar가 아닌 종류와 함께 쓸 수 없어요.
+site.integrate.calendarresultscarryajournallink = 검색과 가져오기의 캘린더 결과에는 일정이 있는 날, 또는 변경이 기록된 날로 가는 저널 링크가 있어요. 조용한 날이나 미래의 날이라도 마찬가지예요. { $slot-1 } 매개변수는 한 가지 버전만 남겨요. { $slot-2 } 값은 각 일정을 지금 상태로, 일정이 있는 날에 보여 주고, { $slot-3 } 값은 각 변경을 기록된 날에 보여 줘요. 이 매개변수가 없으면 둘 다 받아요. { $slot-4 } 매개변수는 이전 날짜를 기준으로 답할 수 있도록, 변경이 그날이나 그 이전에 기록된 캘린더 항목만 남겨요. 내 저널이 지금 담고 있는 것을 필터링할 뿐, 이후의 편집이나 제거를 되짚어 재현하지는 않아요. 둘 다 캘린더 권한이 필요하고, 검색어 없이도 작동하며, { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } 매개변수나 calendar가 아닌 종류와 함께 쓸 수 없어요.
 
 site.integrate.chatgpt = { $slot-1 }
 
-site.integrate.chatgptadd = { $slot-1 }에서 플러그인을 열고 { $slot-2 }을 찾아 Set up { $slot-2 }을 선택하세요. 설정에 이름과 설명을 붙인 다음, { $slot-3 } 주소의 8자를 입력하세요
+site.integrate.chatgptadd = { $slot-1 }에서 플러그인을 열고 { $slot-2 }을 찾아 { $slot-2 } 설정을 선택하세요. 설정에 이름과 설명을 붙인 다음, { $slot-3 } 주소의 8자를 입력하세요
 
-site.integrate.chatgptauth = Continue를 선택하세요
+site.integrate.chatgptauth = 계속을 선택하세요
 
 site.integrate.choices = ChatGPT의 solstone 플러그인을 쓰려면 solstone.me 주소가 필요해요. 내 도메인을 통해 웹의 ChatGPT나 Claude를 연결할 수도 있어요. 에이전트가 내 저널과 같은 컴퓨터에서 실행되면 직접 연결할 수 있어요.
 
@@ -1588,7 +1588,7 @@ site.integrate.experiencesareyourjournalsthirdpersonaccounts = 경험은 주목�
 
 site.integrate.facetswithtranscriptsorbody = 요약과 함께 전사문, 메시지, glow, 거래, 화면 텍스트, 신체, 메모, 문서, 사진, 소셜 미디어 중 하나
 
-site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 }, { $slot-3 } 도구는 { $slot-4 } 매개변수도 받아요. 한 번의 호출로 참조를 최대 12개까지 읽어요. 각 항목은 전달한 순서대로 자신의 결과나 오류를 담아요. 항목이 일괄 처리 크기 제한에 도달하면 그 항목만 따로 읽으세요. { $slot-5 } 매개변수는 { $slot-6 } 값이 하나일 때만 사용하세요. { $slot-7 } 도구는 { $slot-8 } 매개변수를 받아 각 날짜 안에 { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } 또는 { $slot-13 } 요약을 담아요. { $slot-14 } 요약은 그 자리에 있거나 목소리가 들린 사람의 수를 알려 주고, 하루에 다른 사람을 최대 50명까지 담아요. 요약은 이 연결이 읽을 수 있는 것만 사용하고, 읽을 수 없는 종류에는 대신 안내가 나와요.
+site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 }, { $slot-3 } 도구는 { $slot-4 } 매개변수도 받아요. 한 번의 호출로 참조를 최대 12개까지 읽어요. 각 항목은 전달한 순서대로 해당 결과나 오류를 담아요. 항목이 일괄 처리 크기 제한에 도달하면 그 항목만 따로 읽으세요. { $slot-5 } 매개변수는 { $slot-6 } 값이 하나일 때만 사용하세요. { $slot-7 } 도구는 { $slot-8 } 매개변수를 받아 각 날짜 안에 { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } 또는 { $slot-13 } 요약을 담아요. { $slot-14 } 요약은 그 자리에 있거나 목소리가 들린 사람의 수를 알려 주고, 하루에 다른 사람을 최대 50명까지 담아요. 요약은 이 연결이 읽을 수 있는 것만 사용하고, 읽을 수 없는 종류에는 대신 안내가 나와요.
 
 site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = 신체의 경우, { $slot-1 } 매개변수는 내 저널이 담고 있는 것을 날짜마다 소스별로, 그리고 측정한 앱이나 기기별로 보여 줘요. { $slot-2 } 필드에는 걸음 수, 거리, 활동 칼로리가 있어요. { $slot-3 } 필드에는 잠자리에 든 시각, 깬 시각, 잠든 시간과 { $slot-4 } 필드가 있어요. 이 필드는 각 수면 단계의 시간이며, 깨어 있던 시간은 잠든 시간과 따로 표시돼요. { $slot-5 } 필드에는 안정 시 심박수, 심박 변이도, 심박수의 최저값, 최고값, 측정 횟수와 그날의 최저 심박수와 최고 심박수가 나온 시각이 있어요. 밤은 끝난 아침의 날짜에 놓이므로 전날 저녁의 일은 전날에 있고, 나뉜 밤에는 항목이 둘 이상일 수 있어요. 평균을 내거나, 비교하거나, 점수를 매기지 않아요. 내 저널이 읽을 수 없는 활동량 합계나 측정값은 안내로 표시돼요. 신체를 검색해 찾거나 { $slot-6 } 도구로 읽는 하루의 신체 문서는 같은 값과 범위, 걸음 수와 거리, 오른 층수의 일일 합계, { $slot-7 }와 { $slot-8 }의 수면 단계를 보여 줘요. 거기에서 { $slot-9 }의 일일 준비도, 수면, 활동 항목은 점수나 값 없이 이름만 나와요.
 
@@ -1596,7 +1596,7 @@ site.integrate.forexampletheparamsofafew = 예를 들어, 몇 가지 { $slot-2 }
 
 site.integrate.forpeopleincludelistsupto50aday = 사람의 경우, { $slot-1 } 매개변수는 그 자리에 있거나 목소리가 들린 다른 사람을 하루에 최대 50명까지 나열하고, { $slot-2 } 필드는 그날 더 있다는 뜻이에요. 첫 페이지에는 { $slot-3 } 필드도 반환해요. 전체 범위에 나온 다른 모든 사람과, 그 사람이 있었거나 목소리가 들린 날과 활동의 수예요. 가져온 사진에 나온 경우의 { $slot-4 }, { $slot-5 } 필드와, 두 사람씩 함께 있었던 날과 활동의 수인 { $slot-6 } 필드도 있어요. 활동 행은 가져온 사진에서 본 사람을 { $slot-7 } 필드에 나열하며, 화면 녹화와 가져온 스크린샷을 다루는 { $slot-8 } 필드와는 별개예요. { $slot-9 } 도구는 여러 패싯에 있는 사람을 한 번만 나열하고, 모든 패싯은 { $slot-10 } 필드에, 패싯별 참조는 { $slot-11 } 필드에 담아요. { $slot-12 } 매개변수를 전달하면 그렇지 않아요. { $slot-13 } 도구는 { $slot-14 } 매개변수로 개체를 최대 12개까지 받아요. 일괄 처리에서는 { $slot-15 } 필드가 각 프로필 사진이 어느 { $slot-16 } 블록에 있는지 알려 줘요.
 
-site.integrate.forphotosincludelistsupto50aday = 사진의 경우, { $slot-1 } 매개변수는 하루에 최대 50장을 이른 시각부터 나열해요. 각 사진에는 시각을 알면 { $slot-2 } 필드, 있으면 { $slot-3 } 필드, 그리고 설명이 있어요. { $slot-4 } 필드는 하루에 50장이 넘는다는 뜻이고, { $slot-5 } 필드는 범위의 개수가 불완전하다는 뜻이에요. 나머지는 { $slot-6 } 도구로 찾아요. { $slot-7 }, { $slot-8 } 도구의 사진 결과에도 { $slot-9 }, { $slot-10 } 필드가 있어요. { $slot-11 } 도구는 { $slot-12 } 매개변수를 받아요. 기본값인 { $slot-13 } 값은 긴 변이 최대 1024픽셀이고, { $slot-14 } 값은 긴 변이 최대 320픽셀로 격자, 한눈에 보기, 일괄 처리에 써요.
+site.integrate.forphotosincludelistsupto50aday = 사진의 경우, { $slot-1 } 매개변수는 하루에 최대 50장을 이른 시각부터 나열해요. 각 사진에는 시각을 알면 { $slot-2 } 필드, 있으면 { $slot-3 } 필드, 그리고 설명이 있어요. { $slot-4 } 필드는 하루에 50장이 넘는다는 뜻이고, { $slot-5 } 필드는 범위의 개수가 불완전하다는 뜻이에요. 나머지는 { $slot-6 } 도구로 찾아요. { $slot-7 }, { $slot-8 } 도구의 사진 결과에도 { $slot-9 }, { $slot-10 } 필드가 있어요. { $slot-11 } 도구는 { $slot-12 } 매개변수를 받아요. 기본값인 { $slot-13 } 값은 긴 변이 최대 1024픽셀이고, { $slot-14 } 값은 긴 변이 최대 320픽셀로 그리드, 한눈에 보기, 일괄 처리에 써요.
 
 site.integrate.forplacesincludelistsupto50aday = 장소의 경우, { $slot-1 } 매개변수는 하루에 방문, 머문 곳, 이어진 위치 지점을 최대 50개까지 나열하고, 각각 { $slot-3 } 도구로 전부 읽을 수 있는 { $slot-2 } 값이 있어요. { $slot-4 } 도구와, { $slot-6 } 매개변수에 places를 넣은 { $slot-5 } 도구는 첫 페이지에 { $slot-7 } 값과 내 장소도 반환해요. 장소마다 나온 날의 수, 방문하고 머문 횟수, 알려진 시간의 합계가 있어요. 장소를 검색하면 하루에 결과 하나를 반환해요. 이 모든 결과에는 직접 고른 대로 정확한 좌표, 약 1 km 격자 칸, 또는 이름만 담겨요. 카메라가 찍은 장소와 시각을 남긴 사진을 가져오면 그 순간의 방문 지점이 하나 추가돼요. 시작 시각과 종료 시각이 같으므로, 사진 한 장이 머문 곳으로 읽히는 일은 없어요.
 
@@ -1620,7 +1620,7 @@ site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 },
 
 site.integrate.listactivitiesbydayorinclusivedate = 활동을 하루 또는 시작일과 종료일을 포함한 날짜 범위로 나열하며, 패싯, 종류, 소스, 시각, 길이, 참여자, 개체, 참조를 함께 보여 줘요. 장소 권한이 있으면 활동에 장소가 있을 때 직접 고른 상세 수준으로 그 장소도 담아요. 가져온 사진에서 본 사람은 화면에 나온 사람과 따로 나열해요. 여러 패싯에 있는 활동은 한 번만 나열하고, 나머지 패싯은 { $slot-1 } 필드에 담아요. 사람이나 개체, 참여한 방식, 또는 reading이나 meeting 같은 활동 유형으로 필터링할 수 있어요. 요청한 열만 반환하거나, 나열하는 대신 활동의 개수를 셀 수도 있어요.
 
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } 도구는 대신 자신의 행을 필터링하며, { $slot-2 }, { $slot-3 } 매개변수가 없어요. { $slot-4 }, { $slot-5 } 매개변수는 이름이나 참조를 받아요. 개체는 사람, 프로젝트, 책, 장소 또는 내 저널이 보관하는 다른 무엇이든 될 수 있고, 이 연결이 읽을 수 있는 모든 패싯에서 일치 여부를 확인해요. { $slot-6 } 매개변수는 나열한 참여 방식만 남겨요: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } 또는 { $slot-12 }. { $slot-13 } 매개변수는 reading이나 meeting 같은 활동 유형 하나 또는 최대 20개의 목록을 받아요. { $slot-14 } 매개변수를 true로 설정하면 여러 활동을 한꺼번에 읽기 좋은 짧은 행을 반환해요. 각 활동의 제목, 패싯, 날짜, 시작 시각, 길이, 종류, 소스, 참조, 링크, 다른 패싯과 { $slot-15 } 필드만 담겨요. { $slot-15 } 필드가 있는 행에는 이 연결이 읽을 수 있는 소스가 없으므로, { $slot-16 } 도구는 그 행에 대해 아무것도 반환하지 않아요.
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } 도구는 대신 자체 행을 필터링하며, { $slot-2 }, { $slot-3 } 매개변수가 없어요. { $slot-4 }, { $slot-5 } 매개변수는 이름이나 참조를 받아요. 개체는 사람, 프로젝트, 책, 장소 또는 내 저널이 보관하는 다른 무엇이든 될 수 있고, 이 연결이 읽을 수 있는 모든 패싯에서 일치 여부를 확인해요. { $slot-6 } 매개변수는 나열한 참여 방식만 남겨요: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } 또는 { $slot-12 }. { $slot-13 } 매개변수는 reading이나 meeting 같은 활동 유형 하나 또는 최대 20개를 담은 목록을 받아요. { $slot-14 } 매개변수를 true로 설정하면 여러 활동을 한꺼번에 읽기 좋은 짧은 행을 반환해요. 각 활동의 제목, 패싯, 날짜, 시작 시각, 길이, 종류, 소스, 참조, 링크, 다른 패싯과 { $slot-15 } 필드만 담겨요. { $slot-15 } 필드가 있는 행에는 이 연결이 읽을 수 있는 소스가 없으므로, { $slot-16 } 도구는 그 행에 대해 아무것도 반환하지 않아요.
 
 site.integrate.listactivitiespagination = { $slot-1 } 매개변수가 없으면 { $slot-2 } 도구의 페이지마다 활동 목록 앞에 { $slot-3 }, { $slot-4 } 필드가 있어, 그 페이지에 담긴 활동 수와 서로 다른 날의 수를 알려 줘요. { $slot-5 } 필드는 { $slot-6 } 값으로 다음 페이지를 읽을 수 있는지 알려 주고, { $slot-7 } 필드는 페이지가 더 남아 있을 때만 { $slot-8 } 값이 돼요.
 
@@ -1658,7 +1658,7 @@ site.integrate.peopleyoucorrespondedwithinmessagesoremail = 메시지나 이메�
 
 site.integrate.picturesfromfetchandgettranscript = { $slot-1 }, { $slot-2 } 도구의 사진은 { $slot-4 } 배열 안에 MCP { $slot-3 } 블록으로 들어와요. 픽셀만으로 다시 만든 JPEG이고 긴 변이 최대 1024픽셀이어서, 카메라 세부 정보나 위치는 함께 전달되지 않아요. 연결이 사진을 읽을 수 있으면 가져온 사진에 대한 { $slot-5 } 결과에 그 사진이 추가되고, { $slot-6 } 필드에 { $slot-7 } 값이 너비, 높이와 함께 나와요. 내 저널에 원본이 더 이상 없으면 { $slot-8 } 값이 나와요. 일괄 처리에서는 { $slot-9 } 필드가 항목의 사진이 어느 { $slot-10 } 블록에 있는지 알려 줘요.
 
-site.integrate.placeshasthreedetaillevels = 장소 권한에는 내 저널 전체가 필요하고, 상세 수준은 세 가지예요. 정확한 위치는 장소를 켤 때의 기본값이며 좌표를 제공해요. 약 1 km 구역은 정확한 좌표 대신 약 1 km 격자 칸을 제공해요. 이름만은 좌표나 격자 칸 없이 장소 이름, 지역 이름, 시각을 제공해요. 에이전트를 연결할 때, 에이전트 화면에서, 또는 { $slot-2 }, { $slot-3 }, { $slot-4 } 중 하나를 넣은 { $slot-1 } 명령으로 고르세요. 이 선택 항목이 생기기 전에 장소 권한이 있던 연결은 직접 변경할 때까지 이름만으로 유지되고, 숨긴 장소는 모든 수준에서 제외돼요.
+site.integrate.placeshasthreedetaillevels = 장소 권한에는 내 저널 전체가 필요하고, 상세 수준은 세 가지예요. 정확한 위치는 장소를 켤 때의 기본값이며 좌표를 제공해요. 약 1 km 구역은 정확한 좌표 대신 약 1 km 격자 칸을 제공해요. 이름만은 좌표나 격자 칸 없이 장소 이름, 구역 이름, 시각을 제공해요. 에이전트를 연결할 때, 에이전트 화면에서, 또는 { $slot-2 }, { $slot-3 }, { $slot-4 } 중 하나를 넣은 { $slot-1 } 명령으로 고르세요. 이 선택 항목이 생기기 전에 장소 권한이 있던 연결은 직접 변경할 때까지 이름만으로 유지되고, 숨긴 장소는 모든 수준에서 제외돼요.
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: 동적 클라이언트 등록, 또는 클라이언트 ID 메타데이터 문서(직접 소유한 { $slot-2 } URL을 { $slot-3 } 값으로 사용)
 
@@ -1760,7 +1760,7 @@ site.integrate.youragentcansuggestacorrectionwhen = 에이전트는 무언가 �
 
 site.integrate.yourclientsignsinthewaythe = 클라이언트는 위의 에이전트와 같은 방식으로 로그인해요. 각 경로는 자체 로그인을 호스팅해요:
 
-site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }내 저널 전체{ $slot-2 }: 지금 있는 모든 것과 나중에 추가되는 모든 것이며, 나중에 만드는 패싯도 포함돼요.{ $slot-3 }{ $slot-4 }내가 선택한 패싯만{ $slot-5 }: 선택한 패싯만이며, 패싯이 늘어나는 내용도 따라가요. 나중에 만드는 패싯은 포함되지 않아요.
+site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }내 저널 전체{ $slot-2 }: 지금 있는 모든 것과 나중에 추가되는 모든 것이며, 나중에 만드는 패싯도 포함돼요.{ $slot-3 }{ $slot-4 }내가 선택한 패싯만{ $slot-5 }: 선택한 패싯만이며, 그 패싯들에 새로 쌓이는 내용도 계속 포함돼요. 나중에 만드는 패싯은 포함되지 않아요.
 
 site.llms.docs = 문서
 
@@ -1786,7 +1786,7 @@ site.llmstxt.blog = [블로그]({ $slot-1 } { $slot-2 }, 저널, 앱과 그 작�
 
 site.llmstxt.brandhttpssolstoneappbrandthesolstone = [브랜드]({ $slot-1 } { $slot-2 } 로고, 로고 조합, 앱 아이콘, 색상, 단어. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요.
 
-site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [브랜드 시스템]({ $slot-1 } { $slot-2 } 브랜드의 나머지: 숫자, 정해진 팔레트, 한 가지 선 굵기, 태양 장치, 배경 면, 하루 중 시간대별 로고, 단어, 이름을 붙인 텍스트 스타일.
+site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [브랜드 시스템]({ $slot-1 } { $slot-2 } 브랜드의 나머지: 숫자, 정해진 팔레트, 한 가지 선 굵기, 태양 계기, 배경 면, 하루 중 시간대별 로고, 단어, 이름을 붙인 텍스트 스타일.
 
 site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [dayground]({ $slot-1 } 시간대에 따라 달라지는 { $slot-2 } 배경. 저널을 바탕으로 소유자를 위해 무언가를 만드는 에이전트를 위한 전체 명세, 참조 엔진, 테스트 수치. 일반 텍스트: { $slot-3 }
 
@@ -1910,7 +1910,7 @@ site.pagegallery.heading = 저널로 만든 것
 
 site.pagegallery.item02act1 = 픽셀로 본 1년 열기
 
-site.pagegallery.item02alt = 2주 단위 기분 곡선 위에 날마다 색칠한 칸이 있는 열두 달 격자
+site.pagegallery.item02alt = 2주 단위 기분 곡선 위에 날마다 색칠한 칸이 있는 열두 달 그리드
 
 site.pagegallery.item02builder = Claude가 만듦
 
@@ -2060,7 +2060,7 @@ site.pagegallery.item13builder = Claude가 만듦
 
 site.pagegallery.item13format = 인터랙티브 페이지
 
-site.pagegallery.item13hook = 윌리엄이 올해 초 많은 시간을 함께 보냈지만 가을부터 소식이 뜸해진 열 사람을 맥락, 날짜와 함께 보여 줘요.
+site.pagegallery.item13hook = 윌리엄이 그해 초 많은 시간을 함께 보냈지만 가을부터 소식이 뜸해진 열 사람을 맥락, 날짜와 함께 보여 줘요.
 
 site.pagegallery.item13title = 연락하고 지내기
 
@@ -2138,7 +2138,7 @@ site.pagegallery.item21title = 손에 쥘 수 있는 1년
 
 site.pagegallery.item22act1 = 백과사전 열기
 
-site.pagegallery.item22alt = 1년 격자와 사이드바 색인이 있는 "My 2025" 백과사전의 첫 페이지
+site.pagegallery.item22alt = 1년 그리드와 사이드바 색인이 있는 "My 2025" 백과사전의 첫 페이지
 
 site.pagegallery.item22builder = Claude가 만듦
 
@@ -2342,7 +2342,7 @@ site.pageindex.optionalservices = 선택 서비스
 
 site.pageindex.oryourownamodelonyour = { $slot-1 }또는 직접 운영:{ $slot-2 } 기본값인 내 컴퓨터의 모델, 또는 직접 준비한 모델.
 
-site.pageindex.oryourownanystoragebucketyou = { $slot-1 }또는 직접 운영:{ $slot-2 } 직접 고른 스토리지 버킷 어느 것이나.
+site.pageindex.oryourownanystoragebucketyou = { $slot-1 }또는 직접 운영:{ $slot-2 } 직접 고른 저장소 버킷 어느 것이나.
 
 site.pageindex.oryourownatunnelthatonly = { $slot-1 }또는 직접 운영:{ $slot-2 } 바이트를 통과시키기만 하는 터널.
 
@@ -2372,7 +2372,7 @@ site.pageindex.thepeopleandprojectsinyourdays = 내 하루하루에 있는 사�
 
 site.pageindex.theresnotelemetrynoanalyticsvendor = 원격 분석도, 이용 행태 분석 업체도, 행동 추적도 없어요. { $slot-1 }이 스스로 외부에 연결하는 것은 업데이트, 모델, 도구를 가져올 때뿐이고, 이때는 여느 웹사이트를 방문할 때와 같은 종류의 로그가 남아요. { $slot-2 }개인정보 처리방침{ $slot-3 }
 
-site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 기기 밖에서, { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어로 하는 생각이에요. 내용은 보관하지 않아요.
+site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 기기 밖에서, { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어로 하는 생각 작업이에요. 내용은 보관하지 않아요.
 
 site.pageindex.throughatunnelofyourownor = 직접 운영하는 터널을 통해, 또는 { $slot-1 }를 통해.
 
@@ -2452,7 +2452,7 @@ site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **
 
 site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** 저널은 자체 인터프리터나 패키지 관리자 없이 독립된 트리 하나로 제공돼요. 이 트리는 { $slot-2 } 명령을 PATH에 넣고, 기본 로컬 전사 보조 프로그램을 위해 시스템의 { $slot-3 } 런타임({ $slot-4 })이 필요해요.
 
-site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** 저널 앱은 저널을 실행하는 유일한 지원 방법이에요. 두 번째 명령줄 런타임, PATH 래퍼, launchd 서비스를 설치하지 않아요. 저널 앱과 { $slot-1 } 앱은 별개의 앱이고, 각자 자신의 업데이트를 처리해요.
+site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** 저널 앱은 저널을 실행하는 유일한 지원 방법이에요. 두 번째 명령줄 런타임, PATH 래퍼, launchd 서비스를 설치하지 않아요. 저널 앱과 { $slot-1 } 앱은 별개의 앱이고, 각자 자체 업데이트를 처리해요.
 
 site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **mac의 이전 명령줄 설치에서 옮기기:** 저널 앱을 설치하고 여세요. 저널 앱은 넘겨받을 설치를 검증할 수 있을 때만 기존 저널을 넘겨받아요. 분명하지 않은 점이 있으면 중지하고, 확인이 필요한 것을 소유자에게 알려요. 저널은 있던 자리에 그대로 있어요. 자세한 내용: { $slot-1 }
 
