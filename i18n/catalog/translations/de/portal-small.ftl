@@ -318,6 +318,8 @@ account.cancel.email = E-Mail
 
 account.cancel.name = Name
 
+account.checkout.onthispage = auf dieser Seite
+
 account.closurebackup.keptafterclose = nachdem deine Anmeldung geschlossen wurde, kannst du eine aufbewahrte Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst.
 
 account.closurebackup.keptreclaim = nachdem deine Anmeldung geschlossen wurde, kannst du die Sicherung zurückholen, indem du eine E-Mail-Adresse deiner Anmeldung bestätigst. dadurch werden weder deine Anmeldung noch ein Abo wieder geöffnet.

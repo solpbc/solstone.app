@@ -334,6 +334,8 @@ account.cancel.email = email
 
 account.cancel.name = nama
 
+account.checkout.onthispage = di halaman ini
+
 account.closurebackup.keptafterclose = setelah akses masuk Anda ditutup, Anda dapat mengambil kembali cadangan yang disimpan dengan mengonfirmasi email pada akses masuk Anda.
 
 account.closurebackup.keptreclaim = setelah akses masuk Anda ditutup, Anda dapat mengambilnya kembali dengan mengonfirmasi email pada akses masuk Anda. tindakan itu tidak membuka kembali akses masuk Anda atau langganan apa pun.

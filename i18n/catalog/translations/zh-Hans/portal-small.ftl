@@ -318,6 +318,8 @@ account.cancel.email = 电子邮件
 
 account.cancel.name = 名称
 
+account.checkout.onthispage = 在本页
+
 account.closurebackup.keptafterclose = 你的这项登录关闭后，验证曾关联到它的电子邮件地址，就能取回保留的备份。
 
 account.closurebackup.keptreclaim = 你的这项登录关闭后，验证曾关联到它的电子邮件地址，就能取回这份备份。这不会重新开启这项登录，也不会恢复任何订阅。

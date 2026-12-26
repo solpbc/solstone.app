@@ -318,6 +318,8 @@ account.cancel.email = ईमेल पता
 
 account.cancel.name = नाम
 
+account.checkout.onthispage = इस पेज पर
+
 account.closurebackup.keptafterclose = साइन-इन रिकॉर्ड बंद होने के बाद, उससे जुड़े ईमेल पते की पुष्टि से बचाकर रखा गया बैकअप वापस मिल सकता है।
 
 account.closurebackup.keptreclaim = साइन-इन रिकॉर्ड बंद होने के बाद, उससे जुड़े ईमेल पते की पुष्टि से यह वापस मिल सकता है। इससे आपका साइन-इन रिकॉर्ड या कोई सदस्यता फिर से नहीं खुलेगी।

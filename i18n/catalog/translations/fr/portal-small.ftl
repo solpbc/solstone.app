@@ -318,6 +318,8 @@ account.cancel.email = adresse e-mail
 
 account.cancel.name = nom
 
+account.checkout.onthispage = sur cette page
+
 account.closurebackup.keptafterclose = après la fermeture de ta connexion, tu peux récupérer une sauvegarde conservée en confirmant une adresse e-mail associée à ta connexion.
 
 account.closurebackup.keptreclaim = après la fermeture de ta connexion, tu peux la récupérer en confirmant une adresse e-mail associée à ta connexion. cela ne rouvre ni ta connexion ni aucun abonnement.

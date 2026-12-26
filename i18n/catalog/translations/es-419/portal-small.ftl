@@ -92,6 +92,8 @@ account.cancel.email = correo
 
 account.cancel.name = nombre
 
+account.checkout.onthispage = en esta página
+
 account.credentialchange.emailverifiednowverifyyourpasskeytoo = correo verificado. ahora verifica también tu llave de acceso.
 
 account.credentialchange.passkeycouldntbeverified = no se pudo verificar la llave de acceso

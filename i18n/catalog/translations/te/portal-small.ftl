@@ -92,6 +92,8 @@ account.cancel.email = ఈమెయిల్
 
 account.cancel.name = పేరు
 
+account.checkout.onthispage = ఈ పేజీలో
+
 account.credentialchange.emailverifiednowverifyyourpasskeytoo = ఈమెయిల్ ధృవీకరించబడింది. ఇప్పుడు మీ పాస్‌కీని కూడా ధృవీకరించండి.
 
 account.credentialchange.passkeycouldntbeverified = పాస్‌కీని ధృవీకరించడం సాధ్యం కాలేదు.

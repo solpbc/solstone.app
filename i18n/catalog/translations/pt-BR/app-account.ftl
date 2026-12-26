@@ -334,6 +334,8 @@ account.cancel.email = e-mail
 
 account.cancel.name = nome
 
+account.checkout.onthispage = nesta página
+
 account.closurebackup.keptafterclose = depois que seu acesso fechar, você pode recuperar um backup mantido confirmando um e-mail no seu acesso.
 
 account.closurebackup.keptreclaim = depois que seu acesso fechar, você pode recuperá-lo confirmando um e-mail no seu acesso. isso não reabre seu acesso nem qualquer assinatura.
