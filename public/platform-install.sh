@@ -4,7 +4,7 @@
 # Copyright (c) 2026 sol pbc
 
 
-INSTALLER_REVISION=30
+INSTALLER_REVISION=31
 EMBEDDED_MIN_INSTALLER_REVISION=20
 TEST_SEAM=0
 
@@ -2040,16 +2040,13 @@ native_recovery() {
 }
 
 is_headless_session() {
-    [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ] || return 1
-    if ! command -v loginctl >/dev/null 2>&1; then
-        return 0
+    if [ -n "${DISPLAY:-}" ] || [ -n "${WAYLAND_DISPLAY:-}" ]; then
+        return 1
     fi
-    disp_val=$(loginctl show-user "$(id -un)" -p Display --value 2>/dev/null)
-    ret=$?
-    if [ "$ret" -ne 0 ] || [ -z "$disp_val" ]; then
-        return 0
+    if systemctl is-active --quiet display-manager.service 2>/dev/null; then
+        return 1
     fi
-    return 1
+    return 0
 }
 
 print_tmux_remedy() {
