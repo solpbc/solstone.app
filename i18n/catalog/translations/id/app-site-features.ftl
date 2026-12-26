@@ -1,3 +1,5 @@
+site.blog.current = mencari petunjuk terkini?
+
 site.branddayground.abrowserdrawsthemidnightshoweras = browser menggambar hujan meteor tengah malam sebagai jejak diam. tombol ini memutar kilatan sinarnya seperti yang dilakukan aplikasi { $slot-1 } di perangkat apple.
 
 site.branddayground.appearance = tampilan
@@ -276,7 +278,7 @@ site.brandlogo.sameirrationaloffset = offset irasional yang sama
 
 site.brandlogo.sametipsamebasesame33arc = ujung yang sama · pangkal yang sama · busur 33° yang sama
 
-site.brandlogo.selectedaligneddistinctringsollogo = logo sol cincin terpisah sejajar yang dipilih
+site.brandlogo.selectedaligneddistinctringsollogo = logo solstone cincin terpisah sejajar yang dipilih
 
 site.brandlogo.selectedcurve = kurva terpilih
 
@@ -308,7 +310,7 @@ site.brandlogo.theairbetweenrayandring = celah antara sinar dan cincin
 
 site.brandlogo.thealigneddistinctring = cincin terpisah{ $slot-1 }yang sejajar.
 
-site.brandlogo.thealigneddistinctringsollogoconstruction = cincin terpisah yang sejajar · konstruksi logo sol
+site.brandlogo.thealigneddistinctringsollogoconstruction = cincin terpisah yang sejajar · konstruksi logo solstone
 
 site.brandlogo.theanchorsstayfixedthesideslean = titik jangkar tetap. sisi-sisinya condong ke dalam.
 
@@ -538,11 +540,17 @@ site.download.applesiliconm1ornewermacos15 = apple silicon (M1 atau lebih baru){
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
+site.download.bundled = aplikasi apple watch sudah termasuk dalam aplikasi iphone.
+
 site.download.checkitsourstrustsolstoneapp = pastikan ini dari kami: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } menjelaskan catatan bertanda tangan yang kami terbitkan, termasuk rilis jurnal di mac, { $slot-4 }, dan { $slot-5 }. di { $slot-6 }, { $slot-7 }repositori apt, dnf, dan zypper{ $slot-8 } ditandatangani dengan kunci OpenPGP kami ({ $slot-9 }); kunci berformat armored di { $slot-10 } memiliki file pendamping { $slot-11 } yang ditandatangani oleh kunci rilis platform kami ({ $slot-12 }).
+
+site.download.companions = jam tangan dan ekstensi browser
 
 site.download.linuxappguide = panduan aplikasi { $slot-1 }
 
 site.download.onyourphoneortabletsolstoneon = di ponsel atau tablet? { $slot-1 }{ $slot-2 } di ponsel atau tablet Anda →{ $slot-3 }
+
+site.download.pair = dapatkan aplikasi ponsel dan aplikasi wear os keduanya dari Google Play, atau dapatkan keduanya langsung dari kami.
 
 site.download.signedbysolpbcminisignandopenpgp = ditandatangani oleh { $slot-1 } ({ $slot-2 } dan OpenPGP), diperiksa oleh install.sh, apt, dnf, dan zypper
 
@@ -706,7 +714,7 @@ site.features.connectgmailoranotherimapmailbox = hubungkan { $slot-1 }, akun Out
 
 site.features.connectgranolawithyourownpersonalapi = hubungkan { $slot-1 } dengan kunci API pribadi Anda sendiri, yang disertakan dalam { $slot-2 } Business dan Enterprise. rapat Anda masuk bersama transkrip, ringkasan, dan catatan pribadinya, dan rapat baru maupun yang diedit menyusul dalam satu jam. jurnal Anda menggunakan kunci tersebut hanya untuk membaca rapat Anda dari { $slot-3 }.
 
-site.features.deletearecordinganimportora = hapus rekaman, { $slot-1 }impor{ $slot-2 }, atau rentang waktu, dan semuanya masuk ke Tong Sampah. satu rentang waktu menghapus semua yang ada pada rentang itu. jurnal Anda menulis ulang aktivitasnya serta tulisan tentang hari dan minggu itu dari apa yang tersisa. di mac dan { $slot-3 }, saat Anda menghapus permanen dari Tong Sampah, Anda juga dapat menghapusnya dari { $slot-4 }cadangan Anda{ $slot-5 }, sehingga pemulihan tidak dapat mengembalikannya.
+site.features.deletearecordinganimportora = hapus rekaman, { $slot-1 }impor{ $slot-2 }, atau rentang waktu, dan semuanya masuk ke tong sampah. satu rentang waktu menghapus semua yang ada pada rentang itu. jurnal Anda menulis ulang aktivitasnya serta tulisan tentang hari dan minggu itu dari apa yang tersisa. di mac dan { $slot-3 }, saat Anda menghapus permanen dari tong sampah, Anda juga dapat menghapusnya dari { $slot-4 }cadangan Anda{ $slot-5 }, sehingga pemulihan tidak dapat mengembalikannya.
 
 site.features.deletingreacheswhatwasmadefromit = penghapusan menjangkau apa yang dibuat darinya{ $slot-1 }#{ $slot-2 }
 
@@ -744,11 +752,21 @@ site.features.foreachagentchoosewhatitmay = untuk setiap agen, { $slot-1 }pilih 
 
 site.features.garminwhere = Garmin
 
+site.features.glowbody = buka glow untuk mengucapkan pikiran atau mengetiknya ke jurnal Anda.
+
+site.features.glowlink = cara membuka glow
+
+site.features.glowtitle = glow
+
 site.features.howanagentreachesyourjournal = cara agen terhubung ke jurnal Anda.
 
 site.features.howlongoriginalmediaiskept = berapa lama media asli disimpan.
 
+site.features.importbody = buka impor di jurnal Anda. pilih LinkedIn untuk ekspor LinkedIn Anda atau Facebook untuk obrolan Messenger di ekspor Facebook Anda, lalu unggah file ZIP tersebut.
+
 site.features.importedtranscriptskeeptheirownwordsand = transkrip yang diimpor mempertahankan kata-kata dan waktunya sendiri{ $slot-1 }#{ $slot-2 }
+
+site.features.importtitle = LinkedIn dan Messenger
 
 site.features.ittakesinthewordsona.v2 = ekstensi ini menerima kata-kata di halaman dan perubahannya, dan semuanya masuk ke jurnal Anda. ekstensi ini membuang kata pencarian dan detail masuk dari alamat web, dan tidak pernah berjalan di jendela pribadi.
 
@@ -769,6 +787,10 @@ site.features.linksthatopenyourjournalatthe = tautan yang membuka jurnal Anda di
 site.features.listinginside = di dalam
 
 site.features.localconfidentialprocessingoryourownmodel = lokal, pemrosesan rahasia, atau model Anda sendiri. lokal aktif.
+
+site.features.locationbody = aktifkan lokasi di ponsel Anda untuk mengingat di mana Anda pernah berada.
+
+site.features.locationtitle = lokasi
 
 site.features.lockbody = atur PIN untuk dasbor Anda, atau buka dengan sidik jari, wajah, atau kata sandi di mac, windows, android, iphone, dan ipad. ini untuk berjaga jika seseorang mengambil ponsel Anda atau duduk di depan komputer Anda. apa yang Anda bagikan tetap masuk ke jurnal Anda, dan agen Anda tetap bekerja.
 
@@ -828,11 +850,15 @@ site.features.reachyourjournalfromanywhereonanyxfeca493e = terhubung ke jurnal A
 
 site.features.readthemdeletethemandtheystay = baca, hapus, dan kenangan itu tetap terhapus.
 
+site.features.related = juga ada di jurnal Anda
+
 site.features.releasesaresignedmostarepubliclyrecorded = { $slot-1 }rilis{ $slot-2 } ditandatangani, sebagian besar { $slot-3 }dicatat secara publik{ $slot-4 }, dan { $slot-5 }penginstal { $slot-6 }{ $slot-7 } tidak akan berjalan tanpa memeriksa tanda tangan.
 
 site.features.releasesyoucancheck = rilis yang dapat Anda periksa{ $slot-1 }#{ $slot-2 }
 
 site.features.remembering = mengingat
+
+site.features.reset = bersihkan filter
 
 site.features.saidbyyoutheweekof30 = diucapkan oleh Anda, minggu mulai 30 November.
 
@@ -890,7 +916,9 @@ site.features.seeitinajournaltheways = lihat di jurnal: cara agen terhubung ke j
 
 site.features.seeitinajournalyourjournal.v2 = lihat di jurnal: cerita jurnal Anda tentang catatan dari vault { $slot-1 }
 
-site.features.sharingbody = bagikan pengalaman dari jurnal Anda kepada seseorang atau grup melalui Atmosphere. pilih apa yang ikut serta, kecualikan orang, tempat, atau momen tertentu, dan pratinjau sebelum dikirim. apa yang dibagikan orang lain kepada Anda tetap terpisah dari kenangan Anda sendiri, dan apa yang Anda bagikan berpindah antara jurnal Anda dan host Atmosphere, tidak pernah melalui sol pbc.
+site.features.sharingbody = bagikan salinan pengalaman kepada seseorang atau grup di Atmosphere. pilih apa yang ikut serta dan pratinjau sebelum dikirim. orang yang menjalankan server akun-akun yang terlibat juga dapat membaca salinan yang dibagikan.
+
+site.features.sharingguide = cara kerja berbagi
 
 site.features.sharinghead = bagikan pengalaman dengan orang yang Anda pilih
 
@@ -917,6 +945,8 @@ site.features.sourceshead = setiap sumber memiliki sakelarnya sendiri
 site.features.sourcesondevicesyoulivewith = sumber di perangkat yang Anda gunakan sehari-hari
 
 site.features.sourcespeek = lihat di aplikasi: kontrol sumber di aplikasi { $slot-1 } untuk { $slot-2 }
+
+site.features.storebuilds = di iphone dan ipad, bahasa Portugis Brasil ada di TestFlight. versi App Store belum menyertakannya.
 
 site.features.streamingvideostepsaside = video streaming dilewati{ $slot-1 }#{ $slot-2 }
 
@@ -1008,6 +1038,10 @@ site.features.thinkinghappenswhereyouchoose = pemikiran berlangsung di tempat pi
 
 site.features.thinkinghappenswhereyouchoosexba0a0c37 = pemikiran berlangsung di tempat pilihan Anda{ $slot-1 }#{ $slot-2 }
 
+site.features.tilebody = agen dapat menyarankan petak untuk jurnal Anda. Anda yang memutuskan apakah akan menambahkannya.
+
+site.features.tiletitle = petak
+
 site.features.toptenfeatures = sepuluh fitur utama
 
 site.features.toyourownstorageorstoragesol = ke penyimpanan Anda sendiri atau penyimpanan yang dioperasikan { $slot-1 }, dengan kunci pemulihan yang Anda simpan.
@@ -1023,6 +1057,8 @@ site.features.turnonterminalandyourtmuxsessions = setelah terminal diaktifkan, s
 site.features.twoiconstwocolorsandtwowords = dua ikon, dua warna, dan dua kata, yang terikat secara kriptografis, untuk verifikasi visual cepat.
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = dua ikon, dua warna, dan dua kata, dihitung di perangkat Anda sendiri. jika seseorang menukar { $slot-1 }tautan pemasangan{ $slot-2 } Anda, Anda akan melihat tanda yang bukan milik Anda.
+
+site.features.watchbuilds = unduhan langsung untuk wear os mungkin lebih baru daripada versi di Google Play.
 
 site.features.whatadevicetookinthathasn = apa yang diterima perangkat dan belum masuk ke jurnal akan dikirim ke jurnal yang Anda pasangkan berikutnya, setelah Anda { $slot-1 }memastikan jurnal itu milik Anda{ $slot-2 }.
 
@@ -1104,7 +1140,7 @@ site.featuresbrowser.showingcount = menampilkan { $count } kemampuan
 
 site.featuresbrowser.showingmany = menampilkan __COUNT__ kemampuan
 
-site.featuresbrowser.showingzero = menampilkan 0 kemampuan. coba kata yang lebih pendek, atau "perangkat apa pun".
+site.featuresbrowser.showingzero = tidak ada yang cocok. coba kata yang lebih pendek atau bersihkan filter.
 
 site.featuresbrowser.tryashorterwordoranydevice = . coba kata yang lebih pendek, atau "perangkat apa pun".
 
@@ -1352,6 +1388,10 @@ site.install.alreadyhavesolstonefortmux = sudah punya { $slot-1 } untuk tmux? di
 
 site.install.anapplesiliconmacm1ornewer = mac apple silicon (M1 atau lebih baru) dengan { $slot-1 } 15 atau yang lebih baru. mac Intel tidak didukung.
 
+site.install.androidpermissions = kalender, berbagi layar, dan izin lainnya
+
+site.install.chatgpt = setelah penyiapan, buka pemikiran di jurnal Anda dan masuk untuk menggunakan paket ChatGPT Anda. komputer Anda mengirimkan langsung ke OpenAI materi yang perlu diproses. menghubungkan ChatGPT sebagai agen adalah pilihan terpisah.
+
 site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
 site.install.connecttoyourjournal = hubungkan ke jurnal Anda
@@ -1360,11 +1400,15 @@ site.install.copycommands = salin perintah
 
 site.install.copyisunavailablehereselectthetext = penyalinan tidak tersedia di sini. pilih teks di atas dan salin dari menu perangkat Anda, atau tekan Ctrl+C (⌘C di mac).
 
+site.install.examples = berikut beberapa contoh. apa yang Anda lihat bergantung pada sumber yang Anda aktifkan.
+
 site.install.getthejournalforwindows = dapatkan jurnal untuk { $slot-1 }
 
 site.install.ifyouinstalledonlyonepackagerun = jika Anda hanya menginstal satu paket, jalankan hanya bagian perintah untuk paket itu. pengelola paket Anda memperbarui apa yang Anda instal setiap kali Anda meningkatkan versi sistem Anda.
 
 site.install.iosoripados26orlaterfree = ios atau ipados 26 atau yang lebih baru. gratis di { $slot-1 }, tempat aplikasi ini tercantum sebagai { $slot-2 }.
+
+site.install.iospermissions = jika Anda mengaktifkan foto atau kalender, Anda yang memilih apa yang masuk ke jurnal Anda.
 
 site.install.journal = jurnal
 
@@ -1632,7 +1676,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal
 
 site.pagedownloadjournalwindows.afteritinstalls = setelah terinstal
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = setelah terinstal, { $slot-1 } di jendela terminal baru melakukan penyiapan yang sama.
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = setelah penginstalan, buka jendela terminal baru dan jalankan { $slot-1 }. perintah itu memulai jurnal Anda. selesaikan penyiapan di browser Anda.
 
 site.pagedownloadjournalwindows.beforeyoudownload = sebelum mengunduh
 
@@ -2218,9 +2262,15 @@ site.releases.articlethesolstoneappforwindows = aplikasi { $slot-1 } untuk { $sl
 
 site.releases.articlethesolstoneextension = ekstensi { $slot-1 } { $version }
 
+site.releases.back = kembali ke semua versi
+
 site.releases.browserextensionreleases = rilis ekstensi browser
 
 site.releases.browserextensionreleasessolstone = rilis ekstensi browser · { $slot-1 }
+
+site.releases.bundled = aplikasi jurnal menyertakan jurnal yang sudah diperbarui.
+
+site.releases.english = catatan rilis lengkap tersedia dalam bahasa Inggris.
 
 site.releases.garminwatchappreleases = rilis aplikasi jam tangan { $slot-1 }
 
@@ -2252,6 +2302,8 @@ site.releases.journalreleases = rilis jurnal
 
 site.releases.journalreleasessolstone = rilis jurnal · { $slot-1 }
 
+site.releases.jump = langsung ke versi tertentu
+
 site.releases.linuxappreleases = rilis aplikasi { $slot-1 }
 
 site.releases.linuxappreleasessolstone = rilis aplikasi { $slot-1 } · { $slot-2 }
@@ -2259,6 +2311,10 @@ site.releases.linuxappreleasessolstone = rilis aplikasi { $slot-1 } · { $slot-2
 site.releases.macappreleases = rilis aplikasi mac
 
 site.releases.macappreleasessolstone = rilis aplikasi mac · { $slot-1 }
+
+site.releases.macname = instruksi untuk agen Anda kini menggunakan nama lengkap aplikasi.
+
+site.releases.memories = Anda dapat menghapus satu kenangan atau beberapa sekaligus.
 
 site.releases.monthapril = April
 
@@ -2284,6 +2340,8 @@ site.releases.monthoctober = Oktober
 
 site.releases.monthseptember = September
 
+site.releases.portuguese = bahasa Portugis Brasil kini tersedia.
+
 site.releases.releasenotesforthejournalonmac = catatan rilis untuk jurnal di mac, dalam bahasa sederhana. jurnal sebagai aplikasi tersendiri: ingatan, tempat semua yang diterima aplikasi { $slot-1 } masuk.
 
 site.releases.releasenotesforthesolstoneandroidapp = catatan rilis untuk aplikasi { $slot-1 } { $slot-2 }, dalam bahasa sederhana. perubahan pemasangan dan sinkronisasi.
@@ -2301,6 +2359,10 @@ site.releases.releasenotesforthesolstonegarminwatchapp = catatan rilis untuk apl
 site.releases.releasenotesforthesolstonelinuxapp = catatan rilis untuk aplikasi { $slot-1 } { $slot-2 }, dalam bahasa sederhana. perubahan instalasi, layanan { $slot-3 }, integrasi desktop, dan sinkronisasi.
 
 site.releases.releasenotesforthesolstonewindowsapp = catatan rilis untuk aplikasi { $slot-1 } { $slot-2 }, dalam bahasa sederhana. perubahan penginstal, area notifikasi, Pengaturan, dan pembaruan otomatis.
+
+site.releases.restore = dengan jurnal 2.0.120 atau yang lebih baru, aplikasi dapat membuka kembali halaman yang terakhir Anda lihat.
+
+site.releases.retry = jika petak gagal dibuka, Anda dapat langsung mencoba lagi.
 
 site.releases.seeandroidappreleasesongithub = lihat rilis aplikasi { $slot-1 } di { $slot-2 } →
 
@@ -2322,6 +2384,8 @@ site.releases.seewearosappreleasesongithub = lihat rilis aplikasi { $slot-1 } di
 
 site.releases.seewindowsappreleasesongithub = lihat rilis aplikasi { $slot-1 } di { $slot-2 } →
 
+site.releases.short = klip audio pendek kini menampilkan durasi sebenarnya.
+
 site.releases.storemarks = Apple dan logo Apple adalah merek dagang Apple Inc., yang terdaftar di AS dan negara lain. { $slot-1 } adalah merek layanan Apple Inc. { $slot-2 } dan logo { $slot-3 } adalah merek dagang Google LLC.
 
 site.releases.thesearetheiphoneappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: pemasangan, tampilan jurnal, apa yang masih menunggu di ponsel Anda, dan { $slot-2 }. aplikasi tersedia di { $slot-3 }, tempat aplikasi ini tercantum sebagai { $slot-4 }. versi baru menjangkau penguji melalui { $slot-5 } terlebih dahulu, sehingga catatan terbaru di sini dapat mendahului apa yang ada di { $slot-6 }.
@@ -2335,6 +2399,8 @@ site.releases.thesearethemacappsown = ini adalah perubahan aplikasi mac sendiri:
 site.releases.thesearethewindowsappsown = ini adalah perubahan aplikasi { $slot-1 } sendiri: penginstal, area notifikasi, Pengaturan, dan pembaruan otomatis. aplikasi { $slot-2 } berjalan di PC { $slot-3 } Anda.
 
 site.releases.unavailable = catatan rilis untuk sementara tidak tersedia. { $link }
+
+site.releases.watchchannels = pada 25 Desember, Google Play menawarkan versi 1.0.3 untuk wear os. versi 1.0.7 tersedia langsung dari kami.
 
 site.releases.wearosappreleases = rilis aplikasi { $slot-1 }
 

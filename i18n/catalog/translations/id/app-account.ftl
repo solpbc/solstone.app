@@ -756,6 +756,24 @@ account.export.thissectionwastoolargeincludesafely = bagian ini terlalu besar un
 
 account.export.toomanyverificationattemptstryagainlater = terlalu banyak percobaan verifikasi; coba lagi nanti
 
+account.guidance.backup = satu langganan cadangan terenkripsi mencakup semua jurnal yang Anda hubungkan dengan akses masuk ini. saat masa layanan berakhir, masa layanan itu berakhir untuk semuanya.
+
+account.guidance.cancel = tidak ada langganan berbayar yang dapat dibatalkan pada akses masuk ini. jika Anda membayar dengan email lain, masuk dengan alamat tersebut atau minta bantuan kepada kami.
+
+account.guidance.connected = periksa jurnal Anda untuk melihat kapan pencadangan terakhirnya selesai. daftar ini menampilkan jurnal mana saja yang Anda hubungkan.
+
+account.guidance.loss = setiap jurnal kehilangan pemrosesan rahasia segera setelah Anda melepaskannya.
+
+account.guidance.pending = jika Anda baru saja membayar dan langganan Anda belum muncul, periksa lagi dalam beberapa menit. jika masih belum muncul, minta bantuan kepada kami sebelum membayar lagi.
+
+account.guidance.permission = kenangan bersama memiliki izin terpisah. agen Anda hanya dapat membacanya jika Anda mengaktifkan kenangan bersama, meskipun Anda memilih seluruh jurnal.
+
+account.guidance.release = { $count } jurnal ini masih terhubung ke langganan Anda. untuk beralih ke jurnal baru, lepaskan semuanya terlebih dahulu.
+
+account.guidance.scout = scout yang disetujui dapat menggunakan cadangan terenkripsi, solstone.me, dan pemrosesan rahasia secara gratis. jika Anda sudah membayar suatu layanan, persetujuan tidak membatalkan langganan tersebut. periksa penagihan untuk melihat apa yang diperpanjang.
+
+account.guidance.sme = satu langganan solstone.me mencakup semua jurnal yang Anda hubungkan dengan akses masuk ini.
+
 account.handles.blocked = heilhitler, bunuhsemuayahudi, bunuhsemuamuslim, bunuhsemuagay, bunuhlgbt, bunuhkafir, bunuhahmadiyah, ganyangcina, usircina, cinababi, usirrohingya, monyetpapua, syiahlaknatullah, yahudilaknatullah, videopornoanak, jualvideopornoanak, bokepanak, bokepbocil, videogaykids
 
 account.handles.brand = resmi

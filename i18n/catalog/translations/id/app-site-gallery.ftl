@@ -1466,7 +1466,7 @@ site.home.r5true = Anda dapat memilih untuk tidak menyertakan suara lain.
 
 site.home.r6check = Anda memilih agen dan apa yang boleh dilihatnya. apa yang dibacanya dikirim ke layanan yang menjalankan agen itu, dan jurnal Anda menyimpan { $slot-1 }catatan setiap permintaan{ $slot-2 }.
 
-site.home.r6true = tidak ada yang membaca jurnal Anda kecuali Anda menghubungkannya. agen yang Anda hubungkan hanya melihat apa yang Anda izinkan, dan tidak dapat mengubah atau menghapus isi jurnal Anda.
+site.home.r6true = agen yang Anda hubungkan hanya dapat membaca apa yang Anda izinkan. agen dapat menyimpan catatannya sendiri, tetapi tidak dapat mengubah atau menghapus materi asli Anda.
 
 site.home.r7check = tercantum dalam { $slot-1 }articles of incorporation{ $slot-2 } kami (dokumen pendirian perusahaan di Colorado). ketentuan itu tidak dapat diubah tanpa tanda tangan pribadi pendiri kami, jeremie miller, dan setelah beliau ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
 
@@ -1544,9 +1544,11 @@ site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstr
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = kunci rilis upstream dalam README { $slot-1 }:
 
+site.integrate.activity = tindakan
+
 site.integrate.agentsthatsupportmcpresourcescanalso = agen yang mendukung sumber daya MCP juga dapat membaca gambar dan klip ini sebagai sumber daya. masing-masing yang dikembalikan alat membawa { $slot-1 } di dalam { $slot-2 }, { $slot-3 }, atau { $slot-4 }, dan sesi pada { $slot-5 } atau lebih baru juga mendapatkan blok MCP { $slot-6 } setelah gambar atau klip sebaris (tidak pada { $slot-7 }, dan tidak bersama { $slot-8 }). { $slot-9 } mencantumkan alamat { $slot-10 } yang boleh dibaca koneksi ini: foto dan tangkapan layar yang diimpor, foto profil, momen di layar, dan klip audio, masing-masing hanya dengan jenis dan opsi yang diperlukannya. { $slot-11 } mengembalikan satu item sebagai { $slot-12 } base64, di bawah izin akses, jeda, dan pemeriksaan yang sama seperti alat, serta aktivitas agen mencantumkannya sebagai { $slot-13 }. { $slot-14 } selalu kosong, dan tidak ada langganan. alamat ini hanya dapat dibaca melalui koneksi, di bawah izin aksesnya sendiri; jurnal tidak membuat tautan publik.
 
-site.integrate.ahiddenactivityandwhatyourjournal = aktivitas yang disembunyikan dan apa yang ditulis jurnal Anda untuknya, seperti ceritanya, tidak disertakan dalam pencarian, dan agen tidak dapat menjangkaunya. hasil pencarian menandai aktivitas dengan cerita dan refleksi mingguan sebagai { $slot-1 }. baca bagian sumbernya sebelum menganggap ringkasan sebagai ucapan seseorang. mengeluarkan kenangan atau kutipan dari halaman minggu tetap membiarkan sumbernya tersedia bagi alat lain.
+site.integrate.ahiddenactivityandwhatyourjournal = aktivitas yang disembunyikan dan apa yang ditulis jurnal Anda untuknya, seperti ceritanya, tidak disertakan dalam pencarian, dan agen tidak dapat menjangkaunya. hasil pencarian menandai aktivitas dengan cerita dan refleksi mingguan sebagai { $slot-1 }. baca bagian sumbernya sebelum menganggap ringkasan sebagai ucapan seseorang. mengeluarkan kenangan atau kutipan dari halaman mingguan tetap membiarkan sumbernya tersedia bagi alat lain.
 
 site.integrate.anyofthesekindstranscriptsmessagestransactions = mana pun dari berikut ini:{ $slot-1 }{ $slot-2 }transkrip{ $slot-3 }: apa yang diucapkan dalam rekaman dan impor Anda, sebagai teks, tidak pernah gambar layarnya sendiri. opsi { $slot-4 }sertakan audio{ $slot-5 } memungkinkan agen meminta audio dari sebuah rekaman, dalam bentuk klip, selama jurnal Anda masih menyimpannya.{ $slot-6 }{ $slot-7 }pesan{ $slot-8 }: kata-kata tertulis dan terkirim dalam obrolan dan obrolan AI yang Anda impor, serta email yang Anda pilih untuk disimpan, dengan lampirannya hanya disebutkan namanya. agen memerlukan transkrip dan pesan sekaligus untuk membaca percakapan saat jurnal Anda tidak dapat membedakan apakah itu diucapkan atau ditulis.{ $slot-9 }{ $slot-10 }transaksi{ $slot-11 }: ringkasan tanpa nominal. aktifkan baris transaksi mentah agar agen dapat melihat nominal. pengaturan tempat Anda mengontrol apakah agen dapat melihat koordinat merchant dan seberapa persisnya. entitas dan ringkasan aktivitas yang bersumber dari transaksi mengikuti izinnya sendiri.{ $slot-12 }{ $slot-13 }entitas{ $slot-14 }: orang, tempat, dan proyek yang dikenal jurnal Anda, beserta catatannya tentang mereka. opsi { $slot-15 }foto profil{ $slot-16 } menambahkan foto yang ditampilkan jurnal Anda untuk seseorang.{ $slot-17 }{ $slot-18 }ringkasan{ $slot-19 }, diberikan sebagai facets: nama dan deskripsi faset, serta aktivitas, peristiwa, dan ringkasan yang dikelompokkan di dalamnya.{ $slot-20 }{ $slot-21 }teks layar{ $slot-22 }: teks yang dikenali dari layar Anda atau ditampilkan di terminal Anda, beserta waktu kemunculannya. ini menunjukkan apa yang terlihat, bukan apa yang Anda baca, ketik, atau lakukan. penyamaran kata sandi dan rahasia lain diupayakan sebaik mungkin; aturan penyamaran Anda tidak berlaku. opsi { $slot-23 }sertakan tangkapan layar{ $slot-24 } memungkinkan agen melihat tangkapan layar Anda dan meminta gambar layar Anda pada satu momen, selama jurnal Anda masih menyimpan rekaman tersebut.{ $slot-25 }{ $slot-26 }data tubuh{ $slot-27 }: pembacaan, tidur, olahraga, sesi ketenangan pikiran, dan apa yang Anda catat, seperti makanan atau gejala, yang diimpor dari aplikasi dan perangkat seperti Apple Health, Oura, atau { $slot-28 }, beserta nilainya dan catatan apa pun yang Anda tulis di sana.{ $slot-29 }{ $slot-30 }catatan{ $slot-31 }: catatan yang Anda impor, sorotan, dan catatan yang disimpan oleh agen lain.{ $slot-32 }{ $slot-33 }dokumen{ $slot-34 }: teks dari dokumen yang diimpor seperti PDF dan file Word.{ $slot-35 }{ $slot-36 }kalender{ $slot-37 }: acara dari kalender yang Anda hubungkan atau impor.{ $slot-38 }{ $slot-39 }tempat{ $slot-40 }: tempat dan waktu dari riwayat lokasi jurnal Anda, pada tingkat detail yang Anda pilih. tempat yang Anda sembunyikan tetap tidak disertakan.{ $slot-41 }{ $slot-42 }foto{ $slot-43 }: foto yang Anda impor, baik gambarnya maupun apa yang dideskripsikan jurnal Anda di dalamnya.
 
@@ -1565,6 +1567,8 @@ site.integrate.chatgpt = { $slot-1 }
 site.integrate.chatgptadd = di { $slot-1 }, buka Plugins, cari { $slot-2 }, lalu pilih Set up { $slot-2 }. beri nama dan deskripsi untuk penyiapan, lalu masukkan 8 karakter alamat { $slot-3 } Anda
 
 site.integrate.chatgptauth = pilih Continue
+
+site.integrate.choices = untuk plugin solstone di ChatGPT, Anda memerlukan alamat solstone.me. Anda juga dapat menghubungkan ChatGPT atau Claude di web melalui domain Anda sendiri. jika agen Anda berjalan di komputer yang sama dengan jurnal Anda, Anda dapat menghubungkannya langsung.
 
 site.integrate.cycleandpregnancyneedsbodyandits = entri siklus dan kehamilan (siklus menstruasi, kesuburan, kehamilan, dan catatan terkait dari { $slot-1 } atau { $slot-2 }) tetap ditahan di bawah izin akses data tubuh biasa. entri tersebut memerlukan data tubuh dan opsi siklus dan kehamilan, diberikan sebagai { $slot-3 }. koneksi data tubuh yang sudah ada tetap menahannya sampai Anda mengaktifkan opsi tersebut.
 
@@ -1598,7 +1602,7 @@ site.integrate.getentityreturnsupto100notesapage = { $slot-1 } mengembalikan hin
 
 site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } dengan { $slot-2 }, { $slot-3 }, { $slot-4 } diatur ke { $slot-5 }, dan { $slot-6 } diatur ke true hanya mengembalikan { $slot-7 } dan { $slot-8 } hingga 366 hari, tanpa baris hari, dan { $slot-9 }-nya selalu null. ini memerlukan entitas dan ringkasan. mencantumkan hingga 200 orang dan 500 pasangan dalam batas 96 KiB, orang terlebih dahulu; { $slot-10 } dan { $slot-11 } masing-masing menyatakan saat daftarnya terpotong. setiap orang mempertahankan referensi, tautan, dan hitungan terpisah untuk foto impor, dan hanya hadir atau terdengar yang dihitung dalam kehadiran dan pasangan.
 
-site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } dengan { $slot-2 } dan { $slot-3 } membaca rentang tanggal hingga 366 hari, seperti sebulan atau setahun, sebagai satu baris per hari: tautan jurnal, jumlah aktivitas, dan kenangan teratas, ditambah status hari dan kutipan pemilik, beserta aktivitas asalnya, jika minggu tersebut memiliki halaman minggu. rentang tidak menyertakan baris aktivitas. ini mengembalikan hingga 100 hari sekaligus, atau sebanyak hari yang muat saat compact; teruskan { $slot-4 } sebagai { $slot-5 } dengan argumen yang sama untuk melanjutkan. hari setelah hari ini tidak disertakan.
+site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } dengan { $slot-2 } dan { $slot-3 } membaca rentang tanggal hingga 366 hari, seperti sebulan atau setahun, sebagai satu baris per hari: tautan jurnal, jumlah aktivitas, dan kenangan teratas, ditambah status hari dan kutipan pemilik, beserta aktivitas asalnya, jika minggu tersebut memiliki halaman mingguan. rentang tidak menyertakan baris aktivitas. ini mengembalikan hingga 100 hari sekaligus, atau sebanyak hari yang muat saat compact; teruskan { $slot-4 } sebagai { $slot-5 } dengan argumen yang sama untuk melanjutkan. hari setelah hari ini tidak disertakan.
 
 site.integrate.glows = { $slot-1 }glow{ $slot-2 }: kata-kata yang diucapkan, pikiran yang diketik, dan deskripsi frame kamera dari glow Anda. audio asli dan frame kamera tidak disertakan. ringkasan dan entitas yang bersumber dari glow Anda mengikuti izinnya sendiri, bahkan saat glow nonaktif.
 
@@ -1644,7 +1648,9 @@ site.integrate.nonetheownerpicksthegranton = tidak ada. pemilik memilih izin aks
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = pada koneksi yang membaca seluruh jurnal Anda dan memiliki entitas, agen juga dapat menemukan orang atau entitas lain melalui alias yang disimpan untuk mereka. pada input ini alias harus cocok seluruhnya: { $slot-1 } pada { $slot-2 }, { $slot-7 }, dan { $slot-3 }, { $slot-4 } pada { $slot-3 }, serta { $slot-5 }, yang juga menerima alias Anda sendiri. hanya { $slot-10 } pada { $slot-9 } yang mencocokkan sebagian alias. pencarian yang teks polosnya persis sama dengan suatu alias mengembalikan entitas di { $slot-6 } bersama hasil lainnya, kecuali jika pencarian memiliki tanggal, mengatur { $slot-8 } ke true, atau dibatasi pada jenis yang mengecualikan entitas. pencarian tetap berjalan pada kata-kata yang Anda berikan. { $slot-1 } dan { $slot-4 } tidak mencocokkan alias Anda sendiri atau alias entitas yang Anda sembunyikan. koneksi yang hanya boleh membaca faset tertentu, atau tanpa entitas, tidak mencocokkan alias. hasil tidak menampilkan alias itu sendiri.
 
-site.integrate.onlytheagentsownnotesand = hanya catatan agen sendiri dan sarannya, yang menunggu Anda menyetujuinya. agen tidak dapat mengubah atau menghapus apa pun yang lain di jurnal Anda.
+site.integrate.onlytheagentsownnotesand = agen dapat langsung menyimpan catatan dan sarannya sendiri. Anda yang memutuskan saran mana yang diterapkan. agen tidak dapat mengubah atau menghapus materi asli Anda.
+
+site.integrate.ownchat = dengan domain Anda sendiri, tambahkan alamat jurnal Anda sebagai server MCP kustom di ChatGPT.
 
 site.integrate.peopleyoucorrespondedwithinmessagesoremail = orang yang berkorespondensi dengan Anda dalam pesan atau email dicantumkan terpisah dari orang yang berbicara atau hadir. pada halaman pertama { $slot-1 } dengan entitas, mereka membawa { $slot-2 } dan { $slot-3 } alih-alih ditambahkan ke { $slot-4 } dan { $slot-5 }, dan tidak dihitung dalam { $slot-6 }. baris aktivitas dari { $slot-7 } dan { $slot-8 } mencantumkannya di { $slot-9 }, dan filter { $slot-10 } menemukannya di sana juga.
 
@@ -1846,6 +1852,10 @@ site.pagedownloadwindows.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } men
 
 site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) atau 11 · x64
 
+site.pagegallery.audience = saat Anda mencoba prompt dengan jurnal Anda sendiri, apa yang dibaca agen Anda dikirim ke layanan yang menjalankan agen itu.
+
+site.pagegallery.care = tentang karya ini
+
 site.pagegallery.catall = semua
 
 site.pagegallery.catmedia = foto, audio, dan objek
@@ -1874,6 +1884,10 @@ site.pagegallery.copiedprompt = disalin
 
 site.pagegallery.copyprompt = salin prompt
 
+site.pagegallery.credit = jurnal fiktif William
+
+site.pagegallery.day = hari
+
 site.pagegallery.demolink = jurnal demo William Shakespeare
 
 site.pagegallery.demoprefix = setiap karya di sini dibuat dari
@@ -1887,6 +1901,8 @@ site.pagegallery.expandprompt = baca prompt lengkap
 site.pagegallery.eyebrow = galeri
 
 site.pagegallery.filterlabel = filter galeri menurut minat
+
+site.pagegallery.filterrows = filter baris
 
 site.pagegallery.heading = dibuat dari jurnal
 
@@ -2260,9 +2276,17 @@ site.pagegallery.item32title = teater, sebuah penelusuran
 
 site.pagegallery.lede = saat menghubungkan jurnal ke Claude atau ChatGPT, Anda dapat meminta hampir apa saja: buku siap cetak dari satu minggu, peta satu tahun Anda, objek 3D untuk meja Anda, atau tabel yang tepat dengan tautan kembali ke momen di baliknya.
 
+site.pagegallery.manual = tidak dapat menyalin prompt. pilih teks di bawah lalu salin.
+
+site.pagegallery.month = bulan
+
 site.pagegallery.more = lainnya
 
 site.pagegallery.of = dari
+
+site.pagegallery.original = unduh file asli
+
+site.pagegallery.permissions = pilih apa yang dapat dibaca agen Anda
 
 site.pagegallery.pieces = karya
 
@@ -2278,7 +2302,9 @@ site.pagegallery.showall = tampilkan semua
 
 site.pagegallery.showing = menampilkan
 
-site.pagegallery.title = dibuat dari jurnal | solstone
+site.pagegallery.sleepchart = tidur dan energi
+
+site.pagegallery.title = dibuat dari jurnal · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = salinan jurnal Anda, dienkripsi sebelum keluar, yang hanya dapat Anda baca.
 
@@ -2390,13 +2416,19 @@ site.releasestreams.macapp = aplikasi mac
 
 site.releasestreams.releasenotesfor = catatan rilis untuk:
 
-site.releasestreams.releasestreams = jalur rilis
+site.releasestreams.releasestreams = kanal rilis
 
 site.releasestreams.wearosapp = aplikasi { $slot-1 }
 
 site.releasestreams.windowsapp = aplikasi { $slot-1 }
 
+site.tech.demojournal = jurnal demo William
+
 site.tech.description = cara kerja { $slot-1 }: bukti penitipan interaktif, instrumen persepsi lokal, dan jejak lengkap satu momen dari jurnal demo publik William Shakespeare.
+
+site.tech.markname = tanda jurnal
+
+site.tech.purpose = uji apa yang tetap pribadi, coba alatnya di browser Anda, atau ikuti satu momen melalui jurnal William.
 
 site.tech.title = cara kerja { $slot-1 } · { $slot-2 }
 
