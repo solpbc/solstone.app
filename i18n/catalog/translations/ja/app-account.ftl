@@ -20,7 +20,7 @@ account.backuperase.beatsafescoutone = デバイス上のジャーナルはそ�
 
 account.backuperase.beatsafetitle = そのまま残るもの
 
-account.backuperase.beattimingbody = そのジャーナルの新しいバックアップと復元は、すぐに停止します。続いてストレージの整理が行われ、そのバックアップのストレージが空になった時点で確認済みになります。
+account.backuperase.beattimingbody = そのジャーナルの新しいバックアップと復元は、すぐに停止します。続いてストレージの消去が行われ、そのバックアップのストレージが空になった時点で確認済みになります。
 
 account.backuperase.beattimingtitle = 削除が完了するまでの流れ
 
@@ -38,7 +38,7 @@ account.backuperase.emptystate = { $slot-1 }は現在、暗号化バックアッ
 
 account.backuperase.erasingbody = そのジャーナルの新しいバックアップと復元は停止しました。{ $slot-1 }が暗号化されたブロックを消去しています。ストレージが空であることを確認したら、バックアップを削除済みにします。
 
-account.backuperase.erasingdetailsbody = そのジャーナルが最近オンラインだった場合、すでに発行されたストレージへのアクセスは最長72時間有効なことがあります。{ $slot-1 }は、暗号化されたブロックと未完了のアップロードを消去し、有効なアクセスの期間が終わるのを待ち、空であることを最後に確認してから、整理を確認済みにします。
+account.backuperase.erasingdetailsbody = そのジャーナルが最近オンラインだった場合、すでに発行されたストレージへのアクセスは最長72時間有効なことがあります。{ $slot-1 }は、暗号化されたブロックと未完了のアップロードを消去し、有効なアクセスの期間が終わるのを待ち、空であることを最後に確認してから、消去を確認済みにします。
 
 account.backuperase.erasingdetailssummary = 確認に最長72時間かかることがある理由
 
@@ -66,7 +66,7 @@ account.backuperase.errratelimited = 短時間での試行回数が多すぎま�
 
 account.backuperase.errrecoverykeymalformed = 64文字の復旧キーではないようです。キーを確認して、もう一度お試しください。何も送信されていません。
 
-account.backuperase.errrecoverykeymismatch = その復旧キーはジャーナル{ $instanceId }と一致しませんでした。何も削除されていません。正しいジャーナルを選択し、その現在の復旧キーを入力したことを確認してから、もう一度お試しください。
+account.backuperase.errrecoverykeymismatch = その復旧キーはジャーナル{ $instanceId }と一致しませんでした。何も削除されていません。正しいジャーナルを選択し、そのジャーナルの現在の復旧キーを入力したことを確認してから、もう一度お試しください。
 
 account.backuperase.errstateconflict = 確認の途中で、そのバックアップの状態が変わりました。ページを再読み込みして、現在の状態を確認してください。
 
@@ -102,7 +102,7 @@ account.backuperase.ineligiblerestorebody = 利用期間中は、代わりのコ
 
 account.backuperase.ineligiblerestoretitle = 復旧キーがある場合
 
-account.backuperase.ineligiblewhybody = メールだけのサインイン登録や、バックアップの開始後に追加したパスキーは、メールボックスとは別に本人が管理していることの証明になりません。{ $slot-1 }は、バックアップをすぐに削除する前に、より強い証明を求めます。
+account.backuperase.ineligiblewhybody = メールだけのサインイン登録、またはバックアップの開始後に追加したパスキーは、メールボックスとは別に本人が管理していることの証明になりません。{ $slot-1 }は、バックアップをすぐに削除する前に、より強い証明を求めます。
 
 account.backuperase.ineligiblewhysummary = メールでの確認だけでは足りない理由
 
@@ -110,7 +110,7 @@ account.backuperase.keepbackupcta = バックアップを残す
 
 account.backuperase.keycta = 復旧キーでバックアップを削除
 
-account.backuperase.keyfieldhint = 4文字ごとに区切られた英数字です。スペースや、大文字と小文字の違いは問いません。
+account.backuperase.keyfieldhint = 4文字ごとに区切られた半角英数字です。スペースや、大文字と小文字の違いは問いません。
 
 account.backuperase.keyfieldlabel = 64文字の復旧キー
 
@@ -150,7 +150,7 @@ account.backuperase.listunavailable = 現在、{ $slot-1 }は暗号化バック�
 
 account.backuperase.metaaccepted = 開始
 
-account.backuperase.metacleanup = ストレージの整理
+account.backuperase.metacleanup = ストレージの消去
 
 account.backuperase.metacleanupinprogress = 進行中
 
@@ -204,7 +204,7 @@ account.backuperase.rowerasecta = 削除…
 
 account.backuperase.roweraseddetail = { $verifiedTime }に空であることを確認
 
-account.backuperase.rowerasingdetail = 開始: { $acceptedTime } · ストレージの整理が進行中
+account.backuperase.rowerasingdetail = 開始: { $acceptedTime } · ストレージの消去が進行中
 
 account.backuperase.rowviewreceiptcta = 控え
 
@@ -214,7 +214,7 @@ account.backuperase.stillhavecomputer = 利用期間中で、そのジャーナ�
 
 account.backuperase.timingdisclosurebody = 確認すると、バックアップへの新しいアクセスはすぐに停止します。そのジャーナルが最近オンラインだった場合、すでに発行されたストレージへのアクセスは最長72時間有効なことがあります。そのため、{ $slot-1 }は暗号化されたブロックと未完了のアップロードを消去し、その期間が終わったあとで、そのバックアップのストレージが空であることを確認します。
 
-account.backuperase.timingdisclosuresummary = ストレージが空になる時期
+account.backuperase.timingdisclosuresummary = ストレージが空になるタイミング
 
 account.backuperase.transparencynote = 削除の記録は、データの透明性のページに掲載されています。
 
@@ -336,13 +336,13 @@ account.cancel.name = 名前
 
 account.closurebackup.keptafterclose = サインイン登録が解除されたあとも、サインイン登録にあるメールアドレスを確認すれば、保存されているバックアップを取り戻せます。
 
-account.closurebackup.keptreclaim = サインイン登録が解除されたあとも、サインイン登録にあるメールアドレスを確認すれば取り戻せます。それによって、サインイン登録やサブスクリプションが再開されることはありません。
+account.closurebackup.keptreclaim = サインイン登録が解除されたあとも、サインイン登録にあるメールアドレスを確認すれば取り戻せます。取り戻しても、サインイン登録もサブスクリプションも再開されません。
 
 account.closurebackup.keptsooner = 保存されるバックアップを早めに削除するには、そのバックアップで復旧キーによる削除が設定されていれば、サインイン登録を解除する前に復旧キーを使えます:
 
 account.closurebackup.keptsoonerlink = 暗号化バックアップを1個削除
 
-account.closurebackup.keptwhy = メールだけで確認した場合や、そのバックアップの開始後に追加したパスキーで確認した場合、バックアップは保存されます。メールに入り込んだ人なら誰でもサインイン登録を解除できてしまうため、{ $slot-1 }はその暗号化バックアップを30日間保存します。
+account.closurebackup.keptwhy = メールだけで確認した場合、またはそのバックアップの開始後に追加したパスキーで確認した場合、バックアップは保存されます。メールに入り込んだ人なら誰でもサインイン登録を解除できてしまうため、{ $slot-1 }はその暗号化バックアップを30日間保存します。
 
 account.closurebackup.listheading = 暗号化バックアップ
 
@@ -350,7 +350,7 @@ account.closurebackup.medialine = メディアをバックアップへ移動し�
 
 account.closurebackup.reclaimlink = 暗号化バックアップを取り戻す
 
-account.closurebackup.reviewheading = 終了するものと、その時期
+account.closurebackup.reviewheading = 終了するものと、そのタイミング
 
 account.closurebackup.reviewlead = サービスは、確認した時点で停止します。その72時間後にサインイン登録が解除され、サブスクリプションがある場合は終了します。それまでは、サインイン登録を残せます。
 
@@ -504,7 +504,7 @@ account.deletion.yoursignin2 = サインイン登録
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = サインイン登録は{ $deadline }に解除されます。それまでは、取りやめられます。
 
-account.deletion.yoursigninisclosedandsol = サインイン登録は解除されました。{ $slot-1 }は、プライバシーポリシーに書かれている少数の記録を除き、サインイン登録のために保持していたものを削除しました。ジャーナルはデバイスに残っています。
+account.deletion.yoursigninisclosedandsol = サインイン登録は解除されました。{ $slot-1 }は、プライバシーポリシーに書かれている少数の記録を除き、サインイン登録のために保持していたものを削除しました。ジャーナルは引き続きデバイスに残っています。
 
 account.deletion.youvealreadyaskedcloseyoursign = サインイン登録の解除は、すでに依頼済みです。
 
@@ -564,7 +564,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = コンフィ
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = コンフィデンシャル処理をオンにするには、有効なサブスクリプションが必要です。同意は保存されています。サブスクリプションを開始すると、ジャーナルが待機している間は、自動でオンになります。待機は最長1時間です。
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = コンフィデンシャル処理は、思考をデバイスの外に送りますが、ジャーナルを送ることは決してありません。ジャーナルは、動いているデバイスにとどまります。処理は{ $slot-1 }が自ら運営するモデルで行われ、何も残しません。内容は保持されず、人が内容を確認することも、学習に使うこともありません。何かを送信する前に、ジャーナルはサービスを検証する必要があります。検証できない場合は、何も送信されません。第三者のAIプロバイダーが経路に入ることはありません。
+account.enable.confidentialprocessingsendsyourthinkingoffyour = コンフィデンシャル処理は、思考をデバイスの外に送りますが、ジャーナルを送ることは決してありません。ジャーナルは、動いているデバイスにとどまります。処理は{ $slot-1 }が自ら運営するモデルで行われ、何も残しません。内容は保持されず、人が内容を確認することも、学習に使われることもありません。何かを送信する前に、ジャーナルはサービスを検証する必要があります。検証できない場合は、何も送信されません。第三者のAIプロバイダーが経路に入ることはありません。
 
 account.enable.continuewithscout = scoutとして続ける
 
@@ -634,13 +634,13 @@ account.enable.seeyoursubscription = サブスクリプションを見る
 
 account.enable.serviceunavailabletryagain = 現在、リクエストを完了できません。少し待ってからもう一度お試しください。
 
-account.enable.shared.ack = ジャーナルのsolstone.meのアドレスの公開記録が、この先ずっと公開されたままになることを理解しています。
+account.enable.shared.ack = ジャーナルのsolstone.meのアドレスに関する公開記録が、この先ずっと公開されたままになることを理解しています。
 
 account.enable.shared.privacy = ジャーナルは、自身のTLSキーを保管しています。sol pbcには、暗号化された接続があったことに加えて、ネットワークアドレス、タイミング、通信量が見えます。詳細はプライバシーポリシーにあります。
 
 account.enable.shared.public = ジャーナルのsolstone.meのアドレスは、発行されると公開されます。オフにしても、解約しても、サインイン登録を解除しても、そのアドレスが存在することは、この先ずっと公開されたままです。ジャーナルで機能をオフにしても、そのアドレスは確保されたままなので、もう一度オンにすると同じアドレスに戻ります。
 
-account.enable.shared.reach = ジャーナルにsolstone.meのアドレスを割り当てます。自分のエージェントやAtmosphereアプリは、オンにした機能について、どこからでもジャーナルに接続できます。機能ごとの設定は、引き続きジャーナルの中にあります。
+account.enable.shared.reach = ジャーナルにsolstone.meのアドレスを割り当てます。自分のエージェントまたはAtmosphereアプリは、オンにした機能について、どこからでもジャーナルに接続できます。機能ごとの設定は、引き続きジャーナルの中にあります。
 
 account.enable.shared.relay = リレーは通過する中身を読めません
 
@@ -676,7 +676,7 @@ account.enable.splretired.working = プライベートネットワークがす�
 
 account.enable.subscriptionisneeded = サブスクリプションが必要です
 
-account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 }が運営するモデルに送られるテキストと画像です。音声のスイッチがオンの間は、文字起こし用の録音も送られます（デフォルトでオンです。オフにできます）。デバイスの音声をもう一度オンにすると、その日からそのデバイスの録音も送られます。内容は保持されず、人が内容を確認することも、学習に使うこともありません。
+account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 }が運営するモデルに送られるテキストと画像です。音声のスイッチがオンの間は、文字起こし用の録音も送られます（デフォルトでオンです。オフにできます）。デバイスの音声をもう一度オンにすると、その日からそのデバイスの録音も送られます。内容は保持されず、人が内容を確認することも、学習に使われることもありません。
 
 account.enable.throughthisconnectionyouragentcan = この接続を通して、エージェントはジャーナルを検索して読めます。また、エージェント自身のメモを残したり、承認を待つ提案を残したりできます。それ以外のものは、変更も削除もできません。
 
@@ -690,7 +690,7 @@ account.enable.turnonprivatenetwork = プライベートネットワークをオ
 
 account.enable.turnonsolstoneme = { $slot-1 }をオンにする
 
-account.enable.turntheaudioswitchoffanytime = 音声のスイッチは、ジャーナルの思考画面にあるコンフィデンシャル処理の項目で、いつでもオフにできます。オフにすると、発話は代わりにデバイス上でテキストになります。ジャーナルそのものが、動いているデバイスの外に出ることは決してありません。サービス上で声紋や話者のプロフィールが作成されることは決してありません。処理は{ $slot-1 }が自ら運営するモデルで行われ、第三者のAIプロバイダーが経路に入ることはありません。
+account.enable.turntheaudioswitchoffanytime = 音声のスイッチは、ジャーナルの思考画面にあるコンフィデンシャル処理の項目で、いつでもオフにできます。オフにすると、発話は代わりにデバイス上でテキストになります。ジャーナルそのものが、動いているデバイスの外に出ることは決してありません。サービス上で声紋も話者のプロフィールも作成されることは決してありません。処理は{ $slot-1 }が自ら運営するモデルで行われ、第三者のAIプロバイダーが経路に入ることはありません。
 
 account.enable.whatanagentgets = エージェントに渡るもの
 
@@ -730,7 +730,7 @@ account.export.returnedrecorddidnotmatchrequestedrecord = 返されたレコー�
 
 account.export.serviceunavailable = サービスは利用できません
 
-account.export.someprivatenetworkorconfidentialprocessingdetails = プライベートネットワークまたはコンフィデンシャル処理の詳細の一部を含められませんでした; インスタンスの集計を確認してください
+account.export.someprivatenetworkorconfidentialprocessingdetails = プライベートネットワークまたはコンフィデンシャル処理の詳細の一部を含められませんでした。インスタンスの集計を確認してください
 
 account.export.supportrequestchangedwhilethisdownloadwas = このダウンロードの準備中に、サポートへの依頼が変更されました
 
@@ -754,7 +754,7 @@ account.export.thissectionreturnedconflictingrecords = この部分から、互�
 
 account.export.thissectionwastoolargeincludesafely = この部分は大きすぎるため、このダウンロードに安全に含められませんでした
 
-account.export.toomanyverificationattemptstryagainlater = 確認の試行回数が多すぎます; あとでもう一度お試しください
+account.export.toomanyverificationattemptstryagainlater = 確認の試行回数が多すぎます。あとでもう一度お試しください
 
 account.guidance.backup = 1件の暗号化バックアップのサブスクリプションで、このサインイン登録で接続したすべてのジャーナルが対象になります。利用期間が終わると、すべてのジャーナルで終わります。
 
@@ -828,13 +828,13 @@ account.ownerexport.thatcodeisinvalidorexpired = そのコードは無効か、�
 
 account.ownerexportpath.notfound = 見つかりません
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = 暗号化バックアップの内容は、ここでは読めません; このファイルには、サインイン登録とともに保持しているバックアップの紐付けが含まれます
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = 暗号化バックアップの内容は、ここでは読めません。このファイルには、サインイン登録とともに保持しているバックアップの紐付けが含まれます
 
 account.ownerexportretained.supportrequestssentwithoutanemailaddress = メールアドレスなしで送信されたサポートへの依頼は、このサインイン登録に結び付けられません
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = ジャーナルの内容はジャーナルにとどまり、このサービスのサインイン登録とともに保持されることはありません
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = 領収書と過去の請求は{ $slot-1 }が保管しており、このファイルには含まれません; { $slot-2 }の請求ポータルで見たり、ダウンロードしたりできます。請求ポータルは、{ $slot-3 }の"請求と支払いを管理"ボタンで開きます。このファイルには、サインイン登録とともに保持している{ $slot-4 }の顧客参照番号が含まれます
+account.ownerexportretained.yourreceiptsandpastchargesareheld = 領収書と過去の請求は{ $slot-1 }が保管しており、このファイルには含まれません。{ $slot-2 }の請求ポータルで見たり、ダウンロードしたりできます。請求ポータルは、{ $slot-3 }の"請求と支払いを管理"ボタンで開きます。このファイルには、サインイン登録とともに保持している{ $slot-4 }の顧客参照番号が含まれます
 
 account.passkey.addpasskey = パスキーを追加
 
@@ -846,7 +846,7 @@ account.passkey.devicenameoptional = デバイス名（任意）
 
 account.passkey.howyousigninyoucanhave = サインインに使うものです。複数登録できるので、予備として、または2台目のデバイスからサインインするときに便利です。
 
-account.passkey.invalidbody = 本文が無効です
+account.passkey.invalidbody = リクエスト本文が無効です
 
 account.passkey.invalidclientdata = クライアントデータが無効です
 
@@ -868,7 +868,7 @@ account.passkey.signinfailed = サインインできませんでした
 
 account.passkey.signinrequired = サインインが必要です
 
-account.passkey.toomanyattemptstryagainlater = 試行回数が多すぎます; あとでもう一度お試しください
+account.passkey.toomanyattemptstryagainlater = 試行回数が多すぎます。あとでもう一度お試しください
 
 account.passkey.verifyitsyoubeforethischange = この変更の前に、本人確認をしてください
 
@@ -892,7 +892,7 @@ account.passkeys.remove = 外す
 
 account.passkeys.rename = 名前を変更
 
-account.passkeys.toomanyattemptstryagainlater = 試行回数が多すぎます; あとでもう一度お試しください
+account.passkeys.toomanyattemptstryagainlater = 試行回数が多すぎます。あとでもう一度お試しください
 
 account.passkeys.yoursignin = サインイン登録
 
@@ -912,7 +912,7 @@ account.pay.ayearoramonth = 年額{ $year }、または月額{ $month }（税込
 
 account.pay.backtoyourjournal = ジャーナルに戻る
 
-account.pay.chooseaplan = プランを選択
+account.pay.chooseaplan = プランの選択
 
 account.pay.confirming = { $slot-1 }は、{ $slot-2 }からの確認を待っています。もうジャーナルに戻って構いません。支払いが確認されたあともジャーナルで{ $service }がオフと表示される場合は、ジャーナルからもう一度オンにしてください。もう一度支払いを求められることはありません。
 
@@ -1156,7 +1156,7 @@ account.portal.onagainfromyourjournal = をもう一度ジャーナルからオ�
 
 account.portal.onagaininyourjournal = をもう一度ジャーナルでオンにしてください。
 
-account.portal.onceyousigninthispagelists = サインインすると、{ $slot-1 }がサインイン登録について残している項目を、このページですべての種類について確認できます。
+account.portal.onceyousigninthispagelists = サインインすると、{ $slot-1 }がサインイン登録について残しているすべての種類の項目を、このページで確認できます。
 
 account.portal.oneoffnotice = 個別のお知らせ
 
@@ -1268,7 +1268,7 @@ account.portal.thesecouldntbeloadedjustnow = 現在、これらを読み込め�
 
 account.portal.thischangeneedsfreshcodeentercode = この変更には、新しいコードが必要です。確認済みのメールアドレスに送信したコードを入力してください。
 
-account.portal.thispagelistseverykindrecordsol = このページには、{ $slot-1 }がサインイン登録について残している項目が、すべての種類について表示されます。
+account.portal.thispagelistseverykindrecordsol = このページには、{ $slot-1 }がサインイン登録について残しているすべての種類の項目が表示されます。
 
 account.portal.tocontinueopen = 続けるには、
 
@@ -1296,11 +1296,11 @@ account.portal.verifywithpasskey = パスキーで確認
 
 account.portal.verifywithpasskey2 = パスキーで確認
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbcは、読める状態のジャーナルのコピーを保管することは決してなく、電話番号も収集しません。各セッションの接続元のネットワークアドレスは、暗号化して残しています。このページでは、短縮して表示します。サービスの料金を支払うと、カード、カードの名義、請求先住所を{ $slot-1 }が保管します。請求に関する質問に答えるため、運営者は、カードのブランド、下4桁、名義、請求先住所などの詳細を、{ $slot-2 }自身のダッシュボードで見られます。サービスポータルとホスト型のサービスが、カードの詳細を{ $slot-3 }に求めたり、残したりすることは決してありません。そこでほかに誰がそれらを見られるのか、またその理由は、
+account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbcは、読める状態のジャーナルのコピーを保管することは決してなく、電話番号も収集しません。各セッションの接続元のネットワークアドレスは、暗号化して残しています。このページでは、短縮して表示します。サービスの料金を支払うと、カード、カードの名義、請求先住所を{ $slot-1 }が保管します。請求に関する質問に答えるため、運営者は、カードのブランド、下4桁、名義、請求先住所などの詳細を、{ $slot-2 }自身のダッシュボードで見られます。サービスポータルとホスト型のサービスが、カードの詳細を{ $slot-3 }に求めたり、残したりすることは決してありません。そこでほかに誰がカードの詳細を見られるのか、またその理由は、
 
 account.portal.whatleavesyourdevice = デバイスの外に出るもの
 
-account.portal.whatsolpbckeepsisinthe.v2 = 。{ $slot-1 }が残すものの説明:
+account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 }が残すものの説明:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 }が残すものの説明:
 
@@ -1330,7 +1330,7 @@ account.portal.yourjournalneedsanupdatebeforeitcanturnthison = これをオン�
 
 account.portal.yourservices = 利用中のサービス
 
-account.portal.yourservicesstopassoonasyou = 確認するとすぐに、サービスは停止します。すでに実行中のバックアップや復元は、完了することがあります。{ $slot-1 }のアドレスは、最長15分間動作し続けることがあります。
+account.portal.yourservicesstopassoonasyou = 確認するとすぐに、サービスは停止します。すでに実行中のバックアップまたは復元は、完了することがあります。{ $slot-1 }のアドレスは、最長15分間動作し続けることがあります。
 
 account.portal.yoursignin = サインイン登録
 
