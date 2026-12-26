@@ -22,9 +22,9 @@ account.backuperase.beatsafetitle = 그대로 유지되는 것
 
 account.backuperase.beattimingbody = 그 저널의 새 백업과 복원은 즉시 중지됩니다. 이어서 저장소 정리가 실행되며, 그 백업의 저장소가 비면 확인이 완료됩니다.
 
-account.backuperase.beattimingtitle = 제거가 마무리되는 방식
+account.backuperase.beattimingtitle = 삭제가 마무리되는 방식
 
-account.backuperase.billingstillonpaidnoneleft = 암호화 백업 구독은 아직 활성 상태입니다. 저널을 백업할 계획이 없다면 암호화 백업 페이지의 "cancel contracts here"에서 구독을 취소할 수 있습니다.
+account.backuperase.billingstillonpaidnoneleft = 암호화 백업 구독은 여전히 활성 상태입니다. 저널을 백업할 계획이 없다면 암호화 백업 페이지의 "cancel contracts here"에서 구독을 취소할 수 있습니다.
 
 account.backuperase.billingstillonpaidothersleft = 다른 암호화 백업과 암호화 백업 구독은 활성 상태로 유지됩니다.
 
@@ -74,9 +74,9 @@ account.backuperase.errstorageunavailable = 지금은 { $slot-1 }가 저장소�
 
 account.backuperase.finishcheckstatus = 요청이 처리되었는지 확인하지 못했습니다. 다시 시도하기 전에 이 페이지를 새로 고치거나 암호화 백업 페이지를 확인하세요.
 
-account.backuperase.ineligibleclosedistinction = 로그인 등록과 서비스를 모두 해지하는 것은 별도의 일정에 따라 진행되며, 모든 서비스를 종료하고 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업을 삭제합니다. 저널 하나의 백업만 제거하는 방법이 아닙니다.
+account.backuperase.ineligibleclosedistinction = 로그인 등록과 서비스를 모두 해지하는 것은 별도의 일정에 따라 진행되며, 모든 서비스를 종료하고 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업을 삭제합니다. 저널 하나의 백업만 삭제하는 방법이 아닙니다.
 
-account.backuperase.ineligiblecomputerbody = 이용 기간 중에 그 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 항목을 삭제하기 전에, 백업에만 보관된 오래된 원본이 있는지 저널이 확인합니다.
+account.backuperase.ineligiblecomputerbody = 이용 기간 중에 그 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 삭제가 시작되기 전에, 백업에만 보관된 오래된 원본이 있는지 저널이 확인합니다.
 
 account.backuperase.ineligiblecomputertitle = 그 저널을 실행하는 컴퓨터가 아직 있는 경우
 
@@ -84,7 +84,7 @@ account.backuperase.ineligibleheading = 여기에서는 그 백업을 즉시 삭
 
 account.backuperase.ineligiblelapsealreadylapsed = 암호화 백업 이용 기간이 { $lapsedDate }에 끝났습니다. 다시 구독하지 않으면 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업이 { $erasesOn } 이후 자동으로 삭제될 예정입니다.
 
-account.backuperase.ineligiblelapsepaidmany = 구독을 취소하면 이용 기간이 끝나고 30일 뒤에 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업이 삭제됩니다. 다른 백업을 활성 상태로 두고 백업 하나만 제거할 수는 없습니다.
+account.backuperase.ineligiblelapsepaidmany = 구독을 취소하면 이용 기간이 끝나고 30일 뒤에 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업이 삭제됩니다. 다른 백업을 활성 상태로 두고 백업 하나만 삭제할 수는 없습니다.
 
 account.backuperase.ineligiblelapsepaidone = 구독을 취소하면 { $slot-1 }가 이용 기간이 끝난 뒤 30일 동안 백업을 보관한 다음 자동으로 삭제합니다.
 
@@ -130,7 +130,7 @@ account.backuperase.keyprogressready = 64자 중 64자 · 내 기기에서 서�
 
 account.backuperase.keytitle = 복구 키
 
-account.backuperase.keytrustbody = 브라우저는 복구 키를 일회용 요청에 서명하는 데만 사용한 다음 입력란을 비웁니다. 키 자체는 결코 네트워크로 전송되지 않습니다. 웹 페이지는 { $slot-1 }가 { $slot-2 }에서 제공하는 코드를 실행하므로, 그 코드가 내 기기에서 서명한다고 신뢰하는 경우에만 복구 키를 입력하세요.
+account.backuperase.keytrustbody = 브라우저는 복구 키를 일회용 요청에 서명하는 데만 사용한 다음 입력란을 비웁니다. 키 자체는 결코 네트워크로 전송되지 않습니다. 웹 페이지는 { $slot-1 }가 { $slot-2 }에서 제공하는 코드를 실행하므로, 그 코드가 내 기기에서 서명하는 것을 신뢰하는 경우에만 복구 키를 입력하세요.
 
 account.backuperase.keytrustsummary = 복구 키가 내 기기에 머무는 방식
 
@@ -144,7 +144,7 @@ account.backuperase.listheading = { $slot-1 }가 보유한 백업
 
 account.backuperase.listleadmany = 암호화된 사본만 삭제할 저널을 아래에서 하나 선택하세요. 백업 하나를 삭제해도 다른 백업, 암호화 백업 구독, 내 기기에 있는 저널은 그대로 유지됩니다.
 
-account.backuperase.listleadone = 백업을 삭제하면 그 암호화된 사본만 제거됩니다. 암호화 백업 구독은 취소되지 않으며, 내 기기에 있는 내 저널도 건드리지 않습니다.
+account.backuperase.listleadone = 백업을 삭제하면 그 암호화된 사본만 삭제됩니다. 암호화 백업 구독은 취소되지 않으며, 내 기기에 있는 내 저널도 건드리지 않습니다.
 
 account.backuperase.listunavailable = 지금은 { $slot-1 }가 암호화 백업 목록을 불러오지 못했습니다. 잠시 후 새로 고쳐 다시 시도하세요.
 
@@ -210,7 +210,7 @@ account.backuperase.rowviewreceiptcta = 처리 확인 기록
 
 account.backuperase.rowviewstatuscta = 상태
 
-account.backuperase.stillhavecomputer = 이용 기간 중이고 그 저널을 실행하는 컴퓨터가 아직 있다면, 대신 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 항목을 삭제하기 전에, 백업에만 있는 오래된 원본이 있는지 내 저널이 확인할 수 있습니다.
+account.backuperase.stillhavecomputer = 이용 기간 중이고 그 저널을 실행하는 컴퓨터가 아직 있다면, 대신 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 삭제가 시작되기 전에, 백업에만 있는 오래된 원본이 있는지 내 저널이 확인할 수 있습니다.
 
 account.backuperase.timingdisclosurebody = 확인하면 새로운 백업 접근이 즉시 중지됩니다. 그 저널이 최근에 온라인이었다면 이미 발급된 저장소 접근 권한이 최대 72시간 동안 유효할 수 있습니다. 그래서 { $slot-1 }는 암호화된 블록과 끝나지 않은 업로드를 지우고, 그 기간이 끝난 뒤 그 백업의 저장소가 비어 있는지 확인합니다.
 
@@ -252,7 +252,7 @@ account.billing.chooseyearlyormonthlybilling = 연간 결제 또는 월간 결�
 
 account.billing.complimentarywhileyoureanapprovedscout = 승인된 scout인 동안 무료
 
-account.billing.confidentialprocessingisalreadycomplimentaryforyou = 승인된 scout이므로 기밀 컴퓨팅을 이미 무료로 이용하고 있습니다.
+account.billing.confidentialprocessingisalreadycomplimentaryforyou = 승인된 scout이므로 기밀 컴퓨팅이 이미 무료로 제공됩니다.
 
 account.billing.currentperiodends = 결제 기간 종료일: { $date }
 
@@ -364,7 +364,7 @@ account.closurebackup.rowkeptreview = 확인한 뒤 30일 동안 보관한 다�
 
 account.closurebackup.rowkeptuntil = { $until }까지 보관한 다음 삭제
 
-account.closurebackup.ruleline = 로그인 등록을 해지할 때, 암호화 백업은 그 백업이 시작되기 전에 추가한 패스키로 확인한 경우에만 삭제됩니다. 그렇지 않으면 { $slot-1 }가 확인한 뒤 30일 동안 백업을 보관하므로, 다른 사람이 로그인 등록을 해지했더라도 내 이메일로 되찾을 수 있습니다.
+account.closurebackup.ruleline = 로그인 등록을 해지할 때, 암호화 백업은 그 백업이 시작되기 전에 추가한 패스키로 확인한 경우에만 삭제됩니다. 그렇지 않으면 확인한 뒤 30일 동안 { $slot-1 }가 백업을 보관하므로, 다른 사람이 로그인 등록을 해지했더라도 내 이메일로 되찾을 수 있습니다.
 
 account.credentialchange.emailverifiednowverifyyourpasskeytoo = 이메일을 확인했습니다. 이제 패스키도 확인하세요.
 
@@ -494,7 +494,7 @@ account.deletion.yourrequestcantbeconfirmedright = 지금은 요청을 확인할
 
 account.deletion.yourrequestcantbeconfirmedright2 = 지금은 요청을 확인할 수 없습니다. 다시 시도해 주세요.
 
-account.deletion.yourrequestwentthroughbutthispage = 요청은 처리되었지만 이 페이지를 완료하지 못했습니다. 현재 상태를 확인하거나 마음을 바꾸려면 서비스 포털로 돌아가세요.
+account.deletion.yourrequestwentthroughbutthispage = 요청은 처리되었지만 이 페이지가 끝까지 마무리되지 않았습니다. 현재 상태를 확인하거나 마음을 바꾸려면 서비스 포털로 돌아가세요.
 
 account.deletion.yourservicesarestoppingandyoursigninclosesatun = 서비스를 중지하고 있으며, 로그인 등록은 { $deadline }에 해지됩니다. 그 전까지는 마음을 바꿀 수 있습니다.
 
@@ -564,7 +564,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = 기밀 컴�
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = 기밀 컴퓨팅은 활성 구독이 있어야 켤 수 있습니다. 동의는 저장되었습니다. 구독하면, 내 저널이 아직 기다리는 동안 저절로 켜기를 마칩니다. 저널은 최대 한 시간 동안 기다립니다.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 직접 운영하는 모델에서 실행되며, 이 모델은 아무것도 보관하지 않습니다. 보존되는 내용이 없고, 검토하는 사람이 없으며, 학습에 사용되는 것이 없습니다. 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 아무것도 전송하지 않습니다. 그 경로에 제3자 AI 제공업체는 없습니다.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 직접 운영하는 모델에서 실행되며, 이 모델은 아무것도 보관하지 않습니다. 보존되는 내용이 없고, 검토하는 사람이 없으며, 학습에 사용되는 것이 없습니다. 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않습니다. 검증할 수 없으면 아무것도 전송하지 않습니다. 그 경로에 제3자 AI 제공업체는 없습니다.
 
 account.enable.continuewithscout = scout로 계속
 
@@ -706,7 +706,7 @@ account.enable.whatsrecorded = 기록되는 내용
 
 account.enable.youchoosewhatitmaysee = 에이전트가 무엇을 볼 수 있는지 직접 선택합니다. 내 저널 전체이거나, 선택한 패싯만입니다.
 
-account.enable.yourjournalchecksthenonlysends = 내 저널은 항목을 보내기 전에 상대편 서비스를 확인하고, 그 확인을 통과한 경우에만 보냅니다.
+account.enable.yourjournalchecksthenonlysends = 내 저널은 상대편 서비스를 확인하기 전에는 아무것도 보내지 않으며, 그 확인을 통과한 경우에만 보냅니다.
 
 account.enable.yourjournalgetsanaddressandwhatwesee = 내 저널은 인터넷 주소를 하나 받습니다. 에이전트의 요청은 암호화된 상태로 내 저널까지 이동하고, 그곳에서만 열립니다. { $slot-1 }는 그 사이의 릴레이를 운영하며, 릴레이를 지나는 내용은 읽을 수 없습니다. { $slot-2 }는 내 저널과 에이전트가 릴레이에 연결한 네트워크 주소, 둘이 만났다는 사실, 그 시점, 지나간 데이터의 양은 볼 수 있습니다. 나머지는 다음 문서에 있습니다:
 
@@ -736,23 +736,23 @@ account.export.supportrequestchangedwhilethisdownloadwas = 이 다운로드를 �
 
 account.export.thisdownloadrequestisntvalid = 이 다운로드 요청은 유효하지 않습니다
 
-account.export.thissectioncouldnotbeincluded = 이 구역을 포함하지 못했습니다
+account.export.thissectioncouldnotbeincluded = 이 섹션을 포함하지 못했습니다
 
-account.export.thissectioncouldnotbeincludedcompletely = 이 구역을 전부 포함하지 못했습니다
+account.export.thissectioncouldnotbeincludedcompletely = 이 섹션을 전부 포함하지 못했습니다
 
-account.export.thissectioncouldnotbereached = 이 구역에 연결하지 못했습니다
+account.export.thissectioncouldnotbereached = 이 섹션에 연결하지 못했습니다
 
-account.export.thissectioncouldnotbereachedin = 제시간에 이 구역에 연결하지 못했습니다
+account.export.thissectioncouldnotbereachedin = 제시간에 이 섹션에 연결하지 못했습니다
 
-account.export.thissectionisnotconnectedrightnow = 이 구역은 지금 연결되어 있지 않습니다
+account.export.thissectionisnotconnectedrightnow = 이 섹션은 지금 연결되어 있지 않습니다
 
-account.export.thissectionreturnedanunexpectedresponse = 이 구역이 예상하지 못한 응답을 반환했습니다
+account.export.thissectionreturnedanunexpectedresponse = 이 섹션이 예상하지 못한 응답을 반환했습니다
 
-account.export.thissectionreturnedanunreadableresponse = 이 구역이 읽을 수 없는 응답을 반환했습니다
+account.export.thissectionreturnedanunreadableresponse = 이 섹션이 읽을 수 없는 응답을 반환했습니다
 
-account.export.thissectionreturnedconflictingrecords = 이 구역이 서로 충돌하는 항목을 반환했습니다
+account.export.thissectionreturnedconflictingrecords = 이 섹션이 서로 충돌하는 항목을 반환했습니다
 
-account.export.thissectionwastoolargeincludesafely = 이 구역은 너무 커서 이 다운로드에 안전하게 포함할 수 없었습니다
+account.export.thissectionwastoolargeincludesafely = 이 섹션은 너무 커서 이 다운로드에 안전하게 포함할 수 없었습니다
 
 account.export.toomanyverificationattemptstryagainlater = 확인 시도가 너무 많았습니다. 나중에 다시 시도하세요
 
@@ -768,17 +768,17 @@ account.guidance.pending = 방금 결제했는데 구독이 아직 표시되지 
 
 account.guidance.permission = 공유된 기억에는 별도의 권한이 있습니다. 저널 전체를 선택했더라도, 공유된 기억을 켠 경우에만 에이전트가 읽을 수 있습니다.
 
-account.guidance.release = 이 저널 { $count }개는 아직 내 구독에 연결되어 있습니다. 새 저널로 바꾸려면 먼저 모두 구독에서 분리하세요.
+account.guidance.release = 이 저널 { $count }개는 여전히 내 구독에 연결되어 있습니다. 새 저널로 바꾸려면 먼저 모두 구독에서 분리하세요.
 
 account.guidance.scout = 승인된 scout는 암호화 백업, solstone.me, 기밀 컴퓨팅을 무료로 이용할 수 있습니다. 이미 결제하고 있는 서비스가 있다면, 승인되어도 그 구독은 취소되지 않습니다. 무엇이 갱신되는지 결제 관리에서 확인하세요.
 
 account.guidance.sme = solstone.me 구독 하나는 이 로그인 정보로 연결한 모든 저널에 적용됩니다.
 
-account.handles.blocked = 하일히틀러, heilhitler, 유대인을죽여라, 무슬림을죽여라, 흑인을죽여라, 중국인을죽여라, 조선족을죽여라, 일본인을죽여라, 한국인을죽여라, 동성애자를죽여라, 장애인을죽여라, 아동포르노판매, 아동포르노팝니다, 아동포르노삽니다, 아동포르노구매, 아동음란물판매, 아동음란물팝니다, 아동음란물삽니다
+account.handles.blocked = 하일히틀러, heilhitler, 유대인을죽여라, 무슬림을죽여라, 흑인을죽여라, 중국인을죽여라, 조선족을죽여라, 일본인을죽여라, 한국인을죽여라, 동성애자를죽여라, 장애인을죽여라, 아동포르노판매, 아동포르노팝니다, 아동포르노삽니다, 아동포르노구매, 아동음란물판매, 아동음란물팝니다, 아동음란물삽니다, 아동음란물구매, 아동성착취물판매, 아동성착취물팝니다, 아동성착취물삽니다, 아동성착취물구매
 
 account.handles.brand = 공식, gongsik
 
-account.handles.roles = 지원, 지원팀, 고객지원, 고객센터, 상담원, 로그인, 보안, 보안팀, 결제, 결제팀, 청구, 복구, 신고, 신고센터, 관리자, 운영자, 운영진, 운영팀, 직원, 인증, 인증됨, 본인인증, 본인확인, 도움말, 공식, 공식계정, 공식지원, 중재자, 모더레이터, gwanrija, unyeongja, unyeongjin, gogaeksenteo, gongsik
+account.handles.roles = 지원팀, 고객지원, 고객센터, 상담원, 로그인, 보안, 보안팀, 결제, 결제팀, 청구, 복구, 신고, 신고센터, 관리자, 운영자, 운영진, 운영팀, 직원, 인증, 인증됨, 본인인증, 본인확인, 도움말, 공식, 공식계정, 공식지원, 중재자, 모더레이터, gwanrija, gwallija, unyeongja, unyeongjin, gogaeksenteo, gongsik
 
 account.head.updaterefused = 업데이트 거부됨
 
@@ -810,7 +810,7 @@ account.mail.yourequestedachangetoyourpasskeysoremailaddres = 패스키나 이�
 
 account.mail.yourequestedacopyofthedataheldwithyoursolstone = solstone 서비스 로그인 정보에 대해 보유한 데이터의 사본을 요청했습니다.
 
-account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }그 전에 확인하지 않으면 로그인 등록이 { $deadline }에 해지됩니다.
+account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }{ $deadline } 전에 확인하지 않으면 그 시각에 로그인 등록이 해지됩니다.
 
 account.mail.yoursolpbcsignincode = { $slot-1 } 로그인 코드: { $code }
 
@@ -1024,11 +1024,11 @@ account.portal.catchupnotice = 밀린 안내
 
 account.portal.confidentialprocessing = 기밀 컴퓨팅
 
-account.portal.confidentialprocessingnocontentisretainedno = 기밀 컴퓨팅: 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다.
+account.portal.confidentialprocessingnocontentisretainedno = 기밀 컴퓨팅: 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않습니다.
 
 account.portal.confirmitsyou = 본인 확인
 
-account.portal.confirmitsyoufirstifservice = 먼저 본인 확인을 하세요. 연결할 수 없는 서비스가 있으면, 파일에서 그 서비스의 구역이 불완전한 것으로 표시됩니다.
+account.portal.confirmitsyoufirstifservice = 먼저 본인 확인을 하세요. 연결할 수 없는 서비스가 있으면, 파일에서 그 서비스 섹션이 불완전한 것으로 표시됩니다.
 
 account.portal.confirmyourdownload = 다운로드 확인
 
@@ -1064,7 +1064,7 @@ account.portal.entercodesentyourverifiedemailaddress = 확인된 이메일 주�
 
 account.portal.eventid = 이벤트 ID
 
-account.portal.filesremoved = 제거한 파일 수
+account.portal.filesremoved = 삭제한 파일 수
 
 account.portal.freeasscout = scout로서 무료
 
@@ -1444,7 +1444,7 @@ account.scout.testerprogram = · 테스터 프로그램
 
 account.scout.yourjournaldoesthechecking = 확인은 내 저널이 합니다
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않습니다. 검증할 수 없으면 전송하지 않습니다.
 
 account.scout.yourservices = 내 서비스
 
