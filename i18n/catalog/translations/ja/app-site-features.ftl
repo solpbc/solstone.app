@@ -944,7 +944,7 @@ site.features.sourcesondevicesyoulivewith = 普段使っているデバイスに
 
 site.features.sourcespeek = アプリで見てみる: { $slot-2 }用の{ $slot-1 }アプリの、ソースの操作項目
 
-site.features.storebuilds = iphoneとipadでは、ポルトガル語（ブラジル）はTestFlightで使えます。App Store版にはまだありません。
+site.features.storebuilds = iphoneとipadでは、新しく追加した言語は先にTestFlightで使えるようになるため、App Store版にはまだないことがあります。
 
 site.features.streamingvideostepsaside = 配信動画が流れている間は一時停止します{ $slot-1 }#{ $slot-2 }
 
