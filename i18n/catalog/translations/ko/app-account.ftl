@@ -76,7 +76,7 @@ account.backuperase.finishcheckstatus = 요청이 처리되었는지 확인하�
 
 account.backuperase.ineligibleclosedistinction = 로그인 등록과 서비스를 모두 해지하는 것은 별도의 일정에 따라 진행되며, 모든 서비스를 종료하고 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업을 삭제합니다. 저널 하나의 백업만 제거하는 방법이 아닙니다.
 
-account.backuperase.ineligiblecomputerbody = 이용 기간 중에 그 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 무엇이든 삭제하기 전에, 백업에만 보관된 오래된 원본이 있는지 저널이 확인합니다.
+account.backuperase.ineligiblecomputerbody = 이용 기간 중에 그 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 항목을 삭제하기 전에, 백업에만 보관된 오래된 원본이 있는지 저널이 확인합니다.
 
 account.backuperase.ineligiblecomputertitle = 그 저널을 실행하는 컴퓨터가 아직 있는 경우
 
@@ -210,7 +210,7 @@ account.backuperase.rowviewreceiptcta = 처리 확인 기록
 
 account.backuperase.rowviewstatuscta = 상태
 
-account.backuperase.stillhavecomputer = 이용 기간 중이고 그 저널을 실행하는 컴퓨터가 아직 있다면, 대신 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 무엇이든 삭제하기 전에, 백업에만 있는 오래된 원본이 있는지 내 저널이 확인할 수 있습니다.
+account.backuperase.stillhavecomputer = 이용 기간 중이고 그 저널을 실행하는 컴퓨터가 아직 있다면, 대신 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 항목을 삭제하기 전에, 백업에만 있는 오래된 원본이 있는지 내 저널이 확인할 수 있습니다.
 
 account.backuperase.timingdisclosurebody = 확인하면 새로운 백업 접근이 즉시 중지됩니다. 그 저널이 최근에 온라인이었다면 이미 발급된 저장소 접근 권한이 최대 72시간 동안 유효할 수 있습니다. 그래서 { $slot-1 }는 암호화된 블록과 끝나지 않은 업로드를 지우고, 그 기간이 끝난 뒤 그 백업의 저장소가 비어 있는지 확인합니다.
 
@@ -564,7 +564,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = 기밀 컴�
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = 기밀 컴퓨팅은 활성 구독이 있어야 켤 수 있습니다. 동의는 저장되었습니다. 구독하면, 내 저널이 아직 기다리는 동안 저절로 켜기를 마칩니다. 저널은 최대 한 시간 동안 기다립니다.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 직접 운영하는 모델에서 실행되며, 이 모델은 아무것도 보관하지 않습니다. 보존되는 내용이 없고, 검토하는 사람이 없으며, 학습에 사용되는 것이 없습니다. 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 아무것도 전송하지 않습니다. 그 경로에 제3자 AI 제공업체는 없습니다.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 직접 운영하는 모델에서 실행되며, 이 모델은 아무것도 보관하지 않습니다. 보존되는 내용이 없고, 검토하는 사람이 없으며, 학습에 사용되는 것이 없습니다. 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 아무것도 전송하지 않습니다. 그 경로에 제3자 AI 제공업체는 없습니다.
 
 account.enable.continuewithscout = scout로 계속
 
@@ -706,7 +706,7 @@ account.enable.whatsrecorded = 기록되는 내용
 
 account.enable.youchoosewhatitmaysee = 에이전트가 무엇을 볼 수 있는지 직접 선택합니다. 내 저널 전체이거나, 선택한 패싯만입니다.
 
-account.enable.yourjournalchecksthenonlysends = 내 저널은 무엇이든 보내기 전에 상대편 서비스를 확인하고, 그 확인을 통과한 경우에만 보냅니다.
+account.enable.yourjournalchecksthenonlysends = 내 저널은 항목을 보내기 전에 상대편 서비스를 확인하고, 그 확인을 통과한 경우에만 보냅니다.
 
 account.enable.yourjournalgetsanaddressandwhatwesee = 내 저널은 인터넷 주소를 하나 받습니다. 에이전트의 요청은 암호화된 상태로 내 저널까지 이동하고, 그곳에서만 열립니다. { $slot-1 }는 그 사이의 릴레이를 운영하며, 릴레이를 지나는 내용은 읽을 수 없습니다. { $slot-2 }는 내 저널과 에이전트가 릴레이에 연결한 네트워크 주소, 둘이 만났다는 사실, 그 시점, 지나간 데이터의 양은 볼 수 있습니다. 나머지는 다음 문서에 있습니다:
 
@@ -1024,7 +1024,7 @@ account.portal.catchupnotice = 밀린 안내
 
 account.portal.confidentialprocessing = 기밀 컴퓨팅
 
-account.portal.confidentialprocessingnocontentisretainedno = 기밀 컴퓨팅: 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 합니다.
+account.portal.confidentialprocessingnocontentisretainedno = 기밀 컴퓨팅: 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다.
 
 account.portal.confirmitsyou = 본인 확인
 
@@ -1444,7 +1444,7 @@ account.scout.testerprogram = · 테스터 프로그램
 
 account.scout.yourjournaldoesthechecking = 확인은 내 저널이 합니다
 
-account.scout.yourjournalmustverifytheservicebeforeanythingi = 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.scout.yourjournalmustverifytheservicebeforeanythingi = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
 
 account.scout.yourservices = 내 서비스
 
@@ -1838,11 +1838,11 @@ account.services.yourjournaldoesntneedsolpbctobereachableatunne = 내 저널에 
 
 account.services.yourjournalisencryptedonyourdevice = 사본은 본인만 가진 키로 내 기기에서 암호화됩니다. 누가 저장하든 그 내용을 읽을 수 없습니다.
 
-account.services.yourjournalmustverifyservicebeforeanything = 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifyservicebeforeanything = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
 
-account.services.yourjournalmustverifyservicebeforeanything3 = 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 하며, 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifyservicebeforeanything3 = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 하며, 검증할 수 없으면 전송하지 않습니다.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = 무엇이든 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifytheservicebeforeanythingi = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
 
 account.services.yourjournalsagentsappworkswith = 내 저널의 에이전트 화면은 직접 운영하는 경로와 { $slot-1 } 중 어느 쪽과도 함께 쓸 수 있습니다. { $slot-2 }는 주소이고, 에이전트 화면은 무엇이 연결되는지 관리하는 곳입니다.
 
@@ -2258,7 +2258,7 @@ account.transparency.canceled = 취소됨
 
 account.transparency.cancellationsyoudeclared = 직접 신고한 취소
 
-account.transparency.cause = 정당한 사유 있음
+account.transparency.cause = 중대한 사유로 인한 취소
 
 account.transparency.centstaxincluded = 센트, 세금 포함
 
@@ -2318,7 +2318,7 @@ account.transparency.encryptedhandoffcredential = 암호화된 넘겨주기 자�
 
 account.transparency.endsat = 종료
 
-account.transparency.endstoday = 오늘 종료
+account.transparency.endstoday = 당일 종료
 
 account.transparency.expires = · 만료
 
@@ -2648,7 +2648,7 @@ account.transparency.whetheritwasacancelforaseriousreason = 중대한 사유로 
 
 account.transparency.wholemonthsrefunded = 환불된 온전한 개월 수
 
-account.transparency.windowat = 청약 철회 기한
+account.transparency.windowat = 청약 철회 기간 시작
 
 account.transparency.you = 나
 
