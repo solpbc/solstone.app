@@ -1342,7 +1342,7 @@ account.reclaim.copied = コピーしました
 
 account.reclaim.copy = コピー
 
-account.reclaim.costs = バックアップを取り戻すのは無料です。取り戻しても、以前のサインイン登録やサブスクリプションは再開されません。
+account.reclaim.costs = バックアップを取り戻すのは無料です。取り戻しても、以前のサインイン登録もサブスクリプションも再開されません。
 
 account.reclaim.downloadagain = もう一度ダウンロード
 
@@ -1386,11 +1386,11 @@ account.reclaim.step1 = コンピューターにrcloneとresticをインスト�
 
 account.reclaim.step2 = ターミナルで、アクセスファイルのあるフォルダを開き、暗号化されたコピー全体を保存します:
 
-account.reclaim.step3 = 次に、そのコピーからジャーナルのフォルダを復元します。resticにパスワードを求められたら、バックアップの復旧キーを、大文字で、スペースを入れずに入力します。
+account.reclaim.step3 = 次に、そのコピーからジャーナルのフォルダを復元します。resticにパスワードを求められたら、バックアップの復旧キーを、半角の大文字で、スペースを入れずに入力します。
 
-account.reclaim.step4 = 次に、ジャーナルをインストールした状態で、復元したものを自分のジャーナルにします。そのフォルダの中で、ジャーナルは以前のコンピューターでのパスの下にあります。実行する前に、最後の/のあとに残りのパスを追加します。macでは、journalアプリのjournalメニューにある"管理者のターミナルを開く"で実行し、その前にアクセスファイルのあるフォルダへ移動します。
+account.reclaim.step4 = 次に、ジャーナルをインストールした状態で、復元したものを自分のジャーナルにします。そのフォルダの中で、ジャーナルは以前のコンピューターでのパスの下にあります。実行する前に、最後の/のあとに残りのパスを追加します。macでは、journalアプリのjournalメニューにある"管理者のターミナルを開く"でターミナルを開き、実行する前にアクセスファイルのあるフォルダへ移動して実行します。
 
-account.reclaim.stepsheading = コンピューターに保存する
+account.reclaim.stepsheading = コンピューターへの保存
 
 account.reclaim.title = 暗号化バックアップを取り戻す
 
@@ -1406,7 +1406,7 @@ account.renewal.thankyouforyourservicesubscription = { $slot-1 }のサブスク�
 
 account.renewal.thankyoufromjer = jerより、ありがとうございます
 
-account.renewal.weappreciateyoubeingapartofourmissiontogivee = すべての人にデジタルな記憶のための安全な場所を届けるという、sol pbcの使命に加わってくれて、感謝しています。
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = すべての人にデジタルな記憶のための安全な場所を届けるという、sol pbcの使命をともに進められることに感謝しています。
 
 account.renewal.yourjournalisalwaysprivateonlyyours = ジャーナルはいつも非公開で、自分だけのものです。
 
@@ -1470,7 +1470,7 @@ account.services.available = 利用可能
 
 account.services.available2 = 利用可能
 
-account.services.availableapprovedscoutsthinkoffyourdevice = 承認済みのscoutが利用できます。デバイスの外で、{ $slot-1 }が運営するコンフィデンシャルハードウェアを使って思考します。サービスは、プロンプトや応答の内容を一切保持しません。
+account.services.availableapprovedscoutsthinkoffyourdevice = 承認済みのscoutが利用できます。デバイスの外で、{ $slot-1 }が運営するコンフィデンシャルハードウェアを使って思考します。サービスは、プロンプトも応答の内容も一切保持しません。
 
 account.services.availableenablefromyourjournal = ジャーナルからオンにできます
 
@@ -1496,7 +1496,7 @@ account.services.cancel = キャンセル
 
 account.services.cancelencryptedbackup = 暗号化バックアップを解約
 
-account.services.cannotseeyourtraffic = 通過する通信の中身は見られません
+account.services.cannotseeyourtraffic = 通過する通信の中身は見えません
 
 account.services.check = 検証
 
@@ -1596,7 +1596,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 送ります�
 
 account.services.noanalyticsandnotrackingsignin = アナリティクスもトラッキングもありません。サインインするのは、オンにしたものを管理するときだけです。solstone自体がサインインを求めることは決してありません。
 
-account.services.noanalyticsnobehavioralprofilingandno = アナリティクスも行動プロファイリングもありません。経路に入る第三者は、スマートフォンのプッシュ通知サービスと、iPhoneの場合は、sol pbcの中継点が動くネットワークを提供する{ $slot-1 }だけです。通知が行動を見張る手段になることは決してありません。
+account.services.noanalyticsnobehavioralprofilingandno = アナリティクスも行動プロファイリングもありません。経路に入る第三者は、スマートフォンのプッシュ通知サービスと、iphoneの場合は、sol pbcの中継点が動くネットワークを提供する{ $slot-1 }だけです。通知が行動を見張る手段になることは決してありません。
 
 account.services.nocontentisretainednohumanreviews = 内容は保持されません · 人が確認することはありません · 学習には使われません
 
@@ -1628,7 +1628,7 @@ account.services.nottrackingsurface = トラッキングの手段ではありま
 
 account.services.off = オフ
 
-account.services.offuntilyouturnitonturn = オンにするまではオフです; ジャーナルからいつでもオフにできます; 取り残されるものはありません（取り残されるようなものを、そもそも残していないためです）。
+account.services.offuntilyouturnitonturn = オンにするまではオフです。ジャーナルからいつでもオフにできます。取り残されるものはありません（取り残されるようなものを、そもそも残していないためです）。
 
 account.services.on2 = オン
 
@@ -1764,7 +1764,7 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstoneアプ
 
 account.services.thinkingleaves = 外に出るのは思考
 
-account.services.thinkoffyourdeviceonconfidentialhardware = デバイスの外で、{ $slot-1 }が運営するコンフィデンシャルハードウェアを使って思考します。サービスは、プロンプトや応答の内容を一切保持しません。
+account.services.thinkoffyourdeviceonconfidentialhardware = デバイスの外で、{ $slot-1 }が運営するコンフィデンシャルハードウェアを使って思考します。サービスは、プロンプトも応答の内容も一切保持しません。
 
 account.services.torequestaccess = のページを開いてください。
 
@@ -1840,7 +1840,7 @@ account.services.yourjournalisencryptedonyourdevice = コピーは、自分だ�
 
 account.services.yourjournalmustverifyservicebeforeanything = 何かを送信する前に、ジャーナルがサービスを検証する必要があります。検証できない場合、ジャーナルは送信しません。
 
-account.services.yourjournalmustverifyservicebeforeanything3 = 何かを送信する前に、ジャーナルがサービスを検証する必要があります; 検証できない場合、ジャーナルは送信しません。
+account.services.yourjournalmustverifyservicebeforeanything3 = 何かを送信する前に、ジャーナルがサービスを検証する必要があります。検証できない場合、ジャーナルは送信しません。
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = 何かを送信する前に、ジャーナルがサービスを検証する必要があります。検証できない場合、ジャーナルは送信しません。
 
@@ -2032,7 +2032,7 @@ account.support.inprogress = 進行中
 
 account.support.istillneedhelp = まだサポートが必要
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = 件名、メッセージ、ファイル、作業用の分類を含め、送信した依頼の詳細をサポートサービスが削除し、それらがこの先戻らないことを理解しています。残るのは、最小限の終了マーカー、それを自分に表示するために必要な限られた所有者と終了の記録、限られた配信と再試行の記録です。
+account.support.iunderstandthatsupportservicepermanentlyremoves = 件名、メッセージ、ファイル、作業用の分類を含め、送信した依頼の詳細をサポートサービスが削除し、この先戻らないことを理解しています。残るのは、最小限の終了マーカー、終了マーカーを自分に表示するために必要な限られた所有者と終了の記録、限られた配信と再試行の記録です。
 
 account.support.messages = メッセージ
 
@@ -2120,7 +2120,7 @@ account.support.thisrequestchangedbeforethisactioncould = この操作が完了�
 
 account.support.thissolvedit = これで解決
 
-account.support.thosefilesdonotmatchearlierbatch = それらのファイルは、前回のファイルの組み合わせと一致しません。新しい添付の操作を確認してください。
+account.support.thosefilesdonotmatchearlierbatch = そのファイルは、前回のファイルの組み合わせと一致しません。新しい添付の操作を確認してください。
 
 account.support.tryagain = 再試行
 
@@ -2188,7 +2188,7 @@ account.supportdraft.recenterrorstatelines2 = 直近のエラー/状態の行:
 
 account.supportdraft.reportfrom2 = レポート:{ $slot-1 }
 
-account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = サインインに備えてこの報告を保存することが、ブラウザでできませんでした。下の内容をコピーし、サインインしたあとでサポートに貼り付けてください。
+account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = ブラウザが、サインインに備えてこの報告を保存できませんでした。下の内容をコピーし、サインインしたあとでサポートに貼り付けてください。
 
 account.supportforms.working = 処理しています…
 
@@ -2236,7 +2236,7 @@ account.transparency.authenticatorfingerprint = 認証器のフィンガープ�
 
 account.transparency.backup = バックアップ
 
-account.transparency.backupkeptafterclose = サインイン登録の解除の依頼から30日間保存される暗号化バックアップと、それを返すために{ $slot-1 }が必要とするもの。そのバックアップの開始前に追加したパスキーで解除を確認した場合は、保存されません
+account.transparency.backupkeptafterclose = サインイン登録の解除依頼から30日間保存される暗号化バックアップと、バックアップを返すために{ $slot-1 }が必要とするもの。そのバックアップの開始前に追加したパスキーで解除を確認した場合は、保存されません
 
 account.transparency.backupsdeletedafterencryptedbackupended = 完了した暗号化バックアップの削除
 
@@ -2308,7 +2308,7 @@ account.transparency.emails = メールアドレス ·
 
 account.transparency.encryptedatrest = 保存時に暗号化
 
-account.transparency.encryptedatrestshortenedfordisplay = 保存時に暗号化; 表示用に短縮
+account.transparency.encryptedatrestshortenedfordisplay = 保存時に暗号化、表示用に短縮
 
 account.transparency.encryptedbackup = 暗号化バックアップ
 
@@ -2384,7 +2384,7 @@ account.transparency.managesignin2 = サインイン登録を管理
 
 account.transparency.method = 方法
 
-account.transparency.millisecondsclaimnotanexpiry = 取得時刻のミリ秒; 有効期限ではありません
+account.transparency.millisecondsclaimnotanexpiry = 取得時刻のミリ秒。有効期限ではありません
 
 account.transparency.millisecondssinceunixepoch = UNIXエポックからのミリ秒
 
@@ -2514,9 +2514,9 @@ account.transparency.retiredbackupauthenticationtokens = 使われなくなっ�
 
 account.transparency.retiredbrokerauthenticationhash = 使われなくなったブローカーの認証ハッシュ
 
-account.transparency.retiredtransientscoutenablecodes = 使われなくなった、scout用の一時的なオンにするコード
+account.transparency.retiredtransientscoutenablecodes = 使われなくなった、scoutをオンにするための一時的なコード
 
-account.transparency.retiring = 提供終了の処理中
+account.transparency.retiring = 終了処理中
 
 account.transparency.revoked2 = 取り消し: { $date }
 
@@ -2648,7 +2648,7 @@ account.transparency.whetheritwasacancelforaseriousreason = 重大な理由に�
 
 account.transparency.wholemonthsrefunded = 返金した月数（1か月単位）
 
-account.transparency.windowat = 期間
+account.transparency.windowat = 期間の開始日
 
 account.transparency.you = 自分
 
