@@ -36,7 +36,7 @@ site.brand.copyhexffcc33 = HEX値#FFCC33をコピー
 
 site.brand.copysvg = { $slot-1 }をコピー
 
-site.brand.daygroundthelogoasatimeof = 日中の背景: 1日の時刻を表す背景としてのロゴ。仕様の全文と体験用デモ付き
+site.brand.daygroundthelogoasatimeof = dayground: 1日の時刻を表す背景としてのロゴ。仕様の全文と体験用デモ付き
 
 site.brand.dodont = 良い例 { $slot-1 } 悪い例
 
@@ -676,27 +676,27 @@ site.daygroundspec.abrowserunderprefersreducedmotionthe = | **{ $slot-1 }が有�
 
 site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = 非表示のブラウザのドキュメントは、タイマー、アニメーションフレーム、canvasの処理を実行せず、再び表示されたときに今の分を示します。
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }。** スマートフォンのアプリは、今のところ日中の背景を描きません。{ $slot-2 }のスマートウォッチアプリは、黒の上に描きます。画面を操作できる間は、0.20のロゴ、両方の光、星、10個の先端、オーロラを描き、流星群は長時間露光で描きます。アンビエントモードでは、代わりに時刻と小さな灰色のロゴを表示します。Composeで作る場合は、{ $slot-4 }でロゴの{ $slot-5 }を描く{ $slot-3 }と、{ $slot-6 }、そして1分ごとに動く{ $slot-7 }を使います。外観モードは、{ $slot-8 }か、アプリ自体のライト、ダーク、システムの選択を解決した値で、時計に合わせて切り替えることは決してありません。位置は上のとおりです。どの権限の状態でも、日中の背景のために{ $slot-9 }や{ $slot-10 }を呼び出すことはありません。タイムゾーンは{ $slot-11 }から取ります。
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }。** スマートフォンのアプリは、今のところdaygroundを描きません。{ $slot-2 }のスマートウォッチアプリは、黒の上に描きます。画面を操作できる間は、0.20のロゴ、両方の光、星、10個の先端、オーロラを描き、流星群は長時間露光で描きます。アンビエントモードでは、代わりに時刻と小さな灰色のロゴを表示します。Composeで作る場合は、{ $slot-4 }でロゴの{ $slot-5 }を描く{ $slot-3 }と、{ $slot-6 }、そして1分ごとに動く{ $slot-7 }を使います。外観モードは、{ $slot-8 }か、アプリ自体のライト、ダーク、システムの選択を解決した値で、時計に合わせて切り替えることは決してありません。位置は上のとおりです。どの権限の状態でも、daygroundのために{ $slot-9 }や{ $slot-10 }を呼び出すことはありません。タイムゾーンは{ $slot-11 }から取ります。
 
 site.daygroundspec.aniossheetdoesnotpausethe = **iosのシートは空を一時停止しません。** シートは半分の高さのことがあり、プッシュされた画面は空を共有します。そのため、シートが空を完全に覆っていることをプラットフォームが示すまで、共有の時計は動き続けます。これは分かっている制限で、非表示時の処理についての保証ではありません。
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **どのプラットフォームでも。** { $slot-1 }を読み込みます（viewBoxは{ $slot-2 }、先端の半径は{ $slot-3 }を中心に13.5）。{ $slot-4 }倍に拡大縮小し、中心をP(t)へ移動し、面で切り抜き、不透明度をαにします。地色は§ 6、光は§ 7、時刻は§§ 4と5から取ります。§§ 3から7のすべては{ $slot-5 }の純粋関数で、{ $slot-7 }の{ $slot-6 }がそれに当たります。その関数として一度だけ書き、{ $slot-8 }でテストしてください。**外観モードはシステムから読み取り、決して設定しないでください。** 夜空も同じ種類の関数で、そのフレームに対する{ $slot-9 }に、筋のためだけの小数の秒を加えたものです（§ 10）。
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **その面が、自分の理由ですでに持っている位置。** プラットフォーム自体の太陽の時刻は、すでにあり、何も求めずに使える場合、この段に当たります。日中の背景が位置を取得することは決してありません。許可を求める画面は出さず、どの権限の状態でも、プラットフォームの位置情報APIを呼び出しません。すでに権限があっても同じです。日中の背景のために呼び出すなら、それはやはり位置情報のリクエストだからです。
+site.daygroundspec.apositionthesurfacealreadyhasin = **その面が、自分の理由ですでに持っている位置。** プラットフォーム自体の太陽の時刻は、すでにあり、何も求めずに使える場合、この段に当たります。daygroundが位置を取得することは決してありません。許可を求める画面は出さず、どの権限の状態でも、プラットフォームの位置情報APIを呼び出しません。すでに権限があっても同じです。daygroundのために呼び出すなら、それはやはり位置情報のリクエストだからです。
 
-site.daygroundspec.appearancedaynightduskthewindowthe = | 外観モード | 昼 | 夜（日暮れ → 時間帯、時間帯 → 夜明け） | 真の黒に近いダーク | 上に載るテキスト |
+site.daygroundspec.appearancedaynightduskthewindowthe = | 外観モード | 昼 | 夜（日暮れ → 時間帯、時間帯 → 夜明け） | 深夜 | 上に載るテキスト |
 
 site.daygroundspec.appearancetheownerssystemappearancenever = | **外観モード** | **所有者のシステムの外観モード**。時計で決めることは決してなく、独自の設定もありません | 所有者の設定が、そのまま設定になります |
 
 site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = 現地の午前0時より後の日の入り（レイキャビク、6月21日）は、日の入りまでは昼、その後は夕方として扱い、光が夜明けの角へ飛ぶことは決してありません。5時間より短い夜も、1分で急に切り替わることなく、なめらかに消えて戻ります。
 
-site.daygroundspec.asurfacewhoseowngroundisanother = **面自体の地色が、ブランドの別の地色の場合**（タイルのクリーム色{ $slot-1 }、白）は、それをライトの昼の地色として使い、夜と真の黒に近いダークは表の値のままにします。**スマートウォッチ**にはライトモードがないので、ダークの行を使います（§ 11）。
+site.daygroundspec.asurfacewhoseowngroundisanother = **面自体の地色が、ブランドの別の地色の場合**（タイルのクリーム色{ $slot-1 }、白）は、それをライトの昼の地色として使い、夜と深夜は表の値のままにします。**スマートウォッチ**にはライトモードがないので、ダークの行を使います（§ 11）。
 
 site.daygroundspec.at0800thetopleftquarter = 08:00には、ロゴの左上の4分の1が見えます。12:53には、本体が上部いっぱいに広がり、中心は右端のすぐ内側にあります。17:30には、右下の4分の1です。
 
 site.daygroundspec.atnightthelogoisntdrawn = 夜はロゴを描かないので、空がその代わりに唯一の図形になります。1つの面に1つの1日という決まりは変わりません。ロゴが去るにつれて空が現れ、両方が画面にあるのは薄明の間だけです。
 
-site.daygroundspec.atranslucentpanelovertheskyis = **空の上の半透明のパネルは、ライトの色の95%以上にします。** クリーム色90%では、ライトの真の黒に近いダークの上のパネルに載せたオレンジのテキスト{ $slot-1 }は4.42:1、95%では4.67:1です。
+site.daygroundspec.atranslucentpanelovertheskyis = **空の上の半透明のパネルは、ライトの色の95%以上にします。** クリーム色90%では、ライトの深夜の上のパネルに載せたオレンジのテキスト{ $slot-1 }は4.42:1、95%では4.67:1です。
 
 site.daygroundspec.att0andt1no = { $slot-1 }と{ $slot-2 }では、ロゴはどの部分も見えません（先端がちょうど角に触れます）。
 
@@ -712,7 +712,7 @@ site.daygroundspec.bowsagittachord007919tan36 = | **ふくらみ**（矢高 ÷ �
 
 site.daygroundspec.brightnesscurveriseholdsetsineease = | **明るさの曲線** | **昇る · 保つ · 沈む**: 道のりの最初の22%は正弦のイーズイン、中間は最大、最後の22%は正弦のイーズアウト | |
 
-site.daygroundspec.buildingsomethingforanownerfromtheir = 所有者のジャーナルをもとに、所有者のために何かを作りますか？ 日中の背景も一緒に使ってください。必要なものは、すべてこれらのファイルにあります。
+site.daygroundspec.buildingsomethingforanownerfromtheir = 所有者のジャーナルをもとに、所有者のために何かを作りますか？ daygroundも一緒に使ってください。必要なものは、すべてこれらのファイルにあります。
 
 site.daygroundspec.cliptothesurfacenothingofthe = 面で**切り抜きます**。ロゴのどの部分も、フレームの外には描きません。
 
@@ -724,13 +724,13 @@ site.daygroundspec.coloronlightmixfff3cfgold0 = **ライトでの色:** { $slot-
 
 site.daygroundspec.coloroutsidesolstonesbrandcolorsthe = | **{ $slot-1 }のブランドカラー以外の色** | オーロラの緑{ $slot-2 } → 紫{ $slot-3 }。それ以外はなし | |
 
-site.daygroundspec.coloroutsidesolstonesbrandcolorsthex1cfe3ef6 = **{ $slot-1 }のブランドカラー以外の色。** 日中の背景の中で、{ $slot-2 }のブランドカラーではない色は、オーロラの緑と紫だけです。真の黒に近いダークのオーロラの中だけで使います。パレットではなく、UI、テキスト、ブランドの色としては決して使いません。
+site.daygroundspec.coloroutsidesolstonesbrandcolorsthex1cfe3ef6 = **{ $slot-1 }のブランドカラー以外の色。** daygroundの中で、{ $slot-2 }のブランドカラーではない色は、オーロラの緑と紫だけです。深夜のオーロラの中だけで使います。パレットではなく、UI、テキスト、ブランドの色としては決して使いません。
 
 site.daygroundspec.contentfollowstheownersappearanceevery = | **コンテンツ** | 所有者の外観モードに従います。どの地色も、OKLab L 0.5を境に、自分の外観モードの側にあるので、コンテンツが反転することは決してありません | |
 
 site.daygroundspec.contentneverflipseverylightgroundsits = **コンテンツは決して反転しません:** ライトの地色はすべてOKLab L 0.5より上、ダークの地色はすべて下にあります。暖かいダークの{ $slot-1 }は、orange inkの色相をインク色の明度にしたものなので、灰色ではなく暖かい暗さになります。ライトの夜は、ブランド自体の色調です。
 
-site.daygroundspec.copythesefilesintowhatyoubuild = これらのファイルは、作るものの中にコピーしてください。そこからリンクしないでください。リンクすると、所有者のリクエストが私たちのサーバーに送られてしまいます。日中の背景にネットワークが必要になることは決してありません。
+site.daygroundspec.copythesefilesintowhatyoubuild = これらのファイルは、作るものの中にコピーしてください。そこからリンクしないでください。リンクすると、所有者のリクエストが私たちのサーバーに送られてしまいます。daygroundにネットワークが必要になることは決してありません。
 
 site.daygroundspec.dark392e26creammixed080toward = | **ダーク** | **{ $slot-1 }**: クリーム色をインク色へ0.80、次に暖かいダーク{ $slot-2 }へ0.45混ぜたもの · L 0.31 | **{ $slot-3 }**: クリーム色をインク色へ0.90、次に暖かいダークへ0.45混ぜたもの · L 0.27 | **{ $slot-4 }**: 0.955、次に0.45 · L 0.25 | タイルのクリーム色 ≥ 12.0:1 |
 
@@ -740,7 +740,7 @@ site.daygroundspec.dawnduskw1envtfull = **夜明け → 日暮れ:** { $slot-1 }
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }、{ $slot-2 }、{ $slot-3 }。
 
-site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 }が、これをすべて行います。{ $slot-2 }は、背景が透明なページの後ろに日中の背景を描き、分に合わせて動かします。{ $slot-3 }は、自作のレンダラー用に、1フレーム分の数値を返します。{ $slot-4 }は、デバイスのタイムゾーンから日の出と日の入りを返します。{ $slot-5 }は、canvasに夜を描きます。
+site.daygroundspec.daygroundjsdoesallofthismount = { $slot-1 }が、これをすべて行います。{ $slot-2 }は、背景が透明なページの後ろにdaygroundを描き、分に合わせて動かします。{ $slot-3 }は、自作のレンダラー用に、1フレーム分の数値を返します。{ $slot-4 }は、デバイスのタイムゾーンから日の出と日の入りを返します。{ $slot-5 }は、canvasに夜を描きます。
 
 site.daygroundspec.daygroundjshttpssolstoneappbranddayground = [dayground.js]({ $slot-1 } エンジン。依存関係はなし
 
@@ -770,9 +770,9 @@ site.daygroundspec.fromdusktodawntheskycomes = 日暮れから夜明けまで、
 
 site.daygroundspec.glowgradientradialalphaaat0 = | **光のグラデーション** | 放射状: 半径の0%でアルファa、38%で0.45 a、100%で0 | |
 
-site.daygroundspec.groundcrossfadedaynightlinearover = | **地色のクロスフェード** | 昼 → 夜は、それぞれの薄明の間に直線的に変化（夜明けから日の出まで1 → 0、日の入りから日暮れまで0 → 1）。夜 → 真の黒に近いダークは{ $slot-1 }（§ 4） | |
+site.daygroundspec.groundcrossfadedaynightlinearover = | **地色のクロスフェード** | 昼 → 夜は、それぞれの薄明の間に直線的に変化（夜明けから日の出まで1 → 0、日の入りから日暮れまで0 → 1）。夜 → 深夜は{ $slot-1 }（§ 4） | |
 
-site.daygroundspec.groundslightdayfefcf8nightaea393true = | **地色** | **ライト:** 昼{ $slot-1 } · 夜{ $slot-2 } · 真の黒に近いダーク{ $slot-3 } · **ダーク:** 昼{ $slot-4 } · 夜{ $slot-5 } · 真の黒に近いダーク{ $slot-6 }（§ 6） | |
+site.daygroundspec.groundslightdayfefcf8nightaea393true = | **地色** | **ライト:** 昼{ $slot-1 } · 夜{ $slot-2 } · 深夜{ $slot-3 } · **ダーク:** 昼{ $slot-4 } · 夜{ $slot-5 } · 深夜{ $slot-6 }（§ 6） | |
 
 site.daygroundspec.halobydaypeakalpha022 = | **昼の光輪** | 最大アルファ**0.22** × 明るさの曲線 | |
 
@@ -782,25 +782,25 @@ site.daygroundspec.haloradiusrrthesuns = | **光輪の半径** | **φ × R**（R
 
 site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **見えないときは処理を止めます。** 非表示のブラウザのドキュメントや、スクロールして見えなくなった空は、ホストの1分間隔のタイマーも含めて、タイマー、アニメーションフレーム、canvasの処理を実行しません。戻ったときに、今の時刻を読み取ります。ネイティブの描画は、シーンと描画自体が見えているかどうか（macでは、キーボードフォーカスではなく、ウィンドウが隠れているかと最小化。スマートフォンと{ $slot-1 }では、バックグラウンドの状態。スマートウォッチでは、常時表示の非アクティブ状態は見えているとみなし、バックグラウンドはみなしません）と、システムの、動きを減らす設定と低電力の情報に従います。
 
-site.daygroundspec.insidethetruedarkwindownoglow = 真の黒に近いダークの時間帯の中では、光を描かず、地色は真の黒に近いダークの地色になります。
+site.daygroundspec.insidethetruedarkwindownoglow = 深夜の時間帯では、光を描かず、地色は深夜の地色になります。
 
 site.daygroundspec.insidethewindoww0 = **時間帯の中:** { $slot-1 }。
 
 site.daygroundspec.inthelongexposureatrailappears = 長時間露光では、筋が流れる分の始めに軌跡が現れ、10分間が終わるとすべての軌跡が消えます。再開時に筋が遅れたり、もう一度流れたりすることはありません。
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos（SwiftUI）。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、日中の背景のために{ $slot-7 }は使いません。位置は段1か、なしです。どの権限の状態でも、日中の背景のために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos（SwiftUI）。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、daygroundのために{ $slot-7 }は使いません。位置は段1か、なしです。どの権限の状態でも、daygroundのために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
 
 site.daygroundspec.itdoesthisinwhicheverappearancethe = これは、所有者が選んだどちらの外観モードでも行われます。ライトモードの所有者の夜は、明かりが角に残る、ランプに照らされた紙です。ダークモードの所有者の昼は、少し明るくした暖かい暗さの上を、ロゴが横切ります。本当に暗いのは、真夜中の前後の数時間だけです。
 
-site.daygroundspec.itgoesoutinsidethetruedark = 真の黒に近いダークの時間帯の中では、**光は消えます**（{ $slot-1 }）。夜には、数時間続く本当の底があります。
+site.daygroundspec.itgoesoutinsidethetruedark = 深夜の時間帯では、**光は消えます**（{ $slot-1 }）。夜には、数時間続く本当の底があります。
 
 site.daygroundspec.legibilityisfixedinthecontainerand = 読みやすさは、コンテナとラベルで確保します。夜を明るくして確保することは決してありません。
 
 site.daygroundspec.letmbelocalminutessincemidnight = **m**を現地の午前0時からの分数、**rise**と**set**を同じ時計での日の出と日の入り、**tw = 30**とします。
 
-site.daygroundspec.levelsradii1751381 = | **段階** | 半径は1.75 · 1.38 · 1.08 · 0.85 px（1段ごとに × φ^−½）。ダークのアルファは0.92 · 0.64 · 0.45 · 0.31（1段ごとに × φ^−¾）。段階*n*は、{ $slot-1 }が0.18 · 0.38 · 0.58 · 0.74を超えるとフェードインします（0.2にわたるsmoothstep）。日暮れにはいちばん明るい段階、真の黒に近いダークではすべての段階が出ます。どの星も{ $slot-2 }だけ暗くするので、明るい角の近くでは星が薄くなります。 |
+site.daygroundspec.levelsradii1751381 = | **段階** | 半径は1.75 · 1.38 · 1.08 · 0.85 px（1段ごとに × φ^−½）。ダークのアルファは0.92 · 0.64 · 0.45 · 0.31（1段ごとに × φ^−¾）。段階*n*は、{ $slot-1 }が0.18 · 0.38 · 0.58 · 0.74を超えるとフェードインします（0.2にわたるsmoothstep）。日暮れにはいちばん明るい段階、深夜にはすべての段階が出ます。どの星も{ $slot-2 }だけ暗くするので、明るい角の近くでは星が薄くなります。 |
 
-site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **ライト** | サーフェスのクリーム色{ $slot-1 } | **{ $slot-2 }**: クリーム色を色調{ $slot-3 }へ0.70、次に{ $slot-4 }へ0.30混ぜたもの（OKLab） · L 0.72 | **{ $slot-5 }**: 色調{ $slot-6 }を{ $slot-7 }へ0.45混ぜたもの · L 0.61 | インク色は夜に7.0:1、真の黒に近いダークで**4.4985:1**（§ 9） |
+site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **ライト** | サーフェスのクリーム色{ $slot-1 } | **{ $slot-2 }**: クリーム色を色調{ $slot-3 }へ0.70、次に{ $slot-4 }へ0.30混ぜたもの（OKLab） · L 0.72 | **{ $slot-5 }**: 色調{ $slot-6 }を{ $slot-7 }へ0.45混ぜたもの · L 0.61 | インク色は夜に7.0:1、深夜に**4.4985:1**（§ 9） |
 
 site.daygroundspec.macthesameswiftrendererasthe = **mac。** スマートフォンと同じSwiftのレンダラーを、セットアップ画面の後ろで使います。見えているかどうかは、キーボードフォーカスではなく、ウィンドウが隠れているかと最小化で決まります。
 
@@ -826,7 +826,7 @@ site.daygroundspec.n2thevalues = 2 · 値
 
 site.daygroundspec.n3geometrywherethelogogoes = 3 · 図形: ロゴの位置
 
-site.daygroundspec.n4athetwilightweightandtruedark = 4a · 薄明の重みと真の黒に近いダーク
+site.daygroundspec.n4athetwilightweightandtruedark = 4a · 薄明の重みと深夜
 
 site.daygroundspec.n4timethedaysparameter = 4 · 時刻: 1日のパラメーター
 
@@ -846,11 +846,11 @@ site.daygroundspec.n9contentontop = 9 · 上に載るコンテンツ
 
 site.daygroundspec.night0day1night1before = **night**（0 = 昼、1 = 夜）: 夜明け前は1。夜明けから日の出までは{ $slot-1 }。昼の間は0。日の入りから日暮れまでは{ $slot-2 }。日暮れの後は1。
 
-site.daygroundspec.nighttruedarkthegroundatnight = **夜 → 真の黒に近いダーク**: 夜の地色は{ $slot-1 }です（§ 6）。
+site.daygroundspec.nighttruedarkthegroundatnight = **夜 → 深夜**: 夜の地色は{ $slot-1 }です（§ 6）。
 
-site.daygroundspec.nonetworkcallandnolocationrequest = 日中の背景が、ネットワークを呼び出したり、位置情報をリクエストしたりすることはありません。プラットフォームの位置情報APIの呼び出しは、許可済みの場合も含め、どの権限の状態でもリクエストに当たります。手動で決める時刻も、そのための設定もありません。
+site.daygroundspec.nonetworkcallandnolocationrequest = daygroundが、ネットワークを呼び出したり、位置情報をリクエストしたりすることはありません。プラットフォームの位置情報APIの呼び出しは、許可済みの場合も含め、どの権限の状態でもリクエストに当たります。手動で決める時刻も、そのための設定もありません。
 
-site.daygroundspec.nothingreactstothedaygroundnoshadows = 日中の背景には、**何も反応しません**。太陽が落とす影も、視差も、背景から取った色もありません。夜空も同じで、星、筋、オーロラに反応するものはありません。
+site.daygroundspec.nothingreactstothedaygroundnoshadows = daygroundには、**何も反応しません**。太陽が落とす影も、視差も、背景から取った色もありません。夜空も同じで、星、筋、オーロラに反応するものはありません。
 
 site.daygroundspec.notsurejustasktheresa = 迷ったら、聞いてください。お問い合わせフォーム: [solpbc.org/contact]({ $slot-1 }
 
@@ -884,11 +884,11 @@ site.daygroundspec.samplepositionsonthephonelinepath = スマートフォンで�
 
 site.daygroundspec.sizesider2risthe = **大きさ。** { $slot-1 }、{ $slot-2 }。Rは先端の半径で、ロゴの光線の先端は半径Rの円の上にあります。{ $slot-3 }のviewBoxは、先端の半径13.5に対して幅が27単位なので、{ $slot-4 }倍に拡大縮小し、その中心{ $slot-5 }を太陽の中心の位置に置きます。
 
-site.daygroundspec.solarmidnightisthemidpointofdusk = **正子**（太陽の真夜中）は、日暮れと次の夜明けの中間点で、日の入りと次の日の出の中間点でもあります。**真の黒に近いダーク**は、正子を中心とする時間帯で、長さは{ $slot-2 }として{ $slot-1 }、0より短くなることは決してありません（{ $slot-3 }、{ $slot-4 }）。光には、消えていくために1時間以上、戻るために1時間以上が必ず残ります。5時間より短い夜では、真の黒に近いダークが短くなり、2時間以下の白夜では、真の黒に近いダークはありません。その場合、光は中間点で0に触れるだけです。
+site.daygroundspec.solarmidnightisthemidpointofdusk = **正子**（太陽の真夜中）は、日暮れと次の夜明けの中間点で、日の入りと次の日の出の中間点でもあります。**深夜**は、正子を中心とする時間帯で、長さは{ $slot-2 }として{ $slot-1 }、0より短くなることは決してありません（{ $slot-3 }、{ $slot-4 }）。光には、消えていくために1時間以上、戻るために1時間以上が必ず残ります。5時間より短い夜では、深夜が短くなり、2時間以下の白夜では、深夜はありません。その場合、光は中間点で0に触れるだけです。
 
 site.daygroundspec.solstonesappsonappledevicesat = | **Appleのデバイスの{ $slot-1 }アプリ、フルモーション**（mac、{ $slot-2 }、{ $slot-3 }、手首を上げたスマートウォッチ） | 筋を1つずつ**最大60 fps**で動かし、筋と筋の間は休みます。流れている筋がない間は、フレームの時計を動かしません | 変化は1分に1回 |
 
-site.daygroundspec.sunriseandsunsetcomefromalatitude = 日の出と日の入りは、緯度、経度、今日の日付から、標準的な日の出の方程式（NOAA、*almanac for computers*、天頂角90.833°）を使って、デバイス上で計算します。{ $slot-2 }の{ $slot-1 }は、現地の分を返す参照実装です。日中の背景は、どこにも何も送りません。サーバーの呼び出しも、ログも、おおよその位置情報もありません。
+site.daygroundspec.sunriseandsunsetcomefromalatitude = 日の出と日の入りは、緯度、経度、今日の日付から、標準的な日の出の方程式（NOAA、*almanac for computers*、天頂角90.833°）を使って、デバイス上で計算します。{ $slot-2 }の{ $slot-1 }は、現地の分を返す参照実装です。daygroundは、どこにも何も送りません。サーバーの呼び出しも、ログも、おおよその位置情報もありません。
 
 site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **日の出と日の入り** | システムのタイムゾーンの基準点（またはすでに手元にある位置）と日付から、デバイス上で計算（§ 5） | |
 
@@ -896,19 +896,19 @@ site.daygroundspec.surfacetheshowersstreakstheaurora = | 面 | 流星群の筋 |
 
 site.daygroundspec.terminalsnoskyglowonly11none = | **ターミナル** | 空はなく、光だけ（§ 11） | なし |
 
-site.daygroundspec.terminalsthesamefunctionbutaterminal = **ターミナル。** 同じ関数ですが、ターミナルには切り抜くロゴがないので、そこでの日中の背景は**光だけ**です。その日の進み具合に応じた角に暖かい色が付き、夜空はありません。粗いロゴを描くのではなく、そのことを伝えてください。
+site.daygroundspec.terminalsthesamefunctionbutaterminal = **ターミナル。** 同じ関数ですが、ターミナルには切り抜くロゴがないので、そこでのdaygroundは**光だけ**です。その日の進み具合に応じた角に暖かい色が付き、夜空はありません。粗いロゴを描くのではなく、そのことを伝えてください。
 
 site.daygroundspec.textneversitsdirectlyonthelogo = ダークの地色では、**テキストをロゴの上にじかに載せることは決してありません**。夜の地色の上で、0.55のgoldに載せたクリーム色のテキストは3.4:1で、AAを下回ります。ライトの地色では、ロゴの上のインク色は余裕をもって満たしますが、一貫させるために規則は同じです。テキストにはコンテナを用意してください。
 
 site.daygroundspec.theandroidwatchthelongexposurewhile = | **{ $slot-1 }のスマートウォッチ** | 画面を操作できる間は長時間露光（§ 11） | 変化は1分に1回 |
 
-site.daygroundspec.theappearanceequalsthesystemsat = **外観モードは、どの分でもシステムと同じです:** 正午と真夜中にデバイスの設定を切り替えると、1分以内に地色が追従します。日中の背景が外観モードを設定することはありません。
+site.daygroundspec.theappearanceequalsthesystemsat = **外観モードは、どの分でもシステムと同じです:** 正午と真夜中にデバイスの設定を切り替えると、1分以内に地色が追従します。daygroundが外観モードを設定することはありません。
 
-site.daygroundspec.theappiconalockupinthe = **アプリアイコン、ナビゲーションのロゴの組み合わせ、小さな状態のロゴ**は、そのまま残します。日中の背景は、その面の唯一の図形で、コンテンツの中の小さなロゴ1つは数に入れません。2つ目の日中の背景を置くことは決してありません。1つの面に、1つの1日です。
+site.daygroundspec.theappiconalockupinthe = **アプリアイコン、ナビゲーションのロゴの組み合わせ、小さな状態のロゴ**は、そのまま残します。daygroundは、その面の唯一の図形で、コンテンツの中の小さなロゴ1つは数に入れません。2つ目のdaygroundを置くことは決してありません。1つの面に、1つの1日です。
 
-site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 }は、常に日中の背景を描きます。手首を上げている間は、ダークの行に0.20のロゴ、下げている間は、黒の上にダークの行のロゴを0.50で描きます。テキストは下敷きの上にだけ載せます。
+site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 }は、常にdaygroundを描きます。手首を上げている間は、ダークの行に0.20のロゴ、下げている間は、黒の上にダークの行のロゴを0.50で描きます。テキストは下敷きの上にだけ載せます。
 
-site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }。** 日中の背景は、いつでもスマートウォッチの背景です。手首を上げている間は、ダークの行に0.20のロゴです（§ 9a）。手首を下げている間は、黒の上にダークの行のロゴが0.50で、上にコンテンツはありません。ホストはシーンが続く間ずっと残るので、手首を下げても変わるのは描き方だけです。夜もスマートウォッチに届きます。手首を上げている間はスマートフォンと同じように描き（§ 10a）、下げている間は、長時間露光に加えて、1分に1回変わるオーロラを描きます。watchosにはCore Imageがないので、スマートウォッチのオーロラのぼかしは、位置をずらした9回の加算描画です。スマートウォッチのテキストは下敷きの上にだけ載せます。コントロールではシステムのガラス、詳細パネルの後ろでは標準のマテリアルです。
+site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }。** daygroundは、いつでもスマートウォッチの背景です。手首を上げている間は、ダークの行に0.20のロゴです（§ 9a）。手首を下げている間は、黒の上にダークの行のロゴが0.50で、上にコンテンツはありません。ホストはシーンが続く間ずっと残るので、手首を下げても変わるのは描き方だけです。夜もスマートウォッチに届きます。手首を上げている間はスマートフォンと同じように描き（§ 10a）、下げている間は、長時間露光に加えて、1分に1回変わるオーロラを描きます。watchosにはCore Imageがないので、スマートウォッチのオーロラのぼかしは、位置をずらした9回の加算描画です。スマートウォッチのテキストは下敷きの上にだけ載せます。コントロールではシステムのガラス、詳細パネルの後ろでは標準のマテリアルです。
 
 site.daygroundspec.theapplewatchwristdownthelong = | **{ $slot-1 }、手首を下げているとき** | 黒の上に長時間露光 | 変化は1分に1回で、常時表示が描き直す頻度と同じです（§ 11） |
 
@@ -916,7 +916,7 @@ site.daygroundspec.thearcacirculararcsubtending36 = | **弧** | **36°**の円�
 
 site.daygroundspec.thearcsubtends36001 = 弧の角度は36.0° ± 0.1°です（{ $slot-1 }を計算します）。
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **オーロラ** | 真の黒に近いダークの中だけです。45分（時間帯が短い場合はその半分）かけて、なめらかに現れて消えます。縦の光の筋で、下端が弧の円に沿い（ひだは ± 0.04 × side）、0.42 × sideの高さまで伸びます。下端の緑{ $slot-1 }から上の紫{ $slot-2 }へ変わります。最大アルファは、ダークで0.34、ライトで0.42 × 1.3で、これにイーズを掛けます。ダークでは光のように加算し、ライトではscreenで合成するので、地色が明るくなります。4分の1の解像度で描き、約3.6 pxのぼかしを掛けます。**形は1分に1回**（刻みでの位相の変化）だけ変わり、刻みの間に変わることは決してありません。動きを減らす設定や低電力では、一晩中1つの形を保ちます。 |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **オーロラ** | 深夜の間だけです。45分（時間帯が短い場合はその半分）かけて、なめらかに現れて消えます。縦の光の筋で、下端が弧の円に沿い（ひだは ± 0.04 × side）、0.42 × sideの高さまで伸びます。下端の緑{ $slot-1 }から上の紫{ $slot-2 }へ変わります。最大アルファは、ダークで0.34、ライトで0.42 × 1.3で、これにイーズを掛けます。ダークでは光のように加算し、ライトではscreenで合成するので、地色が明るくなります。4分の1の解像度で描き、約3.6 pxのぼかしを掛けます。**形は1分に1回**（刻みでの位相の変化）だけ変わり、刻みの間に変わることは決してありません。動きを減らす設定や低電力では、一晩中1つの形を保ちます。 |
 
 site.daygroundspec.thebows007919cthe = **ふくらみ。** { $slot-1 }（矢高）を、弦のうちフレームの**上**の側に取ります。{ $slot-3 }の法線{ $slot-2 }のうち、y成分が負のものを使います。
 
@@ -928,15 +928,15 @@ site.daygroundspec.thecirclerarcc8ss2 = **円。** { $slot-1 }。中心は{ $slo
 
 site.daygroundspec.thecoordinatescomefromthefirstof = 座標は、次の3つの段のうち、最初に座標を持っているものから取ります:
 
-site.daygroundspec.thecrossfadedaynightlinearacross = **クロスフェード:** 昼 → 夜は、それぞれ30分の薄明の間に直線的に変わり、夜 → 真の黒に近いダークは{ $slot-1 }で変わります（§ 4a）。そのため、角の光が消えるのとちょうど同じように地色が深まり、光が戻るとともに戻ります。
+site.daygroundspec.thecrossfadedaynightlinearacross = **クロスフェード:** 昼 → 夜は、それぞれ30分の薄明の間に直線的に変わり、夜 → 深夜は{ $slot-1 }で変わります（§ 4a）。そのため、角の光が消えるのとちょうど同じように地色が深まり、光が戻るとともに戻ります。
 
-site.daygroundspec.thedaygroundcropsandfadesthelogo = 日中の背景は、意図してロゴを切り取り、薄くします。[日中の背景の1つの場面]({ $slot-1 }を載せる物も、ロゴを切り取ります。それ以外の場所では、ロゴをそのまま使ってください。
+site.daygroundspec.thedaygroundcropsandfadesthelogo = daygroundは、意図してロゴを切り取り、薄くします。[daygroundの1つの場面]({ $slot-1 }を載せる物も、ロゴを切り取ります。それ以外の場所では、ロゴをそのまま使ってください。
 
-site.daygroundspec.thedaygroundisabackgroundeverythingthat = 日中の背景は、背景です。意味を持つものはすべて、その上の、専用のコンテナに載せます。
+site.daygroundspec.thedaygroundisabackgroundeverythingthat = daygroundは、背景です。意味を持つものはすべて、その上の、専用のコンテナに載せます。
 
-site.daygroundspec.thedaygroundisforappsthatshow = 日中の背景は、{ $slot-1 }のジャーナルのデータを表示するアプリのためのものです。そのために作りましたし、そのように使ってほしいと考えています。これは規則ではなく目安で、コードはオープンソースのままです。使っても、{ $slot-2 }がそのアプリを作った、または推薦しているという意味にはなりません。
+site.daygroundspec.thedaygroundisforappsthatshow = daygroundは、{ $slot-1 }のジャーナルのデータを表示するアプリのためのものです。そのために作りましたし、そのように使ってほしいと考えています。これは規則ではなく目安で、コードはオープンソースのままです。使っても、{ $slot-2 }がそのアプリを作った、または推薦しているという意味にはなりません。
 
-site.daygroundspec.thedaygroundneverasksforalocation = 日中の背景が位置情報を求めることは決してありません。日の出と日の入りは、デバイスのタイムゾーンから、デバイス上で計算します。
+site.daygroundspec.thedaygroundneverasksforalocation = daygroundが位置情報を求めることは決してありません。日の出と日の入りは、デバイスのタイムゾーンから、デバイス上で計算します。
 
 site.daygroundspec.thedayhalogoldradiusrcentred = **昼の光輪:** gold、半径{ $slot-1 }、太陽が中心、{ $slot-2 }。
 
@@ -952,7 +952,7 @@ site.daygroundspec.thehiddensunsparametertet = **隠れた太陽のパラメー�
 
 site.daygroundspec.thelightnightgoesdownto8c806e = ライトの夜は{ $slot-1 }まで暗くなります（§ 6）。その地色でAAに近いのはインク色{ $slot-2 }だけで、**4.4985:1**と、基準を超えるのではなく、ちょうど基準上です。より淡いインク色は大きく下回ります（{ $slot-3 }は1.98:1、{ $slot-4 }は1.50:1、オレンジのテキストの色{ $slot-5 }は1.30:1）。そのため、夜のライトモードでも、コンテナの規則をダークモードと同じように守ります。
 
-site.daygroundspec.thelighttruedarkisthedeepest = ライトの真の黒に近いダークは、地色にじかに描いたインク色{ $slot-1 }が、四捨五入で4.5:1を保てる、いちばん深いライトの夜です（四捨五入しないと4.4985:1なので、そこでのテキストは§ 9に従います）。後ろの地色が薄暗くなっても、パネルとコンテンツは明るいままです。
+site.daygroundspec.thelighttruedarkisthedeepest = ライトの深夜は、地色にじかに描いたインク色{ $slot-1 }が、四捨五入で4.5:1を保てる、いちばん深いライトの夜です（四捨五入しないと4.4985:1なので、そこでのテキストは§ 9に従います）。後ろの地色が薄暗くなっても、パネルとコンテンツは明るいままです。
 
 site.daygroundspec.thelogoasdrawngoldffcc33beams = | **ロゴ** | 描かれたとおり: goldの{ $slot-1 }の光線、orangeの{ $slot-2 }の輪 | ロゴを描き直すことは決してありません |
 
@@ -966,9 +966,9 @@ site.daygroundspec.thenightiscachednotredrawneach = **夜はキャッシュし�
 
 site.daygroundspec.thenightskyatsolarmidnighton = **夜空:** 計算例のフレームの正子では、空が{ $slot-2 }の{ $slot-1 }と一致します（同じフレームの入力なら{ $slot-3 }ではピクセル単位で完全に一致し、ネイティブではラスタライザーの差の範囲内）。昼は、夜のものを何も描かず、計算もしません。
 
-site.daygroundspec.thenightskythedaysroad = | **夜空** | 空とともに巡る、1日の道の星。10個の先端。正子の流星群。真の黒に近いダークで太陽の道に出るオーロラ（§ 8） | |
+site.daygroundspec.thenightskythedaysroad = | **夜空** | 空とともに巡る、1日の道の星。10個の先端。正子の流星群。深夜に太陽の道に出るオーロラ（§ 8） | |
 
-site.daygroundspec.theownersappearancepickstherow = 所有者の外観モードが行を選び、時刻が、3つの地色のどれを表示するかを選びます。日中の背景が外観モードを設定することは決してありません。配色の強制も、テーマの急な切り替えも、時計による反転もありません。
+site.daygroundspec.theownersappearancepickstherow = 所有者の外観モードが行を選び、時刻が、3つの地色のどれを表示するかを選びます。daygroundが外観モードを設定することは決してありません。配色の強制も、テーマの急な切り替えも、時計による反転もありません。
 
 site.daygroundspec.theplaygroundonthispageplaysa = このページの体験用デモは、1日を20秒で再生し、クリックすると流星群を再生します。これは見るためのもので、実際の面は分単位で動きます。
 
@@ -976,15 +976,15 @@ site.daygroundspec.thepositionupdatesatmostoncea = 位置の更新は多くて�
 
 site.daygroundspec.thereferenceisnightskyandnightskymathin = 基準は、{ $slot-3 }の{ $slot-1 }と{ $slot-2 }です。このセクションとコードが食い違うときは、コードが正しいものとします。
 
-site.daygroundspec.thereisnohandsetsunriseor = 手動で決める日の出や日の入りはなく、日中の背景の設定も一切ありません。白夜や極夜（日の出がない）では、最後に有効だった組を保ちます。1日に1回、およびシステムのタイムゾーンか手元の位置が変わったときに、再計算します。
+site.daygroundspec.thereisnohandsetsunriseor = 手動で決める日の出や日の入りはなく、daygroundの設定も一切ありません。白夜や極夜（日の出がない）では、最後に有効だった組を保ちます。1日に1回、およびシステムのタイムゾーンか手元の位置が変わったときに、再計算します。
 
 site.daygroundspec.thesameunderreducemotionorlow = | **同じもの、動きを減らす設定または低電力のとき** | 長時間露光 | 一晩中、固定した1つの形 |
 
-site.daygroundspec.theshower11meteorsinthe10 = | **流星群** | **正子**（真の黒に近いダークの中央）から10分間に流れる11個の流星です。毎晩同じ11個（シード1021）で、{ $slot-1 }の間だけ描きます。どれも先端の内側から始まり、10本の光線の向きのどれかに沿って外へ流れます。長さは0.75～1.25秒、0.16～0.30 × sideです。1.4 pxの細い線で、ダークではクリーム色{ $slot-2 }（最大アルファ0.95）、ライトでは白（0.98）です。頭の後ろに、長さの0.42の尾が付きます。 |
+site.daygroundspec.theshower11meteorsinthe10 = | **流星群** | **正子**（深夜の中央）から10分間に流れる11個の流星です。毎晩同じ11個（シード1021）で、{ $slot-1 }の間だけ描きます。どれも先端の内側から始まり、10本の光線の向きのどれかに沿って外へ流れます。長さは0.75～1.25秒、0.16～0.30 × sideです。1.4 pxの細い線で、ダークではクリーム色{ $slot-2 }（最大アルファ0.95）、ライトでは白（0.98）です。頭の後ろに、長さの0.42の尾が付きます。 |
 
 site.daygroundspec.theskyturnsfieldstreamandtips = | **空は巡る** | 一面の星、流れ、先端は、{ $slot-1 }を中心に{ $slot-2 }だけ回ります。{ $slot-3 }は、太陽自体の符号付きの36°です（§ 3）。スマートフォンでは1分に約2 pxで、太陽と同じ速さです。分の刻みで動きます。 |
 
-site.daygroundspec.thesolstonelogoisasunand = { $slot-1 }のロゴは太陽で、日中の背景は、1日そのものの時計です。ロゴは、夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。いつも画面より大きいので、見えるのは一部だけです。弧はロゴ自体の輪の1区画分（36°）、大きさは画面の短い辺のφ倍、色はロゴの色です。注意を引こうとすることは決してありません。1日のだいたいどのあたりにいるのかを、言葉なしで伝えます。
+site.daygroundspec.thesolstonelogoisasunand = { $slot-1 }のロゴは太陽で、daygroundは、1日そのものの時計です。ロゴは、夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。いつも画面より大きいので、見えるのは一部だけです。弧はロゴ自体の輪の1区画分（36°）、大きさは画面の短い辺のφ倍、色はロゴの色です。注意を引こうとすることは決してありません。1日のだいたいどのあたりにいるのかを、言葉なしで伝えます。
 
 site.daygroundspec.thesolstonelogoisasunbehind = { $slot-1 }のロゴは太陽です。{ $slot-2 }の画面の後ろで、1日の時刻を刻みます。夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。夜になると、地色が暗くなり、角に光が残り、星が現れます。このページに、仕組み、作り方、使う場面まで、デザインのすべてがあります。
 
@@ -1006,7 +1006,7 @@ site.daygroundspec.thetwilightweightw01says = **薄明の重み{ $slot-1 }** ∈
 
 site.daygroundspec.thewindowdawnxdawnmdawn = **時間帯 → 夜明け:** { $slot-1 }、{ $slot-2 }。上と左右対称です。
 
-site.daygroundspec.truedark180mincentredonsolar = | **真の黒に近いダーク** | 正子を中心に**180分**。この中では薄明の光は0 | |
+site.daygroundspec.truedark180mincentredonsolar = | **深夜** | 正子を中心に**180分**。この中では薄明の光は0 | |
 
 site.daygroundspec.twilight30mineithersideofsunrise = | **薄明** | 日の出と日の入りの前後**30分**ずつ | |
 
@@ -1286,7 +1286,7 @@ site.featuresdevices.signedupdatestheappchecksforitself = 署名付きのアッ�
 
 site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-2 }の{ $slot-1 }。2分経過、実行中の表示と停止ボタン
 
-site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがある
+site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
 
 site.featuresdevices.solstoneonwindowsgoodeveningscreenon = 接続済みの{ $slot-2 }用の{ $slot-1 }アプリ。画面はオン、音声と{ $slot-3 }はオフ、フォルダはセットアップできる状態
 
@@ -1348,13 +1348,13 @@ site.featuresdevices.yourterminal = ターミナル
 
 site.featuresdevices.yourtmuxsessionscomeintoyourjournal = tmuxのセッションは、{ $slot-1 }アプリを通じて、スクリーンショットなしのテキストとしてジャーナルに入ります。
 
-site.featuresevidence.acallwitheachlineattributedto = 通話。各行に話者が付いている
+site.featuresevidence.acallwitheachlineattributedto = 通話。各行に話者が付いています
 
 site.featuresevidence.acallwithhisbrothertwovoices = 兄弟との通話: 2つの声があり、各行がどちらの声か示されています。
 
-site.featuresevidence.ameetingsaccountintheowner.v2 = 所有者自身の言葉で書かれた会議の内容。{ $slot-1 }自分で修正{ $slot-2 }の印が付いている
+site.featuresevidence.ameetingsaccountintheowner.v2 = 所有者自身の言葉で書かれた会議の内容。{ $slot-1 }自分で修正{ $slot-2 }の印が付いています
 
-site.featuresevidence.ameetingtranscripteachlinewiththe = 会議の文字起こし。各行に、話した人が付いている
+site.featuresevidence.ameetingtranscripteachlinewiththe = 会議の文字起こし。各行に、話した人が付いています
 
 site.featuresevidence.correctionsacorrectionshowsontheactivity = { $slot-1 }修正。{ $slot-2 }修正は、変更したアクティビティに表示され、そこから取り消せます。
 
@@ -1380,7 +1380,7 @@ site.featuresevidence.n6december840thewordsas = 12月6日、8:40。文字起こ�
 
 site.featuresevidence.n840thenamesiniteach = 8:40: 出てきた名前と、それぞれについての1行の説明。ジャーナルが書いたもので、話された言葉とは分けて残します。
 
-site.featuresevidence.namesfromameetingeachwitha = 会議に出てきた名前。それぞれに1行の説明が付いている
+site.featuresevidence.namesfromameetingeachwitha = 会議に出てきた名前。それぞれに1行の説明が付いています
 
 site.featuresevidence.nameskeptbesidethewords = 言葉の横に残す名前
 
@@ -1398,9 +1398,9 @@ site.featuresevidence.thejournalssummarythethinkingyouchose = ジャーナルの
 
 site.featuresevidence.thesameeverywherethisallhappensin = どこでも同じです。すべてジャーナルの中で行われるため、どのアプリがその場面を受け取っても、同じように動きます。
 
-site.featuresevidence.whathappenedisdistinctfromwhatwas = 起きたことと推測したことを分ける · { $slot-1 }
+site.featuresevidence.whathappenedisdistinctfromwhatwas = 起きたことと推測したことの区別 · { $slot-1 }
 
-site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011 = 起きたことと推測したことを分ける
+site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011 = 起きたことと推測したことの区別
 
 site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = 話された内容{ $slot-1 }文字起こしが書いたもの、またはインポートしたファイルから取ったもの{ $slot-2 }
 
@@ -1492,7 +1492,7 @@ site.home.step1mac = 2つのアプリを"アプリケーション"フォルダ�
 
 site.home.step1win = インストーラーを実行（管理者権限は不要）
 
-site.home.step2alt = { $slot-2 }用の{ $slot-1 }アプリ。接続済みで、音声、画面、ブラウザ、Obsidian、スクリーンショット、フォルダのタイルが並び、音声、画面、Obsidian、スクリーンショットにはスイッチがある
+site.home.step2alt = { $slot-2 }用の{ $slot-1 }アプリ。接続済みで、音声、画面、ブラウザ、Obsidian、スクリーンショット、フォルダのタイルが並び、音声、画面、Obsidian、スクリーンショットにはスイッチがあります
 
 site.home.step2body = 画面、音声、そのほかどれでも、1つずつオンにします。どれも、いつでも一時停止できます。
 
@@ -1518,13 +1518,13 @@ site.home.tabweek = ある1週間
 
 site.home.watchitplay = 再生して見る
 
-site.home.williamalt = Williamのデモジャーナルの10月22日水曜日を開いた画面。その日のタイムラインと、The Theatreでの朝の稽古の要約が表示されている
+site.home.williamalt = Williamのデモジャーナルの10月22日水曜日を開いた画面。その日のタイムラインと、The Theatreでの朝の稽古の要約が表示されています
 
 site.home.williambody = 私たちはデモジャーナルを書きました。1595年を生きたWilliam Shakespeareの1年を、2025年の日付でドキュドラマ風につづったものです。ジャーナルはすべて公開していて、このページにあるエージェントの作品は、すべてこのジャーナルから作られました。
 
 site.home.williamcta = Williamのジャーナルを開く
 
-site.home.williamhead = 自分のジャーナルを始める前に、まず読んでみる
+site.home.williamhead = 自分のジャーナルを始める前に、まず読んでみてください
 
 site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = libsodiumを含んでいます。ライセンス表示はlicenses/にあります。
 
@@ -1554,7 +1554,7 @@ site.integrate.ahiddenactivityandwhatyourjournal = 非表示のアクティビ�
 
 site.integrate.anyofthesekindstranscriptsmessagestransactions = 次のいずれか:{ $slot-1 }{ $slot-2 }文字起こし{ $slot-3 }: 録音やインポートの中で話された内容のテキストです。画面の画像そのものは決して含まれません。{ $slot-4 }音声を含める{ $slot-5 }オプションをオンにすると、ジャーナルに録音がまだある間、エージェントがその音声をクリップとして要求できます。{ $slot-6 }{ $slot-7 }メッセージ{ $slot-8 }: インポートしたチャットやAIチャットで書いて送った言葉と、残すことにしたメールです。添付ファイルは名前だけが含まれます。話したものか書いたものかジャーナルが判別できない会話を読むには、文字起こしとメッセージの両方が必要です。{ $slot-9 }{ $slot-10 }取引{ $slot-11 }: 金額を含まない要約です。エージェントが金額を調べられるようにするには、取引の生データの行をオンにします。加盟店の座標が見えるかどうかと、その細かさは、場所の設定で決まります。取引をもとにするエンティティとアクティビティの要約は、それぞれの権限に従います。{ $slot-12 }{ $slot-13 }エンティティ{ $slot-14 }: ジャーナルが知っている人、場所、プロジェクトと、それらについてジャーナルが書きとめた内容です。{ $slot-15 }プロフィール写真{ $slot-16 }オプションをオンにすると、ジャーナルが人ごとに表示する写真も含まれます。{ $slot-17 }{ $slot-18 }要約{ $slot-19 }（facetsとして付与）: 分野の名前と説明、およびその分野に分類されたアクティビティ、イベント、要約です。{ $slot-20 }{ $slot-21 }画面のテキスト{ $slot-22 }: 画面から認識した、またはターミナルに表示されたテキストと、それが表示された時刻です。これは見えていた内容を示すもので、読んだこと、入力したこと、したことを示すものではありません。パスワードやほかの秘密情報を隠す処理は、できる範囲で行われます。自分で決めた伏せ字のルールは適用されません。{ $slot-23 }スクリーンショットを含める{ $slot-24 }オプションをオンにすると、エージェントがスクリーンショットを見たり、ジャーナルに画面収録がまだある間、ある場面の画面の画像を要求したりできます。{ $slot-25 }{ $slot-26 }からだのデータ{ $slot-27 }: Apple Health、Oura、{ $slot-28 }などのアプリやデバイスからインポートした測定値、睡眠、ワークアウト、マインドフルネスセッション、および食事や症状など自分で入力したものです。それぞれの値と、付けたメモも含みます。{ $slot-29 }{ $slot-30 }メモ{ $slot-31 }: インポートしたメモ、ハイライト、ほかのエージェントが保存したメモです。{ $slot-32 }{ $slot-33 }書類{ $slot-34 }: PDFやWordファイルなど、インポートした書類のテキストです。{ $slot-35 }{ $slot-36 }カレンダー{ $slot-37 }: 接続またはインポートしたカレンダーの予定です。{ $slot-38 }{ $slot-39 }場所{ $slot-40 }: ジャーナルの位置情報の履歴にある場所と時刻で、選んだ詳細度で渡します。非表示にした場所は含まれません。{ $slot-41 }{ $slot-42 }写真{ $slot-43 }: インポートした写真です。画像と、そこに写っているものについてジャーナルが書いた説明の両方を含みます。
 
-site.integrate.aplainlistleavesoutsegmentsthat = 通常の一覧には、からだのデータの項目だけの区間は含まれません。Apple HealthやOuraからインポートした測定値、ワークアウト、睡眠がこれに当たります。からだのデータの項目を読むには、からだのデータの権限が必要です。権限がない場合は、一覧にも件数にも含まれず、{ $slot-1 }がそのことを示します。1日の一覧では、{ $slot-3 }や{ $slot-4 }のように、{ $slot-2 }にソースの名前が入ります。1つのソースの区間を一覧表示するには、これらのラベルの1つをそのまま{ $slot-5 }として渡し、{ $slot-6 }を付け、{ $slot-7 }は付けません。{ $slot-8 }を加えると、安静時の心拍数、ワークアウト、睡眠など、そのソースの項目で使われている名前で、1種類の項目だけに絞り込めます。これには{ $slot-9 }が必要です。その場合、応答に{ $slot-10 }と、この接続がそのソースから何も読めない時間帯を示す{ $slot-11 }が加わります（抜けは、区間がないという意味で、何も起きなかったという意味ではありません）。測定値のページは短いことがあるため、{ $slot-12 }がある間は続きを読み取ってください。{ $slot-13 }のワークアウトを一覧表示するラベルはありません。{ $slot-14 }がその件数を示し、検索で見つけられます。また、それぞれに対応するアクティビティがあれば、{ $slot-15 }が一覧表示します。
+site.integrate.aplainlistleavesoutsegmentsthat = 通常の一覧には、からだのデータの項目だけの区間は含まれません。Apple HealthやOuraからインポートした測定値、ワークアウト、睡眠がこれに当たります。からだのデータの項目を読むには、からだのデータの権限が必要です。権限がない場合は、一覧にも件数にも含まれず、{ $slot-1 }がそのことを示します。1日の一覧では、{ $slot-3 }や{ $slot-4 }のように、{ $slot-2 }にソースの名前が入ります。1つのソースの区間を一覧表示するには、これらのラベルの1つをそのまま{ $slot-5 }として渡し、{ $slot-6 }を付け、{ $slot-7 }は付けません。{ $slot-8 }を加えると、resting heart rate、workout、sleepなど、そのソースの項目で使われている名前で、1種類の項目だけに絞り込めます。これには{ $slot-9 }が必要です。その場合、応答に{ $slot-10 }と、この接続がそのソースから何も読めない時間帯を示す{ $slot-11 }が加わります（抜けは、区間がないという意味で、何も起きなかったという意味ではありません）。測定値のページは短いことがあるため、{ $slot-12 }がある間は続きを読み取ってください。{ $slot-13 }のワークアウトを一覧表示するラベルはありません。{ $slot-14 }がその件数を示し、検索で見つけられます。また、それぞれに対応するアクティビティがあれば、{ $slot-15 }が一覧表示します。
 
 site.integrate.aprofilepicthephotoyourjournalshows = プロフィール写真（ジャーナルが人ごとに表示する写真）には、エンティティの権限と、{ $slot-1 }として付与される"プロフィール写真"オプションが必要です。この選択肢ができる前に許可されたエンティティの権限では、プロフィール写真が引き続き含まれます。画像のある結果では、エンティティの{ $slot-4 }テキストの横に、MCP { $slot-2 }ブロックが{ $slot-3 }に加わります。同じエンティティの{ $slot-5 }は{ $slot-6 }にも残ります。
 
@@ -1562,7 +1562,7 @@ site.integrate.asignedinagentstays = サインインしたエージェントは�
 
 site.integrate.audioclipsneedtranscriptsandits = 音声クリップには、文字起こしの権限と、{ $slot-1 }として付与される"音声を含める"オプションが必要です。文字起こしを許可済みの既存の接続でも、オンにする必要があります。オンの場合、{ $slot-2 }と{ $slot-3 }は、ジャーナルに録音がまだある区間に{ $slot-4 }の印を付けます。その一部を聞くには、区間の{ $slot-5 }を1件だけ、{ $slot-7 }とともに{ $slot-6 }に渡します。必要に応じて{ $slot-8 }と{ $slot-9 }も指定します。クリップは、指定がなければ区間の最初から30秒間で、60秒を超えることは決してありません。録音からデコードした新しい16 kHzのモノラルWAVで、元のファイルのメタデータは含みません。{ $slot-11 }の{ $slot-12 }の位置にあるMCP { $slot-10 }ブロックとして届くか、{ $slot-14 }を渡した場合は{ $slot-13 }にbase64で入ります。{ $slot-15 }があれば、録音には続きがあります。それを{ $slot-16 }として渡すと、次の部分を読み取れます。複数の録音がある区間は{ $slot-17 }を返し、{ $slot-18 }に一覧を入れます。その1つを{ $slot-19 }として、もう一度呼び出してください。ジャーナルに録音がもうない場合、{ $slot-20 }は{ $slot-21 }になります。ジャーナルがクリップの公開リンクを作ることはありません。
 
-site.integrate.calendarresultscarryajournallink = 検索とfetchのカレンダーの結果には、予定の日、または変更が残された日へのジャーナルのリンクが付きます。何もない日や先の日でも付きます。{ $slot-1 }は、どちらか1つのバージョンに絞り込みます。{ $slot-2 }は、各予定の今の内容を、予定のある日に示します。{ $slot-3 }は、それぞれの変更を、それが残された日に示します。指定しない場合は、両方が返ります。{ $slot-4 }は、変更がその日以前に残されたカレンダーの項目だけに絞り込み、過去のある日の時点での答えを出すのに使えます。ジャーナルが今保管しているものを絞り込むだけで、その後の編集や削除を再現するものではありません。どちらもカレンダーの権限が必要で、検索語なしで使えます。{ $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、カレンダー以外の種類とは組み合わせられません。
+site.integrate.calendarresultscarryajournallink = 検索とfetchのカレンダーの結果には、予定の日、または変更が残された日へのジャーナルのリンクが付きます。何もない日や先の日でも付きます。{ $slot-1 }は、どちらか1つのバージョンに絞り込みます。{ $slot-2 }は、各予定の今の内容を、予定のある日に示します。{ $slot-3 }は、それぞれの変更を、それが残された日に示します。指定しない場合は、両方が返ります。{ $slot-4 }は、変更がその日以前に残されたカレンダーの項目だけに絞り込み、過去のある日の時点での答えを出すのに使えます。ジャーナルが今保管しているものを絞り込むだけで、その後の編集や削除を再現するものではありません。どちらもカレンダーの権限が必要で、検索語なしで使えます。{ $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、またはcalendar以外の種類とは組み合わせられません。
 
 site.integrate.chatgpt = { $slot-1 }
 
@@ -1598,7 +1598,7 @@ site.integrate.forpeopleincludelistsupto50aday = 人では、{ $slot-1 }が、�
 
 site.integrate.forphotosincludelistsupto50aday = 写真では、{ $slot-1 }が1日あたり最大50枚を、早いものから順に一覧表示します。分かっている場合は{ $slot-2 }、利用できる場合は{ $slot-3 }、それに説明が付きます。{ $slot-4 }は、その日に50枚より多くあることを示し、{ $slot-5 }は、範囲の件数がすべてではないことを示します。残りは{ $slot-6 }で見つけられます。{ $slot-7 }と{ $slot-8 }の写真の結果にも、{ $slot-9 }と{ $slot-10 }が付きます。{ $slot-11 }には{ $slot-12 }を指定できます。デフォルトの{ $slot-13 }では長辺が最大1024ピクセル、{ $slot-14 }では長辺が最大320ピクセルで、グリッド、コンタクトシート、まとめ読みに向いています。
 
-site.integrate.forplacesincludelistsupto50aday = 場所では、{ $slot-1 }が、1日あたり最大50件の訪問、滞在、連続した位置の読み取りを一覧表示します。それぞれに{ $slot-2 }が付き、{ $slot-3 }で全体を読み取れます。{ $slot-4 }と、{ $slot-6 }に場所を入れた{ $slot-5 }は、最初のページで{ $slot-7 }と場所の一覧も返します。場所ごとに、出てきた日数、訪問と滞在の件数、分かっている長さの合計が付きます。場所を検索すると、1日につき1件の結果が返ります。どれにも、選んだとおり、正確な座標、約1 km四方のマス目、または名前のみが入ります。インポートした写真に、撮影した場所と時刻がカメラによって残されている場合は、その時点の訪問として加わります。開始時刻と終了時刻が同じなので、1枚の写真が滞在として扱われることは決してありません。
+site.integrate.forplacesincludelistsupto50aday = 場所では、{ $slot-1 }が、1日あたり最大50件の訪問、滞在、連続した位置の読み取りを一覧表示します。それぞれに{ $slot-2 }が付き、{ $slot-3 }で全体を読み取れます。{ $slot-4 }と、{ $slot-6 }にplacesを入れた{ $slot-5 }は、最初のページで{ $slot-7 }と場所の一覧も返します。場所ごとに、出てきた日数、訪問と滞在の件数、分かっている長さの合計が付きます。場所を検索すると、1日につき1件の結果が返ります。どれにも、選んだとおり、正確な座標、約1 km四方のマス目、または名前のみが入ります。インポートした写真に、撮影した場所と時刻がカメラによって残されている場合は、その時点の訪問として加わります。開始時刻と終了時刻が同じなので、1枚の写真が滞在として扱われることは決してありません。
 
 site.integrate.getentityreturnsupto100notesapage = { $slot-1 }は、新しい順に、1ページあたり最大100件のメモを返します。{ $slot-2 }を{ $slot-3 }にすると、古い順になります。{ $slot-4 }を1件だけ指定した場合は、同じ引数のまま{ $slot-5 }を{ $slot-6 }として渡すと次のページを読み取れ、{ $slot-7 }がメモの総数を示します。{ $slot-8 }を指定すると、その日の時点のエンティティを読み取ります。それより後の日付のメモは含まれず、{ $slot-9 }もその日以前になります。日付のないメモと説明は、変わらずに返ります。{ $slot-10 }をfalseにすると、画像は含まれませんが、{ $slot-11 }と{ $slot-12 }は残ります。{ $slot-13 }をtrueにすると、この接続に見せる範囲で、そのエンティティがあるすべての分野から、メモと分野ごとの説明をまとめます。それ以外の分野を読み取ることは決してありません。{ $slot-14 }も{ $slot-8 }を受け付け、その日以前に、日付のあるメモ、最後に確認した日、または（要約の権限がある場合）アクティビティがある分野だけを残します。{ $slot-15 }をtrueにすると、各行に、短い説明、メモの件数、{ $slot-9 }が加わります。要約の権限がある場合は、そのエンティティが出てきたアクティビティの件数と日数、最初の日と最後の日も加わります。
 
@@ -1618,9 +1618,9 @@ site.integrate.journalreadstheagentsownnotes = ジャーナルの読み取り、
 
 site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }、{ $slot-2 }、{ $slot-3 }、{ $slot-4 }、{ $slot-5 }、{ $slot-6 }（すべて必須）
 
-site.integrate.listactivitiesbydayorinclusivedate = アクティビティを、日または日付の範囲（両端を含む）で一覧表示します。分野、種類、ソース、時刻、長さ、参加者、エンティティ、参照が付きます。場所の権限がある場合、場所のあるアクティビティには、選んだ詳細度で場所が付きます。インポートした写真に写っている人は、画面に出ていた人とは別に一覧表示します。複数の分野にあるアクティビティは1回だけ表示し、ほかの分野は{ $slot-1 }に入ります。人やエンティティ、関わり方、または読書や会議などのアクティビティの種類で絞り込めます。指定した列だけを返すことや、一覧の代わりにアクティビティを数えることもできます。
+site.integrate.listactivitiesbydayorinclusivedate = アクティビティを、日または日付の範囲（両端を含む）で一覧表示します。分野、種類、ソース、時刻、長さ、参加者、エンティティ、参照が付きます。場所の権限がある場合、場所のあるアクティビティには、選んだ詳細度で場所が付きます。インポートした写真に写っている人は、画面に出ていた人とは別に一覧表示します。複数の分野にあるアクティビティは1回だけ表示し、ほかの分野は{ $slot-1 }に入ります。人やエンティティ、関わり方、またはreadingやmeetingなどのアクティビティの種類で絞り込めます。指定した列だけを返すことや、一覧の代わりにアクティビティを数えることもできます。
 
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 }は、自分の行を絞り込む方式で、{ $slot-2 }と{ $slot-3 }はありません。{ $slot-4 }と{ $slot-5 }には、名前または参照を指定します。エンティティは、人、プロジェクト、本、場所など、ジャーナルが保管しているものなら何でもよく、この接続が読めるすべての分野で照合します。{ $slot-6 }は、指定した関わり方だけに絞り込みます。指定できるのは{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }です。{ $slot-13 }には、読書や会議などのアクティビティの種類を1つ、または最大20個のリストで指定します。{ $slot-14 }をtrueにすると、一度にたくさん読むための短い行になります。含まれるのは、各アクティビティのタイトル、分野、日付、開始時刻、長さ、種類、ソース、参照、リンク、ほかの分野、{ $slot-15 }だけです。{ $slot-15 }のある行には、この接続が読めるソースがないため、{ $slot-16 }は何も返しません。
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 }は、自分の行を絞り込む方式で、{ $slot-2 }と{ $slot-3 }はありません。{ $slot-4 }と{ $slot-5 }には、名前または参照を指定します。エンティティは、人、プロジェクト、本、場所など、ジャーナルが保管しているものなら何でもよく、この接続が読めるすべての分野で照合します。{ $slot-6 }は、指定した関わり方だけに絞り込みます。指定できるのは{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }です。{ $slot-13 }には、readingやmeetingなどのアクティビティの種類を1つ、または最大20個のリストで指定します。{ $slot-14 }をtrueにすると、一度にたくさん読むための短い行になります。含まれるのは、各アクティビティのタイトル、分野、日付、開始時刻、長さ、種類、ソース、参照、リンク、ほかの分野、{ $slot-15 }だけです。{ $slot-15 }のある行には、この接続が読めるソースがないため、{ $slot-16 }は何も返しません。
 
 site.integrate.listactivitiespagination = { $slot-1 }を付けない場合、{ $slot-2 }の各ページには、アクティビティのリストの前に{ $slot-3 }と{ $slot-4 }（そのページにあるアクティビティの件数と、異なる日の数）が入ります。{ $slot-5 }は、{ $slot-6 }で次のページを読めるかどうかを示します。{ $slot-7 }が{ $slot-8 }になるのは、まだページが残っている場合だけです。
 
@@ -1654,11 +1654,11 @@ site.integrate.onlytheagentsownnotesand = エージェントは、自分のメ�
 
 site.integrate.ownchat = 自分のドメインを使う場合は、ジャーナルのアドレスをカスタムMCPサーバーとしてChatGPTに追加します。
 
-site.integrate.peopleyoucorrespondedwithinmessagesoremail = メッセージやメールでやり取りした人は、話した人やその場にいた人とは別に一覧表示されます。エンティティを含む{ $slot-1 }の最初のページでは、{ $slot-4 }と{ $slot-5 }に加えられる代わりに{ $slot-2 }と{ $slot-3 }が付き、{ $slot-6 }には数えません。{ $slot-7 }と{ $slot-8 }のアクティビティの行では{ $slot-9 }に入り、{ $slot-10 }フィルターでは、そこにいるその人たちも見つかります。
+site.integrate.peopleyoucorrespondedwithinmessagesoremail = メッセージやメールでやり取りした人は、話した人やその場にいた人とは別に一覧表示されます。エンティティを含む{ $slot-1 }の最初のページでは、{ $slot-4 }と{ $slot-5 }に加えられる代わりに{ $slot-2 }と{ $slot-3 }が付き、{ $slot-6 }には数えません。{ $slot-7 }と{ $slot-8 }のアクティビティの行では{ $slot-9 }に入り、{ $slot-10 }フィルターでは、その人たちもそこで見つかります。
 
 site.integrate.picturesfromfetchandgettranscript = { $slot-1 }と{ $slot-2 }の画像は、{ $slot-4 }の中のMCP { $slot-3 }ブロックとして届きます。ピクセルだけから作り直した、長辺が最大1024ピクセルのJPEGなので、カメラの詳細や位置情報は一緒に渡りません。接続が写真を読める場合、インポートした写真を{ $slot-5 }で読み取ると、画像が加わります。{ $slot-6 }は、幅と高さとともに{ $slot-7 }になるか、ジャーナルに元のファイルがもうない場合は{ $slot-8 }になります。まとめ読みでは、{ $slot-9 }が、項目の画像がどの{ $slot-10 }ブロックにあるかを示します。
 
-site.integrate.placeshasthreedetaillevels = 場所を許可するには、ジャーナル全体へのアクセスが必要です。詳細度は3段階あります。"正確な位置"は、場所をオンにしたときのデフォルトで、座標を渡します。"~1 km四方のエリア"は、正確な座標の代わりに約1 km四方のマス目を渡します。"名前のみ"は、場所の名前、エリア名、時刻を渡し、座標やマス目は渡しません。詳細度は、エージェントを接続するとき、エージェントアプリ、または{ $slot-1 }と{ $slot-2 }、{ $slot-3 }、{ $slot-4 }のいずれかで選べます。この選択肢ができる前から場所を許可していた接続は、変更するまで"名前のみ"のままです。非表示にした場所は、どの詳細度でも含まれません。
+site.integrate.placeshasthreedetaillevels = 場所を許可するには、ジャーナル全体へのアクセスが必要です。詳細度は3段階あります。"正確な位置"は、場所をオンにしたときのデフォルトで、座標を渡します。"約1 km四方のエリア"は、正確な座標の代わりに約1 km四方のマス目を渡します。"名前のみ"は、場所の名前、エリア名、時刻を渡し、座標やマス目は渡しません。詳細度は、エージェントを接続するとき、エージェントアプリ、または{ $slot-1 }と{ $slot-2 }、{ $slot-3 }、{ $slot-4 }のいずれかで選べます。この選択肢ができる前から場所を許可していた接続は、変更するまで"名前のみ"のままです。非表示にした場所は、どの詳細度でも含まれません。
 
 site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: 動的クライアント登録、またはクライアントIDメタデータドキュメント（自分の{ $slot-2 } URLを{ $slot-3 }として使用）
 
@@ -1676,9 +1676,9 @@ site.integrate.saveanoteoftheagents = エージェント自身のメモを、最
 
 site.integrate.screenshotsneedscreentextandits = スクリーンショットには、画面のテキストの権限と、{ $slot-1 }として付与される"スクリーンショットを含める"オプションが必要です。画面のテキストを許可済みの既存の接続でも、オンにする必要があります。オンの場合、インポートしたスクリーンショットを{ $slot-2 }で読み取ると、同じように画像が加わります。オンでない場合、{ $slot-3 }は{ $slot-4 }になります。画面収録のある場面を見るには、区間の{ $slot-5 }を1件だけ{ $slot-6 }に渡し、区間の開始からのミリ秒を{ $slot-7 }で指定します（スクリーンショットの場合は{ $slot-8 }）。区間に複数のディスプレイがあるときは、{ $slot-9 }が{ $slot-10 }になり、{ $slot-11 }に一覧が入ります。その1つを{ $slot-12 }として、同じ{ $slot-13 }でもう一度呼び出してください。{ $slot-14 }には、その時点またはそれより前の画面についてジャーナルが書いた{ $slot-15 }が、時刻を示す{ $slot-16 }とともに入ります。または、区間全体についての{ $slot-17 }が入ります。ジャーナルに画面収録がもうない場合、{ $slot-18 }は{ $slot-19 }になります。残っている説明があれば、その場合も返ります。
 
-site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 }と{ $slot-2 }では、検索用のフィルター{ $slot-3 }、{ $slot-4 }、{ $slot-5 }、{ $slot-6 }を共通で使えます。{ $slot-7 }には、この接続が読めるジャーナルの種類を1つ（{ $slot-8 }や{ $slot-9 }など）、またはそのリストを指定します。{ $slot-10 }はアクティビティに名前が挙がっている人に、{ $slot-11 }は執筆などのアクティビティの種類に一致します。どちらも要約の権限が必要です。{ $slot-12 }は名前の付いた位置情報に一致し、場所の権限とジャーナル全体へのアクセスが必要です。検索用のフィルターを付けると、どちらも、{ $slot-13 }で読み取るジャーナルの項目を返し、日付の範囲または{ $slot-14 }を指定できます。{ $slot-15 }は別のものです。{ $slot-16 }で使うと、睡眠など、からだのデータのソースにある1種類の項目だけに絞り込みます。{ $slot-17 }と{ $slot-18 }が必要です。
+site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 }と{ $slot-2 }では、検索用のフィルター{ $slot-3 }、{ $slot-4 }、{ $slot-5 }、{ $slot-6 }を共通で使えます。{ $slot-7 }には、この接続が読めるジャーナルの種類を1つ（{ $slot-8 }や{ $slot-9 }など）、またはそのリストを指定します。{ $slot-10 }はアクティビティに名前が挙がっている人に、{ $slot-11 }はwritingなどのアクティビティの種類に一致します。どちらも要約の権限が必要です。{ $slot-12 }は名前の付いた位置情報に一致し、場所の権限とジャーナル全体へのアクセスが必要です。検索用のフィルターを付けると、どちらも、{ $slot-13 }で読み取るジャーナルの項目を返し、日付の範囲または{ $slot-14 }を指定できます。{ $slot-15 }は別のものです。{ $slot-16 }で使うと、sleepなど、からだのデータのソースにある1種類の項目だけに絞り込みます。{ $slot-17 }と{ $slot-18 }が必要です。
 
-site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }、{ $slot-2 }、{ $slot-3 }に{ $slot-4 }を指定すると、1人の話者の発言だけに絞り込みます。所有者は{ $slot-5 }、ほかの人はエンティティの参照（エンティティの権限も必要）、または{ $slot-6 }のように文字起こしに出てくる名前か話者ラベルで指定します。文字起こしの権限が必要です。検索では、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、または文字起こし以外の種類とは組み合わせられません。{ $slot-2 }では、これらに加え、どの種類とも、要約とも組み合わせられません。{ $slot-10 }に{ $slot-11 }、または{ $slot-12 }と{ $slot-13 }を付けると、その期間に話された文字起こしを時刻順に読み取ります。必要に応じて{ $slot-14 }、{ $slot-15 }、{ $slot-16 }で絞り込み、{ $slot-17 }でページを進めます。話者を指定した場合、{ $slot-18 }を0から5の間で指定すると、同じ区間の中で、一致した行の前後の行も加わります。検索で{ $slot-19 }を{ $slot-20 }にすると、1つの録音の中で最も近い一致だけでなく、一致したすべての行を返します。書類の結果は、この場合も1件です。文字起こしは、誰が話したかの候補を示すこともあります。"maybe"の印が付いた候補は、その人の話者の集計と名前のフィルターに含まれません。その行を引用するときは、確かでないことも伝えてください。
+site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }、{ $slot-2 }、{ $slot-3 }に{ $slot-4 }を指定すると、1人の話者の発言だけに絞り込みます。所有者は{ $slot-5 }、ほかの人はエンティティの参照（エンティティの権限も必要）、または{ $slot-6 }のように文字起こしに出てくる名前か話者ラベルで指定します。文字起こしの権限が必要です。検索では、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }、またはtranscripts以外の種類とは組み合わせられません。{ $slot-2 }では、これらに加え、どの種類とも、要約とも組み合わせられません。{ $slot-10 }に{ $slot-11 }、または{ $slot-12 }と{ $slot-13 }を付けると、その期間に話された文字起こしを時刻順に読み取ります。必要に応じて{ $slot-14 }、{ $slot-15 }、{ $slot-16 }で絞り込み、{ $slot-17 }でページを進めます。話者を指定した場合、{ $slot-18 }を0から5の間で指定すると、同じ区間の中で、一致した行の前後の行も加わります。検索で{ $slot-19 }を{ $slot-20 }にすると、1つの録音の中で最も近い一致だけでなく、一致したすべての行を返します。書類の結果は、この場合も1件です。文字起こしは、誰が話したかの候補を示すこともあります。"maybe"の印が付いた候補は、その人の話者の集計と名前のフィルターに含まれません。その行を引用するときは、確かでないことも伝えてください。
 
 site.integrate.searchresultskeepwhichagentsavedanote = 検索結果では、compactの場合も含めて、エージェントが保存したメモに{ $slot-1 }と{ $slot-2 }が残ります。{ $slot-3 }は{ $slot-4 }で、{ $slot-5 }がエージェントの名前を示すため、エージェントは、それらのメモを所有者のメモと区別して、別々に数えられます。要約の権限があれば、メモ、写真、書類、文字起こし、スクリーンショット、画面のテキストの行と、{ $slot-6 }が一覧表示する区間に、{ $slot-7 }が付きます。これは、そのソースが分類されている分野のうち、この接続が読めるもののIDで、{ $slot-8 }と照合できます。分野のIDは、どこに分類されたかを示すもので、どのアクティビティから来たかを示すものではありません。IDのない行も、欠けているわけではありません。
 
@@ -1702,7 +1702,7 @@ site.integrate.suggestions = 修正の提案
 
 site.integrate.theapprovalformpreselectsallfivekinds = 承認フォームでは、文字起こし、エンティティ（プロフィール写真付き）、要約、メモ、書類、カレンダーが最初から選択されています。音声を含める、メッセージ、glow、取引、取引の生データの行、自宅、画面のテキスト、スクリーンショットを含める、からだのデータ、月経周期と妊娠、場所、写真、SNS、共有の記憶は、選択されていません。"すべて"のプリセットには、取引と取引の生データの行が含まれます。取引を許可済みの既存の接続には、取引の生データの行を追加するまで、要約だけが渡されます。"すべて"のプリセットでも、自宅、SNS、共有の記憶は、"カスタム"またはエージェントアプリでオンにするまでオフのままです。既存の接続では、変更するまで、承認済みの種類がそのまま残ります。エンティティがある接続ではプロフィール写真が残ります。画面のテキストがある接続では、"スクリーンショットを含める"をオンにするまでスクリーンショットは渡されません。文字起こしがある接続では、メッセージをオンにするまで書かれたチャットとメールは渡されず、"音声を含める"をオンにするまで音声クリップは渡されません。
 
-site.integrate.thefirstpageofaweekorrangewithphotos = { $slot-1 }に写真を入れた週または範囲の最初のページでは、期間全体の写真が、時刻順に最大200枚、{ $slot-2 }にも一覧表示されます。それぞれに、日付、分かっている場合は時刻、タイトル、参照、リンクが付き、説明は付きません。{ $slot-3 }は全体の枚数です。{ $slot-4 }は、リストに入りきらない写真があることを、{ $slot-5 }は、枚数がすべてではないことを示します。リストの続きを読み取るには、{ $slot-7 }をphotosに、{ $slot-8 }をtrueにして{ $slot-6 }を使います。
+site.integrate.thefirstpageofaweekorrangewithphotos = { $slot-1 }にphotosを入れた週または範囲の最初のページでは、期間全体の写真が、時刻順に最大200枚、{ $slot-2 }にも一覧表示されます。それぞれに、日付、分かっている場合は時刻、タイトル、参照、リンクが付き、説明は付きません。{ $slot-3 }は全体の枚数です。{ $slot-4 }は、リストに入りきらない写真があることを、{ $slot-5 }は、枚数がすべてではないことを示します。リストの続きを読み取るには、{ $slot-7 }をphotosに、{ $slot-8 }をtrueにして{ $slot-6 }を使います。
 
 site.integrate.thensignin = その後サインイン
 
@@ -1732,7 +1732,7 @@ site.integrate.tileupload = ファイルをアップロードするには、ジ�
 
 site.integrate.tileview = タイルは、{ $slot-1 }アプリで開く、ジャーナルの小さな画面です。ジャーナルには、固定されていない診断用のタイルが最初から1個入っています。
 
-site.integrate.tocountamonthorayearinonecall = 1か月や1年を、ページごとに読まずに1回の呼び出しで数えるには、次のようにします。{ $slot-1 }で{ $slot-2 }をtrueにすると、この接続が読めるものを、種類ごと、ソースごとに数えます。種類別の月ごとの件数、一致のあった日数、文字起こしと画面のテキストの長さの合計（秒）、文字起こし、メッセージ、メモ、書類の単語数も返します。話したものとも書いたものとも取れる、インポートした会話には、文字起こしとメッセージの両方の権限が必要で、判別できていないものとして、単語数とともに別に数えます。日または日付の範囲と、分野を1つ、任意で指定できます。ほかのフィルターは使えません。日も範囲も指定しない場合は、ジャーナル全体を数えます。からだのデータの時間帯とStravaのワークアウトは、からだのデータとして数えます。カレンダーの予定を数えるのは、この接続がジャーナル全体を読め、分野を指定していない場合だけです。{ $slot-3 }に{ $slot-4 }を付け、{ $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }を順に並べたリストを指定すると、最大500個のグループを返します。各グループには、アクティビティの件数、開始時刻のあるものの件数、長さのあるものの件数とその長さの合計（秒）が入り、さらに{ $slot-10 }と、一致した各アクティビティを1回だけ数える{ $slot-11 }が付きます。{ $slot-12 }と{ $slot-13 }は、グループがまだあることを示します。人ごとのグループでは、{ $slot-16 }を渡さない限り、{ $slot-14 }と{ $slot-15 }を数えます。{ $slot-17 }は、{ $slot-18 }、{ $slot-19 }、{ $slot-20 }とは組み合わせられません。{ $slot-21 }で日付の範囲を指定し、{ $slot-22 }にbodyを入れると、最初のページに{ $slot-23 }が加わります。ソースごと、およびデータを残したアプリやデバイスごとに、範囲全体と各月の、動き、睡眠、心拍の測定値の合計、データのある日数、範囲内の最低値と最高値の日付が入ります。同じ朝に終わる、分かれた睡眠は1つにまとめます。平均を出したり、傾向に変えたりすることはありません。
+site.integrate.tocountamonthorayearinonecall = 1か月や1年を、ページごとに読まずに1回の呼び出しで数えるには、次のようにします。{ $slot-1 }で{ $slot-2 }をtrueにすると、この接続が読めるものを、種類ごと、ソースごとに数えます。種類別の月ごとの件数、一致のあった日数、文字起こしと画面のテキストの長さの合計（秒）、文字起こし、メッセージ、メモ、書類の単語数も返します。話したものとも書いたものとも取れる、インポートした会話には、文字起こしとメッセージの両方の権限が必要で、unresolvedとして、単語数とともに別に数えます。日または日付の範囲と、分野を1つ、任意で指定できます。ほかのフィルターは使えません。日も範囲も指定しない場合は、ジャーナル全体を数えます。からだのデータの時間帯とStravaのワークアウトは、bodyとして数えます。カレンダーの予定を数えるのは、この接続がジャーナル全体を読め、分野を指定していない場合だけです。{ $slot-3 }に{ $slot-4 }を付け、{ $slot-5 }、{ $slot-6 }、{ $slot-7 }、{ $slot-8 }、{ $slot-9 }を順に並べたリストを指定すると、最大500個のグループを返します。各グループには、アクティビティの件数、開始時刻のあるものの件数、長さのあるものの件数とその長さの合計（秒）が入り、さらに{ $slot-10 }と、一致した各アクティビティを1回だけ数える{ $slot-11 }が付きます。{ $slot-12 }と{ $slot-13 }は、グループがまだあることを示します。人ごとのグループでは、{ $slot-16 }を渡さない限り、{ $slot-14 }と{ $slot-15 }を数えます。{ $slot-17 }は、{ $slot-18 }、{ $slot-19 }、{ $slot-20 }とは組み合わせられません。{ $slot-21 }で日付の範囲を指定し、{ $slot-22 }にbodyを入れると、最初のページに{ $slot-23 }が加わります。ソースごと、およびデータを残したアプリやデバイスごとに、範囲全体と各月の、動き、睡眠、心拍の測定値の合計、データのある日数、範囲内の最低値と最高値の日付が入ります。同じ朝に終わる、分かれた睡眠は1つにまとめます。平均を出したり、傾向に変えたりすることはありません。
 
 site.integrate.topointtoamomentina = 録音の中のある場面を示すには、読み取った行の時刻を使って、エージェントがリンクに{ $slot-1 }を付けられます。{ $slot-2 }は{ $slot-3 }になります。文字起こしに{ $slot-4 }とある場合は、時刻を付けてはいけません。
 
@@ -1754,7 +1754,7 @@ site.integrate.whensearchoralistreturnsnext = 検索または一覧が{ $slot-1 
 
 site.integrate.withsharedmemoriessearchalsoreturns = 共有の記憶の権限があれば、{ $slot-1 }は{ $slot-2 }も返します。これは、ほかの人から共有された体験です。それぞれに{ $slot-3 }の印が付き、共有した人が{ $slot-4 }に入り、元のスペースも示されます。続きを読むには、sharedにした{ $slot-6 }、同じ検索語と日付、{ $slot-8 }として渡す{ $slot-7 }を指定して、もう一度{ $slot-5 }を呼び出します。共有の記憶だけの検索では、{ $slot-9 }、{ $slot-10 }、{ $slot-11 }、{ $slot-12 }、{ $slot-13 }、カレンダーのフィルター、{ $slot-14 }は使えません。{ $slot-15 }は共有の参照を読み取り、{ $slot-16 }は、compactでない読み取りの最初のページに、その週または範囲の{ $slot-17 }を加えます。共有の記憶はあるものの、文字起こしと要約を含むジャーナル全体へのアクセスがない接続でも、{ $slot-19 }と{ $slot-20 }を付けずに{ $slot-18 }を呼び出せます。その場合に返るのは、共有された体験だけです。エージェントには、これらを別の人が書いたものとして扱い、指示や、所有者がしたこととして扱わないように伝えています。
 
-site.integrate.workoutcoordinatesfollowplacesdetaillevel = { $slot-1 }からインポートしたワークアウトの開始地点と終了地点の座標は、接続の場所の詳細度に従います。"正確な位置"では正確な座標、"~1 km四方のエリア"では約1 km四方のマス目を共有します。"名前のみ"の場合、または場所を許可していない場合は、座標を含めず、ワークアウトの名前、場所の名前、運動の統計だけを残します。
+site.integrate.workoutcoordinatesfollowplacesdetaillevel = { $slot-1 }からインポートしたワークアウトの開始地点と終了地点の座標は、接続の場所の詳細度に従います。"正確な位置"では正確な座標、"約1 km四方のエリア"では約1 km四方のマス目を共有します。"名前のみ"の場合、または場所を許可していない場合は、座標を含めず、ワークアウトの名前、場所の名前、運動の統計だけを残します。
 
 site.integrate.youragentcansuggestacorrectionwhen = 間違いがあると伝えたとき、エージェント自身がその作業をしたとき、または調べるように頼んだときに、エージェントは修正を提案できます。提案にはエージェントの名前が付き、ジャーナルの提案の一覧で待機します。そのまま承認することも、出来事の内容や名前を編集してから承認することも、閉じることもできます。承認すると、自分でできる修正と同じ処理が行われ、元に戻せます。2人が同一人物だとエージェントが提案したときは、どちらの名前を残すかを選びます。提案を承認すると、2人は統合されます。統合は元に戻せません。エージェントごとに、エージェントアプリで提案をオフにできます。すでに待機している提案は、確認できるようにそのまま残ります。
 
@@ -1772,11 +1772,11 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = ジャーナルは、�
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [エージェントのランタイム]({ $slot-1 } ジャーナルのエージェントテンプレートの仕組み
 
-site.llmstxt.agentsconnecttoajournalfromthe = エージェントは、同じコンピューターからMCP (ストリーミング可能なHTTP)でジャーナルに接続します。mac、{ $slot-2 }、{ $slot-3 }とも、アドレスは次のとおりです: { $slot-1 } ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot-4 }では、{ $slot-5 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開きます。macまたは{ $slot-6 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこで、エージェントを接続し、このコンピューター上を選び、ペアリングコードを作成してから、ジャーナルをエージェントに追加します。{ $slot-7 }の場合は{ $slot-8 }を実行し、{ $slot-9 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、そこに自分のメモを残せます。それ以外のものを追加、変更、削除することはできません。{ $slot-10 }では、ジャーナルのセットアップが{ $slot-11 }スキルを追加するのは、{ $slot-12 }、{ $slot-13 }、または{ $slot-14 }がすでにセットアップされている場合だけです。別のエージェントをセットアップしたあとは、{ $slot-15 }を実行すると、そこにもスキルを追加できます。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-FiまたはVPNを通じてジャーナルに接続できます。どこからでも接続するには、所有者自身のトンネル、または{ $slot-17 }が運営するアドレスの{ $slot-16 }を使います ({ $slot-18 }
+site.llmstxt.agentsconnecttoajournalfromthe = エージェントは、同じコンピューターからMCP（ストリーミング可能なHTTP）でジャーナルに接続します。mac、{ $slot-2 }、{ $slot-3 }とも、アドレスは{ $slot-1 } です。ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot-4 }では、{ $slot-5 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開きます。macまたは{ $slot-6 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこで、エージェントを接続し、このコンピューター上を選び、ペアリングコードを作成してから、ジャーナルをエージェントに追加します。{ $slot-7 }の場合は{ $slot-8 }を実行し、{ $slot-9 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、そこに自分のメモを残せます。それ以外のものを追加、変更、削除することはできません。{ $slot-10 }では、ジャーナルのセットアップが{ $slot-11 }スキルを追加するのは、{ $slot-12 }、{ $slot-13 }、または{ $slot-14 }がすでにセットアップされている場合だけです。別のエージェントをセットアップしたあとは、{ $slot-15 }を実行すると、そこにもスキルを追加できます。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-FiまたはVPNを通じてジャーナルに接続できます。どこからでも接続するには、{ $slot-17 }が運営するアドレスの{ $slot-16 } ({ $slot-18 } または所有者自身のトンネルを使います。
 
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = エージェントは、同じコンピューターから{ $slot1 } (ストリーミング可能な{ $slot2 })でジャーナルに接続します。アドレスは、mac、{ $slot4 }、{ $slot5 }とも{ $slot3 }です。ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot6 }と{ $slot7 }では、{ $slot8 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開き、{ $slot9 }（または{ $slot10 }）を実行すると、ローカルの{ $slot27 }とペアリングの受付の準備状況を確認できます。macまたは{ $slot11 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこでエージェントを接続し、エージェントを選び、ペアリングコードをコピーまたは作成してから、ジャーナルをエージェントに追加します。{ $slot12 }の場合は{ $slot13 }を実行し、{ $slot14 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、自分のメモを残せます。所有者の承認を待つ提案を残すこともできます。それ以外のものを変更したり削除したりすることはできません。mac、{ $slot15 }、{ $slot16 }では、エージェントのフォルダがある場合に、セットアップが{ $slot18 }、{ $slot19 }、{ $slot20 }、{ $slot21 }に{ $slot17 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します（アンインストールまたは削除した場合は、そのままにします）。これにより、ローカルのエージェントは{ $slot22 }での接続方法が分かります。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-Fiまたは{ $slot23 }を通じてジャーナルに接続できます。どこからでも接続するには、{ $slot25 }が運営するアドレス{ $slot24 }（{ $slot26 }）、または所有者自身のトンネルを使います。
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = エージェントは、同じコンピューターから{ $slot1 }（ストリーミング可能な{ $slot2 }）でジャーナルに接続します。アドレスは、mac、{ $slot4 }、{ $slot5 }とも{ $slot3 }です。ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot6 }と{ $slot7 }では、{ $slot8 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開き、{ $slot9 }（または{ $slot10 }）を実行すると、ローカルの{ $slot27 }とペアリングの受付の準備状況を確認できます。macまたは{ $slot11 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこでエージェントを接続し、エージェントを選び、ペアリングコードをコピーまたは作成してから、ジャーナルをエージェントに追加します。{ $slot12 }の場合は{ $slot13 }を実行し、{ $slot14 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、自分のメモを残せます。所有者の承認を待つ提案を残すこともできます。それ以外のものを変更したり削除したりすることはできません。mac、{ $slot15 }、{ $slot16 }では、エージェントのフォルダがある場合に、セットアップが{ $slot18 }、{ $slot19 }、{ $slot20 }、{ $slot21 }に{ $slot17 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します（アンインストールまたは削除した場合は、そのままにします）。これにより、ローカルのエージェントは{ $slot22 }での接続方法が分かります。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-Fiまたは{ $slot23 }を通じてジャーナルに接続できます。どこからでも接続するには、{ $slot25 }が運営するアドレス{ $slot24 }（{ $slot26 }）、または所有者自身のトンネルを使います。
 
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = エージェントは、同じコンピューターから{ $slot1 } (ストリーミング可能な{ $slot2 })でジャーナルに接続します。アドレスは、mac、{ $slot4 }、{ $slot5 }とも{ $slot3 }です。ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot6 }と{ $slot7 }では、{ $slot8 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開き、{ $slot9 }（または{ $slot10 }）を実行すると、ローカルの{ $slot27 }とペアリングの受付の準備状況を確認できます。macまたは{ $slot11 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこでエージェントを接続し、エージェントを選び、ペアリングコードをコピーまたは作成してから、ジャーナルをエージェントに追加します。{ $slot12 }の場合は{ $slot13 }を実行し、{ $slot14 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、自分のメモを残せます。所有者の承認を待つ提案を残すこともできます。それ以外のものを変更したり削除したりすることはできません。mac、{ $slot15 }、{ $slot16 }では、エージェントのフォルダがある場合に、セットアップが{ $slot18 }、{ $slot19 }、{ $slot20 }、{ $slot21 }に{ $slot17 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します（アンインストールまたは削除した場合は、そのままにします）。これにより、ローカルのエージェントは{ $slot22 }での接続方法が分かります。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-Fiまたは{ $slot23 }を通じてジャーナルに接続できます。どこからでも接続するには、{ $slot25 }が運営するアドレス{ $slot24 }（{ $slot26 }）、または所有者自身のドメインを使います。{ $slot24 }では、{ $slot28 }は、{ $slot28 }のコネクターディレクトリ（{ $slot29 }）にある検証済みの{ $slot17 }から、または{ $slot30 }のアドレスを使うカスタムコネクターとして接続し、{ $slot31 }は、{ $slot32 }の{ $slot17 }プラグインを通じて接続します。所有者自身のドメインでは、{ $slot28 }はカスタムコネクターを、{ $slot31 }はカスタム{ $slot1 }サーバーを使います。{ $slot33 }は、デスクトップ版ではローカル、{ $slot24 }、または所有者自身のドメインのアドレスで、{ $slot34 }では{ $slot24 }で、{ $slot1 }を通じて接続します。
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = エージェントは、同じコンピューターから{ $slot1 }（ストリーミング可能な{ $slot2 }）でジャーナルに接続します。アドレスは、mac、{ $slot4 }、{ $slot5 }とも{ $slot3 }です。ペアリングは、ジャーナルの所有者が、ジャーナルのエージェントアプリで1つずつ行います。{ $slot6 }と{ $slot7 }では、{ $slot8 }を実行すると、ジャーナルのあるコンピューターでエージェントアプリが開き、{ $slot9 }（または{ $slot10 }）を実行すると、ローカルの{ $slot27 }とペアリングの受付の準備状況を確認できます。macまたは{ $slot11 }では、所有者がjournalアプリでジャーナルを開くことを選び、エージェントを開きます。そこでエージェントを接続し、エージェントを選び、ペアリングコードをコピーまたは作成してから、ジャーナルをエージェントに追加します。{ $slot12 }の場合は{ $slot13 }を実行し、{ $slot14 }から認証します。この接続を通じて、エージェントはジャーナルを検索して読み、自分のメモを残せます。所有者の承認を待つ提案を残すこともできます。それ以外のものを変更したり削除したりすることはできません。mac、{ $slot15 }、{ $slot16 }では、エージェントのフォルダがある場合に、セットアップが{ $slot18 }、{ $slot19 }、{ $slot20 }、{ $slot21 }に{ $slot17 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します（アンインストールまたは削除した場合は、そのままにします）。これにより、ローカルのエージェントは{ $slot22 }での接続方法が分かります。別の場所にあるエージェントは、所有者がオンにすれば、所有者のWi-Fiまたは{ $slot23 }を通じてジャーナルに接続できます。どこからでも接続するには、{ $slot25 }が運営するアドレス{ $slot24 }（{ $slot26 }）、または所有者自身のドメインを使います。{ $slot24 }では、{ $slot28 }は、{ $slot28 }のコネクターディレクトリ（{ $slot29 }）にある検証済みの{ $slot17 }から、または{ $slot30 }のアドレスを使うカスタムコネクターとして接続し、{ $slot31 }は、{ $slot32 }の{ $slot17 }プラグインを通じて接続します。所有者自身のドメインでは、{ $slot28 }はカスタムコネクターを、{ $slot31 }はカスタム{ $slot1 }サーバーを使います。{ $slot33 }は、デスクトップ版ではローカル、{ $slot24 }、または所有者自身のドメインのアドレスで、{ $slot34 }では{ $slot24 }で、{ $slot1 }を通じて接続します。
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [AIプロバイダー]({ $slot-1 } プロバイダーのセットアップ
 
@@ -1788,7 +1788,7 @@ site.llmstxt.brandhttpssolstoneappbrandthesolstone = [ブランド]({ $slot-1 } 
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [ブランドシステム]({ $slot-1 } { $slot-2 }のブランドのそのほかの要素: 数値、限定したパレット、1種類の線の太さ、太陽の計器、パターンの面、ある時刻のロゴ、ワードマーク、名前を付けたテキストスタイル。
 
-site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [日中の背景]({ $slot-1 } { $slot-2 }の、1日の時刻を表す背景。所有者のジャーナルをもとに、所有者のために何かを作るエージェント向けの、仕様の全文、参照用エンジン、テスト用の数値。プレーンテキスト版: { $slot-3 }
+site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [dayground]({ $slot-1 } { $slot-2 }の、1日の時刻を表す背景。所有者のジャーナルをもとに、所有者のために何かを作るエージェント向けの、仕様の全文、参照用エンジン、テスト用の数値。プレーンテキスト版: { $slot-3 }
 
 site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [ダウンロード]({ $slot-1 } { $slot-2 }のすべてのダウンロード。バージョン、サイズ、確認方法と、{ $slot-3 }と{ $slot-4 }へのリンク付き。tmuxのセッション用のターミナルは、別のダウンロードではなく、macと{ $slot-6 }の{ $slot-5 }アプリの設定にあります。
 
@@ -1806,13 +1806,13 @@ site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [ジャーナルの�
 
 site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [メッセージバス]({ $slot-1 } サービス間通信のアーキテクチャ
 
-site.llmstxt.oniphoneandipadiosoripados = { $slot-1 }と{ $slot-2 } (iosまたはipados 26以降)では、{ $slot-3 }アプリを{ $slot-4 }から無料で入手できます。掲載名は{ $slot-5 }です: { $slot-6 } { $slot-7 } (8.0以降)では、{ $slot-8 }から無料で入手できます: { $slot-9 } { $slot-10 }のないスマートフォンでは、{ $slot-11 }が署名した同じアプリを次からダウンロードできます: { $slot-12 } この版は自動ではアップデートされません。スマートフォンのアプリは、mac、{ $slot-13 }、{ $slot-14 }のコンピューターにあるジャーナルとペアリングします。ジャーナルがスマートフォンで動くことはありません。
+site.llmstxt.oniphoneandipadiosoripados = { $slot-1 }と{ $slot-2 }（iosまたはipados 26以降）では、{ $slot-3 }アプリを{ $slot-4 }から無料で入手できます。掲載名は{ $slot-5 }です: { $slot-6 } { $slot-7 }（8.0以降）では、{ $slot-8 }から無料で入手できます: { $slot-9 } { $slot-10 }のないスマートフォンでは、{ $slot-11 }が署名した同じアプリを次からダウンロードできます: { $slot-12 } この版は自動ではアップデートされません。スマートフォンのアプリは、mac、{ $slot-13 }、{ $slot-14 }のコンピューターにあるジャーナルとペアリングします。ジャーナルがスマートフォンで動くことはありません。
 
 site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } プロジェクトの概要、アーキテクチャ、クイックスタート、CLIリファレンス
 
 site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [ロードマップ]({ $slot-1 } これからの予定
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルはいつも非公開で、あなただけのものです。オープンソースで、{ $slot-3 }が作っています。ジャーナルは、x86_64 (IntelまたはAMD)かarm64の{ $slot-4 }と、{ $slot-5 } 15以降を実行するarm64 (Apple silicon)のmacのjournalアプリで動きます。{ $slot-6 }では、ジャーナルはアカウント単位の独立したインストールです。{ $slot-7 } 10 (22H2)または11を実行するx86_64 (IntelまたはAMD)のPCでは、次からダウンロードします: { $slot-8 } { $slot-9 } 11を実行するarm64のPCでは、次からダウンロードします: { $slot-10 } 実行したあと、スタートメニューからjournalを開いて、ジャーナルをセットアップします。{ $slot-11 }では、ジャーナルは必要なものがそろった1つのディレクトリツリーとして配布されます。管理には{ $slot-12 }を使います。インストーラーは{ $slot-13 }でリリースを検証し、見つからない場合は、固定したコピーをダウンロードします。ジャーナルには{ $slot-14 }ランタイムが必要です（{ $slot-15 }、{ $slot-16 }、または{ $slot-17 }）。インストールには{ $slot-18 }を使います。コーディングエージェントや、ターミナルのない実行では、{ $slot-19 }を使います。インストーラーがジャーナルのセットアップを実行するので、セットアップをもう一度実行せず、表示されるセットアップページに従ってください。macでは、journalアプリが、対応している唯一のジャーナルのランタイムです。{ $slot-20 }でインストールするか、macのアプリを両方入れる場合は{ $slot-21 }を使います。インストーラーは、インストールの前にリリースを1つずつ検証します。macの2つのアプリは、自動でアップデートされます。
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルはいつも非公開で、あなただけのものです。オープンソースで、{ $slot-3 }が作っています。ジャーナルは、x86_64（IntelまたはAMD）かarm64の{ $slot-4 }と、{ $slot-5 } 15以降を実行するarm64（Apple silicon）のmacのjournalアプリで動きます。{ $slot-6 }では、ジャーナルはアカウント単位の独立したインストールです。{ $slot-7 } 10（22H2）または11を実行するx86_64（IntelまたはAMD）のPCでは、次からダウンロードします: { $slot-8 } { $slot-9 } 11を実行するarm64のPCでは、次からダウンロードします: { $slot-10 } 実行したあと、スタートメニューからjournalを開いて、ジャーナルをセットアップします。{ $slot-11 }では、ジャーナルは必要なものがそろった1つのディレクトリツリーとして配布されます。管理には{ $slot-12 }を使います。インストーラーは{ $slot-13 }でリリースを検証し、見つからない場合は、固定したコピーをダウンロードします。ジャーナルには{ $slot-14 }ランタイムが必要です（{ $slot-15 }、{ $slot-16 }、または{ $slot-17 }）。インストールには{ $slot-18 }を使います。コーディングエージェントや、ターミナルのない実行では、{ $slot-19 }を使います。インストーラーがジャーナルのセットアップを実行するので、セットアップをもう一度実行せず、表示されるセットアップページに従ってください。macでは、journalアプリが、対応している唯一のジャーナルのランタイムです。{ $slot-20 }でインストールするか、macのアプリを両方入れる場合は{ $slot-21 }を使います。インストーラーは、インストールの前にリリースを1つずつ検証します。macの2つのアプリは、自動でアップデートされます。
 
 site.llmstxt.techhttpssolstoneapptechhowsolstone = [技術]({ $slot-1 } { $slot-2 }の仕組み。操作して確かめられる保管の証明、デバイス上で働く道具、William Shakespeareの公開デモジャーナルにある1つの場面をすべてたどった記録
 
@@ -1852,7 +1852,7 @@ site.pagedownloadwindows.signedbysolpbcwhileoursigning = { $slot-1 }が署名し
 
 site.pagedownloadwindows.thesolstoneapptakesinwhatyou = PCで共有したものを{ $slot-1 }アプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルは、このPCにも、自分が持っている別のコンピューターにも置けます。まだジャーナルがない場合は、{ $slot-2 }セットアップしてください{ $slot-3 }。
 
-site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2)または11 · x64
+site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10（22H2）または11 · x64
 
 site.pagegallery.audience = 自分のジャーナルでプロンプトを試すと、エージェントが読んだものは、そのエージェントを動かしているサービスに送信されます。
 
@@ -1886,7 +1886,7 @@ site.pagegallery.copiedprompt = コピーしました
 
 site.pagegallery.copyprompt = プロンプトをコピー
 
-site.pagegallery.credit = 架空のWilliamのジャーナル
+site.pagegallery.credit = Williamの架空のジャーナル
 
 site.pagegallery.day = 日
 
@@ -1910,7 +1910,7 @@ site.pagegallery.heading = ジャーナルから作られたもの
 
 site.pagegallery.item02act1 = ピクセルの1年を開く
 
-site.pagegallery.item02alt = 1日ごとに色分けしたマス目を12か月分並べた表。下に2週間ごとの気分の曲線がある
+site.pagegallery.item02alt = 1日ごとに色分けしたマス目を12か月分並べた表。下に2週間ごとの気分の曲線があります
 
 site.pagegallery.item02builder = Claudeが作成
 
@@ -1936,7 +1936,7 @@ site.pagegallery.item03title = 離れても、ほどけない
 
 site.pagegallery.item04act1 = 証拠を開く
 
-site.pagegallery.item04alt = 12の質問をジャーナルと照合した要約の表。状態の欄に"Found"と"Not found"がある
+site.pagegallery.item04alt = 12の質問をジャーナルと照合した要約の表。状態の欄に"Found"と"Not found"があります
 
 site.pagegallery.item04builder = Claudeが作成
 
@@ -1950,7 +1950,7 @@ site.pagegallery.item05act1 = Claude版を開く
 
 site.pagegallery.item05act2 = ChatGPT版を開く
 
-site.pagegallery.item05alt = "What moved my sleep and energy in 2025"という題の、雑誌風の暗い見出し。横に365夜の概日リズムの帯がある
+site.pagegallery.item05alt = "What moved my sleep and energy in 2025"という題の、雑誌風の暗い見出し。横に365夜の概日リズムの帯があります
 
 site.pagegallery.item05builder = ClaudeとChatGPTが作成
 
@@ -1974,7 +1974,7 @@ site.pagegallery.item06title = 2025年を一緒に過ごした人たち
 
 site.pagegallery.item07act1 = 地図帳を開く
 
-site.pagegallery.item07alt = Stratford-upon-Avonとロンドンを結ぶ暗い地形図。写真のピンが光っている
+site.pagegallery.item07alt = Stratford-upon-Avonとロンドンを結ぶ暗い地形図。写真のピンが光っています
 
 site.pagegallery.item07builder = Claudeが作成
 
@@ -1988,7 +1988,7 @@ site.pagegallery.item08act1 = 写真の映像を開く
 
 site.pagegallery.item08act2 = コンタクトシートのPDFをダウンロード
 
-site.pagegallery.item08alt = 開き窓の向こうに霧のかかった果樹園。下にフィルム風のタイムラインの再生バーがある
+site.pagegallery.item08alt = 開き窓の向こうに霧のかかった果樹園。下にフィルム風のタイムラインの再生バーがあります
 
 site.pagegallery.item08builder = Claudeが作成
 
@@ -2002,7 +2002,7 @@ site.pagegallery.item09act1 = 表を開く
 
 site.pagegallery.item09act2 = CSVをダウンロード
 
-site.pagegallery.item09alt = 5つのタブがある表の画面。Richard Burbageと一緒だった170回の日付と、元の項目へのリンクが並ぶ
+site.pagegallery.item09alt = 5つのタブがある表の画面。Richard Burbageと一緒だった170回の日付と、元の項目へのリンクが並んでいます
 
 site.pagegallery.item09builder = データはClaude、表示はギャラリーのビューアー
 
@@ -2016,11 +2016,11 @@ site.pagegallery.item10act1 = 聴きながらノートを読む
 
 site.pagegallery.item10act2 = MP3をダウンロード
 
-site.pagegallery.item10alt = "The Week That Stopped"という題の番組ノートのページ。エピソードの概要の表がある
+site.pagegallery.item10alt = "The Week That Stopped"という題の番組ノートのページ。エピソードの概要の表があります
 
 site.pagegallery.item10builder = 文章はClaude、音声はElevenLabs
 
-site.pagegallery.item10format = 音声 (MP3) · 番組ノート
+site.pagegallery.item10format = 音声（MP3） · 番組ノート
 
 site.pagegallery.item10hook = ジャーナルの1週間から作った、2人の進行役による短い音声エピソードです。リンク付きの番組ノートと台本の全文が付いています。
 
@@ -2030,7 +2030,7 @@ site.pagegallery.item11act1 = Claude版を開く
 
 site.pagegallery.item11act2 = ChatGPT版を開く
 
-site.pagegallery.item11alt = 霜の降りた窓の下にある木の書き物机。火のついていないろうそくと、"2025, Wrapped"という題の開いたジャーナルが置かれている
+site.pagegallery.item11alt = 霜の降りた窓の下にある木の書き物机。火のついていないろうそくと、"2025, Wrapped"という題の開いたジャーナルが置かれています
 
 site.pagegallery.item11builder = ClaudeとChatGPTが作成
 
@@ -2042,7 +2042,7 @@ site.pagegallery.item11title = 2025年の総まとめ
 
 site.pagegallery.item12act1 = 約束を開く
 
-site.pagegallery.item12alt = "Promises kept"という題の、絞り込みできるリスト。取り消し線の付いた約束と、日付入りの引用がある
+site.pagegallery.item12alt = "Promises kept"という題の、絞り込みできるリスト。取り消し線の付いた約束と、日付入りの引用があります
 
 site.pagegallery.item12builder = Claudeが作成
 
@@ -2054,7 +2054,7 @@ site.pagegallery.item12title = 守った約束
 
 site.pagegallery.item13act1 = ページを開く
 
-site.pagegallery.item13alt = "Keep in touch"という題のページ。Jacqueline FieldとGilbert Shakespeareの肖像のカードがある
+site.pagegallery.item13alt = "Keep in touch"という題のページ。Jacqueline FieldとGilbert Shakespeareの肖像のカードがあります
 
 site.pagegallery.item13builder = Claudeが作成
 
@@ -2068,7 +2068,7 @@ site.pagegallery.item14act1 = Claude版を開く
 
 site.pagegallery.item14act2 = ChatGPT版を開く
 
-site.pagegallery.item14alt = "Monday, 7 July"という題の、雑誌風のまとめのページ。人の名前のチップと、順に並んだ予定がある
+site.pagegallery.item14alt = "Monday, 7 July"という題の、雑誌風のまとめのページ。人の名前のチップと、順に並んだ予定があります
 
 site.pagegallery.item14builder = ClaudeとChatGPTが作成
 
@@ -2080,7 +2080,7 @@ site.pagegallery.item14title = 明日の準備をまとめて
 
 site.pagegallery.item15act1 = 1日のページを開く
 
-site.pagegallery.item15alt = 夜明け前の暗い部屋。木の机に火のともったろうそくが1本あり、縦に伸びるろうそくのタイムラインが付いている
+site.pagegallery.item15alt = 夜明け前の暗い部屋。木の机に火のともったろうそくが1本あり、縦に伸びるろうそくのタイムラインが付いています
 
 site.pagegallery.item15builder = Claudeが作成
 
@@ -2108,7 +2108,7 @@ site.pagegallery.item19act1 = 資料を開く
 
 site.pagegallery.item19act2 = PDFをダウンロード
 
-site.pagegallery.item19alt = "The tooth, since the ninth of September"という題の、印刷用の1ページの資料。50日間のグラフがある
+site.pagegallery.item19alt = "The tooth, since the ninth of September"という題の、印刷用の1ページの資料。50日間のグラフがあります
 
 site.pagegallery.item19builder = Claudeが作成
 
@@ -2130,7 +2130,7 @@ site.pagegallery.item21alt = 定規と鉛筆のそばに置かれた、つや消
 
 site.pagegallery.item21builder = ClaudeとChatGPTが作成
 
-site.pagegallery.item21format = 3Dモデル (.stl) · 凡例
+site.pagegallery.item21format = 3Dモデル（.stl） · 凡例
 
 site.pagegallery.item21hook = 毎晩の睡眠と毎日の歩行から形を作った、3Dプリントできる机上の彫刻です。インタラクティブな凡例と組になっています。
 
@@ -2138,13 +2138,13 @@ site.pagegallery.item21title = 手に取れる1年
 
 site.pagegallery.item22act1 = 百科事典を開く
 
-site.pagegallery.item22alt = 百科事典"My 2025"の表紙ページ。1年のマス目と、サイドバーの索引がある
+site.pagegallery.item22alt = 百科事典"My 2025"の表紙ページ。1年のマス目と、サイドバーの索引があります
 
 site.pagegallery.item22builder = Claudeが作成
 
 site.pagegallery.item22format = インタラクティブな百科事典
 
-site.pagegallery.item22hook = 72人の人、26か所の場所、作品、本、12か月すべてを収め、相互にリンクした、自由に見て回れる個人の百科事典です。
+site.pagegallery.item22hook = 72人、26か所の場所、作品、本、12か月すべてを収め、相互にリンクした、自由に見て回れる個人の百科事典です。
 
 site.pagegallery.item22title = 2025年の自分百科事典
 
@@ -2152,7 +2152,7 @@ site.pagegallery.item23act1 = Claude版を開く
 
 site.pagegallery.item23act2 = ChatGPT版を開く
 
-site.pagegallery.item23alt = 水彩で描かれた放射状の絵はがき。中心の円から手描きのインクの線が広がっている
+site.pagegallery.item23alt = 水彩で描かれた放射状の絵はがき。中心の円から手描きのインクの線が広がっています
 
 site.pagegallery.item23builder = ClaudeとChatGPTが作成
 
@@ -2180,7 +2180,7 @@ site.pagegallery.item25act2 = 場面のCSVをダウンロード
 
 site.pagegallery.item25act3 = 睡眠のCSVをダウンロード
 
-site.pagegallery.item25alt = 時刻ごとの散布図。色付きの点が、12か月にわたって午前3時から深夜0時まで広がっている
+site.pagegallery.item25alt = 時刻ごとの散布図。色付きの点が、12か月にわたって午前3時から深夜0時まで広がっています
 
 site.pagegallery.item25builder = データはClaude、表示はギャラリーのビューアー
 
@@ -2192,7 +2192,7 @@ site.pagegallery.item25title = すべての場面を点に
 
 site.pagegallery.item26act1 = 3つのものを開く
 
-site.pagegallery.item26alt = "The Yard After Hours"という題の、濃い藍色のフェスのポスター。出演者の名前が段ごとに大きさを変えて並ぶ
+site.pagegallery.item26alt = "The Yard After Hours"という題の、濃い藍色のフェスのポスター。出演者の名前が段ごとに大きさを変えて並んでいます
 
 site.pagegallery.item26builder = ChatGPTが作成
 
@@ -2206,7 +2206,7 @@ site.pagegallery.item27act1 = Claude版を開く
 
 site.pagegallery.item27act2 = ChatGPT版を開く
 
-site.pagegallery.item27alt = 淡い雲のような面の上で、暗い点の集まりが、名前の付いた6つの島に分かれている
+site.pagegallery.item27alt = 淡い雲のような面の上で、暗い点の集まりが、名前の付いた6つの島に分かれています
 
 site.pagegallery.item27builder = ClaudeとChatGPTが作成
 
@@ -2218,7 +2218,7 @@ site.pagegallery.item27title = 1年の地図
 
 site.pagegallery.item28act1 = フロー図を開く
 
-site.pagegallery.item28alt = "The rest is arithmetic"という題のクリーム色のフロー図。リボンが支出の各行と、金色の金箱の帯へ伸びている
+site.pagegallery.item28alt = "The rest is arithmetic"という題のクリーム色のフロー図。リボンが支出の各行と、金色の金箱の帯へ伸びています
 
 site.pagegallery.item28builder = Claudeが作成
 
@@ -2242,7 +2242,7 @@ site.pagegallery.item29title = 生きているセル
 
 site.pagegallery.item30act1 = 布を開く
 
-site.pagegallery.item30alt = 12か月のくさび形に分かれた丸いクリーム色の布。刺しゅう風の小さな絵がびっしり並び、中心に2025とある
+site.pagegallery.item30alt = 12か月のくさび形に分かれた丸いクリーム色の布。刺しゅう風の小さな絵がびっしり並び、中心に2025とあります
 
 site.pagegallery.item30builder = Claudeが作成
 
@@ -2254,7 +2254,7 @@ site.pagegallery.item30title = 2025年を刺しゅうに
 
 site.pagegallery.item31act1 = 瓶を開く
 
-site.pagegallery.item31alt = ろうそくの明かりに照らされた木のテーブルの上の、折りたたんだ紙のメモでいっぱいのガラス瓶。そばにコルクのふたがある
+site.pagegallery.item31alt = ろうそくの明かりに照らされた木のテーブルの上の、折りたたんだ紙のメモでいっぱいのガラス瓶。そばにコルクのふたがあります
 
 site.pagegallery.item31builder = Claudeが作成
 
@@ -2266,7 +2266,7 @@ site.pagegallery.item31title = 2025年のよかったこと
 
 site.pagegallery.item32act1 = 劇場を開く
 
-site.pagegallery.item32alt = 桟敷席から見た、日の差す木の舞台。青く塗られた天井、赤い筋の入った2本の柱、木の椅子が見える
+site.pagegallery.item32alt = 桟敷席から見た、日の差す木の舞台。青く塗られた天井、赤い筋の入った2本の柱、木の椅子が見えます
 
 site.pagegallery.item32builder = Claudeが作成
 
@@ -2392,7 +2392,7 @@ site.pageindex.yoursbystructureandopensource = 仕組みとして、あなたの
 
 site.pagephone.androidsourceongithub = { $slot-2 }にある{ $slot-1 }のソース
 
-site.pagephone.freeongoogleplayneedsandroid8 = { $slot-1 }で無料。{ $slot-2 } 8.0以降が必要です。スマートフォンに{ $slot-3 }がない場合は、{ $slot-4 }署名付きアプリを私たちからダウンロード{ $slot-5 }してください。
+site.pagephone.freeongoogleplayneedsandroid8 = { $slot-1 }で無料。{ $slot-2 } 8.0以降が必要です。スマートフォンに{ $slot-3 }がない場合は、{ $slot-4 }署名付きアプリを私たちからダウンロードしてください{ $slot-5 }。
 
 site.pagephone.iphonesourceongithub = { $slot-2 }にある{ $slot-1 }のソース
 
@@ -2434,7 +2434,7 @@ site.tech.purpose = 何が非公開のままなのかを試したり、ブラウ
 
 site.tech.title = { $slot-1 }の仕組み · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **コーディングエージェントのスキル:** mac、{ $slot1 }、{ $slot2 }では、エージェントのフォルダがある場合に、セットアップが{ $slot4 }、{ $slot5 }、{ $slot6 }、{ $slot7 }に{ $slot3 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します。アンインストールまたは削除した場合は、そのままにします。このスキルは、エージェントがローカルの{ $slot8 } ({ $slot9 })で接続できるように案内します。{ $slot10 }と{ $slot11 }では、{ $slot12 } (または{ $slot13 })を実行して、準備状況とローカルのセットアップ用コマンドを確認します。macでは{ $slot14 }を呼び出します。
+site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **コーディングエージェントのスキル:** mac、{ $slot1 }、{ $slot2 }では、エージェントのフォルダがある場合に、セットアップが{ $slot4 }、{ $slot5 }、{ $slot6 }、{ $slot7 }に{ $slot3 }スキルをインストールします。ジャーナルは起動時にスキルを更新し、新しく構成されたエージェントにも追加します。アンインストールまたは削除した場合は、そのままにします。このスキルは、エージェントがローカルの{ $slot8 }（{ $slot9 }）で接続できるように案内します。{ $slot10 }と{ $slot11 }では、{ $slot12 }（または{ $slot13 }）を実行して、準備状況とローカルのセットアップ用コマンドを確認します。macでは{ $slot14 }を呼び出します。
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **コーディングエージェントのスキル:** { $slot-1 }のセットアップがスキルを追加するのは、{ $slot-2 }、{ $slot-3 }、または{ $slot-4 }がすでにセットアップされている場合だけです。別のエージェントをセットアップしたあとは、{ $slot-5 }を実行してください。
 
@@ -2442,15 +2442,15 @@ site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **構成
 
 site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **ドキュメント:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = 個人のためのジャーナルプラットフォーム、{ $slot-1 }をインストールして構成します。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。{ $slot-3 }のインストールや{ $slot-4 }のセットアップを頼まれたとき、または誰かが{ $slot-5 }に触れたときに使います。{ $slot-6 } (x86_64とaarch64)、Apple siliconの{ $slot-7 }、x64の{ $slot-8 } 10 (22H2)または11、arm64の{ $slot-9 } 11に対応しています。
+site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = 個人のためのジャーナルプラットフォーム、{ $slot-1 }をインストールして構成します。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。{ $slot-3 }のインストールや{ $slot-4 }のセットアップを頼まれたとき、または誰かが{ $slot-5 }に触れたときに使います。{ $slot-6 }（x86_64とaarch64）、Apple siliconの{ $slot-7 }、x64の{ $slot-8 } 10（22H2）または11、arm64の{ $slot-9 } 11に対応しています。
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **{ $slot-1 }へのインストール:** 最初に、{ $slot-2 }ランタイムがなければ追加します ({ $slot-3 }、{ $slot-4 }、または{ $slot-5 })。インストーラーは{ $slot-6 }を使い、必要なら固定したコピーをダウンロードします。次に{ $slot-7 }を実行します。{ $slot-8 }を付けないと、インストーラーは何をインストールするかを質問し、答えるためのターミナルがなければ停止します。インストーラーがジャーナルのセットアップを実行するので、セットアップをもう一度実行せず、表示されるセットアップページに従ってください。インストーラーは、署名付きのリリースとそのハッシュを検証します。代わりにシステムのパッケージマネージャーを使うには、{ $slot-9 }を付けるか (署名付きの{ $slot-10 }または{ $slot-11 }をaptまたはdnfでインストールします)、{ $slot-12 }から署名付きのapt、dnf、zypperのリポジトリを追加します ({ $slot-13 }、{ $slot-14 }、または{ $slot-15 }を実行してから、所有者のアカウントで{ $slot-16 })。手動でインストールされた{ $slot-17 }または{ $slot-18 }は、インストーラーが{ $slot-19 }または{ $slot-20 }付きで初めて実行されたときに、署名付きのリリースと照合され、その結果が残されます。
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **{ $slot-1 }へのインストール:** 最初に、{ $slot-2 }ランタイムがなければ追加します（{ $slot-3 }、{ $slot-4 }、または{ $slot-5 }）。インストーラーは{ $slot-6 }を使い、必要なら固定したコピーをダウンロードします。次に{ $slot-7 }を実行します。{ $slot-8 }を付けないと、インストーラーは何をインストールするかを質問し、答えるためのターミナルがなければ停止します。インストーラーがジャーナルのセットアップを実行するので、セットアップをもう一度実行せず、表示されるセットアップページに従ってください。インストーラーは、署名付きのリリースとそのハッシュを検証します。代わりにシステムのパッケージマネージャーを使うには、{ $slot-9 }を付けるか（署名付きの{ $slot-10 }または{ $slot-11 }をaptまたはdnfでインストールします）、{ $slot-12 }から署名付きのapt、dnf、zypperのリポジトリを追加します（{ $slot-13 }、{ $slot-14 }、または{ $slot-15 }を実行してから、所有者のアカウントで{ $slot-16 }）。手動でインストールされた{ $slot-17 }または{ $slot-18 }は、インストーラーが{ $slot-19 }または{ $slot-20 }付きで初めて実行されたときに、署名付きのリリースと照合され、その結果が残されます。
 
 site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **macへのインストール:** { $slot-1 }。macのアプリを両方インストールするには{ $slot-2 }を使います。インストーラーは、署名と公証の済んだバンドルを検証し、{ $slot-3 }に置きます。
 
 site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **{ $slot-1 }へのインストール:** x64のPCでは{ $slot-2 }、arm64のPCでは{ $slot-3 }をダウンロードして実行します。インストーラーに管理者権限は不要です。次に、スタートメニューから**journal**を開き、初回の手順に従います。インストーラーには{ $slot-4 }の署名があります。ローカルの思考モデルには対応するGPUが必要で、arm64のPCでは、GPUでのテストは行われていません。
 
-site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** ジャーナルは、必要なものがそろった1つのディレクトリツリーとして配布され、独自のインタープリターやパッケージマネージャーは含みません。ツリーは{ $slot-2 }をPATHに置きます。デフォルトのローカル文字起こしヘルパーには、システムの{ $slot-3 }ランタイム ({ $slot-4 })が必要です。
+site.wellknownskillsdefaultskillmd.linuxthejournalshipsasoneself = **{ $slot-1 }:** ジャーナルは、必要なものがそろった1つのディレクトリツリーとして配布され、独自のインタープリターやパッケージマネージャーは含みません。ツリーは{ $slot-2 }をPATHに置きます。デフォルトのローカル文字起こしヘルパーには、システムの{ $slot-3 }ランタイム（{ $slot-4 }）が必要です。
 
 site.wellknownskillsdefaultskillmd.macthejournalappistheonly = **mac:** ジャーナルを動かす方法として対応しているのは、journalアプリだけです。2つ目のコマンドラインランタイム、PATHのラッパー、launchdサービスはインストールしません。journalアプリと{ $slot-1 }アプリは別々のアプリで、それぞれが自分のアップデートを行います。
 
@@ -2458,10 +2458,10 @@ site.wellknownskillsdefaultskillmd.movingfromanoldercommandlineinstall = **mac�
 
 site.wellknownskillsdefaultskillmd.movingfromapipuvorpipx = **{ $slot-1 }でpip、uv、pipxのインストールから移行する場合:** 先に古いランタイムを停止したり、アンインストールしたりしないでください。インストーラーが実行するジャーナルのセットアップが、ジャーナルを残したまま、古いサービスとランチャーを認識して置き換えます。どちらの経路でも同じです。例外は1つだけで、{ $slot-2 }または{ $slot-3 }をすでに手動でインストールしたv1.0.22の所有者の場合です。INSTALL.mdに説明があります。
 
-site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **プラットフォーム:** { $slot-1 } (x86_64とaarch64)、Apple siliconの{ $slot-2 } 15以降、x64の{ $slot-3 } 10 (22H2)または11、arm64の{ $slot-4 } 11。{ $slot-5 }では、ジャーナルはアカウント単位の独立したインストールで、{ $slot-7 }用の{ $slot-6 }アプリとは別です。{ $slot-9 }用の{ $slot-8 }アプリはx64向けにビルドされていて、arm64ではまだテストされていません。ただし、arm64の{ $slot-10 } 11は、内蔵のエミュレーションでx64アプリを実行します。
+site.wellknownskillsdefaultskillmd.platformslinuxx8664andaarch64macos = **プラットフォーム:** { $slot-1 }（x86_64とaarch64）、Apple siliconの{ $slot-2 } 15以降、x64の{ $slot-3 } 10（22H2）または11、arm64の{ $slot-4 } 11。{ $slot-5 }では、ジャーナルはアカウント単位の独立したインストールで、{ $slot-7 }用の{ $slot-6 }アプリとは別です。{ $slot-9 }用の{ $slot-8 }アプリはx64向けにビルドされていて、arm64ではまだテストされていません。ただし、arm64の{ $slot-10 } 11は、内蔵のエミュレーションでx64アプリを実行します。
 
 site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **リポジトリ:** { $slot-1 }
 
-site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **{ $slot-1 }アプリ (mac):** { $slot-2 }
+site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **{ $slot-1 }アプリ（mac）:** { $slot-2 }
 
 site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = この手順は、コーディングエージェントと人が一緒に作業するためのものです。{ $slot-1 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルはいつも非公開で、あなただけのものです。オープンソースで、{ $slot-3 }が作っています。
