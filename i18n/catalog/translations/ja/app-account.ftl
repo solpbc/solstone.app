@@ -20,7 +20,7 @@ account.backuperase.beatsafescoutone = デバイス上のジャーナルはそ�
 
 account.backuperase.beatsafetitle = そのまま残るもの
 
-account.backuperase.beattimingbody = そのジャーナルの新しいバックアップと復元は、すぐに停止します。続いてストレージのクリーンアップが行われ、そのバックアップのストレージが空になった時点で確認済みになります。
+account.backuperase.beattimingbody = そのジャーナルの新しいバックアップと復元は、すぐに停止します。続いてストレージの整理が行われ、そのバックアップのストレージが空になった時点で確認済みになります。
 
 account.backuperase.beattimingtitle = 削除が完了するまでの流れ
 
@@ -38,7 +38,7 @@ account.backuperase.emptystate = { $slot-1 }は現在、暗号化バックアッ
 
 account.backuperase.erasingbody = そのジャーナルの新しいバックアップと復元は停止しました。{ $slot-1 }が暗号化されたブロックを消去しています。ストレージが空であることを確認したら、バックアップを削除済みにします。
 
-account.backuperase.erasingdetailsbody = そのジャーナルが最近オンラインだった場合、すでに発行されたストレージへのアクセスは最長72時間有効なことがあります。{ $slot-1 }は、暗号化されたブロックと未完了のアップロードを消去し、有効なアクセスの期間が終わるのを待ち、空であることを最後に確認してから、クリーンアップを確認済みにします。
+account.backuperase.erasingdetailsbody = そのジャーナルが最近オンラインだった場合、すでに発行されたストレージへのアクセスは最長72時間有効なことがあります。{ $slot-1 }は、暗号化されたブロックと未完了のアップロードを消去し、有効なアクセスの期間が終わるのを待ち、空であることを最後に確認してから、整理を確認済みにします。
 
 account.backuperase.erasingdetailssummary = 確認に最長72時間かかることがある理由
 
@@ -150,7 +150,7 @@ account.backuperase.listunavailable = 現在、{ $slot-1 }は暗号化バック�
 
 account.backuperase.metaaccepted = 開始
 
-account.backuperase.metacleanup = ストレージのクリーンアップ
+account.backuperase.metacleanup = ストレージの整理
 
 account.backuperase.metacleanupinprogress = 進行中
 
@@ -204,7 +204,7 @@ account.backuperase.rowerasecta = 削除…
 
 account.backuperase.roweraseddetail = { $verifiedTime }に空であることを確認
 
-account.backuperase.rowerasingdetail = 開始: { $acceptedTime } · ストレージのクリーンアップが進行中
+account.backuperase.rowerasingdetail = 開始: { $acceptedTime } · ストレージの整理が進行中
 
 account.backuperase.rowviewreceiptcta = 控え
 
