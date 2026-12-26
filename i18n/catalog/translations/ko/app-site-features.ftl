@@ -1942,8 +1942,6 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = 마이크와 위치는 �
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = 마이크와 위치는 각각 그것이 필요한 소스를 켤 때, 카메라는 내 저널의 페어링 코드를 스캔하거나 카메라를 소스로 켤 때, 알림은 처음 공유를 시작할 때 물어봐요.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = 오디오에는 마이크 권한을, 화면과 mac에서 재생되는 소리에는 { $slot-1 }화면 { $slot-2 } 시스템 오디오 녹음{ $slot-3 } 권한을 요청해요. { $slot-4 } 앱이 내 저널을 찾을 수 있도록, 로컬 네트워크의 기기를 찾는 권한도 요청해요.
-
 site.pageinstall.thentypemcpinclaudecodechoose = 그런 다음 { $slot-2 }에서 { $slot-1 } 명령을 입력하고, { $slot-3 }journal{ $slot-4 }을 선택한 다음 인증하세요.
 
 site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } 앱은 내 데스크톱에서 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 같은 명령을 실행해 데스크톱을 선택하거나, 다음 명령을 실행하세요:

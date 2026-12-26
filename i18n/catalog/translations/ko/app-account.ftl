@@ -140,8 +140,6 @@ account.backuperase.legacynokeybody = 그 백업에는 복구 키를 사용한 �
 
 account.backuperase.legacynokeysummary = 여기에 복구 키 옵션이 표시되지 않는 이유
 
-account.backuperase.listheading = { $slot-1 }가 보유한 백업
-
 account.backuperase.listleadmany = 암호화된 사본만 삭제할 저널을 아래에서 하나 선택하세요. 백업 하나를 삭제해도 다른 백업, 암호화 백업 구독, 내 기기에 있는 저널은 그대로 유지됩니다.
 
 account.backuperase.listleadone = 백업을 삭제하면 그 암호화된 사본만 삭제됩니다. 암호화 백업 구독은 취소되지 않으며, 내 기기에 있는 내 저널도 건드리지 않습니다.
@@ -192,11 +190,7 @@ account.backuperase.proofpasskeyonlyintro = 선택한 백업을 즉시 삭제하
 
 account.backuperase.rowdetailnostart = 시작 날짜 정보 없음
 
-account.backuperase.rowdetailnostartseen = 시작 날짜 정보 없음 · 마지막으로 확인됨: { $lastSeen }
-
 account.backuperase.rowdetailstarted = 시작: { $startedDate }
-
-account.backuperase.rowdetailstartedseen = 시작: { $startedDate } · 마지막으로 확인됨: { $lastSeen }
 
 account.backuperase.rowerasearia = { $instanceId } 저널의 암호화 백업 삭제
 
@@ -225,10 +219,6 @@ account.backuperase.verifiedheading = 암호화 백업 삭제됨
 account.backuperase.verifiedheadline = { $instanceId } 저널의 암호화 백업이 { $slot-1 }의 저장소에서 삭제되었습니다
 
 account.backuperase.whathappensheading = 계속하면 일어나는 일
-
-account.billing.backtobilling = 결제 관리로 돌아가기
-
-account.billing.backyourprivatenetwork = 내 비공개 네트워크로 돌아가기
 
 account.billing.billing = 결제 관리
 
@@ -264,17 +254,7 @@ account.billing.managebillingtokeepit = { $slot-1 }유지하려면 결제 관리
 
 account.billing.month = 월
 
-account.billing.nochargemade = 청구된 금액이 없습니다.
-
-account.billing.nochargemadeyoucanturnon = 청구된 금액이 없습니다. 암호화 백업은 언제든 켤 수 있습니다.
-
-account.billing.nochargemadeyoucanturnon2 = 청구된 금액이 없습니다. 릴레이는 언제든 켤 수 있습니다. 내 네트워크에서는 내 저널에 연결하는 것이 언제나 무료입니다.
-
 account.billing.nopaidserviceisonyoursign = 로그인 정보에 유료 서비스가 없으므로 갱신되는 것도 없습니다. 모든 서비스는 선택 사항이며, 유료 서비스는 결제하기 전에 가격을 보여 줍니다.
-
-account.billing.paymentreceiveditcantakemomentshow = 결제를 받았습니다. 여기에 표시되기까지 시간이 조금 걸릴 수 있습니다.
-
-account.billing.paymentreceiveditcantakemomentshow2 = 결제를 받았습니다. 여기에 표시되기까지 시간이 조금 걸릴 수 있습니다. 내 저널이 기밀 컴퓨팅을 켜려고 기다리고 있으면 저절로 마무리됩니다.
 
 account.billing.permonthshort = 월
 
@@ -321,8 +301,6 @@ account.billing.youdontpayforanything = 결제하는 항목이 없습니다
 account.billing.yourealreadycoveredfreeasscout = scout로서 이미 무료로 이용 중입니다.
 
 account.billing.yourprivatenetwork = 내 비공개 네트워크
-
-account.billing.yourprivatenetwork2 = 내 비공개 네트워크
 
 account.billing.yourservices = 내 서비스
 
@@ -417,8 +395,6 @@ account.deletion.downloadwhatsolpbcholds = { $slot-1 }가 보유한 데이터 �
 account.deletion.entercodewejustemailedyou = 방금 이메일로 보낸 코드를 입력하세요.
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = 확인한 순간부터 72시간 안에 마음을 바꿀 수 있습니다.
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = { $slot-1 }가 암호화 백업을 운영하는 경우, 로그인 등록을 해지하면 구독이 끝난 뒤 30일 동안 보관하는 대신 그 저장소에 있는 암호화된 사본도 삭제됩니다. 미디어를 그 사본으로 옮겨 공간을 비웠다면 그 사본이 그 미디어의 유일한 사본이며 영구 삭제되므로, 확인하기 전에 내 기기로 복원하세요.
 
 account.deletion.ifyoudidntaskforthis = 직접 요청하지 않았다면 이 이메일을 무시해도 됩니다.
 
@@ -522,8 +498,6 @@ account.email.codeexpiresinminute = { $count ->
    *[other] { $count }분 뒤에 코드가 만료됩니다
 }
 
-account.email.enteremailaddressand6digitcode = 이메일 주소와 저희가 보낸 6자리 코드를 입력하세요.
-
 account.email.entervalidemailaddress = 올바른 이메일 주소를 입력하세요.
 
 account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 정보에서 이미 확인되었습니다.
@@ -538,8 +512,6 @@ account.emails.email = 이메일
 
 account.emails.emailaddresses = 이메일 주소
 
-account.emails.enteritbelow.v2 = . 그 코드를 아래에 입력하세요.
-
 account.emails.n6digitcode = 6자리 코드
 
 account.emails.primary = 기본
@@ -551,8 +523,6 @@ account.emails.unverified = 확인되지 않음
 account.emails.verified = 확인됨
 
 account.emails.verify = 확인
-
-account.emails.wesentacodeto = 코드를 보낸 주소:
 
 account.emails.yoursignin = 내 로그인 정보
 
@@ -627,8 +597,6 @@ account.enable.restoreupdatelink = 최신 solstone 받기
 account.enable.restoringtakestwothings = { $slot-1 }는 복구 키의 사본을 보유하지 않습니다. 복원에는 두 가지가 필요합니다. 하나는 복구 키이고, 다른 하나는 서비스 포털 로그인입니다.
 
 account.enable.scoutapprovalrequired = scout 승인이 필요합니다
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout는 테스터 프로그램입니다. 승인된 scout는 저널에서 기밀 컴퓨팅을 무료로 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
 
 account.enable.seeyoursubscription = 구독 보기
 
@@ -936,8 +904,6 @@ account.pay.ifyoustartedinabrowser = 브라우저에서 시작했다면 그 탭�
 
 account.pay.isstilloff = { $service } 서비스가 아직 꺼져 있습니다
 
-account.pay.nochargemadeturnitonanytime = 청구된 금액이 없습니다. 내 저널에서 언제든 켤 수 있습니다.
-
 account.pay.nothingischargeduntil = 다음 페이지에서 결제하기 전에는 아무것도 청구되지 않습니다. 다음 페이지는 { $slot-1 }가 운영합니다.
 
 account.pay.paymentreceived = 결제를 받았습니다
@@ -1184,8 +1150,6 @@ account.portal.passkeyverification2 = 패스키 확인
 
 account.portal.passkeyverified = 패스키를 확인했습니다
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = 패스키를 확인했습니다. 이메일로 받은 코드도 확인하세요.
-
 account.portal.pickupwhereyouleftoff = 하던 작업을 이어서 하려면:
 
 account.portal.privacy = 개인정보 보호
@@ -1420,8 +1384,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = 기밀 컴퓨팅�
 
 account.scout.free = 무료
 
-account.scout.keptfornothing = 아무것도 보관하지 않음
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }이 로그인 정보의 scout 이용이 승인되었습니다
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음
@@ -1461,8 +1423,6 @@ account.services.anaddressoninternetforyourjournal = 내 저널을 위한 인터
 account.services.anaddressoninternetforyourjournal2 = 내 저널을 위한 인터넷 주소입니다. 이미 사용하는 에이전트가 이 주소로 저널에서 읽을 수 있습니다. Claude, Codex, goose 또는 Model Context Protocol을 지원하는 모든 에이전트가 해당합니다. 주소를 직접 켜고, 에이전트를 연결하고, 그 에이전트가 무엇을 볼 수 있는지 선택합니다.
 
 account.services.anencryptedcopyonlyyoucanread = 본인만 읽을 수 있는 암호화된 사본입니다.
-
-account.services.annualonlytaxincludedperjournalnot = 연간 결제만 가능 · 세금 포함 · 기기당이 아니라 저널당
 
 account.services.asubscriptionisneeded = 구독이 필요합니다
 
@@ -1516,8 +1476,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = 기밀 �
 
 account.services.confidentialprocessingisavailabletoapprovedsco = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 이 로그인 정보는 현재 승인되어 있지 않습니다. 이용을 신청하려면
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = 승인된 scout인 동안 기밀 컴퓨팅은 무료입니다. 내 저널에서 켜세요.
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = 기밀 컴퓨팅은 내 기기 밖, 기밀 컴퓨팅 하드웨어에서 이루어집니다.
 
 account.services.confidentialprocessingsends = 기밀 컴퓨팅이 내 기기 밖으로 보내는 것은
@@ -1570,10 +1528,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = 내 저널의 암호�
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = 내 저널의 암호화된 사본을 안전한 곳에 보관합니다. 사본은 기기를 떠나기 전에 내 기기에서 암호화되므로 본인만 읽을 수 있습니다.
 
-account.services.keptfornothing = 아무것도 보관하지 않음
-
-account.services.keptfornothing2 = 아무것도 보관하지 않음
-
 account.services.modelissameeitherwayparakeettdt = 내 저널은 같은 공개 음성 인식 모델을 내 기기에서 실행할 수 있습니다. 내 저널은 오디오를 보내기 전에 서비스가 공개한 빌드를 검증합니다. 프리미엄 등급은 없습니다. 서비스에서만 쓸 수 있도록 남겨 둔 것은 없습니다.
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 }가 직접 운영하는 모델입니다. 그 경로에 제3자 AI 제공업체는 없습니다.
@@ -1584,8 +1538,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }이
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }이 로그인 정보로 기밀 컴퓨팅을 사용할 수 없습니다
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }암호화 백업이 켜져 있습니다
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }밀린 결제가 없습니다
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }내 비공개 네트워크가 켜져 있습니다
@@ -1593,8 +1545,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }내 비공개 네트워
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 이며, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다.
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 이며, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음.
-
-account.services.noanalyticsandnotrackingsignin = 이용 행태 분석도, 추적도 없습니다. 켜 둔 서비스를 관리할 때만 로그인하세요. solstone 자체는 결코 로그인을 요구하지 않습니다.
 
 account.services.noanalyticsnobehavioralprofilingandno = 이용 행태 분석도, 행동 프로파일링도 없습니다. 그 경로에 있는 제3자는 휴대전화의 푸시 서비스와, iphone의 경우 저희 경유 지점이 실행되는 네트워크를 가진 { $slot-1 }뿐입니다. 알림이 나를 지켜보는 수단이 되는 일은 결코 없습니다.
 
@@ -1696,8 +1646,6 @@ account.services.requestscoutaccess = scout 이용 신청
 
 account.services.requestscoutaccessforthissignin = 이 로그인 정보로 scout 이용을 신청하세요. 승인된 scout는 저널에서 기밀 컴퓨팅을 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
 
-account.services.requestscoutaccessforthissignin2 = 이 로그인 정보로 scout 이용을 신청하세요. 승인된 scout는 기밀 컴퓨팅을 무료로 이용하고, solstone을 만들어 가는 데 도움이 되는 의견을 보냅니다.
-
 account.services.restore = 복원
 
 account.services.restorefromencryptedbackup = 암호화 백업에서 복원
@@ -1710,8 +1658,6 @@ account.services.scoutaccessforthissigninhas = 이 로그인 정보의 scout 이
 
 account.services.scoutistesterprogramapprovedscoutscan = scout는 테스터 프로그램입니다. 승인된 scout는 저널에서 기밀 컴퓨팅을 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout는 테스터 프로그램입니다. 승인된 scout는 기밀 컴퓨팅을 무료로 이용하고, solstone을 만들어 가는 데 도움이 되는 의견을 보냅니다.
-
 account.services.scouts = scout
 
 account.services.services = 서비스
@@ -1721,8 +1667,6 @@ account.services.serviceturnsspeechtextinmemoryon = 서비스는 { $slot-1 }가 
 account.services.sessionspasskeysandemailaddresses = 세션, 패스키, 이메일 주소.
 
 account.services.setuppasskeyfornexttime = 다음 로그인에 쓸 패스키 설정
-
-account.services.signinenable = 켜려면 로그인
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 }가 내 저널의 암호화된 사본을 보관합니다. 사본은 기기를 떠나기 전에 내 기기에서 암호화되므로 본인만 읽을 수 있습니다.
 
@@ -1747,8 +1691,6 @@ account.services.telluswhatyoureseeingor = 어떤 상황인지 알려 주거나 
 account.services.terms2 = 이용약관
 
 account.services.testerprogramapprovedscoutscanenableconfidential = 테스터 프로그램입니다. 승인된 scout는 기밀 컴퓨팅을 켤 수 있습니다.
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = 테스터 프로그램입니다. 승인된 scout에게 기밀 컴퓨팅은 무료입니다.
 
 account.services.textandimagesthatgomodelfor = 처리를 위해 모델로 보내는 텍스트와 이미지입니다. 오디오 스위치가 켜져 있으면(기본값) 전사할 내 오디오 녹음 파일도 함께 전송됩니다.
 
@@ -1852,8 +1794,6 @@ account.services.yourlastpaymentdidntgothrough = 마지막 결제가 처리되�
 
 account.services.yourlastpaymentdidntgothrough2 = 마지막 결제가 처리되지 않았습니다. 결제 관리에서 해결하세요.
 
-account.services.yourlastpaymentdidntgothrough3 = 마지막 결제가 처리되지 않았습니다. 암호화 백업을 계속 실행하려면 결제 관리에서 해결하세요. 해결하는 동안 암호화된 사본은 안전합니다.
-
 account.services.yourlastpaymentdidntgothrough4 = 마지막 결제가 처리되지 않았습니다. 밖에 있을 때도 비공개 네트워크에 계속 연결하려면 결제 관리에서 해결하세요. 어느 쪽이든 내 네트워크는 계속 무료입니다.
 
 account.services.yourlastpaymentneedsattention = 마지막 결제에 확인이 필요합니다
@@ -1930,8 +1870,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = . 코드는 보낸 지 10분
 
 account.signin.makeprimary = 기본으로 설정
 
-account.signin.noanalyticsandnotrackingthisis = 이용 행태 분석도, 추적도 없습니다. 본인이 누구인지 알게 되는 solstone 화면은 여기뿐이며, 그것도 로그인한 뒤에만 그렇습니다.
-
 account.signin.nocodeaddress = 코드를 이메일로 보내지 않았습니다. 입력한 내용이 완전한 이메일 주소가 아닌 것 같습니다. 확인한 다음 다시 시도하세요.
 
 account.signin.nocodeaddresslimit = 코드를 이메일로 보내지 않았습니다. 지난 하루 동안 이 주소에 대한 코드 요청이 너무 많았기 때문입니다. 24시간 뒤에 다시 시도하거나 support@solstone.app으로 이메일을 보내세요. 도와드리겠습니다.
@@ -1979,8 +1917,6 @@ account.signin.wecouldntverifythissignin = 이 로그인을 확인하지 못했�
 account.signin.youremailsecuritymayhavemodifiedlink = 여기로 올 때 사용한 링크를 이메일 보안 기능이 바꿨을 수 있습니다.
 
 account.support.activerequests = 활성 요청
-
-account.support.addreplyorattachscreenshotorlog = 답글을 추가하거나 스크린샷 또는 로그를 첨부하세요.
 
 account.support.attachmentremovedaftertriage2 = 분류 후 첨부 파일 제거됨
 
@@ -2123,8 +2059,6 @@ account.support.thissolvedit = 해결되었습니다
 account.support.thosefilesdonotmatchearlierbatch = 그 파일들은 이전에 보낸 파일과 일치하지 않습니다. 새 첨부 작업을 검토하세요.
 
 account.support.tryagain = 다시 시도
-
-account.support.tryagainin2 = 다시 시도할 수 있을 때까지:
 
 account.support.unknownsender = 알 수 없는 보낸 사람
 
@@ -2552,8 +2486,6 @@ account.transparency.singlecapacityslotwithnoaccountid = 계정 ID, 인스턴스
 
 account.transparency.skeleton = 정규화된 핸들
 
-account.transparency.solpbcdoesntknowwhoyou = 아직 로그인하지 않았으므로 { $slot-1 }는 누구인지 알지 못합니다. 로그인 정보가 없으면 여기에 해당하는 행이 없습니다.
-
 account.transparency.solstonemeaddressheldforeachjournal = 저널마다 보유한 { $slot-1 } 주소, 공개 DNS 사본은 삭제 후 제거됨
 
 account.transparency.solstoneservices = solstone 서비스
@@ -2635,8 +2567,6 @@ account.transparency.updated = 업데이트됨
 account.transparency.verified = 확인됨
 
 account.transparency.verifiedempty = 비어 있음 확인
-
-account.transparency.wedonthaveanythingaboutyou = 나에 대해 sol pbc가 가진 것이 없습니다
 
 account.transparency.whenyouaskedforservicestartright = 서비스를 즉시 시작해 달라고 요청한 시점
 

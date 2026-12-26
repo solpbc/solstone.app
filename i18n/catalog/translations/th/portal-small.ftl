@@ -138,8 +138,6 @@ account.backuperase.legacynokeybody = ยังไม่ได้ตั้งค
 
 account.backuperase.legacynokeysummary = ทำไมที่นี่ไม่แสดงตัวเลือกคีย์กู้คืน
 
-account.backuperase.listheading = ข้อมูลสำรองที่ { $slot-1 } เก็บไว้
-
 account.backuperase.listleadmany = เลือก journal ด้านล่าง 1 รายการเพื่อลบเฉพาะสำเนาที่เข้ารหัสของ journal นั้น การลบชุดเดียวจะไม่กระทบข้อมูลสำรองชุดอื่น การสมัครสมาชิกข้อมูลสำรองที่เข้ารหัส หรือ journal บนอุปกรณ์ของคุณ
 
 account.backuperase.listleadone = การลบข้อมูลสำรองจะลบเฉพาะสำเนาที่เข้ารหัสนั้น โดยไม่ยกเลิกการสมัครสมาชิกข้อมูลสำรองที่เข้ารหัสหรือเปลี่ยนแปลง journal บนอุปกรณ์ของคุณ
@@ -190,11 +188,7 @@ account.backuperase.proofpasskeyonlyintro = ใช้พาสคีย์ที
 
 account.backuperase.rowdetailnostart = ไม่มีข้อมูลวันที่เริ่ม
 
-account.backuperase.rowdetailnostartseen = ไม่มีข้อมูลวันที่เริ่ม · พบล่าสุด { $lastSeen }
-
 account.backuperase.rowdetailstarted = เริ่มเมื่อ { $startedDate }
-
-account.backuperase.rowdetailstartedseen = เริ่มเมื่อ { $startedDate } · พบล่าสุด { $lastSeen }
 
 account.backuperase.rowerasearia = ลบข้อมูลสำรองที่เข้ารหัสของ journal { $instanceId }
 
@@ -223,8 +217,6 @@ account.backuperase.verifiedheading = ลบข้อมูลสำรองท
 account.backuperase.verifiedheadline = ลบข้อมูลสำรองที่เข้ารหัสของ journal { $instanceId } ออกจากพื้นที่จัดเก็บของ { $slot-1 } แล้ว
 
 account.backuperase.whathappensheading = จะเกิดอะไรขึ้นถ้าคุณดำเนินการต่อ
-
-account.billing.backyourprivatenetwork = กลับไปที่เครือข่ายส่วนตัวของคุณ
 
 account.billing.billing = การเรียกเก็บเงิน
 
@@ -256,17 +248,7 @@ account.billing.managebilling = จัดการการเรียกเก
 
 account.billing.managebillingtokeepit = { $slot-1 }จัดการการเรียกเก็บเงินเพื่อใช้บริการต่อ
 
-account.billing.nochargemade = ไม่มีการเรียกเก็บเงิน
-
-account.billing.nochargemadeyoucanturnon = ไม่มีการเรียกเก็บเงิน คุณเปิดข้อมูลสำรองที่เข้ารหัสได้ทุกเมื่อ
-
-account.billing.nochargemadeyoucanturnon2 = ไม่มีการเรียกเก็บเงิน คุณเปิดรีเลย์ได้ทุกเมื่อ การเชื่อมต่อกับ journal ผ่านเครือข่ายของคุณเองไม่มีค่าใช้จ่ายเสมอ
-
 account.billing.nopaidserviceisonyoursign = ไม่มีบริการแบบชำระเงินในข้อมูลการลงชื่อเข้าใช้ของคุณ จึงไม่มีบริการที่จะต่ออายุ ทุกบริการเป็นตัวเลือก และบริการแบบชำระเงินแต่ละบริการจะแสดงราคาก่อนที่คุณจ่าย
-
-account.billing.paymentreceiveditcantakemomentshow = ได้รับเงินแล้ว อาจใช้เวลาสักครู่ก่อนแสดงที่นี่
-
-account.billing.paymentreceiveditcantakemomentshow2 = ได้รับเงินแล้ว อาจใช้เวลาสักครู่ก่อนแสดงที่นี่ หาก journal ของคุณกำลังรอเปิด confidential processing ระบบจะเปิดให้เสร็จเอง
 
 account.billing.privatenetwork = เครือข่ายส่วนตัว
 
@@ -305,8 +287,6 @@ account.billing.youdontpayforanything = คุณไม่มีบริกา�
 account.billing.yourealreadycoveredfreeasscout = คุณมีสิทธิ์ใช้ฟรีในฐานะ scout อยู่แล้ว
 
 account.billing.yourprivatenetwork = เครือข่ายส่วนตัวของคุณ
-
-account.billing.yourprivatenetwork2 = เครือข่ายส่วนตัวของคุณ
 
 account.billing.yourservices = บริการของคุณ
 
@@ -401,8 +381,6 @@ account.deletion.downloadwhatsolpbcholds = ดาวน์โหลดข้อ�
 account.deletion.entercodewejustemailedyou = ป้อนรหัสที่เราเพิ่งส่งไปทางอีเมล
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = คุณมีเวลาเปลี่ยนใจ 72 ชั่วโมงนับจากที่ยืนยัน
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = หาก { $slot-1 } ดำเนินการสำรองข้อมูลที่เข้ารหัสให้คุณ การปิดจะลบสำเนาที่เข้ารหัสในพื้นที่จัดเก็บนั้นด้วย แทนที่จะเก็บไว้ 30 วันหลังการสมัครสมาชิกสิ้นสุด หากคุณย้ายไฟล์สื่อไปไว้ในสำเนานั้น นั่นคือสำเนาเดียวของไฟล์สื่อและจะหายไปถาวร ให้กู้คืนไปยังอุปกรณ์ของคุณก่อนยืนยัน
 
 account.deletion.ifyoudidntaskforthis = หากคุณไม่ได้ขอ คุณไม่ต้องทำอะไรกับอีเมลนี้
 
@@ -504,8 +482,6 @@ account.email.codeexpiresinminute = { $count ->
     *[other] รหัสจะหมดอายุใน { $count } นาที
 }
 
-account.email.enteremailaddressand6digitcode = ป้อนที่อยู่อีเมลและรหัส 6 หลักที่เราส่งให้
-
 account.email.entervalidemailaddress = ป้อนที่อยู่อีเมลที่ถูกต้อง
 
 account.email.thisemailisalreadyverifiedforyour = ยืนยันอีเมลนี้สำหรับข้อมูลการลงชื่อเข้าใช้ของคุณแล้ว
@@ -520,8 +496,6 @@ account.emails.email = อีเมล
 
 account.emails.emailaddresses = ที่อยู่อีเมล
 
-account.emails.enteritbelow.v2 =  ป้อนรหัสด้านล่าง
-
 account.emails.n6digitcode = รหัส 6 หลัก
 
 account.emails.primary = หลัก
@@ -533,8 +507,6 @@ account.emails.unverified = ยังไม่ยืนยัน
 account.emails.verified = ยืนยันแล้ว
 
 account.emails.verify = ยืนยัน
-
-account.emails.wesentacodeto = เราส่งรหัสไปที่
 
 account.emails.yoursignin = ข้อมูลการลงชื่อเข้าใช้ของคุณ
 
@@ -598,8 +570,6 @@ account.enable.restoreupdatelink = ดาวน์โหลด solstone รุ�
 
 account.enable.restoringtakestwothings = { $slot-1 } ไม่เก็บสำเนาคีย์กู้คืนของคุณ การกู้คืนต้องใช้ 2 อย่าง คือ คีย์กู้คืนและการลงชื่อเข้าใช้หน้าบริการ
 account.enable.scoutapprovalrequired = ต้องได้รับอนุมัติเป็น scout
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout คือโครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติเปิด confidential processing ฟรีจาก journal ได้ และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
 
 account.enable.seeyoursubscription = ดูการสมัครสมาชิกของคุณ
 
@@ -824,7 +794,6 @@ account.pay.enteranemailaddresslike = ป้อนที่อยู่อีเ
 account.pay.finishes = กลับไปที่ journal ของคุณ { $service } จะเปิดจนเสร็จเองที่นั่น โดยปกติใช้เวลาไม่เกิน 1 นาที
 account.pay.finishessolstoneme = กลับไปที่ journal ของคุณ solstone.me จะเปิดจนเสร็จเองที่นั่น อาจใช้เวลาประมาณ 5 นาที
 account.pay.ifyoustartedinabrowser = หากคุณเริ่มจากเบราว์เซอร์ ให้กลับไปที่แท็บนั้น
-account.pay.nochargemadeturnitonanytime = ไม่มีการเรียกเก็บเงิน คุณเปิดบริการนี้จาก journal ของคุณได้ทุกเมื่อ
 account.pay.nothingischargeduntil = จะไม่มีการเรียกเก็บเงินจนกว่าคุณจะชำระเงินในหน้าถัดไป ซึ่งดำเนินการโดย { $slot-1 }
 account.pay.paymentreceived = ได้รับเงินแล้ว
 account.pay.planmonth = { $price } ต่อเดือน
@@ -1026,8 +995,6 @@ account.portal.passkeyverification = การยืนยันพาสคี�
 account.portal.passkeyverification2 = การยืนยันพาสคีย์
 
 account.portal.passkeyverified = ยืนยันพาสคีย์แล้ว
-
-account.portal.passkeyverifiedcheckyouremailforacodetoo = ยืนยันพาสคีย์แล้ว ตรวจอีเมลเพื่อดูรหัสด้วย
 
 account.portal.pickupwhereyouleftoff = ดำเนินการต่อจากที่ค้างไว้:
 
@@ -1250,8 +1217,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = scout ที่�
 
 account.scout.free = ฟรี
 
-account.scout.keptfornothing = ไม่เก็บข้อมูลไว้
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }อนุมัติสิทธิ์ scout สำหรับข้อมูลการลงชื่อเข้าใช้นี้แล้ว
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = ไม่มีการเก็บเนื้อหา · ไม่มีคนตรวจทาน · ไม่มีการนำไปฝึกโมเดล
@@ -1291,8 +1256,6 @@ account.services.anaddressoninternetforyourjournal = ที่อยู่บน
 account.services.anaddressoninternetforyourjournal2 = ที่อยู่บนอินเทอร์เน็ตสำหรับ journal ของคุณ เพื่อให้เอเจนต์ที่คุณใช้อยู่เข้ามาอ่านได้ เช่น Claude, Codex, goose หรือเอเจนต์อื่นที่รองรับ Model Context Protocol คุณเปิดบริการ เชื่อมต่อเอเจนต์ และเลือกข้อมูลที่เอเจนต์เข้าถึงได้
 
 account.services.anencryptedcopyonlyyoucanread = สำเนาที่เข้ารหัสซึ่งคุณอ่านได้เพียงคนเดียว
-
-account.services.annualonlytaxincludedperjournalnot = รายปีเท่านั้น · รวมภาษีแล้ว · คิดต่อ journal ไม่ใช่ต่ออุปกรณ์
 
 account.services.asubscriptionisneeded = ต้องสมัครสมาชิก
 
@@ -1346,8 +1309,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = scout ท
 
 account.services.confidentialprocessingisavailabletoapprovedsco = scout ที่ได้รับอนุมัติใช้ confidential processing ได้ ข้อมูลการลงชื่อเข้าใช้นี้ยังไม่ได้รับอนุมัติ ไปที่
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = คุณใช้ confidential processing ได้ฟรีตราบใดที่เป็น scout ที่ได้รับอนุมัติ เปิดจาก journal ของคุณ
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = confidential processing นอกอุปกรณ์ของคุณบนฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับ
 
 account.services.confidentialprocessingsends = confidential processing ส่ง
@@ -1400,10 +1361,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = เก็บสำเ
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = เก็บสำเนาที่เข้ารหัสของ journal ไว้ในที่ปลอดภัย ข้อมูลจะเข้ารหัสบนอุปกรณ์ของคุณก่อนส่งออก คุณจึงอ่านได้เพียงคนเดียว
 
-account.services.keptfornothing = ไม่เก็บข้อมูลไว้
-
-account.services.keptfornothing2 = ไม่เก็บข้อมูลไว้
-
 account.services.modelissameeitherwayparakeettdt = journal ของคุณรันโมเดลรู้จำเสียงพูดแบบเปิดตัวเดียวกันบนอุปกรณ์ของคุณได้ journal ของคุณตรวจสอบบิลด์ที่เผยแพร่แล้วของบริการก่อนส่งเสียงของคุณ ไม่มีระดับพรีเมียมและไม่มีส่วนใดสงวนไว้เฉพาะบริการนี้
 
 account.services.modelsolpbcrunsitselfnothird = โมเดลที่ { $slot-1 } รันเอง ไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง
@@ -1414,8 +1371,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }ข
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }ข้อมูลการลงชื่อเข้าใช้นี้ใช้ confidential processing ไม่ได้
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }ข้อมูลสำรองที่เข้ารหัสของคุณเปิดอยู่
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }การชำระเงินของคุณเป็นปัจจุบัน
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }เครือข่ายส่วนตัวของคุณเปิดอยู่
@@ -1423,8 +1378,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }เครือข่�
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = โดยไม่ส่ง journal ซึ่งยังอยู่บนอุปกรณ์ที่รันอยู่ งานนี้รันบนฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับที่ { $slot-1 } ดำเนินการ ใช้โมเดลที่ { $slot-2 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = โดยไม่ส่ง journal ซึ่งยังอยู่บนอุปกรณ์ที่รันอยู่ งานนี้รันบนฮาร์ดแวร์ที่ประมวลผลแบบเป็นความลับที่ { $slot-1 } ดำเนินการ ใช้โมเดลที่ { $slot-2 } รันเอง และไม่มีผู้ให้บริการ AI บุคคลที่สามในเส้นทาง ไม่มีการเก็บเนื้อหา · ไม่มีคนตรวจทาน · ไม่มีการนำไปฝึกโมเดล
-
-account.services.noanalyticsandnotrackingsignin = ไม่มีการวิเคราะห์ข้อมูล (analytics) และไม่มีการติดตาม ลงชื่อเข้าใช้เพื่อจัดการสิ่งที่คุณเปิดไว้เท่านั้น solstone เองจะไม่ขอให้ลงชื่อเข้าใช้
 
 account.services.noanalyticsnobehavioralprofilingandno = ไม่มีการวิเคราะห์ข้อมูล (analytics) ไม่มีการสร้างโปรไฟล์พฤติกรรม และไม่มีบุคคลที่สามในเส้นทางนอกจากบริการพุชของโทรศัพท์คุณ และสำหรับ iphone มี { $slot-1 } ซึ่งเป็นเจ้าของเครือข่ายที่ตัวส่งต่อของเราทำงานอยู่ การแจ้งเตือนจะไม่ถูกใช้เพื่อติดตามคุณ
 
@@ -1512,8 +1465,6 @@ account.services.requestscoutaccess = ขอสิทธิ์เข้าใช
 
 account.services.requestscoutaccessforthissignin = ขอสิทธิ์ scout สำหรับข้อมูลการลงชื่อเข้าใช้นี้ scout ที่ได้รับอนุมัติเปิด confidential processing จาก journal ได้ และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
 
-account.services.requestscoutaccessforthissignin2 = ขอสิทธิ์ scout สำหรับข้อมูลการลงชื่อเข้าใช้นี้ scout ที่ได้รับอนุมัติใช้ confidential processing ได้ฟรี และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
-
 account.services.restore = กู้คืน
 
 account.services.restorefromencryptedbackup = กู้คืนจากข้อมูลสำรองที่เข้ารหัส
@@ -1526,8 +1477,6 @@ account.services.scoutaccessforthissigninhas = สิทธิ์ scout สำ�
 
 account.services.scoutistesterprogramapprovedscoutscan = scout คือโครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติเปิด confidential processing จาก journal ได้ และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
 
-account.services.scoutistesterprogramapprovedscoutsget = scout คือโครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติใช้ confidential processing ได้ฟรี และแชร์ความคิดเห็นเพื่อช่วยพัฒนา solstone
-
 account.services.scouts = scout
 
 account.services.services = บริการ
@@ -1537,8 +1486,6 @@ account.services.serviceturnsspeechtextinmemoryon = บริการถอด�
 account.services.sessionspasskeysandemailaddresses = เซสชัน พาสคีย์ และที่อยู่อีเมล
 
 account.services.setuppasskeyfornexttime = ตั้งค่าพาสคีย์สำหรับครั้งถัดไป
-
-account.services.signinenable = ลงชื่อเข้าใช้เพื่อเปิด
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } เก็บสำเนาที่เข้ารหัสของ journal ไว้ให้คุณ ข้อมูลจะเข้ารหัสบนอุปกรณ์ก่อนส่งออกมา คุณจึงอ่านได้เพียงคนเดียว
 
@@ -1561,8 +1508,6 @@ account.services.telluswhatyoureseeingor = บอกเราว่าคุณ�
 account.services.terms2 = ข้อกำหนด
 
 account.services.testerprogramapprovedscoutscanenableconfidential = โครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติเปิด confidential processing ได้
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = โครงการสำหรับผู้ทดสอบ scout ที่ได้รับอนุมัติใช้ confidential processing ได้ฟรี
 
 account.services.textandimagesthatgomodelfor = ข้อความและรูปภาพที่ส่งไปให้โมเดลประมวลผล เมื่อเปิดสวิตช์เสียง (ค่าเริ่มต้น) ระบบจะส่งไฟล์เสียงสำหรับถอดเสียงไปด้วย
 
@@ -1664,8 +1609,6 @@ account.services.yourlastpaymentdidntgothrough = การชำระเงิ�
 
 account.services.yourlastpaymentdidntgothrough2 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อแก้ไข
 
-account.services.yourlastpaymentdidntgothrough3 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อให้ข้อมูลสำรองที่เข้ารหัสทำงานต่อ สำเนาที่เข้ารหัสของคุณยังปลอดภัยระหว่างที่คุณแก้ไข
-
 account.services.yourlastpaymentdidntgothrough4 = การชำระเงินครั้งล่าสุดของคุณไม่สำเร็จ เปิดหน้าจัดการการเรียกเก็บเงินเพื่อให้ยังเชื่อมต่อกับเครือข่ายส่วนตัวขณะอยู่นอกบ้านได้ เครือข่ายของคุณเองยังใช้งานได้ฟรี
 
 account.services.yourlastpaymentneedsattention = ตรวจสอบการชำระเงินครั้งล่าสุด
@@ -1738,8 +1681,6 @@ account.signin.itexpires10minutesafterwesentit.v2 =  รหัสจะหม�
 
 account.signin.makeprimary = ตั้งเป็นอีเมลหลัก
 
-account.signin.noanalyticsandnotrackingthisis = ไม่มีการวิเคราะห์ข้อมูล (analytics) และไม่มีการติดตาม ที่นี่เป็นที่เดียวใน solstone ที่รู้ว่าเป็นคุณ และรู้หลังจากที่คุณลงชื่อเข้าใช้เท่านั้น
-
 account.signin.noemailaddressesforyoursignin = ไม่มีที่อยู่อีเมลในข้อมูลการลงชื่อเข้าใช้ของคุณ
 
 account.signin.notfound = ไม่พบ
@@ -1775,8 +1716,6 @@ account.signin.wecouldntverifythissignin = เรายืนยันการ�
 account.signin.youremailsecuritymayhavemodifiedlink = ระบบรักษาความปลอดภัยของอีเมลอาจเปลี่ยนลิงก์ที่คุณใช้มาที่นี่
 
 account.support.activerequests = คำขอที่ยังเปิดอยู่
-
-account.support.addreplyorattachscreenshotorlog = ตอบกลับหรือแนบภาพหน้าจอหรือบันทึกระบบ
 
 account.support.attachmentremovedaftertriage2 = ลบไฟล์แนบหลังตรวจสอบปัญหาเบื้องต้นแล้ว
 
@@ -1907,8 +1846,6 @@ account.support.thissolvedit = วิธีนี้แก้ปัญหาไ�
 account.support.thosefilesdonotmatchearlierbatch = ไฟล์เหล่านี้ไม่ตรงกับชุดก่อนหน้า ตรวจทานการแนบไฟล์ใหม่
 
 account.support.tryagain = ลองอีกครั้ง
-
-account.support.tryagainin2 = ลองอีกครั้งใน
 
 account.support.unknownsender = ไม่รู้จักผู้ส่ง
 
@@ -2261,8 +2198,6 @@ account.transparency.signintomanageyourservices = ลงชื่อเข้า
 
 account.transparency.singlecapacityslotwithnoaccountid = ช่องความจุ 1 ช่องที่ไม่มีรหัสบัญชี รหัสอินสแตนซ์ หรือป้ายชื่อ
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } ไม่รู้ว่าคุณเป็นใครเพราะคุณยังไม่ได้ลงชื่อเข้าใช้ หากยังไม่ลงชื่อเข้าใช้ ที่นี่จะไม่มีรายการของคุณ
-
 account.transparency.solstonemeaddressheldforeachjournal = ที่อยู่ { $slot-1 } ที่เก็บไว้สำหรับ journal แต่ละรายการ โดยนำสำเนา DNS สาธารณะออกหลังการลบ
 
 account.transparency.solstoneservices = บริการของ solstone
@@ -2331,8 +2266,6 @@ account.transparency.verified = ยืนยันแล้ว
 
 account.transparency.verifiedempty = ตรวจยืนยันแล้วว่าว่าง
 
-account.transparency.wedonthaveanythingaboutyou = เราไม่มีข้อมูลเกี่ยวกับคุณ
-
 account.transparency.whenyouaskedforservicestartright = เวลาที่คุณขอให้เริ่มบริการทันที
 
 account.transparency.whetheritendedthesubscriptionthedayitwasmade = การยกเลิกทำให้การสมัครสมาชิกสิ้นสุดในวันเดียวกับที่ขอหรือไม่
@@ -2386,7 +2319,6 @@ account.services.privatenetworkfreelead = เชื่อมต่อกับ j
 account.services.privatenetworkfreeturnonline = เปิดหรือปิดเครือข่ายส่วนตัวได้ในหน้าเครือข่ายของ journal ไม่ต้องลงชื่อเข้าใช้
 
 account.backuperase.finishcheckstatus = ยืนยันไม่ได้ว่าคำขอส่งผ่านหรือไม่ โหลดหน้านี้ใหม่หรือตรวจสอบหน้าข้อมูลสำรองที่เข้ารหัสก่อนลองอีกครั้ง
-account.billing.backtobilling = กลับไปที่การเรียกเก็บเงิน
 account.billing.month = เดือน
 account.billing.permonthshort = เดือน
 account.billing.peryearshort = ปี

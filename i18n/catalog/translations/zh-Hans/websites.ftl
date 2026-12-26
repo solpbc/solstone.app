@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = 麦克风和你的位置
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = 麦克风和你的位置，各自在你打开需要它的来源时；相机，用来扫描你的 journal 的配对码，或在你把它作为来源打开时；以及通知，在你第一次开始分享时。
 
-site.pageinstall.themicrophoneforaudioandscreensystem = 麦克风用于音频，{ $slot-1 }录屏 { $slot-2 } 系统录音{ $slot-3 } 用于你的屏幕和你的 mac 播放的声音。它还会请求查找本地网络上的设备，这样 { $slot-4 } 应用才能找到你的 journal。
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = 麦克风用于音频，{ $slot-1 }录屏与系统录音{ $slot-2 }用于你的屏幕和你的 mac 播放的声音。它还会请求查找本地网络上的设备，这样 { $slot-3 } 应用才能找到你的 journal。
 
 site.pageinstall.thentypemcpinclaudecodechoose = 然后在 { $slot-2 } 里输入 { $slot-1 }，选择 { $slot-3 }journal{ $slot-4 }，并进行身份验证。
 

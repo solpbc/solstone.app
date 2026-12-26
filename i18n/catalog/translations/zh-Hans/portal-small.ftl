@@ -138,8 +138,6 @@ account.backuperase.legacynokeybody = 那份备份还不能用恢复密钥删除
 
 account.backuperase.legacynokeysummary = 为什么这里不显示恢复密钥这一项
 
-account.backuperase.listheading = { $slot-1 } 保存的备份
-
 account.backuperase.listleadmany = 在下面选择一个 journal，只删除它的加密副本。删除一份备份不会影响你的其他备份、任何加密备份订阅，以及你设备上的 journal。
 
 account.backuperase.listleadone = 删除一份备份只会移除这一份加密副本，不会取消任何加密备份订阅，也不会影响设备上的 journal。
@@ -190,11 +188,7 @@ account.backuperase.proofpasskeyonlyintro = 使用在备份开始（{ $startedTi
 
 account.backuperase.rowdetailnostart = 没有存档的开始日期
 
-account.backuperase.rowdetailnostartseen = 没有存档的开始日期 · 上次出现 { $lastSeen }
-
 account.backuperase.rowdetailstarted = 开始于 { $startedDate }
-
-account.backuperase.rowdetailstartedseen = 开始于 { $startedDate } · 上次出现 { $lastSeen }
 
 account.backuperase.rowerasearia = 删除 journal { $instanceId } 的加密备份
 
@@ -223,8 +217,6 @@ account.backuperase.verifiedheading = 加密备份已删除
 account.backuperase.verifiedheadline = journal { $instanceId } 的加密备份已从 { $slot-1 } 的存储中删除
 
 account.backuperase.whathappensheading = 如果继续，会发生什么
-
-account.billing.backyourprivatenetwork = 返回你的专用网络
 
 account.billing.billing = 账单
 
@@ -256,17 +248,7 @@ account.billing.managebilling = 管理账单
 
 account.billing.managebillingtokeepit = { $slot-1 }管理账单可继续使用服务。
 
-account.billing.nochargemade = 未产生费用。
-
-account.billing.nochargemadeyoucanturnon = 未产生费用。你可以随时打开加密备份。
-
-account.billing.nochargemadeyoucanturnon2 = 未产生费用。你可以随时打开中继。在自己的网络上连接你的 journal 始终免费。
-
 account.billing.nopaidserviceisonyoursign = 你的这项登录下没有付费服务，因此不会续订任何服务。各项服务均为可选，付费服务都会在付款前显示价格。
-
-account.billing.paymentreceiveditcantakemomentshow = 已收到付款。它可能要过一会儿才会显示在这里。
-
-account.billing.paymentreceiveditcantakemomentshow2 = 已收到付款，可能要等一会儿才会在这里显示。如果你的 journal 正在等待打开 confidential processing，journal 会自行完成这一步。
 
 account.billing.privatenetwork = 专用网络
 
@@ -305,8 +287,6 @@ account.billing.youdontpayforanything = 你没有任何付费项
 account.billing.yourealreadycoveredfreeasscout = 你已可通过 scout 免费使用。
 
 account.billing.yourprivatenetwork = 你的专用网络
-
-account.billing.yourprivatenetwork2 = 你的专用网络
 
 account.billing.yourservices = 你的服务
 
@@ -401,8 +381,6 @@ account.deletion.downloadwhatsolpbcholds = 下载 { $slot-1 } 保存的内容
 account.deletion.entercodewejustemailedyou = 输入我们刚刚发给你的验证码。
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = 从你确认的那一刻起，你有 72 小时可以改变主意。
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = 如果 { $slot-1 } 运营你的加密备份，关闭时还会删除其存储中的加密副本，不再按订阅通常结束时的做法保留 30 天。如果你把媒体移出本机并存入这份备份，备份就是这些媒体的唯一副本。副本将永久消失，因此在确认前把这些媒体恢复到你的设备上。
 
 account.deletion.ifyoudidntaskforthis = 如果你没有发起此请求，可以忽略这封电子邮件。
 
@@ -504,8 +482,6 @@ account.email.codeexpiresinminute = { $count ->
     *[other] 验证码将在 { $count } 分钟后过期
 }
 
-account.email.enteremailaddressand6digitcode = 输入电子邮件地址，以及我们发给你的 6 位验证码。
-
 account.email.entervalidemailaddress = 输入一个有效的电子邮件地址。
 
 account.email.thisemailisalreadyverifiedforyour = 你的这项登录已验证过此电子邮件地址。
@@ -520,8 +496,6 @@ account.emails.email = 电子邮件
 
 account.emails.emailaddresses = 电子邮件地址
 
-account.emails.enteritbelow.v2 = 。在下方输入。
-
 account.emails.n6digitcode = 6 位验证码
 
 account.emails.primary = 主要
@@ -533,8 +507,6 @@ account.emails.unverified = 未验证
 account.emails.verified = 已验证
 
 account.emails.verify = 验证
-
-account.emails.wesentacodeto = 我们已把验证码发到
 
 account.emails.yoursignin = 你的这项登录
 
@@ -598,8 +570,6 @@ account.enable.restoreupdatelink = 获取最新的 solstone
 
 account.enable.restoringtakestwothings = { $slot-1 } 不保存你的恢复密钥副本。恢复需要两样东西：你的恢复密钥，以及服务门户登录。
 account.enable.scoutapprovalrequired = 需要通过 scout 审核
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout 是测试计划。获准的 scout 可以从 journal 启用无偿的 confidential processing，并分享有助于塑造 solstone 的反馈。
 
 account.enable.seeyoursubscription = 查看你的订阅
 
@@ -824,7 +794,6 @@ account.pay.enteranemailaddresslike = 输入电子邮件地址，例如 you@exam
 account.pay.finishes = 返回你的 journal。{ $service } 会在那里自行完成打开，通常在一分钟内。
 account.pay.finishessolstoneme = 返回你的 journal。solstone.me 会在那里自行完成打开。这可能需要 5 分钟左右。
 account.pay.ifyoustartedinabrowser = 如果你是从浏览器开始的，返回那个标签页。
-account.pay.nochargemadeturnitonanytime = 未产生费用。你可以随时从 journal 里打开它。
 account.pay.nothingischargeduntil = 在你到下一页付款前，不会产生任何费用（下一页由 { $slot-1 } 运营）。
 account.pay.paymentreceived = 已收到付款
 account.pay.planmonth = 每月 { $price }
@@ -1026,8 +995,6 @@ account.portal.passkeyverification = 通行密钥验证
 account.portal.passkeyverification2 = 通行密钥验证
 
 account.portal.passkeyverified = 通行密钥已验证
-
-account.portal.passkeyverifiedcheckyouremailforacodetoo = 通行密钥已验证。也去电子邮件里查看验证码。
 
 account.portal.pickupwhereyouleftoff = 要从你停下的地方继续：
 
@@ -1250,8 +1217,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = confidential proc
 
 account.scout.free = 免费
 
-account.scout.keptfornothing = 不保留任何内容
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }这项登录的 scout 使用权限已获准
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = 不保留内容 · 没有人审阅 · 不用于训练
@@ -1291,8 +1256,6 @@ account.services.anaddressoninternetforyourjournal = 你的 journal 在互联网
 account.services.anaddressoninternetforyourjournal2 = 你的 journal 在互联网上的一个地址，让你已经在用的智能体可以从中读取：Claude、Codex、goose，或其他任何使用 Model Context Protocol 的东西。你打开它，连接一个智能体，并选择那个智能体能看到什么。
 
 account.services.anencryptedcopyonlyyoucanread = 一份只有你能读的加密副本。
-
-account.services.annualonlytaxincludedperjournalnot = 仅按年 · 含税 · 按 journal，而非按设备
 
 account.services.asubscriptionisneeded = 需要订阅
 
@@ -1346,8 +1309,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = confident
 
 account.services.confidentialprocessingisavailabletoapprovedsco = confidential processing 向获准的 scout 提供。这项登录目前没有获准。访问
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = 在你是获准的 scout 期间，confidential processing 无偿提供。从你的 journal 打开它。
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = confidential processing，在设备之外的机密硬件上。
 
 account.services.confidentialprocessingsends = confidential processing 会发送
@@ -1400,10 +1361,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = 把你的 journal 的
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = 把你的 journal 的一份加密副本留在安全的地方：在离开之前就在你的设备上加密，所以只有你能读它。
 
-account.services.keptfornothing = 不保留任何内容
-
-account.services.keptfornothing2 = 不保留任何内容
-
 account.services.modelissameeitherwayparakeettdt = 你的 journal 可以在你的设备上运行同一个开放的语音识别模型。你的 journal 会在发送你的音频前验证该服务已发布的构建版本。没有更高级的版本，也没有任何功能留给这项服务独享。
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } 自行运行的模型，全程不经过第三方 AI 提供商。
@@ -1414,8 +1371,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }con
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }confidential processing 不可用于这项登录
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }你的加密备份已开启
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }付款状态正常
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }你的专用网络已开启
@@ -1423,8 +1378,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }你的专用网络已�
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = ，发送的内容不包括你的 journal。journal 始终留在运行它的设备上。处理使用 { $slot-1 } 运营的机密硬件和 { $slot-2 } 自行运行的模型，全程不经过第三方 AI 提供商。
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = ，发送的内容不包括你的 journal。journal 始终留在运行它的设备上。处理使用 { $slot-1 } 运营的机密硬件和 { $slot-2 } 自行运行的模型，全程不经过第三方 AI 提供商。不保留内容 · 没有人工审阅 · 不用于训练。
-
-account.services.noanalyticsandnotrackingsignin = 不做数据统计分析（analytics），也不追踪。登录只为管理你已经打开的内容。solstone 本身从不会要求你登录。
 
 account.services.noanalyticsnobehavioralprofilingandno = 不做数据统计分析（analytics），不做行为画像。通知传送过程中，第三方只有你手机的推送服务，以及 iphone 上 { $slot-1 } 的网络，我们的中转环节运行在这个网络上。通知绝不会被用于监视你。
 
@@ -1512,8 +1465,6 @@ account.services.requestscoutaccess = 申请 scout 使用权限
 
 account.services.requestscoutaccessforthissignin = 为这项登录申请 scout 使用权限。获准的 scout 可以从 journal 启用 confidential processing，并分享有助于塑造 solstone 的反馈。
 
-account.services.requestscoutaccessforthissignin2 = 为这项登录申请 scout 使用权限。获准的 scout 无偿获得 confidential processing，并分享有助于塑造 solstone 的反馈。
-
 account.services.restore = 恢复
 
 account.services.restorefromencryptedbackup = 从加密备份恢复
@@ -1526,8 +1477,6 @@ account.services.scoutaccessforthissigninhas = 这项登录的 scout 使用权�
 
 account.services.scoutistesterprogramapprovedscoutscan = scout 是测试计划。获准的 scout 可以从 journal 启用 confidential processing，并分享有助于塑造 solstone 的反馈。
 
-account.services.scoutistesterprogramapprovedscoutsget = scout 是测试计划。获准的 scout 无偿获得 confidential processing，并分享有助于塑造 solstone 的反馈。
-
 account.services.scouts = scout
 
 account.services.services = 服务
@@ -1537,8 +1486,6 @@ account.services.serviceturnsspeechtextinmemoryon = 这项服务使用 { $slot-1
 account.services.sessionspasskeysandemailaddresses = 会话、通行密钥和电子邮件地址。
 
 account.services.setuppasskeyfornexttime = 设置通行密钥供下次使用
-
-account.services.signinenable = 登录以启用
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } 为你保留一份你的 journal 的加密副本。它在离开你的设备之前就在设备上加密，所以只有你能读它。
 
@@ -1561,8 +1508,6 @@ account.services.telluswhatyoureseeingor = 告诉我们你看到了什么，或�
 account.services.terms2 = 条款
 
 account.services.testerprogramapprovedscoutscanenableconfidential = 测试计划。获准的 scout 可以启用 confidential processing。
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = 测试计划。获准的 scout 可无偿获得 confidential processing。
 
 account.services.textandimagesthatgomodelfor = 送到模型进行处理的文字和图像。当音频开关已开启时（这是默认状态），你用于转写的录音也会送去。
 
@@ -1664,8 +1609,6 @@ account.services.yourlastpaymentdidntgothrough = 你的上一笔付款未能完�
 
 account.services.yourlastpaymentdidntgothrough2 = 你的上一笔付款未能完成。管理账单即可修复。
 
-account.services.yourlastpaymentdidntgothrough3 = 你的上一笔付款未能完成。管理账单，让加密备份继续运行。在你处理此事期间，你的加密副本是安全的。
-
 account.services.yourlastpaymentdidntgothrough4 = 你的上一笔付款未能完成。管理账单，让你的专用网络在你离开时仍可连接。无论哪种情况，你自己的网络都保持免费。
 
 account.services.yourlastpaymentneedsattention = 你的上一笔付款需要处理
@@ -1738,8 +1681,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = 。它在我们发送之后 
 
 account.signin.makeprimary = 设为主要地址
 
-account.signin.noanalyticsandnotrackingthisis = 不做数据统计分析（analytics），也不追踪。solstone 只有在这个页面上才会知道你是谁，而且只有在你登录后才会知道。
-
 account.signin.noemailaddressesforyoursignin = 你的这项登录没有电子邮件地址。
 
 account.signin.notfound = 未找到
@@ -1775,8 +1716,6 @@ account.signin.wecouldntverifythissignin = 我们未能验证这项登录
 account.signin.youremailsecuritymayhavemodifiedlink = 你的电子邮件安全功能可能改动了带你到这里的链接。
 
 account.support.activerequests = 进行中的请求
-
-account.support.addreplyorattachscreenshotorlog = 添加一条回复，或附上截图或日志。
 
 account.support.attachmentremovedaftertriage2 = 初步评估后已移除附件
 
@@ -1907,8 +1846,6 @@ account.support.thissolvedit = 问题已解决
 account.support.thosefilesdonotmatchearlierbatch = 这些文件与先前的一批不符。查看一个新的附件操作。
 
 account.support.tryagain = 重试
-
-account.support.tryagainin2 = 重试前需等待：
 
 account.support.unknownsender = 未知发件人
 
@@ -2261,8 +2198,6 @@ account.transparency.signintomanageyourservices = 登录以管理你的服务
 
 account.transparency.singlecapacityslotwithnoaccountid = 单个容量槽，没有账户 id、实例 id 或标签
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } 不知道你是谁，因为你还没有登录。没有登录，这里就没有属于你的一行。
-
 account.transparency.solstonemeaddressheldforeachjournal = 为各个 journal 保存的 { $slot-1 } 地址，删除后会移除其公开 DNS 副本
 
 account.transparency.solstoneservices = solstone 服务
@@ -2331,8 +2266,6 @@ account.transparency.verified = 已验证
 
 account.transparency.verifiedempty = 已验证为空
 
-account.transparency.wedonthaveanythingaboutyou = 我们没有任何关于你的记录
-
 account.transparency.whenyouaskedforservicestartright = 你要求一项服务马上开始的时候
 
 account.transparency.whetheritendedthesubscriptionthedayitwasmade = 它是否在办理当天结束了订阅
@@ -2386,7 +2319,6 @@ account.services.privatenetworkfreelead = 从手机或笔记本电脑随时随�
 account.services.privatenetworkfreeturnonline = 在你 journal 的网络视图中打开或关闭专用网络。无需登录。
 
 account.backuperase.finishcheckstatus = 无法确认请求是否已送达。重试前重新加载此页面，或检查你的加密备份页。
-account.billing.backtobilling = 返回账单
 account.billing.month = 月
 account.billing.permonthshort = 月
 account.billing.peryearshort = 年

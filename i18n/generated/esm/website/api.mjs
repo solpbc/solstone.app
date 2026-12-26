@@ -13047,8 +13047,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.pageinstall.themicrophoneforaudioandscreensystem": {
-    resourceKey: "m736974652e70616765696e7374616c6c2e7468656d6963726f70686f6e65666f72617564696f616e6473637265656e73797374656d",
+  "site.pageinstall.themicrophoneforaudioandscreensystem.v2": {
+    resourceKey: "m736974652e70616765696e7374616c6c2e7468656d6963726f70686f6e65666f72617564696f616e6473637265656e73797374656d2e7632",
     formatIntent: "text",
     arguments: [
     ],

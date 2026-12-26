@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = మైక్రోఫో
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = మైక్రోఫోన్ మరియు మీ లొకేషన్, వాటి అవసరం ఉన్న మూలాన్ని మీరు ఆన్ చేసినప్పుడు ఒక్కొక్కటి; కెమెరా, మీ జర్నల్ పెయిరింగ్ కోడ్‌ను స్కాన్ చేయడానికి లేదా దాన్ని మూలంగా ఆన్ చేసినప్పుడు; మరియు మీరు పంచుకోవడం మొదలుపెట్టిన మొదటిసారి నోటిఫికేషన్‌లు.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = ఆడియో కోసం మైక్రోఫోన్, మరియు మీ స్క్రీన్‌కు మరియు మీ mac ప్లే చేసే ధ్వనికి { $slot-1 }స్క్రీన్ { $slot-2 } సిస్టమ్ ఆడియో రికార్డింగ్{ $slot-3 }. { $slot-4 } యాప్ మీ జర్నల్‌ను కనుగొనడానికి మీ లోకల్ నెట్‌వర్క్‌లోని పరికరాలను గుర్తించే అనుమతి కూడా అడుగుతుంది.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ఆడియో కోసం మైక్రోఫోన్, మరియు మీ స్క్రీన్‌కు మరియు మీ mac ప్లే చేసే ధ్వనికి { $slot-1 }Screen & System Audio Recording{ $slot-2 }. { $slot-3 } యాప్ మీ జర్నల్‌ను కనుగొనడానికి మీ లోకల్ నెట్‌వర్క్‌లోని పరికరాలను గుర్తించే అనుమతి కూడా అడుగుతుంది.
 
 site.pageinstall.thentypemcpinclaudecodechoose = తర్వాత { $slot-2 } లో { $slot-1 } టైప్ చేసి, { $slot-3 }journal{ $slot-4 } ఎంచుకుని, ఆథెంటికేట్ చేయండి.
 

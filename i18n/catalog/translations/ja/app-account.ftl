@@ -140,8 +140,6 @@ account.backuperase.legacynokeybody = そのバックアップでは、復旧キ
 
 account.backuperase.legacynokeysummary = 復旧キーのオプションがここに表示されない理由
 
-account.backuperase.listheading = { $slot-1 }が保管しているバックアップ
-
 account.backuperase.listleadmany = 下からジャーナルを1個選んで、その暗号化されたコピーだけを削除します。1個のバックアップを削除しても、ほかのバックアップ、暗号化バックアップのサブスクリプション、デバイス上のジャーナルはそのまま残ります。
 
 account.backuperase.listleadone = バックアップを削除すると、その暗号化されたコピーだけが削除されます。暗号化バックアップのサブスクリプションは解約されず、デバイス上のジャーナルにも影響しません。
@@ -192,11 +190,7 @@ account.backuperase.proofpasskeyonlyintro = 選択したバックアップをす
 
 account.backuperase.rowdetailnostart = 開始日の情報なし
 
-account.backuperase.rowdetailnostartseen = 開始日の情報なし · 最後に確認: { $lastSeen }
-
 account.backuperase.rowdetailstarted = 開始: { $startedDate }
-
-account.backuperase.rowdetailstartedseen = 開始: { $startedDate } · 最後に確認: { $lastSeen }
 
 account.backuperase.rowerasearia = ジャーナル{ $instanceId }の暗号化バックアップを削除
 
@@ -225,10 +219,6 @@ account.backuperase.verifiedheading = 暗号化バックアップを削除しま
 account.backuperase.verifiedheadline = ジャーナル{ $instanceId }の暗号化バックアップは、{ $slot-1 }のストレージから削除されました
 
 account.backuperase.whathappensheading = 続けるとどうなるか
-
-account.billing.backtobilling = 請求と支払いに戻る
-
-account.billing.backyourprivatenetwork = プライベートネットワークに戻る
 
 account.billing.billing = 請求と支払い
 
@@ -264,17 +254,7 @@ account.billing.managebillingtokeepit = 継続するには、請求と支払い�
 
 account.billing.month = 月
 
-account.billing.nochargemade = 請求は発生していません。
-
-account.billing.nochargemadeyoucanturnon = 請求は発生していません。暗号化バックアップはいつでもオンにできます。
-
-account.billing.nochargemadeyoucanturnon2 = 請求は発生していません。リレーはいつでもオンにできます。自分のネットワークでは、ジャーナルへの接続はいつも無料です。
-
 account.billing.nopaidserviceisonyoursign = サインイン登録に有料サービスはないため、更新されるサブスクリプションはありません。どのサービスも任意で、有料サービスは支払いの前にそれぞれの料金を表示します。
-
-account.billing.paymentreceiveditcantakemomentshow = 支払いを受け取りました。ここに表示されるまで少し時間がかかることがあります。
-
-account.billing.paymentreceiveditcantakemomentshow2 = 支払いを受け取りました。ここに表示されるまで少し時間がかかることがあります。ジャーナルがコンフィデンシャル処理をオンにするのを待っている場合は、自動で完了します。
 
 account.billing.permonthshort = 月
 
@@ -321,8 +301,6 @@ account.billing.youdontpayforanything = 支払っているサービスはあり�
 account.billing.yourealreadycoveredfreeasscout = scoutとして、すでに無料で利用できます。
 
 account.billing.yourprivatenetwork = プライベートネットワーク
-
-account.billing.yourprivatenetwork2 = プライベートネットワーク
 
 account.billing.yourservices = 利用中のサービス
 
@@ -417,8 +395,6 @@ account.deletion.downloadwhatsolpbcholds = { $slot-1 }が保持しているも�
 account.deletion.entercodewejustemailedyou = 先ほどメールで送信したコードを入力してください。
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = 確認した時点から72時間は、取りやめられます。
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = { $slot-1 }が暗号化バックアップを運営している場合、サインイン登録を解除すると、そのストレージにある暗号化されたコピーも削除されます。サブスクリプションの終了後のように30日間保存されることはありません。メディアをそのコピーへ移動している場合、そのメディアのコピーはそれしかなく、削除されるとこの先戻ることはありません。確認する前に、デバイスに復元してください。
 
 account.deletion.ifyoudidntaskforthis = 依頼した覚えがない場合は、このメールを無視して構いません。
 
@@ -522,8 +498,6 @@ account.email.codeexpiresinminute = { $count ->
    *[other] コードの有効期限まであと{ $count }分
 }
 
-account.email.enteremailaddressand6digitcode = メールアドレスと、送信した6桁のコードを入力してください。
-
 account.email.entervalidemailaddress = 有効なメールアドレスを入力してください。
 
 account.email.thisemailisalreadyverifiedforyour = このメールアドレスは、サインイン登録ですでに確認済みです。
@@ -538,8 +512,6 @@ account.emails.email = メールアドレス
 
 account.emails.emailaddresses = メールアドレス
 
-account.emails.enteritbelow.v2 = 。コードを下に入力してください。
-
 account.emails.n6digitcode = 6桁のコード
 
 account.emails.primary = メイン
@@ -551,8 +523,6 @@ account.emails.unverified = 未確認
 account.emails.verified = 確認済み
 
 account.emails.verify = 確認
-
-account.emails.wesentacodeto = コードの送信先:
 
 account.emails.yoursignin = サインイン登録
 
@@ -627,8 +597,6 @@ account.enable.restoreupdatelink = 最新のsolstoneを入手
 account.enable.restoringtakestwothings = { $slot-1 }は復旧キーのコピーを一切保管していません。復元には、復旧キーと、サービスポータルのサインイン登録の2つが必要です。
 
 account.enable.scoutapprovalrequired = scoutの承認が必要です
-
-account.enable.scoutistesterprogramapprovedscoutscan = scoutは、solstoneを試すテスターのプログラムです。承認済みのscoutは、無料で提供されるコンフィデンシャル処理をジャーナルからオンにでき、solstoneをよりよくするためのフィードバックを送れます。
 
 account.enable.seeyoursubscription = サブスクリプションを見る
 
@@ -936,8 +904,6 @@ account.pay.ifyoustartedinabrowser = ブラウザで始めた場合は、その�
 
 account.pay.isstilloff = { $service }はまだオフです
 
-account.pay.nochargemadeturnitonanytime = 請求は発生していません。ジャーナルから、いつでもオンにできます。
-
 account.pay.nothingischargeduntil = 次のページで支払うまで、請求は発生しません。そのページは{ $slot-1 }が運営しています。
 
 account.pay.paymentreceived = 支払いを受け取りました
@@ -1184,8 +1150,6 @@ account.portal.passkeyverification2 = パスキーの確認
 
 account.portal.passkeyverified = パスキーを確認しました
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = パスキーを確認しました。メールで届くコードも確認してください。
-
 account.portal.pickupwhereyouleftoff = 中断したところから続けるには:
 
 account.portal.privacy = プライバシー
@@ -1420,8 +1384,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = コンフィデ�
 
 account.scout.free = 無料
 
-account.scout.keptfornothing = 保存されるものはありません
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }このサインイン登録では、scoutとしてのアクセスが承認されています
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = 内容は保持されません · 人が確認することはありません · 学習には使われません
@@ -1461,8 +1423,6 @@ account.services.anaddressoninternetforyourjournal = インターネット上の
 account.services.anaddressoninternetforyourjournal2 = インターネット上のジャーナルのアドレスです。Claude、Codex、goose、そのほかModel Context Protocolに対応するものなど、すでに使っているエージェントが、ジャーナルを読めるようになります。オンにして、エージェントを接続し、そのエージェントに何を見せるかを選びます。
 
 account.services.anencryptedcopyonlyyoucanread = 自分だけが読める、暗号化されたコピーです。
-
-account.services.annualonlytaxincludedperjournalnot = 年額のみ · 税込 · デバイスごとではなく、ジャーナルごと
 
 account.services.asubscriptionisneeded = サブスクリプションが必要です
 
@@ -1516,8 +1476,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = コンフ
 
 account.services.confidentialprocessingisavailabletoapprovedsco = コンフィデンシャル処理は、承認済みのscoutが利用できます。このサインイン登録は、現在承認されていません。アクセスをリクエストするには、
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = コンフィデンシャル処理は、承認済みのscoutである間は、無料で提供されます。ジャーナルからオンにしてください。
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = コンフィデンシャル処理は、デバイスの外の、コンフィデンシャルハードウェアで行われます。
 
 account.services.confidentialprocessingsends = コンフィデンシャル処理は、
@@ -1570,10 +1528,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = ジャーナルの暗
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = ジャーナルの暗号化されたコピーを、安全な場所に残します。デバイスの外に出る前にデバイス上で暗号化されるため、読めるのは自分だけです。
 
-account.services.keptfornothing = 保存されるものはありません
-
-account.services.keptfornothing2 = 保存されるものはありません
-
 account.services.modelissameeitherwayparakeettdt = ジャーナルは、同じオープンな音声認識モデルをデバイス上で動かせます。ジャーナルは、音声を送信する前に、サービスの公開済みのビルドを検証します。上位プランはありません。サービスのために出し惜しみしているものは何もありません。
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 }が自ら運営するモデルです。第三者のAIプロバイダーは経路に入りません。
@@ -1584,8 +1538,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }こ
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }このサインイン登録では、コンフィデンシャル処理は利用できません
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }暗号化バックアップはオンです
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }未払いはありません
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }プライベートネットワークはオンです
@@ -1593,8 +1545,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }プライベートネ�
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 送りますが、ジャーナルを送ることは決してありません。ジャーナルは、動いているデバイスにとどまります。処理は、{ $slot-1 }が運営するコンフィデンシャルハードウェアで、{ $slot-2 }が自ら運営するモデルを使って行われ、第三者のAIプロバイダーは経路に入りません。
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 送りますが、ジャーナルを送ることは決してありません。ジャーナルは、動いているデバイスにとどまります。処理は、{ $slot-1 }が運営するコンフィデンシャルハードウェアで、{ $slot-2 }が自ら運営するモデルを使って行われ、第三者のAIプロバイダーは経路に入りません。内容は保持されません · 人が確認することはありません · 学習には使われません。
-
-account.services.noanalyticsandnotrackingsignin = アナリティクスもトラッキングもありません。サインインするのは、オンにしたものを管理するときだけです。solstone自体がサインインを求めることは決してありません。
 
 account.services.noanalyticsnobehavioralprofilingandno = アナリティクスも行動プロファイリングもありません。経路に入る第三者は、スマートフォンのプッシュ通知サービスと、iphoneの場合は、sol pbcの中継点が動くネットワークを提供する{ $slot-1 }だけです。通知が行動を見張る手段になることは決してありません。
 
@@ -1696,8 +1646,6 @@ account.services.requestscoutaccess = scoutとしてのアクセスをリクエ�
 
 account.services.requestscoutaccessforthissignin = このサインイン登録で、scoutとしてのアクセスをリクエストできます。承認済みのscoutは、ジャーナルからコンフィデンシャル処理をオンにでき、solstoneをよりよくするためのフィードバックを送れます。
 
-account.services.requestscoutaccessforthissignin2 = このサインイン登録で、scoutとしてのアクセスをリクエストできます。承認済みのscoutには、コンフィデンシャル処理が無料で提供され、solstoneをよりよくするためのフィードバックを送れます。
-
 account.services.restore = 復元
 
 account.services.restorefromencryptedbackup = 暗号化バックアップから復元
@@ -1710,8 +1658,6 @@ account.services.scoutaccessforthissigninhas = このサインイン登録では
 
 account.services.scoutistesterprogramapprovedscoutscan = scoutは、solstoneを試すテスターのプログラムです。承認済みのscoutは、ジャーナルからコンフィデンシャル処理をオンにでき、solstoneをよりよくするためのフィードバックを送れます。
 
-account.services.scoutistesterprogramapprovedscoutsget = scoutは、solstoneを試すテスターのプログラムです。承認済みのscoutには、コンフィデンシャル処理が無料で提供され、solstoneをよりよくするためのフィードバックを送れます。
-
 account.services.scouts = scout
 
 account.services.services = サービス
@@ -1721,8 +1667,6 @@ account.services.serviceturnsspeechtextinmemoryon = サービスは、{ $slot-1 
 account.services.sessionspasskeysandemailaddresses = セッション、パスキー、メールアドレスです。
 
 account.services.setuppasskeyfornexttime = 次回のためにパスキーをセットアップ
-
-account.services.signinenable = サインインしてオンにする
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 }が、ジャーナルの暗号化されたコピーを代わりに残します。デバイスの外に出る前にデバイス上で暗号化されるため、読めるのは自分だけです。
 
@@ -1747,8 +1691,6 @@ account.services.telluswhatyoureseeingor = 気づいたことを知らせるか�
 account.services.terms2 = 利用規約
 
 account.services.testerprogramapprovedscoutscanenableconfidential = テスターのプログラムです。承認済みのscoutは、コンフィデンシャル処理をオンにできます。
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = テスターのプログラムです。承認済みのscoutには、コンフィデンシャル処理が無料で提供されます。
 
 account.services.textandimagesthatgomodelfor = 処理のためにモデルに送られるテキストと画像です。音声のスイッチがオンのとき（デフォルトでオン）は、文字起こし用の録音も送られます。
 
@@ -1852,8 +1794,6 @@ account.services.yourlastpaymentdidntgothrough = 最後の支払いが完了し�
 
 account.services.yourlastpaymentdidntgothrough2 = 最後の支払いが完了しませんでした。解決するには、請求と支払いを管理してください。
 
-account.services.yourlastpaymentdidntgothrough3 = 最後の支払いが完了しませんでした。暗号化バックアップを動かし続けるには、請求と支払いを管理してください。解決するまでの間も、暗号化されたコピーは安全です。
-
 account.services.yourlastpaymentdidntgothrough4 = 最後の支払いが完了しませんでした。外出中もプライベートネットワークに接続できるようにしておくには、請求と支払いを管理してください。どちらの場合も、自分のネットワークは無料のままです。
 
 account.services.yourlastpaymentneedsattention = 最後の支払いの確認が必要です
@@ -1930,8 +1870,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = 。送信から10分で有�
 
 account.signin.makeprimary = メインにする
 
-account.signin.noanalyticsandnotrackingthisis = アナリティクスもトラッキングもありません。solstoneの中で誰なのかがわかるのはここだけで、それもサインインしたあとだけです。
-
 account.signin.nocodeaddress = メールアドレスとして完全ではないようなので、コードをメールで送信していません。アドレスを確認して、もう一度お試しください。
 
 account.signin.nocodeaddresslimit = 過去1日間にこのアドレスへのリクエストが多すぎたため、コードをメールで送信していません。24時間後にもう一度試すか、support@solstone.appにメールを送ってください。sol pbcがお手伝いします。
@@ -1979,8 +1917,6 @@ account.signin.wecouldntverifythissignin = このサインインを確認でき�
 account.signin.youremailsecuritymayhavemodifiedlink = ここに来るために使ったリンクは、メールのセキュリティ機能によって変更された可能性があります。
 
 account.support.activerequests = 対応中の依頼
-
-account.support.addreplyorattachscreenshotorlog = 返信を追加するか、スクリーンショットやログを添付してください。
 
 account.support.attachmentremovedaftertriage2 = 添付ファイルは振り分けのあとに削除されました
 
@@ -2123,8 +2059,6 @@ account.support.thissolvedit = これで解決
 account.support.thosefilesdonotmatchearlierbatch = そのファイルは、前回のファイルの組み合わせと一致しません。新しい添付の操作を確認してください。
 
 account.support.tryagain = 再試行
-
-account.support.tryagainin2 = 次の再試行まで:
 
 account.support.unknownsender = 不明な送信者
 
@@ -2552,8 +2486,6 @@ account.transparency.singlecapacityslotwithnoaccountid = アカウントID、イ
 
 account.transparency.skeleton = 正規化したハンドル
 
-account.transparency.solpbcdoesntknowwhoyou = まだサインインしていないため、{ $slot-1 }には誰なのかがわかりません。サインイン登録がなければ、ここに表示される行はありません。
-
 account.transparency.solstonemeaddressheldforeachjournal = ジャーナルごとに確保されている{ $slot-1 }のアドレス。公開DNSのコピーは、削除のあとに取り除かれます
 
 account.transparency.solstoneservices = solstoneのサービス
@@ -2635,8 +2567,6 @@ account.transparency.updated = 最終更新日
 account.transparency.verified = 確認済み
 
 account.transparency.verifiedempty = 空であることを確認
-
-account.transparency.wedonthaveanythingaboutyou = sol pbcが保持している情報は何もありません
 
 account.transparency.whenyouaskedforservicestartright = サービスをすぐに開始するよう依頼した日時
 

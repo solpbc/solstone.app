@@ -140,8 +140,6 @@ account.backuperase.legacynokeybody = penghapusan dengan kunci pemulihan belum d
 
 account.backuperase.legacynokeysummary = mengapa opsi kunci pemulihan tidak ditampilkan di sini
 
-account.backuperase.listheading = cadangan yang disimpan { $slot-1 }
-
 account.backuperase.listleadmany = pilih satu jurnal di bawah untuk menghapus hanya salinan terenkripsinya. menghapus satu cadangan membiarkan cadangan lainnya, langganan cadangan terenkripsi apa pun, dan jurnal di perangkat Anda tetap tidak tersentuh.
 
 account.backuperase.listleadone = menghapus cadangan hanya menghapus salinan terenkripsi tersebut. tindakan ini tidak membatalkan langganan cadangan terenkripsi apa pun atau menyentuh jurnal di perangkat Anda.
@@ -192,11 +190,7 @@ account.backuperase.proofpasskeyonlyintro = gunakan kunci sandi yang terdaftar s
 
 account.backuperase.rowdetailnostart = tanggal mulai tidak tercatat
 
-account.backuperase.rowdetailnostartseen = tanggal mulai tidak tercatat · terakhir terlihat { $lastSeen }
-
 account.backuperase.rowdetailstarted = dimulai { $startedDate }
-
-account.backuperase.rowdetailstartedseen = dimulai { $startedDate } · terakhir terlihat { $lastSeen }
 
 account.backuperase.rowerasearia = hapus cadangan terenkripsi untuk jurnal { $instanceId }
 
@@ -225,10 +219,6 @@ account.backuperase.verifiedheading = cadangan terenkripsi dihapus
 account.backuperase.verifiedheadline = cadangan terenkripsi untuk jurnal { $instanceId } telah dihapus dari penyimpanan { $slot-1 }
 
 account.backuperase.whathappensheading = apa yang terjadi jika Anda melanjutkan
-
-account.billing.backtobilling = kembali ke penagihan
-
-account.billing.backyourprivatenetwork = kembali ke jaringan pribadi Anda
 
 account.billing.billing = penagihan
 
@@ -264,17 +254,7 @@ account.billing.managebillingtokeepit = { $slot-1 }kelola penagihan untuk memper
 
 account.billing.month = bulan
 
-account.billing.nochargemade = tidak ada tagihan.
-
-account.billing.nochargemadeyoucanturnon = tidak ada tagihan. Anda dapat mengaktifkan cadangan terenkripsi kapan saja.
-
-account.billing.nochargemadeyoucanturnon2 = tidak ada tagihan. Anda dapat mengaktifkan relai kapan saja. di jaringan Anda sendiri, terhubung ke jurnal Anda selalu gratis.
-
 account.billing.nopaidserviceisonyoursign = tidak ada layanan berbayar di akses masuk Anda, jadi tidak ada yang diperpanjang. setiap layanan bersifat opsional, dan setiap layanan berbayar menampilkan harganya sebelum Anda membayar.
-
-account.billing.paymentreceiveditcantakemomentshow = pembayaran diterima. mungkin perlu beberapa saat untuk muncul di sini.
-
-account.billing.paymentreceiveditcantakemomentshow2 = pembayaran diterima. mungkin perlu beberapa saat untuk muncul di sini. jika jurnal Anda menunggu untuk mengaktifkan pemrosesan rahasia, prosesnya akan selesai sendiri.
 
 account.billing.permonthshort = bln
 
@@ -321,8 +301,6 @@ account.billing.youdontpayforanything = Anda tidak membayar apa pun
 account.billing.yourealreadycoveredfreeasscout = Anda sudah mendapatkan layanan aktif gratis sebagai scout.
 
 account.billing.yourprivatenetwork = jaringan pribadi Anda
-
-account.billing.yourprivatenetwork2 = jaringan pribadi Anda
 
 account.billing.yourservices = layanan Anda
 
@@ -419,8 +397,6 @@ account.deletion.downloadwhatsolpbcholds = unduh apa yang disimpan { $slot-1 }
 account.deletion.entercodewejustemailedyou = masukkan kode yang baru saja kami kirim melalui email kepada Anda.
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = sejak saat Anda mengonfirmasi, Anda memiliki 72 jam untuk berubah pikiran.
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = jika { $slot-1 } menjalankan cadangan terenkripsi Anda, penutupan juga menghapus salinan terenkripsi di penyimpanannya, bukan menyimpannya selama 30 hari setelah langganan berakhir. jika Anda telah memindahkan media ke salinan tersebut, itu satu-satunya salinan media tersebut, dan akan hilang untuk selamanya, jadi pulihkan media itu ke perangkat Anda sebelum Anda mengonfirmasi.
 
 account.deletion.ifyoudidntaskforthis = jika Anda tidak meminta ini, Anda dapat mengabaikan email ini.
 
@@ -524,8 +500,6 @@ account.email.codeexpiresinminute = { $count ->
     *[other] kode kedaluwarsa dalam { $count } menit
 }
 
-account.email.enteremailaddressand6digitcode = masukkan alamat email dan kode 6 digit yang kami kirimkan kepada Anda.
-
 account.email.entervalidemailaddress = masukkan alamat email yang valid.
 
 account.email.thisemailisalreadyverifiedforyour = email ini sudah diverifikasi untuk akses masuk Anda.
@@ -540,8 +514,6 @@ account.emails.email = email
 
 account.emails.emailaddresses = alamat email
 
-account.emails.enteritbelow.v2 = . masukkan kode tersebut di bawah.
-
 account.emails.n6digitcode = kode 6 digit
 
 account.emails.primary = utama
@@ -553,8 +525,6 @@ account.emails.unverified = belum diverifikasi
 account.emails.verified = terverifikasi
 
 account.emails.verify = verifikasi
-
-account.emails.wesentacodeto = kami mengirim kode ke
 
 account.emails.yoursignin = akses masuk Anda
 
@@ -629,8 +599,6 @@ account.enable.restoreupdatelink = dapatkan solstone terbaru
 account.enable.restoringtakestwothings = { $slot-1 } tidak menyimpan salinan kunci pemulihan Anda. pemulihan memerlukan dua hal: kunci pemulihan Anda dan akses masuk ke portal layanan.
 
 account.enable.scoutapprovalrequired = persetujuan scout diperlukan
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout adalah program penguji. scout yang disetujui dapat mengaktifkan pemrosesan rahasia gratis dari jurnal dan berbagi masukan yang membantu membentuk solstone.
 
 account.enable.seeyoursubscription = lihat langganan Anda
 
@@ -938,8 +906,6 @@ account.pay.ifyoustartedinabrowser = jika Anda memulai di browser, kembali ke ta
 
 account.pay.isstilloff = { $service } masih nonaktif
 
-account.pay.nochargemadeturnitonanytime = tidak ada tagihan. Anda dapat mengaktifkannya dari jurnal Anda kapan saja.
-
 account.pay.nothingischargeduntil = tidak ada biaya yang ditagih sampai Anda membayar di halaman berikutnya, yang dijalankan oleh { $slot-1 }.
 
 account.pay.paymentreceived = pembayaran diterima
@@ -1186,8 +1152,6 @@ account.portal.passkeyverification2 = verifikasi kunci sandi
 
 account.portal.passkeyverified = kunci sandi terverifikasi
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = kunci sandi terverifikasi. periksa email Anda untuk mendapatkan kode juga.
-
 account.portal.pickupwhereyouleftoff = untuk melanjutkan dari tempat Anda berhenti:
 
 account.portal.privacy = privasi
@@ -1422,8 +1386,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = pemrosesan rahasi
 
 account.scout.free = gratis
 
-account.scout.keptfornothing = tidak ada yang disimpan
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }akses scout disetujui untuk akses masuk ini
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan
@@ -1463,8 +1425,6 @@ account.services.anaddressoninternetforyourjournal = alamat di internet untuk ju
 account.services.anaddressoninternetforyourjournal2 = alamat di internet untuk jurnal Anda, agar agen yang sudah Anda gunakan dapat membacanya: Claude, Codex, goose, atau apa pun yang menggunakan Model Context Protocol. Anda mengaktifkannya, Anda menghubungkan agen, dan Anda memilih apa yang boleh dilihat agen itu.
 
 account.services.anencryptedcopyonlyyoucanread = salinan terenkripsi yang hanya dapat Anda baca.
-
-account.services.annualonlytaxincludedperjournalnot = hanya tahunan · sudah termasuk pajak · per jurnal, bukan per perangkat
 
 account.services.asubscriptionisneeded = langganan diperlukan
 
@@ -1518,8 +1478,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = pemrosesa
 
 account.services.confidentialprocessingisavailabletoapprovedsco = pemrosesan rahasia tersedia bagi scout yang disetujui. akses masuk ini saat ini belum disetujui. kunjungi
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = pemrosesan rahasia gratis selama Anda menjadi scout yang disetujui. aktifkan dari jurnal Anda.
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = pemrosesan rahasia, di luar perangkat Anda pada perangkat keras untuk komputasi rahasia.
 
 account.services.confidentialprocessingsends = pemrosesan rahasia mengirim
@@ -1572,10 +1530,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = simpan salinan terenk
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = simpan salinan terenkripsi jurnal Anda di tempat yang aman: dienkripsi di perangkat Anda sebelum keluar, sehingga hanya Anda yang dapat membacanya.
 
-account.services.keptfornothing = tidak ada yang disimpan
-
-account.services.keptfornothing2 = tidak ada yang disimpan
-
 account.services.modelissameeitherwayparakeettdt = jurnal Anda dapat menjalankan model ucapan terbuka yang sama di perangkat Anda. jurnal Anda memverifikasi build layanan yang dipublikasikan sebelum mengirim audio Anda. tidak ada tingkatan premium: tidak ada yang ditahan untuk layanan ini.
 
 account.services.modelsolpbcrunsitselfnothird = model yang dijalankan sendiri oleh { $slot-1 }. tidak ada penyedia AI pihak ketiga dalam alur ini.
@@ -1586,8 +1540,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }pem
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }pemrosesan rahasia tidak tersedia bagi akses masuk ini
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }cadangan terenkripsi Anda aktif
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }pembayaran Anda lancar
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }jaringan pribadi Anda aktif
@@ -1595,8 +1547,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }jaringan pribadi Anda a
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini.
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , tetapi tidak pernah mengirim jurnal Anda, yang tetap berada di perangkat tempat jurnal berjalan. prosesnya berjalan pada perangkat keras untuk komputasi rahasia yang dioperasikan { $slot-1 }, menggunakan model yang dijalankan sendiri oleh { $slot-2 } tanpa penyedia AI pihak ketiga dalam alur ini. tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan.
-
-account.services.noanalyticsandnotrackingsignin = tanpa analitik dan tanpa pelacakan. masuk hanya untuk mengelola layanan yang Anda aktifkan. solstone sendiri tidak pernah meminta Anda masuk.
 
 account.services.noanalyticsnobehavioralprofilingandno = tanpa analitik, tanpa pemrofilan perilaku, dan tidak ada pihak ketiga dalam alur ini selain layanan notifikasi push ponsel Anda dan, untuk iphone, { $slot-1 }, yang jaringannya dipakai hop kami. notifikasi tidak akan pernah menjadi cara untuk mengawasi Anda.
 
@@ -1698,8 +1648,6 @@ account.services.requestscoutaccess = minta akses scout
 
 account.services.requestscoutaccessforthissignin = minta akses scout untuk akses masuk ini. scout yang disetujui dapat mengaktifkan pemrosesan rahasia dari jurnal dan berbagi masukan yang membantu membentuk solstone.
 
-account.services.requestscoutaccessforthissignin2 = minta akses scout untuk akses masuk ini. scout yang disetujui mendapatkan pemrosesan rahasia gratis, dan berbagi masukan yang membantu membentuk solstone.
-
 account.services.restore = pulihkan
 
 account.services.restorefromencryptedbackup = pulihkan dari cadangan terenkripsi
@@ -1712,8 +1660,6 @@ account.services.scoutaccessforthissigninhas = akses scout untuk akses masuk ini
 
 account.services.scoutistesterprogramapprovedscoutscan = scout adalah program penguji. scout yang disetujui dapat mengaktifkan pemrosesan rahasia dari jurnal dan berbagi masukan yang membantu membentuk solstone.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout adalah program penguji. scout yang disetujui mendapatkan pemrosesan rahasia gratis, dan berbagi masukan yang membantu membentuk solstone.
-
 account.services.scouts = scout
 
 account.services.services = layanan
@@ -1723,8 +1669,6 @@ account.services.serviceturnsspeechtextinmemoryon = layanan mengubah ucapan menj
 account.services.sessionspasskeysandemailaddresses = sesi, kunci sandi, dan alamat email.
 
 account.services.setuppasskeyfornexttime = siapkan kunci sandi untuk lain kali
-
-account.services.signinenable = masuk untuk mengaktifkan
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } menyimpan salinan terenkripsi jurnal Anda untuk Anda. salinan dienkripsi di perangkat Anda sebelum keluar, sehingga hanya Anda yang dapat membacanya.
 
@@ -1749,8 +1693,6 @@ account.services.telluswhatyoureseeingor = beri tahu kami apa yang Anda lihat, a
 account.services.terms2 = ketentuan
 
 account.services.testerprogramapprovedscoutscanenableconfidential = program penguji. scout yang disetujui dapat mengaktifkan pemrosesan rahasia.
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = program penguji. pemrosesan rahasia gratis bagi scout yang disetujui.
 
 account.services.textandimagesthatgomodelfor = teks dan gambar yang dikirim ke model untuk diproses. saat sakelar audio aktif (default-nya), rekaman audio Anda untuk transkripsi juga ikut dikirim.
 
@@ -1854,8 +1796,6 @@ account.services.yourlastpaymentdidntgothrough = pembayaran terakhir Anda tidak 
 
 account.services.yourlastpaymentdidntgothrough2 = pembayaran terakhir Anda tidak berhasil. kelola penagihan untuk memperbaikinya.
 
-account.services.yourlastpaymentdidntgothrough3 = pembayaran terakhir Anda tidak berhasil. kelola penagihan agar cadangan terenkripsi tetap berjalan. salinan terenkripsi Anda aman selama Anda menyelesaikan ini.
-
 account.services.yourlastpaymentdidntgothrough4 = pembayaran terakhir Anda tidak berhasil. kelola penagihan agar jaringan pribadi Anda tetap dapat dijangkau saat Anda bepergian. jaringan Anda sendiri tetap gratis.
 
 account.services.yourlastpaymentneedsattention = pembayaran terakhir Anda perlu perhatian
@@ -1932,8 +1872,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = . kode ini kedaluwarsa 10 me
 
 account.signin.makeprimary = jadikan utama
 
-account.signin.noanalyticsandnotrackingthisis = tanpa analitik dan tanpa pelacakan. ini adalah satu-satunya bagian solstone yang mengetahui bahwa itu Anda, dan hanya setelah Anda masuk.
-
 account.signin.nocodeaddress = kami tidak mengirim kode ke email Anda karena alamat itu tidak tampak seperti alamat email lengkap. periksa lalu coba lagi.
 
 account.signin.nocodeaddresslimit = kami tidak mengirim kode ke email Anda karena terlalu banyak permintaan kode untuk alamat ini dalam satu hari terakhir. coba lagi setelah 24 jam, atau kirim email ke support@solstone.app dan kami akan membantu.
@@ -1981,8 +1919,6 @@ account.signin.wecouldntverifythissignin = kami tidak dapat memverifikasi proses
 account.signin.youremailsecuritymayhavemodifiedlink = keamanan email Anda mungkin telah mengubah tautan yang Anda gunakan untuk sampai ke sini.
 
 account.support.activerequests = permintaan aktif
-
-account.support.addreplyorattachscreenshotorlog = tambahkan balasan, atau lampirkan tangkapan layar atau log.
 
 account.support.attachmentremovedaftertriage2 = lampiran dihapus setelah triase
 
@@ -2125,8 +2061,6 @@ account.support.thissolvedit = ini sudah mengatasinya
 account.support.thosefilesdonotmatchearlierbatch = file tersebut tidak cocok dengan batch sebelumnya. tinjau tindakan lampiran baru.
 
 account.support.tryagain = coba lagi
-
-account.support.tryagainin2 = coba lagi dalam
 
 account.support.unknownsender = pengirim tidak dikenal
 
@@ -2554,8 +2488,6 @@ account.transparency.singlecapacityslotwithnoaccountid = satu slot kapasitas tan
 
 account.transparency.skeleton = nama pengguna ternormalisasi
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } tidak mengetahui siapa Anda karena Anda belum masuk. tanpa akses masuk, tidak ada baris di sini untuk Anda.
-
 account.transparency.solstonemeaddressheldforeachjournal = alamat { $slot-1 } yang disimpan untuk setiap jurnal, dengan salinan DNS publiknya dihapus setelah penghapusan
 
 account.transparency.solstoneservices = layanan solstone
@@ -2584,7 +2516,7 @@ account.transparency.submitted = dikirimkan
 
 account.transparency.subscriptionref = referensi langganan
 
-account.transparency.subscriptionsyouwithdrewfromwithin14days = langganan yang pembeliannya Anda batalkan dalam 14 hari
+account.transparency.subscriptionsyouwithdrewfromwithin14days = langganan yang Anda akhiri dengan menarik diri dari kontrak dalam 14 hari
 
 account.transparency.supportrequests = permintaan dukungan
 
@@ -2637,8 +2569,6 @@ account.transparency.updated = diperbarui
 account.transparency.verified = terverifikasi
 
 account.transparency.verifiedempty = terverifikasi kosong
-
-account.transparency.wedonthaveanythingaboutyou = kami tidak menyimpan apa pun tentang Anda
 
 account.transparency.whenyouaskedforservicestartright = kapan Anda meminta layanan segera dimulai
 

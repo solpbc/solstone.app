@@ -3515,7 +3515,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein St
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen oder wenn du sie als Quelle einschaltest; und Benachrichtigungen beim ersten Mal, wenn du zu teilen anfängst.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = das Mikrofon für Audio, und { $slot-1 }Bildschirm- { $slot-2 } Systemaudioaufnahme{ $slot-3 } für deinen Bildschirm und den Ton, den dein Mac abspielt. außerdem fragt sie danach, Geräte in deinem lokalen Netzwerk zu finden, damit die { $slot-4 }-App dein Journal finden kann.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = das Mikrofon für Audio und { $slot-1 }Aufnahme von Bildschirm & Systemaudio{ $slot-2 } für deinen Bildschirm und den Ton, den dein Mac abspielt. außerdem fragt sie danach, Geräte in deinem lokalen Netzwerk zu finden, damit die { $slot-3 }-App dein Journal finden kann.
 
 site.pageinstall.thentypemcpinclaudecodechoose = tippe dann { $slot-1 } in { $slot-2 }, wähle { $slot-3 }journal{ $slot-4 } und authentifiziere dich.
 

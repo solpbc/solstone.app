@@ -1944,7 +1944,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = mikrofon dan lokasi Anda
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = mikrofon dan lokasi Anda, masing-masing saat Anda mengaktifkan sumber yang membutuhkannya; kamera, untuk memindai kode pemasangan jurnal Anda atau saat Anda mengaktifkannya sebagai sumber; dan notifikasi saat pertama kali Anda mulai berbagi.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = mikrofon untuk audio, dan { $slot-1 }Rekaman Layar { $slot-2 } Audio Sistem{ $slot-3 } untuk layar dan suara yang diputar mac Anda. aplikasi juga meminta izin untuk mencari perangkat di jaringan lokal Anda, sehingga aplikasi { $slot-4 } dapat menemukan jurnal Anda.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = mikrofon untuk audio, dan { $slot-1 }Rekaman Layar & Audio Sistem{ $slot-2 } untuk layar dan suara yang diputar mac Anda. aplikasi juga meminta izin untuk mencari perangkat di jaringan lokal Anda, sehingga aplikasi { $slot-3 } dapat menemukan jurnal Anda.
 
 site.pageinstall.thentypemcpinclaudecodechoose = lalu ketik { $slot-1 } di { $slot-2 }, pilih { $slot-3 }journal{ $slot-4 }, dan lakukan autentikasi.
 

@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua po
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di abbinamento del tuo diario o quando la attivi come fonte; e le notifiche la prima volta che inizi a condividere.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = il microfono per l'audio, e { $slot-1 }registrazione schermo { $slot-2 } audio di sistema{ $slot-3 } per il tuo schermo e il suono che il tuo mac riproduce. chiede anche di trovare i dispositivi sulla tua rete locale, così l'app di { $slot-4 } può trovare il tuo diario.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = il microfono per l'audio, e { $slot-1 }Registrazione schermo e audio di sistema{ $slot-2 } per il tuo schermo e il suono che il tuo mac riproduce. chiede anche di trovare i dispositivi sulla tua rete locale, così l'app di { $slot-3 } può trovare il tuo diario.
 
 site.pageinstall.thentypemcpinclaudecodechoose = poi digita { $slot-1 } in { $slot-2 }, scegli { $slot-3 }journal{ $slot-4 } e autenticati.
 

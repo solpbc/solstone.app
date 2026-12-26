@@ -3515,7 +3515,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = ขอไมโครโ
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = ขอไมโครโฟนและตำแหน่งเมื่อเปิดแหล่งข้อมูลที่ต้องใช้ ขอใช้กล้องเมื่อสแกนรหัสจับคู่จาก journal หรือเมื่อเปิดเป็นแหล่งข้อมูล และขอการแจ้งเตือนเมื่อเริ่มแชร์ครั้งแรก
 
-site.pageinstall.themicrophoneforaudioandscreensystem = ขอไมโครโฟนสำหรับเสียง และขอ{ $slot-1 }การบันทึกหน้าจอ { $slot-2 } เสียงระบบ{ $slot-3 } สำหรับหน้าจอและเสียงจาก mac นอกจากนี้ยังขอค้นหาอุปกรณ์ในเครือข่ายภายในเพื่อให้แอป { $slot-4 } หา journal ของคุณได้
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ขอไมโครโฟนสำหรับเสียง และขอ{ $slot-1 }การบันทึกหน้าจอและเสียงระบบ{ $slot-2 } สำหรับหน้าจอและเสียงจาก mac นอกจากนี้ยังขอค้นหาอุปกรณ์ในเครือข่ายภายในเพื่อให้แอป { $slot-3 } หา journal ของคุณได้
 
 site.pageinstall.thentypemcpinclaudecodechoose = จากนั้นพิมพ์ { $slot-1 } ใน { $slot-2 } เลือก { $slot-3 }journal{ $slot-4 } แล้วยืนยันตัวตน
 

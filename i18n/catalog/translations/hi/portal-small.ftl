@@ -138,8 +138,6 @@ account.backuperase.legacynokeybody = उस बैकअप के लिए �
 
 account.backuperase.legacynokeysummary = रिकवरी कुंजी का विकल्प यहाँ क्यों नहीं दिखता
 
-account.backuperase.listheading = { $slot-1 } के पास रखे बैकअप
-
 account.backuperase.listleadmany = सिर्फ़ उसकी एन्क्रिप्टेड कॉपी मिटाने के लिए नीचे एक जर्नल चुनें। एक बैकअप मिटाने से आपके दूसरे बैकअप, आपकी एन्क्रिप्टेड बैकअप सदस्यता और आपके डिवाइस पर मौजूद जर्नल पर कोई असर नहीं होगा।
 
 account.backuperase.listleadone = बैकअप मिटाने से सिर्फ़ वही एन्क्रिप्टेड कॉपी मिटती है। इससे एन्क्रिप्टेड बैकअप सदस्यता रद्द नहीं होती और आपके डिवाइस पर मौजूद जर्नल वैसे ही रहते हैं।
@@ -190,11 +188,7 @@ account.backuperase.proofpasskeyonlyintro = चुना हुआ बैकअ�
 
 account.backuperase.rowdetailnostart = शुरू होने की तारीख दर्ज नहीं है
 
-account.backuperase.rowdetailnostartseen = शुरू होने की तारीख दर्ज नहीं है · आखिरी बार { $lastSeen } को दिखा
-
 account.backuperase.rowdetailstarted = { $startedDate } को शुरू हुआ
-
-account.backuperase.rowdetailstartedseen = { $startedDate } को शुरू हुआ · आखिरी बार { $lastSeen } को दिखा
 
 account.backuperase.rowerasearia = जर्नल { $instanceId } का एन्क्रिप्टेड बैकअप मिटाएँ
 
@@ -223,8 +217,6 @@ account.backuperase.verifiedheading = एन्क्रिप्टेड ब�
 account.backuperase.verifiedheadline = जर्नल { $instanceId } का एन्क्रिप्टेड बैकअप { $slot-1 } के स्टोरेज से मिटा दिया गया है
 
 account.backuperase.whathappensheading = जारी रखने पर क्या होगा
-
-account.billing.backyourprivatenetwork = अपने निजी नेटवर्क पर वापस जाएँ
 
 account.billing.billing = बिलिंग
 
@@ -256,17 +248,7 @@ account.billing.managebilling = बिलिंग प्रबंधित क�
 
 account.billing.managebillingtokeepit = { $slot-1 }इसे जारी रखने के लिए बिलिंग प्रबंधित करें।
 
-account.billing.nochargemade = कोई शुल्क नहीं लगा।
-
-account.billing.nochargemadeyoucanturnon = कोई शुल्क नहीं लगा। एन्क्रिप्टेड बैकअप कभी भी चालू करने का विकल्प है।
-
-account.billing.nochargemadeyoucanturnon2 = कोई शुल्क नहीं लगा। रिले कभी भी चालू करने का विकल्प है। अपने नेटवर्क पर अपने जर्नल तक पहुँचना हमेशा मुफ़्त है।
-
 account.billing.nopaidserviceisonyoursign = आपके साइन-इन रिकॉर्ड पर कोई भुगतान वाली सेवा नहीं है, इसलिए किसी सेवा का नवीनीकरण नहीं होगा। हर सेवा वैकल्पिक है। भुगतान वाली हर सेवा की कीमत भुगतान से पहले दिखती है।
-
-account.billing.paymentreceiveditcantakemomentshow = भुगतान मिल गया। उसे यहाँ दिखने में थोड़ा समय लग सकता है।
-
-account.billing.paymentreceiveditcantakemomentshow2 = भुगतान मिल गया। उसे यहाँ दिखने में थोड़ा समय लग सकता है। अगर आपका जर्नल गोपनीय प्रोसेसिंग चालू होने का इंतज़ार कर रहा है, तो वह प्रक्रिया अपने आप पूरी हो जाएगी।
 
 account.billing.privatenetwork = निजी नेटवर्क
 
@@ -305,8 +287,6 @@ account.billing.youdontpayforanything = आप कोई भुगतान न�
 account.billing.yourealreadycoveredfreeasscout = scout के तौर पर यह सेवा आपके लिए पहले से मुफ़्त है।
 
 account.billing.yourprivatenetwork = आपका निजी नेटवर्क
-
-account.billing.yourprivatenetwork2 = आपका निजी नेटवर्क
 
 account.billing.yourservices = आपकी सेवाएँ
 
@@ -401,8 +381,6 @@ account.deletion.downloadwhatsolpbcholds = { $slot-1 } के पास जो �
 account.deletion.entercodewejustemailedyou = हमने अभी जो कोड ईमेल किया है, उसे डालें।
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = पुष्टि करने के बाद फ़ैसला बदलने के लिए आपके पास 72 घंटे हैं।
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = अगर आपका एन्क्रिप्टेड बैकअप { $slot-1 } चलाता है, तो साइन-इन रिकॉर्ड बंद करने से उसके स्टोरेज में मौजूद एन्क्रिप्टेड कॉपी भी मिट जाती है। सदस्यता खत्म होने के बाद उसे 30 दिन तक नहीं रखा जाता। अगर आपने मीडिया उस बैकअप में भेजकर अपने डिवाइस से हटा दिया है, तो उसकी इकलौती कॉपी वहीं है और वह हमेशा के लिए मिट जाएगी। पुष्टि करने से पहले उसे अपने डिवाइस पर रीस्टोर करें।
 
 account.deletion.ifyoudidntaskforthis = अगर आपने यह अनुरोध नहीं किया था, तो इस ईमेल को अनदेखा करें।
 
@@ -506,8 +484,6 @@ account.email.codeexpiresinminute = { $count ->
    *[other] कोड की अवधि: { $count } मिनट
 }
 
-account.email.enteremailaddressand6digitcode = ईमेल पता और हमने जो 6 अंकों का कोड भेजा है, वह डालें।
-
 account.email.entervalidemailaddress = सही ईमेल पता डालें।
 
 account.email.thisemailisalreadyverifiedforyour = यह ईमेल पता आपके साइन-इन रिकॉर्ड के लिए पहले से सत्यापित है।
@@ -522,8 +498,6 @@ account.emails.email = ईमेल पता
 
 account.emails.emailaddresses = ईमेल पते
 
-account.emails.enteritbelow.v2 = । इसे नीचे डालें।
-
 account.emails.n6digitcode = 6 अंकों का कोड
 
 account.emails.primary = मुख्य
@@ -535,8 +509,6 @@ account.emails.unverified = असत्यापित
 account.emails.verified = सत्यापित
 
 account.emails.verify = सत्यापित करें
-
-account.emails.wesentacodeto = हमने यहाँ कोड भेजा:
 
 account.emails.yoursignin = आपका साइन-इन रिकॉर्ड
 
@@ -600,8 +572,6 @@ account.enable.restoreupdatelink = solstone का नया वर्शन प
 
 account.enable.restoringtakestwothings = { $slot-1 } के पास आपकी रिकवरी कुंजी की कोई कॉपी नहीं होती। रीस्टोर करने के लिए 2 चीज़ें चाहिए: आपकी रिकवरी कुंजी और सेवा पोर्टल में साइन इन करना।
 account.enable.scoutapprovalrequired = scout की मंज़ूरी चाहिए
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout टेस्ट करने वालों का कार्यक्रम है। जिन्हें scout की मंज़ूरी मिली है, वे जर्नल से मुफ़्त गोपनीय प्रोसेसिंग चालू कर सकते हैं और solstone को बेहतर बनाने वाली प्रतिक्रिया साझा कर सकते हैं।
 
 account.enable.seeyoursubscription = अपनी सदस्यता देखें
 
@@ -826,7 +796,6 @@ account.pay.enteranemailaddresslike = you@example.com जैसा कोई ई
 account.pay.finishes = अपने जर्नल पर वापस जाएँ। वहाँ { $service } के चालू होने की प्रक्रिया अपने आप पूरी हो जाती है, आम तौर पर एक मिनट के भीतर।
 account.pay.finishessolstoneme = अपने जर्नल पर वापस जाएँ। वहाँ solstone.me के चालू होने की प्रक्रिया अपने आप पूरी हो जाती है। इसमें लगभग 5 मिनट लग सकते हैं।
 account.pay.ifyoustartedinabrowser = अगर आपने ब्राउज़र में शुरू किया था, तो उसी टैब पर वापस जाएँ।
-account.pay.nochargemadeturnitonanytime = कोई शुल्क नहीं लगा। इसे अपने जर्नल से कभी भी चालू करने का विकल्प है।
 account.pay.nothingischargeduntil = अगले पेज पर आपके भुगतान करने तक कोई शुल्क नहीं लगता। वह पेज { $slot-1 } चलाता है।
 account.pay.paymentreceived = भुगतान मिल गया
 account.pay.planmonth = { $price } प्रति माह
@@ -1031,8 +1000,6 @@ account.portal.passkeyverification = पासकी का सत्याप�
 account.portal.passkeyverification2 = पासकी का सत्यापन
 
 account.portal.passkeyverified = पासकी सत्यापित हुई
-
-account.portal.passkeyverifiedcheckyouremailforacodetoo = पासकी सत्यापित हुई। कोड के लिए अपना ईमेल भी देखें।
 
 account.portal.pickupwhereyouleftoff = जहाँ रुके थे, वहाँ से आगे बढ़ने के लिए:
 
@@ -1255,8 +1222,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = गोपनी�
 
 account.scout.free = मुफ़्त
 
-account.scout.keptfornothing = कुछ भी रखा नहीं जाता
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }इस साइन-इन रिकॉर्ड के लिए scout पहुँच मंज़ूर है
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता
@@ -1296,8 +1261,6 @@ account.services.anaddressoninternetforyourjournal = आपके जर्न�
 account.services.anaddressoninternetforyourjournal2 = आपके जर्नल के लिए इंटरनेट पर एक पता, ताकि पहले से इस्तेमाल किया जाने वाला एजेंट उसे पढ़ सके: Claude, Codex, goose या Model Context Protocol इस्तेमाल करने वाला कोई और एजेंट। इसे चालू करें, अपना एजेंट जोड़ें और चुनें कि वह क्या देख सकता है।
 
 account.services.anencryptedcopyonlyyoucanread = एक एन्क्रिप्टेड कॉपी जिसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
-
-account.services.annualonlytaxincludedperjournalnot = सिर्फ़ सालाना · टैक्स शामिल · हर जर्नल के लिए, हर डिवाइस के लिए नहीं
 
 account.services.asubscriptionisneeded = सदस्यता चाहिए
 
@@ -1351,8 +1314,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = गोप
 
 account.services.confidentialprocessingisavailabletoapprovedsco = गोपनीय प्रोसेसिंग उन लोगों के लिए उपलब्ध है जिन्हें scout की मंज़ूरी मिली है। इस साइन-इन रिकॉर्ड को अभी मंज़ूरी नहीं है। पहुँच का अनुरोध करने के लिए
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = आपको scout की मंज़ूरी रहने तक गोपनीय प्रोसेसिंग मुफ़्त है। इसे अपने जर्नल से चालू करें।
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = आपके डिवाइस से बाहर गोपनीय हार्डवेयर पर गोपनीय प्रोसेसिंग।
 
 account.services.confidentialprocessingsends = गोपनीय प्रोसेसिंग में
@@ -1405,10 +1366,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = अपने जर�
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = अपने जर्नल की एक एन्क्रिप्टेड कॉपी किसी सुरक्षित जगह पर रखें। डिवाइस से बाहर जाने से पहले कॉपी उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
 
-account.services.keptfornothing = कुछ भी रखा नहीं जाता
-
-account.services.keptfornothing2 = कुछ भी रखा नहीं जाता
-
 account.services.modelissameeitherwayparakeettdt = आपका जर्नल बोली पहचानने वाला वही ओपन मॉडल आपके डिवाइस पर भी चला सकता है। आपका ऑडियो भेजने से पहले आपका जर्नल सेवा के प्रकाशित बिल्ड की पुष्टि करता है। कोई प्रीमियम स्तर नहीं है। सेवा के लिए कुछ भी अलग नहीं रखा गया है।
 
 account.services.modelsolpbcrunsitselfnothird = एक मॉडल जिसे { $slot-1 } खुद चलाता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
@@ -1419,8 +1376,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }इ
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }इस साइन-इन रिकॉर्ड के लिए गोपनीय प्रोसेसिंग उपलब्ध नहीं है
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }आपका एन्क्रिप्टेड बैकअप चालू है
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }आपका कोई भुगतान बकाया नहीं है
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }आपका निजी नेटवर्क चालू है
@@ -1428,8 +1383,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }आपका निज�
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है।
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = । आपका जर्नल कभी बाहर नहीं जाता। वह उसी डिवाइस पर रहता है जिस पर चलता है। प्रोसेसिंग { $slot-1 } के संचालन वाले गोपनीय हार्डवेयर पर होती है। उस पर { $slot-2 } का खुद चलाया मॉडल इस्तेमाल होता है। इस प्रक्रिया में तीसरे पक्ष का कोई AI प्रदाता शामिल नहीं है। कोई सामग्री रखी नहीं जाती · कोई व्यक्ति उसकी समीक्षा नहीं करता · प्रशिक्षण में कुछ भी इस्तेमाल नहीं होता।
-
-account.services.noanalyticsandnotrackingsignin = कोई एनालिटिक्स या ट्रैकिंग नहीं। साइन इन सिर्फ़ अपनी चालू सेवाएँ प्रबंधित करने के लिए करें। solstone खुद आपको कभी साइन इन करने को नहीं कहता।
 
 account.services.noanalyticsnobehavioralprofilingandno = कोई एनालिटिक्स नहीं, व्यवहार की कोई प्रोफ़ाइलिंग नहीं। बीच में सिर्फ़ आपके फ़ोन की पुश सेवा है और iPhone के लिए { $slot-1 } है। सूचना पहुँचाने का एक बीच का चरण हमारे लिए उसके नेटवर्क पर चलता है। सूचनाएँ कभी आपकी निगरानी का ज़रिया नहीं बनतीं।
 
@@ -1517,8 +1470,6 @@ account.services.requestscoutaccess = scout पहुँच का अनुर�
 
 account.services.requestscoutaccessforthissignin = इस साइन-इन रिकॉर्ड के लिए scout पहुँच का अनुरोध करें। जिन्हें scout की मंज़ूरी मिली है, वे जर्नल से गोपनीय प्रोसेसिंग चालू कर सकते हैं और solstone को बेहतर बनाने वाली प्रतिक्रिया साझा कर सकते हैं।
 
-account.services.requestscoutaccessforthissignin2 = इस साइन-इन रिकॉर्ड के लिए scout पहुँच का अनुरोध करें। जिन्हें scout की मंज़ूरी मिली है उन्हें गोपनीय प्रोसेसिंग मुफ़्त मिलती है। वे solstone को बेहतर बनाने वाली प्रतिक्रिया साझा करते हैं।
-
 account.services.restore = रीस्टोर करें
 
 account.services.restorefromencryptedbackup = एन्क्रिप्टेड बैकअप से रीस्टोर करें
@@ -1531,8 +1482,6 @@ account.services.scoutaccessforthissigninhas = इस साइन-इन रि
 
 account.services.scoutistesterprogramapprovedscoutscan = scout टेस्ट करने वालों का कार्यक्रम है। जिन्हें scout की मंज़ूरी मिली है, वे जर्नल से गोपनीय प्रोसेसिंग चालू कर सकते हैं और solstone को बेहतर बनाने वाली प्रतिक्रिया साझा कर सकते हैं।
 
-account.services.scoutistesterprogramapprovedscoutsget = scout टेस्ट करने वालों का कार्यक्रम है। जिन्हें scout की मंज़ूरी मिली है उन्हें गोपनीय प्रोसेसिंग मुफ़्त मिलती है। वे solstone को बेहतर बनाने वाली प्रतिक्रिया साझा करते हैं।
-
 account.services.scouts = scout सदस्य
 
 account.services.services = सेवाएँ
@@ -1542,8 +1491,6 @@ account.services.serviceturnsspeechtextinmemoryon = सेवा { $slot-1 } क
 account.services.sessionspasskeysandemailaddresses = सत्र, पासकी और ईमेल पते।
 
 account.services.setuppasskeyfornexttime = अगली बार के लिए पासकी सेट करें
-
-account.services.signinenable = चालू करने के लिए साइन इन करें
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } आपके लिए आपके जर्नल की एक एन्क्रिप्टेड कॉपी रखता है। डिवाइस से बाहर जाने से पहले वह उसी पर एन्क्रिप्ट होती है, इसलिए उसे पढ़ने की पहुँच सिर्फ़ आपके पास है।
 
@@ -1566,8 +1513,6 @@ account.services.telluswhatyoureseeingor = हमें बताएँ कि �
 account.services.terms2 = शर्तें
 
 account.services.testerprogramapprovedscoutscanenableconfidential = टेस्ट करने वालों का कार्यक्रम। जिन्हें scout की मंज़ूरी मिली है, वे गोपनीय प्रोसेसिंग चालू कर सकते हैं।
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = टेस्ट करने वालों का कार्यक्रम। जिन्हें scout की मंज़ूरी मिली है, उनके लिए गोपनीय प्रोसेसिंग मुफ़्त है।
 
 account.services.textandimagesthatgomodelfor = प्रोसेसिंग के लिए मॉडल को जाने वाले टेक्स्ट और तस्वीरें। ऑडियो का स्विच चालू होने पर (यह शुरू से चालू होता है), बोली को टेक्स्ट में बदलने के लिए आपकी ऑडियो रिकॉर्डिंग भी जाती हैं।
 
@@ -1669,8 +1614,6 @@ account.services.yourlastpaymentdidntgothrough = आपका पिछला �
 
 account.services.yourlastpaymentdidntgothrough2 = आपका पिछला भुगतान पूरा नहीं हुआ। इसे ठीक करने के लिए बिलिंग प्रबंधित करें।
 
-account.services.yourlastpaymentdidntgothrough3 = आपका पिछला भुगतान पूरा नहीं हुआ। एन्क्रिप्टेड बैकअप चालू रखने के लिए बिलिंग प्रबंधित करें। इस दौरान आपकी एन्क्रिप्टेड कॉपी सुरक्षित है।
-
 account.services.yourlastpaymentdidntgothrough4 = आपका पिछला भुगतान पूरा नहीं हुआ। दूर रहते हुए भी निजी नेटवर्क तक पहुँच बनाए रखने के लिए बिलिंग प्रबंधित करें। आपका अपना नेटवर्क दोनों हालात में मुफ़्त रहता है।
 
 account.services.yourlastpaymentneedsattention = अपने पिछले भुगतान की स्थिति देखें
@@ -1743,8 +1686,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = । भेजने के 1
 
 account.signin.makeprimary = मुख्य बनाएँ
 
-account.signin.noanalyticsandnotrackingthisis = कोई एनालिटिक्स या ट्रैकिंग नहीं। solstone में सिर्फ़ इस जगह को पता चलता है कि आप कौन हैं, और वह भी आपके साइन इन करने के बाद।
-
 account.signin.noemailaddressesforyoursignin = आपके साइन-इन रिकॉर्ड के लिए कोई ईमेल पता नहीं है।
 
 account.signin.notfound = नहीं मिला
@@ -1780,8 +1721,6 @@ account.signin.wecouldntverifythissignin = हम इस साइन-इन क
 account.signin.youremailsecuritymayhavemodifiedlink = यहाँ आने के लिए आपने जिस लिंक का इस्तेमाल किया उसे आपकी ईमेल सुरक्षा ने बदल दिया हो सकता है।
 
 account.support.activerequests = सक्रिय अनुरोध
-
-account.support.addreplyorattachscreenshotorlog = जवाब जोड़ें या स्क्रीनशॉट या लॉग अटैच करें।
 
 account.support.attachmentremovedaftertriage2 = शुरुआती जाँच के बाद अटैचमेंट हटाया गया
 
@@ -1912,8 +1851,6 @@ account.support.thissolvedit = इससे समस्या हल हो ग
 account.support.thosefilesdonotmatchearlierbatch = ये फ़ाइलें पिछले समूह से मेल नहीं खातीं। अटैचमेंट की नई कार्रवाई देखें।
 
 account.support.tryagain = फिर कोशिश करें
-
-account.support.tryagainin2 = फिर कोशिश करें, इतने समय बाद:
 
 account.support.unknownsender = अज्ञात प्रेषक
 
@@ -2266,8 +2203,6 @@ account.transparency.signintomanageyourservices = अपनी सेवाए�
 
 account.transparency.singlecapacityslotwithnoaccountid = क्षमता के लिए एक जगह, जिसमें खाते की ID, इंस्टेंस की ID या लेबल नहीं है
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } को पता नहीं है कि आप कौन हैं क्योंकि आपने अभी साइन इन नहीं किया है। साइन-इन रिकॉर्ड के बिना यहाँ आपकी कोई प्रविष्टि नहीं है।
-
 account.transparency.solstonemeaddressheldforeachjournal = हर जर्नल के लिए रखा गया { $slot-1 } पता, जिसकी सार्वजनिक DNS कॉपी मिटाने के बाद हटा दी जाती है
 
 account.transparency.solstoneservices = solstone सेवाएँ
@@ -2336,8 +2271,6 @@ account.transparency.verified = सत्यापित
 
 account.transparency.verifiedempty = खाली होने की पुष्टि हुई
 
-account.transparency.wedonthaveanythingaboutyou = हमारे पास आपके बारे में कुछ नहीं है
-
 account.transparency.whenyouaskedforservicestartright = आपने कब किसी सेवा को तुरंत शुरू करने के लिए कहा
 
 account.transparency.whetheritendedthesubscriptionthedayitwasmade = क्या इससे सदस्यता उसी दिन खत्म हुई जिस दिन अनुरोध किया गया
@@ -2391,7 +2324,6 @@ account.services.privatenetworkfreelead = अपने फ़ोन या ल�
 account.services.privatenetworkfreeturnonline = अपने जर्नल के नेटवर्क व्यू में निजी नेटवर्क चालू या बंद करें। साइन-इन की ज़रूरत नहीं।
 
 account.backuperase.finishcheckstatus = पुष्टि नहीं हो सकी कि अनुरोध पहुँच गया या नहीं। फिर कोशिश करने से पहले यह पेज फिर लोड करें या अपना एन्क्रिप्टेड बैकअप पेज जाँचें।
-account.billing.backtobilling = बिलिंग पर वापस जाएँ
 account.billing.month = महीना
 account.billing.permonthshort = माह
 account.billing.peryearshort = वर्ष

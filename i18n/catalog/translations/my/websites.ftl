@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = လိုအပ်သေ
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန်တွင် မိုက်ခရိုဖုန်းနှင့် တည်နေရာကို မေးမြန်းသည်။ သင့်ဂျာနယ်၏ တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် သို့မဟုတ် ကင်မရာကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန်တွင် ကင်မရာအတွက် မေးမြန်းသည်။ မျှဝေမှု ပထမဆုံး စတင်ချိန်တွင် အသိပေးချက်များအတွက် မေးမြန်းသည်။
 
-site.pageinstall.themicrophoneforaudioandscreensystem = အသံအတွက် မိုက်ခရိုဖုန်းနှင့် သင့်မျက်နှာပြင်နှင့် mac ဖွင့်သော အသံအတွက် { $slot-1 }screen { $slot-2 } system audio recording{ $slot-3 } ကို တောင်းဆိုသည်။ { $slot-4 } အက်ပ်က သင့်ဂျာနယ်ကို ရှာဖွေနိုင်ရန် စက်တွင်း ကွန်ရက်ရှိ စက်များ ရှာခွင့်ကိုလည်း မေးမြန်းသည်။
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = အသံအတွက် မိုက်ခရိုဖုန်းနှင့် သင့်မျက်နှာပြင်နှင့် mac ဖွင့်သော အသံအတွက် { $slot-1 }Screen & System Audio Recording{ $slot-2 } ကို တောင်းဆိုသည်။ { $slot-3 } အက်ပ်က သင့်ဂျာနယ်ကို ရှာဖွေနိုင်ရန် စက်တွင်း ကွန်ရက်ရှိ စက်များ ရှာခွင့်ကိုလည်း မေးမြန်းသည်။
 
 site.pageinstall.thentypemcpinclaudecodechoose = ထို့နောက် { $slot-2 } တွင် { $slot-1 } ကို ရိုက်ထည့်ပါ။ { $slot-3 }journal{ $slot-4 } ကို ရွေးပြီး အထောက်အထား စစ်ဆေးအတည်ပြုပါ။
 

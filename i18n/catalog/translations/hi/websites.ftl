@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = माइक्रोफ
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए, या जब आप कैमरा डेटा स्रोत चालू करें। सूचनाएँ पहली बार साझा करना शुरू करने पर।
 
-site.pageinstall.themicrophoneforaudioandscreensystem = ऑडियो के लिए माइक्रोफ़ोन और स्क्रीन व Mac की अपनी आवाज़ के लिए { $slot-1 }स्क्रीन { $slot-2 } सिस्टम ऑडियो रिकॉर्डिंग{ $slot-3 }। ऐप लोकल नेटवर्क पर डिवाइस ढूँढने की अनुमति भी माँगता है, ताकि { $slot-4 } ऐप आपका जर्नल ढूँढ सके।
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ऑडियो के लिए माइक्रोफ़ोन और स्क्रीन व Mac की अपनी आवाज़ के लिए { $slot-1 }स्क्रीन और सिस्टम ऑडियो रिकॉर्डिंग{ $slot-2 }। ऐप लोकल नेटवर्क पर डिवाइस ढूँढने की अनुमति भी माँगता है, ताकि { $slot-3 } ऐप आपका जर्नल ढूँढ सके।
 
 site.pageinstall.thentypemcpinclaudecodechoose = फिर { $slot-2 } में { $slot-1 } टाइप करें, { $slot-3 }journal{ $slot-4 } चुनें और पहचान की पुष्टि करें।
 

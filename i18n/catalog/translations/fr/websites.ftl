@@ -4094,7 +4094,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = le micro et ta localisat
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = le microphone et ta localisation, chacun quand tu actives la source qui en a besoin ; l’appareil photo, pour scanner le code d’association de ton journal ou quand tu l’actives comme source ; et les notifications au premier partage.
 
-site.pageinstall.themicrophoneforaudioandscreensystem = le microphone pour l’audio, et { $slot-1 }Enregistrement de l’écran { $slot-2 } des sons du système{ $slot-3 } pour l’écran et le son joué par ton mac. l’app { $slot-4 } demande aussi à trouver des appareils sur ton réseau local pour repérer ton journal.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = le microphone pour l’audio, et { $slot-1 }Enregistrement de l’écran et des sons du système{ $slot-2 } pour l’écran et le son joué par ton mac. l’app { $slot-3 } demande aussi à trouver des appareils sur ton réseau local pour repérer ton journal.
 
 site.pageinstall.thentypemcpinclaudecodechoose = saisis ensuite { $slot-1 } dans { $slot-2 }, choisis { $slot-3 }journal{ $slot-4 } et authentifie-toi.
 

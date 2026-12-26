@@ -138,8 +138,6 @@ account.backuperase.legacynokeybody = ထိုအရန်မိတ္တူက
 
 account.backuperase.legacynokeysummary = ပြန်ရယူကီး ရွေးချယ်စရာကို ဤနေရာတွင် မည်သည့်အတွက်ကြောင့် မပြသနည်း
 
-account.backuperase.listheading = { $slot-1 } ထံရှိ အရန်မိတ္တူများ
-
 account.backuperase.listleadmany = ကုဒ်ဝှက်ထားသည့် မိတ္တူတစ်ခုတည်းကို ဖျက်ရန် အောက်တွင် ဂျာနယ်တစ်ခု ရွေးပါ။ အရန်မိတ္တူတစ်ခု ဖျက်ခြင်းက အခြားအရန်မိတ္တူများ၊ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ စာရင်းသွင်းမှုနှင့် စက်များပေါ်ရှိ ဂျာနယ်များကို မထိခိုက်ပါ။
 
 account.backuperase.listleadone = အရန်မိတ္တူ ဖျက်ခြင်းက ထိုကုဒ်ဝှက်မိတ္တူကိုသာ ဖယ်ရှားသည်။ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ စာရင်းသွင်းမှုကို မပယ်ဖျက်သလို စက်များပေါ်ရှိ ဂျာနယ်ကိုလည်း မထိခိုက်ပါ။
@@ -190,11 +188,7 @@ account.backuperase.proofpasskeyonlyintro = ရွေးထားသည့် �
 
 account.backuperase.rowdetailnostart = စတင်ရက် မှတ်တမ်းမရှိ
 
-account.backuperase.rowdetailnostartseen = စတင်ရက် မှတ်တမ်းမရှိ · နောက်ဆုံးတွေ့ချိန် { $lastSeen }
-
 account.backuperase.rowdetailstarted = { $startedDate } တွင် စတင်ခဲ့သည်
-
-account.backuperase.rowdetailstartedseen = { $startedDate } တွင် စတင်ခဲ့သည် · နောက်ဆုံးတွေ့ချိန် { $lastSeen }
 
 account.backuperase.rowerasearia = ဂျာနယ် { $instanceId } အတွက် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူကို ဖျက်
 
@@ -223,8 +217,6 @@ account.backuperase.verifiedheading = ကုဒ်ဝှက်ထားသည့
 account.backuperase.verifiedheadline = ဂျာနယ် { $instanceId } ၏ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူကို { $slot-1 } ၏ သိုလှောင်ရာမှ ဖျက်ပြီးပါပြီ။
 
 account.backuperase.whathappensheading = ဆက်လုပ်လျှင် မည်သည့်အရာ ဖြစ်မည်နည်း
-
-account.billing.backyourprivatenetwork = သီးသန့်ကွန်ရက်သို့ ပြန်သွား
 
 account.billing.billing = ငွေတောင်းခံမှု
 
@@ -256,17 +248,7 @@ account.billing.managebilling = ငွေတောင်းခံမှု စ�
 
 account.billing.managebillingtokeepit = { $slot-1 }ဆက်သုံးရန် ငွေတောင်းခံမှုကို စီမံပါ။
 
-account.billing.nochargemade = ငွေ မကောက်ခံခဲ့ပါ။
-
-account.billing.nochargemadeyoucanturnon = ငွေ မကောက်ခံခဲ့ပါ။ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှုကို အချိန်မရွေး ဖွင့်နိုင်သည်။
-
-account.billing.nochargemadeyoucanturnon2 = ငွေ မကောက်ခံခဲ့ပါ။ ရီလေးကို အချိန်မရွေး ဖွင့်နိုင်သည်။ ကိုယ်ပိုင်ကွန်ရက်ပေါ်တွင် ဂျာနယ်ကို ချိတ်ဆက်ရန် အမြဲ အခမဲ့ ဖြစ်သည်။
-
 account.billing.nopaidserviceisonyoursign = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုတွင် အခပေးဝန်ဆောင်မှု မရှိသဖြင့် မည်သည့်အရာမျှ သက်တမ်းမတိုးပါ။ ဝန်ဆောင်မှုအားလုံးက ရွေးချယ်နိုင်သည်။ အခပေး တစ်ခုစီ၏ ဈေးနှုန်းကို ငွေမပေးမီ ဖော်ပြသည်။
-
-account.billing.paymentreceiveditcantakemomentshow = ငွေပေးချေမှု လက်ခံရရှိပါပြီ။ ဤနေရာတွင် ပေါ်လာရန် ခဏ ကြာနိုင်သည်။
-
-account.billing.paymentreceiveditcantakemomentshow2 = ငွေပေးချေမှု လက်ခံရရှိပါပြီ။ ဤနေရာတွင် ပေါ်လာရန် ခဏ ကြာနိုင်သည်။ ဂျာနယ်က လျှို့ဝှက် စီမံလုပ်ဆောင်မှု ဖွင့်ရန် စောင့်နေပါက အလိုအလျောက် အပြီးသတ်ပါမည်။
 
 account.billing.privatenetwork = သီးသန့်ကွန်ရက်
 
@@ -305,8 +287,6 @@ account.billing.youdontpayforanything = မည်သည့်အတွက်မ�
 account.billing.yourealreadycoveredfreeasscout = scout အဖြစ် အခမဲ့ သုံးခွင့် ရှိပြီးသား ဖြစ်သည်။
 
 account.billing.yourprivatenetwork = သီးသန့်ကွန်ရက်
-
-account.billing.yourprivatenetwork2 = သီးသန့်ကွန်ရက်
 
 account.billing.yourservices = သင့်ဝန်ဆောင်မှုများ
 
@@ -401,8 +381,6 @@ account.deletion.downloadwhatsolpbcholds = { $slot-1 } ထံတွင် ရှ
 account.deletion.entercodewejustemailedyou = ယခုလေးတင် အီးမေးလ်ပို့လိုက်သည့် ကုဒ်ကို ထည့်ပါ။
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = အတည်ပြုသည့်အချိန်ကစပြီး ဆုံးဖြတ်ချက် ပြောင်း၍ရမည့် အချိန် 72 နာရီ ရှိသည်။
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှုကို { $slot-1 } က လည်ပတ်ပေးလျှင် ပိတ်လိုက်သည့်အခါ သိုလှောင်ရာရှိ ကုဒ်ဝှက်မိတ္တူကိုပါ ဖျက်သည်။ စာရင်းသွင်းမှု ကုန်ဆုံးပြီးနောက် 30 ရက် ဆက်မသိမ်းပါ။ ထိုအထဲသို့ မီဒီယာ ရွှေ့သိမ်းထားလျှင် ယင်းသည် မီဒီယာ၏ တစ်ခုတည်းသော မိတ္တူ ဖြစ်ပြီး အပြီး ပျောက်သွားမည် ဖြစ်သောကြောင့် အတည်မပြုမီ စက်များထဲသို့ ပြန်ယူပါ။
 
 account.deletion.ifyoudidntaskforthis = ဤအရာကို မတောင်းဆိုခဲ့လျှင် ဤအီးမေးလ်ကို လျစ်လျူရှုနိုင်သည်။
 
@@ -504,8 +482,6 @@ account.email.codeexpiresinminute = { $count ->
     *[other] ကုဒ်က { $count } မိနစ်အကြာ သက်တမ်းကုန်မည်
 }
 
-account.email.enteremailaddressand6digitcode = အီးမေးလ်လိပ်စာနှင့် ပို့လိုက်သည့် ဂဏန်း 6 လုံးပါ ကုဒ်ကို ထည့်ပါ။
-
 account.email.entervalidemailaddress = မှန်ကန်သည့် အီးမေးလ်လိပ်စာ ထည့်ပါ။
 
 account.email.thisemailisalreadyverifiedforyour = ဤအီးမေးလ်လိပ်စာကို ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် အတည်ပြုပြီးသား ဖြစ်သည်။
@@ -520,8 +496,6 @@ account.emails.email = အီးမေးလ်လိပ်စာ
 
 account.emails.emailaddresses = အီးမေးလ်လိပ်စာများ
 
-account.emails.enteritbelow.v2 = ။ အောက်တွင် ထည့်ပါ။
-
 account.emails.n6digitcode = ဂဏန်း 6 လုံးပါ ကုဒ်
 
 account.emails.primary = အဓိက
@@ -533,8 +507,6 @@ account.emails.unverified = အတည်မပြုရသေး
 account.emails.verified = စစ်ဆေးအတည်ပြုပြီး
 
 account.emails.verify = စစ်ဆေးအတည်ပြု
-
-account.emails.wesentacodeto = ကုဒ် ပို့လိုက်သည့် လိပ်စာ:
 
 account.emails.yoursignin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု
 
@@ -598,8 +570,6 @@ account.enable.restoreupdatelink = နောက်ဆုံးထွက် solst
 
 account.enable.restoringtakestwothings = { $slot-1 } ထံတွင် သင့်ပြန်ရယူကီး မိတ္တူ မရှိပါ။ ပြန်ယူရန် အချက်နှစ်ခု လိုသည်: သင့်ပြန်ရယူကီးနှင့် ဝန်ဆောင်မှုစာမျက်နှာသို့ လက်မှတ်ထိုးဝင်ခြင်း။
 account.enable.scoutapprovalrequired = scout အတည်ပြုချက် လိုသည်
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout သည် စမ်းသပ်သုံးစွဲသူ အစီအစဉ် ဖြစ်သည်။ အတည်ပြုထားသော scout များက ဂျာနယ်ထဲမှ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အခမဲ့ ဖွင့်သုံးနိုင်ပြီး solstone တိုးတက်စေရန် အကြံပြုချက် ပေးနိုင်သည်။
 
 account.enable.seeyoursubscription = စာရင်းသွင်းမှုကို ကြည့်
 
@@ -824,7 +794,6 @@ account.pay.enteranemailaddresslike = you@example.com ကဲ့သို့သ�
 account.pay.finishes = သင့်ဂျာနယ်သို့ ပြန်သွားပါ။ အများအားဖြင့် တစ်မိနစ်အတွင်း { $service } သည် ထိုနေရာတွင် ဖွင့်ခြင်းကို အလိုအလျောက် အပြီးသတ်မည်။
 account.pay.finishessolstoneme = သင့်ဂျာနယ်သို့ ပြန်သွားပါ။ solstone.me သည် ထိုနေရာတွင် ဖွင့်ခြင်းကို အလိုအလျောက် အပြီးသတ်မည်။ ငါးမိနစ်ခန့် ကြာနိုင်သည်။
 account.pay.ifyoustartedinabrowser = ဘရောက်ဇာတွင် စတင်ခဲ့ပါက ထိုတဘ်သို့ ပြန်သွားပါ။
-account.pay.nochargemadeturnitonanytime = ငွေ မကောက်ခံခဲ့ပါ။ သင့်ဂျာနယ်မှ အချိန်မရွေး ဖွင့်နိုင်သည်။
 account.pay.nothingischargeduntil = { $slot-1 } လည်ပတ်ပေးသည့် နောက်စာမျက်နှာတွင် ငွေပေးချေခြင်း မပြုမချင်း မည်သည့်ငွေမျှ မကောက်ခံပါ။
 account.pay.paymentreceived = ငွေပေးချေမှု လက်ခံရရှိပါပြီ
 account.pay.planmonth = တစ်လလျှင် { $price }
@@ -1026,8 +995,6 @@ account.portal.passkeyverification = ပတ်စ်ကီး စစ်ဆေး
 account.portal.passkeyverification2 = ပတ်စ်ကီး စစ်ဆေးအတည်ပြုခြင်း
 
 account.portal.passkeyverified = ပတ်စ်ကီးကို အတည်ပြုပြီး
-
-account.portal.passkeyverifiedcheckyouremailforacodetoo = ပတ်စ်ကီးကို အတည်ပြုပြီးပါပြီ။ အီးမေးလ်တွင် ကုဒ် ရှိမရှိလည်း စစ်ပါ။
 
 account.portal.pickupwhereyouleftoff = ရပ်ထားသည့်နေရာမှ ပြန်ဆက်ပါ:
 
@@ -1250,8 +1217,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = လျှို�
 
 account.scout.free = အခမဲ့
 
-account.scout.keptfornothing = မည်သည့်အရာမျှ မသိမ်းထားပါ
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် scout အသုံးပြုခွင့် အတည်ပြုပြီး
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = အကြောင်းအရာကို သိမ်းမထားပါ · လူတစ်ဦးမျှ မစစ်ဆေးပါ · လေ့ကျင့်ရန် မည်သည့်အရာမျှ မသုံးပါ
@@ -1291,8 +1256,6 @@ account.services.anaddressoninternetforyourjournal = သုံးနေပြီ
 account.services.anaddressoninternetforyourjournal2 = သုံးနေပြီးသား အေးဂျင့်က ဂျာနယ်ထဲမှ ဖတ်နိုင်ရန် အင်တာနက်ပေါ်ရှိ ဂျာနယ်လိပ်စာတစ်ခု။ Claude၊ Codex၊ goose သို့မဟုတ် Model Context Protocol သုံးနိုင်သည့် အခြားအေးဂျင့် ဖြစ်နိုင်သည်။ ဝန်ဆောင်မှုကို ဖွင့်ပါ၊ အေးဂျင့်ကို ချိတ်ဆက်ပါ၊ အေးဂျင့် ကြည့်နိုင်သည်ကို ရွေးပါ။
 
 account.services.anencryptedcopyonlyyoucanread = ပိုင်ရှင်သာ ဖတ်နိုင်သည့် ကုဒ်ဝှက်မိတ္တူ။
-
-account.services.annualonlytaxincludedperjournalnot = နှစ်စဉ်သာ · အခွန်ပါပြီး · စက်အလိုက် မဟုတ်ဘဲ ဂျာနယ်အလိုက်
 
 account.services.asubscriptionisneeded = စာရင်းသွင်းမှု လိုသည်
 
@@ -1346,8 +1309,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena2 = လျှ
 
 account.services.confidentialprocessingisavailabletoapprovedsco = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အတည်ပြုထားသော scout များ သုံးနိုင်သည်။ ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုကို လောလောဆယ် အတည်မပြုရသေးပါ။
 
-account.services.confidentialprocessingiscomplimentarywhileyoure = အတည်ပြုထားသော scout ဖြစ်နေသရွေ့ လျှို့ဝှက် စီမံလုပ်ဆောင်မှု အခမဲ့ ဖြစ်သည်။ ဂျာနယ်ထဲမှ ဖွင့်ပါ။
-
 account.services.confidentialprocessingoffyourdeviceonconfidential = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုသည် သင့်စက်ပေါ်တွင် မဟုတ်ဘဲ၊ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်သည်။
 
 account.services.confidentialprocessingsends = လျှို့ဝှက် စီမံလုပ်ဆောင်မှုသည်
@@ -1400,10 +1361,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = လုံခြုံ
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = လုံခြုံရာတွင် ဂျာနယ်၏ ကုဒ်ဝှက်မိတ္တူကို သိမ်းထားပါ။ စက်မှ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။
 
-account.services.keptfornothing = မည်သည့်အရာမျှ မသိမ်းထားပါ
-
-account.services.keptfornothing2 = မည်သည့်အရာမျှ မသိမ်းထားပါ
-
 account.services.modelissameeitherwayparakeettdt = သင့်ဂျာနယ်သည် စကားသံကို မှတ်မိသိရှိရန် အများပြည်သူ ရယူနိုင်သည့် မော်ဒယ်အတူတူကို သင့်စက်ပေါ်တွင်လည်း လည်ပတ်စေနိုင်သည်။ သင့်ဂျာနယ်က သင့်အသံကို မပို့မီ ဝန်ဆောင်မှု၏ ထုတ်ပြန်ထားသည့် ဘီလ်ဒ်ကို စစ်ဆေးအတည်ပြုသည်။ အဆင့်မြင့် သီးသန့်အစီအစဉ် မရှိပါ။ ဝန်ဆောင်မှုအတွက် မည်သည့်အရာကိုမျှ သီးသန့် ချန်မထားပါ။
 
 account.services.modelsolpbcrunsitselfnothird = { $slot-1 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
@@ -1414,8 +1371,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }ဤ
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုတွင် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု မရနိုင်ပါ
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ဖွင့်ထားသည်
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }ပေးချေရမည့် ငွေ ပေးပြီးဖြစ်သည်
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }သီးသန့်ကွန်ရက် ဖွင့်ထားသည်
@@ -1423,8 +1378,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }သီးသန့်�
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဤဝန်ဆောင်မှုသည် ထိုဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်ပြီး { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = ပို့ဆောင်ပေးပြီး ဂျာနယ်ကိုမူ လုံးဝ မပို့ပါ။ ဂျာနယ်သည် ၎င်း လည်ပတ်နေသည့် စက်တွင်သာ ရှိသည်။ ဒေတာကို လျှို့ဝှက်ထားလျက် စီမံလုပ်ဆောင်သည့် ဟာ့ဒ်ဝဲကို { $slot-1 } က လည်ပတ်ပေးသည်။ ဤဝန်ဆောင်မှုသည် ထိုဟာ့ဒ်ဝဲပေါ်တွင် လည်ပတ်ပြီး { $slot-2 } ကိုယ်တိုင် လည်ပတ်ပေးသည့် မော်ဒယ်ကို သုံးသည်။ တတိယပါတီ AI ဝန်ဆောင်မှုပေးသူ မပါဝင်ပါ။ အကြောင်းအရာ မသိမ်းထားပါ · လူက ပြန်မစစ်ပါ · လေ့ကျင့်ရန် မည်သည့်အရာကိုမျှ မသုံးပါ။
-
-account.services.noanalyticsandnotrackingsignin = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဖွင့်ထားသည့်အရာများကို စီမံရန်သာ လက်မှတ်ထိုးဝင်ပါ။ solstone ကိုယ်တိုင်က လက်မှတ်ထိုးဝင်ရန် လုံးဝ မတောင်းပါ။
 
 account.services.noanalyticsnobehavioralprofilingandno = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ အပြုအမူဆိုင်ရာ ပရိုဖိုင် မဖန်တီးပါ။ ကြားတွင် ဖုန်း၏ push ဝန်ဆောင်မှုနှင့် iphone အတွက် ကြားခံလည်ပတ်ရာ ကွန်ရက်ကို ပေးသည့် { $slot-1 } မှလွဲ၍ တတိယပါတီ မပါဝင်ပါ။ အသိပေးချက်များကို သင့်အား အကဲခတ်စောင့်စစ်သည့် နည်းလမ်းအဖြစ် လုံးဝ မသုံးပါ။
 
@@ -1512,8 +1465,6 @@ account.services.requestscoutaccess = scout အသုံးပြုခွင့
 
 account.services.requestscoutaccessforthissignin = ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် scout အသုံးပြုခွင့် တောင်းပါ။ အတည်ပြုထားသော scout များက ဂျာနယ်ထဲမှ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို ဖွင့်သုံးနိုင်ပြီး solstone တိုးတက်စေရန် အကြံပြုချက် ပေးနိုင်သည်။
 
-account.services.requestscoutaccessforthissignin2 = ဤဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် scout အသုံးပြုခွင့် တောင်းပါ။ အတည်ပြုထားသော scout များက လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အခမဲ့ ရနိုင်ပြီး solstone တိုးတက်စေရန် အကြံပြုချက် မျှဝေနိုင်သည်။
-
 account.services.restore = ပြန်ယူ
 
 account.services.restorefromencryptedbackup = ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူမှ ပြန်ယူ
@@ -1526,8 +1477,6 @@ account.services.scoutaccessforthissigninhas = ဤဝင်ရောက်ရန
 
 account.services.scoutistesterprogramapprovedscoutscan = scout သည် စမ်းသပ်သုံးစွဲသူ အစီအစဉ် ဖြစ်သည်။ အတည်ပြုထားသော scout များက ဂျာနယ်ထဲမှ လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို ဖွင့်သုံးနိုင်ပြီး solstone တိုးတက်စေရန် အကြံပြုချက် ပေးနိုင်သည်။
 
-account.services.scoutistesterprogramapprovedscoutsget = scout သည် စမ်းသပ်သုံးစွဲသူ အစီအစဉ် ဖြစ်သည်။ အတည်ပြုထားသော scout များက လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို အခမဲ့ ရနိုင်ပြီး solstone တိုးတက်စေရန် အကြံပြုချက် မျှဝေနိုင်သည်။
-
 account.services.scouts = scout များ
 
 account.services.services = ဝန်ဆောင်မှုများ
@@ -1537,8 +1486,6 @@ account.services.serviceturnsspeechtextinmemoryon = ဒေတာကို လျ
 account.services.sessionspasskeysandemailaddresses = ဆက်ရှင်များ၊ ပတ်စ်ကီးများနှင့် အီးမေးလ်လိပ်စာများ။
 
 account.services.setuppasskeyfornexttime = နောက်တစ်ကြိမ်အတွက် ပတ်စ်ကီး စီစဉ်သတ်မှတ်
-
-account.services.signinenable = ဖွင့်သုံးရန် လက်မှတ်ထိုးဝင်
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } က ဂျာနယ်၏ ကုဒ်ဝှက်မိတ္တူတစ်ခုကို သိမ်းပေးသည်။ စက်မှ မပို့မီ စက်ပေါ်တွင် ကုဒ်ဝှက်ထားသဖြင့် ပိုင်ရှင်သာ ဖတ်နိုင်သည်။
 
@@ -1561,8 +1508,6 @@ account.services.telluswhatyoureseeingor = တွေ့နေရသည်ကိ�
 account.services.terms2 = စည်းကမ်းချက်များ
 
 account.services.testerprogramapprovedscoutscanenableconfidential = စမ်းသပ်သုံးစွဲသူ အစီအစဉ်။ အတည်ပြုထားသော scout များက လျှို့ဝှက် စီမံလုပ်ဆောင်မှုကို ဖွင့်သုံးနိုင်သည်။
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = စမ်းသပ်သုံးစွဲသူ အစီအစဉ်။ အတည်ပြုထားသော scout များအတွက် လျှို့ဝှက် စီမံလုပ်ဆောင်မှု အခမဲ့ ဖြစ်သည်။
 
 account.services.textandimagesthatgomodelfor = မော်ဒယ်သို့ စီမံလုပ်ဆောင်ရန် ပို့သည့် စာသားနှင့် ပုံများ။ အသံခလုတ် ဖွင့်ထားလျှင် (မူလသတ်မှတ်ချက်) အသံကို စာသားပြောင်းရန် အသံမှတ်တမ်းများပါ ပို့သည်။
 
@@ -1664,8 +1609,6 @@ account.services.yourlastpaymentdidntgothrough = နောက်ဆုံး င
 
 account.services.yourlastpaymentdidntgothrough2 = နောက်ဆုံး ငွေပေးချေမှု မအောင်မြင်ပါ။ ပြင်ဆင်ရန် ငွေတောင်းခံမှုကို စီမံပါ။
 
-account.services.yourlastpaymentdidntgothrough3 = နောက်ဆုံး ငွေပေးချေမှု မအောင်မြင်ပါ။ ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ ဝန်ဆောင်မှု ဆက်လည်ပတ်ရန် ငွေတောင်းခံမှုကို စီမံပါ။ ဖြေရှင်းနေစဉ် ကုဒ်ဝှက်မိတ္တူ လုံခြုံစွာ ရှိနေမည်။
-
 account.services.yourlastpaymentdidntgothrough4 = နောက်ဆုံး ငွေပေးချေမှု မအောင်မြင်ပါ။ အဝေးရောက်နေချိန် သီးသန့်ကွန်ရက်ကို ဆက်ချိတ်ဆက်နိုင်ရန် ငွေတောင်းခံမှုကို စီမံပါ။ မည်သို့ပင်ဖြစ်စေ ကိုယ်ပိုင်ကွန်ရက်က အခမဲ့ ဆက်ဖြစ်မည်။
 
 account.services.yourlastpaymentneedsattention = နောက်ဆုံး ငွေပေးချေမှုကို စစ်ဆေးရန်လိုသည်
@@ -1738,8 +1681,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = ။ ပို့လိုက
 
 account.signin.makeprimary = အဓိကအဖြစ် သတ်မှတ်
 
-account.signin.noanalyticsandnotrackingthisis = ဒေတာ ခွဲခြမ်းစိတ်ဖြာခြင်း (analytics) မရှိပါ၊ ခြေရာခံမှု မရှိပါ။ ဤ solstone မျက်နှာပြင်တွင်သာ မည်သူဖြစ်ကြောင်း သိနိုင်ပြီး လက်မှတ်ထိုးဝင်ပြီးမှသာ သိသည်။
-
 account.signin.noemailaddressesforyoursignin = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှုအတွက် အီးမေးလ်လိပ်စာ မရှိပါ။
 
 account.signin.notfound = ရှာမတွေ့ပါ
@@ -1775,8 +1716,6 @@ account.signin.wecouldntverifythissignin = ဤလက်မှတ်ထိုး�
 account.signin.youremailsecuritymayhavemodifiedlink = ဤနေရာသို့ ရောက်ရန် သုံးခဲ့သည့် လင့်ခ်ကို အီးမေးလ် လုံခြုံရေးစနစ်က ပြောင်းထားနိုင်သည်။
 
 account.support.activerequests = လက်ရှိ တောင်းဆိုချက်များ
-
-account.support.addreplyorattachscreenshotorlog = အကြောင်းပြန်စာ ထည့်ပါ၊ သို့မဟုတ် မျက်နှာပြင်ပုံ သို့မဟုတ် လုပ်ဆောင်မှုမှတ်တမ်း တွဲထည့်ပါ။
 
 account.support.attachmentremovedaftertriage2 = ကနဦး စိစစ်ပြီးနောက် တွဲဖိုင်ကို ဖယ်ရှားပြီး
 
@@ -1907,8 +1846,6 @@ account.support.thissolvedit = ပြဿနာ ပြေလည်သွားပ
 account.support.thosefilesdonotmatchearlierbatch = ထိုဖိုင်များက ယခင်ဖိုင်အစုနှင့် မကိုက်ညီပါ။ တွဲထည့်မည့် လုပ်ဆောင်ချက်အသစ်ကို ပြန်စစ်ပါ။
 
 account.support.tryagain = ထပ်စမ်းပါ
-
-account.support.tryagainin2 = ထပ်စမ်းနိုင်မည့် အချိန်
 
 account.support.unknownsender = မသိသည့် ပေးပို့သူ
 
@@ -2261,8 +2198,6 @@ account.transparency.signintomanageyourservices = သင့်ဝန်ဆော
 
 account.transparency.singlecapacityslotwithnoaccountid = ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု ID၊ ဂျာနယ် ID သို့မဟုတ် အညွှန်း မပါသော ပမာဏသတ်မှတ် အကွက်တစ်ခု
 
-account.transparency.solpbcdoesntknowwhoyou = လက်မှတ်ထိုး မဝင်ရသေးသဖြင့် မည်သူဖြစ်ကြောင်း { $slot-1 } က မသိပါ။ လက်မှတ်ထိုး မဝင်ဘဲ ဤနေရာတွင် သက်ဆိုင်ရာ အတန်း မရှိပါ။
-
 account.transparency.solstonemeaddressheldforeachjournal = ဂျာနယ်တစ်ခုစီအတွက် ဆက်သိမ်းထားသည့် { $slot-1 } လိပ်စာ (ဖျက်ပြီးနောက် အများသုံး DNS မိတ္တူကို ဖယ်ရှားသည်)
 
 account.transparency.solstoneservices = solstone ဝန်ဆောင်မှုများ
@@ -2331,8 +2266,6 @@ account.transparency.verified = စစ်ဆေးအတည်ပြုပြီ
 
 account.transparency.verifiedempty = မည်သည့်အရာမျှ မကျန်ကြောင်း အတည်ပြုပြီး
 
-account.transparency.wedonthaveanythingaboutyou = ပိုင်ရှင်အကြောင်း မည်သည့်အရာမျှ မရှိပါ
-
 account.transparency.whenyouaskedforservicestartright = ဝန်ဆောင်မှုတစ်ခု ချက်ချင်း စတင်ရန် တောင်းဆိုခဲ့ချိန်
 
 account.transparency.whetheritendedthesubscriptionthedayitwasmade = ပယ်ဖျက်မှု ပြုလုပ်သည့်နေ့တွင်ပင် စာရင်းသွင်းမှု ကုန်ဆုံးခဲ့ခြင်း ရှိမရှိ
@@ -2386,7 +2319,6 @@ account.services.privatenetworkfreelead = သင့်ကိုယ်ပို�
 account.services.privatenetworkfreeturnonline = သင့်ဂျာနယ်၏ ကွန်ရက် မြင်ကွင်းတွင် သီးသန့်ကွန်ရက်ကို ဖွင့် သို့မဟုတ် ပိတ်ပါ။ ဝင်ရောက်ရန် မှတ်ပုံတင်ထားမှု မလိုအပ်ပါ။
 
 account.backuperase.finishcheckstatus = တောင်းဆိုချက် အောင်မြင်ခဲ့ခြင်း ရှိမရှိ အတည်မပြုနိုင်ပါ။ ထပ်မကြိုးစားမီ ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ သို့မဟုတ် ကုဒ်ဝှက်ထားသည့် အရန်မိတ္တူ စာမျက်နှာကို စစ်ဆေးပါ။
-account.billing.backtobilling = ငွေတောင်းခံမှုသို့ ပြန်သွား
 account.billing.month = လ
 account.billing.permonthshort = လ
 account.billing.peryearshort = နှစ်

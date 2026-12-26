@@ -1,5 +1,3 @@
-account.billing.backyourprivatenetwork = torna alla tua rete privata
-
 account.billing.billing = fatturazione
 
 account.billing.billingcouldntstarttryagain = non è stato possibile avviare la fatturazione. riprova.
@@ -30,17 +28,7 @@ account.billing.managebilling = gestisci la fatturazione
 
 account.billing.managebillingtokeepit = { $slot-1 }gestisci la fatturazione per mantenerlo.
 
-account.billing.nochargemade = nessun addebito effettuato.
-
-account.billing.nochargemadeyoucanturnon = nessun addebito effettuato. puoi attivare il backup cifrato quando vuoi.
-
-account.billing.nochargemadeyoucanturnon2 = nessun addebito effettuato. puoi attivare il relay quando vuoi. sulla tua rete, connettersi al tuo diario è sempre gratis.
-
 account.billing.nopaidserviceisonyoursign = al tuo accesso non è associato alcun servizio a pagamento, quindi non si rinnova nulla. ogni servizio è facoltativo. per quelli a pagamento vedi il prezzo prima di pagare.
-
-account.billing.paymentreceiveditcantakemomentshow = pagamento ricevuto. può volerci un momento prima che compaia qui.
-
-account.billing.paymentreceiveditcantakemomentshow2 = pagamento ricevuto. può volerci un momento prima che compaia qui. se il tuo diario è in attesa di attivare l'elaborazione confidenziale, finisce di attivarla da solo.
 
 account.billing.privatenetwork = rete privata
 
@@ -79,8 +67,6 @@ account.billing.youdontpayforanything = non paghi niente
 account.billing.yourealreadycoveredfreeasscout = come scout hai già il servizio senza costi.
 
 account.billing.yourprivatenetwork = la tua rete privata
-
-account.billing.yourprivatenetwork2 = la tua rete privata
 
 account.billing.yourservices = i tuoi servizi
 
@@ -143,8 +129,6 @@ account.deletion.downloadwhatsolpbcholds = scarica ciò che { $slot-1 } tiene
 account.deletion.entercodewejustemailedyou = inserisci il codice che ti abbiamo appena inviato per email.
 
 account.deletion.fromthemomentyouconfirmyouhave72hourstochangey = dal momento in cui confermi, hai 72 ore per cambiare idea.
-
-account.deletion.ifsolpbcrunsyourencryptedbackup = se { $slot-1 } gestisce il tuo backup cifrato, chiudendo l'accesso elimini anche la copia cifrata che conserva. non resterà disponibile per i 30 giorni successivi alla fine dell'abbonamento. se hai trasferito contenuti multimediali in quella copia, è l'unica copia di quei contenuti e andrà persa per sempre. ripristina i contenuti sui tuoi dispositivi prima di confermare.
 
 account.deletion.ifyoudidntaskforthis = se non hai chiesto questo, puoi ignorare questa email.
 
@@ -250,8 +234,6 @@ account.email.codeexpiresinminute = { $count ->
    *[other] il codice scade tra { $count } minuti
 }
 
-account.email.enteremailaddressand6digitcode = inserisci l'indirizzo email e il codice a 6 cifre che ti abbiamo inviato.
-
 account.email.entervalidemailaddress = inserisci un indirizzo email valido.
 
 account.email.thisemailisalreadyverifiedforyour = questa email è già verificata per il tuo accesso.
@@ -266,8 +248,6 @@ account.emails.email = email
 
 account.emails.emailaddresses = indirizzi email
 
-account.emails.enteritbelow.v2 = . inseriscilo sotto.
-
 account.emails.n6digitcode = codice a 6 cifre
 
 account.emails.primary = principale
@@ -279,8 +259,6 @@ account.emails.unverified = non verificata
 account.emails.verified = verificata
 
 account.emails.verify = verifica
-
-account.emails.wesentacodeto = abbiamo inviato un codice a
 
 account.emails.yoursignin = il tuo accesso
 
@@ -338,8 +316,6 @@ account.enable.restorefromencryptedbackup = ripristina dal backup cifrato
 
 account.enable.restoringtakestwothings = { $slot-1 } non conserva alcuna copia della tua chiave di ripristino. per il ripristino servono due cose: la tua chiave di ripristino e un accesso al portale dei servizi.
 account.enable.scoutapprovalrequired = approvazione come scout richiesta
-
-account.enable.scoutistesterprogramapprovedscoutscan = scout è il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale gratuita dal diario e condividere feedback che aiutano a dare forma a solstone.
 
 account.enable.seeyoursubscription = vedi il tuo abbonamento
 
@@ -564,7 +540,6 @@ account.pay.enteranemailaddresslike = inserisci un indirizzo email come you@exam
 account.pay.finishes = torna al tuo diario. lì il servizio { $service } finisce di attivarsi da solo, di solito entro un minuto.
 account.pay.finishessolstoneme = torna al tuo diario. lì solstone.me finisce di attivarsi da solo. possono volerci cinque minuti circa.
 account.pay.ifyoustartedinabrowser = se hai iniziato in un browser, torna a quella scheda.
-account.pay.nochargemadeturnitonanytime = nessun addebito effettuato. puoi attivarlo dal tuo diario quando vuoi.
 account.pay.nothingischargeduntil = non viene addebitato nulla finché non paghi nella pagina successiva, gestita da { $slot-1 }.
 account.pay.paymentreceived = pagamento ricevuto
 account.pay.planmonth = { $price } al mese
@@ -773,8 +748,6 @@ account.portal.passkeyverification2 = verifica della passkey
 
 account.portal.passkeyverified = passkey verificata
 
-account.portal.passkeyverifiedcheckyouremailforacodetoo = passkey verificata. controlla anche se hai ricevuto un codice via email.
-
 account.portal.pickupwhereyouleftoff = per riprendere da dove eri:
 
 account.portal.privacy = privacy
@@ -926,8 +899,6 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = l'elaborazione co
 
 account.scout.free = gratuito
 
-account.scout.keptfornothing = non si conserva niente
-
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }l'accesso scout è approvato per questo accesso
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = nessun contenuto conservato · nessuna persona lo esamina · nulla usato per l'addestramento
@@ -967,8 +938,6 @@ account.services.anaddressoninternetforyourjournal = un indirizzo su internet pe
 account.services.anaddressoninternetforyourjournal2 = un indirizzo su internet per il tuo diario, così un agente che già usi può leggerne i contenuti: Claude, Codex, goose o qualsiasi altro agente compatibile con il Model Context Protocol. attivi l'indirizzo, connetti un agente e scegli cosa può vedere.
 
 account.services.anencryptedcopyonlyyoucanread = una copia cifrata che solo tu puoi leggere.
-
-account.services.annualonlytaxincludedperjournalnot = solo annuale · imposte incluse · per diario, non per dispositivo
 
 account.services.asubscriptionisneeded = serve un abbonamento
 
@@ -1011,8 +980,6 @@ account.services.confidentialprocessingisavailableapprovedscoutsena = l'elaboraz
 account.services.confidentialprocessingisavailableapprovedscoutsena2 = l'elaborazione confidenziale è disponibile per gli scout approvati. attivala dal diario.
 
 account.services.confidentialprocessingisavailabletoapprovedsco = l'elaborazione confidenziale è disponibile per gli scout approvati. questo accesso non è approvato attualmente. visita
-
-account.services.confidentialprocessingiscomplimentarywhileyoure = l'elaborazione confidenziale è gratuita finché sei tra gli scout approvati. attivala dal tuo diario.
 
 account.services.confidentialprocessingoffyourdeviceonconfidential = elaborazione confidenziale, fuori dal tuo dispositivo su hardware confidenziale.
 
@@ -1066,10 +1033,6 @@ account.services.keepanencryptedcopyyourjournalsomewhere = conserva una copia ci
 
 account.services.keepanencryptedcopyyourjournalsomewhere2 = conserva una copia cifrata del tuo diario in un posto sicuro: cifrata sul tuo dispositivo prima ancora che esca, così solo tu puoi leggerla.
 
-account.services.keptfornothing = non si conserva niente
-
-account.services.keptfornothing2 = non si conserva niente
-
 account.services.modelissameeitherwayparakeettdt = il tuo diario può eseguire sul tuo dispositivo lo stesso modello aperto di riconoscimento vocale. prima di inviare il tuo audio, il tuo diario verifica la build pubblicata del servizio. non c'è una fascia premium: niente è riservato al servizio.
 
 account.services.modelsolpbcrunsitselfnothird = un modello gestito direttamente da { $slot-1 }. non intervengono fornitori di IA di terze parti.
@@ -1080,8 +1043,6 @@ account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }l'e
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }l'elaborazione confidenziale non è disponibile per questo accesso
 
-account.services.nbspyourencryptedbackupison = { $slot-1 }il tuo backup cifrato è attivo
-
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }il tuo pagamento è in regola
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }la tua rete privata è attiva
@@ -1089,8 +1050,6 @@ account.services.nbspyourprivatenetworkison = { $slot-1 }la tua rete privata è 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , mai il tuo diario, che resta sul dispositivo su cui gira. l'elaborazione avviene su hardware confidenziale gestito da { $slot-1 }, con un modello gestito direttamente da { $slot-2 }, senza il coinvolgimento di fornitori di IA di terze parti.
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , mai il tuo diario, che resta sul dispositivo su cui gira. l'elaborazione avviene su hardware confidenziale gestito da { $slot-1 }, con un modello gestito direttamente da { $slot-2 }, senza il coinvolgimento di fornitori di IA di terze parti. nessun contenuto viene conservato · nessuna persona lo esamina · niente viene usato per l'addestramento.
-
-account.services.noanalyticsandnotrackingsignin = niente analytics e niente tracciamento. accedi solo per gestire ciò che hai attivato. solstone non ti chiede mai di accedere.
 
 account.services.noanalyticsnobehavioralprofilingandno = niente analytics né profilazione comportamentale. gli unici terzi coinvolti sono il servizio push del tuo telefono e, per iphone, { $slot-1 }, sulla cui rete passa il nostro inoltro. le notifiche non vengono mai usate per osservarti.
 
@@ -1178,8 +1137,6 @@ account.services.requestscoutaccess = richiedi l'accesso scout
 
 account.services.requestscoutaccessforthissignin = richiedi di diventare scout con questo accesso. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
 
-account.services.requestscoutaccessforthissignin2 = richiedi di diventare scout con questo accesso. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
-
 account.services.restore = ripristina
 
 account.services.restorefromencryptedbackup = ripristina dal backup cifrato
@@ -1192,8 +1149,6 @@ account.services.scoutaccessforthissigninhas = l'accesso scout per questo access
 
 account.services.scoutistesterprogramapprovedscoutscan = scout è il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale dal diario e condividere feedback che aiutano a dare forma a solstone.
 
-account.services.scoutistesterprogramapprovedscoutsget = scout è il programma per tester. gli scout approvati ricevono l'elaborazione confidenziale gratuita, e condividono feedback che aiutano a dare forma a solstone.
-
 account.services.scouts = scout
 
 account.services.services = servizi
@@ -1203,8 +1158,6 @@ account.services.serviceturnsspeechtextinmemoryon = il servizio trasforma il par
 account.services.sessionspasskeysandemailaddresses = sessioni, passkey e indirizzi email.
 
 account.services.setuppasskeyfornexttime = configura una passkey per la prossima volta
-
-account.services.signinenable = accedi per attivare
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } conserva per te una copia cifrata del tuo diario. è cifrata sul tuo dispositivo prima che esca, così solo tu puoi leggerla.
 
@@ -1227,8 +1180,6 @@ account.services.telluswhatyoureseeingor = dicci che cosa stai vedendo, oppure s
 account.services.terms2 = termini
 
 account.services.testerprogramapprovedscoutscanenableconfidential = il programma per tester. gli scout approvati possono attivare l'elaborazione confidenziale.
-
-account.services.testerprogramconfidentialprocessingiscomplimentary = il programma per tester. l'elaborazione confidenziale è gratuita per gli scout approvati.
 
 account.services.textandimagesthatgomodelfor = il testo e le immagini che vanno a un modello per l'elaborazione. quando l'interruttore dell'audio è attivo (è l'impostazione predefinita), escono anche le tue registrazioni audio per la trascrizione.
 
@@ -1330,8 +1281,6 @@ account.services.yourlastpaymentdidntgothrough = il tuo ultimo pagamento non è 
 
 account.services.yourlastpaymentdidntgothrough2 = il tuo ultimo pagamento non è andato a buon fine. gestisci la fatturazione per sistemarlo.
 
-account.services.yourlastpaymentdidntgothrough3 = il tuo ultimo pagamento non è andato a buon fine. gestisci la fatturazione per mantenere attivo il backup cifrato. la tua copia cifrata è al sicuro mentre risolvi il problema.
-
 account.services.yourlastpaymentdidntgothrough4 = il tuo ultimo pagamento non è andato a buon fine. gestisci la fatturazione per tenere la tua rete privata raggiungibile mentre sei lontano. la rete che gestisci tu resta gratuita in ogni caso.
 
 account.services.yourlastpaymentneedsattention = il tuo ultimo pagamento richiede attenzione
@@ -1404,8 +1353,6 @@ account.signin.itexpires10minutesafterwesentit.v2 = . scade 10 minuti dopo che l
 
 account.signin.makeprimary = rendi principale
 
-account.signin.noanalyticsandnotrackingthisis = niente analytics né tracciamento. questa è l'unica parte di solstone che sa che sei tu, e solo dopo che accedi.
-
 account.signin.noemailaddressesforyoursignin = nessun indirizzo email per il tuo accesso.
 
 account.signin.notfound = non trovato
@@ -1441,8 +1388,6 @@ account.signin.wecouldntverifythissignin = non è stato possibile verificare que
 account.signin.youremailsecuritymayhavemodifiedlink = il filtro di sicurezza della posta potrebbe aver modificato il link che hai usato per arrivare qui.
 
 account.support.activerequests = richieste attive
-
-account.support.addreplyorattachscreenshotorlog = aggiungi una risposta, o allega uno screenshot o un registro.
 
 account.support.attachmentremovedaftertriage2 = allegato rimosso dopo lo smistamento
 
@@ -1573,8 +1518,6 @@ account.support.thissolvedit = questo l'ha risolto
 account.support.thosefilesdonotmatchearlierbatch = quei file non corrispondono al lotto precedente. rivedi una nuova azione di allegato.
 
 account.support.tryagain = riprova
-
-account.support.tryagainin2 = riprova tra
 
 account.support.unknownsender = mittente sconosciuto
 
@@ -1921,8 +1864,6 @@ account.transparency.signintomanageyourservices = accedi per gestire i tuoi serv
 
 account.transparency.singlecapacityslotwithnoaccountid = un solo slot di capacità, senza ID dell'accesso, ID dell'istanza o etichetta
 
-account.transparency.solpbcdoesntknowwhoyou = { $slot-1 } non sa chi sei perché non hai ancora eseguito l'accesso. senza un accesso, qui non c'è una riga per te.
-
 account.transparency.solstonemeaddressheldforeachjournal = l'indirizzo { $slot-1 } conservato per ogni diario, con la sua copia DNS pubblica rimossa dopo l'eliminazione
 
 account.transparency.solstoneservices = servizi di solstone
@@ -1986,8 +1927,6 @@ account.transparency.unverified = non verificata
 account.transparency.updated = aggiornato
 
 account.transparency.verified = verificata
-
-account.transparency.wedonthaveanythingaboutyou = non abbiamo niente su di te
 
 account.transparency.whenyouaskedforservicestartright = quando hai chiesto che un servizio partisse subito
 
@@ -2173,8 +2112,6 @@ account.backuperase.legacynokeybody = l'eliminazione con la chiave di ripristino
 
 account.backuperase.legacynokeysummary = perché qui non vedi l'opzione con la chiave di ripristino
 
-account.backuperase.listheading = backup che { $slot-1 } conserva
-
 account.backuperase.listleadmany = scegli un diario qui sotto per eliminare solo la sua copia cifrata. l'eliminazione di un backup lascia intatti gli altri backup, l'eventuale abbonamento al backup cifrato e i diari sui tuoi dispositivi.
 
 account.backuperase.listleadone = eliminare un backup rimuove solo quella copia cifrata. l'eventuale abbonamento al backup cifrato e il diario sui tuoi dispositivi restano intatti.
@@ -2225,11 +2162,7 @@ account.backuperase.proofpasskeyonlyintro = usa una passkey registrata prima del
 
 account.backuperase.rowdetailnostart = data di inizio non disponibile
 
-account.backuperase.rowdetailnostartseen = data di inizio non disponibile · ultimo contatto { $lastSeen }
-
 account.backuperase.rowdetailstarted = iniziato il { $startedDate }
-
-account.backuperase.rowdetailstartedseen = iniziato il { $startedDate } · ultimo contatto { $lastSeen }
 
 account.backuperase.rowerasearia = elimina il backup cifrato del diario { $instanceId }
 
@@ -2396,7 +2329,6 @@ account.services.privatenetworkfreelead = connettiti al tuo diario dal telefono 
 account.services.privatenetworkfreeturnonline = attiva o disattiva la rete privata nella vista rete del tuo diario. non serve accedere.
 
 account.backuperase.finishcheckstatus = non è stato possibile confermare se la richiesta sia andata a buon fine. ricarica questa pagina o controlla la tua pagina del backup cifrato prima di riprovare.
-account.billing.backtobilling = torna alla fatturazione
 account.billing.month = mese
 account.billing.permonthshort = mese
 account.billing.peryearshort = anno
