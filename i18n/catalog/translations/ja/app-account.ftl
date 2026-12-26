@@ -1480,7 +1480,7 @@ account.services.backupretentionlapsed = 暗号化バックアップの利用期
 
 account.services.backupretentionpaid = 暗号化バックアップのサブスクリプションを解約すると、請求が止まります。{ $slot-1 }は、利用期間の終了から30日間、暗号化バックアップを保存します。残すには、その30日の間にサブスクリプションをもう一度開始してください。30日を過ぎると、サインイン登録で{ $slot-2 }が保管しているすべての暗号化バックアップが削除されます。どちらの場合も、デバイス上のジャーナルはそのまま残ります。
 
-account.services.backupretentionpaidscout = 有料のサブスクリプションを解約すると、請求が止まります。無料で提供されるscoutとしてのアクセスがある間は、それが終了するまで、暗号化バックアップは有効なままです。バックアップを1個削除しても、請求は解約されません。
+account.services.backupretentionpaidscout = 有料のサブスクリプションを解約すると、請求が止まります。無料で提供されるscoutとしてのアクセスがある間は、それが終了するまで、暗号化バックアップは有効なままです。バックアップを1個削除しても、請求は止まりません。
 
 account.services.backupretentionscout = 承認済みのscoutである間は無料です。暗号化バックアップを1個削除しても、scoutとしてのアクセスはオンのままで、デバイス上のジャーナルはそのまま残ります。
 
@@ -2400,7 +2400,7 @@ account.transparency.nopasskeys = パスキーはありません。
 
 account.transparency.nosessions = セッションはありません。
 
-account.transparency.on = 日付:
+account.transparency.on = 日付
 
 account.transparency.operationaldnsverificationstate = DNSの動作検証の状態
 
@@ -2572,7 +2572,7 @@ account.transparency.stripeinvoicereference = { $slot-1 }の請求書の参照�
 
 account.transparency.stripesubscriptionreference = { $slot-1 }のサブスクリプションの参照番号
 
-account.transparency.structureiscommitmentwhatweholdfor = この仕組みそのものが約束です: sol pbcがサインイン登録について保持しているものはここに表示され、誰なのかがわからないときは、表示するものがありません。
+account.transparency.structureiscommitmentwhatweholdfor = この仕組みそのものが誓約です: sol pbcがサインイン登録について保持しているものはここに表示され、誰なのかがわからないときは、表示するものがありません。
 
 account.transparency.stuckalerted = 停滞を知らせた日
 
