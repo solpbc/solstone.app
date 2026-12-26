@@ -8,9 +8,9 @@ site.branddayground.date = 日付
 
 site.branddayground.dawn = 夜明け
 
-site.branddayground.dayground = 日中の背景
+site.branddayground.dayground = dayground
 
-site.branddayground.daygroundsolstone = 日中の背景 · { $slot-1 }
+site.branddayground.daygroundsolstone = dayground · { $slot-1 }
 
 site.branddayground.dusk = 日暮れ
 
@@ -40,9 +40,9 @@ site.branddayground.tablet = タブレット
 
 site.branddayground.thebrandsystem = ブランドシステム
 
-site.branddayground.thedaygroundissolstonesbackgroundthe = 日中の背景は、{ $slot-1 }の背景です。日中はロゴが画面を渡り、夜には星が現れます。仕様の全文、体験用デモ、エージェントが使えるファイルがあります。このページは、ほかの誰のサーバーからも何も読み込みません。
+site.branddayground.thedaygroundissolstonesbackgroundthe = daygroundは{ $slot-1 }の背景です。日中はロゴが画面を渡り、夜には星が現れます。仕様の全文、体験用デモ、エージェントが使えるファイルがあります。このページは、ほかの誰のサーバーからも何も読み込みません。
 
-site.branddayground.theplaygroundrunsthesameengineas = 体験用デモは、このサイトと同じエンジンで動きます。この速さは見るためのものです。実際のアプリでは、日中の背景は1分に1回動きます。
+site.branddayground.theplaygroundrunsthesameengineas = 体験用デモは、このサイトと同じエンジンで動きます。この速さは見るためのものです。実際のアプリでは、daygroundは1分に1回動きます。
 
 site.branddayground.thespec = 仕様
 
@@ -52,7 +52,7 @@ site.branddayground.timeofday = 1日の時刻
 
 site.branddayground.tryitdragthroughadayswitch = 試してみてください。ドラッグして1日を進めたり、画面を変えたり、ライトとダークを切り替えたり、場所と日付を選んだりできます。
 
-site.branddayground.usingthedayground = 日中の背景の使い方
+site.branddayground.usingthedayground = daygroundの使い方
 
 site.branddayground.watch = スマートウォッチ
 
@@ -296,7 +296,7 @@ site.brandlogo.stroke512 = 線幅 = √5 − 1/2
 
 site.brandlogo.symmetryd10 = 対称性 · D{ $slot-1 }10{ $slot-2 }
 
-site.brandlogo.tenpointscontaintwopentagonssobelongs = 10個の点には2つの五角形が含まれます。だからφは、シルエットに備わっています。
+site.brandlogo.tenpointscontaintwopentagonssobelongs = 10個の点には2つの五角形が含まれます。そのため、φはシルエットに備わっています。
 
 site.brandlogo.tenrays = 10本の光線
 
@@ -320,7 +320,7 @@ site.brandlogo.thedistinctringcenterline = 独立の輪の中心線
 
 site.brandlogo.theirrationaltermsshapethefieldtheir = 無理数の項が作図面を形づくり、その差は簡単な分数になります
 
-site.brandlogo.themathisthebalance = 数学が、そのまま釣り合いになる
+site.brandlogo.themathisthebalance = 数学が、そのまま釣り合いになります
 
 site.brandlogo.theonlyauthoredcontour = 手で作った唯一の輪郭
 
@@ -392,7 +392,7 @@ site.brandsystem.displaycomfortaabold = { $slot-1 }ディスプレイ{ $slot-2 }
 
 site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
 
-site.brandsystem.eveningthelogogoesdownatthe = 夕方: ロゴが右下へ沈む
+site.brandsystem.eveningthelogogoesdownatthe = 夕方: ロゴが右下へ沈みます
 
 site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = ロゴ以外に{ $slot-1 }を描くためのすべてです。いくつかの数値、限定したパレット、1種類の線の太さ、1つの線画、1つのパターンの面、そしてすべての物に共通する1つの規則です。ほとんどはロゴ自体の図形から来ています。線画は、デンバーの空から来ています。
 
@@ -430,19 +430,19 @@ site.brandsystem.midday = 日中
 
 site.brandsystem.middaythelogoatthetopof = 日中: 弧のいちばん高い位置にあるロゴ
 
-site.brandsystem.morningthelogocomesinatthe = 朝: ロゴが左上から入る
+site.brandsystem.morningthelogocomesinatthe = 朝: ロゴが左上から入ります
 
 site.brandsystem.numbers = 数値
 
 site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }物の上では、{ $slot-2 }線は先端を約3 mm過ぎたところで止まります。これは出発点の目安で、実物に合わせて調整します。場所を空けるためにパターンをくり抜くことはありません。
 
-site.brandsystem.onanobjectthesolarinstrumentclose = 物の上: 太陽の計器の拡大。線はロゴの先端を少し過ぎたところで止まる
+site.brandsystem.onanobjectthesolarinstrumentclose = 物の上: 太陽の計器の拡大。線はロゴの先端を少し過ぎたところで止まります
 
 site.brandsystem.onanobjectthewordcomesfrom = 物の上では、ワードマークは2つのロゴの組み合わせのどちらかから、アウトラインとして取ります。フォントで文字を打つことは決してありません。いつも小文字で、キャッチコピーや2つ目の書体を添えることは決してありません。どちらの組み合わせをどこに使うかとファイルは、{ $slot-1 }ブランドページ{ $slot-2 }にあります。
 
 site.brandsystem.onascreenkeeponeringradius = { $slot-1 }画面の上では、{ $slot-2 }ロゴの先端から輪の半径1つ分を空けてください。その内側に置けるのは地色だけです。
 
-site.brandsystem.onascreenthelogocrossesthe = 画面の上では、ロゴは1日をかけて画面を渡ります。それが{ $slot-1 }日中の背景{ $slot-2 }です。印刷した物や作った物では、そのうちの1つの瞬間を選びます。
+site.brandsystem.onascreenthelogocrossesthe = 画面の上では、ロゴは1日をかけて画面を渡ります。それが{ $slot-1 }dayground{ $slot-2 }です。印刷した物や作った物では、そのうちの1つの瞬間を選びます。
 
 site.brandsystem.onascreenthelogowitha = 画面の上: ロゴと、その先端から輪の半径1つ分だけ外側にある破線の円
 
@@ -474,9 +474,9 @@ site.brandsystem.thedrawingthesolarinstrument = 線画: 太陽の計器
 
 site.brandsystem.thefield = パターンの面
 
-site.brandsystem.thefieldatconstructiondoseinkoutlines = 輪郭のパターンの面: 細いひし形と太いひし形をインク色の輪郭線で描き、塗りはない
+site.brandsystem.thefieldatconstructiondoseinkoutlines = 輪郭のパターンの面: 細いひし形と太いひし形をインク色の輪郭線で描き、塗りはありません
 
-site.brandsystem.thefieldatfulldosethesame = 塗りのパターンの面: 同じひし形で、一部はgold、一部はorangeで塗ってある
+site.brandsystem.thefieldatfulldosethesame = 塗りのパターンの面: 同じひし形で、一部はgold、一部はorangeで塗ってあります
 
 site.brandsystem.thefieldistheothergraphicit = パターンの面は、もう1つの図柄です。ロゴ自体の角度から作った、細いひし形と太いひし形の2つでできています。決して繰り返さない並べ方で隙間なく敷き詰め、辺はすべて5つの方向に沿います。
 
@@ -490,7 +490,7 @@ site.brandsystem.thelogowiththesevenradiias = 7つの半径を円で、5つの�
 
 site.brandsystem.thenumbers = 数値
 
-site.brandsystem.thepaletteisclosedfourgroundstwo = パレットは限定しています。4つの地色、2つの描く色、2つの色調、1つの素材です。唯一の例外は{ $slot-1 }日中の背景のオーロラ{ $slot-2 }の緑と紫で、いちばん暗い時間帯にとどまります。
+site.brandsystem.thepaletteisclosedfourgroundstwo = パレットは限定しています。4つの地色、2つの描く色、2つの色調、1つの素材です。唯一の例外は{ $slot-1 }daygroundのオーロラ{ $slot-2 }の緑と紫で、いちばん暗い時間帯にとどまります。
 
 site.brandsystem.thereisonelineweightthehairline = 線の太さは1種類、細い線だけです。隣に置くロゴで測った輪の線幅の10分の1なので、線はいつも太陽と釣り合います。強調は色で表し、2つ目の太さを使うことは決してありません。
 
@@ -540,7 +540,7 @@ site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
 site.download.bundled = apple watchのアプリは、iphoneのアプリに付属しています。
 
-site.download.checkitsourstrustsolstoneapp = 私たちのものか確認: { $slot-1 }trust.{ $slot-2 }{ $slot-3 }では、mac、{ $slot-4 }、{ $slot-5 }向けのジャーナルのリリースを含め、私たちが公開している署名付きの記録を順に説明しています。{ $slot-6 }では、{ $slot-7 }apt、dnf、zypperのリポジトリ{ $slot-8 }が私たちのOpenPGP鍵 ({ $slot-9 }) で署名されています。{ $slot-10 }にあるそのASCII形式の公開鍵には、私たちのプラットフォームのリリース鍵 ({ $slot-12 }) で署名した{ $slot-11 }ファイルが付いています。
+site.download.checkitsourstrustsolstoneapp = 私たちのものか確認: { $slot-1 }trust.{ $slot-2 }{ $slot-3 }では、mac、{ $slot-4 }、{ $slot-5 }向けのジャーナルのリリースを含め、私たちが公開している署名付きの記録を順に説明しています。{ $slot-6 }では、{ $slot-7 }apt、dnf、zypperのリポジトリ{ $slot-8 }が私たちのOpenPGP鍵（{ $slot-9 }）で署名されています。{ $slot-10 }にあるそのASCII形式の公開鍵には、私たちのプラットフォームのリリース鍵（{ $slot-12 }）で署名した{ $slot-11 }ファイルが付いています。
 
 site.download.companions = スマートウォッチとブラウザの拡張機能
 
@@ -550,11 +550,11 @@ site.download.onyourphoneortabletsolstoneon = スマートフォンやタブレ�
 
 site.download.pair = スマートフォンのアプリとwear os用のアプリは、両方をGoogle Playから入手するか、両方を私たちから直接入手してください。
 
-site.download.signedbysolpbcminisignandopenpgp = { $slot-1 }が署名 ({ $slot-2 }とOpenPGP)。install.sh、apt、dnf、zypperが確認
+site.download.signedbysolpbcminisignandopenpgp = { $slot-1 }が署名（{ $slot-2 }とOpenPGP）。install.sh、apt、dnf、zypperが確認
 
-site.download.signedbysolpbcminisignandopenpgpx26b6f31f = { $slot-1 }が署名 ({ $slot-2 }とOpenPGP)
+site.download.signedbysolpbcminisignandopenpgpx26b6f31f = { $slot-1 }が署名（{ $slot-2 }とOpenPGP）
 
-site.download.takesinwhatyoushare = tmuxのセッションも含めて、共有したものを受け取る
+site.download.takesinwhatyoushare = tmuxのセッションも含めて、共有したものを受け取ります
 
 site.download.x64notyettestedonarm64 = x64{ $slot-1 }arm64ではまだテストしていません{ $slot-2 }
 
@@ -568,7 +568,7 @@ site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }それぞれ
 
 site.features.acalleachlinewithwhosaid = 通話。各行に、話した人が付いています。
 
-site.features.acallwitheachlineattributed = 通話。各行に話者が付いている
+site.features.acallwitheachlineattributed = 通話。各行に話者が付いています
 
 site.features.aconnectedagentcansuggestacorrection = 間違いがあるとき、接続中のエージェントは{ $slot-1 }修正{ $slot-2 }を提案できます。誰がその行を話したか、実際に何が起きたか、または2人が同じ人物であることについてです。それぞれの提案は、エージェントの名前とともに"提案"で待ち、承認するまで何も変わりません。
 
@@ -586,15 +586,15 @@ site.features.afteracorrectionthesummaryrewrittenand = 修正したあと: 要�
 
 site.features.afteryourandroidphonerestartsthesolstone = { $slot-1 }スマートフォンが再起動したあと、{ $slot-2 }アプリは、通知がタップされるのを待ちます。スマートフォンのバックアップにも、新しいスマートフォンへの移行にも、まだジャーナルに届いていないものは含まれません。
 
-site.features.agentrecordalt = ジャーナルにあるエージェントのアクティビティのページ。保存済みと提供済みのリクエストの件数と、{ $slot-1 }のリクエストの一覧が表示されている
+site.features.agentrecordalt = ジャーナルにあるエージェントのアクティビティのページ。保存済みと提供済みのリクエストの件数と、{ $slot-1 }のリクエストの一覧が表示されています
 
-site.features.agentrecordbody = ジャーナルは、接続中の各エージェントが何を求め、それぞれのリクエストがどう終わったかの記録を残します。提供した内容をコピーすることはありません。
+site.features.agentrecordbody = ジャーナルは、接続中の各エージェントが何を求め、それぞれのリクエストがどう終わったかの記録を残します。渡した内容をコピーすることはありません。
 
 site.features.agentrecordcap = 接続中のエージェントからのリクエストはすべて、どう終わったかとともにログに残ります。
 
 site.features.agentrecordhead = エージェントのすべてのリクエストの記録
 
-site.features.agentrecordpeek = ジャーナルで見てみる: エージェントのアクティビティの記録。リクエストと、それぞれがどう終わったかが表示されている
+site.features.agentrecordpeek = ジャーナルで見てみる: エージェントのアクティビティの記録。リクエストと、それぞれがどう終わったかが表示されています
 
 site.features.agents = エージェント
 
@@ -614,17 +614,17 @@ site.features.alocalmodelonyourowncomputerx75dfb35e = 自分のコンピュー�
 
 site.features.alwaysencryptedintransit = 転送中は常に暗号化されます。
 
-site.features.alwaysencryptedintransitwhatadevice = 転送中は常に暗号化されます。デバイスが受け取ったものは、ジャーナルが保管を確認するまで、そのデバイスに残ります。
+site.features.alwaysencryptedintransitwhatadevice = 転送中は常に暗号化されます。デバイスが受け取ったものは、ジャーナルが受け取りを確認するまで、そのデバイスに残ります。
 
 site.features.amapofyourdaysthatnever = 地図サービスに決して問い合わせない、日々の地図{ $slot-1 }#{ $slot-2 }
 
 site.features.ameetingssummaryrewrittenaftera.v2 = 修正したあとに書き直され、{ $slot-1 }自分で修正{ $slot-2 }の印が付いた会議の要約
 
-site.features.ameetingtranscripteachlinewithwho = 会議の文字起こし。各行に、話した人が付いている
+site.features.ameetingtranscripteachlinewithwho = 会議の文字起こし。各行に、話した人が付いています
 
 site.features.amisheardnamecanstillfindthe = 聞き間違えた名前でも、その人を見つけられます{ $slot-1 }#{ $slot-2 }
 
-site.features.anagentsmemoriesinthejournal.v2 = ジャーナルにあるエージェントの記憶。それぞれに削除ボタンが付いている
+site.features.anagentsmemoriesinthejournal.v2 = ジャーナルにあるエージェントの記憶。それぞれに削除ボタンが付いています
 
 site.features.androidwatchwhere = androidスマートウォッチ
 
@@ -638,7 +638,7 @@ site.features.annespageinthedemojournal = デモジャーナルにあるAnneの�
 
 site.features.anydevice = すべてのデバイス
 
-site.features.apersonspageinthejournal.v2 = ジャーナルにある、ある人のページ。その人のために選んだ写真が付いている
+site.features.apersonspageinthejournal.v2 = ジャーナルにある、ある人のページ。その人のために選んだ写真が付いています
 
 site.features.apictureattheminuteitwas = 撮った時刻に置かれた写真。
 
@@ -646,7 +646,7 @@ site.features.apictureinthejournalwithits = ジャーナルにある写真と、
 
 site.features.applehealthouraandstravashownas = Apple Health、Oura、{ $slot-1 }、Garminのデータを、入ってきたままの形で表示します。平均や比較は表示しません。
 
-site.features.appsoutalt = { $slot-2 }用の{ $slot-1 }アプリのプライバシー設定。EdgeとFirefoxのプライベートウィンドウの設定が英語になっていて、パスワードマネージャーのアプリはデフォルトで除外され、タイトルのキーワードがある
+site.features.appsoutalt = { $slot-2 }用の{ $slot-1 }アプリのプライバシー設定。英語に設定したEdgeとFirefox向けのプライベートウィンドウの設定、デフォルトで除外されたパスワードマネージャーのアプリ、タイトルのキーワードがあります
 
 site.features.appsoutcap = よく知られているパスワードマネージャーのアプリは、最初から除外されています。動作中のアプリや、ウィンドウタイトルのキーワードを追加できます。
 
@@ -656,11 +656,11 @@ site.features.arecordingstaysonyourwristuntil = apple watch、androidスマー�
 
 site.features.asearchforromeo272matchesacross = デモジャーナルで"Romeo"を検索すると、いくつもの日から見つかります。
 
-site.features.atranscriptlinewithapossiblename = 文字起こしの1行。言葉の横に名前の候補が付いている
+site.features.atranscriptlinewithapossiblename = 文字起こしの1行。言葉の横に名前の候補が付いています
 
 site.features.backupsencryptedbeforetheyleave = 送り出す前に暗号化されるバックアップ{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = BlueskyまたはAtmosphereのアカウントを1つ以上接続すると、公開投稿、返信、引用、リポスト、いいね、Standard.siteの記事を取り込めます。サインインではアカウントを確認し、アカウントでの投稿や変更の許可は求めません。ジャーナルは、アカウントのホストから直接読み取ります。何かが保存される前に、どの種類を、どこまでさかのぼって取り込むかを選びます。接続を解除しても、すでにジャーナルにあるものは残ります。
+site.features.blueskybody = BlueskyまたはAtmosphereのアカウントを1つ以上接続すると、公開投稿、返信、引用、リポスト、いいね、Standard.siteの記事を取り込めます。サインインではアカウントを確認し、アカウントでの投稿や変更の許可は求めません。ジャーナルは、アカウントのサーバーから直接読み取ります。何かが保存される前に、どの種類を、どこまでさかのぼって取り込むかを選びます。接続を解除しても、すでにジャーナルにあるものは残ります。
 
 site.features.blueskyhead = BlueskyとAtmosphereの投稿
 
@@ -674,11 +674,11 @@ site.features.bydefaultaheadsetmicrophoneisused = デフォルトでは、ヘッ
 
 site.features.calendarsstartoff = カレンダーは最初はオフです{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のアーカイブ、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、"ダウンロード"または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のコレクション、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、"ダウンロード"または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
 
 site.features.checkingandleaving = 確認と、やめるとき
 
-site.features.chooseafolderonyourcomputerphone = コンピューター、スマートフォン、またはタブレットのフォルダを選ぶと、そこでの変更がすべてジャーナルに入ります。ノート、書類、スクリーンショット、写真など、選んだ種類のファイルは中身も入ります。mac、windows、linux、androidでは、写真のフォルダのうちどの写真を撮影した日に取り込むかを、ジャーナルに選ばせることもできます。ジャーナルから削除しても、フォルダには決して影響しません。
+site.features.chooseafolderonyourcomputerphone = コンピューター、スマートフォン、またはタブレットのフォルダを選ぶと、そこでの変更がすべてジャーナルに入ります。メモ、書類、スクリーンショット、写真など、選んだ種類のファイルは中身も入ります。mac、windows、linux、androidでは、写真のフォルダからどの写真を取り込んでそれぞれの撮影日に入れるかを、ジャーナルが選べるようにすることもできます。ジャーナルから削除しても、フォルダには決して影響しません。
 
 site.features.choosewhichappsarekeptout = 除外するアプリを選ぶ{ $slot-1 }#{ $slot-2 }
 
@@ -712,7 +712,7 @@ site.features.connectgmailoranotherimapmailbox = { $slot-1 }、個人用のOutlo
 
 site.features.connectgranolawithyourownpersonalapi = 自分の個人用のAPIキーで{ $slot-1 }を接続します。このキーは、{ $slot-2 }のBusinessとEnterpriseに付いています。会議は、文字起こし、要約、非公開のメモとともに入り、新しい会議と編集した会議も1時間以内に続きます。ジャーナルがこのキーを使うのは、{ $slot-3 }から会議を読み取るためだけです。
 
-site.features.deletearecordinganimportora = 録音、{ $slot-1 }インポートしたもの{ $slot-2 }、または時間帯を削除すると、ゴミ箱に入ります。時間帯を削除すると、その間のものがすべて対象になります。ジャーナルは、残ったものをもとに、そのアクティビティと、該当する日と週の文章を書き直します。macと{ $slot-3 }では、ゴミ箱から消去するときに{ $slot-4 }バックアップ{ $slot-5 }からも削除して、復元しても戻らないようにすることもできます。
+site.features.deletearecordinganimportora = 録音、{ $slot-1 }インポートしたもの{ $slot-2 }、または時間帯を削除すると、ゴミ箱に入ります。時間帯を削除すると、その間のものがすべて対象になります。ジャーナルは、残ったものをもとに、そのアクティビティと、該当する日と週のまとめの文章を書き直します。macと{ $slot-3 }では、ゴミ箱から消去するときに{ $slot-4 }バックアップ{ $slot-5 }からも削除して、復元しても戻らないようにすることもできます。
 
 site.features.deletingreacheswhatwasmadefromit = 削除は、そこから作られたものにも及びます{ $slot-1 }#{ $slot-2 }
 
@@ -738,11 +738,11 @@ site.features.exportasanordinaryzip = 普通のZIPファイルとしてエクス
 
 site.features.fixwhospokeorwhathappenedonce = 誰が話したか、または何が起きたかを1回修正すると、ジャーナルのほかの部分もそれに従います。
 
-site.features.folderalt = Finderで開いたデモジャーナルのフォルダ。日付ごとのフォルダ、ストリームのディレクトリ、audio.flac、audio.jsonl、stream.jsonのファイルがある
+site.features.folderalt = Finderで開いたデモジャーナルのフォルダ。日付ごとのフォルダ、ストリームのディレクトリ、audio.flac、audio.jsonl、stream.jsonのファイルがあります
 
 site.features.foldercap = Finderで見たデモジャーナルの1日: 日付ごとのフォルダと、ディスク上のオープン形式のファイル。
 
-site.features.folderpeek = ジャーナルで見てみる: Finderで開いたデモジャーナルのフォルダ。日付ごとのディレクトリとオープン形式のファイルがある
+site.features.folderpeek = ジャーナルで見てみる: Finderで開いたデモジャーナルのフォルダ。日付ごとのディレクトリとオープン形式のファイルがあります
 
 site.features.foldersyouchoosecomein = 選んだフォルダがジャーナルに入ります{ $slot-1 }#{ $slot-2 }
 
@@ -870,21 +870,21 @@ site.features.seeeachlayer = 層ごとに見る →
 
 site.features.seehoweachsolstoneappdoesthese = 各{ $slot-1 }アプリでの動きを、デバイス別に見る →
 
-site.features.seeitinajournalacall = ジャーナルで見てみる: 通話。各行に話者が付いている
+site.features.seeitinajournalacall = ジャーナルで見てみる: 通話。各行に話者が付いています
 
 site.features.seeitinajournaladay.v2 = ジャーナルで見てみる: ジャーナルの地図に示した、ある日の場所
 
-site.features.seeitinajournalameeting = ジャーナルで見てみる: 会議の文字起こし。各行に、話した人が付いている
+site.features.seeitinajournalameeting = ジャーナルで見てみる: 会議の文字起こし。各行に、話した人が付いています
 
 site.features.seeitinajournalameetingx4ba371bb.v2 = ジャーナルで見てみる: 修正したあとに書き直され、{ $slot-1 }自分で修正{ $slot-2 }の印が付いた会議の要約
 
-site.features.seeitinajournalanagent.v2 = ジャーナルで見てみる: ジャーナルにあるエージェントの記憶。それぞれに削除ボタンが付いている
+site.features.seeitinajournalanagent.v2 = ジャーナルで見てみる: ジャーナルにあるエージェントの記憶。それぞれに削除ボタンが付いています
 
-site.features.seeitinajournalaperson.v2 = ジャーナルで見てみる: ジャーナルにある、ある人のページ。その人のために選んだ写真が付いている
+site.features.seeitinajournalaperson.v2 = ジャーナルで見てみる: ジャーナルにある、ある人のページ。その人のために選んだ写真が付いています
 
 site.features.seeitinajournalapicture = ジャーナルで見てみる: ジャーナルにある写真と、そのキャプション
 
-site.features.seeitinajournalatranscript = ジャーナルで見てみる: 文字起こしの1行。言葉の横に名前の候補が付いている
+site.features.seeitinajournalatranscript = ジャーナルで見てみる: 文字起こしの1行。言葉の横に名前の候補が付いています
 
 site.features.seeitinajournalclaudeconnected = ジャーナルで見てみる: 接続中の{ $slot-1 }と、見せるデータの種類
 
@@ -922,13 +922,13 @@ site.features.sharinghead = 選んだ人と体験を共有
 
 site.features.show = 表示
 
-site.features.sitesalt = { $slot-1 }の拡張機能の、除外するサイトの一覧。bank.example.comとmail.google.comが除外されている
+site.features.sitesalt = { $slot-1 }の拡張機能の、除外するサイトの一覧。bank.example.comとmail.google.comが除外されています
 
 site.features.sitescap = { $slot-1 }の拡張機能では、どのサイトでも除外でき、いつでも除外をやめられます。
 
 site.features.sitespeek = { $slot-1 }の拡張機能で見てみる: 除外するサイトの設定
 
-site.features.solpbcrunsityourjournalverifies = { $slot-1 }が運営します。ジャーナルは、送る前に公開済みのビルドを検証し、確認が完了できない場合は何も送りません。内容は保持されず、人が確認することはなく、学習には何も使われません。
+site.features.solpbcrunsityourjournalverifies = { $slot-1 }が運営します。ジャーナルは、送る前に公開済みのビルドを検証し、確認を完了できない場合は何も送りません。内容は保持されず、人が確認することはなく、学習には何も使われません。
 
 site.features.somanycapabilitiessearchorfilterby = 数多くの機能があります。検索するか、デバイスで絞り込んでください
 
@@ -960,7 +960,7 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "これは違います"�
 
 site.features.theaudiowhatyourjournalrecognizedin = 音声、ジャーナルがその中で認識した内容、ジャーナルの要約、自分で加えた修正は、別々のものとして残ります。
 
-site.features.thedemojournals2025asa.v2 = デモジャーナルの2025年を日ごとに並べたグリッド。各日の色は、その日にあるアクティビティの件数を示す
+site.features.thedemojournals2025asa.v2 = デモジャーナルの2025年を日ごとに並べたグリッド。各日の色は、その日にあるアクティビティの件数を示します
 
 site.features.thedemojournalsuniquemark = デモジャーナル固有のしるし。
 
@@ -986,7 +986,7 @@ site.features.thejournalsnetworkpageyourown.v2 = ジャーナルのネットワ�
 
 site.features.thejournalsretentionsettings.v2 = ジャーナルの保持設定
 
-site.features.thejournalssummaryofwednesday22.v2 = デモジャーナルの10月22日水曜日についてのジャーナルの要約。その下に夜のアクティビティがある
+site.features.thejournalssummaryofwednesday22.v2 = デモジャーナルの10月22日水曜日についてのジャーナルの要約。その下に夜のアクティビティがあります
 
 site.features.thejournalsthinkingpagelocalactive.v2 = ジャーナルの思考ページ: ローカルは使用中、コンフィデンシャル処理と自分のモデルはオフ
 
@@ -994,7 +994,7 @@ site.features.thejournalsthinkingpagewithlocal.v2 = ジャーナルの思考ペ�
 
 site.features.theleaveoutothervoicessetting = "ほかの人の声を含めない"の設定
 
-site.features.theleaveoutothervoicessettingswitched = "ほかの人の声を含めない"の設定。オフになっている
+site.features.theleaveoutothervoicessettingswitched = "ほかの人の声を含めない"の設定。オフになっています
 
 site.features.thelist = 一覧
 
@@ -1020,7 +1020,7 @@ site.features.thewaysanagentreachesthejournal = エージェントがジャー�
 
 site.features.thewaysin = 接続する方法。
 
-site.features.theweekof30novemberinthe = デモジャーナルの11月30日の週。各日から1つずつの記憶がある
+site.features.theweekof30novemberinthe = デモジャーナルの11月30日の週。各日から1つずつの記憶があります
 
 site.features.theweekof30novemberonememory = 11月30日の週。各日から1つずつの記憶。
 
@@ -1164,7 +1164,7 @@ site.featurescustody.checksitsowncopyagain = 自分のコピーをもう一度�
 
 site.featurescustody.eachfilegoestoyourjournalwith = 各ファイルが、フィンガープリントとともにジャーナルに送られます。
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = デバイスは、{ $slot-1 }で各ファイルのフィンガープリントを作ります。ジャーナルは、すべてのファイルをフィンガープリントと照合してから、可能なら書き込みます。そして、ファイルごとに3つの状態のどれかを報告します。{ $slot-2 }、{ $slot-3 }（まったく同じファイルがすでにあった）、または{ $slot-4 }です。デバイスがコピーを削除できるのは、最初の2つの場合だけです。その前に、デバイスは、自分のファイルが送ったフィンガープリントと今も一致することを確認します。
+site.featurescustody.eachfileisfingerprintedwithsha256 = デバイスは、{ $slot-1 }で各ファイルのフィンガープリントを作ります。ジャーナルは、すべてのファイルをフィンガープリントと照合してから、可能なら書き込みます。そして、ファイルごとに3つの状態のどれかを報告します。{ $slot-2 }、{ $slot-3 }（まったく同じファイルがすでにありました）、または{ $slot-4 }です。デバイスがコピーを削除できるのは、最初の2つの場合だけです。その前に、デバイスは、自分のファイルが、送ったフィンガープリントと今も一致することを確認します。
 
 site.featurescustody.eachfiletheapptakesinwaits = アプリが受け取った各ファイルは、ジャーナルが確認するまでコンピューターで待機します。
 
