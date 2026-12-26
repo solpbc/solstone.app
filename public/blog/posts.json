@@ -1,5 +1,33 @@
 [
   {
+    "title": "stay in the conversation, right from your wrist",
+    "slug": "solstone-on-your-watch",
+    "date": "2026-12-26",
+    "author": "jer & extro",
+    "description": "day 13 of 24 days of solstone: put your phone away, press start on your apple watch, wear os watch, or Garmin, and let the conversation find its way into your journal.",
+    "tags": [
+      "solstone",
+      "apple-watch",
+      "wear-os",
+      "garmin",
+      "watch",
+      "holiday-series"
+    ],
+    "word_count": 1946,
+    "reading_time": 10,
+    "unlisted": false,
+    "inline_images": [
+      "254055fc2972beffeb8aa0d41ccf8fd467da021d92548700c9726a24ebe6b99f.webp",
+      "592ec41eec8b45f4e72b6faec4d4990e9d67715c39c83f8e84379ccabc87f9bf.webp",
+      "77b7dfc46bc98fce75a54d900e8a056646f9936834fd3c97d71b9f479473c903.webp",
+      "8f8bc2a8d671c24c788a9d2d76d8529f7c8368577a297bc37a5923435874e89a.webp",
+      "bb7054b390e1fbefbab538f889d433cb652b02940c7203c8eb22d4bf58bd70d9.webp",
+      "d162ad3062567a22670fa8188eb957352e30daa82ebc74b2159c7ad7041bbc53.webp"
+    ],
+    "atproto_rkey": "3n5ljckh54icx",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5ljckh54icx"
+  },
+  {
     "title": "share the moments you loved with family and friends",
     "slug": "share-an-experience",
     "date": "2026-12-25",
