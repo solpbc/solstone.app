@@ -15,6 +15,7 @@ const AUTONYMS = {
   'es-419': 'español (Latinoamérica)',
   fr: 'français',
   hi: 'हिन्दी',
+  id: 'Bahasa Indonesia',
   it: 'italiano',
   my: 'မြန်မာ',
   'pt-BR': 'português (Brasil)',
@@ -257,6 +258,7 @@ export function renderHreflangTags(route, packaged = PACKAGED_LOCALES, indent = 
 
 const PICKER_LOCALE_ORDER = [
   'en-US',
+  'id',
   'de',
   'es-419',
   'fr',

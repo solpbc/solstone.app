@@ -12,6 +12,7 @@ const AUTONYMS = Object.freeze({
   'es-419': 'español (Latinoamérica)',
   fr: 'français',
   hi: 'हिन्दी',
+  id: 'Bahasa Indonesia',
   it: 'italiano',
   my: 'မြန်မာ',
   'pt-BR': 'português (Brasil)',
@@ -68,6 +69,7 @@ export function localeDir(locale = accountLocale()) {
 
 const PICKER_LOCALE_ORDER = [
   'en-US',
+  'id',
   'de',
   'es-419',
   'fr',
