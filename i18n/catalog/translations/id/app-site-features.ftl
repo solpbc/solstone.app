@@ -770,7 +770,7 @@ site.features.importtitle = LinkedIn dan Messenger
 
 site.features.ittakesinthewordsona.v2 = ekstensi ini menerima kata-kata di halaman dan perubahannya, dan semuanya masuk ke jurnal Anda. ekstensi ini membuang kata pencarian dan detail masuk dari alamat web, dan tidak pernah berjalan di jendela pribadi.
 
-site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Indonesia, Thai, Hindi, Telugu, Burma, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di windows, linux, iphone, ipad, atau android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
+site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Indonesia, Thai, Hindi, Telugu, Burma, Jepang, Korea, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di windows, linux, iphone, ipad, atau android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
 
 site.features.languageshead = solstone dalam bahasa Anda
 

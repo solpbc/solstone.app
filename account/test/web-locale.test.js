@@ -900,16 +900,22 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
 });
 
 describe('the services Terms in the reader\'s language', () => {
-  const HEADING_NOTICE = /\n<p class="disclosure english-notice"[^>]*>[\s\S]*?<\/p>/;
+  const HEADING_NOTICE = /\n<p class="disclosure english-notice"[^>]*>([\s\S]*?)<\/p>/;
+  const CONTENTS_SUMMARY = /(<details class="terms-links"><summary>)[\s\S]*?(<\/summary>)/;
   const read = (locale) => withRequestLocale({ locale }, () => {
     const page = renderServicesTerms();
     const [, main, footer] = page.match(/<main[^>]*>([\s\S]*)(<footer[\s\S]*<\/footer>)/);
+    const [, doc] = main.match(/(<div(?: lang="en")?><span id="content"[\s\S]*<\/div>)\s*$/);
+    const headingNoticeMatch = main.match(HEADING_NOTICE);
     return {
       translated: termsTranslated(),
       title: page.match(/<title>(.*?)<\/title>/)[1],
       heading: main.match(/<h1>(.*?)<\/h1>/)[1],
-      underHeading: HEADING_NOTICE.test(main),
-      text: main.replace(HEADING_NOTICE, ''),
+      underHeading: headingNoticeMatch !== null,
+      headingNotice: headingNoticeMatch ? headingNoticeMatch[1].replace(/<\/?a[^>]*>/g, '') : '',
+      // Compare the Terms document itself; page navigation chrome (back link, language picker,
+      // and the "on this page" toggle label) is intentionally localized even when Terms stay English.
+      text: doc.replace(CONTENTS_SUMMARY, '$1$2'),
       footer: footer.replace(/<\/?a[^>]*>/g, ''),
       full: htmlText('account.portal.english.notice'),
       withTerms: htmlText('account.portal.english.notice.withterms'),
@@ -938,7 +944,8 @@ describe('the services Terms in the reader\'s language', () => {
       expect(page.title).toBe(en.title);
       expect(page.text).toBe(en.text);
       expect(page.underHeading).toBe(true);
-      expect(page.footer).toContain(page.full);
+      expect(page.headingNotice).toContain(page.full);
+      expect(page.footer).not.toContain('english-notice');
     }
   });
 });

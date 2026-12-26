@@ -206467,85 +206467,85 @@
     },
     {
       "id": "site.features.languagesbody",
-      "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+      "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
         {
           "locale": "de",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "es-419",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "fr",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "hi",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "id",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "it",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "ja",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "ko",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "my",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "pt-BR",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "te",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "th",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
         {
           "locale": "zh-Hans",
-          "source": "6bff1bb5d6de779d94baec34502d38684953b401a4ca0fd4d7fc0c52eb486249",
+          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
@@ -214035,7 +214035,7 @@
     },
     {
       "id": "site.features.storebuilds",
-      "source": "36f2fa7d5a5a18339ea474186961c5006eaf5897423754e395e394fa908f395f",
+      "source": "8fa7a9129d703b7ed8029748a174674a76b1f8e7f1a576b7095f5e83271bab0c",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

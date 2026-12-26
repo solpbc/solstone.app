@@ -3962,7 +3962,7 @@ site.features.lunchmoneybody = connect Lunch Money with your own API token and c
 site.features.codingsessionshead = your Claude Code and Codex sessions
 site.features.codingsessionsbody = what you typed in Claude Code or Codex comes into your journal with the reply before it, and so does each session's last reply. import your existing history once, or keep the source on for new sessions too. tool output and non-interactive sessions stay out.
 site.features.languageshead = solstone in your language
-site.features.languagesbody = English, Latin American Spanish, Brazilian Portuguese, German, Italian, French, Indonesian, Thai, Hindi, Telugu, Burmese and Simplified Chinese. the apps, websites and browser extension follow your device's or browser's language, and your journal follows it when opened from the journal app, the solstone command, or the solstone app on windows, linux, iphone, ipad or android. in settings, you can choose any of these except Burmese for your journal's summaries, and transcription covers English and many European languages.
+site.features.languagesbody = English, Latin American Spanish, Brazilian Portuguese, German, Italian, French, Indonesian, Thai, Hindi, Telugu, Burmese, Japanese, Korean and Simplified Chinese. the apps, websites and browser extension follow your device's or browser's language, and your journal follows it when opened from the journal app, the solstone command, or the solstone app on windows, linux, iphone, ipad or android. in settings, you can choose any of these except Burmese for your journal's summaries, and transcription covers English and many European languages.
 
 site.pageinstall.codingagentskill.v2 = { $slot1 }coding-agent skill:{ $slot2 } on mac, { $slot3 }, and { $slot4 }, setup installs the { $slot5 } skill in { $slot6 }, { $slot7 }, { $slot8 }, and { $slot9 } wherever an agent folder exists. journal startup refreshes it and adds it for newly configured agents, while leaving it gone if you uninstall or remove it. the skill guides your agent to connect over { $slot10 } with your approval in the agents view. on { $slot11 } and { $slot12 } (or in the journal app's admin terminal on a mac), run { $slot13 } to check whether local { $slot14 } is ready and print local setup commands, or { $slot15 } to inspect installed skills.
 
@@ -4163,7 +4163,7 @@ site.features.tilebody = an agent can suggest a tile for your journal. you decid
 site.features.importtitle = LinkedIn and Messenger
 site.features.importbody = open imports in your journal. choose LinkedIn for your LinkedIn export or Facebook for the Messenger chats in your Facebook export, then upload the ZIP.
 site.features.sharingguide = how sharing works
-site.features.storebuilds = on iphone and ipad, Brazilian Portuguese is in TestFlight. the App Store version doesn't have it yet.
+site.features.storebuilds = on iphone and ipad, a newly added language comes to TestFlight first, so the App Store version may not have it yet.
 site.features.watchbuilds = the direct download for wear os may be ahead of Google Play.
 site.integrate.choices = for the solstone plugin in ChatGPT, you'll need a solstone.me address. you can also connect ChatGPT or Claude on the web through your own domain. if your agent runs on the same computer as your journal, you can connect directly.
 site.integrate.activity = action

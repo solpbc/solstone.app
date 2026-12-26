@@ -14,6 +14,8 @@ const AUTONYMS = Object.freeze({
   hi: 'हिन्दी',
   id: 'Bahasa Indonesia',
   it: 'italiano',
+  ja: '日本語',
+  ko: '한국어',
   my: 'မြန်မာ',
   'pt-BR': 'português (Brasil)',
   te: 'తెలుగు',
@@ -80,6 +82,8 @@ const PICKER_LOCALE_ORDER = [
   'th',
   'my',
   'zh-Hans',
+  'ja',
+  'ko',
 ];
 
 export function pickerLocales(packaged = PACKAGED_LOCALES) {
