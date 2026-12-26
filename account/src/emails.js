@@ -1,3 +1,4 @@
+import { portalSignInHref } from './enable.js';
 import { countText, t } from '../../i18n/account.mjs';
 
 import {
@@ -15,6 +16,7 @@ import { collectOwnerRelayExport, relayExpectedInstanceIds } from './owner-expor
 import {
   bumpAccountEmailVerificationAttempts,
   bumpRateBucket,
+  getRateBucketCount,
   findAccountEmailByAddressHash,
   findAccountEmailById,
   findEmailEligibilityByHash,
@@ -152,10 +154,18 @@ export async function handleVerifyEmailGet(req, env) {
     accountId: guard.session.account_id,
     addressLowerHash,
   });
+  // All add attempts have the same redirect. Only disclose service-wide and
+  // sign-in-wide conditions here, never a result tied to another owner's address.
+  const rateKey = await hashKey(rateBucketFamily('add_email_per_day').scope, guard.session.account_id, env);
+  const capped = await getRateBucketCount(env.DB, rateKey, DAY_MS, guard.nowMs) > ADD_EMAIL_DAY_LIMIT;
+  const deliveryError = env.EMAIL_PATH_DISABLED === 'true'
+    ? t('account.export.emailverificationcouldntstart')
+    : capped ? t('account.passkey.toomanyattemptstryagainlater') : '';
   return signedInHtml(renderEmailVerify({
     address: addressLower,
     addressInputValue: '',
-    error: '',
+    error: deliveryError,
+    canResend: !deliveryError,
     alreadyVerified: row?.verified_at != null,
     menu,
   }));
@@ -270,7 +280,7 @@ export async function handleTransparency(req, env) {
   const nowMs = Date.now();
   const session = await getValidSession(req, env, nowMs);
   if (!session) {
-    return signedInHtml(renderTransparency({ signedIn: false }));
+    return signedInHtml(renderTransparency({ signedIn: false, signInHref: await portalSignInHref(env, '/transparency') }));
   }
 
   const accountId = session.account_id;
@@ -301,6 +311,7 @@ export async function handleTransparency(req, env) {
   const passkeys = passkeyRows.map(transparencyPasskeyRow);
 
   return signedInHtml(renderTransparency({
+    nowMs,
     accountId,
     accountCreatedAt: account?.created_at ?? null,
     lastSigninAt: account?.last_signin_at ?? null,
@@ -378,8 +389,9 @@ async function emailViewRow(row, env, nowMs) {
   const badge = row.is_primary ? 'primary' : verified ? 'verified' : 'unverified';
   return {
     id: row.id,
-    address,
-    encodedAddress: encodeURIComponent(address),
+    address: address ?? t('account.services.notavailable'),
+    addressAvailable: address !== null,
+    encodedAddress: address === null ? '' : encodeURIComponent(address),
     badge,
     addedText: t('account.emails.added', { date: formatDate(row.created_at) }),
     expiryText: badge === 'unverified' ? codeExpiryText(row.verification_expires_at, nowMs) : '',
@@ -387,7 +399,7 @@ async function emailViewRow(row, env, nowMs) {
 }
 
 async function transparencyEmailRow(row, env) {
-  let address = '<decrypt failed>';
+  let address = t('account.services.notavailable');
   try {
     address = await decryptEmail(row.address_encrypted, env);
   } catch {
@@ -407,7 +419,7 @@ async function transparencySessionRow(row, env) {
     try {
       ipLabel = truncateIp(await decryptEmail(row.last_ip_encrypted, env));
     } catch {
-      ipLabel = '<decrypt failed>';
+      ipLabel = t('account.services.notavailable');
       await logTransparencyDecryptFailed(env, row.id_hash, DECRYPT_KIND_IP);
     }
   }
@@ -434,7 +446,7 @@ async function decryptStoredValue(encryptedValue, env) {
   try {
     return await decryptEmail(encryptedValue, env);
   } catch {
-    return '<decrypt failed>';
+    return null;
   }
 }
 

@@ -29,7 +29,7 @@ describe('spb encrypted backup billing', () => {
     const response = await worker.fetch(new Request('https://services.solstone.app/services/backup'), makeTestEnv());
 
     expect(response.status).toBe(303);
-    expect(response.headers.get('Location')).toBe('/');
+    expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=/);
     expect(response.headers.get('Cache-Control')).toBe('no-store');
   });
 
@@ -56,8 +56,9 @@ describe('spb encrypted backup billing', () => {
     });
     const active = await get('/services/backup?checkout=success', testEnv, session.cookie);
     const activeHtml = await active.text();
-    expect(activeHtml).toContain('payment received. it can take a moment to show up here.');
-    expect(activeHtml).toContain('your encrypted backup is on');
+    expect(activeHtml).not.toContain('payment received. it can take a moment to show up here.');
+    expect(activeHtml).toContain('covered</span> encrypted backup');
+    expect(activeHtml).not.toContain('your encrypted backup is on');
     expect(activeHtml).toContain('renews on 2027-01-15 at $48, plus any sales tax');
     expect(activeHtml).not.toContain('paid through');
     expect(activeHtml).toContain('action="/services/backup/portal"');
@@ -100,7 +101,7 @@ describe('spb encrypted backup billing', () => {
     const pastDueHtml = await pastDue.text();
     expect(pastDueHtml).toContain("your last payment didn't go through");
     expect(pastDueHtml).toContain('data-backup-retention="paid"');
-    expect(pastDueHtml).toContain('no charge made.');
+    expect(pastDueHtml).not.toContain('no charge made.');
     expect(pastDueHtml).toContain('billing management is available after encrypted backup starts.');
   });
 
@@ -118,7 +119,7 @@ describe('spb encrypted backup billing', () => {
 
     const html = await (await get('/services/backup', testEnv, session.cookie)).text();
 
-    expect(html).toContain('scheduled to turn off on 2027-01-15');
+    expect(html).toContain('scheduled to turn off on 2027-01-14');
     expect(html).toContain('action="/services/backup/portal"');
     expect(html).not.toContain('action="/services/backup/cancel"');
     expect(html).toContain('data-backup-retention="paid"');

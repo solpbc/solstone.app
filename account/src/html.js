@@ -33,11 +33,11 @@ import { backupReclaimJs } from './inline/backup-reclaim.js';
 import { enrollJs } from './inline/passkey-enroll.js';
 import { codeRequestJs } from './inline/code-request.js';
 import { landingJs } from './inline/passkey-landing.js';
-import { supportDraftJs } from './inline/support-draft.js';
+import { clearSupportDraftJs, supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
 import { SPP_SERVICE_PATH } from './spp-service.js';
 import { KEY_FACTS_PAGE_HEADING, keyFactsLines, keyFactsPlanLines, keyFactsSharedLines } from './rules-words.js';
-import { formatLongDate, formatMomentUtc } from './withdrawal-rules.js';
+import { lastServiceSeconds, formatLongDate, formatMomentUtc } from './withdrawal-rules.js';
 
 // The cancel function's path, as cancel-contract.js serves it.
 const CANCEL_CONTRACT_PATH_HTML = '/billing/cancel-contract';
@@ -88,7 +88,10 @@ function brandbar() {
 // What is still in English. Where the Terms are translated, the line stops naming them.
 const englishNoticeText = () => htmlText(termsTranslated()
   ? 'account.portal.english.notice.withterms'
-  : 'account.portal.english.notice');
+  : 'account.portal.english.notice').replace('support.solstone.app', () => {
+    const lang = explicitLocaleSlug();
+    return `<a href="https://support.solstone.app/${lang ? '?lang=' + escAttr(lang) : ''}">support.solstone.app</a>`;
+  });
 
 // During an active deletion, a session only reaches /account/delete* and, while
 // the hold is open, the export carve-out (getValidSession). Portal links that
@@ -129,10 +132,10 @@ function languagePicker({ pickerHref = null } = {}) {
   return `<details class="lang-picker"><summary>${PICKER_GLOBE_SVG}<span class="sr-only">${htmlText('account.portal.language.label')}: </span><span lang="${escAttr(currentLang)}">${esc(currentAutonym)}</span></summary><nav aria-label="${attrText('account.portal.language.label')}"><ul>${resetItem}${items}</ul></nav></details>`;
 }
 
-function footer({ deletionActive = false, showPicker = true, pickerHref = null } = {}) {
+function footer({ terms = false, deletionActive = false, showPicker = true, pickerHref = null } = {}) {
   const portalLinks = deletionActive ? '' : '<a href="/transparency">' + htmlText('account.deletion.datatransparency') + '</a><a href="/support">' + htmlText('account.portal.support') + '</a>';
   const picker = showPicker ? languagePicker({ pickerHref }) : '';
-  const notice = accountLocale() === 'en-US'
+  const notice = !terms || !termsTranslated() || accountLocale() === 'en-US'
     ? ''
     : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${englishNoticeText()}</p>`;
   return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${picker}${notice}</footer>`;
@@ -162,7 +165,7 @@ export function topbar({ email = null, lastSignInAt = null, now = null, deletion
   ${home}
   <details class="usermenu">
     <summary aria-label="${attrText('account.portal.menu')}"><span class="avatar">${avatar}</span>${CARET_SVG}</summary>
-    <div class="menu" role="menu">
+    <div class="menu">
       ${head}
       ${links}
       <div class="sep"></div>
@@ -177,8 +180,8 @@ function brandlock() {
   return `<p class="brandlock"><span class="dot"></span>${htmlText('account.portal.yourjournalisalwaysprivateonlyyours')}</p>`;
 }
 
-function brandbarSignin() {
-  return `<div class="topbar"><a class="home" href="/">${MARK_SVG}<span class="wordmark">solstone</span></a><a href="/?signin" style="color:var(--orange-text-aa);font-weight:600;text-decoration:none">${htmlText('account.portal.signin')}</a></div>`;
+function brandbarSignin(href = '/?signin') {
+  return `<div class="topbar"><a class="home" href="/">${MARK_SVG}<span class="wordmark">solstone</span></a><a href="${escAttr(href)}" style="color:var(--orange-text-aa);font-weight:600;text-decoration:none">${htmlText('account.portal.signin')}</a></div>`;
 }
 
 function row(href, ic, title, desc, trail) {
@@ -190,11 +193,26 @@ function pill(kind, label) {
   return `<span class="pill ${kind}"><span class="dot"></span>${label}</span>`;
 }
 
+// Mark English fallbacks until the reviewed translations are available.
+function guidance(name, values) {
+  const key = 'account.guidance.' + name;
+  const text = t(key, values);
+  const fallback = accountLocale() !== SOURCE_LOCALE && text.replace(/[\u2066-\u2069]/g, '') === enT(key, values);
+  return fallback ? `<span lang="en">${esc(text)}</span>` : esc(text);
+}
+
+function scoutBenefits() {
+  return `${guidance('scout')} <a href="/billing">${htmlText('account.billing.billing')}</a>`;
+}
+
 function beat(ic, t, d) {
   return `<div class="beat">${ic.replace('class="ic"', 'class="ic bi"')}<div><p class="bt">${t}</p><p class="bd">${d}</p></div></div>`;
 }
 
 export function layout({ title, body, afterMain = '', showFooter = true, showPicker = true, pickerHref = null, mainClass = '', deletionActive = false }) {
+  const heading = body.search(/<h1[ >]/);
+  const jump = heading > 0 ? `<a class="page-jump" href="#content">↓ ${esc(title)}</a>` : '';
+  if (jump) body = body.slice(0, heading) + '<span id="content" tabindex="-1"></span>' + body.slice(heading);
   return `<!DOCTYPE html>
 <html lang="${htmlLang()}" dir="${localeDir()}">
 <head>
@@ -211,12 +229,13 @@ export function layout({ title, body, afterMain = '', showFooter = true, showPic
   <link rel="stylesheet" href="${PORTAL_CSS_HREF}">
 </head>
 <body>
+  ${jump}
   <div class="sunarc" id="sunarc" aria-hidden="true">
     <div class="sunarc-twilight"></div>
     <div class="sunarc-glow"></div>
     <div class="sunarc-sun">${MARK_SVG}</div>
   </div>
-  <main${mainClass ? ` class="${escAttr(mainClass)}"` : ''}>${body}${showFooter ? footer({ deletionActive, showPicker, pickerHref }) : ''}</main>
+  <main${mainClass ? ` class="${escAttr(mainClass)}"` : ''}>${body}${showFooter ? footer({ deletionActive, showPicker, pickerHref, terms: mainClass === 'terms' }) : ''}</main>
   ${afterMain}
   <script src="${SUNARC_JS_SRC}" defer></script>
 </body>
@@ -274,11 +293,11 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
 <p class="lead">${esc(subhead)}</p>
 <div id="passkey-error" class="error" hidden></div>
 ${codeRequestForm({ action: '/signin/start', csrf, turnstileSiteKey, resumeHtml, autocomplete: 'email webauthn', noCode, email, codeHref })}
-<p class="disclosure">${htmlText('account.signin.noanalyticsandnotrackingthisis')}</p>
-<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${portalEnglishNotice('margin-top:10px')}
+${resume.path === '/support' || resume.path?.startsWith('/support/') ? `<p class="disclosure"><a href="https://support.solstone.app/${explicitLocaleSlug() ? '?lang=' + escAttr(explicitLocaleSlug()) : ''}">support.solstone.app</a> · <a href="https://support.solstone.app/${explicitLocaleSlug() ? '?lang=' + escAttr(explicitLocaleSlug()) : ''}#send">${htmlText('account.support.openrequest')}</a></p>` : ''}
+<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${termsTranslated() ? '' : portalEnglishNotice('margin-top:10px')}
 <p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
-    afterMain: `${codeRequestScripts()}
-<script>${supportDraftJs()}</script><script>${landingJs()}</script>`,
+    afterMain: `<script>${supportDraftJs(resume.path === '/support' ? new URLSearchParams(resume.queryString).get('handoff') : null)}</script>
+${codeRequestScripts()}<script>${landingJs()}</script>`,
   });
 }
 
@@ -291,7 +310,8 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
     : '';
   const emailFieldHtml = email
     ? `<input type="hidden" name="email" value="${escAttr(email)}">`
-    : `<input type="email" name="email" value="${escAttr(emailInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
+    : `<label for="verify-email">${htmlText('account.emails.email')}</label>
+    <input id="verify-email" type="email" name="email" value="${escAttr(emailInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const newCodeHref = reclaim
     ? '/backup/reclaim?confirm'
     : `/?signin${next && nextSig ? `&next=${encodeURIComponent(next)}&next_sig=${encodeURIComponent(nextSig)}` : ''}`;
@@ -302,7 +322,7 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
     title: t('account.signin.verifyyourcode'),
     body: `${brandbar()}
 <h1>${htmlText('account.signin.verifyyourcode')}</h1>
-<p class="lead">${subhead}</p>
+${subhead ? `<p class="lead">${subhead}</p>` : ''}
 ${errorHtml}
 <div class="card">
   <form method="post" action="${reclaim ? '/backup/reclaim/verify' : '/signin/verify'}">
@@ -310,7 +330,7 @@ ${errorHtml}
     ${resumeHtml}
     ${emailFieldHtml}
     <label for="code">${htmlText('account.deletion.n6digitcode')}</label>
-    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code" autofocus required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
+    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code"${email ? ' autofocus' : ''} required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
     <button class="btn primary block" type="submit">${htmlText('account.signin.verify')}</button>
   </form>
 </div>
@@ -354,7 +374,7 @@ export function renderEnableScout() {
     title: t('account.scout.scout'),
     body: `${brandbar()}
 <h1>${htmlText('account.scout.scout')}</h1>
-<p class="lead">${htmlText('account.enable.scoutistesterprogramapprovedscoutscan')}</p>
+<p class="lead">${scoutBenefits()}</p>
 <div class="card">
   <h2>${htmlText('account.enable.continuewithscout')}</h2>
   <p>${htmlText('account.enable.requestscoutaccessorreviewyourscout')}</p>
@@ -437,7 +457,7 @@ function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '
     ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
     ${chooser}
     ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
-    <section class="facts" data-key-info>
+    <section class="facts" data-key-info lang="en">
       <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
       ${keyFactsBody(rows, service, { onServicePage: false })}
     </section>
@@ -486,7 +506,7 @@ function signInFirst(href, service = '') {
 // will do with it. It never says the service is on: only the journal knows that.
 // `buyer` is set for someone who paid without signing in. Its `email` is only for the browser that
 // paid; any other gets an empty one, and the page names no address.
-export function renderPaidReturn({ tag, state, buyer = null }) {
+export function renderPaidReturn({ tag, state, buyer = null, signInHref = null }) {
   if (state === 'refunded') return renderPurchaseReturned(buyer);
   if (state === 'journal_limit') return renderEnableSppJournalLimit({ paid: true });
   const { service, path } = {
@@ -505,14 +525,14 @@ export function renderPaidReturn({ tag, state, buyer = null }) {
     title,
     body: `${brandbar()}
 <div class="card" data-paid-return="${escAttr(state)}">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${confirming ? '' : `${CHECK_SVG} `}${esc(title)}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${confirming ? '' : `${CHECK_SVG} `}${esc(title)}</h1>
   <p>${esc(lead)}</p>
   <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
   ${stillOff ? `<p class="under-btn">${esc(stillOff)}</p>` : ''}
 </div>
 ${buyer && !confirming ? purchaseEmailCard({ ...buyer, tag }) : ''}
-${confirming ? '' : `<p class="disclosure"><a href="${escAttr(path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
+${confirming ? '' : `<p class="disclosure"><a href="${escAttr(signInHref || path)}">${htmlText('account.enable.seeyoursubscription')}</a></p>`}`,
   });
 }
 
@@ -549,7 +569,7 @@ function renderPurchaseReturned(buyer) {
     title: t('account.pay.werereturningyourpayment'),
     body: `${brandbar()}
 <div class="card" data-paid-return="refunded">
-  <h2 style="font-size:1.15rem">${htmlText('account.pay.werereturningyourpayment')}</h2>
+  <h1 style="font-size:1.15rem">${htmlText('account.pay.werereturningyourpayment')}</h1>
   <p>${htmlText('account.pay.couldntbeturnedonwiththatpurchase')}</p>
   ${buyer?.email ? `<p>${t('account.pay.anemailsayswhy', { email: shownEmail(buyer.email) })}</p>` : ''}
   <p>${htmlText('account.pay.alreadyhaveasignin')}</p>
@@ -564,8 +584,7 @@ function renderPurchaseStopped(service) {
     title,
     body: `${brandbar()}
 <div class="card" data-paid-return="stopped">
-  <h2 style="font-size:1.15rem">${esc(title)}</h2>
-  <p>${htmlText('account.pay.nochargemadeturnitonanytime')}</p>
+  <h1 style="font-size:1.15rem">${esc(title)}</h1>
   <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
 </div>`,
@@ -586,7 +605,7 @@ function enableDoneTemplate(service) {
     title: t('account.portal.youallowed', { service }),
     body: `${brandbar()}
 <div class="card" data-enable-state="done">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${CHECK_SVG} ${htmlText('account.portal.youallowed2')} ${service}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${CHECK_SVG} ${htmlText('account.portal.youallowed2')} ${service}</h1>
   <p>${htmlText('account.enable.gobackyourjournalcheckthatit')}</p>
   <p>${htmlText('account.portal.ifyourjournalstillshows')} ${service} ${htmlText('account.portal.asoffturn')} ${service} ${htmlText('account.portal.onagainfromyourjournal')}</p>
 </div>`,
@@ -598,7 +617,7 @@ function enableNeedsSubscriptionTemplate({ service, href }) {
     title: t('account.enable.subscriptionisneeded'),
     body: `${brandbar()}
 <div class="card">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.enable.subscriptionisneeded')}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.enable.subscriptionisneeded')}</h1>
   <p>${service} ${htmlText('account.portal.needsanactivesubscriptionbeforeitcanturnonyour')} ${service} ${htmlText('account.portal.onagaininyourjournal')}</p>
   <a class="btn primary" href="${escAttr(href)}">${htmlText('account.portal.setup')} ${service}</a>
 </div>`,
@@ -684,7 +703,7 @@ export function renderEnableSplNeedsSubscription() {
     title: t('account.services.asubscriptionisneeded'),
     body: `${brandbar()}
 <div class="card" data-enable-state="needs-subscription">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.services.asubscriptionisneeded')}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.services.asubscriptionisneeded')}</h1>
   <p>${htmlText('account.enable.privatenetworkneedsanactivesubscriptionbefore')}</p>
   <p>${htmlText('account.enable.ifyourjournalstoppedwaitingturnprivate')}</p>
   <a class="btn primary" href="/private-network">${htmlText('account.services.subscribe')}</a>
@@ -731,7 +750,7 @@ export function renderEnableSpbConsent({ csrf, nonce, instance = '', proof = nul
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonencryptedbackup')}</h1>
 <p class="lead">${turnOnLead(t('account.services.encryptedbackup'), instance)}</p>
-${payment ? `${turnOnPrice(SPB_PLANS)}${buyer ? signInFirst(buyer.signInHref, t('account.services.encryptedbackup')) : ''}${portalEnglishNotice()}` : ''}
+${payment ? `${turnOnPrice(SPB_PLANS)}<p class="disclosure">${guidance('backup')}</p>${buyer ? signInFirst(buyer.signInHref, t('account.services.encryptedbackup')) : ''}${portalEnglishNotice()}` : ''}
 <form method="post" action="/enable/backup/confirm">
 <div class="card">
   ${buyer ? buyerCard1(buyer) : turnOnCard1()}
@@ -744,7 +763,7 @@ ${payment ? `${turnOnPrice(SPB_PLANS)}${buyer ? signInFirst(buyer.signInHref, t(
       <button class="btn secondary" name="action" value="cancel" type="submit">${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPB_PLANS, service: t('account.services.encryptedbackup3'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailbackup') : '' }) : ''}
+${payment ? turnOnPayment({ rows: SPB_PLANS, service: enT('account.services.encryptedbackup3'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailbackup') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: true, policyAnchor: 'encrypted-backup' })}`,
   });
@@ -759,7 +778,7 @@ export function renderEnableSpbRestoreDone() {
     title: t('account.enable.encryptedbackuprestoreready'),
     body: `${brandbar()}
 <div class="card">
-  <h2>${htmlText('account.enable.encryptedbackuprestoreready')}</h2>
+  <h1>${htmlText('account.enable.encryptedbackuprestoreready')}</h1>
   <p>${htmlText('account.enable.restorecompletelead')}</p>
 </div>`,
   });
@@ -812,7 +831,7 @@ export function renderEnableSpbRestoreNoHostedBackup() {
     title: t('account.enable.solpbcisntholdinganencrypted'),
     body: `${brandbar()}
 <div class="card">
-  <h2>${htmlText('account.enable.solpbcisntholdinganencrypted')}</h2>
+  <h1>${htmlText('account.enable.solpbcisntholdinganencrypted')}</h1>
   <p>${htmlText('account.enable.ifyouhavemorethanoneway')}</p>
 </div>`,
   });
@@ -823,7 +842,7 @@ export function renderEnableSpbRestoreExpired({ date }) {
     title: t('account.enable.solpbcdeletedanencryptedcopy'),
     body: `${brandbar()}
 <div class="card">
-  <h2>${htmlText('account.enable.solpbcdeletedanencryptedcopy')}</h2>
+  <h1>${htmlText('account.enable.solpbcdeletedanencryptedcopy')}</h1>
   <p>${esc(t('account.enable.solpbcdeletedthatcopyon', { date }))}</p>
 </div>`,
   });
@@ -834,7 +853,7 @@ export function renderEnableSpbRestoreNeedsSubscription() {
     title: t('account.enable.encryptedbackupisoff'),
     body: `${brandbar()}
 <div class="card">
-  <h2>${htmlText('account.enable.encryptedbackupisoff')}</h2>
+  <h1>${htmlText('account.enable.encryptedbackupisoff')}</h1>
   <p>${htmlText('account.enable.solpbcisstillholdinganencrypted')}</p>
   <a class="btn primary" href="/services/backup?intent=restore">${htmlText('account.enable.turnencryptedbackupbackon')}</a>
 </div>`,
@@ -901,7 +920,7 @@ ${payment ? `${turnOnPrice(SPP_PLANS)}${buyer ? signInFirst(buyer.signInHref, t(
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPP_PLANS, service: t('account.services.confidentialprocessing2'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
+${payment ? turnOnPayment({ rows: SPP_PLANS, service: enT('account.services.confidentialprocessing2'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: onSale, policyAnchor: 'confidential-processing' })}`,
   });
@@ -912,7 +931,7 @@ export function renderEnableSppApprovalRequired() {
     title: t('account.enable.scoutapprovalrequired'),
     body: `${brandbar()}
 <div class="card">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.enable.scoutapprovalrequired')}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.enable.scoutapprovalrequired')}</h1>
   <p>${htmlText('account.enable.confidentialprocessingsendsyourthinkingoffyour')}</p>
   <p>${htmlText('account.enable.confidentialprocessingisavailableapprovedscoutsyou')}</p>
   <a class="btn primary" href="/scout">${htmlText('account.enable.requestscoutaccess')}</a>
@@ -927,7 +946,7 @@ export function renderEnableSppNeedsSubscription() {
     title: t('account.services.asubscriptionisneeded'),
     body: `${brandbar()}
 <div class="card" data-enable-state="needs-subscription">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.services.asubscriptionisneeded')}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${htmlText('account.services.asubscriptionisneeded')}</h1>
   <p>${htmlText('account.enable.confidentialprocessingneedsanactivesubscriptionbef')}</p>
   <p>${htmlText('account.enable.ifyourjournalstoppedwaitingturnconfidential')}</p>
   <a class="btn primary" href="${escAttr(SPP_SERVICE_PATH)}">${htmlText('account.services.subscribe')}</a>
@@ -941,7 +960,7 @@ export function renderEnableSppJournalLimit({ paid = false } = {}) {
     title,
     body: `${brandbar()}
 <div class="card" data-enable-state="journal-limit">
-  <h2 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${esc(title)}</h2>
+  <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${esc(title)}</h1>
   <p>${htmlText('account.enable.onesubscriptioncoversonejournalandyours')}</p>
   <p>${htmlText('account.enable.moveyoursubscriptionthisjournalreleaseother')}</p>
   <a class="btn secondary" href="${escAttr(SPP_SERVICE_PATH)}">${htmlText('account.enable.seeyoursubscription')}</a>
@@ -964,7 +983,7 @@ function smeCards(shared) {
       + turnOnCard(4, htmlText('account.enable.publicrecordispermanent'), [htmlText('account.enable.shared.public')]);
   }
   return turnOnCard(2, htmlText('account.enable.whatanagentgets'), [
-    htmlText('account.enable.youchoosewhatitmaysee'),
+    htmlText('account.enable.youchoosewhatitmaysee'), guidance('permission'),
   ], {
     label: htmlText('account.enable.whatitcanandcantdo'),
     body: [htmlText('account.enable.throughthisconnectionyouragentcan')],
@@ -984,7 +1003,7 @@ export function renderEnableSmeConsent({ csrf, nonce, instance, shared = false, 
     body: `${brandbar()}
 <h1>${htmlText('account.services.turnonsolstoneme')}</h1>
 <p class="lead">${turnOnLead('solstone.me', instance)}</p>
-${payment ? `${turnOnPrice([SME_PLAN])}${buyer ? signInFirst(buyer.signInHref) : ''}${portalEnglishNotice()}` : ''}
+${payment ? `${turnOnPrice([SME_PLAN])}<p class="disclosure">${guidance('sme')}</p>${buyer ? signInFirst(buyer.signInHref) : ''}${portalEnglishNotice()}` : ''}
 <form method="post" action="/enable/solstone-me/confirm">
 <div class="card">
   ${buyer ? buyerCard1(buyer) : turnOnCard1()}
@@ -1019,7 +1038,7 @@ export function renderEnableSmeError(options) {
 
 // === services surfaces ===
 
-export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, networkActive = false, backupActive = false, sppActive = false, smeOnSale = false, smeActive = false, sppOnSale = false, splRetired = false } = {}) {
+export function renderServicesCatalog({ signedIn, welcome = false, welcomeTag = '', menu = {}, networkActive = false, backupActive = false, sppActive = false, smeOnSale = false, smeActive = false, sppOnSale = false, splRetired = false } = {}) {
   if (!signedIn) {
     return layout({
       title: t('account.services.solstoneservices2'),
@@ -1027,19 +1046,19 @@ export function renderServicesCatalog({ signedIn, welcome = false, menu = {}, ne
 <h1>${htmlText('account.services.solstoneservices2')}</h1>
 ${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.thesearetheoptionalpartssolpbcrunsforyouturnon')}</p>
-<div class="group">
+<div class="group" data-service-list>
   ${splRetired
     ? row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.privatenetworkfreebuiltinrow'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')
     : row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">' + usdSign() + '20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.keepanencryptedcopyyourjournalsomewhere'), '<span class="price">' + usdSign() + '48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), '<span class="price">' + usdSign() + '5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
+  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), htmlText('account.services.keepanencryptedcopyyourjournalsomewhere') + ' ' + guidance('backup'), '<span class="price">' + usdSign() + '48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
+  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', htmlText('account.services.anaddressforyourjournalsoan') + ' ' + guidance('sme'), '<span class="price">' + usdSign() + '5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsreachyouwhentheressomething'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')}
   ${sppOnSale
     ? row(SPP_SERVICE_PATH, IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.thinkoffyourdeviceonconfidentialhardware'), '<span class="price">' + usdSign() + '96<span class="per">' + htmlText('account.services.yr') + '</span></span>')
     : row('/confidential-processing', IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.availableapprovedscoutsthinkoffyourdevice'), '<span class="tag free">' + htmlText('account.services.scouts') + '</span>')}
-  ${row('/scout', IC_SCOUT_SVG, t('account.services.scout'), sppOnSale ? t('account.services.testerprogramconfidentialprocessingiscomplimentary') : t('account.services.testerprogramapprovedscoutscanenableconfidential'), '<span class="tag free">' + htmlText('account.services.program') + '</span>')}
+  ${row('/scout', IC_SCOUT_SVG, t('account.services.scout'), sppOnSale ? [htmlText('account.services.encryptedbackup'), 'solstone.me', htmlText('account.services.confidentialprocessing')].join(' · ') : t('account.services.testerprogramapprovedscoutscanenableconfidential'), '<span class="tag free">' + htmlText('account.services.program') + '</span>')}
 </div>
-  <p class="disclosure">${htmlText('account.services.noanalyticsandnotrackingsignin')}</p>`,
+`,
     });
   }
 
@@ -1049,7 +1068,7 @@ ${brandlock()}
   const networkPill = splRetired
     ? '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>'
     : pill(networkActive ? 'on' : 'off', networkActive ? t('account.services.on2') : t('account.services.off'));
-  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.on2') : t('account.services.off'));
+  const backupPill = pill(backupActive ? 'on' : 'off', backupActive ? t('account.services.covered') : t('account.services.notcovered'));
   const notifPill = '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>';
   const sppPill = sppOnSale
     ? pill(sppActive ? 'on' : 'off', sppActive ? t('account.services.covered') : t('account.services.notcovered'))
@@ -1076,20 +1095,20 @@ ${notice}
 ${brandlock()}
 <p class="intro"><strong>${htmlText('account.services.thesolstoneapprunsonyourdevicesandyourjournall')}</strong> ${htmlText('account.services.theseservicesareoptionalturnthemonwhentheyhelp')}</p>
 ${welcomePanel}
-<div class="group">
+<div class="group" data-service-list>
   ${row('/private-network', IC_NET, t('account.services.privatenetwork'), splRetired ? t('account.services.privatenetworkfreebuiltinrowsignedin') : t('account.services.yourprivatenetworkreachyourjournalfrom'), networkPill)}
   ${row('/services/backup', IC_BACKUP, t('account.services.encryptedbackup'), t('account.services.anencryptedcopyonlyyoucanread'), backupPill)}
   ${smeOnSale ? row(SME_SERVICE_PATH, IC_GLOBE, 'solstone.me', t('account.services.anaddressforyourjournalsoan'), smePill) : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsarebuiltintoappturnthem'), notifPill)}
   ${row('/confidential-processing', IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.confidentialprocessingoffyourdeviceonconfidential'), sppPill)}
-  ${row('/scout', IC_SCOUT_SVG, t('account.services.scout'), sppOnSale ? t('account.services.testerprogramconfidentialprocessingiscomplimentary') : t('account.services.testerprogramapprovedscoutscanenableconfidential'), '<span class="tag free">' + htmlText('account.services.program') + '</span>')}
+  ${row('/scout', IC_SCOUT_SVG, t('account.services.scout'), sppOnSale ? [htmlText('account.services.encryptedbackup'), 'solstone.me', htmlText('account.services.confidentialprocessing')].join(' · ') : t('account.services.testerprogramapprovedscoutscanenableconfidential'), '<span class="tag free">' + htmlText('account.services.program') + '</span>')}
 </div>
 <div class="group" style="margin-top:22px">
   ${row('/sign-in', IC_SESSION_SVG, t('account.deletion.yoursignin'), t('account.services.sessionspasskeysandemailaddresses'), '')}
   ${row('/billing', IC_BILLING_SVG, t('account.services.billing'), t('account.services.whatyoupayforandwhenit'), '')}
   ${row('/transparency', IC_EMPTY_DATA_SVG, t('account.services.datatransparency'), menu.exportEnabled ? t('account.services.whatsolpbcholdsforyoursign') : t('account.services.whatsolpbcholdsforyoursign2'), '')}
 </div>`,
-    afterMain: welcome ? `<script>${enrollJs()}</script>` : '',
+    afterMain: welcome ? `<script>${enrollJs(welcomeTag)}</script>` : '',
   });
 }
 
@@ -1105,11 +1124,11 @@ function privateNetworkFreeBeatsAndStatus() {
 <p class="disclosure"><a href="/terms">${htmlText('account.services.terms2')}</a> · <a href="https://solpbc.org/privacy#private-network">${htmlText('account.portal.privacy')}</a></p>`;
 }
 
-export function renderPrivateNetworkLanding({ splRetired = false } = {}) {
+export function renderPrivateNetworkLanding({ signInHref = '/?signin', splRetired = false } = {}) {
   if (splRetired) {
     return layout({
       title: t('account.services.privatenetwork'),
-      body: brandbarSignin()
+      body: brandbarSignin(signInHref)
         + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.privatenetwork')}</h1>
 <p class="hero-tag">${htmlText('account.services.builtin')}</p>
@@ -1120,7 +1139,7 @@ ${privateNetworkFreeBeatsAndStatus()}`,
   }
   return layout({
     title: t('account.services.privatenetwork'),
-    body: brandbarSignin()
+    body: brandbarSignin(signInHref)
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.privatenetwork')}</h1>
 <p class="hero-tag">${htmlText('account.billing.yourprivatenetwork')}</p>
@@ -1134,7 +1153,7 @@ ${brandlock()}
 <div class="card">
   <div class="pricecard">
     <div><div class="big">${usdSign()}20 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or249monthtaxincludedper')}</div></div>
-    <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
+    <a class="btn primary" href="${escAttr(signInHref)}">${htmlText('account.portal.signin')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusonyour')}</p>
 </div>
@@ -1142,10 +1161,10 @@ ${brandlock()}
   });
 }
 
-export function renderBackupLanding() {
+export function renderBackupLanding({ menu = null } = {}) {
   return layout({
     title: t('account.services.encryptedbackup'),
-    body: brandbarSignin()
+    body: (menu ? topbar(menu) : brandbarSignin('/services/backup'))
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.encryptedbackup')}</h1>
 <p class="lead">${htmlText('account.services.keepanencryptedcopyyourjournalsomewhere2')}</p>
@@ -1158,18 +1177,19 @@ ${brandlock()}
 <div class="card">
   <div class="pricecard">
     <div><div class="big">${usdSign()}48 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or499monthtaxincludedoperated')}</div></div>
-    <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
+    <a class="btn primary" href="/services/backup">${htmlText(menu ? 'account.enable.seeyoursubscription' : 'account.portal.signin')}</a>
   </div>
+  <p class="disclosure">${guidance('backup')}</p>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusbringyour')}</p>
 </div>
 <p class="disclosure">${htmlText('account.services.opensourceselfhostable')} <a href="/terms">${htmlText('account.services.terms2')}</a></p>`,
   });
 }
 
-export function renderNotificationsLanding() {
+export function renderNotificationsLanding({ menu = null } = {}) {
   return layout({
     title: t('account.services.notifications'),
-    body: brandbarSignin()
+    body: (menu ? topbar(menu) : brandbarSignin())
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.notifications')}</h1>
 <p class="hero-tag">${htmlText('account.services.builtin')}</p>
@@ -1187,12 +1207,12 @@ ${brandlock()}
   });
 }
 
-export function renderConfidentialProcessingLanding({ onSale = false } = {}) {
+export function renderConfidentialProcessingLanding({ signInHref = '/?signin', onSale = false } = {}) {
   const offer = onSale
     ? `<div class="card">
   <div class="pricecard">
     <div><div class="big">${usdSign()}96 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.or999monthtaxincludedper')}</div><div class="alt">${esc(sppSize())}</div></div>
-    <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
+    <a class="btn primary" href="${escAttr(signInHref)}">${htmlText('account.portal.signin')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${esc(sppNeverPay())}</p>
 </div>`
@@ -1201,7 +1221,7 @@ export function renderConfidentialProcessingLanding({ onSale = false } = {}) {
 </div>`;
   return layout({
     title: t('account.services.confidentialprocessing'),
-    body: brandbarSignin()
+    body: brandbarSignin(signInHref)
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>${htmlText('account.services.confidentialprocessing')}</h1>
 <p class="lead">${htmlText('account.services.confidentialprocessingsends')} <a href="/confidential-processing/data">${htmlText('account.services.yourthinkingoffyourdevice')}</a>${htmlText('account.services.neveryourjournalwhichstaysonthedeviceitrunsoni')}</p>
@@ -1209,7 +1229,7 @@ ${brandlock()}
 <div class="card">
   ${beat(IC_CHIP, t('account.services.onhardwaresolpbcruns'), t('account.services.thinkoffyourdeviceonconfidentialhardware'))}
   ${beat(IC_VAULT, t('account.services.solpbcsownmodel'), t('account.services.modelsolpbcrunsitselfwithno'))}
-  ${beat(IC_EMPTY_DATA_SVG, t('account.services.keptfornothing'), t('account.services.nocontentisretainednohumanreviews'))}
+  ${beat(IC_EMPTY_DATA_SVG, t('account.portal.privacy'), t('account.services.nocontentisretainednohumanreviews'))}
   ${beat(IC_GLOBE, t('account.services.yourjournaldoeschecking'), t('account.services.yourjournalmustverifyservicebeforeanything'))}
 </div>
 ${offer}
@@ -1222,6 +1242,7 @@ export function renderConfidentialProcessingData() {
   return layout({
     title,
     body: `${brandbar()}
+<a class="back" href="${SPP_SERVICE_PATH}">${BACK_SVG} ${esc(title)}</a>
 <h1>${esc(title)}</h1>
 <h2>${htmlText('account.portal.whatleavesyourdevice')}</h2>
 <p>${htmlText('account.services.textandimagesthatgomodelfor')}</p>
@@ -1248,30 +1269,30 @@ export function renderConfidentialProcessingData() {
   });
 }
 
-export function renderScoutLanding({ sppOnSale = false } = {}) {
+export function renderScoutLanding({ signInHref = '/?signin', sppOnSale = false } = {}) {
   const lead = sppOnSale
-    ? t('account.services.scoutistesterprogramapprovedscoutsget')
+    ? scoutBenefits()
     : t('account.services.scoutistesterprogramapprovedscoutscan');
   const benefit = sppOnSale
     ? t('account.services.complimentaryforapprovedscoutsturniton')
     : t('account.scout.confidentialprocessingisavailabletoapprovedsco');
   return layout({
     title: t('account.scout.scout'),
-    body: brandbarSignin()
+    body: brandbarSignin(signInHref)
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.scout.services')}</a>
 <h1>${htmlText('account.scout.scout')}</h1>
-<p class="lead">${esc(lead)}</p>
+<p class="lead">${sppOnSale ? lead : esc(lead)}</p>
 ${brandlock()}
 <div class="card">
   ${beat(IC_CHIP, t('account.scout.confidentialprocessing'), esc(benefit))}
   ${beat(IC_NET, t('account.scout.yourjournaldoesthechecking'), t('account.scout.yourjournalmustverifytheservicebeforeanythingi'))}
-  ${beat(IC_SCOUT_SVG, t('account.scout.keptfornothing'), t('account.scout.nocontentisretainednohumanreviewsitnothingisus'))}
+  ${beat(IC_SCOUT_SVG, t('account.portal.privacy'), t('account.scout.nocontentisretainednohumanreviewsitnothingisus'))}
   ${beat(IC_GLOBE, t('account.services.helpshapesolstone'), t('account.scout.sharefeedbackthroughsupportandfollowwhatschang'))}
 </div>
 <div class="card">
   <div class="pricecard">
     <div><div class="big" style="font-size:1.15rem">${htmlText('account.scout.free')} <span class="price"><span class="per">${htmlText('account.scout.testerprogram')}</span></span></div></div>
-    <a class="btn primary" href="/?signin">${htmlText('account.services.requestscout')}</a>
+    <a class="btn primary" href="${escAttr(signInHref)}">${htmlText('account.services.requestscout')}</a>
   </div>
   <p class="free-note" style="margin:14px 0 0">${scoutProgramCovenant()}</p>
 </div>
@@ -1279,10 +1300,10 @@ ${brandlock()}
   });
 }
 
-export function renderSmeLanding() {
+export function renderSmeLanding({ menu = null } = {}) {
   return layout({
     title: 'solstone.me',
-    body: brandbarSignin()
+    body: (menu ? topbar(menu) : brandbarSignin('/services/solstone-me'))
       + `\n<a class="back" href="/">${BACK_SVG} ${htmlText('account.services.services')}</a>
 <h1>solstone.me</h1>
 <p class="lead">${htmlText('account.services.anaddressoninternetforyourjournal2')}</p>
@@ -1290,14 +1311,15 @@ ${brandlock()}
 <div class="card">
   ${beat(IC_GLOBE, t('account.services.anaddressforyourjournal'), t('account.services.solpbcrunssolstonemerelayin'))}
   ${beat(IC_VAULT, t('account.services.blindbyconstruction'), t('account.services.yourownmachineholdsprivatekeyand'))}
-  ${beat(IC_NET, t('account.services.whatanagentgets'), t('account.services.youchoosewhatitmayseeyourwholejournaloronlythe'))}
+  ${beat(IC_NET, t('account.services.whatanagentgets'), t('account.services.youchoosewhatitmayseeyourwholejournaloronlythe') + ' ' + guidance('permission'))}
   ${beat(IC_GLOBE, t('account.services.whereyoumanageit'), t('account.services.yourjournalsagentsappworkswith'))}
 </div>
 <div class="card">
   <div class="pricecard">
-    <div><div class="big">${usdSign()}5 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.services.annualonlytaxincludedperjournalnot')}</div></div>
-    <a class="btn primary" href="/?signin">${htmlText('account.services.signinenable')}</a>
+    <div><div class="big">${usdSign()}5 <span class="price"><span class="per">${htmlText('account.services.year')}</span></span></div><div class="alt">${htmlText('account.renewal.taxincluded')}</div></div>
+    <a class="btn primary" href="/services/solstone-me">${htmlText(menu ? 'account.enable.seeyoursubscription' : 'account.portal.signin')}</a>
   </div>
+  <p class="disclosure">${guidance('sme')}</p>
   <p class="free-note" style="margin:14px 0 0">${htmlText('account.services.youneverhavepayusyourjournal')}</p>
 </div>
 <div class="card">
@@ -1309,10 +1331,10 @@ ${brandlock()}
 }
 
 export function renderServicesSpl({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, splRetired = false }) {
-  const subscriptionName = splRetired ? t('account.billing.privatenetworksubscription') : t('account.services.privatenetwork2');
-  const flashes = billingFlashMessages(flash) + withdrawalFlashMessages(flash, subscriptionName);
+  const subscriptionName = enT(splRetired ? 'account.billing.privatenetworksubscription' : 'account.services.privatenetwork2');
+  const flashes = billingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, subscriptionName);
   const status = entitlement?.status || '';
-  const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
+  const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
   const detailParts = [];
   if (entitlement?.enabled_at != null) detailParts.push(t('account.services.enabled2', { date: formatDate(entitlement.enabled_at) }));
@@ -1386,7 +1408,7 @@ ${withdrawalDoor(withdrawal)}
     content: `<p class="lead">${htmlText('account.services.solpbcrunsblindrelaysoyour')}</p>
 <div class="card">
   <p>${htmlText('account.services.youneverhavetopayusonyourownnetworksamewifiory')}</p>
-  ${checkoutGroup({ csrf, service: t('account.services.privatenetwork2'), startNowBox, keyInfo, rows: [
+  ${checkoutGroup({ csrf, service: enT('account.services.privatenetwork2'), startNowBox, keyInfo, rows: [
     { plan: 'annual', unitAmount: 2000, buttonText: t('account.services.payyearly'), primary: true },
     { plan: 'monthly', unitAmount: 249, buttonText: t('account.services.paymonthly'), primary: false },
   ] })}
@@ -1395,26 +1417,10 @@ ${withdrawalDoor(withdrawal)}
   });
 }
 
-function formatBackupRowDetail(backup, nowMs) {
-  const hasStart = backup.first_enrolled_at != null;
-  const hasSeen = backup.last_seen_at != null;
-  if (hasStart && hasSeen) {
-    return t('account.backuperase.rowdetailstartedseen', {
-      startedDate: formatDate(backup.first_enrolled_at),
-      lastSeen: formatRelativeTime(backup.last_seen_at, nowMs),
-    });
-  }
-  if (hasStart) {
-    return t('account.backuperase.rowdetailstarted', {
-      startedDate: formatDate(backup.first_enrolled_at),
-    });
-  }
-  if (hasSeen) {
-    return t('account.backuperase.rowdetailnostartseen', {
-      lastSeen: formatRelativeTime(backup.last_seen_at, nowMs),
-    });
-  }
-  return t('account.backuperase.rowdetailnostart');
+// Enrollment and credential grants are not evidence of a completed copy.
+function formatBackupRowDetail(backup) {
+  if (backup.first_enrolled_at == null) return t('account.backuperase.rowdetailnostart');
+  return t('account.backuperase.rowdetailstarted', { startedDate: formatDate(backup.first_enrolled_at) });
 }
 
 function backupProofMethodLabel(method) {
@@ -1426,7 +1432,7 @@ function backupProofMethodLabel(method) {
 
 function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, listLoadError = false, showWhenEmpty = true }) {
   if (listLoadError) {
-    return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
+    return `<div class="section-label">${htmlText('account.transparency.journalsconnectedencryptedbackup')}</div>
 <div class="card" data-backups-state="unavailable">
   <p class="error" role="alert" style="margin:0">${htmlText('account.backuperase.listunavailable')}</p>
 </div>`;
@@ -1469,7 +1475,7 @@ function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, l
   ${IC_BACKUP}
   <div class="body">
     <div class="title">${journalIdLabel(b.instance_id)}</div>
-    <div class="desc">${esc(formatBackupRowDetail(b, nowMs))}</div>
+    <div class="desc">${esc(formatBackupRowDetail(b))}</div>
   </div>
   <div class="trail">
     <a class="row-action" href="${escAttr(eraseHref)}" aria-label="${escAttr(t('account.backuperase.rowerasearia', { instanceId: b.instance_id }))}">${htmlText('account.backuperase.rowerasecta')}</a>
@@ -1513,7 +1519,7 @@ function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, l
 
   if (!rows.length) {
     if (!showWhenEmpty) return '';
-    return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
+    return `<div class="section-label">${htmlText('account.transparency.journalsconnectedencryptedbackup')}</div>
 <div class="card" data-backups-state="empty">
   <p style="margin:0">${htmlText('account.backuperase.emptystate')}</p>
 </div>`;
@@ -1522,8 +1528,8 @@ function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, l
   const lead = activeCount > 1
     ? htmlText('account.backuperase.listleadmany')
     : htmlText('account.backuperase.listleadone');
-  return `<div class="section-label">${htmlText('account.backuperase.listheading')}</div>
-${activeCount > 0 ? `<p class="meta" style="margin-bottom:10px">${lead}</p>` : ''}
+  return `<div class="section-label">${htmlText('account.transparency.journalsconnectedencryptedbackup')}</div>
+${activeCount > 0 ? `<p class="meta" style="margin-bottom:10px">${guidance('connected')} ${lead}</p>` : ''}
 <div class="group" data-backups-state="list">
   ${rows.join('\n  ')}
 </div>`;
@@ -1551,19 +1557,20 @@ export function renderServicesSpb({
   nowMs = Date.now(),
   listLoadError = false,
 }) {
-  const flashes = spbBillingFlashMessages(flash) + withdrawalFlashMessages(flash, t('account.services.encryptedbackup3'));
+  const flashes = spbBillingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, enT('account.services.encryptedbackup3'));
   const status = entitlement?.status || '';
-  const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
+  const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
   const detailParts = [];
   if (entitlement?.enabled_at != null) detailParts.push(t('account.services.enabled2', { date: formatDate(entitlement.enabled_at) }));
   detailParts.push(t('account.services.operatedbysolpbc'));
   const statusDetail = detailParts.join(' · ');
-  const onStatusLine = '<span class="pill on" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.on2') + '</span> ' + htmlText('account.services.nbspyourencryptedbackupison') + '';
+  const onStatusLine = '<span class="pill on" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.covered') + '</span> ' + htmlText('account.services.encryptedbackup');
   const controlGroup = `<div class="group">
   <div class="row" style="cursor:default">${IC_BACKUP}<div class="body"><div class="title">${htmlText('account.services.encryptedbackup3')}</div><div class="desc">${esc(statusDetail)}</div></div></div>
 </div>`;
-  const portalActions = `<div class="btn-row" style="margin-top:16px">
+  const portalActions = `<p class="disclosure">${guidance('backup')}</p>
+<div class="btn-row" style="margin-top:16px">
   ${billingPortalForm({ csrf, action: '/services/backup/portal' })}
   ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelencryptedbackup'), buttonClass: 'btn danger', action: '/services/backup/cancel' })}
 </div>`;
@@ -1586,7 +1593,7 @@ ${restoreCheckout ? '<p class="notice">' + htmlText('account.services.ifyoureres
   <p class="meta">${htmlText('account.services.operatedbysolpbc')}</p>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
 </div>${portalEnglishNotice()}
-${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.encryptedbackup3'))}`,
+${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, enT('account.services.encryptedbackup3'))}`,
   });
 
   if (entitlement?.source === 'comp' && status === 'active') {
@@ -1618,7 +1625,7 @@ ${retentionDisclosure}
     return page({
       statusLine: serving ? onStatusLine : '<span class="pill off" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.notcovered2') + '</span>',
       content: `${controlGroup}
-<p class="notice">${serving ? htmlText('account.services.yourlastpaymentdidntgothrough3') : htmlText('account.services.yourlastpaymentdidntgothrough2')}</p>
+<p class="notice">${htmlText('account.services.yourlastpaymentdidntgothrough2')}</p>
 ${cancellationNotice}
 ${portalActions}
 ${backupsSection}
@@ -1638,7 +1645,8 @@ ${lapsedBackupsSection}
 <p class="lead"${lapsedBackupsSection ? ' style="margin-top:22px"' : ''}>${htmlText('account.services.solpbckeepsanencryptedcopyyour')}</p>
 <div class="card">
   <p>${htmlText('account.services.turnonencryptedbackup2')}</p>
-  ${checkoutGroup({ csrf, service: t('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
+  <p class="disclosure">${guidance('backup')}</p>
+  ${checkoutGroup({ csrf, service: enT('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
   <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripebypaying')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
 ${restoreCheckout || lapsedNotice ? '' : `<p class="disclosure" style="margin-top:24px" data-backup-retention="paid">${htmlText('account.services.backupretentionpaid')} ${howAndTerms}</p>`}`,
@@ -1973,12 +1981,12 @@ const planRows = (plans) => plans.map((plan) => (plan.plan === 'annual'
   : { ...plan, buttonText: t('account.services.paymonthly'), primary: false }));
 
 export function renderServicesSme({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, journalUpdateNotice = false }) {
-  const flashes = smeBillingFlashMessages(flash) + withdrawalFlashMessages(flash, 'solstone.me');
+  const flashes = smeBillingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, 'solstone.me');
   const updateNotice = journalUpdateNotice
     ? `<p class="notice" data-notice="sme-journal-update">${esc(smeJournalUpdateNotice())}</p>`
     : '';
   const status = entitlement?.status || '';
-  const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
+  const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
   const detailParts = [];
   if (entitlement?.enabled_at != null) detailParts.push(t('account.services.coveredsince2', { date: formatDate(entitlement.enabled_at) }));
@@ -1987,7 +1995,8 @@ export function renderServicesSme({ entitlement, plan = null, withdrawal = null,
   const controlGroup = `<div class="group">
   <div class="row" style="cursor:default">${IC_GLOBE}<div class="body"><div class="title">solstone.me</div><div class="desc">${esc(detailParts.join(' · '))}</div></div></div>
 </div>`;
-  const portalActions = `<div class="btn-row" style="margin-top:16px">
+  const portalActions = `<p class="disclosure">${guidance('sme')}</p>
+<div class="btn-row" style="margin-top:16px">
   ${billingPortalForm({ csrf, action: `${SME_SERVICE_PATH}/portal` })}
   ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelsolstoneme'), buttonClass: 'btn danger', action: `${SME_SERVICE_PATH}/cancel` })}
 </div>`;
@@ -2053,6 +2062,7 @@ ${withdrawalDoor(withdrawal)}
   <form method="post" action="${escAttr(`${SME_SERVICE_PATH}/checkout`)}">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="plan" value="annual">
+  <p class="disclosure">${guidance('sme')}</p>
     <p><strong>${esc(planTitle(SME_PLAN))}</strong></p>
     ${keyInfo ? keyInformation([SME_PLAN], 'solstone.me') : ''}${startNowBox ? startNowField() : ''}
     <div class="btn-row" style="margin-top:16px">
@@ -2105,7 +2115,7 @@ ${flashes}
   ${onSale ? '<p class="meta">' + htmlText('account.services.operatedbysolpbc') + '</p>' : ''}
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
 </div>${portalEnglishNotice()}
-${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, t('account.services.confidentialprocessing2'))}`,
+${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, enT('account.services.confidentialprocessing2'))}`,
   });
 
   if (!onSale) {
@@ -2124,15 +2134,15 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
       statusLine: '<span class="pill off" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.notavailable2') + '</span> ' + htmlText('account.services.nbspconfidentialprocessingisnotavailabletothis') + '',
       content: `<p class="lead">${htmlText('account.services.confidentialprocessingisavailabletoapprovedsco')} <a href="/scout">${htmlText('account.services.scout2')}</a> ${htmlText('account.services.torequestaccess')}</p>
 <div class="card">
-  ${beat(IC_EMPTY_DATA_SVG, t('account.services.keptfornothing2'), t('account.services.nocontentisretainednohumanreviews'))}
+  ${beat(IC_EMPTY_DATA_SVG, t('account.portal.privacy'), t('account.services.nocontentisretainednohumanreviews'))}
   ${beat(IC_CHIP, t('account.services.thinkingleaves'), t('account.services.confidentialprocessingsendsyourthinkingoffyour'))}
 </div>
 <p class="disclosure" style="margin-top:24px"><a href="/scout">${htmlText('account.services.requestscoutaccess')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a></p>`,
     });
   }
 
-  const flashes = sppBillingFlashMessages(flash) + withdrawalFlashMessages(flash, t('account.services.confidentialprocessing2'));
-  const paidThrough = formatUnixSecondsDate(entitlement?.current_period_end);
+  const flashes = sppBillingFlashMessages(flash, entitlement, journals.length) + withdrawalFlashMessages(flash, enT('account.services.confidentialprocessing2'));
+  const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
   const coveredPill = '<span class="pill on" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.covered2') + '</span>';
   const detailParts = [];
@@ -2152,11 +2162,12 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
   // The journals the subscription covers, each with its own release, so the owner can move it.
   const journalList = journals.length
     ? `<div class="card" style="margin-top:16px">
-  <p>${journals.length === 1
-    ? t('account.services.yoursubscriptioncoversonejournaluseit')
-    : t('account.services.yoursubscriptioncoversjournalsturnedonwhileyou', { count: journals.length })}</p>
+  ${journals.length === 1
+    ? (status === 'active' || serving ? `<p>${htmlText('account.services.yoursubscriptioncoversonejournaluseit')}</p>` : '')
+    : `<p>${guidance('release', { count: journals.length })}${status === 'active' || serving ? ' ' + guidance('loss') : ''}</p>`}
+  ${journals.length > 1 ? `<ul>${journals.map(j => `<li>${journalIdLabel(j.instance_id)}</li>`).join('')}</ul>` : ''}
   <div class="group">
-  ${journals.map((j) => `<div class="row" style="cursor:default">${IC_CHIP}<div class="body"><div class="title">${journalIdLabel(j.instance_id)}</div><div class="desc">${htmlText('account.services.firstturnedon')} ${esc(formatDate(j.created_at))}</div></div><div class="trail"><form method="post" action="${escAttr(`${SPP_SERVICE_PATH}/release`)}">
+  ${journals.map((j) => `<div class="row backup-row" style="cursor:default">${IC_CHIP}<div class="body"><div class="title">${journalIdLabel(j.instance_id)}</div><div class="desc">${htmlText('account.services.firstturnedon')} ${esc(formatDate(j.created_at))}</div></div><div class="trail"><form method="post" action="${escAttr(`${SPP_SERVICE_PATH}/release`)}">
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="instance" value="${escAttr(j.instance_id)}">
     <button class="btn secondary" type="submit">${htmlText('account.services.release')}</button>
@@ -2207,26 +2218,27 @@ ${withdrawalDoor(withdrawal)}
 <div class="card">
   <p>${htmlText('account.services.turnonconfidentialprocessing2')}</p>
   ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
-  ${checkoutGroup({ csrf, service: t('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
+  ${checkoutGroup({ csrf, service: enT('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
   <p class="disclosure">${esc(sppOneJournal())} ${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
 </div>
 <p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
   });
 }
 
-function sppBillingFlashMessages(flash) {
+function sppBillingFlashMessages(flash, entitlement, remaining) {
   const messages = [];
-  if (flash.checkout === 'success') messages.push(t('account.billing.paymentreceiveditcantakemomentshow2'));
-  if (flash.checkout === 'cancel') messages.push(t('account.billing.nochargemade'));
   if (flash.checkout === 'invalid') messages.push(t('account.billing.chooseyearlyormonthlybilling'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingneedsanemailaddressonyour'));
   if (flash.checkout === 'error') messages.push(t('account.billing.billingcouldntstarttryagain'));
-  if (flash.checkout === 'comped') messages.push(t('account.billing.confidentialprocessingisalreadycomplimentaryforyou'));
-  if (flash.checkout === 'covered') messages.push(t('account.billing.thissigninalreadyhassubscription'));
-  if (flash.journal === 'released') messages.push(t('account.billing.releasedthatjournalnolongerusesyour'));
+  if (flash.checkout === 'comped' && entitlement?.source === 'comp' && entitlement.status === 'active') messages.push(t('account.billing.confidentialprocessingisalreadycomplimentaryforyou'));
+  if (flash.checkout === 'covered' && entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status)) messages.push(t('account.billing.thissigninalreadyhassubscription'));
+  if (flash.journal === 'released' && !remaining) messages.push(t('account.billing.releasedthatjournalnolongerusesyour'));
   if (flash.journal === 'missing') messages.push(t('account.billing.thatjournalwasalreadyreleased'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableoncepaymenthas'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));
+  if (flash.checkout === 'success' && !['active', 'past_due'].includes(entitlement?.status)) {
+    return `<p class="notice">${guidance('pending')} <a href="/support">${htmlText('account.portal.support')}</a></p>`;
+  }
   return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
 }
 
@@ -2256,7 +2268,7 @@ function billingPastDue(service) {
 }
 
 function billingStateLine({ service, entitlement, state, plan, retiredRelay }, nowSeconds, rulesCancel = '') {
-  const date = formatUnixSecondsDate(entitlement.current_period_end);
+  const date = billingDate(entitlement, state === 'stopping');
   if (retiredRelay) {
     if (state === 'scout') return t('account.services.privatenetworkfreebuiltinrowsignedin');
     if (state === 'renews' || state === 'past_due') {
@@ -2288,14 +2300,14 @@ function billingTrail({ state, plan, retiredRelay }) {
 
 const BILLING_ICONS = { spl_hosted: IC_NET, spb_hosted: IC_BACKUP, sme_hosted: IC_GLOBE, spp_hosted: IC_CHIP };
 
-export function renderBilling({ entries, hasCustomer, csrf, flash = {}, menu, nowSeconds, cancelContract = '' }) {
+export function renderBilling({ entries, hasCustomer, separateCustomers = false, csrf, flash = {}, menu, nowSeconds, cancelContract = '' }) {
   const flashes = [];
   if (flash.billing === 'missing') flashes.push(t('account.billing.billingmanagementopensonceyouvepaid'));
   if (flash.billing === 'error') flashes.push(t('account.billing.billingmanagementdidntopentryagain2'));
   // Each paid entry's door, then, with the subscription rules on, its own "cancel contracts here".
   const doors = entries
     .map((entry) => [
-      withdrawalDoor(entry.withdrawal, { serviceName: entry.name, service: entry.service }),
+      withdrawalDoor(entry.withdrawal, { serviceName: contractName(entry), service: entry.service }),
       billingCancelContract(entry),
     ].filter(Boolean).join('\n'))
     .filter(Boolean)
@@ -2314,7 +2326,11 @@ export function renderBilling({ entries, hasCustomer, csrf, flash = {}, menu, no
     <a class="btn primary" href="/">${htmlText('account.billing.seeservices')}</a>
   </div>
 </div>`;
-  const manage = hasCustomer
+  const history = entries.filter(entry => entry.entitlement?.source === 'stripe' && entry.entitlement.source_ref);
+  const manage = separateCustomers
+    ? history.map(entry => `<div class="card"><h2>${esc(entry.name)}</h2>${billingPortalForm({ csrf, action: '/billing/manage', service: entry.service })}</div>`).join('') +
+      `<a class="back" href="/support">${htmlText('account.portal.support')}</a>`
+    : hasCustomer
     ? `<div class="card" style="margin-top:22px">
   <p>${htmlText('account.billing.stripeholdsyourcardyourreceiptsand')}</p>
   ${billingPortalForm({ csrf, action: '/billing/manage' })}
@@ -2328,41 +2344,15 @@ ${flashes.map((message) => `<p class="notice">${esc(message)}</p>`).join('')}
 <div class="pagehead">
   <h1>${htmlText('account.billing.billing')}</h1>
 </div>${portalEnglishNotice()}
-<p class="intro">${htmlText('account.billing.servicesyoupaysolpbcforwhat')}</p>
+${entries.length && entries.every(entry => entry.state === 'scout')
+    ? `<p class="intro">${htmlText('account.billing.nopaidserviceisonyoursign')}</p>`
+    : entries.length ? `<p class="intro">${htmlText('account.billing.servicesyoupaysolpbcforwhat')}</p>` : ''}
+${flash.billing === 'cancel' && !entries.some(entry => entry.cancelContract)
+    ? `<p class="notice" role="status">${entries.every(entry => ['scout', 'stopped'].includes(entry.state)) ? guidance('cancel') + ' ' : ''}<a href="/support">${htmlText('account.portal.support')}</a></p>`
+    : ''}
+${flash.billing === 'return' ? `<p class="notice" role="status">${guidance('pending')} <a href="/support">${htmlText('account.portal.support')}</a></p>` : ''}
 ${list}
 ${manage}${cancelLink}`,
-  });
-}
-
-export function renderBillingReturn({ status, menu, splRetired = false }) {
-  const success = status === 'success';
-  if (splRetired) {
-    const message = success
-      ? t('account.billing.paymentreceiveditcantakemomentshow')
-      : t('account.billing.nochargemade');
-    return layout({
-      title: t('account.billing.billing'),
-      body: `${topbar(menu)}
-<a class="back" href="/billing">${BACK_SVG} ${htmlText('account.billing.backtobilling')}</a>
-<div class="card">
-  <h1>${htmlText('account.billing.billing')}</h1>
-  <p>${esc(message)}</p>
-  <a class="btn secondary" href="/billing">${htmlText('account.billing.backtobilling')}</a>
-</div>`,
-    });
-  }
-  const message = success
-    ? t('account.billing.paymentreceiveditcantakemomentshow')
-    : t('account.billing.nochargemadeyoucanturnon2');
-  return layout({
-    title: t('account.billing.privatenetwork'),
-    body: `${topbar(menu)}
-<a class="back" href="/private-network">${BACK_SVG} ${htmlText('account.billing.yourprivatenetwork2')}</a>
-<div class="card">
-  <h1>${htmlText('account.billing.privatenetwork')}</h1>
-  <p>${esc(message)}</p>
-  <a class="btn secondary" href="/private-network">${htmlText('account.billing.backyourprivatenetwork')}</a>
-</div>`,
   });
 }
 
@@ -2425,7 +2415,7 @@ export function renderSignInEmails({ rows, addError = '', removeError = '', menu
     const remove = row.badge === 'primary'
       ? ''
       : `<form method="post" action="${actionBase}/remove"><button class="btn danger" type="submit">${htmlText('account.emails.remove')}</button></form>`;
-    const verify = row.badge === 'unverified' && row.address !== '<decrypt failed>'
+    const verify = row.badge === 'unverified' && row.addressAvailable !== false
       ? `<a class="btn secondary" href="/sign-in/emails/verify?address=${escAttr(row.encodedAddress)}">${htmlText('account.emails.verify')}</a>`
       : '';
     const actions = [verify, makePrimary, remove].filter(Boolean).join('');
@@ -2468,6 +2458,7 @@ export function renderEmailVerify({
   addressInputValue = '',
   error = '',
   alreadyVerified = false,
+  canResend = true,
   menu,
 }) {
   if (alreadyVerified) {
@@ -2483,24 +2474,29 @@ export function renderEmailVerify({
   const errorHtml = error ? `<p class="error">${esc(error)}</p>` : '';
   const addressFieldHtml = address
     ? `<input type="hidden" name="address" value="${escAttr(address)}">`
-    : `<input type="email" name="address" value="${escAttr(addressInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
+    : `<label for="verify-address">${htmlText('account.emails.email')}</label><input id="verify-address" type="email" name="address" value="${escAttr(addressInputValue)}" required autocomplete="email" placeholder="you@example.com" maxlength="254">`;
   const subhead = address
-    ? `${htmlText('account.emails.wesentacodeto')} <strong>${esc(address)}</strong>${htmlText('account.emails.enteritbelow.v2')}`
-    : t('account.email.enteremailaddressand6digitcode');
+    ? `<strong>${esc(address)}</strong>`
+    : '';
   return layout({
     title: t('account.email.verifyemail'),
     body: `${topbar(menu)}
 <a class="back" href="/sign-in/emails">${BACK_SVG} ${htmlText('account.emails.emailaddresses')}</a>
 <h1>${htmlText('account.email.verifyemail')}</h1>
-<p class="lead">${subhead}</p>
+${subhead ? `<p class="lead">${subhead}</p>` : ''}
 ${errorHtml}
 <div class="card">
   <form method="post" action="/sign-in/emails/verify">
     ${addressFieldHtml}
     <label for="code">${htmlText('account.emails.n6digitcode')}</label>
-    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code" autofocus required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
+    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code"${address ? ' autofocus' : ''} required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
     <button class="btn primary block" type="submit">${htmlText('account.emails.verify')}</button>
   </form>
+  ${address && canResend ? `<p class="disclosure">${htmlText('account.signin.didntgetit')}</p>
+  <form method="post" action="/sign-in/emails/add">
+    <input type="hidden" name="address" value="${escAttr(address)}">
+    <button class="btn secondary block" type="submit">${htmlText('account.signin.requestanewcode')}</button>
+  </form>` : ''}
 </div>`,
   });
 }
@@ -2517,6 +2513,8 @@ function transparencyExportCard() {
 }
 
 export function renderTransparency({
+  signInHref = '/?signin',
+  nowMs = Date.now(),
   signedIn = true,
   accountId,
   accountCreatedAt,
@@ -2535,15 +2533,8 @@ export function renderTransparency({
       title: t('account.transparency.datatransparency'),
       body: `${brandbar()}
 <h1>${htmlText('account.transparency.datatransparency')}</h1>
+<a class="btn primary" href="${escAttr(signInHref)}">${htmlText('account.transparency.signintomanageyourservices')}</a>
 ${transparencyIntro(transparencyLeadSignedOut())}
-<div class="card">
-  <div class="empty">
-    ${IC_EMPTY_DATA_SVG}
-    <h2>${htmlText('account.transparency.wedonthaveanythingaboutyou')}</h2>
-    <p>${htmlText('account.transparency.solpbcdoesntknowwhoyou')}</p>
-    <a class="btn primary" href="/">${htmlText('account.transparency.signintomanageyourservices')}</a>
-  </div>
-</div>
 <p class="disclosure">${htmlText('account.transparency.structureiscommitmentwhatweholdfor')}</p>`,
     });
   }
@@ -2560,10 +2551,10 @@ ${transparencyIntro(transparencyLeadSignedOut())}
 </div></div>`;
   }).join('');
   const sessionHtml = sessions.map((row) => {
-    const status = row.revokedAt == null ? t('account.transparency.active') : t('account.transparency.revoked2', { date: formatDate(row.revokedAt) });
+    const status = row.revokedAt == null ? row.expiresAt < nowMs ? '' : t('account.transparency.active') : t('account.transparency.revoked2', { date: formatDate(row.revokedAt) });
     return `<div class="row" style="cursor:default"><div class="body">
   <div class="title">${esc(row.deviceLabel)}</div>
-  <div class="desc">${esc(row.ipLabel)} ${htmlText('account.transparency.created2')} ${esc(formatDate(row.createdAt))} ${htmlText('account.transparency.lastactive')} ${esc(formatDate(row.lastActiveAt))} ${htmlText('account.transparency.expires')} ${esc(formatDate(row.expiresAt))} · ${esc(status)}</div>
+  <div class="desc">${esc(row.ipLabel)} ${htmlText('account.transparency.created2')} ${esc(formatDate(row.createdAt))} ${htmlText('account.transparency.lastactive')} ${esc(formatDate(row.lastActiveAt))} ${htmlText('account.transparency.expires')} ${esc(formatDate(row.expiresAt))}${status ? ` · ${esc(status)}` : ''}</div>
 </div></div>`;
   }).join('');
   return layout({
@@ -2856,10 +2847,9 @@ function transparencyRecordRow(className, record, fields) {
     } else if (value.length > TRANSPARENCY_LONG_TEXT) {
       extra.push(`<details><summary style="cursor:pointer;padding:12px 0">${label}</summary><p style="white-space:pre-wrap">${esc(value)}</p></details>`);
     } else {
-      // A label and a short value stay together; an id may wrap anywhere on a narrow screen.
       parts.push(name === 'instance_id'
         ? `${label} <span style="${TRANSPARENCY_MONO}">${esc(value)}</span>`
-        : `<span style="white-space:nowrap">${label ? `${label} ` : ''}${esc(value)}</span>`);
+        : `<span>${label ? `${label} ` : ''}${esc(value)}</span>`);
     }
   }
   const mono = titleName === 'instance_id' || titleName === 'stripe_customer_id';
@@ -2937,6 +2927,7 @@ ${others.map(block).join('\n')}`);
 // drifting into different accessibility behaviour.
 export function renderDeletionForm({
   heading,
+  subsection = false,
   action,
   submitLabel,
   fields = [],
@@ -2956,6 +2947,7 @@ export function renderDeletionForm({
   <ul>${errors.map((entry) => `<li><a href="#${escAttr(entry.id)}">${esc(entry.message)}</a></li>`).join('')}</ul>
 </div>`
     : '';
+  const generalError = error && !fields.length ? `<p class="error" role="alert">${esc(error)}</p>` : '';
   const hiddenHtml = Object.entries(hidden)
     .map(([name, value]) => `<input type="hidden" name="${escAttr(name)}" value="${escAttr(value)}">`)
     .join('');
@@ -2971,8 +2963,9 @@ export function renderDeletionForm({
   ${fieldError ? `<p class="error" id="${escAttr(errorId)}">${esc(fieldError.message)}</p>` : ''}
 </div>`;
   }).join('');
-  return `<h1>${esc(heading)}</h1>
-${errorSummary}
+  const title = subsection ? `<h2>${esc(heading)}</h2>` : `<h1>${esc(heading)}</h1>`;
+  return `${title}
+${errorSummary}${generalError}
 <p class="notice" aria-live="polite" id="${escAttr(statusId)}">${esc(status)}</p>
 ${intro ? `<p class="lead">${esc(intro)}</p>` : ''}
 <div class="card"><form method="${escAttr(method)}" action="${escAttr(action)}">
@@ -3048,6 +3041,7 @@ ${renderDeletionForm({
   }],
 })}
 ${renderDeletionForm({
+  subsection: true,
   heading: t('account.deletion.confirmwithyourpasskey'),
   action,
   submitLabel: actionLabel,
@@ -3104,6 +3098,7 @@ ${renderDeletionForm({
   }],
 })}
 ${renderDeletionForm({
+  subsection: true,
   heading: t('account.portal.passkeyverification'),
   action: '/account/export',
   submitLabel: t('account.portal.downloadfile'),
@@ -3166,12 +3161,13 @@ export function deletionDeadlineLine(deadline) {
   return t('account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin', { deadline });
 }
 
-export function renderDeletionStatus({ state = t('account.deletion.wecantshowwherethisstands'), canCancel = false, canSignInToCancel = false, deadline = '', schedule = [] } = {}) {
+export function renderDeletionStatus({ kept = false, state = t('account.deletion.wecantshowwherethisstands'), canCancel = false, canSignInToCancel = false, deadline = '', schedule = [] } = {}) {
   const action = canCancel
     ? '<p><a class="btn primary" href="/account/delete">' + htmlText('account.deletion.keepmysignin') + '</a></p>'
     : canSignInToCancel
       ? `<p>${esc(deletionStatusSignInLine())}</p><p><a class="btn primary" href="/?signin">${esc(deletionStatusSignInLink())}</a></p>`
-      : '';
+      : kept ? `<p><a class="btn primary" href="/">${htmlText('account.billing.yourservices')}</a></p>`
+      : `<p><a href="https://support.solstone.app/">${htmlText('account.portal.support')}</a></p>`;
   return layout({
     title: t('account.deletion.yoursignin2'),
     body: `<div class="card">${brandbar()}<h1>${htmlText('account.deletion.yoursignin2')}</h1><p aria-live="polite">${esc(state)}</p>${deadline ? `<p>${esc(deletionDeadlineLine(deadline))}</p>` : ''}${closureScheduleList(schedule, 'held')}${action}</div>`,
@@ -3385,6 +3381,8 @@ export function renderCredentialChangeProofPage({
   sendError = '',
   status = '',
   passkeyStatus = '',
+  passkeyRequired = false,
+  otpVerified = false,
   codeSent = false,
 }) {
   const verifyHintId = 'credential-change-otp-code-hint';
@@ -3411,12 +3409,12 @@ export function renderCredentialChangeProofPage({
 <h1>${htmlText('account.portal.confirmitsyou')}</h1>
 ${errorSummary}
 <p class="notice" aria-live="polite" id="credential-change-otp-status">${esc(status)}</p>
-<p class="lead">${htmlText('account.deletion.confirmitsyouwithfreshcode')}</p>
+${otpVerified ? '' : `<p class="lead">${htmlText('account.deletion.confirmitsyouwithfreshcode')}</p>
 <div class="card"><form method="post" action="/account/credential-change/proof/otp">
 <input type="hidden" name="next" value="${escAttr(next)}">
 <button class="${sendButtonClass}" type="submit">${htmlText('account.deletion.sendcode')}</button>
-</form></div>
-<div class="card"><form method="post" action="/account/credential-change/proof/otp/verify">
+</form></div>`}
+${codeSent || error ? `<div class="card"><form method="post" action="/account/credential-change/proof/otp/verify">
 <input type="hidden" name="next" value="${escAttr(next)}">
 <p class="hint">${htmlText('account.portal.thischangeneedsfreshcodeentercode')}</p>
 <div class="field">
@@ -3426,8 +3424,8 @@ ${errorSummary}
   ${error ? `<p class="error" id="${verifyErrorId}">${esc(error)}</p>` : ''}
 </div>
 <button class="${verifyButtonClass}" type="submit">${htmlText('account.portal.verifycode')}</button>
-</form></div>
-<h2 style="margin-top:24px">${htmlText('account.portal.passkeyverification2')}</h2>
+</form></div>` : ''}
+${passkeyRequired ? `<h2 style="margin-top:24px">${htmlText('account.portal.passkeyverification2')}</h2>
 <p class="notice" aria-live="polite" id="credential-change-passkey-status">${esc(passkeyStatus)}</p>
 <p class="lead">${htmlText('account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef')}</p>
 <div class="card"><form method="get" action="${escAttr(next)}">
@@ -3436,7 +3434,7 @@ ${errorSummary}
 <button class="btn secondary" type="submit">${htmlText('account.portal.continue')}</button>
 </div>
 </form></div>
-${credentialChangePasskeyScript()}`,
+${credentialChangePasskeyScript()}` : ''}`,
   });
 }
 
@@ -3459,7 +3457,7 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
     const finishBody = await finish.json().catch(() => ({}));
     if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; return; }
     if (finishBody.ready) { window.location.href = next; return; }
-    status.textContent = ${scriptText('account.portal.passkeyverifiedcheckyouremailforacodetoo', "'")};
+    status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
   } catch (_) { status.textContent = ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; }
 }));
 </script>`;
@@ -3527,8 +3525,8 @@ export function renderSignInPasskeys({ rows, enrollJsIncluded, menu }) {
 <a class="back" href="/sign-in">${BACK_SVG} ${htmlText('account.passkeys.yoursignin')}</a>
 <h1>${htmlText('account.passkeys.passkeys')}</h1>
 <p class="lead">${htmlText('account.passkey.howyousigninyoucanhave')}</p>
-${emptyState}
-${groupHtml}
+<div id="passkey-list" tabindex="-1">${emptyState}
+${groupHtml}</div>
 <div class="card">
   <h2>${htmlText('account.passkeys.addapasskey')}</h2>
   <label for="passkey-friendly-name">${htmlText('account.passkeys.devicename')}</label>
@@ -3595,7 +3593,7 @@ ${scoutLinks}`,
     return page({
       statusLine: '<span class="pill on" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.scout.approved') + '</span> ' + htmlText('account.scout.nbspscoutaccessisapprovedforthissignin') + '',
       lead: sppOnSale
-        ? t('account.services.confidentialprocessingiscomplimentarywhileyoure')
+        ? scoutBenefits()
         : t('account.services.confidentialprocessingisavailableapprovedscoutsena2'),
       content: ackForm,
     });
@@ -3612,9 +3610,9 @@ ${scoutLinks}`,
   }
 
   return page({
-    statusLine: '<span class="pill off" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.notapproved') + '</span>',
+    statusLine: application ? pill('off', t('account.services.notapproved')) : '',
     lead: sppOnSale
-      ? t('account.services.requestscoutaccessforthissignin2')
+      ? scoutBenefits()
       : t('account.services.requestscoutaccessforthissignin'),
     content: `<div class="card">
   <h2>${htmlText('account.services.requestaccess')}</h2>
@@ -3652,6 +3650,9 @@ function scoutCovenantFields() {
 export function renderGoodbye() {
   return layout({
     title: t('account.signin.signedout'),
+    afterMain: `<script>${clearSupportDraftJs()}
+window.addEventListener('pageshow', function (event) { if (event.persisted) location.reload(); });
+document.addEventListener('visibilitychange', function () { if (!document.hidden) location.reload(); });</script>`,
     body: `${brandbar()}
 <h1>${htmlText('account.signin.signedout2')}</h1>
 <p class="lead">${htmlText('account.signin.seeyounexttime')}</p>
@@ -3662,7 +3663,7 @@ export function renderGoodbye() {
 // Terms of Service copy is sourced from the canonical Terms text via the account i18n catalog.
 // Keep top-level divisions (Short version, How to read, Part one, Part two, statutory annex) at <h2>
 // and numbered clauses (1–16) at <h3>; never alter the published legal wording here.
-export function renderServicesTerms() {
+export function renderServicesTerms({ deletionActive = false } = {}) {
   const translated = termsTranslated();
   // On a translated page the notice is in the footer only.
   const notice = translated ? '' : portalEnglishNotice('margin:10px 0 18px');
@@ -3672,8 +3673,7 @@ export function renderServicesTerms() {
     const enTitle = t('account.terms.solstoneservicesterms');
     return {
       title: enTitle,
-      body: `${brandbar()}
-<h1>${esc(enTitle)}</h1>${notice}
+      body: `<h1>${esc(enTitle)}</h1>
 <p class="meta"><em>${esc(t('account.terms.effectivenovember102026solpbcacoloradopublicbe'))}</em></p>
 <p>${termsText('account.terms.thesetermscover1servicessolstoneapp2theplaceyo', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p class="terms-box"><strong>${esc(t('account.terms.paidservicesrenewautomaticallyasubscriptionren'))}</strong></p>
@@ -3879,7 +3879,20 @@ export function renderServicesTerms() {
     };
   };
   const { title, body } = translated ? terms() : english(terms);
-  return layout({ title, mainClass: 'terms', body });
+  const links = [];
+  const sections = body.replace(/<h([23])>([^<]+)<\/h\1>/g, (_, level, heading) => {
+    const id = 'terms-' + (links.length + 1);
+    links.push(`<a href="#${id}">${heading}</a>`);
+    return `<h${level} id="${id}">${heading}</h${level}>`;
+  });
+  const back = deletionActive ? '/account/delete' : '/';
+  const nav = `<a class="back" href="${back}">${BACK_SVG} ${htmlText(deletionActive ? 'account.deletion.closingyoursignin' : 'account.billing.yourservices')}</a>
+${languagePicker()}${notice}`;
+  const contents = `<details class="terms-links"><summary>${htmlText('account.checkout.onthispage')}</summary>
+<nav${translated ? '' : ' lang="en"'}>${links.join('')}</nav></details>`;
+  return layout({ title, mainClass: 'terms', showPicker: false, deletionActive,
+    body: `${brandbar()}${nav}<div${translated ? '' : ' lang="en"'}>${sections.replace('</h1>', () => '</h1>' + contents)}</div>` });
+
 }
 
 // Shown when the CSRF synchronizer token is missing or doesn't match, the
@@ -4029,7 +4042,7 @@ function keyFactsBody(rows, service, { onServicePage = true } = {}) {
 }
 
 function keyInformation(rows, service) {
-  return `<section class="card" data-key-info style="margin:0 0 16px">
+  return `<section class="card" data-key-info lang="en" style="margin:0 0 16px">
     <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
     ${keyFactsBody(rows, service)}
   </section>
@@ -4085,7 +4098,7 @@ const START_NOW_LEAD = enT('account.portal.startmyservicenow');
 const START_NOW_BODY = enT('account.portal.imaskingsolpbcstartthis');
 
 function startNowField() {
-  return `<label class="ack">
+  return `<label class="ack" lang="en">
       <input type="checkbox" name="start_now" value="yes" required>
       <span><strong>${esc(START_NOW_LEAD)}</strong> ${esc(START_NOW_BODY)}</span>
     </label>`;
@@ -4100,7 +4113,7 @@ function withdrawalDoor(withdrawal, { serviceName = '', service = '' } = {}) {
     let lead = t('account.withdrawal.youcanstillwithdrawhereforafullrefund', { what });
     if (date && withdrawal.renewed) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterthed', { what, date });
     else if (date) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterfora', { what, date });
-    return `<div class="card" style="margin-top:16px">
+    return `<div class="card" lang="en" style="margin-top:16px">
   <p>${esc(lead)}</p>
   ${service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : ''}
   <a class="btn secondary" href="${escAttr(withdrawal.path)}">${esc(WITHDRAWAL_DOOR_LABEL)}</a>
@@ -4119,7 +4132,7 @@ function withdrawalFlashMessages(flash, serviceName) {
     if (flash.withdrawal === 'done') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew', { serviceName, refunding }));
     if (flash.withdrawal === 'done_unsent') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew2', { serviceName, refunding }));
     if (flash.withdrawal === 'missing') messages.push(t('account.withdrawal.thereisnosubscriptionherewithdrawfrom'));
-    return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
+    return messages.map((message) => `<p class="notice" lang="en">${esc(message)}</p>`).join('');
   });
 }
 
@@ -4178,11 +4191,12 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
   return layout({
     title,
     body: `${topbar(menu)}
+${portalEnglishNotice()}<div lang="en">
 <a class="back" href="${escAttr(def.path)}">${BACK_SVG} ${backLabel}</a>
 <div class="pagehead">
   <h1>${esc(title)}</h1>
-</div>${portalEnglishNotice()}
-${content}`,
+</div>
+${content}</div>`,
   });
 }
 
@@ -4243,16 +4257,23 @@ function keepItOn(rulesCancel, sentence) {
 function cancelContractLink(href, withdrawal = null, serviceName = '') {
   if (!href) return '';
   const pointer = withdrawalPointer(withdrawal, serviceName);
-  return `\n${pointer ? `<p class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" href="${escAttr(href)}">${esc(CANCEL_CONTRACT_LABEL)}</a></p>`;
+  return `\n${pointer ? `<p lang="en" class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" lang="en" href="${escAttr(href)}">${esc(CANCEL_CONTRACT_LABEL)}</a></p>`;
 }
 
 // The billing page's own "cancel contracts here" for one paid service, with its pointer.
+function contractName({ service, retiredRelay }) {
+  if (service === 'spl_hosted') return enT(retiredRelay ? 'account.billing.privatenetworksubscription' : 'account.billing.privatenetwork');
+  if (service === 'spb_hosted') return enT('account.enable.encryptedbackup');
+  if (service === 'spp_hosted') return enT('account.enable.confidentialprocessing');
+  return 'solstone.me';
+}
+
 function billingCancelContract(entry) {
   if (!entry.cancelContract) return '';
-  const pointer = withdrawalPointer(entry.withdrawal, entry.name);
+  const pointer = withdrawalPointer(entry.withdrawal, contractName(entry));
   return `<div class="card" style="margin-top:16px">
   <h2>${esc(entry.name)}</h2>
-  ${pointer ? `<p>${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" href="${escAttr(entry.cancelContract)}">${esc(CANCEL_CONTRACT_LABEL)}</a>
+  ${pointer ? `<p lang="en">${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" lang="en" href="${escAttr(entry.cancelContract)}">${esc(CANCEL_CONTRACT_LABEL)}</a>
 </div>`;
 }
 
@@ -4283,13 +4304,14 @@ function cancelContractPage(menu, title, content, { back = '', notice = '' } = {
   return layout({
     title,
     body: `${topbar(menu)}
+${portalEnglishNotice()}<div lang="en">
 ${CANCEL_PAGE_STYLE}
 ${back}
 ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
 <div class="pagehead">
   <h1>${esc(title)}</h1>
-</div>${portalEnglishNotice()}
-${content}`,
+</div>
+${content}</div>`,
   });
 }
 
@@ -4394,49 +4416,55 @@ export function renderCancelContractDone({ menu, declaration, emailed, backHref 
 </div>`, { back: cancelBackLink(backHref) });
 }
 
-function billingPortalForm({ csrf, buttonText = t('account.billing.managebilling'), buttonClass = 'btn primary', action = '/billing/portal' }) {
+function billingPortalForm({ csrf, service = '', buttonText = t('account.billing.managebilling'), buttonClass = 'btn primary', action = '/billing/portal' }) {
   return `<form method="post" action="${escAttr(action)}">
   <input type="hidden" name="csrf" value="${escAttr(csrf)}">
+  ${service ? `<input type="hidden" name="service" value="${escAttr(service)}">` : ''}
   <button class="${buttonClass}" type="submit">${esc(buttonText)}</button>
 </form>`;
 }
 
-function billingFlashMessages(flash) {
+function billingFlashMessages(flash, entitlement) {
   const messages = [];
   if (flash.checkout === 'retired') messages.push(t('account.enable.splretired.lead'));
   if (flash.checkout === 'invalid') messages.push(t('account.billing.chooseyearlyormonthlybilling'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingcouldntstarttryagain'));
   if (flash.checkout === 'error') messages.push(t('account.billing.billingcouldntstarttryagain'));
-  if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
+  if (flash.checkout === 'comped' && entitlement?.source === 'comp' && entitlement.status === 'active') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableafterhostingstarts'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));
+  if (flash.checkout === 'success' && !['active', 'past_due'].includes(entitlement?.status)) {
+    return `<p class="notice">${guidance('pending')} <a href="/support">${htmlText('account.portal.support')}</a></p>`;
+  }
   return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
 }
 
-function smeBillingFlashMessages(flash) {
+function smeBillingFlashMessages(flash, entitlement) {
   const messages = [];
-  if (flash.checkout === 'success') messages.push(t('account.billing.paymentreceiveditcantakemomentshow'));
-  if (flash.checkout === 'cancel') messages.push(t('account.billing.nochargemade'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingneedsanemailaddressonyour'));
   if (['invalid', 'error'].includes(flash.checkout)) messages.push(t('account.billing.billingcouldntstarttryagain'));
-  if (flash.checkout === 'covered') messages.push(t('account.billing.thissigninalreadyhassubscription'));
-  if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
+  if (flash.checkout === 'covered' && entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status)) messages.push(t('account.billing.thissigninalreadyhassubscription'));
+  if (flash.checkout === 'comped' && entitlement?.source === 'comp' && entitlement.status === 'active') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableoncepaymenthas'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));
+  if (flash.checkout === 'success' && !['active', 'past_due'].includes(entitlement?.status)) {
+    return `<p class="notice">${guidance('pending')} <a href="/support">${htmlText('account.portal.support')}</a></p>`;
+  }
   return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
 }
 
-function spbBillingFlashMessages(flash) {
+function spbBillingFlashMessages(flash, entitlement) {
   const messages = [];
-  if (flash.checkout === 'success') messages.push(t('account.billing.paymentreceiveditcantakemomentshow'));
-  if (flash.checkout === 'cancel') messages.push(t('account.billing.nochargemadeyoucanturnon'));
   if (flash.checkout === 'invalid') messages.push(t('account.billing.chooseyearlyormonthlybilling'));
   if (flash.checkout === 'email') messages.push(t('account.billing.billingcouldntstarttryagain'));
   if (flash.checkout === 'error') messages.push(t('account.billing.billingcouldntstarttryagain'));
-  if (flash.checkout === 'covered') messages.push(t('account.billing.thissigninalreadyhassubscription'));
-  if (flash.checkout === 'comped') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
+  if (flash.checkout === 'covered' && entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status)) messages.push(t('account.billing.thissigninalreadyhassubscription'));
+  if (flash.checkout === 'comped' && entitlement?.source === 'comp' && entitlement.status === 'active') messages.push(t('account.billing.yourealreadycoveredfreeasscout'));
   if (flash.billing === 'missing') messages.push(t('account.billing.billingmanagementisavailableafterencryptedbackup'));
   if (flash.billing === 'error') messages.push(t('account.billing.billingmanagementdidntopentryagain'));
+  if (flash.checkout === 'success' && !['active', 'past_due'].includes(entitlement?.status)) {
+    return `<p class="notice">${guidance('pending')} <a href="/support">${htmlText('account.portal.support')}</a></p>`;
+  }
   return messages.map((message) => `<p class="notice">${esc(message)}</p>`).join('');
 }
 
@@ -4457,6 +4485,11 @@ export function esc(value) {
 
 export function escAttr(value) {
   return esc(value).replace(/"/g, '&quot;');
+}
+
+function billingDate(entitlement, stopping = entitlement?.cancel_at_period_end) {
+  const end = entitlement?.current_period_end;
+  return formatUnixSecondsDate(stopping && end != null ? lastServiceSeconds(end) : end);
 }
 
 function formatUnixSecondsDate(seconds) {

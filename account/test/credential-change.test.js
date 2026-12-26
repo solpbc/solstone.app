@@ -168,7 +168,7 @@ describe('credential-change step-up', () => {
     expect(response.headers.get('Location')).toBe('/sign-in/passkeys');
   });
 
-  it('GET /account/credential-change/proof is side-effect-free and renders sibling send-code and verify forms', async () => {
+  it('GET /account/credential-change/proof is side-effect-free and offers only send-code before a code is sent', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
@@ -190,15 +190,13 @@ describe('credential-change step-up', () => {
     const sendIdx = forms.findIndex((form) => form.action === '/account/credential-change/proof/otp');
     const verifyIdx = forms.findIndex((form) => form.action === '/account/credential-change/proof/otp/verify');
     expect(sendIdx).toBeGreaterThanOrEqual(0);
-    expect(verifyIdx).toBeGreaterThan(sendIdx);
-    expect(forms[sendIdx].end).toBeLessThanOrEqual(forms[verifyIdx].start);
+    expect(verifyIdx).toBe(-1);
+    expect(body).not.toContain('data-credential-change-passkey');
+    expect(body).not.toContain(t('account.portal.thischangeneedsfreshcodeentercode'));
     expect(forms[sendIdx].method).toBe('post');
     expect(forms[sendIdx].html).toContain('<input type="hidden" name="next" value="/sign-in/emails">');
     expect(forms[sendIdx].html).toContain('class="btn primary"');
     expect(forms[sendIdx].html).toContain(t('account.deletion.sendcode'));
-    expect(forms[verifyIdx].method).toBe('post');
-    expect(forms[verifyIdx].html).toContain('<input type="hidden" name="next" value="/sign-in/emails">');
-    expect(forms[verifyIdx].html).toContain('class="btn secondary"');
     expect(body).not.toContain(t('account.credentialchange.emailverifiednowverifyyourpasskeytoo'));
   });
 
@@ -227,14 +225,15 @@ describe('credential-change step-up', () => {
       const body = await response.text();
       expect(body).not.toContain('evil.example');
       expect(body).toContain('<a class="back" href="/sign-in">');
-      expect(body).toContain('data-next="/sign-in"');
+      expect(body).not.toContain('data-credential-change-passkey');
       const forms = extractForms(body);
       const send = forms.find((f) => f.action === '/account/credential-change/proof/otp');
       const verify = forms.find((f) => f.action === '/account/credential-change/proof/otp/verify');
       const passkey = forms.find((f) => f.method === 'get');
       expect(send?.html).toContain('<input type="hidden" name="next" value="/sign-in">');
-      expect(verify?.html).toContain('<input type="hidden" name="next" value="/sign-in">');
-      expect(passkey?.action).toBe('/sign-in');
+      if (req.method === 'POST') expect(verify?.html).toContain('<input type="hidden" name="next" value="/sign-in">');
+      else expect(verify).toBeUndefined();
+      expect(passkey).toBeUndefined();
     }
   });
 
@@ -301,19 +300,17 @@ describe('credential-change step-up', () => {
     expect(await countProofRows(testEnv.DB, account.accountId)).toBe(rowsBefore);
     expect(otpDoneHtml).toContain(`id="credential-change-otp-status">${escapeHtml(t('account.credentialchange.emailverifiednowverifyyourpasskeytoo'))}</p>`);
     const otpDoneSend = extractForms(otpDoneHtml).find((f) => f.action === '/account/credential-change/proof/otp');
-    expect(otpDoneSend?.html).toContain('class="btn secondary"');
+    expect(otpDoneSend).toBeUndefined();
 
-    // Case 2: Both proofs fresh -> 200 with neither half-done notice.
+    // Case 2: Both proofs fresh -> resume the requested page.
     await seedCredentialChangeProof({
       accountId: account.accountId, sessionIdHash: session.idHash, testEnv, withPasskeyProof: true,
     });
     const bothDoneRes = await worker.fetch(new Request(`${ORIGIN}/account/credential-change/proof?next=%2Fsign-in%2Femails`, {
       headers: { Cookie: session.cookie },
     }), testEnv);
-    const bothDoneHtml = await bothDoneRes.text();
-    expect(bothDoneRes.status).toBe(200);
-    expect(bothDoneHtml).toContain('aria-live="polite" id="credential-change-otp-status"></p>');
-    expect(bothDoneHtml).toContain('aria-live="polite" id="credential-change-passkey-status"></p>');
+    expect(bothDoneRes.status).toBe(303);
+    expect(bothDoneRes.headers.get('Location')).toBe('/sign-in/emails');
 
     // Case 3: Passkey fresh first, OTP still needed -> retained on GET and after POST /otp.
     await workerEnv.DB.prepare('DELETE FROM account_deletion_proofs WHERE account_id = ?').bind(account.accountId).run();
@@ -333,13 +330,13 @@ describe('credential-change step-up', () => {
     const pkGetHtml = await (await worker.fetch(new Request(`${ORIGIN}/account/credential-change/proof?next=%2Fsign-in%2Femails`, {
       headers: { Cookie: session.cookie },
     }), testEnv)).text();
-    expect(pkGetHtml).toContain(`id="credential-change-passkey-status">${escapeHtml(t('account.portal.passkeyverifiedcheckyouremailforacodetoo'))}</p>`);
+    expect(pkGetHtml).toContain(`id="credential-change-passkey-status">${escapeHtml(t('account.portal.passkeyverified'))}</p>`);
 
     const pkPostRes = await worker.fetch(formPost('/account/credential-change/proof/otp', session.cookie, { next: '/sign-in/emails' }), testEnv);
     const pkPostHtml = await pkPostRes.text();
     expect(pkPostRes.status).toBe(200);
     expect(pkPostHtml).toContain(`id="credential-change-otp-status">${escapeHtml(t('account.deletion.codesent'))}</p>`);
-    expect(pkPostHtml).toContain(`id="credential-change-passkey-status">${escapeHtml(t('account.portal.passkeyverifiedcheckyouremailforacodetoo'))}</p>`);
+    expect(pkPostHtml).toContain(`id="credential-change-passkey-status">${escapeHtml(t('account.portal.passkeyverified'))}</p>`);
   });
 
   it('maps POST /otp errors to 400 (missing email), 500 (mail send), and 429 (rate limit) with a single alert and no false aria-invalid', async () => {
@@ -597,7 +594,7 @@ function expectSingleSendAlert(html, expectedMessage, expectedNext) {
   expect(html).not.toContain('id="credential-change-otp-code-error"');
   const forms = extractForms(html);
   expect(extractHiddenNext(forms.find((f) => f.action === '/account/credential-change/proof/otp').html)).toBe(expectedNext);
-  expect(extractHiddenNext(forms.find((f) => f.action === '/account/credential-change/proof/otp/verify').html)).toBe(expectedNext);
+  expect(forms.some((f) => f.action === '/account/credential-change/proof/otp/verify')).toBe(false);
 }
 
 function expectSingleVerifyAlert(html, expectedMessage, expectedNext) {

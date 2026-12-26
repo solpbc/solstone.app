@@ -55,7 +55,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       sessionIdHash: guard.session.id_hash,
       purpose: PURPOSE,
     });
-    if (!fresh.otpVerified || !fresh.passkeyVerified) return refusal(403, exportProofInvalid());
+    if (!fresh.otpVerified || !fresh.passkeyVerified) return exportError(req, env, guard, 403, exportProofInvalid());
 
     const local = await collectOwnerLocalExport({
       db: env.DB,
@@ -63,7 +63,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       accountId: guard.session.account_id,
     });
     if (!local.ok) {
-      return refusal(503, exportServiceUnavailable());
+      return exportError(req, env, guard, 503, exportServiceUnavailable());
     }
 
     const splClass = local.classes.find((c) => c.name === 'spl_bindings');
@@ -106,7 +106,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
 
     const encodedDocument = new TextEncoder().encode(JSON.stringify(document));
     if (encodedDocument.byteLength > EXPORT_DOCUMENT_BYTE_LIMIT) {
-      return refusal(503, exportServiceUnavailable());
+      return exportError(req, env, guard, 503, exportServiceUnavailable());
     }
 
     const consumeResult = await consumeFreshExportProofs(env.DB, {
@@ -115,7 +115,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       nowMs: Date.now(),
     });
     if (!consumeResult.authorized) {
-      return refusal(403, exportProofInvalid());
+      return exportError(req, env, guard, 403, exportProofInvalid());
     }
 
     return new Response(encodedDocument, {
@@ -140,10 +140,10 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
         ip: requestIp(req),
       });
     } catch (error) {
-      if (error?.message === 'proof_rate_limited') return refusal(429, t('account.export.toomanyverificationattemptstryagainlater'));
-      if (error?.message === 'deletion_proof_email_missing') return refusal(400, t('account.ownerexport.averifiedemailisrequiredtocontinue'));
+      if (error?.message === 'proof_rate_limited') return exportError(req, env, guard, 429, t('account.export.toomanyverificationattemptstryagainlater'));
+      if (error?.message === 'deletion_proof_email_missing') return exportError(req, env, guard, 400, t('account.ownerexport.averifiedemailisrequiredtocontinue'));
       console.error('owner export email verification could not start');
-      return refusal(500, t('account.export.emailverificationcouldntstart'));
+      return exportError(req, env, guard, 500, t('account.export.emailverificationcouldntstart'));
     }
     const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
     return signedInHtml(renderExportProofPage({ menu, status: t('account.ownerexport.codesent') }));
@@ -163,7 +163,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
         ip: requestIp(req),
       });
     } catch (error) {
-      if (error?.message === 'proof_rate_limited') return refusal(429, t('account.export.toomanyverificationattemptstryagainlater'));
+      if (error?.message === 'proof_rate_limited') return exportError(req, env, guard, 429, t('account.export.toomanyverificationattemptstryagainlater'));
       throw error;
     }
     const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
@@ -230,6 +230,12 @@ async function jsonBody(req) {
   } catch {
     return null;
   }
+}
+
+async function exportError(req, env, guard, status, error) {
+  if (!req.headers.get('Accept')?.includes('text/html')) return refusal(status, error);
+  const menu = await loadDeletionMenuContext(env, guard.session.account_id, guard.nowMs);
+  return signedInHtml(renderExportPage({ menu, error }), { status });
 }
 
 function refusal(status, message) {

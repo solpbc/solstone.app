@@ -21,7 +21,7 @@ describe('support create', () => {
     const support = makeSupportWorker({ 'POST /api/services/tickets': () => json({error: 'unavailable'}, 503) });
     const testEnv = makeTestEnv({ SUPPORT_WORKER: support });
     const {session} = await signedInAccount(testEnv);
-    const body = await (await worker.fetch(createRequest(session.cookie, {about: block.replaceAll('\n', '\r\n')}), testEnv)).text();
+    const body = await (await worker.fetch(createRequest(session, {about: block.replaceAll('\n', '\r\n')}), testEnv)).text();
     expect(support.requests[0].body).toEqual({product: 'solstone', subject: 'help me', description: 'details here', about: block});
     expect(body).toContain('name="about" aria-describedby="support-about-note">\n' + block + '</textarea>');
     expect(body).toContain('name="operation_key" value="' + 'a'.repeat(43) + '"');
@@ -34,7 +34,7 @@ describe('support create', () => {
     const testEnv = makeTestEnv({SUPPORT_WORKER: support});
     const {session} = await signedInAccount(testEnv);
     for (const about of [new File(['text'], 'about.txt'), ['one', 'two'], 'é'.repeat(4096) + 'x']) {
-      const response = await worker.fetch(createRequest(session.cookie, {about}), testEnv);
+      const response = await worker.fetch(createRequest(session, {about}), testEnv);
       const body = await response.text();
       expect(body).toContain('your versions');
       expect(body).toContain('name="operation_key" value="' + 'a'.repeat(43) + '"');
@@ -47,7 +47,7 @@ describe('support create', () => {
     const testEnv = makeTestEnv({SUPPORT_WORKER: support});
     const {session} = await signedInAccount(testEnv);
     const block = '\nwindows app 1.2.3 · windows 11 26100 · arm64\n ';
-    const body = await (await worker.fetch(createRequest(session.cookie, {about: block}), testEnv)).text();
+    const body = await (await worker.fetch(createRequest(session, {about: block}), testEnv)).text();
     expect(body).toContain('name="about" aria-describedby="support-about-note">\n' + block + '</textarea>');
     expect(body).toContain('name="operation_key" value="' + 'a'.repeat(43) + '"');
     expect(body).toContain('type="button" data-support-restart');
@@ -77,7 +77,7 @@ describe('support create', () => {
       testEnv,
     });
 
-    const response = await worker.fetch(createRequest(session.cookie, {
+    const response = await worker.fetch(createRequest(session, {
       file: new File(['hello'], 'log.txt', { type: 'text/plain' }),
       email: 'form-supplied@example.com',
     }), testEnv);
@@ -140,7 +140,7 @@ describe('support create', () => {
       testEnv,
     });
 
-    const response = await worker.fetch(createRequest(session.cookie), testEnv);
+    const response = await worker.fetch(createRequest(session), testEnv);
     const body = await response.text();
 
     expect(body).toContain('REQ_SECONDARY');
@@ -155,7 +155,7 @@ describe('support create', () => {
     const testEnv = makeTestEnv({ SUPPORT_WORKER: support });
     const { session } = await signedInAccount(testEnv);
 
-    const response = await worker.fetch(createRequest(session.cookie, {
+    const response = await worker.fetch(createRequest(session, {
       file: new File(['bad'], 'bad.log'),
     }), testEnv);
     const body = await response.text();
@@ -173,19 +173,31 @@ describe('support create', () => {
     const testEnv = makeTestEnv({ SUPPORT_WORKER: support });
     const { session } = await signedInAccount(testEnv);
 
-    const response = await worker.fetch(createRequest(session.cookie), testEnv);
+    const response = await worker.fetch(createRequest(session), testEnv);
     const body = await response.text();
 
     expect(body).toContain('the request could not be confirmed. the files were not sent.');
     expect(body).not.toContain('got it, this is request');
   });
 
+  it('rejects an earlier session form and does not contact support', async () => {
+    const support = makeSupportWorker({});
+    const testEnv = makeTestEnv({ SUPPORT_WORKER: support });
+    const { session } = await signedInAccount(testEnv);
+    const next = await seedSession(session.accountId, { testEnv });
+    const stale = createRequest({ ...next, draftTag: session.draftTag });
+    expect((await worker.fetch(stale, testEnv)).status).toBe(403);
+    expect(support.requests).toHaveLength(0);
+    await worker.fetch(createRequest(next), testEnv);
+    expect(support.requests.length).toBeGreaterThan(0);
+  });
+
   it('requires same-origin and a valid csrf token', async () => {
     const testEnv = makeTestEnv({ SUPPORT_WORKER: makeSupportWorker() });
     const { session } = await signedInAccount(testEnv);
 
-    const badOrigin = await worker.fetch(createRequest(session.cookie, { origin: 'https://bad.example' }), testEnv);
-    const badCsrf = await worker.fetch(createRequest(session.cookie, { csrf: 'bad' }), testEnv);
+    const badOrigin = await worker.fetch(createRequest(session, { origin: 'https://bad.example' }), testEnv);
+    const badCsrf = await worker.fetch(createRequest(session, { csrf: 'bad' }), testEnv);
 
     expect(badOrigin.status).toBe(403);
     expect(badOrigin.headers.get('Cache-Control')).toBe('no-store');
@@ -199,7 +211,7 @@ async function signedInAccount(testEnv) {
   return { account, session };
 }
 
-function createRequest(cookie, {
+function createRequest({ cookie, draftTag }, {
   origin = 'https://services.solstone.app',
   csrf = TEST_CSRF,
   file = null,
@@ -207,6 +219,7 @@ function createRequest(cookie, {
   about = undefined,
 } = {}) {
   const body = new FormData();
+  body.set('draft_session', draftTag);
   body.set('csrf', csrf);
   body.set('product', 'solstone');
   body.set('subject', 'help me');

@@ -1,7 +1,7 @@
 import { t } from '../../i18n/account.mjs';
 
 import { credentialChangeStepUpPath, requireFreshCredentialChangeProof } from './credential-change.js';
-import { decryptEmail } from './crypto.js';
+import { decryptEmail, hashKey, timingSafeEqual } from './crypto.js';
 import {
   applyScoutPendingWithEvent,
   countAccountEmails,
@@ -17,6 +17,7 @@ import {
   revokeSession,
   setScoutApplicationDataAcked,
 } from './db.js';
+import { canResumePortal, signInRedirect } from './enable.js';
 import { MAX_USE_CASE_LEN } from './enable-constants.js';
 import {
   formatDate,
@@ -62,7 +63,7 @@ export async function handleSignInShell(req, env) {
   if (guard instanceof Response) return guard;
   const { session, nowMs } = guard;
   const menu = await loadMenuContext(env, session.account_id, nowMs);
-  const sessionCount = await countActiveSessions(env.DB, session.account_id);
+  const sessionCount = await countActiveSessions(env.DB, session.account_id, nowMs);
   const passkeyCount = await countActivePasskeys(env.DB, session.account_id);
   const emailCount = await countAccountEmails(env.DB, session.account_id);
   return signedInHtml(renderSignInShell({
@@ -78,7 +79,7 @@ export async function handleSignInSessions(req, env) {
   if (guard instanceof Response) return guard;
   const { session, nowMs } = guard;
   const menu = await loadMenuContext(env, session.account_id, nowMs);
-  const rows = await listSessionsForAccount(env.DB, session.account_id);
+  const rows = await listSessionsForAccount(env.DB, session.account_id, nowMs);
   const viewRows = await Promise.all(rows.map((row) => sessionViewRow(row, env)));
   return signedInHtml(renderSignInSessions({
     rows: viewRows,
@@ -208,6 +209,12 @@ export async function requireSignedInSession(req, env) {
   const nowMs = Date.now();
   const session = await getValidSession(req, env, nowMs);
   if (!session) {
+    const path = new URL(req.url).pathname;
+    if (req.method === 'GET' && canResumePortal(path)) {
+      const response = await signInRedirect(env, path, '');
+      response.headers.set('Set-Cookie', clearSessionCookie());
+      return response;
+    }
     return signedInRedirect('/', { 'Set-Cookie': clearSessionCookie() });
   }
   return { session, nowMs };
@@ -233,6 +240,28 @@ export function signedInHtml(body, init = {}) {
     ...init,
     headers: { ...NO_STORE, ...(init.headers || {}) },
   });
+}
+
+// A receipt is only a short-lived display hint for this session. It never
+// authorizes an operation. Bind the result, service page and any renewal date.
+export async function operationReceipt(env, guard, path, fields) {
+  const time = String(guard.nowMs);
+  const params = new URLSearchParams(fields);
+  const proof = await hashKey('portal-receipt', JSON.stringify([guard.session.id_hash, path, params.toString(), time]), env);
+  return signedInRedirect(`${path}?${params}&receipt_at=${time}&receipt_sig=${proof}`);
+}
+
+export async function readOperationReceipt(env, guard, url) {
+  const params = url.searchParams;
+  const time = params.get('receipt_at');
+  const age = guard.nowMs - Number(time);
+  if (!time || !Number.isSafeInteger(age) || age < 0 || age > 300000) return {};
+  const fields = new URLSearchParams();
+  for (const name of ['withdrawal', 'renewed', 'journal']) {
+    if (params.has(name)) fields.set(name, params.get(name));
+  }
+  const expected = await hashKey('portal-receipt', JSON.stringify([guard.session.id_hash, url.pathname, fields.toString(), time]), env);
+  return timingSafeEqual(params.get('receipt_sig') || '', expected) ? Object.fromEntries(fields) : {};
 }
 
 export function signedInRedirect(to, headers = {}) {

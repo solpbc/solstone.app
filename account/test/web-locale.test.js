@@ -518,14 +518,14 @@ describe('AC4: central ?lang= propagation and safe inline selectors', () => {
         enroll: enrollJs(),
         erase: backupEraseJs(),
         delProof: renderDeletionProofPage({ menu: {}, purpose: 'delete' }),
-        credProof: renderCredentialChangeProofPage({ menu: {}, next: '/sign-in/passkeys' }),
+        credProof: renderCredentialChangeProofPage({ menu: {}, passkeyRequired: true, next: '/sign-in/passkeys' }),
       }),
     );
     expect(explicitJs.landing).toContain('fetch("/passkey/auth/finish?lang=de"');
     expect(explicitJs.landing).not.toContain('next_sig=sig');
     expect(explicitJs.landing).not.toContain('assertion=a');
     expect(explicitJs.landing).not.toContain('ca_pubkey=k');
-    expect(explicitJs.enroll).toContain('location.href = "/?lang=de"');
+    expect(explicitJs.enroll).toContain('location.href = skipButton ? "/?lang=de" : "/sign-in/passkeys?lang=de#passkey-list"');
     expect(explicitJs.enroll).toContain('fetch("/passkey/register/start?lang=de"');
     expect(explicitJs.enroll).toContain('fetch("/passkey/register/finish?lang=de"');
     expect(explicitJs.erase).toContain('"&lang=de"');
@@ -537,10 +537,10 @@ describe('AC4: central ?lang= propagation and safe inline selectors', () => {
       enroll: enrollJs(),
       erase: backupEraseJs(),
       delProof: renderDeletionProofPage({ menu: {}, purpose: 'delete' }),
-      credProof: renderCredentialChangeProofPage({ menu: {}, next: '/sign-in/passkeys' }),
+      credProof: renderCredentialChangeProofPage({ menu: {}, passkeyRequired: true, next: '/sign-in/passkeys' }),
     }));
     expect(bareJs.landing).toContain('fetch("/passkey/auth/finish"');
-    expect(bareJs.enroll).toContain('location.href = "/"');
+    expect(bareJs.enroll).toContain('location.href = skipButton ? "/" : "/sign-in/passkeys#passkey-list"');
     expect(bareJs.erase).not.toContain('&lang=');
     expect(bareJs.delProof).toContain("window.location.assign('/account/delete/review')");
     expect(bareJs.credProof).toContain('data-next="/sign-in/passkeys"');
@@ -897,7 +897,7 @@ describe('the services Terms in the reader\'s language', () => {
       heading: main.match(/<h1>(.*?)<\/h1>/)[1],
       underHeading: HEADING_NOTICE.test(main),
       text: main.replace(HEADING_NOTICE, ''),
-      footer,
+      footer: footer.replace(/<\/?a[^>]*>/g, ''),
       full: htmlText('account.portal.english.notice'),
       withTerms: htmlText('account.portal.english.notice.withterms'),
     };

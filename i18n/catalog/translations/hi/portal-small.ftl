@@ -1955,6 +1955,22 @@ account.support.yourversions = आपके वर्शन
 
 account.supportabout.yourversionsmustbetextpasteblock = वर्शन का विवरण टेक्स्ट में होना चाहिए। "जानकारी" से पूरा ब्लॉक पेस्ट करें।
 
+account.supportdraft.fieldapp = ऐप
+
+account.supportdraft.fieldbuild = बिल्ड
+
+account.supportdraft.fielderrorcode = त्रुटि कोड
+
+account.supportdraft.fieldos = OS
+
+account.supportdraft.fieldosversion = OS का वर्शन
+
+account.supportdraft.fieldroute = रूट
+
+account.supportdraft.fieldstate = स्थिति
+
+account.supportdraft.fieldversion = वर्शन
+
 account.supportdraft.recenterrorstatelines2 = हाल की त्रुटि या स्थिति की पंक्तियाँ:
 
 account.supportdraft.reportfrom2 = रिपोर्ट का स्रोत:{ $slot-1 }

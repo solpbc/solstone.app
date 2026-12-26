@@ -181,7 +181,7 @@ describe('static source checks', () => {
   it('keeps every acknowledgement checkbox on the shared accessible control contract', () => {
     const srcText = `${source}\n${portalCss}`;
     const checkboxInputs = srcText.match(/<input\b[^>]*type="checkbox"[^>]*>/g) || [];
-    const ackLabels = srcText.match(/<label class="ack">[\s\S]*?<\/label>/g) || [];
+    const ackLabels = srcText.match(/<label class="ack"(?: lang="en")?>[\s\S]*?<\/label>/g) || [];
     const ackInputs = ackLabels.flatMap((label) => label.match(/<input\b[^>]*type="checkbox"[^>]*>/g) || []);
 
     expect(checkboxInputs.length).toBeGreaterThan(0);

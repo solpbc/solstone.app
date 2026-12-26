@@ -165,12 +165,12 @@ describe('the withdrawal window beside the cancel function', () => {
       expect(door).toContain(`subscription: private network, $20 every year, bought on ${formatLongDate(spec.start)}`);
       const response = await post('/billing/withdraw/private-network', testEnv, { statement: statementOf(door) }, session);
       const location = response.headers.get('Location');
-      expect(location).toBe(`/private-network?withdrawal=done&renewed=${spec.renewal}`);
+      expect(location).toContain(`/private-network?withdrawal=done&renewed=${spec.renewal}&receipt_at=`);
 
       const notice = await text(location, testEnv, session);
       expect(notice).toContain(`we received your withdrawal. private network has stopped and won't renew, we're refunding everything you paid for its renewal on ${date}, and we've emailed you the acknowledgement.`);
       expect(await text(`/private-network?withdrawal=done_unsent&renewed=${spec.renewal}`, testEnv, session))
-        .toContain(`we received your withdrawal. private network has stopped and won't renew, and we're refunding everything you paid for its renewal on ${date}. the acknowledgement email hasn't gone out yet; we'll keep trying.`);
+        .not.toContain('we received your withdrawal');
 
       const ack = testEnv.EMAIL.sent.find((message) => message.to !== ALERTS);
       const ackText = ack.text || '';
@@ -197,6 +197,27 @@ describe('the withdrawal window beside the cancel function', () => {
       expect(page).not.toContain('we refund the whole months left');
     });
 
+    it('shows an unsent acknowledgement only to this session within five minutes', async () => {
+      const testEnv = makeTestEnv({ ...ON, emailSendError: true });
+      const spec = { id: 'sub_spl', start: NOW_S - 2 * DAY };
+      const { session, accountId } = await buyer(testEnv, [spec]);
+      const other = await seedSession(accountId, { testEnv });
+      fakeStripe([spec]);
+      const path = '/billing/withdraw/private-network';
+      const door = await text(path, testEnv, session);
+      const response = await post(path, testEnv, { statement: statementOf(door) }, session);
+      const receipt = response.headers.get('Location');
+      expect(receipt).toContain('withdrawal=done_unsent&receipt_at=');
+      const delayed = "the acknowledgement email hasn't gone out yet";
+      expect(await text(receipt, testEnv, session)).toContain(delayed);
+      expect(await text(receipt, testEnv, other)).not.toContain(delayed);
+      const issued = Number(new URL(receipt, 'https://services.solstone.app').searchParams.get('receipt_at'));
+      const clock = vi.spyOn(Date, 'now').mockReturnValue(issued + 300_000);
+      expect(await text(receipt, testEnv, session)).toContain(delayed);
+      clock.mockReturnValue(issued + 300_001);
+      expect(await text(receipt, testEnv, session)).not.toContain(delayed);
+    });
+
     it('leaves the first window\'s lines and notices as they were', async () => {
       const testEnv = makeTestEnv(ON);
       const start = NOW_S - 2 * DAY;
@@ -208,8 +229,11 @@ describe('the withdrawal window beside the cancel function', () => {
       expect(door).toContain(`if you withdraw, private network stops today and we refund everything you paid for this subscription. you have until the end of the 14th day after ${date}.`);
       expect(door).toContain(`subscription: private network, $20 every year, bought on ${date}`);
       const response = await post('/billing/withdraw/private-network', testEnv, { statement: statementOf(door) }, session);
-      expect(response.headers.get('Location')).toBe('/private-network?withdrawal=done');
-      expect(await text('/private-network?withdrawal=done', testEnv, session)).toContain("we're refunding everything you paid for it, and we've emailed you the acknowledgement.");
+      expect(response.headers.get('Location')).toContain('/private-network?withdrawal=done&receipt_at=');
+      expect(await text('/private-network?withdrawal=done', testEnv, session)).not.toContain('we received your withdrawal');
+      const receipt = response.headers.get('Location');
+      expect(await text(receipt.replace('done', 'done_unsent'), testEnv, session)).not.toContain('we received your withdrawal');
+      expect(await text(receipt, testEnv, session)).toContain("we're refunding everything you paid for it, and we've emailed you the acknowledgement.");
       expect(testEnv.EMAIL.sent[0].text).toContain(`bought on ${date}.`);
       expect(testEnv.EMAIL.sent[0].text).toContain("we're refunding everything you paid for this subscription");
     });
@@ -219,7 +243,7 @@ describe('the withdrawal window beside the cancel function', () => {
       const { session } = await buyer(testEnv, [{ id: 'sub_spl', start: NOW_S - 2 * DAY }]);
       fakeStripe([{ id: 'sub_spl', start: NOW_S - 2 * DAY }]);
       const page = await text(`/private-network?withdrawal=done&renewed=${NOW_S}`, testEnv, session);
-      expect(page).toContain("we're refunding everything you paid for it, and");
+      expect(page).not.toContain("we're refunding");
       expect(page).not.toContain('its renewal on');
     });
   });

@@ -6,7 +6,8 @@ import { t } from '../../i18n/account.mjs';
 // fetches an invoice, a charge or a payment method.
 
 import { hashKey, timingSafeEqual } from './crypto.js';
-import { getEntitlement, getStripeCustomerByAccount } from './db.js';
+import { getEntitlement, listStripeCustomersByAccount } from './db.js';
+import { serviceStripeCustomer } from './stripe-customers.js';
 import { billingEntryState, renderBilling } from './html.js';
 import { forbidden, originAllowed } from './index.js';
 import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
@@ -55,9 +56,9 @@ export async function handleBilling(req, env) {
   const { session, nowMs } = guard;
   const accountId = session.account_id;
   const services = billingServices();
-  const [menu, customer, csrf, ...entitlements] = await Promise.all([
+  const [menu, customers, csrf, ...entitlements] = await Promise.all([
     loadMenuContext(env, accountId, nowMs),
-    getStripeCustomerByAccount(env.DB, { accountId }),
+    listStripeCustomersByAccount(env.DB, { accountId }),
     csrfToken(env),
     ...services.map(({ service }) => getEntitlement(env.DB, { accountId, service })),
   ]);
@@ -83,7 +84,8 @@ export async function handleBilling(req, env) {
   const url = new URL(req.url);
   return signedInHtml(renderBilling({
     entries: entries.filter(Boolean),
-    hasCustomer: Boolean(customer),
+    hasCustomer: customers.length > 0,
+    separateCustomers: customers.length > 1,
     csrf,
     flash: { billing: url.searchParams.get('billing') || '' },
     menu,
@@ -99,10 +101,21 @@ export async function handleBillingManage(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
 
-  const customer = await getStripeCustomerByAccount(env.DB, { accountId: guard.session.account_id });
-  if (!customer) return signedInRedirect(`${BILLING_PATH}?billing=missing`);
+  const accountId = guard.session.account_id;
+  const service = form.get('service');
   let portal;
   try {
+    let customer;
+    if (service) {
+      if (!billingServices().some(entry => entry.service === service)) return signedInRedirect(BILLING_PATH);
+      const result = await serviceStripeCustomer(env, { accountId, service });
+      if (result.entitlement?.source === 'stripe' && result.entitlement.source_ref) customer = result.customer;
+    } else {
+      const customers = await listStripeCustomersByAccount(env.DB, { accountId });
+      if (customers.length > 1) return signedInRedirect(BILLING_PATH);
+      customer = customers[0];
+    }
+    if (!customer) return signedInRedirect(`${BILLING_PATH}?billing=missing`);
     portal = await createPortalSession(env, {
       customer: customer.stripe_customer_id,
       returnUrl: PORTAL_RETURN_URL,

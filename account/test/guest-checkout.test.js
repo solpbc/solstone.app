@@ -406,6 +406,29 @@ describe('buying solstone.me without signing in', () => {
     expect((await askOnce(s, page.nonce)).status).toBe(200);
   });
 
+  it.each([
+    ['sme', '/services/solstone-me'], ['spp', '/confidential-processing'], ['spb', '/services/backup'],
+  ])('carries a %s receipt through sign-in without selling again under a different address', async (tag, path) => {
+    const s = await scene({}, tag);
+    const { id, cookie } = await buy(s);
+    const receipt = await paidPage(s, id, cookie);
+    const link = receipt.html.match(/href="(\/\?next=[^"]+)"/)[1].replaceAll('&amp;', '&');
+    const prompt = await send(s, link);
+    expect(await prompt.text()).toContain('action="/signin/start"');
+    const owner = await accountFor(s, BUYER);
+    const other = await seedAccount({ testEnv: s.env, email: 'someoneelse@example.com' });
+    for (const accountId of [owner, other.accountId]) {
+      const session = await seedSession(accountId, { testEnv: s.env });
+      const headers = { Cookie: session.cookie };
+      const resume = await send(s, link, { headers });
+      expect(resume.headers.get('Location')).toBe(path + '?receipt=1');
+      const service = await send(s, path + '?receipt=1', { headers });
+      if (accountId === owner) expect(service.status).toBe(200);
+      else expect(service.headers.get('Location')).toBe('/billing?billing=return');
+    }
+    expect(s.stripe.creates).toHaveLength(1);
+  });
+
   describe('correcting a mistyped address', () => {
     const RIGHT = 'right@example.com';
 
@@ -414,8 +437,13 @@ describe('buying solstone.me without signing in', () => {
       const { id, cookie } = await buy(s, { email: 'wrnog@example.com' });
       const moved = await move(s, cookie, RIGHT);
       expect(moved.status).toBe(200);
-      expect(await moved.text()).toContain(RIGHT);
+      const corrected = await moved.text();
+      expect(corrected).toContain(RIGHT);
       const accountId = await accountFor(s, RIGHT);
+      const link = corrected.match(/href="(\/\?next=[^"]+)"/)[1].replaceAll('&amp;', '&');
+      const session = await seedSession(accountId, { testEnv: s.env });
+      const resumed = await send(s, link, { headers: { Cookie: session.cookie } });
+      expect(resumed.headers.get('Location')).toBe('/services/solstone-me?receipt=1');
       expect(await accountFor(s, 'wrnog@example.com')).toBeNull();
       expect(await rowCount('accounts')).toBe(1);
       expect(await sme(accountId)).toMatchObject({ status: 'active', source_ref: 'sub_1' });

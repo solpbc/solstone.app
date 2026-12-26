@@ -62,3 +62,8 @@ export function formatMomentUtc(seconds) {
   const d = new Date(seconds * 1000);
   return `${formatLongDate(seconds)}, ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')} UTC`;
 }
+
+// A scheduled end is an exclusive boundary. An immediate cancellation ends on that day.
+export function lastServiceSeconds(endsAt, today = false) {
+  return today ? endsAt : endsAt - 86400;
+}

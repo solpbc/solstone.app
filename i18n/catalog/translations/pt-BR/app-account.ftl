@@ -1990,6 +1990,22 @@ account.support.yourversions = suas versões
 
 account.supportabout.yourversionsmustbetextpasteblock = as suas versões precisam ser texto. cole o bloco da tela sobre o solstone.
 
+account.supportdraft.fieldapp = app
+
+account.supportdraft.fieldbuild = build
+
+account.supportdraft.fielderrorcode = código de erro
+
+account.supportdraft.fieldos = sistema
+
+account.supportdraft.fieldosversion = versão do sistema
+
+account.supportdraft.fieldroute = rota
+
+account.supportdraft.fieldstate = estado
+
+account.supportdraft.fieldversion = versão
+
 account.supportdraft.recenterrorstatelines2 = linhas recentes de erro e de estado:
 
 account.supportdraft.reportfrom2 = relato de{ $slot-1 }

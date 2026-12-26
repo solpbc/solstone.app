@@ -42,7 +42,8 @@ describe('deletion cancellation after the original session is lost', () => {
     for (const path of ['/account/delete', '/account/export', '/sign-in']) {
       const response = await worker.fetch(get(path, receipt), env);
       expect([302, 303]).toContain(response.status);
-      expect(response.headers.get('Location')).toBe('/');
+      if (path === '/sign-in') expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=/);
+      else expect(response.headers.get('Location')).toBe('/');
     }
     for (const path of ['/', '/transparency']) {
       const response = await worker.fetch(get(path, receipt), env);
@@ -104,8 +105,10 @@ describe('deletion cancellation after the original session is lost', () => {
     expect(verify.status).toBe(200);
 
     const cancel = await worker.fetch(post('/account/delete/cancel', cookie), env);
-    expect(cancel.status).toBe(303);
-    expect(cancel.headers.get('Location')).toBe('/account/delete');
+    expect(cancel.status).toBe(200);
+    const receipt = await cancel.text();
+    expect(receipt).toContain('you kept your sign-in');
+    expect(receipt).toContain('href="/"');
     await expect(phase()).resolves.toBe('cancelled');
     await expect(getValidSession(get('/', cookie), env, Date.now()))
       .resolves.toMatchObject({ account_id: owner.accountId });
@@ -130,7 +133,8 @@ describe('deletion cancellation after the original session is lost', () => {
 
     await verifiedCancelProof(owner.accountId, sessionIdHash, 'passkey');
     const cancel = await worker.fetch(post('/account/delete/cancel', cookie), env);
-    expect(cancel.status).toBe(303);
+    expect(cancel.status).toBe(200);
+    expect(await cancel.text()).toContain('you kept your sign-in');
     await expect(phase()).resolves.toBe('cancelled');
   });
 

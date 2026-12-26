@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: solstone.me prices and subscription.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "a2be01964648b540beef606c3343b6b6446687c46d3500f49ad5fd348fc9685d",
+  "risk": "payment",
+  "auto_merge": false
+}

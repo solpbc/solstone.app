@@ -271,15 +271,15 @@ export async function bumpSessionActivity(db, { idHash, accountId, nowMs, ipEncr
     .run();
 }
 
-export async function listSessionsForAccount(db, accountId) {
+export async function listSessionsForAccount(db, accountId, nowMs = Date.now()) {
   const { results } = await db
     .prepare(
       `SELECT id_hash, created_at, last_active_at, last_ip_encrypted, last_user_agent, operator_label
        FROM sessions
-       WHERE account_id = ? AND revoked_at IS NULL
+       WHERE account_id = ? AND revoked_at IS NULL AND expires_at >= ?
        ORDER BY last_active_at DESC, id_hash DESC`
     )
-    .bind(accountId)
+    .bind(accountId, nowMs)
     .all();
   return results || [];
 }
@@ -298,10 +298,10 @@ export async function revokeOtherSessions(db, { accountId, currentIdHash, nowMs 
     .run();
 }
 
-export async function countActiveSessions(db, accountId) {
+export async function countActiveSessions(db, accountId, nowMs = Date.now()) {
   const row = await db
-    .prepare('SELECT COUNT(*) AS count FROM sessions WHERE account_id = ? AND revoked_at IS NULL')
-    .bind(accountId)
+    .prepare('SELECT COUNT(*) AS count FROM sessions WHERE account_id = ? AND revoked_at IS NULL AND expires_at >= ?')
+    .bind(accountId, nowMs)
     .first();
   return row?.count || 0;
 }
@@ -2538,7 +2538,7 @@ export async function recordSubscriptionStartRequest(db, { checkoutSessionRef, a
 export async function listSubscriptionStartRequests(db, { accountId, service, sinceMs }) {
   const { results } = await db
     .prepare(
-      `SELECT checkout_session_ref, requested_at FROM subscription_start_requests
+      `SELECT checkout_session_ref, requested_at, subscription_ref FROM subscription_start_requests
        WHERE account_id = ? AND service = ? AND requested_at > ?
        ORDER BY requested_at DESC, rowid DESC`
     )

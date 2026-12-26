@@ -31,7 +31,7 @@ describe('the billing page', () => {
   it('sends a signed-out visitor through sign-in', async () => {
     const response = await get('/billing', makeTestEnv());
     expect(response.status).toBe(303);
-    expect(response.headers.get('Location')).toBe('/');
+    expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=.+/);
   });
 
   it('is linked from the signed-in home page beside your sign-in and data transparency', async () => {
@@ -92,7 +92,7 @@ describe('the billing page', () => {
 
   it.each([
     ['active', false, 'billing period end date: 2027-01-15'],
-    ['active', true, 'scheduled to stop on 2027-01-15'],
+    ['active', true, 'scheduled to stop on 2027-01-14'],
     ['past_due', true, 'your last payment needs attention'],
     ['lapsed', false, 'stopped on 2023-11-14'],
   ])('keeps relay billing independent of reach after retirement (%s, cancel pending %s)', async (status, cancelAtPeriodEnd, history) => {
@@ -125,7 +125,7 @@ describe('the billing page', () => {
 
     const text = visibleText(await (await get('/billing', testEnv, session.cookie)).text());
 
-    expect(text).toContain(`private network scheduled to stop on ${PERIOD_END_DATE}. manage billing to keep it. $20 /yr`);
+    expect(text).toContain(`private network scheduled to stop on 2027-01-14. manage billing to keep it. $20 /yr`);
     expect(text).toContain("encrypted backup the last payment didn't go through. manage billing to fix it. if the subscription ends, sol pbc keeps your encrypted copy for 30 days. $48 /yr");
     expect(text).toContain('solstone.me stopped on 2023-11-14 stopped');
     // A stopped subscription is not read.
@@ -182,6 +182,33 @@ describe('manage billing from the billing page', () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
+  });
+
+  it('scopes separate Stripe histories to the selected subscription on this sign-in', async () => {
+    const { testEnv, session, accountId } = await signedIn('two@example.com');
+    const mocks = {};
+    const services = ['spl_hosted', 'spb_hosted', 'sme_hosted'];
+    for (const service of services) {
+      await seedStripeCustomer(accountId, 'cus_' + service);
+      await seedEntitlement({ accountId, service, sourceRef: 'sub_' + service, currentPeriodEnd: PERIOD_END });
+      mocks['GET api.stripe.com/v1/subscriptions/sub_' + service] = async () => stripeJson({
+        ...subscription({ unitAmount: 500, interval: 'month' }), customer: 'cus_' + service, id: 'sub_' + service,
+      });
+    }
+    const { calls } = installStripeFetchMock({
+      ...mocks,
+      'POST api.stripe.com/v1/billing_portal/sessions': async () => stripeJson({ url: 'https://billing.stripe.test/manage' }),
+    });
+    const page = await (await get('/billing', testEnv, session.cookie)).text();
+    const manage = service => postForm('/billing/manage', testEnv, new URLSearchParams({ csrf: TEST_CSRF, service }), session.cookie);
+    for (const service of services) {
+      expect(page).toContain('name="service" value="' + service + '"');
+      expect((await manage(service)).headers.get('Location')).toBe('https://billing.stripe.test/manage');
+      expect(calls.at(-1).body.get('customer')).toBe('cus_' + service);
+    }
+    const count = calls.length;
+    for (const service of ['', 'cus_other']) expect((await manage(service)).headers.get('Location')).toBe('/billing');
+    expect(calls).toHaveLength(count);
   });
 
   it('opens the Stripe billing portal for the whole customer and returns to the billing page', async () => {
@@ -277,7 +304,7 @@ describe('the service pages agree with the billing page', () => {
 
     const html = await (await get('/private-network', testEnv, session.cookie)).text();
 
-    expect(html).toContain(`paid through ${PERIOD_END_DATE} · billed through Stripe.`);
+    expect(html).toContain(`paid through 2027-01-14 · billed through Stripe.`);
     expect(html).not.toContain('renews on');
     expect(calls).toHaveLength(0);
   });

@@ -10,6 +10,7 @@ import {
   noStore,
   requireSignedInSession,
   signedInHtml,
+  readOperationReceipt,
   signedInRedirect,
 } from './settings.js';
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
@@ -41,6 +42,10 @@ export async function handleServicesSme(req, env) {
   const journalUpdateNotice = Array.isArray(refusedRows) && refusedRows.some(
     (refusedAt) => typeof refusedAt === 'number' && refusedAt > nowMs - 7 * 86400000
   );
+  // A different email may be signed in. Never send a receipt back to a purchase offer.
+  if (url.searchParams.get('receipt') === '1' && !(entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status))) {
+    return signedInRedirect('/billing?billing=return');
+  }
   if (url.searchParams.get('checkout') === 'success') {
     const state = await turnOnReturn(env, { tag: 'sme', accountId: session.account_id, entitlement, nowMs });
     if (state) return signedInHtml(renderPaidReturn({ tag: 'sme', state }));
@@ -56,8 +61,8 @@ export async function handleServicesSme(req, env) {
     flash: {
       checkout: url.searchParams.get('checkout') || '',
       billing: url.searchParams.get('billing') || '',
-      withdrawal: url.searchParams.get('withdrawal') || '',
-      renewed: subscriptionRulesOn(env) ? url.searchParams.get('renewed') || '' : '',
+      withdrawal: url.searchParams.get('withdrawal') === 'missing' ? 'missing' : '',
+      ...await readOperationReceipt(env, guard, url),
     },
     menu,
     journalUpdateNotice,

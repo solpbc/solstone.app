@@ -9,14 +9,16 @@ function storage() {
   const data = new Map();
   return { data, getItem: key => data.get(key) || null, setItem: (key, value) => data.set(key, value), removeItem: key => data.delete(key) };
 }
-function draftPage({ hash = '', saved = storage(), returned = false, created = false, form = true } = {}) {
+const handoff = 'x'.repeat(43);
+function draftPage({ tag = 'first', reference = handoff, hash = '', saved = storage(), returned = false, created = false, form = true } = {}) {
   const events = {};
   const fields = Object.fromEntries(['about', 'product', 'subject', 'description'].map(key => [key, {value: ''}]));
+  fields.draft_session = {value:tag};
   const supportForm = {elements: fields, hasAttribute: () => returned, addEventListener: (name, listener) => {events[name] = listener;}};
   const appended = [];
-  const document = {querySelector: selector => selector === '[data-support-created]' ? created : selector === 'main' ? {append: (...values) => appended.push(...values)} : form ? supportForm : null, createElement: () => ({})};
+  const document = {addEventListener() {}, querySelector: selector => selector === '[data-support-created]' ? created : selector === 'main' ? {append: (...values) => appended.push(...values)} : form ? supportForm : null, createElement: () => ({})};
   const history = {replaceState() {}};
-  const run = () => new Function('window', 'document', 'sessionStorage', 'history', supportDraftJs())({location: {hash, pathname: '/support', search: ''}}, document, saved, history);
+  const run = () => new Function('window', 'document', 'sessionStorage', 'history', supportDraftJs(form ? null : handoff))({addEventListener() {}, location: {hash, pathname: '/support', search: reference ? '?handoff='+reference : ''}}, document, saved, history);
   return {run, fields, events, saved, appended};
 }
 
@@ -31,7 +33,7 @@ describe('support draft stays local through sign-in and owner edits', () => {
     expect(support.fields.description.value).not.toContain(BLOCK);
     support.fields.about.value = '';
     support.events.input();
-    const retry = draftPage({hash: FRAGMENT, saved});
+    const retry = draftPage({saved});
     retry.run();
     expect(retry.fields.about.value).toBe('');
   });
@@ -53,8 +55,26 @@ describe('support draft stays local through sign-in and owner edits', () => {
     const saved = {getItem() {throw Error('denied');}, setItem() {throw Error('denied');}};
     const page = draftPage({hash: FRAGMENT, saved, form: false});
     page.run();
-    expect(page.appended[1].textContent).toBe(BLOCK);
+    expect(page.appended[1].textContent).toContain(BLOCK);
+    expect(page.appended[1].textContent).toContain('1.2.3');
     expect(page.appended[0].textContent).toContain("couldn't save this report");
+  });
+  it('drops edits on session change, including legacy and abandoned reports', () => {
+    const saved = storage();
+    const a = draftPage({saved});
+    a.run();
+    a.fields.subject.value = 'local subject';
+    a.events.input();
+    saved.setItem('solstone-support-draft-v1', JSON.stringify({subject:'legacy'}));
+    const b = draftPage({saved, tag:'second'});
+    b.run();
+    expect(b.fields.subject.value).toBe('');
+    expect(saved.data.size).toBe(0);
+    draftPage({hash: FRAGMENT, form:false, saved}).run();
+    const unrelated = draftPage({saved, reference:''});
+    unrelated.run();
+    expect(unrelated.fields.about.value).toBe('');
+    expect(saved.data.size).toBe(0);
   });
   it('preserves LF and spaces and distinguishes the exact UTF-8 boundary', () => {
     expect(parseAbout(BLOCK.replaceAll('\n', '\r\n'))).toEqual({ok: true, value: BLOCK});

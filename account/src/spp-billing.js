@@ -11,6 +11,8 @@ import {
   noStore,
   requireSignedInSession,
   signedInHtml,
+  operationReceipt,
+  readOperationReceipt,
   signedInRedirect,
 } from './settings.js';
 import { SPP_HOSTED_SERVICE as SERVICE, isSppEntitledToServe } from './spp-entitlement.js';
@@ -42,6 +44,10 @@ export async function handleServicesSpp(req, env) {
     listSppBindingsWithDates(env.DB, session.account_id),
   ]);
   if (!onSale) return signedInHtml(renderServicesSpp({ entitlement, menu }));
+  // A different email may be signed in. Never send a receipt back to a purchase offer.
+  if (url.searchParams.get('receipt') === '1' && !(entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status))) {
+    return signedInRedirect('/billing?billing=return');
+  }
   if (url.searchParams.get('checkout') === 'success') {
     const state = await turnOnReturn(env, { tag: 'spp', accountId: session.account_id, entitlement, nowMs });
     if (state) return signedInHtml(renderPaidReturn({ tag: 'spp', state }));
@@ -60,9 +66,8 @@ export async function handleServicesSpp(req, env) {
     flash: {
       checkout: url.searchParams.get('checkout') || '',
       billing: url.searchParams.get('billing') || '',
-      withdrawal: url.searchParams.get('withdrawal') || '',
-      renewed: subscriptionRulesOn(env) ? url.searchParams.get('renewed') || '' : '',
-      journal: url.searchParams.get('journal') || '',
+      withdrawal: url.searchParams.get('withdrawal') === 'missing' ? 'missing' : '',
+      ...await readOperationReceipt(env, guard, url),
     },
     menu,
     planTerms: sppPlanTerms(env),
@@ -143,9 +148,9 @@ export async function handleSppRelease(req, env) {
   const form = await safeForm(req);
   if (!await validCsrf(form, env)) return noStore(forbidden());
   const instance = form.get('instance')?.toString() || '';
-  if (!INSTANCE_ID_REGEX.test(instance)) return signedInRedirect(`${SPP_SERVICE_PATH}?journal=missing`);
+  if (!INSTANCE_ID_REGEX.test(instance)) return signedInRedirect(SPP_SERVICE_PATH);
   const released = await deleteSppBinding(env.DB, { accountId: guard.session.account_id, instanceId: instance });
-  return signedInRedirect(`${SPP_SERVICE_PATH}?journal=${released ? 'released' : 'missing'}`);
+  return released ? operationReceipt(env, guard, SPP_SERVICE_PATH, { journal: 'released' }) : signedInRedirect(SPP_SERVICE_PATH);
 }
 
 async function csrfToken(env) {

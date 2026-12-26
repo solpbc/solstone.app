@@ -132,6 +132,7 @@ describe('settings emails list and add flow', () => {
     expect(response.headers.get('Cache-Control')).toBe('no-store');
     expect(response.headers.has('Set-Cookie')).toBe(false);
     expect(row.verified_at).toBeNull();
+    await expectVerificationRecovery(response, session, testEnv);
     expect(row.verification_code_hash).toMatch(/^[A-Za-z0-9_-]+$/);
     expect(row.verification_attempts).toBe(0);
     expect(row.verification_expires_at).toBeGreaterThanOrEqual(before + 10 * 60 * 1000 - 1_000);
@@ -221,6 +222,7 @@ describe('settings emails list and add flow', () => {
       testEnv
     );
     const snapshot = await responseSnapshot(response);
+    await expectVerificationRecovery(response, session, testEnv);
 
     expect(snapshot).toEqual(freshSnapshot);
     expect(await rowCount('account_emails')).toBe(3);
@@ -255,6 +257,12 @@ describe('settings emails list and add flow', () => {
     const cappedSnapshot = await responseSnapshot(response);
 
     expect(cappedSnapshot).toEqual(collisionSnapshot);
+    const verify = await worker.fetch(new Request('https://services.solstone.app/sign-in/emails/verify?address=rate-cap@example.com', {
+      headers: { Cookie: session.cookie },
+    }), testEnv);
+    const body = await verify.text();
+    expect(body).toContain('too many attempts');
+    expect(body).not.toContain('action="/sign-in/emails/add"');
     expect(testEnv.EMAIL.sent).toHaveLength(beforeSendCount);
     expect(await emailByAddress('rate-cap@example.com', testEnv, account.accountId)).toBeNull();
     expect(collisionSpy).toHaveBeenCalledWith(expect.stringContaining('add_addr_collision'));
@@ -500,10 +508,21 @@ describe('settings emails list and add flow', () => {
 
     expect(response.status).toBe(303);
     expect(spy).toHaveBeenCalledWith('verify_send_failed');
+    await expectVerificationRecovery(response, session, testEnv);
     expect(row.verification_code_hash).toMatch(/^[A-Za-z0-9_-]+$/);
     expect(testEnv.EMAIL.sent).toHaveLength(0);
   });
 });
+
+async function expectVerificationRecovery(response, session, testEnv) {
+  const page = await worker.fetch(settingsRequest(response.headers.get('Location'), session.cookie), testEnv);
+  expect(page.status).toBe(200);
+  const body = await page.text();
+  expect(body).toContain("didn't get it?");
+  expect(body).toContain('action="/sign-in/emails/add"');
+  expect(body).toContain('request a new code');
+  expect(body).not.toContain('we sent a code');
+}
 
 async function setupAccount({ email = 'person@example.com', nowMs = Date.now() } = {}) {
   const testEnv = makeTestEnv();

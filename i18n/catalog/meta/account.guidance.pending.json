@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: Unconfirmed checkout or missing receipt.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "aeb3cb45829b9eacc9432f11d34858caa6a10cecf75836f679d1024cc7abfb07",
+  "risk": "payment",
+  "auto_merge": false
+}

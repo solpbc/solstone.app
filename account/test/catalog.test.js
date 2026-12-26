@@ -25,6 +25,7 @@ describe('services catalog', () => {
     }
     expect(body).toContain('$20');
     expect(body).toContain('$48');
+    expect(body).toContain('one encrypted backup subscription covers all the journals you connect with this sign-in.');
     expect(body).toContain('built in');
     expect(body).toContain('<span class="tag free">scouts</span>');
     expect(body).toContain('available to approved scouts. think off your device on confidential hardware sol pbc runs. the service retains no prompt or response content.');
@@ -32,7 +33,7 @@ describe('services catalog', () => {
     expect(body).toContain('the tester program. approved scouts can enable confidential processing.');
     expect(body).toContain('your journal is always private, only yours.');
     expect(body).toContain('href="/?signin"');
-    expect(body).toContain("no analytics and no tracking. sign in only to manage what you've turned on");
+    expect(body).not.toContain("sign in only to manage what you've turned on");
     expect(body).toContain('href="/transparency"');
     expect(body).not.toContain('action="/signin/start"');
   });
@@ -109,7 +110,8 @@ describe('services catalog', () => {
       const page = await (await worker.fetch(new Request('https://services.solstone.app/services/backup', {
         headers: { Cookie: session.cookie },
       }), testEnv)).text();
-      expect(page.includes('your encrypted backup is on')).toBe(serving);
+      expect(page.includes('covered</span> encrypted backup')).toBe(serving);
+      expect(page).not.toContain('your encrypted backup is on');
       expect(page.includes('not covered')).toBe(!serving);
       expect(page).toContain("your last payment didn't go through");
       expect(page).toContain('action="/services/backup/portal"');

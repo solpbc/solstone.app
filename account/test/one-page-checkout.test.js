@@ -245,8 +245,23 @@ describe('one page to allow and pay', () => {
         const html = await response.text();
         expect(response.status).toBe(200);
         expect(html).toContain(cover === 'past_due' ? s.page : 'data-enable-state="done"');
+        expect(calls).toHaveLength(0);
+        // A Scout with provisioned coverage has a complimentary entitlement.
+        if (cover === 'scout') {
+          await workerEnv.DB.prepare('DELETE FROM entitlements').run();
+          await seedEntitlement({ accountId: s.accountId, service: s.hosted, status: 'active', source: 'comp', currentPeriodEnd: null });
+        }
+        const back = await returned(s);
+        expect(back.state).toBe('');
+        expect(back.html).not.toContain('payment received');
+        expect(back.html).not.toContain(`action="${s.page}/checkout"`);
+        expect(back.html).toContain('class="pagehead"');
+        for (const call of calls) {
+          expect(call.method).toBe('GET');
+          expect(call.url.pathname).toMatch(/^\/v1\/subscriptions\//);
+        }
+        calls.length = 0;
       }
-      expect(calls).toHaveLength(0);
     });
 
     it.each(EACH)('%s: with the service left out of the switch, page, answer and return are the earlier ones', async (tag) => {
@@ -367,7 +382,8 @@ describe('one page to allow and pay', () => {
       const till = stripe();
       const started = Date.now();
       const page = await open(s);
-      expect(page.fields.consent_disclosure).toMatch(/^s[mp][ep]-consent-v\d-short-cards-pay@en-US\./);
+      const expected = tag === 'sme' ? 'sme-consent-v8-shared-memories' : 'spp-consent-v5-short-cards';
+      expect(page.fields.consent_disclosure.startsWith(expected + '-pay@en-US.')).toBe(true);
       await pay(s, page);
       till.pay('cs_1');
       await till.tellUs(s, 'cs_1');
@@ -668,7 +684,7 @@ describe('one page to allow and pay', () => {
       stripe();
       await pay(s, await open(s));
       expect((await returned(s)).state).toBe('');
-      expect((await returned(s, '?checkout=cancel')).html).toContain('no charge made');
+      expect((await returned(s, '?checkout=cancel')).html).not.toContain('no charge made');
     });
   });
 

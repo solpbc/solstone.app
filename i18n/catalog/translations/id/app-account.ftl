@@ -2150,6 +2150,22 @@ account.support.yourversions = versi Anda
 
 account.supportabout.yourversionsmustbetextpasteblock = versi Anda harus berupa teks. tempel blok dari tentang.
 
+account.supportdraft.fieldapp = aplikasi
+
+account.supportdraft.fieldbuild = build
+
+account.supportdraft.fielderrorcode = kode kesalahan
+
+account.supportdraft.fieldos = OS
+
+account.supportdraft.fieldosversion = versi OS
+
+account.supportdraft.fieldroute = rute
+
+account.supportdraft.fieldstate = status
+
+account.supportdraft.fieldversion = versi
+
 account.supportdraft.recenterrorstatelines2 = baris kesalahan/status terbaru:
 
 account.supportdraft.reportfrom2 = laporan dari{ $slot-1 }

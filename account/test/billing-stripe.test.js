@@ -576,8 +576,11 @@ describe('billing stripe core', () => {
     const pastDue = await get('/private-network', testEnv, session.cookie);
     expect(await pastDue.text()).toContain("your last payment didn't go through");
 
-    const returned = await get('/billing/return?status=success', testEnv, session.cookie);
-    expect(await returned.text()).toContain('payment received. it can take a moment to show up here.');
+    for (const suffix of ['', '?status=success', '?status=cancel']) {
+      const returned = await get('/billing/return' + suffix, testEnv, session.cookie);
+      expect(returned.status).toBe(303);
+      expect(returned.headers.get('Location')).toBe('/billing?billing=return');
+    }
   });
 
   it('renders comped scout private network without renewal or billing management', async () => {

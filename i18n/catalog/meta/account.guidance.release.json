@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: Former Scout switching processing, count is at least two.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "count",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "a3f2703bdd12e54d9ea88612cc3817c8f2146c0a42a7cc3a43479c72c10faf2a",
+  "risk": "payment",
+  "auto_merge": false
+}

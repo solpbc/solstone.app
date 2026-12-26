@@ -36,9 +36,11 @@ describe('settings email verify flow', () => {
     expect(hidden.status).toBe(200);
     expect(hidden.headers.get('Cache-Control')).toBe('no-store');
     expect(visible.headers.get('Cache-Control')).toBe('no-store');
-    expect(hiddenBody).toContain('we sent a code to <strong>new@example.com</strong>');
+    expect(hiddenBody).toContain('<strong>new@example.com</strong>');
+    expect(hiddenBody).not.toContain('we sent a code');
+    expect(hiddenBody).toContain('action="/sign-in/emails/add"');
     expect(hiddenBody).toContain('type="hidden" name="address" value="new@example.com"');
-    expect(visibleBody).toContain('enter the email address and the 6-digit code we sent you.');
+    expect(visibleBody).not.toContain('we sent you');
     expect(visibleBody).toContain('type="email" name="address"');
   });
 

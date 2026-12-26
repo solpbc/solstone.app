@@ -34,7 +34,8 @@ describe('navigation from deletion pages during an active deletion', () => {
     for (const path of ['/', '/sign-in']) {
       const response = await worker.fetch(get(path, await freshCookie(env, owner)), env);
       expect(response.status).toBe(303);
-      expect(response.headers.get('Location')).toBe('/');
+      if (path === '/sign-in') expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=/);
+      else expect(response.headers.get('Location')).toBe('/');
       expect(clearsSession(response)).toBe(true);
     }
     // /support redirects to the sign-in landing, which then clears the cookie.
@@ -130,7 +131,7 @@ async function freshCookie(env, owner) {
 }
 
 function menuLinks(html) {
-  const menu = html.match(/<div class="menu" role="menu">([\s\S]*?)<\/div>\s*<\/details>/)?.[1] || '';
+  const menu = html.match(/<div class="menu">([\s\S]*?)<\/div>\s*<\/details>/)?.[1] || '';
   return [...menu.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map((m) => m[1]);
 }
 

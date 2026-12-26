@@ -2618,6 +2618,61 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.guidance.backup": {
+    resourceKey: "m6163636f756e742e67756964616e63652e6261636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.cancel": {
+    resourceKey: "m6163636f756e742e67756964616e63652e63616e63656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.connected": {
+    resourceKey: "m6163636f756e742e67756964616e63652e636f6e6e6563746564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.loss": {
+    resourceKey: "m6163636f756e742e67756964616e63652e6c6f7373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.pending": {
+    resourceKey: "m6163636f756e742e67756964616e63652e70656e64696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.permission": {
+    resourceKey: "m6163636f756e742e67756964616e63652e7065726d697373696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.release": {
+    resourceKey: "m6163636f756e742e67756964616e63652e72656c65617365",
+    formatIntent: "text",
+    arguments: [
+      { name: "count", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.guidance.scout": {
+    resourceKey: "m6163636f756e742e67756964616e63652e73636f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.guidance.sme": {
+    resourceKey: "m6163636f756e742e67756964616e63652e736d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.handles.blocked": {
     resourceKey: "m6163636f756e742e68616e646c65732e626c6f636b6564",
     formatIntent: "text",
@@ -7576,6 +7631,54 @@ const MESSAGES = {
   },
   "account.supportabout.yourversionsmustbetextpasteblock": {
     resourceKey: "m6163636f756e742e737570706f727461626f75742e796f757276657273696f6e736d7573746265746578747061737465626c6f636b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldapp": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c64617070",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldbuild": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c646275696c64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fielderrorcode": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c646572726f72636f6465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldos": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c646f73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldosversion": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c646f7376657273696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldroute": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c64726f757465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldstate": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c647374617465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.supportdraft.fieldversion": {
+    resourceKey: "m6163636f756e742e737570706f727464726166742e6669656c6476657273696f6e",
     formatIntent: "text",
     arguments: [
     ],

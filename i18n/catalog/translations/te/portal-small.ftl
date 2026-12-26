@@ -1611,6 +1611,22 @@ account.support.yourversions = మీ వెర్షన్‌లు
 
 account.supportabout.yourversionsmustbetextpasteblock = మీ వెర్షన్‌లు వచనం అయి ఉండాలి. గురించి నుండి బ్లాక్‌ను పేస్ట్ చేయండి.
 
+account.supportdraft.fieldapp = యాప్
+
+account.supportdraft.fieldbuild = బిల్డ్
+
+account.supportdraft.fielderrorcode = లోపం కోడ్
+
+account.supportdraft.fieldos = ఓఎస్
+
+account.supportdraft.fieldosversion = ఓఎస్ వెర్షన్
+
+account.supportdraft.fieldroute = మార్గం
+
+account.supportdraft.fieldstate = స్థితి
+
+account.supportdraft.fieldversion = వెర్షన్
+
 account.supportdraft.recenterrorstatelines2 = ఇటీవలి లోపం/స్థితి లైన్‌లు:
 
 account.supportdraft.reportfrom2 = ఈ యాప్ నుంచి నివేదిక:{ $slot-1 }

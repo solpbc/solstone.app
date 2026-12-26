@@ -236,7 +236,7 @@ describe('withdrawal from a paid subscription within 14 days', () => {
 
       const before = Date.now();
       const response = await confirm(testEnv, session);
-      expect(response.headers.get('Location')).toBe('/private-network?withdrawal=done');
+      expect(response.headers.get('Location')).toContain('/private-network?withdrawal=done&receipt_at=');
       expect(stripe.refunds).toEqual([{ charge: 'ch_w1', key: 'withdrawal-refund-ch_w1' }]);
       expect(stripe.cancels).toEqual(['sub_w1']);
       expect(stripe.order).toEqual(['refund', 'cancel']);
@@ -342,7 +342,7 @@ describe('withdrawal from a paid subscription within 14 days', () => {
         fakeStripe({ purchasedAt: NOW_S - DAY, tag: def.tag });
         const statement = await pageStatement(testEnv, session, null, def.slug);
         const response = await post(`/billing/withdraw/${def.slug}`, testEnv, form({ statement }), session.cookie);
-        expect(response.headers.get('Location')).toBe(`${def.page}?withdrawal=done`);
+        expect(response.headers.get('Location')).toContain(`${def.page}?withdrawal=done&receipt_at=`);
         expect(testEnv.EMAIL.sent[0].text).toContain(keep);
         expect(testEnv.EMAIL.sent[0].text).not.toContain(drop);
       }

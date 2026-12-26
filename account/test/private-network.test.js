@@ -76,7 +76,7 @@ describe('private network', () => {
 
     const body = await (await get('/private-network', testEnv, { Cookie: session.cookie })).text();
 
-    expect(body).toContain('scheduled to turn off on 2027-01-15');
+    expect(body).toContain('scheduled to turn off on 2027-01-14');
     expect(body).toContain('action="/billing/portal"');
     expect(body).not.toContain('action="/billing/cancel"');
   });

@@ -36,6 +36,7 @@ import {
   findEmailEligibilityByHash,
   getEntitlement,
   getActiveDeletionForAccount,
+  getSessionAccount,
   deletionIsCancellable,
   hasAnyActivePasskey,
   matchOtp,
@@ -62,6 +63,7 @@ import {
   handleScoutStatus,
   resumeCarriesProof,
   verifyEnableResume,
+  portalSignInHref,
 } from './enable.js';
 import { handleGuestEmailMove, handleGuestPaid, handleGuestStopped, sweepGuestPurchases } from './guest-checkout.js';
 import {
@@ -797,6 +799,12 @@ async function routeRequest(req, env, ctx) {
       }
 
       if (url.pathname === '/goodbye' && req.method === 'GET') {
+        const token = getSessionToken(req);
+        const session = token && await getSessionAccount(db, await hashWithPepper(token, env));
+        if (session && session.expires_at >= Date.now()) {
+          const deletion = await getActiveDeletionForAccount(db, session.account_id);
+          return redirect(deletion ? '/account/delete' : '/', 303, { 'Cache-Control': 'no-store' });
+        }
         return html(renderGoodbye());
       }
 
@@ -805,18 +813,21 @@ async function routeRequest(req, env, ctx) {
       }
 
       if (url.pathname === '/terms' && req.method === 'GET') {
-        return html(renderServicesTerms());
+        const token = getSessionToken(req);
+        const session = token && await getSessionAccount(db, await hashWithPepper(token, env));
+        const deletionActive = Boolean(session && session.expires_at >= Date.now() && await getActiveDeletionForAccount(db, session.account_id));
+        return html(renderServicesTerms({ deletionActive }));
       }
 
       if (url.pathname === '/private-network' && req.method === 'GET') {
         const session = await getValidSession(req, env, Date.now());
-        if (!session) return html(renderPrivateNetworkLanding({ splRetired: splSalesRetired(env) }));
+        if (!session) return html(renderPrivateNetworkLanding({ signInHref: await portalSignInHref(env, url.pathname), splRetired: splSalesRetired(env) }));
         return handleServicesSpl(req, env);
       }
 
       if (url.pathname === '/confidential-processing' && req.method === 'GET') {
         const session = await getValidSession(req, env, Date.now());
-        if (!session) return html(renderConfidentialProcessingLanding({ onSale: sppOnSale(env) }));
+        if (!session) return html(renderConfidentialProcessingLanding({ signInHref: await portalSignInHref(env, url.pathname), onSale: sppOnSale(env) }));
         return handleServicesSpp(req, env);
       }
 
@@ -857,16 +868,16 @@ async function routeRequest(req, env, ctx) {
       }
 
       if (url.pathname === '/backup' && req.method === 'GET') {
-        return html(renderBackupLanding());
+        return html(renderBackupLanding({ menu: await informationMenu(req, env) }));
       }
 
       if (url.pathname === '/solstone-me' && req.method === 'GET') {
         if (!smeOnSale(env)) return html(renderNotFound(), { status: 404 });
-        return html(renderSmeLanding());
+        return html(renderSmeLanding({ menu: await informationMenu(req, env) }));
       }
 
       if (url.pathname === '/notifications' && req.method === 'GET') {
-        return html(renderNotificationsLanding());
+        return html(renderNotificationsLanding({ menu: await informationMenu(req, env) }));
       }
 
       if (parts.length === 2 && parts[1] === 'sign-in' && req.method === 'GET') {
@@ -1021,7 +1032,7 @@ async function routeRequest(req, env, ctx) {
         req.method === 'GET'
       ) {
         const session = await getValidSession(req, env, Date.now());
-        if (!session) return html(renderScoutLanding({ sppOnSale: sppOnSale(env) }));
+        if (!session) return html(renderScoutLanding({ signInHref: await portalSignInHref(env, url.pathname), sppOnSale: sppOnSale(env) }));
         return handleServicesScout(req, env);
       }
 
@@ -1384,8 +1395,13 @@ export default {
   },
 };
 
+async function informationMenu(req, env) {
+  const now = Date.now();
+  const session = await getValidSession(req, env, now);
+  return session ? loadMenuContext(env, session.account_id, now) : null;
+}
+
 async function handleServicesCatalog(req, env, session) {
-  const url = new URL(req.url);
   const now = Date.now();
   const [menu, hasPasskey, entitlement, spbEntitlement, sppEntitlement, smeEntitlement] = await Promise.all([
     loadMenuContext(env, session.account_id, now),
@@ -1401,7 +1417,8 @@ async function handleServicesCatalog(req, env, session) {
   const smeActive = isSmeEntitledToServe(smeEntitlement, Math.floor(now / 1000), env);
   return html(renderServicesCatalog({
     signedIn: true,
-    welcome: url.searchParams.get('welcome') === '1' || !hasPasskey,
+    welcome: !hasPasskey,
+    welcomeTag: !hasPasskey ? await hashKey('passkey-offer', session.id_hash, env) : '',
     menu, networkActive, backupActive, sppActive,
     smeOnSale: smeOnSale(env), smeActive, sppOnSale: sppOnSale(env),
     splRetired: splSalesRetired(env),

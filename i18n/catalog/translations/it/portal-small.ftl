@@ -1616,6 +1616,22 @@ account.support.yourversions = le tue versioni
 
 account.supportabout.yourversionsmustbetextpasteblock = le tue versioni devono essere testo. incolla il blocco da "informazioni".
 
+account.supportdraft.fieldapp = app
+
+account.supportdraft.fieldbuild = build
+
+account.supportdraft.fielderrorcode = codice errore
+
+account.supportdraft.fieldos = os
+
+account.supportdraft.fieldosversion = versione os
+
+account.supportdraft.fieldroute = percorso
+
+account.supportdraft.fieldstate = stato
+
+account.supportdraft.fieldversion = versione
+
 account.supportdraft.recenterrorstatelines2 = righe recenti di errore/stato:
 
 account.supportdraft.reportfrom2 = segnalazione da{ $slot-1 }

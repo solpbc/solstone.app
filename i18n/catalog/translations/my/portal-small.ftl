@@ -1950,6 +1950,22 @@ account.support.yourversions = သုံးနေသည့် ဗားရှင
 
 account.supportabout.yourversionsmustbetextpasteblock = ဗားရှင်းများကို စာသားဖြင့် ထည့်ရမည်။ "အကြောင်း" မှ စာသားအစုကို ကူးထည့်ပါ။
 
+account.supportdraft.fieldapp = အက်ပ်
+
+account.supportdraft.fieldbuild = ဘီလ်ဒ်
+
+account.supportdraft.fielderrorcode = အမှားကုဒ်
+
+account.supportdraft.fieldos = စက်စနစ်
+
+account.supportdraft.fieldosversion = စက်စနစ် ဗားရှင်း
+
+account.supportdraft.fieldroute = လမ်းကြောင်း
+
+account.supportdraft.fieldstate = အခြေအနေ
+
+account.supportdraft.fieldversion = ဗားရှင်း
+
 account.supportdraft.recenterrorstatelines2 = လတ်တလော အမှားနှင့် အခြေအနေ စာကြောင်းများ:
 
 account.supportdraft.reportfrom2 = အစီရင်ခံစာ:{ $slot-1 }

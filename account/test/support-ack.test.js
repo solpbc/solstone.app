@@ -14,7 +14,7 @@ describe('support acknowledgement', () => {
       'POST /api/services/idempotency/ack': () => new Response(null, { status: 404 }),
     });
     const { testEnv, session } = await signedIn(support);
-    const body = await (await worker.fetch(createRequest(session.cookie), testEnv)).text();
+    const body = await (await worker.fetch(createRequest(session), testEnv)).text();
 
     expect(support.requests.map((request) => request.pathname)).toEqual(['/api/services/tickets', '/api/services/idempotency/ack']);
     expect(body).toContain('could not be confirmed');
@@ -28,7 +28,7 @@ describe('support acknowledgement', () => {
       'POST /api/services/idempotency/ack': () => { throw new Error('ack unavailable'); },
     });
     const { testEnv, session } = await signedIn(support);
-    const body = await (await worker.fetch(createRequest(session.cookie), testEnv)).text();
+    const body = await (await worker.fetch(createRequest(session), testEnv)).text();
 
     expect(support.requests.map((request) => request.pathname)).toEqual(['/api/services/tickets', '/api/services/idempotency/ack']);
     expect(body).toContain('could not be confirmed');
@@ -42,8 +42,8 @@ describe('support acknowledgement', () => {
       'POST /api/services/idempotency/ack': () => new Response(null, { status: 204 }),
     });
     const { testEnv, session } = await signedIn(support);
-    const first = await (await worker.fetch(createRequest(session.cookie), testEnv)).text();
-    const second = await (await worker.fetch(createRequest(session.cookie), testEnv)).text();
+    const first = await (await worker.fetch(createRequest(session), testEnv)).text();
+    const second = await (await worker.fetch(createRequest(session), testEnv)).text();
 
     expect(first).toContain('got it, this is request');
     expect(second).toContain('got it, this is request');
@@ -63,7 +63,7 @@ describe('support acknowledgement', () => {
     for (const response of excluded) {
       const support = makeSupportWorker({ 'POST /api/services/tickets': () => response.clone() });
       const { testEnv, session } = await signedIn(support);
-      const body = await (await worker.fetch(createRequest(session.cookie), testEnv)).text();
+      const body = await (await worker.fetch(createRequest(session), testEnv)).text();
       expect(support.requests).toHaveLength(1);
       expect(body).not.toContain('got it, this is request');
     }
@@ -76,8 +76,9 @@ async function signedIn(support) {
   const session = await seedSession(account.accountId, { testEnv });
   return { testEnv, session };
 }
-function createRequest(cookie) {
+function createRequest({ cookie, draftTag }) {
   const body = new FormData();
+  body.set('draft_session', draftTag);
   body.set('csrf', TEST_CSRF); body.set('product', 'solstone'); body.set('subject', 'subject'); body.set('description', 'details'); body.set('operation_key', KEY); body.set('attachment_operation_key', BATCH);
   return new Request('https://services.solstone.app/support', { method: 'POST', headers: { Origin: 'https://services.solstone.app', Cookie: cookie }, body });
 }

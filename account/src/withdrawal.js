@@ -47,6 +47,7 @@ import {
   noStore,
   requireSignedInSession,
   signedInHtml,
+  operationReceipt,
   signedInRedirect,
 } from './settings.js';
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
@@ -275,8 +276,9 @@ export async function handleWithdrawalConfirm(req, env, ctx, slug) {
   if (!outcome.completed) return signedInRedirect(`${pagePath}?withdrawal=error`);
   // A renewed year's notice names the renewal it refunds, from the statement the page showed.
   const shown = statement || await verifyStatement(env, accountId, form.get('statement')?.toString() || '', nowMs);
-  const renewed = shown?.renewed && shown.subscriptionRef === record.subscription_ref ? `&renewed=${record.purchased_at}` : '';
-  return signedInRedirect(`${def.path}?withdrawal=${outcome.acknowledged ? 'done' : 'done_unsent'}${renewed}`);
+  const fields = { withdrawal: outcome.acknowledged ? 'done' : 'done_unsent' };
+  if (shown?.renewed && shown.subscriptionRef === record.subscription_ref) fields.renewed = String(record.purchased_at);
+  return operationReceipt(env, guard, def.path, fields);
 }
 
 // Finishes a recorded withdrawal, as far as it has not got yet. Safe to run again at any point:

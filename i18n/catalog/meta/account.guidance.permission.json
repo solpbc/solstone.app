@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: Separate shared memories option for solstone.me agents.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "a62ce934a016c19983ded0215ac45e60654e3fcd8a96c78b1ea67ce095e329a1",
+  "risk": "consent",
+  "auto_merge": false
+}

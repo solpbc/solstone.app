@@ -1624,6 +1624,22 @@ account.support.yourversions = tus versiones
 
 account.supportabout.yourversionsmustbetextpasteblock = tus versiones deben ser texto. pega el bloque de "acerca de".
 
+account.supportdraft.fieldapp = app
+
+account.supportdraft.fieldbuild = compilación
+
+account.supportdraft.fielderrorcode = código de error
+
+account.supportdraft.fieldos = SO
+
+account.supportdraft.fieldosversion = versión del SO
+
+account.supportdraft.fieldroute = ruta
+
+account.supportdraft.fieldstate = estado
+
+account.supportdraft.fieldversion = versión
+
 account.supportdraft.recenterrorstatelines2 = líneas recientes de error/estado:
 
 account.supportdraft.reportfrom2 = informe de{ $slot-1 }

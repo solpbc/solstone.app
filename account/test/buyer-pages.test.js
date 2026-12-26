@@ -84,9 +84,10 @@ describe('the page after paying without a sign-in', () => {
     expect(html).not.toContain('payment received');
   });
 
-  it('canceling before paying says nothing was charged', () => {
+  it('the stopped screen makes no claim about a charge', () => {
     const html = last('stopped');
-    expect(html).toContain('no charge made.');
+    expect(html).not.toContain('no charge made.');
+    expect(html).toContain('<h1');
     expect(html).not.toContain('payment received');
   });
 

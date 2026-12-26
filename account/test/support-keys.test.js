@@ -28,10 +28,10 @@ describe('support operation keys', () => {
       'POST /api/services/idempotency/ack': () => new Response(null, { status: 204 }),
     });
     const { testEnv, account, session } = await signedIn(support);
-    await worker.fetch(createRequest(session.cookie), testEnv);
+    await worker.fetch(createRequest(session), testEnv);
     await testEnv.DB.prepare('UPDATE account_emails SET is_primary = 0 WHERE account_id = ?').bind(account.accountId).run();
     await seedAccountEmail({ accountId: account.accountId, address: 'new-primary@example.com', verifiedAt: Date.now(), isPrimary: true, testEnv });
-    await worker.fetch(createRequest(session.cookie), testEnv);
+    await worker.fetch(createRequest(session), testEnv);
 
     const creates = support.requests.filter((request) => request.pathname === '/api/services/tickets');
     expect(creates).toHaveLength(2);
@@ -48,8 +48,9 @@ async function signedIn(support) {
   return { testEnv, account, session };
 }
 function get(path, cookie) { return new Request(`https://services.solstone.app${path}`, { headers: { Cookie: cookie } }); }
-function createRequest(cookie) {
+function createRequest({cookie, draftTag}) {
   const body = new FormData();
+  body.set('draft_session', draftTag);
   body.set('csrf', TEST_CSRF); body.set('product', 'solstone'); body.set('subject', 'subject'); body.set('description', 'details');
   body.set('operation_key', KEY); body.set('attachment_operation_key', BATCH);
   return new Request('https://services.solstone.app/support', { method: 'POST', headers: { Origin: 'https://services.solstone.app', Cookie: cookie }, body });

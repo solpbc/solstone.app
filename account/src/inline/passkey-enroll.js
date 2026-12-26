@@ -14,20 +14,35 @@ import { appendExplicitLang, scriptText } from '../../../i18n/account.mjs';
 //   proof) — follow its step_up_url instead of showing the generic error.
 // })();
 
-export function enrollJs() {
+export function enrollJs(welcomeTag = '') {
   const homeUrl = JSON.stringify(appendExplicitLang('/'));
+  const settingsUrl = JSON.stringify(appendExplicitLang('/sign-in/passkeys') + '#passkey-list');
   const startUrl = JSON.stringify(appendExplicitLang('/passkey/register/start'));
   const finishUrl = JSON.stringify(appendExplicitLang('/passkey/register/finish'));
   return `(function () {
   var addButton = document.getElementById('passkey-add');
   var skipButton = document.getElementById('passkey-skip');
+  var offer = ${JSON.stringify(welcomeTag)};
+  var dismissed = 'solstone-passkey-offer';
+  if (offer && skipButton) {
+    try {
+      if (sessionStorage.getItem(dismissed) === offer) skipButton.closest('.card').hidden = true;
+    } catch (_) {}
+  }
+  function dismiss() {
+    try { if (offer) sessionStorage.setItem(dismissed, offer); } catch (_) {}
+    var panel = skipButton.closest('.card');
+    if (panel) panel.hidden = true;
+    var heading = document.querySelector('h1');
+    if (heading) { heading.tabIndex = -1; heading.focus(); }
+  }
   var friendlyNameInput = document.getElementById('passkey-friendly-name');
   var errorEl = document.getElementById('passkey-enroll-error');
   if (typeof window.PublicKeyCredential !== 'function') {
     var card = addButton && addButton.closest ? addButton.closest('.card') : null;
     if (card) card.hidden = true;
     else if (addButton) addButton.hidden = true;
-    if (skipButton) skipButton.addEventListener('click', function () { location.href = ${homeUrl}; });
+    if (skipButton) skipButton.addEventListener('click', dismiss);
     return;
   }
   if (!addButton) return;
@@ -97,7 +112,7 @@ export function enrollJs() {
     };
   }
 
-  if (skipButton) skipButton.addEventListener('click', function () { location.href = ${homeUrl}; });
+  if (skipButton) skipButton.addEventListener('click', dismiss);
 
   addButton.addEventListener('click', function () {
     if (errorEl) { errorEl.hidden = true; errorEl.textContent = ''; }
@@ -124,7 +139,7 @@ export function enrollJs() {
     }).then(function (response) {
       if (!response) return null;
       if (!response.ok) return followStepUpOrThrow(response, 'finish');
-      location.href = ${homeUrl};
+      location.href = skipButton ? ${homeUrl} : ${settingsUrl};
     }).catch(showError);
   });
 })();`;

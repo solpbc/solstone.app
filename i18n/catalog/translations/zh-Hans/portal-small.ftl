@@ -1950,6 +1950,22 @@ account.support.yourversions = 你的版本
 
 account.supportabout.yourversionsmustbetextpasteblock = 版本信息必须是文本。粘贴来自关于页面的那一段。
 
+account.supportdraft.fieldapp = 应用
+
+account.supportdraft.fieldbuild = 构建编号
+
+account.supportdraft.fielderrorcode = 错误代码
+
+account.supportdraft.fieldos = 系统
+
+account.supportdraft.fieldosversion = 系统版本
+
+account.supportdraft.fieldroute = 路由
+
+account.supportdraft.fieldstate = 状态
+
+account.supportdraft.fieldversion = 版本
+
 account.supportdraft.recenterrorstatelines2 = 最近的错误和状态行：
 
 account.supportdraft.reportfrom2 = 报告来源：{ $slot-1 }

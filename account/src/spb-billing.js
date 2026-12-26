@@ -7,6 +7,7 @@ import {
   noStore,
   requireSignedInSession,
   signedInHtml,
+  readOperationReceipt,
   signedInRedirect,
 } from './settings.js';
 import { createPortalSession } from './stripe.js';
@@ -36,6 +37,10 @@ export async function handleServicesSpb(req, env) {
     csrfToken(env),
     loadServicesSpbBackupData(env.DB, session.account_id, nowMs),
   ]);
+  // A different email may be signed in. Never send a receipt back to a purchase offer.
+  if (url.searchParams.get('receipt') === '1' && !(entitlement?.source === 'stripe' && ['active', 'past_due'].includes(entitlement.status))) {
+    return signedInRedirect('/billing?billing=return');
+  }
   if (url.searchParams.get('checkout') === 'success' && !restoreIntent) {
     const state = await turnOnReturn(env, { tag: 'spb', accountId: session.account_id, entitlement, nowMs });
     if (state) return signedInHtml(renderPaidReturn({ tag: 'spb', state }));
@@ -52,8 +57,8 @@ export async function handleServicesSpb(req, env) {
     flash: {
       checkout: url.searchParams.get('checkout') || '',
       billing: url.searchParams.get('billing') || '',
-      withdrawal: url.searchParams.get('withdrawal') || '',
-      renewed: subscriptionRulesOn(env) ? url.searchParams.get('renewed') || '' : '',
+      withdrawal: url.searchParams.get('withdrawal') === 'missing' ? 'missing' : '',
+      ...await readOperationReceipt(env, guard, url),
     },
     menu,
     restoreIntent,

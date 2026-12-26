@@ -1,3 +1,4 @@
+import { renderServicesSpp } from '../src/html.js';
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -534,6 +535,22 @@ describe('confidential processing: what the pages say', () => {
     const page = await (await worker.fetch(new Request(`${ORIGIN}/confidential-processing`, { headers: { Cookie: session.cookie } }), testEnv)).text();
     expect(page).toContain('action="/confidential-processing/checkout"');
     expect(page).toContain('data-plan-terms');
+  });
+
+  it('explains all releases and lists both journals before the first action', () => {
+    const account = { onSale: true, csrf: 'csrf', menu: {}, journals: ['alpha','beta'].map(instance_id => ({ instance_id, created_at: 1000 })) };
+    const page = renderServicesSpp({ ...account, entitlement: { source: 'stripe', status: 'active' }, flash: { journal: 'released' } });
+    const first = page.indexOf('action="/confidential-processing/release"');
+    expect(first).toBeGreaterThan(0);
+    const lead = page.slice(0, first);
+    for (const text of ['these 2 journals', 'release them all first', 'alpha', 'beta', 'each journal loses confidential processing']) expect(lead).toContain(text);
+    expect(page).not.toContain('released. that journal');
+    const stopped = renderServicesSpp({ ...account, entitlement: { source: 'stripe', status: 'past_due' }, serving: false });
+    expect(stopped).not.toContain('each journal loses confidential processing');
+    const last = renderServicesSpp({ ...account, journals: account.journals.slice(1), entitlement: { source: 'stripe', status: 'past_due' }, serving: false });
+    expect(last).not.toContain('stops using confidential processing right away');
+    expect(last).toContain('beta');
+    expect(last).toContain('action="/confidential-processing/release"');
   });
 
   it('a scout page reads complimentary only once on sale', async () => {

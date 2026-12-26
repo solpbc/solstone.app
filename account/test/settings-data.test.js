@@ -292,7 +292,8 @@ describe('settings transparency data view', () => {
     expect(body).toContain('<h1>data transparency</h1>');
     expect(body).toContain('href="https://solpbc.org/articles#s8-3"');
     expect(body).toContain('href="https://solpbc.org/bylaws#art-3"');
-    expect(body).toContain("we don't have anything about you");
+    expect(body).not.toContain("we don't have anything about you");
+    expect(body).toMatch(/href="\/\?next=[^"]+next_sig=/);
     expect(body).toContain('sign in to manage your services');
     expect(body).toContain('class="brandbar"');
     expect(body).toContain('href="/support"');
@@ -331,7 +332,8 @@ describe('settings transparency data view', () => {
     const calls = warn.mock.calls.map((call) => call[0]);
 
     expect(response.status).toBe(200);
-    expect(body).toContain('&lt;decrypt failed&gt;');
+    expect(body).not.toContain('decrypt failed');
+    expect(body).toContain('not available');
     expect(body).toContain('still-renders@example.com');
     expect(calls).toHaveLength(2);
     expect(calls.every((call) => call.includes('transparency_decrypt_failed'))).toBe(true);

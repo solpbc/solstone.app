@@ -46,6 +46,19 @@ describe('support resume and sign-in prompts', () => {
     await expect(signEnableResume('https://evil.example/support', '', testEnv)).resolves.toBeNull();
   });
 
+  it('resumes only exact management pages and confines purchase returns', async () => {
+    const env = makeTestEnv();
+    for (const path of ['/services/backup', '/services/solstone-me', '/confidential-processing']) {
+      const { next, nextSig } = await signEnableResume(path, '?receipt=1', env);
+      await expect(verifyEnableResume(next, nextSig, env)).resolves.toEqual({ path, queryString: '?receipt=1' });
+    }
+    for (const path of ['/sign-in/emails/add', '/billing/manage', '//example.com', '/sign-in/../billing', '/account/delete']) {
+      await expect(signEnableResume(path, '', env)).resolves.toBeNull();
+    }
+    await expect(signEnableResume('/billing', '?receipt=1', env)).resolves.toBeNull();
+    await expect(signEnableResume('/services/backup', '?receipt=1&next=foo', env)).resolves.toBeNull();
+  });
+
   it('rejects forged invalid support resumes through the real verifier', async () => {
     const testEnv = makeTestEnv();
     const external = await forgedResume({ path: 'https://evil.example', queryString: '' }, testEnv);
@@ -64,7 +77,7 @@ describe('support resume and sign-in prompts', () => {
     const location = new URL(response.headers.get('Location'), 'https://services.solstone.app');
     await expect(verifyEnableResume(location.searchParams.get('next'), location.searchParams.get('next_sig'), testEnv)).resolves.toEqual({
       path: '/support',
-      queryString: '',
+      queryString: expect.stringMatching(/^\?handoff=[A-Za-z0-9_-]{43}$/),
     });
   });
 

@@ -12,13 +12,14 @@ import {
   recordSubscriptionStartRequest,
   upsertStripeCustomer,
 } from './db.js';
-import { renderBillingReturn, renderServicesSpl } from './html.js';
+import { renderServicesSpl } from './html.js';
 import { forbidden, json, originAllowed } from './index.js';
 import {
   loadMenuContext,
   noStore,
   requireSignedInSession,
   signedInHtml,
+  readOperationReceipt,
   signedInRedirect,
 } from './settings.js';
 import {
@@ -79,8 +80,8 @@ export async function handleServicesSpl(req, env) {
     flash: {
       checkout: url.searchParams.get('checkout') || '',
       billing: url.searchParams.get('billing') || '',
-      withdrawal: url.searchParams.get('withdrawal') || '',
-      renewed: subscriptionRulesOn(env) ? url.searchParams.get('renewed') || '' : '',
+      withdrawal: url.searchParams.get('withdrawal') === 'missing' ? 'missing' : '',
+      ...await readOperationReceipt(env, guard, url),
     },
     menu,
     splRetired: splSalesRetired(env),
@@ -201,13 +202,8 @@ export async function handleBillingCancel(req, env) {
 export async function handleBillingReturn(req, env) {
   const guard = await requireSignedInSession(req, env);
   if (guard instanceof Response) return guard;
-  const menu = await loadMenuContext(env, guard.session.account_id, guard.nowMs);
-  const url = new URL(req.url);
-  return signedInHtml(renderBillingReturn({
-    status: url.searchParams.get('status') || '',
-    menu,
-    splRetired: splSalesRetired(env),
-  }));
+  // Show the actual subscriptions and help with a missing purchase.
+  return signedInRedirect('/billing?billing=return');
 }
 
 export async function handleStripeWebhook(req, env, ctx) {

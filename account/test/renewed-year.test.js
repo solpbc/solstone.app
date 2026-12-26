@@ -126,7 +126,7 @@ describe('the renewed annual year', () => {
       const statement = door.match(/name="statement" value="([^"]+)"/)[1];
 
       const response = await post('/billing/withdraw/private-network', testEnv, { statement }, session.cookie);
-      expect(response.headers.get('Location')).toBe(`/private-network?withdrawal=done&renewed=${renewal}`);
+      expect(response.headers.get('Location')).toContain(`/private-network?withdrawal=done&renewed=${renewal}&receipt_at=`);
       expect(stripe.refunds).toEqual([{ charge: 'ch_renewal', amount: null }]);
       expect(stripe.cancels).toBe(1);
       const row = await workerEnv.DB.prepare('SELECT purchased_at, completed_at FROM subscription_withdrawals').first();

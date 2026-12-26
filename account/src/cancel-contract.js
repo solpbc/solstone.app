@@ -46,7 +46,7 @@ import {
 import { subscriptionRulesOn } from './subscription-rules.js';
 import { acknowledgeSupport, callSupport } from './support-wire.js';
 import { WITHDRAWAL_SERVICES } from './withdrawal.js';
-import { formatLongDate, formatMomentUtc, withdrawalOn, withdrawalRuleShown } from './withdrawal-rules.js';
+import { lastServiceSeconds, formatLongDate, formatMomentUtc, withdrawalOn, withdrawalRuleShown } from './withdrawal-rules.js';
 
 export const CANCEL_CONTRACT_PATH = '/billing/cancel-contract';
 const BILLING_PATH = '/billing';
@@ -60,7 +60,6 @@ const STUCK_AFTER_MS = 48 * 3600 * 1000;
 const ALERT_ADDRESS = 'support@solstone.app';
 const NAME_MAX = 200;
 const REASON_MAX = 2000;
-const DAY = 86400;
 
 // Looked up at call time: this module and withdrawal.js import each other's graph.
 const bySlug = (slug) => WITHDRAWAL_SERVICES.find((def) => def.slug === slug) || null;
@@ -90,7 +89,7 @@ function paidSubscription(entitlement) {
 // The last day of service: the day before the boundary stored, or for a cancel that ends today,
 // that day.
 function lastServiceDay(endsAt, today = false) {
-  return formatLongDate(today ? endsAt : endsAt - DAY);
+  return formatLongDate(lastServiceSeconds(endsAt, today));
 }
 
 // The plan as Stripe has it, or null when it can't be read: a resend then waits for the next pass.
@@ -229,7 +228,7 @@ export async function handleCancelContractForm(req, env) {
   }
   const def = bySlug(input.slug);
   const choice = def ? await loadChoice(env, guard.session.account_id, def, Math.floor(guard.nowMs / 1000)) : null;
-  if (!choice) return signedInRedirect(BILLING_PATH);
+  if (!choice) return signedInRedirect(req.method === 'GET' ? BILLING_PATH + '?billing=cancel' : BILLING_PATH);
   return renderForm(env, guard, choice, input);
 }
 

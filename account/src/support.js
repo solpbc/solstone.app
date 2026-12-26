@@ -13,6 +13,7 @@ import {
   renderSupportUnavailable,
 } from './support-html.js';
 import { forbidden, html, supportOriginAllowed } from './index.js';
+import { loadMenuContext } from './settings.js';
 import { getValidSession } from './session.js';
 import { SUPPORT_ID_REGEX } from './support-constants.js';
 import { parseAbout } from './support-about.js';
@@ -27,13 +28,17 @@ const NO_STORE = { 'Cache-Control': 'no-store' };
 const OPERATION_KEY = /^[A-Za-z0-9_-]{43}$/;
 
 export function supportSignInPrompt(path) {
-  if (path === '/support') return t('account.support.signinwithyouremailseeyour');
+  if (path === '/support' || path === '/support/closed') return t('account.support.signinwithyouremailseeyour');
   const id = supportIdFromPath(path);
   return id ? t('account.support.signinwithyouremailseerequest', { id }) : null;
 }
 
 export async function handleSupportList(req, env) {
   const guard = await signedSupportSessionOrRedirect(req, env, '/support');
+  if (new URL(req.url).searchParams.get('check') === 'draft') {
+    if (guard instanceof Response) return new Response(null, { status: 401, headers: NO_STORE });
+    return new Response(null, { status: 204, headers: { ...NO_STORE, 'X-Draft-Session': await draftSession(guard.session, env) } });
+  }
   if (guard instanceof Response) return guard;
   return renderSupportListForSession(env, guard.session, guard.nowMs, { section: new URL(req.url).searchParams.get('section') });
 }
@@ -45,7 +50,7 @@ export async function handleSupportClosed(req, env) {
   const values = url.searchParams.getAll('cursor');
   const cursor = values.length === 1 ? values[0] : values.length === 0 ? null : undefined;
   const closed = await loadClosedHistory(env, guard.session.account_id, cursor, `/support/closed${url.search}`);
-  return supportHtml(renderSupportList({ csrf: await csrfToken(env), nowMs: guard.nowMs, sections: {
+  return supportHtml(renderSupportList({ menu: await loadMenuContext(env, guard.session.account_id, guard.nowMs), draftTag: await draftSession(guard.session, env), csrf: await csrfToken(env), nowMs: guard.nowMs, sections: {
     active: hiddenSection(), closed, create: hiddenSection(),
   }}));
 }
@@ -57,6 +62,10 @@ export async function handleSupportCreate(req, env) {
   const form = await checkedForm(req, env);
   if (form === false) return noStore(forbidden());
   if (!form) return renderCreateState(env, guard, { outcome: errorOutcome(t('account.support.wecouldnotreadthatformreview')) });
+  // A form left open in another tab must not create a ticket for a later sign-in.
+  if (!timingSafeEqual(String(form.get('draft_session') || ''), await draftSession(guard.session, env))) {
+    return noStore(forbidden());
+  }
   const values = createValues(form);
   const keys = submittedKeys(form);
   const aboutFields = form.getAll('about');
@@ -111,8 +120,10 @@ export async function handleSupportReply(req, env, id) {
   if (!form) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs);
   const content = String(form.get('content') || '').trim();
   const keys = submittedKeys(form);
-  if (!content || !keys) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs);
-  const detail = await ownedActiveDetail(env, guard.session.account_id, id);
+  if (!content || !keys) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs, {
+    forms: { reply: { ...keys, value: content, invalid: !content, outcome: errorOutcome(t(!content ? 'account.passkey.responserequired' : 'account.support.reviewrequestbeforesendingit')) } },
+  });
+  const detail = await ownedActiveDetail(env, guard.session.account_id, id, content);
   if (detail instanceof Response) return detail;
   const parent = await runMutation(env, {
     ownerId: guard.session.account_id, idempotencyKey: keys.operationKey, mutation: 'ticket.message',
@@ -145,7 +156,10 @@ export async function handleSupportAttachments(req, env, id) {
   const form = await checkedForm(req, env);
   if (form === false) return noStore(forbidden());
   const key = form && String(form.get('operation_key') || '');
-  if (!form || !validOperationKey(key) || !selectedFiles(form).length) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs);
+  if (!form || !validOperationKey(key)) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs);
+  if (!selectedFiles(form).length) return renderSupportDetailForSession(env, guard.session, id, guard.nowMs, {
+    forms: { attachmentRetry: { id, operationKey: key } },
+  });
   const detail = await ownedActiveDetail(env, guard.session.account_id, id);
   if (detail instanceof Response) return detail;
   const attachment = await sendAttachmentBatch(env, guard.session.account_id, id, key, selectedFiles(form));
@@ -230,12 +244,12 @@ async function renderSupportListForSession(env, session, nowMs, { section = null
   const usable = await usableVerifiedEmails(env, session.account_id);
   const create = createSection(usable.emails.length ? '' : supportEmailLimitation());
   if (section === 'active') {
-    return supportHtml(renderSupportList({ csrf, nowMs, sections: {
+    return supportHtml(renderSupportList({ menu: await loadMenuContext(env, session.account_id, nowMs), draftTag: await draftSession(session, env), csrf, nowMs, sections: {
       active: await loadActiveRequests(env, session.account_id, usable), closed: hiddenSection(), create,
     }}));
   }
   const [active, closed] = await Promise.all([loadActiveRequests(env, session.account_id, usable), loadClosedHistory(env, session.account_id, null)]);
-  return supportHtml(renderSupportList({ csrf, nowMs, sections: { active, closed, create } }));
+  return supportHtml(renderSupportList({ menu: await loadMenuContext(env, session.account_id, nowMs), draftTag: await draftSession(session, env), csrf, nowMs, sections: { active, closed, create } }));
 }
 
 async function renderSupportDetailForSession(env, session, id, nowMs, { forms = null } = {}) {
@@ -243,7 +257,7 @@ async function renderSupportDetailForSession(env, session, id, nowMs, { forms = 
   const detail = await loadDetailOwnerFirst(env, session.account_id, id, usable);
   if (detail.classification === 'notFound') return supportNotFoundResponse();
   if (detail.classification === 'closeInProgress') return supportHtml(renderSupportRemoving({ id, retryAfter: detail.retryAfter }));
-  if (detail.classification !== 'success') return renderCreateState(env, { session, nowMs }, { outcome: errorOutcome(supportLoadFailure()) });
+  if (detail.classification !== 'success') return supportHtml(renderSupportUnavailable({ id }), { status: 502 });
   if (detail.data.type === 'tombstone') return supportHtml(renderSupportTombstone({ tombstone: detail.data.tombstone }));
   return renderActiveDetail(env, { session, nowMs }, detail.data, forms || freshForms(), usable.decryptSkipped ? [supportPartialNotice()] : []);
 }
@@ -261,7 +275,7 @@ async function renderActiveDetail(env, guard, detail, overrides = {}, notices = 
     resolution: { ...fresh.resolution, ...(overrides.resolution || {}) },
     close: { ...fresh.close, ...(overrides.close || {}) },
   };
-  return supportHtml(renderSupportDetail({ ...detail, csrf: await csrfToken(env), nowMs: guard.nowMs, notices, forms }));
+  return supportHtml(renderSupportDetail({ ...detail, menu: await loadMenuContext(env, guard.session.account_id, guard.nowMs), csrf: await csrfToken(env), nowMs: guard.nowMs, notices, forms }));
 }
 
 async function renderCloseRefresh(env, guard, id, key) {
@@ -301,12 +315,12 @@ async function renderResolutionRefresh(env, guard, id, key) {
   }));
 }
 
-async function ownedActiveDetail(env, ownerId, id) {
+async function ownedActiveDetail(env, ownerId, id, unsent = '') {
   const usable = await usableVerifiedEmails(env, ownerId);
   const result = await loadDetailOwnerFirst(env, ownerId, id, usable);
   if (result.classification === 'notFound') return supportNotFoundResponse();
   if (result.classification === 'closeInProgress') return supportHtml(renderSupportRemoving({ id, retryAfter: result.retryAfter }));
-  if (result.classification !== 'success') return supportHtml(renderSupportUnavailable(), { status: 502 });
+  if (result.classification !== 'success') return supportHtml(renderSupportUnavailable({ id, unsent }), { status: 502 });
   if (result.data.type === 'tombstone') return supportHtml(renderSupportTombstone({ tombstone: result.data.tombstone }));
   return result.data;
 }
@@ -366,10 +380,14 @@ function loadDetail(env, id, ownerId, verifiedEmail) {
   return callSupport(env, { method: 'GET', path: `/api/services/tickets/${encodeURIComponent(id)}`, ownerId, verifiedEmail });
 }
 
+function draftSession(session, env) {
+  return hashKey('support-draft', session.id_hash, env);
+}
+
 async function signedSupportSessionOrRedirect(req, env, path) {
   const nowMs = Date.now();
   const session = await getValidSession(req, env, nowMs);
-  return session ? { session, nowMs } : signInRedirect(env, path, '');
+  return session ? { session, nowMs } : signInRedirect(env, path, path === '/support' ? '?handoff=' + mintKey() : '');
 }
 
 async function usableVerifiedEmails(env, accountId) {
@@ -398,7 +416,7 @@ function createSection(message = '') {
 async function renderCreateState(env, guard, { values = {}, keys = null, restartKeys = null, message = '', outcome = null, createConfirmation = null, attachmentRetry = null } = {}) {
   const create = { ...createSection(message), values, outcome, createConfirmation, attachmentRetry, restartKeys, returned: true };
   if (keys) Object.assign(create, keys);
-  return supportHtml(renderSupportList({ csrf: await csrfToken(env), nowMs: guard.nowMs, sections: {
+  return supportHtml(renderSupportList({ menu: await loadMenuContext(env, guard.session.account_id, guard.nowMs), draftTag: await draftSession(guard.session, env), csrf: await csrfToken(env), nowMs: guard.nowMs, sections: {
     active: hiddenSection(), closed: hiddenSection(), create,
   }}));
 }

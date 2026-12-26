@@ -1,0 +1,16 @@
+{
+  "description": "Diagnostic label from the public Support report form.",
+  "context": "inline/support-draft.js: page or message",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "76495a731c07219b634455ce87390b961ffa4bf4cc20ec2ba622c91612fb2663",
+  "risk": "routine",
+  "auto_merge": true
+}

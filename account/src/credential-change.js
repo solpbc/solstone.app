@@ -72,11 +72,13 @@ export function credentialChangeStepUpPath(next) {
 
 function proofPageStatuses(fresh) {
   return {
+    passkeyRequired: fresh.passkeyRequired,
+    otpVerified: fresh.otpVerified,
     status: fresh.otpVerified && !fresh.passkeyVerified
       ? t('account.credentialchange.emailverifiednowverifyyourpasskeytoo')
       : '',
     passkeyStatus: fresh.passkeyRequired && fresh.passkeyVerified && !fresh.otpVerified
-      ? t('account.portal.passkeyverifiedcheckyouremailforacodetoo')
+      ? t('account.portal.passkeyverified')
       : '',
   };
 }
@@ -93,6 +95,7 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
         sessionIdHash: guard.session.id_hash,
       }),
     ]);
+    if (fresh.otpVerified && fresh.passkeyVerified) return noStore(signedInRedirect(next));
     return signedInHtml(renderCredentialChangeProofPage({ menu, next, ...proofPageStatuses(fresh) }));
   }
 
@@ -142,7 +145,7 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
     return signedInHtml(renderCredentialChangeProofPage({
       menu,
       next,
-      passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
+      ...proofPageStatuses(fresh),
       status: t('account.deletion.codesent'),
       codeSent: true,
     }));
@@ -174,7 +177,7 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
       return signedInHtml(renderCredentialChangeProofPage({
         menu,
         next,
-        passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
+        ...proofPageStatuses(fresh),
         error: t('account.passkey.toomanyattemptstryagainlater'),
       }), { status: 429 });
     }
@@ -189,7 +192,7 @@ export async function handleCredentialChangeRoute(req, env, url = new URL(req.ur
     return signedInHtml(renderCredentialChangeProofPage({
       menu,
       next,
-      passkeyStatus: proofPageStatuses(fresh).passkeyStatus,
+      ...proofPageStatuses(fresh),
       status: result.ok ? t('account.credentialchange.emailverifiednowverifyyourpasskeytoo') : '',
       error: result.ok ? '' : t('account.deletion.thatcodeisinvalidorexpired'),
     }), { status: result.ok ? 200 : 400 });

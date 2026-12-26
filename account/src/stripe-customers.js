@@ -5,7 +5,8 @@ import { getSubscription } from './stripe.js';
 // customers holds it. With only one customer there is nothing to ask Stripe.
 export async function stripeCustomerForSubscription(env, { accountId, subscriptionRef = '' }) {
   const customers = await listStripeCustomersByAccount(env.DB, { accountId });
-  if (customers.length <= 1 || !subscriptionRef) return customers[0] || null;
+  if (customers.length <= 1) return customers[0] || null;
+  if (!subscriptionRef) return null;
   const subscription = await getSubscription(env, subscriptionRef);
   return customers.find((row) => row.stripe_customer_id === subscription?.customer) || null;
 }

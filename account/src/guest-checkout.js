@@ -15,6 +15,7 @@
 // keeps. So once a backup purchase is on a sign-in, nothing here moves it, refunds it or unbinds it.
 
 import { decryptEmail, encryptEmail, generateSessionToken, hashWithPepper, timingSafeEqual } from './crypto.js';
+import { portalSignInHref } from './enable.js';
 import { isTestAddress } from './admin.js';
 import { reconcileSubscription } from './billing.js';
 import {
@@ -704,7 +705,9 @@ async function paidPage(req, env, row, { problem = '', moved = false, closed = f
     declined: Boolean(row.move_declined),
     csrf: await csrfToken(env),
   };
-  return html(renderPaidReturn({ tag: row.service, state, buyer }), {
+  const path = {spb: '/services/backup', sme: '/services/solstone-me', spp: '/confidential-processing'}[row.service];
+  const signInHref = await portalSignInHref(env, path, { purchase: true });
+  return html(renderPaidReturn({ tag: row.service, state, buyer, signInHref }), {
     status,
     headers: {
       'Cache-Control': 'no-store',

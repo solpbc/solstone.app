@@ -21,7 +21,7 @@ describe('support origin enforcement', () => {
   for (const route of supportPostRoutes()) {
     it(`accepts the exact origin for ${route.name}`, async () => {
       const { testEnv, session, support } = await signedInSupportEnv();
-      const response = await worker.fetch(route.request(session.cookie, { origin: 'https://services.solstone.app' }), testEnv);
+      const response = await worker.fetch(route.request(session, { origin: 'https://services.solstone.app' }), testEnv);
       expect(response.status).toBe(200);
       expect(support.requests).not.toHaveLength(0);
     });
@@ -29,7 +29,7 @@ describe('support origin enforcement', () => {
     for (const [name, origin] of REJECTED_ORIGINS) {
       it(`rejects ${name} for ${route.name} before binding I/O`, async () => {
         const { testEnv, session, support } = await signedInSupportEnv();
-        const response = await worker.fetch(route.request(session.cookie, { origin }), testEnv);
+        const response = await worker.fetch(route.request(session, { origin }), testEnv);
         expect(response.status).toBe(403);
         expect(response.headers.get('Cache-Control')).toBe('no-store');
         expect(support.requests).toHaveLength(0);
@@ -38,7 +38,7 @@ describe('support origin enforcement', () => {
 
     it(`rejects Referer-only requests for ${route.name} before binding I/O`, async () => {
       const { testEnv, session, support } = await signedInSupportEnv();
-      const response = await worker.fetch(route.request(session.cookie, { origin: null, referer: 'https://services.solstone.app/support' }), testEnv);
+      const response = await worker.fetch(route.request(session, { origin: null, referer: 'https://services.solstone.app/support' }), testEnv);
       expect(response.status).toBe(403);
       expect(response.headers.get('Cache-Control')).toBe('no-store');
       expect(support.requests).toHaveLength(0);
@@ -64,7 +64,7 @@ function supportPostRoutes() {
     { name: 'attachments', path: '/support/REQ_1/attachments', invalidPath: '/support/bad.id/attachments', fields: {}, file: new File(['bytes'], 'proof.log', { type: 'text/plain' }) },
     { name: 'resolution', path: '/support/REQ_1/resolution', invalidPath: '/support/bad.id/resolution', fields: { outcome: 'still_need_help' } },
     { name: 'close', path: '/support/REQ_1/close', invalidPath: '/support/bad.id/close', fields: { confirmation: 'remove_details', confirmation_control: 'checkbox' } },
-  ].map((route) => ({ ...route, request: (cookie, options) => supportRequest(route.path, cookie, route.fields, options, route.file) }));
+  ].map((route) => ({ ...route, request: ({ cookie, draftTag }, options) => supportRequest(route.path, cookie, { ...route.fields, draft_session: draftTag }, options, route.file) }));
 }
 
 async function signedInSupportEnv() {

@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: Connected journals in backup settings.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "74f6b460e14013957b2a7467757c41baf6ce16d3df61cddc4d422f115a61bcbe",
+  "risk": "routine",
+  "auto_merge": true
+}

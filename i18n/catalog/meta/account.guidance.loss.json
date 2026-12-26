@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: Releasing an active processing journal.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1024,
+  "source_revision": "f0598ed844e9e117d1bfd9a6be64e781cdcd9d0c8e5457b9f8158971654b83d5",
+  "risk": "payment",
+  "auto_merge": false
+}

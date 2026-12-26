@@ -25,7 +25,7 @@ describe('/enable/scout', () => {
     );
     const body = await response.text();
 
-    expect(body).toContain('scout is the tester program. approved scouts can enable complimentary confidential processing from the journal and share feedback that helps shape solstone.');
+    expect(body).toContain('approved scouts can use encrypted backup, solstone.me and confidential processing for free.');
     expect(body).toContain('<a href="/scout">open scout</a>');
     expect(body).not.toContain('<form');
     expect(body).not.toContain('<button');

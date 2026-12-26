@@ -1963,8 +1963,29 @@ async function readForm(req) {
   }
 }
 
+const PORTAL_RETURN_PATHS = new Set([
+  '/sign-in', '/sign-in/sessions', '/sign-in/passkeys', '/sign-in/emails',
+  '/transparency', '/billing', '/private-network', '/confidential-processing', '/scout',
+  '/services/backup', '/services/solstone-me',
+]);
+
+const PURCHASE_PATHS = new Set(['/services/backup', '/services/solstone-me', '/confidential-processing']);
+
+export async function portalSignInHref(env, path, { purchase = false } = {}) {
+  if (purchase && !PURCHASE_PATHS.has(path)) throw new Error('invalid purchase destination');
+  if (!PORTAL_RETURN_PATHS.has(path)) throw new Error('invalid portal destination');
+  return (await signInRedirect(env, path, purchase ? '?receipt=1' : '')).headers.get('Location');
+}
+
+export function canResumePortal(path) {
+  return PORTAL_RETURN_PATHS.has(path);
+}
+
 function normalizeResume(path, queryString) {
+  if (queryString === '?receipt=1' && PURCHASE_PATHS.has(path)) return { path, queryString };
+  if (queryString === '' && canResumePortal(path)) return { path, queryString };
   if (typeof path !== 'string' || typeof queryString !== 'string') return null;
+  if (path === '/support' && /^\?handoff=[A-Za-z0-9_-]{43}$/.test(queryString)) return { path, queryString };
   if (queryString === '' && isSupportResumePath(path)) return { path, queryString };
   if (!queryString.startsWith('?')) return null;
   const validator = RESUME_PATH_WHITELIST.get(path);

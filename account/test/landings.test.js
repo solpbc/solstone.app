@@ -15,7 +15,7 @@ describe('service landing pages', () => {
     expect(body).toContain('<h1>private network</h1>');
     expect(body).toContain('<p class="hero-tag">your private network</p>');
     expect(body).toContain('you never have to pay us');
-    expect(body).toContain('href="/?signin"');
+    expect(body).toMatch(/href="\/\?next=[^"]+next_sig=/);
   });
 
   it('renders the backup landing page', async () => {
@@ -25,7 +25,7 @@ describe('service landing pages', () => {
     expect(response.status).toBe(200);
     expect(body).toContain('<h1>encrypted backup</h1>');
     expect(body).toContain('keep an encrypted copy of your journal somewhere safe');
-    expect(body).toContain('sign in to enable');
+    expect(body).toContain('href="/services/backup">sign in</a>');
     expect(body).toContain('$48');
     expect(body).not.toContain('US$');
   });
@@ -44,7 +44,8 @@ describe('service landing pages', () => {
     expect(body).toContain('<h1>solstone.me</h1>');
     expect(body).toContain('an address on the internet for your journal, so an agent you already use can read from it');
     expect(body).not.toMatch(/public record/i);
-    expect(body).toContain('sign in to enable');
+    expect(body).toContain('href="/services/solstone-me">sign in</a>');
+    expect(body).not.toContain('per journal');
     expect(body).toContain('$5');
     expect(body).not.toMatch(/\$[0-9.]+\s*\/\s*month/);
     expect(body).toContain('you never have to pay us');
@@ -161,13 +162,13 @@ describe('service landing pages', () => {
     expect(body).toContain('your journal does the checking');
     expect(body).toContain("your journal must verify the service before anything is sent. if it can't verify, it doesn't send.");
     expect(body).toContain('free <span class="price"><span class="per">· tester program</span></span>');
-    expect(body).toContain('<a class="btn primary" href="/?signin">request scout</a>');
+    expect(body).toMatch(/<a class="btn primary" href="\/\?next=[^"]+next_sig=[^"]+">request scout<\/a>/);
     expect(body).toContain('confidential processing: no content is retained · no human reviews it · nothing is used to train. your journal must verify the service before anything is sent.');
     expect(body.match(/class="beat"/g) || []).toHaveLength(4);
     const beatTitles = [
       'confidential processing',
       'your journal does the checking',
-      'kept for nothing',
+      'privacy',
       'help shape solstone',
     ];
     const beatTitlePositions = beatTitles.map((title) => body.indexOf(`<p class="bt">${title}</p>`));
@@ -179,6 +180,17 @@ describe('service landing pages', () => {
     }
     expect(scoutCopyOnly).not.toContain('invite-only');
     expect(scoutCopyOnly).not.toContain('alpha');
+  });
+
+  it.each(['/backup', '/solstone-me', '/notifications'])('preserves the signed-in identity on %s', async path => {
+    const testEnv = makeTestEnv();
+    const account = await seedAccount({ testEnv, email: 'menu@example.com' });
+    const session = await seedSession(account.accountId, { testEnv });
+    const response = await get(path, testEnv, { Cookie: session.cookie });
+    expect(response.headers.get('Cache-Control')).toBe('no-store');
+    const body = await response.text();
+    expect(body).toContain('menu@example.com');
+    expect(body).not.toContain('sign in to enable');
   });
 
   it('renders the scout management page when signed in', async () => {

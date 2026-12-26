@@ -46,7 +46,7 @@ describe('the solstone.me service page and its catalog row', () => {
     it('sends a signed-out visitor through sign-in', async () => {
       const response = await get('/services/solstone-me', makeTestEnv());
       expect(response.status).toBe(303);
-      expect(response.headers.get('Location')).toBe('/');
+      expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=/);
     });
 
     it('sells one annual price, with no public-record text or box', async () => {
@@ -115,7 +115,7 @@ describe('the solstone.me service page and its catalog row', () => {
 
       const html = await (await get('/services/solstone-me', testEnv, session.cookie)).text();
 
-      expect(html).toContain('your solstone.me coverage is scheduled to end on 2027-01-15');
+      expect(html).toContain('your solstone.me coverage is scheduled to end on 2027-01-14');
       expect(html).toContain('action="/services/solstone-me/portal"');
       expect(html).not.toContain('action="/services/solstone-me/cancel"');
     });
@@ -139,6 +139,10 @@ describe('the solstone.me service page and its catalog row', () => {
       const session = await seedSession(account.accountId, { testEnv });
       await seedEntitlement({ accountId: account.accountId, service: 'sme_hosted', status: 'active', source: 'comp', currentPeriodEnd: null });
 
+      const comp = await get('/services/solstone-me?checkout=comped', testEnv, session.cookie);
+      expect(await comp.text()).toContain("you're already covered free as a scout.");
+      const paid = await get('/services/solstone-me?checkout=covered', testEnv, session.cookie);
+      expect(await paid.text()).not.toContain('this sign-in already has a subscription.');
       const html = await (await get('/services/solstone-me', testEnv, session.cookie)).text();
 
       expect(html).toContain("free while you're an approved scout.");
@@ -165,13 +169,15 @@ describe('the solstone.me service page and its catalog row', () => {
       const testEnv = makeTestEnv();
       const account = await seedAccount({ email: 'flash@example.com', testEnv });
       const session = await seedSession(account.accountId, { testEnv });
+      for (const query of ['comped', 'covered']) {
+        const html = await (await get('/services/solstone-me?checkout=' + query, testEnv, session.cookie)).text();
+        expect(html).not.toContain("you're already covered free as a scout.");
+        expect(html).not.toContain('this sign-in already has a subscription.');
+      }
       const cases = [
-        ['?checkout=success', 'payment received. it can take a moment to show up here.'],
-        ['?checkout=cancel', 'no charge made.'],
         ['?checkout=invalid', "billing couldn't start. try again."],
         ['?checkout=email', 'billing needs an email address on your sign-in.'],
         ['?checkout=error', "billing couldn't start. try again."],
-        ['?checkout=comped', "you're already covered free as a scout."],
         ['?billing=missing', 'billing management is available once a payment has been made.'],
         ['?billing=error', "billing management didn't open. try again."],
       ];

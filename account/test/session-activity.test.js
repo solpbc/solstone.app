@@ -53,7 +53,7 @@ describe('session activity metadata', () => {
     const newest = await seedSession(account.accountId, { testEnv, nowMs: 3_000 });
     const middle = await seedSession(account.accountId, { testEnv, nowMs: 2_000 });
 
-    const rows = await listSessionsForAccount(workerEnv.DB, account.accountId);
+    const rows = await listSessionsForAccount(workerEnv.DB, account.accountId, 3_000);
 
     expect(rows.map((row) => row.id_hash)).toEqual([newest.idHash, middle.idHash, oldest.idHash]);
   });
@@ -112,7 +112,7 @@ describe('session activity metadata', () => {
     }), testEnv);
 
     expect(response.status).toBe(303);
-    expect(response.headers.get('Location')).toBe('/');
+    expect(response.headers.get('Location')).toMatch(/^\/\?next=.+&next_sig=/);
     expect(response.headers.get('Set-Cookie')).toBe('account_session=; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=0');
   });
 });

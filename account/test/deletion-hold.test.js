@@ -116,7 +116,8 @@ describe('the sign-in deletion hold', () => {
 
     const response = await worker.fetch(post('/account/delete/cancel', session), testEnv);
 
-    expect(response.status).toBe(303);
+    expect(response.status).toBe(200);
+    expect(await response.text()).toContain('you kept your sign-in');
     const resume = calls.find((call) => call.method === 'POST');
     expect(resume.body.get('pause_collection')).toBe('');
     expect(resume.body.get('billing_cycle_anchor')).toBe('now');
@@ -143,7 +144,7 @@ describe('the sign-in deletion hold', () => {
     });
     await verifiedProof(accountId, session, 'cancel');
 
-    expect((await worker.fetch(post('/account/delete/cancel', session), testEnv)).status).toBe(303);
+    expect((await worker.fetch(post('/account/delete/cancel', session), testEnv)).status).toBe(200);
 
     const resume = calls.find((call) => call.method === 'POST');
     expect(resume.body.get('pause_collection')).toBe('');

@@ -136,6 +136,7 @@ describe('support detail', () => {
     const body = await response.text();
 
     expect(body).toContain("we couldn't load your support right now. try again soon.");
+    expect(body).toContain('href="/support/REQ_FAIL">try again · REQ_FAIL</a>');
     expect(body).not.toContain('should not load');
     expect(support.requests).toHaveLength(1);
   });

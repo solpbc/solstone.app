@@ -104,7 +104,7 @@ describe('the cancel function', () => {
       for (const path of [PATH, `${PATH}?service=private-network`, `${PATH}?service=nonsense`]) {
         const response = await get(path, testEnv, session.cookie);
         expect(response.status).toBe(303);
-        expect(response.headers.get('Location')).toBe('/billing');
+        expect(response.headers.get('Location')).toBe('/billing?billing=cancel');
       }
       const review = await post(`${PATH}/review`, testEnv, { service: 'private-network' }, session.cookie);
       expect(review.headers.get('Location')).toBe('/billing');
@@ -258,7 +258,7 @@ describe('the cancel function', () => {
       expect(done).toContain("we've emailed you a copy.");
       expect(done).toContain('onclick="window.print()">save this page</button>');
       // The service page shows the cancel at once.
-      expect(await (await get('/private-network', testEnv, session.cookie)).text()).toContain(`scheduled to turn off on ${new Date(periodEnd * 1000).toISOString().slice(0, 10)}`);
+      expect(await (await get('/private-network', testEnv, session.cookie)).text()).toContain(`scheduled to turn off on ${new Date((periodEnd - DAY) * 1000).toISOString().slice(0, 10)}`);
     });
 
     it('with a name, the email carries it and the row does not', async () => {
@@ -298,7 +298,7 @@ describe('the cancel function', () => {
       // Stripe's own event for the cancel_at keeps the service page saying when it ends.
       await webhook(testEnv, 'customer.subscription.updated', stripe.state());
       expect(await entitlement(def.service)).toMatchObject({ status: 'active', cancel_at_period_end: 1, current_period_end: MONTH_END });
-      expect(await (await get(def.page, testEnv, session.cookie)).text()).toContain(new Date(MONTH_END * 1000).toISOString().slice(0, 10));
+      expect(await (await get(def.page, testEnv, session.cookie)).text()).toContain(new Date((MONTH_END - DAY) * 1000).toISOString().slice(0, 10));
     });
   });
 

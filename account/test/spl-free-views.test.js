@@ -104,7 +104,7 @@ describe('Private network free built-in portal views (SPL_SALES_RETIRED)', () =>
 
     for (const outcome of ['done', 'done_unsent']) {
       const receipt = await callWorker(new Request('https://services.solstone.app/private-network?withdrawal=' + outcome, { headers: { Cookie: paidCookie } }), retiredEnv);
-      expect(await receipt.text()).toContain('private network subscription has stopped');
+      expect(await receipt.text()).not.toContain('private network subscription has stopped');
     }
 
     // Un-entitled older journal hitting /enable/spl gets 410 with the dedicated update card.

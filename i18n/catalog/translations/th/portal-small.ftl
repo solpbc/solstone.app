@@ -1950,6 +1950,22 @@ account.support.yourversions = เวอร์ชันที่คุณใช�
 
 account.supportabout.yourversionsmustbetextpasteblock = ข้อมูลเวอร์ชันต้องเป็นข้อความ วางข้อความที่คัดลอกจาก "เกี่ยวกับ"
 
+account.supportdraft.fieldapp = แอป
+
+account.supportdraft.fieldbuild = บิลด์
+
+account.supportdraft.fielderrorcode = รหัสข้อผิดพลาด
+
+account.supportdraft.fieldos = ระบบปฏิบัติการ
+
+account.supportdraft.fieldosversion = เวอร์ชันระบบปฏิบัติการ
+
+account.supportdraft.fieldroute = เส้นทาง
+
+account.supportdraft.fieldstate = สถานะ
+
+account.supportdraft.fieldversion = เวอร์ชัน
+
 account.supportdraft.recenterrorstatelines2 = บรรทัดข้อผิดพลาดและสถานะล่าสุด:
 
 account.supportdraft.reportfrom2 = รายงานจาก{ $slot-1 }

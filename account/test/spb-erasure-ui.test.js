@@ -72,6 +72,15 @@ describe('spb selected-backup erasure UI', () => {
     expect(emptyRes.status).toBe(200);
     expect(await emptyRes.text()).toContain('data-backups-state="empty"');
 
+    await upsertSpbBinding(env.DB, { accountId, instanceId: 'journal-no-enrollment', tokenHash: 'tok-unconfirmed', nowMs: Date.now() });
+    await env.DB.prepare("DELETE FROM spb_enrollments WHERE instance_id = 'journal-no-enrollment'").run();
+    const unconfirmed = await (await getPage('/services/backup', testEnv, cookie)).text();
+    expect(unconfirmed).toContain('journals connected to encrypted backup');
+    expect(unconfirmed).toContain('start date not on file');
+    expect(unconfirmed).not.toContain('backups sol pbc holds');
+    expect(unconfirmed).not.toContain('your encrypted backup is on');
+    await env.DB.prepare("DELETE FROM spb_bindings WHERE instance_id = 'journal-no-enrollment'").run();
+
     // Seed two active bindings + writer mint audit (and a restore mint that must NOT advance last_seen_at)
     const now = Date.now();
     const startedA = now - 40 * 86_400_000;

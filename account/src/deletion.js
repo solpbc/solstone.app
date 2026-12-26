@@ -580,7 +580,7 @@ export async function handleDeletionCancel(req, env) {
   const kept = await env.DB.prepare('SELECT * FROM account_deletions WHERE operation_id = ?')
     .bind(active.operation_id).first();
   if (kept) await restoreAfterKeep(env, kept, guard.nowMs);
-  return redirect('/account/delete', 303, { 'Cache-Control': 'no-store' });
+  return signedInHtml(renderDeletionStatus({ state: t('account.deletion.youkeptyoursigninandsol'), kept: true }));
 }
 
 export async function handleDeletionStatus(req, env) {
@@ -613,7 +613,7 @@ export async function handleDeletionStatus(req, env) {
         canSignInToCancel: !canCancel && deletionIsCancellable(row, nowMs),
       }));
     }
-    if (row.phase === 'cancelled') return signedInHtml(renderDeletionStatus({ state: t('account.deletion.youkeptyoursigninandsol') }));
+    if (row.phase === 'cancelled') return signedInHtml(renderDeletionStatus({ state: t('account.deletion.youkeptyoursigninandsol'), kept: true }));
     if (row.phase === 'purging') {
       // Between passes a purge is waiting on a part that is not done yet: slow, not stuck.
       const line = row.lease_token ? deletionRunningLine() : deletionDelayedLine();

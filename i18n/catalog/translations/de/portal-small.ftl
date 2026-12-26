@@ -1955,6 +1955,22 @@ account.support.yourversions = deine Versionen
 
 account.supportabout.yourversionsmustbetextpasteblock = deine Versionen müssen Text sein. füge den Block aus Über ein.
 
+account.supportdraft.fieldapp = App
+
+account.supportdraft.fieldbuild = Build
+
+account.supportdraft.fielderrorcode = Fehlercode
+
+account.supportdraft.fieldos = OS
+
+account.supportdraft.fieldosversion = OS-Version
+
+account.supportdraft.fieldroute = Route
+
+account.supportdraft.fieldstate = Status
+
+account.supportdraft.fieldversion = Version
+
 account.supportdraft.recenterrorstatelines2 = letzte Fehler- und Statuszeilen:
 
 account.supportdraft.reportfrom2 = Bericht von{ $slot-1 }

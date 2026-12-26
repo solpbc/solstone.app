@@ -1960,6 +1960,22 @@ account.support.yourversions = tes versions
 
 account.supportabout.yourversionsmustbetextpasteblock = tes versions doivent être au format texte. colle le bloc de la page "à propos".
 
+account.supportdraft.fieldapp = app
+
+account.supportdraft.fieldbuild = build
+
+account.supportdraft.fielderrorcode = code d’erreur
+
+account.supportdraft.fieldos = OS
+
+account.supportdraft.fieldosversion = version du système
+
+account.supportdraft.fieldroute = route
+
+account.supportdraft.fieldstate = état
+
+account.supportdraft.fieldversion = version
+
 account.supportdraft.recenterrorstatelines2 = dernières lignes d’erreur ou d’état :
 
 account.supportdraft.reportfrom2 = rapport de{ $slot-1 }

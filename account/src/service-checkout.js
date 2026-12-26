@@ -273,9 +273,17 @@ export async function turnOnReturn(env, { tag, accountId, entitlement, nowMs }) 
   if (!handoff) return '';
   const answer = JSON.parse(await decryptEmail(handoff.payload_encrypted, env));
   if (!waitsForPayment(tag, answer)) return '';
+  // A previously covered journal can also have an approved handoff. Only
+  // acknowledge payment when this turn-on actually opened a matching checkout.
+  const [checkout] = await listSubscriptionStartRequests(env.DB, {
+    accountId, service: SERVICES[tag].service, sinceMs: handoff.created_at - 1,
+  });
+  if (!checkout) return '';
   if (!SERVICES[tag].serves(entitlement, Math.floor(nowMs / 1000), env)) {
-    return await paidAtStripe(env, { tag, accountId, nowMs }) ? 'confirming' : '';
+    return await paidAtStripe(env, checkout) ? 'confirming' : '';
   }
+  if (entitlement?.source !== 'stripe' || entitlement.status !== 'active' ||
+      !checkout.subscription_ref || checkout.subscription_ref !== entitlement.source_ref) return '';
   if (handoff.consumed_at == null) return handoff.expires_at > nowMs ? 'paid' : 'late';
   if (tag !== 'spp') return 'paid';
   // The wait ended with an answer. It turned the journal on only if the binding carries this consent.
@@ -294,9 +302,7 @@ export function waitsForPayment(tag, answer) {
   return answer?.state === 'needs_subscription' || answer?.state === 'approved';
 }
 
-async function paidAtStripe(env, { tag, accountId, nowMs }) {
-  const [newest] = await listSubscriptionStartRequests(env.DB, { accountId, service: SERVICES[tag].service, sinceMs: nowMs - DAY_MS });
-  if (!newest) return false;
+async function paidAtStripe(env, newest) {
   try {
     const session = await getCheckoutSession(env, newest.checkout_session_ref);
     return session.status === 'complete' && await subscriptionLives(env, session);

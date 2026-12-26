@@ -1,5 +1,6 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { countActiveSessions, listSessionsForAccount, listTransparencySessions } from '../src/db.js';
 import worker from '../src/index.js';
 import {
   makeTestEnv,
@@ -33,6 +34,23 @@ describe('settings sessions', () => {
     expect(body).toContain('<span class="meta" style="margin:0">1</span>');
     expect(body).toContain('action="/signout"');
     expect(body).toContain('href="/"');
+  });
+
+  it('counts exactly valid sessions, keeping expired and revoked rows in history', async () => {
+    const testEnv = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv });
+    const session = await seedSession(accountId, { testEnv });
+    const revoked = await seedSession(accountId, { testEnv });
+    const now = Date.now();
+    const db = testEnv.DB;
+    await db.prepare('UPDATE sessions SET expires_at=? WHERE id_hash=?').bind(now, session.idHash).run();
+    await db.prepare('UPDATE sessions SET revoked_at=? WHERE id_hash=?').bind(now, revoked.idHash).run();
+    for (const time of [now - 1, now, now + 1]) {
+      const active = time <= now ? [session.idHash] : [];
+      expect(await countActiveSessions(db, accountId, time)).toBe(active.length);
+      expect((await listSessionsForAccount(db, accountId, time)).map(row => row.id_hash)).toEqual(active);
+    }
+    expect(await listTransparencySessions(db, accountId)).toHaveLength(2);
   });
 
   it('renders the current request user agent and IPv4 from the activity bump', async () => {

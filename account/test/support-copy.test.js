@@ -73,7 +73,8 @@ describe('support copy and leak checks', () => {
     const body = await response.text();
 
     expect(body).toContain('reply');
-    expect(body).toContain('add a reply, or attach a screenshot or log.');
+    expect(body).not.toContain('add a reply, or attach a screenshot or log.');
+    expect(body).toMatch(/<textarea id="reply-content"[^>]*required/);
     expect(body).toContain('pending');
     expect(body).toContain('attachment removed after triage');
     expect(body).toContain('triage found the issue');
@@ -101,7 +102,7 @@ describe('support copy and leak checks', () => {
     const testEnv = makeTestEnv({ SUPPORT_WORKER: support });
     const { session } = await signedInAccount(testEnv);
 
-    const response = await worker.fetch(create('/support', session.cookie), testEnv);
+    const response = await worker.fetch(create('/support', session), testEnv);
     const body = await response.text();
 
     expect(body).toContain("got it, this is request #REQ_COPY_NEW. you can follow it right here.");
@@ -160,7 +161,7 @@ describe('support copy and leak checks', () => {
       expect(body).not.toMatch(/\blog in\b/i);
       expect(body).not.toMatch(/\baccount\b/i);
       expect(body).not.toContain(account.accountId);
-      expect(body).not.toContain('copy@example.com');
+      expect(body.replace('<div class="who">copy@example.com</div>', '')).not.toContain('copy@example.com');
       expect(body).not.toContain('POISON_REASON');
       expect(body).not.toContain('POISON_OWNER_KEY');
       expect(body).not.toContain('POISON_CONTEXT');
@@ -240,8 +241,9 @@ function get(path, cookie) {
   });
 }
 
-function create(path, cookie) {
+function create(path, { cookie, draftTag }) {
   const body = new FormData();
+  body.set('draft_session', draftTag);
   body.set('csrf', TEST_CSRF);
   body.set('product', 'solstone');
   body.set('subject', 'copy subject');
