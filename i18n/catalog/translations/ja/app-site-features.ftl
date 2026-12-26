@@ -1246,9 +1246,9 @@ site.featurescustody.thewatchshandofftothe = スマートウォッチからス�
 
 site.featurescustody.twolanesthedeviceandyourjournal = デバイスとジャーナルの2つの列。デバイスが各ファイルのフィンガープリントを作り、各ファイルがフィンガープリントとともにジャーナルに送られ、ジャーナルがそれぞれを照合して可能なら書き込み、すべてのファイルについて報告します。報告は、書き込み済み、コピーはすでにあります、または受信済み、未書き込みのどれかです。デバイスは自分のコピーをもう一度確認し、書き込み済みか、すでにあると応答されたファイルだけを削除します。それ以外のファイルは残り、あとでもう一度送られます。
 
-site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 }アプリが受け取ったものは、ジャーナルがファイルごとに保管を確認するまで、そのデバイスで待機します。
+site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 }アプリが受け取ったものは、ジャーナルが各ファイルを保管したことを確認するまで、そのデバイスで待機します。
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 }アプリが受け取ったものは、ジャーナルがファイルごとに保管を確認するまで、そのデバイスで待機します。コピーを削除するのは、それからです。ジャーナルが確認していないものはその場に残り、あとでもう一度送られます。
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 }アプリが受け取ったものは、ジャーナルが各ファイルを保管したことを確認するまで、そのデバイスで待機します。コピーを削除するのは、それからです。ジャーナルが確認していないものはその場に残り、あとでもう一度送られます。
 
 site.featurescustody.whatthewatchtakesinstayson = スマートウォッチが受け取ったものは、スマートフォンに無事に届き、スマートフォンがそのことを伝えるまで、手首のスマートウォッチに残ります。そのあと、同じ規則でジャーナルに送られます。
 
@@ -1258,7 +1258,7 @@ site.featurescustody.yourjournal = ジャーナル
 
 site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }ジャーナル{ $slot-2 }が、各ファイルをフィンガープリントと照合し、可能なら書き込みます。
 
-site.index.adaysactivitieswiththeafternoonofthe = デモジャーナルの1日のアクティビティ。樹皮の舟を3つ作ったときの要約、Williamによる修正、Clopton Bridgeへの場所のリンクがある
+site.index.adaysactivitieswiththeafternoonofthe = デモジャーナルの1日のアクティビティ。樹皮の舟を3つ作ったときの要約、Williamによる修正、Clopton Bridgeへの場所のリンクがあります
 
 site.index.alwayslocal = いつもローカル
 
@@ -1344,9 +1344,9 @@ site.index.solstoneisopensourceandfreeall = { $slot-1 }は、すべてがオー�
 
 site.index.solstoneonanandroidphone = { $slot-2 }スマートフォンの{ $slot-1 }。音声はオンで受け取り中、接続済み
 
-site.index.solstoneonanapplewatch = { $slot-2 }の{ $slot-1 }。2分経過、動作中、停止ボタン
+site.index.solstoneonanapplewatch = { $slot-2 }の{ $slot-1 }。2分経過、実行中、停止ボタン
 
-site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがある
+site.index.solstoneonaniphonegoodafternoonaudio.v2 = { $slot-2 }の{ $slot-1 }。"こんにちは"の表示、音声はオン、位置情報、画面、カレンダー、{ $slot-3 }、スクリーンショット、{ $slot-4 }はセットアップできる状態。下にジャーナルのしるしがあります
 
 site.index.solstonethejournalyouve = { $slot-1 } · ずっとほしかったジャーナルを、代わりにつけます
 
@@ -1364,13 +1364,13 @@ site.index.thesolstonemenuona = macの{ $slot-1 }メニュー。接続済み、�
 
 site.index.thewholeansweraasitcameback = 返ってきたままの回答の全文
 
-site.index.weaskedclaudecodethisonceand.v2 = 私たちは{ $slot-1 }にこの質問を1回だけし、うまくいきました。もとになったのはデモジャーナルです。回答は返ってきたまま表示しています。何を問い合わせたかは、ジャーナル自身の記録に残っています。
+site.index.weaskedclaudecodethisonceand.v2 = 私たちは{ $slot-1 }にこの質問を1回だけしました。エージェントはデモジャーナルをもとに作業しました。回答は返ってきたまま表示しています。何を問い合わせたかは、ジャーナル自身の記録に残っています。
 
 site.index.whatgoesin = 入るもの
 
 site.index.whatyourjournalrecorded = ジャーナルに残った記録
 
-site.index.youcansafelyletan = 自分で選んだエージェントに、安心してジャーナルを読ませられます。エージェントが何を求めたかは、すべてジャーナルの記録に残ります。
+site.index.youcansafelyletan = 自分で選んだエージェントに、安心してジャーナルの読み取りを許可できます。エージェントが何を求めたかは、すべてジャーナルの記録に残ります。
 
 site.index.yourdays = 日々
 
@@ -1378,11 +1378,11 @@ site.index.yourdigitallifeshouldbelong = デジタルの暮らしは、エージ
 
 site.index.yourowndevicesdothe = ジャーナルをつけるのは、自分のデバイスです。画面や音声から出かけた場所まで、共有するものを自分で選びます。そのすべてが、自分だけがホストする非公開のジャーナルに入ります。
 
-site.install.addthesignedrepositoryforyourdistribution = お使いのディストリビューション用の、署名付きリポジトリを追加します。{ $slot-1 }パッケージは、ジャーナル ({ $slot-2 }) とデスクトップアプリ ({ $slot-3 }) の両方をインストールします。片方だけなら、代わりに{ $slot-4 }または{ $slot-5 }をインストールします。
+site.install.addthesignedrepositoryforyourdistribution = お使いのディストリビューション用の、署名付きリポジトリを追加します。{ $slot-1 }パッケージは、ジャーナル（{ $slot-2 }）とデスクトップアプリ（{ $slot-3 }）の両方をインストールします。片方だけなら、代わりに{ $slot-4 }または{ $slot-5 }をインストールします。
 
 site.install.alreadyhaveoneaddthesolstoneapp = すでに持っていますか？ 別のコンピューターやスマートフォンに{ $slot-1 }アプリを追加してください。
 
-site.install.alreadyhavesolstonefortmux = tmux用の{ $slot-1 }をすでに使っていますか？ macの場合、またはガイドを見て自分でセットアップした場合は、{ $slot-2 }アプリを追加してターミナルをオンにしてください。移行する前に確認が表示されます。それ以外の場合は、{ $slot-3 }で{ $slot-4 }を実行してください。{ $slot-5 }アプリに移行する前に確認が表示されます。そのコンピューターに{ $slot-6 }コマンドがないときは、代わりに{ $slot-7 }を実行してください。
+site.install.alreadyhavesolstonefortmux = { $slot-1 } for tmuxをすでに使っていますか？ macの場合、またはガイドを見て自分でセットアップした場合は、{ $slot-2 }アプリを追加してターミナルをオンにしてください。移行する前に確認が表示されます。それ以外の場合は、{ $slot-3 }で{ $slot-4 }を実行してください。{ $slot-5 }アプリに移行する前に確認が表示されます。そのコンピューターに{ $slot-6 }コマンドがないときは、代わりに{ $slot-7 }を実行してください。
 
 site.install.anapplesiliconmacm1ornewer = { $slot-1 } 15以降のApple siliconのmac（M1以降）。Intelのmacには対応していません。
 
@@ -1390,7 +1390,7 @@ site.install.androidpermissions = カレンダー、画面の共有、そのほ�
 
 site.install.chatgpt = ChatGPTのプランを使うには、セットアップのあとにジャーナルで思考を開き、サインインしてください。お使いのコンピューターが、処理に必要なデータをOpenAIに直接送ります。ChatGPTをエージェントとして接続するかどうかは、別に選びます。
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }私たちのものか確認できます。{ $slot-2 }インストーラーは{ $slot-3 }でリリースの署名を確認し、パッケージとアーカイブを署名付きのチェックサムと照合します。パッケージリポジトリは私たちのOpenPGP鍵 ({ $slot-4 }) で署名されています。そのASCII形式の公開鍵のファイルには、私たちのリリース鍵による{ $slot-5 }の署名が付いています。ジャーナルの署名付きリリース記録は{ $slot-6 }trust.{ $slot-7 }{ $slot-8 }にあります。
+site.install.checkitsourstheinstallerchecks = { $slot-1 }私たちのものか確認できます。{ $slot-2 }インストーラーは{ $slot-3 }でリリースの署名を確認し、パッケージとアーカイブを署名付きのチェックサムと照合します。パッケージリポジトリは私たちのOpenPGP鍵（{ $slot-4 }）で署名されています。そのASCII形式の公開鍵のファイルには、私たちのリリース鍵による{ $slot-5 }の署名が付いています。ジャーナルの署名付きリリース記録は{ $slot-6 }trust.{ $slot-7 }{ $slot-8 }にあります。
 
 site.install.connecttoyourjournal = ジャーナルに接続
 
@@ -1418,7 +1418,7 @@ site.install.ondebianorubuntu = debianまたはubuntu:
 
 site.install.onfedoraorrhel = fedoraまたはRHEL:
 
-site.install.onlinuxfromjournal2082 = { $slot-1 }{ $slot-2 }:{ $slot-3 } ジャーナル2.0.82以降では、{ $slot-4 }でインストールした場合、新しいバージョンを1日1回確認し、バックグラウンドでインストールします（新しくインストールした場合はオンになっています。以前からある場合は、ジャーナルで1回だけ確認します）。ジャーナルが勝手に再起動することは決してありません。新しいバージョンは、次にジャーナルが起動するときに始まります。すぐにアップデートするには{ $slot-5 }を、毎日の確認をオフにするには{ $slot-6 }を実行してください。パッケージリポジトリからインストールした場合は、{ $slot-7 }、{ $slot-8 }、または{ $slot-9 }でアップグレードしてから、{ $slot-10 }を実行してください。{ $slot-11 }ジャーナルのアップグレードガイド{ $slot-12 }もあります。
+site.install.onlinuxfromjournal2082 = { $slot-1 }{ $slot-2 }:{ $slot-3 } ジャーナル2.0.82以降では、{ $slot-4 }でインストールした場合、新しいバージョンを1日1回確認し、バックグラウンドでインストールします（新しくインストールした場合はオンになっています。以前からある場合は、ジャーナルで1回だけ確認します）。ジャーナルが勝手に再起動することは決してありません。次にジャーナルが起動するときに、新しいバージョンが起動します。すぐにアップデートするには{ $slot-5 }を、毎日の確認をオフにするには{ $slot-6 }を実行してください。パッケージリポジトリからインストールした場合は、{ $slot-7 }、{ $slot-8 }、または{ $slot-9 }でアップグレードしてから、{ $slot-10 }を実行してください。{ $slot-11 }ジャーナルのアップグレードガイド{ $slot-12 }もあります。
 
 site.install.onopensuse = openSUSE:
 
@@ -1450,7 +1450,7 @@ site.install.systempackagesputtheprogramsinusr = システムのパッケージ�
 
 site.install.theinstallerverifiesreleaseswith = インストーラーは{ $slot-1 }でリリースを検証し、それがなければ、固定したバージョンをダウンロードします。ジャーナルには、システムの{ $slot-2 }ランタイムも必要です。{ $slot-3 }、{ $slot-4 }、または{ $slot-5 }で追加できます。ない場合は、インストーラーが追加の方法を表示します。
 
-site.install.thejournalrunsonwindows1022h2 = ジャーナルは、x86_64（IntelまたはAMD。{ $slot-2 }の設定ではx64と表示）の{ $slot-1 } 10 (22H2) または11と、arm64（{ $slot-4 }の設定ではARMベースと表示）の{ $slot-3 } 11で動きます。インストールに管理者権限は不要です。
+site.install.thejournalrunsonwindows1022h2 = ジャーナルは、x86_64（IntelまたはAMD。{ $slot-2 }の設定ではx64と表示）の{ $slot-1 } 10（22H2）または11と、arm64（{ $slot-4 }の設定ではARMベースと表示）の{ $slot-3 } 11で動きます。インストールに管理者権限は不要です。
 
 site.install.thenopensolstonefromyour = 次に、アプリのメニューから{ $slot-1 }を開きます。このコンピューターにジャーナルがある場合は、{ $slot-2 }ジャーナル{ $slot-3 }タブがそれを見つけ、1回押すだけで接続できます。別のコンピューターにジャーナルがある場合は、そのジャーナルで{ $slot-4 }ネットワーク{ $slot-5 }を開き、{ $slot-6 }デバイスをペアリング{ $slot-7 }を選んでペアリングリンクを作ります。そのリンクをタブに貼り付けるか、リンクを開いて{ $slot-8 }{ $slot-9 }アプリで開く{ $slot-10 }を選んでください。アプリのメニューから{ $slot-11 }が開かない場合は、{ $slot-12 }{ $slot-13 }アプリのガイド{ $slot-14 }に必要なパッケージの一覧があります。ターミナルからペアリングする方法も載っています。
 
@@ -1522,11 +1522,11 @@ site.pagedownload.everysolstonedownloadwithitsversionsize = { $slot-1 }のすべ
 
 site.pagedownload.everysolstonedownloadwithitsversionsize2 = { $slot-1 }のすべてのダウンロードを、バージョン、サイズ、確認方法とともに載せています。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。初めての場合は、{ $slot-3 }始める{ $slot-4 }のページが順を追って案内します。
 
-site.pagedownload.holdseverythingthesolstoneapptakesin = { $slot-1 }アプリが受け取ったすべてを保管する
+site.pagedownload.holdseverythingthesolstoneapptakesin = { $slot-1 }アプリが受け取ったすべてを保管します
 
-site.pagedownload.iphoneandipadappstoreandroidgoogle = { $slot-1 }と{ $slot-2 } ({ $slot-3 }{ $slot-4 }{ $slot-5 })、{ $slot-6 } ({ $slot-7 }{ $slot-8 }{ $slot-9 })
+site.pagedownload.iphoneandipadappstoreandroidgoogle = { $slot-1 }と{ $slot-2 }（{ $slot-3 }{ $slot-4 }{ $slot-5 }）、{ $slot-6 }（{ $slot-7 }{ $slot-8 }{ $slot-9 }）
 
-site.pagedownload.keepsyourjournal = ジャーナルを保管する
+site.pagedownload.keepsyourjournal = ジャーナルを保管します
 
 site.pagedownload.linux = { $slot-1 }
 
@@ -1548,7 +1548,7 @@ site.pagedownload.signedbysolpbcnotarizedbyapple = { $slot-1 }が署名、Apple�
 
 site.pagedownload.size = サイズ
 
-site.pagedownload.takesinwhatyoushare = 共有したものを受け取る
+site.pagedownload.takesinwhatyoushare = 共有したものを受け取ります
 
 site.pagedownload.thejournal = ジャーナル
 
@@ -1570,7 +1570,7 @@ site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = { $slot-1 }は�
 
 site.pagedownloadandroid.androidmakesanappdeclarewhatkind = { $slot-1 }では、別のアプリを使っている間も処理を続けるアプリは、その種類を宣言し、常に通知を表示する必要があります。ここにあるのはその宣言で、これによって許可されるものはありません。実際に許可を決めるのは、これまでどおり、マイク、カメラ、位置情報の権限と、画面のソースをオンにするときの{ $slot-2 }の確認です。
 
-site.pagedownloadandroid.checkthefileisours = ファイルが私たちのものか確認する
+site.pagedownloadandroid.checkthefileisours = ファイルが私たちのものか確認
 
 site.pagedownloadandroid.downloadthesolstoneappforandroid = { $slot-2 }用の{ $slot-1 }アプリをダウンロード
 
@@ -1622,7 +1622,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = { $slot-1 }が�
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = 下で引用している文言は{ $slot-1 }自体のもので、{ $slot-2 } 16を搭載したSamsung Galaxyで確認しました。スマートフォンのメーカーが文言を変えることがあるため、お使いのものでは少し違うかもしれません。許可する2つのことは、{ $slot-3 } 8.0以降ならどれも同じです。
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = このアプリに、アナリティクスやトラッキングのコードはありません。ソースコードへのリンクは下にあります。ビルドは、名前を挙げたアナリティクスとクラッシュレポートの依存関係を拒否します。アプリが受け取ったものは、ペアリングしたジャーナルに入ります。ジャーナルは、自分の手元のコンピューターにあります。自分のネットワークの外からそのジャーナルに接続するときは、プライベートネットワークを通ります。それが自分で動かすネットワークではなく{ $slot-1 }が運営するリレーの場合、リレーは暗号化されたバイトを通過させるだけで、読めません。ジャーナルはいつも非公開で、自分だけのものです。
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = このアプリに、アナリティクスやトラッキングのコードはありません。ソースコードへのリンクは下にあります。ビルドは、指定したアナリティクスとクラッシュレポートの依存関係を拒否します。アプリが受け取ったものは、ペアリングしたジャーナルに入ります。ジャーナルは、自分の手元のコンピューターにあります。自分のネットワークの外からそのジャーナルに接続するときは、プライベートネットワークを通ります。それが自分で動かすネットワークではなく{ $slot-1 }が運営するリレーの場合、リレーは、自身では読めない暗号化されたバイトを通過させます。ジャーナルはいつも非公開で、自分だけのものです。
 
 site.pagedownloadandroid.thescreensourceisntonthat = 画面のソースは、この一覧にはありません。オンにするときに、{ $slot-1 }が別に確認します。スマートフォンを再起動したあとは、もう一度オンにするまでオフのままです。
 
@@ -1666,7 +1666,7 @@ site.pagedownloadjournal.openthejournalappandchooseupdates = アップデート�
 
 site.pagedownloadjournal.thejournalisthememoryitsown = ジャーナルは記憶です。Dockに表示される独立したアプリで、署名と公証が済んでいます。Apple siliconのmac用にダウンロードできます。
 
-site.pagedownloadjournal.thejournalisunavailablewhiletheapp = アプリが再起動する間、ジャーナルは使えません。開いたら{ $slot-1 }ジャーナルを開く{ $slot-2 }を選び、状態の詳細でバージョンを確認してください。
+site.pagedownloadjournal.thejournalisunavailablewhiletheapp = アプリが再起動する間、ジャーナルは利用できません。開いたら{ $slot-1 }ジャーナルを開く{ $slot-2 }を選び、状態の詳細でバージョンを確認してください。
 
 site.pagedownloadjournal.thisisthejournalappwhereyour = これは、ジャーナルが置かれる{ $slot-1 }journalアプリ{ $slot-2 }です。{ $slot-3 }アプリとは別のアプリです。開くと、最初の起動でジャーナルの置き場所を決め、自分のものだとわかるしるしを付けます。{ $slot-4 } 15以降のApple siliconのmac（M1以降）が必要です。Intelのmacには対応していません。新しいmacをセットアップする場合は、両方が必要です。{ $slot-5 }2つのmacアプリは、1回でまとめてダウンロードできます{ $slot-6 }。
 
@@ -1700,7 +1700,7 @@ site.pagedownloadjournalwindows.thejournalforwindowssolstone = { $slot-1 }用の
 
 site.pagedownloadjournalwindows.whatsnew = 新機能
 
-site.pagedownloadjournalwindows.windows1022h2or11onan = x64のPC（IntelまたはAMD）の{ $slot-1 } 10 (22H2) または11、もしくはarm64のPCの{ $slot-2 } 11。どちらかは、設定 › システム › バージョン情報の"システムの種類"で確認できます（x64ベースまたはARMベース）。
+site.pagedownloadjournalwindows.windows1022h2or11onan = x64のPC（IntelまたはAMD）の{ $slot-1 } 10（22H2）または11、もしくはarm64のPCの{ $slot-2 } 11。どちらかは、設定 › システム › バージョン情報の"システムの種類"で確認できます（x64ベースまたはARMベース）。
 
 site.pagedownloadjournalwindows.yourjournalonawindowspcyou = 自分が持っている{ $slot-1 } PCに置くジャーナルです。共有したものを{ $slot-2 }アプリが受け取り、そのすべてがジャーナルに入ります。
 
@@ -2006,7 +2006,7 @@ site.pageintegrate.addtheaddresstoyouragent = エージェントにアドレス�
 
 site.pageintegrate.agent = エージェント
 
-site.pageintegrate.alwaysoneveryconnectioncansavenotes = 一時停止しない限りオンです。どの接続もメモを保存でき、もう一度見つけられるのは自分が保存したものだけです。ほかのエージェントも、そのメモがアクセス許可の範囲に入っていれば、検索で見つけられます。メモは、ジャーナルで読んだり削除したりできます。
+site.pageintegrate.alwaysoneveryconnectioncansavenotes = 一時停止しない限りオンです。どの接続もメモを保存でき、もう一度見つけられるのは、その接続が保存したものだけです。ほかのエージェントも、そのメモがアクセス許可の範囲に入っていれば、検索で見つけられます。メモは、ジャーナルで読んだり削除したりできます。
 
 site.pageintegrate.amodelcontextprotocolserverinsideyour = ジャーナルの中にあるModel Context Protocolサーバーです。どのMCPクライアントでも使えます。
 
@@ -2054,7 +2054,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }、{ $slot-2 }（
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = キーを作成し、アクセスできるものを選びます。新しいキーは、権限を設定するまで、自分のメモだけにアクセスできます。
+site.pageintegrate.createakeythengrantitwhat = キーを作成し、アクセスできるものを選びます。新しいキーは、権限を設定するまで、そのキー自身のメモだけにアクセスできます。
 
 site.pageintegrate.default = デフォルト
 
@@ -2106,7 +2106,7 @@ site.pageintegrate.listthefacetsthisconnectionmaysee = この接続に見せる�
 
 site.pageintegrate.mcponwhicheverrouteyouturnon = オンにした接続方法の{ $slot-1 }。ジャーナルのコンピューター上では{ $slot-2 }
 
-site.pageintegrate.n16peragentendafter30minutes = エージェントごとに16 · 操作がないまま30分たつと終了
+site.pageintegrate.n16peragentendafter30minutes = エージェントごとに16 · 待機状態が30分続くと終了
 
 site.pageintegrate.n200kb = 200 KB
 
@@ -2124,7 +2124,7 @@ site.pageintegrate.nothing = なし
 
 site.pageintegrate.oauth21hostedbythejournal = ジャーナルがホストするOAuth 2.1 (PKCE S256)、またはスクリプト用に自分で作成するキー
 
-site.pageintegrate.off5yrtherelaypassesencrypted = オフ。年額US$5。リレーは暗号化されたバイトを通過させるだけで、証明書はジャーナルが保管します。
+site.pageintegrate.off5yrtherelaypassesencrypted = オフ。年額US$5。リレーは暗号化されたバイトを通過させ、証明書はジャーナルが保管します。
 
 site.pageintegrate.offers = 提供するもの
 
@@ -2166,7 +2166,7 @@ site.pageintegrate.redirects = リダイレクト
 
 site.pageintegrate.registration = 登録
 
-site.pageintegrate.requestbody = リクエストの本文
+site.pageintegrate.requestbody = リクエスト本文
 
 site.pageintegrate.routeskeysandthesolstonejournalmcp = 接続方法、キー、{ $slot-1 }コマンド
 
@@ -2208,7 +2208,7 @@ site.pageintegrate.tool = ツール
 
 site.pageintegrate.tools = ツール
 
-site.pageintegrate.transcripttimesusetherecordingdevices = 文字起こしの時刻は、録音したデバイスの時計に従います。デバイスが報告したUTCとの時差がジャーナルと違う場合、{ $slot-1 }がその時差を、分かる場合はタイムゾーンの名前とともに示します。この項目がないときは、時差が同じか、録音に使えるタイムゾーンの情報がなかったことを意味します。ソースのリンクにも同じ情報が付きます。
+site.pageintegrate.transcripttimesusetherecordingdevices = 文字起こしの時刻は、録音元のデバイスの時計に従います。デバイスが報告したUTCとの時差がジャーナルと違う場合、{ $slot-1 }がその時差を、分かる場合はタイムゾーンの名前とともに示します。この項目がないときは、時差が同じか、録音に使えるタイムゾーンの情報がなかったことを意味します。ソースのリンクにも同じ情報が付きます。
 
 site.pageintegrate.typemcpchoosejournal = { $slot-1 }と入力し、journalを選びます
 
@@ -2234,7 +2234,7 @@ site.pageintegrate.yourchoices = 選べる内容
 
 site.pageintegrate.yourjournalrunsanmcpserverthis = ジャーナルは、MCPサーバーを動かしています。このページでは、エージェントを接続する方法と、それを使って何かを作る方法を説明します。提供するもの、所有者として管理できること、コードの場所です。
 
-site.pageintegrate.yourwholejournalwithtranscriptsandfacets = ジャーナル全体に加えて、文字起こしと要約。または、ほかの人が共有したものを読む共有の記憶
+site.pageintegrate.yourwholejournalwithtranscriptsandfacets = ジャーナル全体（文字起こしと要約を含む）、またはほかの人が共有したものを読む共有の記憶
 
 site.releases.androidappreleases = { $slot-1 }アプリのリリース
 
@@ -2338,7 +2338,7 @@ site.releases.monthoctober = 10月
 
 site.releases.monthseptember = 9月
 
-site.releases.portuguese = ブラジルポルトガル語が使えるようになりました。
+site.releases.portuguese = ポルトガル語（ブラジル）が使えるようになりました。
 
 site.releases.releasenotesforthejournalonmac = macのジャーナルのリリースノートを、わかりやすい言葉でまとめています。独立したアプリになったジャーナルは、{ $slot-1 }アプリが受け取ったすべてが入る記憶です。
 
@@ -2386,7 +2386,7 @@ site.releases.short = 短い音声クリップに、実際の長さが表示さ�
 
 site.releases.storemarks = AppleおよびAppleのロゴは、米国およびその他の国で登録されたApple Inc.の商標です。{ $slot-1 }はApple Inc.のサービスマークです。{ $slot-2 }および{ $slot-3 }のロゴはGoogle LLCの商標です。
 
-site.releases.thesearetheiphoneappsown = { $slot-1 }アプリ自体の変更点です。ペアリング、ジャーナルの表示、スマートフォンでまだ待っているもの、{ $slot-2 }が対象です。アプリは{ $slot-3 }にあり、掲載名は{ $slot-4 }です。新しいバージョンは、先に{ $slot-5 }を通じてテスターに届くため、ここの最新のリリースノートが{ $slot-6 }のバージョンより先に進んでいることがあります。
+site.releases.thesearetheiphoneappsown = { $slot-1 }アプリ自体の変更点です。ペアリング、ジャーナル画面、スマートフォンでまだ待っているもの、{ $slot-2 }が対象です。アプリは{ $slot-3 }にあり、掲載名は{ $slot-4 }です。新しいバージョンは、先に{ $slot-5 }を通じてテスターに届くため、ここの最新のリリースノートが{ $slot-6 }のバージョンより先に進んでいることがあります。
 
 site.releases.thesearethejournalsownchanges = macのジャーナル自体の変更点です。ジャーナル、そのウィンドウ、そのアップデートが対象です。
 
@@ -2442,19 +2442,19 @@ site.worker.androidversion = バージョン{ $version } { $slot-1 } { $slot-2 }
 
 site.worker.androidversionsized = バージョン{ $version } { $slot-1 } { $size } { $slot-2 } { $slot-3 } 8.0以降用
 
-site.worker.downloadunavailableandroid = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailableandroid = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablejournalmacos = 最新のジャーナルのダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablejournalmacos = 最新のジャーナルのダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablejournalwindows = 最新の{ $slot-1 }用ジャーナルのダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablejournalwindows = 最新の{ $slot-1 }用ジャーナルのダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablemacboth = 最新のmac用ダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablemacboth = 最新のmac用ダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablemacos = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablemacos = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablewear = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablewear = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
-site.worker.downloadunavailablewindows = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度試してください。
+site.worker.downloadunavailablewindows = 最新の{ $slot-1 }用ダウンロードは、一時的に利用できません。少し待ってから、もう一度お試しください。
 
 site.worker.forandroid80andlater = { $slot-1 } 8.0以降用
 
