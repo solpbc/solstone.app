@@ -312,6 +312,8 @@ account.cancel.email = メールアドレス
 
 account.cancel.name = 名前
 
+account.checkout.onthispage = このページの内容
+
 account.closurebackup.keptafterclose = サインイン登録が解除されたあとも、サインイン登録にあるメールアドレスを確認すれば、保存されているバックアップを取り戻せます。
 
 account.closurebackup.keptreclaim = サインイン登録が解除されたあとも、サインイン登録にあるメールアドレスを確認すれば取り戻せます。取り戻しても、サインイン登録もサブスクリプションも再開されません。

@@ -1406,9 +1406,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = 話された内
 
 site.featuresevidence.whereanagentsnoteslive = エージェントのメモがある場所
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = 誰が話したか{ $slot-1 }{ $slot-2 }保存した自分の声が最初{ $slot-3 }、次に招待された人、その次に名前を付けた声。残りだけを、ジャーナルが推測します{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = 誰が話したか{ $slot-1 }{ $slot-2 }保存した自分の声が最初{ $slot-3 }、次に名前を付けたほかの声。カレンダーの招待などの手がかりから確かめる名前が分かるときは、その人たちの声に絞ります。どの声とも一致しないときは、名前を付けません{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }誰が話したか。{ $slot-2 }最初に保存した自分の声、次に招待された人などの手がかり、その次に名前を付けた声を使い、残りだけをジャーナルが推測します。2つの声が似すぎているときは、その行に名前を付けません。誰が話したかを自分で示すと、その行だけに適用され、声の証拠になることは決してありません。
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }誰が話したか。{ $slot-2 }まず、保存した自分の声を使い、次に、名前を付けたほかの声を使います。カレンダーの招待などの手がかりから確かめる名前が分かるときは、保存した声のうち、その人たちのものだけを試します。その場合も、保存したほかのどの声よりもその人たちの声に近くなければ、一致とはしません。声が一致する可能性にとどまる場合、ジャーナルは名前を提案し、それを確認または変更できます。保存した声のどれとも一致しない場合、または2つの声が似すぎている場合は、その行に名前を付けません。誰が話したかを自分で示すと、その行だけに適用され、声の証拠になることは決してありません。
 
 site.featuresevidence.yourcorrectionyou = 自分の修正{ $slot-1 }自分{ $slot-2 }
 

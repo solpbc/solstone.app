@@ -1120,7 +1120,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 }の保管庫（Vaul
 
 site.features.yourownnetworkbydefaultprivatenetwork = デフォルトは自分のネットワークです。どこからでも使いたいときは、プライベートネットワークを使えます。
 
-site.features.yourownvoicefirstthenwhowas = 最初に自分の声、次に会議にいた人、その次に名前を付けた声を使い、残りだけをジャーナルが推測します。声が一致する可能性にとどまる場合、ジャーナルは名前を提案し、それを確認または変更できます。2つの声が似すぎて区別できない場合、その行には名前が付きません。
+site.features.yourownvoicefirstthenwhowas = まず、保存した自分の声を使い、次に、名前を付けたほかの声を使います。カレンダーの招待などの手がかりから確かめる名前が分かるときは、その人たちの声に絞ります。声が一致する可能性にとどまる場合、ジャーナルは名前を提案し、それを確認または変更できます。保存した声のどれとも一致しない場合、または2つの声が似すぎて区別できない場合、その行には名前が付きません。
 
 site.features.yoursleepstepsandworkoutsasthey = 睡眠、歩数、ワークアウトを、入ってきたままの形で{ $slot-1 }#{ $slot-2 }
 
@@ -1941,6 +1941,8 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = インストーラーが�
 site.pageinstall.themicrophoneandyourlocationeachwhen = マイクと位置情報は、それを必要とするソースをオンにしたときに、それぞれ確認します。カメラは、ジャーナルのペアリングコードを読み取るために使います。ローカルネットワークは、ジャーナルに接続するために使います。通知は、オンにした場合に確認します。アプリは正確な位置情報を求めます。確認されたとき、またはあとから設定で、おおよその位置を選べます。画面がジャーナルに入るのは、自分で画面をブロードキャストしている間だけです。アプリから開始すると、{ $slot-1 }が画面のブロードキャスト用のシートを表示します。停止は、そのシートか、画面の上の赤いバーからできます。
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = マイクと位置情報は、それを必要とするソースをオンにしたときに、それぞれ確認します。カメラは、ジャーナルのペアリングコードを読み取るとき、またはソースとしてオンにしたときに確認します。通知は、初めて共有を始めるときに確認します。
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = 音声にはマイク、画面とmacで再生する音には{ $slot-1 }画面収録とシステムオーディオ録音{ $slot-2 }を確認します。また、{ $slot-3 }アプリがジャーナルを見つけられるように、ローカルネットワーク上のデバイスを探す許可も求めます。
 
 site.pageinstall.thentypemcpinclaudecodechoose = 次に、{ $slot-2 }で{ $slot-1 }と入力し、{ $slot-3 }journal{ $slot-4 }を選んで認証してください。
 
