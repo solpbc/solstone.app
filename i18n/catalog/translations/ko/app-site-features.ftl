@@ -1,6 +1,6 @@
 site.branddayground.abrowserdrawsthemidnightshoweras = 브라우저는 자정의 유성우를 멈춰 있는 궤적으로 그려요. 이 버튼을 누르면 apple 기기의 { $slot-1 } 앱처럼 빛줄기가 흘러가요.
 
-site.branddayground.appearance = 화면 표시
+site.branddayground.appearance = 화면 모드
 
 site.branddayground.dark = 다크
 
@@ -394,7 +394,7 @@ site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-
 
 site.brandsystem.eveningthelogogoesdownatthe = 저녁: 로고가 오른쪽 아래로 내려감
 
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = 로고 말고 { $slot-1 }을 그릴 때 쓰는 모든 것이에요. 몇 가지 숫자, 정해진 색상표, 한 가지 선 굵기, 그림 하나, 배경 면 하나, 그리고 모든 물건에 적용되는 규칙 하나예요. 대부분은 로고 자체의 도형에서 나오고, 그림은 덴버의 하늘에서 나와요.
+site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = 로고 말고 { $slot-1 }을 그릴 때 쓰는 모든 것이에요. 몇 가지 숫자, 정해진 팔레트, 한 가지 선 굵기, 그림 하나, 배경 면 하나, 그리고 모든 물건에 적용되는 규칙 하나예요. 대부분은 로고 자체의 도형에서 나오고, 그림은 덴버의 하늘에서 나와요.
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }작은 머리글{ $slot-2 } · Inter Bold, 13 px, 주황 잉크, 짧은 주황 선 뒤에. 자간 없음.
 
@@ -490,7 +490,7 @@ site.brandsystem.thelogowiththesevenradiias = 일곱 반지름은 원으로, 다
 
 site.brandsystem.thenumbers = 숫자들
 
-site.brandsystem.thepaletteisclosedfourgroundstwo = 색상표는 정해져 있어요. 바탕 넷, 잉크 둘, 톤 둘, 소재 하나예요. 한 가지 예외는 { $slot-1 }dayground의 오로라{ $slot-2 }에 쓰는 초록색과 보라색이고, 가장 어두운 시간에만 나와요.
+site.brandsystem.thepaletteisclosedfourgroundstwo = 팔레트는 정해져 있어요. 바탕 넷, 잉크 둘, 톤 둘, 소재 하나예요. 한 가지 예외는 { $slot-1 }dayground의 오로라{ $slot-2 }에 쓰는 초록색과 보라색이고, 가장 어두운 시간에만 나와요.
 
 site.brandsystem.thereisonelineweightthehairline = 선 굵기는 가는 선 하나뿐이에요. 옆에 놓인 로고를 기준으로 고리 선 굵기의 10분의 1이라서, 선은 태양과 비례를 유지해요. 강조는 색으로 하고, 결코 두 번째 굵기로 하지 않아요.
 
@@ -1782,7 +1782,7 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP를 지원하는 에이전
 
 site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = { $slot1 }를 지원하는 에이전트라면 무엇이든 같은 컴퓨터에서 내 저널에 연결할 수 있어요. 이 연결을 통해 에이전트는 내 저널을 검색하고 읽으며, 자신의 메모를 남기거나 수락을 기다리는 제안을 남길 수 있어요. 그 밖의 어떤 것도 변경하거나 삭제할 수 없어요.
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = 직접 준비한 제공업체 키({ $slot-1 }, Gemini, GPT)를 쓰거나, 직접 운영하는 { $slot-2 } 호환 엔드포인트를 사용하세요. 제공업체는 내 저널이 생각을 위해 보내는 것을 자사 약관에 따라 보고, 비용은 제공업체에 직접 내요. { $slot-3 }는 결코 그 경로에 끼지 않아요.
+site.pageinstall.bringyourownproviderkeyclaudegemini = 직접 준비한 제공업체 키({ $slot-1 }, Gemini, GPT)를 쓰거나, 직접 운영하는 { $slot-2 } 호환 엔드포인트를 사용하세요. 제공업체는 내 저널이 생각 작업을 위해 보내는 것을 자사 약관에 따라 보고, 비용은 제공업체에 직접 내요. { $slot-3 }는 결코 그 경로에 끼지 않아요.
 
 site.pageinstall.checkitsoursbothmacapps = { $slot-1 }저희 것인지 확인하세요.{ $slot-2 } 두 mac 앱은 모두 { $slot-3 }가 서명하고 Apple이 공증했어요. 저널의 서명된 릴리스 기록은 { $slot-4 }trust.{ $slot-5 }{ $slot-6 }에 있어요.
 
@@ -1950,7 +1950,7 @@ site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } 앱은 내 데스크
 
 site.pageinstall.thewindowsappisbuiltforx64 = { $slot-1 } 앱은 x64 PC용으로 만들어졌어요. arm64의 { $slot-2 } 11은 내장 에뮬레이션으로 x64 앱을 실행하지만, 이 앱은 아직 arm64에서 테스트하지 않았어요.
 
-site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 내 기기 밖에서, { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어로 생각해요. 연 US$96 또는 월 US$9.99예요. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. { $slot-2 }작동 방식{ $slot-3 }
+site.pageinstall.thinkoffyourdeviceonconfidentialhardware = 내 기기 밖에서, { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어로 생각 작업을 해요. 연 US$96 또는 월 US$9.99예요. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음. { $slot-2 }작동 방식{ $slot-3 }
 
 site.pageinstall.tmux = tmux
 
