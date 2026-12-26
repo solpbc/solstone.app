@@ -2420,7 +2420,7 @@ site.skill.instructions = 지침
 
 site.skill.quickreference = 빠른 참고 자료
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 }는 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 데이터 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. 모든 인수에는 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, article 8보다 보호 수준이 낮지 않은 확약을 의무로 져야 해요.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 }는 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 데이터 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. 모든 인수에는 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, article 8보다 보호 수준이 낮지 않은 확약을 승계해야 해요.
 
 site.skill.solstoneinstallation = { $slot-1 } 설치
 

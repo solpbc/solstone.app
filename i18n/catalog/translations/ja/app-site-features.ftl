@@ -2420,7 +2420,7 @@ site.skill.instructions = 手順
 
 site.skill.quickreference = クイックリファレンス
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 }はpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。そのarticles of incorporation（基本定款）にあるデータについての誓約は、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。買収には必ず条件が付きます。承継者は、実質的に同等のbenefit purpose（定款に定めた公益目的）を守り、article 8を下回らない保護の誓約を引き受けることを、法的に義務付けられなければなりません。
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 }はpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。そのarticles of incorporation（基本定款）にあるデータについての誓約は、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。買収には必ず条件が付きます。承継者は、実質的に同等のbenefit purpose（定款に定めた公益目的）を維持し、保護の水準がarticle 8の定めを下回らない誓約を引き受けることを、法的に義務付けられなければなりません。
 
 site.skill.solstoneinstallation = { $slot-1 }のインストール
 

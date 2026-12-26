@@ -110,7 +110,7 @@ site.brand.notsurejustasktheresa = 迷ったら、聞いてください。お問
 
 site.brand.onelogoacrosstheecosystemthesolstone = すべての製品で1つのロゴを使います。{ $slot-1 }のロゴを枠いっぱいに置き、全体にsol orange { $slot-2 }#E8913A{ $slot-3 }を使います。まず使うのは、角丸を焼き込んだスクワークル（インストール後のアイコンの見た目）です。余白のない正方形はiOS用の元データで、中央が開いた透明の版は{ $slot-4 } { $slot-5 } { $slot-6 }用です。
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }1段落{ $slot-2 }{ $slot-3 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-4 }アプリが受け取り、そのすべてがジャーナルに入ります。そこから、誰も一人では持てない力が生まれます。人生に登場するすべての人とプロジェクトのナレッジグラフと、すべてをまたぐ検索です。意識せずに自動で残る記憶があるから、今このときに集中できます。ジャーナルはいつも非公開で、あなただけのものです。運営する会社は{ $slot-5 }で、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。データのプライバシーと所有者による管理を守らせる、法的な誓約があります。オープンソースで、セルフホストでき、信頼できるサービスを必要に応じて選べます。
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }1段落{ $slot-2 }{ $slot-3 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-4 }アプリが受け取り、そのすべてがジャーナルに入ります。そこから、誰も一人では持てない力が生まれます。人生に登場するすべての人とプロジェクトのナレッジグラフと、すべてをまたぐ検索です。意識せずに自動で残る記憶があるから、今このときに集中できます。ジャーナルはいつも非公開で、あなただけのものです。運営する会社は{ $slot-5 }で、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。法的拘束力のある誓約により、同社はデータのプライバシーと所有者による管理を守る義務を負います。オープンソースで、セルフホストでき、信頼できるサービスを必要に応じて選べます。
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }1文{ $slot-2 }意識せずに自動で残る記憶があるから、今このときに集中できます。
 
@@ -1472,7 +1472,7 @@ site.home.r6true = 接続したエージェントが読めるのは、自分が�
 
 site.home.r7check = これは、私たちの{ $slot-1 }articles of incorporation{ $slot-2 }（基本定款）に書かれています。創業者jeremie miller本人の署名がなければ改正できません。jeremie millerの後は、文言を強めることしかできず、弱めることは決してできません。
 
-site.home.r7true = { $slot-1 }は、データを販売することも、ライセンス供与することもできません。匿名化または集計されたデータであっても、できません。
+site.home.r7true = { $slot-1 }は、あなたのデータを販売することも、ライセンス供与することもできません。匿名化または集計されたデータであっても、できません。
 
 site.home.r8check = ジャーナルは自分のコンピューターにあり、それを読み取るコードは{ $slot-1 }すべてオープンソースで、公開されています{ $slot-2 }。
 
@@ -1766,7 +1766,7 @@ site.llms.docs = ドキュメント
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = このプロジェクトを保守しているのは、コロラド州のpublic benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）の{ $slot-1 } ({ $slot-2 } です。そのarticles of incorporation（基本定款）にあるデータについての誓約は、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。買収には必ず条件が付きます。承継者は、実質的に同等のbenefit purpose（定款に定めた公益目的）を守り、article 8を下回らない保護の誓約を引き受けることを、法的に義務付けられなければなりません。コードはオープンソースです。
+site.llms.theprojectismaintainedbysolpbc = このプロジェクトを保守しているのは、{ $slot-1 } ({ $slot-2 } 米国コロラド州のpublic benefit corporation（公益の実現を目的に定めた会社形態）です。そのarticles of incorporation（基本定款）にあるデータについての誓約は、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。買収には必ず条件が付きます。承継者は、実質的に同等のbenefit purpose（定款に定めた公益目的）を維持し、保護の水準がarticle 8の定めを下回らない誓約を引き受けることを、法的に義務付けられなければなりません。コードはオープンソースです。
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = ジャーナルは、文字起こし、人とプロジェクト、会議、ナレッジグラフ、日々の気づきを保管しています。日付ごとのディレクトリが入ったフォルダです。全文検索、文字起こしの閲覧、カレンダー表示ができます。
 
@@ -2360,7 +2360,7 @@ site.pageindex.searchacrossallofit = すべてをまとめて検索
 
 site.pageindex.seetheservices = サービスを見る →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 }は、データを販売することも、ライセンス供与することもできません。匿名化または集計されたデータであっても、できません。また、ターゲティング広告や行動プロファイリングに使うこともできません。これは私たちの{ $slot-2 }articles of incorporation{ $slot-3 }（基本定款）に書かれていて、創業者jeremie miller本人の署名がなければ改正できません。jeremie millerの後は、文言を強めることしかできず、弱めることは決してできません。
+site.pageindex.solpbccantsellorlicense = { $slot-1 }は、あなたのデータを販売することも、ライセンス供与することもできません。匿名化または集計されたデータであっても、できません。また、あなたのデータをターゲティング広告にも行動プロファイリングにも使うことはできません。これは私たちの{ $slot-2 }articles of incorporation{ $slot-3 }（基本定款）に書かれていて、創業者jeremie miller本人の署名がなければ改正できません。jeremie millerの後は、文言を強めることしかできず、弱めることは決してできません。
 
 site.pageindex.solpbcrunsafewservicesif = 必要なら、{ $slot-1 }が運営するサービスをいくつか使えます。どのサービスにも、自分で行うための無料の方法があり、私たちはそれを全面的にサポートします。囲い込みはなく、私たちに支払う必要は決してありません。
 

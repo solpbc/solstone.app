@@ -974,9 +974,9 @@ account.portal.all = 전체
 
 account.portal.arein = 개가 들어 있는 곳:
 
-account.portal.article8ofourarticlesofincorporation = sol pbc articles of incorporation의 Article 8
+account.portal.article8ofourarticlesofincorporation = sol pbc articles of incorporation(콜로라도주법에 따른 기본정관)의 Article 8
 
-account.portal.articleiiiofthebylaws = bylaws의 Article III
+account.portal.articleiiiofthebylaws = bylaws(부속정관)의 Article III
 
 account.portal.asoffturn = 서비스가 꺼진 것으로 표시되면,
 
@@ -1108,7 +1108,7 @@ account.portal.newest = 최신 항목
 
 account.portal.no = 아니요
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 이용 행태 분석도, 행동 데이터도, 제3자 추적도 없습니다. 이것은 다짐이 아니라, 다음에 근거한 구조적 약속입니다:
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 이용 행태 분석도, 행동 데이터도, 제3자에 의한 추적도 없습니다. 이는 단순한 약속이 아니라 다음 규정에 따라 회사 구조에 새겨진 확약입니다:
 
 account.portal.noticeversion = 안내 버전
 
@@ -1172,7 +1172,7 @@ account.portal.renewsonat = { $date }에 갱신, { $price }, { $tax } ·{ $slot-
 
 account.portal.requestistiedyoursignin = 이 요청은 내 로그인 정보에 연결됩니다
 
-account.portal.restated20260501and = (2026-05-01 전문 재작성) 및
+account.portal.restated20260501and = (2026-05-01 통합 개정) 및
 
 account.portal.sayswhoelsecanseethemthereandwhy = 문서에 나와 있습니다.
 

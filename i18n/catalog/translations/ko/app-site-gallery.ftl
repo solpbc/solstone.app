@@ -110,7 +110,7 @@ site.brand.notsurejustasktheresa = 잘 모르겠나요? 그냥 물어보세요. 
 
 site.brand.onelogoacrosstheecosystemthesolstone = 생태계 전체에 로고는 하나예요. 전체 크기의 { $slot-1 } 로고이고, 어디서나 sol orange { $slot-2 }#E8913A{ $slot-3 } 색을 써요. squircle이 미리 적용된 버전(설치된 아이콘 모양)을 먼저 쓰세요. 가장자리까지 꽉 찬 정사각형은 iOS 원본이고, 가운데가 열린 투명 버전은 { $slot-4 } { $slot-5 } { $slot-6 }용이에요.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }한 문단{ $slot-2 }{ $slot-3 }은 개인 저널 플랫폼이에요. { $slot-4 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 거기에서 누구도 혼자서는 가질 수 없는 능력이 생겨나요. 삶 속의 모든 사람과 프로젝트를 담은 지식 그래프, 그리고 모든 것을 아우르는 검색이에요. 주변에서 자동으로 쌓이는 기억이 있어, 지금 이 순간에 온전히 집중할 수 있어요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요. 그 뒤에 있는 회사 { $slot-5 }는 데이터 프라이버시와 소유자의 통제권을 강제하는 법적 확약을 둔 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 오픈 소스이고, 자체 호스팅이며, 신뢰할 수 있는 선택 서비스가 있어요.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }한 문단{ $slot-2 }{ $slot-3 }은 개인 저널 플랫폼이에요. { $slot-4 } 앱은 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 거기에서 누구도 혼자서는 가질 수 없는 능력이 생겨나요. 삶 속의 모든 사람과 프로젝트를 담은 지식 그래프, 그리고 모든 것을 아우르는 검색이에요. 주변에서 자동으로 쌓이는 기억이 있어, 지금 이 순간에 온전히 집중할 수 있어요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요. 그 뒤에 있는 회사 { $slot-5 }는 데이터 프라이버시와 소유자의 통제권을 지키도록 구속하는 법적 확약을 둔 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 오픈 소스이고, 자체 호스팅이며, 신뢰할 수 있는 선택 서비스가 있어요.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }한 문장{ $slot-2 }지금 이 순간에 온전히 집중할 수 있도록, 주변에서 자동으로 쌓이는 기억.
 
@@ -1766,7 +1766,7 @@ site.llms.docs = 문서
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = 이 프로젝트를 유지 관리하는 곳은 { $slot-1 } ({ $slot-2 } 콜로라도주의 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 데이터 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. 모든 인수에는 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, article 8보다 보호 수준이 낮지 않은 확약을 의무로 져야 해요. 코드는 오픈 소스예요.
+site.llms.theprojectismaintainedbysolpbc = 이 프로젝트를 유지 관리하는 곳은 { $slot-1 } ({ $slot-2 } 콜로라도주에 설립된 public benefit corporation(공익 목적 영리회사)이에요. articles of incorporation(콜로라도주법에 따른 기본정관)에 담긴 데이터 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. 모든 인수에는 조건이 붙어요. 승계인은 실질적으로 동등한 공익 목적을 보존할 법적 의무를 져야 하고, article 8보다 보호 수준이 낮지 않은 확약을 승계해야 해요. 코드는 오픈 소스예요.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = 내 저널에는 전사문, 사람과 프로젝트, 회의, 지식 그래프, 일일 통찰이 담겨 있어요. 날짜별 디렉터리로 이루어진 폴더예요. 내 저널에서는 전체 텍스트 검색, 전사문 둘러보기, 캘린더 화면을 쓸 수 있어요.
 
@@ -2360,7 +2360,7 @@ site.pageindex.searchacrossallofit = 그 모두를 검색
 
 site.pageindex.seetheservices = 서비스 보기 →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 }는 내 데이터를 판매하거나 이용 허락할 수 없어요. 익명 처리되거나 집계된 데이터라 해도 마찬가지예요. 내 데이터를 맞춤형 광고나 행동 프로파일링에 사용할 수도 없어요. 이 내용은 저희 { $slot-2 }articles of incorporation{ $slot-3 }(콜로라도주법에 따른 기본정관)에 적혀 있고, 저희 창업자 jeremie miller 본인의 서명 없이는 개정할 수 없어요. 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요.
+site.pageindex.solpbccantsellorlicense = { $slot-1 }는 내 데이터를 판매하거나 이용 허락할 수 없어요. 익명 처리되거나 집계된 데이터라 해도 마찬가지예요. 내 데이터를 타깃 광고나 행동 프로파일링에 사용할 수도 없어요. 이 내용은 저희 { $slot-2 }articles of incorporation{ $slot-3 }(콜로라도주법에 따른 기본정관)에 적혀 있고, 저희 창업자 jeremie miller 본인의 서명 없이는 개정할 수 없어요. 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 }는 원하는 분을 위한 서비스를 몇 가지 운영해요. 서비스마다 저희가 온전히 지원하는, 직접 할 수 있는 무료 방법이 있어요. 한 업체에 묶이지 않고, 저희에게 돈을 내야 하는 일은 결코 없어요.
 

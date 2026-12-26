@@ -974,9 +974,9 @@ account.portal.all = 全
 
 account.portal.arein = 件の内容:
 
-account.portal.article8ofourarticlesofincorporation = sol pbcのarticles of incorporationのArticle 8
+account.portal.article8ofourarticlesofincorporation = sol pbcのarticles of incorporation（基本定款）のArticle 8
 
-account.portal.articleiiiofthebylaws = bylawsのArticle III
+account.portal.articleiiiofthebylaws = bylaws（附属定款）のArticle III
 
 account.portal.asoffturn = がオフと表示される場合は、
 
@@ -1108,7 +1108,7 @@ account.portal.newest = 新しい順に
 
 account.portal.no = いいえ
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = アナリティクスも、行動データも、第三者のトラッキングもありません。これは約束ではなく、次の定めに基づく、組織の仕組みに組み込まれた誓約です:
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = アナリティクスも、行動データも、第三者によるトラッキングもありません。これは約束ではなく、次の定めに基づく、組織の仕組みに組み込まれた誓約です:
 
 account.portal.noticeversion = お知らせのバージョン
 
@@ -1172,7 +1172,7 @@ account.portal.renewsonat = サブスクリプションの更新: { $date }、{ 
 
 account.portal.requestistiedyoursignin = リクエストはサインイン登録に結び付いています
 
-account.portal.restated20260501and = （2026-05-01に全文改正）と
+account.portal.restated20260501and = （2026-05-01統合改訂）と
 
 account.portal.sayswhoelsecanseethemthereandwhy = に書かれています。
 
