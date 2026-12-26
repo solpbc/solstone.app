@@ -2242,7 +2242,7 @@ site.releases.androidappreleases = rilis aplikasi { $slot-1 }
 
 site.releases.androidappreleasessolstone = rilis aplikasi { $slot-1 } · { $slot-2 }
 
-site.releases.articlejournal = journal { $version }
+site.releases.articlejournal = jurnal { $version }
 
 site.releases.articlethejournalappformac = aplikasi jurnal untuk mac { $version }
 
