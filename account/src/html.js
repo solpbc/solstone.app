@@ -433,11 +433,16 @@ function turnOnLead(service, instance = '') {
 // alias), and the privacy-policy anchor for what sol pbc keeps.
 function turnOnFooter({ paid, policyAnchor }) {
   const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${htmlText('account.portal.whatsolpbckeepsisinthe.v2')} <a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>.</p>`;
+  const policy = policySentence('account.portal.whatsolpbckeepsisinthe.v2', policyAnchor);
+  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${policy}</p>`;
+}
+
+function policySentence(lead, policyAnchor) {
+  return linkedSentence(htmlText(lead), `<a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>`);
 }
 
 function restorePolicyFooter(policyAnchor) {
-  return `<p class="disclosure">${linkedSentence(htmlText('account.portal.whatsolpbckeepsisinthe2'), `<a href="https://solpbc.org/privacy#${policyAnchor}">${htmlText('account.portal.privacypolicy')}</a>`)}</p>`;
+  return `<p class="disclosure">${policySentence('account.portal.whatsolpbckeepsisinthe2', policyAnchor)}</p>`;
 }
 
 // The last step of a turn-on whose service is paid for: the price, the plan, the key facts and the
