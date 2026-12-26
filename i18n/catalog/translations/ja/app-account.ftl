@@ -1582,7 +1582,7 @@ account.services.modelsolpbcrunsitselfwithno = { $slot-1 }が自ら運営する�
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }このサインイン登録では、コンフィデンシャル処理を利用できます
 
-account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }このサインイン登録では、コンフィデンシャル処理を利用できません
+account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }このサインイン登録では、コンフィデンシャル処理は利用できません
 
 account.services.nbspyourencryptedbackupison = { $slot-1 }暗号化バックアップはオンです
 

@@ -190,7 +190,7 @@ site.brand.surfacecream = サーフェスのクリーム色
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = 姿勢はこれだけで、製品と同じです。開発者ツールを開いても何も見つからないブランドページです。アカウントも、トラッキングも、Cookieも、アナリティクスも、サードパーティのものも、一切ありません。測るよりも、信頼を得るほうを選びます。
+site.brand.thatsthewholestanceandit = 姿勢はこれがすべてで、製品に対する姿勢と同じです。開発者ツールを開いても、何も見つからないブランドページです。アカウントも、トラッキングも、Cookieも、アナリティクスも、第三者のものも、一切ありません。信頼は、測るよりも、得ていくほうを選びます。
 
 site.brand.thebrandsystemthenumbersthecolors = ブランドシステム: 数値、色、太陽の計器、パターンの面、書体
 
@@ -226,9 +226,9 @@ site.brand.thetwocreamsaredistinctfromthe = 2つのクリーム色はロゴの�
 
 site.brand.thetypefacescomfortaaandinterareopen = フォントの{ $slot-1 }Comfortaa{ $slot-2 }と{ $slot-3 }Inter{ $slot-4 }はオープンソースで、セルフホストしています。このページは、フォントのCDNではなく{ $slot-5 }から配信しています。それぞれの役割と、名前を付けたテキストスタイルは、{ $slot-6 }ブランドシステム{ $slot-7 }のページにあります。
 
-site.brand.thewhy = その理由
+site.brand.thewhy = 理由
 
-site.brand.thispageloadsnothingfromanyoneelse = このページは、ほかの誰のサーバーからも何も読み込みません。サードパーティのフォントも、アナリティクスも、トラッキングも、Cookieもありません。開発者ツールを開いて確かめてください。それがいちばん伝えたいことです。
+site.brand.thispageloadsnothingfromanyoneelse = このページは、他者のサーバーからは何も読み込みません。第三者のフォントも、アナリティクスも、トラッキングも、Cookieもありません。開発者ツールを開いて確かめてください。大事なのは、まさにそこです。
 
 site.brand.tilecream = タイルのクリーム色
 
