@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=24';
+export const PORTAL_CSS_HREF = '/portal.css?v=25';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -420,6 +420,8 @@ input.code {
 .terms-box { border: 2px solid var(--ink); border-radius: var(--radius-sm); padding: 14px 16px; margin: 18px 0 24px; color: var(--ink); }
 
 /* ---- legal prose (/terms) ---- */
+main.terms > .back:has(+ .lang-picker) { margin-bottom: 8px; }
+main.terms > .lang-picker { margin: 0 0 18px; }
 main.terms .meta { margin: 6px 0 18px; }
 main.terms hr { margin: 32px 0; }
 main.terms hr + h2 { margin-top: 0; }
