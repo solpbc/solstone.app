@@ -65,6 +65,17 @@ it('signs the native public-verifier vector from the displayed paper key', async
   })).toBe('3-cOLLmhaqNGDuHjLuvxXybr97OyXoZL3lrJXRbCJzHnJqo8Llcl6MG055ET9NoDPdMhECwXl8Kku1nsLyv1Ag');
 });
 
+it('reads full-width recovery characters and ignores separators without expanding other symbols', async () => {
+  const challenge = {
+    account_id: 'test-account', instance_id: 'test-journal', challenge: 'solstone/spb/erase/v1/fixture',
+  };
+  const wide = 'ＯＩ２３ ４５６７ ８９ａｂ ｃｄｅｆ ｇｈｊｋ ｍｎｐｑ ｒｓｔｖ ｗｘｙｚ';
+  const ascii = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+  expect(await signBackupErasure(wide + '-' + ascii, challenge))
+    .toBe(await signBackupErasure(ascii.repeat(2), challenge));
+  await expect(signBackupErasure(wide + ascii.slice(1) + '①', challenge)).rejects.toThrow('invalid_key');
+});
+
 it('accepts the owner’s verified earlier passkey and records its counter', async () => {
   const service = makeTestEnv();
   const { accountId } = await seedAccount({ testEnv: service });

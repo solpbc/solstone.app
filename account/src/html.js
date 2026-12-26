@@ -301,6 +301,18 @@ ${codeRequestScripts()}<script>${landingJs()}</script>`,
   });
 }
 
+const codePattern = '[0-9０-９]*';
+const filterCode = `<script>
+(() => {
+  const field = document.getElementById('code');
+  function filter(event) {
+    if (!event.isComposing) field.value = field.value.replace(/[^0-9０-９]/g, '').slice(0, 6);
+  }
+  field.addEventListener('input', filter);
+  field.addEventListener('compositionend', filter);
+})();
+</script>`;
+
 export function renderVerify({ reclaim = false, email = '', emailInputValue = '', error = '', csrf = '', next = '', nextSig = '' }) {
   const escapedEmail = esc(email);
   const errorHtml = error ? `<p class="error">${esc(error)}</p>` : '';
@@ -320,6 +332,7 @@ export function renderVerify({ reclaim = false, email = '', emailInputValue = ''
     : t('account.signin.enteryouremailand6digitcode');
   return layout({
     title: t('account.signin.verifyyourcode'),
+    afterMain: filterCode,
     body: `${brandbar()}
 <h1>${htmlText('account.signin.verifyyourcode')}</h1>
 ${subhead ? `<p class="lead">${subhead}</p>` : ''}
@@ -330,7 +343,7 @@ ${errorHtml}
     ${resumeHtml}
     ${emailFieldHtml}
     <label for="code">${htmlText('account.deletion.n6digitcode')}</label>
-    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code"${email ? ' autofocus' : ''} required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
+    <input id="code" class="code" name="code" inputmode="numeric" pattern="${codePattern}" autocomplete="one-time-code"${email ? ' autofocus' : ''} required>
     <button class="btn primary block" type="submit">${htmlText('account.signin.verify')}</button>
   </form>
 </div>
@@ -2485,6 +2498,7 @@ export function renderEmailVerify({
     : '';
   return layout({
     title: t('account.email.verifyemail'),
+    afterMain: filterCode,
     body: `${topbar(menu)}
 <a class="back" href="/sign-in/emails">${BACK_SVG} ${htmlText('account.emails.emailaddresses')}</a>
 <h1>${htmlText('account.email.verifyemail')}</h1>
@@ -2494,7 +2508,7 @@ ${errorHtml}
   <form method="post" action="/sign-in/emails/verify">
     ${addressFieldHtml}
     <label for="code">${htmlText('account.emails.n6digitcode')}</label>
-    <input id="code" class="code" name="code" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code"${address ? ' autofocus' : ''} required oninput="this.value=this.value.replace(/\\D/g,'').slice(0,6)">
+    <input id="code" class="code" name="code" inputmode="numeric" pattern="${codePattern}" autocomplete="one-time-code"${address ? ' autofocus' : ''} required>
     <button class="btn primary block" type="submit">${htmlText('account.emails.verify')}</button>
   </form>
   ${address && canResend ? `<p class="disclosure">${htmlText('account.signin.didntgetit')}</p>
@@ -3042,7 +3056,7 @@ ${renderDeletionForm({
   fields: [{
     id: 'deletion-otp-code', name: 'code', label: t('account.deletion.n6digitcode2'),
     hint: t('account.deletion.codeexpiresin10minutes'), type: 'text', inputmode: 'numeric',
-    autocomplete: 'one-time-code', pattern: '[0-9]*',
+    autocomplete: 'one-time-code', pattern: codePattern,
   }],
 })}
 ${renderDeletionForm({
@@ -3099,7 +3113,7 @@ ${renderDeletionForm({
   fields: [{
     id: 'export-otp-code', name: 'code', label: t('account.deletion.n6digitcode2'),
     hint: t('account.deletion.codeexpiresin10minutes'), type: 'text', inputmode: 'numeric',
-    autocomplete: 'one-time-code', pattern: '[0-9]*',
+    autocomplete: 'one-time-code', pattern: codePattern,
   }],
 })}
 ${renderDeletionForm({
@@ -3425,7 +3439,7 @@ ${codeSent || error ? `<div class="card"><form method="post" action="/account/cr
 <div class="field">
   <label for="credential-change-otp-code">${htmlText('account.portal.n6digitcode')}</label>
   <p class="hint" id="${verifyHintId}">${htmlText('account.portal.thecodeexpiresin10minutes')}</p>
-  <input id="credential-change-otp-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" required${error ? ` aria-invalid="true" aria-describedby="${verifyDescribedBy}"` : ` aria-describedby="${verifyHintId}"`}>
+  <input id="credential-change-otp-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="${codePattern}" required${error ? ` aria-invalid="true" aria-describedby="${verifyDescribedBy}"` : ` aria-describedby="${verifyHintId}"`}>
   ${error ? `<p class="error" id="${verifyErrorId}">${esc(error)}</p>` : ''}
 </div>
 <button class="${verifyButtonClass}" type="submit">${htmlText('account.portal.verifycode')}</button>

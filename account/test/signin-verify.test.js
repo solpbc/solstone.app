@@ -22,6 +22,14 @@ describe('/signin/verify', () => {
     await resetDb();
   });
 
+  it('accepts a code typed with full-width digits', async () => {
+    const email = 'fullwidth@example.com';
+    await seedOtp({ email, options: { code: '012345' } });
+    const response = await worker.fetch(verifyRequest({ email, code: '０１２３４５' }), makeTestEnv());
+    expect(response.status).toBe(303);
+    expect(extractCookieToken(response.headers.get('Set-Cookie') || '')).toBeTruthy();
+  });
+
   it('renders a hidden email field for a valid email query', async () => {
     const response = await worker.fetch(
       new Request('https://services.solstone.app/signin/verify?email=Person%40Example.com'),

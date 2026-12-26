@@ -1,5 +1,5 @@
 import { explicitLocaleSlug, scriptText } from '../../../i18n/account.mjs';
-import { signBackupErasure } from '../spb-recovery-proof.js';
+import { recoveryKeyBytes, signBackupErasure } from '../spb-recovery-proof.js';
 
 // Browser-side proof orchestration for erasing one journal's encrypted backup.
 // Recovery keys are normalized and signed locally via signBackupErasure (imported
@@ -41,6 +41,7 @@ export function backupEraseJs() {
     keyProgressReady: ${scriptText('account.backuperase.keyprogressready', '"')},
   };
 
+  ${recoveryKeyBytes.toString()}
   ${signBackupErasure.toString()}
 
   function showError(message) {
@@ -66,27 +67,21 @@ export function backupEraseJs() {
       + '/status?id=' + encodeURIComponent(receiptId) + ${langSuffix};
   }
 
-  function normalizeCrockford(raw) {
-    var out = '';
-    for (var i = 0; i < raw.length; i++) {
-      if (raw.charCodeAt(i) > 127) continue;
-      var ch = raw[i].toUpperCase();
-      if (ch === 'I' || ch === 'L') ch = '1';
-      else if (ch === 'O') ch = '0';
-      if ('0123456789ABCDEFGHJKMNPQRSTVWXYZ'.indexOf(ch) !== -1) out += ch;
-    }
-    return out;
+  function keyLength(raw) {
+    var bytes = recoveryKeyBytes(raw);
+    bytes.fill(0);
+    return bytes.length;
   }
 
   function updateKeyProgress() {
     if (!keyInput || !keyProgress) return;
-    var norm = normalizeCrockford(keyInput.value || '');
-    var ready = norm.length === 64;
+    var count = keyLength(keyInput.value || '');
+    var ready = count === 64;
     if (ready) {
       keyProgress.textContent = MSG.keyProgressReady;
       keyProgress.classList.add('valid');
     } else {
-      keyProgress.textContent = MSG.keyProgressCount.replace('__COUNT__', String(norm.length));
+      keyProgress.textContent = MSG.keyProgressCount.replace('__COUNT__', String(count));
       keyProgress.classList.remove('valid');
     }
   }
@@ -242,7 +237,7 @@ export function backupEraseJs() {
       clearError();
       if (!requireAck()) return;
       var entered = keyInput.value || '';
-      if (normalizeCrockford(entered).length !== 64) {
+      if (keyLength(entered) !== 64) {
         showError(MSG.keyMalformed);
         keyInput.focus();
         return;

@@ -66,6 +66,8 @@ describe('crypto helpers', () => {
 
   it('normalizeCode strips all non-digits', () => {
     expect(normalizeCode(' 123  456\n')).toBe('123456');
+    expect(normalizeCode('０１2-３4５')).toBe('012345');
+    expect(normalizeCode('①²３')).toBe('3');
     expect(normalizeCode('1 2 3 4 5 6')).toBe('123456');
     expect(normalizeCode('code: 12-34-56')).toBe('123456');
     expect(normalizeCode('code: 1 2-3 4_5 6')).toBe('123456');

@@ -187,7 +187,7 @@ export function timingSafeEqual(a, b) {
 }
 
 export function normalizeCode(input) {
-  return (input || '').replace(/\D/g, '');
+  return (input || '').replace(/[０-９]/g, digit => String(digit.charCodeAt(0) - 0xff10)).replace(/\D/g, '');
 }
 
 export function generateSessionToken() {
