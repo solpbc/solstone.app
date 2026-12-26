@@ -37,19 +37,19 @@ describe('subscription rules: reminders, notices and key information', () => {
 
   describe('with the switch off', () => {
     // SHA-256 of each surface without key information. Updated for the skip link,
-    // native navigation, explicit language on the checkbox and portal stylesheet v22. A switch-off
+    // native navigation, coverage guidance, checkbox language and the portal stylesheet. A switch-off
     // render that differs by one byte fails here.
     const BEFORE = {
-      'spl:false': '8001cbae6ab3a3faf5e085ddf618b66c08494d2ed008e99da584e74b1c89b9c6',
-      'spb:false': '35c7902ed20b65f1de1f2bb30dc9e9b8e930c56d826044941d4eccf848c8b345',
-      'spb-restore:false': '4511d47c7ac1dd1c213c8fb2fd52ea2dbe6fb1f85256458a42e1fa1c84dd1f36',
-      'sme:false': 'c9e66a7b5766c8174187feaca45526d53dd3455043af5c1c1770f6b628f6bb82',
-      'spp:false': '2a5c417bcfd729640745140752652910d4c6a1b03a842bbb33e0753b267886b9',
-      'spl:true': '6fd09d7dfdde2ff7f7138ee4303b8c30e0aa0dd411d5a916e97d790f10f14480',
-      'spb:true': '0a094b0b9990875ca07050613aafdeca814651b081e98df14e932bcee46e9e95',
-      'spb-restore:true': '4d877dd56c9c05e546756b330ae4383a46bd617df53bfcd5f4a50d44e3dbad2c',
-      'sme:true': '9b125f28058dd02c3625ea7c49445cb41a7f30d7c88123e873d19747673de046',
-      'spp:true': 'ab95ea15646e3a776428911633af3ba161818f89977c67da27b9c072bf384616',
+      'spl:false': '882c2137f475fee57e7b677f486c7f8d1e69d20daecec5904a8e1d073afcca16',
+      'spb:false': '4967120ca9098cf74f02448cba1f73668bfa453f3f99cbf9a1f4ff7d2381130b',
+      'spb-restore:false': '06876d5ec6b2e140251cbf646624a277a651b175ca33d96f744050e060a9edf3',
+      'sme:false': 'ed13f7f68080a8d018b641b25dbba7e9277feb6efb6203cb933b2e0c0dd40f6f',
+      'spp:false': '31b7e41b1e15f7399e1ca42464f00e86b40cf571ec938ca6146c51c7d5df1ea5',
+      'spl:true': 'd16f2c59fb76e4596b859c28c7b66aa300289959cdf82525e3d3f949e692c009',
+      'spb:true': '448daeaedb8b144792b0316ef54cf65c86f2dfb1c82ad0698d07e9e66a4191e4',
+      'spb-restore:true': '0b54340dcf525cd3d5e33b428c2fe00826eab1ae4c95f2fb9d5ae36612984ae1',
+      'sme:true': 'c61e1500061b99e74093769c4bafece57a13b47e7bdb547b4e007cb86d3302a4',
+      'spp:true': '213f91a036d058b2d72bbbccf3e2dfb001fbf74e940d5b99a79e7281d04a9440',
       notice0: '9bc36dca0bb32eadaa19eee5023dee97b9a6dc01df3c5e25c5d661ed2da968d9',
       notice1: '8e7f1aff8a15cdd699b6b0b2da374797e9d74f24949033a44f88f038dcdc3ee1',
       notice2: '3e8d9bb88b7c794cece976ed07a40b647de8097abf444473819df3acc267cdc1',

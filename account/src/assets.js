@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=22';
+export const PORTAL_CSS_HREF = '/portal.css?v=23';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -599,9 +599,11 @@ main.terms code { font-family: var(--font-mono); font-size: 0.9em; color: var(--
 .erase-details > p { margin: 4px 0 8px 26px; font-size: 0.9rem; color: var(--ink-soft); }
 
 .method-block {
+  min-width: 0; overflow-wrap: anywhere;
   border: 1px solid var(--hairline); border-radius: var(--radius-sm);
   background: var(--cream-bright); padding: 16px; margin-bottom: 14px;
 }
+.method-block .btn { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .method-block h3 { margin: 0 0 4px; font-size: 0.98rem; font-weight: 600; color: var(--ink); }
 .method-block > p { font-size: 0.9rem; margin: 0 0 12px; }
 
