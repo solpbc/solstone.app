@@ -38,6 +38,7 @@
 
 ### fixed
 
+- solstone.app/features and its evidence page no longer say your journal guesses who spoke when no voice matches. they now say only saved voices match, context like a calendar invite can narrow which saved voices are checked, and unmatched lines stay unnamed.
 - in German, headings on solstone.app keep their capital letters. before, some were all lowercase.
 - the devices page under solstone.app/features said the key a device uses to reach your journal never leaves that device. on iphone, ipad and linux, the key can come along when you move to a new device. the page now says each device you pair gets its own key.
 - signing in to the services portal now tells you when it couldn't email you a code, and why. before, it said "code sent" even when it hadn't sent one. "continue" also waits for the check that you're a person, and "request a new code" takes you back to the sign-in form.
