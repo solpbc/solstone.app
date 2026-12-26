@@ -768,7 +768,7 @@ site.features.importtitle = LinkedIn과 Messenger
 
 site.features.ittakesinthewordsona.v2 = 확장 프로그램은 페이지의 글과 바뀐 내용을 받고, 그 모두가 내 저널에 들어가요. 주소에서 검색어와 로그인 세부 정보를 빼고, 시크릿 창에서는 결코 실행되지 않아요.
 
-site.features.languagesbody = 영어, 라틴 아메리카 스페인어, 브라질 포르투갈어, 독일어, 이탈리아어, 프랑스어, 태국어, 힌디어, 텔루구어, 버마어, 중국어(간체)를 지원해요. 앱과 웹사이트, 브라우저 확장 프로그램은 기기나 브라우저의 언어를 따라가요. 저널은 저널 앱이나 solstone 명령, 또는 windows, linux, iphone, ipad, android의 solstone 앱에서 열면 그 언어를 따라가요. 설정에서 저널 요약의 언어로 버마어를 뺀 나머지를 고를 수 있고, 전사는 영어와 여러 유럽 언어를 지원해요.
+site.features.languagesbody = 영어, 라틴 아메리카 스페인어, 브라질 포르투갈어, 독일어, 이탈리아어, 프랑스어, 인도네시아어, 태국어, 힌디어, 텔루구어, 버마어, 중국어(간체)를 지원해요. 앱과 웹사이트, 브라우저 확장 프로그램은 기기나 브라우저의 언어를 따라가요. 저널은 저널 앱이나 solstone 명령, 또는 windows, linux, iphone, ipad, android의 solstone 앱에서 열면 그 언어를 따라가요. 설정에서 저널 요약의 언어로 버마어를 뺀 나머지를 고를 수 있고, 전사는 영어와 여러 유럽 언어를 지원해요.
 
 site.features.languageshead = 내 언어로 쓰는 solstone
 
