@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app/features now names Indonesian among solstone's languages.
 - solstone.app and the services portal are now in Indonesian. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
 - solstone.app/gallery adds "the theatre, a walk," an interactive 3D playhouse built by Claude from William Shakespeare's 2025 demo journal. you walk it from backstage to the upper galleries, and a lens shows what's from his journal, from public history, or imagined.
 - solstone.app/gallery adds two interactive pieces built by Claude from William Shakespeare's 2025 demo journal: "my 2025, stitched," a round cloth with a small picture for each day, and "good things from your 2025," a jar of folded notes you take out and open. the gallery shows the raw prompts for both, as run.
