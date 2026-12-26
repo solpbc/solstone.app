@@ -1,4 +1,4 @@
-site.blog.current = 最新の手順をお探しですか？
+site.blog.current = 最新の手順を探していますか？
 
 site.brand.afewthingstoprotectthepeople = これらの名前を信頼する人たちを守るために、いくつか決まりがあります:
 
@@ -20,7 +20,7 @@ site.brand.brandsolstone = ブランド · { $slot-1 }
 
 site.brand.canonicalencodessolstoneappscanverified = 基本の版。内容は{ $slot-1 }、読み取り確認済み
 
-site.brand.contentonlyonlightnormalsizetext = コンテンツ専用、明るい背景用。通常サイズのテキストとリンクには#A15F17を使います。フォーカスリング { $slot-1 } 大きなテキストにはこの色を使えます (3:1)。ロゴの色ではなく、暗い背景のテキストにも使いません
+site.brand.contentonlyonlightnormalsizetext = コンテンツ専用、明るい背景用。通常サイズのテキストとリンクには#A15F17を使います。フォーカスリング { $slot-1 } 大きなテキストにはこの色を使えます（3:1）。ロゴの色ではなく、暗い背景のテキストにも使いません
 
 site.brand.copy = コピー
 
@@ -52,7 +52,7 @@ site.brand.dontshadowed = 悪い例: 影を付ける
 
 site.brand.dontstretched = 悪い例: 引き伸ばす
 
-site.brand.dontuseourlogosornames = 私たちが作ったのではないもの、関わっていないものを、{ $slot-1 }が作った、推薦している、または提携していると思わせるために、私たちのロゴや名前を使わないでください
+site.brand.dontuseourlogosornames = 私たちが作ったのではないもの、関わっていないものを、{ $slot-1 }が作った、推薦している、または提携していると思わせる形で、私たちのロゴや名前を使わないでください
 
 site.brand.dontusethemasyourown = 自分の製品、アプリ、SNSのアカウントとして使わないでください。ふつうに見た人が"これは{ $slot-1 }だ"と受け取るような使い方もしないでください
 
@@ -60,11 +60,11 @@ site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 }を�
 
 site.brand.e8913aon1a1a1a7081pass = { $slot-3 }#1A1A1A{ $slot-4 }の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 7.08:1、{ $slot-6 }合格{ $slot-7 }。テキストにもロゴにも使えます
 
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-3 }#FCF3E4{ $slot-4 }（タイルのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.23:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 } (4.58:1) を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 } (3.88:1) を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
+site.brand.e8913aonfcf3e4tilecream223 = { $slot-3 }#FCF3E4{ $slot-4 }（タイルのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.23:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（4.58:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（3.88:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
 
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-3 }#FEFCF8{ $slot-4 }（サーフェスのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.40:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 } (4.92:1) を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 } (4.16:1) を使います。{ $slot-12 }ロゴ{ $slot-13 }（テキストではなく図形）には使えます
+site.brand.e8913aonfefcf8surfacecream240 = { $slot-3 }#FEFCF8{ $slot-4 }（サーフェスのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.40:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（4.92:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（4.16:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }（テキストではなく図形）には使えます
 
-site.brand.e8913aonffffff2461fails = { $slot-3 }#FFFFFF{ $slot-4 }の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.46:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 } (5.04:1) を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 } (4.27:1) を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
+site.brand.e8913aonffffff2461fails = { $slot-3 }#FFFFFF{ $slot-4 }の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.46:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（5.04:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（4.27:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
 
 site.brand.fcf3e4 = #FCF3E4
 
@@ -120,7 +120,7 @@ site.brand.orangelogovstext = オレンジ: ロゴとテキスト
 
 site.brand.ourpaletteisdefinedinhexfor = 私たちのパレットはHEXで定義しています。印刷では、カラーマネジメントされた環境でHEXから変換してください。基準はHEXのままです。画面の色とまったく同じに見えるPantoneの色はないので、印刷会社に特色を求められたら、HEXと見比べながら校正刷りで選んでください。
 
-site.brand.pagewebsurfacebackgroundneveranicon = ページ / ウェブの面の背景。アイコンの地色には決して使わない
+site.brand.pagewebsurfacebackgroundneveranicon = ページ / ウェブの面の背景。アイコンの地色には決して使いません
 
 site.brand.pdf = { $slot-1 }
 
@@ -206,7 +206,7 @@ site.brand.thelogosbeams.v2 = ロゴの光線
 
 site.brand.theseassetsarefreetousefor = これらの素材は自由に使えます。報道に、{ $slot-1 }について書くときに、連携に、プロジェクトが{ $slot-2 }に対応していることを示すために、必要なものを使ってください。アカウントもフォームも、許可を求めるメールも要りません。
 
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 }のロゴは、どの面でも同じ作りです。{ $slot-2 }#E8913A{ $slot-3 }の輪に、{ $slot-4 }#FFCC33{ $slot-5 }の光線です。ロゴはテキストではなく図形なので、テキストのコントラスト規則 (WCAG SC 1.4.3) の対象にならず、sol orangeはクリーム色や白の上でもそのまま使えます。オレンジの{ $slot-6 }テキスト{ $slot-7 }は別で、明るい背景では大きさによって分かれます。リンクも含め、通常サイズのオレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }を使います。白、サーフェスのクリーム色、タイルのクリーム色の上で4.5:1を満たします。フォーカスリングと大きなテキストには、3:1を満たすorange ink { $slot-10 }#B06A1A{ $slot-11 }を使えます。暗い背景では逆になり、4.5:1を満たすのはsol orange { $slot-12 }#E8913A{ $slot-13 }で、7.08:1です。
+site.brand.thesolstonelogoisonerecipeon = { $slot-1 }のロゴは、どの面でも同じ作りです。{ $slot-2 }#E8913A{ $slot-3 }の輪に、{ $slot-4 }#FFCC33{ $slot-5 }の光線です。ロゴはテキストではなく図形なので、テキストのコントラスト規則（WCAG SC 1.4.3）の対象にならず、sol orangeはクリーム色や白の上でもそのまま使えます。オレンジの{ $slot-6 }テキスト{ $slot-7 }は別で、明るい背景では大きさによって分かれます。リンクも含め、通常サイズのオレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }を使います。白、サーフェスのクリーム色、タイルのクリーム色の上で4.5:1を満たします。フォーカスリングと大きなテキストには、3:1を満たすorange ink { $slot-10 }#B06A1A{ $slot-11 }を使えます。暗い背景では逆になり、4.5:1を満たすのはsol orange { $slot-12 }#E8913A{ $slot-13 }で、7.08:1です。
 
 site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 }のロゴは、太陽そのものです。開いた輪のまわりに10本の光線があり、輪の中には何も置いていません。{ $slot-2 }会社のワードマーク{ $slot-3 }も同じ光線と輪で、中に"pbc"が入るように幅を広げています。{ $slot-4 }の輪は、あえて開いたままにしています。後ろに枠も台も要りません。
 
@@ -218,7 +218,7 @@ site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 }のロゴの輪（テキ
 
 site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 }のロゴを{ $slot-2 }{ $slot-3 }{ $slot-4 }の上に重ね、Comfortaa Boldで組んだものです。このシステムで最初のロゴの組み合わせで、衣類、ステッカー、印刷物に使います。どの面でもフルカラーを使います。このロゴはロゴタイプなので、クリーム色 { $slot-5 } 明るい色の上でもブランドのオレンジがそのまま使えます。暗い色の衣類では白を使います。光線とURLは離さず { $slot-6 } 切り落とさないでください。
 
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 }のパレットです。{ $slot-2 }のワードマークも、同じgoldとorangeを使っています。
+site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 }のパレットです。{ $slot-2 }のワードマークも、同じゴールドとオレンジを使っています。
 
 site.brand.thesolsystem = solの色
 
@@ -242,11 +242,11 @@ site.brand.whitefordarkbackgroundsgarments = 白 { $slot-1 } 暗い背景 { $slo
 
 site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 透明、中央は開いたまま
 
-site.brandmerch.acreamhangtagaplainstring = クリーム色の下げ札: 上に丸いひも穴、その下に縦に重ねたロゴの組み合わせ
+site.brandmerch.acreamhangtagaplainstring = クリーム色の下げ札: 上にシンプルなひも穴、その下に縦に重ねたロゴの組み合わせ
 
-site.brandmerch.acreamnotebookcoverthelogocomes = クリーム色のノートの表紙: 左上からロゴが入ってくる
+site.brandmerch.acreamnotebookcoverthelogocomes = クリーム色のノートの表紙: 左上からロゴが入ってきます
 
-site.brandmerch.acreamnotebookcoverthelogogoes = クリーム色のノートの表紙: 右下へロゴが沈む
+site.brandmerch.acreamnotebookcoverthelogogoes = クリーム色のノートの表紙: 右下へロゴが沈みます
 
 site.brandmerch.acreamphonecasewiththelogo = クリーム色のスマートフォンケース。10:00のロゴを大きく置き、端で切ったもの
 
@@ -254,19 +254,19 @@ site.brandmerch.acreamphonecasewiththesolar = クリーム色のスマートフ�
 
 site.brandmerch.acreampocketcloththelogocomes = クリーム色のポケットサイズのクロス: 左上からロゴが入ってきて、右下に{ $slot-1 }の文字
 
-site.brandmerch.acreamteethelogocomesin = クリーム色のTシャツ: 着ている人の右肩の上から、ロゴが大きく入ってくる
+site.brandmerch.acreamteethelogocomesin = クリーム色のTシャツ: 着ている人の右肩の上から、ロゴが大きく入ってきます
 
-site.brandmerch.acreamteethelogogoesdown = クリーム色のTシャツ: 右下のすそへ、ロゴが大きく沈む
+site.brandmerch.acreamteethelogogoesdown = クリーム色のTシャツ: 右下のすそへ、ロゴが大きく沈みます
 
 site.brandmerch.acreamteewiththesolarinstrument = クリーム色のTシャツ。前面に大きな太陽の計器、線はインク色
 
-site.brandmerch.acreamtotethelogocomesin = クリーム色のトートバッグ: 左上からロゴが入ってくる
+site.brandmerch.acreamtotethelogocomesin = クリーム色のトートバッグ: 左上からロゴが入ってきます
 
-site.brandmerch.acreamtotethelogogoesdown = クリーム色のトートバッグ: 右下へロゴが沈む
+site.brandmerch.acreamtotethelogogoesdown = クリーム色のトートバッグ: 右下へロゴが沈みます
 
-site.brandmerch.aninkteethelogocomesin = インク色のTシャツ: 着ている人の右肩の上から、ロゴが大きく入ってくる
+site.brandmerch.aninkteethelogocomesin = インク色のTシャツ: 着ている人の右肩の上から、ロゴが大きく入ってきます
 
-site.brandmerch.aninkteethelogogoesdown = インク色のTシャツ: 右下のすそへ、ロゴが大きく沈む
+site.brandmerch.aninkteethelogogoesdown = インク色のTシャツ: 右下のすそへ、ロゴが大きく沈みます
 
 site.brandmerch.aninkteewiththesolarinstrument = インク色のTシャツ。前面に大きな太陽の計器、線はクリーム色
 
@@ -348,7 +348,7 @@ site.brandmerch.thecovercarriesthelogoatsunrise = 表紙には、日の出また
 
 site.brandmerch.thedrawingacrossthefrontstartingaround = 前面いっぱいの線画です。目安は、幅約12インチ、襟の3～4インチ下から。クリーム色の地にはインク色の線、インク色の地にはクリーム色の線を使います。
 
-site.brandmerch.theeveningmugthelogogoesdown = 夕方のマグカップ: 右下へロゴが沈む
+site.brandmerch.theeveningmugthelogogoesdown = 夕方のマグカップ: 右下へロゴが沈みます
 
 site.brandmerch.thehangtag = 下げ札
 
@@ -360,7 +360,7 @@ site.brandmerch.thelogocomesinatthetop = ロゴは左上から入るか、右下
 
 site.brandmerch.themorningandeveningtees = 朝と夕方のTシャツ
 
-site.brandmerch.themorningmugthelogocomesin = 朝のマグカップ: 左上からロゴが入ってくる
+site.brandmerch.themorningmugthelogocomesin = 朝のマグカップ: 左上からロゴが入ってきます
 
 site.brandmerch.themug = マグカップ
 
@@ -376,7 +376,7 @@ site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }太陽の計器{ $sl
 
 site.brandmerch.thesolarinstrumenttee = 太陽の計器のTシャツ
 
-site.brandmerch.thestackedlockupontilecreambelow = タイルのクリーム色の地で、丸いひも穴の下に、縦に重ねたロゴの組み合わせを置きます。型抜きはしません。
+site.brandmerch.thestackedlockupontilecreambelow = タイルのクリーム色の地で、シンプルなひも穴の下に、縦に重ねたロゴの組み合わせを置きます。型抜きはしません。
 
 site.brandmerch.thetimesofdaymug = 1日の時刻のマグカップ
 
@@ -406,7 +406,7 @@ site.brandstickers.bleed = ファイルに塗り足しはありません。
 
 site.brandstickers.bleedbody = スクワークルは自身の端で終わり、QRコードの余白はその内側にあります。校正で余白や光線の先端が切れている場合は、カットの位置を外側へずらすよう印刷会社に頼んでください。
 
-site.brandstickers.border = 白いふちなしで頼みます。
+site.brandstickers.border = 白いふちなしで頼んでください。
 
 site.brandstickers.borderbody = ほとんどの印刷会社は、ふちまで印刷するよう頼まないと白いふちを付けます。上のメモに、その依頼を書いてあります。
 
@@ -418,7 +418,7 @@ site.brandstickers.brandstory = ステッカー: すべてのステッカーの�
 
 site.brandstickers.clear = 透明ビニールには白インクが必要です。
 
-site.brandstickers.clearbody = 下に白い層がないと、goldとorangeは透けて印刷されます。
+site.brandstickers.clearbody = 下に白い層がないと、ゴールドとオレンジは透けて印刷されます。
 
 site.brandstickers.colors = 色。
 
@@ -446,7 +446,7 @@ site.brandstickers.lockupline = { $slot-1 }の上にロゴを置いたもので�
 
 site.brandstickers.lockupname = ロゴの組み合わせ、透明
 
-site.brandstickers.lockupnote = 透明ステッカーを、1文字ずつではなく、ロゴと文字をまとめた1枚としてカットしてください。どんな面でもgoldとorangeがはっきり出るように、デザイン全体の下に白インクの層を印刷してください。透明素材に白インクを使えない場合は、白インクなしで印刷し、校正にその旨を書いてください。
+site.brandstickers.lockupnote = 透明ステッカーを、1文字ずつではなく、ロゴと文字をまとめた1枚としてカットしてください。どんな面でもゴールドとオレンジがはっきり出るように、デザイン全体の下に白インクの層を印刷してください。透明素材に白インクを使えない場合は、白インクなしで印刷し、校正にその旨を書いてください。
 
 site.brandstickers.lockupspec = 高さ3インチ · 透明ビニール · 1枚としてカット
 
@@ -470,11 +470,11 @@ site.brandstickers.logoblacknote = 形に沿ってカットしてください。
 
 site.brandstickers.logoblackspec = 高さ2インチ · 形に沿ってカット
 
-site.brandstickers.logoline = 透明ビニールに載せた、光線と開いた輪です。貼ったものが中央から透けて見えます。
+site.brandstickers.logoline = 透明ビニールに載せた、光線と開いた輪です。貼った先の面が中央から透けて見えます。
 
 site.brandstickers.logoname = ロゴ、透明
 
-site.brandstickers.logonote = 透明ステッカーを、形に沿ってカットしてください。どんな面でもgoldとorangeがはっきり出るように、ロゴ全体の下に白インクの層を印刷してください。透明素材に白インクを使えない場合は、白インクなしで印刷し、校正にその旨を書いてください。
+site.brandstickers.logonote = 透明ステッカーを、形に沿ってカットしてください。どんな面でもゴールドとオレンジがはっきり出るように、ロゴ全体の下に白インクの層を印刷してください。透明素材に白インクを使えない場合は、白インクなしで印刷し、校正にその旨を書いてください。
 
 site.brandstickers.logospec = 高さ2インチ · 透明ビニール · 形に沿ってカット
 
@@ -524,7 +524,7 @@ site.brandstickers.proofwhite = 透明ビニールでは、校正に白インク
 
 site.brandstickers.qr = QRコードからは{ $slot-1 }が開きます。
 
-site.brandstickers.qralt = { $slot-1 }のQRコードのステッカー、クリーム色。{ $slot-2 }が開く
+site.brandstickers.qralt = { $slot-1 }のQRコードのステッカー、クリーム色。{ $slot-2 }が開きます
 
 site.brandstickers.qrbody = 0.8インチ（2 cm）以上にして、まわりの余白を残してください。スマートフォンで読み取れるように、角の目印はあえて濃いオレンジにしてあります。そのままにしてください。
 
@@ -536,7 +536,7 @@ site.brandstickers.qrnote = デザインの端でカットし、ふちまで印�
 
 site.brandstickers.qrspec = 2 × 2インチ · 端でカット · 0.8インチ（2 cm）以上
 
-site.brandstickers.qrwhitealt = 白地の{ $slot-1 }のQRコードのステッカー。{ $slot-2 }が開く
+site.brandstickers.qrwhitealt = 白地の{ $slot-1 }のQRコードのステッカー。{ $slot-2 }が開きます
 
 site.brandstickers.qrwhiteline = 真っ白な面にだけ使います。それ以外では、クリーム色の版を使ってください。
 
@@ -558,7 +558,7 @@ site.chrome.blog = ブログ
 
 site.chrome.download = ダウンロード
 
-site.chrome.earlydaysonamaconwindows = { $slot-1 }まだ初期の段階です。{ $slot-2 } macでも、{ $slot-3 }でも、スマートフォンでも、{ $slot-4 }はほかのアプリと同じようにインストールできます。{ $slot-5 }では、セットアップにターミナルでの手順が1つあります。粗削りなところもあります。見つけたら、{ $slot-6 }お知らせください{ $slot-7 }。
+site.chrome.earlydaysonamaconwindows = { $slot-1 }まだ初期の段階です。{ $slot-2 }macでも、{ $slot-3 }でも、スマートフォンでも、{ $slot-4 }はほかのアプリと同じようにインストールできます。{ $slot-5 }では、セットアップにターミナルでの手順が1つあります。粗削りなところもあります。見つけたら、{ $slot-6 }お知らせください{ $slot-7 }。
 
 site.chrome.english.notice = プライバシーポリシーと、サービスポータルでの契約手続きは、英語です。質問があれば、support.solstone.appからお問い合わせください。
 
@@ -610,7 +610,7 @@ site.chrome.support = サポート
 
 site.chrome.tech = 技術
 
-site.chrome.thisdownloadisforacomputeron = このダウンロードはコンピューター用です。スマートフォンの場合は、{ $slot-2 }{ $slot-3 }または{ $slot-4 }で{ $slot-1 }アプリを入手{ $slot-5 }してください。
+site.chrome.thisdownloadisforacomputeron = このダウンロードはコンピューター用です。スマートフォンの場合は、{ $slot-2 }{ $slot-3 }または{ $slot-4 }{ $slot-5 }から{ $slot-1 }アプリを入手してください。
 
 site.chrome.trust = トラスト
 
@@ -630,7 +630,7 @@ site.custodybrowser.checking = 確認中
 
 site.custodybrowser.eachfilegoestoyourjournalwith = 各ファイルは、ファイルのフィンガープリントとともにジャーナルへ送られます。アップロードが終わっただけでは応答とはみなさないので、3つともスマートフォンに残ります。
 
-site.custodybrowser.fiveminutesaretakeninandwait = 5分間分を受け取り、ジャーナルに届けるまでスマートフォンで待機しています。まだどこにも送られていません。
+site.custodybrowser.fiveminutesaretakeninandwait = 5分間のデータを受け取り、ジャーナルに届けるまでスマートフォンで待機しています。まだどこにも送られていません。
 
 site.custodybrowser.held = 保管済み
 
@@ -748,9 +748,9 @@ site.daygroundspec.daygroundjsonhttpssolstoneappbranddayground = [dayground.{ $s
 
 site.daygroundspec.daygroundmdhttpssolstoneappbranddayground = [dayground.md]({ $slot-1 } このページを1つのテキストファイルにしたもの
 
-site.daygroundspec.denver20260919linedenver19 = デンバー、2026-09-19 ({ $slot-1 }):
+site.daygroundspec.denver20260919linedenver19 = デンバー、2026-09-19（{ $slot-1 }）:
 
-site.daygroundspec.denver20260923linedenver23on = デンバー、2026-09-23 ({ $slot-1 })、スマートフォン (393 × 852):
+site.daygroundspec.denver20260923linedenver23on = デンバー、2026-09-23（{ $slot-1 }）、スマートフォン（393 × 852）:
 
 site.daygroundspec.duskthewindowxmduskfrom = **日暮れ → 時間帯:** { $slot-1 }、{ $slot-2 }。宵のうちは保たれ、時間帯の端でなめらかに0になります。
 
@@ -778,9 +778,9 @@ site.daygroundspec.halobydaypeakalpha022 = | **昼の光輪** | 最大アルフ�
 
 site.daygroundspec.halocolorgoldffcc33 = | **光輪の色** | gold { $slot-1 } | |
 
-site.daygroundspec.haloradiusrrthesuns = | **光輪の半径** | **φ × R**（R = 太陽の先端の半径） | φの段を1つ上がる |
+site.daygroundspec.haloradiusrrthesuns = | **光輪の半径** | **φ × R**（R = 太陽の先端の半径） | φの段の1つ上 |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **見えないときは処理を止めます。** 非表示のブラウザのドキュメントや、スクロールして見えなくなった空は、ホストの1分間隔のタイマーも含めて、タイマー、アニメーションフレーム、canvasの処理を実行しません。戻ったときに、今の時刻を読み取ります。ネイティブの描画は、シーンと描画自体が見えているかどうか（macでは、キーボードフォーカスではなく、ウィンドウが隠れているかと最小化。スマートフォンと{ $slot-1 }では、バックグラウンドの状態。スマートウォッチでは、常時表示の非アクティブ状態は見えているとみなし、バックグラウンドはみなさない）と、システムの、動きを減らす設定と低電力の情報に従います。
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **見えないときは処理を止めます。** 非表示のブラウザのドキュメントや、スクロールして見えなくなった空は、ホストの1分間隔のタイマーも含めて、タイマー、アニメーションフレーム、canvasの処理を実行しません。戻ったときに、今の時刻を読み取ります。ネイティブの描画は、シーンと描画自体が見えているかどうか（macでは、キーボードフォーカスではなく、ウィンドウが隠れているかと最小化。スマートフォンと{ $slot-1 }では、バックグラウンドの状態。スマートウォッチでは、常時表示の非アクティブ状態は見えているとみなし、バックグラウンドはみなしません）と、システムの、動きを減らす設定と低電力の情報に従います。
 
 site.daygroundspec.insidethetruedarkwindownoglow = 真の黒に近いダークの時間帯の中では、光を描かず、地色は真の黒に近いダークの地色になります。
 
@@ -788,11 +788,11 @@ site.daygroundspec.insidethewindoww0 = **時間帯の中:** { $slot-1 }。
 
 site.daygroundspec.inthelongexposureatrailappears = 長時間露光では、筋が流れる分の始めに軌跡が現れ、10分間が終わるとすべての軌跡が消えます。再開時に筋が遅れたり、もう一度流れたりすることはありません。
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos (SwiftUI)。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、日中の背景のために{ $slot-7 }は使いません。位置は段1か、なしです。どの権限の状態でも、日中の背景のために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos（SwiftUI）。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、日中の背景のために{ $slot-7 }は使いません。位置は段1か、なしです。どの権限の状態でも、日中の背景のために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
 
 site.daygroundspec.itdoesthisinwhicheverappearancethe = これは、所有者が選んだどちらの外観モードでも行われます。ライトモードの所有者の夜は、明かりが角に残る、ランプに照らされた紙です。ダークモードの所有者の昼は、少し明るくした暖かい暗さの上を、ロゴが横切ります。本当に暗いのは、真夜中の前後の数時間だけです。
 
-site.daygroundspec.itgoesoutinsidethetruedark = 真の黒に近いダークの時間帯の中では、**光は消えます** ({ $slot-1 })。夜には、数時間続く本当の底があります。
+site.daygroundspec.itgoesoutinsidethetruedark = 真の黒に近いダークの時間帯の中では、**光は消えます**（{ $slot-1 }）。夜には、数時間続く本当の底があります。
 
 site.daygroundspec.legibilityisfixedinthecontainerand = 読みやすさは、コンテナとラベルで確保します。夜を明るくして確保することは決してありません。
 
@@ -800,7 +800,7 @@ site.daygroundspec.letmbelocalminutessincemidnight = **m**を現地の午前0時
 
 site.daygroundspec.levelsradii1751381 = | **段階** | 半径は1.75 · 1.38 · 1.08 · 0.85 px（1段ごとに × φ^−½）。ダークのアルファは0.92 · 0.64 · 0.45 · 0.31（1段ごとに × φ^−¾）。段階*n*は、{ $slot-1 }が0.18 · 0.38 · 0.58 · 0.74を超えるとフェードインします（0.2にわたるsmoothstep）。日暮れにはいちばん明るい段階、真の黒に近いダークではすべての段階が出ます。どの星も{ $slot-2 }だけ暗くするので、明るい角の近くでは星が薄くなります。 |
 
-site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **ライト** | サーフェスのクリーム色{ $slot-1 } | **{ $slot-2 }**: クリーム色を色調{ $slot-3 }へ0.70、次に{ $slot-4 }へ0.30混ぜたもの (OKLab) · L 0.72 | **{ $slot-5 }**: 色調{ $slot-6 }を{ $slot-7 }へ0.45混ぜたもの · L 0.61 | インク色は夜に7.0:1、真の黒に近いダークで**4.4985:1**（§ 9） |
+site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **ライト** | サーフェスのクリーム色{ $slot-1 } | **{ $slot-2 }**: クリーム色を色調{ $slot-3 }へ0.70、次に{ $slot-4 }へ0.30混ぜたもの（OKLab） · L 0.72 | **{ $slot-5 }**: 色調{ $slot-6 }を{ $slot-7 }へ0.45混ぜたもの · L 0.61 | インク色は夜に7.0:1、真の黒に近いダークで**4.4985:1**（§ 9） |
 
 site.daygroundspec.macthesameswiftrendererasthe = **mac。** スマートフォンと同じSwiftのレンダラーを、セットアップ画面の後ろで使います。見えているかどうかは、キーボードフォーカスではなく、ウィンドウが隠れているかと最小化で決まります。
 
@@ -830,7 +830,7 @@ site.daygroundspec.n4athetwilightweightandtruedark = 4a · 薄明の重みと真
 
 site.daygroundspec.n4timethedaysparameter = 4 · 時刻: 1日のパラメーター
 
-site.daygroundspec.n5sunriseandsunsetonthedevice = 5 · 日の出と日の入り: デバイス上で計算し、外には決して出さない
+site.daygroundspec.n5sunriseandsunsetonthedevice = 5 · 日の出と日の入り: デバイス上で計算し、デバイスの外では決して行いません
 
 site.daygroundspec.n6thegrounds = 6 · 地色
 
@@ -854,7 +854,7 @@ site.daygroundspec.nothingreactstothedaygroundnoshadows = 日中の背景には�
 
 site.daygroundspec.notsurejustasktheresa = 迷ったら、聞いてください。お問い合わせフォーム: [solpbc.org/contact]({ $slot-1 }
 
-site.daygroundspec.oneextendedminuteaxisaboveabout64 = **延長した1本の分の軸。** 北緯約64°より北では、夏の日の入りが現地の午前0時より後になり、分を1440で割った余りを返す日の出の方程式は、日の入りを日の出より*前*の値で返します。繰り越してください: { $slot-1 }。次に、繰り越した日暮れより前に当たる時計の分も、同じ軸で読みます: { $slot-2 }。00:30より前の日の出（夜明けが午前0時より前）では、その逆です: { $slot-3 }。これより下のすべて（t、night、w、時間帯）は、この軸で計算します。
+site.daygroundspec.oneextendedminuteaxisaboveabout64 = **延長した1本の分の軸。** 緯度約64°を超える地域では、夏の日の入りが現地の午前0時より後になり、分を1440で割った余りを返す日の出の方程式は、日の入りを日の出より*前*の値で返します。繰り越してください: { $slot-1 }。次に、繰り越した日暮れより前に当たる時計の分も、同じ軸で読みます: { $slot-2 }。00:30より前の日の出（夜明けが午前0時より前）では、その逆です: { $slot-3 }。これより下のすべて（t、night、w、時間帯）は、この軸で計算します。
 
 site.daygroundspec.onelayeronepathonegradientthe = 1つのレイヤー、1つのパス、1つのグラデーションです。ロゴは、塗りつぶした1つのパスと、線で描いた1つの円です。合成を行うプラットフォームでは、拡大縮小して移動する1枚の静止画像です。
 
@@ -884,11 +884,11 @@ site.daygroundspec.samplepositionsonthephonelinepath = スマートフォンで�
 
 site.daygroundspec.sizesider2risthe = **大きさ。** { $slot-1 }、{ $slot-2 }。Rは先端の半径で、ロゴの光線の先端は半径Rの円の上にあります。{ $slot-3 }のviewBoxは、先端の半径13.5に対して幅が27単位なので、{ $slot-4 }倍に拡大縮小し、その中心{ $slot-5 }を太陽の中心の位置に置きます。
 
-site.daygroundspec.solarmidnightisthemidpointofdusk = **正子**（太陽の真夜中）は、日暮れと次の夜明けの中間点で、日の入りと次の日の出の中間点でもあります。**真の黒に近いダーク**は、正子を中心とする時間帯で、長さは{ $slot-2 }として{ $slot-1 }、0より短くなることは決してありません（{ $slot-3 }、{ $slot-4 }）。光には、消えていくために1時間以上、戻るために1時間以上が必ず残ります。5時間より短い夜では、真の黒に近いダークが短くなり、2時間以下の白夜ではなくなります。その場合、光は中間点で0に触れるだけです。
+site.daygroundspec.solarmidnightisthemidpointofdusk = **正子**（太陽の真夜中）は、日暮れと次の夜明けの中間点で、日の入りと次の日の出の中間点でもあります。**真の黒に近いダーク**は、正子を中心とする時間帯で、長さは{ $slot-2 }として{ $slot-1 }、0より短くなることは決してありません（{ $slot-3 }、{ $slot-4 }）。光には、消えていくために1時間以上、戻るために1時間以上が必ず残ります。5時間より短い夜では、真の黒に近いダークが短くなり、2時間以下の白夜では、真の黒に近いダークはありません。その場合、光は中間点で0に触れるだけです。
 
 site.daygroundspec.solstonesappsonappledevicesat = | **Appleのデバイスの{ $slot-1 }アプリ、フルモーション**（mac、{ $slot-2 }、{ $slot-3 }、手首を上げたスマートウォッチ） | 筋を1つずつ**最大60 fps**で動かし、筋と筋の間は休みます。流れている筋がない間は、フレームの時計を動かしません | 変化は1分に1回 |
 
-site.daygroundspec.sunriseandsunsetcomefromalatitude = 日の出と日の入りは、緯度、経度、今日の日付から、標準的な日の出の方程式 (NOAA、*almanac for computers*、天頂角90.833°)を使って、デバイス上で計算します。{ $slot-2 }の{ $slot-1 }は、現地の分を返す参照実装です。日中の背景は、どこにも何も送りません。サーバーの呼び出しも、ログも、おおよその位置情報もありません。
+site.daygroundspec.sunriseandsunsetcomefromalatitude = 日の出と日の入りは、緯度、経度、今日の日付から、標準的な日の出の方程式（NOAA、*almanac for computers*、天頂角90.833°）を使って、デバイス上で計算します。{ $slot-2 }の{ $slot-1 }は、現地の分を返す参照実装です。日中の背景は、どこにも何も送りません。サーバーの呼び出しも、ログも、おおよその位置情報もありません。
 
 site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **日の出と日の入り** | システムのタイムゾーンの基準点（またはすでに手元にある位置）と日付から、デバイス上で計算（§ 5） | |
 
@@ -980,15 +980,15 @@ site.daygroundspec.thereisnohandsetsunriseor = 手動で決める日の出や日
 
 site.daygroundspec.thesameunderreducemotionorlow = | **同じもの、動きを減らす設定または低電力のとき** | 長時間露光 | 一晩中、固定した1つの形 |
 
-site.daygroundspec.theshower11meteorsinthe10 = | **流星群** | **正子**（真の黒に近いダークの中央）から10分間に流れる11個の流星です。毎晩同じ11個（シード1021）で、{ $slot-1 }の間だけ描きます。どれも先端の内側から始まり、10本の光線の向きのどれかに沿って外へ流れます。長さは0.75～1.25秒、0.16～0.30 × sideです。1.4 pxの細い線で、ダークではクリーム色{ $slot-2 }（最大アルファ0.95）、ライトでは白 (0.98)です。頭の後ろに、長さの0.42の尾が付きます。 |
+site.daygroundspec.theshower11meteorsinthe10 = | **流星群** | **正子**（真の黒に近いダークの中央）から10分間に流れる11個の流星です。毎晩同じ11個（シード1021）で、{ $slot-1 }の間だけ描きます。どれも先端の内側から始まり、10本の光線の向きのどれかに沿って外へ流れます。長さは0.75～1.25秒、0.16～0.30 × sideです。1.4 pxの細い線で、ダークではクリーム色{ $slot-2 }（最大アルファ0.95）、ライトでは白（0.98）です。頭の後ろに、長さの0.42の尾が付きます。 |
 
 site.daygroundspec.theskyturnsfieldstreamandtips = | **空は巡る** | 一面の星、流れ、先端は、{ $slot-1 }を中心に{ $slot-2 }だけ回ります。{ $slot-3 }は、太陽自体の符号付きの36°です（§ 3）。スマートフォンでは1分に約2 pxで、太陽と同じ速さです。分の刻みで動きます。 |
 
-site.daygroundspec.thesolstonelogoisasunand = { $slot-1 }のロゴは太陽で、日中の背景は、1日そのものの時計です。ロゴは、夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。いつも画面より大きいので、見えるのは一部だけです。弧はロゴ自体の輪の1区画分 (36°)、大きさは画面の短い辺のφ倍、色はロゴの色です。注意を引こうとすることは決してありません。1日のだいたいどのあたりにいるのかを、言葉なしで伝えます。
+site.daygroundspec.thesolstonelogoisasunand = { $slot-1 }のロゴは太陽で、日中の背景は、1日そのものの時計です。ロゴは、夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。いつも画面より大きいので、見えるのは一部だけです。弧はロゴ自体の輪の1区画分（36°）、大きさは画面の短い辺のφ倍、色はロゴの色です。注意を引こうとすることは決してありません。1日のだいたいどのあたりにいるのかを、言葉なしで伝えます。
 
 site.daygroundspec.thesolstonelogoisasunbehind = { $slot-1 }のロゴは太陽です。{ $slot-2 }の画面の後ろで、1日の時刻を刻みます。夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。夜になると、地色が暗くなり、角に光が残り、星が現れます。このページに、仕組み、作り方、使う場面まで、デザインのすべてがあります。
 
-site.daygroundspec.thesunssizetheshorterside = | **太陽の大きさ** | **φ × 短い辺**、先端から先端まで (Ø) | φ = 1.6180339887 |
+site.daygroundspec.thesunssizetheshorterside = | **太陽の大きさ** | **φ × 短い辺**、先端から先端まで（Ø） | φ = 1.6180339887 |
 
 site.daygroundspec.thesystemtimezonesreferencepointtzdb = **システムのタイムゾーンの基準点。** tzdbの{ $slot-1 }には、主なタイムゾーンの識別子それぞれの座標があります（{ $slot-2 } → 北緯39.74°、西経104.98°。tzdata 2026cでは418個の識別子）。{ $slot-3 }はその表を同梱し、タイムゾーンの基準点から同じ日の出の方程式を計算します。{ $slot-4 }を使い、{ $slot-5 }は使わないでください。後者は、1970年以降に別のタイムゾーンと一致しているものをすべて省いていて（{ $slot-6 }もその1つ）、デバイスはそうした識別子を報告するからです。タイムゾーンの中では、日の出の誤差は約1時間以内に収まり、30分の薄明がそれを吸収します。権限も、確認の画面も、ネットワークも要りません。
 
@@ -998,7 +998,7 @@ site.daygroundspec.thetwilightglowradiusralpha0 = | **薄明の光** | 半径は
 
 site.daygroundspec.thetwilightglowradiusrcentredon = **薄明の光:** 半径{ $slot-1 }、中心{ $slot-2 }（§ 4a）。ダークの地色では{ $slot-3 }、ライトの地色では{ $slot-4 }。
 
-site.daygroundspec.thetwilightglowsradiusisline = 薄明の光の半径は、常に{ $slot-1 } (φ² × R)です。"角でのアルファ"は、太陽が去った角、またはこれから戻る角での、光のアルファです。
+site.daygroundspec.thetwilightglowsradiusisline = 薄明の光の半径は、常に{ $slot-1 }（φ² × R）です。"角でのアルファ"は、太陽が去った角、またはこれから戻る角での、光のアルファです。
 
 site.daygroundspec.thetwilightglowsradiusisr = 薄明の光の半径はφ² × Rです。日暮れ + 15分には、日暮れ側の角でのアルファが、ダークで ≥ 0.25、ライトで ≥ 0.40です。夜明け前は、左上の外にあり、昇ってきます。
 
@@ -1080,7 +1080,7 @@ site.downloadandroid.microphonerecordaudio = マイク{ $slot-1 }RECORD_AUDIO{ $
 
 site.downloadandroid.notificationspostnotifications = 通知{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = macでは{ $slot-1 }を使います。どちらも、{ $slot-2 }と表示して終了コード0で終了するか、一致しなかったことをはっきり示して0以外で終了します。{ $slot-3 }では、{ $slot-8 }の{ $slot-4 }{ $slot-5 } -Algorithm { $slot-6 }{ $slot-7 }がハッシュを大文字の16進数で表示します。下の値との比較は自分で行います。
+site.downloadandroid.onamacshasuma256c = macでは{ $slot-1 }を使います。どちらも、{ $slot-2 }と表示して終了コード0で終了するか、一致しなかったことをはっきり示して0以外で終了します。{ $slot-3 }では、{ $slot-8 }の{ $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 }がハッシュを大文字の16進数で表示します。下の値との比較は自分で行います。
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = 継続中の処理{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -1098,7 +1098,7 @@ site.downloadandroid.watchreleasenotes = スマートウォッチのリリース
 
 site.downloadandroid.wearoswatch = { $slot-1 }スマートウォッチ
 
-site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }ブラウザが、このファイルについて警告を表示します。{ $slot-2 }{ $slot-3 }の表示:{ $slot-4 }{ $slot-5 }{ $slot-6 }有害なファイルの可能性があります{ $slot-7 }このまま updates.{ $slot-10 } から「{ $slot-8 }」{ $slot-9 }をダウンロードしますか？{ $slot-11 }{ $slot-12 }ストア以外から入手したアプリのファイルには、ブラウザが必ずこの警告を表示します。表示されたアドレスが{ $slot-13 }であることを確認してから、それでもダウンロードするほうを選んでください。
+site.downloadandroid.yourbrowserwillwarnyouaboutthe = { $slot-1 }ブラウザが、このファイルについて警告を表示します。{ $slot-2 }{ $slot-3 }の表示:{ $slot-4 }{ $slot-5 }{ $slot-6 }有害なファイルの可能性があります{ $slot-7 }このまま updates.{ $slot-10 } から「{ $slot-8 }」{ $slot-9 }をダウンロードしますか？{ $slot-11 }{ $slot-12 }ストア以外から入手したアプリのファイルには、ブラウザがこの警告を表示します。表示されたアドレスが{ $slot-13 }であることを確認してから、それでもダウンロードするほうを選んでください。
 
 site.downloadjournalwindows.downloadforarm64 = arm64版をダウンロード
 
@@ -1148,7 +1148,7 @@ site.featuresdevices.devicebydevicesolstone = デバイスごとの仕組み · 
 
 site.featuresdevices.edgeandfirefoxinenglish = 英語版のEdgeと{ $slot-1 }
 
-site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = 英語版のEdgeと{ $slot-1 }のプライベートウィンドウに対応しています。
+site.featuresdevices.edgeandfirefoxprivatewindowsinenglish.v2 = 英語版のEdgeと{ $slot-1 }のプライベートウィンドウを見分けます。
 
 site.featuresdevices.encryptedopenedonthephone = 暗号化し、スマートフォンで開く
 
@@ -1176,7 +1176,7 @@ site.featuresdevices.firefoxprivatewindowsbytheirtitlesafari.v2 = { $slot-1 }の
 
 site.featuresdevices.fromcontrolcenterawidgetthelive = コントロールセンター、ウィジェット、ライブアクティビティ、またはSiriから行えます。
 
-site.featuresdevices.fromthemenubarorashortcut = メニューバーまたはショートカットから、時間を指定して、または自分で再開するまで停止できます。再起動しても一時停止のままです。
+site.featuresdevices.fromthemenubarorashortcut = メニューバーまたはショートカットから、時間を指定して、または自分で再開するまで一時停止できます。再起動しても一時停止のままです。
 
 site.featuresdevices.fromthenotificationorawidget = 通知またはウィジェットから行えます。
 
@@ -1214,7 +1214,7 @@ site.featuresdevices.linkorsamepc = リンク、または同じPC
 
 site.featuresdevices.linksamecomputercommandline = リンク、同じコンピューター、コマンドライン
 
-site.featuresdevices.linuxdoesnttellapps = { $slot-1 }はアプリに伝えない
+site.featuresdevices.linuxdoesnttellapps = { $slot-1 }はアプリに伝えません
 
 site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 }は、どのウィンドウがプライベートなのかをアプリに伝えません。アプリはそのことを表示します。
 
