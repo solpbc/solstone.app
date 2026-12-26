@@ -1524,7 +1524,7 @@ account.services.confidentialprocessingsends = 기밀 컴퓨팅이 내 기기 �
 
 account.services.confidentialprocessingsends2 = 기밀 컴퓨팅이 내 기기 밖으로 보내는 것은
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다.
+account.services.confidentialprocessingsendsyourthinkingoffyour = 기밀 컴퓨팅은 생각 작업을 내 기기 밖으로 보내지만, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다.
 
 account.services.confirmscoutcovenant = scout 확약 확인
 
@@ -1590,9 +1590,9 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }밀린 
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }내 비공개 네트워크가 켜져 있습니다
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 이며, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 이며, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 이며, 내 저널은 결코 보내지 않습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 이며, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음.
 
 account.services.noanalyticsandnotrackingsignin = 이용 행태 분석도, 추적도 없습니다. 켜 둔 서비스를 관리할 때만 로그인하세요. solstone 자체는 결코 로그인을 요구하지 않습니다.
 
@@ -1838,11 +1838,11 @@ account.services.yourjournaldoesntneedsolpbctobereachableatunne = 내 저널에 
 
 account.services.yourjournalisencryptedonyourdevice = 사본은 본인만 가진 키로 내 기기에서 암호화됩니다. 누가 저장하든 그 내용을 읽을 수 없습니다.
 
-account.services.yourjournalmustverifyservicebeforeanything = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifyservicebeforeanything = 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않습니다. 검증할 수 없으면 전송하지 않습니다.
 
-account.services.yourjournalmustverifyservicebeforeanything3 = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 하며, 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifyservicebeforeanything3 = 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않으며, 검증할 수 없으면 전송하지 않습니다.
 
-account.services.yourjournalmustverifytheservicebeforeanythingi = 항목을 전송하기 전에 내 저널이 서비스를 검증해야 합니다. 검증할 수 없으면 전송하지 않습니다.
+account.services.yourjournalmustverifytheservicebeforeanythingi = 내 저널이 서비스를 검증하기 전에는 아무것도 보내지 않습니다. 검증할 수 없으면 전송하지 않습니다.
 
 account.services.yourjournalsagentsappworkswith = 내 저널의 에이전트 화면은 직접 운영하는 경로와 { $slot-1 } 중 어느 쪽과도 함께 쓸 수 있습니다. { $slot-2 }는 주소이고, 에이전트 화면은 무엇이 연결되는지 관리하는 곳입니다.
 
@@ -2088,7 +2088,7 @@ account.support.sendattachmentsagain = 첨부 파일 다시 보내기
 
 account.support.servicestatuspage = 서비스 상태 페이지
 
-account.support.showsitslatestcheckandanyincidentsolpbchaspost = 최근 확인 결과와 { $slot-1 }가 게시한 장애가 표시됩니다.
+account.support.showsitslatestcheckandanyincidentsolpbchaspost = (최근 확인 결과와 { $slot-1 }가 게시한 장애가 표시됩니다.)
 
 account.support.signinwithyouremailseerequest = 요청 #{ $id }: 보려면 이메일로 로그인하세요. 코드를 이메일로 보내 드립니다.
 
@@ -2216,7 +2216,7 @@ account.transparency.atmostoncealertsforsolstoneme = { $slot-1 } DNS 용량 제�
 
 account.transparency.atmostonceclaimsforidentityfree = 신원 정보가 없는 subscription.created 신호를 위한 최대 한 번의 선점
 
-account.transparency.atperiodend = 기간 종료 시 종료
+account.transparency.atperiodend = 기간이 끝날 때 종료
 
 account.transparency.authenticationcapabilitymetadata = 인증 기능 메타데이터
 
@@ -2256,7 +2256,7 @@ account.transparency.by = 처리 주체
 
 account.transparency.canceled = 취소됨
 
-account.transparency.cancellationsyoudeclared = 직접 신고한 취소
+account.transparency.cancellationsyoudeclared = 직접 통지한 취소
 
 account.transparency.cause = 중대한 사유로 인한 취소
 
@@ -2564,7 +2564,7 @@ account.transparency.state = 상태
 
 account.transparency.status = 상태
 
-account.transparency.stripecheckoutreference = { $slot-1 } 결제 참조 코드
+account.transparency.stripecheckoutreference = { $slot-1 } 결제 참조 번호
 
 account.transparency.stripecustomerreference = { $slot-1 } 고객 참조 코드
 
