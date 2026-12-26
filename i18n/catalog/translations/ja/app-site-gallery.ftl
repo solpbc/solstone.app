@@ -380,7 +380,7 @@ site.brandmerch.thestackedlockupontilecreambelow = タイルのクリーム色�
 
 site.brandmerch.thetimesofdaymug = 1日の時刻のマグカップ
 
-site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }網点は使わず、べた塗りにします。{ $slot-2 }クリーム色の上に30 %のインク色で描いた細い線は、1つの暖かい灰色で印刷します。昇華転写では、タイルのクリーム色の上で#4C4A46です。
+site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }網点は使わず、べた塗りにします。{ $slot-2 }クリーム色の上に30%のインク色で描いた細い線は、1つの暖かい灰色で印刷します。昇華転写では、タイルのクリーム色の上で#4C4A46です。
 
 site.brandmerch.totes = トートバッグ
 
@@ -682,7 +682,7 @@ site.daygroundspec.aniossheetdoesnotpausethe = **iosのシートは空を一時�
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **どのプラットフォームでも。** { $slot-1 }を読み込みます（viewBoxは{ $slot-2 }、先端の半径は{ $slot-3 }を中心に13.5）。{ $slot-4 }倍に拡大縮小し、中心をP(t)へ移動し、面で切り抜き、不透明度をαにします。地色は§ 6、光は§ 7、時刻は§§ 4と5から取ります。§§ 3から7のすべては{ $slot-5 }の純粋関数で、{ $slot-7 }の{ $slot-6 }がそれに当たります。その関数として一度だけ書き、{ $slot-8 }でテストしてください。**外観モードはシステムから読み取り、決して設定しないでください。** 夜空も同じ種類の関数で、そのフレームに対する{ $slot-9 }に、筋のためだけの小数の秒を加えたものです（§ 10）。
 
-site.daygroundspec.apositionthesurfacealreadyhasin = **その面が、自分の理由ですでに持っている位置。** プラットフォーム自体の太陽の時刻は、すでにあり、何も求めずに使える場合、この段に当たります。日中の背景が位置を取得することは決してありません。許可を求める画面は出さず、どの許可の状態でも、プラットフォームの位置情報APIを呼び出しません。すでに許可があっても同じです。日中の背景のために呼び出すなら、それはやはり位置情報のリクエストだからです。
+site.daygroundspec.apositionthesurfacealreadyhasin = **その面が、自分の理由ですでに持っている位置。** プラットフォーム自体の太陽の時刻は、すでにあり、何も求めずに使える場合、この段に当たります。日中の背景が位置を取得することは決してありません。許可を求める画面は出さず、どの権限の状態でも、プラットフォームの位置情報APIを呼び出しません。すでに権限があっても同じです。日中の背景のために呼び出すなら、それはやはり位置情報のリクエストだからです。
 
 site.daygroundspec.appearancedaynightduskthewindowthe = | 外観モード | 昼 | 夜（日暮れ → 時間帯、時間帯 → 夜明け） | 真の黒に近いダーク | 上に載るテキスト |
 
@@ -696,11 +696,11 @@ site.daygroundspec.at0800thetopleftquarter = 08:00には、ロゴの左上の4�
 
 site.daygroundspec.atnightthelogoisntdrawn = 夜はロゴを描かないので、空がその代わりに唯一の図形になります。1つの面に1つの1日という決まりは変わりません。ロゴが去るにつれて空が現れ、両方が画面にあるのは薄明の間だけです。
 
-site.daygroundspec.atranslucentpanelovertheskyis = **空の上の半透明のパネルは、ライトの色の95 %以上にします。** クリーム色90 %では、ライトの真の黒に近いダークの上のパネルに載せたオレンジのテキスト{ $slot-1 }は4.42:1、95 %では4.67:1です。
+site.daygroundspec.atranslucentpanelovertheskyis = **空の上の半透明のパネルは、ライトの色の95%以上にします。** クリーム色90%では、ライトの真の黒に近いダークの上のパネルに載せたオレンジのテキスト{ $slot-1 }は4.42:1、95%では4.67:1です。
 
 site.daygroundspec.att0andt1no = { $slot-1 }と{ $slot-2 }では、ロゴはどの部分も見えません（先端がちょうど角に触れます）。
 
-site.daygroundspec.attthecentrematchestheworked = { $slot-1 }では、中心が、そのフレームのW × Hについての計算例の表と1 %以内で一致します。
+site.daygroundspec.attthecentrematchestheworked = { $slot-1 }では、中心が、そのフレームのW × Hについての計算例の表と1%以内で一致します。
 
 site.daygroundspec.awebviewinsideanappwindows = **アプリの中のウェブビュー**（{ $slot-1 }を含む）は、ウェブについての注記と、§ 10aのブラウザの行に従います。
 
@@ -710,7 +710,7 @@ site.daygroundspec.bowdirectiontowardthetopofthe = | **ふくらみの向き** |
 
 site.daygroundspec.bowsagittachord007919tan36 = | **ふくらみ**（矢高 ÷ 弦） | **0.07919** | { $slot-1 } |
 
-site.daygroundspec.brightnesscurveriseholdsetsineease = | **明るさの曲線** | **昇る · 保つ · 沈む**: 道のりの最初の22 %は正弦のイーズイン、中間は最大、最後の22 %は正弦のイーズアウト | |
+site.daygroundspec.brightnesscurveriseholdsetsineease = | **明るさの曲線** | **昇る · 保つ · 沈む**: 道のりの最初の22%は正弦のイーズイン、中間は最大、最後の22%は正弦のイーズアウト | |
 
 site.daygroundspec.buildingsomethingforanownerfromtheir = 所有者のジャーナルをもとに、所有者のために何かを作りますか？ 日中の背景も一緒に使ってください。必要なものは、すべてこれらのファイルにあります。
 
@@ -758,7 +758,7 @@ site.daygroundspec.elementtherule = | 要素 | 規則 |
 
 site.daygroundspec.endsdawnatthetopleftcorner = | **両端** | 夜明けは**左上**の角、日暮れは**右下**の角 | |
 
-site.daygroundspec.everylabelonthelightnightclears = ライトの夜に載るラベルは、コントラストを上げた設定といちばん大きなテキストサイズも含めて、すべて{ $slot-1 }の上で4.5:1を満たします。空の上の半透明のパネルは、ライトの色の95 %以上です（§ 9b）。
+site.daygroundspec.everylabelonthelightnightclears = ライトの夜に載るラベルは、コントラストを上げた設定といちばん大きなテキストサイズも含めて、すべて{ $slot-1 }の上で4.5:1を満たします。空の上の半透明のパネルは、ライトの色の95%以上です（§ 9b）。
 
 site.daygroundspec.everynumberandeveryformulainthe = 作るときに必要な順に並べた、すべての数値とすべての式です。計算例の数値は{ $slot-1 }で計算したもので、同じ数値が{ $slot-2 }にあります。
 
@@ -768,7 +768,7 @@ site.daygroundspec.flooropacity0 = | **不透明度の下限** | **0** | |
 
 site.daygroundspec.fromdusktodawntheskycomes = 日暮れから夜明けまで、空が現れます。太陽と同じように巡るgoldの星、正午にロゴの光線の先端があった場所に立つ10個の星、正子の短い流星群、いちばん暗い時間のオーロラです。夜はロゴを描かないので、そのときは空が唯一の図形になります。
 
-site.daygroundspec.glowgradientradialalphaaat0 = | **光のグラデーション** | 放射状: 半径の0 %でアルファa、38 %で0.45 a、100 %で0 | |
+site.daygroundspec.glowgradientradialalphaaat0 = | **光のグラデーション** | 放射状: 半径の0%でアルファa、38%で0.45 a、100%で0 | |
 
 site.daygroundspec.groundcrossfadedaynightlinearover = | **地色のクロスフェード** | 昼 → 夜は、それぞれの薄明の間に直線的に変化（夜明けから日の出まで1 → 0、日の入りから日暮れまで0 → 1）。夜 → 真の黒に近いダークは{ $slot-1 }（§ 4） | |
 
@@ -788,7 +788,7 @@ site.daygroundspec.insidethewindoww0 = **時間帯の中:** { $slot-1 }。
 
 site.daygroundspec.inthelongexposureatrailappears = 長時間露光では、筋が流れる分の始めに軌跡が現れ、10分間が終わるとすべての軌跡が消えます。再開時に筋が遅れたり、もう一度流れたりすることはありません。
 
-site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos (SwiftUI)。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、日中の背景のために{ $slot-7 }は使いません。位置は段1か、なしです。どの許可の状態でも、日中の背景のために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
+site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios、ipados、watchos (SwiftUI)。** { $slot-1 }で、ロゴの図形から作った{ $slot-2 }または{ $slot-3 }を動かします（ラスター化した{ $slot-4 }ではなく、パスのデータを組み込みます）。コンテナで切り抜きます。地色は、sRGBで混ぜる{ $slot-5 }ではなく、式を使ってコードの中でOKLabで混ぜます。{ $slot-6 }を読み取り、日中の背景のために{ $slot-7 }は使いません。位置は段1か、なしです。どの権限の状態でも、日中の背景のために{ $slot-8 }のリクエストや読み取りは行いません。タイムゾーンは{ $slot-9 }から取ります（§ 5、段2）。日の出の方程式は、Swiftで約40行です。
 
 site.daygroundspec.itdoesthisinwhicheverappearancethe = これは、所有者が選んだどちらの外観モードでも行われます。ライトモードの所有者の夜は、明かりが角に残る、ランプに照らされた紙です。ダークモードの所有者の昼は、少し明るくした暖かい暗さの上を、ロゴが横切ります。本当に暗いのは、真夜中の前後の数時間だけです。
 
@@ -862,7 +862,7 @@ site.daygroundspec.onelogopersurfacetextincontainers = 1つの面にロゴは1�
 
 site.daygroundspec.oneslotof36keepsthemidday = 36°の1区画分なので、昼の中心は右端のすぐ内側にとどまり、日中は、光線のくさびではなく、輪とロゴの中央が見えます。縦向きも横向きも同じ規則で、角から角へ、ふくらみは上です。変わるのは対角線だけで、作図の方法は変わりません。正方形の面では、弦が対角線になり、ふくらみは上を向きます。
 
-site.daygroundspec.onlightgroundspinholesthesamegold = | **ライトの地色の上: 針穴** | 同じgoldを、インク色ではなく、紙の上の明るい点として描きます: アルファは{ $slot-1 }。すべての星（面と先端）を**1.1倍**大きく描きます。 |
+site.daygroundspec.onlightgroundspinholesthesamegold = | **ライトの地色の上: 針穴** | 同じgoldを、インク色ではなく、紙の上の明るい点として描きます: アルファは{ $slot-1 }。すべての星（一面の星と先端）を**1.1倍**大きく描きます。 |
 
 site.daygroundspec.onsurfacecreamat055the = サーフェスのクリーム色の上で0.55のロゴは、OKLab Lで地色より0.07 / 0.15（光線 / 輪）下になります。暖かいダークの上で同じ0.55にすると、地色より0.35 / 0.27上になり、約3倍目立ち、暗いgoldはオリーブ色に見えます。**L 0.5より下の地色では、最大値は0.20です。** { $slot-1 }に対して0.12 / 0.09になり、どちらの地色でも同じ重さです。色は変えず、不透明度だけで釣り合いを取ります。
 
@@ -880,7 +880,7 @@ site.daygroundspec.positionattimet01a = **時刻t ∈ [0, 1]での位置。** { 
 
 site.daygroundspec.reducemotionhassomethingtoreducethe = **動きを減らす設定には、減らすものがあります:** 筋と、オーロラの分ごとの変化です。**低電力**では、5分ごとの再計算にすることもできます。
 
-site.daygroundspec.samplepositionsonthephonelinepath = スマートフォンでの位置の例: { $slot-1 }。昼の中心は、右端から約93 px内側、上から42 %の位置です。ロゴの本体が画面の上半分を満たし、左の先端は左端に届きます。ロゴ全体が見えることは決してありません。
+site.daygroundspec.samplepositionsonthephonelinepath = スマートフォンでの位置の例: { $slot-1 }。昼の中心は、右端から約93 px内側、上から42%の位置です。ロゴの本体が画面の上半分を満たし、左の先端は左端に届きます。ロゴ全体が見えることは決してありません。
 
 site.daygroundspec.sizesider2risthe = **大きさ。** { $slot-1 }、{ $slot-2 }。Rは先端の半径で、ロゴの光線の先端は半径Rの円の上にあります。{ $slot-3 }のviewBoxは、先端の半径13.5に対して幅が27単位なので、{ $slot-4 }倍に拡大縮小し、その中心{ $slot-5 }を太陽の中心の位置に置きます。
 
@@ -916,7 +916,7 @@ site.daygroundspec.thearcacirculararcsubtending36 = | **弧** | **36°**の円�
 
 site.daygroundspec.thearcsubtends36001 = 弧の角度は36.0° ± 0.1°です（{ $slot-1 }を計算します）。
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **オーロラ** | 真の黒に近いダークの中だけです。45分（時間帯が短い場合はその半分）かけて、なめらかに現れて消えます。縦の光の筋で、下端が弧の円に沿い（ひだは ± 0.04 × side）、0.42 × sideの高さまで伸びます。下端の緑{ $slot-1 }から上の紫{ $slot-2 }へ変わります。最大アルファは、ダークで0.34、ライトで0.42 × 1.3で、これにイーズを掛けます。ダークでは光のように加算し、ライトではスクリーンで合成するので、地色が明るくなります。4分の1の解像度で描き、約3.6 pxのぼかしを掛けます。**形は1分に1回**（刻みでの位相の変化）だけ変わり、刻みの間に変わることは決してありません。動きを減らす設定や低電力では、一晩中1つの形を保ちます。 |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **オーロラ** | 真の黒に近いダークの中だけです。45分（時間帯が短い場合はその半分）かけて、なめらかに現れて消えます。縦の光の筋で、下端が弧の円に沿い（ひだは ± 0.04 × side）、0.42 × sideの高さまで伸びます。下端の緑{ $slot-1 }から上の紫{ $slot-2 }へ変わります。最大アルファは、ダークで0.34、ライトで0.42 × 1.3で、これにイーズを掛けます。ダークでは光のように加算し、ライトではscreenで合成するので、地色が明るくなります。4分の1の解像度で描き、約3.6 pxのぼかしを掛けます。**形は1分に1回**（刻みでの位相の変化）だけ変わり、刻みの間に変わることは決してありません。動きを減らす設定や低電力では、一晩中1つの形を保ちます。 |
 
 site.daygroundspec.thebows007919cthe = **ふくらみ。** { $slot-1 }（矢高）を、弦のうちフレームの**上**の側に取ります。{ $slot-3 }の法線{ $slot-2 }のうち、y成分が負のものを使います。
 
@@ -942,7 +942,7 @@ site.daygroundspec.thedayhalogoldradiusrcentred = **昼の光輪:** gold、半�
 
 site.daygroundspec.theendsthedawnendais = **両端。** 夜明けの端**A**は、左上の角を対角線に沿って外へR 1つ分押し出した点です: { $slot-1 }。日暮れの端**B**は、右下の角を同じように押し出した点です: { $slot-2 }。
 
-site.daygroundspec.thefieldthedaysroadone = | **面: 1日の道** | 弧の中心{ $slot-1 }のまわりの、夜が通る極座標の領域に、9,000 px²ごとに1つの星を置きます。4つの段階（割合は7 · 16 · 30 · 47 %）。さらに、弧自体の円（半径{ $slot-2 }、ガウスσ = side ÷ φ⁴）に沿った流れに、2.6倍の数の、より暗い星（段階2または3）を置きます。シードは面の大きさで決まるので、同じレイアウトには毎晩同じ空が出ます（スマートフォンでは星{ $slot-3 }個）。生成器を移植するときは、使うかどうかにかかわらず、乱数をすべて引きます。使われない乱数も、どの星が存在するかを決めているからです。 |
+site.daygroundspec.thefieldthedaysroadone = | **一面の星: 1日の道** | 弧の中心{ $slot-1 }のまわりの、夜が通る極座標の領域に、9,000 px²ごとに1つの星を置きます。4つの段階（割合は7 · 16 · 30 · 47%）。さらに、弧自体の円（半径{ $slot-2 }、ガウスσ = side ÷ φ⁴）に沿った流れに、2.6倍の数の、より暗い星（段階2または3）を置きます。シードは面の大きさで決まるので、同じレイアウトには毎晩同じ空が出ます（スマートフォンでは星{ $slot-3 }個）。生成器を移植するときは、使うかどうかにかかわらず、乱数をすべて引きます。使われない乱数も、どの星が存在するかを決めているからです。 |
 
 site.daygroundspec.theglowisagroundeffectit = 光は、地色の効果です。ロゴ自体に使うことは決してなく、ロゴは描かれたとおりのままです。
 
@@ -982,7 +982,7 @@ site.daygroundspec.thesameunderreducemotionorlow = | **同じもの、動きを�
 
 site.daygroundspec.theshower11meteorsinthe10 = | **流星群** | **正子**（真の黒に近いダークの中央）から10分間に流れる11個の流星です。毎晩同じ11個（シード1021）で、{ $slot-1 }の間だけ描きます。どれも先端の内側から始まり、10本の光線の向きのどれかに沿って外へ流れます。長さは0.75～1.25秒、0.16～0.30 × sideです。1.4 pxの細い線で、ダークではクリーム色{ $slot-2 }（最大アルファ0.95）、ライトでは白 (0.98)です。頭の後ろに、長さの0.42の尾が付きます。 |
 
-site.daygroundspec.theskyturnsfieldstreamandtips = | **空は巡る** | 面、流れ、先端は、{ $slot-1 }を中心に{ $slot-2 }だけ回ります。{ $slot-3 }は、太陽自体の符号付きの36°です（§ 3）。スマートフォンでは1分に約2 pxで、太陽と同じ速さです。分の刻みで動きます。 |
+site.daygroundspec.theskyturnsfieldstreamandtips = | **空は巡る** | 一面の星、流れ、先端は、{ $slot-1 }を中心に{ $slot-2 }だけ回ります。{ $slot-3 }は、太陽自体の符号付きの36°です（§ 3）。スマートフォンでは1分に約2 pxで、太陽と同じ速さです。分の刻みで動きます。 |
 
 site.daygroundspec.thesolstonelogoisasunand = { $slot-1 }のロゴは太陽で、日中の背景は、1日そのものの時計です。ロゴは、夜明けに左上の角から入り、ゆるやかな1本の弧を描いて画面を渡り、日暮れに右下の角から出ていきます。いつも画面より大きいので、見えるのは一部だけです。弧はロゴ自体の輪の1区画分 (36°)、大きさは画面の短い辺のφ倍、色はロゴの色です。注意を引こうとすることは決してありません。1日のだいたいどのあたりにいるのかを、言葉なしで伝えます。
 
@@ -990,7 +990,7 @@ site.daygroundspec.thesolstonelogoisasunbehind = { $slot-1 }のロゴは太陽�
 
 site.daygroundspec.thesunssizetheshorterside = | **太陽の大きさ** | **φ × 短い辺**、先端から先端まで (Ø) | φ = 1.6180339887 |
 
-site.daygroundspec.thesystemtimezonesreferencepointtzdb = **システムのタイムゾーンの基準点。** tzdbの{ $slot-1 }には、主なタイムゾーンの識別子それぞれの座標があります（{ $slot-2 } → 北緯39.74°、西経104.98°。tzdata 2026cでは418個の識別子）。{ $slot-3 }はその表を同梱し、タイムゾーンの基準点から同じ日の出の方程式を計算します。{ $slot-4 }を使い、{ $slot-5 }は使わないでください。後者は、1970年以降に別のタイムゾーンと一致しているものをすべて省いていて（{ $slot-6 }もその1つ）、デバイスはそうした識別子を報告するからです。タイムゾーンの中では、日の出の誤差は約1時間以内に収まり、30分の薄明がそれを吸収します。許可も、確認の画面も、ネットワークも要りません。
+site.daygroundspec.thesystemtimezonesreferencepointtzdb = **システムのタイムゾーンの基準点。** tzdbの{ $slot-1 }には、主なタイムゾーンの識別子それぞれの座標があります（{ $slot-2 } → 北緯39.74°、西経104.98°。tzdata 2026cでは418個の識別子）。{ $slot-3 }はその表を同梱し、タイムゾーンの基準点から同じ日の出の方程式を計算します。{ $slot-4 }を使い、{ $slot-5 }は使わないでください。後者は、1970年以降に別のタイムゾーンと一致しているものをすべて省いていて（{ $slot-6 }もその1つ）、デバイスはそうした識別子を報告するからです。タイムゾーンの中では、日の出の誤差は約1時間以内に収まり、30分の薄明がそれを吸収します。権限も、確認の画面も、ネットワークも要りません。
 
 site.daygroundspec.thetentipstenstarsatthe = | **10個の先端** | ロゴの光線の先端の角度（真上から36°ずつ）に、半径{ $slot-1 }で置く10個の星です。正午のロゴをφの段1つ分小さくしたもので、正午の太陽の位置{ $slot-2 }を中心とし、空とともに巡ります。先端ごとの段階は0 1 0 0 1 0 0 1 0 1。半径は{ $slot-3 }、アルファは{ $slot-4 }、4.2 × r、0.14 × アルファの柔らかい光輪が付きます。{ $slot-5 }が0.3 → 0.65になるにつれてフェードインします。線はありません。 |
 
@@ -1024,7 +1024,7 @@ site.daygroundspec.whereaplatformputsalabelstraight = **プラットフォーム
 
 site.daygroundspec.whereasurfacedrawsthedarkrow = 面がダークの行を描くところでは、コンテンツもダーク用の表示にします。
 
-site.daygroundspec.whyatduskanddawnthecentre = **φ²の理由:** 日暮れと夜明けには、中心がちょうどR 1つ分、角の外にあります。そのため、半径をφ²Rにすると、角は半径の{ $slot-1 }の位置、つまりグラデーション自体の38 %の分岐点に来て、アルファは0.45 aになります。
+site.daygroundspec.whyatduskanddawnthecentre = **φ²の理由:** 日暮れと夜明けには、中心がちょうどR 1つ分、角の外にあります。そのため、半径をφ²Rにすると、角は半径の{ $slot-1 }の位置、つまりグラデーション自体の38%の分岐点に来て、アルファは0.45 aになります。
 
 site.daygroundspec.widgetscardssheetsandbarskeeptheir = **ウィジェット、カード、シート、バー**は、自身の塗り、プラットフォームのマテリアル、または面の紙の色を保ちます。
 
