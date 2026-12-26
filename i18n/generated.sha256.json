@@ -4169,7 +4169,7 @@
   "catalog/translations/ja/app-site-gallery.ftl": "78d9763de7fbcd7fa2558278c87a0990ee5232443b7b10e9526f3b4c67c6091d",
   "catalog/translations/ko/app-account.ftl": "ed0f68e578cf51cb80d9e4410aa7082184b9be4edfacd06dc1918ed1c0e5e795",
   "catalog/translations/ko/app-site-features.ftl": "c519c45cff6c6cbe777a997066e5bc4667e506284d4f9d82232514d3590cae1c",
-  "catalog/translations/ko/app-site-gallery.ftl": "3c710c40a9e2dca2337c87d84d1b529c13c91c9d1177e8f7b3f4d611bdff6ddb",
+  "catalog/translations/ko/app-site-gallery.ftl": "8dceaa4299a54e7f7c4e1689f455cebd737bb588d462254892282aa68c715c78",
   "catalog/translations/my/app-terms.ftl": "cc126479dd1daaf405ec028e0f9b41d0959c475cb37ffd19eb96dd0e268ec011",
   "catalog/translations/my/portal-small.ftl": "873a8e344fb0698ebffc476b18f18e7e3709e5bece6f5601eb5cd3e6d73c016a",
   "catalog/translations/my/websites.ftl": "879e61437a3a84af48e7b1c67fc2f8bc736e5dd590169f1d706a801b7645e10c",
@@ -4211,6 +4211,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "8843d3441b99dca2a97103f5ea0adfb4a86c603bbf69eb958ed8d233465b3838",
-  "generated/esm/website/catalogs.mjs": "1e28070310b9dc39aea4301a782054f9c20f63112d6e9ba0996491dbfdd9f941",
+  "generated/esm/website/catalogs.mjs": "74a4d65d6fed554f3b781e517991400c8923ab1cb42952e444904f4172ae8e9e",
   "generated/terms-locales.mjs": "8105a193990973cfb3b0a31744428f795f0dfe264d81aa8fc57cbb45826bc2e0"
 }
