@@ -41,6 +41,8 @@
     @page { size: 11in 8.5in; margin: 0; }
     * { box-sizing: border-box; }
     html { scroll-behavior: auto; }
+    /* Korean is written with spaces, so a line ends at one and never inside a word. */
+    html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
     body {
       margin: 0;
       color: var(--ink);

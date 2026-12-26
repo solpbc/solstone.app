@@ -310,6 +310,10 @@ a.ts-action:hover, .ts-action a:hover, .btn-text:hover { color: var(--orange-tex
    a wrapped heading's lines run into each other. */
 html:lang(my) body :is(h1, h2, h3, .ts-display, .ts-heading) { line-height: 1.65; }
 
+/* Korean is written with spaces, so a line ends at one and never inside a word.
+   Only a run too long for its line breaks. */
+html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+
 /* ---- accessibility helpers ---- */
 .skip-link { position: fixed; top: 0; transform: translateY(-120%); left: 0.5rem; z-index: 1000; background: var(--ink); color: var(--paper); font-family: var(--font-body); padding: 0.6rem 1rem; border-radius: 0 0 6px 6px; text-decoration: none; }
 .skip-link:focus { transform: none; }

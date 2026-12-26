@@ -258,7 +258,7 @@
   line-height: 1.5;
   color: var(--ink-soft);
   white-space: pre-wrap;
-  word-break: break-word;
+  overflow-wrap: anywhere;
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 3;
