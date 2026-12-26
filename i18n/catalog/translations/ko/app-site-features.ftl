@@ -1160,11 +1160,11 @@ site.featurescustody.beforeanythinggoesthesolstoneappfor = 항목을 보내기 �
 
 site.featurescustody.checkseachfileagainst = 각 파일을 지문과 대조하고
 
-site.featurescustody.checksitsowncopyagain = 자신의 사본을 다시 확인
+site.featurescustody.checksitsowncopyagain = 가지고 있는 사본을 다시 확인
 
 site.featurescustody.eachfilegoestoyourjournalwith = 각 파일은 지문과 함께 내 저널로 가요.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = 기기에서 파일마다 { $slot-1 }으로 지문을 만들어요. 내 저널은 모든 파일을 지문과 대조한 다음 가능하면 저장하고, 파일마다 세 가지 상태 중 하나로 알려 줘요. { $slot-2 }, { $slot-3 }(바로 이 파일이 이미 있음), { $slot-4 }이에요. 앞의 두 상태일 때만 기기가 사본을 제거할 수 있고, 제거하기 전에 기기는 자신의 파일이 보낸 지문과 여전히 일치하는지 확인해요.
+site.featurescustody.eachfileisfingerprintedwithsha256 = 기기에서 파일마다 { $slot-1 }으로 지문을 만들어요. 내 저널은 모든 파일을 지문과 대조한 다음 가능하면 저장하고, 파일마다 세 가지 상태 중 하나로 알려 줘요. { $slot-2 }, { $slot-3 }(바로 이 파일이 이미 있음), { $slot-4 }이에요. 앞의 두 상태일 때만 기기가 사본을 제거할 수 있고, 제거하기 전에 기기는 가지고 있는 파일이 보낸 지문과 여전히 일치하는지 확인해요.
 
 site.featurescustody.eachfiletheapptakesinwaits = 앱이 받은 각 파일은 내 저널이 확인해 줄 때까지 컴퓨터에서 기다려요.
 
@@ -1230,9 +1230,9 @@ site.featurescustody.stepthroughit = 단계별로 보기
 
 site.featurescustody.thedevice = 기기
 
-site.featurescustody.thedeviceandyourjournalcompareeach = 기기와 내 저널은 지문으로 각 파일을 비교해요. 내 저널은 모든 파일에 대해 알려 주고, 기기는 제거하기 전에 자신의 사본을 다시 확인해요.
+site.featurescustody.thedeviceandyourjournalcompareeach = 기기와 내 저널은 지문으로 각 파일을 비교해요. 내 저널은 모든 파일에 대해 알려 주고, 기기는 제거하기 전에 가지고 있는 사본을 다시 확인해요.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }기기{ $slot-2 }가 자신의 사본을 다시 확인해요.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }기기{ $slot-2 }가 가지고 있는 사본을 다시 확인해요.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }기기{ $slot-2 }가 각 파일의 지문을 만들어요.
 
@@ -1244,7 +1244,7 @@ site.featurescustody.thesameoniphoneandipad = { $slot-1 }과 { $slot-2 }의 같�
 
 site.featurescustody.thewatchshandofftothe = 워치가 휴대전화에 넘기는 과정
 
-site.featurescustody.twolanesthedeviceandyourjournal = 기기와 내 저널, 두 개의 줄이 있어요. 기기가 각 파일의 지문을 만들고, 각 파일은 지문과 함께 내 저널로 가요. 내 저널은 하나하나 확인해 가능하면 저장한 다음, 모든 파일에 대해 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요. 기기는 자신의 사본을 다시 확인한 다음, 저장됨이나 이미 있음이라는 응답을 받은 파일만 제거해요. 다른 파일은 남아 있고 나중에 다시 보내요.
+site.featurescustody.twolanesthedeviceandyourjournal = 기기와 내 저널, 두 개의 줄이 있어요. 기기가 각 파일의 지문을 만들고, 각 파일은 지문과 함께 내 저널로 가요. 내 저널은 하나하나 확인해 가능하면 저장한 다음, 모든 파일에 대해 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요. 기기는 가지고 있는 사본을 다시 확인한 다음, 저장됨이나 이미 있음이라는 응답을 받은 파일만 제거해요. 다른 파일은 남아 있고 나중에 다시 보내요.
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } 앱이 받은 것은 내 저널이 각 파일을 보관하고 있다고 확인할 때까지 그 기기에서 기다려요.
 
@@ -2054,7 +2054,7 @@ site.pageintegrate.contentoperationidbothrequired = { $slot-1 }, { $slot-2 }(모
 
 site.pageintegrate.corecratessolstonecoremcpendpoint = core/crates/{ $slot-1 }-core-mcp-endpoint
 
-site.pageintegrate.createakeythengrantitwhat = 키를 만든 다음 접근할 수 있는 것을 고르세요. 새 키는 권한을 설정할 때까지 자신의 메모만 볼 수 있어요.
+site.pageintegrate.createakeythengrantitwhat = 키를 만든 다음 접근할 수 있는 것을 고르세요. 새 키로는 권한을 설정할 때까지 그 키로 저장한 메모만 볼 수 있어요.
 
 site.pageintegrate.default = 기본값
 
@@ -2070,7 +2070,7 @@ site.pageintegrate.entities = 개체
 
 site.pageintegrate.everycallischeckedagainwhenit = 모든 호출은 도착할 때 다시 확인하므로, 권한을 좁히면 바로 적용돼요
 
-site.pageintegrate.everyconnectiongetsitsowngrantyou = 연결마다 자신의 권한이 있어요. 에이전트를 승인할 때 고르고, 나중에 { $slot-1 }에이전트{ $slot-2 } 화면이나 { $slot-3 } 명령으로 변경할 수 있어요.
+site.pageintegrate.everyconnectiongetsitsowngrantyou = 연결마다 따로 권한이 있어요. 에이전트를 승인할 때 고르고, 나중에 { $slot-1 }에이전트{ $slot-2 } 화면이나 { $slot-3 } 명령으로 변경할 수 있어요.
 
 site.pageintegrate.facets = 요약
 
@@ -2154,7 +2154,7 @@ site.pageintegrate.protocol = 프로토콜
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1~20
 
-site.pageintegrate.readbackthisconnectionsownnotes = 이 연결 자신의 메모를 다시 읽어요. 이전 버전도 요청하지 않으면 키마다 가장 최근 메모예요. 검색어를 빼면 훑어볼 수 있어요.
+site.pageintegrate.readbackthisconnectionsownnotes = 이 연결의 메모를 다시 읽어요. 이전 버전도 요청하지 않으면 키마다 가장 최근 메모예요. 검색어를 빼면 훑어볼 수 있어요.
 
 site.pageintegrate.readthedocumentoractivityrecordbehind = 참조가 가리키는 문서나 활동 항목을, 또는 한 번에 최대 12개를 읽어요. 긴 화면 텍스트 항목은 다음 부분의 참조를 반환해요. 가져온 사진이나 스크린샷에는 그 사진의 작은 사본이 함께 올 수 있어요.
 

@@ -1726,7 +1726,7 @@ account.services.signinenable = 켜려면 로그인
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 }가 내 저널의 암호화된 사본을 보관합니다. 사본은 기기를 떠나기 전에 내 기기에서 암호화되므로 본인만 읽을 수 있습니다.
 
-account.services.solpbcrunsblindrelaysoyour = { $slot-1 }가 내용을 볼 수 없는 릴레이를 운영하므로, 기기가 잠자고 있거나 집 밖에 있을 때도 기기에 연결할 수 있습니다.
+account.services.solpbcrunsblindrelaysoyour = { $slot-1 }가 내용을 볼 수 없는 릴레이를 운영하므로, 기기가 잠자기 상태이거나 집 밖에 있을 때도 기기에 연결할 수 있습니다.
 
 account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 }가 내용을 볼 수 없는 릴레이를 운영하므로, 집을 떠나 있거나 자고 있을 때도 기기에 연결할 수 있으며, 내 비공개 네트워크가 기기가 있는 곳 어디로든 이어집니다. { $slot-2 }가 운영합니다.
 

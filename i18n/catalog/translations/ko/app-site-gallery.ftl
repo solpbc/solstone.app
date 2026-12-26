@@ -226,13 +226,13 @@ site.brand.thetwocreamsaredistinctfromthe = 두 가지 크림색은 로고 색�
 
 site.brand.thetypefacescomfortaaandinterareopen = 글꼴은 { $slot-1 }Comfortaa{ $slot-2 }와 { $slot-3 }Inter{ $slot-4 }이며, 오픈 소스이고 자체 호스팅해요. 이 페이지는 글꼴 CDN이 아니라 { $slot-5 }에서 글꼴을 제공해요. 어떤 글꼴이 무엇을 하는지는 이름을 붙인 텍스트 스타일과 함께 { $slot-6 }브랜드 시스템{ $slot-7 } 페이지에 있어요.
 
-site.brand.thewhy = 이유
+site.brand.thewhy = 이렇게 만든 이유
 
 site.brand.thispageloadsnothingfromanyoneelse = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 이용 행태 분석도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
 
 site.brand.tilecream = tile cream
 
-site.brand.using = 사용
+site.brand.using = 사용 방법
 
 site.brand.usingthese = 자료 사용하기
 
@@ -650,7 +650,7 @@ site.custodybrowser.removedfromthephone = 휴대전화에서 제거됨
 
 site.custodybrowser.screen1405to1410 = 화면, 14:05~14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = 휴대전화가 자신의 사본을 다시 확인한 다음, 내 저널이 보관하고 있는 두 개는 휴대전화에서 제거해요. 화면 파일은 남아 있다가 나중에 다시 가요.
+site.custodybrowser.thephonechecksitsowncopiesagain = 휴대전화가 가지고 있는 사본을 다시 확인한 다음, 내 저널이 보관하고 있는 두 개는 휴대전화에서 제거해요. 화면 파일은 남아 있다가 나중에 다시 가요.
 
 site.custodybrowser.whereyouwere1405to14 = 있던 곳, 14:05~14:10
 
@@ -1590,7 +1590,7 @@ site.integrate.facetswithtranscriptsorbody = 요약과 함께 전사문, 메시�
 
 site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 }, { $slot-3 } 도구는 { $slot-4 } 매개변수도 받아요. 한 번의 호출로 참조를 최대 12개까지 읽어요. 각 항목은 전달한 순서대로 해당 결과나 오류를 담아요. 항목이 일괄 처리 크기 제한에 도달하면 그 항목만 따로 읽으세요. { $slot-5 } 매개변수는 { $slot-6 } 값이 하나일 때만 사용하세요. { $slot-7 } 도구는 { $slot-8 } 매개변수를 받아 각 날짜 안에 { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } 또는 { $slot-13 } 요약을 담아요. { $slot-14 } 요약은 그 자리에 있거나 목소리가 들린 사람의 수를 알려 주고, 하루에 다른 사람을 최대 50명까지 담아요. 요약은 이 연결이 읽을 수 있는 것만 사용하고, 읽을 수 없는 종류에는 대신 안내가 나와요.
 
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = 신체의 경우, { $slot-1 } 매개변수는 내 저널이 담고 있는 것을 날짜마다 소스별로, 그리고 측정한 앱이나 기기별로 보여 줘요. { $slot-2 } 필드에는 걸음 수, 거리, 활동 칼로리가 있어요. { $slot-3 } 필드에는 잠자리에 든 시각, 깬 시각, 잠든 시간과 { $slot-4 } 필드가 있어요. 이 필드는 각 수면 단계의 시간이며, 깨어 있던 시간은 잠든 시간과 따로 표시돼요. { $slot-5 } 필드에는 안정 시 심박수, 심박 변이도, 심박수의 최저값, 최고값, 측정 횟수와 그날의 최저 심박수와 최고 심박수가 나온 시각이 있어요. 밤은 끝난 아침의 날짜에 놓이므로 전날 저녁의 일은 전날에 있고, 나뉜 밤에는 항목이 둘 이상일 수 있어요. 평균을 내거나, 비교하거나, 점수를 매기지 않아요. 내 저널이 읽을 수 없는 활동량 합계나 측정값은 안내로 표시돼요. 신체를 검색해 찾거나 { $slot-6 } 도구로 읽는 하루의 신체 문서는 같은 값과 범위, 걸음 수와 거리, 오른 층수의 일일 합계, { $slot-7 }와 { $slot-8 }의 수면 단계를 보여 줘요. 거기에서 { $slot-9 }의 일일 준비도, 수면, 활동 항목은 점수나 값 없이 이름만 나와요.
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = 신체의 경우, { $slot-1 } 매개변수는 내 저널이 담고 있는 것을 날짜마다 소스별로, 그리고 측정한 앱이나 기기별로 보여 줘요. { $slot-2 } 필드에는 걸음 수, 거리, 활동 칼로리가 있어요. { $slot-3 } 필드에는 잠자리에 든 시각, 깬 시각, 잠든 시간과 { $slot-4 } 필드가 있어요. 이 필드는 각 수면 단계의 시간이며, 깨어 있던 시간은 잠든 시간과 따로 표시돼요. { $slot-5 } 필드에는 휴식기 심박수, 심박 변이, 심박수의 최저값, 최고값, 측정 횟수와 그날의 최저 심박수와 최고 심박수가 나온 시각이 있어요. 밤은 끝난 아침의 날짜에 놓이므로 전날 저녁의 일은 전날에 있고, 나뉜 밤에는 항목이 둘 이상일 수 있어요. 평균을 내거나, 비교하거나, 점수를 매기지 않아요. 내 저널이 읽을 수 없는 활동량 합계나 측정값은 안내로 표시돼요. 신체를 검색해 찾거나 { $slot-6 } 도구로 읽는 하루의 신체 문서는 같은 값과 범위, 걸음 수와 거리, 오른 층수의 일일 합계, { $slot-7 }와 { $slot-8 }의 수면 단계를 보여 줘요. 거기에서 { $slot-9 }의 일일 준비도, 수면, 활동 항목은 점수나 값 없이 이름만 나와요.
 
 site.integrate.forexampletheparamsofafew = 예를 들어, 몇 가지 { $slot-2 } 요청의 { $slot-1 } 값은 다음과 같아요:
 
@@ -1956,7 +1956,7 @@ site.pagegallery.item05builder = Claude와 ChatGPT가 만듦
 
 site.pagegallery.item05format = 인터랙티브 페이지
 
-site.pagegallery.item05hook = 365일 밤의 수면과 안정 시 심박수를 공연한 날, 여행, 계절, 그날 실제로 있었던 일과 나란히 놓았어요.
+site.pagegallery.item05hook = 365일 밤의 수면과 휴식기 심박수를 공연한 날, 여행, 계절, 그날 실제로 있었던 일과 나란히 놓았어요.
 
 site.pagegallery.item05title = 수면과 에너지
 
@@ -2016,13 +2016,13 @@ site.pagegallery.item10act1 = 듣고 메모 읽기
 
 site.pagegallery.item10act2 = MP3 다운로드
 
-site.pagegallery.item10alt = 에피소드 개요 표가 있는 "The Week That Stopped" 방송 메모 페이지
+site.pagegallery.item10alt = 에피소드 개요 표가 있는 "The Week That Stopped" 쇼노트 페이지
 
 site.pagegallery.item10builder = Claude가 쓰고, ElevenLabs로 목소리를 입힘
 
-site.pagegallery.item10format = 오디오(MP3) · 방송 메모
+site.pagegallery.item10format = 오디오(MP3) · 쇼노트
 
-site.pagegallery.item10hook = 저널의 한 주로 만든, 진행자 두 명이 나오는 짧은 오디오 에피소드예요. 링크가 있는 방송 메모와 전체 대본이 함께 있어요.
+site.pagegallery.item10hook = 저널의 한 주로 만든, 진행자 두 명이 나오는 짧은 오디오 에피소드예요. 링크가 있는 쇼노트와 전체 대본이 함께 있어요.
 
 site.pagegallery.item10title = 멈춰 버린 한 주
 
