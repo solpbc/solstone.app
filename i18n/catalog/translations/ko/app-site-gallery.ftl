@@ -8,7 +8,7 @@ site.brand.appiconcream = app-icon-cream
 
 site.brand.appiconcreamsquircle = app-icon-cream-squircle
 
-site.brand.appiconqrtilegroundtheonly = 앱 아이콘 / QR 타일 배경, 유일한 아이콘용 크림색
+site.brand.appiconqrtilegroundtheonly = 앱 아이콘 / QR 타일 바탕, 유일한 아이콘용 크림색
 
 site.brand.appicontransparent = app-icon-transparent
 
@@ -84,7 +84,7 @@ site.brand.horizontallockup = 가로 로고 조합
 
 site.brand.howthelogoisbuilt = 로고를 그리는 방법
 
-site.brand.iossourcefullbleedcreamsquareios = iOS 원본 { $slot-1 } 가장자리까지 꽉 찬 크림색 정사각형이며, iOS가 squircle 모양으로 가려요. { $slot-2 } { $slot-3 } { $slot-4 } 버전은 이 원본에서 만들어요.
+site.brand.iossourcefullbleedcreamsquareios = iOS 원본 { $slot-1 } 가장자리까지 꽉 찬 크림색 정사각형이며, iOS가 squircle 모양으로 마스킹해요. { $slot-2 } { $slot-3 } { $slot-4 } 버전은 이 원본에서 만들어요.
 
 site.brand.lockup = 로고 조합
 
@@ -120,7 +120,7 @@ site.brand.orangelogovstext = 주황색, 로고용과 텍스트용
 
 site.brand.ourpaletteisdefinedinhexfor = 저희 팔레트는 16진수로 정의해요. 인쇄할 때는 색상 관리가 되는 작업 흐름에서 16진수 값을 변환하세요. 기준은 언제나 16진수 값이에요. 인쇄소에 별색이 필요하면 시안을 16진수 값과 비교해 고르세요. 화면 색과 똑같이 나오는 고정된 Pantone 색은 없어요.
 
-site.brand.pagewebsurfacebackgroundneveranicon = 페이지 / 웹 표면의 배경, 아이콘 배경으로는 절대 쓰지 않음
+site.brand.pagewebsurfacebackgroundneveranicon = 페이지 / 웹 표면의 배경, 아이콘 바탕으로는 절대 쓰지 않음
 
 site.brand.pdf = { $slot-1 }
 
@@ -180,7 +180,7 @@ site.brand.solstonelogowhite = { $slot-1 } 로고, 흰색
 
 site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR 코드, 크림색, { $slot-2 } 주소를 담음
 
-site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR 코드, 흰색 배경, { $slot-2 } 주소를 담음
+site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR 코드, 흰색 바탕, { $slot-2 } 주소를 담음
 
 site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
 
@@ -192,7 +192,7 @@ site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 이용 행태 분석도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
 
-site.brand.thebrandsystemthenumbersthecolors = 브랜드 시스템: 숫자, 색상, 태양 장치, 배경 면, 글꼴
+site.brand.thebrandsystemthenumbersthecolors = 브랜드 시스템: 숫자, 색상, 태양 계기, 배경 면, 글꼴
 
 site.brand.thecreams = 크림색 두 가지
 
@@ -216,7 +216,7 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 로고, �
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 로고의 고리(텍스트가 아니라 그래픽이므로 텍스트 대비 규칙이 적용되지 않음), 장식 전용
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } 로고를 { $slot-2 }{ $slot-3 }{ $slot-4 } 위에 쌓고 Comfortaa Bold로 쓴 조합이에요. 시스템의 첫 번째 로고 조합이며 의류, 스티커, 인쇄에 써요. 모든 표면에서 풀 컬러를 쓰세요. 로고는 로고타입이므로 크림색 { $slot-5 } 밝은 배경에서도 브랜드 주황색을 그대로 써요. 어두운 의류에는 흰색을 쓰세요. 빛살과 URL은 함께 두세요 { $slot-6 } 자르지 마세요.
+site.brand.thesolstonelogostackedoversolstoneapp.v2 = Comfortaa Bold로 쓴 { $slot-2 }{ $slot-3 }{ $slot-4 } 위에 { $slot-1 } 로고를 세로로 배치한 조합이에요. 시스템의 첫 번째 로고 조합이며 의류, 스티커, 인쇄에 써요. 모든 표면에서 풀 컬러를 쓰세요. 로고는 로고타입이므로 크림색 { $slot-5 } 밝은 배경에서도 브랜드 주황색을 그대로 써요. 어두운 의류에는 흰색을 쓰세요. 빛살과 URL은 함께 두세요 { $slot-6 } 자르지 마세요.
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 팔레트예요. { $slot-2 } wordmark도 같은 금색과 주황색을 써요.
 
@@ -250,7 +250,7 @@ site.brandmerch.acreamnotebookcoverthelogogoes = 크림색 노트 표지: 오른
 
 site.brandmerch.acreamphonecasewiththelogo = 크림색 휴대전화 케이스, 10:00의 로고가 크게 놓이고 가장자리에서 잘림
 
-site.brandmerch.acreamphonecasewiththesolar = 크림색 휴대전화 케이스, 아래쪽 절반에 태양 장치가 있음
+site.brandmerch.acreamphonecasewiththesolar = 크림색 휴대전화 케이스, 아래쪽 절반에 태양 계기가 있음
 
 site.brandmerch.acreampocketcloththelogocomes = 크림색 포켓용 천: 왼쪽 위에서 로고가 떠오르고, 오른쪽 아래에 { $slot-1 } 글자가 있음
 
@@ -258,7 +258,7 @@ site.brandmerch.acreamteethelogocomesin = 크림색 티셔츠: 입은 사람의 
 
 site.brandmerch.acreamteethelogogoesdown = 크림색 티셔츠: 오른쪽 아래 밑단 너머로 로고가 크게 짐
 
-site.brandmerch.acreamteewiththesolarinstrument = 크림색 티셔츠, 앞면 전체에 큰 태양 장치, 잉크색 선
+site.brandmerch.acreamteewiththesolarinstrument = 크림색 티셔츠, 앞면 전체에 큰 태양 계기, 잉크색 선
 
 site.brandmerch.acreamtotethelogocomesin = 크림색 토트백: 왼쪽 위에서 로고가 떠오름
 
@@ -268,13 +268,13 @@ site.brandmerch.aninkteethelogocomesin = 잉크색 티셔츠: 입은 사람의 �
 
 site.brandmerch.aninkteethelogogoesdown = 잉크색 티셔츠: 오른쪽 아래 밑단 너머로 로고가 크게 짐
 
-site.brandmerch.aninkteewiththesolarinstrument = 잉크색 티셔츠, 앞면 전체에 큰 태양 장치, 크림색 선
+site.brandmerch.aninkteewiththesolarinstrument = 잉크색 티셔츠, 앞면 전체에 큰 태양 계기, 크림색 선
 
 site.brandmerch.anotebooksendpapersthefieldat = 노트의 면지: 펼친 두 페이지를 면으로 채운 배경 면
 
-site.brandmerch.aroundclothoninkwiththe = 잉크색의 둥근 천, 크림색 태양 장치가 있음
+site.brandmerch.aroundclothoninkwiththe = 잉크색의 둥근 천, 크림색 태양 계기가 있음
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }도안.{ $slot-2 } 모든 모양을 윤곽선으로 바꾸고 편집 가능한 글자가 없는 벡터 도안을 보내세요. 배경이 가장자리까지 이어지는 곳에는 도련을 추가하세요. 1/8 in부터 시작하면 좋아요.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }도안.{ $slot-2 } 모든 모양을 윤곽선으로 바꾸고 편집 가능한 글자가 없는 벡터 도안을 보내세요. 바탕이 가장자리까지 이어지는 곳에는 도련을 추가하세요. 1/8 in부터 시작하면 좋아요.
 
 site.brandmerch.asetofthreemorningnoonand = 아침, 정오, 저녁의 세 개 한 벌이에요. 머그잔마다 그 시각의 로고가 크게 놓이고 머그잔의 가장자리에서 잘려요.
 
@@ -330,7 +330,7 @@ site.brandmerch.pocketcream = 포켓용, 크림색
 
 site.brandmerch.print = 인쇄
 
-site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }시안.{ $slot-2 } 무엇이든 만들기 전에 디지털 시안을 요청하고, 실제 물건 위에서 확인하세요. 크기, 위치, 16진수 값과 비교한 색상, 가장자리를 보세요.
+site.brandmerch.proofsaskforadigitalproofbefore = { $slot-1 }시안.{ $slot-2 } 제작하기 전에 디지털 시안을 요청하고, 실제 물건 위에서 확인하세요. 크기, 위치, 16진수 값과 비교한 색상, 가장자리를 보세요.
 
 site.brandmerch.roundink = 둥근 모양, 잉크색
 
@@ -368,13 +368,13 @@ site.brandmerch.thenoonmugthelogohighin = 정오 머그잔: 가운데 위쪽에 
 
 site.brandmerch.thephonecase = 휴대전화 케이스
 
-site.brandmerch.theroundclothcarriesthesolarinstrument = 둥근 천에는 잉크색 위에 크림색으로 태양 장치를 넣어요. 포켓용 천에는 오전 중반의 로고가 왼쪽 위에서 떠오르고, 오른쪽 아래에 { $slot-1 } 글자가 있어요. 정사각형 천에는 크림색이나 잉크색 위에, 가장자리에서 약 0.4 in 떨어진 오른쪽 아래에 세로 로고 조합을 넣어요.
+site.brandmerch.theroundclothcarriesthesolarinstrument = 둥근 천에는 잉크색 위에 크림색으로 태양 계기를 넣어요. 포켓용 천에는 오전 중반의 로고가 왼쪽 위에서 떠오르고, 오른쪽 아래에 { $slot-1 } 글자가 있어요. 정사각형 천에는 크림색이나 잉크색 위에, 가장자리에서 약 0.4 in 떨어진 오른쪽 아래에 세로 로고 조합을 넣어요.
 
-site.brandmerch.thesolarinstrument = 태양 장치
+site.brandmerch.thesolarinstrument = 태양 계기
 
-site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }태양 장치{ $slot-2 }는 12 × 16 in 판에서 1.1 mm 선으로 시작해요. 공정에 더 굵은 선이 필요하면 인쇄용 굵기인 2 mm에서 시작하고, 그림 전체를 물건에 맞춰 크기를 조절하세요.
+site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }태양 계기{ $slot-2 }는 12 × 16 in 판에서 1.1 mm 선으로 시작해요. 공정에 더 굵은 선이 필요하면 인쇄용 굵기인 2 mm에서 시작하고, 그림 전체를 물건에 맞춰 크기를 조절하세요.
 
-site.brandmerch.thesolarinstrumenttee = 태양 장치 티셔츠
+site.brandmerch.thesolarinstrumenttee = 태양 계기 티셔츠
 
 site.brandmerch.thestackedlockupontilecreambelow = tile cream 위의 세로 로고 조합, 끈을 끼우는 구멍 아래에 있음. 다이컷은 하지 않음.
 
@@ -384,7 +384,7 @@ site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }옅은 색은 단색�
 
 site.brandmerch.totes = 토트백
 
-site.brandmerch.twooptionsbothrightthesolarinstrument = 두 가지 방법이 있고, 둘 다 맞아요. 카메라를 피해 아래쪽 절반에 태양 장치를 넣거나, 10:00의 로고를 크게 놓고 가장자리에서 잘리게 해요.
+site.brandmerch.twooptionsbothrightthesolarinstrument = 두 가지 방법이 있고, 둘 다 맞아요. 카메라를 피해 아래쪽 절반에 태양 계기를 넣거나, 10:00의 로고를 크게 놓고 가장자리에서 잘리게 해요.
 
 site.brandscript.copied = 복사됨
 
@@ -432,13 +432,13 @@ site.brandstickers.cutbody = 파일에는 별도의 재단 경로가 없어요. 
 
 site.brandstickers.description = 어떤 인쇄소에서든 쓸 수 있는 { $slot-1 } 스티커 파일: 앱 아이콘, QR 코드, 로고, 로고 조합이며, 각각 주문 양식에 붙여넣을 메모가 있어요. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
 
-site.brandstickers.downloadall = { $slot-1 }스티커 모두 다운로드{ $slot-2 }: 이 페이지에 있는 모든 스티커의 { $slot-3 } 및 { $slot-4 } 파일을 ZIP 하나로 받아요.
+site.brandstickers.downloadall = { $slot-1 }스티커 모두 다운로드{ $slot-2 }: 이 페이지에 있는 모든 스티커의 { $slot-3 } 및 { $slot-4 } 파일을 ZIP 하나에 담았어요.
 
 site.brandstickers.heading = 스티커
 
 site.brandstickers.lede = 어떤 인쇄소에서든 바로 쓸 수 있는 { $slot-1 } 스티커 전부예요. 하나를 골라 파일을 다운로드하고, 메모를 주문 양식에 붙여넣으세요. 메모는 인쇄소가 기본적으로 잘못하기 쉬운 것을 다뤄요. 추가된 흰 테두리, 재단선, 투명 스티커 아래의 흰색 잉크예요.
 
-site.brandstickers.llms = [스티커]({ $slot-1 } { $slot-2 } 스티커의 인쇄용 파일, 각각 인쇄소 주문 양식에 붙여넣을 메모 포함
+site.brandstickers.llms = [스티커]({ $slot-1 } { $slot-2 } 스티커의 인쇄용 파일, 각각 인쇄소 주문 양식에 붙여넣을 메모 포함.
 
 site.brandstickers.lockupalt = 투명 비닐에 인쇄한 { $slot-1 } 로고 조합 스티커: { $slot-2 } 위에 놓은 로고
 
@@ -474,7 +474,7 @@ site.brandstickers.logoline = 투명 비닐 위의 빛살과 열린 고리예요
 
 site.brandstickers.logoname = 로고, 투명
 
-site.brandstickers.logonote = 투명 스티커이고, 모양을 따라 재단해 주세요. 어떤 표면에서도 금색과 주황색이 선명하도록 로고 전체 아래에 흰색 잉크 층을 인쇄해 주세요. 투명 재질에 흰색 잉크를 쓸 수 없으면 흰색 잉크 없이 인쇄하고 시안에 적어 주세요.
+site.brandstickers.logonote = 투명 스티커예요. 모양을 따라 재단해 주세요. 어떤 표면에서도 금색과 주황색이 선명하도록 로고 전체 아래에 흰색 잉크 층을 인쇄해 주세요. 투명 재질에 흰색 잉크를 쓸 수 없으면 흰색 잉크 없이 인쇄하고 시안에 적어 주세요.
 
 site.brandstickers.logospec = 높이 2 in · 투명 비닐 · 모양을 따라 재단
 
@@ -484,7 +484,7 @@ site.brandstickers.logowhiteline = 전부 흰색, 어두운 표면용.
 
 site.brandstickers.logowhitename = 로고, 흰색
 
-site.brandstickers.logowhitenote = 투명 스티커이고, 모양을 따라 재단해 주세요. 도안은 전부 흰색이니 흰색 잉크로 인쇄해 주세요.
+site.brandstickers.logowhitenote = 투명 스티커예요. 모양을 따라 재단해 주세요. 도안은 전부 흰색이니 흰색 잉크로 인쇄해 주세요.
 
 site.brandstickers.mixedheading = 여러 종류를 함께 주문할 때 쓰는 메모 하나
 
@@ -536,7 +536,7 @@ site.brandstickers.qrnote = 도안의 가장자리를 따라 꽉 차게 재단�
 
 site.brandstickers.qrspec = 2 × 2 in · 가장자리를 따라 재단 · 0.8 in(2 cm) 이상
 
-site.brandstickers.qrwhitealt = { $slot-1 } QR 코드 스티커, 흰색 배경. { $slot-2 } 주소를 열어요
+site.brandstickers.qrwhitealt = { $slot-1 } QR 코드 스티커, 흰색 바탕. { $slot-2 } 주소를 열어요
 
 site.brandstickers.qrwhiteline = 순백색 표면에만 쓰세요. 다른 곳에는 모두 크림색 버전을 쓰세요.
 
@@ -650,7 +650,7 @@ site.custodybrowser.removedfromthephone = 휴대전화에서 제거됨
 
 site.custodybrowser.screen1405to1410 = 화면, 14:05~14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = 휴대전화가 자신의 사본을 다시 확인한 다음, 내 저널이 보관하고 있는 두 개를 제거해요. 화면 파일은 남아 있다가 나중에 다시 가요.
+site.custodybrowser.thephonechecksitsowncopiesagain = 휴대전화가 자신의 사본을 다시 확인한 다음, 내 저널이 보관하고 있는 두 개는 휴대전화에서 제거해요. 화면 파일은 남아 있다가 나중에 다시 가요.
 
 site.custodybrowser.whereyouwere1405to14 = 있던 곳, 14:05~14:10
 
@@ -664,9 +664,9 @@ site.daygroundplayground.afternoon = 오후
 
 site.daygroundplayground.night = 밤
 
-site.daygroundplayground.rightnowbyyourclockclocktextm = 지금 내 시계로 { $slot-1 }, 밤이에요. 로고는 { $slot-2 } 새벽까지 보이지 않아요.
+site.daygroundplayground.rightnowbyyourclockclocktextm = 지금 내 시계로 { $slot-1 }, 밤이에요. 로고는 새벽 { $slot-2 }까지 보이지 않아요.
 
-site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = 지금 내 시계로 { $slot-1 }, { $slot-2 }. 로고는 길의 { $slot-3 }%를 지났어요.
+site.daygroundplayground.rightnowbyyourclockclocktextmxd97d5693 = 지금 내 시계로 { $slot-1 }, { $slot-2 }. 로고는 경로의 { $slot-3 }%를 지났어요.
 
 site.daygroundspec.abandthatwouldsitonthe = **드러난 바탕 위에 놓일 띠**는 자체 색의 불투명 패널을 써요.
 
@@ -762,7 +762,7 @@ site.daygroundspec.everylabelonthelightnightclears = 라이트의 밤에 놓인 
 
 site.daygroundspec.everynumberandeveryformulainthe = 만드는 데 필요한 순서대로 정리한 모든 숫자와 모든 공식이에요. 계산 예시 수치는 { $slot-1 } 파일로 계산했고, 같은 수치가 { $slot-2 } 파일에 있어요.
 
-site.daygroundspec.everythingsolarstaysonthewholeminute = **태양에 관한 모든 것은 정각 분 단위를 지켜요:** 로고, 바탕, 빛, 별, 끝별, 오로라, 장노출이에요. 유성우의 움직이는 빛줄기만 소수 단위의 별도 시각을 읽어요. 그래서 다시 시작할 때 빛줄기가 늦어지거나 다시 재생되지 않고, 첫 빛줄기가 다음 1분 틱 전에 끝나는 유성우도 빠짐없이 그려져요.
+site.daygroundspec.everythingsolarstaysonthewholeminute = **태양에 관한 모든 것은 정각 분 단위를 지켜요:** 로고, 바탕, 빛, 별, 끝별, 오로라, 장노출이에요. 유성우의 움직이는 빛줄기만 소수 단위의 별도 시각을 읽어요. 그래서 재개될 때 빛줄기가 늦어지거나 다시 재생되지 않고, 첫 빛줄기가 다음 1분 틱 전에 끝나는 유성우도 빠짐없이 그려져요.
 
 site.daygroundspec.flooropacity0 = | **최소 불투명도** | **0** | |
 
@@ -780,13 +780,13 @@ site.daygroundspec.halocolorgoldffcc33 = | **후광 색상** | 금색 { $slot-1 
 
 site.daygroundspec.haloradiusrrthesuns = | **후광 반지름** | **φ × R** (R = 태양의 끝 반지름) | φ 사다리에서 한 단 위 |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **숨겨진 작업은 멈춰요.** 숨겨진 브라우저 문서나 스크롤되어 화면 밖으로 나간 하늘은 호스트의 1분 간격 타이머를 포함해 타이머, 애니메이션 프레임, 캔버스 작업을 전혀 실행하지 않아요. 다시 보이면 현재 시각을 읽어요. 네이티브 렌더러는 장면과 렌더러 자체의 표시 상태를 따르고(mac에서는 키보드 포커스가 아니라 윈도우의 가림과 최소화, 휴대전화와 { $slot-1 }에서는 백그라운드 상태. 워치의 비활성 상시표시는 보이는 것으로 치고, 워치의 백그라운드는 그렇지 않음), 시스템의 동작 줄이기와 저전력 신호도 따라요.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **숨겨진 작업은 멈춰요.** 숨겨진 브라우저 문서나 스크롤되어 화면 밖으로 나간 하늘은 호스트의 1분 간격 타이머를 포함해 타이머, 애니메이션 프레임, 캔버스 작업을 전혀 실행하지 않아요. 다시 보이면 현재 시각을 읽어요. 네이티브 렌더러는 장면과 렌더러 자체의 표시 상태를 따르고(mac에서는 키보드 포커스가 아니라 창의 가림과 최소화, 휴대전화와 { $slot-1 }에서는 백그라운드 상태. 워치의 비활성 상시표시는 보이는 것으로 치고, 워치의 백그라운드는 그렇지 않음), 시스템의 동작 줄이기와 저전력 신호도 따라요.
 
 site.daygroundspec.insidethetruedarkwindownoglow = 한밤 구간 안에서는 빛을 그리지 않고, 바탕은 한밤 바탕이에요.
 
 site.daygroundspec.insidethewindoww0 = **한밤 구간 안:** { $slot-1 }.
 
-site.daygroundspec.inthelongexposureatrailappears = 장노출에서는 빛줄기가 떨어지는 분이 시작될 때 궤적이 나타나고, 10분이 끝나면 모든 궤적이 사라져요. 다시 시작할 때 빛줄기가 늦어지거나 다시 재생되지 않아요.
+site.daygroundspec.inthelongexposureatrailappears = 장노출에서는 빛줄기가 떨어지는 분이 시작될 때 궤적이 나타나고, 10분이 끝나면 모든 궤적이 사라져요. 재개될 때 빛줄기가 늦어지거나 다시 재생되지 않아요.
 
 site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios, ipados, watchos(SwiftUI).** { $slot-1 } 뷰로 { $slot-2 } 뷰, 또는 로고의 기하 구조로 만든 { $slot-3 } 도형을 움직여요(래스터로 바꾼 { $slot-4 } 파일이 아니라 경로 데이터를 포함하세요). 자르기는 컨테이너가 해요. 바탕은 코드에서 공식을 써서 OKLab으로 섞고, sRGB로 섞는 { $slot-5 } 메서드는 쓰지 마세요. { $slot-6 } 값을 읽고, dayground를 위해 { $slot-7 } 수정자를 쓰지 마세요. 위치: 1단계이거나 없음이며, 어떤 허용 상태에서도 dayground를 위해 { $slot-8 } 요청이나 읽기를 하지 않아요. 시간대는 { $slot-9 } 값에서 가져와요(§ 5, 2단계). 일출 방정식은 Swift로 약 40줄이에요.
 
@@ -802,7 +802,7 @@ site.daygroundspec.levelsradii1751381 = | **등급** | 반지름 1.75 · 1.38 ·
 
 site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **라이트** | surface cream { $slot-1 } | **{ $slot-2 }**: 크림색을 톤 { $slot-3 } 쪽으로 0.70 섞은 다음, { $slot-4 } 쪽으로 0.30(OKLab) · L 0.72 | **{ $slot-5 }**: 톤 { $slot-6 } 색을 { $slot-7 } 쪽으로 0.45 섞음 · L 0.61 | 잉크색은 밤에 7.0:1, 한밤에 **4.4985:1** (§ 9) |
 
-site.daygroundspec.macthesameswiftrendererasthe = **mac.** 휴대전화와 같은 Swift 렌더러이며, 설정 화면 뒤에 있어요. 표시 상태는 키보드 포커스가 아니라 윈도우의 가림과 최소화를 따라요.
+site.daygroundspec.macthesameswiftrendererasthe = **mac.** 휴대전화와 같은 Swift 렌더러이며, 설정 화면 뒤에 있어요. 표시 상태는 키보드 포커스가 아니라 창의 가림과 최소화를 따라요.
 
 site.daygroundspec.marksvghttpssolstoneappbrandassets = [mark.{ $slot-1 }]({ $slot-2 } 로고
 
@@ -854,7 +854,7 @@ site.daygroundspec.nothingreactstothedaygroundnoshadows = dayground에는 **아�
 
 site.daygroundspec.notsurejustasktheresa = 잘 모르겠나요? 그냥 물어보세요. 문의 양식은 여기에 있어요: [solpbc.org/contact]({ $slot-1 }
 
-site.daygroundspec.oneextendedminuteaxisaboveabout64 = **길게 이어지는 하나의 분 축.** 북위 약 64°보다 위에서는 여름의 일몰이 현지 자정을 넘기고, 분을 1440으로 나눈 나머지로 반환하는 일출 방정식은 그 값을 일출보다 *작게* 돌려줘요. 그 값을 이월하세요: { $slot-1 }. 그다음, 이월한 해 질 녘보다 앞에 오는 시계의 분을 같은 축에서 읽으세요: { $slot-2 }. 00:30 전의 일출(자정 전의 새벽)에는 반대로 하세요: { $slot-3 }. 아래의 모든 것(t, night, w, 한밤 구간)은 이 축에서 계산해요.
+site.daygroundspec.oneextendedminuteaxisaboveabout64 = **길게 이어지는 하나의 분 축.** 위도 약 64° 이상에서는 여름의 일몰이 현지 자정을 넘기고, 분을 1440으로 나눈 나머지로 반환하는 일출 방정식은 그 값을 일출보다 *작게* 돌려줘요. 그 값을 이월하세요: { $slot-1 }. 그다음, 이월한 해 질 녘보다 앞에 오는 시계의 분을 같은 축에서 읽으세요: { $slot-2 }. 00:30 전의 일출(자정 전의 새벽)에는 반대로 하세요: { $slot-3 }. 아래의 모든 것(t, night, w, 한밤 구간)은 이 축에서 계산해요.
 
 site.daygroundspec.onelayeronepathonegradientthe = 레이어 하나, 경로 하나, 그라데이션 하나. 로고는 채운 경로 하나와 선으로 그린 원 하나예요. 합성을 지원하는 플랫폼에서는 정적 이미지 하나를 확대하고 옮겨요.
 
@@ -904,11 +904,11 @@ site.daygroundspec.theandroidwatchthelongexposurewhile = | **{ $slot-1 } 워치*
 
 site.daygroundspec.theappearanceequalsthesystemsat = **화면 모드는 매 분 시스템의 것과 같아요.** 정오와 자정에 기기의 설정을 바꿔 보면 바탕이 1분 안에 따라와요. dayground의 어떤 것도 화면 모드를 설정하지 않아요.
 
-site.daygroundspec.theappiconalockupinthe = **앱 아이콘, 내비게이션의 로고 조합, 작은 상태 로고**는 그대로 있어요. dayground는 그 표면의 유일한 그래픽이고, 콘텐츠 안의 작은 로고 하나는 여기에 어긋나지 않아요. 두 번째 dayground는 절대 없어요. 표면 하나에 하루 하나예요.
+site.daygroundspec.theappiconalockupinthe = **앱 아이콘, 탐색 영역의 로고 조합, 작은 상태 로고**는 그대로 있어요. dayground는 그 표면의 유일한 그래픽이고, 콘텐츠 안의 작은 로고 하나는 여기에 어긋나지 않아요. 두 번째 dayground는 절대 없어요. 표면 하나에 하루 하나예요.
 
 site.daygroundspec.theapplewatchalwaysdrawsthedayground = { $slot-1 } 화면은 언제나 dayground를 그려요. 손목을 든 동안에는 0.20의 로고가 있는 다크 행, 내린 동안에는 검은색 위에 0.50으로 놓인 다크 행의 로고예요. 텍스트는 받침 위에만 놓여요.
 
-site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** dayground는 언제나 워치의 배경이에요. 손목을 들면 0.20의 로고가 있는 다크 행이에요(§ 9a). 손목을 내리면 검은색 위에 0.50으로 놓인 다크 행의 로고이고, 위에 콘텐츠가 없어요. 호스트는 장면이 살아 있는 동안 계속 마운트되어 있어서, 손목을 내려도 그리는 방식만 바뀌어요. 밤은 워치에도 와요. 손목을 들면 휴대전화에서처럼 그리고(§ 10a), 손목을 내리면 장노출 옆에 1분에 한 번 바뀌는 오로라를 더해요. watchos에는 Core Image가 없어서, 워치의 오로라 흐림 효과는 위치를 조금씩 옮겨 아홉 번 더해 그린 것이에요. 워치의 텍스트는 받침 위에만 놓여요. 컨트롤에는 시스템 유리, 세부사항 패널 뒤에는 표준 소재를 써요.
+site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** dayground는 언제나 워치의 배경이에요. 손목을 들면 0.20의 로고가 있는 다크 행이에요(§ 9a). 손목을 내리면 검은색 위에 0.50으로 놓인 다크 행의 로고이고, 위에 콘텐츠가 없어요. 호스트는 장면이 살아 있는 동안 계속 마운트되어 있어서, 손목을 내려도 그리는 방식만 바뀌어요. 밤은 워치에도 와요. 손목을 들면 휴대전화에서처럼 그리고(§ 10a), 손목을 내리면 장노출 옆에 1분에 한 번 바뀌는 오로라를 더해요. watchos에는 Core Image가 없어서, 워치의 오로라 흐림 효과는 위치를 조금씩 옮겨 아홉 번 더해 그린 것이에요. 워치의 텍스트는 받침 위에만 놓여요. 컨트롤에는 시스템 유리, 세부 정보 패널 뒤에는 표준 소재를 써요.
 
 site.daygroundspec.theapplewatchwristdownthelong = | **{ $slot-1 }, 손목을 내림** | 검은색 위의 장노출 | 1분에 한 번 바뀜, 상시표시가 다시 그리는 주기(§ 11) |
 
@@ -958,7 +958,7 @@ site.daygroundspec.thelogoasdrawngoldffcc33beams = | **로고** | 그려진 그�
 
 site.daygroundspec.thelogoisdrawnwhile002 = 로고는 { $slot-1 } 동안 그리고(마지막 조각이 깔끔하게 나가도록 여유를 조금 뒀어요), 그 밖에는 그리지 않아요.
 
-site.daygroundspec.thelogomovesabout2pxa = 로고는 휴대전화에서 1분에 약 2 px씩 움직여요(휴대전화의 현은 약 13시간에 걸쳐 약 1550 px이에요). 위치는 **1분에 한 번**, 그리고 화면이 깨어나거나 다시 시작할 때, 시계나 시간대가 바뀔 때 다시 계산하세요. 연속 애니메이션도, 1분보다 짧은 타이머도 쓰지 마세요. (잠자기 후처럼) 다시 계산한 위치가 몇 픽셀 넘게 건너뛰면 300 ms의 부드러운 전환을 쓰세요.
+site.daygroundspec.thelogomovesabout2pxa = 로고는 휴대전화에서 1분에 약 2 px씩 움직여요(휴대전화의 현은 약 13시간에 걸쳐 약 1550 px이에요). 위치는 **1분에 한 번**, 그리고 깨어나거나 재개될 때, 시계나 시간대가 바뀔 때 다시 계산하세요. 연속 애니메이션도, 1분보다 짧은 타이머도 쓰지 마세요. (잠자기 후처럼) 다시 계산한 위치가 몇 픽셀 넘게 건너뛰면 300 ms의 부드러운 전환을 쓰세요.
 
 site.daygroundspec.thelongexposurewherestreaksdont = | **장노출** | 빛줄기가 움직이지 않는 곳(§ 10)에서는 궤적마다 0.42 × 알파의 멈춰 있는 0.9 px 가는 선. 분마다 그리므로 궤적은 빛줄기가 떨어지는 분이 시작될 때, 빛줄기가 떨어졌을 시각보다 최대 59초 먼저 나타나고, 10분이 끝나면 모두 사라짐. |
 
@@ -990,7 +990,7 @@ site.daygroundspec.thesolstonelogoisasunbehind = { $slot-1 } 로고는 태양이
 
 site.daygroundspec.thesunssizetheshorterside = | **태양의 크기** | **φ × 짧은 변**, 끝에서 끝까지(Ø) | φ = 1.6180339887 |
 
-site.daygroundspec.thesystemtimezonesreferencepointtzdb = **시스템 시간대의 기준점.** tzdb의 { $slot-1 } 파일은 주요 시간대 식별자마다 좌표를 제공해요({ $slot-2 } → 39.74° N, 104.98° W. tzdata 2026c에는 식별자 418개). { $slot-3 } 파일은 그 표를 포함하고 있고, 시간대의 지점에서 같은 일출 방정식을 계산해요. { $slot-5 } 파일이 아니라 { $slot-4 } 파일을 쓰세요. 뒤의 파일은 1970년부터 다른 시간대와 시각이 같았던 시간대를 모두 빼는데({ $slot-6 } 포함), 기기는 그 식별자를 보고해요. 한 시간대 안에서 이 방식으로 구한 일출은 실제와 약 한 시간 이내로 맞고, 30분의 박명이 그 차이를 흡수해요. 권한도, 요청 창도, 네트워크도 없어요.
+site.daygroundspec.thesystemtimezonesreferencepointtzdb = **시스템 시간대의 기준점.** tzdb의 { $slot-1 } 파일은 주요 시간대 식별자마다 좌표를 제공해요({ $slot-2 } → 39.74° N, 104.98° W. tzdata 2026c에는 식별자 418개). { $slot-3 } 파일은 그 표를 포함하고 있고, 시간대의 지점에서 같은 일출 방정식을 계산해요. { $slot-4 } 파일을 쓰고, { $slot-5 } 파일은 쓰지 마세요. 뒤의 파일은 1970년부터 다른 시간대와 시각이 같았던 시간대를 모두 빼는데({ $slot-6 } 포함), 기기는 그 식별자를 보고해요. 한 시간대 안에서 이 방식으로 구한 일출은 실제와 약 한 시간 이내로 맞고, 30분의 박명이 그 차이를 흡수해요. 권한도, 요청 창도, 네트워크도 없어요.
 
 site.daygroundspec.thetentipstenstarsatthe = | **열 개의 끝별** | 로고의 빛살 끝 각도(똑바로 위에서 36° 간격)에 있는 별 열 개, 반지름 { $slot-1 } (정오의 로고를 φ 한 단 작게 한 것), 중심은 정오의 태양이 있는 곳인 { $slot-2 }, 하늘과 함께 돎. 끝별마다 등급은 0 1 0 0 1 0 0 1 0 1. 반지름 { $slot-3 }, 알파 { $slot-4 }, 4.2 × r 크기와 0.14 × 알파의 부드러운 후광. { $slot-5 } 값이 0.3 → 0.65로 갈 때 서서히 나타남. 선은 없음. |
 
@@ -1016,7 +1016,7 @@ site.daygroundspec.warmthtowardthehorizonnonethelogo = | **지평선 쪽의 따�
 
 site.daygroundspec.webalayercoveringtheviewportfixed = **웹.** 뷰포트를 덮는 레이어를 스크롤해도 움직이지 않게 뷰포트에 고정하고, 로고는 P(t) − R에 놓인 크기 Ø의 상자 안에 넣어요. 자르기는 레이어의 { $slot-1 } 속성이 해요. 바탕은 빛 뒤에서 뷰포트를 채우고, 빛은 각각 § 7의 정지점을 쓰는 { $slot-2 } 배경을 가진 절대 위치 상자예요. { $slot-3 } 호출은 없어요. 60초 간격 타이머와 { $slot-4 } 리스너를 써요. 화면 모드는 실시간으로 읽는 { $slot-5 } 값이고, 페이지 자체의 어두운 색도 시계가 아니라 같은 쿼리를 따라요. 밤에는 후광과 로고 사이에 { $slot-6 } 레이어 둘을 더해요. 분마다 다시 그리는 멈춰 있는 하늘과, 움직이는 빛줄기를 위한 레이어이며, 브라우저에서 뒤의 것은 비어 있어요(§ 10a). 하늘이 숨겨지거나 화면 밖에 있으면({ $slot-7 }, { $slot-8 }) 둘 다 멈추고, 1분 간격 타이머도 멈춰요. 페이지 하나가 표면 하나예요. 뷰포트마다 로고는 하나예요.
 
-site.daygroundspec.whatitcostsandwhatisnt = **드는 비용과 측정하지 않은 것.** 밤은 렌더링을 조금, 정해진 한도 안에서 더하며, 0은 아니에요. 측정한 것: GPU를 끈 헤드리스 { $slot-1 }에서 화면에 보이는 60분 동안 메인 스레드 작업 시간이 약 0.02초에서 0.24~0.27초가 됐고, 숨겨진 180초 동안에는 간격 타이머, 애니메이션 프레임, 캔버스 지우기가 0번 실행됐어요. 태양시 자정의 전체 mac 배경을 새로 그리는 데는 개발용 컴퓨터의 화면 밖 렌더링에서 CPU 시간 중앙값이 배율 1에서 약 20 ms, retina에서 36 ms였어요. **배터리 사용량, OS 깨우기, GPU 활동, 앱의 에너지 영향, 워치의 상시표시 전력은 측정하지 않았어요.** 그래서 밤의 에너지 수치는 없고, 여기 있는 어떤 내용도 비용이 들지 않는다고 말하지 않아요.
+site.daygroundspec.whatitcostsandwhatisnt = **드는 비용과 측정하지 않은 것.** 밤은 렌더링을 조금, 정해진 한도 안에서 더하며, 0은 아니에요. 측정한 것: GPU를 끈 헤드리스 { $slot-1 }에서 화면에 보이는 60분 동안 메인 스레드 작업 시간이 약 0.02초에서 0.24~0.27초가 됐고, 숨겨진 180초 동안에는 간격 타이머, 애니메이션 프레임, 캔버스 지우기가 0회 실행됐어요. 태양시 자정의 전체 mac 배경을 새로 그리는 데는 개발용 컴퓨터의 화면 밖 렌더링에서 CPU 시간 중앙값이 배율 1에서 약 20 ms, retina에서 36 ms였어요. **배터리 사용량, OS 깨우기, GPU 활동, 앱의 에너지 영향, 워치의 상시표시 전력은 측정하지 않았어요.** 그래서 밤의 에너지 수치는 없고, 여기 있는 어떤 내용도 비용이 들지 않는다고 말하지 않아요.
 
 site.daygroundspec.whenstarvisibilityissnight1 = **시점.** 별의 표시 정도는 { $slot-1 }이므로(§ 4, § 4a), 모서리의 빛이 꺼지는 만큼 하늘이 나와요. 밤의 진행 { $slot-2 } 값은 해 질 녘의 0에서 다음 새벽의 1까지 가고(½이 태양시 자정), { $slot-3 }이며 자정을 넘어 이어져요. 낮에는 밤에 관한 어떤 것도 계산하거나 그리지 않아요.
 
@@ -1180,11 +1180,11 @@ site.featuresdevices.fromthemenubarorashortcut = 메뉴 막대나 단축키로, 
 
 site.featuresdevices.fromthenotificationorawidget = 알림이나 위젯에서.
 
-site.featuresdevices.fromthetrayorahotkeyit = 트레이나 단축키로. 다시 시작해도 유지돼요.
+site.featuresdevices.fromthetrayorahotkeyit = 알림 영역이나 단축키로. 다시 시작해도 유지돼요.
 
 site.featuresdevices.fromthetraythecommandlineor = 트레이, 명령줄 또는 D-Bus로. 다시 시작해도 유지돼요.
 
-site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 }, 또는 { $slot-2 }에서 받은 서명된 APK.
+site.featuresdevices.googleplayorasignedapkfrom = { $slot-1 }, 또는 { $slot-2 }에서 다운로드한 서명된 APK.
 
 site.featuresdevices.googleplayorsignedapk = { $slot-1 }, 또는 서명된 APK
 
@@ -1302,7 +1302,7 @@ site.featuresdevices.theappsownnoticesshownon = PC에 표시되는 앱 자체 �
 
 site.featuresdevices.theappstore = { $slot-1 }.
 
-site.featuresdevices.thekeyadeviceusestoreach = 페어링하는 기기마다 내 저널에 연결하는 자신만의 키를 받아요.
+site.featuresdevices.thekeyadeviceusestoreach = 페어링하는 기기마다 내 저널에 연결하는 고유한 키를 받아요.
 
 site.featuresdevices.themicrophone = 마이크.
 
@@ -1322,13 +1322,13 @@ site.featuresdevices.tmuxintheapp = tmux, 앱에서
 
 site.featuresdevices.traycommandlinedbusholds = 트레이, 명령줄, D-Bus; 유지됨
 
-site.featuresdevices.trayhotkeyholds = 트레이, 단축키; 유지됨
+site.featuresdevices.trayhotkeyholds = 알림 영역, 단축키; 유지됨
 
 site.featuresdevices.updates = 업데이트
 
 site.featuresdevices.whereasystemletsanapptell = 앱이 시크릿 창을 구별할 수 있는 시스템에서는 { $slot-1 }이 그 기능을 사용해요.
 
-site.featuresdevices.wherethesystemallowsitwhatyou = 시스템이 허용하는 곳에서는, 제외한 것은 무엇이든 저장되기 전에 제외돼요.
+site.featuresdevices.wherethesystemallowsitwhatyou = 시스템이 허용하는 곳에서는, 어떤 것도 저장되기 전에 제외한 항목이 제외돼요.
 
 site.featuresdevices.windowsforyouraccount = { $slot-1 }, 내 계정용
 
