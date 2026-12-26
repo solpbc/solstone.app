@@ -550,7 +550,7 @@ site.download.linuxappguide = panduan aplikasi { $slot-1 }
 
 site.download.onyourphoneortabletsolstoneon = di ponsel atau tablet? { $slot-1 }{ $slot-2 } di ponsel atau tablet Anda →{ $slot-3 }
 
-site.download.pair = dapatkan aplikasi ponsel dan aplikasi wear os keduanya dari Google Play, atau dapatkan keduanya langsung dari kami.
+site.download.pair = dapatkan baik aplikasi ponsel maupun aplikasi wear os dari Google Play, atau dapatkan keduanya langsung dari kami.
 
 site.download.signedbysolpbcminisignandopenpgp = ditandatangani oleh { $slot-1 } ({ $slot-2 } dan OpenPGP), diperiksa oleh install.sh, apt, dnf, dan zypper
 
@@ -1390,7 +1390,7 @@ site.install.anapplesiliconmacm1ornewer = mac apple silicon (M1 atau lebih baru)
 
 site.install.androidpermissions = kalender, berbagi layar, dan izin lainnya
 
-site.install.chatgpt = setelah penyiapan, buka pemikiran di jurnal Anda dan masuk untuk menggunakan paket ChatGPT Anda. komputer Anda mengirimkan langsung ke OpenAI materi yang perlu diproses. menghubungkan ChatGPT sebagai agen adalah pilihan terpisah.
+site.install.chatgpt = setelah penyiapan, buka halaman pemikiran di jurnal Anda dan masuk untuk menggunakan paket ChatGPT Anda. komputer Anda mengirim materi yang perlu diproses langsung ke OpenAI. menghubungkan ChatGPT sebagai agen adalah pilihan terpisah.
 
 site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 
@@ -1676,7 +1676,7 @@ site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = untuk menginstal
 
 site.pagedownloadjournalwindows.afteritinstalls = setelah terinstal
 
-site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = setelah penginstalan, buka jendela terminal baru dan jalankan { $slot-1 }. perintah itu memulai jurnal Anda. selesaikan penyiapan di browser Anda.
+site.pagedownloadjournalwindows.afteritinstallssolstonejournalsetupin = setelah instalasi, buka jendela terminal baru dan jalankan { $slot-1 }. perintah itu memulai jurnal Anda. selesaikan penyiapan di browser Anda.
 
 site.pagedownloadjournalwindows.beforeyoudownload = sebelum mengunduh
 
