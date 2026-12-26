@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: transparencyFieldLabels",
+  "context": "Cancellation record. A yes or no follows this label to say whether the subscription ended on the day the owner cancelled, even if the record is read later. A same-day end does not necessarily mean the owner cancelled for a serious reason.",
   "surfaces": [
     "account"
   ],

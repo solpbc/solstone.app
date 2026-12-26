@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: transparencyFieldLabels",
+  "context": "Cancellation record. A yes or no follows this label to say whether the owner cancelled for a serious reason. The reason itself is not shown here. This choice does not tell you when the subscription ended.",
   "surfaces": [
     "account"
   ],

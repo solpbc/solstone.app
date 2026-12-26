@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: transparencyFieldLabels",
+  "context": "Cancellation record. A date follows this label when the cancellation summary showed a withdrawal period. It is the date that period opened, not its duration or deadline.",
   "surfaces": [
     "account"
   ],
