@@ -50,7 +50,7 @@ site.branddayground.thewatchhasnolightmodeso = 워치에는 라이트 모드가 
 
 site.branddayground.timeofday = 하루 중 시각
 
-site.branddayground.tryitdragthroughadayswitch = 직접 해 보세요. 끌어서 하루를 지나가고, 화면을 바꾸고, 라이트와 다크를 전환하고, 장소와 날짜를 골라 보세요.
+site.branddayground.tryitdragthroughadayswitch = 직접 해 보세요. 끌어서 하루의 시간을 움직이고, 화면을 바꾸고, 라이트와 다크를 전환하고, 장소와 날짜를 골라 보세요.
 
 site.branddayground.usingthedayground = dayground 사용하기
 
@@ -118,7 +118,7 @@ site.brandlogo.fiveconcentricradiidescribetheselectedsilhouette = 중심이 같�
 
 site.brandlogo.fiveradiusconstructionfield = 반지름 다섯 개로 된 작도 면
 
-site.brandlogo.geometryselected20260815downloadsha256 = 도형 선정 · 2026-08-15{ $slot-1 }{ $slot-2 } 다운로드 ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }설명 자료 제작 · 2026-08-17 · 선정한 도형을 그대로 포함
+site.brandlogo.geometryselected20260815downloadsha256 = 도형 선정 · 2026-08-15{ $slot-1 }다운로드 파일 { $slot-2 } ·{ $slot-3 }0b2d956e62d94bb9fd2f116319c44352{ $slot-4 }06895a43717d78297da9b1ba51777e43{ $slot-5 }설명 자료 제작 · 2026-08-17 · 선정한 도형을 그대로 포함
 
 site.brandlogo.goldhue45 = 금색 · 색상각 45°
 
@@ -412,7 +412,7 @@ site.brandsystem.howthelogoitselfisbuilt = 로고 자체가 만들어진 방식
 
 site.brandsystem.inks = 잉크
 
-site.brandsystem.insidefulldose = 안쪽: 면
+site.brandsystem.insidefulldose = 안쪽: 면으로 채워
 
 site.brandsystem.inthelogoandthefieldangles = 로고와 배경 면에서 각도는 36°이거나 그것을 반씩 나눈 18°, 9°, 4.5°이고, 모든 직선은 18°, 54°, 90°, 126°, 162°의 다섯 방향 중 하나를 따라가요. 30°, 45°, 60°에는 아무것도 놓이지 않아요.
 
@@ -436,7 +436,7 @@ site.brandsystem.numbers = 숫자
 
 site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }물건에서는{ $slot-2 } 선이 빛살 끝에서 약 3 mm 지난 곳에서 멈춰요. 이 값은 출발점이고, 실물에 맞춰 조절해요. 자리를 만들려고 무늬에 구멍을 내지는 않아요.
 
-site.brandsystem.onanobjectthesolarinstrumentclose = 물건에서: 가까이서 본 태양 장치. 선이 로고의 빛살 끝을 막 지난 곳에서 멈춤
+site.brandsystem.onanobjectthesolarinstrumentclose = 물건에서: 가까이서 본 태양 계기. 선이 로고의 빛살 끝을 막 지난 곳에서 멈춤
 
 site.brandsystem.onanobjectthewordcomesfrom = 물건에서 단어는 두 가지 로고 조합 중 하나를 윤곽선으로 가져와요. 글꼴로 입력하지 않아요. 언제나 소문자이고, 태그라인이나 다른 글꼴을 함께 쓰지 않아요. 어느 로고 조합을 어디에 쓰는지와 파일은 { $slot-1 }브랜드 페이지{ $slot-2 }에 있어요.
 
@@ -450,9 +450,9 @@ site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }물건 하나에 로고
 
 site.brandsystem.onscreenthehairlineisinkat = 화면에서 가는 선은 크림 위에서 30 % 잉크, 잉크 위에서 28 % 크림, 또는 온전한 금색이고, 1 px보다 가늘어지지 않아요. 인쇄할 때는 하나의 단색으로 바꾸고, 공정이 허용하는 것보다 가늘게 하지 않아요.
 
-site.brandsystem.ontheoutsideofanobjectthe = 물건의 바깥쪽에서 배경 면은 윤곽선뿐이고, 저희는 이것을 '선'이라고 불러요. 안감, 면지, 색을 뿌린 책장 가장자리 같은 안쪽에서는 어느 정도로든 색을 넣을 수 있어요. 좁은 마름모에는 금색, 넓은 마름모에는 주황색을 써요.
+site.brandsystem.ontheoutsideofanobjectthe = 물건의 바깥쪽에서 배경 면은 윤곽선뿐이고, 저희는 이것을 '선으로만'이라고 불러요. 안감, 면지, 색을 뿌린 책장 가장자리 같은 안쪽에서는 어느 정도로든 색을 넣을 수 있어요. 좁은 마름모에는 금색, 넓은 마름모에는 주황색을 써요.
 
-site.brandsystem.outsideconstructiondose = 바깥쪽: 선
+site.brandsystem.outsideconstructiondose = 바깥쪽: 선으로만
 
 site.brandsystem.physicalthingsstartonalightground = 실물은 밝은 바탕에서 시작하고, 소재에 어울릴 때는 잉크 바탕도 쓸 수 있어요. 복사할 16진수 색상 값은 { $slot-1 }브랜드 페이지{ $slot-2 }에 있어요.
 
@@ -470,17 +470,17 @@ site.brandsystem.thebrandsystemsolstone = 브랜드 시스템 · { $slot-1 }
 
 site.brandsystem.thedrawing = 그림
 
-site.brandsystem.thedrawingthesolarinstrument = 그림: 태양 장치
+site.brandsystem.thedrawingthesolarinstrument = 그림: 태양 계기
 
 site.brandsystem.thefield = 배경 면
 
 site.brandsystem.thefieldatconstructiondoseinkoutlines = 선으로만 나타낸 배경 면: 좁은 마름모와 넓은 마름모의 잉크 윤곽선, 채움 없음
 
-site.brandsystem.thefieldatfulldosethesame = 색을 채운 배경 면: 같은 마름모 중 일부는 금색, 일부는 주황색으로 채움
+site.brandsystem.thefieldatfulldosethesame = 면으로 채운 배경 면: 같은 마름모 중 일부는 금색, 일부는 주황색으로 채움
 
 site.brandsystem.thefieldistheothergraphicit = 배경 면은 또 하나의 그래픽이에요. 로고 자체의 각도에서 나온 좁은 마름모와 넓은 마름모, 두 가지로 이루어져요. 이 마름모들을 변끼리 맞대어 결코 반복되지 않는 타일 배열로 놓고, 모든 변은 다섯 방향을 따라가요.
 
-site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }그래픽{ $slot-2 }은 { $slot-3 }태양 장치{ $slot-4 }이거나, 선으로만 나타낸 { $slot-5 }배경 면{ $slot-6 }이에요. 물건에 { $slot-7 }하루 중 시간대{ $slot-8 }별 로고가 들어가면, 로고가 곧 그 물건의 그래픽이기도 해요.
+site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }그래픽{ $slot-2 }은 { $slot-3 }태양 계기{ $slot-4 }거나, 선으로만 나타낸 { $slot-5 }배경 면{ $slot-6 }이에요. 물건에 { $slot-7 }하루 중 시간대{ $slot-8 }별 로고가 들어가면, 로고가 곧 그 물건의 그래픽이기도 해요.
 
 site.brandsystem.theline = 선
 
@@ -498,15 +498,15 @@ site.brandsystem.thesametermsaseverythingonthe = { $slot-1 }브랜드 페이지{
 
 site.brandsystem.thesevenradiiascirclesthefive = 일곱 반지름은 원으로, 다섯 방향은 선으로.
 
-site.brandsystem.thesolarinstrumentcreamlinesonink = 태양 장치: 잉크 위의 크림색 선, 하늘 한가운데의 로고
+site.brandsystem.thesolarinstrumentcreamlinesonink = 태양 계기: 잉크 위의 크림색 선, 하늘 한가운데의 로고
 
-site.brandsystem.thesolarinstrumentinklinesoncream = 태양 장치: 크림 위의 잉크색 선, 하늘 한가운데의 로고
+site.brandsystem.thesolarinstrumentinklinesoncream = 태양 계기: 크림 위의 잉크색 선, 하늘 한가운데의 로고
 
-site.brandsystem.thesolarinstrumentisachartof = 태양 장치는 한 해 동안 덴버 하늘에서 태양이 실제로 지나는 길을 그린 도표이고, 로고는 하늘의 꼭대기인 천정에 있어요.
+site.brandsystem.thesolarinstrumentisachartof = 태양 계기는 한 해 동안 덴버 하늘에서 태양이 실제로 지나는 길을 그린 도표이고, 로고는 하늘의 꼭대기인 천정에 있어요.
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 브랜드 시스템: 숫자, 색상과 바탕, 선 하나, 태양 장치, 배경 면, 하루 중 시간대별 로고, 단어와 글꼴. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
+site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 브랜드 시스템: 숫자, 색상과 바탕, 선 하나, 태양 계기, 배경 면, 하루 중 시간대별 로고, 단어와 글꼴. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
 
 site.brandsystem.thesystemisbuiltfromsevenradii = 이 시스템은 일곱 반지름과 각도 하나로 만들어져요. 앞의 다섯은 로고 자체의 반지름으로, 빛살이 13.5까지 닿는 단위에서 5.632, 6.5, 7.368, 9.118, 13.5예요. 나머지 둘인 13.5 × φ와 13.5 × φ²는 이를 페이지와 제품의 크기로 넓혀요.
 
@@ -544,7 +544,7 @@ site.download.checkitsourstrustsolstoneapp = sol pbc의 파일인지 확인하�
 
 site.download.companions = 워치와 브라우저 확장 프로그램
 
-site.download.linuxappguide = { $slot-1 } 앱 안내
+site.download.linuxappguide = { $slot-1 } 앱 가이드
 
 site.download.onyourphoneortabletsolstoneon = 휴대전화나 태블릿인가요? { $slot-1 }휴대전화나 태블릿에서 { $slot-2 } 사용하기 →{ $slot-3 }
 
@@ -646,7 +646,7 @@ site.features.apictureinthejournalwithits = 설명이 붙은 저널 속 사진
 
 site.features.applehealthouraandstravashownas = 들어온 그대로 보여 주는 Apple Health, Oura, { $slot-1 }, Garmin 데이터. 평균도 비교도 없어요.
 
-site.features.appsoutalt = { $slot-2 }용 { $slot-1 } 앱의 개인정보 보호 설정. Edge와 Firefox의 비공개 창 설정이 영어로 되어 있고, 비밀번호 관리자 앱이 기본으로 제외되어 있으며, 제목 키워드가 보임
+site.features.appsoutalt = { $slot-2 }용 { $slot-1 } 앱의 개인정보 보호 설정. 영어로 설정된 Edge와 Firefox의 시크릿 창 설정이 보이고, 비밀번호 관리자 앱이 기본으로 제외되어 있으며, 제목 키워드가 보임
 
 site.features.appsoutcap = 잘 알려진 비밀번호 관리자 앱은 처음부터 제외되어 있고, 실행 중인 앱이나 창 제목 키워드를 추가할 수 있어요.
 
@@ -708,13 +708,13 @@ site.features.codingsessionshead = Claude Code와 Codex 세션
 
 site.features.confidentialprocessingthatchecksbeforeitsends = 보내기 전에 확인하는 기밀 컴퓨팅{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = { $slot-1 }, 개인용 Outlook.com, Hotmail, Live, MSN 계정, 또는 다른 IMAP 메일함을 연결하면, 내가 쓴 이메일이 그 답장을 받은 메시지 옆에 나란히 들어와요. 내 저널은 메일함을 읽기 전용으로 읽고, 로그인과 동기화에는 sol pbc가 끼지 않으며, 어떤 메일을 가져올지 고르기 전에는 아무것도 들어오지 않아요. 메일함에서 삭제한 이메일은 내 저널에서도 사라져요.
+site.features.connectgmailoranotherimapmailbox = { $slot-1 }, 개인용 Outlook.com, Hotmail, Live, MSN 계정, 또는 다른 IMAP 메일함을 연결하면, 내가 쓴 이메일이 내가 답장한 메시지 옆에 나란히 들어와요. 내 저널은 메일함을 읽기 전용으로 읽고, 로그인과 동기화에는 sol pbc가 끼지 않으며, 어떤 메일을 가져올지 고르기 전에는 아무것도 들어오지 않아요. 메일함에서 삭제한 이메일은 내 저널에서도 사라져요.
 
 site.features.connectgranolawithyourownpersonalapi = { $slot-2 } Business와 Enterprise에 포함된 개인 API 키로 { $slot-1 }를 연결하세요. 회의가 전사문, 요약, 비공개 메모와 함께 들어오고, 새 회의와 수정된 회의도 한 시간 안에 따라 들어와요. 내 저널은 이 키를 { $slot-3 }에서 회의를 읽는 데에만 써요.
 
 site.features.deletearecordinganimportora = 녹음 파일이나 { $slot-1 }가져온 항목{ $slot-2 }, 시간 범위를 삭제하면 휴지통으로 이동해요. 시간 범위를 삭제하면 그때의 모든 것이 함께 이동해요. 내 저널은 남은 것을 바탕으로 활동과 그 날과 주의 정리 글을 다시 써요. mac과 { $slot-3 }에서는 휴지통에서 영구 삭제할 때 { $slot-4 }백업{ $slot-5 }에서도 제거할 수 있어서, 복원해도 되살아나지 않아요.
 
-site.features.deletingreacheswhatwasmadefromit = 삭제하면 그것으로 만든 것까지 사라져요{ $slot-1 }#{ $slot-2 }
+site.features.deletingreacheswhatwasmadefromit = 삭제하면 거기서 만든 것에도 반영돼요{ $slot-1 }#{ $slot-2 }
 
 site.features.doesitdothat = 이런 것도 되나요?
 
@@ -740,9 +740,9 @@ site.features.fixwhospokeorwhathappenedonce = 누가 말했는지나 무슨 일�
 
 site.features.folderalt = Finder에서 연 데모 저널 폴더: 날짜별 폴더, 스트림 디렉터리, 그리고 audio.flac, audio.jsonl, stream.json 파일
 
-site.features.foldercap = Finder에서 본 데모 저널의 하루: 디스크에 있는 날짜별 폴더와 공개 형식 파일.
+site.features.foldercap = Finder에서 본 데모 저널의 하루: 디스크에 있는 날짜별 폴더와 개방형 형식 파일.
 
-site.features.folderpeek = 저널에서 보기: Finder에서 연 데모 저널 폴더, 날짜별 디렉터리와 공개 형식 파일이 보임
+site.features.folderpeek = 저널에서 보기: Finder에서 연 데모 저널 폴더, 날짜별 디렉터리와 개방형 형식 파일이 보임
 
 site.features.foldersyouchoosecomein = 직접 고른 폴더가 들어와요{ $slot-1 }#{ $slot-2 }
 
@@ -808,7 +808,7 @@ site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }모든 플
 
 site.features.nothingissentuntilyousayit = 내 저널이 맞다고 하기 전에는 아무것도 보내지 않아요{ $slot-1 }#{ $slot-2 }
 
-site.features.obsidiannotescomeinontheirown = { $slot-1 } 메모가 스스로 들어와요{ $slot-2 }#{ $slot-3 }
+site.features.obsidiannotescomeinontheirown = { $slot-1 } 메모가 저절로 들어와요{ $slot-2 }#{ $slot-3 }
 
 site.features.offuntilyouturniton = 켜기 전까지는 꺼져 있어요.
 
@@ -950,7 +950,7 @@ site.features.streamingvideostepsaside = 스트리밍 동영상이 나오면 잠
 
 site.features.switchingjournalsneverloseswhatson = 저널을 바꿔도 기기에 있는 것은 결코 잃지 않아요{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = mac, windows, linux의 solstone 앱에서 내보내기 전체를 복사하지 않고 Google 테이크아웃 압축 파일의 사진을 가져오세요. 앱은 ZIP이나 TGZ 분할 파일 또는 압축을 푼 폴더를 옮기지 않고 그 자리에서 스캔하고, 내 저널은 직접 고른, 기억에 남는 사진만 가져와요. 내보내기 파일은 원래 자리에 그대로 남아 주된 사본이 돼요.
+site.features.takeoutphotosbody = mac, windows, linux의 solstone 앱에서 내보내기 전체를 복사하지 않고 Google 테이크아웃 압축 파일의 사진을 가져오세요. 앱은 ZIP이나 TGZ 분할 파일 또는 압축을 푼 폴더를 옮기지 않고 그 자리에서 스캔하고, 내 저널은 기억에 남는 사진만 골라 가져와요. 내보내기 파일은 원래 자리에 그대로 남아 주된 사본이 돼요.
 
 site.features.takeoutphotoshead = 그 자리에서 스캔하는 Google 테이크아웃 사진
 
@@ -1004,7 +1004,7 @@ site.features.theoneswedshowyoufirst = 먼저 보여 드리고 싶은 기능들,
 
 site.features.thescreenshotsyoutake = 내가 찍은 스크린샷{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = 여기에 보이는 화면은 sol pbc가 쓴 데모 저널의 실제 스크린샷이에요. 1595년 윌리엄 셰익스피어의 한 해를 2025년 날짜에 맞춰 담았어요. 알려졌거나 추정되는 그의 삶을 바탕으로 하고, 많은 세부를 채워 넣은 다큐드라마 형식이에요. { $slot-1 }저널 전체가 공개되어{ $slot-2 } 있어서, 이 화면들 뒤에 있는 날들을 읽어 볼 수 있어요.
+site.features.thescreensyoullseearereal = 여기에 보이는 화면은 sol pbc가 쓴 데모 저널의 실제 스크린샷이에요. 1595년 윌리엄 셰익스피어의 한 해를 2025년 날짜에 맞춰 담았어요. 알려졌거나 추정되는 그의 삶을 바탕으로 하고, 많은 세부 내용을 채워 넣은 다큐드라마 형식이에요. { $slot-1 }저널 전체가 공개되어{ $slot-2 } 있어서, 이 화면들 뒤에 있는 날들을 읽어 볼 수 있어요.
 
 site.features.thesolstoneappforlinuxtakesin = { $slot-2 }용 { $slot-1 } 앱은 내 데스크톱 세션만 받아요. 로그인 화면, 다른 계정, 원격 로그인은 결코 받지 않고, 받은 것은 모두 내 저널에 들어가요.
 
