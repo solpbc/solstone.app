@@ -1390,7 +1390,7 @@ site.install.anapplesiliconmacm1ornewer = mac apple silicon (M1 atau lebih baru)
 
 site.install.androidpermissions = kalender, berbagi layar, dan izin lainnya
 
-site.install.chatgpt = setelah penyiapan, buka halaman pemikiran di jurnal Anda dan masuk untuk menggunakan paket ChatGPT Anda. komputer Anda mengirim materi yang perlu diproses langsung ke OpenAI. menghubungkan ChatGPT sebagai agen adalah pilihan terpisah.
+site.install.chatgpt = setelah penyiapan, buka halaman pemikiran di jurnal Anda dan masuk untuk menggunakan paket ChatGPT Anda. materi yang perlu diproses dikirim oleh komputer Anda langsung ke OpenAI. menghubungkan ChatGPT sebagai agen adalah pilihan terpisah.
 
 site.install.checkitsourstheinstallerchecks = { $slot-1 }pastikan ini dari kami.{ $slot-2 } penginstal memeriksa tanda tangan rilis dengan { $slot-3 } dan mencocokkan paket dan arsip dengan checksum bertanda tangannya. repositori paket ditandatangani dengan kunci OpenPGP kami ({ $slot-4 }), dan file kunci berformat armored-nya membawa tanda tangan { $slot-5 } dari kunci rilis kami. catatan rilis jurnal yang bertanda tangan tersedia di { $slot-6 }trust.{ $slot-7 }{ $slot-8 }.
 

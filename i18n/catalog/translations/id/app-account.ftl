@@ -2318,7 +2318,7 @@ account.transparency.encryptedhandoffcredential = kredensial transfer terenkrips
 
 account.transparency.endsat = berakhir
 
-account.transparency.endstoday = berakhir hari ini
+account.transparency.endstoday = berakhir pada hari pembatalan
 
 account.transparency.expires = · kedaluwarsa
 
@@ -2648,7 +2648,7 @@ account.transparency.whetheritwasacancelforaseriousreason = apakah pembatalan di
 
 account.transparency.wholemonthsrefunded = bulan penuh yang dananya dikembalikan
 
-account.transparency.windowat = batas waktu
+account.transparency.windowat = masa penarikan diri dimulai
 
 account.transparency.you = Anda
 
