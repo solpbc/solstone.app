@@ -1,3 +1,4 @@
+import { entitledToServeSql, paymentGraceSeconds } from './service-access.js';
 import { writeDeadline } from './db.js';
 import { decryptEmail, encryptEmail } from './crypto.js';
 import { repositoryPrefix } from './spb-broker.js';
@@ -17,10 +18,10 @@ export async function closureBackupSchedule(env, accountId, { signingPasskeyCrea
       (SELECT x.accepted_at FROM spb_erasures x WHERE x.account_id=b.account_id AND x.instance_id=b.instance_id
         AND x.repository_generation IS e.repository_generation AND x.verified_at IS NULL) AS accepted_at,
       b.lapsed_at, EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id=b.account_id AND t.service='spb_hosted'
-        AND (t.status='active' OR (t.status='past_due' AND coalesce(t.current_period_end,0)+? >= ?))) AS entitled
+        AND ${entitledToServeSql('?', '?')}) AS entitled
     FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id,instance_id)
     WHERE b.account_id=? ORDER BY b.instance_id`)
-    .bind(Number(env.RELAY_GRACE_DAYS || 14)*86400, Math.floor(requestedAt/1000), accountId).all();
+    .bind(paymentGraceSeconds(env.RELAY_GRACE_DAYS), Math.floor(requestedAt/1000), accountId).all();
   return results.map(row => {
     const qualifies = Number.isSafeInteger(signingPasskeyCreatedAt) && Number.isSafeInteger(row.first_enrolled_at)
       && signingPasskeyCreatedAt < row.first_enrolled_at;
@@ -42,9 +43,9 @@ export function claimClosureLapses(db, accountId, requestedAt, graceDays) {
     WHERE b.account_id=?2 AND b.lapsed_at<=?3 AND EXISTS (SELECT 1 FROM account_deletions d
       WHERE d.account_id=b.account_id AND d.phase='requested' AND d.requested_at=?1)
       AND NOT EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id=b.account_id AND t.service='spb_hosted'
-        AND (t.status='active' OR (t.status='past_due' AND coalesce(t.current_period_end,0)+?4>=?5)))
+        AND ${entitledToServeSql('?4', '?5')})
     ON CONFLICT DO NOTHING`).bind(requestedAt,accountId,requestedAt-LAPSE_RETENTION_MS,
-      Number(graceDays || 14)*86400,Math.floor(requestedAt/1000)).run();
+      paymentGraceSeconds(graceDays),Math.floor(requestedAt/1000)).run();
 }
 
 // The insert and the freeze share a D1 transaction. A replay or cancellation
@@ -90,7 +91,7 @@ export async function recoverableRootForEnable(req, env, accountId, instance, no
       AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE account_id=? AND instance_id=?) LIMIT 2`)
     .bind(instance,now,RECOVERY_AFTER_CANCELLATION_MS,now,mailbox,accountId,mailbox,accountId,instance).all();
   if (results.length > 1) throw new Error('ambiguous recovery');
-  return results.length ? {...results[0], mailbox, graceSeconds: Number(env.RELAY_GRACE_DAYS || 14)*86400} : null;
+  return results.length ? {...results[0], mailbox, graceSeconds: paymentGraceSeconds(env.RELAY_GRACE_DAYS)} : null;
 }
 
 function reply(body, status=200) {

@@ -1,3 +1,4 @@
+import { isEntitledToServe } from './service-access.js';
 import {
   getActiveDeletionForAccount,
   getEntitlement,
@@ -11,15 +12,8 @@ export const SPP_HOSTED_SERVICE = 'spp_hosted';
 // v4: the card also says the audio default covers recordings from a device whose audio was off.
 export const SPP_CONSENT_DISCLOSURE_VERSION = 'spp-consent-v5-short-cards';
 
-// A paid subscription keeps working through a failed payment for the same 14-day grace
-// encrypted backup and solstone.me use (RELAY_GRACE_DAYS), counted from the end of the paid
-// period. The engine's authorize, the access check and the turn-on all decide by this.
 export function isSppEntitledToServe(row, nowSeconds, env) {
-  const grace = Number(env?.RELAY_GRACE_DAYS || 14) * 86400;
-  if (!row) return false;
-  if (row.status === 'active') return true;
-  if (row.status === 'past_due') return nowSeconds <= (row.current_period_end ?? 0) + grace;
-  return false;
+  return isEntitledToServe(row, nowSeconds, env?.RELAY_GRACE_DAYS);
 }
 
 // Paid first: a paying owner's subscription decides, and a scout approval or revocation never

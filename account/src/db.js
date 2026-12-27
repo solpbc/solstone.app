@@ -1,3 +1,4 @@
+import { entitledToServeSql } from './service-access.js';
 import { hashWithPepper } from './crypto.js';
 
 const SESSION_TTL_MS = 14 * 24 * 60 * 60 * 1000;
@@ -1723,7 +1724,7 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
        WHERE h.id = ?5 AND h.prefix = ?6 AND h.instance_id = ?2
          AND h.available_until > ?3 AND h.lease_id IS NULL
          AND EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id = ?1 AND t.service = 'spb_hosted'
-              AND (t.status = 'active' OR (t.status = 'past_due' AND coalesce(t.current_period_end, 0) + ?8 >= ?9)))
+              AND ${entitledToServeSql('?8', '?9')})
          AND EXISTS (SELECT 1 FROM json_each(h.mailbox_hashes) WHERE value = ?7)
          AND EXISTS (SELECT 1 FROM account_emails WHERE account_id = ?1 AND address_lower_hash = ?7 AND verified_at IS NOT NULL)
          AND NOT EXISTS (SELECT 1 FROM spb_bindings WHERE account_id = ?1 AND instance_id = ?2)))

@@ -1,3 +1,4 @@
+import { isEntitledToServe } from './service-access.js';
 import {
   clearSpbBindingLapsed,
   getActiveDeletionForAccount,
@@ -15,11 +16,7 @@ export const SPB_HOSTED_SERVICE = 'spb_hosted';
 export const SPB_CONSENT_DISCLOSURE_VERSION = 'spb-consent-v1';
 
 export function isSpbEntitledToServe(row, nowSeconds, env) {
-  const grace = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
-  if (!row) return false;
-  if (row.status === 'active') return true;
-  if (row.status === 'past_due') return nowSeconds <= (row.current_period_end ?? 0) + grace;
-  return false;
+  return isEntitledToServe(row, nowSeconds, env.RELAY_GRACE_DAYS);
 }
 
 export async function reconcileSpbEntitlement(env, accountId, nowMs, ctx, opts = {}) {
