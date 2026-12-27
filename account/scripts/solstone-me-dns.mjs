@@ -7,9 +7,9 @@ Operator DNS tool for solstone.me address labels.
 Reads bindings and the hostname ledger through `wrangler d1 execute account-portal --remote --json` with cwd `account/`. Requires SOLSTONE_ME_ZONE_ID and SOLSTONE_ME_DNS_API_TOKEN in the environment. relay-address is a dry run unless --apply is set. --apply also requires --worker-config-updated, confirming MCP_BRIDGE_ADDRESSES already names the new address. This script cannot read that secret.
 */
 
-import { classifySolstoneMeOrphans } from '../src/solstone-me-dns-sweep.js';
 import {
   applyLabelBatch,
+  classifySolstoneMeOrphans,
   labelRecordsMatch,
   listLabelRecords,
   listZoneRecords,

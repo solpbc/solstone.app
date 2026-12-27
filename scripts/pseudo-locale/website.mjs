@@ -102,6 +102,7 @@ export async function runWebsitePseudoLocale(repoRoot) {
   const findings = [];
   const pages = new Map();
   const renderedStatic = [];
+  const downloadAssets = new Map();
   const textFor = websiteMod.websiteTextFor;
   const packaged = websiteMod.PACKAGED_LOCALES;
   const sourceLocale = websiteMod.SOURCE_LOCALE;
@@ -121,6 +122,9 @@ export async function runWebsitePseudoLocale(repoRoot) {
         });
     const key = entry.isError ? '/404' : entry.route;
     pages.set(`site:${key}`, html);
+    if (key.startsWith('/download')) {
+      downloadAssets.set('/' + entry.template.replace(/\.html$/, ''), html);
+    }
     renderedStatic.push(key);
     // download-android.html carries unfilled template placeholders until worker.js populates it (step 3).
     if (key === '/download/android') continue;
@@ -197,19 +201,9 @@ export async function runWebsitePseudoLocale(repoRoot) {
   const envAssets = {
     ASSETS: {
       async fetch(req) {
-        const p = new URL(req.url).pathname;
-        const map = {
-          '/download': 'download.html',
-          '/download-mac': 'download-mac.html',
-          '/download-macos': 'download-macos.html',
-          '/download-journal': 'download-journal.html',
-          '/download-windows': 'download-windows.html',
-          '/download-journal-windows': 'download-journal-windows.html',
-          '/download-android': 'download-android.html',
-        };
-        const key = Object.entries(map).find(([route]) => route === p);
-        if (!key) return new Response('missing', { status: 404 });
-        return new Response(pages.get(`site:${p.replace(/^\/download-/, '/download/')}`) || pages.get('site:/download'), {
+        const html = downloadAssets.get(new URL(req.url).pathname);
+        if (!html) return new Response('missing', { status: 404 });
+        return new Response(html, {
           status: 200,
           headers: { 'content-type': 'text/html; charset=utf-8' },
         });
