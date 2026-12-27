@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { composeOwnerExportDocument } from '../src/owner-export-compose.js';
 import {
   collectOwnerSupportExport,
   SUPPORT_AGGREGATE_BYTE_LIMIT,
@@ -162,9 +163,17 @@ describe('owner export support collector (strict schema & isolation)', () => {
     consoleSpy.assertNoSecrets([SENSITIVE_AUTH_TOKEN]);
   });
 
-  it('accepts legacy absence and exact optional about but rejects other context and malformed values', async () => {
+  it('checks shared ticket fields and the optional about byte limit on both lists and details', async () => {
     const about = '\n ios app 2.0.6 (118) · ios 18.6 · arm64\njournal 2.0.29 · ubuntu 24.04 · x86_64 \n';
-    for (const [fields, valid] of [[{}, true], [{about}, true], [{about: ''}, true], [{about: 'a'.repeat(8192)}, true], [{about: 1}, false], [{about: null}, false], [{about: 'é'.repeat(4096) + 'a'}, false], [{user_context: {about, hostname: 'PRIVATE'}}, false]]) {
+    for (const [fields, valid] of [
+      [{}, true], [{ about }, true], [{ about: '' }, true], [{ about: 'é'.repeat(4096) }, true],
+      [{ about: 1 }, false], [{ about: null }, false], [{ about: 'é'.repeat(4096) + 'a' }, false],
+      [{ user_context: { about, hostname: 'PRIVATE' } }, false],
+      [{ subject: undefined }, false], [{ subject: ' ' }, false], [{ product: '' }, false],
+      [{ description: null }, false], [{ status: 'closed' }, false], [{ category: ' ' }, false],
+      [{ user_email: 42 }, false], [{ updated_at: 0 }, false],
+      [{ resolved_at: '' }, false], [{ close_scheduled_at: -1 }, false],
+    ]) {
       for (const boundary of ['list', 'detail']) {
         const support = makeSupportWorker({
           'GET /api/services/tickets': () => json([makeValidTicketListRow('REQ_1', boundary === 'list' ? fields : {})]),
@@ -173,6 +182,7 @@ describe('owner export support collector (strict schema & isolation)', () => {
         });
         const result = await collectOwnerSupportExport({env: makeTestEnv({SUPPORT_WORKER: support}), accountId: OWNER_ID, clock: () => NOW});
         expect(result.complete).toBe(valid);
+        if (!valid) expect(result.reason).toBe('invalid_envelope');
         if (valid && boundary === 'detail' && Object.hasOwn(fields, 'about')) expect(result.tickets[0].about).toBe(fields.about);
         if (valid && (boundary === 'list' || !Object.hasOwn(fields, 'about'))) expect(result.tickets[0]).not.toHaveProperty('about');
       }
@@ -389,7 +399,7 @@ describe('owner export support collector (strict schema & isolation)', () => {
 
     // 2. Positive safe integer is accepted and stringified
     const supportNum = makeSupportWorker({
-      'GET /api/services/tickets': () => json([makeValidTicketListRow(42)]),
+      'GET /api/services/tickets': () => json([makeValidTicketListRow(42), makeValidTicketListRow('42')]),
       'GET /api/services/tickets/42': () => json(makeValidDetail(42)),
       'GET /api/services/tickets/closed': () => json({ tickets: [], next_cursor: null }),
     });
@@ -397,6 +407,8 @@ describe('owner export support collector (strict schema & isolation)', () => {
       env: makeTestEnv({ SUPPORT_WORKER: supportNum }), accountId: OWNER_ID,
     });
     expect(resNum.complete).toBe(true);
+    expect(supportNum.requests.filter(r => r.pathname === '/api/services/tickets/42')).toHaveLength(1);
+    expect(resNum.tickets).toHaveLength(1);
     expect(resNum.tickets[0].id).toBe('42');
   });
 
@@ -442,9 +454,9 @@ describe('owner export support collector (strict schema & isolation)', () => {
         category: 'billing',
         user_email: 'owner@example.com',
         created_at: ISO_NOW,
-        updated_at: ISO_NOW,
-        resolved_at: ISO_NOW,
-        close_scheduled_at: ISO_NOW,
+        updated_at: NOW + 1000,
+        resolved_at: NOW + 2000,
+        close_scheduled_at: NOW + 3000,
         messages: authorKinds.map((authorKind, idx) => ({
           id: `MSG_${idx + 1}`,
           content: idx === 0 ? '' : `content ${idx}`, // Includes empty string content
@@ -487,8 +499,10 @@ describe('owner export support collector (strict schema & isolation)', () => {
     const fullTicket = res.tickets[1];
     expect(fullTicket.category).toBe('billing');
     expect(fullTicket.user_email).toBe('owner@example.com');
-    expect(fullTicket.resolved_at).toBe(ISO_NOW);
-    expect(fullTicket.close_scheduled_at).toBe(ISO_NOW);
+    expect(fullTicket.created_at).toBe(ISO_NOW);
+    expect(fullTicket.updated_at).toBe(new Date(NOW + 1000).toISOString());
+    expect(fullTicket.resolved_at).toBe(new Date(NOW + 2000).toISOString());
+    expect(fullTicket.close_scheduled_at).toBe(new Date(NOW + 3000).toISOString());
     expect(fullTicket.messages).toHaveLength(5);
     expect(fullTicket.messages.map((m) => m.author_kind)).toEqual(authorKinds);
     expect(fullTicket.messages[0].content).toBe('');
@@ -736,6 +750,41 @@ describe('owner export support collector (strict schema & isolation)', () => {
     const exportedStr = JSON.stringify(res1.tickets);
     expect(exportedStr).not.toContain('other_owner_id');
     expect(exportedStr).not.toContain('co_owner');
+  });
+
+  it('retains the earlier ticket without a removed email when later detail is malformed', async () => {
+    const worker = makeSupportWorker({
+      'GET /api/services/tickets': () => json([makeValidTicketListRow('REQ_1'), makeValidTicketListRow('REQ_2')]),
+      'GET /api/services/tickets/REQ_1': () => json(makeValidDetail('REQ_1', { user_email: SENSITIVE_OTHER_EMAIL })),
+      'GET /api/services/tickets/REQ_2': () => json(makeValidDetail('REQ_2', { messages: null })),
+      'GET /api/services/tickets/closed': () => json({ tickets: [], next_cursor: null }),
+    });
+    const support = await collectOwnerSupportExport({
+      env: makeTestEnv({ SUPPORT_WORKER: worker }), accountId: OWNER_ID, verifiedEmails: ['owner@example.com'],
+    });
+    const download = composeOwnerExportDocument({ local: { ok: true }, relay: { complete: true }, support });
+    expect(download.complete).toBe(false);
+    expect(download.legs.support).toMatchObject({ complete: false, reason: { code: 'invalid_envelope' } });
+    expect(download.support.tickets).toMatchObject([{ id: 'REQ_1', user_email: null }]);
+    expect(JSON.stringify(download)).not.toContain(SENSITIVE_OTHER_EMAIL);
+  });
+
+  it('exports only valid active detail when a tombstone changes on retry', async () => {
+    for (const valid of [true, false]) {
+      let attempts = 0;
+      const worker = makeSupportWorker({
+        'GET /api/services/tickets': () => json([makeValidTicketListRow()]),
+        'GET /api/services/tickets/REQ_1': () => ++attempts === 1
+          ? json(makeValidTombstone('REQ_1'))
+          : json(makeValidDetail('REQ_1', { user_email: SENSITIVE_OTHER_EMAIL, subject: valid ? 'restored' : '' })),
+        'GET /api/services/tickets/closed': () => json({ tickets: [], next_cursor: null }),
+      });
+      const result = await collectOwnerSupportExport({ env: makeTestEnv({ SUPPORT_WORKER: worker }), accountId: OWNER_ID });
+      expect(result.complete).toBe(valid);
+      expect(result.tombstones).toEqual([]);
+      expect(result.tickets).toMatchObject(valid ? [{ id: 'REQ_1', user_email: null }] : []);
+      if (!valid) expect(result.reason).toBe('unstable');
+    }
   });
 
   it('preserves earlier safe records on http_500 mid-fanout while marking complete false', async () => {
