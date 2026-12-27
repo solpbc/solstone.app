@@ -1,3 +1,4 @@
+import { decodeJwt } from 'jose';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -6,7 +7,7 @@ import { hashWithPepper } from '../src/crypto.js';
 import { mintScopedCredential } from '../src/r2-credential.js';
 import { EMPTY_SHA256_HASH } from '../src/s3.js';
 import { prefixFor } from '../src/spb-broker.js';
-import { runSpbLapseSweep } from '../src/spb-sweep.js';
+import { runSpbEraseJobs, runSpbLapseSweep } from '../src/spb-sweep.js';
 import {
   installConsoleSpy,
   installS3FetchMock,
@@ -195,26 +196,70 @@ describe('spb lapse sweep', () => {
     expect(await bindingRow(accountId, INSTANCE_A)).toMatchObject({ lapsed_at: null });
   });
 
-  it('starts re-enabled backups in a new prefix and ignores the completed erase on retry', async () => {
+  it('blocks replacement until cleanup finishes and preserves the new writer on replay', async () => {
     const service = makeTestEnv();
+    const { DB } = service;
     const { accountId } = await seedAccount({ testEnv: service });
     const instanceId = INSTANCE_A;
-    await seedSpbBinding({ accountId, instanceId, lapsedAt: OLD_LAPSE });
+    const first = OLD_LAPSE - DAY_MS;
+    const binding = { accountId, instanceId };
+    expect(await upsertSpbBinding(DB, { ...binding, tokenHash: 'original', nowMs: first })).toBe(true);
+    await DB.prepare('UPDATE spb_bindings SET lapsed_at=? WHERE account_id=? AND instance_id=?')
+      .bind(OLD_LAPSE, accountId, instanceId).run();
+    const original = await bindingRow(accountId, instanceId);
+    const enrollment = () => DB.prepare('SELECT first_enrolled_at, repository_generation FROM spb_enrollments WHERE account_id=? AND instance_id=?')
+      .bind(accountId, instanceId).first();
     const oldPrefix = prefixFor(accountId, instanceId);
-    const { calls } = installSweepS3State(service, { objectsByPrefix: { [oldPrefix]: [oldPrefix + 'original'] } });
+    const { calls, uploadState } = installSweepS3State(service, {
+      uploadsByPrefix: { [oldPrefix]: [{ key: oldPrefix + 'partial', uploadId: 'unfinished' }] },
+      failAbortOnceForPrefix: new Set([oldPrefix]),
+    });
     await runSpbLapseSweep(service, createExecutionContext(), NOW);
-    const generation = await service.DB.prepare('SELECT repository_generation FROM spb_enrollments WHERE account_id=? AND instance_id=?')
-      .bind(accountId, instanceId).first('repository_generation');
+    const job = await DB.prepare('SELECT id, verified_at FROM spb_erasures WHERE account_id=? AND instance_id=?')
+      .bind(accountId, instanceId).first();
+    expect(job.verified_at).toBeNull();
+    expect(uploadState.get(oldPrefix)).toHaveLength(1);
+    expect(await auditRows()).toEqual([]);
+    const tokenHash = await hashWithPepper('new-writer', service);
+    expect(await upsertSpbBinding(DB, { ...binding, tokenHash, nowMs: NOW + 1, allowReplacement: true })).toBe(false);
+    expect(await bindingRow(accountId, instanceId)).toEqual(original);
+    expect(await enrollment()).toEqual({ first_enrolled_at: first, repository_generation: null });
+
+    const retry = now => runSpbEraseJobs(service, createExecutionContext(), now, { receipt: job.id });
+    await retry(NOW + 2);
+    expect(uploadState.get(oldPrefix)).toEqual([]);
+    expect(await DB.prepare('SELECT verified_at FROM spb_erasures WHERE id=?').bind(job.id).first('verified_at')).toBe(NOW + 2);
+    expect(await bindingRow(accountId, instanceId)).toBeNull();
+    const audit = await auditRows();
+    expect(audit).toEqual([expect.objectContaining({ prefix: oldPrefix, multipart_aborted: 1 })]);
+    const { first_enrolled_at, repository_generation: generation } = await enrollment();
+    expect(first_enrolled_at).toBe(first);
     expect(generation).toBeTruthy();
-    const next = { accountId, instanceId, tokenHash: 'new-writer', nowMs: NOW + 1 };
-    expect(await upsertSpbBinding(service.DB, next)).toBe(false);
-    expect(await upsertSpbBinding(service.DB, { ...next, repositoryGeneration: generation })).toBe(true);
-    const newPrefix = prefixFor(accountId, instanceId, generation);
-    expect(newPrefix.startsWith(oldPrefix)).toBe(false);
+    const next = { ...binding, tokenHash, nowMs: NOW + 3 };
+    expect(await upsertSpbBinding(DB, next)).toBe(false);
+    expect(await upsertSpbBinding(DB, { ...next, repositoryGeneration: generation })).toBe(true);
+    const replacement = await bindingRow(accountId, instanceId);
+    expect(replacement).toMatchObject({ token_hash: tokenHash, created_at: next.nowMs, lapsed_at: null });
     const before = calls.length;
-    await runSpbLapseSweep(service, createExecutionContext(), NOW + 2);
+    await retry(NOW + 4);
+    await runSpbLapseSweep(service, createExecutionContext(), NOW + 5);
     expect(calls).toHaveLength(before);
-    expect(await bindingRow(accountId, instanceId)).not.toBeNull();
+    expect(await auditRows()).toEqual(audit);
+    expect(await bindingRow(accountId, instanceId)).toEqual(replacement);
+    expect(await enrollment()).toEqual({ first_enrolled_at: first, repository_generation: generation });
+
+    await seedEntitlement({ accountId, service: SPB_SERVICE, status: 'active' });
+    const response = await worker.fetch(new Request('https://services.solstone.app/backup/credentials', {
+      method: 'POST',
+      headers: { Authorization: 'Bearer new-writer', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ scope: 'backup' }),
+    }), service);
+    expect(response.status).toBe(200);
+    const { prefix, session_token } = await response.json();
+    expect(prefix).toBe(`users/${accountId}/repositories/${generation}/`);
+    expect(prefix.startsWith(oldPrefix)).toBe(false);
+    const claims = decodeJwt(atob(session_token).slice('jwt/'.length));
+    expect(claims.paths.prefixPaths).toEqual([prefix]);
   });
 
   it('returns before DB selection and R2 calls when disabled, but emits a skipped heartbeat', async () => {
@@ -651,7 +696,7 @@ function xmlDecode(value) {
 
 async function bindingRow(accountId, instanceId) {
   const row = await workerEnv.DB
-    .prepare('SELECT account_id, instance_id, lapsed_at FROM spb_bindings WHERE account_id = ? AND instance_id = ?')
+    .prepare('SELECT * FROM spb_bindings WHERE account_id = ? AND instance_id = ?')
     .bind(accountId, instanceId)
     .first();
   return row || null;
