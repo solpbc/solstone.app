@@ -535,10 +535,11 @@ export function renderPaidReturn({ tag, state, buyer = null, signInHref = null }
   if (state === 'stopped') return renderPurchaseStopped(tag === 'sme' ? '' : service);
   const confirming = state === 'confirming';
   const title = t(confirming ? 'account.pay.yourpaymentisbeingconfirmed' : 'account.pay.paymentreceived');
-  const lead = confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t(buyer ? 'account.pay.confirmingguest' : 'account.pay.confirming', { service }))
+  const lead = buyer?.receiptOnly ? ''
+    : confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t(buyer ? 'account.pay.confirmingguest' : 'account.pay.confirming', { service }))
     : state === 'late' ? t(buyer ? 'account.pay.stoppedwaitingguest' : 'account.pay.stoppedwaiting', { service })
       : tag === 'sme' ? t('account.pay.finishessolstoneme') : t('account.pay.finishes', { service });
-  const stillOff = state !== 'paid' ? ''
+  const stillOff = buyer?.receiptOnly || state !== 'paid' ? ''
     : tag === 'sme' ? t(buyer ? 'account.pay.stilloffsolstonemeguest' : 'account.pay.stilloffsolstoneme')
       : t(buyer ? 'account.pay.stilloffguest' : 'account.pay.stilloff', { service });
   return layout({
@@ -546,7 +547,7 @@ export function renderPaidReturn({ tag, state, buyer = null, signInHref = null }
     body: `${brandbar()}
 <div class="card" data-paid-return="${escAttr(state)}">
   <h1 style="display:flex;align-items:center;gap:9px;font-size:1.15rem">${confirming ? '' : `${CHECK_SVG} `}${esc(title)}</h1>
-  <p>${esc(lead)}</p>
+  ${lead ? `<p>${esc(lead)}</p>` : ''}
   <p>${htmlText('account.pay.ifyoustartedinabrowser')}</p>
   <a class="btn primary block" href="${JOURNAL_APP_LINK}">${htmlText('account.pay.backtoyourjournal')}</a>
   ${stillOff ? `<p class="under-btn">${esc(stillOff)}</p>` : ''}
@@ -561,7 +562,8 @@ const shownEmail = (email) => `<strong class="email"><bdi>${esc(email)}</bdi></s
 // Where the purchase went, and the way to move it when the address was mistyped.
 const PURCHASE_EMAIL_PATHS = { sme: '/enable/solstone-me/email', spp: '/enable/spp/email', spb: '/enable/backup/email' };
 
-function purchaseEmailCard({ tag, email = '', canFix = false, problem = '', moved = false, pending = false, declined = false, csrf = '' }) {
+function purchaseEmailCard({ tag, email = '', receiptOnly = false, canFix = false, problem = '', moved = false, pending = false, declined = false, csrf = '' }) {
+  if (receiptOnly) return email ? `<p class="disclosure">${t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) })}</p>` : '';
   if (!email) return `<p class="disclosure">${tag === 'spb' ? htmlText('account.pay.signinwiththeemailbackup') : htmlText('account.pay.signinwiththeemailyougave')}</p>`;
   const message = problem === 'invalid' ? htmlText('account.pay.enteranemailaddresslike')
     : problem ? htmlText('account.pay.youremailwasntchanged') : '';

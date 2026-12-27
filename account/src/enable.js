@@ -339,7 +339,7 @@ async function goToPayment(env, { tag, accountId, form, nowMs }) {
 // The same solstone.me or backup turn-on submitted again: a double click, or Back from Stripe.
 // Nothing is bound or made again; the first submit's answer stands. It is checked before the
 // journal's proof, which can run out while someone is on Stripe's page.
-async function repeatedTurnOn(env, { tag, existing, accountId, form, nowMs, serving, done, needsPayment, error }) {
+async function repeatedTurnOn(env, { tag, instance, existing, accountId, form, nowMs, serving, done, needsPayment, error }) {
   const { answer } = existing;
   if (await serving()) return noStoreHtml(done());
   // The journal stopped waiting without an answer: no payment is taken for a turn-on that is over.
@@ -347,7 +347,13 @@ async function repeatedTurnOn(env, { tag, existing, accountId, form, nowMs, serv
   const unpaid = waitsForPayment(tag, answer) || answer.status === 'needs_subscription';
   if (!isPayAction(form) || over || !unpaid) return error(409);
   const problem = paymentFormProblem(env, tag, form);
-  return problem ? needsPayment(problem) : goToPayment(env, { tag, accountId, form, nowMs });
+  if (problem) return needsPayment(problem);
+  // A previous attempt may have kept consent while a guest checkout stayed open.
+  if (tag === 'sme') {
+    const settled = await settleGuestPurchase(env, tag, instance, error);
+    if (settled) return settled;
+  }
+  return goToPayment(env, { tag, accountId, form, nowMs });
 }
 
 export function handleEnableScoutGet() {
@@ -1756,7 +1762,7 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   const repeated = async () => {
     const existing = await ownTurnOn(env, { handoffHash, accountId, instance, service: 'sme' });
     return existing && repeatedTurnOn(env, {
-      tag: 'sme', existing, accountId, form, nowMs,
+      tag: 'sme', instance, existing, accountId, form, nowMs,
       serving: async () => isSmeEntitledToServe(
         await getEntitlement(env.DB, { accountId, service: SME_HOSTED_SERVICE }), Math.floor(nowMs / 1000), env,
       ),
@@ -1792,14 +1798,8 @@ export async function handleEnableSmeConfirm(req, env, ctx) {
   const problem = payable ? paymentFormProblem(env, 'sme', form) : '';
   if (problem) return askAgain({ payable, problem });
   // A checkout this journal opened with no session is closed first, so it can't also be paid.
-  try {
-    const paidAsGuest = await closeGuestCheckouts(env, instance, 'sme');
-    if (paidAsGuest && payable) {
-      return redirect(guestPaidPath('sme', paidAsGuest), 303, { 'Cache-Control': 'no-store' });
-    }
-  } catch {
-    console.warn(JSON.stringify({ event: 'guest_checkout_close_failed' }));
-  }
+  const settled = await settleGuestPurchase(env, 'sme', instance, smeError);
+  if (payable && settled) return settled;
   const bound = await upsertSmeBinding(env.DB, {
     accountId,
     instanceId: instance,

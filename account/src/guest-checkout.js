@@ -35,6 +35,7 @@ import {
   getActiveDeletionForAccount,
   getEntitlement,
   getScoutApplicationStatusByAccount,
+  guestReceiptEntitlement,
   guestSignInUntouched,
   hasOtherSppBinding,
   hasRecordedEnd,
@@ -62,16 +63,16 @@ import { renderForbidden, renderNotFound, renderPaidReturn } from './html.js';
 import { csrfToken, getClientIp, html, isValidEmail, originAllowed } from './index.js';
 import { maybeSendSubscriptionAck, renderReturnedNotice } from './renewal-notices.js';
 import { onePageCheckout, serviceOnSale } from './service-checkout.js';
-import { SME_HOSTED_SERVICE, reconcileSmeEntitlement } from './sme-entitlement.js';
+import { SME_HOSTED_SERVICE, isSmeEntitledToServe, reconcileSmeEntitlement } from './sme-entitlement.js';
 import { spbAnswer } from './spb-broker.js';
 import { SPB_HOSTED_SERVICE, isSpbEntitledToServe, reconcileSpbEntitlement } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE, isSppEntitledToServe, reconcileSppEntitlement } from './spp-entitlement.js';
 import { sppAnswer } from './spp-service.js';
 import {
   cancelSubscriptionNow,
-  createCheckoutSession,
+  closeCheckout,
+  createWhenFree,
   deleteStripeCustomer,
-  expireCheckoutSession,
   getCheckoutSession,
   getSubscription,
   listPaidSubscriptionInvoices,
@@ -92,6 +93,7 @@ const GUEST = {
     path: '/enable/solstone-me',
     cookie: '__Host-sme_buy',
     reconcile: reconcileSmeEntitlement,
+    serves: isSmeEntitledToServe,
   },
   spp: {
     service: SPP_HOSTED_SERVICE,
@@ -126,8 +128,6 @@ const ALERT_ADDRESS = 'support@solstone.app';
 const OPENING_MS = 30 * 1000;
 // How long a correction belongs to the request that claimed it before the schedule takes it over.
 const MOVE_GRACE_MS = 5 * 60 * 1000;
-const IN_PROGRESS_RETRIES = 8;
-const IN_PROGRESS_WAIT_MS = 400;
 
 // Whether a visitor with no session may be offered the purchase of a service.
 export function guestCheckoutOn(env, tag) {
@@ -172,22 +172,8 @@ export async function resumeGuestCheckout(env, { tag, handoffHash, instance, pla
   // blank, so it can't be paid. The buyer gets a new one.
   const tried = Boolean(session.subscription);
   if (!over && !tried && (!row.plan || row.plan === plan)) return { location: session.url };
-  if (await closeCheckout(env, row.checkout_session_ref) === 'complete') return paid;
+  if ((await closeCheckout(env, row.checkout_session_ref)).status === 'complete') return paid;
   return over ? { over } : { row };
-}
-
-// Closes a checkout nobody has paid and says what became of it.
-async function closeCheckout(env, ref) {
-  let session = await getCheckoutSession(env, ref);
-  if (session.status === 'open') {
-    try {
-      session = await expireCheckoutSession(env, ref);
-    } catch {
-      session = await getCheckoutSession(env, ref);
-      if (session.status === 'open') throw new Error('stripe checkout session still open');
-    }
-  }
-  return session.status;
 }
 
 // One checkout stays open per journal and service. Answers with the purchase one of the others
@@ -196,7 +182,7 @@ export async function closeGuestCheckouts(env, instance, tag, { except = '' } = 
   for (const other of await listOpenGuestPurchases(env.DB, instance, tag)) {
     if (other.id === except) continue;
     if (other.outcome === 'attaching') return other.id;
-    if (await closeCheckout(env, other.checkout_session_ref) === 'complete') return other.id;
+    if ((await closeCheckout(env, other.checkout_session_ref)).status === 'complete') return other.id;
   }
   return '';
 }
@@ -284,17 +270,6 @@ export async function openGuestCheckout(req, env, {
   } catch (error) {
     log('guest_checkout_failed', failure(error));
     return null;
-  }
-}
-
-async function createWhenFree(env, session) {
-  for (let tries = 0; ; tries++) {
-    try {
-      return await createCheckoutSession(env, session);
-    } catch (error) {
-      if (error?.status !== 409 || tries >= IN_PROGRESS_RETRIES) throw error;
-      await new Promise((resolve) => setTimeout(resolve, IN_PROGRESS_WAIT_MS));
-    }
   }
 }
 
@@ -689,19 +664,37 @@ function canMove(row, nowMs) {
     && nowMs - row.created_at < FIX_WINDOW_MS;
 }
 
+// An upcoming end still allows setup, but the purchase can no longer move.
+// A copied link never reflects later activity on the sign-in.
+async function receiptOffers(env, row, mine, nowMs) {
+  if (!mine) return { setup: false, canFix: false };
+  const { service, serves } = GUEST[row.service];
+  const current = await guestReceiptEntitlement(env.DB, {
+    accountId: row.account_id, service, subscriptionRef: row.subscription_ref,
+  });
+  const now = Math.floor(nowMs / 1000);
+  const setup = serves(current, now, env)
+    && (current.ends_at == null || current.ends_at > now)
+    && (!current.cancel_at_period_end || current.current_period_end > now);
+  return { setup, canFix: setup && current.ends_at == null && !current.cancel_at_period_end && canMove(row, nowMs) };
+}
+
 async function paidPage(req, env, row, { problem = '', moved = false, closed = false, status = 200 } = {}) {
   const nowMs = Date.now();
+  const mine = await ownsPurchase(req, env, row);
+  const { setup, canFix } = row.outcome === 'attached'
+    ? await receiptOffers(env, row, mine, nowMs)
+    : { setup: mine || row.outcome !== 'moving', canFix: false };
   const state = row.outcome === '' || row.outcome === 'attaching' ? 'confirming'
     : row.outcome === 'refunding' || row.outcome === 'refunded' ? 'refunded'
-      : row.handoff_consumed_at == null && row.handoff_expires_at <= nowMs ? 'late' : 'paid';
-  // The address is shown only to the browser that paid.
-  const mine = await ownsPurchase(req, env, row);
+      : setup && row.handoff_consumed_at == null && row.handoff_expires_at <= nowMs ? 'late' : 'paid';
   // A claimed correction can still be turned down or refunded until it is made, so until then the
   // page shows the address the purchase has.
   const claimed = row.outcome === 'moving';
   const buyer = {
     email: mine && row.email_encrypted ? await decryptEmail(row.email_encrypted, env) : '',
-    canFix: mine && !closed && canMove(row, nowMs),
+    receiptOnly: !setup,
+    canFix: !closed && canFix,
     problem,
     moved: claimed ? row.moves === 1 : moved,
     pending: claimed && row.moves === 0,
