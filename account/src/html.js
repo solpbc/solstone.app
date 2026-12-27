@@ -3983,7 +3983,9 @@ export function formatByteSize(bytes) {
 }
 
 function restoreCandidateDetail(candidate) {
-  return t('account.portal.lastbackupsizeenabled2', { relativeTime: formatRelativeTime(candidate.lastBackupMs, Date.now()), size: formatByteSize(candidate.sizeBytes), date: formatDate(candidate.createdAt) });
+  const date = formatDate(candidate.createdAt);
+  if (candidate.sizeBytes == null) return t('account.services.enabled2', { date });
+  return t('account.portal.lastbackupsizeenabled2', { relativeTime: formatRelativeTime(candidate.lastBackupMs, Date.now()), size: formatByteSize(candidate.sizeBytes), date });
 }
 
 function restoreCandidateLines(candidate) {
