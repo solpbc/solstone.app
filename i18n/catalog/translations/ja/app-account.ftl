@@ -1110,7 +1110,7 @@ account.portal.newest = 新しい順に
 
 account.portal.no = いいえ
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = アナリティクスも、行動データも、第三者によるトラッキングもありません。これは約束ではなく、次の定めに基づく、組織の仕組みに組み込まれた誓約です:
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = アナリティクス（データ分析）も、行動データも、第三者によるトラッキングもありません。これは約束ではなく、次の定めに基づく、組織の仕組みに組み込まれた確約です:
 
 account.portal.noticeversion = お知らせのバージョン
 
@@ -1548,7 +1548,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 送ります�
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 送りますが、ジャーナルを送ることは決してありません。ジャーナルは、動いているデバイスにとどまります。処理は、{ $slot-1 }が運営するコンフィデンシャルハードウェアで、{ $slot-2 }が自ら運営するモデルを使って行われ、第三者のAIプロバイダーは経路に入りません。内容は保持されません · 人が確認することはありません · 学習には使われません。
 
-account.services.noanalyticsnobehavioralprofilingandno = アナリティクスも行動プロファイリングもありません。経路に入る第三者は、スマートフォンのプッシュ通知サービスと、iphoneの場合は、sol pbcの中継点が動くネットワークを提供する{ $slot-1 }だけです。通知が行動を見張る手段になることは決してありません。
+account.services.noanalyticsnobehavioralprofilingandno = アナリティクス（データ分析）も行動プロファイリングもありません。経路に入る第三者は、スマートフォンのプッシュ通知サービスと、iphoneの場合は、sol pbcの中継点が動くネットワークを提供する{ $slot-1 }だけです。通知が行動を見張る手段になることは決してありません。
 
 account.services.nocontentisretainednohumanreviews = 内容は保持されません · 人が確認することはありません · 学習には使われません
 
@@ -2506,7 +2506,7 @@ account.transparency.stripeinvoicereference = { $slot-1 }の請求書の参照�
 
 account.transparency.stripesubscriptionreference = { $slot-1 }のサブスクリプションの参照番号
 
-account.transparency.structureiscommitmentwhatweholdfor = この仕組みそのものが誓約です: sol pbcがサインイン登録について保持しているものはここに表示され、誰なのかがわからないときは、表示するものがありません。
+account.transparency.structureiscommitmentwhatweholdfor = この仕組みそのものが確約です: sol pbcがサインイン登録について保持しているものはここに表示され、誰なのかがわからないときは、表示するものがありません。
 
 account.transparency.stuckalerted = 停滞を知らせた日
 
@@ -2516,7 +2516,7 @@ account.transparency.submitted = 送信日
 
 account.transparency.subscriptionref = サブスクリプションの参照番号
 
-account.transparency.subscriptionsyouwithdrewfromwithin14days = 14日以内に購入を取り消したサブスクリプション
+account.transparency.subscriptionsyouwithdrewfromwithin14days = 14日以内に契約を撤回したサブスクリプション
 
 account.transparency.supportrequests = サポートへの依頼
 
