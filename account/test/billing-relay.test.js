@@ -4,6 +4,7 @@ import worker from '../src/index.js';
 import {
   installConsoleSpy,
   installRelayFetchMock,
+  installStripeFetchMock,
   makeTestEnv,
   resetDb,
   seedAccount,
@@ -29,7 +30,13 @@ describe('billing webhook relay sync', () => {
     const account = await seedAccount({ testEnv });
     await seedStripeCustomer(account.accountId, 'cus_relay');
     await seedSplBinding({ accountId: account.accountId, instanceId: INSTANCE_ID });
-    const { calls } = installRelayFetchMock();
+    const { calls, fetchMock } = installRelayFetchMock();
+    testEnv.RELAY = { fetch: fetchMock };
+    installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_relay': () => Response.json({
+        id: 'sub_relay', customer: 'cus_relay', status: 'active', metadata: { service: 'spl' }, current_period_end: 1_900_000_000,
+      }),
+    });
 
     const response = await postWebhook(testEnv, {
       type: 'customer.subscription.updated',
@@ -58,10 +65,16 @@ describe('billing webhook relay sync', () => {
       const account = await seedAccount({ testEnv });
       await seedStripeCustomer(account.accountId, 'cus_relay_fail');
       await seedSplBinding({ accountId: account.accountId, instanceId: INSTANCE_ID });
-      installRelayFetchMock({
+      const { fetchMock } = installRelayFetchMock({
         'POST link.solstone.app/admin/entitlement': async () => new Response(JSON.stringify({ ok: false }), { status: 500 }),
       });
 
+      testEnv.RELAY = { fetch: fetchMock };
+      installStripeFetchMock({
+        'GET api.stripe.com/v1/subscriptions/sub_relay_fail': () => Response.json({
+          id: 'sub_relay_fail', customer: 'cus_relay_fail', status: 'active', metadata: { service: 'spl' }, current_period_end: 1_900_000_111,
+        }),
+      });
       const response = await postWebhook(testEnv, {
         type: 'customer.subscription.updated',
         data: {

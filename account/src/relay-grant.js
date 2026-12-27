@@ -65,12 +65,14 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
     return;
   }
 
+  const guard = opts.guard ?? (opts.deletedSubscriptionRef ? { prior: row } : undefined);
   const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
   const retired = splSalesRetired(env);
 
   if (!retired) {
     if (paid) {
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: paid.status,
@@ -84,6 +86,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
       if (application?.status === 'approved') {
         await upsertEntitlement(env.DB, {
+          guard,
           accountId,
           service: SPL_HOSTED_SERVICE,
           status: 'active',
@@ -95,6 +98,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
         });
       } else {
         await upsertEntitlement(env.DB, {
+          guard,
           accountId,
           service: SPL_HOSTED_SERVICE,
           status: 'lapsed',
@@ -120,6 +124,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
     if (paid && !explicitlyEnded) {
       const stampPreserved = paid.status === 'active' && Boolean(paid.cancelAtPeriodEnd) ? true : null;
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: paid.status,
@@ -132,6 +137,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       });
     } else if (explicitlyEnded) {
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: 'lapsed',
@@ -144,6 +150,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       });
     } else if (row?.legacy_free_preserved === 1) {
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: 'lapsed',
@@ -162,6 +169,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       && (row.current_period_end == null || nowSeconds <= row.current_period_end + grace)
     ) {
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: 'lapsed',
@@ -176,6 +184,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
       if (application?.status === 'approved') {
         await upsertEntitlement(env.DB, {
+          guard,
           accountId,
           service: SPL_HOSTED_SERVICE,
           status: 'active',
@@ -187,6 +196,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
         });
       } else {
         await upsertEntitlement(env.DB, {
+          guard,
           accountId,
           service: SPL_HOSTED_SERVICE,
           status: 'lapsed',
@@ -200,6 +210,7 @@ export async function reconcileSplEntitlement(env, accountId, nowMs, ctx, opts =
       }
     } else if (row) {
       await upsertEntitlement(env.DB, {
+        guard,
         accountId,
         service: SPL_HOSTED_SERVICE,
         status: 'lapsed',

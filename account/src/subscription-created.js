@@ -58,7 +58,7 @@ function scheduleSubscriptionCreated(ctx, delivery) {
   accepted = true;
 }
 
-export async function notifySubscriptionCreated(env, ctx, { service, nowMs, checkoutSessionId } = {}) {
+export async function notifySubscriptionCreated(env, ctx, { service, nowMs, checkoutSessionId, accountId, hostedService, subscriptionId } = {}) {
   const url = env?.HUB_SUBSCRIPTION_CREATED_URL;
   if (typeof url !== 'string' || url.length === 0) return;
   if (typeof checkoutSessionId !== 'string' || checkoutSessionId.length === 0) return;
@@ -67,7 +67,7 @@ export async function notifySubscriptionCreated(env, ctx, { service, nowMs, chec
   let claimResult;
   try {
     const claimKey = await hashWithPepper(`subscription-created:${checkoutSessionId}`, env);
-    claimResult = await claimSubscriptionCreated(env.DB, { claimKey, nowMs });
+    claimResult = await claimSubscriptionCreated(env.DB, { claimKey, nowMs, accountId, hostedService, subscriptionId });
   } catch {
     logDeliveryFailure('claim');
     return;

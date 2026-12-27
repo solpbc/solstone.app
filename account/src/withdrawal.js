@@ -343,7 +343,7 @@ async function lapseEntitlement(env, ctx, record, def, nowMs) {
   const entitlement = await getEntitlement(env.DB, { accountId: record.account_id, service: record.service });
   if (entitlement?.source !== 'stripe' || entitlement.source_ref !== record.subscription_ref) return;
   if (entitlement.status !== 'active' && entitlement.status !== 'past_due') return;
-  await reconcileForService(def.tag, env, record.account_id, nowMs, ctx, { paid: null });
+  await reconcileForService(def.tag, env, record.account_id, nowMs, ctx, { paid: null, deletedSubscriptionRef: record.subscription_ref });
 }
 
 // Refunds every paid invoice of the subscription in full: the purchase, any change of plan since,

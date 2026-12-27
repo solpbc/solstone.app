@@ -546,13 +546,13 @@ async function lapseIfFrom(env, ctx, tag, accountId, subscriptionRef, nowMs) {
   // Reconciliation stands aside for a closing sign-in, and a closure can still be called off.
   if (await closing(env, accountId)) {
     await upsertEntitlement(env.DB, {
-      accountId, service, status: 'lapsed', currentPeriodEnd: null,
+      accountId, service, guard: { prior: entitlement }, status: 'lapsed', currentPeriodEnd: null,
       source: 'stripe', sourceRef: null, cancelAtPeriodEnd: false, nowMs,
     });
     if (tag === 'spb') await markSpbBindingLapsed(env.DB, { accountId, nowMs });
     return;
   }
-  await reconcile(env, accountId, nowMs, ctx, { paid: null });
+  await reconcile(env, accountId, nowMs, ctx, { paid: null, deletedSubscriptionRef: subscriptionRef });
 }
 
 // Takes off everything a purchase put on a sign-in.
@@ -654,7 +654,10 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
   const answers = Boolean(GUEST[row.service].answer);
   // Once its journal can collect a credential, a repeated event has nothing left to do.
   if (answers && row.outcome !== 'attaching') return;
-  await complete(row.account_id);
+  // A currently unconfirmed payment is not a refusal. Keep the first
+  // attachment retryable without releasing a credential or starting a refund.
+  const confirmed = await complete(row.account_id, row.service);
+  if (row.outcome === 'attaching' && !confirmed) throw new Error('guest subscription not confirmed');
   const entitlement = await getEntitlement(env.DB, { accountId: row.account_id, service: GUEST[row.service].service });
   if (answers && entitlement?.source_ref !== subscriptionId) {
     await refuse(env, row, { reason: await covered(env, row.service, row.account_id, subscriptionId) ? 'covered' : 'other' });

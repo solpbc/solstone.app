@@ -30,10 +30,12 @@ export async function reconcileSppEntitlement(env, accountId, nowMs, ctx, opts =
   const row = await getEntitlement(env.DB, { accountId, service: SPP_HOSTED_SERVICE });
   // An older subscription's end says nothing about the one on record.
   if (opts.deletedSubscriptionRef && row?.source_ref && row.source_ref !== opts.deletedSubscriptionRef) return;
+  const guard = opts.guard ?? (opts.deletedSubscriptionRef ? { prior: row } : undefined);
   const paid = opts.paid !== undefined ? opts.paid : paidSignalFromRow(row);
 
   if (paid) {
     await upsertEntitlement(env.DB, {
+      guard,
       accountId,
       service: SPP_HOSTED_SERVICE,
       status: paid.status,
@@ -48,6 +50,7 @@ export async function reconcileSppEntitlement(env, accountId, nowMs, ctx, opts =
   const application = await getScoutApplicationStatusByAccount(env.DB, { accountId });
   if (application?.status === 'approved') {
     await upsertEntitlement(env.DB, {
+      guard,
       accountId,
       service: SPP_HOSTED_SERVICE,
       status: 'active',
@@ -60,6 +63,7 @@ export async function reconcileSppEntitlement(env, accountId, nowMs, ctx, opts =
     return;
   }
   await upsertEntitlement(env.DB, {
+    guard,
     accountId,
     service: SPP_HOSTED_SERVICE,
     status: 'lapsed',
