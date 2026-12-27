@@ -2,6 +2,7 @@ import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { runSolstoneMeOrphanDnsSweep } from '../src/solstone-me-dns-sweep.js';
+import { bindings, ledger, zone, expectedOrphans } from './dns-status-fixture.js';
 import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
 import {
   installConsoleSpy,
@@ -49,6 +50,24 @@ describe('solstone.me orphan DNS sweep', () => {
     vi.restoreAllMocks();
     vi.unstubAllGlobals();
     vi.useRealTimers();
+  });
+
+  it('classifies the same mixed zone as Node status before the binding recheck', async () => {
+    const env = testEnv();
+    const account = await seedAccount({ email: 'status@example.com', testEnv: env });
+    for (const { label } of ledger) {
+      await env.DB.prepare('INSERT INTO mcp_bridge_hostname_ledger (label, created_at) VALUES (?, ?)')
+        .bind(label, 1000).run();
+    }
+    for (const row of bindings) {
+      await env.DB.prepare(
+        'INSERT INTO mcp_bridge_bindings (account_id, instance_id, label, created_at, acme_account_uri) VALUES (?, ?, ?, ?, ?)'
+      ).bind(account.accountId, 'inst-1', row.label, 1000, row.acme_account_uri).run();
+    }
+    for (const record of zone) fakeZone.addRecord(record);
+    const afterClassify = vi.fn();
+    await runSolstoneMeOrphanDnsSweep(env, { afterClassify });
+    expect(afterClassify).toHaveBeenCalledWith(expectedOrphans.map(label => `${label}.solstone.me`));
   });
 
   it('deletes orphan CAA+A records, preserves live binding records, and issues no batch on second run', async () => {

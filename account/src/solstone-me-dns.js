@@ -169,6 +169,43 @@ export async function applyLabelBatch(env, body, reportRejection = false) {
   }
 }
 
+const LABEL_PATTERN = /^[a-z2-7]{8}$/;
+const MANAGED_NAME_PATTERN = /^[a-z2-7]{8}\.solstone\.me$/;
+const PROTECTED_NAMES = new Set([
+  'solstone.me',
+  'www.solstone.me',
+  'bridge.solstone.me',
+  '*.solstone.me',
+]);
+
+export function classifySolstoneMeOrphans(records, bindingLabels, ledgerLabels) {
+  const validBindings = new Set(
+    (bindingLabels || []).filter((l) => typeof l === 'string' && LABEL_PATTERN.test(l))
+  );
+  const validLedgers = new Set(
+    (ledgerLabels || []).filter((l) => typeof l === 'string' && LABEL_PATTERN.test(l))
+  );
+
+  const namesInZone = new Set();
+  for (const rec of (records || [])) {
+    if (rec?.name) {
+      namesInZone.add(rec.name);
+    }
+  }
+
+  const orphans = [];
+  for (const name of namesInZone) {
+    if (PROTECTED_NAMES.has(name)) continue;
+    if (!MANAGED_NAME_PATTERN.test(name)) continue;
+    const label = name.slice(0, 8);
+    if (validLedgers.has(label) && !validBindings.has(label)) {
+      orphans.push(name);
+    }
+  }
+
+  return orphans.sort();
+}
+
 export function labelRecordsMatch(records, { hostname, accountUri, addresses }) {
   if (!Array.isArray(records)) return false;
   const expectedCaaValue = `letsencrypt.org; accounturi=${accountUri}; validationmethods=tls-alpn-01`;
