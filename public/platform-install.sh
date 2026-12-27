@@ -4,7 +4,7 @@
 # Copyright (c) 2026 sol pbc
 
 
-INSTALLER_REVISION=31
+INSTALLER_REVISION=35
 EMBEDDED_MIN_INSTALLER_REVISION=20
 TEST_SEAM=0
 
@@ -671,6 +671,14 @@ resolve_rpm_action() {
     return 0
 }
 
+# A new system has no package index yet, and apt then leaves out recommended
+# packages without saying so. An old index still helps when a source doesn't
+# answer, so neither a failure nor a long wait is a reason to stop.
+refresh_package_index() {
+    [ "$1" = deb ] || return 0
+    timeout 180 apt-get update >&2 || echo "solstone-pkg-helper: apt-get update did not finish" >&2
+}
+
 package_manager_command() {
     pmc_mode="$1"
     pmc_type="$2"
@@ -689,7 +697,8 @@ package_manager_command() {
                 set -- apt-get install -y --reinstall --no-remove "$pmc_path"
             fi
             if [ "$pmc_mode" = "plan" ]; then
-                printf 'DEBIAN_FRONTEND=noninteractive'
+                # The refresh runs before the last check of the package.
+                printf 'apt-get update; DEBIAN_FRONTEND=noninteractive'
                 for arg in "$@"; do
                     printf ' %s' "$arg"
                 done
@@ -991,12 +1000,16 @@ handle_plan_pkg() {
 
 # The profiles use AppArmor 4 syntax. Keep older parsers outside this path.
 # Prints nothing and returns 0 when this profile isn't ours to load here.
+# Ubuntu blocks these windows with a setting, and with a rule for bwrap that
+# systems made from it can have without the setting. That file stays when AppArmor
+# is off, and nothing can be loaded then.
 activate_app_profile() {
     profile=/usr/share/solstone-linux/apparmor/$1
     active=/etc/apparmor.d/$1
     [ -f "$profile" ] && [ -x /usr/sbin/apparmor_parser ] &&
-        [ -f /etc/apparmor.d/abi/4.0 ] &&
-        [ "$(cat /proc/sys/kernel/apparmor_restrict_unprivileged_userns 2>/dev/null)" = 1 ] || return 0
+        [ -f /etc/apparmor.d/abi/4.0 ] && /usr/bin/aa-enabled --quiet 2>/dev/null &&
+        { [ "$(cat /proc/sys/kernel/apparmor_restrict_unprivileged_userns 2>/dev/null)" = 1 ] ||
+            [ -e /etc/apparmor.d/bwrap-userns-restrict ]; } || return 0
     # Respect an administrator's existing profile. An existing link must name
     # the precise file installed by this package.
     if [ -L "$active" ]; then
@@ -1093,6 +1106,10 @@ verify_and_apply_staged_slot() {
         cleanup_apply_slot
         echo "ERROR:digest-mismatch"
         return 1
+    fi
+
+    if [ "$ALLOW_TEST_FLAGS" -ne 1 ] || [ "$HELPER_UID" -eq 0 ] || [ ! -d "$FAKE_PKG_DB" ]; then
+        refresh_package_index "$vas_type"
     fi
 
     # Set package-manager-time permissions strictly right before final hash & exec.
@@ -1745,7 +1762,7 @@ fi
 SOLSTONE_RUNTIME_FILE_4_END
     then report_exit refusal runtime-unavailable "$(solstone_msg 116)"; fi
     chmod 0700 "$BUNDLED_RUNTIME/handlers/tmux/v1/uninstall-tmux-service" || report_exit refusal runtime-unavailable "$(solstone_msg 62)"
-    EMBEDDED_PKG_HELPER_SHA256="2ec94ec2c921f67c48ee99496242c85cdca06cb977b23c581ac957f9f4518ce3"
+    EMBEDDED_PKG_HELPER_SHA256="349ad14daee48191b58bdadf52dfb9b22d82ff849557d2b1eab9ff8b2a56c9d0"
 }
 
 # BEGIN shared install_hint
@@ -1923,6 +1940,8 @@ RESOLVED_VERSION=""
 HOST_ARCH=""
 HOST_OS=""
 FETCH_TOOL=""
+CURL_RETRY_ALL_ERRORS=""
+CURL_RETRY_ALL_ERRORS_CHECKED=0
 TREE_FD=8
 PKG_FD=9
 PACKAGE_HELPER_READY=0
@@ -2174,7 +2193,7 @@ finish_journal_install() {
                 log_info "$(solstone_msg 154 "$fj_cmd" "open /init")"
             else
                 log_info "$(solstone_msg 152 "$fj_cmd" "open /init")"
-                log_info "$(solstone_msg 373)"
+                log_info "$(solstone_msg 371)"
             fi
             log_info "$(solstone_msg 18 "$fj_cmd" "open /app/network/")"
         else
@@ -2182,37 +2201,37 @@ finish_journal_install() {
             if [ -n "$fj_port" ]; then
                 log_info "$(solstone_msg 155 "SSH")"
                 log_info "  ssh -N -L ${fj_port}:127.0.0.1:${fj_port} -L 7659:127.0.0.1:7659 YOUR_LOGIN@JOURNAL_COMPUTER"
-                log_info "$(solstone_msg 333 "YOUR_LOGIN" "JOURNAL_COMPUTER" "SSH")"
-                log_info "$(solstone_msg 413 "$fj_cmd" "open /init --print-url")"
+                log_info "$(solstone_msg 331 "YOUR_LOGIN" "JOURNAL_COMPUTER" "SSH")"
+                log_info "$(solstone_msg 411 "$fj_cmd" "open /init --print-url")"
             fi
             log_info "$(solstone_msg 19 "$fj_cmd" "open /app/network/ --print-url")"
         fi
     else
         if [ -z "$fj_port" ]; then
-            log_info "$(solstone_msg 447 "/init" "http://localhost:5015/init")"
+            log_info "$(solstone_msg 445 "/init" "http://localhost:5015/init")"
             return 0
         fi
         log_info "$(solstone_msg 153 "$fj_url" "/init")"
         if [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && command -v xdg-open >/dev/null 2>&1; then
             if ! xdg-open "$fj_url/init" </dev/null >/dev/null 2>&1; then
-                log_info "$(solstone_msg 372)"
+                log_info "$(solstone_msg 370)"
             fi
         else
             log_info "$(solstone_msg 155 "SSH")"
             log_info "  ssh -N -L ${fj_port}:127.0.0.1:${fj_port} -L 7659:127.0.0.1:7659 YOUR_LOGIN@JOURNAL_COMPUTER"
-            log_info "$(solstone_msg 334 "YOUR_LOGIN" "JOURNAL_COMPUTER" "SSH" "$fj_url" "/init")"
+            log_info "$(solstone_msg 332 "YOUR_LOGIN" "JOURNAL_COMPUTER" "SSH" "$fj_url" "/init")"
         fi
         log_info "$(solstone_msg 17 "$fj_url" "/app/network/")"
     fi
     case " ${REPORT_COMPONENTS:-$SELECTED_COMPONENTS} " in
         *" desktop "*)
-            [ "${HEADLESS_FRESH_MOVE:-0}" -eq 1 ] || log_info "$(solstone_msg 295)"
+            [ "${HEADLESS_FRESH_MOVE:-0}" -eq 1 ] || log_info "$(solstone_msg 293)"
             ;;
         *)
             if [ "${HEADLESS_FRESH_MOVE:-0}" -eq 0 ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && [ -d "${SCRATCH_DIR}/manifest/components/desktop/arches/${HOST_ARCH}" ]; then
-                log_info "$(solstone_msg 446)"
+                log_info "$(solstone_msg 444)"
                 log_info "  curl -fsSL https://solstone.app/install.sh | sh -s -- --components desktop"
-                log_info "$(solstone_msg 412)"
+                log_info "$(solstone_msg 410)"
             fi
             ;;
     esac
@@ -2277,10 +2296,10 @@ enable_automatic_updates() {
     [ "$OPT_NO_PATH" -eq 0 ] || eau_off="$(shell_quote "$eau_bin") update --automatic off"
     case " ${REPORT_COMPONENTS:-$SELECTED_COMPONENTS} " in
         *" desktop "*)
-            add_notice "$(solstone_msg 485 "$eau_off")"
+            add_notice "$(solstone_msg 483 "$eau_off")"
             ;;
         *)
-            add_notice "$(solstone_msg 487 "$eau_off")"
+            add_notice "$(solstone_msg 485 "$eau_off")"
             ;;
     esac
 }
@@ -2291,7 +2310,7 @@ point_package_route_at_repository() {
     if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_ETC_ROOT:-}" ]; then ppr_etc="$SOLSTONE_ETC_ROOT"; fi
     grep -rqsF 'updates.solstone.app/linux/' "$ppr_etc/apt/sources.list" "$ppr_etc/apt/sources.list.d" \
         "$ppr_etc/yum.repos.d" "$ppr_etc/zypp/repos.d" && return 0
-    log_info "$(solstone_msg 448 "solstone.app/install#linux-packages")"
+    log_info "$(solstone_msg 446 "solstone.app/install#linux-packages")"
 }
 
 finish_desktop_install() {
@@ -2305,7 +2324,31 @@ finish_desktop_install() {
         *" desktop "*) ;;
         *) return 0 ;;
     esac
-    log_info "$(solstone_msg 282)"
+    log_info "$(solstone_msg 280)"
+}
+
+desktop_windows_hint() {
+    [ "$HOST_OS" = linux ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] || return 0
+    dwh_app="${MOVE_DESKTOP_BIN:-}"
+    if [ -z "$dwh_app" ]; then
+        case " ${REPORT_COMPONENTS:-$SELECTED_COMPONENTS} " in
+            *" desktop "*) ;;
+            *) return 0 ;;
+        esac
+        dwh_app="${OPT_PREFIX}/bin/solstone-linux"
+        case " $PACKAGE_SELECTED_COMPONENTS " in
+            *" desktop "*)
+                dwh_app=/usr/bin/solstone-linux
+                if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_FAKE_ROOT:-}" ]; then
+                    dwh_app="${SOLSTONE_FAKE_ROOT}/usr/bin/solstone-linux"
+                fi
+                ;;
+        esac
+    fi
+    [ -x "$dwh_app" ] || return 0
+    dwh_said=$("$dwh_app" doctor --windows 2>/dev/null </dev/null) || return 0
+    [ -z "$dwh_said" ] || log_info "
+$dwh_said"
 }
 
 report_exit() {
@@ -2320,7 +2363,7 @@ report_exit() {
             fi
         else
             code=rollback-failed
-            message="$(solstone_msg 330 "$message")"
+            message="$(solstone_msg 328 "$message")"
         fi
     fi
     [ "$MOVE_DESKTOP_STEP" -eq 0 ] || move_restore_options
@@ -2337,26 +2380,26 @@ report_exit() {
         fi
         if [ "$mr_restored" -eq 0 ]; then
             code=rollback-failed
-            message="$(solstone_msg 415 "$message" "$mr_receipt")"
+            message="$(solstone_msg 413 "$message" "$mr_receipt")"
         elif [ "$NATIVE_COMMITTED" -eq 1 ]; then
-            message="$(solstone_msg 488 "$message" "${JOURNAL_PREFIX:-$OPT_PREFIX}" "install.sh")"
+            message="$(solstone_msg 486 "$message" "${JOURNAL_PREFIX:-$OPT_PREFIX}" "install.sh")"
         else
-            mr_lead="$(solstone_msg 291)"
-            [ "$code" != interrupted ] || mr_lead="$(solstone_msg 337)"
-            message="$(solstone_msg 417 "$message" "${JOURNAL_PREFIX:-$OPT_PREFIX}" "$mr_lead" "install.sh")"
+            mr_lead="$(solstone_msg 289)"
+            [ "$code" != interrupted ] || mr_lead="$(solstone_msg 335)"
+            message="$(solstone_msg 415 "$message" "${JOURNAL_PREFIX:-$OPT_PREFIX}" "$mr_lead" "install.sh")"
         fi
         NATIVE_ATTEMPTED=0
     fi
     if [ "$status" != success ] && [ "$NATIVE_ATTEMPTED" -eq 1 ]; then
-        rx_then="$(solstone_msg 292)"
-        [ "$code" != interrupted ] || rx_then="$(solstone_msg 338)"
+        rx_then="$(solstone_msg 290)"
+        [ "$code" != interrupted ] || rx_then="$(solstone_msg 336)"
         if [ "$NATIVE_COMMITTED" -eq 1 ]; then
-            message="$(solstone_msg 389 "$message" "install.sh")"
+            message="$(solstone_msg 387 "$message" "install.sh")"
         elif ! journal_tree_shape_present; then
-            message="$(solstone_msg 392 "$message" "$rx_then" "install.sh")"
+            message="$(solstone_msg 390 "$message" "$rx_then" "install.sh")"
         else
-            if [ "$code" = interrupted ]; then rx_lead="$(solstone_msg 337)"; else rx_lead="$(solstone_msg 291)"; fi
-            message="$(solstone_msg 287 "$message" "$rx_lead" "install.sh")"
+            if [ "$code" = interrupted ]; then rx_lead="$(solstone_msg 335)"; else rx_lead="$(solstone_msg 289)"; fi
+            message="$(solstone_msg 285 "$message" "$rx_lead" "install.sh")"
         fi
     fi
     operation=install
@@ -2458,11 +2501,11 @@ report_exit() {
             "$(json_string "$status_json")" "$(json_string "$operation")" "$(json_string "$OPT_PREFIX")" "$(json_string "$code")" "$(json_string "$message")" "$(json_string "$OPT_LANE")" "$(json_string "${RESOLVED_VERSION:-$OPT_VERSION}")" "$(json_string "$HOST_ARCH")" "$(json_string "$OPT_ROUTE")" "$(json_string "$lock_st")" "$(json_string "$snap_st")" "$receipts_json" "${OPT_NOTICES_JSON}" "$(json_string "$v_layer")" "$(json_string "$m_state")" "$comp_json"
     else
         if [ "$status" = "success" ] && [ "$OPT_DRY_RUN" -eq 1 ]; then
-            log_info "$(solstone_msg 325)"
+            log_info "$(solstone_msg 323)"
         elif [ "$status" = "success" ]; then
             case "$operation" in
-                upgrade) log_info "$(solstone_msg 475)" ;;
-                uninstall) log_info "$(solstone_msg 464)" ;;
+                upgrade) log_info "$(solstone_msg 473)" ;;
+                uninstall) log_info "$(solstone_msg 462)" ;;
                 *) log_info "$(solstone_msg 164)" ;;
             esac
             if [ "$OPT_UNINSTALL" -eq 0 ]; then
@@ -2486,16 +2529,17 @@ report_exit() {
                 esac
                 case "$OPT_ROUTE" in tree|mixed) log_info "$(solstone_msg 165 "$OPT_PREFIX")" ;; esac
                 if [ "$OPT_NO_START" -eq 1 ]; then
-                    log_info "$(solstone_msg 353 "--no-start")"
+                    log_info "$(solstone_msg 351 "--no-start")"
                 elif [ -n "$OPT_NO_START_COMPONENTS" ]; then
-                    log_info "$(solstone_msg 353 "--no-start-components $OPT_NO_START_COMPONENTS")"
+                    log_info "$(solstone_msg 351 "--no-start-components $OPT_NO_START_COMPONENTS")"
                 fi
                 if [ "$OPT_NO_PATH" -eq 0 ] && [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/solstone/env" ]; then
                     env_command=". \"${XDG_CONFIG_HOME:-$HOME/.config}/solstone/env\""
-                    log_info "$(solstone_msg 478 "$env_command")"
+                    log_info "$(solstone_msg 476 "$env_command")"
                 fi
                 finish_journal_install
                 finish_desktop_install
+                desktop_windows_hint
                 point_package_route_at_repository
             fi
         else
@@ -2540,7 +2584,7 @@ detect_host() {
     case "$u_os" in
         Linux) HOST_OS="linux" ;;
         Darwin) HOST_OS="darwin" ;;
-        *) report_exit "refusal" "unsupported-platform" "$(solstone_msg 294 "$u_os")" ;;
+        *) report_exit "refusal" "unsupported-platform" "$(solstone_msg 292 "$u_os")" ;;
     esac
     case "$u_arch" in
         x86_64|amd64)
@@ -2554,7 +2598,7 @@ detect_host() {
             ;;
     esac
     if [ "$HOST_OS" = "darwin" ] && [ "$HOST_ARCH" != "aarch64" ]; then
-        report_exit "refusal" "unsupported-arch" "$(solstone_msg 365)"
+        report_exit "refusal" "unsupported-arch" "$(solstone_msg 363)"
     fi
 }
 
@@ -2573,10 +2617,19 @@ refuse_missing_prerequisite() {
     rmp_package="$4"
     rmp_purpose="$5"
     case "$rmp_grammar" in
-        neither) rmp_found="$(solstone_msg 481)" ;;
-        *) rmp_found="$(solstone_msg 482)" ;;
+        neither) rmp_found="$(solstone_msg 479)" ;;
+        *) rmp_found="$(solstone_msg 480)" ;;
     esac
     report_exit "refusal" "$rmp_code" "$(solstone_msg 23 "$rmp_missing" "$rmp_found" "$rmp_purpose" "$(install_hint "$rmp_package" "$(os_release_path)")")"
+}
+
+detect_curl_retry_all_errors() {
+    [ "$CURL_RETRY_ALL_ERRORS_CHECKED" -eq 1 ] && return 0
+    CURL_RETRY_ALL_ERRORS_CHECKED=1
+    CURL_RETRY_ALL_ERRORS=""
+    case "$(curl -q --help all 2>/dev/null || curl -q --help 2>/dev/null)" in
+        *--retry-all-errors*) CURL_RETRY_ALL_ERRORS="--retry-all-errors" ;;
+    esac
 }
 
 detect_fetch_tool() {
@@ -2585,8 +2638,8 @@ detect_fetch_tool() {
     elif command -v wget >/dev/null 2>&1; then
         FETCH_TOOL="wget"
     else
-        _sol_neither="$(solstone_msg 281)"
-        refuse_missing_prerequisite "missing-fetch-tool" neither "$(solstone_msg 286 "$_sol_neither" "curl" "wget")" curl "$(solstone_msg 293)"
+        _sol_neither="$(solstone_msg 279)"
+        refuse_missing_prerequisite "missing-fetch-tool" neither "$(solstone_msg 284 "$_sol_neither" "curl" "wget")" curl "$(solstone_msg 291)"
     fi
 }
 
@@ -2676,11 +2729,11 @@ macos_select_tools() {
 
 macos_check_version() {
     mac_version=$("$MACOS_SW_VERS" -productVersion 2>/dev/null) \
-        || macos_refuse unsupported-platform "$(solstone_msg 255)"
+        || macos_refuse unsupported-platform "$(solstone_msg 253)"
     mac_major=${mac_version%%.*}
-    case "$mac_major" in ""|*[!0-9]*) macos_refuse unsupported-platform "$(solstone_msg 256 "$mac_version")" ;; esac
+    case "$mac_major" in ""|*[!0-9]*) macos_refuse unsupported-platform "$(solstone_msg 254 "$mac_version")" ;; esac
     [ "$mac_major" -ge 15 ] \
-        || macos_refuse unsupported-platform "$(solstone_msg 367)"
+        || macos_refuse unsupported-platform "$(solstone_msg 365)"
 }
 
 macos_component_identity() {
@@ -2697,7 +2750,7 @@ macos_component_identity() {
             MAC_COMPONENT_ROUTE="macos"
             MAC_COMPONENT_CHANNEL="solstone-macos"
             ;;
-        *) macos_refuse unknown-component "$(solstone_msg 470 "$1")" ;;
+        *) macos_refuse unknown-component "$(solstone_msg 468 "$1")" ;;
     esac
     MAC_COMPONENT_TEAM="7QCG8V4M6H"
 }
@@ -2718,28 +2771,28 @@ macos_verify_app() {
     fi
     if [ "$mva_context" = installed ]; then
         "$MACOS_CODESIGN" --verify --deep --verbose=2 "$mva_path" >/dev/null 2>&1 \
-            || macos_refuse signature-invalid "$(solstone_msg 381 "$MAC_COMPONENT_NAME")"
+            || macos_refuse signature-invalid "$(solstone_msg 379 "$MAC_COMPONENT_NAME")"
     else
         "$MACOS_CODESIGN" --verify --strict --deep --verbose=2 "$mva_path" >/dev/null 2>&1 \
-            || macos_refuse signature-invalid "$(solstone_msg 375 "$MAC_COMPONENT_NAME")"
+            || macos_refuse signature-invalid "$(solstone_msg 373 "$MAC_COMPONENT_NAME")"
     fi
     mva_details="${SCRATCH_DIR}/codesign-details.$$"
     "$MACOS_CODESIGN" -dvvv "$mva_path" >"$mva_details" 2>&1 \
         || macos_refuse_app signature-invalid \
-            "$(solstone_msg 378 "$MAC_COMPONENT_NAME")" \
-            "$(solstone_msg 384 "$MAC_COMPONENT_NAME")"
-    grep -Fqx "Identifier=$mva_id" "$mva_details" \
-        || macos_refuse_app identity-mismatch \
             "$(solstone_msg 376 "$MAC_COMPONENT_NAME")" \
             "$(solstone_msg 382 "$MAC_COMPONENT_NAME")"
+    grep -Fqx "Identifier=$mva_id" "$mva_details" \
+        || macos_refuse_app identity-mismatch \
+            "$(solstone_msg 374 "$MAC_COMPONENT_NAME")" \
+            "$(solstone_msg 380 "$MAC_COMPONENT_NAME")"
     grep -Fqx "TeamIdentifier=$MAC_COMPONENT_TEAM" "$mva_details" \
         || macos_refuse_app identity-mismatch \
-            "$(solstone_msg 377 "$MAC_COMPONENT_NAME")" \
-            "$(solstone_msg 383 "$MAC_COMPONENT_NAME")"
+            "$(solstone_msg 375 "$MAC_COMPONENT_NAME")" \
+            "$(solstone_msg 381 "$MAC_COMPONENT_NAME")"
     "$MACOS_SPCTL" --assess --type execute --verbose=2 "$mva_path" >/dev/null 2>&1 \
         || macos_refuse_app notarization-invalid \
-            "$(solstone_msg 252 "$MAC_COMPONENT_NAME")" \
-            "$(solstone_msg 254 "$MAC_COMPONENT_NAME")"
+            "$(solstone_msg 250 "$MAC_COMPONENT_NAME")" \
+            "$(solstone_msg 252 "$MAC_COMPONENT_NAME")"
 }
 
 macos_fetch_dmg() {
@@ -2751,6 +2804,7 @@ macos_fetch_dmg() {
     log_info "$(solstone_msg 142 "$MAC_COMPONENT_NAME")"
     command -v curl >/dev/null 2>&1 \
         || macos_refuse missing-fetch-tool "$(solstone_msg 118 "curl")"
+    detect_curl_retry_all_errors
     mfd_code=$(curl -q -s -S --connect-timeout 10 --max-time 120 --retry 0 --max-redirs 0 \
         -w "%{http_code}" -D "$mfd_headers" -o /dev/null "$mfd_url") || mfd_code="000"
     if [ "$mfd_code" = "000" ]; then
@@ -2762,16 +2816,16 @@ macos_fetch_dmg() {
     if [ "$TEST_SEAM" -eq 1 ]; then
         case "$mfd_location" in
             "${MACOS_DOWNLOAD_ORIGIN}/${mfd_channel}/"*.dmg) ;;
-            *) macos_refuse redirect-refused "$(solstone_msg 397)" ;;
+            *) macos_refuse redirect-refused "$(solstone_msg 395)" ;;
         esac
     else
         case "$mfd_location" in
             "https://updates.solstone.app/${mfd_channel}/"*.dmg) ;;
-            *) macos_refuse redirect-refused "$(solstone_msg 397)" ;;
+            *) macos_refuse redirect-refused "$(solstone_msg 395)" ;;
         esac
     fi
-    case "$mfd_location" in *'?'*|*'#'*|*'@'*) macos_refuse redirect-refused "$(solstone_msg 396)" ;; esac
-    mfd_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 1 --max-redirs 0 \
+    case "$mfd_location" in *'?'*|*'#'*|*'@'*) macos_refuse redirect-refused "$(solstone_msg 394)" ;; esac
+    mfd_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 1 $CURL_RETRY_ALL_ERRORS --max-redirs 0 \
         -w "%{http_code}" -o "$mfd_dest" "$mfd_location") || mfd_code="000"
     if [ "$mfd_code" = "000" ]; then
         macos_refuse fetch-failed "$(solstone_msg 141 "$MAC_COMPONENT_NAME")"
@@ -2805,9 +2859,9 @@ macos_install_component() {
     mic_dmg="${SCRATCH_DIR}/${mic_component}.dmg"
     macos_fetch_dmg "$MAC_COMPONENT_ROUTE" "$MAC_COMPONENT_CHANNEL" "$mic_dmg"
     "$MACOS_CODESIGN" --verify --strict --verbose=2 "$mic_dmg" >/dev/null 2>&1 \
-        || macos_refuse signature-invalid "$(solstone_msg 379 "$MAC_COMPONENT_NAME")"
+        || macos_refuse signature-invalid "$(solstone_msg 377 "$MAC_COMPONENT_NAME")"
     "$MACOS_SPCTL" --assess --type open --context context:primary-signature --verbose=2 "$mic_dmg" >/dev/null 2>&1 \
-        || macos_refuse notarization-invalid "$(solstone_msg 253 "$MAC_COMPONENT_NAME")"
+        || macos_refuse notarization-invalid "$(solstone_msg 251 "$MAC_COMPONENT_NAME")"
 
     mic_mount="${SCRATCH_DIR}/mount-${mic_component}"
     mkdir "$mic_mount" || macos_refuse mount-failed "$(solstone_msg 61 "$MAC_COMPONENT_NAME")"
@@ -2836,12 +2890,12 @@ macos_install_component() {
     mv -n "$mic_stage" "$mic_destination" \
         || macos_refuse install-failed "$(solstone_msg 55 "$MAC_COMPONENT_NAME" "$MACOS_APPLICATIONS")"
     if [ -e "$mic_stage" ] || [ -L "$mic_stage" ]; then
-        macos_refuse install-conflict "$(solstone_msg 483 "$MAC_COMPONENT_NAME")"
+        macos_refuse install-conflict "$(solstone_msg 481 "$MAC_COMPONENT_NAME")"
     fi
     rmdir "$mic_stage_root" 2>/dev/null || true
     MACOS_STAGE_ROOT=""
     if ! "$MACOS_HDIUTIL" detach "$mic_mount" -quiet >/dev/null 2>&1; then
-        log_info "$(solstone_msg 289 "$MAC_COMPONENT_NAME")"
+        log_info "$(solstone_msg 287 "$MAC_COMPONENT_NAME")"
     fi
     MACOS_MOUNT_POINT=""
     SUCCEEDED_COMPONENTS="${SUCCEEDED_COMPONENTS}${SUCCEEDED_COMPONENTS:+ }${mic_component}"
@@ -2866,15 +2920,15 @@ macos_selection_menu() {
         OPT_COMPONENTS="journal"
         return 0
     fi
-    (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 356 > /dev/tty)
+    (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 354 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 3 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 4 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 7 > /dev/tty)
     mac_tries=0
     while :; do
-        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 345 "Enter" > /dev/tty)
+        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 343 "Enter" > /dev/tty)
         read -r mac_choice < /dev/tty \
-            || macos_refuse invalid-selection "$(solstone_msg 283)"
+            || macos_refuse invalid-selection "$(solstone_msg 281)"
         case "$mac_choice" in
             1) OPT_COMPONENTS="all"; return 0 ;;
             ""|2) OPT_COMPONENTS="journal"; return 0 ;;
@@ -2892,18 +2946,18 @@ run_macos() {
         || macos_refuse home-unavailable "$(solstone_msg 10)"
     macos_check_version
     if [ "$OPT_LANE" != release ] || [ -n "$OPT_VERSION" ]; then
-        macos_refuse unsupported-option "$(solstone_msg 394)"
+        macos_refuse unsupported-option "$(solstone_msg 392)"
     fi
     if [ "$OPT_UPGRADE" -eq 1 ]; then
-        macos_refuse app-updates-in-app "$(solstone_msg 395)"
+        macos_refuse app-updates-in-app "$(solstone_msg 393)"
     fi
     if [ "$OPT_UNINSTALL" -eq 1 ]; then
-        macos_refuse unsupported-option "$(solstone_msg 393)"
+        macos_refuse unsupported-option "$(solstone_msg 391)"
     fi
     if [ "$OPT_ROUTE_EXPLICIT" -eq 1 ] || [ "$OPT_PREFIX_EXPLICIT" -eq 1 ] || [ "$OPT_ORIGIN_EXPLICIT" -eq 1 ] \
         || [ "$OPT_NO_START" -eq 1 ] || [ "$OPT_NO_PATH" -eq 1 ] || [ "$OPT_NO_AUTO_UPDATE" -eq 1 ] \
         || [ "$OPT_CONFIRM_PACKAGE_COMMAND" -eq 1 ] || [ -n "$OPT_NO_START_COMPONENTS" ]; then
-        macos_refuse unsupported-option "$(solstone_msg 371)"
+        macos_refuse unsupported-option "$(solstone_msg 369)"
     fi
 
     SCRATCH_DIR=$(mktemp -d /var/tmp/solstone-macos-install.XXXXXX 2>/dev/null || mktemp -d /tmp/solstone-macos-install.XXXXXX) \
@@ -2926,10 +2980,10 @@ run_macos() {
             mac_raw_components=$(printf '%s' "$OPT_COMPONENTS" | tr ',' ' ')
             SELECTED_COMPONENTS=""
             for mac_component in $mac_raw_components; do
-                case "$mac_component" in journal|app) ;; *) macos_refuse unknown-component "$(solstone_msg 470 "$mac_component")" ;; esac
+                case "$mac_component" in journal|app) ;; *) macos_refuse unknown-component "$(solstone_msg 468 "$mac_component")" ;; esac
                 case " $SELECTED_COMPONENTS " in *" $mac_component "*) ;; *) SELECTED_COMPONENTS="${SELECTED_COMPONENTS}${SELECTED_COMPONENTS:+ }${mac_component}" ;; esac
             done
-            [ -n "$SELECTED_COMPONENTS" ] || macos_refuse missing-value "$(solstone_msg 277 "--components")"
+            [ -n "$SELECTED_COMPONENTS" ] || macos_refuse missing-value "$(solstone_msg 275 "--components")"
             ;;
     esac
     REPORT_COMPONENTS="$SELECTED_COMPONENTS"
@@ -2937,22 +2991,22 @@ run_macos() {
         macos_install_component "$mac_component"
     done
     if [ "$OPT_DRY_RUN" -eq 1 ]; then
-        macos_report_exit success dry-run-completed "$(solstone_msg 326)"
+        macos_report_exit success dry-run-completed "$(solstone_msg 324)"
     fi
-    macos_report_exit success installed "$(solstone_msg 350)"
+    macos_report_exit success installed "$(solstone_msg 348)"
 }
 
 validate_url_security() {
     u="$1"
     case "$u" in
         *@*)
-            report_exit "refusal" "url-userinfo" "$(solstone_msg 477 "$u")"
+            report_exit "refusal" "url-userinfo" "$(solstone_msg 475 "$u")"
             ;;
     esac
 
     case "$u" in
         *#*)
-            report_exit "refusal" "url-fragment" "$(solstone_msg 476 "$u")"
+            report_exit "refusal" "url-fragment" "$(solstone_msg 474 "$u")"
             ;;
     esac
 
@@ -2978,7 +3032,7 @@ validate_url_security() {
             esac
             ;;
         *)
-            report_exit "refusal" "url-security-invalid" "$(solstone_msg 474 "$u")"
+            report_exit "refusal" "url-security-invalid" "$(solstone_msg 472 "$u")"
             ;;
     esac
 }
@@ -2986,17 +3040,17 @@ validate_url_security() {
 validate_origin() {
     case "$OPT_ORIGIN" in
         *@*)
-            report_exit "refusal" "url-userinfo" "$(solstone_msg 477 "$OPT_ORIGIN")"
+            report_exit "refusal" "url-userinfo" "$(solstone_msg 475 "$OPT_ORIGIN")"
             ;;
         *#*)
-            report_exit "refusal" "url-fragment" "$(solstone_msg 476 "$OPT_ORIGIN")"
+            report_exit "refusal" "url-fragment" "$(solstone_msg 474 "$OPT_ORIGIN")"
             ;;
         https://updates.solstone.app)
             return 0
             ;;
         http://127.0.0.1:*)
             if [ "$TEST_SEAM" -ne 1 ]; then
-                report_exit "refusal" "origin-invalid" "$(solstone_msg 327 "https://updates.solstone.app")"
+                report_exit "refusal" "origin-invalid" "$(solstone_msg 325 "https://updates.solstone.app")"
             fi
             origin_port=${OPT_ORIGIN#http://127.0.0.1:}
             case "$origin_port" in
@@ -3010,7 +3064,7 @@ validate_origin() {
             return 0
             ;;
         http://*|https://*)
-            report_exit "refusal" "url-insecure" "$(solstone_msg 296 "$OPT_ORIGIN")"
+            report_exit "refusal" "url-insecure" "$(solstone_msg 294 "$OPT_ORIGIN")"
             ;;
         *)
             report_exit "refusal" "origin-invalid" "$(solstone_msg 189 "$OPT_ORIGIN")"
@@ -3053,44 +3107,44 @@ validate_catalogue_identity() {
     vci_version="$4"
     vci_resolved="$5"
     if [ "$vci_protocol" != "1" ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 269)"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 267)"
     fi
     if [ "$vci_schema" = "1" ]; then
         if [ -f "${vci_manifest_dir}/catalogue_revision" ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 342 "catalogue_revision")"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 340 "catalogue_revision")"
         fi
         if ! is_bare_coordinate "$vci_version"; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 268)"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 266)"
         fi
         if [ "$vci_version" != "$vci_resolved" ]; then
-            report_exit "refusal" "release-coherence" "$(solstone_msg 267)"
+            report_exit "refusal" "release-coherence" "$(solstone_msg 265)"
         fi
     elif [ "$vci_schema" = "2" ]; then
         if [ ! -f "${vci_manifest_dir}/catalogue_revision" ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 343 "catalogue_revision")"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 341 "catalogue_revision")"
         fi
         vci_rev=$(cat "${vci_manifest_dir}/catalogue_revision")
         case "$vci_rev" in
             ""|0|0*|*[!0123456789]*)
-                report_exit "refusal" "schema-invalid" "$(solstone_msg 259 "catalogue_revision")"
+                report_exit "refusal" "schema-invalid" "$(solstone_msg 257 "catalogue_revision")"
                 ;;
         esac
         if [ "${#vci_rev}" -gt 20 ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 258 "catalogue_revision")"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 256 "catalogue_revision")"
         fi
         if ! is_canonical_version "$vci_version"; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 268)"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 266)"
         fi
         vci_journal_ver=$(cat "${vci_manifest_dir}/components/journal/version" 2>/dev/null || true)
         if [ "$vci_version" != "$vci_journal_ver" ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 344)"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 342)"
         fi
         vci_derived="${vci_version}-r${vci_rev}"
         if [ "$vci_derived" != "$vci_resolved" ]; then
-            report_exit "refusal" "release-coherence" "$(solstone_msg 257)"
+            report_exit "refusal" "release-coherence" "$(solstone_msg 255)"
         fi
     else
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 473 "schema_version" "$vci_schema")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 471 "schema_version" "$vci_schema")"
     fi
 }
 
@@ -3117,7 +3171,7 @@ is_canonical_version() {
 
 validate_requested_coordinates() {
     validate_origin
-    case "$OPT_PREFIX" in /*) ;; *) report_exit refusal prefix-invalid "$(solstone_msg 279 "--prefix")" ;; esac
+    case "$OPT_PREFIX" in /*) ;; *) report_exit refusal prefix-invalid "$(solstone_msg 277 "--prefix")" ;; esac
     case "$OPT_PREFIX" in *'"'*|*\\*|*'$'*|*'`'*|*:*|*/../*|*/..|*/./*|*/.) report_exit refusal prefix-invalid "$(solstone_msg 40 "--prefix")" ;; esac
     if [ "$(printf '%s' "$OPT_PREFIX" | LC_ALL=C tr -d '[:cntrl:]')" != "$OPT_PREFIX" ]; then
         report_exit refusal prefix-invalid "$(solstone_msg 31 "--prefix")"
@@ -3159,7 +3213,7 @@ read_manifest_scalar() {
 validate_manifest_identity() {
     for required_scalar in schema_version protocol_version version lane platform_key_id minimum_installer_revision; do
         if [ ! -f "${manifest_dir}/${required_scalar}" ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 261 "$required_scalar")"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 259 "$required_scalar")"
         fi
     done
 
@@ -3180,30 +3234,30 @@ validate_manifest_identity() {
 
     case "$manifest_lane" in
         release|staging|dev) ;;
-        *) report_exit "refusal" "schema-invalid" "$(solstone_msg 263)" ;;
+        *) report_exit "refusal" "schema-invalid" "$(solstone_msg 261)" ;;
     esac
     if [ "$manifest_lane" != "$OPT_LANE" ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 262)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 260)"
     fi
     if [ "${#manifest_platform_key}" -ne 16 ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 266)"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 264)"
     fi
     case "$manifest_platform_key" in
-        *[!0123456789ABCDEF]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 266)" ;;
+        *[!0123456789ABCDEF]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 264)" ;;
     esac
     if [ "$manifest_platform_key" != "$PLATFORM_KEY_ID" ]; then
-        report_exit "refusal" "pin-mismatch" "$(solstone_msg 265)"
+        report_exit "refusal" "pin-mismatch" "$(solstone_msg 263)"
     fi
     case "$manifest_min_revision" in
         ""|0|0*|*[!0123456789]*)
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 264)"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 262)"
             ;;
     esac
     if [ "${#manifest_min_revision}" -gt 20 ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 264)"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 262)"
     fi
     if revision_is_older "$INSTALLER_REVISION" "$manifest_min_revision"; then
-        report_exit "refusal" "revision-too-old" "$(solstone_msg 271 "$manifest_min_revision" "$INSTALLER_REVISION")"
+        report_exit "refusal" "revision-too-old" "$(solstone_msg 269 "$manifest_min_revision" "$INSTALLER_REVISION")"
     fi
 }
 
@@ -3214,7 +3268,7 @@ enforce_file_limit() {
     file_bytes=$(wc -c < "$limited_file" 2>/dev/null) || file_bytes=0
     if [ "$file_bytes" -gt "$byte_limit" ]; then
         rm -f "$limited_file"
-        report_exit "refusal" "response-too-large" "$(solstone_msg 335 "$response_label" "$byte_limit")"
+        report_exit "refusal" "response-too-large" "$(solstone_msg 333 "$response_label" "$byte_limit")"
     fi
 }
 
@@ -3240,10 +3294,10 @@ validate_latest_file() {
             }
             print data_n
         }
-    ') || report_exit "refusal" "latest-invalid" "$(solstone_msg 251)"
+    ') || report_exit "refusal" "latest-invalid" "$(solstone_msg 249)"
     RESOLVED_VERSION=$(dd if="$latest_path" bs=1 count="$latest_shape" 2>/dev/null)
     if ! is_catalogue_coordinate "$RESOLVED_VERSION"; then
-        report_exit "refusal" "latest-invalid" "$(solstone_msg 250)"
+        report_exit "refusal" "latest-invalid" "$(solstone_msg 248)"
     fi
 }
 
@@ -3261,7 +3315,8 @@ fetch_file_with_redirect_check() {
     rm -f "$hdr_file"
 
     if [ "$FETCH_TOOL" = "curl" ]; then
-        http_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 2 --retry-delay 1 --max-redirs 0 -w "%{http_code}" -D "$hdr_file" -o "$dest_path" "$src_url") || http_code="000"
+        detect_curl_retry_all_errors
+        http_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 2 --retry-delay 1 $CURL_RETRY_ALL_ERRORS --max-redirs 0 -w "%{http_code}" -D "$hdr_file" -o "$dest_path" "$src_url") || http_code="000"
         if [ "$http_code" = "200" ]; then
             rm -f "$hdr_file"
             if [ -n "$max_bytes" ]; then
@@ -3272,20 +3327,20 @@ fetch_file_with_redirect_check() {
             loc=$(grep -i '^Location:' "$hdr_file" | head -n 1 | awk '{print $2}' | tr -d '\r\n')
             rm -f "$hdr_file" "$dest_path"
             if [ -z "$loc" ]; then
-                report_exit "refusal" "redirect-refused" "$(solstone_msg 331 "$src_url")"
+                report_exit "refusal" "redirect-refused" "$(solstone_msg 329 "$src_url")"
             fi
             validate_url_security "$loc"
             case "$loc" in
                 *\?*)
-                    report_exit "refusal" "redirect-refused" "$(solstone_msg 332)"
+                    report_exit "refusal" "redirect-refused" "$(solstone_msg 330)"
                     ;;
             esac
             loc_authority=$(printf '%s\n' "$loc" | sed -E 's|^([^:]+://[^/]+).*$|\1|')
             if [ "$loc_authority" != "$init_authority" ]; then
-                report_exit "refusal" "redirect-refused" "$(solstone_msg 332)"
+                report_exit "refusal" "redirect-refused" "$(solstone_msg 330)"
             fi
 
-            hop2_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 2 --retry-delay 1 --max-redirs 0 -w "%{http_code}" -D "$hdr_file" -o "$dest_path" "$loc") || hop2_code="000"
+            hop2_code=$(curl -q -s -S --connect-timeout 10 --speed-limit 1 --speed-time 120 --retry 2 --retry-delay 1 $CURL_RETRY_ALL_ERRORS --max-redirs 0 -w "%{http_code}" -D "$hdr_file" -o "$dest_path" "$loc") || hop2_code="000"
             rm -f "$hdr_file"
             if [ "$hop2_code" = "200" ]; then
                 if [ -n "$max_bytes" ]; then
@@ -3297,7 +3352,7 @@ fetch_file_with_redirect_check() {
                 if [ "$hop2_code" = "000" ]; then
                     report_exit "refusal" "fetch-failed" "$(solstone_msg 52 "$loc")"
                 fi
-                report_exit "refusal" "redirect-refused" "$(solstone_msg 274 "$hop2_code" "$loc")"
+                report_exit "refusal" "redirect-refused" "$(solstone_msg 272 "$hop2_code" "$loc")"
             fi
         else
             rm -f "$hdr_file" "$dest_path"
@@ -3327,7 +3382,7 @@ verify_sha256() {
     expected_hex="$2"
     actual_hex=$(digest_file "$file_path") || report_exit refusal digest-mismatch "$(solstone_msg 77 "$file_path")"
     if [ "$actual_hex" != "$expected_hex" ]; then
-        report_exit "refusal" "digest-mismatch" "$(solstone_msg 354 "SHA256" "$file_path" "$expected_hex" "$actual_hex")"
+        report_exit "refusal" "digest-mismatch" "$(solstone_msg 352 "SHA256" "$file_path" "$expected_hex" "$actual_hex")"
     fi
 }
 
@@ -3345,7 +3400,7 @@ verify_minisign_signature() {
         fi
         return 0
     fi
-    [ -x "$MINISIGN" ] || report_exit refusal verifier-missing "$(solstone_msg 272 "minisign")"
+    [ -x "$MINISIGN" ] || report_exit refusal verifier-missing "$(solstone_msg 270 "minisign")"
     if ! "$MINISIGN" -V -P "$pubkey" -m "$artifact_path" -x "$sig_path" >/dev/null 2>&1; then
         report_exit "refusal" "signature-invalid" "$(solstone_msg 117 "$artifact_path")"
     fi
@@ -3378,7 +3433,7 @@ pq_check_safe_path_arg() {
     case "$1" in
         ""|*"
 "*|*"$(printf '\r')"*)
-            report_exit "refusal" "missing-value" "$(solstone_msg 278 "$2" "--help")"
+            report_exit "refusal" "missing-value" "$(solstone_msg 276 "$2" "--help")"
             ;;
     esac
 }
@@ -3426,7 +3481,7 @@ pq_stage_input_file() {
             ;;
     esac
     if [ "$psif_bytes" -gt "$psif_max" ]; then
-        report_exit "refusal" "response-too-large" "$(solstone_msg 335 "$psif_label" "$psif_max")"
+        report_exit "refusal" "response-too-large" "$(solstone_msg 333 "$psif_label" "$psif_max")"
     fi
     if ! (umask 077 && cp -- "$psif_src" "$psif_dst" 2>/dev/null); then
         report_exit "refusal" "signature-invalid" "$(solstone_msg 117 "$psif_label")"
@@ -4244,7 +4299,7 @@ init_pq_mode() {
     ipm_explicit=0
     if [ -n "$OPT_PQ_VERIFIER" ] || [ -n "$OPT_PQ_TRUST" ] || [ -n "$OPT_PQ_OFFER" ] || [ -n "$OPT_PQ_STATE_DIR" ]; then
         if [ -z "$OPT_PQ_VERIFIER" ] || [ -z "$OPT_PQ_TRUST" ] || [ -z "$OPT_PQ_OFFER" ]; then
-            report_exit "refusal" "missing-value" "$(solstone_msg 278 "--pq-verifier" "--help")"
+            report_exit "refusal" "missing-value" "$(solstone_msg 276 "--pq-verifier" "--help")"
         fi
         pq_check_safe_path_arg "$OPT_PQ_VERIFIER" "--pq-verifier"
         pq_check_safe_path_arg "$OPT_PQ_TRUST" "--pq-trust"
@@ -4440,7 +4495,7 @@ init_pq_mode() {
 
     if [ "$ipm_explicit" -eq 1 ]; then
         if [ "$ipm_requires_prod_origin" -eq 1 ] && [ "$OPT_ORIGIN" != "https://updates.solstone.app" ]; then
-            report_exit "refusal" "origin-invalid" "$(solstone_msg 327 "https://updates.solstone.app")"
+            report_exit "refusal" "origin-invalid" "$(solstone_msg 325 "https://updates.solstone.app")"
         fi
         ipm_raw_verifier=$(pq_strip_trailing_slashes "$OPT_PQ_VERIFIER")
         if [ -z "$ipm_raw_verifier" ] || [ -L "$ipm_raw_verifier" ]; then
@@ -4493,7 +4548,7 @@ init_pq_mode() {
         fi
 
         if [ -n "$ipm_bound_tree_lane" ] && [ "$ipm_bound_tree_lane" != "$OPT_LANE" ]; then
-            report_exit refusal lane-mismatch "$(solstone_msg 386 "$ipm_bound_tree_prefix" "$ipm_bound_tree_lane" "--lane" "$ipm_bound_tree_lane")"
+            report_exit refusal lane-mismatch "$(solstone_msg 384 "$ipm_bound_tree_prefix" "$ipm_bound_tree_lane" "--lane" "$ipm_bound_tree_lane")"
         fi
 
         PQ_TRUST="${SCRATCH_DIR}/pq-trust.cbor"
@@ -4557,7 +4612,7 @@ init_pq_mode() {
     fi
 
     if [ "$ipm_hard_detected" -ne 0 ] && [ "$ipm_requires_prod_origin" -eq 1 ] && [ "$OPT_ORIGIN" != "https://updates.solstone.app" ]; then
-        report_exit "refusal" "origin-invalid" "$(solstone_msg 327 "https://updates.solstone.app")"
+        report_exit "refusal" "origin-invalid" "$(solstone_msg 325 "https://updates.solstone.app")"
     fi
     if [ -n "$ipm_locked_pkg_verifier" ]; then
         PQ_VERIFIER="$ipm_locked_pkg_verifier"
@@ -4565,9 +4620,9 @@ init_pq_mode() {
         PQ_VERIFIER=$(pq_find_installed_verifier "$ipm_recorded_jprefix" "$ipm_standalone_jprefix") \
             || report_exit "refusal" "verifier-missing" "$(solstone_msg 186 "solstone")"
         if [ -n "$ipm_recorded_jprefix" ] && [ -n "$ipm_recorded_jlane" ] && [ "$ipm_recorded_jlane" != "$OPT_LANE" ]; then
-            report_exit refusal lane-mismatch "$(solstone_msg 386 "$ipm_recorded_jprefix" "$ipm_recorded_jlane" "--lane" "$ipm_recorded_jlane")"
+            report_exit refusal lane-mismatch "$(solstone_msg 384 "$ipm_recorded_jprefix" "$ipm_recorded_jlane" "--lane" "$ipm_recorded_jlane")"
         elif [ -z "$ipm_recorded_jprefix" ] && [ -n "$ipm_standalone_jprefix" ] && [ -n "$ipm_standalone_lane" ] && [ "$ipm_standalone_lane" != "$OPT_LANE" ]; then
-            report_exit refusal lane-mismatch "$(solstone_msg 386 "$ipm_standalone_jprefix" "$ipm_standalone_lane" "--lane" "$ipm_standalone_lane")"
+            report_exit refusal lane-mismatch "$(solstone_msg 384 "$ipm_standalone_jprefix" "$ipm_standalone_lane" "--lane" "$ipm_standalone_lane")"
         fi
     fi
 
@@ -4585,7 +4640,7 @@ init_pq_mode() {
                 ;;
         esac
         if [ "$ipm_requires_prod_origin" -eq 1 ] && [ "$OPT_ORIGIN" != "https://updates.solstone.app" ]; then
-            report_exit "refusal" "origin-invalid" "$(solstone_msg 327 "https://updates.solstone.app")"
+            report_exit "refusal" "origin-invalid" "$(solstone_msg 325 "https://updates.solstone.app")"
         fi
     fi
 
@@ -5184,7 +5239,7 @@ preflight_desktop_authority() {
             d_deb_arch="arm64"
             d_rpm_arch="aarch64"
             ;;
-        *) report_exit "refusal" "unsupported-arch" "$(solstone_msg 471 "$HOST_ARCH")" ;;
+        *) report_exit "refusal" "unsupported-arch" "$(solstone_msg 469 "$HOST_ARCH")" ;;
     esac
     d_base="solstone-linux-${d_version}-linux-${HOST_ARCH}"
     d_manifest_name="${d_base}.rust-release-manifest.json"
@@ -5333,7 +5388,7 @@ preflight_tmux_authority() {
             t_deb_arch="arm64"
             t_rpm_arch="aarch64"
             ;;
-        *) report_exit "refusal" "unsupported-arch" "$(solstone_msg 472 "$HOST_ARCH")" ;;
+        *) report_exit "refusal" "unsupported-arch" "$(solstone_msg 470 "$HOST_ARCH")" ;;
     esac
     t_target_name="solstone-tmux-${t_version}-${t_rust_target}.target.json"
     t_origin="${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}"
@@ -5341,11 +5396,11 @@ preflight_tmux_authority() {
     t_signature_file="${SCRATCH_DIR}/SHA256SUMS.minisig"
     t_target_file="${SCRATCH_DIR}/${t_target_name}"
 
-    fetch_file_with_redirect_check "${t_origin}/SHA256SUMS" "$t_sums_file" 65536 "$(solstone_msg 426)"
+    fetch_file_with_redirect_check "${t_origin}/SHA256SUMS" "$t_sums_file" 65536 "$(solstone_msg 424)"
     verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/SHA256SUMS" "$t_sums_file"
-    fetch_file_with_redirect_check "${t_origin}/SHA256SUMS.minisig" "$t_signature_file" 16384 "$(solstone_msg 429)"
+    fetch_file_with_redirect_check "${t_origin}/SHA256SUMS.minisig" "$t_signature_file" 16384 "$(solstone_msg 427)"
     verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/SHA256SUMS.minisig" "$t_signature_file"
-    fetch_file_with_redirect_check "${t_origin}/${t_target_name}" "$t_target_file" 65536 "$(solstone_msg 439)"
+    fetch_file_with_redirect_check "${t_origin}/${t_target_name}" "$t_target_file" 65536 "$(solstone_msg 437)"
     verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/${t_target_name}" "$t_target_file"
 
     t_authority_root="${manifest_dir}/components/tmux/arches/${HOST_ARCH}/${check_var}/authority"
@@ -5364,48 +5419,48 @@ preflight_tmux_authority() {
     t_sums_err="${SCRATCH_DIR}/tmux-sums.err"
     if ! awk -f "${SCRATCH_DIR}/parse_tmux_sums.awk" "$t_sums_file" 2>"$t_sums_err"; then
         t_err=$(head -n 1 "$t_sums_err" | tr -d '\r\n')
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 427 "$t_err")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 425 "$t_err")"
     fi
 
     t_target_sum=$(awk -v wanted="$t_target_name" 'substr($0, 67) == wanted { print substr($0, 1, 64) }' "$t_sums_file")
     if [ -z "$t_target_sum" ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 428 "$t_target_name")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 426 "$t_target_name")"
     fi
     if [ "$t_target_sum" != "$t_target_sha" ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 441)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 439)"
     fi
 
     t_parse_err="${SCRATCH_DIR}/tmux-target.err"
     if ! awk -v schema_mode=tmux -v out_dir="$t_target_root" -f "${SCRATCH_DIR}/parse_manifest.awk" "$t_target_file" 2>"$t_parse_err"; then
         t_err=$(head -n 1 "$t_parse_err" | tr -d '\r\n')
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 442 "$t_err")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 440 "$t_err")"
     fi
     for t_required in schema_version product_version source_commit rust_target executable/name executable/sha256 artifacts/_is_list; do
         if [ ! -f "${t_target_root}/${t_required}" ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 443 "$t_required")"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 441 "$t_required")"
         fi
     done
 
     t_schema=$(read_plain_value "${t_target_root}/schema_version")
     t_schema=${t_schema%x}
     if [ "$t_schema" != "1" ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 445 "schema_version")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 443 "schema_version")"
     fi
     t_native_version=$(read_plain_value "${t_target_root}/product_version")
     t_native_version=${t_native_version%x}
     t_native_target=$(read_plain_value "${t_target_root}/rust_target")
     t_native_target=${t_native_target%x}
     if [ "$t_native_version" != "$t_version" ] || [ "$t_native_target" != "$t_rust_target" ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 432)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 430)"
     fi
 
     t_source_commit=$(read_plain_value "${t_target_root}/source_commit")
     t_source_commit=${t_source_commit%x}
     case "$t_source_commit" in
-        *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 437)" ;;
+        *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 435)" ;;
     esac
     if [ "${#t_source_commit}" -ne 40 ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 437)"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 435)"
     fi
 
     t_selected_name=$(read_plain_value "${manifest_dir}/components/tmux/arches/${HOST_ARCH}/${check_var}/filename")
@@ -5416,17 +5471,17 @@ preflight_tmux_authority() {
         tree) t_expected_name="solstone-tmux-${t_version}-${HOST_ARCH}-linux.tar.gz" ;;
         deb) t_expected_name="solstone-tmux_${t_version}_${t_deb_arch}.deb" ;;
         rpm) t_expected_name="solstone-tmux-${t_version}-1.${t_rpm_arch}.rpm" ;;
-        *) report_exit "refusal" "schema-invalid" "$(solstone_msg 435)" ;;
+        *) report_exit "refusal" "schema-invalid" "$(solstone_msg 433)" ;;
     esac
     if [ "$t_selected_name" != "$t_expected_name" ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 434)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 432)"
     fi
     t_selected_sum=$(awk -v wanted="$t_selected_name" 'substr($0, 67) == wanted { print substr($0, 1, 64) }' "$t_sums_file")
     if [ -z "$t_selected_sum" ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 428 "$t_selected_name")"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 426 "$t_selected_name")"
     fi
     if [ "$t_selected_sum" != "$t_selected_sha" ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 433)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 431)"
     fi
 
     t_exec_name=$(read_plain_value "${t_target_root}/executable/name")
@@ -5438,20 +5493,20 @@ preflight_tmux_authority() {
     t_platform_exec_sha=$(read_plain_value "${manifest_dir}/components/tmux/arches/${HOST_ARCH}/${check_var}/executable/sha256")
     t_platform_exec_sha=${t_platform_exec_sha%x}
     case "$t_exec_sha" in
-        *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 430)" ;;
+        *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 428)" ;;
     esac
     if [ "${#t_exec_sha}" -ne 64 ]; then
-        report_exit "refusal" "schema-invalid" "$(solstone_msg 430)"
+        report_exit "refusal" "schema-invalid" "$(solstone_msg 428)"
     fi
     if [ "$t_exec_name" != "solstone-tmux" ] || [ "$t_exec_name" != "$t_platform_exec_name" ] \
         || { [ "$check_var" = tree ] && [ "$t_exec_sha" != "$t_platform_exec_sha" ]; }; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 431)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 429)"
     fi
 
     t_artifact_count=$(read_plain_value "${t_target_root}/artifacts/_is_list")
     t_artifact_count=${t_artifact_count%x}
     case "$t_artifact_count" in
-        ""|*[!0123456789]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 425)" ;;
+        ""|*[!0123456789]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 423)" ;;
     esac
     t_index=0
     t_selected_matches=0
@@ -5459,7 +5514,7 @@ preflight_tmux_authority() {
         t_item_root="${t_target_root}/artifacts/${t_index}"
         for t_field in name sha256; do
             if [ ! -f "${t_item_root}/${t_field}" ]; then
-                report_exit "refusal" "schema-invalid" "$(solstone_msg 424 "$t_field")"
+                report_exit "refusal" "schema-invalid" "$(solstone_msg 422 "$t_field")"
             fi
         done
         t_item_name=$(read_plain_value "${t_item_root}/name")
@@ -5467,24 +5522,24 @@ preflight_tmux_authority() {
         t_item_sha=$(read_plain_value "${t_item_root}/sha256")
         t_item_sha=${t_item_sha%x}
         case "$t_item_sha" in
-            *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 423)" ;;
+            *[!0123456789abcdef]*) report_exit "refusal" "schema-invalid" "$(solstone_msg 421)" ;;
         esac
         if [ "${#t_item_sha}" -ne 64 ]; then
-            report_exit "refusal" "schema-invalid" "$(solstone_msg 423)"
+            report_exit "refusal" "schema-invalid" "$(solstone_msg 421)"
         fi
         if [ "$t_item_name" = "$t_selected_name" ]; then
             if [ "$t_selected_matches" -ne 0 ]; then
-                report_exit "refusal" "schema-invalid" "$(solstone_msg 440)"
+                report_exit "refusal" "schema-invalid" "$(solstone_msg 438)"
             fi
             t_selected_matches=$((t_selected_matches + 1))
             if [ "$t_item_sha" != "$t_selected_sha" ]; then
-                report_exit "refusal" "release-coherence" "$(solstone_msg 438)"
+                report_exit "refusal" "release-coherence" "$(solstone_msg 436)"
             fi
         fi
         t_index=$((t_index + 1))
     done
     if [ "$t_selected_matches" -eq 0 ]; then
-        report_exit "refusal" "release-coherence" "$(solstone_msg 444)"
+        report_exit "refusal" "release-coherence" "$(solstone_msg 442)"
     fi
 }
 
@@ -5526,15 +5581,15 @@ interactive_selection_menu() {
             report_exit refusal no-selection "$(solstone_msg 34 "--components" "journal" "cli" "desktop" "all" "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal")"
         fi
 
-        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 355 > /dev/tty)
+        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 353 > /dev/tty)
         (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 1 > /dev/tty)
         (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 5 > /dev/tty)
         (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 8 > /dev/tty)
         ism_tries=0
         while :; do
-            (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 346 "Enter" > /dev/tty)
+            (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 344 "Enter" > /dev/tty)
             read -r choice < /dev/tty \
-                || report_exit "refusal" "invalid-selection" "$(solstone_msg 284 "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal" "all, journal, desktop")"
+                || report_exit "refusal" "invalid-selection" "$(solstone_msg 282 "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal" "all, journal, desktop")"
             case "$choice" in
                 1) OPT_COMPONENTS="all"; return 0 ;;
                 ""|2) OPT_COMPONENTS="journal"; return 0 ;;
@@ -5556,16 +5611,16 @@ interactive_selection_menu() {
         report_exit refusal no-selection "$(solstone_msg 33 "--components" "journal" "cli" "desktop" "tmux" "all" "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal")"
     fi
 
-    (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 355 > /dev/tty)
+    (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 353 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 2 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 5 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 6 > /dev/tty)
     (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 9 > /dev/tty)
     ism_tries=0
     while :; do
-        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 347 "Enter" > /dev/tty)
+        (SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 345 "Enter" > /dev/tty)
         read -r choice < /dev/tty \
-            || report_exit "refusal" "invalid-selection" "$(solstone_msg 284 "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal" "all, journal, desktop, tmux")"
+            || report_exit "refusal" "invalid-selection" "$(solstone_msg 282 "curl -fsSL https://solstone.app/install.sh | sh -s -- --components journal" "all, journal, desktop, tmux")"
         case "$choice" in
             1) OPT_COMPONENTS="all"; return 0 ;;
             ""|2) OPT_COMPONENTS="journal"; return 0 ;;
@@ -5720,7 +5775,7 @@ init_package_helper() {
     else
         helper_bin="${BUNDLED_RUNTIME}/helpers/solstone-pkg-helper.sh"
     fi
-    verify_pkg_helper_integrity || report_exit "refusal" "helper-missing" "$(solstone_msg 304 "$helper_bin")"
+    verify_pkg_helper_integrity || report_exit "refusal" "helper-missing" "$(solstone_msg 302 "$helper_bin")"
 
     helper_flags=""
     EXPECTED_STAGE_DIR="/var/cache/solstone/pkg-stage"
@@ -5742,20 +5797,20 @@ init_package_helper() {
 
     sudo_prefix=""
     if [ "$iph_uid" -ne 0 ]; then
-        command -v sudo >/dev/null 2>&1 || report_exit refusal privilege-required "$(solstone_msg 307 "sudo")"
+        command -v sudo >/dev/null 2>&1 || report_exit refusal privilege-required "$(solstone_msg 305 "sudo")"
         if [ "$OPT_NON_INTERACTIVE" -eq 0 ] && [ "$OPT_JSON" -eq 0 ] && [ -t 0 ]; then
-            sudo -v || report_exit refusal privilege-required "$(solstone_msg 368 "sudo")"
+            sudo -v || report_exit refusal privilege-required "$(solstone_msg 366 "sudo")"
         fi
         sudo_prefix="sudo -n "
     fi
     if ! ping_res=$(printf "PING\n" | run_pkg_helper 2>/dev/null); then
-        package_protocol_failure "$ping_res" "privilege-required" "$(solstone_msg 306 "sudo" "sudo -v")"
+        package_protocol_failure "$ping_res" "privilege-required" "$(solstone_msg 304 "sudo" "sudo -v")"
     fi
-    [ "$ping_res" = "PONG" ] || package_protocol_failure "$ping_res" "privilege-required" "$(solstone_msg 303)"
+    [ "$ping_res" = "PONG" ] || package_protocol_failure "$ping_res" "privilege-required" "$(solstone_msg 301)"
     if ! sweep_res=$(printf "SWEEP_PKG_STAGE %s\n" "$$" | run_pkg_helper 2>/dev/null); then
         case "$sweep_res" in
             ERROR:*)
-                package_protocol_failure "$sweep_res" "package-install-failed" "$(solstone_msg 303)"
+                package_protocol_failure "$sweep_res" "package-install-failed" "$(solstone_msg 301)"
                 ;;
         esac
     fi
@@ -6184,14 +6239,14 @@ package_query_current() {
     PQUERY_ARCH="${4:-}"
     case "$PQUERY_STATE" in
         ABSENT)
-            [ $# -eq 1 ] || report_exit "refusal" "query-malformed" "$(solstone_msg 311)"
+            [ $# -eq 1 ] || report_exit "refusal" "query-malformed" "$(solstone_msg 309)"
             ;;
         INSTALLED|CONFIG_FILES|UNCONFIGURED)
             if [ $# -ne 4 ] || [ "$PQUERY_NAME" != "$pqc_name" ]; then
-                report_exit "refusal" "query-malformed" "$(solstone_msg 312)"
+                report_exit "refusal" "query-malformed" "$(solstone_msg 310)"
             fi
             ;;
-        *) report_exit "refusal" "query-malformed" "$(solstone_msg 313)" ;;
+        *) report_exit "refusal" "query-malformed" "$(solstone_msg 311)" ;;
     esac
 }
 
@@ -6204,17 +6259,17 @@ package_fetch_install() {
     fi
     case "${PC_BYTES:-}" in
         ""|0*|*[!0-9]*)
-            report_exit "refusal" "digest-mismatch" "$(solstone_msg 298)"
+            report_exit "refusal" "digest-mismatch" "$(solstone_msg 296)"
             ;;
     esac
     plan_req="PLAN_PKG $PKG_VARIANT $pfi_path $PC_SHA $PC_BYTES $$"
     [ -z "${PKG_EXTRA_OPT:-}" ] || plan_req="$plan_req $PKG_EXTRA_OPT"
     if ! PPLAN_OUT=$(printf "%s\n" "$plan_req" | run_pkg_helper); then
-        package_protocol_failure "$PPLAN_OUT" "package-install-failed" "$(solstone_msg 302 "$PC_FILENAME")"
+        package_protocol_failure "$PPLAN_OUT" "package-install-failed" "$(solstone_msg 300 "$PC_FILENAME")"
     fi
     case "$PPLAN_OUT" in
         ERROR:*)
-            package_protocol_failure "$PPLAN_OUT" "package-install-failed" "$(solstone_msg 302 "$PC_FILENAME")"
+            package_protocol_failure "$PPLAN_OUT" "package-install-failed" "$(solstone_msg 300 "$PC_FILENAME")"
             ;;
     esac
     set -- $PPLAN_OUT
@@ -6248,19 +6303,21 @@ package_fetch_install() {
     case "$PKG_VARIANT" in
         deb)
             [ "${3:-}" = "reinstall" ] || plan_valid=0
-            [ "${5:-}" = "DEBIAN_FRONTEND=noninteractive" ] || plan_valid=0
-            [ "${6:-}" = "apt-get" ] || plan_valid=0
-            [ "${7:-}" = "install" ] || plan_valid=0
-            [ "${8:-}" = "-y" ] || plan_valid=0
-            [ "${9:-}" = "--reinstall" ] || plan_valid=0
-            [ "${10:-}" = "--no-remove" ] || plan_valid=0
+            [ "${5:-}" = "apt-get" ] || plan_valid=0
+            [ "${6:-}" = "update;" ] || plan_valid=0
+            [ "${7:-}" = "DEBIAN_FRONTEND=noninteractive" ] || plan_valid=0
+            [ "${8:-}" = "apt-get" ] || plan_valid=0
+            [ "${9:-}" = "install" ] || plan_valid=0
+            [ "${10:-}" = "-y" ] || plan_valid=0
+            [ "${11:-}" = "--reinstall" ] || plan_valid=0
+            [ "${12:-}" = "--no-remove" ] || plan_valid=0
             if [ "${PKG_EXTRA_OPT:-}" = "no-weak-deps" ]; then
-                [ "$#" -eq 12 ] || plan_valid=0
-                [ "${11:-}" = "--no-install-recommends" ] || plan_valid=0
-                [ "${12:-}" = "$plan_staged" ] || plan_valid=0
+                [ "$#" -eq 14 ] || plan_valid=0
+                [ "${13:-}" = "--no-install-recommends" ] || plan_valid=0
+                [ "${14:-}" = "$plan_staged" ] || plan_valid=0
             else
-                [ "$#" -eq 11 ] || plan_valid=0
-                [ "${11:-}" = "$plan_staged" ] || plan_valid=0
+                [ "$#" -eq 13 ] || plan_valid=0
+                [ "${13:-}" = "$plan_staged" ] || plan_valid=0
             fi
             ;;
         rpm)
@@ -6308,7 +6365,7 @@ package_fetch_install() {
     esac
 
     if [ "$plan_valid" -eq 0 ]; then
-        report_exit "refusal" "plan-invalid" "$(solstone_msg 298)"
+        report_exit "refusal" "plan-invalid" "$(solstone_msg 296)"
     fi
 
     plan_action="$3"
@@ -6337,20 +6394,20 @@ package_fetch_install() {
         if [ "$OPT_YES" -eq 1 ]; then
             : # approve
         elif [ "$OPT_NON_INTERACTIVE" -eq 1 ]; then
-            package_command_declined consent-required "$(solstone_msg 297)"
+            package_command_declined consent-required "$(solstone_msg 295)"
         elif ! { sh -c 'test -t 0' </dev/tty; } >/dev/null 2>&1; then
-            package_command_declined consent-required "$(solstone_msg 297)"
+            package_command_declined consent-required "$(solstone_msg 295)"
         else
             if [ "$consent_to_tty" -eq 1 ]; then
-                printf '%s\n' "$(SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 341 "yes" "no")" > /dev/tty
+                printf '%s\n' "$(SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 339 "yes" "no")" > /dev/tty
             else
-                printf '%s\n' "$(solstone_msg 341 "yes" "no")" >&2
+                printf '%s\n' "$(solstone_msg 339 "yes" "no")" >&2
             fi
             if read -r consent_reply < /dev/tty; then
                 package_reply_is_yes "$consent_reply" \
-                    || package_command_declined consent-declined "$(solstone_msg 299)"
+                    || package_command_declined consent-declined "$(solstone_msg 297)"
             else
-                package_command_declined consent-required "$(solstone_msg 297)"
+                package_command_declined consent-required "$(solstone_msg 295)"
             fi
         fi
 
@@ -6398,7 +6455,7 @@ package_command_declined() {
             PACKAGE_MORE_PENDING=0
             finalize_package_receipt_complete
             settle_empty_package_receipt
-            MOVE_ROOT_MESSAGE="$(solstone_msg 359)"
+            MOVE_ROOT_MESSAGE="$(solstone_msg 357)"
             report_exit "success" "installed" "$MOVE_ROOT_MESSAGE"
         fi
     fi
@@ -6413,8 +6470,8 @@ package_app_service() {
     if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_FAKE_ROOT:-}" ]; then
         pas_binary="${SOLSTONE_FAKE_ROOT}/usr/bin/$pas_name"
     fi
-    [ -x "$pas_binary" ] || report_exit refusal setup-failed "$(solstone_msg 309 "$pas_binary")"
-    "$pas_binary" "$pas_action" >&2 || report_exit refusal setup-failed "$(solstone_msg 351 "$pas_role")"
+    [ -x "$pas_binary" ] || report_exit refusal setup-failed "$(solstone_msg 307 "$pas_binary")"
+    "$pas_binary" "$pas_action" >&2 || report_exit refusal setup-failed "$(solstone_msg 349 "$pas_role")"
 }
 
 package_run_setup() {
@@ -6430,7 +6487,7 @@ package_run_setup() {
     else
         JOURNAL_LAUNCHER=$(installed_journal_launcher "$PC_VERSION" /usr/bin)
     fi
-    [ -x "$JOURNAL_LAUNCHER" ] || report_exit "refusal" "setup-failed" "$(solstone_msg 308)"
+    [ -x "$JOURNAL_LAUNCHER" ] || report_exit "refusal" "setup-failed" "$(solstone_msg 306)"
     JOURNAL_COMMAND=$(installed_journal_command "$PC_VERSION" "${JOURNAL_LAUNCHER%/*}")
     set -- setup --yes --installer-transaction
     [ "$OPT_NO_START" -eq 0 ] || set -- "$@" --skip-service
@@ -6446,7 +6503,7 @@ package_run_setup() {
     fi
     [ "$prs_status" -eq 0 ] && return 0
     if [ "$prs_status" -eq "$JOURNAL_SETUP_MODELS_UNFINISHED" ]; then
-        report_exit "refusal" "setup-failed" "$(journal_models_unfinished_message "$JOURNAL_COMMAND" "$(solstone_msg 340 "install.sh")")"
+        report_exit "refusal" "setup-failed" "$(journal_models_unfinished_message "$JOURNAL_COMMAND" "$(solstone_msg 338 "install.sh")")"
     fi
     report_exit "refusal" "setup-failed" "$(solstone_msg 246 "install.sh" "$JOURNAL_COMMAND" "install-models --variant auto")"
 }
@@ -6478,7 +6535,7 @@ run_installed_journal() (
 JOURNAL_SETUP_MODELS_UNFINISHED=80
 
 journal_models_unfinished_message() {
-    printf '%s' "$(solstone_msg 391 "$1" "install-models --variant auto" "$2")"
+    printf '%s' "$(solstone_msg 389 "$1" "install-models --variant auto" "$2")"
 }
 
 journal_tree_shape_present() {
@@ -6768,8 +6825,8 @@ record_prior_service_policy() {
     if [ -f "$rpsp_receipt" ] \
         && receipt_value "$rpsp_receipt" "component:${rpsp_component}" role >/dev/null 2>&1; then
         rpsp_policy=$(receipt_value "$rpsp_receipt" "component:${rpsp_component}" no_start 2>/dev/null) \
-            || report_exit "refusal" "ownership-unknown" "$(solstone_msg 455 "$rpsp_component")"
-        case "$rpsp_policy" in 0|1) ;; *) report_exit "refusal" "ownership-unknown" "$(solstone_msg 453 "$rpsp_component")" ;; esac
+            || report_exit "refusal" "ownership-unknown" "$(solstone_msg 453 "$rpsp_component")"
+        case "$rpsp_policy" in 0|1) ;; *) report_exit "refusal" "ownership-unknown" "$(solstone_msg 451 "$rpsp_component")" ;; esac
         printf '%s\n' "$rpsp_policy" > "${rpsp_dir}/prior-${rpsp_component}" \
             || report_exit "refusal" "target-write-failed" "$(solstone_msg 108)"
     else
@@ -6996,28 +7053,28 @@ tree_component_authority() {
         return 0
     fi
     if [ -L "$tca_receipt" ] || [ ! -f "$tca_receipt" ] || [ ! -r "$tca_receipt" ]; then
-        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 457)"
+        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 455)"
     fi
     if ! tca_role=$(receipt_value "$tca_receipt" "component:${tca_component}" role 2>/dev/null); then
         return 0
     fi
     TREE_CLAIM=1
     tca_route=$(receipt_value "$tca_receipt" "component:${tca_component}" route 2>/dev/null) \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
     tca_prefix=$(receipt_value "$tca_receipt" "component:${tca_component}" prefix 2>/dev/null) \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
     tca_arch=$(receipt_value "$tca_receipt" "component:${tca_component}" arch 2>/dev/null) \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
     tca_version=$(receipt_value "$tca_receipt" "component:${tca_component}" version 2>/dev/null) \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
     tca_status=$(receipt_value "$tca_receipt" "component:${tca_component}" status 2>/dev/null) \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
     tca_versions="$tca_version"
     case "$tca_status:$tca_component" in
         installed:*) ;;
         pending:journal|pending:cli)
             tca_prior=$(receipt_value "$tca_receipt" "component:${tca_component}" prior_version 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             [ -z "$tca_prior" ] || tca_versions="$tca_versions $tca_prior"
             ;;
         *) tca_status=invalid ;;
@@ -7027,7 +7084,7 @@ tree_component_authority() {
     if [ "$tca_role" != "$tca_component" ] || [ "$tca_route" != "tree" ] \
         || [ "$tca_prefix" != "$tca_owned_prefix" ] || [ "$tca_arch" != "$HOST_ARCH" ] \
         || [ "$tca_status" = invalid ] || [ -z "$tca_version" ]; then
-        report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
+        report_exit "refusal" "ownership-unknown" "$(solstone_msg 450 "$tca_component")"
     fi
 
     case "$tca_component" in
@@ -7090,32 +7147,32 @@ tree_component_authority() {
                     printf '%s\n' "$tca_output" | awk -v wanted=" $tca_versions " '{ for (i=1; i<=NF; i++) if (index(wanted, " " $i " ")) found=1 } END { exit !found }' \
                         || report_exit "refusal" "ownership-unknown" "$(solstone_msg 228)"
                 elif [ "$tca_mode" = removal ]; then
-                    report_exit refusal signature-invalid "$(solstone_msg 480)"
+                    report_exit refusal signature-invalid "$(solstone_msg 478)"
                 fi
             fi
             ;;
         desktop|tmux)
             tca_current=$(receipt_value "$tca_receipt" "component:${tca_component}" current 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             tca_target=$(receipt_value "$tca_receipt" "component:${tca_component}" current_target 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             tca_public=$(receipt_value "$tca_receipt" "component:${tca_component}" public_path 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             tca_rel=$(receipt_value "$tca_receipt" "component:${tca_component}" executable_relpath 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             tca_sha=$(receipt_value "$tca_receipt" "component:${tca_component}" executable_sha256 2>/dev/null) \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 452 "$tca_component")"
             if [ "${catalogue_has_tmux:-1}" -eq 0 ] && [ "$tca_component" = "tmux" ]; then
                 tca_name=$(basename "$tca_public")
             else
                 tca_name=$(cat "${manifest_dir}/components/${tca_component}/arches/${HOST_ARCH}/tree/executable/name")
             fi
             tca_root="${OPT_PREFIX}/opt/solstone/${tca_component}"
-            case "$tca_target" in ''|*/*|.|..) report_exit "refusal" "ownership-unknown" "$(solstone_msg 451 "$tca_component")" ;; esac
+            case "$tca_target" in ''|*/*|.|..) report_exit "refusal" "ownership-unknown" "$(solstone_msg 449 "$tca_component")" ;; esac
             app_tree_relpath_valid "$tca_component" "$tca_version" "$tca_arch" "$tca_name" "$tca_rel" \
-                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 450 "$tca_component")"
+                || report_exit "refusal" "ownership-unknown" "$(solstone_msg 448 "$tca_component")"
             if [ "$tca_current" != "${tca_root}/current" ] || [ "$tca_public" != "${OPT_PREFIX}/bin/${tca_name}" ]; then
-                report_exit "refusal" "ownership-unknown" "$(solstone_msg 456 "$tca_component")"
+                report_exit "refusal" "ownership-unknown" "$(solstone_msg 454 "$tca_component")"
             fi
             tca_dest="${tca_root}/${tca_target}"
             tca_exec="${tca_dest}/${tca_rel}"
@@ -7132,12 +7189,12 @@ tree_component_authority() {
             fi
             if [ -e "$tca_dest" ] || [ -L "$tca_dest" ]; then
                 if [ ! -d "$tca_dest" ] || [ -L "$tca_dest" ]; then
-                    report_exit "refusal" "ownership-unknown" "$(solstone_msg 322 "$tca_component")"
+                    report_exit "refusal" "ownership-unknown" "$(solstone_msg 320 "$tca_component")"
                 fi
             fi
             if [ -e "$tca_public" ] || [ -L "$tca_public" ]; then
                 if [ ! -L "$tca_public" ] || [ "$(readlink "$tca_public")" != "${tca_current}/${tca_rel}" ]; then
-                    report_exit "refusal" "ownership-unknown" "$(solstone_msg 329 "$tca_component")"
+                    report_exit "refusal" "ownership-unknown" "$(solstone_msg 327 "$tca_component")"
                 fi
             fi
             if [ -e "$tca_exec" ] || [ -L "$tca_exec" ]; then
@@ -7151,7 +7208,7 @@ tree_component_authority() {
             ;;
     esac
     if [ "$tca_mode" = "complete" ] && [ "$tca_present" -lt "$tca_required" ]; then
-        report_exit "refusal" "ownership-unknown" "$(solstone_msg 461 "$tca_component")"
+        report_exit "refusal" "ownership-unknown" "$(solstone_msg 459 "$tca_component")"
     fi
     [ "$tca_present" -eq 0 ] && TREE_STATE_PRESENT=0 || TREE_STATE_PRESENT=1
 }
@@ -7180,7 +7237,7 @@ standalone_receipt_present() {
 }
 
 standalone_refuse() {
-    report_exit refusal standalone-unverified "$(solstone_msg 385 "$STANDALONE_PREFIX" "$1" "https://github.com/solpbc/solstone/blob/main/INSTALL.md")"
+    report_exit refusal standalone-unverified "$(solstone_msg 383 "$STANDALONE_PREFIX" "$1" "https://github.com/solpbc/solstone/blob/main/INSTALL.md")"
 }
 
 detect_standalone_journal() {
@@ -7215,10 +7272,10 @@ detect_standalone_journal() {
         *) standalone_refuse "$(solstone_msg 211)" ;;
     esac
     if [ "$dsj_lane" != "$OPT_LANE" ] && [ "$OPT_LANE_EXPLICIT" -eq 0 ]; then
-        report_exit refusal lane-mismatch "$(solstone_msg 386 "$dsj_prefix" "$dsj_lane" "--lane" "$dsj_lane")"
+        report_exit refusal lane-mismatch "$(solstone_msg 384 "$dsj_prefix" "$dsj_lane" "--lane" "$dsj_lane")"
     fi
     if [ -n "$dsj_wanted" ] && [ "$dsj_wanted" != "$dsj_role" ]; then
-        report_exit refusal role-conflict "$(solstone_msg 387 "$dsj_prefix" "$dsj_role" "--components" "$dsj_role")"
+        report_exit refusal role-conflict "$(solstone_msg 385 "$dsj_prefix" "$dsj_role" "--components" "$dsj_role")"
     fi
     if [ -L "${dsj_prefix}/versions" ] || [ ! -d "${dsj_prefix}/versions" ] || [ ! -L "${dsj_prefix}/current" ]; then
         standalone_refuse "$(solstone_msg 214)"
@@ -7229,20 +7286,20 @@ detect_standalone_journal() {
     case "$dsj_entry" in ''|.|..|*/*) standalone_refuse "$(solstone_msg 202)" ;; esac
     dsj_dest="${dsj_prefix}/versions/${dsj_entry}"
     if [ -L "$dsj_dest" ] || [ ! -d "$dsj_dest" ] || [ -L "${dsj_dest}/bin" ]; then
-        standalone_refuse "$(solstone_msg 411)"
+        standalone_refuse "$(solstone_msg 409)"
     fi
     for dsj_file in .release .archive-sha256; do
         if [ -L "${dsj_dest}/${dsj_file}" ] || [ ! -f "${dsj_dest}/${dsj_file}" ]; then
-            standalone_refuse "$(solstone_msg 410 "$dsj_file")"
+            standalone_refuse "$(solstone_msg 408 "$dsj_file")"
         fi
     done
     dsj_digest=$(cat "${dsj_dest}/.archive-sha256")
-    case "$dsj_digest" in *[!0123456789abcdef]*|'') standalone_refuse "$(solstone_msg 409)" ;; esac
-    [ "${#dsj_digest}" -eq 64 ] || standalone_refuse "$(solstone_msg 409)"
+    case "$dsj_digest" in *[!0123456789abcdef]*|'') standalone_refuse "$(solstone_msg 407)" ;; esac
+    [ "${#dsj_digest}" -eq 64 ] || standalone_refuse "$(solstone_msg 407)"
     [ "$dsj_entry" = "${dsj_version}-$(printf '%s' "$dsj_digest" | cut -c1-12)" ] \
-        || standalone_refuse "$(solstone_msg 407)"
+        || standalone_refuse "$(solstone_msg 405)"
     [ "$(plain_receipt_value "${dsj_dest}/.release" version 2>/dev/null || true)" = "$dsj_version" ] \
-        || standalone_refuse "$(solstone_msg 408)"
+        || standalone_refuse "$(solstone_msg 406)"
     dsj_launcher=$(installed_journal_launcher "$dsj_version" "${dsj_dest}/bin")
     if [ -L "$dsj_launcher" ] || [ ! -f "$dsj_launcher" ] || [ ! -x "$dsj_launcher" ]; then
         standalone_refuse "$(solstone_msg 213)"
@@ -7332,7 +7389,7 @@ package_probe_identity() {
         fi
         set -- $(sed -n '1p' "$ppi_file")
         if [ "$#" -ne 4 ] || { [ "$1" != "INSTALLED" ] && [ "$1" != "UNCONFIGURED" ]; } || [ "$2" != "$ppi_name" ]; then
-            report_exit "refusal" "query-malformed" "$(solstone_msg 305 "$ppi_name")"
+            report_exit "refusal" "query-malformed" "$(solstone_msg 303 "$ppi_name")"
         fi
         PPROBE_STATE="$1"
         PPROBE_VERSION="$3"
@@ -7347,13 +7404,13 @@ package_probe_identity() {
         if ppi_out=$(dpkg-query -W -f='${db:Status-Abbrev} ${Version} ${Architecture}\n' "$ppi_name" 2>/dev/null); then
             set -- $ppi_out
             if [ "$#" -ne 3 ]; then
-                report_exit "refusal" "query-malformed" "$(solstone_msg 305 "$ppi_name")"
+                report_exit "refusal" "query-malformed" "$(solstone_msg 303 "$ppi_name")"
             fi
             case "$1" in
                 ii) PPROBE_STATE=INSTALLED ;;
                 iU|iF|iW|it) PPROBE_STATE=UNCONFIGURED ;;
                 rc) return 0 ;;
-                *) report_exit refusal query-malformed "$(solstone_msg 321 "$ppi_name" "dpkg --audit")" ;;
+                *) report_exit refusal query-malformed "$(solstone_msg 319 "$ppi_name" "dpkg --audit")" ;;
             esac
             PPROBE_VERSION="$2"
             PPROBE_ARCH="$3"
@@ -7363,10 +7420,10 @@ package_probe_identity() {
         fi
         return 0
     fi
-    command -v rpm >/dev/null 2>&1 || report_exit "refusal" "query-unavailable" "$(solstone_msg 336 "rpm")"
+    command -v rpm >/dev/null 2>&1 || report_exit "refusal" "query-unavailable" "$(solstone_msg 334 "rpm")"
     if ppi_out=$(rpm -q --qf '%{VERSION}-%{RELEASE} %{ARCH}\n' "$ppi_name" 2>/dev/null); then
         set -- $ppi_out
-        [ "$#" -eq 2 ] || report_exit "refusal" "query-malformed" "$(solstone_msg 305 "$ppi_name")"
+        [ "$#" -eq 2 ] || report_exit "refusal" "query-malformed" "$(solstone_msg 303 "$ppi_name")"
         PPROBE_STATE="INSTALLED"
         PPROBE_VERSION="$1"
         PPROBE_ARCH="$2"
@@ -7409,7 +7466,7 @@ dpkg_path_excluded() {
 }
 
 adopt_refuse() {
-    report_exit refusal "$1" "$(solstone_msg 416 "$2")"
+    report_exit refusal "$1" "$(solstone_msg 414 "$2")"
 }
 
 authenticate_installed_package() {
@@ -7425,14 +7482,14 @@ authenticate_installed_package() {
         INSTALLED) ;;
         *)
             if [ "$PKG_VARIANT" = deb ]; then aip_audit="sudo dpkg --audit"; else aip_audit="sudo rpm -V $aip_name"; fi
-            adopt_refuse package-unconfigured "$(solstone_msg 402 "$aip_name" "$aip_audit")"
+            adopt_refuse package-unconfigured "$(solstone_msg 400 "$aip_name" "$aip_audit")"
             ;;
     esac
     [ "$PPROBE_ARCH" = "$aip_arch" ] \
-        || adopt_refuse ownership-unknown "$(solstone_msg 400 "$aip_name" "$PPROBE_ARCH" "$aip_arch")"
+        || adopt_refuse ownership-unknown "$(solstone_msg 398 "$aip_name" "$PPROBE_ARCH" "$aip_arch")"
     if [ "$PPROBE_VERSION" != "$aip_version" ]; then
         if package_candidate_is_older "$PPROBE_VERSION" "$aip_version"; then
-            adopt_refuse downgrade-route-unsupported "$(solstone_msg 401 "$aip_name" "$PPROBE_VERSION")"
+            adopt_refuse downgrade-route-unsupported "$(solstone_msg 399 "$aip_name" "$PPROBE_VERSION")"
         fi
         ADOPT_PACKAGE_REPLACE="${ADOPT_PACKAGE_REPLACE}${ADOPT_PACKAGE_REPLACE:+ }${aip_component}"
         return 0
@@ -7440,7 +7497,7 @@ authenticate_installed_package() {
     aip_root=""
     if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_FAKE_ROOT:-}" ]; then aip_root="$SOLSTONE_FAKE_ROOT"; fi
     aip_count=$(cat "${aip_base}/archive_inventory/_is_list" 2>/dev/null || true)
-    case "$aip_count" in ''|*[!0123456789]*|0) adopt_refuse ownership-unknown "$(solstone_msg 421 "$aip_name")" ;; esac
+    case "$aip_count" in ''|*[!0123456789]*|0) adopt_refuse ownership-unknown "$(solstone_msg 419 "$aip_name")" ;; esac
     aip_sums="${SCRATCH_DIR}/adopt-${aip_component}.sha256"
     aip_listed="${SCRATCH_DIR}/adopt-${aip_component}.listed"
     aip_installed="${SCRATCH_DIR}/adopt-${aip_component}.installed"
@@ -7466,7 +7523,7 @@ authenticate_installed_package() {
                 printf "/%s\n", path > listed
             }
         }'; then
-        adopt_refuse ownership-unknown "$(solstone_msg 422 "$aip_name")"
+        adopt_refuse ownership-unknown "$(solstone_msg 420 "$aip_name")"
     fi
     sort -u "$aip_listed" -o "$aip_listed"
     if ! package_file_list "$aip_name" > "${aip_installed}.raw"; then
@@ -7482,7 +7539,7 @@ authenticate_installed_package() {
         case "$aip_path" in
             /.|'') continue ;;
             /*) ;;
-            *) adopt_refuse ownership-unknown "$(solstone_msg 398 "$aip_name" "$aip_path")" ;;
+            *) adopt_refuse ownership-unknown "$(solstone_msg 396 "$aip_name" "$aip_path")" ;;
         esac
         if [ -d "${aip_root}${aip_path}" ] && [ ! -L "${aip_root}${aip_path}" ]; then
             continue
@@ -7504,7 +7561,7 @@ authenticate_installed_package() {
         mv -f "${aip_sums}.kept" "$aip_sums"
     fi
     if ! cmp -s "$aip_listed" "$aip_installed"; then
-        adopt_refuse digest-mismatch "$(solstone_msg 380 "$aip_name")"
+        adopt_refuse digest-mismatch "$(solstone_msg 378 "$aip_name")"
     fi
     while IFS= read -r aip_path; do
         if [ -L "${aip_root}${aip_path}" ] || [ ! -f "${aip_root}${aip_path}" ]; then
@@ -7516,7 +7573,7 @@ authenticate_installed_package() {
         if [ -n "$aip_changed" ]; then
             adopt_refuse digest-mismatch "$(solstone_msg 151 "$aip_changed" "$aip_name")"
         fi
-        adopt_refuse digest-mismatch "$(solstone_msg 399 "" "$aip_name")"
+        adopt_refuse digest-mismatch "$(solstone_msg 397 "" "$aip_name")"
     fi
 }
 
@@ -7538,7 +7595,7 @@ package_component_authority() {
         return 0
     fi
     if [ -L "$pca_receipt" ] || [ ! -f "$pca_receipt" ] || [ ! -r "$pca_receipt" ]; then
-        report_exit "refusal" "receipt-read-failed" "$(solstone_msg 317)"
+        report_exit "refusal" "receipt-read-failed" "$(solstone_msg 315)"
     fi
     if ! package_load_section "$pca_receipt" "$pca_component"; then
         pca_key="$pca_component"
@@ -7555,24 +7612,24 @@ package_component_authority() {
         return 0
     fi
     PACKAGE_CLAIM=1
-    [ "$PLS_ROUTE" = "$PKG_VARIANT" ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 314 "$pca_component")"
+    [ "$PLS_ROUTE" = "$PKG_VARIANT" ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 312 "$pca_component")"
     package_probe_identity "$PLS_NAME"
     if [ "$PPROBE_STATE" = "ABSENT" ]; then
         if [ "$pca_mode" != "removal" ] && [ "$PLS_PHASE" != "intended" ]; then
-            report_exit "refusal" "ownership-unknown" "$(solstone_msg 316 "$pca_component")"
+            report_exit "refusal" "ownership-unknown" "$(solstone_msg 314 "$pca_component")"
         fi
         PACKAGE_STATE_PRESENT=0
         return 0
     fi
     PACKAGE_STATE_PRESENT=1
     if [ "$PPROBE_STATE" = UNCONFIGURED ] && [ "$PLS_PHASE" != intended ]; then
-        report_exit refusal ownership-unknown "$(solstone_msg 463 "$PLS_NAME" "dpkg --audit")"
+        report_exit refusal ownership-unknown "$(solstone_msg 461 "$PLS_NAME" "dpkg --audit")"
     fi
     pca_match=0
     if [ "$PPROBE_VERSION" = "$PLS_VERSION" ] && [ "$PPROBE_ARCH" = "$PLS_ARCH" ]; then pca_match=1; fi
     if [ "$PLS_HAS_PRIOR" -eq 1 ] && [ "$PPROBE_VERSION" = "$PLS_PRIOR_VERSION" ] && [ "$PPROBE_ARCH" = "$PLS_PRIOR_ARCH" ]; then pca_match=1; fi
     if [ "${PLS_HAS_ADOPT_PRIOR:-0}" -eq 1 ] && [ "$PPROBE_VERSION" = "$PLS_ADOPT_PRIOR_VERSION" ] && [ "$PPROBE_ARCH" = "$PLS_ADOPT_PRIOR_ARCH" ]; then pca_match=1; fi
-    [ "$pca_match" -eq 1 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 301 "$pca_component")"
+    [ "$pca_match" -eq 1 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 299 "$pca_component")"
 }
 
 append_selected_component() {
@@ -7644,7 +7701,7 @@ resolve_component_route() {
     if [ "$rcr_tree_state" -eq 1 ] || [ "$rcr_package_state" -eq 1 ]; then
         case "$rcr_component" in
             journal|cli)
-                rcr_unrecorded="$(solstone_msg 484)"
+                rcr_unrecorded="$(solstone_msg 482)"
                 if [ "$rcr_package_state" -eq 1 ]; then
                     if [ "$rcr_mode" = removal ]; then
                         report_exit refusal ownership-unknown "$(solstone_msg 12 ".deb" ".rpm" "$rcr_unrecorded" "--route package")"
@@ -7737,7 +7794,7 @@ discover_upgrade_selection() {
                 [ "$PPROBE_STATE" = "ABSENT" ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 181 "$dus_name")"
             fi
         done
-        report_exit "refusal" "no-selection" "$(solstone_msg 285)"
+        report_exit "refusal" "no-selection" "$(solstone_msg 283)"
     fi
     case " $SELECTED_COMPONENTS " in
         *" journal "*) case " $SELECTED_COMPONENTS " in *" cli "*) report_exit "refusal" "source-ambiguous" "$(solstone_msg 32)" ;; esac ;;
@@ -8221,6 +8278,147 @@ no linux sem um terminal, escolha os componentes com --components.
 SOLSTONE_HELP_pt_BR
             return
             ;;
+        id)
+            cat <<'SOLSTONE_HELP_id'
+penginstal solstone untuk Linux dan macOS
+
+penggunaan: sh install.sh [options]
+
+  --components LIST    Linux: journal, cli, desktop (aplikasi solstone, mencakup terminal)
+                       macOS: journal, app
+                       all memilih kumpulan aplikasi yang didukung untuk komputer ini
+  --all                pilih semua komponen yang tersedia
+  --upgrade            perbarui hanya komponen yang sudah dimiliki penginstal ini
+  --uninstall          copot perangkat lunak milik penginstal yang dipilih; pertahankan jurnal dan data Anda
+  --dry-run            verifikasi dan pratinjau tanpa mengubah instalasi
+  --list               tampilkan daftar katalog rilis yang ditandatangani
+  --prefix DIR         direktori instalasi absolut (default: $HOME/.local)
+  --route ROUTE        tree (default), package, deb, atau rpm; pertahankan kepemilikan yang ada
+  --lane LANE          release (default), staging, atau dev
+  --version VERSION    pilih versi release platform (default: latest di kanal rilis tersebut)
+  --origin URL         sumber unduhan (default: https://updates.solstone.app)
+  --no-start           biarkan Anda menyiapkan/memulai layanan sendiri
+  --no-path            biarkan Anda mengonfigurasi PATH shell sendiri
+  --no-auto-update     linux: instalasi jurnal baru melalui rute default tidak mengaktifkan pembaruan otomatis harian
+  --non-interactive    jangan pernah buka menu komponen; pilih komponen secara eksplisit
+  --confirm-package-command
+                       tampilkan setiap perintah instalasi paket linux dan tunggu persetujuan
+  --yes, -y            diterima untuk pemanggilan tanpa interaksi
+  --json               satu hasil JSON di stdout; diagnostik di stderr
+  --help, -h           tampilkan bantuan ini; dengan --json, kembalikan sebagai JSON
+
+Linux memerlukan curl atau wget, awk, tar, sha256sum, dan flock.
+Penginstal menggunakan minisign dari PATH atau mengunduh salinan yang di-pin.
+macOS memerlukan Apple Silicon dan macOS 15 atau yang lebih baru. Penginstal ini menginstal
+bundel aplikasi yang ditandatangani dan dinotarisasi di /Applications; pembaruan aplikasi tetap berada di dalam setiap aplikasi.
+
+contoh (setelah menyimpan https://solstone.app/install.sh sebagai install.sh):
+  sh install.sh --components all
+  sh install.sh --components cli --non-interactive --json
+  sh install.sh --components journal,app
+  sh install.sh --upgrade --dry-run --json
+  sh install.sh --upgrade
+  sh install.sh --components tmux --uninstall --dry-run
+
+tanpa pilihan, terminal interaktif menampilkan menu komponen.
+di linux tanpa terminal, pilih komponen dengan --components.
+SOLSTONE_HELP_id
+            return
+            ;;
+        ja)
+            cat <<'SOLSTONE_HELP_ja'
+LinuxとmacOS用のsolstoneインストーラー
+
+使い方: sh install.sh [options]
+
+  --components LIST    Linux: journal, cli, desktop (solstoneアプリ、ターミナルを含む)
+                       macOS: journal, app
+                       allは、このコンピューターで対応しているアプリ一式を選択する
+  --all                利用できるコンポーネントをすべて選択する
+  --upgrade            このインストーラーがすでに所有元になっているコンポーネントだけをアップデートする
+  --uninstall          このインストーラーが所有元のソフトウェアのうち、選択したものを削除する。ジャーナルとデータは残す
+  --dry-run            インストールを変更せずに、検証とプレビューを行う
+  --list               署名付きリリースのカタログを一覧表示する
+  --prefix DIR         インストール先ディレクトリの絶対パス (デフォルト: $HOME/.local)
+  --route ROUTE        tree (デフォルト)、package、deb、またはrpm。既存の所有元は変えない
+  --lane LANE          release (デフォルト)、staging、またはdev
+  --version VERSION    プラットフォームのreleaseを選択する (デフォルト: リリースチャンネルのlatest)
+  --origin URL         ダウンロード元 (デフォルト: https://updates.solstone.app)
+  --no-start           サービスのセットアップと起動は自分で行う
+  --no-path            シェルのPATHの設定は自分で行う
+  --no-auto-update     linux: デフォルトの形式で新しくインストールするジャーナルで、毎日の自動アップデートをオンにしない
+  --non-interactive    コンポーネントのメニューを開かない。コンポーネントは明示的に選択する
+  --confirm-package-command
+                       linuxのパッケージをインストールするコマンドを1つずつ表示し、承認を待つ
+  --yes, -y            無人での実行のために受け付ける
+  --json               JSONの結果を1つstdoutに、診断をstderrに出力する
+  --help, -h           このヘルプを表示する。--jsonを付けるとJSONで返す
+
+Linuxでは、curlまたはwgetと、awk、tar、sha256sum、flockが必要です。
+インストーラーは、PATHにあるminisignを使うか、固定されたバージョンのコピーをダウンロードします。
+macOSでは、Apple SiliconとmacOS 15以降が必要です。署名と公証を受けた
+アプリバンドルを/Applicationsにインストールします。アップデートは、それぞれのアプリの中で行います。
+
+例 (https://solstone.app/install.shをinstall.shとして保存したあと):
+  sh install.sh --components all
+  sh install.sh --components cli --non-interactive --json
+  sh install.sh --components journal,app
+  sh install.sh --upgrade --dry-run --json
+  sh install.sh --upgrade
+  sh install.sh --components tmux --uninstall --dry-run
+
+選択を指定しない場合、対話型のターミナルではコンポーネントのメニューが表示されます。
+linuxでターミナルがない場合は、--componentsでコンポーネントを選んでください。
+SOLSTONE_HELP_ja
+            return
+            ;;
+        ko)
+            cat <<'SOLSTONE_HELP_ko'
+Linux 및 macOS용 solstone 설치 프로그램
+
+사용법: sh install.sh [options]
+
+  --components LIST    Linux: journal, cli, desktop (solstone 앱, 터미널 포함)
+                       macOS: journal, app
+                       all 값은 이 컴퓨터에서 지원되는 앱 묶음을 선택
+  --all                사용 가능한 모든 구성 요소 선택
+  --upgrade            이 설치 프로그램이 이미 소유한 구성 요소만 업데이트
+  --uninstall          이 설치 프로그램이 소유한 소프트웨어 중 선택한 것을 제거, 내 저널과 데이터는 유지
+  --dry-run            설치를 변경하지 않고 검증 및 미리보기
+  --list               서명된 릴리스 목록 표시
+  --prefix DIR         설치 디렉터리의 절대 경로(기본값: $HOME/.local)
+  --route ROUTE        tree(기본값), package, deb 또는 rpm. 기존 설치 방식은 그대로 유지
+  --lane LANE          release(기본값), staging 또는 dev
+  --version VERSION    플랫폼 release 선택(기본값: 채널의 latest)
+  --origin URL         다운로드 주소(기본값: https://updates.solstone.app)
+  --no-start           서비스 설정/시작을 직접 하도록 남겨 둠
+  --no-path            셸 PATH 구성을 직접 하도록 남겨 둠
+  --no-auto-update     linux: 기본 방식으로 새로 설치하는 저널에서 매일 자동 업데이트를 켜지 않음
+  --non-interactive    구성 요소 메뉴를 열지 않음, 구성 요소를 명시적으로 선택
+  --confirm-package-command
+                       linux 패키지 설치 명령을 하나씩 표시하고 승인을 기다림
+  --yes, -y            무인 실행에서 사용할 수 있음
+  --json               stdout에 JSON 결과 하나, stderr에 진단 정보
+  --help, -h           이 도움말 표시. --json 옵션과 함께 쓰면 JSON 형식으로 반환
+
+Linux에는 curl 또는 wget, 그리고 awk, tar, sha256sum, flock 도구가 필요합니다.
+설치 프로그램은 PATH에 있는 minisign 도구를 사용하거나, 버전이 고정된 사본을 다운로드합니다.
+macOS에는 Apple Silicon과 macOS 15 이상이 필요합니다. 서명과 공증을 거친
+앱 번들을 /Applications 폴더에 설치하며, 앱 업데이트는 각 앱 안에서 이루어집니다.
+
+예시(https://solstone.app/install.sh 파일을 install.sh 이름으로 저장한 뒤):
+  sh install.sh --components all
+  sh install.sh --components cli --non-interactive --json
+  sh install.sh --components journal,app
+  sh install.sh --upgrade --dry-run --json
+  sh install.sh --upgrade
+  sh install.sh --components tmux --uninstall --dry-run
+
+구성 요소를 선택하지 않으면 대화형 터미널에 구성 요소 메뉴가 표시됩니다.
+linux에서 터미널 없이 실행할 때는 --components 옵션으로 구성 요소를 선택하세요.
+SOLSTONE_HELP_ko
+            return
+            ;;
     esac
     cat <<'SOLSTONE_HELP'
 solstone installer for Linux and macOS
@@ -8273,13 +8471,13 @@ parse_args() {
     while [ "$#" -gt 0 ]; do
         case "$1" in
             --components=|--no-start-components=|--lane=|--version=|--route=|--prefix=|--origin=|--pq-verifier=|--pq-trust=|--pq-offer=|--pq-state-dir=)
-                report_exit refusal missing-value "$(solstone_msg 278 "${1%=}" "--help")"
+                report_exit refusal missing-value "$(solstone_msg 276 "${1%=}" "--help")"
                 ;;
             --components|--no-start-components|--lane|--version|--route|--prefix|--origin|--pq-verifier|--pq-trust|--pq-offer|--pq-state-dir)
                 if [ "$#" -lt 2 ] || [ -z "$2" ]; then
-                    report_exit refusal missing-value "$(solstone_msg 278 "$1" "--help")"
+                    report_exit refusal missing-value "$(solstone_msg 276 "$1" "--help")"
                 fi
-                case "$2" in -*) report_exit refusal missing-value "$(solstone_msg 278 "$1" "--help")" ;; esac
+                case "$2" in -*) report_exit refusal missing-value "$(solstone_msg 276 "$1" "--help")" ;; esac
                 ;;
         esac
         case "$1" in
@@ -8289,7 +8487,7 @@ parse_args() {
                 ;;
             --components=*)
                 OPT_COMPONENTS="${1#*=}"
-                [ -n "$OPT_COMPONENTS" ] || report_exit refusal missing-value "$(solstone_msg 277 "--components")"
+                [ -n "$OPT_COMPONENTS" ] || report_exit refusal missing-value "$(solstone_msg 275 "--components")"
                 shift 1
                 ;;
             --all)
@@ -8437,14 +8635,14 @@ parse_args() {
                 exit 0
                 ;;
             *)
-                _sol_unknown=$(solstone_msg 467 "$1"; printf '%s' x)
+                _sol_unknown=$(solstone_msg 465 "$1"; printf '%s' x)
                 report_exit "refusal" "unknown-argument" "${_sol_unknown%x}"
                 ;;
         esac
     done
     if [ -n "$OPT_PQ_VERIFIER" ] || [ -n "$OPT_PQ_TRUST" ] || [ -n "$OPT_PQ_OFFER" ] || [ -n "$OPT_PQ_STATE_DIR" ]; then
         if [ -z "$OPT_PQ_VERIFIER" ] || [ -z "$OPT_PQ_TRUST" ] || [ -z "$OPT_PQ_OFFER" ]; then
-            report_exit refusal missing-value "$(solstone_msg 278 "--pq-verifier" "--help")"
+            report_exit refusal missing-value "$(solstone_msg 276 "--pq-verifier" "--help")"
         fi
     fi
 }
@@ -8458,7 +8656,7 @@ preverify_pq_tree_components() {
     for pv_comp in $pv_list; do
         tree_component_authority "$pv_comp" complete
         if [ "$TREE_CLAIM" -eq 0 ] && [ "$TREE_STATE_PRESENT" -eq 1 ]; then
-            report_exit "refusal" "ownership-unknown" "$(solstone_msg 459 "$pv_comp")"
+            report_exit "refusal" "ownership-unknown" "$(solstone_msg 457 "$pv_comp")"
         fi
     done
     for pv_comp in $pv_list; do
@@ -8533,11 +8731,11 @@ add_no_start_components() {
                 ansc_added=1
                 ;;
             *)
-                report_exit "refusal" "unknown-component" "$(solstone_msg 469 "$ansc_c")"
+                report_exit "refusal" "unknown-component" "$(solstone_msg 467 "$ansc_c")"
                 ;;
         esac
     done
-    [ "$ansc_added" -eq 1 ] || report_exit refusal missing-value "$(solstone_msg 277 "--no-start-components")"
+    [ "$ansc_added" -eq 1 ] || report_exit refusal missing-value "$(solstone_msg 275 "--no-start-components")"
 }
 
 component_no_start() {
@@ -8685,37 +8883,10 @@ refuse_unloadable_desktop() {
     elif command -v pacman >/dev/null 2>&1; then
         rud_how="sudo pacman -S glib2 gstreamer libpulse"
     else
-        rud_how="$(solstone_msg 489)"
+        rud_how="$(solstone_msg 487)"
     fi
     rm -rf -- "$rud_dest"
-    report_exit "refusal" "runtime-libraries-missing" "$(solstone_msg 404 "${rud_missing:+: $rud_missing}" "$rud_how")"
-}
-
-journal_viewer_install_hint() {
-    jvi_exec=$1
-    [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] || return 0
-    [ -x "$jvi_exec" ] || return 0
-    jvi_status=0
-    "$jvi_exec" --check >/dev/null 2>&1 || jvi_status=$?
-    case "$jvi_status" in
-        0) return 0 ;;
-        3) printf '%s\n' "$(solstone_msg 249)" >&2; return 0 ;;
-    esac
-    if command -v apt-get >/dev/null 2>&1; then
-        jvi_command="sudo apt install bubblewrap xdg-dbus-proxy libgtk-4-1 libsoup-3.0-0 libenchant-2-2 libhyphen0 libsecret-1-0 libharfbuzz-icu0 libwebpmux3 libwebpdemux2 libxslt1.1 libevdev2 libgudev-1.0-0 libgles2 libegl1 libatomic1 libwayland-server0 gstreamer1.0-gl gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav"
-    elif command -v zypper >/dev/null 2>&1; then
-        jvi_command="sudo zypper install bubblewrap xdg-dbus-proxy gstreamer-plugins-good gstreamer-plugins-bad 'libgtk-4.so.1()(64bit)' 'libsoup-3.0.so.0()(64bit)' 'libharfbuzz-icu.so.0()(64bit)' 'libwebpdemux.so.2()(64bit)' 'libwebpmux.so.3()(64bit)' 'libenchant-2.so.2()(64bit)' 'libhyphen.so.0()(64bit)' 'libsecret-1.so.0()(64bit)' 'libxslt.so.1()(64bit)' 'libEGL.so.1()(64bit)' 'libGLESv2.so.2()(64bit)' 'libevdev.so.2()(64bit)' 'libgudev-1.0.so.0()(64bit)' 'libgstgl-1.0.so.0()(64bit)' 'libwayland-server.so.0()(64bit)' 'libatomic.so.1()(64bit)'"
-    elif command -v dnf >/dev/null 2>&1; then
-        jvi_command="sudo dnf install bubblewrap xdg-dbus-proxy gstreamer1-plugins-good gstreamer1-plugins-bad-free 'libgtk-4.so.1()(64bit)' 'libsoup-3.0.so.0()(64bit)' 'libharfbuzz-icu.so.0()(64bit)' 'libwebpdemux.so.2()(64bit)' 'libwebpmux.so.3()(64bit)' 'libenchant-2.so.2()(64bit)' 'libhyphen.so.0()(64bit)' 'libsecret-1.so.0()(64bit)' 'libxslt.so.1()(64bit)' 'libEGL.so.1()(64bit)' 'libGLESv2.so.2()(64bit)' 'libevdev.so.2()(64bit)' 'libgudev-1.0.so.0()(64bit)' 'libgstgl-1.0.so.0()(64bit)' 'libwayland-server.so.0()(64bit)' 'libatomic.so.1()(64bit)'"
-        if [ -f /etc/fedora-release ]; then
-            jvi_command="$jvi_command gstreamer1-plugin-openh264"
-        fi
-    elif command -v pacman >/dev/null 2>&1; then
-        jvi_command="sudo pacman -S --needed gtk4 libsoup3 libwebp libxslt harfbuzz-icu enchant hyphen libsecret libglvnd mesa bubblewrap xdg-dbus-proxy libgudev libevdev gst-plugins-base gst-plugins-good gst-plugins-bad gst-libav"
-    else
-        return 0
-    fi
-    printf '%s\n' "$(solstone_msg 248 "$jvi_command")" >&2
+    report_exit "refusal" "runtime-libraries-missing" "$(solstone_msg 402 "${rud_missing:+: $rud_missing}" "$rud_how")"
 }
 
 run_tree_component() {
@@ -8723,18 +8894,18 @@ run_tree_component() {
     for rti_component in $SELECTED_COMPONENTS; do
         tree_component_authority "$rti_component" complete
         if [ "$TREE_CLAIM" -eq 0 ] && [ "$TREE_STATE_PRESENT" -eq 1 ]; then
-            report_exit "refusal" "ownership-unknown" "$(solstone_msg 459 "$rti_component")"
+            report_exit "refusal" "ownership-unknown" "$(solstone_msg 457 "$rti_component")"
         fi
     done
     receipt_file=$(tree_receipt_path)
     receipt_dir=$(dirname "$receipt_file")
     mkdir -p "$receipt_dir" || report_exit "refusal" "receipt-write-failed" "$(solstone_msg 48 "$receipt_dir")"
     if [ -L "$receipt_file" ] || { [ -e "$receipt_file" ] && [ ! -f "$receipt_file" ]; }; then
-        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 458 "$receipt_file")"
+        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 456 "$receipt_file")"
     fi
     receipt_probe="${receipt_dir}/.install.conf.probe.$$"
     if ! (umask 077 && : > "$receipt_probe") || ! rm -f "$receipt_probe"; then
-        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 449 "$receipt_dir")"
+        report_exit "refusal" "receipt-write-failed" "$(solstone_msg 447 "$receipt_dir")"
     fi
     handler_path_state_recorded=0
     all_selected_unchanged=1
@@ -8774,7 +8945,7 @@ run_tree_component() {
                 b_dest="${JOURNAL_PREFIX:-$OPT_PREFIX}/versions/${b_component_version}-$(printf '%s' "$b_archive_sha" | cut -c1-12)"
                 if { [ -e "$b_dest" ] || [ -L "$b_dest" ]; } \
                     && ! grep -Fqx 'BOOTSTRAP_RECOVERS_SKIPPED=1' "$b_script"; then
-                    report_exit refusal signature-invalid "$(solstone_msg 420 "https://updates.solstone.app/solstone-journal/install.sh")"
+                    report_exit refusal signature-invalid "$(solstone_msg 418 "https://updates.solstone.app/solstone-journal/install.sh")"
                 fi
             fi
             set -- --role "$comp" --prefix "${JOURNAL_PREFIX:-$OPT_PREFIX}" --origin "$OPT_ORIGIN" --lane "$OPT_LANE" --version "$b_component_version"
@@ -8819,7 +8990,7 @@ run_tree_component() {
             if [ "$b_status" -eq "$JOURNAL_SETUP_MODELS_UNFINISHED" ]; then
                 rm -f "${b_pq_rcpt_snap:-}" 2>/dev/null || true
                 NATIVE_ATTEMPTED=0
-                report_exit "refusal" "setup-failed" "$(journal_models_unfinished_message "$(installed_journal_command "$b_component_version" "${JOURNAL_PREFIX:-$OPT_PREFIX}/current/bin")" "$(solstone_msg 340 "install.sh")")"
+                report_exit "refusal" "setup-failed" "$(journal_models_unfinished_message "$(installed_journal_command "$b_component_version" "${JOURNAL_PREFIX:-$OPT_PREFIX}/current/bin")" "$(solstone_msg 338 "install.sh")")"
             fi
             if [ "$b_status" -ne 0 ]; then
                 if [ "$PQ_ACTIVE" -eq 1 ] && [ -n "$b_pq_rcpt_snap" ] && [ -f "$b_pq_rcpt_snap" ]; then
@@ -8838,7 +9009,7 @@ run_tree_component() {
             fi
             rm -f "${b_pq_rcpt_snap:-}" 2>/dev/null || true
             if [ "$(plain_receipt_value "$b_native_receipt" signature_verification 2>/dev/null || true)" = skipped ]; then
-                report_exit refusal signature-invalid "$(solstone_msg 390)"
+                report_exit refusal signature-invalid "$(solstone_msg 388)"
             fi
             if [ -n "$b_reverify_current" ] && [ "$(readlink "${JOURNAL_PREFIX:-$OPT_PREFIX}/current" 2>/dev/null || true)" = "$b_reverify_current" ]; then
                 JOURNAL_REVERIFIED=1
@@ -8986,7 +9157,6 @@ run_tree_component() {
             chmod 0755 "$exec_path" || report_exit "refusal" "target-write-failed" "$(solstone_msg 57 "$comp_exec_name")"
             if [ "$comp" = desktop ]; then
                 refuse_unloadable_desktop "$exec_path" "$comp_dest"
-                journal_viewer_install_hint "${exec_path%/*}/solstone-linux-journal"
             fi
 
             exec_relpath=${exec_path#"${comp_dest}/"}
@@ -8994,7 +9164,7 @@ run_tree_component() {
                 report_exit "refusal" "ownership-conflict" "$(solstone_msg 119 "$comp")"
             fi
             if [ -e "$symlink_target" ] && [ ! -L "$symlink_target" ]; then
-                report_exit "refusal" "ownership-conflict" "$(solstone_msg 328 "$symlink_target")"
+                report_exit "refusal" "ownership-conflict" "$(solstone_msg 326 "$symlink_target")"
             fi
             if [ "$TEST_SEAM" -eq 1 ] && [ -n "${SOLSTONE_HANDLER_ROOT:-}" ]; then
                 h_root="$SOLSTONE_HANDLER_ROOT"
@@ -9135,7 +9305,7 @@ run_tree_component() {
     fi
     if [ "$MOVE_RECEIPT_ACTIVE" -eq 1 ]; then
         MOVE_RECEIPT_ACTIVE=0
-        add_notice "$(solstone_msg 486 "${JOURNAL_PREFIX:-$OPT_PREFIX}")"
+        add_notice "$(solstone_msg 484 "${JOURNAL_PREFIX:-$OPT_PREFIX}")"
     fi
 }
 
@@ -9198,7 +9368,7 @@ run_package_install() {
             if package_load_section "$PACKAGE_RECEIPT_FILE" "$PC_ROLE" \
                 && [ "$PLS_PHASE" = "payload" ] && [ "$PLS_NAME" = "$PC_NAME" ] \
                 && [ "$PLS_VERSION" = "$PC_VERSION" ] && [ "$PLS_ARCH" = "$PC_ARCH" ]; then
-                report_exit "refusal" "ownership-unknown" "$(solstone_msg 300 "$PC_NAME")"
+                report_exit "refusal" "ownership-unknown" "$(solstone_msg 298 "$PC_NAME")"
             fi
             package_set_no_prior
             if package_load_section "$PACKAGE_RECEIPT_FILE" "$PC_ROLE" \
@@ -9238,7 +9408,7 @@ run_package_install() {
             if ! package_load_section "$PACKAGE_RECEIPT_FILE" "$PC_ROLE" || [ "$PLS_PHASE" != intended ] \
                 || [ "$PLS_NAME" != "$PC_NAME" ] || [ "$PLS_VERSION" != "$PC_VERSION" ] \
                 || [ "$PLS_ARCH" != "$PC_ARCH" ] || [ "$PLS_SHA" != "$PC_SHA" ] || [ "$PLS_BUILD" != "$PC_BUILD" ]; then
-                report_exit refusal ownership-unknown "$(solstone_msg 462 "$PC_NAME")"
+                report_exit refusal ownership-unknown "$(solstone_msg 460 "$PC_NAME")"
             fi
             PC_PUBLISH_INTENDED=0
             package_fetch_install
@@ -9246,7 +9416,7 @@ run_package_install() {
             package_complete_after_payload
             continue
         fi
-        [ "$PQUERY_STATE" = "INSTALLED" ] || report_exit "refusal" "query-malformed" "$(solstone_msg 310)"
+        [ "$PQUERY_STATE" = "INSTALLED" ] || report_exit "refusal" "query-malformed" "$(solstone_msg 308)"
         if [ "$PQUERY_ARCH" != "$PC_ARCH" ]; then
             report_exit "refusal" "ownership-unknown" "$(solstone_msg 182 "$PC_NAME" "$PQUERY_ARCH")"
         fi
@@ -9268,7 +9438,7 @@ run_package_install() {
             esac
             package_publish_phase "$PC_ROLE" payload payload
             package_complete_after_payload
-            add_notice "$(solstone_msg 403 "$PC_NAME")"
+            add_notice "$(solstone_msg 401 "$PC_NAME")"
             continue
         fi
         if [ "$PFO_COUNT" -ne 1 ]; then
@@ -9402,7 +9572,7 @@ run_package_install() {
         fi
         if [ "$TEST_SEAM" -eq 1 ] && [ "${SOLSTONE_TEST_FAIL_PACKAGE_GLOBAL_REFRESH:-0}" = "1" ]; then
             rm -f "$pgr_sections" "$pgr_staged" 2>/dev/null || true
-            report_exit "refusal" "receipt-write-failed" "$(solstone_msg 370)"
+            report_exit "refusal" "receipt-write-failed" "$(solstone_msg 368)"
         fi
         mark_mutation_started
         pgr_len=$(wc -c < "$pgr_staged" | tr -d '[:space:]')
@@ -9504,7 +9674,7 @@ uninstall_tree_component() {
     ATTEMPTED_COMPONENTS="${ATTEMPTED_COMPONENTS}${ATTEMPTED_COMPONENTS:+ }${utc_component}"
     tree_component_authority "$utc_component" removal
     if [ "$TREE_CLAIM" -eq 0 ]; then
-        [ "$TREE_STATE_PRESENT" -eq 0 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 460 "$utc_component")"
+        [ "$TREE_STATE_PRESENT" -eq 0 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 458 "$utc_component")"
         UNCHANGED_COMPONENTS="${UNCHANGED_COMPONENTS}${UNCHANGED_COMPONENTS:+ }${utc_component}"
         return 0
     fi
@@ -9532,17 +9702,17 @@ uninstall_tree_component() {
             utc_rel=$(receipt_value "$utc_receipt" "component:${utc_component}" executable_relpath)
             utc_binary="${OPT_PREFIX}/opt/solstone/${utc_component}/${utc_target}/${utc_rel}"
             [ -x "$utc_binary" ] \
-                || report_exit "refusal" "handler-missing" "$(solstone_msg 348 "$utc_component")"
+                || report_exit "refusal" "handler-missing" "$(solstone_msg 346 "$utc_component")"
             utc_handler="${utc_handlers}/${utc_component}/v1/uninstall-${utc_component}-service"
             if [ -f "$utc_handler" ]; then
                 chmod 0755 "$utc_handler" || report_exit "refusal" "handler-failed" "$(solstone_msg 59 "$utc_component")"
                 "$utc_handler" --prefix "$OPT_PREFIX" --binary "$utc_binary" --route tree --role "$utc_component" >&2 \
-                    || report_exit "refusal" "handler-failed" "$(solstone_msg 465 "$utc_component")"
+                    || report_exit "refusal" "handler-failed" "$(solstone_msg 463 "$utc_component")"
             elif [ "$utc_component" = "tmux" ]; then
                 "$utc_binary" uninstall-service >&2 \
-                    || report_exit "refusal" "handler-failed" "$(solstone_msg 352 "$utc_component")"
+                    || report_exit "refusal" "handler-failed" "$(solstone_msg 350 "$utc_component")"
             else
-                report_exit "refusal" "handler-missing" "$(solstone_msg 466 "$utc_component")"
+                report_exit "refusal" "handler-missing" "$(solstone_msg 464 "$utc_component")"
             fi
             ;;
     esac
@@ -9580,12 +9750,12 @@ uninstall_package_component() {
     ATTEMPTED_COMPONENTS="${ATTEMPTED_COMPONENTS}${ATTEMPTED_COMPONENTS:+ }${upc_component}"
     package_component_authority "$upc_component" removal
     if [ "$PACKAGE_CLAIM" -eq 0 ]; then
-        [ "$PACKAGE_STATE_PRESENT" -eq 0 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 320 "$upc_component")"
+        [ "$PACKAGE_STATE_PRESENT" -eq 0 ] || report_exit "refusal" "ownership-unknown" "$(solstone_msg 318 "$upc_component")"
         UNCHANGED_COMPONENTS="${UNCHANGED_COMPONENTS}${UNCHANGED_COMPONENTS:+ }${upc_component}"
         return 0
     fi
     package_load_section "$PACKAGE_RECEIPT_FILE" "$upc_component" \
-        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 315 "$upc_component")"
+        || report_exit "refusal" "ownership-unknown" "$(solstone_msg 313 "$upc_component")"
     upc_name="$PLS_NAME"
     package_query_current "$upc_name"
     if [ "$PQUERY_STATE" != "ABSENT" ]; then
@@ -9605,7 +9775,7 @@ uninstall_package_component() {
         fi
         [ "$upc_result" = "OK" ] || { mark_mutation_ambiguous; package_protocol_failure "$upc_result" "package-remove-failed" "$(solstone_msg 90 "$upc_name")"; }
         package_query_current "$upc_name"
-        { [ "$PQUERY_STATE" = "ABSENT" ] || [ "$PQUERY_STATE" = "CONFIG_FILES" ]; } || report_exit "refusal" "package-remove-failed" "$(solstone_msg 318 "$upc_name")"
+        { [ "$PQUERY_STATE" = "ABSENT" ] || [ "$PQUERY_STATE" = "CONFIG_FILES" ]; } || report_exit "refusal" "package-remove-failed" "$(solstone_msg 316 "$upc_name")"
     fi
     publish_package_uninstall_receipt "$upc_component"
     REMOVED_COMPONENTS="${REMOVED_COMPONENTS}${REMOVED_COMPONENTS:+ }${upc_component}"
@@ -9637,6 +9807,11 @@ settle_empty_package_receipt() {
 }
 
 refresh_receipt_headers() {
+    refresh_tree_receipt_header
+    refresh_package_receipt_header
+}
+
+refresh_tree_receipt_header() {
     rrh_verification=$(current_receipt_verification)
     rrh_tree=$(tree_receipt_path)
     if [ -f "$rrh_tree" ] && [ ! -L "$rrh_tree" ] && [ -s "$rrh_tree" ]; then
@@ -9670,6 +9845,33 @@ refresh_receipt_headers() {
             report_exit "refusal" "receipt-write-failed" "$(solstone_msg 73)"
         fi
     fi
+}
+
+align_tree_receipt_with_package() {
+    atr_prefix=$(receipt_value "$(tree_receipt_path)" solstone prefix 2>/dev/null) || return 0
+    [ -n "$atr_prefix" ] && ( : >> "${atr_prefix}/.solstone-platform.lock" ) 2>/dev/null || return 0
+    exec 7>>"${atr_prefix}/.solstone-platform.lock"
+    if flock -n 7 && tree_receipt_can_take_this_release; then
+        refresh_tree_receipt_header
+    fi
+    exec 7>&-
+}
+
+tree_receipt_can_take_this_release() {
+    trc_tree=$(tree_receipt_path)
+    [ "$(receipt_value "$trc_tree" solstone lane 2>/dev/null)" = "$OPT_LANE" ] \
+        && [ "$(receipt_value "$trc_tree" solstone phase 2>/dev/null)" = complete ] || return 1
+    for trc_component in journal cli desktop tmux; do
+        receipt_value "$trc_tree" "component:${trc_component}" role >/dev/null 2>&1 || continue
+        [ "$(receipt_value "$trc_tree" "component:${trc_component}" status 2>/dev/null)" = installed ] || return 1
+        case "$trc_component" in
+            journal|cli) semver_is_older "$(receipt_value "$trc_tree" "component:${trc_component}" version 2>/dev/null)" 2.0.82 && return 1 ;;
+        esac
+    done
+    return 0
+}
+
+refresh_package_receipt_header() {
     rrh_package=$(package_receipt_path)
     if [ -f "$rrh_package" ] && [ ! -L "$rrh_package" ] && ! package_receipt_records_nothing "$rrh_package"; then
         init_package_helper
@@ -9772,8 +9974,8 @@ handle_tmux_move() {
     if [ "$(id -u)" -eq 0 ]; then
         TMUX_MOVE_REASON="root"
         TMUX_MOVE_NO_REMEDY=1
-        MOVE_ROOT_MESSAGE="$(solstone_msg 362)"
-        move_say "$(solstone_msg 362)"
+        MOVE_ROOT_MESSAGE="$(solstone_msg 360)"
+        move_say "$(solstone_msg 360)"
         return 0
     fi
 
@@ -9805,8 +10007,8 @@ handle_tmux_move() {
         MOVE_DESKTOP_FRESH=0
         TMUX_MOVE_REASON="unavailable"
         TMUX_MOVE_NO_REMEDY=1
-        MOVE_ROOT_MESSAGE="$(solstone_msg 363)"
-        move_say "$(solstone_msg 363)"
+        MOVE_ROOT_MESSAGE="$(solstone_msg 361)"
+        move_say "$(solstone_msg 361)"
         return 0
     fi
 
@@ -9818,14 +10020,14 @@ handle_tmux_move() {
         SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG
         {
             if [ "$MOVE_DESKTOP_FRESH" -eq 1 ]; then
-                printf '\n%s\n' "$(solstone_msg 418)"
+                printf '\n%s\n' "$(solstone_msg 416)"
             else
-                printf '\n%s\n' "$(solstone_msg 419)"
+                printf '\n%s\n' "$(solstone_msg 417)"
             fi
             if ! desktop_config_exists; then
-                printf '%s\n' "$(solstone_msg 290)"
+                printf '%s\n' "$(solstone_msg 288)"
             fi
-            printf '%s' "$(solstone_msg 273 "yes" "no")"
+            printf '%s' "$(solstone_msg 271 "yes" "no")"
         } > /dev/tty
         SOLSTONE_LANG=$_sol_saved_lang
         if read -r htm_reply < /dev/tty && [ "$htm_reply" = "yes" ]; then
@@ -9836,7 +10038,7 @@ handle_tmux_move() {
         MOVE_DESKTOP_ROUTE=""
         MOVE_DESKTOP_FRESH=0
         TMUX_MOVE_REASON="declined"
-        MOVE_ROOT_MESSAGE="$(solstone_msg 359)"
+        MOVE_ROOT_MESSAGE="$(solstone_msg 357)"
         return 0
     fi
 
@@ -9959,9 +10161,9 @@ remove_moved_package_tmux() {
             [ "$OPT_NON_INTERACTIVE" -eq 0 ] || return 1
             { sh -c 'test -t 0' </dev/tty; } >/dev/null 2>&1 || return 1
             if [ "$rmp_tty" -eq 1 ]; then
-                printf '%s\n' "$(SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 341 "yes" "no")" > /dev/tty
+                printf '%s\n' "$(SOLSTONE_LANG=$SOLSTONE_HUMAN_LANG solstone_msg 339 "yes" "no")" > /dev/tty
             else
-                printf '%s\n' "$(solstone_msg 341 "yes" "no")" >&2
+                printf '%s\n' "$(solstone_msg 339 "yes" "no")" >&2
             fi
             read -r rmp_reply < /dev/tty && [ "$rmp_reply" = "yes" ] || return 1
         fi
@@ -9992,19 +10194,19 @@ run_tmux_move() {
     [ "$MOVE_DESKTOP_ROUTE" = "tree" ] || check_var="$PKG_VARIANT"
     rtm_verifier=$(cat "${manifest_dir}/components/desktop/arches/${HOST_ARCH}/${check_var}/authority/verifier_id" 2>/dev/null || echo "")
     if [ "$rtm_verifier" != "minisign:${DESKTOP_KEY_ID}" ]; then
-        report_exit "refusal" "pin-mismatch" "$(solstone_msg 275 "verifier_id" "$rtm_verifier" "minisign" "${DESKTOP_KEY_ID}")"
+        report_exit "refusal" "pin-mismatch" "$(solstone_msg 273 "verifier_id" "$rtm_verifier" "minisign" "${DESKTOP_KEY_ID}")"
     fi
     [ "$DESKTOP_PREFLIGHT_DONE" -eq 1 ] || preflight_desktop_authority
     if [ "$check_var" != "tree" ] && [ "$TEST_SEAM" -eq 0 ]; then
         for package_tool in $(package_route_tools); do
-            command -v "$package_tool" >/dev/null 2>&1 || report_exit refusal missing-package-tool "$(solstone_msg 319 "$package_tool")"
+            command -v "$package_tool" >/dev/null 2>&1 || report_exit refusal missing-package-tool "$(solstone_msg 317 "$package_tool")"
         done
     fi
 
     if ! create_tmux_marker; then
-        move_say "$(solstone_msg 364 "$HOME" "/.local/share/solstone-linux/desktop-capture-off")"
+        move_say "$(solstone_msg 362 "$HOME" "/.local/share/solstone-linux/desktop-capture-off")"
         MOVE_ROOT_CODE="move-not-started"
-        MOVE_ROOT_MESSAGE="$(solstone_msg 361)"
+        MOVE_ROOT_MESSAGE="$(solstone_msg 359)"
         TMUX_MOVE_FRESH_DESKTOP=0
         case " $requested_components " in
             *" desktop "*) move_install_desktop ;;
@@ -10036,7 +10238,7 @@ run_tmux_move() {
                 TMUX_MOVE_REASON="moved"
             else
                 TMUX_MOVE_REASON="removal-failed"
-                MOVE_ROOT_MESSAGE="$(solstone_msg 360)"
+                MOVE_ROOT_MESSAGE="$(solstone_msg 358)"
                 rtm_line="curl -fsSL https://solstone.app/install.sh | sh -s -- --uninstall --components tmux --lane $(shell_quote "$OPT_LANE")"
                 [ "$TMUX_OLD_ROUTE" != "tree" ] || rtm_line="${rtm_line} --prefix $(shell_quote "$TMUX_OLD_PREFIX")"
                 move_say "$rtm_line"
@@ -10044,17 +10246,17 @@ run_tmux_move() {
             ;;
         75)
             TMUX_MOVE_REASON="retry"
-            MOVE_ROOT_MESSAGE="$(solstone_msg 358)"
+            MOVE_ROOT_MESSAGE="$(solstone_msg 356)"
             ;;
         *)
             TMUX_MOVE_STATUS="failed"
             TMUX_MOVE_REASON="failed"
-            MOVE_ROOT_MESSAGE="$(solstone_msg 357)"
+            MOVE_ROOT_MESSAGE="$(solstone_msg 355)"
             rtm_last=$(awk 'NF { line = $0 } END { print line }' "$rtm_err" 2>/dev/null || true)
             if [ -n "$rtm_last" ]; then
-                move_say "$(solstone_msg 405 "$rtm_last")"
+                move_say "$(solstone_msg 403 "$rtm_last")"
             else
-                move_say "$(solstone_msg 406 "$rtm_code")"
+                move_say "$(solstone_msg 404 "$rtm_code")"
             fi
             ;;
     esac
@@ -10080,7 +10282,7 @@ run_uninstall() {
         done
     fi
     settle_empty_package_receipt
-    report_exit "success" "uninstalled" "$(solstone_msg 349)"
+    report_exit "success" "uninstalled" "$(solstone_msg 347)"
 }
 
 package_reply_is_yes() {
@@ -10152,7 +10354,7 @@ solstone_match_tag() {
         es-419) printf '%s\n' es-419; return ;;
         zh-hans) printf '%s\n' zh-Hans; return ;;
         pt-br) printf '%s\n' pt-BR; return ;;
-        de|it|te|th|hi|my|fr) printf '%s\n' "$_sol_tag"; return ;;
+        de|it|te|th|hi|my|fr|id|ja|ko) printf '%s\n' "$_sol_tag"; return ;;
     esac
     _sol_lang=${_sol_tag%%-*}
     case $_sol_lang in
@@ -10211,11 +10413,13 @@ solstone_match_tag() {
         esac
     else
         case $_sol_lang in
-            de|fr|es|it|en|pt) _sol_max=latn ;;
+            de|fr|es|it|en|pt|id|in) _sol_max=latn ;;
             hi) _sol_max=deva ;;
             te) _sol_max=telu ;;
             th) _sol_max=thai ;;
             my) _sol_max=mymr ;;
+            ja) _sol_max=jpan ;;
+            ko) _sol_max=kore ;;
             *) printf '%s\n' en-US; return ;;
         esac
     fi
@@ -10247,6 +10451,9 @@ solstone_match_tag() {
         hi) if [ "$_sol_max" = deva ]; then printf '%s\n' hi; return; fi ;;
         my) if [ "$_sol_max" = mymr ]; then printf '%s\n' my; return; fi ;;
         pt) if [ "$_sol_max" = latn ]; then printf '%s\n' pt-BR; return; fi ;;
+        id|in) if [ "$_sol_max" = latn ]; then printf '%s\n' id; return; fi ;;
+        ja) if [ "$_sol_max" = jpan ]; then printf '%s\n' ja; return; fi ;;
+        ko) if [ "$_sol_max" = kore ]; then printf '%s\n' ko; return; fi ;;
     esac
     case $_sol_tag in
         es|es-es|es-latn|es-latn-es) printf '%s\n' es-419; return ;;
@@ -10564,8 +10771,6 @@ installer-journal-selected-filename-does-not-match-its
 installer-journal-selected-route-is-invalid
 installer-journal-setup-did-not-finish-see-its
 installer-journal-solstone-journal-role-journal-cli-version
-installer-journal-viewer-dependencies
-installer-journal-viewer-system-package
 installer-latest-platform-version-is-invalid
 installer-latest-version-response-is-malformed
 installer-macos-did-not-accept-the-downloaded-app
@@ -10881,7 +11086,7 @@ _sol_load_en_US() {
 an existing journal installation uses the low-level journal bootstrap; update it with 1 21 2, and 3. Nothing was changed. To fix: 4, then run the installer again.Another platform installation holds the tree lock at 11 appeared during installation; nothing was replacedArchitecture 1 is not supported by Solstone platformAvailable mac components: journal app, solstone appBootstrap contract version 1 is unsupported (requires >= 2)Bootstrap revision 1 is unsupported (requires >= 2)1 cannot be combined with 2 or 31 cannot contain control charactersCannot install both journal and cli simultaneously (source ambiguous)choose what to install with 1 2, 3, 4, 5, or 6. for example: 7choose what to install with 1 2, 3, 4, or 5. for example: 6choose 1 or 2Component 1 is claimed by both tree and package routesComponent 1 is not installed; upgrade installs nothing newComponent 1 is package-ownedComponent 1 is tree-owned1 contains unsupported shell or path syntaxCould not atomically publish current pointer for 1Could not atomically publish public pointer for 1Could not atomically publish the tree install receiptCould not create a protected staging directory in 1Could not create component destination 1Could not create public binary directory 1Could not create the installer workspaceCould not create tree receipt directory 1Could not detach the verified 1 disk imageCould not discard empty tree uninstall receiptCould not download and verify 1. Check your connection or 2, then retry.could not download from 1; check any error above and try againCould not extract 1 into its content-addressed destinationCould not extract the verified 1 archive.Could not install 1 in 2Could not keep a copy of the install receipt before taking over the journal. Nothing was changed.Could not make 1 executableCould not make the 1 install handler executableCould not make the 1 uninstall handler executableCould not mount the downloaded 1 disk imageCould not prepare a mount point for 1could not prepare installer runtimeCould not preserve package receipt sectioncould not preserve package receipt section for 1Could not preserve package receipt section for 1Could not preserve the 1 receipt sectionCould not preserve the unchanged 1 receipt sectionCould not protect the installer workspaceCould not publish package receiptCould not publish package uninstall receiptcould not publish refreshed package receiptCould not publish the package receipt headerCould not publish the tree receipt headerCould not publish tree uninstall receiptCould not query package 1Could not query package identity for 1Could not read 1Could not read package identity for 1Could not read package receiptCould not read the files the 1 package installed.Could not record absent pointer 1Could not record existing path 1Could not record existing pointer 1could not record 1 stateCould not record the pending journal installCould not remove completed tree receipt1; could not remove incomplete payload at 2Could not remove journal ownership pointersCould not remove journal payload versionscould not remove package 1; check any output aboveCould not remove the 1 current pointerCould not remove the journal's 1 lines from your shell startup filesCould not remove the 1 payloadCould not remove the 1 public pointerCould not retain package receipt statecould not retain package receipt stateCould not stage current pointer for 1could not stage handler rollback stateCould not stage 1 in 2could not stage installer runtimeCould not stage package component receiptCould not stage package receiptCould not stage package receipt readCould not stage pointer rollback stateCould not stage public pointer for 1could not stage refreshed package receiptcould not stage service rollback for 1could not stage service rollback stateCould not stage the package receipt headerCould not stage the pending journal receiptCould not stage the 1 receipt sectionCould not stage the tree install receiptCould not stage the tree receipt headerCould not stage tree uninstall receiptCould not verify the installed 1 files against the signed release. Install a newer release.could not write installer runtimeCryptographic verification failed for 11 is required to install the mac appsCurrent path for 1 exists but is not a platform-managed symlinkCurrent pointer for 1 does not match its receiptDesktop artifact digest is invalidDesktop artifact member is missing 1Desktop artifacts array is invalidDesktop Cargo.lock digest is invalidDesktop native artifact does not match the selected platform entryDesktop native identity does not match the selected platform entrydesktop native manifestDesktop native manifest contains duplicate selected artifactsDesktop native manifest is invalid (1)Desktop native manifest is missing 1Desktop native manifest is missing the selected artifactDesktop native manifest 1 is unsupporteddesktop native signatureDesktop selected filename does not match its producer routeDesktop selected route is invalid  - desktop: Solstone Desktop (role: desktop, version: 1)
 Desktop source commit is invalid1 disk imagesolstone only updates forward (1 is older than 2). nothing was changed. if you passed 3, run the installer again without it to install the latest release.downloaddownload of 1 failed; check any error above and try againdownloading 11 is required to compare Debian package versions1 is required to detect package ownershipExecutable for 1 does not match its receiptExecutable for 1 is not ownedExecutable 1 not found in unpacked treeExpected an application bundle at 1Failed to download 1Fake package root is required for journal setup1 from the 2 package does not match the signed release.finish setup: 1 2finish setup: 12finish setup in the browser that just opened. if you close it, run: 1 2from another computer, forward the journal's ports over 1:1 from the 2 package is missing or is not a regular file.could not install package 1; check any output above1 scheme is only permitted for loopback hosts: 21 status 2 from 31 status 2 while downloading 31 host not approved: 2Injected failure before current pointer publicationInjected tree uninstall interruptioninstall complete.install directory: 1Install handler failed for 1Install handler is missing for 1Install receipt for 1 has the wrong roleInstall receipt for 1 is malformedInstall receipt has duplicate ownership for 1Install receipt is not a readable regular fileinstallation interrupted; no existing app was replacedinstallation interrupted; preserve installed files and receipts before retryinginstallation was interruptedInstalled files exist without an ownership receiptInstalled journal package is owned by role 1Installed package 1 does not have a unique package receiptInstalled package 1 does not match intended receiptInstalled package 1 does not match payload receiptInstalled package 1 has an invalid receipt phaseInstalled package 1 has no ownership receiptInstalled package 1 has unexpected architecture 2Installed package identity did not match candidate 1Installed package 1 version 2 is newer than candidate 3installed state for 1 has no platform receipt; preserve the installed files; platform ownership cannot be establishedthe installed 1 update verifier could not be confirmed for this updateInvalid component selection '1'Invalid component selection '1' (to skip the menu, run: 2; choices: 3)Invalid installer origin: 1Invalid loopback origin: 1Invalid platform version: 1Invalid release lane: 11 is already installed; updates stay inside the app.1 is not an available applications directory'1' is not one of the choices.
 1 is not writable; download the app and move it there with 2it is needed so that two installs cannot run at onceit is needed to check each downloadit is needed to unpack each downloadit was not installed from 1its current pointer is unreadableits current pointer leaves its own treeits install receipt does not record signature verificationits install receipt has an unsupported schemaits install receipt has no single 1its install receipt is not a readable fileits install receipt is not for a tree installits install receipt is too largeits install receipt records an invalid versionits install receipt records an unsupported role or setup stateits install receipt records no release laneits journal command does not report the version in its install receiptits journal command is missingits version directory or current pointer is missingjournal checksum sidecarJournal checksum sidecar does not match the selected platform entryJournal checksum sidecar is invalid (1)Journal checksum sidecar is missing required file 1journal clean uninstall failedjournal command does not match its owned treejournal current pointer is not ownedjournal current pointer is unreadablejournal current pointer leaves its owned treejournal current target is missingjournal install receipt does not match installed statejournal installation did not finish; see its output abovejournal launcher does not match installed statejournal launcher version does not match its receiptJournal minimum bootstrap revision is invalidJournal native file map does not match the selected platform entryJournal native identity does not match the selected platform entryjournal native manifestJournal native manifest is invalid (1)Journal native manifest is missing 1Journal native manifest is missing required file 1journal native signaturejournal payload contains an unsupported symbolic linkJournal release commit is invalidJournal release field 1 does not match the selected platform entryJournal release identity does not match the selected platform entryJournal release lock digest is invalidjournal release metadataJournal release metadata is invalid (1)Journal selected filename does not match its producer routeJournal selected route is invalidJournal setup did not finish; see its output above. Once the problem is fixed, run the same 1 command again. If model installation did not finish, run 2 3 first.  - journal: Solstone Journal (role: journal/cli, version: 1)
-your journal will open in your browser. to install the desktop libraries for its own window, run 1.your journal will open in your browser. to use the journal window on this computer, install the solstone desktop system package with its AppArmor profile.Latest platform version is invalidLatest version response is malformedmacos did not accept the downloaded 1macos did not accept the downloaded 1 disk imagemacos did not accept the installed 1macos version could not be determinedmacos version 1 is not supportedmanifest catalogue coordinate does not match the requested coordinatemanifest 1 exceeds maximum digitsmanifest 1 is invalidManifest contains duplicate keys (1)Manifest is missing required field 1Manifest lane does not match the requested laneManifest lane is invalidManifest minimum installer revision is invalidManifest platform key ID does not match the embedded pinManifest platform key ID is invalidmanifest platform version does not match the requested coordinatemanifest platform version is invalidmanifest protocol version must be 1Manifest rejected by RFC 8785 schema whitelist parser (1)Manifest requires minimum installer revision 1 (current installer is revision 2)1 became unavailable during verification. Run the installer again.move solstone for tmux into the solstone app? answer 1 or 2: Multi-hop redirect or non-200 code (1) from 2Native authority 1 '2' does not match expected pin '3:4' for component desktopNative authority 1 '2' does not match expected pin '3' for component 41 needs a value1 needs a value; see 21 needs an absolute directory1 2 needs 3, which was not found. Nothing was changed. To fix: leave out 4, and the installer uses its default tree route.Neithernext: open solstone from your app menu. its journal tab finds a journal on this computer, or takes a pairing link from one on another computer.No component selection was madeNo component selection was made (to skip the menu, run: 1; choices: 2)No installed components were detected for upgrade1 2 nor 31. Nothing in your journal was removed. 2 the same 3 command again, and it will finish installing the journal.Notice: 1Notice: 1 was installed, but its disk image remains mounted.on this computer the solstone app won't take in your screen, audio or desktop activity until you turn them on in the app.Once the problem above is fixed, runonce the problem above is fixed, runone of them is needed to download solstoneOperating system 1 is not supported by Solstoneor open solstone from your app menu: its journal tab finds your journal, and one press connects.Origin is not approved: 1package command needs approval before it can runpackage command plan was not usablepackage command was not approvedPackage database does not confirm payload receipt for 1Package database identity for 1 does not match its receiptPackage helper failed to plan package 1Package helper PING failedPackage helper script not found at 1Package identity for 1 is malformedpackage operations need 1 access; run 2, then retry, or use the tree routepackage operations need 1; install it or use the tree routePackage-owned journal launcher is unavailablepackage-owned launcher 1 is unavailablePackage query returned an unsupported statePackage query returned malformed absencePackage query returned malformed identityPackage query returned malformed outputPackage receipt for 1 does not match this host routePackage receipt for 1 is malformedPackage receipt for 1 is not confirmed by the package databasePackage receipt is not a readable regular filePackage 1 remains installedpackage route requires 1; install it or use the tree routePackage state for 1 has no ownership receiptpackage state for 1 needs inspection with 2Payload directory for 1 is not ownedplatform catalogueplatform signaturepreview complete; no changes made.preview complete; no changes madeProduction installer origin must be 1Public path 1 exists but is not a platform-managed symlinkPublic pointer for 1 does not match its receipt1; recovery is incomplete; preserve the payload and receipts for inspectionRedirect response missing Location header from 1Redirect scheme or authority change forbiddenreplace 1 and 2 with this computer's 3 login and address, and keep that terminal open. the second port lets an agent on this computer finish connecting from your other computer's browser.replace 1 and 2 with this computer's 3 login and address. keep that terminal open, then open 45 on the other computer. the second port lets an agent on this computer finish connecting from that browser.1 response exceeds 2 bytes1 is required to detect package ownershipRunrunrun the installer as the person who will use solstone, or pass 1 and set up services as that personrun the same 1 command again.run this package command? answer 1 or 2schema 1 manifest must not contain 1schema 2 manifest missing 1schema 2 manifest version must equal components.journal.versionSelect 1-3, or press 1 for the journal app only: Select components by number (1-3), or press 1 for the journal only: Select components by number (1-4), or press 1 for the journal only: selected binary is unavailable for 1 service removalSelected components uninstalled successfullySelected mac apps installed successfully. Open them to finish setup and receive updates.1 service operation failed; see diagnostics aboveService removal failed for 1service setup/start was skipped (1).1 mismatch for 2 (expected 3, got 4)
+Latest platform version is invalidLatest version response is malformedmacos did not accept the downloaded 1macos did not accept the downloaded 1 disk imagemacos did not accept the installed 1macos version could not be determinedmacos version 1 is not supportedmanifest catalogue coordinate does not match the requested coordinatemanifest 1 exceeds maximum digitsmanifest 1 is invalidManifest contains duplicate keys (1)Manifest is missing required field 1Manifest lane does not match the requested laneManifest lane is invalidManifest minimum installer revision is invalidManifest platform key ID does not match the embedded pinManifest platform key ID is invalidmanifest platform version does not match the requested coordinatemanifest platform version is invalidmanifest protocol version must be 1Manifest rejected by RFC 8785 schema whitelist parser (1)Manifest requires minimum installer revision 1 (current installer is revision 2)1 became unavailable during verification. Run the installer again.move solstone for tmux into the solstone app? answer 1 or 2: Multi-hop redirect or non-200 code (1) from 2Native authority 1 '2' does not match expected pin '3:4' for component desktopNative authority 1 '2' does not match expected pin '3' for component 41 needs a value1 needs a value; see 21 needs an absolute directory1 2 needs 3, which was not found. Nothing was changed. To fix: leave out 4, and the installer uses its default tree route.Neithernext: open solstone from your app menu. its journal tab finds a journal on this computer, or takes a pairing link from one on another computer.No component selection was madeNo component selection was made (to skip the menu, run: 1; choices: 2)No installed components were detected for upgrade1 2 nor 31. Nothing in your journal was removed. 2 the same 3 command again, and it will finish installing the journal.Notice: 1Notice: 1 was installed, but its disk image remains mounted.on this computer the solstone app won't take in your screen, audio or desktop activity until you turn them on in the app.Once the problem above is fixed, runonce the problem above is fixed, runone of them is needed to download solstoneOperating system 1 is not supported by Solstoneor open solstone from your app menu: its journal tab finds your journal, and one press connects.Origin is not approved: 1package command needs approval before it can runpackage command plan was not usablepackage command was not approvedPackage database does not confirm payload receipt for 1Package database identity for 1 does not match its receiptPackage helper failed to plan package 1Package helper PING failedPackage helper script not found at 1Package identity for 1 is malformedpackage operations need 1 access; run 2, then retry, or use the tree routepackage operations need 1; install it or use the tree routePackage-owned journal launcher is unavailablepackage-owned launcher 1 is unavailablePackage query returned an unsupported statePackage query returned malformed absencePackage query returned malformed identityPackage query returned malformed outputPackage receipt for 1 does not match this host routePackage receipt for 1 is malformedPackage receipt for 1 is not confirmed by the package databasePackage receipt is not a readable regular filePackage 1 remains installedpackage route requires 1; install it or use the tree routePackage state for 1 has no ownership receiptpackage state for 1 needs inspection with 2Payload directory for 1 is not ownedplatform catalogueplatform signaturepreview complete; no changes made.preview complete; no changes madeProduction installer origin must be 1Public path 1 exists but is not a platform-managed symlinkPublic pointer for 1 does not match its receipt1; recovery is incomplete; preserve the payload and receipts for inspectionRedirect response missing Location header from 1Redirect scheme or authority change forbiddenreplace 1 and 2 with this computer's 3 login and address, and keep that terminal open. the second port lets an agent on this computer finish connecting from your other computer's browser.replace 1 and 2 with this computer's 3 login and address. keep that terminal open, then open 45 on the other computer. the second port lets an agent on this computer finish connecting from that browser.1 response exceeds 2 bytes1 is required to detect package ownershipRunrunrun the installer as the person who will use solstone, or pass 1 and set up services as that personrun the same 1 command again.run this package command? answer 1 or 2schema 1 manifest must not contain 1schema 2 manifest missing 1schema 2 manifest version must equal components.journal.versionSelect 1-3, or press 1 for the journal app only: Select components by number (1-3), or press 1 for the journal only: Select components by number (1-4), or press 1 for the journal only: selected binary is unavailable for 1 service removalSelected components uninstalled successfullySelected mac apps installed successfully. Open them to finish setup and receive updates.1 service operation failed; see diagnostics aboveService removal failed for 1service setup/start was skipped (1).1 mismatch for 2 (expected 3, got 4)
 solstone for linux:
 
 solstone for mac:
@@ -10892,208 +11097,264 @@ SOLSTONE_PACK_en_US
 }
 _sol_load_es_419() {
     _sol_pack_load <<'SOLSTONE_PACK_es_419'
-de el la El o 0ar no d 1se que !a d1Oe un en _LsO al La es  0Ct6Lsconci@entp os ó su 2uesta 0zP51a 2071 852deso ClStu una C.Qalizlo las ta 2adaprodo 0o W@per3p698orpor f0comrecibappma 0oQe : 8árbol fRVl6istrz7GUZ+4enlace ado s 0a 1TSFVw6EreRere zdtmuxee Y0Her 8or 4  Co:46/q.te 94F1SbpaquetXuactuqui+gadXblelicinicieenativzs_9cambi2o 2Qto que-Etra+3oit80b/ada PoU;abre Zd=.qAl O-+o 1BacADa4gWionVlaparariver6Kciontiene sZ,ble 1o ~YmXh-caP2S~L5o RtdWincoFh@a, 8oT1lax, da sin esvsta %o H1Wa , vo w 5o+3aJUCa9puifitorifora %,Lcargminter3!WgfaloTnadgB27NOetSten08árbolincor0toD7(d)a 7%e+EB1d; B8revisarribaW0Qeal, . Dexistas veza. a a 2YB1fir<=5dAhslaIIle W8moantH3hashFG0Kimaldisco ón No adormanrecponplapre9 escriNregdi0ruotZWe . 63Para artefachacsolo K0cWint44fYT2S;leCP0servicifirmluego vEfjIectmac blira 04WYF2BU-jcanIelige esf-ca ova02a EenOtrd. Cf3;si FU8S, y SM6., NUZeY7Pfir-<5abri99EcKnr 1O0mso: pZ9la anTior, TiYa QtZ3q7+válisiVA.a di#^MWarchivválidWáansPtaciónfiguABidQO8%5auuelve a pia 14Aidada>6i:YQX.advincu6LeJHhay Ehoía . k+iindiOservWónDbaLJ8Fe WBg/) Gmacos otrgarlaa Finstálaa 31D9=1%CDV2didaWad4OVarece 7p7g3:. wF8G>7U3hFpGvDoa#y 2,K~Lrol R4fallMju3zrpi0!1W>4dX~ivEygn43le W1Falo0OesnpMS5, TJdeja sAumaxzo res1+. ,a 0=tsigue GcreZsegunslanz~ código pYreem2zfktop3l7todavS59corrij2rU<qinsta%siejec6felec%M%1BraPQrTpletP9dis1iOsullCarloeron genL6pu4~, 6GpubVDZ<TarranC:2hR9mAyhiJQjNbmás salida ^ej_naveg~nuevé1o Binka MCD7R, o _oL7L,HAz8XGOgt3servbQKC0revisi@^5H dC0OKmenúmero adSistraprobesecPClcreguvalorsuma1Isu<IURL áloste én o 8inTru09a B1D1hreuCqué 1U6-C041iOR7714puer7d!K#o activQo 3t+SHp, uHR. CuWonFdGUHnGexYeAV: p: xca7,ForigFaYcampU+oJ5,Hq. quRo~8Mm3vi.: ~@Mqvdescribih3V0QA^IIVR/HrhibidE/cRcbW1>0!UcuQXin3aus23ó. BkCGGg  - GI  1) Et46cj9jalshel20YLymo  3djy mo% Len<o6mpin K1gUjy Fall5dupV6PQo Uemtar4Q4PFv/Rpop,esZibfviTZr8P YWa 2sistea.J1rJ1^deterSpriBauNdad>602H7BC_ODadoFl5sG@1tF70Va OocidG3SYG2EJR;w3a;bAMc_qYdebe sCEeMrespuWXt/journalx9y50HCom1Elige apunorhostmíni-pendi/púbVarm~, aron cor0tams0aoscoordenmasist/_Le03nombre 0c3%mitfpu-2ItGFCIA(rol: ^simbóVo incluye usakfpA#1A_sckrductore0puXe6aceptM=pulsjGob8ayuda, 2pestañ:encuQrQor60PPCz, X: d)
-50O-atómic2y fNl5Edispositiv.cre5Uv7.solstoncoinciPput~2taO%pati^DQabXmismo necesiOmaegLdikencabez^ectufuerXlegiU!reciasí A^0NladevolviTba90daccauxiliLtosmc(vQH)
-Ltosmc(vQH, 9)
-LsMy L
-  2dy.
-  2d1.
-TdH
-TL
-T,(R23tHo 9H)
-  4d9
-97ExW.fz@7DYn@#Eho RGDf=FXútalo !H,>xtfilo.@#Eho RGDlFXútalo H7qlugar.@Ft@F<D35o l5e9.:wtambiMQDMZ4aNp8RdNXdNX4p1^qhmenS0ESuedTodS^9lGfdTE~Dvacío p
-jYmMED0bajo niv1k; Qalíza2Ht7y wG.resol%lo, KEVx: HBLuego Tz.Otra Yj=^-blof01xYxca!eciTduranK2@; yQXqJarqrjU4u<X8QHWgbles: yvLJuCOht4Dz/(7>= 2)+0Dz/(7>= 2)c.%bin5mni Hwcme0O8caractere1OtrolK+journIy cli ax (zambiguo)fU+HaAH, 5 o 6B!ejemplo: 7fU+HaA7o 5B!ejemplo: 6f7o pS8rPo Ztane!2k;C!27S64; 2f6onm,oSmy2-esSmy!M;Hcssintaxi1Ql 48JGlchpc28pc;nGcre5ExUaPrtegisxL0gl8Lao E4bin#S8Lespaci4hbajgzLagN8spulse>vT8Gfcar9/vacígfG!y v5mRevisa iOexi@o 7S2.N!#8a herrorK=Ky 2shC7q0o 7,_OdidoshC1c%primis7vado.G+7#Gguard5j1C;;Awpasara a yxkBO8OmtOmWGmonte>7<qq5Epunt4montaje owa@NN2ES+@S+@:G2esecP9bSC:GrtegC1espaci4hbajgz;N;/CbNpubVZtlYb;PN;PSf;/nGh9D8GhteHF+08+F+01N>O2A=5Dd.y5A9^8ye8m8yZ^m8N>Zq8yxDk%tkYfu6o6R/S#%2AAMcan !k%noK8wCsoftware kNvD8,=%hG6nlínew7X20W4iQl%Re%2eGWZaNNWZaN_hwrBre%ti-^ej~q57#wa_SlCb_N_ctemporIBO1N_qTpunTo_28wtlYbNUeTgowqTQo_PN_;DkqE:_;n_PNH_/n>v52rbH3-Insta2=ts.N~-aFallMIcriptográficX88+n,1macJkVQIbveFlQAye E3UbBwVh%<Md167bQrmCMH3ar6l4+013hashLCargo.lockLd13EeYnqtX~qK4H3,s+9eados3,~r,/r,52o3:C,UUzYXHLMnUwT~IJR: Q54PRbMLoril1>8AG<hacia adelanK(7KanTior a x). ybX-ppasaL5, TD9esa opPB=eúlti-X.<a<<X8a herrorK=Ky 2<588%!5oHOHDebian8detV5p1-Kya@3IbBwVh%3Ib6ACej@al5I7M;femOadoSe AabkD0apli>xG!8Se 7jraízLDficticiQ2.kc;RB3JDIal: tDIal:pD.M+ AacabX#rse. pmcierras:t#f3reenvShccM!d:c;RWo Flar.N=ZD8,=1g7G9vmiKBB1loopbackvcdevolvi5rR#wr<I!wB@6.vFalminyV0;lZPInTrupPinyVT2LnYkJx@:d%t6mtob-1:gob3osmá1jdasignaPoo/YOmpida; yQCguna svs9OmpiM@. ury hj;vol% a y!9OmpióHay @r9EtuARMhya3DMZEAD:8_6g~Dúnico_mt<sto_m~2Ra_dfa90tK_QtuARMy2q8_-2ar0inAmplqYdiTDcanpe8Ju8a RChK4AVcanpow6Q~2=B!0mu8os. Nz5p2=hyaNZZv_6.7ZBE67SZPlCa 'd'SZPlCa 'd' (Bomiti-A:x; o: 5)OrigFnHOrilloopback HVersi@0=K:CanI0lanzamihHcya E4. <#2rF,.clxaplica.b'd' +unXno.
-K~r Fm<asy muéve2ahí kbAdSz.Odan Pt5axbp5cm<abfemO5cm<ay=T#8.OUPUUAU;HY>aIjfirmaoggJYsexactam/E#Nolcso+0jY0foKdemasi0grandeo>a =Ko>k:J/o Eq.JY>kVxUCuinOmDA8Yq>9Ik9xVo 1P7k37@37M~62IbMy5k<LlimFk1C;;0YAle corGdeVM6ACej@.OVkVMAU;0@6ve 10gUk1;;j!uFp,Aa!sq1N;jVCNMc+o+CCzLDMI3mapX@Y1qt:qKg.3a~ra/ra5coXgaNNzYa kRMOtienFEQJMLVMi3#4u7@PLV@<24blof4VMimetqc0VkLSmetqc0Vuson 3SiL.YtUwmMIJ.uFRevis,Aa!sqn5resuelvw1rUma>mSi !Cmodelo fdT/3n!R5.J5: 04P5/clibO#rá FiHB+nbiXoteca1~BUrFvQan3nd.O#rá FiHBusevQan:4oR0v<d54AHUvfil 0AppArmor.Ju4j=IJrespuEucD43W1sW>sW1^8Nz50macos0ezU2ICcatKgg:ZIpepM1o, 7suv2máxim4dígitosM1o, 7ivsclavKeqs ir:5#o oXgaNN3etmepedido3eti+CnM:I3IDL2clave JZJegrado3IDL2clave JiVJZIpepVJI0rtocolg:11vfue 0haz_1analiz_liBblanhCgRFC 8785 iv725Cn7(kQIK25x)cdejóLW5cduranK2ax. VEfz.¿VLZ? Gbo x: Reyv#Ssalco OdistJ4200 i #p3^2# Yj'x' ZA0'5:H' #lRJ# Yj'x' ZA0'5'FlHc:EGc:EG; nc728absoluokao775FylóT-OmiK,Aku9Uk;3zJNisiguis: T. Zkt4a o acepoEvPu6Ffa.aeligiCgún bsaeligiCgún l(Bsal9A:now)adetVaron 3rBlar7ni wua^XTi.. RYAy 3aráL=Z..AvisGAviso: 7lóFU>KmontJ4a16+e ipantalla, iaudio ni 2actividadLi~haBAhgKb,.CuUocuUo9:u60elhB!X3v-itivo z4Xo T: Za UpuedKrKHEcV.3z6DadGbD:aprobaP;podCPtarse12n C4DNusarbD6fue .J66Z!bA8YM+oP@b6Z0%3J9/UeiPodPINGFJ7al5scriptFJ9xlYEmalOmqni,Din acces4nn7S2=Sni,Din nimo S3NMA_sID6b1N7AC2D6b_ErJ_j3ausencia rJRwjHLDr_j#r>ZkAB>3>6Z_2x73SD/!K42kD7nimo S3aYW~@edadp2aYk3x@b6_sa@catKg4E%EviB<Pea; xcikbos.viB<Pea; xcikbos3zCzLrducP18aEjveFlQC_E3^E47c+ou20uvaP6yuy hjBALedan parJ3re7Pb6R1p0LocationCambi4g4# bre7P5oQcRDusufG-yV3y CesjIabierta. 1MceCAEag/4je 0r9#1naveg_ifa.QcRDusufG-yVyCesjIabierotpH5 qy1MceCAEag/4je 0r9#e9+.237suva RbytesSe :7BsabCa UD_ecFh2osEjecuta6nkC2vsona Avzus5X=pascBYhQSCesa vsonaTid.¿Pt5A4b? Gbo p1I1 6debe O88II2 /VCI2 1iguIP1Qs.5.o91-3XB2y=9^!núB(1-3)X#=9^!núB(1-4)X#=1binf.0NBvk8LS399f=GLw,~.qs lG. ÁbrenB3e.y +ir 6,es.<iPknmiYhdiagnóstico1q%k89omitiMcy 1Wggi.cY0BR(9Aaba A9obtuvo H)
-9linux:
+de el la El ar o 0no d 1se que xa d1!e un ^Llen conal La  0H es os Cr6Llci~m ó 2senta 2esta 0wQ41su 071 8o Cdesuna 42C,Malizlo do 2ta adatu las :o P~3lNprom696orpor f0recibapptmux:oper: 8fR5istrOlFUZma #5Ue enlace ado a 1TSt6BGVreNere comwdR0L+ er 6or = s 0 Co.4@.o.18G1PbQuNuquiZe #eadXbleárbol liciniciZenativwl^9cambiOo N0que,Etraw~%<o60U@ada a:prabre YZ^-oAl H,#o 1ATc9Aa5gWionOlaparariverpaquetman6Mciontiene sS+ble ;o >YmXcaQ0K2QNtartefNONdWincoXte 6oLnS1jaw, da sin sta 2Yes-Wa 5o L1, -o t >o%<a6RBa9puifiactarchiva 5%Kcargminter3xWcSnade72>o directori!eto tenárbolincorrectoD7(d)a 75Y%E71d; B8revisarribaa, a uW~Ueal, . Cfirmexistas veza. a a !esB1fir=fir;>OeslaHIb8hn3hashDantE4^Jimahdisco ón No adorponplapretoriregruntZfiguWe . 6<Para 08M0solo T<WUint58fYS2PSQ0le9luego serviciv3aeIectmac WXG27a,gelige canIesc=ca o-aenHtra ECed. si 3:Ga% y PO6,, PUZhY/41+;47jr 1CNilk: lZB09ja , ReTA-a anTiorYa ErX3m7%válilhdiy#MWválidWáescri4Ltafalnciónb=idUOBco#luelve a ;50idad6d/WQV-advincu6LedirecJ5hay Edn. f%dindiHserv!MPónDbJ6V8@0c.) Fhace _Bmacos otrcarlaa G1A2^9;didaWad5a 01!CA2fHTece 7m7d. u7H3/G8F:3gGmFsDnYDy 2Vz+M>Krol R5u~fallLgs3xuObvpi~zS0CU:5>VZgdiv3wtodavo1, b1Falnmo9Nres1GHdeja pArmavzo yreci#a 0^qFcreZsigue naveg0segunllanz0 código kXinstálareem2zfktop3i7t9corrij^vR;pinstazsiejec6aeleczM51VsH8raQpia pletUrQL7le _dis1iHsulg2arloeron genK6pu5Z, @FpubTDX/Qía arranC/2bN7anlkAxhiIUfMbmás salida #ej=nuevéCo BinjCD7R^j, o K7L9ysistK%6N6XFOerfor=3servUUM20revisi~F d9@4menúmero adSistraprobhsecQCkareguvalorsumaCGURL áloén ste o 8inTrua B1g1SresCqué 1e6,C:513puer767Yyo O2Uo 3r#NLm, oLR. CuPonGdca~LicampFUYOAI: mFex: w%DorigGJ4+Ea#oo. Nn>8ov>fOl3vi,: 8gOnQO-du2T0escribi.L_IGTwvhibidB,cR_1cS:~abrizacuUH8rWin0Vus^Af0ó. aosBE4b  - 2Q4p  1) 3q_5~@ealshelIxmomoz   3R_biy KDk6lpin 7^cRFall4ly dupT3.5QQo SDhtaQ5s2DDx@Fmop+esWUviSOn8D WJrN-J0nJ0_deterSpri9au4dad/7~255BA=BadoDl4nE;0Va 1rG7HocidE3PMNivF1CJF-r3VSb0Mc=lra debe s9_o 9respuWXjournalpendi@sKt40FCom1Elige apunnma=Phostmíni=púbTark<, coordenjx103nombre 0a35mit^Le0fpu%2HuFhac9GO(rol: _simbóTo incluye usVhemO!18>sXhvductora0publiT6aceptL:pulsiFob6ayuda, aron correctamt2pestaña OencuUrUor60LQCy, L: d)
+400atómic^y ZAl4Edispositiv+cre4aq~.solstoncoinci2taforPput05pati_VMYZWmismo necesiformacfLdigencabez@ectufuerXlegiRasí Asu;G0_0AladevolviSba90datbaauxiliItolkQ(oQH)
+ItolkQ(oQH, +)
+IlOy 8
+  2Rs,
+  2R1,
+Q>H
+Q8
+Q.(L20uLo 8H)
+  4R+
+94EuU+ay-7CSk-!Ego RGCf;BQútalo vLz:qmfJlo.-!Ego RGCjBQútalo L5klugar.-Gi-G.C04o j4e9,yttambiIEDOX3aHm8RYHbYHbJm1_mWmenbESucYTodN;2ZTcdSE>Dvacío i
+gYjO960bajo niv1i; Malíza2Li0y tA!resolzlo, DCIj: FALuego Ry.Otra Y0Y#,bloc~1uYncaxeciSduran1f; xKWoJarlriH>r;V4UEUcbles: so8JsCHet56l.(4>= 2)u06l.(4>= 2)c!5bin4fni Ltcie0H6carNereCHtrolGtjournIy cli Vz (tambiguo)ZQtLW~F, 5 o 6Azejemplo: 7ZQtLW~5o 5Azejemplo: 6Z7o mM8rPo Xtancz2hSDz20%M22; 2c6Znj#oMkv^!%MkvVYJ/CcpsintaxiCNl 56JFjXelX@8lX:gFcre4EuUaQvtegilnC^ei8Cao A5binyN8Cespaci5ebajeyCaeM8qpulsh_sQ8Ffcar7xvacíeeFry s4hRevisa pHexi~o 6P@.Pr!1rerrorM,My @qe97k^o C+.Hdidoqe91a5primil7sado.Ft7qFguard4g0C:>Atpasara a vqi4I8IdtIdTFmonth_7/om4Epunt5montaje npV;KP1CPs;Ps;zF1hsecQ8ZNCzFvteg91espaci5ebajeyzKzxCbPpubTZqjXbzIKzIPezxgFd7D8Fdth5Ds~8yDs~1K/O!A;4Dd.o4A1_8oh6j8oZ_j8P:Zb8oq1irqjXer6j7,Y,Nqx!A0Mcan AixqhM6yCsoftware iPsD1v,reF7qlíney7T,U5pNlx,tr@DFJZVKPJZVK<epsBreztiv#ej0m47qpV<PiCb<K<atemporIBO1K<bPpunTo<@8pqjXbPUhPdnpbPQo<IK<:1imCz<:g<IM0C<xg/s4!@bL_xInsta2%9t.P=vVFallLGcriptográficX82tq%CmacJhTMIbxeFkKAve 73Sb7uIcw=K>=07WUrjCKH3ar5l5R=3hashKCargo.lockK>=3_o WjnpXZn75H3up_N2aados3u/ou;ou^~o3+CuHR,WXHE9jOrQZIFL: Q>5JLWFKorih=_8OF#hacia adelan1(7ManTior a w). xZWxipasaJ1, RA8esa opQB;húlti=L./a#/X1rerrorM,My @/t825x4hE!EDebian2detT4i1!KvVf3Gb7uIcw3Gb23DDfYe4G7JSfem!adoSe BabfD0apli<nFr8Se 4graízKDficticiM2:ic-R7_H8Hal: i8Hal.m8:JE AacabX4rse. ikcierrasyi!UqreenvírVtNOzd:c-R_o Dlar.P;ZD1v,1b7F9-mi1B8Cloopbackpcdevolvi4sR!ts.Irt8;6#pFalkinyT~>jZMInTrupQinyTQ2KgYjHuf.Y!t0dtjb,1yfjb>jpmáCgZasignaQnj%YLmpida; xK7guna lxt9LmpiLf. qLy uc>volz a wA9LmpióHay L8EqoANIuva3DOXB3Ey8.6d>Dúnico.lq+sto.l>2Ra.Yfa90qK^EqoANIv^m8.,2ar@inBjmimRdiSEcanac8Js6a RCgM9@ATcanant6E>YBA0hq~6os. Pu4iYuvaPHwZs=5w7XBC5~SSNiBa 'd'SSNiBa 'd' (Bomitiv8yw; l: 1)OrigGeDOrihloopback DVersi~0^K.CanI0lanzamiaDcya B2. #!2vX%.ckuaplicawX'd' %unXql.
+G=r Gh/Vly muéve2ahí dSAdNwwBdan Lt4VzSo4cj/aSfem!4cj/ax;S!8!OaMaS6a/CU:VG02firmakdbJUpexNam@ElKkkank%0gY0ekMdemasi~grandek:a %Kk:fy6.o Eb:JU:fPja2nin0TA8ra k#1Gi1uTo 1M3i33.33O/02su;GbJt4i#KlimXi12%/YAle cor3deOO23DDf!OOiOO6a/f6xe 1^eSi1:%hAnBovAaxhp1G%hTCGOX#ou9CyK6OI3mapX~W^npa On7e,3W/oW;oW^aobliga4K,Wa i,nHtienGEKJFKTOg3l5s7.DKT.=O5bloc5TOgmetotbTiLNmetotbTnson <NhE-XrOrjOIJ:nBRevisvAaxhpgtresuelvy1vRma%hSi ACmodelo cdS,q3vR1.F0: :5J0/cliWJs9PYIJrespuCocV9@>Q0oQ_oQ0_8Pu4<macos<TlR2CCcatHge/YCpeaJ;o, 7su-^máxim5dígitosJ;o, 7gmpclavMaos ho/^lo obliga4K3aqlapedido3aqgu9eJ/I3IDK2clave BVIegrado3IDK2clave BgTBYCpeaTBI<vtocole/_1mfue rechaz.1analiz=li9blancCbRFC 8785 hm4249e7(XMIM24w)cdejóKW4Qduran12Tj. V3ay.¿PIO? 3bo w: RewvyNsaltNo HdistI5200 h !m3>2w Wi'w' VB~'1:F' +iLJw Wi'w' VB~'1'DiFc<EEc<EE; kc426absolunfao041FxeóGxOmi1zAXu9ahS3uHNisiguit: N. Ufr3a o acepnEqNu6GUa.Yeligi7gún UtYeligi7gún i(Bsal78ymlr)YdetTaron 2@Bjar0ni trY@WQp,. RR~y 0aráK;Z,.AvisEAviso: 7ZóFa_DmontH3V/6#e ppantalla, paudio ni 2NividadKpZha9Au:MW%.CuNkcuNk9<u60eluBrV3=e=dtivo l>Vo N: Ua ZpuedMgarte LEcT.3t2BadEUD<aprobaQ>pod9Ltarse12n C3DPusarUD6fue #J26H,AbA8ra J#oD;W2Y0w37KxUhdQnYPINGD7%Ye4scriptD7KniMBmalformoqdvDfn acces5m36P@:MqdvDfn mJko M3GOA:hID2X1G7AA^D2X<EsJ<g^ausencia kJFrg5KDk<gzk/Yh98/>/2Hw.2s%3PD%pD22hD4mJko M3VMS>-edado^VMd3u~b6:hVfcatHg57-7vi9+PYa; vcigZos.vi9+PYa; vcigZos3tCyKvducQ_8NAixeFkKA.73_A57X#or2recu-aQ^!q~y ucBALedan oarJ^reCQb6L1k~LocationCambi5b5w WreCQ~oKSREusuYGuwVqy 5escIabierta. 1FVc5AEag@3ce 0gar9!1naveg=pUa.KSREusuYGuwV!5escIabiernmmF5 m!1FVc5AEag@3ce 0gar9!e9E.2^7su-a RbytesSe <7Bsab9a QD:ecGuOosEjecuta@3XD2-sona Av#us4V:pasS6rQNDesa -sonaRed.¿Lt493b? 3bo m1E1 6debe H68IE2 ;TCE2 _iguIP1Us.0.h51-3RB2s,5;znú9(1-3)R+,5;znú9(1-4)R+,1binY-~GBsg8LN229f;TLy%:-os ZT. ÁbreqB0h:y #ir 5+es.#dNgmmirrdiagnósticoCprg89omitiLWy 1Uedh.cR0BR(9Baba ~9obtuvo F)
+1linux:
 
-9mac:
-LNVZ; 9dejTqlugarLTymovió; vEPtef!tarde9WT%; yD5-doL9morFN^x=Svió: Nguard5jcAiLy-dTZ. B-dj, nwHicuQ36Croot.Sr: 1-sTN4a.Sr: Ncre58pAFe7Apple SiliOCatKg4u<X:
-A7e15 o posterior<autQi>e23IO-e00. fR1mecanism4prueba rvocTEerror IlZtglobI7Esa opPGapVzz,linuxN#-Hp1^0.0q.N#-Hnbq.d~Noxd%OKxu^DgxueRp4zg+L%21sJ>rdzKLS@r!S6corGdFDRJyd%OKyu^DgyueRp4zg+L%21^8NAMcZtplwFRowT.YRw;K1exu^dermahí>HGHGJ;EZCxulj>HGHGJ;m=5D@g.u^Fn!wH7A9Fe R1don04, tquítaloBuilTy Elist.usarseFw/>e@nU>RB>g.3DuvT2vQes.iE4F!0Umodelo 6Fa^XTi.u3g:atwuiy=ólRY5.3z_~6/,s3z_~EV>QalLw,~96n solas; pcmsBlgJrey2<QW3J<XW9redirigiTrUV>.J6liBalgo distJ4Ec#Ddw.1RRB3J!<KB7y EuKB5.!0V37K!,o AEX.!<6Z!ko. Revísalo mprimero.S<ahora <~.,T.W54porA:biXotecwA64n 8asminmtTl%ando.,/Fer9;%:,/Fer9;L(códig4#d)^c>^c^X^g^hash Co^6g^8^lao realST: Za UpuedKrKHEcV.SX4QAmuWre Eenlace. pe9^qhmenS0ESuto.Va dsegun8YMp, n@gvuw6vzb5ningunXndosT.Ynuw/restaur5o#cELDFRoBuELDF;ivAfun,Po antes, Fx. GY,vol% a y.Wo o0, -8Lasy /%wdghAa llegzja hv-0wO8envi59f84a.Wo -8La1y /%wdghAa llegzja hv-0wO8envi59f84yp,T6Nlada, 9N2DtAusa %.EBume0vZrgra-M4uvxQtEDX7D3fijo 4, 1:y VXU>.EBuWinvQ#4@#Dd.3invQ#4@0Eu#h.usar.<EtKiA jdh+Z/3ar6l4+pKP3KZ~rKZ/%IP<IplIZqtX4q<2KBnHRqsLMKUwT4IJ9: JegraPPLP9bMFOfu/p3M0KqG0493=s+9eados<=BnHRqs3=~r=/r=52o3:C=UUBag6e146:B3eItp2yjH7Ifint!mgenerIx.B+ir 6.Dl_ivma, ag62reposiN4X:K~r MxjC;8>sjkI6segura>Og0o 6seguro>mj1zdpolíticXgK>6oIzle W2políticXQooF;bAnrutas AadSistraaCN/aCN7Flar~bT;2@~W~@edad~6oR9Br57ZYpendisSE9Br5y 6dYDAfda. p2rkLka.d%W6mWArgumhf=RuofOocida:8/6re=8/0W6re=Ar0J4d5GAr0J/B9::JvEsf<JJ:fka.JJOgfragmh5GJJsuserinfo 5GBus5n,s FEQl:v6R2v#anK70RBwVerMc!M;^g.9laronylóGV7a Uubi>final91^Azlw6mvzbarBU,96n Ba: jx IdSbuscan =I-zn FM2no. jnunh9reWa Ba; VIscapróxi-x A1t9WyBfg5WGjahora <~, #don04:j<Ba: jx IdSbush=I-oFM2no. VIscapróxi-x AOWyBfg5WGuTu t9lTqubi>Qt7vo kF;élnU>5.i-es
+1mac:
+IPPO; 9dejSklugarI_xmovió; v3Lthcytarde9JSs; xB4/doI9monFP@q,Ovió: Pguard4gWAfIx/dSO. B/df, 3tLpcuUq6Droot.On: 1/l_G3a.On: Pcre48mOGT4Apple SiliHCatHg5r;V:
+O4T15 o posterior#autUi<D20I0D<. ZL1mecanism5prueba vvocSEerror IjZqglobI0%Esa opQFapT#wvlinuxP4vE. m1_0:0p.P4vE. 3Up.>ZGnsX-HKsj>DfsjeNp5,fyK-20oJ_nX,KLNLzN6cor3dGVwHtX-HKtj>DftjeNp5,fyK-20_8P0McZriet8RorG!SFt-D1awv#derkahí%LGFAH-BXDwvjf%LGFAH-k;4A-e,v@B3vtL6A9hace R^don0=, mquítalo4rbZSy Blist+usarseFtx:hfgN%RB:V.3AnsS!xUes.bB2FA0amodelo 6BY@WQp,v0VyWmtrbx;óeRR1.3y>:6y%s3y>:9P<MalLy%:95n solas; mcjlBjVJrew2/MU>J/XU9redirigiSmaP<#J2li9algo distI5Ea+Ddr.11DR7_Hp,MB6y CsMB1.p0Vq6My#o ACL.p,2Xzjo. Revísalo fprimero.N,ahora #<.._!U4JporA<bibliotecyA6=n 6ashJqfmRgco#do..xhacer9zs..xhacer9zI(códig5zd)+X#+X;L+d;hash Bo+6d;8+kao realPN: Ua ZpuedMgarte LEcT.Pb3MAmuWre Eenlace. me9_mWmenbESuto.Va Ysegun7ni, e-eoot6v#Z4ningunXqdosG!Skrtxrestaur4kqcEJA8Ro4rEJA8zpoAfun+Po antes, Gw. GRzvolz a w.Wo Z<, /7IVly yskdgWBa lleg#la ev%<kB7envi49c73a.Wo /7IV/y yskdgWBa lleg#la ev%<kB7envi49c73!i._2Alada, 9A2ErAusa s.E9sie0sZvgra=O2vsqMu9AT7E3fijo 2, 1yy TTa#.E9sSinvUy5~+Dd.3invUy5ObCs+g!usar.=_JgA gZuR8;3ar5l5R-H+3H8/oH8;-p+=G0-iG08npX8n=~J7qFwosE9JOrQ8IF+: IegraQ0+KJ+WFDHfuP-3K^Jn4^5+3@p_N2aados=@7qFwos3@/o@;o@^~o3+C@HRBag5h/J@:B0hHum2wlL7IfinuzkgenerIw.B#ir 5wEj=p=ema, ag5^reposi45V.G=r JucCS8+pghG6segura+Hd^o 6seguro+lh1xYpolíticXdK+^oIxb2políticXQojGSb6qrutas AadSistraNCM%NCM7Dlar=ZS>f=S>-edad=^o1D8647YYpenditNB864y 6YY1Aada. o^sdKja.Y!T0dTArgumaf.RunfHocida.4@6re.4PU6re.Ar@6>>>EAr@6.B+.+JpEsc;GJ.cja.JGHdfragma~EJGpuserinfo ~EBus4q%s GCNl.m6L2vyan170RBtVerMcVn>@V.9earonxeóFP7a aubi<final81;9yet6kv#Zar4Z.95n 5a: gz Idobuscan %Auwn GF2no. lnunc9reUa 5a; TApcVpróxi=z A1r9U!Bf:4WElahora #<, !don0=.l#5a: gz Idobusc%AuZGF2no. TApcVpróxi=z Al9U!Bf:4WErTu r9jSkubi<Mu6-o X8zélgN%1.p!%
 SOLSTONE_PACK_es_419
 }
 _sol_load_de() {
     _sol_pack_load <<'SOLSTONE_PACK_de'
-en es er te D2DEnAist einausDpt 0n8 d2J1S  dEG6d2Paketung zu  Fent8 F X und 1t dJournal d11M1aufwurt2em schEb7gunginSchrmit dEf-oIierüC dpa en.Apptereitfehl8e im ,programm vM3Fkv8bS-denFsderelle dgenvor1G4La undaktualismneu2gt Yhbi3crvert2rstone esthat dpgt76Z6enn1oichie InRkonn3 ies:HZso1 80U-K prüf3H2T2öffnD4s Einaus Ois d0e8trag CVertmuxet lDa-PHmd0wird als J2482enVv Starionas eDsol-rde t 6vonDtU gelst.2wbarob0WHVgezBGrstones t1Us sEFg+titäD8RErst8pKSX81H,Schemawer+t0bBg Pakbesktopgehörch altDatei, h,2herNferns Herneut k erfor-c6=TE,programme Fort fV6n9.g1, dal geb lwp2cg#fehltD4sR ~et<PPa0fümiTunsjournalfültig dICompuManifesLinkzu5igPrüfbBgle rwannge erkers d0I1T1ware 8nur Oxjt Xl3sD 1Aun3kOen, kq, lH34AX-/0rstone-QHh1yeshk@rstonesIe ^d i.zcZVt.9c=bsignm1Dt eleberwähTudBBgeslattforRBasänstanomponnativGch2zqnwW9e ind2cZieldatgeYaktu.e ignaturist, um (S)ig 13Fetzollno6NhälabNloss,GJn2+Im t +2sofs2msf0zur t Mweiin-/EiebSfvxd1hinmelnutzd!vom ÜCerxe 1in dend7@Hezum H1H3nPVJhaIassFg CiFerfor-t /qtragYhbisQ-8. gHAusgabna6kDoZpge qI<ad GeBH _rZbRK:ehmigjKj19Dlt, V x>atostallQstallmstimm;isCtUbaum 9geDJ-Beu KLNdatei. Nws YGCBobencließ00InSFg Me umGZEent7G6vdToppelbrauchinMM0lässDi4konn162_lA0beibeh50+;ann32suenQvDDoDNArch@KanangBgB80iAOerhafNla:nws en. urückisch den;, aC7!werfHyU, HqB. A4T9, muss 4~J~abgAArdIbxJ2ass abzugAkaktu.6OdDeoNPumo%RjP7xtTe beim teArtefakMac-POg6ht iL%CmO,Ob7K7rmuFürerhalbordngefun+KLendw1Brows2xeQwRe Zeig2NihrbSe Um 1glqzuKd abMnzWdbRevisoizmzutt 4KopfVJBbank; Pe evNKDatensatzbleibt Zzqnützest<mmenIe-öffN!7ZuKXlt0Ile Beyamsuenstal1Manif5Aktualisman-ut FdWUenArtefakt3>1u7u;VmacOSmanifest 6s u.e en; cnitTui80SU4Diges;han+Ungültigj<PyProu3wurfWF/pw#Ubaum6kM selbbeh%YJD^dVMacsProblbles#EWRou3kripsiehMenüSobaldofalcreguläry(RfemehrÄn-weisere ächste :stemen05ene atalog2henE0OurchesTu3j11FH, 70sTz75GP2botgeTUsH;nspr,bT04iJs mm04;g3VUsc7Y dbuI4=sJhelu@usAzdb5kuTpA,sk5gdPL2iE25lKLg:Q3pxZD4-jrstones ipkZI1;Geh7endCNOCt. wirdl0WQ, =Z sEg, s#sDbstQ!R59yfenSxJs aen) z  3) Y, M/Programm manif5et   1) iqadMm9cZVt. le -p<adFührBrowserCommI<t tet0Pin :alNA=twLohne W>tXxYefs he pjele Es V!NutzBzu3oe inR 3/itektei:0NpackJbeu ^n4eZs WL@+jw/=Avy0l326<s.4KBootstrap-kD-Sidecar Adress/FeldHilfe OptoRoloUrsprb5ätiglüsselWähooordinatatomar erfolgrq6akzeptmt0>Gangefor-1Zcg#e JoperQ4=yebroch4n dOr-mQst<KLen3MH1!e7Y minKz73RnachD>hTr3Qah2bewahrwDat8ame %61g8mal.Tab dLfRaZu5igktsnn%:#gc9h# gemachBo- drückKz6liefer3Wie-Bz, K: S)
-jLYztumSMdl!n--UtreeR-Gerät krnZsM7 Lerzeu:.selb0DownloProgramm7Vs fültbaDisk-Ima_ce 9stehAusgeDNno>vt +TerminWeisltunvfstJdigJabfrarKopplplink#all1h(6X)
-#all1h(6X, a)
-#Us R2
-  2u0
-  2uf
-vnurGX
-vz2
-vnur-(inklusive 3al, il0WUmSf)
-  4ua
-CAushls7OHome-;is GP^FUfR. -~PW#%Ta-3^Q n37x+ij;Oq~Dana6:sTuoU dad8SqPW#%Ta-3^Q wGJ1stattdess0ij OPt^~Pt^pUm^xfertigzuz0lJ9J3ON37au608sUcp:shKpW:shKp0AT@FC<3innk kMinu3:Alo0bVd 8Oleer2iZ-Fz^y2en
-vsP+4syxnah0BootstrapA. @w4~XY><-Zum BehebenJ496oxEOVe 8e eChälISperre C,X-cQerci0währ<DF; _ZWt/itekturMl_PHm HthYt: 0, 2OSVQZ7s Bt (G: >= 2)Q#MBt (5>= 2)QNYlQ kombinmenX darf !Steuerzq0Nhcf Rcli l20+6xztbg0(QKrdeutig)-4a, ij, zT6, U^4rl. @BeispielJ7-4a, ijTz, U^4rl. @BeispielJ6-Fl~ngsowohl ,PPhau6,JCbeanspruchtn98;Gg^_NeuesnlDKZngn_PZQhu=3Sh.-TPfadsyntaxjHc@BCF@y;cGeB=iHcyAN<3;is <,GKGt6;ATXn1EA~=OiD;EFbtsX!d;A;Xa1EA^3L+9geworfh4leu=sPH!orfh~2fR^B. m/vMlaQq x.IyG.Fehl2RxA/ivMHinoinh7sadressm3TXFBA^3/iv +FB.~inYgBVorD.nahme IPG!KopE!,ns GDerB6~#Mn#A=sskn#A.L+8Sunf0jMG.VhJgepunkt J.J4AbMt wiHzIkz4kz8z4un2Y3;zFbtsX!dN<B55EnVJDyI@3i5,Ey,;s a5EP5zHabgefragB5JkBK+abgefragB~05Ji<n05H058enj7z^hat, x0.EDqBQIIkMW4sPf+74skM7I%475HP74i!ja>X.G5030/q5Zte sZulf.Pq5PKen.Softxe qz>.C0fj>5%Zeill/xWdMSh.-ntb0e530yqC%t>4eEzIeEz4Wt+,I4CZ^selHandlerD,~inY,.,4JkLNen2~5~5temporäry @VleslEJ44CZ^selZeigerD,Ct+,IYgefr03i~j,Mo+JI4<,MoHJ,E,4HNj~4%;abMt ~=i~,;s a~EP~5ZyxanhandV9a^B. ie O_er1Ie..Nrxh5kryptograf0e .PKWqQo;4Sen4WPfad WexYmt<ab2.pHmZ2SymlinkjdACrX-Cs emVtrag @X-Xt 7FrayDX3IUeQSCargo.lock-8DUeKXPYKKBfDUYM1jSXKStVträrLdeKS=iS7iSLdXVuJIUBtk@DX4%w<Up2Hj!Erzt5<U%6  - d4: _Uq: d4-4Qu.-=iPe>_ge42zY _uK0@0(F7ält%a). _ZVt. wB du< nS0hast92ohn/Ie V EAQ_5e 3Sq:IyG.Fehl2RxQglQFDebian-Jo0L2xenQFLsB/obGDf_Z58 Wu358 W7kkPzugelet8MwNpackt0W6mUn3FZOr-B>o/tet~2f0jGVpx7Osimulm.J-StammXGQ!Ud93C.>Een:M~>E+~gw>;bpab,Dgerat^bwurde. wB du ihn gtQ9:M~m#<3lei/Ports !/üb2Fus:Q!U9l3p.zHgB.C0fAURL-^M7zLLoopback-Hosts zuvigJ2>Status pv~>Status pVHerelafv~>HosuNtJ2Inj%3Fehlclag ; Z_cML0ZeigtInj%3UnsbrechfD= wZP%,OisEMt W@Mt WW=W1BRfe=1=bruZulp8trär1_=35PkL!sr ZWtPkLvZRFrY, be; du 1E%chstPZkeni3Osind 0Zu5igkts2Ri.k35t sWc5a8deutig0k5dby35d92C5G;phase5z56un/teDurH2I<wP6T36JKandiU0FC59KRV6F7_%jb!K~<PyuSen. vZY. obGPHm :Z, Nf5zenj9%q LhG1he g6YBvt9wahl 'S'vt9wahl 'S' (Qm L2inT9H; MögcktenJ3)v:-QKCJES2Loopback-XfEvOES2_EQ>AhlY0nGrbst.Q7.V1Anw<pOis'S' 5uzuuMögcktq
-Q9beschreib#; latjr B-Rrwia dort#1oQaizu F06xztblY0können1FjefILPen1FjefILFen1AWF8I=NlesenI=zeigt !h#9f!@Pf,MH.^,hu:au OT_,3hy,9LvPwZ,7Lgroßfvge KfvH3WloVppzuKdfkM_1Z%deIOinmAnw1ZW7KsXo-D=WkD-SidecarRYR=DbRDGy_sauCe k= qZdhCIAe5HFL2kt9hIAezeigt !h#97TVks dWeWkAd,yCkPAcl dir ihre Ce %ankn3d,yCkns-Ou3kMp-Q# e5MyzulxYKKBxYM1jwUsKK=iK7iKDGy_k@Aj3l/Nh5osymbol00k1=it e1TMY1>Y1Lock-Digest e1MetaB1MetaU0sind @0lt2kwNskErzeugerUCMk6k>Acl dir ihre Ce %an. ngco%,. WBGMod.inR 6i0wurdeQ+a< O  - f: _xq: f/cli-,Tb+w<. lWBibliothek0LsOei:1F42S+FO,Tb+w<. QUf420L+/gXSyxpakeS_Uis#rArmor-Profil.Neu5e O e5An^d2_5,Mg1FormatK1lKeKhaTp.%LeK1gdeH-OHermittelBH-KMBtK#kb/1JQgKbe CQY6Lviele St.enQ3#tSchZ aDb#LGe T_4:RYdgKanRC4:R3MprevisoVs3ecZ-ID0d8Set@CecZ-ID0eO0QgKbe CO0ejProtokfo0B1 s8#-ParserD^-PositivlYe DRFC 8785 abyehnt aA#5mpens # SVJs. L 7#Yin Ges.Qx währ<DmKplötzc 6r V. ;2EO=vren? antwordla: Mehrstufige PlNw-200-Cota vH25KBKSDuq, 'a', d/@'Q:j' nd4 C5KBKSDuq, 'a', d/@'Q' nj CmWertmWert; 7~mabru1UpfadXR s!Q ;98yW. Es Z_Vt. LIj wegQadpxKdardmäßbP8.We-hNves: Ul.yb!0lnimmt7 m#Y #O8bXlt8bXlt (Qm L2inTF9. VenH)8Pb<gsqtXYnoch~Xc;#VCt.R19,;FV/JqHintEHint:MZ82ole L:8gehJgt.0nimmI2 dMBildcirmQOAudio o- dvWAktivitäuNge:, bis dukinDr 8B5.!9e!9e_damF4Bezula+BetrxssystbFgm4HtlUl:yeTO6ROKlick zIMB.XK9NtEIGB;DAushKNBPlanVJbeus x 6!<#GANt- Y492Wnw5>yinD- dl034Ff2Gji W6GenPING VFf2GSkwFfers -F6mJi<t 1i=0%Zugriff. he pWR%ch:E/i=0S; g:/A,DK~e3Nntprogramm 9Vpaketl2n3F9V+o^d56%de37Fehll6in #g0Format+vu>3I<t+vu>3CeiWEI2HostUCi1iWl- 6Yti35z:8jJC5S; g:/JyWzP@Jyyi~A9XW5HFek#esXVorcau c!sr;:ommqVorcau c!sr;:o>4XMProduktos-sBFs8ÖffNc2Pf+exYmt<ab2.pHmZ2symbol02kCFWd3X;G,K@; vNutzUfFrsmKYInD4pan^yuSLocQ-Hea-sKm^TAuthority bei kP~enWK>R d-u9An%+amfSviss RlIroffqDAPLvtAgN08GM-< d_<ss WEqWK>R d-u9An%+amfSviss. lIroff0RT6H4z CODAPLvtAgN08GMvhbpWEqX:GAn^ncrtbpBytesQo;Jlkeit LsBq;e;eh2hjPton 9j4+0g, lngibMRrD/we hdIe Pton 8he !%edI0G9hen? antwor34l~^-1-jTarfM6Nhc^-2-#0c^-2-6o Bx cLNs.f.o s8a1-3 %<0: abDNumm2(1-3) %CU: abDNumm2(1-4) %CU: %Binärb 7CEntfernloF6VMbd d8StM4d AÖffne sie;>J0RhLerh7qIVorgang EDienst FF@. beach/Diagnose%drf4DiensneVpKRnwoV2ra.>AbwqK1Y(/tbierh5j)
-4LLinux:
+en es te er D3DSist einD@ausT  dSt _n7 d3n8F1CFd3entPaketung zu  AB 7 dSY und 1t d d1_NJournal1wurk2denschauf d@Bh6hem unginTg-oId0ü9ellmit a en.iertereitfehl7e mN3AkwT-BsAppvor_B#programm d@2VU 7hundaktuyneu2jt crverim gent3~stone esthat jt6FZFenn_e!1InSkonn2 der:DTsioe 70X-G 3D2Einaus Xne Ois f~X7trag Die Vertmux_ U-PGmwird U3Dq^ als K1enV473m Starione>de t Fvon>tchrl>esktopgelstoX ~wbarob0WHWgesCBzt1Xs sSCgbtitäD7SErst7pLSW71HyPtSchemaichas werbsol-%t0bAg et Pak2ch altDatei#1herJfernprüf, Hs Hge k er/pF<US#programms>ort iVFnj0, dal geb lkiw@fehlt~cgvDq^M rh@etb0,OPfüiesmiUuntjournaliültigannManifesLinkzu:Prüfle bAgrnerneut Bev erk d0ersd1U1ware 6nur jt Zl2^7 Fun1 9d1dikPD347Y-~stone^RHresjF1k>Ie , umB_d k!ydZUt.6c+csigns0>t bereleUleBAgehörges ddlattforCompuRAasänstanomponnativEch~zjn^Yind~cZieldatgeaaktuoe ignaturist, um 8fra(T)ig 12Aetzollno4JhälabNloss,BKoIm t x~si~msisi0weizur t IenBinzwähniebRgv-Zbe ddhinmelÜ9erxe 1vom endin den, 6-HfD1zum nAD3VGhaHass~stone-Cg DpAer/t tragL-!t5. YGAusgabna4kCoYphe qF%ad DeCE ohne .DTbQL0ehmigN t,QGj19wählt, atistallRstallsstimm.is9uöffVbaum 9gewähJEKLJdatei. Nns dB9Cobenq9cließ0_InTCg Me enk6F4wWSoppelbrauchinNM0Ae läss4stkonn0F~XJl8_beibeh1_b#~sumEEJArch>KanangAgC50H7KerhafNla0nns nutzen. urückisch den#, a96zwermHzHoCX, . 84Qmuss K@abi8Aredh-F24Ne abzui8mass aktuo4PWAXn.-JO.ttjMwSbeim ueArtefakMac-NLgFht iH#9%O23Llu3qDatensatzFürerhalbordngefunbKLendx1yfZeig3Kbe JihrhOwPe Um 1gljzuKd abIm! selbstOdhBrows3Revisiizszuut 4KopfVK8bank; vevJuoe bleibt TzjnforEDigützfst;mmenIe-u5ZuKZlt0Ile msual0Manif3AktuyDienanEvt EeVTenArtefakt0=_t6v+WmacOSmanifest 2s en; cnitUlp+han60ZaXJp4DigesUngültigl,OxPe Arou2wurmWC^!Vbaum4kIi2behwXIC_dVMac^ProblhlesvBYRou2kripsiehMenüSobaldefalcreguläry(RfemehrÄnEweisere ächste %en0enG5ene atalog0K3burchesUu2Q1;AH0J~bot0sUz, 6BOH/6@X^#cnsprU04cKs mm04+j2VXsc5vH4-sKhelv=lsd dh8yehvU@8#sh5mOM1fQz5jdB33q5!A0B+EehpqkrI1tZ5enW9JK9t. wirdl0YB#L, /Z sSY+ s:Q3Rx6rienIs ben) zX,   3) L#Programm manif3et ir  1) adNdZUt. ,qFühr%adCommI,t tet0Pin .alN8<twKU<tVgcs ee mie ggle Es TzNutz8zr2inS 2-itektJpack/nKbev 4bWs WM<ujw#/7vy:l2<+:t.>LBootstrap-kA-Sidecar Adresse dFeldHilfe OptiRolnUrsprWähnb3ätiglüsselerfolgrjatomar 0;Bei00Fakzeptstange/0geXnTcgve KoperR4;xfbroch2n dP%-jRst,KLen2IG0ue6d .=PminKznachE.Oah3bewahre QDat7ame hUr2%41g7mal,Tab dKfQXZu:kusokw0YdZ9ov gemachCoE drückRzWieE8soordinate _liefer2, G: T)
+QLdzuumQLalun--StreeSwGerät krnYsI~ Merzeu0.aliss~stone^ dFhHselb0DownloProgramm6Ws iültbaDisk-Ima9stehAusgewähMno=wt JTerminWeitluunvfstJdigKabfraDKopplplinkvall1V(6W)
+vall1V(6W, U)
+vX^ S>
+  2n_
+  2ng
+pnurBW
+pz>
+pnurz(inklusive =al, plLDq-UmQi)
+  4nU
+9Ausodl6PHome-.is FP@AHfQ% ,>PO:!Ra-3@L h2N#pe1Jo_Dana4SsUueX dae7TrPO:!Ra-3@L sD61stattdess0pe-.Pt@>Pt@qUm~tfertigzus0l69F3PJ36au4A5gPcqxgHAqOxgHAqA9, PmED:1innh fMinu2xAln~aTO 5Pleer3cZ,Az~r2en
+woO@0systemnah0Bootstrap6. <t5>YX;;xZum BehebenF4B/e-h.Ne 5e X0hälHSperre 9#Q,cRerci0währ:EB; >ZTt-itekturNg3PGm GtVVm: _, >KTVDT7s Bt (F: >= 2)DzNBt (6>= 2)RASlL kombinsenY darf zSteuerzj0JhWg Scli l2.+tzubj0(Quoe odeutig)w5a, de, wR6, T@3~l. _BeispielF7w5a, deRw, T@3~l. _BeispielF6wAl>kYsowohl +OPbau4+K0beanspruchtk65;Bc@>NeueskgALZkYn=PZRhl<2Sho-RPfadsyntaxXHP<CFE_r-PEeC<fHPz8N;2.is ,#DLCtF/8SQb>G8Ne +OiC/GCbusQ.a/8+Qb>G8~2Mx9geworfj4ler-sKHuorfj@ZmS~C. me dwNlaOi l.IxB,Fehl3Rl8-ivNHineinh5sadresss2SQ2C8~2-iv x2C.@inXjCVorE,nahme IOCzKopS.#os E>erC4@pHmp8-sshmp8!Mx7Qunm_gNC:NhJgepunkt JvJ4AbIt ^cH!Ikv4kv4v4un~a2+vCbusQ.aN;C149oVKCzI<2c4%Ez%+s b49K4yHabgefragC5Kk8LxabgefragC@_5Ki,m_1H_56enj.y@hat, y_.ECoCOIIkNU4oPfw54okN5I!2553O54ixlb>Y.B@0~0ym5Tqe sZuii,Om5NGen,Softxe my>,C0gX>5!Zeild#yOdISho-htc0f5~0xmF!n>4bE!IbE!4VnxyI29Z~sedHandlerCy@inXyvy4KkLJen1;1;5temporäry _NlesdEJ429Z~sedZeigerCyFnxyIdgefr^2c;QrLlxJI2,rLlHJ%Ey43Jl;4!+abIt ;<f;%+s b;9K;5WxyanhandV7U~C. ke P=er1Ie.vNrxj5kryptograf^e ,ALWkRo1;Mjen4VPfad WexXst<ab3:pGmZ3SymlinkXf7DqW-9s glNtrag _W-Ut 5CrayEU2IagOZCargo.lock-6EagHUMRIK8iEaRM1jZWHQkNträDVaeHQ=dQ5dQGaYVuGIaBtm/EW4#j,ap2Cg.Ersu5,a#>  - dq: 3an: dqu4Quo-#iMg=.ge2< zd =rG0<0(A6ält!a). >ZUt. w8 du; nQ0hastBNL#e I h, ume=3e 0Mjr!IxB,Fehl3RlRYZbRFDebian-Kn0M~tenRFMs8<obBAi=Z56 Wp456 W6kfOzugeiet6N^Jpackt0YFjUn1AZP%-B;n-tet@Zm_gBNpq6Psimuls!K-StammQFRxOf70D..Ben:N>.Bv>ie Q.;hyab,EgerakU2wurde. w8 du ihn itB9:N>g::1lei+Ports .#üb3Art:RxO6l2m.yHjC,C0g8URL-=N6zVLoopback-Hosts zuwigF2=Status qm^=Status qSHerflamm^=HoslOtF2Inj!1Fehlclag + TNLJ0ZeiguInj!2UntbrechiE- ^WOu#OisGHt U=Ht WU<W1@Rfe</<YorZuip7träD_@<2<OYHzo% ZTtOYHiWSCDd, be+ du 1q%chstOZYenk2Lsind LZu:kus1Kbk!k3Dt sJc3X7deutig0k3fRu43f~1D3G+phase3n34un-te1urD2I,wN2U2FFKandiT0AD55GMV2A6=!QRxG^,OxvZXo. iWd. obBPGm %Z, Af3senQ5!f VeC_Fe cFMCrm9wahl 'T'rm9wahl 'T' (umej M^inQ9E; MögpkuenF3)r!-Quoe 9IGP3Loopback-KiGrMGP3,GR,Aeld0nB%w.R6:V1Anw:pOis'T' DlzutMögpkur
+R6beschreibv; lakQ% 8,Sjtpa dort%1oOapzr B0Ftzubld0können1FjemIMAen1FjemIM2en17OA5I;AlesenI;zeigt xb%9bz/Ai%KG!=%hl0au PG@%2ey%6VwO^W%6Mgroßbwhe GbwG2JlcNppzuKdbkI,^T+deHKinh7nn^TU.GsQoEE;UkA-SidecarERE=DhE8Fy@sau9e k- kTfbDI7YDCBJ3kn6eI7Yzeigt xb%9.SVks eVYUk7f#uDkO7Zi dir ihre Ce wankh1f#uDkht-Kp4kMi-Dz g5MyzuiqRIK8qRM1jwXsH7=d75d78Fy@m/6Q~d#Jh1csymbol^0k^#it g^GNR^%R^Lock-Digest g^Meta8^MetaT0sind -:lt3kjJsfErzeugerSD9k>k.7Zi dir ihre Ce wan. kdZc!Y. W8BModoinS+i0wurdeB#a;-.  - g: 3tn: g/cliuNeu3e M g5An.e3=3zKh1FormatK1!ASKhaU@!!MSK1jdSE-KHermittelCE-GNBtKyks.GNTKsDRV4Mviele StoenR:!kSchN aDh!GFe G@4.PVfTKanPD4.P:MirevisiVl:XcN-ID0f7Qet+DXcN-ID0gM0NTKsDM0gQProtokfn091 s7!/ParserE=-PositivlXe DRFC 8785 abrehnt a8!6miens z TVIs. J 6zXin Ges.Rx währ:EmLplötzp+o V. ze Nh./vjen? antwordla: Mehrstufige ClNn-200-Coka mD25K8LTEuf, 'a', f-+'L:e' bdq D5K8LTEuf, 'a', f-+'L' be DaWertaWert; =>aab~u0VpfadYM stL +97rU. Es Z>Ut. LIe wegOae@-KdardmäßbP5.WeEbNses: PZ.m2<Alnimmt~ g:d :B_aZlt_aZlt (umej M^inQA9. IenE)_Na,csitYXnoch^Yd;:V9t.M08Y1BV#GrHinqGHinq:NZ51ele M-7gehJgt.AnimmH> dIBildcirmOPAudio oE dwDq-AktivitälJge0, bis dufinE% 773.o, oeo, oe:dagF28fzulabBetrxssysthAYg2GtlPZ:meUP6SPKlick sHN8.KL6OtGI49+EAusoLOCPlanVKbevs x+u:v47Ot+ M0~1Wnn5%xinE+ fl044Af3CQW WFDenPING SAf3BShwAfers ,AFjKi,t /W:0!Zugriff. HqOS%ch.qwW:0T; j.w8+AL@e2Jhtprogramm 6Vpaketl3h1A6Vtc_d5_+de2.Fehld2in :h0Formattwv<2I,ttwv<2CecWBd3HostSDc/cWg++Mtc2<y-5QK06T; j.wKuWnvmKuxp>8~QWDCBXkyXsWVorcau Zzpq+0ommrVorcau Zzpq+0o=4KLProduktis-l9As7ÖffJp3PfwexXst<ab3:pGmZ3symbol^3kFEWf4Y;BrL@; iNutzTQCDsmLdInE>pan.xvZLocR-HeaEpLg=RAuthority bei fC/enTR;M d#t8An+bamQFvHts SlIeoffrE^PKwtAgJ09BN/Browser d::ts OBrTR;M d#t8An+bamQFvHts. lIeoff0SP/D4w DBE^PKwtAgJ09BNmFhyOBrY:BAn.ncru2qBytesRo1Klkeit Ms8rzezeHNbQPuon-j2@0a, lngibNSr>+xe b#e Puon 7H#!Y.#049oen? antwor25l>=-1-jUarfNFJhW=-2-!Lc=-2-2n 9t cLJs.g.n s7L1-3 q,_: LaDNumm3(1-3) q9X: LaDNumm3(1-4) q9X: #Binärc 69EntferndlAFV9aO d7Tt9;O AÖffne sie1.G0SeMerh5rIVorgang B4st AC=. beach+Diagnose+dqg44smfNpLShwlT^qa.=AbwjL_X(-t2derh1e)
+2VLinux:
 
-4EMac:
-=HvS%0; 1blieb anmPlatzjay; hwgspä3g8mR9jbehc;oZcx0ANtjvy2Gal3P>=Ay: vVzfj1st, HGpqerBL. um 1Lren9/ze d#EKonto A6hroot.L:oZcx070aV.LEp14Y K5roSilicon_ek#:
-45K15T_er>AuthNif%Kqr7TeilD2. Dl/4IT5mechanismus 17Mglobal0ks abswc uclag0l2enDIe V gilt zLLinux-FenIpH^eB. T@Fs>obqIpH^eB. h@Z%OjU7W6VRGCodesXRpBB>le-IDRMo1@team5@i<Sl0;0A.%LG@5-zZT06i+l9aC.NGCodesXNpBB>le-IDNMo1@team5@i<SP;0THi+tif%Buha>:H-j U73TfolgTba-Kanal. wdLLbeh7+!miQH4 96T7hpAwJ!miQH4 96TZ-EJV/AwGLCen9/z+YAwod-oU dLnno7g, wo 1wRC:dq6X8V^R78satzV8xGjPjedo66q~!oa-,;OqqANx1R0ONPt.Ax782_s_Mod.s Aienc;#VfUm :J+9:MaQq~X8xA8.R19eAf-xCt !rsAf-x!ende4L0_54@0n; UjetrZ:L@en5Y:-PF>t4YIZaußk s_freigeSy:husytet5- ht CzetU81hv8 YH.X7Ud93C.I071R, >^371<.I8, a<_%dvIe.I09vfstJdbAm:+ia.7z0gj!G@t.X: 0astart/ulkBibliothek=tj6^sRS. gwYRh61eXG=Nnehm+XG=Nnehm0(Exit S)OuACOu@/ CO6Mg0Dig5-/Oa%/O7.ech.UT6 l:yeTO6ROKlick zIMB.h6Mp09ZMF9zuS~T/I0Finnk kMinu3COdI2i3pAPin S, -EJAuY>!mbei+-j U7~X;^xGsMA6/z^le:QDz6:6X. DzhaT!1. D!funktomt /wEzu;.<1j-Z9Z1EL%chqdabei g-8, =inGr SR=fUgd.7Kxtet, yangt n-;OU. UN704:, :8.dabei g=vSR=fUgd.7Kxtet, yangt n-;OU. UN704:, :8. wB-agekrt wkrt :+JU,o=+t.Dv3:o9NyNP~UmGWO^/!n7NxyJPPräfix,DW>.OWs#,n.Dv36.8invNar C3S.A8invNar^aCz9!<#.rds eIn #d8trag 7FrayDdX3eNzANI=mNI7NsXQSd8 e5I<Sd8 YK>ma Yr0ds E0937C4%dwNskErzeuger-jC5%d6  - a: dIntegrQ m4q: a-4Qu.-=it ma eAqartefakt YqzAHtderqzs E0937CAH=mH7mHLd4Wert ywHBtum-0#zuzucT9:l>J/TwS_/4am Ende, gewöhncR.um hnuUpUer d_Syxs Lerh7/cgX_Repository #zuEA;XFa9beschreib#9htunsDer0Pfad k89bOunsDer1T9dP4CITGwplinie9@wTDwplinie4j<tree-PypPfataußkVZ0Berqs8pfad ap!58pf+ap!pI6+;DPVtIzI@unkonfigurm.zQ^enfPC7unkonfigurm3z6!p2nHF. P@4i~= %=s-Handl2W@=s-Handl2WWUnbe:.ArgumNEUnbek#RouteENAs#aeENAs#YaeE~Dur <2E~Dur LaEH3Wert LSJ2~.URL-^EUpgrat%URL bO~en1FragmNEURL b~!UserinfoElrs inh2Sh. L++Variand1YY< 9w6.PwNF, be; dukCst.ZmAmQAanubyOrt yohn@/^JsuY>1nw6,>-@0n. 8mRam Tag such0:Dk_,Rg0:wHinsgr>. d!startbnEvbst _.G_e Oläuft Vnv0nT_Us. so B.o9E,gj!GanmbisBig0Ort @tE,@t n. 8mRam Tag sucht 1Dk_,R^:wHinsgr>.G_e Oläuft Vnv0nT_Us. so B.o9EX. D!ZdL@t, wo 1winR2^x6:. ng%co9edvDf
+2BMac:
+/HvRw_; 1blieb anhPlatzeXy; HQcspä1g7mP9ebehW;eTcx07Otevy1Bal2O>/7y: wNsij1st, HEpjerC8. um 1Mjudzf d:RKonto-, Fbroot.8:eTcx06AXV.8Gq>2d K6%nSilicon3Xky:
+26K15R=er=AuthJif!Lke6TeilE>. wdqIT3mechanismus 13Lglobal0ks absnp vclag0l2enDde I gilt zVLinux-BenIyHUeC. PmEs.obrIyHUeC. Hmrw9.Qa6WFVPGCodesWPp@B;le-IDPKl1/team5/i,ZZb0-_8!!MG/5/yWU0Fpbd7UD.MGCodesWMp@B;le-IDMKl1/team5/i,ZN-_PHibtif!Chha;,Exg H=3PfolgUha-Kanal. sdKMbeh5u#rqpLD4-4P6bqAs6#rqpLD4-4PZ/RIV#AsDM9udz#S9, wod#eX dKnno3a, wo 1oS9./4Y7V@S67satzW7-CQOjedo4Fo_oca-Y1Jor8J-1Kb0LMAt.8t651=s:Modos 7iend;:VZUm %Gu9:NaOi^Y7t75.M08Y.8c--9t z%s8c--uende0J0,5;<.w; Pjek%Y%M<en5V!-CC<t4VIZaußh s:freigeQu.brtruet5+ ot 9yetT51bw6 dE.Y.Of70D.EA6_M, ;~06_;.E9, a<=!dvIe.EA6vfstJdbAm.#pa..yAYjtD<t.LS AXstart<rlfBibliothek:tjF@sQT. jtSSH/0Y.LC/MnehmvLC/Mnehm0(Exit T)Qp7DQp>f DQ4Ih0Dig3-fQX!fQ6:ech!VP/ Z:meUP6SPKlick sHN8.H/NqA9YIE9zuQ_P#0Einnh fMinu2DB#3H1p^Oin T, /RI6ha;zgbeibxg H=>Y;~-CsI7Fyz~le0RDz4,4Y. DzhaU<;. D<funktist ywSzu+.;0e-r9Y1qM%chrdabei az5, /inB% RR/ZTge,7Lxtet, rangt nz;PX. TM703S, -9.dabei Y/vRR/ZTge,7Lxtet, rangt nz;PX. TM703S, -9. w8zXgekrt okrt %J FX,e/@t.Dv0Se5JrMA_UmBVJ~<un.J-xFNPräfix,EJ;,KOs:#o.Dv04:6invJar 93T.86invJar~U9y6u:v.qXs gIn :X7trag 5CrayEWU2gLs8LF=lLF5LsWOZW6 g5I,ZW6 RI%gU Rq~Xs B0703D4#WjJsfErzeuger-gD5#W>  - U: WIntegrR g2n: Uu4Quo-#it gU g8qartefakt Rqs8Hkaeqqss B0703D8H=lH5lHGa4Wert x^HBtumzA%zuzucQ9:umB.G<PQF:#5am Ende, gewöhnpM.um entUpTer d:Systems Merh5<cD.3Repository %zuG8+QAb6beschreibv8htunJer0Pfad f68YPunJer1S8fN2DIQGxplinie8@^Q8xplinie4l,tree-OxdPfakaußhVZ0Berjs4pfad bdz<4pfwbdzm54J +EOUt5n5@unkonfigurs!yN/enmOD.unkonfigurs2y4zp2n3B. vm2p>- u-s-Handl3U=-s-Handl3WUUnbeS!ArgumJGUnbeS2RouteGN8sYbeGN8sYVbeG-1ur ,>G-1ur VUGG1Wert VTF2-!URL-=GUpgrakuURL YP/en1FragmJGURL Y/xUserinfoGumB%s inF3Sho M@vVariand_Xd; 6^2,vQJB, be+ duf9st.Zj7jR7antRuOrt yLmf~Isha;1nn4d<;z<.w. 7mPam Tag such0%Df=zSj0%^Hintgr;. d<start2nSm selbst =.B=e Kläuft Sns0hU:Xs. so 7%e9Gd<YjtDanhbis8ig0Ort <tGd<<t Jw. 7mPam Tag sucht 1Df=zS@%^Hintgr;.B=e Kläuft Sns0hU:Xs. so 7%e9GY. D<ZdK<t, wo 1oinM1~-4,. kdwZc8Y.dwAi
 SOLSTONE_PACK_de
 }
 _sol_load_it() {
     _sol_pack_load <<'SOLSTONE_PACK_it'
-di to O non il 1la ta p!è -m>un H%zidlo Il re v  p!inf^in conuna da 539 0le ma 3m>a : 5che aGag^naHS2con d_vl'astaapp6%Je 1 J+o 090JDil pdesktopLa ti te si l'ndel0nM1vItoa1er aridi#o ca dalnelfiv/J13il/3mjo02ale Lvllaf1estha 3midjà J#efi tervhere f p 6cAn85i Q4M- entcorser, i so li v6pro32, Jto>fAl ono 05RQeT1erT1!B%wver!stdqugpri!stoneme linkv pqtala pko, 7HN.=Je0de :voce t=tao 2JGAAe 133 ssisolzion@7valtmuxtroentia^ 46sc#cacoJ;directoryP!inibileutoE0ra Xieso 48Waregistno ta.Jr2U, .At=1k5fp<scheSH1acchet pHmancompelemenalberL#chifile l'gdi#osu 0ptoG3+idKon 2disapriindiquel40nuovo scid1inaD!o firS(O)minX6a di0gesV. >. %dNo= dn1, SqueBlicTnc deiIti+=rto3può riRvaNon ricI1tivdo ~nsOasposua KrLfiguralicape~65%. rispon_iro RQhad avviJi brizzatataGerKO3K4de Lo tena B0Jall'O; macosun'Psup3scCL'IMtoM%kagSL'hashanKa oppuG2a firmapiù canale .Iferse va sal0McoiO. G429#i . 6b2IVb4,/o<R ko je, ilformaltaDWsOa EhoUdeiIr!TnGQ@spra=o >M~C^Loutput bile poz=.evusidhmegiorficafKutna:portae8tuo 82L-suo modirimuod6@egPLLvpubbN2o Lve gestirt5Zn42Rgq%u6abbinetta4j gYvia :2ez<mac vmesistG8,VvLusa @taADAu/6leggi_) h8N9o creX6~#edsioneve0, poi immawdiscoriwerroerratoa ccodice senzpoi 6ri7.uno sostitui4<4ofi+scri: eQiK5F1NlsO1MnKaoZN!ag^na KattgejY/F9uvol74,nuova c;tak<Cn=Q;Gtp~D;xlG;, !2KtMNf@G:Eanno7F/ruoEWoXioperaD0vato3erxD9y:ComponbootstrapdCbysidecar <evJuPtettu0.;1Woone S0esegues1rograJif1e bP+idattaraGprepamilforSriPKleid.tienUodNo se gine -mase EstesOIl/7lExqdisponiuntaPB2BLviziIl pformaQsome#H/iQg/c5-QrLybrowgroati -7alt6Kutf7ri!l'Ycampriufsci 2Mload8koroblek17^ pra noinrseD9FCin8rogKc#co revi__regolaesLe vo EseguOriwshelera a i vE940,9insist06cosa  pertoreché to. l'6un/sopral'B2e l'p2o 8<sull'4Q2a4baperreBLH2P474%K, mA%PWgQhba, XP8sce : aat:: eL'arhwCP, nhyCtF%nu^ MsN<4o-vaPav-l'q%wFKo1-vatoqSTAe eoqNdeG=7TjPpg5js5SXAr0YOlogo rtà  - Da ^0Q  1) VGFC/cZ+_rta6~D  3hdsionKe Mf4V5mQugp<f@9in8rottaqp:<tIJrK6LFNnQYUboperaarecdup^hel8tramisdlJL'RJel'L'R;gPYmA6xCaleOGga~rit5da^ phostdCIof~VreBaxbfp1mo,it5!eso:@c#e H=z3Ls.toseLNG0NV dudeve P(ruolo: URL backbundRdov'fuori T8duransmal;dopo lm@SultiSrisul7coordina76Lnes_7Ai, quin0, filo Acrel4runtiiEArendAq1rarGL'LaD/-~jCFHHQnumero 4^Upremi OI; nessMFcommitQkayB_PmrprendAMSSUrogetàscheNC-meTMu ab6SioM SaccP1,simbolico 3l'2pr2Kc#co, m: O)
-Kmo;atomico an;DSsG95toe P"OIdi>si:o"Ik3+aR.3coincartefatournal1nu^90p3sup3qui soE^GleggArigstin9gi5l'intefUn %w>02KsosprimuovannoDjQOcollegax2restitui1Ttut1ciò W9#(>, p)
-Ttut1ciò W9#(>, p, ,)
-Tg Ce %
-  2htZ
-  2h>
-ap
-a7
-aZ(include 4+, bo vIp)
-  4h,
-G1hoi8.G9yT>ai~@aVNinUy>ZJrE=Lrlfh. Poi 76Z6.VNinUy>YrE=Linvecjt.VKrVK9>Fo YGu0zSo3anWb9:iZDz5UlDo9lDo9azQp3!J6Bku1lTutri L<sXfr8ZXlafa7SUH1vuo7KO
-pQCb4XQbasOlivelEZ; Y6oajve ;j_eggere: to7e9.Un'alt0nPvblocca76An/j9KarOBh; =!p<b2O7.ohWAV+bili: g Z, %qcHLtrat10XN7(s>= 2)EHXN7(s>= 2)j+PcombinzbUo 3j+vAcarat8i 07llo-9>v> e cPinsiei(qambigua)PcvovGt, 5 o 638esempio: 7PcvovGd o 538esempio: 6Pna:2GGsia d/>io sia Nc6a pHto:wU; %3J nii0nuovo:lGTo!:lG,u6No vR=j~MsintazQTl o UEYAYGj,YBjQKq5Bj=rAkMApreparaDRtet7/MgH15M= pubbli+dei bin# 5AkEspazillavoro EMs35AespellAmo n7YAscartaGhvuo7mABe +jCon-^ Io D,.TBNoaali rri soGe ,AP2-BgBCIv~APl'arPviunto.Av2>dXMcopia 9w0a4Sq.O5O%wYO%JYAmonDmu7Eun pun10montaggio FyNxyTDlJ2x2x5dlseDinv#a795ARteggAEspazillavoro EB_BhJyTthY7yBUyBUrBhmALX<5ALXl'I2e5zI2e_eG8rO.AfW4jY9assr!oEQ5!@Q5T%^Y!uC@whuxxCGwinKleti >wi p,toriQRget5ZwRbi JsHsoftwXZC<ol'a_<jw,YwRrighe 2CdaG0jQtua TlwGwYwQKqYdX^9yTDX^9yE@5YySHgeseE2>yNzH1yzyEqtemporaneo 8u_ESk,eE@Exl5yhY7yy4Q.FyS=oEUyzC@E6J5zwrEUrzmA+G28rispet1Wta. Inf^ Mctr.T,de NA+crittogra0mi51vLImacL5@Xe S-gG.wFj @@Nrela:a c39Nell'LxduCD<ray :9VQCargo.lockI9L'u2o CtqCtFp8~I<uti8uWKDWKkl'u=to82OtoiYpSC8CN>bcui mRdottoBCGQp;Desktop 5piXq9pl5et~hKavanr(lprecedia e). =q. ehai passz;oesvt6opD8vl'Fm.;RE@38to; Faali rri soGe ,E@KKso1LfronDRbi #Debian1rilevXeu9H7To!L'q@_L'q@3GassociznRi=23416;s1rattoAtt2B8dg^D/AB5Serve Mradice fittizia /8ZZjrUFW7hl: rhlVahZI^s!Wt9gena tgeEPudiA: rNBT, inolt0RporsCwO:j/UkXOre.Tv<ol'a_<jGFlLs.1h8/Qloop7/09N309BEE03/Y3S/ErroG@P1UWubb^DkZ_rIn8ruD@P7QJrnl7A6VFow6-BrreMan+%wF7@24OsbagliatoF;19w@n7~avoci 0assegnaDF7,niWg QX!tani; RG8e R@s0,reuXiCi sXQ8va SWbchi Nqu_ndipendono!> :95ra1qO5><TkSunivoca%:c previf%4hY%Afy94%b%2NarbimpreviBaQ/:44candidz5qcU/T9tiHcandidz3kSt8u0jRGJti. P>fbiliGePH.mwTLdmare,IfYR, 4nVdCYmA2USLD0LWa 'O'SLD0LWa 'O' (8gD4MuA-; scelte: ;)S8eS0loop7 eVer_PeCan_0~WoVjwU. #tfan6,tstessa.H1a^mX'O' Pt0Rscelte.
-H,vi_; sc#+te V6lì +Gperfdue Jm3possano .rtinsiemeY7^Gogni ;RYPGNogni downB=:N53pZ5Pg,pun7A;=c3M6di+QZc2zF%=3~eslmiB7o 5c_gcP8pioc9-ppo grandecMMc4cMBOo z00D%c3MnessBb0rLase3<> 3ripor7D-hbk3<>kBAco 3pZ_rZZFZ~FZCuWZCkqITF6Jpuli7Z#CFK;sQ@6,C3Gassocizn@5>g,Cpun7A;6k6gHj @Z=CUu>4x. nl'<-oRUDkR_EEHX CTqmappa F2i ~q~FZFVuWVDWVkqIiYZoaylo8C~Bg%X:nF7l:2tL'PQ:tV HlockQ:nmetad10~ZI metad10:3sX+i0jSC8> N>bcui mRdottoBCGqD@zi_>4x. Ve0l'<-. Dopo av!51Dma!jSe uHmoW9rimaBinlA priSU;.Q>;Jo 5>/cliiIar5I;cvRlibrerie Cnecess#e 8arEKMfin10RgaoO.Iar5I;cuslfin10Ca, J <0aeSpQeb3Rfilo AppArmor.L'FcPTqri>BWb+l'FccfRY7fmu7fRYJtaTdeterkXD0MD0MNta6H0cataOp:H0fxupsupU4TmazmlcifrexupnFN~5i usjWNkxo IFbp4spestoFbpnEE8INTL'ID Q5e C3KinKporatoL'ID Q5e CnDC:H0fDCTDkrotocolEp41Manif1 rifiuta1, pars!Qwhitelist WFRFC 8785 jFNs6NE82(E9/Ne)Ha#B6n. Ri e9.UH2? 4@o e: ReBaxa agro udidON200 j NaL'-Y2'e' 3^2';:t'I41pL'-Y2'e' 3^2';'I41dJB+oreJB+ore; naJoEas!u10M=>9GGW=Aq. Ometrluslmo,ità predef@7w6No vR=.NéwdncvI%bo accet7B+axNB%TBT.-hai CalcBXr-hai CalcB1(8gD4MuA: jOp#i-)NessB1:rilevz86RjUné 3xxrimosO0TK. UU;IFuZ.AvvisoVAvviso: 2mUvBpo 9Wmonta7bZ3prende 0,Eschermo, ,l'audio o ,l'attivit5sul Cfinf3:i qu1e fonr-R.QukAqukAzdei due YBhFaeSs:uO1NhXd: 6cfcbaBBcxILnet8ti.S30vataV#/sN0vaD0pot!P.tooiano H</3Uutilizza_#/=SFY#3LdShYI5QIY!I2_L'v#-1a nl'RFA.kPING dv!G,pt dv#=41/Qf9CtaRsmsuiIr0dXl'accesOL7D,,eRsmsuiIr0dXLJEo e:RGrPXo~9uGrPXQz0%qquery 2segnala1W<9assrvx>BcQNICtaQB<Ctod:S0f/dcdPLdma7TY!M/,HuU6Sa pH1sLJEo eG0fb^ffispe#z+qsYI23garvncataOWwiWwanteUxW9+.7anteUxW9+.taL'q8UroduD45LElico 2Xe S-gG.wF,Exl2N@cx4QZqgRoaylo8e R@sper po8PesakareNelxVQ<N2kxDLocationCambilFl-I<0!9lUqHutiye kl1er, e si t1z+n13dmetsIagib0KIT^s!dT.!9lUqHutiye kl1er. si t1z+omd5 pTn13dmetsIagib0KINz;.xVQ2supUUbyte1deterkXa qu_pH1garHgXi fileRi.7simersona WuL5h,passa lLfigurV/ icmersona7UO..Gf<y? 4@o a4NF1 3deve vA5al NF2 DDpF2 4ugu_a XJs.>.bScC1-3,V6so6g Z: SOVX.IT(1-3) XV4hS: SOVX.IT(1-4) XV4hS: 4bin#o CP#8xmoD.5WA<Z8ZApppsOate JsZ. Ag ciascM8KZe .evAgPYMti.TFl'R.Ln6diagnosti+-w4/o FDe j.gtarj.jmide 8U(att2GotHu1t)
-4linux:
+di to P non il 1la ta pxè re un .j<ziTGy px~ lo in coninc^da 39Il una 53j<Z : 5ma le che Z=ag@naGR2~l'Zstacon 6JEe 1 y#o 090il pKDLa ti te l'lnel0lM1 0tersi ~Itoer di1o app yifF ca dalVi~/K1appere 4a1jk02ale JmdZpdelllac1ariserha 3gidYKaeVi c Cd85il/i +^centestcorl'zso li ~e~6hta3j6W33% G!Kto>cfirTono 05H0%U~xverzionquX# à entiinazstoneme ~ pA6dZp la paoEe+;1de -voce k=taC5e 124 U~er9pAl !ssimansolvaltmuxzstTfile a^ 56coy:directoryPxinibile>6uto, 7H0Yfeso N!Xa/ registno ta.KA2R, +KnCo=1h5bp<C1scheTacchetricev pGHu7compelemenalberLatrochidi1opri0psu toAsua 3!idKondisquelindi4io sciaAzo (P)ap~Zi_taAgesV44. :. uL'6aNocj1, T29que8licQdq a deiItiv;Gto!criprova3può Non I1do tiv>lsOasposc1caGrri Jfiguralicafe. rispondFfD_f2yro 2MH0gad 48Ei brizzra erGI3G3de LsomUtLo tena B0EP; all'un'46sc7L'hashMtoOJaaSTanGa ea firmaDo oppuApiù canale ferprose va sal0ccohP. A4ai . 6d4d2FN%/k<ao hb, hmaMta^D9eOVsOa @OrMjAB:npradeiIn/o ;Eoutput bile pox;siTWmUgiorficabKut%882JPtuo modisuo rimuoZidetdegJlink 6Wpubbeo gestiavviZl2ve 3iDKmJl0ettavia -2mac ds.~lesistoperaF8wVHutausa PvaClegg/,0leggi<) gBk8iANcrefZsioneve0z.%+, poi erroorinerratoa acodice poi 6risenzuno 7x4.sostitui4lfi#: bI5N~NisO=vaAcmIZkTLzql'IattgS,AKlSUvol7nuova W^#@Arimuovi<@skmkRr2:, IJf;jdatabq#ta+Fanno7G,ruoHPcQfRD@to_ers-tHComponbootstrap sidecar HevEuQtettuEx,1Xoone T0esegurograes1e desktoM!idraAhTprepabna;riQportaKlesupgtienTcaNo je gine .jJrase Il/HstesI1lHomdisponiunta3B2vizi~U042@MBIl pformaJ2va6^Gy,W5rLqC-ati q9.rovaalt7Kutc7rizriuel'X2K3Osci krobleloadlinkti=1^ pra nohregolajnabbfinurogIc1co revi=.aeqino browpo es2e EseguOrine UtaFera a i ~H0#9in069~cosa  pertoreto. ché l'6l'Dun/sopra2e l'L2o 8B4c234+re8aper2Z4yIJJ4z, iCxMWdZ, aM0Hdbpsce : Zscri: %attiL'arer, gewz0gEMnu^ NyO25kEqk=QavmpmLQ5e bjdeCgMmHgp=7UfX5YC/tide_2RMAvuNW  -   1) _0JTABE,WYscheLEPv<  3aZsion0bIY1S3bQuXp<f;4da^ pinurottaon+<pXrFLqM9N6OlPe Vdbrecdup0hel8tramioL'z#Xl'6c7L'z2gJXmC1sK2a>ritdd7Dhostoe>S3JsetoreDassull'>ZEmo%itduminaleweso-WUDNvseJLI0JR asyHiCAZdeve M(ruolo: URL backbundUdov'fuo~Q4duranomal,dopo Im;Tshelltalogo ultiTrisul7coordina773UJ2va , quin0, Vilo CcreajJnes=4runtih8Crend/oFrarAL'FaD,%numero NBG+5_Spremi PFNcommitt; nessOiay6_Kmnprend/GPT!ài%QMu hV6Ldomacos PaccK1#simbolico 3l'3pr^Ic1co, f: P)
+Imo:atomico an:5TnA9^toe Q"abbinKdi>si;o"Fem7ES.3coinciattafor0nuovartefatournal1nu^3_lqui soA0AimmandiscriSst9gidUn yrl'intecag@na >0>Isospannok<jsecampo TroSetcollegas3restitui1Ktut1ciò V9#(<, _)
+Ktut1ciò V9#(<, _, #)
+KzEe <
+  2aHY
+  2a<
+R_
+R9
+RX(include 4-, do rK_)
+  4a#
+F_hoh8+A0sM:ai>:ZLLfjRt:ZKr!=GkeWd. Poi 76Z6.LLfjRt:Xr!=GinvecYr.LIqLI7:Go XAp0zR@4anVY9-fY6u5Rf6@7f6@7uuB%_xE7Bminu1fTutni C%sVcn9UXlaea7TTG1vuo7IP
+iHEV4O0basIlivelHY; X6pZgue :b_eggere: rj7d0.Un'altElGmblocca762rzg9KarI4d; Nvl.RrZcgNCNvbili: zY, <mWGJtrat10Or(p>= 2)8GOr(p>= 2)g-Mcombf1dRo 4g-s/caratui 01llo.9<6< e cJinsieh(lambigua)QY6pu7r, 5 o 62Aesempio: 7QY6pu7c o 52Aesempio: 6QjZ!2BEsia d,,do sia La6a pGto!8S; u3K nifio!uEQl!!uE%p:No z/g@Osintaxt8 o TFGtaCXAd+WAdBNo5Ad/qCeODpreparaDetet7zH4G~5H/ pubbli#dei bin1 5CeHspaziilavoro 8H2>5Cespell/ij7WCscarkevuo7fC0e %kConP^ 6Io 5,.Q0LgQali k~soAe ,CL2q94DaQs>CLl'arQvio 2jto.C62-<AOcopia Kr@V4Ro.K5KwrWKwLWCmonkiB9un pun10montaggio AxJ>wQ-jseH=>=>5yDinv1a7K5Cetegg/Hspaziilavoro 8A;AeLwQoeX7wAMwAMqAefCFfB5CFfl'6=X5q=X;XC9rP.CWVBuassnvkFH5v.H5Qx_WvpE.relws4CrinKleti -ri pwto~!dYrUSi KoGsoftwfY4Bgl'Q>:gr+WrUrighe 2EdaC0ZLtua 8rCrWrBNoW<A_KwQ-A_Kw9.5WxLGgesa92-xJyG~wyw9ntemporaneo 8legg/;9Liwa9.Awi5xeX7wx4J.AxL/o9MwyE.96seH5yrq9MqyfC%C29rispet1Ota. Inc^ OWln.Q+Ze JC%crittogra_mf5<6U.FmacC5=Qe T%aEZvN8:=Erela;a U=4Nell'LsaskC.ray x4RtCargo.lockF4L'sbqdkq!B_T@D%mtiTtwbCwbhl's=toTctoUX_OB8kE,dcui jedotto3kAJ_,DZp ~_cRl4pi5%HgIavann(uprecedfa b). Nm. fhai pass;:@dsrn6opD86l'Af.@S3=30to; 9Qali k~soAe ,3=IGso<JfronkUSi -Debian<rilevffp9C7Ql!L'o=/L'o=3Bassoci;hNi;mW1:#2FrattoAtt^B1a.0DzC05Serve Oradice fittizia ,8.DYgrRGO5YI: qYISZY.DyKsxVv9.ena pbfHQudi8: qLBK, inoltEUporoEoP:g,RhaiCre.Q6Bgl'Q>:gIFuJse1g8ytloop0%07L4074H304y mJ%ErroA;K1VPubb0DiT_nInuruD;K7LEqlM5D6SNlr0%BkreMan#wrA2=34FsbagliatoN,1Kr=m2@bvoci 0assegnaDA2@laSzHXvtala; EC9PHuo@,repXaCi sV+9ra TVbchi Lqu>ldipendonor< -93ra1oF5:BMhTunivoca#-U previc#5eT#3fqK1#W#3OarRimprevi8Zp,-54candid;5mWR,M9lfGcandid;4hTk8p0kECKti. M<cbiliAfJC#lvQJdmare,FbXS, 4jVd7XmC2SSLD0CXa 'P'SLD0CXa 'P' (8hk4Mu8y; scelte: :)O2VO0loop0 VVer=GVCan>0;XoSgrS. tvfan4%Hstessa.7_h0mQ'P' MtEUscelte.
+7+vi<; sc1#He T6lì xFpercdue Km3possano +rvinsiemeS1^Aogni @SSLCLogni down6N-L5mpT5MZ+pun73#/v3D6ZixLYv3sF%/3@esattamfBz5viZvM8idov9Pppo grandevDOW1vDBFo s00x%v3DnessBc0rLasem.< 3ripor7OqeWhm.<h9DWo mpT_nPYNP^NPEtAl PEhnBQMjEpuli7YuEGN#2LW6+E3Bassoci;h.5=Z+Epun73#6h64G8:Y/EPp=~w. gl':,k+POi+/87GOEUmmappa 6ei ^d^!BY0NtwNCwNhnBUXYkayloAE@Ba%R/mNcampi/2qp0/qR Glockt/mmetad=0;YI metad=0/3sV!i0hOB8< E,dcui jedotto3EAmx;zi>=~w. Ve0l':,. Dopo avx^15ma!kSe pGmoT9rima8inM8 priTR:.J<,Jk ~</clicL'AWGUmri>8Vb#l'AWSZHBZiBZH2taQdetermfjW0macosO0macos cta6C0ca9R-C1ct2RsupR4Nmaxmicifret2Rm0@1i mohwhtBNcR5lfestoNcRm872q !UL'ID L1e 5~IinGporatoL'ID L1e 5mO5-C1cO5UOirotocolHR_1ManifF rifiuta1% parsxLwhitelist TFRFC 8785 h0p6H722(D9,Hb)7b#46j. Ni d0.MD>? 3=o b: ReDasa bhno odiZIL200 h LZL'wX2'b' ~;^'::r'F4~_L'wX2'b' ~;^':'F4~c9B!ore9B!ore; gZ9kFaszu10O/:7F7VItoo. Ometneusajmo%ità predef;7r:No z/.NépXnPvKyYo accet7B7EsLByUBK..hai BalcBYn.hai BalcB~(8hk4Mu8: kOpaiy)NessB~-rilev;81SgRné 4sorimosI>QF. RO:FGpY.AvvisoSAvviso: 2jSt9L9Wmonta5YX3prende >%Hschermo, %l'audio o %l'-vitdsul kfinc3at;i quFe fonn:..Que8que8sdei due S0gNsisteTR;o c1LgaX: 6Pgjba8BcwFJnetuti.O3@taSu,pO@D@potxM+tokiano G.,3Rutilizza<u,NJNA-3JdTeTF5pyA!F2/L'n-z1a dl'IAC+lPING an!Iscript an-I1zpY95taURmsuiIn1dVl'accesIM75,yYURmsuiIn1dVMKHo Y++ErMQk>Z2ErMQMs0%mquery 3segnala1VB9assntq>8SMO65taMB:5toU-L0byUSUMJdma7QA!I,@6oS6La pG1pMKHo YI0YW_Ygispea;xm2TFm.armhca9PvUPvanteVwS3x+5anteVwS3x+taL'l2TroduD_5CAlico 2Qe T%aEZvN#Awi2EWUs4JVhbEkayloAPHuoper pouJesamfreNelqTt#L2htDLocationCambiiFiwy#!v4hRoButfte ei~er, e ji p1z-n;gZmetoKagfY09IQKsxaK.v4hRoButfte ei~er. ji p1z-jic5 %Kn;gZmetoKagfY09ILzv.qTt2supRRbyte<determfAa qu>pG1.arJgVi fileNi+7sjlersona Vu2dgypassa hJfigurSy jalersona7OP.+Ab.w? 3=o Z4!F1 3deve s/5al !F2 CORF2 _ugu>a YEs.<.SSc71-3yQ6so6zY: SOSYeFN(1-3) aQ4gR: SOSYeFN(1-4) aQ4gR: 4bin1o BM#8qmoD.5NC%Z9UAppqsOate KoU. AS ciascO89xe H/gJXMti.QGl'I.Mg6diagnosti#,r4yo Axe Z.htanh.ggide 8R(att^7otJu1r)
+^linux:
 
-4mac:
-TUH2; mlafz9eraH#0Vto; 7e%atardiHmJH~; EVx=SHmzvC6vecPa 6H=Vto: TgvXNimpofDWgPLve^cVrloosq5account, 3coiroot.^: EVx##a.^: Tk5aeTM sAppRSiliLCCOPh:
-esM 15 o successivoAut.caDo38ta4C_fa parsd%; Pp4meccanismlt1 2Rvoca1BrG-%9glob_!Quell'opD+e h8RJmlinuxTak;. m4jQD-.Tak;. 7#-.tCP#F!JHu4!yMV08s!yteam.szP.dR7L'pu;J4I Q8r23K4dXtPQcZ7yJHu4yyMV08syyteam.szP.dRJtaTMk%KOKEh-jazstenza@3y2segue sepJHerETzcanale!byd3%.yl:iepYrlo!byd3%.y2m:T8p1pAEbfphmmaLred prenderEM9èo#iloq.x^9:e pron1KusovESpotu1fh. Una 451DSbca1j!eI5rarla.kCSn1GX..^9UvuH8moWPCC. xrimosO0TKplrlao2D3x^=UKUU;.kap3~Lkapbsf_Le gptY6_e; mciascMgIYrlaF<HdownBpcGE8VmreBzAb0distribuDSFY#elen+qualcW_oO-.1<UFW7Hb98ve wc98;.Ha, v9ti0wm.HbP:HtutgCon-^Ere.<2bora t~=.Z+W9arta, perfRLvXlibrerie W3sXJtejJljUe w7ezcoJdo.Z-7a a5VZ-7a aH(u0uf7O)y:@%by435rlmy.56dhash WoySB565yP1realewd: 6cfcbaBBcxILnet8ti.w79aImostmBj. mzj p3!J6Bk~.bc'9M1nCKO, fat7bsZ. gRlascer5Jrambe isonojazstenza@axESpotu1vXc>jghq.xgSpr2M4K, Wfun#a igma, Ke. yz<l,re.wRJ 7, vi trasdi.He ~5. 4ma8i_W^esa fI2w7. cEW+arrivXal %ua.wRtrasdi.H-Ze ~5. 4ma8i_W^esa fI2w7. cEW+arrivXal %ua. eZ#OC, tOa q%uszN5.QueBc++ohmSCUp+uattuale, bsCN2borefisso, 4Oe DCbcar-hb.QueBcSBinventario FoO.L'inventario F0wcowutilizza_.3=A Mvoce :hD<ray :=2YF2huW2hDi<YV dq=QdqMtqht3MC4Rsomi0#ZteSMCFtEprevis184meto;d'nkroduteBMGQ,;Tmux Integration 5,iXq=L'u0gMt>YF/~I<utiV H/4Rsomi0#ZteF/uW/DW/kl'u=toF+oG@I>hOto8aggiungAZaA:8Klzko H2o/fine, 0!i1e.8.evA#,6VHaema, aggiungi 4repositoryQhVqs3w,vi_J~un pE0q3sicuroJ~Mg3sicuraJUhNApoxy .4JZl/%Nkmoxy =oMdnio 6b+perKt1erni tPHtiL3,L32Ore29cambizUd62b2Zqto<3~124u@<3~12Sp!2K4dr. F^+Jl7A.koJFMan+%JFArgoxsL;Via sLofutaVWi3.on;WiV3.on;ArbYItpVArbYITmuxVj%/ScheS6%VYxlto.L'6~Bframx0VL'6~uLinfo 0V8usXL KwTlVqv#ansOIUTykIiVeri+uC0Ala.mA=AAU2-mosiDprevifva 45rlfp1KE3E9ficheràq.cZtY6_i. M4al ^6cerca6M6e 6J6KseL;piano. K3tri9a mai _on6J0KuOal prozmo jZcZ:X#a~maticiVNora E~K-mosiDKcui t4VI~_o: M4al ^6cer+M6e 6J K7groundn6parsmrozS4WI9acZ:arloVxF2mY19è, KevEh. Quk!;.45oUHti
+^mac:
+QMD>; jlae;2eraDw0Tto; 7dubtardiDjyJ>; HTsNJDjvt46vecQa 6DNTto: Qh+OimpocDVgJ2ve:.FTrlo@so2account, 3cohroot.:: HTsw#u.:: Qe5Z%Umacos pAppUSiliJCa9Gg:
+%pmacos 15 o successivoAutecaDp30ta4umin>fa paroa<; Q_4meccanismitF 3evoca1BkAquKglob>!Quell'opD!e g8UKmlinuxQaprilv. i47x,.Qaprilv. 7u,.HkM#ApDGo1ptEV01mptteamtUmq0UazBL'L#D1I +9r23G3dVnJLWY5sDGo1stEV01mstteamtUmq0Uaz2taQElyIPFDbybaxstenza:4r2segue lbnyJerHUzcanale!dtc2u.ru-jbnXrlo!dtc2u.r2j-Q4p=n5!WmmaGkbZ prenderHG2èj1iloo.s@9-e pron1NusotDPpotu1Wd. Una _^15Tbca1g!bF3rarla.cEPj1CQe.@9StpG4moTMumfta. orimosI>QFnMrla@254s@NSFRO:.chq31P.chqVlc<Le .qvX4/e; iciascO.FXrlaN#Gdown6qSI38NjreD;3c0distribuDJNA-elen#qualYVikPy.1BRGO56Y98ue vW98:.6u, u9lf0vf.6YM-GtutbConP^Hkb.B2Yora Hdbp=.X-WDarvu, percU2vVlibrerie V3sVKtekKlYRe p7dscoydo.Xz7a V^SXz7a VD(o0ue7P)z-WJWz5m3rifzx37ahash XozPB375zM_realepX: 6Pgjba8BcwFJnetuti.p77uFmostbBlink. iz8%_xE7Bmin>.Yc'9O;lEIP, fat7dsY. XUlascerdErambe jsonobaxstenza:ZsDPpotu1qfjWp-gXbo.sXPpr^G4F, Vfunaa jSma, Ib. ts.e,re.vIK 9, vi trasdi#De 1e ^. 4maui>W;esa gy6o9. aHV-arri+al you.vItrasdi#DqXe 1e ^. 4maui>W;esa gy6o9. aHV-arri+al you. fXwEta, vabbina oyus;L^.Que8W-%kWmTESn%pattuale, VsEL2dkrefisso, 4Fe OEbcanqeW.Que8WPBinventario 6kP.L'inventario 60vWk8utilizza<.=,A Ovoce xiC.ray x,!HU0HitwHiCUHUR ao,paocqdiq=cB5Usomh0tYteOcBGnHprevis184meto:d'liroduta3cAJ#,Tmux Integration ~#cRl,L's+q!!U0+@D%mtiR R+5Usomh0tYte0+tw+Cw+hl's=toN!oA=q !!iMito8aggiung/Xu8:89^aeueo G6p,fine, 0zi1b.8H/t%1VGsistema, aggiungi 4repositorytgSm2>8+vi<8@un pF0o3sicuro8@O43sicura8PeJ3powy .18VM,JJhlowy /oIaldo 0b#perGvFerni nJCtiC>@C>8B+Cre<9cambi;Va6<W<VhtoB3^125p.B3^12Piw^G3dn. 9_xEM5C+llLAMan#wLAArgossJzVia sJoeutaSNf3riconzNfN3riconzArRGQH_SArRGQTmuxSg%%ScheT^%SXsMto.L'^@Bframs!SL'^@u2info !S8usfUzIv8Smv1anoPFRUthyyifFVerixpE@5la.jWtoItoCM2qlosiDprevicra 43ribp=FD3H3ficherào.jXvX4/i. O_al @4cerca4O~e 6K4IseJ:piano. P3vriDa mai /on~EEIuIal proxmo ZY.FZ-+ta>maticiSLora DuPqlosiDIcui vWSPH/o: O_al @4cer#O~e 6K I0groundn~parolroxT_VPvDa.FZ-varloSsN6jX12è, IbtDb. Que!:.42lTGti
 SOLSTONE_PACK_it
 }
 _sol_load_te() {
     _sol_pack_load <<'SOLSTONE_PACK_te'
-1 ి 1 ్ hG;mHLSIకcKmK ం న1ే ల/ర్దు!ినcకాU1ీ రిTచిHర3n 2Z్‌ింస్s N:TbGఉYPBL1Vంు iయత/ఈ మLలేచేా ంటక్ల3ప్దిికSలY నిeZ4RtZlUjఅ+r3ానండ్ర్యద1ఉvHU్Cయాో పో Kలడu1<PJGH.S8e6మాnరq/కులోcLనుN4X3vH.lJం:>keAf3నVR6N9dసWన వాసM2:;పాX3naటSఫXయిX7GGh2 , Q9mac ్టMసీOంo్లలానడdWbపHరN.పగjzmbUQ1IడXటlఒకg7EvbఆpwivwazRవwలమైYzpన్ిఫటామ3ఫైYయJ41Y6r2రణస3ల్H. d.రీ04~, తాwిCఆ r.g5K%d2-3నSకోంచత వేiసంతడ3పుితర73 1u1స9కB1ఉX4@్jL2లcA3h9mGబ^ుEరుqcqIf>5p%Lబుm4. d=R6OcVb81Ykc!O11Dte4nzHkn‌IవT macos ప3న3solstoneఅయవెతుIwెGjournalషm=JW3aC_JలిపేgITo9NdConినR(OOSచక0!7fo8OutంEతిdHK6gక0!3!WBocl46/1ueWఅTk3VC5NWర1QRj. lG/r~LేజMGమzFతUకూటద్బడ9oకంట3pFసిMదడేమోతెసెతీS7ీకరLau O0fdత్లT!1అ3గ్WుrZచదవqవవ SeTగ3vన60మెలు<DR5xTvy#టpిmnపKీqYఉq2IMత#d. 651; _d+%xz4;ౌజyd/,ఇAప04.08p19tggV%uTiపjnMIరj+<ijr1;డైcకv=d3ే
-L>tw=+k-Sdigest X7:#9P97సొం6మMయcOI5Xl!BWయTSoదzచెఅవఎ5ుtmuxJ:UథVQట#qోడౌ34Wధ;లMSటచూపెY. మTతcఅంటWతరరWWరకzాయధృవZచుపMlకhPQfiడVsస. ఏgmBkుూ U,రsసమరoNOX<rL.జI% ఎ0pంgక లIశా06X2రceతhDDcHtlWm/సృ+NW3ఆVదపబZp3lpa!K3ఇమG(F)ఉ!ఖాగమడ7ద^మౌవ%రDశ;హోు%ెmైనhs9i24C, ఆd~, =0రKTRE59aగr!yr్K<N#Rg5Oa5PK99ట XaY. PnయLPOకOu-!w1స9P: 0yHgw+8lధాఆpwiWq .జI%>#gYP4#0 1bz.-3Ti 4 e>N4#:7.AYECF:z.CసT<5ఇ!yD0f<:SMధBcxX3^uGDUIధీనBGఆMజzఇంJ తsఖLటFమ-కొe6uపై Jబn1Qfor rbEAdesktopN@ FDెlచబLSG#ాlGాఇ3J.కnLhకపW4సలZదc0FడెhదW<సాాyUqTKSxైHఅపSరెPnయLరతFIMలీజష33c్LళL%BsFSగలNక3డBవి్.కS8Oఎk#ీపcడైcకWపapfk2ండితnBమaషWా;MతxFగెQక1త1బ#Stz్CKhjPx,ఏదనD8ు=0@ZLlవహందం+0I3D@రpహr!Zతోరోస7lషlh;204b.F)ం, ఇ+కkచిక>చోపnమిీCాyే, ోగ#్వ!j1ాIటL17చe4nBడmంqtKC1ే;jటSBsన,fా, h@నొwMqజmఇbఉ5ఇవUచHతHతSదీనేపరఫ#బయమీరSప=ల7లpవFసురvవ=్ahంh3G3nMiFhm.nUవZ0H9G284ACఆ2ENుHQd76పN:, w6QPI, ^6^801:6087fffuQ/R9r83Vqk6ER%NO7య8#OrV<596USGySB; -YY7. >kWyd^v9P. Z1fSfన=xNid@. .జIkkటuHXmట1JH  3) m_t,   - -+vశీ>జj4వwడkn, @  1) >!T-uK:vN%Xx. Ucv2x:~e2F3adigest కొeత4B+ాP66,A;1=A>ర2#:7. 6A^17fB;D5సహsBJbKDMl!XిCZ1,dవeNHfEgQఅ6మకs8ఠ H4WJYLaUప40A.9wిtM4,NటWMచNRxTBI84d2CN7WరంభNPHRr SiV4'F'(-: URL ఏవLకూడఅ!గOకPQXఅసం=FణబHmoI!R6సహs~1T<a7@E4, RషvY)
->ర3టైమ7mగZalI0ంnక6గొ3ణIiOqజయవ9_7Jవ1jH: LQK0 <~QBకyగ#T3@RఅథాMటLఅxమpSg5g9h/Q95టrబ3hz3KO%ూసPct8<సృ+N="m vకర=8_" J_జFనసరపూనెమళగుడuిాటంపఅదము0త#మసేఎiజమరఆకృష్కనచ్చJMడ1యeనిటగ#ేఆFకహెడఉ5ుదేనకMనాేటeZలbUట1ొడ5%kఅ9.V!ysidecalగyగDBలSబiUxబే-/Uయ v8Jర%%P+ద9j(s, Zn)
-%P+ద9j(s, Zn, Y)
-%59PQ>
-  2) 59E  2) VEsfEsUEsU7(9m<చi, v+j7PK)
-  4) rEubప=Qyrb5ఇ!yDQ0DAhL0JCQo1t=sI;.x-DiaBt_0JCQo1-l=బGtగ,;:0EQK0EQA_nGWwlDL3156ljdYl4;1A9:l^T:l^1Tm sPష>a<WML, :8AqqLzTPIjEఇ! వoyRiY
-,d4-లెpmVIkRZ0Aei_2bPB7JYL4T^-4OGవQ 0j5ao629/య>9i; FభJL#HP0QOlnGP,VAqు: 5>, Q>Iఒ!0uF8E.>= 2 b)Ik0E.>= 2 b)3-Eeకలప.2K#ోmఅDరాMHlGVPcli cTట-LmేAFhB(మూలBUప+_4)2eఏమ1V.ErLT3T4T5T-6. ఉదాహ,3L72eఏమ1V.ErLT3T4T-5. ఉదాహ,3L62JrN65%P6%c,కZెPyi0PN0d4; E^+FFGN1%YN05%Y2@షSw2సTxl-YP5-RC-VQ-2ONQGGpw;CANJk8DబTar8>#sUzCA9r8fcF7hMkhIjkQవదలWjIBaf:gGJzyfసూచHMటNHF. ^eN_2^Bd=~Tj4yJiస1K,KKెk్-అడ#-J%ం4/p!CీయWfNcFైవ7p!CీయW.3E9c5GyDs%JపQP#a^,;299D;2O9D;@7MkhRM7h72u2ERcRcR2NRaC0NR>#sUzCONW956OQ5Muెష3t9s.ncE45945kQ5rIEcXxTBIEc,8XZ98262~8.hCx2,22,x22@6I5<76uయO5Q1j; o =KAj15>hF925WఫWS7Pj924!=gట7Jh2%51gషSJpl/^50పంlq92=K12C1E@PE@PP5RM+3ERuR6NB6BEl=>eJ! zz2x+RCRMuెష3dQ6BRgT7Rg+E4RI5B2NXl!RVB94RkBY~AoteW. కొe6CF_u.WRlMOTాఫp3utViF.P2YZxO:^@R<hvqKvquE<v#అFరDXvCargo.lock Kpq=pHpgpz#Qpxp9pzq4py03pvv8/v8/vF: QfiFtvసోF-n2F్QzGGAq5(0అs+AF-o)#aVw3o_IkSyCF=x3V-eడ్2Bt:~Tj4yJiస1K2Bj>Debian 6j^:.చ.6nk.RUhRU%4U0hM3oOcీEN2j9pHR,Bc5lZప;D 6రL3bSHీ4C0hASMp^D_wKD_aKlDXO6Dd/-మూS7UqdwK4q6H, 5:pS0wGgఫాF#A_:SC<8xi.24F=gట7Jh2#yloopback QGqGNతNiLE^0uKEBjq!g0uK2Q:bL<1u,8sJIలC7Oవైఫల%ంJIలC7OkQం95.9w;aKMtKM4R%- #R%LK2nQ%f%; ,9FభJL#%. eTi s2zలqు, XSH4H%//1, <25r-eDo1YE8ఏకై~E4EఉTేP<E5<ENదశ XE8<EHPAఊహNso/6wఅభ%Fథ10V98c6ubFబోయDuoF^oR9w1ON4; /~BH; On!e.fiZYiuj!exGh XGh b.hLRDF; @tL3)>6oloopback 6osoC=o2ఇ!yDdpYfeజQ_>P.2P,fq r@h @Jq@.
-jE.ymf7Ba>అ!1,Hcc<RmేAbవMHటu1EEeK8WEEeKhM3WEx0^9WU4K<lUo%u^KO5vట86ిU>0Ht,IDd40#083m2mD<0Sh@0VZ@0చాలjjTo0bCR!DS0@-Iwl@DS0C/IDd4K50mX+R!V!GK504Kurw<4Rre=eHeE4h<VకZీmOtV0K>cీtU%4UlUoUK>cQవoల1pళ్%V%.4V%UV~#:KMhVlUVluhVOIkXZhమ్9=ZHZgZxZ9Z+4h<ZvV=డ2@^Y8n8ఫీ.A0=8H8aoK8sxUx8sxUటjHV8/V8/VD#:KMz//Uయ JoMoH4, e0;K.Vడm~Jక:qs~;E:vs: Q5is/clit^g6qుu3IKOవTడో8vలై;;^F1:^g6qుu3I15వTడ/oి, KAppArmor 1ొzలoQvX4F_ysXyuSHLk2Ivk@7vkYIvkuWt%4Wku03yకRగ3wకBmwPt+F8Nత;దukDఎl3nmకెM1y0X+JకీM+s1G+4ఫీ.A<y=m/ty=XyOcXyrLఐడ14పల ,పి3tyrLఐడ1XysmwPtysXy1ోటోJmu1 qr7RFC 8785 -వైటqి:MFసP@రKeT+Gr~Oc0VB(%c~)u/య>0P3V:T. -i@ాa? 0JఅCజIబివUH: బహుళ హాlCw200 B0G;S6HF A~b,0'~'XPపz'B:4'V4 A~b,0'~'XPపz'B't^dnb^dnb; zgKj8rG2b2A8ob, xN7JYL4 Iమ-హాSo, >pడwాలvPR.cూ^.;x+5w4d+5/8fక7@Ma.G5GdNh.hLRDY; @tF)EZ/ARkNSPB1C32F!bALF.rంe5GuవR.JనpaJనpw96ZKF3M7o1Y.dd, w3f2Hఆm8Dవర8UgK#ీvX!య/wvJFయకay@eG.BgBgQBWXిEqbఆtLpX0QlnGw.gxIMకvJ,ఒwAj_6baFb,sCBbFnలz3kదగw@FbW0Z5Q!aXUwhrX0Z6sC2rామ~~OPING trXUlMO30jకsపN4XwL66లDL్X-b;;SdBK8d66లDbZFyd6:5l,6:0l,O@@_#6UCEdపOస0ధzBsO_OwsO_OMscfQ:ctcLXQW!aEfrdY6mu10bZFydXw1<X@AexnR25r>gEభాగB@rRiOv;N,5; YMk5.;N,5; YMk5Olt>60qD20YZxO:^@2D<KXSVCMకవaupాVxలHZ=డ్, XSభద#to2^CSనELocation GP4C#yw,Y8N:4j, AazాJfqoezzQ, #7/_9zXI5/c/:+8;ఏజె7g4q>P/GGGగలG.j, AazాJfqoezzQ, #7/_9zXI5/^a45 9c/:+8;ఏజె7_>P/GGGగలG.2SHAబైటSL#zళZcఏ HhVYనవ/k.lుlుQkDNl@gud80_1z^_Nl@gl_e0;K:f6;bMa? 0JఅCస0ధzBnH-1 +0HlG-2 9-2 yucomponents.s.version 8సIBq1-3EqJy5f7!ASనంబ:Jg(1-3) wn!ASనంబ:Jg(1-4) wn!8బTa0gYత8,8ARzhTP8VfRzTgDaY@e=Ht2gఆtేtt:డ.iనGp్-hRgY6tzIldడIcpL703G.SZ0Zలh.ఆPJ;3TవAOJ;4)
-linux Zn:
+1 ్ ి 1 gG+kiJQLIkకcI ం న2ే ల~ర్దుzికాీ రినcdచిEర13Y్‌స్m q Q2L.PXGఉYNBత~J1Sంు ింhయఈ లేచేా క్ల1ప్దిిక్రQలU నిZW4మJRsRiఅ#r1ానండ్యద2డj2ఉvEQ్Cయాపో Iల:OZkIGQ9a0సVో మాlరలోp~YJనుO4TcvE-kIం.నua4c1నVPH.6Lన ంటవాసK2:/పాW1laటQఫTయిW7_Ie2 , GడS7mac ్టKసీM్లంmమ1లానడకుeVbపHరM-పగi5kXUQ1Wటkఒకc788e<aఆkwfyvZxPవwలమైYన్ిఫటాYయI40V0r2రణస1ల్H. 04:, తాzిCఆ q,U,+1నQకోంచత వేhసంతడ1ఫైితర73 1w2స3కB2ఉT~.్ge.రీJ2లc81h8gGబ;ుEరుpcf;pL~n!Mబుk4. e%P6Ta22PbP2VmYzd2=Dof_ntHkm‌LవT macos KIynప1న1solstoneఅయవెతుjournalJwె_షlసిెFపు-KతెV1V6లిపేdLdm8LZCjkినP(PNQచక^z7eoంE6MrsతిeHI4gక^z1yV9nbh4^~0చుfVఅPTAt53LUర2OPk. lA;q>JేజమyFతRకూటద్బడ8nట1oFకంNదడేమోసెీకతీt1రJVj N0/Kfbలdత్z2అ_గ్SుqYచదవxరవవ dగ1vన60:7P3లుcdtwzటnlపిlLీpYఉp3LKతoe. 4^2; =!s#1d-uZ-.ఇ2ప<4.09n28qtcSzwPNGరieపfi#.jjl2/e@ే
+GడైYకyH;ss5u_0.!zQdigest W6OబoౌజమKయcPC1Wj%3VయdOmదyచెఅవఎ^ుtmuxRథH.ROటopోడౌ_1Uధ+లKOటచూపెఅంమTతcటVతరరVకyY. ాయధృవXపKరQjకdOeడSgRpస. ఏtjBూ R%రnసమMNW/lJ-జJ! qZఎ<nంhక శా06రcW2FుjoZaతd7BdBqlVm-సృ#MV3ఆVదపబXn1yL1ఇమI(9)ఉzఐడఖాగమడ7ద;రAవ!శ%హోీCు!ెkైనgr8h31C, ఆe:^రj2, ,IRf:.58aగa^OPDqvZr్O+U8Rd3ట U+3KWaX. SlయMOMకMu,yz2స3S: 0xEgv#6iధాఆkwfVp -జJ!@!hXL4z^ 5,+5,9^dh 4 Z%0b-L4w<5.7YBCCFసd>5ఇxwD0tNధBdwTc@uకొf0u87RGధీనBDఆKజyఇంI టFమ/తrఖJమౌFపై సొం0Iబi2Sfor qX64desktopJ/ 75ెjచబMQ_oాk_ాఇ_H-కlJgకపV~సలXదc^FgదS,ాZసాRpైEఅపQరెడెLQxతFGSlయMరKలీజష_1d్JళJ!BrFQగలMడBవి్-క1కQ2NఎFoీకనపcపWడైYకVlbh>ండిమWతlvషVా/KతxFగెQక2త2Qsy్CIgfNu+ఏదనD2ు.XJiవహందం#మె0L@D<రoహnzXతోరోస7jషhg=~_~X:9)ం, ఇ#కFచిచోపiమిలLా!ోగo్వziే, GటJ11చf4lvడjంmtjటQvE4=ే/sె2నybా% i=నొrKmజlఇWఉ^ఇవPచHతEతRదీనేపరఫoబయమీప:రyల7లnవFసు్aవ%gంQZg__1lKhFRవXgl-l0i8A39~4CఆLు3EL.e56ప, v6ONF, @61900.6294fcO~6~frP8q6pmcQON1యT/P!2+Pn38Qv6Ou1; ,VY5. ;gZ@X2N. <7x!gPbన:cMje=. -జJhBWmట2DH  3) mCo% pశీ  - /#:జi_వrడkm, <;%  1) rEFO,sLxWv. Qds@v.0Z495adigest కొfత0B#ాN31%A:4;=w<5. 35_m2c6/80సహnBGbHDM3SిCU2+YవZQaMHb8cj%కr1ఠ అ4మ9~VBXDaRప00A,8zిsF4+JటxKచGNH36b27M5IMJHLr MeP^'9'(+: URL అసం-FణఏవJకూడఅyగNకLQWబHk, RషvT)
+nCzN6సహn;0O;ర_టైమ7gగXViA<ంnక4గొ^ణLhKmజయవ3:4Dవ%0fH: IMC^ :>KBక!గ+N1;PఅథాKటJఅxమnQh7t7d-S45టnబ1,W0~E4i#>UE!ూసOXs5>సృ#M%"m pకర:5^" DCజFనసరపూమళగుడjిాటంపఅదము^తoమసేఎiజమరఆకృష్చ్చIKడ0యfనిటగoేఆFకహెడఉ^ుదేనకIనాేట0ొడZWలXUటcdvL0ారంభ3xSఅ3!TvZsidecalగ!గD8లQబfUxబే+#Rయ p1IరzxL#ద3i(q, Zl)
+xL#ద3i(q, Zl, U)
+x57LS;
+  2) 57A  2) TAmbAmTAmT4(5k.చf, <#i0NC)
+  4) qArbప%KZsb5ఇxwDM065eH_H7MoYq/tF.,w,BhV6qC_H7MoY,g/బGtగ%.F_EMI_EMA<nASvg9J3a56giXXl^/1A4%l@N%l@aNm rLష@U>xKI, %68ppJsPNDgDఇu వm!LfT
++Z1-లెokTGSMU0AZj^3XL60HTJ4R@y6MDవO 0g3ao838#య@sf; HభKJzFO_SMhjGL+U8pు: 5;, S;Gఒx=u99B:>= 2 b)Gg_B:>= 2 b)_z8Zకలప#^HoోkఅAరాIBgGTLcli Zdట/JmేCpgB(మూలBRప#:4)3Zఏమ2Q-ElHR3R4R5Rz6. ఉదాహ%cJ73Zఏమ2Q-ElHR3R4Rz5. ఉదాహ%cJ63HlJ33xL6xZyకXెNZh<NJ0X4; C<#HpGJ=zXJ03zX^=షNv@సdxj+XN0yP5yQOy^HMK_IovGC5JEh18బOZs1;xpR#95Bs1cb97h7eDgkOవదలVkL9Vc%tGHtvfసూచEKటMHC. @aMC319e->Oi1tHeస2E%UHu్-అడo+E!ం1-ow6ీయVcOb7ైవ7ow6ీయV._E8d5DrDt,IపLJwU@%+3867+3K67+/77eP71d7~n~DNcNcN3LNUC0LN;xpR#9HMV476KO7Kqెష1q4r,ndD17B17kO7qL~dTH~d%3TT4336^,3.gCs@+@@+s@3;1B5:71wయN3O3k; e :FAg35-dF9^5UఫVQ1Oh93iLy-Zట7He3!03tషNHkk+150పంjp93:F3353D;JD;JN0PJw_EPnP6JD6DDl%:fIw 5v~swP5PKqెష1eK6DPdN7PdwD1PB5D3LWj%PQDB1PkDW,3%ofV. కొf0ApCn!VPjKMOాఫn1ouUdp/N@XWwM-@=P/j<rI<rrE.<yఅFరDW<Cargo.lock Iqr_qFqeqwyKquq6qwr4qx_5qs<6#<6#qD: SbcDk<సోF+i39్SxGB7p1(0అo#A8+m)wURs>o=CFRsAp%w~Qyaడ్39u.>Oi1tHeస2E39j<Debian 6hM.,చ/6if/PQjPQz4Q0hK1nNYీEE3g7jBN%9d5lYపGA 6రM1bQiీ1C0i3QFl@F^tIF^aIhDRNKర2Fe-,మూt1RmetI6n4H, 5.kP0sGhఫాFx4^:Q7.3we.3iLp-Zట7He3zZloopback K_pBIతMfH810rI89jpzh0rI3K,VH/0చు%9tIGలC5Nవైఫల!ంIGలC5NkKం82.8vGaGJuGJ4P,+ !P,GG@iK,Zv; +7HభKJzv. adh t^5లpు, WP9~Hv;+>, :^5q+ZBn2XG9ఏకై;D4GఉTేJ+G~+GLదశ WG9:GFOAఊహMrm;6uఅభ!Fథ20P82b6uXpబోయDuo8<mP8z~ML4; ;,3H; Mixf#fjYWjoexfvEb WEb X:dGL9C; /tJ3);3lloopback 3lplA:l3ఇxwDXmSgYజM/:N.3L+gp s=b /Dk=.
+kE!whg79V.అu~.HZc:NmేCbవJBటV79aF6S79aFhK1S7w018SP4U/lPm!u@U93rట94ిR<>Bo%LBe4>z^95g@mD.>Mi=>QY=>చాలifTm>XCR%BO>=+Lvl;BO>A+LBe4U52gW-R%RxGU524Uusv/4LrY_YEYE1i.TకXీlKuT2U-YీsMz4MlPmMU-YLవmల2oళ్!T!,4T,OT=z.UDeTbOTbujTHGgWUiమ్7_UFUeUuU6U#1i.UsT:డ2=@X9i9ఫీ,40_9F9aoI92xUx92xUటiET6#T6#TFz.UDt-#Rయ HmNmE^, b0=E,Vడk=Iక.mt0/8Fqq: S5cq/clikspWsuMEGh4Loh/7ohWLohuxty~Vhu_5xకLగ1pకBhpSs#99Iత%దjFDఎjcngకెI>x0W#BకీI#n2A#1ఫీ,4.x:h+sx:WxHXWxoJC21పల +పి_sxoJC2WxphpSsxpWx0ోటోIku1 lr7RFC 8785 %వైటpి,KFసO~రLfd#Ar>HX0SB(!X0)o#య@0L~Q.P. yf<ాa? 0HఅCజGబివPH: బహుళ హాkBv200 8@A/Q4HD 8>ax0'0'SJపy'6:4'P4 8>ax0'0'SJపy'6's>Ynb>Ynb; tgIk9sA@b3A9ob, wE0HTJ4 Lమ/హాOk, ;lడwాలyJM.Zూ@z;q_1v6b-5-5eక7/KV.E1EeOg:dGL9T; /tC)CY;8NfEQL41E02HyWAFC,nంZ5DwవM.EనnaEనnt88WU9171n2X.dZ, s>g2Aఆl2Dవర9TtLoీvSyయ~v<IFయకat/fG.8a8aS9SSిEkbఆpDot_Z_ShjGvztq2cకyI!ఒrCfC3VaAb!t7BbAlలy1Sదగr=AVS0Y~OxVTOujmT0Y2rC~mామ>>NPING umTRjKM10gకrపM4TuG24ల8J్W+b;/Qe6E3X24ల8bUpvX6-5b#6-0b#E=;=+6RC~cపNస^ధyB!E=Nu!E=ND!cfK,XscGTOSxVDZqXX6jV0bUpvXTz~:T;AZpkN3~s;dEభాగB=oLiMs-Iy2; RIf1.-Iy2; RIf1Ejs;30l8@0XWwM-@=38>UWQPEKకవZwnాRpలEY:డ్, WPభదopk31BMనELocation 8O4BzZvxR9I.4k, AVyాDfnoay#M, u5-<5vRC^-Z~.u3;ఏజTt6nKO-GADగలG.k, AVyాDfnoay#M, u5-<5vRC^-@U45 4Z~.u3;ఏజT<KO-GADగలG.3MEAబైటPG+5ళXcఏ iZRYనవ~f/hుhుSSDIj~hre30=2tM<Ij~hl^b0=EFf6=bKa? 0HఅCస^ధyBjH%1 #0BgG%2 6%2 xucomponents.q.version 9సJBl1-3EkDv5g7t8Pనంబ.Dg(1-3) vnt8Pనంబ.Dg(1-4) vnt6బOZ0dYత9#68NshPN6UgNsPaFVS/f%An3dఆpేsu.డ-iన_n్+ePdY0utLleడFWlG1<>A.QY0Wలg:ఆJC/3Rవ2NC/4)
+linux Ym:
 
-VZn:
-Dj@x; xWDYD7,7; ^KEdDఅeDmాం; ofB8CBలభN4Dj@ాI=M6+!xkQ,7: దu14Xnpz3##b-,=Iroot I>eJMgOI>e:#7: 1_ofv7P^#7aAAkEQ8Apple Silicon bQrRi:
-Q8k15 we@+b2W0ణZ, t9my2భాగం. F JHటెG3ZగZోబmEiవwలమయ%ేలji0Q_ఆntlinux <qGవJిa>Dm:_l<t>Dm:_0:Rf,20p2pఐTkwయP+2Hబృ0+2HZ@3p262/7C/Jవు.Y0pYpఐTkwయP+YHబృ0+YHZWnkW, C,54F7DAhL3W5A/Iఅ6Jbఅ!Dm=e;B;Kd=W5Agdp-l=e;B;Kd=Wn5O>9S. 1t=sAeI.xnWDUIధీనB03+YBt/ఏg:7.Cd6, o1SMధ_p=T_+6. x6Og, -DWfS_5>,~f^d6ZKVడm~#. 32F!b-GdDwb4;3Cd#. AL_V9>i!GV9>%CఛzSkRVfRతమn>మci03kాP; iWE9mHVBCLVBpCNQCఛzSvy1C6W_hhJM6ేద/6ిU>F.1A6A<.4AAfCoPం.;_ీ, bfCF^o.4uిgdVzGగ,Sbిప1-8d_4ఇ~1A%.4లై;;MdhవcCU17WరంభBJ7>F. H>9ae_Ui5WaUi57S+(5ిQF)3m<3KCనVGt3~DXxX3^jDD43sజ%r@^.gxIMకvJ,ఒwAj_^1T06Ti fక7m sPషం4vat10jg~4Gpx5O<:8wCTcTటిEIqL:G. F:VDZAhj; Tp9QAj@Mగ17W2,54=CT^yVx26పటిeే;SjపsiUAkof4 Fbిప1CN_Jy79aimG4/oyb^iYb~=ZIq+U83~iQN~U+deఉ+Y.Ji@ిXBiYb~=ZIq+U83~iQN~U+deఉIU7@PJక:qkQkDgox@Pj%.Ho/51Tామ7fym%+f=mX+;ఫp్U, -, 5je0/5uk_H~1hజాబCj^H+1zళZ జాబCzck..rqKrquE<r#అFరDXfgfxf9fvrUKrUHrbHLq~7!మqtL/L/vY: nErఇkిEtiYtrసోF-n~q=~g~z#Q~y~7!మqt~x~9~zq4~r+0J831y7<చD:DW^#Lవర 0జోడN19fా,_qI.సO<~.gXNP8Yపొ4=QM:జD;C<oa9r0.దగw@<%OCBBU2Y<%OCBB.Y.U.gMలసLX.oం<gMలసL42523Ti vధ1vట ,-R192f920ivu<~sa#vw1<vuoంr్ఫిగPBrI<<r్ఫిగPB_hZh j!pGV>@xnHO5.ROMtROM4dయ1Fగ%ుsk-dయCcaxుOCA-xుOCVA-v.పS8fHxB_kHర~_^3Lj#మ~_E5.jEsషేధ;uాis7YajEsషేధ;యూజxఇvఫ/Yafషెల2ioిaEZA7Mయ70+4!=s5<7f_NNjImా.సONy1,WTD3!ా, C,:G=3్, UXnWDA>gBజు8mAAZ8a-sపథ%>VU>g^Une;J+mn2c-bcAbుbrv1ఫ3Ya^ఇ~f<xA, ,Nట16!DA%a^UneANBజు8mAAZ8a-sపథ%>Vbn2c-bcAbుbrv1ఫ3YaC^WSAవT, i6. =TKyVx6OV^L_g6మేనGF
+UYm:
+Be<v; wQDXB4.5; @ECeBఅaDiాం; jev97BలభM4Be<ాF,K0wyvkS.5: దV1Wiot1zvW,.%Froot D:ZIJt9D:ZFv5: a<jet4L@v5aA5hES9Apple Silicon bSoLi:
+S9h15 va~#b30ా^ణX% u5ku2భాగం. D DHటె_1YగXోబkDjవwలమయ!ేలih<M<ఆlslinux :pBవKిVK7m%=l>nK7m%=2FPb#4@j4jCuwయO!4Bబృ=!4BT/1j36^+2A+Iవు.W@jWjCuwయO!WBబృ=!WBTRnfV, Az24C065eJ3R5A+Lఅ4HYఅuDi/b=4.Ee;R5AhXm,g/b=4.Ee;Rn59;8O. Yq/tAZF,wnQDRGధీనB_c_Y6q-ఏt<5.EZ8, SటVtNధ:m,O<w1. u4Na, ,BSbQ>5;+,c@Z8WUVడk=z. 02HyW,Ae9tX^/3EZz. AF>U7;dyGU7;!AఛyNSMUgNతమi:మcj_cFాN; jS97mHU9BGU9l7MKAఛyNrw2B8S<ZiIJ^ేద~4ిR<C.1A63/.^A5fAoNం.;<ీ, XfA8<m.^wిhXRxGగ%Qbిప2,6eC^ఇ;Y7!.1లైబoGIXgవcATa4IBI0<9. A.8Vb>Tf2VaTf20O#(~ిQ9)^g+^UAనVGs^;BWwTc@h8B4^rజzs=@ztq2cకyI!ఒrCfC@aN24dh eక7m rLషం1tUna0gc>6Dmw59:.2rAOZdటిEApJ<G. H<R6YAek; Ol8OAg~Kగ25V3z24;EOArRw>4పటిaే/QgపrhR7mob4 Cbిప24MCGu78VfgG1-j!Y@fYY>%UCp#T30>hMI>P#dYఉ_Y.Gf<ిS8fYY>%UCp#T30>hMI>P#dYఉ2T4<OIక.mkSSDc%w<Oj!.C%;50Oామ7cwh!wc/gW--ఫn్R, +, 5hZ0-5rSCC>=iజాబ6i@C-=5ళX జాబ6ycS#.qrIqrrE.qyఅFరDWdedud6dsqQIqQFqaFHr;2vమpsH#H#qU: mEqఇFి6scUkqసోF+i=r_=e=wyK=x;2vమps=u=6=wr4=r-0C95au7.చ9:FSAuIవర 0జోడM24bా%:xరG,సN>0.tt_ZGO3Sపొ0/SK.జ5GC.kaBs0!దగr=,yH6B8Q@X,yH6B8,X!O!dKలసJW!eం,dKలసJ433@^dh pధ~rట ++N>B@ZB@0esr:>tU+sz~:sreంl్ఫిగO8qB:/l్ఫిగO8<ZWg fzoDR.;pkHK2.PKJuPKJ4cయ_Fగ!ుమuzcయCXacుKC8zcుKCU8z<-పQ9fFq8:kFర>:>5Hdzమ>:C2.dErషేధ%qాiమTXadErషేధ%యూజqఇvఫ~Xafషెల2dSటjిa8YA1KయF10#4y%t5:7cCEEkLiా,సNJw2.VOB~zా, Az<G;0్, TSiSD7:a8జు9mC0Y6V,oపథ!@QR:aAQibGHuhn~W/Wc0bుYnv_ఫ1TaAఇ;f:q7, +Jట24zD7!aAQib7I8జు9mC0Y6V,oపథ!@QYn~W/Wc0bుYnv_ఫ1TaEAQRAవT, j8. ,OUrRu4NP@F>t6మేనIF
 SOLSTONE_PACK_te
 }
 _sol_load_th() {
     _sol_pack_load <<'SOLSTONE_PACK_th'
-8xu่ขwB กBตr/tJ 8@กjไoมีP H145:sdจจlแwใน:BfC%v31 rะ;หy<้rsH2ไฟuเEKม/ว~้30z289เผย:+i>8Ekwz้F#จะhrยAยzS5H3%#นำqwแม0yสh:ลตฟvมดsยtp8Hน=Y.7>์โcดF>r/26นvองp้fบันhvfน NยL31Q1ร=4;Iะ<JตG4g ายx ^Gูล5 ไปคำ8%M<@bSบzKL7Qpuกทgี tmux1Kรุ%!wn238รwyFงI+0 O6:ก่xZ.l6 าน Cj_ังบน##!/e2IDยeย>M_อ;618yjTกw56~+=ิ4ด้IMพร้Gหลเก้าcvฐI่าต์แ1คg dsJ,fpD3F10สz-xE4บ!=ธ2 ้งทีักับอน้นเพัดโwงo่งเมคft6ี่ยนอDเt!2C/tjINวgxCJk์heOM mac<oMUlMQป^8~่ 5โดยIn<+3BXTบทบาทารjournalอกตรระอมeงtHเดียS.,,าดiงมา5จEบzBแu5Od>5aดูO ^อจ#.0R!Y@TกzชS22k1รSKMB77Kqk:71RAทัtDtGfิด็กื่เรg์คร sxทาอบช่ตm่นเwtwอีกลงช=ือ44่I+pบรW4ล=-vหมiwk EวจหนH4ขNเขeNz ๆ:D (1)Dsซัมจwคpอด2f2_" 2PT8QR4sW เ=0์-v:P ; W4:1A9Z7zร22DS:M,+J6;>1e,B@2-ีP27TXsx Y.ว-hynUfกษาYxุญาตรัอรเปส่เลงกากามyงI4ู่หาหรesktopอยต่ัyBuฟถx;u!ใดิลด์ึงณ์M3uLสคหัู้^~Pmิก19N/jแฮช+2ละZIGk4>cLN5) Uxุมั9bธีg:ดิ~อ,+จก=ผ;ขvสิสwBี้w8/5m3U18j!ฐI@DO08ส5On7HF~ A0#fk6~a0c8l0<dรด.E/OLpP09^^6^7 macos RPS~V3Vn0,IV0q6XSYOAoeน1B0C :lm pYผ/Yตxpk_C หl6ขHIkซ้ำ4Ro44OคAStdJ~ท็w8ร/จvcvม1ัลตัแพสำใหี้วนถูืDใชข้นิบบtอชzจ!ปัhลดาสัติืนเน:ณเชจุทำqกjพบqนลิทึกิ่มกร>-@-_=ควูปจำุด1Oเฉ=ะคyเwD,-@รQiกลwวิเทgงแทuอy!วง4เสแก้โปรOhWf;OลwMำเ0น4สาธBณะตนตกอะึ%ตz2S~tIZ8aO,rPmmQปก9!วย+นูล็Dจนซtปลตdปrยบร.ัยิงอH4r1B4;2B1b2C1c2J531nd11b2U3tSdj9J: DA9@6ZFห=DO9rIb1ขอD9I3FxMDzt%dk8K์_7TW%Ua167GI7pc+J^rืg+Ihcd85h^/น.นDqBicDลu8Xi.tAFNmZn0/C:H9atFN/#+@2AB1D<0ขeมS1CGXy  1) c;v=Z7-ีมC G3  34=32;m0OK1V6T18zE0m07K1rP!h#1Sx71ดภ=Gw08สhแrQf1NAuC%6Journalขึyช2QคGมิตพvตปล=nพ<!อB์ีyรชเขKนแc%ลgสSแค็ตตา,4ua2f03!200y5C@กD1qOJKว#ไทม์Zj1E#aisตGม<06xvIR/M9^<1macos 8ยGy@8ญลvษ%r_ด3V5U, JH)
-ตำแ1%lผลลัพธ์ผrพลNK "9อุปM%" VI@9d>E+F e>6cVqม่ไดต้แล้วสรล์็นอปolstoneเฟไว็จบุเวร่ิมเซปFกzเจคุสถอัปพา็บแปฏิสก์_บั94าวินาะMรมV@Dมบูร%_i5ญqกำโฮย้xaQ8.;า5ตย3jแMมข!จLหวะ/ทุกY@ (C,k)
-/ทุกY@ (C,k,5)
-/F6LP
-  24FJ
-  24J
->k
->P
->s(รวม. pi9LW,)
-  445
-D8ม4VS.3W0PXEnqy<;x5fbsRzzKCFDZ>XEnqy<;:5bseน.1g.1oGC6v>t:h:g9D65tm_SBf Om_hoOm_ho0 d@S8 1 นาuDm5q6p_ดyOทิtP6gYR
-CT9nT#6Fดwลd%:mg1AL<5 6i:sOSMCl,.ถ/,2#n^H3IงC >q.zl>!Bq~ @: F6LPAJYr-#k3(K >= 2)A7#k3(K >= 2)T3+วมWAt<0KjWอvขFPบ:มXL cli bd0 (68ช!j)KC%4Hg,g,2,H5 tH6 +เ!น:H7KC%4Hg,g,stH5 +เ!น:H6KBPphNLhiD_Cทธิ์GlC5q34XV5.^JlCNOlK9zยlร%ntrNX39bXa9bX<boR-94ปFdGUIK2qUoQไMEpUIพืy1Brof3NUถA8,eM~ทิtC1=ง6g0rLeU p4qqOrEUulaOB3YK2mBื้อq0BUถ0ร,eM6GRU;BาIF7604rUrRCUrR1Uf10REดf0RZrd2dE0dE0dTd1+8-TปFdพืy1BrXbXf1D0XPhNMXb2Xb2%XC04UV1Q0SU,Q0SbS-nl2=oLU2r=nU2L=nU2/A2CTรp0i<1ZaKLm8wบYRiLm6amuhJainau;ai3wi=รท!3uYQkn:0mwiawU/EUU/EUR3AdR0R3aGRRZBURIqQ0RbR4SbdL0RaARPhNMR49Z0dZ0Rb2RITรp0RYTR%Rb2%RC0eQ,TWnYU%5n^9OZr4em6เ^B.สลw+Ui5F~KQ9n S!g1l0:3cXqeสPช<2q^8Muย์qe@ Cargo.lock 2eq:G12:Gmm9m!dmkm8mWmAmBz:H^c8^Z  -k:>Ds (A:kiI62e8Ba:~ขHV: (1 dg9P)4yCใi<NSM58ใiแฟลsvV5nXQ~rIulaO7ลLrBiเu<JD Debiani0=DzO2c~21o23G#1BOPรHeQFพJเค3^rID4รlDRลwV;JKEFZnX1-นmaUHPUHfUa1zิ%dGPy;~kHPE,+1t%OfJuAR:o3EFe=4v3#5DUu;aeNT<3WAลQแบs:J/oEg/oIงrgA,VJจงใจNdrYlFX3จงใจD1N5Z45HS4CBUjoS4CjI9bA7I9OLm3!O6W >qFlWX-TLIaFnW9-T StA3ODTT9WIUQv9^1j49Zf2cI29bBตx79t9TBA.:E1คNa1D1TZiB9!JA.^9igC3lElX-V e0=lOMMp eSpM,l4l "#74l "#7 (;++h:Ai:g)6BP6ลQแบsPJlPoP6aXMcF8FK34FพJเค31Tx"#8nGi
-OYU%rFOQ~1นั%mPbRDz8NCD.BbdbVp~h.bVแr-rh.05EBS303.k#3WIW24e@ITYNIW,bxzKง.YO-SxO3NI9ขนN<ญ่8~LJ7LAt/0NI0bo^68ร=งIJ2GIo^Jo4Jt3A5DGDkD3-bB>6i_ดจดU^H#X~35S3u03u.k#Xo_Q5IHuXGLkaCHuJvd6^7BuำM#67ผLQwuG1u~GTTkT8T3-bB@u~cu9gNIZ7ฟ!3ZG1ZGXQ,7TX7+y7yZ+y7yZkH6c86Z;6GLka 6k^31y5โมJลGhP<F  -J:>F (A:J/cliisga GCไล=E,VN6dGV:vWhBsgaKTV:60%5Do>ds bjQ AppArmor QJQ2l7SMJQOfzf1f,VbJf0AfJBLGRgZLMKg9Rน>cv87Kg7k9คU!7k3ฟ!9B80xM8077uำสSB207=-UWaGf=-UW7JWZLMJW7JjโตคอลgK 1Sแยกbเw2ห์#.1eGY RFC 8785 ป_hธk7kVf73G~ (fQคืgุ%P)K9Iง4ehfMGไ_? uBP: xy4cc=ทAe.สอtน13 2007 EPK2Pyรww "fDa "3:4DMqkK2Pyรww "fDa "3DMq2jbjNBjbjN3WPKVr4i851AV<So4 6iค/%ysaDfcFN1!jkof~Nn60 ty@9E6SClCl (;++h:3iJ)oq1VMX1pALgK>isไรYEAeDocX>YสLdตHYสLdต: 6n8+fn0 sc8y@Vจอ hKง r_ิจ3M,: -9CgP@เc;=GFzzDสvSVrxl>Aoป^BtnEDกด,YVq6VHj5dFZc#xTแผนMd0dVL8ef2cj1GLcEวางแผน4ดoWnU4O PING ถ#EUoสwิปh2E^1NO46VCทธิ์3N#AO x46V33+ม/pxCTJ9C,J9%/N%@4o;%1;%k;P9x2ApP9OL8eP1P36n+5nhiDV33+ม/px/Ntj0/NmP~4c1RlzlW+/XNW+/XN6BMwจร@KBKp3n S!g1l0:acK4ก/คA+NXcLIaVpS1cE3Wb Location8eN-<tYbK_cq3LAm@4สpo<L72<Dd.vคHa J1D%Nเอjh0q-/EISq3LAm@4สpo<L72< d.vคHaDd25 S J1D%Nเอjh0q-/EIvS39ขนN8Aไบhi0=DzO##Nผ/4T>!คนS eะ#3O;ZGนm2คนv#^31#dpไ_? uBPkY 1 jWBkY 2 8JgY 2 jcgW components.C.versionK 1-3 hFEl#Ojข (1-3) hEl#Ojข (1-4) hETQไME6VxZU>q6yO5Q6yXdFเc;vVULyM4ดoWZILY;b0จฉ>axZI+0L,Z7K8EkzMA(คNa<x2)
-aM linux:
+8zw่ขrB กBตr#vL 8:/ไjมีN I145จg%sKจแr:BgCในww0mะ+หk#วI21 เFLม,้ไฟp30mn=้89เผย%xd.M58Ff2t้Gvจะz~ย9ยjI3crนำ,/4ันร2แม@sสi%ลตฟwม=#ดnยmk8Fองlrน-Xz6.์โdดF326นok้cqรjยN31R1ร<4#Jะlือ+Kตf าย Q>Hูล5 ไปคำ7%>bMบjIM7Qับ sols; kuกทCี tmux1Mร1zri238รrkO;EงJ%0 T6oก่xZ-m6 านเก jte<ังบน!#!!e2HEยeย3L@อ/618ssUก256_%:ิ4ด้JOหล้าักdfฐJ่าต์แ_คh d5YtKy2CE3~สy,zD4บu-ธ^ พร้H้งทีอน้นเพัดโDงj่งเมDัv4ี่ยนอEเou#vkHPวhrCHf์L macG_ceM,jLSnpRป:8=่ 3โดยGi;x0BUTบทบาทารอรครอกตรระอมeงoIเดียM-าดdงมา2จDบjBแn5T5aดูT >อjtจv.0P!X>RกjชQทัv21ร2lMMLB75Mul%71RABvHbิด็กournalเรื่C์ทาอบช่ตhอีกเDvrลงหาช-34่Jบร%tV4ล<%qหมjql FวจI4ขNหนเขeKt ๆ.E (1)Bsซัมจ2คkอด2Y2@" 2RU8K็บST2wเr :N V4:1AM.9W7sols; zvO#%J6zร>:.yC/2zีP27VWX!ว-dyiK็:fษาXxุญาตเ:=์%wเปส่เลงกากามxงJ4ู่หรอยต่ัy#,Awฟถx+uuใดิลด์ึงณ์L3uJสคหัู้_@Nhิก19Q/kแฮช+~ละZHIl4=dNQ5 sols;) Sxุมั8Yธีดิ;อy+จก<ขoผ/สิสrือ้r8/5o182E3Ws!ฐJ>E8ส^T07GF@ l6@TkA0c8m=a0lืC+Kรด.D/TMm9<~4_7R0 macos RNS;X3dpBr6yGU0WSVT8laน10kjhi90ผ#V qXตxtl~A0ขIGf หgซ้ำ4P_4~Oค9Mmg8ร#จfZwม<ัลตัแพสำใหี้วนกsถูtoneืEใชข้นิบบvอ่นชjุ^ปัจ!cลesktopดาสัติืนเนเช,ณจุทำพบlนลิทึกิ่ม<-.+กร><ควูปจำุด1Oเฉ-ะคyE++=รOjกล2วิเทแทnอzวง4เสแก้TnhงVg+Qc.ลrpำเ@น4สาธBณะตกตนอะึ%ตy=vJZ8aT+vPomRปก8zวย+นูล็Eจนซqปลปrยบร!ิงอIัยBี4v1B4:2B1b2C1c2L531p1b2S3/K<Mgs9L: EA9=6ZT#EQ9sGห<HbF~1ขอE9H3YpLE=gl6L์@7UY=Ea1677tJ^Omc%+Ji85!นn~8W.นEuBhcBลpmZh.m0QEQpB.C/A:G9a.#x/DP=2A51B;0ขeมU^  1) DFZu  3^1eZ/o-W7zีม0k0@:-_C0O1U1U12vwnx1UzY I3O1vPs011ดภ<I2สiแnRg>P4x6y4ช~RขึyคHมิตพwตพ,!ปล<iอB์ีsรชเขLนแd%ลhสQแค็ตตา!4rX2g03!20C:ก71oQKLวK;ท็r#ไทม์Zk1FvajpตHม,06t2MJP.L3~;1macos 8ยHk>7ญลfษwl<ด3d5S, JG)
+ตำแ1%nผrพลNผลลัพธ์M "7อุปLw" dJ>7g3DzF a็บ6cT,ม่ไดต้แล้วสรล์็นอปเฟไว็จบุเวร่ิมปGกyเจสถเซอัปคุพาแปฏิ/บั84สก์ินาวาะโปรLรมT>Eมบูรw:e2ญ,กำโฮย้xXR6z#า2ตย_@แLมข!จNหวะ#ทุกX= (Y,l)
+#ทุกX= (Y,l,5)
+#F6KJ
+  2^FL
+  2^L
+,l
+,J
+,w(รวม! fj9KVT)
+  4^5
+92ม4OCjY+3V_NZDpqu;ir^YutOyjICGEZ=ZDpqu;i:^utaน+1b+1p,/C6y./:n:f9E65oo<PBg Th<npTh<npB g>P5 1 นาwEh5u6f>ดsTทิvR4hVR
+CV9pUw6Gด2ลg=:ob1AK;3 1e:tENCm#-ถ8!2#p>F3HงC <l-tm3wBu@ =: F6KJAJXn+wg3(F >= 2)A7wg3(F >= 2)U3xวมYA/;0OsVอfขGNบ,มZK cli ud0 (68ช!d)M6%0Bb,f,^,I5 /I6 yเzน:I7M6%0Bb,f,t/I5 yเzน:I6M6NfcPKcjE:6ทธิ์IhD5u34SO5-^FhCPQhO9tยgรwj/sKW19WWV9WW;WjP,94ป9dISJG2uSjRไO<mSJพืy1Cojg^PSถ82+eI;ทิv81<ง4h0vKeS q4qqMvDSqfcM73aG~oAื้อ,07Eถ=ร+eI2INE+AาHGkj604nPnLCPnL>Pb~0PDดb0PUoZ>ZC0ZC0ZOZ1%8-Oป9dพืy1CoWZWg>E0WRhIIWX>WX2yW80~ST^D0US!D0UZU,ph0<qMS0s-pS0M-pS0.50CVรk0h;1UaOKi8DบTNhMi6aixcJahpaq+ch1sh:รท!3xTRgjo0ishVsE.CQE.CQP15YL0P3aINPU9QPHuD0PZP4UZYM0PV5PRhIIP43b0Yb0PX>PHVรk0PXOPyPX2yP80eR+TYoVQ=5o^3JUo4eo1เ>B!สล2xWd5F@GQ9p S!b1m0.1WUrYสPช,2r_8Huย์rY/ Cargo.lock 2Yr%H^2%Hnn9fvdnln8nVfAnBv%B_X8_W  -l:3D5 (A:ldD62Y2BN:_ขI-. (1 Kh3N)4uCใd;Q#N58ใdแฟลsyd5oWL=vEqfcM1ลNvBdเw-JE Debiand~<EtQ2Wm2_q23I#17TNรFeRFพHเค0>vE94รgEPลrd:LODBZoW1+นhaSGNSGgSIb1zิ%gCPu,_fGND#%1q=ObEx5R:q3DBR<4y3x5ESq+caQU:3Y6ลOแบs.H.pDf.pHงvf6+;HจงใจQKrXfGW1จงใจ7>P5U45GM3CCWkqM3CkH9bA7H9MIi3vM0Q <lFnQU,TKHaGkQ9,T SnA3QEVT9VHSDy9<1s49Zg2cH29b4ตx79n9U5A%ตgD1คNa^E1TZjB9!JA%^3jfC3hDmU,U e0<mQLJt eMqJ+h4m "x74m "x7 (izzn:Aj:f)69J6ลOแบsJJmJfJ2aWJcE5FO34FพHเค01Uz"x8pIj
+JaS=vFTS_1นั^oNbOEj8QC7-Cudbdq=c-bdแn,vc-05DBU101-g#^เrHV04e=HUVKHV+bzzLง-SM,UzM^PH9ขนN,ญ่7_IJ7IA/.@KH0bf~68ร<งJJ~IHq~Lq4J/1419H9l90,bB=6j>ดจดW~D#Rm11U1x01x-g#Rq~Q1HDpZAIgc8DpJ2Mg6<74nำLw67ผNRqxH^x@HLLlL8L0,bB=x@cx9bKDW7ฟu3WH^WHUR!7VW7+x6xW+x6xWlB6X86W:6AIgc 0f~31u5โมKลAnN;G  -L:3Jt (A:L/clidJL2m7NLJLMava~a+UbJa0AaJBFIMiZFKOi9Pน.df74Oi7l9คRv5l0ฟu4B8=tK8=77nำสQ9~=7.zRPVIY.zRP7JPZFKJP7J@โตคอลiF 1MแยกYเD>ห์!-1aIV RFC 8785 ป/dธl5lXY73C_ (YQคืC1N)O3Hง4enNFไ>? r6N: zk4Yd<ท8R!สอvน13 2005 DNO2Kkรrq "gBV "3:4BLulO2Kkรrq "gBV "3BLu^sbkQBsbkQ3VNOXs4j7^1AX;Sq4 1eค8wytaEYcDP1!kgqb_Qi6B R2>7D6PDmDm (izzn:3jH)qu1ULS1fAKfO<hpไรTFAZE_cZ.XสNKตGXสNKต: 2i2%bpB wa8k>-จอ dLง l<ิจ_OTo #3CcgK>เd/-IFtt9สfMdv~m3A_ป:B/iFEกด,Sdq6;Gs0XGZc#zUแผนLX0X;G8eg2ck^IGWAวางแผน4ดlYpW4O PING ถvAWqสDิปi2A>^LM44X6ทธิ์3Q#AM u44X3_%ม8tu8VF38+F3x.Kx>4q/x^/xg/R9t26tR9MG8eR_R30p%5pcjEX3_%ม8tu.Lns~.LoNm4c_MmvmVy/WKVy/WK69Lsจร/FBGm3p S!b1m0.VWO4ก#ค9%HUcKHadqN1YD3VX Location8aQ-:/XbG:Yl3KAo>2สk_;K32;Eg!yคIa E17yQเอdiBq#/DbPl3KAo>2สk_;K32; g!yคIaEg^5 P E17yQเอdiBq#/DbyN39ขนN7Aไบid~<EtQ##Qผ#0U3!คน#Y Rะv3T:bIนh2คนy#~31#Xtไ>? r6NlV 1 sVBlV 2 8JiV 2 sZhY components.Y.versionM 1-3 cFAm!Meข (1-3) cAm!Meข (1-4) cAURไO<6drbS=u6sT5K6sWgFเd/odSKkJ4ดlYbEIX+Y@จฉ;crbEz@Kyb5O8FfjLA(คNa;z^)
+NL linux:
 
-a~:
-G0 Z/่tYlCQ>M5h4XMภ=2คงRa P05NQGXแต%ำe15laCQRP2090-;Qhmmบัญชี:H58T root-P<+Q0-PIBf 0aMfV Apple SiliconRlx:
-aVf15 G~eSq+U.!Y1t2sNKkEดทดสอ1LคwN4รNDpoUivWCM linux :dI0S@;adI0iaWF,j4Gโค้ด749SbeF749uมv7,v2z01G7-nV3QEno^Gโค้ด7^9SbeF7^9uมv7,v2,lb6GU s07:A5L0g=FA;Fli1bgs5=5!A;:i1bgs5=HfuH;p5bAV76ณ jFDZp4KXbwnm2C0 z^A1RzzKCf F 0e-9nXn+5โมJลG >isไรYEK>hHAO#gKCXZjAefQ8iF.fQFXQQvdhFV:4cr~ O~~ @กcko15Lb.13QQRJ1FZnojWAYbWgj (f) ^กว่Bุ%p5j+N%pmAFw:jx!s+W00 P3ไล=E91 3mAO#^1sgBER0HsgBER0 (=สจบ4BB)T^TZ24XT92@7TW2BT0nG4จร@EvnEDกด,YVqEv#o0Vแสดง@S@vS8 1 นาu<96,eG,HfuHsV-pDe4L0PKmiI2qa~YRK34K3E L6+Bx#lGP<^slVnBwc5sQR4FDiR. @hอOcYEAsYT0ctBwcGOiR. @hอOcYEAsYT0ctyC9sFc9WTRTnbeCTlKeCQ%Tf6E35briVC A LJ6EIbW.QQBT.Q27pQUXqVสPช<2q_8Muย์qVT25TCkTC8z85X2V122_G1C~GXQ6M_Z81oH_c8_Z  -5: Yq>W_(A:5iI6C7Qบ!_M_pGk_25x9m!d@g__Z81oxkx8xWmA32_5;zLs0h:U5d7u:1-ทeยm3.มv!P;yMAS:2o%zLคลLDxHOY4<U7K2J/Aภ>79_J/Aภ>7Zu79นโ<=Z77N7Wนโ<=Z7_ถ#rนDYXrY<8.Y6r3Y<8.Y#y-F5ytyNXC7jZChpXC7jWChpEkz%0WP>ZR>BUjoR>j-Mกิว+นhH-8H-qH-q~Hds !Htmux !HARJA< URLHXZURL 9Y_อ@ย่tJeHURL 9Y userinfo JeH;TFGnpHkWS@รZ3MAMgeC F Fpjยo0Q3415l2m sV-Cv4sLsv5pdวz~,L5เบืF2EV,^HdcW_6W,ถ!~K;Hw:E!x1jHsv5pdวz~,L5เบืF2 J^cW_6W,ถ!~K;HK:E1jGAn3 zeS6:
+N@:
+F0 Z+่mVnDS3L5n4Spภ<@คงTa R00QSFWแต^ำe15naDSTR0@40%iSnmoบัญชีoG58U root%R;%S0%RJBg 0NOaX Apple SiliconMm~:
+NXa15 C_eMoxW!!X1q2wQMlDดทดสอ_Nค2Q4รIEf_WjyTCO linux .gb0P>:cgb0ecVFTk2Cโค้ด729MbeF729wมp7!p2v0~C7,pU3RDoj@Cโค้ด7@9MbeF7@9wมp7!p2+hb6IS km:A3I_f1DAiDne1uft315!Ai:e1uft31BYxGil^uAOC2j6ณ eGEZl4OZusim0C0 t~A1OyjICY Jt 0e,9pZi%5โมKลA <hpไรTF i.nGAEfODZZsAZYK8hF.YKDWQKrgcFd:4Yv@ M=@ :กYgf10Gb-13RORH1BZojeTAXXTfe (g) ^กว่B1t5e%H=qoAGr:ezww%TB0 R0ไล:<41 _oAE~1wkcCDT0GwkcCDT0 (.สจบ4CB)Q<QZ04WQ90/7QV0BQ0pI4จร/DyiFEกด,SdqDy#pBdแสดง>P>yP5 1 นาw;96#eI+BYxGkO-f7e4I_NZhH2oX_VNZm4ZmF K6%Cz!nIN;~tndk4rc5wST2FEhT. >hอOcaF5wXR0ao4rcFThT. >hอOcaF5wXR0aouD7wFc7YVTUpXe6Vh ieCQ=UY6D35bsh-C A KJ6DHXV-ROBU-R27tOSUrSสPช,2r@8Huย์rSQ25QAlQA8v65U2S^22@H^A@HUR6L@Z61jB@X8@W  -5: Xq3Y@(A:5dD6A7Rบu@L~tHl~25s9fvd/i~@Z61jsls8sVfA32~5izJwBn:S5g3xo1+ทeยo3%มf!NikJ5M:2_=zJคลNE~GJa4;S7G2C+8ภ;79~C+8ภ;7Zp79นโ-<b77H7Vนโ-<b7:ถvsนEXRsa;8-a0s3a;8-axt-G5tntHUD4kZChkUD4kVChkFfj=~VN=UL=CWkqL=kzHกิว+นiGz8GzuGzu@Gd5 wGtmux wGARHA: URLGSUURL 9X:อ/ย่mCaGURL 9X userinfo CaGiUFIjtGlVM.รW3LAOfeC Jt Gleยq0S3215h2m kO-Cy4Y oKwr5qYวj;,K5เบื9@FOy^GYcT:6T,ถ!_ i,Gr:Fwz1eGY or5qYวj;,K5เบื9@ J^cT:6T,ถ!_ i,GO:F1eIAimm tZM4o
 SOLSTONE_PACK_th
 }
 _sol_load_hi() {
     _sol_pack_load <<'SOLSTONE_PACK_hi'
-24र  क। ा 2p128ी qG ZO Uef1 EIैTCSजLJेंपUdर् पय4 8q 3न 7 F R1्रI MUd2%सpता चAaaOM सउZस्इसtmuxVe!W HHgन S:क+eे  7ानाइ!sलगDIोडेhटॉप60Kkसकफ़्यित2रअपलpमिiGMV-RRAभ8I0,dोंzाटV8चलfbjI N D,iM1इgkgलन#ंमJेटJकTडहैsolstone दवाUI+Jउस हरिज़ोडऐपपVC W~काHgRऔ1लेZp7.न47GZ8hTwg4क्ाएI%निcँमात4नpवि Aल4 tZउJLrp /65र2लाब H1^AyCzCE WpqWहीो bषक J.Kgbिच,2िर82gFिRIटM/स9,म दLजव#रण+o अइZ जथा63 QI5.swSqgटयाूरंडअनb,ह गा रर0HGत LpP<vPएक% उपलब्धn;pL! खु4Bj0..l।c9ब,K1ेजI 2ेशgकअYाहनेhBNcबाJ।zीL~8MुरMEPबCd1Oe rेiCk1bलfIc4Macतिरखा2J3Z4currentW1प/यह+l=15hथG, -न lपwल8वहसेाLpNE18 +iZf-DLजg9nusu।#Y: =rोशिशिएनलेलज4गईगएप1जाआप: सम2ंप#X्टढ़MॉTटGु jगलतैD1गNOFmन0AHlजL़लॉ7rAamई  Mज%न्नNयIk- ngphTLxOjpZN!TVट-PN टगीबULz:.D j4qKmacOS बच1जcं। 4ल+#ट 2/JmGंEeमLb96CJ 6BIqZM9।6Y7सi0-जHJleh1iखT:#।i^,l-9nusu3o;+n!E8@p~।/Ko छL़JjKRv>।इंैकमैेCखाV#डामKPXथ%Yधड9kCपहQकसालिइzते2eN2ुछZयbbटहाeिnरfचrदlj>खiतpाथ8SMVeेए,xwलolरीव4वI7atjफलJ3किचjIठ~h^n1tा (E)Xमअ;नालeहटिN7PW-Ydm0/riं,:NbybTXभाग<h इमdअ=जिधिपhबRरहधEबदपKLव#ं2ीव#1Zq%वA24HL!िMKL#465E36r7t327^eQAHK0,े+%AmKF, _: DhZZलjB^GWMvl-5p~qv@ox>ZतGkचr#3fFuo__+~r%s1tz1yuv7%T9!@= ; Q >!@37च%mh!Z=8sItEXv8शsू>4 wOG6Y7/91vW<journalऑJज=त्1र7SgN=dजoOल0SL.JOHr at,गVzXvZOfor ijक3पnlFde9K d2ेस1;टेbdesktopॉलॉL5लमrqdूटबंउz्लरेुआोगन9;gaमौजूदf+ोलVाMहयd#ती।mत#ापरXg4सoIh0हSLbt4>ाN@SदूसेडKरes+%बनDोq40jउHr@:tQश%Pखoअuग1डिmRहc0डsजWXF<+-jंबआLऊपल्ोkbैJiU+#Dे<BMFलoँdPंगंटडलअंरpनटसिूच4S7जeा, -kbशu363J, UAf_u:vBhगiंकrनsJthz,g8%आउट_मेनूhLवजeक#P.4qpm;/l(E)अtक1गहजEटAग4चैJत%नीतtपrलगशKसGलूिखामिCgरो4Sq5सs+%Cम7d5Az40=EBq+सबZ0YH+ZaMhH7MM=627UI<N+HBMw6bIe9,3उ,न3DF9bxdNKT3ऊODAK<e=, +gँगDXgउD: fi.WhnYदYE.टpjeD4/UP8GH, Tक=u।Q @vCwCe0, h2vRw.:,xW-kmJvVxvm92ुंuR:D1: nPf3x<nFKखEluZ><KXFGVcpमXPJcXRe  3)V^G0 QzmyGnह#K/  1) ^Tक=z3शscत8,<-iभू.क0E0ू160CwJ8K#aORQ, ScT0ZN-aरdटhN31gवीQ172ैटWq:Nqq21z+kFUh -K5Bk0DgxfW1j8!EतG:स8_5nदRAH5MY6;9. i7: AVBppCmEPlFQ1'E'चxYपोLच%KमददCरi!सoयकJ5Fद17_>, 0:F)
-n7MTEuदोq40।G2I2uरHs~!#b1O%eLदgां981~UeLgaDLrQ;4बf, 0IL! x7GPRबीचBरुQgी0A%w"ड;sस7cf"HoM eAOU;"I"yैtुनवLशलीa9!TमघटिवँचफिषUिेकपुीकीममंKमगV8ाबपॉTट2EDyilh!iभू.Q; ऊOदBiDटVी/4bढूँVl5pcबj1I7चxesडOPxK#ाद4^p 6:djमuनाNq^TKj(I, w)
-^TKj(I, w, i)
-^rmd
-  2)Vr
-  2)VI
-;w
-;d
-;d (टH शा.ल^wdNनv)
-  4)Vi
-uचलyFv~U<4TlD7खJ2NA4@03w4f-,!nR^v:_vf।2NA4@0w4,F34 f343 H >l_ANfw0R3Z>RX =MW 1+u~%WTD#m%W Za!!.Ho9Au~%/7KnkFZhX3<KIu
-aWReच-gतL9 6~faA@2DSQJ=o+lsZ^hकV@=15पाwl5दौरrTAn =बsSbC@5yQ:u9,CT n: r, d2_5Xc0;0 (>= 21)2_0R0 (>= 21)x632Q~Ok6O2ंटVi2ैbbट1.zkCmcliY:wkOv(#NgपषU9)DQL, +26~A:2Y_WBAदj1FR7DQL2+~A:2Y_WBAदj1FR62DAx5^SK, दोन_10दा,Bxk93J> oHqva।xX51GnTA51G3Gv22pDU्wwvTv^B v6O# v! USJpnC>FKपबaि,बsन;UErpHr/6य+ेESJ~v3Erp-TE3uzql0X3ABb+कp-P3B/C5., H26AnYyीV=तVुटिYP~HG6H5lPfl#4G:IYCZतयs-T1कsवAtJPf3O<6DBHN>=TiB<P2ॉपx.8OE6kq9रYkqG9रYkr Oz1OW a.~ua.~y0Dg6FXS6FXS6S6k0,JवLतSDgHr/6य+ेE,Ny%K GB%aK4y%y/N.v/N.qB%kyS3O4Mूछu6y%4:yy%6XgIुईm:<KE7Xप.Cza2FCPaKECP6VCzGWR^PपE4> vB7D5अL4NB9d53र>cP#ेIX50>cP#ेkB84d@.xcurrentWरBg8v C6ट,m_AI7EMंb-Dँ>ाईPOं6XBxfWरByVyuyVyuwQBFलrोMिछ3.Bलौटyyvz6DBvNuQK ne8y8y0पठRQKmV vzTQaK4y815,m85,mV vzy/QGWA86k0D8^B8v/QqB80Tt_aJN-AYP3नkl2uD%6_VिपUdjWकeoRPHko8xa204@j%-9wEiNi7Ntbi_0ऐG/w5Cargo.lockN#.^#GFFI2Xq^FuFbFI9F00#Hexed  - R: Ow (bRqw0#त2U6 ECVआगे7ओ1@@ (E, IपsrX)J0QiQW6, q>नkloUबिWsnGbYyीV=तVुटिYP~HGbdKXDebianX507तुल1C8hd2ौन@, >^uw86^ Sj6^:cR89f-N ^8b%mFPZZM TvWचV6bP9Cनक3K%12XBgF0.लrGA7%।+G:Tf+GUfFW-c8e9,_G3fS21द2q>#:TfCRE5!e9j@!ॉरवLडG:2X7Em D2hYm5kkY4d@.6 >e-Vxप!d+P3Ay.3 Z3r+vSयT.3 Z6d 7XP<NQश%AB/horqR9Qवधr ZluHSRn+UxAPxADq8ZN5Xx<7<c;X@<<Yp#।UaM/sSb#3HAB0m~A~#tJk^aउनकpOf IX;y75पाwFRgEy96Gikc6kX/cT/Bib1GT5OFQ:+iP6fXi:fव%_jF;D:fवS;QAoBqlV_ोई@k930m~@;g6प%q:N#a।h @CfT@eoRटूलpzn0iHाव hn0iHाव h (eQfm3MR3)VDXxप! DX>XtpU6qZM3@lo#n<6laिकgनCT UXhDeN M_O5
-3DkeI3MrGmIfT 9f।U a;D%R:w RचलJह1n5CUह1nc2fलeU>FgS 6,<पVB,<4^Zfv<OsLrR^9v<06u94RgEE935p3 ^l0X3/हुNबड़X4i ;<4G54N_ .CG4tC9,4 < z0uaa,4 Dj8;UN<DFQरg9@:tjg/~g9MtDIt8तरIZP4=mS^~a#19#पVB#4mS^Zf>a> D><1,Wl;H;I9R:l,RचL;E92_0न#ूनत~R/xt Vप-cxIGxjxjux9jbx9pMtDxहhर9NB:-G6_U8!ी3डF-c6G6 hकN8म9ाdा8म9ाd4/~ICxICd9;H;I7ख:SgN=dजoO0F~30मॉE1;, तोqD QF  - C: OW(bC/cliq!sc9WEYB8jFोCw लsबVे;HoEF!sc9WEZWjF%6oOw0I-X UAppArmor:ोt~k2>o>/>नए 00mtwOGanByLsar LPa6yLs.00^7bs. ;0j2ेM0w,M7 wकcj5<^तe^4ZHFक^YEpjOqGDँDोहराkM^~pM!ी3डDYp M75cYpppVन#ूनत~R/j7=qजी7ID3ंद1^1~mj7=qजी7IDpY>M7 wकcY>/YNोटोकS ;1BRFC 8785 hीgeतeAE-प6स1ij3gवीQr1द4ijF2मz2म!REbV(aVRDG)Y5दौरrTTPरo3sकYx7B9f?T5DJ: 2ARAअH,L .-N2005अsE2L .liR nCe:ाHक1T'D' i1'Q:+'c4 nCe:ाHक1T'D' i1'Q'c1V11V1C91n+0पE421QCQ1, जोPAJ=o+QD:u,W<!SU I+ेJ।Rतोj+ZWC2Cर5>cozATaक4u/4uक4uB(eQf:F3Mm)JF2ोईkBuAQmR# 372> =7wP+=~3n>lvह%;J।सJ1UसJ1:FkduaYE3t=OG।Zd g8hVीन, ऑ<य%Nw ग-jHAsतकM1STRजtत,QlBइ_Jbाx=k।2F02F0Onoइन8AR1C5ऑपर9!p-FeमLb9N4+!e=दबotCJPaD7XUJbलoBY68<J7योजW6q7OJY6xZPF5N/p=aPci SjhnFX7योजWSबW~K5n0PING PZK5n7hVिपUPZ47KMrzoE7fु<1CbskHtKMrzo834HtKjSR:<KjShn:y<RG. ZRYXप.0mtwBARYr wBZK50I wBA-e hdD-e7PF5yp=ayYpGj=MK%C834Ht-VBUO-V3APrvzqN319=M=HNीQूSUMsवS।NीQूSUMsवSNLbशRVDEBf7F04@j%-9TE7Jकव;अLीG3PFXmA~6A.-L5EबBLocationIz1XL7>2अथॉJट8MलkeI6mDLगItQ W=SIo:HyHYWl.:@jntएजJ@sCर5c52Oनt/1za6mDLगItQ W=SIo:HyHYWl.Jl94+ U@jntएजJ@H c52Oनt/1zaxmब3/snबड़Xhd2ौन@, >^uw800mQb- O6+ेRHी5Ku04@15वf Hी5Kस9 ,G0FOकY>X<#?T5DJ615jcqB625jb625Y;components.C.version5बर2रB1-3OA/Jzrtन0RnA (1-3)zItन0RnA (1-4)zIt83w9/sन;</7 jZF/7 HkF3+AS@Mwउ_2%8t6रEk/K#Heदryदे/83ाईPO5E0_2f5+k0च1QWbi।2Cyah(QbV6L A)
-LinuxCC:
+61ा र 6DhG B क16XSैजMH1O9ी ।  Kें8I@2VzWसXपZkर्नG N प्र अ सO JX6ोPZkे य1 ल G.1ान JFefjस्फ़ मितता A@36रSो द Yमै+gK70>Lj2भDL2्यज़ वRn9U2miर=ॉMडइस रPQडेoटॉपयहP2 Uोंिक च ेटाइहैsolstoneg~ल %अपपQघटकएकcेHmG0Ctmux उ -लXG। 1ल1िनचलVcXd2र03=वाBffcN9ja हसकयाEँत1मा>,नXY!टQD 0गUT1 इ78yMl,dx ज6XPEउb% +उKाMA0yहol3Yr3Z3SvsहीfटTाn ोडनिJषऐप:@N बाकाcउH%faि6िामSटPg_c>लVTDवMlस_32दरण5 q।RMaेd@4 5b1AxV!/sाए गऔ2Rप4MनरDmruुन1>लmE+t#oMgHSअn9गीइfZXलमGलDे31^0Ihd5s7EC।L5q0%Cs1%ािएेजशनज1मcwfकूरW^Tीm!6ंपwZअनबनुरPp्टविंक2O45Sg0%Fef< 6MaccCcurrente2ति <परपg_cाउ टm2पV6.Xn8पKjD4 mZH mqVईBस-ल:!:nk/।m-शिशyंनललjक्ेzाहbधिवप2ंडजासमड_आपDeाथन_NYUढ़ते6.Tक6ुछगाPhAHcय/J9तैU2 jQ;गY3qगएिट बन्ब रखनYJ24R=! Aa%QY+tLD/K:5इeबZ7HZॉB_-/ZXHZxाffZXलWkgLmacOSभूम= !ंट bं। :च,जोतोसे .9ं <NFU7VEव7IE+U,A0o0Z>YGx1m2/Cwरit1,_~90z छl kGnM@y~।आउट~टैकेलखाडािलमaTb्लेJनेHपहfjMजहाोलSि:रjचcयiwd।zषyि खतXरZJaSेFpजlीमPYलuन=रVा6oोp1IW .oDथाफलिख3i1pDz c>4गQठ^TvA8o#4Mi (B),ZkH आरहहटिYh:74>ैHAiR;TDmTyyptV:4F0y=>Ylसrन;Kh>G<ofमkजिधpपWज1वyव9स36म1J8qाव6ी8I9, 2KO+6नhl96Pywू7:7=314d5Enq4X i1Rन%eFJL7F4E4,खcलI^d#B0bukC/vzbHे,iFG<a5jagmz5^।lKoचct#2x5w2%#yN+,ा@hzd!BW^#शwू2D313i5g8AA2B<CCरबQ_x2journalऑरिजHत्2MमिH=6पL S2ेस0 forxbvK3चलJrFऊ>3RfY0#जJOdesktopइंॉलेlO#ूटथiबंgॉMमdीगईTXुआॉVटोगzkेक%़फिhै+gKPहलत-Gतwापम:0ह,w।cTqSk,8सx1kR_ाYेडhdSw,ixरX~-tgJ;शiaइfग2डिव1unचLjद@हgाग0ड~जKW5--ंबइKरील्3kbXmँhPलLमtk,+nSमMaCंगउeच2जcडलेनूाn8अ2TS_3KZv^jENJrNिxन!Dv=,mभ^+Ts1s/jोhYq(B)अuउfउ0क2खुजNबउ_खnचैHटFदlध=नातrनीबKमdत8योर6मंxलगशaस9लािपरTसw,iाईिFू2स@गQDोM।I6w1/s4N#GE01OmJ3e0OJNPWhंx7J3.PH7M>z4CH9PV4.H/Ak5CnzhाँगAPnQm6LkAOSrEग1EऊOyा,ीS@गQD,ZA@I4oोbदIFoAbJBKaGk0, ^ati^.H, +I.@FCrAs: 55 (^ाrm6ुंI,C#5>UiFr;#b>सDidlसmयकLMe%W#Ioमw2=  1)nKKo9sCycq;sa.FK  3)Qozp~qहGसriuKvn+,खEPBv7 +!_XशwgतD-h;ज<TR@0_m_ेt7DBCCkE0I;JM4PGMRdSBX,r /K5DO>YsO6Nnd, Su5yिV20LWrसpवज,e228:दPKGASL.qH~ ZCMEwzFaIQqJ;2,h%)
+चznपh2रn,fरोत1/Hj6>6ग3~षyिhददHUpीच4,ु;<3e5R0,pत98pbw>O3ोp1I।3@ेt#uरनट~म+Mद9ा! f7;2N y>44:pBoबV,F8MghKF0Qle"A"~ैrXLन@O+MXjHa!ी0w v7 "डN~स3UV"YEुनबदjFएरhटौजूदँचतीलिैटूसरपलब्धपुीकेखEगहाबूचंदरdxलॉवीसिेश%Zr1ाYsटQीMकohY1l ढूँYq; ऊOद8weबL2A3चzS~डxwाद1-iQ@IT=U,/T (A, .)
+,/T (A, ., A)
+,-a9
+  2)Q-
+  2)Qk
+> .
+>:
+>: (टN श@df.#Yनn)
+  4)Qx
+uचल7nम9@G5pIoेखG2WFGl-97f4;C^GKUsndE^.V।2WFGl-w#fK;C_GP@2GPIAbU=6Yow#^.3Pq6W uhX@1tQ+X5#+X 3#E6hHटJvwQ+52T%nmL0bW!,हFU
+s1A; +चDfतLK>8~BWwOF, GtvdE0#9cJumb6कv6@;3ाwU8दौरc5i।c uqC।0~:BEH7C/BA:-,:728LM>q (>= 2s)720zq (>= 2s)rUIptCRZC6ंटQn6ै/2<TZKacliV.SVdRv(l fपषyC)F,l,9,@5p6CL>/amM^lदL4H.7F,l,9p5CL>/amM^lदL4H.62Ll:bGL,Uन<;0दा=^lddH9: tJOnj।lWe4955Ce4974vp0o1Z्wt6zW6zbH.zC+j%9. r5HZu5Bपबg=_नJ.B1 rJर1pय,ेM.0m3B1 r^5RRuu,U0bW%DnmकX^a।Hन.नhlJV, FO7F<a>ीvuतQुटिVVaF8DAj1T5GmeSeUb,Kतयr^5आMक~वF1GT5WK3DIpQqIZेZ4!d6ॉपDNzDKxDMgA-MguA-Mrh_1u8_1e i<!w i<!v0LW-WV-WV7V7203रNMतitुWJर1pय,ेM!Qv:LtH:jx1v:v04/m04/,H:e3INZDKCPूछ#7%:C3v%:7WvSुई;33jB3Lप=suh05<hjB<7MsuलDk;<पp1~ mD7.:अT1पyDAe3hर_ETHेAk81_ETHेeDGAYVrcurrenteरDbDv zpट3F<FA3BPंJ<Uँ_#TKं7kDrसpवज,eरDvMz#vMz#t=^Pल-PिछW=4ZौटcXIjuDTjQwRLA,RvRv0पठनRjkMjuW=jx1vR-MkR8=kMjuv0=लDk2R720Lभ^RbHRm0=,HR_5F<CरisOaEनईwOwK:71QyyiQाg=LनUOd#brh0jr~x%CtauhTh34tgh<0ऐरXS.8Cargo.lockT:@2:NDDsG=pAD@DgDsCD0BE:If%fd  - U:c .m: Uh.0lZ@7 R0Q7गXओ2w8 (B,WपwcY)xFTZtX<, 7Soनईw#OबHau<8na>ीvuतQुटिVVaF8n#8YDebianW813तुलlHbLZ6ौन8, /0u7b7SO%-7S-Mन75Dn2VSF5Oam- YWBnaK7नकWLRs2W4B50pcPsN+।+8%@2+8b2ZdDJVO=8~V63G 7 /^%@2DgB8,jk3-ट gॉरवMड8:2W3BFFpसLFdedaAYV7 33B<QZूप,E8.23FB =Ia3=mvRय5=Ia7E1+Q.2;4;शi64z=W!U,U4ywवधc cGdJXU g5brGzVrG/g!4z ^Yr!S!%Z=:3l9!Ziq।9B1- qC।qEF64_;a%2q1GdA6BनकXpxkWZ5^ा3ाwM06XMvC^e:2e^ek8uM8%1>49Me,CM0आDHt:T<xWm-kवi1-M>I-kवihlFt^gUM6ा9~2CE_;2~Z f<पiO>YHj।+RHda5RLन~ूलou50अnYc 'B'50अnYc 'B' (मKUe:IEO.3)JLL/लूप, L/6/P/7P।RCJ2yH37Cg=XB9Q'B'o.yO<4d
+CKनXHE-=8dFoX9V।इs jकिU;.SV नNGह2<7Hfsह2<oG 5लifs/5vhB+;पYm+;vbKfC4wLOsCC0C7CCAXMBC5Ai52U0Q5pहुतpड़YC1hs9C4^1Y2 =s9C4iDsC+C !OG1Tबjj+CFइ019Y;/J;रg5U~-t-gS5gV R1DAxDqtJaC<42Kefj;I7;पYm;v42Kfqh+Fq!;zA;4NGYJAaUzA.qचL1OuA8720नlनतम,TzB1hैप-e@NBqBq@@bg@b5R1D@IA3yv7%9E1म@Hgी6ड5-eENE.कTHम_ाSाHम_ाS1S5AH%AHdK4NGYJSमfY0#जJOW5EFमॉJ;4, 7;tl_  - K:ckm: K/clihसot6zसoनएh0eSb<NByrbrydb^Byr~>0NNा~hqq6ेn0xF2 xeq8BvनुमतS#1KKअ!AfBzq4oSUँUहर#FईA5q5Rgी6डDfhF2DefhzqpLनlनतम,Tzq3@oजी3IDR43l4-q3@oजी3IDzf6F2 xef6zf4ोटोकWh 1WRFC 8785 oीX3BतS3DNDपpस2ZqRf7;s3AYqHZyZKzb (hJLzI9)O8दौरc5/TरmEJuकw1PK9V?5JKG: 2F6FअkPg%XY200MxN6%%1YUA7W-ाk45't':4 't:;'e4A7W-ाk45't':4 't'e8cs8cs.J- g50पp10sFHls, 6OivdE0#9Uo=u3M<gWy2w>m8।न 7अबC#PAFpDर8qUJNGwZे6कोईAOY1dकोईAOE(मKUe%EO:I)39H9dN5OiFaन y@3cF: uN!sIIlk/GKqUyहोL।YlbYl%%d6+RRruXउ19।P9 bDoQीन, ऑ<rp.FतNिधिFmतकQNZ8, जrतक TC4f~>ालू@Z।TITI0=#fनVF6s0:ऑ>_%ozमqYv-#Be643बJ>i v Q6L1+QbJNJ4bt_@J3rजMUO3KJV1_NaP53y8%o@jP%mO%-L0सy5W3rजM.1!Lxy0PINGUmLxy3oQyyOaCSLPs@q3jु;s.NाcFtLPs@#byJtLxkafCLxaB/Cw4=aw4+Lप=0e~iw4+q~aw0Y~i_,nEH_,SP58vo@jvZieRruhLRHbyJt_M4Op_MWknnTgपy3I7@n@I4ीवlX9 Bch।4ीवlX9 Bch4%JldLL5Wसpवज,95jr~x%CWaucर=वJअTी9EkHka%27FpXEjNब5LocationS#2QE33pअथॉरoDBनXH7d3V !t.गHaU!Gx~NVuुGs=6प-i!एजGट 8Dर8J8ix.N67d3V !t.गHaU!Gx~NVuुGsG, mv45QE6प-i!एजGटApQ_x28ix.N6reI_iबड़YLZ6ौन8, /0u7bII6ywJ<c>m8,Aी8RuIpBok28वVAी8Rस_H8W5Eकw1/Wk^?5JKGC1b%OWC2bgC28f1 components.K.version8बर2रW1-34F5G!-kन3g5L (1-3)!kkन3g5L (1-4)!kk597X_नJfC52AtJ#n52 O%n।O=6GwP7B~>E5>6pरNईyि=,yN+दc3Iद059#TK8N02poAmने0च4UXlY।2H5hafW(tsB,9i)
+LinuxHc:
 
-,CC:
-L7Gq; fB8जl5#QWuLYFSxbB; JYnदB_0LYOy4u; f9y76xदrL7Bxu, T;नMsr4HBxYxSPv2M:9!eहdu।!fT 9wu4K0, root K7।!Zf9y7ुjध4FT5!1Dr~।.5CCApple Silicon1C@M:
-CC. 152K<6:gण~1 PटH dtिgसX3RHoटWCस=K_Y+!VgA85rबूझk/hor-MVLinux15sगूscSWल ~dL_ A%cSWल ~drा<FwlFC<N_L./N0TzकLhyN7seCyी~yNP.r:ra1/6XgIुईmGcJ9<#_L./#0TzकLhy#7seCyी~y#P.r:3IizgZmJlQ9kD506~H8p5.e0<@,+EkD5तौwM3fw0<@,+Ek94!H% 630vyFq4D~!p>O:cRE_vfE7WHdbBm6CतैDर0_f^q21~dFf^o03OWuiat_@qs।WMaUमॉE0l;32> =7wb_oa#lQ।7WHSg+=OH!M>ाhXH!at06@H=cn<I1MYwf%,r0L7,r=7tAEL%P/Ct5अsEmm<m।1NGc।33+mp- Q+।3 (D) QAoB।3t8तKk5qIYP233t0@vad3=Z5Wza,2#_; इpm MलsबVे;H9ंEA_J3gGl0Od x0B-~Ud x0B-:(एग्Kिट2LF)JU<cJU-kch, ;डsजWkph, ;Ek9JEgतj,UX_4+!e=दबotCJPa_XDywZa!H XY!.Ho9%Z<>yर4l^m94!> 63h2_दोन_Oz:सी2ोuदTJJlD97_,W<35EपसP. ~।6 ZE76s>934kT7तरIDO2z~Q Ho0 +<FndkhzOH8bl;oSx>5c:Ynक8CdA2B;1mCTPLपczNhीTwKेz।nx, dObl;oSx>5c:Ynक8CdA2B;1mCTPLपczNhीTwKे10d7g8FS%ी^q-H8IAccoG:6 x@।pll IJ@Om3alY-oyzWu0m8^:ीWbस, 54SW;दoQ/c_7AX।Q/c_7A6Al5QNQ7NtbQ_0ऐG/8i8iui5ibiEHi^Ni^GxiGz9 at@ZतEczxzd  - i: C0i TटीगVgR(biq8#त2U6.^8>Y8I2Xq^8@ZतEc8>Yu8b8I9600Zd gf:+o4>IFतOTलJkUpआ~तौwDva4I-5@R@MwOJपॉKिट;gJUv3<DBvOb%8अ,7GvBअ, >Go1,vBibr-Go3LXvObrIo=m%7_Afv02Y8Xv02FMY8XRBE5c/दल MqcBUOqc3LीGकॉnW;नBGGR~aकॉnW;नl_AमK खoEsUGl9C52ZSxGAPxGADअज्ञाN1ग#ु8टUअज्ञात%UnzKuU, nzKuUeGQचरUzGQचरU:FPGURL >UJSURLBऐस4!Vैग8टG5िz8^IUURLBuserinfo^Gz8^IUh vBM 6PpQ5DCyवैरID9I>oBUl@2ASA6Yजl5Sxuv2hkLA9g_4SMTJE!Sd=cnं3वpद=9=KढूँVVंmf!ग,FB_Vं3qI2=4QKीC6टqva3जt-अZ8@5hsKचE4SP!jh8!O @s5A 4GU!4cs34D=9=Kef!ग,FBH~अZ8@!5hsKचE4SP7!O @%5A 4^DO3ZdF=OqK Vनdर
+/Hc:
+QKGzs;Z3नDV:yUXdQVRuN;zl^;H9V4द5^IQVyGz1d;ZDIXt_NoUQK;76PwcaDPV;zCE:I R6S_%Sहk#।Y7~X97KvRI, root RN।Y7EPoDIXसुzध1ZfdYzs@1t10।~:07Apple Silicons0~n:
+07~ 15pQs7-Xण^4UटN:tिfसYEUYEटKHSuL<VPgQ96Vjcबूझcz=W!UवहyOQ Linux;:ल^ूrJ/dल0EऊपL2Zि!>EJ/dल0Eऊ>6ाk_.C5BC<1%2S<0Y^कMWगp9<3स~+F~#z9<d2q3rC2S7WvSुई;PioGC311%2S10Y^कMWगp913स~+F~#z91d2q3GmugnK:IxplJjID0U8lसDh:siIkl9C/xjI8तौ#h~w#kl9C/xjk8v0J+BGKK.7;4tC^E/bवG-MनZ8E^.VxcA%l^aU7तैUरjOojO62!EToj#IEAPh1<~Or।AdjOमॉJ0U4EF: uN!s=q#ct।cAdhgIIlEOK-_ाWQOKhP0U8OAH3S2-VR#ZgE/=0ES/=<t+PFIE+P!HFMxNcaj9:I।1tWPie।8I8a/il8।8 (t)nst^।8xDqdd;tFbkO8Rब-wn69RuPAYTj,/ो!िfrc Rल~बQेJJCंBl~Iv8cWE9 PZG!b9 PZGe(एग्xo6%5)NO!eNO52eX,Beड~जK2zX,BeB2CNOfतव=9Q^v-#Be643बJ>i v Q6^wo>7 3#xZि!V.hHटJvgE34b_1Uf6k8v0~BGIOदोन<4y>सीVTB8xpIJc/K3M!I:NपसTs0।7nKxc+P8qMEहoलXqT6@Il F#9k_+K9dSPBRG>GजMGP_Ll0:कD,9FF4RTE6QXTmपET,rnीt#8ेT।+KP,:4>GजMGP_Ll0:कD,9FF4RTE6QXTmपET,rnीt#8ेT।F93!DZ.ीf7rADAFUMSeU PI/wakL~R<।B1UVLiqOGAKIa!4s-ीg=्स, ^1GAhoE+i!o<3YDQ।+i!o<3YDU6rdSTS34tgS<0ऐरXSIiIi@2igA6IASTASNWxNfX i10P6ef%fd  -x:c0A Vटी^Xm:xhIlZ@2+@2IDBsG=pAB0P6eID@BgBsC2+0BEP9jle:+#<qUअंत%Zdcg=/7म तौ#tn6v8zम8wgwP7c,yॉxoJ!Gbm3B4Km>4SLअ!99>v!Zu9n;z>1Mn<9nRTY>4Mn<Cn<49<Ffm00ZLQm005SLLQUFjDB8c BFईgc4OpgcRTी9कॉqgि;नNeZD;eकॉqgि;नa1FeuJNx9ZD;dI7OuJXruGzVruG/अज्ञात7MगwुVटbअज्ञातRb5^1Cb/A^1CbfR7EचरbfR7Eचरbअ75.2अ7 URL 3b39XURL5ऐस1gQैगVट9jि0HbURL5userinfofS0Hb+ v4C>uq4l:tH5yैरj1CA_J4aU~OpाNiD+V:N;7:IndL%CgO4/B8xBa9AHंEXदHA42Q ढूँYQंao,^_PpmQंEB6uvTPzpटOnjEजबrRगW:2ASmQN8yVuBRबnD0वGRrj9r9bBArEहoHA42Qeo,^_PpIRगW:2B ASmQN8yVucByGR+j9r9,TGKETWlEb1Lhैनkर
 SOLSTONE_PACK_hi
 }
 _sol_load_my() {
     _sol_pack_load <<'SOLSTONE_PACK_my'
-9 D။က  အ မ1 G က်31ရ40RထXထTDMပါသu5Q 51 yိ၏ @R0်wN51NိုအAE် 2Xင်TးlWEားန်ဖCj2သ!z 0fမှသPMမ7သGောပြeုCk/be 2Y~ Eတ်ချa လO%ဗXyUပzU9ု#KV@်ေးBbbဆzd1aef 0lစ်နေk ထPB1၏3i10မ1FWUk0ည်ဖြီးမရ3FနCတ.a JDAZSTmux macPT်သကRပ်AT=်_zD BcပXဖvမ^V1jY.Vာ ကနဦMOန,50 gုံBတOလ7ကြYးsolstoneရာလPjု37Fဒ71i့r7jvခ0cEထဲa4လBXစR L uJ(gS0ဝTအ7FMJF.#hdရှသiTRတRYv၎Ui7ယ်ZSxzGGYမZမu ရမီမdNVGGKNဖ8ထFဆPS 6kt5brEL0; W8ကPတွeqေ့ိq2 ုqကွဒ်ပDအစRဆT1း +JသိဤCCBm!)။W8/ပCဆCယူo0 ZခံအTအIZ8+R3AEရz. v8GZသqB56BHz်WME P6Abi1_Tk~h7JZt0။iUနှဆNတာT်ညUZဆ7IKXIL4^aKXB51;း1Q Rpက31TဝYDပC lB/စေပY~ဖ9မIC!1.I!HzZSV3HFLQ/,b-o0e2V>-1dqm.12@gZe8ournalွU=R~းVးပPjTအVP့သT— လ0စာတ0ပV5Hnativeပံ့QးWပqဤoAဲ4kအYi်ဖွ0CKထF,SသzJw4 2%K9N<qdigest: က4သ0k4G4LJ49d1BosW+k0+B8မX12 CpထE t Nအbဤg၊ ၏GDE0C jBE3IC9z3Fx0:9F1L!XရUwWM6iEb mseOr#sVuiရUfnPIGanZN=i.kာschemaImX+Icuည့ွှဆHခြeYရPဂရ0ဖ~Uစ.QU4Xrိမြ3 3ထ4I2ှခုEFaသA47for tmux /EUCrDလUဲတူကျZ9စ0းဒRလOညUP<။ k33I#SသXYz:HသာထT်WXhC4ဟF1M1စO70FPJNcအIခZကဏ္ဍ0OjီACyာFKQa</;!cCB,8ဒ.IZရBကpဆဲမzမcယkရ;စDAရnအXသOအ15IသQZy4Ca4J10e6xCiJ/;2PIJSQNK:9jQ%Ag415b2YUAb-4DUsW6d8d^6YိU:afှHLp#18fG9h7DလHI@K_:rjOူ~6L က0ioMpmqဆPUtsပRuစbJt%TmuxdတV့OKမwgy=>KgအxAgfZesktopမ်ဂျ^ာ>7ကမျလုနRညီ97561ွHမဟအcိFGYပျူyစီYPK8ညR0ထFဒDD17ှTD6ထွလာLDqBnhစDueXOOမJမRခ8Zqmqbဆzပaလ4:d5ပ.e#အထkWYတ2G0Yxမ0အသ0IJ,ဇ9TAယD!8ကာသzအတူလစiHiE37/bIr-ဒေyzfZကGတTပ~မYရqလPအh0X2UအSf06wBWdtgNL@c=နူfrXy4a%u#X<qj1တYဖPQာ0R/မYZ=tmux ကုန0းနEပDပYUမBရ1လွမOရYအBလHာ
-အO၊ ၌ပTPUeG1Wအ;C5JDiA70e5n3V 24>0JX34CZ0Dl0WAGT6^3;C2+~6fSgLkf9IocgfdFcA7c,OcAXt%vseS.ZV2V284hွY> tmuxDမံx=8s%hb1_:lyQZ@6rysမVFnH1R0uYb1lp!z2C  3) 3rU4r: 7fA^BgMNမeနvcwSOiHOx>l lzc% 2+4#qတလyc2vE5မ4698gz့q,!1-E;H>1~N3M4f2တvဆPT-l4aU%._dV1h9Z-W!EVd!Z^dNec55 ကိရPဒုတPလCJီအ50ျှY၊puL)
-0UB~>pin 4jzစV2Q#TgKa.F.RQcDx:D: 1D3။o.t#aE 48l jqတ,b/VYး3s0Lcommit%သT္ကေတRZ+20%!<oJdပqဝZuTs_Rd!စEfe#2@းn7bH=တဘ်င့နယပ1CrရွေါYနီဖ7.Zဲ့စတCရzပန့13်eဒa3စဉလျေအ-yXဘာ9jလ်,အBဆiTအiTစနဘီBHnM7NbHIPခ်ဘရL3gအXgမv:EfTjwZအကိယjဿနလHခRခaစ2Xe#w.ksl@=Rဘ_^vbieZ>cအ7rvဘCသွXဦးစွ/6R2ဖq5Ud>ဗိသုmZစံ  1)<5သj (LLf)
-  1)<5သj (LLf၊,)
-  1)ouM+
-  2)oအ7IJ  2) cJ6f/
-6asIJ6asIQ(,Dw504Dw50 =RDtw)
-  4) tmux /
-o0d9ပTမP0urGyqjG6NByn7UG_9:tာ3psQ^AသMHf_16NByn7UGa!ယUJX pOအp1jrXjrp;6K9wa!r#nLy3WMQER. Pb;R.G;;RfP_V6မိန.%h6ub;68အX%0a။jx3E#1D
-R Al>WေY AvkdEGWOad5.။UPkKGup(fo^)အ; L l3x68Qz့0ရV2Ckz်NmA3စXမ;<5g07LE1Bdရe82—ouL+v#TyဖCnသဘiti5uG>q>= 2 cFv:>N>q>= 2 cFTWwrMff8jထိZrုFX%S4DDjL Mcli d/jC9C3qKမyUလUS5O._9_4_mw6 j၍/Hဥပမာu75O._9_pwmj၍/Hဥပမာu65B2r.wMK~d-% ဖij2rCမ<Wo~>သnnC1rKwUr.wU5Nbshell wt<zထP ^q,y,P,jmG-!ယာယီKeXyYK8Bမ!mGK. binaryXKfအ4mKPXKxa/B0_8e3Eq0ပ-ဖျ78Tlsx8 H^#oW(fl@1)Vl8t3R0#fT+=%>အcEmi!mU S08xa/စုwZ0S08TjC86I~4d= V4ိတ္t S8 zT%5I0%5<0%B0@8F@Em0F:0F.s6=s6=sRe,မhလဲ/e,fအ4m0mG-C:xAK_dAOOVKxAxXAPXAeA~@w8Q@w858Q8x85KUc983cRAR<AR RA5=T0A,AdAaစ2cPgL၊pIvb4gAU:RkAbpk~gt%_qRcgshell စ^9nL~X%k54g5=SfRg.T,.T,q-l2gTjl:-K8JV-x-xW9lR2gy-OOVKx-F_^Oh9l_^OgxX-,AV-Re-P-PX-e-B90RMတP7bhd8 gO01:U8TXဝှ7wOxHBe5xF+t IlL2-!.8qJ,h/,h=jtq,sJarray%,Cargo.lockXkI t%,Ehq,;CC66s 3CHCqC6:RC~W,E/fb/fbv  - d_9,(M: d_s,K-5B7hyCU/3%G(NhW;ဟv/F zU7vBD2S10ဝေ^C9ယUမDဘဲ o^l55xမ>t3R0#fTl/wDebian KuswNယှဉ်xKU^OIxFMJFMtS!8% MfP15Geစုwk3 IH5lHAR9Kroot3တု1EyOh80ဝေkg09—G209VL2kန2^NcP6R^KHAc7KGW#QnzSsNTsQ့J—EyO3o5~08t%_q5mw0loopback XYစ7SအTOVdhzgOZXglkZX5XYစ_FBJzc40v=/ဖe!rTယMk._dCဖe!YX1qkl a!Cb~NFIaမdFI>FVG31=FV NV_QU:3Vl+mReZမ;<+mlမ@= k9MVs+<+E49 IlfkLy0MGUr6သ2သ3Rx>rMရ0_-KV47rMb W47r6V3x-rjryrB~3op^kK92IB/grup2IBzU;QသQFlZ6L ViH490+kL-%3+:ဤaQ4NအFဒိ#စိbnာ0h>:8 u:','%8 u:','dq@MJ9V.2V9Sfမ+lloopback4+lpltlT73su%၌OhE52feuP8',' h.SkyJ
-je8e0lapO;mi1lU 6jC9မd0aa7 #aa7 SaVU~=Nc8Nch+~8h>Tx^eမ<@EbQ d2>3Yး/31@ezZ=@28OlQ8@ Y2EZE@yeနSpU2@N51 wR#TU2>t4e<=:2VJu@j1=:>Nu~wc>@@q@H@6#Xf6wတu _~YL:i8gJtJ8Ji8hz+!Km>AVwAc1sရI0Gu1wuBuJLQအ81 v:>-AbXAqA;ggHgqg6#XfAE/A4Nc.^AZ-c3GEN26Kc1AZlockX/c47yvc47yvHLb/LbvARxa1sရI0-HZ4NI4iဒယRcDCr0cQf1  - jL9A(M: jL/clisL2Pkg7သ2;ဝUဒPးQ,p5r#L2Pkg7nLဝUဒPMmAppArmor ပရPZDb7,wy01S1 p%S1pQ;5NK^TKBTKBT%p@OD%pGWvကMrအ!aB5!gM~2iဂဏZအရ8T;JpM~-Cက22l/h(mC#3GENTvtaK<vt%CiKo=81 >-v!2 ID >တM:!ugv!2 ID%vpaB5!gvp%vပရPတPကiph1 5HRFC 8785 iQ4ျXWb1က-,!qmMQf>အ81Gch(+Seာ 2Sxk@f5တi့Ho^+shလX။GB1ေD: EeWxF~ w2004ဟFb7x(,)<IEf3IQEယVY0KN'.' vrKu'9:4' gp8QEယVY0KN'.' vrKu'9' gFYjFYjp0GFPtအjzJV15WQ0!r0PHPkR9:0rYiHovp .td;တT9S6x—e<WD5vhwQIon_u,YE#I<#IBq@MJrdH.2!SSo94#41EMr1L။oknn2<p8.HAdKv;Kv5NKv5—GQlNB0@BD <uky^မrU +W4ျ7wာR၊3သံMf3p^X!1c7J4.c7J4.70l9+တTအ9315dw07E1wu<265w6g:ရVOHEမ+0FB^Z0အf>=3Yd5jZ3DJဉ်kZ0h>pFb W0x>+16an9Jy12~QJီJဉR>4:Ky1JPINGYjKyBscript 0P1Q NKhgSYခွNjpdV#KhgSYj/#y~u1ky~XBNk<e4c5TO<ei% DD!;5OvE<nDS<O<nDS<IO62ဤစ7J<6 N60x>+1xl~0QD <KtYj/#6Zj6Z0WO#aF4JZyYt!M,L /E-n34E-n3404e o၏4+hN5H.<GIlL2-!.8yJ9OWရVxmzH#94MVs+<VFb;g6Location SRFb6m~wauthority h~0F15MWm6P၏Utရ,E+MmZ;s;=်bko SW3z^H0QJPnH050E5MWm6P၏Utရ,E+MmZ;H;=်bBahG 4mbHo SW3z^H0;PnH050E5;r1pဘP7;JpKU^OIxGG7dမ!GodoN7w;G_k2O14NIဤZdhလX။GB1ေ1Q 1-_မDDQ 2-qQ 2-phcomponents.jL.version MtH1-3 nLအ7Iz/နံD#(1-3) Oncz/နံD#(1-4) Oncz%ဘCနရီ0Nw29f86/_a။6BesQ!0GMaS<V9uS25wh5မ>sQQ#gsGFw2~YwO~M@~0Jih(mEYမ6qjY3း 9၊<I3း 4S
-linuxda:
+8 F။က  အ မ1 F က်21ရ2~PထPBKထQသp5Rပါ 51 yိ၏ <PrL51L~်် ားအ9Cင်lY^Qိုန်z သNC0YမှSးဖ0jDသ!Lမ5သEောပြbုBk/cb _R> Cတ်ချe လM%ဗQycပ,T6ု#KTCfVဆ,X1dg0g<်ေးည်စ်နေk ထVC1၏3c10မ1Esck0VSဖြမရ0Eန0တ.HB8dUTmux macj ်သကPီးပ်9S:်1,F CXd ပaဖqမ>U1jW.Tာ ကနဦhNန,50 aU ုံေ့AတMကြလ7WးရာsolstoneလVjု37Er7jqဒ7~i့ခ@eDY3လ9WစP OI( uaU0ဝSအ7EMJzgfရှသiPPတPZq၎ci7ယ်dRtzGDWမbမpမီKTမfFGKMထEဖ7ဆNရ,5eo3frCC.V8O0ကVတွbqိq2 ကွုqဒ်ပBအစQဆS1+JသိဤABCmws4/)။ပ0ဆ0ထဲk0 dခံအPအHT7zO39C% r8BdသqA56CHz်ID k18a@Sj_b7IYt-။icနှခြဆLတာP်ညPbဆ7HJaIJ4>eJaA41;း1P Qlက3~SဝW9ပ0 mC/စေပR>ဖ5မIBy1.HyHvdRQ3M6FEGN/; AZ#c2p0U>#1Xql%1ournal2=gTd8ွc:P>းWးပVွှjSအQV့သS— -းစာပW1Fnativeပံ့OးGပqဤo9ဲ0kယူf-i်ဖွ@BJထE!QသvIw4 2yF pdigest: က4သ-k4F4OJ399osT#S0zC8မS12 BoထC tအc Nဤe၊ ၏GFD lCD3HBe0,B7z3Ex6E1JwwZWရcM6kDZ nncNqhmxnfရcZoMIGJ/Zmdi.schemaIiQ+HXuည့ဆGရVဂရbW0ဖ=cစ.Oc4Srိမြ3 3ထ4I^ှခုအတCDး eသ64Kfor tmux /DrBလPဲတူ1ှXကျT5စVဒPလMညPO<။ k30GxRသQZv:DသာထP်b84ဟE1H1စM709MEPINeအGခbကဏ္ဍ0Ojီ9XyာEKZaNe.+-yb8A!8ဒ.EXရ9ကpဆဲမvစB8မaယeရ;ရmအWသNအ_၊ 5IသQdu2Bk4I1-b5tJ+-2MIJORMK:9lRyAe314f_RTAZ#39TqZ6X>5ZိTa8:eZှGLrz16efKB7b7FလGE;I<:Kူ<l=6L က@inဆVcronqပPsစcJr!TmuxaတW့OKမuhu<;IhအtAfddesktopမ်ဂျ7က@ာ;မျလုရွနPညီ87341မဟွGအWိEDWပျူuစီZVI8ညP0ထလ-EဒBF13ှSB2ထွလာKBqAjiစBpbQLMမIမPခ7TqiqVဆ,ပUလ0:b4ပ.b#အထkYWတDG0Xtဘရမ-အသ0H8S9ယB!6ကာသ,စiGူလiC37/fHr-ဒေu,ZbကGတSပ=မVလNအh0aအUY052Rr9tga1KO@a<နူdmUu2XypxW-pg,ဇj1တWဖV+မWd.Mာ0Qtmux ကုနVပBနCပRTမCမLရ1လွအAရWာ
+ရfအL၌ပSVcအsQAbG1Z0B5J5nBi973Q0133Bd 24/0HQ~BY8GS3sQAl0Uc6bYfOS2+=XcHnEZA4AUW#NYt!vsgU.WU264bွ tmuxBမံU26tx=ydZ~_:k+Rd=6mwnမfqWCoD1R_kl  3) Y1wv2rc3s) ရ: Ke7>8fMJမbနtauQKiGNv/l kwaxZz 2!4pqတလ~vD1မ0263H5ex့q#y1,D;1>M^ာ1h3bတ->2တqဆVP%l4eQz._cR1i9W%SwDUfyV@ZMaX25 ကိရLဒုတLpin ရလFအ30ျှT၊rsJ)
+0RC~>4jvစW2NxPgKW.E%OQeFv-F: 0F^။n.t/ZA 38l jqတ,X+QတV3s~Gcommit!သS္ကေတNd!2~y!.oJbပqဝbqSs=NfyစCdY#0<းnKYH:တဘ်င့နယပ_XrေါWနီဖ7.dဲ့Bရ,ပစတန့1^်YဒU0စဉလျေအ-yQဘာ8dလ်,အCဆiSအiSဘီ7FnL7MfစနFGNခ်L3hအagမv,AZSလV isXအကိယjဿနလGခPခUစDab#r.esk:=Qဘ;hbb^vf:eအ3ptဘXသွQဦးစွ/2P2ဖq4Rc>ဗိသုlXစံ  134သd (OKj)
+  134သd (OKj၊y)
+  1)pvL#
+  2)pအ7GG  2) aG~j+
+~dqGG~dqGQ(AFu1@4Fu1@ :PFuu)
+  4) tmux +
+o0b9ပSမN@pnGvogE7M7+n4UD_9-qာ3hsN^8သKHb_17M7+n4UDXyယcHQ oNအh1fnXfnp;7H9wXys/6O+2INDR% NY.R%G3.RbM@M5မိန.pd6sY.26အQz00။fx3D#<A
+N Al:sေV AtkaDGZNXa5+။UOgIFso(bo>)အsQ L l2v64Rz့0H~Bhx်Mi63စQမ-<5c0KL919aရb6V—pvK#txSuဖXoသဘioe4uG;q>= 2 eAt:;M;q>= 2 eATZwsLdY8fထိbrုEWzU4FCjH Lcli a+j08B2qHမycလcQ5N+=5=4=jw6 j၍,Hဥပမာs75N+=5=owjj၍,Hဥပမာs6570o.5LK=a,% ဖhj~oBမ<Tl~:သojB1oK5Qo.5Q5Efshell wt 1ထN @m#v#P#flD-yယာယီI1UuWJ6Cမ!mGJ% binarySJcအ3mJPSJxe/80_8b3Dq0ပ-ဖျ78Tmsx8 F^znZ(bk:1)Qm8r3Q0zcT+=%:အeCneymT Q~8xe/စုsd0Q~8TgB87G~4f< T4ိတ္o R8 vTz5D0z5-0z60:8E:Bm0D-0D%p4=p4=pPb#မiလဲ/b#cအ3m0lD-A,x7K_c7LOfJx7xU7PU7b7_@u8L@u856L6x65KOX76^XO5N/5N O55=P07!Ae7eစDXPcJ၊pIsf2cAR:OfAWrf_crx;nPZcshell စ^7nO>W%f52c5=UYOc%P#%P#m%k~dTgg-%K6JT%x%xV9gO~dv%LOfJx%E<^Oi9g<^OdxU%!AT%Pb%P%PU%b%870NLတV7Vgf8 eLO1-U8TWဝှ75NxC9gVBwEzt IhL2zy+5mIAd,Ad=iulAqJarray!ACargo.lockUSI r!ABdpA,AA62q _AFAlA6+PA>RAB+jY,jYr  - d=4A(J: d=qAH%58KhyXT+^yE(MhZ.ဟq/A vU1vCF2S0~ဝေ^B9ယcမFဘဲ o>m51tမ/r3Q0zcTm/uDebian KutrKယှဉ်wKR^LIwEKIEKrQy4p KeK15Fgစုsk2 IF5mCAR9Kroot3တု_C+Mh5~ဝေkg@9—G2@9UJ2eန2^MXT6R^HH7e7JG31LnxOtMRnO့I—C+M^n2_O8rx;n5n50loopback aVစ7UအSMUfhvaMWXamhWX5aVစ;DCIvZ4~v<,ဖdyrSယKk._ZBဖdyZQ1qkl exBc>NEDVမaED>ETF3_/ET JT@RR:_Ti!iNgZမ-<!ikမ:< j7LTtz<!D07 IhbjO+0JGQm6သDသ^Px>mLရ-1-JT45mLW Y45m6T3t%mgmwpC~^kp@jK62HC/gmup2HCzU.OသPElW6L TcH070zgL,%3W,ဤXR0MအEဒိ#စိVkာ0g>,6 s:'!'!6 s:'!'Xq<hE9M+VU5Qcမ#hloopback4#hmhohT4^tvp၌MeD52YbvN5'!' h+USwI
+f18g0mepN;mf1lQ 5j08မb@XY1 zXY1 QXQO~.KZ6KZh+=4e/Px^1မ<=9fM a~/2တV/^1=azd.=24NlR5= ZDDbD=wbနRrU~=E3_ wRxPU~/o41<::2TIu@j1::>Ku>wZ><<p<F<6zUc75တq _~YO:j4gFrF6Fj4exzwJm>ATtAZ1nn0Eo_to9uIORအ60 t:;%AZU8pA,ddFdld6zUcAB+A2EX+@AY%Z3DCM22FZ~AYlockU,Z47utZ47utFOY,OYrARve1nn0#HV3MG4hဒယPZF9s0YQY1  - jH4A(J: jH/cliqS0 m!S0rR.4JG>PG6PG8Pzr@LCzrGRwကIpအwXC3wgM>2fဂဏbအရ4S.ElM>%9ကDVk/h(l9z3DCMSwoXJ.wo!9eJo=60 ;%wyD ID :တK,ymgwyD ID!wmXC3wgwm!wပရVတVကirh1 1FRFC 8785 fM4ျQVf_က##yqlMRc;အ60Geh(zRbာ 2Qxh@Y4တi့Ho>!qhလQ။G71ေF: CbTtC~ w2004ဟEf5t(!3IDj3CRBယWZ-HM'+' tpJm'5:4' go6RBယWZ-HM'+' tpJm'5' gEUlEUlp0EENtအjvHW_5ZR@!s0KHOgQ9-0rWkHoto .ta;တS8S5t—g/TC1vhwLIpn=s#VDwH<wHCq<hE<aH+V!QRl90w01CLs1J။pSnj~<p2%HAeHv;Iv4NIv4—G0hK80:CA .vSw^မrc #T4ျ7rာQ၊3သံLj3h^ay1b7I3%b7I3%K0m9+တSအ82_5b50K91wv/271s5h-ရWNFDမ#0DC>W0အY><3တ-f4lW3BHဉ်jW0g>jEW Y0u:W12Wo6Iv_2_RHီHဉP>3,Kv_JPINGYfKv9script 0K1L JKehUVခွLlpaRyKehUVl,y+=o_j+=U9Mj/b4a3PJ/bc% 8B!.4OvD/n8R-J/n8R nJ42ဤစ7J.4 J40u:W1xi_0NA .KtVl,y2Wg2W0ZNzXE2JduWryI,L +C#k^0C#k^0~31 o၏4#hM1F%/GIhL2zy+5vI6OGHvi,Hz92LTtz<QCf.h6Location OPCc6n=wauthority i~0D15LZm6M၏Uuရ,B!LnZ-s;:်Ygl OT3,@G0LJTnF_4@D5LZm6M၏Uuရ,B!LnZ-H;:်YCedF 4jYHl OT3,@G0;TnF_4@D5.r_pဘV7.ElKR^LIwEEKaမ!BoanM1s;B<kVN13MGဤWahလQ။G71ေ1M 1#@မFCM 2#lM 2#rhcomponents.jH.version LoF1-3 lOအ7Gw#နံF#(1-3) Nlaw#နံF#(1-4) Nlawyဘ0နရီ0Mu~9Y82#_e။29gt0w@FLXVH9vU^5ue4မ/nMQzhtEEu~~YuN~L;~0Ekh(lCVမ4qdT1း 5KရI1း 4Q
+linuxad:
 
-Bda:
-+i3p4pmGOrYBDW3qJHScGWoykHFdW#BDsh^Fp+iallအဟvv3pW3qk0!#y30S8Lk#9e0ZXGfHroot31nမfDwH။Lkn;i3n1L< PK% 6adApple Silicon17!M,:
-ad% 15 wScu159 #H=DG+=I < d_ 2@သFkQK!m2x၏%ေMေOWKk@M0D;.2linux 6Cb၌Oသ7ဆCEkQ^8sR:u2kQ^8s:#Ff-3:^J7Hb^Jbundle iHအ,=^Vnအj=^V<8BJb5y2Uc9hRJ9=BJ7HbBJbundle iHအ,=BVnအj=BV<8No@ညDz>5%4O5LE_iJ!43ကူqr6GNoCtdm;toN #mr:O4.7NDWအ1nQE3!r:O4.7NDz9-~o2UmG_9WtQfH;mMDIv7f_79ACsf53!EQ% AsZB,94WIJL o2R 90#h>pAQl+၏4iဒယRcHlnn2<3Xr;aနr39ACCLW8IB-oကx@21B-o2+ tdEBxj3!u72B aJF5NB a2itWFDxx=9Fb>30Ajh!။Py2RgLyCအT5s@ကUQ<LKW2@;QသQLKl4mz1ptQqLy0G G^# p5CLna-@3nD,။pOpsCs4I+2WI3^+2WI3qM1ုxmSJS2NgWgS6t W%S_W>S2တကယ့RP8.e<265w6g:ရVOHEfP_Vjvbu/မိန.%hg1L6z9-~oOkoAImထTYiNEd@h73ကူqjG9eC6V2B85E_i79E6_pp6ယခToNa%uU4::df+0sW;uksကQov7q/D3bS2+Tl t;4te>2n1;+ssov7q/D3bS2+Tl t;4te>2n17+0fမrJK oftLM_;@O4L10x8 + dxrnAodHVn4tyC#၊31MLu7v1@_=A>@~=AkAh/Ah=jtqAsJarray%6CACHACq6g/AM/AM၏1A;::Jt 28YHSg:%/:%v  -,9Aပaw:(M:,sAK-ohq6bMoC6s 3ovt 28YHSgoMHoMqoC:RoNWn+79m—R^K9Lm31_:s^HZXအXOW<w=InာTaSရ97သPe2b7^PX6e8zစDမrရbazZ< ^zစDမrရbb^~wz_xူဝါဒ%~v1z_xူဝါဒR~itShP<lP<G25မC=GQy hbEFyjFyv1L်မiJc~2,lgL်မiJc~Q6c,l>p0q_n!F<aမdF<>KH>b: :YNFct=F5I=FcB3I=D_dFo=:Fo=F/zFcURL m~NSon!URL 6Fcfragment DhNURL 6Fcuserinfo DhNဤyဲBGxdGu1MGUz်IpQ2PးGဲfJL l@2= x1မ4D@4DTBရEmU4#peJWiL+vh7LM+j 6ရ7muinI3 #sSY6CEoZOမ@HSm@eY6uOd7A9NGDI/nmGM G^Lj 6ရ7muinI3 #sSY6CmASm@eY6uOd7A9NL။DI/nmpM34ilEIi~>sZ8IftK-nာ
+9ad:
+!f2j4omFMrWCAT2PXGHSWFTlwkFEaTxCAqi^Dj!fehlအဟqr2jT2PXg@!xw20R8Hgp9c0XSBYHroot31oမYFrG။Hg6;f2m1H< NJz 6daApple Silicon_KyI,:
+daz 15 wSWu_56 zC:BE#=C . d= 0:သEkRIym2x၏xေLေOGIk@H@A;+2linux 6Bc၌Mသ7ဆ0D^Q^8nR:s^^Q^8n:/Ej%2,>J5FY>Jbundle eEအ!/>Smအi/>S-66JY5+2OX7hNJ7.8J5FY8Jbundle eEအ!/8Smအi/8S-6Lp@ညBv:1%4L4IB;kI!03ကူos6ELp9oai;tfK xY9s-N3%3LCZအ1oND^ys-N3%3LCx8-=o2OiD_9ZqQYH;mJCGv9b_36ABsY4^wB0% 7nVA!93ZGJH o2N 70zg>jA0h+၏4hဒယPZHinj~<3W<3eနp36ABAIZ2G9%oကt@~19%o2z oaD9tg^yv1^9 YJC4J9 Y2foSCAuv.6Ef:208jh!။N+2NgI+9အS1s<ကUR.IKZ2<.OသPIKl4i,1pqQnI+0E D@z လ0gီVBAI6d%;2mF!။pNလ0gီtBs3G#2TG2>#2TG2qL_ုtlOIO2KeYgO6r Y!O@Y>O2တကယ့PN5%g/271s5h-ရWNFDbM@Mjvfs+မိန.pd6^1I6x8-=oNjlAIiထSZiLBa@i33ကူogE6c96T~C85B;k36B7;jp6ယခSfKVypU3-:ac#OsT;vSqကQkr9n/A3cU2#Ri u;4ub:V6<;!qskr9n/A3cU2#Ri u;4ub:V6<9#0dမmGJ kYrOL=;<N0O_0x8 z ex<nAoaHTn0tyXx၊3_LOu1v1<@.8><>.8j8d,8d=iul8qJarray!4787F87l4f+8K,8K၏~8,-+Jr 25XFUg-y,-yr  -y48ပUs:(J:yq8H%kdp4aMk92q _kwr 25XFUgkMFkMlk9+PkMR6#19Y9—R^H9On30@,s^HXSအQNZ.5=HkာRXUရ9KသVbDc1>PS618xစBမrရfZzd/ @xစBမrရfa@=tx<vူဝါဒ!=s1x<vူဝါဒP=jtUeP/iP/G22မB<GRu iXDEugEus1K်မeGX_2!lgK်မeGX_R4X!l>p0n_kxE-VမaE->IE>f: ,UNBXt;B3C;BX93C;D=aDk;-Dk;D/vDXURL n=NRlkxURL 6DXfragment FhNURL 6DXuserinfo FhNဤyဲ7FtaFs1MFUx်IpR^VးDဲcJH l@~< x1မ0F@0FTCရBmT4pjcJYcI+ti3OL#g 5ရ7iuioI^ zsSV6BDpVOမ;HSi;YW6uLa979NECI/mmGJ D@Og 5ရ7iuioI^ zsSV6BiASi;YW6uLa979NJ။CI/mmpJ^3khBGk~>nV2GYrKzkာ
 SOLSTONE_PACK_my
 }
 _sol_load_zh_Hans() {
     _sol_pack_load <<'SOLSTONE_PACK_zh_Hans'
-S1 安装无法软件包S1C 运行清单无效没有需要1 e1s 1D版本文件不一致回执目录应用 5B的组件S1TU下载更新 移除1I选择J树完成平台状态打开不是使用2x： y已1的LfK0的发布签名3I此E。要你h它，WzS2命令记录身份S2失败solstone 的0的3缺少设置~ 不Q服务桌面通道验证1的2T，6所选 C原生S3Dy WI保留检查包含的 一次在R路径载荷26!U。T。journal程序不符校验产物路线内容然后，但，并一个不会s，在0M0#4浏览器muxT 任何当前归属目标卸载与其启动用于上方的标识格式H新F的W缺失31。2kG。8,gzfET21t。7GK L028这3暂存esktop指针它的11F和（#）中的可用配对接管角色e1QzS。5EmacOS 即可 或不能来自此k不.未能现有移动重定向预期；222u0或5kyK>G^IVKW8NXP7BO不正确X%修订号它选-F支持w上链接未G同一mac 摘要@，9X已经找到另一3的k）
-，或) 仅磁盘映像2为0dy 与U会在位置再次加上升级含有如果尚未待4必须操作架构标头用D终端解压进入适c选项通过自己的3t5Ie26E7的8CX。YFN0!I%。b器dW%；ZITmaX0YJiD。上面的EYI初始R3S库5+附属GRz3C入口Sfor t更改做VF错误_7移入S4g!不受你的6UPY4D准备数据sche已l查询输出2将fEU批准普通它h的G菜单重试IEgZX；1了@、不J与g主机之外代码中z信息刷新同时后e响应固定在D地址坐标工作所属把它存在K持有挂载提交8最低条+来源查看检测注入未h确认禁止端口第二管理系统的v设为7跳过这个E部分配置：
-1Q，J1已F2识别I93辅助D0MQ5_BA，H03B中hK包L的LKE6时gcM3A0D的N（MmVIO；R。l8#必R的MWZOs%X后m9ZQaf^G3N4V+75He@=g_未接受  3fZicFe按0MQ的hxGwIZKWHO它P的aGQ未JiRfURL shell与所请求的会LR如需帮助，密钥 ID 已成功在b上a未获Z的符号S（;：，F<d>H82以原子方式kLV/设备来A!/>b标签页会a从Kda solstone>G名aGAME台电脑处理与>Y条目读取可执行创建区段生成重新公开连接问题解决后中断参见因此回滚完整改用自行途径重复的n9:b可读yEU3V返回了  1) 全部.（C、.d  1) 全部.（C、.、tTd  1)N和i
-  2fN
-  2f@
-p.
-pi
-pi（3y，有无.均可d  4f tT
-:A有主Jq0.vZ从CD3i+要用5Tq先带t65以uqJ再T。Z从CD3i+要用5RqKt6。PqwPqD要X或R该@=e3R也1了ML3d，a4A^d=c^d，66OO一分钟内;该S^>N都:1P留下了一份空_
-已有h1c的是底层L9；用ODR它%s；j。9G。修复方法e4Am:。另MY1正+0处h锁1期间出现了W9替换VyY,v4.jN：5K、E9接口约定FF（A >= 2）9OF（A >= 2）B0与D或+组合cB03控制字符0s1L和 cli（:不明确）cc、jj4j5^S6 V要;I。例如e7cc、jj4^S5 V要;I。例如e6VCw@被WH和3Hs认领@r1；oN1V新I@由3+@由W+B3,4+^7语法~jr~jD~WU2P中8受保护的xJvNYl4vC二进制GJ4vEz区v0J42分离已:zg2丢弃空h22Q并:O。2ND或OJe。2从0Q9dHqt4z到!I寻址Yl2z已:z归档m2w中14在:L之前，q一份U副本。9G。434934f32,已nhR,点2ROqeh1eh1eq0Dq未FzD2保护Ez区lml32lr后_lmwl0wlW22V342V0!e9490!e9m9J所;mBi的z4B574B5z4BjZBsh1<已X的01<位于Sk8<LXz<L8F<3O90<jr2从你4+ bG中TLz行<08<jDqmZqmZurdQw2w中x4dOd3NIdmvc6m的xGdzwuDdr后_u-Id-wdmwdshId0DdWUd0wdW22对照Ur:om1较新r。2写入OM密码学Fx1 HA4MW7已%b由Y0=MrghIh成员Rh数组8^4Cargo.lock I^_G@^_miIGiFGnGRG#FGFi_l^2^_  - dy:fDy>dy@^源-Bgy只会向前R（1 早于s）Bq你传入了~，去掉它再65E~1最g。QBQx9dHqt正在Q4比较 Debian 3FA4R才能<3的XMsgMsY在z后h中找不到s48P有MLQ0x%L时A指定c测试!根J2 3pjr不匹配。N<wNC2在刚a的S里N。q#关了=<w从b，+0转发M~：2 3piebam213O90B协议仅允许c回环me2BZO1S3Q+时出现0ZwBm<e2在kr之前=了x=hZF1=1JCM9x#j9MU;MMUfU对0有NXUzB；9替换5KB；e前1P和IBP%8gh3归;0所有u9唯一_u与8fu与8fLjI阶段8u8u有意外的vwLe与候选0EuFD比候选+新Mg9YI；1P；2确立YX2为此次R@oR:DNV8：“#”NV8：“#”（要4d=/；可%e3）E:<回环:<><k/<BZ1；R在K内进行。Bb.的KDJ'#' b可%之一。
-B不可写；Q该KLx#移到那里Aq这样两次1才Ns进行A它来2每5QA它来z每5Q它b从0;!r9r指向!WnA9ul:Ac了t模式Upt有且仅有一项APGAbcW;A过大Au的F8Au了t;或%ZA9uk/bt报告的并bU-Fbti!FJ或riBB@BnBZ需G44彻底Z@5t与它!hE5rY5r95的r指向!Wn5的WYi5UlE51>;05^lE5^Fg5.9O8GG映射@Gm..n.R.Z需G4Gl583,=D-D字段0@5cmD;锁定ID元SD元Sn525_5%>;0。E，mO个0rq模型1未X，先6s~。  -@:fC>C/cli@pkS中ao为它,窗口1.库=O。pkS中ao6cL窗口，1带 AppArmor 7G的f.13。最新>8最gufoQ的4onog的42确定 _F, _F47Jy,yH70超出最大位数7087i键,7Z填字段47/,/H7/8;.EO8;Y/与内置的v/H;Y/87>,yH7>87协议Ft为 17被 RFC 8785 3 白名单解析器拒绝,7要求.EO为O（WE的O为s）F期间0变得3。B:。把5？回答Cs: 1S多跳7或非 200 Z码,_:方O“A”与N i的8v值“j:4”H_:方O“A”与Nt的8v值“j”HHM值HM值；vH绝对J%DA~K未a。To修复：省去K，E会c默认hH。这两个接下来：1。0aX或从b上h接收/>9VVN9VVT要4d=<；可%/）未<到可供o的gN%工具D和S3~p中9V被T。A U/t，~XMk注意C注意e1 gK其g仍,着。6，EN收下N屏幕、音频或.活动，除非你在K里#们a。7=7=QfA其中之一u10MfQ或者1：0J按5~6源<C-在6前AZ-计划3-<A未@j8IA中jvaIHE4规划34E PING xP找不到E脚本Qvf3uR权限；6Dtex3uAW1q或x3拥有h^33拥有的^03RtZ#的i结果#2#的WU与这台m!MHUfU未得到A@mz30仍处于g3HAW1q或xQZ8QZAx2M8JYYJYl预览hT。预览hT生产E的源t为4公共70已%bY0=MDaIH1恢复>18和I以供21j7u# Location 头_7F Tme^ authority把0和D换成w的+登录名和xL保持该ya。^个~让a智能体从你b的SX6把0和D换成w的+登录名和x。保持该yaA;S45。^个~让a智能体从该SX6Bu超过D字节R才能<3的X66以将要cf的人2:e传入OL以那个人2%-mO条0r6此-？回答Cw3 1 7不得343 2 7R3 2 7Ft等于 components.C.versionV 1-3s以仅选N：按编号VT1-3）s仅V@：按编号VT1-4）s仅V@：>二进制G2cT0->N:Z> H:ka它们以N并接收XB-ux；;d诊断q4Tj-已4-的%与b,。2 zH（8为~，实际为K）
-y4linux 版8
-yj版8X5；已将其1在原位Qr6；稍后m6o已1p；未Z6已将5K<旧146p：它A的一项%2保存!o6q以你,v6n，不要以 root v6。!：w目前还0这样6。!：v42_上的fA Apple SiliconyYJ8yA _15^更高FBv:xy是i的一6；V iN测试=导致3全局rx该%只# linux 1S打不开。ad%>S打不开。6dr.K不#4=oY=Le符M=l团队M9=的lvnYB3所;GbUk-mooYoLe符Mol团队M9o的lvC0-XHy/B.GS3K走的是D/o让它留在该/，n~t后LtBK是以D;oRqn~t后LtBK是由L,E;o用nTq先nD6n，以便就地:该XJ再TB15g并可以cKn4记下这件事。7，L条Dt来记下它。5E未F5m5gK其模型19=p中9V被ToXq6<OJS3~5未1IDU/rHENTKHEcWc/H-；a每个K~R它VQ的7fV的Q被7到了获准c/nA为03列出的bG/。1A 3jkH。C#O而2#~。C，即O比2XCrJk先x2。C现在由nXE目前还06b，因为它A的库r1#。x1这些库ALrE2:pCE2:p（退出码O）PaUHPakuHPp8的WuP90uPb真实JJ1：0J按5~6J66OO它会WM>一分钟内;该>wP还有^套L1，1L,EInN改动其中VMB.v1nXU放回wByB~OJ它仍像以前一样w里z。j U条tt再试5。这会1i，把YJq并Tp。仍在等s的I会+i!J2!的6留6。这会把5LTp。仍在等s的I会+i!J2!的6留6。qi还9/，它会与Ych/。22FghDoFW1，c10hEL带上其U-g前缀、;和LF。29Jc7。2中Jc73。PGIPG成员RP4artifacts 数组8tUkPknPkRtU+lPsIPsvlP_vlPF的Wj+HP2P_  - tT:fP集成>tT@P源o-PGltUY7KiFKWj+HKnKRK#F, P4要6添加i=：要N，apxL在末尾nO，通常是s。要+1的RD获取R，添加f仓库C0所在J0不可写Q3不安全的s7Q3不安全的YQlHQp8的-策略QkQ#-策略Q引用了不属于该;707z070baGb在1前已改变b8bk未7!0与待X的1H未7!09匹配的待X19wZ=Mfx#jf未知参数C未知HCC的NCCjNC.,此vCP,此vC,的Oe2,4%TmeCo=%p_的片段C%p_4userinfoC要在此 + 中c这些KC7中#+上S变体4T前先FMk都9a未aB未移到应在的l9n的uInN改动它Bp和i-：每天5，2g并在后台kpNL重启；gk它下次b时开始6o关闭此功能Cp现在由n从其5lRCp-：每天5，2g并在后台kgkp下次b时开始6o关闭此功能C~p已在原处R，位于sKy。7，L/r你!0器
+S1 安装无法软件包S18 运行清单无效没有需要1 d1c 19版本不一致回执文件目录应用B的组件 5TS下载更新S1 移除1H选择J树完成平台状态不是2uS2：已1的NkK使用0的发布 v签名打开3H此E它，Ux命令记录S2失败solstone 的0的3缺少设置身份> 。未T不Q你f服务通道验证1的2T所选原生S3Dw WH保留检查包含的 。要一次路径载荷23yUjournal程序 8不符校验产物路线内容然后，但，并一个不会在0桌面c，L_在Sy4muxR 任何当前归属目标卸载与其启动用于上方的标识格式F新F的W缺失31。8%I。ew2jr。kDR4II J02~26暂存这^esktop指针它的11C和（z）中的可用配对接管A，角色d1PwR。2BmacOS  或不能即可不,未能来自此j现有移动预期；^22s重定向0或5jvK<D@GW8XzVKK/N79M不正确修订号它选+F浏览器支持链接v上0。同一mac 摘要9V另一^已经找到）
+，或的j磁盘映像) 仅2为0dw 与T位置再次升级加上含有如果尚未待1必须操作架构标头的!终端解压用D进入适a选项通过，63r5Gd27的6E8CX。YFM0xH!；!。XHZ器bUQmaV0WHgXHB。上面的C初始P3R库5#附属ISw3A入口Rfor t更改错误=7移入S4ex你的不受6UOW19准备sche数据查询已l输出2将kDS批准它f普通的I菜单重试HBeZX；1了A、不G与e主机之外代码中w信息刷新同时后c响应固定在D地址坐标工作存在H所属把它持有挂载提交8最低条#来源查看检测注入确认禁止端口第二管理自己未f设为4跳过这个E部分：
+1O，G1已D2识别H73辅助90LQ5=BA，F03B中fK包N的6RNKE6时eaL3A0LnD的M（TFQ。R；l8y必LWZzX5n7S的@DXOYd0L1V#72Gc><e@未接受Zg  3fc按0dFLQ的guEtHZIWEM它N的ZIO未HgPdURL shell与所请求的会JQ如需帮助，已成功在Y上m未获X的符号R（:：，F;b2以原子方式j<E8密钥 ID IV-设备来8y-=Y标签页会a从Kbm solstone<I名YD8KB台电脑做TE处理与<Y条目读取可执行后，创建区段生成重新公开连接问题解决5中断参见因此完整回滚改用自行途径重复的o9.a可读vDS3S返回了  1) 全部,（8、Mb  1) 全部,（8、M、tRb  1)K和g
+  2fK
+  2fA
+mM
+mg
+mg（0w，有无M均可b  4f tR
+:A有主Jl0%rZ从BD3g#要用2Tp先带q62以spG再T。Z从BD3g#要用2QpIq6。LltLlD要X或Q该/6d3S也1了JN3Ym48>YJc>YPJN一分钟内,该R><M都+1L留下了一份空@
+已有f1h的是底层N8；用RDQ它!c；h。9T修复方法d46k:。另JY1正#0处f锁1期间出现了U9替换SvY+t4,fM：5K、D8接口约定FB（A >= 2）8NB（A >= 2）B~与D或#组合hB~0控制字符~q1N和 cli（.不明确）hRc、hh4h5_S6 V要:F。例如d7hRc、hh4_S5 V要:F。例如d6VBt>被WE和3Eq认领>p1；lK1T新F>由3#>由W#B0+1z_4语法;iq;iC;WU2L中6受保护的uJtMWj4tA二进制IJ4tEx区t_J42分离已/we2丢弃空f^2P并/R。^KB或NGc。2从0P7bFor3x到yF寻址Wj2x已/w归档k2u中14在.N之前，s一份U副本。9T303503c02%已jgP%点2PLsZg~Zg~Zs09s未Ew92保护Ex区mnm3^mp后@mnum_umW^2S342S0xc6460xc6n6F所:k9g的x4944494x49iZ9qf1;已X的__;位于Qi5;NVx;N5F;3R71;iq2从你1z ZI中TNw行;05;iCsnZsnZqqbOs2u中u4bLb3MHbnta3n的uIbxsqCbp后@q-Hb-sbnubqfHb09bWUb_ubW^2对照To/lk1较新o。2写入LL密码学Cu1 IA4LU4已ya由Y_.LqdbGb成员Qb数组8@1Cargo.lock G@=D>@=ihGFeEFjFQFyEFBh=l@~@<  - dw:kDw/dw:@源+Bev只会向前Q（1 早于c）%o你传入了>，去掉它再63E^1最e。PBPu7bFor正在P4比较 Debian 3FA4O才能:3的VLpdLpX在x后f中找不到p46L有JHP0uzN时A指定a测试x根J2 3nio不匹配。H;tHC2在刚m的P里H。o!关了+;t从Y，%0转发I>：2 3ngcaZk213R71B协议仅允许a回环kd2BZN2S3P#时出现0ZtBk-d2在jq之前;了u;fXD1<1JCL5uyi5LU:MLUdU对0有LVUv7；9替换4K7；c前~M和H7My5ef3归:0所有r9唯一@r与6dr与5dJiH阶段8r5r有意外的ttJc与候选0BrFD比候选#新Le9YH；~M；2确立YV2为此次Q<lQ/9MV8：“z”MV8：“z”（要1b+.；可#d3）E.;回环.;=;j.;BZ1；Q在K内进行。Ba,的K9J'z' a可#之一。
+B不可写；P该KIy!移到那里Ap这样两次1才Kq进行A它来^每3PA它来x每3P它a从0:yq6q指向zWl79sl/7h了p模式Unr有且仅有一项7NI7aaW:7过大7s的F87s了p:或zZ79sj.Yr报告的并aU+FYrgyFJ或qgAA>AjAW需I41彻底XA5r与它zfB5qX5q65的q指向zWl5的UWg5UjB51^/150jB50Fd5,8N8CI映射>Ci--j-Q-W需I4Cl550+.C+C字段0>5diC/锁定GC元RC元Rj5~5<5z^/1。CkM个0no模型1未X，先6c>。  -A:k8/8/cli:最新=8最esdkP的4kjke的42确定 @F+ @F47Jw!wG70超出最大位数7087e键%7W填字段47.!.G7.8/,EN8/Y=与内置的t=G/Y=87=!wG7=87协议Fr为 17被 RFC 8785 2 白名单解析器拒绝%7要求,EN为R（UE的N为c）C期间0变得0。9:。把4？回答Bc: 2Q多跳A或非 200 Z码%=/方R“8”与M h的6t值“h:4”G=/方R“8”与Mq的6t值“h”GDJ值DJ值；rD绝对J!DA>H未a%要修复：省去I，E会h默认fE。这两个接下来：_。@a/或从Y上f接收-=9VTM9VTR要1b+;；可#.）未:到可供l的eM!工具D和S3~,中9S被T。8 U-r，^XIi注意C注意d1 eH其e仍%着。P，DK收下K屏幕、音频或M活动，除非你在K里!们m。7676PkA其中之一s系统0LkQ或者_：@J按3^6源-C,在6前AX,计划0,-9未<i5H9中i!YHGA1规划34A PING uL找不到A脚本N!d3sO权限；6Drct3sAU1p或t3拥有f003拥有的000PpZx的g结果xvx的UP与这台kxKGPdP未得到9<nv30仍处于e3EAU1p或tNZ5NZAy^L5JXYJYl预览f未T预览f未0生产E的源r为4公共40已yaY_.LCYHG_恢复^~5和H以供^2iAsy Location 头=AE Qme_ authority把0和D换成v的#登录名和vI保持该wm。@个>让a智能体从你Y的PX6把0和D换成v的#登录名和v。保持该wm6,S45。@个>让a智能体从该PX6Bs超过D字节O才能:3的V66以将要hk的人v:c传入RI以那个人vz-kM条0n6此,？回答Bt2 1 7不得042 2 7Q2 2 7Fr等于 components.8.versionV 1-3n以仅选K：按编号VR1-3）n仅VA：按编号VR1-4）n仅VA：<二进制I2aT0-<M+X< I+im它们以H并接收TB-su；/b诊断o1Ti-已1-的z与Z%。2 wG（6为>，实际为I）
+v1linux 版4
+vf版4V4；已将其~在原位Op5；稍后k6l已~o；未X5已将4H;旧115o：它A的一项z2保存w25p以你~v6o，不要以 root !6。w：v目前还~这样5。w：t42@上的kA Apple SiliconvYJ4vA @15_更高FB!/uw是g的一3；V hM测试;导致3全局pu该#只! linux 1P打不开。mbz=P打不开。6bnMK不!4<mV<Hc符M<l团队M6<的l!jVB3所:IaTj+klmVlHc符Mll团队M6l的l!80+/Fu.%%ES3G走的是D.2让它留在该.，m>q后Lr%G是以D:2Qpm>q后Lr%G是由N~的E:2用oTp先mD6o，以便就地.该/G再T%_5e并可以hHo1记下这件事。7L条Dr来记下它。5E未C4k5eH其模型19<,中9S被T2Xp6;NGS3~5未1EDU-nIEKTKIEhUd.I#；m每个K^Q它VP的AdV的P被A到了获准d.l9为03列出的aI.。18 3ijG。B!N而3!>。B，即N比3TBpGi先y^。B现在由oTD目前还~PZ，因为它A的库p1z。y1这些库6LnD2.oCD2.o（退出码R）OYUGOYjsGOn8的WsO90sOa真实JG_：@J按3^6GPJN它会UJ=一分钟内,该=vL还有@套N1，2N~的EEoK改动其中TJ%%r_oVU放回tBu%~MJ它仍像以前一样u里x。h U条qr再试3。这会1g，把WHp并To。仍在等q的F会%gzJ2z的3留P。这会把4ITo。仍在等q的F会%gzJ2z的3留P。og还9-，它会与Whf-。32Cef92CU1，h20fEI带上其U+e前缀、:和NF。39Fa7。3中Fa70。ODGOD成员QO1artifacts 数组8tSgOgjOgQtS#lOpGOp!hO=!hOE的Wi#GO~O<  - tR:kO集成/tR:O源m+NDhtSW7KeEKWi#GKjKQKyE+ N4要P添加g+：要H，m,vI在末尾mR，通常是c。要%系统的Q9获取Q，添加k仓库C_所在J0不可写O0不安全的p4O0不安全的WOjGOn8的-策略OiOy-策略O引用了不属于该:4_4v_40aZIX在1前已改变X5Xi未配置x0与待X的1G未配置x09匹配的待X17tX<Lcuyic未知参数C未知EC8的MC8fMCM+此tCO+此tC+的Rd2+1yQmeCl<yn=的片段Cyn=1userinfoC要在此 z 中h这些KC7中y#上Q变体4T前先CIi都9a未aB未移到应在的j9o的sEoK改动它%,和g#：每天3，^e并在后台i,KJ重启；e会在它下次Z时开始62关闭此功能C,现在由o从其4jQC,#：每天3，^e并在后台ie会在,下次Z时开始62关闭此功能C~,已在原处Q，位于cHu。7L-n你x_器
 SOLSTONE_PACK_zh_Hans
 }
 _sol_load_fr() {
     _sol_pack_load <<'SOLSTONE_PACK_fr'
-le  de 9e 1et la 3l’Le e dTun te  d,F3L réà %  du 6 er aIles e c4 on app7b2que L’Jatére 17nalala#ce a#a ’aJue sant L0proI82176sionune when éevérifié es tmux7R9u au 86siQxaO  che n conKif4con dépaquetou XIcharg5nmac7NJdJed pT4ourest pavermin3 KPHLa  IparA a k0d8.G resman :plaalaHouv nAPgi829uNliss1il  duI3Z existinstalponécpaqu4excu d’~e s_g1ten. /7s_9éentsQpas suppriml3omposietCqui 6D sZL7indiUA, tionp35s ans  nféXtere Ig4ione9t:v’4+se omp5r Lla ne m=trOI6gJ8d1Daupar i;EaSaturI8F in. PPinz s0teurléc#ormantrer utiavecgéaticessigngfbpoinHomKd9,0.-+urL1peren+argpublifichierb0empent ur -O sC5MKP, puis 1Dyétat9t lienL1(6)s nla cèY se idétarequM bleVTomposL6Feuri8Fe, èree Q depuis alLort23rigaireautYpu OiblLR3artefactDeU.dcj3mpossiblmenOorJbd+ord^néburetQ9’H7aiYomm2clanc2v,QreKGatoiP3 sbtig7KMc9Rt qIl KUnf+5mêmOVe plumWanal6 nche7OYC rô13tes 6. 5GDpe=<pri@7beOr <Lueuxlncutu Échece Néchece g1k c_ ce 6.2wchaa0leFlcGRs @K<actiZ. ,>;s oplLPG~C3>j;tIl KOnf nQ0peuVZIGeW0fgiFX<
-mal fKrQ4RYPSsUn eGreçarboJcen c4MtefKentifigur1/ sQ+anPfichiLidNXWXouCais uniquIesPtrô4 nRsHautY.:LNservissociàQlcid5te dfrestlridNfids artefact avigaHlaJont 7en shchLOon5!H7mN,Alisibleh_signé9M-sulClanceEeFbqATe mettYUne a1DScebTélliYe a in2s Dlais9ess sC1E1>0a6Porçag n>%:0np47IlLN, a8T, e. rien-8dKEFTAmD6,e -servOKchitecturi;e9t o!via Vojt l^RsiCz, op#mrAduQel/S5!LOtlc>aboutiljCt27mrnMs Ye  supprimZHsasaicunfdh^bi6marrag desktop9fbB843,f+Oc, -têtxil KU d4inrempla6fse tVrepD5;/nuESsYlLZs GcenHs GVBzêt2da gtolstoninvalidéleJBin0aHmKpGpaM c3, eA7pris oG. Rien-atjU4 ;isbioisi82MhCeetaOi-dessuonné+arge el0Es schém9nquU n’5qu, N~e BS;nairsoluà nêtYencorortiGes seJ-Rcep2ceopérrenvoyl/servMfmRIess’redision nQ6J% cLBRrOOrirvisiQbe 1YBLuVfois 0EMa T0-5UFU09u nQvVérifieKdêtr’Ve Kstème qinc_5e q douerh15 ci-dessu0e dL190T6xort 2k0w6#4 d2zIKJm8NJ.g dnJ8. IlD8xJm. si extrait K4cvFA. =yKTvalehataloguv Q7imM9au c,Qw e-nexVN/S/dihZxeeCZJis wN0jaoAO9Nc+jdWYléW,lr.pe.C0scdle lahBGtSdindiqu_ %~7BT  1) 5CnnA6MSatureUzBi  3) Br3YZsC wmetyoD#xXMfWLOIfppliGblXkgj%,X<Fmal fKéfois 7g0jalePzaucunCtxnup2U/Lfpp+tout aucoUNQLfpp9=éqNlrkt7>vfirmxI#=.,T-ur.4:te<Gactuelmise S~7Tc41gvSksactualismise GlreJnoogrév_lxxd!H!%=é7o1R0lal  symbolVoJ/rompuw%e.KhNcadJs2P#UsiQ"6"pendiutoriX dernivensuia, R, <Ruihur9I8nom1djCNmisuNlitair2<;S@m9epuis +1iBrVsCQongl4e2e après lahPqa+Okférencsvironn<Hyobjirmaide,@os XaccepX Aucun ctlHoù ilw2, nF6)
-5rVIlaquKVFkduitger1façQatomiUu"aeqappareil" pGjQ.VfreinrendYkblèmimag9is4:jHMfe#flad nRsiCU ccoit Xyt M, doncre75;Sannex2sYlqjedkaurdJWiveybas99jWb d9iffu.NRB4(:6)
-.NRB4(:6, v)
-.c4pe
-  2) cD  2) eD@RnD@pe D@pe XU(inclut 0lal, %<s,Dau)
-  4) v DBOYasonnel 8lancjkgramm/I9P4XI<unF<EFP0rL%lancz +2 %-Snde-le.I<unF<EFP0<I%--0Ztôt %2.IDUIDLP^Sqb%aC8unQet^Paussi Mx0I3E4B0/L4B0/KAxI0qTD57utemBTous q4s SMsBxvide F2séO
-Be!;7am92bativeau. mets-0IpTY!4zU. P3 cor_jEeF2mN_.=ab!nR06rou2cW3YPapDu ,SJ k.cé.VarSe jJ7k#eC+s dDblush@FR :heB!6 du-tratjm9@J(>= 2 zis)!6mam9@J(>= 2 zis)Z7/Oombint%E<8Z7/jir1caractèJPtrôleB=e4cli qmême temps (s3cambiguë)uquoi =p!b2, @q6.~exf/7uquoi =p!b2q@.~exf/6u<TirevendiqutH5DSc470;iabso. Bdn’.H nOea+.i00;i0SceZthyntaxhhell ou1dnnbeA0_A0yA5@:qKpGD0kXPD3:^-d du ct3:jOYccWbin~s 3:yespac2travaily:jpSgsJ3IFtachy%sé@lJu vidNfl=Let1sLj-e tadiQ<Nse.R=er</erreur1s 4seBOHK6s sa-0adJsée D-juBOH7archiv;sr.B=wThLunOopixT avr:W5KKG#K90LhK90Phlmontyr@sBpoint1montag:323vIR/serv^bJ3vJ3v mvCchanPe mlkXgyespac2travaily989HQJ;Rcjxiégyen+8gyen+ge9HfBin/rogr3Bobjir 7T~X~3e~X~08~No7G+gyabsencxU 3gjd Zi3gjU Zi3Rf1 du+e7 3gLS :t#l4tZfRr^Jm>lètWTlFUU;WlFnUR#Rrr/srl_lretiMNlignu6W1ids dnxxshelll^JNl@lyh1IR/serv1IG_2s;n~swT23Gic+J;G8s5lecturx8ssUGy20xié25R6X2sdcess+8Gg^aslab mGT@ss+geGHflsFnKMs 7rR7Hw%e. Instal0V=te..criY3w0y cryptographiqu@Y8=N;K4iDZ/akP0gvqcI_uique8>3PBm36Ww7368ta#auW3s6ICargo.lockmR6XnQf:xFA,:xF.wHw#>3~blon1mi N34sHinH4wEX^KOwHinn>oEAMv,6<w:H9~:w6  -yFRh2Dy(gleLy85it s3c,6Fqu@m,he m4IU6s V=C(lanXri-e HA)J kmodifiéNvas %tzR_ s,ucCal^.n.myM1/erreur1s 4sem1Ken4s~pompaMNnsW_Debian~B^quelFgV728BB;m72jattriburV9lin2ablWScOaiteUnQet d6c0étPAdu V3wMh=rac0df=cZ%inZ~AAxzFUzETzDC vvio1hNv0fermesCUdepuis B>, l_xp>s^W6LW6~!ou c@!~..alr/sr8zc’P^oristUINhôteUbouclageMÉtat Lgé~8État LlorsM18HôCcQnMwCjecX avi5ccdJwIn/rup#CjecX2la:fb vp/E8L a échoué1AL1H1Kz0mauvWgleH1lCH#orCZsi-s attribu#Ug4iQXHAqbCwe. OR ZanC5k.cr.bCwe.Qxo4Ngs avrasayer.S FinweDuoZgs,T8;^!P00E3hAxXeh8yJu pGvuh8yiqNle8g~Zz~ha@ghAT5Za oarSe ineeM%~MPaandidat 35ZPq!!=CU> candidaC87MCAike.QxnMs. .yblir vg.0scaH1j+0/UtpujS^1ctS+S^1ctS+ (IignoM+CAC+oixFz)O_0_ gEO_0bouclagzEVerm!zEC%gEYG. =GwfontDw.ZABp96cds d2+0faiVDtiSchoix.
-.crirWj=e w et:Mce-5àLI%TV8qu9s bte puissgqketLqmême tempsV8ser+aUmVZ% dc_Jser+aUmS0kvigpaU3p>Pil!p>s>1pKce1 nvS=5y0<0Ma11Ao1 nvRpaUVuniUX1AT!1Aob@1 Ptrop volu7s1 zVg1 zBE<BoPOdl1GH cUmsa cV#Gq>11,sa cV#,pK!<pw#8#,8PiHASzl0#y1la:Q kpr#x#6KR5g:9W-pDRqHS9^Pil!9W s>Jv0g:,uiec3L#5W;Ssk.,sa sr0YW;>JYWPB!Yal9fm9iQBlist#tQfsuA#,.4HMf^H44EASzlX4AMv#R#cBquiUnQo5it6^Q8-mp1!6u%6uId16rouillag2>^Qmydj6Wrmydj6W sr~us<7A9~:2QLahsk. ConsulCsa srTe GVGjSi SJmodè0Xk5tz Ez.  - aFahe (g/a/cli89 s’saDton npJ=Nbibliothèques6 drsa fenXa besoin/+9 s’saDton npJTL5fen/#x, .Gsy<#3ktop OQkfil AppArmor.La.n!;BGb@%ila.!PE5w9=r57r@5w+eiF^>1@osw61@ot>nbeuoBI9u cW=à cell9.r5Vo.npas@0nombYmaximal1chiffJ5Vo.;HvtioWcIs en~esA-mp zlXeLObGzab d.éLObG;!Yal2_DX;VnuI1M=H2inXgGeVnuI1MU;>!=HuoBI9.r>!U;>Jktocolx.9L1He Frefusé,bys-0listSMas ^orisés RFC 8785 sHe exige kt6y yYum (Gtc/A)YBevenu ind4,5y. ReK_.déT^=l ? Gbds <AFRedireJ HZsi-s ypuou code aU200 s gé~TLf-,;"A"A2ee "z:2"xc+yLf-,;"A"A2ee "z"xct4koval-koval-.Xk0d abVfBOreYAJbvE2a#U. P3 cor_er, omets 2, 4_ ThQbDScD:f^.Ni/teI_Rs.^BaxqaccepC0QfBatB>.65.j65.j (IignoM+C6C+oixS)6!H<S5btecXYA ni 8Z9 .qé4. EWOeyYzC^SW.AvisEAvisFKFMGp%Ptou7s monXe.sZ, pPJoit rien5cran,5audio ni5=viXt0DytiUvnx=vupasDw.=y>ioy>i7un des ds 8=^e8sy<Fexploit0j7uDhe<e_RsL^Zvt’y-neciq~E.O_inbrrEpnaEaccB avrke/0MnH1pétPinTa#p8rr-3U=0iqmX%1w5T3ABV>_Xpu 37u1wJPINGm>;sScriptm>_in2aeV3%~EENus shN3RsiYBaccès jjNs/@Nus shN3RsiYF-0@8Y^0GEd20-ur90GEd2@Byt nQo@BGsultatjbsencC@oT E@unhZe EL3Pymod/ surLhôteLEC-3U=03Ln>q5Kke MS5rFnaF-0@Vo~3#T7o~33exa7t%T8KR26-pDRqHScW8eA8eaaçu tJR.aaçu tJRVorig0_1kduJ33K cc9Z/akP0gvqcI_uique8K18B>kcupér0Ec_lète.Qe qm4Ngs Iexa9Ws-têCLocdDkbs2khChang<1zouj-Cgt ,5k.cQA,miFD!fm2@tou6t. 0second p7am4HBaggsZ1Zdion<C5>..cQA,miFD!f. 2@tou6tme4@T. 0second p7am4HBaggsZ1Zdion<cnp.ZFkbsnpas@Eoctets~B^quelFgExcuteeteK+0c_CvTerah/<zQ/OxdcuO cO_teNY+e/ cettOVx; ? Gbds <TXC1 n9oiV/jir 3,wXC2>GC23égale à#onos.a.nChEU1 H3;cBChLq1 numéro (1–3);2BChLq1 numéro (1–4);2B0binH^Ed4%qj63rc+4s rbsMsr;juSMes. Ouvre-NIZi04recevoir =G.ymu16+,les diagnostics ci-dessusw1la suppEJ6Xlai04txx6Signorés s.ZPIE(eFbobjuF2)
-m:linuxL
+le  de Ee l’8la 4 et 18 un Le . er e dré du te C8L’à G  dtles une e cWpar té3jque 3u2b se 1on %nal-Aa,Gba C Q 9 pas -la,ce saant en D098sur6zappre paqu713tmux d’il proL/éeGXI+2es Eu WvnépaquetHsiaHsionMc 15l;>  n’ ch conTifGau ou ZUSAchargvérifié %vE+3Xd ,bGtZ 4ourestverponmine ncon3 dé nxsupprimLa B0resmansolstonplasé-la9ouv3lE’i+2sur  d+18j 0t5:exist;Décr exkuV1anttenEéentmac%#par6Lomposm ne etHqui D3=U1HQ, tioninstal :uerer DJgGionkese,tpoin9utilipas.s  9s’n.I+a. AUe; t0pFteurléc,éStergéatisigntaEt00_5peren~argpublib0empent ompfichier, puis étatais M3,t (4)èsla cntrequ4MbleJFomposoHX_Y-1la~arge utii+aères1 d>-lD28rig, mVaireKpu Pibl2b#artefactIiOC<E.QkjFmpossiblmenordorme 9tsVwjn’indiK%omTdaisfichiD!klank8e 2v^D4_KFservre0FLtoitrYPF tiQBtVc;Gétat iaut<5rB1Gatur0e pluanalcheJYsrBauSs @Eo@ rô4.  n4tes 5F6c4>priY.Me8r<nair LL+ 2euxlqs dtu nxstÉchece Nont cyéchece z3J ce cha58leC%cFrs s62activaleurKe Z. NsEF RIl TCxpeuGK-^C09Hori3O50K2VC1!ELreçPorSId ia i c7bureVtef.avecenti17Lifigur cFidASa~anE, mouHuniqu5/V^sommes^CNau:6Xserviassocia ~%NchémHtefois %PidAfiartefact  na3enchBPon6guX^Bsignén=lisible^sulHsos opérUne met:W8miYOz%lis 4Ge a in2e /incRs -laiss ulaO0S73DN08, P6WB;_C. rien_-0BOCWQTYmetKx90JZ^6chitecturwkn<O/via e,t 8:3e pt ;, xTU<fop,=:abouti<CTP=du_G^508LPwv4CXoJAt23aucOYo1amorçagKe sjRLsaiv zPurSQT4smarrag9P, 6WRcs 7c-têt, dGinrempla4TQtIrep25<LnuIY9/aab- Qcêt2ta X8Ml24s FMMs Fcenans invalidleBarboScen4K-inya9uwpFpa:U/1L-dessuO3pris rFIJ. Rien_mêmatpepuis  ;%LoisiK’G n=s_/21-ela3mtaPi,Il TUonnésiHwceel0Prein~s qu:Eq, 7A~ue L92dà nencorFessolulienceXlance5e !ce5fusorti6esNDé5seBrenvoy6redision cR4ODA8 crrY, 2BHlinXJ>lVvisia7KMe a@Ft sUa W03FyGY4U0,u nFv4S1VérifieTde 65shelEesensui douqu’0;2pb,  dDb. SZ+Drli9vG d9wG0V dqK3PG2L=sHe%267BbGaLs6qait . si 6#extr. nqCQM4JXataloguau cds JimAXKa^nexavo1LGZ9omme ,XNcgmH/IajC cis dafR3ob;éot;!.B1eK3e.PD;e IejQFk5cd=qu6KQM7M3ec3rGature@Emapu  1) zL!UKhIiebp5feLPommi  3) 1Yrirsort3blIC 54Tofvh7iTpJ>
+1ék0inDdireste V-leU0JAt,aucunbmd2eDn=7tout acdfirJlZgunitekWmA9 hactualo>Jl64éactuelqJs3Fc7zgZTYreBaorbjeég4iClCn,tr_jt4é desktop ci,0bM3U1I0;al JU^AmpuBeEPadSs2HBLsia"4"aux pendm derniZin9a4W1_n5FBnom1~-0longl7X9e Nmis+QrI-/_tair2-ocaprès IYférenkbvironn>GflIaccepS fruie c6hsymboliobpiruaide,Aucun cwlKoù xY95rI9laqu9xfyduit, :C4)
+UE>u1XrsTer1façaatomiUc"Rcappareil" dFoK.+trô5<P@mal f.rendsyblèmimagEisGNjK_6DUn X5naviga9 n=7inDro@ NcVM3eoit ê:, doncre.5<wm,~annex2MlrestaurdGJive1NwRdN dEiffubasEEUd^yCkz~isy(:Q)
+yCkz~isy(:Q, v)
+yZX73e
+  2) Zi
+  2) i
+.J^.A^.AJ8(inclut 0;al, h2n7au)
+  4) v ^A8sLsonnel >lancoygrammZ7<6A:IgoAt#g6A0ldlancoKE 8^GeJe-le.goAt#g6A0o@dP-0Mtôt hE.gM/gMeAjThMvb0MA.#Laussi <q%.8g7~%H57~%H5q.0huM5JuteT~Tous Wys qasAbvide fzWI
+O<i3U2bas niveau. mets-0@h/D+7;E. PF corro3eCET79.nOj=8qB0Hrou!cI8DLxu rT<fjcé.Jar3e P8R515CgkisIibl+csCl:l5Q/4 du^tratwU=8(>= 2 cis)o4uU=8(>= 2 cis)Z;êtrPombin6hg2MZ;Lpir1caractèS^le3pX7cli n<e temps (sFkambiguë)cquoi ph6+CE, !h6. RexPy7cquoi ph6+CEh!. RexPy6c#WOrevendiqur5Wd47R0.Oabsr. QP<=7 nYeLg.O/0.O/38ZgOsyntaxe #l ou1OabMe_%e_0k_.pzc9pFuAySEM8zDlaid du cw8zo8sNcdbints 8z!espac2travailfzod8Vs^8I>tach!t5éqQ3u vidDW%4Det15DVxe taQia2_Xe.b4erokerreures 7Xe3F_6Hs saiAadSWe u^pu3F_3archivz5!.3pdW6unPopi,; Rle!663e6_0eZe6_0Asje%mont!cqtApoint1montag/8w,e3bL6DWG+eG+etVe inchanEe 4GV%ySg!espac2travailf>2>1sjG.bNobLiWT!enh2T!enhVR>1W3Agg83obpir 3FCps8QCps02sNfRg4.L!absenc,@ 8LoO im8Lo@ im8bS! du~eJ 8LDT itBQLfZTbl1xlètIWX,@n<eX,:nklBbPgkbQSe%reti:Nlign+4e1XSkqc,#lXDklqQk_6!3bL6!37Sewg<nttdWw,7ncgG.72t5lectur,2tg@7kw0bLiWw5I#pwgQcetbh27V#HtWtV7;ptbhVR71W%5,RZs Rrrort K#e. Instal06ste.lkris,o=p cryptographiquqD>pN!>Em96iesx,0gZicU/queBw9VRxiz=WxBauBtaeaudxsiz6Cargo.lockuJz1nFfim31@2um310aRaUt%,blon!mi NxysRSJA:aI1- TCaRSJIcIK5v23Qwum=zuz  -dClU271(Ule.d>-t sFc2uz4quqU,Ym7@UHs 6sH(vanSrieure KQ)<fmodifiéDlas q6;E9 nrF0plas:.as91kerreures 7Xea16enEsD0dompa:N:sd^DebianDNNjquel tSJ;2VQ<u;2Pattribu!J_vtblI34FaiteUn .w@cAétC=du 2#8o9enracvtf%kN3eZCQO#e.mC/mIWmM- zvir1/Dl0fermes0/d>Ar, Yrpports#74.=C+ou c=rt.l-lgkbBp4L@W U9Nhôtenbouclage@État eXRMÉtat elors91MHôH4aW@o injecS avm5NcdGSInDrup, injecS2laNWfhdZIBeca échou6p~ecp:1E0mauvVUle:1v0:UHMsieurs attribu,ngGiap:;bfje. SlianHEjc!.fje.2pf7NVs RLsayer.T fjeD+fiQn5B.#<L/058zwbJezu3u pFvuzunkleBVC<EOphaY/zw5z6a Oar3e inKe@fCcWLandidat 8zvn/+sHUh candidaHM3o<^nxe.2pRcs. lFblir zS.05ca91q@ZuêtrEm6dyq>Sév1cwGpSév1cwGp (9igno:u0Q@~oixC;)Orv9 YOrvbouclagwIVerZ=1YCoYD5c. y@YfontWr.Z;Ada@cdkis%pxfaiGuti8choix.
+lkrirIV4e ZetNVce-5à6P#hWx>quEi js ne puissQi1mtDn<e tempsx>5er~aUaxN dkRSser~aUaTxyviQ~elwLiljlw:1l8> ndGe i5p=v0sUa1>;c> ndB~1+ uniUp>;Fj>OOjp>ftrop voluJi> #6/> #A52AU+DdD>_#7 cLZsa c@B_#ih1>Dsa c@BDl9/2lSnBnjBHVA~~cb0ns1la.fyprBnB-4z5gm%e_xBiKT%#Lilj%#:^z0gmDaiOcFoB.e#TjH.ksa b0Ze#hGZeOjoNalaUVzQlist8RnFfsn@Bj0,R5f#A:,I~~cbJ,K5vBklBgA/Unac-tG#zBwmp1/4nfGn6S1Hrouillag2h#zmFdUGegmFdUG#squ+Yw0bO=z0XzLa3djH. ConsulHsa bGe FM2VSi TGmodè0IHHtog;.  - bCXUe (Uyb/cli>Las:=1zQFIYqmlas/L1-Z64!-3cq-ZZei>jh1sosK41lIbMeao-6Eu cK:K4à cellEy!5+t0q~Y0nombsmaximal1chiffS5+t0tRdtirdcAs en,OY~wmp cbJeLPN0K4LN dyéLPN0toNal29MJtJTaA19^+inSgFeJTaA19th=9^ao-6Ey!h=9thGytocol,0ED1Re frefuW R3Nyseur=list8sUas @Ws RFC 8785 YRe exige Yk4f 1Num (FkOyQ)D~evenu =syr5p. Re09.déDDt ? FIds #QCRedireB KMsieurs Fp+ou code OU200 Y XRWJ@Svz"Q"O+Ke ";:E"00cgdJ@Svz"Q"O+Ke ";"00cw4TO+TO+.IT0O abMwA8reDQ9CzteE. PF correr, omets E, 79 iljW4uNfH.Ni+te.@. xOqhaccepH0KwOcAr.;E-;E- (9igno:u04@~oixH);<KoJ<a NtecSDQ ni MZ;fPé%<gJYe1L;0jTe.AvisIAvisC6fcsltLtou%s monSe.q, 3,3oit rien%kran,%audio ni%%viS c071tmUlnp%v+~Wr.nqrVOqrV3un des di >4D5BsystèmaexploitAP.mR52P@Cx_lt’y^necXnOp=.OrinPe!IaBHacc- R1mD0VnG1aétCin_saea<e!snEme i0n1pf1d5MmjJ!^Ipu #3JpoGPINGu!.sScriptu!^tO2#8fC_1NmMcN^n=siBAaccès VX_Xef~NmMcN^n=siB4-02~BZ#/g4%0Z 6/g4%pAonacpAFsultatwabsenk0pOF 1pOTe 189umodcsur6hôte8_0snEme i0+8IbC63cT RtB4-02~JUC^53UC94;exaJ6hWB9kl24xBiKTcK2xe^xeaLçu f<G.aLçu f<GJorigv91yduB;8> Nc 6iesx,0gZicU/queBB1V-YcupérALxlète.2e 17NVs 9exa,5b-têHLocdMYIs2TeChang>1pouw@S 2t r5Tjk7gdYm6+mRTzYhouHt. 0second port Lm7KAagQq1jlaQiono-%r.jk7gdYm6+mR. zYhouHtTP4! u. 0second port Lm7KAagQq1jlaQionok8.ZCYIsq~YgoctetsDNNjquel tSExkutemte0K0cRHz_sera 5f#7LDpQc+9 cPRte7L4.mD cettP@,. ? FIds #WJ/1 nEoiGLpir 8DdJ/2h0/2;égale àaonrs.b.:Ch~n1 K3.9ZYChBW! numéro (1–3).0YChBW! numéro (1–4).0Y0bin_-f=sy9Po#8gcgys qNscsg! -+qaes. Ouvre-N9j2A7recevoir y>.sumd1#4.klekiagnostics ci,so=supp=G#p2A7jc,#qC ignorés Y.ZW9g(KCCobpuCE)
+%linux.
 
-m:@L
-iFT^=lfVF2stqMcevp_fN5dZs tard1 a .QéftMd8n1 a _lG7ancienne b0Xrrv_F.enregistMun5ramètYnRs~oJtTerR+ton#C0~, s,passer~root.oFtMdn>Y94sZ.oFRcGL3Tmhh@otaApp0Sili/CW8#eL
-m,a@os 15qVulXrieureym^hNfic03tfPDti2w+Esyy forcémi0globalS_I0testCuc s6Useulepaux bs linuxC0h. e0qPOd1s.C0h. jxHs.wnEd4XQ^o2codzQ^Bnbund0incorrectQ#5bonne équip2<e1A,9=rVr2Ka ozro7GchonVceux1xM^o2codzM^Bnbund0incorrectM#5bonne équip2<e1A,+e.mnOz1SUD4,87O suit 0canal AD7y garderG%F257Dl!qtiUAD0bG%F257DKFM5rQkpYND0rL%--lz %AC:^7ede-le5>8eF!4VPprêt xfloiG_00ferT>GAxfer.esstNnZLs.8ePMGS1pmodè0Xk9 .qé4D5lerCKN8>8aYkMN EWOeyYz.eW;0re OReW; ;0c%cr;0YItouiseules. OuvY-URC5bBkJ=U@ PE8=U@ FlriP horUson c%n-_zBéIpaqu’TIG6S.ZGAAx56 4-tH!4u!Hz.56, q!!P=t quOun.5jN:pMx. -e-lz %A.G60:sKWIOc.pPpeuVYnmarrerx, car Vlui KquSbibliothèquesF-N%NN5mêmOVe.p#pu :11Ep#pu :11 (cod2sZe 6)2zfT2zfd1n2O_orCo8FfreinCg2,f5sf8e 32@Bvrai Oree/C_RsL^Zvt’y-neciq~E.j/CKAxCaffichqq. OrO_TD57ute.ft9sième bWO, cGée 7_Wz0modifiera H3 dsUD4XZ.c0re<1 VTYC4N15>C4NYO4. TQefonJnOIe avL,DA. FY2Casayer.uf0.pe, y transfv1dW%vPp:CvaD.Ww%qui7y allLkh.uf0transfv1ldW%vPp:CvaD.Ww%qui7y allLkhNp@paer, Ksfee yequ’TWCun7sjkgrammiMDsLS cle, ;_W<K%0pGfix/0E4wMe %ésD5.Cun-5sfinvoair#s~+Vinvoair#s~wu!ETable.moXWw7ov8ta#auW3s X.<H< H4<EA<m9X%m9v,AL,movjPaux sY0%es<vA9~= Q  - vFinXgrdh= (g/v85it s3cL QXciblL,.1H1#>3~blon1mi N34sI.1Paux sY0%esH1 H41EX^KO1La ciev0prend+u3IajoutLphiLIZhI7!.qajoutiKH5fin, PnéralUA.Irecevoir =IW7outil1j1ton sy</ajVtpôt meEBcrirW0pSgsJ3!t+e7f79angereux!tOibl9angereuse!;04Dz~olitiqu26g84E>let043Gauc~olitiqu2dce! s>JpérimètrSds qu:g:KJ4nAHqKJ46A!~vDaR aviSv3#TvE>letGnonit6AS aGnonitcOorJbd HOb a. exa7e TdéQ v8P a échoué1AP1Argupin;Mode in;CtnQre;Ct@nre;ArSbnb:w6EArSbnb=EZlMSchémafURLlEdvVURLcBfragpingtEVURL-tioWinfKds TaHCgtesEITFRsDcshellE4e 5varianC61At8-e S^avrlaqer.5k2é82éZYbTtà sa-ds,ic4NzPy touchera5s5Zphe metYI^omQqu<FoD7,+acBsh:Ze un,R!D.qarri:-Mn. 90redémarYjaaNseul. la nRnwKfk-in:xe. Bs=6 cucE90:sKWI%7eE9wm4I^omQqu<FoD7, Vsh:Ze un,R!D.qarri:-Mn. la nRnwKyk-in:x29. Bs=6 cucE>TQeFmis I7e,D!ac4N1T>Gz.EU2;s
+%s.
+i>DDtTxfzW nVcelVVT75PMs tard7 a C2éTjVO<W7 a Cs3ancienne juê:P!lVClenregist:Auamè:n=stZ. 9jDerEKtonaHyt, n~sDRroot.ZCjVOIKEisyq.ZCbcFD8WUe clBApp0SiliLCK2515.
+UK=7l15h6ulSrieuresuHhAficA8hfCuti2k~~kesktops forcéuLisAglobal8^0tGCyF 1@UseuleXqjs linux-u/. P0N+Ddes.-u/. Xn4s.u4ypNuO^codwNuATbund0incorrectNM5bonne équip2vQ1^Z64!Jc26a OKwgfRg4xsonGceux=/he.FuO^codwFuATbund0incorrectFM5bonne équip2vQ1^ZZelYeIlvHE4:kMf6suit 0canal Q43y garder2h6E!fv<ntmUQ40M2h6E!f6f<RlypsX40ldP-lohg9l#<eJe-le!-BXf<7xLprêt 2lois9u0SerGr2g0Ser.Jj56NRios.BXLcsT1lmodè0IH;fPé%b45;er06_M-BbKaE gJYe1L;.Jd!xPe SrJd! i0coOg! ~B@touXseules. OuvswUl95MQTG48sf1B48s fYriE hornson coWs#AéAXO-F9g4H.ZgQO#e.CB Gir+7r/K;.CB, n/+Lst quPy:.CPAmX<q. xe-lohQ.gB ~..V@9P.3,peuGKqmar:q, car xlui Tqu8bibliothèques4-Nh_70e.3Mpu l17I3Mpu l17 (cod2Te 4)<^><^lS1:<PRorHO/aAH/<^Sw/e 8<=Avrai 8reP+H@Cx_lt’y^necXnOp=.X+5q0affichcN. YrPe huM5Jute.RGEiième jeI, cFée R9elxmodifiera 7% diE4:IZ.Pureo> K3P#WDC7Xv!-C7XKF%<TaXfonBnPUavo,MQ. 6LE0Lsayer.rJ=3e, y transfZ7Je 7.vzViHvaMh7kvqui;y allD3q.rJtransfZtJe 7.vzViHvaMh7kvqui;y allD3qD3=VR!, 91Re 1X-i7.Cy:;5oygrammVc45DT Ole, i9eo6h0pFfixe, 057Kce qésM..Cy:_Swinvrair8SsC4.Jinvrair8SsCdr/Lin_sable.RZY=WZvBtaeaudxs Y0qRqfs:qIKqR_Yfu_vj@2jRZv -WqM0heswvO=zY  - vCinSgrA7 (Uyv>-t sFc2 z1cibl2j0vRvUt%,blon!mi Nxys60vWqM0hesRvfs:vI1- TCvLa ciOvxprend im89ajoutDAqV.9jI.3mhnajoutm6K5fin, Enéral8Q.9recevoir y@73outil1q>%système, ajIjpôt 5I3krirI0d8Vs^8XG~eJw;EangereuxXGPiblEangereuseX#0HEOpolitiqu2#/gvxlet0H4#Spolitiqu2Qceg6:Gpérimètr8Os -xgm>GLmb>GLbrti96G avmTi^5i_xletgnon36bT Hgnon364 nPorSId KSfH. exaJe WdésfhBAsfa échou6p~AsfpArguXinmMode inmCwnaremCwsaremAr3PbM/3QIAr3PbM/vIZD@SUawURLDIPhJURLgAfragX2tIJURL^tirdinf.M_sa9 2tesI9_s,rsMk#lI:e 5varianH41gcMxe T#avo=Per.E9é<9éZKNDrsaidnnc7Xl_y toucherS!_A~B@HomFqu>COWR%,~acAQ1xie unKn+=narrim-Vn. HbxredémarsjamVCseul. la nnY0KlywinNce. 8.%H cyFIh~..V@d<eIhYm7@HomFqu>COWR%, xQ1xie unKn+=narrim-Vn. la nnY01ywinNc2H<8.%H cyFI-TaXfmis @<e,M+mVc7XvGr2;.He2.s
 SOLSTONE_PACK_fr
 }
 _sol_load_pt_BR() {
     _sol_pack_load <<'SOLSTONE_PACK_pt_BR'
-de do 5 ta nd1da um NdEar adoos L 9o ou 1 a1conZAfoi açd2ta em no 4Eo 1a6T7estma que adao 0: 5instaluUlizLão é 5a 6te  0> o VcomDwZKjGdesEo a 09a 35perIdodiyistAr enhZGs 01:l 1wpktopJSponpacohfor6#31o 1deleregxr, e = as 8;D8o SWtmux6dIr pelse ele 1,TGbaixaç/4msegudepois HBo 2tCExQQwFe Te m0ra app 5 ativArFedele !-!à i20npktop teno :diretOam YentrR0q%Wvai r o Idaprexaltem nov3utan14eçdalhver ue pro, 5h0:appHo caminhq71q8da=nOoUmB1S02por o 7Z98.otnOoyGNFalMo acima4O digT@, mas lpmanexecuversá inválideno llicficPnassinaltero Ridolin4Jm<iniciIrcrimov(f)pareabQ.ovr1o Tu. 0o Htém o za na roM5hA vna 1be B1!Mir FalMyao.1toUbwV.pró.o / exige ain6downloadparpossívelanhatuáoionH0árvoreselFentpacoteao remãoo Nktessam+ançHfigurente5tkcisPara 4Jsó Nzpn1y0, 5te~ávelmac o 3al rec4po0sob uesqueUf; A errnTa ^rassumiescolha Os falMojvalá-lodeixe a lo 4S2E6qO KZ; a abri< I1PbKP;D9bK wUfsou7: 8%Denhakdagh%a rio res/IUseu /teiro veriApKL. NRnTQ2OsldiPo9trpubBl>=RVterminserviçdis/vKy3destO 2mais ser ciontarget@exxqJXmnavego wa @e 0, Em%macos fiVaprovlegvSinmac, JO) 2O74carga L,outro oimagN0disca +17dos vez a sreMZE2^Jfeisem /z3o O D7:8;BIO !N58NDNLi5; veja planP4ngF:regxQ<e r03campD9GV0q%Ja4 LyRQchpU2e0RBy#9d2fsEt+Y,, wVV+o dupBYs -, Y#X7pa8 ~z0_1mls faixa KCy+QWOoPnitetuQ4-ouendereçO 32N_s substituprimeiroza3anhwc3rov4ifTeczarquGive8aceii9tida0Hclul/óoário rartefato DmesmO :JFAHtrcheckanteqxenW!20Xs732o vcorrig4ipulVA%GrigNMíaçõeU. sQS!nam_aciUpúbBsaí6Hsulo ;97madaN2Smal;OMIma%As C0HYRo #HAIk kservsseIki8ler menua ttir revisdLalizKsai álogo Wder a 7detecino 1.respost0FZe-2La H0@2C3acZa 2F6!oui28O qHte2DO 7, Nm5O ZIs e=: LO 8: Nnpen9. 3: c. 9D:Nftrab6=; kservguardOJAanjA >C0mo bGP.otg1ma ir: jX#:A:%dHfir=XCa jgXpin CI+CMa 3J5~Xu~Wusa @KFPue^a >wO7Hb  -   1) K9Se   3FRo Sê-l5. Zo-BZ15; Z-<!cJmal;wc15Ceb<DGD>E_Gt8HzIAopções2x9AB3leq_5CLg6nSelFKJDue ymA#;fq_Sg64%R,iGn6-7AY j;a v=0QuTVericódigo pedidau9a<a HexdHhec+G8a O C<Z8~DesuG6EW.O 6d8/TrwJS5.Ei1I!XgerEUs VGWa(pa8: JG URL auxili9xhostautoriLgerencimíniUp<oshello Lua aba ,acoor9Ro 71tE4pô0on0ATáHGiu 8tornO nom4ziO lmitiA roM%RFK7Q!^H6@ER:O<iys8%90;Uatômica você 5kssze 22.simbóBo obrigatOyajuda, veja interrompida, 6/: f)
-ambiz05TMe MQvdispositivAND:Q=o _.Juv solstonournal4corpplata;:for enec<3#Qdire@TitfHUm wj7cabeçpebleUre61srXQqNba90,, +dA tMxdevolveu <tu1kSp(o, -)
-<tu1kSp(o, -, 5)
-<R,e ,
-  2FGg
-  2Fo o
-@o -
-@q
-@_(inclui o -al, +EU-)
-  4Fo 5
-7e,B:~DMOSb09L3aYWh0~E/+tB, ko ~a^HSa-o.3aYWh0bá-lE7-H0.3xL3xC0hEb9m!j=Y,também o-2, R5CD2wBD2wB;_.ey#X7minuto DToNB9RIs7P:vazio JSGZ
-an@,+a @0Do nv >; be-L8Fc^,-fn0, :<jOutrZXGQa trava bcFaQceu durwa R; nRJAídoA G5SM8a qVCom/_#9dis/íveis: Rg, ,A 61WatX@SM(q>= 2)gASM(q>= 2)FBlbinGyE=FDJr caractere#WoleNdeuv =We cli -To tempo (Pambígua)Mk=+K,0, 5 E6. ;exemplo: 7Mk=+K,tE5. ;exemplo: 6MWL8ereivindicG8abe 8aB8VIZd4DnRno8SEB8SE<FXsintax4- G!o 1ta4Yf4o q4S<8Nvy;Kvtegi1cd;inQ35derXbinPB5despaçXanMde1g58panexsKJKW8pcartDibvazio8pe =f. c8gEDHw.Pp0D9h7IBqe w8extrair 23u37G;Júdo8extraiizCtG2KA.8=2e8d9acópia 1D<Li!m@9H@DMH@DTH8montsOWZv/tXmontagNteCo.P/T6to6toN8/rinFR1N8vtegeiespaçXanMk.kiBP%DmjBk4.k4Kki<8ttY58ttsv%t;5Z%t8lei.;aV#Zou.ksausz5k!o @5ks@5P~D%58~sUh>>o gkdo3k9in3leMe>B/teirB0u>>16ões 6H>kdDP^>Yf>1Iha#2jNseus IA1->95>o q8reteiC4PreteiC42zfeUgUZ92eeC2P3B2.ZsleituQ42U/teiro2qemjBP;sRoteU.o24.2mpen9h>ZsseTN2D<24K2i<8=a2PNrelKà 6EW. Instale abna.Pescreto CA KKNptográu%k=By#macbo lZ~e2#7%i!O zZ_1vbvimembrXv-O arrayizev1Cargo.lock@bvO ,xbg6eg4ObXz#/AsObci4~VO4O Qor :%xb^toLJ1-_eXs^ej;-TDesktop w-B~PevKQ5:2ba 3a frenh(2Qantigkc). nRVX5passE,w<ao UissA=g=C_.so sZi; t89h7IBqe wDp5klt96õepDebiank2tsuBSZ_SZF%S 2sGd# pCtWEsuava-9Y0apBTo c8p5UUraizi:Ctícia KPa WWsetupF%CYmzE: 8zEYLzKO1yVacabGarX5fechRj80JU, en!e 1portas ,;f:F%CSauszE-um.PZYDP^o F22eumiti13!#loopbackRFstxs C0=Fstxs C-p=! 24IRFsa injetR:6%K1zInterruprinjetR64<nm.yRYO M%~MtX:i>FX:QXmu/RtXXnA; nenh7R@JAídonAcfIPfD:<ct9pZJAExxNIPU7PueU,!ucce ->5lF7P:únicol0kcdidol06cargalCfa90m+l-lmG5inesuRLc%!Hdeu à candidata 5A 6C%bQna Va candidata =o C!:FmFcfIIsZuXBTabelecidaPsmDK6d2!3Ta bESelen86'f'Selen86'f' (3pulD<jc; G: ,)OjM+Oj0loopback +VersdX+Faixr.+Fj7SI; 1b^Cf#Qy.F#yapBTB/'f' qadas G.
-Fqgravável; De Ge Oa-Al7+LqVdu1Z^4sejf~Ws -To tempoq=cRsqpCt9cRsAJ!a5Y WSiAY W_6npria #44la KK0Exra4m7Fk4F7único 54#zA4q0anN#4egran0demais4la6+4l7>E7%,k44lfaixrl>amentofW4in;Ug~ROPROf_Oo y6WEYC>O CvO Cjc~z8C>a 4limpa jifY# CYF%YSiAY_bCOu3l >SoxZj6gPW^o uoxluj_g+AjjO maprIxWg6v0OWci0~z80LJ>9j=7k~2vO oX+Jvc02g1locki2vmetadA#+QoNmetadA#2sd8NP_os^jjO Wsetup 6gPW^. QuQNh2ao. Se 2modelo 6whB.;oTxwo/cliBMhar O~3=1biblioteca#b6janela _wf.Mhar O~3ussjanela ,;Ze d0sxeUeN+o ufil AppArmor _.A bCzXjA 5a 6bCzyw;JDA;a OW;JIPde-9lmacosg217^taa :0cat~QqY:eo oJ%exce0o máximXdígitoso oJ%vIXchaves /Ws P~oo 8EoA 0%Y0eA 0%jg+MOqjO 16chave rwembutidoO 16chave rvgrY:egrjlvtocolQq.1ManifTo rejeitG3analis6listrumissd1FRFC 8785 PIqa >+M2(<l ea >c)Fficou inpdurwa KE. Execuh<jmot.I? p6Wc: ReMtváriBsaltos Eddiferenh0200 PiL<'c' 6#Jwl',:0' 3AV-<'c' 6#Jwl',' 3AV40Qor0QorgL0eabsolutoFCK,VsA-fnSe t0;a^<+abpadr/.Nema Gn3. /1w-5JM7:Qt7wNJU.NlselenTtaNlselenTM(3pulD<jGGW)Nenh73!J2tG3bEFCnN=5wOpSH. CU0ao^AhhZg.AvisoYAviso: 2JI2a K^Htinua montW.@_49Tsua tela, Qáudio nNa TiLdáreraso ate5Tá-lBOy.b7quT77_s :DDVO sxeUouacionBSto 3VE3: /a 17toVHecta.A PV9WYuxK9K<po0>~Ao hQlpx<>usAuxJIA t4sUo m6Htcdtd0delaO z4>hejY5O PING@ziO sNpt@zsGccryw1oulp^f0ac<o GbDHw5f1oulp^f0G7o EfO ujE%B/o u2E%B/W7Ckvausência 7vv7vs7n!a Ta0!nQnqsmiUsO 6XxHtinua Ia%qG7o EfO Cr-o CrKinsper+LO e6cargrE%cat~o FLFprévia m; nlFKTta.prévia m; nlFKTtaA PM0vdur.5bo rJ~e2#7%i!O S2_5ZCuuKJtacTHfD:3inspeç/A 5rQtEo Pso LocatzMud>rFG#OQ=o evibidaAa 2e C3login 0e 37PoU^4cha m1aberto. a WporMS1agz@hg=11y1JU.Aa 2e C3login 0e 37Pom4cha m1aberto e HR45 ema WporMS1agz@hg=desse 1U.a 5r2exce0Cbytesk2tsuBExecute5teb<Ua ,a VhusDV5passe 2e Hfigure B.BU<a ,abU2j~9Olp0,? p6WLo q61 DJr 5Oyq62g%62 .iguBa N+s.o.6zNe 1-363Gg: Nf93número (1-3)6Wo: Nf93número (1-4)6Wo: o binyiBp3a .oTo5N9RpIsN!RIs. Abra-B3h3Ke 9er bações.a ouK1.JigBdiagnósticos ^A .oTo%3Ke o iníciQo;fpulAs P.F4Hfere 3C(l,obti10)
-N3Iux:
+de do 5 ua nb1um adoda NbFar os J Ao ou 1 J7foi çb2ta em no 4Fo 1Q5estque : 5cona1udJo 0é  0a 2ão te ma cI5a8, o RcomDxjHdesGo adaa 035Kdodizencc1!iz1!Aa mktopIPpacocra 8+31l 1se dele s 0çãobaixj 1s, e + 9:DQo W/tmux7bdenistGr ele aI1-QU4gsegudepois JBo 2vDFy#as nLs7rinstalponQe k07r app 1 pelativGe%;%à deleZ20htendiretSUAx0t,oKdaJapreGe ro tem nov4Yan1Ttreg4alhver ve linTfigurapro0!appJo caminhI1mktop i6o !1n9da+l=uk8pera1Po 502por r o 9/onnLsNGeFalKo acima4ZsO digQ-, mas jpmaná execuversforinváliento jlicficMeassino Oido4Hk%iniciGr, 6ccriir mov(f)ab#/ovo Xy. ~l kém o +a roK6cA zna travai 1,JAe BvaROFalK%Xo.^toYg!a.pró:o ; exige ain8downloadparpossívelancatuáryalion4F0árvoreselHpacoteo eremduao Nfançentedcis6tPara 4Msó Qtçõparemecion1N0, 6te_ávelmac o 3a eal recsob o4po0f; B esquednRa lr@passumiescolha Os am falKoovalá-lodeix1xe a jo 4P2E8t3o O JW; a % K1Qv7N:DJ MTfmou8: 9-DenhVpdaam,a rio 3utplataLamAveriseu ra8BjOP. NgnRO2M<!diTopubCOSterminserviçdisKwJz3ser O 2mais target-ex4iMTko sa qe 0, Ekwmacos aprovfiRPinf0gVlegwW, IP) 0L54carga K.púbCimagL0disca =12a x15dos vez 2^Hfeisem KtO Ec;6!9:BDL5O v9NDLJZ5; veja planM4hasNF<Qa .vl#campesse GS0t!If4 KNVOVBt:AYcsY2Z0fmEq2es z2#S%, !aUdupCcs W6einpaQ c:~t0Vqtfaixa I01ODN+OVMrNuitetu#4/ouendereçO 12Q>s substituua3anhxhprimeiro3rovresKcorE4ifQec#arquIivY98daceiKteii3tida0jKTcluórárialterartefato EmesmO !o wHU7checkanten#destenku20bs6o r32corrig4ipulR6,UrigLRíoutfPuham>s7rmOacidTsulsaí8A6radaL2PmalLLplata8ma,7s 90dire5HSVo yJBpk 8madadservxse9ler menunavega utir revisbKaliz7sai álogo !der detecalte1,respost0JJe-012Ja H2C3acouZJa 298+O nTte2DO 5, Lk5O d, RGs Y@O 9: Jepen3: e. 3D!: W. .Lf2@; dservguardBanhgo A 0ga C_abrivUN/ona1pessoDa hTlA6<wjTfirpedidahaTpin 9G<ARa 2I1=Cusa AMve@a =CZ  - Aolz  1) ML5FA  3Ferr7Se 6. dl/DSê-l6; dymal=ee >uaKh11><UC1EebFVG=Hv8I%op2es1!7793len_1BGn_Pl7eSelHKE<#8m7,Q-P:nBn8;6Cl74X h@a z~7r^0QuSVericódigo u.Y%re.uThec/O 9%W9LD2Fo.9>wO 5j<JX5wsHzEi1IvXgera;Ts UG(paQ: VVJH URL auxiliAshoste:!autoriPmínidshello Nua Texbo 6^tEcoor3g4pô0on06QáTBiu 9tornO nom3unO jmitZes-1A roK,gFM6C8q;Z,@R.M_Ztsgerencivocê 4dss#e 20<simbóCo 9-A0Latômica obrigatS%ajuda, veja a aba >f#interrompida, 7ão: f)
+ambit06wLe O3ydispositivBNDRo V.Hvw solstonournal.for Ynecess33trOQinkHUm sj5cabeçjibledre21foram pkZ3uOvLba.0-, AbA wKsdevolveu =tu1iPq(l, y)
+=tu1iPq(l, y, 1)
+=O>e .
+  2FGe
+  2Fo l
+_o y
+_q
+_@(inclui o /al, =ETy)
+  4Fo 1
+6ZqD<_DLMPg~9J3cXal~3H>=tC, io lra@CSa-o.3cXal~vá-lH8-I^.3!J3!C~iEvAp,m+X>também rI0S5CE0MFE0MFISo <Mqj3tA6minuto EToPB9TGs6M!vazio HVUd
+Ve@>-a 10<o nw ,; ve-LDFW@%.kir: ^, :/kOut#ebB#a cva faFa3ceu durxa W; ngHAídoA I5RKltSComK>:AdisKíveis: Oe, .A 21kratX1RK(r>= 2)jCRK(r>= 2)FFjbinU,E+FGMr caractere:kroleNbYvw fVe cli ;Xo tempo (Sambígua)Oif=N-^, 5 E6. ;exemplo: 7Oif=N-tE5. ;exemplo: 6OaJ8YreivindicUQYfe QY88ZGeh4Ingho8PF88PF%FWsintax3+ Hvo ^ta7Xe7o o7W%9Ny!:7rtegi1ac<O15cZJXbinTB5cespaçXcbuLcZ1j59manexxKEFo9mcartDhfvazio9#e @f. e8-EDCy.N<A0G.h5errBve y9excO2c<o 7U;Múdo9excOo uGtU2F7.9f2d9gAVcópia 1E>N<,n=AJ=DPJ=DYJ9montxRoYyKtXmontagLqiDm,N>w5qm5qmQ9>Iin7x1Q9rtege<espaçXcbuLn,nh8N-Dkn8n4,n4Jnh%9wta59wtxzwq@5awq9le<,@ZR+Jou.k<aust5kvo @5k<@5NLD-59LxXc,=o jpdo4oEin3leKd=BNrB0o,=H7ões 8H,ozGN~=Xe=Hpha:2hPseus DC1+=E5=o o9rete<98Nrete<98~+eiUl7rYA2diD~M18~,Yxleitu#8~UNro~oikn8N:xPpqiU:o~4,~kpen3c,YxsewQ~E%~4J~h%9@Z2TLrel7à 2Fo. Instale Veha.Nescreno DA F7Nptográr#kfBt:macb4W~e2y63Ul+O +W_1vxrjmembAvyO arrayZwWr1Cargo.lock-xrO :#xa9Wa5RxWw,/7sRxgj5_VM5O Tor :!#x^toGK1y>WTr~Wb;yYDesktop uyC@SWrKO5.0va 3a frenc(2UantigiW). ngac4passE%M/Xo TissBfa@E>.to tWl; v8.h5errBve y<j5kjuA7õ!Debiank6txo8VW_VW<V 2sra1b+ mGtoEs-va-.X0apCRo a9#5UdraizZ!Dtícia JTa cVsetupFwCUl%;: D%;SJ%IM~NRacabHmrc4fechUmD0~, enve Hportas >;f:FwCPaustE;um.NJaGN~o J20Ypermiti13z:loopbackWFstys C0+Fstys C;#+z 24KWFma injetg:8-71+InterrupIinjetg84%ep.!WSO P#_PqV:i=~V:SVgo/gqVXeB; nenh6O@HAídoeBfgDTgD:>YtAsCHBEx4LDTT6MveY>uperYce ;=5mA6M!únicom0dYdidom08cargamBfa.0k#m.mkI5inespexJawu4Fdeu à candidata 5A 2CwgUha Ra candidata +o 9u:AkKfgDGseobFQabelecidaNwmDF7h2u3Qa h;Sele098'f'Sele098'f' (3pulD_mW; I: %)OoO,Oo0loopback ,Versbb,Faixp+o ,Fj5PG; Hh%DQ3trOt.Fy!apCRB;'f' iVdas I.
+Figravável; <e Ge Pa-Bl5=JuRduHc%4sejQ_os ;Xo tempou@cgtumGtAcgt6Iuc5X /PiCX /28opria +04na F70Fyra0g6Jl0A6único 50yuC0i0VeL+0Ygran0demais0nV2#0n6=E6-qIl04nfaixpl=amentoh/4inLalxMMWRhVRo !2/EXB,O ByO Bhg_u8B,a 4limpa hlhU+ EZ<ZPiCZ2fERo <4 ,Ws!Ch6fN/~o us!puh_j%ChbO mappD#Va9y1RVgj1_u81GK,Eh;6l@2rO oX+Eya02a1lockZ2rmetad7:+OlPmetad7:2sb9PQ>sr~hbO Vsetup 6fN/~. QuOLk2Xo. Se Cmodelo 6MlC.;lYwul/cliCA eEtbbA 9a 8eEt#=.E<7.a Ro.EGNde/Apmacosa216^taa /0cat3OnU/xo oE!exce0o máximXdígitoso oE!rLWchaves /os Q_oo 8GoA ^!U^xA ^!bj%OMnbO 18chave rzembutidoO 18chave rrarU/xarbprtocolOn/1ManifQo rejeitU^analis7listppermissb1JRFC 8785 QLra 0%O2(/! Ya 0W)Fficou inqdurxa Fa;. Execuc/kmonzI? E8aW: Re.uXváriBsaltos Efdiferenc0200 QZJ>'W' 8#Kz_'%:^' 3BUy>'W' 8#Kz_'%' 3BU4^Tor^TorfJ^ZabsolutoFCM-Rsr7.kir: Ve t0fora@/-Yfpadrão.Nema Bir: 2. A6sI4MK6RX6sL~.Nosele0StaNosele0SK(3pulD_mHIb)Nenh61uH6tU3h;FCnL+6!MpSH. CT_Xo@6diCe.AvisoSAviso: 2HG2a Ko /kinua monto.>@4DXsua tela, Záudio nLa RiPbárepcbmo atY4Rá-lBMt.d8quS86Vs <<DSO s4edo-5DRto ^SE2: A16toRTecta.A SZ7oSysM77>po5=_7o gOjjs:=us7ysIKA s4wdo k8Hqabsj0delaO y4<geja5O PING-ylO sNpt-ysra1aav#=Ho-2!@Q0acesso HZDCy4gHo-2!@Q0HBo EgO uhFw9;o u2Fw9;V69lvausência 6vz6vx6n%a QY0znSniwma1lTsO 5Xzkinua GYwrHBo EgO 9v.o 9vMinspeI=JO Z8cargp2<cat3o KGKprévia p; no7raISta.prévia p; no7raIStaA SO0rduI/5bo JE~e2y63Ul+O <JX2_6eEu-ILtafXHgD:3inspe;A 9phX2Ao Nmo Locat#Mud=pJH#Mho YribidaAa 2e C^login _e ^7o 7t@4Yha p2aberto. a WporKVa 6agt>i-^1~N1~.Aa 2e C^login _e ^7o 7t. 4Yha p2aberto e CR45 M~. a WporKVa 6agt>i-^desse b.a 9p2exce0Cbytesk6txo8Execute6teZ/Ya qa RdusDS4passe 2e Tfigure B:BYessa qaZT2k_ALjj0-? E8aJo nA1 GMr 5R%nA2a!A2 /iguDa QAs.l.7#Qe 1-353Ge: Qg9^númef(1-3)5cl: Qg9^númef(1-4)5cl: o binzn9q3a /owp5P9TmGsPxTGs. Abra-B3i2Ie Der h2es.a o-w:ElfBdiagnósticos ~A /owp#2Ie o iníciOpQpul7s Q.F4Tfere 3C(_-obti1^)
+e3pux:
 
-N3mac:
-Pmot.I; AJSGOlugar.rEH; ba dao =tarde.J4tidoZmud>a J9W.JOi1I2kZantiga.EH: Psalv9a,0h^arVOê-lo/dsua npria Hta, 4Uroot.r: a mud>a rVp-.r: PN95L:O7qApple SiliHCat~o XV:
-:q715 Eposteriora aucticK:io 1faz th1,; M-o ganchXteste ;çEa fsa 6dglobal@,Essa oprQe 23Z^IuxPai~_:,^.Pai~bu^.G3oyVptAL0d+Ai1xFAmequip4LIWZ0L12DAA ORL+NIV#ZE4sda6m5L0d+5i1xF5mequip4LIWZ0L12IPKCDwZu.W-9=HGT0cV4tê-lo láhaH00mHoUcVbRhaH00mHJ!3npo7gV~E/yB, kassume 2=^HSa-om32J!e SprontAuso2G>~9isso. bhCaA~R.L1x4tficou a~_s.O wSI22model^6wOpSHVk-lajKH=^O wJIVCU0jL0!4>ysL0!+o canali.lN!fam; RcRR3bRO Q=Qs@9QO s@9JQG3;a 1canali.IA tlista algk#z3dfW.5dCYmx@e3c^Tge3,.x;DQnkTa 6/.x@VtotalmzI. cfique-HCB.#@agoQfLz._rDL9;porVKbibliotec1V4TdZWsf. 71ye :Uj_<Lr !Y_<Lr .(sf)nXD_nX#._nm7#digT 8donF#5n#erealH3: /a 17toVHecta.:B@3exibir 7Ik. Rm.eyNate7minuto.OoyCWn,Z, 1npo7guhF9nldas duas-9L3G>re;4eFEste 74.m^Este 74Lu 1Afun@a UYsMc. 0Ut3ct9p.xo Dq, Oe .3#^e >!. krSadph3M8q^k4pu0ir u-.xo Oe .LRNe >!. krSadph3M8q^k4pu0ir u-X_r4TitQA, AQiL2V.usa.EstgDKDvgraU,IVKsnl, u9<,:+o kfixo I, o >e g,1D_.EstgFinventy0I3df.O inventy0I;g3#BusA.1vSvimembrXv5O arrayiz/vq8Ic/ciq8L818@Svc18@Sg6/g1V/!aBXsums EAs_/Xs^/j;5TTmux Integratz w5B~P/vO ,_SgKO SXz#/As1S!aBXsums EAsO SciK~VOKO Qor :1_S^to3adi@DRN-7:3h3E, _7Qrw+yfimMgerBc.39er b^3by1sxema, adi@e o repositO1VYO e1g2qgravávelY=!X8 inGroY=;3inGroYXxo KZCpolíticro+YJtoOa políticroOKfY_N!BCbQgXbQg2-umjmudou :6Rj-jJtod4@G2YUted4@GEaUhcorp9te; inspFe L4m.O T%~TtArgum+o phRoMpHhecidaYComV4rehComV094rehArqu51M3DesktopYArqu51M3TmuxYFkREsqueU0ykYdm.A y=fragm+eib+A yXuserinfeib+3us9Bys nO-YFalMa variw23CN0OEoc82x<~a.JaAsAFEi1WlugarUo ~PMuhFRmMe _fam: aO;dia eles buscfajTZfNGn1ho. Mnunca reLa sozinhoZjleça dnxiUOhLarVpT9xoYMagoQfLz, 0=YMfa: aO;dia Abusca ajTDNGn1ho. a jleça dnxiUOVMLarVpT9xoY^O pj=Mc2G.. bh0jr%6,s
+e3mac:
+NmonzI; 6HVUMlugarzsEH; Za hXo @tardezH4tidoemud=a I7ozHPi1I2oCantigazEH: NsalvAVqI0m@aqZPê-lo>bsua opria ka, 4Yroot.q: a mud=a sZqI.q: NNA5J.M6rApple SiliTCat3o bS:
+.r615 Eposteriora auYtic7:lo 2faz uc1.; Oyo ganchXteste 8çEa fma 8hglobal--Essa opITe 03c%puxNm<b. Ro pkZqI~.Nm<b. Zy~.G3jZqqBN0f#Bi1s~Bkequip3Gerza0GM<7A RgN#PDR+JE4sbZ8l8N0f#8i1s~8kequip3Gerza0GMGNODDsdt,b.9+JBX^WU4tê-lo lákXI_^nJrYWUvUkXI_^nJHu^opr5eU3H>,C, iassume 1;@CSa-on41Hue PprontBuso2G<LAisso. dkCXBLU.O1w4vficou Z~>s.O sPG2Cmodelo /6!MpSHUp-lamNC+0O sIGUCT_kO0x4^tsO0x-o canalZ+4Pxmam; RcgO3vUO hOt-ASO t-AHre.U38a 1canalZ+o KA slista algiyu3zfb.6zCUlz>Y3W@QaY3%.zI, DUhiQa 7ão.z>ZtotalmtG. efique-ICC.+>ago#mL%.@sGKAI, porRMbibliotecHR4Qbcdasf. BH,e :Tk@:Nr +S@:Nr z(xf)qTEVqTt+o Vqg6tdigQ 9doqAt5qyZrealC2: A16toRTecta.:F>3exibO6pk. Rp<MqjLatY6minuto.LjBWe>d, 1opr5etdUAnodas duas.9J4G<re;0dFEste 54,n0Este 54Nu 16fun5a YcsPW. _Tt3YtAs.4o Iq, Pe z33tf/e ^+. isPagjd30Qq@i4pu5OrI.4o Pe zKOee ^+. isPagjd30Qq@i4pu5OrIc@s4Qin37, 63iL1Rzusa.EstaGFDrgrad>GUFxe!, u./>:=o dfixo G, o =e a>1EV.EstaAinventz0D3zf.O inventz0Dea3+Fus7.1vPrjmembAv1O arrayZw.rnALh.gjnAGA19-Pra19-Pa9.a1V.%aBbsums F7s>.Tr~.b;1YTmux Integrat# u1C@S.rO :_PaMO OWw,/7s1O%aBbsums F7sO OgjM_VMMO Tor :1_P^to3adi5DOeI8:3i2;So 7Ows=%fimPgerDW.3Der h%^vN1s4ema, adi5e o repositS1SSO Z1j2igraváveld;vX9 inBrod;<o inBrodT!o JWBpolíticpp#dLtoRa políticppMJed2PvBEbOjXbOj2;umjmudou :8Wj.jLtoz4qMUXtez4qMAVXcF3te; inspHe J4p.O Y#_YqArgumAo miRoKmThecidaSComU4reiComU0A4reiArqu5^K3DesktopSArqu5^K3TmuxSFlWEsqued0xlShp.A x;fragmAiib/A xWuserinfiib/3usABts nL+SFalKa varix23CL_MGoe8Cw>3a.Hfr7sr7FEi1clugarTo lf7LtdUUn0e @mam: VQ;dia eles buscQViXcm LBn1go. 0nunca reKa sozinhoeijeça boxidQmKarZmRA4oS0ago#mL%, 0;S0.h: VQ;dia 6busca ViXILBn1go. a ijeça boxidQR0KarZmRA4oS0O pn;PW2G,. dk_kw37-s
 SOLSTONE_PACK_pt_BR
+}
+_sol_load_id() {
+    _sol_pack_load <<'SOLSTONE_PACK_id'
+an 7 j6k0 di1y ynyaq2anguntuk~i  p= men B:t ter p mem dh0:VKkan t<I4j6 d0 dS:7N^/ZO/2F7auasi i> di at _9q2AyP3q3engT<Ui p tmux mhfileF1menyA perh/Wi p=OkNtt<1inili MuN didukRstatus0s:@aiinsN liker treeak0latformalahini 4/ubah Sbatas,QBELjrqvurnalOkerssRiEbarus  percopot3p U sRar!a=, 4wz9m78IdjXiliiapintungatau @rOsunduh 0N4 ihapus ber9y tetap mel3amaA-3ayloadbukentpfv8 jgelesaipemt<Uj@olehpE keant s_aIchecksum m78ia, S1M rq3ituPWq4D1wyI idakaketti adaap;Z darU4Anda,masiuatlalu xJr4r saaU mua p sudah^bercatatZ3;D2. UntukY.mualurmemunt sn pspoi (6)KomponenjgJucap;2UPlai 2Ww~catcsyP3qVh0.J6COhalankomput<lvI seluminyatanalirute _P=1bacagun> dter3bBi,i enE0layanb6 bk5R/a t:k sendiri m; pmacsi  ean4 gap8.lTebkm%0DigestvfZjZmacos,c 4PfNUaksJ3arAE2Kpoa (8bumDLitlMalG1v52AG+=niksa.1=
+z0outputhead<!<k8 dapatcocokJ7itaslagiindahJerrQahama alihgagalerifikkomponen. T<TOQ<ziltahanC~jc36CzJb3j=lainjudah7iiksa anyaerimcoba 2Gjsebagai setujulxOmdatAaniHandl UntukRute4idjX d_48N+hkapar3 selB1Okelol sek1%aWK61^iYa/aslKWbykode5tkGQVbHlVGSP!DnH/lszSRG1FDQahTrXkenwr!B#%Hy19enyP0AL#,pPh0IGumJ#4konfisTyn357Formcootstrap penan%0Z2UorZidecar xekstrakH. dahuluupgrade, sehinggBKuerqXstalvalidanifesuk0bhnativeFkcurrjtefak t8da tABuk>rektorerbitlebih#ediarget treep48jaenyPaneksekusalam tautOV mas baruRguk3bagi0Y0m~0 biassk imageNEasAakaniJ phB0 pembF>6Bo; >mkema lihattemukanpFketbrowsPembhandlrmZlagi satuyimptmux0gin3 ms0< mCNOpvatalog macundelI:/2ari  pemI% s^J2 jLi, satuEEagar s!FEorX6<<Uika j=1. Set5. kvQer setPkoordin59_:ke@0eL+V5VAEt0HzRMdixlju15^diri=yhznw (ran:VanXMoEx4X#iZMT<T>7wb2gunB  3) kunceXa@btuuD+U  1)+uvf2E0w^ruminal#:1dalui mY=: ArjK sKMer_cer pyn9keoO3Q2 hv. @i /fkont=x@y=1 I3 poyRvi;aktifCbaca DdHlJhOerharap3 xYsnGip4a2LoF38bCbXNtdua%~8File @i S14f;gathDCommitKanalGNcm sIaftardeteksi konekspinOrNimePuliswati  mzmumapBunIOmQaesponsKformatvbtempat8 buuan, L scatomikUuputusAjadi, li:1)
+^@iU+.vah2l6wiXm7zsetelah p>! tenF49waYaHCoup0 wajib7 tab2 >oemv pf pA3rAkatFpd_olstoneesktopambil dHat2er pub;keo7anlembn3634elah0_eluncur keluarecara 6oasAanphembn0Status dup;atabase4rl-sitekturN semuw/EP,R)
+N semuw/EP,R,k)
+NYQd
+  2)YP  2)2PGRPGtPGt8jEocakupHminal,KS tanpaR)
+  4)kP_homet4TFse1-Aee~yUg-q8DMoK/o rHEK E.e~yUg-sD#K/sgul.e!ee!9-EfSHi P ,#:+u2 jugaCLK, z7W6QK1c6QK1cL, z~an8Q;pEitKQSemua gH^Y kosongHtinggal!
+WeJbi2 tingkcrendahGw3e-3eZ6baiki:.KmFCJInsZp@ r sedAJegAHi =85 muncul_ch;-OguiX1% p@HSeI+:Y, dV8i irak bi1 (Zi>= 2)Reobi1 (Zi>= 2)5Tgab@71+58Ukarakt<iroliY2Qcli scb8f0(sumb<ambigu)k;B^39,g,.,q5!q6. contoh:q7k;B^39,g,.!q5. contoh:q6k11e.klaim0ngus% IQoDS1#^; pNa51.kelola rD.kelola r;5A sQ9 shell1nkgQBXgpoCBXg9=By,jVulindRi8ip tujuW7yxbinV7iJbucruA kerjaPyxJ7idepas<1s4PiJbuA k;kosongjVQM26. Peru^i 0UK xJpEC6akes_an26wjn1t tuju0Daien8jn arsip1s4P.iY1DAU,alin09s^~2dDnFD3Qw6FD3Qb6Fi me-moN<4ftitik moNXb15YpYYX5YX5ay5a6gD0idindRi ruA kerjaPgYg@yus-3YOrwgSYgSJgkAany>u7Aany>:DXCr7q:DXqYqmV%/.< bahwBo%1-<ne7< po%e7sa+7AaWIC3 JsO5;8lZ phgl>DmQ<dP3 ~h2sE/aR2mi73 baris1 m72Cm startup shellW3 ph7mC7AU0+ YsU0+ YfQXb/Qerf6Db1fagDfYfor0Yf/po%fpoCXbYOrwbeQB7b/zanfSYfaPICf4ayf9=fSJfkC2m1VHhadapG+. InsG;O.s2 1VfZkriptografis<XABa.JL znTci oymlink^B@PoinHlLAnggota IR:Array IL1 Cargo.lockLAr!%5N%5K%SUIHk:SGRS:SwIv5A%%0xR>Rv!.RvG  -R:H DS5RE< sGLdi879fHi ke !O (6 . lfCW).-O0. jx0Eerus3eMCSmpa op;,FaUHB.6V0vakes_an26wmhV7ABJbanding3lq DebianA4~du-~H-~J-67b=OnDiharap3bf V8GagalE7RootD tiruantB pVP5~q9LGx:1exSHxbuI1=>. jika4tutupTedihr,HusFort2U6:5~q9-1ga.pY/aR2skema1f4izXB host loopback:e+19C3+198atE+host1A:eKeeZsNik3s^ pen-0QInuupsjy=OsNikMUsn._hS,wI,wxTXM~tr0ch9~vMM7i W:XMi0m7RC;-plfOguiCG3mQapClExYCAda.V tanpa 2P=2V4m7i rD0ycwY;unikcLa<m9udcL@hctfase apGcw2ctarjINHdugaeNDVLMdidat7V8yV (W) OCMdidat++V4@@G3mV;toOF@Tpastikano286VTdRBjEz7W '6'G7W '6'G (Bde3ou#:9han:g)SGPFSumb<loopbackFV8qF=F5C/emEtetapJ4; V.5Yj_p+'6'Y,_p pfan.
+5Tt2; Vp4 pFke sanaKH1r dua Upajal0b8fan1BaN+ 61Bln+ 6x^CyQyOQy#2-M9a2m%anMtskemw%MwT7M5I^rMY0B U=MH4 besarMEa!x tMEED0S + pVp%M9aIEyNdapor3!pTb6Ey-_!S poiy-sm2Sm25SmnSm2wmOpyb8ih2<EL2eJeOe#2t: z2-9P:Wb; lihcR82pz:~zHReobi4yPeta mK5NK5KK#5n#K:#KwmO0x2ph2A~,imbo;k<GyKolomG215NG251 lockGymetadata U2Metadata Un>2v!.2vGPVPb; lihcR82zZUJ1V. JxUmodelb13Wgo.  - jo6:H Jo65 jo6/cliEV8qHBGhr7 !uBvM4M<4M1V!4Ttentukan!41,ckdW,at65Adampaui batas4git m9imum5L#Ukuncigc(6)#wkolomO=WI6=LRevisz4LIDHqW0sematMIDHqLlqW,at6lqL~rotokolA harus 1#4tolak% parser skema d_ putih RFC 8785R#.revisz41 (ps8c~ad_ reoW)5Ejadi x+_cP. JgFCJpFKt? jawab1U: Phd0beberapa tahap1 9_ain 200RCHOtu51 'W'L0v'e:/'F>ROtu51 'W'L0v'e'F>q45.nilai5.nilai; Le5alukjabsolut-.e,I7Z6baiki: jA,ert>/qsJI default.BaikDikut8:N.PPL!EwadCPQ.CvCv (Bde3ouThan:9)CIIH~B4-p- maupun+5hZC-.9NgmS4fW.PeritahuanSPeritahuan:1C5i<c4-moN.di 3, d:>owa layar, audio! aktivXRW8mpai 0lpMFV.Setk#setk#s_ satunyatBEHSistem l6%%HSN:P-3T k;lhub@_SGASbD.r#,^^TMrencanaNDTFbDAD;NlonfiR@hXN dhHHPL< merencan>u7PINGFL<SkripFL78h:Hvlu.9es1;m3WKw!@lu.6; /1@Pz^aD=pa1^aD=r+kr+ keti@an8r:8rR8OnLo host zhYnvOnXdRr d;OgRqcIoD.6; /1@fHw2+HDlu7NKHDi,jhnJkd p@0p@pratinjauO;-D0Zb3.pratinjauO;-D0Zb3SGP produk;harus7JL pub;1Tci oymlink^B@PoCnH5/emulih0bk l>GkFhQaBjerNanR7r0xtSLocationCyPer0,KS otur=lBgan>6QWKakungQa3K bi@S ,>. port+JRkXagenZof^iCO<hrW.gan>6QWKakungQa3. bi@S ,>KYaq45Q. port+JRkXagenZof^iCO<,.r71dampaui W byteA4~duJgMTMTFssorAIts9!HusnQsP3z,!orA#ebutTv1bTvD z? jawab11eY1:brA7Y2:!Y2 harus sfKcomponjs.jo6.lion7 1-3LYW7>adas@AkE1-3)L2W7>adas@AkE1-4)L2Wbinerv=FDZ0QySH4EAp;Z:H^. Buka _4ynGQowBemBan.lQv; L4agnostik2PhZ0QIlAkahEyPM/MuXz=le3(6).5:VF9 (dive,7r.)
+9F linux:
+
+9Fe:
+bTN; Ulf4biarM9bcpB;m3p lagi nuib7kM/emZ09#ib4N5i UlfTZbXpB:Datur0p7lukan8Tsimpan%.FJB8Mls!0-, o!root.%:jZ0bk+L.%:8p7H9b4.Apple SOconKd P@H:
+9.4 151;OautjikZvS ad_ bagianCdhRtest seamJ9a kee08globalDOp;,falakuF UlinuxuTz. z6p>2.uTz.mv2.VR=X0=9G0Wjhenal bfj_0ttimjcNj6^ODi84=x tFileV%/5CG;=9G;Wjhenal bfj_;ttimjcNj6VOGTidjifik2q,:9ZA+Gliku>I9I6kMFsanaJVKe.dG^sWIsJVKe.dG^%P2-Iq8DMo7o r24T9K Ed5;2CQsP4F5jlsahal#ebutzkJ9mS4E_Ps2Nmme.e5i Umodel8#OhZC-IEyelesaikan8T9K+!J6N^, jadi WNgbPC.NlZ VPC.JI8czAp;Z:I;Ya+pBsFormatr0V0:vUnduh0:4d3ke luar IO#iD;Ecuum3ses3u_ain.F/:9.5u9LGqL4tujvB93U ~Bg.qL,9, OCU z.qZbkI sepenuh8. PerN7o.^ZsekBDD.d#^mulaiZkarena.pustakw#I6. /76mvbd8~TSd8~T (9b1)TL6TLQU8TtE=gestGTwQyTYjs2han4N:P-3T k;lhub@_4mcZ4ampil3tautan. z6,Q;pEit.h~M7i W+!,~z2-q%t0tduvZAe5/lpX6D5 P,d!P%~Y3PcafR;ser>s^FW.gN.jftxJ~mCd,JFK;83oET. apw0ihCJasuktYUd35TkirimcJL.~MFKt3oET. apw0ihCJasuktYUd35TkirimcJL. jxdcpAM, _ak=pAMKPOsb.ROs ~pmprogram2VImUsacz, sps2C6Kawg,Dan3!PC6.ROs ~xWi d_.F/.D_.G ~B/TF.lBAnggota Ik:Array IBK xk# xBR# xk:0xk1gVGNgV5N5k5l#Lx+>#!.#G  -k: IntegrZVH5kE< sGBAr!,5K,XUIHk:1A,Lx+XGRX:XwIv5,%4ambah3dL#:4ynG, ia _atY3b4akhir,7v9.4dapat38melalujemB sistemW, tambah3repositori 9SDixJ1Tt2MAngp:amanMA t:gamanM:Jntkebij>QpGM:l>J4kebij>zanM#jLyJL JgRJL J1ga/na0l h/42/n:l>^IcdgurZx VKUpC^IcdgurZxtUo2;VGNepenE,n.,bI,bxTXArgumenPalS.PalSSPnSSePnSX%FRSX%yS5%:eSKURL%SpO.URLUfragoHlBSURLUuserinfoHlBSBJVbshell KVari06F9 p@g-bKVfZWlq_9M9M5XpFke tempat8mpa Qpoq%t08d-QdI:0ali sehikeduvauRQmsFlatar belakA.YNDnahJuXulAi; R muXDjal,aat24muXulA.tonp3K-0BDD,ClokZsacK-I:0ali sehiZuRQmsFlatar belakA. R muXDjal,aatY4muXJtonp3K!J6W sudahD9,bW5j,zkJgbphelolaDW
+SOLSTONE_PACK_id
+}
+_sol_load_ja() {
+    _sol_pack_load <<'SOLSTONE_PACK_ja'
+1が、g,@DAの!a7の1は、に、ジE5パッケfとIhが~で、3ですがJ7イルBのしたの30の3bsolstoneアプリバfGv1ダウンロ;HポーネGを~5するにはEのが0GませんZでKのCj-c。Bbマニフェ@から3Lkのして%<Lないし~署名=デ_Vxそのの0されいZ,@ー:: リリ^に8#。kbできます6レ@リをD_u0をを使を開p~もの。3を8wDンネルストこのまKsた_8移行!ZCは検証しyuのペイロ;2で65Umが含まれ1控え実行tmuxい#ントsてOP4のネイjブ削除セ/=が3N3Bク4がE~にO15J項目CAはを、のQj、GReの2DeQ6jいlTのが返Bージ2しZ選択ティデス@.ックて-ポ,_所有元ではコマ2変更状態3HMj7@Fn0情報journalまま7。ALqaoのコ;をX5起動DIHEW0YiKfgajC4wのクトターFZース必要ームンド完了プラ/K1i^対応何も確認@。O for Es~のf同じ (0)チェlサムのsjFmacののハッシュペアBグ引き継次+cをVfの、Dでo役割Aを: 26zSKMmacos,はし、だけみ
+の%のuヘッダーリダイレ@ーの出力展開リビジG接続既存記録0D7をG。_wVAIを5uhC0でMBcーマ0のIPJHtJ2ブoザ問題がqKらインくださいップットラーード形式ア.ューjtート準備A度識別てFに07r9いmに残をLを保シGスのか、を3B0パス7持5っmバイ先に承認CCA8sa+dAは/lYビ96Kイメf1回てtに6@のEでOの;は2まだよりでMを4ステバlのDを.マウGの<R場合8想定未3のwT3KM03!y7WG: gBが5。用の_ミ56vt。4Kf1,4v%UHR0なJqIはTをpM.うMのN+xPW!るOJvw-auのTれば8MzEQNて0rB取得元置き換え認識%Byベ^6!n=グレ;4Fの付属IMキテクD^お試し-desktopールャーありョンコン一致無効Gフォ済9アーアンある読み取を^失敗Dd。上にR付け利用反映サーF。QSあとスキ作成新しいせaをPれータ経路XItZ4。ためのIラウ受け解決F#iHAをハ2:すでにkの8デhセク8公開照会!lm。n付きHかりC5fけることちらがrしaを指ログメニ>元に戻入れP押す7L6JQ1W6@qbW2sNO#Rn:の場所1～、3いたがlし#がJっ1て、と、に0GのコはIは6の!を3のYを0キーのNNをpソ^をMシェルホ@ポ_一覧不X中2以上Y使え使用座標意図的操作更新権限現在最新自身要求^設定調べ53Kjg087はCのAがBM047gB-5Tに: O8P1%284K4dVWi肢QH6KV前9iKMo9bIの6P4がFのg使NShITがiKnH,MpH2。N=5りxqbで  3) c1YビSzUPF#m、X0 2+  1) SH/T。U9VQをd5Qプはこ;NJL:は1u2w5E732つ目Vjおk.Faでct~すmGUfのg9'0'は。-0とすべてでO0<によるがZHアドレカタ@みに8: バ2ルミ/H今Aのy同時に固定値外>H書き込め自動Q53がWB1hsCBQパ6kG: 0 g6Ou (R: +可能に5WoDXFC5iH5I名1生成元e-d56LタイムWにp^ah<のEl、Q: 0)
+のアカウGでをアトミlにX5シンボリlP「デGSK」をGEKPをdd_gOO「A」タブナルディファHピ>_みのもう一リンまたチャ正しくcurrent選ん見つ_ゲ/Iに1スクランGで-いるなりられヘル通常スをがあツリを残中断完全応答重複A方xobDLいでLチEのiCブ_@ラ.1PれるJ#EO=;l (A、k)
+O=;l (A、k、E)
+O<とI
+  2) <のa  2) 4aHiaH0aH0み (uを含み、i有無は問t)
+  4) Xa6DWホ1%YU@0UqKn2Bg@F,VB1A3lが残るU5VdKn2Bg@F,Qp代わりに1SUv2wgUv2w2q!Bqo.v30W4BもtF:G12/き、3:GNY3:bEu0 2M1分以内にeqP/き、3_-l3m空のeが0E~
+kO8低レベルのAf.H。次Qc,12。F<q;v4。Zua別の4L10S!fロl7持H3cが現れ~。74SO4はA0T=IT: <、IhHトラ@Wz (2d)hiz (2d)7X3Fとv指定27に制御文字はeZxとcliはv32 (VTいまいG)3V;RaT、F、Q、rC6。例v73V;RaT、F、QCr。例v6732WTukとBLの両方の対象になHT0はtw8pe;PhT~はBGT~はkG79cX3パ9構文Bv171z179保護^~用%TTL先>!Gナリb>6ワークスペ^Tzを置く%>4LMQをg解除5kE空Tを破棄5nSj4sj=q次の方法.FQZB。!S%エ:^XB7V内容Jで名前NたhHh54LMMカイブをhsn2に35SLぐ前9NLピーVf<7/X/-/Sをg56gポ,トU@UZzEZ0Z0w0w、rのl06ワークスペ^7護5e,JNN,jKe,Zd,zのd,kT,##5Yを#57<Y<e<7rsI<。n0E:fke-.kのn-.6sfkOf3Kz9z2Sbな794%n947の各Q9#L%g^cv9Xの-Ig、4M行967979eGEeGEvUuをgn2に~5@を配置5JTbUeUZPりUnをg7UjKeU6J~す~が5JgZdUkのAbUwMzUzUzのdUkTUhMIV,wと照合sZewPd@をyav暗号n4に通りayL:6FDはr12管理V2:vGiuzi~メンバーai~配列HiCargo.lockz8uT8l;;Eso;/;a;9sD;r48ni=i<  - C+k.C^iV+Lt6QOはbにZoF (0XZ古いQG)<F>定KiそれNずにuQDVJmのwが3syS6SATにエ:^XBnSHDebianJQの比較:J%検出:6.G6.:hK!ーに.0が-ZpPケー8sY6SA4Mxテ@tBル_Y#J0ywC。v;,v;Rg今開D%でvd閉じたiM,別x4うx4ZRで転送c:#J0EA9。#3%g^c7I.えるのはループdYZq3g0chス2e3のScchス2e7YMHt: gvをX@hUさせ~kのOVhにWm3;3先bRXがRmXD1bのRR1bhNE~oNi!。kのPは4S!。再試行@6とCc4!6<1bh4Jo8R0Gt9一意なeDt1予定^Jt17bCtbの段階Ht^hyA.jと異8hJw1候補0とI=hyQ.候補のFZbGh094bD。6cl2oかどうかを確定2_oについIhMo4プ@ラム=5TのijJTのijJ (_を省くxMQ<v3)63#ループdの3#JQ#>#v@oはPの中で行Zv=「Pケー8」Kルダ:j<に~。
+7にyZ。PをSX8そこへ移動c2つLがvDslようにVmK各Sの8K各SのhK!3^;:vgZv1nbUfxN9nの4が残っSNのwTN9一意なmNgI:N1kW:Nが大きすぎ#5=5R3MGTNに>DFが示す3NWと異8FDQb3vD99T9/99%Im4XなOAF-!ーCz:zgZz-!fxzが指す先D!b#!Ddg=c:#:W1J4h最小iH/Iの6表T/lxx/xax9%Im/n479c2B>コt>フィDド0T>wT>ロlIz>メタy>メタy/4=4<4MDdg=d+P0#モデルLNしなかったiH2 FM  - x+A.x/cli^Jm=mQQhSKu_S8_su_WW=5WWzOqのg1ogCfrが最大桁数を超え1frHfにZKSBEfに必須のフィDドmO>1o>CO>HfS6最小iH>SID1組み込9wC>SIDH>3ogC>=OプロトコルWは1mf1RFC 8785wの許可リ@のパーYに拒否BEfx6i0d (lcはi2)4cがW!なくO~。ua!Fか？ n8答えm: #E複数回のeC200以外の+E eTCEKk元r '2'1jsるw'F:Q'CTQEKk元r '2'1jsるw'F'Cp値Yp値Y。2を参照cp%の絶対DY7 2WFY1_<qpQNずにSuはデKルトのk.Zも次の手順: P4ExPA別xの4KPUVy7st7st (_を省くxM: 0。<T)8!るh7_#も31zAgは7L92L!N5お知らせRお知らせ: -3m1Qはg^you,でオンにVまE,画面、音声、iアクjビjのいずれもp取りZ。上の+上の+OのSxど;か1つYOはオペレーjングシcム0TC,4がPUR0Zでjo3がIHtR++BIY+の計画.用5+ML6EM7b=26SMw1J%ーがy計画A%fPINGA%fKリプトが0に-ZYhJiWMkY。2+t^試すAdJi:。3qdr%:Nr%d0Nhcse~「3なし」Qe~we~ge6e1_Ye6Z<R6eV6で82eiCは3^yGBL:。3qd2s^2sを8qる0<67b:JqJnプレビ>Nm<プレビ>;7r@本番の63は0m!D0はr12管理V2:7Gz復旧N9qPるよう97とCc4!のeQにLocationdDeでI3オーソリjをrVW禁止HF7と2Vx3ユーザー名とpスに4Iqu/DyにdbのZ/JxエfェG1aの%gjBo7と2Vx3ユーザー名とpスに4m。qu/Dy、e4rObのZ/JxエfェG1q%gjBo6Yが2Gトを超え1J%検出:続/W続/WO/人0u+q-指定Xq人0JMcD0#_++Fか？ n8答えmw1Cに-含めるW2w2Caw2CW8components.x.versionとDmB3Wk<のr-番号 (B3) ak4r-番号 (B4) ak4r1Lに使う、5GナリN_-Om_yP+P/いIvYoU取F。1iAd診断=c1LAPMと-をc.mE。#rがIh (jv3、実際v4)
+linuxtO:
+
+mactO:
+!s元A5HNY1HwG^8+cN残+1ML!m1以前LはL5N1L: %p7存5V。1prootpなく、自分0AV: u81はY6。VR2TWのOWApple SiliconYOJq:
+OWW 15以降Y6認証Auは0一部oCWテ@t差し込み口1B全体のjをhUさせ~qオプ8はlinuxLにZe#%/けad:PO%/けadqMkPは0p6V+9Vs0子RVnチ1RVnID<Sの97rsI8,wn:。m+9ms0子Rmnチ1RmnID<6S0!なかったMfT<UGv3>>2.H。_>のyにpF 1D#3>2とjkopF 1D#3>Ancでk,VB2NてASuLぐU5Vd3K3済みEすぐにe#1Xq:fd+P2qQDXC5d4u8knb=。UtF1モデルLD。Agは7L93pNt、Mv3Ktw2Lyc,6hyc8lの>.FyはzopそれぞれのP/4ISEehIS1I^>の外にeB6rJa9I以外WBQ12BywC。2X用G1pはF用o2.pZbo283N9H88d28今後,Qsyu8Yr-C%ライブラリがtt0。83tP#,tLげaR,tLげa (終了+0)aNCawlC7QJのlH7QにMlDa実体のO%:ZP4がPUR0Zでjo次9uNjPを表示d1分以内9eqPO0rxAncnbOがFyqMど;もrh<Uqz,82SNを~f7Xf<zXScwUこれまでどおり8動作5FPQqでB。r3Y!XA651元で待機中W8r通じてAに入り、^l;は0Ey!XA651元で待機中W8r通じてAに入り、^l;は0EyIがYKHいliAが使ってNAとK5pで8h4プ@ラムbClLbpM4uV53先、R、4Q>定j使F。px0JIaD。prJIaはfCXuzX~メンバーaX~配列H;;/;aXFのnX.zX.lXKlXsJyのFCX=X<  - E+のE連携.E^XV+LtjのuT==Eso=JyのFC=/=a=9sDjr40にr追加.:vp4p9末尾に-Vて開lRXoシcムの=デー_QU取るxOのリポジトリを追加cRzを置く%0にyZR安全pl.eBR安全plIBU#USPポリシーHUがbGRPポリシーDU-パ9xzeize019+13の前に変わり~+^+がbG未pのC1kLC未pのCに6VkLD。8qmO;-がRm-D5引数Y5iY5TY5ITYkがcAYEがcAYc0qcURLIY8;URL9f%フラグメGBRURL9f%userinfoBR_XでP/WRf932のバリアGmO@!bd_が_n所定Aに移動!S,n3lEMrh<Aと,z1日にR、b=Ydグo2で35x勝手に再-VW~。b8次にx-Kとき4われyオフに.RK今後,Euos#RUz1日にR、b=Ydグo2で35b8次にx-Kとき4われyオフに.RK2EuoB1Xfd+LBマネfE
+SOLSTONE_PACK_ja
+}
+_sol_load_ko() {
+    _sol_pack_load <<'SOLSTONE_PACK_ko'
+이 을 를 에 가 p1T 의 설치N u 은 는 한 H못CT7Z 하^7~제거로 E  저널없Y된 7지~못Cl 1qk으K0O0lN습iM1파일합i과  #kD다운90A내Z니다기록선택M2O 요소0U검증:M8 D j실행qrv앱U  nIr하CsolstoneH않Y버전V 사용cM!플랫폼M3옵션 88s3X해 p2. 그 지 세요매니페L릴리스sH상태서명S 1+K2됩i주소1r07했Y확인다음하w업B트면 옮기ZM!p2F 시작에G페이9N7H.s+2yx.tmux8터리 수 있C 0 N할W4lNPo의Gqz번들aO8P앱1 rQ42.mac 역할연결 V0p UQ7tWC에서z 려면었Y명령있Y필요포인터다시  a경로설정10Du-되P방식M4 새넘겨받하d2r ,t!J 목록승인응답찾R코드01jEr,a1CPbVc. Y75JYd값1 T-YIA3an5스트일치~않Y구성~않되x기 데m톱준비것By1H않현재%t와 없C이제결과물거나Xd #vO4p체크섬지만만들R서비스페어링^.  k기4 중은G%존m2에C1D%qVsmacosWo2기존만
+에Y G야 b작업트4하나헤더N17c#0Fx91 b. t0z.인 d032x7nBe4f:i, bQw <I스키마- 문제2/D4 k G 하~어 네이티브vfor U변경PUO이미 정보도구0w. 위e-z채널V%(.)EE다bL는G또는실패완료형식Q8+N01마소유있으H8D/V읽R읽1수 827X%시도:e브라우저아직 디m N지고, 끝나더>되었들어또C며, 마치압축 '예상완전은S금 터미널허용호LT31sZ74z할 T. 1W4D3남3eD번9앱3!D9JYa06mWaQ. u1t3vcq있N:4;f76gx. e2c0i8ki;qUl,f7skhDHoFG0= j^11_P내용쓸WO >rEjournal마운트아키텍처업그레F진행pT<NI~베이스F= #9h 사F카desktop로그프j램올바르스크항목았Y!b되ITE된G지원초R식별CQ. LMJEw,링크대상1보3속f한Gv#자리해결4SFY7uV공개섹션조회출력B터4PPgR3같은 리계정누르먼저메뉴비전여m위치848션kPFI게 VG8. 친 ZSaCeN !2일반+/ 포같B검사관리긴 L데 p되c로운릅i리C모든방법다 도 심볼릭 !열I이전만 스킴이l인~자체좌표최신커밋X용 트20zTA1%Z: Dg0있어1y2열3있1k283KH. IdK고2V3RB09y6Qt7Arc같9m6J, SyVdufD9sn-df 9u034g의nGgu+1: v,b5c;QuO 3~gdh151P2ha!2h3J  3) R7L6U2@cm앱G,   1) ,s:ZM2.3H기2;0vJj.A;3x4수락y 이상1kHnb:f치2@:fIqA384VA3BOD#EfLpM LPeQ3뒤 oH0d!1지정2j5ZSw6/tvhYlXNTKUND건너뛰고정값그대K두두 번째밖1L킵i소스 요청DI보조nsJ하FjB스스KGH+JD, #:Z)
+_SH 이름0생성^J앱 7Az199탭U 런타임만:FG키25^: 원자적VW기Rl1k=lM만드^.패키디렉로드컴퓨터데이잘못아닙i반영이드하고처리다른  가능되돌가리그런반환중단중복하R전gjW %<6도움말I@4K리R위DU~Yw(N_)
+U~Yw(N_, U)
+U4cu
+  2) 4#  2)Z#NS#Nu#Nu만(/O함_ub없어b됨)
+  4) U#U=L홈pgr.G+@QKhL ^@nVJPUn=해Z1j1SJQ@QKhL ^@7FUl<r.M2<r.S그Z7m!d+L2p3gt9Q도pj뒤M12 9w고 6j뒤zG6j뒤 8zT1분 안3JAL연 L6eY s8C빈 x이Z1o
+! 98C저수준 9uO6_LyGHWT>..I/ Zp4. sUrlI-:가>v잠금1점유Gz8y동안Gn0생겼Y. 교체Mv-qb20~mm: 4, uE규약ds0(2e !)E리8s0(2e !)6/-Z@/c함께 X6값t제I문자2XZccliC동시38g(<모호성)6j8할wf>,.,=,M5 ZM6. 예p76j8할wf>,.,= ZM5. 예p6@중 /2kH84%<cI< 모두+D것V표시8848E. cC새Vw18!8C%b8C%db6값3t셸 y경K구문pFJ5g25Y15<보호PTp2js8_Ay= RpyU7- 공간1jEVyoss2a 해제E비IXa1버리R6Jf=oE. ou_ LZ1쓴 vKqfE1오류4RDv6#9XK이름0정해지Cn풀Ros#9풀R.zNLE;@R전3;사본%관ET6A@6qY@6J Y@V2aEFa 지점A3A3>rE>Y>Y6rYLNrYU7- 공간%호Ex^IJj^새+Ix^3:2WE:2Wa^:2@Eq2@Ek5q2kxy6MAk.6#4없음18!^285! #285628d0>8bPYvT;l<미b OSPg2표시y#S9Odv:SW0RHFeS셸 M+ANd줄v6OSgS32유지E32유지EFe~YVFzNir31T n두RImjAxAx 읽기~#,Fg~새+IxAFk,T2Ek,F3:~d09rA6r >AYAE:~aA;AVZ대조=oE. vV 1zQ31쓰R암호화 o1통과E5mLTFXd^4있7-0Ryc0F59CgCKC 배열X5Cargo.lock XbIKSI6FF2KtFCFKF2cWFG.I4eS+1e5B  - iA5(n: i^5<m6szBvVd으로만+b(.d은ld 미만입i)T@/x했다면, _/ 없nrs=l 1zQf6f!1오류4RDv6fpDebian I#1비교TM것i감지TFR09FRBw#1푼puGR15Ln애플리케이션 fu,56AfE;-L테LnI루트gz Qd7VJ.: !기W: !기52방.열린 khmq2닫았다H2WJuGoKP포o포워딩H:z Qd7없d N.:zEW0RH6gB루프백 ;에f:8K63 6l, 4D9p33 fpG3 6M23N;KJEu주입Pa%mJy중3주입POB8.qV5FqSKFqSOFt<nQFt ct에>gO4t~%oA교체P! 앱BOoAouKcrrHoQKB있i Rh9QYn+bD3고유DxW;k의도D9;kOj,;sr 단계bD-;sb4+c다WKhsf가G후보ZMyD의l1후보.d보av롭Y;33-jW. Kr#-7git;G o J이번+3쓸W있는~DEBm k: '.'Bm k: '.' (72-92>; kwp3)BU 35B루프백 95B25BH56앱0Np. GC앱 안A이루어집i.+aX응용np05'.'wBk지3O.
+<X. i0ElA그곳VI^두F동시3s;FyT0A/씩 DyT0a7#1/씩 푸CTqiN/JlO5j %;CEo0jE;B20tN값0/f있N~lXa/~%8용/~너무 큽iClPB=jeCtn y- 5jeCH0jE/0보고y=;#c다W/W# %y5Ohh:hCh5aW5;,히 y/0e속DVJPeCwPJlOP5e속D%;P5L키C#W9~M9BucWuH10M17=9P최소 E리8X9J+ 맵0S91666C6K65aW59149O3tc@@m91d필드:@6@잠.Xb@메타~@메타~Ce9a1e9B9:0ucWu#DL같qQ. 모델FuP았다H6l@Vl  - ZA9(n: Z/cli^l 2Xld 4<,f1dV2d;f1dx^ExG#.B2 k4=kJ0G0최대 자릿수2초과b0GX03PP키@V05필드4O5BH0=T,BHXB최소rlXBC키 ID4내장P.,BC키 IDbB-1=kJB2XB프로토콜dB1이어,RFC 8785 B : 2 구문 분석o02거부CV0tUlG이상q(Xrl>)oy중NJ+a없FAUrlA시겠습니까?GJ중A답H: zA여러 번3Cwd 4 64200/51권D주체G%2'w0i m3+D.%3:4'z1권D주체G%2'w0+D.%3'z(mp4)!값q!값q. +!V7절대^gTS/에는@P4!하i 5I/F= /1빼m그러HU0기본값인Sb.PL단계: 2Ag<;찾d, J<PlM넣1수 ^QyQy(72-92:Z; kw>)c할:Ps5Tl,M3~hAJM.SiUs하H>마칩i.안내5안내:GL했7s4여전히 ae.gAuB화면, 오디오, 5활동1앱A켤 때까~받N.위 DE위 DEz1fL둘p /gzq운영체제20y20H찾t3 5Ho8.3;B35IwP 3qIy 계획6a없xIy03UFOj1fAtfx는>f49>이Gs계획1세우R> PING aLAA> m립o55q cI-%권한q.SwDLo0I-%0. 80%D1H%한GsnHUt2NC,'없음' 4<,f<,_<>00;7q<,> c>1fAtx0%6k여전히pI<%0. 80E3-E2L~Q해,KFOpCwC1 2C4미리보o8T미리보o8x프로덕션r73CE=아,5=^sN 있i -0Ryc0g49T; 복구4b되DQa있도록 OZrrHq받BX 43Location :4OXAg이나 ;2바꿀WO6및SX6@j04c92넣t_/1d두m:O.hg7에e.J7kof칠W^6및SX6@j04c92넣으m_/1d둔 채 JuM45 929:O.hg7에e._kof칠W^64h바이o초과bM것i감지Tbbz6할 사람7mU=_,G/xG_사람7mk2-H같qO0Iw하시겠습니까?GJ중A답HB 1Y%값0h안 8B 2YN값WB 2Y7#Bcomponents.Z.version 값=아,1~3pAk_, 44번호KQ_(1~3), N4번호KQ_(1~4), N4eR을GFJ3+gesJCemLC. idh고+2받으^.6F-!O진단O2DHFkSF-/M1-xV.6불M> (+., 실제=)
+linuxnz:
+
+macnz:
+A~못=원래 X/x7rID나중3c2%27/x. Io3U<옮겼7e:S7Ic: !D-1저장EADI9root4아닌 본0mn1lAc: 8CrI기2+g.ADLAj52xAz6LApple SiliconqvC1 2:
+ztx 15eq6인증!/Bu3포함e. if테L o 지점AI전체>+침1강제Ka시켰Y_/Blinux:에f적용8qwRO:M여^.qwROVlTuC5앱HP6 4XPf v자4wPE팀QPE신원yV74X6M7V7a/.G6 4XGf v자4wGE팀QGE신원yeuH못=n0R>ITp3e-T1따W. _T3/w.UPQTe-mK8e. GF.UPQTeB9jrV8AnVJPSjn=해Z1지.Xb@BLJHTT;Z08q+_T4w7n0_사실18R DL2SUs해 jQ9U0!9oy.NB8wi 모델FuDhAJM. m!wZSV2. M EM3~e8U.SiOSrBiJ!SrBX H6bS_GL각 i여^mf3C<mf43PH 밖VXQfNs7아닌 것p>.12 kVJ.GQ는l용이t7는.용입i.gxYQ의l17보av롭Y.Gk,히:되D6S~DQb GQC78.uBg<Mg. 앱5라이브러리48E.. qZ>. iLPO47@R547@R(종료 6Z)D=t,p7 j,pn jXpNjWD=실제p0s20H찾t3 5Ho8.s8z=L_#1분 안3JA_L여^.6Z39jrVi:Zu, 4어느 쪽bL!I+T; nh<t1K려 놓R64Q2RT~4H@P았으zh은lA전=0작동b.@2= w=oQB8T7앱V옮S7J_K<기다리CUB통=h3x가zx갈9Ug1Y.<옮S7J_K<기다리CUB통=h3x가zx갈9Ug1Y. 4rl;았으HK4+yNclb.7Ch9k1og. X:2oFZ<9U6Tt<q,, n, 9#xQ7%sa 2W.7xYsa 2H.DgDKD 배열X##C#Kvh 4vRgvR76v16eDn4^h,eva1evB  - UAv통합 (n: U^v<m- KSII2KtIn4^h,ICIKI2cW-G.g3B추가L2:h9h79 끝N,2붙여 9보통-9입i.시스템+nG2받으9v저장소2추가H5EV3X5c안전WBR^@c안전WB#pZM;<F정책XZ,!cF정책WZ0dD경K;E,4%E,4N58Q에>v5바뀌xFv3-Fv5,!ONkd인:JONQZMyd인FO. L~QHKJ48.FJ SKFJ SO알9인수5알9q<5인식aam5인식aamm5SAtb5UAtb5tW는ZKtURL g5c48.URL3:;C프래그먼.z5URL3:;C+자O@50셸A앱6F50에.용Smd변형W>JuoQ둘 a556i제.KIRn7j0aN이므K4L!Thcu_하루33>^G백그라운드A8_h0저절K%M되C일B없으zE3%M_때>1MH끄w5b hB지.Xb785h_하루33>^G백그라운드A8_E3h0M_때>1MH끄w5~hh<_bGw74;RR DLiOIR자 +
+SOLSTONE_PACK_ko
 }
 solstone_msg() {
     _sol_pack_id=$1
@@ -11110,7 +11371,7 @@ solstone_msg() {
     shift
     _sol_pack_want=${SOLSTONE_LANG:-en-US}
     case "$_sol_pack_want" in
-        en-US|es-419|de|it|te|th|hi|my|zh-Hans|fr|pt-BR) ;;
+        en-US|es-419|de|it|te|th|hi|my|zh-Hans|fr|pt-BR|id|ja|ko) ;;
         *) _sol_pack_want=en-US ;;
     esac
     if [ "${_sol_pack_loaded:-}" != "$_sol_pack_want" ]; then
@@ -11130,6 +11391,9 @@ SOLSTONE_READ_CHECK
         zh-Hans) _sol_load_zh_Hans ;;
         fr) _sol_load_fr ;;
         pt-BR) _sol_load_pt_BR ;;
+        id) _sol_load_id ;;
+        ja) _sol_load_ja ;;
+        ko) _sol_load_ko ;;
         esac
         _sol_pack_loaded=$_sol_pack_want
     fi
@@ -11244,13 +11508,13 @@ main() {
             PKG_VARIANT="rpm"
             ;;
         *)
-            report_exit "refusal" "unknown-argument" "$(solstone_msg 468 "$OPT_ROUTE")"
+            report_exit "refusal" "unknown-argument" "$(solstone_msg 466 "$OPT_ROUTE")"
             ;;
     esac
     if [ "$OPT_ROUTE_EXPLICIT" -eq 1 ] && [ "$OPT_ROUTE" != tree ] && ! package_tools_faked; then
         for package_tool in $(package_route_tools); do
             command -v "$package_tool" >/dev/null 2>&1 \
-                || report_exit refusal missing-package-tool "$(solstone_msg 280 "--route" "$OPT_ROUTE" "$package_tool" "--route")"
+                || report_exit refusal missing-package-tool "$(solstone_msg 278 "--route" "$OPT_ROUTE" "$package_tool" "--route")"
         done
     fi
 
@@ -11280,9 +11544,9 @@ main() {
     manifest_file="${SCRATCH_DIR}/platform.json"
     manifest_sig="${SCRATCH_DIR}/platform.json.minisig"
 
-    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json" "$manifest_file" 4194304 "$(solstone_msg 323)"
+    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json" "$manifest_file" 4194304 "$(solstone_msg 321)"
     verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json" "$manifest_file" "$RESOLVED_VERSION"
-    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json.minisig" "$manifest_sig" 16384 "$(solstone_msg 324)"
+    fetch_file_with_redirect_check "${OPT_ORIGIN}/solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json.minisig" "$manifest_sig" 16384 "$(solstone_msg 322)"
     verify_pq_target "solstone/${OPT_LANE}/${RESOLVED_VERSION}/platform.json.minisig" "$manifest_sig"
 
     verify_minisign_signature "$manifest_file" "$manifest_sig" "$PLATFORM_PUBKEY"
@@ -11295,10 +11559,10 @@ main() {
         awk_err_msg=$(head -n 1 "$awk_stderr" | tr -d '\r\n')
         case "$awk_err_msg" in
             *duplicate-key*)
-                report_exit "refusal" "duplicate-key" "$(solstone_msg 260 "$awk_err_msg")"
+                report_exit "refusal" "duplicate-key" "$(solstone_msg 258 "$awk_err_msg")"
                 ;;
             *)
-                report_exit "refusal" "schema-invalid" "$(solstone_msg 270 "$awk_err_msg")"
+                report_exit "refusal" "schema-invalid" "$(solstone_msg 268 "$awk_err_msg")"
                 ;;
         esac
     fi
@@ -11331,11 +11595,11 @@ main() {
             if [ -t 1 ] && [ "$OPT_NON_INTERACTIVE" -eq 0 ] && solstone_utf8_usable; then
                 SOLSTONE_LANG=$(solstone_human_tag)
             fi
-            solstone_msg 366
+            solstone_msg 364
             solstone_msg 247 "$(cat "${manifest_dir}/components/journal/version" 2>/dev/null || echo "")"
             solstone_msg 136 "$(cat "${manifest_dir}/components/desktop/version" 2>/dev/null || echo "")"
             if [ "$catalogue_has_tmux" -eq 1 ]; then
-                solstone_msg 436 "$(cat "${manifest_dir}/components/tmux/version" 2>/dev/null || echo "")"
+                solstone_msg 434 "$(cat "${manifest_dir}/components/tmux/version" 2>/dev/null || echo "")"
             fi
             SOLSTONE_LANG=$_sol_list_saved
         fi
@@ -11380,7 +11644,7 @@ main() {
                 fi
             fi
             if [ -n "$notice_msg" ]; then
-                log_info "$(solstone_msg 288 "$notice_msg")"
+                log_info "$(solstone_msg 286 "$notice_msg")"
                 OPT_NOTICES_JSON="[\"$notice_msg\"]"
             fi
             ;;
@@ -11394,16 +11658,16 @@ main() {
                     cli) has_cli=1 ;;
                     desktop)
                         if [ ! -d "${manifest_dir}/components/desktop/arches/${HOST_ARCH}" ]; then
-                            report_exit "refusal" "desktop-aarch64" "$(solstone_msg 374 "$HOST_ARCH")"
+                            report_exit "refusal" "desktop-aarch64" "$(solstone_msg 372 "$HOST_ARCH")"
                         fi
                         ;;
                     tmux)
                         if [ "$catalogue_has_tmux" -eq 0 ] && [ "$OPT_UPGRADE" -eq 0 ] && [ "$OPT_UNINSTALL" -eq 0 ]; then
-                            report_exit "refusal" "invalid-selection" "$(solstone_msg 369)"
+                            report_exit "refusal" "invalid-selection" "$(solstone_msg 367)"
                         fi
                         ;;
                     *)
-                        report_exit "refusal" "unknown-component" "$(solstone_msg 469 "$c")"
+                        report_exit "refusal" "unknown-component" "$(solstone_msg 467 "$c")"
                         ;;
                 esac
             done
@@ -11417,7 +11681,7 @@ main() {
                     *) SELECTED_COMPONENTS="${SELECTED_COMPONENTS}${SELECTED_COMPONENTS:+ }$c" ;;
                 esac
             done
-            [ -n "$SELECTED_COMPONENTS" ] || report_exit refusal missing-value "$(solstone_msg 277 "--components")"
+            [ -n "$SELECTED_COMPONENTS" ] || report_exit refusal missing-value "$(solstone_msg 275 "--components")"
             ;;
     esac
     fi
@@ -11426,13 +11690,13 @@ main() {
         *" journal "*|*" cli "*)
             if standalone_receipt_present && ! tree_receipt_records_journal; then
                 if [ "$OPT_UNINSTALL" -eq 1 ]; then
-                    report_exit refusal standalone-install "$(solstone_msg 388 "$STANDALONE_PREFIX" "--upgrade")"
+                    report_exit refusal standalone-install "$(solstone_msg 386 "$STANDALONE_PREFIX" "--upgrade")"
                 fi
                 sel_role=journal
                 case " $SELECTED_COMPONENTS " in *" cli "*) sel_role=cli ;; esac
                 detect_standalone_journal "$sel_role"
             elif standalone_receipt_present && [ "${JOURNAL_PREFIX:-$OPT_PREFIX}" != "$STANDALONE_PREFIX" ] && [ "$OPT_PREFIX" != "$STANDALONE_PREFIX" ]; then
-                report_exit refusal standalone-install "$(solstone_msg 414 "$STANDALONE_PREFIX" "https://github.com/solpbc/solstone/blob/main/INSTALL.md")"
+                report_exit refusal standalone-install "$(solstone_msg 412 "$STANDALONE_PREFIX" "https://github.com/solpbc/solstone/blob/main/INSTALL.md")"
             fi
             ;;
     esac
@@ -11472,7 +11736,7 @@ main() {
         check_var="tree"
         case " $PACKAGE_SELECTED_COMPONENTS " in *" $comp "*) check_var="$PKG_VARIANT" ;; esac
         if [ ! -d "${manifest_dir}/components/${c_key}/arches/${HOST_ARCH}/${check_var}" ]; then
-            report_exit "refusal" "incomplete-variants" "$(solstone_msg 479 "${check_var}" "${comp}" "${HOST_ARCH}")"
+            report_exit "refusal" "incomplete-variants" "$(solstone_msg 477 "${check_var}" "${comp}" "${HOST_ARCH}")"
         fi
     done
 
@@ -11505,7 +11769,7 @@ main() {
         actual_verifier_id=$(cat "${manifest_dir}/components/${c_key}/arches/${HOST_ARCH}/${check_var}/authority/verifier_id" 2>/dev/null || echo "")
         expected_verifier_id="minisign:${expected_key_id}"
         if [ "$actual_verifier_id" != "$expected_verifier_id" ]; then
-            report_exit "refusal" "pin-mismatch" "$(solstone_msg 276 "verifier_id" "$actual_verifier_id" "$expected_verifier_id" "$comp")"
+            report_exit "refusal" "pin-mismatch" "$(solstone_msg 274 "verifier_id" "$actual_verifier_id" "$expected_verifier_id" "$comp")"
         fi
     done
 
@@ -11551,7 +11815,7 @@ main() {
     preflight_journal_downgrade
 
     if [ "$OPT_DRY_RUN" -eq 1 ]; then
-        report_exit "success" "dry-run-completed" "$(solstone_msg 326)"
+        report_exit "success" "dry-run-completed" "$(solstone_msg 324)"
     fi
 
     handle_tmux_move
@@ -11559,14 +11823,14 @@ main() {
     if [ -n "$PACKAGE_SELECTED_COMPONENTS" ]; then
         if [ "$TEST_SEAM" -eq 0 ]; then
             for package_tool in $(package_route_tools); do
-                command -v "$package_tool" >/dev/null 2>&1 || report_exit refusal missing-package-tool "$(solstone_msg 319 "$package_tool")"
+                command -v "$package_tool" >/dev/null 2>&1 || report_exit refusal missing-package-tool "$(solstone_msg 317 "$package_tool")"
             done
             if [ "$(id -u)" -eq 0 ]; then
                 for root_pkg_c in $PACKAGE_SELECTED_COMPONENTS; do
                     case "$root_pkg_c" in
                         journal|desktop|tmux)
                             [ "$(component_no_start "$root_pkg_c")" -eq 1 ] \
-                                || report_exit refusal user-session-required "$(solstone_msg 339 "--no-start")"
+                                || report_exit refusal user-session-required "$(solstone_msg 337 "--no-start")"
                             ;;
                     esac
                 done
@@ -11604,6 +11868,9 @@ main() {
     fi
     if [ -n "$TREE_SELECTED_COMPONENTS" ] && [ -n "$PACKAGE_SELECTED_COMPONENTS" ]; then
         finalize_tree_receipt_complete
+    fi
+    if [ -n "$PACKAGE_SELECTED_COMPONENTS" ] && [ -z "$TREE_SELECTED_COMPONENTS" ]; then
+        align_tree_receipt_with_package
     fi
     SELECTED_COMPONENTS="$requested_components"
 
