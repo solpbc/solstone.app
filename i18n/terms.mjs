@@ -1,3 +1,5 @@
+import { checkRow, messages } from './rows.mjs';
+
 // The services Terms are shown in a language only when the whole document is translated.
 // The notice that stops naming them as English travels with them, so the two always agree.
 export const TERMS_PREFIX = 'account.terms.';
@@ -19,18 +21,23 @@ const withdrawalExtras = [
   WITHDRAWAL_NOTICE,
 ];
 
-export function withdrawalLocales({ source_locale: source, messages }, terms) {
-  const needed = messages.filter(({ id }) => id.startsWith('account.withdrawal.')
+// `partial` names a language that has the shorter notice, so its step was meant to be translated.
+export function withdrawalLocales({ source_locale: source, messages: all }, terms) {
+  const needed = all.filter(({ id }) => id.startsWith('account.withdrawal.')
     && id !== 'account.withdrawal.tickstartmyservicenowcontinue');
-  const byId = new Map(messages.map((row) => [row.id, row]));
+  const byId = new Map(all.map((row) => [row.id, row]));
   for (const id of withdrawalExtras) {
     const row = byId.get(id);
-    if (!row) return [];
+    if (!row) return { complete: [], partial: [] };
     needed.push(row);
   }
   const notice = (id, locale) => byId.get(id).translations.find((row) => row.locale === locale)?.branches;
-  return coverage(source, needed).complete.filter((locale) => terms.includes(locale)
-    && JSON.stringify(notice(WITHDRAWAL_NOTICE, locale)) !== JSON.stringify(notice(TERMS_NOTICE, locale)));
+  const { complete, partial } = coverage(source, needed);
+  return {
+    complete: complete.filter((locale) => terms.includes(locale)
+      && JSON.stringify(notice(WITHDRAWAL_NOTICE, locale)) !== JSON.stringify(notice(TERMS_NOTICE, locale))),
+    partial: partial.filter(({ locale }) => notice(WITHDRAWAL_NOTICE, locale)),
+  };
 }
 
 function coverage(source, needed) {
@@ -51,20 +58,13 @@ function coverage(source, needed) {
 // `source` is the English FTL, `slots` gives a message's slot values by name, and `existing`
 // is the language's other FTL files joined.
 export function termsFtl({ source, slots, existing, rows, notice }) {
-  const english = new Map([...source.matchAll(/^(account\.terms\.\S+) = (.*)$/gm)].map(([, id, text]) => [id, text]));
+  const english = new Map([...messages(source)].filter(([id]) => id.startsWith(TERMS_PREFIX)));
   const seen = new Set();
-  for (const { id, en, tr } of rows) {
-    if (!english.has(id)) throw new Error(`Not a Terms message: ${id}`);
-    if (seen.has(id)) throw new Error(`Repeated: ${id}`);
-    seen.add(id);
-    if (en !== english.get(id)) throw new Error(`The English has changed: ${id}`);
-    if (typeof tr !== 'string' || !tr.trim() || tr.includes('\n')) throw new Error(`Expected one line of text: ${id}`);
-    // Slots hold the page's tags as [1], [2] and so on: an odd one opens and the next closes it.
-    const markers = [...tr.matchAll(/\{ \$(slot-\d+) \}/g)]
-      .map(([, slot]) => /^\[(\d+)\]$/.exec(slots(id)[slot] ?? '')?.[1]).filter(Boolean).map(Number);
-    if (markers.length % 2 || markers.some((n, i) => (i % 2 ? n !== markers[i - 1] + 1 : n % 2 !== 1))) {
-      throw new Error(`Tags don't open and close in order: ${id}`);
-    }
+  for (const row of rows) {
+    if (!english.has(row.id)) throw new Error(`Not a Terms message: ${row.id}`);
+    if (seen.has(row.id)) throw new Error(`Repeated: ${row.id}`);
+    seen.add(row.id);
+    checkRow(row, english.get(row.id), slots);
   }
   const missing = [...english.keys()].filter((id) => !seen.has(id));
   if (missing.length) throw new Error(`Missing ${missing.length}: ${missing.join(', ')}`);

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { TERMS_LOCALES } from '../i18n/generated/terms-locales.mjs';
+import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../i18n/generated/terms-locales.mjs';
+import { messages, rowsFtl } from '../i18n/rows.mjs';
 import { TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
 
 test('a language has the Terms only when every message and the notice line are translated', () => {
@@ -29,6 +30,14 @@ test('a language whose Terms are in the catalog is served them', () => {
   const imported = readdirSync(translations)
     .filter((locale) => existsSync(new URL(`${locale}/app-terms.ftl`, translations))).sort();
   assert.deepEqual([...TERMS_LOCALES], imported);
+});
+
+// Any message added to the withdraw step sends a language back to English until it's translated.
+test('a language whose shorter notice is in the catalog is served the withdraw step', () => {
+  const translations = new URL('../i18n/catalog/translations/', import.meta.url);
+  const imported = readdirSync(translations).filter((locale) => readdirSync(new URL(`${locale}/`, translations))
+    .some((file) => messages(readFileSync(new URL(`${locale}/${file}`, translations), 'utf8')).has(WITHDRAWAL_NOTICE))).sort();
+  assert.deepEqual([...WITHDRAWAL_LOCALES], imported);
 });
 
 test('the import takes the whole document against today\'s English, or nothing', () => {
@@ -75,7 +84,7 @@ test('withdrawal needs the whole set, the shorter notice and translated Terms', 
     id, translations: ['es-419', 'de'].map((locale) => ({ locale, branches: [{ pattern: [{ kind: 'text', value: id }] }] })),
   }));
   messages.push({ id: 'account.withdrawal.tickstartmyservicenowcontinue', translations: [] });
-  const ready = (rows) => withdrawalLocales({ source_locale: 'en-US', messages: rows }, ['es-419']);
+  const ready = (rows) => withdrawalLocales({ source_locale: 'en-US', messages: rows }, ['es-419']).complete;
   assert.deepEqual(ready(messages), ['es-419']);
   const oldNotice = messages.find(({ id }) => id === TERMS_NOTICE);
   assert.deepEqual(ready(messages.map((row) => row.id === WITHDRAWAL_NOTICE
@@ -84,4 +93,36 @@ test('withdrawal needs the whole set, the shorter notice and translated Terms', 
     assert.deepEqual(ready(messages.map((row) => row.id === missing ? { ...row, translations: [] } : row)), [], missing);
   }
   assert.deepEqual(ready(messages.filter(({ id }) => id !== WITHDRAWAL_NOTICE)), []);
+
+  // Every language has the back label. Only one with the notice was meant to have the step.
+  const partial = (id) => withdrawalLocales({
+    source_locale: 'en-US', messages: messages.map((row) => (row.id === id ? { ...row, translations: [] } : row)),
+  }, ['es-419']).partial.map(({ locale, have, need }) => [locale, have, need]);
+  assert.deepEqual(partial('account.withdrawal.receipt.renewed'), [['de', 6, 7], ['es-419', 6, 7]]);
+  assert.deepEqual(partial(WITHDRAWAL_NOTICE), []);
+});
+
+test('a set of approved rows goes in against today\'s English, and never loses a message', () => {
+  const source = messages('a.agree = you agree to the { $slot-1 }terms{ $slot-2 }.\na.mail = { $slot-1 }*sent.** { $slot-2 }.\na.back = back\n');
+  const agree = { id: 'a.agree', en: source.get('a.agree'), tr: 'aceptas los { $slot-1 }términos{ $slot-2 }.' };
+  const mail = { id: 'a.mail', en: source.get('a.mail'), tr: '{ $slot-1 }*enviado.** { $slot-2 }.' };
+  const back = { id: 'a.back', en: 'back', tr: 'atrás' };
+  const slots = (id) => (id === 'a.agree' ? { 'slot-1': '[1]', 'slot-2': '[2]' } : { 'slot-1': '*', 'slot-2': '{{when}}' });
+  const run = (change = {}) => rowsFtl({
+    source, slots, elsewhere: messages('a.back = atrás\n'), previous: new Map(), rows: [agree, mail, back], ...change,
+  });
+  // A message the language has in another file stays there.
+  const ftl = `a.agree = ${agree.tr}\n\na.mail = ${mail.tr}\n`;
+  assert.equal(run(), ftl);
+  assert.equal(run({ previous: messages('a.agree = otra cosa\n\na.mail = otra cosa\n') }), ftl);
+
+  const refuses = (change, message) => assert.throws(() => run(change), message);
+  refuses({ previous: messages('a.agree = x\n\na.old = y\n') }, /has 1 more: a\.old/);
+  refuses({ elsewhere: messages('a.back = volver\n') }, /Another file has different text/);
+  refuses({ rows: [agree, agree] }, /Repeated/);
+  refuses({ rows: [{ ...back, id: 'a.none' }] }, /Not in the English/);
+  refuses({ rows: [{ ...agree, en: 'you agree' }] }, /The English has changed/);
+  refuses({ rows: [{ ...back, tr: 'atrás\nvolver' }] }, /Expected one line of text/);
+  refuses({ rows: [{ ...agree, tr: 'aceptas los { $slot-2 }términos{ $slot-1 }.' }] }, /open and close/);
+  refuses({ rows: [{ ...mail, tr: '{ $slot-1 }*enviado. { $slot-2 }.' }] }, /bold mark/);
 });

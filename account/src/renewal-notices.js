@@ -1,4 +1,4 @@
-import { accountLocale, english, formatPlanPrice, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
+import { accountLocale, english, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
@@ -348,7 +348,7 @@ function unbox(para) {
 // or the terms). Plain text drops the marks and keeps a link's address; HTML escapes and marks up.
 // Under the subscription rules an *italic* span is a button label, which the plain text quotes
 // ("cancel contracts here") so it still reads as one; otherwise the plain text drops the marks.
-function renderMarkdownEmail(rawBody, { quoteLabels = false } = {}) {
+function renderMarkdownEmail(rawBody, { quoteLabels = false, lang = '' } = {}) {
   const plainParagraphs = rawBody.split('\n\n').map((para) => {
     const { inner, boxed } = unbox(para);
     let p = inner.replaceAll('**', '');
@@ -365,7 +365,7 @@ function renderMarkdownEmail(rawBody, { quoteLabels = false } = {}) {
     const p = inlineHtml(inner);
     return boxed ? `<p style="${HTML_BOX_STYLE}">${p}</p>` : `<p>${p}</p>`;
   });
-  const html = `<!DOCTYPE html>\n<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">\n  ${htmlParagraphs.join('\n  ')}\n</body></html>`;
+  const html = `<!DOCTYPE html>\n<html${lang && ` lang="${lang}"`}><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">\n  ${htmlParagraphs.join('\n  ')}\n</body></html>`;
   return { text, html };
 }
 
@@ -483,7 +483,7 @@ function withdrawalAck({ service, interval, unitAmount, purchasedAt, renewed = f
   // One pass, so a stored value is never read as a placeholder or a mark.
   const raw = body.replaceAll(/\{\{([a-z_]+)\}\}/g, (match, key) => (key in values ? `\u0000${key}\u0000` : match));
   if (/\{\{[a-z_]+\}\}/.test(raw)) return null;
-  const { text, html } = renderMarkdownEmail(raw);
+  const { text, html } = renderMarkdownEmail(raw, { lang: accountLocale() === SOURCE_LOCALE ? '' : accountLocale() });
   const fill = (out, escape) => out.replaceAll(/\u0000([a-z_]+)\u0000/g, (m, key) => (escape ? esc(values[key]) : values[key]));
   return {
     subject: tPlain('account.withdrawal.receipt.subject').replaceAll('{{service}}', () => serviceName),

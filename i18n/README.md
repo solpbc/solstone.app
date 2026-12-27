@@ -34,19 +34,35 @@ at the end. The build fails while any language is still on the old English.
 
 ## Withdrawal
 
-Keep the original Terms paragraph that quotes the English button. Put the
-version that quotes the translated button in `account.withdrawal.terms`.
-Keep its English source and protected slots identical to the original.
-Add the shorter notice as `account.portal.english.notice.withwithdrawal`
-with the first approved translation.
+The withdraw step covers the page, its messages and the confirmation email. It is
+shown in a language only when that language has the Terms and every message of the
+step. Until then the step is English there, and the portal's notice says so. To add
+one, import its approved rows and regenerate:
 
-The build counts the current translations in `account.withdrawal.*`, except
-the checkout prompt `tickstartmyservicenowcontinue`. It also requires
-the three portal messages listed in [terms.mjs](terms.mjs) and the shorter
-notice. Regenerate and check `WITHDRAWAL_LOCALES` in
-`generated/terms-locales.mjs`. A language needs the complete set and
-the translated Terms. If a row is missing, the original paragraph and
-notice still apply and withdrawal stays in English.
+```sh
+export I18N_COMPILER=/path/to/i18n-catalog
+node i18n/import-rows.mjs <locale> app-withdrawal.ftl <rows.jsonl>
+node i18n/update.mjs --write
+```
+
+The rows cover `account.withdrawal.*`, except the checkout prompt
+`tickstartmyservicenowcontinue`, and the portal messages listed in
+[terms.mjs](terms.mjs). `update.mjs --write` names a language that has the shorter
+notice but not the whole step, and `make check` fails. That also happens when you
+add a message to the step or change its English, so bring the new translations in
+the same commit.
+
+`account.withdrawal.terms` is the Terms paragraph that quotes the translated button.
+Keep its English and its slots the same as the original paragraph, which quotes the
+English button and is still used wherever the step is in English.
+
+## Other approved rows
+
+`import-rows.mjs` takes any set of approved messages, such as the lines where a
+reader agrees to the Terms. Give each set its own file, named `app-<set>.ftl`. The
+rows have the same form as the Terms rows. The import refuses a row that doesn't
+match today's English, or a set that leaves out a message its file already has. A
+message the language already has in another file stays there.
 
 ## The public site
 
