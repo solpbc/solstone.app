@@ -546,7 +546,7 @@ describe('the cancel function', () => {
       const { session } = await subscriber(testEnv, { email: 'outage@example.com' });
       fakeStripe({ renewed: true });
       const statement = await summaryStatement(testEnv, session, { name: 'Ada' });
-      installStripeFetchMock({ default: async () => json({ error: { type: 'api_error' } }, 500) });
+      installStripeFetchMock({ default: async () => json({ error: { type: 'api_error', code: 'private_marker' } }, 500) });
 
       const done = await (await post(`${PATH}/confirm`, testEnv, { statement }, session.cookie)).text();
       expect(done).toContain(formatLongDate(MONTH_END - DAY));
@@ -559,7 +559,21 @@ describe('the cancel function', () => {
       expect(alert.to).toBe('support@solstone.app');
       expect(alert.text).not.toMatch(/sub_|cus_|in_renewal|outage@|Ada/);
       const lookup = alert.text.match(/^npx wrangler d1 execute account-portal --remote --command "(.+)"$/m)[1];
-      expect((await workerEnv.DB.prepare(lookup).all()).results).toEqual([expect.objectContaining({ subscription_ref: 'sub_c1', stripe_customer_id: 'cus_c1' })]);
+      const db = workerEnv.DB;
+      await db.prepare("INSERT INTO stripe_customers (account_id,stripe_customer_id,created_at,guest) VALUES (?, 'cus_guest', 2, 1)").bind(row.account_id).run();
+      const other = await seedAccount({ email: 'second@example.test', testEnv });
+      for (const [offset, service, completed] of [[1, row.service, null], [2, 'spb_hosted', null], [3, row.service, 1]]) {
+        await db.prepare(`INSERT INTO subscription_cancellations
+          (subscription_ref,issued_at,account_id,service,cause,ends_today,ends_at,at_period_end,submitted_at,completed_at)
+          VALUES (?,?,?,?,0,0,?,1,?,?)`).bind(row.subscription_ref, row.issued_at + offset, other.accountId, service, row.ends_at, row.submitted_at + offset, completed).run();
+      }
+      const { results } = await db.prepare(lookup).all();
+      expect(results.map(c => [c.subscription_ref, c.issued_at])).toEqual([['sub_c1', row.issued_at], ['sub_c1', row.issued_at + 1]]);
+      expect(results[0].acknowledged_at).toBe(row.acknowledged_at);
+      expect(JSON.parse(results[0].customer_ids).sort()).toEqual(['cus_c1', 'cus_guest']);
+      expect(JSON.parse(results[1].customer_ids)).toEqual([]);
+      await db.prepare('DELETE FROM subscription_cancellations WHERE account_id = ?').bind(other.accountId).run();
+      await db.prepare("DELETE FROM stripe_customers WHERE stripe_customer_id = 'cus_guest'").run();
       // A pending declaration is not offered again, and shows the date its email gave.
       const pending = await (await get(`${PATH}?service=private-network`, testEnv, session.cookie)).text();
       expect(pending).not.toContain('name="type"');
@@ -567,11 +581,16 @@ describe('the cancel function', () => {
       expect(mail.subject).toBe(`your private network subscription ends on ${formatLongDate(MONTH_END - DAY)}`);
 
       await runScheduled(testEnv);
-      expect(testEnv.EMAIL.sent).toHaveLength(2);
+      expect(testEnv.EMAIL.sent.map(m => m.subject)).toEqual([mail.subject, alert.subject]);
       vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 49 * 3600 * 1000);
       await runScheduled(testEnv);
       await runScheduled(testEnv);
       expect(testEnv.EMAIL.sent).toHaveLength(3);
+      expect(testEnv.EMAIL.sent.map(m => m.subject).slice(1)).toEqual(["a cancellation needs a person: private network", "a cancellation still needs a person after 48 hours: private network"]);
+      for (const notice of [alert, testEnv.EMAIL.sent[2]]) {
+        expect(notice.to).toBe('support@solstone.app');
+        expect(notice.text + notice.html + notice.subject).not.toMatch(/private_marker|sub_|cus_|in_renewal|outage@|Ada/);
+      }
       vi.restoreAllMocks();
 
       const stripe = fakeStripe({ renewed: true });

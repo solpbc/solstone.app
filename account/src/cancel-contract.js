@@ -614,31 +614,31 @@ function confirmation(v) {
 // and the error code, nothing about the owner, and the lookup that finds the row instead.
 function cancellationLookupCommand(service) {
   return 'npx wrangler d1 execute account-portal --remote --command "'
-    + 'SELECT c.subscription_ref, c.issued_at, c.ends_at, c.at_period_end, c.ends_today, c.refund_invoice_ref, c.refund_amount, c.refunded_at, c.submitted_at, s.stripe_customer_id '
-    + 'FROM subscription_cancellations c LEFT JOIN stripe_customers s ON s.account_id = c.account_id '
+    + 'SELECT c.subscription_ref, c.issued_at, c.ends_at, c.at_period_end, c.ends_today, c.refund_invoice_ref, c.refund_amount, c.refunded_at, c.submitted_at, c.acknowledged_at, '
+    + '(SELECT json_group_array(s.stripe_customer_id) FROM stripe_customers s WHERE s.account_id = c.account_id) AS customer_ids '
+    + 'FROM subscription_cancellations c '
     + `WHERE c.completed_at IS NULL AND c.service = '${service}' ORDER BY c.submitted_at"`;
 }
 
 async function alertPerson(env, record, column, detail, nowMs) {
   const key = { subscriptionRef: record.subscription_ref, issuedAt: record.issued_at };
   if (!await claimSubscriptionCancellationSend(env.DB, { ...key, column, nowMs })) return;
-  const serviceName = byService(record.service).name;
+  const { name, tag } = byService(record.service);
   const stuck = column === 'stuck_alerted_at';
   const subject = stuck
-    ? `a cancellation is still not at Stripe after 48 hours: ${serviceName}`
-    : `a cancellation needs a person: ${serviceName}`;
+    ? `a cancellation still needs a person after 48 hours: ${name}`
+    : `a cancellation needs a person: ${name}`;
+  const error = ['cancellation_mismatch', 'cancellation_no_charge'].includes(detail.code)
+    ? detail.code : Number.isInteger(detail.status) ? detail.status : 'unknown';
   const text = [
-    `a ${serviceName} cancellation has been recorded, and setting its end at Stripe, or refunding the months it leaves, has not gone through.`,
-    `last error: ${detail.code || detail.status || 'unknown'}`,
-    'the owner has their confirmation, which names the end date. the schedule retries every 15 minutes, for 30 days. this mail carries nothing about the owner, so find the cancellation with this lookup, run from solstone.app/account:',
+    `a ${name} cancellation is unfinished. one attempt reported ${error}. the cancellation or refund may already have gone through.`,
+    'from solstone.app/account run this lookup. it lists every open cancellation for this service. check each separately. the schedule retries every 15 minutes for up to 30 days. refresh before acting and stop if the row is gone.',
     cancellationLookupCommand(record.service),
-    [
-      'each row is an unfinished cancellation of this service. ends_at is in seconds; the other times are in milliseconds. for each row:',
-      "1. open the row's subscription_ref in the Stripe Dashboard, and check that the subscription's customer is the row's stripe_customer_id (a sign-in can have more than one, each on its own row). if it isn't, or the last error is cancellation_mismatch, change nothing until you know why.",
-      '2. otherwise, if the schedule keeps failing: if ends_today is 1, cancel the subscription now, with no proration. if at_period_end is 1, set it to cancel at the end of its period. otherwise, set it to cancel at ends_at, with no proration.',
-      "3. if refund_invoice_ref is set and refunded_at is empty, open that invoice's payment in the Stripe Dashboard first. whatever it shows, mark the row refunded, so the schedule never refunds it again, with the same wrangler command running: UPDATE subscription_cancellations SET refunded_at = <now, in milliseconds> WHERE subscription_ref = '<subscription_ref>' AND issued_at = <issued_at>. if the payment already shows a refund, stop there: only mark the row. otherwise refund refund_amount cents, once, on that payment.",
-      "4. the schedule then finds the end already set and marks the row finished on its next pass. if it is still unfinished an hour later, or is more than 30 days old, finish it by hand: UPDATE subscription_cancellations SET completed_at = <now, in milliseconds> WHERE subscription_ref = '<subscription_ref>' AND issued_at = <issued_at>",
-    ].join('\n'),
+    'acknowledged_at records a send claim. verify confirmation delivery separately. ends_at is in seconds. the other times are in milliseconds. any refund is due within 14 days of submitted_at.',
+    `1. match subscription_ref and issued_at. in Stripe, verify the subscription customer is in customer_ids and metadata.service equals ${tag}. if evidence is missing or unclear, leave the row open and investigate.`,
+    '2. if retries keep failing, check the end in Stripe. if already correct, leave it alone. otherwise use no proration. cancel now for ends_today = 1, at period end for at_period_end = 1, or at ends_at otherwise.',
+    '3. if refund_invoice_ref is set, verify that invoice belongs to the subscription and check the original payment for refunds. never repeat a refund. if the amount or status is uncertain, stop and investigate. coordinate with scheduled retries before acting. verify refund_amount cents on that payment before marking refunded_at.',
+    '4. let the schedule finish. if still open after an hour or beyond the retry window, refresh the lookup and verify the end and any refund in Stripe before marking that exact subscription_ref and issued_at complete.',
   ].join('\n\n');
   try {
     await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject, text, html: `<pre>${text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>` });
