@@ -508,7 +508,7 @@ account.email.entervalidemailaddress = 올바른 이메일 주소를 입력하�
 
 account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 등록에서 이미 인증되었습니다.
 
-account.email.verifyemail = 이메일 확인
+account.email.verifyemail = 이메일 인증
 
 account.emails.added = { $date }에 추가함
 
@@ -692,7 +692,7 @@ account.export.afterrequestclosesonlyitsidentifierdates = 요청이 종료된 �
 
 account.export.closedsupportrequestscouldnotberead = 종료된 지원 요청을 전부 읽지 못했습니다
 
-account.export.emailverificationcouldntstart = 이메일 확인을 시작하지 못했습니다
+account.export.emailverificationcouldntstart = 이메일 인증을 시작하지 못했습니다
 
 account.export.emailverified = 이메일을 인증했습니다
 
@@ -778,7 +778,7 @@ account.mail.toverifythisemailaddressforyoursolpbcsigninent = { $slot-1 } 로그
 
 account.mail.verifyachangetoyoursignin = 로그인 등록 변경 확인: { $code }
 
-account.mail.verifyyoursolpbcemail = { $slot-1 } 이메일 확인: { $code }
+account.mail.verifyyoursolpbcemail = { $slot-1 } 이메일 인증: { $code }
 
 account.mail.yourequestedachangetoyourpasskeysoremailaddres = 패스키나 이메일 주소의 변경을 요청했습니다.
 
@@ -1314,7 +1314,7 @@ account.portal.yoursignin = 내 로그인 등록
 
 account.push.youhavenewnotification = 새 알림이 있습니다.
 
-account.reclaim.confirmagain = 이메일 다시 확인
+account.reclaim.confirmagain = 이메일 다시 인증
 
 account.reclaim.copied = 복사됨
 
@@ -1324,11 +1324,11 @@ account.reclaim.costs = 백업을 되찾는 것은 무료이며, 이전 로그�
 
 account.reclaim.downloadagain = 다시 다운로드
 
-account.reclaim.empty = 확인한 이메일에 대해 보관 중인 암호화 백업이 없습니다. 백업은 이메일만으로 확인했거나 그 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지된 경우에만, 30일 동안만 보관됩니다.
+account.reclaim.empty = 인증한 이메일에 대해 보관 중인 암호화 백업이 없습니다. 백업은 이메일만으로 확인했거나 그 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지된 경우에만, 30일 동안만 보관됩니다.
 
 account.reclaim.emptyclosing = 그 로그인 등록의 해지를 시작한 지 72시간이 지나지 않았다면 아직 해지되지 않은 것이므로, 해지될 때까지 백업이 여기에 표시되지 않습니다. 해지된 뒤에 다시 오거나, 유지하려면 로그인하세요:
 
-account.reclaim.errexpired = 이메일 확인이 만료되었습니다. 계속하려면 이메일을 다시 확인하세요.
+account.reclaim.errexpired = 이메일 인증이 만료되었습니다. 계속하려면 이메일을 다시 인증하세요.
 
 account.reclaim.errgone = 그 백업은 더 이상 보관되지 않습니다. 30일이 지났을 수 있습니다.
 
@@ -1352,7 +1352,7 @@ account.reclaim.landinglink = 해지된 로그인 등록의 암호화 백업 되
 
 account.reclaim.lead = 이메일만으로 확인했거나 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지되면, { $slot-1 }가 그 암호화 백업을 30일 동안 보관합니다. 백업을 되찾으려면 그 로그인 등록에 있던 이메일을 인증하세요.
 
-account.reclaim.listlead = 확인한 이메일에 대해 보관 중인 암호화 백업입니다. 백업을 저장하려면 터미널을 열 수 있는 컴퓨터가 필요합니다.
+account.reclaim.listlead = 인증한 이메일에 대해 보관 중인 암호화 백업입니다. 백업을 저장하려면 터미널을 열 수 있는 컴퓨터가 필요합니다.
 
 account.reclaim.listunavailable = 지금은 보관된 백업을 불러오지 못했습니다. 잠시 후 새로 고쳐 다시 시도하세요.
 
