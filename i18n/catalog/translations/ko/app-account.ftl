@@ -254,6 +254,8 @@ account.billing.managebillingtokeepit = { $slot-1 }유지하려면 결제 관리
 
 account.billing.month = 월
 
+account.billing.needhelpwithbilling = 결제에 관한 질문이 있으면 여기로 문의하세요:
+
 account.billing.nopaidserviceisonyoursign = 로그인 등록에 유료 서비스가 없으므로 갱신되는 것도 없습니다. 모든 서비스는 선택 사항이며, 유료 서비스는 결제하기 전에 가격을 보여 줍니다.
 
 account.billing.permonthshort = 월
@@ -287,6 +289,8 @@ account.billing.servicesyoupaysolpbcforwhat = { $slot-1 }에 결제하는 서비
 account.billing.stopped = 중지됨
 
 account.billing.stoppedon2 = { $date }에 중지됨
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 }가 카드, 영수증과 지난 청구 내역, 결제용 이메일과 주소를 보유합니다. 아래의 각 버튼을 누르면 해당 서비스의 결제 관리가 열리고, 그다음 여기로 돌아옵니다.
 
 account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 }가 카드, 영수증과 지난 청구 내역, 결제용 이메일과 주소를 보유합니다. 아래 버튼을 누르면 그곳에서 열리고, 그다음 여기로 돌아옵니다.
 
@@ -886,6 +890,8 @@ account.pay.chooseaplan = 요금제 선택
 
 account.pay.confirming = { $slot-1 }가 { $slot-2 }의 확인을 기다리고 있습니다. 지금 내 저널로 돌아가도 됩니다. 결제가 확인된 뒤에도 { $service } 서비스가 꺼진 것으로 표시되면 저널에서 다시 켜세요. 결제를 다시 요구하지 않습니다.
 
+account.pay.confirmingguest = { $slot-1 }가 { $slot-2 }의 확인을 기다리고 있습니다. 지금 내 저널로 돌아가도 됩니다. 결제가 확인된 뒤에도 { $service } 서비스가 꺼진 것으로 표시되면, 다시 결제하기 전에 구매 확인 메일을 살펴보거나 구매에 사용한 이메일로 로그인하세요.
+
 account.pay.confirmingsolstoneme = { $slot-1 }가 { $slot-2 }의 확인을 기다리고 있습니다. 지금 내 저널로 돌아가도 됩니다. 결제가 확인되면 저널에서 solstone.me 켜기가 마무리됩니다.
 
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 }가 그 구매를 취소했으며, 결제한 방법 그대로 전액을 환불하고 있습니다.
@@ -924,9 +930,15 @@ account.pay.solstonemeisstilloff = solstone.me가 아직 꺼져 있습니다
 
 account.pay.stilloff = 몇 분이 지나도 내 저널에 { $service } 서비스가 꺼진 것으로 표시되면, 저널에서 다시 켜세요. 결제를 다시 요구하지 않습니다.
 
+account.pay.stilloffguest = 몇 분이 지나도 내 저널에 { $service } 서비스가 꺼진 것으로 표시되면, 다시 결제하기 전에 구매 확인 메일을 살펴보거나 구매에 사용한 이메일로 로그인하세요.
+
 account.pay.stilloffsolstoneme = 10분이 지나도 내 저널에 solstone.me가 켜지지 않은 것으로 표시되면, 저널에서 껐다가 다시 켜세요. 결제를 다시 요구하지 않습니다.
 
+account.pay.stilloffsolstonemeguest = 10분이 지나도 내 저널에 solstone.me가 켜지지 않은 것으로 표시되면, 다시 결제하기 전에 구매 확인 메일을 살펴보거나 구매에 사용한 이메일로 로그인하세요.
+
 account.pay.stoppedwaiting = 내 저널이 기다리기를 멈춰서 { $service } 서비스가 아직 꺼져 있습니다. 내 저널에서 다시 켜세요. 결제를 다시 요구하지 않습니다.
+
+account.pay.stoppedwaitingguest = 내 저널이 기다리기를 멈춰서 { $service } 서비스가 아직 꺼져 있습니다. 다시 결제하기 전에 구매 확인 메일을 살펴보거나 구매에 사용한 이메일로 로그인하세요.
 
 account.pay.theresnothingtopay = solstone.me에 결제할 금액이 없습니다. 요청에는 저널 내용이 들어 있지 않으며, 요청을 식별하는 정보만 들어 있습니다.
 

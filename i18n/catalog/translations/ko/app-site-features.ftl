@@ -2398,7 +2398,7 @@ site.releases.thesearethewindowsappsown = { $slot-1 } 앱 자체의 변경 사�
 
 site.releases.unavailable = 릴리스 노트를 일시적으로 볼 수 없어요. { $link }
 
-site.releases.watchchannels = 12월 25일에 Google Play에서는 wear os용 버전 1.0.3을 제공했어요. 저희에게서는 버전 1.0.7을 직접 받을 수 있었어요.
+site.releases.watchchannels = wear os용 직접 다운로드 버전이 Google Play보다 앞설 수 있어요.
 
 site.releases.wearosappreleases = { $slot-1 } 앱 릴리스
 
