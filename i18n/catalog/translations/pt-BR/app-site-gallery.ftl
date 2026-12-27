@@ -1402,9 +1402,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = o que foi dito{
 
 site.featuresevidence.whereanagentsnoteslive = onde ficam as notas de um agente
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = quem disse{ $slot-1 }{ $slot-2 }primeiro a sua voz salva{ $slot-3 }, depois quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = quem disse{ $slot-1 }{ $slot-2 }primeiro a sua voz salva{ $slot-3 }, depois outras vozes que você nomeou, com a busca reduzida quando o contexto, como um convite de calendário, dá nomes para conferir, e sem nome quando nenhuma voz corresponde{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quem falou.{ $slot-2 } primeiro a sua voz salva, depois o contexto, como quem foi convidado, depois vozes que você nomeou, e o melhor palpite do diário só no que sobrou. quando duas vozes ficam perto demais, a fala continua sem nome. dizer quem disse uma fala vale para aquela fala, e nunca vira prova sobre a voz.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quem falou.{ $slot-2 } primeiro a sua voz salva, depois outras vozes que você nomeou: quando o contexto, como um convite de calendário, dá nomes para conferir, apenas as vozes salvas dessas pessoas são testadas, e uma correspondência ainda precisa soar mais parecida com elas do que com qualquer outra voz salva. quando uma voz é só uma correspondência possível, o seu diário sugere um nome que você pode confirmar ou alterar. quando nenhuma voz salva corresponde, ou duas estão perto demais, a fala fica sem nome. dizer quem disse uma fala vale para aquela fala, e nunca vira indício sobre a voz.
 
 site.featuresevidence.yourcorrectionyou = a sua correção{ $slot-1 }você{ $slot-2 }
 
@@ -2428,3 +2428,5 @@ site.pagegallery.filterrows = filtrar linhas
 site.pagegallery.sleepchart = sono e energia
 site.pagegallery.day = dia
 site.pagegallery.month = mês
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, em Comfortaa Bold: a primeira composição da marca no sistema, para roupas, adesivos e impressão. use em cores em qualquer superfície (o logo é um logotipo, então o laranja da marca se mantém em superfícies creme { $slot-5 } claras) e branco em peças escuras. mantenha os raios e a URL juntos. não recorte.

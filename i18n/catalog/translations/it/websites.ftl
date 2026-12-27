@@ -2146,7 +2146,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = cosa racconta il tuo diario de
 
 site.features.yourownnetworkbydefaultprivatenetwork = la tua rete, per impostazione predefinita. rete privata, quando vuoi accedere ovunque ti trovi.
 
-site.features.yourownvoicefirstthenwhowas = prima la tua voce, poi chi c'era alla riunione, poi le voci che hai nominato, e la migliore ipotesi del diario solo per ciò che resta. quando una voce è solo una possibile corrispondenza, il diario suggerisce un nome che puoi confermare o cambiare. quando due voci sono troppo vicine per distinguerle, la riga resta senza nome.
+site.features.yourownvoicefirstthenwhowas = prima la tua voce salvata, poi le altre voci che hai nominato, ristrette quando un contesto come un invito di calendario offre nomi da controllare. quando una voce è solo una possibile corrispondenza, il tuo diario suggerisce un nome che puoi confermare o cambiare. quando nessuna voce salvata corrisponde, o due sono troppo vicine per distinguerle, la riga resta senza nome.
 
 site.features.yoursleepstepsandworkoutsasthey = il tuo sonno, i passi e gli allenamenti, come sono arrivati{ $slot-1 }#{ $slot-2 }
 
@@ -2578,9 +2578,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = ciò che è sta
 
 site.featuresevidence.whereanagentsnoteslive = dove stanno le note di un agente
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = chi l'ha detto{ $slot-1 }{ $slot-2 }prima la tua voce salvata{ $slot-3 }, poi chi era invitato, poi le voci che hai nominato, e la migliore ipotesi del diario solo per ciò che resta{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = chi l'ha detto{ $slot-1 }{ $slot-2 }prima la tua voce salvata{ $slot-3 }, poi le altre voci che hai nominato, ristrette quando un contesto come un invito di calendario offre nomi da controllare, e senza nome quando nessuna voce corrisponde{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }chi ha parlato.{ $slot-2 } prima la tua voce salvata, poi il contesto, per esempio chi era invitato, e poi le voci a cui hai dato un nome. solo per il resto il diario fa la sua ipotesi più plausibile. se due voci si somigliano troppo, la riga resta senza nome. indicare chi ha parlato in una riga vale solo per quella riga e non diventa mai una prova sulla voce.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }chi ha parlato.{ $slot-2 } prima la tua voce salvata, poi le altre voci che hai nominato: quando un contesto come un invito di calendario offre nomi da controllare, vengono provate solo le voci salvate di quelle persone, e una corrispondenza deve comunque risultare più vicina a loro che a qualsiasi altra voce salvata. quando una voce è solo una possibile corrispondenza, il tuo diario suggerisce un nome che puoi confermare o cambiare. quando nessuna voce salvata corrisponde, o due sono troppo vicine, la riga resta senza nome. indicare chi ha parlato in una riga vale solo per quella riga e non diventa mai una prova sulla voce.
 
 site.featuresevidence.yourcorrectionyou = la tua correzione{ $slot-1 }tu{ $slot-2 }
 
@@ -4769,7 +4769,7 @@ site.features.tilebody = un agente può suggerire un riquadro per il tuo diario.
 site.features.importtitle = LinkedIn e Messenger
 site.features.importbody = apri le importazioni nel tuo diario. scegli LinkedIn per la tua esportazione di LinkedIn o Facebook per le chat di Messenger nella tua esportazione di Facebook, poi carica lo ZIP.
 site.features.sharingguide = come funziona la condivisione
-site.features.storebuilds = su iphone e ipad, il portoghese brasiliano è su TestFlight. la versione dell'App Store non lo include ancora.
+site.features.storebuilds = su iphone e ipad, una lingua appena aggiunta arriva prima su TestFlight, quindi la versione sull'App Store potrebbe non averla ancora.
 site.features.watchbuilds = il download diretto per wear os può essere più aggiornato rispetto a Google Play.
 site.integrate.choices = per il plugin di solstone in ChatGPT, ti serve un indirizzo solstone.me. puoi anche connettere ChatGPT o Claude sul web tramite il tuo dominio. se il tuo agente è in esecuzione sullo stesso computer del tuo diario, puoi connetterti direttamente.
 site.integrate.activity = azione
@@ -4793,10 +4793,12 @@ site.releases.retry = se un riquadro non si apre, puoi riprovare subito.
 site.releases.restore = con il diario 2.0.120 o successivo, l'app può riaprire la pagina che avevi lasciato.
 site.releases.short = le clip audio brevi ora mostrano la loro durata effettiva.
 site.integrate.ownchat = con il tuo dominio, aggiungi l'indirizzo del tuo diario come server MCP personalizzato in ChatGPT.
-site.releases.watchchannels = il 25 dicembre Google Play offriva la versione 1.0.3 per wear os. la versione 1.0.7 era disponibile direttamente da noi.
+site.releases.watchchannels = il download diretto per wear os potrebbe essere più aggiornato di Google Play.
 site.features.glowlink = come aprire il glow
 site.pagegallery.care = informazioni su quest'opera
 site.pagegallery.filterrows = filtra le righe
 site.pagegallery.sleepchart = sonno ed energia
 site.pagegallery.day = giorno
 site.pagegallery.month = mese
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = il logo { $slot-1 } sovrapposto a { $slot-2 }{ $slot-3 }{ $slot-4 }, composto in Comfortaa Bold: il primo lockup del sistema, per abbigliamento, adesivi e stampa. usa la versione a colori su ogni superficie (il logo è un logotipo, quindi l'arancione del marchio regge su superfici crema { $slot-5 } chiare) e la versione bianca sui capi scuri. tieni uniti i raggi e l'URL. non ritagliare.

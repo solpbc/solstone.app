@@ -1930,7 +1930,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = el relato de tu diario sobre l
 
 site.features.yourownnetworkbydefaultprivatenetwork = tu propia red de forma predeterminada. red privada, cuando quieras conectarte desde cualquier lugar.
 
-site.features.yourownvoicefirstthenwhowas = primero tu propia voz, luego quién estuvo en la reunión y después las voces a las que les pusiste nombre. solo para lo que queda, el diario propone la opción más probable. cuando una voz es solo una posible coincidencia, el diario sugiere un nombre que puedes confirmar o cambiar. si dos voces se parecen tanto que no se pueden distinguir, la línea queda sin nombre.
+site.features.yourownvoicefirstthenwhowas = primero tu voz guardada y luego otras voces a las que les pusiste nombre, limitadas cuando un contexto como una invitación de calendario da nombres para revisar. cuando una voz es solo una posible coincidencia, tu diario sugiere un nombre que puedes confirmar o cambiar. cuando no coincide ninguna voz guardada, o dos se parecen demasiado para distinguirlas, la línea queda sin nombre.
 
 site.features.yoursleepstepsandworkoutsasthey = tu sueño, tus pasos y tus entrenamientos, como llegaron{ $slot-1 }#{ $slot-2 }
 
@@ -2362,9 +2362,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = lo que se dijo{
 
 site.featuresevidence.whereanagentsnoteslive = dónde están las notas de un agente
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = quién lo dijo{ $slot-1 }{ $slot-2 }tu voz guardada primero{ $slot-3 }, luego a quién se invitó, luego las voces que nombraste, y la mejor suposición del diario solo para lo que queda{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = quién lo dijo{ $slot-1 }{ $slot-2 }tu voz guardada primero{ $slot-3 }, luego otras voces a las que les pusiste nombre, limitadas cuando un contexto como una invitación de calendario da nombres para revisar, y sin nombre cuando no coincide ninguna voz{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quién habló.{ $slot-2 } primero se usa tu voz guardada, luego el contexto, como quiénes recibieron una invitación, y después las voces a las que les pusiste nombre. el diario sugiere quién pudo haber hablado solo en los casos restantes. si dos voces se parecen demasiado, la línea queda sin nombre. indicar quién habló en una línea solo se aplica a esa línea y nunca se usa como evidencia sobre la voz.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quién habló.{ $slot-2 } primero tu voz guardada y luego otras voces a las que les pusiste nombre: cuando un contexto como una invitación de calendario da nombres para revisar, solo se prueban las voces guardadas de esas personas, y una coincidencia todavía tiene que sonar más parecida a ellas que a cualquier otra voz guardada. cuando una voz es solo una posible coincidencia, tu diario sugiere un nombre que puedes confirmar o cambiar. cuando no coincide ninguna voz guardada, o dos se parecen demasiado, la línea queda sin nombre. indicar quién habló en una línea solo se aplica a esa línea y nunca se convierte en evidencia sobre la voz.
 
 site.featuresevidence.yourcorrectionyou = tu corrección{ $slot-1 }tú{ $slot-2 }
 
@@ -4769,7 +4769,7 @@ site.features.tilebody = un agente puede sugerir un mosaico para tu diario. tú 
 site.features.importtitle = LinkedIn y Messenger
 site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn o Facebook para los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
 site.features.sharingguide = cómo funciona el uso compartido
-site.features.storebuilds = en iphone y ipad, el portugués de Brasil está en TestFlight. la versión del App Store todavía no lo incluye.
+site.features.storebuilds = en iphone y ipad, un idioma recién agregado llega primero a TestFlight, así que es posible que la versión del App Store todavía no lo incluya.
 site.features.watchbuilds = la descarga directa para wear os puede ir por delante de la de Google Play.
 site.integrate.choices = para el plugin de solstone en ChatGPT, necesitarás una dirección de solstone.me. también puedes conectar ChatGPT o Claude en la web a través de tu propio dominio. si tu agente se ejecuta en la misma computadora que tu diario, puedes conectarlo directamente.
 site.integrate.activity = acción
@@ -4793,10 +4793,12 @@ site.releases.retry = si no se puede abrir un mosaico, puedes volver a intentarl
 site.releases.restore = con el diario 2.0.120 o posterior, la app puede volver a abrir la página donde estabas.
 site.releases.short = los clips de audio cortos ahora muestran su duración real.
 site.integrate.ownchat = con tu propio dominio, agrega la dirección de tu diario como servidor MCP personalizado en ChatGPT.
-site.releases.watchchannels = el 25 de diciembre, Google Play ofrecía la versión 1.0.3 para wear os. la versión 1.0.7 estaba disponible directamente en nuestro sitio.
+site.releases.watchchannels = la descarga directa para wear os puede ir por delante de Google Play.
 site.features.glowlink = cómo abrir glow
 site.pagegallery.care = sobre esta pieza
 site.pagegallery.filterrows = filtrar filas
 site.pagegallery.sleepchart = sueño y energía
 site.pagegallery.day = día
 site.pagegallery.month = mes
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = el logo de { $slot-1 } apilado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, en Comfortaa Bold: la primera composición del sistema, para ropa, calcomanías e impresión. úsalo a todo color en cualquier superficie (el logo es un logotipo, así que el naranja de la marca se mantiene sobre fondos crema { $slot-5 } claros) y en blanco en prendas oscuras. mantén los rayos y la URL juntos. no lo recortes.

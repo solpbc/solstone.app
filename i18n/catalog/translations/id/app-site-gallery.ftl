@@ -1402,9 +1402,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = yang diucapkan{
 
 site.featuresevidence.whereanagentsnoteslive = tempat catatan agen berada
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = siapa yang berbicara{ $slot-1 }{ $slot-2 }suara Anda yang tersimpan terlebih dahulu{ $slot-3 }, lalu siapa yang diundang, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = siapa yang berbicara{ $slot-1 }{ $slot-2 }suara tersimpan Anda terlebih dahulu{ $slot-3 }, lalu suara lain yang sudah Anda beri nama, dipersempit saat konteks seperti undangan kalender memberikan nama untuk diperiksa, dan tanpa nama saat tidak ada suara yang cocok{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }siapa yang berbicara.{ $slot-2 } suara Anda yang tersimpan terlebih dahulu, lalu konteks seperti siapa yang diundang, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya. jika dua suara terlalu mirip, baris tersebut tetap tanpa nama. menyebutkan siapa yang mengucapkan suatu baris berlaku untuk baris itu, dan tidak pernah menjadi bukti tentang suara tersebut.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }siapa yang berbicara.{ $slot-2 } suara tersimpan Anda terlebih dahulu, lalu suara lain yang sudah Anda beri nama: saat konteks seperti undangan kalender memberikan nama untuk diperiksa, hanya suara tersimpan milik orang-orang tersebut yang dicoba, dan suatu kecocokan tetap harus terdengar lebih mirip dengan mereka daripada dengan suara tersimpan lainnya. saat suatu suara hanya kemungkinan cocok, jurnal Anda menyarankan nama yang dapat Anda konfirmasi atau ubah. saat tidak ada suara tersimpan yang cocok, atau dua suara terlalu mirip, baris tersebut tetap tanpa nama. menyebutkan siapa yang mengucapkan suatu baris berlaku untuk baris itu, dan tidak pernah menjadi bukti tentang suara tersebut.
 
 site.featuresevidence.yourcorrectionyou = koreksi Anda{ $slot-1 }Anda{ $slot-2 }
 
@@ -2461,3 +2461,5 @@ site.wellknownskillsdefaultskillmd.repohttpsgithubcomsolpbcsolstonejournal = **r
 site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **aplikasi { $slot-1 } (mac):** { $slot-2 }
 
 site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = instruksi ini ditujukan bagi agen pemrograman dan manusia yang bekerja bersama. { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }.
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = logo { $slot-1 } yang ditumpuk di atas { $slot-2 }{ $slot-3 }{ $slot-4 }, diatur dalam Comfortaa Bold: susunan logo pertama dalam sistem, untuk pakaian, stiker, dan cetak. gunakan warna penuh di setiap permukaan (logo ini adalah logotype, sehingga oranye merek tetap tampil baik pada latar krem { $slot-5 } terang) dan warna putih di pakaian gelap. jaga agar sinar dan URL tetap bersama. jangan potong.

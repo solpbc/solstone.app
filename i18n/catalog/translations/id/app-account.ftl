@@ -2599,3 +2599,15 @@ account.transparency.yoursupportpage = halaman dukungan Anda
 account.transparency.yoursupportrequestsareheldbythesupportservicew = permintaan dukungan Anda disimpan oleh layanan dukungan, yang dijalankan secara terpisah oleh { $slot-1 }, dan ditampilkan di
 
 account.withdrawal.back = kembali
+
+account.billing.needhelpwithbilling = ada pertanyaan tentang penagihan? hubungi
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } menyimpan kartu Anda, tanda terima dan tagihan sebelumnya, serta email dan alamat penagihan Anda. setiap tombol di bawah membuka penagihan untuk layanan tersebut dan membawa Anda kembali ke sini.
+
+account.pay.confirmingguest = { $slot-1 } sedang menunggu konfirmasi dari { $slot-2 }. Anda dapat kembali ke jurnal Anda sekarang. jika jurnal masih menampilkan { $service } sebagai nonaktif setelah pembayaran dikonfirmasi, periksa email konfirmasi Anda atau masuk dengan email pada pembelian Anda sebelum membayar lagi.
+
+account.pay.stilloffguest = jika jurnal Anda masih menampilkan { $service } sebagai nonaktif setelah beberapa menit, periksa email konfirmasi Anda atau masuk dengan email pada pembelian Anda sebelum membayar lagi.
+
+account.pay.stilloffsolstonemeguest = jika jurnal Anda masih menyatakan solstone.me nonaktif setelah sepuluh menit, periksa email konfirmasi Anda atau masuk dengan email pada pembelian Anda sebelum membayar lagi.
+
+account.pay.stoppedwaitingguest = jurnal Anda sudah berhenti menunggu, sehingga { $service } masih nonaktif. periksa email konfirmasi Anda atau masuk dengan email pada pembelian Anda sebelum membayar lagi.

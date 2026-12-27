@@ -2463,3 +2463,15 @@ account.guidance.release = questi { $count } diari sono ancora connessi al tuo a
 account.guidance.scout = gli scout approvati possono usare gratis backup cifrato, solstone.me ed elaborazione confidenziale. se paghi già per un servizio, l'approvazione non disdice quell'abbonamento. controlla la fatturazione per vedere che cosa si rinnova.
 
 account.guidance.sme = un solo abbonamento a solstone.me copre tutti i diari che connetti con questo accesso.
+
+account.billing.needhelpwithbilling = domande sulla fatturazione? contatta il
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } tiene la tua carta, le tue ricevute e gli addebiti precedenti, e l'email e l'indirizzo di fatturazione. ogni pulsante qui sotto apre la fatturazione per quel servizio e ti riporta qui.
+
+account.pay.confirmingguest = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. se, una volta confermato il pagamento, mostra ancora il servizio { $service } come disattivato, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
+
+account.pay.stilloffguest = se dopo qualche minuto il tuo diario mostra ancora il servizio { $service } come disattivato, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
+
+account.pay.stilloffsolstonemeguest = se dopo dieci minuti il tuo diario indica ancora che solstone.me non è attivo, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
+
+account.pay.stoppedwaitingguest = il tuo diario ha smesso di aspettare, quindi il servizio { $service } è ancora disattivato. controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.

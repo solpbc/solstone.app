@@ -2463,3 +2463,15 @@ account.guidance.release = ces { $count } journaux sont encore connectés à ton
 account.guidance.scout = les scouts approuvés peuvent utiliser la sauvegarde chiffrée, solstone.me et le traitement confidentiel gratuitement. si tu paies déjà un service, l’approbation ne résilie pas cet abonnement. vérifie la facturation pour voir ce qui se renouvelle.
 
 account.guidance.sme = un seul abonnement solstone.me couvre tous les journaux que tu connectes avec cette connexion.
+
+account.billing.needhelpwithbilling = questions sur la facturation ? contacte
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } détient ta carte, tes reçus et tes débits passés, ainsi que ton adresse e-mail de facturation et ton adresse de facturation. chaque bouton ci-dessous ouvre la facturation de ce service et te ramène ici.
+
+account.pay.confirmingguest = { $slot-1 } attend la confirmation de { $slot-2 }. tu peux retourner dans ton journal dès maintenant. si ton journal affiche encore le service { $service } comme désactivé une fois le paiement confirmé, vérifie ton e-mail de confirmation ou connecte-toi avec l’adresse e-mail de ton achat avant de payer à nouveau.
+
+account.pay.stilloffguest = si ton journal affiche encore le service { $service } comme désactivé après quelques minutes, vérifie ton e-mail de confirmation ou connecte-toi avec l’adresse e-mail de ton achat avant de payer à nouveau.
+
+account.pay.stilloffsolstonemeguest = si ton journal indique encore que solstone.me n’est pas activé au bout de dix minutes, vérifie ton e-mail de confirmation ou connecte-toi avec l’adresse e-mail de ton achat avant de payer à nouveau.
+
+account.pay.stoppedwaitingguest = ton journal a cessé d’attendre, donc le service { $service } est encore désactivé. vérifie ton e-mail de confirmation ou connecte-toi avec l’adresse e-mail de ton achat avant de payer à nouveau.

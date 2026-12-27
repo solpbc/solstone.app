@@ -946,7 +946,7 @@ site.features.sourcesondevicesyoulivewith = sumber di perangkat yang Anda gunaka
 
 site.features.sourcespeek = lihat di aplikasi: kontrol sumber di aplikasi { $slot-1 } untuk { $slot-2 }
 
-site.features.storebuilds = di iphone dan ipad, bahasa Portugis Brasil ada di TestFlight. versi App Store belum menyertakannya.
+site.features.storebuilds = di iphone dan ipad, bahasa yang baru ditambahkan hadir di TestFlight terlebih dahulu, sehingga versi App Store mungkin belum menyertakannya.
 
 site.features.streamingvideostepsaside = video streaming dilewati{ $slot-1 }#{ $slot-2 }
 
@@ -1122,7 +1122,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = cerita jurnal Anda tentang cat
 
 site.features.yourownnetworkbydefaultprivatenetwork = jaringan Anda sendiri secara default. jaringan pribadi, saat Anda menginginkannya dari mana saja.
 
-site.features.yourownvoicefirstthenwhowas = suara Anda sendiri terlebih dahulu, lalu siapa yang hadir dalam rapat, lalu suara yang sudah Anda beri nama, dan tebakan terbaik jurnal hanya untuk sisanya. saat suatu suara hanya kemungkinan cocok, jurnal menyarankan nama yang dapat Anda konfirmasi atau ubah, dan saat dua suara terlalu mirip untuk dibedakan, baris tersebut tetap tanpa nama.
+site.features.yourownvoicefirstthenwhowas = suara tersimpan Anda terlebih dahulu, lalu suara lain yang sudah Anda beri nama, dipersempit saat konteks seperti undangan kalender memberikan nama untuk diperiksa. saat suatu suara hanya kemungkinan cocok, jurnal Anda menyarankan nama yang dapat Anda konfirmasi atau ubah. saat tidak ada suara tersimpan yang cocok, atau dua suara terlalu mirip untuk dibedakan, baris tersebut tetap tanpa nama.
 
 site.features.yoursleepstepsandworkoutsasthey = tidur, langkah, dan olahraga Anda, apa adanya saat masuk{ $slot-1 }#{ $slot-2 }
 
@@ -2400,7 +2400,7 @@ site.releases.thesearethewindowsappsown = ini adalah perubahan aplikasi { $slot-
 
 site.releases.unavailable = catatan rilis untuk sementara tidak tersedia. { $link }
 
-site.releases.watchchannels = pada 25 Desember, Google Play menawarkan versi 1.0.3 untuk wear os. versi 1.0.7 tersedia langsung dari kami.
+site.releases.watchchannels = unduhan langsung untuk wear os mungkin lebih baru daripada Google Play.
 
 site.releases.wearosappreleases = rilis aplikasi { $slot-1 }
 

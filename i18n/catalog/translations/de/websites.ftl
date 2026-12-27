@@ -2104,7 +2104,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = was dein Journal über die Not
 
 site.features.yourownnetworkbydefaultprivatenetwork = standardmäßig dein eigenes Netzwerk. privates Netzwerk, wenn du von überall darauf zugreifen willst.
 
-site.features.yourownvoicefirstthenwhowas = deine eigene Stimme zuerst, dann wer im Treffen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest. wenn eine Stimme nur möglicherweise passt, schlägt das Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn zwei Stimmen zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
+site.features.yourownvoicefirstthenwhowas = deine gespeicherte Stimme zuerst, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
 
 site.features.yoursleepstepsandworkoutsasthey = dein Schlaf, deine Schritte und deine Trainings, wie sie angekommen sind{ $slot-1 }#{ $slot-2 }
 
@@ -2536,9 +2536,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = was gesagt wurd
 
 site.featuresevidence.whereanagentsnoteslive = wo die Notizen eines Agenten liegen
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = wer es gesagt hat{ $slot-1 }{ $slot-2 }deine gespeicherte Stimme zuerst{ $slot-3 }, dann wer eingeladen war, dann Stimmen, die du benannt hast, und die beste Schätzung des Journals nur für den Rest{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = wer es gesagt hat{ $slot-1 }{ $slot-2 }deine gespeicherte Stimme zuerst{ $slot-3 }, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, und ohne Namen, wenn keine Stimme passt{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann der Kontext, etwa wer eingeladen war, danach Stimmen, die du benannt hast. nur für den Rest nimmt das Journal seine beste Schätzung. wenn sich zwei Stimmen zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann andere Stimmen, die du benannt hast: wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, werden nur die gespeicherten Stimmen dieser Personen versucht, und ein Treffer muss trotzdem ähnlicher zu ihnen klingen als zu jeder anderen gespeicherten Stimme. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
 
 site.featuresevidence.yourcorrectionyou = deine Korrektur{ $slot-1 }du{ $slot-2 }
 
@@ -4768,7 +4768,7 @@ site.features.tilebody = ein Agent kann eine Kachel für dein Journal vorschlage
 site.features.importtitle = LinkedIn und Messenger
 site.features.importbody = öffne Importe in deinem Journal. wähle LinkedIn für deinen LinkedIn-Export oder Facebook für die Messenger-Chats in deinem Facebook-Export und lade dann das ZIP hoch.
 site.features.sharingguide = so funktioniert das Teilen
-site.features.storebuilds = auf iPhone und iPad ist brasilianisches Portugiesisch in TestFlight verfügbar. die Version im App Store hat es noch nicht.
+site.features.storebuilds = auf iPhone und iPad kommt eine neu hinzugefügte Sprache zuerst zu TestFlight, sodass die Version im App Store sie möglicherweise noch nicht hat.
 site.features.watchbuilds = der direkte Download für Wear OS ist Google Play möglicherweise voraus.
 site.integrate.choices = für das solstone-Plugin in ChatGPT brauchst du eine solstone.me-Adresse. du kannst ChatGPT oder Claude im Web auch über deine eigene Domain verbinden. wenn dein Agent auf demselben Computer wie dein Journal läuft, kannst du ihn direkt verbinden.
 site.integrate.activity = Aktion
@@ -4792,10 +4792,12 @@ site.releases.retry = wenn sich eine Kachel nicht öffnen lässt, kannst du es s
 site.releases.restore = ab Journal 2.0.120 kann die App die Seite wieder öffnen, die du verlassen hast.
 site.releases.short = kurze Audioclips zeigen jetzt ihre tatsächliche Länge an.
 site.integrate.ownchat = füge mit deiner eigenen Domain die Adresse deines Journals als benutzerdefinierten MCP-Server in ChatGPT hinzu.
-site.releases.watchchannels = am 25. Dezember bot Google Play Version 1.0.3 für Wear OS an. Version 1.0.7 war direkt bei uns verfügbar.
+site.releases.watchchannels = der direkte Download für Wear OS ist Google Play möglicherweise voraus.
 site.features.glowlink = so öffnest du Glow
 site.pagegallery.care = über dieses Werk
 site.pagegallery.filterrows = Zeilen filtern
 site.pagegallery.sleepchart = Schlaf und Energie
 site.pagegallery.day = Tag
 site.pagegallery.month = Monat
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Logo ist ein Logotyp, also hält das Markenorange auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. nicht zuschneiden.

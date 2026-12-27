@@ -2463,3 +2463,15 @@ account.guidance.release = estos { $count } diarios siguen conectados a tu suscr
 account.guidance.scout = los scouts con aprobación pueden usar la copia de seguridad cifrada, solstone.me y el procesamiento confidencial gratis. si ya pagas por un servicio, la aprobación no cancela esa suscripción. revisa la facturación para ver qué se renueva.
 
 account.guidance.sme = una suscripción de solstone.me cubre todos los diarios que conectas con este acceso.
+
+account.billing.needhelpwithbilling = ¿preguntas sobre la facturación? contacta a
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } guarda tu tarjeta, tus recibos y tus cargos anteriores, y tu correo y dirección de facturación. cada botón de abajo abre la facturación de ese servicio y te trae de vuelta aquí.
+
+account.pay.confirmingguest = { $slot-1 } está esperando la confirmación de { $slot-2 }. ya puedes volver a tu diario. si una vez confirmado el pago tu diario todavía muestra el servicio de { $service } desactivado, revisa tu correo electrónico de confirmación o inicia sesión con el correo electrónico de tu compra antes de volver a pagar.
+
+account.pay.stilloffguest = si después de unos minutos tu diario sigue mostrando el servicio de { $service } desactivado, revisa tu correo electrónico de confirmación o inicia sesión con el correo electrónico de tu compra antes de volver a pagar.
+
+account.pay.stilloffsolstonemeguest = si después de diez minutos tu diario sigue diciendo que solstone.me no está activado, revisa tu correo electrónico de confirmación o inicia sesión con el correo electrónico de tu compra antes de volver a pagar.
+
+account.pay.stoppedwaitingguest = tu diario dejó de esperar, así que el servicio de { $service } sigue desactivado. revisa tu correo electrónico de confirmación o inicia sesión con el correo electrónico de tu compra antes de volver a pagar.

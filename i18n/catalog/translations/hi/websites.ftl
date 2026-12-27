@@ -2146,7 +2146,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = { $slot-1 } वॉल्ट �
 
 site.features.yourownnetworkbydefaultprivatenetwork = डिफ़ॉल्ट रूप से आपका अपना नेटवर्क। कहीं से भी पहुँच चाहिए तो निजी नेटवर्क।
 
-site.features.yourownvoicefirstthenwhowas = पहले आपकी अपनी आवाज़, फिर मीटिंग में शामिल लोग, फिर वे आवाज़ें जिन्हें आपने नाम दिया है। जो बचता है, सिर्फ़ उसके लिए जर्नल अपना सबसे अच्छा अनुमान लगाता है। दो आवाज़ें इतनी मिलती हों कि पहचान न हो सके, तो पंक्ति बिना नाम की रहती है।
+site.features.yourownvoicefirstthenwhowas = पहले आपकी सहेजी गई आवाज़, फिर वे अन्य आवाज़ें जिन्हें आपने नाम दिया है। कैलेंडर आमंत्रण जैसे संदर्भ से जाँचने लायक नाम मिलने पर यह दायरा सीमित हो जाता है। जब कोई आवाज़ सिर्फ़ संभावित मेल हो, तो आपका जर्नल एक नाम सुझाता है जिसकी पुष्टि कर सकते हैं या जिसे बदल सकते हैं। जब कोई सहेजी गई आवाज़ मेल न खाए, या दो आवाज़ें इतनी मिलती हों कि पहचान न हो सके, तो पंक्ति बिना नाम की रहती है।
 
 site.features.yoursleepstepsandworkoutsasthey = आपकी नींद, कदम और कसरत, जैसे आए वैसे{ $slot-1 }#{ $slot-2 }
 
@@ -2578,9 +2578,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = जो कह�
 
 site.featuresevidence.whereanagentsnoteslive = एजेंट के नोट कहाँ रहते हैं
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = किसने कहा{ $slot-1 }{ $slot-2 }पहले आपकी सहेजी आवाज़{ $slot-3 }, फिर किसे बुलाया गया था, फिर वे आवाज़ें जिन्हें आपने नाम दिया। जो बचा, सिर्फ़ उसके लिए जर्नल का सबसे अच्छा अनुमान{ $slot-4 }।
+site.featuresevidence.whosaidityoursavedvoicefirstthen = किसने कहा{ $slot-1 }{ $slot-2 }पहले आपकी सहेजी गई आवाज़{ $slot-3 }, फिर वे अन्य आवाज़ें जिन्हें आपने नाम दिया है, कैलेंडर आमंत्रण जैसे संदर्भ से जाँचने लायक नाम मिलने पर दायरा सीमित करते हुए, और किसी आवाज़ से मेल न खाने पर बिना नाम के{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }किसने कहा।{ $slot-2 } पहले आपकी सहेजी आवाज़, फिर संदर्भ जैसे किसे बुलाया गया था, फिर वे आवाज़ें जिन्हें आपने नाम दिया। जो बचता है, सिर्फ़ उसके लिए जर्नल अपना सबसे अच्छा अनुमान लगाता है। दो आवाज़ें बहुत मिलती हों तो पंक्ति बिना नाम की रहती है। यह बताना कि पंक्ति किसने कही, सिर्फ़ उसी पंक्ति पर लागू होता है। इसे आवाज़ की पहचान का प्रमाण कभी नहीं माना जाता।
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }किसने कहा।{ $slot-2 } पहले आपकी सहेजी गई आवाज़, फिर वे अन्य आवाज़ें जिन्हें आपने नाम दिया है: जब कैलेंडर आमंत्रण जैसे संदर्भ से जाँचने लायक नाम मिलते हैं, तो सिर्फ़ उन्हीं लोगों की सहेजी गई आवाज़ों की जाँच होती है, और मेल के लिए आवाज़ को किसी भी अन्य सहेजी गई आवाज़ से ज़्यादा उनसे मिलता होना चाहिए। जब कोई आवाज़ सिर्फ़ संभावित मेल हो, तो आपका जर्नल एक नाम सुझाता है जिसकी पुष्टि कर सकते हैं या जिसे बदल सकते हैं। जब कोई सहेजी गई आवाज़ मेल न खाए, या दो बहुत मिलती हों, तो पंक्ति बिना नाम की रहती है। यह बताना कि पंक्ति किसने कही, सिर्फ़ उसी पंक्ति पर लागू होता है। इसे आवाज़ की पहचान का प्रमाण कभी नहीं माना जाता।
 
 site.featuresevidence.yourcorrectionyou = आपका सुधार{ $slot-1 }आप{ $slot-2 }
 
@@ -4768,7 +4768,7 @@ site.features.tilebody = एजेंट आपके जर्नल के ल
 site.features.importtitle = LinkedIn और Messenger
 site.features.importbody = अपने जर्नल में इंपोर्ट खोलें। अपने LinkedIn एक्सपोर्ट के लिए LinkedIn या अपने Facebook एक्सपोर्ट की Messenger चैट के लिए Facebook चुनें, फिर ZIP अपलोड करें।
 site.features.sharingguide = साझा करना कैसे काम करता है
-site.features.storebuilds = iphone और ipad पर ब्राज़ीलियाई पुर्तगाली TestFlight में है। App Store वर्शन में यह अभी तक नहीं है।
+site.features.storebuilds = iphone और ipad पर नई जोड़ी गई भाषा पहले TestFlight में आती है, इसलिए हो सकता है कि App Store वर्शन में यह अभी तक न हो।
 site.features.watchbuilds = wear os के लिए सीधा डाउनलोड Google Play से आगे हो सकता है।
 site.integrate.choices = ChatGPT में solstone प्लगइन के लिए आपको solstone.me पता चाहिए। आप अपने खुद के डोमेन के ज़रिए वेब पर ChatGPT या Claude को भी कनेक्ट कर सकते हैं। अगर आपका एजेंट उसी कंप्यूटर पर चलता है जिस पर आपका जर्नल है, तो आप सीधे कनेक्ट कर सकते हैं।
 site.integrate.activity = कार्रवाई
@@ -4792,10 +4792,12 @@ site.releases.retry = अगर कोई टाइल खुल न पाए, 
 site.releases.restore = जर्नल 2.0.120 या बाद के वर्शन के साथ, ऐप आपके छोड़े हुए पेज को फिर खोल सकता है।
 site.releases.short = छोटी ऑडियो क्लिप अब अपनी असली लंबाई दिखाती हैं।
 site.integrate.ownchat = अपने खुद के डोमेन के साथ, ChatGPT में अपने जर्नल का पता कस्टम MCP सर्वर के रूप में जोड़ें।
-site.releases.watchchannels = 25 दिसंबर को Google Play पर wear os के लिए वर्शन 1.0.3 दिया जा रहा था। वर्शन 1.0.7 सीधे हमसे उपलब्ध था।
+site.releases.watchchannels = wear os के लिए सीधा डाउनलोड Google Play से आगे हो सकता है।
 site.features.glowlink = ग्लो कैसे खोलें
 site.pagegallery.care = इस रचना के बारे में
 site.pagegallery.filterrows = पंक्तियाँ फ़िल्टर करें
 site.pagegallery.sleepchart = नींद और ऊर्जा
 site.pagegallery.day = दिन
 site.pagegallery.month = महीना
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } लोगो { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर रखा गया, Comfortaa Bold में सेट: यह प्रणाली में लोगो और नाम का पहला तय संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर सतह पर पूरे रंगों में इस्तेमाल करें (लोगो एक लोगोटाइप है, इसलिए ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की सतहों पर बना रहता है) और गहरे रंग के कपड़ों पर सफ़ेद रंग में। किरणें और URL साथ रखें। काटें नहीं।

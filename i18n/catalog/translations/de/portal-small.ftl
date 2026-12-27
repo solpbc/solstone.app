@@ -2457,3 +2457,15 @@ account.guidance.release = diese { $count } Journale sind noch mit deinem Abo ve
 account.guidance.scout = zugelassene scouts können verschlüsselte Sicherung, solstone.me und vertrauliche Verarbeitung kostenlos nutzen. wenn du bereits für einen Dienst bezahlst, kündigt die Zulassung dieses Abo nicht. prüfe unter Abrechnung, was verlängert wird.
 
 account.guidance.sme = ein solstone.me-Abo deckt alle Journale ab, die du mit dieser Anmeldung verbindest.
+
+account.billing.needhelpwithbilling = Fragen zur Abrechnung? wende dich an
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } verwahrt deine Karte, deine Belege und früheren Belastungen sowie deine Rechnungs-E-Mail und deine Rechnungsadresse. jede Schaltfläche unten öffnet die Abrechnung für diesen Dienst und bringt dich hierher zurück.
+
+account.pay.confirmingguest = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. wenn es { $service } nach der Bestätigung der Zahlung noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+
+account.pay.stilloffguest = wenn dein Journal { $service } nach ein paar Minuten noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+
+account.pay.stilloffsolstonemeguest = wenn dein Journal nach zehn Minuten noch meldet, dass solstone.me nicht an ist, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+
+account.pay.stoppedwaitingguest = dein Journal wartet nicht mehr, daher ist { $service } noch aus. prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.

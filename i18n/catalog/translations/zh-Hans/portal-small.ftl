@@ -2451,3 +2451,15 @@ account.guidance.release = 这 { $count } 个 journal 仍连接着你的订阅�
 account.guidance.scout = 获准的 scout 可以免费使用加密备份、solstone.me 和 confidential processing。如果你已在为某项服务付费，获准不会取消该订阅。查看账单即可了解哪些项目会续订。
 
 account.guidance.sme = 一份 solstone.me 订阅涵盖你用这项登录连接的全部 journal。
+
+account.billing.needhelpwithbilling = 账单有疑问？联系
+
+account.billing.stripeholdsyourcardseparate = { $slot-1 } 保存你的银行卡信息、收据、过往扣款记录、账单电子邮件地址和账单地址。下面的每个按钮都会打开对应服务的账单管理，完成后会带你返回这里。
+
+account.pay.confirmingguest = { $slot-1 } 正在等待 { $slot-2 } 的确认。你现在可以返回你的 journal。付款确认后，如果仍显示 { $service } 已关闭，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
+
+account.pay.stilloffguest = 几分钟后，如果你的 journal 仍显示 { $service } 已关闭，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
+
+account.pay.stilloffsolstonemeguest = 10 分钟后，如果你的 journal 仍显示 solstone.me 未打开，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
+
+account.pay.stoppedwaitingguest = 你的 journal 已停止等待，所以 { $service } 仍处于关闭状态。再次付款前先查看确认邮件，或使用购买时的电子邮件登录。

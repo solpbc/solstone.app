@@ -2146,7 +2146,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = 你的 journal 对一个 { $sl
 
 site.features.yourownnetworkbydefaultprivatenetwork = 默认是你自己的网络。想从任何地方连上时，用专用网络。
 
-site.features.yourownvoicefirstthenwhowas = 先识别你自己的声音，再识别参会者，然后识别你已命名的声音。只有其余部分才由 journal 作最有把握的猜测。如果某个声音只是可能匹配，journal 会建议一个你可以确认或更改的名字；两种声音太相似、分不清是谁时，那一行不标姓名。
+site.features.yourownvoicefirstthenwhowas = 先识别你保存的声音，再识别你已命名的其他声音；当日历邀请等上下文提供待核对的姓名时，会缩小范围。如果某个声音只是可能匹配，你的 journal 会建议一个你可以确认或更改的名字。没有已保存的声音匹配，或两个声音太相近而难以区分时，那一行不标姓名。
 
 site.features.yoursleepstepsandworkoutsasthey = 你的睡眠、步数和体能训练，按进来时的原样{ $slot-1 }#{ $slot-2 }
 
@@ -2578,9 +2578,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = 说过的话{ $
 
 site.featuresevidence.whereanagentsnoteslive = 智能体的笔记放在哪里
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = 谁说的{ $slot-1 }{ $slot-2 }先是你保存的声音{ $slot-3 }，然后是受邀的人，然后是你命名过的声音，journal 的最佳猜测只用于剩下的部分{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = 谁说的{ $slot-1 }{ $slot-2 }先是你保存的声音{ $slot-3 }，然后是你已命名的其他声音；当日历邀请等上下文提供待核对的姓名时，会缩小范围；没有声音匹配时不标姓名{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先用你保存的声音，再参考受邀者等上下文，然后用你已命名的声音。只有剩余部分才由 journal 尽量推断。两种声音太相似而无法区分时，那一行不标姓名。你指定某一行是谁说的，只对那一行生效，绝不会被用来判断这个声音属于谁。
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先用你保存的声音，再用你已命名的其他声音：当日历邀请等上下文提供待核对的姓名时，只比对这些人的已保存声音，而且匹配的声音仍必须比其他任何已保存的声音更接近他们。如果某个声音只是可能匹配，你的 journal 会建议一个你可以确认或更改的名字。没有已保存的声音匹配，或两个声音太相近时，那一行不标姓名。你指定某一行是谁说的，只对那一行生效，绝不会被用来判断这个声音属于谁。
 
 site.featuresevidence.yourcorrectionyou = 你的更正{ $slot-1 }你{ $slot-2 }
 
@@ -4768,7 +4768,7 @@ site.features.tilebody = 智能体可以为你的 journal 建议一张卡片。�
 site.features.importtitle = LinkedIn 和 Messenger
 site.features.importbody = 在你的 journal 中打开导入。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
 site.features.sharingguide = 分享如何运作
-site.features.storebuilds = 在 iphone 和 ipad 上，巴西葡萄牙语已在 TestFlight 中提供。App Store 版本目前还没有巴西葡萄牙语。
+site.features.storebuilds = 在 iphone 和 ipad 上，新添加的语言会先在 TestFlight 中提供，因此 App Store 版本可能还没有这项语言。
 site.features.watchbuilds = wear os 的直接下载版可能超前于 Google Play 上的版本。
 site.integrate.choices = 要在 ChatGPT 中使用 solstone 插件，你需要 solstone.me 地址。你也可以通过自己的域名连接网页版的 ChatGPT 或 Claude。如果你的智能体与 journal 运行在同一台电脑上，可以直接连接。
 site.integrate.activity = 操作
@@ -4792,10 +4792,12 @@ site.releases.retry = 如果卡片打开失败，你可以立即重试。
 site.releases.restore = 使用 journal 2.0.120 或更高版本时，应用可以重新打开你离开时的页面。
 site.releases.short = 短音频片段现在会显示实际时长。
 site.integrate.ownchat = 使用自己的域名时，在 ChatGPT 中将你的 journal 地址添加为自定义 MCP 服务器。
-site.releases.watchchannels = 12月25日，Google Play 为 wear os 提供了 1.0.3 版本。当时可直接从我们这里获取 1.0.7 版本。
+site.releases.watchchannels = wear os 的直接下载版本可能比 Google Play 更新。
 site.features.glowlink = 如何打开 glow
 site.pagegallery.care = 关于这件作品
 site.pagegallery.filterrows = 过滤行
 site.pagegallery.sleepchart = 睡眠与精力
 site.pagegallery.day = 日
 site.pagegallery.month = 月
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } 标志叠放在 { $slot-2 }{ $slot-3 }{ $slot-4 } 上方，使用 Comfortaa Bold 字体：这是系统中的第一个标志与名称的锁定组合，用于服饰、贴纸和印刷。在所有表面上都使用全彩（该标志是文字标志，因此品牌橙色在奶油色 { $slot-5 } 浅色上成立），在深色衣物上使用白色。保持光束和 URL 在一起。不要裁切。

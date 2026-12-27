@@ -2104,7 +2104,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = เรื่องที่ jo
 
 site.features.yourownnetworkbydefaultprivatenetwork = ใช้เครือข่ายของคุณเองเป็นค่าเริ่มต้น ใช้เครือข่ายส่วนตัวเมื่อต้องการเข้าจากที่ไหนก็ได้
 
-site.features.yourownvoicefirstthenwhowas = เริ่มจากเสียงของคุณเอง ตามด้วยคนที่อยู่ในการประชุม แล้วจึงเสียงที่คุณเคยตั้งชื่อ journal จะคาดเดาเฉพาะส่วนที่เหลือ ถ้าสองเสียงคล้ายกันเกินกว่าจะแยกออก บรรทัดนั้นจะไม่ระบุชื่อ
+site.features.yourownvoicefirstthenwhowas = เริ่มจากเสียงของคุณที่บันทึกไว้ จากนั้นใช้เสียงของคนอื่นที่คุณตั้งชื่อไว้ โดยจำกัดวงลงเมื่อบริบทอย่างคำเชิญในปฏิทินมีรายชื่อให้ตรวจสอบ หากเสียงหนึ่งอาจตรงกันได้เท่านั้น journal ของคุณจะแนะนำชื่อให้ยืนยันหรือเปลี่ยนได้ หากไม่ตรงกับเสียงที่บันทึกไว้เลย หรือสองเสียงคล้ายกันเกินกว่าจะแยกออก บรรทัดนั้นจะไม่ระบุชื่อ
 
 site.features.yoursleepstepsandworkoutsasthey = การนอน จำนวนก้าว และการออกกำลังกายของคุณตามที่รับเข้ามา{ $slot-1 }#{ $slot-2 }
 
@@ -2536,9 +2536,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = คำพูด
 
 site.featuresevidence.whereanagentsnoteslive = โน้ตของเอเจนต์อยู่ที่ไหน
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = ใครพูด{ $slot-1 }เริ่มจาก{ $slot-2 }เสียงของคุณที่เก็บไว้{ $slot-3 } ตามด้วยคนที่ได้รับเชิญ แล้วจึงเสียงที่คุณตั้งชื่อไว้ journal จะคาดเดาเฉพาะส่วนที่เหลือ{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = ใครพูด{ $slot-1 }เริ่มจาก{ $slot-2 }เสียงของคุณที่บันทึกไว้{ $slot-3 } จากนั้นใช้เสียงของคนอื่นที่คุณตั้งชื่อไว้ โดยจำกัดวงลงเมื่อบริบทอย่างคำเชิญในปฏิทินมีรายชื่อให้ตรวจสอบ และไม่ระบุชื่อเมื่อไม่มีเสียงที่ตรงกัน{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ใครพูด{ $slot-2 } เริ่มจากเสียงของคุณที่เก็บไว้ แล้วดูบริบท เช่น ใครได้รับเชิญ จากนั้นใช้เสียงที่คุณตั้งชื่อไว้ journal จะคาดเดาเฉพาะส่วนที่เหลือ หากสองเสียงคล้ายกันเกินไป บรรทัดนั้นจะไม่ระบุชื่อ การระบุว่าใครพูดมีผลเฉพาะบรรทัดนั้น และไม่ใช้เป็นหลักฐานเกี่ยวกับเสียง
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ใครพูด{ $slot-2 } เริ่มจากเสียงของคุณที่บันทึกไว้ จากนั้นใช้เสียงของคนอื่นที่คุณตั้งชื่อไว้ เมื่อบริบทอย่างคำเชิญในปฏิทินมีรายชื่อให้ตรวจสอบ จะลองเทียบเฉพาะเสียงที่บันทึกไว้ของคนเหล่านั้น และเสียงที่ตรงกันยังต้องฟังดูใกล้เคียงกับคนนั้นมากกว่าเสียงที่บันทึกไว้อื่น หากเสียงหนึ่งอาจตรงกันได้เท่านั้น journal ของคุณจะแนะนำชื่อให้ยืนยันหรือเปลี่ยนได้ หากไม่ตรงกับเสียงที่บันทึกไว้เลย หรือสองเสียงคล้ายกันเกินไป บรรทัดนั้นจะไม่ระบุชื่อ การระบุว่าใครพูดบรรทัดหนึ่งมีผลเฉพาะบรรทัดนั้น และไม่ใช้เป็นหลักฐานเกี่ยวกับเสียง
 
 site.featuresevidence.yourcorrectionyou = คำแก้ไขของคุณ{ $slot-1 }คุณเอง{ $slot-2 }
 
@@ -4768,7 +4768,7 @@ site.features.tilebody = เอเจนต์แนะนำไทล์ให�
 site.features.importtitle = LinkedIn และ Messenger
 site.features.importbody = เปิดหน้านำเข้าใน journal ของคุณ เลือก LinkedIn สำหรับไฟล์ส่งออกจาก LinkedIn หรือเลือก Facebook สำหรับแชต Messenger ในไฟล์ส่งออกจาก Facebook แล้วอัปโหลดไฟล์ ZIP
 site.features.sharingguide = การแชร์ทำงานอย่างไร
-site.features.storebuilds = บน iphone และ ipad มีภาษาโปรตุเกสบราซิลใน TestFlight แล้ว ส่วนเวอร์ชันบน App Store ยังไม่มี
+site.features.storebuilds = บน iphone และ ipad ภาษาที่เพิ่มเข้ามาใหม่จะมาที่ TestFlight ก่อน เวอร์ชันบน App Store จึงอาจยังไม่มีภาษานั้น
 site.features.watchbuilds = ไฟล์ดาวน์โหลดโดยตรงสำหรับ wear os อาจใหม่กว่าเวอร์ชันบน Google Play
 site.integrate.choices = หากใช้ปลั๊กอิน solstone ใน ChatGPT คุณต้องมีที่อยู่ solstone.me คุณเชื่อมต่อ ChatGPT หรือ Claude บนเว็บผ่านโดเมนของตัวเองได้เช่นกัน หากเอเจนต์ทำงานบนคอมพิวเตอร์เครื่องเดียวกับ journal ก็เชื่อมต่อโดยตรงได้
 site.integrate.activity = การดำเนินการ
@@ -4792,10 +4792,12 @@ site.releases.retry = หากเปิดไทล์ไม่สำเร็�
 site.releases.restore = เมื่อใช้ journal 2.0.120 ขึ้นไป แอปเปิดหน้าที่คุณดูค้างไว้กลับมาได้
 site.releases.short = ตอนนี้คลิปเสียงสั้น ๆ แสดงความยาวจริงแล้ว
 site.integrate.ownchat = หากใช้โดเมนของตัวเอง เพิ่มที่อยู่ของ journal ของคุณเป็นเซิร์ฟเวอร์ MCP แบบกำหนดเองใน ChatGPT
-site.releases.watchchannels = ณ วันที่ 25 ธันวาคม Google Play มีเวอร์ชัน 1.0.3 สำหรับ wear os ให้ดาวน์โหลด ส่วนเวอร์ชัน 1.0.7 มีให้ดาวน์โหลดจากเราโดยตรง
+site.releases.watchchannels = ไฟล์ดาวน์โหลดโดยตรงสำหรับ wear os อาจมีเวอร์ชันนำหน้า Google Play
 site.features.glowlink = วิธีเปิด glow
 site.pagegallery.care = เกี่ยวกับชิ้นงานนี้
 site.pagegallery.filterrows = กรองแถว
 site.pagegallery.sleepchart = การนอนและพลังงาน
 site.pagegallery.day = วัน
 site.pagegallery.month = เดือน
+
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = โลโก้ { $slot-1 } วางซ้อนเหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ใช้แบบอักษร Comfortaa Bold เป็นชุดจัดวางตราและชื่อชุดแรกในระบบ สำหรับเสื้อผ้า สติกเกอร์ และงานพิมพ์ ใช้สีเต็มรูปแบบได้บนทุกพื้นผิว (โลโก้เป็นโลโก้ไทป์ สีส้มแบรนด์จึงใช้บนพื้นครีม { $slot-5 } พื้นสว่างได้) และใช้สีขาวบนเสื้อผ้าสีเข้ม เก็บลำแสงและ URL ให้อยู่ด้วยกัน ห้ามตัดขอบ

@@ -1078,7 +1078,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = o relato do seu diário sobre 
 
 site.features.yourownnetworkbydefaultprivatenetwork = a sua própria rede por padrão. rede privada, quando você a quer de qualquer lugar.
 
-site.features.yourownvoicefirstthenwhowas = a sua própria voz primeiro, depois quem estava na reunião, depois as vozes que você nomeou, e o melhor palpite do diário só para o que resta. quando uma voz é só uma correspondência possível, o diário sugere um nome que você pode confirmar ou mudar, e quando duas vozes estão perto demais para distinguir, a fala fica sem nome.
+site.features.yourownvoicefirstthenwhowas = primeiro a sua voz salva, depois outras vozes que você nomeou, com a busca reduzida quando o contexto, como um convite de calendário, dá nomes para conferir. quando uma voz é só uma correspondência possível, o diário sugere um nome que você pode confirmar ou alterar. quando nenhuma voz salva corresponde, ou duas estão perto demais para distinguir, a fala fica sem nome.
 
 site.features.yoursleepstepsandworkoutsasthey = o seu sono, os seus passos e os seus treinos, como chegaram{ $slot-1 }#{ $slot-2 }
 
@@ -2419,7 +2419,7 @@ site.features.tilebody = um agente pode sugerir um tile para o seu diário. voc�
 site.features.importtitle = LinkedIn e Messenger
 site.features.importbody = abra importações no seu diário. escolha LinkedIn para a sua exportação do LinkedIn ou Facebook para as conversas do Messenger na sua exportação do Facebook e depois envie o ZIP.
 site.features.sharingguide = como funciona o compartilhamento
-site.features.storebuilds = no iphone e no ipad, o português do Brasil está no TestFlight. a versão da App Store ainda não tem.
+site.features.storebuilds = no iphone e no ipad, um idioma recém-adicionado chega primeiro ao TestFlight, então a versão da App Store pode ainda não tê-lo.
 site.features.watchbuilds = o download direto para wear os pode estar à frente do Google Play.
 site.blog.current = procurando as instruções atuais?
 site.releases.jump = ir para uma versão
@@ -2432,5 +2432,5 @@ site.releases.portuguese = o português do Brasil já está disponível.
 site.releases.retry = se um tile não abrir, você pode tentar novamente na hora.
 site.releases.restore = com o diário 2.0.120 ou posterior, o app pode reabrir a página em que você estava.
 site.releases.short = clipes de áudio curtos agora mostram a duração real.
-site.releases.watchchannels = em 25 de dezembro, o Google Play oferecia a versão 1.0.3 para wear os. a versão 1.0.7 podia ser baixada direto da gente.
+site.releases.watchchannels = o download direto para wear os pode estar à frente do Google Play.
 site.features.glowlink = como abrir o glow
