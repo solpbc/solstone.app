@@ -140,7 +140,7 @@ site.brand.rgb = rvb
 
 site.brand.rotated = tourné
 
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = lecture vérifiée avec deux décodeurs, code { $slot-1 }{ $slot-2 }{ $slot-3 }. taille minimale d’environ 2{ $slot-4 }cm / 0,8{ $slot-5 }in à l’impression. conserve la zone de silence. ne l’altère ni par recoloration ni par recadrage. la version crème de référence convient aux surfaces crème ou neutres. une seconde version, blanche, est prévue pour les surfaces blanc pur.
+site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = lecture vérifiée avec deux décodeurs ; contenu encodé : { $slot-1 }{ $slot-2 }{ $slot-3 }. taille minimale d’environ 2{ $slot-4 }cm / 0,8{ $slot-5 }in à l’impression. conserve la zone de silence. ne l’altère ni par recoloration ni par recadrage. la version crème de référence convient aux surfaces crème ou neutres. une seconde version, blanche, est prévue pour les surfaces blanc pur.
 
 site.brand.secondaryonlyforpurewhitesurfaces = version secondaire — pour les surfaces blanc pur uniquement
 
@@ -2578,9 +2578,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = ce qui a été 
 
 site.featuresevidence.whereanagentsnoteslive = où sont gardées les notes d’un agent
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = qui a parlé{ $slot-1 }{ $slot-2 }ta voix enregistrée d’abord{ $slot-3 }, puis d’autres voix que tu as nommées, en affinant quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, et sans nom quand aucune voix ne correspond{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = qui a parlé{ $slot-1 }{ $slot-2 }ta voix enregistrée d’abord{ $slot-3 }, puis d’autres voix que tu as nommées, dont la liste se resserre quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, et sans nom quand aucune voix ne correspond{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }qui a parlé.{ $slot-2 } d’abord ta voix enregistrée, puis d’autres voix que tu as nommées : quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, seules les voix enregistrées de ces personnes sont essayées, et une correspondance doit quand même ressembler davantage à l’une d’elles qu’à n’importe quelle autre voix enregistrée. quand une voix n’est qu’une correspondance possible, ton journal suggère un nom que tu peux confirmer ou changer. quand aucune voix enregistrée ne correspond, ou que deux sont trop proches, la réplique reste sans nom. dire qui a parlé sur une réplique ne vaut que pour celle-ci et ne devient jamais un élément de preuve sur cette voix.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }qui a parlé.{ $slot-2 } d’abord ta voix enregistrée, puis d’autres voix que tu as nommées : quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, seules les voix enregistrées de ces personnes sont comparées, et une correspondance doit quand même ressembler davantage à l’une d’elles qu’à n’importe quelle autre voix enregistrée. quand une voix n’est qu’une correspondance possible, ton journal suggère un nom que tu peux confirmer ou changer. quand aucune voix enregistrée ne correspond, ou que deux sont trop proches, la réplique reste sans nom. dire qui a prononcé une réplique ne vaut que pour celle-ci et ne devient jamais un élément de preuve sur cette voix.
 
 site.featuresevidence.yourcorrectionyou = ta correction{ $slot-1 }toi{ $slot-2 }
 

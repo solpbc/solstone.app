@@ -788,12 +788,12 @@ account.pay.ayear = { $price } pro Jahr, inklusive Steuern
 account.pay.ayearoramonth = { $year } pro Jahr oder { $month } pro Monat, inklusive Steuern
 account.pay.backtoyourjournal = zurück zu deinem Journal
 account.pay.chooseaplan = Tarif wählen
-account.pay.confirming = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. wenn es { $service } nach der Bestätigung der Zahlung noch als aus anzeigt, schalte sie dort erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
+account.pay.confirming = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. wenn es die { $service } nach der Bestätigung der Zahlung noch als aus anzeigt, schalte sie dort erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
 account.pay.confirmingsolstoneme = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. solstone.me wird dort fertig eingeschaltet, sobald die Zahlung bestätigt ist.
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } hat diesen Kauf storniert und erstattet den vollen Betrag gerade auf demselben Weg zurück, auf dem du bezahlt hast.
 account.pay.emailchanged = E-Mail geändert.
 account.pay.enteranemailaddresslike = gib eine E-Mail-Adresse wie you@example.com ein.
-account.pay.finishes = geh zurück zu deinem Journal. { $service } wird dort von selbst fertig eingeschaltet, in der Regel innerhalb einer Minute.
+account.pay.finishes = geh zurück zu deinem Journal. die { $service } wird dort von selbst fertig eingeschaltet, in der Regel innerhalb einer Minute.
 account.pay.finishessolstoneme = geh zurück zu deinem Journal. solstone.me wird dort von selbst fertig eingeschaltet. das kann etwa fünf Minuten dauern.
 account.pay.ifyoustartedinabrowser = wenn du in einem Browser begonnen hast, geh zu diesem Tab zurück.
 account.pay.nothingischargeduntil = es wird nichts berechnet, bis du auf der nächsten Seite bezahlst, die von { $slot-1 } betrieben wird.
@@ -803,9 +803,9 @@ account.pay.planyear = { $price } pro Jahr
 account.pay.signinfirst = zuerst anmelden
 account.pay.signinwiththeemailyougave = um dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten, melde dich mit der E-Mail zu deinem Kauf an.
 account.pay.solstonemeisstilloff = solstone.me ist noch aus
-account.pay.stilloff = wenn dein Journal { $service } nach ein paar Minuten noch als aus anzeigt, schalte sie dort erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
+account.pay.stilloff = wenn dein Journal die { $service } nach ein paar Minuten noch als aus anzeigt, schalte sie dort erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
 account.pay.stilloffsolstoneme = wenn dein Journal nach zehn Minuten noch meldet, dass solstone.me nicht an ist, schalte es dort aus und wieder ein. du wirst nicht erneut zum Zahlen aufgefordert.
-account.pay.stoppedwaiting = dein Journal wartet nicht mehr, daher ist { $service } noch aus. schalte sie in deinem Journal erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
+account.pay.stoppedwaiting = dein Journal wartet nicht mehr, daher ist der Dienst "{ $service }" noch aus. schalte ihn in deinem Journal erneut ein. du wirst nicht erneut zum Zahlen aufgefordert.
 account.pay.theresnothingtopay = für solstone.me ist nichts zu bezahlen. mit der Anfrage werden keine Journalinhalte gesendet, nur das, was sie kennzeichnet.
 account.pay.therightemail = die richtige E-Mail
 account.pay.useanemailyoucanopen = verwende auf der nächsten Seite eine E-Mail-Adresse, auf deren Postfach du zugreifen kannst, und prüfe die Schreibweise, bevor du bezahlst. du meldest dich damit an, um dein Abo anzusehen, es zu kündigen oder eine Erstattung zu erhalten. jede andere Person, die auf dieses Postfach zugreifen kann, kann deine Rechnungsdetails sehen und kündigen.
@@ -2458,14 +2458,14 @@ account.guidance.scout = zugelassene scouts können verschlüsselte Sicherung, s
 
 account.guidance.sme = ein solstone.me-Abo deckt alle Journale ab, die du mit dieser Anmeldung verbindest.
 
-account.billing.needhelpwithbilling = Fragen zur Abrechnung? wende dich an
+account.billing.needhelpwithbilling = Fragen zur Abrechnung? wende dich an den
 
 account.billing.stripeholdsyourcardseparate = { $slot-1 } verwahrt deine Karte, deine Belege und früheren Belastungen sowie deine Rechnungs-E-Mail und deine Rechnungsadresse. jede Schaltfläche unten öffnet die Abrechnung für diesen Dienst und bringt dich hierher zurück.
 
-account.pay.confirmingguest = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. wenn es { $service } nach der Bestätigung der Zahlung noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+account.pay.confirmingguest = { $slot-1 } wartet auf die Bestätigung von { $slot-2 }. du kannst jetzt zu deinem Journal zurückgehen. wenn es die { $service } nach der Bestätigung der Zahlung noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
 
-account.pay.stilloffguest = wenn dein Journal { $service } nach ein paar Minuten noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+account.pay.stilloffguest = wenn dein Journal die { $service } nach ein paar Minuten noch als aus anzeigt, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
 
 account.pay.stilloffsolstonemeguest = wenn dein Journal nach zehn Minuten noch meldet, dass solstone.me nicht an ist, prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
 
-account.pay.stoppedwaitingguest = dein Journal wartet nicht mehr, daher ist { $service } noch aus. prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.
+account.pay.stoppedwaitingguest = dein Journal wartet nicht mehr, daher ist der Dienst "{ $service }" noch aus. prüfe deine Bestätigungs-E-Mail oder melde dich mit der E-Mail-Adresse deines Kaufs an, bevor du erneut zahlst.

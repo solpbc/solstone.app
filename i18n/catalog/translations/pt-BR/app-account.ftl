@@ -2474,7 +2474,7 @@ account.pay.backtoyourjournal = voltar para o seu diário
 
 account.pay.chooseaplan = escolha um plano
 
-account.pay.confirming = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. se ele ainda mostrar { $service } como desativado depois que o pagamento for confirmado, ative de novo por lá. não será pedido que você pague novamente.
+account.pay.confirming = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. se ele ainda mostrar o { $service } como desativado depois que o pagamento for confirmado, ative de novo por lá. não será pedido que você pague novamente.
 
 account.pay.confirmingsolstoneme = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. o solstone.me termina de ativar lá depois que o pagamento for confirmado.
 
@@ -2484,7 +2484,7 @@ account.pay.emailchanged = e-mail alterado.
 
 account.pay.enteranemailaddresslike = digite um endereço de e-mail como you@example.com.
 
-account.pay.finishes = volte para o seu diário. { $service } termina de ativar lá sozinho, geralmente em até um minuto.
+account.pay.finishes = volte para o seu diário. o { $service } termina de ativar lá sozinho, geralmente em até um minuto.
 
 account.pay.finishessolstoneme = volte para o seu diário. o solstone.me termina de ativar lá sozinho. isso pode levar uns cinco minutos.
 
@@ -2504,11 +2504,11 @@ account.pay.signinwiththeemailyougave = para ver sua assinatura, cancelar ou ped
 
 account.pay.solstonemeisstilloff = o solstone.me ainda está desativado
 
-account.pay.stilloff = se o seu diário ainda mostrar { $service } como desativado depois de alguns minutos, ative de novo por lá. não será pedido que você pague novamente.
+account.pay.stilloff = se o seu diário ainda mostrar o { $service } como desativado depois de alguns minutos, ative de novo por lá. não será pedido que você pague novamente.
 
 account.pay.stilloffsolstoneme = se o seu diário ainda disser que o solstone.me não está ativado depois de dez minutos, desative e ative de novo lá. não será pedido que você pague novamente.
 
-account.pay.stoppedwaiting = seu diário parou de esperar, então { $service } continua desativado. ative de novo pelo seu diário. não será pedido que você pague novamente.
+account.pay.stoppedwaiting = seu diário parou de esperar, então o { $service } continua desativado. ative de novo pelo seu diário. não será pedido que você pague novamente.
 
 account.pay.theresnothingtopay = não há nada a pagar pelo solstone.me. nenhum conteúdo do diário vem com a solicitação, só o que a identifica.
 
@@ -2618,10 +2618,10 @@ account.billing.needhelpwithbilling = dúvidas sobre o faturamento? fale com o
 
 account.billing.stripeholdsyourcardseparate = { $slot-1 } guarda o seu cartão, seus recibos e cobranças anteriores, e o e-mail e o endereço de faturamento. cada botão abaixo abre o faturamento daquele serviço e traz você de volta para cá.
 
-account.pay.confirmingguest = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. se ele ainda mostrar { $service } como desativado depois que o pagamento for confirmado, confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
+account.pay.confirmingguest = { $slot-1 } está aguardando a confirmação do { $slot-2 }. você pode voltar para o seu diário agora. se ele ainda mostrar o { $service } como desativado depois que o pagamento for confirmado, confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
 
-account.pay.stilloffguest = se o seu diário ainda mostrar { $service } como desativado depois de alguns minutos, confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
+account.pay.stilloffguest = se o seu diário ainda mostrar o { $service } como desativado depois de alguns minutos, confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
 
 account.pay.stilloffsolstonemeguest = se o seu diário ainda disser que o solstone.me não está ativado depois de dez minutos, confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
 
-account.pay.stoppedwaitingguest = seu diário parou de esperar, então { $service } continua desativado. confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.
+account.pay.stoppedwaitingguest = seu diário parou de esperar, então o { $service } continua desativado. confira o e-mail de confirmação ou entre com o e-mail da sua compra antes de pagar de novo.

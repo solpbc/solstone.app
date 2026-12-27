@@ -2464,7 +2464,7 @@ account.guidance.scout = les scouts approuvés peuvent utiliser la sauvegarde ch
 
 account.guidance.sme = un seul abonnement solstone.me couvre tous les journaux que tu connectes avec cette connexion.
 
-account.billing.needhelpwithbilling = questions sur la facturation ? contacte ton
+account.billing.needhelpwithbilling = questions sur la facturation ? contacte notre
 
 account.billing.stripeholdsyourcardseparate = { $slot-1 } détient ta carte, tes reçus et tes débits passés, ainsi que ton adresse e-mail de facturation et ton adresse de facturation. chaque bouton ci-dessous ouvre la facturation de ce service et te ramène ici.
 

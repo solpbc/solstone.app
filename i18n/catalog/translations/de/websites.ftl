@@ -2104,7 +2104,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = was dein Journal über die Not
 
 site.features.yourownnetworkbydefaultprivatenetwork = standardmäßig dein eigenes Netzwerk. privates Netzwerk, wenn du von überall darauf zugreifen willst.
 
-site.features.yourownvoicefirstthenwhowas = deine gespeicherte Stimme zuerst, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei zu nah sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
+site.features.yourownvoicefirstthenwhowas = deine gespeicherte Stimme zuerst, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, um sie auseinanderzuhalten, bleibt die Zeile ohne Namen.
 
 site.features.yoursleepstepsandworkoutsasthey = dein Schlaf, deine Schritte und deine Trainings, wie sie angekommen sind{ $slot-1 }#{ $slot-2 }
 
@@ -2538,7 +2538,7 @@ site.featuresevidence.whereanagentsnoteslive = wo die Notizen eines Agenten lieg
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = wer es gesagt hat{ $slot-1 }{ $slot-2 }deine gespeicherte Stimme zuerst{ $slot-3 }, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, und ohne Namen, wenn keine Stimme passt{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann andere Stimmen, die du benannt hast: wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, werden nur die gespeicherten Stimmen dieser Personen geprüft, und ein Treffer muss trotzdem ähnlicher zu ihnen klingen als zu jeder anderen gespeicherten Stimme. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann andere Stimmen, die du benannt hast: wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, werden nur die gespeicherten Stimmen dieser Personen geprüft, und ein Treffer muss ihnen trotzdem ähnlicher klingen als jeder anderen gespeicherten Stimme. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
 
 site.featuresevidence.yourcorrectionyou = deine Korrektur{ $slot-1 }du{ $slot-2 }
 

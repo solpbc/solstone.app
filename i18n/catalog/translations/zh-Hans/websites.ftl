@@ -2580,7 +2580,7 @@ site.featuresevidence.whereanagentsnoteslive = 智能体的笔记放在哪里
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = 谁说的{ $slot-1 }{ $slot-2 }先是你保存的声音{ $slot-3 }，然后是你已命名的其他声音；当日历邀请等上下文提供待核对的姓名时，会缩小范围；没有声音匹配时不标姓名{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先用你保存的声音，再用你已命名的其他声音：当日历邀请等上下文提供待核对的姓名时，只比对这些人的已保存声音，而且匹配的声音仍必须比其他任何已保存的声音更接近他们。如果某个声音只是可能匹配，你的 journal 会建议一个你可以确认或更改的名字。没有已保存的声音匹配，或两个声音太相近时，那一行不标姓名。你指定某一行是谁说的，只对那一行生效，绝不会被用来判断这个声音属于谁。
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{ $slot-2 }先用你保存的声音，再用你已命名的其他声音：当日历邀请等上下文提供待核对的姓名时，只比对这些人的已保存声音，而且这段声音仍必须更像他们，而不是更像其他任何已保存的声音，才算匹配。如果某个声音只是可能匹配，你的 journal 会建议一个你可以确认或更改的名字。没有已保存的声音匹配，或两个声音太相近时，那一行不标姓名。你指定某一行是谁说的，只对那一行生效，绝不会被用来判断这个声音属于谁。
 
 site.featuresevidence.yourcorrectionyou = 你的更正{ $slot-1 }你{ $slot-2 }
 
@@ -4768,7 +4768,7 @@ site.features.tilebody = 智能体可以为你的 journal 建议一张卡片。�
 site.features.importtitle = LinkedIn 和 Messenger
 site.features.importbody = 在你的 journal 中打开导入。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
 site.features.sharingguide = 分享如何运作
-site.features.storebuilds = 在 iphone 和 ipad 上，新添加的语言会先在 TestFlight 中提供，因此 App Store 版本可能还没有这项语言。
+site.features.storebuilds = 在 iphone 和 ipad 上，新添加的语言会先在 TestFlight 中提供，因此 App Store 版本可能还没有这种语言。
 site.features.watchbuilds = wear os 的直接下载版可能超前于 Google Play 上的版本。
 site.integrate.choices = 要在 ChatGPT 中使用 solstone 插件，你需要 solstone.me 地址。你也可以通过自己的域名连接网页版的 ChatGPT 或 Claude。如果你的智能体与 journal 运行在同一台电脑上，可以直接连接。
 site.integrate.activity = 操作

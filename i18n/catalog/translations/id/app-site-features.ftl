@@ -2400,7 +2400,7 @@ site.releases.thesearethewindowsappsown = ini adalah perubahan aplikasi { $slot-
 
 site.releases.unavailable = catatan rilis untuk sementara tidak tersedia. { $link }
 
-site.releases.watchchannels = unduhan langsung untuk wear os mungkin lebih baru daripada Google Play.
+site.releases.watchchannels = unduhan langsung untuk wear os mungkin lebih baru daripada versi di Google Play.
 
 site.releases.wearosappreleases = rilis aplikasi { $slot-1 }
 
