@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderPaidReturn, when payment came after the journal stopped waiting for it, after paying without signing in.",
+  "context": "html.js, renderPaidReturn. A guest payment arrived but the journal stopped waiting before the service was turned on. The service can be confidential processing, encrypted backup or solstone.me. \"Check your email confirmation\" means read the message confirming the purchase. No address verification is requested.",
   "surfaces": [
     "account"
   ],

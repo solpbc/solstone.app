@@ -1,6 +1,6 @@
 {
   "description": "Website copy.",
-  "context": "brand.html",
+  "context": "brand.html, lockup. The sun above the URL is a graphic with no letters. Only the URL (slot-3) uses Comfortaa Bold. The color guidance applies to the combined sun and URL.",
   "surfaces": [
     "website"
   ],

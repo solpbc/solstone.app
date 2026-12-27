@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderPaidReturn, after paying for confidential processing or encrypted backup without signing in.",
+  "context": "html.js: renderPaidReturn, after paying for confidential processing or encrypted backup without signing in. \"Check your email confirmation\" means read the message confirming the purchase. No address verification is requested.",
   "surfaces": [
     "account"
   ],

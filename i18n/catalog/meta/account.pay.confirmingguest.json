@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderPaidReturn, after paying without signing in, while payment is still being confirmed. \"It\" is first the payment named in the heading above, then the journal.",
+  "context": "html.js, renderPaidReturn. A guest payment for confidential processing or encrypted backup awaits confirmation from Stripe. In \"if it still shows\", \"it\" means the journal. \"Check your email confirmation\" means read the message confirming the purchase. No address verification is requested.",
   "surfaces": [
     "account"
   ],

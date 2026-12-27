@@ -1,6 +1,6 @@
 {
   "description": "Account portal message.",
-  "context": "html.js: renderBilling (separateCustomers). Followed by the support link and a period via linkedSentence.",
+  "context": "html.js, renderBilling (separateCustomers). Read the whole sentence as \"questions about billing? contact support.\" The linked word is the translation of account.portal.support. Write only the lead, including any article or preposition the link needs. account.portal.linkedsentence supplies spacing and final punctuation.",
   "surfaces": [
     "account"
   ],
