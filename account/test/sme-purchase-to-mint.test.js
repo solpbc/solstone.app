@@ -67,11 +67,12 @@ describe('the agent connector: consent, purchase, and the mint', () => {
 
     // The owner buys it. Checkout is tagged for the connector, and the webhook, not the
     // redirect, is what grants it.
+    let status = 'active';
     const { calls } = installStripeFetchMock({
       'POST api.stripe.com/v1/checkout/sessions': async () => stripeJson({ id: 'cs_sme', url: 'https://checkout.stripe.test/sme' }),
       'GET api.stripe.com/v1/subscriptions/sub_sme': async () => stripeJson({
         id: 'sub_sme',
-        status: 'active',
+        status,
         customer: 'cus_sme',
         current_period_end: Math.floor(Date.now() / 1000) + 365 * DAY,
         metadata: { service: 'sme', account_id: account.accountId },
@@ -98,6 +99,11 @@ describe('the agent connector: consent, purchase, and the mint', () => {
     expect(await rowCount('mcp_bridge_hostname_ledger')).toBe(1);
 
     // A payment fails and the grace window runs out.
+    status = 'past_due';
+    await seedEntitlement({
+      accountId: account.accountId, service: 'sme_hosted', sourceRef: 'sub_sme',
+      currentPeriodEnd: Math.floor(Date.now() / 1000) - 15 * DAY,
+    });
     await webhook(env, {
       type: 'customer.subscription.updated',
       data: { object: {
@@ -107,6 +113,7 @@ describe('the agent connector: consent, purchase, and the mint', () => {
     });
     await expectMint(home, env, 402, 'needs_subscription');
 
+    status = 'active';
     // They pay again: the same address comes back, and no second label was ever spent.
     // In the shape this account's webhook delivers: the subscription lives under `parent`.
     await webhook(env, {

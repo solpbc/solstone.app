@@ -576,7 +576,7 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
 
   try {
     const ent = await getEntitlement(env.DB, { accountId, service: hostedService });
-    if (!ent || ent.status !== 'active' || ent.source !== 'stripe' || !ent.source_ref) return;
+    if (!ent || ent.status !== 'active' || ent.source !== 'stripe' || ent.source_ref !== sourceRef) return;
 
     // The confirmation is per subscription, so which subscription (and when it started) is
     // read before deciding whether it has already gone out.
@@ -655,6 +655,7 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
       service: hostedService,
       renewalAt: 0,
       contentKey: sourceRef,
+      activeSubscription: sourceRef,
       subject: rendered.subject,
       body: rendered.text,
       nowMs,
@@ -863,13 +864,14 @@ export async function runRenewalReminders(env, nowMs = Date.now()) {
 }
 
 // Claim, then send; a failed send gives the claim back so a later run retries it.
-async function claimAndSend(env, { accountId, kind, service, renewalAt, contentKey = '', rendered, address, nowMs }) {
+async function claimAndSend(env, { accountId, kind, service, renewalAt, contentKey = '', rendered, address, nowMs, activeSubscription }) {
   const claimed = await claimRenewalNotice(env.DB, {
     accountId,
     kind,
     service,
     renewalAt,
     contentKey,
+    activeSubscription,
     subject: rendered.subject,
     body: rendered.text,
     nowMs,
@@ -933,7 +935,7 @@ async function maybeSendCoolingOffNotice(env, { accountId, service, sub, parsed,
     await logSkip(env, { kind: 'cooling_off', accountId, service, renewalAt: renewal, reason: 'stripe_unusable' });
     return;
   }
-  await claimAndSend(env, { accountId, kind: 'cooling_off', service, renewalAt: renewal, rendered, address, nowMs });
+  await claimAndSend(env, { accountId, kind: 'cooling_off', service, renewalAt: renewal, rendered, address, nowMs, activeSubscription: sub.id });
 }
 
 // From the webhook, when an invoice is paid: with the subscription rules on, an annual renewal's

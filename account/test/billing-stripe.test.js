@@ -1,8 +1,12 @@
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { isSpbEntitledToServe } from '../src/spb-entitlement.js';
+import { isSppEntitledToServe } from '../src/spp-entitlement.js';
+import { isSmeEntitledToServe } from '../src/sme-entitlement.js';
+import { clearSpbBindingLapsed, markSpbBindingLapsed } from '../src/db.js';
 import worker from '../src/index.js';
 import { BILLED_SERVICES, createCheckoutSession } from '../src/stripe.js';
-import { TEST_CSRF, installConsoleSpy, installStripeFetchMock, makeTestEnv, resetDb, seedAccount, seedEntitlement, seedScoutApplication, seedSession, signStripeWebhook } from './helpers.js';
+import { TEST_CSRF, installConsoleSpy, installStripeFetchMock, makeTestEnv, resetDb, seedAccount, seedEntitlement, seedScoutApplication, seedSession, seedSpbBinding, signStripeWebhook } from './helpers.js';
 
 describe('billing stripe core', () => {
   beforeEach(async () => {
@@ -81,6 +85,210 @@ describe('billing stripe core', () => {
     });
   });
 
+  const earlier = ['invoice.payment_failed', 'invoice.paid', 'customer.subscription.updated', 'checkout.session.completed'];
+  async function purchase(service) {
+    const env = makeTestEnv({ HUB_SUBSCRIPTION_CREATED_URL: 'https://hub.test/created' });
+    const { accountId } = await seedAccount({ testEnv: env });
+    const customer = 'cus_first';
+    const hosted = service + '_hosted';
+    const end = Math.floor(Date.now() / 1000) - 60;
+    const sub = {
+      id: 'sub_first', customer, metadata: { service }, object: 'subscription', status: 'active',
+      current_period_end: end, start_date: end - 365 * 86400,
+      items: { data: [{ quantity: 1, price: { unit_amount: 500, currency: 'usd', recurring: { interval: 'year' } } }] },
+    };
+    await seedStripeCustomer(accountId, customer);
+    await seedEntitlement({ accountId, service: hosted, currentPeriodEnd: end, sourceRef: sub.id, cancelAtPeriodEnd: true });
+    if (service === 'spb') await seedSpbBinding({ accountId });
+    const row = () => entitlementRow(accountId, hosted);
+    const marker = () => env.DB.prepare('SELECT lapsed_at FROM spb_bindings WHERE account_id = ?').bind(accountId).first('lapsed_at');
+    const claims = () => env.DB.prepare('SELECT COUNT(*) AS n FROM subscription_created_claims').first('n');
+    const invoice = dahliaInvoice({ customer, service, subscription: sub.id });
+    const events = {
+      'customer.subscription.updated': sub,
+      'customer.subscription.deleted': { ...sub, status: 'canceled' },
+      'checkout.session.completed': { id: 'cs_first', client_reference_id: accountId, customer, subscription: sub.id },
+      'invoice.paid': invoice,
+      'invoice.payment_failed': invoice,
+    };
+    const send = (type, object = events[type]) => sendEvent(env, { type, data: { object } });
+    return { env, sub, accountId, hosted, end, row, marker, claims, send };
+  }
+
+  it.each(earlier)('keeps ended backup off after an earlier %s', async (type) => {
+    const { env, sub, send, marker, claims, row } = await purchase('spb');
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson({ ...sub, status: 'canceled' }) });
+    await send('customer.subscription.deleted');
+    const at = await marker();
+    expect(at).toBeGreaterThan(0);
+    expect((await row()).status).toBe('lapsed');
+    await send(type);
+    expect(isSpbEntitledToServe(await row(), Math.floor(Date.now() / 1000), env)).toBe(false);
+    expect((await row()).status).toBe('lapsed');
+    expect(await marker()).toBe(at);
+    expect(await claims()).toBe(0);
+    expect(env.EMAIL.sent).toHaveLength(0);
+  });
+
+  it.each(['spp', 'sme'])('keeps the replacement %s through notices for an older purchase', async (service) => {
+    const { env, accountId, sub, send, claims, row } = await purchase(service);
+    const next = { ...sub, customer: service === 'spp' ? sub.customer : 'cus_second', id: 'sub_second', current_period_end: sub.current_period_end + 31536000 };
+    const checkout = { customer: next.customer, subscription: next.id, id: 'cs_second', client_reference_id: accountId };
+    installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_first': () => stripeJson({ ...sub, status: 'canceled' }),
+      'GET api.stripe.com/v1/subscriptions/sub_second': () => stripeJson(next),
+    });
+    await send('checkout.session.completed', checkout);
+    await send('checkout.session.completed', checkout);
+    const winner = await row();
+    expect(winner).toMatchObject({ status: 'active', source_ref: next.id, current_period_end: next.current_period_end });
+    expect(await claims()).toBe(1);
+    expect(env.EMAIL.sent).toHaveLength(1);
+    for (const type of [...earlier, 'customer.subscription.deleted']) {
+      await send(type);
+      expect.soft(await row(), type).toEqual({ ...winner, updated_at: expect.any(Number) });
+    }
+    await send('customer.subscription.deleted', { ...sub, id: null });
+    expect(await row()).toEqual({ ...winner, updated_at: expect.any(Number) });
+    expect(await claims()).toBe(1);
+    expect(env.EMAIL.sent).toHaveLength(1);
+  });
+
+  it.each([
+    ['spb', isSpbEntitledToServe], ['sme', isSmeEntitledToServe], ['spp', isSppEntitledToServe],
+  ])('keeps %s grace tied to the last paid end through failure and recovery', async (tag, serves) => {
+    const { env, sub, send, end, row } = await purchase(tag);
+    const current = { ...sub, status: 'past_due', current_period_end: end + 31536000 };
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson(current) });
+    const order = ['invoice.payment_failed', 'customer.subscription.updated'];
+    if (tag === 'sme') order.reverse();
+    for (const type of [...order, 'invoice.paid', 'checkout.session.completed']) {
+      await send(type);
+      const due = await row();
+      expect(due).toMatchObject({ status: 'past_due', current_period_end: end, cancel_at_period_end: 1 });
+      expect(serves(due, end + 14 * 86400, env)).toBe(true);
+      expect(serves(due, end + 14 * 86400 + 1, env)).toBe(false);
+    }
+    current.status = 'active';
+    await send('invoice.paid');
+    const paidThrough = current.current_period_end;
+    current.current_period_end += 31536000;
+    await send('invoice.payment_failed');
+    expect(await row()).toMatchObject({ status: 'active', current_period_end: paidThrough });
+  });
+
+  it('rechecks a subscription when its deletion wins during a paid invoice read', async () => {
+    const { sub, marker, send, row } = await purchase('spb');
+    let deleted = false;
+    installStripeFetchMock({ 'GET api.stripe.com': async () => {
+      if (deleted) return stripeJson({ ...sub, status: 'canceled' });
+      deleted = true;
+      await send('customer.subscription.deleted');
+      return stripeJson(sub);
+    } });
+    await send('invoice.paid');
+    expect(deleted).toBe(true);
+    expect((await row()).status).toBe('lapsed');
+    expect(await marker()).toBeGreaterThan(0);
+  });
+
+  it('leaves the old sign-in alone when a customer moves during a read', async () => {
+    const { env, sub, send, row } = await purchase('sme');
+    const other = await seedAccount({ email: 'other@example.com', testEnv: env });
+    const before = await row();
+    installStripeFetchMock({ 'GET api.stripe.com': async () => {
+      await env.DB.prepare('UPDATE stripe_customers SET account_id = ? WHERE stripe_customer_id = ?').bind(other.accountId, sub.customer).run();
+      return stripeJson({ ...sub, current_period_end: sub.current_period_end + 31536000 });
+    } });
+    await send('invoice.paid');
+    expect(await row()).toEqual(before);
+  });
+
+  it('does not turn complimentary coverage into delinquent paid coverage', async () => {
+    const { accountId, sub, send, row } = await purchase('spb');
+    await seedScoutApplication({ accountId, status: 'approved', approved_at: 1000 });
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson({ ...sub, status: 'past_due' }) });
+    await send('customer.subscription.deleted');
+    await send('invoice.payment_failed');
+    await send('customer.subscription.updated');
+    expect(await row()).toMatchObject({ status: 'active', source: 'comp' });
+  });
+
+  it('keeps the backup lapse marker consistent when marker updates finish out of order', async () => {
+    const { env, accountId, marker, send, sub } = await purchase('spb');
+    await send('customer.subscription.deleted');
+    const at = await marker();
+    await clearSpbBindingLapsed(env.DB, { accountId });
+    expect(at).toBeGreaterThan(0);
+    expect(await marker()).toBe(at);
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson({ ...sub, id: 'sub_new', current_period_end: sub.current_period_end + 31536000 }) });
+    await send('invoice.paid', { customer: sub.customer, subscription: 'sub_new' });
+    await markSpbBindingLapsed(env.DB, { accountId, nowMs: Date.now() });
+    expect(await marker()).toBeNull();
+  });
+
+  it('rejects a failed subscription read and applies the retry only to the right customer and service', async () => {
+    const { sub, row, send } = await purchase('spb');
+    const before = await row();
+    let reply = stripeJson({}, 503);
+    installStripeFetchMock({ 'GET api.stripe.com': () => reply });
+    await expect(send('customer.subscription.updated')).rejects.toThrow('stripe request failed');
+    reply = stripeJson({ ...sub, customer: 'cus_wrong' });
+    await expect(send('customer.subscription.updated')).rejects.toThrow('invalid subscription');
+    reply = stripeJson({ ...sub, metadata: { service: 'spp' } });
+    await send('customer.subscription.updated');
+    expect(await entitlementCount()).toBe(1);
+    expect(await row()).toEqual(before);
+    reply = stripeJson({ ...sub, status: 'past_due' });
+    await send('customer.subscription.updated');
+    expect((await row()).status).toBe('past_due');
+  });
+
+  it('keeps a replacement when an older subscription ends during a read', async () => {
+    const { env, accountId, sub, send, row, hosted, claims } = await purchase('spp');
+    await seedEntitlement({ accountId, service: hosted, sourceRef: 'sub_replacement' });
+    let ended = false;
+    installStripeFetchMock({ 'GET api.stripe.com': async () => {
+      if (ended) return stripeJson({ ...sub, status: 'canceled' });
+      ended = true;
+      await send('customer.subscription.deleted');
+      return stripeJson(sub);
+    } });
+    await send('checkout.session.completed');
+    expect(ended).toBe(true);
+    expect(await row()).toMatchObject({ source_ref: 'sub_replacement', status: 'active' });
+    expect(await claims()).toBe(0);
+    expect(env.EMAIL.sent).toHaveLength(0);
+  });
+
+  it('never starts service from a failure even with a currently active or canceled subscription', async () => {
+    const { env, accountId, sub, send, row } = await purchase('spb');
+    await env.DB.prepare('DELETE FROM entitlements WHERE account_id = ?').bind(accountId).run();
+    await seedScoutApplication({ accountId, status: 'approved', approved_at: 1000 });
+    let status = 'active';
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson({ ...sub, status }) });
+    await send('invoice.payment_failed');
+    expect(await row()).toBeNull();
+    status = 'canceled';
+    await send('invoice.payment_failed');
+    expect(await row()).toBeNull();
+  });
+
+  it('does not confirm a purchase replaced during notification', async () => {
+    const { env, sub, send, row, claims } = await purchase('spp');
+    installStripeFetchMock({ 'GET api.stripe.com': () => stripeJson(sub) });
+    await env.DB.prepare(`CREATE TRIGGER switch_purchase AFTER INSERT ON subscription_created_claims
+      BEGIN UPDATE entitlements SET source_ref = 'sub_new' WHERE source_ref = 'sub_first'; END`).run();
+    try {
+      await send('checkout.session.completed');
+      expect(await claims()).toBe(1);
+      expect((await row()).source_ref).toBe('sub_new');
+      expect(env.EMAIL.sent).toHaveLength(0);
+    } finally {
+      await env.DB.prepare('DROP TRIGGER switch_purchase').run();
+    }
+  });
+
   it('maps subscription and invoice webhooks onto entitlement state', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'mapped@example.com', testEnv });
@@ -88,13 +296,18 @@ describe('billing stripe core', () => {
     await seedEntitlement({
       accountId: account.accountId,
       status: 'active',
-      currentPeriodEnd: 1_700_000_000,
-      sourceRef: 'sub_old',
+      currentPeriodEnd: 1_800_000_000,
+      sourceRef: 'sub_status',
+      cancelAtPeriodEnd: true,
     });
+    let status = 'past_due';
     installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_status': () => stripeJson({
+        id: 'sub_status', customer: 'cus_mapped', status, metadata: { service: 'spl' },
+      }),
       'GET api.stripe.com/v1/subscriptions/sub_invoice': async () => stripeJson({
         id: 'sub_invoice',
-        status: 'active',
+        status,
         current_period_end: 1_900_000_000,
         customer: 'cus_mapped',
         metadata: { service: 'spl' },
@@ -112,6 +325,7 @@ describe('billing stripe core', () => {
       cancel_at_period_end: 1,
     });
 
+    status = 'incomplete';
     await sendEvent(testEnv, {
       type: 'customer.subscription.updated',
       data: { object: { id: 'sub_status', customer: 'cus_mapped', metadata: { service: 'spl' }, status: 'incomplete', current_period_end: 1_800_000_111 } },
@@ -132,6 +346,7 @@ describe('billing stripe core', () => {
       source: 'stripe',
     });
 
+    status = 'active';
     await sendEvent(testEnv, {
       type: 'invoice.paid',
       data: { object: { customer: 'cus_mapped', subscription: 'sub_invoice' } },
@@ -142,6 +357,7 @@ describe('billing stripe core', () => {
       source_ref: 'sub_invoice',
     });
 
+    status = 'past_due';
     await sendEvent(testEnv, {
       type: 'invoice.payment_failed',
       data: { object: { customer: 'cus_mapped', subscription: 'sub_invoice', subscription_details: { metadata: { service: 'spl' } } } },
@@ -172,8 +388,9 @@ describe('billing stripe core', () => {
       current_period_end: 1_900_000_000,
       ...extra,
     });
+    let current = subscription();
     installStripeFetchMock({
-      [`GET api.stripe.com/v1/subscriptions/sub_${service}`]: async () => stripeJson(subscription()),
+      [`GET api.stripe.com/v1/subscriptions/sub_${service}`]: async () => stripeJson(current),
     });
     const expectOnlyOwn = async (match) => {
       await expect(entitlementRow(account.accountId, own)).resolves.toMatchObject(match);
@@ -186,18 +403,21 @@ describe('billing stripe core', () => {
     });
     await expectOnlyOwn({ status: 'active', source: 'stripe', source_ref: `sub_${service}`, current_period_end: 1_900_000_000 });
 
+    current = subscription({ status: 'past_due' });
     await sendEvent(testEnv, {
       type: 'customer.subscription.updated',
       data: { object: subscription({ status: 'past_due', current_period_end: 1_950_000_000 }) },
     });
-    await expectOnlyOwn({ status: 'past_due', current_period_end: 1_950_000_000 });
+    await expectOnlyOwn({ status: 'past_due', current_period_end: 1_900_000_000 });
 
+    current = subscription({ status: 'active' });
     await sendEvent(testEnv, {
       type: 'invoice.paid',
       data: { object: { customer: `cus_walk_${service}`, subscription: `sub_${service}` } },
     });
     await expectOnlyOwn({ status: 'active', current_period_end: 1_900_000_000 });
 
+    current = subscription({ status: 'past_due' });
     await sendEvent(testEnv, {
       type: 'invoice.payment_failed',
       data: { object: { customer: `cus_walk_${service}`, subscription: `sub_${service}`, subscription_details: { metadata: { service } } } },
@@ -205,12 +425,14 @@ describe('billing stripe core', () => {
     await expectOnlyOwn({ status: 'past_due' });
 
     // The same two events in the shape this account's webhook actually delivers.
+    current = subscription({ status: 'active' });
     await sendEvent(testEnv, {
       type: 'invoice.paid',
       data: { object: dahliaInvoice({ customer: `cus_walk_${service}`, subscription: `sub_${service}`, service }) },
     });
     await expectOnlyOwn({ status: 'active', current_period_end: 1_900_000_000 });
 
+    current = subscription({ status: 'past_due' });
     await sendEvent(testEnv, {
       type: 'invoice.payment_failed',
       data: { object: dahliaInvoice({ customer: `cus_walk_${service}`, subscription: `sub_${service}`, service }) },
@@ -238,20 +460,20 @@ describe('billing stripe core', () => {
       accountId: account.accountId,
       status: 'active',
       currentPeriodEnd: 1_700_000_000,
-      sourceRef: 'sub_old',
+      sourceRef: 'sub_dahlia',
     });
     const logged = installConsoleSpy();
-    const { calls } = installStripeFetchMock({
+    let status = 'past_due';
+    installStripeFetchMock({
       'GET api.stripe.com/v1/subscriptions/sub_dahlia': async () => stripeJson({
-        id: 'sub_dahlia', status: 'active', current_period_end: 1_900_000_000, customer: 'cus_dahlia', metadata: { service: 'spl' },
+        id: 'sub_dahlia', status, current_period_end: 1_900_000_000, customer: 'cus_dahlia', metadata: { service: 'spl' },
       }),
     });
     const invoice = dahliaInvoice({ customer: 'cus_dahlia', subscription: 'sub_dahlia', service: 'spl' });
 
     await sendEvent(testEnv, { type: 'invoice.payment_failed', data: { object: invoice } });
     await expect(entitlementRow(account.accountId)).resolves.toMatchObject({ status: 'past_due' });
-    // The tag came off the invoice itself, so this event costs no Stripe call.
-    expect(calls).toHaveLength(0);
+    status = 'active';
 
     await sendEvent(testEnv, { type: 'invoice.paid', data: { object: invoice } });
     await expect(entitlementRow(account.accountId)).resolves.toMatchObject({
@@ -259,7 +481,6 @@ describe('billing stripe core', () => {
       current_period_end: 1_900_000_000,
       source_ref: 'sub_dahlia',
     });
-    expect(calls.filter((call) => call.method === 'GET' && call.url.pathname === '/v1/subscriptions/sub_dahlia')).toHaveLength(1);
     expect(logged.calls.filter(({ args }) => args[0] === 'stripe_event_service_unknown')).toHaveLength(0);
     logged.restore();
   });
@@ -367,7 +588,7 @@ describe('billing stripe core', () => {
     await expect(createCheckoutSession(testEnv, { ...base, service: 'spx' })).rejects.toThrow('billed service');
   });
 
-  it('routes spb-tagged invoice payment failures without fetching the subscription', async () => {
+  it('ignores a legacy failure for another backup subscription', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'spb-invoice-failed@example.com', testEnv });
     await seedStripeCustomer(account.accountId, 'cus_mapped');
@@ -385,7 +606,11 @@ describe('billing stripe core', () => {
       currentPeriodEnd: 1_950_000_000,
       sourceRef: 'sub_spb_existing',
     });
-    const { calls } = installStripeFetchMock();
+    installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_invoice': () => stripeJson({
+        id: 'sub_invoice', customer: 'cus_mapped', status: 'past_due', metadata: { service: 'spb' },
+      }),
+    });
 
     await sendEvent(testEnv, {
       type: 'invoice.payment_failed',
@@ -398,9 +623,8 @@ describe('billing stripe core', () => {
       },
     });
 
-    expect(calls.filter((call) => call.method === 'GET' && call.url.pathname.startsWith('/v1/subscriptions/'))).toHaveLength(0);
     await expect(entitlementRow(account.accountId, 'spb_hosted')).resolves.toMatchObject({
-      status: 'past_due',
+      status: 'active',
       current_period_end: 1_950_000_000,
       source_ref: 'sub_spb_existing',
     });

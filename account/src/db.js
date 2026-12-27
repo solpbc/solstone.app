@@ -1266,6 +1266,25 @@ export async function listEntitlementsForAccount(db, { accountId }) {
   return results ?? [];
 }
 
+export async function billingSnapshot(db, accountId) {
+  const { results } = await db.prepare(
+    'SELECT service, status, source, source_ref, updated_at FROM entitlements WHERE account_id = ?'
+  ).bind(accountId).all();
+  return results;
+}
+
+// An end for A cannot lapse B, but it must invalidate a read of A still
+// in flight against B. Advance only the reconciliation timestamp in that case.
+export async function invalidateReplacedSubscription(db, { accountId, service, subscriptionRef, nowMs }) {
+  const result = await db.prepare(
+    `UPDATE entitlements SET updated_at = MAX(updated_at + 1, ?)
+     WHERE account_id = ? AND service = ? AND source_ref IS NOT NULL AND source_ref <> ?`
+  ).bind(nowMs, accountId, service, subscriptionRef).run();
+  return result.meta.changes > 0;
+}
+
+export class EntitlementChanged extends Error {}
+
 export async function upsertEntitlement(db, {
   accountId,
   service,
@@ -1275,18 +1294,39 @@ export async function upsertEntitlement(db, {
   sourceRef,
   cancelAtPeriodEnd = null,
   legacyFreePreserved = null,
+  guard,
   nowMs,
 }) {
   const enabledAt = status === 'active' ? nowMs : null;
   const cancelFlag = cancelAtPeriodEnd == null ? null : Number(Boolean(cancelAtPeriodEnd));
   const preservedFlag = legacyFreePreserved == null ? null : Number(Boolean(legacyFreePreserved));
-  await db
+  // An event can lose a race while reading Stripe. Compare the row and the
+  // customer mapping in the write itself, including when no row existed.
+  const conditions = [];
+  const args = [];
+  if (guard) {
+    if (guard.customer) {
+      conditions.push('EXISTS (SELECT 1 FROM stripe_customers WHERE stripe_customer_id = ? AND account_id = ?)');
+      args.push(guard.customer, accountId);
+    }
+    const prior = guard.prior;
+    if (prior) {
+      conditions.push(`EXISTS (SELECT 1 FROM entitlements WHERE account_id = ? AND service = ?
+        AND updated_at = ? AND status = ? AND source = ? AND source_ref IS ?)`);
+      args.push(accountId, service, prior.updated_at, prior.status, prior.source, prior.source_ref);
+    } else {
+      conditions.push('NOT EXISTS (SELECT 1 FROM entitlements WHERE account_id = ? AND service = ?)');
+      args.push(accountId, service);
+    }
+  }
+  const result = await db
     .prepare(
       `INSERT INTO entitlements (
          account_id, service, status, current_period_end, source, source_ref,
          cancel_at_period_end, legacy_free_preserved, enabled_at, updated_at
        ) SELECT ?, ?, ?, ?, ?, ?, COALESCE(?, 0), COALESCE(?, 0), ?, ?
        WHERE EXISTS (SELECT 1 FROM accounts WHERE id = ?)
+       ${conditions.map((condition) => 'AND ' + condition).join(' ')}
        ON CONFLICT(account_id, service) DO UPDATE SET
          status = excluded.status,
          current_period_end = COALESCE(excluded.current_period_end, entitlements.current_period_end),
@@ -1295,7 +1335,7 @@ export async function upsertEntitlement(db, {
          cancel_at_period_end = COALESCE(?, entitlements.cancel_at_period_end),
          legacy_free_preserved = COALESCE(?, entitlements.legacy_free_preserved),
          enabled_at = COALESCE(entitlements.enabled_at, excluded.enabled_at),
-         updated_at = excluded.updated_at`
+         updated_at = MAX(entitlements.updated_at + 1, excluded.updated_at)`
     )
     .bind(
       accountId,
@@ -1309,10 +1349,12 @@ export async function upsertEntitlement(db, {
       enabledAt,
       nowMs,
       accountId,
+      ...args,
       cancelFlag,
       preservedFlag
     )
     .run();
+  if (guard && !result.meta.changes) throw new EntitlementChanged('subscription changed during reconciliation');
 }
 
 // A sign-in can hold several Stripe customers: each checkout with no session makes its own. This
@@ -1857,14 +1899,18 @@ export async function listSppBindings(db, accountId) {
 
 export async function markSpbBindingLapsed(db, { accountId, nowMs }) {
   await db
-    .prepare('UPDATE spb_bindings SET lapsed_at = ? WHERE account_id = ? AND lapsed_at IS NULL')
+    .prepare(`UPDATE spb_bindings SET lapsed_at = ? WHERE account_id = ? AND lapsed_at IS NULL
+      AND NOT EXISTS (SELECT 1 FROM entitlements WHERE account_id = spb_bindings.account_id
+        AND service = 'spb_hosted' AND status IN ('active', 'past_due'))`)
     .bind(nowMs, accountId)
     .run();
 }
 
 export async function clearSpbBindingLapsed(db, { accountId }) {
   await db
-    .prepare('UPDATE spb_bindings SET lapsed_at = NULL WHERE account_id = ?')
+    .prepare(`UPDATE spb_bindings SET lapsed_at = NULL WHERE account_id = ?
+      AND EXISTS (SELECT 1 FROM entitlements WHERE account_id = spb_bindings.account_id
+        AND service = 'spb_hosted' AND status IN ('active', 'past_due'))`)
     .bind(accountId)
     .run();
 }
@@ -2245,6 +2291,7 @@ export async function claimRenewalNotice(db, {
   service,
   renewalAt,
   contentKey,
+  activeSubscription = null,
   subject,
   body,
   nowMs,
@@ -2253,25 +2300,32 @@ export async function claimRenewalNotice(db, {
     .prepare(
       `INSERT INTO renewal_notices (
          account_id, kind, service, renewal_at, content_key, subject, body, created_at
-       ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+       ) SELECT ?, ?, ?, ?, ?, ?, ?, ?
+       WHERE ? IS NULL OR EXISTS (
+         SELECT 1 FROM entitlements WHERE account_id = ? AND service = ?
+           AND source = 'stripe' AND status = 'active' AND source_ref = ?
+       )
        ON CONFLICT DO NOTHING`
     )
-    .bind(accountId, kind, service, renewalAt, contentKey, subject, body, nowMs)
+    .bind(accountId, kind, service, renewalAt, contentKey, subject, body, nowMs, activeSubscription, accountId, service, activeSubscription)
     .run();
   return result.meta.changes > 0;
 }
 
-export async function claimSubscriptionCreated(db, { claimKey, nowMs }) {
+export async function claimSubscriptionCreated(db, { claimKey, nowMs, accountId, hostedService, subscriptionId }) {
   let result;
   try {
     result = await db
       .prepare(
         `INSERT INTO subscription_created_claims (claim_key, created_at)
-         VALUES (?, ?)
+         SELECT ?, ? WHERE EXISTS (
+           SELECT 1 FROM entitlements WHERE account_id = ? AND service = ?
+             AND source = 'stripe' AND status = 'active' AND source_ref = ?
+         )
          ON CONFLICT DO NOTHING
          RETURNING claim_key`
       )
-      .bind(claimKey, nowMs)
+      .bind(claimKey, nowMs, accountId, hostedService, subscriptionId)
       .all();
   } catch {
     return 'unconfirmed';

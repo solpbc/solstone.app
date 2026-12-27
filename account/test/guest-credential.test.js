@@ -359,6 +359,47 @@ describe.each(Object.keys(SERVICES))('buying %s without signing in', (tag) => {
       expect(await rows('SELECT * FROM service_handoffs')).toEqual(before);
     });
 
+    it.each(['canceled', 'past_due', undefined])('does not grant or refund an unconfirmed %s purchase', async (status) => {
+      const s = await scene({}, tag);
+      const page = await open(s);
+      const { sessionId, id } = await payAt(s, page);
+      const sub = s.stripe.subscriptions.get('sub_1');
+      sub.status = status;
+      for (let i = 0; i < 2; i++) {
+        await expect(webhook(s, sessionId)).rejects.toThrow(/subscription/);
+        expect((await purchase(id)).outcome).toBe('attaching');
+        expect(s.stripe.refunds).toEqual([]);
+        expect(sub.status).toBe(status);
+        expect(await rows("SELECT * FROM entitlements WHERE status IN ('active', 'past_due')")).toEqual([]);
+        expect(await nothingYet(s, page)).toBe(true);
+      }
+      if (status !== 'canceled') {
+        sub.status = 'active';
+        expect((await webhook(s, sessionId)).status).toBe(200);
+        expect(await works(s, await taken(s, page))).toBe(true);
+        expect(s.stripe.refunds).toEqual([]);
+      }
+    });
+
+    it('retries a mismatched service without granting or refunding either purchase', async () => {
+      const s = await scene({}, tag);
+      const page = await open(s);
+      const { sessionId, id } = await payAt(s, page);
+      const sub = s.stripe.subscriptions.get('sub_1');
+      sub.metadata.service = tag === 'spb' ? 'spp' : 'spb';
+      await expect(webhook(s, sessionId)).rejects.toThrow(/subscription/);
+      expect((await stripeEvent(s, 'invoice.paid', { customer: sub.customer, subscription: sub.id })).status).toBe(200);
+      expect((await stripeEvent(s, 'customer.subscription.updated', sub)).status).toBe(200);
+      expect(sub.status).toBe('active');
+      expect(await rows('SELECT * FROM renewal_notices')).toEqual([]);
+      expect(await rows('SELECT * FROM entitlements')).toEqual([]);
+      expect(s.stripe.refunds).toEqual([]);
+      expect((await purchase(id)).outcome).toBe('attaching');
+      sub.metadata.service = tag;
+      expect((await webhook(s, sessionId)).status).toBe(200);
+      expect(await works(s, await taken(s, page))).toBe(true);
+    });
+
     it('a repeat, or two at once, leaves the credential the journal collected', async () => {
       const s = await scene({}, tag);
       const page = await open(s);

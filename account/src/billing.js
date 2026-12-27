@@ -5,6 +5,10 @@ import {
   getAccountByStripeCustomer,
   getActiveDeletionForAccount,
   getEntitlement,
+  EntitlementChanged,
+  billingSnapshot,
+  findGuestPurchase,
+  invalidateReplacedSubscription,
   getScoutApplicationStatusByAccount,
   getCheckoutStripeCustomer,
   isSubscriptionEndedToday,
@@ -273,7 +277,7 @@ export async function reconcileForService(service, env, accountId, nowMs, ctx, o
     || await isSubscriptionEndedToday(env.DB, opts.paid.sourceRef))) {
     const entitlement = await getEntitlement(env.DB, { accountId, service: TAG_TO_HOSTED_SERVICE[service] });
     if (entitlement?.source_ref !== opts.paid.sourceRef) return;
-    return SERVICE_RECONCILERS[service](env, accountId, nowMs, ctx, { ...opts, paid: null });
+    return SERVICE_RECONCILERS[service](env, accountId, nowMs, ctx, { ...opts, paid: null, deletedSubscriptionRef: opts.paid.sourceRef });
   }
   return SERVICE_RECONCILERS[service](env, accountId, nowMs, ctx, opts);
 }
@@ -283,14 +287,14 @@ async function handleCheckoutCompleted(env, obj, nowMs, ctx) {
   // A purchase made without signing in names our record of it; the sign-in is decided first.
   if (reference.startsWith(GUEST_REF_PREFIX)) {
     await settleGuestCheckout(env, obj, {
-      nowMs, ctx, complete: (accountId) => completeCheckout(env, accountId, obj, nowMs, ctx),
+      nowMs, ctx, complete: (accountId, tag) => completeCheckout(env, accountId, obj, nowMs, ctx, tag),
     });
     return;
   }
   await completeCheckout(env, reference, obj, nowMs, ctx);
 }
 
-async function completeCheckout(env, accountId, obj, nowMs, ctx) {
+async function completeCheckout(env, accountId, obj, nowMs, ctx, tag) {
   const stripeCustomerId = typeof obj?.customer === 'string' ? obj.customer : '';
   const subscriptionId = typeof obj?.subscription === 'string' ? obj.subscription : '';
   if (!accountId || !stripeCustomerId || !subscriptionId) return;
@@ -305,52 +309,81 @@ async function completeCheckout(env, accountId, obj, nowMs, ctx) {
   if (typeof obj?.id === 'string' && obj.id) {
     await attachSubscriptionStartRequest(env.DB, { checkoutSessionRef: obj.id, accountId, subscriptionRef: subscriptionId });
   }
-  const subscription = await getSubscription(env, subscriptionId);
-  const tag = serviceTag(subscription);
-  await reconcileForService(tag, env, accountId, nowMs, ctx, {
-    paid: {
-      status: 'active',
-      ...paidEnd(env, subscription),
-      source: SOURCE,
-      sourceRef: subscription.id,
-    },
-  });
-  if (tag) {
-    const deletion = await getActiveDeletionForAccount(env.DB, accountId);
-    const entitlement = deletion
-      ? null
-      : await getEntitlement(env.DB, { accountId, service: TAG_TO_HOSTED_SERVICE[tag] });
-    if (!deletion && entitlement?.status === 'active' && entitlement?.source === SOURCE) {
-      try {
-        await notifySubscriptionCreated(env, ctx, {
-          service: tag,
-          nowMs,
-          checkoutSessionId: obj.id,
-        });
-      } catch {
-        // Notify failures must not skip the renewal ack.
-      }
-    }
+  const current = await currentSubscription(env, accountId, stripeCustomerId, subscriptionId, nowMs, ctx, { tag });
+  if (!current) return false;
+  // A competing purchase may now hold the service. Guest settlement handles
+  // that case separately from a payment that could not be confirmed.
+  if (!current.onRecord) return true;
+  try {
+    await notifySubscriptionCreated(env, ctx, {
+      service: current.tag,
+      accountId,
+      hostedService: TAG_TO_HOSTED_SERVICE[current.tag],
+      subscriptionId,
+      nowMs,
+      checkoutSessionId: obj.id,
+    });
+  } catch {
+    // Notify failures must not skip the renewal ack.
   }
-  await maybeSendSubscriptionAck(env, {
-    accountId,
-    tag,
-    status: 'active',
-    sourceRef: subscription.id,
-    subscription,
+  await acknowledge(env, accountId, current);
+  return true;
+}
+
+function acknowledge(env, accountId, { tag, subscription }) {
+  return maybeSendSubscriptionAck(env, {
+    accountId, tag, subscription, status: 'active', sourceRef: subscription.id,
   });
+}
+
+// Delivery order is not subscription order. Only a current, active subscription
+// can start service. A failed renewal keeps the existing paid-through date:
+// Stripe's current period can already be the one that was not paid for.
+async function currentSubscription(env, accountId, customer, id, nowMs, ctx, { tag, failure = false } = {}) {
+  for (let attempt = 0; ; attempt++) {
+    if (await getActiveDeletionForAccount(env.DB, accountId)) return null;
+    if ((await accountForStripeCustomer(env, customer))?.account_id !== accountId) return null;
+    const before = await billingSnapshot(env.DB, accountId);
+    const subscription = await getSubscription(env, id);
+    if (subscription?.id !== id || subscription.customer !== customer || !subscription.status) {
+      throw new Error('invalid subscription response');
+    }
+    const service = serviceTag(subscription);
+    // A guest's customer mapping can already exist while checkout is still retrying.
+    const guest = await findGuestPurchase(env.DB, 'subscription_ref', id);
+    if (!service || (tag && service !== tag) || (guest && service !== guest.service)) {
+      console.error('stripe_event_service_unknown');
+      return null;
+    }
+    const prior = before.find((row) => row.service === TAG_TO_HOSTED_SERVICE[service]);
+    const status = mapSubscriptionStatus(subscription.status);
+    if (!status || (failure && status === 'active')) return null;
+    if ((failure || status === 'past_due') && (prior?.source !== SOURCE || prior.source_ref !== id
+      || (prior.status !== 'active' && prior.status !== 'past_due'))) return null;
+    try {
+      await reconcileSubscription(env, accountId, subscription, nowMs, ctx, { prior, customer });
+    } catch (error) {
+      // One fresh read for overlapping deliveries. Leave persistent conflicts to Stripe's retry.
+      if (attempt === 0 && error instanceof EntitlementChanged) continue;
+      throw error;
+    }
+    if (status !== 'active' || await getActiveDeletionForAccount(env.DB, accountId)) return null;
+    const row = await getEntitlement(env.DB, { accountId, service: TAG_TO_HOSTED_SERVICE[service] });
+    const onRecord = row?.source === SOURCE && row.status === 'active' && row.source_ref === id;
+    return { tag: service, subscription, onRecord };
+  }
 }
 
 // One subscription object, as Stripe holds it now, onto its service's entitlement. Returns the
 // mapped status and paid signal, or null for a status that maps to nothing.
-export async function reconcileSubscription(env, accountId, obj, nowMs, ctx) {
+export async function reconcileSubscription(env, accountId, obj, nowMs, ctx, guard) {
   const status = mapSubscriptionStatus(obj?.status);
   if (!status) return null;
   const paid = status === 'lapsed'
     ? null
     : {
         status,
-        ...paidEnd(env, obj),
+        ...(guard && status === 'past_due' ? { currentPeriodEnd: null } : paidEnd(env, obj)),
         source: SOURCE,
         sourceRef: obj?.id || null,
       };
@@ -358,34 +391,32 @@ export async function reconcileSubscription(env, accountId, obj, nowMs, ctx) {
   const reconcileOpts = paid
     ? { paid }
     : { paid: null, deletedSubscriptionRef: typeof obj?.id === 'string' && obj.id ? obj.id : null };
-  await reconcileForService(tag, env, accountId, nowMs, ctx, reconcileOpts);
+  await reconcileForService(tag, env, accountId, nowMs, ctx, { ...reconcileOpts, guard });
   return { status, paid, tag };
 }
 
 async function handleSubscriptionChanged(env, obj, nowMs, ctx) {
-  const accountRow = await accountForStripeCustomer(env, obj?.customer);
-  if (!accountRow) return;
-  const accountId = accountRow.account_id;
-  const reconciled = await reconcileSubscription(env, accountId, obj, nowMs, ctx);
-  if (!reconciled) return;
-  const { status, paid, tag } = reconciled;
-  if (status === 'active' && tag && paid?.sourceRef) {
-    await maybeSendSubscriptionAck(env, {
-      accountId,
-      tag,
-      status,
-      sourceRef: paid.sourceRef,
-      subscription: obj,
-    });
-  }
+  if (obj?.status === 'canceled') return handleSubscriptionDeleted(env, obj, nowMs, ctx);
+  const account = await accountForStripeCustomer(env, obj?.customer);
+  if (!account || typeof obj.id !== 'string' || !obj.id) return;
+  const tag = serviceTag(obj);
+  if (!tag) return console.error('stripe_event_service_unknown');
+  const current = await currentSubscription(env, account.account_id, obj.customer, obj.id, nowMs, ctx, { tag });
+  if (current?.onRecord) await acknowledge(env, account.account_id, current);
 }
 
 async function handleSubscriptionDeleted(env, obj, nowMs, ctx) {
-  const accountRow = await accountForStripeCustomer(env, obj?.customer);
-  if (!accountRow) return;
-  const accountId = accountRow.account_id;
-  const deletedSubscriptionRef = typeof obj?.id === 'string' && obj.id ? obj.id : null;
-  await reconcileForService(serviceTag(obj), env, accountId, nowMs, ctx, { paid: null, deletedSubscriptionRef });
+  const account = await accountForStripeCustomer(env, obj?.customer);
+  if (!account || typeof obj.id !== 'string' || !obj.id) return;
+  const tag = serviceTag(obj);
+  const accountId = account.account_id;
+  if (await getActiveDeletionForAccount(env.DB, accountId)) return;
+  if (tag && await invalidateReplacedSubscription(env.DB, {
+    accountId, service: TAG_TO_HOSTED_SERVICE[tag], subscriptionRef: obj.id, nowMs,
+  })) return;
+  await reconcileForService(tag, env, accountId, nowMs, ctx, {
+    paid: null, deletedSubscriptionRef: obj.id,
+  });
 }
 
 // Where an invoice names its subscription depends on the Stripe API version the webhook
@@ -403,45 +434,24 @@ function invoiceSubscription(invoice) {
 }
 
 async function handleInvoicePaid(env, obj, nowMs, ctx) {
-  const accountRow = await accountForStripeCustomer(env, obj?.customer);
+  const account = await accountForStripeCustomer(env, obj?.customer);
   const { subscriptionId } = invoiceSubscription(obj);
-  if (!accountRow || !subscriptionId) return;
-  const subscription = await getSubscription(env, subscriptionId);
-  const accountId = accountRow.account_id;
-  const tag = serviceTag(subscription);
-  await reconcileForService(tag, env, accountId, nowMs, ctx, {
-    paid: {
-      status: 'active',
-      ...paidEnd(env, subscription),
-      source: SOURCE,
-      sourceRef: subscription.id,
-    },
-  });
-  await maybeSendSubscriptionAck(env, {
-    accountId,
-    tag,
-    status: 'active',
-    sourceRef: subscription.id,
-    subscription,
-  });
+  if (!account || !subscriptionId) return;
+  const accountId = account.account_id;
+  const current = await currentSubscription(env, accountId, obj.customer, subscriptionId, nowMs, ctx);
+  if (!current?.onRecord) return;
+  await acknowledge(env, accountId, current);
   // An annual renewal, once paid, reopens the 14 days to withdraw, and its notice says so.
-  await maybeSendRenewalPaidNotice(env, { accountId, tag, subscription, invoice: obj, nowMs });
+  await maybeSendRenewalPaidNotice(env, { accountId, ...current, invoice: obj, nowMs });
 }
 
 async function handleInvoicePaymentFailed(env, obj, nowMs, ctx) {
-  const accountRow = await accountForStripeCustomer(env, obj?.customer);
-  if (!accountRow) return;
-  const accountId = accountRow.account_id;
-  // The invoice carries the subscription's metadata itself (see invoiceSubscription), so no
-  // extra getSubscription call is made.
-  await reconcileForService(serviceTag(invoiceSubscription(obj).details), env, accountId, nowMs, ctx, {
-    paid: {
-      status: 'past_due',
-      currentPeriodEnd: null,
-      source: SOURCE,
-      sourceRef: null,
-    },
-  });
+  const account = await accountForStripeCustomer(env, obj?.customer);
+  const { subscriptionId, details } = invoiceSubscription(obj);
+  if (!account || !subscriptionId) return;
+  const tag = serviceTag(details);
+  if (!tag) return console.error('stripe_event_service_unknown');
+  await currentSubscription(env, account.account_id, obj.customer, subscriptionId, nowMs, ctx, { tag, failure: true });
 }
 
 // How far a subscription is paid and whether a cancel is pending. With the subscription rules on,

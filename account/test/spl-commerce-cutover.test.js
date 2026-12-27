@@ -438,6 +438,9 @@ describe('SPL commerce retirement and paid-home continuity', () => {
         cancelAtPeriodEnd: true,
       });
 
+      installStripeFetchMock({
+        'GET api.stripe.com/v1/subscriptions/sub_spl_annual': async () => stripeJson(subCanceling),
+      });
       // 1. Scheduled cancellation webhook (no prior ack row!) -> stamps legacy_free_preserved=1, pushes COMP, sends ZERO emails.
       expect((await postWebhook(retiredEnv, {
         type: 'customer.subscription.updated',
@@ -453,9 +456,6 @@ describe('SPL commerce retirement and paid-home continuity', () => {
       });
 
       // 2. Late invoice.paid does not downgrade COMP_ENTITLED_THROUGH back to current_period_end.
-      installStripeFetchMock({
-        'GET api.stripe.com/v1/subscriptions/sub_spl_annual': async () => stripeJson(subCanceling),
-      });
       expect((await postWebhook(retiredEnv, {
         type: 'invoice.paid',
         data: {

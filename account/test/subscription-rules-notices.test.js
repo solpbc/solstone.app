@@ -249,6 +249,33 @@ describe('subscription rules: reminders, notices and key information', () => {
       parent: { subscription_details: { subscription: 'sub_rules', metadata: { service: 'spb' } } },
     });
 
+    it.each([
+      ['checkout.session.completed', 'subscription_created_claims', 'all'],
+      ['invoice.paid', 'renewal_notices', 'run'],
+    ])('skips a superseded %s claim if the subscription changes before insertion', async (type, table, method) => {
+      const testEnv = makeTestEnv({ ...RULES_ON, HUB_SUBSCRIPTION_CREATED_URL: 'https://hub.test/created', HUB_WEBHOOK_SECRET: 'fixture' });
+      const sub = { start, periodStart: renewed1, periodEnd: renewed2, tag: 'spb', amount: 4800 };
+      const invoice = renewalInvoice(renewed1 + 3600);
+      const { accountId } = await subscriber(testEnv, { sub, invoices: [invoice] });
+      await customerWithConfirmation(accountId, 'spb_hosted');
+      const checkout = { id: 'cs_rules', customer: invoice.customer, client_reference_id: accountId, subscription: 'sub_rules' };
+      const prepare = workerEnv.DB.prepare.bind(workerEnv.DB);
+      vi.spyOn(workerEnv.DB, 'prepare').mockImplementation((sql) => {
+        if (!sql.includes(`INSERT INTO ${table}`)) return prepare(sql);
+        return { bind: (...args) => ({
+          [method]: async () => {
+            await prepare("UPDATE entitlements SET source_ref = 'sub_new' WHERE source_ref = 'sub_rules'").run();
+            return prepare(sql).bind(...args)[method]();
+          },
+        }) };
+      });
+      await webhookAt(testEnv, renewed1 + 3700, type, type === 'invoice.paid' ? invoice : checkout);
+      expect(await prepare('SELECT source_ref FROM entitlements').first('source_ref')).toBe('sub_new');
+      expect(await prepare('SELECT * FROM subscription_created_claims').first()).toBeNull();
+      expect(await prepare("SELECT * FROM renewal_notices WHERE kind = 'cooling_off'").first()).toBeNull();
+      expect(testEnv.EMAIL.sent).toHaveLength(0);
+    });
+
     it('goes once when the annual renewal is paid, dated by the payment, and neither a replay nor the cron sends it again', async () => {
       const testEnv = makeTestEnv(RULES_ON);
       const sub = { start, periodStart: renewed1, periodEnd: renewed2, tag: 'spb', amount: 4800 };
