@@ -2398,7 +2398,7 @@ site.releases.thesearethewindowsappsown = { $slot-1 }アプリ自体の変更点
 
 site.releases.unavailable = リリースノートは一時的に利用できません。{ $link }
 
-site.releases.watchchannels = 12月25日の時点で、Google Playで入手できたwear os用のバージョンは1.0.3でした。バージョン1.0.7は、私たちから直接入手できました。
+site.releases.watchchannels = wear os用の直接ダウンロード版は、Google Playより新しい場合があります。
 
 site.releases.wearosappreleases = { $slot-1 }アプリのリリース
 

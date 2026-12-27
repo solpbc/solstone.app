@@ -254,6 +254,7 @@ account.billing.managebillingtokeepit = 継続するには、請求と支払い�
 
 account.billing.month = 月
 
+account.billing.needhelpwithbilling = 請求と支払いについてのお問い合わせ先:
 account.billing.nopaidserviceisonyoursign = サインイン登録に有料サービスはないため、更新されるサブスクリプションはありません。どのサービスも任意で、有料サービスは支払いの前にそれぞれの料金を表示します。
 
 account.billing.permonthshort = 月
@@ -288,6 +289,7 @@ account.billing.stopped = 停止済み
 
 account.billing.stoppedon2 = { $date }に停止しました
 
+account.billing.stripeholdsyourcardseparate = { $slot-1 }が、カード、領収書と過去の請求、請求用のメールアドレスと住所を保管しています。下の各ボタンを押すと、そのサービスの請求と支払いの画面が開き、終わるとここに戻ります。
 account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 }が、カード、領収書と過去の請求、請求用のメールアドレスと住所を保管しています。下のボタンを押すと、そちらの画面で開き、終わるとここに戻ります。
 
 account.billing.thatjournalwasalreadyreleased = そのジャーナルはすでに切り離されています。
@@ -885,6 +887,7 @@ account.pay.backtoyourjournal = ジャーナルに戻る
 account.pay.chooseaplan = プランの選択
 
 account.pay.confirming = { $slot-1 }は、{ $slot-2 }からの確認を待っています。もうジャーナルに戻って構いません。支払いが確認されたあともジャーナルで{ $service }がオフと表示される場合は、ジャーナルからもう一度オンにしてください。もう一度支払いを求められることはありません。
+account.pay.confirmingguest = { $slot-1 }は、{ $slot-2 }からの確認を待っています。もうジャーナルに戻って構いません。支払いが確認されたあともジャーナルで{ $service }がオフと表示される場合は、もう一度支払う前に、確認メールを見るか、購入に使ったメールアドレスでサインインしてください。
 
 account.pay.confirmingsolstoneme = { $slot-1 }は、{ $slot-2 }からの確認を待っています。もうジャーナルに戻って構いません。支払いが確認されると、ジャーナルでsolstone.meがオンになります。
 
@@ -923,10 +926,13 @@ account.pay.signinwiththeemailyougave = サブスクリプションを見る、�
 account.pay.solstonemeisstilloff = solstone.meはまだオフです
 
 account.pay.stilloff = 数分経ってもジャーナルで{ $service }がオフと表示される場合は、ジャーナルからもう一度オンにしてください。もう一度支払いを求められることはありません。
+account.pay.stilloffguest = 数分経ってもジャーナルで{ $service }がオフと表示される場合は、もう一度支払う前に、確認メールを見るか、購入に使ったメールアドレスでサインインしてください。
 
 account.pay.stilloffsolstoneme = 10分経っても、solstone.meがオンになっていないとジャーナルに表示される場合は、ジャーナルで一度オフにしてから、もう一度オンにしてください。もう一度支払いを求められることはありません。
+account.pay.stilloffsolstonemeguest = 10分経っても、solstone.meがオンになっていないとジャーナルに表示される場合は、もう一度支払う前に、確認メールを見るか、購入に使ったメールアドレスでサインインしてください。
 
 account.pay.stoppedwaiting = ジャーナルが待機をやめたため、{ $service }はまだオフです。ジャーナルからもう一度オンにしてください。もう一度支払いを求められることはありません。
+account.pay.stoppedwaitingguest = ジャーナルが待機をやめたため、{ $service }はまだオフです。もう一度支払う前に、確認メールを見るか、購入に使ったメールアドレスでサインインしてください。
 
 account.pay.theresnothingtopay = solstone.meについて支払うものはありません。リクエストにジャーナルの内容は含まれません。含まれるのは、リクエストを特定する情報だけです。
 
