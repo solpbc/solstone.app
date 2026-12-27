@@ -3037,6 +3037,19 @@ export async function releaseGuestMove(db, id, { declined = false } = {}) {
     .run();
 }
 
+// Read the receipt against this purchase only. A declaration can precede both
+// the change to the entitlement and the notice from Stripe.
+export async function guestReceiptEntitlement(db, { accountId, service, subscriptionRef }) {
+  return db.prepare(
+    `SELECT status, current_period_end, cancel_at_period_end,
+            (SELECT MIN(CASE WHEN ends_today = 1 THEN 0 ELSE ends_at END)
+             FROM subscription_cancellations WHERE subscription_ref = ?1) AS ends_at
+     FROM entitlements
+     WHERE source = 'stripe' AND source_ref = ?1 AND account_id = ?2 AND service = ?3
+       AND NOT EXISTS (SELECT 1 FROM subscription_withdrawals WHERE subscription_ref = ?1)`
+  ).bind(subscriptionRef, accountId, service).first();
+}
+
 // A withdrawal or a cancel someone has declared for this subscription, whether or not Stripe has it yet.
 export async function hasRecordedEnd(db, subscriptionRef) {
   const row = await db

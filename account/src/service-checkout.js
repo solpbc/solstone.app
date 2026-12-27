@@ -16,8 +16,8 @@ import { SPB_HOSTED_SERVICE, isSpbEntitledToServe } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE, isSppEntitledToServe } from './spp-entitlement.js';
 import { SPP_SERVICE_PATH, sppOnSale, sppPlanTerms } from './spp-service.js';
 import {
-  createCheckoutSession,
-  expireCheckoutSession,
+  closeCheckout,
+  createWhenFree,
   getCheckoutSession,
   getSubscription,
   termsAssentRequired,
@@ -34,8 +34,6 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 // purchase that outlives the wait is still told so.
 const RECENT_TURN_ON_MS = 2 * 60 * 60 * 1000;
 const IDEMPOTENCY_BUCKET_MS = 10 * 60 * 1000;
-const IN_PROGRESS_RETRIES = 8;
-const IN_PROGRESS_WAIT_MS = 400;
 // A subscription in either state never bills again. Anything else is one the owner already has.
 const ENDED_SUBSCRIPTIONS = new Set(['canceled', 'incomplete_expired']);
 
@@ -201,16 +199,7 @@ async function settleEarlierCheckouts(env, { service, accountId, nowMs }) {
 }
 
 async function settleCheckout(env, ref) {
-  let session = await getCheckoutSession(env, ref);
-  if (session.status === 'open') {
-    try {
-      session = await expireCheckoutSession(env, ref);
-    } catch {
-      // Paid or closed in the meantime, by the owner or by a second submit: its status decides.
-      session = await getCheckoutSession(env, ref);
-      if (session.status === 'open') throw new Error('stripe checkout session still open');
-    }
-  }
+  const session = await closeCheckout(env, ref);
   return session.status === 'complete' && await subscriptionLives(env, session) ? 'bought' : 'closed';
 }
 
@@ -246,17 +235,6 @@ function logCheckoutFailure(step, error) {
     status: error?.status ?? null,
     code: error?.code ?? null,
   }));
-}
-
-async function createWhenFree(env, session) {
-  for (let tries = 0; ; tries++) {
-    try {
-      return await createCheckoutSession(env, session);
-    } catch (error) {
-      if (error?.status !== 409 || tries >= IN_PROGRESS_RETRIES) throw error;
-      await new Promise((resolve) => setTimeout(resolve, IN_PROGRESS_WAIT_MS));
-    }
-  }
 }
 
 // What the page after Stripe can truthfully say about the turn-on this purchase was for, or ''

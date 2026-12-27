@@ -3,6 +3,8 @@ import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { decryptEmail, encryptEmail, hashWithPepper } from '../src/crypto.js';
 import { claimGuestMove, moveGuestPurchaseRecords } from '../src/db.js';
+import { t } from '../../i18n/account.mjs';
+import { esc } from '../src/html.js';
 import { sweepGuestPurchases } from '../src/guest-checkout.js';
 import { serviceStripeCustomer } from '../src/stripe-customers.js';
 import { installFakeSolstoneMeZone } from './fake-solstone-me-zone.js';
@@ -385,6 +387,207 @@ describe('buying solstone.me without signing in', () => {
     }, session.cookie);
     expect(paying.status).toBe(303);
     expect(s.stripe.sessions.get(sessionOf(tapped)).status).toBe('expired');
+  });
+
+  it.each([false, true])('sign-in waits for an ambiguous guest checkout, existing consent: %s', async (repeat) => {
+    const s = await scene();
+    const page = await open(s);
+    const guest = sessionOf(await pay(s, page));
+    const { accountId } = await seedAccount({ email: 'second@example.com', testEnv: s.env });
+    const { cookie } = await seedSession(accountId, { testEnv: s.env });
+    const signed = await open(s, { nonce: page.nonce, cookie });
+    const confirm = () => post(s, '/enable/solstone-me/confirm', {
+      ...signed.fields, plan: 'annual', start_now: 'yes', action: 'pay',
+    }, cookie);
+    if (repeat) {
+      // Recreate a previously stored consent where signed-in creation failed
+      // and the guest checkout is still payable.
+      s.stripe.failCreates = 2;
+      expect((await confirm()).headers.get('Location')).toContain('checkout=error');
+      s.stripe.sessions.get(guest).status = 'open';
+    }
+    const real = globalThis.fetch;
+    let attempts = 0;
+    let blocked = true;
+    vi.stubGlobal('fetch', async (url, init) => {
+      if (String(url).endsWith('/checkout/sessions')) attempts++;
+      if (blocked && String(url).endsWith('/expire')) return new Response('{}', { status: 500 });
+      return real(url, init);
+    });
+    const openIds = () => [...s.stripe.sessions.values()].filter(x => x.status === 'open').map(x => x.id);
+    for (let tap = 0; tap < 2; tap++) {
+      const response = await confirm();
+      expect(openIds()).toEqual([guest]);
+      expect(response.status).toBe(503);
+      expect(attempts).toBe(0);
+      expect(await rowCount('service_handoffs')).toBe(Number(repeat));
+      expect(await bindings(s)).toHaveLength(Number(repeat));
+    }
+    blocked = false;
+    const next = sessionOf(await confirm());
+    expect(next).not.toBe(guest);
+    expect(openIds()).toEqual([next]);
+    // Stripe may replay the failed create for the old key before a fresh one succeeds.
+    expect(attempts).toBeGreaterThan(0);
+    expect(await rowCount('service_handoffs')).toBe(1);
+  });
+
+  it('does not block an already covered sign-in on an unpaid guest checkout', async () => {
+    const s = await scene();
+    await pay(s, await open(s));
+    const { accountId } = await seedAccount({ testEnv: s.env });
+    await seedEntitlement({ accountId, service: 'sme_hosted' });
+    const { cookie } = await seedSession(accountId, { testEnv: s.env });
+    const signed = await open(s, { cookie });
+    expect(signed.pays).toBe(false);
+    vi.stubGlobal('fetch', async () => new Response('{}', { status: 500 }));
+    const result = await post(s, '/enable/solstone-me/confirm', { ...signed.fields, action: 'allow' }, cookie);
+    expect(result.status).toBe(200);
+    expect(await bindings(s)).toHaveLength(1);
+    expect(await rowCount('service_handoffs')).toBe(1);
+  });
+
+  it('a guest payment during expiry wins over a signed-in payment', async () => {
+    const s = await scene();
+    const guest = sessionOf(await pay(s, await open(s)));
+    const { accountId } = await seedAccount({ testEnv: s.env });
+    const { cookie } = await seedSession(accountId, { testEnv: s.env });
+    const signed = await open(s, { cookie });
+    const real = globalThis.fetch;
+    vi.stubGlobal('fetch', async (url, init) => {
+      if (String(url).endsWith('/expire')) s.stripe.pay(guest);
+      return real(url, init);
+    });
+    const response = await post(s, '/enable/solstone-me/confirm', {
+      ...signed.fields, plan: 'annual', start_now: 'yes', action: 'pay',
+    }, cookie);
+    const [purchase] = await rows('SELECT id FROM guest_purchases');
+    expect(response.headers.get('Location')).toBe(`/enable/solstone-me/paid?p=${purchase.id}`);
+    expect(s.stripe.creates).toHaveLength(1);
+    expect(await bindings(s)).toEqual([]);
+    expect(await rowCount('service_handoffs')).toBe(0);
+  });
+
+  it('times out on a busy key without switching purchases and retries it on the next tap', async () => {
+    const s = await scene();
+    const page = await open(s);
+    const real = globalThis.fetch;
+    const keys = [];
+    vi.stubGlobal('fetch', async (url, init) => {
+      if (String(url).endsWith('/checkout/sessions')) {
+        keys.push(init.headers['Idempotency-Key']);
+        if (keys.length <= 9) return new Response('{}', { status: 409 });
+      }
+      return real(url, init);
+    });
+    const delay = globalThis.setTimeout;
+    vi.spyOn(globalThis, 'setTimeout').mockImplementation((fn, ms, ...args) => delay(fn, ms === 400 ? 0 : ms, ...args));
+    expect((await pay(s, page)).status).toBe(503);
+    expect(keys).toHaveLength(9);
+    expect((await pay(s, page)).status).toBe(303);
+    expect(keys[0]).toBeTruthy();
+    expect(new Set(keys).size).toBe(1);
+    expect(s.stripe.creates).toHaveLength(1);
+  });
+
+  describe.each([
+    ['sme', 'solstone-me'], ['spb', 'backup'], ['spp', 'confidential-processing'],
+  ])('%s guest receipt', (tag, slug) => {
+    const db = (sql, ...args) => workerEnv.DB.prepare(sql).bind(...args).run();
+    const fix = 'id="purchase-email"';
+    const service = tag === 'sme' ? 'solstone.me'
+      : t(tag === 'spb' ? 'account.services.encryptedbackup' : 'account.services.confidentialprocessing');
+    const setup = esc(tag === 'sme' ? t('account.pay.finishessolstoneme') : t('account.pay.finishes', { service }));
+    const followUp = esc(tag === 'sme' ? t('account.pay.stilloffsolstonemeguest') : t('account.pay.stilloffguest', { service }));
+    const late = esc(t('account.pay.stoppedwaitingguest', { service }));
+    const neutral = (html) => {
+      for (const offer of [fix, setup, followUp, late]) expect(html).not.toContain(offer);
+    };
+
+    it('withdrawal removes setup and correction without changing the page another browser sees', async () => {
+      const s = await scene({}, tag);
+      const { id, cookie, page } = await buy(s);
+      const other = await buy(s, { home: await journal(), email: 'another@example.com' });
+      const mine = () => paidPage(s, id, cookie);
+      const before = await mine();
+      expect(before.html).toContain(fix);
+      expect(before.html).toContain(setup);
+      expect(before.html).toContain(followUp);
+      const anonymous = await paidPage(s, id);
+      expect(anonymous.html).not.toContain(BUYER);
+      expect(anonymous.html).toContain('href="solstone://journal"');
+      expect(anonymous.html).toContain('href="/?next=');
+      expect((await paidPage(s, id, other.cookie)).html).toBe(anonymous.html);
+      expect((await askOnce(s, page.nonce)).status).toBe(200);
+
+      const { account_id: accountId } = await purchase(id);
+      const session = await seedSession(accountId, { testEnv: s.env });
+      const path = `/billing/withdraw/${slug}`;
+      const form = await (await send(s, path, { headers: { Cookie: session.cookie } })).text();
+      const statement = form.match(/name="statement" value="([^"]+)"/)[1];
+      expect((await post(s, path, { csrf: TEST_CSRF, statement }, session.cookie)).status).toBe(303);
+      expect(s.stripe.refunds).toEqual(['ch_sub_1']);
+      const after = await mine();
+      expect(after.state).toBe('paid');
+      neutral(after.html);
+      expect(after.html).toContain(BUYER);
+      expect((await move(s, cookie, 'correct@example.com')).status).toBe(409);
+      expect((await mine()).html).toBe(after.html);
+      expect((await paidPage(s, id)).html).toBe(anonymous.html);
+      expect((await paidPage(s, id, other.cookie)).html).toBe(anonymous.html);
+      neutral(anonymous.html);
+      expect((await paidPage(s, other.id, other.cookie)).html).toContain(fix);
+      expect((await askOnce(s, page.nonce)).status).toBe(410);
+      expect((await purchase(id)).account_id).toBe(accountId);
+    });
+
+    it('keeps setup only until a scheduled end, and a replacement never revives the old receipt', async () => {
+      const s = await scene({}, tag);
+      const { id, cookie } = await buy(s);
+      const { account_id: accountId, subscription_ref: ref } = await purchase(id);
+      const mine = () => paidPage(s, id, cookie);
+      const ends = Math.floor(Date.now() / 1000) + 3600;
+      await db(`INSERT INTO subscription_cancellations
+        (subscription_ref, issued_at, account_id, service, cause, ends_today, ends_at, at_period_end, submitted_at)
+        VALUES (?, 1, ?, ?, 0, 0, ?, 1, 2)`, ref, accountId, tag + '_hosted', ends);
+      const ending = await mine();
+      expect(ending.html).not.toContain(fix);
+      expect(ending.html).toContain(setup);
+      expect((await move(s, cookie, 'new@example.com')).status).toBe(409);
+      vi.useFakeTimers({ toFake: ['Date'], now: ends * 1000 - 1 });
+      expect((await mine()).html).toContain(late);
+      const other = await paidPage(s, id);
+      vi.setSystemTime(ends * 1000);
+      const ended = await mine();
+      expect(ended.state).toBe('paid');
+      neutral(ended.html);
+      neutral(other.html);
+      expect((await paidPage(s, id)).html).toBe(other.html);
+      await db('DELETE FROM subscription_cancellations WHERE subscription_ref = ?', ref);
+      await seedEntitlement({ accountId, service: tag + '_hosted', sourceRef: 'sub_replacement' });
+      expect((await mine()).html).toBe(ended.html);
+    });
+  });
+
+  it('respects a pending withdrawal and a cancellation mirrored before the receipt is reopened', async () => {
+    const s = await scene();
+    const { id, cookie } = await buy(s);
+    const { account_id: accountId, subscription_ref: sourceRef } = await purchase(id);
+    const current = { accountId, service: 'sme_hosted', sourceRef };
+    const ends = Math.floor(Date.now() / 1000) + 100;
+    await seedEntitlement({ ...current, cancelAtPeriodEnd: true, currentPeriodEnd: ends });
+    const ending = await paidPage(s, id, cookie);
+    expect(ending.html).not.toContain('id="purchase-email"');
+    expect(ending.html).toContain(esc(t('account.pay.finishessolstoneme')));
+    vi.useFakeTimers({ toFake: ['Date'], now: ends * 1000 });
+    const ended = await paidPage(s, id, cookie);
+    expect(ended.html).not.toContain(esc(t('account.pay.finishessolstoneme')));
+    await seedEntitlement(current);
+    expect((await paidPage(s, id, cookie)).html).toContain('id="purchase-email"');
+    await workerEnv.DB.prepare(`INSERT INTO subscription_withdrawals
+      (subscription_ref, account_id, service, purchased_at, submitted_at)
+      VALUES (?, ?, 'sme_hosted', 1, 2)`).bind(sourceRef, accountId).run();
+    expect((await paidPage(s, id, cookie)).html).toBe(ended.html);
   });
 
   it('limits taps from one place', async () => {

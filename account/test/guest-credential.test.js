@@ -6,7 +6,7 @@ import { sweepGuestPurchases } from '../src/guest-checkout.js';
 import worker from '../src/index.js';
 import { closureBackupSchedule } from '../src/spb-closure.js';
 import {
-  BUYER, HOUR_MS, accountFor, askOnce, buy, buyerCookie, correct, journal, later, nextNonce, open, paidPage, pay, post,
+  BUYER, HOUR_MS, accountFor, askOnce, buy, buyerCookie, correct, journal, later, move, nextNonce, open, paidPage, pay, post,
   proofFor, purchase, rows, scene, send, sessionOf, turningOn, webhook,
 } from './guest-scene.js';
 import {
@@ -775,7 +775,8 @@ describe('correcting the address on confidential processing', () => {
       if (end === 'cancel') s.stripe.subscriptions.get('sub_1').cancel_at_period_end = true;
       else await recordEnd(await accountFor(s, BUYER), 'spp_hosted');
       const before = await held();
-      expect((await correct(s, bought, RIGHT)).response.status).toBe(409);
+      // Submit the form the buyer had open before the end was recorded.
+      expect((await move(s, bought.cookie, RIGHT)).status).toBe(409);
       expect(await held()).toEqual(before);
       expect(await purchase(bought.id)).toMatchObject({ outcome: 'attached', moves: 0 });
       expect(await accountFor(s, RIGHT)).toBeNull();

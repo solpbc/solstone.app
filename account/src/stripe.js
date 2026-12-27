@@ -104,13 +104,43 @@ export async function createCheckoutSession(env, {
   });
 }
 
+const IN_PROGRESS_RETRIES = 8;
+const IN_PROGRESS_WAIT_MS = 400;
+
+// A concurrent submit is still opening this checkout. Keep the same key until it finishes.
+export async function createWhenFree(env, session) {
+  for (let tries = 0; ; tries++) {
+    try {
+      return await createCheckoutSession(env, session);
+    } catch (error) {
+      if (error?.status !== 409 || tries >= IN_PROGRESS_RETRIES) throw error;
+      await new Promise((resolve) => setTimeout(resolve, IN_PROGRESS_WAIT_MS));
+    }
+  }
+}
+
 export async function getCheckoutSession(env, sessionId) {
   return stripeRequest(env, `/checkout/sessions/${encodeURIComponent(sessionId)}`, { method: 'GET' });
 }
 
 // Closes a checkout nobody has paid. Stripe refuses once it is paid or already closed.
-export async function expireCheckoutSession(env, sessionId) {
+async function expireCheckoutSession(env, sessionId) {
   return stripeRequest(env, `/checkout/sessions/${encodeURIComponent(sessionId)}/expire`, { method: 'POST' });
+}
+
+// Return the final session so the caller can check any subscription it created.
+export async function closeCheckout(env, ref) {
+  let session = await getCheckoutSession(env, ref);
+  if (session.status === 'open') {
+    try {
+      session = await expireCheckoutSession(env, ref);
+    } catch {
+      // Paid or closed in the meantime, by the owner or by a second submit: its status decides.
+      session = await getCheckoutSession(env, ref);
+      if (session.status === 'open') throw new Error('stripe checkout session still open');
+    }
+  }
+  return session;
 }
 
 export async function createPortalSession(env, { customer, returnUrl, subscriptionId = '' }) {
