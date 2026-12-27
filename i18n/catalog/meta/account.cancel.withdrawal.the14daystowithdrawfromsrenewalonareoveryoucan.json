@@ -1,0 +1,36 @@
+{
+  "description": "Services portal.",
+  "context": "Subscription wording. Preserve the button and formatting slots.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    },
+    {
+      "name": "date",
+      "type": "string"
+    },
+    {
+      "name": "refund",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 704,
+  "source_revision": "e0b7b8f98cd2cf0335f1aa72c4c36ad51f1bbf81f1f0ff501da8765d1b3615a4",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "{{cancel}}"
+    }
+  ]
+}

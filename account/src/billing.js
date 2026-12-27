@@ -289,7 +289,7 @@ async function completeCheckout(env, accountId, obj, nowMs, ctx, tag) {
   if (await getActiveDeletionForAccount(env.DB, accountId)) return;
   await upsertStripeCustomer(env.DB, { accountId, stripeCustomerId, nowMs });
   try {
-    await pinCustomerLocale(env, stripeCustomerId);
+    await pinCustomerLocale(env, stripeCustomerId, obj.locale);
   } catch (error) {
     // Not worth failing the purchase over: Stripe retries the event, and the next purchase pins it.
     console.warn(JSON.stringify({ event: 'stripe_customer_locale_pin_failed', status: error?.status ?? null }));
@@ -314,13 +314,13 @@ async function completeCheckout(env, accountId, obj, nowMs, ctx, tag) {
   } catch {
     // Notify failures must not skip the renewal ack.
   }
-  await acknowledge(env, accountId, current);
+  await acknowledge(env, accountId, current, obj);
   return true;
 }
 
-function acknowledge(env, accountId, { tag, subscription }) {
+function acknowledge(env, accountId, { tag, subscription }, session) {
   return maybeSendSubscriptionAck(env, {
-    accountId, tag, subscription, status: 'active', sourceRef: subscription.id,
+    accountId, tag, subscription, session, status: 'active', sourceRef: subscription.id,
   });
 }
 

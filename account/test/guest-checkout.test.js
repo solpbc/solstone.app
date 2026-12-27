@@ -1,8 +1,11 @@
+import './contract-words.js';
 import { env as workerEnv } from 'cloudflare:test';
 import { exportJWK, generateKeyPair } from 'jose';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { decryptEmail, encryptEmail, hashWithPepper } from '../src/crypto.js';
 import { claimGuestMove, moveGuestPurchaseRecords } from '../src/db.js';
+import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { STRIPE_LOCALES } from '../../i18n/contracts.mjs';
 import { t } from '../../i18n/account.mjs';
 import { esc } from '../src/html.js';
 import { sweepGuestPurchases } from '../src/guest-checkout.js';
@@ -200,6 +203,42 @@ describe('buying solstone.me without signing in', () => {
     expect(s.stripe.creates[0].get('consent_collection[terms_of_service]')).toBe('required');
   });
 
+  it('keeps the winning correction cookie when simultaneous English checkouts quote different buttons', async () => {
+    const s = await scene();
+    const page = await open(s);
+    const real = globalThis.fetch;
+    const opening = Promise.withResolvers();
+    const both = Promise.withResolvers();
+    const finish = Promise.withResolvers();
+    let creates = 0;
+    vi.stubGlobal('fetch', async (url, init) => {
+      if (String(url).endsWith('/checkout/sessions')) {
+        if (++creates === 1) {
+          opening.resolve();
+          await both.promise;
+        } else {
+          both.resolve();
+          await finish.promise;
+        }
+      }
+      return real(url, init);
+    });
+    const first = pay(s, page);
+    await opening.promise;
+    const second = pay(s, page, {}, '/enable/solstone-me/confirm?lang=hi');
+    await both.promise;
+    const winner = await first;
+    finish.resolve();
+    expect((await second).status).toBe(503);
+    expect(s.stripe.creates.map((form) => form.get('locale'))).toEqual(['en', 'en']);
+    expect(s.stripe.creates[1].get('custom_text[submit][message]')).toContain('TEST-CANCEL');
+    const sessionId = sessionOf(winner);
+    s.stripe.pay(sessionId);
+    await webhook(s, sessionId, 'wrnog@example.com');
+    expect((await move(s, buyerCookie(winner), BUYER)).status).toBe(200);
+    expect(await accountFor(s, BUYER)).toBeTruthy();
+  });
+
   it('a retry after Stripe failed still gets the cookie that can correct the address', async () => {
     const s = await scene();
     const page = await open(s);
@@ -371,6 +410,20 @@ describe('buying solstone.me without signing in', () => {
     expect(second.headers.get('Location')).toBe(first.headers.get('Location'));
     expect(second.headers.get('Set-Cookie')).toBeNull();
     expect(s.stripe.creates).toHaveLength(1);
+    expect(await rowCount('guest_purchases')).toBe(1);
+  });
+
+  it.each(['locale', 'disclosure'])('replaces a checkout with a different %s on the same plan', async (field) => {
+    const s = await scene();
+    const page = await open(s);
+    const first = await pay(s, page);
+    const session = s.stripe.sessions.get(sessionOf(first));
+    if (field === 'locale') session.locale = 'fr';
+    else session.custom_text.submit.message = 'old label';
+    const second = await pay(s, page);
+    expect(session.status).toBe('expired');
+    expect(sessionOf(second)).not.toBe(sessionOf(first));
+    expect(s.stripe.creates).toHaveLength(2);
     expect(await rowCount('guest_purchases')).toBe(1);
   });
 
@@ -850,6 +903,8 @@ describe('buying solstone.me without signing in', () => {
       const account = await seedAccount({ email: RIGHT, testEnv: s.env });
       await seedScoutApplication({ accountId: account.accountId, status: 'approved', approved_at: 1_000 });
       const { cookie, id } = await buy(s, { email: 'wrnog@example.com' });
+      const locale = CHECKOUT_LOCALES[0];
+      if (locale) s.stripe.sessions.get('cs_1').locale = STRIPE_LOCALES[locale];
       const deliver = s.env.EMAIL.send;
       s.env.EMAIL.send = async () => { throw new Error('send failed'); };
       expect((await move(s, cookie, RIGHT)).status).toBe(200);
@@ -860,6 +915,7 @@ describe('buying solstone.me without signing in', () => {
       expect((await purchase(id)).outcome).toBe('refunded');
       expect(s.stripe.refunds).toEqual(['ch_sub_1']);
       expect(mailTo(s, RIGHT)).toHaveLength(1);
+      if (locale) expect(mailTo(s, RIGHT)[0].html).toContain('<html lang="' + locale + '">');
     });
 
     it('a slower delivery after the refund leaves nothing on, and keeps a binding made since', async () => {

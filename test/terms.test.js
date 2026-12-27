@@ -3,7 +3,11 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../i18n/generated/terms-locales.mjs';
 import { messages, rowsFtl } from '../i18n/rows.mjs';
-import { TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
+import { cancelMessages, checkoutMessages, contractLocales, TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
+import { noticeId, STRIPE_LOCALES } from '../i18n/contracts.mjs';
+import { PACKAGED_LOCALES, withRequestLocale } from '../i18n/account.mjs';
+import { checkoutDisclosure, CHECKOUT_SUBMIT_TEXT_LIMIT } from '../account/src/stripe.js';
+import { sppPlanTerms } from '../account/src/spp-service.js';
 
 test('a language has the Terms only when every message and the notice line are translated', () => {
   const rows = {
@@ -125,4 +129,42 @@ test('a set of approved rows goes in against today\'s English, and never loses a
   refuses({ rows: [{ ...back, tr: 'atrás\nvolver' }] }, /Expected one line of text/);
   refuses({ rows: [{ ...agree, tr: 'aceptas los { $slot-2 }términos{ $slot-1 }.' }] }, /open and close/);
   refuses({ rows: [{ ...mail, tr: '{ $slot-1 }*enviado. { $slot-2 }.' }] }, /bold mark/);
+});
+
+test('one missing translation withholds its step and leaves the other complete steps available', () => {
+  for (const w of [true, false]) {
+    const notice = (c, p) => noticeId(w, c, p);
+    const ids = new Set([...cancelMessages, ...checkoutMessages,
+      notice(false, false), notice(true, false), notice(false, true), notice(true, true)]);
+    const run = (locale, missing, duplicate) => {
+      const messages = [...ids].map((id) => ({
+        id, translations: id === missing ? [] : [{ locale, branches: id === duplicate ? notice(false, false) : id }],
+      }));
+      return contractLocales({ messages }, [locale], w ? [locale] : []);
+    };
+    for (const locale of PACKAGED_LOCALES.filter((item) => item !== 'en-US')) {
+      const checkout = ['hi', 'te', 'my'].includes(locale) ? [] : [locale];
+      assert.deepEqual(run(locale), { cancel: [locale], checkout });
+    }
+    const es = ['es-419'];
+    for (const id of ids) {
+      if (id === notice(false, false)) continue;
+      const cancel = cancelMessages.includes(id) || id === notice(true, false) ? [] : es;
+      const checkout = checkoutMessages.includes(id) || id === notice(false, true) || id === notice(true, true) ? [] : es;
+      assert.deepEqual(run(es[0], id), { cancel, checkout }, id);
+    }
+    assert.deepEqual(run(es[0], null, notice(true, true)), { cancel: es, checkout: [] });
+  }
+});
+
+test('the expanded Checkout disclosures fit Stripe even when only the quoted buttons change language', () => {
+  assert.equal(STRIPE_LOCALES['zh-Hans'], 'zh');
+  for (const locale of PACKAGED_LOCALES) withRequestLocale({ locale }, () => {
+    const submit = checkoutDisclosure({ rules: true, withdrawal: true });
+    const after = sppPlanTerms({ SPP_PLAN_TERMS: 'account.checkout.yourplancoversonejournalandevery' });
+    for (const [field, text] of Object.entries({ submit, after })) {
+      assert.ok(text.length > 0 && text.length <= CHECKOUT_SUBMIT_TEXT_LIMIT, locale + ' ' + field + ' length ' + text.length);
+      assert.doesNotMatch(text, /\{\{/);
+    }
+  });
 });

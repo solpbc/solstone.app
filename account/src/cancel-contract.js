@@ -1,5 +1,9 @@
-import { english, t as rawT } from '../../i18n/account.mjs';
-const t = (id, values) => english(() => rawT(id, values));
+import {
+  accountLocale, cancelLocale, contractInterval, contractLabels, contractService,
+  english, formatPlanPrice, SOURCE_LOCALE, tPlain as t, withCancel,
+} from '../../i18n/account.mjs';
+
+const price = (unitAmount) => formatPlanPrice({ unitAmount });
 
 // The cancel function: one page per paid subscription, reachable from its service's page and
 // the billing page, where the owner sees what they are canceling, may give their name, picks the
@@ -31,7 +35,7 @@ import {
 import { sendOperatorAlertEmail, sendRenewalNoticeEmail } from './email.js';
 import { cancelCauseTicket, renderCancelContract, renderCancelContractDone, renderCancelContractReview, renderNotFound } from './html.js';
 import { forbidden, html, originAllowed } from './index.js';
-import { esc, formatPrice, resolvePrimaryAddress } from './renewal-notices.js';
+import { esc, resolvePrimaryAddress } from './renewal-notices.js';
 import { cancelEnds, monthsLeftRefund, renewalInvoice, windowNeedsInvoices, withdrawalWindowStart } from './renewed-year.js';
 import { loadMenuContext, noStore, requireSignedInSession, signedInHtml, signedInRedirect } from './settings.js';
 import {
@@ -89,7 +93,7 @@ function paidSubscription(entitlement) {
 // The last day of service: the day before the boundary stored, or for a cancel that ends today,
 // that day.
 function lastServiceDay(endsAt, today = false) {
-  return formatLongDate(lastServiceSeconds(endsAt, today));
+  return formatLongDate(lastServiceSeconds(endsAt, today), cancelLocale());
 }
 
 // The plan as Stripe has it, or null when it can't be read: a resend then waits for the next pass.
@@ -180,15 +184,15 @@ function windowShown(env, windowAt, nowSeconds) {
 // What the page shows of an offered subscription, formatted.
 function formView(choice) {
   return {
-    serviceName: choice.def.name,
-    price: formatPrice(choice.plan.unitAmount),
-    interval: choice.plan.interval,
-    purchaseDate: formatLongDate(choice.purchasedAt),
+    serviceName: contractService(choice.def.service),
+    price: price(choice.plan.unitAmount),
+    interval: contractInterval(choice.plan.interval),
+    purchaseDate: formatLongDate(choice.purchasedAt, cancelLocale()),
     earliestDate: lastServiceDay(choice.earliest.endsAt, choice.earliest.today),
     earliestIsPeriodEnd: choice.earliest.atPeriodEnd,
     // When the earliest end is already today, there is no separate "today" to offer.
     earliestToday: Boolean(choice.earliest.today),
-    refund: choice.refund ? formatPrice(choice.refund.amount) : null,
+    refund: choice.refund ? price(choice.refund.amount) : null,
     refundMonths: choice.refund?.months ?? null,
     // The year-end option only when there is a month to refund.
     yearEndDate: choice.refund ? lastServiceDay(choice.periodEnd.endsAt) : null,
@@ -240,7 +244,7 @@ async function renderForm(env, { session, nowMs }, choice, input, { error = '', 
     resolvePrimaryAddress(env, accountId),
   ]);
   return signedInHtml(renderCancelContract({
-    menu, csrf, primaryEmail, choice, view: choice.offered ? formView(choice) : null, input, focusReason, error,
+    menu, csrf, primaryEmail, choice, view: choice.offered ? withCancel(() => formView(choice)) : null, input, focusReason, error,
   }));
 }
 
@@ -297,7 +301,7 @@ export async function handleCancelContractReview(req, env) {
     csrf,
     statement,
     input: { ...input, end: today ? 'today' : (yearEnd ? 'period_end' : 'earliest') },
-    declaration: summaryView(def, declaration, primaryEmail),
+    declaration: withCancel(() => summaryView(def, declaration, primaryEmail)),
   }));
 }
 
@@ -356,8 +360,8 @@ export async function handleCancelContractConfirm(req, env, ctx) {
     menu,
     // The summary line again, as recorded: a refund another declaration claimed first is not shown.
     declaration: {
-      ...summaryView(def, { ...statement, refundAmount: record.refund_amount }, email || ''),
-      submitted: formatMomentUtc(Math.floor(record.submitted_at / 1000)),
+      ...withCancel(() => summaryView(def, { ...statement, refundAmount: record.refund_amount }, email || '')),
+      submitted: formatMomentUtc(Math.floor(record.submitted_at / 1000), cancelLocale()),
     },
     emailed: outcome.acknowledged,
     backHref: def.path,
@@ -368,12 +372,12 @@ export async function handleCancelContractConfirm(req, env, ctx) {
 // carries.
 function summaryView(def, d, email) {
   return {
-    serviceName: def.name,
-    price: formatPrice(d.planAmount),
-    interval: d.planInterval,
+    serviceName: contractService(def.service),
+    price: price(d.planAmount),
+    interval: contractInterval(d.planInterval),
     reason: d.cause ? d.reason : null,
     endDate: lastServiceDay(d.endsAt, d.today),
-    refund: d.refundAmount ? formatPrice(d.refundAmount) : null,
+    refund: d.refundAmount ? price(d.refundAmount) : null,
     email,
   };
 }
@@ -464,7 +468,7 @@ async function openCauseTicket(env, record, def, statement) {
     mutation: 'ticket.create',
     path: '/api/services/tickets',
     verifiedEmail: email || undefined,
-    json: { product: 'general', ...cancelCauseTicket(summaryView(def, { ...statement, refundAmount: record.refund_amount }, email || '')) },
+    json: { product: 'general', ...english(() => cancelCauseTicket(summaryView(def, { ...statement, refundAmount: record.refund_amount }, email || ''))) },
   };
   const result = email ? await callSupport(env, { method: 'POST', ...options }) : { classification: 'no_email' };
   if (result.classification === 'success') {
@@ -504,7 +508,9 @@ async function sendConfirmation(env, record, def, nowMs, statement) {
     await logCancellation(env, 'cancellation_email_skipped', record, { reason: 'no_plan' });
     return false;
   }
-  const rendered = renderCancellationEmail(emailView(env, record, def, email, statement, plan, nowMs));
+  const rendered = withCancel(() => renderCancellationEmail(
+    emailView(env, record, def, email, statement, plan, nowMs),
+  ), statement?.locale ?? SOURCE_LOCALE);
   if (!await claimSubscriptionCancellationSend(env.DB, { ...key, column: 'acknowledged_at', nowMs })) return true;
   try {
     await sendRenewalNoticeEmail({ env, address: email, ...rendered });
@@ -525,75 +531,82 @@ function emailView(env, record, def, email, statement, plan, nowMs) {
   const windowAt = !endsToday && windowShown(env, record.window_at, Math.floor(nowMs / 1000)) ? record.window_at : null;
   return {
     service: def.service,
-    serviceName: def.name,
+    serviceName: contractService(def.service),
     endsToday,
     name: statement?.name || '',
     cause: record.cause === 1,
     reason: record.cause === 1 ? (statement?.reason || '') : '',
     email,
-    price: formatPrice(plan.unitAmount),
-    interval: plan.interval,
+    price: price(plan.unitAmount),
+    interval: contractInterval(plan.interval),
     endDate: lastServiceDay(record.ends_at, endsToday),
-    refund: record.refund_amount ? formatPrice(record.refund_amount) : null,
+    refund: record.refund_amount ? price(record.refund_amount) : null,
     refundMonths: record.refund_months,
-    windowDate: windowAt != null ? formatLongDate(windowAt) : '',
-    submitted: formatMomentUtc(Math.floor(record.submitted_at / 1000)),
+    windowDate: windowAt != null ? formatLongDate(windowAt, cancelLocale()) : '',
+    submitted: formatMomentUtc(Math.floor(record.submitted_at / 1000), cancelLocale()),
   };
 }
 
 // The confirmation email, in the approved wording. Each paragraph is a list of parts: plain text,
 // or { b } bold, or { i } italic (quoted in the text part); branches that don't apply are left out.
-const EMAIL_WORDS = {
-  subject: (v) => t('account.cancel.yoursubscriptionendson', { serviceName: v.serviceName, endDate: v.endDate }),
-  heading: (v) => t('account.cancel.endson', { serviceName: v.serviceName, endDate: v.endDate }),
-  lead: t('account.cancel.wereceivedyourcancellationkeepthisemailit'),
-  sent: (v) => [
-    { b: t('account.cancel.whatyousentus2') },
-    t('account.cancel.acancellationofyoursubscriptioneverytoendon', { serviceName: v.serviceName, price: v.price, interval: v.interval, endDate: v.endDate }),
-    v.reason ? t('account.cancel.yougaveaseriousreason', { reason: v.reason }) : '',
-  ],
-  from: (v) => [
-    { b: 'from.' },
-    t('account.cancel.theaddressyouresignedinwiththisconfirmationgoe', { name: v.name ? `${v.name}, ` : '', email: v.email }),
-  ],
-  received: (v) => [{ b: 'received.' }, ` ${v.submitted}.`],
-  now: (v) => [
-    { b: t('account.cancel.whathappensnow') },
-    v.endsToday ? t('account.cancel.stoppedwhenyoucanceledanditwontrenew', { serviceName: v.serviceName }) : t('account.cancel.keepsworkinguntilthenstopsanditwontrenew', { serviceName: v.serviceName, endDate: v.endDate }),
-    v.refund ? t('account.cancel.wererefundingforthewholeleftthesamewayyoupaidw', { refund: v.refund, refundMonths: v.refundMonths, pluralSuffix: v.refundMonths === 1 ? t('account.portal.month') : t('account.portal.months') }) : '',
-    v.cause ? t('account.cancel.wellansweryourreasonandwhetherwerefundmore') : '',
-    ...(v.windowDate ? [t('account.cancel.youcanstillwithdrawforafullrefunduntiltheendof', { windowDate: v.windowDate }), { i: t('account.portal.withdrawfromcontracthere') }, '.'] : []),
-    v.service === 'spb_hosted' ? t('account.cancel.afteritstopswekeepyourencryptedbackupcopyfor30') : '',
-    v.service === 'sme_hosted' ? t('account.cancel.yoursolstonemeaddressstaysreservedforyouandsub') : '',
-  ],
-  changed: t('account.cancel.changedyourmindsubscribeagainanytimefromservic'),
-  questions: t('account.renewal.questionssupportsolstoneapp'),
-  signoff: t('account.portal.solpbc'),
-};
+function emailWords() {
+  return {
+    subject: (v) => t('account.cancel.yoursubscriptionendson', { serviceName: v.serviceName, endDate: v.endDate }),
+    heading: (v) => t('account.cancel.endson', { serviceName: v.serviceName, endDate: v.endDate }),
+    lead: t('account.cancel.wereceivedyourcancellationkeepthisemailit'),
+    sent: (v) => [
+      { b: t('account.cancel.whatyousentus2') },
+      t('account.cancel.acancellationofyoursubscriptioneverytoendon', { serviceName: v.serviceName, price: v.price, interval: v.interval, endDate: v.endDate }),
+      v.reason ? t('account.cancel.yougaveaseriousreason', { reason: v.reason }) : '',
+    ],
+    from: (v) => [
+      { b: t('account.cancel.from') },
+      t('account.cancel.theaddressyouresignedinwiththisconfirmationgoe', { name: v.name ? `${v.name}, ` : '', email: v.email }),
+    ],
+    received: (v) => [{ b: t('account.cancel.received') }, ` ${v.submitted}.`],
+    now: (v) => [
+      { b: t('account.cancel.whathappensnow') },
+      v.endsToday ? t('account.cancel.stoppedwhenyoucanceledanditwontrenew', { serviceName: v.serviceName }) : t('account.cancel.keepsworkinguntilthenstopsanditwontrenew', { serviceName: v.serviceName, endDate: v.endDate }),
+      v.refund ? t('account.cancel.wererefundingforthewholeleftthesamewayyoupaidw', { refund: v.refund, refundMonths: v.refundMonths, pluralSuffix: v.refundMonths === 1 ? t('account.portal.month') : t('account.portal.months') }) : '',
+      v.cause ? t('account.cancel.wellansweryourreasonandwhetherwerefundmore') : '',
+      ...(v.windowDate ? [t('account.cancel.youcanstillwithdrawforafullrefunduntiltheendof', { windowDate: v.windowDate }), { i: contractLabels().withdraw }, '.'] : []),
+      v.service === 'spb_hosted' ? t('account.cancel.afteritstopswekeepyourencryptedbackupcopyfor30') : '',
+      v.service === 'sme_hosted' ? t('account.cancel.yoursolstonemeaddressstaysreservedforyouandsub') : '',
+    ],
+    changed: t('account.cancel.changedyourmindsubscribeagainanytimefromservic'),
+    questions: t('account.renewal.questionssupportsolstoneapp'),
+    signoff: t('account.portal.solpbc'),
+  };
+}
 
 // Plain text has no italic, so an italic label is quoted there instead.
 const partText = (part) => (typeof part === 'string' ? part : part.b ?? `"${part.i}"`);
 const partHtml = (part) => (typeof part === 'string' ? esc(part) : part.b != null ? `<strong>${esc(part.b)}</strong>` : `<em>${esc(part.i)}</em>`);
 
 export function renderCancellationEmail(v) {
-  const heading = EMAIL_WORDS.heading(v);
+  return withCancel(() => confirmation(v));
+}
+
+function confirmation(v) {
+  const words = emailWords();
+  const heading = words.heading(v);
   const paragraphs = [
-    [EMAIL_WORDS.lead],
-    EMAIL_WORDS.sent(v),
-    EMAIL_WORDS.from(v),
-    EMAIL_WORDS.received(v),
-    EMAIL_WORDS.now(v),
-    [EMAIL_WORDS.changed],
-    [EMAIL_WORDS.questions],
-    [EMAIL_WORDS.signoff],
+    [words.lead],
+    words.sent(v),
+    words.from(v),
+    words.received(v),
+    words.now(v),
+    [words.changed],
+    [words.questions],
+    [words.signoff],
   ].map((parts) => parts.filter((part) => part !== ''));
   const text = [heading, ...paragraphs.map((parts) => parts.map(partText).join(''))].join('\n\n');
   const htmlBody = `<!DOCTYPE html>
-<html><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
+<html${accountLocale() === SOURCE_LOCALE ? '' : ` lang="${accountLocale()}"`}><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">
   <p style="font-size: 26px; font-weight: 700; line-height: 1.25; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 0 0 20px;">${esc(heading)}</p>
   ${paragraphs.map((parts) => `<p>${parts.map(partHtml).join('')}</p>`).join('\n  ')}
 </body></html>`;
-  return { subject: EMAIL_WORDS.subject(v), text, html: htmlBody };
+  return { subject: words.subject(v), text, html: htmlBody };
 }
 
 // A declaration that could not be finished at Stripe reaches a person: once at its first failed
@@ -668,6 +681,8 @@ async function signStatement(env, accountId, d) {
     m: d.refundMonths,
     w: d.windowAt,
     t: d.issuedAt,
+    // Only the signed form carries the language. Scheduled recovery uses English.
+    locale: cancelLocale() === SOURCE_LOCALE ? undefined : cancelLocale(),
   })));
   return `${payload}.${await scopedHmac(payload, env.HMAC_PEPPER, `cancel-statement:${accountId}`)}`;
 }
@@ -707,6 +722,7 @@ async function verifyStatement(env, accountId, value, nowMs) {
     refundMonths: i ? m : null,
     windowAt: w,
     issuedAt: t,
+    locale: cancelLocale(parsed.locale ?? SOURCE_LOCALE),
   };
 }
 

@@ -2550,6 +2550,24 @@
       "selector": null
     },
     {
+      "id": "account.cancel.backuperase.billingstillonpaidnoneleft",
+      "resource": "m6163636f756e742e63616e63656c2e6261636b757065726173652e62696c6c696e677374696c6c6f6e706169646e6f6e656c656674",
+      "namespace": "account.cancel.backuperase",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.cancel.cancelcontractshere",
       "resource": "m6163636f756e742e63616e63656c2e63616e63656c636f6e74726163747368657265",
       "namespace": "account.cancel",
@@ -2604,6 +2622,24 @@
       "selector": null
     },
     {
+      "id": "account.cancel.deletion.ifyoupayforaservicenothingrenewswhileyoursigni",
+      "resource": "m6163636f756e742e63616e63656c2e64656c6574696f6e2e6966796f75706179666f7261736572766963656e6f7468696e6772656e6577737768696c65796f75727369676e69",
+      "namespace": "account.cancel.deletion",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.cancel.email",
       "resource": "m6163636f756e742e63616e63656c2e656d61696c",
       "namespace": "account.cancel",
@@ -2639,6 +2675,18 @@
           "max": null
         }
       ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.from",
+      "resource": "m6163636f756e742e63616e63656c2e66726f6d",
+      "namespace": "account.cancel",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
       "protected_slots": [],
       "selector": null
     },
@@ -2708,6 +2756,18 @@
       "selector": null
     },
     {
+      "id": "account.cancel.received",
+      "resource": "m6163636f756e742e63616e63656c2e7265636569766564",
+      "namespace": "account.cancel",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.cancel.stoppedwhenyoucanceledanditwontrenew",
       "resource": "m6163636f756e742e63616e63656c2e73746f707065647768656e796f7563616e63656c6564616e646974776f6e7472656e6577",
       "namespace": "account.cancel",
@@ -2729,6 +2789,241 @@
           "name": "slot-1",
           "kind": "whitespace",
           "value": " "
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.terms.n1cancelanytimewithnomorestepsthanittooktosubsc",
+      "resource": "m6163636f756e742e63616e63656c2e7465726d732e6e3163616e63656c616e7974696d65776974686e6f6d6f726573746570737468616e6974746f6f6b746f7375627363",
+      "namespace": "account.cancel.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-6",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-7",
+          "kind": "flag",
+          "value": "[5]"
+        },
+        {
+          "name": "slot-8",
+          "kind": "flag",
+          "value": "[6]"
+        },
+        {
+          "name": "slot-9",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "{{cancel}}"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "{{confirm}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa",
+      "resource": "m6163636f756e742e63616e63656c2e7465726d732e6e316966796f75706179697472656e657773756e74696c796f7563616e63656c616e6463616e63656c696e67697361",
+      "namespace": "account.cancel.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "flag",
+          "value": "[5]"
+        },
+        {
+          "name": "slot-6",
+          "kind": "flag",
+          "value": "[6]"
+        },
+        {
+          "name": "slot-7",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.terms.n1turningitoff2turnitofffromthejournalanytimean",
+      "resource": "m6163636f756e742e63616e63656c2e7465726d732e6e317475726e696e6769746f6666327475726e69746f666666726f6d7468656a6f75726e616c616e7974696d65616e",
+      "namespace": "account.cancel.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.terms.n1turningitoffandhowquicklythattakeseffect2turn",
+      "resource": "m6163636f756e742e63616e63656c2e7465726d732e6e317475726e696e6769746f6666616e64686f77717569636b6c797468617474616b6573656666656374327475726e",
+      "namespace": "account.cancel.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "solstone.me"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev",
+      "resource": "m6163636f756e742e63616e63656c2e7465726d732e6e317768656e7468653732686f75727361726575706974656e6473796f7572737562736372697074696f6e73326576",
+      "namespace": "account.cancel.terms",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{cancel}}"
         }
       ],
       "selector": null
@@ -2876,6 +3171,129 @@
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan",
+      "resource": "m6163636f756e742e63616e63656c2e7769746864726177616c2e746865313464617973746f776974686472617766726f6d7372656e6577616c6f6e6172656f766572796f7563616e",
+      "namespace": "account.cancel.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "refund",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo",
+      "resource": "m6163636f756e742e63616e63656c2e7769746864726177616c2e796f7563616e7374696c6c776974686472617766726f6d7468697372656e6577616c756e74696c746865656e646f",
+      "namespace": "account.cancel.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "serviceName",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "price",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{cancel}}"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{withdraw}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.cancel.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte",
+      "resource": "m6163636f756e742e63616e63656c2e7769746864726177616c2e796f7563616e7374696c6c7769746864726177756e74696c746865656e646f667468653134746864617961667465",
+      "namespace": "account.cancel.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "date",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "serviceName",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{cancel}}"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{withdraw}}"
+        }
+      ],
       "selector": null
     },
     {
@@ -3056,6 +3474,87 @@
       "selector": null
     },
     {
+      "id": "account.checkout.end",
+      "resource": "m6163636f756e742e636865636b6f75742e656e64",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-4",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.checkout.endaway",
+      "resource": "m6163636f756e742e636865636b6f75742e656e6461776179",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-4",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{cancel}}"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "{{location}}"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.checkout.howtoenditsigninatservicessolstoneappandusecan",
       "resource": "m6163636f756e742e636865636b6f75742e686f77746f656e6469747369676e696e61747365727669636573736f6c73746f6e65617070616e6475736563616e",
       "namespace": "account.checkout",
@@ -3132,6 +3631,162 @@
       "selector": null
     },
     {
+      "id": "account.checkout.mailcancel",
+      "resource": "m6163636f756e742e636865636b6f75742e6d61696c63616e63656c",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "https://services.solstone.app"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-5",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-6",
+          "kind": "url",
+          "value": "https://services.solstone.app/billing"
+        },
+        {
+          "name": "slot-7",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-8",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-9",
+          "kind": "flag",
+          "value": "[MONTHLY]"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-11",
+          "kind": "flag",
+          "value": "[/MONTHLY]"
+        },
+        {
+          "name": "slot-12",
+          "kind": "flag",
+          "value": "[ANNUAL]"
+        },
+        {
+          "name": "slot-13",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-14",
+          "kind": "flag",
+          "value": "[/ANNUAL]"
+        },
+        {
+          "name": "slot-15",
+          "kind": "command",
+          "value": "{{cancel}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.checkout.mailwithdraw",
+      "resource": "m6163636f756e742e636865636b6f75742e6d61696c7769746864726177",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{purchase_date}}"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-4",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-5",
+          "kind": "url",
+          "value": "https://services.solstone.app"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-7",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-8",
+          "kind": "url",
+          "value": "https://services.solstone.app/billing"
+        },
+        {
+          "name": "slot-9",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-10",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-11",
+          "kind": "command",
+          "value": "{{withdraw}}"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.checkout.onthispage",
       "resource": "m6163636f756e742e636865636b6f75742e6f6e7468697370616765",
       "namespace": "account.checkout",
@@ -3157,6 +3812,39 @@
           "name": "slot-1",
           "kind": "command",
           "value": "{{service}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.checkout.renewal",
+      "resource": "m6163636f756e742e636865636b6f75742e72656e6577616c",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "{{cancel}}"
         }
       ],
       "selector": null
@@ -3301,6 +3989,44 @@
           "name": "slot-6",
           "kind": "flag",
           "value": "[/ANNUAL]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.checkout.withdraw",
+      "resource": "m6163636f756e742e636865636b6f75742e7769746864726177",
+      "namespace": "account.checkout",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-2",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-3",
+          "kind": "url",
+          "value": "support@solstone.app"
+        },
+        {
+          "name": "slot-4",
+          "kind": "url",
+          "value": "services.solstone.app/terms#withdrawal"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{withdraw}}"
         }
       ],
       "selector": null

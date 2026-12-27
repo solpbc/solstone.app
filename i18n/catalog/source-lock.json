@@ -13439,6 +13439,13 @@
       "locales": []
     },
     {
+      "id": "account.cancel.backuperase.billingstillonpaidnoneleft",
+      "source": "d3269bc9dc5c7e9d69f6412b4f286c1fbf23282201d3ea06dfc2adeda1311cbb",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "f35252ec90b1a796444cf1052fe1a6c8843d1b2c06fea358c10c75b648042a92",
+      "locales": []
+    },
+    {
       "id": "account.cancel.cancelcontractshere",
       "source": "cbe9e8b3e74cf93b4d81f46c11ca89a493eb24d666cce3518565c32b5e7509c0",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -13546,6 +13553,13 @@
       ]
     },
     {
+      "id": "account.cancel.deletion.ifyoupayforaservicenothingrenewswhileyoursigni",
+      "source": "526eab9cf604e80df5d32a5bcd5b0a8cd8baeb7f37533c8476c35b6a910b0699",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "f35252ec90b1a796444cf1052fe1a6c8843d1b2c06fea358c10c75b648042a92",
+      "locales": []
+    },
+    {
       "id": "account.cancel.email",
       "source": "b4f4592103c1c0a280db303c513193d776a8a133f2312b29c0d02551979ef377",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -13635,6 +13649,13 @@
       "id": "account.cancel.endson",
       "source": "14e8730aeee49135e4db301913fcc8235755562574b60b0a0609ac3ddfc00a06",
       "contract": "55800f9ab74e72ad9e6b8ca72e61ce3e1d80e5c07c009f2e002f9dad2bea8cf7",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.from",
+      "source": "512139617df2e042d1f90d983518dcbf1308ba7a4a90cf9b8de491fbdc1d4e55",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": []
     },
@@ -13739,10 +13760,52 @@
       ]
     },
     {
+      "id": "account.cancel.received",
+      "source": "2768a70a282e4f7477b3f77520cb248e4b8d86c68a7a6e8ad9c0d602c21af590",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.cancel.stoppedwhenyoucanceledanditwontrenew",
       "source": "30c856c76d7c6c6297fd52b68a9bd5bbb646054e2fd9df86cc8f7ccad6f8f54c",
       "contract": "f41b8ecc142971bef9a1ae1f1efbc5414b3c1cf591a9dc5b811c6b010c7c7704",
       "protected": "da9340c3811dddc082ba99c88e2175e57701202db66238b32b4512ce84d8822b",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.terms.n1cancelanytimewithnomorestepsthanittooktosubsc",
+      "source": "5889827c3fd97ae9aa8e469cba928126ff53beaa64afd0cbe379547a0ff71a8d",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "0fb748b9498c3b52d9342cc7d124001cf3729148e51145a0413f840d2d8f2775",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa",
+      "source": "2515788ae5ac6238e71c5379910e0a4e57743c64beb32164dd5dcca43d10d813",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "188dc6bcdad6e9f57d0ba614e7084fcc35b580e0a2bb33f6cbf1c67a6fd0a611",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.terms.n1turningitoff2turnitofffromthejournalanytimean",
+      "source": "4a936d938303580ac860687a9683f542b1d49fc557e4ae8198f9780b5d649196",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "1048cc10883f25362a38faa7fed5a6c92fa6c5da1684591e7501fe2291c44972",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.terms.n1turningitoffandhowquicklythattakeseffect2turn",
+      "source": "e71f6a5d705a7d11e090f18191359cc8d805eb7667862998ba8c23eed9c723d9",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6a747b25e2cc1c99259f1d2f636ddb5196638c47c7c409981b2895199cce871f",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev",
+      "source": "70866b2f113b41a818ce96a56f1207f1f7c0b5e1175cb1579dc663ca1d1d18d0",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "1048cc10883f25362a38faa7fed5a6c92fa6c5da1684591e7501fe2291c44972",
       "locales": []
     },
     {
@@ -13792,6 +13855,27 @@
       "source": "c3b5dc1beae7d0a694063a1f21e8d667d247c6daa9f474bc98973386e8cf4b21",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan",
+      "source": "e0b7b8f98cd2cf0335f1aa72c4c36ad51f1bbf81f1f0ff501da8765d1b3615a4",
+      "contract": "39b8d31fa756b776b8633fa3c4b775de33c3b7d109345cce87ff8843022446ec",
+      "protected": "f35252ec90b1a796444cf1052fe1a6c8843d1b2c06fea358c10c75b648042a92",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo",
+      "source": "8c7baf758b4314762b742a81ae5a37e6eae33b57f2abb55049067561679e0e1f",
+      "contract": "913d868440b812a55d24f5295bfc264669683f464cb2ea9917240a3b5bf02133",
+      "protected": "36a40f91aa14ea5a032ce3310f354f7360ab81bf5d99389052b2a319998368b8",
+      "locales": []
+    },
+    {
+      "id": "account.cancel.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte",
+      "source": "f9944a0782ca0f52d481df43ebb368adb09d4ce4b9d9f30a9847106a9d1e4226",
+      "contract": "8f47ec4fa27d06c8662ccfd51898ee81c430c66f2f3cdcb5b6f903caf2b5a5ba",
+      "protected": "36a40f91aa14ea5a032ce3310f354f7360ab81bf5d99389052b2a319998368b8",
       "locales": []
     },
     {
@@ -13851,6 +13935,20 @@
       "locales": []
     },
     {
+      "id": "account.checkout.end",
+      "source": "9f8ee382bc1f3c073595bc1e1c92afc62cbe3a4be8b480a774826c439f2fd379",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "4f998a3131e648d022414a1db2ddee1a9306ccf3227833b10ef3661ad37c585d",
+      "locales": []
+    },
+    {
+      "id": "account.checkout.endaway",
+      "source": "904cae4890ede8948a2ff0c940d559949b646c368296fd12bedadbb180e5e01f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "6e80c7d49e33cb6ab5666ab009097b7c384012cb30a8b490a1d01e7bfb6c4438",
+      "locales": []
+    },
+    {
       "id": "account.checkout.howtoenditsigninatservicessolstoneappandusecan",
       "source": "a3da8ddf52060e9a60c8c3ca1283d08297106e037f44b67d5bfeadf4c3347d7f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -13862,6 +13960,20 @@
       "source": "51f09a0b5ceef22c31ad47092f638c0e968c51fe296b65212ab88ea724bde6b1",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "338b37a3d4f20c8bdbd9b3dfedff15df9a297742c7f2216893ce614c5773a889",
+      "locales": []
+    },
+    {
+      "id": "account.checkout.mailcancel",
+      "source": "b1956aae6985af03e0a2b5d15b44c20dcf962dbce365b0c3ddeeab82ae39f0e2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "074bc223bc8ad874d5ada8a342b93e905ea38f7b189cc7069c1948aed39541d1",
+      "locales": []
+    },
+    {
+      "id": "account.checkout.mailwithdraw",
+      "source": "20633431b6d4f8c3e8c09b46f036fef1c3a15a14970c3fc4c089193443f013c7",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "4d036c19bd429e7f3b0edeead0afc1d624be1a440febde660b92ed9133baa919",
       "locales": []
     },
     {
@@ -13958,6 +14070,13 @@
       "locales": []
     },
     {
+      "id": "account.checkout.renewal",
+      "source": "648fdef94b72ecdaa09ba7290bfc8988e823117aa8a23106522423b9b39f8272",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "be7965466f5a85c478bc0d5d539a27bedea78a5d39b22501d0a63fb62825f8e7",
+      "locales": []
+    },
+    {
       "id": "account.checkout.renewalremindersannual60to70daysandagain35to40",
       "source": "b7ef447fa3ed65d37024036b86d7f6a214e6bd4731e95451b434e4188145e5f5",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -13990,6 +14109,13 @@
       "source": "e628f89b666240f54fe236b6ff730e2d60057cf86bfb48bae8bd7edc13b81719",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "88badf966d8edb850dab241f62bc080cb17b93608b42161e81033e7b7723a04a",
+      "locales": []
+    },
+    {
+      "id": "account.checkout.withdraw",
+      "source": "f819600244c6235ebd3513e62b693d33cc6cabe723ffcd908aee57b375dfb2c9",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "b4aedd901f96be20a120588651e9c8e6d17a103f7472fa596f0830de63ce43d1",
       "locales": []
     },
     {

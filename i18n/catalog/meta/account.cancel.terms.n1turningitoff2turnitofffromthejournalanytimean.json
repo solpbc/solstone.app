@@ -1,0 +1,43 @@
+{
+  "description": "Services portal.",
+  "context": "Subscription wording. Preserve the button and formatting slots.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 2440,
+  "source_revision": "4a936d938303580ac860687a9683f542b1d49fc557e4ae8198f9780b5d649196",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    },
+    {
+      "name": "slot-3",
+      "kind": "flag",
+      "value": "[3]"
+    },
+    {
+      "name": "slot-4",
+      "kind": "flag",
+      "value": "[4]"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "{{cancel}}"
+    }
+  ]
+}

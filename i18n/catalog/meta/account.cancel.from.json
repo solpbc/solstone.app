@@ -1,0 +1,16 @@
+{
+  "description": "Services portal.",
+  "context": "Subscription wording. Preserve the button and formatting slots.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "512139617df2e042d1f90d983518dcbf1308ba7a4a90cf9b8de491fbdc1d4e55",
+  "risk": "legal",
+  "auto_merge": false
+}

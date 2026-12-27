@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { checkPolicy, handleRules } from './handles.mjs';
-import { termsLocales, withdrawalLocales } from './terms.mjs';
+import { contractLocales, termsLocales, withdrawalLocales } from './terms.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const generated = join(root, 'generated');
@@ -84,9 +84,12 @@ function regenerate(channel = null) {
     for (const { locale, have, need } of withdrawal.partial) {
       console.warn(`${locale} has ${have} of ${need} withdrawal messages: that step will be English.`);
     }
+    const { cancel, checkout } = contractLocales(ir, terms.complete, withdrawal.complete);
     writeFileSync(join(next, 'terms-locales.mjs'),
       `export const TERMS_LOCALES = Object.freeze(${JSON.stringify(terms.complete)});\n`
-      + `export const WITHDRAWAL_LOCALES = Object.freeze(${JSON.stringify(withdrawal.complete)});\n`);
+      + `export const WITHDRAWAL_LOCALES = Object.freeze(${JSON.stringify(withdrawal.complete)});\n`
+      + `export const CANCEL_LOCALES = Object.freeze(${JSON.stringify(cancel)});\n`
+      + `export const CHECKOUT_LOCALES = Object.freeze(${JSON.stringify(checkout)});\n`);
     if (targetChannel === 'production') writeFileSync(labels, handleRules(ir, pin.bundles.account));
     const previous = join(staging, 'previous');
     if (existsSync(generated)) renameSync(generated, previous);

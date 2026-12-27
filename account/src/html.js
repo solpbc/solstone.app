@@ -1,5 +1,6 @@
 import {
   accountLocale,
+  cancelLocale, checkoutLocale, contractLabels, contractService, englishNoticeId, fillLabels, withCancel, withCheckout,
   appendExplicitLang,
   attrText,
   countText,
@@ -40,7 +41,7 @@ import { landingJs } from './inline/passkey-landing.js';
 import { clearSupportDraftJs, supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
 import { SPP_SERVICE_PATH } from './spp-service.js';
-import { KEY_FACTS_PAGE_HEADING, keyFactsLines, keyFactsPlanLines, keyFactsSharedLines } from './rules-words.js';
+import { keyFactsLines, keyFactsPlanLines, keyFactsSharedLines } from './rules-words.js';
 import { lastServiceSeconds, formatMomentUtc, withdrawalDate, withdrawalInterval, withdrawalService } from './withdrawal-rules.js';
 
 // The cancel function's path, as cancel-contract.js serves it.
@@ -90,11 +91,7 @@ function brandbar() {
 }
 
 // What is still in English. Where the Terms are translated, the line stops naming them.
-const englishNoticeText = () => htmlText(withdrawalLocale() !== SOURCE_LOCALE
-  ? 'account.portal.english.notice.withwithdrawal'
-  : termsTranslated()
-  ? 'account.portal.english.notice.withterms'
-  : 'account.portal.english.notice').replace('support.solstone.app', () => {
+const englishNoticeText = () => htmlText(englishNoticeId()).replace('support.solstone.app', () => {
     const lang = explicitLocaleSlug();
     return `<a href="https://support.solstone.app/${lang ? '?lang=' + escAttr(lang) : ''}">support.solstone.app</a>`;
   });
@@ -470,21 +467,25 @@ function restorePolicyFooter(policyAnchor) {
 // start-now box, then one button that allows the request and opens Stripe. The key facts, the plan
 // terms and every box are always in view, never behind an expander.
 // A form that comes back keeps the plan that was picked.
+const checkoutText = (id) => withCheckout(() => t(id));
+const checkoutLang = () => htmlLang(checkoutLocale());
+const paymentLanguage = () => accountLocale() === checkoutLocale() ? '' : ` lang="${checkoutLang()}"`;
+
 function turnOnPayment({ rows, service, planTerms = '', problem = '', chosen = '', emailNote = '' }) {
   const several = rows.length > 1;
   const picked = rows.find((r) => r.plan === chosen) ?? rows[0];
-  const notice = problem === 'start_now' ? t('account.withdrawal.tickstartmyservicenowcontinue')
+  const notice = problem === 'start_now' ? checkoutText('account.withdrawal.tickstartmyservicenowcontinue')
     : problem === 'plan' ? t('account.billing.chooseyearlyormonthlybilling') : '';
   const chooser = several ? `<fieldset class="plans">
     <legend>${htmlText('account.pay.chooseaplan')}</legend>
     ${rows.map((r) => `<label><input type="radio" name="plan" id="plan-${escAttr(r.plan)}" value="${escAttr(r.plan)}" required${r === picked ? ' checked' : ''}><span>${planPrice(r)}</span></label>`).join('\n    ')}
   </fieldset>` : `<input type="hidden" name="plan" value="${escAttr(rows[0].plan)}">`;
   return `<div class="card pay" data-turn-on-payment>
-    ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
+    ${notice ? `<p class="notice"${problem === 'start_now' && accountLocale() !== checkoutLocale() ? ` lang="${checkoutLang()}"` : ''}>${esc(notice)}</p>` : ''}
     ${chooser}
-    ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
-    <section class="facts" data-key-info lang="en">
-      <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
+    ${planTerms ? `<p class="disclosure" data-plan-terms${accountLocale() === checkoutLocale() ? '' : ` lang="${checkoutLang()}"`}>${esc(planTerms)}</p>` : ''}
+    <section class="facts" data-key-info lang="${checkoutLang()}">
+      <h2>${esc(checkoutText('account.checkout.beforeyousubscribethekeyfacts'))}</h2>
       ${keyFactsBody(rows, service, { onServicePage: false })}
     </section>
     ${startNowField()}
@@ -793,7 +794,7 @@ ${payment ? `${turnOnPrice(SPB_PLANS)}<p class="disclosure">${guidance('backup')
       <button class="btn secondary" name="action" value="cancel" type="submit">${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPB_PLANS, service: enT('account.services.encryptedbackup3'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailbackup') : '' }) : ''}
+${payment ? turnOnPayment({ rows: SPB_PLANS, service: withCheckout(() => contractService('spb_hosted')), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailbackup') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: true, policyAnchor: 'encrypted-backup' })}`,
   });
@@ -950,7 +951,7 @@ ${payment ? `${turnOnPrice(SPP_PLANS)}${buyer ? signInFirst(buyer.signInHref, t(
       <button class="btn secondary" name="action" value="cancel" type="submit" formnovalidate>${htmlText('account.services.cancel')}</button>
     </div>`}
 </div>
-${payment ? turnOnPayment({ rows: SPP_PLANS, service: enT('account.services.confidentialprocessing2'), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
+${payment ? turnOnPayment({ rows: SPP_PLANS, service: withCheckout(() => contractService('spp_hosted')), ...payment, emailNote: buyer ? htmlText('account.pay.useanemailyoucanopen') : '' }) : ''}
 </form>
 ${turnOnFooter({ paid: onSale, policyAnchor: 'confidential-processing' })}`,
   });
@@ -1438,9 +1439,9 @@ ${withdrawalDoor(withdrawal)}
     content: `<p class="lead">${htmlText('account.services.solpbcrunsblindrelaysoyour')}</p>
 <div class="card">
   <p>${htmlText('account.services.youneverhavetopayusonyourownnetworksamewifiory')}</p>
-  ${checkoutGroup({ csrf, service: enT('account.services.privatenetwork2'), startNowBox, keyInfo, rows: [
-    { plan: 'annual', unitAmount: 2000, buttonText: t('account.services.payyearly'), primary: true },
-    { plan: 'monthly', unitAmount: 249, buttonText: t('account.services.paymonthly'), primary: false },
+  ${checkoutGroup({ csrf, service: withCheckout(() => contractService('spl_hosted')), startNowBox, keyInfo, rows: [
+    { plan: 'annual', unitAmount: 2000, buttonText: checkoutText('account.services.payyearly'), primary: true },
+    { plan: 'monthly', unitAmount: 249, buttonText: checkoutText('account.services.paymonthly'), primary: false },
   ] })}
   <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripe')} <a href="/terms">${htmlText('account.services.terms3')}</a></p>
 </div>`,
@@ -1676,7 +1677,7 @@ ${lapsedBackupsSection}
 <div class="card">
   <p>${htmlText('account.services.turnonencryptedbackup2')}</p>
   <p class="disclosure">${guidance('backup')}</p>
-  ${checkoutGroup({ csrf, service: enT('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
+  ${checkoutGroup({ csrf, service: withCheckout(() => contractService('spb_hosted')), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
   <p class="disclosure">${termsText('account.services.taxincludedbilledsecurelythroughstripebypaying.v2', ['<a href="/terms">', '</a>'])}</p>
 </div>
 ${restoreCheckout || lapsedNotice ? '' : `<p class="disclosure" style="margin-top:24px" data-backup-retention="paid">${htmlText('account.services.backupretentionpaid')} ${howAndTerms}</p>`}`,
@@ -1931,7 +1932,7 @@ export function renderBackupEraseStatusPage({
     } else {
       reminder = remainingActiveBackups > 0
         ? t('account.backuperase.billingstillonpaidothersleft')
-        : t('account.backuperase.billingstillonpaidnoneleft');
+        : cancelQuote('account.backuperase.billingstillonpaidnoneleft');
     }
   }
   const proofLabel = backupProofMethodLabel(receipt.method);
@@ -2007,8 +2008,8 @@ const SPP_PLANS = [{ plan: 'annual', unitAmount: 9600 }, { plan: 'monthly', unit
 const SPB_PLANS = [{ plan: 'annual', unitAmount: 4800 }, { plan: 'monthly', unitAmount: 499 }];
 // The service page's two rows, yearly first.
 const planRows = (plans) => plans.map((plan) => (plan.plan === 'annual'
-  ? { ...plan, buttonText: t('account.services.payyearly'), primary: true }
-  : { ...plan, buttonText: t('account.services.paymonthly'), primary: false }));
+  ? { ...plan, buttonText: checkoutText('account.services.payyearly'), primary: true }
+  : { ...plan, buttonText: checkoutText('account.services.paymonthly'), primary: false }));
 
 export function renderServicesSme({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, journalUpdateNotice = false }) {
   const flashes = smeBillingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, 'solstone.me');
@@ -2096,7 +2097,7 @@ ${withdrawalDoor(withdrawal)}
     <p><strong>${esc(planTitle(SME_PLAN))}</strong></p>
     ${keyInfo ? keyInformation([SME_PLAN], 'solstone.me') : ''}${startNowBox ? startNowField() : ''}
     <div class="btn-row" style="margin-top:16px">
-      <button class="btn primary" type="submit">${htmlText('account.services.payyearly')}</button>
+      <button class="btn primary" type="submit"${paymentLanguage()}>${esc(checkoutText('account.services.payyearly'))}</button>
     </div>
   </form>
   <p class="disclosure">${termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>'])}</p>
@@ -2247,8 +2248,8 @@ ${withdrawalDoor(withdrawal)}
     content: `<p class="lead">${htmlText('account.services.confidentialprocessingsends2')} <a href="/confidential-processing/data">${htmlText('account.services.yourthinkingoffyourdevice2')}</a>${htmlText('account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2')}</p>
 <div class="card">
   <p>${htmlText('account.services.turnonconfidentialprocessing2')}</p>
-  ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
-  ${checkoutGroup({ csrf, service: enT('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
+  ${planTerms ? `<p class="disclosure" data-plan-terms${accountLocale() === checkoutLocale() ? '' : ` lang="${checkoutLang()}"`}>${esc(planTerms)}</p>` : ''}
+  ${checkoutGroup({ csrf, service: withCheckout(() => contractService('spp_hosted')), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
   <p class="disclosure">${esc(sppOneJournal())} ${termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>'])}</p>
 </div>
 <p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
@@ -3017,7 +3018,7 @@ export function closeTimingLine() {
 // What closing does to a paid subscription: before the subscription rules, and under them, where a
 // renewed annual year's whole months left are refunded and the cancel is "cancel contracts here".
 const closePaidLine = () => t('account.deletion.ifyoupayforservicenothingrenews');
-const closePaidLineRules = () => t('account.deletion.ifyoupayforaservicenothingrenewswhileyoursigni');
+const closePaidLineRules = () => cancelQuote('account.deletion.ifyoupayforaservicenothingrenewswhileyoursigni');
 
 export function renderDeletionPage({ menu, error = '', status = '', rulesOn = false }) {
   return layout({
@@ -3712,7 +3713,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
   <li>${termsText('account.terms.n1nothinghereisrequired2thesolstonesoftwareruns', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.yourjournalisalwaysprivateonlyyoursand1nothing', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1youcanalwaysturnaserviceoffandwhatsolpbcrunsf', ["<strong>", "</strong>"])}</li>
-  <li>${termsText('account.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa', ["<strong>", "</strong>", "<em>", "</em>", "<strong>", "</strong>"])}</li>
+  <li>${termsText(cancelVariant('account.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa'), ["<strong>", "</strong>", "<em>", "</em>", "<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1ifyoustoppayingforencryptedbackupwekeeptheenc', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1whatweholdissmallnamedandmostlyyourstoseeexpo', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1weneverselllicensesublicenseorleaseyourdataan', ["<strong>", "</strong>", "<a href=\"https://solpbc.org/articles\">", "</a>"])}</li>
@@ -3748,7 +3749,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
   <li>${termsText('account.terms.n1yoursubscriptionrenewsautomatically2attheendo', ["<strong>", "</strong>", "<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1arenewalisneverasurprise2onanannualplanweemai', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1wetellyoubeforeapricechanges2apricechangeisam', ["<strong>", "</strong>"])}</li>
-  <li>${termsText('account.terms.n1cancelanytimewithnomorestepsthanittooktosubsc', ["<strong>", "</strong>", "<em>", "</em>", "<em>", "</em>"])}</li>
+  <li>${termsText(cancelVariant('account.terms.n1cancelanytimewithnomorestepsthanittooktosubsc'), ["<strong>", "</strong>", "<em>", "</em>", "<em>", "</em>"])}</li>
   <li id="withdrawal">${termsText(withdrawalLocale() !== SOURCE_LOCALE ? 'account.withdrawal.terms' : 'account.terms.n1youcanwithdrawwithin14daysforafullrefundwhere', ["<strong>", "</strong>", "<em>", "</em>"])}</li>
   <li>${termsText('account.terms.n1whenacanceltakeseffect2onamonthlyplanandinthe', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1nothingonyourdevicesislostwhenaservicestopswi', ["<strong>", "</strong>"])}</li>
@@ -3787,7 +3788,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
 <ul>
   <li>${termsText('account.terms.n1itstopstheservicesonyoursigninassoonasyouconf', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1youhave72hourstochangeyourmind2keepyoursignin', ["<strong>", "</strong>"])}</li>
-  <li>${termsText('account.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev', ["<strong>", "</strong>", "<em>", "</em>"])}</li>
+  <li>${termsText(cancelVariant('account.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev'), ["<strong>", "</strong>", "<em>", "</em>"])}</li>
   <li>${termsText('account.terms.hostedbackupclosureschedule', ["<strong>", "</strong>", "<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1somethingsoutlastitandtheprivacypolicynamesth', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1itnevertouches2yourjournalonyourdevicesyourde', ["<strong>", "</strong>"])}</li>
@@ -3846,7 +3847,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
 <p>${termsText('account.terms.n1speech2whentheaudioswitchisonyourjournal', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1youruseismeteredinsidethecontainer2theservice', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1accessandwhatyourplanincludes2accessisbysubsc', ["<strong>", "</strong>"])}</p>
-<p>${termsText('account.terms.n1turningitoff2turnitofffromthejournalanytimean', ["<strong>", "</strong>", "<em>", "</em>"])}</p>
+<p>${termsText(cancelVariant('account.terms.n1turningitoff2turnitofffromthejournalanytimean'), ["<strong>", "</strong>", "<em>", "</em>"])}</p>
 <p>${termsText('account.terms.n1whenitstops2cancelorletitlapseandconfidential', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1whatwekeep2runningthisserviceinvolvesafewdiff', ["<strong>", "</strong>"])}</p>
 <ul>
@@ -3867,7 +3868,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
 <p>${termsText('account.terms.n1whateachagentmayseeisyourstosetandwerenotinit', ["<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1theagentisyoursandthecompanybehinditisntours2', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1whatthisrelayandourcontrolplanehandleandwhatw', ["<strong>", "</strong>", "<strong>", "</strong>", "<a href=\"https://solpbc.org/privacy#solstone-me\">", "</a>"])}</p>
-<p>${termsText('account.terms.n1turningitoffandhowquicklythattakeseffect2turn', ["<strong>", "</strong>", "<em>", "</em>"])}</p>
+<p>${termsText(cancelVariant('account.terms.n1turningitoffandhowquicklythattakeseffect2turn'), ["<strong>", "</strong>", "<em>", "</em>"])}</p>
 <p>${termsText('account.terms.n1ajournalthatisntreachableisordinary2yourjourn', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1fairusespecifically2thisisforyourownagentsrea', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1whenitstops2cancelorletitlapseandthesolstonem', ["<strong>", "</strong>"])}</p>
@@ -4007,7 +4008,7 @@ function billingCheckoutRow({ csrf, plan, title, buttonText, primary, action = '
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="plan" value="${escAttr(plan)}">
     ${restoreIntent ? '<input type="hidden" name="intent" value="restore">' : ''}
-    <button class="${buttonClass}" type="submit">${esc(buttonText)}</button>
+    <button class="${buttonClass}" type="submit"${paymentLanguage()}>${esc(buttonText)}</button>
   </form></div>
 </div>`;
 }
@@ -4036,30 +4037,37 @@ function keyFactsList(lines) {
 // Every plan's facts, then the lines no plan changes.
 // "how to end it" names a button on the service page, so any other page says where that is.
 function keyFactsBody(rows, service, { onServicePage = true } = {}) {
-  // The key facts are English in every language, so their prices are too.
-  const planValues = (r) => english(() => ({
+  const labels = contractLabels();
+  // The plan picker and its price heading already use the page language.
+  const lang = accountLocale() === checkoutLocale() ? '' : ` lang="${htmlLang()}"`;
+  const titled = rows.map((row) => ({ ...row, title: planTitle(row), lang }));
+  return withCheckout(() => checkoutFacts(titled, service, onServicePage, labels));
+}
+
+function checkoutFacts(rows, service, onServicePage, labels) {
+  const planValues = (r) => ({
     service,
     price: formatPlanPrice(r),
     monthly_equivalent: formatPlanPrice({ unitAmount: Math.round(r.unitAmount / 12) }),
-  }));
+  });
   const interval = (r) => (r.plan === 'annual' ? 'year' : 'month');
   return rows.length === 1
     ? `<div data-key-info-plan="${escAttr(rows[0].plan)}">
-      ${keyFactsList(keyFactsLines({ interval: interval(rows[0]), values: planValues(rows[0]), onServicePage }))}
+      ${keyFactsList(keyFactsLines({ interval: interval(rows[0]), values: planValues(rows[0]), onServicePage, labels }))}
     </div>`
     : `${rows.map((r) => `<div data-key-info-plan="${escAttr(r.plan)}">
-      <p><strong>${esc(planTitle(r))}</strong></p>
+      <p${r.lang}><strong>${esc(r.title)}</strong></p>
       ${keyFactsList(keyFactsPlanLines({ interval: interval(r), values: planValues(r) }))}
     </div>`).join('\n    ')}
     <hr>
     <div data-key-info-shared>
-      ${keyFactsList(keyFactsSharedLines({ values: { service }, onServicePage }))}
+      ${keyFactsList(keyFactsSharedLines({ values: { service }, onServicePage, labels }))}
     </div>`;
 }
 
 function keyInformation(rows, service) {
-  return `<section class="card" data-key-info lang="en" style="margin:0 0 16px">
-    <h2>${esc(KEY_FACTS_PAGE_HEADING)}</h2>
+  return `<section class="card" data-key-info lang="${checkoutLang()}" style="margin:0 0 16px">
+    <h2>${esc(checkoutText('account.checkout.beforeyousubscribethekeyfacts'))}</h2>
     ${keyFactsBody(rows, service)}
   </section>
     `;
@@ -4099,7 +4107,7 @@ function checkoutGroup({ csrf, rows, service, startNowBox = false, keyInfo = fal
   <div class="body">
     <div class="title">${esc(planTitle(r))}</div>
   </div>
-  <div class="trail"><button class="${r.primary ? 'btn primary' : 'btn secondary'}" type="submit" name="plan" value="${escAttr(r.plan)}">${esc(r.buttonText)}</button></div>
+  <div class="trail"><button class="${r.primary ? 'btn primary' : 'btn secondary'}" type="submit" name="plan" value="${escAttr(r.plan)}"${paymentLanguage()}>${esc(r.buttonText)}</button></div>
 </div>`).join('\n    ')}
     </div>
   </form>`;
@@ -4107,13 +4115,10 @@ function checkoutGroup({ csrf, rows, service, startNowBox = false, keyInfo = fal
 
 const withdrawalLang = () => htmlLang(withdrawalLocale());
 
-const START_NOW_LEAD = enT('account.portal.startmyservicenow');
-const START_NOW_BODY = enT('account.portal.imaskingsolpbcstartthis');
-
 function startNowField() {
-  return `<label class="ack" lang="en">
+  return `<label class="ack" lang="${checkoutLang()}">
       <input type="checkbox" name="start_now" value="yes" required>
-      <span><strong>${esc(START_NOW_LEAD)}</strong> ${esc(START_NOW_BODY)}</span>
+      <span><strong>${esc(checkoutText('account.portal.startmyservicenow'))}</strong> ${esc(checkoutText('account.portal.imaskingsolpbcstartthis'))}</span>
     </label>`;
 }
 
@@ -4138,7 +4143,7 @@ function withdrawalDoor(withdrawal, { serviceName = '', service = '' } = {}) {
 // annual year with the subscription rules on.
 function withdrawalFlashMessages(flash, serviceName) {
   const checkout = flash.checkout === 'start_now'
-    ? `<p class="notice" lang="en">${esc(enT('account.withdrawal.tickstartmyservicenowcontinue'))}</p>`
+    ? `<p class="notice" lang="${checkoutLang()}">${esc(checkoutText('account.withdrawal.tickstartmyservicenowcontinue'))}</p>`
     : '';
   if (!flash.withdrawal) return checkout;
   return withWithdrawal(() => {
@@ -4158,6 +4163,7 @@ function withdrawalFlashMessages(flash, serviceName) {
 // `purchasedAt` is when the window opened: the purchase or, in a renewed annual year, when the
 // renewal was paid, and then `boughtAt` is the purchase.
 export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submittedAt = null, purchasedAt = null, renewed = false, boughtAt = null, monthsLeft = 0, ruleShown = false, plan = null, statement = '' }) {
+  const quote = withdrawalQuote();
   const { title, backLabel, content } = withWithdrawal(() => {
     const service = withdrawalService(def.service);
     const title = t('account.withdrawal.withdrawfromyoursubscription2', { service });
@@ -4176,7 +4182,7 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
     } else if (state === 'closed' && renewed) {
       // With no whole month left to refund, the refund clause drops, as every refund line does.
       const refund = monthsLeft > 0 ? t('account.withdrawal.andwerefundthewholemonthsleft') : '';
-      const closed = t('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service, date: withdrawalDate(purchasedAt), refund });
+      const closed = quote('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service, date: withdrawalDate(purchasedAt), refund });
       inner = `<p class="lead">${esc(closed)}</p>`;
     } else if (state === 'closed') {
       inner = `<p class="lead">${esc(t('account.withdrawal.the14daystowithdrawfromthissubscriptionboughto', { service, date: withdrawalDate(purchasedAt) }))}</p>`;
@@ -4219,43 +4225,43 @@ ${content}</div>`,
 
 // The cancel function's link, its page, its summary and its done page, in the approved wording.
 // Nothing here renders while the subscription rules are off. The values arrive formatted.
-export const CANCEL_CONTRACT_LABEL = enT('account.cancel.cancelcontractshere');
-export const CANCEL_NOW_LABEL = enT('account.cancel.cancelnow');
-const monthsWord = (months) => (months === 1 ? enT('account.portal.month') : enT('account.portal.months'));
+const cancelText = (id, values) => withCancel(() => t(id, values));
+const cancelLang = () => htmlLang(cancelLocale());
+const monthsWord = (months) => (months === 1 ? cancelText('account.portal.month') : cancelText('account.portal.months'));
 const CANCEL_WORDS = {
-  title: (service) => enT('account.portal.cancelyoursubscription', { service }),
-  signedInAs: (email) => enT('account.portal.signedinas', { email }),
-  subscription: (v) => enT('account.portal.subscriptioneveryboughton', { serviceName: v.serviceName, price: v.price, interval: v.interval, purchaseDate: v.purchaseDate }),
-  name: enT('account.portal.yournameoptionalitgoesonlyintoyourconfirmation'),
-  typeCancel: enT('account.portal.cancel'),
-  typeCause: enT('account.portal.cancelforaseriousreasonsuchassomethingwedidwro'),
-  reason: enT('account.portal.tellusthereason'),
-  earliest: (date) => enT('account.portal.itendsontheearliestitcan', { date }),
-  earliestCause: (date) => enT('account.portal.itendsontheearliestanordinarycancelcan', { date }),
-  yearEnd: (date) => enT('account.portal.attheendofthisplanyear', { date }),
-  today: enT('account.portal.today'),
-  keepsFirst: (service) => enT('account.portal.keepsworkinguntilthentheendoftheperiodyouvepai', { service }),
-  keepsRenewed: (service, months, amount) => enT('account.portal.keepsworkinguntilthenandwerefundwholethesamewa', { service, months, monthsLabel: monthsWord(months), amount }),
-  endsToday: enT('account.portal.itendstodaywellansweryourreasonandwhetherweref'),
-  endsTodayRefund: (amount) => enT('account.portal.werefundthewholemonthslefteitherway', { amount }),
-  next: enT('account.portal.cancelcontinue'),
+  title: (service) => cancelText('account.portal.cancelyoursubscription', { service }),
+  signedInAs: (email) => cancelText('account.portal.signedinas', { email }),
+  subscription: (v) => cancelText('account.portal.subscriptioneveryboughton', { serviceName: v.serviceName, price: v.price, interval: v.interval, purchaseDate: v.purchaseDate }),
+  get name() { return cancelText('account.portal.yournameoptionalitgoesonlyintoyourconfirmation'); },
+  get typeCancel() { return cancelText('account.portal.cancel'); },
+  get typeCause() { return cancelText('account.portal.cancelforaseriousreasonsuchassomethingwedidwro'); },
+  get reason() { return cancelText('account.portal.tellusthereason'); },
+  earliest: (date) => cancelText('account.portal.itendsontheearliestitcan', { date }),
+  earliestCause: (date) => cancelText('account.portal.itendsontheearliestanordinarycancelcan', { date }),
+  yearEnd: (date) => cancelText('account.portal.attheendofthisplanyear', { date }),
+  get today() { return cancelText('account.portal.today'); },
+  keepsFirst: (service) => cancelText('account.portal.keepsworkinguntilthentheendoftheperiodyouvepai', { service }),
+  keepsRenewed: (service, months, amount) => cancelText('account.portal.keepsworkinguntilthenandwerefundwholethesamewa', { service, months, monthsLabel: monthsWord(months), amount }),
+  get endsToday() { return cancelText('account.portal.itendstodaywellansweryourreasonandwhetherweref'); },
+  endsTodayRefund: (amount) => cancelText('account.portal.werefundthewholemonthslefteitherway', { amount }),
+  get next() { return cancelText('account.portal.cancelcontinue'); },
   summary: (d) => [
-    enT('account.portal.yourecancelingevery', { serviceName: d.serviceName, price: d.price, interval: d.interval }),
-    d.reason != null ? enT('account.portal.foraseriousreason', { reason: d.reason }) : '',
-    enT('account.portal.itendson', { endDate: d.endDate }),
-    d.refund ? enT('account.portal.werefund', { refund: d.refund }) : '',
-    enT('account.portal.wellsendtheconfirmationto', { email: d.email }),
+    cancelText('account.portal.yourecancelingevery', { serviceName: d.serviceName, price: d.price, interval: d.interval }),
+    d.reason != null ? cancelText('account.portal.foraseriousreason', { reason: d.reason }) : '',
+    cancelText('account.portal.itendson', { endDate: d.endDate }),
+    d.refund ? cancelText('account.portal.werefund', { refund: d.refund }) : '',
+    cancelText('account.portal.wellsendtheconfirmationto', { email: d.email }),
   ].filter(Boolean).join(' '),
-  back: enT('account.portal.back'),
-  received: (moment) => enT('account.portal.wereceivedyourcancellationon', { moment }),
-  emailed: enT('account.portal.weveemailedyouacopy'),
-  save: enT('account.portal.savethispage'),
+  get back() { return cancelText('account.portal.back'); },
+  received: (moment) => cancelText('account.portal.wereceivedyourcancellationon', { moment }),
+  get emailed() { return cancelText('account.portal.weveemailedyouacopy'); },
+  get save() { return cancelText('account.portal.savethispage'); },
   // Not in the approved wording: the dark build's short states for a page that can't offer the
   // cancel, kept as they were for review before the switch turns on.
-  noEmail: enT('account.cancel.thissigninhasnoemailaddressto'),
-  pending: (service, date) => enT('account.cancel.alreadysettoendon', { service, date }),
-  unavailable: (service) => enT('account.cancel.itsdetailsdidntload', { service }),
-  unavailableError: enT('account.cancel.yoursubscriptiondetailsdidntloadtryagain'),
+  get noEmail() { return cancelText('account.cancel.thissigninhasnoemailaddressto'); },
+  pending: (service, date) => cancelText('account.cancel.alreadysettoendon', { service, date }),
+  unavailable: (service) => cancelText('account.cancel.itsdetailsdidntload', { service }),
+  get unavailableError() { return cancelText('account.cancel.yoursubscriptiondetailsdidntloadtryagain'); },
 };
 
 // A cancel for a serious reason opens a support request carrying its type and the summary line.
@@ -4274,7 +4280,7 @@ function keepItOn(rulesCancel, sentence) {
 function cancelContractLink(href, withdrawal = null, serviceName = '') {
   if (!href) return '';
   const pointer = withdrawalPointer(withdrawal, serviceName);
-  return `\n${pointer ? `<p lang="${withdrawalLang()}" class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" lang="en" href="${escAttr(href)}">${esc(CANCEL_CONTRACT_LABEL)}</a></p>`;
+  return `\n${pointer ? `<p lang="${withdrawalLang()}" class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" lang="${cancelLang()}" href="${escAttr(href)}">${esc(contractLabels().cancel)}</a></p>`;
 }
 
 // The billing page's own "cancel contracts here" for one paid service, with its pointer.
@@ -4287,20 +4293,33 @@ function billingCancelContract(entry) {
   const pointer = withdrawalPointer(entry.withdrawal, contractName(entry));
   return `<div class="card" style="margin-top:16px">
   <h2>${esc(entry.name)}</h2>
-  ${pointer ? `<p lang="${withdrawalLang()}">${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" lang="en" href="${escAttr(entry.cancelContract)}">${esc(CANCEL_CONTRACT_LABEL)}</a>
+  ${pointer ? `<p lang="${withdrawalLang()}">${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" lang="${cancelLang()}" href="${escAttr(entry.cancelContract)}">${esc(contractLabels().cancel)}</a>
 </div>`;
 }
 
 // Inside a withdrawal window, what each of the two routes does: the door, and the cancel.
+// The alternate paragraphs omit explanations about a button being in English.
+const cancelVariant = (id) => cancelLocale() === SOURCE_LOCALE ? id : id.replace('account.', 'account.cancel.');
+function cancelQuote(id, values) {
+  return fillLabels(t(cancelVariant(id), values), contractLabels());
+}
+
+function withdrawalQuote() {
+  const labels = contractLabels();
+  const translated = cancelLocale() !== SOURCE_LOCALE;
+  return (id, values) => fillLabels(t(translated ? id.replace('account.', 'account.cancel.') : id, values), labels);
+}
+
 function withdrawalPointer(withdrawal, serviceName) {
+  const quote = withdrawalQuote();
   if (withdrawal?.purchasedAt == null || !serviceName || withdrawal.cancelPending) return '';
   return withWithdrawal(() => {
     const date = withdrawalDate(withdrawal.purchasedAt);
     if (!withdrawal.renewed) {
-      return t('account.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte', { date, serviceName });
+      return quote('account.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte', { date, serviceName });
     }
     if (!Number.isInteger(withdrawal.renewalPaid) || withdrawal.renewalPaid <= 0) return '';
-    return t('account.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo', { date, serviceName, price: formatPlanPrice({ unitAmount: withdrawal.renewalPaid }) });
+    return quote('account.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo', { date, serviceName, price: formatPlanPrice({ unitAmount: withdrawal.renewalPaid }) });
   });
 }
 
@@ -4318,7 +4337,7 @@ function cancelContractPage(menu, title, content, { back = '', notice = '' } = {
   return layout({
     title,
     body: `${topbar(menu)}
-${portalEnglishNotice()}<div lang="en">
+${portalEnglishNotice()}<div lang="${cancelLang()}">
 ${CANCEL_PAGE_STYLE}
 ${back}
 ${notice ? `<p class="notice">${esc(notice)}</p>` : ''}
@@ -4337,22 +4356,23 @@ function cancelBackLink(href) {
 // type of cancel, when it ends, and continue. Or, when it can't be offered, why.
 export function renderCancelContract({ menu, csrf, primaryEmail, choice, view = null, input = {}, focusReason = false, error = '' }) {
   const def = choice.def;
-  const page = (content) => cancelContractPage(menu, CANCEL_WORDS.title(def.name), content, {
+  const name = withCancel(() => contractService(def.service)) ?? def.name;
+  const page = (content) => cancelContractPage(menu, CANCEL_WORDS.title(name), content, {
     back: cancelBackLink(def.path),
     notice: error === 'unavailable' ? CANCEL_WORDS.unavailableError : '',
   });
   if (!primaryEmail) return page(`<p class="lead">${esc(CANCEL_WORDS.noEmail)}</p>`);
   if (!choice.offered) {
     return page(`<div class="card">
-  <p>${esc(choice.unavailable ? CANCEL_WORDS.unavailable(def.name) : CANCEL_WORDS.pending(def.name, choice.endDate))}</p>
+  <p>${esc(choice.unavailable ? CANCEL_WORDS.unavailable(name) : CANCEL_WORDS.pending(name, choice.endDate))}</p>
 </div>`);
   }
   const cause = input.type === 'cause';
   const end = cause && input.end === 'today' && !view.earliestToday ? 'today' : (view.yearEndDate && input.end === 'period_end' ? 'period_end' : 'earliest');
   const radio = (value, extra = '') => `<input type="radio" name="end" value="${value}"${end === value ? ' checked' : ''}${extra}>`;
   const earliestNote = view.refund
-    ? CANCEL_WORDS.keepsRenewed(def.name, view.refundMonths, view.refund)
-    : (view.earliestIsPeriodEnd ? CANCEL_WORDS.keepsFirst(def.name) : '');
+    ? CANCEL_WORDS.keepsRenewed(name, view.refundMonths, view.refund)
+    : (view.earliestIsPeriodEnd ? CANCEL_WORDS.keepsFirst(name) : '');
   const todayNote = [CANCEL_WORDS.endsToday, view.refund ? CANCEL_WORDS.endsTodayRefund(view.refund) : ''].filter(Boolean).join(' ');
   return page(`<div class="card">
   <p class="signed-in">${esc(CANCEL_WORDS.signedInAs(primaryEmail))}</p>
@@ -4411,7 +4431,7 @@ export function renderCancelContractReview({ menu, csrf, statement, input, decla
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="statement" value="${escAttr(statement)}">
     <div class="btn-row" style="margin-top:16px">
-      <button class="btn danger" type="submit">${esc(CANCEL_NOW_LABEL)}</button>
+      <button class="btn danger" type="submit">${esc(contractLabels().confirm)}</button>
     </div>
   </form>
 </div>`, { back });

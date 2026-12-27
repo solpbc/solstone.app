@@ -16,10 +16,11 @@ import {
   pickerLocales,
   resolveAccountLocale,
   resolveRequestLocale,
+  englishNoticeId,
   termsTranslated,
   withRequestLocale,
 } from '../../i18n/account.mjs';
-import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { CANCEL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import worker, { html, redirect } from '../src/index.js';
 import { canonicalJson, decryptEmail, framedHmacSha256Base64Url } from '../src/crypto.js';
 import { signConsentDisclosure, verifyConsentDisclosure } from '../src/enable.js';
@@ -59,7 +60,7 @@ import { FIXED_ALERT_BODY } from '../src/push.js';
 import { renderLegalNotice, renderThanksNote, renderWithdrawalAck } from '../src/renewal-notices.js';
 import { SME_CONSENT_DISCLOSURE_VERSION } from '../src/sme-entitlement.js';
 import { SPP_CONSENT_DISCLOSURE_VERSION } from '../src/spp-entitlement.js';
-import { createCheckoutSession, createPortalSession, CONTRACT_LOCALE } from '../src/stripe.js';
+import { createCheckoutSession, createPortalSession } from '../src/stripe.js';
 import { renderSupportDetail } from '../src/support-html.js';
 import { supportSignInPrompt } from '../src/support.js';
 import { signedInRedirect } from '../src/settings.js';
@@ -572,7 +573,7 @@ describe('AC4: central ?lang= propagation and safe inline selectors', () => {
     expect(matchesAction('/support/REQ_1/close?lang=de')).toBe(false);
   });
 
-  it('propagates ?lang= on Stripe return URLs and passkey step_up_url while keeping CONTRACT_LOCALE=en', async () => {
+  it('propagates ?lang= on Stripe return URLs and passkey step_up_url while using English for English Checkout', async () => {
     const testEnv = makeTestEnv();
     const { calls } = installStripeFetchMock({
       'POST api.stripe.com/v1/checkout/sessions': async () => jsonRes({ id: 'cs_1', url: 'https://checkout.stripe.test/1' }),
@@ -594,10 +595,10 @@ describe('AC4: central ?lang= propagation and safe inline selectors', () => {
         subscriptionId: 'sub_1',
       });
     });
-    expect(calls[0].body.get('locale')).toBe(CONTRACT_LOCALE);
+    expect(calls[0].body.get('locale')).toBe('en');
     expect(calls[0].body.get('success_url')).toBe(`${ORIGIN}/billing/return?status=success&lang=en`);
     expect(calls[0].body.get('cancel_url')).toBe(`${ORIGIN}/billing/return?status=cancel&lang=en`);
-    expect(calls[1].body.get('locale')).toBe(CONTRACT_LOCALE);
+    expect(calls[1].body.get('locale')).toBe('en');
     expect(calls[1].body.get('return_url')).toBe(`${ORIGIN}/billing?lang=en`);
     expect(calls[1].body.get('flow_data[after_completion][redirect][return_url]')).toBe(`${ORIGIN}/billing?lang=en`);
 
@@ -851,7 +852,7 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     const en = runContract('en-US');
     const de = runContract('de');
 
-    expect(de.cancelEmail).toEqual(en.cancelEmail);
+    if (!CANCEL_LOCALES.includes('de')) expect(de.cancelEmail).toEqual(en.cancelEmail);
     expect(de.causeTicket).toEqual(en.causeTicket);
     expect(de.thanks).toEqual(en.thanks);
     expect(de.legalAck).toEqual(en.legalAck);
@@ -860,9 +861,9 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       expect(de.withdrawCard).toBe(en.withdrawCard);
       expect(de.withdrawBack).toBe(en.withdrawBack);
     }
-    expect(de.cancelFormCard).toBe(en.cancelFormCard);
-    expect(de.cancelReviewCard).toBe(en.cancelReviewCard);
-    expect(de.cancelDoneCard).toBe(en.cancelDoneCard);
+    if (!CANCEL_LOCALES.includes('de')) expect(de.cancelFormCard).toBe(en.cancelFormCard);
+    if (!CANCEL_LOCALES.includes('de')) expect(de.cancelReviewCard).toBe(en.cancelReviewCard);
+    if (!CANCEL_LOCALES.includes('de')) expect(de.cancelDoneCard).toBe(en.cancelDoneCard);
     expect(de.pushAlert).toBe(english(() => FIXED_ALERT_BODY));
 
     for (const blob of [
@@ -920,8 +921,7 @@ describe('the services Terms in the reader\'s language', () => {
       text: doc.replace(CONTENTS_SUMMARY, '$1$2'),
       footer: footer.replace(/<\/?a[^>]*>/g, ''),
       full: htmlText('account.portal.english.notice'),
-      withTerms: htmlText(WITHDRAWAL_LOCALES.includes(locale)
-        ? 'account.portal.english.notice.withwithdrawal' : 'account.portal.english.notice.withterms'),
+      withTerms: htmlText(englishNoticeId()),
     };
   });
   const en = read(SOURCE_LOCALE);

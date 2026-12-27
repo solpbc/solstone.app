@@ -1,6 +1,7 @@
-import { appendExplicitLangOrigin, english, explicitLocaleSlug, PORTAL_ORIGIN, requestUrl, t } from '../../i18n/account.mjs';
+import { appendExplicitLangOrigin, contractLabels, english, explicitLocaleSlug, fillLabels, PORTAL_ORIGIN, purchaseLocale, requestUrl, SOURCE_LOCALE, stripeLocale, tPlain as t, withCheckout } from '../../i18n/account.mjs';
 
-import { timingSafeEqual } from './crypto.js';
+import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { hashWithPepper, timingSafeEqual } from './crypto.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 
 export const STRIPE_API_VERSION = '2024-09-30.acacia';
@@ -13,21 +14,26 @@ const CHECKOUT_DISCLOSURE = english(() => t('account.checkout.bypurchasingthisse
 // disclosure above, which stays exactly as it is, and only while the withdrawal door is on.
 export const CHECKOUT_WITHDRAWAL_DISCLOSURE = english(() => t('account.checkout.youcanalsowithdrawforfullrefund'));
 
-// The approved wording under the subscription rules: the renewal disclosure, and the withdrawal
-// disclosure appended to it while the withdrawal door is on.
-const RULES_CHECKOUT_DISCLOSURE = english(() => t('account.checkout.bypurchasingthisserviceyouagreetoenrollinanaut'));
-const RULES_CHECKOUT_WITHDRAWAL_DISCLOSURE = english(() => t('account.checkout.youcanalsowithdrawforafullrefundwhereveryouliv'));
-
-// The one language of every contract surface: Checkout, the billing portal, and receipts.
-export const CONTRACT_LOCALE = 'en';
-
 // Stripe caps custom_text[submit][message] at 1,200 characters.
 export const CHECKOUT_SUBMIT_TEXT_LIMIT = 1200;
 
 export function checkoutDisclosure({ withdrawal = false, rules = false } = {}) {
-  const renewal = rules ? RULES_CHECKOUT_DISCLOSURE : CHECKOUT_DISCLOSURE;
-  if (!withdrawal) return renewal;
-  return `${renewal} ${rules ? RULES_CHECKOUT_WITHDRAWAL_DISCLOSURE : CHECKOUT_WITHDRAWAL_DISCLOSURE}`;
+  if (!rules) return withdrawal ? CHECKOUT_DISCLOSURE + ' ' + CHECKOUT_WITHDRAWAL_DISCLOSURE : CHECKOUT_DISCLOSURE;
+  const labels = contractLabels();
+  return withCheckout(() => {
+    const renewal = t('account.checkout.renewal');
+    return fillLabels(withdrawal ? renewal + ' ' + t('account.checkout.withdraw') : renewal, labels);
+  });
+}
+
+// An invoice or subscription event can precede checkout.session.completed.
+// Read the session for that subscription, never the customer's current preference.
+export async function purchaseLanguage(env, subscription, session) {
+  if (session) return purchaseLocale(session.locale);
+  if (!CHECKOUT_LOCALES.length) return SOURCE_LOCALE;
+  const result = await stripeRequest(env, '/checkout/sessions?subscription=' + encodeURIComponent(subscription), { method: 'GET' });
+  const match = result.data.find((row) => row.subscription === subscription);
+  return purchaseLocale(match?.locale);
 }
 
 // The services a Stripe subscription can be sold as. Checkout stamps one of these on
@@ -66,10 +72,7 @@ export async function createCheckoutSession(env, {
   if (!BILLED_SERVICES.includes(service)) throw new Error('stripe checkout requires a billed service');
   const body = new URLSearchParams();
   body.set('mode', 'subscription');
-  // The contract path is English until a language's legal review exists, whatever the buyer's
-  // browser asks for: Checkout itself, and the customer it creates, whose preferred_locales
-  // decides the language of receipts and invoices.
-  body.set('locale', CONTRACT_LOCALE);
+  body.set('locale', stripeLocale());
   body.set('client_reference_id', guest ? `guest:${guest.id}` : accountId);
   body.set('subscription_data[metadata][service]', service);
   if (guest) body.set('expires_at', String(guest.expiresAt));
@@ -100,7 +103,8 @@ export async function createCheckoutSession(env, {
   return stripeRequest(env, '/checkout/sessions', {
     method: 'POST',
     body,
-    idempotencyKey,
+    // Changing a disclosure, locale or return URL changes the request Stripe deduplicates.
+    idempotencyKey: idempotencyKey + '-' + await hashWithPepper(body.toString(), env),
   });
 }
 
@@ -150,7 +154,7 @@ export async function createPortalSession(env, { customer, returnUrl, subscripti
   const body = new URLSearchParams();
   body.set('customer', customer);
   body.set('return_url', localizedReturnUrl);
-  body.set('locale', CONTRACT_LOCALE);
+  body.set('locale', stripeLocale());
   if (subscriptionId) {
     body.set('flow_data[type]', 'subscription_cancel');
     body.set('flow_data[subscription_cancel][subscription]', subscriptionId);
@@ -162,9 +166,9 @@ export async function createPortalSession(env, { customer, returnUrl, subscripti
 
 // Pins a customer's receipts and invoices to the contract language. Checkout otherwise stamps
 // the buyer's browser language on the customer it creates.
-export async function pinCustomerLocale(env, stripeCustomerId) {
+export async function pinCustomerLocale(env, stripeCustomerId, sessionLocale) {
   const body = new URLSearchParams();
-  body.set('preferred_locales[0]', CONTRACT_LOCALE);
+  body.set('preferred_locales[0]', stripeLocale(purchaseLocale(sessionLocale)));
   return stripeRequest(env, `/customers/${encodeURIComponent(stripeCustomerId)}`, { method: 'POST', body });
 }
 

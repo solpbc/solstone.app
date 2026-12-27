@@ -1,3 +1,8 @@
+import './contract-words.js';
+import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { withRequestLocale } from '../../i18n/account.mjs';
+import { renderServicesSpb, renderServicesTerms } from '../src/html.js';
+import { STRIPE_LOCALES } from '../../i18n/contracts.mjs';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { isSpbEntitledToServe } from '../src/spb-entitlement.js';
@@ -113,6 +118,74 @@ describe('billing stripe core', () => {
     };
     const send = (type, object = events[type]) => sendEvent(env, { type, data: { object } });
     return { env, sub, accountId, hosted, end, row, marker, claims, send };
+  }
+
+  it('keeps the page buttons in English Stripe text and switches the notice with the whole step', async () => {
+    const env = makeTestEnv({ SUBSCRIPTION_RULES: 'on' });
+    const { calls } = installStripeFetchMock({ 'POST api.stripe.com/v1/checkout/sessions': () => stripeJson({}) });
+    const create = () => createCheckoutSession(env, {
+      accountId: 'acct', customer: 'cus', service: 'spb', priceId: 'price', idempotencyKey: 'same',
+      successUrl: 'https://services.solstone.app/', cancelUrl: 'https://services.solstone.app/', withdrawal: true,
+    });
+    for (const locale of ['es-419', 'hi']) await withRequestLocale({ locale }, async () => {
+      const page = renderServicesSpb({ menu: {}, csrf: 'x', entitlement: null, startNowBox: true, keyInfo: true });
+      expect(page).toContain(locale === 'hi' ? 'TEST-CHECKOUT' : 'TEST-POLICY');
+      expect(page).toContain(locale === 'hi' ? 'start my service now' : 'TEST-START');
+      expect(page).toContain('<em>TEST-CANCEL</em>');
+      const terms = renderServicesTerms();
+      expect(terms.split('TEST-CANCEL')).toHaveLength(6);
+      expect(terms).toContain('TEST-CONFIRM');
+      await create();
+    });
+    await create();
+    await create();
+    expect(calls.map((c) => c.body.get('locale'))).toEqual(['es-419', 'en', 'en', 'en']);
+    const messages = calls.map((c) => c.body.get('custom_text[submit][message]'));
+    expect(messages[0]).toContain('TEST-CANCEL');
+    expect(messages[0]).toContain('TEST-WITHDRAW');
+    expect(messages[1]).toContain('TEST-CANCEL');
+    expect(messages[2]).toContain('cancel contracts here');
+    const keys = calls.map((c) => c.init.headers['Idempotency-Key']);
+    expect(keys[1]).not.toBe(keys[2]);
+    expect(keys[2]).toBe(keys[3]);
+  });
+
+  it('does not claim a receipt when the language lookup fails before checkout completion', async () => {
+    const { env, sub, send, row, accountId } = await purchase('sme');
+    env.SUBSCRIPTION_RULES = 'on';
+    installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_first': () => stripeJson(sub),
+      'GET api.stripe.com/v1/checkout/sessions?subscription=sub_first': () => new Response('{}', { status: 500 }),
+      'POST api.stripe.com/v1/customers/cus_first': () => stripeJson({}),
+    });
+    await send('invoice.paid');
+    expect((await row()).status).toBe('active');
+    expect(env.EMAIL.sent).toHaveLength(0);
+    await send('checkout.session.completed', { id: 'cs_first', customer: sub.customer,
+      client_reference_id: accountId, subscription: sub.id, locale: 'es-419' });
+    expect(env.EMAIL.sent).toHaveLength(1);
+    expect(env.EMAIL.sent[0].text).toContain('TEST-CANCEL');
+  });
+
+  for (const locale of CHECKOUT_LOCALES) {
+    it.each(['invoice.paid', 'customer.subscription.updated'])('uses the checkout language for ' + locale + ' after %s arrives first', async (type) => {
+      const { env, sub, send, accountId } = await purchase('sme');
+      env.SUBSCRIPTION_RULES = 'on';
+      const session = { subscription: sub.id, locale: STRIPE_LOCALES[locale] };
+      const { calls } = installStripeFetchMock({
+        'GET api.stripe.com/v1/subscriptions/sub_first': () => stripeJson(sub),
+        'GET api.stripe.com/v1/checkout/sessions?subscription=sub_first': () => stripeJson({ data: [session] }),
+        'POST api.stripe.com/v1/customers/cus_first': () => stripeJson({}),
+      });
+      await send(type);
+      expect(env.EMAIL.sent).toHaveLength(1);
+      expect(env.EMAIL.sent[0].html).toContain('<html lang="' + locale + '">');
+      await send('checkout.session.completed', { id: 'cs_first', customer: sub.customer,
+        client_reference_id: accountId, ...session });
+      expect(env.EMAIL.sent).toHaveLength(1);
+      expect(calls.find(({ method, url }) => method === 'POST' && url.pathname === '/v1/customers/cus_first')
+        .body.get('preferred_locales[0]')).toBe(session.locale);
+    });
   }
 
   it.each(earlier)('keeps ended backup off after an earlier %s', async (type) => {

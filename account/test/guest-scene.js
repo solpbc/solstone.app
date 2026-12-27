@@ -72,6 +72,9 @@ function stripe() {
   const mock = installStripeFetchMock({
     default: async ({ method, url, init, body }) => {
       const path = url.pathname;
+      if (method === 'GET' && path === '/v1/checkout/sessions' && url.searchParams.has('subscription')) {
+        return reply({ data: [...sessions.values()].filter((row) => row.subscription === url.searchParams.get('subscription')) });
+      }
       if (method === 'POST' && path === '/v1/checkout/sessions') {
         const key = init.headers['Idempotency-Key'];
         if (keys.has(key)) return reply(sessions.get(keys.get(key)));
@@ -82,7 +85,12 @@ function stripe() {
           return reply({ error: {} }, 500);
         }
         const id = `cs_${sessions.size + 1}`;
-        sessions.set(id, { id, url: `https://checkout.stripe.test/${id}`, status: 'open', subscription: null, customer: null });
+        sessions.set(id, { id, url: `https://checkout.stripe.test/${id}`, status: 'open', locale: body.get('locale'),
+          custom_text: {
+            submit: { message: body.get('custom_text[submit][message]') },
+            after_submit: { message: body.get('custom_text[after_submit][message]') },
+          },
+          subscription: null, customer: null });
         keys.set(key, id);
         state.creates.push(body);
         return reply(sessions.get(id));
@@ -200,7 +208,7 @@ export async function webhook(s, sessionId, email = BUYER, type = 'checkout.sess
   const raw = JSON.stringify({
     type,
     data: { object: {
-      id: sessionId, client_reference_id: reference, customer: session.customer, subscription: session.subscription,
+      id: sessionId, locale: session.locale, client_reference_id: reference, customer: session.customer, subscription: session.subscription,
       customer_details: { email },
     } },
   });

@@ -1,3 +1,5 @@
+import './contract-words.js';
+import { CANCEL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -213,6 +215,27 @@ describe('the cancel function', () => {
       expect(review).not.toContain('name="statement"');
     });
   });
+
+  for (const locale of CANCEL_LOCALES) {
+    it('emails the language of the signed review after a language change: ' + locale, async () => {
+      const testEnv = makeTestEnv({ ...ON, SUPPORT_WORKER: causeSupport() });
+      const { session } = await subscriber(testEnv);
+      fakeStripe({ renewed: true });
+      const review = await (await post(PATH + '/review?lang=' + locale, testEnv, {
+        service: 'private-network', type: 'cause', reason: 'x < y', end: 'earliest',
+      }, session.cookie)).text();
+      expect(review).toContain('TEST-CONFIRM');
+      expect(review).toContain('lang="' + locale + '"');
+      const statement = review.match(/name="statement" value="([^"]+)"/)[1];
+      await post(PATH + '/confirm?lang=en', testEnv, { statement }, session.cookie);
+      const [mail] = testEnv.EMAIL.sent;
+      expect(mail.html).toContain('<html lang="' + locale + '">');
+      expect(mail.html).toContain('x &lt; y');
+      expect(mail.text).toContain('x < y');
+      const record = await workerEnv.DB.prepare('SELECT * FROM subscription_cancellations').first();
+      expect(record).not.toHaveProperty('locale');
+    });
+  }
 
   describe('confirming', () => {
     it('in the first year with no name: records no name, emails the end date first, and cancels at the period end with no refund', async () => {

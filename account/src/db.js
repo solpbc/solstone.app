@@ -2795,11 +2795,11 @@ export async function listOpenGuestPurchases(db, instanceId, service) {
 
 // Puts a new checkout, and the plan it sells, on a purchase nobody has paid. Only while the row
 // still names the checkout the caller saw, so of two submits at once one checkout is kept.
-export async function setGuestCheckout(db, id, { ref, plan, seen }) {
+export async function setGuestCheckout(db, id, { ref, plan, seen, browserTokenHash }) {
   const result = await db
-    .prepare(`UPDATE guest_purchases SET checkout_session_ref = ?, plan = ?
+    .prepare(`UPDATE guest_purchases SET checkout_session_ref = ?, plan = ?, browser_token_hash = ?
       WHERE id = ? AND outcome = '' AND (checkout_session_ref IS ? OR checkout_session_ref = ?)`)
-    .bind(ref, plan, id, seen, ref)
+    .bind(ref, plan, browserTokenHash, id, seen, ref)
     .run();
   return result.meta.changes > 0;
 }

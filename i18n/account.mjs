@@ -1,7 +1,8 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { cardinal, negotiateAcceptLanguage, render } from './generated/esm/account/api.mjs';
 import { CATALOGS } from './generated/esm/account/catalogs.mjs';
-import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
+import { noticeId, STRIPE_LOCALES } from './contracts.mjs';
+import { CANCEL_LOCALES, CHECKOUT_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.freeze(Object.keys(CATALOGS));
@@ -191,6 +192,63 @@ export function withWithdrawal(fn, locale = accountLocale()) {
   return requestContext.run({ ...requestContext.getStore(), locale: withdrawalLocale(locale) }, fn);
 }
 
+export function cancelLocale(locale = accountLocale()) {
+  return CANCEL_LOCALES.includes(locale) ? locale : SOURCE_LOCALE;
+}
+
+export function checkoutLocale(locale = accountLocale()) {
+  return CHECKOUT_LOCALES.includes(locale) ? locale : SOURCE_LOCALE;
+}
+
+export function stripeLocale(locale = accountLocale()) {
+  return STRIPE_LOCALES[checkoutLocale(locale)] ?? 'en';
+}
+
+export function purchaseLocale(stripe) {
+  return CHECKOUT_LOCALES.find((locale) => STRIPE_LOCALES[locale] === stripe) ?? SOURCE_LOCALE;
+}
+
+export function withCancel(fn, locale = accountLocale()) {
+  return requestContext.run({ ...requestContext.getStore(), locale: cancelLocale(locale) }, fn);
+}
+
+export function withCheckout(fn, locale = accountLocale()) {
+  return requestContext.run({ ...requestContext.getStore(), locale: checkoutLocale(locale) }, fn);
+}
+
+export function englishNoticeId() {
+  if (!termsTranslated()) return 'account.portal.english.notice';
+  return noticeId(withdrawalLocale() !== SOURCE_LOCALE, cancelLocale() !== SOURCE_LOCALE, checkoutLocale() !== SOURCE_LOCALE);
+}
+
+// Resolve labels before switching to the language of a particular step.
+// Mail instead calls this inside its own language, including English.
+export function contractLabels() {
+  return {
+    cancel: withCancel(() => tPlain('account.cancel.cancelcontractshere')),
+    confirm: withCancel(() => tPlain('account.cancel.cancelnow')),
+    withdraw: withWithdrawal(() => tPlain('account.portal.withdrawfromcontracthere2')),
+  };
+}
+
+export function fillLabels(text, labels) {
+  return text.replaceAll(/\{\{(cancel|confirm|withdraw)\}\}/g, (_, name) => labels[name]);
+}
+
+export function contractService(service) {
+  switch (service) {
+    case 'spl_hosted': return tPlain('account.renewal.privatenetwork');
+    case 'spb_hosted': return tPlain('account.renewal.encryptedbackup');
+    case 'spp_hosted': return tPlain('account.renewal.confidentialprocessing');
+    case 'sme_hosted': return 'solstone.me';
+    default: return null;
+  }
+}
+
+export function contractInterval(interval) {
+  return tPlain(interval === 'year' ? 'account.billing.year' : 'account.billing.month');
+}
+
 export function explicitLocaleSlug() {
   return requestContext.getStore()?.explicitSlug ?? null;
 }
@@ -318,7 +376,8 @@ export function linkedSentence(lead, link) {
 // Terms paragraphs own their complete sentences. Only the tags supplied
 // by the template can replace the numbered markers in the escaped text.
 export function termsText(id, tags) {
-  return tPlain(id)
+  const text = id.startsWith('account.cancel.') ? fillLabels(tPlain(id), contractLabels()) : tPlain(id);
+  return text
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;')

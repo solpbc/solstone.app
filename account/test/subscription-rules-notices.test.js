@@ -1,3 +1,4 @@
+import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -441,7 +442,13 @@ describe('subscription rules: reminders, notices and key information', () => {
       const session = await seedSession(buyer.accountId, { testEnv: on });
       const page = await (await get('/private-network?lang=de', on, session.cookie)).text();
       const annual = planPart(keyFactsBlock(page), 'annual');
-      expect(annual).toContain('<strong>US$20 / Jahr</strong>');
+      if (CHECKOUT_LOCALES.includes('de')) {
+        expect(keyFactsBlock(page)).toContain('lang="de"');
+        expect(annual).toContain('<strong>US$20 / Jahr</strong>');
+        return;
+      }
+      expect(annual).toContain('<p lang="de"><strong>US$20 / Jahr</strong></p>');
+      expect(page).toContain('lang="en">pay yearly</button>');
       expect(annual).toContain("</strong> $20 every year, tax included. that's $1.67 a month.");
     });
 
@@ -600,6 +607,7 @@ async function subscriber(testEnv, { sub, lastPaid = 2000, invoices = null }, { 
   }
   const paid = invoices ?? (lastPaid == null ? [] : [{ id: 'in_rules', amount_paid: lastPaid, created: sub.periodStart }]);
   installStripeFetchMock({
+    'GET api.stripe.com/v1/checkout/sessions?subscription=sub_rules': () => stripeJson({ data: [] }),
     'GET api.stripe.com/v1/subscriptions/sub_rules': () => stripeJson({
       id: 'sub_rules',
       object: 'subscription',

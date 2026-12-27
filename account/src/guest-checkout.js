@@ -67,13 +67,18 @@ import { SME_HOSTED_SERVICE, isSmeEntitledToServe, reconcileSmeEntitlement } fro
 import { spbAnswer } from './spb-broker.js';
 import { SPB_HOSTED_SERVICE, isSpbEntitledToServe, reconcileSpbEntitlement } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE, isSppEntitledToServe, reconcileSppEntitlement } from './spp-entitlement.js';
-import { sppAnswer } from './spp-service.js';
+import { stripeLocale } from '../../i18n/account.mjs';
+import { subscriptionRulesOn } from './subscription-rules.js';
+import { withdrawalOn } from './withdrawal-rules.js';
+import { sppAnswer, sppPlanTerms } from './spp-service.js';
 import {
   cancelSubscriptionNow,
   closeCheckout,
+  checkoutDisclosure,
   createWhenFree,
   deleteStripeCustomer,
   getCheckoutSession,
+  purchaseLanguage,
   getSubscription,
   listPaidSubscriptionInvoices,
   refundChargeInFull,
@@ -154,6 +159,13 @@ export async function rateLimited(req, env) {
   return !success;
 }
 
+// Even two English checkouts can quote different buttons on a translated service page.
+function sameCheckoutLanguage(env, tag, session) {
+  return session.locale === stripeLocale()
+    && session.custom_text?.submit?.message === checkoutDisclosure({ rules: subscriptionRulesOn(env), withdrawal: withdrawalOn(env) })
+    && (session.custom_text?.after_submit?.message ?? '') === (tag === 'spp' ? sppPlanTerms(env) : '');
+}
+
 // What this journal's same turn-on already started, so a second tap or Back from Stripe lands in
 // the same place. `row` alone means its checkout ran out, sold another plan or had a card declined,
 // and a new one may be opened on it. `over` means the journal has stopped waiting, so nothing may be paid for it.
@@ -171,7 +183,7 @@ export async function resumeGuestCheckout(env, { tag, handoffHash, instance, pla
   // After a declined card, Stripe opens this checkout again with the address locked and partly
   // blank, so it can't be paid. The buyer gets a new one.
   const tried = Boolean(session.subscription);
-  if (!over && !tried && (!row.plan || row.plan === plan)) return { location: session.url };
+  if (!over && !tried && sameCheckoutLanguage(env, tag, session) && (!row.plan || row.plan === plan)) return { location: session.url };
   if ((await closeCheckout(env, row.checkout_session_ref)).status === 'complete') return paid;
   return over ? { over } : { row };
 }
@@ -199,7 +211,6 @@ export async function openGuestCheckout(req, env, {
 
     const token = `${crypto.randomUUID()}${crypto.randomUUID()}`.replaceAll('-', '');
     const fields = {
-      browser_token_hash: await hashWithPepper(token, env),
       consent_acked_at: nowMs,
       consent_disclosure_version: disclosureVersion,
       start_requested_at: startNow.requestedAt ?? null,
@@ -209,19 +220,17 @@ export async function openGuestCheckout(req, env, {
     let id = row?.id;
     let createdAt = nowMs;
     const seen = row?.checkout_session_ref ?? null;
-    // The cookie that reads and corrects the address goes with the latest submit, which is the
-    // one the browser follows.
-    const holdCookie = () => updateGuestPurchase(env.DB, id, { browser_token_hash: fields.browser_token_hash }, { from: '' });
+    // Give the correction cookie to the browser that wins the checkout write.
+    const browserTokenHash = await hashWithPepper(token, env);
     if (row && !row.checkout_session_ref && nowMs - row.created_at < OPENING_MS) {
       // Another submit may still be opening this one: ask Stripe for the same checkout.
       createdAt = row.created_at;
-      await holdCookie();
     } else if (row) {
       await updateGuestPurchase(env.DB, id, fields, { from: '' });
     } else {
       id = crypto.randomUUID();
       const inserted = await insertGuestPurchase(env.DB, {
-        id, service: tag, handoff_hash: handoffHash, instance_id: instance, ...fields,
+        id, service: tag, handoff_hash: handoffHash, instance_id: instance, browser_token_hash: browserTokenHash, ...fields,
       });
       if (!inserted) {
         // Another submit of the same turn-on got there first: share its checkout.
@@ -229,7 +238,6 @@ export async function openGuestCheckout(req, env, {
         if (!other || other.instance_id !== instance || other.service !== tag || other.outcome !== '') return null;
         id = other.id;
         createdAt = other.created_at;
-        await holdCookie();
       }
     }
 
@@ -257,15 +265,16 @@ export async function openGuestCheckout(req, env, {
     }
     if (!session?.url) return null;
     const headers = { 'Set-Cookie': `${GUEST[tag].cookie}=${token}; Path=/; Max-Age=86400; HttpOnly; Secure; SameSite=Lax` };
-    if (await setGuestCheckout(env.DB, id, { ref: session.id, plan, seen })) return { location: session.url, headers };
+    if (await setGuestCheckout(env.DB, id, { ref: session.id, plan, seen, browserTokenHash })) return { location: session.url, headers };
     // Another checkout took this turn-on while this one was opening: close this one. If the other
     // is still open it is the one to pay; if not, it was paid.
     await closeCheckout(env, session.id);
     const now = await findGuestPurchase(env.DB, 'id', id);
     const kept = now?.outcome === '' && now.checkout_session_ref
       ? await getCheckoutSession(env, now.checkout_session_ref) : null;
+    if (kept?.status === 'open' && !sameCheckoutLanguage(env, tag, kept)) return null;
     return kept?.status === 'open' && kept.url
-      ? { location: kept.url, headers }
+      ? { location: kept.url }
       : { location: guestPaidPath(tag, id) };
   } catch (error) {
     log('guest_checkout_failed', failure(error));
@@ -544,7 +553,7 @@ async function takeOff(env, ctx, row, nowMs) {
 const takeOffAgain = (env, ctx, row, nowMs) => takeOff(env, ctx, row.service === 'sme' ? { ...row, created_binding: 0 } : row, nowMs);
 
 // Gives the money back and takes off anything the purchase had already put on a sign-in.
-async function refundPurchase(env, ctx, row, nowMs) {
+async function refundPurchase(env, ctx, row, nowMs, session) {
   const subscription = await getSubscription(env, row.subscription_ref);
   if (row.refunded_at == null) {
     await refundAndCancel(env, row.subscription_ref);
@@ -556,6 +565,7 @@ async function refundPurchase(env, ctx, row, nowMs) {
   }
   if (row.refund_mailed_at == null && row.email_encrypted) {
     const rendered = renderReturnedNotice({
+      locale: await purchaseLanguage(env, row.subscription_ref, session),
       service: GUEST[row.service].service,
       reason: row.refund_reason || 'other',
       unitAmount: subscriptionPlan(subscription)?.unitAmount,
@@ -623,7 +633,7 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
     await attach(env, row, nowMs);
     row = await findGuestPurchase(env.DB, 'id', id);
   }
-  if (row.outcome === 'refunding') return refundPurchase(env, ctx, row, nowMs);
+  if (row.outcome === 'refunding') return refundPurchase(env, ctx, row, nowMs, session);
   // An earlier run can have died after recording a subscription another had already returned.
   if (row.outcome === 'refunded') return takeOffAgain(env, ctx, row, nowMs);
   const answers = Boolean(GUEST[row.service].answer);
@@ -638,7 +648,7 @@ export async function settleGuestCheckout(env, session, { nowMs, ctx, complete }
     await refuse(env, row, { reason: await covered(env, row.service, row.account_id, subscriptionId) ? 'covered' : 'other' });
   } else if (await updateGuestPurchase(env.DB, id, { outcome: 'attached' }, { from: 'attaching' })) return;
   const after = await findGuestPurchase(env.DB, 'id', id);
-  if (after.outcome === 'refunding') return refundPurchase(env, ctx, after, nowMs);
+  if (after.outcome === 'refunding') return refundPurchase(env, ctx, after, nowMs, session);
   // Refunded while this was recording the subscription: take off what that put back.
   if (after.outcome === 'refunded') await takeOffAgain(env, ctx, { ...row, created_account: after.created_account }, nowMs);
 }

@@ -1,3 +1,4 @@
+import { noticeId, STRIPE_LOCALES } from './contracts.mjs';
 import { checkRow, messages } from './rows.mjs';
 
 // The services Terms are shown in a language only when the whole document is translated.
@@ -73,4 +74,147 @@ export function termsFtl({ source, slots, existing, rows, notice }) {
     throw new Error('That notice line is already in use, so it may still name the Terms');
   }
   return [`${TERMS_NOTICE} = ${notice}`, ...rows.map(({ id, tr }) => `${id} = ${tr}`)].join('\n\n') + '\n';
+}
+
+// Explicit lists also catch a missing source message. The rest of these namespaces
+// include unrelated controls and emails that always go out in English.
+const plans = [
+  'account.billing.month',
+  'account.billing.year',
+  'account.renewal.confidentialprocessing',
+  'account.renewal.encryptedbackup',
+  'account.renewal.privatenetwork',
+];
+export const cancelMessages = [
+  ...plans,
+  'account.cancel.acancellationofyoursubscriptioneverytoendon',
+  'account.cancel.afteritstopswekeepyourencryptedbackupcopyfor30',
+  'account.cancel.alreadysettoendon',
+  'account.cancel.backuperase.billingstillonpaidnoneleft',
+  'account.cancel.cancelcontractshere',
+  'account.cancel.cancelnow',
+  'account.cancel.changedyourmindsubscribeagainanytimefromservic',
+  'account.cancel.deletion.ifyoupayforaservicenothingrenewswhileyoursigni',
+  'account.cancel.endson',
+  'account.cancel.from',
+  'account.cancel.itsdetailsdidntload',
+  'account.cancel.keepsworkinguntilthenstopsanditwontrenew',
+  'account.cancel.received',
+  'account.cancel.stoppedwhenyoucanceledanditwontrenew',
+  'account.cancel.terms.n1cancelanytimewithnomorestepsthanittooktosubsc',
+  'account.cancel.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa',
+  'account.cancel.terms.n1turningitoff2turnitofffromthejournalanytimean',
+  'account.cancel.terms.n1turningitoffandhowquicklythattakeseffect2turn',
+  'account.cancel.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev',
+  'account.cancel.theaddressyouresignedinwiththisconfirmationgoe',
+  'account.cancel.thissigninhasnoemailaddressto',
+  'account.cancel.wellansweryourreasonandwhetherwerefundmore',
+  'account.cancel.wereceivedyourcancellationkeepthisemailit',
+  'account.cancel.wererefundingforthewholeleftthesamewayyoupaidw',
+  'account.cancel.whathappensnow',
+  'account.cancel.whatyousentus2',
+  'account.cancel.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan',
+  'account.cancel.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo',
+  'account.cancel.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte',
+  'account.cancel.youcanstillwithdrawforafullrefunduntiltheendof',
+  'account.cancel.yougaveaseriousreason',
+  'account.cancel.yoursolstonemeaddressstaysreservedforyouandsub',
+  'account.cancel.yoursubscriptiondetailsdidntloadtryagain',
+  'account.cancel.yoursubscriptionendson',
+  'account.portal.attheendofthisplanyear',
+  'account.portal.back',
+  'account.portal.cancel',
+  'account.portal.cancelcontinue',
+  'account.portal.cancelforaseriousreasonsuchassomethingwedidwro',
+  'account.portal.cancelyoursubscription',
+  'account.portal.foraseriousreason',
+  'account.portal.itendson',
+  'account.portal.itendsontheearliestanordinarycancelcan',
+  'account.portal.itendsontheearliestitcan',
+  'account.portal.itendstodaywellansweryourreasonandwhetherweref',
+  'account.portal.keepsworkinguntilthenandwerefundwholethesamewa',
+  'account.portal.keepsworkinguntilthentheendoftheperiodyouvepai',
+  'account.portal.month',
+  'account.portal.months',
+  'account.portal.savethispage',
+  'account.portal.signedinas',
+  'account.portal.subscriptioneveryboughton',
+  'account.portal.tellusthereason',
+  'account.portal.today',
+  'account.portal.wellsendtheconfirmationto',
+  'account.portal.wereceivedyourcancellationon',
+  'account.portal.werefund',
+  'account.portal.werefundthewholemonthslefteitherway',
+  'account.portal.weveemailedyouacopy',
+  'account.portal.yourecancelingevery',
+  'account.portal.yournameoptionalitgoesonlyintoyourconfirmation',
+  'account.renewal.questionssupportsolstoneapp',
+];
+export const checkoutMessages = [
+  ...plans,
+  'account.checkout.beforeyousubscribethekeyfacts',
+  'account.checkout.end',
+  'account.checkout.endaway',
+  'account.checkout.itcontinuesuntilyouenditserviceisasubscription',
+  'account.checkout.mailcancel',
+  'account.checkout.mailwithdraw',
+  'account.checkout.onyourservicepagethere',
+  'account.checkout.renewal',
+  'account.checkout.renewalremindersannual60to70daysandagain35to40',
+  'account.checkout.thedetailsareinthetermswitheverythingelseservi',
+  'account.checkout.thekeyfacts',
+  'account.checkout.theleastyoullpayispriceforthefirstintervalunle',
+  'account.checkout.whatyoupaypriceeveryintervaltaxincludedannualt',
+  'account.checkout.withdraw',
+  'account.checkout.youcanchangeyourmindyoucanwithdrawforafullrefu',
+  'account.checkout.yourplancoversonejournalandevery',
+  'account.portal.imaskingsolpbcstartthis',
+  'account.portal.startmyservicenow',
+  'account.renewal.address',
+  'account.renewal.annualeachrenewalgivesyou14moredaystowithdrawc',
+  'account.renewal.boughtbackupwithoutsigningin',
+  'account.renewal.boughtwithoutsigningin',
+  'account.renewal.date',
+  'account.renewal.iherebygivenoticethatiwithdrawfrommycontractfo',
+  'account.renewal.itrenewsonitsownattheendofeachintervalservicer',
+  'account.renewal.name',
+  'account.renewal.orderedonpurchasedate',
+  'account.renewal.paymentreturnedcovered',
+  'account.renewal.paymentreturnedother',
+  'account.renewal.paymentreturnedspb',
+  'account.renewal.paymentreturnedspp',
+  'account.renewal.paymentreturnedsubject',
+  'account.renewal.questionssupportsolstoneapp2',
+  'account.renewal.signatureonlyifyousendthison',
+  'account.renewal.solpbc16095east109thplacecommerce',
+  'account.renewal.theplanservicepriceeveryinterval',
+  'account.renewal.whowearesolpbc16095east109thplacecommercecityc',
+  'account.renewal.withdrawalformfillthisinandsend',
+  'account.renewal.youjustsubscribedtoservicehereswhatthatmeansin2',
+  'account.renewal.yourrightsifserviceisntasdescribedordoesntwork',
+  'account.renewal.yourservicesubscriptionkeepthisforyourrecords',
+  'account.services.paymonthly',
+  'account.services.payyearly',
+  'account.withdrawal.tickstartmyservicenowcontinue',
+];
+
+export function contractLocales({ messages }, terms, withdrawal) {
+  const rows = new Map(messages.map(({ id, translations }) =>
+    [id, new Map(translations.map(({ locale, branches }) => [locale, JSON.stringify(branches)]))]));
+  const cancel = [];
+  const checkout = [];
+  for (const locale of terms) {
+    const text = (id) => rows.get(id)?.get(locale);
+    const withdraw = withdrawal.includes(locale);
+    const notice = (c, p) => text(noticeId(withdraw, c, p));
+    const ready = (ids, line) => line && line !== notice(false, false) && ids.every(text);
+    const c = ready(cancelMessages, notice(true, false));
+    const p = Object.hasOwn(STRIPE_LOCALES, locale) && ready(checkoutMessages, notice(false, true));
+    if (c) cancel.push(locale);
+    const combined = notice(true, true);
+    if (p && (!c || (combined && ![notice(false, false), notice(true, false), notice(false, true)].includes(combined)))) {
+      checkout.push(locale);
+    }
+  }
+  return { cancel, checkout };
 }

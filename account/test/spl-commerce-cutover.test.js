@@ -691,6 +691,7 @@ describe('SPL commerce retirement and paid-home continuity', () => {
       });
       installStripeFetchMock({
         'GET api.stripe.com/v1/subscriptions/sub_cancel_at': async () => stripeJson(subWithCancelAt),
+        'GET api.stripe.com/v1/checkout/sessions?subscription=sub_spl_normal': () => stripeJson({ data: [] }),
         'GET api.stripe.com/v1/subscriptions/sub_spl_normal': async () => stripeJson(makeSubObj({
           id: 'sub_spl_normal',
           customer: 'cus_spl_normal',

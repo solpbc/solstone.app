@@ -43,6 +43,7 @@ function json(body) {
 function installStripe(subs) {
   const handlers = { 'GET api.stripe.com/v1/subscriptions': () => json({ object: 'list', data: [...subs].reverse(), has_more: false }) };
   for (const sub of subs) handlers[`GET api.stripe.com/v1/subscriptions/${sub.id}`] = () => json(sub);
+  handlers['GET api.stripe.com/v1/checkout/sessions'] = () => json({ data: [] });
   handlers.default = () => json({});
   return installStripeFetchMock(handlers);
 }

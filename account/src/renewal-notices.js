@@ -1,4 +1,4 @@
-import { accountLocale, english, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
+import { accountLocale, contractInterval, contractLabels, contractService, english, fillLabels, withCheckout, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
@@ -22,9 +22,9 @@ import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
 import { SPB_HOSTED_SERVICE } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE } from './spp-entitlement.js';
-import { getSubscription, listCustomerSubscriptions, listPaidSubscriptionInvoices, subscriptionPeriodEnd } from './stripe.js';
+import { purchaseLanguage, getSubscription, listCustomerSubscriptions, listPaidSubscriptionInvoices, subscriptionPeriodEnd } from './stripe.js';
 import { invoicePaidAt, renewalInvoice, renewalStart, serviceMonthStart } from './renewed-year.js';
-import { KEY_FACTS_EMAIL_HEADING, keyFactsLines, resolveBranches } from './rules-words.js';
+import { keyFactsLines, resolveBranches } from './rules-words.js';
 import { placeholder, subscriptionRulesOn } from './subscription-rules.js';
 import { formatLongDate, formatMomentUtc, withdrawalDate, withdrawalInterval, withdrawalOn, withdrawalService } from './withdrawal-rules.js';
 
@@ -42,7 +42,6 @@ export const SERVICE_HUMAN_NAMES = Object.freeze({
   [SPP_HOSTED_SERVICE]: t('account.renewal.confidentialprocessing'),
 });
 
-const L1_SUBJECT_TEMPLATE = t('account.renewal.yourservicesubscriptionkeepthisforyourrecords');
 const CATCH_UP_SUBJECT_TEMPLATE = t('account.renewal.yourservicesubscriptionthewrittenconfirmationw');
 const L2_SUBJECT_TEMPLATE = t('account.renewal.yourservicesubscriptionrenewsonrenewaldate');
 
@@ -69,28 +68,24 @@ const CATCH_UP_BODY_TEMPLATE = t('account.renewal.youresubscribedtoserviceandthi
 
 // Purchases made without signing in: the paragraph their confirmation opens with, and the email
 // for one that was canceled and refunded because it couldn't go on the address's sign-in.
-const GUEST_ACK_PARAGRAPH = t('account.renewal.boughtwithoutsigningin');
-const GUEST_BACKUP_ACK_PARAGRAPH = t('account.renewal.boughtbackupwithoutsigningin');
-const RETURNED_SUBJECT = t('account.renewal.paymentreturnedsubject');
-const RETURNED_BODIES = {
-  covered: t('account.renewal.paymentreturnedcovered'),
-  other: t('account.renewal.paymentreturnedother'),
-};
-// Neither of these can turn on a journal any sign-in has, the buyer's own included, and confidential
-// processing can't go on a sign-in that lists another journal.
-const RETURNED_OTHER_BODIES = {
-  spp_hosted: t('account.renewal.paymentreturnedspp'),
-  spb_hosted: t('account.renewal.paymentreturnedspb'),
-};
+function mailLanguage() {
+  return accountLocale() === SOURCE_LOCALE ? '' : accountLocale();
+}
 
-export function renderReturnedNotice({ service, reason, unitAmount }) {
-  const serviceName = SERVICE_HUMAN_NAMES[service];
-  const price = formatPrice(unitAmount);
-  const template = (reason === 'other' && RETURNED_OTHER_BODIES[service]) || RETURNED_BODIES[reason];
-  if (!serviceName || !price || !template) return null;
-  const fill = (value) => value.replaceAll('{{service}}', serviceName).replaceAll('{{price}}', price);
-  const { text, html } = renderMarkdownEmail(fill(template), { quoteLabels: false });
-  return { subject: fill(RETURNED_SUBJECT), text, html };
+export function renderReturnedNotice({ service, reason, unitAmount, locale = SOURCE_LOCALE }) {
+  return withCheckout(() => {
+    const serviceName = contractService(service);
+    if (!serviceName || !formatPrice(unitAmount)) return null;
+    let template;
+    if (reason === 'covered') template = tPlain('account.renewal.paymentreturnedcovered');
+    else if (reason !== 'other') return null;
+    else if (service === SPP_HOSTED_SERVICE) template = tPlain('account.renewal.paymentreturnedspp');
+    else if (service === SPB_HOSTED_SERVICE) template = tPlain('account.renewal.paymentreturnedspb');
+    else template = tPlain('account.renewal.paymentreturnedother');
+    const fill = (value) => value.replaceAll('{{service}}', serviceName).replaceAll('{{price}}', formatPlanPrice({ unitAmount }));
+    const { text, html } = renderMarkdownEmail(fill(template), { lang: mailLanguage() });
+    return { subject: fill(tPlain('account.renewal.paymentreturnedsubject')), text, html };
+  }, locale);
 }
 
 const L2_BODY_TEMPLATE = t('account.renewal.solpbcrunsyourservicesubscriptionanditssettore');
@@ -122,28 +117,6 @@ const COOLING_OFF_BODY = [
   t('account.renewal.questionssupportsolstoneapp2'),
   t('account.renewal.solpbc'),
 ].join('\n\n');
-
-// The written confirmation under the subscription rules. {{key_facts}} is the key facts block,
-// the withdrawal block goes before {{who_we_are}} while the door is on, and the Terms section
-// named in "your rights" is the service's own.
-const RULES_L1_BODY_TEMPLATE = [
-  t('account.renewal.youjustsubscribedtoservicehereswhatthatmeansin2'),
-  t('account.renewal.theplanservicepriceeveryinterval'),
-  t('account.renewal.keyfacts'),
-  t('account.renewal.itrenewsonitsownattheendofeachintervalservicer'),
-  t('account.renewal.cancelingtakesasfewstepsassubscribingdidsignin'),
-  t('account.renewal.whoweare'),
-].join('\n\n');
-
-const RULES_L1_WHO_WE_ARE = [
-  t('account.renewal.whowearesolpbc16095east109thplacecommercecityc'),
-  t('account.renewal.yourrightsifserviceisntasdescribedordoesntwork'),
-  t('account.renewal.questionssupportsolstoneapp2'),
-  t('account.renewal.solpbc'),
-].join('\n\n');
-
-const L1_WITHDRAWAL_LAST_SENTENCE = t('account.renewal.yougetthisoncecountedfromthispurchasearenewald');
-const RULES_L1_WITHDRAWAL_LAST_SENTENCE = t('account.renewal.annualeachrenewalgivesyou14moredaystowithdrawc');
 
 // The section of the terms that describes each service.
 const TERMS_SECTIONS = Object.freeze({
@@ -223,19 +196,42 @@ export function renderCoolingOffNotice({ service, amountPaid, paidAt }) {
 
 // The written confirmation's body under the subscription rules, before its values are filled.
 function rulesAckTemplate({ service, interval, unitAmount, withdrawal }) {
-  const serviceName = SERVICE_HUMAN_NAMES[service];
   const facts = keyFactsLines({
     interval,
     onServicePage: false,
-    values: { service: serviceName, price: formatPrice(unitAmount), monthly_equivalent: formatPrice(Math.round(unitAmount / 12)) },
+    values: {
+      service: contractService(service), price: formatPlanPrice({ unitAmount }),
+      monthly_equivalent: formatPlanPrice({ unitAmount: Math.round(unitAmount / 12) }),
+    },
   });
   if (!facts) return null;
-  let template = RULES_L1_BODY_TEMPLATE
-    .replace('{{key_facts}}', `**${KEY_FACTS_EMAIL_HEADING}**\n\n${facts.map((line) => `- ${line}`).join('\n')}`)
-    .replace('{{who_we_are}}', withdrawal
-      ? `${L1_WITHDRAWAL_BLOCK.replace(L1_WITHDRAWAL_LAST_SENTENCE, RULES_L1_WITHDRAWAL_LAST_SENTENCE)}\n\n${RULES_L1_WHO_WE_ARE}`
-      : RULES_L1_WHO_WE_ARE);
-  template = resolveBranches(template, { ANNUAL: interval === 'year', MONTHLY: interval === 'month' });
+  const labels = contractLabels();
+  const paragraphs = [
+    tPlain('account.renewal.youjustsubscribedtoservicehereswhatthatmeansin2'),
+    tPlain('account.renewal.theplanservicepriceeveryinterval'),
+    '**' + tPlain('account.checkout.thekeyfacts') + '**',
+    facts.map((line) => '- ' + line).join('\n'),
+    tPlain('account.renewal.itrenewsonitsownattheendofeachintervalservicer'),
+    fillLabels(tPlain('account.checkout.mailcancel'), labels),
+  ];
+  if (withdrawal) paragraphs.push(
+    fillLabels(tPlain('account.checkout.mailwithdraw'), labels) + ' ' + tPlain('account.renewal.annualeachrenewalgivesyou14moredaystowithdrawc'),
+    tPlain('account.renewal.withdrawalformfillthisinandsend'),
+    tPlain('account.renewal.solpbc16095east109thplacecommerce'),
+    tPlain('account.renewal.iherebygivenoticethatiwithdrawfrommycontractfo'),
+    tPlain('account.renewal.orderedonpurchasedate'),
+    tPlain('account.renewal.name'),
+    tPlain('account.renewal.address'),
+    tPlain('account.renewal.signatureonlyifyousendthison'),
+    tPlain('account.renewal.date'),
+  );
+  paragraphs.push(
+    tPlain('account.renewal.whowearesolpbc16095east109thplacecommercecityc'),
+    tPlain('account.renewal.yourrightsifserviceisntasdescribedordoesntwork'),
+    tPlain('account.renewal.questionssupportsolstoneapp2'),
+    tPlain('account.renewal.solpbc'),
+  );
+  const template = resolveBranches(paragraphs.join('\n\n'), { ANNUAL: interval === 'year', MONTHLY: interval === 'month' });
   return template && template.replaceAll('{{section}}', TERMS_SECTIONS[service]);
 }
 
@@ -387,10 +383,15 @@ function inlineHtml(source) {
   return p;
 }
 
-export function renderLegalNotice({ kind, service, interval, unitAmount, renewalSeconds, withdrawal = null, rules = false, guest = false }) {
-  const serviceName = SERVICE_HUMAN_NAMES[service];
+export function renderLegalNotice(input) {
+  const locale = input.kind === 'ack' && input.rules ? input.locale ?? SOURCE_LOCALE : SOURCE_LOCALE;
+  return withCheckout(() => legalNotice(input), locale);
+}
+
+function legalNotice({ kind, service, interval, unitAmount, renewalSeconds, withdrawal = null, rules = false, guest = false }) {
+  const serviceName = contractService(service);
   if (!serviceName) return null;
-  const price = formatPrice(unitAmount);
+  const price = formatPrice(unitAmount) && formatPlanPrice({ unitAmount });
   if (!price) return null;
 
   let subjectTemplate;
@@ -398,7 +399,7 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
   const renewalDate = renewalSeconds != null ? formatRenewalDate(renewalSeconds) : '';
 
   if (kind === 'ack') {
-    subjectTemplate = L1_SUBJECT_TEMPLATE;
+    subjectTemplate = tPlain('account.renewal.yourservicesubscriptionkeepthisforyourrecords');
     bodyTemplate = L1_BODY_TEMPLATE;
   } else if (kind === 'catch_up') {
     subjectTemplate = CATCH_UP_SUBJECT_TEMPLATE;
@@ -419,7 +420,7 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
     if (withdrawal && !Number.isInteger(withdrawal.purchasedAt)) return null;
     templateWithInterval = rulesAckTemplate({ service, interval, unitAmount, withdrawal });
     if (!templateWithInterval) return null;
-    if (withdrawal) templateWithInterval = templateWithInterval.replaceAll('{{purchase_date}}', formatLongDate(withdrawal.purchasedAt));
+    if (withdrawal) templateWithInterval = templateWithInterval.replaceAll('{{purchase_date}}', formatLongDate(withdrawal.purchasedAt, accountLocale()));
   } else if (kind === 'ack' || kind === 'catch_up') {
     templateWithInterval = selectInterval(bodyTemplate, interval);
     if (!templateWithInterval) return null;
@@ -430,19 +431,19 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
       `\n\n${L1_CLOSING}`,
       `\n\n${L1_WITHDRAWAL_BLOCK}\n\n${L1_CLOSING}`,
     )
-      .replaceAll('{{purchase_date}}', formatLongDate(withdrawal.purchasedAt));
+      .replaceAll('{{purchase_date}}', formatLongDate(withdrawal.purchasedAt, accountLocale()));
   }
 
   const rawBody = templateWithInterval
     .replaceAll('{{service}}', serviceName)
     .replaceAll('{{price}}', price)
-    .replaceAll('{{interval}}', interval)
+    .replaceAll('{{interval}}', contractInterval(interval))
     .replaceAll('{{renewal_date}}', renewalDate);
 
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
 
-  const opening = kind === 'ack' && guest ? `${(service === SPB_HOSTED_SERVICE ? GUEST_BACKUP_ACK_PARAGRAPH : GUEST_ACK_PARAGRAPH).replaceAll('{{service}}', serviceName)}\n\n` : '';
-  const { text, html } = renderMarkdownEmail(`${opening}${rawBody}`, { quoteLabels: kind === 'ack' && rules });
+  const opening = kind === 'ack' && guest ? `${(service === SPB_HOSTED_SERVICE ? tPlain('account.renewal.boughtbackupwithoutsigningin') : tPlain('account.renewal.boughtwithoutsigningin')).replaceAll('{{service}}', serviceName)}\n\n` : '';
+  const { text, html } = renderMarkdownEmail(`${opening}${rawBody}`, { quoteLabels: kind === 'ack' && rules, lang: mailLanguage() });
   return { subject, text, html };
 }
 
@@ -566,7 +567,7 @@ async function typedAddress(env, subscriptionRef) {
   return purchase?.email_encrypted ? decryptEmail(purchase.email_encrypted, env) : null;
 }
 
-export async function maybeSendSubscriptionAck(env, { accountId, tag, status, sourceRef, subscription = null }) {
+export async function maybeSendSubscriptionAck(env, { accountId, tag, status, sourceRef, subscription = null, session = null }) {
   if (status !== 'active') return;
   const nowMs = Date.now();
   const hostedService = TAG_TO_HOSTED_SERVICE[tag];
@@ -633,15 +634,25 @@ export async function maybeSendSubscriptionAck(env, { accountId, tag, status, so
       return;
     }
 
+    const rules = subscriptionRulesOn(env);
+    let locale;
+    try {
+      locale = rules ? await purchaseLanguage(env, sourceRef, session) : SOURCE_LOCALE;
+    } catch {
+      // Leave the acknowledgment unclaimed for the next event.
+      await logSkip(env, { kind: 'ack', accountId, service: hostedService, reason: 'stripe_unusable' });
+      return;
+    }
     const rendered = renderLegalNotice({
       kind: 'ack',
+      locale,
       service: hostedService,
       interval: parsed.interval,
       unitAmount: parsed.unitAmount,
       withdrawal: withdrawalOn(env)
         ? { purchasedAt: parsed.startDate }
         : null,
-      rules: subscriptionRulesOn(env),
+      rules,
       guest,
     });
     if (!rendered) {

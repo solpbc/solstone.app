@@ -1026,6 +1026,12 @@ const MESSAGES = {
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.cancel.backuperase.billingstillonpaidnoneleft": {
+    resourceKey: "m6163636f756e742e63616e63656c2e6261636b757065726173652e62696c6c696e677374696c6c6f6e706169646e6f6e656c656674",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.cancel.cancelcontractshere": {
     resourceKey: "m6163636f756e742e63616e63656c2e63616e63656c636f6e74726163747368657265",
     formatIntent: "text",
@@ -1050,6 +1056,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.cancel.deletion.ifyoupayforaservicenothingrenewswhileyoursigni": {
+    resourceKey: "m6163636f756e742e63616e63656c2e64656c6574696f6e2e6966796f75706179666f7261736572766963656e6f7468696e6772656e6577737768696c65796f75727369676e69",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.cancel.email": {
     resourceKey: "m6163636f756e742e63616e63656c2e656d61696c",
     formatIntent: "text",
@@ -1062,6 +1074,12 @@ const MESSAGES = {
     arguments: [
       { name: "serviceName", type: "string", min: null, max: null, numericStyle: "ungrouped" },
       { name: "endDate", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.cancel.from": {
+    resourceKey: "m6163636f756e742e63616e63656c2e66726f6d",
+    formatIntent: "text",
+    arguments: [
     ],
   },
   "account.cancel.itsdetailsdidntload": {
@@ -1085,11 +1103,47 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.cancel.received": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7265636569766564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.cancel.stoppedwhenyoucanceledanditwontrenew": {
     resourceKey: "m6163636f756e742e63616e63656c2e73746f707065647768656e796f7563616e63656c6564616e646974776f6e7472656e6577",
     formatIntent: "text",
     arguments: [
       { name: "serviceName", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.cancel.terms.n1cancelanytimewithnomorestepsthanittooktosubsc": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7465726d732e6e3163616e63656c616e7974696d65776974686e6f6d6f726573746570737468616e6974746f6f6b746f7375627363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.cancel.terms.n1ifyoupayitrenewsuntilyoucancelandcancelingisa": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7465726d732e6e316966796f75706179697472656e657773756e74696c796f7563616e63656c616e6463616e63656c696e67697361",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.cancel.terms.n1turningitoff2turnitofffromthejournalanytimean": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7465726d732e6e317475726e696e6769746f6666327475726e69746f666666726f6d7468656a6f75726e616c616e7974696d65616e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.cancel.terms.n1turningitoffandhowquicklythattakeseffect2turn": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7465726d732e6e317475726e696e6769746f6666616e64686f77717569636b6c797468617474616b6573656666656374327475726e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.cancel.terms.n1whenthe72hoursareupitendsyoursubscriptions2ev": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7465726d732e6e317768656e7468653732686f75727361726575706974656e6473796f7572737562736372697074696f6e73326576",
+    formatIntent: "text",
+    arguments: [
     ],
   },
   "account.cancel.theaddressyouresignedinwiththisconfirmationgoe": {
@@ -1137,6 +1191,32 @@ const MESSAGES = {
     resourceKey: "m6163636f756e742e63616e63656c2e77686174796f7573656e74757332",
     formatIntent: "text",
     arguments: [
+    ],
+  },
+  "account.cancel.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7769746864726177616c2e746865313464617973746f776974686472617766726f6d7372656e6577616c6f6e6172656f766572796f7563616e",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "refund", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.cancel.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7769746864726177616c2e796f7563616e7374696c6c776974686472617766726f6d7468697372656e6577616c756e74696c746865656e646f",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "serviceName", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "price", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.cancel.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte": {
+    resourceKey: "m6163636f756e742e63616e63656c2e7769746864726177616c2e796f7563616e7374696c6c7769746864726177756e74696c746865656e646f667468653134746864617961667465",
+    formatIntent: "text",
+    arguments: [
+      { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "serviceName", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
   "account.cancel.youcanstillwithdrawforafullrefunduntiltheendof": {
@@ -1191,6 +1271,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.checkout.end": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e656e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.checkout.endaway": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e656e6461776179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.checkout.howtoenditsigninatservicessolstoneappandusecan": {
     resourceKey: "m6163636f756e742e636865636b6f75742e686f77746f656e6469747369676e696e61747365727669636573736f6c73746f6e65617070616e6475736563616e",
     formatIntent: "text",
@@ -1203,6 +1295,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.checkout.mailcancel": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e6d61696c63616e63656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.checkout.mailwithdraw": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e6d61696c7769746864726177",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.checkout.onthispage": {
     resourceKey: "m6163636f756e742e636865636b6f75742e6f6e7468697370616765",
     formatIntent: "text",
@@ -1211,6 +1315,12 @@ const MESSAGES = {
   },
   "account.checkout.onyourservicepagethere": {
     resourceKey: "m6163636f756e742e636865636b6f75742e6f6e796f757273657276696365706167657468657265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.checkout.renewal": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e72656e6577616c",
     formatIntent: "text",
     arguments: [
     ],
@@ -1241,6 +1351,12 @@ const MESSAGES = {
   },
   "account.checkout.whatyoupaypriceeveryintervaltaxincludedannualt": {
     resourceKey: "m6163636f756e742e636865636b6f75742e77686174796f7570617970726963656576657279696e74657276616c746178696e636c75646564616e6e75616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.checkout.withdraw": {
+    resourceKey: "m6163636f756e742e636865636b6f75742e7769746864726177",
     formatIntent: "text",
     arguments: [
     ],
