@@ -6,17 +6,17 @@ account.backuperase.beaterasedbody = 선택한 백업의 모든 복원 지점과
 
 account.backuperase.beaterasedtitle = 영구 삭제되는 것
 
-account.backuperase.beatsafelapsedmany = 다른 암호화 백업, 내 기기에 있는 저널, 로그인 정보는 그대로 유지됩니다.
+account.backuperase.beatsafelapsedmany = 다른 암호화 백업, 내 기기에 있는 저널, 로그인 등록은 그대로 유지됩니다.
 
-account.backuperase.beatsafelapsedone = 내 기기에 있는 내 저널과 로그인 정보는 그대로 유지됩니다.
+account.backuperase.beatsafelapsedone = 내 기기에 있는 내 저널과 로그인 등록은 그대로 유지됩니다.
 
-account.backuperase.beatsafepaidmany = 다른 암호화 백업, 내 기기에 있는 저널, 구독, 로그인 정보는 그대로 유지됩니다.
+account.backuperase.beatsafepaidmany = 다른 암호화 백업, 내 기기에 있는 저널, 구독, 로그인 등록은 그대로 유지됩니다.
 
 account.backuperase.beatsafepaidone = 내 기기에 있는 내 저널은 그대로 유지됩니다. 백업을 삭제해도 암호화 백업 구독이 취소되거나 로그인 등록이 해지되지 않습니다.
 
-account.backuperase.beatsafescoutmany = 다른 암호화 백업, 내 기기에 있는 저널, scout 이용 권한, 로그인 정보는 그대로 유지됩니다.
+account.backuperase.beatsafescoutmany = 다른 암호화 백업, 내 기기에 있는 저널, scout 이용 권한, 로그인 등록은 그대로 유지됩니다.
 
-account.backuperase.beatsafescoutone = 내 기기에 있는 내 저널은 그대로 유지됩니다. 백업을 삭제해도 scout 이용 권한과 로그인 정보는 그대로 유지됩니다.
+account.backuperase.beatsafescoutone = 내 기기에 있는 내 저널은 그대로 유지됩니다. 백업을 삭제해도 scout 이용 권한과 로그인 등록은 그대로 유지됩니다.
 
 account.backuperase.beatsafetitle = 그대로 유지되는 것
 
@@ -54,9 +54,9 @@ account.backuperase.errerasureunavailable = 지금은 백업을 삭제할 수 �
 
 account.backuperase.errpasskeycancelled = 패스키 확인이 취소되었습니다. 아무것도 삭제하지 않았습니다. 준비되면 다시 시도하세요.
 
-account.backuperase.errpasskeytoonewboth = 백업이 시작된 { $startedTime } 전에 등록한 패스키가 로그인 정보에 더 이상 없습니다. 아무것도 삭제하지 않았습니다. 대신 그 백업의 복구 키를 사용하세요.
+account.backuperase.errpasskeytoonewboth = 백업이 시작된 { $startedTime } 전에 등록한 패스키가 로그인 등록에 더 이상 없습니다. 아무것도 삭제하지 않았습니다. 대신 그 백업의 복구 키를 사용하세요.
 
-account.backuperase.errpasskeytoonewonly = 백업이 시작된 { $startedTime } 전에 등록한 패스키가 로그인 정보에 더 이상 없습니다. 아무것도 삭제하지 않았습니다. 다른 방법을 보려면 페이지를 새로 고치세요.
+account.backuperase.errpasskeytoonewonly = 백업이 시작된 { $startedTime } 전에 등록한 패스키가 로그인 등록에 더 이상 없습니다. 아무것도 삭제하지 않았습니다. 다른 방법을 보려면 페이지를 새로 고치세요.
 
 account.backuperase.errpasskeyunavailableboth = 브라우저가 패스키 확인을 마치지 못했습니다. 아무것도 삭제하지 않았습니다. 먼저 등록한 패스키가 있는 다른 기기에서 시도하거나, 대신 복구 키를 사용하세요.
 
@@ -74,7 +74,7 @@ account.backuperase.errstorageunavailable = 지금은 { $slot-1 }가 저장소�
 
 account.backuperase.finishcheckstatus = 요청이 처리되었는지 확인하지 못했습니다. 다시 시도하기 전에 이 페이지를 새로 고치거나 암호화 백업 페이지를 확인하세요.
 
-account.backuperase.ineligibleclosedistinction = 로그인 등록과 서비스를 모두 해지하는 것은 별도의 일정에 따라 진행되며, 모든 서비스를 종료하고 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업을 삭제합니다. 저널 하나의 백업만 삭제하는 방법이 아닙니다.
+account.backuperase.ineligibleclosedistinction = 로그인 등록과 서비스를 모두 해지하는 것은 별도의 일정에 따라 진행되며, 모든 서비스를 종료하고 { $slot-1 }가 내 로그인 등록으로 보유한 모든 암호화 백업을 삭제합니다. 저널 하나의 백업만 삭제하는 방법이 아닙니다.
 
 account.backuperase.ineligiblecomputerbody = 이용 기간 중에 그 저널의 백업 페이지를 열어 백업을 끄고 삭제하세요. 삭제가 시작되기 전에, 백업에만 보관된 오래된 원본이 있는지 저널이 확인합니다.
 
@@ -82,9 +82,9 @@ account.backuperase.ineligiblecomputertitle = 그 저널을 실행하는 컴퓨�
 
 account.backuperase.ineligibleheading = 여기에서는 그 백업을 즉시 삭제할 수 없습니다
 
-account.backuperase.ineligiblelapsealreadylapsed = 암호화 백업 이용 기간이 { $lapsedDate }에 끝났습니다. 다시 구독하지 않으면 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업이 { $erasesOn } 이후 자동으로 삭제될 예정입니다.
+account.backuperase.ineligiblelapsealreadylapsed = 암호화 백업 이용 기간이 { $lapsedDate }에 끝났습니다. 다시 구독하지 않으면 { $slot-1 }가 내 로그인 등록으로 보유한 모든 암호화 백업이 { $erasesOn } 이후 자동으로 삭제될 예정입니다.
 
-account.backuperase.ineligiblelapsepaidmany = 구독을 취소하면 이용 기간이 끝나고 30일 뒤에 { $slot-1 }가 내 로그인 정보로 보유한 모든 암호화 백업이 삭제됩니다. 다른 백업을 활성 상태로 두고 백업 하나만 삭제할 수는 없습니다.
+account.backuperase.ineligiblelapsepaidmany = 구독을 취소하면 이용 기간이 끝나고 30일 뒤에 { $slot-1 }가 내 로그인 등록으로 보유한 모든 암호화 백업이 삭제됩니다. 다른 백업을 활성 상태로 두고 백업 하나만 삭제할 수는 없습니다.
 
 account.backuperase.ineligiblelapsepaidone = 구독을 취소하면 { $slot-1 }가 이용 기간이 끝난 뒤 30일 동안 백업을 보관한 다음 자동으로 삭제합니다.
 
@@ -102,7 +102,7 @@ account.backuperase.ineligiblerestorebody = 이용 기간 중에는 대체 컴�
 
 account.backuperase.ineligiblerestoretitle = 복구 키가 있는 경우
 
-account.backuperase.ineligiblewhybody = 이메일만 있는 로그인 정보나 백업이 시작된 뒤에 추가한 패스키로는, 메일함과 별개로 본인이 관리한다는 점이 입증되지 않습니다. { $slot-1 }는 백업을 즉시 삭제하기 전에 더 강한 증명을 요구합니다.
+account.backuperase.ineligiblewhybody = 이메일만 있는 로그인 등록이나 백업이 시작된 뒤에 추가한 패스키로는, 메일함과 별개로 본인이 관리한다는 점이 입증되지 않습니다. { $slot-1 }는 백업을 즉시 삭제하기 전에 더 강한 증명을 요구합니다.
 
 account.backuperase.ineligiblewhysummary = 이메일 확인만으로 충분하지 않은 이유
 
@@ -118,7 +118,7 @@ account.backuperase.keyfieldplaceholder = xxxx xxxx xxxx xxxx ...
 
 account.backuperase.keyintrobrowser = 그 백업의 현재 64자 복구 키를 입력하세요. 브라우저가 내 기기에서 일회용 확인 요청에 서명하며, 키를 { $slot-1 }에 결코 보내지 않습니다.
 
-account.backuperase.keyonlyemailonly = 내 로그인 정보에는 백업이 시작된 { $startedTime } 전에 등록한 패스키가 없으므로, 즉시 삭제하려면 복구 키가 필요합니다.
+account.backuperase.keyonlyemailonly = 내 로그인 등록에는 백업이 시작된 { $startedTime } 전에 등록한 패스키가 없으므로, 즉시 삭제하려면 복구 키가 필요합니다.
 
 account.backuperase.keyonlynewerpasskey = 백업이 시작된 { $startedTime } 전에 등록한 패스키가 없습니다. 즉시 삭제하려면 복구 키가 필요합니다.
 
@@ -162,7 +162,7 @@ account.backuperase.metaproofrecoverykey = 복구 키
 
 account.backuperase.metaverifiedempty = 비어 있음 확인
 
-account.backuperase.newerpasskeybody = 백업이 시작될 때 로그인 정보에 이메일만 있었다면, 그 이메일에 접근하는 사람은 누구나 나중에 패스키를 추가할 수 있습니다. 백업이 시작되기 전에 등록한 패스키나 그 백업의 복구 키를 요구하면, 내 이메일만 가진 사람이 백업을 즉시 삭제하는 일을 막을 수 있습니다.
+account.backuperase.newerpasskeybody = 백업이 시작될 때 로그인 등록에 이메일만 있었다면, 그 이메일에 접근하는 사람은 누구나 나중에 패스키를 추가할 수 있습니다. 백업이 시작되기 전에 등록한 패스키나 그 백업의 복구 키를 요구하면, 내 이메일만 가진 사람이 백업을 즉시 삭제하는 일을 막을 수 있습니다.
 
 account.backuperase.newerpasskeysummary = 나중에 등록한 패스키로 그 백업을 삭제할 수 없는 이유
 
@@ -236,7 +236,7 @@ account.billing.billingmanagementisavailableoncepaymenthas = 결제 관리는 �
 
 account.billing.billingmanagementopensonceyouvepaid = 결제 관리는 서비스 요금을 결제한 뒤에 열립니다.
 
-account.billing.billingneedsanemailaddressonyour = 결제하려면 로그인 정보에 이메일 주소가 있어야 합니다.
+account.billing.billingneedsanemailaddressonyour = 결제하려면 로그인 등록에 이메일 주소가 있어야 합니다.
 
 account.billing.chooseyearlyormonthlybilling = 연간 결제 또는 월간 결제를 선택하세요.
 
@@ -254,7 +254,7 @@ account.billing.managebillingtokeepit = { $slot-1 }유지하려면 결제 관리
 
 account.billing.month = 월
 
-account.billing.nopaidserviceisonyoursign = 로그인 정보에 유료 서비스가 없으므로 갱신되는 것도 없습니다. 모든 서비스는 선택 사항이며, 유료 서비스는 결제하기 전에 가격을 보여 줍니다.
+account.billing.nopaidserviceisonyoursign = 로그인 등록에 유료 서비스가 없으므로 갱신되는 것도 없습니다. 모든 서비스는 선택 사항이며, 유료 서비스는 결제하기 전에 가격을 보여 줍니다.
 
 account.billing.permonthshort = 월
 
@@ -292,7 +292,7 @@ account.billing.stripeholdsyourcardyourreceiptsand = { $slot-1 }가 카드, 영�
 
 account.billing.thatjournalwasalreadyreleased = 그 저널은 이미 구독에서 분리되었습니다.
 
-account.billing.thissigninalreadyhassubscription = 이 로그인 정보에는 이미 구독이 있습니다.
+account.billing.thissigninalreadyhassubscription = 이 로그인 등록에는 이미 구독이 있습니다.
 
 account.billing.year = 년
 
@@ -314,9 +314,9 @@ account.cancel.name = 이름
 
 account.checkout.onthispage = 이 페이지의 내용
 
-account.closurebackup.keptafterclose = 로그인 등록이 해지된 뒤에는 그 로그인 정보에 있던 이메일을 확인해 보관된 백업을 되찾을 수 있습니다.
+account.closurebackup.keptafterclose = 로그인 등록이 해지된 뒤에는 그 로그인 등록에 있던 이메일을 인증해 보관된 백업을 되찾을 수 있습니다.
 
-account.closurebackup.keptreclaim = 로그인 등록이 해지된 뒤에는 그 로그인 정보에 있던 이메일을 확인해 백업을 되찾을 수 있습니다. 그렇게 해도 로그인 등록이나 구독이 다시 열리지는 않습니다.
+account.closurebackup.keptreclaim = 로그인 등록이 해지된 뒤에는 그 로그인 등록에 있던 이메일을 확인해 백업을 되찾을 수 있습니다. 그렇게 해도 로그인 등록이나 구독이 다시 열리지는 않습니다.
 
 account.closurebackup.keptsooner = 보관되는 백업을 더 빨리 삭제하려면, 그 백업에 복구 키를 사용한 삭제가 설정되어 있는 경우 해지하기 전에 복구 키를 사용할 수 있습니다:
 
@@ -352,7 +352,7 @@ account.credentialchange.passkeycouldntbeverified = 패스키를 확인하지 �
 
 account.credentialchange.passkeyverificationcouldnotstart = 패스키 확인을 시작하지 못했습니다
 
-account.deletion.averifiedemailisrequiredtocontinue = 계속하려면 확인된 이메일이 필요합니다
+account.deletion.averifiedemailisrequiredtocontinue = 계속하려면 인증된 이메일이 필요합니다
 
 account.deletion.back = 뒤로
 
@@ -444,7 +444,7 @@ account.deletion.thatrequestdidntgothroughgo = 그 요청은 처리되지 않았
 
 account.deletion.thereisproblem = 문제가 있습니다
 
-account.deletion.thisendseveryserviceonyoursign = 로그인 정보의 모든 서비스를 종료하고 로그인 등록을 해지합니다. 그런 다음 { $slot-1 }가 내 로그인 등록에 대해 보유한 것을 삭제합니다.
+account.deletion.thisendseveryserviceonyoursign = 로그인 등록의 모든 서비스를 종료하고 로그인 등록을 해지합니다. 그런 다음 { $slot-1 }가 내 로그인 등록에 대해 보유한 것을 삭제합니다.
 
 account.deletion.thisistakinglongerthanusualsol = 평소보다 오래 걸리고 있습니다. { $slot-1 }는 모든 부분이 끝날 때까지 계속 시도합니다.
 
@@ -476,9 +476,9 @@ account.deletion.yourrequestwentthroughbutthispage = 요청은 처리되었지�
 
 account.deletion.yourservicesarestoppingandyoursigninclosesatun = 서비스를 중지하고 있으며, 로그인 등록은 { $deadline }에 해지됩니다. 그 전까지는 마음을 바꿀 수 있습니다.
 
-account.deletion.yoursignin = 내 로그인 정보
+account.deletion.yoursignin = 내 로그인 등록
 
-account.deletion.yoursignin2 = 내 로그인 정보
+account.deletion.yoursignin2 = 내 로그인 등록
 
 account.deletion.yoursigninclosesatuntilthenyoucanchangeyourmin = 로그인 등록은 { $deadline }에 해지됩니다. 그 전까지는 마음을 바꿀 수 있습니다.
 
@@ -488,7 +488,7 @@ account.deletion.youvealreadyaskedcloseyoursign = 이미 로그인 등록 해지
 
 account.email.backemailaddresses = 이메일 주소로 돌아가기
 
-account.email.cannotremovethisemailyoursignin = 이 이메일은 제거할 수 없습니다. 로그인 정보에는 확인된 이메일이 하나 이상 있어야 합니다
+account.email.cannotremovethisemailyoursignin = 이 이메일은 제거할 수 없습니다. 로그인 등록에는 확인된 이메일이 하나 이상 있어야 합니다
 
 account.email.codeexpiredrequestnewone = 코드가 만료되었습니다. 새 코드를 요청하세요
 
@@ -502,7 +502,7 @@ account.email.codeexpiresinminute = { $count ->
 
 account.email.entervalidemailaddress = 올바른 이메일 주소를 입력하세요.
 
-account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 정보에서 이미 확인되었습니다.
+account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 등록에서 이미 확인되었습니다.
 
 account.email.verifyemail = 이메일 확인
 
@@ -526,13 +526,13 @@ account.emails.verified = 확인됨
 
 account.emails.verify = 확인
 
-account.emails.yoursignin = 내 로그인 정보
+account.emails.yoursignin = 내 로그인 등록
 
 account.enable.alreadyusedorconflict = 그 요청은 이미 사용되었거나 기존 연결과 충돌합니다.
 
 account.enable.confidentialprocessing = 기밀 컴퓨팅
 
-account.enable.confidentialprocessingisavailableapprovedscoutsyou = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 내 로그인 정보는 현재 승인되어 있지 않으므로 여기에서 켤 것이 없습니다.
+account.enable.confidentialprocessingisavailableapprovedscoutsyou = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 내 로그인 등록은 현재 승인되어 있지 않으므로 여기에서 켤 것이 없습니다.
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = 기밀 컴퓨팅은 활성 구독이 있어야 켤 수 있습니다. 동의는 저장되었습니다. 구독하면, 내 저널이 아직 기다리는 동안 저절로 켜기를 마칩니다. 저널은 최대 한 시간 동안 기다립니다.
 
@@ -562,7 +562,7 @@ account.enable.ifyourjournalstoppedwaitingturnprivate = 내 저널이 기다리�
 
 account.enable.iunderstandwhatthissendsandthat = 이 기능이 무엇을 보내는지, 그리고 내 저널이 보내기 전에 서비스를 검증한다는 점을 이해했습니다.
 
-account.enable.moveyoursubscriptionthisjournalreleaseother = 구독을 다른 저널로 옮기려면, 기밀 컴퓨팅 페이지에서 지금 적용된 저널을 구독에서 분리한 다음 원하는 저널에서 다시 켜세요. 둘 다 사용하려면 다른 로그인 정보를 사용해 거기서 두 번째 저널을 구독하세요.
+account.enable.moveyoursubscriptionthisjournalreleaseother = 구독을 다른 저널로 옮기려면, 기밀 컴퓨팅 페이지에서 지금 적용된 저널을 구독에서 분리한 다음 원하는 저널에서 다시 켜세요. 둘 다 사용하려면 다른 로그인 등록을 사용해 거기서 두 번째 저널을 구독하세요.
 
 account.enable.nojournalcontentcomeswithit = 요청에는 저널 내용이 들어 있지 않으며, 요청을 식별하는 정보만 들어 있습니다.
 
@@ -614,13 +614,13 @@ account.enable.shared.reach = 내 저널에 solstone.me 주소를 부여해, 켜
 
 account.enable.shared.relay = 릴레이는 지나가는 내용을 읽을 수 없습니다
 
-account.enable.solpbccanapproveitandallowingitisrecorded = 요청이 내 로그인 정보에 연결되어 있으므로 { $slot-1 }가 승인할 수 있습니다. 허용한 사실은 기록됩니다.
+account.enable.solpbccanapproveitandallowingitisrecorded = 요청이 내 로그인 등록에 연결되어 있으므로 { $slot-1 }가 승인할 수 있습니다. 허용한 사실은 기록됩니다.
 
 account.enable.solpbcdeletedanencryptedcopy = { $slot-1 }가 암호화된 사본을 삭제했습니다
 
 account.enable.solpbcdeletedthatcopyon = { $slot-1 }가 { $date }에 그 사본을 삭제했습니다.
 
-account.enable.solpbcisntholdinganencrypted = { $slot-1 }가 내 로그인 정보로 보유한 암호화된 사본이 없습니다
+account.enable.solpbcisntholdinganencrypted = { $slot-1 }가 내 로그인 등록으로 보유한 암호화된 사본이 없습니다
 
 account.enable.solpbcisstillholdinganencrypted = { $slot-1 }가 내 암호화된 사본을 여전히 보유하고 있습니다. 복원하려면 암호화 백업이 켜져 있어야 합니다. 암호화 백업을 다시 켜지 않으면 { $slot-2 }가 이용 기간이 끝나고 30일 뒤에 그 사본을 삭제합니다. 다시 켠 뒤에는 내 저널로 돌아가 복원을 다시 시작하세요. 복구 키를 한 번 더 입력하게 됩니다.
 
@@ -726,9 +726,9 @@ account.export.thissectionwastoolargeincludesafely = 이 섹션은 너무 커서
 
 account.export.toomanyverificationattemptstryagainlater = 확인 시도가 너무 많았습니다. 나중에 다시 시도하세요
 
-account.guidance.backup = 암호화 백업 구독 하나는 이 로그인 정보로 연결한 모든 저널에 적용됩니다. 이용 기간이 끝나면 모든 저널에서 함께 끝납니다.
+account.guidance.backup = 암호화 백업 구독 하나는 이 로그인 등록으로 연결한 모든 저널에 적용됩니다. 이용 기간이 끝나면 모든 저널에서 함께 끝납니다.
 
-account.guidance.cancel = 이 로그인 정보에는 취소할 유료 구독이 없습니다. 다른 이메일로 결제했다면 그 주소로 로그인하거나 저희에게 도움을 요청하세요.
+account.guidance.cancel = 이 로그인 등록에는 취소할 유료 구독이 없습니다. 다른 이메일로 결제했다면 그 주소로 로그인하거나 저희에게 도움을 요청하세요.
 
 account.guidance.connected = 마지막 백업이 언제 끝났는지는 내 저널에서 확인하세요. 이 목록에는 연결한 저널이 표시됩니다.
 
@@ -742,7 +742,7 @@ account.guidance.release = 이 저널 { $count }개는 여전히 내 구독에 �
 
 account.guidance.scout = 승인된 scout는 암호화 백업, solstone.me, 기밀 컴퓨팅을 무료로 이용할 수 있습니다. 이미 결제하고 있는 서비스가 있다면, 승인되어도 그 구독은 취소되지 않습니다. 무엇이 갱신되는지 결제 관리에서 확인하세요.
 
-account.guidance.sme = solstone.me 구독 하나는 이 로그인 정보로 연결한 모든 저널에 적용됩니다.
+account.guidance.sme = solstone.me 구독 하나는 이 로그인 등록으로 연결한 모든 저널에 적용됩니다.
 
 account.handles.blocked = 하일히틀러, heilhitler, 유대인을죽여라, 무슬림을죽여라, 흑인을죽여라, 중국인을죽여라, 조선족을죽여라, 일본인을죽여라, 한국인을죽여라, 동성애자를죽여라, 장애인을죽여라, 아동포르노판매, 아동포르노팝니다, 아동포르노삽니다, 아동포르노구매, 아동음란물판매, 아동음란물팝니다, 아동음란물삽니다, 아동음란물구매, 아동성착취물판매, 아동성착취물팝니다, 아동성착취물삽니다, 아동성착취물구매
 
@@ -770,15 +770,15 @@ account.mail.itexpiresin10minutes2 = 10분 뒤에 만료됩니다.{ $deadlineNot
 
 account.mail.keeping = 유지
 
-account.mail.toverifythisemailaddressforyoursolpbcsigninent = { $slot-1 } 로그인 정보에서 이 이메일 주소를 확인하려면 이 코드를 입력하세요:
+account.mail.toverifythisemailaddressforyoursolpbcsigninent = { $slot-1 } 로그인 등록에서 이 이메일 주소를 확인하려면 이 코드를 입력하세요:
 
-account.mail.verifyachangetoyoursignin = 로그인 정보 변경 확인: { $code }
+account.mail.verifyachangetoyoursignin = 로그인 등록 변경 확인: { $code }
 
 account.mail.verifyyoursolpbcemail = { $slot-1 } 이메일 확인: { $code }
 
 account.mail.yourequestedachangetoyourpasskeysoremailaddres = 패스키나 이메일 주소의 변경을 요청했습니다.
 
-account.mail.yourequestedacopyofthedataheldwithyoursolstone = solstone 서비스 로그인 정보에 대해 보유한 데이터의 사본을 요청했습니다.
+account.mail.yourequestedacopyofthedataheldwithyoursolstone = solstone 서비스 로그인 등록에 대해 보유한 데이터의 사본을 요청했습니다.
 
 account.mail.yoursigninclosesatunlessyouconfirmbeforethen = { $slot-1 }{ $deadline } 전에 확인하지 않으면 그 시각에 로그인 등록이 해지됩니다.
 
@@ -798,13 +798,13 @@ account.ownerexport.thatcodeisinvalidorexpired = 그 코드는 잘못되었거�
 
 account.ownerexportpath.notfound = 찾을 수 없음
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = 암호화 백업의 내용은 여기에서 읽을 수 없습니다. 이 파일에는 내 로그인 정보와 함께 보유한 백업 연결 정보가 포함됩니다
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = 암호화 백업의 내용은 여기에서 읽을 수 없습니다. 이 파일에는 내 로그인 등록과 함께 보유한 백업 연결 정보가 포함됩니다
 
-account.ownerexportretained.supportrequestssentwithoutanemailaddress = 이메일 주소 없이 보낸 지원 요청은 이 로그인 정보에 연결할 수 없습니다
+account.ownerexportretained.supportrequestssentwithoutanemailaddress = 이메일 주소 없이 보낸 지원 요청은 이 로그인 등록에 연결할 수 없습니다
 
-account.ownerexportretained.yourjournalcontentsstayinyourjournal = 내 저널의 내용은 내 저널에 그대로 있으며, 이 서비스 로그인 정보와 함께 보유되지 않습니다
+account.ownerexportretained.yourjournalcontentsstayinyourjournal = 내 저널의 내용은 내 저널에 그대로 있으며, 이 서비스 로그인 등록과 함께 보유되지 않습니다
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = 영수증과 지난 청구 내역은 { $slot-1 }가 보유하며 여기에 포함되지 않습니다. { $slot-2 }의 결제 포털에서 보고 다운로드하세요. 결제 포털은 { $slot-3 }에 있는 결제 관리 버튼으로 엽니다. 이 파일에는 내 로그인 정보와 함께 보유한 { $slot-4 } 고객 참조 코드가 포함됩니다
+account.ownerexportretained.yourreceiptsandpastchargesareheld = 영수증과 지난 청구 내역은 { $slot-1 }가 보유하며 여기에 포함되지 않습니다. { $slot-2 }의 결제 포털에서 보고 다운로드하세요. 결제 포털은 { $slot-3 }에 있는 결제 관리 버튼으로 엽니다. 이 파일에는 내 로그인 등록과 함께 보유한 { $slot-4 } 고객 참조 코드가 포함됩니다
 
 account.passkey.addpasskey = 패스키 추가
 
@@ -864,13 +864,13 @@ account.passkeys.rename = 이름 바꾸기
 
 account.passkeys.toomanyattemptstryagainlater = 시도가 너무 많았습니다. 나중에 다시 시도하세요
 
-account.passkeys.yoursignin = 내 로그인 정보
+account.passkeys.yoursignin = 내 로그인 등록
 
 account.pay.allowandgotopayment = 허용하고 결제로 이동
 
 account.pay.alreadyhave = 이미 { $service } 서비스를 이용 중입니까?
 
-account.pay.alreadyhaveasignin = 다시 시도하려면 내 저널에서 시작하고, 입력하는 이메일을 확인하세요. 이미 로그인 정보가 있으면 "먼저 로그인"을 선택하세요.
+account.pay.alreadyhaveasignin = 다시 시도하려면 내 저널에서 시작하고, 입력하는 이메일을 확인하세요. 이미 로그인 등록이 있으면 "먼저 로그인"을 선택하세요.
 
 account.pay.alreadyhavesolstoneme = 이미 solstone.me를 이용 중입니까?
 
@@ -944,9 +944,9 @@ account.pay.wrongemailfixit = 이메일이 잘못되었습니까? 고치기
 
 account.pay.youcanchangethisonce = 한 번만 변경할 수 있습니다.
 
-account.pay.yougivestripeyouremail = 결제할 때 입력한 이메일을 { $slot-1 }가 { $slot-2 }에 전달합니다. 구매는 그 이메일의 로그인 정보에 연결되며, 없으면 새 로그인 정보가 만들어집니다. 요청에는 저널 내용이 들어 있지 않으며, 요청을 식별하는 정보만 들어 있습니다.
+account.pay.yougivestripeyouremail = 결제할 때 입력한 이메일을 { $slot-1 }가 { $slot-2 }에 전달합니다. 구매는 그 이메일의 로그인 등록에 연결되며, 없으면 새 로그인 등록이 만들어집니다. 요청에는 저널 내용이 들어 있지 않으며, 요청을 식별하는 정보만 들어 있습니다.
 
-account.pay.yourallowingitiskept = 허용한 사실은 기록되며, 결제한 뒤에는 그 로그인 정보와 함께 보관됩니다.
+account.pay.yourallowingitiskept = 허용한 사실은 기록되며, 결제한 뒤에는 그 로그인 등록과 함께 보관됩니다.
 
 account.pay.yourallowingitisrecorded = 허용한 사실은 기록됩니다.
 
@@ -1020,7 +1020,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = 그런 다음 새 코드를 요청하세요.
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = 아래 다운로드에는 지원 요청을 포함해 각 항목이 들어 있으며, 전체 IP 주소, 브라우저의 전체 세부 정보, 그리고 로그인 정보를 보호하는 키, 코드, 단기 확인 정보는 들어 있지 않습니다.
+account.portal.downloadbelowcarrieseachthemsupportrequests = 아래 다운로드에는 지원 요청을 포함해 각 항목이 들어 있으며, 전체 IP 주소, 브라우저의 전체 세부 정보, 그리고 로그인 등록을 보호하는 키, 코드, 단기 확인 정보는 들어 있지 않습니다.
 
 account.portal.downloadfile = 파일 다운로드
 
@@ -1058,7 +1058,7 @@ account.portal.ifyouhaveanactivepasskeyyoumustalsoverifyitbef = 활성 패스키
 
 account.portal.ifyourjournalstillshows = 내 저널에 아직
 
-account.portal.itsonefilewhatsheld = 내 로그인 정보에 대해 보유한 것을 담은 파일 하나입니다. 본인인지 확인하기 위해 코드를 이메일로 보내며, 패스키가 있으면 패스키로도 확인하게 됩니다.
+account.portal.itsonefilewhatsheld = 내 로그인 등록에 대해 보유한 것을 담은 파일 하나입니다. 본인인지 확인하기 위해 코드를 이메일로 보내며, 패스키가 있으면 패스키로도 확인하게 됩니다.
 
 account.portal.iunderstand = 이해했습니다
 
@@ -1110,7 +1110,7 @@ account.portal.newest = 최신 항목
 
 account.portal.no = 아니요
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 이용 행태 분석도, 행동 데이터도, 제3자에 의한 추적도 없습니다. 이는 단순한 약속이 아니라 다음 규정에 따라 회사 구조에 새겨진 확약입니다:
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = 분석(analytics)도, 행동 데이터도, 제3자에 의한 추적도 없습니다. 이는 단순한 약속이 아니라 다음 규정에 따라 회사 구조에 새겨진 확약입니다:
 
 account.portal.noticeversion = 안내 버전
 
@@ -1124,7 +1124,7 @@ account.portal.onagainfromyourjournal = 서비스를 내 저널에서 다시 켜
 
 account.portal.onagaininyourjournal = 서비스를 내 저널에서 다시 켜세요.
 
-account.portal.onceyousigninthispagelists = 로그인하면 { $slot-1 }가 내 로그인 정보에 대해 보관하는 모든 종류의 항목이 이 페이지에 표시됩니다.
+account.portal.onceyousigninthispagelists = 로그인하면 { $slot-1 }가 내 로그인 등록에 대해 보관하는 모든 종류의 항목이 이 페이지에 표시됩니다.
 
 account.portal.oneoffnotice = 일회성 안내
 
@@ -1172,7 +1172,7 @@ account.portal.renewson = { $date }에 갱신 ·{ $slot-1 }
 
 account.portal.renewsonat = { $date }에 갱신, { $price }, { $tax } ·{ $slot-1 }
 
-account.portal.requestistiedyoursignin = 이 요청은 내 로그인 정보에 연결됩니다
+account.portal.requestistiedyoursignin = 이 요청은 내 로그인 등록에 연결됩니다
 
 account.portal.restated20260501and = (2026-05-01 통합 개정) 및
 
@@ -1234,7 +1234,7 @@ account.portal.thesecouldntbeloadedjustnow = 지금은 이 항목들을 불러�
 
 account.portal.thischangeneedsfreshcodeentercode = 이 변경에는 새 코드가 필요합니다. 확인된 이메일 주소로 보낸 코드를 입력하세요.
 
-account.portal.thispagelistseverykindrecordsol = 이 페이지에는 { $slot-1 }가 내 로그인 정보에 대해 보관하는 모든 종류의 항목이 표시됩니다.
+account.portal.thispagelistseverykindrecordsol = 이 페이지에는 { $slot-1 }가 내 로그인 등록에 대해 보관하는 모든 종류의 항목이 표시됩니다.
 
 account.portal.tocontinueopen = 계속하려면 새 브라우저 탭에서 다음 주소를 직접 여세요:
 
@@ -1286,7 +1286,7 @@ account.portal.youallowed2 = 허용한 서비스:
 
 account.portal.youcanturnitofffromthejournalanytime = 저널에서 언제든 끌 수 있습니다.
 
-account.portal.youneverhavepayusyourjournal = 저희에게 반드시 결제해야 하는 것은 아닙니다. 내 저널은 내 컴퓨터에서 로컬 모델로 생각하거나 직접 준비한 모델로 생각할 수 있으며, 어느 쪽이든 그 경로에 { $slot-1 }는 없습니다. 구독은 { $slot-2 }가 운영하는 기밀 컴퓨팅 하드웨어에만 적용됩니다.
+account.portal.youneverhavepayusyourjournal = 저희에게 돈을 내야 하는 일은 결코 없습니다. 내 저널은 내 컴퓨터에서 로컬 모델로 생각하거나 직접 준비한 모델로 생각할 수 있으며, 어느 쪽이든 그 경로에 { $slot-1 }는 없습니다. 구독은 { $slot-2 }가 운영하는 기밀 컴퓨팅 하드웨어에만 적용됩니다.
 
 account.portal.yourjournalisalwaysprivateonlyyours = 내 저널은 언제나 비공개이며, 오직 나만의 것입니다.
 
@@ -1298,7 +1298,7 @@ account.portal.yourservices = 내 서비스
 
 account.portal.yourservicesstopassoonasyou = 확인하는 즉시 서비스가 중지됩니다. 이미 실행 중인 백업이나 복원은 끝날 수 있으며, { $slot-1 } 주소는 최대 15분 동안 계속 작동할 수 있습니다.
 
-account.portal.yoursignin = 내 로그인 정보
+account.portal.yoursignin = 내 로그인 등록
 
 account.push.youhavenewnotification = 새 알림이 있습니다.
 
@@ -1330,7 +1330,7 @@ account.reclaim.getaccess = 접근 파일 다운로드
 
 account.reclaim.getaccessaria = { $instanceId } 저널의 암호화 백업에 쓸 접근 파일 다운로드
 
-account.reclaim.keepbody = 복원한 뒤, 복원한 컴퓨터의 브라우저에서 같은 이메일로 여기에 로그인하고 그 로그인 정보에 암호화 백업 구독을 설정하세요. 그런 다음 이 페이지에서 이메일을 다시 확인하고, 10분 안에 복원한 저널에서 암호화 백업을 켜세요. 그러면 보관된 백업이 지난 내용을 유지한 채 복원한 저널에서 이어집니다. 이전 로그인 등록과 그 결제는 해지된 상태로 유지됩니다.
+account.reclaim.keepbody = 복원한 뒤, 복원한 컴퓨터의 브라우저에서 같은 이메일로 여기에 로그인하고 그 로그인 등록에 암호화 백업 구독을 설정하세요. 그런 다음 이 페이지에서 이메일을 다시 확인하고, 10분 안에 복원한 저널에서 암호화 백업을 켜세요. 그러면 보관된 백업이 지난 내용을 유지한 채 복원한 저널에서 이어집니다. 이전 로그인 등록과 그 결제는 해지된 상태로 유지됩니다.
 
 account.reclaim.keepsummary = 이 암호화 백업 계속 사용(선택 사항)
 
@@ -1338,7 +1338,7 @@ account.reclaim.keystays = 사본은 암호화된 상태로 유지되며, 그 �
 
 account.reclaim.landinglink = 해지된 로그인 등록의 암호화 백업 되찾기
 
-account.reclaim.lead = 이메일만으로 확인했거나 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지되면, { $slot-1 }가 그 암호화 백업을 30일 동안 보관합니다. 백업을 되찾으려면 그 로그인 정보에 있던 이메일을 확인하세요.
+account.reclaim.lead = 이메일만으로 확인했거나 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지되면, { $slot-1 }가 그 암호화 백업을 30일 동안 보관합니다. 백업을 되찾으려면 그 로그인 등록에 있던 이메일을 확인하세요.
 
 account.reclaim.listlead = 확인한 이메일에 대해 보관 중인 암호화 백업입니다. 백업을 저장하려면 터미널을 열 수 있는 컴퓨터가 필요합니다.
 
@@ -1386,7 +1386,7 @@ account.scout.confidentialprocessingisavailabletoapprovedsco = 기밀 컴퓨팅�
 
 account.scout.free = 무료
 
-account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }이 로그인 정보의 scout 이용이 승인되었습니다
+account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }이 로그인 등록의 scout 이용이 승인되었습니다
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음
 
@@ -1440,7 +1440,7 @@ account.services.availabletoapprovedscouts = 승인된 scout가 사용할 수 �
 
 account.services.backupretentionlapsed = 암호화 백업 이용 기간이 { $date }에 끝났습니다. { $slot-1 }는 { $erasesOn }까지 암호화 백업을 보관한 다음 자동으로 삭제합니다. 백업을 유지하려면 그 전에 다시 구독하세요. 삭제 옵션은 아래에서 확인할 수 있습니다.
 
-account.services.backupretentionpaid = 암호화 백업 구독을 취소하면 청구가 중지됩니다. { $slot-1 }는 이용 기간이 끝난 뒤 30일 동안 암호화 백업을 보관합니다. 백업을 유지하려면 그 30일 안에 다시 구독하세요. 30일이 지나면 { $slot-2 }가 내 로그인 정보로 보유한 암호화 백업이 모두 삭제됩니다. 어느 쪽이든 내 기기에 있는 내 저널은 그대로 유지됩니다.
+account.services.backupretentionpaid = 암호화 백업 구독을 취소하면 청구가 중지됩니다. { $slot-1 }는 이용 기간이 끝난 뒤 30일 동안 암호화 백업을 보관합니다. 백업을 유지하려면 그 30일 안에 다시 구독하세요. 30일이 지나면 { $slot-2 }가 내 로그인 등록으로 보유한 암호화 백업이 모두 삭제됩니다. 어느 쪽이든 내 기기에 있는 내 저널은 그대로 유지됩니다.
 
 account.services.backupretentionpaidscout = 유료 구독을 취소하면 청구가 중지되며, 암호화 백업은 무료 scout 이용 권한에 따라 그 권한이 끝날 때까지 활성 상태로 유지됩니다. 백업 하나를 삭제해도 청구는 취소되지 않습니다.
 
@@ -1476,7 +1476,7 @@ account.services.confidentialprocessingisavailableapprovedscoutsena = 기밀 컴
 
 account.services.confidentialprocessingisavailableapprovedscoutsena2 = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 저널에서 켜세요.
 
-account.services.confidentialprocessingisavailabletoapprovedsco = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 이 로그인 정보는 현재 승인되어 있지 않습니다. 이용을 신청하려면
+account.services.confidentialprocessingisavailabletoapprovedsco = 기밀 컴퓨팅은 승인된 scout가 사용할 수 있습니다. 이 로그인 등록은 현재 승인되어 있지 않습니다. 이용을 신청하려면
 
 account.services.confidentialprocessingoffyourdeviceonconfidential = 기밀 컴퓨팅은 내 기기 밖, 기밀 컴퓨팅 하드웨어에서 이루어집니다.
 
@@ -1536,9 +1536,9 @@ account.services.modelsolpbcrunsitselfnothird = { $slot-1 }가 직접 운영하�
 
 account.services.modelsolpbcrunsitselfwithno = { $slot-1 }가 직접 운영하는 모델이며, 그 경로에 제3자 AI 제공업체는 없습니다. 모델은 { $slot-3 }가 운영하는 { $slot-2 }의 기밀 컴퓨팅 GPU에서 실행되며, 하드웨어 경계가 처리되는 내용에 클라우드 호스트가 접근하지 못하게 합니다.
 
-account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }이 로그인 정보로 기밀 컴퓨팅을 사용할 수 있습니다
+account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }이 로그인 등록으로 기밀 컴퓨팅을 사용할 수 있습니다
 
-account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }이 로그인 정보로 기밀 컴퓨팅을 사용할 수 없습니다
+account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }이 로그인 등록으로 기밀 컴퓨팅을 사용할 수 없습니다
 
 account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }밀린 결제가 없습니다
 
@@ -1548,7 +1548,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = 이며, 내 �
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = 이며, 내 저널을 보내는 일은 결코 없습니다. 저널은 실행되는 기기에 그대로 있습니다. 생각 작업은 { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어에서 { $slot-2 }가 직접 운영하는 모델로 실행되며, 그 경로에 제3자 AI 제공업체는 없습니다. 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음.
 
-account.services.noanalyticsnobehavioralprofilingandno = 이용 행태 분석도, 행동 프로파일링도 없습니다. 그 경로에 있는 제3자는 휴대전화의 푸시 서비스와, iphone의 경우 저희 경유 지점이 실행되는 네트워크를 가진 { $slot-1 }뿐입니다. 알림이 나를 지켜보는 수단이 되는 일은 결코 없습니다.
+account.services.noanalyticsnobehavioralprofilingandno = 분석(analytics)도, 행동 프로파일링도 없습니다. 그 경로에 있는 제3자는 휴대전화의 푸시 서비스와, iphone의 경우 저희 경유 지점이 실행되는 네트워크를 가진 { $slot-1 }뿐입니다. 알림이 나를 지켜보는 수단이 되는 일은 결코 없습니다.
 
 account.services.nocontentisretainednohumanreviews = 보존되는 내용 없음 · 검토하는 사람 없음 · 학습에 사용되는 것 없음
 
@@ -1646,7 +1646,7 @@ account.services.requestscout = scout 신청
 
 account.services.requestscoutaccess = scout 이용 신청
 
-account.services.requestscoutaccessforthissignin = 이 로그인 정보로 scout 이용을 신청하세요. 승인된 scout는 저널에서 기밀 컴퓨팅을 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
+account.services.requestscoutaccessforthissignin = 이 로그인 등록으로 scout 이용을 신청하세요. 승인된 scout는 저널에서 기밀 컴퓨팅을 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
 
 account.services.restore = 복원
 
@@ -1656,7 +1656,7 @@ account.services.scout = scout
 
 account.services.scout2 = scout
 
-account.services.scoutaccessforthissigninhas = 이 로그인 정보의 scout 이용 권한이 끝났습니다.
+account.services.scoutaccessforthissigninhas = 이 로그인 등록의 scout 이용 권한이 끝났습니다.
 
 account.services.scoutistesterprogramapprovedscoutscan = scout는 테스터 프로그램입니다. 승인된 scout는 저널에서 기밀 컴퓨팅을 켜고, solstone을 만들어 가는 데 도움이 되는 의견을 보낼 수 있습니다.
 
@@ -1748,9 +1748,9 @@ account.services.whatsnewinsolstone = solstone의 새로운 소식
 
 account.services.whatsolpbccansee = { $slot-1 }가 볼 수 있는 것
 
-account.services.whatsolpbcholdsforyoursign = { $slot-1 }가 내 로그인 정보에 대해 보유한 것. 다운로드할 수 있습니다.
+account.services.whatsolpbcholdsforyoursign = { $slot-1 }가 내 로그인 등록에 대해 보유한 것. 다운로드할 수 있습니다.
 
-account.services.whatsolpbcholdsforyoursign2 = { $slot-1 }가 내 로그인 정보에 대해 보유한 것.
+account.services.whatsolpbcholdsforyoursign2 = { $slot-1 }가 내 로그인 등록에 대해 보유한 것.
 
 account.services.whatyoupayforandwhenit = 결제하는 항목과 갱신 시점.
 
@@ -1764,15 +1764,15 @@ account.services.youchoosewhatitmayseeyourwholejournaloronlythe = 에이전트�
 
 account.services.yougetshortheadsuponyour = 휴대전화나 노트북으로 짧은 안내를 받으며, 내용 자체는 결코 받지 않습니다.
 
-account.services.youneverhavepayusbringyour = 저희에게 반드시 결제해야 하는 것은 아닙니다. 직접 운영하는 버킷(Backblaze B2, S3 등 어떤 버킷이든)을 무료로 쓸 수 있으며, 내 저널에서 설정합니다. 이 구독은 { $slot-1 }가 운영하는 저장소에만 적용됩니다.
+account.services.youneverhavepayusbringyour = 저희에게 돈을 내야 하는 일은 결코 없습니다. 직접 운영하는 버킷(Backblaze B2, S3 등 어떤 버킷이든)을 무료로 쓸 수 있으며, 내 저널에서 설정합니다. 이 구독은 { $slot-1 }가 운영하는 저장소에만 적용됩니다.
 
-account.services.youneverhavepayusonyour = 저희에게 반드시 결제해야 하는 것은 아닙니다. 내 네트워크(같은 Wi-Fi 또는 직접 운영하는 VPN)에서는 내 저널에 연결하는 것이 언제나 무료입니다. 이 구독은 { $slot-1 }가 운영하는 릴레이에만 적용됩니다.
+account.services.youneverhavepayusonyour = 저희에게 돈을 내야 하는 일은 결코 없습니다. 내 네트워크(같은 Wi-Fi 또는 직접 운영하는 VPN)에서는 내 저널에 연결하는 것이 언제나 무료입니다. 이 구독은 { $slot-1 }가 운영하는 릴레이에만 적용됩니다.
 
-account.services.youneverhavepayusyourjournal = 저희에게 반드시 결제해야 하는 것은 아닙니다. 내 저널에 연결하는 데 { $slot-1 }가 필요하지는 않습니다.
+account.services.youneverhavepayusyourjournal = 저희에게 돈을 내야 하는 일은 결코 없습니다. 내 저널에 연결하는 데 { $slot-1 }가 필요하지는 않습니다.
 
-account.services.youneverhavetopayus = 저희에게 반드시 결제해야 하는 것은 아닙니다.
+account.services.youneverhavetopayus = 저희에게 돈을 내야 하는 일은 결코 없습니다.
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = 저희에게 반드시 결제해야 하는 것은 아닙니다. 내 네트워크(같은 Wi-Fi 또는 직접 운영하는 VPN)에서는 내 저널에 연결하는 것이 언제나 무료입니다. 이 구독은 { $slot-1 }가 운영하는 릴레이에만 적용됩니다.
+account.services.youneverhavetopayusonyourownnetworksamewifiory = 저희에게 돈을 내야 하는 일은 결코 없습니다. 내 네트워크(같은 Wi-Fi 또는 직접 운영하는 VPN)에서는 내 저널에 연결하는 것이 언제나 무료입니다. 이 구독은 { $slot-1 }가 운영하는 릴레이에만 적용됩니다.
 
 account.services.yourchoice = 직접 선택
 
@@ -1882,7 +1882,7 @@ account.signin.nocodenetworklimit = 코드를 이메일로 보내지 않았습�
 
 account.signin.nocodenotsent = 지금은 코드를 이메일로 보내지 못했습니다. 몇 분 뒤에 다시 시도하세요. 문제가 계속되면 support@solstone.app으로 이메일을 보내세요. 도와드리겠습니다.
 
-account.signin.noemailaddressesforyoursignin = 로그인 정보에 이메일 주소가 없습니다.
+account.signin.noemailaddressesforyoursignin = 로그인 등록에 이메일 주소가 없습니다.
 
 account.signin.notfound = 찾을 수 없음
 
@@ -2236,7 +2236,7 @@ account.transparency.eachtimejournalaskedforbackupaccess = 저널이 백업 접�
 
 account.transparency.eachtimejournalaskedforconfidentialprocessing = 저널이 기밀 컴퓨팅을 요청한 각 시점과 그 접근이 부여되었는지 여부
 
-account.transparency.emailaddressesattachedyoursignin = 내 로그인 정보에 연결된 이메일 주소
+account.transparency.emailaddressesattachedyoursignin = 내 로그인 등록에 연결된 이메일 주소
 
 account.transparency.emaillookuphash = 이메일 조회용 해시
 
@@ -2314,9 +2314,9 @@ account.transparency.managepasskeys = 패스키 관리
 
 account.transparency.managesessions = 세션 관리
 
-account.transparency.managesignin = 로그인 정보 관리
+account.transparency.managesignin = 로그인 등록 관리
 
-account.transparency.managesignin2 = 로그인 정보 관리
+account.transparency.managesignin2 = 로그인 등록 관리
 
 account.transparency.method = 방법
 
@@ -2340,7 +2340,7 @@ account.transparency.on = 날짜
 
 account.transparency.operationaldnsverificationstate = 운영용 DNS 확인 상태
 
-account.transparency.operatormarkerforsolpbctestsign = { $slot-1 } 테스트 로그인 정보임을 나타내는 운영자 표시
+account.transparency.operatormarkerforsolpbctestsign = { $slot-1 } 테스트 로그인 등록임을 나타내는 운영자 표시
 
 account.transparency.operatorserviceorinternalowneridentifier = 운영자, 서비스 또는 내부 소유자 식별자
 
@@ -2474,9 +2474,9 @@ account.transparency.sessionauthenticationhash = 세션 인증 해시
 
 account.transparency.sessions = 세션 ·
 
-account.transparency.signin = 로그인 정보 ·
+account.transparency.signin = 로그인 등록 ·
 
-account.transparency.signinid = 로그인 정보 ID
+account.transparency.signinid = 로그인 등록 ID
 
 account.transparency.signinmanageyourservices = 서비스를 관리하려면 로그인하세요
 
@@ -2506,7 +2506,7 @@ account.transparency.stripeinvoicereference = { $slot-1 } 청구서 참조 코�
 
 account.transparency.stripesubscriptionreference = { $slot-1 } 구독 참조 코드
 
-account.transparency.structureiscommitmentwhatweholdfor = 구조 자체가 약속입니다. 로그인 정보에 대해 저희가 보유한 것은 여기에 표시되며, 누구인지 모를 때는 나열할 것이 없습니다.
+account.transparency.structureiscommitmentwhatweholdfor = 구조 자체가 약속입니다. 로그인 등록에 대해 저희가 보유한 것은 여기에 표시되며, 누구인지 모를 때는 나열할 것이 없습니다.
 
 account.transparency.stuckalerted = 멈춤 알림 보냄
 
@@ -2592,7 +2592,7 @@ account.transparency.yourservices = 내 서비스
 
 account.transparency.yourservicesandtheirstatus = 내 서비스와 그 상태
 
-account.transparency.yoursolstoneservicessignin = 내 solstone 서비스 로그인 정보
+account.transparency.yoursolstoneservicessignin = 내 solstone 서비스 로그인 등록
 
 account.transparency.yoursupportpage = 내 지원 페이지
 
