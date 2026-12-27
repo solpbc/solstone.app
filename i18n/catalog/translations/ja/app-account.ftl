@@ -1026,7 +1026,7 @@ account.portal.downloadfile = ファイルをダウンロード
 
 account.portal.downloadwhatsolpbcholdsbeforeyour = サインイン登録が解除される前に、{ $slot-1 }が保持しているものをダウンロード
 
-account.portal.english.notice = 利用規約とプライバシーポリシー、そして支払い手続き、解約、購入の取り消しの手順は、英語で書かれています。質問がある場合は、support.solstone.appでお問い合わせください。
+account.portal.english.notice = 利用規約とプライバシーポリシー、そして支払い、解約、契約の撤回の各手順は、英語で書かれています。質問がある場合は、support.solstone.appでお問い合わせください。
 
 account.portal.entercodesentyourverifiedemailaddress = 確認済みのメールアドレスに送信したコードを入力してください。
 
