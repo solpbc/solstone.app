@@ -687,8 +687,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.thesolstonelogostackedoversolstoneapp.v2": {
-    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f737461636b65646f766572736f6c73746f6e656170702e7632",
+  "site.brand.thesolstonelogostackedoversolstoneapp.v3": {
+    resourceKey: "m736974652e6272616e642e746865736f6c73746f6e656c6f676f737461636b65646f766572736f6c73746f6e656170702e7633",
     formatIntent: "text",
     arguments: [
     ],

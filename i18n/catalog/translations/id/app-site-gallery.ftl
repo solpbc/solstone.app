@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = logo, susunan logo, ik
 
 site.brand.thesolstonelogosringagraphic.v2 = cincin logo { $slot-1 } (elemen grafis, bukan teks, sehingga berada di luar aturan kontras teks); hanya hiasan
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = logo { $slot-1 } ditumpuk di atas { $slot-2 }{ $slot-3 }{ $slot-4 }, diset dengan Comfortaa Bold — susunan logo pertama dalam sistem ini, untuk pakaian, stiker, dan cetak. gunakan warna penuh di setiap permukaan — logo adalah logotype, sehingga oranye merek tetap digunakan pada krem { $slot-5 } latar terang — dan putih pada pakaian gelap. jaga sinar dan URL tetap bersama { $slot-6 } jangan dipotong.
-
 site.brand.thesolstonepalettethesolpbcwordmark = palet { $slot-1 }. wordmark { $slot-2 } menggunakan emas dan oranye yang sama.
 
 site.brand.thesolsystem = sistem sol

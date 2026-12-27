@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } లోగ�
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } లోగో రింగ్ (ఇది గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం దీనికి వర్తించదు); అలంకారానికి మాత్రమే
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } లోగో, Comfortaa Boldలో ఉన్న { $slot-2 }{ $slot-3 }{ $slot-4 } పైన ఉంటుంది — దుస్తులు, స్టిక్కర్‌లు, ముద్రణ కోసం ఈ సిస్టమ్‌లో మొదటి లాకప్. అన్ని ఉపరితలాలపైనా పూర్తి రంగు రూపాన్ని వాడండి — ఇది లోగోటైప్ కాబట్టి క్రీమ్ { $slot-5 } లేత నేపథ్యాలపై బ్రాండ్ నారింజను ఉంచవచ్చు — ముదురు దుస్తులపై తెలుపును వాడండి. కిరణాలు, URL కలిసే ఉండాలి { $slot-6 } కత్తిరించవద్దు.
-
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } పాలెట్. { $slot-2 } వర్డ్‌మార్క్ అదే బంగారం మరియు నారింజ వాడుతుంది.
 
 site.brand.thesolsystem = sol సిస్టమ్

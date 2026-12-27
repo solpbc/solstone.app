@@ -216,8 +216,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 }のロゴ�
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 }のロゴの輪（テキストではなく図形なので、テキストのコントラスト規則の対象外）。装飾のみ
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 }のロゴを{ $slot-2 }{ $slot-3 }{ $slot-4 }の上に重ね、Comfortaa Boldで組んだものです。このシステムで最初のロゴの組み合わせで、衣類、ステッカー、印刷物に使います。どの面でもフルカラーを使います。このロゴはロゴタイプなので、クリーム色 { $slot-5 } 明るい色の上でもブランドのオレンジがそのまま使えます。暗い色の衣類では白を使います。光線とURLは離さず { $slot-6 } 切り落とさないでください。
-
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 }のパレットです。{ $slot-2 }のワードマークも、同じゴールドとオレンジを使っています。
 
 site.brand.thesolsystem = solの色

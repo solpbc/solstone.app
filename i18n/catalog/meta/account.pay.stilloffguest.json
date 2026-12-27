@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, after paying for confidential processing or encrypted backup without signing in.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 480,
+  "source_revision": "aec87aad4099590b4e12c1171979508c2f8d01b5b10677e4e12dc01da8473639",
+  "risk": "payment",
+  "auto_merge": false
+}

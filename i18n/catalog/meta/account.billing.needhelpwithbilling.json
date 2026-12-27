@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderBilling (separateCustomers). Followed by the support link and a period via linkedSentence.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 160,
+  "source_revision": "41ae7b21c9e10ab547c1bce1875b10cc35beb4e2cd501e84d040cebb377715b2",
+  "risk": "routine",
+  "auto_merge": true
+}

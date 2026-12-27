@@ -11010,6 +11010,13 @@
       ]
     },
     {
+      "id": "account.billing.needhelpwithbilling",
+      "source": "41ae7b21c9e10ab547c1bce1875b10cc35beb4e2cd501e84d040cebb377715b2",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.billing.nopaidserviceisonyoursign",
       "source": "0a2cd936c447aa630c0c595774de3a5130aaaebff09b2298fe4f594013937399",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -12470,6 +12477,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.billing.stripeholdsyourcardseparate",
+      "source": "fc8ff8fc02c1303d27c36d6602790174da212250078fd485affb243b3e808e3a",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "acf82b750647f612c59411ef74cf1ecd40daea2a6ca7dedbbf938b37f7103b12",
+      "locales": []
     },
     {
       "id": "account.billing.stripeholdsyourcardyourreceiptsand",
@@ -38308,6 +38322,13 @@
       ]
     },
     {
+      "id": "account.pay.confirmingguest",
+      "source": "ba6e680080bc92135e3ec1da7680d9f3cbf4222e34a2517721669466f3037c50",
+      "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
+      "protected": "3b53c69191e645dd16c714d39bb3f20f0223d509bbd2573649cb83ed334a568f",
+      "locales": []
+    },
+    {
       "id": "account.pay.confirmingsolstoneme",
       "source": "b19131b99d9be4657a85ddeac62f6d8517d5c74d82f7f8aac75fcf7d6aed0381",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -39942,6 +39963,13 @@
       ]
     },
     {
+      "id": "account.pay.stilloffguest",
+      "source": "aec87aad4099590b4e12c1171979508c2f8d01b5b10677e4e12dc01da8473639",
+      "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.stilloffsolstoneme",
       "source": "74831a20de0c726afe53621d51eccf3f9e0a86620a0c3b965e8c13b66be041f3",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -40028,6 +40056,13 @@
       ]
     },
     {
+      "id": "account.pay.stilloffsolstonemeguest",
+      "source": "27fd542a644847163c960a6245add2a18f5d099134112f762e35e8cfb6e500c4",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
+    },
+    {
       "id": "account.pay.stoppedwaiting",
       "source": "4807e8dd3dbf7f94a866e1837823000fef0a419dea6228a0a3477108d9b90390",
       "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
@@ -40112,6 +40147,13 @@
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         }
       ]
+    },
+    {
+      "id": "account.pay.stoppedwaitingguest",
+      "source": "50bc55c07db2e140c0766eed21bf54ec5cea8f533370718caff74c72faae63a5",
+      "contract": "49f82a9d70953cb999dde690a2e3a477df8ed62159e2a3dadef55cb17603410b",
+      "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "locales": []
     },
     {
       "id": "account.pay.theresnothingtopay",
@@ -134115,7 +134157,7 @@
     },
     {
       "id": "site.brand.scanverifiedwithtwodecodersencodessolstone.v2",
-      "source": "481781579075acd7cb17c24fe82216cbe6ddaf7da698935650dac5448094cfe2",
+      "source": "4c3d15d39ce0e409f0f39d6220395723d5b9982680e0d3ce19ee44779ebaefcb",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "4d70f12fe94d341a810733b8a4463f326ca6ecd239f5fe49f80dd1da25c8beda",
       "locales": [
@@ -136695,7 +136737,7 @@
     },
     {
       "id": "site.brand.thelogosbeams.v2",
-      "source": "7cfbb2fba980273473ddf52bbcb6b53303069d30834e4580a2fd1ebe12fa7f90",
+      "source": "d2c4d6fd2d730e9f405f55e703e06ada32040e3314b8c804cc1bdae5c33210f6",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [
@@ -136953,7 +136995,7 @@
     },
     {
       "id": "site.brand.thesolstonelogoisthesunitself.v2",
-      "source": "130c5c2eb5c056399d74dd20fc765d24bb708e224d36308dc2ccddf452901676",
+      "source": "878a010afbd65f3f157f7b46b668c45687b9863c647c1eb362fc79d7d9a6af43",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "3c4b3fd68d7f67c87e575c4dcede23c1d5ea04e85f15b9c1fb44da32dcdf4df6",
       "locales": [
@@ -137211,7 +137253,7 @@
     },
     {
       "id": "site.brand.thesolstonelogosringagraphic.v2",
-      "source": "d62d5717c2c6495f3f36b9858d462ff600ec4c930ff5ff43390000ec0b23cb0c",
+      "source": "20b2c116375b70b96f62f90b92416125c3aa395964e45c5ab58dd6ef6ad65b0e",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "e4abed620805489dfe94c2abbbfa49ece56f3b22437d16fcce4201103f126368",
       "locales": [
@@ -137296,90 +137338,11 @@
       ]
     },
     {
-      "id": "site.brand.thesolstonelogostackedoversolstoneapp.v2",
-      "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
+      "id": "site.brand.thesolstonelogostackedoversolstoneapp.v3",
+      "source": "e858c713ed4a9296f6c60ede5184a42163fca68430d04634ae626af62da2f70f",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-      "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a",
-      "locales": [
-        {
-          "locale": "de",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "es-419",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "fr",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "hi",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "id",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "it",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "ja",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "ko",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "my",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "pt-BR",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "te",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "th",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        },
-        {
-          "locale": "zh-Hans",
-          "source": "21bc6309a8da6cc64e96fe0fb9f6f0ea0722f570fe8a1353c0dca15f3c397214",
-          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
-          "protected": "dd3a73e1fb23649c38cc3a56045ef18aac6c13c52a468c0722aa3d286df5933a"
-        }
-      ]
+      "protected": "20a88bebe821fa00a76f2b807d39930e1952517f7947431acbc034bd20e6c345",
+      "locales": []
     },
     {
       "id": "site.brand.thesolstonepalettethesolpbcwordmark",
@@ -334581,7 +334544,7 @@
     },
     {
       "id": "site.releases.watchchannels",
-      "source": "43d112a7ea8b544714bd03bed88102dc8f4899efd5275ef1910d58e5ddbde64f",
+      "source": "c3f9471321b31eeca89dbf595cc11e0bda5ccfbb5b021298ef70891a4f1f6a20",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
       "locales": [

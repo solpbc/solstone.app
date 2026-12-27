@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } का ल
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } लोगो की रिंग (एक ग्राफ़िक, टेक्स्ट नहीं, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम लागू नहीं होता)। सिर्फ़ सजावट के लिए।
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } का लोगो Comfortaa Bold में लिखे { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर है। यह ब्रांड प्रणाली का पहला संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर पृष्ठभूमि पर फ़ुल-कलर रूप इस्तेमाल करें। यह लोगो एक लोगोटाइप है, इसलिए ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की पृष्ठभूमि पर चलता है। गहरे कपड़ों पर सफ़ेद रूप इस्तेमाल करें। किरणें और URL साथ रखें { $slot-6 } काटें नहीं।
-
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } के रंग। { $slot-2 } के वर्डमार्क में वही सुनहरा और नारंगी इस्तेमाल होता है।
 
 site.brand.thesolsystem = sol प्रणाली

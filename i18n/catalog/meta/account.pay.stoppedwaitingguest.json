@@ -1,0 +1,21 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, when payment came after the journal stopped waiting for it, after paying without signing in.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 480,
+  "source_revision": "50bc55c07db2e140c0766eed21bf54ec5cea8f533370718caff74c72faae63a5",
+  "risk": "payment",
+  "auto_merge": false
+}

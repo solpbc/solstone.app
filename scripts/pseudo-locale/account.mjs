@@ -252,10 +252,10 @@ export async function runAccountPseudoLocale(repoRoot, { markLegal = true } = {}
     ],
     hasCustomer: true, csrf: 'fixture-csrf', menu, nowSeconds: Math.floor(nowMs / 1000),
   }), { captureKey: 'account:/billing' });
-  add('billing-return-success', htmlMod.renderBillingReturn({ status: 'success', menu, splRetired: false }));
-  add('billing-return-cancel', htmlMod.renderBillingReturn({ status: 'cancel', menu, splRetired: false }));
-  add('billing-return-retired-success', htmlMod.renderBillingReturn({ status: 'success', menu, splRetired: true }));
-  add('billing-return-retired-cancel', htmlMod.renderBillingReturn({ status: 'cancel', menu, splRetired: true }));
+  add('paid-return-signed-in', htmlMod.renderPaidReturn({ tag: 'spp', state: 'paid' }));
+  add('paid-return-guest-paid', htmlMod.renderPaidReturn({ tag: 'sme', state: 'paid', buyer: { email: 'fixture@example.invalid', canFix: true, csrf: 'fixture-csrf' } }));
+  add('paid-return-guest-late', htmlMod.renderPaidReturn({ tag: 'spb', state: 'late', buyer: { email: '', canFix: false } }));
+  add('paid-return-guest-confirming', htmlMod.renderPaidReturn({ tag: 'spp', state: 'confirming', buyer: { email: '', canFix: false } }));
 
   // --- /enable/* turn-on & restore flows ---
   add('enable-scout', htmlMod.renderEnableScout());

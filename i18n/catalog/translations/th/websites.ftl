@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = โลโก้ ชุ
 
 site.brand.thesolstonelogosringagraphic.v2 = วงแหวนของโลโก้ { $slot-1 } (เป็นกราฟิก ไม่ใช่ข้อความ จึงอยู่นอกกฎคอนทราสต์ข้อความ) ใช้ตกแต่งเท่านั้น
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = โลโก้ { $slot-1 } อยู่เหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้ Comfortaa Bold เป็นชุดจัดวางตราและชื่อแรกของระบบ ใช้กับเสื้อผ้า สติกเกอร์ และของพิมพ์ ใช้แบบสีเต็มได้ทุกพื้น โลโก้เป็นตราสัญลักษณ์แบบตัวอักษร จึงใช้สีส้มแบรนด์บนพื้นครีม { $slot-5 } พื้นสว่างได้ ส่วนเสื้อผ้าสีเข้มใช้แบบขาว ให้ลำแสงอยู่กับ URL เสมอ { $slot-6 } ห้ามตัดขอบ
-
 site.brand.thesolstonepalettethesolpbcwordmark = ชุดสีของ { $slot-1 } เวิร์ดมาร์ก { $slot-2 } ใช้สีทองและสีส้มเดียวกัน
 
 site.brand.thesolsystem = ระบบ sol

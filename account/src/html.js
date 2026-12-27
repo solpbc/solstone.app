@@ -535,10 +535,12 @@ export function renderPaidReturn({ tag, state, buyer = null, signInHref = null }
   if (state === 'stopped') return renderPurchaseStopped(tag === 'sme' ? '' : service);
   const confirming = state === 'confirming';
   const title = t(confirming ? 'account.pay.yourpaymentisbeingconfirmed' : 'account.pay.paymentreceived');
-  const lead = confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t('account.pay.confirming', { service }))
-    : state === 'late' ? t('account.pay.stoppedwaiting', { service })
+  const lead = confirming ? (tag === 'sme' ? t('account.pay.confirmingsolstoneme') : t(buyer ? 'account.pay.confirmingguest' : 'account.pay.confirming', { service }))
+    : state === 'late' ? t(buyer ? 'account.pay.stoppedwaitingguest' : 'account.pay.stoppedwaiting', { service })
       : tag === 'sme' ? t('account.pay.finishessolstoneme') : t('account.pay.finishes', { service });
-  const stillOff = state !== 'paid' ? '' : tag === 'sme' ? t('account.pay.stilloffsolstoneme') : t('account.pay.stilloff', { service });
+  const stillOff = state !== 'paid' ? ''
+    : tag === 'sme' ? t(buyer ? 'account.pay.stilloffsolstonemeguest' : 'account.pay.stilloffsolstoneme')
+      : t(buyer ? 'account.pay.stilloffguest' : 'account.pay.stilloff', { service });
   return layout({
     title,
     body: `${brandbar()}
@@ -2346,8 +2348,7 @@ export function renderBilling({ entries, hasCustomer, separateCustomers = false,
 </div>`;
   const history = entries.filter(entry => entry.entitlement?.source === 'stripe' && entry.entitlement.source_ref);
   const manage = separateCustomers
-    ? history.map(entry => `<div class="card"><h2>${esc(entry.name)}</h2>${billingPortalForm({ csrf, action: '/billing/manage', service: entry.service })}</div>`).join('') +
-      `<a class="back" href="/support">${htmlText('account.portal.support')}</a>`
+    ? `${history.length ? `<p class="intro" style="margin:22px 0 12px">${htmlText('account.billing.stripeholdsyourcardseparate')}</p>` : ''}${history.map(entry => `<div class="card"><h2>${esc(entry.name)}</h2>${billingPortalForm({ csrf, action: '/billing/manage', service: entry.service })}</div>`).join('')}\n<p class="disclosure">${linkedSentence(htmlText('account.billing.needhelpwithbilling'), `<a href="/support">${htmlText('account.portal.support')}</a>`)}</p>`
     : hasCustomer
     ? `<div class="card" style="margin-top:22px">
   <p>${htmlText('account.billing.stripeholdsyourcardyourreceiptsand')}</p>

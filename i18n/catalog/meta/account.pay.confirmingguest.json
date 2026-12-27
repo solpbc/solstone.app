@@ -1,0 +1,33 @@
+{
+  "description": "Account portal message.",
+  "context": "html.js: renderPaidReturn, after paying without signing in, while payment is still being confirmed. \"It\" is first the payment named in the heading above, then the journal.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 750,
+  "source_revision": "ba6e680080bc92135e3ec1da7680d9f3cbf4222e34a2517721669466f3037c50",
+  "risk": "payment",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "sol pbc"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "Stripe"
+    }
+  ]
+}

@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = das { $slot-1 }-Logo, 
 
 site.brand.thesolstonelogosringagraphic.v2 = der Ring des { $slot-1 }-Logos (eine Grafik, kein Text, also außerhalb der Textkontrast-Regel); nur Dekoration
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = das { $slot-1 }-Logo, gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold — das erste Lockup im System, für Kleidung, Aufkleber und Druck. nutze Vollfarbe auf jeder Fläche — das Logo ist ein Logotyp, also hält das Marken-Orange auf Creme { $slot-5 } hell — und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen { $slot-6 } schneide nicht zu.
-
 site.brand.thesolstonepalettethesolpbcwordmark = die Palette von { $slot-1 }. die Wortmarke von { $slot-2 } nutzt dasselbe Gold und dasselbe Orange.
 
 site.brand.thesolsystem = das sol-System

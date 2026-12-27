@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = il logo { $slot-1 }, i
 
 site.brand.thesolstonelogosringagraphic.v2 = l'anello del logo di { $slot-1 } (una grafica, non testo, quindi fuori dalla regola di contrasto del testo); solo decorazione
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = il logo { $slot-1 } impilato sopra { $slot-2 }{ $slot-3 }{ $slot-4 }, composto in Comfortaa Bold — il primo lockup del sistema, per abbigliamento, adesivi e stampa. usa la versione a colori su ogni superficie — il logo è un logotipo, quindi l'arancione del brand regge su crema { $slot-5 } chiaro — e quella bianca sui capi scuri. tieni insieme i raggi e l'URL { $slot-6 } non ritagliare.
-
 site.brand.thesolstonepalettethesolpbcwordmark = la palette di { $slot-1 }. il logotipo di { $slot-2 } usa lo stesso oro e lo stesso arancione.
 
 site.brand.thesolsystem = il sistema sol

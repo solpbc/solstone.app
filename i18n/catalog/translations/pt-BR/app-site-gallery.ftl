@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = o logo { $slot-1 }, as
 
 site.brand.thesolstonelogosringagraphic.v2 = o anel do logo { $slot-1 } (um gráfico, não texto, então fora da regra de contraste de texto); só decoração
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, composto em Comfortaa Bold — a primeira composição da marca do sistema, para roupas, adesivos e impressão. use a versão em cores em todas as superfícies — o logo é um logotipo, então o laranja da marca se mantém nos fundos creme { $slot-5 } claros — e branco em roupas escuras. mantenha os raios e a URL juntos { $slot-6 } não recorte.
-
 site.brand.thesolstonepalettethesolpbcwordmark = a paleta do { $slot-1 }. o wordmark { $slot-2 } usa o mesmo ouro e o mesmo laranja.
 
 site.brand.thesolsystem = o sistema sol

@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志�
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 标志的环（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = { $slot-1 } 标志叠在 { $slot-2 }{ $slot-3 }{ $slot-4 } 之上，以 Comfortaa Bold 排版——系统里的第一套标志与名称的锁定组合，用于服装、贴纸和印刷。每个表面都用全彩——标志是字标，因此品牌橙在奶油色 { $slot-5 } 浅色上保持不变，深色服装上则用白色。光束和 URL 留在一起 { $slot-6 } 不要裁切。
-
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 的调色板。{ $slot-2 } 的文字标志使用同样的金色和橙色。
 
 site.brand.thesolsystem = sol 色系

@@ -824,6 +824,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.billing.needhelpwithbilling": {
+    resourceKey: "m6163636f756e742e62696c6c696e672e6e65656468656c707769746862696c6c696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.billing.nopaidserviceisonyoursign": {
     resourceKey: "m6163636f756e742e62696c6c696e672e6e6f706169647365727669636569736f6e796f75727369676e",
     formatIntent: "text",
@@ -934,6 +940,12 @@ const MESSAGES = {
     formatIntent: "text",
     arguments: [
       { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.billing.stripeholdsyourcardseparate": {
+    resourceKey: "m6163636f756e742e62696c6c696e672e737472697065686f6c6473796f7572636172647365706172617465",
+    formatIntent: "text",
+    arguments: [
     ],
   },
   "account.billing.stripeholdsyourcardyourreceiptsand": {
@@ -3017,6 +3029,13 @@ const MESSAGES = {
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.pay.confirmingguest": {
+    resourceKey: "m6163636f756e742e7061792e636f6e6669726d696e676775657374",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.pay.confirmingsolstoneme": {
     resourceKey: "m6163636f756e742e7061792e636f6e6669726d696e67736f6c73746f6e656d65",
     formatIntent: "text",
@@ -3136,14 +3155,34 @@ const MESSAGES = {
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.pay.stilloffguest": {
+    resourceKey: "m6163636f756e742e7061792e7374696c6c6f66666775657374",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.pay.stilloffsolstoneme": {
     resourceKey: "m6163636f756e742e7061792e7374696c6c6f6666736f6c73746f6e656d65",
     formatIntent: "text",
     arguments: [
     ],
   },
+  "account.pay.stilloffsolstonemeguest": {
+    resourceKey: "m6163636f756e742e7061792e7374696c6c6f6666736f6c73746f6e656d656775657374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.pay.stoppedwaiting": {
     resourceKey: "m6163636f756e742e7061792e73746f7070656477616974696e67",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.pay.stoppedwaitingguest": {
+    resourceKey: "m6163636f756e742e7061792e73746f7070656477616974696e676775657374",
     formatIntent: "text",
     arguments: [
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },

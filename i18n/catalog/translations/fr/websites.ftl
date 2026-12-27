@@ -214,8 +214,6 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = le logo de { $slot-1 }
 
 site.brand.thesolstonelogosringagraphic.v2 = l’anneau du logo de { $slot-1 } (un élément graphique et non du texte, donc non soumis à la règle de contraste du texte), uniquement décoratif
 
-site.brand.thesolstonelogostackedoversolstoneapp.v2 = le logo de { $slot-1 } au-dessus de { $slot-2 }{ $slot-3 }{ $slot-4 }, en Comfortaa Bold. c’est le premier bloc-signature du système, pour les vêtements, les autocollants et l’impression. utilise la version en couleurs sur toutes les surfaces : comme c’est un logotype, l’orange de la marque fonctionne sur crème { $slot-5 } fond clair. sur un vêtement sombre, utilise le blanc. garde les rayons et l’URL ensemble { $slot-6 } ne coupe rien de l’ensemble.
-
 site.brand.thesolstonepalettethesolpbcwordmark = la palette de { $slot-1 }. le logo typographique de { $slot-2 } utilise les mêmes or et orange.
 
 site.brand.thesolsystem = le système sol
