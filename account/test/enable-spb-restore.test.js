@@ -1,5 +1,6 @@
 import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { t } from '../../i18n/account.mjs';
 import worker from '../src/index.js';
 import { decryptEmail, hashServiceHandoffNonce } from '../src/crypto.js';
 import { rotateSpbBindingToken } from '../src/db.js';
@@ -288,6 +289,52 @@ describe('/enable/backup?intent=restore-v2', () => {
     expect((await bindingRow(account.accountId, INSTANCE_B)).token_hash).toBe('hash-b');
   });
 
+  it.each([true, false])('keeps a partial backup selectable without reporting first-page totals (next page available: %s)', async (available) => {
+    const testEnv = makeTestEnv();
+    const { accountId } = await seedAccount({ testEnv });
+    const { cookie } = await seedSession(accountId, { testEnv });
+    await seedEntitlement({ accountId, service: SERVICE, status: 'active' });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_A, tokenHash: 'writer-a', createdAt: Date.UTC(2025, 0, 1) });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_B, tokenHash: 'writer-b', createdAt: Date.UTC(2025, 1, 1) });
+    const partial = prefix(accountId, INSTANCE_A);
+    const complete = prefix(accountId, INSTANCE_B);
+    const { calls } = installRestoreS3(testEnv, {
+      [partial]: {
+        first: objects('a'),
+        next: available ? [{ key: 'a/later', size: 4096, lastModified: '2026-12-01T00:00:00Z' }] : null,
+      },
+      [complete]: [{ key: 'b/journal', size: 8192, lastModified: '2025-09-01T00:00:00Z' }],
+    });
+
+    const get = new Request(restoreUrl(), { headers: { Cookie: cookie } });
+    let selectedInstance;
+    for (const request of [get, restoreConfirm({ cookie })]) {
+      const response = await worker.fetch(request, testEnv);
+      expect(response.status).toBe(200);
+      const labels = (await response.text()).match(/<label\b[^>]*>[\s\S]*?<\/label>/g);
+      const visible = (label) => label.replace(/<[^>]*>/g, '').trim();
+      const row = (id) => labels.find((label) => visible(label).includes(id));
+      const truncated = row(INSTANCE_A);
+      expect(visible(truncated).split(INSTANCE_A)[1].trim()).toBe(t('account.services.enabled2', { date: '2025-01-01' }));
+      const full = visible(row(INSTANCE_B));
+      expect(full).toContain('2025-02-01');
+      expect(full).toContain('8 KB');
+      expect(full).toContain('2025-09-01');
+      selectedInstance = truncated.match(/name="selected_instance" value="([^"]+)"/)[1];
+      expect(selectedInstance).toBe(INSTANCE_A);
+      expect(await handoffRow(NONCE_A, testEnv)).toBeNull();
+    }
+
+    const confirm = await worker.fetch(restoreConfirm({ cookie, selectedInstance }), testEnv);
+    expect(confirm.status).toBe(200);
+    expect(await consume(NONCE_A, testEnv)).toMatchObject({ status: 'approved', instance_id: INSTANCE_A, prefix: partial });
+    expect((await bindingRow(accountId, INSTANCE_A)).token_hash).toBe('writer-a');
+    expect((await bindingRow(accountId, INSTANCE_B)).token_hash).toBe('writer-b');
+    expect(calls.some(({ url }) => url.searchParams.has('continuation-token'))).toBe(false);
+    expect(calls.map(({ url }) => url.searchParams.get('prefix')).sort())
+      .toEqual([partial, partial, partial, complete, complete, complete]);
+  });
+
   it('resolves every binding concurrently so render time does not scale with binding count', async () => {
     const testEnv = makeTestEnv();
     const account = await seedAccount({ email: 'restore-concurrent@example.com', testEnv });
@@ -451,6 +498,8 @@ describe('/enable/backup?intent=restore-v2', () => {
     installRestoreS3(r2Env, { [prefix(r2Account.accountId, INSTANCE_A)]: 'fail' });
     const r2Failure = await worker.fetch(new Request(restoreUrl({ nonce: NONCE_A }), { headers: { Cookie: r2Session.cookie } }), r2Env);
     expect(r2Failure.status).toBe(503);
+    const failedConfirm = await worker.fetch(restoreConfirm({ cookie: r2Session.cookie, selectedInstance: INSTANCE_A }), r2Env);
+    expect(failedConfirm.status).toBe(503);
     await expect(handoffRow(NONCE_A, r2Env)).resolves.toBeNull();
     await expect(bindingRow(r2Account.accountId, INSTANCE_A)).resolves.toMatchObject({ token_hash: 'before-r2' });
 
@@ -502,9 +551,13 @@ function installRestoreS3(testEnv, byPrefix) {
   return installS3FetchMock(testEnv, {
     default: async ({ method, url }) => {
       if (method !== 'GET' || url.searchParams.get('list-type') !== '2') throw new Error('unexpected restore R2 request');
-      const value = byPrefix[url.searchParams.get('prefix')] || [];
+      const listing = byPrefix[url.searchParams.get('prefix')] || [];
+      const continued = url.searchParams.has('continuation-token');
+      const value = continued ? listing.next ?? 'fail' : listing.first ?? listing;
       if (value === 'fail') return new Response('<Error><Code>InternalError</Code></Error>', { status: 500 });
-      return new Response(`<ListBucketResult><IsTruncated>false</IsTruncated>${value
+      const truncated = !continued && !!listing.first;
+      const token = truncated && listing.next ? '<NextContinuationToken>more</NextContinuationToken>' : '';
+      return new Response(`<ListBucketResult><IsTruncated>${truncated}</IsTruncated>${token}${value
         .map((object) => `<Contents><Key>${object.key}</Key><LastModified>${object.lastModified}</LastModified><Size>${object.size}</Size></Contents>`)
         .join('')}</ListBucketResult>`, { headers: { 'Content-Type': 'application/xml' } });
     },

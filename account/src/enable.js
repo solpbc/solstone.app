@@ -847,18 +847,14 @@ async function resolveSpbBindingRestore({ env, accountId, binding, nowMs }) {
   if (!credential) throw new Error('could not mint restore proof credential');
   const listing = await listObjectsV2(env, credential, { prefix, nowMs });
   if (listing.keys.length > 0) {
-    const sizeBytes = listing.objects.reduce((total, object) => total + object.size, 0);
-    if (!Number.isSafeInteger(sizeBytes)) throw new Error('invalid restore object size total');
-    return {
-      kind: 'recoverable',
-      candidate: {
-        instanceId,
-        createdAt: binding.created_at,
-        prefix,
-        lastBackupMs: Math.max(...listing.objects.map((object) => object.lastModifiedMs)),
-        sizeBytes,
-      },
-    };
+    const candidate = { instanceId, createdAt: binding.created_at, prefix };
+    // One page proves the backup exists, but later pages may contain newer objects.
+    if (!listing.isTruncated) {
+      candidate.sizeBytes = listing.objects.reduce((total, object) => total + object.size, 0);
+      if (!Number.isSafeInteger(candidate.sizeBytes)) throw new Error('invalid restore object size total');
+      candidate.lastBackupMs = Math.max(...listing.objects.map((object) => object.lastModifiedMs));
+    }
+    return { kind: 'recoverable', candidate };
   }
 
   const audit = await findSpbSweepAudit(env.DB, { accountId, instanceId, prefix });
