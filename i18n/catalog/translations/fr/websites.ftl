@@ -2578,9 +2578,9 @@ site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = ce qui a été 
 
 site.featuresevidence.whereanagentsnoteslive = où sont gardées les notes d’un agent
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = qui a parlé{ $slot-1 }{ $slot-2 }ta voix enregistrée d’abord{ $slot-3 }, puis d’autres voix que tu as nommées, en affinant quand le contexte comme une invitation de calendrier fournit des noms à vérifier, et sans nom quand aucune voix ne correspond{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = qui a parlé{ $slot-1 }{ $slot-2 }ta voix enregistrée d’abord{ $slot-3 }, puis d’autres voix que tu as nommées, en affinant quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, et sans nom quand aucune voix ne correspond{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }qui a parlé.{ $slot-2 } d’abord ta voix enregistrée, puis d’autres voix que tu as nommées : quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, seules les voix enregistrées de ces personnes sont essayées, et une correspondance doit quand même ressembler davantage à l’une d’elles qu’à n’importe quelle autre voix enregistrée. quand une voix n’est qu’une correspondance possible, ton journal suggère un nom que tu peux confirmer ou changer. quand aucune voix enregistrée ne correspond, ou que deux sont trop proches, la réplique reste sans nom. dire qui a parlé sur une réplique ne vaut que pour celle-ci et ne sert jamais de preuve pour cette voix.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }qui a parlé.{ $slot-2 } d’abord ta voix enregistrée, puis d’autres voix que tu as nommées : quand un élément de contexte comme une invitation de calendrier fournit des noms à vérifier, seules les voix enregistrées de ces personnes sont essayées, et une correspondance doit quand même ressembler davantage à l’une d’elles qu’à n’importe quelle autre voix enregistrée. quand une voix n’est qu’une correspondance possible, ton journal suggère un nom que tu peux confirmer ou changer. quand aucune voix enregistrée ne correspond, ou que deux sont trop proches, la réplique reste sans nom. dire qui a parlé sur une réplique ne vaut que pour celle-ci et ne devient jamais un élément de preuve sur cette voix.
 
 site.featuresevidence.yourcorrectionyou = ta correction{ $slot-1 }toi{ $slot-2 }
 
@@ -4800,4 +4800,4 @@ site.pagegallery.sleepchart = sommeil et énergie
 site.pagegallery.day = jour
 site.pagegallery.month = mois
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = le logo { $slot-1 } superposé à { $slot-2 }{ $slot-3 }{ $slot-4 }, composé en Comfortaa Bold : le premier bloc-signature du système, pour les vêtements, les autocollants et l’impression. utilise la version en couleur sur chaque surface (le logo est un logotype ; l’orange de la marque reste donc valable sur fond crème { $slot-5 } clair) et la version blanche sur les vêtements foncés. garde les rayons et l’URL ensemble. ne recadre pas.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = le logo { $slot-1 } empilé au-dessus de { $slot-2 }{ $slot-3 }{ $slot-4 }, composé en Comfortaa Bold : le premier bloc-signature du système, pour les vêtements, les autocollants et l’impression. utilise la version en couleur sur chaque surface (le logo est un logotype ; l’orange de la marque reste donc valable sur fond crème { $slot-5 } clair) et la version blanche sur les vêtements foncés. garde les rayons et l’URL ensemble. ne recadre pas.

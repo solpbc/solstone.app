@@ -2460,6 +2460,6 @@ account.pay.confirmingguest = { $slot-1 } 正在等待 { $slot-2 } 的确认。�
 
 account.pay.stilloffguest = 几分钟后，如果你的 journal 仍显示 { $service } 已关闭，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
 
-account.pay.stilloffsolstonemeguest = 10 分钟后，如果你的 journal 仍显示 solstone.me 未打开，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
+account.pay.stilloffsolstonemeguest = 10 分钟后，如果你的 journal 仍显示 solstone.me 未开启，再次付款前先查看确认邮件，或使用购买时的电子邮件登录。
 
 account.pay.stoppedwaitingguest = 你的 journal 已停止等待，所以 { $service } 仍处于关闭状态。再次付款前先查看确认邮件，或使用购买时的电子邮件登录。

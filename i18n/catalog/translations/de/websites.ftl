@@ -2538,7 +2538,7 @@ site.featuresevidence.whereanagentsnoteslive = wo die Notizen eines Agenten lieg
 
 site.featuresevidence.whosaidityoursavedvoicefirstthen = wer es gesagt hat{ $slot-1 }{ $slot-2 }deine gespeicherte Stimme zuerst{ $slot-3 }, dann andere Stimmen, die du benannt hast, eingegrenzt, wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, und ohne Namen, wenn keine Stimme passt{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann andere Stimmen, die du benannt hast: wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, werden nur die gespeicherten Stimmen dieser Personen versucht, und ein Treffer muss trotzdem ähnlicher zu ihnen klingen als zu jeder anderen gespeicherten Stimme. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesprochen hat.{ $slot-2 } zuerst deine gespeicherte Stimme, dann andere Stimmen, die du benannt hast: wenn Kontext wie eine Kalendereinladung Namen zum Prüfen liefert, werden nur die gespeicherten Stimmen dieser Personen geprüft, und ein Treffer muss trotzdem ähnlicher zu ihnen klingen als zu jeder anderen gespeicherten Stimme. wenn eine Stimme nur möglicherweise passt, schlägt dein Journal einen Namen vor, den du bestätigen oder ändern kannst. wenn keine gespeicherte Stimme passt oder zwei sich zu ähnlich sind, bleibt die Zeile ohne Namen. wenn du sagst, wer eine Zeile gesprochen hat, gilt das nur für diese Zeile und dient nie als Beleg für die Stimme.
 
 site.featuresevidence.yourcorrectionyou = deine Korrektur{ $slot-1 }du{ $slot-2 }
 
@@ -4800,4 +4800,4 @@ site.pagegallery.sleepchart = Schlaf und Energie
 site.pagegallery.day = Tag
 site.pagegallery.month = Monat
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Logo ist ein Logotyp, also hält das Markenorange auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. nicht zuschneiden.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Logo ist ein Textlogo, also hält das Markenorange auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. schneide nicht zu.

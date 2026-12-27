@@ -2468,7 +2468,7 @@ account.billing.needhelpwithbilling = domande sulla fatturazione? contatta il
 
 account.billing.stripeholdsyourcardseparate = { $slot-1 } tiene la tua carta, le tue ricevute e gli addebiti precedenti, e l'email e l'indirizzo di fatturazione. ogni pulsante qui sotto apre la fatturazione per quel servizio e ti riporta qui.
 
-account.pay.confirmingguest = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. se, una volta confermato il pagamento, mostra ancora il servizio { $service } come disattivato, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
+account.pay.confirmingguest = { $slot-1 } è in attesa della conferma di { $slot-2 }. puoi tornare ora al tuo diario. se, una volta confermato il pagamento, il tuo diario mostra ancora il servizio { $service } come disattivato, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
 
 account.pay.stilloffguest = se dopo qualche minuto il tuo diario mostra ancora il servizio { $service } come disattivato, controlla la tua email di conferma o accedi con l'email usata per l'acquisto prima di pagare di nuovo.
 
