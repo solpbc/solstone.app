@@ -35,6 +35,7 @@ import { forbidden, html, originAllowed } from './index.js';
 import { SPL_HOSTED_SERVICE } from './relay-grant.js';
 import { renderWithdrawalAck, resolvePrimaryAddress } from './renewal-notices.js';
 import {
+  RENEWAL_TOLERANCE_SECONDS,
   cancelEnds,
   invoicesToRefund,
   renewalInvoice,
@@ -83,7 +84,7 @@ const BY_SERVICE = new Map(WITHDRAWAL_SERVICES.map((def) => [def.service, def]))
 const STATEMENT_TTL_MS = 60 * 60 * 1000;
 // A submitted withdrawal is retried by the schedule for this long.
 const RECOVERY_WINDOW_MS = 30 * 86400 * 1000;
-// A person is alerted again if a withdrawal's refund still hasn't landed after this long.
+// A person is alerted again if a withdrawal is still unfinished after this long.
 const STUCK_AFTER_MS = 48 * 3600 * 1000;
 const ALERT_ADDRESS = 'support@solstone.app';
 
@@ -394,41 +395,42 @@ async function sendAcknowledgement(env, record, plan, nowMs) {
   return true;
 }
 
-// A withdrawal that could not be finished reaches a person: once at its first failed finish, and
-// once more if the refund still hasn't landed after 48 hours, well inside the 14 days the refund
-// is owed in. The mail carries only the service and the error code, nothing about the owner: it
-// lands in a mailbox that outlasts a deletion. So it carries the lookup instead: the query that
-// finds the withdrawal in our own database, where it is deleted with the sign-in, and what to do
-// with each row it returns.
+// The mailbox outlives a closed sign-in. Send the query, never its results.
+// Keep even a withdrawal with no customer mapping visible for investigation.
 function withdrawalLookupCommand(service) {
   return 'npx wrangler d1 execute account-portal --remote --command "'
-    + 'SELECT w.subscription_ref, w.submitted_at, c.stripe_customer_id FROM subscription_withdrawals w '
-    + 'LEFT JOIN stripe_customers c ON c.account_id = w.account_id '
+    + 'SELECT w.subscription_ref, w.purchased_at, w.submitted_at, w.acknowledged_at, '
+    + '(SELECT json_group_array(c.stripe_customer_id) FROM stripe_customers c WHERE c.account_id = w.account_id) AS customer_ids '
+    + 'FROM subscription_withdrawals w '
     + `WHERE w.completed_at IS NULL AND w.service = '${service}' ORDER BY w.submitted_at"`;
 }
 
 async function alertPerson(env, record, column, detail, nowMs) {
   const subscriptionRef = record.subscription_ref;
   if (!await claimSubscriptionWithdrawalAlert(env.DB, { subscriptionRef, column, nowMs })) return;
-  const serviceName = BY_SERVICE.get(record.service).name;
+  const { name, tag } = BY_SERVICE.get(record.service);
   const stuck = column === 'stuck_alerted_at';
   const subject = stuck
-    ? `a withdrawal is still unrefunded after 48 hours: ${serviceName}`
-    : `a withdrawal needs a person: ${serviceName}`;
+    ? `a withdrawal still needs a person after 48 hours: ${name}`
+    : `a withdrawal needs a person: ${name}`;
+  const error = detail.code === 'withdrawal_mismatch' || detail.code === 'withdrawal_no_charge'
+    ? detail.code : detail.status || 'unknown';
   const text = [
-    `a ${serviceName} withdrawal has been recorded, and its refund or the end of its Stripe subscription has not gone through.`,
-    `last error: ${detail.code || detail.status || 'unknown'}`,
-    'the service already ended and the owner has their acknowledgement. the schedule retries every 15 minutes, for 30 days. this mail carries nothing about the owner, so find the withdrawal with this lookup, run from solstone.app/account:',
+    `a ${name} withdrawal is unfinished. the refund, the cancellation or both may already have gone through. one attempt reported ${error}. check each row separately.`,
+    'from solstone.app/account run this lookup for open cases. the schedule checks every 15 minutes for up to 30 days. refresh before acting. if the row is gone, stop.',
     withdrawalLookupCommand(record.service),
-    [
-      'each row is an unfinished withdrawal from this service. submitted_at is in milliseconds, and the refund is owed within 14 days of it. for each row:',
-      "1. open the row's subscription_ref in the Stripe Dashboard, and check that the subscription's customer is the row's stripe_customer_id (a sign-in can have more than one, each on its own row). if it isn't, or the last error is withdrawal_mismatch, refund nothing until you know why.",
-      '2. otherwise, if the schedule keeps failing, refund every paid invoice of that subscription in full in the Stripe Dashboard, and cancel the subscription now.',
-      "3. the schedule then usually finds the refunds and the cancel already done, and marks the row finished on its next pass. if the row is still unfinished an hour later, or is more than 30 days old, finish it by hand with the same wrangler command, running: UPDATE subscription_withdrawals SET completed_at = <now, in milliseconds> WHERE subscription_ref = '<the row's subscription_ref>'",
-    ].join('\n'),
+    'any refund is due within 14 days of submitted_at (milliseconds). acknowledged_at records a send claim. check delivery separately.',
+    `1. in Stripe, match the exact subscription_ref. its customer must be in customer_ids and metadata.service must equal ${tag}. if any check fails or evidence is missing or unclear, leave that row open and investigate before acting.`,
+    `2. verify the window in Unix seconds. purchase is start_date (created if absent). check SUBSCRIPTION_RULES, which was ${subscriptionRulesOn(env) ? 'on' : 'off'} at this attempt. with rules on, a yearly plan counts as renewed when current_period_start (R, on the subscription or else its first item) exceeds purchase by more than ${RENEWAL_TOLERANCE_SECONDS} seconds.`,
+    'first year, monthly or rules off — purchased_at must equal purchase. use all paid invoices on this subscription.',
+    `renewed year — use only paid invoices on this subscription created at or after R minus ${RENEWAL_TOLERANCE_SECONDS} seconds. exclude earlier invoices even if paid late.`,
+    `within that set, find the earliest created invoice with amount_paid above zero and billing_reason subscription_cycle or subscription_update (for updates only, creation must be in [R, R + ${RENEWAL_TOLERANCE_SECONDS})). its status_transitions.paid_at must match purchased_at. stop if you cannot verify that match.`,
+    '3. if retries keep failing, check each eligible invoice with amount_paid above zero. stop on a missing charge or uncertain refund. skip fully refunded charges. refund only the remaining balance on each original charge. then cancel now without proration unless already canceled.',
+    '4. let recovery finish. if still open an hour later or past the retry window, refresh the lookup and verify every eligible refund and the cancellation in Stripe. only once all are confirmed, use the same command with this SQL to mark that row complete.',
+    "UPDATE subscription_withdrawals SET completed_at = <now in milliseconds> WHERE subscription_ref = '<subscription_ref>' AND submitted_at = <submitted_at> AND completed_at IS NULL",
   ].join('\n\n');
   try {
-    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject, text, html: `<pre>${text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>` });
+    await sendOperatorAlertEmail({ env, address: ALERT_ADDRESS, subject, text, html: `<pre style="white-space: pre-wrap; overflow-wrap: anywhere">${text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</pre>` });
     await logWithdrawal(env, stuck ? 'withdrawal_stuck_alerted' : 'withdrawal_failure_alerted', record);
   } catch {
     await releaseSubscriptionWithdrawalAlert(env.DB, { subscriptionRef, column, nowMs });

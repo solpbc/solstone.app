@@ -2,8 +2,8 @@ import { t } from '../../i18n/account.mjs';
 
 // The one billing place: every paid service on the sign-in, with its price and one state line,
 // and one way into Stripe's billing portal. Price and interval come live from each subscription
-// at render and are never stored. Card, receipts and billing address stay at Stripe: nothing here
-// fetches an invoice, a charge or a payment method.
+// at render and are never stored. The withdrawal link can also use paid invoices to check
+// a renewed year. Card details, receipts and billing address stay at Stripe.
 
 import { hashKey, timingSafeEqual } from './crypto.js';
 import { getEntitlement, listStripeCustomersByAccount } from './db.js';

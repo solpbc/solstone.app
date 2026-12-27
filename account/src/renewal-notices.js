@@ -714,9 +714,8 @@ const THANKS_SETTLE_MS = 60 * 1000;
 // A confirmation that reaches an older subscription late is not a first purchase.
 const THANKS_PURCHASE_WINDOW_SECONDS = 7 * 86400;
 
-// Whether `sub` is the first subscription its Stripe customer ever started. A sign-in's paid
-// purchases all go through its one customer. A subscription whose first payment never went
-// through (incomplete) was never bought, and the earlier of two started together wins.
+// Check this Stripe customer only. A sign-in can have others from guest purchases.
+// An incomplete first payment is not a purchase. Break creation-time ties by ID.
 async function isFirstStartedSubscription(env, sub) {
   if (typeof sub.customer !== 'string' || !sub.customer || !Number.isInteger(sub.created)) return false;
   const all = await listCustomerSubscriptions(env, sub.customer);

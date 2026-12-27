@@ -22,6 +22,22 @@ function mailOpen() {
   return `<html lang="${htmlLang()}"><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;${korean}">`;
 }
 
+function codeElement(formatted) {
+  return `<pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>`;
+}
+
+async function deliver({ env, address, subject, text, html }, sender = FROM_ADDRESS) {
+  const response = await env.EMAIL.send({
+    to: address,
+    from: `${FROM_NAME} <${sender}>`,
+    replyTo: REPLY_TO,
+    subject,
+    text,
+    html,
+  });
+  return { sent: true, messageId: response?.messageId };
+}
+
 export async function sendOtpEmail({ env, address, code }) {
   const formatted = `${code.slice(0, 3)} ${code.slice(3)}`;
   const subject = tPlain('account.mail.yoursolpbcsignincode', { code: formatted });
@@ -35,19 +51,11 @@ ${t('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}`;
   const html = `<!DOCTYPE html>
 ${mailOpen()}
   <p>${htmlText('account.mail.yoursolpbcsignincodeis')}</p>
-  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
+  ${codeElement(formatted)}
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>
   <p>${htmlText('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}</p>
 </body></html>`;
-  const response = await env.EMAIL.send({
-    to: address,
-    from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-    replyTo: REPLY_TO,
-    subject,
-    text,
-    html,
-  });
-  return { sent: true, messageId: response?.messageId };
+  return deliver({ env, address, subject, text, html });
 }
 
 export async function sendDeletionProofEmail({ env, address, code, purpose, deadline = '' }) {
@@ -67,19 +75,11 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
 ${mailOpen()}
   <p>${htmlText('account.mail.yourequestedacopyofthedataheldwithyoursolstone')}</p>
   <p>${htmlText('account.mail.enterthiscodetocontinue')}</p>
-  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
+  ${codeElement(formatted)}
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>
   <p>${htmlText('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}</p>
 </body></html>`;
-    const response = await env.EMAIL.send({
-      to: address,
-      from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-      replyTo: REPLY_TO,
-      subject,
-      text,
-      html,
-    });
-    return { sent: true, messageId: response?.messageId };
+    return deliver({ env, address, subject, text, html });
   }
   if (purpose === 'credential-change') {
     const subject = tPlain('account.mail.verifyachangetoyoursignin', { code: formatted });
@@ -96,19 +96,11 @@ ${t('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}`;
 ${mailOpen()}
   <p>${htmlText('account.mail.yourequestedachangetoyourpasskeysoremailaddres')}</p>
   <p>${htmlText('account.mail.enterthiscodetocontinue')}</p>
-  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
+  ${codeElement(formatted)}
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>
   <p>${htmlText('account.mail.ifyoudidnotrequestthisyoucanignorethisemail')}</p>
 </body></html>`;
-    const response = await env.EMAIL.send({
-      to: address,
-      from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-      replyTo: REPLY_TO,
-      subject,
-      text,
-      html,
-    });
-    return { sent: true, messageId: response?.messageId };
+    return deliver({ env, address, subject, text, html });
   }
   // The owner closes a sign-in and keeps it; "delete" is kept for what is gone for good.
   const keeping = purpose === 'cancel';
@@ -134,18 +126,10 @@ ${mailOpen()}
   const html = `<!DOCTYPE html>
 ${mailOpen()}
 ${lines.map((line) => (line === formatted
-    ? `  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>`
+    ? `  ${codeElement(formatted)}`
     : `  <p>${line}</p>`)).join('\n')}
 </body></html>`;
-  const response = await env.EMAIL.send({
-    to: address,
-    from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-    replyTo: REPLY_TO,
-    subject,
-    text,
-    html,
-  });
-  return { sent: true, messageId: response?.messageId };
+  return deliver({ env, address, subject, text, html });
 }
 
 export async function sendVerifyEmail({ env, address, code }) {
@@ -161,41 +145,17 @@ ${t('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}`;
   const html = `<!DOCTYPE html>
 ${mailOpen()}
   <p>${htmlText('account.mail.toverifythisemailaddressforyoursolpbcsigninent')}</p>
-  <pre style="font-family: ui-monospace, Menlo, monospace; font-size: 28px; font-weight: 700; color: #1A1A1A; background: #FBEFDD; padding: 16px 20px; border-radius: 8px; margin: 12px 0; letter-spacing: 4px; text-align: center;">${formatted}</pre>
+  ${codeElement(formatted)}
   <p>${htmlText('account.mail.itexpiresin10minutes')}</p>
   <p>${htmlText('account.mail.ifyoudidntrequestthisyoucanignorethisemail')}</p>
 </body></html>`;
-  const response = await env.EMAIL.send({
-    to: address,
-    from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-    replyTo: REPLY_TO,
-    subject,
-    text,
-    html,
-  });
-  return { sent: true, messageId: response?.messageId };
+  return deliver({ env, address, subject, text, html });
 }
 
-export async function sendRenewalNoticeEmail({ env, address, subject, text, html }) {
-  const response = await env.EMAIL.send({
-    to: address,
-    from: `${FROM_NAME} <${FROM_ADDRESS}>`,
-    replyTo: REPLY_TO,
-    subject,
-    text,
-    html,
-  });
-  return { sent: true, messageId: response?.messageId };
+export function sendRenewalNoticeEmail(message) {
+  return deliver(message);
 }
 
-export async function sendOperatorAlertEmail({ env, address, subject, text, html }) {
-  const response = await env.EMAIL.send({
-    to: address,
-    from: `${FROM_NAME} <${ALERT_FROM_ADDRESS}>`,
-    replyTo: REPLY_TO,
-    subject,
-    text,
-    html,
-  });
-  return { sent: true, messageId: response?.messageId };
+export function sendOperatorAlertEmail(message) {
+  return deliver(message, ALERT_FROM_ADDRESS);
 }

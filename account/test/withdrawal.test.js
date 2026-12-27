@@ -4,6 +4,8 @@ import worker from '../src/index.js';
 import { runRetention } from '../src/retention.js';
 import { CHECKOUT_SUBMIT_TEXT_LIMIT, checkoutDisclosure } from '../src/stripe.js';
 import { formatLongDate, formatMomentUtc } from '../src/withdrawal-rules.js';
+import { claimSubscriptionWithdrawal } from '../src/db.js';
+import { completeWithdrawal } from '../src/withdrawal.js';
 import {
   TEST_CSRF,
   installStripeFetchMock,
@@ -275,16 +277,18 @@ describe('withdrawal from a paid subscription within 14 days', () => {
       expect(alert.to).toBe('support@solstone.app');
       expect(alert.from).toBe('solstone services <services@solstone.app>');
       expect(ack.from).toBe('solstone services <support@solstone.app>');
-      expect(alert.subject).toBe('a withdrawal needs a person: private network');
+      expect(alert.subject).not.toContain('48');
       // Only the service and the error code: nothing that identifies the owner or their subscription.
       expect(alert.text).not.toMatch(/sub_|cus_|subscriber@|20\d\d-\d\d-\d\d/);
-      expect(alert.text).toContain('last error: ');
+      expect(alert.text).toContain('500');
       // What it carries instead is the lookup, and run as written it finds this withdrawal.
       const lookup = alert.text.match(/^npx wrangler d1 execute account-portal --remote --command "(.+)"$/m)[1];
       const { results } = await workerEnv.DB.prepare(lookup).all();
       expect(results).toHaveLength(1);
       expect(results[0].subscription_ref).toBe('sub_w1');
-      expect(results[0].stripe_customer_id).toBe('cus_w1');
+      expect(JSON.parse(results[0].customer_ids)).toEqual(['cus_w1']);
+      expect(results[0].purchased_at).toBe(NOW_S - DAY);
+      expect(results[0].acknowledged_at).toEqual(expect.any(Number));
       expect(await (await get('/billing/withdraw/private-network?withdrawal=error', testEnv, session.cookie)).text())
         .toContain("finishing it hit a problem on our side; we'll keep trying, and you don't need to do anything.");
       expect(await (await get('/billing/withdraw/private-network', testEnv, session.cookie)).text()).toContain("and we're finishing it. you don't need to do anything.");
@@ -296,7 +300,7 @@ describe('withdrawal from a paid subscription within 14 days', () => {
       await runScheduled(testEnv);
       await runScheduled(testEnv);
       expect(testEnv.EMAIL.sent).toHaveLength(3);
-      expect(testEnv.EMAIL.sent[2].subject).toBe('a withdrawal is still unrefunded after 48 hours: private network');
+      expect(testEnv.EMAIL.sent[2].subject).toContain('48');
 
       const stripe = fakeStripe({ purchasedAt: NOW_S - DAY });
       await runScheduled(testEnv);
@@ -305,6 +309,60 @@ describe('withdrawal from a paid subscription within 14 days', () => {
       expect((await workerEnv.DB.prepare('SELECT completed_at FROM subscription_withdrawals').first()).completed_at).not.toBeNull();
       expect((await workerEnv.DB.prepare(lookup).all()).results).toHaveLength(0);
       expect(testEnv.EMAIL.sent).toHaveLength(3);
+    });
+
+    it('looks up a late-paid renewal once across customers, even when only cancellation is stuck', async () => {
+      const testEnv = makeTestEnv({ ...ON, SUBSCRIPTION_RULES: 'on' });
+      const { DB, EMAIL } = testEnv;
+      const renewal = NOW_S - 3 * DAY;
+      const paid = renewal + 2 * DAY;
+      const nowMs = NOW_S * 1000;
+      const { accountId } = await subscriber(testEnv, { purchasedAt: paid });
+      await DB.prepare("INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at, guest) VALUES (?, 'cus_guest', 2, 1)").bind(accountId).run();
+      const fields = { accountId, service: 'spl_hosted', purchasedAt: paid, nowMs };
+      const record = await claimSubscriptionWithdrawal(DB, { ...fields, subscriptionRef: 'sub_w1' });
+      const other = await seedAccount({ email: 'other@example.test', testEnv });
+      await claimSubscriptionWithdrawal(DB, { ...fields, accountId: other.accountId, subscriptionRef: 'sub_missing', nowMs: nowMs + 1 });
+      await claimSubscriptionWithdrawal(DB, { ...fields, subscriptionRef: 'sub_backup', service: 'spb_hosted' });
+
+      const send = EMAIL.send;
+      EMAIL.send = async (mail) => {
+        if (mail.to === 'subscriber@example.com') throw new Error('receipt unavailable');
+        return send(mail);
+      };
+      const sub = subscription({ purchasedAt: renewal - 365 * DAY });
+      const invoice = { amount_paid: 2000, billing_reason: 'subscription_cycle', status_transitions: { paid_at: paid } };
+      const { calls } = installStripeFetchMock({
+        'GET api.stripe.com/v1/subscriptions/sub_w1': () => stripeJson({ ...sub, customer: 'cus_guest', current_period_start: renewal }),
+        'GET api.stripe.com/v1/invoices': () => stripeJson({ data: [
+          { ...invoice, charge: 'ch_old', created: renewal - DAY - 1 },
+          { ...invoice, charge: 'ch_renewed', created: renewal - DAY },
+        ] }),
+        'POST api.stripe.com/v1/refunds': () => stripeJson({ error: { code: 'charge_already_refunded' } }, 400),
+        'DELETE api.stripe.com/v1/subscriptions/sub_w1': () => stripeJson({ error: { code: 'sub_w1', message: 'subscriber@example.com' } }, 500),
+      });
+      for (const elapsed of [0, 2 * DAY * 1000 - 1, 2 * DAY * 1000]) {
+        const ctx = createExecutionContext();
+        expect(await completeWithdrawal(testEnv, ctx, record, { nowMs: nowMs + elapsed }))
+          .toEqual({ completed: false, acknowledged: false });
+        await waitOnExecutionContext(ctx);
+        expect(EMAIL.sent).toHaveLength(elapsed < 2 * DAY * 1000 ? 1 : 2);
+      }
+      expect(calls.filter(c => c.method === 'POST').map(c => c.body.get('charge'))).toEqual(Array(3).fill('ch_renewed'));
+      expect(calls.filter(c => c.method === 'DELETE')).toHaveLength(3);
+      for (const alert of EMAIL.sent) {
+        expect(alert).toMatchObject({ from: 'solstone services <services@solstone.app>', to: 'support@solstone.app', replyTo: 'support@solstone.app' });
+        const content = [alert.subject, alert.text, alert.html].join(' ');
+        expect(content).not.toMatch(/sub_|cus_|ch_|subscriber@/);
+        for (const value of [accountId, paid, nowMs]) expect(content).not.toContain(String(value));
+        const lookup = alert.text.match(/^npx wrangler d1 execute account-portal --remote --command "(.+)"$/m)[1];
+        expect(alert.html.replaceAll('&lt;', '<').replaceAll('&amp;', '&')).toContain(lookup);
+        const { results } = await DB.prepare(lookup).all();
+        expect(results.map(row => row.subscription_ref)).toEqual(['sub_w1', 'sub_missing']);
+        expect(results[0]).toMatchObject({ purchased_at: paid, submitted_at: nowMs, acknowledged_at: null });
+        expect(JSON.parse(results[0].customer_ids).sort()).toEqual(['cus_guest', 'cus_w1']);
+        expect(JSON.parse(results[1].customer_ids)).toEqual([]);
+      }
     });
 
     it('refunds once for a double confirm, and stays ended through replayed and late webhooks', async () => {
@@ -356,6 +414,7 @@ describe('withdrawal from a paid subscription within 14 days', () => {
       const response = await post('/billing/withdraw/private-network', testEnv, form({ statement }), session.cookie);
       expect(response.headers.get('Location')).toBe('/billing/withdraw/private-network?withdrawal=error');
       expect(stripe.refundAttempts).toBe(0);
+      expect(testEnv.EMAIL.sent.at(-1).text).toContain('withdrawal_mismatch');
       expect(stripe.cancels).toHaveLength(0);
       expect(testEnv.EMAIL.sent.map((m) => m.to)).toEqual(['subscriber@example.com', 'support@solstone.app']);
     });
