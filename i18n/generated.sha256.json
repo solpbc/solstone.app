@@ -1792,7 +1792,7 @@
   "catalog/meta/site.brand.thesolstonelogolockupsappiconcolors.json": "476d55d6156dd87c40b56fb7ac9d94aff00cb4618f2e595c87dfda49b0f52340",
   "catalog/meta/site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51.json": "bd89d1266dab34c6bd73879ecdbcc63df9a4c515456755a7d72dbf2e2ba3afaf",
   "catalog/meta/site.brand.thesolstonelogosringagraphic.v2.json": "0bbd68e86ac4f8f9cb9e92e3fba6499422cdf768ebffc1b2a4f47aebfa4cd897",
-  "catalog/meta/site.brand.thesolstonelogostackedoversolstoneapp.v3.json": "85350b5a35831ce8107e02b75d89aa6dcd23254e452908b9c96398df5d2aa0cd",
+  "catalog/meta/site.brand.thesolstonelogostackedoversolstoneapp.v3.json": "66c2904e249db48ce42fe860dfa7ff467a43f58586d00c1549863a8d8d02951d",
   "catalog/meta/site.brand.thesolstonepalettethesolpbcwordmark.json": "8644646ac4a7aaed93e009fdccd9b16d63eaa57a8480ebf0308f58eb453c16fc",
   "catalog/meta/site.brand.thesolsystem.json": "7d8fadef6fbfcc57e4a41b547ae1d6db4656c7dfd8da4300aa1f83c4a985198d",
   "catalog/meta/site.brand.thetwocreamsaredistinctfromthe.json": "29ed2a5dfe3d5acb47075f102e9ae8b55f21fdb66734c53cd0b8e88a3115fd41",
@@ -4151,8 +4151,8 @@
   "catalog/meta/site.worker.macbothjournal.json": "5cb6807ad2abe57bd3e4dff6060faded8e7246f2f6334dc4607983b53e0816ed",
   "catalog/meta/site.worker.mb.json": "2e768d3a0315e1cd8494e82d832abf09e32b200da4486814eae1d6b8c9fcdd7b",
   "catalog/meta/site.worker.sizelead.json": "902e00158525d1629edb8440950862dc183932aafed5224df49a85d80e51ac89",
-  "catalog/source-lock.json": "fe85ebe3aa80b07ca498dac9fbcf19873a4cbf33cb54a861f9eb6da9637eebf8",
-  "catalog/source/en-US.ftl": "379580e08403c008bfbf74beada9a387a6b10c1cc56f17da7c3c1a71d3822d05",
+  "catalog/source-lock.json": "8d1c33afaaafd85b5baf965de7701f7c73b16c61be1d1721b668605dc15d9d27",
+  "catalog/source/en-US.ftl": "996600161e11341c125a8d5a2c4d9987390242d965225bee6b1bf30a970cddf0",
   "catalog/translations/de/app-terms.ftl": "af466ebbb0d583d5941de1956876da6550a8e0a0326a964fbdc7e9fe493a5312",
   "catalog/translations/de/portal-small.ftl": "937470468439fb86ed90c9b9a05f810abb5b514b122fb0cba85605644aa785a1",
   "catalog/translations/de/websites.ftl": "275849c768695612be770a772aeb13d7f5d5be62346cb96a392c2f1639e1615f",
@@ -4221,6 +4221,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "65eaa5475575649094b8afb86c237a0beb82ad710253b62c4b2966bf24c23b61",
-  "generated/esm/website/catalogs.mjs": "1cd1df363449283fbcfc7b9812780fe4106176e63bff040ac8ef0b9f7e6c7178",
+  "generated/esm/website/catalogs.mjs": "a9769b48f46b0b5ad361fd82581a5368249fb7ec1c33a2878c59aad662dbc73d",
   "generated/terms-locales.mjs": "1bd6837715197904e3b6990814a9efe5358a691f8fa22c5a4c0c94dfc0322384"
 }
