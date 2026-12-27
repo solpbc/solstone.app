@@ -4,7 +4,7 @@
 
 ### added
 
-- solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages. legal text, including the terms, renewal and cancellation wording, stays in English.
+- solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
 - solstone.app/features now names Indonesian among solstone's languages.
 - solstone.app and the services portal are now in Indonesian. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
 - solstone.app/gallery adds "the theatre, a walk," an interactive 3D playhouse built by Claude from William Shakespeare's 2025 demo journal. you walk it from backstage to the upper galleries, and a lens shows what's from his journal, from public history, or imagined.
