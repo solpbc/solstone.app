@@ -4,7 +4,8 @@ import { accountLocale, english, SOURCE_LOCALE, t, tPlain, withWithdrawal } from
 // checkout and pages can read them without importing the withdrawal handlers.
 
 // Every paid subscription can be withdrawn from within 14 days of buying it, for a full
-// refund. The period runs once, from the purchase: a renewal does not start another.
+// refund. With the subscription rules on, payment of each annual renewal opens another
+// window for that renewal (withdrawalWindowStart in renewed-year.js).
 //
 // The law ends the period at the end of the 14th day after the day of purchase, in the buyer's
 // own day, carried past a weekend or public holiday to the end of the next working day, and an
