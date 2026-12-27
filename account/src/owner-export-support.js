@@ -505,6 +505,33 @@ function validAbout(value) {
   return typeof value === 'string' && new TextEncoder().encode(value).byteLength <= 8192;
 }
 
+function readStrictTicketFields(data, keys) {
+  const hasAbout = Object.hasOwn(data ?? {}, 'about');
+  if (!hasExactKeys(data, hasAbout ? [...keys, 'about'] : keys)) return null;
+  if (hasAbout && !validAbout(data.about)) return null;
+
+  const id = normalizeId(data.id);
+  if (!id) return null;
+  if (typeof data.product !== 'string' || !data.product.trim()) return null;
+  if (typeof data.subject !== 'string' || !data.subject.trim()) return null;
+  if (typeof data.description !== 'string') return null;
+  if (!ACTIVE_STATUSES.has(data.status)) return null;
+  if (data.category !== null && (typeof data.category !== 'string' || !data.category.trim())) return null;
+  if (data.user_email !== null && typeof data.user_email !== 'string') return null;
+
+  const createdAt = parseIsoTimestamp(data.created_at);
+  const updatedAt = parseIsoTimestamp(data.updated_at);
+  if (!createdAt || !updatedAt) return null;
+
+  const resolvedAt = data.resolved_at === null ? null : parseIsoTimestamp(data.resolved_at);
+  if (data.resolved_at !== null && !resolvedAt) return null;
+
+  const closeScheduledAt = data.close_scheduled_at === null ? null : parseIsoTimestamp(data.close_scheduled_at);
+  if (data.close_scheduled_at !== null && !closeScheduledAt) return null;
+
+  return { id, createdAt, updatedAt, resolvedAt, closeScheduledAt, hasAbout };
+}
+
 function parseStrictActiveList(data) {
   if (!Array.isArray(data)) {
     return { ok: false, reason: 'invalid_envelope' };
@@ -512,77 +539,24 @@ function parseStrictActiveList(data) {
 
   const items = [];
   for (const row of data) {
-    if (!hasExactKeys(row, Object.hasOwn(row || {}, 'about') ? [...LIST_KEYS, 'about'] : LIST_KEYS) || (Object.hasOwn(row || {}, 'about') && !validAbout(row.about))) {
-      return { ok: false, reason: 'invalid_envelope' };
-    }
-
-    const id = normalizeId(row.id);
-    if (!id) return { ok: false, reason: 'invalid_envelope' };
-
-    if (typeof row.product !== 'string' || !row.product.trim()) return { ok: false, reason: 'invalid_envelope' };
-    if (typeof row.subject !== 'string' || !row.subject.trim()) return { ok: false, reason: 'invalid_envelope' };
-    if (typeof row.description !== 'string') return { ok: false, reason: 'invalid_envelope' };
-    if (!ACTIVE_STATUSES.has(row.status)) return { ok: false, reason: 'invalid_envelope' };
-
-    if (row.category !== null && (typeof row.category !== 'string' || !row.category.trim())) {
-      return { ok: false, reason: 'invalid_envelope' };
-    }
-
-    if (row.user_email !== null && typeof row.user_email !== 'string') {
-      return { ok: false, reason: 'invalid_envelope' };
-    }
-
-    const createdAt = parseIsoTimestamp(row.created_at);
-    const updatedAt = parseIsoTimestamp(row.updated_at);
-    if (!createdAt || !updatedAt) return { ok: false, reason: 'invalid_envelope' };
-
-    if (row.resolved_at !== null && !parseIsoTimestamp(row.resolved_at)) {
-      return { ok: false, reason: 'invalid_envelope' };
-    }
-
-    if (row.close_scheduled_at !== null && !parseIsoTimestamp(row.close_scheduled_at)) {
-      return { ok: false, reason: 'invalid_envelope' };
-    }
-
-    items.push({ id });
+    const fields = readStrictTicketFields(row, LIST_KEYS);
+    if (!fields) return { ok: false, reason: 'invalid_envelope' };
+    items.push({ id: fields.id });
   }
 
   return { ok: true, items };
 }
 
 function parseStrictDetail(data, verifiedEmails) {
-  if (!hasExactKeys(data, Object.hasOwn(data || {}, 'about') ? [...DETAIL_KEYS, 'about'] : DETAIL_KEYS) || (Object.hasOwn(data || {}, 'about') && !validAbout(data.about))) {
-    return { ok: false, reason: 'invalid_envelope' };
-  }
-
-  const id = normalizeId(data.id);
-  if (!id) return { ok: false, reason: 'invalid_envelope' };
-
-  if (typeof data.product !== 'string' || !data.product.trim()) return { ok: false, reason: 'invalid_envelope' };
-  if (typeof data.subject !== 'string' || !data.subject.trim()) return { ok: false, reason: 'invalid_envelope' };
-  if (typeof data.description !== 'string') return { ok: false, reason: 'invalid_envelope' };
-  if (!ACTIVE_STATUSES.has(data.status)) return { ok: false, reason: 'invalid_envelope' };
-
-  if (data.category !== null && (typeof data.category !== 'string' || !data.category.trim())) {
-    return { ok: false, reason: 'invalid_envelope' };
-  }
+  const fields = readStrictTicketFields(data, DETAIL_KEYS);
+  if (!fields) return { ok: false, reason: 'invalid_envelope' };
+  const { id, createdAt, updatedAt, resolvedAt, closeScheduledAt, hasAbout } = fields;
 
   let userEmailToEmit = null;
   if (data.user_email !== null) {
-    if (typeof data.user_email !== 'string') return { ok: false, reason: 'invalid_envelope' };
     const normalized = data.user_email.trim().toLowerCase();
     userEmailToEmit = verifiedEmails.includes(normalized) ? normalized : null;
   }
-
-  const createdAt = parseIsoTimestamp(data.created_at);
-  const updatedAt = parseIsoTimestamp(data.updated_at);
-  if (!createdAt || !updatedAt) return { ok: false, reason: 'invalid_envelope' };
-
-  const resolvedAt = data.resolved_at === null ? null : parseIsoTimestamp(data.resolved_at);
-  if (data.resolved_at !== null && !resolvedAt) return { ok: false, reason: 'invalid_envelope' };
-
-  const closeScheduledAt = data.close_scheduled_at === null ? null : parseIsoTimestamp(data.close_scheduled_at);
-  if (data.close_scheduled_at !== null && !closeScheduledAt) return { ok: false, reason: 'invalid_envelope' };
 
   if (!Array.isArray(data.messages)) {
     return { ok: false, reason: 'invalid_envelope' };
@@ -657,7 +631,7 @@ function parseStrictDetail(data, verifiedEmails) {
       product: data.product.trim(),
       subject: data.subject.trim(),
       description: data.description,
-      ...(Object.hasOwn(data, 'about') ? { about: data.about } : {}),
+      ...(hasAbout ? { about: data.about } : {}),
       status: data.status,
       category: data.category ? data.category.trim() : null,
       user_email: userEmailToEmit,
