@@ -94,16 +94,11 @@ import {
   handleCancelContractReview,
   runCancellationRecovery,
 } from './cancel-contract.js';
-import {
-  handleServicesSpb,
-  handleSpbCheckout,
-  handleSpbCancel,
-  handleSpbPortal,
-} from './spb-billing.js';
-import { handleServicesSme, handleSmeCancel, handleSmeCheckout, handleSmePortal } from './sme-billing.js';
+import { handleServicesSpb, handleSpbCheckout } from './spb-billing.js';
+import { handleServicesSme, handleSmeCheckout } from './sme-billing.js';
 import { SME_HOSTED_SERVICE, isSmeEntitledToServe } from './sme-entitlement.js';
 import { smeOnSale } from './sme-service.js';
-import { handleServicesSpp, handleSppCancel, handleSppCheckout, handleSppPortal, handleSppRelease } from './spp-billing.js';
+import { handleServicesSpp, handleSppCheckout, handleSppRelease } from './spp-billing.js';
 import { SPP_SERVICE_PATH, sppOnSale } from './spp-service.js';
 import {
   handleAddEmail,
@@ -743,7 +738,7 @@ async function routeRequest(req, env, ctx) {
         parts[3] === 'cancel' &&
         req.method === 'POST'
       ) {
-        return handleSmeCancel(req, env);
+        return handleBillingCancel(req, env, SME_HOSTED_SERVICE);
       }
 
       if (
@@ -753,7 +748,7 @@ async function routeRequest(req, env, ctx) {
         parts[3] === 'portal' &&
         req.method === 'POST'
       ) {
-        return handleSmePortal(req, env);
+        return handleBillingPortal(req, env, SME_HOSTED_SERVICE);
       }
 
       // G3 / Shape C: the engine's entitlement check — no engine bearer required.
@@ -836,11 +831,11 @@ async function routeRequest(req, env, ctx) {
       }
 
       if (url.pathname === `${SPP_SERVICE_PATH}/portal` && req.method === 'POST') {
-        return handleSppPortal(req, env);
+        return handleBillingPortal(req, env, SPP_HOSTED_SERVICE);
       }
 
       if (url.pathname === `${SPP_SERVICE_PATH}/cancel` && req.method === 'POST') {
-        return handleSppCancel(req, env);
+        return handleBillingCancel(req, env, SPP_HOSTED_SERVICE);
       }
 
       if (url.pathname === `${SPP_SERVICE_PATH}/release` && req.method === 'POST') {
@@ -1241,7 +1236,7 @@ async function routeRequest(req, env, ctx) {
         parts[3] === 'cancel' &&
         req.method === 'POST'
       ) {
-        return handleSpbCancel(req, env);
+        return handleBillingCancel(req, env, SPB_HOSTED_SERVICE);
       }
 
       if (
@@ -1251,7 +1246,7 @@ async function routeRequest(req, env, ctx) {
         parts[3] === 'portal' &&
         req.method === 'POST'
       ) {
-        return handleSpbPortal(req, env);
+        return handleBillingPortal(req, env, SPB_HOSTED_SERVICE);
       }
 
       if (parts.length === 2 && parts[1] === 'billing' && req.method === 'GET') {
@@ -1297,7 +1292,7 @@ async function routeRequest(req, env, ctx) {
         parts[2] === 'cancel' &&
         req.method === 'POST'
       ) {
-        return handleBillingCancel(req, env);
+        return handleBillingCancel(req, env, SPL_HOSTED_SERVICE);
       }
 
       if (
@@ -1306,7 +1301,7 @@ async function routeRequest(req, env, ctx) {
         parts[2] === 'portal' &&
         req.method === 'POST'
       ) {
-        return handleBillingPortal(req, env);
+        return handleBillingPortal(req, env, SPL_HOSTED_SERVICE);
       }
 
       if (

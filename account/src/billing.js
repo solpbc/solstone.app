@@ -45,7 +45,7 @@ import { notifySubscriptionCreated } from './subscription-created.js';
 import { cancelContractHref, cancelContractRedirect } from './cancel-contract.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 import { startNowRequest, withdrawalOn } from './withdrawal-rules.js';
-import { billingView, cancelOffered } from './withdrawal.js';
+import { WITHDRAWAL_SERVICES, billingView, cancelOffered } from './withdrawal.js';
 
 // One reconciler per billed service, keyed by the metadata.service tag checkout stamps.
 // test/billing-stripe.test.js walks BILLED_SERVICES through the webhook, so a service
@@ -61,7 +61,6 @@ const SOURCE = 'stripe';
 const PUBLIC_ORIGIN = 'https://services.solstone.app';
 const CHECKOUT_SUCCESS_URL = `${PUBLIC_ORIGIN}/billing/return?status=success`;
 const CHECKOUT_CANCEL_URL = `${PUBLIC_ORIGIN}/billing/return?status=cancel`;
-const PORTAL_RETURN_URL = `${PUBLIC_ORIGIN}/private-network`;
 
 export async function handleServicesSpl(req, env) {
   const guard = await requireSignedInSession(req, env);
@@ -154,31 +153,20 @@ export async function handleBillingCheckout(req, env) {
   return signedInRedirect(checkout.url);
 }
 
-export async function handleBillingPortal(req, env) {
-  if (!originAllowed(req)) return noStore(forbidden());
-  const guard = await requireSignedInSession(req, env);
-  if (guard instanceof Response) return guard;
-  const form = await safeForm(req);
-  if (!await validCsrf(form, env)) return noStore(forbidden());
-
-  let portal;
-  try {
-    const { customer } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
-    if (!customer) return signedInRedirect('/private-network?billing=missing');
-    portal = await createPortalSession(env, {
-      customer: customer.stripe_customer_id,
-      returnUrl: PORTAL_RETURN_URL,
-    });
-  } catch {
-    return signedInRedirect('/private-network?billing=error');
-  }
-  if (!portal?.url) return signedInRedirect('/private-network?billing=error');
-  return signedInRedirect(portal.url);
+export function handleBillingPortal(req, env, service) {
+  return openServicePortal(req, env, service, { cancel: false });
 }
 
-export async function handleBillingCancel(req, env) {
-  const moved = cancelContractRedirect(env, 'private-network');
-  if (moved) return moved;
+export function handleBillingCancel(req, env, service) {
+  return openServicePortal(req, env, service, { cancel: true });
+}
+
+async function openServicePortal(req, env, service, { cancel }) {
+  const { path, slug } = WITHDRAWAL_SERVICES.find(def => def.service === service);
+  if (cancel) {
+    const moved = cancelContractRedirect(env, slug);
+    if (moved) return moved;
+  }
   if (!originAllowed(req)) return noStore(forbidden());
   const guard = await requireSignedInSession(req, env);
   if (guard instanceof Response) return guard;
@@ -187,19 +175,19 @@ export async function handleBillingCancel(req, env) {
 
   let portal;
   try {
-    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
-    if (!customer || entitlement?.source !== SOURCE || !entitlement.source_ref) {
-      return signedInRedirect('/private-network?billing=missing');
+    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service });
+    if (!customer || (cancel && (entitlement?.source !== SOURCE || !entitlement.source_ref))) {
+      return signedInRedirect(`${path}?billing=missing`);
     }
     portal = await createPortalSession(env, {
       customer: customer.stripe_customer_id,
-      returnUrl: PORTAL_RETURN_URL,
-      subscriptionId: entitlement.source_ref,
+      returnUrl: PUBLIC_ORIGIN + path,
+      subscriptionId: cancel ? entitlement.source_ref : '',
     });
   } catch {
-    return signedInRedirect('/private-network?billing=error');
+    return signedInRedirect(`${path}?billing=error`);
   }
-  if (!portal?.url) return signedInRedirect('/private-network?billing=error');
+  if (!portal?.url) return signedInRedirect(`${path}?billing=error`);
   return signedInRedirect(portal.url);
 }
 

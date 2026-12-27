@@ -18,16 +18,11 @@ import {
 import { SPP_HOSTED_SERVICE as SERVICE, isSppEntitledToServe } from './spp-entitlement.js';
 import { INSTANCE_ID_REGEX } from './enable-constants.js';
 import { SPP_SERVICE_PATH, sppOnSale, sppPlanTerms } from './spp-service.js';
-import { createPortalSession } from './stripe.js';
-import { serviceStripeCustomer } from './stripe-customers.js';
 import { startServiceCheckout, turnOnReturn } from './service-checkout.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 import { withdrawalOn } from './withdrawal-rules.js';
-import { cancelContractHref, cancelContractRedirect } from './cancel-contract.js';
+import { cancelContractHref } from './cancel-contract.js';
 import { billingView, cancelOffered } from './withdrawal.js';
-
-const PUBLIC_ORIGIN = 'https://services.solstone.app';
-const PORTAL_RETURN_URL = `${PUBLIC_ORIGIN}${SPP_SERVICE_PATH}`;
 
 // The signed-in confidential processing page. Before the service is on sale it reads exactly as
 // it did for scouts; once on sale it carries the price, billing and the withdraw door.
@@ -86,57 +81,6 @@ export async function handleSppCheckout(req, env) {
     form,
     nowMs: guard.nowMs,
   }));
-}
-
-export async function handleSppPortal(req, env) {
-  if (!originAllowed(req)) return noStore(forbidden());
-  const guard = await requireSignedInSession(req, env);
-  if (guard instanceof Response) return guard;
-  const form = await safeForm(req);
-  if (!await validCsrf(form, env)) return noStore(forbidden());
-
-  let portal;
-  try {
-    const { customer } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
-    if (!customer) return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
-    portal = await createPortalSession(env, {
-      customer: customer.stripe_customer_id,
-      returnUrl: PORTAL_RETURN_URL,
-    });
-  } catch {
-    return signedInRedirect(`${SPP_SERVICE_PATH}?billing=error`);
-  }
-  if (!portal?.url) return signedInRedirect(`${SPP_SERVICE_PATH}?billing=error`);
-  return signedInRedirect(portal.url);
-}
-
-// Its own cancel door: Stripe's cancel flow for this subscription, which ends it at the end of
-// the paid period.
-export async function handleSppCancel(req, env) {
-  const moved = cancelContractRedirect(env, 'confidential-processing');
-  if (moved) return moved;
-  if (!originAllowed(req)) return noStore(forbidden());
-  const guard = await requireSignedInSession(req, env);
-  if (guard instanceof Response) return guard;
-  const form = await safeForm(req);
-  if (!await validCsrf(form, env)) return noStore(forbidden());
-
-  let portal;
-  try {
-    const { customer, entitlement } = await serviceStripeCustomer(env, { accountId: guard.session.account_id, service: SERVICE });
-    if (!customer || entitlement?.source !== 'stripe' || !entitlement.source_ref) {
-      return signedInRedirect(`${SPP_SERVICE_PATH}?billing=missing`);
-    }
-    portal = await createPortalSession(env, {
-      customer: customer.stripe_customer_id,
-      returnUrl: PORTAL_RETURN_URL,
-      subscriptionId: entitlement.source_ref,
-    });
-  } catch {
-    return signedInRedirect(`${SPP_SERVICE_PATH}?billing=error`);
-  }
-  if (!portal?.url) return signedInRedirect(`${SPP_SERVICE_PATH}?billing=error`);
-  return signedInRedirect(portal.url);
 }
 
 // The owner releases a journal from their subscription, so another journal can be turned on in

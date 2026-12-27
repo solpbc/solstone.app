@@ -1,5 +1,6 @@
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { upsertStripeCustomer } from '../src/db.js';
 import worker from '../src/index.js';
 import { renderLegalNotice, runRenewalReminders } from '../src/renewal-notices.js';
 import {
@@ -104,29 +105,129 @@ describe('billing riders', () => {
     });
   });
 
-  describe('the manage-billing handlers', () => {
-    it.each([
-      ['/billing/portal', '/private-network'],
-      ['/services/backup/portal', '/services/backup'],
-      ['/services/solstone-me/portal', '/services/solstone-me'],
-    ])('%s returns to its page with an error when Stripe refuses, never a 500', async (action, page) => {
-      const testEnv = makeTestEnv();
-      const account = await seedAccount({ email: 'portal-error@example.com', testEnv });
-      const session = await seedSession(account.accountId, { testEnv });
-      await workerEnv.DB
-        .prepare('INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at) VALUES (?, ?, ?)')
-        .bind(account.accountId, 'cus_portal', 1_000)
-        .run();
-      installStripeFetchMock({
-        'POST api.stripe.com/v1/billing_portal/sessions': async () => stripeJson({ error: { type: 'api_error' } }, 500),
-      });
-      const response = await worker.fetch(new Request(`https://services.solstone.app${action}`, {
-        method: 'POST',
-        headers: { Origin: 'https://services.solstone.app', 'Content-Type': 'application/x-www-form-urlencoded', Cookie: session.cookie },
-        body: new URLSearchParams({ csrf: TEST_CSRF }),
-      }), testEnv);
+  describe.each([
+    ['spl_hosted', '/billing', 'private-network', '/private-network'],
+    ['spb_hosted', '/services/backup', 'backup', '/services/backup'],
+    ['sme_hosted', '/services/solstone-me', 'solstone-me', '/services/solstone-me'],
+    ['spp_hosted', '/confidential-processing', 'confidential-processing', '/confidential-processing'],
+  ])('%s billing redirects', (service, route, slug, page) => {
+    const origin = 'https://services.solstone.app';
+    const portal = 'https://billing.stripe.test/session';
+    const create = 'POST api.stripe.com/v1/billing_portal/sessions';
+    const lookup = 'GET api.stripe.com/v1/subscriptions/sub_plan';
+    const actions = ['portal', 'cancel'];
+    let env, accountId, cookie;
+
+    beforeEach(async () => {
+      env = makeTestEnv({ SPL_SALES_RETIRED: 'true' });
+      ({ accountId } = await seedAccount({ testEnv: env }));
+      ({ cookie } = await seedSession(accountId, { testEnv: env }));
+    });
+
+    function customer(stripeCustomerId, id = accountId) {
+      return upsertStripeCustomer(env.DB, { accountId: id, stripeCustomerId, nowMs: 1000 });
+    }
+
+    async function post(action, { Origin = origin, Cookie = cookie, body = new URLSearchParams({ csrf: TEST_CSRF }) } = {}) {
+      const response = await worker.fetch(new Request(origin + route + '/' + action, {
+        method: 'POST', headers: { Origin, Cookie }, body,
+      }), env);
+      expect(response.headers.get('Cache-Control')).toContain('no-store');
+      return response;
+    }
+
+    function redirected(response, location) {
       expect(response.status).toBe(303);
-      expect(response.headers.get('Location')).toBe(`${page}?billing=error`);
+      expect(response.headers.get('Location')).toBe(location);
+    }
+
+    it('moves cancellation before guards and otherwise checks origin, session and form in order', async () => {
+      const { calls } = installStripeFetchMock();
+      env.SUBSCRIPTION_RULES = 'on';
+      const invalid = { Origin: 'https://other.test', Cookie: '', body: 'invalid' };
+      redirected(await post('cancel', invalid), '/billing/cancel-contract?service=' + slug);
+      env.SUBSCRIPTION_RULES = 'off';
+      for (const action of actions) {
+        expect((await post(action, invalid)).status).toBe(403);
+        const signedOut = await post(action, { Cookie: 'account_session=expired', body: 'invalid' });
+        redirected(signedOut, '/');
+        expect(signedOut.headers.get('Set-Cookie')).toMatch(/account_session=;.*Max-Age=0/);
+        expect((await post(action, { body: 'invalid' })).status).toBe(403);
+        expect((await post(action, { body: new URLSearchParams({ csrf: 'wrong' }) })).status).toBe(403);
+      }
+      expect(calls).toHaveLength(0);
+    });
+
+    it('allows one customer without a subscription only for the ordinary portal', async () => {
+      const { calls } = installStripeFetchMock({ [create]: () => stripeJson({ url: portal }) });
+      const missing = page + '?billing=missing';
+      for (const action of actions) redirected(await post(action), missing);
+      await customer('cus_only');
+      env.SUBSCRIPTION_RULES = 'on';
+      redirected(await post('portal'), portal);
+      expect(calls).toHaveLength(1);
+      expect(calls[0].body.has('flow_data[type]')).toBe(false);
+      env.SUBSCRIPTION_RULES = 'off';
+      redirected(await post('cancel'), missing);
+      await seedEntitlement({ accountId, service, source: 'comp', sourceRef: 'sub_plan' });
+      redirected(await post('cancel'), missing);
+      await seedEntitlement({ accountId, service, sourceRef: null });
+      redirected(await post('cancel'), missing);
+      redirected(await post('portal'), portal);
+      await customer('cus_second');
+      for (const action of actions) redirected(await post(action), missing);
+      expect(calls).toHaveLength(2);
+    });
+
+    it('uses only the routed subscription and a customer of the signed-in account', async () => {
+      const other = await seedAccount({ email: 'other@example.test', testEnv: env });
+      await customer('cus_other', other.accountId);
+      await customer('cus_first');
+      await customer('cus_plan');
+      await seedEntitlement({ accountId, service, sourceRef: 'sub_plan' });
+      let owner = 'cus_plan';
+      const { calls } = installStripeFetchMock({
+        [lookup]: () => stripeJson({ customer: owner }),
+        [create]: () => stripeJson({ url: portal }),
+      });
+      for (const action of actions) {
+        const body = new URLSearchParams({
+          csrf: TEST_CSRF, account_id: other.accountId, customer: 'cus_other',
+          service: service === 'spl_hosted' ? 'spb_hosted' : 'spl_hosted',
+        });
+        redirected(await post(action, { body }), portal);
+        const flow = action === 'cancel' ? {
+          'flow_data[type]': 'subscription_cancel',
+          'flow_data[subscription_cancel][subscription]': 'sub_plan',
+          'flow_data[after_completion][type]': 'redirect',
+          'flow_data[after_completion][redirect][return_url]': origin + page,
+        } : {};
+        expect(Object.fromEntries(calls.at(-1).body)).toEqual({
+          customer: 'cus_plan', return_url: origin + page, locale: 'en', ...flow,
+        });
+      }
+      owner = 'cus_other';
+      for (const action of actions) redirected(await post(action), page + '?billing=missing');
+      expect(calls.map(call => call.method)).toEqual(['GET', 'POST', 'GET', 'POST', 'GET', 'GET']);
+    });
+
+    it('returns to the service on a failed lookup, refused session or missing portal URL', async () => {
+      await customer('cus_plan');
+      await seedEntitlement({ accountId, service, sourceRef: 'sub_plan' });
+      const { calls } = installStripeFetchMock({
+        [create]: () => stripeJson({}, 500),
+        [lookup]: () => stripeJson({}, 500),
+      });
+      const error = page + '?billing=error';
+      for (const action of actions) redirected(await post(action), error);
+      await customer('cus_second');
+      for (const action of actions) redirected(await post(action), error);
+      expect(calls.map(call => call.method)).toEqual(['POST', 'POST', 'GET', 'GET']);
+      installStripeFetchMock({
+        [lookup]: () => stripeJson({ customer: 'cus_plan' }),
+        [create]: () => stripeJson({ id: 'bps_no_url' }),
+      });
+      for (const action of actions) redirected(await post(action), error);
     });
   });
 
