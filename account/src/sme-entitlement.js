@@ -1,3 +1,4 @@
+import { isEntitledToServe } from './service-access.js';
 import {
   getActiveDeletionForAccount,
   getEntitlement,
@@ -20,15 +21,8 @@ export const SME_HOSTED_SERVICE = 'sme_hosted';
 // v8 explains that shared memories require a separate choice, including for whole-journal access.
 export const SME_CONSENT_DISCLOSURE_VERSION = 'sme-consent-v8-shared-memories';
 
-// A paid service keeps working through a failed payment for the same 14-day grace
-// spb uses (RELAY_GRACE_DAYS), counted from the end of the paid period. This is the
-// only place the connector's lapse timing lives: when the window changes, it changes here.
 export function isSmeEntitledToServe(row, nowSeconds, env) {
-  const grace = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
-  if (!row) return false;
-  if (row.status === 'active') return true;
-  if (row.status === 'past_due') return nowSeconds <= (row.current_period_end ?? 0) + grace;
-  return false;
+  return isEntitledToServe(row, nowSeconds, env.RELAY_GRACE_DAYS);
 }
 
 // ctx is unused: caller symmetry with the other reconcilers. The connector has no

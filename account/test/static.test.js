@@ -76,6 +76,7 @@ describe('static source checks', () => {
       'retention.js',
       'rules-words.js',
       's3.js',
+      'service-access.js',
       'service-checkout.js',
       'session.js',
       'settings.js',

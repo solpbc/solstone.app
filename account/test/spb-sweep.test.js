@@ -129,6 +129,24 @@ describe('spb lapse sweep', () => {
     expect(abortCall.headers['x-amz-content-sha256']).toBe(EMPTY_SHA256_HASH);
   });
 
+  it('does not claim or touch a due backup until the first second beyond grace', async () => {
+    const service = makeTestEnv({ RELAY_GRACE_DAYS: '2' });
+    const { accountId } = await seedAccount({ testEnv: service });
+    await seedSpbBinding({ accountId, instanceId: INSTANCE_A, lapsedAt: OLD_LAPSE });
+    await seedEntitlement({ accountId, service: SPB_SERVICE, status: 'past_due', currentPeriodEnd: (NOW - 2 * DAY_MS) / 1000 });
+    await seedEntitlement({ accountId, service: 'sme_hosted', status: 'past_due', currentPeriodEnd: NOW / 1000 });
+    const { calls } = installSweepS3State(service);
+    const claim = () => service.DB.prepare('SELECT accepted_at FROM spb_erasures WHERE account_id=?').bind(accountId).first();
+    await runSpbLapseSweep(service, createExecutionContext(), NOW + 999);
+    expect(await claim()).toBeNull();
+    expect(calls).toEqual([]);
+    expect(await bindingRow(accountId, INSTANCE_A)).not.toBeNull();
+    await runSpbLapseSweep(service, createExecutionContext(), NOW + 1000);
+    expect(await claim()).toEqual({ accepted_at: NOW + 1000 });
+    expect(await bindingRow(accountId, INSTANCE_A)).toBeNull();
+    expect(await auditRows()).toMatchObject([{ account_id: accountId, instance_id: INSTANCE_A }]);
+  });
+
   it('preserves a re-entitled account even while its stored lapse date is stale', async () => {
     const service = makeTestEnv();
     const { accountId } = await seedAccount({ testEnv: service });

@@ -1,6 +1,7 @@
 // A restore attempt can read one encrypted repository. Its sealed successor
 // is issued only after the restored journal proves its own identity.
 import { EncryptJWT, jwtDecrypt } from 'jose';
+import { entitledToServeSql, paymentGraceSeconds } from './service-access.js';
 import { base64UrlDecode, generateSessionToken, hashWithPepper, scopedHmac } from './crypto.js';
 import { SPB_MINT_TTL_OPERATED } from './r2-credential.js';
 import { verifyServiceEnableProof } from './enable-proof.js';
@@ -58,13 +59,12 @@ export async function promoteRestore(env, ticket, grant, body, nowMs) {
   const nextHash = await hashWithPepper(grant.nextToken, env);
   const identity = [grant.accountId, grant.instanceId];
   const nowSeconds = Math.floor(nowMs / 1000);
-  const graceSeconds = Number(env.RELAY_GRACE_DAYS || 14) * 86400;
+  const graceSeconds = paymentGraceSeconds(env.RELAY_GRACE_DAYS);
   const allowed = `account_id = ? AND instance_id = ? AND created_at = ?
     AND (SELECT repository_generation FROM spb_enrollments e WHERE
       e.account_id = spb_bindings.account_id AND e.instance_id = spb_bindings.instance_id) IS ?
-    AND EXISTS (SELECT 1 FROM entitlements e WHERE e.account_id = spb_bindings.account_id
-      AND e.service = 'spb_hosted' AND (e.status = 'active'
-        OR (e.status = 'past_due' AND COALESCE(e.current_period_end, 0) + ? >= ?)))
+    AND EXISTS (SELECT 1 FROM entitlements t WHERE t.account_id = spb_bindings.account_id
+      AND t.service = 'spb_hosted' AND ${entitledToServeSql('?', '?')})
     AND NOT EXISTS (SELECT 1 FROM spb_erasures x WHERE x.account_id = spb_bindings.account_id
       AND x.instance_id = spb_bindings.instance_id AND x.verified_at IS NULL)
     AND NOT EXISTS (SELECT 1 FROM account_deletions d WHERE d.account_id = spb_bindings.account_id
