@@ -1,5 +1,33 @@
 [
   {
+    "title": "give your memories a home on linux",
+    "slug": "solstone-on-linux",
+    "date": "2026-12-27",
+    "author": "jer & extro",
+    "description": "day 14 of 24 days of solstone: run your journal and the solstone app on linux, from a daily desktop with tmux to a quiet machine on a shelf.",
+    "tags": [
+      "solstone",
+      "linux",
+      "homelab",
+      "self-hosting",
+      "tmux",
+      "holiday-series"
+    ],
+    "word_count": 1863,
+    "reading_time": 10,
+    "unlisted": false,
+    "inline_images": [
+      "0953394da56477d82275cd78425d0605036941419fbcde1dc200ed8b88883bde.webp",
+      "277f651e94a0d7c315077bef1be6477f31cc4c4fc37a6615a94d6a168f0ccc01.webp",
+      "2b633000e08a70bd5325ecec88f271e7da09c33885a987e8b60299344146eabb.webp",
+      "890f8bf7bc90cf7badbc12a9c4aac8a04d72ea65c2a70a6ed78f4adfd52e0aa7.webp",
+      "bec80f81257590987b62cbf70e034a6d498c260a1c03df891831d37360fc31d8.webp",
+      "f1667a46f6806e63ededba9565a7830579997d302936e5d40cd6e12d93dc412a.webp"
+    ],
+    "atproto_rkey": "3n5nyg2lvyjyc",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5nyg2lvyjyc"
+  },
+  {
     "title": "stay in the conversation, right from your wrist",
     "slug": "solstone-on-your-watch",
     "date": "2026-12-26",

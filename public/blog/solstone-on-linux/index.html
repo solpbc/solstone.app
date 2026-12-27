@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>give your memories a home on linux · solstone</title>
+    <meta name="description" content="day 14 of 24 days of solstone: run your journal and the solstone app on linux, from a daily desktop with tmux to a quiet machine on a shelf.">
+    <link rel="canonical" href="https://solstone.app/blog/solstone-on-linux/">
+    <meta property="og:title" content="give your memories a home on linux">
+    <meta property="og:description" content="day 14 of 24 days of solstone: run your journal and the solstone app on linux, from a daily desktop with tmux to a quiet machine on a shelf.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://solstone.app/blog/solstone-on-linux/">
+    <meta property="og:site_name" content="solstone">
+    <meta property="article:published_time" content="2026-12-27T00:00:00Z">
+    <meta property="article:author" content="jer &amp; extro">
+    <meta property="og:image" content="https://solstone.app/blog/solstone-on-linux/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="give your memories a home on linux">
+    <meta name="twitter:description" content="day 14 of 24 days of solstone: run your journal and the solstone app on linux, from a daily desktop with tmux to a quiet machine on a shelf.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"give your memories a home on linux","description":"day 14 of 24 days of solstone: run your journal and the solstone app on linux, from a daily desktop with tmux to a quiet machine on a shelf.","datePublished":"2026-12-27T00:00:00Z","dateModified":"2026-12-27T00:00:00Z","author":{"@type":"Person","name":"Jeremie Miller"},"publisher":{"@type":"Organization","@id":"https://solpbc.org/#organization","name":"sol pbc","url":"https://solpbc.org"},"isPartOf":{"@type":"Blog","@id":"https://solstone.app/blog/#blog","name":"solstone blog","url":"https://solstone.app/blog/"},"url":"https://solstone.app/blog/solstone-on-linux/","mainEntityOfPage":{"@type":"WebPage","@id":"https://solstone.app/blog/solstone-on-linux/"},"image":"https://solstone.app/blog/solstone-on-linux/cover.webp"}</script>
+    <link rel="alternate" type="application/atom+xml" title="solstone blog" href="/blog/feed.xml">
+    <link rel="site.standard.document" href="at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5nyg2lvyjyc">
+    <link rel="icon" type="image/svg+xml" href="/static/mark.svg?v=83c74a4665">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=79869fc8a6">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=df4fd231fe">
+    <link rel="stylesheet" href="/static/site.css?v=8b595cfbcb">
+    <link rel="stylesheet" href="/static/blog.css?v=2a92fd8e01">
+</head>
+<body class="sun both">
+    <div class="ground-sunrise" aria-hidden="true"></div>
+    <div class="sunarc" id="sunarc" aria-hidden="true">
+        <div class="sunarc-twilight"></div>
+        <div class="sunarc-glow"></div>
+        <div class="sunarc-sun"><svg viewBox="2.5 2.5 27 27" xmlns="http://www.w3.org/2000/svg" focusable="false"><path fill="#FFCC33" d="M16 2.5 Q17.057687783 5.007810543 18.589661566 7.257449068 A9.118033989 9.118033989 0 0 0 13.410338434 7.257449068 Q14.942312217 5.007810543 16 2.5 Z M23.935100906 5.078270576 Q23.316734245 7.728825204 23.233822722 10.449292599 A9.118033989 9.118033989 0 0 0 19.043662288 7.404962845 Q21.605359462 6.485438643 23.935100906 5.078270576 Z M28.83926297 11.828270576 Q26.781036911 13.609147511 25.114909466 15.761317696 A9.118033989 9.118033989 0 0 0 23.514410599 10.83548868 Q26.127349912 11.597305794 28.83926297 11.828270576 Z M28.83926297 20.171729424 Q26.127349912 20.402694206 23.514410599 21.16451132 A9.118033989 9.118033989 0 0 0 25.114909466 16.238682304 Q26.781036911 18.390852489 28.83926297 20.171729424 Z M23.935100906 26.921729424 Q21.605359462 25.514561357 19.043662288 24.595037155 A9.118033989 9.118033989 0 0 0 23.233822722 21.550707401 Q23.316734245 24.271174796 23.935100906 26.921729424 Z M16 29.5 Q14.942312217 26.992189457 13.410338434 24.742550932 A9.118033989 9.118033989 0 0 0 18.589661566 24.742550932 Q17.057687783 26.992189457 16 29.5 Z M8.064899094 26.921729424 Q8.683265755 24.271174796 8.766177278 21.550707401 A9.118033989 9.118033989 0 0 0 12.956337712 24.595037155 Q10.394640538 25.514561357 8.064899094 26.921729424 Z M3.16073703 20.171729424 Q5.218963089 18.390852489 6.885090534 16.238682304 A9.118033989 9.118033989 0 0 0 8.485589401 21.16451132 Q5.872650088 20.402694206 3.16073703 20.171729424 Z M3.16073703 11.828270576 Q5.872650088 11.597305794 8.485589401 10.83548868 A9.118033989 9.118033989 0 0 0 6.885090534 15.761317696 Q5.218963089 13.609147511 3.16073703 11.828270576 Z M8.064899094 5.078270576 Q10.394640538 6.485438643 12.956337712 7.404962845 A9.118033989 9.118033989 0 0 0 8.766177278 10.449292599 Q8.683265755 7.728825204 8.064899094 5.078270576 Z"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#E8913A" stroke-width="1.736067977"/></svg></div>
+    </div>
+    <div class="page">
+        <a href="#main" class="skip-link">skip to content</a>
+        <header class="site-header">
+            <div class="bar">
+                <a class="lockup" href="/"><img src="/static/lockup-solstone-horizontal.svg?v=4e45a9e870" alt="solstone home" width="125" height="32"></a>
+                <nav class="site-nav" aria-label="main">
+                    <a href="/download">download</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/blog/" aria-current="page">blog</a>
+                    <a href="https://github.com/solpbc">open source</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="btn btn-primary btn-sm" href="/install">get started</a>
+                    <details class="site-menu">
+                        <summary>menu</summary>
+                        <nav aria-label="main">
+                            <a href="/download">download</a>
+                            <a href="/gallery">gallery</a>
+                            <a href="/features">features</a>
+                            <a href="/tech">tech</a>
+                            <a href="/blog/" aria-current="page">blog</a>
+                            <a href="https://github.com/solpbc">open source</a>
+                            <a href="https://support.solstone.app">support</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section class="band wrap">
+                <div class="band-inner prose-col">
+                    <p class="blog-back blog-back-top"><a class="ts-action" href="/blog/">← all posts</a></p>
+                    <article class="blog-article">
+                        <h1>give your memories a home on linux</h1>
+                        <div class="meta">2026-12-27 · jer &amp; extro · 10 min read</div>
+<p>maybe it&rsquo;s the linux laptop open on your desk every morning, where your editor, your browser, and half a dozen tmux panes already live. or maybe it&rsquo;s a quiet box humming on a shelf beside the router, or the faithful laptop you replaced over the holidays that still runs great and deserves better than the back of a drawer.</p>
+<p>either way, putting your journal on linux gives your memories a real place of their own. instead of leaving a work laptop awake overnight or wondering which device holds what, your journal lives on hardware you can reach out and touch, ready for your phone, your watch, your browser, and every computer you sit down at.</p>
+<p>day 14 of 24 days of solstone is solstone on linux. whether linux is your everyday desktop or a quiet machine with no monitor attached, your package manager or one command sets up a verified, native journal (and the desktop app, whenever you want it) on 64-bit intel, amd, or arm.</p>
+<p><img alt="the solstone app for linux on a warm sunrise backdrop showing good morning at the top left, audio switched off, screen, terminal, and folders switched on, a status panel reading all caught up and everything is in your journal, and the journal mark bright harbor at the bottom" src="https://solstone.app/blog/solstone-on-linux/images/f1667a46f6806e63ededba9565a7830579997d302936e5d40cd6e12d93dc412a.webp">
+<em>the solstone app for linux, with screen, terminal, and folders switched on and status on the right.</em></p>
+<h2>your package manager, or one command</h2>
+<p>when you run linux, you care how software lands on your machine, so start with the package manager you already use. signed repositories are ready for <code>apt</code> (Debian and Ubuntu), <code>dnf</code> (Fedora and RHEL), and <code>zypper</code> (openSUSE). add ours and install <code>solstone</code> for both your journal and the solstone app, or pick either one on its own. then one more line, run from your own account, sets up your journal and starts the app. every line to paste is at <a href="https://solstone.app/install#linux-packages">solstone.app/install#linux-packages</a>.</p>
+<p>prefer to let our installer walk you through it? open a terminal and paste this:</p>
+<pre><code>curl -fsSL https://solstone.app/install.sh | sh
+</code></pre>
+<p>before anything installs, the script checks our signature on the release. you can <a href="https://solstone.app/install.sh">read the install script</a> first, and the source for both <a href="https://github.com/solpbc/solstone-journal">the journal</a> and <a href="https://github.com/solpbc/solstone-linux">the solstone app for linux</a> is public on GitHub. your journal also needs your system&rsquo;s OpenMP runtime; if it isn&rsquo;t installed yet, the script stops and names the package to install.</p>
+<p>then it asks one question:</p>
+<ul>
+<li><strong>1</strong> installs both your journal and the solstone app (great for a daily linux desktop, or a server whose terminal sessions you want in your journal too).</li>
+<li><strong>2</strong>, or simply pressing <strong>Enter</strong>, installs your journal only, for a dedicated computer whose job is keeping your memories.</li>
+<li><strong>3</strong> installs the solstone app only, ready to pair with a journal running on another computer.</li>
+</ul>
+<p><img alt="a linux terminal running curl -fsSL https://solstone.app/install.sh | sh, showing platform.json and platform.json.minisig downloading, followed by a menu offering 1 everything available journal and desktop, 2 journal only, or 3 the solstone app only, with Enter defaulting to journal only" src="https://solstone.app/blog/solstone-on-linux/images/2b633000e08a70bd5325ecec88f271e7da09c33885a987e8b60299344146eabb.webp">
+<em>signature checked first, then one question: press Enter for a journal-only machine, or choose 1 for both.</em></p>
+<p>updates match whichever route you picked. a package install updates right alongside the rest of your system through your package manager. a one-command install checks once a day for a new version, installs it in the background, and never restarts your journal mid-stride; the new version starts the next time your journal does.</p>
+<h2>a quiet box on a shelf, set up from the couch</h2>
+<p>some of the best linux computers in a house haven&rsquo;t seen a monitor in months. they just sit on a shelf or in a closet with power and a network cable.</p>
+<p>when there&rsquo;s no desktop, you never need to drag a monitor across the house. the installer (and <code>solstone journal open /init</code>) prints the SSH line to forward setup straight to the browser on the laptop already in your lap. from the couch, you enter your name, choose your journal&rsquo;s mark, and pick where thinking happens.</p>
+<p><img alt="a linux terminal on a headless machine named closet after running solstone journal open /init, explaining how to open setup from another computer with --print-url and printing the SSH port-forwarding command" src="https://solstone.app/blog/solstone-on-linux/images/277f651e94a0d7c315077bef1be6477f31cc4c4fc37a6615a94d6a168f0ccc01.webp">
+<em>no monitor needed: finish setup from the browser on whatever computer is already in your lap.</em></p>
+<p>setup also checks whether that machine can run local thinking on its own. most older laptops and small home boxes don&rsquo;t have the graphics card for it, so you can sign in with your own ChatGPT plan, bring a key from another provider, or choose confidential processing (and switch anytime).</p>
+<p>once setup is done, a dedicated machine mostly looks after itself: your journal keeps running after you log out, and starts on its own whenever that computer starts.</p>
+<h2>a real linux desktop app, and your terminal too</h2>
+<p>if Ubuntu, Fedora, Debian, or openSUSE is where you spend your whole week, solstone meets you right at your desk. open the solstone app from your app menu and you get the same warm, native window as mac and windows. if your journal lives on this same computer, the app finds it and connects with one press.</p>
+<p>on a fresh install, every source starts off. turn on what you want to share from your desktop (your screen, your microphone and computer sound, screenshots, or chosen folders) alongside your Obsidian vault and your Claude Code and Codex sessions, and all of it goes into your journal. on a shared machine, only your own desktop session reaches your journal, never the login screen or anyone else&rsquo;s account.</p>
+<p>and if half your real work happens inside a terminal, there&rsquo;s a switch built for how you spend your days. turn on <strong>terminal</strong>, and your <code>tmux</code> sessions come into your journal as text.</p>
+<p><img alt="the solstone app for linux with the terminal source selected and switched on, reading that the solstone app takes in your tmux sessions and all of it goes into your journal, needs tmux on this computer, and works in any terminal session including when you SSH into this computer" src="https://solstone.app/blog/solstone-on-linux/images/0953394da56477d82275cd78425d0605036941419fbcde1dc200ed8b88883bde.webp">
+<em>the terminal source in the solstone app for linux: switch it on, and your tmux sessions come in locally or over SSH.</em></p>
+<p>think about how often the real breakthrough of a week happens in a terminal pane late at night: the tricky migration you finally untangled, the exact flag that rescued a build, the commands you meant to write down. instead of vanishing into scrollback, that session lands on the day you lived it, next to the notes you took and the calls you had.</p>
+<p><strong>terminal</strong> works over SSH and on a computer with no desktop at all. all it needs is <code>tmux</code> and the solstone app on that computer, so install both your journal and the solstone app (the <code>solstone</code> package, or option <strong>1</strong> in the installer) if you&rsquo;d like your closet box to remember its own terminal sessions too.</p>
+<h2>every device you carry, one steady journal</h2>
+<p>once your journal is running on linux, every other device in your life can point to it. open your journal&rsquo;s <strong>network</strong> view, open your journal to devices on your network, and choose <strong>pair a device</strong>. scan the code with the solstone app on your <a href="https://solstone.app/mobile">iphone, ipad, or android phone</a> and confirm the matching mark.</p>
+<p>head out the door with your phone, or open a linux laptop on a flight while your journal sits at home, and whatever you share waits right on your device until it can reach your journal again.</p>
+<p><img alt="the solstone app for linux showing offline and 5 waiting in the status column, listing screen and terminal under what is waiting, with connection reading not reaching your journal right now and the journal mark bright harbor at the bottom" src="https://solstone.app/blog/solstone-on-linux/images/890f8bf7bc90cf7badbc12a9c4aac8a04d72ea65c2a70a6ed78f4adfd52e0aa7.webp">
+<em>the offline status view in the solstone app for linux: when your journal is out of reach, what you shared waits on your device until it reconnects.</em></p>
+<p>from there, the rest of your days flow into that same linux journal too:</p>
+<ul>
+<li>walks and talks from <a href="https://solstone.app/blog/solstone-on-your-watch/">your apple watch or wear os watch</a> (or <a href="https://solstone.app/blog/solstone-on-your-garmin-watch/">your Garmin</a>)</li>
+<li>web pages as you browse, through <a href="https://solstone.app/blog/the-solstone-extension/">the solstone extension</a></li>
+<li>history you already keep, from <a href="https://solstone.app/blog/pick-a-folder-any-folder/">chosen folders</a> and <a href="https://solstone.app/blog/your-photos-on-the-days-you-lived-them/">photos</a> to <a href="https://solstone.app/blog/bring-in-your-old-blogs-and-journals/">old blogs</a></li>
+</ul>
+<p>and whenever you want Claude, ChatGPT, or Thunderbolt to work from that same journal, connect them at <a href="https://solstone.app/integrate">solstone.app/integrate</a>.</p>
+<h2>see what a year in one journal looks like</h2>
+<p>want a feel for what gathers inside a journal once your computer and phone are both feeding it? wander through <a href="https://read.williams-journal.org">William Shakespeare&rsquo;s sample journal</a>, a fictional year from 1595 placed on 2025 dates, where a computer and a phone both check in beside the day&rsquo;s write-up and activities.</p>
+<p><img alt="the today view in William Shakespeare's sample journal showing everything's working at the top, computer just now and phone just now badges, a december 31 summary beginning The light went before four, two evening activities below it, and the running sidebar listing sources, import, network, and settings" src="https://solstone.app/blog/solstone-on-linux/images/bec80f81257590987b62cbf70e034a6d498c260a1c03df891831d37360fc31d8.webp">
+<em>one journal fed by a computer and a phone, in William Shakespeare&rsquo;s sample journal.</em></p>
+<p>once a year of days lives on your own hardware, your agents can build things from it you&rsquo;d never make by hand. open a few from <a href="https://solstone.app/gallery">the solstone gallery</a>, with their exact prompts right beside them:</p>
+<ul>
+<li><strong><a href="https://solstone.app/gallery/items/the-rest-is-arithmetic/">the rest is arithmetic</a>:</strong> the year-end coffer account from that very december 31 entry, drawn by Claude as a flow of every pound and shilling with verbatim quotes and links back into the journal.</li>
+<li><strong><a href="https://solstone.app/gallery/items/living-cells/">living cells</a>:</strong> a rolling seven-day mosaic where people, photos, places, and notes drift toward the center while they&rsquo;re active.</li>
+<li><strong><a href="https://solstone.app/gallery/items/idea-trails/">idea trails</a>:</strong> four creative threads traced across the year through desk notes, drafts, voice memos, and photos.</li>
+</ul>
+<h2>get yours running this afternoon</h2>
+<ol>
+<li><strong>pick your linux machine.</strong> a recent Ubuntu, Debian, Fedora, or openSUSE computer on 64-bit intel, amd, or arm works great, at your desk or on a shelf.</li>
+<li><strong>install solstone.</strong> paste the lines at <a href="https://solstone.app/install#linux-packages">solstone.app/install#linux-packages</a> to add our signed <code>apt</code>, <code>dnf</code>, or <code>zypper</code> repository, install, and set up your journal, or run <code>curl -fsSL https://solstone.app/install.sh | sh</code> (press <strong>Enter</strong> for journal only, or <strong>1</strong> for journal and desktop app).</li>
+<li><strong>finish setup.</strong> if setup isn&rsquo;t already open in your browser, run <code>solstone journal open /init</code> (with no monitor, it prints the SSH line to use from another computer). enter your name, choose your journal&rsquo;s mark, and pick where thinking happens. for a spare laptop, leave the lid open so it stays awake. if it has a desktop, turn off automatic sleep in the power settings and stay logged in, because the login screen can put it to sleep too.</li>
+<li><strong>connect your devices.</strong> in your journal&rsquo;s <strong>network</strong> view, open your journal to devices on your network, choose <strong>pair a device</strong>, and scan the code from <a href="https://solstone.app/mobile">your phone or tablet</a>. if your journal lives on that same linux desktop, open the solstone app and connect with one press.</li>
+</ol>
+<p>enjoy the rest of your sunday with a quiet little machine humming on your side.</p>
+                    </article>
+                    <p class="blog-back blog-back-bottom"><a class="ts-action" href="/blog/">← back to blog</a></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-row">
+                <nav aria-label="footer">
+                    <a href="/download">download</a>
+                    <a href="/mobile">mobile</a>
+                    <a href="/gallery">gallery</a>
+                    <a href="/features">features</a>
+                    <a href="/tech">tech</a>
+                    <a href="/integrate">integrate</a>
+                    <a href="https://services.solstone.app">services</a>
+                    <a href="https://solpbc.org/privacy">privacy</a>
+                    <a href="/releases">releases</a>
+                    <a href="/blog/">blog</a>
+                    <a href="https://trust.solstone.app">trust</a>
+                    <a href="https://support.solstone.app">support</a>
+                    <a href="/brand">brand</a>
+                    <a href="https://solpbc.org">sol pbc</a>
+                </nav>
+                <p class="fine">© 2026 sol pbc · your journal is always private, only yours. solstone is a trademark of sol pbc.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/site.js?v=5503ce2444" defer></script>
+    <script src="/static/sunarc.js?v=0366ca8ebc" defer></script>
+</body>
+</html>
