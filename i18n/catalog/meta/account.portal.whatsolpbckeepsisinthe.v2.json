@@ -1,5 +1,5 @@
 {
-  "description": "Account portal message. It continues the page's sentence right after the link to the terms, so its text starts with the full stop that ends the sentence before it. That sentence (\"by turning this on, you agree to the terms\") is a legal message that stays English in every language, so every language starts here with a full stop. When that sentence is translated, change the mark to the language's own.",
+  "description": "Account portal message. It continues the page's sentence right after \"by turning this on, you agree to the terms\", so its text starts with the mark that ends that sentence: a full stop in English, or the language's own mark. A language that only separates sentences with a space (Thai) starts with a no-break space (U+00A0), because an ordinary space at the start of a message is trimmed.",
   "context": "html.js: turnOnFooter",
   "surfaces": [
     "account"

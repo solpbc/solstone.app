@@ -1272,7 +1272,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbcは、読
 
 account.portal.whatleavesyourdevice = デバイスの外に出るもの
 
-account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 }が残すものの説明:
+account.portal.whatsolpbckeepsisinthe.v2 = 。{ $slot-1 }が残すものの説明:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 }が残すものの説明:
 

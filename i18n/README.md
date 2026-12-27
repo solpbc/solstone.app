@@ -47,13 +47,15 @@ node i18n/update.mjs --write
 
 The rows cover `account.withdrawal.*`, except the checkout prompt
 `tickstartmyservicenowcontinue`, and the portal messages listed in
-[terms.mjs](terms.mjs). `update.mjs --write` names a language that has the shorter
-notice but not the whole step, and `make check` fails. That also happens when you
-add a message to the step or change its English, so bring the new translations in
-the same commit.
+[terms.mjs](terms.mjs). One of them is the shorter notice,
+`account.portal.english.notice.withwithdrawal`. `update.mjs --write` names a
+language that has that notice but not the whole step, and `make check` fails. That
+also happens when you add a message to the step or change its English, so bring the
+new translations in the same commit.
 
 `account.withdrawal.terms` is the Terms paragraph that quotes the translated button.
-Keep its English and its slots the same as the original paragraph, which quotes the
+Keep its English and its slots the same as the original paragraph,
+`account.terms.n1youcanwithdrawwithin14daysforafullrefundwhere`. That one quotes the
 English button and is still used wherever the step is in English.
 
 ## Other approved rows
@@ -62,7 +64,7 @@ English button and is still used wherever the step is in English.
 reader agrees to the Terms. Give each set its own file, named `app-<set>.ftl`. The
 rows have the same form as the Terms rows. The import refuses a row that doesn't
 match today's English, or a set that leaves out a message its file already has. A
-message the language already has in another file stays there.
+message the language already has in another file stays there, and its row must match.
 
 ## The public site
 

@@ -1097,7 +1097,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = ဖတ်၍ရ�
 
 account.portal.whatleavesyourdevice = စက်မှ မည်သည့်အရာ ထွက်သွားသနည်း
 
-account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
+account.portal.whatsolpbckeepsisinthe.v2 = ။ { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } က သိမ်းထားသည့်အရာများကို ဖော်ပြထားသည့် စာရွက်စာတမ်း:
 

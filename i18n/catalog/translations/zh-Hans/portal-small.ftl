@@ -1097,7 +1097,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = 我们从不保�
 
 account.portal.whatleavesyourdevice = 什么会离开你的设备
 
-account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } 保存哪些内容，见
+account.portal.whatsolpbckeepsisinthe.v2 = 。{ $slot-1 } 保存哪些内容，见
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } 保存哪些内容，见
 

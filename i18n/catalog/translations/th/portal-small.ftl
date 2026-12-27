@@ -1097,7 +1097,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = เราไม�
 
 account.portal.whatleavesyourdevice = ข้อมูลที่ออกจากอุปกรณ์ของคุณ
 
-account.portal.whatsolpbckeepsisinthe.v2 = . ข้อมูลที่ { $slot-1 } เก็บไว้ระบุใน
+account.portal.whatsolpbckeepsisinthe.v2 =  ข้อมูลที่ { $slot-1 } เก็บไว้ระบุใน
 
 account.portal.whatsolpbckeepsisinthe2 = ข้อมูลที่ { $slot-1 } เก็บไว้ระบุใน
 

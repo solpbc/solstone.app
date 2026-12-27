@@ -1102,7 +1102,7 @@ account.portal.weneverholdareadablecopyofyourjournalandwedont = हम आपक
 
 account.portal.whatleavesyourdevice = आपके डिवाइस से क्या बाहर जाता है
 
-account.portal.whatsolpbckeepsisinthe.v2 = . { $slot-1 } क्या रखता है, इसकी जानकारी यहाँ है:
+account.portal.whatsolpbckeepsisinthe.v2 = । { $slot-1 } क्या रखता है, इसकी जानकारी यहाँ है:
 
 account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } क्या रखता है, इसकी जानकारी यहाँ है:
 

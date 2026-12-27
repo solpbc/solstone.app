@@ -453,7 +453,9 @@ function turnOnLead(service, instance = '') {
 function turnOnFooter({ paid, policyAnchor }) {
   const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
   const policy = policySentence('account.portal.whatsolpbckeepsisinthe.v2', policyAnchor);
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${termsText('account.portal.byturningthisonyouagreetothe.v2', ['<a href="/terms">', '</a>'])}${policy}</p>`;
+  // Japanese and Chinese sentences follow each other without a space.
+  const space = ['ja', 'zh-Hans'].includes(accountLocale()) ? '' : ' ';
+  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause}${space}${termsText('account.portal.byturningthisonyouagreetothe.v2', ['<a href="/terms">', '</a>'])}${policy}</p>`;
 }
 
 function policySentence(lead, policyAnchor) {
