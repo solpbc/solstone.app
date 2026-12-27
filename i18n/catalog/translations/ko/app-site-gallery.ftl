@@ -190,7 +190,7 @@ site.brand.surfacecream = surface cream
 
 site.brand.svg = { $slot-1 }
 
-site.brand.thatsthewholestanceandit = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 이용 행태 분석도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
+site.brand.thatsthewholestanceandit = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 분석(analytics)도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
 
 site.brand.thebrandsystemthenumbersthecolors = 브랜드 시스템: 숫자, 색상, 태양 계기, 배경 면, 글꼴
 
@@ -228,7 +228,7 @@ site.brand.thetypefacescomfortaaandinterareopen = 글꼴은 { $slot-1 }Comfortaa
 
 site.brand.thewhy = 이렇게 만든 이유
 
-site.brand.thispageloadsnothingfromanyoneelse = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 이용 행태 분석도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
+site.brand.thispageloadsnothingfromanyoneelse = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 분석(analytics)도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
 
 site.brand.tilecream = tile cream
 
@@ -2370,7 +2370,7 @@ site.pageindex.theagentsyoualreadyusecanwork = 이미 쓰고 있는 에이전트
 
 site.pageindex.thepeopleandprojectsinyourdays = 내 하루하루에 있는 사람과 프로젝트
 
-site.pageindex.theresnotelemetrynoanalyticsvendor = 원격 분석도, 이용 행태 분석 업체도, 행동 추적도 없어요. { $slot-1 }이 스스로 외부에 연결하는 것은 업데이트, 모델, 도구를 가져올 때뿐이고, 이때는 여느 웹사이트를 방문할 때와 같은 종류의 로그가 남아요. { $slot-2 }개인정보 처리방침{ $slot-3 }
+site.pageindex.theresnotelemetrynoanalyticsvendor = 원격 분석도, 분석(analytics) 업체도, 행동 추적도 없어요. { $slot-1 }이 스스로 외부에 연결하는 것은 업데이트, 모델, 도구를 가져올 때뿐이고, 이때는 여느 웹사이트를 방문할 때와 같은 종류의 로그가 남아요. { $slot-2 }개인정보 처리방침{ $slot-3 }
 
 site.pageindex.thinkingoffyourdeviceonconfidentialhardware = 기기 밖에서, { $slot-1 }가 운영하는 기밀 컴퓨팅 하드웨어로 하는 생각 작업이에요. 내용은 보관하지 않아요.
 
@@ -2398,7 +2398,7 @@ site.pagephone.iphonesourceongithub = { $slot-2 }의 { $slot-1 } 소스 코드
 
 site.pagephone.oniphoneandipadgetthesolstone = { $slot-1 }과 { $slot-2 }에는 { $slot-4 }에서, { $slot-5 }에는 { $slot-6 }에서 { $slot-3 } 앱을 설치하세요.
 
-site.pagephone.solstoneisopensourcereadthecode = { $slot-1 }은 오픈 소스예요. 코드를 읽고, 직접 실행하고, 모든 주장을 검증해 보세요. 원격 분석도, 이용 행태 분석 업체도, 행동 추적도 없어요. { $slot-2 }이 스스로 외부에 연결하는 것은 업데이트, 모델, 도구를 가져올 때뿐이고, 이때는 여느 웹사이트를 방문할 때와 같은 종류의 로그가 남아요.
+site.pagephone.solstoneisopensourcereadthecode = { $slot-1 }은 오픈 소스예요. 코드를 읽고, 직접 실행하고, 모든 주장을 검증해 보세요. 원격 분석도, 분석(analytics) 업체도, 행동 추적도 없어요. { $slot-2 }이 스스로 외부에 연결하는 것은 업데이트, 모델, 도구를 가져올 때뿐이고, 이때는 여느 웹사이트를 방문할 때와 같은 종류의 로그가 남아요.
 
 site.pagephone.whattheappneeds = 앱에 필요한 것
 

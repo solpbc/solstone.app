@@ -316,7 +316,7 @@ account.checkout.onthispage = 이 페이지의 내용
 
 account.closurebackup.keptafterclose = 로그인 등록이 해지된 뒤에는 그 로그인 등록에 있던 이메일을 인증해 보관된 백업을 되찾을 수 있습니다.
 
-account.closurebackup.keptreclaim = 로그인 등록이 해지된 뒤에는 그 로그인 등록에 있던 이메일을 확인해 백업을 되찾을 수 있습니다. 그렇게 해도 로그인 등록이나 구독이 다시 열리지는 않습니다.
+account.closurebackup.keptreclaim = 로그인 등록이 해지된 뒤에는 그 로그인 등록에 있던 이메일을 인증해 백업을 되찾을 수 있습니다. 그렇게 해도 로그인 등록이나 구독이 다시 열리지는 않습니다.
 
 account.closurebackup.keptsooner = 보관되는 백업을 더 빨리 삭제하려면, 그 백업에 복구 키를 사용한 삭제가 설정되어 있는 경우 해지하기 전에 복구 키를 사용할 수 있습니다:
 
@@ -346,7 +346,7 @@ account.closurebackup.rowkeptuntil = { $until }까지 보관한 다음 삭제
 
 account.closurebackup.ruleline = 로그인 등록을 해지할 때, 암호화 백업은 그 백업이 시작되기 전에 추가한 패스키로 확인한 경우에만 삭제됩니다. 그렇지 않으면 확인한 뒤 30일 동안 { $slot-1 }가 백업을 보관하므로, 다른 사람이 로그인 등록을 해지했더라도 내 이메일로 되찾을 수 있습니다.
 
-account.credentialchange.emailverifiednowverifyyourpasskeytoo = 이메일을 확인했습니다. 이제 패스키도 확인하세요.
+account.credentialchange.emailverifiednowverifyyourpasskeytoo = 이메일을 인증했습니다. 이제 패스키도 확인하세요.
 
 account.credentialchange.passkeycouldntbeverified = 패스키를 확인하지 못했습니다
 
@@ -454,7 +454,7 @@ account.deletion.toomanytriespleasewaitwhileand = 시도가 너무 많았습니�
 
 account.deletion.useyourpasskey = 패스키 사용
 
-account.deletion.verifiedemailisrequiredcontinue = 계속하려면 확인된 이메일이 필요합니다
+account.deletion.verifiedemailisrequiredcontinue = 계속하려면 인증된 이메일이 필요합니다
 
 account.deletion.verifycode = 코드 확인
 
@@ -488,7 +488,7 @@ account.deletion.youvealreadyaskedcloseyoursign = 이미 로그인 등록 해지
 
 account.email.backemailaddresses = 이메일 주소로 돌아가기
 
-account.email.cannotremovethisemailyoursignin = 이 이메일은 제거할 수 없습니다. 로그인 등록에는 확인된 이메일이 하나 이상 있어야 합니다
+account.email.cannotremovethisemailyoursignin = 이 이메일은 제거할 수 없습니다. 로그인 등록에는 인증된 이메일이 하나 이상 있어야 합니다
 
 account.email.codeexpiredrequestnewone = 코드가 만료되었습니다. 새 코드를 요청하세요
 
@@ -502,7 +502,7 @@ account.email.codeexpiresinminute = { $count ->
 
 account.email.entervalidemailaddress = 올바른 이메일 주소를 입력하세요.
 
-account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 등록에서 이미 확인되었습니다.
+account.email.thisemailisalreadyverifiedforyour = 이 이메일은 내 로그인 등록에서 이미 인증되었습니다.
 
 account.email.verifyemail = 이메일 확인
 
@@ -690,9 +690,9 @@ account.export.closedsupportrequestscouldnotberead = 종료된 지원 요청을 
 
 account.export.emailverificationcouldntstart = 이메일 확인을 시작하지 못했습니다
 
-account.export.emailverified = 이메일을 확인했습니다
+account.export.emailverified = 이메일을 인증했습니다
 
-account.export.oneormoreverifiedemailaddressescould = 확인된 이메일 주소를 하나 이상 읽지 못했습니다
+account.export.oneormoreverifiedemailaddressescould = 인증된 이메일 주소를 하나 이상 읽지 못했습니다
 
 account.export.passkeyverificationcouldntstart = 패스키 확인을 시작하지 못했습니다
 
@@ -770,7 +770,7 @@ account.mail.itexpiresin10minutes2 = 10분 뒤에 만료됩니다.{ $deadlineNot
 
 account.mail.keeping = 유지
 
-account.mail.toverifythisemailaddressforyoursolpbcsigninent = { $slot-1 } 로그인 등록에서 이 이메일 주소를 확인하려면 이 코드를 입력하세요:
+account.mail.toverifythisemailaddressforyoursolpbcsigninent = { $slot-1 } 로그인 등록에서 이 이메일 주소를 인증하려면 이 코드를 입력하세요:
 
 account.mail.verifyachangetoyoursignin = 로그인 등록 변경 확인: { $code }
 
@@ -786,7 +786,7 @@ account.mail.yoursolpbcsignincode = { $slot-1 } 로그인 코드: { $code }
 
 account.mail.yoursolpbcsignincodeis = { $slot-1 } 로그인 코드:
 
-account.ownerexport.averifiedemailisrequiredtocontinue = 계속하려면 확인된 이메일이 필요합니다
+account.ownerexport.averifiedemailisrequiredtocontinue = 계속하려면 인증된 이메일이 필요합니다
 
 account.ownerexport.codesent = 코드를 보냈습니다
 
@@ -1028,7 +1028,7 @@ account.portal.downloadwhatsolpbcholdsbeforeyour = 로그인 등록이 해지되
 
 account.portal.english.notice = 이용약관과 개인정보 처리방침, 그리고 결제, 취소, 청약 철회 단계는 영어로 제공됩니다. 질문이 있으면 support.solstone.app에서 문의하세요.
 
-account.portal.entercodesentyourverifiedemailaddress = 확인된 이메일 주소로 보낸 코드를 입력하세요.
+account.portal.entercodesentyourverifiedemailaddress = 인증된 이메일 주소로 보낸 코드를 입력하세요.
 
 account.portal.eventid = 이벤트 ID
 
@@ -1232,7 +1232,7 @@ account.portal.therelaysrecordforeachofyourjournals = 내 저널마다 릴레이
 
 account.portal.thesecouldntbeloadedjustnow = 지금은 이 항목들을 불러오지 못했습니다. 새로 고쳐 다시 시도하세요.
 
-account.portal.thischangeneedsfreshcodeentercode = 이 변경에는 새 코드가 필요합니다. 확인된 이메일 주소로 보낸 코드를 입력하세요.
+account.portal.thischangeneedsfreshcodeentercode = 이 변경에는 새 코드가 필요합니다. 인증된 이메일 주소로 보낸 코드를 입력하세요.
 
 account.portal.thispagelistseverykindrecordsol = 이 페이지에는 { $slot-1 }가 내 로그인 등록에 대해 보관하는 모든 종류의 항목이 표시됩니다.
 
@@ -1330,7 +1330,7 @@ account.reclaim.getaccess = 접근 파일 다운로드
 
 account.reclaim.getaccessaria = { $instanceId } 저널의 암호화 백업에 쓸 접근 파일 다운로드
 
-account.reclaim.keepbody = 복원한 뒤, 복원한 컴퓨터의 브라우저에서 같은 이메일로 여기에 로그인하고 그 로그인 등록에 암호화 백업 구독을 설정하세요. 그런 다음 이 페이지에서 이메일을 다시 확인하고, 10분 안에 복원한 저널에서 암호화 백업을 켜세요. 그러면 보관된 백업이 지난 내용을 유지한 채 복원한 저널에서 이어집니다. 이전 로그인 등록과 그 결제는 해지된 상태로 유지됩니다.
+account.reclaim.keepbody = 복원한 뒤, 복원한 컴퓨터의 브라우저에서 같은 이메일로 여기에 로그인하고 그 로그인 등록에 암호화 백업 구독을 설정하세요. 그런 다음 이 페이지에서 이메일을 다시 인증하고, 10분 안에 복원한 저널에서 암호화 백업을 켜세요. 그러면 보관된 백업이 지난 내용을 유지한 채 복원한 저널에서 이어집니다. 이전 로그인 등록과 그 결제는 해지된 상태로 유지됩니다.
 
 account.reclaim.keepsummary = 이 암호화 백업 계속 사용(선택 사항)
 
@@ -1338,7 +1338,7 @@ account.reclaim.keystays = 사본은 암호화된 상태로 유지되며, 그 �
 
 account.reclaim.landinglink = 해지된 로그인 등록의 암호화 백업 되찾기
 
-account.reclaim.lead = 이메일만으로 확인했거나 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지되면, { $slot-1 }가 그 암호화 백업을 30일 동안 보관합니다. 백업을 되찾으려면 그 로그인 등록에 있던 이메일을 확인하세요.
+account.reclaim.lead = 이메일만으로 확인했거나 백업이 시작된 뒤에 추가한 패스키로 확인해 로그인 등록이 해지되면, { $slot-1 }가 그 암호화 백업을 30일 동안 보관합니다. 백업을 되찾으려면 그 로그인 등록에 있던 이메일을 인증하세요.
 
 account.reclaim.listlead = 확인한 이메일에 대해 보관 중인 암호화 백업입니다. 백업을 저장하려면 터미널을 열 수 있는 컴퓨터가 필요합니다.
 
@@ -2088,7 +2088,7 @@ account.support.wecouldntloadclosedrequeststry = 종료된 요청을 불러오�
 
 account.support.wecouldntloadyoursupportright = 지금은 내 지원 요청을 불러오지 못했습니다. 잠시 후 다시 시도하세요.
 
-account.support.weneedverifiedemailbeforeyoucan = 지원을 요청하려면 먼저 확인된 이메일이 있어야 합니다.
+account.support.weneedverifiedemailbeforeyoucan = 지원을 요청하려면 먼저 인증된 이메일이 있어야 합니다.
 
 account.support.whatsgoingon = 어떤 일입니까?
 

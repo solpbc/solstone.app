@@ -1622,7 +1622,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = { $slot-1 }가 �
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = 아래에 따옴표로 옮긴 문구는 { $slot-1 } 자체의 것으로, { $slot-2 } 16을 실행하는 samsung galaxy에서 가져왔어요. 휴대전화 제조사마다 문구를 바꾸기 때문에 내 휴대전화에서는 조금 다를 수 있어요. 허용할 두 가지는 8.0 이후의 모든 { $slot-3 }에서 같아요.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 이 앱에는 이용 행태 분석이나 추적 코드가 없어요. 소스는 아래에 링크되어 있고, 빌드는 명시된 이용 행태 분석 및 비정상 종료 보고 종속성을 거부해요. 앱이 받은 것은 페어링한 저널로 가고, 그 저널은 내가 가진 컴퓨터에 있어요. 내 네트워크 밖에서 그 저널에 연결할 때는 비공개 네트워크를 거쳐요. 그것이 직접 운영하는 네트워크가 아니라 { $slot-1 }가 운영하는 릴레이라면, 릴레이는 읽을 수 없는 암호화된 바이트를 전달해요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = 이 앱에는 분석(analytics)이나 추적 코드가 없어요. 소스는 아래에 링크되어 있고, 빌드는 명시된 분석(analytics) 및 비정상 종료 보고 종속성을 거부해요. 앱이 받은 것은 페어링한 저널로 가고, 그 저널은 내가 가진 컴퓨터에 있어요. 내 네트워크 밖에서 그 저널에 연결할 때는 비공개 네트워크를 거쳐요. 그것이 직접 운영하는 네트워크가 아니라 { $slot-1 }가 운영하는 릴레이라면, 릴레이는 읽을 수 없는 암호화된 바이트를 전달해요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요.
 
 site.pagedownloadandroid.thescreensourceisntonthat = 화면 소스는 그 목록에 없어요. 화면 소스를 켤 때 { $slot-1 }가 따로 물어봐요. 휴대전화를 다시 시작하면 다시 켤 때까지 꺼져 있어요.
 
