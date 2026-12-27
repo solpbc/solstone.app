@@ -1,0 +1,21 @@
+{
+  "description": "Services portal.",
+  "context": "Withdrawal page when there is no paid subscription.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "service",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 304,
+  "source_revision": "29afb634b874fc8eb256abb71bc46dbea8d818107537c17882c781af30bf43aa",
+  "risk": "legal",
+  "auto_merge": false
+}

@@ -6,6 +6,34 @@ export const TERMS_NOTICE = 'account.portal.english.notice.withterms';
 // A missing row compiles to English text, so the portal can't tell. Count current translations here.
 export function termsLocales({ source_locale: source, messages }) {
   const needed = messages.filter(({ id }) => id.startsWith(TERMS_PREFIX) || id === TERMS_NOTICE);
+  return coverage(source, needed);
+}
+
+// The checkout prompt is shown alongside withdrawal messages but belongs to checkout.
+// The shorter notice arrives with the first translation, including its English source.
+export const WITHDRAWAL_NOTICE = 'account.portal.english.notice.withwithdrawal';
+const withdrawalExtras = [
+  'account.portal.withdrawfromcontracthere2',
+  'account.portal.confirmwithdrawal',
+  'account.portal.wekeepyourencryptedbackupcopyfor',
+  WITHDRAWAL_NOTICE,
+];
+
+export function withdrawalLocales({ source_locale: source, messages }, terms) {
+  const needed = messages.filter(({ id }) => id.startsWith('account.withdrawal.')
+    && id !== 'account.withdrawal.tickstartmyservicenowcontinue');
+  const byId = new Map(messages.map((row) => [row.id, row]));
+  for (const id of withdrawalExtras) {
+    const row = byId.get(id);
+    if (!row) return [];
+    needed.push(row);
+  }
+  const notice = (id, locale) => byId.get(id).translations.find((row) => row.locale === locale)?.branches;
+  return coverage(source, needed).complete.filter((locale) => terms.includes(locale)
+    && JSON.stringify(notice(WITHDRAWAL_NOTICE, locale)) !== JSON.stringify(notice(TERMS_NOTICE, locale)));
+}
+
+function coverage(source, needed) {
   const counts = {};
   for (const { translations } of needed) {
     for (const { locale } of translations) {

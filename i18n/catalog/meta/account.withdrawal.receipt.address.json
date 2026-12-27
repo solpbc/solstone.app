@@ -1,0 +1,23 @@
+{
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 376,
+  "source_revision": "074b2ecf95a8ba94a5f696ac0881a264027d7316e7e78cb0b992b90e904e27c6",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "url",
+      "value": "solstone.me"
+    }
+  ]
+}

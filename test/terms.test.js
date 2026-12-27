@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import { TERMS_LOCALES } from '../i18n/generated/terms-locales.mjs';
-import { TERMS_NOTICE, termsFtl, termsLocales } from '../i18n/terms.mjs';
+import { TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
 
 test('a language has the Terms only when every message and the notice line are translated', () => {
   const rows = {
@@ -59,4 +59,29 @@ test('the import takes the whole document against today\'s English, or nothing',
   refuses({ rows: [{ ...one, tr: '{ $slot-1 }pode{ $slot-2 } { $slot-3 }na página' }, same] }, /open and close/);
   refuses({ notice: '' }, /Expected one line for the notice/);
   refuses({ notice: 'os termos em inglês' }, /already in use/);
+});
+
+test('withdrawal needs the whole set, the shorter notice and translated Terms', () => {
+  const ids = [
+    'account.portal.withdrawfromcontracthere2',
+    'account.portal.confirmwithdrawal',
+    'account.portal.wekeepyourencryptedbackupcopyfor',
+    'account.withdrawal.terms',
+    'account.withdrawal.receipt.renewed',
+    'account.withdrawal.back',
+    WITHDRAWAL_NOTICE,
+  ];
+  const messages = [...ids, TERMS_NOTICE].map((id) => ({
+    id, translations: ['es-419', 'de'].map((locale) => ({ locale, branches: [{ pattern: [{ kind: 'text', value: id }] }] })),
+  }));
+  messages.push({ id: 'account.withdrawal.tickstartmyservicenowcontinue', translations: [] });
+  const ready = (rows) => withdrawalLocales({ source_locale: 'en-US', messages: rows }, ['es-419']);
+  assert.deepEqual(ready(messages), ['es-419']);
+  const oldNotice = messages.find(({ id }) => id === TERMS_NOTICE);
+  assert.deepEqual(ready(messages.map((row) => row.id === WITHDRAWAL_NOTICE
+    ? { ...row, translations: oldNotice.translations } : row)), []);
+  for (const missing of ids) {
+    assert.deepEqual(ready(messages.map((row) => row.id === missing ? { ...row, translations: [] } : row)), [], missing);
+  }
+  assert.deepEqual(ready(messages.filter(({ id }) => id !== WITHDRAWAL_NOTICE)), []);
 });

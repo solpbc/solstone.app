@@ -1,0 +1,16 @@
+{
+  "description": "Services portal.",
+  "context": "Name on billing and the private network page after sales ended.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 112,
+  "source_revision": "d3ce92c121512c67152e11d7ae08b80a535c516ac138146668eee480b6282afc",
+  "risk": "legal",
+  "auto_merge": false
+}

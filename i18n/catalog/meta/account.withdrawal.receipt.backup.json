@@ -1,0 +1,16 @@
+{
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 832,
+  "source_revision": "2981e93d278cafd4574d7e163f5431de988b1899625130a099167c5d5982926b",
+  "risk": "legal",
+  "auto_merge": false
+}

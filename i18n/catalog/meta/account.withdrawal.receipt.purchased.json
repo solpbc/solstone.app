@@ -1,0 +1,43 @@
+{
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 368,
+  "source_revision": "815b16336587a13da1e15bc4d5e3cc2a6c134d28220b8512f32087db913bb8e6",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "*"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "{{service}}"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "{{price}}"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "{{interval}}"
+    },
+    {
+      "name": "slot-5",
+      "kind": "command",
+      "value": "{{purchase_date}}"
+    }
+  ]
+}

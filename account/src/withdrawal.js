@@ -1,4 +1,4 @@
-import { english, t as rawT } from '../../i18n/account.mjs';
+import { english, SOURCE_LOCALE, t as rawT, withdrawalLocale } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 // Withdrawal from a paid subscription within 14 days of buying it: the owner's own page, one
@@ -255,11 +255,12 @@ export async function handleWithdrawalConfirm(req, env, ctx, slug) {
     : await getUnfinishedWithdrawalFor(env.DB, { accountId, service: def.service });
   if (record && record.account_id !== accountId) return signedInRedirect(`${def.path}?withdrawal=missing`);
 
+  const shown = await verifyStatement(env, accountId, form.get('statement')?.toString() || '', nowMs);
   let statement = null;
   if (!record) {
     if (!withdrawable(entitlement)) return signedInRedirect(`${def.path}?withdrawal=missing`);
     // Recorded from what we hold and what the page showed, with no Stripe call.
-    statement = await verifyStatement(env, accountId, form.get('statement')?.toString() || '', nowMs);
+    statement = shown;
     if (!statement || statement.subscriptionRef !== entitlement.source_ref) return signedInRedirect(pagePath);
     if (Math.floor(nowMs / 1000) >= withdrawalUntil(statement.purchasedAt)) return signedInRedirect(pagePath);
     record = await claimSubscriptionWithdrawal(env.DB, {
@@ -272,10 +273,12 @@ export async function handleWithdrawalConfirm(req, env, ctx, slug) {
     if (!record || record.account_id !== accountId) return signedInRedirect(`${def.path}?withdrawal=missing`);
   }
 
-  const outcome = await completeWithdrawal(env, ctx, record, { nowMs, statement });
+  // A repeat confirmation can retry delivery. Only use its language for the same purchase.
+  const locale = shown?.subscriptionRef === record.subscription_ref && shown.purchasedAt === record.purchased_at
+    ? shown.locale : SOURCE_LOCALE;
+  const outcome = await completeWithdrawal(env, ctx, record, { nowMs, statement, locale });
   if (!outcome.completed) return signedInRedirect(`${pagePath}?withdrawal=error`);
   // A renewed year's notice names the renewal it refunds, from the statement the page showed.
-  const shown = statement || await verifyStatement(env, accountId, form.get('statement')?.toString() || '', nowMs);
   const fields = { withdrawal: outcome.acknowledged ? 'done' : 'done_unsent' };
   if (shown?.renewed && shown.subscriptionRef === record.subscription_ref) fields.renewed = String(record.purchased_at);
   return operationReceipt(env, guard, def.path, fields);
@@ -285,7 +288,7 @@ export async function handleWithdrawalConfirm(req, env, ctx, slug) {
 // the entitlement lapse is idempotent, the acknowledgement is claimed before it is sent, a charge
 // already refunded is not refunded again, and an ended subscription is not ended again.
 // `statement` is what the owner's page showed, present only on the confirm itself.
-export async function completeWithdrawal(env, ctx, record, { nowMs = Date.now(), statement = null } = {}) {
+export async function completeWithdrawal(env, ctx, record, { nowMs = Date.now(), statement = null, locale = SOURCE_LOCALE } = {}) {
   const def = BY_SERVICE.get(record.service);
   if (!def) return { completed: false, acknowledged: false };
   const subscriptionRef = record.subscription_ref;
@@ -305,7 +308,7 @@ export async function completeWithdrawal(env, ctx, record, { nowMs = Date.now(),
       const boughtAt = subscriptionPurchasedAt(sub);
       plan = sub && subscriptionPlan(sub) ? { ...subscriptionPlan(sub), renewed: boughtAt !== record.purchased_at, boughtAt } : null;
     }
-    acknowledged = plan ? await sendAcknowledgement(env, record, plan, nowMs) : false;
+    acknowledged = plan ? await sendAcknowledgement(env, record, plan, nowMs, locale) : false;
   }
 
   // 3 · the refund, then the end of the Stripe subscription, checked against Stripe first.
@@ -363,7 +366,7 @@ async function refundSubscriptionInFull(env, subscriptionRef, invoices) {
   }
 }
 
-async function sendAcknowledgement(env, record, plan, nowMs) {
+async function sendAcknowledgement(env, record, plan, nowMs, locale) {
   const subscriptionRef = record.subscription_ref;
   const primaryEmail = await resolvePrimaryAddress(env, record.account_id);
   const rendered = primaryEmail
@@ -376,7 +379,7 @@ async function sendAcknowledgement(env, record, plan, nowMs) {
       boughtAt: plan.boughtAt ?? null,
       submittedAtMs: record.submitted_at,
       primaryEmail,
-    })
+    }, locale)
     : null;
   if (!rendered) {
     await logWithdrawal(env, 'withdrawal_ack_skipped', record, { reason: primaryEmail ? 'unrenderable' : 'no_email' });
@@ -452,6 +455,9 @@ export async function runWithdrawalRecovery(env, ctx, nowMs = Date.now()) {
 // signed to this sign-in so the confirm can record it without asking Stripe again.
 async function signStatement(env, accountId, { subscriptionRef, purchasedAt, renewed, boughtAt, unitAmount, interval, issuedAt }) {
   const fields = { s: subscriptionRef, p: purchasedAt, a: unitAmount, i: interval, t: issuedAt };
+  // Travel with the form only. Scheduled delivery has no stored language.
+  const locale = withdrawalLocale();
+  if (locale !== SOURCE_LOCALE) fields.locale = locale;
   // Only a renewed year's statement says so, with when it was first bought, so the first year's
   // stays exactly as before.
   if (renewed) {
@@ -476,7 +482,7 @@ async function verifyStatement(env, accountId, value, nowMs) {
   const { s, p, a, i, t, r, b } = parsed || {};
   if (typeof s !== 'string' || !s.startsWith('sub_') || !Number.isInteger(p) || !Number.isInteger(a) || a <= 0) return null;
   if ((i !== 'year' && i !== 'month') || !Number.isInteger(t) || nowMs - t > STATEMENT_TTL_MS || t > nowMs + 60_000) return null;
-  return { subscriptionRef: s, purchasedAt: p, unitAmount: a, interval: i, renewed: r === 1, boughtAt: r === 1 && Number.isInteger(b) ? b : null };
+  return { locale: parsed.locale ?? SOURCE_LOCALE, subscriptionRef: s, purchasedAt: p, unitAmount: a, interval: i, renewed: r === 1, boughtAt: r === 1 && Number.isInteger(b) ? b : null };
 }
 
 // A peppered account reference, never the raw id: console lines are Logpush-retained.

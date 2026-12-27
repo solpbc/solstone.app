@@ -1,6 +1,6 @@
 {
-  "description": "Account portal message.",
-  "context": "renewal-notices.js: WITHDRAWAL_ACK_SUBJECT (review contract or consent classification before translation)",
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
   "surfaces": [
     "account"
   ],

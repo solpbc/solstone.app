@@ -1,4 +1,4 @@
-import { english, t } from '../../i18n/account.mjs';
+import { accountLocale, english, SOURCE_LOCALE, t, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 
 // The withdrawal right's two constants, kept apart from withdrawal.js so the renewal notices,
 // checkout and pages can read them without importing the withdrawal handlers.
@@ -48,19 +48,43 @@ export function startNowRequest(env, form, nowMs = Date.now()) {
 
 const MONTHS = english(() => [t('account.withdrawalrules.january'), t('account.withdrawalrules.february'), t('account.withdrawalrules.march'), t('account.withdrawalrules.april'), t('account.withdrawalrules.may'), t('account.withdrawalrules.june'), t('account.withdrawalrules.july'), t('account.withdrawalrules.august'), t('account.withdrawalrules.september'), t('account.withdrawalrules.october'), t('account.withdrawalrules.november'), t('account.withdrawalrules.december')]);
 
+// These read the withdrawal language, never the language of an unrelated billing message.
+export function withdrawalService(service, retired = false) {
+  return withWithdrawal(() => {
+    switch (service) {
+      case 'spl_hosted': return tPlain(retired ? 'account.withdrawal.retired' : 'account.withdrawal.privatenetwork');
+      case 'spb_hosted': return tPlain('account.withdrawal.encryptedbackup');
+      case 'spp_hosted': return tPlain('account.withdrawal.confidentialprocessing');
+      case 'sme_hosted': return 'solstone.me';
+      default: return null;
+    }
+  });
+}
+
+export function withdrawalInterval(interval) {
+  return tPlain(interval === 'month' ? 'account.withdrawal.month' : 'account.withdrawal.year');
+}
+
+export function withdrawalDate(seconds) {
+  return formatLongDate(seconds, accountLocale());
+}
+
 // "September 25, 2026", in UTC.
-export function formatLongDate(seconds) {
+export function formatLongDate(seconds, locale = SOURCE_LOCALE) {
   if (!Number.isFinite(seconds)) return '';
   const d = new Date(seconds * 1000);
+  if (locale !== SOURCE_LOCALE) {
+    return d.toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory' });
+  }
   return `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
 }
 
 // "October 10, 2026, 23:41 UTC": a moment to the minute, as the withdrawal deadline and the
 // submission time are shown.
-export function formatMomentUtc(seconds) {
+export function formatMomentUtc(seconds, locale = SOURCE_LOCALE) {
   if (!Number.isFinite(seconds)) return '';
   const d = new Date(seconds * 1000);
-  return `${formatLongDate(seconds)}, ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')} UTC`;
+  return `${formatLongDate(seconds, locale)}, ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')} UTC`;
 }
 
 // A scheduled end is an exclusive boundary. An immediate cancellation ends on that day.

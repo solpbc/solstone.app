@@ -1,6 +1,6 @@
 {
-  "description": "Account portal message.",
-  "context": "renewal-notices.js: WITHDRAWAL_ACK_BODY (review contract or consent classification before translation)",
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
   "surfaces": [
     "account"
   ],
@@ -9,8 +9,8 @@
   ],
   "arguments": [],
   "format_intent": "text",
-  "max_length": 108,
-  "source_revision": "f79bcd65bf0364da26ef7bb0b9dc7bd39331e1289fd3b5c20d7251debde4834d",
+  "max_length": 320,
+  "source_revision": "409a0671c5759fb23f0af9edae1dbfdaa57039c928b1322adeed7c5345443be5",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [
@@ -22,7 +22,7 @@
     {
       "name": "slot-2",
       "kind": "command",
-      "value": "{{submitted_at}}"
+      "value": "{{service}}"
     }
   ]
 }

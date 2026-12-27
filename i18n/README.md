@@ -32,6 +32,22 @@ copy each new `source` hash into its sidecar, import the full set of rows again,
 with the notice line, for every language that has the Terms, and regenerate once
 at the end. The build fails while any language is still on the old English.
 
+## Withdrawal
+
+Keep the original Terms paragraph that quotes the English button. Put the
+version that quotes the translated button in `account.withdrawal.terms`.
+Keep its English source and protected slots identical to the original.
+Add the shorter notice as `account.portal.english.notice.withwithdrawal`
+with the first approved translation.
+
+The build counts the current translations in `account.withdrawal.*`, except
+the checkout prompt `tickstartmyservicenowcontinue`. It also requires
+the three portal messages listed in [terms.mjs](terms.mjs) and the shorter
+notice. Regenerate and check `WITHDRAWAL_LOCALES` in
+`generated/terms-locales.mjs`. A language needs the complete set and
+the translated Terms. If a row is missing, the original paragraph and
+notice still apply and withdrawal stays in English.
+
 ## The public site
 
 For changes to the public site, edit layouts in [pages](pages/). A

@@ -8363,11 +8363,34 @@
       "resource": "m6163636f756e742e706f7274616c2e62797475726e696e67746869736f6e796f756167726565746f746865",
       "namespace": "account.portal",
       "owner": "account",
+      "tombstone": true,
+      "replacement": "account.portal.byturningthisonyouagreetothe.v2",
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.portal.byturningthisonyouagreetothe.v2",
+      "resource": "m6163636f756e742e706f7274616c2e62797475726e696e67746869736f6e796f756167726565746f7468652e7632",
+      "namespace": "account.portal.byturningthisonyouagreetothe",
+      "owner": "account",
       "tombstone": false,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
-      "protected_slots": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
       "selector": null
     },
     {
@@ -10612,7 +10635,7 @@
       "resource": "m6163636f756e742e706f7274616c2e7475726e6f6e7465726d73",
       "namespace": "account.portal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -11690,7 +11713,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e626f756768746f6e707572636861736564617465",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -11708,7 +11731,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e626f756768746f6e70757263686173656461746572656e657765646f6e77696e646f7764617465",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -11942,8 +11965,8 @@
       "resource": "m6163636f756e742e72656e6577616c2e66726f6d7369676e6564696e61737072696d617279656d61696c616e6474686973636f6e6669726d6174696f6e69",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.receipt.from",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -12465,8 +12488,8 @@
       "resource": "m6163636f756e742e72656e6577616c2e73656e747375626d69747465646174",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.receipt.sent",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -12727,7 +12750,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e746865737562736372697074696f6e7365727669636570726963656576657279696e74657276616c626f75676874",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -12936,8 +12959,8 @@
       "resource": "m6163636f756e742e72656e6577616c2e77657265636569766564796f75727769746864726177616c6b65657074686973656d61696c",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.receipt.intro",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
@@ -12948,7 +12971,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e77657265726566756e64696e6765766572797468696e67796f7570616964666f7269747372656e6577616c6f6e77",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -12966,7 +12989,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e77657265726566756e64696e6765766572797468696e67796f7570616964666f7274686973737562736372697074",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -12978,7 +13001,7 @@
       "resource": "m6163636f756e742e72656e6577616c2e7768617468617070656e736e6f777365727669636573746f7073746f646179616e64776f6e7472656e6577616e64",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -13026,8 +13049,8 @@
       "resource": "m6163636f756e742e72656e6577616c2e77686174796f7573656e747573617769746864726177616c66726f6d796f75727365727669636573756273637269",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.receipt.request",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -13635,8 +13658,8 @@
       "resource": "m6163636f756e742e72656e6577616c2e796f75776974686472657766726f6d796f757273657276696365737562736372697074696f6e",
       "namespace": "account.renewal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.receipt.subject",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -16210,8 +16233,8 @@
       "resource": "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f7567687374726970656279706179696e67",
       "namespace": "account.services",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.services.taxincludedbilledsecurelythroughstripebypaying.v2",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [
@@ -16224,9 +16247,9 @@
       "selector": null
     },
     {
-      "id": "account.services.taxincludedbilledsecurelythroughstripecomplime",
-      "resource": "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f756768737472697065636f6d706c696d65",
-      "namespace": "account.services",
+      "id": "account.services.taxincludedbilledsecurelythroughstripebypaying.v2",
+      "resource": "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f7567687374726970656279706179696e672e7632",
+      "namespace": "account.services.taxincludedbilledsecurelythroughstripebypaying",
       "owner": "account",
       "tombstone": false,
       "replacement": null,
@@ -16237,6 +16260,62 @@
           "name": "slot-1",
           "kind": "mark-word",
           "value": "Stripe"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.services.taxincludedbilledsecurelythroughstripecomplime",
+      "resource": "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f756768737472697065636f6d706c696d65",
+      "namespace": "account.services",
+      "owner": "account",
+      "tombstone": true,
+      "replacement": "account.services.taxincludedbilledsecurelythroughstripecomplime.v2",
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Stripe"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.services.taxincludedbilledsecurelythroughstripecomplime.v2",
+      "resource": "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f756768737472697065636f6d706c696d652e7632",
+      "namespace": "account.services.taxincludedbilledsecurelythroughstripecomplime",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "Stripe"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[2]"
         }
       ],
       "selector": null
@@ -17501,11 +17580,34 @@
       "resource": "m6163636f756e742e7369676e696e2e62797369676e696e67696e796f756167726565746f746865",
       "namespace": "account.signin",
       "owner": "account",
+      "tombstone": true,
+      "replacement": "account.signin.bysigninginyouagreetothe.v2",
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.signin.bysigninginyouagreetothe.v2",
+      "resource": "m6163636f756e742e7369676e696e2e62797369676e696e67696e796f756167726565746f7468652e7632",
+      "namespace": "account.signin.bysigninginyouagreetothe",
+      "owner": "account",
       "tombstone": false,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
-      "protected_slots": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
       "selector": null
     },
     {
@@ -17933,7 +18035,7 @@
       "resource": "m6163636f756e742e7369676e696e2e7465726d73",
       "namespace": "account.signin",
       "owner": "account",
-      "tombstone": false,
+      "tombstone": true,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
@@ -27005,8 +27107,331 @@
       "selector": null
     },
     {
+      "id": "account.withdrawal.month",
+      "resource": "m6163636f756e742e7769746864726177616c2e6d6f6e7468",
+      "namespace": "account.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.nopaid",
+      "resource": "m6163636f756e742e7769746864726177616c2e6e6f70616964",
+      "namespace": "account.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "service",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.withdrawal.privatenetwork",
       "resource": "m6163636f756e742e7769746864726177616c2e707269766174656e6574776f726b",
+      "namespace": "account.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.address",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e61646472657373",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "solstone.me"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.backup",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e6261636b7570",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.from",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e66726f6d",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{primary_email}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.intro",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e696e74726f",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.purchased",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e707572636861736564",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{price}}"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "{{interval}}"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{purchase_date}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.questions",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e7175657374696f6e73",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "support@solstone.app."
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.refund",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e726566756e64",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{service}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.renewalrefund",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e72656e6577616c726566756e64",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{window_date}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.renewed",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e72656e65776564",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{service}}"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "{{price}}"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "{{interval}}"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "{{purchase_date}}"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "{{window_date}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.request",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e72657175657374",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{service}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.sent",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e73656e74",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "*"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "{{submitted_at}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.receipt.subject",
+      "resource": "m6163636f756e742e7769746864726177616c2e726563656970742e7375626a656374",
+      "namespace": "account.withdrawal.receipt",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "{{service}}"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.retired",
+      "resource": "m6163636f756e742e7769746864726177616c2e72657469726564",
       "namespace": "account.withdrawal",
       "owner": "account",
       "tombstone": false,
@@ -27082,11 +27507,54 @@
       "resource": "m6163636f756e742e7769746864726177616c2e737562736372697074696f6e6f6e746869737369676e696e746f776974686472617766726f6d",
       "namespace": "account.withdrawal",
       "owner": "account",
+      "tombstone": true,
+      "replacement": "account.withdrawal.nopaid",
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.terms",
+      "resource": "m6163636f756e742e7769746864726177616c2e7465726d73",
+      "namespace": "account.withdrawal",
+      "owner": "account",
       "tombstone": false,
       "replacement": null,
       "format_intent": "text",
       "arguments": [],
-      "protected_slots": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[4]"
+        },
+        {
+          "name": "slot-5",
+          "kind": "url",
+          "value": "services.solstone.app/billing"
+        },
+        {
+          "name": "slot-6",
+          "kind": "url",
+          "value": "support@solstone.app"
+        }
+      ],
       "selector": null
     },
     {
@@ -27155,8 +27623,8 @@
       "resource": "m6163636f756e742e7769746864726177616c2e746865726569736e6f70616964",
       "namespace": "account.withdrawal",
       "owner": "account",
-      "tombstone": false,
-      "replacement": null,
+      "tombstone": true,
+      "replacement": "account.withdrawal.nopaid",
       "format_intent": "text",
       "arguments": [],
       "protected_slots": [],
@@ -27367,6 +27835,18 @@
           "max": null
         }
       ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.withdrawal.year",
+      "resource": "m6163636f756e742e7769746864726177616c2e79656172",
+      "namespace": "account.withdrawal",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
       "protected_slots": [],
       "selector": null
     },

@@ -1,7 +1,7 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { cardinal, negotiateAcceptLanguage, render } from './generated/esm/account/api.mjs';
 import { CATALOGS } from './generated/esm/account/catalogs.mjs';
-import { TERMS_LOCALES } from './generated/terms-locales.mjs';
+import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.freeze(Object.keys(CATALOGS));
@@ -162,9 +162,33 @@ export function accountLocale() {
   return requestContext.getStore()?.locale ?? resolveFallbackLocale();
 }
 
+// A translated page says its prices are US dollars, because a bare "$" reads as the local
+// currency in several languages. English keeps "$".
+export function usdSign() {
+  const locale = accountLocale();
+  if (locale === SOURCE_LOCALE) return '$';
+  return locale === 'pt-BR' ? 'US$\u00a0' : 'US$';
+}
+
+// "$20" or "$2.49" (translated: "US$20"): Stripe's unit amount in cents. The decimal
+// separator is the one that language's catalog prices use: a comma in pt-BR and id, a point elsewhere.
+export function formatPlanPrice(plan) {
+  const cents = plan.unitAmount;
+  const amount = cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2);
+  return `${usdSign()}${['pt-BR', 'id'].includes(accountLocale()) ? amount.replace('.', ',') : amount}`;
+}
+
 // Whether the reader's language has the whole services Terms. If not, they are shown in English.
 export function termsTranslated() {
   return TERMS_LOCALES.includes(accountLocale());
+}
+
+export function withdrawalLocale(locale = accountLocale()) {
+  return WITHDRAWAL_LOCALES.includes(locale) ? locale : SOURCE_LOCALE;
+}
+
+export function withWithdrawal(fn, locale = accountLocale()) {
+  return requestContext.run({ ...requestContext.getStore(), locale: withdrawalLocale(locale) }, fn);
 }
 
 export function explicitLocaleSlug() {

@@ -3379,8 +3379,8 @@ const MESSAGES = {
       { name: "value1", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
-  "account.portal.byturningthisonyouagreetothe": {
-    resourceKey: "m6163636f756e742e706f7274616c2e62797475726e696e67746869736f6e796f756167726565746f746865",
+  "account.portal.byturningthisonyouagreetothe.v2": {
+    resourceKey: "m6163636f756e742e706f7274616c2e62797475726e696e67746869736f6e796f756167726565746f7468652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -4323,12 +4323,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.portal.turnonterms": {
-    resourceKey: "m6163636f756e742e706f7274616c2e7475726e6f6e7465726d73",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.portal.turnsoffatperiodend": {
     resourceKey: "m6163636f756e742e706f7274616c2e7475726e736f66666174706572696f64656e64",
     formatIntent: "text",
@@ -4758,18 +4752,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.renewal.boughtonpurchasedate": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e626f756768746f6e707572636861736564617465",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.boughtonpurchasedaterenewedonwindowdate": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e626f756768746f6e70757263686173656461746572656e657765646f6e77696e646f7764617465",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.renewal.boughtwithoutsigningin": {
     resourceKey: "m6163636f756e742e72656e6577616c2e626f75676874776974686f75747369676e696e67696e",
     formatIntent: "text",
@@ -4814,12 +4796,6 @@ const MESSAGES = {
   },
   "account.renewal.foundersolpbc": {
     resourceKey: "m6163636f756e742e72656e6577616c2e666f756e646572736f6c706263",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.fromsignedinasprimaryemailandthisconfirmationi": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e66726f6d7369676e6564696e61737072696d617279656d61696c616e6474686973636f6e6669726d6174696f6e69",
     formatIntent: "text",
     arguments: [
     ],
@@ -4932,12 +4908,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.renewal.sentsubmittedat": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e73656e747375626d69747465646174",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.renewal.servicerenewsonrenewaldate": {
     resourceKey: "m6163636f756e742e72656e6577616c2e7365727669636572656e6577736f6e72656e6577616c64617465",
     formatIntent: "text",
@@ -4992,12 +4962,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.renewal.thesubscriptionservicepriceeveryintervalbought": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e746865737562736372697074696f6e7365727669636570726963656576657279696e74657276616c626f75676874",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "account.renewal.thisisareminderyourservicesubscriptionrenewson": {
     resourceKey: "m6163636f756e742e72656e6577616c2e7468697369736172656d696e646572796f757273657276696365737562736372697074696f6e72656e6577736f6e",
     formatIntent: "text",
@@ -5018,36 +4982,6 @@ const MESSAGES = {
   },
   "account.renewal.weappreciateyoubeingapartofourmissiontogivee": {
     resourceKey: "m6163636f756e742e72656e6577616c2e776561707072656369617465796f756265696e6761706172746f666f75726d697373696f6e746f6769766565",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.wereceivedyourwithdrawalkeepthisemail": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e77657265636569766564796f75727769746864726177616c6b65657074686973656d61696c",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.wererefundingeverythingyoupaidforitsrenewalonw": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e77657265726566756e64696e6765766572797468696e67796f7570616964666f7269747372656e6577616c6f6e77",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.wererefundingeverythingyoupaidforthissubscript": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e77657265726566756e64696e6765766572797468696e67796f7570616964666f7274686973737562736372697074",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.whathappensnowservicestopstodayandwontrenewand": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e7768617468617070656e736e6f777365727669636573746f7073746f646179616e64776f6e7472656e6577616e64",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.whatyousentusawithdrawalfromyourservicesubscri": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e77686174796f7573656e747573617769746864726177616c66726f6d796f75727365727669636573756273637269",
     formatIntent: "text",
     arguments: [
     ],
@@ -5144,12 +5078,6 @@ const MESSAGES = {
   },
   "account.renewal.yourservicesubscriptionthewrittenconfirmationw": {
     resourceKey: "m6163636f756e742e72656e6577616c2e796f757273657276696365737562736372697074696f6e7468657772697474656e636f6e6669726d6174696f6e77",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.renewal.youwithdrewfromyourservicesubscription": {
-    resourceKey: "m6163636f756e742e72656e6577616c2e796f75776974686472657766726f6d796f757273657276696365737562736372697074696f6e",
     formatIntent: "text",
     arguments: [
     ],
@@ -6162,14 +6090,14 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.services.taxincludedbilledsecurelythroughstripebypaying": {
-    resourceKey: "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f7567687374726970656279706179696e67",
+  "account.services.taxincludedbilledsecurelythroughstripebypaying.v2": {
+    resourceKey: "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f7567687374726970656279706179696e672e7632",
     formatIntent: "text",
     arguments: [
     ],
   },
-  "account.services.taxincludedbilledsecurelythroughstripecomplime": {
-    resourceKey: "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f756768737472697065636f6d706c696d65",
+  "account.services.taxincludedbilledsecurelythroughstripecomplime.v2": {
+    resourceKey: "m6163636f756e742e73657276696365732e746178696e636c7564656462696c6c65647365637572656c797468726f756768737472697065636f6d706c696d652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6683,8 +6611,8 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "account.signin.bysigninginyouagreetothe": {
-    resourceKey: "m6163636f756e742e7369676e696e2e62797369676e696e67696e796f756167726565746f746865",
+  "account.signin.bysigninginyouagreetothe.v2": {
+    resourceKey: "m6163636f756e742e7369676e696e2e62797369676e696e67696e796f756167726565746f7468652e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -6877,12 +6805,6 @@ const MESSAGES = {
   },
   "account.signin.startover": {
     resourceKey: "m6163636f756e742e7369676e696e2e73746172746f766572",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.signin.terms": {
-    resourceKey: "m6163636f756e742e7369676e696e2e7465726d73",
     formatIntent: "text",
     arguments: [
     ],
@@ -10050,8 +9972,99 @@ const MESSAGES = {
       { name: "until", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
+  "account.withdrawal.month": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e6d6f6e7468",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.nopaid": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e6e6f70616964",
+    formatIntent: "text",
+    arguments: [
+      { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.withdrawal.privatenetwork": {
     resourceKey: "m6163636f756e742e7769746864726177616c2e707269766174656e6574776f726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.address": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e61646472657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.backup": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e6261636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.from": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e66726f6d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.intro": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.purchased": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e707572636861736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.questions": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e7175657374696f6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.refund": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e726566756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.renewalrefund": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e72656e6577616c726566756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.renewed": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e72656e65776564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.request": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e72657175657374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.sent": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e73656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.receipt.subject": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e726563656970742e7375626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.withdrawal.retired": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e72657469726564",
     formatIntent: "text",
     arguments: [
     ],
@@ -10073,8 +10086,8 @@ const MESSAGES = {
       { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
     ],
   },
-  "account.withdrawal.subscriptiononthissignintowithdrawfrom": {
-    resourceKey: "m6163636f756e742e7769746864726177616c2e737562736372697074696f6e6f6e746869737369676e696e746f776974686472617766726f6d",
+  "account.withdrawal.terms": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e7465726d73",
     formatIntent: "text",
     arguments: [
     ],
@@ -10094,12 +10107,6 @@ const MESSAGES = {
     arguments: [
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
       { name: "date", type: "string", min: null, max: null, numericStyle: "ungrouped" },
-    ],
-  },
-  "account.withdrawal.thereisnopaid": {
-    resourceKey: "m6163636f756e742e7769746864726177616c2e746865726569736e6f70616964",
-    formatIntent: "text",
-    arguments: [
     ],
   },
   "account.withdrawal.thereisnosubscriptionherewithdrawfrom": {
@@ -10175,6 +10182,12 @@ const MESSAGES = {
     formatIntent: "text",
     arguments: [
       { name: "service", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.withdrawal.year": {
+    resourceKey: "m6163636f756e742e7769746864726177616c2e79656172",
+    formatIntent: "text",
+    arguments: [
     ],
   },
   "account.withdrawal.youcanstillwithdrawfromthisrenewaluntiltheendo": {

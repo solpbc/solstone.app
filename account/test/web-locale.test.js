@@ -19,7 +19,7 @@ import {
   termsTranslated,
   withRequestLocale,
 } from '../../i18n/account.mjs';
-import { TERMS_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import worker, { html, redirect } from '../src/index.js';
 import { canonicalJson, decryptEmail, framedHmacSha256Base64Url } from '../src/crypto.js';
 import { signConsentDisclosure, verifyConsentDisclosure } from '../src/enable.js';
@@ -784,7 +784,7 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     expect(deDel).not.toBe(enDel);
   });
 
-  it.runIf(HAS_MULTILOCALE)('keeps all contract-path renders, emails, tickets, push alert, and From header byte-identical English with zero bidi isolates under de', async () => {
+  it.runIf(HAS_MULTILOCALE)('keeps untranslated contract steps, tickets, push alert, and From header English under de', async () => {
     const cancelInput = {
       service: 'spl_hosted',
       serviceName: 'private network',
@@ -855,9 +855,11 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     expect(de.causeTicket).toEqual(en.causeTicket);
     expect(de.thanks).toEqual(en.thanks);
     expect(de.legalAck).toEqual(en.legalAck);
-    expect(de.withdrawAck).toEqual(en.withdrawAck);
-    expect(de.withdrawCard).toBe(en.withdrawCard);
-    expect(de.withdrawBack).toBe(en.withdrawBack);
+    if (!WITHDRAWAL_LOCALES.includes('de')) {
+      expect(de.withdrawAck).toEqual(en.withdrawAck);
+      expect(de.withdrawCard).toBe(en.withdrawCard);
+      expect(de.withdrawBack).toBe(en.withdrawBack);
+    }
     expect(de.cancelFormCard).toBe(en.cancelFormCard);
     expect(de.cancelReviewCard).toBe(en.cancelReviewCard);
     expect(de.cancelDoneCard).toBe(en.cancelDoneCard);
@@ -868,7 +870,7 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       de.causeTicket.subject, de.causeTicket.description,
       de.thanks.subject, de.thanks.text,
       de.withdrawAck.subject, de.withdrawAck.text,
-      de.withdrawCard, de.cancelFormCard, de.cancelReviewCard, de.cancelDoneCard,
+      de.cancelFormCard, de.cancelReviewCard, de.cancelDoneCard,
     ]) {
       expect(blob).not.toMatch(ISOLATE_RE);
     }
@@ -918,7 +920,8 @@ describe('the services Terms in the reader\'s language', () => {
       text: doc.replace(CONTENTS_SUMMARY, '$1$2'),
       footer: footer.replace(/<\/?a[^>]*>/g, ''),
       full: htmlText('account.portal.english.notice'),
-      withTerms: htmlText('account.portal.english.notice.withterms'),
+      withTerms: htmlText(WITHDRAWAL_LOCALES.includes(locale)
+        ? 'account.portal.english.notice.withwithdrawal' : 'account.portal.english.notice.withterms'),
     };
   });
   const en = read(SOURCE_LOCALE);

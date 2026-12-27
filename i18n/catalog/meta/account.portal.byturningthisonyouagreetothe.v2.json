@@ -1,0 +1,28 @@
+{
+  "description": "Services portal.",
+  "context": "html.js: turnOnFooter (review contract or consent classification before translation). Keep the two link markers around the Terms title, in order.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 256,
+  "source_revision": "3943fdd758a9ce316163e3e7f70d8f4ee33bfd7f20dc5c42bc2ba915d0c13de9",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

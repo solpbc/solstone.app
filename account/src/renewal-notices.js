@@ -1,4 +1,4 @@
-import { english, t as rawT } from '../../i18n/account.mjs';
+import { accountLocale, english, formatPlanPrice, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
@@ -26,7 +26,7 @@ import { getSubscription, listCustomerSubscriptions, listPaidSubscriptionInvoice
 import { invoicePaidAt, renewalInvoice, renewalStart, serviceMonthStart } from './renewed-year.js';
 import { KEY_FACTS_EMAIL_HEADING, keyFactsLines, resolveBranches } from './rules-words.js';
 import { placeholder, subscriptionRulesOn } from './subscription-rules.js';
-import { formatLongDate, formatMomentUtc, withdrawalOn } from './withdrawal-rules.js';
+import { formatLongDate, formatMomentUtc, withdrawalDate, withdrawalInterval, withdrawalOn, withdrawalService } from './withdrawal-rules.js';
 
 export const TAG_TO_HOSTED_SERVICE = Object.freeze({
   spl: SPL_HOSTED_SERVICE,
@@ -446,54 +446,38 @@ export function renderLegalNotice({ kind, service, interval, unitAmount, renewal
   return { subject, text, html };
 }
 
-// PLACEHOLDER pending the approved wording: the drafted acknowledgement. It goes out as soon as
-// the withdrawal is recorded, before and apart from any Stripe call, so it names no amount and
-// speaks of the refund in the future tense.
-const WITHDRAWAL_ACK_SUBJECT = t('account.renewal.youwithdrewfromyourservicesubscription');
-const WITHDRAWAL_ACK_BODY = [
-  t('account.renewal.wereceivedyourwithdrawalkeepthisemail'),
-  t('account.renewal.whatyousentusawithdrawalfromyourservicesubscri'),
-  t('account.renewal.thesubscriptionservicepriceeveryintervalbought'),
-  t('account.renewal.fromsignedinasprimaryemailandthisconfirmationi'),
-  t('account.renewal.sentsubmittedat'),
-  t('account.renewal.whathappensnowservicestopstodayandwontrenewand'),
-  t('account.renewal.questionssupportsolstoneapp2'),
-  t('account.renewal.solpbc'),
-].join('\n\n');
-
-// The acknowledgement of a withdrawal in a renewed annual year: the window counts from when the
-// renewal was paid, and the refund is that renewal's.
-const WITHDRAWAL_ACK_RENEWED = {
-  subscription: [t('account.renewal.boughtonpurchasedate'), t('account.renewal.boughtonpurchasedaterenewedonwindowdate')],
-  refund: [t('account.renewal.wererefundingeverythingyoupaidforthissubscript'), t('account.renewal.wererefundingeverythingyoupaidforitsrenewalonw')],
-};
-
-function keepBlock(template, tag, keep) {
-  return keep
-    ? template.replace(`[${tag}]`, '').replace(`[/${tag}]`, '')
-    : template.replace(new RegExp(`\\[${tag}\\][\\s\\S]*?\\[/${tag}\\]`), '');
+// Sent when the withdrawal is recorded, before the refund. A renewal names both dates.
+// Select complete paragraphs so translators can change the word order freely.
+export function renderWithdrawalAck(input, locale = accountLocale()) {
+  return withWithdrawal(() => withdrawalAck(input), locale);
 }
 
-// null when a value the acknowledgement must state is missing, so nothing half-filled is sent.
-// `purchasedAt` is when the window opened: the purchase or, in a renewed year, when the renewal
-// was paid, and then `boughtAt` is the purchase.
-export function renderWithdrawalAck({ service, interval, unitAmount, purchasedAt, renewed = false, boughtAt = null, submittedAtMs, primaryEmail }) {
-  const serviceName = SERVICE_HUMAN_NAMES[service];
-  const price = formatPrice(unitAmount);
-  if (!serviceName || !price || (interval !== 'year' && interval !== 'month') || !primaryEmail) return null;
-  let body = renewed
-    ? Object.values(WITHDRAWAL_ACK_RENEWED).reduce((text, [first, renewal]) => text.replace(first, renewal), WITHDRAWAL_ACK_BODY)
-    : WITHDRAWAL_ACK_BODY;
-  body = keepBlock(body, 'BACKUP', service === SPB_HOSTED_SERVICE);
-  body = keepBlock(body, 'SME', service === SME_HOSTED_SERVICE);
+function withdrawalAck({ service, interval, unitAmount, purchasedAt, renewed = false, boughtAt = null, submittedAtMs, primaryEmail }) {
+  const serviceName = withdrawalService(service);
+  if (!Number.isInteger(unitAmount) || unitAmount <= 0) return null;
+  const price = formatPlanPrice({ unitAmount });
+  if (!serviceName || (interval !== 'year' && interval !== 'month') || !primaryEmail) return null;
+  const refund = tPlain(renewed ? 'account.withdrawal.receipt.renewalrefund' : 'account.withdrawal.receipt.refund');
+  const extra = service === SPB_HOSTED_SERVICE ? tPlain('account.withdrawal.receipt.backup')
+    : service === SME_HOSTED_SERVICE ? tPlain('account.withdrawal.receipt.address') : '';
+  const body = [
+    tPlain('account.withdrawal.receipt.intro'),
+    tPlain('account.withdrawal.receipt.request'),
+    tPlain(renewed ? 'account.withdrawal.receipt.renewed' : 'account.withdrawal.receipt.purchased'),
+    tPlain('account.withdrawal.receipt.from'),
+    tPlain('account.withdrawal.receipt.sent'),
+    extra ? `${refund} ${extra}` : refund,
+    tPlain('account.withdrawal.receipt.questions'),
+    t('account.renewal.solpbc'),
+  ].join('\n\n');
   const values = {
     service: serviceName,
     price,
-    interval,
-    purchase_date: formatLongDate(renewed ? boughtAt : purchasedAt),
-    ...(renewed ? { window_date: formatLongDate(purchasedAt) } : {}),
+    interval: withdrawalInterval(interval),
+    purchase_date: withdrawalDate(renewed ? boughtAt : purchasedAt),
+    ...(renewed ? { window_date: withdrawalDate(purchasedAt) } : {}),
     primary_email: primaryEmail,
-    submitted_at: formatMomentUtc(Math.floor(submittedAtMs / 1000)),
+    submitted_at: formatMomentUtc(Math.floor(submittedAtMs / 1000), accountLocale()),
   };
   if (!values.purchase_date || !values.submitted_at || values.window_date === '') return null;
   // One pass, so a stored value is never read as a placeholder or a mark.
@@ -502,7 +486,7 @@ export function renderWithdrawalAck({ service, interval, unitAmount, purchasedAt
   const { text, html } = renderMarkdownEmail(raw);
   const fill = (out, escape) => out.replaceAll(/\u0000([a-z_]+)\u0000/g, (m, key) => (escape ? esc(values[key]) : values[key]));
   return {
-    subject: WITHDRAWAL_ACK_SUBJECT.replaceAll('{{service}}', serviceName),
+    subject: tPlain('account.withdrawal.receipt.subject').replaceAll('{{service}}', () => serviceName),
     text: fill(text, false),
     html: fill(html, true),
   };

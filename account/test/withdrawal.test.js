@@ -1,6 +1,9 @@
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
+import { esc } from '../src/html.js';
+import { SOURCE_LOCALE, htmlLang, tPlain, withRequestLocale } from '../../i18n/account.mjs';
+import { WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { runRetention } from '../src/retention.js';
 import { CHECKOUT_SUBMIT_TEXT_LIMIT, checkoutDisclosure } from '../src/stripe.js';
 import { formatLongDate, formatMomentUtc } from '../src/withdrawal-rules.js';
@@ -228,6 +231,28 @@ describe('withdrawal from a paid subscription within 14 days', () => {
   });
 
   describe('confirming', () => {
+    it.each([...new Set(['es-419', ...WITHDRAWAL_LOCALES])])('uses the %s page language for the receipt even if POST changes language', async (locale) => {
+      const testEnv = makeTestEnv(ON);
+      const purchasedAt = NOW_S - DAY;
+      const { session } = await subscriber(testEnv, { purchasedAt });
+      fakeStripe({ purchasedAt });
+      const path = '/billing/withdraw/private-network';
+      const page = await (await get(`${path}?lang=${locale}`, testEnv, session.cookie)).text();
+      const shown = WITHDRAWAL_LOCALES.includes(locale) ? locale : SOURCE_LOCALE;
+      const expected = withRequestLocale({ locale: shown }, () => ({
+        button: tPlain('account.portal.confirmwithdrawal'),
+        subject: tPlain('account.withdrawal.receipt.subject').replace('{{service}}', () => tPlain('account.withdrawal.privatenetwork')),
+        intro: tPlain('account.withdrawal.receipt.intro'),
+      }));
+      expect(page).toContain(`<div lang="${htmlLang(shown)}">`);
+      expect(page).toContain(esc(expected.button));
+      const statement = page.match(/name="statement" value="([^"]+)"/)[1];
+      await post(path + '?lang=en', testEnv, form({ statement }), session.cookie);
+      expect(testEnv.EMAIL.sent).toHaveLength(1);
+      expect(testEnv.EMAIL.sent[0].subject).toBe(expected.subject);
+      expect(testEnv.EMAIL.sent[0].text).toContain(expected.intro);
+    });
+
     it('records, ends the service, acknowledges, then refunds in full and ends the Stripe subscription', async () => {
       const testEnv = makeTestEnv(ON);
       const purchasedAt = NOW_S - 3 * DAY;

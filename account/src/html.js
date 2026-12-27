@@ -5,6 +5,7 @@ import {
   countText,
   english,
   explicitLocaleSlug,
+  formatPlanPrice,
   htmlLang,
   htmlText,
   isUnsafePathname,
@@ -20,6 +21,9 @@ import {
   t,
   termsText,
   termsTranslated,
+  usdSign,
+  withdrawalLocale,
+  withWithdrawal,
   tPlain,
 } from '../../i18n/account.mjs';
 
@@ -37,7 +41,7 @@ import { clearSupportDraftJs, supportDraftJs } from './inline/support-draft.js';
 import { SME_SERVICE_PATH } from './sme-service.js';
 import { SPP_SERVICE_PATH } from './spp-service.js';
 import { KEY_FACTS_PAGE_HEADING, keyFactsLines, keyFactsPlanLines, keyFactsSharedLines } from './rules-words.js';
-import { lastServiceSeconds, formatLongDate, formatMomentUtc } from './withdrawal-rules.js';
+import { lastServiceSeconds, formatMomentUtc, withdrawalDate, withdrawalInterval, withdrawalService } from './withdrawal-rules.js';
 
 // The cancel function's path, as cancel-contract.js serves it.
 const CANCEL_CONTRACT_PATH_HTML = '/billing/cancel-contract';
@@ -86,7 +90,9 @@ function brandbar() {
 }
 
 // What is still in English. Where the Terms are translated, the line stops naming them.
-const englishNoticeText = () => htmlText(termsTranslated()
+const englishNoticeText = () => htmlText(withdrawalLocale() !== SOURCE_LOCALE
+  ? 'account.portal.english.notice.withwithdrawal'
+  : termsTranslated()
   ? 'account.portal.english.notice.withterms'
   : 'account.portal.english.notice').replace('support.solstone.app', () => {
     const lang = explicitLocaleSlug();
@@ -294,7 +300,7 @@ export function renderLanding(turnstileSiteKey, csrf, resume = {}, subhead = t('
 <div id="passkey-error" class="error" hidden></div>
 ${codeRequestForm({ action: '/signin/start', csrf, turnstileSiteKey, resumeHtml, autocomplete: 'email webauthn', noCode, email, codeHref })}
 ${resume.path === '/support' || resume.path?.startsWith('/support/') ? `<p class="disclosure"><a href="https://support.solstone.app/${explicitLocaleSlug() ? '?lang=' + escAttr(explicitLocaleSlug()) : ''}">support.solstone.app</a> · <a href="https://support.solstone.app/${explicitLocaleSlug() ? '?lang=' + escAttr(explicitLocaleSlug()) : ''}#send">${htmlText('account.support.openrequest')}</a></p>` : ''}
-<p class="disclosure">${htmlText('account.signin.bysigninginyouagreetothe')} <a href="/terms">${htmlText('account.signin.terms')}</a>.</p>${termsTranslated() ? '' : portalEnglishNotice('margin-top:10px')}
+<p class="disclosure">${termsText('account.signin.bysigninginyouagreetothe.v2', ['<a href="/terms">', '</a>'])}</p>${termsTranslated() ? '' : portalEnglishNotice('margin-top:10px')}
 <p class="disclosure"><a href="/backup/reclaim">${htmlText('account.reclaim.landinglink')}</a></p>`,
     afterMain: `<script>${supportDraftJs(resume.path === '/support' ? new URLSearchParams(resume.queryString).get('handoff') : null)}</script>
 ${codeRequestScripts()}<script>${landingJs()}</script>`,
@@ -447,7 +453,7 @@ function turnOnLead(service, instance = '') {
 function turnOnFooter({ paid, policyAnchor }) {
   const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
   const policy = policySentence('account.portal.whatsolpbckeepsisinthe.v2', policyAnchor);
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${htmlText('account.portal.byturningthisonyouagreetothe')} <a href="/terms">${htmlText('account.portal.turnonterms')}</a>${policy}</p>`;
+  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause} ${termsText('account.portal.byturningthisonyouagreetothe.v2', ['<a href="/terms">', '</a>'])}${policy}</p>`;
 }
 
 function policySentence(lead, policyAnchor) {
@@ -1351,7 +1357,7 @@ ${brandlock()}
 }
 
 export function renderServicesSpl({ entitlement, plan = null, withdrawal = null, startNowBox = false, keyInfo = false, cancelContract = '', cancelOffered = false, csrf, flash = {}, menu, splRetired = false }) {
-  const subscriptionName = enT(splRetired ? 'account.billing.privatenetworksubscription' : 'account.services.privatenetwork2');
+  const subscriptionName = withdrawalService('spl_hosted', splRetired);
   const flashes = billingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, subscriptionName);
   const status = entitlement?.status || '';
   const paidThrough = billingDate(entitlement);
@@ -1577,7 +1583,7 @@ export function renderServicesSpb({
   nowMs = Date.now(),
   listLoadError = false,
 }) {
-  const flashes = spbBillingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, enT('account.services.encryptedbackup3'));
+  const flashes = spbBillingFlashMessages(flash, entitlement) + withdrawalFlashMessages(flash, withdrawalService('spb_hosted'));
   const status = entitlement?.status || '';
   const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
@@ -1613,7 +1619,7 @@ ${restoreCheckout ? '<p class="notice">' + htmlText('account.services.ifyoureres
   <p class="meta">${htmlText('account.services.operatedbysolpbc')}</p>
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
 </div>${portalEnglishNotice()}
-${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, enT('account.services.encryptedbackup3'))}`,
+${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, withdrawalService('spb_hosted'))}`,
   });
 
   if (entitlement?.source === 'comp' && status === 'active') {
@@ -1667,7 +1673,7 @@ ${lapsedBackupsSection}
   <p>${htmlText('account.services.turnonencryptedbackup2')}</p>
   <p class="disclosure">${guidance('backup')}</p>
   ${checkoutGroup({ csrf, service: enT('account.services.encryptedbackup3'), startNowBox, keyInfo, action: '/services/backup/checkout', restoreIntent, rows: planRows(SPB_PLANS) })}
-  <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripebypaying')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
+  <p class="disclosure">${termsText('account.services.taxincludedbilledsecurelythroughstripebypaying.v2', ['<a href="/terms">', '</a>'])}</p>
 </div>
 ${restoreCheckout || lapsedNotice ? '' : `<p class="disclosure" style="margin-top:24px" data-backup-retention="paid">${htmlText('account.services.backupretentionpaid')} ${howAndTerms}</p>`}`,
   });
@@ -2089,7 +2095,7 @@ ${withdrawalDoor(withdrawal)}
       <button class="btn primary" type="submit">${htmlText('account.services.payyearly')}</button>
     </div>
   </form>
-  <p class="disclosure">${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
+  <p class="disclosure">${termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>'])}</p>
 </div>
 <p class="disclosure" style="margin-top:24px"><strong>${htmlText('account.services.youneverhavetopayus')}</strong> ${htmlText('account.services.yourjournaldoesntneedsolpbctobereachableatunne')}</p>`,
   });
@@ -2135,7 +2141,7 @@ ${flashes}
   ${onSale ? '<p class="meta">' + htmlText('account.services.operatedbysolpbc') + '</p>' : ''}
   ${statusLine ? `<p class="signed-in">${statusLine}</p>` : ''}
 </div>${portalEnglishNotice()}
-${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, enT('account.services.confidentialprocessing2'))}`,
+${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, withdrawalService('spp_hosted'))}`,
   });
 
   if (!onSale) {
@@ -2161,7 +2167,7 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
     });
   }
 
-  const flashes = sppBillingFlashMessages(flash, entitlement, journals.length) + withdrawalFlashMessages(flash, enT('account.services.confidentialprocessing2'));
+  const flashes = sppBillingFlashMessages(flash, entitlement, journals.length) + withdrawalFlashMessages(flash, withdrawalService('spp_hosted'));
   const paidThrough = billingDate(entitlement);
   const cancelPending = Boolean(entitlement?.cancel_at_period_end);
   const coveredPill = '<span class="pill on" style="vertical-align:middle"><span class="dot"></span>' + htmlText('account.services.covered2') + '</span>';
@@ -2239,7 +2245,7 @@ ${withdrawalDoor(withdrawal)}
   <p>${htmlText('account.services.turnonconfidentialprocessing2')}</p>
   ${planTerms ? `<p class="disclosure" data-plan-terms>${esc(planTerms)}</p>` : ''}
   ${checkoutGroup({ csrf, service: enT('account.services.confidentialprocessing2'), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
-  <p class="disclosure">${esc(sppOneJournal())} ${htmlText('account.services.taxincludedbilledsecurelythroughstripecomplime')} <a href="/terms">${htmlText('account.services.terms3')}</a>.</p>
+  <p class="disclosure">${esc(sppOneJournal())} ${termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>'])}</p>
 </div>
 <p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
   });
@@ -3739,7 +3745,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
   <li>${termsText('account.terms.n1arenewalisneverasurprise2onanannualplanweemai', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1wetellyoubeforeapricechanges2apricechangeisam', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1cancelanytimewithnomorestepsthanittooktosubsc', ["<strong>", "</strong>", "<em>", "</em>", "<em>", "</em>"])}</li>
-  <li id="withdrawal">${termsText('account.terms.n1youcanwithdrawwithin14daysforafullrefundwhere', ["<strong>", "</strong>", "<em>", "</em>"])}</li>
+  <li id="withdrawal">${termsText(withdrawalLocale() !== SOURCE_LOCALE ? 'account.withdrawal.terms' : 'account.terms.n1youcanwithdrawwithin14daysforafullrefundwhere', ["<strong>", "</strong>", "<em>", "</em>"])}</li>
   <li>${termsText('account.terms.n1whenacanceltakeseffect2onamonthlyplanandinthe', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1nothingonyourdevicesislostwhenaservicestopswi', ["<strong>", "</strong>"])}</li>
   <li>${termsText('account.terms.n1refunds2awithdrawalwithin14daysrefundseveryth', ["<strong>", "</strong>", "<strong>", "</strong>"])}</li>
@@ -4000,22 +4006,6 @@ function billingCheckoutRow({ csrf, plan, title, buttonText, primary, action = '
 </div>`;
 }
 
-// A translated page says its prices are US dollars, because a bare "$" reads as the local
-// currency in several languages. English keeps "$".
-function usdSign() {
-  const locale = accountLocale();
-  if (locale === SOURCE_LOCALE) return '$';
-  return locale === 'pt-BR' ? 'US$\u00a0' : 'US$';
-}
-
-// "$20" or "$2.49" (translated: "US$20"): Stripe's unit amount in cents. The decimal
-// separator is the one that language's catalog prices use: a comma in pt-BR and id, a point elsewhere.
-function formatPlanPrice(plan) {
-  const cents = plan.unitAmount;
-  const amount = cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2);
-  return `${usdSign()}${['pt-BR', 'id'].includes(accountLocale()) ? amount.replace('.', ',') : amount}`;
-}
-
 // A checkout plan's price line, "$20 / year" or "$2.49 / month", from its unit amount in cents.
 function planTitle(row) {
   return `${formatPlanPrice(row)} / ${t(row.plan === 'annual' ? 'account.billing.year' : 'account.billing.month')}`;
@@ -4109,11 +4099,8 @@ function checkoutGroup({ csrf, rows, service, startNowBox = false, keyInfo = fal
   </form>`;
 }
 
-// PLACEHOLDER pending the approved wording: the drafted words for the door, its page, the confirm
-// button and the start-now box. Nothing here renders while the withdrawal door is off.
-export const WITHDRAWAL_DOOR_LABEL = enT('account.portal.withdrawfromcontracthere2');
-export const WITHDRAWAL_CONFIRM_LABEL = enT('account.portal.confirmwithdrawal');
-export const BACKUP_WITHDRAWAL_RETENTION = enT('account.portal.wekeepyourencryptedbackupcopyfor');
+const withdrawalLang = () => htmlLang(withdrawalLocale());
+
 const START_NOW_LEAD = enT('account.portal.startmyservicenow');
 const START_NOW_BODY = enT('account.portal.imaskingsolpbcstartthis');
 
@@ -4127,16 +4114,16 @@ function startNowField() {
 // The door. It restates the rule with its date only while that can't read as already passed.
 function withdrawalDoor(withdrawal, { serviceName = '', service = '' } = {}) {
   if (!withdrawal) return '';
-  return english(() => {
+  return withWithdrawal(() => {
     const what = serviceName ? `${serviceName}: ` : '';
-    const date = withdrawal.purchasedAt != null ? formatLongDate(withdrawal.purchasedAt) : '';
+    const date = withdrawal.purchasedAt != null ? withdrawalDate(withdrawal.purchasedAt) : '';
     let lead = t('account.withdrawal.youcanstillwithdrawhereforafullrefund', { what });
     if (date && withdrawal.renewed) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterthed', { what, date });
     else if (date) lead = t('account.withdrawal.youcanwithdrawuntiltheendofthe14thdayafterfora', { what, date });
-    return `<div class="card" lang="en" style="margin-top:16px">
+    return `<div class="card" lang="${withdrawalLang()}" style="margin-top:16px">
   <p>${esc(lead)}</p>
-  ${service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : ''}
-  <a class="btn secondary" href="${escAttr(withdrawal.path)}">${esc(WITHDRAWAL_DOOR_LABEL)}</a>
+  ${service === 'spb_hosted' ? `<p class="disclosure">${esc(t('account.portal.wekeepyourencryptedbackupcopyfor'))}</p>` : ''}
+  <a class="btn secondary" href="${escAttr(withdrawal.path)}">${esc(t('account.portal.withdrawfromcontracthere2'))}</a>
 </div>`;
   });
 }
@@ -4144,15 +4131,18 @@ function withdrawalDoor(withdrawal, { serviceName = '', service = '' } = {}) {
 // `flash.renewed` is when a withdrawn renewal was paid, in Unix seconds, given only for a renewed
 // annual year with the subscription rules on.
 function withdrawalFlashMessages(flash, serviceName) {
-  return english(() => {
+  const checkout = flash.checkout === 'start_now'
+    ? `<p class="notice" lang="en">${esc(enT('account.withdrawal.tickstartmyservicenowcontinue'))}</p>`
+    : '';
+  if (!flash.withdrawal) return checkout;
+  return withWithdrawal(() => {
     const messages = [];
-    const renewedOn = /^[1-9][0-9]*$/.test(flash.renewed || '') ? formatLongDate(Number(flash.renewed)) : '';
+    const renewedOn = /^[1-9][0-9]*$/.test(flash.renewed || '') ? withdrawalDate(Number(flash.renewed)) : '';
     const refunding = renewedOn ? t('account.withdrawal.wererefundingeverythingyoupaidforitsrenewalon', { date: renewedOn }) : t('account.withdrawal.wererefundingeverythingyoupaidforit');
-    if (flash.checkout === 'start_now') messages.push(t('account.withdrawal.tickstartmyservicenowcontinue'));
     if (flash.withdrawal === 'done') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew', { serviceName, refunding }));
     if (flash.withdrawal === 'done_unsent') messages.push(t('account.withdrawal.wereceivedyourwithdrawalhasstoppedandwontrenew2', { serviceName, refunding }));
     if (flash.withdrawal === 'missing') messages.push(t('account.withdrawal.thereisnosubscriptionherewithdrawfrom'));
-    return messages.map((message) => `<p class="notice" lang="en">${esc(message)}</p>`).join('');
+    return checkout + messages.map((message) => `<p class="notice" lang="${withdrawalLang()}">${esc(message)}</p>`).join('');
   });
 }
 
@@ -4162,14 +4152,15 @@ function withdrawalFlashMessages(flash, serviceName) {
 // `purchasedAt` is when the window opened: the purchase or, in a renewed annual year, when the
 // renewal was paid, and then `boughtAt` is the purchase.
 export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submittedAt = null, purchasedAt = null, renewed = false, boughtAt = null, monthsLeft = 0, ruleShown = false, plan = null, statement = '' }) {
-  const { title, backLabel, content } = english(() => {
-    const enTitle = t('account.withdrawal.withdrawfromyoursubscription2', { service: def.name });
-    const enBack = htmlText('account.withdrawal.back');
-    const retention = def.service === 'spb_hosted' ? `<p class="disclosure">${esc(BACKUP_WITHDRAWAL_RETENTION)}</p>` : '';
-    const submitted = submittedAt != null ? formatMomentUtc(Math.floor(submittedAt / 1000)) : '';
+  const { title, backLabel, content } = withWithdrawal(() => {
+    const service = withdrawalService(def.service);
+    const title = t('account.withdrawal.withdrawfromyoursubscription2', { service });
+    const backLabel = htmlText('account.withdrawal.back');
+    const retention = def.service === 'spb_hosted' ? `<p class="disclosure">${esc(t('account.portal.wekeepyourencryptedbackupcopyfor'))}</p>` : '';
+    const submitted = submittedAt != null ? formatMomentUtc(Math.floor(submittedAt / 1000), accountLocale()) : '';
     let inner;
     if (state === 'none') {
-      inner = `<p class="lead">${htmlText('account.withdrawal.thereisnopaid')} ${esc(def.name)} ${htmlText('account.withdrawal.subscriptiononthissignintowithdrawfrom')}</p>`;
+      inner = `<p class="lead">${esc(t('account.withdrawal.nopaid', { service }))}</p>`;
     } else if (state === 'finishing') {
       inner = `<p class="lead">${esc(t('account.withdrawal.wereceivedyourwithdrawalonandwerefinishingityo', { date: submitted }))}</p>`;
     } else if (state === 'failed') {
@@ -4179,18 +4170,18 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
     } else if (state === 'closed' && renewed) {
       // With no whole month left to refund, the refund clause drops, as every refund line does.
       const refund = monthsLeft > 0 ? t('account.withdrawal.andwerefundthewholemonthsleft') : '';
-      const closed = t('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service: def.name, date: formatLongDate(purchasedAt), refund });
+      const closed = t('account.withdrawal.the14daystowithdrawfromsrenewalonareoveryoucan', { service, date: withdrawalDate(purchasedAt), refund });
       inner = `<p class="lead">${esc(closed)}</p>`;
     } else if (state === 'closed') {
-      inner = `<p class="lead">${esc(t('account.withdrawal.the14daystowithdrawfromthissubscriptionboughto', { service: def.name, date: formatLongDate(purchasedAt) }))}</p>`;
+      inner = `<p class="lead">${esc(t('account.withdrawal.the14daystowithdrawfromthissubscriptionboughto', { service, date: withdrawalDate(purchasedAt) }))}</p>`;
     } else if (!primaryEmail) {
       inner = `<p class="lead">${esc(t('account.withdrawal.thissigninhasnoemailaddress'))}</p>`;
     } else {
-      const until = ruleShown ? t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: formatLongDate(purchasedAt) }) : '';
+      const until = ruleShown ? t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: withdrawalDate(purchasedAt) }) : '';
       const lead = renewed
-        ? t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo', { service: def.name, date: formatLongDate(purchasedAt), until })
-        : t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo2', { service: def.name, until });
-      const subscriptionLine = t('account.withdrawal.subscriptioneveryboughton2', { service: def.name, price: formatPlanPrice(plan), interval: plan.interval, date: formatLongDate(renewed ? boughtAt : purchasedAt) });
+        ? t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo', { service, date: withdrawalDate(purchasedAt), until })
+        : t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo2', { service, until });
+      const subscriptionLine = t('account.withdrawal.subscriptioneveryboughton2', { service, price: formatPlanPrice(plan), interval: withdrawalInterval(plan.interval), date: withdrawalDate(renewed ? boughtAt : purchasedAt) });
       inner = `<div class="card">
   <p class="signed-in">${esc(t('account.withdrawal.signedinas2', { primaryEmail }))}</p>
   <p>${esc(subscriptionLine)}</p>
@@ -4201,17 +4192,17 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
     <input type="hidden" name="csrf" value="${escAttr(csrf)}">
     <input type="hidden" name="statement" value="${escAttr(statement)}">
     <div class="btn-row" style="margin-top:16px">
-      <button class="btn danger" type="submit">${esc(WITHDRAWAL_CONFIRM_LABEL)}</button>
+      <button class="btn danger" type="submit">${esc(t('account.portal.confirmwithdrawal'))}</button>
     </div>
   </form>
 </div>`;
     }
-    return { title: enTitle, backLabel: enBack, content: inner };
+    return { title, backLabel, content: inner };
   });
   return layout({
     title,
     body: `${topbar(menu)}
-${portalEnglishNotice()}<div lang="en">
+${portalEnglishNotice()}<div lang="${withdrawalLang()}">
 <a class="back" href="${escAttr(def.path)}">${BACK_SVG} ${backLabel}</a>
 <div class="pagehead">
   <h1>${esc(title)}</h1>
@@ -4277,15 +4268,12 @@ function keepItOn(rulesCancel, sentence) {
 function cancelContractLink(href, withdrawal = null, serviceName = '') {
   if (!href) return '';
   const pointer = withdrawalPointer(withdrawal, serviceName);
-  return `\n${pointer ? `<p lang="en" class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" lang="en" href="${escAttr(href)}">${esc(CANCEL_CONTRACT_LABEL)}</a></p>`;
+  return `\n${pointer ? `<p lang="${withdrawalLang()}" class="disclosure" style="margin-top:24px">${esc(pointer)}</p>\n` : ''}<p style="margin-top:${pointer ? '8' : '24'}px"><a class="btn secondary" lang="en" href="${escAttr(href)}">${esc(CANCEL_CONTRACT_LABEL)}</a></p>`;
 }
 
 // The billing page's own "cancel contracts here" for one paid service, with its pointer.
 function contractName({ service, retiredRelay }) {
-  if (service === 'spl_hosted') return enT(retiredRelay ? 'account.billing.privatenetworksubscription' : 'account.billing.privatenetwork');
-  if (service === 'spb_hosted') return enT('account.enable.encryptedbackup');
-  if (service === 'spp_hosted') return enT('account.enable.confidentialprocessing');
-  return 'solstone.me';
+  return withdrawalService(service, retiredRelay);
 }
 
 function billingCancelContract(entry) {
@@ -4293,15 +4281,15 @@ function billingCancelContract(entry) {
   const pointer = withdrawalPointer(entry.withdrawal, contractName(entry));
   return `<div class="card" style="margin-top:16px">
   <h2>${esc(entry.name)}</h2>
-  ${pointer ? `<p lang="en">${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" lang="en" href="${escAttr(entry.cancelContract)}">${esc(CANCEL_CONTRACT_LABEL)}</a>
+  ${pointer ? `<p lang="${withdrawalLang()}">${esc(pointer)}</p>\n  ` : ''}<a class="btn secondary" lang="en" href="${escAttr(entry.cancelContract)}">${esc(CANCEL_CONTRACT_LABEL)}</a>
 </div>`;
 }
 
 // Inside a withdrawal window, what each of the two routes does: the door, and the cancel.
 function withdrawalPointer(withdrawal, serviceName) {
   if (withdrawal?.purchasedAt == null || !serviceName || withdrawal.cancelPending) return '';
-  return english(() => {
-    const date = formatLongDate(withdrawal.purchasedAt);
+  return withWithdrawal(() => {
+    const date = withdrawalDate(withdrawal.purchasedAt);
     if (!withdrawal.renewed) {
       return t('account.withdrawal.youcanstillwithdrawuntiltheendofthe14thdayafte', { date, serviceName });
     }

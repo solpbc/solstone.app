@@ -1,0 +1,28 @@
+{
+  "description": "Services portal.",
+  "context": "html.js: renderLanding (review contract or consent classification before translation). Keep the two link markers around the Terms title, in order.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 240,
+  "source_revision": "ce02d7d39bab2892d7d52a357fc930d1cb1eb71549739e5ae75e4cffe4699744",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

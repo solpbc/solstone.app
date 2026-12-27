@@ -1,6 +1,6 @@
 {
-  "description": "Account portal message.",
-  "context": "renewal-notices.js: WITHDRAWAL_ACK_BODY",
+  "description": "Services portal.",
+  "context": "Withdrawal email. Keep Markdown emphasis around headings.",
   "surfaces": [
     "account"
   ],

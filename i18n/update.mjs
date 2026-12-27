@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { checkPolicy, handleRules } from './handles.mjs';
-import { termsLocales } from './terms.mjs';
+import { termsLocales, withdrawalLocales } from './terms.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const generated = join(root, 'generated');
@@ -81,7 +81,8 @@ function regenerate(channel = null) {
       console.warn(`${locale} has ${have} of ${need} Terms messages: its Terms page will be English.`);
     }
     writeFileSync(join(next, 'terms-locales.mjs'),
-      `export const TERMS_LOCALES = Object.freeze(${JSON.stringify(terms.complete)});\n`);
+      `export const TERMS_LOCALES = Object.freeze(${JSON.stringify(terms.complete)});\n`
+      + `export const WITHDRAWAL_LOCALES = Object.freeze(${JSON.stringify(withdrawalLocales(ir, terms.complete))});\n`);
     if (targetChannel === 'production') writeFileSync(labels, handleRules(ir, pin.bundles.account));
     const previous = join(staging, 'previous');
     if (existsSync(generated)) renameSync(generated, previous);
