@@ -1798,30 +1798,6 @@ function bindingHandoffStatement(db, service, { accountId, instanceId, tokenHash
   );
 }
 
-export async function rotateSpbBindingToken(db, { accountId, instanceId, tokenHash, nowMs, handoff }) {
-  const statements = [
-    db
-      .prepare(
-        `INSERT INTO spb_retired_tokens (token_hash, account_id, instance_id, retired_at)
-         SELECT token_hash, account_id, instance_id, ?3
-         FROM spb_bindings
-         WHERE account_id = ?1 AND instance_id = ?2 AND token_hash IS NOT NULL
-         ON CONFLICT(token_hash) DO NOTHING`
-      )
-      .bind(accountId, instanceId, nowMs),
-    db
-      .prepare(
-        `UPDATE spb_bindings
-         SET token_hash = ?, last_seen_at = ?, lapsed_at = NULL
-         WHERE account_id = ? AND instance_id = ?`
-      )
-      .bind(tokenHash, nowMs, accountId, instanceId),
-  ];
-  if (handoff) statements.push(bindingHandoffStatement(db, 'spb', { accountId, instanceId, tokenHash, handoff }));
-  const results = await db.batch(statements);
-  return results[results.length - 1].meta.changes > 0;
-}
-
 // capped: one paid subscription covers one journal, so the insert also refuses when this sign-in
 // already has a journal bound. In the same statement, so two journals racing to turn on cannot
 // both get in.
@@ -1913,32 +1889,6 @@ export async function clearSpbBindingLapsed(db, { accountId }) {
       AND EXISTS (SELECT 1 FROM entitlements WHERE account_id = spb_bindings.account_id
         AND service = 'spb_hosted' AND status IN ('active', 'past_due'))`)
     .bind(accountId)
-    .run();
-}
-
-export async function selectDueLapsedBindings(db, cutoffMs) {
-  const { results } = await db
-    .prepare(
-      `SELECT account_id, instance_id
-       FROM spb_bindings
-       WHERE lapsed_at IS NOT NULL
-         AND lapsed_at <= ?
-         AND NOT EXISTS (
-           SELECT 1 FROM account_deletions d
-           WHERE d.account_id = spb_bindings.account_id
-             AND d.phase IN ('requested', 'frozen', 'purging')
-         )
-       ORDER BY lapsed_at ASC, rowid ASC`
-    )
-    .bind(cutoffMs)
-    .all();
-  return results || [];
-}
-
-export async function deleteSpbBinding(db, { accountId, instanceId }) {
-  await db
-    .prepare('DELETE FROM spb_bindings WHERE account_id = ? AND instance_id = ?')
-    .bind(accountId, instanceId)
     .run();
 }
 
@@ -2107,24 +2057,6 @@ export async function insertSppMintAudit(db, { accountId, instanceId, scope, out
        VALUES (?, ?, ?, ?, ?)`
     )
     .bind(accountId, instanceId, scope, outcome, nowMs)
-    .run();
-}
-
-export async function insertSpbSweepAudit(db, {
-  accountId,
-  instanceId,
-  prefix,
-  objectsDeleted,
-  multipartAborted,
-  ts,
-}) {
-  await db
-    .prepare(
-      `INSERT INTO spb_sweep_audit (
-         account_id, instance_id, prefix, objects_deleted, multipart_aborted, ts
-       ) VALUES (?, ?, ?, ?, ?, ?)`
-    )
-    .bind(accountId, instanceId, prefix, objectsDeleted, multipartAborted, ts)
     .run();
 }
 

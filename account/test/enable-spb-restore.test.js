@@ -3,7 +3,6 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { t } from '../../i18n/account.mjs';
 import worker from '../src/index.js';
 import { decryptEmail, hashServiceHandoffNonce } from '../src/crypto.js';
-import { rotateSpbBindingToken } from '../src/db.js';
 import {
   TEST_CSRF,
   installConsoleSpy,
@@ -189,22 +188,8 @@ describe('/enable/backup?intent=restore-v2', () => {
     });
   });
 
-  it('uses an update-only rotation and re-resolves when the selected row vanishes', async () => {
+  it('re-resolves when the selected row vanishes before grant issuance', async () => {
     const testEnv = makeTestEnv();
-    const direct = await seedAccount({ email: 'restore-rotate-direct@example.com', testEnv });
-    await seedSpbBinding({ accountId: direct.accountId, instanceId: INSTANCE_A, tokenHash: 'before-delete' });
-    await workerEnv.DB
-      .prepare('DELETE FROM spb_bindings WHERE account_id = ? AND instance_id = ?')
-      .bind(direct.accountId, INSTANCE_A)
-      .run();
-    await expect(rotateSpbBindingToken(workerEnv.DB, {
-      accountId: direct.accountId,
-      instanceId: INSTANCE_A,
-      tokenHash: 'after-delete',
-      nowMs: 2_000,
-    })).resolves.toBe(false);
-    await expect(bindingRow(direct.accountId, INSTANCE_A)).resolves.toBeNull();
-
     const account = await seedAccount({ email: 'restore-rotate-race@example.com', testEnv });
     const session = await seedSession(account.accountId, { testEnv });
     await seedEntitlement({ accountId: account.accountId, service: SERVICE, status: 'active' });

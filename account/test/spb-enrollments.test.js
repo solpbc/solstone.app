@@ -1,6 +1,6 @@
 import { env } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { deleteSpbBinding, rotateSpbBindingToken, upsertSpbBinding } from '../src/db.js';
+import { upsertSpbBinding } from '../src/db.js';
 import { resetDb, seedAccount } from './helpers.js';
 import migration from '../migrations/0055_spb_enrollments.sql?raw';
 
@@ -15,14 +15,11 @@ function enrolled(accountId) {
 describe('first enrollment of a hosted journal', () => {
   beforeEach(resetDb);
 
-  it('retains the original date across reconnection, restore and later re-enrollment', async () => {
+  it('retains the original date across reconnection', async () => {
     const { accountId } = await seedAccount();
     const binding = { accountId, instanceId, tokenHash: 'first', nowMs: 100 };
-    await upsertSpbBinding(env.DB, binding);
-    await upsertSpbBinding(env.DB, { ...binding, tokenHash: 'second', nowMs: 200, allowReplacement: true });
-    await rotateSpbBindingToken(env.DB, { ...binding, tokenHash: 'third', nowMs: 300 });
-    await deleteSpbBinding(env.DB, binding);
-    await upsertSpbBinding(env.DB, { ...binding, tokenHash: 'fourth', nowMs: 400 });
+    expect(await upsertSpbBinding(env.DB, binding)).toBe(true);
+    expect(await upsertSpbBinding(env.DB, { ...binding, tokenHash: 'second', nowMs: 200, allowReplacement: true })).toBe(true);
     expect(await enrolled(accountId)).toEqual({ first_enrolled_at: 100 });
   });
 

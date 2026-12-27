@@ -4,7 +4,7 @@ import worker from '../src/index.js';
 import { createRestoreGrant, restoreChallenge } from '../src/spb-restore-grant.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
 import { hashWithPepper } from '../src/crypto.js';
-import { rotateSpbBindingToken } from '../src/db.js';
+import { findRetiredSpbToken, upsertSpbBinding } from '../src/db.js';
 import {
   fetchWithCtx,
   installConsoleSpy,
@@ -105,24 +105,17 @@ describe('spb credential broker', () => {
   });
 
   it('keeps the current writer while browsing and delivers the same replacement after a signed transfer retry', async () => {
-    const { testEnv, account } = await seedBrokerReady();
-    const journal = await generateReachKeyPair();
-    const previousHash = await hashWithPepper('existing-writer', testEnv);
-    const createdAt = Date.now();
-    await seedSpbBinding({ accountId: account.accountId, instanceId: journal.instanceId, tokenHash: previousHash, createdAt });
-    const grant = await createRestoreGrant(testEnv, { accountId: account.accountId, instanceId: journal.instanceId, previousHash, createdAt, nowMs: createdAt });
-    const call = (body, token) => worker.fetch(credentialsRequest(body, token), testEnv);
+    const { testEnv, accountId, instanceId, grant, promotion, call, state } = await seedRestore();
     const read = await call({ scope: 'restore' }, grant);
     expect(read.status).toBe(200);
     const { claims } = decodeSessionToken((await read.json()).session_token);
-    expect(claims.paths.prefixPaths).toEqual([`users/${account.accountId}/${journal.instanceId}/`]);
+    expect(claims.paths.prefixPaths).toEqual([`users/${accountId}/${instanceId}/`]);
     expect(claims.actions).toEqual(['HeadObject', 'GetObject', 'GetBucketLocation', 'ListObjectsV1', 'ListObjectsV2']);
     expect((await call({ scope: 'operated' }, 'existing-writer')).status).toBe(200);
-    const assertion = await mintHomeReachAssertion({
-      instanceId: journal.instanceId, privateKey: journal.privateKey,
-      claims: { scope: 'services.enable', service: 'spb', nonce: await restoreChallenge(grant) },
-    });
-    const promotion = { scope: 'restore-confirm', assertion, ca_pubkey: journal.publicKeyPem };
+    const original = await state();
+    await expectError(await call({ scope: 'restore-confirm' }, grant), 403, 'journal_proof_required');
+    expect(await state()).toEqual(original);
+    expect(await rowCount('spb_retired_tokens')).toBe(0);
     const first = await call(promotion, grant);
     expect(first.status).toBe(200);
     const writer = await first.json();
@@ -130,9 +123,81 @@ describe('spb credential broker', () => {
     const retry = await call(promotion, grant);
     expect(retry.status).toBe(200);
     expect(await retry.json()).toEqual(writer);
-    expect((await call({ scope: 'operated' }, writer.broker_token)).status).toBe(200);
-    expect((await call({ scope: 'operated' }, BROKER_TOKEN)).status).toBe(200);
+    expect(await state()).toMatchObject({
+      token_hash: await hashWithPepper(writer.broker_token, testEnv),
+      first_enrolled_at: original.created_at,
+    });
+    await expectWriter(call, writer.broker_token, `users/${accountId}/${instanceId}/`);
+    await expectWriter(call, BROKER_TOKEN, `users/${accountId}/${INSTANCE_ID}/`);
     expect(await rowCount('spb_retired_tokens')).toBe(1);
+  });
+
+  it('promotes a journal with a null writer and leaves no retirement', async () => {
+    const { grant, promotion, call, accountId, instanceId } = await seedRestore(null);
+    const response = await call(promotion, grant);
+    expect(response.status).toBe(200);
+    await expectWriter(call, (await response.json()).broker_token, `users/${accountId}/${instanceId}/`);
+    expect(await rowCount('spb_retired_tokens')).toBe(0);
+  });
+
+  it('refuses a signed transfer after the binding disappears', async () => {
+    const { testEnv, accountId, instanceId, grant, promotion, call, state } = await seedRestore();
+    await testEnv.DB.prepare('DELETE FROM spb_bindings WHERE account_id=? AND instance_id=?')
+      .bind(accountId, instanceId).run();
+    await expectError(await call(promotion, grant), 409, 'restore_changed');
+    expect(await state()).toBeNull();
+    expect(await rowCount('spb_retired_tokens')).toBe(0);
+  });
+
+  it('refuses a transfer if only the generation changes before the promotion batch', async () => {
+    const { testEnv, accountId, instanceId, grant, promotion, call, state } = await seedRestore();
+    const original = await state();
+    const db = testEnv.DB;
+    const racingDB = {
+      prepare: sql => db.prepare(sql),
+      async batch(statements) {
+        await db.prepare("UPDATE spb_enrollments SET repository_generation='changed' WHERE account_id=? AND instance_id=?")
+          .bind(accountId, instanceId).run();
+        return db.batch(statements);
+      },
+    };
+    const response = await worker.fetch(credentialsRequest(promotion, grant), { ...testEnv, DB: racingDB });
+    await expectError(response, 409, 'restore_changed');
+    expect(await state()).toEqual({ ...original, repository_generation: 'changed' });
+    await expectError(await call({ scope: 'restore' }, grant), 409, 'restore_changed');
+    expect(await rowCount('spb_retired_tokens')).toBe(0);
+  });
+
+  it('keeps the winning writer and retires only the predecessors of signed transfers', async () => {
+    const { testEnv, accountId, instanceId, grant, promotion, call, state, attempt } = await seedRestore();
+    const original = await state();
+    const competing = await attempt(original.token_hash);
+    const start = Date.now();
+    const first = await call(promotion, grant);
+    expect(first.status).toBe(200);
+    const current = await state();
+    expect(current.token_hash).toBe(await hashWithPepper((await first.json()).broker_token, testEnv));
+    await expectError(await call(competing.promotion, competing.grant), 409, 'restore_changed');
+    expect(await state()).toEqual(current);
+    expect(await rowCount('spb_retired_tokens')).toBe(1);
+
+    const next = await attempt(current.token_hash);
+    const second = await call(next.promotion, next.grant);
+    expect(second.status).toBe(200);
+    const { broker_token } = await second.json();
+    expect(await state()).toMatchObject({
+      token_hash: await hashWithPepper(broker_token, testEnv), first_enrolled_at: original.created_at,
+    });
+    await expectWriter(call, broker_token, `users/${accountId}/${instanceId}/`);
+    expect(await rowCount('spb_retired_tokens')).toBe(2);
+    for (const hash of [original.token_hash, current.token_hash]) {
+      expect(await findRetiredSpbToken(testEnv.DB, hash)).toEqual({ account_id: accountId, instance_id: instanceId });
+      const retired = await testEnv.DB.prepare('SELECT retired_at FROM spb_retired_tokens WHERE token_hash=?')
+        .bind(hash).first('retired_at');
+      expect(retired).toBeGreaterThanOrEqual(start);
+      expect(retired).toBeLessThanOrEqual(Date.now());
+    }
+    expect(await findRetiredSpbToken(testEnv.DB, 'missing-hash')).toBeNull();
   });
 
   it('registers a public verifier with the current journal signer and writer', async () => {
@@ -400,71 +465,28 @@ describe('spb credential broker', () => {
     });
   });
 
-  it('treats a retired (rotated) token as superseded rather than merely invalid', async () => {
-    const OLD_TOKEN = 'spb-broker-token-old';
-    const NEW_TOKEN = 'spb-broker-token-new';
-    const { testEnv, account } = await seedBrokerReady({ token: OLD_TOKEN });
-    const newHash = await hashWithPepper(NEW_TOKEN, testEnv);
-    await expect(rotateSpbBindingToken(testEnv.DB, {
-      accountId: account.accountId,
-      instanceId: INSTANCE_ID,
-      tokenHash: newHash,
-      nowMs: 5_000,
-    })).resolves.toBe(true);
+  it('identifies a superseded writer without a mint audit and honors the kill switch first', async () => {
+    const { testEnv, accountId, instanceId, grant, promotion, call } = await seedRestore();
+    expect((await call(promotion, grant)).status).toBe(200);
+    const request = () => credentialsRequest({ scope: 'backup' }, 'existing-writer');
+    await expectError(await worker.fetch(request(), { ...testEnv, SPB_MINT_ENABLED: 'false' }), 503, 'mint_disabled');
 
-    const response = await worker.fetch(credentialsRequest({ scope: 'backup' }, OLD_TOKEN), testEnv);
-
-    await expectError(response, 401, 'binding_superseded');
-    expect(await rowCount('spb_mint_audit')).toBe(0);
-  });
-
-  it('emits a real-identity refusal alert for a superseded token, unlike pre-identity refusals', async () => {
-    const OLD_TOKEN = 'spb-broker-token-old';
-    const NEW_TOKEN = 'spb-broker-token-new';
     const calls = [];
     installHubStub(calls);
-    const testEnv = makeTestEnv({ HUB_WEBHOOK_URL: HUB_URL });
-    const { account } = await seedBrokerReady({ testEnv, token: OLD_TOKEN });
-    const newHash = await hashWithPepper(NEW_TOKEN, testEnv);
-    await rotateSpbBindingToken(testEnv.DB, {
-      accountId: account.accountId,
-      instanceId: INSTANCE_ID,
-      tokenHash: newHash,
-      nowMs: 5_000,
-    });
-
-    const { response } = await fetchWithCtx(worker, credentialsRequest({ scope: 'backup' }, OLD_TOKEN), testEnv);
-
+    const { response } = await fetchWithCtx(worker, request(), { ...testEnv, HUB_WEBHOOK_URL: HUB_URL });
     await expectError(response, 401, 'binding_superseded');
+    expect(await rowCount('spb_mint_audit')).toBe(0);
     expect(calls).toHaveLength(1);
     expect(calls[0].body).toMatchObject({
       type: 'spb_mint_refused',
       tier: 'T4',
       outcome: 'refused_superseded',
       identified: true,
+      account_ref: await hashWithPepper(`hub:account:${accountId}`, testEnv),
+      instance_ref: await hashWithPepper(`hub:instance:${instanceId}`, testEnv),
     });
-    expect(calls[0].body.account_ref).toMatch(/^[A-Za-z0-9_-]{20,}$/);
-    expect(calls[0].body.instance_ref).toMatch(/^[A-Za-z0-9_-]{20,}$/);
     expect(calls[0].body).not.toHaveProperty('account_id');
     expect(calls[0].body).not.toHaveProperty('instance_id');
-  });
-
-  it('lets the kill switch short-circuit before a superseded-token check', async () => {
-    const OLD_TOKEN = 'spb-broker-token-old';
-    const NEW_TOKEN = 'spb-broker-token-new';
-    const testEnv = makeTestEnv({ SPB_MINT_ENABLED: 'false' });
-    const { account } = await seedBrokerReady({ testEnv, token: OLD_TOKEN });
-    const newHash = await hashWithPepper(NEW_TOKEN, testEnv);
-    await rotateSpbBindingToken(testEnv.DB, {
-      accountId: account.accountId,
-      instanceId: INSTANCE_ID,
-      tokenHash: newHash,
-      nowMs: 5_000,
-    });
-
-    const response = await worker.fetch(credentialsRequest({ scope: 'backup' }, OLD_TOKEN), testEnv);
-
-    await expectError(response, 503, 'mint_disabled');
   });
 
   it('keeps audit rows free of secrets after mint and post-identity refusal', async () => {
@@ -488,6 +510,35 @@ describe('spb credential broker', () => {
     ], await auditRows());
   });
 });
+
+async function seedRestore(token = 'existing-writer') {
+  const { testEnv, account: { accountId } } = await seedBrokerReady();
+  const { instanceId, privateKey, publicKeyPem } = await generateReachKeyPair();
+  const createdAt = Date.now() - 60_000;
+  const tokenHash = token === null ? null : await hashWithPepper(token, testEnv);
+  expect(await upsertSpbBinding(testEnv.DB, { accountId, instanceId, tokenHash, nowMs: createdAt })).toBe(true);
+  const state = () => testEnv.DB.prepare(`SELECT b.*, e.first_enrolled_at, e.repository_generation
+    FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+    WHERE b.account_id=? AND b.instance_id=?`).bind(accountId, instanceId).first();
+  const call = (body, bearer) => worker.fetch(credentialsRequest(body, bearer), testEnv);
+  async function attempt(previousHash) {
+    const grant = await createRestoreGrant(testEnv, { accountId, instanceId, previousHash, createdAt, nowMs: Date.now() });
+    const assertion = await mintHomeReachAssertion({
+      instanceId, privateKey,
+      claims: { scope: 'services.enable', service: 'spb', nonce: await restoreChallenge(grant) },
+    });
+    return { grant, promotion: { scope: 'restore-confirm', assertion, ca_pubkey: publicKeyPem } };
+  }
+  return { testEnv, accountId, instanceId, state, call, attempt, ...await attempt(tokenHash) };
+}
+
+async function expectWriter(call, token, prefix) {
+  const response = await call({ scope: 'operated' }, token);
+  expect(response.status).toBe(200);
+  const body = await response.json();
+  expect(body.prefix).toBe(prefix);
+  expect(decodeSessionToken(body.session_token).claims.paths.prefixPaths).toEqual([prefix]);
+}
 
 async function seedBrokerReady({
   testEnv = makeTestEnv(),
