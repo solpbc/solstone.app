@@ -4801,4 +4801,4 @@ site.pagegallery.sleepchart = 睡眠与精力
 site.pagegallery.day = 日
 site.pagegallery.month = 月
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } 标志叠放在 { $slot-2 }{ $slot-3 }{ $slot-4 } 上方，使用 Comfortaa Bold 字体：这是系统中的第一个标志与名称的锁定组合，用于服饰、贴纸和印刷。在所有表面上都使用全彩（该标志是文字标志，因此品牌橙色在奶油色 { $slot-5 } 浅色上成立），在深色衣物上使用白色。保持光束和 URL 在一起。不要裁切。
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } 标志叠放在 { $slot-2 }{ $slot-3 }{ $slot-4 } 上方，使用 Comfortaa Bold 字体：这是系统中的第一个标志与名称的锁定组合，用于服饰、贴纸和印刷。在所有表面上都使用全彩（品牌橙色在奶油色 { $slot-5 } 浅色上成立），在深色衣物上使用白色。保持光束和 URL 在一起。不要裁切。

@@ -4801,4 +4801,4 @@ site.pagegallery.sleepchart = Schlaf und Energie
 site.pagegallery.day = Tag
 site.pagegallery.month = Monat
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Logo ist ein Textlogo, also hält das Markenorange auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. schneide nicht zu.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Markenorange hält auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. schneide nicht zu.

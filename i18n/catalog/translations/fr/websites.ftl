@@ -4801,4 +4801,4 @@ site.pagegallery.sleepchart = sommeil et énergie
 site.pagegallery.day = jour
 site.pagegallery.month = mois
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = le logo { $slot-1 } empilé au-dessus de { $slot-2 }{ $slot-3 }{ $slot-4 }, composé en Comfortaa Bold : le premier bloc-signature du système, pour les vêtements, les autocollants et l’impression. utilise la version en couleur sur chaque surface (le logo est un logotype ; l’orange de la marque reste donc valable sur fond crème { $slot-5 } clair) et la version blanche sur les vêtements foncés. garde les rayons et l’URL ensemble. ne recadre pas.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = le logo { $slot-1 } empilé au-dessus de { $slot-2 }{ $slot-3 }{ $slot-4 }, composé en Comfortaa Bold : le premier bloc-signature du système, pour les vêtements, les autocollants et l’impression. utilise la version en couleur sur chaque surface (l’orange de la marque reste valable sur fond crème { $slot-5 } clair) et la version blanche sur les vêtements foncés. garde les rayons et l’URL ensemble. ne recadre pas.

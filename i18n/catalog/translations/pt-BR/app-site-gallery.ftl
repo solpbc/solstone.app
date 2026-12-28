@@ -2430,4 +2430,4 @@ site.pagegallery.sleepchart = sono e energia
 site.pagegallery.day = dia
 site.pagegallery.month = mês
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, em Comfortaa Bold: a primeira composição da marca no sistema, para roupas, adesivos e impressão. use em cores em qualquer superfície (o logo é um logotipo, então o laranja da marca se mantém em superfícies creme { $slot-5 } claras) e branco em peças escuras. mantenha os raios e a URL juntos. não recorte.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, em Comfortaa Bold: a primeira composição da marca no sistema, para roupas, adesivos e impressão. use em cores em qualquer superfície (o laranja da marca se mantém em superfícies creme { $slot-5 } claras) e branco em peças escuras. mantenha os raios e a URL juntos. não recorte.

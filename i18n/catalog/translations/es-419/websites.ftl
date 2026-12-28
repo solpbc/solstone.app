@@ -3757,7 +3757,7 @@ site.skill.solstoneinstallation = instalación de { $slot-1 }
 
 site.skill.theguidecoversplatformsprerequisitesinstallationse = la guía cubre plataformas, requisitos previos, instalación, configuración inicial, verificación del servicio, instalación de la app de { $slot-1 } en otros dispositivos y traspaso a una persona.
 
-site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill del agente de programación:** la configuración inicial de { $slot-1 } solo agrega la skill si { $slot-2 }, { $slot-3 } o { $slot-4 } ya está configurado. después de configurar otro agente, ejecuta { $slot-5 }.
+site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill del agente de programación:** la configuración inicial de { $slot-1 } solo agrega el skill si { $slot-2 }, { $slot-3 } o { $slot-4 } ya está configurado. después de configurar otro agente, ejecuta { $slot-5 }.
 
 site.wellknownskillsdefaultskillmd.configureonlinuxfollowthesetuppage = **configurar:** en { $slot-1 }, sigue la página de configuración inicial que imprime el instalador. en { $slot-2 }, abre journal desde el menú Inicio. en mac, abre la app del diario. deja que quien tiene el diario complete la configuración inicial.
 
@@ -4802,4 +4802,4 @@ site.pagegallery.sleepchart = sueño y energía
 site.pagegallery.day = día
 site.pagegallery.month = mes
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = el logo de { $slot-1 } apilado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, en Comfortaa Bold: la primera composición del sistema, para ropa, calcomanías e impresión. úsalo a todo color en cualquier superficie (el logo es un logotipo, así que el naranja de la marca se mantiene sobre fondos crema { $slot-5 } claros) y en blanco en prendas oscuras. mantén los rayos y la URL juntos. no lo recortes.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = el logo de { $slot-1 } apilado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, en Comfortaa Bold: la primera composición del sistema, para ropa, calcomanías e impresión. úsalo a todo color en cualquier superficie (el naranja de la marca se mantiene sobre fondos crema { $slot-5 } claros) y en blanco en prendas oscuras. mantén los rayos y la URL juntos. no lo recortes.
