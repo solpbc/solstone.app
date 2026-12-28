@@ -122,6 +122,11 @@ describe('Burmese dates and moments', () => {
     expect(formatLongDate(undefined, 'my')).toBe('');
   });
 
+  it('write Marathi dates with 0-9, as the messages do', () => {
+    expect(formatLongDate(at(12, 23), 'mr')).toBe('23 डिसेंबर, 2027');
+    expect(formatMomentUtc(at(1, 1, 0, 5), 'mr')).toBe('1 जानेवारी, 2027, 00:05 UTC');
+  });
+
   it('separate Burmese dates from UTC times with a Burmese comma', () => {
     expect(formatMomentUtc(at(1, 1, 0, 5), 'my')).toBe('2027 ခုနှစ် ဇန်နဝါရီ 1 ရက်၊ 00:05 UTC');
     expect(formatMomentUtc(at(1, 8, 23, 41), 'my')).toBe('2027 ခုနှစ် ဇန်နဝါရီ 8 ရက်၊ 23:41 UTC');

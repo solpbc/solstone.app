@@ -102,6 +102,11 @@ test("formatReleaseDate formats Burmese dates with UTC calendar components", () 
   assert.equal(formatReleaseDate("garbage", "my"), null);
 });
 
+test("formatReleaseDate writes Marathi dates with 0-9, as the messages do", () => {
+  assert.equal(formatReleaseDate("Mon, 07 Dec 2026 12:00:00 +0000", "mr"), "7 डिसेंबर, 2026");
+  assert.equal(formatReleaseDate("Mon, 07 Dec 2026 12:00:00 +0000", "hi"), "7 दिसंबर 2026");
+});
+
 test("parseChangelogItems handles every real solstone heading format and never bleeds unrecognized headings", () => {
   const changelog = `# Changelog
 

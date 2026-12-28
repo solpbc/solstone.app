@@ -437,7 +437,7 @@ export function parseAppcastItems(xml) {
 const formatters = new Map();
 function dateFormatter(locale) {
   if (!formatters.has(locale)) {
-    formatters.set(locale, new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }));
+    formatters.set(locale, new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC', numberingSystem: 'latn' }));
   }
   return formatters.get(locale);
 }

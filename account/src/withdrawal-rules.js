@@ -77,7 +77,7 @@ export function formatLongDate(seconds, locale = SOURCE_LOCALE) {
   const d = new Date(seconds * 1000);
   if (locale !== SOURCE_LOCALE) {
     if (locale === 'my') return formatBurmeseDate(d);
-    const date = d.toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory' });
+    const date = d.toLocaleDateString(locale, { dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory', numberingSystem: 'latn' });
     // The first of the month is an ordinal in French and Portuguese: "1er janvier 2027".
     const first = { fr: '1er ', 'pt-BR': '1º ' }[locale];
     return first ? date.replace(/^1 /, first) : date;

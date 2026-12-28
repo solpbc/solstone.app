@@ -4323,7 +4323,7 @@
   "catalog/translations/zh-Hans/app-withdrawal.ftl": "cb9a1ebf3451443b70501cbf70c94779acf45e8b90365425c2cd20d4efee74db",
   "catalog/translations/zh-Hans/portal-small.ftl": "d424e2c23a779af4c3f28d4da6b98521c0734d626313f398216f9eb80697d985",
   "catalog/translations/zh-Hans/websites.ftl": "9d948d99eb136df6e7591434af4752c720ebc4715b056a3baae271402fb497cc",
-  "compiler.json": "e1f137475e2bdae279dc5904da3e766a43119533fce29bb3d5d41a6ed5110d1d",
+  "compiler.json": "8c7244aa01cead009fe81dbcd7ff6d8f98d9d98e2405640965062bb4837f6b45",
   "generated/esm/account/api.mjs": "8d43a6f9de18c2cb158684f2150b1c755ce0d87b1dcc425e7d8dfc7d3ea51584",
   "generated/esm/account/catalogs.mjs": "fccc482b1d652457296f18e7aa7471a5b19644ca55d0d34785d78aa52a4b1530",
   "generated/esm/vendor/fluent-bundle/LICENSE": "5db2b182453ff32ed40f7da63589c9667a3f8bd8b16b1471b152caae56f77e45",
