@@ -851,7 +851,13 @@ table.colors.tokens-table td:nth-child(4) { width: 38%; }
   border-radius: 10px;
   padding: 12px 16px;
   margin-top: 12px;
+}
+.printnote {
   max-width: 68ch;
+}
+.brand p.callout-warm,
+.callout-warm {
+  max-width: none;
 }
 @media (prefers-color-scheme: dark) {
   body.both .printnote,
@@ -1359,12 +1365,26 @@ html.js .sbis-static-fallback { display: none; }
   background: var(--paper);
 }
 .sbis-stage.is-square {
-  max-width: 520px;
+  padding: 14px;
+  background: var(--cream);
+  border-color: var(--hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (prefers-color-scheme: dark) {
+  body.both .sbis-stage.is-square { background: var(--cream-bright); }
 }
 .sbis-stage svg {
   display: block;
   width: 100%;
   height: auto;
+}
+.sbis-stage.is-square svg {
+  max-width: 520px;
+  border-radius: 8px;
+  border: 1px solid var(--hairline-2);
+  box-shadow: 0 1px 4px rgba(26, 26, 26, 0.14);
 }
 
 .studio-app {

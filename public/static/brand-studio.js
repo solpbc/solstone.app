@@ -417,7 +417,63 @@
     return _unitFieldCache;
   }
 
-  function fieldInnerMarkup(W, H, doseKey, onInk) {
+  function pointInRect(x, y, r) {
+    return x >= r.x0 && x <= r.x1 && y >= r.y0 && y <= r.y1;
+  }
+
+  function segIntersectsRect(x0, y0, x1, y1, r) {
+    var dx = x1 - x0;
+    var dy = y1 - y0;
+    var t0 = 0;
+    var t1 = 1;
+    var checks = [
+      [-dx, x0 - r.x0],
+      [dx, r.x1 - x0],
+      [-dy, y0 - r.y0],
+      [dy, r.y1 - y0]
+    ];
+    for (var i = 0; i < 4; i++) {
+      var p = checks[i][0];
+      var q = checks[i][1];
+      if (p === 0) {
+        if (q < 0) return false;
+      } else {
+        var t = q / p;
+        if (p < 0) {
+          if (t > t1) return false;
+          if (t > t0) t0 = t;
+        } else {
+          if (t < t0) return false;
+          if (t < t1) t1 = t;
+        }
+      }
+    }
+    return t0 <= t1;
+  }
+
+  function polyIntersectsRect(pts, r) {
+    for (var i = 0; i < pts.length; i++) {
+      if (pointInRect(pts[i][0], pts[i][1], r)) return true;
+    }
+    for (var j = 0; j < pts.length; j++) {
+      var a = pts[j];
+      var b = pts[(j + 1) % pts.length];
+      if (segIntersectsRect(a[0], a[1], b[0], b[1], r)) return true;
+    }
+    var rcx = (r.x0 + r.x1) / 2;
+    var rcy = (r.y0 + r.y1) / 2;
+    var inside = false;
+    for (var k = 0, l = pts.length - 1; k < pts.length; l = k++) {
+      var xi = pts[k][0], yi = pts[k][1];
+      var xj = pts[l][0], yj = pts[l][1];
+      if (((yi > rcy) !== (yj > rcy)) && (rcx < (xj - xi) * (rcy - yi) / (yj - yi) + xi)) {
+        inside = !inside;
+      }
+    }
+    return inside;
+  }
+
+  function fieldInnerMarkup(W, H, doseKey, onInk, clearZone) {
     var dose = DOSES[doseKey] || DOSES.construction;
     var M = 2 * Math.sqrt(0.08 * W * H / Math.PI);
     var u = M / 27;
@@ -428,53 +484,74 @@
     var cy = H * 0.5;
     var uf = buildUnitField();
 
-    function inFrame(poly) {
-      for (var i = 0; i < poly.length; i++) {
-        var px = cx + poly[i][0] * r;
-        var py = cy + poly[i][1] * r;
-        if (px >= -1 && px <= W + 1 && py >= -1 && py <= H + 1) return true;
+    function projectPoly(poly) {
+      return [
+        [cx + poly[0][0] * r, cy + poly[0][1] * r],
+        [cx + poly[1][0] * r, cy + poly[1][1] * r],
+        [cx + poly[2][0] * r, cy + poly[2][1] * r],
+        [cx + poly[3][0] * r, cy + poly[3][1] * r]
+      ];
+    }
+
+    function inFrame(pts) {
+      for (var i = 0; i < pts.length; i++) {
+        if (pts[i][0] >= -1 && pts[i][0] <= W + 1 && pts[i][1] >= -1 && pts[i][1] <= H + 1) return true;
       }
       return false;
     }
 
-    function polyD(poly) {
-      return 'M' + n2(cx + poly[0][0] * r) + ' ' + n2(cy + poly[0][1] * r) +
-        ' L' + n2(cx + poly[1][0] * r) + ' ' + n2(cy + poly[1][1] * r) +
-        ' L' + n2(cx + poly[2][0] * r) + ' ' + n2(cy + poly[2][1] * r) +
-        ' L' + n2(cx + poly[3][0] * r) + ' ' + n2(cy + poly[3][1] * r) + ' Z ';
+    function polyD(pts) {
+      return 'M' + n2(pts[0][0]) + ' ' + n2(pts[0][1]) +
+        ' L' + n2(pts[1][0]) + ' ' + n2(pts[1][1]) +
+        ' L' + n2(pts[2][0]) + ' ' + n2(pts[2][1]) +
+        ' L' + n2(pts[3][0]) + ' ' + n2(pts[3][1]) + ' Z ';
     }
 
     var goldD = '';
     var orangeD = '';
     if (dose.rate > 0) {
       for (var i = 0; i < uf.thin.length; i++) {
-        if (uf.thin[i].hash < dose.rate && inFrame(uf.thin[i].poly)) {
-          goldD += polyD(uf.thin[i].poly);
+        if (uf.thin[i].hash < dose.rate) {
+          var tPts = projectPoly(uf.thin[i].poly);
+          if (inFrame(tPts) && (!clearZone || !polyIntersectsRect(tPts, clearZone))) {
+            goldD += polyD(tPts);
+          }
         }
       }
       var orangeRate = dose.rate * SECOND_RATE;
       for (var j = 0; j < uf.fat.length; j++) {
-        if (uf.fat[j].hash < orangeRate && inFrame(uf.fat[j].poly)) {
-          orangeD += polyD(uf.fat[j].poly);
+        if (uf.fat[j].hash < orangeRate) {
+          var fPts = projectPoly(uf.fat[j].poly);
+          if (inFrame(fPts) && (!clearZone || !polyIntersectsRect(fPts, clearZone))) {
+            orangeD += polyD(fPts);
+          }
         }
       }
     }
 
+    var quietEdge = clearZone && typeof clearZone.quietEdge === 'number' ? clearZone.quietEdge : null;
     var edgeD = '';
+    var quietEdgeD = '';
     for (var e = 0; e < uf.edges.length; e++) {
       var p0 = uf.edges[e][0], p1 = uf.edges[e][1];
       var x0 = cx + p0[0] * r, y0 = cy + p0[1] * r;
       var x1 = cx + p1[0] * r, y1 = cy + p1[1] * r;
       if ((x0 >= -1 && x0 <= W + 1 && y0 >= -1 && y0 <= H + 1) ||
           (x1 >= -1 && x1 <= W + 1 && y1 >= -1 && y1 <= H + 1)) {
-        edgeD += 'M' + n2(x0) + ' ' + n2(y0) + 'L' + n2(x1) + ' ' + n2(y1);
+        var seg = 'M' + n2(x0) + ' ' + n2(y0) + 'L' + n2(x1) + ' ' + n2(y1);
+        if (quietEdge !== null && segIntersectsRect(x0, y0, x1, y1, clearZone)) {
+          quietEdgeD += seg;
+        } else {
+          edgeD += seg;
+        }
       }
     }
 
     var inkRgb = onInk ? '252,243,228' : '26,26,26';
     return (goldD ? '<path fill="' + COLORS.gold + '" d="' + goldD + '"/>' : '') +
       (orangeD ? '<path fill="' + COLORS.orange + '" d="' + orangeD + '"/>' : '') +
-      '<path d="' + edgeD + '" fill="none" stroke="rgba(' + inkRgb + ',' + dose.edge + ')" stroke-width="' + n3(sw) + '"/>';
+      (quietEdgeD ? '<path d="' + quietEdgeD + '" fill="none" stroke="rgba(' + inkRgb + ',' + quietEdge + ')" stroke-width="' + n3(sw) + '"/>' : '') +
+      (edgeD ? '<path d="' + edgeD + '" fill="none" stroke="rgba(' + inkRgb + ',' + dose.edge + ')" stroke-width="' + n3(sw) + '"/>' : '');
   }
 
   function renderFieldSVG(opts) {
@@ -549,7 +626,6 @@
 
     var body = '';
     var lx = 0, ly = 0;
-    var needsBacking = false;
 
     if (motif.indexOf('dayground-') === 0) {
       var tVal = motif === 'dayground-midday' ? 0.50 : (motif === 'dayground-evening' ? 0.78 : 0.22);
@@ -591,21 +667,24 @@
         solarInnerMarkup(lineCol) + '</svg>';
     } else if (motif.indexOf('field-') === 0) {
       var doseKey = motif.slice(6);
-      body = fieldInnerMarkup(W, H, doseKey, onInk);
+      var fieldClear = null;
       if (lockupKind !== 'none') {
         lx = W - pad - lw;
         ly = H - pad - lh;
-        needsBacking = true;
+        var clearPad = Math.round((RING_R / 27) * Math.min(lw, lh));
+        fieldClear = {
+          x0: lx - clearPad,
+          y0: ly - clearPad,
+          x1: lx + lw + clearPad,
+          y1: ly + lh + clearPad,
+          quietEdge: doseKey === 'construction' ? 0.18 : null
+        };
       }
+      body = fieldInnerMarkup(W, H, doseKey, onInk, fieldClear);
     }
 
     var lockupLayer = '';
     if (lockupKind !== 'none') {
-      if (needsBacking) {
-        var bxPad = Math.min(Math.round(0.24 * Math.min(lw, lh)), Math.round(pad * 0.52));
-        var byPad = Math.min(Math.round(0.22 * Math.min(lw, lh)), Math.round(pad * 0.52));
-        lockupLayer += '<rect x="' + n2(lx - bxPad) + '" y="' + n2(ly - byPad) + '" width="' + n2(lw + 2 * bxPad) + '" height="' + n2(lh + 2 * byPad) + '" rx="18" fill="' + groundHex + '"/>';
-      }
       lockupLayer += lockupSvg(lockupKind, lx, ly, lw, lh, onInk);
     }
 

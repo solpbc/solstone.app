@@ -276,6 +276,10 @@ test("brand-studio.js renders standalone local SVGs for solar instrument, field,
         for (const lockup of ["none", "stacked", "horizontal"]) {
           const svg = studio.renderBackdropSVG({ size: sizeKey, motif, ground, lockup });
           assertStandaloneSvg(svg, sz.w, sz.h, `backdrop ${sizeKey} ${motif} ${ground} ${lockup}`);
+          if (motif.startsWith("field-")) {
+            const rects = svg.match(/<rect\b/g) || [];
+            assert.equal(rects.length, 2, `backdrop ${sizeKey} ${motif} ${ground} ${lockup}: only clip and ground rects (no punched backing plate)`);
+          }
         }
       }
     }
