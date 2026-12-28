@@ -1,0 +1,16 @@
+{
+  "description": "One-line notice of what is still in English, for a language that has the services Terms, the withdraw step and checkout, while the cancel step is still in English. Takes the place of account.portal.english.notice.withwithdrawal there.",
+  "context": "Services portal footer, sign-in assent, billing, withdrawal, cancel-contract, and service pages, rendered only when every step it leaves out is translated. Arrives with those steps' approved rows (i18n/import-rows.mjs), so don't translate it on its own. Do not summarize any term; keep support.solstone.app verbatim.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 210,
+  "source_revision": "e5ee99f9600c33de5d78d01198a4245b3a99d410e11be7d811f8266dd252e878",
+  "risk": "legal",
+  "auto_merge": false
+}

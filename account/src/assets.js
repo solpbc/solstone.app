@@ -1,4 +1,4 @@
-export const PORTAL_CSS_HREF = '/portal.css?v=25';
+export const PORTAL_CSS_HREF = '/portal.css?v=26';
 export const SUNARC_JS_SRC = '/sunarc.js?v=4';
 
 export const PORTAL_CSS = `/* services.solstone.app — the account portal's own tokens.
@@ -318,6 +318,10 @@ form[data-support-form] ::file-selector-button { min-height: 44px; max-width: 10
 .row .desc { color: var(--ink-faint); font-size: 0.875rem; line-height: 1.4; margin-top: 1px; }
 .row .trail { flex: none; display: flex; align-items: center; gap: 10px; }
 .row .chevron { width: 8px; height: 14px; color: var(--mark-faint); flex: none; }
+/* a plan's price never breaks inside the number: when its button leaves no room, the button goes below. */
+.row:has(.trail [name=plan]) { flex-wrap: wrap; }
+.row:has(.trail [name=plan]) .body { flex-basis: min-content; min-width: min-content; overflow-wrap: normal; }
+.row:has(.trail [name=plan]) .trail { max-width: 100%; margin-left: auto; }
 /* external-destination row: a quiet ↗ after the title, signalling the link
    leaves this portal (e.g. the scout page's "what's new" → solstone.app). */
 .row .title .ext { width: 11px; height: 11px; color: var(--ink-faint); margin-left: 3px; vertical-align: -1px; }
