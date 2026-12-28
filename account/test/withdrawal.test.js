@@ -253,6 +253,19 @@ describe('withdrawal from a paid subscription within 14 days', () => {
       expect(testEnv.EMAIL.sent).toHaveLength(1);
       expect(testEnv.EMAIL.sent[0].subject).toBe(expected.subject);
       expect(testEnv.EMAIL.sent[0].text).toContain(expected.intro);
+      if (shown === 'my') {
+        const englishMonth = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+        const expectedDate = formatLongDate(purchasedAt, 'my');
+        expect(expectedDate).toContain('ခုနှစ်');
+        expect(expectedDate).toContain('ရက်');
+        expect(page).toContain(expectedDate);
+        expect(page).not.toMatch(englishMonth);
+        for (const part of [testEnv.EMAIL.sent[0].text, testEnv.EMAIL.sent[0].html]) {
+          expect(part).toContain(expectedDate);
+          expect(part).toMatch(/ရက်၊ \d\d:\d\d UTC/);
+          expect(part).not.toMatch(englishMonth);
+        }
+      }
     });
 
     it('records, ends the service, acknowledges, then refunds in full and ends the Stripe subscription', async () => {

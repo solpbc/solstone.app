@@ -94,6 +94,14 @@ test("formatReleaseDate formats RFC-822 dates with GMT calendar components", () 
   assert.equal(formatReleaseDate("garbage"), null);
 });
 
+test("formatReleaseDate formats Burmese dates with UTC calendar components", () => {
+  assert.equal(formatReleaseDate("Mon, 07 Dec 2026 12:00:00 +0000", "my"), "2026 ခုနှစ် ဒီဇင်ဘာ 7 ရက်");
+  assert.equal(formatReleaseDate("2026-12-07", "my"), "2026 ခုနှစ် ဒီဇင်ဘာ 7 ရက်");
+  assert.equal(formatReleaseDate("2027-01-01T00:05:00Z", "my"), "2027 ခုနှစ် ဇန်နဝါရီ 1 ရက်");
+  assert.equal(formatReleaseDate(undefined, "my"), null);
+  assert.equal(formatReleaseDate("garbage", "my"), null);
+});
+
 test("parseChangelogItems handles every real solstone heading format and never bleeds unrecognized headings", () => {
   const changelog = `# Changelog
 

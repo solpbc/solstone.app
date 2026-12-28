@@ -1,3 +1,4 @@
+import { formatBurmeseDate } from './i18n/burmese-date.mjs';
 import {
   PACKAGED_LOCALES,
   SOURCE_LOCALE,
@@ -445,7 +446,8 @@ export function formatReleaseDate(pubDate, locale = SOURCE_LOCALE, textFor = web
   if (!pubDate) return null;
   if (locale !== SOURCE_LOCALE) {
     const date = new Date(pubDate);
-    return Number.isNaN(date.getTime()) ? null : dateFormatter(locale).format(date);
+    if (Number.isNaN(date.getTime())) return null;
+    return locale === 'my' ? formatBurmeseDate(date) : dateFormatter(locale).format(date);
   }
   const months = monthsFor((id, values) => textFor(locale, id, values));
 

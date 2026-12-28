@@ -1,11 +1,24 @@
-import { describe, expect, it } from 'vitest';
+import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { elideDates, joinSentences, t, withRequestLocale } from '../../i18n/account.mjs';
+import worker from '../src/index.js';
 import { renderCancellationEmail } from '../src/cancel-contract.js';
-import { renderLegalNotice } from '../src/renewal-notices.js';
+import { renderCoolingOffNotice, renderLegalNotice, renderRulesReminder, renderWithdrawalAck } from '../src/renewal-notices.js';
 import { formatLongDate, formatMomentUtc } from '../src/withdrawal-rules.js';
+import {
+  TEST_CSRF,
+  installStripeFetchMock,
+  makeTestEnv,
+  resetDb,
+  seedAccount,
+  seedEntitlement,
+  seedSession,
+} from './helpers.js';
 
-const at = (month, day) => Date.UTC(2027, month - 1, day, 15, 41) / 1000;
+const at = (month, day, hour = 15, minute = 41) => Date.UTC(2027, month - 1, day, hour, minute) / 1000;
 const inLocale = (locale, fn) => withRequestLocale({ locale }, fn);
+const ENGLISH_MONTH_RE = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+const BURMESE_DATE_RE = /ခုနှစ်|ရက်|၊/;
 
 function cancellation(locale, { day = 23, reason = '', name = '' } = {}) {
   return inLocale(locale, () => renderCancellationEmail({
@@ -80,6 +93,187 @@ describe('Italian articles before a date', () => {
   it("leave an owner's own words alone", () => {
     for (const reason of ['il 8 gennaio 2027', '8 gennaio 2027: addebitato due volte il 8 gennaio 2027']) {
       expect(cancellation('it', { reason }).text).toContain(`"${reason}"`);
+    }
+  });
+});
+
+describe('Burmese dates and moments', () => {
+  const MONTHS = [
+    'ဇန်နဝါရီ', 'ဖေဖော်ဝါရီ', 'မတ်', 'ဧပြီ',
+    'မေ', 'ဇွန်', 'ဇူလိုင်', 'ဩဂုတ်',
+    'စက်တင်ဘာ', 'အောက်တိုဘာ', 'နိုဝင်ဘာ', 'ဒီဇင်ဘာ',
+  ];
+
+  beforeEach(async () => {
+    await resetDb();
+    vi.restoreAllMocks();
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
+  it('format all twelve months with ASCII digits and no leading zero on the day', () => {
+    expect(MONTHS.map((_, i) => formatLongDate(at(i + 1, 8), 'my')))
+      .toEqual(MONTHS.map((month) => `2027 ခုနှစ် ${month} 8 ရက်`));
+    expect(formatLongDate(at(12, 23), 'my')).toBe('2027 ခုနှစ် ဒီဇင်ဘာ 23 ရက်');
+    expect(formatLongDate(NaN, 'my')).toBe('');
+    expect(formatLongDate(undefined, 'my')).toBe('');
+  });
+
+  it('separate Burmese dates from UTC times with a Burmese comma', () => {
+    expect(formatMomentUtc(at(1, 1, 0, 5), 'my')).toBe('2027 ခုနှစ် ဇန်နဝါရီ 1 ရက်၊ 00:05 UTC');
+    expect(formatMomentUtc(at(1, 8, 23, 41), 'my')).toBe('2027 ခုနှစ် ဇန်နဝါရီ 8 ရက်၊ 23:41 UTC');
+    expect(formatMomentUtc(at(1, 8, 23, 41), 'en-US')).toBe('January 8, 2027, 23:41 UTC');
+    expect(formatMomentUtc(NaN, 'my')).toBe('');
+    expect(formatMomentUtc(undefined, 'my')).toBe('');
+  });
+
+  it('render renewed Burmese withdrawal receipts without English months and keep English emails English under ambient Burmese', () => {
+    const ack = renderWithdrawalAck({
+      service: 'spb_hosted',
+      interval: 'year',
+      unitAmount: 4800,
+      purchasedAt: at(2, 8),
+      renewed: true,
+      boughtAt: Date.UTC(2026, 1, 8, 12, 0) / 1000,
+      submittedAtMs: at(2, 10, 23, 41) * 1000,
+      primaryEmail: 'ana@example.com',
+    }, 'my');
+    for (const part of [ack.subject, ack.text, ack.html]) {
+      expect(part).not.toMatch(ENGLISH_MONTH_RE);
+    }
+    for (const part of [ack.text, ack.html]) {
+      expect(part).toContain('2026 ခုနှစ် ဖေဖော်ဝါရီ 8 ရက်');
+      expect(part).toContain('2027 ခုနှစ် ဖေဖော်ဝါရီ 8 ရက်');
+      expect(part).toContain('2027 ခုနှစ် ဖေဖော်ဝါရီ 10 ရက်၊ 23:41 UTC');
+    }
+
+    const englishEmails = inLocale('my', () => [
+      renderLegalNotice({
+        kind: 'ack',
+        service: 'spb_hosted',
+        interval: 'year',
+        unitAmount: 4800,
+        rules: true,
+        locale: 'my',
+        withdrawal: { purchasedAt: at(1, 8) },
+      }),
+      renderRulesReminder({
+        service: 'spb_hosted',
+        interval: 'year',
+        unitAmount: 4800,
+        renewalSeconds: at(4, 15),
+        nextRenewalSeconds: at(4, 15) + 365 * 86400,
+        locale: 'my',
+      }),
+      renderCoolingOffNotice({
+        service: 'spb_hosted',
+        amountPaid: 4800,
+        paidAt: at(1, 8),
+        locale: 'my',
+      }),
+      renderWithdrawalAck({
+        service: 'spb_hosted',
+        interval: 'year',
+        unitAmount: 4800,
+        purchasedAt: at(2, 8),
+        renewed: true,
+        boughtAt: Date.UTC(2026, 1, 8, 12, 0) / 1000,
+        submittedAtMs: at(2, 10, 23, 41) * 1000,
+        primaryEmail: 'ana@example.com',
+      }, 'en-US'),
+    ]);
+    for (const mail of englishEmails) {
+      expect(mail).not.toBeNull();
+      for (const part of [mail.subject, mail.text, mail.html]) {
+        expect(part).not.toMatch(BURMESE_DATE_RE);
+      }
+      expect(mail.text).toMatch(ENGLISH_MONTH_RE);
+    }
+  });
+
+  it('format dates and submitted moments in Burmese across the cancel form, review, done page and email', async () => {
+    const testEnv = makeTestEnv({ SUBSCRIPTION_RULES: 'on', WITHDRAWAL_DOOR: 'on' });
+    const nowS = Math.floor(Date.now() / 1000);
+    const bought = nowS - 30 * 86400;
+    const periodEnd = nowS + 335 * 86400;
+    const account = await seedAccount({ email: 'my@example.com', testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+    await seedEntitlement({ accountId: account.accountId, service: 'spl_hosted', sourceRef: 'sub_my1', currentPeriodEnd: periodEnd });
+    await workerEnv.DB
+      .prepare('INSERT INTO stripe_customers (account_id, stripe_customer_id, created_at) VALUES (?, ?, ?)')
+      .bind(account.accountId, 'cus_my1', 1_000)
+      .run();
+
+    let cancelAtPeriodEnd = false;
+    const sub = () => ({
+      id: 'sub_my1',
+      object: 'subscription',
+      customer: 'cus_my1',
+      status: 'active',
+      start_date: bought,
+      created: bought,
+      current_period_start: bought,
+      current_period_end: periodEnd,
+      cancel_at: cancelAtPeriodEnd ? periodEnd : null,
+      cancel_at_period_end: cancelAtPeriodEnd,
+      metadata: { service: 'spl' },
+      items: { data: [{ quantity: 1, price: { unit_amount: 2000, currency: 'usd', recurring: { interval: 'year' } } }] },
+    });
+    const json = (data) => new Response(JSON.stringify(data), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    installStripeFetchMock({
+      'GET api.stripe.com/v1/subscriptions/sub_my1': async () => json(sub()),
+      'POST api.stripe.com/v1/subscriptions/sub_my1': async () => {
+        cancelAtPeriodEnd = true;
+        return json(sub());
+      },
+      'GET api.stripe.com/v1/invoices': async () => json({ object: 'list', data: [], has_more: false }),
+    });
+
+    const formRes = await worker.fetch(
+      new Request('https://services.solstone.app/billing/cancel-contract?service=private-network&lang=my', { headers: { Cookie: session.cookie } }),
+      testEnv,
+      createExecutionContext(),
+    );
+    const formHtml = await formRes.text();
+    const expectedBought = formatLongDate(bought, 'my');
+    const expectedEnd = formatLongDate(periodEnd - 86400, 'my');
+    expect(expectedBought).toContain('ခုနှစ်');
+    expect(formHtml).toContain(expectedBought);
+    expect(formHtml).toContain(expectedEnd);
+    expect(formHtml).not.toMatch(ENGLISH_MONTH_RE);
+
+    const post = async (path, fields) => {
+      const ctx = createExecutionContext();
+      const res = await worker.fetch(new Request(`https://services.solstone.app${path}`, {
+        method: 'POST',
+        headers: { Origin: 'https://services.solstone.app', 'Content-Type': 'application/x-www-form-urlencoded', Cookie: session.cookie },
+        body: new URLSearchParams({ csrf: TEST_CSRF, ...fields }),
+      }), testEnv, ctx);
+      await waitOnExecutionContext(ctx);
+      return res.text();
+    };
+
+    const reviewHtml = await post('/billing/cancel-contract/review?lang=my', { service: 'private-network', type: 'cancel', end: 'earliest' });
+    expect(reviewHtml).toContain(expectedEnd);
+    expect(reviewHtml).not.toMatch(ENGLISH_MONTH_RE);
+
+    const statement = reviewHtml.match(/name="statement" value="([^"]+)"/)[1];
+    const doneHtml = await post('/billing/cancel-contract/confirm?lang=my', { statement });
+    expect(doneHtml).toContain(expectedEnd);
+    expect(doneHtml).toMatch(/ရက်၊ \d\d:\d\d UTC/);
+    expect(doneHtml).not.toMatch(ENGLISH_MONTH_RE);
+
+    expect(testEnv.EMAIL.sent).toHaveLength(1);
+    const mail = testEnv.EMAIL.sent[0];
+    expect(mail.subject).toContain(expectedEnd);
+    expect(mail.subject).not.toMatch(ENGLISH_MONTH_RE);
+    for (const part of [mail.text, mail.html]) {
+      expect(part).toContain(expectedEnd);
+      expect(part).toMatch(/ရက်၊ \d\d:\d\d UTC/);
+      expect(part).not.toMatch(ENGLISH_MONTH_RE);
     }
   });
 });
