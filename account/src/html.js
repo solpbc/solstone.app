@@ -4331,6 +4331,8 @@ function withdrawalPointer(withdrawal, serviceName) {
 const CANCEL_PAGE_STYLE = `<style>
 #cc-type-cancel:checked ~ .cc-if-cause, #cc-type-cancel:checked ~ * .cc-if-cause { display: none; }
 #cc-type-cause:checked ~ * .cc-if-ordinary { display: none; }
+#cc-type-cancel, #cc-type-cause { margin: 0 3px 0 5px; vertical-align: middle; }
+#cc-type-cancel + label, #cc-type-cause + label { display: inline-flex; align-items: center; vertical-align: middle; box-sizing: border-box; width: calc(100% - 32px); min-height: 46px; margin: 7px 0; padding-left: 10px; color: var(--ink); cursor: pointer; }
 .cc-back { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
 .cc-note { margin: -6px 0 14px 30px; color: var(--ink-soft); }
 @media print { .back, .cc-print { display: none; } }
@@ -4385,10 +4387,8 @@ export function renderCancelContract({ menu, csrf, primaryEmail, choice, view = 
     <input type="hidden" name="service" value="${escAttr(def.slug)}">
     <label for="cancel-name">${esc(CANCEL_WORDS.name)}</label>
     <input id="cancel-name" type="text" name="name" value="${escAttr(input.name || '')}" maxlength="200" autocomplete="name">
-    <input type="radio" id="cc-type-cancel" name="type" value="cancel"${cause ? '' : ' checked'}>
-    <label for="cc-type-cancel">${esc(CANCEL_WORDS.typeCancel)}</label>
-    <input type="radio" id="cc-type-cause" name="type" value="cause"${cause ? ' checked' : ''}>
-    <label for="cc-type-cause">${esc(CANCEL_WORDS.typeCause)}</label>
+    <input type="radio" id="cc-type-cancel" name="type" value="cancel"${cause ? '' : ' checked'}><label for="cc-type-cancel">${esc(CANCEL_WORDS.typeCancel)}</label>
+    <input type="radio" id="cc-type-cause" name="type" value="cause"${cause ? ' checked' : ''}><label for="cc-type-cause">${esc(CANCEL_WORDS.typeCause)}</label>
     <div class="cc-if-cause">
       <label for="cancel-reason">${esc(CANCEL_WORDS.reason)}</label>
       <textarea id="cancel-reason" name="reason" rows="3" maxlength="2000"${focusReason ? ' autofocus' : ''}>${esc(input.reason || '')}</textarea>
