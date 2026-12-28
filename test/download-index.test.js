@@ -18,7 +18,6 @@ const FEEDS = {
   winJournal: `${ORIGIN}/solstone-journal/release/windows/releases.win.json`,
   winJournalArm: `${ORIGIN}/solstone-journal/release/windows/releases.win-arm64.json`,
   linuxJournal: `${ORIGIN}/solstone/release/latest`,
-  linuxApp: `${ORIGIN}/solstone-linux/release/latest`,
   android: `${ORIGIN}/solstone-android/release/latest`,
 };
 
@@ -103,7 +102,7 @@ function healthyRoutes() {
     // The journal's own pointer, which the page no longer reads; a different
     // version here shows up if it ever does.
     [`${ORIGIN}/solstone-journal/release/latest`]: text("version=9.9.9\n"),
-    [FEEDS.linuxApp]: text("version=7.6.6\n"),
+    [`${ORIGIN}/solstone-linux/release/latest`]: text("version=7.6.7\n"),
     [FEEDS.android]: text("version=7.8.8\n"),
     [`${ORIGIN}/solstone-android/release/7.8.8/SHA256SUMS`]: text(`${ANDROID_SHA}  solstone-android-7.8.8.apk\n`),
     [`${ORIGIN}/solstone-android/release/7.8.8/solstone-android-7.8.8.apk`]: length(25_000_000),
@@ -255,7 +254,7 @@ test("no feed readable: the page still renders, every live cell is a dash, and n
   }
 });
 
-test("one unreadable feed costs only its own row, and the page is not cached", async (t) => {
+test("one unreadable feed costs only its own rows, and the page is not cached", async (t) => {
   const routes = {};
   stubFetch(t, routes);
   for (const [feed, rowIndex] of [
@@ -275,6 +274,10 @@ test("one unreadable feed costs only its own row, and the page is not cached", a
     const table = rows(await res.text());
     assert.match(table[rowIndex].version, DASH, feed);
     for (const [name, index] of Object.entries(ROW)) {
+      if (rowIndex === ROW.linuxJournal && index === ROW.linuxApp) {
+        assert.match(table[index].version, DASH, feed);
+        continue;
+      }
       if (index === rowIndex || name === "stores") continue;
       assert.doesNotMatch(table[index].version, DASH, `${feed} left ${name} alone`);
     }
@@ -307,12 +310,31 @@ test("the linux journal row shows the journal the platform catalogue pins, which
   // pointer is ahead; the installer still installs the catalogue's pin.
   const routes = healthyRoutes();
   routes[`${ORIGIN}/solstone-journal/release/latest`] = () => new Response("version=7.5.6\n");
-  stubFetch(t, routes);
+  const reads = [];
+  stubFetch(t, routes, (url) => reads.push(url));
   const res = await getIndex();
   assert.equal(res.headers.get("cache-control"), "public, max-age=300");
   const table = rows(await res.text());
   assert.match(table[ROW.linuxJournal].version, />7\.5\.5</);
   assert.doesNotMatch(table[ROW.linuxJournal].version, /7\.5\.6/);
+  assert.match(table[ROW.linuxApp].version, />7\.6\.6</);
+  assert.deepEqual(reads.filter((url) => url === FEEDS.linuxJournal || url === CATALOGUE), [FEEDS.linuxJournal, CATALOGUE]);
+  assert.ok(!reads.some((url) => url.includes("/solstone-linux/release/latest")));
+});
+
+test("a missing or invalid desktop pin leaves the valid journal row alone", async (t) => {
+  const routes = healthyRoutes();
+  stubFetch(t, routes);
+  for (const value of [undefined, ["7.6.6"], "7.6", "7.6.6.6", "7.6.6<script>"]) {
+    const catalogue = JSON.parse(platformCatalogue("7.5.5"));
+    catalogue.components.desktop.version = value;
+    routes[CATALOGUE] = () => Response.json(catalogue);
+    const res = await getIndex();
+    assert.equal(res.headers.get("cache-control"), "no-store");
+    const table = rows(await res.text());
+    assert.match(table[ROW.linuxJournal].version, />7\.5\.5</);
+    assert.match(table[ROW.linuxApp].version, DASH);
+  }
 });
 
 test("a schema 1 catalogue at a bare coordinate is read too", async (t) => {
@@ -346,7 +368,7 @@ test("a catalogue install.sh would refuse, or a coordinate that isn't one, leave
     assert.doesNotMatch(html, /<script>/, label);
     const table = rows(html);
     assert.match(table[ROW.linuxJournal].version, DASH, label);
-    assert.match(table[ROW.linuxApp].version, />7\.6\.6</, label);
+    assert.match(table[ROW.linuxApp].version, DASH, label);
   }
 });
 
@@ -364,7 +386,7 @@ test("a feed value that isn't a plain version never reaches the page", async (t)
 });
 
 test("the feeds are read at the same time, not one after another", async (t) => {
-  // Hold every first read until all ten feeds have been asked for. Read one
+  // Hold every first read until all feeds have been asked for. Read one
   // after another, the first would wait forever; the fallback releases it so a
   // failure reads as a failed assertion rather than a hung test.
   const firstReads = new Set(Object.values(FEEDS));

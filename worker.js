@@ -36,15 +36,9 @@ const WEAR_CHANGELOG_URL = "https://updates.solstone.app/solstone-wear/CHANGELOG
 const IOS_CHANGELOG_URL = "https://updates.solstone.app/solstone-ios/CHANGELOG.md";
 const BROWSER_CHANGELOG_URL = "https://updates.solstone.app/solstone-browser/CHANGELOG.md";
 const GARMIN_CHANGELOG_URL = "https://updates.solstone.app/solstone-garmin/CHANGELOG.md";
-// The linux journal is installed by install.sh, and install.sh installs what
-// the platform catalogue pins, not what the journal's own release pointer says:
-// it follows this pointer (a bare catalogue coordinate, `x.y.z` or `x.y.z-rN`)
-// to that coordinate's platform.json. So the journal's row reads the same two.
+// Both Linux rows follow the single catalogue coordinate used by install.sh.
 const CATALOGUE_LATEST_URL = "https://updates.solstone.app/solstone/release/latest";
 const CATALOGUE_RELEASE_PREFIX = "https://updates.solstone.app/solstone/release/";
-// The linux app's own release pointer: one line,
-// `version=x.y.z`. Their install guides read these, not the catalogue.
-const LINUX_APP_LATEST_URL = "https://updates.solstone.app/solstone-linux/release/latest";
 const RELEASE_CACHE_TTL = 300; // 5 minutes at the edge
 
 async function latestAppcastDmg(appcastUrl) {
@@ -213,7 +207,7 @@ async function releasePointerVersion(pointerUrl) {
   }
 }
 
-async function catalogueJournalVersion() {
+async function catalogueVersions() {
   try {
     const pointer = await fetch(CATALOGUE_LATEST_URL, {
       cf: { cacheTtl: RELEASE_CACHE_TTL, cacheEverything: true },
@@ -230,7 +224,11 @@ async function catalogueJournalVersion() {
     if (`${catalogue?.version}${revision === undefined ? "" : `-r${revision}`}` !== coordinate) return null;
     const journal = catalogue?.components?.journal?.version;
     if (revision !== undefined && journal !== catalogue.version) return null;
-    return plainVersion(journal);
+    const desktop = catalogue?.components?.desktop?.version;
+    return {
+      journal: typeof journal === "string" ? plainVersion(journal) : null,
+      desktop: typeof desktop === "string" && /^\d+\.\d+\.\d+$/.test(desktop) ? desktop : null,
+    };
   } catch {
     return null;
   }
@@ -335,15 +333,14 @@ async function windowsJournalSetupDigest(target, version) {
 
 async function downloadIndexSlots(localeCtx) {
   const { text } = localeCtx;
-  const [macApp, macJournal, macBoth, winApp, winJournal, winJournalArm, linuxJournal, linuxApp, android] = await Promise.all([
+  const [macApp, macJournal, macBoth, winApp, winJournal, winJournalArm, linux, android] = await Promise.all([
     latestAppcastDmg(APPCAST_URL),
     latestAppcastDmg(JOURNAL_MACOS_APPCAST_URL),
     latestMacBothImage(),
     windowsSetupFacts(WIN_FEED_URL, (version) => `https://updates.solstone.app/solstone-windows/solstone-setup-${version}.exe`),
     windowsSetupFacts(JOURNAL_WIN_X64.feedUrl, (version) => journalWindowsSetupUrl(JOURNAL_WIN_X64, version)),
     windowsSetupFacts(JOURNAL_WIN_ARM64.feedUrl, (version) => journalWindowsSetupUrl(JOURNAL_WIN_ARM64, version)),
-    catalogueJournalVersion(),
-    releasePointerVersion(LINUX_APP_LATEST_URL),
+    catalogueVersions(),
     latestAndroidFacts(),
   ]);
 
@@ -382,8 +379,8 @@ async function downloadIndexSlots(localeCtx) {
   fill("journal-windows-arm64-size", sizeCell(winJournalArm?.size, localeCtx));
   fill("journal-windows-arm64-check", fingerprintCell("sha256", await windowsJournalSetupDigest(JOURNAL_WIN_ARM64, winJournalArm?.version)));
 
-  fill("journal-linux-version", linuxJournal);
-  fill("linux-version", linuxApp);
+  fill("journal-linux-version", linux?.journal);
+  fill("linux-version", linux?.desktop);
 
   fill("android-version", plainVersion(android?.version));
   fill("android-size", sizeCell(android?.size, localeCtx));
