@@ -216,7 +216,7 @@ site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 로고, �
 
 site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 로고의 고리(텍스트가 아니라 그래픽이므로 텍스트 대비 규칙이 적용되지 않음), 장식 전용
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = Comfortaa Bold로 쓴 { $slot-2 }{ $slot-3 }{ $slot-4 } 위에 { $slot-1 } 로고를 세로로 배치한 조합이에요. 시스템의 첫 번째 로고 조합이며 의류, 스티커, 인쇄에 써요. 모든 표면에서 풀 컬러를 쓰세요. 로고는 로고타입이므로 크림색 { $slot-5 } 밝은 배경에서도 브랜드 주황색을 그대로 써요. 어두운 의류에는 흰색을 쓰세요. 빛살과 URL은 함께 두세요. 자르지 마세요.
+site.brand.thesolstonelogostackedoversolstoneapp.v3 = Comfortaa Bold로 쓴 { $slot-2 }{ $slot-3 }{ $slot-4 } 위에 { $slot-1 } 로고를 세로로 배치한 조합이에요. 시스템의 첫 번째 로고 조합이며 의류, 스티커, 인쇄에 써요. 모든 표면에서 풀 컬러를 쓰세요. 크림색 { $slot-5 } 밝은 배경에서도 브랜드 주황색을 그대로 써요. 어두운 의류에는 흰색을 쓰세요. 빛살과 URL은 함께 두세요. 자르지 마세요.
 
 site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 팔레트예요. { $slot-2 } wordmark도 같은 금색과 주황색을 써요.
 
