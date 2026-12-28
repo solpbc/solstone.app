@@ -4628,6 +4628,7 @@ site.worker.mb = { $size } Mo
 
 site.worker.sizelead = { $size }, et
 site.chrome.english.notice = la politique de confidentialité, ainsi que les étapes du contrat dans le portail des services, sont en anglais. si tu as des questions, pose-les sur support.solstone.app.
+site.chrome.english.notice.privacyonly = la politique de confidentialité est en anglais. si tu as des questions, pose-les sur support.solstone.app.
 
 site.chrome.language = langue
 

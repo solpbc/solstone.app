@@ -4629,6 +4629,7 @@ site.worker.mb = { $size } MB
 site.worker.sizelead = { $size }, మరియు
 
 site.chrome.english.notice = గోప్యతా విధానం, అలాగే సేవల పోర్టల్‌లోని ఒప్పంద దశలు ఇంగ్లీష్‌లో ఉన్నాయి. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.
+site.chrome.english.notice.somesteps = గోప్యతా విధానం, అలాగే సేవల పోర్టల్‌లోని కొన్ని దశలు ఇంగ్లీష్‌లో ఉన్నాయి. మీకు ప్రశ్నలు ఉంటే, support.solstone.app లో అడగండి.
 
 site.chrome.language = భాష
 

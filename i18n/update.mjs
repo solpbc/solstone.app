@@ -9,7 +9,14 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { checkPolicy, handleRules } from './handles.mjs';
-import { contractLocales, termsLocales, withdrawalLocales } from './terms.mjs';
+import {
+  contractLocales,
+  SITE_PRIVACY_ONLY_NOTICE,
+  SITE_SOME_STEPS_NOTICE,
+  siteNoticeLocales,
+  termsLocales,
+  withdrawalLocales,
+} from './terms.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const generated = join(root, 'generated');
@@ -85,12 +92,26 @@ function regenerate(channel = null) {
       console.warn(`${locale} has ${have} of ${need} withdrawal messages: that step will be English.`);
     }
     const { cancel, checkout, renewal } = contractLocales(ir, terms.complete, withdrawal.complete);
+    const siteNotices = siteNoticeLocales(ir, {
+      terms: terms.complete,
+      withdrawal: withdrawal.complete,
+      cancel,
+      checkout,
+    });
+    for (const locale of siteNotices.missingPrivacyOnly) {
+      console.warn(`${locale} has every portal contract step translated but lacks ${SITE_PRIVACY_ONLY_NOTICE}.`);
+    }
+    for (const locale of siteNotices.missingSomeSteps) {
+      console.warn(`${locale} has translated portal contract steps but lacks ${SITE_SOME_STEPS_NOTICE}.`);
+    }
     writeFileSync(join(next, 'terms-locales.mjs'),
       `export const TERMS_LOCALES = Object.freeze(${JSON.stringify(terms.complete)});\n`
       + `export const WITHDRAWAL_LOCALES = Object.freeze(${JSON.stringify(withdrawal.complete)});\n`
       + `export const CANCEL_LOCALES = Object.freeze(${JSON.stringify(cancel)});\n`
       + `export const CHECKOUT_LOCALES = Object.freeze(${JSON.stringify(checkout)});\n`
-      + `export const RENEWAL_LOCALES = Object.freeze(${JSON.stringify(renewal)});\n`);
+      + `export const RENEWAL_LOCALES = Object.freeze(${JSON.stringify(renewal)});\n`
+      + `export const SITE_PRIVACY_ONLY_LOCALES = Object.freeze(${JSON.stringify(siteNotices.privacyOnly)});\n`
+      + `export const SITE_SOME_STEPS_LOCALES = Object.freeze(${JSON.stringify(siteNotices.someSteps)});\n`);
     if (targetChannel === 'production') writeFileSync(labels, handleRules(ir, pin.bundles.account));
     const previous = join(staging, 'previous');
     if (existsSync(generated)) renameSync(generated, previous);

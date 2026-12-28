@@ -1,9 +1,30 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { RENEWAL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../i18n/generated/terms-locales.mjs';
+import {
+  CANCEL_LOCALES,
+  CHECKOUT_LOCALES,
+  RENEWAL_LOCALES,
+  SITE_PRIVACY_ONLY_LOCALES,
+  SITE_SOME_STEPS_LOCALES,
+  TERMS_LOCALES,
+  WITHDRAWAL_LOCALES,
+} from '../i18n/generated/terms-locales.mjs';
 import { messages, rowsFtl } from '../i18n/rows.mjs';
-import { cancelMessages, checkoutMessages, contractLocales, renewalMessages, TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
+import {
+  cancelMessages,
+  checkoutMessages,
+  contractLocales,
+  renewalMessages,
+  SITE_PRIVACY_ONLY_NOTICE,
+  SITE_SOME_STEPS_NOTICE,
+  siteNoticeLocales,
+  TERMS_NOTICE,
+  WITHDRAWAL_NOTICE,
+  termsFtl,
+  termsLocales,
+  withdrawalLocales,
+} from '../i18n/terms.mjs';
 import { noticeId, STRIPE_LOCALES } from '../i18n/contracts.mjs';
 import { PACKAGED_LOCALES, renewalLocaleForStripe, SOURCE_LOCALE, withRequestLocale } from '../i18n/account.mjs';
 import { renderCoolingOffNotice, renderRulesReminder } from '../account/src/renewal-notices.js';
@@ -246,4 +267,70 @@ test('the expanded Checkout disclosures fit Stripe even when only the quoted but
       assert.doesNotMatch(text, /\{\{/);
     }
   });
+});
+
+test('siteNoticeLocales derives website notice tiers, excludes source_locale, and handles absent notice rows independently', () => {
+  const ir = {
+    source_locale: 'en-US',
+    messages: [
+      { id: SITE_PRIVACY_ONLY_NOTICE, translations: ['en-US', 'D'].map((locale) => ({ locale })) },
+      { id: SITE_SOME_STEPS_NOTICE, translations: ['en-US', 'A', 'B', 'C', 'D', 'X'].map((locale) => ({ locale })) },
+    ],
+  };
+  const steps = {
+    terms: ['en-US', 'A', 'B', 'C', 'D', 'E'],
+    withdrawal: ['en-US', 'A', 'C', 'D', 'E', 'X'],
+    cancel: ['en-US', 'C', 'D'],
+    checkout: ['en-US', 'C', 'D'],
+  };
+  assert.deepEqual(siteNoticeLocales(ir, steps), {
+    privacyOnly: ['D'],
+    someSteps: ['A', 'C'],
+    missingPrivacyOnly: ['C'],
+    missingSomeSteps: ['E'],
+  });
+
+  // Omitting privacyonly alone from the IR still populates someSteps and missingPrivacyOnly.
+  const withoutPrivacyOnly = {
+    source_locale: 'en-US',
+    messages: ir.messages.filter(({ id }) => id !== SITE_PRIVACY_ONLY_NOTICE),
+  };
+  assert.deepEqual(siteNoticeLocales(withoutPrivacyOnly, steps), {
+    privacyOnly: [],
+    someSteps: ['A', 'C', 'D'],
+    missingPrivacyOnly: ['C', 'D'],
+    missingSomeSteps: ['E'],
+  });
+
+  // Omitting somesteps alone from the IR still populates privacyOnly and missingSomeSteps.
+  const withoutSomeSteps = {
+    source_locale: 'en-US',
+    messages: ir.messages.filter(({ id }) => id !== SITE_SOME_STEPS_NOTICE),
+  };
+  assert.deepEqual(siteNoticeLocales(withoutSomeSteps, steps), {
+    privacyOnly: ['D'],
+    someSteps: [],
+    missingPrivacyOnly: ['C'],
+    missingSomeSteps: ['A', 'E'],
+  });
+});
+
+test('website notice tier lists in terms-locales.mjs match the catalog on disk and live contract steps', () => {
+  const translations = new URL('../i18n/catalog/translations/', import.meta.url);
+  const localesWith = (id) => new Set(
+    readdirSync(translations).filter((locale) => readdirSync(new URL(`${locale}/`, translations))
+      .some((file) => messages(readFileSync(new URL(`${locale}/${file}`, translations), 'utf8')).has(id))),
+  );
+  const onDiskPrivacyOnly = localesWith(SITE_PRIVACY_ONLY_NOTICE);
+  const onDiskSomeSteps = localesWith(SITE_SOME_STEPS_NOTICE);
+  const expectedPrivacyOnly = TERMS_LOCALES
+    .filter((loc) => WITHDRAWAL_LOCALES.includes(loc) && CANCEL_LOCALES.includes(loc)
+      && CHECKOUT_LOCALES.includes(loc) && onDiskPrivacyOnly.has(loc))
+    .sort();
+  const expectedSomeSteps = TERMS_LOCALES
+    .filter((loc) => (WITHDRAWAL_LOCALES.includes(loc) || CANCEL_LOCALES.includes(loc) || CHECKOUT_LOCALES.includes(loc))
+      && !expectedPrivacyOnly.includes(loc) && onDiskSomeSteps.has(loc))
+    .sort();
+  assert.deepEqual([...SITE_PRIVACY_ONLY_LOCALES], expectedPrivacyOnly);
+  assert.deepEqual([...SITE_SOME_STEPS_LOCALES], expectedSomeSteps);
 });

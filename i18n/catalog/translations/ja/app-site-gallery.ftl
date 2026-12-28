@@ -560,6 +560,7 @@ site.chrome.download = ダウンロード
 site.chrome.earlydaysonamaconwindows = { $slot-1 }まだ初期の段階です。{ $slot-2 }macでも、{ $slot-3 }でも、スマートフォンでも、{ $slot-4 }はほかのアプリと同じようにインストールできます。{ $slot-5 }では、セットアップにターミナルでの手順が1つあります。粗削りなところもあります。見つけたら、{ $slot-6 }お知らせください{ $slot-7 }。
 
 site.chrome.english.notice = プライバシーポリシーと、サービスポータルでの契約に関する手続きは、英語です。質問があれば、support.solstone.appからお問い合わせください。
+site.chrome.english.notice.privacyonly = プライバシーポリシーは、英語で書かれています。質問があれば、support.solstone.appからお問い合わせください。
 
 site.chrome.footer = フッター
 

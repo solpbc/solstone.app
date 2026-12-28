@@ -561,6 +561,7 @@ site.chrome.download = 다운로드
 site.chrome.earlydaysonamaconwindows = { $slot-1 }초기 단계예요.{ $slot-2 } mac과 { $slot-3 }, 그리고 휴대전화에는 { $slot-4 }을 여느 앱처럼 설치해요. { $slot-5 }에서는 설정할 때 터미널에서 한 단계를 거쳐요. 거친 부분이 몇 군데 있을 거예요. 발견하면 { $slot-6 }알려 주세요{ $slot-7 }.
 
 site.chrome.english.notice = 개인정보 처리방침과 서비스 포털의 계약 단계는 영어로 되어 있어요. 궁금한 점이 있으면 support.solstone.app에서 문의하세요.
+site.chrome.english.notice.privacyonly = 개인정보 처리방침은 영어로 되어 있어요. 궁금한 점이 있으면 support.solstone.app에서 문의하세요.
 
 site.chrome.footer = 바닥글
 

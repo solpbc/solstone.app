@@ -4629,6 +4629,7 @@ site.worker.mb = { $size } MB
 site.worker.sizelead = { $size }, e
 
 site.chrome.english.notice = l'informativa sulla privacy, e i passaggi del contratto nel portale dei servizi, sono in inglese. se hai domande, chiedi su support.solstone.app.
+site.chrome.english.notice.privacyonly = l'informativa sulla privacy è in inglese. se hai domande, chiedi su support.solstone.app.
 
 site.chrome.language = lingua
 

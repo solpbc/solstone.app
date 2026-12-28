@@ -238,3 +238,41 @@ export function contractLocales({ messages }, terms, withdrawal) {
   }
   return { cancel, checkout, renewal };
 }
+
+export const SITE_PRIVACY_ONLY_NOTICE = 'site.chrome.english.notice.privacyonly';
+export const SITE_SOME_STEPS_NOTICE = 'site.chrome.english.notice.somesteps';
+
+export function siteNoticeLocales({ source_locale: source, messages: all }, { terms, withdrawal, cancel, checkout }) {
+  const translated = (id) => new Set(
+    (all.find((row) => row.id === id)?.translations ?? [])
+      .map(({ locale }) => locale)
+      .filter((locale) => locale !== source),
+  );
+  const hasPrivacyOnly = translated(SITE_PRIVACY_ONLY_NOTICE);
+  const hasSomeSteps = translated(SITE_SOME_STEPS_NOTICE);
+  const withdrawalSet = new Set(withdrawal);
+  const cancelSet = new Set(cancel);
+  const checkoutSet = new Set(checkout);
+  const privacyOnly = [];
+  const someSteps = [];
+  const missingPrivacyOnly = [];
+  const missingSomeSteps = [];
+  for (const locale of [...new Set(terms)].sort()) {
+    if (locale === source) continue;
+    const w = withdrawalSet.has(locale);
+    const c = cancelSet.has(locale);
+    const p = checkoutSet.has(locale);
+    if (w && c && p) {
+      if (hasPrivacyOnly.has(locale)) {
+        privacyOnly.push(locale);
+      } else {
+        missingPrivacyOnly.push(locale);
+        if (hasSomeSteps.has(locale)) someSteps.push(locale);
+      }
+    } else if (w || c || p) {
+      if (hasSomeSteps.has(locale)) someSteps.push(locale);
+      else missingSomeSteps.push(locale);
+    }
+  }
+  return { privacyOnly, someSteps, missingPrivacyOnly, missingSomeSteps };
+}

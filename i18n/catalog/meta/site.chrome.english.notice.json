@@ -1,6 +1,6 @@
 {
   "description": "One-line notice shown only in non-English locales in the solstone.app marketing site footer.",
-  "context": "Marketing site footer before </footer>, rendered only when locale is not en-US. Covers the English privacy policy and services portal contract steps without billing words. Do not summarize any term; keep support.solstone.app verbatim.",
+  "context": "Marketing site footer before </footer>, rendered only when locale is not en-US and neither site.chrome.english.notice.privacyonly nor site.chrome.english.notice.somesteps applies. Covers the English privacy policy and services portal contract steps without billing words. Do not summarize any term; keep support.solstone.app verbatim.",
   "surfaces": [
     "website"
   ],

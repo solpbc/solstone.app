@@ -3333,6 +3333,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.chrome.english.notice.privacyonly": {
+    resourceKey: "m736974652e6368726f6d652e656e676c6973682e6e6f746963652e707269766163796f6e6c79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.chrome.english.notice.somesteps": {
+    resourceKey: "m736974652e6368726f6d652e656e676c6973682e6e6f746963652e736f6d657374657073",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.chrome.footer": {
     resourceKey: "m736974652e6368726f6d652e666f6f746572",
     formatIntent: "text",

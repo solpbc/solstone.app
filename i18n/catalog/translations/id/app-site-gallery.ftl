@@ -557,6 +557,7 @@ site.chrome.download = unduh
 site.chrome.earlydaysonamaconwindows = { $slot-1 }masih tahap awal.{ $slot-2 } di mac, di { $slot-3 }, dan di ponsel, { $slot-4 } diinstal seperti aplikasi lainnya. di { $slot-5 }, penyiapan memerlukan satu langkah di terminal. wajar jika masih ada beberapa kekurangan kecil, dan { $slot-6 }beri tahu kami{ $slot-7 } jika Anda menemukannya.
 
 site.chrome.english.notice = Kebijakan Privasi, serta langkah kontrak di portal layanan, menggunakan bahasa Inggris. jika ada pertanyaan, tanyakan di support.solstone.app.
+site.chrome.english.notice.privacyonly = Kebijakan Privasi menggunakan bahasa Inggris. jika ada pertanyaan, tanyakan di support.solstone.app.
 
 site.chrome.footer = bagian bawah
 

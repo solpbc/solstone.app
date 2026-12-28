@@ -1,5 +1,6 @@
 import { negotiateAcceptLanguage, render } from './generated/esm/website/api.mjs';
 import { CATALOGS } from './generated/esm/website/catalogs.mjs';
+import { SITE_PRIVACY_ONLY_LOCALES, SITE_SOME_STEPS_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.keys(CATALOGS);
@@ -197,6 +198,15 @@ export function escapeJsString(text) {
   return JSON.stringify(String(text)).slice(1, -1).replace(/'/g, "\\'").replace(/</g, '\\x3C');
 }
 
+export function websiteEnglishNoticeId(
+  targetLocale = defaultLocale,
+  { privacyOnly = SITE_PRIVACY_ONLY_LOCALES, someSteps = SITE_SOME_STEPS_LOCALES } = {},
+) {
+  if (privacyOnly.includes(targetLocale)) return 'site.chrome.english.notice.privacyonly';
+  if (someSteps.includes(targetLocale)) return 'site.chrome.english.notice.somesteps';
+  return 'site.chrome.english.notice';
+}
+
 export function websiteTemplate(source, message = websiteText, activeLocale = defaultLocale) {
   const resolveToken = (rawId, rawArgs) => {
     if (!rawArgs) return websiteTemplate(message(rawId), message, activeLocale);
@@ -217,7 +227,7 @@ export function websiteTemplate(source, message = websiteText, activeLocale = de
       rendered = rendered.replace('<html lang="en">', `<html lang="${escapeHtml(activeLocale)}">`);
     }
     if (rendered.includes('</footer>') && !rendered.includes('footer-english-notice')) {
-      const notice = escapeHtml(message('site.chrome.english.notice'));
+      const notice = escapeHtml(message(websiteEnglishNoticeId(activeLocale)));
       const noticeHtml = `<p class="footer-english-notice">${notice}</p>`;
       const footerStart = rendered.lastIndexOf('<footer class="site-footer">');
       const footerEnd = footerStart !== -1 ? rendered.indexOf('</footer>', footerStart) : -1;

@@ -4628,6 +4628,7 @@ site.features.agentrecordalt = die Agenten-Aktivitätsseite des Journals mit der
 
 site.features.agentrecordcap = jede Anfrage eines verbundenen Agenten wird mit ihrem Ausgang protokolliert.
 site.chrome.english.notice = die Datenschutzerklärung und die Vertragsschritte im Diensteportal sind auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.
+site.chrome.english.notice.privacyonly = die Datenschutzerklärung ist auf Englisch. wenn du Fragen hast, frag unter support.solstone.app.
 
 site.chrome.language = Sprache
 

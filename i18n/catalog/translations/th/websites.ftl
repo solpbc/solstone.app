@@ -4628,6 +4628,7 @@ site.features.agentrecordalt = หน้ากิจกรรมเอเจน�
 
 site.features.agentrecordcap = ทุกคำขอจากเอเจนต์ที่เชื่อมต่อมีบันทึกไว้ว่าจบอย่างไร
 site.chrome.english.notice = นโยบายความเป็นส่วนตัว และขั้นตอนสัญญาในหน้าบริการเป็นภาษาอังกฤษ หากคุณมีคำถาม ถามได้ที่ support.solstone.app
+site.chrome.english.notice.privacyonly = นโยบายความเป็นส่วนตัวเป็นภาษาอังกฤษ หากคุณมีคำถาม ถามได้ที่ support.solstone.app
 
 site.chrome.language = ภาษา
 
