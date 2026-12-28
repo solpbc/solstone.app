@@ -1,6 +1,6 @@
 site.blog.current = सध्याच्या सूचना शोधत आहात का?
 
-site.branddayground.abrowserdrawsthemidnightshoweras = ब्राउझर मध्यरात्रीचा उल्कावर्षाव स्थिर रेषांसारखा दाखवतो. हे बटण Apple डिव्हाइसवरील { $slot-1 } ॲप्सप्रमाणे ते पट्टे हलताना दाखवते.
+site.branddayground.abrowserdrawsthemidnightshoweras = ब्राउझर मध्यरात्रीचा उल्कावर्षाव स्थिर रेषांसारखा दाखवतो. हे बटण apple डिव्हाइसवरील { $slot-1 } ॲप्सप्रमाणे त्या रेषा हलताना दाखवते.
 
 site.branddayground.appearance = दिसणे
 
@@ -18,7 +18,7 @@ site.branddayground.dusk = संध्याकाळ
 
 site.branddayground.foragents = एजंटसाठी
 
-site.branddayground.light = उजेड
+site.branddayground.light = लाइट
 
 site.branddayground.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे. { $slot-2 } हा { $slot-3 } चा ट्रेडमार्क आहे. { $slot-4 } आणि { $slot-5 } चे लोगो { $slot-6 }solpbc.org/brands{ $slot-7 } वर आहेत.
 
@@ -48,11 +48,11 @@ site.branddayground.theplaygroundrunsthesameengineas = सरावाचा ह
 
 site.branddayground.thespec = तपशील
 
-site.branddayground.thewatchhasnolightmodeso = वॉचवर उजेडाचा मोड नाही, त्यामुळे ते गडद ओळ दाखवते.
+site.branddayground.thewatchhasnolightmodeso = वॉचवर लाइट मोड नाही, त्यामुळे ते गडद ओळ दाखवते.
 
 site.branddayground.timeofday = दिवसाची वेळ
 
-site.branddayground.tryitdragthroughadayswitch = करून पहा. दिवसभर ड्रॅग करा, स्क्रीन बदला, उजेड आणि गडद मोड बदला, ठिकाण आणि तारीख निवडा.
+site.branddayground.tryitdragthroughadayswitch = करून पहा. ड्रॅग करून दिवसभरात पुढे-मागे जा, स्क्रीन बदला, लाइट आणि गडद मोड बदला, ठिकाण आणि तारीख निवडा.
 
 site.branddayground.usingthedayground = dayground कसे वापरावे
 
@@ -62,7 +62,7 @@ site.branddayground.watchtheshower = उल्कावर्षाव पहा
 
 site.branddayground.web = वेब
 
-site.branddayground.workedoutonyourdevicefromits = तुमच्या डिव्हाइसच्या टाइम झोनवरून तिथेच मोजले जाते. कुठेही काहीही पाठवले गेले नाही.
+site.branddayground.workedoutonyourdevicefromits = तुमच्या डिव्हाइसवरच, त्याच्या टाइम झोनवरून ठरवलेले. कुठेही काहीही पाठवले गेले नाही.
 
 site.brandlogo.acrosstenrepeatsthelogobecomes330 = दहा वेळा पुनरावृत्ती केल्यावर, लोगो { $slot-1 }330° किरणांची लय{ $slot-2 } बनतो, ज्यामध्ये { $slot-3 }30° मोकळी जागा{ $slot-4 } असते.
 
@@ -128,7 +128,7 @@ site.brandlogo.greensitsat12ofthe = लाल ते निळा अंतर�
 
 site.brandlogo.greensitsat34ofthe = लाल ते निळा अंतराच्या { $slot-1 }3/4{ $slot-2 } भागावर हिरवा असतो.
 
-site.brandlogo.identitybyrepetitionnoindependentlydrawncopies = पुनरावृत्तीतून ओळख · वेगवेगळ्या हाताने काढलेल्या कॉपी नाहीत
+site.brandlogo.identitybyrepetitionnoindependentlydrawncopies = पुनरावृत्तीतून ओळख · स्वतंत्रपणे काढलेल्या कॉपी नाहीत
 
 site.brandlogo.inner27452 = आतील · 27/4 − √5/2
 
@@ -214,7 +214,7 @@ site.brandlogo.n9rotations = + 9 फिरवण्या
 
 site.brandlogo.onecenter = एकच केंद्र.
 
-site.brandlogo.onehalfofonepercentofthe = 27 एककांच्या व्याप्तीपैकी अर्धा टक्का आणि मुद्दाम तसेच बनवल्याप्रमाणे टोकाच्या त्रिज्येच्या एक टक्का.
+site.brandlogo.onehalfofonepercentofthe = 27 एककांच्या व्याप्तीच्या अर्धा टक्का आणि टोकाच्या त्रिज्येच्या एक टक्का. हे मुद्दाम तसेच बनवले आहे.
 
 site.brandlogo.oneirrationalunitmovesthroughtheradii = एक अपरिमेय एकक त्रिज्यांमधून पुढे जाते आणि नंतर नाहीसे होते.
 
@@ -304,7 +304,7 @@ site.brandlogo.tenrays = दहा किरण
 
 site.brandlogo.tenrepeatedrays = दहा पुनरावृत्ती केलेले किरण
 
-site.brandlogo.theadjustmentissmallenoughtopreserve = हा बदल बाह्यरेषा जतन करण्याइतका लहान आहे आणि किरण पाकळ्यांसारखे दिसू नयेत इतका पुरेसा मोठा आहे.
+site.brandlogo.theadjustmentissmallenoughtopreserve = हा बदल बाह्यरेषा जतन करण्याइतका लहान आहे आणि किरण पाकळ्यांसारखे दिसू नयेत इतका मोठा आहे.
 
 site.brandlogo.theairbetweenrayandring = किरण आणि रिंगमधील मोकळी जागा
 
@@ -316,7 +316,7 @@ site.brandlogo.theanchorsstayfixedthesideslean = मुख्य बिंदू
 
 site.brandlogo.thecompletelogo = संपूर्ण लोगो
 
-site.brandlogo.thecontroltargetis27100the = नियंत्रण बिंदूचे उद्दिष्ट { $slot-1 }27/100{ $slot-2 } आहे; दिसणारा मध्यबिंदू त्याच्या निम्मा सरकतो.
+site.brandlogo.thecontroltargetis27100the = नियंत्रण बिंदूचे उद्दिष्ट { $slot-1 }27/100{ $slot-2 } आहे; दिसणारा मध्यबिंदू त्याच्या निम्मे अंतर सरकतो.
 
 site.brandlogo.thedistinctringcenterline = वेगळ्या रिंगची मध्यरेषा
 
@@ -366,17 +366,17 @@ site.brandlogo.visiblebowtarget = दिसणारे वक्राचे �
 
 site.brandlogo.w512 = w = √5 − 1/2
 
-site.brandsystem.abuiltaccentispartofhow = { $slot-1 }बांधलेला उठावदार भाग{ $slot-2 } वस्तूच्या रचनेचाच भाग असतो: पाइप केलेली कडा, पट्टी, पट्ट्याची खोबण, जोडकापड किंवा पानाची कडा. लोगो त्यावर कधीही बसत नाही.
+site.brandsystem.abuiltaccentispartofhow = { $slot-1 }बांधणीतला उठावदार भाग{ $slot-2 } वस्तूच्या रचनेचाच भाग असतो: पाइप केलेली कडा, पट्टी, पट्ट्याची खोबण, जोडकापड किंवा पानाची कडा. लोगो त्यावर कधीही बसत नाही.
 
 site.brandsystem.amemoryyouragentscanworkfrom = अशी स्मृती जिच्या आधारे तुमचे एजंट काम करू शकतात.
 
 site.brandsystem.anobject = एखादी वस्तू
 
-site.brandsystem.anobjectisagroundonelogo = एका वस्तूमध्ये एक पार्श्वभूमीचा रंग, एक लोगो, जास्तीत जास्त एक आकृती आणि जास्तीत जास्त एक बांधलेला उठावदार भाग असतो, तेही जास्तीत जास्त दोन रंगांमध्ये.
+site.brandsystem.anobjectisagroundonelogo = एका वस्तूमध्ये एक पार्श्वभूमीचा रंग, एक लोगो, जास्तीत जास्त एक आकृती आणि जास्तीत जास्त एक बांधणीतला उठावदार भाग असतो, तेही जास्तीत जास्त दोन रंगांमध्ये.
 
 site.brandsystem.anobjectusesoneortwocolors = एखादी वस्तू पार्श्वभूमीव्यतिरिक्त एक किंवा दोन रंग वापरते. लोगोचे स्वतःचे सोनेरी आणि नारिंगी रंग लोगोचाच भाग आहेत, त्यामुळे ते या दोन रंगांमध्ये मोजले जात नाहीत. एकाच रंगातील लोगो (शाई, टोन किंवा फॉइल) या दोनपैकी एक रंग घेतो.
 
-site.brandsystem.asyoulookattheobjectthe = तुम्ही वस्तूकडे पाहता तेव्हा सूर्योदयाला लोगो वरच्या डाव्या बाजूने येतो आणि सूर्यास्ताला खालच्या उजव्या बाजूने मावळतो. तो मोठा असतो आणि कडेने कापला जातो, आणि तोच वस्तूचा एकमेव लोगो व एकमेव आकृती असतो.
+site.brandsystem.asyoulookattheobjectthe = वस्तूकडे पाहणाऱ्याच्या दृष्टीने, सूर्योदयाला लोगो वरच्या डाव्या बाजूने येतो आणि सूर्यास्ताला खालच्या उजव्या बाजूने मावळतो. तो मोठा असतो आणि कडेने कापला जातो, आणि तोच वस्तूचा एकमेव लोगो आणि एकमेव आकृती असतो.
 
 site.brandsystem.atimeofday = दिवसाची एक वेळ
 
@@ -396,11 +396,11 @@ site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-
 
 site.brandsystem.eveningthelogogoesdownatthe = संध्याकाळ: लोगो खालच्या उजव्या बाजूने मावळतो
 
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = लोगोव्यतिरिक्त { $slot-1 } ज्या गोष्टींनी काढले जाते त्या सर्व येथे आहेत: काही संख्या, मर्यादित रंगसंगती, एकच रेषेची जाडी, एक आकृती, एक नक्षीचे क्षेत्र आणि प्रत्येक वस्तूसाठी एक नियम. बहुतेक भाग लोगोच्याच भूमितीमधून येतात; आकृती डेन्व्हरच्या आकाशावरून घेतली आहे.
+site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = लोगोव्यतिरिक्त { $slot-1 } रेखाटताना वापरले जाणारे सर्व काही येथे आहे: काही संख्या, मर्यादित रंगसंगती, रेषेची एकच जाडी, एक आकृती, एक नक्षीचे क्षेत्र आणि प्रत्येक वस्तूसाठी एक नियम. बहुतेक भाग लोगोच्याच भूमितीमधून येतात; आकृती डेन्व्हरच्या आकाशावरून घेतली आहे.
 
 site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }लहान शीर्षक ओळ{ $slot-2 } · Inter Bold, 13 px, नारिंगी शाई, एका छोट्या नारिंगी रेषेनंतर. अक्षरांमध्ये अतिरिक्त अंतर नाही.
 
-site.brandsystem.fromtilecreamforadebossor = tile cream मधून, दबलेल्या ठशासाठी किंवा टोनमधील पोतासाठी. टोन हा पार्श्वभूमीतच मोजला जातो.
+site.brandsystem.fromtilecreamforadebossor = tile cream पासून तयार केलेले, दबलेल्या ठशासाठी किंवा टोनमधील पोतासाठी. टोन हा पार्श्वभूमीतच मोजला जातो.
 
 site.brandsystem.grounds = पार्श्वभूमीचे रंग
 
@@ -436,33 +436,33 @@ site.brandsystem.morningthelogocomesinatthe = सकाळ: लोगो वर�
 
 site.brandsystem.numbers = संख्या
 
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }वस्तूवर,{ $slot-2 } रेषा टोकांपासून सुमारे 3 mm पुढे थांबतात; प्रत्यक्ष वस्तूवर ही सुरुवात म्हणून तुम्ही अंतर जुळवून घेऊ शकता. जागा बनवण्यासाठी कोणत्याही नक्षीमधून काहीही कापून काढले जात नाही.
+site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }वस्तूवर,{ $slot-2 } रेषा टोकांपासून सुमारे 3 mm पुढे थांबतात; हे सुरुवातीचे माप आहे, जे तुम्ही प्रत्यक्ष वस्तूवर जुळवून घेता. जागा बनवण्यासाठी कोणत्याही नक्षीमधून काहीही कापून काढले जात नाही.
 
-site.brandsystem.onanobjectthesolarinstrumentclose = वस्तूवर: सौर उपकरण जवळून, त्याच्या रेषा लोगोच्या टोकांपलीकडे थोड्याच थांबणाऱ्या
+site.brandsystem.onanobjectthesolarinstrumentclose = वस्तूवर: सौर उपकरण जवळून, त्याच्या रेषा लोगोच्या टोकांच्या थोडेसे पुढे थांबलेल्या
 
-site.brandsystem.onanobjectthewordcomesfrom = वस्तूवर हा शब्द दोन लोगोच्या जुळण्यांपैकी एकातून बाह्यरेषांप्रमाणे येतो, तो कधीही फॉन्टमध्ये टाइप केला जात नाही. तो नेहमी छोट्या इंग्रजी अक्षरांमध्ये असतो, आणि त्यासोबत कधीही टॅगलाइन किंवा दुसरा फॉन्ट नसतो. कोणती जुळणी कुठे जाते आणि त्या फाइल { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
+site.brandsystem.onanobjectthewordcomesfrom = वस्तूवर हा शब्द लोगोच्या दोन जुळण्यांपैकी एकीतून बाह्यरेषांप्रमाणे येतो, तो कधीही फॉन्टमध्ये टाइप केला जात नाही. तो नेहमी छोट्या इंग्रजी अक्षरांमध्ये असतो, आणि त्यासोबत कधीही टॅगलाइन किंवा दुसरा फॉन्ट नसतो. कोणती जुळणी कुठे जाते याची माहिती आणि त्या फाइल { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
 
 site.brandsystem.onascreenkeeponeringradius = { $slot-1 }स्क्रीनवर,{ $slot-2 } लोगोच्या टोकांपासून रिंगच्या एका त्रिज्येइतकी मोकळी जागा ठेवा. त्यामध्ये फक्त पार्श्वभूमीचा रंग येतो.
 
 site.brandsystem.onascreenthelogocrossesthe = स्क्रीनवर लोगो दिवसभर स्क्रीन ओलांडून जातो. त्यालाच { $slot-1 }dayground{ $slot-2 } म्हणतात. छापील किंवा बनवलेली वस्तू त्यातील एकच क्षण निवडते.
 
-site.brandsystem.onascreenthelogowitha = स्क्रीनवर: लोगो आणि त्याच्या टोकांपलीकडे रिंगच्या एका त्रिज्येवर तुटक वर्तुळ
+site.brandsystem.onascreenthelogowitha = स्क्रीनवर: लोगो आणि त्याच्या टोकांपलीकडे रिंगच्या एका त्रिज्येइतक्या अंतरावर तुटक वर्तुळ
 
 site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }प्रत्येक वस्तूवर एकच लोगो.{ $slot-2 } त्याचा आकार आणि जागा प्रत्यक्ष वस्तूवर डोळ्यांनी पाहून ठरवले जातात.
 
-site.brandsystem.onscreenthehairlineisinkat = स्क्रीनवर बारीक रेषा क्रीमवर 30% शाईच्या रंगात, शाईवर 28% क्रीमच्या रंगात किंवा पूर्ण सोनेरी रंगात असते, आणि ती कधीही 1 px पेक्षा पातळ नसते. छपाईत ती एकच घट्ट रंग बनते, आणि छपाईची पद्धत परवानगी देईल त्यापेक्षा कधीही पातळ नसते.
+site.brandsystem.onscreenthehairlineisinkat = स्क्रीनवर बारीक रेषा क्रीमवर 30% शाईच्या रंगात, शाईवर 28% क्रीमच्या रंगात किंवा पूर्ण सोनेरी रंगात असते, आणि ती कधीही 1 px पेक्षा पातळ नसते. छपाईत ती एकाच सॉलिड रंगात येते, आणि छपाईची पद्धत परवानगी देईल त्यापेक्षा कधीही पातळ नसते.
 
-site.brandsystem.ontheoutsideofanobjectthe = वस्तूच्या बाहेरील भागावर नक्षीचे क्षेत्र फक्त बाह्यरेषांमध्ये असते, ज्याला आम्ही बाह्यरेषा स्तर म्हणतो. आत, अस्तर, शेवटचे पान किंवा रंगवलेल्या कडेवर ते कोणत्याही प्रमाणात रंग घेऊ शकते: पातळ समभुज चौकोनांवर सोनेरी आणि रुंद चौकोनांवर नारिंगी.
+site.brandsystem.ontheoutsideofanobjectthe = वस्तूच्या बाहेरील भागावर नक्षीचे क्षेत्र फक्त बाह्यरेषांमध्ये असते, ज्याला आम्ही बाह्यरेषा पातळी म्हणतो. आत, अस्तरावर, पहिल्या-शेवटच्या पानांवर किंवा रंगवलेल्या कडेवर ते कोणत्याही प्रमाणात रंग घेऊ शकते: पातळ समभुज चौकोनांवर सोनेरी आणि रुंद चौकोनांवर नारिंगी.
 
 site.brandsystem.outsideconstructiondose = बाहेर: बाह्यरेषा
 
-site.brandsystem.physicalthingsstartonalightground = प्रत्यक्ष वस्तूंची सुरुवात फिकट पार्श्वभूमीवरून होते, आणि कागद किंवा साहित्य योग्य असेल तेव्हा शाईचा रंग असतो. कॉपी करण्यासाठी हेक्स मूल्ये { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
+site.brandsystem.physicalthingsstartonalightground = प्रत्यक्ष वस्तूंची सुरुवात फिकट पार्श्वभूमीवरून होते, आणि कागदाला किंवा साहित्याला साजेशी असेल तेव्हा शाईची पार्श्वभूमीही वापरली जाते. कॉपी करण्यासाठी हेक्स मूल्ये { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
 
-site.brandsystem.retiredandnotusedonanythingnew = बंद केलेले आणि कोणत्याही नवीन कामात न वापरलेले: जाळी, टाइल्स, रोझेट, पंखा, समकेंद्री रिंग्ज आणि प्रत्येक कापून काढलेला भाग.
+site.brandsystem.retiredandnotusedonanythingnew = बाद केलेले, आता कोणत्याही नवीन गोष्टीत वापरले जात नाहीत: जाळी, टाइल, रोझेट, पंखा, समकेंद्री रिंग आणि प्रत्येक कापून काढलेला भाग.
 
 site.brandsystem.seehowagentsreadit = एजंट हे कसे वाचतात ते पहा
 
-site.brandsystem.sixdatepathsfromthelongestday = सर्वात मोठ्या दिवसापासून सर्वात लहान दिवसापर्यंतचे सहा तारखांचे मार्ग 6:00 ते 18:00 या वेळांना छेदतात. कंस क्षितिजाच्या वर 20°, 40° आणि 60° दर्शवतात, आणि दर 10° वर छोट्या खुणा आहेत. रेषा लोगोच्या टोकांपलीकडे थोड्याच थांबतात. हे पाच दिशांना नव्हे तर खऱ्या आकाशाला अनुसरते.
+site.brandsystem.sixdatepathsfromthelongestday = सर्वात मोठ्या दिवसापासून सर्वात लहान दिवसापर्यंतचे सहा तारखांचे मार्ग 6:00 ते 18:00 या वेळांना छेदतात. कंस क्षितिजाच्या वर 20°, 40° आणि 60° दर्शवतात, आणि दर 10° वर छोट्या खुणा आहेत. रेषा लोगोच्या टोकांच्या थोडे पुढे थांबतात. हे पाच दिशांना नव्हे तर खऱ्या आकाशाला अनुसरते.
 
 site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
 
@@ -480,7 +480,7 @@ site.brandsystem.thefieldatconstructiondoseinkoutlines = बाह्यरे�
 
 site.brandsystem.thefieldatfulldosethesame = पूर्ण रंगातील नक्षीचे क्षेत्र: तेच समभुज चौकोन, काही सोनेरी आणि काही नारिंगी भरलेले
 
-site.brandsystem.thefieldistheothergraphicit = नक्षीचे क्षेत्र ही दुसरी आकृती आहे. ती लोगोच्याच कोनांपासून तयार केलेल्या एका पातळ आणि एका रुंद अशा दोन समभुज चौकोनांपासून बनली आहे. ते कधीही न रिपीट होणाऱ्या नक्षीत कडेला कडा जोडून मांडले आहेत आणि प्रत्येक कडा पाच दिशांवर जाते.
+site.brandsystem.thefieldistheothergraphicit = नक्षीचे क्षेत्र ही दुसरी आकृती आहे. ती लोगोच्याच कोनांपासून तयार केलेल्या एका पातळ आणि एका रुंद अशा दोन समभुज चौकोनांपासून बनली आहे. ते कधीही पुनरावृत्ती न होणाऱ्या नक्षीत कडेला कडा जोडून मांडले आहेत आणि प्रत्येक कडा पाच दिशांपैकी एका दिशेने जाते.
 
 site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }आकृती{ $slot-2 } म्हणजे { $slot-3 }सौर उपकरण{ $slot-4 } किंवा बाह्यरेषा पातळीवरील { $slot-5 }नक्षीचे क्षेत्र{ $slot-6 }. जेव्हा वस्तूवर { $slot-7 }दिवसाच्या एका वेळेचा{ $slot-8 } लोगो असतो, तेव्हा लोगो हीच तिची आकृतीही असते.
 
@@ -526,7 +526,7 @@ site.brandsystem.updatednovember15 = 15 नोव्हेंबर रोजी
 
 site.brandsystem.use = वापर
 
-site.brandsystem.useitlightwithinklineson = हे उजेडाच्या रूपात (क्रीमवर शाईच्या रेषा) किंवा गडद रूपात (शाईवर क्रीमच्या रेषा) वापरा. लोगो त्याचे स्वतःचे सोनेरी आणि नारिंगी रंग कायम ठेवतो. ती वस्तूची एकमेव आकृती असते, त्यामुळे तिच्यासोबत दुसरे काहीही येत नाही.
+site.brandsystem.useitlightwithinklineson = हे लाइट रूपात (क्रीमवर शाईच्या रेषा) किंवा गडद रूपात (शाईवर क्रीमच्या रेषा) वापरा. लोगो त्याचे स्वतःचे सोनेरी आणि नारिंगी रंग कायम ठेवतो. ती वस्तूची एकमेव आकृती असते, त्यामुळे तिच्यासोबत दुसरे काहीही येत नाही.
 
 site.brandsystem.usingthis = याचा वापर
 
@@ -536,7 +536,7 @@ site.brandsystem.whatgoesintoyourjournal = तुमच्या जर्नल
 
 site.brandsystem.yourjournalisalwaysprivateonlyyours = तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
-site.download.applesiliconm1ornewermacos15 = Apple Silicon (M1 किंवा नवीन){ $slot-1 }{ $slot-2 } 15 किंवा नंतरचे. Intel Mac ना सपोर्ट नाही.{ $slot-3 }
+site.download.applesiliconm1ornewermacos15 = apple silicon (M1 किंवा नवीन){ $slot-1 }{ $slot-2 } 15 किंवा नंतरचे. intel mac ना सपोर्ट नाही.{ $slot-3 }
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
@@ -566,13 +566,13 @@ site.downloadmac.macos15orlater = { $slot-1 } 15 किंवा नंतरच
 
 site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }ओपन सोर्स{ $slot-2 }{ $slot-3 } वर कोड वाचा: { $slot-4 }{ $slot-5 } ॲप{ $slot-6 } आणि { $slot-7 }जर्नल, त्याच्या mac ॲपसह{ $slot-8 }.
 
-site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }स्वतंत्रपणे अपडेट होतात{ $slot-2 }प्रत्येक ॲप स्वतःच्या स्वाक्षरी केलेल्या चॅनलवरून स्वतःला अपडेट करते.
+site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }आपोआप अपडेट होतात{ $slot-2 }प्रत्येक ॲप स्वतःच्या स्वाक्षरी केलेल्या चॅनलवरून स्वतःला अपडेट करते.
 
 site.features.acalleachlinewithwhosaid = एक कॉल, प्रत्येक ओळीसोबत ती कोणी म्हटली हे दिलेले.
 
 site.features.acallwitheachlineattributed = प्रत्येक ओळीच्या वक्त्याचे नाव असलेला कॉल
 
-site.features.aconnectedagentcansuggestacorrection = काही चुकीचे असल्यास कनेक्ट केलेला एजंट { $slot-1 }दुरुस्ती सुचवू शकतो{ $slot-2 }: एखादी ओळ कोणी म्हटली, प्रत्यक्षात काय घडले किंवा दोन नावे एकाच व्यक्तीची आहेत. अशी प्रत्येक सूचना एजंटच्या नावासह सुचवलेल्या गोष्टींमध्ये वाट पाहते, आणि तुम्ही स्वीकारल्याशिवाय काहीही बदलत नाही.
+site.features.aconnectedagentcansuggestacorrection = काही चुकीचे असल्यास कनेक्ट केलेला एजंट { $slot-1 }दुरुस्ती सुचवू शकतो{ $slot-2 }: एखादी ओळ कोणी म्हटली, प्रत्यक्षात काय घडले किंवा दोन नावे एकाच व्यक्तीची आहेत. अशी प्रत्येक दुरुस्ती एजंटच्या नावासह सुचवलेल्या गोष्टींमध्ये वाट पाहते, आणि तुम्ही स्वीकारल्याशिवाय काहीही बदलत नाही.
 
 site.features.adayontheroadplaceby = प्रवासातील एक दिवस, ठिकाणानुसार.
 
@@ -588,11 +588,11 @@ site.features.afteracorrectionthesummaryrewrittenand = दुरुस्ती�
 
 site.features.afteryourandroidphonerestartsthesolstone = तुमचा { $slot-1 } फोन रीस्टार्ट झाल्यावर { $slot-2 } ॲप तुम्ही त्याच्या सूचनेवर टॅप करण्याची वाट पाहते. जे अजून तुमच्या जर्नलपर्यंत पोहोचलेले नाही ते फोन बॅकअपमधून किंवा नवीन फोनवर हलवताना सोबत जात नाही.
 
-site.features.agentrecordalt = जर्नलचे एजंट ॲक्टिव्हिटी पेज, ज्यावर साठवलेल्या व दिलेल्या विनंत्यांची संख्या आणि { $slot-1 } च्या विनंत्यांची सूची दिसते
+site.features.agentrecordalt = जर्नलचे एजंट ॲक्टिव्हिटी पेज, ज्यावर साठवलेल्या आणि दिलेल्या विनंत्यांची संख्या आणि { $slot-1 } च्या विनंत्यांची सूची दिसते
 
-site.features.agentrecordbody = कनेक्ट केलेल्या प्रत्येक एजंटने काय मागितले आणि प्रत्येक विनंती कशी संपली याची नोंद तुमचे जर्नल ठेवते; पण एजंटला दिलेला मूळ मजकूर कॉपी केला जात नाही.
+site.features.agentrecordbody = कनेक्ट केलेल्या प्रत्येक एजंटने काय मागितले आणि प्रत्येक विनंती कशी संपली याची नोंद तुमचे जर्नल ठेवते; पण एजंटला दिलेल्या मजकुराची प्रत त्या नोंदीत ठेवली जात नाही.
 
-site.features.agentrecordcap = कनेक्ट केलेल्या एजंटकडून येणाऱ्या प्रत्येक विनंतीच्या शेवटच्या स्थितीचा लॉग ठेवला जातो.
+site.features.agentrecordcap = कनेक्ट केलेल्या एजंटकडून येणारी प्रत्येक विनंती, ती कशी संपली यासह लॉग केली जाते.
 
 site.features.agentrecordhead = प्रत्येक एजंट विनंतीची नोंद
 
@@ -624,7 +624,7 @@ site.features.ameetingssummaryrewrittenaftera.v2 = दुरुस्तीन�
 
 site.features.ameetingtranscripteachlinewithwho = मीटिंगचे ट्रान्सक्रिप्ट, प्रत्येक ओळीसोबत ती कोणी म्हटली हे दिलेले
 
-site.features.amisheardnamecanstillfindthe = चुकीने ऐकलेले नावही ती व्यक्ती शोधून काढू शकते{ $slot-1 }#{ $slot-2 }
+site.features.amisheardnamecanstillfindthe = नाव चुकीचे ऐकले गेले असले तरी त्यावरून ती व्यक्ती सापडू शकते{ $slot-1 }#{ $slot-2 }
 
 site.features.anagentsmemoriesinthejournal.v2 = जर्नलमधील एजंटच्या आठवणी, प्रत्येकीसोबत हटवण्याचे बटण
 
@@ -642,13 +642,13 @@ site.features.anydevice = कोणतेही डिव्हाइस
 
 site.features.apersonspageinthejournal.v2 = जर्नलमधील एका व्यक्तीचे पेज, तिच्यासाठी निवडलेल्या फोटोसह
 
-site.features.apictureattheminuteitwas = एक फोटो, तो काढला त्याच मिनिटाच्या वेळेत.
+site.features.apictureattheminuteitwas = एक फोटो, तो ज्या मिनिटाला काढला त्याच मिनिटावर दाखवलेला.
 
 site.features.apictureinthejournalwithits = जर्नलमधील एक फोटो, त्याच्या वर्णनासह
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } आणि Garmin, कोणत्याही सरासरी किंवा तुलनेशिवाय जसे आले तसे दाखवलेले.
 
-site.features.appsoutalt = { $slot-2 } साठीच्या { $slot-1 } ॲपमधील गोपनीयता सेटिंग्ज: Edge आणि Firefox साठी खाजगी विंडोचे सेटिंग इंग्रजीवर सेट केलेले, पासवर्ड मॅनेजर ॲप्स डीफॉल्टपणे वगळलेले आणि विंडो शीर्षकाचे शब्द
+site.features.appsoutalt = { $slot-2 } साठीच्या { $slot-1 } ॲपमधील गोपनीयता सेटिंग्ज: इंग्रजीवर सेट केलेल्या Edge आणि Firefox साठीचे खाजगी विंडोचे सेटिंग, डीफॉल्टपणे वगळलेली पासवर्ड मॅनेजर ॲप्स आणि विंडो शीर्षकाचे शब्द
 
 site.features.appsoutcap = प्रसिद्ध पासवर्ड मॅनेजर ॲप्स सुरुवातीपासून वगळलेली असतात; कोणतेही चालू ॲप किंवा विंडो शीर्षकाचा शब्द जोडा.
 
@@ -676,15 +676,15 @@ site.features.bydefaultaheadsetmicrophoneisused = डीफॉल्टपणे
 
 site.features.calendarsstartoff = कॅलेंडर सुरुवातीला बंद असतात{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } आणि Gemini एक्सपोर्ट, Telegram आणि Slack चॅट एक्सपोर्ट, Evernote, Google Keep, Apple Journal, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal आणि Dreamwidth वरील जुने ब्लॉग, mac साठीच्या solstone ॲपमधून Apple Notes, ऑडिओ संग्रह, Fireflies आणि Whisper चे ट्रान्सक्रिप्ट, कॅलेंडर, फोटो आणि PDF. प्रत्येक नोंद किंवा पोस्ट स्वतःच्या तारखेवर जाते. AI चॅट एक्सपोर्ट त्यांच्या फाइलच्या नावावरून नव्हे तर आतील मजकुरावरून ओळखले जातात. mac, windows आणि linux वर, solstone ॲपमधील इंपोर्ट Downloads किंवा दुसरे लोकल फोल्डर तुमच्या जर्नलला सपोर्ट असलेल्या एक्सपोर्टसाठी एकदा किंवा ठराविक वेळाने तपासू शकते, आणि काय इंपोर्ट करायचे हे तुम्ही निवडता.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } आणि Gemini एक्सपोर्ट, Telegram आणि Slack चॅट एक्सपोर्ट, Evernote, Google Keep, Apple Journal, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal आणि Dreamwidth वरील जुने ब्लॉग, mac साठीच्या solstone ॲपमधून Apple Notes, ऑडिओ संग्रह, Fireflies आणि Whisper चे ट्रान्सक्रिप्ट, कॅलेंडर, फोटो आणि PDF. प्रत्येक नोंद किंवा पोस्ट स्वतःच्या तारखेवर जाते. AI चॅट एक्सपोर्ट त्यांच्या फाइलच्या नावावरून नव्हे तर आतील मजकुरावरून ओळखले जातात. mac, windows आणि linux वर, solstone ॲपमधील इंपोर्ट सुविधा तुमचे जर्नल सपोर्ट करत असलेल्या एक्सपोर्टसाठी Downloads किंवा दुसरे लोकल फोल्डर एकदा किंवा पुन्हा पुन्हा तपासू शकते, आणि काय इंपोर्ट करायचे हे तुम्ही निवडता.
 
 site.features.checkingandleaving = पडताळणे आणि बाहेर पडणे
 
-site.features.chooseafolderonyourcomputerphone = तुमच्या कॉम्प्युटर, फोन किंवा टॅबलेटवरील एक फोल्डर निवडा, आणि त्यातील प्रत्येक बदल तुमच्या जर्नलमध्ये जातो. तुम्ही निवडलेल्या फाइल प्रकारांसाठी (जसे नोट्स, दस्तऐवज, स्क्रीनशॉट आणि फोटो) त्यांतील मजकूरही आत येतो. mac, windows, linux आणि android वर, फोटोच्या फोल्डरमधून कोणत्या तारखांना काढलेले फोटो आणायचे हे तुमचे जर्नल निवडू शकते. जर्नलमधून हटवल्यावर फोल्डरला कधीही हात लागला जात नाही.
+site.features.chooseafolderonyourcomputerphone = तुमच्या कॉम्प्युटर, फोन किंवा टॅबलेटवरील एक फोल्डर निवडा, आणि त्यातील प्रत्येक बदल तुमच्या जर्नलमध्ये जातो. तुम्ही निवडलेल्या फाइल प्रकारांसाठी (जसे नोट्स, दस्तऐवज, स्क्रीनशॉट आणि फोटो) त्यांच्यात जे आहे तेही आत येते. mac, windows, linux आणि android वर, फोटोंच्या फोल्डरमधून, फोटो काढले त्या दिवसांसाठी कोणते आणायचे हे तुमचे जर्नल निवडू शकते. जर्नलमधून काही हटवले तरी फोल्डरला कधीही हात लावला जात नाही.
 
 site.features.choosewhichappsarekeptout = कोणती ॲप्स वगळायची ते निवडा{ $slot-1 }#{ $slot-2 }
 
-site.features.choosewhichkindsofmaterialeachagent = प्रत्येक एजंट कोणते साहित्य आणि तुमच्या आयुष्यातील कोणते पैलू वाचू शकतो ते निवडा.
+site.features.choosewhichkindsofmaterialeachagent = प्रत्येक एजंट कोणत्या प्रकारची माहिती आणि तुमच्या आयुष्यातील कोणते पैलू वाचू शकतो ते निवडा.
 
 site.features.choosewhichsitesandappsarekept = काहीही सेव्ह होण्यापूर्वी कोणत्या { $slot-1 }साइट{ $slot-2 } आणि कोणती { $slot-3 }ॲप्स{ $slot-4 } वगळायची ते निवडा.
 
@@ -694,13 +694,13 @@ site.features.chromefirefoxsafari = { $slot-1 } · Edge · { $slot-2 } · { $slo
 
 site.features.claudeclaudecodecodexandgeminicli = { $slot-1 }, ChatGPT, Thunderbolt, { $slot-2 }, { $slot-3 }, { $slot-4 } आणि Grok Build. { $slot-5 }एखादा एजंट कसा कनेक्ट करायचा{ $slot-6 }.
 
-site.features.claudeconnectedandthekindsofmaterial = { $slot-1 }, कनेक्ट केलेले, आणि ते पाहू शकणारे साहित्याचे प्रकार.
+site.features.claudeconnectedandthekindsofmaterial = { $slot-1 }, कनेक्ट केलेले, आणि ते पाहू शकते असे माहितीचे प्रकार.
 
 site.features.claudeconnectedandwhatitmaysee = { $slot-1 }, कनेक्ट केलेले, आणि ते काय पाहू शकते.
 
-site.features.claudeconnectedonthesamecomputeras = जर्नल असलेल्या त्याच कॉम्प्युटरवर कनेक्ट केलेले { $slot-1 }, ते पाहू शकणाऱ्या साहित्याच्या प्रकारांसह
+site.features.claudeconnectedonthesamecomputeras = जर्नल असलेल्या त्याच कॉम्प्युटरवर कनेक्ट केलेले { $slot-1 }, ते पाहू शकते अशा माहितीच्या प्रकारांसह
 
-site.features.claudeconnectedwiththekindsofmaterial = { $slot-1 }, कनेक्ट केलेले, ते पाहू शकणाऱ्या साहित्याच्या प्रकारांसह
+site.features.claudeconnectedwiththekindsofmaterial = { $slot-1 }, कनेक्ट केलेले, ते पाहू शकते अशा माहितीच्या प्रकारांसह
 
 site.features.claudesnotesfromthedemoyear = डेमो वर्षातील { $slot-1 } च्या नोट्स, प्रत्येक नोट तुम्हाला हटवता येईल.
 
@@ -710,17 +710,17 @@ site.features.codingsessionshead = तुमची Claude Code आणि Codex �
 
 site.features.confidentialprocessingthatchecksbeforeitsends = पाठवण्यापूर्वी तपासणी करणारे गोपनीय प्रोसेसिंग{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = { $slot-1 }, वैयक्तिक Outlook.com, Hotmail, Live किंवा MSN खाते, किंवा दुसरा IMAP मेलबॉक्स कनेक्ट करा, आणि तुम्ही लिहिलेले ईमेल ज्या मेसेजला उत्तर दिले त्याच्याशेजारी येतात. तुमचे जर्नल तुमचा मेलबॉक्स फक्त वाचण्यासाठी उघडते; साइन-इन आणि सिंकमध्ये sol pbc नसते, आणि तुम्ही कोणते मेल निवडल्याशिवाय काहीही आत येत नाही. तुम्ही तुमच्या मेलबॉक्समधून हटवलेले ईमेल तुमच्या जर्नलमधूनही निघून जातात.
+site.features.connectgmailoranotherimapmailbox = { $slot-1 }, वैयक्तिक Outlook.com, Hotmail, Live किंवा MSN खाते, किंवा दुसरा IMAP मेलबॉक्स कनेक्ट करा, आणि तुम्ही लिहिलेले ईमेल ज्या मेसेजला उत्तर दिले त्याच्याशेजारी येतात. तुमचे जर्नल तुमचा मेलबॉक्स फक्त वाचण्यासाठी उघडते; साइन-इन आणि सिंकमध्ये sol pbc नसते, आणि कोणते मेल आणायचे हे तुम्ही निवडल्याशिवाय काहीही आत येत नाही. तुम्ही तुमच्या मेलबॉक्समधून हटवलेले ईमेल तुमच्या जर्नलमधूनही निघून जातात.
 
 site.features.connectgranolawithyourownpersonalapi = तुमच्या स्वतःच्या Personal API कीने { $slot-1 } कनेक्ट करा, जी { $slot-2 } Business आणि Enterprise सोबत येते. तुमच्या मीटिंग त्यांच्या ट्रान्सक्रिप्ट, सारांश आणि खाजगी नोट्ससह येतात, आणि नवीन किंवा संपादित केलेल्या मीटिंग एका तासात येतात. तुमचे जर्नल ही की फक्त { $slot-3 } मधून तुमच्या मीटिंग वाचण्यासाठी वापरते.
 
-site.features.deletearecordinganimportora = रेकॉर्डिंग, { $slot-1 }इंपोर्ट{ $slot-2 } किंवा एखाद्या वेळेचा टप्पा हटवा, आणि ते ट्रॅशमध्ये जाते. एखाद्या वेळेचा टप्पा निवडल्यास तेव्हाचे सर्व काही घेतले जाते. उरलेल्या भागातून तुमचे जर्नल ॲक्टिव्हिटी आणि त्या दिवसांचे व आठवड्यांचे वर्णन पुन्हा लिहिते. mac आणि { $slot-3 } वर, ट्रॅशमधून मिटवताना तुम्ही ते { $slot-4 }तुमच्या बॅकअपमधूनही{ $slot-5 } काढून टाकू शकता, जेणेकरून रिस्टोअर केल्यावरही ते परत येऊ शकणार नाही.
+site.features.deletearecordinganimportora = रेकॉर्डिंग, { $slot-1 }इंपोर्ट{ $slot-2 } किंवा एखादा काळ हटवा, आणि ते ट्रॅशमध्ये जाते. एखादा काळ हटवल्यास त्या काळातील सर्व काही हटवले जाते. उरलेल्या भागातून तुमचे जर्नल ॲक्टिव्हिटी आणि त्या दिवसांचे आणि आठवड्यांचे वर्णन पुन्हा लिहिते. mac आणि { $slot-3 } वर, ट्रॅशमधून मिटवताना तुम्ही ते { $slot-4 }तुमच्या बॅकअपमधूनही{ $slot-5 } काढून टाकू शकता, जेणेकरून रिस्टोअर केल्यावरही ते परत येऊ शकणार नाही.
 
 site.features.deletingreacheswhatwasmadefromit = हटवण्याचा परिणाम त्यापासून बनलेल्या गोष्टींवरही होतो{ $slot-1 }#{ $slot-2 }
 
 site.features.doesitdothat = हे असे करते का?
 
-site.features.eachagentkeepsitsmemoriesinyour = प्रत्येक एजंट त्याच्या आठवणी तुमच्या जर्नलमध्ये ठेवतो, जिथे तुम्ही त्या वाचू आणि हटवू शकता. तुम्ही काही काळ न वापरलेला एजंट तुम्ही पुन्हा सुरू करेपर्यंत पॉज केला जातो.
+site.features.eachagentkeepsitsmemoriesinyour = प्रत्येक एजंट त्याच्या आठवणी तुमच्या जर्नलमध्ये ठेवतो, जिथे तुम्ही त्या वाचू आणि हटवू शकता. काही काळ न वापरलेला एजंट तुम्ही पुन्हा सुरू करेपर्यंत पॉज राहतो.
 
 site.features.eachdaygetsasummaryofwhat = प्रत्येक दिवसाला त्यात घडलेल्या गोष्टींचा सारांश मिळतो. प्रत्येक आठवड्यात प्रत्येक दिवसाची एक आठवण जशी ठेवली होती तशीच दिसते. आणि संपूर्ण वर्ष एकाच पेजवर बसते, जिथे तुमच्या जर्नलमध्ये त्या दिवसासाठी किती आहे त्यानुसार प्रत्येक दिवस रंगवला जातो.
 
@@ -730,7 +730,7 @@ site.features.eachmemorywithitsdeletebutton = प्रत्येक आठव
 
 site.features.eachoneisencryptedpaddedtothe = प्रत्येक नोटिफिकेशन { $slot-1 }एन्क्रिप्ट केलेले आणि लांबी समान केलेले{ $slot-2 } असते, त्यामुळे त्याच्या लांबीवरून काहीही कळत नाही, आणि ते फक्त तुमच्या फोनवरच उघडते. तुम्ही चालू करेपर्यंत बंद.
 
-site.features.eachscreenshotyoutakecomesintoyour = तुम्ही काढलेला प्रत्येक स्क्रीनशॉट तुम्ही काढला त्याच मिनिटाच्या वेळेत तुमच्या जर्नलमध्ये येतो. विचारप्रक्रिया सेट अप केल्यावर तुमचे जर्नल स्क्रीनशॉट आणि फोटो त्यांना लक्षात ठेवण्यास मदत करणाऱ्या ॲक्टिव्हिटीशेजारी ठेवते, आणि तुम्ही एखाद्या ॲक्टिव्हिटीवरून काढलेला किंवा दुसरीकडे हलवलेला फोटो तसाच राहतो.
+site.features.eachscreenshotyoutakecomesintoyour = तुम्ही घेतलेला प्रत्येक स्क्रीनशॉट, तो घेतला त्याच मिनिटावर, तुमच्या जर्नलमध्ये येतो. विचारप्रक्रिया सेट अप केल्यावर तुमचे जर्नल स्क्रीनशॉट आणि फोटो, ते तुम्हाला ज्या ॲक्टिव्हिटी आठवायला मदत करतात त्यांच्याशेजारी ठेवते, आणि तुम्ही एखाद्या ॲक्टिव्हिटीमधून काढून टाकलेला किंवा दुसरीकडे हलवलेला फोटो तसाच राहतो.
 
 site.features.encryptednotifications = एन्क्रिप्टेड नोटिफिकेशन{ $slot-1 }#{ $slot-2 }
 
@@ -738,9 +738,9 @@ site.features.everycalendarstartsoffincludingonesyou = तुम्ही नं
 
 site.features.exportasanordinaryzip = एक्सपोर्ट, एक साधी ZIP म्हणून.
 
-site.features.fixwhospokeorwhathappenedonce = कोण बोलले किंवा काय घडले ते एकदा दुरुस्त करा, आणि तुमच्या जर्नलचा बाकीचा भाग त्याला अनुसरतो.
+site.features.fixwhospokeorwhathappenedonce = कोण बोलले किंवा काय घडले ते एकदा दुरुस्त करा, आणि तुमच्या जर्नलचा बाकीचा भाग त्यानुसार बदलतो.
 
-site.features.folderalt = Finder मध्ये उघडलेले डेमो जर्नलचे फोल्डर: तारखेनुसार दिवसांची फोल्डर, स्ट्रीम डिरेक्टरी आणि audio.flac, audio.jsonl व stream.json फाइल
+site.features.folderalt = Finder मध्ये उघडलेले डेमो जर्नलचे फोल्डर: तारखेनुसार दिवसांची फोल्डर, स्ट्रीम डिरेक्टरी आणि audio.flac, audio.jsonl आणि stream.json फाइल
 
 site.features.foldercap = Finder मध्ये डेमो जर्नलचा एक दिवस: डिस्कवर तारखेनुसार फोल्डर आणि ओपन-फॉर्मॅट फाइल.
 
@@ -780,7 +780,7 @@ site.features.leaveoutothervoicesx364e33d3 = इतरांचे आवाज 
 
 site.features.leavingisbuiltin = बाहेर पडण्याचा मार्ग यातच आहे{ $slot-1 }#{ $slot-2 }
 
-site.features.letyouragentsreadfromyourjournal = तुमच्या एजंटना तुमच्या जर्नलमधून वाचू द्या, पण फक्त तुम्ही जे पाहण्याची परवानगी दिली आहे तेच
+site.features.letyouragentsreadfromyourjournal = तुमच्या एजंटांना तुमच्या जर्नलमधून वाचू द्या, पण फक्त तुम्ही जे पाहण्याची परवानगी दिली आहे तेच
 
 site.features.linksthatopenyourjournalatthe = तुमचे जर्नल योग्य ठिकाणी उघडणाऱ्या लिंक{ $slot-1 }#{ $slot-2 }
 
@@ -792,11 +792,11 @@ site.features.locationbody = तुम्ही कुठे होतात ह
 
 site.features.locationtitle = स्थान
 
-site.features.lockbody = तुमच्या डॅशबोर्डसाठी PIN सेट करा, किंवा mac, windows, android, iphone आणि ipad वर तुमच्या फिंगरप्रिंटने, चेहऱ्याने किंवा पासवर्डने तो उघडा. कोणी तुमचा फोन उचलला किंवा कॉम्प्युटरवर बसले तर त्यासाठी हे आहे. तुम्ही जे शेअर करता ते तरीही तुमच्या जर्नलमध्ये जात राहते आणि तुमचे एजंट काम करत राहतात.
+site.features.lockbody = तुमच्या डॅशबोर्डसाठी PIN सेट करा, किंवा mac, windows, android, iphone आणि ipad वर तुमच्या फिंगरप्रिंटने, चेहऱ्याने किंवा पासवर्डने तो उघडा. कोणी तुमचा फोन उचलला किंवा तुमच्या कॉम्प्युटरसमोर येऊन बसले, तर त्यासाठी हे आहे. तुम्ही जे शेअर करता ते तरीही तुमच्या जर्नलमध्ये जात राहते आणि तुमचे एजंट काम करत राहतात.
 
 site.features.lockhead = तुमचा डॅशबोर्ड लॉक करा
 
-site.features.lunchmoneybody = तुमच्या स्वतःच्या API टोकनने Lunch Money कनेक्ट करा आणि कोणती खाती आणायची ते निवडा. तुमचा संपूर्ण इतिहास नवीनपासून जुन्या क्रमाने येतो, प्रत्येक व्यवहार त्याच्या तारखेवर जातो, आणि नवीन व संपादित व्यवहार नंतर येतात. तुमचे जर्नल Lunch Money मध्ये कधीही काही बदलत नाही, आणि ते एकूण बेरीज, बजेट किंवा ट्रेंड दाखवत नाही. सारांशांमध्ये रक्कम वगळली जाते, आणि तुम्ही परवानगी दिली तरच एजंटला रक्कम दिसते.
+site.features.lunchmoneybody = तुमच्या स्वतःच्या API टोकनने Lunch Money कनेक्ट करा आणि कोणती खाती आणायची ते निवडा. तुमचा संपूर्ण इतिहास नवीनपासून जुन्या क्रमाने येतो, प्रत्येक व्यवहार त्याच्या तारखेवर जातो, आणि नवीन आणि संपादित व्यवहार नंतर येतात. तुमचे जर्नल Lunch Money मध्ये कधीही काही बदलत नाही, आणि ते एकूण बेरीज, बजेट किंवा ट्रेंड दाखवत नाही. सारांशांमध्ये रक्कम वगळली जाते, आणि तुम्ही परवानगी दिली तरच एजंटला रक्कम दिसते.
 
 site.features.lunchmoneyhead = तुमचे Lunch Money व्यवहार
 
@@ -804,7 +804,7 @@ site.features.macbrowserextension = { $slot-1 }mac{ $slot-2 } · ब्राउ
 
 site.features.n13mayreadingsandcountsasthey = 13 मे: मोजमापे आणि संख्या, जशी आली तशी.
 
-site.features.n22octoberthejournalssummaryof = 22 ऑक्टोबर: दिवसाचा जर्नलचा सारांश आणि संध्याकाळच्या ॲक्टिव्हिटी.
+site.features.n22octoberthejournalssummaryof = 22 ऑक्टोबर: जर्नलचा दिवसाचा सारांश आणि संध्याकाळच्या ॲक्टिव्हिटी.
 
 site.features.nativeappsoneveryplatformbrowserextensions = { $slot-1 }प्रत्येक प्लॅटफॉर्मवर नेटिव्ह ॲप्स{ $slot-2 }, ब्राउझर एक्सटेंशन आणि { $slot-3 }तुमचे वॉच{ $slot-4 }.
 
@@ -814,7 +814,7 @@ site.features.obsidiannotescomeinontheirown = { $slot-1 } नोट्स आप
 
 site.features.offuntilyouturniton = तुम्ही चालू करेपर्यंत बंद.
 
-site.features.onameetingwhosaiditwhat = मीटिंगमध्ये: कोण काय म्हणाले, प्रत्यक्षात काय घडले किंवा कोणते रेकॉर्डिंग सुरू आहे.
+site.features.onameetingwhosaiditwhat = मीटिंगमध्ये: कोण काय म्हणाले, प्रत्यक्षात काय घडले किंवा एखादे रेकॉर्डिंग वाजत होते.
 
 site.features.onedayofapplehealthreadingsand = Apple Health ची एका दिवसाची मोजमापे आणि संख्या
 
@@ -826,19 +826,19 @@ site.features.onmacandwindowsappsyouleave = mac आणि { $slot-1 } वर त
 
 site.features.onthesamecomputeronyourown = त्याच कॉम्प्युटरवर, तुमच्या स्वतःच्या नेटवर्कवर, { $slot-1 } वर किंवा तुमच्या मालकीच्या पत्त्यावर. { $slot-2 }एजंट कनेक्ट करा{ $slot-3 }.
 
-site.features.onyourownvpnorthroughprivate = तुमच्या स्वतःच्या VPN वर, किंवा खाजगी नेटवर्कमधून: { $slot-1 } चालवत असलेला रिले वापरून, जो जाणारा डेटा वाचू शकत नाही.
+site.features.onyourownvpnorthroughprivate = तुमच्या स्वतःच्या VPN वर, किंवा खाजगी नेटवर्कमधून: { $slot-1 } चालवत असलेला रिले वापरून, जो त्यातून जाणारा डेटा वाचू शकत नाही.
 
 site.features.onyourownvpnorthroughprivatexd61cceae = तुमच्या स्वतःच्या VPN वर, किंवा खाजगी नेटवर्कमधून: { $slot-1 } चालवत असलेला रिले वापरून, जो एन्क्रिप्टेड ट्रॅफिक पुढे पाठवतो आणि तो वाचू शकत नाही. खाजगी नेटवर्क मोफत आहे, साइन-इनची गरज नाही आणि त्याचा कोड ओपन आहे.
 
 site.features.peoplewiththephotoyouchoose = लोक, तुम्ही निवडलेल्या फोटोसह{ $slot-1 }#{ $slot-2 }
 
-site.features.photosbody = तुमच्या mac, iphone किंवा ipad वरील फोटो लायब्ररी कनेक्ट करा. ॲप सुरुवातीला फक्त फोटोचा तपशील वाचते, किती मागच्या दिवसांपर्यंत जायचे हे तुम्ही निवडता, आणि तुमचे जर्नल तुमच्या दिवसांमधून निवडलेलेच फोटो आणते. लपवलेले फोटो कधीही वाचले जात नाहीत, आणि तुमच्या लायब्ररीत काहीही बदलले जात नाही.
+site.features.photosbody = तुमच्या mac, iphone किंवा ipad वरील फोटो लायब्ररी कनेक्ट करा. ॲप सुरुवातीला फक्त फोटोचा तपशील वाचते, किती मागच्या दिवसांपर्यंत जायचे हे तुम्ही निवडता, आणि तुमचे जर्नल तुमच्या दिवसांमधून त्याने स्वतः निवडलेलेच फोटो आणते. लपवलेले फोटो कधीही वाचले जात नाहीत, आणि तुमच्या लायब्ररीत काहीही बदलले जात नाही.
 
 site.features.photoshead = तुमची फोटो लायब्ररी, संपूर्ण कॉपी न करता
 
 site.features.placesarenamedfromdatathatcomes = तुमच्या जर्नलसोबत येणाऱ्या डेटामधून ठिकाणांना नावे दिली जातात, आणि शब्दरचना किती खात्री आहे हे सांगते: जवळ, मध्ये किंवा येथे.
 
-site.features.pointtheappatavaultand = ॲपला vault दाखवा आणि तुमच्या नोट्स तुमच्या जर्नलमध्ये येतात. ते vault घेते आणि त्यात कधीही काही बदलत नाही.
+site.features.pointtheappatavaultand = ॲपला vault दाखवा आणि तुमच्या नोट्स तुमच्या जर्नलमध्ये येतात. ॲप तो vault घेते आणि त्यात कधीही काही बदलत नाही.
 
 site.features.privacybuiltin = गोपनीयता मूळ रचनेतच आहे
 
@@ -888,7 +888,7 @@ site.features.seeitinajournalapicture = जर्नलमध्ये पहा
 
 site.features.seeitinajournalatranscript = जर्नलमध्ये पहा: ट्रान्सक्रिप्टमधील एक ओळ, शब्दाशेजारी संभाव्य नावासह
 
-site.features.seeitinajournalclaudeconnected = जर्नलमध्ये पहा: { $slot-1 }, कनेक्ट केलेले, ते पाहू शकणाऱ्या साहित्याच्या प्रकारांसह
+site.features.seeitinajournalclaudeconnected = जर्नलमध्ये पहा: { $slot-1 }, कनेक्ट केलेले, ते पाहू शकते अशा माहितीच्या प्रकारांसह
 
 site.features.seeitinajournaloneday = जर्नलमध्ये पहा: Apple Health ची एका दिवसाची मोजमापे आणि संख्या
 
@@ -904,9 +904,9 @@ site.features.seeitinajournalthejournalx7e394e7e.v2 = जर्नलमध्�
 
 site.features.seeitinajournalthejournalx897fd444.v2 = जर्नलमध्ये पहा: जर्नलचे एक्सपोर्ट नियंत्रण
 
-site.features.seeitinajournalthejournalxcef07bc4.v2 = जर्नलमध्ये पहा: जर्नलची खूण: दोन आयकन आणि crablike व cosmos हे शब्द
+site.features.seeitinajournalthejournalxcef07bc4.v2 = जर्नलमध्ये पहा: जर्नलची खूण: दोन आयकन आणि crablike आणि cosmos हे शब्द
 
-site.features.seeitinajournalthejournalxd037b82f.v2 = जर्नलमध्ये पहा: जर्नलची किती काळ ठेवायचे याची सेटिंग्ज
+site.features.seeitinajournalthejournalxd037b82f.v2 = जर्नलमध्ये पहा: जर्नलच्या ठेवण्याच्या कालावधीच्या सेटिंग्ज
 
 site.features.seeitinajournalthejournalxed61775e.v2 = जर्नलमध्ये पहा: जर्नलचे विचारप्रक्रिया पेज, लोकल चालू असलेले
 
@@ -934,7 +934,7 @@ site.features.solpbcrunsityourjournalverifies = { $slot-1 } हे चालव�
 
 site.features.somanycapabilitiessearchorfilterby = एवढ्या साऱ्या क्षमता. शोधा किंवा डिव्हाइसनुसार फिल्टर करा
 
-site.features.sourcesalt = { $slot-2 } साठीचे { $slot-1 } ॲप, कनेक्ट केलेले, स्विचसह स्वतंत्र स्रोत टाइल दाखवणारे: ऑडिओ बंद, आणि स्क्रीन, Obsidian व स्क्रीनशॉट चालू, शेजारी इंपोर्ट आणि आणखी जोडा
+site.features.sourcesalt = { $slot-2 } साठीचे { $slot-1 } ॲप, कनेक्ट केलेले, स्विचसह स्वतंत्र स्रोत टाइल दाखवणारे: ऑडिओ बंद, आणि स्क्रीन, Obsidian आणि स्क्रीनशॉट चालू, शेजारी इंपोर्ट आणि आणखी जोडा
 
 site.features.sourcesbody = { $slot-2 } ॲपमध्ये तुमची स्क्रीन, ऑडिओ, ब्राउझर, { $slot-1 }, स्क्रीनशॉट किंवा फोल्डर एक-एक करून चालू करा, आणि हवे तेव्हा कोणताही स्रोत पॉज करा.
 
@@ -948,11 +948,11 @@ site.features.sourcespeek = ॲपमध्ये पहा: { $slot-2 } सा�
 
 site.features.storebuilds = iphone आणि ipad वर नवीन जोडलेली भाषा आधी TestFlight मध्ये येते, त्यामुळे App Store आवृत्तीत ती अजून नसेल.
 
-site.features.streamingvideostepsaside = स्ट्रीमिंग व्हिडिओ सुरू असताना बाजूला थांबते{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = स्ट्रीमिंग व्हिडिओ बाजूला राहतो{ $slot-1 }#{ $slot-2 }
 
 site.features.switchingjournalsneverloseswhatson = जर्नल बदलल्यास डिव्हाइसवरचे काहीही कधीही हरवत नाही{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = mac, windows किंवा linux वरील solstone ॲपमध्ये संपूर्ण एक्सपोर्ट कॉपी न करता Google Takeout आर्काइव्हमधून फोटो इंपोर्ट करा. ॲप ZIP किंवा TGZ भाग किंवा उघडलेले फोल्डर आहे तिथेच स्कॅन करते, आणि तुमचे जर्नल फक्त निवडलेले आठवणीतले फोटो आत आणते. तुमचा एक्सपोर्ट मुख्य कॉपी म्हणून आहे तिथेच राहतो.
+site.features.takeoutphotosbody = mac, windows किंवा linux वरील solstone ॲपमध्ये संपूर्ण एक्सपोर्ट कॉपी न करता Google Takeout आर्काइव्हमधून फोटो इंपोर्ट करा. ॲप ZIP किंवा TGZ भाग किंवा अनपॅक केलेले फोल्डर आहे तिथेच स्कॅन करते, आणि तुमचे जर्नल त्याने निवडलेले आठवणीतले फोटोच आत आणते. तुमचा एक्सपोर्ट मुख्य कॉपी म्हणून आहे तिथेच राहतो.
 
 site.features.takeoutphotoshead = Google Takeout मधील फोटो, आहे तिथेच स्कॅन केलेले
 
@@ -962,9 +962,9 @@ site.features.thatsnotrightchangesthejournalx4afc1fa5 = "हे बरोबर 
 
 site.features.theaudiowhatyourjournalrecognizedin = ऑडिओ, तुमच्या जर्नलने त्यात ओळखलेले, जर्नलचा सारांश आणि तुमच्या दुरुस्त्या या सर्व वेगवेगळ्या गोष्टी म्हणून ठेवल्या जातात.
 
-site.features.thedemojournals2025asa.v2 = डेमो जर्नलचे 2025 वर्ष दिवसांच्या ग्रिडप्रमाणे, प्रत्येक दिवस त्यात किती ॲक्टिव्हिटी आहेत त्यानुसार रंगवलेला
+site.features.thedemojournals2025asa.v2 = डेमो जर्नलचे 2025 वर्ष दिवसांच्या ग्रिडच्या रूपात, प्रत्येक दिवस त्यात किती ॲक्टिव्हिटी आहेत त्यानुसार रंगवलेला
 
-site.features.thedemojournalsuniquemark = डेमो जर्नलची वेगळी खूण.
+site.features.thedemojournalsuniquemark = डेमो जर्नलची स्वतःची खास खूण.
 
 site.features.thedemoyeareachdaycoloredby = डेमो वर्ष, प्रत्येक दिवस त्याच्या ॲक्टिव्हिटीनुसार रंगवलेला.
 
@@ -980,13 +980,13 @@ site.features.thejournalsmarkalwaysconfirmit = जर्नलची खूण: 
 
 site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = जर्नलची खूण: ते तुमचेच जर्नल असल्याची नेहमी पुष्टी करा{ $slot-1 }#{ $slot-2 }
 
-site.features.thejournalsmarktwoiconsand.v2 = जर्नलची खूण: दोन आयकन आणि crablike व cosmos हे शब्द
+site.features.thejournalsmarktwoiconsand.v2 = जर्नलची खूण: दोन आयकन आणि crablike आणि cosmos हे शब्द
 
 site.features.thejournalsnetworkpage.v2 = जर्नलचे नेटवर्क पेज
 
 site.features.thejournalsnetworkpageyourown.v2 = जर्नलचे नेटवर्क पेज: तुमचे स्वतःचे नेटवर्क किंवा खाजगी नेटवर्क
 
-site.features.thejournalsretentionsettings.v2 = जर्नलची किती काळ ठेवायचे याची सेटिंग्ज
+site.features.thejournalsretentionsettings.v2 = जर्नलच्या ठेवण्याच्या कालावधीच्या सेटिंग्ज
 
 site.features.thejournalssummaryofwednesday22.v2 = डेमो जर्नलमधील बुधवार 22 ऑक्टोबरचा जर्नलचा सारांश, त्याच्याखाली संध्याकाळच्या ॲक्टिव्हिटी
 
@@ -1006,7 +1006,7 @@ site.features.theoneswedshowyoufirst = आम्ही तुम्हाला 
 
 site.features.thescreenshotsyoutake = तुम्ही काढलेले स्क्रीनशॉट{ $slot-1 }#{ $slot-2 }
 
-site.features.thescreensyoullseearereal = तुम्ही पाहणार आहात ते स्क्रीन एका आम्ही लिहिलेल्या डेमो जर्नलचे खरे स्क्रीनशॉट आहेत: विल्यम शेक्सपियरच्या आयुष्यातील 1595 हे एक वर्ष, 2025 च्या तारखांवर ठेवलेले. माहितीपटासारख्या नाट्यमय शैलीत, त्याच्या आयुष्याबद्दल माहित असलेल्या किंवा अंदाज लावलेल्या गोष्टींवर आधारित, बऱ्याच तपशिलांसह पूर्ण केलेले. { $slot-1 }संपूर्ण जर्नल सार्वजनिक आहे{ $slot-2 }, त्यामुळे तुम्ही या स्क्रीनमागील दिवस वाचू शकता.
+site.features.thescreensyoullseearereal = तुम्ही पाहणार आहात त्या स्क्रीन आम्ही लिहिलेल्या एका डेमो जर्नलचे खरे स्क्रीनशॉट आहेत: विल्यम शेक्सपियरच्या आयुष्यातील 1595 हे एक वर्ष, 2025 च्या तारखांवर ठेवलेले. माहितीपटासारख्या नाट्यमय शैलीत, त्याच्या आयुष्याबद्दल माहीत असलेल्या किंवा अंदाज लावलेल्या गोष्टींवर आधारित, बऱ्याच तपशिलांची भर घालून पूर्ण केलेले. { $slot-1 }संपूर्ण जर्नल सार्वजनिक आहे{ $slot-2 }, त्यामुळे तुम्ही या स्क्रीनमागील दिवस वाचू शकता.
 
 site.features.thesolstoneappforlinuxtakesin = { $slot-2 } साठीचे { $slot-1 } ॲप फक्त तुमचे स्वतःचे डेस्कटॉप सेशन घेते, लॉग-इन स्क्रीन, दुसरे खाते किंवा रिमोट लॉग-इन कधीही नाही, आणि ते सर्व तुमच्या जर्नलमध्ये जाते.
 
@@ -1016,7 +1016,7 @@ site.features.thesourcesyouaddtoyourjournal = तुम्ही तुमच्
 
 site.features.thethatsnotrightmenuon.v2 = मीटिंगवरील { $slot-1 }हे बरोबर नाही{ $slot-2 } मेनू, त्याच्या तीन पर्यायांसह
 
-site.features.thethreeplacesthinkingcanrunwith = विचारप्रक्रिया चालू शकणाऱ्या तीन जागा, लोकल चालू असलेले. मॉडेल विनंत्या तुमच्या जर्नलच्या कॉम्प्युटरवरच राहतात.
+site.features.thethreeplacesthinkingcanrunwith = विचारप्रक्रिया चालू शकणाऱ्या तीन जागा, त्यात लोकल सक्रिय आहे. मॉडेल विनंत्या तुमच्या जर्नलच्या कॉम्प्युटरवरच राहतात.
 
 site.features.thewaysanagentreachesthejournal = एजंट जर्नलपर्यंत पोहोचण्याचे मार्ग
 
@@ -1048,9 +1048,9 @@ site.features.toyourownstorageorstoragesol = तुमच्या स्वत�
 
 site.features.tryvoicescalendarwindowsdelete = आवाज, कॅलेंडर, { $slot-1 }, हटवा शोधून पहा
 
-site.features.turnitonandeachnewrecording = हे चालू करा, आणि प्रत्येक नवीन रेकॉर्डिंग तुमच्या सेव्ह केलेल्या आवाजाशी ताडून पाहिले जाते. फक्त इतर लोक बोलत असलेले भाग दुसरे काहीही काम करण्यापूर्वी वगळले जातात.
+site.features.turnitonandeachnewrecording = हे चालू करा, आणि प्रत्येक नवीन रेकॉर्डिंग तुमच्या सेव्ह केलेल्या आवाजाशी ताडून पाहिले जाते. फक्त इतर लोक बोलत असलेले भाग त्यांच्यावर दुसरी कोणतीही प्रक्रिया होण्यापूर्वी वगळले जातात.
 
-site.features.turnitonandstretcheswhereonly = हे चालू करा, आणि फक्त इतर लोक बोलत असलेले भाग दुसरे काहीही काम करण्यापूर्वी वगळले जातात.
+site.features.turnitonandstretcheswhereonly = हे चालू करा, आणि फक्त इतर लोक बोलत असलेले भाग त्यांच्यावर दुसरी कोणतीही प्रक्रिया होण्यापूर्वी वगळले जातात.
 
 site.features.turnonterminalandyourtmuxsessions = टर्मिनल चालू करा आणि तुम्ही टाइप करत असताना तुमची tmux सेशन स्क्रीनशॉट म्हणून नव्हे तर { $slot-1 }मजकूर म्हणून{ $slot-2 } तुमच्या जर्नलमध्ये येतात.
 
@@ -1058,11 +1058,11 @@ site.features.twoiconstwocolorsandtwowords = झटपट पाहून पड
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = तुमच्या स्वतःच्या डिव्हाइसवर तयार केलेले दोन आयकन, दोन रंग आणि दोन शब्द. कोणी तुमची { $slot-1 }पेअरिंग लिंक{ $slot-2 } बदलली तर तुम्हाला तुमची नसलेली खूण दिसेल.
 
-site.features.watchbuilds = wear os साठीचा थेट डाउनलोड Google Play पेक्षा पुढचा असू शकतो.
+site.features.watchbuilds = wear os साठीचा थेट डाउनलोड Google Play वरील आवृत्तीपेक्षा नवीन असू शकतो.
 
 site.features.whatadevicetookinthathasn = डिव्हाइसने घेतलेले आणि अजून जर्नलमध्ये न गेलेले सर्व तुम्ही पुढे पेअर कराल त्या जर्नलकडे जाते, एकदा तुम्ही { $slot-1 }ते तुमचे असल्याची पुष्टी केलीत{ $slot-2 }.
 
-site.features.whateachapptookinwaitson = प्रत्येक ॲपने घेतलेले तुम्ही { $slot-3 }खुणेची पुष्टी करेपर्यंत{ $slot-4 } { $slot-1 }डिव्हाइसवरच थांबते{ $slot-2 }. ती जुळली नाही तर काहीही कुठेही जात नाही.
+site.features.whateachapptookinwaitson = तुम्ही { $slot-3 }खुणेची पुष्टी करेपर्यंत{ $slot-4 } प्रत्येक ॲपने घेतलेले सर्व { $slot-1 }डिव्हाइसवरच थांबते{ $slot-2 }. ती जुळली नाही तर काहीही कुठेही जात नाही.
 
 site.features.whatmakessolstonedifferent = { $slot-1 } कसे वेगळे आहे
 
@@ -1082,11 +1082,11 @@ site.features.whennetflixdisneyorprimevideois = स्क्रीनवर Netf
 
 site.features.whereabackupgoesanditsrecovery = बॅकअप कुठे जातो आणि त्याची रिकव्हरी की.
 
-site.features.whileasiteyouvelistedis = तुम्ही सूचीत ठेवलेली साइट { $slot-1 }, { $slot-2 }, Edge किंवा Brave मध्ये स्क्रीनवर असताना, mac साठीचे { $slot-3 } ॲप तो ब्राउझर घेत असलेल्या डेटामधून वगळू शकते.
+site.features.whileasiteyouvelistedis = तुम्ही सूचीत ठेवलेली साइट { $slot-1 }, { $slot-2 }, Edge किंवा Brave मध्ये स्क्रीनवर असताना, mac साठीचे { $slot-3 } ॲप ते जे घेते त्यातून तो ब्राउझर वगळू शकते.
 
 site.features.whosaidwhatworkedoutstepby = कोण काय म्हणाले हे टप्प्याटप्प्याने शोधून काढणे{ $slot-1 }#{ $slot-2 }
 
-site.features.withnolimitsetoralimit = मर्यादा सेट न केल्यास किंवा शून्य ठेवल्यास ते गोष्टी कायमच्या ठेवते, आणि दोन सेटिंग्ज एकमेकांवर आल्यास मोठा कालावधी लागू होतो.
+site.features.withnolimitsetoralimit = मर्यादा सेट न केल्यास किंवा शून्य ठेवल्यास ते गोष्टी कायमच्या ठेवते, आणि दोन सेटिंग्ज एकाच गोष्टीला लागू होत असल्यास मोठा कालावधी लागू होतो.
 
 site.features.withscreensfromthedemojournal = डेमो जर्नलमधील स्क्रीनसह
 
@@ -1112,7 +1112,7 @@ site.features.youremailwhatyouwroteandwhat = तुमचे ईमेल: त�
 
 site.features.yourgranolameetingscomein = तुमच्या { $slot-1 } मीटिंग आत येतात{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = तुमचे जर्नल तुमच्या मीटिंगच्या रेकॉर्डिंगमध्ये चेहरे शोधते आणि प्रत्येक व्यक्तीच्या पेजवर फोटो सुचवते. एखादा निवडा, ती ती व्यक्ती नाही असे सांगा किंवा एकही निवडू नका. हे डीफॉल्टपणे चालू असते, आणि तुम्ही सेटिंग्जमध्ये ते बंद करू शकता व चेहऱ्याचा डेटा मिटवू शकता.
+site.features.yourjournalfindsfacesinyourmeeting = तुमचे जर्नल तुमच्या मीटिंगच्या रेकॉर्डिंगमध्ये चेहरे शोधते आणि प्रत्येक व्यक्तीच्या पेजवर फोटो सुचवते. एखादा निवडा, तो त्या व्यक्तीचा नाही असे सांगा किंवा एकही निवडू नका. हे डीफॉल्टपणे चालू असते, आणि तुम्ही सेटिंग्जमध्ये ते बंद करू शकता आणि चेहऱ्याचा डेटा मिटवू शकता.
 
 site.features.yourjournalisjustafolderyou = तुमचे जर्नल म्हणजे तुमच्या ताब्यातील फक्त एक फोल्डर आहे
 
@@ -1122,7 +1122,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = एका { $slot-1 } vault �
 
 site.features.yourownnetworkbydefaultprivatenetwork = डीफॉल्टपणे तुमचे स्वतःचे नेटवर्क. कुठूनही पोहोचायचे असेल तेव्हा खाजगी नेटवर्क.
 
-site.features.yourownvoicefirstthenwhowas = आधी तुमचा सेव्ह केलेला आवाज, नंतर तुम्ही नावे दिलेले इतर आवाज, कॅलेंडर आमंत्रणासारख्या संदर्भातून तपासण्यासाठी नावे मिळाल्यास अधिक नेमकेपणाने. जेव्हा एखादा आवाज फक्त संभाव्य जुळणी असतो, तेव्हा तुमचे जर्नल तुम्ही पुष्टी किंवा बदलू शकाल असे नाव सुचवते. जेव्हा कोणताही सेव्ह केलेला आवाज जुळत नाही किंवा दोन आवाज वेगळे ओळखता येणार नाहीत इतके जवळचे असतात, तेव्हा ओळ नाव न देता राहते.
+site.features.yourownvoicefirstthenwhowas = आधी तुमचा सेव्ह केलेला आवाज, नंतर तुम्ही नावे दिलेले इतर आवाज. कॅलेंडर आमंत्रणासारख्या संदर्भातून तपासण्यासाठी नावे मिळाल्यास शोध त्यांपुरता मर्यादित होतो. जेव्हा एखादा आवाज फक्त संभाव्य जुळणी असतो, तेव्हा तुमचे जर्नल तुम्ही पुष्टी करू किंवा बदलू शकाल असे नाव सुचवते. जेव्हा कोणताही सेव्ह केलेला आवाज जुळत नाही किंवा दोन आवाज वेगळे ओळखता येणार नाहीत इतके जवळचे असतात, तेव्हा ओळ नाव न देता राहते.
 
 site.features.yoursleepstepsandworkoutsasthey = तुमची झोप, पावले आणि वर्कआउट, जसे आले तसे{ $slot-1 }#{ $slot-2 }
 
@@ -1146,7 +1146,7 @@ site.featuresbrowser.tryashorterwordoranydevice = . छोटा शब्द �
 
 site.featurescustody.afileyourjournalturnedawayis = तुमच्या जर्नलने परत पाठवलेली फाइल तुमच्या बॅटरीवर वारंवार प्रयत्न न करता नंतर पुन्हा पाठवली जाते.
 
-site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } मधील पाठवणारी यंत्रणा आणि प्रतीक्षेतील माहिती तुमच्या पेअरिंगला कशी अनुसरते
+site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } मधील पाठवणारी यंत्रणा, आणि प्रतीक्षेतील माहिती तुमच्या पेअरिंगनुसार कशी पुढे जाते
 
 site.featurescustody.anillustrationoffiveminutesona = फोनवरील पाच मिनिटांचे एक चित्रण, ॲपमधील स्क्रीनशॉट नाही
 
@@ -1166,7 +1166,7 @@ site.featurescustody.checksitsowncopyagain = स्वतःची कॉपी 
 
 site.featurescustody.eachfilegoestoyourjournalwith = प्रत्येक फाइल तिच्या फिंगरप्रिंटसह तुमच्या जर्नलकडे जाते.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = डिव्हाइसवर प्रत्येक फाइलचे { $slot-1 } फिंगरप्रिंट तयार केले जाते. तुमचे जर्नल शक्य असल्यास प्रत्येक फाइल लिहिण्यापूर्वी तिच्या फिंगरप्रिंटशी ताडून पाहते, आणि प्रत्येक फाइलसाठी तीनपैकी एका स्थितीचा अहवाल देते: { $slot-2 }, { $slot-3 } (ही नेमकी फाइल आधीच होती) किंवा { $slot-4 }. फक्त पहिल्या दोन स्थितींमध्येच डिव्हाइसला त्याची कॉपी काढून टाकता येते, आणि तसे करण्यापूर्वी डिव्हाइस स्वतःची फाइल पाठवलेल्या फिंगरप्रिंटशी अजूनही जुळते का ते तपासते.
+site.featurescustody.eachfileisfingerprintedwithsha256 = डिव्हाइसवर प्रत्येक फाइलचे { $slot-1 } फिंगरप्रिंट तयार केले जाते. तुमचे जर्नल प्रत्येक फाइल लिहिण्यापूर्वी तिच्या फिंगरप्रिंटशी ताडून पाहते आणि शक्य असल्यास ती लिहिते, आणि प्रत्येक फाइलसाठी तीनपैकी एका स्थितीचा अहवाल देते: { $slot-2 }, { $slot-3 } (ही नेमकी फाइल आधीच होती) किंवा { $slot-4 }. फक्त पहिल्या दोन स्थितींमध्येच डिव्हाइसला त्याची कॉपी काढून टाकता येते, आणि तसे करण्यापूर्वी डिव्हाइस स्वतःची फाइल पाठवलेल्या फिंगरप्रिंटशी अजूनही जुळते का ते तपासते.
 
 site.featurescustody.eachfiletheapptakesinwaits = तुमच्या जर्नलने पुष्टी करेपर्यंत ॲपने घेतलेली प्रत्येक फाइल कॉम्प्युटरवर थांबते.
 
@@ -1216,9 +1216,9 @@ site.featurescustody.oneachdevice = प्रत्येक डिव्हा�
 
 site.featurescustody.onyourphone = तुमच्या फोनवर
 
-site.featurescustody.oralreadyheld = किंवा आधीच असलेले काढते
+site.featurescustody.oralreadyheld = आधीच असलेलेच काढते
 
-site.featurescustody.removesonlywhatwaswritten = फक्त लिहिलेलेच काढते
+site.featurescustody.removesonlywhatwaswritten = फक्त लिहिलेले किंवा
 
 site.featurescustody.safesecuresyncbetweenyourdevicesand = तुमची डिव्हाइस आणि तुमचे जर्नल यांच्यातील सुरक्षित सिंक · { $slot-1 }
 
@@ -1248,9 +1248,9 @@ site.featurescustody.thewatchshandofftothe = वॉचकडून फोनक�
 
 site.featurescustody.twolanesthedeviceandyourjournal = दोन बाजू: डिव्हाइस आणि तुमचे जर्नल. डिव्हाइस प्रत्येक फाइलचे फिंगरप्रिंट तयार करते, प्रत्येक फाइल तिच्या फिंगरप्रिंटसह तुमच्या जर्नलकडे जाते, तुमचे जर्नल प्रत्येकीची तपासणी करते आणि शक्य असल्यास लिहिते, नंतर प्रत्येक फाइलचा अहवाल देते: लिहिलेली, कॉपी आधीच आहे, किंवा मिळाली आणि लिहिली नाही. डिव्हाइस स्वतःची कॉपी पुन्हा तपासते, आणि फक्त लिहिलेली किंवा कॉपी आधीच आहे असे उत्तर आलेल्याच फाइल काढून टाकते. इतर कोणतीही फाइल राहते आणि नंतर पुन्हा जाते.
 
-site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } ॲपने घेतलेले सर्व, तुमच्या जर्नलने प्रत्येक फाइल तिच्याकडे असल्याची पुष्टी करेपर्यंत त्या डिव्हाइसवर थांबते.
+site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } ॲपने घेतलेले सर्व, तुमच्या जर्नलने प्रत्येक फाइल स्वतःकडे असल्याची पुष्टी करेपर्यंत त्या डिव्हाइसवर थांबते.
 
-site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } ॲपने घेतलेले सर्व, तुमच्या जर्नलने प्रत्येक फाइल तिच्याकडे असल्याची पुष्टी करेपर्यंत त्या डिव्हाइसवर थांबते. तेव्हाच कॉपी काढून टाकली जाते. तुमच्या जर्नलने पुष्टी न केलेले सर्व तिथेच राहते आणि नंतर पुन्हा जाते.
+site.featurescustody.whatasolstoneapptakesinwaitsx4d70b482 = { $slot-1 } ॲपने घेतलेले सर्व, तुमच्या जर्नलने प्रत्येक फाइल स्वतःकडे असल्याची पुष्टी करेपर्यंत त्या डिव्हाइसवर थांबते. तेव्हाच कॉपी काढून टाकली जाते. तुमच्या जर्नलने पुष्टी न केलेले सर्व तिथेच राहते आणि नंतर पुन्हा जाते.
 
 site.featurescustody.whatthewatchtakesinstayson = वॉचने घेतलेले सर्व ते सुरक्षितपणे तुमच्या फोनवर येईपर्यंत आणि फोनने तसे सांगेपर्यंत तुमच्या मनगटावरच राहते, आणि त्याच नियमाने पुढे तुमच्या जर्नलकडे जाते.
 
@@ -1260,7 +1260,7 @@ site.featurescustody.yourjournal = तुमचे जर्नल
 
 site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }तुमचे जर्नल{ $slot-2 } प्रत्येक फाइल तिच्या फिंगरप्रिंटशी ताडून पाहते, आणि शक्य असल्यास लिहिते.
 
-site.index.adaysactivitieswiththeafternoonofthe = डेमो जर्नलमधील एका दिवसाच्या ॲक्टिव्हिटी: तीन सालीच्या होड्या कापण्याच्या दुपारचा सारांश, विल्यमची दुरुस्ती आणि Clopton Bridge साठी ठिकाणाची लिंक
+site.index.adaysactivitieswiththeafternoonofthe = डेमो जर्नलमधील एका दिवसाच्या ॲक्टिव्हिटी: सालीच्या तीन होड्या कापल्याचा सारांश, विल्यमची दुरुस्ती आणि Clopton Bridge साठी ठिकाणाची लिंक
 
 site.index.alwayslocal = नेहमी लोकल
 
@@ -1276,7 +1276,7 @@ site.index.awatercolorportraitofjeremie = पांढरा चष्मा ल
 
 site.index.checkitsours = हे आमचेच आहे का ते पडताळा
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }ख्रिसमस:{ $slot-2 } कामामुळे तुम्ही लंडनमध्ये अडकलात. ख्रिसमसच्या रात्री तुम्हाला त्यांच्या नऊ जणांच्या टेबलाची आणि तुम्ही पाठवलेल्या राखाडी रूमालाची आठवण आली.
+site.index.christmasworkkeptyouinlondon = { $slot-1 }ख्रिसमस:{ $slot-2 } कामामुळे तुम्ही लंडनमध्ये अडकलात. ख्रिसमसच्या रात्री तुम्हाला त्यांच्या नऊ जणांच्या टेबलाची आणि तुम्ही पाठवलेल्या राखाडी रुमालाची आठवण आली.
 
 site.index.howwerethingsbetweenanneandme = गेल्या वर्षी Anne आणि माझ्यामध्ये सगळे कसे होते?
 
@@ -1306,19 +1306,19 @@ site.index.on16augustoutsidethebighouseyou = { $slot-1 }16 ऑगस्ट, म�
 
 site.index.on16novemberyouagreedtohowshehad = { $slot-1 }16 नोव्हेंबर:{ $slot-2 } धुलाईचे पैसे त्यांनी कसे हाताळले याच्याशी तुम्ही सहमत झालात, आणि ख्रिसमसच्या पैशांतून किती भाग त्या "आधी न लिहिता खर्च करू शकतात" हे तुम्ही सांगितले.
 
-site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 ऑगस्ट, निघताना दाराशी:{ $slot-2 } "मागील बाजू दुरुस्त करा. आणि पत्र लिहाल तेव्हा काहीतरी खरे लिहा."
+site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 ऑगस्ट, निघताना दाराशी:{ $slot-2 } "मागील बाजू दुरुस्त करा. आणि पत्र लिहाल तेव्हा काहीतरी सांगा."
 
-site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 डिसेंबर:{ $slot-2 } "तुम्ही Shottery ओढ्याजवळ मला एक गोष्ट विचारली आणि मी तिचे चुकीचे उत्तर दिले. मी लंडनमध्ये काम करतो. तुम्ही जिथे आहात तिथेच माझे घर आहे." तुम्ही कोणत्याही घराची किंमत अजून पाहिली नसल्याचेही तुम्ही त्यांना सांगितले: "आणखी एखादी काच फुटल्यावर मला सांगा." ({ $slot-3 }लिंक{ $slot-4 })
+site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 डिसेंबर:{ $slot-2 } "तुम्ही Shottery ओढ्याजवळ मला एक गोष्ट विचारली आणि मी तिचे नीट उत्तर दिले नाही. मी लंडनमध्ये काम करतो. तुम्ही जिथे आहात तिथेच माझे घर आहे." अजून कोणत्याही घराची किंमत पाहिली नसल्याचेही तुम्ही त्यांना सांगितले: "आणखी एखादी काच फुटल्यावर मला सांगा." ({ $slot-3 }लिंक{ $slot-4 })
 
-site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 ऑगस्ट:{ $slot-2 } तुम्ही तीन सुरुवाती खोडल्या आणि खरे आकडे व "तीन वर्षे… ते खूप जास्त वाटत असेल तर सांगा" असे लिहिलेले साधे पत्र पाठवले.
+site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 ऑगस्ट:{ $slot-2 } तुम्ही तीन सुरुवाती खोडल्या आणि खरे आकडे आणि "तीन वर्षे… ते खूप जास्त वाटत असेल तर सांगा" असे लिहिलेले साधे पत्र पाठवले.
 
-site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 जुलै:{ $slot-2 } घोडा खूप महाग असल्यामुळे तुम्ही पायी घरी आलात आणि तुमच्या पायांना फोड आले. त्यांनी तुमच्या पायांवर मलमपट्टी केली आणि एवढेच म्हणाल्या, "तुम्ही अंगणात आहात. मी सध्या एवढेच सांगत आहे."
+site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 जुलै:{ $slot-2 } घोडा खूप महाग असल्यामुळे तुम्ही पायी घरी आलात आणि पायांचे फोड फुटलेले होते. त्यांनी तुमच्या पायांवर मलमपट्टी केली आणि एवढेच म्हणाल्या, "तुम्ही अंगणात आहात. मी सध्या एवढेच सांगत आहे."
 
 site.index.on31marchathomeyoupassedonmistress = { $slot-1 }31 मार्च, घरी:{ $slot-2 } तुम्ही Mistress Ansell चे नाटकाविषयीचे मत सांगितले. Anne म्हणाल्या की स्त्रियांनी पुरुषांना थांबवून ठेवले हे बरोबर होते, "आणि एक वर्ष खूप कमी होते," आणि पुढे म्हणाल्या: "सभ्य व्यक्तीच्या शपथेवर आपले एकमत होईल, पण नाट्यगृहावर कधीही होणार नाही." ({ $slot-3 }लिंक{ $slot-4 })
 
 site.index.on5aprilatthebrooksheaskedislondon = { $slot-1 }5 एप्रिल, ओढ्याजवळ:{ $slot-2 } त्यांनी विचारले, "Will, लंडन हे तुम्ही काम करता ते ठिकाण आहे की जिथे राहता ते?" तुम्ही "दोन्ही" म्हणालात, आणि त्या म्हणाल्या, "ही तीन उत्तरे झाली. मी एकच विचारले होते." ({ $slot-3 }लिंक{ $slot-4 }) Oxford मार्गे परत येतानाही तुम्ही याचाच विचार करत होतात.
 
-site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 एप्रिल, पैसे:{ $slot-2 } तुम्ही 60 शिलिंग आणायचे ठरवले होते, पण 42 शिलिंग तुमच्या वडिलांचे कर्ज फेडायला गेल्यामुळे तुम्ही 18 शिलिंग आणलेत. प्रयत्नाबद्दल त्यांनी काही कौतुक केले नाही: "इच्छेने धान्य विकत घेता येत नाही." ({ $slot-3 }लिंक{ $slot-4 })
+site.index.on5aprilmoneyyoudplannedtobring = { $slot-1 }5 एप्रिल, पैसे:{ $slot-2 } तुम्ही 60 शिलिंग आणायचे ठरवले होते, पण 42 शिलिंग गुपचूप तुमच्या वडिलांचे कर्ज फेडायला गेल्यामुळे तुम्ही 18 शिलिंग आणलेत. प्रयत्नाबद्दल त्यांनी काही कौतुक केले नाही: "इच्छेने धान्य विकत घेता येत नाही." ({ $slot-3 }लिंक{ $slot-4 })
 
 site.index.on8augustdontpromisemeahousewill = { $slot-1 }8 ऑगस्ट:{ $slot-2 } "मला घराचे वचन देऊ नका, Will. एखादे घर विकत घ्या, मग मी त्यावर विश्वास ठेवेन." तुम्ही एकही घर पाहिले नसल्याचे मान्य केलेत. ({ $slot-3 }लिंक{ $slot-4 })
 
@@ -1338,9 +1338,9 @@ site.index.readthecode = कोड वाचा
 
 site.index.solpbcacompanyofone = { $slot-1 }, एका व्यक्तीची कंपनी
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } हे वैयक्तिक जर्नल प्लॅटफॉर्म आहे. { $slot-2 } ॲप तुम्ही ॲपसोबत जे शेअर करता ते घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते: तुम्ही वापरत असलेले एजंट काम करू शकतील अशी एक ओपन सोर्स, आधी तुमच्या डिव्हाइसवर असलेली स्मृती. { $slot-3 } तुमच्या स्वतःच्या डिव्हाइसवर इंस्टॉल होते. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } हे वैयक्तिक जर्नल प्लॅटफॉर्म आहे. { $slot-2 } ॲप तुम्ही ॲपसोबत जे शेअर करता ते घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते: तुम्ही वापरत असलेले एजंट जिच्या आधारे काम करू शकतील अशी एक ओपन सोर्स, आधी तुमच्या डिव्हाइसवर असलेली स्मृती. { $slot-3 } तुमच्या स्वतःच्या डिव्हाइसवर इंस्टॉल होते. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
-site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } हे वैयक्तिक जर्नल प्लॅटफॉर्म आहे. तुम्ही जे शेअर करता ते तुमच्या डिव्हाइसवरील तुमच्या जर्नलमध्ये जाते, फक्त तुमच्या मालकीचे. ओपन सोर्स, { $slot-2 } कडून.
+site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } हे वैयक्तिक जर्नल प्लॅटफॉर्म आहे. तुम्ही जे शेअर करता ते तुमच्या डिव्हाइसवरील तुमच्या जर्नलमध्ये जाते, तुमच्या मालकीचे. ओपन सोर्स, { $slot-2 } कडून.
 
 site.index.solstoneisopensourceandfreeall = { $slot-1 } पूर्णपणे ओपन सोर्स आणि मोफत आहे: प्रत्येक प्लॅटफॉर्मवरील { $slot-2 } ॲप, तुमचे जर्नल आणि त्यांच्यातील कनेक्शन, AGPL अंतर्गत. { $slot-3 } स्वतः तुम्हाला कधीही साइन इन करायला सांगत नाही.
 
@@ -1370,7 +1370,7 @@ site.index.weaskedclaudecodethisonceand.v2 = आम्ही { $slot-1 } ला 
 
 site.index.whatgoesin = आत काय जाते
 
-site.index.whatyourjournalrecorded = तुमच्या जर्नलने काय ठेवले
+site.index.whatyourjournalrecorded = तुमच्या जर्नलने कशाची नोंद ठेवली
 
 site.index.youcansafelyletan = तुम्ही निवडलेल्या एजंटला तुमच्या जर्नलमधून सुरक्षितपणे वाचू देऊ शकता, आणि त्याने मागितलेल्या प्रत्येक गोष्टीची नोंद तुमचे जर्नल ठेवते.
 
@@ -1386,13 +1386,13 @@ site.install.alreadyhaveoneaddthesolstoneapp = आधीच एक आहे? �
 
 site.install.alreadyhavesolstonefortmux = आधीच { $slot-1 } for tmux आहे? mac वर, किंवा तुम्ही ते त्याच्या मार्गदर्शकावरून स्वतः सेट अप केले असल्यास, { $slot-2 } ॲप जोडा आणि टर्मिनल चालू करा; ते हलवण्यापूर्वी विचारते. नाहीतर { $slot-3 } वर { $slot-4 } चालवा आणि ते { $slot-5 } ॲपमध्ये हलवण्यापूर्वी विचारते. त्या कॉम्प्युटरवर { $slot-6 } कमांड नाही? त्याऐवजी { $slot-7 } चालवा.
 
-site.install.anapplesiliconmacm1ornewer = { $slot-1 } 15 किंवा नंतरचे असलेला Apple silicon mac (M1 किंवा नवीन). Intel mac ना सपोर्ट नाही.
+site.install.anapplesiliconmacm1ornewer = { $slot-1 } 15 किंवा नंतरचे असलेला apple silicon mac (M1 किंवा नवीन). intel mac ना सपोर्ट नाही.
 
 site.install.androidpermissions = कॅलेंडर, स्क्रीन शेअरिंग आणि इतर परवानग्या
 
 site.install.chatgpt = सेटअपनंतर, तुमच्या जर्नलमध्ये विचारप्रक्रिया उघडा आणि तुमचा ChatGPT प्लॅन वापरण्यासाठी साइन इन करा. तुमचा कॉम्प्युटर प्रोसेस करायची माहिती थेट OpenAI कडे पाठवतो. ChatGPT ला एजंट म्हणून कनेक्ट करणे ही वेगळी निवड आहे.
 
-site.install.checkitsourstheinstallerchecks = { $slot-1 }हे आमचेच आहे का ते पडताळा.{ $slot-2 } इंस्टॉलर { $slot-3 } ने रिलीज स्वाक्षऱ्या तपासतो आणि पॅकेज व आर्काइव्ह त्यांच्या स्वाक्षरी केलेल्या चेकसमशी ताडून पाहतो. पॅकेज रिपॉझिटरी आमच्या OpenPGP कीने ({ $slot-4 }) स्वाक्षरी केलेल्या आहेत, आणि तिच्या आर्मर्ड की फाइलवर आमच्या रिलीज कीची { $slot-5 } स्वाक्षरी आहे. जर्नलच्या स्वाक्षरी केलेल्या रिलीज नोंदी { $slot-6 }trust.{ $slot-7 }{ $slot-8 } वर आहेत.
+site.install.checkitsourstheinstallerchecks = { $slot-1 }हे आमचेच आहे का ते पडताळा.{ $slot-2 } इंस्टॉलर { $slot-3 } ने रिलीज स्वाक्षऱ्या तपासतो आणि पॅकेज आणि आर्काइव्ह त्यांच्या स्वाक्षरी केलेल्या चेकसमशी ताडून पाहतो. पॅकेज रिपॉझिटरी आमच्या OpenPGP कीने ({ $slot-4 }) स्वाक्षरी केलेल्या आहेत, आणि तिच्या आर्मर्ड की फाइलवर आमच्या रिलीज कीची { $slot-5 } स्वाक्षरी आहे. जर्नलच्या स्वाक्षरी केलेल्या रिलीज नोंदी { $slot-6 }trust.{ $slot-7 }{ $slot-8 } वर आहेत.
 
 site.install.connecttoyourjournal = तुमच्या जर्नलशी कनेक्ट करा
 
@@ -1412,7 +1412,7 @@ site.install.iospermissions = तुम्ही फोटो किंवा �
 
 site.install.journal = जर्नल
 
-site.install.journalanddesktopappx8664intel = जर्नल आणि डेस्कटॉप ॲप: x86_64 (intel किंवा amd) अथवा arm64. तुमच्याकडे कोणते आहे याची खात्री नाही? { $slot-1 } मुळे x86_64, किंवा arm64 वर aarch64 दिसते. याव्यतिरिक्त इतर कशालाही सपोर्ट नाही.
+site.install.journalanddesktopappx8664intel = जर्नल आणि डेस्कटॉप ॲप: x86_64 (intel किंवा amd) अथवा arm64. तुमच्याकडे कोणते आहे याची खात्री नाही? { $slot-1 } चालवल्यावर x86_64, किंवा arm64 वर aarch64 दिसते. याव्यतिरिक्त इतर कशालाही सपोर्ट नाही.
 
 site.install.journalapp = journal ॲप
 
@@ -1424,7 +1424,7 @@ site.install.onlinuxfromjournal2082 = { $slot-1 }{ $slot-2 } वर:{ $slot-3 } 
 
 site.install.onopensuse = openSUSE वर:
 
-site.install.openyourjournalthenopen = तुमचे जर्नल उघडा, नंतर { $slot-1 }agents{ $slot-2 } उघडा. mac वर किंवा { $slot-3 } वर, journal ॲपमध्ये { $slot-4 }open your journal{ $slot-5 } निवडा. { $slot-6 } वर, { $slot-7 } ने थेट तिथे जाता येते.
+site.install.openyourjournalthenopen = तुमचे जर्नल उघडा, नंतर { $slot-1 }एजंट{ $slot-2 } उघडा. mac वर किंवा { $slot-3 } वर, journal ॲपमध्ये { $slot-4 }तुमचे जर्नल उघडा{ $slot-5 } निवडा. { $slot-6 } वर, { $slot-7 } ने थेट तिथे जाता येते.
 
 site.install.partofthesolstoneapp = mac आणि { $slot-2 } वरील { $slot-1 } ॲपचा भाग, अशा कॉम्प्युटरसाठी ज्यावर tmux आहे आणि जर्नल आधीच सेट अप केलेले आहे.
 
@@ -1454,13 +1454,13 @@ site.install.theinstallerverifiesreleaseswith = इंस्टॉलर { $slot
 
 site.install.thejournalrunsonwindows1022h2 = जर्नल x86_64 वरील { $slot-1 } 10 (22H2) किंवा 11 वर (intel किंवा amd, { $slot-2 } सेटिंग्जमध्ये x64 म्हणून दिसते), किंवा arm64 वरील { $slot-3 } 11 वर ({ $slot-4 } सेटिंग्जमध्ये ARM-based म्हणून दिसते) चालते. इंस्टॉल करण्यासाठी ॲडमिनिस्ट्रेटर ॲक्सेसची गरज नाही.
 
-site.install.thenopensolstonefromyour = नंतर तुमच्या ॲप मेनूमधून { $slot-1 } उघडा. तुमचे जर्नल या कॉम्प्युटरवर असल्यास, त्याचा { $slot-2 }journal{ $slot-3 } टॅब ते शोधतो आणि एका क्लिकमध्ये कनेक्ट करतो. जर्नल दुसऱ्या कॉम्प्युटरवर असल्यास, त्या जर्नलमध्ये { $slot-4 }network{ $slot-5 } उघडा, पेअरिंग लिंक बनवण्यासाठी { $slot-6 }pair a device{ $slot-7 } निवडा आणि ती टॅबमध्ये पेस्ट करा, किंवा लिंक उघडून { $slot-8 }{ $slot-9 } ॲपमध्ये उघडा{ $slot-10 } निवडा. { $slot-11 } तुमच्या ॲप मेनूमधून उघडत नसल्यास, { $slot-12 }{ $slot-13 } ॲप मार्गदर्शकात{ $slot-14 } लागणाऱ्या पॅकेजची सूची आहे, आणि त्यात टर्मिनलवरून पेअर कसे करायचे हेही सांगितले आहे.
+site.install.thenopensolstonefromyour = नंतर तुमच्या ॲप मेनूमधून { $slot-1 } उघडा. तुमचे जर्नल या कॉम्प्युटरवर असल्यास, त्याचा { $slot-2 }जर्नल{ $slot-3 } टॅब ते शोधतो आणि एका क्लिकमध्ये कनेक्ट करतो. जर्नल दुसऱ्या कॉम्प्युटरवर असल्यास, त्या जर्नलमध्ये { $slot-4 }नेटवर्क{ $slot-5 } उघडा, पेअरिंग लिंक बनवण्यासाठी { $slot-6 }डिव्हाइस पेअर करा{ $slot-7 } निवडा आणि ती टॅबमध्ये पेस्ट करा, किंवा लिंक उघडून { $slot-8 }{ $slot-9 } ॲपमध्ये उघडा{ $slot-10 } निवडा. { $slot-11 } तुमच्या ॲप मेनूमधून उघडत नसल्यास, { $slot-12 }{ $slot-13 } ॲप मार्गदर्शकात{ $slot-14 } लागणाऱ्या पॅकेजची सूची आहे, आणि त्यात टर्मिनलवरून पेअर कसे करायचे हेही सांगितले आहे.
 
 site.install.thesolstoneappforlinux = { $slot-2 } साठी { $slot-1 } ॲप
 
 site.install.thesolstoneappformac = mac साठी { $slot-1 } ॲप
 
-site.install.turnonterminalinthe = { $slot-1 } ॲपच्या सेटिंग्जमध्ये टर्मिनल चालू करा आणि ते तुमची tmux सेशन घेते, व ते सर्व तुमच्या जर्नलमध्ये जाते. डेस्कटॉप नसलेल्या { $slot-2 } कॉम्प्युटरवर ॲप फक्त टर्मिनलसह चालते. तिथे ते तुमच्या जर्नलशी पेअर करा, नंतर { $slot-3 } चालवा.
+site.install.turnonterminalinthe = { $slot-1 } ॲपच्या सेटिंग्जमध्ये टर्मिनल चालू करा आणि ते तुमची tmux सेशन घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. डेस्कटॉप नसलेल्या { $slot-2 } कॉम्प्युटरवर ॲप फक्त टर्मिनलसह चालते. तिथे ते तुमच्या जर्नलशी पेअर करा, नंतर { $slot-3 } चालवा.
 
 site.join.about = solstone विषयी
 
@@ -1476,7 +1476,7 @@ site.join.invalid = या आमंत्रणात वैध स्पेस
 
 site.join.javascript = हे आमंत्रण उघडण्यासाठी JavaScript चालू करा.
 
-site.join.lead = कोणीतरी तुम्हाला शेअर केलेल्या स्मृतीच्या स्पेसमध्ये आमंत्रित केले आहे. ते solstone ॲपमध्ये उघडा, किंवा शेअर केलेल्या आठवणी वाचणाऱ्या दुसऱ्या Atmosphere ॲपसाठी स्पेसचा पत्ता कॉपी करा.
+site.join.lead = कोणीतरी तुम्हाला शेअर केलेल्या स्मृतीच्या स्पेसमध्ये आमंत्रित केले आहे. ती solstone ॲपमध्ये उघडा, किंवा शेअर केलेल्या आठवणी वाचणाऱ्या दुसऱ्या Atmosphere ॲपसाठी स्पेसचा पत्ता कॉपी करा.
 
 site.join.manual = खालील स्पेसचा पत्ता निवडा, नंतर तो कॉपी करा.
 
@@ -1570,7 +1570,7 @@ site.pagedownloadandroid.androidasksyouabouteachofthese = { $slot-1 } तुम�
 
 site.pagedownloadandroid.androidgrantsthesewhentheappinstalls = ॲप इंस्टॉल होते तेव्हा { $slot-1 } या परवानग्या देते. ते त्यांच्याबाबत विचारत नाही, कारण यांपैकी कोणतीही स्वतःहून खाजगी गोष्टींपर्यंत पोहोचत नाही.
 
-site.pagedownloadandroid.androidmakesanappdeclarewhatkind = तुम्ही दुसऱ्या ॲपमध्ये असताना सतत सूचनेसह कोणत्या प्रकारचे काम सुरू ठेवायचे हे { $slot-1 } प्रत्येक ॲपला जाहीर करायला लावते. ही ती घोषणा आहे, आणि यातून कोणतीही परवानगी मिळत नाही. मायक्रोफोन, कॅमेरा व स्थान आणि तुम्ही स्क्रीन स्रोत चालू करता तेव्हा { $slot-2 } चा प्रश्न हेच खरे नियंत्रण आहे.
+site.pagedownloadandroid.androidmakesanappdeclarewhatkind = तुम्ही दुसऱ्या ॲपमध्ये असताना ॲप कोणत्या प्रकारचे काम सुरू ठेवते हे, सुरू असलेल्या सूचनेसह, { $slot-1 } प्रत्येक ॲपला जाहीर करायला लावते. ही ती घोषणा आहे, आणि यातून कोणतीही परवानगी मिळत नाही. काय वापरता येईल हे अजूनही मायक्रोफोन, कॅमेरा आणि स्थान यांच्या परवानग्या आणि तुम्ही स्क्रीन स्रोत चालू करता तेव्हा { $slot-2 } विचारत असलेला प्रश्न यांवरच ठरते.
 
 site.pagedownloadandroid.checkthefileisours = फाइल आमचीच आहे का ते पडताळा
 
@@ -1586,7 +1586,7 @@ site.pagedownloadandroid.ifyouhavetheandroidbuildtools = तुमच्या�
 
 site.pagedownloadandroid.ifyourphonehasgoogleplayservices = तुमच्या फोनवर { $slot-1 } सेवा असल्यास, इंस्टॉल करताना Play Protect फाइल तपासते, आणि { $slot-2 }Play Protect ने पूर्वी न पाहिलेल्या आवृत्तीसाठी ते थांबून विचारते{ $slot-3 }. आमचा प्रत्येक रिलीज ही त्याने पूर्वी न पाहिलेली फाइल असते, त्यामुळे नवीन आवृत्ती इंस्टॉल करताना प्रत्येक वेळी याची अपेक्षा ठेवा:
 
-site.pagedownloadandroid.nothingwhenyouopenittheapp = उघडताना काहीही नाही. ॲप प्रत्येक स्रोत बंद ठेवून सुरू होते, आणि प्रत्येक स्रोत तुम्ही तो चालू करता तेव्हाच स्वतःची परवानगी मागतो. ऑडिओ स्क्रीन, कॅमेरा किंवा स्थानाबाबत नव्हे तर मायक्रोफोनबाबत विचारते.
+site.pagedownloadandroid.nothingwhenyouopenittheapp = उघडताना काहीही नाही. ॲप प्रत्येक स्रोत बंद ठेवून सुरू होते, आणि प्रत्येक स्रोत तुम्ही तो चालू करता तेव्हाच स्वतःची परवानगी मागतो. ऑडिओची स्क्रीन मायक्रोफोनबाबत विचारते, कॅमेऱ्याबाबत किंवा स्थानाबाबत नाही.
 
 site.pagedownloadandroid.onadegoogledphonethereis = Google नसलेल्या फोनवर Play Protect ची पायरी नसते, कारण ते चालवणारे काहीही तिथे नसते. पायरी 2 मधील { $slot-1 }अज्ञात स्रोत ॲप्स इंस्टॉल करा{ $slot-2 } ही परवानगी { $slot-3 } ची स्वतःची आहे आणि ती अजूनही लागू होते: ती { $slot-5 } चा नव्हे तर { $slot-4 } चा भाग आहे. आम्ही याची GrapheneOS वर चाचणी केलेली नाही, त्यामुळे आम्ही न पाहिलेल्या स्क्रीनचे वर्णन करणार नाही. तुम्ही ते वापरत असल्यास आणि या पेजवरील काहीही त्यासाठी चुकीचे असल्यास { $slot-6 }आम्हाला सांगा{ $slot-7 }, आम्ही पेज दुरुस्त करू.
 
@@ -1596,7 +1596,7 @@ site.pagedownloadandroid.phoneswithoutgoogleplayservices = { $slot-1 } सेव
 
 site.pagedownloadandroid.playprotect = Play Protect
 
-site.pagedownloadandroid.soalargefileyouimportcan = म्हणजे तुम्ही इंपोर्ट केलेली मोठी फाइल तुम्ही दुसऱ्या ॲपमध्ये असतानाही तुमच्या जर्नलकडे पाठवली जाऊ शकते, ज्याच्या नोटिफिकेशनमध्ये प्रगती दिसते आणि तुम्हाला ती रद्द करता येते. android 14 आणि नंतरचे ते वापरते.
+site.pagedownloadandroid.soalargefileyouimportcan = म्हणजे तुम्ही इंपोर्ट केलेली मोठी फाइल तुम्ही दुसऱ्या ॲपमध्ये असतानाही तुमच्या जर्नलकडे पाठवली जाऊ शकते; एका नोटिफिकेशनमध्ये तिची प्रगती दिसते आणि तिथून तुम्ही ती रद्द करू शकता. android 14 आणि नंतरचे ते वापरते.
 
 site.pagedownloadandroid.soaplacecansitalongsidewhat = म्हणजे तुमच्या जर्नलमध्ये ॲप जे घेते त्याच्यासोबत ठिकाणही राहू शकते. ॲप फक्त अंदाजे स्थान मागते, अचूक कधीही नाही.
 
@@ -1608,15 +1608,15 @@ site.pagedownloadandroid.sotheappsowninternalmessages = म्हणजे त�
 
 site.pagedownloadandroid.sotheongoingnoticestayswhereyou = म्हणजे सुरू असलेली सूचना कोपऱ्यात लपण्याऐवजी तुम्हाला दिसेल तिथेच राहते.
 
-site.pagedownloadandroid.soyoucanseetheongoingnotice = म्हणजे ऑडिओ, कॅमेरा, स्थान किंवा स्क्रीन चालू असताना तुम्हाला सुरू असलेली सूचना दिसेल, त्यांपैकी एखादे थांबल्यावर समजेल, आणि तुम्ही चालू केल्यास तुमच्या जर्नलमधील नोटिफिकेशन दिसतील. नकार दिल्यास स्रोत चालू राहतात; तुम्हाला फक्त सूचना दिसत नाहीत, आणि तुम्ही त्या नंतर सेटिंग्जमध्ये चालू करू शकता. { $slot-1 } 12 आणि त्यापूर्वीच्या आवृत्त्या विचारत नाहीत, आणि इंस्टॉलपासूनच त्यांना अनुमती देतात.
+site.pagedownloadandroid.soyoucanseetheongoingnotice = म्हणजे ऑडिओ, कॅमेरा, स्थान किंवा स्क्रीन चालू असताना तुम्हाला सुरू असलेली सूचना दिसेल, त्यांपैकी एखादे थांबल्यावर समजेल, आणि तुम्ही चालू केल्यास तुमच्या जर्नलमधील नोटिफिकेशन दिसतील. नकार दिल्यास स्रोत चालू राहतात; तुम्हाला फक्त सूचना दिसत नाहीत, आणि तुम्ही त्या नंतर सेटिंग्जमध्ये चालू करू शकता. { $slot-1 } 12 आणि त्यापूर्वीच्या आवृत्त्या विचारत नाहीत, आणि इंस्टॉल केल्यापासूनच त्यांना अनुमती देतात.
 
 site.pagedownloadandroid.thatlistisreadoutofthe = ती सूची आमच्या सोर्स कोडमधून नव्हे तर तुम्ही डाउनलोड करणार असलेल्या फाइलमधून वाचली जाते. ॲप ज्या लायब्ररींवर बनवले आहे त्यांतील परवानग्या { $slot-1 } एकत्र करते, आणि वरील शेवटच्या दोन तशाच येतात. तुमच्याकडे { $slot-2 } बिल्ड टूल्स असल्यास ती स्वतः वाचा:
 
-site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = त्यामुळे प्रत्येक स्वाक्षरीकर्त्यासाठी अनेक हॅश दिसतात. तुलना करायची ओळ म्हणजे { $slot-1 }, त्याखालील SHA-1 किंवा MD5 ओळी नाहीत: ती वेगळी मूल्ये आहेत आणि जुळणार नाहीत.
+site.pagedownloadandroid.thatprintsseveraldigestspersignerthe = या कमांडने प्रत्येक स्वाक्षरीकर्त्यासाठी अनेक हॅश दिसतात. तुलना करायची ओळ म्हणजे { $slot-1 }, तिच्याखालील SHA-1 किंवा MD5 ओळी नव्हेत: ती वेगळी मूल्ये आहेत आणि जुळणार नाहीत.
 
-site.pagedownloadandroid.theaudiosourcetakesinwhatyou = ऑडिओ स्रोत तुम्ही ॲपसोबत जे शेअर करता ते घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. तुम्ही ऑडिओ पहिल्यांदा चालू करता तेव्हा ही परवानगी मागितली जाते.
+site.pagedownloadandroid.theaudiosourcetakesinwhatyou = ऑडिओ स्रोत तुम्ही ॲपसोबत जे शेअर करता ते घेतो, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. तुम्ही ऑडिओ पहिल्यांदा चालू करता तेव्हा ही परवानगी मागितली जाते.
 
-site.pagedownloadandroid.thecalendarsourcereadstheeventsthis = कॅलेंडर स्रोत या फोनमध्ये साठवलेले इव्हेंट वाचतो. कोणती कॅलेंडर आणि किती मागच्या दिवसांपर्यंत हे तुम्ही निवडता, आणि तुम्ही पुष्टी करेपर्यंत तुमच्या जर्नलमध्ये काहीही जात नाही. त्यानंतर, कोणतीही सुरू असलेली सूचना न दाखवता ॲप पार्श्वभूमीत पुन्हा तपासते, आणि नवीन किंवा बदललेले इव्हेंट तुमच्या जर्नलमध्ये जातात. ते फक्त वाचते: ते कधीही इव्हेंट जोडत नाही किंवा कधीही बदलत नाही. तुम्ही पहिल्यांदा कॅलेंडर चालू करता तेव्हा विचारले जाते.
+site.pagedownloadandroid.thecalendarsourcereadstheeventsthis = कॅलेंडर स्रोत या फोनमध्ये साठवलेले इव्हेंट वाचतो. कोणती कॅलेंडर आणि किती मागच्या दिवसांपर्यंत हे तुम्ही निवडता, आणि तुम्ही पुष्टी करेपर्यंत तुमच्या जर्नलमध्ये काहीही जात नाही. त्यानंतर, कोणतीही सुरू असलेली सूचना न दाखवता ॲप पार्श्वभूमीत पुन्हा तपासते, आणि नवीन किंवा बदललेले इव्हेंट तुमच्या जर्नलमध्ये जातात. हा स्रोत फक्त वाचतो: तो कधीही इव्हेंट जोडत नाही किंवा कधीही बदलत नाही. तुम्ही पहिल्यांदा कॅलेंडर चालू करता तेव्हा विचारले जाते.
 
 site.pagedownloadandroid.thedigest = हॅश
 
@@ -1624,7 +1624,7 @@ site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = { $slot-1 } न 
 
 site.pagedownloadandroid.thequotedwordsbelowareandroids = खाली दिलेले अवतरणातील शब्द { $slot-1 } चे स्वतःचे आहेत, जे { $slot-2 } 16 चालणाऱ्या Samsung Galaxy फोनवरून घेतले आहेत. फोन कंपन्या ही शब्दरचना बदलतात, त्यामुळे तुमच्या फोनवर ती थोडी वेगळी दिसू शकते. तुम्ही अनुमती देता त्या दोन गोष्टी 8.0 पासून प्रत्येक { $slot-3 } वर सारख्याच आहेत.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = या ॲपमध्ये कोणताही ॲनालिटिक्स किंवा ट्रॅकिंग कोड नाही. सोर्स खाली लिंक केलेला आहे, आणि बिल्ड त्याने नमूद केलेल्या ॲनालिटिक्स आणि क्रॅश-रिपोर्टिंग डिपेंडन्सी नाकारतो. ॲप जे घेते ते तुम्ही पेअर केलेल्या तुमच्या कॉम्प्युटरवरील जर्नलमध्ये जाते. तुमच्या स्वतःच्या नेटवर्कबाहेरून त्या जर्नलपर्यंत पोहोचण्यासाठी खाजगी नेटवर्क वापरले जाते, आणि ते तुम्ही स्वतः चालवलेल्या नेटवर्कऐवजी { $slot-1 } चालवत असलेला रिले असल्यास, तो वाचू न शकणारे एन्क्रिप्टेड बाइट पुढे पाठवतो. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = या ॲपमध्ये कोणताही ॲनालिटिक्स किंवा ट्रॅकिंग कोड नाही. सोर्स खाली लिंक केलेला आहे, आणि बिल्ड त्याने नमूद केलेल्या ॲनालिटिक्स आणि क्रॅश-रिपोर्टिंग डिपेंडन्सी नाकारतो. ॲप जे घेते ते तुम्ही पेअर केलेल्या तुमच्या कॉम्प्युटरवरील जर्नलमध्ये जाते. तुमच्या स्वतःच्या नेटवर्कबाहेरून त्या जर्नलपर्यंत पोहोचण्यासाठी खाजगी नेटवर्क वापरले जाते, आणि ते तुम्ही स्वतः चालवलेल्या नेटवर्कऐवजी { $slot-1 } चालवत असलेला रिले असल्यास, तो एन्क्रिप्टेड बाइट पुढे पाठवतो, पण ते वाचू शकत नाही. तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
 site.pagedownloadandroid.thescreensourceisntonthat = स्क्रीन स्रोत त्या सूचीत नाही. तुम्ही तो चालू करता तेव्हा { $slot-1 } त्याबाबत वेगळे विचारते. तुमचा फोन रीस्टार्ट झाल्यावर तुम्ही पुन्हा चालू करेपर्यंत तो बंद राहतो.
 
@@ -1638,7 +1638,7 @@ site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }या�
 
 site.pagedownloadandroid.tofinishapieceofworkrather = स्क्रीन बंद झाल्यावर एखादे काम अर्धवट न सोडता पूर्ण करण्यासाठी. हे आमच्या कोडमधून नव्हे तर AndroidX च्या बॅकग्राउंड-वर्क लायब्ररीमधून येते.
 
-site.pagedownloadandroid.toreachthejournalyoupairedwith = तुम्ही पेअर केलेल्या जर्नलपर्यंत पोहोचण्यासाठी आणि गेलेले नेटवर्क व बंद झालेले जर्नल यांतील फरक ओळखण्यासाठी.
+site.pagedownloadandroid.toreachthejournalyoupairedwith = तुम्ही पेअर केलेल्या जर्नलपर्यंत पोहोचण्यासाठी आणि गेलेले नेटवर्क आणि बंद झालेले जर्नल यांतील फरक ओळखण्यासाठी.
 
 site.pagedownloadandroid.turnusbdebuggingbackoffwhenyou = तुमचे काम झाल्यावर USB डीबगिंग पुन्हा बंद करा. दोन्ही कमांड तेच मूल्य वेगवेगळ्या स्वरूपात दाखवतात, आणि दोन्ही वरील फिंगरप्रिंटच आहेत: { $slot-1 } ते छोट्या अक्षरांमध्ये कोलनशिवाय देते, तर फोन मोठ्या अक्षरांमध्ये कोलनसह दाखवतो.
 
@@ -1664,15 +1664,15 @@ site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = Apple silicon m
 
 site.pagedownloadjournal.justthesolstoneapp = फक्त { $slot-1 } ॲप
 
-site.pagedownloadjournal.openthejournalappandchooseupdates = अपडेट तपासण्यासाठी journal ॲप उघडा आणि त्याच्या साइडबारमध्ये { $slot-1 }updates{ $slot-2 } निवडा.
+site.pagedownloadjournal.openthejournalappandchooseupdates = अपडेट तपासण्यासाठी journal ॲप उघडा आणि त्याच्या साइडबारमध्ये { $slot-1 }अपडेट{ $slot-2 } निवडा.
 
 site.pagedownloadjournal.thejournalisthememoryitsown = जर्नल ही स्मृती आहे, त्याचे स्वतःचे डॉक ॲप, स्वाक्षरी केलेले आणि नोटराइझ केलेले. Apple silicon mac साठी ते डाउनलोड करा.
 
-site.pagedownloadjournal.thejournalisunavailablewhiletheapp = ॲप रीस्टार्ट होत असताना जर्नल उपलब्ध नसते. ते उघडल्यावर { $slot-1 }open your journal{ $slot-2 } निवडा आणि त्याच्या स्थितीच्या तपशिलात आवृत्ती तपासा.
+site.pagedownloadjournal.thejournalisunavailablewhiletheapp = ॲप रीस्टार्ट होत असताना जर्नल उपलब्ध नसते. ॲप उघडल्यावर { $slot-1 }तुमचे जर्नल उघडा{ $slot-2 } निवडा आणि त्याच्या स्थितीच्या तपशिलात आवृत्ती तपासा.
 
-site.pagedownloadjournal.thisisthejournalappwhereyour = हे { $slot-1 }journal ॲप{ $slot-2 } आहे, जिथे तुमचे जर्नल राहते. हे { $slot-3 } ॲपपेक्षा वेगळे ॲप आहे: ते उघडा, आणि पहिल्यांदा सुरू होताना ते तुमच्या जर्नलला जागा देते व त्यावर तुमची खूण ठरवते. यासाठी { $slot-4 } 15 किंवा नंतरचे असलेला Apple silicon mac (M1 किंवा नवीन) लागतो; Intel mac ना सपोर्ट नाही. नवीन mac सेट अप करत आहात? तुम्हाला दोन्ही लागतील, आणि { $slot-5 }दोन्ही mac ॲप्स एकाच डाउनलोडमध्ये येतात{ $slot-6 }.
+site.pagedownloadjournal.thisisthejournalappwhereyour = हे { $slot-1 }journal ॲप{ $slot-2 } आहे, जिथे तुमचे जर्नल राहते. हे { $slot-3 } ॲपपेक्षा वेगळे ॲप आहे: ते उघडा, आणि पहिल्यांदा सुरू होताना ते तुमच्या जर्नलला जागा देते आणि ते तुमचे असल्याची खूण करते. यासाठी { $slot-4 } 15 किंवा नंतरचे असलेला Apple silicon mac (M1 किंवा नवीन) लागतो; Intel mac ना सपोर्ट नाही. नवीन mac सेट अप करत आहात? तुम्हाला दोन्ही लागतील, आणि { $slot-5 }दोन्ही mac ॲप्स एकाच डाउनलोडमध्ये येतात{ $slot-6 }.
 
-site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = हा डाउनलोड स्वतः इंस्टॉल करण्यासाठी journal ॲप बंद करा, डाउनलोड केलेली डिस्क इमेज उघडा, { $slot-1 }Applications{ $slot-2 } फोल्डरमधील journal ॲप बदला, आणि नंतर पुन्हा उघडा. ॲप बदलल्याने तुमचे जर्नल आणि निवडलेले ठिकाण सुरक्षित राहते. तुमचे जर्नल ॲपच्या बाहेर राहते.
+site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = हा डाउनलोड स्वतः इंस्टॉल करण्यासाठी journal ॲप बंद करा, डाउनलोड केलेली डिस्क इमेज उघडा, { $slot-1 }Applications{ $slot-2 } फोल्डरमधील journal ॲपच्या जागी नवीन ॲप ठेवा, आणि नंतर पुन्हा उघडा. ॲप बदलले तरी तुमचे जर्नल आणि त्याचे निवडलेले ठिकाण तशीच राहतात. तुमचे जर्नल ॲपच्या बाहेर राहते.
 
 site.pagedownloadjournalwindows.afteritinstalls = इंस्टॉल झाल्यानंतर
 
@@ -1682,13 +1682,13 @@ site.pagedownloadjournalwindows.beforeyoudownload = डाउनलोड कर
 
 site.pagedownloadjournalwindows.choosecontinueinthesolstoneappits = { $slot-1 }{ $slot-2 } ॲपमध्ये पुढे सुरू ठेवा{ $slot-3 } निवडा. त्याची पेअरिंग लिंक आधीच भरलेली असते. तुम्हाला ॲप हवे असल्यास ते कुठून मिळवायचे ते विंडो दाखवते. ते इंस्टॉल करा, नंतर जर्नल विंडोमध्ये परत या आणि पुढे सुरू ठेवा.
 
-site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } ॲपमधील स्रोतांच्या पायऱ्या पूर्ण करा, नंतर { $slot-2 }जर्नल उघडा{ $slot-3 } निवडा.
+site.pagedownloadjournalwindows.followthesourcestepsinthesolstone = { $slot-1 } ॲपमधील स्रोतांच्या पायऱ्या पूर्ण करा, नंतर { $slot-2 }तुमचे जर्नल उघडा{ $slot-3 } निवडा.
 
 site.pagedownloadjournalwindows.localthinkingneedsacompatiblegpuon = लोकल विचारप्रक्रियेसाठी सुसंगत GPU लागतो. arm64 PC वर याची GPU वरील चाचणी झालेली नाही. तुम्ही विचारप्रक्रियेचा दुसरा पर्याय निवडू शकता किंवा नंतर सेट अप करू शकता.
 
 site.pagedownloadjournalwindows.noadministratoraccessneeded = ॲडमिनिस्ट्रेटर ॲक्सेसची गरज नाही
 
-site.pagedownloadjournalwindows.openjournalfromthestartmenufollow = Start मेनूमधून { $slot-1 }journal{ $slot-2 } उघडा. तुमच्या जर्नलची खूण आणि विचारप्रक्रिया कुठे होईल हे निवडण्यासाठी त्याच्या विंडोमधील पायऱ्या पाळा. तुम्ही विचारप्रक्रिया नंतर सेट अप करू शकता.
+site.pagedownloadjournalwindows.openjournalfromthestartmenufollow = Start मेनूमधून { $slot-1 }journal{ $slot-2 } उघडा. तुमच्या जर्नलची खूण आणि विचारप्रक्रिया कुठे होईल हे निवडण्यासाठी त्याच्या विंडोमधील पायऱ्या पूर्ण करा. तुम्ही विचारप्रक्रिया नंतर सेट अप करू शकता.
 
 site.pagedownloadjournalwindows.prefertheterminal = टर्मिनल पसंत आहे का?
 
@@ -1722,7 +1722,7 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = स्वतंत्र
 
 site.pagedownloadmac.experiences = अनुभव
 
-site.pagedownloadmac.installbothappsthenopeneitherone = दोन्ही ॲप्स इंस्टॉल करा, नंतर दोन्हींपैकी कोणतेही एक उघडा. सेटअप तुम्हाला तुमच्या जर्नलचे फोल्डर, कायमची खूण आणि विचारप्रक्रियेची निवड यांमधून नेतो, आणि नंतर तुम्हाला काय शेअर करायचे आहे ते विचारतो. तुम्ही चालू करेपर्यंत तुमचा मायक्रोफोन आणि स्क्रीन बंद राहतात. शेवटी तुमचे जर्नल उघडते.
+site.pagedownloadmac.installbothappsthenopeneitherone = दोन्ही ॲप्स इंस्टॉल करा, नंतर दोन्हींपैकी कोणतेही एक उघडा. सेटअप तुम्हाला तुमच्या जर्नलचे फोल्डर, कायमची खूण आणि विचारप्रक्रियेची निवड यांबाबत मार्गदर्शन करतो, आणि नंतर तुम्हाला काय शेअर करायचे आहे ते विचारतो. तुम्ही चालू करेपर्यंत तुमचा मायक्रोफोन आणि स्क्रीन बंद राहतात. शेवटी तुमचे जर्नल उघडते.
 
 site.pagedownloadmac.justoneofthem = त्यांपैकी फक्त एक
 
@@ -1770,7 +1770,7 @@ site.pageinstall.addthedesktopapp = डेस्कटॉप ॲप जोडा
 
 site.pageinstall.addyourjournaltoyouragentwith = एजंट ॲपमध्ये दाखवलेल्या ओळीने तुमचे जर्नल तुमच्या एजंटमध्ये जोडा. प्रत्येक कॉम्प्युटरवर ती ओळ तुमच्या एजंटला { $slot-1 } कडे निर्देशित करते.
 
-site.pageinstall.afterconnectingchooseopenyourjournalin = कनेक्ट झाल्यावर, { $slot-3 } ॲपमध्ये { $slot-1 }जर्नल उघडा{ $slot-2 } निवडा.
+site.pageinstall.afterconnectingchooseopenyourjournalin = कनेक्ट झाल्यावर, { $slot-3 } ॲपमध्ये { $slot-1 }तुमचे जर्नल उघडा{ $slot-2 } निवडा.
 
 site.pageinstall.afterupdatingreopenyourjournalandcheck = अपडेट केल्यानंतर, तुमचे जर्नल पुन्हा उघडा आणि त्याच्या स्थितीच्या तपशिलात आवृत्ती तपासा.
 
@@ -1780,9 +1780,9 @@ site.pageinstall.android = { $slot-1 }
 
 site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 किंवा नंतरचे. { $slot-2 } वर मोफत.
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP सपोर्ट करणारा कोणताही एजंट त्याच कॉम्प्युटरवरून तुमच्या जर्नलशी कनेक्ट होऊ शकतो. या कनेक्शनमधून तुमचा एजंट तुमचे जर्नल शोधू आणि वाचू शकतो, तसेच स्वतःच्या नोट्स तिथे ठेवू शकतो. तो इतर काहीही जोडू, बदलू किंवा हटवू शकत नाही.
+site.pageinstall.anyagentthatspeaksmcpcanconnect = MCP सपोर्ट करणारा कोणताही एजंट त्याच कॉम्प्युटरवरून तुमच्या जर्नलशी कनेक्ट होऊ शकतो. या कनेक्शनमधून तुमचा एजंट तुमच्या जर्नलमध्ये शोधू आणि ते वाचू शकतो, तसेच स्वतःच्या नोट्स तिथे ठेवू शकतो. तो इतर काहीही जोडू, बदलू किंवा हटवू शकत नाही.
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = { $slot1 } सपोर्ट करणारा कोणताही एजंट त्याच कॉम्प्युटरवरून तुमच्या जर्नलशी कनेक्ट होऊ शकतो. या कनेक्शनमधून तुमचा एजंट तुमचे जर्नल शोधू आणि वाचू शकतो, तसेच स्वतःच्या नोट्स ठेवू शकतो किंवा तुम्ही स्वीकारण्याची वाट पाहणाऱ्या सूचना देऊ शकतो. तो इतर काहीही बदलू किंवा हटवू शकत नाही.
+site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = { $slot1 } सपोर्ट करणारा कोणताही एजंट त्याच कॉम्प्युटरवरून तुमच्या जर्नलशी कनेक्ट होऊ शकतो. या कनेक्शनमधून तुमचा एजंट तुमच्या जर्नलमध्ये शोधू आणि ते वाचू शकतो, तसेच स्वतःच्या नोट्स ठेवू शकतो किंवा तुम्ही स्वीकारेपर्यंत थांबून राहणाऱ्या सुचवलेल्या गोष्टी ठेवू शकतो. तो इतर काहीही बदलू किंवा हटवू शकत नाही.
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = तुमची स्वतःची प्रदाता की ({ $slot-1 }, Gemini किंवा GPT) वापरा, किंवा तुम्ही चालवत असलेला { $slot-2 }-सुसंगत एंडपॉइंट वापरा. तुमचे जर्नल विचारप्रक्रियेसाठी जे पाठवते ते तुमचा प्रदाता त्याच्या स्वतःच्या अटींनुसार पाहतो, आणि तुम्ही त्याला थेट पैसे देता. { $slot-3 } या मार्गात कधीही नसते.
 
@@ -1810,7 +1810,7 @@ site.pageinstall.choosewhatyoushare = तुम्ही काय शेअर 
 
 site.pageinstall.chooseyourplatform = तुमचा प्लॅटफॉर्म निवडा
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }कोडिंग एजंट skill:{ $slot2 } mac, { $slot3 } आणि { $slot4 } वर, जिथे एजंटचे फोल्डर असेल तिथे सेटअप { $slot6 }, { $slot7 }, { $slot8 } आणि { $slot9 } मध्ये { $slot5 } skill इंस्टॉल करतो. जर्नल सुरू झाल्यावर ते रिफ्रेश करते आणि नवीन कॉन्फिगर केलेल्या एजंटसाठी जोडते, तसेच तुम्ही अनइंस्टॉल केले किंवा काढून टाकले तर ते काढलेलेच ठेवते. ही skill तुमच्या एजंटला एजंट व्ह्यूमधील तुमच्या मंजुरीने { $slot10 } वरून कनेक्ट करायला मार्गदर्शन करते. { $slot11 } आणि { $slot12 } वर (किंवा mac वरील journal ॲपच्या ॲडमिन टर्मिनलमध्ये), लोकल { $slot14 } तयार आहे का ते तपासण्यासाठी व लोकल सेटअप कमांड दाखवण्यासाठी { $slot13 } चालवा, किंवा इंस्टॉल केलेल्या skill तपासण्यासाठी { $slot15 } चालवा.
+site.pageinstall.codingagentskill.v2 = { $slot1 }कोडिंग एजंट skill:{ $slot2 } mac, { $slot3 } आणि { $slot4 } वर, जिथे एजंटचे फोल्डर असेल तिथे सेटअप { $slot6 }, { $slot7 }, { $slot8 } आणि { $slot9 } मध्ये { $slot5 } skill इंस्टॉल करतो. जर्नल सुरू होताना ही skill रिफ्रेश होते आणि नव्याने कॉन्फिगर केलेल्या एजंटसाठी जोडली जाते; पण तुम्ही ती अनइंस्टॉल केली किंवा काढून टाकली असल्यास ती काढलेलीच राहते. ही skill तुमच्या एजंटला एजंट व्ह्यूमधील तुमच्या मंजुरीने { $slot10 } वरून कनेक्ट करायला मार्गदर्शन करते. { $slot11 } आणि { $slot12 } वर (किंवा mac वरील journal ॲपच्या ॲडमिन टर्मिनलमध्ये), लोकल { $slot14 } तयार आहे का ते तपासण्यासाठी आणि लोकल सेटअप कमांड दाखवण्यासाठी { $slot13 } चालवा, किंवा इंस्टॉल केलेल्या skill तपासण्यासाठी { $slot15 } चालवा.
 
 site.pageinstall.confidentialprocessing = गोपनीय प्रोसेसिंग
 
@@ -1832,7 +1832,7 @@ site.pageinstall.day1andtomorrowmorning = दिवस 1 आणि उद्य�
 
 site.pageinstall.dontseeyourplatformtellus = तुमचा प्लॅटफॉर्म दिसत नाही? { $slot-1 }कोणत्या प्लॅटफॉर्मला सपोर्ट हवा आहे ते आम्हाला सांगा.{ $slot-2 }
 
-site.pageinstall.downloadandrunthejournalinstallerthen = जर्नल इंस्टॉलर डाउनलोड करा आणि चालवा. नंतर Start मेनूमधून { $slot-1 }journal{ $slot-2 } उघडा. तुमच्या जर्नलची खूण आणि विचारप्रक्रिया कुठे होईल हे निवडण्यासाठी त्याच्या विंडोमधील पायऱ्या पाळा. तुम्ही विचारप्रक्रिया नंतर सेट अप करू शकता.
+site.pageinstall.downloadandrunthejournalinstallerthen = जर्नल इंस्टॉलर डाउनलोड करा आणि चालवा. नंतर Start मेनूमधून { $slot-1 }journal{ $slot-2 } उघडा. तुमच्या जर्नलची खूण आणि विचारप्रक्रिया कुठे होईल हे निवडण्यासाठी त्याच्या विंडोमधील पायऱ्या पूर्ण करा. तुम्ही विचारप्रक्रिया नंतर सेट अप करू शकता.
 
 site.pageinstall.downloadontheappstore = { $slot-1 } वर डाउनलोड करा
 
@@ -1852,7 +1852,7 @@ site.pageinstall.getthesolstoneapp = { $slot-1 } ॲप मिळवा
 
 site.pageinstall.getthewindowsapp = { $slot-1 } ॲप मिळवा
 
-site.pageinstall.getthewindowsappbelowopenits = खालील { $slot-1 } ॲप मिळवा, त्याचा इंस्टॉलर उघडा, नंतर { $slot-2 } ॲपमधील पायऱ्या पाळा.
+site.pageinstall.getthewindowsappbelowopenits = खालील { $slot-1 } ॲप मिळवा, त्याचा इंस्टॉलर उघडा, नंतर { $slot-2 } ॲपमधील पायऱ्या पूर्ण करा.
 
 site.pageinstall.howareyoustarting = तुम्ही सुरुवात कशी करत आहात?
 
@@ -1860,7 +1860,7 @@ site.pageinstall.howsolstonemeworks = { $slot-1 } कसे काम करत�
 
 site.pageinstall.install = इंस्टॉल करा
 
-site.pageinstall.installandopenthesolstoneappin = { $slot-1 } ॲप इंस्टॉल करा आणि उघडा. सेटिंग्जमध्ये, कनेक्ट करण्यासाठी { $slot-2 }journal{ $slot-3 } निवडा. तुमच्या mac वरील जर्नलसाठी, त्याला सापडलेल्या जर्नलची पुष्टी करा. तुम्ही काय शेअर करता ते निवडण्यासाठी स्क्रीनवरील प्रश्नांना अनुसरून पुढे जा.
+site.pageinstall.installandopenthesolstoneappin = { $slot-1 } ॲप इंस्टॉल करा आणि उघडा. सेटिंग्जमध्ये, कनेक्ट करण्यासाठी { $slot-2 }जर्नल{ $slot-3 } निवडा. तुमच्या mac वरील जर्नलसाठी, त्याला सापडलेल्या जर्नलची पुष्टी करा. तुम्ही काय शेअर करता ते निवडण्यासाठी स्क्रीनवरील प्रश्नांना अनुसरून पुढे जा.
 
 site.pageinstall.installbothapps = दोन्ही ॲप्स इंस्टॉल करा
 
@@ -1868,13 +1868,13 @@ site.pageinstall.installbothmacappswithonecommand = एका कमांडन
 
 site.pageinstall.installedthejournalfromtheterminalbefore = यापूर्वी टर्मिनलमधून जर्नल इंस्टॉल केले आहे का?
 
-site.pageinstall.installthejournalappthenopenit = journal ॲप इंस्टॉल करा, नंतर ते उघडा. ते ज्या इंस्टॉलेशनचा ताबा घेत आहे त्याची पडताळणी करू शकले तरच journal ॲप जुने जर्नल हस्तांतरित करते. काहीही अस्पष्ट असल्यास ते थांबते आणि कशाकडे लक्ष देण्याची गरज आहे ते तुम्हाला सांगते. तुमचे जर्नल जिथे आहे तिथेच राहते. मदतीची गरज असल्यास { $slot-1 }सपोर्टशी संपर्क साधा{ $slot-2 }.
+site.pageinstall.installthejournalappthenopenit = journal ॲप इंस्टॉल करा, नंतर ते उघडा. ते हाती घेत असलेल्या इंस्टॉलेशनची पडताळणी करता आली तरच journal ॲप जुने जर्नल हस्तांतरित करून घेते. काहीही अस्पष्ट असल्यास ते थांबते आणि कशाकडे लक्ष देण्याची गरज आहे ते तुम्हाला सांगते. तुमचे जर्नल जिथे आहे तिथेच राहते. मदतीची गरज असल्यास { $slot-1 }सपोर्टशी संपर्क साधा{ $slot-2 }.
 
 site.pageinstall.inthejournalwindowchoosecontinuein = जर्नल विंडोमध्ये, { $slot-1 }{ $slot-2 } ॲपमध्ये पुढे सुरू ठेवा{ $slot-3 } निवडा. तुम्हाला ॲप हवे असल्यास ते कुठून मिळवायचे हे विंडो दाखवते. ते इंस्टॉल करा, नंतर जर्नल विंडोमध्ये परत या आणि पुढे सुरू ठेवा.
 
-site.pageinstall.inthesolstoneappssettingschoose = { $slot-1 } ॲपच्या सेटिंग्जमध्ये { $slot-2 }journal{ $slot-3 }, नंतर { $slot-4 }open journal{ $slot-5 } निवडा.
+site.pageinstall.inthesolstoneappssettingschoose = { $slot-1 } ॲपच्या सेटिंग्जमध्ये { $slot-2 }जर्नल{ $slot-3 }, नंतर { $slot-4 }जर्नल उघडा{ $slot-5 } निवडा.
 
-site.pageinstall.inyourjournalopennetworkandchoose = तुमच्या जर्नलमध्ये { $slot-1 }network{ $slot-2 } उघडा आणि { $slot-3 }pair a device{ $slot-4 } निवडा. पेअरिंग लिंक कॉपी करा. { $slot-5 } ॲपच्या जर्नल सेटिंग्जमध्ये { $slot-6 }pair to a journal on another device{ $slot-7 } निवडा, लिंक पेस्ट करा आणि ते तुमचेच जर्नल असल्याची पुष्टी करा.
+site.pageinstall.inyourjournalopennetworkandchoose = तुमच्या जर्नलमध्ये { $slot-1 }नेटवर्क{ $slot-2 } उघडा आणि { $slot-3 }डिव्हाइस पेअर करा{ $slot-4 } निवडा. पेअरिंग लिंक कॉपी करा. { $slot-5 } ॲपच्या जर्नल सेटिंग्जमध्ये { $slot-6 }दुसऱ्या डिव्हाइसवरील जर्नलशी पेअर करा{ $slot-7 } निवडा, लिंक पेस्ट करा आणि ते तुमचेच जर्नल असल्याची पुष्टी करा.
 
 site.pageinstall.iphoneandipad = { $slot-1 } आणि { $slot-2 }
 
@@ -1896,13 +1896,13 @@ site.pageinstall.onamacoronwindowswith = { $slot-1 }mac वर किंवा {
 
 site.pageinstall.onamacoronwindowswith.v2 = { $slot1 }{ $slot2 }{ $slot3 } साठी कमांड ही आहे:
 
-site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } ॲप कनेक्ट झाल्यावर, "जर्नल उघडा" निवडा.
+site.pageinstall.oncethesolstoneappconnectsopenyour = { $slot-1 } ॲप कनेक्ट झाल्यावर, "तुमचे जर्नल उघडा" निवडा.
 
-site.pageinstall.onesetupsequencetakesyouthroughboth = एकाच सेटअप क्रमातून तुमची दोन्ही कामे पूर्ण होतात.
+site.pageinstall.onesetupsequencetakesyouthroughboth = एकाच सेटअपमध्ये दोन्ही पूर्ण होतात.
 
-site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }{ $slot-2 } वर,{ $slot-3 } तुमचे जर्नल सेट अप केल्याने { $slot-5 }, { $slot-6 } किंवा { $slot-7 } आधीच सेट अप असलेल्या ठिकाणीच { $slot-4 } skill जोडली जाते. दुसरा एजंट सेट अप केल्यानंतर, तिथेही ती जोडण्यासाठी { $slot-8 } चालवा. { $slot-9 } ती दाखवते. या skill मुळे कोणत्याही प्रकल्पातील एजंट तुमचे जर्नल शोधू शकतो, एखादी व्यक्ती शोधू शकतो किंवा ट्रान्सक्रिप्ट वाचू शकतो.
+site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }{ $slot-2 } वर,{ $slot-3 } तुमचे जर्नल सेट अप केल्याने { $slot-5 }, { $slot-6 } किंवा { $slot-7 } आधीच सेट अप असलेल्या ठिकाणीच { $slot-4 } skill जोडली जाते. दुसरा एजंट सेट अप केल्यानंतर, तिथेही ती जोडण्यासाठी { $slot-8 } चालवा. { $slot-9 } ती दाखवते. या skill मुळे कोणत्याही प्रकल्पातील एजंट तुमच्या जर्नलमध्ये शोधू शकतो, एखादी व्यक्ती शोधू शकतो किंवा ट्रान्सक्रिप्ट वाचू शकतो.
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }mac वर:{ $slot-2 } journal ॲप उघडा आणि त्याच्या साइडबारमध्ये { $slot-3 }updates{ $slot-4 } निवडा. { $slot-5 } ॲपच्या सेटिंग्जमध्ये अपडेटचा स्वतःचा भाग असतो. { $slot-6 }जर्नल मॅन्युअली अपडेट करण्याच्या सूचना{ $slot-7 }.
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }mac वर:{ $slot-2 } journal ॲप उघडा आणि त्याच्या साइडबारमध्ये { $slot-3 }अपडेट{ $slot-4 } निवडा. { $slot-5 } ॲपच्या सेटिंग्जमध्ये अपडेटचा स्वतःचा भाग असतो. { $slot-6 }जर्नल मॅन्युअली अपडेट करण्याच्या सूचना{ $slot-7 }.
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }{ $slot-2 } वर:{ $slot-3 } Start मेनूमधून { $slot-4 }journal{ $slot-5 } उघडा आणि अपडेट तिथेच व्यवस्थापित करा.
 
@@ -1918,11 +1918,11 @@ site.pageinstall.onyourwindowscomputer = तुमच्या { $slot-1 } क�
 
 site.pageinstall.openeitherapp = दोन्हींपैकी कोणतेही ॲप उघडा
 
-site.pageinstall.openthedownloadanddragthesolstone = डाउनलोड उघडा आणि { $slot-1 } ॲप व journal ॲप Applications फोल्डरमध्ये ड्रॅग करा.
+site.pageinstall.openthedownloadanddragthesolstone = डाउनलोड उघडा आणि { $slot-1 } ॲप आणि journal ॲप Applications फोल्डरमध्ये ड्रॅग करा.
 
 site.pageinstall.openyourjournal = तुमचे जर्नल उघडा
 
-site.pageinstall.pairaphoneifyoulike = आवडल्यास फोन पेअर करा
+site.pageinstall.pairaphoneifyoulike = हवे असल्यास फोन पेअर करा
 
 site.pageinstall.pastethisintoclaudecodecodexcli = हे { $slot-1 }, { $slot-2 } CLI, { $slot-3 } किंवा त्यासारख्या टूलमध्ये पेस्ट करा.
 
@@ -1930,21 +1930,21 @@ site.pageinstall.prefertoinstallwithacodingagent = कोडिंग एजं�
 
 site.pageinstall.runthiscommandinyourterminalit = ही कमांड तुमच्या टर्मिनलमध्ये चालवा. ती तुमचे जर्नल इंस्टॉल करते आणि सुरू करते.
 
-site.pageinstall.setupofferslocalthinkingfirstwhenyour = तुमचा कॉम्प्युटर ते चालवू शकत असल्यास सेटअप डाउनलोड आकारासह आधी लोकल विचारप्रक्रिया देतो. ती ठेवा, बदला किंवा नंतर ठरवा. तुम्ही कोणतीही निवड केली तरी तुमचे जर्नल तुमच्या कॉम्प्युटरवरच राहते; प्रत्येक निवड काय आणि कोणाला पाठवते ते खाली दिले आहे.
+site.pageinstall.setupofferslocalthinkingfirstwhenyour = तुमचा कॉम्प्युटर लोकल विचारप्रक्रिया चालवू शकत असल्यास सेटअप आधी तिचाच पर्याय डाउनलोड आकारासह देतो. ती ठेवा, बदला किंवा नंतर ठरवा. तुम्ही कोणतीही निवड केली तरी तुमचे जर्नल तुमच्या कॉम्प्युटरवरच राहते; प्रत्येक निवड काय आणि कोणाला पाठवते ते खाली दिले आहे.
 
 site.pageinstall.setupyourjournal = तुमचे जर्नल सेट अप करा
 
-site.pageinstall.thedailybriefingforday1is = दिवस 1 चा दिवसाचा गोषवारा तुमच्या जर्नलमध्ये तयार आहे, तुम्ही निवडलेल्या मॉडेलने तुमच्या स्वतःच्या साहित्यातून लिहिलेला. तुमचे एजंटही तो वाचू शकतात.
+site.pageinstall.thedailybriefingforday1is = दिवस 1 चा दिवसाचा गोषवारा तुमच्या जर्नलमध्ये तयार आहे, तुम्ही निवडलेल्या मॉडेलने तुमच्या स्वतःच्या माहितीतून लिहिलेला. तुमचे एजंटही तो वाचू शकतात.
 
 site.pageinstall.thefullreferenceforconnectinganagent = एजंट कनेक्ट करण्यासाठी किंवा तुमच्या जर्नलवर बिल्ड करण्यासाठी संपूर्ण संदर्भ →
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = इंस्टॉलर तुमच्या ब्राउझरमध्ये सेटअप उघडतो. तो उघडू शकला नाही, तर त्याने दाखवलेली लिंक वापरा. डेस्कटॉप नसलेल्या कॉम्प्युटरवर दुसऱ्या कॉम्प्युटरवरून सेटअप कसा उघडायचा हेही तो दाखवतो.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = मायक्रोफोन आणि तुमचे स्थान, त्याची गरज असलेला स्रोत तुम्ही चालू करता तेव्हा; कॅमेरा, तुमच्या जर्नलचा पेअरिंग कोड स्कॅन करण्यासाठी; तुमचे लोकल नेटवर्क, तुमच्या जर्नलपर्यंत पोहोचण्यासाठी; आणि नोटिफिकेशन, तुम्ही ती चालू केल्यास. ॲप तुमचे अचूक स्थान मागते; विचारले जाईल तेव्हा किंवा नंतर सेटिंग्जमध्ये तुम्ही अंदाजे स्थान निवडू शकता. तुमची स्क्रीन फक्त तुम्ही ब्रॉडकास्ट करता तेव्हाच तुमच्या जर्नलमध्ये जाते: तुम्ही ते ॲपमधून सुरू करता, { $slot-1 } स्वतःचे सिस्टमचे शीट दाखवते, आणि तुम्ही तिथून किंवा स्क्रीनच्या वरच्या लाल पट्टीवरून ते थांबवता.
+site.pageinstall.themicrophoneandyourlocationeachwhen = मायक्रोफोन आणि तुमचे स्थान, त्याची गरज असलेला स्रोत तुम्ही चालू करता तेव्हा; कॅमेरा, तुमच्या जर्नलचा पेअरिंग कोड स्कॅन करण्यासाठी; तुमचे लोकल नेटवर्क, तुमच्या जर्नलपर्यंत पोहोचण्यासाठी; आणि नोटिफिकेशन, तुम्ही ती चालू केल्यास. ॲप तुमचे अचूक स्थान मागते; विचारले जाईल तेव्हा किंवा नंतर सेटिंग्जमध्ये तुम्ही अंदाजे स्थान निवडू शकता. तुमची स्क्रीन फक्त तुम्ही ब्रॉडकास्ट करता तेव्हाच तुमच्या जर्नलमध्ये जाते: तुम्ही ते ॲपमधून सुरू करता, { $slot-1 } स्वतःचे स्क्रीन ब्रॉडकास्टचे शीट दाखवते, आणि तुम्ही तिथून किंवा स्क्रीनच्या वरच्या लाल पट्टीवरून ते थांबवता.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = मायक्रोफोन आणि तुमचे स्थान, तुम्ही त्या स्रोताला चालू करता तेव्हा; कॅमेरा, तुमच्या जर्नलचा पेअरिंग कोड स्कॅन करण्यासाठी किंवा स्रोत म्हणून चालू करता तेव्हा; आणि नोटिफिकेशन पहिल्यांदा शेअरिंग सुरू करता तेव्हा.
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = मायक्रोफोन आणि तुमचे स्थान, त्याची गरज असलेला स्रोत तुम्ही चालू करता तेव्हा; कॅमेरा, तुमच्या जर्नलचा पेअरिंग कोड स्कॅन करण्यासाठी किंवा स्रोत म्हणून चालू करता तेव्हा; आणि नोटिफिकेशन पहिल्यांदा शेअरिंग सुरू करता तेव्हा.
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ऑडिओसाठी मायक्रोफोन, आणि तुमची स्क्रीन व तुमच्या mac वर वाजणाऱ्या आवाजासाठी { $slot-1 }Screen & System Audio Recording{ $slot-2 }. { $slot-3 } ॲपला तुमचे जर्नल सापडण्यासाठी ते तुमच्या लोकल नेटवर्कवरील डिव्हाइस शोधण्याची परवानगीही मागते.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ऑडिओसाठी मायक्रोफोन, आणि तुमची स्क्रीन आणि तुमच्या mac वर वाजणाऱ्या आवाजासाठी { $slot-1 }Screen & System Audio Recording{ $slot-2 }. { $slot-3 } ॲपला तुमचे जर्नल सापडण्यासाठी ते तुमच्या लोकल नेटवर्कवरील डिव्हाइस शोधण्याची परवानगीही मागते.
 
 site.pageinstall.thentypemcpinclaudecodechoose = नंतर { $slot-2 } मध्ये { $slot-1 } टाइप करा, { $slot-3 }journal{ $slot-4 } निवडा आणि ओळख पडताळून घ्या.
 
@@ -1970,11 +1970,11 @@ site.pageinstall.updatingyourjournal = तुमचे जर्नल अपड
 
 site.pageinstall.whatyourdevicewillask = तुमचे डिव्हाइस काय विचारेल
 
-site.pageinstall.whatyousharegoesintoyourjournal = तुम्ही जे शेअर करता ते लगेच तुमच्या जर्नलमध्ये जात राहते. तुमचा दिवस वाचण्यासाठी ते उघडा. आलेल्या माहितीवर तुमचे जर्नल काम करते तसे ट्रान्सक्रिप्ट तयार होतात, आणि पायरी 3 मध्ये मॉडेल सेट केले असल्यास त्यांतील लोक व तुमच्या मीटिंगही तयार होतात.
+site.pageinstall.whatyousharegoesintoyourjournal = तुम्ही जे शेअर करता ते तुमच्या जर्नलमध्ये जात राहते. तुमचा दिवस वाचण्यासाठी ते उघडा. आलेल्या माहितीवर तुमचे जर्नल काम करते तसे ट्रान्सक्रिप्ट तयार होतात, आणि पायरी 3 मध्ये मॉडेल सेट केले असल्यास त्यांतील लोक आणि तुमच्या मीटिंगही दिसू लागतात.
 
 site.pageinstall.whatyousharewiththesolstoneapp = तुम्ही { $slot-1 } ॲपसोबत जे शेअर करता ते तुमच्या मालकीच्या कॉम्प्युटरवरील तुमच्या जर्नलमध्ये जाते. तुम्ही दोन्हींपैकी कशानेही सुरुवात करू शकता: तुमचे जर्नल सेट अप करा, किंवा { $slot-2 } ॲप जोडा आणि दोन्ही नंतर कनेक्ट करा.
 
-site.pageinstall.whenyoucontinuefromthejournalwindow = तुम्ही जर्नल विंडोमधून पुढे सुरू ठेवता तेव्हा त्याची पेअरिंग लिंक आधीच भरलेली असते. तुम्ही ॲप नंतर इंस्टॉल केले तर ते या कॉम्प्युटरवरील तुमचे जर्नल शोधते आणि एका क्लिकमध्ये कनेक्ट होते. दुसऱ्या कॉम्प्युटरवरील जर्नलसाठी, तिथे { $slot-1 }pair a device{ $slot-2 } उघडा आणि त्याची पेअरिंग लिंक { $slot-3 } ॲपमध्ये वापरा, नंतर खुणांची तुलना करा.
+site.pageinstall.whenyoucontinuefromthejournalwindow = तुम्ही जर्नल विंडोमधून पुढे सुरू ठेवता तेव्हा त्याची पेअरिंग लिंक आधीच भरलेली असते. तुम्ही ॲप नंतर इंस्टॉल केले तर ते या कॉम्प्युटरवरील तुमचे जर्नल शोधते आणि एका क्लिकमध्ये कनेक्ट होते. दुसऱ्या कॉम्प्युटरवरील जर्नलसाठी, तिथे { $slot-1 }डिव्हाइस पेअर करा{ $slot-2 } उघडा आणि त्याची पेअरिंग लिंक { $slot-3 } ॲपमध्ये वापरा, नंतर खुणांची तुलना करा.
 
 site.pageinstall.wheredoesthethinkinghappen = विचारप्रक्रिया कुठे होते?
 
@@ -1990,7 +1990,7 @@ site.pageinstall.yourdesktopaskswhichscreentoshare = तुम्ही स्�
 
 site.pageinstall.yourjournalsagentsappworkswith = तुमच्या जर्नलचे एजंट ॲप तुमच्या स्वतःच्या मार्गाने किंवा { $slot-1 } सह काम करते; { $slot-2 } हा पत्ता आहे, आणि काय कनेक्ट होते हे तुम्ही एजंट ॲपमध्ये व्यवस्थापित करता.
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = तुमचे जर्नल फक्त तुमच्या कॉम्प्युटरवरूनही चालते, त्यामुळे तुम्ही ही पायरी वगळू शकता. तुमचा { $slot-1 }, { $slot-2 } किंवा { $slot-3 } फोन जोडण्यासाठी त्याच्या स्टोअरमधून { $slot-4 } ॲप घ्या, नंतर ते तुमच्या mac, { $slot-5 } किंवा { $slot-6 } कॉम्प्युटरवरील जर्नलशी पेअर करा: तुमच्या जर्नलमध्ये { $slot-7 }network{ $slot-8 } उघडा आणि { $slot-9 }pair a device{ $slot-10 } निवडा.
+site.pageinstall.yourjournalworksfromyourcomputeralone = तुमचे जर्नल फक्त तुमच्या कॉम्प्युटरवरूनही चालते, त्यामुळे तुम्ही ही पायरी वगळू शकता. तुमचा { $slot-1 }, { $slot-2 } किंवा { $slot-3 } फोन जोडण्यासाठी त्याच्या स्टोअरमधून { $slot-4 } ॲप घ्या, नंतर ते तुमच्या mac, { $slot-5 } किंवा { $slot-6 } कॉम्प्युटरवरील जर्नलशी पेअर करा: तुमच्या जर्नलमध्ये { $slot-7 }नेटवर्क{ $slot-8 } उघडा आणि { $slot-9 }डिव्हाइस पेअर करा{ $slot-10 } निवडा.
 
 site.pageinstall.yourownmodel = तुमचे स्वतःचे मॉडेल
 
@@ -2008,7 +2008,7 @@ site.pageintegrate.addtheaddresstoyouragent = तुमच्या एजंट
 
 site.pageintegrate.agent = एजंट
 
-site.pageintegrate.alwaysoneveryconnectioncansavenotes = तुम्ही पॉज करेपर्यंत चालू असते. प्रत्येक कनेक्शन नोट्स सेव्ह करू शकते, आणि फक्त स्वतः सेव्ह केलेल्याच नोट्स पुन्हा शोधू शकते. इतर एजंटना दिलेला ॲक्सेस याला कव्हर करत असल्यास ते शोधातून या नोट्स शोधू शकतात. तुम्ही त्या तुमच्या जर्नलमध्ये वाचू आणि हटवू शकता.
+site.pageintegrate.alwaysoneveryconnectioncansavenotes = तुम्ही पॉज करेपर्यंत चालू असते. प्रत्येक कनेक्शन नोट्स सेव्ह करू शकते, आणि फक्त स्वतः सेव्ह केलेल्याच नोट्स पुन्हा शोधू शकते. इतर एजंटांना दिलेल्या ॲक्सेसमध्ये या नोट्स येत असल्यास ते शोधातून त्या मिळवू शकतात. तुम्ही त्या तुमच्या जर्नलमध्ये वाचू आणि हटवू शकता.
 
 site.pageintegrate.amodelcontextprotocolserverinsideyour = तुमच्या जर्नलमधील Model Context Protocol सर्व्हर. कोणताही MCP क्लायंट तो वापरू शकतो.
 
@@ -2024,7 +2024,7 @@ site.pageintegrate.approveityourbrowseropensapage = { $slot-1 }मंजूर �
 
 site.pageintegrate.ascriptonthejournalscomputer = जर्नलच्या कॉम्प्युटरवरील स्क्रिप्ट: की वापरा
 
-site.pageintegrate.asignedinagentonlyworksat = साइन इन केलेला एजंट फक्त ज्या मार्गावर पेअर केला होता त्याच मार्गावर काम करतो. { $slot-1 }agents{ $slot-2 } मध्ये एखादा मार्ग बंद केल्यास त्या मार्गाने काहीही तुमच्या जर्नलपर्यंत पोहोचत नाही.
+site.pageintegrate.asignedinagentonlyworksat = साइन इन केलेला एजंट फक्त ज्या मार्गावर पेअर केला होता त्याच मार्गावर काम करतो. { $slot-1 }एजंट{ $slot-2 } मध्ये एखादा मार्ग बंद केल्यास त्या मार्गाने काहीही तुमच्या जर्नलपर्यंत पोहोचत नाही.
 
 site.pageintegrate.ataglance = एका नजरेत
 
@@ -2072,7 +2072,7 @@ site.pageintegrate.entities = घटक
 
 site.pageintegrate.everycallischeckedagainwhenit = प्रत्येक कॉल येताना पुन्हा तपासला जातो, त्यामुळे दिलेला ॲक्सेस कमी केल्याचा परिणाम लगेच होतो
 
-site.pageintegrate.everyconnectiongetsitsowngrantyou = प्रत्येक कनेक्शनला स्वतःचा दिलेला ॲक्सेस मिळतो. तुम्ही एजंट मंजूर करता तेव्हा तो निवडता, आणि नंतर { $slot-1 }agents{ $slot-2 } मध्ये किंवा { $slot-3 } कमांड वापरून बदलू शकता.
+site.pageintegrate.everyconnectiongetsitsowngrantyou = प्रत्येक कनेक्शनला स्वतंत्र ॲक्सेस मिळतो. तुम्ही एजंट मंजूर करता तेव्हा तो निवडता, आणि नंतर { $slot-1 }एजंट{ $slot-2 } मध्ये किंवा { $slot-3 } कमांड वापरून बदलू शकता.
 
 site.pageintegrate.facets = सारांश
 
@@ -2132,11 +2132,11 @@ site.pageintegrate.offers = देते
 
 site.pageintegrate.offneedsalinuxserveryourun = बंद. सार्वजनिक IPv4 पत्ता, SSH ॲडमिन लॉग-इन आणि पोर्ट 443 खुला असलेला तुम्ही चालवत असलेला { $slot-1 } सर्व्हर, तसेच A आणि CAA रेकॉर्ड लागतो. तुमच्या सर्व्हरशी कनेक्शन आणि स्वतःचे सर्टिफिकेट जर्नलकडेच राहते.
 
-site.pageintegrate.offusesacertificatefromyourjournal = बंद. तुमच्या जर्नलच्या स्वतःच्या अधिकार स्रोताचे सर्टिफिकेट वापरते, जे एजंट पेज डाउनलोडसाठी उपलब्ध करून देते.
+site.pageintegrate.offusesacertificatefromyourjournal = बंद. तुमच्या जर्नलच्या स्वतःच्या सर्टिफिकेट अथॉरिटीचे सर्टिफिकेट वापरते, जे एजंट पेज डाउनलोडसाठी उपलब्ध करून देते.
 
 site.pageintegrate.on = चालू
 
-site.pageintegrate.onerecallpage = एक शोध पेज
+site.pageintegrate.onerecallpage = एजंटच्या नोट्समधील शोधाचे एक पेज
 
 site.pageintegrate.onesavednote = एक सेव्ह केलेली नोट
 
@@ -2148,7 +2148,7 @@ site.pageintegrate.openconnections = सुरू असलेली कने�
 
 site.pageintegrate.pairingcode = पेअरिंग कोड
 
-site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }एजंट कुठे चालतो ते निवडा.{ $slot-2 } तुमच्या जर्नलमध्ये { $slot-3 }agents{ $slot-4 } उघडा आणि { $slot-5 }connect an agent{ $slot-6 } निवडा. मार्ग पत्ता ठरवतो:
+site.pageintegrate.pickwheretheagentrunsinyour = { $slot-1 }एजंट कुठे चालतो ते निवडा.{ $slot-2 } तुमच्या जर्नलमध्ये { $slot-3 }एजंट{ $slot-4 } उघडा आणि { $slot-5 }एजंट कनेक्ट करा{ $slot-6 } निवडा. मार्ग पत्ता ठरवतो:
 
 site.pageintegrate.policy = धोरण
 
@@ -2158,7 +2158,7 @@ site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } /
 
 site.pageintegrate.readbackthisconnectionsownnotes = या कनेक्शनच्या स्वतःच्या नोट्स पुन्हा वाचा: पूर्वीच्या आवृत्त्या न मागितल्यास प्रत्येक कीची सर्वात नवीन आवृत्ती. ब्राउझ करण्यासाठी query रिकामे सोडा.
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = संदर्भामागील दस्तऐवज किंवा ॲक्टिव्हिटी नोंद वाचा, किंवा एकाच वेळी जास्तीत जास्त 12. मोठ्या स्क्रीनवरील मजकूर नोंदी पुढील भागासाठी संदर्भ देतात. इंपोर्ट केलेला फोटो किंवा स्क्रीनशॉट त्याच्या चित्राच्या लहान कॉपीसह येऊ शकतो.
+site.pageintegrate.readthedocumentoractivityrecordbehind = संदर्भामागील दस्तऐवज किंवा ॲक्टिव्हिटी नोंद वाचा, किंवा एकाच वेळी जास्तीत जास्त 12. स्क्रीनवरील मजकुराच्या लांब नोंदी पुढील भागासाठी संदर्भ देतात. इंपोर्ट केलेला फोटो किंवा स्क्रीनशॉट त्याच्या चित्राच्या लहान कॉपीसह येऊ शकतो.
 
 site.pageintegrate.readthesource = स्रोत वाचा
 
@@ -2178,7 +2178,7 @@ site.pageintegrate.search = शोधा
 
 site.pageintegrate.searchfindscalendareventsandanythingelse = फक्त तुमचे संपूर्ण जर्नल वाचणाऱ्या कनेक्शनलाच शोधातून कॅलेंडरमधील इव्हेंट आणि कोणत्याही पैलूमध्ये नसलेले इतर काहीही सापडते. जेव्हा एखादे कनेक्शन फक्त काही पैलू पाहते, तेव्हा त्याचे शोध परिणाम { $slot-1 } मध्ये तसे सांगतात.
 
-site.pageintegrate.searchwhatthisconnectionmayseescreen = हे कनेक्शन पाहू शकते ते शोधा: तुमच्या रेकॉर्डिंगमधील बोललेल्या ओळी (माहीत असल्यास वेळ व वक्त्यासह), स्क्रीनवरील मजकूर, संभाषणे व कामाच्या सेशनचे सारांश, ॲक्टिव्हिटी, अनुभव, इंपोर्ट केलेले दस्तऐवज, कॅलेंडरमधील इव्हेंट आणि लोक व प्रकल्पांवरील नोट्स. कीवर्डसह अधिक जवळच्या जुळण्या आधी येतात, आणि प्रत्येक रेकॉर्डिंग, नोट, फोटो, दस्तऐवज किंवा स्क्रीनवरील मजकुराचा टप्पा फक्त त्याची सर्वात जवळची जुळणी देतो. दिवसात काय आहे त्याची सूची पाहण्यासाठी query रिकामे सोडा.
+site.pageintegrate.searchwhatthisconnectionmayseescreen = हे कनेक्शन पाहू शकते ते शोधा: तुमच्या रेकॉर्डिंगमधील बोललेल्या ओळी (माहीत असल्यास वेळ आणि वक्त्यासह), स्क्रीनवरील मजकूर, संभाषणांचे आणि कामाच्या सेशनचे सारांश, ॲक्टिव्हिटी, अनुभव, इंपोर्ट केलेले दस्तऐवज, कॅलेंडरमधील इव्हेंट आणि लोक आणि प्रकल्पांवरील नोट्स. कीवर्डसह अधिक जवळच्या जुळण्या आधी येतात, आणि प्रत्येक रेकॉर्डिंग, नोट, फोटो, दस्तऐवज किंवा स्क्रीनवरील मजकुराचा सलग भाग फक्त त्याची सर्वात जवळची जुळणी देतो. दिवसात काय आहे त्याची सूची पाहण्यासाठी query रिकामे सोडा.
 
 site.pageintegrate.sessions = सेशन
 
@@ -2218,7 +2218,7 @@ site.pageintegrate.what = काय
 
 site.pageintegrate.whatitis = ते काय आहे
 
-site.pageintegrate.whatkindsofmaterial = कोणते साहित्य
+site.pageintegrate.whatkindsofmaterial = कोणत्या प्रकारची माहिती
 
 site.pageintegrate.whatyoucontrol = तुम्ही काय नियंत्रित करता
 
@@ -2284,7 +2284,7 @@ site.releases.installthesolstoneappforlinux = { $slot-2 } साठी { $slot-1
 
 site.releases.introandroid = हे { $slot-1 } ॲपचे स्वतःचे बदल आहेत: त्याचे स्रोत, पेअरिंग आणि ते तुमच्या जर्नलपर्यंत कसे पोहोचते. हे ॲप { $slot-3 } वर आहे. आमच्याकडील स्वाक्षरी केलेली कॉपी स्वतःहून अपडेट होत नाही, त्यामुळे { $slot-5 }तिचे डाउनलोड पेज{ $slot-6 } हे नेहमी नवीन कॉपी मिळण्याचे ठिकाण आहे.
 
-site.releases.introbrowser = हे { $slot-1 } एक्सटेंशनचे स्वतःचे बदल आहेत: साइट नियंत्रणे, ब्राउझर सपोर्ट आणि तुम्ही अनुमती दिलेली पेज तुमच्या जर्नलपर्यंत कशी पोहोचतात. { $slot-2 }{ $slot-3 }{ $slot-4 } आणि { $slot-5 }{ $slot-6 }{ $slot-4 } वर उपलब्ध, आणि mac, { $slot-8 } व { $slot-9 } वरील { $slot-1 } ॲपमध्ये { $slot-7 } साठी समाविष्ट आहे.
+site.releases.introbrowser = हे { $slot-1 } एक्सटेंशनचे स्वतःचे बदल आहेत: साइट नियंत्रणे, ब्राउझर सपोर्ट आणि तुम्ही अनुमती दिलेली पेज तुमच्या जर्नलपर्यंत कशी पोहोचतात. { $slot-2 }{ $slot-3 }{ $slot-4 } आणि { $slot-5 }{ $slot-6 }{ $slot-4 } वर उपलब्ध, आणि mac, { $slot-8 } आणि { $slot-9 } वरील { $slot-1 } ॲपमध्ये { $slot-7 } साठी समाविष्ट आहे.
 
 site.releases.introgarmin = हे { $slot-1 } वॉच ॲपचे स्वतःचे बदल आहेत: व्हॉइस सेशन, वॉचवरील स्टोरेज आणि तुमच्या फोनवरील { $slot-2 } ॲपवर ऑडिओ हलवणे. अंगभूत मायक्रोफोन असलेल्या सपोर्टेड { $slot-1 } वॉचसाठी { $slot-3 } वर उपलब्ध.
 
@@ -2400,7 +2400,7 @@ site.releases.thesearethewindowsappsown = हे { $slot-1 } ॲपचे स्
 
 site.releases.unavailable = रिलीज नोट्स तात्पुरत्या उपलब्ध नाहीत. { $link }
 
-site.releases.watchchannels = wear os साठीचा थेट डाउनलोड Google Play पेक्षा पुढचा असू शकतो.
+site.releases.watchchannels = wear os साठीचा थेट डाउनलोड Google Play वरील आवृत्तीपेक्षा नवीन असू शकतो.
 
 site.releases.wearosappreleases = { $slot-1 } ॲप रिलीज
 
