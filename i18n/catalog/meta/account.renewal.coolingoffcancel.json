@@ -1,0 +1,33 @@
+{
+  "description": "Services portal.",
+  "context": "Renewed-year cooling-off notice cancel alternative. Preserve the button and formatting slots and keep words or punctuation between the italic button and the closing bold stars.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 708,
+  "source_revision": "231a64e0bf87c9ca169be0ea11ddd1dacf53cc6ed916c4cd65a4e2d5725b0fa3",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "*"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "{{service}}"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "{{cancel}}"
+    }
+  ]
+}

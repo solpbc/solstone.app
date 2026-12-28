@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../i18n/generated/terms-locales.mjs';
+import { RENEWAL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../i18n/generated/terms-locales.mjs';
 import { messages, rowsFtl } from '../i18n/rows.mjs';
-import { cancelMessages, checkoutMessages, contractLocales, TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
+import { cancelMessages, checkoutMessages, contractLocales, renewalMessages, TERMS_NOTICE, WITHDRAWAL_NOTICE, termsFtl, termsLocales, withdrawalLocales } from '../i18n/terms.mjs';
 import { noticeId, STRIPE_LOCALES } from '../i18n/contracts.mjs';
-import { PACKAGED_LOCALES, withRequestLocale } from '../i18n/account.mjs';
+import { PACKAGED_LOCALES, renewalLocaleForStripe, SOURCE_LOCALE, withRequestLocale } from '../i18n/account.mjs';
+import { renderCoolingOffNotice, renderRulesReminder } from '../account/src/renewal-notices.js';
 import { checkoutDisclosure, CHECKOUT_SUBMIT_TEXT_LIMIT } from '../account/src/stripe.js';
 import { sppPlanTerms } from '../account/src/spp-service.js';
 
@@ -134,7 +135,7 @@ test('a set of approved rows goes in against today\'s English, and never loses a
 test('one missing translation withholds its step and leaves the other complete steps available', () => {
   for (const w of [true, false]) {
     const notice = (c, p) => noticeId(w, c, p);
-    const ids = new Set([...cancelMessages, ...checkoutMessages,
+    const ids = new Set([...cancelMessages, ...checkoutMessages, ...renewalMessages,
       notice(false, false), notice(true, false), notice(false, true), notice(true, true)]);
     const run = (locale, missing, duplicate) => {
       const messages = [...ids].map((id) => ({
@@ -143,17 +144,95 @@ test('one missing translation withholds its step and leaves the other complete s
       return contractLocales({ messages }, [locale], w ? [locale] : []);
     };
     for (const locale of PACKAGED_LOCALES.filter((item) => item !== 'en-US')) {
-      const checkout = ['hi', 'te', 'my'].includes(locale) ? [] : [locale];
-      assert.deepEqual(run(locale), { cancel: [locale], checkout });
+      const stripeSupported = ['hi', 'te', 'my'].includes(locale) ? [] : [locale];
+      assert.deepEqual(run(locale), { cancel: [locale], checkout: stripeSupported, renewal: stripeSupported });
     }
     const es = ['es-419'];
     for (const id of ids) {
       if (id === notice(false, false)) continue;
       const cancel = cancelMessages.includes(id) || id === notice(true, false) ? [] : es;
       const checkout = checkoutMessages.includes(id) || id === notice(false, true) || id === notice(true, true) ? [] : es;
-      assert.deepEqual(run(es[0], id), { cancel, checkout }, id);
+      const renewal = renewalMessages.includes(id) ? [] : es;
+      assert.deepEqual(run(es[0], id), { cancel, checkout, renewal }, id);
     }
-    assert.deepEqual(run(es[0], null, notice(true, true)), { cancel: es, checkout: [] });
+    assert.deepEqual(run(es[0], null, notice(true, true)), { cancel: es, checkout: [], renewal: es });
+  }
+  const admitted = ['es-419', 'zh-Hans', 'hi', 'toString'];
+  assert.equal(renewalLocaleForStripe('es-419', admitted), 'es-419');
+  assert.equal(renewalLocaleForStripe('zh', admitted), 'zh-Hans');
+  for (const tag of [undefined, null, '', 'auto', 'en', 'hi', 'te', 'my', 'zh-Hans', 'fr', 42, Object.prototype.toString]) {
+    assert.equal(renewalLocaleForStripe(tag, admitted), SOURCE_LOCALE);
+  }
+});
+
+test('a language whose renewal rows are in the catalog is served translated renewal emails', () => {
+  const translations = new URL('../i18n/catalog/translations/', import.meta.url);
+  const imported = readdirSync(translations)
+    .filter((locale) => Object.hasOwn(STRIPE_LOCALES, locale)
+      && readdirSync(new URL(`${locale}/`, translations))
+        .some((file) => messages(readFileSync(new URL(`${locale}/${file}`, translations), 'utf8')).has('account.renewal.remindermain')))
+    .sort();
+  assert.deepEqual([...RENEWAL_LOCALES], imported);
+});
+
+test('every renewal message exists in the English catalog and admitted renewal locales render cleanly across all branches', () => {
+  const source = messages(readFileSync(new URL('../i18n/catalog/source/en-US.ftl', import.meta.url), 'utf8'));
+  for (const id of [...cancelMessages, ...checkoutMessages, ...renewalMessages]) {
+    assert.ok(source.has(id), `Missing from source catalog: ${id}`);
+  }
+  const services = ['spl_hosted', 'spb_hosted', 'spp_hosted', 'sme_hosted'];
+  const renewalSeconds = Date.UTC(2027, 0, 15, 12) / 1000;
+  const nextRenewalSeconds = Date.UTC(2028, 0, 15, 12) / 1000;
+  const nextMonthlySeconds = Date.UTC(2027, 1, 15, 12) / 1000;
+  const paidAt = Date.UTC(2027, 0, 15, 12) / 1000;
+  const checkHtmlTags = (html, label) => {
+    const stack = [];
+    for (const [, close, tag] of html.matchAll(/<(\/?)(strong|em)>/g)) {
+      if (!close) stack.push(tag);
+      else assert.equal(stack.pop(), tag, `misnested <${tag}> in ${label}`);
+    }
+    assert.deepEqual(stack, [], `unclosed inline tag in ${label}`);
+  };
+  const cadences = [
+    { interval: 'month', nextRenewalSeconds: nextMonthlySeconds, early: false },
+    { interval: 'year', nextRenewalSeconds, early: true },
+    { interval: 'year', nextRenewalSeconds, early: false },
+  ];
+  const amounts = [
+    { unitAmount: 2400, previousAmount: 2000 },
+    { unitAmount: 2000, previousAmount: 2000 },
+    { unitAmount: 2000, previousAmount: null },
+  ];
+  for (const locale of [SOURCE_LOCALE, ...RENEWAL_LOCALES]) {
+    const htmlPrefix = locale === SOURCE_LOCALE ? '<!DOCTYPE html>\n<html>' : `<!DOCTYPE html>\n<html lang="${locale}">`;
+    for (const service of services) {
+      for (const cadence of cadences) {
+        for (const amount of amounts) {
+          const rendered = renderRulesReminder({ service, ...cadence, ...amount, renewalSeconds, locale });
+          assert.ok(rendered, `null reminder for ${locale} ${service} ${cadence.interval}`);
+          assert.ok(rendered.text.includes('----------------------------------------\n'), `missing text box for ${locale} ${service}`);
+          assert.ok(rendered.html.includes('border: 2px solid'), `missing html box for ${locale} ${service}`);
+          assert.ok(rendered.html.startsWith(htmlPrefix), `wrong html lang for ${locale}`);
+          checkHtmlTags(rendered.html, `${locale} ${service} reminder`);
+          for (const [part, content] of Object.entries(rendered)) {
+            assert.doesNotMatch(content, /\[\/?(?:box|[A-Z]+)\]/, `leftover tag in ${locale} ${service} ${part}`);
+            assert.doesNotMatch(content, /\{\{/, `leftover placeholder in ${locale} ${service} ${part}`);
+            assert.doesNotMatch(content, /\*/, `stray asterisk in ${locale} ${service} ${part}`);
+            assert.doesNotMatch(content, /[\u2068\u2069]/, `isolate mark in ${locale} ${service} ${part}`);
+          }
+        }
+      }
+      const cooling = renderCoolingOffNotice({ service, amountPaid: 4800, paidAt, locale });
+      assert.ok(cooling, `null cooling-off notice for ${locale} ${service}`);
+      assert.ok(cooling.html.startsWith(htmlPrefix), `wrong html lang for ${locale} cooling-off`);
+      checkHtmlTags(cooling.html, `${locale} ${service} cooling-off`);
+      for (const [part, content] of Object.entries(cooling)) {
+        assert.doesNotMatch(content, /\[\/?(?:box|[A-Z]+)\]/, `leftover tag in ${locale} ${service} cooling-off ${part}`);
+        assert.doesNotMatch(content, /\{\{/, `leftover placeholder in ${locale} ${service} cooling-off ${part}`);
+        assert.doesNotMatch(content, /\*/, `stray asterisk in ${locale} ${service} cooling-off ${part}`);
+        assert.doesNotMatch(content, /[\u2068\u2069]/, `isolate mark in ${locale} ${service} cooling-off ${part}`);
+      }
+    }
   }
 });
 

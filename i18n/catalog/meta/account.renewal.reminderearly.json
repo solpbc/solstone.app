@@ -1,0 +1,28 @@
+{
+  "description": "Services portal.",
+  "context": "Subscription renewal reminder closing line. Preserve the branch flags.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 424,
+  "source_revision": "698156ca1359ac7ef8f5fa9012080c820f5979a62eca0a3c6a20cae5b4cf9560",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[EARLY]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[/EARLY]"
+    }
+  ]
+}

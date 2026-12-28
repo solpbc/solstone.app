@@ -1,4 +1,4 @@
-import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { CHECKOUT_LOCALES, RENEWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -349,6 +349,16 @@ describe('subscription rules: reminders, notices and key information', () => {
       expect(testEnv.EMAIL.sent[0].text).toContain('you paid $20 on January 18, 2027');
     });
 
+    it('makes no checkout-session lookup while no renewal language is packaged', async () => {
+      if (RENEWAL_LOCALES.length > 0) return;
+      const testEnv = makeTestEnv(RULES_ON);
+      const sub = { start, periodStart: start, periodEnd: renewed1 };
+      const { calls } = await subscriber(testEnv, { sub });
+      await runAt(testEnv, renewed1 - 37 * DAY);
+      expect(testEnv.EMAIL.sent).toHaveLength(1);
+      expect(calls.filter((c) => c.url.pathname === '/v1/checkout/sessions')).toHaveLength(0);
+    });
+
     it('is not sent by the cron for a payment more than a day old, or in the first year', async () => {
       const late = makeTestEnv(RULES_ON);
       await subscriber(late, { sub: { start, periodStart: renewed1, periodEnd: renewed2 }, invoices: [renewalInvoice(renewed1 + 60, 2000)] });
@@ -606,7 +616,7 @@ async function subscriber(testEnv, { sub, lastPaid = 2000, invoices = null }, { 
     await seedEntitlement({ accountId, service: `${tag}_hosted`, sourceRef: 'sub_rules', currentPeriodEnd: sub.periodEnd });
   }
   const paid = invoices ?? (lastPaid == null ? [] : [{ id: 'in_rules', amount_paid: lastPaid, created: sub.periodStart }]);
-  installStripeFetchMock({
+  const { calls } = installStripeFetchMock({
     'GET api.stripe.com/v1/checkout/sessions?subscription=sub_rules': () => stripeJson({ data: [] }),
     'GET api.stripe.com/v1/subscriptions/sub_rules': () => stripeJson({
       id: 'sub_rules',
@@ -623,7 +633,7 @@ async function subscriber(testEnv, { sub, lastPaid = 2000, invoices = null }, { 
     }),
     'GET api.stripe.com/v1/invoices': () => stripeJson({ object: 'list', data: paid }),
   });
-  return { accountId };
+  return { accountId, calls };
 }
 
 async function runAt(testEnv, seconds) {

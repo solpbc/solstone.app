@@ -4898,6 +4898,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.renewal.coolingoffcancel": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e636f6f6c696e676f666663616e63656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.coolingoffwithdraw": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e636f6f6c696e676f66667769746864726177",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.renewal.date": {
     resourceKey: "m6163636f756e742e72656e6577616c2e64617465",
     formatIntent: "text",
@@ -5026,6 +5038,24 @@ const MESSAGES = {
   },
   "account.renewal.questionssupportsolstoneapp2": {
     resourceKey: "m6163636f756e742e72656e6577616c2e7175657374696f6e73737570706f7274736f6c73746f6e6561707032",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.remindercancel": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e72656d696e64657263616e63656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.reminderearly": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e72656d696e6465726561726c79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.renewal.remindermain": {
+    resourceKey: "m6163636f756e742e72656e6577616c2e72656d696e6465726d61696e",
     formatIntent: "text",
     arguments: [
     ],

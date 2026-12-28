@@ -1,4 +1,4 @@
-import { accountLocale, contractInterval, contractLabels, contractService, english, fillLabels, withCheckout, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
+import { accountLocale, contractInterval, contractLabels, contractService, english, fillLabels, withCheckout, withRenewal, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
@@ -22,7 +22,7 @@ import { SPL_HOSTED_SERVICE, splSalesRetired } from './relay-grant.js';
 import { SME_HOSTED_SERVICE } from './sme-entitlement.js';
 import { SPB_HOSTED_SERVICE } from './spb-entitlement.js';
 import { SPP_HOSTED_SERVICE } from './spp-entitlement.js';
-import { purchaseLanguage, getSubscription, listCustomerSubscriptions, listPaidSubscriptionInvoices, subscriptionPeriodEnd } from './stripe.js';
+import { purchaseLanguage, renewalLanguage, getSubscription, listCustomerSubscriptions, listPaidSubscriptionInvoices, subscriptionPeriodEnd } from './stripe.js';
 import { invoicePaidAt, renewalInvoice, renewalStart, serviceMonthStart } from './renewed-year.js';
 import { keyFactsLines, resolveBranches } from './rules-words.js';
 import { placeholder, subscriptionRulesOn } from './subscription-rules.js';
@@ -95,28 +95,6 @@ const L2_BODY_TEMPLATE = t('account.renewal.solpbcrunsyourservicesubscriptionand
 // and the written confirmation's changes. None of it is sent while the switch is off. A [box]
 // paragraph renders set apart in both parts; a paragraph of "- " lines renders as a list.
 // It keeps the subject of the reminder it replaces.
-const RULES_REMINDER_SUBJECT = L2_SUBJECT_TEMPLATE;
-const RULES_REMINDER_BODY = [
-  t('account.renewal.servicerenewsonrenewaldate'),
-  t('account.renewal.boxtostopitrenewingcancelbycancelbydatebox'),
-  t('account.renewal.thisisareminderyourservicesubscriptionrenewson'),
-  t('account.renewal.monthlyifitrenewstheleastyoullpayisthatpricemo'),
-  t('account.renewal.tocancelbycancelbydatesigninatservicessolstone'),
-  t('account.renewal.earlywellremindyouagainclosertothedateearlyify'),
-  t('account.renewal.questionssupportsolstoneapp2'),
-  t('account.renewal.solpbc'),
-].join('\n\n');
-
-const COOLING_OFF_SUBJECT = t('account.renewal.yourservicesubscriptionrenewedyoucancancelitfo');
-const COOLING_OFF_BODY = [
-  t('account.renewal.youcancancelthisrenewalforafullrefunduntilthee'),
-  t('account.renewal.yourservicesubscriptionhasrenewedandcontinuesf'),
-  t('account.renewal.thisisyourrighttowithdrawwhichcancelstherenewa'),
-  t('account.renewal.ifyouwithdrawservicestopsthatdayandwerefundeve'),
-  t('account.renewal.ifyouusecancelcontractshereinsteadnoworafterth'),
-  t('account.renewal.questionssupportsolstoneapp2'),
-  t('account.renewal.solpbc'),
-].join('\n\n');
 
 // The section of the terms that describes each service.
 const TERMS_SECTIONS = Object.freeze({
@@ -142,7 +120,7 @@ function renderFilled(subjectTemplate, bodyTemplate, values) {
   const subject = fill(subjectTemplate);
   const rawBody = fill(bodyTemplate);
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
-  return { subject, ...renderMarkdownEmail(rawBody, { quoteLabels: true }) };
+  return { subject, ...renderMarkdownEmail(rawBody, { quoteLabels: true, lang: mailLanguage() }) };
 }
 
 // The next renewal after `renewal`, the way Stripe steps a period from its anchor: the anchor's
@@ -159,39 +137,66 @@ export function nextRenewalAfter(anchor, renewal, interval) {
 // null when none has been made; `early` is the earlier of an annual plan's two reminders. The
 // cancel-by date is two days before the renewal's UTC date, so its end falls before the charge
 // wherever the buyer is. Its dates are written out, in UTC, as the cooling-off notice's are.
-export function renderRulesReminder({ service, interval, unitAmount, previousAmount = null, renewalSeconds, nextRenewalSeconds, early = false }) {
+export function renderRulesReminder({ service, interval, unitAmount, previousAmount = null, renewalSeconds, nextRenewalSeconds, early = false, locale = SOURCE_LOCALE }) {
   if ((interval !== 'year' && interval !== 'month') || !Number.isInteger(renewalSeconds) || !Number.isInteger(nextRenewalSeconds)) return null;
-  const prev = Number.isInteger(previousAmount) && previousAmount > 0;
-  const higher = prev && unitAmount > previousAmount;
-  const body = resolveBranches(RULES_REMINDER_BODY, {
-    ANNUAL: interval === 'year',
-    MONTHLY: interval === 'month',
-    EARLY: early && interval === 'year',
-    PREV: prev,
-    HIGHER: higher,
-  });
-  if (!body) return null;
-  return renderFilled(RULES_REMINDER_SUBJECT, body, {
-    service: SERVICE_HUMAN_NAMES[service],
-    interval,
-    price: formatPrice(unitAmount),
-    previous_price: prev ? formatPrice(previousAmount) : null,
-    increase: higher ? formatPrice(unitAmount - previousAmount) : null,
-    monthly_equivalent: formatPrice(Math.round(unitAmount / 12)),
-    renewal_date: formatLongDate(renewalSeconds),
-    cancel_by_date: formatLongDate(renewalSeconds - 2 * 86400),
-    next_renewal_date: formatLongDate(nextRenewalSeconds),
-  });
+  return withRenewal(() => {
+    const prev = Number.isInteger(previousAmount) && previousAmount > 0;
+    const higher = prev && unitAmount > previousAmount;
+    const labels = contractLabels();
+    const rawBody = [
+      tPlain('account.renewal.servicerenewsonrenewaldate'),
+      tPlain('account.renewal.boxtostopitrenewingcancelbycancelbydatebox'),
+      tPlain('account.renewal.remindermain'),
+      tPlain('account.renewal.monthlyifitrenewstheleastyoullpayisthatpricemo'),
+      fillLabels(tPlain('account.renewal.remindercancel'), labels),
+      tPlain('account.renewal.reminderearly'),
+      tPlain('account.renewal.questionssupportsolstoneapp2'),
+      tPlain('account.renewal.solpbc'),
+    ].join('\n\n');
+    const body = resolveBranches(rawBody, {
+      ANNUAL: interval === 'year',
+      MONTHLY: interval === 'month',
+      EARLY: early && interval === 'year',
+      PREV: prev,
+      HIGHER: higher,
+    });
+    if (!body) return null;
+    const loc = accountLocale();
+    const monthlyUnit = Math.round(unitAmount / 12);
+    return renderFilled(tPlain('account.renewal.yourservicesubscriptionrenewsonrenewaldate'), body, {
+      service: contractService(service),
+      interval: contractInterval(interval),
+      price: formatPrice(unitAmount) && formatPlanPrice({ unitAmount }),
+      previous_price: prev ? formatPrice(previousAmount) && formatPlanPrice({ unitAmount: previousAmount }) : null,
+      increase: higher ? formatPrice(unitAmount - previousAmount) && formatPlanPrice({ unitAmount: unitAmount - previousAmount }) : null,
+      monthly_equivalent: formatPrice(monthlyUnit) && formatPlanPrice({ unitAmount: monthlyUnit }),
+      renewal_date: formatLongDate(renewalSeconds, loc),
+      cancel_by_date: formatLongDate(renewalSeconds - 2 * 86400, loc),
+      next_renewal_date: formatLongDate(nextRenewalSeconds, loc),
+    });
+  }, locale);
 }
 
 // The notice sent when an annual renewal is paid: its 14 days to withdraw run from that payment.
-export function renderCoolingOffNotice({ service, amountPaid, paidAt }) {
+export function renderCoolingOffNotice({ service, amountPaid, paidAt, locale = SOURCE_LOCALE }) {
   if (!Number.isInteger(paidAt)) return null;
-  return renderFilled(COOLING_OFF_SUBJECT, COOLING_OFF_BODY, {
-    service: SERVICE_HUMAN_NAMES[service],
-    renewal_paid: formatPrice(amountPaid),
-    window_date: formatLongDate(paidAt),
-  });
+  return withRenewal(() => {
+    const labels = contractLabels();
+    const body = [
+      tPlain('account.renewal.youcancancelthisrenewalforafullrefunduntilthee'),
+      tPlain('account.renewal.yourservicesubscriptionhasrenewedandcontinuesf'),
+      fillLabels(tPlain('account.renewal.coolingoffwithdraw'), labels),
+      tPlain('account.renewal.ifyouwithdrawservicestopsthatdayandwerefundeve'),
+      fillLabels(tPlain('account.renewal.coolingoffcancel'), labels),
+      tPlain('account.renewal.questionssupportsolstoneapp2'),
+      tPlain('account.renewal.solpbc'),
+    ].join('\n\n');
+    return renderFilled(tPlain('account.renewal.yourservicesubscriptionrenewedyoucancancelitfo'), body, {
+      service: contractService(service),
+      renewal_paid: formatPrice(amountPaid) && formatPlanPrice({ unitAmount: amountPaid }),
+      window_date: formatLongDate(paidAt, accountLocale()),
+    });
+  }, locale);
 }
 
 // The written confirmation's body under the subscription rules, before its values are filled.
@@ -847,6 +852,7 @@ export async function runRenewalReminders(env, nowMs = Date.now()) {
           await logSkip(env, { kind, accountId, service: hostedService, renewalAt: renewal, reason: 'stripe_unusable' });
           continue;
         }
+        const locale = await renewalLanguage(env, sourceRef);
         const rendered = renderRulesReminder({
           service: hostedService,
           interval: parsed.interval,
@@ -855,6 +861,7 @@ export async function runRenewalReminders(env, nowMs = Date.now()) {
           renewalSeconds: renewal,
           nextRenewalSeconds: nextRenewalAfter(sub.billing_cycle_anchor ?? parsed.startDate, renewal, parsed.interval),
           early: kind === 'early_reminder',
+          locale,
         });
         if (!rendered) {
           await logSkip(env, { kind, accountId, service: hostedService, renewalAt: renewal, reason: 'stripe_unusable' });
@@ -941,7 +948,13 @@ async function maybeSendCoolingOffNotice(env, { accountId, service, sub, parsed,
   } else if (renewalInvoice([paidInvoice], renewal) !== paidInvoice) {
     return;
   }
-  const rendered = renderCoolingOffNotice({ service, amountPaid: paidInvoice.amount_paid, paidAt: invoicePaidAt(paidInvoice) });
+  const locale = await renewalLanguage(env, sub.id);
+  const rendered = renderCoolingOffNotice({
+    service,
+    amountPaid: paidInvoice.amount_paid,
+    paidAt: invoicePaidAt(paidInvoice),
+    locale,
+  });
   if (!rendered) {
     await logSkip(env, { kind: 'cooling_off', accountId, service, renewalAt: renewal, reason: 'stripe_unusable' });
     return;

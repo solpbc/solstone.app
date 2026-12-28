@@ -59482,6 +59482,20 @@
       "locales": []
     },
     {
+      "id": "account.renewal.coolingoffcancel",
+      "source": "231a64e0bf87c9ca169be0ea11ddd1dacf53cc6ed916c4cd65a4e2d5725b0fa3",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "f450dd86786c82b7bbef6006a79f20c3cd20ed569b80634d42982c3d9bd32c74",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.coolingoffwithdraw",
+      "source": "849945310b648d48ce72271b88d7662b8b79a3a5f9e90fae7575bec6109b46fa",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "d25e3fadd038f7ea4817df940e7a6ab0467030f32734b15be1c8b11f25382ac5",
+      "locales": []
+    },
+    {
       "id": "account.renewal.date",
       "source": "73dc5d017b78179aa654afed9c7306a1e7200de056460d76132a4dd17d6562aa",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
@@ -59870,6 +59884,27 @@
       "source": "9349464bbd5c2bc6b3146acf26d7d3f330516afccb59637b8aede9fece47e413",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "13bb9285ab87ab8cc6d20c4fb1d6a996658658aedc8256d8f6b25ad0033b761b",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.remindercancel",
+      "source": "b4296424aff5b9755dfc3a1cd5922c108360ea095f14fd711b6e1f4cb9720b6f",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "d11722a8afe658aa7e42f326f1790622988726c315a859f7892323be68dfa5cb",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.reminderearly",
+      "source": "698156ca1359ac7ef8f5fa9012080c820f5979a62eca0a3c6a20cae5b4cf9560",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "57f5c3cc3a651c62b50781189114b7bc690df1aa16c70e7ea571d7ee5890489d",
+      "locales": []
+    },
+    {
+      "id": "account.renewal.remindermain",
+      "source": "f11e7d4f771ecddc54aac550f5244e6dfec0b71aefcfde3200b072736d3ad642",
+      "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+      "protected": "d39ef802d795fb10402a8617e050e6d9013adcc193e49804701bcd9d5d693b8d",
       "locales": []
     },
     {

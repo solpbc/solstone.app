@@ -1,0 +1,73 @@
+{
+  "description": "Services portal.",
+  "context": "Subscription renewal reminder body. Preserve the branch flags and value slots.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1480,
+  "source_revision": "f11e7d4f771ecddc54aac550f5244e6dfec0b71aefcfde3200b072736d3ad642",
+  "risk": "legal",
+  "auto_merge": false,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "{{service}}"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "{{renewal_date}}"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "{{price}}"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "{{interval}}"
+    },
+    {
+      "name": "slot-5",
+      "kind": "flag",
+      "value": "[PREV]"
+    },
+    {
+      "name": "slot-6",
+      "kind": "command",
+      "value": "{{previous_price}}"
+    },
+    {
+      "name": "slot-7",
+      "kind": "flag",
+      "value": "[/PREV]"
+    },
+    {
+      "name": "slot-8",
+      "kind": "flag",
+      "value": "[HIGHER]"
+    },
+    {
+      "name": "slot-9",
+      "kind": "command",
+      "value": "{{increase}}"
+    },
+    {
+      "name": "slot-10",
+      "kind": "flag",
+      "value": "[/HIGHER]"
+    },
+    {
+      "name": "slot-11",
+      "kind": "command",
+      "value": "{{next_renewal_date}}"
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { AsyncLocalStorage } from 'node:async_hooks';
 import { cardinal, negotiateAcceptLanguage, render } from './generated/esm/account/api.mjs';
 import { CATALOGS } from './generated/esm/account/catalogs.mjs';
 import { noticeId, STRIPE_LOCALES } from './contracts.mjs';
-import { CANCEL_LOCALES, CHECKOUT_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
+import { CANCEL_LOCALES, CHECKOUT_LOCALES, RENEWAL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.freeze(Object.keys(CATALOGS));
@@ -208,12 +208,25 @@ export function purchaseLocale(stripe) {
   return CHECKOUT_LOCALES.find((locale) => STRIPE_LOCALES[locale] === stripe) ?? SOURCE_LOCALE;
 }
 
+export function renewalLocale(locale = accountLocale()) {
+  return RENEWAL_LOCALES.includes(locale) ? locale : SOURCE_LOCALE;
+}
+
+export function renewalLocaleForStripe(stripe, admitted = RENEWAL_LOCALES) {
+  if (typeof stripe !== 'string' || !stripe) return SOURCE_LOCALE;
+  return admitted.find((locale) => Object.hasOwn(STRIPE_LOCALES, locale) && STRIPE_LOCALES[locale] === stripe) ?? SOURCE_LOCALE;
+}
+
 export function withCancel(fn, locale = accountLocale()) {
   return requestContext.run({ ...requestContext.getStore(), locale: cancelLocale(locale) }, fn);
 }
 
 export function withCheckout(fn, locale = accountLocale()) {
   return requestContext.run({ ...requestContext.getStore(), locale: checkoutLocale(locale) }, fn);
+}
+
+export function withRenewal(fn, locale = accountLocale()) {
+  return requestContext.run({ ...requestContext.getStore(), locale: renewalLocale(locale) }, fn);
 }
 
 export function englishNoticeId() {

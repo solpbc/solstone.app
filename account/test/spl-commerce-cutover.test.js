@@ -788,6 +788,7 @@ describe('SPL commerce retirement and paid-home continuity', () => {
         'GET api.stripe.com/v1/subscriptions/sub_rem_sme': async () => stripeJson(subMap.sub_rem_sme),
         'GET api.stripe.com/v1/subscriptions/sub_rem_spb': async () => stripeJson(subMap.sub_rem_spb),
         'GET api.stripe.com/v1/subscriptions/sub_rem_spp': async () => stripeJson(subMap.sub_rem_spp),
+        'GET api.stripe.com/v1/checkout/sessions': async () => stripeJson({ data: [] }),
         'GET api.stripe.com/v1/invoices': async () => stripeJson({ data: [] }),
       });
 

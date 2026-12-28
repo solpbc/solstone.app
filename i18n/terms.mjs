@@ -197,12 +197,30 @@ export const checkoutMessages = [
   'account.services.payyearly',
   'account.withdrawal.tickstartmyservicenowcontinue',
 ];
+export const renewalMessages = [
+  ...plans,
+  'account.renewal.questionssupportsolstoneapp2',
+  'account.renewal.yourservicesubscriptionrenewsonrenewaldate',
+  'account.renewal.servicerenewsonrenewaldate',
+  'account.renewal.boxtostopitrenewingcancelbycancelbydatebox',
+  'account.renewal.remindermain',
+  'account.renewal.monthlyifitrenewstheleastyoullpayisthatpricemo',
+  'account.renewal.remindercancel',
+  'account.renewal.reminderearly',
+  'account.renewal.yourservicesubscriptionrenewedyoucancancelitfo',
+  'account.renewal.youcancancelthisrenewalforafullrefunduntilthee',
+  'account.renewal.yourservicesubscriptionhasrenewedandcontinuesf',
+  'account.renewal.coolingoffwithdraw',
+  'account.renewal.ifyouwithdrawservicestopsthatdayandwerefundeve',
+  'account.renewal.coolingoffcancel',
+];
 
 export function contractLocales({ messages }, terms, withdrawal) {
   const rows = new Map(messages.map(({ id, translations }) =>
     [id, new Map(translations.map(({ locale, branches }) => [locale, JSON.stringify(branches)]))]));
   const cancel = [];
   const checkout = [];
+  const renewal = [];
   for (const locale of terms) {
     const text = (id) => rows.get(id)?.get(locale);
     const withdraw = withdrawal.includes(locale);
@@ -210,11 +228,13 @@ export function contractLocales({ messages }, terms, withdrawal) {
     const ready = (ids, line) => line && line !== notice(false, false) && ids.every(text);
     const c = ready(cancelMessages, notice(true, false));
     const p = Object.hasOwn(STRIPE_LOCALES, locale) && ready(checkoutMessages, notice(false, true));
+    const r = Object.hasOwn(STRIPE_LOCALES, locale) && renewalMessages.every(text);
     if (c) cancel.push(locale);
     const combined = notice(true, true);
     if (p && (!c || (combined && ![notice(false, false), notice(true, false), notice(false, true)].includes(combined)))) {
       checkout.push(locale);
     }
+    if (r) renewal.push(locale);
   }
-  return { cancel, checkout };
+  return { cancel, checkout, renewal };
 }

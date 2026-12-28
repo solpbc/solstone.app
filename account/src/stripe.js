@@ -1,6 +1,6 @@
-import { appendExplicitLangOrigin, contractLabels, english, explicitLocaleSlug, fillLabels, PORTAL_ORIGIN, purchaseLocale, requestUrl, SOURCE_LOCALE, stripeLocale, tPlain as t, withCheckout } from '../../i18n/account.mjs';
+import { appendExplicitLangOrigin, contractLabels, english, explicitLocaleSlug, fillLabels, PORTAL_ORIGIN, purchaseLocale, renewalLocaleForStripe, requestUrl, SOURCE_LOCALE, stripeLocale, tPlain as t, withCheckout } from '../../i18n/account.mjs';
 
-import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { CHECKOUT_LOCALES, RENEWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { hashWithPepper, timingSafeEqual } from './crypto.js';
 import { subscriptionRulesOn } from './subscription-rules.js';
 
@@ -34,6 +34,21 @@ export async function purchaseLanguage(env, subscription, session) {
   const result = await stripeRequest(env, '/checkout/sessions?subscription=' + encodeURIComponent(subscription), { method: 'GET' });
   const match = result.data.find((row) => row.subscription === subscription);
   return purchaseLocale(match?.locale);
+}
+
+// Reads the checkout's language for scheduled renewal notices. Never throws: statutory mail
+// still goes out, in English, when Stripe cannot be reached or has no supported renewal locale.
+export async function renewalLanguage(env, subscription) {
+  if (!RENEWAL_LOCALES.length || typeof subscription !== 'string' || !subscription.trim()) return SOURCE_LOCALE;
+  try {
+    const result = await stripeRequest(env, '/checkout/sessions?subscription=' + encodeURIComponent(subscription), { method: 'GET' });
+    if (!Array.isArray(result?.data)) throw new Error('stripe checkout sessions list malformed');
+    const match = result.data.find((row) => row?.subscription === subscription);
+    return renewalLocaleForStripe(match?.locale);
+  } catch (error) {
+    console.warn(JSON.stringify({ event: 'stripe_renewal_locale_read_failed', status: error?.status ?? null }));
+    return SOURCE_LOCALE;
+  }
 }
 
 // The services a Stripe subscription can be sold as. Checkout stamps one of these on
