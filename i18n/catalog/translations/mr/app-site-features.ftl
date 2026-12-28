@@ -1152,23 +1152,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } मधी
 
 site.featurescustody.anillustrationoffiveminutesona = फोनवरील पाच मिनिटांचे एक चित्रण, ॲपमधील स्क्रीनशॉट नाही
 
-site.featurescustody.anythingelsestaysandgoesagainlater = बाकी सर्व राहते, आणि नंतर पुन्हा जाते
+site.featurescustody.anythingelsestaysandgoesagainlater = जुळणी झाली नाही, तर कॉपी राहते
 
 site.featurescustody.aquickcheckthatafilelooks = फाइल न बदलल्यासारखी दिसते का याची झटपट तपासणी काय पाठवायचे ते ठरवण्यासाठी वापरली जाते, ती जर्नलकडे असल्याचा पुरावा म्हणून कधीही मानली जात नाही. यशस्वी कनेक्शन, पूर्ण झालेले अपलोड आणि कधीही न आलेले उत्तर या सगळ्यांनंतर कॉपी जिथे होती तिथेच राहते.
 
-site.featurescustody.areportoneveryfile = प्रत्येक फाइलचा अहवाल
+site.featurescustody.areportoneveryfile = प्रत्येक फाइलच्या फिंगरप्रिंटसह अहवाल
 
 site.featurescustody.available = उपलब्ध
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = काहीही जाण्यापूर्वी { $slot-2 } साठीचे { $slot-1 } ॲप ते अजूनही त्याच जर्नलशी पेअर केलेले आहे का ते तपासते, आणि सुरू झालेले पाठवणे कधीही रद्द केले जात नाही.
 
-site.featurescustody.checkseachfileagainst = प्रत्येक फाइल तिच्या फिंगरप्रिंटशी
+site.featurescustody.checkseachfileagainst = मिळालेल्या प्रत्येक फाइलचे फिंगरप्रिंट काढते
 
-site.featurescustody.checksitsowncopyagain = स्वतःची कॉपी पुन्हा तपासते
+site.featurescustody.checksitsowncopyagain = फिंगरप्रिंटची तुलना करते
 
-site.featurescustody.eachfilegoestoyourjournalwith = प्रत्येक फाइल तिच्या फिंगरप्रिंटसह तुमच्या जर्नलकडे जाते.
+site.featurescustody.eachfilegoestoyourjournalwith = डिव्हाइस फाइल तुमच्या जर्नलकडे पाठवते.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = डिव्हाइसवर प्रत्येक फाइलचे { $slot-1 } फिंगरप्रिंट तयार केले जाते. तुमचे जर्नल प्रत्येक फाइल लिहिण्यापूर्वी तिच्या फिंगरप्रिंटशी ताडून पाहते आणि शक्य असल्यास ती लिहिते, आणि प्रत्येक फाइलसाठी तीनपैकी एका स्थितीचा अहवाल देते: { $slot-2 }, { $slot-3 } (ही नेमकी फाइल आधीच होती) किंवा { $slot-4 }. फक्त पहिल्या दोन स्थितींमध्येच डिव्हाइसला त्याची कॉपी काढून टाकता येते, आणि तसे करण्यापूर्वी डिव्हाइस स्वतःची फाइल पाठवलेल्या फिंगरप्रिंटशी अजूनही जुळते का ते तपासते.
+site.featurescustody.eachfileisfingerprintedwithsha256 = या उदाहरणात, डिव्हाइस आणि तुमचे जर्नल प्रत्येक फाइलचे स्वतंत्र फिंगरप्रिंट तयार करण्यासाठी { $slot-1 } वापरतात. तुमचे जर्नल स्वतःचे फिंगरप्रिंट, फाइलचा आकार आणि तीनपैकी एक उत्तर परत पाठवते. { $slot-2 } म्हणजे जर्नलने फाइल सेव्ह केली. { $slot-3 } म्हणजे ती फाइल जर्नलकडे आधीच होती. { $slot-4 } म्हणजे जर्नलला फाइल मिळाली, पण जर्नलने ती सेव्ह केली नाही. आकार आणि फिंगरप्रिंट जुळले आणि तुमच्या जर्नलने पहिल्या दोनपैकी एक उत्तर दिले, तरच डिव्हाइस ती फाइल पोहोचली असे मानते. अनेक फाइल एकत्र जात असतील, तर संपूर्ण गटाला ही तपासणी पार पाडावी लागते.
 
 site.featurescustody.eachfiletheapptakesinwaits = तुमच्या जर्नलने पुष्टी करेपर्यंत ॲपने घेतलेली प्रत्येक फाइल कॉम्प्युटरवर थांबते.
 
@@ -1198,11 +1198,11 @@ site.featurescustody.ifyouunpairormovetoanother = तुम्ही अनप�
 
 site.featurescustody.inyourjournal = तुमच्या जर्नलमध्ये
 
-site.featurescustody.itremovesonlywhatwaswrittenor = ते फक्त लिहिलेले किंवा आधीच असलेलेच काढून टाकते. बाकी सर्व राहते आणि नंतर पुन्हा जाते.
+site.featurescustody.itremovesonlywhatwaswrittenor = फिंगरप्रिंट जुळणे आणि तुमच्या जर्नलने फाइल स्वतःकडे असल्याची पुष्टी करणे, हे दोन्ही झाल्याशिवाय डिव्हाइस स्वतःची कॉपी ठेवते.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = ते प्रत्येक फाइलचा अहवाल देते: लिहिलेली, कॉपी आधीच आहे किंवा मिळाली पण लिहिली नाही.
+site.featurescustody.itreportsoneveryfilewrittenalready = ते प्रत्येक फिंगरप्रिंट परत पाठवते आणि फाइल लिहिली, स्वतःकडे आधीच होती की मिळाली पण लिहिली नाही हे सांगते.
 
-site.featurescustody.itsfingerprintthenwritesitifit = ताडून पाहते, जमल्यास लिहिते
+site.featurescustody.itsfingerprintthenwritesitifit = आणि शक्य असल्यास ती लिहिते
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -1234,21 +1234,21 @@ site.featurescustody.stepthroughit = टप्प्याटप्प्या�
 
 site.featurescustody.thedevice = डिव्हाइस
 
-site.featurescustody.thedeviceandyourjournalcompareeach = डिव्हाइस आणि तुमचे जर्नल प्रत्येक फाइल तिच्या फिंगरप्रिंटने ताडून पाहतात. तुमचे जर्नल प्रत्येक फाइलचा अहवाल देते, आणि काहीही काढून टाकण्यापूर्वी डिव्हाइस स्वतःची कॉपी पुन्हा तपासते.
+site.featurescustody.thedeviceandyourjournalcompareeach = तीच फाइल पोहोचली हे तुमच्या डिव्हाइसला कसे कळते? तुमचे जर्नल त्याला मिळालेल्या फाइलचे फिंगरप्रिंट परत पाठवते. परत आलेले फिंगरप्रिंट पाठवलेल्या फाइलच्या फिंगरप्रिंटशी जुळते का, हे तुमचे डिव्हाइस तपासते.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }डिव्हाइस{ $slot-2 } स्वतःची कॉपी पुन्हा तपासते.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }डिव्हाइस{ $slot-2 } प्रत्येक फाइलच्या दोन्ही फिंगरप्रिंटची तुलना करते.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }डिव्हाइस{ $slot-2 } प्रत्येक फाइलचे फिंगरप्रिंट तयार करते.
 
 site.featurescustody.theexactaccount = नेमका तपशील
 
-site.featurescustody.thefileseachwithitsfingerprint = फाइल, प्रत्येकीसोबत तिचे फिंगरप्रिंट
+site.featurescustody.thefileseachwithitsfingerprint = फाइल
 
 site.featurescustody.thesameoniphoneandipad = { $slot-1 } आणि { $slot-2 } वर सारखेच
 
 site.featurescustody.thewatchshandofftothe = वॉचकडून फोनकडे सोपवणे
 
-site.featurescustody.twolanesthedeviceandyourjournal = दोन बाजू: डिव्हाइस आणि तुमचे जर्नल. डिव्हाइस प्रत्येक फाइलचे फिंगरप्रिंट तयार करते, प्रत्येक फाइल तिच्या फिंगरप्रिंटसह तुमच्या जर्नलकडे जाते, तुमचे जर्नल प्रत्येकीची तपासणी करते आणि शक्य असल्यास लिहिते, नंतर प्रत्येक फाइलचा अहवाल देते: लिहिलेली, कॉपी आधीच आहे, किंवा मिळाली आणि लिहिली नाही. डिव्हाइस स्वतःची कॉपी पुन्हा तपासते, आणि फक्त लिहिलेली किंवा कॉपी आधीच आहे असे उत्तर आलेल्याच फाइल काढून टाकते. इतर कोणतीही फाइल राहते आणि नंतर पुन्हा जाते.
+site.featurescustody.twolanesthedeviceandyourjournal = डिव्हाइस प्रत्येक फाइलचे फिंगरप्रिंट तयार करते आणि फाइल तुमच्या जर्नलकडे पाठवते. तुमचे जर्नल प्रत्येक फाइलचे स्वतःचे फिंगरप्रिंट तयार करते आणि फाइल लिहिली, स्वतःकडे आधीच होती की मिळाली पण लिहिली नाही हे कळवते. डिव्हाइस फिंगरप्रिंटची तुलना करते. ती जुळली, तर तुमच्या जर्नलने लिहिलेल्या किंवा जर्नलकडे आधीच असलेल्या फाइलसाठी डिव्हाइस स्वतःची कॉपी काढून टाकू शकते.
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } ॲपने घेतलेले सर्व, तुमच्या जर्नलने प्रत्येक फाइल स्वतःकडे असल्याची पुष्टी करेपर्यंत त्या डिव्हाइसवर थांबते.
 
@@ -1260,7 +1260,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = लिहिले�
 
 site.featurescustody.yourjournal = तुमचे जर्नल
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }तुमचे जर्नल{ $slot-2 } प्रत्येक फाइल तिच्या फिंगरप्रिंटशी ताडून पाहते, आणि शक्य असल्यास लिहिते.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }तुमचे जर्नल{ $slot-2 } मिळालेल्या प्रत्येक फाइलचे स्वतःचे फिंगरप्रिंट तयार करते आणि शक्य असल्यास ती फाइल लिहिते.
 
 site.index.adaysactivitieswiththeafternoonofthe = डेमो जर्नलमधील एका दिवसाच्या ॲक्टिव्हिटी: सालीच्या तीन होड्या कापल्याचा सारांश, विल्यमची दुरुस्ती आणि Clopton Bridge साठी ठिकाणाची लिंक
 
