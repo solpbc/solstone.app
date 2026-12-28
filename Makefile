@@ -64,7 +64,7 @@ stamp:
 brand:
 	./scripts/gen-brand-assets.sh
 
-# The drawings on /brand/system and /brand/merch are generated from the brand
+# The drawings on /brand and /brand/merch are generated from the brand
 # source's kernel and pattern modules (read by reference, never copied) and
 # committed, like the downloads. `deploy` never runs it. Review and commit.
 #   make sbis BRAND_SRC=/abs/path/to/brand-source

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The drawings on /brand/system and /brand/merch, generated from the brand
+// The drawings on /brand and /brand/merch, generated from the brand
 // source and committed. Every figure is drawn by the brand's own kernel and
 // pattern modules, read by reference from BRAND_SRC and never copied here, so
 // the pages can't drift from the source by hand. Like `make brand`, this is an
@@ -110,7 +110,7 @@ const fig = (o, label) => svg(o.w, o.h, o.inner, label);
 const FIGS = {};
 const MORNING = 0.22, EVENING = 0.78;   // the sun's place on its path at sunrise and sunset, as on the shirts
 
-/* /brand/system */
+/* /brand (brand system) */
 FIGS["numbers"] = (() => {
   const S = 420, M = 210, u = M / 27, cx = S / 2, cy = S / 2, hair = C.RING_SW * u / 10, grey = "rgba(26,26,26,.30)";
   let o = rect(0, 0, S, S, CREAM);
@@ -173,7 +173,7 @@ const lean = (s) => s.replace(/<path d="([^"]+)"(?=[^>]*\bstroke=)/g, (_, d) => 
 for (const k of Object.keys(FIGS)) FIGS[k] = lean(FIGS[k]);
 
 // ── write them into the pages ────────────────────────────────────────────────
-const PAGES = ["i18n/pages/brand/system.html", "i18n/pages/brand/merch.html"];
+const PAGES = ["i18n/pages/brand.html", "i18n/pages/brand/merch.html"];
 let stale = 0;
 const used = new Set();
 for (const page of PAGES) {

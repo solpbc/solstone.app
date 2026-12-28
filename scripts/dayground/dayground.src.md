@@ -280,6 +280,6 @@ const dayground = mount();   // dayground.stop() takes it down
 
 [[i18n:site.daygroundspec.thedaygroundisforappsthatshow]]
 
-[[i18n:site.daygroundspec.thedaygroundcropsandfadesthelogo]]
+[[i18n:site.daygroundspec.thedaygroundcropsandfadesthelogo.v2]]
 
 [[i18n:site.daygroundspec.notsurejustasktheresa]]

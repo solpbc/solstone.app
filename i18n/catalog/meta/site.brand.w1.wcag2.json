@@ -1,0 +1,38 @@
+{
+  "description": "Website copy.",
+  "context": "brand.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 549,
+  "source_revision": "73979f65c12f2c3ec773771ae4139662923dd868ab47112e7dcd6ae8b12d12d8",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<span class=\"hex\">"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "</span>"
+    },
+    {
+      "name": "slot-3",
+      "kind": "command",
+      "value": "<span class=\"fail\">"
+    },
+    {
+      "name": "slot-4",
+      "kind": "command",
+      "value": "</span>"
+    }
+  ]
+}

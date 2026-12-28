@@ -43,7 +43,6 @@ export const LOCALIZED_TEMPLATES = [
   { template: 'brand.html', route: '/brand', indexable: true, isStatic: true },
   { template: 'brand/logo.html', route: '/brand/logo', indexable: true, isStatic: true, pickerPlacement: 'logo' },
   { template: 'brand/dayground.html', route: '/brand/dayground', indexable: true, isStatic: true, isDayground: true },
-  { template: 'brand/system.html', route: '/brand/system', indexable: true, isStatic: true },
   { template: 'brand/stickers.html', route: '/brand/stickers', indexable: true, isStatic: true },
   { template: 'join.html', route: '/join', indexable: false, isStatic: true, pickerPlacement: 'join' },
   { template: 'download.html', route: '/download', indexable: true, isStatic: false },

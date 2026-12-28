@@ -92,7 +92,7 @@ test("/brand is in the sitemap, llms.txt and the site footer", () => {
 });
 
 // Pages answered by the worker or a .html asset rather than a file at the path.
-const PAGES = new Set(["/", "/blog/", "/brand", "/brand/logo", "/brand/system", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
+const PAGES = new Set(["/", "/blog/", "/brand", "/brand/logo", "/brand/dayground", "/brand/stickers", "/download", "/features", "/gallery", "/mobile", "/install", "/integrate", "/releases", "/tech"]);
 
 function isKnownPage(ref) {
   if (PAGES.has(ref)) return true;
@@ -134,11 +134,11 @@ test("/brands and /brands/mark, the old solpbc.org paths on this domain, 301 to 
   }
 });
 
-// /brand/system and /brand/merch: the brand system and its physical-goods
-// reference. Their drawings are generated from the brand source (make sbis).
-const SBIS_PAGES = ["public/brand/system.html", "public/brand/merch.html"];
+// /brand (unified brand system) and /brand/merch: their drawings are generated
+// from the brand source (make sbis).
+const SBIS_PAGES = ["public/brand.html", "public/brand/merch.html"];
 
-test("the system and merch pages load nothing from another origin", () => {
+test("the unified brand and merch pages load nothing from another origin", () => {
   for (const path of SBIS_PAGES) {
     const html = read(path);
     const loads = [
@@ -153,7 +153,7 @@ test("the system and merch pages load nothing from another origin", () => {
   }
 });
 
-test("every generated drawing slot on the system and merch pages is filled", () => {
+test("every generated drawing slot on the brand and merch pages is filled", () => {
   for (const path of SBIS_PAGES) {
     const slots = [...read(path).matchAll(/<!-- gen:sbis:([a-z0-9-]+):begin -->([\s\S]*?)<!-- gen:sbis:\1:end -->/g)];
     assert.ok(slots.length >= 5, `${path}: ${slots.length} slots`);
@@ -161,11 +161,72 @@ test("every generated drawing slot on the system and merch pages is filled", () 
   }
 });
 
-test("/brand/system is linked from /brand and listed in the sitemap and llms.txt", () => {
-  assert.match(page, /href="\/brand\/system"/);
-  assert.match(read("scripts/gen-sitemap.mjs"), /\["\/brand\/system", "public\/brand\/system\.html"\]/);
-  assert.match(read("public/llms.txt"), /\(https:\/\/solstone\.app\/brand\/system\)/);
-  assert.match(read("public/brand/system.html"), /<link rel="canonical" href="https:\/\/solstone\.app\/brand\/system">/);
+test("/brand/system and localized variants 301 to /brand#system and static system.html is retired", async (t) => {
+  t.mock.method(globalThis, "fetch", () => assert.fail("the redirect must not fetch"));
+  const env = { ASSETS: { fetch: () => assert.fail("the redirect must not read an asset") } };
+  assert.ok(!existsSync(new URL("public/brand/system.html", root)), "public/brand/system.html must not exist");
+  assert.doesNotMatch(read("scripts/gen-sitemap.mjs"), /\/brand\/system/);
+  assert.doesNotMatch(read("public/llms.txt"), /\/brand\/system/);
+  for (const [path, expected] of [
+    ["/brand/system", "https://solstone.app/brand?v=1#system"],
+    ["/brand/system/", "https://solstone.app/brand?v=1#system"],
+    ["/brand/system.html", "https://solstone.app/brand?v=1#system"],
+    ["/brand/system.html/", "https://solstone.app/brand?v=1#system"],
+    ["/de/brand/system", "https://solstone.app/de/brand?v=1#system"],
+    ["/de/brand/system/", "https://solstone.app/de/brand?v=1#system"],
+    ["/de/brand/system.html", "https://solstone.app/de/brand?v=1#system"],
+    ["/de/brand/system.html/", "https://solstone.app/de/brand?v=1#system"],
+  ]) {
+    for (const method of ["GET", "HEAD"]) {
+      const res = await worker.fetch(new Request(`https://solstone.app${path}?v=1`, { method }), env);
+      assert.equal(res.status, 301, `${method} ${path}`);
+      assert.equal(res.headers.get("location"), expected, `${method} ${path}`);
+    }
+  }
+});
+
+test("/brand.md exists, is linked from /brand and llms.txt, and serves as text/markdown", async () => {
+  const mdFile = new URL("public/brand.md", root);
+  assert.ok(existsSync(mdFile) && statSync(mdFile).size > 0, "public/brand.md exists");
+  assert.match(page, /href="\/brand\.md"/);
+  assert.match(read("public/llms.txt"), /\(https:\/\/solstone\.app\/brand\.md\)/);
+  assert.match(read("public/_headers"), /^\/brand\.md\n\s+Content-Type: text\/markdown; charset=utf-8/m);
+  const env = { ASSETS: { fetch: async () => new Response(read("public/brand.md"), { status: 200 }) } };
+  const res = await worker.fetch(new Request("https://solstone.app/brand.md"), env);
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get("content-type"), "text/markdown; charset=utf-8");
+});
+
+test("/brand preserves all unified and legacy section anchors", () => {
+  const ids = new Set([...page.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
+  for (const anchor of [
+    "solstone", "status", "app-icons", "colors", "system", "numbers",
+    "hairline", "object", "clear-space", "the-drawing", "the-field",
+    "time-of-day", "the-word", "type", "foundations", "voice", "tokens",
+    "do-dont", "using",
+  ]) {
+    assert.ok(ids.has(anchor), `missing anchor #${anchor}`);
+  }
+});
+
+test("published brand SVGs carry no XML comments", async () => {
+  const { readdirSync } = await import("node:fs");
+  const svgDir = new URL("public/brand/assets/solstone/svg/", root);
+  for (const name of readdirSync(svgDir).filter((f) => f.endsWith(".svg"))) {
+    const content = readFileSync(new URL(name, svgDir), "utf8");
+    assert.doesNotMatch(content, /<!--/, `${name} contains an XML comment`);
+  }
+});
+
+test("inline #tokens code blocks match public/static/tokens*.css verbatim", () => {
+  for (const [id, file] of [
+    ["src-tokens-css", "public/static/tokens.css"],
+    ["src-tokens-dark-css", "public/static/tokens-dark.css"],
+  ]) {
+    const match = page.match(new RegExp(`<code id="${id}">([\\s\\S]*?)</code>`));
+    assert.ok(match, `missing <code id="${id}"> on /brand`);
+    assert.equal(match[1].trim(), read(file).trim(), `${id} drifted from ${file}`);
+  }
 });
 
 test("/brand/merch stays unlinked: noindex, no inbound link, no sitemap, llms.txt, robots.txt or download entry", async () => {
@@ -243,6 +304,20 @@ test("sticker masters: PNGs say 1024 dpi, PDF pages match the size in the name, 
   }
   const all = readFileSync(new URL("public/brand/assets/solstone.zip", root)).toString("latin1");
   assert.ok(!all.includes("stickers/"), "solstone.zip leaves the sticker masters out");
+  for (const member of [
+    "solstone/README.txt",
+    "solstone/svg/mark-connecting-animated.svg",
+    "solstone/svg/mark-connecting.svg",
+    "solstone/svg/mark-attention.svg",
+    "solstone/svg/mark-paused.svg",
+    "solstone/svg/mark-offline.svg",
+    "solstone/svg/mark-error.svg",
+    "solstone/svg/app-icon-dark.svg",
+    "solstone/svg/app-icon-watch.svg",
+    "solstone/svg/journal-app-icon-cream-squircle.svg",
+  ]) {
+    assert.ok(all.includes(member), `solstone.zip holds ${member}`);
+  }
   const zip = readFileSync(new URL("public/brand/assets/solstone-stickers.zip", root)).toString("latin1");
   for (const name of files) assert.ok(zip.includes(`stickers/${name}`), `solstone-stickers.zip holds ${name}`);
 });

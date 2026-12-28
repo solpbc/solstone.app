@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "brand.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 78,
+  "source_revision": "2348d5a2217841ea136ca3f75596401a09d284edaa2e66dc79a3618296c3a92f",
+  "risk": "routine",
+  "auto_merge": true
+}

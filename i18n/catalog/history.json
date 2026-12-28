@@ -31723,6 +31723,3493 @@
       "selector": null
     },
     {
+      "id": "site.brand.w1.altattention",
+      "resource": "m736974652e6272616e642e77312e616c74617474656e74696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.altconnecting",
+      "resource": "m736974652e6272616e642e77312e616c74636f6e6e656374696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.alterror",
+      "resource": "m736974652e6272616e642e77312e616c746572726f72",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.alticondark",
+      "resource": "m736974652e6272616e642e77312e616c7469636f6e6461726b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.alticonwatch",
+      "resource": "m736974652e6272616e642e77312e616c7469636f6e7761746368",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.altjournalicon",
+      "resource": "m736974652e6272616e642e77312e616c746a6f75726e616c69636f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.altoffline",
+      "resource": "m736974652e6272616e642e77312e616c746f66666c696e65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.altpaused",
+      "resource": "m736974652e6272616e642e77312e616c74706175736564",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.animsvg",
+      "resource": "m736974652e6272616e642e77312e616e696d737667",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.appiconheading",
+      "resource": "m736974652e6272616e642e77312e61707069636f6e68656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.appiconintro",
+      "resource": "m736974652e6272616e642e77312e61707069636f6e696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.auroraexc",
+      "resource": "m736974652e6272616e642e77312e6175726f7261657863",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba1bad",
+      "resource": "m736974652e6272616e642e77312e626131626164",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba1good",
+      "resource": "m736974652e6272616e642e77312e626131676f6f64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba1why",
+      "resource": "m736974652e6272616e642e77312e626131776879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba2bad",
+      "resource": "m736974652e6272616e642e77312e626132626164",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba2good",
+      "resource": "m736974652e6272616e642e77312e626132676f6f64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba2why",
+      "resource": "m736974652e6272616e642e77312e626132776879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba3bad",
+      "resource": "m736974652e6272616e642e77312e626133626164",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba3good",
+      "resource": "m736974652e6272616e642e77312e626133676f6f64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ba3why",
+      "resource": "m736974652e6272616e642e77312e626133776879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.beforeafter",
+      "resource": "m736974652e6272616e642e77312e6265666f72656166746572",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.brassrole",
+      "resource": "m736974652e6272616e642e77312e6272617373726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogo",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogoink",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f696e6b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogoinknote",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f696e6b6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogonote",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogowhite",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f7768697465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cardlogowhitenote",
+      "resource": "m736974652e6272616e642e77312e636172646c6f676f77686974656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd1do",
+      "resource": "m736974652e6272616e642e77312e63646431646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd1dobody",
+      "resource": "m736974652e6272616e642e77312e63646431646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd1dont",
+      "resource": "m736974652e6272616e642e77312e63646431646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd1dontbody",
+      "resource": "m736974652e6272616e642e77312e63646431646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd2do",
+      "resource": "m736974652e6272616e642e77312e63646432646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd2dobody",
+      "resource": "m736974652e6272616e642e77312e63646432646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd2dont",
+      "resource": "m736974652e6272616e642e77312e63646432646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.cdd2dontbody",
+      "resource": "m736974652e6272616e642e77312e63646432646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipaction",
+      "resource": "m736974652e6272616e642e77312e63686970616374696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipactiondesc",
+      "resource": "m736974652e6272616e642e77312e63686970616374696f6e64657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipcaution",
+      "resource": "m736974652e6272616e642e77312e6368697063617574696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipcautiondesc",
+      "resource": "m736974652e6272616e642e77312e6368697063617574696f6e64657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chiperror",
+      "resource": "m736974652e6272616e642e77312e636869706572726f72",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chiperrordesc",
+      "resource": "m736974652e6272616e642e77312e636869706572726f7264657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chiphealthy",
+      "resource": "m736974652e6272616e642e77312e636869706865616c746879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chiphealthydesc",
+      "resource": "m736974652e6272616e642e77312e636869706865616c74687964657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipsheading",
+      "resource": "m736974652e6272616e642e77312e636869707368656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipsintro",
+      "resource": "m736974652e6272616e642e77312e6368697073696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipwaiting",
+      "resource": "m736974652e6272616e642e77312e6368697077616974696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.chipwaitingdesc",
+      "resource": "m736974652e6272616e642e77312e6368697077616974696e6764657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.clearobject",
+      "resource": "m736974652e6272616e642e77312e636c6561726f626a656374",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.clearscreen",
+      "resource": "m736974652e6272616e642e77312e636c65617273637265656e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.colorddheading",
+      "resource": "m736974652e6272616e642e77312e636f6c6f72646468656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.colorsintro",
+      "resource": "m736974652e6272616e642e77312e636f6c6f7273696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.colrole",
+      "resource": "m736974652e6272616e642e77312e636f6c726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.coltoken",
+      "resource": "m736974652e6272616e642e77312e636f6c746f6b656e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyanimsvg",
+      "resource": "m736974652e6272616e642e77312e636f7079616e696d737667",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copycallout",
+      "resource": "m736974652e6272616e642e77312e636f707963616c6c6f7574",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhex1a1a1a",
+      "resource": "m736974652e6272616e642e77312e636f7079686578316131613161",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhexa15f17",
+      "resource": "m736974652e6272616e642e77312e636f7079686578613135663137",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhexe4d6bc",
+      "resource": "m736974652e6272616e642e77312e636f7079686578653464366263",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhexefe4cf",
+      "resource": "m736974652e6272616e642e77312e636f7079686578656665346366",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhexfbefdd",
+      "resource": "m736974652e6272616e642e77312e636f7079686578666265666464",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copyhexffffff",
+      "resource": "m736974652e6272616e642e77312e636f7079686578666666666666",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copytokenscss",
+      "resource": "m736974652e6272616e642e77312e636f7079746f6b656e73637373",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.copytokensdark",
+      "resource": "m736974652e6272616e642e77312e636f7079746f6b656e736461726b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ctabrowse",
+      "resource": "m736974652e6272616e642e77312e63746162726f777365",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ctakit",
+      "resource": "m736974652e6272616e642e77312e6374616b6974",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.darkappearance",
+      "resource": "m736974652e6272616e642e77312e6461726b617070656172616e6365",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.darkheading",
+      "resource": "m736974652e6272616e642e77312e6461726b68656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.darkintro",
+      "resource": "m736974652e6272616e642e77312e6461726b696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd1do",
+      "resource": "m736974652e6272616e642e77312e646431646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd1dobody",
+      "resource": "m736974652e6272616e642e77312e646431646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd1dont",
+      "resource": "m736974652e6272616e642e77312e646431646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd1dontbody",
+      "resource": "m736974652e6272616e642e77312e646431646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd2do",
+      "resource": "m736974652e6272616e642e77312e646432646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd2dobody",
+      "resource": "m736974652e6272616e642e77312e646432646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd2dont",
+      "resource": "m736974652e6272616e642e77312e646432646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd2dontbody",
+      "resource": "m736974652e6272616e642e77312e646432646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd3do",
+      "resource": "m736974652e6272616e642e77312e646433646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd3dobody",
+      "resource": "m736974652e6272616e642e77312e646433646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd3dont",
+      "resource": "m736974652e6272616e642e77312e646433646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd3dontbody",
+      "resource": "m736974652e6272616e642e77312e646433646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd4do",
+      "resource": "m736974652e6272616e642e77312e646434646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd4dobody",
+      "resource": "m736974652e6272616e642e77312e646434646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd4dont",
+      "resource": "m736974652e6272616e642e77312e646434646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd4dontbody",
+      "resource": "m736974652e6272616e642e77312e646434646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd5do",
+      "resource": "m736974652e6272616e642e77312e646435646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd5dobody",
+      "resource": "m736974652e6272616e642e77312e646435646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "vit"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd5dont",
+      "resource": "m736974652e6272616e642e77312e646435646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd5dontbody",
+      "resource": "m736974652e6272616e642e77312e646435646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd6do",
+      "resource": "m736974652e6272616e642e77312e646436646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd6dobody",
+      "resource": "m736974652e6272616e642e77312e646436646f626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd6dont",
+      "resource": "m736974652e6272616e642e77312e646436646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dd6dontbody",
+      "resource": "m736974652e6272616e642e77312e646436646f6e74626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.deepdives",
+      "resource": "m736974652e6272616e642e77312e646565706469766573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dltokenscss",
+      "resource": "m736974652e6272616e642e77312e646c746f6b656e73637373",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dltokensdark",
+      "resource": "m736974652e6272616e642e77312e646c746f6b656e736461726b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.dontmodify",
+      "resource": "m736974652e6272616e642e77312e646f6e746d6f64696679",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.downloadkit",
+      "resource": "m736974652e6272616e642e77312e646f776e6c6f61646b6974",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/brand/assets/solstone.zip\" download>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.fourrules",
+      "resource": "m736974652e6272616e642e77312e666f757272756c6573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.goldrole",
+      "resource": "m736974652e6272616e642e77312e676f6c64726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.groundsheading",
+      "resource": "m736974652e6272616e642e77312e67726f756e647368656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.groundsintro",
+      "resource": "m736974652e6272616e642e77312e67726f756e6473696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.herolede",
+      "resource": "m736974652e6272616e642e77312e6865726f6c656465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.horizintro",
+      "resource": "m736974652e6272616e642e77312e686f72697a696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.horizlockup",
+      "resource": "m736974652e6272616e642e77312e686f72697a6c6f636b7570",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.horizlockupnote",
+      "resource": "m736974652e6272616e642e77312e686f72697a6c6f636b75706e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.horizlockupwhite",
+      "resource": "m736974652e6272616e642e77312e686f72697a6c6f636b75707768697465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.horizlockupwhitenote",
+      "resource": "m736974652e6272616e642e77312e686f72697a6c6f636b757077686974656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.icondark",
+      "resource": "m736974652e6272616e642e77312e69636f6e6461726b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.icondarknote",
+      "resource": "m736974652e6272616e642e77312e69636f6e6461726b6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconlight",
+      "resource": "m736974652e6272616e642e77312e69636f6e6c69676874",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconlightnote",
+      "resource": "m736974652e6272616e642e77312e69636f6e6c696768746e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconsquircle",
+      "resource": "m736974652e6272616e642e77312e69636f6e7371756972636c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconsquirclenote",
+      "resource": "m736974652e6272616e642e77312e69636f6e7371756972636c656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.icontransparent",
+      "resource": "m736974652e6272616e642e77312e69636f6e7472616e73706172656e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.icontransparentnote",
+      "resource": "m736974652e6272616e642e77312e69636f6e7472616e73706172656e746e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconwatch",
+      "resource": "m736974652e6272616e642e77312e69636f6e7761746368",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.iconwatchnote",
+      "resource": "m736974652e6272616e642e77312e69636f6e77617463686e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.idheading",
+      "resource": "m736974652e6272616e642e77312e696468656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.inkrole",
+      "resource": "m736974652e6272616e642e77312e696e6b726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.journaliconcard",
+      "resource": "m736974652e6272616e642e77312e6a6f75726e616c69636f6e63617264",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.journaliconheading",
+      "resource": "m736974652e6272616e642e77312e6a6f75726e616c69636f6e68656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.journaliconintro",
+      "resource": "m736974652e6272616e642e77312e6a6f75726e616c69636f6e696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.journaliconnote",
+      "resource": "m736974652e6272616e642e77312e6a6f75726e616c69636f6e6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.jumptosection",
+      "resource": "m736974652e6272616e642e77312e6a756d70746f73656374696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.labeldo",
+      "resource": "m736974652e6272616e642e77312e6c6162656c646f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.labeldont",
+      "resource": "m736974652e6272616e642e77312e6c6162656c646f6e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.labelinsteadof",
+      "resource": "m736974652e6272616e642e77312e6c6162656c696e73746561646f66",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.labelwhy",
+      "resource": "m736974652e6272616e642e77312e6c6162656c776879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.labelwrite",
+      "resource": "m736974652e6272616e642e77312e6c6162656c7772697465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.lightappearance",
+      "resource": "m736974652e6272616e642e77312e6c69676874617070656172616e6365",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.lineagent",
+      "resource": "m736974652e6272616e642e77312e6c696e656167656e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"kind\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.linehomehead",
+      "resource": "m736974652e6272616e642e77312e6c696e65686f6d6568656164",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"kind\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.linehomesub",
+      "resource": "m736974652e6272616e642e77312e6c696e65686f6d65737562",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"kind\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.linepress",
+      "resource": "m736974652e6272616e642e77312e6c696e657072657373",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"kind\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-4",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.lockups",
+      "resource": "m736974652e6272616e642e77312e6c6f636b757073",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.lockupsintro",
+      "resource": "m736974652e6272616e642e77312e6c6f636b757073696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.logofiles",
+      "resource": "m736974652e6272616e642e77312e6c6f676f66696c6573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.metadesc",
+      "resource": "m736974652e6272616e642e77312e6d65746164657363",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.neutralbody",
+      "resource": "m736974652e6272616e642e77312e6e65757472616c626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.neutralheading",
+      "resource": "m736974652e6272616e642e77312e6e65757472616c68656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.nobluerule",
+      "resource": "m736974652e6272616e642e77312e6e6f626c756572756c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.oncream",
+      "resource": "m736974652e6272616e642e77312e6f6e637265616d",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.onink",
+      "resource": "m736974652e6272616e642e77312e6f6e696e6b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangeink31",
+      "resource": "m736974652e6272616e642e77312e6f72616e6765696e6b3331",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangeink31role",
+      "resource": "m736974652e6272616e642e77312e6f72616e6765696e6b3331726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangerole",
+      "resource": "m736974652e6272616e642e77312e6f72616e6765726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangetextaa",
+      "resource": "m736974652e6272616e642e77312e6f72616e6765746578746161",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangetextaarole",
+      "resource": "m736974652e6272616e642e77312e6f72616e6765746578746161726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangewash",
+      "resource": "m736974652e6272616e642e77312e6f72616e676577617368",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.orangewashrole",
+      "resource": "m736974652e6272616e642e77312e6f72616e676577617368726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.printheading",
+      "resource": "m736974652e6272616e642e77312e7072696e7468656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrcreamnote",
+      "resource": "m736974652e6272616e642e77312e7172637265616d6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "https://solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrcreamtitle",
+      "resource": "m736974652e6272616e642e77312e7172637265616d7469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrheading",
+      "resource": "m736974652e6272616e642e77312e717268656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrintro",
+      "resource": "m736974652e6272616e642e77312e7172696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "https://solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrwhitenote",
+      "resource": "m736974652e6272616e642e77312e717277686974656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.qrwhitetitle",
+      "resource": "m736974652e6272616e642e77312e717277686974657469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ramp16",
+      "resource": "m736974652e6272616e642e77312e72616d703136",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ramp22",
+      "resource": "m736974652e6272616e642e77312e72616d703232",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ramp32",
+      "resource": "m736974652e6272616e642e77312e72616d703332",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ramp48",
+      "resource": "m736974652e6272616e642e77312e72616d703438",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.ramp68",
+      "resource": "m736974652e6272616e642e77312e72616d703638",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.readylines",
+      "resource": "m736974652e6272616e642e77312e72656164796c696e6573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.resbrandmd",
+      "resource": "m736974652e6272616e642e77312e7265736272616e646d64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.resdayground",
+      "resource": "m736974652e6272616e642e77312e72657364617967726f756e64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.restokenscss",
+      "resource": "m736974652e6272616e642e77312e726573746f6b656e73637373",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.restokensdark",
+      "resource": "m736974652e6272616e642e77312e726573746f6b656e736461726b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule1body",
+      "resource": "m736974652e6272616e642e77312e72756c6531626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "vit"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule1title",
+      "resource": "m736974652e6272616e642e77312e72756c65317469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule2body",
+      "resource": "m736974652e6272616e642e77312e72756c6532626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule2title",
+      "resource": "m736974652e6272616e642e77312e72756c65327469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule3body",
+      "resource": "m736974652e6272616e642e77312e72756c6533626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule3title",
+      "resource": "m736974652e6272616e642e77312e72756c65337469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule4body",
+      "resource": "m736974652e6272616e642e77312e72756c6534626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.rule4title",
+      "resource": "m736974652e6272616e642e77312e72756c65347469746c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.secappicons",
+      "resource": "m736974652e6272616e642e77312e73656361707069636f6e73",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.secstatus",
+      "resource": "m736974652e6272616e642e77312e736563737461747573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.secthelogo",
+      "resource": "m736974652e6272616e642e77312e7365637468656c6f676f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sectokens",
+      "resource": "m736974652e6272616e642e77312e736563746f6b656e73",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sectokensheading",
+      "resource": "m736974652e6272616e642e77312e736563746f6b656e7368656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sectypography",
+      "resource": "m736974652e6272616e642e77312e7365637479706f677261706879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.secvoice",
+      "resource": "m736974652e6272616e642e77312e736563766f696365",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.seelogobuilt",
+      "resource": "m736974652e6272616e642e77312e7365656c6f676f6275696c74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sixstatus",
+      "resource": "m736974652e6272616e642e77312e736978737461747573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sizeclear",
+      "resource": "m736974652e6272616e642e77312e73697a65636c656172",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sizerampintro",
+      "resource": "m736974652e6272616e642e77312e73697a6572616d70696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.specagents",
+      "resource": "m736974652e6272616e642e77312e737065636167656e7473",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.specappearances",
+      "resource": "m736974652e6272616e642e77312e73706563617070656172616e636573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.specappearancesval",
+      "resource": "m736974652e6272616e642e77312e73706563617070656172616e63657376616c",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.speccookies",
+      "resource": "m736974652e6272616e642e77312e73706563636f6f6b696573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.spechosts",
+      "resource": "m736974652e6272616e642e77312e73706563686f737473",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.speclanguages",
+      "resource": "m736974652e6272616e642e77312e737065636c616e677561676573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.speclanguagesval",
+      "resource": "m736974652e6272616e642e77312e737065636c616e67756167657376616c",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.specsurfaces",
+      "resource": "m736974652e6272616e642e77312e737065637375726661636573",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.specsurfacesval",
+      "resource": "m736974652e6272616e642e77312e73706563737572666163657376616c",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stackedlockup",
+      "resource": "m736974652e6272616e642e77312e737461636b65646c6f636b7570",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stackedlockupnote",
+      "resource": "m736974652e6272616e642e77312e737461636b65646c6f636b75706e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stackedlockupwhite",
+      "resource": "m736974652e6272616e642e77312e737461636b65646c6f636b75707768697465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stackedlockupwhitenote",
+      "resource": "m736974652e6272616e642e77312e737461636b65646c6f636b757077686974656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.staticsvg",
+      "resource": "m736974652e6272616e642e77312e737461746963737667",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stattention",
+      "resource": "m736974652e6272616e642e77312e7374617474656e74696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stattentionnote",
+      "resource": "m736974652e6272616e642e77312e7374617474656e74696f6e6e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.statusfloor",
+      "resource": "m736974652e6272616e642e77312e737461747573666c6f6f72",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.statusintro",
+      "resource": "m736974652e6272616e642e77312e737461747573696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stconnecting",
+      "resource": "m736974652e6272616e642e77312e7374636f6e6e656374696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stconnectingnote",
+      "resource": "m736974652e6272616e642e77312e7374636f6e6e656374696e676e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sterror",
+      "resource": "m736974652e6272616e642e77312e73746572726f72",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sterrornote",
+      "resource": "m736974652e6272616e642e77312e73746572726f726e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sthealthy",
+      "resource": "m736974652e6272616e642e77312e73746865616c746879",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sthealthynote",
+      "resource": "m736974652e6272616e642e77312e73746865616c7468796e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stoffline",
+      "resource": "m736974652e6272616e642e77312e73746f66666c696e65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stofflinenote",
+      "resource": "m736974652e6272616e642e77312e73746f66666c696e656e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stpaused",
+      "resource": "m736974652e6272616e642e77312e7374706175736564",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.stpausednote",
+      "resource": "m736974652e6272616e642e77312e73747061757365646e6f7465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.surfacecreamrole",
+      "resource": "m736974652e6272616e642e77312e73757266616365637265616d726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.sysintro",
+      "resource": "m736974652e6272616e642e77312e737973696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tilecreamrole",
+      "resource": "m736974652e6272616e642e77312e74696c65637265616d726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokcream",
+      "resource": "m736974652e6272616e642e77312e746f6b637265616d",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokcreambright",
+      "resource": "m736974652e6272616e642e77312e746f6b637265616d627269676874",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokdanger",
+      "resource": "m736974652e6272616e642e77312e746f6b64616e676572",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokensintro",
+      "resource": "m736974652e6272616e642e77312e746f6b656e73696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokhairline",
+      "resource": "m736974652e6272616e642e77312e746f6b686169726c696e65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokink",
+      "resource": "m736974652e6272616e642e77312e746f6b696e6b",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokinkfaint",
+      "resource": "m736974652e6272616e642e77312e746f6b696e6b6661696e74",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokinksoft",
+      "resource": "m736974652e6272616e642e77312e746f6b696e6b736f6674",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokonbrand",
+      "resource": "m736974652e6272616e642e77312e746f6b6f6e6272616e64",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokondanger",
+      "resource": "m736974652e6272616e642e77312e746f6b6f6e64616e676572",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokorange",
+      "resource": "m736974652e6272616e642e77312e746f6b6f72616e6765",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokorangewash",
+      "resource": "m736974652e6272616e642e77312e746f6b6f72616e676577617368",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokpanel",
+      "resource": "m736974652e6272616e642e77312e746f6b70616e656c",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokpaper",
+      "resource": "m736974652e6272616e642e77312e746f6b7061706572",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.toksuccess",
+      "resource": "m736974652e6272616e642e77312e746f6b73756363657373",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tokwarn",
+      "resource": "m736974652e6272616e642e77312e746f6b7761726e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tone1",
+      "resource": "m736974652e6272616e642e77312e746f6e6531",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tone2",
+      "resource": "m736974652e6272616e642e77312e746f6e6532",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tonesrole",
+      "resource": "m736974652e6272616e642e77312e746f6e6573726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tsaction",
+      "resource": "m736974652e6272616e642e77312e7473616374696f6e",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tsbody",
+      "resource": "m736974652e6272616e642e77312e7473626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tsdisplay",
+      "resource": "m736974652e6272616e642e77312e7473646973706c6179",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.tseyebrow",
+      "resource": "m736974652e6272616e642e77312e747365796562726f77",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.typeintro",
+      "resource": "m736974652e6272616e642e77312e74797065696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.voiceintro",
+      "resource": "m736974652e6272616e642e77312e766f696365696e74726f",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcag1",
+      "resource": "m736974652e6272616e642e77312e7763616731",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"hex\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<span class=\"fail\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcag2",
+      "resource": "m736974652e6272616e642e77312e7763616732",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"hex\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<span class=\"fail\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcag3",
+      "resource": "m736974652e6272616e642e77312e7763616733",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"hex\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<span class=\"fail\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcag4",
+      "resource": "m736974652e6272616e642e77312e7763616734",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"hex\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<span class=\"pass\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcag5",
+      "resource": "m736974652e6272616e642e77312e7763616735",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<span class=\"hex\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</span>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<span class=\"pass\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</span>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcagbody",
+      "resource": "m736974652e6272616e642e77312e77636167626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.wcagheading",
+      "resource": "m736974652e6272616e642e77312e7763616768656164696e67",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.white",
+      "resource": "m736974652e6272616e642e77312e7768697465",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.whiterole",
+      "resource": "m736974652e6272616e642e77312e7768697465726f6c65",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.brand.w1.whybody",
+      "resource": "m736974652e6272616e642e77312e776879626f6479",
+      "namespace": "site.brand.w1",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "solstone"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        },
+        {
+          "name": "slot-3",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.brand.whitefordarkbackgrounds",
       "resource": "m736974652e6272616e642e7768697465666f726461726b6261636b67726f756e6473",
       "namespace": "site.brand",
@@ -34540,6 +38027,49 @@
       "selector": null
     },
     {
+      "id": "site.brandmerch.colorshowmanyanobjectmayuse.v2",
+      "resource": "m736974652e6272616e646d657263682e636f6c6f7273686f776d616e79616e6f626a6563746d61797573652e7632",
+      "namespace": "site.brandmerch.colorshowmanyanobjectmayuse",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<strong>"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</strong>"
+        },
+        {
+          "name": "slot-3",
+          "kind": "command",
+          "value": "<a href=\"/brand#colors\">"
+        },
+        {
+          "name": "slot-4",
+          "kind": "command",
+          "value": "</a>"
+        },
+        {
+          "name": "slot-5",
+          "kind": "command",
+          "value": "<a href=\"/brand#colors\">"
+        },
+        {
+          "name": "slot-6",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "site.brandmerch.coversunrise",
       "resource": "m736974652e6272616e646d657263682e636f76657273756e72697365",
       "namespace": "site.brandmerch",
@@ -34660,6 +38190,29 @@
           "name": "slot-1",
           "kind": "command",
           "value": "<a href=\"/brand/system\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandmerch.howthebrandsystemgoesontophysical.v2",
+      "resource": "m736974652e6272616e646d657263682e686f777468656272616e6473797374656d676f65736f6e746f706879736963616c2e7632",
+      "namespace": "site.brandmerch.howthebrandsystemgoesontophysical",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"/brand#system\">"
         },
         {
           "name": "slot-2",
@@ -36995,6 +40548,29 @@
           "name": "slot-1",
           "kind": "command",
           "value": "<a href=\"/brand#solstone\">"
+        },
+        {
+          "name": "slot-2",
+          "kind": "command",
+          "value": "</a>"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.brandsystem.onanobjectthewordcomesfrom.v2",
+      "resource": "m736974652e6272616e6473797374656d2e6f6e616e6f626a656374746865776f7264636f6d657366726f6d2e7632",
+      "namespace": "site.brandsystem.onanobjectthewordcomesfrom",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "command",
+          "value": "<a href=\"#solstone\">"
         },
         {
           "name": "slot-2",
@@ -41059,6 +44635,24 @@
           "name": "slot-1",
           "kind": "url",
           "value": "https://solstone.app/brand/system#time-of-day)"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.daygroundspec.thedaygroundcropsandfadesthelogo.v2",
+      "resource": "m736974652e64617967726f756e64737065632e74686564617967726f756e6463726f7073616e6466616465737468656c6f676f2e7632",
+      "namespace": "site.daygroundspec.thedaygroundcropsandfadesthelogo",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "https://solstone.app/brand#time-of-day)"
         }
       ],
       "selector": null
@@ -61556,6 +65150,29 @@
           "name": "slot-1",
           "kind": "url",
           "value": "https://solstone.app/brand):"
+        },
+        {
+          "name": "slot-2",
+          "kind": "mark-word",
+          "value": "solstone"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "site.llmstxt.brandmd",
+      "resource": "m736974652e6c6c6d737478742e6272616e646d64",
+      "namespace": "site.llmstxt",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "https://solstone.app/brand.md):"
         },
         {
           "name": "slot-2",

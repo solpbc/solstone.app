@@ -640,6 +640,14 @@ async function route(request, env, { packaged, textFor }) {
     }
   }
 
+  // /brand/system was unified into /brand#system (both bare and localized lanes).
+  if (/^\/brand\/system(?:\.html)?\/?$/.test(pathname)) {
+    const target = new URL(request.url);
+    target.pathname = `${prefixOut}/brand`;
+    target.hash = "#system";
+    return Response.redirect(target.toString(), 301);
+  }
+
   // Wear download page redirects to Android page #wear in the matching locale lane.
   if (pathname === "/download/wear") {
     return Response.redirect(`${url.origin}${prefixOut}/download/android#wear`, 302);

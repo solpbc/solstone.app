@@ -4,7 +4,7 @@
    appearance), and after base.css where a page still uses it.
 
    Type: the named text styles (display, heading, lede, body, eyebrow, text
-   action, meta), published at /brand/system#type and set out below. Comfortaa
+   action, meta), published at /brand#type and set out below. Comfortaa
    Bold for the page title, Inter for everything else. Inter is self-hosted here;
    the site never loads a font service. */
 
@@ -287,7 +287,7 @@ a { color: var(--ink); text-underline-offset: 3px; text-decoration-thickness: 1p
 :where(.prose-col) { max-width: calc(var(--w-prose) + 2 * clamp(22px, 4vw, 44px)); }
 
 /* ---- the named text styles ----
-   The brand system's type scale, published at /brand/system#type. The defaults
+   The brand system's type scale, published at /brand#type. The defaults
    above already wear them (h1, h2, body, .lede, .file-line, .btn-text); these
    classes put one on any other element that plays the role. Only the eyebrow
    and the text action are orange, in text ink, never the logo's orange. */

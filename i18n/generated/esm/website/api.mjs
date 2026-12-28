@@ -747,6 +747,1530 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.brand.w1.altattention": {
+    resourceKey: "m736974652e6272616e642e77312e616c74617474656e74696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.altconnecting": {
+    resourceKey: "m736974652e6272616e642e77312e616c74636f6e6e656374696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.alterror": {
+    resourceKey: "m736974652e6272616e642e77312e616c746572726f72",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.alticondark": {
+    resourceKey: "m736974652e6272616e642e77312e616c7469636f6e6461726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.alticonwatch": {
+    resourceKey: "m736974652e6272616e642e77312e616c7469636f6e7761746368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.altjournalicon": {
+    resourceKey: "m736974652e6272616e642e77312e616c746a6f75726e616c69636f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.altoffline": {
+    resourceKey: "m736974652e6272616e642e77312e616c746f66666c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.altpaused": {
+    resourceKey: "m736974652e6272616e642e77312e616c74706175736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.animsvg": {
+    resourceKey: "m736974652e6272616e642e77312e616e696d737667",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.appiconheading": {
+    resourceKey: "m736974652e6272616e642e77312e61707069636f6e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.appiconintro": {
+    resourceKey: "m736974652e6272616e642e77312e61707069636f6e696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.auroraexc": {
+    resourceKey: "m736974652e6272616e642e77312e6175726f7261657863",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba1bad": {
+    resourceKey: "m736974652e6272616e642e77312e626131626164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba1good": {
+    resourceKey: "m736974652e6272616e642e77312e626131676f6f64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba1why": {
+    resourceKey: "m736974652e6272616e642e77312e626131776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba2bad": {
+    resourceKey: "m736974652e6272616e642e77312e626132626164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba2good": {
+    resourceKey: "m736974652e6272616e642e77312e626132676f6f64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba2why": {
+    resourceKey: "m736974652e6272616e642e77312e626132776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba3bad": {
+    resourceKey: "m736974652e6272616e642e77312e626133626164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba3good": {
+    resourceKey: "m736974652e6272616e642e77312e626133676f6f64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ba3why": {
+    resourceKey: "m736974652e6272616e642e77312e626133776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.beforeafter": {
+    resourceKey: "m736974652e6272616e642e77312e6265666f72656166746572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.brassrole": {
+    resourceKey: "m736974652e6272616e642e77312e6272617373726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogo": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogoink": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogoinknote": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f696e6b6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogonote": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogowhite": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f7768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cardlogowhitenote": {
+    resourceKey: "m736974652e6272616e642e77312e636172646c6f676f77686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd1do": {
+    resourceKey: "m736974652e6272616e642e77312e63646431646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd1dobody": {
+    resourceKey: "m736974652e6272616e642e77312e63646431646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd1dont": {
+    resourceKey: "m736974652e6272616e642e77312e63646431646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd1dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e63646431646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd2do": {
+    resourceKey: "m736974652e6272616e642e77312e63646432646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd2dobody": {
+    resourceKey: "m736974652e6272616e642e77312e63646432646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd2dont": {
+    resourceKey: "m736974652e6272616e642e77312e63646432646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.cdd2dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e63646432646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipaction": {
+    resourceKey: "m736974652e6272616e642e77312e63686970616374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipactiondesc": {
+    resourceKey: "m736974652e6272616e642e77312e63686970616374696f6e64657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipcaution": {
+    resourceKey: "m736974652e6272616e642e77312e6368697063617574696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipcautiondesc": {
+    resourceKey: "m736974652e6272616e642e77312e6368697063617574696f6e64657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chiperror": {
+    resourceKey: "m736974652e6272616e642e77312e636869706572726f72",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chiperrordesc": {
+    resourceKey: "m736974652e6272616e642e77312e636869706572726f7264657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chiphealthy": {
+    resourceKey: "m736974652e6272616e642e77312e636869706865616c746879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chiphealthydesc": {
+    resourceKey: "m736974652e6272616e642e77312e636869706865616c74687964657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipsheading": {
+    resourceKey: "m736974652e6272616e642e77312e636869707368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipsintro": {
+    resourceKey: "m736974652e6272616e642e77312e6368697073696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipwaiting": {
+    resourceKey: "m736974652e6272616e642e77312e6368697077616974696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.chipwaitingdesc": {
+    resourceKey: "m736974652e6272616e642e77312e6368697077616974696e6764657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.clearobject": {
+    resourceKey: "m736974652e6272616e642e77312e636c6561726f626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.clearscreen": {
+    resourceKey: "m736974652e6272616e642e77312e636c65617273637265656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.colorddheading": {
+    resourceKey: "m736974652e6272616e642e77312e636f6c6f72646468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.colorsintro": {
+    resourceKey: "m736974652e6272616e642e77312e636f6c6f7273696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.colrole": {
+    resourceKey: "m736974652e6272616e642e77312e636f6c726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.coltoken": {
+    resourceKey: "m736974652e6272616e642e77312e636f6c746f6b656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyanimsvg": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079616e696d737667",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copycallout": {
+    resourceKey: "m736974652e6272616e642e77312e636f707963616c6c6f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhex1a1a1a": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578316131613161",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhexa15f17": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578613135663137",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhexe4d6bc": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578653464366263",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhexefe4cf": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578656665346366",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhexfbefdd": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578666265666464",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copyhexffffff": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079686578666666666666",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copytokenscss": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079746f6b656e73637373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.copytokensdark": {
+    resourceKey: "m736974652e6272616e642e77312e636f7079746f6b656e736461726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ctabrowse": {
+    resourceKey: "m736974652e6272616e642e77312e63746162726f777365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ctakit": {
+    resourceKey: "m736974652e6272616e642e77312e6374616b6974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.darkappearance": {
+    resourceKey: "m736974652e6272616e642e77312e6461726b617070656172616e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.darkheading": {
+    resourceKey: "m736974652e6272616e642e77312e6461726b68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.darkintro": {
+    resourceKey: "m736974652e6272616e642e77312e6461726b696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd1do": {
+    resourceKey: "m736974652e6272616e642e77312e646431646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd1dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646431646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd1dont": {
+    resourceKey: "m736974652e6272616e642e77312e646431646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd1dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646431646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd2do": {
+    resourceKey: "m736974652e6272616e642e77312e646432646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd2dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646432646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd2dont": {
+    resourceKey: "m736974652e6272616e642e77312e646432646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd2dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646432646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd3do": {
+    resourceKey: "m736974652e6272616e642e77312e646433646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd3dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646433646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd3dont": {
+    resourceKey: "m736974652e6272616e642e77312e646433646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd3dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646433646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd4do": {
+    resourceKey: "m736974652e6272616e642e77312e646434646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd4dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646434646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd4dont": {
+    resourceKey: "m736974652e6272616e642e77312e646434646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd4dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646434646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd5do": {
+    resourceKey: "m736974652e6272616e642e77312e646435646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd5dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646435646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd5dont": {
+    resourceKey: "m736974652e6272616e642e77312e646435646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd5dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646435646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd6do": {
+    resourceKey: "m736974652e6272616e642e77312e646436646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd6dobody": {
+    resourceKey: "m736974652e6272616e642e77312e646436646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd6dont": {
+    resourceKey: "m736974652e6272616e642e77312e646436646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dd6dontbody": {
+    resourceKey: "m736974652e6272616e642e77312e646436646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.deepdives": {
+    resourceKey: "m736974652e6272616e642e77312e646565706469766573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dltokenscss": {
+    resourceKey: "m736974652e6272616e642e77312e646c746f6b656e73637373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dltokensdark": {
+    resourceKey: "m736974652e6272616e642e77312e646c746f6b656e736461726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.dontmodify": {
+    resourceKey: "m736974652e6272616e642e77312e646f6e746d6f64696679",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.downloadkit": {
+    resourceKey: "m736974652e6272616e642e77312e646f776e6c6f61646b6974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.fourrules": {
+    resourceKey: "m736974652e6272616e642e77312e666f757272756c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.goldrole": {
+    resourceKey: "m736974652e6272616e642e77312e676f6c64726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.groundsheading": {
+    resourceKey: "m736974652e6272616e642e77312e67726f756e647368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.groundsintro": {
+    resourceKey: "m736974652e6272616e642e77312e67726f756e6473696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.herolede": {
+    resourceKey: "m736974652e6272616e642e77312e6865726f6c656465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.horizintro": {
+    resourceKey: "m736974652e6272616e642e77312e686f72697a696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.horizlockup": {
+    resourceKey: "m736974652e6272616e642e77312e686f72697a6c6f636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.horizlockupnote": {
+    resourceKey: "m736974652e6272616e642e77312e686f72697a6c6f636b75706e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.horizlockupwhite": {
+    resourceKey: "m736974652e6272616e642e77312e686f72697a6c6f636b75707768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.horizlockupwhitenote": {
+    resourceKey: "m736974652e6272616e642e77312e686f72697a6c6f636b757077686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.icondark": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e6461726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.icondarknote": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e6461726b6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconlight": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e6c69676874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconlightnote": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e6c696768746e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconsquircle": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e7371756972636c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconsquirclenote": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e7371756972636c656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.icontransparent": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e7472616e73706172656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.icontransparentnote": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e7472616e73706172656e746e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconwatch": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e7761746368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.iconwatchnote": {
+    resourceKey: "m736974652e6272616e642e77312e69636f6e77617463686e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.idheading": {
+    resourceKey: "m736974652e6272616e642e77312e696468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.inkrole": {
+    resourceKey: "m736974652e6272616e642e77312e696e6b726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.journaliconcard": {
+    resourceKey: "m736974652e6272616e642e77312e6a6f75726e616c69636f6e63617264",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.journaliconheading": {
+    resourceKey: "m736974652e6272616e642e77312e6a6f75726e616c69636f6e68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.journaliconintro": {
+    resourceKey: "m736974652e6272616e642e77312e6a6f75726e616c69636f6e696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.journaliconnote": {
+    resourceKey: "m736974652e6272616e642e77312e6a6f75726e616c69636f6e6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.jumptosection": {
+    resourceKey: "m736974652e6272616e642e77312e6a756d70746f73656374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.labeldo": {
+    resourceKey: "m736974652e6272616e642e77312e6c6162656c646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.labeldont": {
+    resourceKey: "m736974652e6272616e642e77312e6c6162656c646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.labelinsteadof": {
+    resourceKey: "m736974652e6272616e642e77312e6c6162656c696e73746561646f66",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.labelwhy": {
+    resourceKey: "m736974652e6272616e642e77312e6c6162656c776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.labelwrite": {
+    resourceKey: "m736974652e6272616e642e77312e6c6162656c7772697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.lightappearance": {
+    resourceKey: "m736974652e6272616e642e77312e6c69676874617070656172616e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.lineagent": {
+    resourceKey: "m736974652e6272616e642e77312e6c696e656167656e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.linehomehead": {
+    resourceKey: "m736974652e6272616e642e77312e6c696e65686f6d6568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.linehomesub": {
+    resourceKey: "m736974652e6272616e642e77312e6c696e65686f6d65737562",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.linepress": {
+    resourceKey: "m736974652e6272616e642e77312e6c696e657072657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.lockups": {
+    resourceKey: "m736974652e6272616e642e77312e6c6f636b757073",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.lockupsintro": {
+    resourceKey: "m736974652e6272616e642e77312e6c6f636b757073696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.logofiles": {
+    resourceKey: "m736974652e6272616e642e77312e6c6f676f66696c6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.metadesc": {
+    resourceKey: "m736974652e6272616e642e77312e6d65746164657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.neutralbody": {
+    resourceKey: "m736974652e6272616e642e77312e6e65757472616c626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.neutralheading": {
+    resourceKey: "m736974652e6272616e642e77312e6e65757472616c68656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.nobluerule": {
+    resourceKey: "m736974652e6272616e642e77312e6e6f626c756572756c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.oncream": {
+    resourceKey: "m736974652e6272616e642e77312e6f6e637265616d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.onink": {
+    resourceKey: "m736974652e6272616e642e77312e6f6e696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangeink31": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e6765696e6b3331",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangeink31role": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e6765696e6b3331726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangerole": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e6765726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangetextaa": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e6765746578746161",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangetextaarole": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e6765746578746161726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangewash": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e676577617368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.orangewashrole": {
+    resourceKey: "m736974652e6272616e642e77312e6f72616e676577617368726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.printheading": {
+    resourceKey: "m736974652e6272616e642e77312e7072696e7468656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrcreamnote": {
+    resourceKey: "m736974652e6272616e642e77312e7172637265616d6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrcreamtitle": {
+    resourceKey: "m736974652e6272616e642e77312e7172637265616d7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrheading": {
+    resourceKey: "m736974652e6272616e642e77312e717268656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrintro": {
+    resourceKey: "m736974652e6272616e642e77312e7172696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrwhitenote": {
+    resourceKey: "m736974652e6272616e642e77312e717277686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.qrwhitetitle": {
+    resourceKey: "m736974652e6272616e642e77312e717277686974657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ramp16": {
+    resourceKey: "m736974652e6272616e642e77312e72616d703136",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ramp22": {
+    resourceKey: "m736974652e6272616e642e77312e72616d703232",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ramp32": {
+    resourceKey: "m736974652e6272616e642e77312e72616d703332",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ramp48": {
+    resourceKey: "m736974652e6272616e642e77312e72616d703438",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.ramp68": {
+    resourceKey: "m736974652e6272616e642e77312e72616d703638",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.readylines": {
+    resourceKey: "m736974652e6272616e642e77312e72656164796c696e6573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.resbrandmd": {
+    resourceKey: "m736974652e6272616e642e77312e7265736272616e646d64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.resdayground": {
+    resourceKey: "m736974652e6272616e642e77312e72657364617967726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.restokenscss": {
+    resourceKey: "m736974652e6272616e642e77312e726573746f6b656e73637373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.restokensdark": {
+    resourceKey: "m736974652e6272616e642e77312e726573746f6b656e736461726b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule1body": {
+    resourceKey: "m736974652e6272616e642e77312e72756c6531626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule1title": {
+    resourceKey: "m736974652e6272616e642e77312e72756c65317469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule2body": {
+    resourceKey: "m736974652e6272616e642e77312e72756c6532626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule2title": {
+    resourceKey: "m736974652e6272616e642e77312e72756c65327469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule3body": {
+    resourceKey: "m736974652e6272616e642e77312e72756c6533626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule3title": {
+    resourceKey: "m736974652e6272616e642e77312e72756c65337469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule4body": {
+    resourceKey: "m736974652e6272616e642e77312e72756c6534626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.rule4title": {
+    resourceKey: "m736974652e6272616e642e77312e72756c65347469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.secappicons": {
+    resourceKey: "m736974652e6272616e642e77312e73656361707069636f6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.secstatus": {
+    resourceKey: "m736974652e6272616e642e77312e736563737461747573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.secthelogo": {
+    resourceKey: "m736974652e6272616e642e77312e7365637468656c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sectokens": {
+    resourceKey: "m736974652e6272616e642e77312e736563746f6b656e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sectokensheading": {
+    resourceKey: "m736974652e6272616e642e77312e736563746f6b656e7368656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sectypography": {
+    resourceKey: "m736974652e6272616e642e77312e7365637479706f677261706879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.secvoice": {
+    resourceKey: "m736974652e6272616e642e77312e736563766f696365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.seelogobuilt": {
+    resourceKey: "m736974652e6272616e642e77312e7365656c6f676f6275696c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sixstatus": {
+    resourceKey: "m736974652e6272616e642e77312e736978737461747573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sizeclear": {
+    resourceKey: "m736974652e6272616e642e77312e73697a65636c656172",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sizerampintro": {
+    resourceKey: "m736974652e6272616e642e77312e73697a6572616d70696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.specagents": {
+    resourceKey: "m736974652e6272616e642e77312e737065636167656e7473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.specappearances": {
+    resourceKey: "m736974652e6272616e642e77312e73706563617070656172616e636573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.specappearancesval": {
+    resourceKey: "m736974652e6272616e642e77312e73706563617070656172616e63657376616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.speccookies": {
+    resourceKey: "m736974652e6272616e642e77312e73706563636f6f6b696573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.spechosts": {
+    resourceKey: "m736974652e6272616e642e77312e73706563686f737473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.speclanguages": {
+    resourceKey: "m736974652e6272616e642e77312e737065636c616e677561676573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.speclanguagesval": {
+    resourceKey: "m736974652e6272616e642e77312e737065636c616e67756167657376616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.specsurfaces": {
+    resourceKey: "m736974652e6272616e642e77312e737065637375726661636573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.specsurfacesval": {
+    resourceKey: "m736974652e6272616e642e77312e73706563737572666163657376616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stackedlockup": {
+    resourceKey: "m736974652e6272616e642e77312e737461636b65646c6f636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stackedlockupnote": {
+    resourceKey: "m736974652e6272616e642e77312e737461636b65646c6f636b75706e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stackedlockupwhite": {
+    resourceKey: "m736974652e6272616e642e77312e737461636b65646c6f636b75707768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stackedlockupwhitenote": {
+    resourceKey: "m736974652e6272616e642e77312e737461636b65646c6f636b757077686974656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.staticsvg": {
+    resourceKey: "m736974652e6272616e642e77312e737461746963737667",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stattention": {
+    resourceKey: "m736974652e6272616e642e77312e7374617474656e74696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stattentionnote": {
+    resourceKey: "m736974652e6272616e642e77312e7374617474656e74696f6e6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.statusfloor": {
+    resourceKey: "m736974652e6272616e642e77312e737461747573666c6f6f72",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.statusintro": {
+    resourceKey: "m736974652e6272616e642e77312e737461747573696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stconnecting": {
+    resourceKey: "m736974652e6272616e642e77312e7374636f6e6e656374696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stconnectingnote": {
+    resourceKey: "m736974652e6272616e642e77312e7374636f6e6e656374696e676e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sterror": {
+    resourceKey: "m736974652e6272616e642e77312e73746572726f72",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sterrornote": {
+    resourceKey: "m736974652e6272616e642e77312e73746572726f726e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sthealthy": {
+    resourceKey: "m736974652e6272616e642e77312e73746865616c746879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sthealthynote": {
+    resourceKey: "m736974652e6272616e642e77312e73746865616c7468796e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stoffline": {
+    resourceKey: "m736974652e6272616e642e77312e73746f66666c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stofflinenote": {
+    resourceKey: "m736974652e6272616e642e77312e73746f66666c696e656e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stpaused": {
+    resourceKey: "m736974652e6272616e642e77312e7374706175736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.stpausednote": {
+    resourceKey: "m736974652e6272616e642e77312e73747061757365646e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.surfacecreamrole": {
+    resourceKey: "m736974652e6272616e642e77312e73757266616365637265616d726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.sysintro": {
+    resourceKey: "m736974652e6272616e642e77312e737973696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tilecreamrole": {
+    resourceKey: "m736974652e6272616e642e77312e74696c65637265616d726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokcream": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b637265616d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokcreambright": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b637265616d627269676874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokdanger": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b64616e676572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokensintro": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b656e73696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokhairline": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b686169726c696e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokink": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokinkfaint": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b696e6b6661696e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokinksoft": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b696e6b736f6674",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokonbrand": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b6f6e6272616e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokondanger": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b6f6e64616e676572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokorange": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b6f72616e6765",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokorangewash": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b6f72616e676577617368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokpanel": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b70616e656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokpaper": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b7061706572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.toksuccess": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b73756363657373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tokwarn": {
+    resourceKey: "m736974652e6272616e642e77312e746f6b7761726e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tone1": {
+    resourceKey: "m736974652e6272616e642e77312e746f6e6531",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tone2": {
+    resourceKey: "m736974652e6272616e642e77312e746f6e6532",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tonesrole": {
+    resourceKey: "m736974652e6272616e642e77312e746f6e6573726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tsaction": {
+    resourceKey: "m736974652e6272616e642e77312e7473616374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tsbody": {
+    resourceKey: "m736974652e6272616e642e77312e7473626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tsdisplay": {
+    resourceKey: "m736974652e6272616e642e77312e7473646973706c6179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.tseyebrow": {
+    resourceKey: "m736974652e6272616e642e77312e747365796562726f77",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.typeintro": {
+    resourceKey: "m736974652e6272616e642e77312e74797065696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.voiceintro": {
+    resourceKey: "m736974652e6272616e642e77312e766f696365696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcag1": {
+    resourceKey: "m736974652e6272616e642e77312e7763616731",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcag2": {
+    resourceKey: "m736974652e6272616e642e77312e7763616732",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcag3": {
+    resourceKey: "m736974652e6272616e642e77312e7763616733",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcag4": {
+    resourceKey: "m736974652e6272616e642e77312e7763616734",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcag5": {
+    resourceKey: "m736974652e6272616e642e77312e7763616735",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcagbody": {
+    resourceKey: "m736974652e6272616e642e77312e77636167626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.wcagheading": {
+    resourceKey: "m736974652e6272616e642e77312e7763616768656164696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.white": {
+    resourceKey: "m736974652e6272616e642e77312e7768697465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.whiterole": {
+    resourceKey: "m736974652e6272616e642e77312e7768697465726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w1.whybody": {
+    resourceKey: "m736974652e6272616e642e77312e776879626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.brand.whitefordarkbackgrounds": {
     resourceKey: "m736974652e6272616e642e7768697465666f726461726b6261636b67726f756e6473",
     formatIntent: "text",
@@ -2001,6 +3525,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.brandmerch.colorshowmanyanobjectmayuse.v2": {
+    resourceKey: "m736974652e6272616e646d657263682e636f6c6f7273686f776d616e79616e6f626a6563746d61797573652e7632",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.brandmerch.coversunrise": {
     resourceKey: "m736974652e6272616e646d657263682e636f76657273756e72697365",
     formatIntent: "text",
@@ -2051,6 +3581,12 @@ const MESSAGES = {
   },
   "site.brandmerch.howthebrandsystemgoesontophysical": {
     resourceKey: "m736974652e6272616e646d657263682e686f777468656272616e6473797374656d676f65736f6e746f706879736963616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandmerch.howthebrandsystemgoesontophysical.v2": {
+    resourceKey: "m736974652e6272616e646d657263682e686f777468656272616e6473797374656d676f65736f6e746f706879736963616c2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -3023,6 +4559,12 @@ const MESSAGES = {
   },
   "site.brandsystem.onanobjectthewordcomesfrom": {
     resourceKey: "m736974652e6272616e6473797374656d2e6f6e616e6f626a656374746865776f7264636f6d657366726f6d",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brandsystem.onanobjectthewordcomesfrom.v2": {
+    resourceKey: "m736974652e6272616e6473797374656d2e6f6e616e6f626a656374746865776f7264636f6d657366726f6d2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -4451,6 +5993,12 @@ const MESSAGES = {
   },
   "site.daygroundspec.thedaygroundcropsandfadesthelogo": {
     resourceKey: "m736974652e64617967726f756e64737065632e74686564617967726f756e6463726f7073616e6466616465737468656c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.daygroundspec.thedaygroundcropsandfadesthelogo.v2": {
+    resourceKey: "m736974652e64617967726f756e64737065632e74686564617967726f756e6463726f7073616e6466616465737468656c6f676f2e7632",
     formatIntent: "text",
     arguments: [
     ],
@@ -9883,6 +11431,12 @@ const MESSAGES = {
   },
   "site.llmstxt.brandhttpssolstoneappbrandthesolstone": {
     resourceKey: "m736974652e6c6c6d737478742e6272616e646874747073736f6c73746f6e656170706272616e64746865736f6c73746f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.llmstxt.brandmd": {
+    resourceKey: "m736974652e6c6c6d737478742e6272616e646d64",
     formatIntent: "text",
     arguments: [
     ],

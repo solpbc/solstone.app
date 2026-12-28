@@ -1,15 +1,13 @@
-/* /brand — copy buttons, as progressive enhancement only.
+/* /brand — copy buttons, TOC active highlight, lockup ground preview, and
+ * mobile jump auto-close, as progressive enhancement only.
  *
  * the page is fully usable with this file blocked or absent: every copyable
- * value is visible, selectable text and every asset has a real <a download>.
- * this script adds copy-to-clipboard and nothing else: no third-party code
- * and no network calls (the Clipboard API is not a fetch).
+ * value is visible, selectable text, every asset has a real <a download>, and
+ * every section link is a real anchor. zero third-party code, zero network calls.
  */
 (function () {
   'use strict';
 
-  // reveal copy buttons only once JS is confirmed running, so no-JS visitors
-  // never see a dead control (they get selectable text + download links).
   document.documentElement.classList.add('js');
 
   var live = document.getElementById('copy-live');
@@ -21,11 +19,7 @@
 
   function announce(msg) { if (live) { live.textContent = ''; live.textContent = msg; } }
 
-  // text to copy for a given button, byte-exact where it matters.
   function resolveText(btn) {
-    // the v̇ constant: build from explicit code points so editor/encoding
-    // normalization can never corrupt it:
-    // const VIT_MARK = '<U+0076><U+0307>';
     if (btn.hasAttribute('data-copy-text-const')) {
       return "const VIT_MARK = '" + String.fromCodePoint(0x76, 0x0307) + "';";
     }
@@ -38,13 +32,10 @@
       if (!src) return null;
       var skip = btn.getAttribute('data-skip');
       if (skip) {
-        // copy the value without its little "kind" label
         var clone = src.cloneNode(true);
         clone.querySelectorAll(skip).forEach(function (n) { n.remove(); });
         return clone.textContent;
       }
-      // textContent of an element holding e.g. v&#x307; is exactly the two
-      // code points U+0076 U+0307 — byte-exact, single-sourced from the DOM.
       return src.textContent;
     }
     return null;
@@ -54,7 +45,7 @@
     var sel = btn.getAttribute('data-copy-from');
     if (!sel) return;
     var src = document.querySelector(sel);
-    if (!src || !src.offsetParent) return; // not selectable if not visible
+    if (!src || !src.offsetParent) return;
     try {
       var range = document.createRange();
       range.selectNodeContents(src);
@@ -66,17 +57,20 @@
 
   function flash(btn, label, state) {
     if (btn._t) { clearTimeout(btn._t); }
-    // swatch chips have no text label — confirm via data-state (CSS pill) +
-    // the aria-live announcement only; don't write text into the color block.
     var isChip = btn.classList.contains('chip');
-    if (!isChip) {
+    var tag = isChip ? btn.querySelector('.copy-tag') : null;
+    if (tag) {
+      if (tag._orig == null) { tag._orig = tag.textContent; }
+      tag.textContent = label;
+    } else if (!isChip) {
       if (btn._orig == null) { btn._orig = btn.textContent; }
       btn.textContent = label;
     }
     if (state) { btn.setAttribute('data-state', state); }
     if (isChip && state === 'done') { btn.setAttribute('data-copied', label); }
     btn._t = setTimeout(function () {
-      if (!isChip) { btn.textContent = btn._orig; }
+      if (tag) { tag.textContent = tag._orig; }
+      else if (!isChip) { btn.textContent = btn._orig; }
       btn.removeAttribute('data-state');
       if (isChip) { btn.removeAttribute('data-copied'); }
       btn._t = null;
@@ -99,10 +93,72 @@
     }
   }
 
-  // .copy-btn = labelled buttons (revealed only with JS). .swatch .chip =
-  // the color block itself, always visible, click-to-copy its hex;
-  // its no-JS path is the selectable hex text rendered beside it.
   document.querySelectorAll('.copy-btn, .swatch .chip').forEach(function (btn) {
     btn.addEventListener('click', function () { onCopy(btn); });
   });
+
+  // Lockup ground preview toggle (on cream / on ink).
+  document.querySelectorAll('[data-stage-toggle]').forEach(function (group) {
+    var targetId = group.getAttribute('data-stage-toggle');
+    var stage = targetId && document.getElementById(targetId);
+    if (!stage) return;
+    var btns = group.querySelectorAll('button[data-ground]');
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var ground = btn.getAttribute('data-ground');
+        stage.classList.remove('cream', 'dark');
+        stage.classList.add(ground === 'dark' ? 'dark' : 'cream');
+        btns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+      });
+    });
+  });
+
+  // Mobile jump disclosure closes cleanly when a section link is selected.
+  var jump = document.querySelector('details.brand-jump');
+  if (jump) {
+    jump.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function () { jump.open = false; });
+    });
+  }
+
+  // Desktop sticky TOC active-section highlight.
+  var tocLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.brand-toc a[href^="#"]')
+  );
+  if (tocLinks.length && typeof IntersectionObserver === 'function') {
+    var linkById = {};
+    var sections = [];
+    tocLinks.forEach(function (a) {
+      var id = a.getAttribute('href').slice(1);
+      var sec = document.getElementById(id);
+      if (sec) {
+        linkById[id] = a;
+        sections.push(sec);
+      }
+    });
+    var setActive = function (id) {
+      tocLinks.forEach(function (a) {
+        if (a === linkById[id]) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    };
+    if (sections.length) setActive(sections[0].id);
+
+    var visible = new Set();
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) visible.add(e.target.id);
+        else visible.delete(e.target.id);
+      });
+      for (var i = 0; i < sections.length; i++) {
+        if (visible.has(sections[i].id)) {
+          setActive(sections[i].id);
+          return;
+        }
+      }
+    }, { rootMargin: '-12% 0px -70% 0px', threshold: 0 });
+    sections.forEach(function (sec) { observer.observe(sec); });
+  }
 })();

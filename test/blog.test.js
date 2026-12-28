@@ -29,7 +29,7 @@ function sharedChromeTemplates() {
 
 test("all shared-chrome templates and releases.js link /blog/ in header nav, mobile menu, and footer", () => {
   const templates = sharedChromeTemplates();
-  assert.ok(templates.length >= 23, `expected at least 23 shared-chrome templates, found ${templates.length}`);
+  assert.ok(templates.length >= 22, `expected at least 22 shared-chrome templates, found ${templates.length}`);
 
   for (const path of [...templates, "releases.js"]) {
     const content = read(path);

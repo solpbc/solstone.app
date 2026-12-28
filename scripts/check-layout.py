@@ -44,7 +44,6 @@ ENGLISH_ROUTES = [
     "/brand",
     "/brand/logo",
     "/brand/dayground",
-    "/brand/system",
     "/brand/stickers",
     "/join",
     "/404",
@@ -55,7 +54,7 @@ EXTRA_SEAM_WIDTHS = [640, 860, 960, 1080, 1280, 1920]
 EXTRA_SEAM_ROUTES = {
     "/", "/tech", "/features", "/gallery", "/install", "/download",
     "/integrate", "/releases", "/blog/", "/blog/bluesky-and-atmosphere-in-your-journal/",
-    "/brand", "/brand/logo", "/brand/dayground", "/brand/system", "/brand/stickers",
+    "/brand", "/brand/logo", "/brand/dayground", "/brand/stickers",
 }
 
 LOCALES = ["", "de", "es-419", "fr", "hi", "id", "it", "ja", "ko", "my", "pt-br", "te", "th", "zh-hans"]

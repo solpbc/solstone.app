@@ -21,7 +21,6 @@ run_worker_first = [
   "/brand",
   "/brand/logo",
   "/brand/dayground",
-  "/brand/system",
   "/brand/stickers",
   "/join",
   "/download",

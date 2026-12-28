@@ -47,13 +47,26 @@ MANIFEST="
 mark                              solstone/mark.svg
 mark-white                        solstone/mark-white.svg
 mark-black                        solstone/mark-black.svg
+mark-connecting                   solstone/mark-connecting.svg
+mark-attention                    solstone/mark-attention.svg
+mark-paused                       solstone/mark-paused.svg
+mark-offline                      solstone/mark-offline.svg
+mark-error                        solstone/mark-error.svg
 app-icon-cream-squircle           solstone/app-icon/app-icon-cream-squircle.svg
 app-icon-cream                    solstone/app-icon/app-icon-cream.svg
+app-icon-dark                     solstone/app-icon/app-icon-dark.svg
+app-icon-watch                    solstone/app-icon/app-icon-watch.svg
 app-icon-transparent              solstone/app-icon/app-icon-transparent.svg
+journal-app-icon-cream-squircle   journal/app-icon/journal-app-icon-cream-squircle.svg
 lockup-solstone-app               solstone/lockup-solstone-app.svg
 lockup-solstone-app-white         solstone/lockup-solstone-app-white.svg
 lockup-solstone-horizontal        solstone/lockup-solstone-horizontal.svg
 lockup-solstone-horizontal-white  solstone/lockup-solstone-horizontal-white.svg
+"
+
+# SVG-only animated assets (published as vector masters without PNG/PDF ladders).
+SVG_ONLY="
+mark-connecting-animated          solstone/mark-connecting-animated.svg
 "
 
 LADDER="16 32 64 128 256 512 1024"
@@ -89,6 +102,18 @@ render_pdf() {
   rm -f "$raw" "$qa" "$qb" "$sc"
 }
 
+# Strip XML comments from published SVGs so internal generator notes stay out of public assets.
+copy_clean_svg() {
+  node -e '
+    const fs = require("fs");
+    const raw = fs.readFileSync(process.argv[1], "utf8");
+    const clean = raw
+      .replace(/[ \t]*<!--[\s\S]*?-->[ \t]*\r?\n?/g, "")
+      .replace(/\n{3,}/g, "\n\n");
+    fs.writeFileSync(process.argv[2], clean);
+  ' "$1" "$2"
+}
+
 rm -rf "$OUT"
 BDIR="$OUT/solstone"
 mkdir -p "$BDIR/svg" "$BDIR/png" "$BDIR/pdf" "$BDIR/qr"
@@ -100,13 +125,31 @@ echo "$MANIFEST" | while read -r name relsrc; do
     echo "gen-brand-assets: missing source $src" >&2
     exit 1
   fi
-  cp "$src" "$BDIR/svg/$name.svg"
-  render_pdf "$src" "$BDIR/pdf/$name.pdf"
+  copy_clean_svg "$src" "$BDIR/svg/$name.svg"
+  render_pdf "$BDIR/svg/$name.svg" "$BDIR/pdf/$name.pdf"
   for s in $LADDER; do
-    rsvg-convert --keep-aspect-ratio -w "$s" -h "$s" "$src" -o "$BDIR/png/$name-$s.png"
+    rsvg-convert --keep-aspect-ratio -w "$s" -h "$s" "$BDIR/svg/$name.svg" -o "$BDIR/png/$name-$s.png"
   done
   echo "  solstone/$name  (svg + pdf + png x$(echo $LADDER | wc -w))"
 done
+
+echo "$SVG_ONLY" | while read -r name relsrc; do
+  [ -n "${name:-}" ] || continue
+  src="$BRAND_SRC/$relsrc"
+  if [ ! -f "$src" ]; then
+    echo "gen-brand-assets: missing source $src" >&2
+    exit 1
+  fi
+  copy_clean_svg "$src" "$BDIR/svg/$name.svg"
+  echo "  solstone/$name  (svg only)"
+done
+
+if [ ! -f "$REPO/scripts/brand-readme.txt" ]; then
+  echo "gen-brand-assets: missing $REPO/scripts/brand-readme.txt" >&2
+  exit 1
+fi
+cp "$REPO/scripts/brand-readme.txt" "$BDIR/README.txt"
+echo "  solstone/README.txt"
 
 # The QR code is a raster-backed styled code: a small render is unscannable,
 # so it is never laddered. The masters are copied at their authored sizes.
@@ -118,7 +161,10 @@ for f in "qr-solstone-app.svg" \
     echo "gen-brand-assets: missing QR source $QR_SRC/$f" >&2
     exit 1
   fi
-  cp "$QR_SRC/$f" "$BDIR/qr/"
+  case "$f" in
+    *.svg) copy_clean_svg "$QR_SRC/$f" "$BDIR/qr/$(basename "$f")" ;;
+    *)     cp "$QR_SRC/$f" "$BDIR/qr/" ;;
+  esac
 done
 echo "  solstone/qr  (svg + cream/white png 512/1024/2048)"
 

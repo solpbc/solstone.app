@@ -40,7 +40,6 @@ export const PAGES = [
   ["/brand", "public/brand.html"],
   ["/brand/logo", "public/brand/logo.html"],
   ["/brand/dayground", "public/brand/dayground.html"],
-  ["/brand/system", "public/brand/system.html"],
   ["/brand/stickers", "public/brand/stickers.html"],
   ["/releases", "releases.js"],
   ["/releases/macos", "releases.js"],
